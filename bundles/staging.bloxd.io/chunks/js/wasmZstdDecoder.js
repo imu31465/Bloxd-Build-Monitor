@@ -1,477 +1,477 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var rr = __webpack_require__.u,
-        Lr = __webpack_require__.e,
-        tr = {},
-        pr = {};
-      __webpack_require__.u = function(Lr) {
-        return rr(Lr) + (tr.hasOwnProperty(Lr) ? "?" + tr[Lr] : "")
-      }, __webpack_require__.e = function(sr) {
-        return Lr(sr).catch((function(Lr) {
-          var Kr = pr.hasOwnProperty(sr) ? pr[sr] : 4;
-          if (Kr < 1) {
-            var Cr = rr(sr);
-            if (Lr.message = "Loading chunk " + sr + " failed after 4 retries.\n(" + Cr + ")", Lr.request = Cr, tr[sr] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete pr[sr]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Lr.code) {
-              var br = __webpack_require__.miniCssF(sr);
-              Lr.message = Lr.message.replace("Loading chunk", "Loading CSS chunk").replace(Cr, br), Lr.request = br
+      var UU = __webpack_require__.u,
+        oU = __webpack_require__.e,
+        yU = {},
+        qU = {};
+      __webpack_require__.u = function(oU) {
+        return UU(oU) + (yU.hasOwnProperty(oU) ? "?" + yU[oU] : "")
+      }, __webpack_require__.e = function(RU) {
+        return oU(RU).catch((function(oU) {
+          var DU = qU.hasOwnProperty(RU) ? qU[RU] : 4;
+          if (DU < 1) {
+            var VU = UU(RU);
+            if (oU.message = "Loading chunk " + RU + " failed after 4 retries.\n(" + VU + ")", oU.request = VU, yU[RU] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete qU[RU]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === oU.code) {
+              var kU = __webpack_require__.miniCssF(RU);
+              oU.message = oU.message.replace("Loading chunk", "Loading CSS chunk").replace(VU, kU), oU.request = kU
             }
-            throw Lr
+            throw oU
           }
-          return new Promise((function(rr) {
-            var Lr = 4 - Kr + 1;
+          return new Promise((function(UU) {
+            var oU = 4 - DU + 1;
             setTimeout((function() {
-              var Lr = "cache-bust=" + Date.now();
-              tr[sr] = Lr, pr[sr] = Kr - 1, rr(__webpack_require__.e(sr))
-            }), function(rr) {
-              return 500 * Math.pow(2, rr)
-            }(Lr))
+              var oU = "cache-bust=" + Date.now();
+              yU[RU] = oU, qU[RU] = DU - 1, UU(__webpack_require__.e(RU))
+            }), function(UU) {
+              return 500 * Math.pow(2, UU)
+            }(oU))
           }))
         }))
       }
     }
   })();
 
-  function rr(rr) {
-    return rr instanceof Error ? rr.message : String(rr)
+  function UU(UU) {
+    return UU instanceof Error ? UU.message : String(UU)
   }
-  const Lr = ArrayBuffer,
-    tr = Uint8Array,
-    pr = Uint16Array,
-    sr = Int16Array,
-    Kr = Int32Array,
-    Cr = (rr, Lr, pr) => {
-      if (tr.prototype.slice) return tr.prototype.slice.call(rr, Lr, pr);
-      (null == Lr || Lr < 0) && (Lr = 0), (null == pr || pr > rr.length) && (pr = rr.length);
-      const sr = new tr(pr - Lr);
-      return sr.set(rr.subarray(Lr, pr)), sr
+  const oU = ArrayBuffer,
+    yU = Uint8Array,
+    qU = Uint16Array,
+    RU = Int16Array,
+    DU = Int32Array,
+    VU = (UU, oU, qU) => {
+      if (yU.prototype.slice) return yU.prototype.slice.call(UU, oU, qU);
+      (null == oU || oU < 0) && (oU = 0), (null == qU || qU > UU.length) && (qU = UU.length);
+      const RU = new yU(qU - oU);
+      return RU.set(UU.subarray(oU, qU)), RU
     },
-    br = (rr, Lr, pr, sr) => {
-      if (tr.prototype.fill) return tr.prototype.fill.call(rr, Lr, pr, sr);
-      for ((null == pr || pr < 0) && (pr = 0), (null == sr || sr > rr.length) && (sr = rr.length); pr < sr; ++pr) rr[pr] = Lr;
-      return rr
+    kU = (UU, oU, qU, RU) => {
+      if (yU.prototype.fill) return yU.prototype.fill.call(UU, oU, qU, RU);
+      for ((null == qU || qU < 0) && (qU = 0), (null == RU || RU > UU.length) && (RU = UU.length); qU < RU; ++qU) UU[qU] = oU;
+      return UU
     },
-    kr = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Sr = (rr, Lr, tr) => {
-      const pr = new Error(Lr || kr[rr]);
-      if (pr.code = rr, Error.captureStackTrace && Error.captureStackTrace(pr, Sr), !tr) throw pr;
-      return pr
+    MU = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    ZU = (UU, oU, yU) => {
+      const qU = new Error(oU || MU[UU]);
+      if (qU.code = UU, Error.captureStackTrace && Error.captureStackTrace(qU, ZU), !yU) throw qU;
+      return qU
     },
-    Rr = (rr, Lr, tr) => {
-      let pr = 0,
-        sr = 0;
-      for (; pr < tr; ++pr) sr |= rr[Lr++] << (pr << 3);
-      return sr
+    nU = (UU, oU, yU) => {
+      let qU = 0,
+        RU = 0;
+      for (; qU < yU; ++qU) RU |= UU[oU++] << (qU << 3);
+      return RU
     },
-    Nr = (rr, Lr) => {
-      const pr = rr[0] | rr[1] << 8 | rr[2] << 16;
-      if (3126568 == pr && 253 == rr[3]) {
-        const pr = rr[4],
-          sr = pr >> 5 & 1,
-          Cr = pr >> 2 & 1,
-          br = 3 & pr,
-          kr = pr >> 6;
-        8 & pr && Sr(0);
-        let Nr = 6 - sr;
-        const yr = 3 == br ? 4 : br,
-          qr = Rr(rr, Nr, yr);
-        Nr += yr;
-        const Br = kr ? 1 << kr : sr,
-          ar = Rr(rr, Nr, Br) + (1 == kr && 256);
-        let er = ar;
-        if (!sr) {
-          const Lr = 1 << 10 + (rr[5] >> 3);
-          er = Lr + (Lr >> 3) * (7 & rr[5])
+    TU = (UU, oU) => {
+      const qU = UU[0] | UU[1] << 8 | UU[2] << 16;
+      if (3126568 == qU && 253 == UU[3]) {
+        const qU = UU[4],
+          RU = qU >> 5 & 1,
+          VU = qU >> 2 & 1,
+          kU = 3 & qU,
+          MU = qU >> 6;
+        8 & qU && ZU(0);
+        let TU = 6 - RU;
+        const hU = 3 == kU ? 4 : kU,
+          PU = nU(UU, TU, hU);
+        TU += hU;
+        const pU = MU ? 1 << MU : RU,
+          mU = nU(UU, TU, pU) + (1 == MU && 256);
+        let CU = mU;
+        if (!RU) {
+          const oU = 1 << 10 + (UU[5] >> 3);
+          CU = oU + (oU >> 3) * (7 & UU[5])
         }
-        er > 2145386496 && Sr(1);
-        const Zr = new tr((1 == Lr ? ar || er : Lr ? 0 : er) + 12);
-        return Zr[0] = 1, Zr[4] = 4, Zr[8] = 8, {
-          b: Nr + Br,
+        CU > 2145386496 && ZU(1);
+        const wU = new yU((1 == oU ? mU || CU : oU ? 0 : CU) + 12);
+        return wU[0] = 1, wU[4] = 4, wU[8] = 8, {
+          b: TU + pU,
           y: 0,
           l: 0,
-          d: qr,
-          w: Lr && 1 != Lr ? Lr : Zr.subarray(12),
-          e: er,
-          o: new Kr(Zr.buffer, 0, 3),
-          u: ar,
-          c: Cr,
-          m: Math.min(131072, er)
+          d: PU,
+          w: oU && 1 != oU ? oU : wU.subarray(12),
+          e: CU,
+          o: new DU(wU.buffer, 0, 3),
+          u: mU,
+          c: VU,
+          m: Math.min(131072, CU)
         }
       }
-      if (25481893 == (pr >> 4 | rr[3] << 20)) return 8 + (((sr = rr)[Cr = 4] | sr[Cr + 1] << 8 | sr[Cr + 2] << 16 | sr[Cr + 3] << 24) >>> 0);
-      var sr, Cr;
-      Sr(0)
+      if (25481893 == (qU >> 4 | UU[3] << 20)) return 8 + (((RU = UU)[VU = 4] | RU[VU + 1] << 8 | RU[VU + 2] << 16 | RU[VU + 3] << 24) >>> 0);
+      var RU, VU;
+      ZU(0)
     },
-    yr = rr => {
-      let Lr = 0;
-      for (; 1 << Lr <= rr; ++Lr);
-      return Lr - 1
+    hU = UU => {
+      let oU = 0;
+      for (; 1 << oU <= UU; ++oU);
+      return oU - 1
     },
-    qr = (rr, Kr, Cr) => {
-      let br = 4 + (Kr << 3);
-      const kr = 5 + (15 & rr[Kr]);
-      kr > Cr && Sr(3);
-      const Rr = 1 << kr;
-      let Nr = Rr,
-        qr = -1,
-        Br = -1,
-        ar = -1,
-        er = Rr;
-      const Zr = new Lr(512 + (Rr << 2)),
-        vr = new sr(Zr, 0, 256),
-        wr = new pr(Zr, 0, 256),
-        xr = new pr(Zr, 512, Rr),
-        jr = 512 + (Rr << 1),
-        gr = new tr(Zr, jr, Rr),
-        cr = new tr(Zr, jr + Rr);
-      for (; qr < 255 && Nr > 0;) {
-        const Lr = yr(Nr + 1),
-          tr = br >> 3,
-          pr = (1 << Lr + 1) - 1;
-        let sr = (rr[tr] | rr[tr + 1] << 8 | rr[tr + 2] << 16) >> (7 & br) & pr;
-        const Kr = (1 << Lr) - 1,
-          Cr = pr - Nr - 1,
-          kr = sr & Kr;
-        if (kr < Cr ? (br += Lr, sr = kr) : (br += Lr + 1, sr > Kr && (sr -= Cr)), vr[++qr] = --sr, -1 == sr ? (Nr += sr, gr[--er] = qr) : Nr -= sr, !sr)
+    PU = (UU, DU, VU) => {
+      let kU = 4 + (DU << 3);
+      const MU = 5 + (15 & UU[DU]);
+      MU > VU && ZU(3);
+      const nU = 1 << MU;
+      let TU = nU,
+        PU = -1,
+        pU = -1,
+        mU = -1,
+        CU = nU;
+      const wU = new oU(512 + (nU << 2)),
+        KU = new RU(wU, 0, 256),
+        FU = new qU(wU, 0, 256),
+        eU = new qU(wU, 512, nU),
+        lU = 512 + (nU << 1),
+        sU = new yU(wU, lU, nU),
+        rU = new yU(wU, lU + nU);
+      for (; PU < 255 && TU > 0;) {
+        const oU = hU(TU + 1),
+          yU = kU >> 3,
+          qU = (1 << oU + 1) - 1;
+        let RU = (UU[yU] | UU[yU + 1] << 8 | UU[yU + 2] << 16) >> (7 & kU) & qU;
+        const DU = (1 << oU) - 1,
+          VU = qU - TU - 1,
+          MU = RU & DU;
+        if (MU < VU ? (kU += oU, RU = MU) : (kU += oU + 1, RU > DU && (RU -= VU)), KU[++PU] = --RU, -1 == RU ? (TU += RU, sU[--CU] = PU) : TU -= RU, !RU)
           do {
-            const Lr = br >> 3;
-            Br = (rr[Lr] | rr[Lr + 1] << 8) >> (7 & br) & 3, br += 2, qr += Br
-          } while (3 == Br)
-      }(qr > 255 || Nr) && Sr(0);
-      let lr = 0;
-      const fr = (Rr >> 1) + (Rr >> 3) + 3,
-        ur = Rr - 1;
-      for (let Lr = 0; Lr <= qr; ++Lr) {
-        const rr = vr[Lr];
-        if (rr < 1) wr[Lr] = -rr;
+            const oU = kU >> 3;
+            pU = (UU[oU] | UU[oU + 1] << 8) >> (7 & kU) & 3, kU += 2, PU += pU
+          } while (3 == pU)
+      }(PU > 255 || TU) && ZU(0);
+      let aU = 0;
+      const OU = (nU >> 1) + (nU >> 3) + 3,
+        JU = nU - 1;
+      for (let oU = 0; oU <= PU; ++oU) {
+        const UU = KU[oU];
+        if (UU < 1) FU[oU] = -UU;
         else
-          for (ar = 0; ar < rr; ++ar) {
-            gr[lr] = Lr;
+          for (mU = 0; mU < UU; ++mU) {
+            sU[aU] = oU;
             do {
-              lr = lr + fr & ur
-            } while (lr >= er)
+              aU = aU + OU & JU
+            } while (aU >= CU)
           }
       }
-      for (lr && Sr(0), ar = 0; ar < Rr; ++ar) {
-        const rr = wr[gr[ar]]++,
-          Lr = cr[ar] = kr - yr(rr);
-        xr[ar] = (rr << Lr) - Rr
+      for (aU && ZU(0), mU = 0; mU < nU; ++mU) {
+        const UU = FU[sU[mU]]++,
+          oU = rU[mU] = MU - hU(UU);
+        eU[mU] = (UU << oU) - nU
       }
-      return [br + 7 >> 3, {
-        b: kr,
-        s: gr,
-        n: cr,
-        t: xr
+      return [kU + 7 >> 3, {
+        b: MU,
+        s: sU,
+        n: rU,
+        t: eU
       }]
     },
-    Br = qr(new tr([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    ar = qr(new tr([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    er = qr(new tr([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Zr = (rr, Lr) => {
-      const tr = rr.length,
-        pr = new Kr(tr);
-      for (let sr = 0; sr < tr; ++sr) pr[sr] = Lr, Lr += 1 << rr[sr];
-      return pr
+    pU = PU(new yU([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    mU = PU(new yU([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    CU = PU(new yU([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    wU = (UU, oU) => {
+      const yU = UU.length,
+        qU = new DU(yU);
+      for (let RU = 0; RU < yU; ++RU) qU[RU] = oU, oU += 1 << UU[RU];
+      return qU
     },
-    vr = new tr(new Kr([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    wr = Zr(vr, 0),
-    xr = new tr(new Kr([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    jr = Zr(xr, 3),
-    gr = (rr, Lr, tr) => {
-      const pr = rr.length,
-        sr = Lr.length,
-        Kr = rr[pr - 1],
-        Cr = (1 << tr.b) - 1,
-        br = -tr.b;
-      Kr || Sr(0);
-      let kr = 0,
-        Rr = tr.b,
-        Nr = (pr << 3) - 8 + yr(Kr) - Rr,
-        qr = -1;
-      for (; Nr > br && qr < sr;) {
-        const pr = Nr >> 3;
-        kr = (kr << Rr | (rr[pr] | rr[pr + 1] << 8 | rr[pr + 2] << 16) >> (7 & Nr)) & Cr, Lr[++qr] = tr.s[kr], Nr -= Rr = tr.n[kr]
+    KU = new yU(new DU([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    FU = wU(KU, 0),
+    eU = new yU(new DU([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    lU = wU(eU, 3),
+    sU = (UU, oU, yU) => {
+      const qU = UU.length,
+        RU = oU.length,
+        DU = UU[qU - 1],
+        VU = (1 << yU.b) - 1,
+        kU = -yU.b;
+      DU || ZU(0);
+      let MU = 0,
+        nU = yU.b,
+        TU = (qU << 3) - 8 + hU(DU) - nU,
+        PU = -1;
+      for (; TU > kU && PU < RU;) {
+        const qU = TU >> 3;
+        MU = (MU << nU | (UU[qU] | UU[qU + 1] << 8 | UU[qU + 2] << 16) >> (7 & TU)) & VU, oU[++PU] = yU.s[MU], TU -= nU = yU.n[MU]
       }
-      Nr == br && qr + 1 == sr || Sr(0)
+      TU == kU && PU + 1 == RU || ZU(0)
     },
-    cr = (rr, Lr, tr) => {
-      let pr = 6;
-      const sr = Lr.length + 3 >> 2,
-        Kr = sr << 1,
-        Cr = sr + Kr;
-      gr(rr.subarray(pr, pr += rr[0] | rr[1] << 8), Lr.subarray(0, sr), tr), gr(rr.subarray(pr, pr += rr[2] | rr[3] << 8), Lr.subarray(sr, Kr), tr), gr(rr.subarray(pr, pr += rr[4] | rr[5] << 8), Lr.subarray(Kr, Cr), tr), gr(rr.subarray(pr), Lr.subarray(Cr), tr)
+    rU = (UU, oU, yU) => {
+      let qU = 6;
+      const RU = oU.length + 3 >> 2,
+        DU = RU << 1,
+        VU = RU + DU;
+      sU(UU.subarray(qU, qU += UU[0] | UU[1] << 8), oU.subarray(0, RU), yU), sU(UU.subarray(qU, qU += UU[2] | UU[3] << 8), oU.subarray(RU, DU), yU), sU(UU.subarray(qU, qU += UU[4] | UU[5] << 8), oU.subarray(DU, VU), yU), sU(UU.subarray(qU), oU.subarray(VU), yU)
     },
-    lr = (rr, Lr, sr) => {
-      let Kr = Lr.b;
-      const kr = rr[Kr],
-        Rr = kr >> 1 & 3;
-      Lr.l = 1 & kr;
-      const Nr = kr >> 3 | rr[Kr + 1] << 5 | rr[Kr + 2] << 13,
-        Zr = (Kr += 3) + Nr;
-      if (1 == Rr) {
-        if (Kr >= rr.length) return;
-        return Lr.b = Kr + 1, sr ? (br(sr, rr[Kr], Lr.y, Lr.y += Nr), sr) : br(new tr(Nr), rr[Kr])
+    aU = (UU, oU, RU) => {
+      let DU = oU.b;
+      const MU = UU[DU],
+        nU = MU >> 1 & 3;
+      oU.l = 1 & MU;
+      const TU = MU >> 3 | UU[DU + 1] << 5 | UU[DU + 2] << 13,
+        wU = (DU += 3) + TU;
+      if (1 == nU) {
+        if (DU >= UU.length) return;
+        return oU.b = DU + 1, RU ? (kU(RU, UU[DU], oU.y, oU.y += TU), RU) : kU(new yU(TU), UU[DU])
       }
-      if (!(Zr > rr.length)) {
-        if (0 == Rr) return Lr.b = Zr, sr ? (sr.set(rr.subarray(Kr, Zr), Lr.y), Lr.y += Nr, sr) : Cr(rr, Kr, Zr);
-        if (2 == Rr) {
-          const kr = rr[Kr],
-            Rr = 3 & kr,
-            Nr = kr >> 2 & 3;
-          let lr = kr >> 4,
-            fr = 0,
-            ur = 0;
-          Rr < 2 ? 1 & Nr ? lr |= rr[++Kr] << 4 | (2 & Nr && rr[++Kr] << 12) : lr = kr >> 3 : (ur = Nr, Nr < 2 ? (lr |= (63 & rr[++Kr]) << 4, fr = rr[Kr] >> 6 | rr[++Kr] << 2) : 2 == Nr ? (lr |= rr[++Kr] << 4 | (3 & rr[++Kr]) << 12, fr = rr[Kr] >> 2 | rr[++Kr] << 6) : (lr |= rr[++Kr] << 4 | (63 & rr[++Kr]) << 12, fr = rr[Kr] >> 6 | rr[++Kr] << 2 | rr[++Kr] << 10)), ++Kr;
-          let Hr = sr ? sr.subarray(Lr.y, Lr.y + Lr.m) : new tr(Lr.m),
-            Er = Hr.length - lr;
-          if (Er < 0 && Sr(0), 0 == Rr) Hr.set(rr.subarray(Kr, Kr += lr), Er);
-          else if (1 == Rr) br(Hr, rr[Kr++], Er);
+      if (!(wU > UU.length)) {
+        if (0 == nU) return oU.b = wU, RU ? (RU.set(UU.subarray(DU, wU), oU.y), oU.y += TU, RU) : VU(UU, DU, wU);
+        if (2 == nU) {
+          const MU = UU[DU],
+            nU = 3 & MU,
+            TU = MU >> 2 & 3;
+          let aU = MU >> 4,
+            OU = 0,
+            JU = 0;
+          nU < 2 ? 1 & TU ? aU |= UU[++DU] << 4 | (2 & TU && UU[++DU] << 12) : aU = MU >> 3 : (JU = TU, TU < 2 ? (aU |= (63 & UU[++DU]) << 4, OU = UU[DU] >> 6 | UU[++DU] << 2) : 2 == TU ? (aU |= UU[++DU] << 4 | (3 & UU[++DU]) << 12, OU = UU[DU] >> 2 | UU[++DU] << 6) : (aU |= UU[++DU] << 4 | (63 & UU[++DU]) << 12, OU = UU[DU] >> 6 | UU[++DU] << 2 | UU[++DU] << 10)), ++DU;
+          let GU = RU ? RU.subarray(oU.y, oU.y + oU.m) : new yU(oU.m),
+            YU = GU.length - aU;
+          if (YU < 0 && ZU(0), 0 == nU) GU.set(UU.subarray(DU, DU += aU), YU);
+          else if (1 == nU) kU(GU, UU[DU++], YU);
           else {
-            let sr = Lr.h;
-            if (2 == Rr) {
-              const Cr = ((rr, Lr) => {
-                let sr = 0,
-                  Kr = -1;
-                const Cr = new tr(292),
-                  kr = rr[Lr],
-                  Rr = Cr.subarray(0, 256),
-                  Nr = Cr.subarray(256, 268),
-                  Br = new pr(Cr.buffer, 268);
-                if (kr < 128) {
-                  const [tr, pr] = qr(rr, Lr + 1, 6), sr = tr << 3, Cr = rr[Lr += kr];
-                  Cr || Sr(0);
-                  let br = 0,
-                    Nr = 0,
-                    Br = pr.b,
-                    ar = Br,
-                    er = (++Lr << 3) - 8 + yr(Cr);
-                  for (; Kr > 254 && Sr(0), er -= Br, !(er < sr);) {
-                    let Lr = er >> 3;
-                    if (br += (rr[Lr] | rr[Lr + 1] << 8) >> (7 & er) & (1 << Br) - 1, Rr[++Kr] = pr.s[br], er -= ar, er < sr) break;
-                    Lr = er >> 3, Nr += (rr[Lr] | rr[Lr + 1] << 8) >> (7 & er) & (1 << ar) - 1, Rr[++Kr] = pr.s[Nr], Br = pr.n[br], br = pr.t[br], ar = pr.n[Nr], Nr = pr.t[Nr]
-                  }++Kr > 255 && Sr(0)
+            let RU = oU.h;
+            if (2 == nU) {
+              const VU = ((UU, oU) => {
+                let RU = 0,
+                  DU = -1;
+                const VU = new yU(292),
+                  MU = UU[oU],
+                  nU = VU.subarray(0, 256),
+                  TU = VU.subarray(256, 268),
+                  pU = new qU(VU.buffer, 268);
+                if (MU < 128) {
+                  const [yU, qU] = PU(UU, oU + 1, 6), RU = yU << 3, VU = UU[oU += MU];
+                  VU || ZU(0);
+                  let kU = 0,
+                    TU = 0,
+                    pU = qU.b,
+                    mU = pU,
+                    CU = (++oU << 3) - 8 + hU(VU);
+                  for (; DU > 254 && ZU(0), CU -= pU, !(CU < RU);) {
+                    let oU = CU >> 3;
+                    if (kU += (UU[oU] | UU[oU + 1] << 8) >> (7 & CU) & (1 << pU) - 1, nU[++DU] = qU.s[kU], CU -= mU, CU < RU) break;
+                    oU = CU >> 3, TU += (UU[oU] | UU[oU + 1] << 8) >> (7 & CU) & (1 << mU) - 1, nU[++DU] = qU.s[TU], pU = qU.n[kU], kU = qU.t[kU], mU = qU.n[TU], TU = qU.t[TU]
+                  }++DU > 255 && ZU(0)
                 } else {
-                  for (Kr = kr - 127; sr < Kr; sr += 2) {
-                    const tr = rr[++Lr];
-                    Rr[sr] = tr >> 4, Rr[sr + 1] = 15 & tr
-                  }++Lr
+                  for (DU = MU - 127; RU < DU; RU += 2) {
+                    const yU = UU[++oU];
+                    nU[RU] = yU >> 4, nU[RU + 1] = 15 & yU
+                  }++oU
                 }
-                let ar = 0;
-                for (sr = 0; sr < Kr; ++sr) {
-                  const rr = Rr[sr];
-                  rr > 11 && Sr(0), ar += rr && 1 << rr - 1
+                let mU = 0;
+                for (RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  UU > 11 && ZU(0), mU += UU && 1 << UU - 1
                 }
-                const er = yr(ar) + 1,
-                  Zr = 1 << er,
-                  vr = Zr - ar;
-                for (vr & vr - 1 && Sr(0), Rr[Kr++] = yr(vr) + 1, sr = 0; sr < Kr; ++sr) {
-                  const rr = Rr[sr];
-                  ++Nr[Rr[sr] = rr && er + 1 - rr]
+                const CU = hU(mU) + 1,
+                  wU = 1 << CU,
+                  KU = wU - mU;
+                for (KU & KU - 1 && ZU(0), nU[DU++] = hU(KU) + 1, RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  ++TU[nU[RU] = UU && CU + 1 - UU]
                 }
-                const wr = new tr(Zr << 1),
-                  xr = wr.subarray(0, Zr),
-                  jr = wr.subarray(Zr);
-                for (Br[er] = 0, sr = er; sr > 0; --sr) {
-                  const rr = Br[sr];
-                  br(jr, sr, rr, Br[sr - 1] = rr + Nr[sr] * (1 << er - sr))
+                const FU = new yU(wU << 1),
+                  eU = FU.subarray(0, wU),
+                  lU = FU.subarray(wU);
+                for (pU[CU] = 0, RU = CU; RU > 0; --RU) {
+                  const UU = pU[RU];
+                  kU(lU, RU, UU, pU[RU - 1] = UU + TU[RU] * (1 << CU - RU))
                 }
-                for (Br[0] != Zr && Sr(0), sr = 0; sr < Kr; ++sr) {
-                  const rr = Rr[sr];
-                  if (rr) {
-                    const Lr = Br[rr];
-                    br(xr, sr, Lr, Br[rr] = Lr + (1 << er - rr))
+                for (pU[0] != wU && ZU(0), RU = 0; RU < DU; ++RU) {
+                  const UU = nU[RU];
+                  if (UU) {
+                    const oU = pU[UU];
+                    kU(eU, RU, oU, pU[UU] = oU + (1 << CU - UU))
                   }
                 }
-                return [Lr, {
-                  n: jr,
-                  b: er,
-                  s: xr
+                return [oU, {
+                  n: lU,
+                  b: CU,
+                  s: eU
                 }]
-              })(rr, Kr);
-              fr += Kr - (Kr = Cr[0]), Lr.h = sr = Cr[1]
-            } else sr || Sr(0);
-            (ur ? cr : gr)(rr.subarray(Kr, Kr += fr), Hr.subarray(Er), sr)
+              })(UU, DU);
+              OU += DU - (DU = VU[0]), oU.h = RU = VU[1]
+            } else RU || ZU(0);
+            (JU ? rU : sU)(UU.subarray(DU, DU += OU), GU.subarray(YU), RU)
           }
-          let Yr = rr[Kr++];
-          if (Yr) {
-            255 == Yr ? Yr = 32512 + (rr[Kr++] | rr[Kr++] << 8) : Yr > 127 && (Yr = Yr - 128 << 8 | rr[Kr++]);
-            const br = rr[Kr++];
-            3 & br && Sr(0);
-            const kr = [ar, er, Br];
-            for (let sr = 2; sr > -1; --sr) {
-              const Cr = br >> 2 + (sr << 1) & 3;
-              if (1 == Cr) {
-                const Lr = new tr([0, 0, rr[Kr++]]);
-                kr[sr] = {
-                  s: Lr.subarray(2, 3),
-                  n: Lr.subarray(0, 1),
-                  t: new pr(Lr.buffer, 0, 1),
+          let QU = UU[DU++];
+          if (QU) {
+            255 == QU ? QU = 32512 + (UU[DU++] | UU[DU++] << 8) : QU > 127 && (QU = QU - 128 << 8 | UU[DU++]);
+            const kU = UU[DU++];
+            3 & kU && ZU(0);
+            const MU = [mU, CU, pU];
+            for (let RU = 2; RU > -1; --RU) {
+              const VU = kU >> 2 + (RU << 1) & 3;
+              if (1 == VU) {
+                const oU = new yU([0, 0, UU[DU++]]);
+                MU[RU] = {
+                  s: oU.subarray(2, 3),
+                  n: oU.subarray(0, 1),
+                  t: new qU(oU.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Cr ? [Kr, kr[sr]] = qr(rr, Kr, 9 - (1 & sr)) : 3 == Cr && (Lr.t || Sr(0), kr[sr] = Lr.t[sr])
+              } else 2 == VU ? [DU, MU[RU]] = PU(UU, DU, 9 - (1 & RU)) : 3 == VU && (oU.t || ZU(0), MU[RU] = oU.t[RU])
             }
-            const [Rr, Nr, gr] = Lr.t = kr, cr = rr[Zr - 1];
-            cr || Sr(0);
-            let lr = (Zr << 3) - 8 + yr(cr) - gr.b,
-              fr = lr >> 3,
-              ur = 0,
-              Fr = (rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << gr.b) - 1;
-            fr = (lr -= Nr.b) >> 3;
-            let ir = (rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << Nr.b) - 1;
-            fr = (lr -= Rr.b) >> 3;
-            let nr = (rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << Rr.b) - 1;
-            for (++Yr; --Yr;) {
-              const tr = gr.s[Fr],
-                pr = gr.n[Fr],
-                sr = Rr.s[nr],
-                Kr = Rr.n[nr],
-                Cr = Nr.s[ir],
-                br = Nr.n[ir];
-              fr = (lr -= Cr) >> 3;
-              const kr = 1 << Cr;
-              let yr = kr + ((rr[fr] | rr[fr + 1] << 8 | rr[fr + 2] << 16 | rr[fr + 3] << 24) >>> (7 & lr) & kr - 1);
-              fr = (lr -= xr[sr]) >> 3;
-              let qr = jr[sr] + ((rr[fr] | rr[fr + 1] << 8 | rr[fr + 2] << 16) >> (7 & lr) & (1 << xr[sr]) - 1);
-              fr = (lr -= vr[tr]) >> 3;
-              const Br = wr[tr] + ((rr[fr] | rr[fr + 1] << 8 | rr[fr + 2] << 16) >> (7 & lr) & (1 << vr[tr]) - 1);
-              if ((lr < 0 || Er + Br > Hr.length || ur + Br + qr > Hr.length) && Sr(0), fr = (lr -= pr) >> 3, Fr = gr.t[Fr] + ((rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << pr) - 1), fr = (lr -= Kr) >> 3, nr = Rr.t[nr] + ((rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << Kr) - 1), fr = (lr -= br) >> 3, ir = Nr.t[ir] + ((rr[fr] | rr[fr + 1] << 8) >> (7 & lr) & (1 << br) - 1), yr > 3) Lr.o[2] = Lr.o[1], Lr.o[1] = Lr.o[0], Lr.o[0] = yr -= 3;
+            const [nU, TU, sU] = oU.t = MU, rU = UU[wU - 1];
+            rU || ZU(0);
+            let aU = (wU << 3) - 8 + hU(rU) - sU.b,
+              OU = aU >> 3,
+              JU = 0,
+              AU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << sU.b) - 1;
+            OU = (aU -= TU.b) >> 3;
+            let HU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << TU.b) - 1;
+            OU = (aU -= nU.b) >> 3;
+            let bU = (UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << nU.b) - 1;
+            for (++QU; --QU;) {
+              const yU = sU.s[AU],
+                qU = sU.n[AU],
+                RU = nU.s[bU],
+                DU = nU.n[bU],
+                VU = TU.s[HU],
+                kU = TU.n[HU];
+              OU = (aU -= VU) >> 3;
+              const MU = 1 << VU;
+              let hU = MU + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16 | UU[OU + 3] << 24) >>> (7 & aU) & MU - 1);
+              OU = (aU -= eU[RU]) >> 3;
+              let PU = lU[RU] + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16) >> (7 & aU) & (1 << eU[RU]) - 1);
+              OU = (aU -= KU[yU]) >> 3;
+              const pU = FU[yU] + ((UU[OU] | UU[OU + 1] << 8 | UU[OU + 2] << 16) >> (7 & aU) & (1 << KU[yU]) - 1);
+              if ((aU < 0 || YU + pU > GU.length || JU + pU + PU > GU.length) && ZU(0), OU = (aU -= qU) >> 3, AU = sU.t[AU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << qU) - 1), OU = (aU -= DU) >> 3, bU = nU.t[bU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << DU) - 1), OU = (aU -= kU) >> 3, HU = TU.t[HU] + ((UU[OU] | UU[OU + 1] << 8) >> (7 & aU) & (1 << kU) - 1), hU > 3) oU.o[2] = oU.o[1], oU.o[1] = oU.o[0], oU.o[0] = hU -= 3;
               else {
-                const rr = yr - (0 != Br);
-                rr ? (yr = 3 == rr ? Lr.o[0] - 1 : Lr.o[rr], rr > 1 && (Lr.o[2] = Lr.o[1]), Lr.o[1] = Lr.o[0], Lr.o[0] = yr) : yr = Lr.o[0]
+                const UU = hU - (0 != pU);
+                UU ? (hU = 3 == UU ? oU.o[0] - 1 : oU.o[UU], UU > 1 && (oU.o[2] = oU.o[1]), oU.o[1] = oU.o[0], oU.o[0] = hU) : hU = oU.o[0]
               }
-              for (let rr = 0; rr < Br; ++rr) Hr[ur + rr] = Hr[Er + rr];
-              ur += Br, Er += Br;
-              let ar = ur - yr;
-              if (ar < 0) {
-                let rr = -ar;
-                const tr = Lr.e + ar;
-                tr < 0 && Sr(4), rr > qr && (rr = qr);
-                for (let pr = 0; pr < rr; ++pr) Hr[ur + pr] = Lr.w[tr + pr];
-                ur += rr, qr -= rr, ar = 0
+              for (let UU = 0; UU < pU; ++UU) GU[JU + UU] = GU[YU + UU];
+              JU += pU, YU += pU;
+              let mU = JU - hU;
+              if (mU < 0) {
+                let UU = -mU;
+                const yU = oU.e + mU;
+                yU < 0 && ZU(4), UU > PU && (UU = PU);
+                for (let qU = 0; qU < UU; ++qU) GU[JU + qU] = oU.w[yU + qU];
+                JU += UU, PU -= UU, mU = 0
               }
-              for (let rr = 0; rr < qr; ++rr) Hr[ur + rr] = Hr[ar + rr];
-              ur += qr
+              for (let UU = 0; UU < PU; ++UU) GU[JU + UU] = GU[mU + UU];
+              JU += PU
             }
-            if (ur != Er)
-              for (; Er < Hr.length;) Hr[ur++] = Hr[Er++];
-            else ur = Hr.length;
-            sr ? Lr.y += ur : Hr = Cr(Hr, 0, ur)
-          } else if (sr) {
-            if (Lr.y += lr, Er)
-              for (let rr = 0; rr < lr; ++rr) Hr[rr] = Hr[Er + rr]
-          } else Er && (Hr = Cr(Hr, Er));
-          return Lr.b = Zr, Hr
+            if (JU != YU)
+              for (; YU < GU.length;) GU[JU++] = GU[YU++];
+            else JU = GU.length;
+            RU ? oU.y += JU : GU = VU(GU, 0, JU)
+          } else if (RU) {
+            if (oU.y += aU, YU)
+              for (let UU = 0; UU < aU; ++UU) GU[UU] = GU[YU + UU]
+          } else YU && (GU = VU(GU, YU));
+          return oU.b = wU, GU
         }
-        Sr(2)
+        ZU(2)
       }
     };
-  class fr {
+  class OU {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    QS = 0;
+    AZ = 0;
     needed = 18;
     size;
-    constructor(rr) {
-      this.size = rr
+    constructor(UU) {
+      this.size = UU
     }
-    push(rr) {
+    push(UU) {
       if (this.done) return;
-      if (this.parts.push(rr), this.QS += rr.length, this.QS < this.needed) return;
-      const Lr = ((rr, Lr) => {
-        if (1 == rr.length) return rr[0];
-        const pr = new tr(Lr);
-        for (let tr = 0, sr = 0; tr < rr.length; ++tr) {
-          const Lr = rr[tr];
-          pr.set(Lr, sr), sr += Lr.length
+      if (this.parts.push(UU), this.AZ += UU.length, this.AZ < this.needed) return;
+      const oU = ((UU, oU) => {
+        if (1 == UU.length) return UU[0];
+        const qU = new yU(oU);
+        for (let yU = 0, RU = 0; yU < UU.length; ++yU) {
+          const oU = UU[yU];
+          qU.set(oU, RU), RU += oU.length
         }
-        return pr
-      })(this.parts, this.QS);
-      let pr = this.st;
-      if (!pr) {
-        const rr = Nr(Lr, new tr(0));
-        "number" != typeof rr && rr.u === this.size || Sr(0, `not a zstd frame of ${this.size} bytes`), pr = this.st = Nr(Lr, 1), pr.e = 0, this.output = pr.w
+        return qU
+      })(this.parts, this.AZ);
+      let qU = this.st;
+      if (!qU) {
+        const UU = TU(oU, new yU(0));
+        "number" != typeof UU && UU.u === this.size || ZU(0, `not a zstd frame of ${this.size} bytes`), qU = this.st = TU(oU, 1), qU.e = 0, this.output = qU.w
       }
       for (;;) {
-        const rr = Lr.length - pr.b;
-        if (rr < 3) {
+        const UU = oU.length - qU.b;
+        if (UU < 3) {
           this.needed = 3;
           break
         }
-        const tr = Lr[pr.b],
-          sr = tr >> 1 & 3;
-        3 == sr && Sr(2);
-        const Kr = tr >> 3 | Lr[pr.b + 1] << 5 | Lr[pr.b + 2] << 13;
-        Kr > pr.m && Sr(0), 0 == sr && pr.y + Kr > pr.u && Sr(0);
-        const Cr = 1 == sr ? 4 : 3 + Kr;
-        if (rr < Cr) {
-          this.needed = Cr;
+        const yU = oU[qU.b],
+          RU = yU >> 1 & 3;
+        3 == RU && ZU(2);
+        const DU = yU >> 3 | oU[qU.b + 1] << 5 | oU[qU.b + 2] << 13;
+        DU > qU.m && ZU(0), 0 == RU && qU.y + DU > qU.u && ZU(0);
+        const VU = 1 == RU ? 4 : 3 + DU;
+        if (UU < VU) {
+          this.needed = VU;
           break
         }
-        if (lr(Lr, pr, pr.w) || Sr(5), pr.e = pr.y, (pr.y > pr.u || pr.l && pr.y != pr.u) && Sr(0), pr.l) {
+        if (aU(oU, qU, qU.w) || ZU(5), qU.e = qU.y, (qU.y > qU.u || qU.l && qU.y != qU.u) && ZU(0), qU.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = pr.y;
-      const sr = Lr.subarray(pr.b);
-      this.parts = sr.length ? [sr] : [], this.QS = sr.length, pr.b = 0
+      this.decoded = qU.y;
+      const RU = oU.subarray(qU.b);
+      this.parts = RU.length ? [RU] : [], this.AZ = RU.length, qU.b = 0
     }
   }
-  class ur {
+  class JU {
     post;
     href = "";
-    gN = null;
+    wT = null;
     given = 0;
     stopped = !1;
-    constructor(rr) {
-      this.post = rr
+    constructor(UU) {
+      this.post = UU
     }
-    take(Lr) {
+    take(oU) {
       if (!this.stopped) try {
-        this.answer(Lr)
-      } catch (tr) {
-        this.stop(tr instanceof RangeError ? `out of memory decoding ${this.href}: ${rr(tr)}` : `${this.href} did not decode: ${rr(tr)}`)
+        this.answer(oU)
+      } catch (yU) {
+        this.stop(yU instanceof RangeError ? `out of memory decoding ${this.href}: ${UU(yU)}` : `${this.href} did not decode: ${UU(yU)}`)
       }
     }
-    answer(rr) {
-      if (null === this.gN) {
-        const [Lr, tr] = rr;
-        return this.href = Lr, void(this.gN = new fr(tr))
+    answer(UU) {
+      if (null === this.wT) {
+        const [oU, yU] = UU;
+        return this.href = oU, void(this.wT = new OU(yU))
       }
-      if (null === rr) return void this.stop(`${this.href} ended before its module did`);
-      const Lr = this.gN;
-      Lr.push(rr);
+      if (null === UU) return void this.stop(`${this.href} ended before its module did`);
+      const oU = this.wT;
+      oU.push(UU);
       const {
-        output: tr,
-        decoded: pr
-      } = Lr;
-      if (null !== tr && pr > this.given) {
-        const rr = tr.slice(this.given, pr).buffer;
-        this.given = pr, this.post(rr, [rr])
+        output: yU,
+        decoded: qU
+      } = oU;
+      if (null !== yU && qU > this.given) {
+        const UU = yU.slice(this.given, qU).buffer;
+        this.given = qU, this.post(UU, [UU])
       }
-      Lr.done && this.stop(!0)
+      oU.done && this.stop(!0)
     }
-    stop(rr) {
-      this.stopped = !0, this.post(rr)
+    stop(UU) {
+      this.stopped = !0, this.post(UU)
     }
   }
-  const Hr = globalThis.WorkerGlobalScope;
-  if (void 0 !== Hr && globalThis instanceof Hr) {
-    const rr = globalThis,
-      Lr = new ur((function(Lr) {
-        let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        rr.postMessage(Lr, tr)
+  const GU = globalThis.WorkerGlobalScope;
+  if (void 0 !== GU && globalThis instanceof GU) {
+    const UU = globalThis,
+      oU = new JU((function(oU) {
+        let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        UU.postMessage(oU, yU)
       }));
-    rr.addEventListener("message", (rr => {
+    UU.addEventListener("message", (UU => {
       let {
-        data: tr
-      } = rr;
-      Lr.take(tr)
+        data: yU
+      } = UU;
+      oU.take(yU)
     }))
   }
 })();

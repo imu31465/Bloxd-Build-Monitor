@@ -1,436 +1,948 @@
-/*! For license information please see 31brog.178.d791288f.chunk.js.LICENSE.txt */
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  38170: (rr, Lr) => {
-    var tr = "anchor",
-      pr = [9875],
-      sr = "f13d",
-      Kr = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
-    Lr.c = {
+  9570: (UU, oU) => {
+    var yU = "trophy",
+      qU = [127942],
+      RU = "f091",
+      DU = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    oU.e = {
       prefix: "fas",
-      iconName: tr,
-      icon: [576, 512, pr, sr, Kr]
-    }, Lr.d = Lr.c
+      iconName: yU,
+      icon: [512, 512, qU, RU, DU]
+    }, oU.g = oU.e
   },
-  8210: (rr, Lr) => {
-    Object.defineProperty(Lr, "__esModule", {
-      value: !0
-    });
-    var tr = "bolt",
-      pr = [9889, "zap"],
-      sr = "f0e7",
-      Kr = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
-    Lr.definition = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [448, 512, pr, sr, Kr]
-    }, Lr.faBolt = Lr.definition, Lr.prefix = "fas", Lr.iconName = tr, Lr.width = 448, Lr.height = 512, Lr.ligatures = pr, Lr.unicode = sr, Lr.svgPathData = Kr, Lr.aliases = pr
-  },
-  8298: (rr, Lr) => {
-    var tr = "circle",
-      pr = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
-      sr = "f111",
-      Kr = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
-    Lr.c = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.d = Lr.c
-  },
-  38176: (rr, Lr) => {
-    var tr = "cloud",
-      pr = [9729],
-      sr = "f0c2",
-      Kr = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
-    Lr.b = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [576, 512, pr, sr, Kr]
-    }, Lr.c = Lr.b
-  },
-  38185: (rr, Lr) => {
-    var tr = "club",
-      pr = [9827],
-      sr = "f327",
-      Kr = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
-    Lr.e = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.f = Lr.e
-  },
-  38191: (rr, Lr) => {
-    var tr = "diamond",
-      pr = [9830],
-      sr = "f219",
-      Kr = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
-    Lr.c = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.d = Lr.c
-  },
-  8599: (rr, Lr) => {
-    var tr = "flag",
-      pr = [127988, 61725],
-      sr = "f024",
-      Kr = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
-    Lr.d = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [448, 512, pr, sr, Kr]
-    }, Lr.e = Lr.d
-  },
-  8721: (rr, Lr) => {
-    var tr = "heart",
-      pr = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
-      sr = "f004",
-      Kr = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
-    Lr.d = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.e = Lr.d
-  },
-  38200: (rr, Lr) => {
-    var tr = "hexagon",
-      pr = [11043],
-      sr = "f312",
-      Kr = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
-    Lr.e = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [576, 512, pr, sr, Kr]
-    }, Lr.g = Lr.e
-  },
-  8928: (rr, Lr) => {
-    var tr = "moon",
-      pr = [127769, 9214],
-      sr = "f186",
-      Kr = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
-    Lr.d = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.g = Lr.d
-  },
-  8069: (rr, Lr) => {
-    Object.defineProperty(Lr, "__esModule", {
-      value: !0
-    });
-    var tr = "plus",
-      pr = [10133, 61543, "add"],
-      sr = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
-    Lr.definition = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [448, 512, pr, "2b", sr]
-    }, Lr.faPlus = Lr.definition, Lr.prefix = "fas", Lr.iconName = tr, Lr.width = 448, Lr.height = 512, Lr.ligatures = pr, Lr.unicode = "2b", Lr.svgPathData = sr, Lr.aliases = pr
-  },
-  9181: (rr, Lr) => {
-    var tr = "snowflake",
-      pr = [10052, 10054],
-      sr = "f2dc",
-      Kr = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
-    Lr.b = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.f = Lr.b
-  },
-  38203: (rr, Lr) => {
-    var tr = "spade",
-      pr = [9824],
-      sr = "f2f4",
-      Kr = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
-    Lr.d = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.e = Lr.d
-  },
-  38210: (rr, Lr) => {
-    var tr = "square",
-      pr = [9632, 9723, 9724, 61590],
-      sr = "f0c8",
-      Kr = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
-    Lr.c = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [448, 512, pr, sr, Kr]
-    }, Lr.e = Lr.c
-  },
-  9208: (rr, Lr) => {
-    var tr = "star",
-      pr = [11088, 61446],
-      sr = "f005",
-      Kr = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
-    Lr.e = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [576, 512, pr, sr, Kr]
-    }, Lr.i = Lr.e
-  },
-  38213: (rr, Lr) => {
-    var tr = [9728],
-      pr = "f185",
-      sr = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
-    Lr.e = {
-      prefix: "fas",
-      iconName: "sun",
-      icon: [576, 512, tr, pr, sr]
-    }, Lr.i = Lr.e
-  },
-  38217: (rr, Lr) => {
-    var tr = "triangle",
-      pr = [9650],
-      sr = "f2ec",
-      Kr = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
-    Lr.d = {
-      prefix: "fas",
-      iconName: tr,
-      icon: [512, 512, pr, sr, Kr]
-    }, Lr.f = Lr.d
-  },
-  38769: (rr, Lr) => {
-    function tr(rr) {
-      if (rr && "object" === typeof rr) {
-        var Lr = rr.which || rr.keyCode || rr.charCode;
-        Lr && (rr = Lr)
-      }
-      if ("number" === typeof rr) return Cr[rr];
-      var tr, Kr = String(rr);
-      return (tr = pr[Kr.toLowerCase()]) ? tr : (tr = sr[Kr.toLowerCase()]) || (1 === Kr.length ? Kr.charCodeAt(0) : void 0)
+  42744: (UU, oU, yU) => {
+    UU.exports = RU;
+    var qU = yU(422);
+
+    function RU(UU, oU) {
+      if (!(this instanceof RU)) return new RU(UU, oU);
+      var yU = qU.create();
+      qU.add(yU, UU, oU), this.base = qU.min(qU.create(), UU, yU), this.vec = qU.clone(oU), this.max = qU.max(qU.create(), UU, yU), this.mag = qU.length(this.vec)
     }
-    tr.isEventKey = function(rr, Lr) {
-      if (rr && "object" === typeof rr) {
-        var tr = rr.which || rr.keyCode || rr.charCode;
-        if (null === tr || void 0 === tr) return !1;
-        if ("string" === typeof Lr) {
-          var Kr;
-          if (Kr = pr[Lr.toLowerCase()]) return Kr === tr;
-          if (Kr = sr[Lr.toLowerCase()]) return Kr === tr
-        } else if ("number" === typeof Lr) return Lr === tr;
-        return !1
-      }
-    };
-    var pr = (Lr = rr.exports = tr).code = Lr.codes = {
-        backspace: 8,
-        tab: 9,
-        enter: 13,
-        shift: 16,
-        ctrl: 17,
-        alt: 18,
-        "pause/break": 19,
-        "caps lock": 20,
-        esc: 27,
-        space: 32,
-        "page up": 33,
-        "page down": 34,
-        end: 35,
-        home: 36,
-        left: 37,
-        up: 38,
-        right: 39,
-        down: 40,
-        insert: 45,
-        delete: 46,
-        command: 91,
-        "left command": 91,
-        "right command": 93,
-        "numpad *": 106,
-        "numpad +": 107,
-        "numpad -": 109,
-        "numpad .": 110,
-        "numpad /": 111,
-        "num lock": 144,
-        "scroll lock": 145,
-        "my computer": 182,
-        "my calculator": 183,
-        ";": 186,
-        "=": 187,
-        ",": 188,
-        "-": 189,
-        ".": 190,
-        "/": 191,
-        "`": 192,
-        "[": 219,
-        "\\": 220,
-        "]": 221,
-        "'": 222
-      },
-      sr = Lr.aliases = {
-        windows: 91,
-        "\u21e7": 16,
-        "\u2325": 18,
-        "\u2303": 17,
-        "\u2318": 91,
-        ctl: 17,
-        control: 17,
-        option: 18,
-        pause: 19,
-        break: 19,
-        caps: 20,
-        return: 13,
-        escape: 27,
-        spc: 32,
-        spacebar: 32,
-        pgup: 33,
-        pgdn: 34,
-        ins: 45,
-        del: 46,
-        cmd: 91
-      };
-    for (Kr = 97; Kr < 123; Kr++) pr[String.fromCharCode(Kr)] = Kr - 32;
-    for (var Kr = 48; Kr < 58; Kr++) pr[Kr - 48] = Kr;
-    for (Kr = 1; Kr < 13; Kr++) pr["f" + Kr] = Kr + 111;
-    for (Kr = 0; Kr < 10; Kr++) pr["numpad " + Kr] = Kr + 96;
-    var Cr = Lr.names = Lr.title = {};
-    for (Kr in pr) Cr[pr[Kr]] = Kr;
-    for (var br in sr) pr[br] = sr[br]
+    var DU = RU.prototype;
+    DU.width = function() {
+      return this.vec[0]
+    }, DU.height = function() {
+      return this.vec[1]
+    }, DU.depth = function() {
+      return this.vec[2]
+    }, DU.x0 = function() {
+      return this.base[0]
+    }, DU.y0 = function() {
+      return this.base[1]
+    }, DU.z0 = function() {
+      return this.base[2]
+    }, DU.x1 = function() {
+      return this.max[0]
+    }, DU.y1 = function() {
+      return this.max[1]
+    }, DU.z1 = function() {
+      return this.max[2]
+    }, DU.translate = function(UU) {
+      return qU.add(this.max, this.max, UU), qU.add(this.base, this.base, UU), this
+    }, DU.setPosition = function(UU) {
+      return qU.add(this.max, UU, this.vec), qU.copy(this.base, UU), this
+    }, DU.expand = function(UU) {
+      var oU = qU.create(),
+        yU = qU.create();
+      return qU.max(oU, UU.max, this.max), qU.min(yU, UU.base, this.base), qU.subtract(oU, oU, yU), new RU(yU, oU)
+    }, DU.intersects = function(UU) {
+      return !(UU.base[0] > this.max[0]) && (!(UU.base[1] > this.max[1]) && (!(UU.base[2] > this.max[2]) && (!(UU.max[0] < this.base[0]) && (!(UU.max[1] < this.base[1]) && !(UU.max[2] < this.base[2])))))
+    }, DU.touches = function(UU) {
+      var oU = this.union(UU);
+      return null !== oU && (0 == oU.width() || 0 == oU.height() || 0 == oU.depth())
+    }, DU.union = function(UU) {
+      if (!this.intersects(UU)) return null;
+      var oU = Math.max(UU.base[0], this.base[0]),
+        yU = Math.max(UU.base[1], this.base[1]),
+        qU = Math.max(UU.base[2], this.base[2]);
+      return new RU([oU, yU, qU], [Math.min(UU.max[0], this.max[0]) - oU, Math.min(UU.max[1], this.max[1]) - yU, Math.min(UU.max[2], this.max[2]) - qU])
+    }
   },
-  38910: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr
+  42083: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => DU
     });
-    var pr = tr(72);
-    const sr = pr.useLayoutEffect;
-    const Kr = function(rr) {
-      var Lr = (0, pr.useRef)(rr);
-      return sr((function() {
-        Lr.current = rr
-      })), Lr
+    var qU = yU(3203);
+    let RU = null;
+
+    function DU(UU) {
+      return null !== RU && UU === RU
+    }
+
+    function VU() {
+      this.QUU = !1, this.stopPropagation = !1, this.AUU = !1, this.disabled = !1
+    }
+    class kU {
+      constructor(UU, oU) {
+        this.version = "0.7.0";
+        var yU = Object.assign({}, new VU, oU || {});
+        this.element = UU || document, this.QUU = !!yU.QUU, this.stopPropagation = !!yU.stopPropagation, this.AUU = !!yU.AUU, this.disabled = !!yU.disabled, this.filterEvents = (UU, oU) => !0, this.ignoreEvent = UU => !1, this.down = new qU.EventEmitter, this.up = new qU.EventEmitter, this.state = {}, this.HUU = {
+          dx: 0,
+          dy: 0,
+          JRU: 0,
+          GRU: 0,
+          YRU: 0
+        }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
+          lastX: 0,
+          lastY: 0,
+          currID: null
+        }, "loading" !== document.readyState ? ZU(this) : document.addEventListener("DOMContentLoaded", (UU => {
+          ZU(this)
+        }), {
+          once: !0
+        })
+      }
+      bind(UU) {
+        for (var oU = arguments.length, yU = new Array(oU > 1 ? oU - 1 : 0), qU = 1; qU < oU; qU++) yU[qU - 1] = arguments[qU];
+        yU.forEach((oU => {
+          var yU = this._keyBindmap[oU] || [];
+          yU.includes(UU) || (yU.push(UU), this._keyBindmap[oU] = yU)
+        })), this.state[UU] = !!this.state[UU], this.pressCount[UU] = this.pressCount[UU] || 0, this.releaseCount[UU] = this.releaseCount[UU] || 0
+      }
+      unbind(UU) {
+        for (var oU in this._keyBindmap) {
+          var yU = this._keyBindmap[oU],
+            qU = yU.indexOf(UU);
+          qU > -1 && yU.splice(qU, 1)
+        }
+      }
+      getBindings() {
+        var UU = {};
+        for (var oU in this._keyBindmap) {
+          this._keyBindmap[oU].forEach((yU => {
+            UU[yU] = UU[yU] || [], UU[yU].push(oU)
+          }))
+        }
+        return UU
+      }
+      NT() {
+        MU(this.HUU), MU(this.pressCount), MU(this.releaseCount)
+      }
+    }
+
+    function MU(UU) {
+      for (var oU in UU) UU[oU] = 0
+    }
+
+    function ZU(UU) {
+      window.addEventListener("keydown", CU.bind(null, UU, !0), !1), window.addEventListener("keyup", CU.bind(null, UU, !1), !1);
+      var oU = {
+        passive: !0
+      };
+      UU.element.addEventListener("touchstart", PU.bind(void 0, UU), {
+        passive: !1
+      }), UU.element.addEventListener("touchend", mU.bind(void 0, UU), oU), UU.element.addEventListener("mousedown", wU.bind(null, UU, !0), oU), window.document.addEventListener("mouseup", wU.bind(null, UU, !1), oU), UU.element.addEventListener("touchmove", KU.bind(null, UU), oU), UU.element.addEventListener("mousemove", KU.bind(null, UU), oU), window.PointerEvent, UU.element.addEventListener("wheel", FU.bind(null, UU), oU), UU.element.addEventListener("contextmenu", eU.bind(null, UU), !1), window.addEventListener("blur", rU.bind(null, UU), !1)
+    }
+    var nU = 0,
+      TU = 0,
+      hU = null;
+
+    function PU(UU, oU) {
+      oU.preventDefault(), pU(oU)
+    }
+
+    function pU(UU) {
+      let oU = !1;
+      for (let yU = 0; yU < UU.touches.length; ++yU)
+        if (UU.touches[yU].identifier === hU) {
+          oU = !0;
+          break
+        } if (!oU) {
+        const oU = UU.changedTouches[0];
+        nU = oU.clientX, TU = oU.clientY, hU = oU.identifier
+      }
+    }
+
+    function mU(UU, oU) {
+      for (var yU = oU.changedTouches, qU = 0; qU < yU.length; ++qU) yU[qU].identifier === hU && (hU = null)
+    }
+
+    function CU(UU, oU, yU) {
+      if (!UU.ignoreEvent(yU)) try {
+        aU(UU, yU), oU && yU.isTrusted && !yU.repeat && UU._keyStates[yU.code] && OU(UU, yU.code)
+      } finally {
+        JU(yU.code, oU, UU, yU)
+      }
+    }
+
+    function wU(UU, oU, yU) {
+      if (!UU.ignoreEvent(yU)) try {
+        aU(UU, yU)
+      } finally {
+        ! function(UU, oU, yU) {
+          if ("pointerId" in yU)
+            if (oU) {
+              if (null !== UU._touches.currID) return;
+              UU._touches.currID = yU.pointerId
+            } else {
+              if (UU._touches.currID !== yU.pointerId) return;
+              UU._touches.currID = null
+            } var qU = "button" in yU ? yU.button + 1 : 1;
+          JU("Mouse" + qU, oU, UU, yU)
+        }(UU, oU, yU)
+      }
+    }
+
+    function KU(UU, oU) {
+      var yU = oU.movementX || oU.mozMovementX || 0,
+        qU = oU.movementY || oU.mozMovementY || 0;
+      if (oU.touches && 0 === (yU | qU)) {
+        var RU = function(UU) {
+          pU(UU);
+          for (let oU = 0; oU < UU.changedTouches.length; ++oU)
+            if (UU.changedTouches[oU].identifier == hU) {
+              const yU = UU.changedTouches[oU],
+                qU = [yU.clientX - nU, yU.clientY - TU];
+              return nU = yU.clientX, TU = yU.clientY, qU
+            } return console.error(`Did not find touch id ${hU}`), [0, 0]
+        }(oU);
+        yU = RU[0], qU = RU[1]
+      }
+      UU.HUU.dx += yU, UU.HUU.dy += qU
+    }
+
+    function FU(UU, oU) {
+      aU(UU, oU);
+      var yU = 1;
+      switch (oU.deltaMode) {
+        case 0:
+          yU = 1;
+          break;
+        case 1:
+          yU = 12;
+          break;
+        case 2:
+          yU = UU.element.clientHeight || window.innerHeight
+      }
+      UU.HUU.JRU += (oU.deltaX || 0) * yU, UU.HUU.GRU += (oU.deltaY || 0) * yU, UU.HUU.YRU += (oU.deltaZ || 0) * yU
+    }
+
+    function eU(UU, oU) {
+      if (!UU.AUU) return oU.preventDefault(), !1
+    }
+    var lU = {
+      AltLeft: "altKey",
+      AltRight: "altKey",
+      ControlLeft: "ctrlKey",
+      ControlRight: "ctrlKey",
+      ShiftLeft: "shiftKey",
+      ShiftRight: "shiftKey",
+      MetaLeft: "metaKey",
+      MetaRight: "metaKey"
     };
-    var Cr = function(rr) {
-      var Lr = Kr(rr);
-      (0, pr.useEffect)((function() {
-        var rr = function(rr) {
-          var tr;
-          if (null != Lr.current && (tr = Lr.current(rr)), rr.defaultPrevented && (rr.returnValue = ""), "string" === typeof tr) return rr.returnValue = tr, tr
-        };
-        return window.addEventListener("beforeunload", rr),
-          function() {
-            window.removeEventListener("beforeunload", rr)
+
+    function sU(UU, oU) {
+      return !!UU[lU[oU]] || ("AltRight" === oU || "ControlLeft" === oU) && "function" === typeof UU.getModifierState && !0 === UU.getModifierState("AltGraph")
+    }
+
+    function rU(UU, oU) {
+      for (var yU in UU._modifiersHeldThroughBlur = {}, lU) UU._keyStates[yU] && (UU._modifiersHeldThroughBlur[yU] = !0);
+      oU && oU.isTrusted && function() {
+        try {
+          return window.self !== window.top
+        } catch (UU) {
+          return !0
+        }
+      }() && (clearTimeout(UU._blurRelease), UU._blurRelease = setTimeout((function() {
+        if (!document.hasFocus())
+          for (var oU in UU._modifiersHeldThroughBlur = {}, UU._keyStates) UU._keyStates[oU] && !/^Mouse\d/.test(oU) && OU(UU, oU)
+      }), 0))
+    }
+
+    function aU(UU, oU) {
+      var yU = UU._modifiersHeldThroughBlur;
+      if (yU && oU.isTrusted && document.hasFocus())
+        for (var qU in yU) delete yU[qU], UU._keyStates[qU] && qU !== oU.code && (sU(oU, qU) || OU(UU, qU))
+    }
+
+    function OU(UU, oU) {
+      const yU = {
+          code: oU,
+          preventDefault: () => {},
+          stopPropagation: () => {}
+        },
+        qU = RU;
+      RU = yU;
+      try {
+        JU(oU, !1, UU, yU)
+      } finally {
+        RU = qU
+      }
+    }
+
+    function JU(UU, oU, yU, qU) {
+      var RU = yU._keyBindmap[UU];
+      RU && (GU(yU._keyStates[UU], oU) && (yU._keyStates[UU] = oU, RU.forEach((UU => {
+        (!yU.filterEvents || yU.filterEvents(qU, UU)) && function(UU, oU, yU, qU) {
+          var RU = oU ? yU.pressCount : yU.releaseCount;
+          RU[UU] = (RU[UU] || 0) + 1;
+          var DU = yU._bindPressCount[UU] || 0;
+          (DU += oU ? 1 : -1) < 0 && (DU = 0);
+          yU._bindPressCount[UU] = DU;
+          var VU = yU.state[UU];
+          if (GU(VU, DU)) {
+            yU.state[UU] = DU > 0;
+            var kU = oU ? yU.down : yU.up;
+            yU.disabled || kU.emit(UU, qU)
           }
-      }), [])
+        }(UU, oU, yU, qU)
+      }))), "button" in qU || (yU.QUU && !qU.defaultPrevented && qU.preventDefault(), yU.stopPropagation && qU.stopPropagation()))
+    }
+
+    function GU(UU, oU) {
+      return UU ? !oU : oU
     }
   },
-  38828: rr => {
-    var Lr, tr = "undefined" !== typeof window ? window.navigator.userAgent : "",
-      pr = /OS X/.test(tr),
-      sr = /Opera/.test(tr),
-      Kr = !/like Gecko/.test(tr) && !sr,
-      Cr = rr.exports = {
-        0: pr ? "<menu>" : "<UNK>",
-        1: "<mouse 1>",
-        2: "<mouse 2>",
-        3: "<break>",
-        4: "<mouse 3>",
-        5: "<mouse 4>",
-        6: "<mouse 5>",
-        8: "<backspace>",
-        9: "<tab>",
-        12: "<clear>",
-        13: "<enter>",
-        16: "<shift>",
-        17: "<control>",
-        18: "<alt>",
-        19: "<pause>",
-        20: "<caps-lock>",
-        21: "<ime-hangul>",
-        23: "<ime-junja>",
-        24: "<ime-final>",
-        25: "<ime-kanji>",
-        27: "<escape>",
-        28: "<ime-convert>",
-        29: "<ime-nonconvert>",
-        30: "<ime-accept>",
-        31: "<ime-mode-change>",
-        32: "<space>",
-        33: "<page-up>",
-        34: "<page-down>",
-        35: "<end>",
-        36: "<home>",
-        37: "<left>",
-        38: "<up>",
-        39: "<right>",
-        40: "<down>",
-        41: "<select>",
-        42: "<print>",
-        43: "<execute>",
-        44: "<snapshot>",
-        45: "<insert>",
-        46: "<delete>",
-        47: "<help>",
-        91: "<meta>",
-        92: "<meta>",
-        93: pr ? "<meta>" : "<menu>",
-        95: "<sleep>",
-        106: "<num-*>",
-        107: "<num-+>",
-        108: "<num-enter>",
-        109: "<num--\x3e",
-        110: "<num-.>",
-        111: "<num-/>",
-        144: "<num-lock>",
-        145: "<scroll-lock>",
-        160: "<shift-left>",
-        161: "<shift-right>",
-        162: "<control-left>",
-        163: "<control-right>",
-        164: "<alt-left>",
-        165: "<alt-right>",
-        166: "<browser-back>",
-        167: "<browser-forward>",
-        168: "<browser-refresh>",
-        169: "<browser-stop>",
-        170: "<browser-search>",
-        171: "<browser-favorites>",
-        172: "<browser-home>",
-        173: pr && Kr ? "-" : "<volume-mute>",
-        174: "<volume-down>",
-        175: "<volume-up>",
-        176: "<next-track>",
-        177: "<prev-track>",
-        178: "<stop>",
-        179: "<play-pause>",
-        180: "<launch-mail>",
-        181: "<launch-media-select>",
-        182: "<launch-app 1>",
-        183: "<launch-app 2>",
-        186: ";",
-        187: "=",
-        188: ",",
-        189: "-",
-        190: ".",
-        191: "/",
-        192: "`",
-        219: "[",
-        220: "\\",
-        221: "]",
-        222: "'",
-        223: "<meta>",
-        224: "<meta>",
-        226: "<alt-gr>",
-        229: "<ime-process>",
-        231: sr ? "`" : "<unicode>",
-        246: "<attention>",
-        247: "<crsel>",
-        248: "<exsel>",
-        249: "<erase-eof>",
-        250: "<play>",
-        251: "<zoom>",
-        252: "<no-name>",
-        253: "<pa-1>",
-        254: "<clear>"
-      };
-    for (Lr = 58; Lr < 65; ++Lr) Cr[Lr] = String.fromCharCode(Lr);
-    for (Lr = 48; Lr < 58; ++Lr) Cr[Lr] = Lr - 48 + "";
-    for (Lr = 65; Lr < 91; ++Lr) Cr[Lr] = String.fromCharCode(Lr);
-    for (Lr = 96; Lr < 106; ++Lr) Cr[Lr] = "<num-" + (Lr - 96) + ">";
-    for (Lr = 112; Lr < 136; ++Lr) Cr[Lr] = "F" + (Lr - 111)
+  42735: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => qU
+    });
+    class qU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.v_ = !1, this.L_ = !1, this.yw = 30, this.J_ = 0, this.B_ = 100, this.Cw = !1, this.fullscreen = !1, this.YF = function(UU) {}, this.j_ = function(UU, oU, yU) {}, this.tT = function() {}, this.mF = function() {}, this.S_ = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(UU) {}, this._data = new RU(oU),
+          function(UU) {
+            if ("loading" === document.readyState) {
+              var oU = () => {
+                document.removeEventListener("readystatechange", oU), UU()
+              };
+              document.addEventListener("readystatechange", oU)
+            } else setTimeout(UU, 0)
+          }((() => {
+            ! function(UU) {
+              var oU = UU._data,
+                yU = oU.nowObject.now();
+              oU.lastTickStarted = yU, oU.lastFrameStarted = yU, oU.lastRenderStarted = yU, oU.frameCB = () => function(UU) {
+                var oU = UU._data;
+                requestAnimationFrame(oU.frameCB), kU(UU);
+                var yU = oU.nowObject.now(),
+                  qU = yU - oU.lastFrameStarted;
+                if (oU.lastFrameStarted = yU, UU.J_ > 0) {
+                  oU.renderAccum += qU;
+                  var RU = 1e3 / UU.J_;
+                  if (oU.renderAccum < RU) return;
+                  oU.renderAccum -= RU, oU.renderAccum > RU && (oU.renderAccum = RU)
+                }
+                var DU = yU - oU.lastRenderStarted;
+                oU.lastRenderStarted = yU;
+                var VU = 1e3 / UU.yw,
+                  MU = (yU - oU.lastTickStarted) / VU;
+                MU < 0 && (MU = 0);
+                UU.j_(DU, MU, VU), setTimeout(kU, 0, UU, !0)
+              }(UU), oU.intervalCB = () => kU(UU), requestAnimationFrame(oU.frameCB), oU.pollTime > 0 && (oU.intervalID = setInterval(oU.intervalCB, Math.max(oU.pollTime, 1e3 / UU.yw / 2)))
+            }(this),
+            function(UU, oU) {
+              if (!oU) return;
+              var yU = !1,
+                qU = !1,
+                RU = UU => {
+                  if (!!UU !== (yU = oU === document.pointerLockElement))
+                    if (UU) {
+                      var qU = oU.requestPointerLock();
+                      qU && qU.catch && qU.catch((UU => {}))
+                    } else document.exitPointerLock()
+                },
+                DU = UU => {
+                  !!UU !== (qU = oU === document.fullscreenElement) && (UU ? oU.requestFullscreen ? oU.requestFullscreen() : oU.webkitRequestFullscreen && oU.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                };
+              document.addEventListener("pointerlockchange", (qU => {
+                yU = oU === document.pointerLockElement, UU.S_(yU)
+              })), document.addEventListener("fullscreenchange", (yU => {
+                qU = oU === document.fullscreenElement, UU.onFullscreenChanged(qU)
+              })), document.addEventListener("pointerlockerror", (qU => {
+                yU = oU === document.pointerLockElement, UU.onPointerLockError(qU)
+              })), Object.defineProperty(UU, "Cw", {
+                get: () => yU,
+                set: RU
+              }), Object.defineProperty(UU, "fullscreen", {
+                get: () => qU,
+                set: DU
+              }), oU.addEventListener("click", (oU => {
+                UU.v_ && RU(!0), UU.L_ && DU(!0)
+              }));
+              var VU = () => UU.mF();
+              if (window.ResizeObserver) {
+                new ResizeObserver(VU).observe(oU)
+              } else window.addEventListener("resize", VU)
+            }(this, UU), this.tT()
+          }))
+      }
+    }
+
+    function RU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = UU, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    }
+    var DU = 3,
+      VU = 20;
+
+    function kU(UU) {
+      for (var oU = UU._data, yU = 1e3 / UU.yw, qU = oU.nowObject.now() + VU, RU = 0; oU.nowObject.now() >= oU.lastTickStarted + yU && oU.nowObject.now() < qU && ++RU <= DU;) UU.YF(yU), oU.lastTickStarted += yU;
+      var kU = 5 * (yU + 5),
+        MU = oU.nowObject.now();
+      if (MU - oU.lastTickStarted > kU)
+        for (; MU >= oU.lastTickStarted + yU;) oU.lastTickStarted += yU
+    }
+  },
+  41985: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU, RU) {
+      var DU = {};
+      return Object.keys(qU).forEach((function(UU) {
+        DU[UU] = qU[UU]
+      })), DU.enumerable = !!DU.enumerable, DU.configurable = !!DU.configurable, ("value" in DU || DU.initializer) && (DU.writable = !0), DU = yU.slice().reverse().reduce((function(yU, qU) {
+        return qU(UU, oU, yU) || yU
+      }), DU), RU && void 0 !== DU.initializer && (DU.value = DU.initializer ? DU.initializer.call(RU) : void 0, DU.initializer = void 0), void 0 === DU.initializer && (Object.defineProperty(UU, oU, DU), DU = null), DU
+    }
+    yU.d(oU, {
+      b: () => qU
+    })
+  },
+  41977: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU) {
+      yU && Object.defineProperty(UU, oU, {
+        enumerable: yU.enumerable,
+        configurable: yU.configurable,
+        writable: yU.writable,
+        value: yU.initializer ? yU.initializer.call(qU) : void 0
+      })
+    }
+    yU.d(oU, {
+      d: () => qU
+    })
+  },
+  41678: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => DU
+    });
+    var qU = yU(41680);
+    const RU = (UU, oU, yU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : yU && "object" === typeof UU ? {
+      ...UU
+    } : null : UU.clone(oU) : null;
+    class DU {
+      static DeepCopy(UU, oU, yU, DU) {
+        let VU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const kU = function(UU) {
+          const oU = [];
+          do {
+            const yU = Object.getOwnPropertyNames(UU);
+            for (const UU of yU) - 1 === oU.indexOf(UU) && oU.push(UU)
+          } while (UU = Object.getPrototypeOf(UU));
+          return oU
+        }(UU);
+        for (const ZU of kU) {
+          if ("_" === ZU[0] && (!DU || -1 === DU.indexOf(ZU))) continue;
+          if (ZU.endsWith("Observable")) continue;
+          if (yU && -1 !== yU.indexOf(ZU)) continue;
+          const kU = UU[ZU],
+            nU = typeof kU;
+          if ("function" !== nU) try {
+            if ("object" === nU)
+              if (kU instanceof Uint8Array) oU[ZU] = Uint8Array.from(kU);
+              else if (kU instanceof Array) {
+              if (oU[ZU] = [], kU.length > 0)
+                if ("object" == typeof kU[0])
+                  for (let UU = 0; UU < kU.length; UU++) {
+                    const yU = RU(kU[UU], oU, VU); - 1 === oU[ZU].indexOf(yU) && oU[ZU].push(yU)
+                  } else oU[ZU] = kU.slice(0)
+            } else oU[ZU] = RU(kU, oU, VU);
+            else oU[ZU] = kU
+          } catch (MU) {
+            qU.d.Warn(MU.message)
+          }
+        }
+      }
+    }
+  },
+  41710: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => RU,
+      e: () => DU,
+      h: () => VU,
+      i: () => kU
+    });
+    var qU = yU(40088);
+    class RU {
+      constructor(UU, oU, yU) {
+        this.gradient = UU, this.color1 = oU, this.color2 = yU
+      }
+      getColorToRef(UU) {
+        this.color2 ? qU.e.LerpToRef(this.color1, this.color2, Math.random(), UU) : UU.Av(this.color1)
+      }
+    }
+    class DU {
+      constructor(UU, oU) {
+        this.gradient = UU, this.color = oU
+      }
+    }
+    class VU {
+      constructor(UU, oU, yU) {
+        this.gradient = UU, this.factor1 = oU, this.factor2 = yU
+      }
+      getFactor() {
+        return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
+      }
+    }
+    class kU {
+      static GetCurrentGradient(UU, oU, yU) {
+        if (oU[0].gradient > UU) return void yU(oU[0], oU[0], 1);
+        for (let RU = 0; RU < oU.length - 1; RU++) {
+          const qU = oU[RU],
+            DU = oU[RU + 1];
+          if (UU >= qU.gradient && UU <= DU.gradient) {
+            return void yU(qU, DU, (UU - qU.gradient) / (DU.gradient - qU.gradient))
+          }
+        }
+        const qU = oU.length - 1;
+        yU(oU[qU], oU[qU], 1)
+      }
+    }
+  },
+  41680: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
+    });
+    class qU {
+      static _CheckLimit(UU, oU) {
+        let yU = qU._LogLimitOutputs[UU];
+        return yU ? yU.current++ : (yU = {
+          limit: oU,
+          current: 1
+        }, qU._LogLimitOutputs[UU] = yU), yU.current <= yU.limit
+      }
+      static _GenerateLimitMessage(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const yU = qU._LogLimitOutputs[UU];
+        if (!yU || !qU.MessageLimitReached) return;
+        const RU = this._Levels[oU];
+        yU.current === yU.limit && qU[RU.name](qU.MessageLimitReached.replace(/%LIMIT%/g, "" + yU.limit).replace(/%TYPE%/g, RU.name ?? ""))
+      }
+      static _AddLogEntry(UU) {
+        qU._LogCache = UU + qU._LogCache, qU.OnNewCacheEntry && qU.OnNewCacheEntry(UU)
+      }
+      static _FormatMessage(UU) {
+        const oU = UU => UU < 10 ? "0" + UU : "" + UU,
+          yU = new Date;
+        return "[" + oU(yU.getHours()) + ":" + oU(yU.getMinutes()) + ":" + oU(yU.getSeconds()) + "]: " + UU
+      }
+      static _LogDisabled(UU, oU) {}
+      static _LogEnabled() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 ? arguments[1] : void 0,
+          yU = arguments.length > 2 ? arguments[2] : void 0;
+        const RU = Array.isArray(oU) ? oU[0] : oU;
+        if (void 0 !== yU && !qU._CheckLimit(RU, yU)) return;
+        const DU = qU._FormatMessage(RU),
+          VU = this._Levels[UU],
+          kU = Array.isArray(oU) ? oU.slice(1) : [];
+        VU.logFunc && VU.logFunc("BJS - " + DU, ...kU);
+        const MU = `<div style='color:${VU.color}'>${DU}</div><br>`;
+        qU._AddLogEntry(MU), qU._GenerateLimitMessage(RU, UU)
+      }
+      static get LogCache() {
+        return qU._LogCache
+      }
+      static ClearLogCache() {
+        qU._LogCache = "", qU._LogLimitOutputs = {}, qU.errorsCount = 0
+      }
+      static set LogLevels(UU) {
+        qU.Log = qU._LogDisabled, qU.Warn = qU._LogDisabled, qU.Error = qU._LogDisabled;
+        const oU = [qU.MessageLogLevel, qU.WarningLogLevel, qU.ErrorLogLevel];
+        for (const yU of oU)
+          if ((UU & yU) === yU) {
+            const UU = this._Levels[yU];
+            qU[UU.name] = qU._LogEnabled.bind(qU, yU)
+          }
+      }
+    }
+    qU.NoneLogLevel = 0, qU.MessageLogLevel = 1, qU.WarningLogLevel = 2, qU.ErrorLogLevel = 4, qU.AllLogLevel = 7, qU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", qU._LogCache = "", qU._LogLimitOutputs = {}, qU._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], qU.errorsCount = 0, qU.Log = qU._LogEnabled.bind(qU, qU.MessageLogLevel), qU.Warn = qU._LogEnabled.bind(qU, qU.WarningLogLevel), qU.Error = qU._LogEnabled.bind(qU, qU.ErrorLogLevel)
+  },
+  41715: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(41678);
+    class VU {
+      constructor() {
+        this.direction1 = new qU.q(0, 1, 0), this.direction2 = new qU.q(0, 1, 0), this.minEmitBox = new qU.q(-.5, -.5, -.5), this.maxEmitBox = new qU.q(.5, .5, .5)
+      }
+      startDirectionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.direction1.x, this.direction2.x),
+          kU = (0, RU.RandomRange)(this.direction1.y, this.direction2.y),
+          MU = (0, RU.RandomRange)(this.direction1.z, this.direction2.z);
+        if (DU) return oU.x = VU, oU.y = kU, void(oU.z = MU);
+        qU.q.TransformNormalFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      startPositionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          kU = (0, RU.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          MU = (0, RU.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (DU) return oU.x = VU, oU.y = kU, void(oU.z = MU);
+        qU.q.TransformCoordinatesFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      clone() {
+        const UU = new VU;
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2), UU.setVector3("minEmitBox", this.minEmitBox), UU.setVector3("maxEmitBox", this.maxEmitBox)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("direction1", 3), UU.addUniform("direction2", 3), UU.addUniform("minEmitBox", 3), UU.addUniform("maxEmitBox", 3)
+      }
+      getEffectDefines() {
+        return "#define BOXEMITTER"
+      }
+      getClassName() {
+        return "BoxParticleEmitter"
+      }
+      serialize() {
+        const UU = {};
+        return UU.type = this.getClassName(), UU.direction1 = this.direction1.LVU(), UU.direction2 = this.direction2.LVU(), UU.minEmitBox = this.minEmitBox.LVU(), UU.maxEmitBox = this.maxEmitBox.LVU(), UU
+      }
+      parse(UU) {
+        qU.q.FromArrayToRef(UU.direction1, 0, this.direction1), qU.q.FromArrayToRef(UU.direction2, 0, this.direction2), qU.q.FromArrayToRef(UU.minEmitBox, 0, this.minEmitBox), qU.q.FromArrayToRef(UU.maxEmitBox, 0, this.maxEmitBox)
+      }
+    }
+  },
+  41669: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => VU
+    });
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(41678);
+    class VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = UU, this.height = oU, this.radiusRange = yU, this.directionRandomizer = RU, this._tempVector = qU.q.Zero()
+      }
+      startDirectionFunction(UU, oU, yU, DU, VU) {
+        yU.position.subtractToRef(UU.getTranslation(), this._tempVector), this._tempVector.normalize(), qU.q.TransformNormalToRef(this._tempVector, VU, this._tempVector);
+        const kU = (0, RU.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let MU = Math.atan2(this._tempVector.x, this._tempVector.z);
+        MU += (0, RU.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = kU, this._tempVector.x = Math.sin(MU), this._tempVector.z = Math.cos(MU), this._tempVector.normalize(), DU ? oU.Av(this._tempVector) : qU.q.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, UU, oU)
+      }
+      startPositionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(-this.height / 2, this.height / 2),
+          kU = (0, RU.RandomRange)(0, 2 * Math.PI),
+          MU = (0, RU.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          ZU = Math.sqrt(MU) * this.radius,
+          nU = ZU * Math.cos(kU),
+          TU = ZU * Math.sin(kU);
+        DU ? oU.KqU(nU, VU, TU) : qU.q.TransformCoordinatesFromFloatsToRef(nU, VU, TU, UU, oU)
+      }
+      clone() {
+        const UU = new VU(this.radius, this.directionRandomizer);
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setFloat("directionRandomizer", this.directionRandomizer)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("directionRandomizer", 1)
+      }
+      getEffectDefines() {
+        return "#define CYLINDEREMITTER"
+      }
+      getClassName() {
+        return "CylinderParticleEmitter"
+      }
+      serialize() {
+        const UU = {};
+        return UU.type = this.getClassName(), UU.radius = this.radius, UU.height = this.height, UU.radiusRange = this.radiusRange, UU.directionRandomizer = this.directionRandomizer, UU
+      }
+      parse(UU) {
+        this.radius = UU.radius, this.height = UU.height, this.radiusRange = UU.radiusRange, this.directionRandomizer = UU.directionRandomizer
+      }
+    }
+    class kU extends VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new qU.q(0, 1, 0),
+          DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new qU.q(0, 1, 0);
+        super(UU, oU, yU), this.direction1 = RU, this.direction2 = DU
+      }
+      startDirectionFunction(UU, oU, yU, DU) {
+        const VU = (0, RU.RandomRange)(this.direction1.x, this.direction2.x),
+          kU = (0, RU.RandomRange)(this.direction1.y, this.direction2.y),
+          MU = (0, RU.RandomRange)(this.direction1.z, this.direction2.z);
+        DU ? oU.KqU(VU, kU, MU) : qU.q.TransformNormalFromFloatsToRef(VU, kU, MU, UU, oU)
+      }
+      clone() {
+        const UU = new kU(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return DU.e.DeepCopy(this, UU), UU
+      }
+      applyToShader(UU) {
+        UU.setFloat("radius", this.radius), UU.setFloat("height", this.height), UU.setFloat("radiusRange", this.radiusRange), UU.setVector3("direction1", this.direction1), UU.setVector3("direction2", this.direction2)
+      }
+      buildUniformLayout(UU) {
+        UU.addUniform("radius", 1), UU.addUniform("height", 1), UU.addUniform("radiusRange", 1), UU.addUniform("direction1", 3), UU.addUniform("direction2", 3)
+      }
+      getEffectDefines() {
+        return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
+      }
+      getClassName() {
+        return "CylinderDirectedParticleEmitter"
+      }
+      serialize() {
+        const UU = super.serialize();
+        return UU.direction1 = this.direction1.LVU(), UU.direction2 = this.direction2.LVU(), UU
+      }
+      parse(UU) {
+        super.parse(UU), qU.q.FromArrayToRef(UU.direction1, 0, this.direction1), qU.q.FromArrayToRef(UU.direction2, 0, this.direction2)
+      }
+    }
+  },
+  41799: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => TU
+    });
+    const qU = .5 * (Math.sqrt(3) - 1),
+      RU = (3 - Math.sqrt(3)) / 6,
+      DU = 1 / 3,
+      VU = 1 / 6,
+      kU = (Math.sqrt(5) - 1) / 4,
+      MU = (5 - Math.sqrt(5)) / 20,
+      ZU = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      nU = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const TU = class {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const oU = "function" == typeof UU ? UU : function(UU) {
+          let oU = 0,
+            yU = 0,
+            qU = 0,
+            RU = 1;
+          const DU = function() {
+            let UU = 4022871197;
+            return function(oU) {
+              oU = oU.toString();
+              for (let yU = 0; yU < oU.length; yU++) {
+                UU += oU.charCodeAt(yU);
+                let qU = .02519603282416938 * UU;
+                UU = qU >>> 0, qU -= UU, qU *= UU, UU = qU >>> 0, qU -= UU, UU += 4294967296 * qU
+              }
+              return 2.3283064365386963e-10 * (UU >>> 0)
+            }
+          }();
+          oU = DU(" "), yU = DU(" "), qU = DU(" "), oU -= DU(UU), oU < 0 && (oU += 1);
+          yU -= DU(UU), yU < 0 && (yU += 1);
+          qU -= DU(UU), qU < 0 && (qU += 1);
+          return function() {
+            const UU = 2091639 * oU + 2.3283064365386963e-10 * RU;
+            return oU = yU, yU = qU, qU = UU - (RU = 0 | UU)
+          }
+        }(UU);
+        this.p = function(UU) {
+          const oU = new Uint8Array(256);
+          for (let yU = 0; yU < 256; yU++) oU[yU] = yU;
+          for (let yU = 0; yU < 255; yU++) {
+            const qU = yU + ~~(UU() * (256 - yU)),
+              RU = oU[yU];
+            oU[yU] = oU[qU], oU[qU] = RU
+          }
+          return oU
+        }(oU), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let yU = 0; yU < 512; yU++) this.perm[yU] = this.p[255 & yU], this.permMod12[yU] = this.perm[yU] % 12
+      }
+      noise2D(UU, oU) {
+        const yU = this.permMod12,
+          DU = this.perm;
+        let VU = 0,
+          kU = 0,
+          MU = 0;
+        const nU = (UU + oU) * qU,
+          TU = Math.floor(UU + nU),
+          hU = Math.floor(oU + nU),
+          PU = (TU + hU) * RU,
+          pU = UU - (TU - PU),
+          mU = oU - (hU - PU);
+        let CU, wU;
+        pU > mU ? (CU = 1, wU = 0) : (CU = 0, wU = 1);
+        const KU = pU - CU + RU,
+          FU = mU - wU + RU,
+          eU = pU - 1 + 2 * RU,
+          lU = mU - 1 + 2 * RU,
+          sU = 255 & TU,
+          rU = 255 & hU;
+        let aU = .5 - pU * pU - mU * mU;
+        if (aU >= 0) {
+          const UU = 3 * yU[sU + DU[rU]];
+          aU *= aU, VU = aU * aU * (ZU[UU] * pU + ZU[UU + 1] * mU)
+        }
+        let OU = .5 - KU * KU - FU * FU;
+        if (OU >= 0) {
+          const UU = 3 * yU[sU + CU + DU[rU + wU]];
+          OU *= OU, kU = OU * OU * (ZU[UU] * KU + ZU[UU + 1] * FU)
+        }
+        let JU = .5 - eU * eU - lU * lU;
+        if (JU >= 0) {
+          const UU = 3 * yU[sU + 1 + DU[rU + 1]];
+          JU *= JU, MU = JU * JU * (ZU[UU] * eU + ZU[UU + 1] * lU)
+        }
+        return 70 * (VU + kU + MU)
+      }
+      noise3D(UU, oU, yU) {
+        const qU = this.permMod12,
+          RU = this.perm;
+        let kU, MU, nU, TU;
+        const hU = (UU + oU + yU) * DU,
+          PU = Math.floor(UU + hU),
+          pU = Math.floor(oU + hU),
+          mU = Math.floor(yU + hU),
+          CU = (PU + pU + mU) * VU,
+          wU = UU - (PU - CU),
+          KU = oU - (pU - CU),
+          FU = yU - (mU - CU);
+        let eU, lU, sU, rU, aU, OU;
+        wU >= KU ? KU >= FU ? (eU = 1, lU = 0, sU = 0, rU = 1, aU = 1, OU = 0) : wU >= FU ? (eU = 1, lU = 0, sU = 0, rU = 1, aU = 0, OU = 1) : (eU = 0, lU = 0, sU = 1, rU = 1, aU = 0, OU = 1) : KU < FU ? (eU = 0, lU = 0, sU = 1, rU = 0, aU = 1, OU = 1) : wU < FU ? (eU = 0, lU = 1, sU = 0, rU = 0, aU = 1, OU = 1) : (eU = 0, lU = 1, sU = 0, rU = 1, aU = 1, OU = 0);
+        const JU = wU - eU + VU,
+          GU = KU - lU + VU,
+          YU = FU - sU + VU,
+          QU = wU - rU + 2 * VU,
+          AU = KU - aU + 2 * VU,
+          HU = FU - OU + 2 * VU,
+          bU = wU - 1 + .5,
+          xU = KU - 1 + .5,
+          NU = FU - 1 + .5,
+          zU = 255 & PU,
+          vU = 255 & pU,
+          tU = 255 & mU;
+        let gU = .6 - wU * wU - KU * KU - FU * FU;
+        if (gU < 0) kU = 0;
+        else {
+          const UU = 3 * qU[zU + RU[vU + RU[tU]]];
+          gU *= gU, kU = gU * gU * (ZU[UU] * wU + ZU[UU + 1] * KU + ZU[UU + 2] * FU)
+        }
+        let LU = .6 - JU * JU - GU * GU - YU * YU;
+        if (LU < 0) MU = 0;
+        else {
+          const UU = 3 * qU[zU + eU + RU[vU + lU + RU[tU + sU]]];
+          LU *= LU, MU = LU * LU * (ZU[UU] * JU + ZU[UU + 1] * GU + ZU[UU + 2] * YU)
+        }
+        let IU = .6 - QU * QU - AU * AU - HU * HU;
+        if (IU < 0) nU = 0;
+        else {
+          const UU = 3 * qU[zU + rU + RU[vU + aU + RU[tU + OU]]];
+          IU *= IU, nU = IU * IU * (ZU[UU] * QU + ZU[UU + 1] * AU + ZU[UU + 2] * HU)
+        }
+        let BU = .6 - bU * bU - xU * xU - NU * NU;
+        if (BU < 0) TU = 0;
+        else {
+          const UU = 3 * qU[zU + 1 + RU[vU + 1 + RU[tU + 1]]];
+          BU *= BU, TU = BU * BU * (ZU[UU] * bU + ZU[UU + 1] * xU + ZU[UU + 2] * NU)
+        }
+        return 32 * (kU + MU + nU + TU)
+      }
+      noise4D(UU, oU, yU, qU) {
+        const RU = this.perm;
+        let DU, VU, ZU, TU, hU;
+        const PU = (UU + oU + yU + qU) * kU,
+          pU = Math.floor(UU + PU),
+          mU = Math.floor(oU + PU),
+          CU = Math.floor(yU + PU),
+          wU = Math.floor(qU + PU),
+          KU = (pU + mU + CU + wU) * MU,
+          FU = UU - (pU - KU),
+          eU = oU - (mU - KU),
+          lU = yU - (CU - KU),
+          sU = qU - (wU - KU);
+        let rU = 0,
+          aU = 0,
+          OU = 0,
+          JU = 0;
+        FU > eU ? rU++ : aU++, FU > lU ? rU++ : OU++, FU > sU ? rU++ : JU++, eU > lU ? aU++ : OU++, eU > sU ? aU++ : JU++, lU > sU ? OU++ : JU++;
+        const GU = rU >= 3 ? 1 : 0,
+          YU = aU >= 3 ? 1 : 0,
+          QU = OU >= 3 ? 1 : 0,
+          AU = JU >= 3 ? 1 : 0,
+          HU = rU >= 2 ? 1 : 0,
+          bU = aU >= 2 ? 1 : 0,
+          xU = OU >= 2 ? 1 : 0,
+          NU = JU >= 2 ? 1 : 0,
+          zU = rU >= 1 ? 1 : 0,
+          vU = aU >= 1 ? 1 : 0,
+          tU = OU >= 1 ? 1 : 0,
+          gU = JU >= 1 ? 1 : 0,
+          LU = FU - GU + MU,
+          IU = eU - YU + MU,
+          BU = lU - QU + MU,
+          jU = sU - AU + MU,
+          SU = FU - HU + 2 * MU,
+          dU = eU - bU + 2 * MU,
+          uU = lU - xU + 2 * MU,
+          XU = sU - NU + 2 * MU,
+          EU = FU - zU + 3 * MU,
+          WU = eU - vU + 3 * MU,
+          cU = lU - tU + 3 * MU,
+          iU = sU - gU + 3 * MU,
+          fU = FU - 1 + 4 * MU,
+          Uo = eU - 1 + 4 * MU,
+          oo = lU - 1 + 4 * MU,
+          yo = sU - 1 + 4 * MU,
+          qo = 255 & pU,
+          Ro = 255 & mU,
+          Do = 255 & CU,
+          Vo = 255 & wU;
+        let ko = .6 - FU * FU - eU * eU - lU * lU - sU * sU;
+        if (ko < 0) DU = 0;
+        else {
+          const UU = RU[qo + RU[Ro + RU[Do + RU[Vo]]]] % 32 * 4;
+          ko *= ko, DU = ko * ko * (nU[UU] * FU + nU[UU + 1] * eU + nU[UU + 2] * lU + nU[UU + 3] * sU)
+        }
+        let Mo = .6 - LU * LU - IU * IU - BU * BU - jU * jU;
+        if (Mo < 0) VU = 0;
+        else {
+          const UU = RU[qo + GU + RU[Ro + YU + RU[Do + QU + RU[Vo + AU]]]] % 32 * 4;
+          Mo *= Mo, VU = Mo * Mo * (nU[UU] * LU + nU[UU + 1] * IU + nU[UU + 2] * BU + nU[UU + 3] * jU)
+        }
+        let Zo = .6 - SU * SU - dU * dU - uU * uU - XU * XU;
+        if (Zo < 0) ZU = 0;
+        else {
+          const UU = RU[qo + HU + RU[Ro + bU + RU[Do + xU + RU[Vo + NU]]]] % 32 * 4;
+          Zo *= Zo, ZU = Zo * Zo * (nU[UU] * SU + nU[UU + 1] * dU + nU[UU + 2] * uU + nU[UU + 3] * XU)
+        }
+        let no = .6 - EU * EU - WU * WU - cU * cU - iU * iU;
+        if (no < 0) TU = 0;
+        else {
+          const UU = RU[qo + zU + RU[Ro + vU + RU[Do + tU + RU[Vo + gU]]]] % 32 * 4;
+          no *= no, TU = no * no * (nU[UU] * EU + nU[UU + 1] * WU + nU[UU + 2] * cU + nU[UU + 3] * iU)
+        }
+        let To = .6 - fU * fU - Uo * Uo - oo * oo - yo * yo;
+        if (To < 0) hU = 0;
+        else {
+          const UU = RU[qo + 1 + RU[Ro + 1 + RU[Do + 1 + RU[Vo + 1]]]] % 32 * 4;
+          To *= To, hU = To * To * (nU[UU] * fU + nU[UU + 1] * Uo + nU[UU + 2] * oo + nU[UU + 3] * yo)
+        }
+        return 27 * (DU + VU + ZU + TU + hU)
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

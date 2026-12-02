@@ -1,105 +1,176 @@
 export const id = 664;
 export const ids = [664];
 export const modules = {
-  55299: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
+  56301: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      _TGATextureLoader: () => kU
     });
-    var pr = tr(42634);
-    const sr = "clipPlaneVertex",
-      Kr = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(41680);
+
+    function RU(UU) {
+      let oU = 0;
+      return {
+        id_length: UU[oU++],
+        colormap_type: UU[oU++],
+        image_type: UU[oU++],
+        colormap_index: UU[oU++] | UU[oU++] << 8,
+        colormap_length: UU[oU++] | UU[oU++] << 8,
+        colormap_size: UU[oU++],
+        origin: [UU[oU++] | UU[oU++] << 8, UU[oU++] | UU[oU++] << 8],
+        width: UU[oU++] | UU[oU++] << 8,
+        height: UU[oU++] | UU[oU++] << 8,
+        pixel_size: UU[oU++],
+        flags: UU[17]
+      }
     }
-  },
-  55213: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "clipPlaneVertexDeclaration",
-      Kr = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function DU(UU, oU) {
+      if (oU.length < 19) return void qU.d.Error("Unable to load TGA file - Not enough data to contain header");
+      let yU = 18;
+      const DU = RU(oU);
+      if (DU.id_length + yU > oU.length) return void qU.d.Error("Unable to load TGA file - Not enough data");
+      yU += DU.id_length;
+      let kU, MU = !1,
+        ZU = !1,
+        nU = !1;
+      switch (DU.image_type) {
+        case 9:
+          MU = !0;
+        case 1:
+          ZU = !0;
+          break;
+        case 10:
+          MU = !0;
+        case 2:
+          break;
+        case 11:
+          MU = !0;
+        case 3:
+          nU = !0
+      }
+      const TU = DU.pixel_size >> 3,
+        hU = DU.width * DU.height * TU;
+      let PU, pU, mU, CU, wU, KU, FU;
+      if (ZU && (PU = oU.subarray(yU, yU += DU.colormap_length * (DU.colormap_size >> 3))), MU) {
+        let UU, qU, RU;
+        kU = new Uint8Array(hU);
+        let DU = 0;
+        const VU = new Uint8Array(TU);
+        for (; yU < hU && DU < hU;)
+          if (UU = oU[yU++], qU = 1 + (127 & UU), 128 & UU) {
+            for (RU = 0; RU < TU; ++RU) VU[RU] = oU[yU++];
+            for (RU = 0; RU < qU; ++RU) kU.set(VU, DU + RU * TU);
+            DU += TU * qU
+          } else {
+            for (qU *= TU, RU = 0; RU < qU; ++RU) kU[DU + RU] = oU[yU++];
+            DU += qU
+          }
+      } else kU = oU.subarray(yU, yU + (ZU ? DU.width * DU.height : hU));
+      switch ((48 & DU.flags) >> 4) {
+        default:
+        case 2:
+          pU = 0, CU = 1, FU = DU.width, mU = 0, wU = 1, KU = DU.height;
+          break;
+        case 0:
+          pU = 0, CU = 1, FU = DU.width, mU = DU.height - 1, wU = -1, KU = -1;
+          break;
+        case 3:
+          pU = DU.width - 1, CU = -1, FU = -1, mU = 0, wU = 1, KU = DU.height;
+          break;
+        case 1:
+          pU = DU.width - 1, CU = -1, FU = -1, mU = DU.height - 1, wU = -1, KU = -1
+      }
+      const eU = "_getImageData" + (nU ? "Grey" : "") + DU.pixel_size + "bits",
+        lU = VU[eU](DU, PU, kU, mU, wU, KU, pU, CU, FU);
+      UU.Ep()._uploadDataToTextureDirectly(UU, lU)
     }
-  },
-  55307: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "fogVertex",
-      Kr = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  55217: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "fogVertexDeclaration",
-      Kr = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  55242: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "logDepthDeclaration",
-      Kr = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  55329: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "logDepthVertex",
-      Kr = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  65569: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      skyVertexShader: () => qr
-    });
-    var pr = tr(42634),
-      sr = tr(55242),
-      Kr = tr(55213),
-      Cr = tr(55217),
-      br = tr(55299),
-      kr = tr(55329),
-      Sr = tr(55307);
-    const Rr = "skyVertexShader",
-      Nr = "precision highp float;attribute vec3 position;\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\nuniform mat4 world;uniform mat4 view;uniform mat4 viewProjection;\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\nvarying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\ngl_Position=viewProjection*world*vec4(position,1.0);vec4 worldPos=world*vec4(position,1.0);vPositionW=vec3(worldPos);\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvColor=color;\n#endif\n#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    pr.b.ShadersStore[Rr] || (pr.b.ShadersStore[Rr] = Nr);
-    const yr = [sr.e, Kr.c, Cr.d, br.e, kr.e, Sr.e];
-    for (const Br of yr) pr.b.IncludesShadersStore[Br.name] || (pr.b.IncludesShadersStore[Br.name] = Br.shader);
-    const qr = {
-      name: Rr,
-      shader: Nr
+    const VU = {
+      GetTGAHeader: RU,
+      UploadContent: DU,
+      _getImageData8bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = oU,
+          TU = UU.width,
+          hU = UU.height;
+        let PU, pU, mU, CU = 0;
+        const wU = new Uint8Array(TU * hU * 4);
+        for (mU = qU; mU !== DU; mU += RU)
+          for (pU = VU; pU !== MU; pU += kU, CU++) PU = ZU[CU], wU[4 * (pU + TU * mU) + 3] = 255, wU[4 * (pU + TU * mU) + 2] = nU[3 * PU + 0], wU[4 * (pU + TU * mU) + 1] = nU[3 * PU + 1], wU[4 * (pU + TU * mU) + 0] = nU[3 * PU + 2];
+        return wU
+      },
+      _getImageData16bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = UU.width,
+          TU = UU.height;
+        let hU, PU, pU, mU = 0;
+        const CU = new Uint8Array(nU * TU * 4);
+        for (pU = qU; pU !== DU; pU += RU)
+          for (PU = VU; PU !== MU; PU += kU, mU += 2) {
+            hU = ZU[mU + 0] + (ZU[mU + 1] << 8);
+            const UU = 255 * ((31744 & hU) >> 10) / 31 | 0,
+              oU = 255 * ((992 & hU) >> 5) / 31 | 0,
+              yU = 255 * (31 & hU) / 31 | 0;
+            CU[4 * (PU + nU * pU) + 0] = UU, CU[4 * (PU + nU * pU) + 1] = oU, CU[4 * (PU + nU * pU) + 2] = yU, CU[4 * (PU + nU * pU) + 3] = 32768 & hU ? 0 : 255
+          }
+        return CU
+      },
+      _getImageData24bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = UU.width,
+          TU = UU.height;
+        let hU, PU, pU = 0;
+        const mU = new Uint8Array(nU * TU * 4);
+        for (PU = qU; PU !== DU; PU += RU)
+          for (hU = VU; hU !== MU; hU += kU, pU += 3) mU[4 * (hU + nU * PU) + 3] = 255, mU[4 * (hU + nU * PU) + 2] = ZU[pU + 0], mU[4 * (hU + nU * PU) + 1] = ZU[pU + 1], mU[4 * (hU + nU * PU) + 0] = ZU[pU + 2];
+        return mU
+      },
+      _getImageData32bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = UU.width,
+          TU = UU.height;
+        let hU, PU, pU = 0;
+        const mU = new Uint8Array(nU * TU * 4);
+        for (PU = qU; PU !== DU; PU += RU)
+          for (hU = VU; hU !== MU; hU += kU, pU += 4) mU[4 * (hU + nU * PU) + 2] = ZU[pU + 0], mU[4 * (hU + nU * PU) + 1] = ZU[pU + 1], mU[4 * (hU + nU * PU) + 0] = ZU[pU + 2], mU[4 * (hU + nU * PU) + 3] = ZU[pU + 3];
+        return mU
+      },
+      _getImageDataGrey8bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = UU.width,
+          TU = UU.height;
+        let hU, PU, pU, mU = 0;
+        const CU = new Uint8Array(nU * TU * 4);
+        for (pU = qU; pU !== DU; pU += RU)
+          for (PU = VU; PU !== MU; PU += kU, mU++) hU = ZU[mU], CU[4 * (PU + nU * pU) + 0] = hU, CU[4 * (PU + nU * pU) + 1] = hU, CU[4 * (PU + nU * pU) + 2] = hU, CU[4 * (PU + nU * pU) + 3] = 255;
+        return CU
+      },
+      _getImageDataGrey16bits: function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = yU,
+          nU = UU.width,
+          TU = UU.height;
+        let hU, PU, pU = 0;
+        const mU = new Uint8Array(nU * TU * 4);
+        for (PU = qU; PU !== DU; PU += RU)
+          for (hU = VU; hU !== MU; hU += kU, pU += 2) mU[4 * (hU + nU * PU) + 0] = ZU[pU + 0], mU[4 * (hU + nU * PU) + 1] = ZU[pU + 0], mU[4 * (hU + nU * PU) + 2] = ZU[pU + 0], mU[4 * (hU + nU * PU) + 3] = ZU[pU + 1];
+        return mU
+      }
+    };
+    class kU {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".env not supported in Cube."
+      }
+      loadData(UU, oU, yU) {
+        const qU = new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength),
+          VU = RU(qU);
+        yU(VU.width, VU.height, oU.generateMipMaps, !1, (() => {
+          DU(oU, qU)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

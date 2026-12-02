@@ -1,377 +1,466 @@
 export const id = 152;
-export const ids = [152, 163];
+export const ids = [152, 161, 162];
 export const modules = {
-  35749: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      startHarnessShaderPack: () => Nr
+  43874: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => TU,
+      installListedShaderPack: () => nU
     });
-    var pr = tr(7848),
-      sr = tr(4168),
-      Kr = tr(7927),
-      Cr = tr(7898),
-      br = tr(4163),
-      kr = tr(4158),
-      Sr = tr(4186),
-      Rr = tr(7930);
-    async function Nr(rr, Lr) {
-      const {
-        stored: tr,
-        info: Nr
-      } = await async function(rr, Lr) {
-        const tr = await async function(rr) {
-          const Lr = await fetch(rr);
-          if (!Lr.ok) throw new Error(`Couldn't fetch the shader pack at ${rr}: HTTP ${Lr.status}`);
-          const tr = await Lr.json();
-          if (!(0, pr.k)(tr)) throw new Error(`The shader pack at ${rr} isn't a shader pack listing source`);
-          return tr
-        }(rr);
-        if (!(0, br.k)(tr.apiVersion)) throw new Error(`The pack is for shader pack API version ${tr.apiVersion}; this build runs version ${br.e}`);
-        const kr = {
-            manifest: {
-              apiVersion: tr.apiVersion,
-              name: tr.name,
-              author: tr.author,
-              description: null,
-              keepCircleShadows: !0 === tr.keepCircleShadows
-            },
-            files: tr.files,
-            validation: null
-          },
-          Nr = {
-            url: rr,
-            name: tr.name,
-            features: [],
-            errors: [],
-            runsInMode: !1
-          },
-          yr = (0, sr.r)(tr.files);
-        if ("string" === typeof yr) return Nr.errors = [{
-          file: null,
-          line: 0,
-          message: yr
-        }], {
-          stored: kr,
-          info: Nr
-        };
-        const qr = await (0, Cr.loadPageShaderPackCompiler)();
-        if (!qr) throw new Error("The shader pack compiler couldn't load");
-        const Br = await (0, Rr.f)(qr, yr);
-        if (!Br) throw new Error("No WebGPU device could validate the shader pack");
-        if (Nr.errors = [...Br.errors], Br.ok) {
-          const rr = qr.LO(yr, (0, Sr.shaderPackTextures)());
-          Nr.features = (0, sr.p)(rr), Nr.runsInMode = (0, Kr.q)(rr.variants, Lr)
-        }
-        return {
-          stored: {
-            ...kr,
-            validation: Br
-          },
-          info: Nr
-        }
-      }(rr, Lr), [yr] = Nr.errors;
-      if (yr) {
-        const rr = null === yr.file ? "" : `${yr.file}:${yr.line}: `,
-          Lr = Nr.errors.length > 1 ? ` (${Nr.errors.length-1} more)` : "";
-        return {
-          info: Nr,
-          problem: `The shader pack doesn't compile: ${rr}${yr.message}${Lr}`
-        }
+    var qU = yU(8060),
+      RU = yU(4466),
+      DU = yU(1449),
+      VU = yU(8114),
+      kU = yU(4459),
+      MU = yU(8150),
+      ZU = yU(8146);
+    async function nU(UU) {
+      const oU = await (0, VU.loadPageShaderPackCompiler)();
+      if (null === oU) return {
+        kind: "failed",
+        reason: "compiler"
+      };
+      const yU = await TU(UU, oU);
+      return "failed" === yU.kind ? yU : await (0, MU.saveShaderPack)(yU.stored, oU) ? ((0, MU.markShaderPackChangePending)(), yU) : {
+        kind: "failed",
+        reason: "save"
       }
-      return Nr.runsInMode ? ((0, kr.setHarnessUrlShaderPack)(tr, Lr), {
-        info: Nr,
-        problem: null
-      }) : {
-        info: Nr,
-        problem: `The shader pack runs nothing in ${Lr} mode`
+    }
+    async function TU(UU, oU) {
+      const yU = await async function(UU) {
+        let {
+          packId: oU,
+          sourceHash: yU
+        } = UU;
+        try {
+          const UU = await fetch(`${DU.clientSideServerUrls.s3Url}/${(0,qU.P)(oU,yU)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!UU.ok) return console.error(`Failed to download shader pack ${oU} (${UU.status})`), null;
+          const RU = await UU.json();
+          return "object" !== typeof RU || null === RU ? (console.error(`Shader pack ${oU}'s source isn't an object`), null) : RU
+        } catch (RU) {
+          return console.error(`Failed to download shader pack ${oU}`, RU), null
+        }
+      }(UU);
+      if (null === yU) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: VU,
+        keepCircleShadows: nU
+      } = yU;
+      if (!(0, kU.k)(VU)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const TU = (0, RU.w)(yU.files);
+      if ("string" === typeof TU) return console.error(`A listed shader pack breaks the pack rules: ${TU}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const hU = await (0, ZU.e)(oU, TU);
+      if (!1 === (null === hU || void 0 === hU ? void 0 : hU.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const PU = {
+        manifest: (0, qU.l)(UU, {
+          apiVersion: VU,
+          keepCircleShadows: nU
+        }),
+        files: TU
+      };
+      return {
+        kind: "loaded",
+        stored: (0, MU.toStoredShaderPack)(PU, hU, {
+          packId: UU.packId,
+          sourceHash: UU.sourceHash
+        })
       }
     }
   },
-  7938: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      forgetOwnShaderPack: () => jr,
-      forgetShaderPackActiveHint: () => Jr,
-      isOtherApiVersion: () => ir,
-      isShaderPackActive: () => Hr,
-      isShaderPackChangePending: () => Fr,
-      loadOwnShaderPack: () => xr,
-      markShaderPackChangePending: () => Yr,
-      pageShaderPackValidationVersion: () => nr,
-      reconcileStoredShaderPackHint: () => Tr,
-      removeShaderPack: () => ur,
-      replaceShaderPack: () => cr,
-      restoreOwnShaderPack: () => wr,
-      saveShaderPack: () => Zr,
-      saveShaderPackIfNone: () => gr,
-      shaderPackNeedsCheck: () => Dr,
-      storedPackOutcome: () => Er,
-      storedShaderPackFiles: () => Br,
-      switchShaderPack: () => vr,
-      toStoredShaderPack: () => qr
+  55743: (UU, oU, yU) => {
+    yU.d(oU, {
+      followListingUpdates: () => hU
     });
-    var pr = tr(4168),
-      sr = tr(4163),
-      Kr = tr(50),
-      Cr = tr(808),
-      br = tr(4178),
-      kr = tr(4186),
-      Sr = tr(806);
-    const Rr = "shaderPackChangePending",
-      Nr = "shaderPackOwn";
-    let yr = null;
+    var qU = yU(236),
+      RU = yU(21),
+      DU = yU(1860),
+      VU = yU(1377),
+      kU = yU(8114),
+      MU = yU(4459),
+      ZU = yU(43874),
+      nU = yU(8150);
+    const TU = ["apiVersion", "invalid", "errors"];
+    async function hU(UU, oU) {
+      const yU = await VU.userContextManager.getCurrentUserContext(),
+        hU = await DU.b.getShaderPackVersions(yU, [oU.packId]),
+        PU = function(UU, oU, yU) {
+          var qU;
+          if (void 0 === yU || "unlisted" === yU.status) return {
+            kind: "none"
+          };
+          if ("banned" === yU.status) return {
+            kind: "remove"
+          };
+          if (!(0, MU.k)(yU.apiVersion)) return {
+            kind: "none"
+          };
+          const {
+            sourceHash: RU,
+            name: DU,
+            ownerName: VU,
+            description: kU
+          } = yU;
+          return RU !== oU.sourceHash && RU !== oU.rejectedSourceHash ? {
+            kind: "update",
+            sourceHash: RU,
+            name: DU,
+            ownerName: VU,
+            description: kU
+          } : DU !== UU.manifest.name || VU !== UU.manifest.author || (kU || null) !== (null !== (qU = UU.manifest.description) && void 0 !== qU ? qU : null) ? {
+            kind: "rename",
+            name: DU,
+            ownerName: VU,
+            description: kU
+          } : {
+            kind: "none"
+          }
+        }(UU, oU, (0, qU.e)(hU, oU.packId));
+      if ("update" === PU.kind && "landingPage" !== RU.e.get("gameState")) return !1;
+      const pU = "update" === PU.kind || "rename" === PU.kind,
+        mU = pU ? await (0, kU.loadPageShaderPackCompiler)() : null;
+      if (pU && null === mU) return console.warn(`Didn't follow shader pack ${oU.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const CU = await async function(UU, oU, yU, qU) {
+        switch (yU.kind) {
+          case "none":
+            return;
+          case "remove":
+            return null;
+          case "rename":
+            return {
+              ...UU, manifest: {
+                ...UU.manifest,
+                name: yU.name,
+                author: yU.ownerName,
+                description: yU.description || null
+              }
+            };
+          case "update": {
+            if (null === qU) return;
+            const {
+              sourceHash: RU,
+              name: DU,
+              ownerName: VU,
+              description: kU
+            } = yU, MU = await (0, ZU.b)({
+              packId: oU.packId,
+              sourceHash: RU,
+              name: DU,
+              ownerName: VU,
+              description: kU
+            }, qU);
+            if ("loaded" === MU.kind && null !== MU.stored.validation) return MU.stored;
+            const nU = "failed" === MU.kind ? MU.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${oU.packId}: ${nU}`), "failed" === MU.kind && TU.includes(MU.reason) ? {
+              ...UU,
+              listing: {
+                ...oU,
+                rejectedSourceHash: RU
+              }
+            } : void 0
+          }
+        }
+      }(UU, oU, PU, mU);
+      return void 0 === CU || (await (0, nU.replaceShaderPack)(UU, CU, mU) ? (null !== CU && CU.files === UU.files || (0, nU.markShaderPackChangePending)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), !0))
+    }
+  },
+  8150: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      forgetOwnShaderPack: () => eU,
+      forgetShaderPackActiveHint: () => NU,
+      isOtherApiVersion: () => AU,
+      isShaderPackActive: () => JU,
+      isShaderPackChangePending: () => QU,
+      loadOwnShaderPack: () => FU,
+      markShaderPackChangePending: () => YU,
+      pageShaderPackValidationVersion: () => HU,
+      reconcileStoredShaderPackHint: () => xU,
+      removeShaderPack: () => OU,
+      replaceShaderPack: () => sU,
+      restoreOwnShaderPack: () => KU,
+      saveShaderPack: () => CU,
+      saveShaderPackIfNone: () => lU,
+      shaderPackNeedsCheck: () => bU,
+      storedPackOutcome: () => GU,
+      storedShaderPackFiles: () => PU,
+      switchShaderPack: () => wU,
+      toStoredShaderPack: () => hU
+    });
+    var qU = yU(4466),
+      RU = yU(4459),
+      DU = yU(38),
+      VU = yU(880),
+      kU = yU(4477),
+      MU = yU(4486);
+    const ZU = "shaderPackChangePending",
+      nU = "shaderPackOwn";
+    let TU = null;
 
-    function qr(rr, Lr, tr) {
+    function hU(UU, oU, yU) {
       return {
-        manifest: rr.manifest,
-        files: (0, pr.t)(rr.files),
-        validation: Lr,
-        ...tr && {
-          listing: tr
+        manifest: UU.manifest,
+        files: (0, qU.A)(UU.files),
+        validation: oU,
+        ...yU && {
+          listing: yU
         }
       }
     }
 
-    function Br(rr) {
-      return Object.keys(rr.files).map((Lr => ({
-        path: Lr,
-        source: rr.files[Lr]
+    function PU(UU) {
+      return Object.keys(UU.files).map((oU => ({
+        path: oU,
+        source: UU.files[oU]
       })))
     }
-    let ar = Promise.resolve();
+    let pU = Promise.resolve();
 
-    function er(rr) {
-      const Lr = ar.then(rr);
-      return ar = Lr.catch((() => {})), Lr
+    function mU(UU) {
+      const oU = pU.then(UU);
+      return pU = oU.catch((() => {})), oU
     }
 
-    function Zr(rr, Lr) {
-      return er((async () => {
-        const tr = await lr(rr, Lr);
-        return tr && (0, Sr.q)(), tr && void 0 === rr.preset && await Kr.e.removeItem(Nr), tr
+    function CU(UU, oU) {
+      return mU((async () => {
+        const yU = await rU(UU, oU);
+        return yU && void 0 === UU.preset && await DU.h.removeItem(nU), yU
       }))
     }
 
-    function vr(rr, Lr) {
-      return er((async () => {
-        const tr = await (0, br.h)(!0);
-        if (null !== tr && void 0 === tr.preset && !await Kr.e.setItem(Nr, tr)) return !1;
-        if (null === rr) return await fr(), !0;
-        const pr = await lr(rr, Lr);
-        return pr && (0, Sr.q)(), pr
+    function wU(UU, oU) {
+      return mU((async () => {
+        const yU = await (0, kU.c)(!0);
+        return !(null !== yU && void 0 === yU.preset && !await DU.h.setItem(nU, yU)) && (null === UU ? (await aU(), !0) : rU(UU, oU))
       }))
     }
 
-    function wr(rr) {
-      return er((async () => {
-        var Lr;
-        const tr = null !== (Lr = await Kr.e.getItem(Nr)) && void 0 !== Lr ? Lr : null;
-        return null !== tr && await lr(tr, rr) ? (await Kr.e.removeItem(Nr), (0, Sr.q)(), tr) : null
+    function KU(UU) {
+      return mU((async () => {
+        var oU;
+        const yU = null !== (oU = await DU.h.getItem(nU)) && void 0 !== oU ? oU : null;
+        return null !== yU && await rU(yU, UU) ? (await DU.h.removeItem(nU), yU) : null
       }))
     }
-    async function xr() {
-      var rr;
-      return null !== (rr = await Kr.e.getItem(Nr)) && void 0 !== rr ? rr : null
+    async function FU() {
+      var UU;
+      return null !== (UU = await DU.h.getItem(nU)) && void 0 !== UU ? UU : null
     }
 
-    function jr() {
-      return er((async () => {
-        await Kr.e.removeItem(Nr)
+    function eU() {
+      return mU((async () => {
+        await DU.h.removeItem(nU)
       }))
     }
 
-    function gr(rr, Lr) {
-      return er((async () => null === await (0, br.h)(!0) && lr(rr, Lr)))
+    function lU(UU, oU) {
+      return mU((async () => null === await (0, kU.c)(!0) && rU(UU, oU)))
     }
 
-    function cr(rr, Lr, tr) {
-      return er((async () => JSON.stringify(await (0, br.h)()) === JSON.stringify(rr) && (null === Lr ? (await fr(), !0) : lr(Lr, tr))))
+    function sU(UU, oU, yU) {
+      return mU((async () => JSON.stringify(await (0, kU.c)()) === JSON.stringify(UU) && (null === oU ? (await aU(), !0) : rU(oU, yU))))
     }
-    async function lr(rr, Lr) {
-      const tr = await Kr.e.setItem(br.e, rr);
-      return tr && Wr(rr, Lr), tr
+    async function rU(UU, oU) {
+      const yU = await DU.h.setItem(kU.b, UU);
+      return yU && zU(UU, oU), yU
     }
-    async function fr() {
-      await Kr.e.removeItem(br.e), Kr.h.removeItem(Cr.d)
-    }
-
-    function ur() {
-      return er(fr)
+    async function aU() {
+      await DU.h.removeItem(kU.b), DU.k.removeItem(VU.e)
     }
 
-    function Hr(rr, Lr) {
-      return "active" === Er(rr, Lr).kind
+    function OU() {
+      return mU(aU)
     }
 
-    function Er(rr, Lr) {
-      var tr;
-      if (null === rr) return {
+    function JU(UU, oU) {
+      return "active" === GU(UU, oU).kind
+    }
+
+    function GU(UU, oU) {
+      var yU;
+      if (null === UU) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (ir(rr)) return {
+      if (AU(UU)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.ok) && !rr.validation.fromRecheck) return {
+      if (!1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Lr) return {
+      if (null === oU) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const pr = Dr(rr, Lr);
-      return !pr && rr.validation.ok ? {
+      const qU = bU(UU, oU);
+      return !qU && UU.validation.ok ? {
         kind: "active"
-      } : void 0 !== rr.preset ? {
+      } : void 0 !== UU.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: pr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: qU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Yr() {
-      Kr.l.setItem(Rr, performance.timeOrigin)
+    function YU() {
+      DU.n.setItem(ZU, performance.timeOrigin)
     }
 
-    function Fr() {
-      return Kr.l.getItem(Rr) === performance.timeOrigin
+    function QU() {
+      return DU.n.getItem(ZU) === performance.timeOrigin
     }
 
-    function ir(rr) {
-      return !(0, sr.k)(rr.manifest.apiVersion)
+    function AU(UU) {
+      return !(0, RU.k)(UU.manifest.apiVersion)
     }
 
-    function nr(rr) {
-      return yr ??= rr.HO((0, kr.shaderPackTextures)()), yr
+    function HU(UU) {
+      return TU ??= UU.pE((0, MU.shaderPackTextures)()), TU
     }
 
-    function Dr(rr, Lr) {
-      var tr;
-      return (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.headerVersion) !== nr(Lr)
+    function bU(UU, oU) {
+      var yU;
+      return (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.headerVersion) !== HU(oU)
     }
 
-    function Tr(rr) {
-      return er((async () => {
-        Wr(await (0, br.h)(!0), rr)
+    function xU(UU) {
+      return mU((async () => {
+        zU(await (0, kU.c)(!0), UU)
       }))
     }
 
-    function Jr() {
-      return er((async () => {
-        Kr.h.removeItem(Cr.d)
+    function NU() {
+      return mU((async () => {
+        DU.k.removeItem(VU.e)
       }))
     }
 
-    function Wr(rr, Lr) {
-      Hr(rr, Lr) ? Kr.h.setItem(Cr.d, !0) : Kr.h.removeItem(Cr.d)
+    function zU(UU, oU) {
+      JU(UU, oU) ? DU.k.setItem(VU.e, !0) : DU.k.removeItem(VU.e)
     }
   },
-  7930: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => kr,
-      f: () => br
+  8146: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => MU,
+      e: () => kU
     });
-    var pr = tr(7938),
-      sr = tr(4186),
-      Kr = tr(129);
-    const Cr = 100;
-    async function br(rr, Lr) {
-      var tr;
-      let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (tr = navigator.gpu) && void 0 !== tr ? tr : null;
-      const Cr = rr.LO(Lr, (0, sr.shaderPackTextures)());
-      if (Cr.errors.length > 0) return Sr(rr, Cr.errors, Cr.offInStrict);
-      const br = await async function(rr) {
-        if (!rr) return null;
+    var qU = yU(8150),
+      RU = yU(4486),
+      DU = yU(128);
+    const VU = 100;
+    async function kU(UU, oU) {
+      var yU;
+      let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (yU = navigator.gpu) && void 0 !== yU ? yU : null;
+      const VU = UU.TE(oU, (0, RU.shaderPackTextures)());
+      if (VU.errors.length > 0) return ZU(UU, VU.errors, VU.offInStrict);
+      const kU = await async function(UU) {
+        if (!UU) return null;
         try {
-          const Lr = await (0, Kr.F)(rr);
-          return Lr ? await Lr.requestDevice() : null
-        } catch (Lr) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Lr), null
+          const oU = await (0, DU.K)(UU);
+          return oU ? await oU.requestDevice() : null
+        } catch (oU) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", oU), null
         }
-      }(pr);
-      if (!br) return null;
-      let kr = !1;
-      br.lost.then((() => {
-        kr = !0
+      }(qU);
+      if (!kU) return null;
+      let MU = !1;
+      kU.lost.then((() => {
+        MU = !0
       }));
       try {
-        const Lr = await Promise.all(Cr.validationModules.map((Lr => async function(rr, Lr, tr) {
-          Lr.pushErrorScope("validation");
-          const pr = Lr.createShaderModule({
-              code: tr.code
+        const oU = await Promise.all(VU.validationModules.map((oU => async function(UU, oU, yU) {
+          oU.pushErrorScope("validation");
+          const qU = oU.createShaderModule({
+              code: yU.code
             }),
-            sr = Lr.popErrorScope(),
+            RU = oU.popErrorScope(),
             {
-              messages: Kr
-            } = await pr.getCompilationInfo(),
-            Cr = Kr.filter((rr => "error" === rr.type)).map((Lr => rr.mapValidationMessage(tr, Lr))),
-            br = await sr;
-          br && 0 === Cr.length && Cr.push({
+              messages: DU
+            } = await qU.getCompilationInfo(),
+            VU = DU.filter((UU => "error" === UU.type)).map((oU => UU.mapValidationMessage(yU, oU))),
+            kU = await RU;
+          kU && 0 === VU.length && VU.push({
             file: null,
             line: 0,
-            message: br.message,
-            variants: [tr.key]
+            message: kU.message,
+            variants: [yU.key]
           });
-          return Cr
-        }(rr, br, Lr))));
-        return kr ? null : Sr(rr, rr.sA(Lr.flat()), Cr.offInStrict)
-      } catch (Rr) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Rr), null
+          return VU
+        }(UU, kU, oU))));
+        return MU ? null : ZU(UU, UU.sE(oU.flat()), VU.offInStrict)
+      } catch (nU) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", nU), null
       } finally {
-        br.destroy()
+        kU.destroy()
       }
     }
-    async function kr(rr, Lr) {
-      var tr;
-      if (!(0, pr.shaderPackNeedsCheck)(rr, Lr) || (0, pr.isOtherApiVersion)(rr)) return rr;
-      const sr = await br(Lr, (0, pr.storedShaderPackFiles)(rr));
-      if (!sr) return rr;
-      const Kr = !1 === (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.ok) && !rr.validation.fromRecheck,
-        Cr = {
-          ...rr,
-          validation: Kr ? sr : {
-            ...sr,
+    async function MU(UU, oU) {
+      var yU;
+      if (!(0, qU.shaderPackNeedsCheck)(UU, oU) || (0, qU.isOtherApiVersion)(UU)) return UU;
+      const RU = await kU(oU, (0, qU.storedShaderPackFiles)(UU));
+      if (!RU) return UU;
+      const DU = !1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck,
+        VU = {
+          ...UU,
+          validation: DU ? RU : {
+            ...RU,
             fromRecheck: !0
           }
         };
-      return await (0, pr.replaceShaderPack)(rr, Cr, Lr) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Cr
+      return await (0, qU.replaceShaderPack)(UU, VU, oU) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), VU
     }
 
-    function Sr(rr, Lr, tr) {
+    function ZU(UU, oU, yU) {
       return {
-        headerVersion: (0, pr.pageShaderPackValidationVersion)(rr),
-        ok: 0 === Lr.length,
-        errors: Lr.slice(0, Cr),
-        moreErrors: Math.max(0, Lr.length - Cr),
-        offInStrict: tr
+        headerVersion: (0, qU.pageShaderPackValidationVersion)(UU),
+        ok: 0 === oU.length,
+        errors: oU.slice(0, VU),
+        moreErrors: Math.max(0, oU.length - VU),
+        offInStrict: yU
       }
     }
   },
-  7848: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      C: () => Cr,
-      F: () => pr,
-      J: () => yr,
-      K: () => Rr,
-      O: () => xr,
-      R: () => Nr,
-      V: () => Sr,
-      c: () => Br,
-      e: () => er,
-      i: () => ar,
-      k: () => qr,
-      m: () => wr,
-      o: () => gr,
-      q: () => kr,
-      u: () => sr,
-      v: () => jr,
-      y: () => Kr,
-      z: () => br
+  8060: (UU, oU, yU) => {
+    yU.d(oU, {
+      B: () => kU,
+      E: () => VU,
+      F: () => qU,
+      I: () => hU,
+      M: () => nU,
+      P: () => lU,
+      T: () => TU,
+      X: () => ZU,
+      c: () => mU,
+      d: () => wU,
+      g: () => CU,
+      h: () => PU,
+      k: () => eU,
+      l: () => pU,
+      o: () => rU,
+      q: () => MU,
+      u: () => RU,
+      y: () => sU,
+      z: () => DU
     });
-    const pr = ["forest", "desert", "water", "night", "cave"];
-    const sr = {
+    const qU = ["forest", "desert", "water", "night", "cave"];
+    const RU = {
         full: {
           width: 3840,
           height: 2160
@@ -385,49 +474,59 @@ export const modules = {
           height: 360
         }
       },
-      Kr = ["popular", "updated", "newest"],
-      Cr = 3,
-      br = 32,
-      kr = 300;
+      DU = ["popular", "updated", "newest"],
+      VU = 3,
+      kU = 32,
+      MU = 300;
 
-    function Sr(rr, Lr) {
-      return rr.slice(0, Lr).replace(/[\uD800-\uDBFF]$/, "")
+    function ZU(UU, oU) {
+      return UU.slice(0, oU).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Rr = 64,
-      Nr = 512,
-      yr = 18e5;
+    const nU = 64,
+      TU = 512,
+      hU = 18e5;
 
-    function qr(rr) {
-      const Lr = rr,
-        tr = null === Lr || void 0 === Lr ? void 0 : Lr.files;
-      return "number" === typeof(null === Lr || void 0 === Lr ? void 0 : Lr.apiVersion) && "string" === typeof Lr.name && (null === Lr.author || "string" === typeof Lr.author) && (void 0 === Lr.keepCircleShadows || "boolean" === typeof Lr.keepCircleShadows) && "object" === typeof tr && null !== tr && Object.values(tr).every((rr => "string" === typeof rr))
-    }
-    const Br = "Bloxdhub",
-      ar = "https://bloxdhub.com/shaders";
-
-    function er(rr) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(rr)}`
-    }
-    const Zr = "Screenshot generation failed.",
-      vr = "Its screenshots couldn't be generated:";
-
-    function wr(rr) {
-      var Lr;
-      return rr === Zr || null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.startsWith(vr)) && void 0 !== Lr && Lr
+    function PU(UU) {
+      const oU = UU,
+        yU = null === oU || void 0 === oU ? void 0 : oU.files;
+      return "number" === typeof(null === oU || void 0 === oU ? void 0 : oU.apiVersion) && "string" === typeof oU.name && (null === oU.author || "string" === typeof oU.author) && (void 0 === oU.keepCircleShadows || "boolean" === typeof oU.keepCircleShadows) && "object" === typeof yU && null !== yU && Object.values(yU).every((UU => "string" === typeof UU))
     }
 
-    function xr(rr, Lr) {
-      return `shaderPacks/${rr}/${Lr}.json`
+    function pU(UU, oU) {
+      return {
+        apiVersion: oU.apiVersion,
+        name: UU.name,
+        author: UU.ownerName,
+        description: UU.description || null,
+        keepCircleShadows: !0 === oU.keepCircleShadows
+      }
+    }
+    const mU = "Bloxdhub",
+      CU = "https://bloxdhub.com/shaders";
+
+    function wU(UU) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    }
+    const KU = "Screenshot generation failed.",
+      FU = "Its screenshots couldn't be generated:";
+
+    function eU(UU) {
+      var oU;
+      return UU === KU || null !== (oU = null === UU || void 0 === UU ? void 0 : UU.startsWith(FU)) && void 0 !== oU && oU
     }
 
-    function jr(rr, Lr, tr, pr) {
-      return null === Lr.renderId ? gr(rr, Lr.baselineVersion, tr, pr) : `${rr}/${function(rr,Lr,tr,pr){return`shaderPacks/${rr}/${Lr}/${tr}-${pr}.webp`}(Lr.packId,Lr.renderId,tr,pr)}`
+    function lU(UU, oU) {
+      return `shaderPacks/${UU}/${oU}.json`
     }
 
-    function gr(rr, Lr, tr, pr) {
-      return `${rr}/${function(rr,Lr,tr){return`shaderPacks/baseline/${rr}/${Lr}-${tr}.webp`}(Lr,tr,pr)}`
+    function sU(UU, oU, yU, qU) {
+      return null === oU.renderId ? rU(UU, oU.baselineVersion, yU, qU) : `${UU}/${function(UU,oU,yU,qU){return`shaderPacks/${UU}/${oU}/${yU}-${qU}.webp`}(oU.packId,oU.renderId,yU,qU)}`
+    }
+
+    function rU(UU, oU, yU, qU) {
+      return `${UU}/${function(UU,oU,yU){return`shaderPacks/baseline/${UU}/${oU}-${yU}.webp`}(oU,yU,qU)}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

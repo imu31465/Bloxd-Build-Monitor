@@ -1,19 +1,68 @@
 export const id = 701;
 export const ids = [701];
 export const modules = {
-  65661: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      lod3DPixelShaderWGSL: () => Cr
+  56987: (UU, oU, yU) => {
+    function qU(UU) {
+      return Math.floor(UU / 8)
+    }
+
+    function RU(UU) {
+      return 1 << UU % 8
+    }
+    yU.d(oU, {
+      OptimizeIndices: () => VU
     });
-    var pr = tr(42634);
-    const sr = "lod3DPixelShader",
-      Kr = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    pr.b.ShadersStoreWGSL[sr] || (pr.b.ShadersStoreWGSL[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    class DU {
+      constructor(UU) {
+        this.size = UU, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(UU) {
+        if (UU >= this.size) throw new RangeError("Bit index out of range");
+        const oU = qU(UU),
+          yU = RU(UU);
+        return 0 !== (this._byteArray[oU] & yU)
+      }
+      set(UU, oU) {
+        if (UU >= this.size) throw new RangeError("Bit index out of range");
+        const yU = qU(UU),
+          DU = RU(UU);
+        oU ? this._byteArray[yU] |= DU : this._byteArray[yU] &= ~DU
+      }
+    }
+
+    function VU(UU) {
+      const oU = [],
+        yU = UU.length / 3;
+      for (let DU = 0; DU < yU; DU++) oU.push([UU[3 * DU], UU[3 * DU + 1], UU[3 * DU + 2]]);
+      const qU = new Map;
+      for (let DU = 0; DU < oU.length; DU++) {
+        const UU = oU[DU];
+        for (const oU of UU) {
+          let UU = qU.get(oU);
+          UU || qU.set(oU, UU = []), UU.push(DU)
+        }
+      }
+      const RU = new DU(yU),
+        VU = [],
+        kU = UU => {
+          const yU = [UU];
+          for (; yU.length > 0;) {
+            const UU = yU.pop();
+            if (!RU.get(UU)) {
+              RU.set(UU, !0), VU.push(oU[UU]);
+              for (const DU of oU[UU]) {
+                const UU = qU.get(DU);
+                if (!UU) return;
+                for (const oU of UU) RU.get(oU) || yU.push(oU)
+              }
+            }
+          }
+        };
+      for (let DU = 0; DU < yU; DU++) RU.get(DU) || kU(DU);
+      let MU = 0;
+      for (const DU of VU) UU[MU++] = DU[0], UU[MU++] = DU[1], UU[MU++] = DU[2]
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

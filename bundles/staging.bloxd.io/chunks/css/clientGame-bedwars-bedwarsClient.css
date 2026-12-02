@@ -642,6 +642,7 @@
 
 .MapVoteStrip .MapVoteHeader .MapVoteHint {
   color: #cfcfcf;
+  flex: 1 1;
   font-size: .85em;
   min-width: 0;
   overflow: hidden;
@@ -675,6 +676,7 @@
   box-sizing: content-box;
   color: inherit;
   color: #cfcfcf;
+  cursor: pointer;
   display: flex;
   flex-shrink: 0;
   font: inherit;
@@ -693,7 +695,7 @@
 @media(pointer:coarse) {
   .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -715,6 +717,7 @@
 }
 
 .MapVoteStrip.Touch {
+  container: vote-strip/inline-size;
   font-size: max(1rem, 11px);
   width: min(48rem, 38vw)
 }
@@ -723,10 +726,56 @@
   display: none
 }
 
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHide {
+  align-self: stretch;
+  min-height: 32px
+}
+
 .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
+  flex-shrink: 1;
   margin-right: .4rem;
   min-height: 44px;
+  min-width: 0;
   padding: 0 .7rem
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  text-wrap: pretty;
+  display: -webkit-box;
+  line-height: 1.1;
+  max-width: 13em;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding-block: 0;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+@media(orientation:portrait) {
+  @container vote-strip (max-width: 30em) {
+    .MapVoteStrip.Touch .MapVoteHeader {
+      flex-wrap: wrap;
+      row-gap: max(1rem, 14px)
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
+      flex: 1 0 100%;
+      margin: 0 0 .3rem;
+      order: 1
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
+      max-width: none
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper+.MapVoteHide {
+      margin-left: auto
+    }
+  }
 }
 
 .MapVoteStrip.Touch .MapVoteCards {
@@ -736,6 +785,10 @@
 
 .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
   aspect-ratio: 7/2
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  display: none
 }
 
 .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
@@ -766,6 +819,7 @@
   border-radius: 0;
   box-sizing: content-box;
   color: inherit;
+  cursor: pointer;
   display: flex;
   flex-direction: column;
   font: inherit;
@@ -779,27 +833,62 @@
   text-align: inherit;
   text-align: left;
   text-shadow: inherit;
-  text-transform: inherit
+  text-transform: inherit;
+  transition: background-color .12s, border-color .12s
 }
 
 @media(hover:hover) {
-  .MapVoteStrip .MapVoteCard:hover {
-    background: rgba(57, 73, 128, .6)
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
   }
 }
 
-.MapVoteStrip .MapVoteCard.pad-focused {
-  background: rgba(57, 73, 128, .6)
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused {
+  background: #394980;
+  border-color: #cfcfcf
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage img {
+  filter: brightness(1.12);
+  transform: scale(1.06)
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .MapVoteCardVoteLabel {
+  opacity: 1
 }
 
 @media(hover:none) {
-  .MapVoteStrip .MapVoteCard:active {
-    background: rgba(57, 73, 128, .6)
+  .MapVoteStrip .MapVoteCard:not(.Mine):active {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
   }
 }
 
 .MapVoteStrip .MapVoteCard.Mine {
-  border-color: #ffb914
+  border-color: #ffb914;
+  cursor: default
 }
 
 .MapVoteStrip .MapVoteCard.Mine .MapVoteCardBar i {
@@ -824,6 +913,31 @@
   height: 100%;
   object-fit: cover;
   width: 100%
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
+  transition: transform .2s, filter .2s
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  background: #ffb914;
+  color: #1a1f2e;
+  font-weight: 900;
+  left: 50%;
+  letter-spacing: .05em;
+  max-width: calc(100% - .8rem);
+  opacity: 0;
+  overflow: hidden;
+  padding: .2rem .8rem;
+  pointer-events: none;
+  position: absolute;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .12s;
+  white-space: nowrap
 }
 
 .MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
@@ -952,6 +1066,7 @@
   box-sizing: content-box;
   color: #fff;
   color: inherit;
+  cursor: pointer;
   display: flex;
   font-size: max(1rem, 10px);
   font: inherit;
@@ -971,7 +1086,7 @@
 @media(pointer:coarse) {
   .MapVoteChip:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -1532,13 +1647,6 @@ body.MapVoteStripOpen .ControlsTutorialDiv {
   animation: BedwarsPulse 1s ease-in-out infinite
 }
 
-.BedwarsTopHud .BedwarsToasts {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .3rem
-}
-
 .BedwarsTopHud .BedwarsToast {
   --accent: #3fd2f2;
   align-items: center;
@@ -1723,146 +1831,22 @@ body.BedwarsWalletAboveBars .InGameUi:not([data-replay-ui-active]) .HotBarContai
 }
 
 body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
   margin-top: var(--clientGameKillfeedOffset, .3rem)
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  font-weight: 800;
-  gap: .45rem;
-  margin: 0;
-  padding: .25rem .55rem;
-  white-space: nowrap
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.Local {
-  border-color: #ffb914;
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  margin: 0;
-  overflow: hidden;
-  text-overflow: ellipsis
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  color: color-mix(in srgb, var(--killfeedKillerColour, #fff) 65%, #fff)
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName {
-  color: color-mix(in srgb, var(--killfeedDeadColour, #fff) 65%, #fff)
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillstreak {
-  background-color: #ffb914;
-  color: #1a1f2e;
-  font-size: .7em;
-  font-weight: 900;
-  padding: 0 .25rem;
-  text-shadow: none
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-  margin: 0
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-  font-size: max(1.2rem, 12px)
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  max-width: 9rem
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-  height: max(1.8rem, 18px);
-  width: max(1.8rem, 18px)
-}
-
-@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-    font-size: 10px
-  }
-
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-    max-width: 56px
-  }
-
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-    height: 14px;
-    width: 14px
-  }
-}
-
-@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-    font-size: 10px
-  }
-
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-    max-width: 56px
-  }
-
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-    height: 14px;
-    width: 14px
-  }
 }
 
 body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedTag {
   background-color: #e73131;
-  color: #fff;
-  font-size: max(1rem, 12px);
+  font-size: 1em;
   font-weight: 900;
   letter-spacing: .06em;
-  padding: .05rem .3rem;
+  margin-left: .75vmin;
+  padding: 0 .5vmin;
   text-transform: uppercase
-}
-
-@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedTag {
-    font-size: 9px
-  }
-}
-
-@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedTag {
-    font-size: 9px
-  }
 }
 
 body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.BedwarsBedRow .KillfeedDeadName {
   font-weight: 900;
   text-transform: uppercase
-}
-
-@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.BedwarsBedRow .KillfeedDeadName {
-    max-width: none
-  }
-}
-
-@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
-  body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.BedwarsBedRow .KillfeedDeadName {
-    max-width: none
-  }
-}
-
-body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.BedwarsMine {
-  border-color: #ffb914;
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
 }
 
 .MatchCountdownRing {
@@ -2249,27 +2233,6 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 .MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
   font-size: 1rem;
   margin-right: .5rem
-}
-
-.MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-  overflow: visible;
-  overflow-wrap: anywhere;
-  white-space: normal
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MatchReplayCard.MatchReplayCardWraps {
-    gap: .5rem;
-    padding-left: .7rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-    font-size: 1.4rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardWatch .ButtonBody {
-    padding: .5rem .7rem
-  }
 }
 
 .MatchReplayCardStandalone {

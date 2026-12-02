@@ -1,884 +1,789 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  43042: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => yr
+  42911: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU
     });
-    var pr = tr(42778),
-      sr = tr(42784),
-      Kr = tr(39282),
-      Cr = tr(39406),
-      br = tr(42988),
-      kr = tr(42901),
-      Sr = tr(39332),
-      Rr = tr(42961),
-      Nr = tr(42797);
-    let yr = (() => {
-      var rr, Lr;
-      let tr, yr, qr, Br, ar, er, Zr, vr, wr, xr, jr, gr, cr, lr = br.d,
-        fr = [],
-        ur = [],
-        Hr = [],
-        Er = [],
-        Yr = [],
-        Fr = [],
-        ir = [],
-        nr = [],
-        Dr = [],
-        Tr = [],
-        Jr = [],
-        Wr = [],
-        Pr = [],
-        or = [],
-        Or = [],
-        Ar = [],
-        dr = [],
-        Ir = [],
-        Xr = [],
-        Mr = [],
-        hr = [];
-      return rr = class extends lr {
-        get range() {
-          return this._range
+    var qU = yU(6109);
+    const RU = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"];
+
+    function DU(UU) {
+      return new Promise(((oU, yU) => {
+        UU.onsuccess = () => {
+          oU(UU.result)
+        }, UU.onerror = () => {
+          yU(UU.error)
         }
-        set range(rr) {
-          this._range = rr, this._inverseSquaredRange = 1 / (this.range * this.range)
+      }))
+    }
+
+    function VU(UU) {
+      return new Promise(((oU, yU) => {
+        UU.oncomplete = () => {
+          oU()
+        }, UU.onerror = () => {
+          yU(UU.error)
+        }, UU.onabort = () => {
+          var oU;
+          yU(null !== (oU = UU.error) && void 0 !== oU ? oU : new Error("IndexedDB transaction aborted"))
         }
-        get intensityMode() {
-          return this._intensityMode
-        }
-        set intensityMode(rr) {
-          this._intensityMode = rr, this._computePhotometricScale()
-        }
-        get radius() {
-          return this._radius
-        }
-        set radius(rr) {
-          this._radius = rr, this._computePhotometricScale()
-        }
-        get renderPriority() {
-          return (0, pr.c)(this, Lr, "f")
-        }
-        set renderPriority(rr) {
-          (0, pr.g)(this, Lr, rr, "f")
-        }
-        get shadowEnabled() {
-          return this._shadowEnabled
-        }
-        set shadowEnabled(rr) {
-          this._shadowEnabled !== rr && (this._shadowEnabled = rr, this._markMeshesAsLightDirty())
-        }
-        get includedOnlyMeshes() {
-          return this._includedOnlyMeshes
-        }
-        set includedOnlyMeshes(rr) {
-          this._includedOnlyMeshes = rr, this._hookArrayForIncludedOnly(rr)
-        }
-        get excludedMeshes() {
-          return this._excludedMeshes
-        }
-        set excludedMeshes(rr) {
-          this._excludedMeshes = rr, this._hookArrayForExcluded(rr)
-        }
-        get excludeWithLayerMask() {
-          return this._excludeWithLayerMask
-        }
-        set excludeWithLayerMask(rr) {
-          this._excludeWithLayerMask = rr, this._resyncMeshes()
-        }
-        get includeOnlyWithLayerMask() {
-          return this._includeOnlyWithLayerMask
-        }
-        set includeOnlyWithLayerMask(rr) {
-          this._includeOnlyWithLayerMask = rr, this._resyncMeshes()
-        }
-        get lightmapMode() {
-          return this._lightmapMode
-        }
-        set lightmapMode(rr) {
-          this._lightmapMode !== rr && (this._lightmapMode = rr, this._markMeshesAsLightDirty())
-        }
-        getViewMatrix(rr) {
-          return null
-        }
-        getProjectionMatrix(rr, Lr) {
-          return null
-        }
-        constructor(tr, sr, Kr) {
-          super(tr, sr, !1), this.diffuse = ((0, pr.j)(this, fr), (0, pr.j)(this, ur, new Cr.d(1, 1, 1))), this.specular = ((0, pr.j)(this, Hr), (0, pr.j)(this, Er, new Cr.d(1, 1, 1))), this.falloffType = ((0, pr.j)(this, Yr), (0, pr.j)(this, Fr, rr.FALLOFF_DEFAULT)), this.intensity = ((0, pr.j)(this, ir), (0, pr.j)(this, nr, 1)), this._range = ((0, pr.j)(this, Dr), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = rr.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, pr.j)(this, Tr, void 0), Lr.set(this, ((0, pr.j)(this, Jr), (0, pr.j)(this, Wr, 0))), this._shadowEnabled = ((0, pr.j)(this, Pr), (0, pr.j)(this, or, !0)), this._includedOnlyMeshes = (0, pr.j)(this, Or), this._excludeWithLayerMask = (0, pr.j)(this, Ar, 0), this._includeOnlyWithLayerMask = ((0, pr.j)(this, dr), (0, pr.j)(this, Ir, 0)), this._lightmapMode = ((0, pr.j)(this, Xr), (0, pr.j)(this, Mr, 0)), this._shadowGenerators = ((0, pr.j)(this, hr), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, Kr || this.rM().addLight(this), this._uniformBuffer = new kr.e(this.rM().zB(), void 0, void 0, tr), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], Kr || this._resyncMeshes()
-        }
-        transferTexturesToEffect(rr, Lr) {
-          return this
-        }
-        _bindLight(rr, Lr, tr, pr) {
-          let sr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-          const Kr = rr.toString();
-          let br = !1;
-          if (this._uniformBuffer.bindToEffect(tr, "Light" + Kr), this._renderId !== Lr.getRenderId() || this._lastUseSpecular !== pr || !this._uniformBuffer.useUbo) {
-            this._renderId = Lr.getRenderId(), this._lastUseSpecular = pr;
-            const rr = this.getScaledIntensity();
-            this.transferToEffect(tr, Kr), this.diffuse.scaleToRef(rr, Cr.k.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", Cr.k.Color3[0], this.range, Kr), pr && (this.specular.scaleToRef(rr, Cr.k.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", Cr.k.Color3[1], this.radius, Kr)), br = !0
-          }
-          if (this.transferTexturesToEffect(tr, Kr), Lr.shadowsEnabled && this.shadowEnabled && sr) {
-            const rr = this.getShadowGenerator(Lr.activeCamera) ?? this.getShadowGenerator();
-            rr && (rr.bindShadowLight(Kr, tr), br = !0)
-          }
-          br ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
-        }
-        getClassName() {
-          return "Light"
-        }
-        toString(rr) {
-          let Lr = "Name: " + this.name;
-          if (Lr += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
-            for (let tr = 0; tr < this.animations.length; tr++) Lr += ", animation[0]: " + this.animations[tr].toString(rr);
-          return Lr
-        }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.fn() || this._resyncMeshes()
-        }
-        UH(rr) {
-          super.UH(rr), this._resyncMeshes()
-        }
-        getShadowGenerator() {
-          let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-          return null === this._shadowGenerators ? null : this._shadowGenerators.get(rr) ?? null
-        }
-        getShadowGenerators() {
-          return this._shadowGenerators
-        }
-        getAbsolutePosition() {
-          return Kr.r.Zero()
-        }
-        canAffectMesh(rr) {
-          return !rr || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(rr)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(rr)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & rr.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & rr.layerMask)))
-        }
-        dispose(rr) {
-          let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._shadowGenerators) {
-            const rr = this._shadowGenerators.values();
-            for (let Lr = rr.next(); !0 !== Lr.done; Lr = rr.next()) {
-              Lr.value.dispose()
-            }
-            this._shadowGenerators = null
-          }
-          if (this.rM().stopAnimation(this), this._parentContainer) {
-            const rr = this._parentContainer.lights.indexOf(this);
-            rr > -1 && this._parentContainer.lights.splice(rr, 1), this._parentContainer = null
-          }
-          for (const tr of this.rM().meshes) tr._removeLightSource(this, !0);
-          this._uniformBuffer.dispose(), this.rM().removeLight(this), super.dispose(rr, Lr)
-        }
-        getTypeID() {
-          return 0
-        }
-        getScaledIntensity() {
-          return this._photometricScale * this.intensity
-        }
-        clone(Lr) {
-          let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          const pr = rr.GetConstructorFromName(this.getTypeID(), Lr, this.rM());
-          if (!pr) return null;
-          const sr = Nr.e.Clone(pr, this);
-          return Lr && (sr.name = Lr), tr && (sr.parent = tr), sr.UH(this.isEnabled()), this.onClonedObservable.notifyObservers(sr), sr
-        }
-        serialize() {
-          const rr = Nr.e.Serialize(this);
-          if (rr.uniqueId = this.uniqueId, rr.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(rr), this.excludedMeshes.length > 0) {
-            rr.excludedMeshesIds = [];
-            for (const Lr of this.excludedMeshes) rr.excludedMeshesIds.push(Lr.id)
-          }
-          if (this.includedOnlyMeshes.length > 0) {
-            rr.includedOnlyMeshesIds = [];
-            for (const Lr of this.includedOnlyMeshes) rr.includedOnlyMeshesIds.push(Lr.id)
-          }
-          return Nr.e.AppendSerializedAnimations(this, rr), rr.Ye = this.serializeAnimationRanges(), rr.isEnabled = this.isEnabled(), rr
-        }
-        static GetConstructorFromName(rr, Lr, tr) {
-          const pr = br.d.Construct("Light_Type_" + rr, Lr, tr);
-          return pr || null
-        }
-        static Parse(Lr, tr) {
-          let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const sr = rr.GetConstructorFromName(Lr.type, Lr.name, tr);
-          if (!sr) return null;
-          const Kr = Nr.e.Parse(sr, Lr, tr, pr);
-          if (Lr.excludedMeshesIds && (Kr._excludedMeshesIds = Lr.excludedMeshesIds), Lr.includedOnlyMeshesIds && (Kr._includedOnlyMeshesIds = Lr.includedOnlyMeshesIds), void 0 !== Lr.parentId && (Kr._waitingParentId = Lr.parentId), void 0 !== Lr.parentInstanceIndex && (Kr._waitingParentInstanceIndex = Lr.parentInstanceIndex), void 0 !== Lr.falloffType && (Kr.falloffType = Lr.falloffType), void 0 !== Lr.lightmapMode && (Kr.lightmapMode = Lr.lightmapMode), Lr.animations) {
-            for (let rr = 0; rr < Lr.animations.length; rr++) {
-              const tr = Lr.animations[rr],
-                pr = (0, Sr.d)("BABYLON.Animation");
-              pr && Kr.animations.push(pr.Parse(tr))
-            }
-            br.d.ParseAnimationRanges(Kr, Lr, tr)
-          }
-          return Lr.autoAnimate && tr.beginAnimation(Kr, Lr.autoAnimateFrom, Lr.autoAnimateTo, Lr.autoAnimateLoop, Lr.autoAnimateSpeed || 1), void 0 !== Lr.isEnabled && Kr.UH(Lr.isEnabled), Kr._onParsed(Lr, tr, pr), Kr
-        }
-        _onParsed(rr, Lr) {}
-        _hookArrayForExcluded(rr) {
-          var Lr = this;
-          const tr = rr.push;
-          rr.push = function() {
-            for (var pr = arguments.length, sr = new Array(pr), Kr = 0; Kr < pr; Kr++) sr[Kr] = arguments[Kr];
-            const Cr = tr.apply(rr, sr);
-            if (Lr._clusteredContainer) return Cr;
-            for (const rr of sr) rr._resyncLightSource(Lr);
-            return Cr
-          };
-          const pr = rr.splice;
-          rr.splice = (Lr, tr) => {
-            const sr = pr.call(rr, Lr, tr ?? rr.length);
-            if (this._clusteredContainer) return sr;
-            for (const rr of sr) rr._resyncLightSource(this);
-            return sr
-          }, this._resyncMeshes()
-        }
-        _hookArrayForIncludedOnly(rr) {
-          var Lr = this;
-          const tr = rr.push;
-          rr.push = function() {
-            for (var pr = arguments.length, sr = new Array(pr), Kr = 0; Kr < pr; Kr++) sr[Kr] = arguments[Kr];
-            const Cr = tr.apply(rr, sr);
-            return Lr._resyncMeshes(), Cr
-          };
-          const pr = rr.splice;
-          rr.splice = (Lr, tr) => {
-            const sr = pr.call(rr, Lr, tr ?? rr.length);
-            return this._resyncMeshes(), sr
-          }, this._resyncMeshes()
-        }
-        _resyncMeshes() {
-          if (!this._clusteredContainer)
-            for (const rr of this.rM().meshes) rr._resyncLightSource(this)
-        }
-        _markMeshesAsLightDirty() {
-          for (const rr of this.rM().meshes) - 1 !== rr.lightSources.indexOf(this) && rr._markSubMeshesAsLightDirty()
-        }
-        _computePhotometricScale() {
-          this._photometricScale = this._getPhotometricScale(), this.rM().resetCachedMaterial()
-        }
-        _getPhotometricScale() {
-          let Lr = 0;
-          const tr = this.getTypeID();
-          let pr = this.intensityMode;
-          switch (pr === rr.INTENSITYMODE_AUTOMATIC && (pr = tr === rr.LIGHTTYPEID_DIRECTIONALLIGHT ? rr.INTENSITYMODE_ILLUMINANCE : rr.INTENSITYMODE_LUMINOUSINTENSITY), tr) {
-            case rr.LIGHTTYPEID_POINTLIGHT:
-            case rr.LIGHTTYPEID_SPOTLIGHT:
-              switch (pr) {
-                case rr.INTENSITYMODE_LUMINOUSPOWER:
-                  Lr = 1 / (4 * Math.PI);
-                  break;
-                case rr.INTENSITYMODE_LUMINOUSINTENSITY:
-                  Lr = 1;
-                  break;
-                case rr.INTENSITYMODE_LUMINANCE:
-                  Lr = this.radius * this.radius
-              }
-              break;
-            case rr.LIGHTTYPEID_DIRECTIONALLIGHT:
-              switch (pr) {
-                case rr.INTENSITYMODE_ILLUMINANCE:
-                  Lr = 1;
-                  break;
-                case rr.INTENSITYMODE_LUMINANCE: {
-                  let rr = this.radius;
-                  rr = Math.max(rr, .001);
-                  Lr = 2 * Math.PI * (1 - Math.cos(rr));
-                  break
-                }
-              }
-              break;
-            case rr.LIGHTTYPEID_HEMISPHERICLIGHT:
-            case rr.LIGHTTYPEID_RECT_AREALIGHT:
-              Lr = 1
-          }
-          return Lr
-        }
-        _reorderLightsInScene() {
-          const rr = this.rM();
-          0 != this._renderPriority && (rr.requireLightSorting = !0), this.rM().sortLightsByPriority()
-        }
-        areLightTexturesReady() {
-          return !0
-        }
-        _isReady() {
-          return !0
-        }
-      }, Lr = new WeakMap, (() => {
-        const Lr = "function" === typeof Symbol && Symbol.metadata ? Object.create(lr[Symbol.metadata] ?? null) : void 0;
-        tr = [(0, sr.o)()], yr = [(0, sr.o)()], qr = [(0, sr.T)()], Br = [(0, sr.T)()], ar = [(0, sr.T)()], er = [(0, sr.T)()], Zr = [(0, sr.T)()], vr = [(0, sr.T)()], wr = [(0, sr.h)("_reorderLightsInScene")], xr = [(0, sr.T)("shadowEnabled")], jr = [(0, sr.T)("excludeWithLayerMask")], gr = [(0, sr.T)("includeOnlyWithLayerMask")], cr = [(0, sr.T)("lightmapMode")], (0, pr.h)(rr, null, ar, {
-          kind: "getter",
-          name: "range",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "range" in rr,
-            get: rr => rr.range
-          },
-          metadata: Lr
-        }, null, fr), (0, pr.h)(rr, null, er, {
-          kind: "getter",
-          name: "intensityMode",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "intensityMode" in rr,
-            get: rr => rr.intensityMode
-          },
-          metadata: Lr
-        }, null, fr), (0, pr.h)(rr, null, Zr, {
-          kind: "getter",
-          name: "radius",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "radius" in rr,
-            get: rr => rr.radius
-          },
-          metadata: Lr
-        }, null, fr), (0, pr.h)(rr, null, wr, {
-          kind: "accessor",
-          name: "renderPriority",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "renderPriority" in rr,
-            get: rr => rr.renderPriority,
-            set: (rr, Lr) => {
-              rr.renderPriority = Lr
-            }
-          },
-          metadata: Lr
-        }, Wr, Pr), (0, pr.h)(null, null, tr, {
-          kind: "field",
-          name: "diffuse",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "diffuse" in rr,
-            get: rr => rr.diffuse,
-            set: (rr, Lr) => {
-              rr.diffuse = Lr
-            }
-          },
-          metadata: Lr
-        }, ur, Hr), (0, pr.h)(null, null, yr, {
-          kind: "field",
-          name: "specular",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "specular" in rr,
-            get: rr => rr.specular,
-            set: (rr, Lr) => {
-              rr.specular = Lr
-            }
-          },
-          metadata: Lr
-        }, Er, Yr), (0, pr.h)(null, null, qr, {
-          kind: "field",
-          name: "falloffType",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "falloffType" in rr,
-            get: rr => rr.falloffType,
-            set: (rr, Lr) => {
-              rr.falloffType = Lr
-            }
-          },
-          metadata: Lr
-        }, Fr, ir), (0, pr.h)(null, null, Br, {
-          kind: "field",
-          name: "intensity",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "intensity" in rr,
-            get: rr => rr.intensity,
-            set: (rr, Lr) => {
-              rr.intensity = Lr
-            }
-          },
-          metadata: Lr
-        }, nr, Dr), (0, pr.h)(null, null, vr, {
-          kind: "field",
-          name: "_renderPriority",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "_renderPriority" in rr,
-            get: rr => rr._renderPriority,
-            set: (rr, Lr) => {
-              rr._renderPriority = Lr
-            }
-          },
-          metadata: Lr
-        }, Tr, Jr), (0, pr.h)(null, null, xr, {
-          kind: "field",
-          name: "_shadowEnabled",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "_shadowEnabled" in rr,
-            get: rr => rr._shadowEnabled,
-            set: (rr, Lr) => {
-              rr._shadowEnabled = Lr
-            }
-          },
-          metadata: Lr
-        }, or, Or), (0, pr.h)(null, null, jr, {
-          kind: "field",
-          name: "_excludeWithLayerMask",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "_excludeWithLayerMask" in rr,
-            get: rr => rr._excludeWithLayerMask,
-            set: (rr, Lr) => {
-              rr._excludeWithLayerMask = Lr
-            }
-          },
-          metadata: Lr
-        }, Ar, dr), (0, pr.h)(null, null, gr, {
-          kind: "field",
-          name: "_includeOnlyWithLayerMask",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "_includeOnlyWithLayerMask" in rr,
-            get: rr => rr._includeOnlyWithLayerMask,
-            set: (rr, Lr) => {
-              rr._includeOnlyWithLayerMask = Lr
-            }
-          },
-          metadata: Lr
-        }, Ir, Xr), (0, pr.h)(null, null, cr, {
-          kind: "field",
-          name: "_lightmapMode",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "_lightmapMode" in rr,
-            get: rr => rr._lightmapMode,
-            set: (rr, Lr) => {
-              rr._lightmapMode = Lr
-            }
-          },
-          metadata: Lr
-        }, Mr, hr), Lr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Lr
-        })
-      })(), rr.FALLOFF_DEFAULT = Rr.c.FALLOFF_DEFAULT, rr.FALLOFF_PHYSICAL = Rr.c.FALLOFF_PHYSICAL, rr.FALLOFF_GLTF = Rr.c.FALLOFF_GLTF, rr.FALLOFF_STANDARD = Rr.c.FALLOFF_STANDARD, rr.LIGHTMAP_DEFAULT = Rr.c.LIGHTMAP_DEFAULT, rr.LIGHTMAP_SPECULAR = Rr.c.LIGHTMAP_SPECULAR, rr.LIGHTMAP_SHADOWSONLY = Rr.c.LIGHTMAP_SHADOWSONLY, rr.INTENSITYMODE_AUTOMATIC = Rr.c.INTENSITYMODE_AUTOMATIC, rr.INTENSITYMODE_LUMINOUSPOWER = Rr.c.INTENSITYMODE_LUMINOUSPOWER, rr.INTENSITYMODE_LUMINOUSINTENSITY = Rr.c.INTENSITYMODE_LUMINOUSINTENSITY, rr.INTENSITYMODE_ILLUMINANCE = Rr.c.INTENSITYMODE_ILLUMINANCE, rr.INTENSITYMODE_LUMINANCE = Rr.c.INTENSITYMODE_LUMINANCE, rr.LIGHTTYPEID_POINTLIGHT = Rr.c.LIGHTTYPEID_POINTLIGHT, rr.LIGHTTYPEID_DIRECTIONALLIGHT = Rr.c.LIGHTTYPEID_DIRECTIONALLIGHT, rr.LIGHTTYPEID_SPOTLIGHT = Rr.c.LIGHTTYPEID_SPOTLIGHT, rr.LIGHTTYPEID_HEMISPHERICLIGHT = Rr.c.LIGHTTYPEID_HEMISPHERICLIGHT, rr.LIGHTTYPEID_RECT_AREALIGHT = Rr.c.LIGHTTYPEID_RECT_AREALIGHT, rr
-    })()
-  },
-  42988: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Nr
-    });
-    var pr = tr(42778),
-      sr = tr(39282),
-      Kr = tr(42784),
-      Cr = tr(39312),
-      br = tr(39303),
-      kr = tr(42666),
-      Sr = tr(42797);
-    class Rr {
+      }))
+    }
+
+    function kU(UU) {
+      return IDBKeyRange.bound([UU], [UU, []])
+    }
+
+    function MU(UU, oU) {
+      return IDBKeyRange.bound([UU, oU], [UU, oU, []])
+    }
+    class ZU {
       constructor() {
-        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new Cr.c, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new Cr.c, this._inheritVisibility = !1, this._isVisible = !0
+        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+      }
+      get working() {
+        return !this.failed
+      }
+      static get supported() {
+        try {
+          return "undefined" !== typeof indexedDB
+        } catch {
+          return !1
+        }
+      }
+      putRecording(UU) {
+        this.write(["recordings"], (oU => {
+          oU.objectStore("recordings").put(UU)
+        }))
+      }
+      putVideoSequence(UU, oU, yU) {
+        this.write(["recordings", "videoSequences"], (qU => {
+          qU.objectStore("recordings").put(UU), qU.objectStore("videoSequences").put({
+            recordingId: UU.recordingId,
+            segmentId: oU,
+            sequence: yU
+          })
+        }))
+      }
+      appendVideo(UU, oU) {
+        this.write(["videoHeaders", "videoChunks"], (yU => {
+          yU.objectStore("videoHeaders").put(UU);
+          const qU = yU.objectStore("videoChunks");
+          for (const UU of oU) qU.put(UU)
+        }))
+      }
+      putVideoProgress(UU, oU) {
+        this.write(["videoProgress", "videoChunks"], (yU => {
+          if (yU.objectStore("videoProgress").put(UU), oU > 0) {
+            const {
+              recordingId: qU,
+              segmentId: RU
+            } = UU;
+            yU.objectStore("videoChunks").delete(IDBKeyRange.bound([qU, RU, 0], [qU, RU, oU], !1, !0))
+          }
+        }))
+      }
+      removeVideoChunks(UU, oU) {
+        this.write(["videoChunks"], (yU => {
+          yU.objectStore("videoChunks").delete(MU(UU, oU))
+        }))
+      }
+      removeVideo(UU, oU) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (yU => {
+          yU.objectStore("videoHeaders").delete([UU, oU]), yU.objectStore("videoChunks").delete(MU(UU, oU)), yU.objectStore("videoSequences").delete([UU, oU]), yU.objectStore("videoProgress").delete([UU, oU])
+        }))
+      }
+      putTelemetry(UU) {
+        this.write(["telemetry"], (oU => {
+          oU.objectStore("telemetry").put(UU)
+        }))
+      }
+      removeTelemetry(UU, oU) {
+        this.write(["telemetry"], (yU => {
+          yU.objectStore("telemetry").delete([UU, oU])
+        }))
+      }
+      putDom(UU) {
+        this.write(["dom"], (oU => {
+          oU.objectStore("dom").put(UU)
+        }))
+      }
+      queueDom(UU, oU, yU) {
+        this.write(["recordings", "dom", "domTail"], (qU => {
+          qU.objectStore("recordings").put(UU), qU.objectStore("dom").put(oU), qU.objectStore("domTail").delete(MU(oU.recordingId, yU))
+        }), (qU => {
+          console.warn(`Session replay couldn't journal page recording chunk ${oU.sequence}; a closing tab may lose it.`, qU), this.write(["recordings", "domTail"], (qU => {
+            qU.objectStore("recordings").put(UU), qU.objectStore("domTail").delete(MU(oU.recordingId, yU))
+          }))
+        }))
+      }
+      putDomTail(UU) {
+        this.tailRecordings.add(UU.recordingId), this.write(["domTail"], (oU => {
+          oU.objectStore("domTail").put(UU)
+        }))
+      }
+      removeDomTail(UU, oU) {
+        this.write(["domTail"], (yU => {
+          yU.objectStore("domTail").delete(MU(UU, oU))
+        }))
+      }
+      removeDom(UU, oU) {
+        this.write(["dom"], (yU => {
+          yU.objectStore("dom").delete([UU, oU])
+        }))
+      }
+      async listRecordings() {
+        const UU = await this.open();
+        return await DU(UU.transaction("recordings", "readonly").objectStore("recordings").getAll())
+      }
+      async read(UU) {
+        const oU = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"], "readonly"),
+          yU = kU(UU.recordingId),
+          qU = UU => DU(oU.objectStore(UU).getAll(yU)),
+          [RU, VU, MU, ZU, nU, TU, hU] = await Promise.all([qU("videoHeaders"), qU("videoChunks"), qU("videoSequences"), qU("videoProgress"), qU("telemetry"), qU("dom"), qU("domTail")]);
+        return {
+          recording: UU,
+          telemetry: nU,
+          dom: TU,
+          domTails: hU,
+          video: RU.map((UU => {
+            var oU, yU, qU;
+            return {
+              header: UU,
+              sequence: null !== (oU = null === (yU = MU.find((oU => oU.segmentId === UU.segmentId))) || void 0 === yU ? void 0 : yU.sequence) && void 0 !== oU ? oU : null,
+              progress: null !== (qU = ZU.find((oU => oU.segmentId === UU.segmentId))) && void 0 !== qU ? qU : null,
+              chunks: VU.filter((oU => oU.segmentId === UU.segmentId))
+            }
+          }))
+        }
+      }
+      async deleteRecording(UU) {
+        const oU = (await this.open()).transaction([...RU], "readwrite");
+        oU.objectStore("recordings").delete(UU);
+        for (const yU of RU.slice(1)) oU.objectStore(yU).delete(kU(UU));
+        await VU(oU)
+      }
+      async forgetSent(UU, oU) {
+        const yU = (await this.open()).transaction([...RU], "readwrite"),
+          {
+            recordingId: qU
+          } = UU;
+        yU.objectStore("recordings").put(UU);
+        for (const RU of oU.videoSegmentIds) yU.objectStore("videoHeaders").delete([qU, RU]), yU.objectStore("videoChunks").delete(MU(qU, RU)), yU.objectStore("videoSequences").delete([qU, RU]), yU.objectStore("videoProgress").delete([qU, RU]);
+        for (const RU of oU.telemetrySequences) yU.objectStore("telemetry").delete([qU, RU]);
+        for (const RU of oU.domSequences) yU.objectStore("dom").delete([qU, RU]);
+        for (const RU of oU.domTailChunks) yU.objectStore("domTail").delete(MU(qU, RU));
+        await VU(yU)
+      }
+      write(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU => {
+          this.fail(UU)
+        };
+        if (this.failed) return;
+        const qU = qU => {
+          try {
+            var RU;
+            const DU = qU.transaction(UU, "readwrite");
+            oU(DU), null === (RU = DU.commit) || void 0 === RU || RU.call(DU), VU(DU).catch(yU)
+          } catch (DU) {
+            yU(DU)
+          }
+        };
+        null === this.db ? this.open().then(qU, (UU => {
+          this.fail(UU)
+        })) : qU(this.db)
+      }
+      fail(UU) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", UU), this.dropTails())
+      }
+      dropTails() {
+        if (null === this.db || 0 === this.tailRecordings.size) return;
+        const UU = UU => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", UU)
+        };
+        try {
+          const oU = this.db.transaction(["domTail"], "readwrite");
+          for (const UU of this.tailRecordings) oU.objectStore("domTail").delete(kU(UU));
+          VU(oU).catch(UU)
+        } catch (oU) {
+          UU(oU)
+        }
+      }
+      open() {
+        return this.opening ??= new Promise(((UU, oU) => {
+          const yU = indexedDB.open(qU.i, 4);
+          yU.onupgradeneeded = UU => {
+            const oU = yU.result;
+            UU.oldVersion < 1 && (oU.createObjectStore("recordings", {
+              keyPath: "recordingId"
+            }), oU.createObjectStore("videoHeaders", {
+              keyPath: ["recordingId", "segmentId"]
+            }), oU.createObjectStore("videoChunks", {
+              keyPath: ["recordingId", "segmentId", "index"]
+            }), oU.createObjectStore("videoSequences", {
+              keyPath: ["recordingId", "segmentId"]
+            }), oU.createObjectStore("telemetry", {
+              keyPath: ["recordingId", "sequence"]
+            })), UU.oldVersion < 2 && oU.createObjectStore("videoProgress", {
+              keyPath: ["recordingId", "segmentId"]
+            }), UU.oldVersion < 3 && oU.createObjectStore("dom", {
+              keyPath: ["recordingId", "sequence"]
+            }), oU.createObjectStore("domTail", {
+              keyPath: ["recordingId", "chunkIndex", "fromChar"]
+            })
+          };
+          let RU = !1;
+          yU.onblocked = () => {
+            RU = !0, oU(new Error("An older tab holds the upload journal at an earlier version"))
+          }, yU.onsuccess = () => {
+            RU ? yU.result.close() : (this.db = yU.result, this.db.onversionchange = () => {
+              var UU;
+              this.dropTails(), null === (UU = this.db) || void 0 === UU || UU.close(), this.db = null, this.opening = null
+            }, UU(yU.result))
+          }, yU.onerror = () => {
+            oU(yU.error)
+          }
+        })), this.opening
       }
     }
-    let Nr = (() => {
-      var rr;
-      let Lr, tr, Nr, yr, qr, Br = [],
-        ar = [],
-        er = [],
-        Zr = [],
-        vr = [],
-        wr = [],
-        xr = [],
-        jr = [],
-        gr = [],
-        cr = [];
-      return rr = class {
-        static AddNodeConstructor(rr, Lr) {
-          this._NodeConstructors[rr] = Lr
-        }
-        static Construct(rr, Lr, tr, pr) {
-          const sr = this._NodeConstructors[rr];
-          return sr ? sr(Lr, tr, pr) : null
-        }
-        set accessibilityTag(rr) {
-          this._accessibilityTag = rr, this.onAccessibilityTagChangedObservable.notifyObservers(rr)
-        }
-        get accessibilityTag() {
-          return this._accessibilityTag
-        }
-        get doNotSerialize() {
-          return !!this._nodeDataStorage._doNotSerialize || !!this._parentNode && this._parentNode.doNotSerialize
-        }
-        set doNotSerialize(rr) {
-          this._nodeDataStorage._doNotSerialize = rr
-        }
-        fn() {
-          return this._nodeDataStorage._isDisposed
-        }
-        set parent(rr) {
-          if (this._parentNode === rr) return;
-          const Lr = this._parentNode;
-          if (this._parentNode && void 0 !== this._parentNode._children && null !== this._parentNode._children) {
-            const Lr = this._parentNode._children.indexOf(this); - 1 !== Lr && this._parentNode._children.splice(Lr, 1), rr || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
-          }
-          this._parentNode = rr, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), Lr || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
-        }
-        get parent() {
-          return this._parentNode
-        }
-        get inheritVisibility() {
-          return this._nodeDataStorage._inheritVisibility
-        }
-        set inheritVisibility(rr) {
-          this._nodeDataStorage._inheritVisibility = rr
-        }
-        get isVisible() {
-          return !(this.inheritVisibility && this._parentNode && !this._parentNode.isVisible) && this._nodeDataStorage._isVisible
-        }
-        set isVisible(rr) {
-          this._nodeDataStorage._isVisible = rr
-        }
-        _serializeAsParent(rr) {
-          rr.parentId = this.uniqueId
-        }
-        _addToSceneRootNodes() {
-          -1 === this._nodeDataStorage._sceneRootNodesIndex && (this._nodeDataStorage._sceneRootNodesIndex = this._scene.rootNodes.length, this._scene.rootNodes.push(this))
-        }
-        _removeFromSceneRootNodes() {
-          if (-1 !== this._nodeDataStorage._sceneRootNodesIndex) {
-            const rr = this._scene.rootNodes,
-              Lr = rr.length - 1;
-            rr[this._nodeDataStorage._sceneRootNodesIndex] = rr[Lr], rr[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
-          }
-        }
-        get animationPropertiesOverride() {
-          return this._animationPropertiesOverride ? this._animationPropertiesOverride : this._scene.animationPropertiesOverride
-        }
-        set animationPropertiesOverride(rr) {
-          this._animationPropertiesOverride = rr
-        }
-        getClassName() {
-          return "Node"
-        }
-        set onDispose(rr) {
-          this._onDisposeObserver && this.pM.remove(this._onDisposeObserver), this._onDisposeObserver = this.pM.add(rr)
-        }
-        get onEnabledStateChangedObservable() {
-          return this._nodeDataStorage._onEnabledStateChangedObservable
-        }
-        get onEffectiveEnabledStateChangedObservable() {
-          var rr;
-          return (rr = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (rr._onEffectiveEnabledStateChangedObservable = new Cr.c)
-        }
-        get onClonedObservable() {
-          return this._nodeDataStorage._onClonedObservable
-        }
-        constructor(rr) {
-          let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-            tr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-          this._isDirty = !1, this._nodeDataStorage = new Rr, this.name = (0, pr.j)(this, Br, void 0), this.id = ((0, pr.j)(this, ar), (0, pr.j)(this, er, void 0)), this.uniqueId = ((0, pr.j)(this, Zr), (0, pr.j)(this, vr, void 0)), this.state = ((0, pr.j)(this, wr), (0, pr.j)(this, xr, "")), this.metadata = ((0, pr.j)(this, jr), (0, pr.j)(this, gr, null)), this._internalMetadata = (0, pr.j)(this, cr), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new Cr.c, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = sr.c.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.pM = new Cr.c, this._onDisposeObserver = null, this._behaviors = new Array, this.name = rr, this.id = rr, this._scene = Lr || br.c.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), tr && this._addToSceneRootNodes()
-        }
-        rM() {
-          return this._scene
-        }
-        zB() {
-          return this._scene.zB()
-        }
-        addBehavior(rr) {
-          let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return -1 !== this._behaviors.indexOf(rr) || (rr.init(), this._scene.isLoading && !Lr ? this._scene.onDataLoadedObservable.addOnce((() => {
-            this._behaviors.includes(rr) && rr.attach(this)
-          })) : rr.attach(this), this._behaviors.push(rr)), this
-        }
-        removeBehavior(rr) {
-          const Lr = this._behaviors.indexOf(rr);
-          return -1 === Lr || (this._behaviors.splice(Lr, 1), rr.detach()), this
-        }
-        get behaviors() {
-          return this._behaviors
-        }
-        getBehaviorByName(rr) {
-          for (const Lr of this._behaviors)
-            if (Lr.name === rr) return Lr;
-          return null
-        }
-        getWorldMatrix() {
-          return this._currentRenderId !== this._scene.getRenderId() && this.computeWorldMatrix(), this._worldMatrix
-        }
-        _getWorldMatrixDeterminant() {
-          return this._worldMatrixDeterminantIsDirty && (this._worldMatrixDeterminantIsDirty = !1, this._worldMatrixDeterminant = this._worldMatrix.determinant()), this._worldMatrixDeterminant
-        }
-        get worldMatrixFromCache() {
-          return this._worldMatrix
-        }
-        _initCache() {
-          this._cache = {}
-        }
-        updateCache(rr) {
-          !rr && this.isSynchronized() || this._updateCache()
-        }
-        _getActionManagerForTrigger(rr) {
-          return this.parent ? this.parent._getActionManagerForTrigger(rr, !1) : null
-        }
-        _updateCache(rr) {}
-        _isSynchronized() {
-          return !0
-        }
-        _markSyncedWithParent() {
-          this._parentNode && (this._parentUpdateId = this._parentNode._childUpdateId)
-        }
-        isSynchronizedWithParent() {
-          return !this._parentNode || !this._parentNode._isDirty && this._parentUpdateId === this._parentNode._childUpdateId && this._parentNode.isSynchronized()
-        }
-        isSynchronized() {
-          return !(this._parentNode && !this.isSynchronizedWithParent()) && this._isSynchronized()
-        }
-        isReady() {
-          return this._nodeDataStorage._isReady
-        }
-        Zsr(rr) {
-          return this._currentRenderId = Number.MAX_VALUE, this._isDirty = !0, this
-        }
-        isEnabled() {
-          return !1 === (!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) ? this._nodeDataStorage._isEnabled : !!this._nodeDataStorage._isEnabled && this._nodeDataStorage._isParentEnabled
-        }
-        _hasEffectiveEnabledStateObservers() {
-          const rr = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
-          return !!rr && rr.hasObservers()
-        }
-        _syncParentEnabledState() {
-          const rr = this._hasEffectiveEnabledStateObservers(),
-            Lr = rr ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isParentEnabled = !this._parentNode || this._parentNode.isEnabled(), this._children)
-            for (const tr of this._children) tr._syncParentEnabledState();
-          if (rr) {
-            const rr = this.isEnabled();
-            rr !== Lr && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(rr)
-          }
-        }
-        UH(rr) {
-          if (this._nodeDataStorage._isEnabled === rr) return;
-          const Lr = this._hasEffectiveEnabledStateObservers(),
-            tr = Lr ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isEnabled = rr, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(rr), Lr) {
-            const rr = this.isEnabled();
-            rr !== tr && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(rr)
-          }
-        }
-        isDescendantOf(rr) {
-          return !!this.parent && (this.parent === rr || this.parent.isDescendantOf(rr))
-        }
-        _getDescendants(rr) {
-          let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-            tr = arguments.length > 2 ? arguments[2] : void 0;
-          if (this._children)
-            for (let pr = 0; pr < this._children.length; pr++) {
-              const sr = this._children[pr];
-              tr && !tr(sr) || rr.push(sr), Lr || sr._getDescendants(rr, !1, tr)
-            }
-        }
-        getDescendants(rr, Lr) {
-          const tr = [];
-          return this._getDescendants(tr, rr, Lr), tr
-        }
-        getChildMeshes(rr, Lr) {
-          const tr = [];
-          return this._getDescendants(tr, rr, (rr => (!Lr || Lr(rr)) && void 0 !== rr.cullingStrategy)), tr
-        }
-        getChildren(rr) {
-          let Lr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          return this.getDescendants(Lr, rr)
-        }
-        _setReady(rr) {
-          rr !== this._nodeDataStorage._isReady && (rr ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
-        }
-        getAnimationByName(rr) {
-          for (let Lr = 0; Lr < this.animations.length; Lr++) {
-            const tr = this.animations[Lr];
-            if (tr.name === rr) return tr
-          }
-          return null
-        }
-        createAnimationRange(Lr, tr, pr) {
-          if (!this._ranges[Lr]) {
-            this._ranges[Lr] = rr._AnimationRangeFactory(Lr, tr, pr);
-            for (let rr = 0, sr = this.animations.length; rr < sr; rr++) this.animations[rr] && this.animations[rr].createRange(Lr, tr, pr)
-          }
-        }
-        deleteAnimationRange(rr) {
-          let Lr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          for (let tr = 0, pr = this.animations.length; tr < pr; tr++) this.animations[tr] && this.animations[tr].deleteRange(rr, Lr);
-          this._ranges[rr] = null
-        }
-        getAnimationRange(rr) {
-          return this._ranges[rr] || null
-        }
-        clone(Lr, tr, pr) {
-          const sr = Sr.e.Clone((() => new rr(Lr, this.rM())), this);
-          if (tr && (sr.parent = tr), !pr) {
-            const rr = this.getDescendants(!0);
-            for (let tr = 0; tr < rr.length; tr++) {
-              const pr = rr[tr];
-              pr.clone(Lr + "." + pr.name, sr)
-            }
-          }
-          return sr
-        }
-        getAnimationRanges() {
-          const rr = [];
-          let Lr;
-          for (Lr in this._ranges) rr.push(this._ranges[Lr]);
-          return rr
-        }
-        beginAnimation(rr, Lr, tr, pr) {
-          const sr = this.getAnimationRange(rr);
-          return sr ? this._scene.beginAnimation(this, sr.from, sr.to, Lr, tr, pr) : null
-        }
-        serializeAnimationRanges() {
-          const rr = [];
-          for (const Lr in this._ranges) {
-            const tr = this._ranges[Lr];
-            if (!tr) continue;
-            const pr = {};
-            pr.name = Lr, pr.from = tr.from, pr.to = tr.to, rr.push(pr)
-          }
-          return rr
-        }
-        computeWorldMatrix(rr) {
-          return this._worldMatrix || (this._worldMatrix = sr.c.Identity()), this._worldMatrix
-        }
-        dispose(rr) {
-          let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._nodeDataStorage._isDisposed = !0, !rr) {
-            const tr = this.getDescendants(!0);
-            for (const pr of tr) pr.dispose(rr, Lr)
-          }
-          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.pM.notifyObservers(this), this.pM.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
-          for (const tr of this._behaviors) tr.detach();
-          this._behaviors.length = 0, this.metadata = null
-        }
-        static ParseAnimationRanges(rr, Lr, tr) {
-          if (Lr.Ye)
-            for (let pr = 0; pr < Lr.Ye.length; pr++) {
-              const tr = Lr.Ye[pr];
-              rr.createAnimationRange(tr.name, tr.from, tr.to)
-            }
-        }
-        getHierarchyBoundingVectors() {
-          let rr, Lr, tr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-            pr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          this.rM().incrementRenderId(), this.computeWorldMatrix(!0);
-          const Kr = this;
-          if (Kr.YG && Kr.hY) {
-            const tr = Kr.YG();
-            rr = tr.boundingBox.minimumWorld.clone(), Lr = tr.boundingBox.maximumWorld.clone()
-          } else rr = new sr.r(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), Lr = new sr.r(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-          if (tr) {
-            const tr = this.getDescendants(!1);
-            for (const Kr of tr) {
-              const tr = Kr;
-              if (tr.computeWorldMatrix(!0), pr && !pr(tr)) continue;
-              if (!tr.YG || 0 === tr.getTotalVertices()) continue;
-              const Cr = tr.YG().boundingBox,
-                br = Cr.minimumWorld,
-                kr = Cr.maximumWorld;
-              sr.r.CheckExtends(br, rr, Lr), sr.r.CheckExtends(kr, rr, Lr)
-            }
-          }
-          return {
-            min: rr,
-            max: Lr
-          }
-        }
-      }, (() => {
-        const sr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Lr = [(0, Kr.T)()], tr = [(0, Kr.T)()], Nr = [(0, Kr.T)()], yr = [(0, Kr.T)()], qr = [(0, Kr.T)()], (0, pr.h)(null, null, Lr, {
-          kind: "field",
-          name: "name",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "name" in rr,
-            get: rr => rr.name,
-            set: (rr, Lr) => {
-              rr.name = Lr
-            }
+  },
+  42888: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => MU,
+      h: () => DU,
+      j: () => kU
+    });
+    var qU = yU(42875);
+    const RU = new TextEncoder;
+
+    function DU(UU, oU) {
+      return new Blob([RU.encode(`${JSON.stringify(UU)}\n`), oU], {
+        type: "text/plain"
+      })
+    }
+    class VU {
+      constructor(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = UU, this.relay = oU, this.nowMs = yU, this.refused = !1, this.skipUntilMs = 0
+      }
+      async send(UU, oU, yU, RU, VU) {
+        if (this.goesDirect(oU, yU)) return null;
+        const kU = DU({
+            token: this.token,
+            contentType: yU,
+            target: UU
+          }, oU),
+          MU = {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: kU,
+            signal: RU
+          };
+        let ZU;
+        try {
+          const UU = oU.byteLength <= qU.b ? await qU.d.fetch(this.relay.url, MU, kU.size, yU) : await fetch(this.relay.url, MU);
+          if (!UU.ok) throw new Error(`HTTP ${UU.status}`);
+          if (ZU = await UU.json(), "refused" !== ZU.outcome && ("forwarded" !== ZU.outcome || !Number.isInteger(ZU.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(ZU)}`)
+        } catch (nU) {
+          if (!0 === (null === VU || void 0 === VU ? void 0 : VU.aborted)) throw nU;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", nU), this.skipUntilMs = this.nowMs() + 12e4, null
+        }
+        return "refused" === ZU.outcome ? (console.info(`Session replay's part joiner refused to relay (${ZU.reason}); uploading straight to storage.`), this.refused = !0, null) : ZU.status
+      }
+      beacon(UU, oU, yU, qU) {
+        if (this.goesDirect(oU, yU)) return null;
+        const RU = DU({
+          token: this.token,
+          contentType: yU,
+          target: UU
+        }, oU);
+        return qU.sendUploadBeacon(this.relay.url, RU, RU.size)
+      }
+      goesDirect(UU, oU) {
+        return this.refused || this.nowMs() < this.skipUntilMs || UU.byteLength > this.relay.maxBytes || "video/mp4" === oU
+      }
+    }
+
+    function kU(UU) {
+      return void 0 === (null === UU || void 0 === UU ? void 0 : UU.relay) ? null : new VU(UU.token, UU.relay)
+    }
+    class MU {
+      constructor() {
+        this.relays = new Map
+      }
+      for (UU) {
+        let oU = this.relays.get(UU.recordingId);
+        return void 0 === oU && (oU = kU(UU.partJoiner), this.relays.set(UU.recordingId, oU)), oU
+      }
+    }
+  },
+  42899: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => pU,
+      e: () => PU,
+      i: () => MU
+    });
+    var qU = yU(42875),
+      RU = yU(1460),
+      DU = yU(42894);
+    const VU = 1024;
+
+    function kU(UU) {
+      return 6e4 + Math.ceil(UU / 16384 * 1e3)
+    }
+
+    function MU(UU, oU, yU) {
+      const RU = new FormData;
+      let DU = oU.byteLength + VU;
+      for (const [VU, kU] of Object.entries(UU.fields)) RU.append(VU, kU), DU += (0, qU.f)(VU) + (0, qU.f)(kU);
+      return RU.append("file", new Blob([oU], {
+        type: yU
+      })), {
+        form: RU,
+        byteLength: DU
+      }
+    }
+
+    function ZU(UU, oU, yU) {
+      return new DU.e(`Segment ${UU} failed with ${oU}${null===yU?"":` (${yU})`}`, oU, yU)
+    }
+
+    function nU(UU) {
+      if (UU < 200 || UU > 299) throw ZU("POST", UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    }
+
+    function TU(UU, oU) {
+      if ((UU < 200 || UU > 299) && (!oU || 412 !== UU)) throw ZU("PUT", UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }
+    async function hU(UU) {
+      var oU, yU;
+      if (UU.ok) return null;
+      let qU;
+      try {
+        qU = await UU.text()
+      } catch (RU) {
+        return console.warn("Session replay couldn't read storage's error answer", RU), null
+      }
+      return null !== (oU = null === (yU = /<Code>([^<]+)<\/Code>/.exec(qU)) || void 0 === yU ? void 0 : yU[1]) && void 0 !== oU ? oU : null
+    }
+    class PU {
+      constructor(UU) {
+        var oU;
+        let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = UU, this.deadline = void 0, this.relay = void 0, this.deadline = yU.deadline, this.relay = null !== (oU = yU.relay) && void 0 !== oU ? oU : null
+      }
+      requestPutUrl(UU) {
+        return this.presign(UU)
+      }
+      requestPostTargets(UU) {
+        return this.presign(UU)
+      }
+      async presign(UU) {
+        const oU = await fetch(this.segmentUploadUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
           },
-          metadata: sr
-        }, Br, ar), (0, pr.h)(null, null, tr, {
-          kind: "field",
-          name: "id",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "id" in rr,
-            get: rr => rr.id,
-            set: (rr, Lr) => {
-              rr.id = Lr
-            }
+          body: JSON.stringify(UU),
+          signal: this.signal(6e4)
+        });
+        if (!oU.ok) throw new DU.e(`Segment presign failed with ${oU.status}`, oU.status);
+        return await oU.json()
+      }
+      async put(UU, oU, yU, RU) {
+        const DU = await this.sendThroughRelay({
+          method: "PUT",
+          url: UU,
+          ifNoneMatch: RU
+        }, oU, yU);
+        if (null !== DU) return void TU(DU, RU);
+        const VU = {
+            method: "PUT",
+            headers: {
+              "Content-Type": yU,
+              ...RU ? {
+                "If-None-Match": "*"
+              } : {}
+            },
+            body: oU,
+            signal: this.signal(kU(oU.byteLength))
           },
-          metadata: sr
-        }, er, Zr), (0, pr.h)(null, null, Nr, {
-          kind: "field",
-          name: "uniqueId",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "uniqueId" in rr,
-            get: rr => rr.uniqueId,
-            set: (rr, Lr) => {
-              rr.uniqueId = Lr
-            }
+          MU = oU.byteLength <= qU.b ? await qU.d.fetch(UU, VU, oU.byteLength, yU) : await fetch(UU, VU);
+        TU(MU.status, RU, await hU(MU))
+      }
+      async post(UU, oU, yU) {
+        const RU = await this.sendThroughRelay({
+          method: "POST",
+          url: UU.url,
+          fields: UU.fields
+        }, oU, yU);
+        if (null !== RU) return void nU(RU);
+        const {
+          form: DU,
+          byteLength: VU
+        } = MU(UU, oU, yU), ZU = {
+          method: "POST",
+          body: DU,
+          signal: this.signal(kU(VU))
+        }, TU = VU <= qU.b ? await qU.d.fetch(UU.url, ZU, VU, yU) : await fetch(UU.url, ZU);
+        nU(TU.status, await hU(TU))
+      }
+      async sendThroughRelay(UU, oU, yU) {
+        return null === this.relay ? null : await this.relay.send(UU, oU, yU, this.signal(kU(oU.byteLength)), this.deadline)
+      }
+      signal(UU) {
+        const oU = (0, RU.y)(UU);
+        return void 0 === this.deadline ? oU : (0, RU.q)([this.deadline, oU])
+      }
+    }
+    class pU {
+      async requestPutUrl(UU) {
+        return {
+          uploadUrl: "",
+          ifNoneMatch: !1
+        }
+      }
+      async requestPostTargets(UU) {
+        return {
+          targets: Array.from({
+            length: UU.parts.count
+          }, (() => ({
+            url: "",
+            fields: {}
+          }))),
+          expiresInSecs: 900
+        }
+      }
+      put() {
+        return Promise.resolve()
+      }
+      post() {
+        return Promise.resolve()
+      }
+    }
+  },
+  42853: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(38577),
+      RU = yU.n(qU);
+
+    function DU() {
+      return RU()('(()=>{var UU={11:(UU,oU,yU)=>{function qU(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function RU(UU){return UU instanceof Uint8Array&&(!qU()||!Buffer.isBuffer(UU))}function DU(UU){return UU instanceof ArrayBuffer}function VU(UU){return!!qU()&&Buffer.isBuffer(UU)}var kU=yU(19).d,MU=yU(27).b,ZU="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";oU.e=function(UU){if(!RU(UU)&&!DU(UU)&&!VU(UU))throw new TypeError(ZU);var oU=!1,yU=!1;RU(UU)?oU=!0:DU(UU)&&(yU=!0,UU=new Uint8Array(UU));var qU,kU,nU,TU=new MU(UU),hU=TU.maxCompressedLength();if(oU?(qU=new Uint8Array(hU),nU=TU.compressToBuffer(qU)):yU?(qU=new ArrayBuffer(hU),kU=new Uint8Array(qU),nU=TU.compressToBuffer(kU)):(qU=Buffer.alloc(hU),nU=TU.compressToBuffer(qU)),!qU.slice){var PU=new Uint8Array(Array.prototype.slice.call(qU,0,nU));if(oU)return PU;if(yU)return PU.buffer;throw new Error("Not implemented")}return qU.slice(0,nU)}},27:(UU,oU)=>{var yU=new Array(15);function qU(UU,oU){return 506832829*UU>>>oU}function RU(UU,oU){return UU[oU]+(UU[oU+1]<<8)+(UU[oU+2]<<16)+(UU[oU+3]<<24)}function DU(UU,oU,yU){return UU[oU]===UU[yU]&&UU[oU+1]===UU[yU+1]&&UU[oU+2]===UU[yU+2]&&UU[oU+3]===UU[yU+3]}function VU(UU,oU,yU,qU,RU){return yU<=60?(qU[RU]=yU-1<<2,RU+=1):yU<256?(qU[RU]=240,qU[RU+1]=yU-1,RU+=2):(qU[RU]=244,qU[RU+1]=yU-1&255,qU[RU+2]=yU-1>>>8,RU+=3),function(UU,oU,yU,qU,RU){var DU;for(DU=0;DU<RU;DU++)yU[qU+DU]=UU[oU+DU]}(UU,oU,qU,RU,yU),RU+yU}function kU(UU,oU,yU,qU){return qU<12&&yU<2048?(UU[oU]=1+(qU-4<<2)+(yU>>>8<<5),UU[oU+1]=255&yU,oU+2):(UU[oU]=2+(qU-1<<2),UU[oU+1]=255&yU,UU[oU+2]=yU>>>8,oU+3)}function MU(UU,oU,yU,qU){for(;qU>=68;)oU=kU(UU,oU,yU,64),qU-=64;return qU>64&&(oU=kU(UU,oU,yU,60),qU-=60),kU(UU,oU,yU,qU)}function ZU(UU,oU,kU,ZU,nU){for(var TU=1;1<<TU<=kU&&TU<=14;)TU+=1;var hU=32-(TU-=1);"undefined"===typeof yU[TU]&&(yU[TU]=new Uint16Array(1<<TU));var PU,pU=yU[TU];for(PU=0;PU<pU.length;PU++)pU[PU]=0;var mU,CU,wU,KU,FU,eU,lU,sU,rU,aU,OU=oU+kU,JU=oU,GU=oU,YU=!0;if(kU>=15)for(mU=OU-15,wU=qU(RU(UU,oU+=1),hU);YU;){eU=32,KU=oU;do{if(CU=wU,lU=eU>>>5,eU+=1,KU=(oU=KU)+lU,oU>mU){YU=!1;break}wU=qU(RU(UU,KU),hU),FU=JU+pU[CU],pU[CU]=oU-JU}while(!DU(UU,oU,FU));if(!YU)break;nU=VU(UU,GU,oU-GU,ZU,nU);do{for(sU=oU,rU=4;oU+rU<OU&&UU[oU+rU]===UU[FU+rU];)rU+=1;if(oU+=rU,nU=MU(ZU,nU,sU-FU,rU),GU=oU,oU>=mU){YU=!1;break}pU[qU(RU(UU,oU-1),hU)]=oU-1-JU,FU=JU+pU[aU=qU(RU(UU,oU),hU)],pU[aU]=oU-JU}while(DU(UU,oU,FU));if(!YU)break;wU=qU(RU(UU,oU+=1),hU)}return GU<OU&&(nU=VU(UU,GU,OU-GU,ZU,nU)),nU}function nU(UU){this.array=UU}nU.prototype.maxCompressedLength=function(){var UU=this.array.length;return 32+UU+Math.floor(UU/6)},nU.prototype.compressToBuffer=function(UU){var oU,yU=this.array,qU=yU.length,RU=0,DU=0;for(DU=function(UU,oU,yU){do{oU[yU]=127&UU,(UU>>>=7)>0&&(oU[yU]+=128),yU+=1}while(UU>0);return yU}(qU,UU,DU);RU<qU;)DU=ZU(yU,RU,oU=Math.min(qU-RU,65536),UU,DU),RU+=oU;return DU},oU.b=nU},19:(UU,oU)=>{var yU=[0,255,65535,16777215,4294967295];function qU(UU,oU,yU,qU,RU){var DU;for(DU=0;DU<RU;DU++)yU[qU+DU]=UU[oU+DU]}function RU(UU,oU,yU,qU){var RU;for(RU=0;RU<qU;RU++)UU[oU+RU]=UU[oU-yU+RU]}function DU(UU){this.array=UU,this.pos=0}DU.prototype.readUncompressedLength=function(){for(var UU,oU,yU=0,qU=0;qU<32&&this.pos<this.array.length;){if(UU=this.array[this.pos],this.pos+=1,(oU=127&UU)<<qU>>>qU!==oU)return-1;if(yU|=oU<<qU,UU<128)return yU;qU+=7}return-1},DU.prototype.uncompressToBuffer=function(UU){for(var oU,DU,VU,kU,MU=this.array,ZU=MU.length,nU=this.pos,TU=0;nU<MU.length;)if(oU=MU[nU],nU+=1,0===(3&oU)){if((DU=1+(oU>>>2))>60){if(nU+3>=ZU)return!1;VU=DU-60,DU=1+((DU=MU[nU]+(MU[nU+1]<<8)+(MU[nU+2]<<16)+(MU[nU+3]<<24))&yU[VU]),nU+=VU}if(nU+DU>ZU)return!1;qU(MU,nU,UU,TU,DU),nU+=DU,TU+=DU}else{switch(3&oU){case 1:DU=4+(oU>>>2&7),kU=MU[nU]+(oU>>>5<<8),nU+=1;break;case 2:if(nU+1>=ZU)return!1;DU=1+(oU>>>2),kU=MU[nU]+(MU[nU+1]<<8),nU+=2;break;case 3:if(nU+3>=ZU)return!1;DU=1+(oU>>>2),kU=MU[nU]+(MU[nU+1]<<8)+(MU[nU+2]<<16)+(MU[nU+3]<<24),nU+=4}if(0===kU||kU>TU)return!1;RU(UU,TU,kU,DU),TU+=DU}return!0},oU.d=DU}},oU={};var yU=function yU(qU){var RU=oU[qU];if(void 0!==RU)return RU.exports;var DU=oU[qU]={exports:{}};return UU[qU](DU,DU.exports,yU),DU.exports}(11);function qU(UU){const oU=(new TextEncoder).encode(UU);return{bytes:(0,yU.e)(oU),inflatedBytes:oU.byteLength}}const RU=self;self.onmessage=UU=>{const{id:oU,text:yU}=UU.data,DU={id:oU,...qU(yU)};RU.postMessage(DU,[DU.bytes.buffer])}})();', "Worker", void 0, yU.p + "replayDomChunk.worker.c0dc36da.worker.js")
+    }
+    class VU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = UU, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+      }
+      pack(UU) {
+        return new Promise(((oU, yU) => {
+          var qU;
+          const RU = null !== (qU = this.worker) && void 0 !== qU ? qU : this.start();
+          if (null === RU) return void yU(this.failure);
+          const DU = this.nextId++;
+          this.waiting.set(DU, {
+            resolve: oU,
+            reject: yU
+          });
+          const VU = {
+            id: DU,
+            text: UU
+          };
+          RU.postMessage(VU), this.watchdog ??= this.startWatchdog()
+        }))
+      }
+      forgetWaiting() {
+        this.waiting.clear(), this.stopWatchdog()
+      }
+      close() {
+        this.fail(new Error("page recording packer closed"))
+      }
+      start() {
+        if (null !== this.failure) return null;
+        try {
+          this.worker = new DU
+        } catch (UU) {
+          return this.broke(`didn't start: ${String(UU)}`), null
+        }
+        return this.worker.onmessage = UU => {
+          const {
+            id: oU,
+            bytes: yU,
+            inflatedBytes: qU
+          } = UU.data, RU = this.waiting.get(oU);
+          this.waiting.delete(oU), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === RU || void 0 === RU || RU.resolve({
+            bytes: yU,
+            inflatedBytes: qU
+          })
+        }, this.worker.onerror = UU => {
+          this.broke(UU.message || "it didn't load")
+        }, this.worker.onmessageerror = () => {
+          this.broke("a reply couldn't be read")
+        }, this.worker
+      }
+      startWatchdog() {
+        const UU = performance.now();
+        return setTimeout((() => {
+          if (!this.rearmed && performance.now() - UU > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
+        }), this.quietMs)
+      }
+      stopWatchdog() {
+        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      }
+      broke(UU) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${UU}`), this.fail(new Error(`page recording worker failed: ${UU}`))
+      }
+      fail(UU) {
+        var oU;
+        this.failure ??= UU, this.stopWatchdog(), null === (oU = this.worker) || void 0 === oU || oU.terminate(), this.worker = null;
+        for (const {
+            reject: yU
+          }
+          of this.waiting.values()) yU(UU);
+        this.waiting.clear()
+      }
+    }
+  },
+  42840: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU
+    });
+    var qU = yU(42847);
+
+    function RU(UU) {
+      const oU = (new TextEncoder).encode(UU);
+      return {
+        bytes: (0, qU.e)(oU),
+        inflatedBytes: oU.byteLength
+      }
+    }
+  },
+  42860: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU
+    });
+    const qU = 20;
+    let RU = Date.now() - performance.now();
+
+    function DU() {
+      const UU = performance.now(),
+        oU = Date.now();
+      return Math.abs(oU - (UU + RU)) > qU && (RU = oU - UU), UU + RU
+    }
+  },
+  42865: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
+    });
+    var qU = yU(42868),
+      RU = yU(1449);
+
+    function DU() {
+      return {
+        segmentUploadUrl: `${RU.clientSideServerUrls.indexUrl}${qU.q}`,
+        manifestUrl: `${RU.clientSideServerUrls.indexUrl}${qU.k}`
+      }
+    }
+  },
+  42875: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU,
+      d: () => DU,
+      f: () => RU
+    });
+    const qU = 32768;
+
+    function RU(UU) {
+      return (new TextEncoder).encode(UU).byteLength
+    }
+    const DU = new class {
+      constructor() {
+        this.inFlightBytes = 0, this.inFlightLabels = new Map
+      }
+      async fetch(UU, oU, yU, qU) {
+        if (this.inFlightBytes + yU > 49152) return await fetch(UU, oU);
+        this.inFlightBytes += yU, this.countLabel(qU, 1);
+        const RU = () => {
+          this.inFlightBytes -= yU, this.countLabel(qU, -1)
+        };
+        let DU;
+        try {
+          DU = await fetch(UU, {
+            ...oU,
+            keepalive: !0
+          })
+        } catch (kU) {
+          var VU;
+          if (RU(), null !== (VU = oU.signal) && void 0 !== VU && VU.aborted) throw kU;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", kU), await fetch(UU, oU)
+        }
+        return RU(), DU
+      }
+      isInFlight(UU) {
+        var oU;
+        return (null !== (oU = this.inFlightLabels.get(UU)) && void 0 !== oU ? oU : 0) > 0
+      }
+      sendBeacon(UU, oU) {
+        const yU = RU(oU);
+        return !(this.inFlightBytes + yU > 57344) && this.beaconSent(navigator.sendBeacon(UU, new Blob([oU], {
+          type: "text/plain"
+        })), yU)
+      }
+      sendUploadBeacon(UU, oU, yU) {
+        return !(this.inFlightBytes + yU > 40960) && this.beaconSent(navigator.sendBeacon(UU, oU), yU)
+      }
+      countLabel(UU, oU) {
+        var yU;
+        void 0 !== UU && this.inFlightLabels.set(UU, (null !== (yU = this.inFlightLabels.get(UU)) && void 0 !== yU ? yU : 0) + oU)
+      }
+      beaconSent(UU, oU) {
+        return UU && (this.inFlightBytes += oU, setTimeout((() => {
+          this.inFlightBytes -= oU
+        }), 1e4)), UU
+      }
+    }
+  },
+  42877: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(42875),
+      RU = yU(1460);
+    const DU = 6e4;
+    async function VU(UU, oU) {
+      const yU = JSON.stringify(oU);
+      try {
+        const oU = await qU.d.fetch(UU, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain"
           },
-          metadata: sr
-        }, vr, wr), (0, pr.h)(null, null, yr, {
-          kind: "field",
-          name: "state",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "state" in rr,
-            get: rr => rr.state,
-            set: (rr, Lr) => {
-              rr.state = Lr
-            }
-          },
-          metadata: sr
-        }, xr, jr), (0, pr.h)(null, null, qr, {
-          kind: "field",
-          name: "metadata",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "metadata" in rr,
-            get: rr => rr.metadata,
-            set: (rr, Lr) => {
-              rr.metadata = Lr
-            }
-          },
-          metadata: sr
-        }, gr, cr), sr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: sr
-        })
-      })(), rr._AnimationRangeFactory = (rr, Lr, tr) => {
-        throw (0, kr.k)("AnimationRange")
-      }, rr._NodeConstructors = {}, rr
-    })()
+          body: yU,
+          signal: (0, RU.y)(DU)
+        }, (0, qU.f)(yU));
+        return await async function(UU) {
+          if (!UU.ok) return 413 === UU.status ? "refused" : "retryLater";
+          const oU = await UU.json();
+          return "rejected" in oU ? (console.warn(`Session replay manifest refused: ${oU.reason}`), oU.retryable ? "retryLater" : "refused") : "uploaded"
+        }(oU)
+      } catch (VU) {
+        return console.warn("Session replay manifest upload failed.", VU), "retryLater"
+      }
+    }
+  },
+  42881: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      e: () => MU
+    });
+    var qU = yU(42875);
+    const RU = 16384,
+      DU = 100,
+      VU = (0, qU.f)(',"domSegments":[]');
+
+    function kU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RU;
+      const {
+        domSegments: kU,
+        ...MU
+      } = UU.manifest, ZU = () => ({
+        ...UU,
+        manifest: {
+          ...MU,
+          videoSegments: [],
+          telemetrySegments: [],
+          games: []
+        },
+        creatorGrants: []
+      }), nU = (0, qU.f)(JSON.stringify(ZU())), TU = [];
+      let hU = {
+          request: ZU(),
+          items: []
+        },
+        PU = nU;
+      const pU = (UU, oU) => {
+          var yU;
+          return "domSegments" === oU ? null !== (yU = UU.manifest.domSegments) && void 0 !== yU ? yU : [] : "creatorGrants" === oU ? UU.creatorGrants : UU.manifest[oU]
+        },
+        mU = (UU, oU, yU) => yU + (UU.length > 0 ? 1 : "domSegments" === oU.list ? VU : 0);
+      for (const RU of oU) {
+        const UU = (0, qU.f)(JSON.stringify(RU.value));
+        let oU = pU(hU.request, RU.list);
+        hU.items.length > 0 && (PU + mU(oU, RU, UU) > yU || oU.length >= DU) && (TU.push(hU), hU = {
+          request: ZU(),
+          items: []
+        }, PU = nU, oU = pU(hU.request, RU.list)), PU += mU(oU, RU, UU), "domSegments" === RU.list && (hU.request.manifest.domSegments = oU), oU.push(RU.value), hU.items.push(RU)
+      }
+      return TU.push(hU), TU
+    }
+
+    function MU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RU;
+      return kU(UU, function(UU) {
+        var oU;
+        return [...UU.creatorGrants.map((UU => ({
+          list: "creatorGrants",
+          value: UU
+        }))), ...UU.manifest.games.map((UU => ({
+          list: "games",
+          value: UU
+        }))), ...UU.manifest.videoSegments.map((UU => ({
+          list: "videoSegments",
+          value: UU
+        }))), ...UU.manifest.telemetrySegments.map((UU => ({
+          list: "telemetrySegments",
+          value: UU
+        }))), ...(null !== (oU = UU.manifest.domSegments) && void 0 !== oU ? oU : []).map((UU => ({
+          list: "domSegments",
+          value: UU
+        })))]
+      }(UU), oU).map((UU => {
+        let {
+          request: oU
+        } = UU;
+        return oU
+      }))
+    }
+  },
+  42894: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU
+    });
+    class qU extends Error {
+      constructor(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(UU), this.status = oU, this.storageCode = yU
+      }
+    }
+  },
+  42868: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => kU,
+      h: () => MU,
+      k: () => RU,
+      o: () => DU,
+      q: () => qU,
+      t: () => VU
+    });
+    const qU = "/index/replay/segment-upload-url",
+      RU = "/index/replay/manifest";
+    const DU = 65536;
+
+    function VU(UU) {
+      return {
+        count: Math.ceil(UU.segmentDurationMs / UU.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * UU.bitrate / 8 * (UU.partDurationMs / 1e3)) + 32768
+      }
+    }
+    const kU = 24576,
+      MU = (Math.ceil(kU / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

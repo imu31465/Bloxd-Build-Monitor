@@ -1,144 +1,520 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  6136: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      Howl: () => sr.Howl,
-      Howler: () => sr.Howler,
-      musicOutput: () => wr,
-      readyAudioContext: () => xr,
-      whenAudioOutput: () => ar
+  53838: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      DOCS_AGENT_PART_CHARS: () => go.d,
+      DOCS_LLMS_FULL_TXT_PATH: () => go.g,
+      DOCS_LLMS_TXT_PATH: () => go.j,
+      DOCS_LLMS_TXT_URL: () => go.k,
+      ROOT_LLMS_TXT_PATH: () => go.o,
+      allGamemodeSettings: () => qU.c,
+      arcadeModeStaticConfig: () => mU.b,
+      arenaStaticConfig: () => Vo,
+      backroomsStaticConfig: () => Do.b,
+      battleBoxStaticConfig: () => no,
+      bedwarsStaticConfig: () => QU.b,
+      bloxdAggregatorConfig: () => kU.e,
+      bloxdPreprodAggregatorConfig: () => MU.b,
+      bloxdStagingAggregatorConfig: () => ZU.b,
+      bridgeBattleStaticConfig: () => LU.b,
+      captureTheFlagStaticConfig: () => mo,
+      carDashStaticConfig: () => uU.e,
+      classicStaticConfig: () => bU.e,
+      clutchStaticConfig: () => WU.c,
+      conquerorStaticConfig: () => po,
+      containmentBreachStaticConfig: () => yo.d,
+      cookingStaticConfig: () => jU.b,
+      coolMathGamesAggregatorConfig: () => nU.c,
+      coreDefendersStaticConfig: () => oo.e,
+      crazyGamesNinetyNineNightsBundle: () => TU.b,
+      ctfStaticConfig: () => Po,
+      customGameSettings: () => qU.f,
+      customGamesListingHeading: () => vo.e,
+      customGamesListingPath: () => vo.h,
+      defusalStaticConfig: () => ho,
+      docsPageHtmlPath: () => go.r,
+      docsPageMarkdownPath: () => go.u,
+      docsPagePartPath: () => go.v,
+      docsPageTitles: () => Yo.c,
+      docsSitePageMarkdownPath: () => go.z,
+      dodgeBowStaticConfig: () => Zo,
+      doodleStaticConfig: () => GU.c,
+      dressUpStaticConfig: () => cU.b,
+      eatToGrowStaticConfig: () => Ro.e,
+      escapeHtml: () => Yo.d,
+      eviltowerStaticConfig: () => KU.b,
+      exampleStaticConfig: () => CU.d,
+      extractionStaticConfig: () => SU.b,
+      firstPartyStudioGames: () => DU.d,
+      fishingStaticConfig: () => pU.c,
+      gameImageVariantHeights: () => Jo.e,
+      gameImageVariantsEncoding: () => Oo.b,
+      getAllAggregatorGameNames: () => VU.b,
+      getConfiguredGameImagePaths: () => Go.c,
+      getCustomGameFromPath: () => Yo.g,
+      getCustomGameListingPage: () => vo.i,
+      getCustomGamePagePath: () => Yo.j,
+      getCustomGamePageRedirectPath: () => Yo.n,
+      getCustomGameSchematicIdFromPath: () => Yo.o,
+      getCustomGameThumbnailCandidates: () => so.e,
+      getCustomGameThumbnailUrls: () => so.h,
+      getCustomGameUrlIdFromPath: () => Yo.s,
+      getFirstPartyStudioGameName: () => DU.h,
+      getGameCanonicalUrl: () => Yo.v,
+      getGameImageBlurhash: () => ro.d,
+      getGameImagePath: () => Go.f,
+      getGameImageVariantPath: () => Jo.o,
+      getGameImageVariantSource: () => ao.c,
+      getGameImageVariants: () => ao.d,
+      getGamePage: () => Yo.D,
+      getGamePageContentHeadings: () => Qo.e,
+      getGamePagePath: () => Yo.w,
+      getGamePageRedirectPath: () => Yo.A,
+      getGameSeoMetadata: () => Yo.H,
+      getGameTileImagePaths: () => ao.g,
+      getIndexedCustomGameListingPaths: () => vo.l,
+      getIndexedGamePages: () => Yo.I,
+      getJsonLdScriptText: () => Yo.K,
+      getPathGamePageContentGame: () => Yo.O,
+      getPathSeoMetadata: () => Yo.S,
+      getPlayableGame: () => RU.c,
+      getPlayerSeoMetadata: () => Yo.V,
+      getSeoMetaTagAttributes: () => Yo.Z,
+      getShaderPackPolicy: () => qU.g,
+      getShaderPackSeoMetadata: () => Yo._,
+      getStaticGameConfig: () => qU.j,
+      getStaticPageSeoMetadata: () => Yo.ab,
+      getUndescribedPageSeoMetadata: () => Yo.db,
+      goalRushStaticConfig: () => fU.b,
+      goldrushStaticConfig: () => ko,
+      greenvilleStaticConfig: () => YU.e,
+      heroesvbrainrotsStaticConfig: () => Uo.e,
+      hideseekStaticConfig: () => HU.b,
+      infectionStaticConfig: () => xU.b,
+      isGameIndexed: () => Yo.hb,
+      knockoutStaticConfig: () => EU.b,
+      lastStandStaticConfig: () => tU.e,
+      loadGamePageContent: () => Qo.f,
+      luckyBattlegroundsStaticConfig: () => JU.b,
+      luckyTowersStaticConfig: () => OU.d,
+      murderMysteryStaticConfig: () => AU.b,
+      naturalDisasterStaticConfig: () => zU.e,
+      ninetyNineNightsStaticConfig: () => vU.b,
+      normaliseFirstPartyGameNames: () => DU.l,
+      oneBlockStaticConfig: () => FU.b,
+      paintballStaticConfig: () => NU.c,
+      parkourStaticConfig: () => hU.e,
+      petSimulatorStaticConfig: () => To,
+      piratesStaticConfig: () => rU.b,
+      plotsStaticConfig: () => sU.d,
+      prisonStaticConfig: () => eo,
+      pvpCivStaticConfig: () => qo.e,
+      racingStaticConfig: () => Fo,
+      rankedStaticConfig: () => IU.e,
+      readDocsPageMarkdownPath: () => go.B,
+      renderGamePageContentHtml: () => zo,
+      renderSeoMetaTags: () => Yo.lb,
+      rocketParkourStaticConfig: () => gU.c,
+      rocketSpleefStaticConfig: () => aU.b,
+      seoSiteOrigin: () => to.b,
+      shootingStaticConfig: () => PU.c,
+      simonSaysStaticConfig: () => XU.d,
+      skyIslandsStaticConfig: () => iU.c,
+      skyblockStaticConfig: () => eU.b,
+      skywarsStaticConfig: () => lU.e,
+      snowballFortsStaticConfig: () => dU.b,
+      survivalRoyaleStaticConfig: () => Co,
+      testGymStaticConfig: () => wU.d,
+      thePitStaticConfig: () => Ko,
+      tsunamiStaticConfig: () => BU.e,
+      uchStaticConfig: () => wo,
+      wallsStaticConfig: () => Mo
     });
-    var pr, sr = tr(6143),
-      Kr = tr(5004),
-      Cr = tr(5838);
-    const br = sr.Howler;
-
-    function kr() {
-      var rr, Lr;
-      if (br.ctx || !br.usingWebAudio || "undefined" === typeof AudioContext || !(0, Cr.g)()) return;
-      const tr = navigator.audioSession;
-      let pr;
-      "auto" === (null === tr || void 0 === tr ? void 0 : tr.type) && (tr.type = "ambient");
-      try {
-        pr = new AudioContext({
-          sampleRate: 44100
-        })
-      } catch {
-        return
-      }
-      const sr = pr.createGain();
-      sr.gain.setValueAtTime(br._muted ? 0 : null !== (rr = br._volume) && void 0 !== rr ? rr : 1, pr.currentTime), sr.connect(pr.destination), br.ctx = pr, br.masterGain = sr, null === (Lr = br._setup) || void 0 === Lr || Lr.call(br)
-    }
-    br._mobileUnloaded = !0;
-    const Sr = br.volume.bind(sr.Howler);
-    br.volume = function() {
-      return kr(), Sr(...arguments)
-    };
-    const Rr = br.mute.bind(sr.Howler);
-    br.mute = rr => (kr(), Rr(rr));
-    const Nr = sr.Howl.prototype,
-      yr = Nr.init;
-    Nr.init = function(rr) {
-      return kr(), yr.call(this, rr)
-    };
-    let qr = [];
-    const Br = br._setup;
-
-    function ar(rr) {
-      br.ctx && br.masterGain ? rr() : qr.push(rr)
-    }
-
-    function er() {
-      for (; br._html5AudioPool.length < br.html5PoolSize;) {
-        const rr = new Audio;
-        rr._unlocked = !0, br._releaseHtml5Audio(rr)
-      }
-      for (const Lr of br._howls)
-        if (!Lr._webAudio)
-          for (const tr of Lr._getSoundIds()) {
-            var rr;
-            const pr = null === (rr = Lr._soundById(tr)) || void 0 === rr ? void 0 : rr._node;
-            pr && !pr._unlocked && (pr._unlocked = !0, pr.load())
-          }
-    }
-    br._setup = function() {
-      if (null === Br || void 0 === Br || Br.call(this), br.ctx && br.masterGain && qr.length > 0) {
-        const Lr = qr;
-        qr = [];
-        for (const tr of Lr) try {
-          tr()
-        } catch (rr) {
-          console.error("Audio output waiter failed", rr)
-        }
-      }
-    }, (0, Cr.g)() && (br._unlockAudio = () => {
-      const rr = br.ctx;
-      if (br._audioUnlocked || !rr) return;
-      br.autoUnlock = !1;
-      const Lr = rr.createBuffer(1, 1, 22050);
-      br._scratchBuffer = Lr;
-      const tr = new AbortController;
-      let pr = "afterPaint";
-      const sr = () => {
-          var pr;
-          if (br._audioUnlocked) return;
-          null === (pr = br._autoResume) || void 0 === pr || pr.call(br);
-          const sr = rr.createBufferSource();
-          sr.buffer = Lr, sr.connect(rr.destination), sr.start(0), rr.resume().catch((() => {})), sr.onended = () => {
-            sr.disconnect(0), br._audioUnlocked = !0, tr.abort();
-            for (const rr of br._howls) rr._emit("unlock")
-          }
+    var qU = yU(996),
+      RU = yU(39398),
+      DU = yU(1311),
+      VU = yU(1345),
+      kU = yU(1303),
+      MU = yU(1289),
+      ZU = yU(1298),
+      nU = yU(1286),
+      TU = yU(1282),
+      hU = yU(1001),
+      PU = yU(1032),
+      pU = yU(1006),
+      mU = yU(1015),
+      CU = yU(1023),
+      wU = yU(1026),
+      KU = yU(1038),
+      FU = yU(1041),
+      eU = yU(1045),
+      lU = yU(1056),
+      sU = yU(1064),
+      rU = yU(1066),
+      aU = yU(1073),
+      OU = yU(1076),
+      JU = yU(1085),
+      GU = yU(1088),
+      YU = yU(1096),
+      QU = yU(1101),
+      AU = yU(1109),
+      HU = yU(1112),
+      bU = yU(1121),
+      xU = yU(1126),
+      NU = yU(1133),
+      zU = yU(1141),
+      vU = yU(1150),
+      tU = yU(1154),
+      gU = yU(1163),
+      LU = yU(1167),
+      IU = yU(1171),
+      BU = yU(1180),
+      jU = yU(1188),
+      SU = yU(1190),
+      dU = yU(1192),
+      uU = yU(1196),
+      XU = yU(1205),
+      EU = yU(1214),
+      WU = yU(1223),
+      cU = yU(1230),
+      iU = yU(1239),
+      fU = yU(1246),
+      Uo = yU(1252),
+      oo = yU(1254),
+      yo = yU(1262),
+      qo = yU(1268),
+      Ro = yU(1270),
+      Do = yU(1275);
+    const Vo = {
+        type: "Arena",
+        title: "Battle Arena",
+        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
+        smallPicture: "battle_arena",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      ko = {
+        type: "Arena",
+        title: "Goldrush",
+        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
+        smallPicture: "goldrushThumbnail",
+        largePicture: "goldrushThumbnailLarge",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      Mo = {
+        type: "Arena",
+        title: "Walls",
+        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
+        smallPicture: "wallsThumbnail2",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      Zo = {
+        type: "Arena",
+        title: "Dodge Bow",
+        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
+        smallPicture: "image-c",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        firebaseConfig: {
+          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+          projectId: "bloxd-ee1aa",
+          storageBucket: "bloxd-ee1aa.appspot.com",
+          messagingSenderId: "758847442742",
+          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
+          measurementId: "G-KYV287K7XD"
         },
-        kr = () => {
-          er(), sr()
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      no = {
+        type: "Arena",
+        title: "BattleBox",
+        description: "Battle other teams in rounds!",
+        largePicture: "bloxd_battlebox_thumbnail_large",
+        smallPicture: "bloxd_battlebox_thumbnail_small",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        countdownInformation: {
+          type: "releaseCountdown",
+          previewText: "general:comingSoon",
+          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
+          countdownToTime: new Date("2025-08-18T13:30:00Z")
         },
-        Sr = Lr => {
-          if (er(), "inTap" === pr) {
-            if ("running" === rr.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sr()
-          } else "afterPaint" === pr && (pr = "queued", (0, Kr.b)(Lr.timeStamp, (() => {
-            pr = "inTap", sr()
-          })))
-        };
-      for (const Kr of ["touchstart", "touchend"]) document.addEventListener(Kr, kr, {
-        capture: !0,
-        signal: tr.signal
-      });
-      for (const Kr of Cr.b) document.addEventListener(Kr, Sr, {
-        capture: !0,
-        signal: tr.signal
-      })
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: ""
+      },
+      To = {
+        type: "Simulator",
+        title: "game:petSim",
+        description: "game:petSimDescription",
+        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
+        largePicture: "bloxd_pet_sim_thumbnail_large_1",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      ho = {
+        type: "Shooting",
+        title: "Defusal",
+        description: "Defuse or detonate the spike!",
+        smallPicture: "thumbnail",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      Po = {
+        type: "Arena",
+        title: "Capture the Flag",
+        description: "Classic 'Capture the Flag' with kits.",
+        smallPicture: "ctf",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: []
+      },
+      po = {
+        type: "Arena",
+        title: "Conqueror",
+        description: "Make tactical choices to conquer your enemies!",
+        smallPicture: "duos_combined_pic",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        firebaseConfig: {
+          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+          projectId: "bloxd-ee1aa",
+          storageBucket: "bloxd-ee1aa.appspot.com",
+          messagingSenderId: "758847442742",
+          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
+          measurementId: "G-SCYFMGGGEW"
+        },
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      mo = {
+        type: "Arena",
+        title: "Capture the Flag",
+        description: "Capture the flag to win! It's that simple!",
+        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
+        largePicture: "bloxd_capture_the_flag_thumbnail_large",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: []
+      },
+      Co = {
+        type: "Survival",
+        title: "Survival Royale",
+        description: "Fortnite but way better ofc ;)",
+        smallPicture: "survivalRoyale",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      wo = {
+        type: "Parkour",
+        title: "Parkour Builder",
+        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
+        smallPicture: "uchThumbnail",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        visibleBetweenDates: {
+          startDate: new Date("2025-10-24T14:00:00Z"),
+          endDate: new Date("2025-10-25T14:00:00Z")
+        },
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      Ko = {
+        type: "Arena",
+        title: "The Pit",
+        description: "Jump in the pit, beat everyone else!",
+        smallPicture: "thePitThumbnail",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      Fo = {
+        type: "Racing",
+        title: "Rush Racing",
+        description: "Compete against other players in a fast-paced racing game!",
+        smallPicture: "racing_thumbnail_compressed",
+        thumbnailUseLongRatio: !1,
+        badges: [{
+          type: "limitedTimeGame"
+        }],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      },
+      eo = {
+        title: "Prison",
+        type: "Roleplay",
+        description: "Survive in maximum security prison!",
+        smallPicture: "prison_thumbnail",
+        thumbnailUseLongRatio: !1,
+        badges: [],
+        useRejoinLastLobbyButton: !1,
+        additionalMetaTags: [],
+        firebaseConfig: {
+          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+          projectId: "bloxd-ee1aa",
+          storageBucket: "bloxd-ee1aa.appspot.com",
+          messagingSenderId: "758847442742",
+          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
+          measurementId: "G-3NHZG8TJSS"
+        },
+        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      };
+    var so = yU(1926),
+      ro = yU(1937),
+      ao = yU(5419),
+      Oo = yU(5424),
+      Jo = yU(1934),
+      Go = yU(4349),
+      Yo = yU(1891),
+      Qo = yU(1955);
+
+    function Ao(UU, oU, yU) {
+      return `<${UU}><h2>${(0,Yo.d)(oU)}</h2>${yU}</${UU}>`
+    }
+
+    function Ho(UU) {
+      return UU.map((UU => `<p>${(0,Yo.d)(UU)}</p>`)).join("")
+    }
+
+    function bo(UU) {
+      return `<ul>${UU.map((UU=>`<li>${UU}</li>`)).join("")}</ul>`
+    }
+
+    function xo(UU) {
+      return bo(UU.map(Yo.d))
+    }
+
+    function No(UU, oU) {
+      return bo(UU.similarGames.map((UU => {
+        var yU, RU;
+        const DU = null !== (yU = null === (RU = Qo.c[UU]) || void 0 === RU ? void 0 : RU.name) && void 0 !== yU ? yU : oU(qU.c[UU].title);
+        return `<a href="${(0,Yo.d)((0,Yo.w)(UU))}">${(0,Yo.d)(DU)}</a>`
+      })))
+    }
+    async function zo(UU, oU) {
+      const yU = (0, Yo.D)(UU);
+      if (!yU) return null;
+      const qU = await (0, Qo.f)(yU),
+        RU = (0, Qo.e)(qU),
+        DU = qU.faq.map((UU => {
+          let {
+            question: oU,
+            answer: yU
+          } = UU;
+          return `<h3>${(0,Yo.d)(oU)}</h3><p>${(0,Yo.d)(yU)}</p>`
+        })).join("");
+      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,Yo.d)(qU.name)}</h1><p>${(0,Yo.d)(qU.description)}</p></header>`,Ao("section",RU.whatIs,Ho(qU.whatIs)),Ao("section",RU.howToPlay,Ho(qU.howToPlay)),Ao("section",RU.features,xo(qU.features)),Ao("aside",RU.tips,xo(qU.tips)),Ao("section",RU.faq,DU),Ao("nav",RU.similarGames,No(qU,oU))].join("")}</article></main>`
+    }
+    var vo = yU(1946),
+      to = yU(1940),
+      go = yU(6320)
+  },
+  6320: (UU, oU, yU) => {
+    yU.d(oU, {
+      B: () => PU,
+      d: () => RU,
+      g: () => MU,
+      j: () => DU,
+      k: () => VU,
+      o: () => kU,
+      r: () => CU,
+      u: () => nU,
+      v: () => TU,
+      z: () => mU
     });
-    let Zr = 0;
-    const vr = null === (pr = br._autoSuspend) || void 0 === pr ? void 0 : pr.bind(sr.Howler);
+    var qU = yU(1940);
+    const RU = 24e3,
+      DU = "/docs/llms.txt",
+      VU = `${qU.b}${DU}`,
+      kU = "/llms.txt",
+      MU = "/docs/llms-full.txt";
 
-    function wr() {
-      xr();
-      const {
-        ctx: rr,
-        masterGain: Lr
-      } = br;
-      return rr && Lr ? {
-        ctx: rr,
-        destination: Lr,
-        holdAwake: rr => {
-          var Lr, tr;
-          (Zr += rr ? 1 : -1, rr) ? null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br): null === (tr = br._autoSuspend) || void 0 === tr || tr.call(br)
-        },
-        wake: () => {
-          var Lr;
-          "running" !== rr.state && (null === (Lr = br._autoResume) || void 0 === Lr || Lr.call(br), rr.resume().catch((() => {})))
-        }
-      } : null
+    function ZU(UU) {
+      return UU || "index"
     }
 
-    function xr() {
-      var rr;
-      (br.volume(), br.ctx && br.autoUnlock) && (null === (rr = br._unlockAudio) || void 0 === rr || rr.call(br))
+    function nU(UU) {
+      return `/docs/${ZU(UU)}.md`
     }
-    vr && (br._autoSuspend = () => Zr > 0 ? sr.Howler : vr())
+
+    function TU(UU, oU) {
+      return `/docs/${ZU(UU)}/${oU+1}.md`
+    }
+    const hU = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+
+    function PU(UU) {
+      const oU = hU.exec(UU);
+      return null === oU ? null : {
+        name: oU[1],
+        part: void 0 === oU[2] ? null : Number(oU[2])
+      }
+    }
+    const pU = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+
+    function mU(UU) {
+      const oU = pU.exec(UU);
+      if (null === oU) return null;
+      const [, yU = "", qU] = oU;
+      return void 0 === qU ? nU(yU) : TU(yU, Number(qU) - 1)
+    }
+
+    function CU(UU) {
+      return `/docsHtml/${ZU(UU)}.html`
+    }
+  },
+  39398: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU
+    });
+    var qU = yU(996);
+
+    function RU(UU) {
+      var oU, yU;
+      return null !== (oU = null === (yU = (0, qU.j)(UU)) || void 0 === yU ? void 0 : yU.defaultListedVariation) && void 0 !== oU ? oU : UU
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

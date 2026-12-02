@@ -1,232 +1,220 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  39287: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Kr,
-      d: () => pr,
-      f: () => sr
+  39082: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => aU
     });
-    const pr = 1 / 2.2,
-      sr = 2.2;
-    Math.sqrt(5);
-    let Kr = .001
-  },
-  39319: (rr, Lr, tr) => {
-    function pr(rr) {
-      return parseInt(rr.toString().replace(/\W/g, ""))
-    }
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(1877),
+      VU = yU(1347),
+      kU = yU(996),
+      MU = yU(1440),
+      ZU = yU(1799),
+      nU = yU(1870),
+      TU = yU(5463),
+      hU = yU(1721),
+      PU = yU(5395),
+      pU = yU(4024),
+      mU = yU(1548);
+    const CU = 2;
 
-    function sr(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(rr - Lr) <= tr
-    }
-
-    function Kr(rr, Lr, tr) {
-      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return rr < Lr - pr || rr > tr + pr
-    }
-
-    function Cr(rr, Lr) {
-      return rr === Lr ? rr : Math.random() * (Lr - rr) + rr
-    }
-
-    function br(rr, Lr, tr) {
-      return rr + (Lr - rr) * tr
-    }
-
-    function kr(rr, Lr, tr) {
-      let pr = er(Lr - rr, 360);
-      return pr > 180 && (pr -= 360), rr + pr * yr(tr)
-    }
-
-    function Sr(rr, Lr, tr) {
-      let pr;
-      return pr = rr != Lr ? yr((tr - rr) / (Lr - rr)) : 0, pr
-    }
-
-    function Rr(rr, Lr, tr, pr, sr) {
-      const Kr = sr * sr,
-        Cr = sr * Kr;
-      return rr * (2 * Cr - 3 * Kr + 1) + tr * (-2 * Cr + 3 * Kr) + Lr * (Cr - 2 * Kr + sr) + pr * (Cr - Kr)
-    }
-
-    function Nr(rr, Lr, tr, pr, sr) {
-      const Kr = sr * sr;
-      return 6 * (Kr - sr) * rr + (3 * Kr - 4 * sr + 1) * Lr + 6 * (-Kr + sr) * tr + (3 * Kr - 2 * sr) * pr
-    }
-
-    function yr(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(tr, Math.max(Lr, rr))
-    }
-
-    function qr(rr) {
-      return rr -= 2 * Math.PI * Math.floor((rr + Math.PI) / (2 * Math.PI))
-    }
-
-    function Br(rr) {
-      const Lr = rr.toString(16);
-      return rr <= 15 ? ("0" + Lr).toUpperCase() : Lr.toUpperCase()
-    }
-
-    function ar(rr) {
-      if (Math.log2) return Math.floor(Math.log2(rr));
-      if (rr < 0) return NaN;
-      if (0 === rr) return -1 / 0;
-      let Lr = 0;
-      if (rr < 1) {
-        for (; rr < 1;) Lr++, rr *= 2;
-        Lr = -Lr
-      } else if (rr > 1)
-        for (; rr > 1;) Lr++, rr = Math.floor(rr / 2);
-      return Lr
-    }
-
-    function er(rr, Lr) {
-      return rr - Math.floor(rr / Lr) * Lr
-    }
-
-    function Zr(rr, Lr, tr) {
-      return (rr - Lr) / (tr - Lr)
-    }
-
-    function vr(rr, Lr, tr) {
-      return rr * (tr - Lr) + Lr
-    }
-
-    function wr(rr, Lr) {
-      let tr = er(Lr - rr, 360);
-      return tr > 180 && (tr -= 360), tr
-    }
-
-    function xr(rr, Lr) {
-      const tr = er(rr, 2 * Lr);
-      return Lr - Math.abs(tr - Lr)
-    }
-
-    function jr(rr, Lr, tr) {
-      let pr = yr(tr);
-      return pr = -2 * pr * pr * pr + 3 * pr * pr, Lr * pr + rr * (1 - pr)
-    }
-
-    function gr(rr, Lr, tr) {
-      let pr;
-      return pr = Math.abs(Lr - rr) <= tr ? Lr : rr + Math.sign(Lr - rr) * tr, pr
-    }
-
-    function cr(rr, Lr, tr) {
-      const pr = wr(rr, Lr);
-      let sr;
-      return sr = -tr < pr && pr < tr ? Lr : gr(rr, Lr = rr + pr, tr), sr
-    }
-
-    function lr(rr, Lr, tr) {
-      return (rr - Lr) / (tr - Lr)
-    }
-
-    function fr(rr, Lr, tr) {
-      return (tr - Lr) * rr + Lr
-    }
-
-    function ur(rr, Lr) {
-      const tr = rr % Lr;
-      return 0 === tr ? Lr : ur(Lr, tr)
-    }
-    tr.r(Lr), tr.d(Lr, {
-      Clamp: () => yr,
-      DeltaAngle: () => wr,
-      Denormalize: () => vr,
-      ExtractAsInt: () => pr,
-      Hermite: () => Rr,
-      Hermite1stDerivative: () => Nr,
-      HighestCommonFactor: () => ur,
-      ILog2: () => ar,
-      InverseLerp: () => Sr,
-      Lerp: () => br,
-      LerpAngle: () => kr,
-      MoveTowards: () => gr,
-      MoveTowardsAngle: () => cr,
-      Normalize: () => Zr,
-      NormalizeRadians: () => qr,
-      OutsideRange: () => Kr,
-      PercentToRange: () => fr,
-      PingPong: () => xr,
-      RandomRange: () => Cr,
-      RangeToPercent: () => lr,
-      Repeat: () => er,
-      SmoothStep: () => jr,
-      ToHex: () => Br,
-      WithinEpsilon: () => sr
-    })
-  },
-  39277: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      Matrix: () => pr.c,
-      Quaternion: () => pr.e,
-      RegisterMathVector: () => pr.h,
-      TmpVectors: () => pr.k,
-      Vector2: () => pr.n,
-      ra: () => pr.r,
-      Vector4: () => pr.u
-    });
-    var pr = tr(39282);
-    (0, pr.h)()
-  },
-  39296: (rr, Lr, tr) => {
-    function pr(rr, Lr) {
-      const tr = [];
-      for (let pr = 0; pr < rr; ++pr) tr.push(Lr());
-      return tr
-    }
-
-    function sr(rr, Lr) {
-      return pr(rr, Lr)
-    }
-    tr.d(Lr, {
-      d: () => pr,
-      e: () => sr,
-      i: () => Cr
-    });
-    const Kr = ["push", "splice", "pop", "shift", "unshift"];
-
-    function Cr(rr, Lr) {
-      const tr = Kr.map((tr => function(rr, Lr, tr) {
-        const pr = rr[Lr];
-        if ("function" !== typeof pr) return null;
-        const sr = function() {
-          const pr = rr.length,
-            Kr = sr.previous.apply(rr, arguments);
-          return tr(Lr, pr), Kr
-        };
-        return pr.next = sr, sr.previous = pr, rr[Lr] = sr, () => {
-          const tr = sr.previous;
-          if (!tr) return;
-          const pr = sr.next;
-          pr ? (tr.next = pr, pr.previous = tr) : (tr.next = void 0, rr[Lr] = tr), sr.next = void 0, sr.previous = void 0
-        }
-      }(rr, tr, Lr)));
-      return () => {
-        for (const rr of tr) rr?.()
+    function wU(UU) {
+      return "firstPartyGame" === UU.type ? {
+        type: "game",
+        gameNameWithVariation: UU.gameNameWithVariation
+      } : {
+        type: "preview",
+        preview: UU.preview
       }
     }
-  },
-  39332: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Kr,
-      h: () => sr
-    });
-    const pr = {};
 
-    function sr(rr, Lr) {
-      pr[rr] = Lr
+    function KU(UU) {
+      let {
+        game: oU,
+        disabled: yU,
+        showPlaceholder: qU
+      } = UU;
+      return null !== oU ? (0, mU.jsx)(PU.d, {
+        source: wU(oU),
+        gameWidth: "100%",
+        useLongRatio: !0,
+        disabled: yU,
+        entrySource: "customGamePlace"
+      }) : qU ? (0, mU.jsx)(PU.b, {
+        gameWidth: "100%",
+        useLongRatio: !0
+      }) : null
     }
 
-    function Kr(rr) {
-      return pr[rr]
+    function FU(UU) {
+      var oU;
+      let {
+        category: yU,
+        title: qU,
+        tintColour: RU,
+        layout: DU,
+        gameCount: VU,
+        games: kU,
+        landscape: MU = !1
+      } = UU;
+      const {
+        followsLeader: ZU
+      } = (0, pU.f)(), TU = null !== (oU = null === kU || void 0 === kU ? void 0 : kU.slice(0, VU)) && void 0 !== oU ? oU : [], PU = {
+        "--custom-game-place-tint": RU
+      }, wU = DU.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", FU = DU.bigTiles ? 1 : CU;
+      return (0, mU.jsxs)("div", {
+        className: "CustomGamePlacePanel AnimFadeIn",
+        style: PU,
+        children: [(0, mU.jsx)("h2", {
+          className: "CustomGamePlacePanelHeading",
+          children: (0, mU.jsxs)(nU.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(yU)}`,
+            className: "CustomGamePlacePanelTitle SmallTextBold",
+            children: [(0, mU.jsx)("span", {
+              children: qU
+            }), (0, mU.jsx)(hU.c, {
+              name: "arrow-up"
+            })]
+          })
+        }), (0, mU.jsx)("div", {
+          className: "CustomGamePlacePanelGames",
+          style: {
+            gridTemplateColumns: `repeat(${MU?DU.columnCount:FU}, ${MU?wU:"minmax(0, 1fr)"})`,
+            rowGap: MU && DU.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+          },
+          children: Array.from({
+            length: VU
+          }, ((UU, oU) => {
+            var yU;
+            return (0, mU.jsx)(KU, {
+              game: null !== (yU = TU[oU]) && void 0 !== yU ? yU : null,
+              disabled: ZU,
+              showPlaceholder: !kU
+            }, oU)
+          }))
+        })]
+      })
+    }
+    const eU = {
+      parkourPlace: UU => (0, mU.jsxs)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
+        children: [(0, mU.jsxs)("div", {
+          className: "CustomGamePlaceUpper",
+          children: [(0, mU.jsxs)("div", {
+            className: "CustomGamePlaceMain",
+            children: [(0, mU.jsxs)("div", {
+              className: "CustomGamePlaceRow",
+              children: [UU(0), UU(2)]
+            }), UU(1)]
+          }), UU(4)]
+        }), (0, mU.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [UU(3), UU(5)]
+        })]
+      }),
+      holidayPlace: UU => (0, mU.jsx)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
+        children: (0, mU.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [UU(0), UU(1)]
+        })
+      })
+    };
+
+    function lU(UU) {
+      let {
+        place: oU,
+        categories: yU
+      } = UU;
+      return eU[oU]((UU => {
+        const oU = yU[UU];
+        return (0, mU.jsx)(FU, {
+          ...oU,
+          landscape: !0
+        }, oU.id)
+      }))
+    }
+    const sU = {
+      parkourPlace: [{
+        columnCount: 2
+      }, {
+        columnCount: 6
+      }, {
+        columnCount: 4
+      }, {
+        columnCount: 3
+      }, {
+        columnCount: 1
+      }, {
+        columnCount: 4
+      }],
+      holidayPlace: [{
+        columnCount: 1,
+        bigTiles: !0
+      }, {
+        columnCount: 5
+      }]
+    };
+    var rU = yU(1361);
+
+    function aU() {
+      var UU;
+      const {
+        t: oU
+      } = (0, MU.J)(), yU = (0, DU.x)(), qU = (0, rU.e)(), hU = (0, TU.b)({
+        refresh: !0
+      }), PU = yU.customGamePlace;
+      if (!(0, VU.p)(PU)) return (0, mU.jsx)(nU.NavigatePreserveSearch, {
+        to: "/"
+      });
+      const pU = kU.c[PU],
+        CU = VU.b[PU],
+        wU = null !== (UU = null === hU || void 0 === hU ? void 0 : hU[PU]) && void 0 !== UU ? UU : null,
+        KU = sU[PU],
+        eU = CU.map(((UU, yU) => {
+          var qU;
+          return {
+            id: UU.id,
+            category: UU.category,
+            title: oU(UU.displayTranslationKey),
+            tintColour: UU.tintColour,
+            layout: KU[yU],
+            gameCount: UU.maxGames,
+            games: null !== (qU = null === wU || void 0 === wU ? void 0 : wU[UU.id]) && void 0 !== qU ? qU : null
+          }
+        }));
+      return (0, mU.jsxs)("div", {
+        className: RU()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === PU
+        }),
+        children: [(0, mU.jsx)("div", {
+          className: "BackgroundImage",
+          style: {
+            backgroundImage: `url(/textures/games/${PU}/${pU.largePicture}.png)`
+          }
+        }), (0, mU.jsx)("h1", {
+          className: "VisuallyHidden",
+          children: oU(pU.title)
+        }), (0, mU.jsx)("div", {
+          className: "CustomGamePlaceHeaderContainer",
+          children: (0, mU.jsx)(ZU.c, {
+            onClick: () => (0, nU.navigatePreserveSearch)("/"),
+            children: oU("homePage:backToGames")
+          })
+        }), !qU && (0, mU.jsx)(lU, {
+          place: PU,
+          categories: eU
+        }), qU && (0, mU.jsx)("div", {
+          className: RU()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: eU.map((UU => (0, mU.jsx)(FU, {
+            ...UU
+          }, UU.id)))
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

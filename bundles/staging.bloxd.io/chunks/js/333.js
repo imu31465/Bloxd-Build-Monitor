@@ -1,9 +1,214 @@
 export const id = 333;
 export const ids = [333];
 export const modules = {
-  52962: rr => {
-    rr.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAAqCAYAAADMKGkhAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAGXSURBVFiF7ZixTsMwEIb/IAsV1AWJB+ncmWfohjqyVB06MHZgZGCoWBgRW5+hM3OfA5C6VKVCldKhXHQCx47PlmNTvqm1c4r963z3x8XD82sJAZNhv7h/WpQAoDrnxmd32w0A4PbmShSjmz+RLDoFFP2gHVoDmFK7z0PM5v2tGjvtdgEAX+v1rzEe/3h3bXzPaPpinM9fcVHw2UE9rq5pLCReCyd4KpjGQlItvHNxCQDYrj60D9I85XXb5J/jdUr/nLfV31jkr3gsqF/Y6rStr+SvuCR3qcLwmk3oxmDwHq4EaUBUKjl8rKmdcHr3ZNgPokBsgtnM2IhSJZYPn82X2m+F8aBXKIk1TQGR4pLNSmLGg15tWqo2rakPleIu1lSy2dACedVxiQ8P5d2Tbvmz+bKsqyxJL9xEdHfogqmqJK3430wViTWNRaMG5GJNJZsNLZDocEo2G9q7q1RsqivH5cd97tR9Yvl/RUrbLoR0udkmMj/+nTZN7xG54/OJ5eTbgCRBPge01XuVFA7ncaXK/+H0INvOuQdJnf69h9SgPAAAAABJRU5ErkJggg==","alphaCutoff":0.05,"vertices":[0.43174,0.15339,0.3469,0.43174,0.15339,0.3469,0.43174,0.15339,0.3469,0.36349,0.18407,0.4235,0.36349,0.18407,0.4235,0.36349,0.18407,0.4235,0.43174,0.07824,0.4094,0.43174,0.07824,0.4094,0.43174,0.07824,0.4094,0.36349,0.10892,0.486,0.36349,0.10892,0.486,0.36349,0.10892,0.486,0.56825,0.27611,0.6531,0.56825,0.27611,0.6531,0.56825,0.27611,0.6531,0.6365,0.24543,0.5765,0.6365,0.24543,0.5765,0.6365,0.24543,0.5765,0.6365,0.17028,0.639,0.6365,0.17028,0.639,0.6365,0.17028,0.639,0.56825,0.20096,0.7156,0.56825,0.20096,0.7156,0.56825,0.20096,0.7156,0.5,0.15029,-0.1608,0.5,0.15029,-0.1608,0.5,0.15029,-0.1608,0.02223,0.36504,0.375,0.02223,0.36504,0.375,0.02223,0.36504,0.375,0.5,0,-0.0358,0.5,0,-0.0358,0.5,0,-0.0358,0.02223,0.21475,0.5,0.02223,0.21475,0.5,0.02223,0.21475,0.5,0.5,0.5798,0.9108,0.5,0.5798,0.9108,0.5,0.5798,0.9108,0.97777,0.36504,0.375,0.97777,0.36504,0.375,0.97777,0.36504,0.375,0.97777,0.21475,0.5,0.97777,0.21475,0.5,0.97777,0.21475,0.5,0.5,0.42951,1.0358,0.5,0.42951,1.0358,0.5,0.42951,1.0358,0.5,0.63185,-0.4593,0.5,0.63185,-0.4593,0.5,0.63185,-0.4593,0.09049,0.81593,0,0.09049,0.81593,0,0.09049,0.81593,0,0.5,0.06825,0.0095,0.5,0.06825,0.0095,0.5,0.06825,0.0095,0.09049,0.25232,0.4688,0.09049,0.25232,0.4688,0.09049,0.25232,0.4688,0.5,1,0.4593,0.5,1,0.4593,0.5,1,0.4593,0.90951,0.81593,0,0.90951,0.81593,0,0.90951,0.81593,0,0.90951,0.25232,0.4688,0.90951,0.25232,0.4688,0.90951,0.25232,0.4688,0.5,0.43639,0.928,0.5,0.43639,0.928,0.5,0.43639,0.928],"uvs":[0.975508,0.497047,0.736416,0.354206,0.850562,0.639889,0.763565,0.354206,0.975508,0.455321,0.888586,0.639889,0.736416,0.31248,0.975508,0.425586,0.850562,0.598244,0.888586,0.598244,0.975508,0.383941,0.763565,0.31248,0.888586,0.354206,0.850562,0.568428,0.850562,0.455321,0.850562,0.497047,0.888586,0.568428,0.611396,0.354206,0.611396,0.31248,0.888586,0.526782,0.850562,0.425586,0.888586,0.31248,0.850562,0.383941,0.850562,0.526782,0.285308,1.330357,0.584246,0.854192,0.611396,0.973213,0.285308,0.973213,0.285308,1.002948,0.910335,0.973213,0.584246,0.764906,0.301656,0.330385,0.611396,0.883927,0.910335,0.883927,0.301656,0.002976,0.285308,0.883927,0.584246,0.973213,0.611396,0.854192,0.584246,1.002948,0.584246,1.330357,0.910335,0.854192,0.285308,0.854192,0.285308,0.764906,0.910335,0.764906,0.002717,0.330385,0.584246,0.883927,0.002717,0.002976,0.611396,0.764906,0.258158,1.020854,0.258158,0.711269,0.567972,0.73509,0.285308,0.73509,0.258158,0.741085,0.823338,0.73509,0.258158,0.360121,0.866837,0.282745,0.567972,0.383941,0.823338,0.383941,0.866837,0.002976,0.285308,0.383941,0.540748,0.73509,0.328806,0.354206,0.002717,0.741085,0.002717,1.020854,0.584246,0.354206,0.002717,0.711269,0.002717,0.360121,0.584246,0.002976,0.611396,0.282745,0.540748,0.383941,0.611396,0.002976,0.328806,0.002976],"indices":[11,3,12,20,7,22,7,10,22,11,12,21,13,16,23,35,27,36,44,31,46,31,34,46,35,36,45,37,40,47,59,51,60,68,55,70,55,58,70,59,60,69,61,64,71,67,71,64,43,47,40,19,23,16],"shades":[0.85,1,1,0.85,0.7,0.85,1,1,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.7,0.7]}')
+  44266: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      AchievementsMenuBody: () => YU,
+      AchievementsTabLabel: () => rU,
+      AchievementsTabShown: () => JU,
+      default: () => aU
+    });
+    yU(39094);
+    var qU = yU(68),
+      RU = yU(390),
+      DU = yU(21),
+      VU = yU(1440),
+      kU = yU(1833),
+      MU = yU(44273),
+      ZU = yU(44314),
+      nU = yU(44322),
+      TU = yU(44344),
+      hU = yU(44394),
+      PU = yU(44357),
+      pU = yU(1860),
+      mU = yU(1369);
+    const CU = 6e4;
+    let wU = null;
+
+    function KU() {
+      const {
+        userContext: UU,
+        isUserContextUpdating: oU
+      } = (0, mU.c)(), [yU, RU] = (0, qU.useState)(null);
+      return (0, qU.useEffect)((() => {
+        if (oU) return;
+        let yU = !0;
+        return RU(null),
+          function(UU, oU) {
+            var yU;
+            if ((null === (yU = wU) || void 0 === yU ? void 0 : yU.userContext) === UU && oU - wU.requestedAtMs < CU) return wU.response;
+            const qU = pU.b.makeSocialApiRequest("/social/get-friends-achievements", UU, {}),
+              RU = {
+                userContext: UU,
+                response: qU,
+                requestedAtMs: oU
+              };
+            return wU = RU, qU.catch((() => {
+              wU === RU && (wU = null)
+            })), qU
+          }(UU, Date.now()).then((UU => {
+            yU && null !== UU.achHeld && RU(UU)
+          })).catch((UU => {
+            console.error("Failed to load friends' achievements", UU)
+          })), () => {
+            yU = !1
+          }
+      }), [oU, UU]), yU
+    }
+    var FU = yU(44400),
+      eU = yU(39166),
+      lU = yU(44406),
+      sU = yU(1548);
+
+    function rU() {
+      const {
+        t: UU
+      } = (0, VU.J)(), {
+        claimable: oU
+      } = (0, ZU.g)(), yU = (0, ZU.h)();
+      return (0, sU.jsxs)(sU.Fragment, {
+        children: [UU("achievements:tab"), yU && oU.length > 0 && (0, sU.jsx)("span", {
+          className: "AchievementsTabDot"
+        })]
+      })
+    }
+
+    function aU() {
+      const UU = (0, ZU.g)(),
+        oU = (0, ZU.h)(),
+        yU = KU(),
+        [RU] = (0, qU.useState)(lU.f);
+      (0, qU.useEffect)((() => {
+        (0, kU.reportAnalyticsClick)({
+          id: "achievements.open_menu"
+        }), (0, lU.d)()
+      }), []);
+      const DU = (0, eU.g)(oU ? null : {
+          achAll: !0
+        }),
+        VU = (0, FU.g)("loaded" === DU.status ? DU.response : null, PU.e);
+      return oU || null !== VU.snapshot ? (0, sU.jsx)(YU, {
+        snapshot: oU ? UU : VU.snapshot,
+        canChange: oU,
+        saveShowcase: oU ? GU : VU.saveShowcase,
+        friends: yU,
+        openOnKey: RU
+      }) : (0, sU.jsx)(OU, {
+        failed: "loading" !== DU.status
+      })
+    }
+
+    function OU(UU) {
+      let {
+        failed: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, VU.J)();
+      return (0, sU.jsx)("div", {
+        className: "AchievementsMenu",
+        children: (0, sU.jsx)("div", {
+          className: "AchievementsMenuInner",
+          children: (0, sU.jsx)("div", {
+            className: "AchievementsMenuHeader",
+            children: oU && (0, sU.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: yU("achievements:loadFailed")
+            })
+          })
+        })
+      })
+    }
+
+    function JU(UU) {
+      let {
+        children: oU
+      } = UU;
+      const {
+        hidden: yU
+      } = (0, ZU.g)(), {
+        openEverythingMenuName: VU
+      } = (0, DU.q)(["openEverythingMenuName"]), kU = !0 === yU && VU === RU.B;
+      return (0, qU.useEffect)((() => {
+        kU && DU.e.set({
+          openEverythingMenuName: RU.p.SETTINGS
+        })
+      }), [kU]), !0 === yU ? null : (0, sU.jsx)(sU.Fragment, {
+        children: oU
+      })
+    }
+    async function GU(UU) {
+      if (!MU.achievementClientState.setShowcase(UU)) throw new Error("The showcase request wasn't sent")
+    }
+
+    function YU(UU) {
+      let {
+        snapshot: oU,
+        canChange: yU,
+        saveShowcase: qU = (yU ? GU : null),
+        friends: RU,
+        openOnKey: DU = null
+      } = UU;
+      const {
+        t: kU
+      } = (0, VU.J)(), MU = {
+        canChange: yU,
+        saveShowcase: qU,
+        rarities: (0, ZU.e)(),
+        friends: RU
+      };
+      return (0, sU.jsx)("div", {
+        className: "AchievementsMenu",
+        children: (0, sU.jsxs)("div", {
+          className: "AchievementsMenuInner",
+          children: [(0, sU.jsxs)("div", {
+            className: "AchievementsMenuHeader",
+            children: [(0, sU.jsx)(hU.b, {
+              level: oU.level,
+              wide: !0
+            }), yU && (0, sU.jsx)(TU.b, {
+              snapshot: oU,
+              className: "AchievementsMenuClaimAll"
+            }), !oU.hasRecord && (0, sU.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: kU("achievements:noRecordYet")
+            }), oU.hasRecord && !yU && (0, sU.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: kU("achievements:readOnly")
+            })]
+          }), (0, sU.jsx)(nU.c, {
+            snapshot: oU,
+            context: MU,
+            openOnKey: DU
+          })]
+        })
+      })
+    }
+  },
+  44406: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      f: () => VU,
+      i: () => DU
+    });
+    const qU = 5e3;
+    let RU = null;
+
+    function DU(UU) {
+      RU = {
+        key: UU,
+        atMs: performance.now()
+      }
+    }
+
+    function VU() {
+      return RU && performance.now() - RU.atMs < qU ? RU.key : null
+    }
+
+    function kU() {
+      RU = null
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

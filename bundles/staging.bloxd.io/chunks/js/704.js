@@ -1,19 +1,35 @@
 export const id = 704;
 export const ids = [704];
 export const modules = {
-  65675: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      passPixelShaderWGSL: () => Cr
+  66809: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      WorldCodeAiOutOfUsage: () => kU
     });
-    var pr = tr(42634);
-    const sr = "passPixelShader",
-      Kr = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    pr.b.ShadersStoreWGSL[sr] || (pr.b.ShadersStoreWGSL[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(1440),
+      RU = yU(1799),
+      DU = yU(2510),
+      VU = yU(1548);
+
+    function kU(UU) {
+      let {
+        onGetHyperRank: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, qU.J)();
+      return (0, VU.jsxs)("div", {
+        className: "WorldCodeAiOutOfUsage",
+        children: [(0, VU.jsx)("p", {
+          className: "WorldCodeAiOutOfUsageText",
+          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${yU("homePage:hyperRank")} for more usage!`
+        }), (0, VU.jsxs)(RU.s, {
+          className: "WorldCodeAiOutOfUsageButton",
+          onClick: oU,
+          children: [(0, VU.jsx)(DU.c, {}), " ", yU("homePage:getHyperRank")]
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

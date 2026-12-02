@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  5976: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => br,
-      f: () => kr,
-      h: () => yr,
-      k: () => Cr,
-      o: () => qr,
-      r: () => Br
+  6202: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      e: () => MU,
+      g: () => hU,
+      h: () => VU,
+      k: () => PU,
+      n: () => pU
     });
-    var pr = tr(1516),
-      sr = tr(5979);
-    const Kr = "skyblock_hub";
+    var qU = yU(1667),
+      RU = yU(6205);
+    const DU = "skyblock_hub";
 
-    function Cr() {
-      var rr;
-      const Lr = (0, pr.b)();
-      return Lr.gameNameWithVariation !== Kr || null === Lr.websocketUrl ? null : `${Lr.websocketUrl} ${null!==(rr=Lr.lobbyName)&&void 0!==rr?rr:""}`
+    function VU() {
+      var UU;
+      const oU = (0, qU.d)();
+      return oU.gameNameWithVariation !== DU || null === oU.websocketUrl ? null : `${oU.websocketUrl} ${null!==(UU=oU.lobbyName)&&void 0!==UU?UU:""}`
     }
-    const br = new Map([
+    const kU = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      kr = "other",
-      Sr = new Map;
-    let Rr = null,
-      Nr = new Map;
+      MU = "other",
+      ZU = new Map;
+    let nU = null,
+      TU = new Map;
 
-    function yr() {
-      Sr.clear(), Rr = null
+    function hU() {
+      ZU.clear(), nU = null
     }
 
-    function qr(rr, Lr, tr, pr) {
-      var Kr, yr;
-      const qr = Cr();
-      if (null === qr) return;
-      qr !== Rr && (Sr.clear(), Rr = qr);
-      const Br = (0, sr.j)(rr, {}),
-        ar = "string" === typeof Br.opts ? Br.opts : null,
-        er = "string" === typeof Br.top ? Br.top : null,
-        Zr = JSON.stringify(null !== (Kr = Br.around) && void 0 !== Kr ? Kr : null),
-        vr = function(rr) {
-          var Lr;
-          const tr = null === (Lr = (0, sr.j)(rr, null)) || void 0 === Lr ? void 0 : Lr.leaderboard;
-          return "string" === typeof tr ? tr : ""
-        }(ar),
-        wr = null !== (yr = br.get(vr)) && void 0 !== yr ? yr : kr;
-      let xr = Nr.get(wr);
-      void 0 === xr && (xr = {
+    function PU(UU, oU, yU, qU) {
+      var DU, hU;
+      const PU = VU();
+      if (null === PU) return;
+      PU !== nU && (ZU.clear(), nU = PU);
+      const pU = (0, RU.n)(UU, {}),
+        mU = "string" === typeof pU.opts ? pU.opts : null,
+        CU = "string" === typeof pU.top ? pU.top : null,
+        wU = JSON.stringify(null !== (DU = pU.around) && void 0 !== DU ? DU : null),
+        KU = function(UU) {
+          var oU;
+          const yU = null === (oU = (0, RU.n)(UU, null)) || void 0 === oU ? void 0 : oU.leaderboard;
+          return "string" === typeof yU ? yU : ""
+        }(mU),
+        FU = null !== (hU = kU.get(KU)) && void 0 !== hU ? hU : MU;
+      let eU = TU.get(FU);
+      void 0 === eU && (eU = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Nr.set(wr, xr)), xr.rasters++, xr.pixels += Lr * tr, xr.ms += pr;
-      const jr = Sr.get(vr);
-      void 0 === jr ? xr.first++ : jr.text === rr ? xr.same++ : jr.top !== er ? xr.top++ : jr.around !== Zr ? xr.around++ : xr.opts++, Sr.set(vr, {
-        text: rr,
-        top: er,
-        around: Zr
+      }, TU.set(FU, eU)), eU.rasters++, eU.pixels += oU * yU, eU.ms += qU;
+      const lU = ZU.get(KU);
+      void 0 === lU ? eU.first++ : lU.text === UU ? eU.same++ : lU.top !== CU ? eU.top++ : lU.around !== wU ? eU.around++ : eU.opts++, ZU.set(KU, {
+        text: UU,
+        top: CU,
+        around: wU
       })
     }
 
-    function Br() {
-      const rr = Nr;
-      return Nr = new Map, rr
+    function pU() {
+      const UU = TU;
+      return TU = new Map, UU
     }
   },
-  5968: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      startBoardRasterDebug: () => ar
+  6193: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      startBoardRasterDebug: () => mU
     });
-    var pr = tr(5976);
-    const sr = 6e4,
-      Kr = 5,
-      Cr = [...pr.c.values(), pr.f];
-    var br = tr(4217);
-    const kr = 1e3,
-      Sr = [];
-    let Rr = 0,
-      Nr = 0,
-      yr = 0,
-      qr = 0,
-      Br = !1;
+    var qU = yU(6202);
+    const RU = 6e4,
+      DU = 5,
+      VU = [...qU.c.values(), qU.e];
+    var kU = yU(4308);
+    const MU = 1e3,
+      ZU = [];
+    let nU = 0,
+      TU = 0,
+      hU = 0,
+      PU = 0,
+      pU = !1;
 
-    function ar() {
-      (0, br.u)() && (0, br.B)((() => {
-        Zr(), vr()
-      })), qr = Date.now(), document.addEventListener("visibilitychange", (() => {
-        Br ||= document.hidden
-      })), setInterval(er, kr)
+    function mU() {
+      (0, kU.q)() && (0, kU.x)((() => {
+        wU(), KU()
+      })), PU = Date.now(), document.addEventListener("visibilitychange", (() => {
+        pU ||= document.hidden
+      })), setInterval(CU, MU)
     }
 
-    function er() {
-      const rr = Date.now(),
-        Lr = Math.max(0, rr - qr);
-      qr = rr;
-      const tr = Br || document.hidden;
-      if (Br = document.hidden, null === (0, pr.k)()) return Zr(), void(0, pr.h)();
-      Nr += Lr, tr && (yr += Lr), Nr >= sr && Zr()
+    function CU() {
+      const UU = Date.now(),
+        oU = Math.max(0, UU - PU);
+      PU = UU;
+      const yU = pU || document.hidden;
+      if (pU = document.hidden, null === (0, qU.h)()) return wU(), void(0, qU.g)();
+      TU += oU, yU && (hU += oU), TU >= RU && wU()
     }
 
-    function Zr() {
-      const rr = (0, pr.r)();
-      if (0 === rr.size && (0 === Nr || yr >= Nr)) return Nr = 0, void(yr = 0);
-      const Lr = function(rr) {
+    function wU() {
+      const UU = (0, qU.n)();
+      if (0 === UU.size && (0 === TU || hU >= TU)) return TU = 0, void(hU = 0);
+      const oU = function(UU) {
         let {
-          minute: Lr,
-          hubMs: tr,
-          hiddenMs: pr,
-          counts: sr
-        } = rr;
-        const Kr = [`boards v1 min=${Lr} hubS=${Math.round(tr/1e3)} hidS=${Math.round(pr/1e3)}`];
-        for (const br of Cr) {
-          const rr = sr.get(br);
-          if (void 0 === rr || 0 === rr.rasters) continue;
-          const Lr = (rr.pixels / 1e6).toFixed(1);
-          Kr.push(`${br}=${rr.rasters}/${rr.first}/${rr.same}/${rr.top}/${rr.around}/${rr.opts}/${Lr}/${Math.round(rr.ms)}`)
+          minute: oU,
+          hubMs: yU,
+          hiddenMs: qU,
+          counts: RU
+        } = UU;
+        const DU = [`boards v1 min=${oU} hubS=${Math.round(yU/1e3)} hidS=${Math.round(qU/1e3)}`];
+        for (const kU of VU) {
+          const UU = RU.get(kU);
+          if (void 0 === UU || 0 === UU.rasters) continue;
+          const oU = (UU.pixels / 1e6).toFixed(1);
+          DU.push(`${kU}=${UU.rasters}/${UU.first}/${UU.same}/${UU.top}/${UU.around}/${UU.opts}/${oU}/${Math.round(UU.ms)}`)
         }
-        return 1 === Kr.length && Kr.push("none"), Kr.join(" ")
+        return 1 === DU.length && DU.push("none"), DU.join(" ")
       }({
-        minute: Rr,
-        hubMs: Nr,
-        hiddenMs: yr,
-        counts: rr
+        minute: nU,
+        hubMs: TU,
+        hiddenMs: hU,
+        counts: UU
       });
-      Rr++, Nr = 0, yr = 0, (0, br.u)() ? (Sr.push(Lr), Sr.length >= Kr && vr()) : (0, br.o)("boards", Lr)
+      nU++, TU = 0, hU = 0, (0, kU.q)() ? (ZU.push(oU), ZU.length >= DU && KU()) : (0, kU.j)("boards", oU)
     }
 
-    function vr() {
-      for (const rr of Sr.splice(0))(0, br.o)("boards", rr)
+    function KU() {
+      for (const UU of ZU.splice(0))(0, kU.j)("boards", UU)
     }
   },
-  5979: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => ar,
-      f: () => Br,
-      h: () => yr,
-      j: () => Rr,
-      k: () => Nr
+  6205: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => mU,
+      i: () => pU,
+      m: () => hU,
+      n: () => nU,
+      r: () => TU
     });
-    var pr = tr(3190),
-      sr = tr(388);
-    const Kr = 1024,
-      Cr = 1536,
-      br = 2 * pr.l + 1,
-      kr = new Intl.NumberFormat("en", {
+    var qU = yU(3363),
+      RU = yU(411);
+    const DU = 1024,
+      VU = 1536,
+      kU = 2 * qU.l + 1,
+      MU = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Sr = 1.5;
+      ZU = 1.5;
 
-    function Rr(rr, Lr, tr) {
-      if ("string" !== typeof rr) return Lr;
+    function nU(UU, oU, yU) {
+      if ("string" !== typeof UU) return oU;
       try {
-        const tr = JSON.parse(rr);
-        return tr && "object" === typeof tr ? tr : Lr
-      } catch (pr) {
-        return void 0 !== tr && console.error(`Couldn't parse ${tr}`, pr), Lr
+        const yU = JSON.parse(UU);
+        return yU && "object" === typeof yU ? yU : oU
+      } catch (qU) {
+        return void 0 !== yU && console.error(`Couldn't parse ${yU}`, qU), oU
       }
     }
 
-    function Nr(rr) {
-      return Rr(rr, null, "a leaderboard's rows")
+    function TU(UU) {
+      return nU(UU, null, "a leaderboard's rows")
     }
 
-    function yr(rr, Lr) {
-      var tr, pr;
-      return null !== Lr && void 0 !== Lr ? Lr : {
-        status: null !== (tr = rr.status) && void 0 !== tr ? tr : "loading",
-        entries: null !== (pr = rr.entries) && void 0 !== pr ? pr : []
+    function hU(UU, oU) {
+      var yU, qU;
+      return null !== oU && void 0 !== oU ? oU : {
+        status: null !== (yU = UU.status) && void 0 !== yU ? yU : "loading",
+        entries: null !== (qU = UU.entries) && void 0 !== qU ? qU : []
       }
     }
 
-    function qr(rr, Lr) {
-      return "number" === typeof rr && Number.isFinite(rr) && rr > 0 ? rr : Lr
+    function PU(UU, oU) {
+      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? UU : oU
     }
 
-    function Br(rr, Lr) {
-      const tr = qr(rr.size, 1);
-      let pr = qr(rr.width, qr(2.5 * tr, 2.5)),
-        sr = qr(rr.height, qr(3.75 * tr, 3.75));
-      Number.isFinite(Kr * sr / pr) && Number.isFinite(Cr * pr / sr) || (pr = 2.5, sr = 3.75);
-      const br = sr / pr,
-        kr = Math.max(1, Math.min(Kr, Lr / br));
+    function pU(UU, oU) {
+      const yU = PU(UU.size, 1);
+      let qU = PU(UU.width, PU(2.5 * yU, 2.5)),
+        RU = PU(UU.height, PU(3.75 * yU, 3.75));
+      Number.isFinite(DU * RU / qU) && Number.isFinite(VU * qU / RU) || (qU = 2.5, RU = 3.75);
+      const kU = RU / qU,
+        MU = Math.max(1, Math.min(DU, oU / kU));
       return {
-        width: pr,
-        height: sr,
-        layoutWidth: Math.max(Kr, Cr / br),
-        layoutHeight: Math.max(Cr, Kr * br),
-        pixelWidth: Math.round(kr),
-        pixelHeight: Math.round(Math.max(1, Math.min(Lr, kr * br)))
+        width: qU,
+        height: RU,
+        layoutWidth: Math.max(DU, VU / kU),
+        layoutHeight: Math.max(VU, DU * kU),
+        pixelWidth: Math.round(MU),
+        pixelHeight: Math.round(Math.max(1, Math.min(oU, MU * kU)))
       }
     }
 
-    function ar(rr, Lr, tr, Cr, Rr, Nr) {
-      rr.setTransform(1, 0, 0, 1, 0, 0), rr.fillStyle = sr.P.defaultNameTagBackground, rr.fillRect(0, 0, Lr, tr), rr.scale(Lr / Cr.layoutWidth, tr / Cr.layoutHeight), rr.translate((Cr.layoutWidth - Kr) / 2, 0),
-        function(rr, Lr, tr, Kr) {
-          var Cr, Rr, Nr, yr;
+    function mU(UU, oU, yU, VU, nU, TU) {
+      UU.setTransform(1, 0, 0, 1, 0, 0), UU.fillStyle = RU.O.defaultNameTagBackground, UU.fillRect(0, 0, oU, yU), UU.scale(oU / VU.layoutWidth, yU / VU.layoutHeight), UU.translate((VU.layoutWidth - DU) / 2, 0),
+        function(UU, oU, yU, DU) {
+          var VU, nU, TU, hU;
           const {
-            top: qr,
-            around: Br,
-            showPlayerText: ar,
-            localPlayerDbId: vr
-          } = tr, {
-            whiteUiText: wr,
-            grayUiText: xr,
-            yellowUiText: jr
-          } = sr.P;
-          rr.textBaseline = "middle";
-          const gr = function(Lr, tr, pr, sr, Kr, Cr) {
-              let br = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              rr.font = `bold ${sr}px 'Jetbrains Mono', monospace`, rr.fillStyle = Kr, rr.textAlign = br;
-              let kr = Lr.replace(/[\r\n\t]/g, " ");
-              if (rr.measureText(kr).width > Cr) {
-                for (; kr.length > 0 && rr.measureText(`${kr}\u2026`).width > Cr;) kr = kr.slice(0, -1);
-                kr += "\u2026"
+            top: PU,
+            around: pU,
+            showPlayerText: mU,
+            localPlayerDbId: KU
+          } = yU, {
+            whiteUiText: FU,
+            grayUiText: eU,
+            yellowUiText: lU
+          } = RU.O;
+          UU.textBaseline = "middle";
+          const sU = function(oU, yU, qU, RU, DU, VU) {
+              let kU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              UU.font = `bold ${RU}px 'Jetbrains Mono', monospace`, UU.fillStyle = DU, UU.textAlign = kU;
+              let MU = oU.replace(/[\r\n\t]/g, " ");
+              if (UU.measureText(MU).width > VU) {
+                for (; MU.length > 0 && UU.measureText(`${MU}\u2026`).width > VU;) MU = MU.slice(0, -1);
+                MU += "\u2026"
               }
-              rr.fillText(kr, tr, pr)
+              UU.fillText(MU, yU, qU)
             },
-            cr = Lr => {
-              rr.fillStyle = wr, rr.globalAlpha = .15, rr.fillRect(24, Lr, 976, 2), rr.globalAlpha = 1
+            rU = oU => {
+              UU.fillStyle = FU, UU.globalAlpha = .15, UU.fillRect(24, oU, 976, 2), UU.globalAlpha = 1
             },
-            lr = null === vr ? null : (0, sr.Jc)(vr),
-            fr = rr => null !== lr && rr.playerHash === lr,
-            ur = er(qr.entries, pr.p),
-            Hr = "ready" === qr.status && ur.length > 0,
-            Er = null === Br ? [] : er(Br.entries, br),
-            Yr = ur.some(fr),
-            Fr = null === Br ? null : function(rr) {
-              const Lr = rr;
-              if (!Lr || !Number.isFinite(Lr.rank) || !Number.isFinite(Lr.tied) || !Number.isFinite(Lr.total)) return null;
-              return Lr
-            }(Br.standing),
-            ir = Er.find(fr),
-            nr = ur.find(fr),
-            Dr = null === Fr || void 0 === ir ? null : {
-              value: ir.value,
-              rank: Fr.rank
+            aU = null === KU ? null : (0, RU.Xc)(KU),
+            OU = UU => null !== aU && UU.playerHash === aU,
+            JU = CU(PU.entries, qU.o),
+            GU = "ready" === PU.status && JU.length > 0,
+            YU = null === pU ? [] : CU(pU.entries, kU),
+            QU = JU.some(OU),
+            AU = null === pU ? null : function(UU) {
+              const oU = UU;
+              if (!oU || !Number.isFinite(oU.rank) || !Number.isFinite(oU.tied) || !Number.isFinite(oU.total)) return null;
+              return oU
+            }(pU.standing),
+            HU = YU.find(OU),
+            bU = JU.find(OU),
+            xU = null === AU || void 0 === HU ? null : {
+              value: HU.value,
+              rank: AU.rank
             },
-            Tr = Zr(ur, void 0 === nr || nr.value === (null === Dr || void 0 === Dr ? void 0 : Dr.value) ? Dr : null),
-            Jr = Zr(Er, Dr),
-            Wr = (rr, Lr) => {
-              const tr = rr.findIndex(fr);
-              return tr >= 0 ? Lr[tr] : null
+            NU = wU(JU, void 0 === bU || bU.value === (null === xU || void 0 === xU ? void 0 : xU.value) ? xU : null),
+            zU = wU(YU, xU),
+            vU = (UU, oU) => {
+              const yU = UU.findIndex(OU);
+              return yU >= 0 ? oU[yU] : null
             },
-            Pr = null !== (Cr = null !== (Rr = null === Fr || void 0 === Fr ? void 0 : Fr.rank) && void 0 !== Rr ? Rr : Wr(Er, Jr)) && void 0 !== Cr ? Cr : Wr(ur, Tr);
-          rr.font = "bold 34px 'Jetbrains Mono', monospace";
-          const or = [...Hr ? Tr : [], ...Yr ? [] : Jr],
-            Or = Math.min(280, Math.max(0, ...or.map((Lr => rr.measureText(kr.format(Lr)).width)))),
-            Ar = Or <= 80,
-            dr = Ar ? 80 : 32 + Or,
-            Ir = Ar ? 148 : dr + 28,
-            Xr = 660 - Ir;
-          gr(`TOP ${pr.p}  /  ALL TIME`, 24, 52, 28, xr, 976), gr(ar ? String(null !== (Nr = Lr.title) && void 0 !== Nr ? Nr : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wr, 976), gr("RANK", 32, 174, 28, xr, Ir - 40), gr("PLAYER", Ir, 174, 28, xr, Xr), gr(ar ? String(null !== (yr = Lr.scoreLabel) && void 0 !== yr ? yr : "Score").slice(0, 24) : "Score", 992, 174, 28, xr, 304, "right"), cr(202);
-          const Mr = (Kr - 232) / (pr.p + Sr + br),
-            hr = 208 + pr.p * Mr,
-            mr = hr + Sr * Mr,
-            Gr = (Lr, tr, pr, sr) => {
-              const Kr = fr(Lr);
-              rr.fillStyle = Kr ? jr : wr, rr.globalAlpha = Kr ? .15 : sr ? .035 : 0, rr.fillRect(24, pr - Mr / 2 + 1, 976, Mr - 2), rr.globalAlpha = 1;
-              const Cr = Kr ? jr : wr;
-              gr(kr.format(tr), dr, pr, 34, Cr, Ar ? 80 : Or, Ar ? "center" : "right"), gr(ar ? String(Lr.name).slice(0, 64) : "Player", Ir, pr, 34, Cr, Xr);
-              const br = kr.format(Lr.value);
-              gr(rr.measureText(br).width > 304 ? Lr.value.toExponential(6) : br, 992, pr, 34, Cr, 304, "right")
+            tU = null !== (VU = null !== (nU = null === AU || void 0 === AU ? void 0 : AU.rank) && void 0 !== nU ? nU : vU(YU, zU)) && void 0 !== VU ? VU : vU(JU, NU);
+          UU.font = "bold 34px 'Jetbrains Mono', monospace";
+          const gU = [...GU ? NU : [], ...QU ? [] : zU],
+            LU = Math.min(280, Math.max(0, ...gU.map((oU => UU.measureText(MU.format(oU)).width)))),
+            IU = LU <= 80,
+            BU = IU ? 80 : 32 + LU,
+            jU = IU ? 148 : BU + 28,
+            SU = 660 - jU;
+          sU(`TOP ${qU.o}  /  ALL TIME`, 24, 52, 28, eU, 976), sU(mU ? String(null !== (TU = oU.title) && void 0 !== TU ? TU : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, FU, 976), sU("RANK", 32, 174, 28, eU, jU - 40), sU("PLAYER", jU, 174, 28, eU, SU), sU(mU ? String(null !== (hU = oU.scoreLabel) && void 0 !== hU ? hU : "Score").slice(0, 24) : "Score", 992, 174, 28, eU, 304, "right"), rU(202);
+          const dU = (DU - 232) / (qU.o + ZU + kU),
+            uU = 208 + qU.o * dU,
+            XU = uU + ZU * dU,
+            EU = (oU, yU, qU, RU) => {
+              const DU = OU(oU);
+              UU.fillStyle = DU ? lU : FU, UU.globalAlpha = DU ? .15 : RU ? .035 : 0, UU.fillRect(24, qU - dU / 2 + 1, 976, dU - 2), UU.globalAlpha = 1;
+              const VU = DU ? lU : FU;
+              sU(MU.format(yU), BU, qU, 34, VU, IU ? 80 : LU, IU ? "center" : "right"), sU(mU ? String(oU.name).slice(0, 64) : "Player", jU, qU, 34, VU, SU);
+              const kU = MU.format(oU.value);
+              sU(UU.measureText(kU).width > 304 ? oU.value.toExponential(6) : kU, 992, qU, 34, VU, 304, "right")
             };
-          if (Hr)
-            for (const [pr, sr] of ur.entries()) Gr(sr, Tr[pr], 208 + (pr + .5) * Mr, pr % 2 === 0);
+          if (GU)
+            for (const [qU, RU] of JU.entries()) EU(RU, NU[qU], 208 + (qU + .5) * dU, qU % 2 === 0);
           else {
-            const rr = "error" === qr.status,
-              Lr = rr ? "Couldn't load leaderboard" : "ready" === qr.status ? "No scores yet" : "Loading leaderboard\u2026",
-              tr = rr ? "Trying again shortly" : "ready" === qr.status ? "Be the first on the board!" : "Fetching the top players",
-              pr = (208 + hr) / 2;
-            gr(Lr, 512, pr - 28, 40, rr ? sr.P.redUiText : wr, 960, "center"), gr(tr, 512, pr + 27, 30, xr, 960, "center")
+            const UU = "error" === PU.status,
+              oU = UU ? "Couldn't load leaderboard" : "ready" === PU.status ? "No scores yet" : "Loading leaderboard\u2026",
+              yU = UU ? "Trying again shortly" : "ready" === PU.status ? "Be the first on the board!" : "Fetching the top players",
+              qU = (208 + uU) / 2;
+            sU(oU, 512, qU - 28, 40, UU ? RU.O.redUiText : FU, 960, "center"), sU(yU, 512, qU + 27, 30, eU, 960, "center")
           }
-          const Qr = hr + Sr * Mr / 2;
-          if (null === Pr) cr(Qr);
+          const WU = uU + ZU * dU / 2;
+          if (null === tU) rU(WU);
           else {
-            const Lr = null === Fr ? 0 : Fr.tied - 1,
-              tr = `YOUR RANK #${kr.format(Pr)}${null===Fr?"":` of ${kr.format(Fr.total)}`}`;
-            rr.font = "bold 36px 'Jetbrains Mono', monospace";
-            const pr = Math.max(20, Math.min(36, Math.floor(34560 / rr.measureText(tr).width)));
-            gr(tr, 512, Qr - (Lr > 0 ? 15 : 0), pr, jr, 960, "center"), Lr > 0 && gr(`Tied with ${kr.format(Lr)} other${1===Lr?"":"s"}`, 512, Qr + 24, 24, xr, 960, "center")
+            const oU = null === AU ? 0 : AU.tied - 1,
+              yU = `YOUR RANK #${MU.format(tU)}${null===AU?"":` of ${MU.format(AU.total)}`}`;
+            UU.font = "bold 36px 'Jetbrains Mono', monospace";
+            const qU = Math.max(20, Math.min(36, Math.floor(34560 / UU.measureText(yU).width)));
+            sU(yU, 512, WU - (oU > 0 ? 15 : 0), qU, lU, 960, "center"), oU > 0 && sU(`Tied with ${MU.format(oU)} other${1===oU?"":"s"}`, 512, WU + 24, 24, eU, 960, "center")
           }
-          if (null === Br) return;
-          const Vr = mr + br * Mr / 2;
-          if (Yr) gr(`You're in the top ${pr.p}!`, 512, Vr, 40, jr, 960, "center");
-          else if (0 === Er.length) gr("You're not on this board yet", 512, Vr, 34, xr, 960, "center");
+          if (null === pU) return;
+          const cU = XU + kU * dU / 2;
+          if (QU) sU(`You're in the top ${qU.o}!`, 512, cU, 40, lU, 960, "center");
+          else if (0 === YU.length) sU("You're not on this board yet", 512, cU, 34, eU, 960, "center");
           else
-            for (const [pr, sr] of Er.entries()) Gr(sr, Jr[pr], mr + (pr + .5) * Mr, pr % 2 === 0)
-        }(rr, Rr, Nr, Cr.layoutHeight)
+            for (const [qU, RU] of YU.entries()) EU(RU, zU[qU], XU + (qU + .5) * dU, qU % 2 === 0)
+        }(UU, nU, TU, VU.layoutHeight)
     }
 
-    function er(rr, Lr) {
-      return Array.isArray(rr) ? rr.slice(0, Lr).filter((rr => rr && Number.isFinite(rr.rank) && Number.isFinite(rr.value))) : []
+    function CU(UU, oU) {
+      return Array.isArray(UU) ? UU.slice(0, oU).filter((UU => UU && Number.isFinite(UU.rank) && Number.isFinite(UU.value))) : []
     }
 
-    function Zr(rr, Lr) {
-      const tr = [];
-      let pr = !1;
-      return rr.forEach(((sr, Kr) => {
-        if (null !== Lr && sr.value === Lr.value) return void tr.push(Lr.rank);
-        const Cr = Kr > 0 && sr.value === rr[Kr - 1].value;
-        Cr || (pr = 0 === Kr && 1 !== sr.rank), tr.push(Cr && !pr ? tr[Kr - 1] : sr.rank)
-      })), tr
+    function wU(UU, oU) {
+      const yU = [];
+      let qU = !1;
+      return UU.forEach(((RU, DU) => {
+        if (null !== oU && RU.value === oU.value) return void yU.push(oU.rank);
+        const VU = DU > 0 && RU.value === UU[DU - 1].value;
+        VU || (qU = 0 === DU && 1 !== RU.rank), yU.push(VU && !qU ? yU[DU - 1] : RU.rank)
+      })), yU
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,85 +1,776 @@
 export const id = 665;
 export const ids = [665];
 export const modules = {
-  55452: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
+  56305: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      ReadExrDataAsync: () => To,
+      _ExrTextureLoader: () => no
     });
-    var pr = tr(42634);
-    const sr = "bumpFragment",
-      Kr = "vec2 uvOffset=vec2(0.0,0.0);\n#if defined(BUMP) || defined(PARALLAX) || defined(DETAIL)\n#ifdef NORMALXYSCALE\nfloat normalScale=1.0;\n#elif defined(BUMP)\nfloat normalScale=vBumpInfos.y;\n#else\nfloat normalScale=1.0;\n#endif\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#elif defined(BUMP)\nvec2 TBNUV=gl_FrontFacing ? vBumpUV : -vBumpUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vTangentSpaceParams);\n#else\nvec2 TBNUV=gl_FrontFacing ? vDetailUV : -vDetailUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#elif defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#else\nvec2 TBNUV=gl_FrontFacing ? vMainUV1 : -vMainUV1;mat3 TBN=cotangent_frame(normalW,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#endif\n#ifdef PARALLAX\nmat3 invTBN=transposeMat3(TBN);\n#ifdef PARALLAXOCCLUSION\nuvOffset=parallaxOcclusion(invTBN*-viewDirectionW,invTBN*normalW,vBumpUV,vBumpInfos.z);\n#else\nuvOffset=parallaxOffset(invTBN*viewDirectionW,vBumpInfos.z);\n#endif\n#endif\n#ifdef DETAIL\nvec4 detailColor=texture2D(detailSampler,vDetailUV+uvOffset);vec2 detailNormalRG=detailColor.wy*2.0-1.0;float detailNormalB=sqrt(1.-saturate(dot(detailNormalRG,detailNormalRG)));vec3 detailNormal=vec3(detailNormalRG,detailNormalB);\n#endif\n#ifdef BUMP\n#ifdef OBJECTSPACE_NORMALMAP\n#define CUSTOM_FRAGMENT_BUMP_FRAGMENT\nnormalW=normalize(TEXRD(bumpSampler,vBumpUV).xyz *2.0-1.0);normalW=normalize(mat3(normalMatrix)*normalW);\n#elif !defined(DETAIL)\nnormalW=perturbNormal(TBN,TEXRD(bumpSampler,vBumpUV+uvOffset).xyz,vBumpInfos.y);\n#else\nvec3 bumpNormal=TEXRD(bumpSampler,vBumpUV+uvOffset).xyz*2.0-1.0;\n#if DETAIL_NORMALBLENDMETHOD==0 \ndetailNormal.xy*=vDetailInfos.z;vec3 blendedNormal=normalize(vec3(bumpNormal.xy+detailNormal.xy,bumpNormal.z*detailNormal.z));\n#elif DETAIL_NORMALBLENDMETHOD==1 \ndetailNormal.xy*=vDetailInfos.z;bumpNormal+=vec3(0.0,0.0,1.0);detailNormal*=vec3(-1.0,-1.0,1.0);vec3 blendedNormal=bumpNormal*dot(bumpNormal,detailNormal)/bumpNormal.z-detailNormal;\n#endif\nnormalW=perturbNormalBase(TBN,blendedNormal,vBumpInfos.y);\n#endif\n#elif defined(DETAIL)\ndetailNormal.xy*=vDetailInfos.z;normalW=perturbNormalBase(TBN,detailNormal,vDetailInfos.z);\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(41680),
+      RU = yU(40012),
+      DU = yU(43452);
+    const VU = 4,
+      kU = 4,
+      MU = 1,
+      ZU = 2,
+      nU = 8,
+      TU = 65536,
+      hU = TU >> 3,
+      PU = 14,
+      pU = 65537,
+      mU = 1 << PU,
+      CU = mU - 1,
+      wU = 59,
+      KU = 63,
+      FU = 2 + KU - wU;
+    var eU, lU;
+
+    function sU(UU, oU) {
+      const yU = new Uint8Array(UU);
+      let qU = 0;
+      for (; 0 != yU[oU.value + qU];) qU += 1;
+      const RU = (new TextDecoder).decode(yU.slice(oU.value, oU.value + qU));
+      return oU.value = oU.value + qU + 1, RU
     }
-  },
-  55428: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Cr
-    });
-    var pr = tr(42634);
-    tr(55387);
-    const sr = "bumpFragmentFunctions",
-      Kr = "#if defined(BUMP)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_SAMPLERNAME_,bump)\n#endif\n#if defined(DETAIL)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_SAMPLERNAME_,detail)\n#endif\n#if defined(BUMP) && defined(PARALLAX)\nconst float minSamples=4.;const float maxSamples=15.;const int iMaxSamples=15;vec2 parallaxOcclusion(vec3 vViewDirCoT,vec3 vNormalCoT,vec2 texCoord,float parallaxScale) {float parallaxLimit=length(vViewDirCoT.xy)/vViewDirCoT.z;parallaxLimit*=parallaxScale;vec2 vOffsetDir=normalize(vViewDirCoT.xy);vec2 vMaxOffset=vOffsetDir*parallaxLimit;float numSamples=maxSamples+(dot(vViewDirCoT,vNormalCoT)*(minSamples-maxSamples));float stepSize=1.0/numSamples;float currRayHeight=1.0;vec2 vCurrOffset=vec2(0,0);vec2 vLastOffset=vec2(0,0);float lastSampledHeight=1.0;float currSampledHeight=1.0;bool keepWorking=true;for (int i=0; i<iMaxSamples; i++)\n{currSampledHeight=texture2D(bumpSampler,texCoord+vCurrOffset).w;if (!keepWorking)\n{}\nelse if (currSampledHeight>currRayHeight)\n{float delta1=currSampledHeight-currRayHeight;float delta2=(currRayHeight+stepSize)-lastSampledHeight;float ratio=delta1/(delta1+delta2);vCurrOffset=(ratio)* vLastOffset+(1.0-ratio)*vCurrOffset;keepWorking=false;}\nelse\n{currRayHeight-=stepSize;vLastOffset=vCurrOffset;\n#ifdef PARALLAX_RHS\nvCurrOffset-=stepSize*vMaxOffset;\n#else\nvCurrOffset+=stepSize*vMaxOffset;\n#endif\nlastSampledHeight=currSampledHeight;}}\nreturn vCurrOffset;}\nvec2 parallaxOffset(vec3 viewDir,float heightScale)\n{float height=texture2D(bumpSampler,vBumpUV).w;vec2 texCoordOffset=heightScale*viewDir.xy*height;\n#ifdef PARALLAX_RHS\nreturn texCoordOffset;\n#else\nreturn -texCoordOffset;\n#endif\n}\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function rU(UU, oU) {
+      const yU = UU.getInt32(oU.value, !0);
+      return oU.value += VU, yU
     }
-  },
-  55422: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "bumpFragmentMainFunctions",
-      Kr = "#ifndef TEXRD_DEFINED\n#define TEXRD(s,uv) texture2D(s,uv)\n#define TEXRD_DEFINED\n#endif\n#if defined(BUMP) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC) || defined(DETAIL)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#ifdef OBJECTSPACE_NORMALMAP\nuniform mat4 normalMatrix;\n#if defined(WEBGL2) || defined(WEBGPU)\nmat4 toNormalMatrix(mat4 wMatrix)\n{mat4 ret=inverse(wMatrix);ret=transpose(ret);ret[0][3]=0.;ret[1][3]=0.;ret[2][3]=0.;ret[3]=vec4(0.,0.,0.,1.);return ret;}\n#else\nmat4 toNormalMatrix(mat4 m)\n{float\na00=m[0][0],a01=m[0][1],a02=m[0][2],a03=m[0][3],\na10=m[1][0],a11=m[1][1],a12=m[1][2],a13=m[1][3],\na20=m[2][0],a21=m[2][1],a22=m[2][2],a23=m[2][3],\na30=m[3][0],a31=m[3][1],a32=m[3][2],a33=m[3][3],\nb00=a00*a11-a01*a10,\nb01=a00*a12-a02*a10,\nb02=a00*a13-a03*a10,\nb03=a01*a12-a02*a11,\nb04=a01*a13-a03*a11,\nb05=a02*a13-a03*a12,\nb06=a20*a31-a21*a30,\nb07=a20*a32-a22*a30,\nb08=a20*a33-a23*a30,\nb09=a21*a32-a22*a31,\nb10=a21*a33-a23*a31,\nb11=a22*a33-a23*a32,\ndet=b00*b11-b01*b10+b02*b09+b03*b08-b04*b07+b05*b06;mat4 mi=mat4(\na11*b11-a12*b10+a13*b09,\na02*b10-a01*b11-a03*b09,\na31*b05-a32*b04+a33*b03,\na22*b04-a21*b05-a23*b03,\na12*b08-a10*b11-a13*b07,\na00*b11-a02*b08+a03*b07,\na32*b02-a30*b05-a33*b01,\na20*b05-a22*b02+a23*b01,\na10*b10-a11*b08+a13*b06,\na01*b08-a00*b10-a03*b06,\na30*b04-a31*b02+a33*b00,\na21*b02-a20*b04-a23*b00,\na11*b07-a10*b09-a12*b06,\na00*b09-a01*b07+a02*b06,\na31*b01-a30*b03-a32*b00,\na20*b03-a21*b01+a22*b00)/det;return mat4(mi[0][0],mi[1][0],mi[2][0],mi[3][0],\nmi[0][1],mi[1][1],mi[2][1],mi[3][1],\nmi[0][2],mi[1][2],mi[2][2],mi[3][2],\nmi[0][3],mi[1][3],mi[2][3],mi[3][3]);}\n#endif\n#endif\nvec3 perturbNormalBase(mat3 cotangentFrame,vec3 normal,float scale)\n{\n#ifdef NORMALXYSCALE\nnormal=normalize(normal*vec3(scale,scale,1.0));\n#endif\nreturn normalize(cotangentFrame*normal);}\nvec3 perturbNormal(mat3 cotangentFrame,vec3 textureSample,float scale)\n{return perturbNormalBase(cotangentFrame,textureSample*2.0-1.0,scale);}\nmat3 cotangent_frame(vec3 normal,vec3 p,vec2 uv,vec2 tangentSpaceParams)\n{vec3 dp1=dFdx(p);vec3 dp2=dFdy(p);vec2 duv1=dFdx(uv);vec2 duv2=dFdy(uv);vec3 dp2perp=cross(dp2,normal);vec3 dp1perp=cross(normal,dp1);vec3 tangent=dp2perp*duv1.x+dp1perp*duv2.x;vec3 bitangent=dp2perp*duv1.y+dp1perp*duv2.y;tangent*=tangentSpaceParams.x;bitangent*=tangentSpaceParams.y;float det=max(dot(tangent,tangent),dot(bitangent,bitangent));float invmax=det==0.0 ? 0.0 : inversesqrt(det);return mat3(tangent*invmax,bitangent*invmax,normal);}\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function aU(UU, oU) {
+      const yU = UU.getUint32(oU.value, !0);
+      return oU.value += VU, yU
     }
-  },
-  55373: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "clusteredLightingFunctions",
-      Kr = "struct ClusteredLight {vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;vec4 vLightDirection;vec4 vLightFalloff;};\n#define inline\nClusteredLight getClusteredLight(sampler2D lightDataTexture,int index) {return ClusteredLight(\ntexelFetch(lightDataTexture,ivec2(0,index),0),\ntexelFetch(lightDataTexture,ivec2(1,index),0),\ntexelFetch(lightDataTexture,ivec2(2,index),0),\ntexelFetch(lightDataTexture,ivec2(3,index),0),\ntexelFetch(lightDataTexture,ivec2(4,index),0)\n);}\nint getClusteredSliceIndex(vec2 sliceData,float viewDepth) {return int(log(viewDepth)*sliceData.x+sliceData.y);}\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function OU(UU, oU) {
+      const yU = UU.getUint8(oU.value);
+      return oU.value += MU, yU
     }
-  },
-  55455: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "decalFragment",
-      Kr = "#ifdef DECAL\n#ifdef GAMMADECAL\ndecalColor.rgb=toLinearSpace(decalColor.rgb);\n#endif\n#ifdef DECAL_SMOOTHALPHA\ndecalColor.a*=decalColor.a;\n#endif\nsurfaceAlbedo.rgb=mix(surfaceAlbedo.rgb,decalColor.rgb,decalColor.a);\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function JU(UU, oU) {
+      const yU = UU.getUint16(oU.value, !0);
+      return oU.value += ZU, yU
     }
-  },
-  55465: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "lightFragment",
-      Kr = "#ifdef LIGHT{X}\n#if defined(SHADOWONLY) || defined(LIGHTMAP) && defined(LIGHTMAPEXCLUDED{X}) && defined(LIGHTMAPNOSPECULAR{X})\n#else\nvec4 diffuse{X}=light{X}.vLightDiffuse;\n#define CUSTOM_LIGHT{X}_COLOR \n#if defined(PBR) && defined(CLUSTLIGHT{X}) && defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n{int sliceIndex=min(getClusteredSliceIndex(light{X}.vSliceData,vViewDepth),CLUSTLIGHT_SLICES-1);info=computeClusteredLighting(\nlightDataTexture{X},\ntileMaskTexture{X},\nlight{X}.vLightData,\nivec2(light{X}.vSliceRanges[sliceIndex]),\nviewDirectionW,\nnormalW,\nvPositionW,\nsurfaceAlbedo,\nreflectivityOut\n#ifdef IRIDESCENCE\n,iridescenceIntensity\n#endif\n#ifdef SS_TRANSLUCENCY\n,subSurfaceOut\n#endif\n#ifdef SPECULARTERM\n,AARoughnessFactors.x\n#endif\n#ifdef ANISOTROPIC\n,anisotropicOut\n#endif\n#ifdef SHEEN\n,sheenOut\n#endif\n#ifdef CLEARCOAT\n,clearcoatOut\n#endif\n);}\n#elif defined(PBR)\n#ifdef SPOTLIGHT{X}\npreInfo=computePointAndSpotPreLightingInfo(light{X}.vLightData,viewDirectionW,normalW,vPositionW);\n#elif defined(POINTLIGHT{X})\npreInfo=computePointAndSpotPreLightingInfo(light{X}.vLightData,viewDirectionW,normalW,vPositionW);\n#elif defined(HEMILIGHT{X})\npreInfo=computeHemisphericPreLightingInfo(light{X}.vLightData,viewDirectionW,normalW);\n#elif defined(DIRLIGHT{X})\npreInfo=computeDirectionalPreLightingInfo(light{X}.vLightData,viewDirectionW,normalW);\n#elif defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\n#if defined(RECTAREALIGHTEMISSIONTEXTURE{X})\npreInfo=computeAreaPreLightingInfoWithTexture(areaLightsLTC1Sampler,areaLightsLTC2Sampler,rectAreaLightEmissionTexture{X},viewDirectionW,normalW,vPositionW,light{X}.vLightData,light{X}.vLightWidth.xyz,light{X}.vLightHeight.xyz,roughness);\n#else\npreInfo=computeAreaPreLightingInfo(areaLightsLTC1Sampler,areaLightsLTC2Sampler,viewDirectionW,normalW,vPositionW,light{X}.vLightData,light{X}.vLightWidth.xyz,light{X}.vLightHeight.xyz,roughness);\n#endif\n#endif\npreInfo.NdotV=NdotV;\n#ifdef SPOTLIGHT{X}\n#ifdef LIGHT_FALLOFF_GLTF{X}\npreInfo.attenuation=computeDistanceLightFalloff_GLTF(preInfo.lightDistanceSquared,light{X}.vLightFalloff.y);\n#ifdef IESLIGHTTEXTURE{X}\npreInfo.attenuation*=computeDirectionalLightFalloff_IES(light{X}.vLightDirection.xyz,preInfo.L,iesLightTexture{X});\n#else\npreInfo.attenuation*=computeDirectionalLightFalloff_GLTF(light{X}.vLightDirection.xyz,preInfo.L,light{X}.vLightFalloff.z,light{X}.vLightFalloff.w);\n#endif\n#elif defined(LIGHT_FALLOFF_PHYSICAL{X})\npreInfo.attenuation=computeDistanceLightFalloff_Physical(preInfo.lightDistanceSquared);\n#ifdef IESLIGHTTEXTURE{X}\npreInfo.attenuation*=computeDirectionalLightFalloff_IES(light{X}.vLightDirection.xyz,preInfo.L,iesLightTexture{X});\n#else\npreInfo.attenuation*=computeDirectionalLightFalloff_Physical(light{X}.vLightDirection.xyz,preInfo.L,light{X}.vLightDirection.w);\n#endif\n#elif defined(LIGHT_FALLOFF_STANDARD{X})\npreInfo.attenuation=computeDistanceLightFalloff_Standard(preInfo.lightOffset,light{X}.vLightFalloff.x);\n#ifdef IESLIGHTTEXTURE{X}\npreInfo.attenuation*=computeDirectionalLightFalloff_IES(light{X}.vLightDirection.xyz,preInfo.L,iesLightTexture{X});\n#else\npreInfo.attenuation*=computeDirectionalLightFalloff_Standard(light{X}.vLightDirection.xyz,preInfo.L,light{X}.vLightDirection.w,light{X}.vLightData.w);\n#endif\n#else\npreInfo.attenuation=computeDistanceLightFalloff(preInfo.lightOffset,preInfo.lightDistanceSquared,light{X}.vLightFalloff.x,light{X}.vLightFalloff.y);\n#ifdef IESLIGHTTEXTURE{X}\npreInfo.attenuation*=computeDirectionalLightFalloff_IES(light{X}.vLightDirection.xyz,preInfo.L,iesLightTexture{X});\n#else\npreInfo.attenuation*=computeDirectionalLightFalloff(light{X}.vLightDirection.xyz,preInfo.L,light{X}.vLightDirection.w,light{X}.vLightData.w,light{X}.vLightFalloff.z,light{X}.vLightFalloff.w);\n#endif\n#endif\n#elif defined(POINTLIGHT{X})\n#ifdef LIGHT_FALLOFF_GLTF{X}\npreInfo.attenuation=computeDistanceLightFalloff_GLTF(preInfo.lightDistanceSquared,light{X}.vLightFalloff.y);\n#elif defined(LIGHT_FALLOFF_PHYSICAL{X})\npreInfo.attenuation=computeDistanceLightFalloff_Physical(preInfo.lightDistanceSquared);\n#elif defined(LIGHT_FALLOFF_STANDARD{X})\npreInfo.attenuation=computeDistanceLightFalloff_Standard(preInfo.lightOffset,light{X}.vLightFalloff.x);\n#else\npreInfo.attenuation=computeDistanceLightFalloff(preInfo.lightOffset,preInfo.lightDistanceSquared,light{X}.vLightFalloff.x,light{X}.vLightFalloff.y);\n#endif\n#else\npreInfo.attenuation=1.0;\n#endif\n#if defined(HEMILIGHT{X})\npreInfo.roughness=roughness;\n#elif defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\npreInfo.roughness=roughness;\n#else\npreInfo.roughness=adjustRoughnessFromLightProperties(roughness,light{X}.vLightSpecular.a,preInfo.lightDistance);\n#endif\npreInfo.diffuseRoughness=diffuseRoughness;preInfo.surfaceAlbedo=surfaceAlbedo;\n#ifdef IRIDESCENCE\npreInfo.iridescenceIntensity=iridescenceIntensity;\n#endif\n#ifdef SS_TRANSLUCENCY\ninfo.diffuseTransmission=vec3(0.0);\n#endif\n#ifdef HEMILIGHT{X}\ninfo.diffuse=computeHemisphericDiffuseLighting(preInfo,diffuse{X}.rgb,light{X}.vLightGround);\n#elif defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\ninfo.diffuse=computeAreaDiffuseLighting(preInfo,diffuse{X}.rgb);\n#elif defined(SS_TRANSLUCENCY)\n#ifndef SS_TRANSLUCENCY_LEGACY\ninfo.diffuse=computeDiffuseLighting(preInfo,diffuse{X}.rgb)*(1.0-subSurfaceOut.translucencyIntensity);info.diffuseTransmission=computeDiffuseTransmittedLighting(preInfo,diffuse{X}.rgb,subSurfaceOut.transmittance); \n#else\ninfo.diffuse=computeDiffuseTransmittedLighting(preInfo,diffuse{X}.rgb,subSurfaceOut.transmittance);\n#endif\n#else\ninfo.diffuse=computeDiffuseLighting(preInfo,diffuse{X}.rgb);\n#endif\n#ifdef SPECULARTERM\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\ninfo.specular=computeAreaSpecularLighting(preInfo,light{X}.vLightSpecular.rgb,clearcoatOut.specularEnvironmentR0,reflectivityOut.colorReflectanceF90);\n#else\n#if (CONDUCTOR_SPECULAR_MODEL==CONDUCTOR_SPECULAR_MODEL_OPENPBR)\n{vec3 metalFresnel=reflectivityOut.specularWeight*getF82Specular(preInfo.VdotH,clearcoatOut.specularEnvironmentR0,reflectivityOut.colorReflectanceF90,reflectivityOut.roughness);vec3 dielectricFresnel=fresnelSchlickGGX(preInfo.VdotH,reflectivityOut.dielectricColorF0,reflectivityOut.colorReflectanceF90);coloredFresnel=mix(dielectricFresnel,metalFresnel,reflectivityOut.metallic);}\n#else\ncoloredFresnel=fresnelSchlickGGX(preInfo.VdotH,clearcoatOut.specularEnvironmentR0,reflectivityOut.colorReflectanceF90);\n#endif\n#ifndef LEGACY_SPECULAR_ENERGY_CONSERVATION\n{float NdotH=dot(normalW,preInfo.H);vec3 fresnel=fresnelSchlickGGX(NdotH,vec3(reflectanceF0),specularEnvironmentR90);info.diffuse*=(vec3(1.0)-fresnel);}\n#endif\n#ifdef ANISOTROPIC\ninfo.specular=computeAnisotropicSpecularLighting(preInfo,viewDirectionW,normalW,anisotropicOut.anisotropicTangent,anisotropicOut.anisotropicBitangent,anisotropicOut.anisotropy,clearcoatOut.specularEnvironmentR0,specularEnvironmentR90,AARoughnessFactors.x,diffuse{X}.rgb);\n#else\ninfo.specular=computeSpecularLighting(preInfo,normalW,clearcoatOut.specularEnvironmentR0,coloredFresnel,AARoughnessFactors.x,diffuse{X}.rgb);\n#endif\n#endif\n#endif\n#ifndef AREALIGHT{X}\n#ifdef SHEEN\n#ifdef SHEEN_LINKWITHALBEDO\npreInfo.roughness=sheenOut.sheenIntensity;\n#else\n#ifdef HEMILIGHT{X}\npreInfo.roughness=sheenOut.sheenRoughness;\n#else\npreInfo.roughness=adjustRoughnessFromLightProperties(sheenOut.sheenRoughness,light{X}.vLightSpecular.a,preInfo.lightDistance);\n#endif\n#endif\ninfo.sheen=computeSheenLighting(preInfo,normalW,sheenOut.sheenColor,specularEnvironmentR90,AARoughnessFactors.x,diffuse{X}.rgb);\n#endif\n#ifdef CLEARCOAT\n#ifdef HEMILIGHT{X}\npreInfo.roughness=clearcoatOut.clearCoatRoughness;\n#else\npreInfo.roughness=adjustRoughnessFromLightProperties(clearcoatOut.clearCoatRoughness,light{X}.vLightSpecular.a,preInfo.lightDistance);\n#endif\ninfo.clearCoat=computeClearCoatLighting(preInfo,clearcoatOut.clearCoatNormalW,clearcoatOut.clearCoatAARoughnessFactors.x,clearcoatOut.clearCoatIntensity,diffuse{X}.rgb);\n#ifdef CLEARCOAT_TINT\nabsorption=computeClearCoatLightingAbsorption(clearcoatOut.clearCoatNdotVRefract,preInfo.L,clearcoatOut.clearCoatNormalW,clearcoatOut.clearCoatColor,clearcoatOut.clearCoatThickness,clearcoatOut.clearCoatIntensity);info.diffuse*=absorption;\n#ifdef SS_TRANSLUCENCY\ninfo.diffuseTransmission*=absorption;\n#endif\n#ifdef SPECULARTERM\ninfo.specular*=absorption;\n#endif\n#endif\ninfo.diffuse*=info.clearCoat.w;\n#ifdef SS_TRANSLUCENCY\ninfo.diffuseTransmission*=info.clearCoat.w;\n#endif\n#ifdef SPECULARTERM\ninfo.specular*=info.clearCoat.w;\n#endif\n#ifdef SHEEN\ninfo.sheen*=info.clearCoat.w;\n#endif\n#endif\n#endif\n#else\n#ifdef SPOTLIGHT{X}\n#ifdef IESLIGHTTEXTURE{X}\ninfo=computeIESSpotLighting(viewDirectionW,normalW,light{X}.vLightData,light{X}.vLightDirection,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,diffuse{X}.a,glossiness,iesLightTexture{X});\n#else\ninfo=computeSpotLighting(viewDirectionW,normalW,light{X}.vLightData,light{X}.vLightDirection,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,diffuse{X}.a,glossiness);\n#endif\n#elif defined(HEMILIGHT{X})\ninfo=computeHemisphericLighting(viewDirectionW,normalW,light{X}.vLightData,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,light{X}.vLightGround,glossiness);\n#elif defined(POINTLIGHT{X}) || defined(DIRLIGHT{X})\ninfo=computeLighting(viewDirectionW,normalW,light{X}.vLightData,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,diffuse{X}.a,glossiness);\n#elif defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\n#if defined(RECTAREALIGHTEMISSIONTEXTURE{X})\ninfo=computeAreaLightingWithTexture(areaLightsLTC1Sampler,areaLightsLTC2Sampler,rectAreaLightEmissionTexture{X},viewDirectionW,normalW,vPositionW,light{X}.vLightData.xyz,light{X}.vLightWidth.rgb,light{X}.vLightHeight.rgb,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,\n#ifdef AREALIGHTNOROUGHTNESS\n0.5\n#else\nvReflectionInfos.y\n#endif\n#else\ninfo=computeAreaLighting(areaLightsLTC1Sampler,areaLightsLTC2Sampler,viewDirectionW,normalW,vPositionW,light{X}.vLightData.xyz,light{X}.vLightWidth.rgb,light{X}.vLightHeight.rgb,diffuse{X}.rgb,light{X}.vLightSpecular.rgb,\n#ifdef AREALIGHTNOROUGHTNESS\n0.5\n#else\nvReflectionInfos.y\n#endif\n#endif\n);\n#elif defined(CLUSTLIGHT{X}) && CLUSTLIGHT_BATCH>0\n{int sliceIndex=min(getClusteredSliceIndex(light{X}.vSliceData,vViewDepth),CLUSTLIGHT_SLICES-1);info=computeClusteredLighting(lightDataTexture{X},tileMaskTexture{X},viewDirectionW,normalW,light{X}.vLightData,ivec2(light{X}.vSliceRanges[sliceIndex]),glossiness);}\n#endif\n#endif\n#ifdef PROJECTEDLIGHTTEXTURE{X}\ninfo.diffuse*=computeProjectionTextureDiffuseLighting(projectionLightTexture{X},textureProjectionMatrix{X},vPositionW);\n#endif\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nfor (int i=0; i<SHADOWCSMNUM_CASCADES{X}; i++)\n{\n#ifdef SHADOWCSM_RIGHTHANDED{X}\ndiff{X}=viewFrustumZ{X}[i]+vPositionFromCamera{X}.z;\n#else\ndiff{X}=viewFrustumZ{X}[i]-vPositionFromCamera{X}.z;\n#endif\nif (diff{X}>=0.) {index{X}=i;break;}}\n#ifdef SHADOWCSMUSESHADOWMAXZ{X}\nif (index{X}>=0)\n#endif\n{\n#if defined(SHADOWPCF{X})\n#if defined(SHADOWLOWQUALITY{X})\nshadow=computeShadowWithCSMPCF1(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#elif defined(SHADOWMEDIUMQUALITY{X})\nshadow=computeShadowWithCSMPCF3(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#else\nshadow=computeShadowWithCSMPCF5(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWPCSS{X})\n#if defined(SHADOWLOWQUALITY{X})\nshadow=computeShadowWithCSMPCSS16(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#elif defined(SHADOWMEDIUMQUALITY{X})\nshadow=computeShadowWithCSMPCSS32(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#else\nshadow=computeShadowWithCSMPCSS64(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#endif\n#else\nshadow=computeShadowCSM(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#ifdef SHADOWCSMDEBUG{X}\nshadowDebug{X}=vec3(shadow)*vCascadeColorsMultiplier{X}[index{X}];\n#endif\n#ifndef SHADOWCSMNOBLEND{X}\nfloat frustumLength=frustumLengths{X}[index{X}];float diffRatio=clamp(diff{X}/frustumLength,0.,1.)*cascadeBlendFactor{X};if (index{X}<(SHADOWCSMNUM_CASCADES{X}-1) && diffRatio<1.)\n{index{X}+=1;float nextShadow=0.;\n#if defined(SHADOWPCF{X})\n#if defined(SHADOWLOWQUALITY{X})\nnextShadow=computeShadowWithCSMPCF1(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#elif defined(SHADOWMEDIUMQUALITY{X})\nnextShadow=computeShadowWithCSMPCF3(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#else\nnextShadow=computeShadowWithCSMPCF5(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWPCSS{X})\n#if defined(SHADOWLOWQUALITY{X})\nnextShadow=computeShadowWithCSMPCSS16(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#elif defined(SHADOWMEDIUMQUALITY{X})\nnextShadow=computeShadowWithCSMPCSS32(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#else\nnextShadow=computeShadowWithCSMPCSS64(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w,lightSizeUVCorrection{X}[index{X}],depthCorrection{X}[index{X}],penumbraDarkness{X});\n#endif\n#else\nnextShadow=computeShadowCSM(float(index{X}),vPositionFromLight{X}[index{X}],vDepthMetric{X}[index{X}],shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\nshadow=mix(nextShadow,shadow,diffRatio);\n#ifdef SHADOWCSMDEBUG{X}\nshadowDebug{X}=mix(vec3(nextShadow)*vCascadeColorsMultiplier{X}[index{X}],shadowDebug{X},diffRatio);\n#endif\n}\n#endif\n}\n#elif defined(SHADOWCLOSEESM{X})\n#if defined(SHADOWCUBE{X})\nshadow=computeShadowWithCloseESMCube(vPositionW,light{X}.vLightData.xyz,shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.z,light{X}.depthValues);\n#else\nshadow=computeShadowWithCloseESM(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.z,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWESM{X})\n#if defined(SHADOWCUBE{X})\nshadow=computeShadowWithESMCube(vPositionW,light{X}.vLightData.xyz,shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.z,light{X}.depthValues);\n#else\nshadow=computeShadowWithESM(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.z,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWPOISSON{X})\n#if defined(SHADOWCUBE{X})\nshadow=computeShadowWithPoissonSamplingCube(vPositionW,light{X}.vLightData.xyz,shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.x,light{X}.depthValues);\n#else\nshadow=computeShadowWithPoissonSampling(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWPCF{X})\n#if defined(SHADOWLOWQUALITY{X})\nshadow=computeShadowWithPCF1(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#elif defined(SHADOWMEDIUMQUALITY{X})\nshadow=computeShadowWithPCF3(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#else\nshadow=computeShadowWithPCF5(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.yz,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#elif defined(SHADOWPCSS{X})\n#if defined(SHADOWLOWQUALITY{X})\nshadow=computeShadowWithPCSS16(vPositionFromLight{X},vDepthMetric{X},depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#elif defined(SHADOWMEDIUMQUALITY{X})\nshadow=computeShadowWithPCSS32(vPositionFromLight{X},vDepthMetric{X},depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#else\nshadow=computeShadowWithPCSS64(vPositionFromLight{X},vDepthMetric{X},depthTexture{X},shadowTexture{X},light{X}.shadowsInfo.y,light{X}.shadowsInfo.z,light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#else\n#if defined(SHADOWCUBE{X})\nshadow=computeShadowCube(vPositionW,light{X}.vLightData.xyz,shadowTexture{X},light{X}.shadowsInfo.x,light{X}.depthValues);\n#else\nshadow=computeShadow(vPositionFromLight{X},vDepthMetric{X},shadowTexture{X},light{X}.shadowsInfo.x,light{X}.shadowsInfo.w);\n#endif\n#endif\n#ifdef SHADOWONLY\n#ifndef SHADOWINUSE\n#define SHADOWINUSE\n#endif\nglobalShadow+=shadow;shadowLightCount+=1.0;\n#endif\n#else\nshadow=1.;\n#endif\naggShadow+=shadow;numLights+=1.0;\n#ifndef SHADOWONLY\n#ifdef CUSTOMUSERLIGHTING\ndiffuseBase+=computeCustomDiffuseLighting(info,diffuseBase,shadow);\n#ifdef SPECULARTERM\nspecularBase+=computeCustomSpecularLighting(info,specularBase,shadow);\n#endif\n#elif defined(LIGHTMAP) && defined(LIGHTMAPEXCLUDED{X})\ndiffuseBase+=lightmapColor.rgb*shadow;\n#ifdef SPECULARTERM\n#ifndef LIGHTMAPNOSPECULAR{X}\nspecularBase+=info.specular*shadow*lightmapColor.rgb;\n#endif\n#endif\n#ifdef CLEARCOAT\n#ifndef LIGHTMAPNOSPECULAR{X}\nclearCoatBase+=info.clearCoat.rgb*shadow*lightmapColor.rgb;\n#endif\n#endif\n#ifdef SHEEN\n#ifndef LIGHTMAPNOSPECULAR{X}\nsheenBase+=info.sheen.rgb*shadow;\n#endif\n#endif\n#else\n#ifdef SHADOWCSMDEBUG{X}\ndiffuseBase+=info.diffuse*shadowDebug{X};\n#else\ndiffuseBase+=info.diffuse*shadow;\n#endif\n#ifdef SS_TRANSLUCENCY\ndiffuseTransmissionBase+=info.diffuseTransmission*shadow;\n#endif\n#ifdef SPECULARTERM\nspecularBase+=info.specular*shadow;\n#endif\n#ifdef CLEARCOAT\nclearCoatBase+=info.clearCoat.rgb*shadow;\n#endif\n#ifdef SHEEN\nsheenBase+=info.sheen.rgb*shadow;\n#endif\n#endif\n#endif\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+
+    function GU(UU, oU) {
+      const yU = UU[oU.value];
+      return oU.value += MU, yU
+    }
+
+    function YU(UU, oU) {
+      let yU;
+      return yU = "getBigInt64" in DataView.prototype ? Number(UU.getBigInt64(oU.value, !0)) : UU.getUint32(oU.value + 4, !0) + Number(UU.getUint32(oU.value, !0) << 32), oU.value += nU, yU
+    }
+
+    function QU(UU, oU) {
+      const yU = UU.getFloat32(oU.value, !0);
+      return oU.value += kU, yU
+    }
+
+    function AU(UU, oU) {
+      return (0, DU.b)(JU(UU, oU))
+    }
+
+    function HU(UU, oU) {
+      return (0, DU.g)((0, RU.Clamp)(QU(UU, oU), -DU.f, DU.f))
+    }
+
+    function bU(UU, oU, yU, qU) {
+      switch (yU) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(UU, oU, yU) {
+            const qU = (new TextDecoder).decode(new Uint8Array(UU).slice(oU.value, oU.value + yU));
+            return oU.value = oU.value + yU, qU
+          }(UU.buffer, oU, qU);
+        case "chlist":
+          return function(UU, oU, yU) {
+            const qU = oU.value,
+              RU = [];
+            for (; oU.value < qU + yU - 1;) {
+              const yU = sU(UU.buffer, oU),
+                qU = rU(UU, oU),
+                DU = OU(UU, oU);
+              oU.value += 3;
+              const VU = rU(UU, oU),
+                kU = rU(UU, oU);
+              RU.push({
+                name: yU,
+                pixelType: qU,
+                pLinear: DU,
+                xSampling: VU,
+                ySampling: kU
+              })
+            }
+            return oU.value += 1, RU
+          }(UU, oU, qU);
+        case "chromaticities":
+          return function(UU, oU) {
+            return {
+              redX: QU(UU, oU),
+              redY: QU(UU, oU),
+              greenX: QU(UU, oU),
+              greenY: QU(UU, oU),
+              blueX: QU(UU, oU),
+              blueY: QU(UU, oU),
+              whiteX: QU(UU, oU),
+              whiteY: QU(UU, oU)
+            }
+          }(UU, oU);
+        case "compression":
+          return function(UU, oU) {
+            return OU(UU, oU)
+          }(UU, oU);
+        case "box2i":
+          return function(UU, oU) {
+            return {
+              xMin: rU(UU, oU),
+              yMin: rU(UU, oU),
+              xMax: rU(UU, oU),
+              yMax: rU(UU, oU)
+            }
+          }(UU, oU);
+        case "lineOrder":
+          return function(UU, oU) {
+            const yU = OU(UU, oU);
+            return lU[yU]
+          }(UU, oU);
+        case "float":
+          return QU(UU, oU);
+        case "v2f":
+          return function(UU, oU) {
+            return [QU(UU, oU), QU(UU, oU)]
+          }(UU, oU);
+        case "v3f":
+          return function(UU, oU) {
+            return [QU(UU, oU), QU(UU, oU), QU(UU, oU)]
+          }(UU, oU);
+        case "int":
+          return rU(UU, oU);
+        case "rational":
+          return function(UU, oU) {
+            return [rU(UU, oU), aU(UU, oU)]
+          }(UU, oU);
+        case "timecode":
+          return function(UU, oU) {
+            return [aU(UU, oU), aU(UU, oU)]
+          }(UU, oU);
+        case "preview":
+          return oU.value += qU, "skipped";
+        default:
+          return void(oU.value += qU)
+      }
+    }
+
+    function xU(UU) {
+      for (let oU = 1; oU < UU.length; oU++) {
+        const yU = UU[oU - 1] + UU[oU] - 128;
+        UU[oU] = yU
+      }
+    }
+
+    function NU(UU, oU) {
+      let yU = 0,
+        qU = Math.floor((UU.length + 1) / 2),
+        RU = 0;
+      const DU = UU.length - 1;
+      for (; !(RU > DU) && (oU[RU++] = UU[yU++], !(RU > DU));) oU[RU++] = UU[qU++]
+    }! function(UU) {
+      UU[UU.NO_COMPRESSION = 0] = "NO_COMPRESSION", UU[UU.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", UU[UU.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", UU[UU.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", UU[UU.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", UU[UU.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(eU || (eU = {})),
+    function(UU) {
+      UU[UU.INCREASING_Y = 0] = "INCREASING_Y", UU[UU.DECREASING_Y = 1] = "DECREASING_Y"
+    }(lU || (lU = {}));
+    const zU = 20000630;
+
+    function vU(UU, oU) {
+      if (UU.getUint32(0, !0) != zU) throw new Error("Incorrect OpenEXR format");
+      const yU = UU.getUint8(4),
+        RU = UU.getUint8(5),
+        DU = {
+          singleTile: !!(2 & RU),
+          longName: !!(4 & RU),
+          deepFormat: !!(8 & RU),
+          multiPart: !!(16 & RU)
+        };
+      oU.value = 8;
+      const VU = {};
+      let kU = !0;
+      for (; kU;) {
+        const yU = sU(UU.buffer, oU);
+        if (yU) {
+          const RU = sU(UU.buffer, oU),
+            DU = bU(UU, oU, RU, aU(UU, oU));
+          void 0 === DU ? qU.d.Warn(`Unknown header attribute type ${RU}'.`) : VU[yU] = DU
+        } else kU = !1
+      }
+      if (0 != (-5 & RU)) throw new Error("Unsupported file format");
+      return {
+        version: yU,
+        spec: DU,
+        ...VU
+      }
+    }
+    const tU = 32768,
+      gU = 65535;
+
+    function LU(UU, oU, yU, qU, RU) {
+      for (; yU < UU;) oU = oU << 8 | GU(qU, RU), yU += 8;
+      return {
+        l: oU >> (yU -= UU) & (1 << UU) - 1,
+        c: oU,
+        lc: yU
+      }
+    }
+
+    function IU(UU, oU, yU, qU) {
+      return {
+        c: UU = UU << 8 | GU(yU, qU),
+        lc: oU += 8
+      }
+    }
+
+    function BU(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+      if (UU == oU) {
+        if (qU < 8) {
+          const UU = IU(yU, qU, RU, DU);
+          yU = UU.c, qU = UU.lc
+        }
+        let UU = yU >> (qU -= 8);
+        if (UU = new Uint8Array([UU])[0], kU.value + UU > MU) return null;
+        const oU = VU[kU.value - 1];
+        for (; UU-- > 0;) VU[kU.value++] = oU
+      } else {
+        if (!(kU.value < MU)) return null;
+        VU[kU.value++] = UU
+      }
+      return {
+        c: yU,
+        lc: qU
+      }
+    }
+    const jU = new Array(59);
+
+    function SU(UU, oU, yU, qU, RU, DU) {
+      const VU = oU;
+      let kU = 0,
+        MU = 0;
+      for (; qU <= RU; qU++) {
+        if (VU.value - oU.value > yU) return;
+        let ZU = LU(6, kU, MU, UU, VU);
+        const nU = ZU.l;
+        if (kU = ZU.c, MU = ZU.lc, DU[qU] = nU, nU == KU) {
+          if (VU.value - oU.value > yU) throw new Error("Error in HufUnpackEncTable");
+          ZU = LU(8, kU, MU, UU, VU);
+          let nU = ZU.l + FU;
+          if (kU = ZU.c, MU = ZU.lc, qU + nU > RU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; nU--;) DU[qU++] = 0;
+          qU--
+        } else if (nU >= wU) {
+          let UU = nU - wU + 2;
+          if (qU + UU > RU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; UU--;) DU[qU++] = 0;
+          qU--
+        }
+      }! function(UU) {
+        for (let yU = 0; yU <= 58; ++yU) jU[yU] = 0;
+        for (let yU = 0; yU < pU; ++yU) jU[UU[yU]] += 1;
+        let oU = 0;
+        for (let yU = 58; yU > 0; --yU) {
+          const UU = oU + jU[yU] >> 1;
+          jU[yU] = oU, oU = UU
+        }
+        for (let yU = 0; yU < pU; ++yU) {
+          const oU = UU[yU];
+          oU > 0 && (UU[yU] = oU | jU[oU]++ << 6)
+        }
+      }(DU)
+    }
+
+    function dU(UU) {
+      return 63 & UU
+    }
+
+    function uU(UU) {
+      return UU >> 6
+    }
+
+    function XU(UU, oU, yU, qU, RU, DU) {
+      const VU = yU.value,
+        kU = aU(oU, yU),
+        MU = aU(oU, yU);
+      yU.value += 4;
+      const ZU = aU(oU, yU);
+      if (yU.value += 4, kU < 0 || kU >= pU || MU < 0 || MU >= pU) throw new Error("Wrong HUF_ENCSIZE");
+      const nU = new Array(pU),
+        TU = new Array(mU);
+      ! function(UU) {
+        for (let oU = 0; oU < mU; oU++) UU[oU] = {}, UU[oU].len = 0, UU[oU].lit = 0, UU[oU].p = null
+      }(TU);
+      if (SU(UU, yU, qU - (yU.value - VU), kU, MU, nU), ZU > 8 * (qU - (yU.value - VU))) throw new Error("Wrong hufUncompress");
+      ! function(UU, oU, yU, qU) {
+        for (; oU <= yU; oU++) {
+          const yU = uU(UU[oU]),
+            RU = dU(UU[oU]);
+          if (yU >> RU) throw new Error("Invalid table entry");
+          if (RU > PU) {
+            const UU = qU[yU >> RU - PU];
+            if (UU.len) throw new Error("Invalid table entry");
+            if (UU.lit++, UU.p) {
+              const oU = UU.p;
+              UU.p = new Array(UU.lit);
+              for (let yU = 0; yU < UU.lit - 1; ++yU) UU.p[yU] = oU[yU]
+            } else UU.p = new Array(1);
+            UU.p[UU.lit - 1] = oU
+          } else if (RU) {
+            let UU = 0;
+            for (let DU = 1 << PU - RU; DU > 0; DU--) {
+              const DU = qU[(yU << PU - RU) + UU];
+              if (DU.len || DU.p) throw new Error("Invalid table entry");
+              DU.len = RU, DU.lit = oU, UU++
+            }
+          }
+        }
+      }(nU, kU, MU, TU),
+      function(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        let ZU = 0,
+          nU = 0;
+        const TU = VU,
+          hU = Math.trunc(qU.value + (RU + 7) / 8);
+        for (; qU.value < hU;) {
+          let RU = IU(ZU, nU, yU, qU);
+          for (ZU = RU.c, nU = RU.lc; nU >= PU;) {
+            const VU = oU[ZU >> nU - PU & CU];
+            if (VU.len) {
+              nU -= VU.len;
+              const UU = BU(VU.lit, DU, ZU, nU, yU, qU, kU, MU, TU);
+              UU && (ZU = UU.c, nU = UU.lc)
+            } else {
+              if (!VU.p) throw new Error("hufDecode issues");
+              let oU;
+              for (oU = 0; oU < VU.lit; oU++) {
+                const PU = dU(UU[VU.p[oU]]);
+                for (; nU < PU && qU.value < hU;) RU = IU(ZU, nU, yU, qU), ZU = RU.c, nU = RU.lc;
+                if (nU >= PU && uU(UU[VU.p[oU]]) == (ZU >> nU - PU & (1 << PU) - 1)) {
+                  nU -= PU;
+                  const UU = BU(VU.p[oU], DU, ZU, nU, yU, qU, kU, MU, TU);
+                  UU && (ZU = UU.c, nU = UU.lc);
+                  break
+                }
+              }
+              if (oU == VU.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const pU = 8 - RU & 7;
+        for (ZU >>= pU, nU -= pU; nU > 0;) {
+          const UU = oU[ZU << PU - nU & CU];
+          if (!UU.len) throw new Error("HufDecode issues");
+          {
+            nU -= UU.len;
+            const oU = BU(UU.lit, DU, ZU, nU, yU, qU, kU, MU, TU);
+            oU && (ZU = oU.c, nU = oU.lc)
+          }
+        }
+      }(nU, TU, UU, yU, ZU, MU, DU, RU, {
+        value: 0
+      })
+    }
+
+    function EU(UU) {
+      return 65535 & UU
+    }
+
+    function WU(UU) {
+      const oU = EU(UU);
+      return oU > 32767 ? oU - 65536 : oU
+    }
+
+    function cU(UU, oU) {
+      const yU = WU(UU),
+        qU = WU(oU),
+        RU = yU + (1 & qU) + (qU >> 1);
+      return {
+        a: RU,
+        b: RU - qU
+      }
+    }
+
+    function iU(UU, oU) {
+      const yU = EU(UU),
+        qU = EU(oU),
+        RU = yU - (qU >> 1) & gU;
+      return {
+        a: qU + RU - tU & gU,
+        b: RU
+      }
+    }
+
+    function fU(UU, oU, yU, qU, RU, DU, VU) {
+      const kU = VU < 16384,
+        MU = yU > RU ? RU : yU;
+      let ZU, nU, TU = 1;
+      for (; TU <= MU;) TU <<= 1;
+      for (TU >>= 1, ZU = TU, TU >>= 1; TU >= 1;) {
+        nU = 0;
+        const VU = nU + DU * (RU - ZU),
+          MU = DU * TU,
+          hU = DU * ZU,
+          PU = qU * TU,
+          pU = qU * ZU;
+        let mU, CU, wU, KU;
+        for (; nU <= VU; nU += hU) {
+          let RU = nU;
+          const DU = nU + qU * (yU - ZU);
+          for (; RU <= DU; RU += pU) {
+            const yU = RU + PU,
+              qU = RU + MU,
+              DU = qU + PU;
+            if (kU) {
+              let VU = cU(UU[RU + oU], UU[qU + oU]);
+              mU = VU.a, wU = VU.b, VU = cU(UU[yU + oU], UU[DU + oU]), CU = VU.a, KU = VU.b, VU = cU(mU, CU), UU[RU + oU] = VU.a, UU[yU + oU] = VU.b, VU = cU(wU, KU), UU[qU + oU] = VU.a, UU[DU + oU] = VU.b
+            } else {
+              let VU = iU(UU[RU + oU], UU[qU + oU]);
+              mU = VU.a, wU = VU.b, VU = iU(UU[yU + oU], UU[DU + oU]), CU = VU.a, KU = VU.b, VU = iU(mU, CU), UU[RU + oU] = VU.a, UU[yU + oU] = VU.b, VU = iU(wU, KU), UU[qU + oU] = VU.a, UU[DU + oU] = VU.b
+            }
+          }
+          if (yU & TU) {
+            const yU = RU + MU;
+            let qU;
+            qU = kU ? cU(UU[RU + oU], UU[yU + oU]) : iU(UU[RU + oU], UU[yU + oU]), mU = qU.a, UU[yU + oU] = qU.b, UU[RU + oU] = mU
+          }
+        }
+        if (RU & TU) {
+          let RU = nU;
+          const DU = nU + qU * (yU - ZU);
+          for (; RU <= DU; RU += pU) {
+            const yU = RU + PU;
+            let qU;
+            qU = kU ? cU(UU[RU + oU], UU[yU + oU]) : iU(UU[RU + oU], UU[yU + oU]), mU = qU.a, UU[yU + oU] = qU.b, UU[RU + oU] = mU
+          }
+        }
+        ZU = TU, TU >>= 1
+      }
+      return nU
+    }
+
+    function Uo(UU) {
+      return new DataView(UU.array.buffer, UU.offset.value, UU.size)
+    }
+
+    function oo(UU) {
+      const oU = UU.viewer.buffer.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = new Uint8Array(function(UU) {
+          let oU = UU.byteLength;
+          const yU = [];
+          let qU = 0;
+          const RU = new DataView(UU);
+          for (; oU > 0;) {
+            const UU = RU.getInt8(qU++);
+            if (UU < 0) {
+              const DU = -UU;
+              oU -= DU + 1;
+              for (let UU = 0; UU < DU; UU++) yU.push(RU.getUint8(qU++))
+            } else {
+              const DU = UU;
+              oU -= 2;
+              const VU = RU.getUint8(qU++);
+              for (let UU = 0; UU < DU + 1; UU++) yU.push(VU)
+            }
+          }
+          return yU
+        }(oU)),
+        qU = new Uint8Array(yU.length);
+      return xU(yU), NU(yU, qU), new DataView(qU.buffer)
+    }
+
+    function yo(UU) {
+      const oU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = fflate.unzlibSync(oU),
+        qU = new Uint8Array(yU.length);
+      return xU(yU), NU(yU, qU), new DataView(qU.buffer)
+    }
+
+    function qo(UU) {
+      const oU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        yU = fflate.unzlibSync(oU),
+        qU = UU.lines * UU.channels * UU.width,
+        RU = 1 == UU.type ? new Uint16Array(qU) : new Uint32Array(qU);
+      let DU = 0,
+        VU = 0;
+      const kU = new Array(4);
+      for (let MU = 0; MU < UU.lines; MU++)
+        for (let oU = 0; oU < UU.channels; oU++) {
+          let oU = 0;
+          switch (UU.type) {
+            case 1:
+              kU[0] = DU, kU[1] = kU[0] + UU.width, DU = kU[1] + UU.width;
+              for (let qU = 0; qU < UU.width; ++qU) {
+                oU += yU[kU[0]++] << 8 | yU[kU[1]++], RU[VU] = oU, VU++
+              }
+              break;
+            case 2:
+              kU[0] = DU, kU[1] = kU[0] + UU.width, kU[2] = kU[1] + UU.width, DU = kU[2] + UU.width;
+              for (let qU = 0; qU < UU.width; ++qU) {
+                oU += yU[kU[0]++] << 24 | yU[kU[1]++] << 16 | yU[kU[2]++] << 8, RU[VU] = oU, VU++
+              }
+          }
+        }
+      return new DataView(RU.buffer)
+    }
+
+    function Ro(UU) {
+      const oU = UU.viewer,
+        yU = {
+          value: UU.offset.value
+        },
+        qU = new Uint16Array(UU.width * UU.scanlineBlockSize * (UU.channels * UU.type)),
+        RU = new Uint8Array(hU);
+      let DU = 0;
+      const VU = new Array(UU.channels);
+      for (let ZU = 0; ZU < UU.channels; ZU++) VU[ZU] = {}, VU[ZU].start = DU, VU[ZU].end = VU[ZU].start, VU[ZU].nx = UU.width, VU[ZU].ny = UU.lines, VU[ZU].size = UU.type, DU += VU[ZU].nx * VU[ZU].ny * VU[ZU].size;
+      const kU = JU(oU, yU),
+        MU = JU(oU, yU);
+      if (MU >= hU) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (kU <= MU)
+        for (let ZU = 0; ZU < MU - kU + 1; ZU++) RU[ZU + kU] = OU(oU, yU);
+      const nU = new Uint16Array(TU),
+        PU = function(UU, oU) {
+          let yU = 0;
+          for (let RU = 0; RU < TU; ++RU)(0 == RU || UU[RU >> 3] & 1 << (7 & RU)) && (oU[yU++] = RU);
+          const qU = yU - 1;
+          for (; yU < TU;) oU[yU++] = 0;
+          return qU
+        }(RU, nU),
+        pU = aU(oU, yU);
+      XU(UU.array, oU, yU, pU, qU, DU);
+      for (let ZU = 0; ZU < UU.channels; ++ZU) {
+        const UU = VU[ZU];
+        for (let oU = 0; oU < VU[ZU].size; ++oU) fU(qU, UU.start + oU, UU.nx, UU.size, UU.ny, UU.nx * UU.size, PU)
+      }! function(UU, oU, yU) {
+        for (let qU = 0; qU < yU; ++qU) oU[qU] = UU[oU[qU]]
+      }(nU, qU, DU);
+      let mU = 0;
+      const CU = new Uint8Array(qU.buffer.byteLength);
+      for (let TU = 0; TU < UU.lines; TU++)
+        for (let oU = 0; oU < UU.channels; oU++) {
+          const UU = VU[oU],
+            yU = UU.nx * UU.size,
+            RU = new Uint8Array(qU.buffer, UU.end * ZU, yU * ZU);
+          CU.set(RU, mU), mU += yU * ZU, UU.end += yU
+        }
+      return new DataView(CU.buffer)
+    }
+    var Do, Vo = yU(43483);
+    ! function(UU) {
+      UU[UU.Float = 0] = "Float", UU[UU.HalfFloat = 1] = "HalfFloat"
+    }(Do || (Do = {}));
+    class ko {}
+    async function Mo(UU, oU, yU, qU) {
+      const RU = {
+        size: 0,
+        viewer: oU,
+        array: new Uint8Array(oU.buffer),
+        offset: yU,
+        width: UU.dataWindow.xMax - UU.dataWindow.xMin + 1,
+        height: UU.dataWindow.yMax - UU.dataWindow.yMin + 1,
+        channels: UU.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (UU.compression) {
+        case eU.NO_COMPRESSION:
+          RU.lines = 1, RU.uncompress = Uo;
+          break;
+        case eU.RLE_COMPRESSION:
+          RU.lines = 1, RU.uncompress = oo;
+          break;
+        case eU.ZIPS_COMPRESSION:
+          RU.lines = 1, RU.uncompress = yo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        case eU.ZIP_COMPRESSION:
+          RU.lines = 16, RU.uncompress = yo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        case eU.PIZ_COMPRESSION:
+          RU.lines = 32, RU.uncompress = Ro;
+          break;
+        case eU.PXR24_COMPRESSION:
+          RU.lines = 16, RU.uncompress = qo, await Vo.m.LoadScriptAsync(ko.FFLATEUrl);
+          break;
+        default:
+          throw new Error(eU[UU.compression] + " is unsupported")
+      }
+      RU.scanlineBlockSize = RU.lines;
+      const DU = {};
+      for (const kU of UU.channels) switch (kU.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          DU[kU.name] = !0, RU.type = kU.pixelType
+      }
+      let VU = !1;
+      if (DU.R && DU.G && DU.B && DU.A) RU.outputChannels = 4, RU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (DU.R && DU.G && DU.B) VU = !0, RU.outputChannels = 4, RU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (DU.R && DU.G) RU.outputChannels = 2, RU.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (DU.R) RU.outputChannels = 1, RU.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!DU.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        RU.outputChannels = 1, RU.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === RU.type) switch (qU) {
+        case Do.Float:
+          RU.getter = AU, RU.inputSize = ZU;
+          break;
+        case Do.HalfFloat:
+          RU.getter = JU, RU.inputSize = ZU
+      } else {
+        if (2 !== RU.type) throw new Error("Unsupported pixelType " + RU.type + " for " + UU.compression);
+        switch (qU) {
+          case Do.Float:
+            RU.getter = QU, RU.inputSize = kU;
+            break;
+          case Do.HalfFloat:
+            RU.getter = HU, RU.inputSize = kU
+        }
+      }
+      RU.blockCount = RU.height / RU.scanlineBlockSize;
+      for (let kU = 0; kU < RU.blockCount; kU++) YU(oU, yU);
+      const MU = RU.width * RU.height * RU.outputChannels;
+      switch (qU) {
+        case Do.Float:
+          RU.byteArray = new Float32Array(MU), RU.textureType = 1, VU && RU.byteArray.fill(1, 0, MU);
+          break;
+        case Do.HalfFloat:
+          RU.byteArray = new Uint16Array(MU), RU.textureType = 2, VU && RU.byteArray.fill(15360, 0, MU);
+          break;
+        default:
+          throw new Error("Unsupported type: " + qU)
+      }
+      let nU = 0;
+      for (const kU of UU.channels) void 0 !== RU.decodeChannels[kU.name] && (RU.channelLineOffsets[kU.name] = nU * RU.width), nU += 2 * kU.pixelType;
+      return RU.bytesPerLine = RU.width * nU, RU.outLineWidth = RU.width * RU.outputChannels, "INCREASING_Y" === UU.lineOrder ? RU.scanOrder = UU => UU : RU.scanOrder = UU => RU.height - 1 - UU, 4 == RU.outputChannels ? (RU.format = 5, RU.linearSpace = !0) : (RU.format = 6, RU.linearSpace = !1), RU
+    }
+
+    function Zo(UU, oU, yU, qU) {
+      const RU = {
+        value: 0
+      };
+      for (let DU = 0; DU < UU.height / UU.scanlineBlockSize; DU++) {
+        const VU = rU(yU, qU) - oU.dataWindow.yMin;
+        UU.size = aU(yU, qU), UU.lines = VU + UU.scanlineBlockSize > UU.height ? UU.height - VU : UU.scanlineBlockSize;
+        const kU = UU.size < UU.lines * UU.bytesPerLine && UU.uncompress ? UU.uncompress(UU) : Uo(UU);
+        qU.value += UU.size;
+        for (let yU = 0; yU < UU.scanlineBlockSize; yU++) {
+          const qU = DU * UU.scanlineBlockSize,
+            VU = yU + UU.scanOrder(qU);
+          if (VU >= UU.height) continue;
+          const MU = yU * UU.bytesPerLine,
+            ZU = (UU.height - 1 - VU) * UU.outLineWidth;
+          for (let yU = 0; yU < UU.channels; yU++) {
+            const qU = oU.channels[yU].name,
+              DU = UU.channelLineOffsets[qU],
+              VU = UU.decodeChannels[qU];
+            if (void 0 !== VU) {
+              RU.value = MU + DU;
+              for (let oU = 0; oU < UU.width; oU++) {
+                const yU = ZU + oU * UU.outputChannels + VU;
+                UU.byteArray && (UU.byteArray[yU] = UU.getter(kU, RU))
+              }
+            }
+          }
+        }
+      }
+    }
+    ko.DefaultOutputType = Do.HalfFloat, ko.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class no {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(UU, oU, yU, qU, RU) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(UU, oU, yU) {
+        const RU = new DataView(UU.buffer),
+          DU = {
+            value: 0
+          },
+          VU = vU(RU, DU);
+        Mo(VU, RU, DU, ko.DefaultOutputType).then((UU => {
+          Zo(UU, VU, RU, DU);
+          const qU = VU.dataWindow.xMax - VU.dataWindow.xMin + 1,
+            kU = VU.dataWindow.yMax - VU.dataWindow.yMin + 1;
+          yU(qU, kU, oU.generateMipMaps, !1, (() => {
+            const yU = oU.Ep();
+            oU.format = VU.format, oU.type = UU.textureType, oU.invertY = !1, oU._gammaSpace = !VU.linearSpace, UU.byteArray && yU._uploadDataToTextureDirectly(oU, UU.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((UU => {
+          qU.d.Error("Failed to load EXR texture: ", UU)
+        }))
+      }
+    }
+    async function To(UU) {
+      const oU = new DataView(UU),
+        yU = {
+          value: 0
+        },
+        RU = vU(oU, yU);
+      try {
+        const UU = await Mo(RU, oU, yU, Do.Float);
+        return Zo(UU, RU, oU, yU), UU.byteArray ? {
+          width: RU.dataWindow.xMax - RU.dataWindow.xMin + 1,
+          height: RU.dataWindow.yMax - RU.dataWindow.yMin + 1,
+          data: new Float32Array(UU.byteArray)
+        } : (qU.d.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (DU) {
+        qU.d.Error("Failed to load EXR data: ", DU)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

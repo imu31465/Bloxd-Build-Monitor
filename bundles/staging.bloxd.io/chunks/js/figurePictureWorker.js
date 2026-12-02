@@ -1,102 +1,102 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var rr = __webpack_require__.u,
-        Lr = __webpack_require__.e,
-        tr = {},
-        pr = {};
-      __webpack_require__.u = function(Lr) {
-        return rr(Lr) + (tr.hasOwnProperty(Lr) ? "?" + tr[Lr] : "")
-      }, __webpack_require__.e = function(sr) {
-        return Lr(sr).catch((function(Lr) {
-          var Kr = pr.hasOwnProperty(sr) ? pr[sr] : 4;
-          if (Kr < 1) {
-            var Cr = rr(sr);
-            if (Lr.message = "Loading chunk " + sr + " failed after 4 retries.\n(" + Cr + ")", Lr.request = Cr, tr[sr] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete pr[sr]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Lr.code) {
-              var br = __webpack_require__.miniCssF(sr);
-              Lr.message = Lr.message.replace("Loading chunk", "Loading CSS chunk").replace(Cr, br), Lr.request = br
+      var UU = __webpack_require__.u,
+        oU = __webpack_require__.e,
+        yU = {},
+        qU = {};
+      __webpack_require__.u = function(oU) {
+        return UU(oU) + (yU.hasOwnProperty(oU) ? "?" + yU[oU] : "")
+      }, __webpack_require__.e = function(RU) {
+        return oU(RU).catch((function(oU) {
+          var DU = qU.hasOwnProperty(RU) ? qU[RU] : 4;
+          if (DU < 1) {
+            var VU = UU(RU);
+            if (oU.message = "Loading chunk " + RU + " failed after 4 retries.\n(" + VU + ")", oU.request = VU, yU[RU] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete qU[RU]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === oU.code) {
+              var kU = __webpack_require__.miniCssF(RU);
+              oU.message = oU.message.replace("Loading chunk", "Loading CSS chunk").replace(VU, kU), oU.request = kU
             }
-            throw Lr
+            throw oU
           }
-          return new Promise((function(rr) {
-            var Lr = 4 - Kr + 1;
+          return new Promise((function(UU) {
+            var oU = 4 - DU + 1;
             setTimeout((function() {
-              var Lr = "cache-bust=" + Date.now();
-              tr[sr] = Lr, pr[sr] = Kr - 1, rr(__webpack_require__.e(sr))
-            }), function(rr) {
-              return 500 * Math.pow(2, rr)
-            }(Lr))
+              var oU = "cache-bust=" + Date.now();
+              yU[RU] = oU, qU[RU] = DU - 1, UU(__webpack_require__.e(RU))
+            }), function(UU) {
+              return 500 * Math.pow(2, UU)
+            }(oU))
           }))
         }))
       }
     }
   })();
-  const rr = {
-      draw(rr, Lr, tr, pr) {
-        const sr = new OffscreenCanvas(tr, pr),
-          Kr = sr.getContext("2d", {
+  const UU = {
+      draw(UU, oU, yU, qU) {
+        const RU = new OffscreenCanvas(yU, qU),
+          DU = RU.getContext("2d", {
             willReadFrequently: !0
           });
-        return Kr ? (Kr.drawImage(rr, Lr.x, 0, Lr.width, rr.height, 0, 0, tr, pr), {
-          pixels: Kr.getImageData(0, 0, tr, pr).data,
+        return DU ? (DU.drawImage(UU, oU.x, 0, oU.width, UU.height, 0, 0, yU, qU), {
+          pixels: DU.getImageData(0, 0, yU, qU).data,
           encode: async () => {
-            const rr = await sr.convertToBlob({
+            const UU = await RU.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((Lr, tr) => {
-              const pr = new FileReader;
-              pr.onload = () => {
-                Lr(pr.result)
-              }, pr.onerror = () => {
-                var rr;
-                tr(null !== (rr = pr.error) && void 0 !== rr ? rr : new Error("the picture did not encode"))
-              }, pr.readAsDataURL(rr)
+            return new Promise(((oU, yU) => {
+              const qU = new FileReader;
+              qU.onload = () => {
+                oU(qU.result)
+              }, qU.onerror = () => {
+                var UU;
+                yU(null !== (UU = qU.error) && void 0 !== UU ? UU : new Error("the picture did not encode"))
+              }, qU.readAsDataURL(UU)
             }))
           }
         }) : null
       }
     },
-    Lr = globalThis.WorkerGlobalScope;
-  void 0 !== Lr && globalThis instanceof Lr && function(rr, Lr) {
-    let tr = Promise.resolve();
-    rr.onmessage = pr => {
+    oU = globalThis.WorkerGlobalScope;
+  void 0 !== oU && globalThis instanceof oU && function(UU, oU) {
+    let yU = Promise.resolve();
+    UU.onmessage = qU => {
       let {
-        data: sr
-      } = pr;
-      tr = tr.then((async () => {
+        data: RU
+      } = qU;
+      yU = yU.then((async () => {
         const {
-          id: tr,
-          bitmap: pr,
-          crop: Kr,
-          width: Cr,
-          height: br
-        } = sr;
+          id: yU,
+          bitmap: qU,
+          crop: DU,
+          width: VU,
+          height: kU
+        } = RU;
         try {
-          const sr = Lr.draw(pr, Kr, Cr, br),
-            kr = null !== sr && function(rr) {
-              for (let Lr = 3; Lr < rr.length; Lr += 4)
-                if (0 !== rr[Lr]) return !0;
+          const RU = oU.draw(qU, DU, VU, kU),
+            MU = null !== RU && function(UU) {
+              for (let oU = 3; oU < UU.length; oU += 4)
+                if (0 !== UU[oU]) return !0;
               return !1
-            }(sr.pixels) ? await sr.encode() : null;
-          rr.postMessage({
+            }(RU.pixels) ? await RU.encode() : null;
+          UU.postMessage({
             type: "pictured",
-            id: tr,
-            url: kr
+            id: yU,
+            url: MU
           })
-        } catch (kr) {
-          rr.postMessage({
+        } catch (MU) {
+          UU.postMessage({
             type: "failed",
-            message: String(kr)
+            message: String(MU)
           })
         } finally {
-          pr.close()
+          qU.close()
         }
       }))
-    }, rr.postMessage({
+    }, UU.postMessage({
       type: "started"
     })
-  }(globalThis, rr)
+  }(globalThis, UU)
 })();

@@ -1,2024 +1,2150 @@
 export const id = 645;
 export const ids = [645];
 export const modules = {
-  55076: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Zr
+  55785: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => Ko,
+      d: () => HU,
+      ChangeSet: () => bU,
+      f: () => Ao,
+      h: () => IU,
+      l: () => No,
+      n: () => SU,
+      q: () => AU,
+      u: () => Ro,
+      z: () => Bo,
+      w: () => jo,
+      C: () => vo,
+      F: () => so,
+      G: () => iU,
+      I: () => mU,
+      J: () => ro,
+      N: () => JU,
+      Q: () => YU,
+      R: () => zo,
+      U: () => yy,
+      Y: () => OU,
+      Z: () => qy,
+      $: () => GU
     });
-    var pr = tr(39312),
-      sr = tr(39282),
-      Kr = tr(43254),
-      Cr = tr(42913),
-      br = tr(42704),
-      kr = tr(41029),
-      Sr = tr(42901),
-      Rr = tr(42925),
-      Nr = tr(39296),
-      yr = tr(42678),
-      qr = tr(42879),
-      Br = tr(42961);
-    class ar {
-      get renderList() {
-        return this._renderList
-      }
-      set renderList(rr) {
-        this._renderList !== rr && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), rr && (this._unObserveRenderList = (0, Nr.i)(rr, this._renderListHasChanged)), this._renderList = rr)
-      }
-      get disableImageProcessing() {
-        return this._disableImageProcessing
-      }
-      set disableImageProcessing(rr) {
-        rr !== this._disableImageProcessing && (this._disableImageProcessing = rr, this._scene.markAllMaterialsAsDirty(64))
-      }
-      get disableDepthPrePass() {
-        return this._disableDepthPrePass
-      }
-      set disableDepthPrePass(rr) {
-        this._disableDepthPrePass = rr, this._renderingManager.disableDepthPrePass = rr
-      }
-      get name() {
-        return this._name
-      }
-      set name(rr) {
-        if (this._name !== rr) {
-          if (this._name = rr, this._sceneUBOs)
-            for (let rr = 0; rr < this._sceneUBOs.length; ++rr) this._sceneUBOs[rr].name = `Scene ubo #${rr} for ${this.name}`;
-          if (this._scene)
-            for (let rr = 0; rr < this._renderPassIds.length; ++rr) {
-              const Lr = this._renderPassIds[rr];
-              this._engine._renderPassNames[Lr] = `${this._name}#${rr}`
-            }
-        }
-      }
-      get renderPassIds() {
-        return this._renderPassIds
-      }
-      get currentRefreshId() {
-        return this._currentRefreshId
-      }
-      getActiveMeshes() {
-        return this._activeMeshes
-      }
-      setMaterialForRendering(rr, Lr) {
-        let tr;
-        tr = Array.isArray(rr) ? rr : [rr];
-        for (let pr = 0; pr < tr.length; ++pr)
-          for (let rr = 0; rr < this.options.numPasses; ++rr) {
-            let sr = tr[pr];
-            tr[pr].bM && (sr = tr[pr].fSr), sr.setMaterialForRenderPass(this._renderPassIds[rr], void 0 !== Lr ? Array.isArray(Lr) ? Lr[rr] : Lr : void 0)
-          }
-      }
-      _freezeActiveMeshes(rr) {
-        this._freezeActiveMeshesCancel = (0, yr.f)((() => this._checkReadiness()), (() => {
-          if (this._freezeActiveMeshesCancel = null, rr)
-            for (let rr = 0; rr < this._activeMeshes.length; rr++) this._activeMeshes.data[rr]._freeze();
-          this._prepareRenderingManager(0, !0), this._isFrozen = !0
-        }), ((rr, Lr) => {
-          this._freezeActiveMeshesCancel = null, Lr ? (kr.b.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), rr && kr.b.Error(rr)) : (kr.b.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), rr && (kr.b.Error(rr), rr.stack && kr.b.Error(rr.stack)))
-        }))
-      }
-      _unfreezeActiveMeshes() {
-        this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null;
-        for (let rr = 0; rr < this._activeMeshes.length; rr++) this._activeMeshes.data[rr]._unFreeze();
-        this._isFrozen = !1
-      }
-      constructor(rr, Lr, tr) {
-        this._unObserveRenderList = null, this._renderListHasChanged = (rr, Lr) => {
-          const tr = this._renderList ? this._renderList.length : 0;
-          if (0 === Lr && tr > 0 || 0 === tr)
-            for (const pr of this._scene.meshes) pr._markSubMeshesAsLightDirty()
-        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new pr.c, this.onAfterRenderObservable = new pr.c, this.onBeforeRenderingManagerRenderObservable = new pr.c, this.onAfterRenderingManagerRenderObservable = new pr.c, this.onInitRenderingObservable = new pr.c, this.onFinishRenderingObservable = new pr.c, this.onFastPathRenderObservable = new pr.c, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new qr.f(256), this._activeBoundingBoxes = new qr.f(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = rr, this._scene = Lr, this._engine = this._scene.zB(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
-          numPasses: 1,
-          doNotChangeAspectRatio: !0,
-          enableClusteredLights: !1,
-          ...tr
-        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new Rr.b(Lr), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
-          for (const rr of this._scene.lights) rr.getTypeID() === Br.c.LIGHTTYPEID_CLUSTERED_CONTAINER && rr.isSupported && rr._updateBatches(this.activeCamera).render()
-        })), this._scene.addObjectRenderer(this)
-      }
-      _releaseRenderPassId() {
-        for (let rr = 0; rr < this.options.numPasses; ++rr) this._engine.releaseRenderPassId(this._renderPassIds[rr]);
-        this._renderPassIds.length = 0
-      }
-      _createRenderPassId() {
-        this._releaseRenderPassId();
-        for (let rr = 0; rr < this.options.numPasses; ++rr) this._renderPassIds[rr] = this._engine.createRenderPassId(`${this.name}#${rr}`)
-      }
-      _createSceneUBO(rr, Lr) {
-        const tr = this._scene.zB(),
-          pr = new Sr.e(tr, void 0, Lr, rr, void 0, !1);
-        return pr.addUniform("viewProjection", 16), Lr && pr.addUniform("viewProjectionR", 16), pr.addUniform("view", 16), pr.addUniform("projection", 16), pr.addUniform("vEyePosition", 4), pr.addUniform("inverseProjection", 16), pr
-      }
-      _getSceneUBO() {
-        this._currentFrameId !== this._engine.frameId && (this._currentSceneUBOIndex = 0, this._currentFrameId = this._engine.frameId), this._sceneUBOs || (this._sceneUBOs = [], this._sceneUBOIsMultiview = []);
-        const rr = this._engine._currentRenderTarget,
-          Lr = !(!rr || !rr.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
-        if (this._currentSceneUBOIndex >= this._sceneUBOs.length) {
-          const rr = this._sceneUBOs.length;
-          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${rr} for ${this.name}`, Lr)), this._sceneUBOIsMultiview.push(Lr)
-        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== Lr && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, Lr), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = Lr);
-        const tr = this._sceneUBOs[this._currentSceneUBOIndex++];
-        return tr.unbindEffect(), tr
-      }
-      resetRefreshCounter() {
-        this._currentRefreshId = -1
-      }
-      get refreshRate() {
-        return this._refreshRate
-      }
-      set refreshRate(rr) {
-        this._refreshRate = rr, this.resetRefreshCounter()
-      }
-      shouldRender() {
-        return !!this._engine.snapshotRendering || (-1 === this._currentRefreshId || this.refreshRate === this._currentRefreshId ? (this._currentRefreshId = 1, !0) : (this._currentRefreshId++, !1))
-      }
-      isReadyForRendering(rr, Lr) {
-        this.prepareRenderList(), this.initRender(rr, Lr);
-        const tr = this._checkReadiness();
-        return this.finishRender(), tr
-      }
-      prepareRenderList() {
-        const rr = this._scene;
-        if (this._waitingRenderList) {
-          if (!this.renderListPredicate) {
-            this.renderList = [];
-            for (let Lr = 0; Lr < this._waitingRenderList.length; Lr++) {
-              const tr = this._waitingRenderList[Lr],
-                pr = rr.getMeshById(tr);
-              pr && this.renderList.push(pr)
-            }
-          }
-          this._waitingRenderList = void 0
-        }
-        if (this.renderListPredicate) {
-          this.renderList ? this.renderList.length = 0 : this.renderList = [];
-          const rr = this._scene.meshes;
-          for (let Lr = 0; Lr < rr.length; Lr++) {
-            const tr = rr[Lr];
-            this.renderListPredicate(tr) && this.renderList.push(tr)
-          }
-        }
-        this._currentApplyByPostProcessSetting = this._scene.imageProcessingConfiguration.applyByPostProcess, this._disableImageProcessing && (this._scene.imageProcessingConfiguration._applyByPostProcess = this._disableImageProcessing)
-      }
-      initRender(rr, Lr) {
-        const tr = this.activeCamera ?? this._scene.activeCamera;
-        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), tr && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(tr.getViewMatrix(), tr.getProjectionMatrix(!0)), this._scene._activeCamera = tr, this._engine.setViewport(tr.rigParent ? tr.rigParent.viewport : tr.viewport, rr, Lr)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
-      }
-      finishRender() {
-        const rr = this._scene;
-        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (rr.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), rr._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== rr.activeCamera && rr.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), rr.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
-      }
-      render() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const tr = this._engine.currentRenderPassId;
-        this._engine.currentRenderPassId = this._renderPassIds[rr], this.onBeforeRenderObservable.notifyObservers(rr);
-        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(rr);
+    let qU = [],
+      RU = [];
+
+    function DU(UU) {
+      if (UU < 768) return !1;
+      for (let oU = 0, yU = qU.length;;) {
+        let DU = oU + yU >> 1;
+        if (UU < qU[DU]) yU = DU;
         else {
-          const Lr = this._prepareRenderingManager(rr),
-            tr = this._scene.getOutlineRenderer?.(),
-            pr = tr?.enabled;
-          tr && (tr.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(rr), this._renderingManager.render(this.customRenderFunction, Lr, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(rr), tr && (tr.enabled = pr)
+          if (!(UU >= RU[DU])) return !0;
+          oU = DU + 1
         }
-        Lr || this.onAfterRenderObservable.notifyObservers(rr), this._engine.currentRenderPassId = tr
+        if (oU == yU) return !1
       }
-      _checkReadiness() {
-        const rr = this._scene,
-          Lr = this._engine.currentRenderPassId;
-        let tr = !0;
-        rr.getViewMatrix() || rr.updateTransformMatrix();
-        const pr = this.options.numPasses;
-        for (let sr = 0; sr < pr && tr; sr++) {
-          const Lr = this.renderList ? this.renderList : rr.frameGraph ? rr.meshes : rr.getActiveMeshes().data,
-            Kr = this.renderList || rr.frameGraph ? Lr.length : rr.getActiveMeshes().length;
-          this._engine.currentRenderPassId = this._renderPassIds[sr], this.onBeforeRenderObservable.notifyObservers(sr);
-          let Cr = null,
-            br = Kr;
-          this.getCustomRenderList && (Cr = this.getCustomRenderList(sr, Lr, Kr), Cr && (br = Cr.length)), Cr || (Cr = Lr), this.options.doNotChangeAspectRatio || rr.updateTransformMatrix(!0);
-          for (let rr = 0; rr < br && tr; ++rr) {
-            const Lr = Cr[rr];
-            if (!Lr.isEnabled() || Lr.isBlocked || !Lr.isVisible || !Lr.hY) continue;
-            if (this.customIsReadyFunction) {
-              if (!this.customIsReadyFunction(Lr, this.refreshRate, !0)) {
-                tr = !1;
-                continue
-              }
-            } else if (!Lr.isReady(!0)) {
-              tr = !1;
-              continue
-            }
-            let pr = Lr._edgesRenderer,
-              sr = Lr.hasThinInstances;
-            if (Lr.bM) {
-              const rr = Lr.fSr;
-              rr.edgesShareWithInstances && rr._edgesRenderer?.isEnabled && (pr = rr._edgesRenderer, sr = !0)
-            } else Lr.lSr && Lr.edgesShareWithInstances && (sr = !0);
-            !this.customRenderFunction && this.renderOpaqueMeshes && pr?.isEnabled && (pr.isReady(sr) || (tr = !1))
-          }
-          if (this.renderParticles && rr.particlesEnabled) {
-            const Lr = this.particleSystemList || rr.mY;
-            for (const rr of Lr) rr.isReady() || (tr = !1)
-          }
-          if (this.renderSprites && rr.spritesEnabled) {
-            const Lr = this.spriteManagerList || rr.spriteManagers;
-            if (Lr)
-              for (const pr of Lr) rr.activeCamera && 0 === (pr.layerMask & rr.activeCamera.layerMask) || pr.isReady && !pr.isReady() && (tr = !1)
-          }
-          this.onAfterRenderObservable.notifyObservers(sr), pr > 1 && (rr.incrementRenderId(), rr.resetCachedMaterial())
-        }
-        return this._engine.currentRenderPassId = Lr, tr
-      }
-      _prepareRenderingManager() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const tr = this._scene;
-        let pr, sr, Kr = null;
-        const Cr = this.renderList ? this.renderList : tr.frameGraph ? tr.meshes : tr.getActiveMeshes().data,
-          br = this.renderList || tr.frameGraph ? Cr.length : tr.getActiveMeshes().length;
-        if (this.getCustomRenderList && (Kr = this.getCustomRenderList(rr, Cr, br)), Kr) pr = Kr.length, sr = this.forceLayerMaskCheck;
-        else {
-          if (this._defaultRenderListPrepared && !Lr && !this._engine.isWebGPU) return Cr;
-          this._defaultRenderListPrepared = !0, Kr = Cr, pr = br, sr = !this.renderList || this.forceLayerMaskCheck
-        }
-        const kr = tr.activeCamera,
-          Sr = this.cameraForLOD ?? kr,
-          Rr = tr.getBoundingBoxRenderer?.();
-        if (tr._activeMeshesFrozen && this._isFrozen) {
-          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && Rr) {
-            Rr.reset();
-            for (let rr = 0; rr < this._activeBoundingBoxes.length; rr++) {
-              const Lr = this._activeBoundingBoxes.data[rr];
-              Rr.renderList.push(Lr)
-            }
-          }
-          return Kr
-        }
-        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), Rr && Rr.reset(), this.renderMeshes) {
-          const rr = tr.getRenderId(),
-            Lr = tr.getFrameId();
-          for (let Cr = 0; Cr < pr; Cr++) {
-            const pr = Kr[Cr];
-            if (pr && !pr.isBlocked) {
-              if (this.customIsReadyFunction) {
-                if (!this.customIsReadyFunction(pr, this.refreshRate, !1)) {
-                  this.resetRefreshCounter();
-                  continue
-                }
-              } else if (!pr.isReady(0 === this.refreshRate)) {
-                this.resetRefreshCounter();
-                continue
-              }
-              let Kr, Cr;
-              if (Sr) {
-                const rr = pr._internalAbstractMeshDataInfo._currentLOD.get(Sr);
-                rr && rr[1] === Lr ? Kr = rr[0] : (Kr = tr.customLODSelector ? tr.customLODSelector(pr, Sr) : pr.getLOD(Sr), rr ? (rr[0] = Kr, rr[1] = Lr) : pr._internalAbstractMeshDataInfo._currentLOD.set(Sr, [Kr, Lr]))
-              } else Kr = pr;
-              if (!Kr) continue;
-              if (Kr !== pr && 0 !== Kr.billboardMode && Kr.computeWorldMatrix(), Kr._preActivateForIntermediateRendering(rr), Cr = !(!sr || !kr) && 0 === (pr.layerMask & kr.layerMask), pr.isEnabled() && pr.isVisible && pr.hY && !Cr) {
-                if (this._activeMeshes.push(pr), Kr._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, Kr !== pr && Kr._activate(rr, !0), this.enableBoundingBoxRendering && Rr && Rr._preActiveMesh(pr), pr._activate(rr, !0) && pr.hY.length) {
-                  pr.bM ? pr._internalAbstractMeshDataInfo._actAsRegularMesh && (Kr = pr) : Kr._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, Kr._internalAbstractMeshDataInfo._isActiveIntermediate = !0, tr._prepareSkeleton(Kr);
-                  for (let rr = 0; rr < Kr.hY.length; rr++) {
-                    const Lr = Kr.hY[rr];
-                    this.enableBoundingBoxRendering && Rr && Rr._evaluateSubMesh(pr, Lr), this._renderingManager.dispatch(Lr, Kr)
-                  }
-                }
-                pr._postActivate()
-              }
-            }
-          }
-        }
-        if (this.enableBoundingBoxRendering && Rr && Lr)
-          for (let Nr = 0; Nr < Rr.renderList.length; Nr++) {
-            const rr = Rr.renderList.data[Nr];
-            this._activeBoundingBoxes.push(rr)
-          }
-        if (this._scene.particlesEnabled && this.renderParticles) {
-          this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
-          const rr = this.particleSystemList || tr.mY;
-          for (let Lr = 0; Lr < rr.length; Lr++) {
-            const tr = rr[Lr],
-              pr = tr.emitter;
-            tr.isStarted() && pr && (!pr.position || pr.isEnabled()) && this._renderingManager.dispatchParticles(tr)
-          }
-          this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
-        }
-        return Kr
-      }
-      get renderingManager() {
-        return this._renderingManager
-      }
-      setRenderingOrder(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._renderingManager.setRenderingOrder(rr, Lr, tr, pr)
-      }
-      setRenderingAutoClearDepthStencil(rr, Lr) {
-        let tr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          pr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._renderingManager.setRenderingAutoClearDepthStencil(rr, Lr, tr, pr), this._renderingManager._useSceneAutoClearSetup = !1
-      }
-      clone() {
-        const rr = new ar(this.name, this._scene, this.options);
-        return this.renderList && (rr.renderList = this.renderList.slice(0)), rr
-      }
-      dispose() {
-        const rr = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
-          Lr = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
-        for (let tr = 0; tr < Lr; tr++) {
-          const Lr = rr[tr];
-          Lr && void 0 !== Lr.getMaterialForRenderPass(this.renderPassId) && Lr.setMaterialForRenderPass(this.renderPassId, void 0)
-        }
-        if (this.onInitRenderingObservable.clear(), this.onFinishRenderingObservable.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderingManagerRenderObservable.clear(), this.onAfterRenderingManagerRenderObservable.clear(), this.onFastPathRenderObservable.clear(), this._releaseRenderPassId(), this.renderList = null, this._sceneUBOs)
-          for (const tr of this._sceneUBOs) tr.dispose();
-        this._sceneUBOs = void 0, this._scene.removeObjectRenderer(this)
-      }
-      _rebuild() {
-        this.refreshRate === ar.REFRESHRATE_RENDER_ONCE && (this.refreshRate = ar.REFRESHRATE_RENDER_ONCE)
-      }
-      freeRenderingGroups() {
-        this._renderingManager && this._renderingManager.freeRenderingGroups()
-      }
-    }
-    ar.REFRESHRATE_RENDER_ONCE = 0, ar.REFRESHRATE_RENDER_ONEVERYFRAME = 1, ar.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
-    var er = tr(42666);
-    class Zr extends Kr.f {
-      get renderListPredicate() {
-        return this._objectRenderer.renderListPredicate
-      }
-      set renderListPredicate(rr) {
-        this._objectRenderer.renderListPredicate = rr
-      }
-      get renderList() {
-        return this._objectRenderer.renderList
-      }
-      set renderList(rr) {
-        this._objectRenderer.renderList = rr
-      }
-      get particleSystemList() {
-        return this._objectRenderer.particleSystemList
-      }
-      set particleSystemList(rr) {
-        this._objectRenderer.particleSystemList = rr
-      }
-      get getCustomRenderList() {
-        return this._objectRenderer.getCustomRenderList
-      }
-      set getCustomRenderList(rr) {
-        this._objectRenderer.getCustomRenderList = rr
-      }
-      get renderParticles() {
-        return this._objectRenderer.renderParticles
-      }
-      set renderParticles(rr) {
-        this._objectRenderer.renderParticles = rr
-      }
-      get renderSprites() {
-        return this._objectRenderer.renderSprites
-      }
-      set renderSprites(rr) {
-        this._objectRenderer.renderSprites = rr
-      }
-      get enableBoundingBoxRendering() {
-        return this._objectRenderer.enableBoundingBoxRendering
-      }
-      set enableBoundingBoxRendering(rr) {
-        this._objectRenderer.enableBoundingBoxRendering = rr
-      }
-      get enableOutlineRendering() {
-        return this._objectRenderer.enableOutlineRendering
-      }
-      set enableOutlineRendering(rr) {
-        this._objectRenderer.enableOutlineRendering = rr
-      }
-      get forceLayerMaskCheck() {
-        return this._objectRenderer.forceLayerMaskCheck
-      }
-      set forceLayerMaskCheck(rr) {
-        this._objectRenderer.forceLayerMaskCheck = rr
-      }
-      get activeCamera() {
-        return this._objectRenderer.activeCamera
-      }
-      set activeCamera(rr) {
-        this._objectRenderer.activeCamera = rr
-      }
-      get cameraForLOD() {
-        return this._objectRenderer.cameraForLOD
-      }
-      set cameraForLOD(rr) {
-        this._objectRenderer.cameraForLOD = rr
-      }
-      get disableImageProcessing() {
-        return this._objectRenderer.disableImageProcessing
-      }
-      set disableImageProcessing(rr) {
-        this._objectRenderer.disableImageProcessing = rr
-      }
-      get customIsReadyFunction() {
-        return this._objectRenderer.customIsReadyFunction
-      }
-      set customIsReadyFunction(rr) {
-        this._objectRenderer.customIsReadyFunction = rr
-      }
-      get customRenderFunction() {
-        return this._objectRenderer.customRenderFunction
-      }
-      set customRenderFunction(rr) {
-        this._objectRenderer.customRenderFunction = rr
-      }
-      get postProcesses() {
-        return this._postProcesses
-      }
-      get _prePassEnabled() {
-        return !!this._prePassRenderTarget && this._prePassRenderTarget.enabled
-      }
-      set onAfterUnbind(rr) {
-        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(rr)
-      }
-      get onBeforeRenderObservable() {
-        return this._objectRenderer.onBeforeRenderObservable
-      }
-      set onBeforeRender(rr) {
-        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(rr)
-      }
-      get onAfterRenderObservable() {
-        return this._objectRenderer.onAfterRenderObservable
-      }
-      set onAfterRender(rr) {
-        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(rr)
-      }
-      set onClear(rr) {
-        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(rr)
-      }
-      get _waitingRenderList() {
-        return this._objectRenderer._waitingRenderList
-      }
-      set _waitingRenderList(rr) {
-        this._objectRenderer._waitingRenderList = rr
-      }
-      get renderPassId() {
-        return this._objectRenderer.renderPassId
-      }
-      get renderPassIds() {
-        return this._objectRenderer.renderPassIds
-      }
-      get currentRefreshId() {
-        return this._objectRenderer.currentRefreshId
-      }
-      setMaterialForRendering(rr, Lr) {
-        this._objectRenderer.setMaterialForRendering(rr, Lr)
-      }
-      get isMulti() {
-        return this._renderTarget?.isMulti ?? !1
-      }
-      get renderTargetOptions() {
-        return this._renderTargetOptions
-      }
-      get renderTarget() {
-        return this._renderTarget
-      }
-      _onRatioRescale() {
-        this._sizeRatio && this.resize(this._initialSizeParameter)
-      }
-      set boundingBoxSize(rr) {
-        if (this._boundingBoxSize && this._boundingBoxSize.equals(rr)) return;
-        this._boundingBoxSize = rr;
-        const Lr = this.rM();
-        Lr && Lr.markAllMaterialsAsDirty(1)
-      }
-      get boundingBoxSize() {
-        return this._boundingBoxSize
-      }
-      get depthStencilTexture() {
-        return this._renderTarget?._depthStencilTexture ?? null
-      }
-      constructor(rr, Lr, tr) {
-        let Cr, br, Sr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Rr = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Nr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          yr = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          qr = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Kr.f.TRILINEAR_SAMPLINGMODE,
-          Br = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          er = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          Zr = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-          vr = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
-          wr = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
-          xr = arguments.length > 13 ? arguments[13] : void 0,
-          jr = arguments.length > 14 ? arguments[14] : void 0,
-          gr = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
-          cr = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
-          lr = !0,
-          fr = !1;
-        if ("object" === typeof Sr) {
-          const rr = Sr;
-          Sr = !!rr.generateMipMaps, Rr = rr.doNotChangeAspectRatio ?? !0, Nr = rr.type ?? 0, yr = !!rr.isCube, qr = rr.samplingMode ?? Kr.f.TRILINEAR_SAMPLINGMODE, Br = rr.generateDepthBuffer ?? !0, er = !!rr.generateStencilBuffer, Zr = !!rr.isMulti, vr = rr.format ?? 5, wr = !!rr.delayAllocation, xr = rr.samples, jr = rr.creationFlags, gr = !!rr.noColorAttachment, cr = !!rr.useSRGBBuffer, Cr = rr.colorAttachment, lr = rr.gammaSpace ?? lr, br = rr.existingObjectRenderer, fr = !!rr.enableClusteredLights
-        }
-        if (super(null, tr, !Sr, void 0, qr, void 0, void 0, void 0, void 0, vr), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new pr.c, this.onAfterUnbindObservable = new pr.c, this.onClearObservable = new pr.c, this.onResizeObservable = new pr.c, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = sr.r.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(tr = this.rM())) return;
-        const ur = this.rM().zB();
-        this._gammaSpace = lr, this._coordinatesMode = Kr.f.PROJECTION_MODE, this.name = rr, this.isRenderTarget = !0, this._initialSizeParameter = Lr, this._dontDisposeObjectRenderer = !!br, this._processSizeParameter(Lr), this._objectRenderer = br ?? new ar(rr, tr, {
-          numPasses: yr ? 6 : this.getRenderLayers() || 1,
-          doNotChangeAspectRatio: Rr,
-          enableClusteredLights: fr
-        }), this._onBeforeRenderingManagerRenderObserver = this._objectRenderer.onBeforeRenderingManagerRenderObservable.add((() => {
-          const rr = this._scene;
-          if (!this._disableEngineStages)
-            for (const Lr of rr._beforeRenderTargetClearStage) Lr.action(this, this._currentFaceIndex, this._currentLayer);
-          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(ur) : this.skipInitialClear || ur.clear(this.clearColor ?? rr.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || rr.updateTransformMatrix(!0), !this._disableEngineStages)
-            for (const Lr of rr._beforeRenderTargetDrawStage) Lr.action(this, this._currentFaceIndex, this._currentLayer);
-          ur._debugPushGroup && ur._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
-        })), this._onAfterRenderingManagerRenderObserver = this._objectRenderer.onAfterRenderingManagerRenderObservable.add((() => {
-          if (ur._debugPopGroup && ur._debugPopGroup(), !this._disableEngineStages)
-            for (const Lr of this._scene._afterRenderTargetDrawStage) Lr.action(this, this._currentFaceIndex, this._currentLayer);
-          const rr = this._texture?.generateMipMaps ?? !1;
-          if (this._texture && (this._texture.generateMipMaps = !1), this._postProcessManager ? this._postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex, this._postProcesses, this.ignoreCameraViewport) : this._currentUseCameraPostProcess && this._scene.postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex), !this._disableEngineStages)
-            for (const Lr of this._scene._afterRenderTargetPostProcessStage) Lr.action(this, this._currentFaceIndex, this._currentLayer);
-          this._texture && (this._texture.generateMipMaps = rr), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), ur) : kr.b.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
-        })), this._onFastPathRenderObserver = this._objectRenderer.onFastPathRenderObservable.add((() => {
-          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(ur) : this.skipInitialClear || ur.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
-        })), this._resizeObserver = ur.onResizeObservable.add((() => {})), this._generateMipMaps = !!Sr, this._doNotChangeAspectRatio = Rr, Zr || (this._renderTargetOptions = {
-          generateMipMaps: Sr,
-          type: Nr,
-          format: this._format ?? void 0,
-          samplingMode: this.samplingMode,
-          generateDepthBuffer: Br,
-          generateStencilBuffer: er,
-          samples: xr,
-          creationFlags: jr,
-          noColorAttachment: gr,
-          useSRGBBuffer: cr,
-          colorAttachment: Cr,
-          label: this.name
-        }, this.samplingMode === Kr.f.NEAREST_SAMPLINGMODE && (this.wrapU = Kr.f.CLAMP_ADDRESSMODE, this.wrapV = Kr.f.CLAMP_ADDRESSMODE), wr || (yr ? (this._renderTarget = tr.zB().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = Kr.f.INVCUBIC_MODE, this._textureMatrix = sr.c.Identity()) : this._renderTarget = tr.zB().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== xr && (this.samples = xr)))
-      }
-      createDepthStencilTexture() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
-          Kr = arguments.length > 5 ? arguments[5] : void 0;
-        this._renderTarget?.createDepthStencilTexture(rr, Lr, tr, pr, sr, Kr)
-      }
-      _processSizeParameter(rr) {
-        if (rr.ratio) {
-          this._sizeRatio = rr.ratio;
-          const Lr = this._getEngine();
-          this._size = {
-            width: this._bestReflectionRenderTargetDimension(Lr.getRenderWidth(), this._sizeRatio),
-            height: this._bestReflectionRenderTargetDimension(Lr.getRenderHeight(), this._sizeRatio)
-          }
-        } else this._size = rr
-      }
-      get samples() {
-        return this._renderTarget?.samples ?? this._samples
-      }
-      set samples(rr) {
-        this._renderTarget && (this._samples = this._renderTarget.setSamples(rr))
-      }
-      addPostProcess(rr) {
-        if (!this._postProcessManager) {
-          const rr = this.rM();
-          if (!rr) return;
-          this._postProcessManager = new Cr.c(rr), this._postProcesses = new Array
-        }
-        this._postProcesses.push(rr), this._postProcesses[0].autoClear = !1
-      }
-      clearPostProcesses() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (this._postProcesses) {
-          if (rr)
-            for (const rr of this._postProcesses) rr.dispose();
-          this._postProcesses = []
-        }
-      }
-      removePostProcess(rr) {
-        if (!this._postProcesses) return;
-        const Lr = this._postProcesses.indexOf(rr); - 1 !== Lr && (this._postProcesses.splice(Lr, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
-      }
-      resetRefreshCounter() {
-        this._objectRenderer.resetRefreshCounter()
-      }
-      get refreshRate() {
-        return this._objectRenderer.refreshRate
-      }
-      set refreshRate(rr) {
-        this._objectRenderer.refreshRate = rr
-      }
-      _shouldRender() {
-        return this._objectRenderer.shouldRender()
-      }
-      getRenderSize() {
-        return this.getRenderWidth()
-      }
-      getRenderWidth() {
-        return this._size.width ? this._size.width : this._size
-      }
-      getRenderHeight() {
-        return this._size.width ? this._size.height : this._size
-      }
-      getRenderLayers() {
-        const rr = this._size.layers;
-        if (rr) return rr;
-        const Lr = this._size.depth;
-        return Lr || 0
-      }
-      disableRescaling() {
-        this._canRescale = !1
-      }
-      get canRescale() {
-        return this._canRescale
-      }
-      scale(rr) {
-        const Lr = Math.max(1, this.getRenderSize() * rr);
-        this.resize(Lr)
-      }
-      getReflectionTextureMatrix() {
-        return this.isCube ? this._textureMatrix : super.getReflectionTextureMatrix()
-      }
-      resize(rr) {
-        const Lr = this.isCube;
-        this._renderTarget?.dispose(), this._renderTarget = null;
-        const tr = this.rM();
-        tr && (this._processSizeParameter(rr), this._renderTarget = Lr ? tr.zB().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : tr.zB().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
-      }
-      render() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._render(rr, Lr)
-      }
-      isReadyForRendering() {
-        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => tr(55090))).then((rr => this._dumpTools = rr))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
-        const rr = this._objectRenderer._checkReadiness();
-        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), rr
-      }
-      _render() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const tr = this.rM();
-        if (!tr) return;
-        void 0 !== this.useCameraPostProcesses && (rr = this.useCameraPostProcesses);
-        const pr = tr.zB();
-        if (pr._debugPushGroup && pr._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
-          if (this.isCube && !this.isMulti)
-            for (let sr = 0; sr < 6; sr++) this._renderToTarget(sr, rr, Lr), tr.incrementRenderId(), tr.resetCachedMaterial();
-          else this._renderToTarget(0, rr, Lr);
-        else
-          for (let sr = 0; sr < this.getRenderLayers(); sr++) this._renderToTarget(0, rr, Lr, sr), tr.incrementRenderId(), tr.resetCachedMaterial();
-        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), pr._debugPopGroup && pr._debugPopGroup()
-      }
-      _bestReflectionRenderTargetDimension(rr, Lr) {
-        const tr = rr * Lr,
-          pr = (0, br.m)(tr + 16384 / (128 + tr));
-        return Math.min((0, br.c)(rr), pr)
-      }
-      _bindFrameBuffer() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const tr = this.rM();
-        if (!tr) return;
-        const pr = tr.zB();
-        this._renderTarget && pr.bindFramebuffer(this._renderTarget, this.isCube ? rr : void 0, void 0, void 0, this.ignoreCameraViewport, 0, Lr)
-      }
-      _unbindFrameBuffer(rr, Lr) {
-        this._renderTarget && rr.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
-          this.onAfterRenderObservable.notifyObservers(Lr)
-        }))
-      }
-      _prepareFrame(rr, Lr, tr, pr) {
-        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(Lr, tr) : pr && rr.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(Lr, tr)
-      }
-      _renderToTarget(rr, Lr, tr) {
-        let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const sr = this.rM();
-        if (!sr) return;
-        const Kr = sr.zB();
-        this._currentFaceIndex = rr, this._currentLayer = pr, this._currentUseCameraPostProcess = Lr, this._currentDumpForDebug = tr, this._prepareFrame(sr, rr, pr, Lr), this._objectRenderer.render(rr + pr, !0), this._unbindFrameBuffer(Kr, rr), this._texture && this.isCube && 5 === rr && Kr.generateMipMapsForCubemap(this._texture, !0)
-      }
-      setRenderingOrder(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._objectRenderer.setRenderingOrder(rr, Lr, tr, pr)
-      }
-      setRenderingAutoClearDepthStencil(rr, Lr) {
-        this._objectRenderer.setRenderingAutoClearDepthStencil(rr, Lr)
-      }
-      clone() {
-        const rr = this.getSize(),
-          Lr = new Zr(this.name, rr, this.rM(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
-        return Lr.hasAlpha = this.hasAlpha, Lr.level = this.level, Lr.coordinatesMode = this.coordinatesMode, this.renderList && (Lr.renderList = this.renderList.slice(0)), Lr
-      }
-      serialize() {
-        if (!this.name) return null;
-        const rr = super.serialize();
-        if (rr.renderTargetSize = this.getRenderSize(), rr.renderList = [], this.renderList)
-          for (let Lr = 0; Lr < this.renderList.length; Lr++) rr.renderList.push(this.renderList[Lr].id);
-        return rr
-      }
-      disposeFramebufferObjects() {
-        this._renderTarget?.dispose(!0)
-      }
-      releaseInternalTexture() {
-        this._renderTarget?.releaseTextures(), this._texture = null
-      }
-      dispose() {
-        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.rM().zB().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
-        const rr = this.rM();
-        if (!rr) return;
-        let Lr = rr.customRenderTargets.indexOf(this);
-        Lr >= 0 && rr.customRenderTargets.splice(Lr, 1);
-        for (const tr of rr.cameras) Lr = tr.customRenderTargets.indexOf(this), Lr >= 0 && tr.customRenderTargets.splice(Lr, 1);
-        this._renderTarget?.dispose(), this._renderTarget = null, this._texture = null, super.dispose()
-      }
-      _rebuild() {
-        this._objectRenderer._rebuild(), this._postProcessManager && this._postProcessManager._rebuild()
-      }
-      freeRenderingGroups() {
-        this._objectRenderer.freeRenderingGroups()
-      }
-      getViewCount() {
-        return 1
-      }
-    }
-    Zr.REFRESHRATE_RENDER_ONCE = ar.REFRESHRATE_RENDER_ONCE, Zr.REFRESHRATE_RENDER_ONEVERYFRAME = ar.REFRESHRATE_RENDER_ONEVERYFRAME, Zr.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = ar.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
-    Object.getOwnPropertyDescriptor(Zr.prototype, "noPrePassRenderer") || Object.defineProperty(Zr.prototype, "noPrePassRenderer", (0, er.e)("RenderTargetTexture", "noPrePassRenderer"))
-  },
-  55062: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Sr,
-      g: () => Rr
-    });
-    var pr = tr(42911),
-      sr = tr(40320),
-      Kr = tr(39312),
-      Cr = tr(42631),
-      br = tr(43106);
-    const kr = {
-      positions: [1, 1, -1, 1, -1, -1, 1, -1],
-      indices: [0, 1, 2, 0, 2, 3]
-    };
-    class Sr {
-      constructor(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kr;
-        this._fullscreenViewport = new sr.b(0, 0, 1, 1);
-        const tr = Lr.positions ?? kr.positions,
-          Kr = Lr.indices ?? kr.indices;
-        this.engine = rr, this._vertexBuffers = {
-          [pr.m.PositionKind]: new pr.m(rr, tr, pr.m.PositionKind, !1, !1, 2)
-        }, this._indexBuffer = rr.createIndexBuffer(Kr), this._indexBufferLength = Kr.length, this._onContextRestoredObserver = rr.VB.add((() => {
-          this._indexBuffer = rr.createIndexBuffer(Kr);
-          for (const rr in this._vertexBuffers) {
-            this._vertexBuffers[rr]._rebuild()
-          }
-        }))
-      }
-      setViewport() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
-        this.engine.setViewport(rr)
-      }
-      bindBuffers(rr) {
-        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, rr)
-      }
-      applyEffectWrapper(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.engine.setState(!0), this.engine.depthCullingState.depthTest = Lr, this.engine.stencilState.stencilTest = tr, this.engine.enableEffect(rr.drawWrapper), this.bindBuffers(rr.effect), rr.onApplyObservable.notifyObservers({})
-      }
-      saveStates() {
-        this._savedStateDepthTest = this.engine.depthCullingState.depthTest, this._savedStateStencilTest = this.engine.stencilState.stencilTest
-      }
-      restoreStates() {
-        this.engine.depthCullingState.depthTest = this._savedStateDepthTest, this.engine.stencilState.stencilTest = this._savedStateStencilTest
-      }
-      draw() {
-        this.engine.drawElementsType(0, 0, this._indexBufferLength)
-      }
-      _isRenderTargetTexture(rr) {
-        return void 0 !== rr.renderTarget
-      }
-      render(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (!rr.effect.isReady()) return;
-        this.saveStates(), this.setViewport();
-        const tr = null === Lr ? null : this._isRenderTargetTexture(Lr) ? Lr.renderTarget : Lr;
-        tr && this.engine.bindFramebuffer(tr), this.applyEffectWrapper(rr), this.draw(), tr && this.engine.unBindFramebuffer(tr), this.restoreStates()
-      }
-      dispose() {
-        const rr = this._vertexBuffers[pr.m.PositionKind];
-        rr && (rr.dispose(), delete this._vertexBuffers[pr.m.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.VB.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
-      }
-    }
-    class Rr {
-      static RegisterShaderCodeProcessing(rr, Lr) {
-        Lr ? Rr._CustomShaderCodeProcessing[rr ?? ""] = Lr : delete Rr._CustomShaderCodeProcessing[rr ?? ""]
-      }
-      static _GetShaderCodeProcessing(rr) {
-        return Rr._CustomShaderCodeProcessing[rr] ?? Rr._CustomShaderCodeProcessing[""]
-      }
-      get name() {
-        return this.options.name
-      }
-      set name(rr) {
-        this.options.name = rr
-      }
-      isReady() {
-        return this._drawWrapper.effect?.isReady() ?? !1
-      }
-      get drawWrapper() {
-        return this._drawWrapper
-      }
-      get effect() {
-        return this._drawWrapper.effect
-      }
-      set effect(rr) {
-        this._drawWrapper.effect = rr
-      }
-      constructor(rr) {
-        this.alphaMode = 0, this.onEffectCreatedObservable = new Kr.c(void 0, !0), this.onApplyObservable = new Kr.c, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
-          ...rr,
-          name: rr.name || "effectWrapper",
-          engine: rr.engine,
-          uniforms: rr.uniforms || rr.uniformNames || [],
-          uniformNames: void 0,
-          samplers: rr.samplers || rr.samplerNames || [],
-          samplerNames: void 0,
-          attributeNames: rr.attributeNames || ["position"],
-          uniformBuffers: rr.uniformBuffers || [],
-          defines: rr.defines || "",
-          useShaderStore: rr.useShaderStore || !1,
-          vertexUrl: rr.vertexUrl || rr.vertexShader || "postprocess",
-          vertexShader: void 0,
-          fragmentShader: rr.fragmentShader || "pass",
-          indexParameters: rr.indexParameters,
-          blockCompilation: rr.blockCompilation || !1,
-          shaderLanguage: rr.shaderLanguage || 0,
-          onCompiled: rr.onCompiled || void 0,
-          extraInitializations: rr.extraInitializations || void 0,
-          extraInitializationsAsync: rr.extraInitializationsAsync || void 0,
-          useAsPostProcess: rr.useAsPostProcess ?? !1,
-          allowEmptySourceTexture: rr.allowEmptySourceTexture ?? !1
-        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), rr.vertexUrl || rr.vertexShader ? this._shaderPath = {
-          vertexSource: this.options.vertexShader
-        } : (this.options.useAsPostProcess || (this.options.uniforms.push("scale"), this.onApplyObservable.add((() => {
-          this.effect.setFloat2("scale", 1, 1)
-        }))), this._shaderPath = {
-          vertex: this.options.vertexShader
-        }), this._shaderPath.fragmentSource = this.options.fragmentShader, this._shaderPath.spectorName = this.options.name, this.options.useShaderStore && (this._shaderPath.fragment = this._shaderPath.fragmentSource, this._shaderPath.vertex || (this._shaderPath.vertex = this._shaderPath.vertexSource), delete this._shaderPath.fragmentSource, delete this._shaderPath.vertexSource), this.onApplyObservable.add((() => {
-          this.bind()
-        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.VB.add((() => {
-          this.effect._pipelineContext = null, this.effect._prepareEffect()
-        }))), this._drawWrapper = new br.c(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
-        const Lr = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
-        this._postConstructor(this.options.blockCompilation, Lr, this.options.extraInitializations)
-      }
-      _gatherImports() {}
-      _postConstructor(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          pr = arguments.length > 2 ? arguments[2] : void 0,
-          sr = arguments.length > 3 ? arguments[3] : void 0;
-        this._importPromises.length = 0, sr && this._importPromises.push(...sr);
-        const Kr = this.options.engine.isWebGPU && !Rr.ForceGLSL;
-        this._gatherImports(Kr, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(Kr && this._webGPUReady ? tr.e(697).then((() => tr(65627))) : tr.e(687).then((() => tr(65512)))), void 0 !== pr && pr(Kr, this._importPromises), Kr && this._webGPUReady && (this.options.shaderLanguage = 1), rr || this.updateEffect(Lr)
-      }
-      updateEffect() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          pr = arguments.length > 3 ? arguments[3] : void 0,
-          sr = arguments.length > 4 ? arguments[4] : void 0,
-          Kr = arguments.length > 5 ? arguments[5] : void 0,
-          br = arguments.length > 6 ? arguments[6] : void 0,
-          kr = arguments.length > 7 ? arguments[7] : void 0;
-        const Sr = Rr._GetShaderCodeProcessing(this.name);
-        if (Sr?.defineCustomBindings) {
-          const pr = Lr?.slice() ?? [];
-          pr.push(...this.options.uniforms);
-          const sr = tr?.slice() ?? [];
-          sr.push(...this.options.samplers), rr = Sr.defineCustomBindings(this.name, rr, pr, sr), Lr = pr, tr = sr
-        }
-        this.options.defines = rr || "";
-        const Nr = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
-          await Promise.all(this._importPromises), this._shadersLoaded = !0
-        };
-        let yr;
-        yr = this.options.extraInitializationsAsync ? async () => {
-          await (Nr?.()), await this.options.extraInitializationsAsync()
-        }: Nr, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
-          vertex: br ?? this._shaderPath.vertex,
-          fragment: kr ?? this._shaderPath.fragment
-        }, {
-          attributes: this.options.attributeNames,
-          uniformsNames: Lr || this.options.uniforms,
-          uniformBuffersNames: this.options.uniformBuffers,
-          samplers: tr || this.options.samplers,
-          defines: null !== rr ? rr : "",
-          fallbacks: null,
-          onCompiled: sr ?? this.options.onCompiled,
-          onError: Kr ?? null,
-          indexParameters: pr || this.options.indexParameters,
-          processCodeAfterIncludes: Sr?.processCodeAfterIncludes ? (rr, Lr) => Sr.processCodeAfterIncludes(this.name, rr, Lr) : null,
-          processFinalCode: Sr?.processFinalCode ? (rr, Lr) => Sr.processFinalCode(this.name, rr, Lr) : null,
-          shaderLanguage: this.options.shaderLanguage,
-          extraInitializationsAsync: yr
-        }, this.options.engine) : this._drawWrapper.effect = new Cr.b(this._shaderPath, this.options.attributeNames, Lr || this.options.uniforms, tr || this.options.samplerNames, this.options.engine, rr, void 0, sr || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, yr), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
-      }
-      bind() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.options.useAsPostProcess && !rr && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), Rr._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
-      }
-      dispose() {
-        this._onContextRestoredObserver && (this.effect.zB().VB.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
-      }
-    }
-    Rr.ForceGLSL = !1, Rr._CustomShaderCodeProcessing = {}
-  },
-  55090: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      Dispose: () => vr,
-      DumpData: () => Zr,
-      DumpDataAsync: () => er,
-      DumpFramebuffer: () => ar,
-      DumpTools: () => wr,
-      EncodeImageAsync: () => Br,
-      RegisterDumpTools: () => jr
-    });
-    var pr = tr(42778),
-      sr = tr(55062),
-      Kr = tr(42866),
-      Cr = tr(39319),
-      br = tr(39303),
-      kr = tr(41029),
-      Sr = tr(42826),
-      Rr = tr(42784);
-    let Nr = null;
-    async function yr() {
-      return Nr || (Nr = async function() {
-        const rr = br.c.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
-        rr instanceof OffscreenCanvas && kr.b.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
-        const {
-          ThinEngine: Lr
-        } = await Promise.resolve().then((() => tr(42622)));
-        if (!Lr.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
-        const pr = new Lr(rr, !1, {
-          preserveDrawingBuffer: !0,
-          depth: !1,
-          stencil: !1,
-          alpha: !0,
-          premultipliedAlpha: !1,
-          antialias: !1,
-          failIfMajorPerformanceCaveat: !1
-        });
-        br.c.Instances.pop(), br.c.OnEnginesDisposedObservable.add((rr => {
-          pr && rr !== pr && !pr.fn && 0 === br.c.Instances.length && vr()
-        })), pr.getCaps().parallelShaderCompile = void 0;
-        const Kr = new sr.c(pr),
-          {
-            passPixelShader: Cr
-          } = await tr.e(705).then((() => tr(65680))),
-          Sr = new sr.g({
-            engine: pr,
-            name: Cr.name,
-            fragmentShader: Cr.shader,
-            samplerNames: ["textureSampler"]
-          });
-        return {
-          canvas: rr,
-          dumpEngine: {
-            engine: pr,
-            renderer: Kr,
-            wrapper: Sr
-          }
-        }
-      }()), await Nr
-    }
-    let qr = (() => {
-      var rr;
-      let Lr, tr = [];
-      return rr = class {
-        static async EncodeImageAsync(rr, Lr, tr, pr, sr, Cr) {
-          const br = await yr(),
-            kr = br.dumpEngine;
-          kr.engine.setSize(Lr, tr, !0);
-          const Sr = kr.engine.createRawTexture(rr, Lr, tr, 5, !1, !sr, 1);
-          return kr.renderer.setViewport(), kr.renderer.applyEffectWrapper(kr.wrapper), kr.wrapper.effect._bindTexture("textureSampler", Sr), kr.renderer.draw(), Sr.dispose(), await new Promise(((rr, Lr) => {
-            Kr.j.ToBlob(br.canvas, (tr => {
-              tr ? rr(tr) : Lr(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
-            }), pr, Cr)
-          }))
-        }
-      }, (() => {
-        const sr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Lr = [Rr.j], (0, pr.h)(rr, null, Lr, {
-          kind: "method",
-          name: "EncodeImageAsync",
-          static: !0,
-          private: !1,
-          access: {
-            has: rr => "EncodeImageAsync" in rr,
-            get: rr => rr.EncodeImageAsync
-          },
-          metadata: sr
-        }, null, tr), sr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: sr
-        }), (0, pr.j)(rr, tr)
-      })(), rr
-    })();
-    const Br = qr.EncodeImageAsync;
-    async function ar(rr, Lr, tr, pr) {
-      let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        Kr = arguments.length > 5 ? arguments[5] : void 0,
-        Cr = arguments.length > 6 ? arguments[6] : void 0;
-      const br = await tr.readPixels(0, 0, rr, Lr);
-      Zr(rr, Lr, new Uint8Array(br.buffer), pr, sr, Kr, !0, void 0, Cr)
-    }
-    async function er(rr, Lr, tr) {
-      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        sr = arguments.length > 4 ? arguments[4] : void 0,
-        br = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Rr = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Nr = arguments.length > 7 ? arguments[7] : void 0;
-      if (tr instanceof Float32Array) {
-        const rr = new Uint8Array(tr.length);
-        let Lr = tr.length;
-        for (; Lr--;) {
-          const pr = tr[Lr];
-          rr[Lr] = Math.round(255 * (0, Cr.Clamp)(pr))
-        }
-        tr = rr
-      }
-      const yr = await qr.EncodeImageAsync(tr, rr, Lr, pr, br, Nr);
-      void 0 !== sr && Kr.j.DownloadBlob(yr, sr), yr.type !== pr && kr.b.Warn(`DumpData: The requested mimeType '${pr}' is not supported. The result has mimeType '${yr.type}' instead.`);
-      const Br = await yr.arrayBuffer();
-      return Rr ? Br : `data:${pr};base64,${(0,Sr.i)(Br)}`
     }
 
-    function Zr(rr, Lr, tr, pr) {
-      let sr = arguments.length > 5 ? arguments[5] : void 0;
-      void 0 !== sr || pr || (sr = ""), er(rr, Lr, tr, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", sr, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((rr => {
-        pr && pr(rr)
-      }))
-    }
-
-    function vr() {
-      Nr && (Nr?.then((rr => {
-        rr.canvas instanceof HTMLCanvasElement && rr.canvas.remove(), rr.dumpEngine && (rr.dumpEngine.engine.dispose(), rr.dumpEngine.renderer.dispose(), rr.dumpEngine.wrapper.dispose())
-      })), Nr = null)
-    }
-    const wr = {
-      DumpData: Zr,
-      DumpDataAsync: er,
-      DumpFramebuffer: ar,
-      Dispose: vr
-    };
-    let xr = !1;
-
-    function jr() {
-      if (xr) return;
-      xr = !0;
-      Kr.j.DumpData = Zr, Kr.j.DumpDataAsync = er, Kr.j.DumpFramebuffer = ar
-    }
-  },
-  55072: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => qr,
-      i: () => Br,
-      l: () => ar
-    });
-    var pr = tr(43254),
-      sr = tr(55076),
-      Kr = tr(42778),
-      Cr = tr(55057),
-      br = tr(42797),
-      kr = tr(55083),
-      Sr = tr(42784);
-    class Rr extends Cr.e {
-      getClassName() {
-        return "PassPostProcess"
-      }
-      constructor(rr, Lr) {
-        let tr = arguments.length > 4 ? arguments[4] : void 0;
-        const pr = {
-          size: "number" === typeof Lr ? Lr : void 0,
-          camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          samplingMode: arguments.length > 3 ? arguments[3] : void 0,
-          engine: tr,
-          reusable: arguments.length > 5 ? arguments[5] : void 0,
-          textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-          blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          ...Lr
-        };
-        super(rr, kr.e.FragmentUrl, {
-          effectWrapper: "number" !== typeof Lr && Lr.effectWrapper ? void 0 : new kr.e(rr, tr, pr),
-          ...pr
-        })
-      }
-      static _Parse(rr, Lr, tr, pr) {
-        return br.e.Parse((() => new Rr(rr.name, rr.options, Lr, rr.renderTargetSamplingMode, rr._engine, rr.reusable)), rr, tr, pr)
-      }
+    function VU(UU) {
+      return UU >= 127462 && UU <= 127487
     }(() => {
-      var rr;
-      let Lr, tr = Cr.e,
-        pr = [];
-      rr = class extends tr {
-        get face() {
-          return this._effectWrapper.face
-        }
-        set face(rr) {
-          this._effectWrapper.face = rr
-        }
-        getClassName() {
-          return "PassCubePostProcess"
-        }
-        constructor(rr, Lr) {
-          let tr = arguments.length > 4 ? arguments[4] : void 0;
-          const sr = {
-            size: "number" === typeof Lr ? Lr : void 0,
-            camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            samplingMode: arguments.length > 3 ? arguments[3] : void 0,
-            engine: tr,
-            reusable: arguments.length > 5 ? arguments[5] : void 0,
-            textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-            blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-            ...Lr
-          };
-          super(rr, kr.e.FragmentUrl, {
-            effectWrapper: "number" !== typeof Lr && Lr.effectWrapper ? void 0 : new kr.d(rr, tr, sr),
-            ...sr
-          }), (0, Kr.j)(this, pr)
-        }
-        static _Parse(Lr, tr, pr, sr) {
-          return br.e.Parse((() => new rr(Lr.name, Lr.options, tr, Lr.renderTargetSamplingMode, Lr._engine, Lr.reusable)), Lr, pr, sr)
-        }
-      }, (() => {
-        const sr = "function" === typeof Symbol && Symbol.metadata ? Object.create(tr[Symbol.metadata] ?? null) : void 0;
-        Lr = [(0, Sr.T)()], (0, Kr.h)(rr, null, Lr, {
-          kind: "getter",
-          name: "face",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "face" in rr,
-            get: rr => rr.face
-          },
-          metadata: sr
-        }, null, pr), sr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: sr
-        })
-      })()
+      let UU = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((UU => UU ? parseInt(UU, 36) : 1));
+      for (let oU = 0, yU = 0; oU < UU.length; oU++)(oU % 2 ? RU : qU).push(yU += UU[oU])
     })();
-    var Nr = tr(39319),
-      yr = tr(42839);
+    const kU = 8205;
 
-    function qr(rr, Lr, tr, pr, sr, Kr, br, kr) {
-      const Sr = Lr.zB();
-      return Lr.isReady = !1, sr = sr ?? Lr.samplingMode, pr = pr ?? Lr.type, Kr = Kr ?? Lr.format, br = br ?? Lr.width, kr = kr ?? Lr.height, -1 === pr && (pr = 0), new Promise((Rr => {
-        const Nr = new Cr.e("postprocess", rr, null, null, 1, null, sr, Sr, !1, void 0, pr, void 0, null, !1, Kr);
-        Nr.externalTextureSamplerBinding = !0;
-        const yr = Sr.createRenderTargetTexture({
-          width: br,
-          height: kr
-        }, {
-          generateDepthBuffer: !1,
-          generateMipMaps: !1,
-          generateStencilBuffer: !1,
-          samplingMode: sr,
-          type: pr,
-          format: Kr
-        });
-        Nr.onEffectCreatedObservable.addOnce((rr => {
-          rr.executeWhenCompiled((() => {
-            Nr.onApply = rr => {
-              rr._bindTexture("textureSampler", Lr), rr.setFloat2("scale", 1, 1)
-            }, tr.postProcessManager.directRender([Nr], yr, !0), Sr.restoreDefaultFramebuffer(), Sr._releaseTexture(Lr), Nr && Nr.dispose(), yr._swapAndDie(Lr), Lr.type = pr, Lr.format = 5, Lr.isReady = !0, Rr(Lr)
-          }))
-        }))
-      }))
+    function MU(UU, oU) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? ZU : nU)(UU, oU, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
-    async function Br(rr, Lr, Kr) {
-      let br = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
-        Sr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Rr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-      await async function(rr) {
-        if (rr.isReady()) return;
-        if (rr.loadingError) throw new Error(rr.errorObject?.message || `Texture ${rr.name} errored while loading.`);
-        const Lr = rr.onLoadObservable;
-        if (Lr) return await new Promise((rr => Lr.addOnce((() => rr()))));
-        const tr = rr._texture?.onLoadedObservable;
-        if (tr) return await new Promise((rr => tr.addOnce((() => rr()))));
-        throw new Error(`Cannot determine readiness of texture ${rr.name}.`)
-      }(rr);
-      const yr = rr.getInternalTexture(),
-        qr = rr.is3D || !!yr?.is3D,
-        {
-          width: Br,
-          height: ar
-        } = rr.getSize(),
-        er = Lr ?? Br,
-        Zr = Kr ?? ar;
-      if (Sr || qr || function(rr) {
-          switch (rr) {
-            case 36492:
-            case 36493:
-            case 36495:
-            case 36494:
-            case 33779:
-            case 35919:
-            case 33778:
-            case 35918:
-            case 33777:
-            case 33776:
-            case 35917:
-            case 35916:
-            case 37808:
-            case 37809:
-            case 37810:
-            case 37811:
-            case 37812:
-            case 37813:
-            case 37814:
-            case 37815:
-            case 37816:
-            case 37817:
-            case 37818:
-            case 37819:
-            case 37820:
-            case 37821:
-            case 37840:
-            case 37841:
-            case 37842:
-            case 37843:
-            case 37844:
-            case 37845:
-            case 37846:
-            case 37847:
-            case 37848:
-            case 37849:
-            case 37850:
-            case 37851:
-            case 37852:
-            case 37853:
-            case 36196:
-            case 37492:
-            case 37493:
-            case 37494:
-            case 37495:
-            case 37496:
-            case 37497:
-              return !0;
-            default:
-              return !1
+
+    function ZU(UU, oU, yU) {
+      if (oU == UU.length) return oU;
+      oU && hU(UU.charCodeAt(oU)) && PU(UU.charCodeAt(oU - 1)) && oU--;
+      let qU = TU(UU, oU);
+      for (oU += pU(qU); oU < UU.length;) {
+        let RU = TU(UU, oU);
+        if (qU == kU || RU == kU || yU && DU(RU)) oU += pU(RU), qU = RU;
+        else {
+          if (!VU(RU)) break;
+          {
+            let yU = 0,
+              qU = oU - 2;
+            for (; qU >= 0 && VU(TU(UU, qU));) yU++, qU -= 2;
+            if (yU % 2 == 0) break;
+            oU += 2
           }
-        }(rr.textureFormat) || er !== Br || Zr !== ar) {
-        if (rr.is2DArray) throw new Error(`Reading pixels from 2D array textures with ${Sr?"RTT":"compression"} is not supported.`);
-        return await async function(rr, Lr, Kr, br, kr) {
-          let Sr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          const Rr = rr.rM(),
-            Nr = Rr.zB(),
-            yr = rr.getInternalTexture(),
-            qr = rr.is3D || !!yr?.is3D;
-          let Br;
-          if (Nr.isWebGPU ? qr ? await tr.e(701).then((() => tr(65661))) : rr.isCube ? await tr.e(702).then((() => tr(65670))) : await tr.e(703).then((() => tr(65673))) : qr ? await tr.e(698).then((() => tr(65645))) : rr.isCube ? await tr.e(699).then((() => tr(65653))) : await tr.e(700).then((() => tr(65656))), qr) Br = new Cr.e("lod3D", "lod3D", {
-            uniforms: ["lod", "gamma", "slice"],
-            samplingMode: pr.f.NEAREST_NEAREST_MIPNEAREST,
-            engine: Nr,
-            shaderLanguage: Nr.isWebGPU ? 1 : 0
-          });
-          else if (rr.isCube) {
-            const rr = ["#define POSITIVEX", "#define NEGATIVEX", "#define POSITIVEY", "#define NEGATIVEY", "#define POSITIVEZ", "#define NEGATIVEZ"];
-            Br = new Cr.e("lodCube", "lodCube", {
-              uniforms: ["lod", "gamma"],
-              samplingMode: pr.f.NEAREST_NEAREST_MIPNEAREST,
-              engine: Nr,
-              defines: rr[br],
-              shaderLanguage: Nr.isWebGPU ? 1 : 0
-            })
-          } else Br = new Cr.e("lod", "lod", {
-            uniforms: ["lod", "gamma"],
-            samplingMode: pr.f.NEAREST_NEAREST_MIPNEAREST,
-            engine: Nr,
-            shaderLanguage: Nr.isWebGPU ? 1 : 0
-          });
-          await new Promise((rr => {
-            Br.onEffectCreatedObservable.addOnce((Lr => {
-              Lr.executeWhenCompiled((() => {
-                rr(0)
-              }))
-            }))
-          }));
-          const ar = new sr.b("temp", {
-            width: Lr,
-            height: Kr
-          }, Rr, !1);
-          Br.onApply = function(Lr) {
-            Lr.setTexture("textureSampler", rr), Lr.setFloat("lod", kr), Lr.setInt("gamma", rr.gammaSpace ? 1 : 0), qr && Lr.setFloat("slice", Sr)
-          };
-          try {
-            if (ar.renderTarget && yr) {
-              const tr = yr.samplingMode;
-              0 !== kr ? rr.updateSamplingMode(pr.f.NEAREST_NEAREST_MIPNEAREST) : rr.updateSamplingMode(pr.f.NEAREST_NEAREST), Rr.postProcessManager.directRender([Br], ar.renderTarget, !0), rr.updateSamplingMode(tr);
-              const sr = await Nr.readPixels(0, 0, Lr, Kr),
-                Cr = new Uint8Array(sr.buffer, sr.byteOffset, sr.byteLength);
-              return Nr.unBindFramebuffer(ar.renderTarget), Cr
-            }
-            throw Error("Render to texture failed.")
-          } finally {
-            ar.dispose(), Br.dispose()
-          }
-        }(rr, er, Zr, br, kr, Rr)
-      }
-      let vr = await rr.readPixels(br, kr);
-      if (!vr) throw new Error(`Failed to read pixels from texture ${rr.name}.`);
-      if (vr instanceof Float32Array) {
-        const rr = new Uint8Array(vr.length);
-        let Lr = vr.length;
-        for (; Lr--;) {
-          const tr = vr[Lr];
-          rr[Lr] = Math.round(255 * (0, Nr.Clamp)(tr))
-        }
-        vr = rr
-      }
-      const wr = er * Zr,
-        xr = 4 * wr;
-      if (vr.length !== xr) {
-        const rr = 0 === wr ? 0 : vr.length / wr;
-        if (1 === rr || 2 === rr || 3 === rr) {
-          const Lr = new Uint8Array(xr);
-          for (let tr = 0, pr = 0, sr = 0; tr < wr; tr++, sr += 4) {
-            const tr = vr[pr++];
-            if (1 === rr) {
-              Lr[sr] = tr, Lr[sr + 1] = tr, Lr[sr + 2] = tr, Lr[sr + 3] = 255;
-              continue
-            }
-            const Kr = vr[pr++];
-            2 !== rr ? (Lr[sr] = tr, Lr[sr + 1] = Kr, Lr[sr + 2] = vr[pr++], Lr[sr + 3] = 255) : (Lr[sr] = tr, Lr[sr + 1] = Kr, Lr[sr + 2] = 0, Lr[sr + 3] = 255)
-          }
-          return Lr
         }
       }
-      return vr
+      return oU
     }
-    const ar = {
-      CreateResizedCopy: function(rr, Lr, tr) {
-        let Kr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Cr = rr.rM(),
-          br = Cr.zB(),
-          kr = new sr.b("resized" + rr.name, {
-            width: Lr,
-            height: tr
-          }, Cr, !rr.noMipmap, !0, rr._texture.type, !1, rr.samplingMode, !1);
-        kr.wrapU = rr.wrapU, kr.wrapV = rr.wrapV, kr.uOffset = rr.uOffset, kr.vOffset = rr.vOffset, kr.uScale = rr.uScale, kr.vScale = rr.vScale, kr.uAng = rr.uAng, kr.vAng = rr.vAng, kr.wAng = rr.wAng, kr.coordinatesIndex = rr.coordinatesIndex, kr.level = rr.level, kr.anisotropicFilteringLevel = rr.anisotropicFilteringLevel, kr._texture.isReady = !1, rr.wrapU = pr.f.CLAMP_ADDRESSMODE, rr.wrapV = pr.f.CLAMP_ADDRESSMODE;
-        const Sr = new Rr("pass", 1, null, Kr ? pr.f.BILINEAR_SAMPLINGMODE : pr.f.NEAREST_SAMPLINGMODE, br, !1, 0);
-        return Sr.externalTextureSamplerBinding = !0, Sr.onEffectCreatedObservable.addOnce((Lr => {
-          Lr.executeWhenCompiled((() => {
-            Sr.onApply = function(Lr) {
-              Lr.setTexture("textureSampler", rr)
-            };
-            const Lr = kr.renderTarget;
-            Lr && (Cr.postProcessManager.directRender([Sr], Lr), br.unBindFramebuffer(Lr), kr.disposeFramebufferObjects(), Sr.dispose(), kr.getInternalTexture().isReady = !0)
-          }))
-        })), kr
-      },
-      ApplyPostProcess: qr,
-      ToHalfFloat: yr.i,
-      FromHalfFloat: yr.c,
-      GetTextureDataAsync: Br
+
+    function nU(UU, oU, yU) {
+      for (; oU > 0;) {
+        let qU = ZU(UU, oU - 2, yU);
+        if (qU < oU) return qU;
+        oU--
+      }
+      return 0
     }
-  },
-  55057: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Br
-    });
-    var pr = tr(42778),
-      sr = tr(42879),
-      Kr = tr(39312),
-      Cr = tr(39282),
-      br = tr(42631),
-      kr = tr(42784),
-      Sr = tr(42797),
-      Rr = tr(39332),
-      Nr = tr(42680),
-      yr = tr(42704),
-      qr = tr(55062);
-    let Br = (() => {
-        var rr;
-        let Lr, br, Nr, Br, ar, Zr, vr, wr, xr, jr, gr, cr, lr, fr, ur, Hr, Er = [],
-          Yr = [],
-          Fr = [],
-          ir = [],
-          nr = [],
-          Dr = [],
-          Tr = [],
-          Jr = [],
-          Wr = [],
-          Pr = [],
-          or = [],
-          Or = [],
-          Ar = [],
-          dr = [],
-          Ir = [],
-          Xr = [],
-          Mr = [],
-          hr = [],
-          mr = [],
-          Gr = [],
-          Qr = [],
-          Vr = [],
-          zr = [],
-          Ur = [],
-          rL = [],
-          LL = [],
-          tL = [],
-          pL = [],
-          sL = [];
-        return rr = class {
-          static get ForceGLSL() {
-            return qr.g.ForceGLSL
+
+    function TU(UU, oU) {
+      let yU = UU.charCodeAt(oU);
+      if (!PU(yU) || oU + 1 == UU.length) return yU;
+      let qU = UU.charCodeAt(oU + 1);
+      return hU(qU) ? qU - 56320 + (yU - 55296 << 10) + 65536 : yU
+    }
+
+    function hU(UU) {
+      return UU >= 56320 && UU < 57344
+    }
+
+    function PU(UU) {
+      return UU >= 55296 && UU < 56320
+    }
+
+    function pU(UU) {
+      return UU < 65536 ? 1 : 2
+    }
+    class mU {
+      lineAt(UU) {
+        if (UU < 0 || UU > this.length) throw new RangeError(`Invalid position ${UU} in document of length ${this.length}`);
+        return this.lineInner(UU, !1, 1, 0)
+      }
+      line(UU) {
+        if (UU < 1 || UU > this.lines) throw new RangeError(`Invalid line number ${UU} in ${this.lines}-line document`);
+        return this.lineInner(UU, !0, 1, 0)
+      }
+      replace(UU, oU, yU) {
+        [UU, oU] = aU(this, UU, oU);
+        let qU = [];
+        return this.decompose(0, UU, qU, 2), yU.length && yU.decompose(0, yU.length, qU, 3), this.decompose(oU, this.length, qU, 1), wU.from(qU, this.length - (oU - UU) + yU.length)
+      }
+      append(UU) {
+        return this.replace(this.length, this.length, UU)
+      }
+      slice(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [UU, oU] = aU(this, UU, oU);
+        let yU = [];
+        return this.decompose(UU, oU, yU, 0), wU.from(yU, oU - UU)
+      }
+      eq(UU) {
+        if (UU == this) return !0;
+        if (UU.length != this.length || UU.lines != this.lines) return !1;
+        let oU = this.scanIdentical(UU, 1),
+          yU = this.length - this.scanIdentical(UU, -1),
+          qU = new eU(this),
+          RU = new eU(UU);
+        for (let DU = oU, VU = oU;;) {
+          if (qU.next(DU), RU.next(DU), DU = 0, qU.lineBreak != RU.lineBreak || qU.done != RU.done || qU.value != RU.value) return !1;
+          if (VU += qU.value.length, qU.done || VU >= yU) return !0
+        }
+      }
+      iter() {
+        return new eU(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+      }
+      iterRange(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new lU(this, UU, oU)
+      }
+      iterLines(UU, oU) {
+        let yU;
+        if (null == UU) yU = this.iter();
+        else {
+          null == oU && (oU = this.lines + 1);
+          let qU = this.line(UU).from;
+          yU = this.iterRange(qU, Math.max(qU, oU == this.lines + 1 ? this.length : oU <= 1 ? 0 : this.line(oU - 1).to))
+        }
+        return new sU(yU)
+      }
+      toString() {
+        return this.sliceString(0)
+      }
+      toJSON() {
+        let UU = [];
+        return this.flatten(UU), UU
+      }
+      constructor() {}
+      static of (UU) {
+        if (0 == UU.length) throw new RangeError("A document must have at least one line");
+        return 1 != UU.length || UU[0] ? UU.length <= 32 ? new CU(UU) : wU.from(CU.split(UU, [])) : mU.empty
+      }
+    }
+    class CU extends mU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(UU) {
+          let oU = -1;
+          for (let yU of UU) oU += yU.length + 1;
+          return oU
+        }(UU);
+        super(), this.text = UU, this.length = oU
+      }
+      get lines() {
+        return this.text.length
+      }
+      get children() {
+        return null
+      }
+      lineInner(UU, oU, yU, qU) {
+        for (let RU = 0;; RU++) {
+          let DU = this.text[RU],
+            VU = qU + DU.length;
+          if ((oU ? yU : VU) >= UU) return new rU(qU, VU, yU, DU);
+          qU = VU + 1, yU++
+        }
+      }
+      decompose(UU, oU, yU, qU) {
+        let RU = UU <= 0 && oU >= this.length ? this : new CU(FU(this.text, UU, oU), Math.min(oU, this.length) - Math.max(0, UU));
+        if (1 & qU) {
+          let UU = yU.pop(),
+            oU = KU(RU.text, UU.text.slice(), 0, RU.length);
+          if (oU.length <= 32) yU.push(new CU(oU, UU.length + RU.length));
+          else {
+            let UU = oU.length >> 1;
+            yU.push(new CU(oU.slice(0, UU)), new CU(oU.slice(UU)))
           }
-          static set ForceGLSL(rr) {
-            qr.g.ForceGLSL = rr
+        } else yU.push(RU)
+      }
+      replace(UU, oU, yU) {
+        if (!(yU instanceof CU)) return super.replace(UU, oU, yU);
+        [UU, oU] = aU(this, UU, oU);
+        let qU = KU(this.text, KU(yU.text, FU(this.text, 0, UU)), oU),
+          RU = this.length + yU.length - (oU - UU);
+        return qU.length <= 32 ? new CU(qU, RU) : wU.from(CU.split(qU, []), RU)
+      }
+      sliceString(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [UU, oU] = aU(this, UU, oU);
+        let qU = "";
+        for (let RU = 0, DU = 0; RU <= oU && DU < this.text.length; DU++) {
+          let VU = this.text[DU],
+            kU = RU + VU.length;
+          RU > UU && DU && (qU += yU), UU < kU && oU > RU && (qU += VU.slice(Math.max(0, UU - RU), oU - RU)), RU = kU + 1
+        }
+        return qU
+      }
+      flatten(UU) {
+        for (let oU of this.text) UU.push(oU)
+      }
+      scanIdentical() {
+        return 0
+      }
+      static split(UU, oU) {
+        let yU = [],
+          qU = -1;
+        for (let RU of UU) yU.push(RU), qU += RU.length + 1, 32 == yU.length && (oU.push(new CU(yU, qU)), yU = [], qU = -1);
+        return qU > -1 && oU.push(new CU(yU, qU)), oU
+      }
+    }
+    class wU extends mU {
+      constructor(UU, oU) {
+        super(), this.children = UU, this.length = oU, this.lines = 0;
+        for (let yU of UU) this.lines += yU.lines
+      }
+      lineInner(UU, oU, yU, qU) {
+        for (let RU = 0;; RU++) {
+          let DU = this.children[RU],
+            VU = qU + DU.length,
+            kU = yU + DU.lines - 1;
+          if ((oU ? kU : VU) >= UU) return DU.lineInner(UU, oU, yU, qU);
+          qU = VU + 1, yU = kU + 1
+        }
+      }
+      decompose(UU, oU, yU, qU) {
+        for (let RU = 0, DU = 0; DU <= oU && RU < this.children.length; RU++) {
+          let VU = this.children[RU],
+            kU = DU + VU.length;
+          if (UU <= kU && oU >= DU) {
+            let RU = qU & ((DU <= UU ? 1 : 0) | (kU >= oU ? 2 : 0));
+            DU >= UU && kU <= oU && !RU ? yU.push(VU) : VU.decompose(UU - DU, oU - DU, yU, RU)
           }
-          static RegisterShaderCodeProcessing(rr, Lr) {
-            qr.g.RegisterShaderCodeProcessing(rr, Lr)
-          }
-          get name() {
-            return this._effectWrapper.name
-          }
-          set name(rr) {
-            this._effectWrapper.name = rr
-          }
-          get alphaMode() {
-            return this._effectWrapper.alphaMode
-          }
-          set alphaMode(rr) {
-            this._effectWrapper.alphaMode = rr
-          }
-          get samples() {
-            return this._samples
-          }
-          set samples(rr) {
-            this._samples = Math.min(rr, this._engine.getCaps().maxMSAASamples), this._textures.forEach((rr => {
-              rr.setSamples(this._samples)
-            }))
-          }
-          get shaderLanguage() {
-            return this._shaderLanguage
-          }
-          getEffectName() {
-            return this._fragmentUrl
-          }
-          set onActivate(rr) {
-            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), rr && (this._onActivateObserver = this.onActivateObservable.add(rr))
-          }
-          set onSizeChanged(rr) {
-            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(rr)
-          }
-          set onApply(rr) {
-            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(rr)
-          }
-          set onBeforeRender(rr) {
-            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(rr)
-          }
-          set onAfterRender(rr) {
-            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(rr)
-          }
-          get inputTexture() {
-            return this._textures.data[this._currentRenderTextureInd]
-          }
-          set inputTexture(rr) {
-            this._forcedOutputTexture = rr
-          }
-          restoreDefaultInputTexture() {
-            this._forcedOutputTexture && (this._forcedOutputTexture = null, this.markTextureDirty())
-          }
-          getCamera() {
-            return this.Trr
-          }
-          get texelSize() {
-            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.jtr(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
-          }
-          constructor(Lr, tr, br, kr, Sr, Rr) {
-            let Nr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
-              yr = arguments.length > 7 ? arguments[7] : void 0,
-              Br = arguments.length > 8 ? arguments[8] : void 0,
-              ar = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              Zr = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-              vr = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
-              wr = arguments.length > 12 ? arguments[12] : void 0,
-              xr = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
-              jr = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
-              gr = arguments.length > 15 ? arguments[15] : void 0,
-              cr = arguments.length > 16 ? arguments[16] : void 0;
-            this._parentContainer = ((0, pr.j)(this, Er), null), this.uniqueId = (0, pr.j)(this, Yr, void 0), this.width = ((0, pr.j)(this, Fr), (0, pr.j)(this, ir, -1)), this.height = ((0, pr.j)(this, nr), (0, pr.j)(this, Dr, -1)), this.nodeMaterialSource = ((0, pr.j)(this, Tr), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, pr.j)(this, Jr, void 0), this.clearColor = ((0, pr.j)(this, Wr), (0, pr.j)(this, Pr, void 0)), this.autoClear = ((0, pr.j)(this, or), (0, pr.j)(this, Or, !0)), this.forceAutoClearInAlphaMode = ((0, pr.j)(this, Ar), (0, pr.j)(this, dr, !1)), this.alphaConstants = ((0, pr.j)(this, Ir), (0, pr.j)(this, Xr, void 0)), this.animations = ((0, pr.j)(this, Mr), []), this.enablePixelPerfectMode = (0, pr.j)(this, hr, !1), this.forceFullscreenViewport = ((0, pr.j)(this, mr), (0, pr.j)(this, Gr, !0)), this.inspectableCustomProperties = (0, pr.j)(this, Qr), this.scaleMode = (0, pr.j)(this, Vr, 1), this.alwaysForcePOT = ((0, pr.j)(this, zr), (0, pr.j)(this, Ur, !1)), this._samples = ((0, pr.j)(this, rL), (0, pr.j)(this, LL, 1)), this.adaptScaleToCurrentViewport = ((0, pr.j)(this, tL), (0, pr.j)(this, pL, !1)), this.doNotSerialize = ((0, pr.j)(this, sL), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new sr.f(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new Cr.n(1, 1), this._texelSize = Cr.n.Zero(), this.onActivateObservable = new Kr.c, this.onSizeChangedObservable = new Kr.c, this.onApplyObservable = new Kr.c, this.onBeforeRenderObservable = new Kr.c, this.onAfterRenderObservable = new Kr.c, this.pM = new Kr.c, er();
-            let lr, fr = 1,
-              ur = null;
-            if (br && !Array.isArray(br)) {
-              const rr = br;
-              br = rr.uniforms ?? null, kr = rr.samplers ?? null, fr = rr.size ?? 1, Rr = rr.camera ?? null, Nr = rr.samplingMode ?? 1, yr = rr.engine, Br = rr.reusable, ar = Array.isArray(rr.defines) ? rr.defines.join("\n") : rr.defines ?? null, Zr = rr.textureType ?? 0, vr = rr.vertexUrl ?? "postprocess", wr = rr.indexParameters, xr = rr.blockCompilation ?? !1, jr = rr.textureFormat ?? 5, gr = rr.shaderLanguage ?? 0, ur = rr.uniformBuffers ?? null, cr = rr.extraInitializations, lr = rr.effectWrapper
-            } else Sr && (fr = "number" === typeof Sr ? Sr : {
-              width: Sr.width,
-              height: Sr.height
-            });
-            if (this._useExistingThinPostProcess = !!lr, this._effectWrapper = lr ?? new qr.g({
-                name: Lr,
-                useShaderStore: !0,
-                useAsPostProcess: !0,
-                fragmentShader: tr,
-                engine: yr || Rr?.rM().zB(),
-                uniforms: br,
-                samplers: kr,
-                uniformBuffers: ur,
-                defines: ar,
-                vertexUrl: vr,
-                indexParameters: wr,
-                blockCompilation: !0,
-                shaderLanguage: gr,
-                extraInitializations: void 0
-              }), this.name = Lr, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != Rr ? (this.Trr = Rr, this._scene = Rr.rM(), Rr.attachPostProcess(this), this._engine = this._scene.zB(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : yr && (this._engine = yr, this._engine.postProcesses.push(this)), this._options = fr, this.renderTargetSamplingMode = Nr || 1, this._reusable = Br || !1, this._textureType = Zr, this._textureFormat = jr, this._shaderLanguage = gr || 0, this._samplers = kr || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = tr, this._vertexUrl = vr, this._parameters = br || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = ur || [], this._indexParameters = wr, !this._useExistingThinPostProcess) {
-              this._webGPUReady = 1 === this._shaderLanguage;
-              const Lr = [];
-              this._gatherImports(this._engine.isWebGPU && !rr.ForceGLSL, Lr), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(xr, ar, cr, Lr)
-            }
-          }
-          _gatherImports() {
-            let rr = arguments.length > 1 ? arguments[1] : void 0;
-            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? rr.push(Promise.all([tr.e(697).then((() => tr(65627)))])) : rr.push(Promise.all([tr.e(687).then((() => tr(65512)))]))
-          }
-          getClassName() {
-            return "PostProcess"
-          }
-          zB() {
-            return this._engine
-          }
-          getEffect() {
-            return this._effectWrapper.drawWrapper.effect
-          }
-          shareOutputWith(rr) {
-            return this._disposeTextures(), this._shareOutputWithPostProcess = rr, this
-          }
-          useOwnOutput() {
-            0 == this._textures.length && (this._textures = new sr.f(2)), this._shareOutputWithPostProcess = null
-          }
-          updateEffect() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              pr = arguments.length > 3 ? arguments[3] : void 0,
-              sr = arguments.length > 4 ? arguments[4] : void 0,
-              Kr = arguments.length > 5 ? arguments[5] : void 0,
-              Cr = arguments.length > 6 ? arguments[6] : void 0,
-              br = arguments.length > 7 ? arguments[7] : void 0;
-            this._effectWrapper.updateEffect(rr, Lr, tr, pr, sr, Kr, Cr, br), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
-          }
-          isReusable() {
-            return this._reusable
-          }
-          markTextureDirty() {
-            this.width = -1
-          }
-          _createRenderTargetTexture(rr, Lr) {
-            let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            for (let sr = 0; sr < this._textureCache.length; sr++)
-              if (this._textureCache[sr].texture.width === rr.width && this._textureCache[sr].texture.height === rr.height && this._textureCache[sr].postProcessChannel === tr && this._textureCache[sr].texture._generateDepthBuffer === Lr.generateDepthBuffer && this._textureCache[sr].texture.samples === Lr.samples) return this._textureCache[sr].texture;
-            const pr = this._engine.createRenderTargetTexture(rr, Lr);
-            return this._textureCache.push({
-              texture: pr,
-              postProcessChannel: tr,
-              lastUsedRenderId: -1
-            }), pr
-          }
-          _flushTextureCache() {
-            const rr = this._renderId;
-            for (let Lr = this._textureCache.length - 1; Lr >= 0; Lr--)
-              if (rr - this._textureCache[Lr].lastUsedRenderId > 100) {
-                let rr = !1;
-                for (let tr = 0; tr < this._textures.length; tr++)
-                  if (this._textures.data[tr] === this._textureCache[Lr].texture) {
-                    rr = !0;
-                    break
-                  } rr || (this._textureCache[Lr].texture.dispose(), this._textureCache.splice(Lr, 1))
+          DU = kU + 1
+        }
+      }
+      replace(UU, oU, yU) {
+        if ([UU, oU] = aU(this, UU, oU), yU.lines < this.lines)
+          for (let qU = 0, RU = 0; qU < this.children.length; qU++) {
+            let DU = this.children[qU],
+              VU = RU + DU.length;
+            if (UU >= RU && oU <= VU) {
+              let kU = DU.replace(UU - RU, oU - RU, yU),
+                MU = this.lines - DU.lines + kU.lines;
+              if (kU.lines < MU >> 4 && kU.lines > MU >> 6) {
+                let RU = this.children.slice();
+                return RU[qU] = kU, new wU(RU, this.length - (oU - UU) + yU.length)
               }
+              return super.replace(RU, VU, kU)
+            }
+            RU = VU + 1
           }
-          resize(rr, Lr) {
-            let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              pr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              sr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-            this._textures.length > 0 && this._textures.reset(), this.width = rr, this.height = Lr;
-            let Kr = null;
-            if (tr)
-              for (let kr = 0; kr < tr._postProcesses.length; kr++)
-                if (null !== tr._postProcesses[kr]) {
-                  Kr = tr._postProcesses[kr];
-                  break
-                } const Cr = {
-                width: this.width,
-                height: this.height
-              },
-              br = {
-                generateMipMaps: pr,
-                generateDepthBuffer: sr || Kr === this,
-                generateStencilBuffer: (sr || Kr === this) && this._engine.isStencilEnable,
-                samplingMode: this.renderTargetSamplingMode,
-                type: this._textureType,
-                format: this._textureFormat,
-                samples: this._samples,
-                label: "PostProcessRTT-" + this.name
-              };
-            this._textures.push(this._createRenderTargetTexture(Cr, br, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(Cr, br, 1)), this._texelSize.jtr(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
+        return super.replace(UU, oU, yU)
+      }
+      sliceString(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [UU, oU] = aU(this, UU, oU);
+        let qU = "";
+        for (let RU = 0, DU = 0; RU < this.children.length && DU <= oU; RU++) {
+          let VU = this.children[RU],
+            kU = DU + VU.length;
+          DU > UU && RU && (qU += yU), UU < kU && oU > DU && (qU += VU.sliceString(UU - DU, oU - DU, yU)), DU = kU + 1
+        }
+        return qU
+      }
+      flatten(UU) {
+        for (let oU of this.children) oU.flatten(UU)
+      }
+      scanIdentical(UU, oU) {
+        if (!(UU instanceof wU)) return 0;
+        let yU = 0,
+          [qU, RU, DU, VU] = oU > 0 ? [0, 0, this.children.length, UU.children.length] : [this.children.length - 1, UU.children.length - 1, -1, -1];
+        for (;; qU += oU, RU += oU) {
+          if (qU == DU || RU == VU) return yU;
+          let kU = this.children[qU],
+            MU = UU.children[RU];
+          if (kU != MU) return yU + kU.scanIdentical(MU, oU);
+          yU += kU.length + 1
+        }
+      }
+      static from(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU.reduce(((UU, oU) => UU + oU.length + 1), -1),
+          yU = 0;
+        for (let hU of UU) yU += hU.lines;
+        if (yU < 32) {
+          let yU = [];
+          for (let oU of UU) oU.flatten(yU);
+          return new CU(yU, oU)
+        }
+        let qU = Math.max(32, yU >> 5),
+          RU = qU << 1,
+          DU = qU >> 1,
+          VU = [],
+          kU = 0,
+          MU = -1,
+          ZU = [];
+
+        function nU(UU) {
+          let oU;
+          if (UU.lines > RU && UU instanceof wU)
+            for (let yU of UU.children) nU(yU);
+          else UU.lines > DU && (kU > DU || !kU) ? (TU(), VU.push(UU)) : UU instanceof CU && kU && (oU = ZU[ZU.length - 1]) instanceof CU && UU.lines + oU.lines <= 32 ? (kU += UU.lines, MU += UU.length + 1, ZU[ZU.length - 1] = new CU(oU.text.concat(UU.text), oU.length + 1 + UU.length)) : (kU + UU.lines > qU && TU(), kU += UU.lines, MU += UU.length + 1, ZU.push(UU))
+        }
+
+        function TU() {
+          0 != kU && (VU.push(1 == ZU.length ? ZU[0] : wU.from(ZU, MU)), MU = -1, kU = ZU.length = 0)
+        }
+        for (let hU of UU) nU(hU);
+        return TU(), 1 == VU.length ? VU[0] : new wU(VU, oU)
+      }
+    }
+
+    function KU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let RU = 0, DU = 0, VU = !0; DU < UU.length && RU <= qU; DU++) {
+        let kU = UU[DU],
+          MU = RU + kU.length;
+        MU >= yU && (MU > qU && (kU = kU.slice(0, qU - RU)), RU < yU && (kU = kU.slice(yU - RU)), VU ? (oU[oU.length - 1] += kU, VU = !1) : oU.push(kU)), RU = MU + 1
+      }
+      return oU
+    }
+
+    function FU(UU, oU, yU) {
+      return KU(UU, [""], oU, yU)
+    }
+    mU.empty = new CU([""], 0);
+    class eU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = oU, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [UU], this.offsets = [oU > 0 ? 1 : (UU instanceof CU ? UU.text.length : UU.children.length) << 1]
+      }
+      nextInner(UU, oU) {
+        for (this.done = this.lineBreak = !1;;) {
+          let yU = this.nodes.length - 1,
+            qU = this.nodes[yU],
+            RU = this.offsets[yU],
+            DU = RU >> 1,
+            VU = qU instanceof CU ? qU.text.length : qU.children.length;
+          if (DU == (oU > 0 ? VU : 0)) {
+            if (0 == yU) return this.done = !0, this.value = "", this;
+            oU > 0 && this.offsets[yU - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & RU) == (oU > 0 ? 0 : 1)) {
+            if (this.offsets[yU] += oU, 0 == UU) return this.lineBreak = !0, this.value = "\n", this;
+            UU--
+          } else if (qU instanceof CU) {
+            let RU = qU.text[DU + (oU < 0 ? -1 : 0)];
+            if (this.offsets[yU] += oU, RU.length > Math.max(0, UU)) return this.value = 0 == UU ? RU : oU > 0 ? RU.slice(UU) : RU.slice(0, RU.length - UU), this;
+            UU -= RU.length
+          } else {
+            let RU = qU.children[DU + (oU < 0 ? -1 : 0)];
+            UU > RU.length ? (UU -= RU.length, this.offsets[yU] += oU) : (oU < 0 && this.offsets[yU]--, this.nodes.push(RU), this.offsets.push(oU > 0 ? 1 : (RU instanceof CU ? RU.text.length : RU.children.length) << 1))
           }
-          _getTarget() {
-            let rr;
-            if (this._shareOutputWithPostProcess) rr = this._shareOutputWithPostProcess.inputTexture;
-            else if (this._forcedOutputTexture) rr = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
+        }
+      }
+      next() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return UU < 0 && (this.nextInner(-UU, -this.dir), UU = this.value.length), this.nextInner(UU, this.dir)
+      }
+    }
+    class lU {
+      constructor(UU, oU, yU) {
+        this.value = "", this.done = !1, this.cursor = new eU(UU, oU > yU ? -1 : 1), this.pos = oU > yU ? UU.length : 0, this.from = Math.min(oU, yU), this.to = Math.max(oU, yU)
+      }
+      nextInner(UU, oU) {
+        if (oU < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        UU += Math.max(0, oU < 0 ? this.pos - this.to : this.from - this.pos);
+        let yU = oU < 0 ? this.pos - this.from : this.to - this.pos;
+        UU > yU && (UU = yU), yU -= UU;
+        let {
+          value: qU
+        } = this.cursor.next(UU);
+        return this.pos += (qU.length + UU) * oU, this.value = qU.length <= yU ? qU : oU < 0 ? qU.slice(qU.length - yU) : qU.slice(0, yU), this.done = !this.value, this
+      }
+      next() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return UU < 0 ? UU = Math.max(UU, this.from - this.pos) : UU > 0 && (UU = Math.min(UU, this.to - this.pos)), this.nextInner(UU, this.cursor.dir)
+      }
+      get lineBreak() {
+        return this.cursor.lineBreak && "" != this.value
+      }
+    }
+    class sU {
+      constructor(UU) {
+        this.inner = UU, this.afterBreak = !0, this.value = "", this.done = !1
+      }
+      next() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          {
+            done: oU,
+            lineBreak: yU,
+            value: qU
+          } = this.inner.next(UU);
+        return oU && this.afterBreak ? (this.value = "", this.afterBreak = !1) : oU ? (this.done = !0, this.value = "") : yU ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = qU, this.afterBreak = !1), this
+      }
+      get lineBreak() {
+        return !1
+      }
+    }
+    "undefined" != typeof Symbol && (mU.prototype[Symbol.iterator] = function() {
+      return this.iter()
+    }, eU.prototype[Symbol.iterator] = lU.prototype[Symbol.iterator] = sU.prototype[Symbol.iterator] = function() {
+      return this
+    });
+    class rU {
+      constructor(UU, oU, yU, qU) {
+        this.from = UU, this.to = oU, this.number = yU, this.text = qU
+      }
+      get length() {
+        return this.to - this.from
+      }
+    }
+
+    function aU(UU, oU, yU) {
+      return [oU = Math.max(0, Math.min(UU.length, oU)), Math.max(oU, Math.min(UU.length, yU))]
+    }
+
+    function OU(UU, oU) {
+      return MU(UU, oU, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    }
+
+    function JU(UU, oU) {
+      let yU = UU.charCodeAt(oU);
+      if (!((qU = yU) >= 55296 && qU < 56320) || oU + 1 == UU.length) return yU;
+      var qU;
+      let RU = UU.charCodeAt(oU + 1);
+      return function(UU) {
+        return UU >= 56320 && UU < 57344
+      }(RU) ? RU - 56320 + (yU - 55296 << 10) + 65536 : yU
+    }
+
+    function GU(UU) {
+      return UU <= 65535 ? String.fromCharCode(UU) : (UU -= 65536, String.fromCharCode(55296 + (UU >> 10), 56320 + (1023 & UU)))
+    }
+
+    function YU(UU) {
+      return UU < 65536 ? 1 : 2
+    }
+    const QU = /\r\n?|\n/;
+    var AU = function(UU) {
+      return UU[UU.Simple = 0] = "Simple", UU[UU.TrackDel = 1] = "TrackDel", UU[UU.TrackBefore = 2] = "TrackBefore", UU[UU.TrackAfter = 3] = "TrackAfter", UU
+    }(AU || (AU = {}));
+    class HU {
+      constructor(UU) {
+        this.sections = UU
+      }
+      get length() {
+        let UU = 0;
+        for (let oU = 0; oU < this.sections.length; oU += 2) UU += this.sections[oU];
+        return UU
+      }
+      get newLength() {
+        let UU = 0;
+        for (let oU = 0; oU < this.sections.length; oU += 2) {
+          let yU = this.sections[oU + 1];
+          UU += yU < 0 ? this.sections[oU] : yU
+        }
+        return UU
+      }
+      get empty() {
+        return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
+      }
+      iterGaps(UU) {
+        for (let oU = 0, yU = 0, qU = 0; oU < this.sections.length;) {
+          let RU = this.sections[oU++],
+            DU = this.sections[oU++];
+          DU < 0 ? (UU(yU, qU, RU), qU += RU) : qU += DU, yU += RU
+        }
+      }
+      iterChangedRanges(UU) {
+        zU(this, UU, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      }
+      get invertedDesc() {
+        let UU = [];
+        for (let oU = 0; oU < this.sections.length;) {
+          let yU = this.sections[oU++],
+            qU = this.sections[oU++];
+          qU < 0 ? UU.push(yU, qU) : UU.push(qU, yU)
+        }
+        return new HU(UU)
+      }
+      composeDesc(UU) {
+        return this.empty ? UU : UU.empty ? this : tU(this, UU)
+      }
+      mapDesc(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return UU.empty ? this : vU(this, UU, oU)
+      }
+      mapPos(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AU.Simple,
+          qU = 0,
+          RU = 0;
+        for (let DU = 0; DU < this.sections.length;) {
+          let VU = this.sections[DU++],
+            kU = this.sections[DU++],
+            MU = qU + VU;
+          if (kU < 0) {
+            if (MU > UU) return RU + (UU - qU);
+            RU += VU
+          } else {
+            if (yU != AU.Simple && MU >= UU && (yU == AU.TrackDel && qU < UU && MU > UU || yU == AU.TrackBefore && qU < UU || yU == AU.TrackAfter && MU > UU)) return null;
+            if (MU > UU || MU == UU && oU < 0 && !VU) return UU == qU || oU < 0 ? RU : RU + kU;
+            RU += kU
+          }
+          qU = MU
+        }
+        if (UU > qU) throw new RangeError(`Position ${UU} is out of range for changeset of length ${qU}`);
+        return RU
+      }
+      touchesRange(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
+        for (let yU = 0, qU = 0; yU < this.sections.length && qU <= oU;) {
+          let RU = qU + this.sections[yU++];
+          if (this.sections[yU++] >= 0 && qU <= oU && RU >= UU) return !(qU < UU && RU > oU) || "cover";
+          qU = RU
+        }
+        return !1
+      }
+      toString() {
+        let UU = "";
+        for (let oU = 0; oU < this.sections.length;) {
+          let yU = this.sections[oU++],
+            qU = this.sections[oU++];
+          UU += (UU ? " " : "") + yU + (qU >= 0 ? ":" + qU : "")
+        }
+        return UU
+      }
+      toJSON() {
+        return this.sections
+      }
+      static fromJSON(UU) {
+        if (!Array.isArray(UU) || UU.length % 2 || UU.some((UU => "number" != typeof UU))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new HU(UU)
+      }
+      static create(UU) {
+        return new HU(UU)
+      }
+    }
+    class bU extends HU {
+      constructor(UU, oU) {
+        super(UU), this.inserted = oU
+      }
+      apply(UU) {
+        if (this.length != UU.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return zU(this, ((oU, yU, qU, RU, DU) => UU = UU.replace(qU, qU + (yU - oU), DU)), !1), UU
+      }
+      mapDesc(UU) {
+        return vU(this, UU, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      }
+      invert(UU) {
+        let oU = this.sections.slice(),
+          yU = [];
+        for (let qU = 0, RU = 0; qU < oU.length; qU += 2) {
+          let DU = oU[qU],
+            VU = oU[qU + 1];
+          if (VU >= 0) {
+            oU[qU] = VU, oU[qU + 1] = DU;
+            let kU = qU >> 1;
+            for (; yU.length < kU;) yU.push(mU.empty);
+            yU.push(DU ? UU.slice(RU, RU + DU) : mU.empty)
+          }
+          RU += DU
+        }
+        return new bU(oU, yU)
+      }
+      compose(UU) {
+        return this.empty ? UU : UU.empty ? this : tU(this, UU, !0)
+      }
+      map(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return UU.empty ? this : vU(this, UU, oU, !0)
+      }
+      iterChanges(UU) {
+        zU(this, UU, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      }
+      get desc() {
+        return HU.create(this.sections)
+      }
+      filter(UU) {
+        let oU = [],
+          yU = [],
+          qU = [],
+          RU = new gU(this);
+        UU: for (let DU = 0, VU = 0;;) {
+          let kU = DU == UU.length ? 1e9 : UU[DU++];
+          for (; VU < kU || VU == kU && 0 == RU.len;) {
+            if (RU.done) break UU;
+            let UU = Math.min(RU.len, kU - VU);
+            xU(qU, UU, -1);
+            let DU = -1 == RU.ins ? -1 : 0 == RU.off ? RU.ins : 0;
+            xU(oU, UU, DU), DU > 0 && NU(yU, oU, RU.text), RU.forward(UU), VU += UU
+          }
+          let MU = UU[DU++];
+          for (; VU < MU;) {
+            if (RU.done) break UU;
+            let UU = Math.min(RU.len, MU - VU);
+            xU(oU, UU, -1), xU(qU, UU, -1 == RU.ins ? -1 : 0 == RU.off ? RU.ins : 0), RU.forward(UU), VU += UU
+          }
+        }
+        return {
+          changes: new bU(oU, yU),
+          filtered: HU.create(qU)
+        }
+      }
+      toJSON() {
+        let UU = [];
+        for (let oU = 0; oU < this.sections.length; oU += 2) {
+          let yU = this.sections[oU],
+            qU = this.sections[oU + 1];
+          qU < 0 ? UU.push(yU) : 0 == qU ? UU.push([yU]) : UU.push([yU].concat(this.inserted[oU >> 1].toJSON()))
+        }
+        return UU
+      }
+      static of (UU, oU, yU) {
+        let qU = [],
+          RU = [],
+          DU = 0,
+          VU = null;
+
+        function kU() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !qU.length) return;
+          DU < oU && xU(qU, oU - DU, -1);
+          let UU = new bU(qU, RU);
+          VU = VU ? VU.compose(UU.map(VU)) : UU, qU = [], RU = [], DU = 0
+        }
+        return function UU(MU) {
+          if (Array.isArray(MU))
+            for (let oU of MU) UU(oU);
+          else if (MU instanceof bU) {
+            if (MU.length != oU) throw new RangeError(`Mismatched change set length (got ${MU.length}, expected ${oU})`);
+            kU(), VU = VU ? VU.compose(MU.map(VU)) : MU
+          } else {
+            let {
+              from: UU,
+              to: VU = UU,
+              insert: ZU
+            } = MU;
+            if (UU > VU || UU < 0 || VU > oU) throw new RangeError(`Invalid change range ${UU} to ${VU} (in doc of length ${oU})`);
+            let nU = ZU ? "string" == typeof ZU ? mU.of(ZU.split(yU || QU)) : ZU : mU.empty,
+              TU = nU.length;
+            if (UU == VU && 0 == TU) return;
+            UU < DU && kU(), UU > DU && xU(qU, UU - DU, -1), xU(qU, VU - UU, TU), NU(RU, qU, nU), DU = VU
+          }
+        }(UU), kU(!VU), VU
+      }
+      static empty(UU) {
+        return new bU(UU ? [UU, -1] : [], [])
+      }
+      static fromJSON(UU) {
+        if (!Array.isArray(UU)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let oU = [],
+          yU = [];
+        for (let qU = 0; qU < UU.length; qU++) {
+          let RU = UU[qU];
+          if ("number" == typeof RU) oU.push(RU, -1);
+          else {
+            if (!Array.isArray(RU) || "number" != typeof RU[0] || RU.some(((UU, oU) => oU && "string" != typeof UU))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == RU.length) oU.push(RU[0], 0);
             else {
-              let Lr;
-              rr = this.inputTexture;
-              for (let tr = 0; tr < this._textureCache.length; tr++)
-                if (this._textureCache[tr].texture === rr) {
-                  Lr = this._textureCache[tr];
-                  break
-                } Lr && (Lr.lastUsedRenderId = this._renderId)
-            }
-            return rr
-          }
-          activate(rr) {
-            let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              tr = arguments.length > 2 ? arguments[2] : void 0;
-            const pr = null === rr || void 0 !== rr.cameraRigMode ? rr || this.Trr : null,
-              sr = pr?.rM() ?? rr,
-              Kr = sr.zB(),
-              Cr = Kr.getCaps().maxTextureSize,
-              br = (Lr ? Lr.width : this._engine.getRenderWidth(!0)) * this._options | 0,
-              kr = (Lr ? Lr.height : this._engine.getRenderHeight(!0)) * this._options | 0;
-            let Sr = this._options.width || br,
-              Rr = this._options.height || kr;
-            const Nr = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
-            let qr = null;
-            if (!this._shareOutputWithPostProcess && !this._forcedOutputTexture) {
-              if (this.adaptScaleToCurrentViewport) {
-                const rr = Kr.currentViewport;
-                rr && (Sr *= rr.width, Rr *= rr.height)
-              }(Nr || this.alwaysForcePOT) && (this._options.width || (Sr = Kr.needPOTTextures ? (0, yr.d)(Sr, Cr, this.scaleMode) : Sr), this._options.height || (Rr = Kr.needPOTTextures ? (0, yr.d)(Rr, Cr, this.scaleMode) : Rr)), this.width === Sr && this.height === Rr && (qr = this._getTarget()) || this.resize(Sr, Rr, pr, Nr, tr), this._textures.forEach((rr => {
-                rr.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(rr, this.samples)
-              })), this._flushTextureCache(), this._renderId++
-            }
-            return qr || (qr = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.jtr(br / Sr, kr / Rr), this._engine.bindFramebuffer(qr, 0, br, kr, this.forceFullscreenViewport)) : (this._scaleRatio.jtr(1, 1), this._engine.bindFramebuffer(qr, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(pr), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : sr.clearColor, sr._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), qr
-          }
-          get isSupported() {
-            return this._effectWrapper.drawWrapper.effect.isSupported
-          }
-          get aspectRatio() {
-            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.aspectRatio : this._forcedOutputTexture ? this._forcedOutputTexture.width / this._forcedOutputTexture.height : this.width / this.height
-          }
-          isReady() {
-            return this._effectWrapper.isReady()
-          }
-          apply() {
-            if (!this._effectWrapper.isReady()) return null;
-            let rr;
-            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.zB().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), rr = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", rr?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
-          }
-          _disposeTextures() {
-            this._shareOutputWithPostProcess || this._forcedOutputTexture ? this._disposeTextureCache() : (this._disposeTextureCache(), this._textures.dispose())
-          }
-          _disposeTextureCache() {
-            for (let rr = this._textureCache.length - 1; rr >= 0; rr--) this._textureCache[rr].texture.dispose();
-            this._textureCache.length = 0
-          }
-          setPrePassRenderer(rr) {
-            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = rr.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
-          }
-          dispose(rr) {
-            let Lr;
-            if (rr = rr || this.Trr, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (Lr = this._parentContainer.postProcesses.indexOf(this), Lr > -1 && this._parentContainer.postProcesses.splice(Lr, 1), this._parentContainer = null), Lr = this._engine.postProcesses.indexOf(this), -1 !== Lr && this._engine.postProcesses.splice(Lr, 1), this.pM.notifyObservers(), rr) {
-              if (rr.detachPostProcess(this), Lr = rr._postProcesses.indexOf(this), 0 === Lr && rr._postProcesses.length > 0) {
-                const rr = this.Trr._getFirstPostProcess();
-                rr && rr.markTextureDirty()
-              }
-              this.onActivateObservable.clear(), this.onAfterRenderObservable.clear(), this.onApplyObservable.clear(), this.onBeforeRenderObservable.clear(), this.onSizeChangedObservable.clear(), this.onEffectCreatedObservable.clear()
+              for (; yU.length < qU;) yU.push(mU.empty);
+              yU[qU] = mU.of(RU.slice(1)), oU.push(RU[0], yU[qU].length)
             }
           }
-          serialize() {
-            const rr = Sr.e.Serialize(this),
-              Lr = this.getCamera() || this._scene && this._scene.activeCamera;
-            return rr.customType = "BABYLON." + this.getClassName(), rr.cameraId = Lr ? Lr.id : null, rr.reusable = this._reusable, rr.textureType = this._textureType, rr.fragmentUrl = this._fragmentUrl, rr.parameters = this._parameters, rr.samplers = this._samplers, rr.uniformBuffers = this._uniformBuffers, rr.options = this._options, rr.defines = this._postProcessDefines, rr.textureFormat = this._textureFormat, rr.vertexUrl = this._vertexUrl, rr.indexParameters = this._indexParameters, rr
-          }
-          clone() {
-            const Lr = this.serialize();
-            Lr._engine = this._engine, Lr.cameraId = null;
-            const tr = rr.Parse(Lr, this._scene, "");
-            return tr ? (tr.onActivateObservable = this.onActivateObservable.clone(), tr.onSizeChangedObservable = this.onSizeChangedObservable.clone(), tr.onApplyObservable = this.onApplyObservable.clone(), tr.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), tr.onAfterRenderObservable = this.onAfterRenderObservable.clone(), tr._prePassEffectConfiguration = this._prePassEffectConfiguration, tr) : null
-          }
-          static Parse(rr, Lr, tr) {
-            const pr = (0, Rr.d)(rr.customType);
-            if (!pr || !pr._Parse) return null;
-            const sr = Lr ? Lr.getCameraById(rr.cameraId) : null;
-            return pr._Parse(rr, sr, Lr, tr)
-          }
-          static _Parse(Lr, tr, pr, sr) {
-            return Sr.e.Parse((() => new rr(Lr.name, Lr.fragmentUrl, Lr.parameters, Lr.samplers, Lr.options, tr, Lr.renderTargetSamplingMode, Lr._engine, Lr.reusable, Lr.defines, Lr.textureType, Lr.vertexUrl, Lr.indexParameters, !1, Lr.textureFormat)), Lr, pr, sr)
-          }
-        }, (() => {
-          const tr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          Lr = [(0, kr.T)()], br = [(0, kr.T)()], Nr = [(0, kr.T)()], Br = [(0, kr.T)()], ar = [(0, kr.T)()], Zr = [(0, kr.r)()], vr = [(0, kr.T)()], wr = [(0, kr.T)()], xr = [(0, kr.T)()], jr = [(0, kr.T)()], gr = [(0, kr.T)()], cr = [(0, kr.T)()], lr = [(0, kr.T)()], fr = [(0, kr.T)()], ur = [(0, kr.T)("samples")], Hr = [(0, kr.T)()], (0, pr.h)(rr, null, br, {
-            kind: "getter",
-            name: "name",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "name" in rr,
-              get: rr => rr.name
-            },
-            metadata: tr
-          }, null, Er), (0, pr.h)(rr, null, xr, {
-            kind: "getter",
-            name: "alphaMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "alphaMode" in rr,
-              get: rr => rr.alphaMode
-            },
-            metadata: tr
-          }, null, Er), (0, pr.h)(null, null, Lr, {
-            kind: "field",
-            name: "uniqueId",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "uniqueId" in rr,
-              get: rr => rr.uniqueId,
-              set: (rr, Lr) => {
-                rr.uniqueId = Lr
-              }
-            },
-            metadata: tr
-          }, Yr, Fr), (0, pr.h)(null, null, Nr, {
-            kind: "field",
-            name: "width",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "width" in rr,
-              get: rr => rr.width,
-              set: (rr, Lr) => {
-                rr.width = Lr
-              }
-            },
-            metadata: tr
-          }, ir, nr), (0, pr.h)(null, null, Br, {
-            kind: "field",
-            name: "height",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "height" in rr,
-              get: rr => rr.height,
-              set: (rr, Lr) => {
-                rr.height = Lr
-              }
-            },
-            metadata: tr
-          }, Dr, Tr), (0, pr.h)(null, null, ar, {
-            kind: "field",
-            name: "renderTargetSamplingMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "renderTargetSamplingMode" in rr,
-              get: rr => rr.renderTargetSamplingMode,
-              set: (rr, Lr) => {
-                rr.renderTargetSamplingMode = Lr
-              }
-            },
-            metadata: tr
-          }, Jr, Wr), (0, pr.h)(null, null, Zr, {
-            kind: "field",
-            name: "clearColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "clearColor" in rr,
-              get: rr => rr.clearColor,
-              set: (rr, Lr) => {
-                rr.clearColor = Lr
-              }
-            },
-            metadata: tr
-          }, Pr, or), (0, pr.h)(null, null, vr, {
-            kind: "field",
-            name: "autoClear",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "autoClear" in rr,
-              get: rr => rr.autoClear,
-              set: (rr, Lr) => {
-                rr.autoClear = Lr
-              }
-            },
-            metadata: tr
-          }, Or, Ar), (0, pr.h)(null, null, wr, {
-            kind: "field",
-            name: "forceAutoClearInAlphaMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "forceAutoClearInAlphaMode" in rr,
-              get: rr => rr.forceAutoClearInAlphaMode,
-              set: (rr, Lr) => {
-                rr.forceAutoClearInAlphaMode = Lr
-              }
-            },
-            metadata: tr
-          }, dr, Ir), (0, pr.h)(null, null, jr, {
-            kind: "field",
-            name: "alphaConstants",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "alphaConstants" in rr,
-              get: rr => rr.alphaConstants,
-              set: (rr, Lr) => {
-                rr.alphaConstants = Lr
-              }
-            },
-            metadata: tr
-          }, Xr, Mr), (0, pr.h)(null, null, gr, {
-            kind: "field",
-            name: "enablePixelPerfectMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "enablePixelPerfectMode" in rr,
-              get: rr => rr.enablePixelPerfectMode,
-              set: (rr, Lr) => {
-                rr.enablePixelPerfectMode = Lr
-              }
-            },
-            metadata: tr
-          }, hr, mr), (0, pr.h)(null, null, cr, {
-            kind: "field",
-            name: "forceFullscreenViewport",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "forceFullscreenViewport" in rr,
-              get: rr => rr.forceFullscreenViewport,
-              set: (rr, Lr) => {
-                rr.forceFullscreenViewport = Lr
-              }
-            },
-            metadata: tr
-          }, Gr, Qr), (0, pr.h)(null, null, lr, {
-            kind: "field",
-            name: "scaleMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "scaleMode" in rr,
-              get: rr => rr.scaleMode,
-              set: (rr, Lr) => {
-                rr.scaleMode = Lr
-              }
-            },
-            metadata: tr
-          }, Vr, zr), (0, pr.h)(null, null, fr, {
-            kind: "field",
-            name: "alwaysForcePOT",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "alwaysForcePOT" in rr,
-              get: rr => rr.alwaysForcePOT,
-              set: (rr, Lr) => {
-                rr.alwaysForcePOT = Lr
-              }
-            },
-            metadata: tr
-          }, Ur, rL), (0, pr.h)(null, null, ur, {
-            kind: "field",
-            name: "_samples",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "_samples" in rr,
-              get: rr => rr._samples,
-              set: (rr, Lr) => {
-                rr._samples = Lr
-              }
-            },
-            metadata: tr
-          }, LL, tL), (0, pr.h)(null, null, Hr, {
-            kind: "field",
-            name: "adaptScaleToCurrentViewport",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "adaptScaleToCurrentViewport" in rr,
-              get: rr => rr.adaptScaleToCurrentViewport,
-              set: (rr, Lr) => {
-                rr.adaptScaleToCurrentViewport = Lr
-              }
-            },
-            metadata: tr
-          }, pL, sL), tr && Object.defineProperty(rr, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: tr
-          })
-        })(), rr
-      })(),
-      ar = !1;
+        }
+        return new bU(oU, yU)
+      }
+      static createSet(UU, oU) {
+        return new bU(UU, oU)
+      }
+    }
 
-    function er() {
-      ar || (ar = !0, Nr.e.prototype.setTextureFromPostProcess = function(rr, Lr, tr) {
-        let pr = null;
-        Lr && (Lr._forcedOutputTexture ? pr = Lr._forcedOutputTexture : Lr._textures.data[Lr._currentRenderTextureInd] && (pr = Lr._textures.data[Lr._currentRenderTextureInd])), this._bindTexture(rr, pr?.texture ?? null, tr)
-      }, Nr.e.prototype.setTextureFromPostProcessOutput = function(rr, Lr, tr) {
-        this._bindTexture(rr, Lr?._outputTexture?.texture ?? null, tr)
-      }, br.b.prototype.setTextureFromPostProcess = function(rr, Lr) {
-        this._engine.setTextureFromPostProcess(this._samplers[rr], Lr, rr)
-      }, br.b.prototype.setTextureFromPostProcessOutput = function(rr, Lr) {
-        this._engine.setTextureFromPostProcessOutput(this._samplers[rr], Lr, rr)
-      }, (0, Rr.h)("BABYLON.PostProcess", Br))
+    function xU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == oU && yU <= 0) return;
+      let RU = UU.length - 2;
+      RU >= 0 && yU <= 0 && yU == UU[RU + 1] ? UU[RU] += oU : RU >= 0 && 0 == oU && 0 == UU[RU] ? UU[RU + 1] += yU : qU ? (UU[RU] += oU, UU[RU + 1] += yU) : UU.push(oU, yU)
     }
-  },
-  55083: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Cr,
-      e: () => Kr
-    });
-    var pr = tr(55062),
-      sr = tr(39303);
-    class Kr extends pr.g {
-      _gatherImports(rr, Lr) {
-        rr ? (this._webGPUReady = !0, Lr.push(Promise.all([tr.e(704).then((() => tr(65675)))]))) : Lr.push(Promise.all([tr.e(705).then((() => tr(65680)))])), super._gatherImports(rr, Lr)
-      }
-      constructor(rr) {
-        let Lr = arguments.length > 2 ? arguments[2] : void 0;
-        const tr = {
-          name: rr,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || sr.c.LastCreatedEngine,
-          useShaderStore: !0,
-          useAsPostProcess: !0,
-          fragmentShader: Kr.FragmentUrl,
-          ...Lr
-        };
-        tr.engine || (tr.engine = sr.c.LastCreatedEngine), super(tr)
+
+    function NU(UU, oU, yU) {
+      if (0 == yU.length) return;
+      let qU = oU.length - 2 >> 1;
+      if (qU < UU.length) UU[UU.length - 1] = UU[UU.length - 1].append(yU);
+      else {
+        for (; UU.length < qU;) UU.push(mU.empty);
+        UU.push(yU)
       }
     }
-    Kr.FragmentUrl = "pass";
-    class Cr extends pr.g {
-      _gatherImports(rr, Lr) {
-        rr ? (this._webGPUReady = !0, Lr.push(Promise.all([tr.e(706).then((() => tr(65683)))]))) : Lr.push(Promise.all([tr.e(707).then((() => tr(65690)))])), super._gatherImports(rr, Lr)
-      }
-      constructor(rr) {
-        super({
-          ...arguments.length > 2 ? arguments[2] : void 0,
-          name: rr,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || sr.c.LastCreatedEngine,
-          useShaderStore: !0,
-          useAsPostProcess: !0,
-          fragmentShader: Cr.FragmentUrl,
-          defines: "#define POSITIVEX"
-        }), this._face = 0
-      }
-      get face() {
-        return this._face
-      }
-      set face(rr) {
-        if (!(rr < 0 || rr > 5)) switch (this._face = rr, this._face) {
-          case 0:
-            this.updateEffect("#define POSITIVEX");
-            break;
-          case 1:
-            this.updateEffect("#define NEGATIVEX");
-            break;
-          case 2:
-            this.updateEffect("#define POSITIVEY");
-            break;
-          case 3:
-            this.updateEffect("#define NEGATIVEY");
-            break;
-          case 4:
-            this.updateEffect("#define POSITIVEZ");
-            break;
-          case 5:
-            this.updateEffect("#define NEGATIVEZ")
+
+    function zU(UU, oU, yU) {
+      let qU = UU.inserted;
+      for (let RU = 0, DU = 0, VU = 0; VU < UU.sections.length;) {
+        let kU = UU.sections[VU++],
+          MU = UU.sections[VU++];
+        if (MU < 0) RU += kU, DU += kU;
+        else {
+          let ZU = RU,
+            nU = DU,
+            TU = mU.empty;
+          for (; ZU += kU, nU += MU, MU && qU && (TU = TU.append(qU[VU - 2 >> 1])), !(yU || VU == UU.sections.length || UU.sections[VU + 1] < 0);) kU = UU.sections[VU++], MU = UU.sections[VU++];
+          oU(RU, ZU, DU, nU, TU), RU = ZU, DU = nU
         }
       }
     }
-    Cr.FragmentUrl = "passCube"
+
+    function vU(UU, oU, yU) {
+      let qU = [],
+        RU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        DU = new gU(UU),
+        VU = new gU(oU),
+        kU = 0;
+      for (let MU = -1;;) {
+        if (++kU > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (DU.done && VU.len || VU.done && DU.len) throw new Error("Mismatched change set lengths");
+        if (-1 == DU.ins && -1 == VU.ins) {
+          let UU = Math.min(DU.len, VU.len);
+          xU(qU, UU, -1), DU.forward(UU), VU.forward(UU)
+        } else if (VU.ins >= 0 && (DU.ins < 0 || MU == DU.i || 0 == DU.off && (VU.len < DU.len || VU.len == DU.len && !yU))) {
+          let UU = VU.len;
+          for (xU(qU, VU.ins, -1); UU;) {
+            if (++kU > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let oU = Math.min(DU.len, UU);
+            DU.ins >= 0 && MU < DU.i && DU.len <= oU && (xU(qU, 0, DU.ins), RU && NU(RU, qU, DU.text), MU = DU.i), DU.forward(oU), UU -= oU
+          }
+          VU.next()
+        } else {
+          if (!(DU.ins >= 0)) {
+            if (DU.done && VU.done) return RU ? bU.createSet(qU, RU) : HU.create(qU);
+            throw new Error("Mismatched change set lengths")
+          } {
+            let UU = 0,
+              oU = DU.len;
+            for (; oU;) {
+              if (++kU > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == VU.ins) {
+                let yU = Math.min(oU, VU.len);
+                UU += yU, oU -= yU, VU.forward(yU)
+              } else {
+                if (!(0 == VU.ins && VU.len < oU)) break;
+                oU -= VU.len, VU.next()
+              }
+            }
+            xU(qU, UU, MU < DU.i ? DU.ins : 0), RU && MU < DU.i && NU(RU, qU, DU.text), MU = DU.i, DU.forward(DU.len - oU)
+          }
+        }
+      }
+    }
+
+    function tU(UU, oU) {
+      let yU = [],
+        qU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        RU = new gU(UU),
+        DU = new gU(oU),
+        VU = 0;
+      for (let kU = !1;;) {
+        if (++VU > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (RU.done && DU.done) return qU ? bU.createSet(yU, qU) : HU.create(yU);
+        if (0 == RU.ins) xU(yU, RU.len, 0, kU), RU.next();
+        else if (0 != DU.len || DU.done) {
+          if (RU.done || DU.done) throw new Error("Mismatched change set lengths");
+          {
+            let UU = Math.min(RU.len2, DU.len),
+              oU = yU.length;
+            if (-1 == RU.ins) {
+              let oU = -1 == DU.ins ? -1 : DU.off ? 0 : DU.ins;
+              xU(yU, UU, oU, kU), qU && oU && NU(qU, yU, DU.text)
+            } else - 1 == DU.ins ? (xU(yU, RU.off ? 0 : RU.len, UU, kU), qU && NU(qU, yU, RU.textBit(UU))) : (xU(yU, RU.off ? 0 : RU.len, DU.off ? 0 : DU.ins, kU), qU && !DU.off && NU(qU, yU, DU.text));
+            kU = (RU.ins > UU || DU.ins >= 0 && DU.len > UU) && (kU || yU.length > oU), RU.forward2(UU), DU.forward(UU)
+          }
+        } else xU(yU, 0, DU.ins, kU), qU && NU(qU, yU, DU.text), DU.next()
+      }
+    }
+    class gU {
+      constructor(UU) {
+        this.set = UU, this.i = 0, this.next()
+      }
+      next() {
+        let {
+          sections: UU
+        } = this.set;
+        this.i < UU.length ? (this.len = UU[this.i++], this.ins = UU[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+      }
+      get done() {
+        return -2 == this.ins
+      }
+      get len2() {
+        return this.ins < 0 ? this.len : this.ins
+      }
+      get text() {
+        let {
+          inserted: UU
+        } = this.set, oU = this.i - 2 >> 1;
+        return oU >= UU.length ? mU.empty : UU[oU]
+      }
+      textBit(UU) {
+        let {
+          inserted: oU
+        } = this.set, yU = this.i - 2 >> 1;
+        return yU >= oU.length && !UU ? mU.empty : oU[yU].slice(this.off, null == UU ? void 0 : this.off + UU)
+      }
+      forward(UU) {
+        UU == this.len ? this.next() : (this.len -= UU, this.off += UU)
+      }
+      forward2(UU) {
+        -1 == this.ins ? this.forward(UU) : UU == this.ins ? this.next() : (this.ins -= UU, this.off += UU)
+      }
+    }
+    class LU {
+      constructor(UU, oU, yU) {
+        this.from = UU, this.to = oU, this.flags = yU
+      }
+      get anchor() {
+        return 32 & this.flags ? this.to : this.from
+      }
+      get head() {
+        return 32 & this.flags ? this.from : this.to
+      }
+      get empty() {
+        return this.from == this.to
+      }
+      get assoc() {
+        return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
+      }
+      get bidiLevel() {
+        let UU = 7 & this.flags;
+        return 7 == UU ? null : UU
+      }
+      get goalColumn() {
+        let UU = this.flags >> 6;
+        return 16777215 == UU ? void 0 : UU
+      }
+      map(UU) {
+        let oU, yU, qU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? oU = yU = UU.mapPos(this.from, qU) : (oU = UU.mapPos(this.from, 1), yU = UU.mapPos(this.to, -1)), oU == this.from && yU == this.to ? this : new LU(oU, yU, this.flags)
+      }
+      extend(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (UU <= this.anchor && oU >= this.anchor) return IU.range(UU, oU, void 0, void 0, yU);
+        let qU = Math.abs(UU - this.anchor) > Math.abs(oU - this.anchor) ? UU : oU;
+        return IU.range(this.anchor, qU, void 0, void 0, yU)
+      }
+      eq(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == UU.anchor && this.head == UU.head && this.goalColumn == UU.goalColumn && (!oU || !this.empty || this.assoc == UU.assoc)
+      }
+      toJSON() {
+        return {
+          anchor: this.anchor,
+          head: this.head
+        }
+      }
+      static fromJSON(UU) {
+        if (!UU || "number" != typeof UU.anchor || "number" != typeof UU.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return IU.range(UU.anchor, UU.head)
+      }
+      static create(UU, oU, yU) {
+        return new LU(UU, oU, yU)
+      }
+    }
+    class IU {
+      constructor(UU, oU) {
+        this.JC = UU, this.mainIndex = oU
+      }
+      map(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return UU.empty ? this : IU.create(this.JC.map((yU => yU.map(UU, oU))), this.mainIndex)
+      }
+      eq(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.JC.length != UU.JC.length || this.mainIndex != UU.mainIndex) return !1;
+        for (let yU = 0; yU < this.JC.length; yU++)
+          if (!this.JC[yU].eq(UU.JC[yU], oU)) return !1;
+        return !0
+      }
+      get main() {
+        return this.JC[this.mainIndex]
+      }
+      asSingle() {
+        return 1 == this.JC.length ? this : new IU([this.main], 0)
+      }
+      addRange(UU) {
+        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return IU.create([UU].concat(this.JC), oU ? 0 : this.mainIndex + 1)
+      }
+      replaceRange(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          yU = this.JC.slice();
+        return yU[oU] = UU, IU.create(yU, this.mainIndex)
+      }
+      toJSON() {
+        return {
+          JC: this.JC.map((UU => UU.toJSON())),
+          main: this.mainIndex
+        }
+      }
+      static fromJSON(UU) {
+        if (!UU || !Array.isArray(UU.JC) || "number" != typeof UU.main || UU.main >= UU.JC.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new IU(UU.JC.map((UU => LU.fromJSON(UU))), UU.main)
+      }
+      static single(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
+        return new IU([IU.range(UU, oU)], 0)
+      }
+      static create(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == UU.length) throw new RangeError("A selection needs at least one range");
+        for (let yU = 0, qU = 0; qU < UU.length; qU++) {
+          let RU = UU[qU];
+          if (RU.empty ? RU.from <= yU : RU.from < yU) return IU.normalized(UU.slice(), oU);
+          yU = RU.to
+        }
+        return new IU(UU, oU)
+      }
+      static cursor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          yU = arguments.length > 2 ? arguments[2] : void 0,
+          qU = arguments.length > 3 ? arguments[3] : void 0;
+        return LU.create(UU, UU, (0 == oU ? 0 : oU < 0 ? 8 : 16) | (null == yU ? 7 : Math.min(6, yU)) | (null !== qU && void 0 !== qU ? qU : 16777215) << 6)
+      }
+      static range(UU, oU, yU, qU, RU) {
+        let DU = (null !== yU && void 0 !== yU ? yU : 16777215) << 6 | (null == qU ? 7 : Math.min(6, qU));
+        return RU || UU == oU || (RU = oU < UU ? 1 : -1), oU < UU ? LU.create(oU, UU, 48 | DU) : LU.create(UU, oU, (RU ? RU < 0 ? 8 : 16 : 0) | DU)
+      }
+      static normalized(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          yU = UU[oU];
+        UU.sort(((UU, oU) => UU.from - oU.from)), oU = UU.indexOf(yU);
+        for (let qU = 1; qU < UU.length; qU++) {
+          let yU = UU[qU],
+            RU = UU[qU - 1];
+          if (yU.empty ? yU.from <= RU.to : yU.from < RU.to) {
+            let DU = RU.from,
+              VU = Math.max(yU.to, RU.to);
+            qU <= oU && oU--, UU.splice(--qU, 2, yU.anchor > yU.head ? IU.range(VU, DU) : IU.range(DU, VU))
+          }
+        }
+        return new IU(UU, oU)
+      }
+    }
+
+    function BU(UU, oU) {
+      for (let yU of UU.JC)
+        if (yU.to > oU) throw new RangeError("Selection points outside of document")
+    }
+    let jU = 0;
+    class SU {
+      constructor(UU, oU, yU, qU, RU) {
+        this.combine = UU, this.compareInput = oU, this.compare = yU, this.isStatic = qU, this.id = jU++, this.default = UU([]), this.extensions = "function" == typeof RU ? RU(this) : RU
+      }
+      get reader() {
+        return this
+      }
+      static define() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new SU(UU.combine || (UU => UU), UU.compareInput || ((UU, oU) => UU === oU), UU.compare || (UU.combine ? (UU, oU) => UU === oU : dU), !!UU.static, UU.enables)
+      }
+      of(UU) {
+        return new uU([], this, 0, UU)
+      }
+      compute(UU, oU) {
+        if (this.isStatic) throw new Error("Can't compute a static facet");
+        return new uU(UU, this, 1, oU)
+      }
+      computeN(UU, oU) {
+        if (this.isStatic) throw new Error("Can't compute a static facet");
+        return new uU(UU, this, 2, oU)
+      }
+      from(UU, oU) {
+        return oU || (oU = UU => UU), this.compute([UU], (yU => oU(yU.field(UU))))
+      }
+    }
+
+    function dU(UU, oU) {
+      return UU == oU || UU.length == oU.length && UU.every(((UU, yU) => UU === oU[yU]))
+    }
+    class uU {
+      constructor(UU, oU, yU, qU) {
+        this.dependencies = UU, this.facet = oU, this.type = yU, this.value = qU, this.id = jU++
+      }
+      dynamicSlot(UU) {
+        var oU;
+        let yU = this.value,
+          qU = this.facet.compareInput,
+          RU = this.id,
+          DU = UU[RU] >> 1,
+          VU = 2 == this.type,
+          kU = !1,
+          MU = !1,
+          ZU = [];
+        for (let nU of this.dependencies) "doc" == nU ? kU = !0 : "selection" == nU ? MU = !0 : 0 == (1 & (null !== (oU = UU[nU.id]) && void 0 !== oU ? oU : 1)) && ZU.push(UU[nU.id]);
+        return {
+          create: UU => (UU.values[DU] = yU(UU), 1),
+          update(UU, oU) {
+            if (kU && oU.docChanged || MU && (oU.docChanged || oU.selection) || EU(UU, ZU)) {
+              let oU = yU(UU);
+              if (VU ? !XU(oU, UU.values[DU], qU) : !qU(oU, UU.values[DU])) return UU.values[DU] = oU, 1
+            }
+            return 0
+          },
+          reconfigure: (UU, oU) => {
+            let kU, MU = oU.config.address[RU];
+            if (null != MU) {
+              let RU = no(oU, MU);
+              if (this.dependencies.every((yU => yU instanceof SU ? oU.facet(yU) === UU.facet(yU) : !(yU instanceof iU) || oU.field(yU, !1) == UU.field(yU, !1))) || (VU ? XU(kU = yU(UU), RU, qU) : qU(kU = yU(UU), RU))) return UU.values[DU] = RU, 0
+            } else kU = yU(UU);
+            return UU.values[DU] = kU, 1
+          }
+        }
+      }
+    }
+
+    function XU(UU, oU, yU) {
+      if (UU.length != oU.length) return !1;
+      for (let qU = 0; qU < UU.length; qU++)
+        if (!yU(UU[qU], oU[qU])) return !1;
+      return !0
+    }
+
+    function EU(UU, oU) {
+      let yU = !1;
+      for (let qU of oU) 1 & Zo(UU, qU) && (yU = !0);
+      return yU
+    }
+
+    function WU(UU, oU, yU) {
+      let qU = yU.map((oU => UU[oU.id])),
+        RU = yU.map((UU => UU.type)),
+        DU = qU.filter((UU => !(1 & UU))),
+        VU = UU[oU.id] >> 1;
+
+      function kU(UU) {
+        let yU = [];
+        for (let oU = 0; oU < qU.length; oU++) {
+          let DU = no(UU, qU[oU]);
+          if (2 == RU[oU])
+            for (let UU of DU) yU.push(UU);
+          else yU.push(DU)
+        }
+        return oU.combine(yU)
+      }
+      return {
+        create(UU) {
+          for (let oU of qU) Zo(UU, oU);
+          return UU.values[VU] = kU(UU), 1
+        },
+        update(UU, yU) {
+          if (!EU(UU, DU)) return 0;
+          let qU = kU(UU);
+          return oU.compare(qU, UU.values[VU]) ? 0 : (UU.values[VU] = qU, 1)
+        },
+        reconfigure(UU, RU) {
+          let DU = EU(UU, qU),
+            MU = RU.config.facets[oU.id],
+            ZU = RU.facet(oU);
+          if (MU && !DU && dU(yU, MU)) return UU.values[VU] = ZU, 0;
+          let nU = kU(UU);
+          return oU.compare(nU, ZU) ? (UU.values[VU] = ZU, 0) : (UU.values[VU] = nU, 1)
+        }
+      }
+    }
+    const cU = SU.define({
+      static: !0
+    });
+    class iU {
+      constructor(UU, oU, yU, qU, RU) {
+        this.id = UU, this.createF = oU, this.updateF = yU, this.compareF = qU, this.spec = RU, this.provides = void 0
+      }
+      static define(UU) {
+        let oU = new iU(jU++, UU.create, UU.update, UU.compare || ((UU, oU) => UU === oU), UU);
+        return UU.provide && (oU.provides = UU.provide(oU)), oU
+      }
+      create(UU) {
+        let oU = UU.facet(cU).find((UU => UU.field == this));
+        return ((null === oU || void 0 === oU ? void 0 : oU.create) || this.createF)(UU)
+      }
+      slot(UU) {
+        let oU = UU[this.id] >> 1;
+        return {
+          create: UU => (UU.values[oU] = this.create(UU), 1),
+          update: (UU, yU) => {
+            let qU = UU.values[oU],
+              RU = this.updateF(qU, yU);
+            return this.compareF(qU, RU) ? 0 : (UU.values[oU] = RU, 1)
+          },
+          reconfigure: (UU, yU) => {
+            let qU, RU = UU.facet(cU),
+              DU = yU.facet(cU);
+            return (qU = RU.find((UU => UU.field == this))) && qU != DU.find((UU => UU.field == this)) ? (UU.values[oU] = qU.create(UU), 1) : null != yU.config.address[this.id] ? (UU.values[oU] = yU.field(this), 0) : (UU.values[oU] = this.create(UU), 1)
+          }
+        }
+      }
+      init(UU) {
+        return [this, cU.of({
+          field: this,
+          create: UU
+        })]
+      }
+      get extension() {
+        return this
+      }
+    }
+    const fU = 4,
+      Uo = 3,
+      oo = 2,
+      yo = 1;
+
+    function qo(UU) {
+      return oU => new Do(oU, UU)
+    }
+    const Ro = {
+      highest: qo(0),
+      high: qo(yo),
+      default: qo(oo),
+      low: qo(Uo),
+      lowest: qo(fU)
+    };
+    class Do {
+      constructor(UU, oU) {
+        this.inner = UU, this.prec = oU
+      }
+    }
+    class Vo {
+      of(UU) {
+        return new ko(this, UU)
+      }
+      reconfigure(UU) {
+        return Vo.reconfigure.of({
+          compartment: this,
+          extension: UU
+        })
+      }
+      get(UU) {
+        return UU.config.compartments.get(this)
+      }
+    }
+    class ko {
+      constructor(UU, oU) {
+        this.compartment = UU, this.inner = oU
+      }
+    }
+    class Mo {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        for (this.base = UU, this.compartments = oU, this.dynamicSlots = yU, this.address = qU, this.staticValues = RU, this.facets = DU, this.statusTemplate = []; this.statusTemplate.length < yU.length;) this.statusTemplate.push(0)
+      }
+      staticFacet(UU) {
+        let oU = this.address[UU.id];
+        return null == oU ? UU.default : this.staticValues[oU >> 1]
+      }
+      static resolve(UU, oU, yU) {
+        let qU = [],
+          RU = Object.create(null),
+          DU = new Map;
+        for (let TU of function(UU, oU, yU) {
+            let qU = [
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              RU = new Map;
+
+            function DU(UU, VU) {
+              let kU = RU.get(UU);
+              if (null != kU) {
+                if (kU <= VU) return;
+                let oU = qU[kU].indexOf(UU);
+                oU > -1 && qU[kU].splice(oU, 1), UU instanceof ko && yU.delete(UU.compartment)
+              }
+              if (RU.set(UU, VU), Array.isArray(UU))
+                for (let oU of UU) DU(oU, VU);
+              else if (UU instanceof ko) {
+                if (yU.has(UU.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let qU = oU.get(UU.compartment) || UU.inner;
+                yU.set(UU.compartment, qU), DU(qU, VU)
+              } else if (UU instanceof Do) DU(UU.inner, UU.prec);
+              else if (UU instanceof iU) qU[VU].push(UU), UU.provides && DU(UU.provides, VU);
+              else if (UU instanceof uU) qU[VU].push(UU), UU.facet.extensions && DU(UU.facet.extensions, oo);
+              else {
+                let oU = UU.extension;
+                if (!oU) throw new Error(`Unrecognized extension value in extension set (${UU}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                DU(oU, VU)
+              }
+            }
+            return DU(UU, oo), qU.reduce(((UU, oU) => UU.concat(oU)))
+          }(UU, oU, DU)) TU instanceof iU ? qU.push(TU) : (RU[TU.facet.id] || (RU[TU.facet.id] = [])).push(TU);
+        let VU = Object.create(null),
+          kU = [],
+          MU = [];
+        for (let TU of qU) VU[TU.id] = MU.length << 1, MU.push((UU => TU.slot(UU)));
+        let ZU = null === yU || void 0 === yU ? void 0 : yU.config.facets;
+        for (let TU in RU) {
+          let UU = RU[TU],
+            oU = UU[0].facet,
+            qU = ZU && ZU[TU] || [];
+          if (UU.every((UU => 0 == UU.type)))
+            if (VU[oU.id] = kU.length << 1 | 1, dU(qU, UU)) kU.push(yU.facet(oU));
+            else {
+              let qU = oU.combine(UU.map((UU => UU.value)));
+              kU.push(yU && oU.compare(qU, yU.facet(oU)) ? yU.facet(oU) : qU)
+            }
+          else {
+            for (let oU of UU) 0 == oU.type ? (VU[oU.id] = kU.length << 1 | 1, kU.push(oU.value)) : (VU[oU.id] = MU.length << 1, MU.push((UU => oU.dynamicSlot(UU))));
+            VU[oU.id] = MU.length << 1, MU.push((yU => WU(yU, oU, UU)))
+          }
+        }
+        let nU = MU.map((UU => UU(VU)));
+        return new Mo(UU, DU, nU, VU, kU, RU)
+      }
+    }
+
+    function Zo(UU, oU) {
+      if (1 & oU) return 2;
+      let yU = oU >> 1,
+        qU = UU.status[yU];
+      if (4 == qU) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & qU) return qU;
+      UU.status[yU] = 4;
+      let RU = UU.computeSlot(UU, UU.config.dynamicSlots[yU]);
+      return UU.status[yU] = 2 | RU
+    }
+
+    function no(UU, oU) {
+      return 1 & oU ? UU.config.staticValues[oU >> 1] : UU.values[oU >> 1]
+    }
+    const To = SU.define(),
+      ho = SU.define({
+        combine: UU => UU.some((UU => UU)),
+        static: !0
+      }),
+      Po = SU.define({
+        combine: UU => UU.length ? UU[0] : void 0,
+        static: !0
+      }),
+      po = SU.define(),
+      mo = SU.define(),
+      Co = SU.define(),
+      wo = SU.define({
+        combine: UU => !!UU.length && UU[0]
+      });
+    class Ko {
+      constructor(UU, oU) {
+        this.type = UU, this.value = oU
+      }
+      static define() {
+        return new Fo
+      }
+    }
+    class Fo {
+      of(UU) {
+        return new Ko(this, UU)
+      }
+    }
+    class eo {
+      constructor(UU) {
+        this.map = UU
+      }
+      of(UU) {
+        return new so(this, UU)
+      }
+    }
+    class so {
+      constructor(UU, oU) {
+        this.type = UU, this.value = oU
+      }
+      map(UU) {
+        let oU = this.type.map(this.value, UU);
+        return void 0 === oU ? void 0 : oU == this.value ? this : new so(this.type, oU)
+      }
+      is(UU) {
+        return this.type == UU
+      }
+      static define() {
+        return new eo((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (UU => UU))
+      }
+      static mapEffects(UU, oU) {
+        if (!UU.length) return UU;
+        let yU = [];
+        for (let qU of UU) {
+          let UU = qU.map(oU);
+          UU && yU.push(UU)
+        }
+        return yU
+      }
+    }
+    so.reconfigure = so.define(), so.appendConfig = so.define();
+    class ro {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        this.startState = UU, this.changes = oU, this.selection = yU, this.effects = qU, this.annotations = RU, this.scrollIntoView = DU, this._doc = null, this._state = null, yU && BU(yU, oU.newLength), RU.some((UU => UU.type == ro.time)) || (this.annotations = RU.concat(ro.time.of(Date.now())))
+      }
+      static create(UU, oU, yU, qU, RU, DU) {
+        return new ro(UU, oU, yU, qU, RU, DU)
+      }
+      get newDoc() {
+        return this._doc || (this._doc = this.changes.apply(this.startState.doc))
+      }
+      get newSelection() {
+        return this.selection || this.startState.selection.map(this.changes)
+      }
+      get state() {
+        return this._state || this.startState.applyTransaction(this), this._state
+      }
+      annotation(UU) {
+        for (let oU of this.annotations)
+          if (oU.type == UU) return oU.value
+      }
+      get docChanged() {
+        return !this.changes.empty
+      }
+      get reconfigured() {
+        return this.startState.config != this.state.config
+      }
+      isUserEvent(UU) {
+        let oU = this.annotation(ro.userEvent);
+        return !(!oU || !(oU == UU || oU.length > UU.length && oU.slice(0, UU.length) == UU && "." == oU[UU.length]))
+      }
+    }
+
+    function ao(UU, oU) {
+      let yU = [];
+      for (let qU = 0, RU = 0;;) {
+        let DU, VU;
+        if (qU < UU.length && (RU == oU.length || oU[RU] >= UU[qU])) DU = UU[qU++], VU = UU[qU++];
+        else {
+          if (!(RU < oU.length)) return yU;
+          DU = oU[RU++], VU = oU[RU++]
+        }!yU.length || yU[yU.length - 1] < DU ? yU.push(DU, VU) : yU[yU.length - 1] < VU && (yU[yU.length - 1] = VU)
+      }
+    }
+
+    function Oo(UU, oU, yU) {
+      var qU;
+      let RU, DU, VU;
+      return yU ? (RU = oU.changes, DU = bU.empty(oU.changes.length), VU = UU.changes.compose(oU.changes)) : (RU = oU.changes.map(UU.changes), DU = UU.changes.mapDesc(oU.changes, !0), VU = UU.changes.compose(RU)), {
+        changes: VU,
+        selection: oU.selection ? oU.selection.map(DU) : null === (qU = UU.selection) || void 0 === qU ? void 0 : qU.map(RU),
+        effects: so.mapEffects(UU.effects, RU).concat(so.mapEffects(oU.effects, DU)),
+        annotations: UU.annotations.length ? UU.annotations.concat(oU.annotations) : oU.annotations,
+        scrollIntoView: UU.scrollIntoView || oU.scrollIntoView
+      }
+    }
+
+    function Jo(UU, oU, yU) {
+      let qU = oU.selection,
+        RU = Qo(oU.annotations);
+      return oU.userEvent && (RU = RU.concat(ro.userEvent.of(oU.userEvent))), {
+        changes: oU.changes instanceof bU ? oU.changes : bU.of(oU.changes || [], yU, UU.facet(Po)),
+        selection: qU && (qU instanceof IU ? qU : IU.single(qU.anchor, qU.head)),
+        effects: Qo(oU.effects),
+        annotations: RU,
+        scrollIntoView: !!oU.scrollIntoView
+      }
+    }
+
+    function Go(UU, oU, yU) {
+      let qU = Jo(UU, oU.length ? oU[0] : {}, UU.doc.length);
+      oU.length && !1 === oU[0].filter && (yU = !1);
+      for (let DU = 1; DU < oU.length; DU++) {
+        !1 === oU[DU].filter && (yU = !1);
+        let RU = !!oU[DU].sequential;
+        qU = Oo(qU, Jo(UU, oU[DU], RU ? qU.changes.newLength : UU.doc.length), RU)
+      }
+      let RU = ro.create(UU, qU.changes, qU.selection, qU.effects, qU.annotations, qU.scrollIntoView);
+      return function(UU) {
+        let oU = UU.startState,
+          yU = oU.facet(Co),
+          qU = UU;
+        for (let RU = yU.length - 1; RU >= 0; RU--) {
+          let DU = yU[RU](UU);
+          DU && Object.keys(DU).length && (qU = Oo(qU, Jo(oU, DU, UU.changes.newLength), !0))
+        }
+        return qU == UU ? UU : ro.create(oU, UU.changes, UU.selection, qU.effects, qU.annotations, qU.scrollIntoView)
+      }(yU ? function(UU) {
+        let oU = UU.startState,
+          yU = !0;
+        for (let RU of oU.facet(po)) {
+          let oU = RU(UU);
+          if (!1 === oU) {
+            yU = !1;
+            break
+          }
+          Array.isArray(oU) && (yU = !0 === yU ? oU : ao(yU, oU))
+        }
+        if (!0 !== yU) {
+          let qU, RU;
+          if (!1 === yU) RU = UU.changes.invertedDesc, qU = bU.empty(oU.doc.length);
+          else {
+            let oU = UU.changes.filter(yU);
+            qU = oU.changes, RU = oU.filtered.mapDesc(oU.changes).invertedDesc
+          }
+          UU = ro.create(oU, qU, UU.selection && UU.selection.map(RU), so.mapEffects(UU.effects, RU), UU.annotations, UU.scrollIntoView)
+        }
+        let qU = oU.facet(mo);
+        for (let RU = qU.length - 1; RU >= 0; RU--) {
+          let yU = qU[RU](UU);
+          UU = yU instanceof ro ? yU : Array.isArray(yU) && 1 == yU.length && yU[0] instanceof ro ? yU[0] : Go(oU, Qo(yU), !1)
+        }
+        return UU
+      }(RU) : RU)
+    }
+    ro.time = Ko.define(), ro.userEvent = Ko.define(), ro.addToHistory = Ko.define(), ro.remote = Ko.define();
+    const Yo = [];
+
+    function Qo(UU) {
+      return null == UU ? Yo : Array.isArray(UU) ? UU : [UU]
+    }
+    var Ao = function(UU) {
+      return UU[UU.Word = 0] = "Word", UU[UU.Space = 1] = "Space", UU[UU.Other = 2] = "Other", UU
+    }(Ao || (Ao = {}));
+    const Ho = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let bo;
+    try {
+      bo = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (Ry) {}
+
+    function xo(UU) {
+      return oU => {
+        if (!/\S/.test(oU)) return Ao.Space;
+        if (function(UU) {
+            if (bo) return bo.test(UU);
+            for (let oU = 0; oU < UU.length; oU++) {
+              let yU = UU[oU];
+              if (/\w/.test(yU) || yU > "\x80" && (yU.toUpperCase() != yU.toLowerCase() || Ho.test(yU))) return !0
+            }
+            return !1
+          }(oU)) return Ao.Word;
+        for (let yU = 0; yU < UU.length; yU++)
+          if (oU.indexOf(UU[yU]) > -1) return Ao.Word;
+        return Ao.Other
+      }
+    }
+    class No {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        this.config = UU, this.doc = oU, this.selection = yU, this.values = qU, this.status = UU.statusTemplate.slice(), this.computeSlot = RU, DU && (DU._state = this);
+        for (let VU = 0; VU < this.config.dynamicSlots.length; VU++) Zo(this, VU << 1);
+        this.computeSlot = null
+      }
+      field(UU) {
+        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          yU = this.config.address[UU.id];
+        if (null != yU) return Zo(this, yU), no(this, yU);
+        if (oU) throw new RangeError("Field is not present in this state")
+      }
+      update() {
+        for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
+        return Go(this, oU, !0)
+      }
+      applyTransaction(UU) {
+        let oU, yU = this.config,
+          {
+            base: qU,
+            compartments: RU
+          } = yU;
+        for (let VU of UU.effects) VU.is(Vo.reconfigure) ? (yU && (RU = new Map, yU.compartments.forEach(((UU, oU) => RU.set(oU, UU))), yU = null), RU.set(VU.value.compartment, VU.value.extension)) : VU.is(so.reconfigure) ? (yU = null, qU = VU.value) : VU.is(so.appendConfig) && (yU = null, qU = Qo(qU).concat(VU.value));
+        if (yU) oU = UU.startState.values.slice();
+        else {
+          yU = Mo.resolve(qU, RU, this), oU = new No(yU, this.doc, this.selection, yU.dynamicSlots.map((() => null)), ((UU, oU) => oU.reconfigure(UU, this)), null).values
+        }
+        let DU = UU.startState.facet(ho) ? UU.newSelection : UU.newSelection.asSingle();
+        new No(yU, UU.newDoc, DU, oU, ((oU, yU) => yU.update(oU, UU)), UU)
+      }
+      replaceSelection(UU) {
+        return "string" == typeof UU && (UU = this.toText(UU)), this.changeByRange((oU => ({
+          changes: {
+            from: oU.from,
+            to: oU.to,
+            insert: UU
+          },
+          range: IU.cursor(oU.from + UU.length)
+        })))
+      }
+      changeByRange(UU) {
+        let oU = this.selection,
+          yU = UU(oU.JC[0]),
+          qU = this.changes(yU.changes),
+          RU = [yU.range],
+          DU = Qo(yU.effects);
+        for (let VU = 1; VU < oU.JC.length; VU++) {
+          let yU = UU(oU.JC[VU]),
+            kU = this.changes(yU.changes),
+            MU = kU.map(qU);
+          for (let UU = 0; UU < VU; UU++) RU[UU] = RU[UU].map(MU);
+          let ZU = qU.mapDesc(kU, !0);
+          RU.push(yU.range.map(ZU)), qU = qU.compose(MU), DU = so.mapEffects(DU, MU).concat(so.mapEffects(Qo(yU.effects), ZU))
+        }
+        return {
+          changes: qU,
+          selection: IU.create(RU, oU.mainIndex),
+          effects: DU
+        }
+      }
+      changes() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return UU instanceof bU ? UU : bU.of(UU, this.doc.length, this.facet(No.lineSeparator))
+      }
+      toText(UU) {
+        return mU.of(UU.split(this.facet(No.lineSeparator) || QU))
+      }
+      sliceDoc() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(UU, oU, this.lineBreak)
+      }
+      facet(UU) {
+        let oU = this.config.address[UU.id];
+        return null == oU ? UU.default : (Zo(this, oU), no(this, oU))
+      }
+      toJSON(UU) {
+        let oU = {
+          doc: this.sliceDoc(),
+          selection: this.selection.toJSON()
+        };
+        if (UU)
+          for (let yU in UU) {
+            let qU = UU[yU];
+            qU instanceof iU && null != this.config.address[qU.id] && (oU[yU] = qU.spec.toJSON(this.field(UU[yU]), this))
+          }
+        return oU
+      }
+      static fromJSON(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          yU = arguments.length > 2 ? arguments[2] : void 0;
+        if (!UU || "string" != typeof UU.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let qU = [];
+        if (yU)
+          for (let RU in yU)
+            if (Object.prototype.hasOwnProperty.call(UU, RU)) {
+              let oU = yU[RU],
+                DU = UU[RU];
+              qU.push(oU.init((UU => oU.spec.fromJSON(DU, UU))))
+            } return No.create({
+          doc: UU.doc,
+          selection: IU.fromJSON(UU.selection),
+          extensions: oU.extensions ? qU.concat([oU.extensions]) : qU
+        })
+      }
+      static create() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          oU = Mo.resolve(UU.extensions || [], new Map),
+          yU = UU.doc instanceof mU ? UU.doc : mU.of((UU.doc || "").split(oU.staticFacet(No.lineSeparator) || QU)),
+          qU = UU.selection ? UU.selection instanceof IU ? UU.selection : IU.single(UU.selection.anchor, UU.selection.head) : IU.single(0);
+        return BU(qU, yU.length), oU.staticFacet(ho) || (qU = qU.asSingle()), new No(oU, yU, qU, oU.dynamicSlots.map((() => null)), ((UU, oU) => oU.create(UU)), null)
+      }
+      get tabSize() {
+        return this.facet(No.tabSize)
+      }
+      get lineBreak() {
+        return this.facet(No.lineSeparator) || "\n"
+      }
+      get readOnly() {
+        return this.facet(wo)
+      }
+      phrase(UU) {
+        for (var oU = arguments.length, yU = new Array(oU > 1 ? oU - 1 : 0), qU = 1; qU < oU; qU++) yU[qU - 1] = arguments[qU];
+        for (let RU of this.facet(No.phrases))
+          if (Object.prototype.hasOwnProperty.call(RU, UU)) {
+            UU = RU[UU];
+            break
+          } return yU.length && (UU = UU.replace(/\$(\$|\d*)/g, ((UU, oU) => {
+          if ("$" == oU) return "$";
+          let qU = +(oU || 1);
+          return !qU || qU > yU.length ? UU : yU[qU - 1]
+        }))), UU
+      }
+      languageDataAt(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          qU = [];
+        for (let RU of this.facet(To))
+          for (let DU of RU(this, oU, yU)) Object.prototype.hasOwnProperty.call(DU, UU) && qU.push(DU[UU]);
+        return qU
+      }
+      charCategorizer(UU) {
+        let oU = this.languageDataAt("wordChars", UU);
+        return xo(oU.length ? oU[0] : "")
+      }
+      wordAt(UU) {
+        let {
+          text: oU,
+          from: yU,
+          length: qU
+        } = this.doc.lineAt(UU), RU = this.charCategorizer(UU), DU = UU - yU, VU = UU - yU;
+        for (; DU > 0;) {
+          let UU = OU(oU, DU, !1);
+          if (RU(oU.slice(UU, DU)) != Ao.Word) break;
+          DU = UU
+        }
+        for (; VU < qU;) {
+          let UU = OU(oU, VU);
+          if (RU(oU.slice(VU, UU)) != Ao.Word) break;
+          VU = UU
+        }
+        return DU == VU ? null : IU.range(DU + yU, VU + yU)
+      }
+    }
+
+    function zo(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        qU = {};
+      for (let RU of UU)
+        for (let UU of Object.keys(RU)) {
+          let oU = RU[UU],
+            DU = qU[UU];
+          if (void 0 === DU) qU[UU] = oU;
+          else if (DU === oU || void 0 === oU);
+          else {
+            if (!Object.hasOwnProperty.call(yU, UU)) throw new Error("Config merge conflict for field " + UU);
+            qU[UU] = yU[UU](DU, oU)
+          }
+        }
+      for (let RU in oU) void 0 === qU[RU] && (qU[RU] = oU[RU]);
+      return qU
+    }
+    No.allowMultipleSelections = ho, No.tabSize = SU.define({
+      combine: UU => UU.length ? UU[0] : 4
+    }), No.lineSeparator = Po, No.readOnly = wo, No.phrases = SU.define({
+      compare(UU, oU) {
+        let yU = Object.keys(UU),
+          qU = Object.keys(oU);
+        return yU.length == qU.length && yU.every((yU => UU[yU] == oU[yU]))
+      }
+    }), No.languageData = To, No.changeFilter = po, No.transactionFilter = mo, No.transactionExtender = Co, Vo.reconfigure = so.define();
+    class vo {
+      eq(UU) {
+        return this == UU
+      }
+      range(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
+        return go.create(UU, oU, this)
+      }
+    }
+
+    function to(UU, oU) {
+      return UU == oU || UU.constructor == oU.constructor && UU.eq(oU)
+    }
+    vo.prototype.startSide = vo.prototype.endSide = 0, vo.prototype.point = !1, vo.prototype.mapMode = AU.TrackDel;
+    class go {
+      constructor(UU, oU, yU) {
+        this.from = UU, this.to = oU, this.value = yU
+      }
+      static create(UU, oU, yU) {
+        return new go(UU, oU, yU)
+      }
+    }
+
+    function Lo(UU, oU) {
+      return UU.from - oU.from || UU.value.startSide - oU.value.startSide
+    }
+    class Io {
+      constructor(UU, oU, yU, qU) {
+        this.from = UU, this.to = oU, this.value = yU, this.sZU = qU
+      }
+      get length() {
+        return this.to[this.to.length - 1]
+      }
+      findIndex(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          RU = yU ? this.to : this.from;
+        for (let DU = qU, VU = RU.length;;) {
+          if (DU == VU) return DU;
+          let qU = DU + VU >> 1,
+            kU = RU[qU] - UU || (yU ? this.value[qU].endSide : this.value[qU].startSide) - oU;
+          if (qU == DU) return kU >= 0 ? DU : VU;
+          kU >= 0 ? VU = qU : DU = qU + 1
+        }
+      }
+      between(UU, oU, yU, qU) {
+        for (let RU = this.findIndex(oU, -1e9, !0), DU = this.findIndex(yU, 1e9, !1, RU); RU < DU; RU++)
+          if (!1 === qU(this.from[RU] + UU, this.to[RU] + UU, this.value[RU])) return !1
+      }
+      map(UU, oU) {
+        let yU = [],
+          qU = [],
+          RU = [],
+          DU = -1,
+          VU = -1;
+        for (let kU = 0; kU < this.value.length; kU++) {
+          let MU, ZU, nU = this.value[kU],
+            TU = this.from[kU] + UU,
+            hU = this.to[kU] + UU;
+          if (TU == hU) {
+            let UU = oU.mapPos(TU, nU.startSide, nU.mapMode);
+            if (null == UU) continue;
+            if (MU = ZU = UU, nU.startSide != nU.endSide && (ZU = oU.mapPos(TU, nU.endSide), ZU < MU)) continue
+          } else if (MU = oU.mapPos(TU, nU.startSide), ZU = oU.mapPos(hU, nU.endSide), MU > ZU || MU == ZU && nU.startSide > 0 && nU.endSide <= 0) continue;
+          (ZU - MU || nU.endSide - nU.startSide) < 0 || (DU < 0 && (DU = MU), nU.point && (VU = Math.max(VU, ZU - MU)), yU.push(nU), qU.push(MU - DU), RU.push(ZU - DU))
+        }
+        return {
+          mapped: yU.length ? new Io(qU, RU, yU, VU) : null,
+          pos: DU
+        }
+      }
+    }
+    class Bo {
+      constructor(UU, oU, yU, qU) {
+        this.chunkPos = UU, this.chunk = oU, this.nextLayer = yU, this.sZU = qU
+      }
+      static create(UU, oU, yU, qU) {
+        return new Bo(UU, oU, yU, qU)
+      }
+      get length() {
+        let UU = this.chunk.length - 1;
+        return UU < 0 ? 0 : Math.max(this.chunkEnd(UU), this.nextLayer.length)
+      }
+      get size() {
+        if (this.JT) return 0;
+        let UU = this.nextLayer.size;
+        for (let oU of this.chunk) UU += oU.value.length;
+        return UU
+      }
+      chunkEnd(UU) {
+        return this.chunkPos[UU] + this.chunk[UU].length
+      }
+      update(UU) {
+        let {
+          add: oU = [],
+          sort: yU = !1,
+          filterFrom: qU = 0,
+          filterTo: RU = this.length
+        } = UU, DU = UU.filter;
+        if (0 == oU.length && !DU) return this;
+        if (yU && (oU = oU.slice().sort(Lo)), this.JT) return oU.length ? Bo.of(oU) : this;
+        let VU = new uo(this, null, -1).goto(0),
+          kU = 0,
+          MU = [],
+          ZU = new jo;
+        for (; VU.value || kU < oU.length;)
+          if (kU < oU.length && (VU.from - oU[kU].from || VU.startSide - oU[kU].value.startSide) >= 0) {
+            let UU = oU[kU++];
+            ZU.addInner(UU.from, UU.to, UU.value) || MU.push(UU)
+          } else 1 == VU.rangeIndex && VU.chunkIndex < this.chunk.length && (kU == oU.length || this.chunkEnd(VU.chunkIndex) < oU[kU].from) && (!DU || qU > this.chunkEnd(VU.chunkIndex) || RU < this.chunkPos[VU.chunkIndex]) && ZU.addChunk(this.chunkPos[VU.chunkIndex], this.chunk[VU.chunkIndex]) ? VU.nextChunk() : ((!DU || qU > VU.to || RU < VU.from || DU(VU.from, VU.to, VU.value)) && (ZU.addInner(VU.from, VU.to, VU.value) || MU.push(go.create(VU.from, VU.to, VU.value))), VU.next());
+        return ZU.finishInner(this.nextLayer.JT && !MU.length ? Bo.empty : this.nextLayer.update({
+          add: MU,
+          filter: DU,
+          filterFrom: qU,
+          filterTo: RU
+        }))
+      }
+      map(UU) {
+        if (UU.empty || this.JT) return this;
+        let oU = [],
+          yU = [],
+          qU = -1;
+        for (let DU = 0; DU < this.chunk.length; DU++) {
+          let RU = this.chunkPos[DU],
+            VU = this.chunk[DU],
+            kU = UU.touchesRange(RU, RU + VU.length);
+          if (!1 === kU) qU = Math.max(qU, VU.sZU), oU.push(VU), yU.push(UU.mapPos(RU));
+          else if (!0 === kU) {
+            let {
+              mapped: DU,
+              pos: kU
+            } = VU.map(RU, UU);
+            DU && (qU = Math.max(qU, DU.sZU), oU.push(DU), yU.push(kU))
+          }
+        }
+        let RU = this.nextLayer.map(UU);
+        return 0 == oU.length ? RU : new Bo(yU, oU, RU || Bo.empty, qU)
+      }
+      between(UU, oU, yU) {
+        if (!this.JT) {
+          for (let qU = 0; qU < this.chunk.length; qU++) {
+            let RU = this.chunkPos[qU],
+              DU = this.chunk[qU];
+            if (oU >= RU && UU <= RU + DU.length && !1 === DU.between(RU, UU - RU, oU - RU, yU)) return
+          }
+          this.nextLayer.between(UU, oU, yU)
+        }
+      }
+      iter() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return Xo.from([this]).goto(UU)
+      }
+      get JT() {
+        return this.nextLayer == this
+      }
+      static iter(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Xo.from(UU).goto(oU)
+      }
+      static compare(UU, oU, yU, qU) {
+        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          DU = UU.filter((UU => UU.sZU > 0 || !UU.JT && UU.sZU >= RU)),
+          VU = oU.filter((UU => UU.sZU > 0 || !UU.JT && UU.sZU >= RU)),
+          kU = So(DU, VU, yU),
+          MU = new Wo(DU, kU, RU),
+          ZU = new Wo(VU, kU, RU);
+        yU.iterGaps(((UU, oU, yU) => co(MU, UU, ZU, oU, yU, qU))), yU.empty && 0 == yU.length && co(MU, 0, ZU, 0, 0, qU)
+      }
+      static eq(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          qU = arguments.length > 3 ? arguments[3] : void 0;
+        null == qU && (qU = 999999999);
+        let RU = UU.filter((UU => !UU.JT && oU.indexOf(UU) < 0)),
+          DU = oU.filter((oU => !oU.JT && UU.indexOf(oU) < 0));
+        if (RU.length != DU.length) return !1;
+        if (!RU.length) return !0;
+        let VU = So(RU, DU),
+          kU = new Wo(RU, VU, 0).goto(yU),
+          MU = new Wo(DU, VU, 0).goto(yU);
+        for (;;) {
+          if (kU.to != MU.to || !io(kU.active, MU.active) || kU.point && (!MU.point || !to(kU.point, MU.point))) return !1;
+          if (kU.to > qU) return !0;
+          kU.next(), MU.next()
+        }
+      }
+      static spans(UU, oU, yU, qU) {
+        let RU = new Wo(UU, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(oU),
+          DU = oU,
+          VU = RU.openStart;
+        for (;;) {
+          let UU = Math.min(RU.to, yU);
+          if (RU.point) {
+            let yU = RU.activeForPoint(RU.to),
+              kU = RU.pointFrom < oU ? yU.length + 1 : RU.point.startSide < 0 ? yU.length : Math.min(yU.length, VU);
+            qU.point(DU, UU, RU.point, yU, kU, RU.pointRank), VU = Math.min(RU.openEnd(UU), yU.length)
+          } else UU > DU && (qU.span(DU, UU, RU.active, VU), VU = RU.openEnd(UU));
+          if (RU.to > yU) return VU + (RU.point && RU.to > yU ? 1 : 0);
+          DU = RU.to, RU.next()
+        }
+      }
+      static of (UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yU = new jo;
+        for (let qU of UU instanceof go ? [UU] : oU ? function(UU) {
+            if (UU.length > 1)
+              for (let oU = UU[0], yU = 1; yU < UU.length; yU++) {
+                let qU = UU[yU];
+                if (Lo(oU, qU) > 0) return UU.slice().sort(Lo);
+                oU = qU
+              }
+            return UU
+          }(UU) : UU) yU.add(qU.from, qU.to, qU.value);
+        return yU.finish()
+      }
+      static join(UU) {
+        if (!UU.length) return Bo.empty;
+        let oU = UU[UU.length - 1];
+        for (let yU = UU.length - 2; yU >= 0; yU--)
+          for (let qU = UU[yU]; qU != Bo.empty; qU = qU.nextLayer) oU = new Bo(qU.chunkPos, qU.chunk, oU, Math.max(qU.sZU, oU.sZU));
+        return oU
+      }
+    }
+    Bo.empty = new Bo([], [], null, -1), Bo.empty.nextLayer = Bo.empty;
+    class jo {
+      finishChunk(UU) {
+        this.chunks.push(new Io(this.from, this.to, this.value, this.sZU)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.sZU), this.sZU = -1, UU && (this.from = [], this.to = [], this.value = [])
+      }
+      constructor() {
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.sZU = -1, this.setMaxPoint = -1, this.nextLayer = null
+      }
+      add(UU, oU, yU) {
+        this.addInner(UU, oU, yU) || (this.nextLayer || (this.nextLayer = new jo)).add(UU, oU, yU)
+      }
+      addInner(UU, oU, yU) {
+        let qU = UU - this.lastTo || yU.startSide - this.last.endSide;
+        if (qU <= 0 && (UU - this.lastFrom || yU.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(qU < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = UU), this.from.push(UU - this.chunkStart), this.to.push(oU - this.chunkStart), this.last = yU, this.lastFrom = UU, this.lastTo = oU, this.value.push(yU), yU.point && (this.sZU = Math.max(this.sZU, oU - UU)), !0)
+      }
+      addChunk(UU, oU) {
+        if ((UU - this.lastTo || oU.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, oU.sZU), this.chunks.push(oU), this.chunkPos.push(UU);
+        let yU = oU.value.length - 1;
+        return this.last = oU.value[yU], this.lastFrom = oU.from[yU] + UU, this.lastTo = oU.to[yU] + UU, !0
+      }
+      finish() {
+        return this.finishInner(Bo.empty)
+      }
+      finishInner(UU) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return UU;
+        let oU = Bo.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(UU) : UU, this.setMaxPoint);
+        return this.from = null, oU
+      }
+    }
+
+    function So(UU, oU, yU) {
+      let qU = new Map;
+      for (let DU of UU)
+        for (let UU = 0; UU < DU.chunk.length; UU++) DU.chunk[UU].sZU <= 0 && qU.set(DU.chunk[UU], DU.chunkPos[UU]);
+      let RU = new Set;
+      for (let DU of oU)
+        for (let UU = 0; UU < DU.chunk.length; UU++) {
+          let oU = qU.get(DU.chunk[UU]);
+          null == oU || (yU ? yU.mapPos(oU) : oU) != DU.chunkPos[UU] || (null === yU || void 0 === yU ? void 0 : yU.touchesRange(oU, oU + DU.chunk[UU].length)) || RU.add(DU.chunk[UU])
+        }
+      return RU
+    }
+    class uo {
+      constructor(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = UU, this.skip = oU, this.rZU = yU, this.rank = qU
+      }
+      get startSide() {
+        return this.value ? this.value.startSide : 0
+      }
+      get endSide() {
+        return this.value ? this.value.endSide : 0
+      }
+      goto(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(UU, oU, !1), this
+      }
+      gotoInner(UU, oU, yU) {
+        for (; this.chunkIndex < this.layer.chunk.length;) {
+          let oU = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(oU) || this.layer.chunkEnd(this.chunkIndex) < UU || oU.sZU < this.rZU)) break;
+          this.chunkIndex++, yU = !1
+        }
+        if (this.chunkIndex < this.layer.chunk.length) {
+          let qU = this.layer.chunk[this.chunkIndex].findIndex(UU - this.layer.chunkPos[this.chunkIndex], oU, !0);
+          (!yU || this.rangeIndex < qU) && this.setRangeIndex(qU)
+        }
+        this.next()
+      }
+      forward(UU, oU) {
+        (this.to - UU || this.endSide - oU) < 0 && this.gotoInner(UU, oU, !0)
+      }
+      next() {
+        for (;;) {
+          if (this.chunkIndex == this.layer.chunk.length) {
+            this.from = this.to = 1e9, this.value = null;
+            break
+          } {
+            let UU = this.layer.chunkPos[this.chunkIndex],
+              oU = this.layer.chunk[this.chunkIndex],
+              yU = UU + oU.from[this.rangeIndex];
+            if (this.from = yU, this.to = UU + oU.to[this.rangeIndex], this.value = oU.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.rZU < 0 || this.value.point && this.to - this.from >= this.rZU) break
+          }
+        }
+      }
+      setRangeIndex(UU) {
+        if (UU == this.layer.chunk[this.chunkIndex].value.length) {
+          if (this.chunkIndex++, this.skip)
+            for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
+          this.rangeIndex = 0
+        } else this.rangeIndex = UU
+      }
+      nextChunk() {
+        this.chunkIndex++, this.rangeIndex = 0, this.next()
+      }
+      compare(UU) {
+        return this.from - UU.from || this.startSide - UU.startSide || this.rank - UU.rank || this.to - UU.to || this.endSide - UU.endSide
+      }
+    }
+    class Xo {
+      constructor(UU) {
+        this.heap = UU
+      }
+      static from(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          qU = [];
+        for (let RU = 0; RU < UU.length; RU++)
+          for (let DU = UU[RU]; !DU.JT; DU = DU.nextLayer) DU.sZU >= yU && qU.push(new uo(DU, oU, yU, RU));
+        return 1 == qU.length ? qU[0] : new Xo(qU)
+      }
+      get startSide() {
+        return this.value ? this.value.startSide : 0
+      }
+      goto(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let yU of this.heap) yU.goto(UU, oU);
+        for (let yU = this.heap.length >> 1; yU >= 0; yU--) Eo(this.heap, yU);
+        return this.next(), this
+      }
+      forward(UU, oU) {
+        for (let yU of this.heap) yU.forward(UU, oU);
+        for (let yU = this.heap.length >> 1; yU >= 0; yU--) Eo(this.heap, yU);
+        (this.to - UU || this.value.endSide - oU) < 0 && this.next()
+      }
+      next() {
+        if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
+        else {
+          let UU = this.heap[0];
+          this.from = UU.from, this.to = UU.to, this.value = UU.value, this.rank = UU.rank, UU.value && UU.next(), Eo(this.heap, 0)
+        }
+      }
+    }
+
+    function Eo(UU, oU) {
+      for (let yU = UU[oU];;) {
+        let qU = 1 + (oU << 1);
+        if (qU >= UU.length) break;
+        let RU = UU[qU];
+        if (qU + 1 < UU.length && RU.compare(UU[qU + 1]) >= 0 && (RU = UU[qU + 1], qU++), yU.compare(RU) < 0) break;
+        UU[qU] = yU, UU[oU] = RU, oU = qU
+      }
+    }
+    class Wo {
+      constructor(UU, oU, yU) {
+        this.rZU = yU, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Xo.from(UU, oU, yU)
+      }
+      goto(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(UU, oU), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = UU, this.endSide = oU, this.openStart = -1, this.next(), this
+      }
+      forward(UU, oU) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - UU || this.active[this.minActive].endSide - oU) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(UU, oU)
+      }
+      removeActive(UU) {
+        fo(this.active, UU), fo(this.activeTo, UU), fo(this.activeRank, UU), this.minActive = oy(this.active, this.activeTo)
+      }
+      addActive(UU) {
+        let oU = 0,
+          {
+            value: yU,
+            to: qU,
+            rank: RU
+          } = this.cursor;
+        for (; oU < this.activeRank.length && (RU - this.activeRank[oU] || qU - this.activeTo[oU]) > 0;) oU++;
+        Uy(this.active, oU, yU), Uy(this.activeTo, oU, qU), Uy(this.activeRank, oU, RU), UU && Uy(UU, oU, this.cursor.from), this.minActive = oy(this.active, this.activeTo)
+      }
+      next() {
+        let UU = this.to,
+          oU = this.point;
+        this.point = null;
+        let yU = this.openStart < 0 ? [] : null;
+        for (;;) {
+          let qU = this.minActive;
+          if (qU > -1 && (this.activeTo[qU] - this.cursor.from || this.active[qU].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[qU] > UU) {
+              this.to = this.activeTo[qU], this.endSide = this.active[qU].endSide;
+              break
+            }
+            this.removeActive(qU), yU && fo(yU, qU)
+          } else {
+            if (!this.cursor.value) {
+              this.to = this.endSide = 1e9;
+              break
+            }
+            if (this.cursor.from > UU) {
+              this.to = this.cursor.from, this.endSide = this.cursor.startSide;
+              break
+            } {
+              let UU = this.cursor.value;
+              if (UU.point) {
+                if (!(oU && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = UU, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = UU.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+                  break
+                }
+                this.cursor.next()
+              } else this.addActive(yU), this.cursor.next()
+            }
+          }
+        }
+        if (yU) {
+          this.openStart = 0;
+          for (let oU = yU.length - 1; oU >= 0 && yU[oU] < UU; oU--) this.openStart++
+        }
+      }
+      activeForPoint(UU) {
+        if (!this.active.length) return this.active;
+        let oU = [];
+        for (let yU = this.active.length - 1; yU >= 0 && !(this.activeRank[yU] < this.pointRank); yU--)(this.activeTo[yU] > UU || this.activeTo[yU] == UU && this.active[yU].endSide >= this.point.endSide) && oU.push(this.active[yU]);
+        return oU.reverse()
+      }
+      openEnd(UU) {
+        let oU = 0;
+        for (let yU = this.activeTo.length - 1; yU >= 0 && this.activeTo[yU] > UU; yU--) oU++;
+        return oU
+      }
+    }
+
+    function co(UU, oU, yU, qU, RU, DU) {
+      UU.goto(oU), yU.goto(qU);
+      let VU = qU + RU,
+        kU = qU,
+        MU = qU - oU,
+        ZU = !!DU.boundChange;
+      for (let nU = !1;;) {
+        let oU = UU.to + MU - yU.to,
+          qU = oU || UU.endSide - yU.endSide,
+          RU = qU < 0 ? UU.to + MU : yU.to,
+          TU = Math.min(RU, VU);
+        if (UU.point || yU.point ? (UU.point && yU.point && to(UU.point, yU.point) && io(UU.activeForPoint(UU.to), yU.activeForPoint(yU.to)) || DU.comparePoint(kU, TU, UU.point, yU.point), nU = !1) : (nU && DU.boundChange(kU), TU > kU && !io(UU.active, yU.active) && DU.compareRange(kU, TU, UU.active, yU.active), ZU && TU < VU && (oU || UU.openEnd(RU) != yU.openEnd(RU)) && (nU = !0)), RU > VU) break;
+        kU = RU, qU <= 0 && UU.next(), qU >= 0 && yU.next()
+      }
+    }
+
+    function io(UU, oU) {
+      if (UU.length != oU.length) return !1;
+      for (let yU = 0; yU < UU.length; yU++)
+        if (UU[yU] != oU[yU] && !to(UU[yU], oU[yU])) return !1;
+      return !0
+    }
+
+    function fo(UU, oU) {
+      for (let yU = oU, qU = UU.length - 1; yU < qU; yU++) UU[yU] = UU[yU + 1];
+      UU.pop()
+    }
+
+    function Uy(UU, oU, yU) {
+      for (let qU = UU.length - 1; qU >= oU; qU--) UU[qU + 1] = UU[qU];
+      UU[oU] = yU
+    }
+
+    function oy(UU, oU) {
+      let yU = -1,
+        qU = 1e9;
+      for (let RU = 0; RU < oU.length; RU++)(oU[RU] - qU || UU[RU].endSide - UU[yU].endSide) < 0 && (yU = RU, qU = oU[RU]);
+      return yU
+    }
+
+    function yy(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU.length,
+        qU = 0;
+      for (let RU = 0; RU < yU && RU < UU.length;) 9 == UU.charCodeAt(RU) ? (qU += oU - qU % oU, RU++) : (qU++, RU = OU(UU, RU));
+      return qU
+    }
+
+    function qy(UU, oU, yU, qU) {
+      for (let RU = 0, DU = 0;;) {
+        if (DU >= oU) return RU;
+        if (RU == UU.length) break;
+        DU += 9 == UU.charCodeAt(RU) ? yU - DU % yU : 1, RU = OU(UU, RU)
+      }
+      return !0 === qU ? -1 : UU.length
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

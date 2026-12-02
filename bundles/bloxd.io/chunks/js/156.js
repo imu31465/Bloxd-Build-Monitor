@@ -1,504 +1,364 @@
 export const id = 156;
-export const ids = [156, 157, 163];
+export const ids = [156, 162];
 export const modules = {
-  35727: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      compilePagePack: () => Rr,
-      prefetchCompiler: () => kr,
-      reconcileHint: () => Sr
+  36215: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      SHADER_PACK_PRESETS: () => DU,
+      isShaderPackPreset: () => VU,
+      loadShaderPackPreset: () => kU,
+      toStoredPreset: () => MU,
+      withCurrentPreset: () => ZU
     });
-    var pr = tr(7898),
-      sr = tr(7938),
-      Kr = tr(4186),
-      Cr = tr(7930),
-      br = tr(35730);
+    var qU = yU(8111),
+      RU = yU(8150);
+    const DU = ["low", "high", "ultra"];
 
-    function kr() {
-      (0, pr.loadPageShaderPackCompiler)()
+    function VU(UU) {
+      return DU.includes(UU)
     }
-    async function Sr() {
-      const rr = await (0, pr.loadPageShaderPackCompiler)();
-      await (rr ? (0, sr.reconcileStoredShaderPackHint)(rr) : (0, sr.forgetShaderPackActiveHint)())
-    }
-    async function Rr(rr) {
-      const Lr = await (0, pr.loadPageShaderPackCompiler)();
-      if (!Lr) return {
-        status: "none"
-      };
-      const tr = await (0, Cr.c)(await (0, br.withCurrentPreset)(rr, Lr), Lr),
-        kr = (0, sr.storedPackOutcome)(tr, Lr);
-      if ("none" === kr.kind) return {
-        status: "none"
-      };
-      const Sr = Lr.LO((0, sr.storedShaderPackFiles)(tr), (0, Kr.shaderPackTextures)());
-      if ("blocked" === kr.kind) return {
-        status: "blocked",
-        messageKey: kr.messageKey,
-        variants: 0 === Sr.errors.length ? Sr.variants : null
-      };
-      if (Sr.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Sr.errors), {
-        status: "none"
-      };
+    async function kU(UU) {
       const {
-        name: Rr,
-        keepCircleShadows: Nr
-      } = tr.manifest, yr = (0, br.isShaderPackPreset)(tr.preset) ? tr.preset : void 0;
+        PRESET_SOURCES: oU
+      } = await yU.e(230).then((() => yU(36219)));
+      return (0, qU.h)(oU[UU])
+    }
+
+    function MU(UU, oU, yU) {
       return {
-        status: "active",
-        pack: {
-          name: Rr,
-          variants: Sr.variants,
-          keepCircleShadows: !0 === Nr,
-          ...yr && {
-            preset: yr
-          }
-        }
+        ...(0, RU.toStoredShaderPack)(UU, oU),
+        preset: yU
       }
     }
-  },
-  35730: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      SHADER_PACK_PRESETS: () => Kr,
-      isShaderPackPreset: () => Cr,
-      loadShaderPackPreset: () => br,
-      toStoredPreset: () => kr,
-      withCurrentPreset: () => Sr
-    });
-    var pr = tr(7892),
-      sr = tr(7938);
-    const Kr = ["low", "high", "ultra"];
-
-    function Cr(rr) {
-      return Kr.includes(rr)
-    }
-    async function br(rr) {
-      const {
-        PRESET_SOURCES: Lr
-      } = await tr.e(227).then((() => tr(35738)));
-      return (0, pr.g)(Lr[rr])
-    }
-
-    function kr(rr, Lr, tr) {
-      return {
-        ...(0, sr.toStoredShaderPack)(rr, Lr),
-        preset: tr
-      }
-    }
-    async function Sr(rr, Lr) {
-      if (!Cr(rr.preset)) return rr;
-      let tr;
+    async function ZU(UU, oU) {
+      if (!VU(UU.preset)) return UU;
+      let yU;
       try {
-        tr = kr(await br(rr.preset), null, rr.preset)
-      } catch (pr) {
-        return console.error(`Failed to load shader pack preset ${rr.preset}`, pr), rr
+        yU = MU(await kU(UU.preset), null, UU.preset)
+      } catch (qU) {
+        return console.error(`Failed to load shader pack preset ${UU.preset}`, qU), UU
       }
-      return function(rr, Lr) {
-        const tr = Object.keys(rr.files);
-        return JSON.stringify(rr.manifest) === JSON.stringify(Lr.manifest) && tr.length === Object.keys(Lr.files).length && tr.every((tr => Object.hasOwn(Lr.files, tr) && rr.files[tr] === Lr.files[tr]))
-      }(rr, tr) ? rr : await (0, sr.replaceShaderPack)(rr, tr, Lr) ? tr : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), rr)
+      return function(UU, oU) {
+        const yU = Object.keys(UU.files);
+        return JSON.stringify(UU.manifest) === JSON.stringify(oU.manifest) && yU.length === Object.keys(oU.files).length && yU.every((yU => Object.hasOwn(oU.files, yU) && UU.files[yU] === oU.files[yU]))
+      }(UU, yU) ? UU : await (0, RU.replaceShaderPack)(UU, yU, oU) ? yU : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), UU)
     }
   },
-  7892: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Sr,
-      g: () => Rr
+  8111: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU,
+      h: () => nU
     });
-    var pr = tr(4168),
-      sr = tr(4163),
-      Kr = tr(4721);
-    const Cr = 33554432,
-      br = 1024,
-      kr = 65536;
-    async function Sr(rr) {
-      const Lr = (0, Kr.s)(rr);
-      if (Lr) {
-        if (Lr.size > Cr) throw new Kr.b("shaderPack:loadZipTooBig", {
-          megabytes: String(Cr / 1048576)
+    var qU = yU(4466),
+      RU = yU(4459),
+      DU = yU(5013);
+    const VU = 33554432,
+      kU = 1024,
+      MU = 65536;
+    async function ZU(UU) {
+      const oU = (0, DU.o)(UU);
+      if (oU) {
+        if (oU.size > VU) throw new DU.d("shaderPack:loadZipTooBig", {
+          megabytes: String(VU / 1048576)
         });
-        return async function(rr) {
-          return Nr((0, Kr.i)(rr, br).map((Lr => ({
-            path: Lr.path,
-            read: tr => (0, Kr.o)(rr, Lr, tr)
+        return async function(UU) {
+          return TU((0, DU.i)(UU, kU).map((oU => ({
+            path: oU.path,
+            read: yU => (0, DU.n)(UU, oU, yU)
           }))))
-        }(new Uint8Array(await Lr.arrayBuffer()))
+        }(new Uint8Array(await oU.arrayBuffer()))
       }
-      return Nr(rr.map((rr => ({
-        path: (0, Kr.l)(rr),
-        read: Lr => async function(rr, Lr) {
-          return rr.size > Lr ? null : new Uint8Array(await rr.arrayBuffer())
-        }(rr, Lr)
+      return TU(UU.map((UU => ({
+        path: (0, DU.j)(UU),
+        read: oU => async function(UU, oU) {
+          return UU.size > oU ? null : new Uint8Array(await UU.arrayBuffer())
+        }(UU, oU)
       }))))
     }
-    async function Rr(rr) {
-      return Nr(Object.keys(rr).map((Lr => {
-        const tr = (new TextEncoder).encode(rr[Lr]);
+    async function nU(UU) {
+      return TU(Object.keys(UU).map((oU => {
+        const yU = (new TextEncoder).encode(UU[oU]);
         return {
-          path: Lr,
-          read: async rr => tr.byteLength > rr ? null : tr
+          path: oU,
+          read: async UU => yU.byteLength > UU ? null : yU
         }
       })))
     }
-    async function Nr(rr) {
-      const Lr = function(rr) {
-          const Lr = rr.length > 0 ? rr[0].path.indexOf("/") : -1;
-          if (-1 === Lr) return rr;
-          const tr = rr[0].path.slice(0, Lr + 1);
-          if (!rr.every((rr => rr.path.startsWith(tr)))) return rr;
-          return rr.map((rr => ({
-            ...rr,
-            path: rr.path.slice(tr.length)
+    async function TU(UU) {
+      const oU = function(UU) {
+          const oU = UU.length > 0 ? UU[0].path.indexOf("/") : -1;
+          if (-1 === oU) return UU;
+          const yU = UU[0].path.slice(0, oU + 1);
+          if (!UU.every((UU => UU.path.startsWith(yU)))) return UU;
+          return UU.map((UU => ({
+            ...UU,
+            path: UU.path.slice(yU.length)
           })))
-        }(rr.filter((rr => !(0, Kr.f)(rr.path)))),
-        tr = Lr.filter((rr => "pack.json" === rr.path.toLowerCase()));
-      if (0 === tr.length) throw new Kr.b("shaderPack:loadNoManifest");
-      if (tr.length > 1) throw new Kr.b("shaderPack:loadDuplicateManifest");
-      const Cr = tr[0],
-        br = await Cr.read(kr);
-      if (null === br) throw new Kr.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(kr / 1024)
+        }(UU.filter((UU => !(0, DU.f)(UU.path)))),
+        yU = oU.filter((UU => "pack.json" === UU.path.toLowerCase()));
+      if (0 === yU.length) throw new DU.d("shaderPack:loadNoManifest");
+      if (yU.length > 1) throw new DU.d("shaderPack:loadDuplicateManifest");
+      const VU = yU[0],
+        kU = await VU.read(MU);
+      if (null === kU) throw new DU.d("shaderPack:loadManifestTooBig", {
+        kilobytes: String(MU / 1024)
       });
-      const Sr = function(rr) {
-          let Lr;
+      const ZU = function(UU) {
+          let oU;
           try {
-            Lr = JSON.parse(rr)
-          } catch (Sr) {
-            throw new Kr.b("shaderPack:loadManifestNotJson", {
-              error: Sr.message
+            oU = JSON.parse(UU)
+          } catch (ZU) {
+            throw new DU.d("shaderPack:loadManifestNotJson", {
+              error: ZU.message
             }, {
-              cause: Sr
+              cause: ZU
             })
           }
-          if ("object" !== typeof Lr || null === Lr || Array.isArray(Lr)) throw new Kr.b("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof oU || null === oU || Array.isArray(oU)) throw new DU.d("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: tr,
-            name: pr,
-            author: Cr,
-            description: br,
-            keepCircleShadows: kr
-          } = Lr;
-          if (void 0 === tr) throw new Kr.b("shaderPack:loadNoApiVersion", {
-            version: String(sr.e)
+            apiVersion: yU,
+            name: qU,
+            author: VU,
+            description: kU,
+            keepCircleShadows: MU
+          } = oU;
+          if (void 0 === yU) throw new DU.d("shaderPack:loadNoApiVersion", {
+            version: String(RU.c)
           });
-          if (!(0, sr.k)(tr)) throw new Kr.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(tr),
-            version: String(sr.e)
+          if (!(0, RU.k)(yU)) throw new DU.d("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(yU),
+            version: String(RU.c)
           });
-          if ("string" !== typeof pr || "" === pr.trim()) throw new Kr.b("shaderPack:loadNoName");
-          if (void 0 !== Cr && null !== Cr && "string" !== typeof Cr) throw new Kr.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== br && null !== br && "string" !== typeof br) throw new Kr.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== kr && "boolean" !== typeof kr) throw new Kr.b("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof qU || "" === qU.trim()) throw new DU.d("shaderPack:loadNoName");
+          if (void 0 !== VU && null !== VU && "string" !== typeof VU) throw new DU.d("shaderPack:loadAuthorNotString");
+          if (void 0 !== kU && null !== kU && "string" !== typeof kU) throw new DU.d("shaderPack:loadDescriptionNotString");
+          if (void 0 !== MU && "boolean" !== typeof MU) throw new DU.d("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: tr,
-            name: pr,
-            author: "string" === typeof Cr ? Cr : null,
-            description: "string" === typeof br && "" !== br.trim() ? br : null,
-            keepCircleShadows: !0 === kr
+            apiVersion: yU,
+            name: qU,
+            author: "string" === typeof VU ? VU : null,
+            description: "string" === typeof kU && "" !== kU.trim() ? kU : null,
+            keepCircleShadows: !0 === MU
           }
-        }(yr(br, Cr.path)),
-        Rr = Lr.filter((rr => rr.path.toLowerCase().endsWith(".wgsl"))).sort(((rr, Lr) => (0, pr.k)(rr.path, Lr.path)));
-      if (0 === Rr.length) throw new Kr.b("shaderPack:loadNoWgsl");
-      if (Rr.length > pr.b) throw new Kr.b("shaderPack:loadTooManyWgsl", {
-        count: String(pr.b)
+        }(hU(kU, VU.path)),
+        nU = oU.filter((UU => UU.path.toLowerCase().endsWith(".wgsl"))).sort(((UU, oU) => (0, qU.p)(UU.path, oU.path)));
+      if (0 === nU.length) throw new DU.d("shaderPack:loadNoWgsl");
+      if (nU.length > qU.c) throw new DU.d("shaderPack:loadTooManyWgsl", {
+        count: String(qU.c)
       });
-      const Nr = Rr.find(((rr, Lr) => Lr > 0 && rr.path === Rr[Lr - 1].path));
-      if (Nr) throw new Kr.b("shaderPack:loadDuplicatePath", {
-        path: Nr.path
+      const TU = nU.find(((UU, oU) => oU > 0 && UU.path === nU[oU - 1].path));
+      if (TU) throw new DU.d("shaderPack:loadDuplicatePath", {
+        path: TU.path
       });
-      const qr = [];
-      let Br = pr.f;
-      for (const sr of Rr) {
-        const rr = await sr.read(Br);
-        if (null === rr) throw new Kr.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(pr.f / 1024)
+      const PU = [];
+      let pU = qU.f;
+      for (const RU of nU) {
+        const UU = await RU.read(pU);
+        if (null === UU) throw new DU.d("shaderPack:loadSourceTooBig", {
+          kilobytes: String(qU.f / 1024)
         });
-        Br -= rr.byteLength, qr.push({
-          path: sr.path,
-          source: yr(rr, sr.path)
+        pU -= UU.byteLength, PU.push({
+          path: RU.path,
+          source: hU(UU, RU.path)
         })
       }
       return {
-        manifest: Sr,
-        files: qr
+        manifest: ZU,
+        files: PU
       }
     }
 
-    function yr(rr, Lr) {
+    function hU(UU, oU) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(rr)
-      } catch (tr) {
-        throw new Kr.b("shaderPack:loadNotUtf8", {
-          path: Lr
+        }).decode(UU)
+      } catch (yU) {
+        throw new DU.d("shaderPack:loadNotUtf8", {
+          path: oU
         }, {
-          cause: tr
+          cause: yU
         })
       }
     }
   },
-  7938: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      forgetOwnShaderPack: () => jr,
-      forgetShaderPackActiveHint: () => Jr,
-      isOtherApiVersion: () => ir,
-      isShaderPackActive: () => Hr,
-      isShaderPackChangePending: () => Fr,
-      loadOwnShaderPack: () => xr,
-      markShaderPackChangePending: () => Yr,
-      pageShaderPackValidationVersion: () => nr,
-      reconcileStoredShaderPackHint: () => Tr,
-      removeShaderPack: () => ur,
-      replaceShaderPack: () => cr,
-      restoreOwnShaderPack: () => wr,
-      saveShaderPack: () => Zr,
-      saveShaderPackIfNone: () => gr,
-      shaderPackNeedsCheck: () => Dr,
-      storedPackOutcome: () => Er,
-      storedShaderPackFiles: () => Br,
-      switchShaderPack: () => vr,
-      toStoredShaderPack: () => qr
+  8150: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      forgetOwnShaderPack: () => eU,
+      forgetShaderPackActiveHint: () => NU,
+      isOtherApiVersion: () => AU,
+      isShaderPackActive: () => JU,
+      isShaderPackChangePending: () => QU,
+      loadOwnShaderPack: () => FU,
+      markShaderPackChangePending: () => YU,
+      pageShaderPackValidationVersion: () => HU,
+      reconcileStoredShaderPackHint: () => xU,
+      removeShaderPack: () => OU,
+      replaceShaderPack: () => sU,
+      restoreOwnShaderPack: () => KU,
+      saveShaderPack: () => CU,
+      saveShaderPackIfNone: () => lU,
+      shaderPackNeedsCheck: () => bU,
+      storedPackOutcome: () => GU,
+      storedShaderPackFiles: () => PU,
+      switchShaderPack: () => wU,
+      toStoredShaderPack: () => hU
     });
-    var pr = tr(4168),
-      sr = tr(4163),
-      Kr = tr(50),
-      Cr = tr(808),
-      br = tr(4178),
-      kr = tr(4186),
-      Sr = tr(806);
-    const Rr = "shaderPackChangePending",
-      Nr = "shaderPackOwn";
-    let yr = null;
+    var qU = yU(4466),
+      RU = yU(4459),
+      DU = yU(38),
+      VU = yU(880),
+      kU = yU(4477),
+      MU = yU(4486);
+    const ZU = "shaderPackChangePending",
+      nU = "shaderPackOwn";
+    let TU = null;
 
-    function qr(rr, Lr, tr) {
+    function hU(UU, oU, yU) {
       return {
-        manifest: rr.manifest,
-        files: (0, pr.t)(rr.files),
-        validation: Lr,
-        ...tr && {
-          listing: tr
+        manifest: UU.manifest,
+        files: (0, qU.A)(UU.files),
+        validation: oU,
+        ...yU && {
+          listing: yU
         }
       }
     }
 
-    function Br(rr) {
-      return Object.keys(rr.files).map((Lr => ({
-        path: Lr,
-        source: rr.files[Lr]
+    function PU(UU) {
+      return Object.keys(UU.files).map((oU => ({
+        path: oU,
+        source: UU.files[oU]
       })))
     }
-    let ar = Promise.resolve();
+    let pU = Promise.resolve();
 
-    function er(rr) {
-      const Lr = ar.then(rr);
-      return ar = Lr.catch((() => {})), Lr
+    function mU(UU) {
+      const oU = pU.then(UU);
+      return pU = oU.catch((() => {})), oU
     }
 
-    function Zr(rr, Lr) {
-      return er((async () => {
-        const tr = await lr(rr, Lr);
-        return tr && (0, Sr.q)(), tr && void 0 === rr.preset && await Kr.e.removeItem(Nr), tr
+    function CU(UU, oU) {
+      return mU((async () => {
+        const yU = await rU(UU, oU);
+        return yU && void 0 === UU.preset && await DU.h.removeItem(nU), yU
       }))
     }
 
-    function vr(rr, Lr) {
-      return er((async () => {
-        const tr = await (0, br.h)(!0);
-        if (null !== tr && void 0 === tr.preset && !await Kr.e.setItem(Nr, tr)) return !1;
-        if (null === rr) return await fr(), !0;
-        const pr = await lr(rr, Lr);
-        return pr && (0, Sr.q)(), pr
+    function wU(UU, oU) {
+      return mU((async () => {
+        const yU = await (0, kU.c)(!0);
+        return !(null !== yU && void 0 === yU.preset && !await DU.h.setItem(nU, yU)) && (null === UU ? (await aU(), !0) : rU(UU, oU))
       }))
     }
 
-    function wr(rr) {
-      return er((async () => {
-        var Lr;
-        const tr = null !== (Lr = await Kr.e.getItem(Nr)) && void 0 !== Lr ? Lr : null;
-        return null !== tr && await lr(tr, rr) ? (await Kr.e.removeItem(Nr), (0, Sr.q)(), tr) : null
+    function KU(UU) {
+      return mU((async () => {
+        var oU;
+        const yU = null !== (oU = await DU.h.getItem(nU)) && void 0 !== oU ? oU : null;
+        return null !== yU && await rU(yU, UU) ? (await DU.h.removeItem(nU), yU) : null
       }))
     }
-    async function xr() {
-      var rr;
-      return null !== (rr = await Kr.e.getItem(Nr)) && void 0 !== rr ? rr : null
+    async function FU() {
+      var UU;
+      return null !== (UU = await DU.h.getItem(nU)) && void 0 !== UU ? UU : null
     }
 
-    function jr() {
-      return er((async () => {
-        await Kr.e.removeItem(Nr)
+    function eU() {
+      return mU((async () => {
+        await DU.h.removeItem(nU)
       }))
     }
 
-    function gr(rr, Lr) {
-      return er((async () => null === await (0, br.h)(!0) && lr(rr, Lr)))
+    function lU(UU, oU) {
+      return mU((async () => null === await (0, kU.c)(!0) && rU(UU, oU)))
     }
 
-    function cr(rr, Lr, tr) {
-      return er((async () => JSON.stringify(await (0, br.h)()) === JSON.stringify(rr) && (null === Lr ? (await fr(), !0) : lr(Lr, tr))))
+    function sU(UU, oU, yU) {
+      return mU((async () => JSON.stringify(await (0, kU.c)()) === JSON.stringify(UU) && (null === oU ? (await aU(), !0) : rU(oU, yU))))
     }
-    async function lr(rr, Lr) {
-      const tr = await Kr.e.setItem(br.e, rr);
-      return tr && Wr(rr, Lr), tr
+    async function rU(UU, oU) {
+      const yU = await DU.h.setItem(kU.b, UU);
+      return yU && zU(UU, oU), yU
     }
-    async function fr() {
-      await Kr.e.removeItem(br.e), Kr.h.removeItem(Cr.d)
-    }
-
-    function ur() {
-      return er(fr)
+    async function aU() {
+      await DU.h.removeItem(kU.b), DU.k.removeItem(VU.e)
     }
 
-    function Hr(rr, Lr) {
-      return "active" === Er(rr, Lr).kind
+    function OU() {
+      return mU(aU)
     }
 
-    function Er(rr, Lr) {
-      var tr;
-      if (null === rr) return {
+    function JU(UU, oU) {
+      return "active" === GU(UU, oU).kind
+    }
+
+    function GU(UU, oU) {
+      var yU;
+      if (null === UU) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (ir(rr)) return {
+      if (AU(UU)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.ok) && !rr.validation.fromRecheck) return {
+      if (!1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Lr) return {
+      if (null === oU) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const pr = Dr(rr, Lr);
-      return !pr && rr.validation.ok ? {
+      const qU = bU(UU, oU);
+      return !qU && UU.validation.ok ? {
         kind: "active"
-      } : void 0 !== rr.preset ? {
+      } : void 0 !== UU.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: pr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: qU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Yr() {
-      Kr.l.setItem(Rr, performance.timeOrigin)
+    function YU() {
+      DU.n.setItem(ZU, performance.timeOrigin)
     }
 
-    function Fr() {
-      return Kr.l.getItem(Rr) === performance.timeOrigin
+    function QU() {
+      return DU.n.getItem(ZU) === performance.timeOrigin
     }
 
-    function ir(rr) {
-      return !(0, sr.k)(rr.manifest.apiVersion)
+    function AU(UU) {
+      return !(0, RU.k)(UU.manifest.apiVersion)
     }
 
-    function nr(rr) {
-      return yr ??= rr.HO((0, kr.shaderPackTextures)()), yr
+    function HU(UU) {
+      return TU ??= UU.pE((0, MU.shaderPackTextures)()), TU
     }
 
-    function Dr(rr, Lr) {
-      var tr;
-      return (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.headerVersion) !== nr(Lr)
+    function bU(UU, oU) {
+      var yU;
+      return (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.headerVersion) !== HU(oU)
     }
 
-    function Tr(rr) {
-      return er((async () => {
-        Wr(await (0, br.h)(!0), rr)
+    function xU(UU) {
+      return mU((async () => {
+        zU(await (0, kU.c)(!0), UU)
       }))
     }
 
-    function Jr() {
-      return er((async () => {
-        Kr.h.removeItem(Cr.d)
+    function NU() {
+      return mU((async () => {
+        DU.k.removeItem(VU.e)
       }))
     }
 
-    function Wr(rr, Lr) {
-      Hr(rr, Lr) ? Kr.h.setItem(Cr.d, !0) : Kr.h.removeItem(Cr.d)
-    }
-  },
-  7930: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => kr,
-      f: () => br
-    });
-    var pr = tr(7938),
-      sr = tr(4186),
-      Kr = tr(129);
-    const Cr = 100;
-    async function br(rr, Lr) {
-      var tr;
-      let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (tr = navigator.gpu) && void 0 !== tr ? tr : null;
-      const Cr = rr.LO(Lr, (0, sr.shaderPackTextures)());
-      if (Cr.errors.length > 0) return Sr(rr, Cr.errors, Cr.offInStrict);
-      const br = await async function(rr) {
-        if (!rr) return null;
-        try {
-          const Lr = await (0, Kr.F)(rr);
-          return Lr ? await Lr.requestDevice() : null
-        } catch (Lr) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Lr), null
-        }
-      }(pr);
-      if (!br) return null;
-      let kr = !1;
-      br.lost.then((() => {
-        kr = !0
-      }));
-      try {
-        const Lr = await Promise.all(Cr.validationModules.map((Lr => async function(rr, Lr, tr) {
-          Lr.pushErrorScope("validation");
-          const pr = Lr.createShaderModule({
-              code: tr.code
-            }),
-            sr = Lr.popErrorScope(),
-            {
-              messages: Kr
-            } = await pr.getCompilationInfo(),
-            Cr = Kr.filter((rr => "error" === rr.type)).map((Lr => rr.mapValidationMessage(tr, Lr))),
-            br = await sr;
-          br && 0 === Cr.length && Cr.push({
-            file: null,
-            line: 0,
-            message: br.message,
-            variants: [tr.key]
-          });
-          return Cr
-        }(rr, br, Lr))));
-        return kr ? null : Sr(rr, rr.sA(Lr.flat()), Cr.offInStrict)
-      } catch (Rr) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Rr), null
-      } finally {
-        br.destroy()
-      }
-    }
-    async function kr(rr, Lr) {
-      var tr;
-      if (!(0, pr.shaderPackNeedsCheck)(rr, Lr) || (0, pr.isOtherApiVersion)(rr)) return rr;
-      const sr = await br(Lr, (0, pr.storedShaderPackFiles)(rr));
-      if (!sr) return rr;
-      const Kr = !1 === (null === (tr = rr.validation) || void 0 === tr ? void 0 : tr.ok) && !rr.validation.fromRecheck,
-        Cr = {
-          ...rr,
-          validation: Kr ? sr : {
-            ...sr,
-            fromRecheck: !0
-          }
-        };
-      return await (0, pr.replaceShaderPack)(rr, Cr, Lr) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Cr
-    }
-
-    function Sr(rr, Lr, tr) {
-      return {
-        headerVersion: (0, pr.pageShaderPackValidationVersion)(rr),
-        ok: 0 === Lr.length,
-        errors: Lr.slice(0, Cr),
-        moreErrors: Math.max(0, Lr.length - Cr),
-        offInStrict: tr
-      }
+    function zU(UU, oU) {
+      JU(UU, oU) ? DU.k.setItem(VU.e, !0) : DU.k.removeItem(VU.e)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

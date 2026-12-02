@@ -1,17 +1,17 @@
-export const id = 62;
-export const ids = [62];
+export const id = 63;
+export const ids = [63];
 export const modules = {
-  55854: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      startRenderProbe: () => Nr
+  57033: (UU, oU, yU) => {
+    yU.d(oU, {
+      startRenderProbe: () => TU
     });
-    var pr = tr(677),
-      sr = tr(5462),
-      Kr = tr(4217),
-      Cr = tr(5641);
-    const br = 1e3,
-      kr = 36e5,
-      Sr = [{
+    var qU = yU(741),
+      RU = yU(5718),
+      DU = yU(4308),
+      VU = yU(5879);
+    const kU = 1e3,
+      MU = 36e5,
+      ZU = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Rr(rr, Lr, tr) {
-      var sr, Kr;
-      return `${rr}; ${tr?`os ${tr.os}, gpu ${null!==(sr=tr.gpuFamily)&&void 0!==sr?sr:"unknown"} ${null!==(Kr=tr.gpuModel)&&void 0!==Kr?Kr:"unknown"}`:"device unknown"}, version ${pr.c}; ${Lr}`
+    function nU(UU, oU, yU) {
+      var RU, DU;
+      return `${UU}; ${yU?`os ${yU.os}, gpu ${null!==(RU=yU.gpuFamily)&&void 0!==RU?RU:"unknown"} ${null!==(DU=yU.gpuModel)&&void 0!==DU?DU:"unknown"}`:"device unknown"}, version ${qU.d}; ${oU}`
     }
 
-    function Nr(rr) {
-      var Lr;
-      const tr = null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.backend) && void 0 !== Lr ? Lr : "none";
-      if ("webgl" !== tr) {
-        const rr = (0, Cr.e)();
+    function TU(UU) {
+      var oU;
+      const yU = null !== (oU = null === UU || void 0 === UU ? void 0 : UU.backend) && void 0 !== oU ? oU : "none";
+      if ("webgl" !== yU) {
+        const UU = (0, VU.i)();
         for (const {
-            field: Lr
+            field: oU
           }
-          of Sr) delete rr[Lr];
-        return void(0, Kr.o)("renderprobe", `decode and particle probes not run: the renderer is ${tr}, and they read WebGL2's draws`)
+          of ZU) delete UU[oU];
+        return void(0, DU.j)("renderprobe", `decode and particle probes not run: the renderer is ${yU}, and they read WebGL2's draws`)
       }
-      const pr = (0, Cr.e)();
+      const qU = (0, VU.i)();
       for (const {
-          field: Nr,
-          name: yr
+          field: TU,
+          name: hU
         }
-        of Sr)(0, Cr.f)(pr, Nr, ["1", "pending"], kr, br).then((rr => {
-        void 0 !== rr && (0, Kr.o)("renderprobe", Rr(yr, rr, (0, sr.e)(!1)))
+        of ZU)(0, VU.k)(qU, TU, ["1", "pending"], MU, kU).then((UU => {
+        void 0 !== UU && (0, DU.j)("renderprobe", nU(hU, UU, (0, RU.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

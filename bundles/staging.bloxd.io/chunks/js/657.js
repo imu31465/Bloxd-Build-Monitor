@@ -1,126 +1,472 @@
 export const id = 657;
-export const ids = [657];
+export const ids = [656, 657];
 export const modules = {
-  55446: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
+  56225: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      _DDSTextureLoader: () => DU
     });
-    var pr = tr(42634);
-    const sr = "clipPlaneFragment",
-      Kr = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(43371),
+      RU = yU(56209);
+    class DU {
+      constructor() {
+        this.supportCascades = !0
+      }
+      loadCubeData(UU, oU, yU, DU) {
+        const VU = oU.Ep();
+        let kU, MU = !1,
+          ZU = 1e3;
+        if (Array.isArray(UU))
+          for (let qU = 0; qU < UU.length; qU++) {
+            const yU = UU[qU];
+            kU = RU.DDSTools.GetDDSInfo(yU), oU.width = kU.width, oU.height = kU.height, MU = (kU.isRGB || kU.isLuminance || kU.mipmapCount > 1) && oU.generateMipMaps, VU._unpackFlipY(kU.isCompressed), RU.DDSTools.UploadDDSLevels(VU, oU, yU, kU, MU, 6, -1, qU), kU.isFourCC || 1 !== kU.mipmapCount ? ZU = kU.mipmapCount - 1 : VU.generateMipMapsForCubemap(oU)
+          } else {
+            const DU = UU;
+            kU = RU.DDSTools.GetDDSInfo(DU), oU.width = kU.width, oU.height = kU.height, yU && (kU.sphericalPolynomial = new qU.d), MU = (kU.isRGB || kU.isLuminance || kU.mipmapCount > 1) && oU.generateMipMaps, VU._unpackFlipY(kU.isCompressed), RU.DDSTools.UploadDDSLevels(VU, oU, DU, kU, MU, 6), kU.isFourCC || 1 !== kU.mipmapCount ? ZU = kU.mipmapCount - 1 : VU.generateMipMapsForCubemap(oU, !1)
+          }
+        VU._setCubeMapTextureParams(oU, MU, ZU), oU.isReady = !0, oU.onLoadedObservable.notifyObservers(oU), oU.onLoadedObservable.clear(), DU && DU({
+          isDDS: !0,
+          width: oU.width,
+          info: kU,
+          data: UU,
+          texture: oU
+        })
+      }
+      loadData(UU, oU, yU) {
+        const qU = RU.DDSTools.GetDDSInfo(UU),
+          DU = (qU.isRGB || qU.isLuminance || qU.mipmapCount > 1) && oU.generateMipMaps && Math.max(qU.width, qU.height) >> qU.mipmapCount - 1 === 1;
+        yU(qU.width, qU.height, DU, qU.isFourCC, (() => {
+          RU.DDSTools.UploadDDSLevels(oU.Ep(), oU, UU, qU, DU, 1)
+        }))
+      }
     }
   },
-  55433: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
+  56214: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => ZU
     });
-    var pr = tr(42634);
-    const sr = "clipPlaneFragmentDeclaration",
-      Kr = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(39975),
+      RU = yU(40012),
+      DU = yU(43371),
+      VU = yU(39979),
+      kU = yU(40088);
+    class MU {
+      constructor(UU, oU, yU, qU) {
+        this.name = UU, this.worldAxisForNormal = oU, this.worldAxisForFileX = yU, this.worldAxisForFileY = qU
+      }
     }
+    class ZU {
+      static _NearestPow2Floor(UU) {
+        return UU <= 1 ? 1 : 1 << Math.floor(Math.log2(UU))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(UU) {
+        if (!UU.isCube) return null;
+        UU.iW()?.Ep().flushFramebuffer();
+        const oU = UU.getSize().width,
+          yU = UU._sphericalPolynomialTargetSize,
+          qU = yU > 0 ? this._NearestPow2Floor(yU) : 0,
+          RU = !UU.noMipmap && !0 === UU._texture?.generateMipMaps,
+          DU = qU > 0 && qU < oU && RU,
+          VU = DU ? Math.max(0, Math.round(Math.log2(oU / qU))) : 0,
+          kU = DU ? Math.max(1, Math.floor(oU / Math.pow(2, VU))) : oU,
+          MU = UU.readPixels(0, VU, void 0, !1),
+          ZU = UU.readPixels(1, VU, void 0, !1);
+        let nU, TU;
+        UU.isRenderTarget ? (nU = UU.readPixels(3, VU, void 0, !1), TU = UU.readPixels(2, VU, void 0, !1)) : (nU = UU.readPixels(2, VU, void 0, !1), TU = UU.readPixels(3, VU, void 0, !1));
+        const hU = UU.readPixels(4, VU, void 0, !1),
+          PU = UU.readPixels(5, VU, void 0, !1),
+          pU = UU.gammaSpace,
+          mU = qU > 0 && qU < oU && !DU;
+        return new Promise((UU => {
+          Promise.all([ZU, MU, nU, TU, hU, PU]).then((yU => {
+            let [RU, DU, VU, MU, ZU, nU] = yU, TU = kU;
+            if (mU) {
+              const UU = 4;
+              RU = this._DownsampleFace(RU, oU, qU, UU), DU = this._DownsampleFace(DU, oU, qU, UU), VU = this._DownsampleFace(VU, oU, qU, UU), MU = this._DownsampleFace(MU, oU, qU, UU), ZU = this._DownsampleFace(ZU, oU, qU, UU), nU = this._DownsampleFace(nU, oU, qU, UU), TU = qU
+            }
+            const hU = {
+              size: TU,
+              right: DU,
+              left: RU,
+              up: VU,
+              down: MU,
+              front: ZU,
+              back: nU,
+              format: 5,
+              type: RU instanceof Float32Array ? 1 : 0,
+              gammaSpace: pU
+            };
+            UU(this.ConvertCubeMapToSphericalPolynomial(hU))
+          }))
+        }))
+      }
+      static _AreaElement(UU, oU) {
+        return Math.atan2(UU * oU, Math.sqrt(UU * UU + oU * oU + 1))
+      }
+      static _DownsampleFace(UU, oU, yU, qU) {
+        const RU = UU instanceof Float32Array ? UU : Float32Array.from(UU),
+          DU = yU * yU * qU,
+          VU = new Float32Array(DU),
+          kU = oU / yU,
+          MU = 1 / (kU * kU);
+        for (let nU = 0; nU < yU; nU++) {
+          const UU = Math.floor(nU * kU),
+            DU = Math.floor((nU + 1) * kU);
+          for (let ZU = 0; ZU < yU; ZU++) {
+            const TU = Math.floor(ZU * kU),
+              hU = Math.floor((ZU + 1) * kU),
+              PU = (nU * yU + ZU) * qU;
+            for (let yU = 0; yU < qU; yU++) {
+              let kU = 0;
+              for (let VU = UU; VU < DU; VU++)
+                for (let UU = TU; UU < hU; UU++) kU += RU[(VU * oU + UU) * qU + yU];
+              VU[PU + yU] = kU * MU
+            }
+          }
+        }
+        if (UU instanceof Float32Array) return VU;
+        const ZU = new(0, UU.constructor)(DU);
+        for (let nU = 0; nU < DU; nU++) ZU[nU] = VU[nU] + .5 | 0;
+        return ZU
+      }
+      static ConvertCubeMapToSphericalPolynomial(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const yU = oU > 0 ? this._NearestPow2Floor(oU) : 0;
+        if (yU > 0 && UU.size > yU) {
+          const oU = 5 === UU.format ? 4 : 3,
+            qU = ["right", "left", "up", "down", "front", "back"],
+            RU = {};
+          for (const DU of qU) RU[DU] = this._DownsampleFace(UU[DU], UU.size, yU, oU);
+          UU = {
+            ...UU,
+            ...RU,
+            size: yU
+          }
+        }
+        const qU = new DU.c;
+        let MU = 0;
+        const ZU = 2 / UU.size,
+          nU = ZU,
+          TU = .5 * ZU,
+          hU = TU - 1;
+        for (let DU = 0; DU < 6; DU++) {
+          const oU = this._FileFaces[DU],
+            yU = UU[oU.name];
+          let PU = hU;
+          const pU = 5 === UU.format ? 4 : 3;
+          for (let DU = 0; DU < UU.size; DU++) {
+            let mU = hU;
+            for (let nU = 0; nU < UU.size; nU++) {
+              const hU = oU.worldAxisForFileX.scale(mU).add(oU.worldAxisForFileY.scale(PU)).add(oU.worldAxisForNormal);
+              hU.normalize();
+              const CU = this._AreaElement(mU - TU, PU - TU) - this._AreaElement(mU - TU, PU + TU) - this._AreaElement(mU + TU, PU - TU) + this._AreaElement(mU + TU, PU + TU);
+              let wU = yU[DU * UU.size * pU + nU * pU + 0],
+                KU = yU[DU * UU.size * pU + nU * pU + 1],
+                FU = yU[DU * UU.size * pU + nU * pU + 2];
+              isNaN(wU) && (wU = 0), isNaN(KU) && (KU = 0), isNaN(FU) && (FU = 0), 0 === UU.type && (wU /= 255, KU /= 255, FU /= 255), UU.gammaSpace && (wU = Math.pow((0, RU.Clamp)(wU), VU.h), KU = Math.pow((0, RU.Clamp)(KU), VU.h), FU = Math.pow((0, RU.Clamp)(FU), VU.h));
+              const eU = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const UU = Math.max(wU, KU, FU);
+                if (UU > eU) {
+                  const oU = eU / UU;
+                  wU *= oU, KU *= oU, FU *= oU
+                }
+              } else wU = (0, RU.Clamp)(wU, 0, eU), KU = (0, RU.Clamp)(KU, 0, eU), FU = (0, RU.Clamp)(FU, 0, eU);
+              const lU = new kU.d(wU, KU, FU);
+              qU.addLight(hU, lU, CU), MU += CU, mU += ZU
+            }
+            PU += nU
+          }
+        }
+        const PU = 6 * (4 * Math.PI) / 6 / MU;
+        return qU.scaleInPlace(PU), qU.convertIncidentRadianceToIrradiance(), qU.convertIrradianceToLambertianRadiance(), DU.d.FromHarmonics(qU)
+      }
+    }
+    ZU._FileFaces = [new MU("right", new qU.q(1, 0, 0), new qU.q(0, 0, -1), new qU.q(0, -1, 0)), new MU("left", new qU.q(-1, 0, 0), new qU.q(0, 0, 1), new qU.q(0, -1, 0)), new MU("up", new qU.q(0, 1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, 1)), new MU("down", new qU.q(0, -1, 0), new qU.q(1, 0, 0), new qU.q(0, 0, -1)), new MU("front", new qU.q(0, 0, 1), new qU.q(1, 0, 0), new qU.q(0, -1, 0)), new MU("back", new qU.q(0, 0, -1), new qU.q(-1, 0, 0), new qU.q(0, -1, 0))], ZU.MAX_HDRI_VALUE = 4096, ZU.PRESERVE_CLAMPED_COLORS = !1
   },
-  55472: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr
+  56209: (UU, oU, yU) => {
+    yU.d(oU, {
+      DDSTools: () => pU
     });
-    var pr = tr(42634);
-    const sr = "fogFragment",
-      Kr = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(40012),
+      RU = yU(41680),
+      DU = yU(56214),
+      VU = yU(43452);
+    const kU = 131072,
+      MU = 131072;
+
+    function ZU(UU) {
+      return UU.charCodeAt(0) + (UU.charCodeAt(1) << 8) + (UU.charCodeAt(2) << 16) + (UU.charCodeAt(3) << 24)
     }
-  },
-  55442: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "fogFragmentDeclaration",
-      Kr = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    const nU = ZU("DXT1"),
+      TU = ZU("DXT3"),
+      hU = ZU("DXT5"),
+      PU = ZU("DX10");
+    class pU {
+      static GetDDSInfo(UU) {
+        const oU = new Int32Array(UU.buffer, UU.byteOffset, 31),
+          yU = new Int32Array(UU.buffer, UU.byteOffset, 35);
+        let qU = 1;
+        oU[2] & kU && (qU = Math.max(1, oU[7]));
+        const RU = oU[21],
+          DU = RU === PU ? yU[32] : 0;
+        let VU = 0;
+        switch (RU) {
+          case 113:
+            VU = 2;
+            break;
+          case 116:
+            VU = 1;
+            break;
+          case PU:
+            if (10 === DU) {
+              VU = 2;
+              break
+            }
+            if (2 === DU) {
+              VU = 1;
+              break
+            }
+        }
+        return {
+          width: oU[4],
+          height: oU[3],
+          mipmapCount: qU,
+          isFourCC: 4 === (4 & oU[20]),
+          isRGB: 64 === (64 & oU[20]),
+          isLuminance: (oU[20] & MU) === MU,
+          isCube: 512 === (512 & oU[28]),
+          isCompressed: RU === nU || RU === TU || RU === hU,
+          dxgiFormat: DU,
+          textureType: VU
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Float32Array(qU),
+          MU = new Uint16Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = (0, VU.b)(MU[yU]), kU[ZU + 1] = (0, VU.b)(MU[yU + 1]), kU[ZU + 2] = (0, VU.b)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = DU : kU[ZU + 3] = (0, VU.b)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const kU = new Uint16Array(qU),
+            MU = new Uint16Array(RU, yU);
+          let ZU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              kU[ZU] = MU[qU], kU[ZU + 1] = MU[qU + 1], kU[ZU + 2] = MU[qU + 2], kU[ZU + 3] = (0, VU.g)(DU), ZU += 4
+            }
+          return kU
+        }
+        return new Uint16Array(RU, yU, qU)
+      }
+      static _GetFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        if (pU.StoreLODInAlphaChannel) {
+          const VU = new Float32Array(qU),
+            kU = new Float32Array(RU, yU);
+          let MU = 0;
+          for (let yU = 0; yU < oU; yU++)
+            for (let oU = 0; oU < UU; oU++) {
+              const qU = 4 * (oU + yU * UU);
+              VU[MU] = kU[qU], VU[MU + 1] = kU[qU + 1], VU[MU + 2] = kU[qU + 2], VU[MU + 3] = DU, MU += 4
+            }
+          return VU
+        }
+        return new Float32Array(RU, yU, qU)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(UU, oU, yU, qU, RU, DU) {
+        const kU = new Uint16Array(qU),
+          MU = new Float32Array(RU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) kU[ZU] = (0, VU.g)(MU[ZU]), kU[ZU + 1] = (0, VU.g)(MU[ZU + 1]), kU[ZU + 2] = (0, VU.g)(MU[ZU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = (0, VU.g)(DU) : kU[ZU + 3] = (0, VU.g)(MU[ZU + 3]), ZU += 4;
+        return kU
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, VU) {
+        const kU = new Uint8Array(RU),
+          MU = new Float32Array(DU, yU);
+        let ZU = 0;
+        for (let nU = 0; nU < oU; nU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + nU * UU);
+            kU[ZU] = 255 * (0, qU.Clamp)(MU[yU]), kU[ZU + 1] = 255 * (0, qU.Clamp)(MU[yU + 1]), kU[ZU + 2] = 255 * (0, qU.Clamp)(MU[yU + 2]), pU.StoreLODInAlphaChannel ? kU[ZU + 3] = VU : kU[ZU + 3] = 255 * (0, qU.Clamp)(MU[yU + 3]), ZU += 4
+          }
+        return kU
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(UU, oU, yU, RU, DU, kU) {
+        const MU = new Uint8Array(RU),
+          ZU = new Uint16Array(DU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + TU * UU);
+            MU[nU] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU])), MU[nU + 1] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 1])), MU[nU + 2] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 2])), pU.StoreLODInAlphaChannel ? MU[nU + 3] = kU : MU[nU + 3] = 255 * (0, qU.Clamp)((0, VU.b)(ZU[yU + 3])), nU += 4
+          }
+        return MU
+      }
+      static _GetRGBAArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
+        const ZU = new Uint8Array(qU),
+          nU = new Uint8Array(RU, yU);
+        let TU = 0;
+        for (let hU = 0; hU < oU; hU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 4 * (oU + hU * UU);
+            ZU[TU] = nU[yU + DU], ZU[TU + 1] = nU[yU + VU], ZU[TU + 2] = nU[yU + kU], ZU[TU + 3] = nU[yU + MU], TU += 4
+          }
+        return ZU
+      }
+      static _ExtractLongWordOrder(UU) {
+        return 0 === UU || 255 === UU || -16777216 === UU ? 0 : 1 + pU._ExtractLongWordOrder(UU >> 8)
+      }
+      static _GetRGBArrayBuffer(UU, oU, yU, qU, RU, DU, VU, kU) {
+        const MU = new Uint8Array(qU),
+          ZU = new Uint8Array(RU, yU);
+        let nU = 0;
+        for (let TU = 0; TU < oU; TU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = 3 * (oU + TU * UU);
+            MU[nU] = ZU[yU + DU], MU[nU + 1] = ZU[yU + VU], MU[nU + 2] = ZU[yU + kU], nU += 3
+          }
+        return MU
+      }
+      static _GetLuminanceArrayBuffer(UU, oU, yU, qU, RU) {
+        const DU = new Uint8Array(qU),
+          VU = new Uint8Array(RU, yU);
+        let kU = 0;
+        for (let MU = 0; MU < oU; MU++)
+          for (let oU = 0; oU < UU; oU++) {
+            const yU = oU + MU * UU;
+            DU[kU] = VU[yU], kU++
+          }
+        return DU
+      }
+      static UploadDDSLevels(UU, oU, yU, qU, VU, MU) {
+        let ZU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          mU = arguments.length > 7 ? arguments[7] : void 0,
+          CU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          wU = null;
+        qU.sphericalPolynomial && (wU = []);
+        const KU = !!UU.getCaps().s3tc;
+        oU.generateMipMaps = VU;
+        const FU = new Int32Array(yU.buffer, yU.byteOffset, 31);
+        let eU, lU, sU, rU, aU, OU, JU, GU = 0,
+          YU = 0,
+          QU = 1;
+        if (542327876 !== FU[0]) return void RU.d.Error("Invalid magic number in DDS header");
+        if (!qU.isFourCC && !qU.isRGB && !qU.isLuminance) return void RU.d.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (qU.isCompressed && !KU) return void RU.d.Error("Compressed textures are not supported on this platform.");
+        let AU = FU[22];
+        rU = FU[1] + 4;
+        let HU = !1;
+        if (qU.isFourCC) switch (eU = FU[21], eU) {
+          case nU:
+            QU = 8, YU = 33777;
+            break;
+          case TU:
+            QU = 16, YU = 33778;
+            break;
+          case hU:
+            QU = 16, YU = 33779;
+            break;
+          case 113:
+            HU = !0, AU = 64;
+            break;
+          case 116:
+            HU = !0, AU = 128;
+            break;
+          case PU: {
+            rU += 20;
+            let UU = !1;
+            switch (qU.dxgiFormat) {
+              case 10:
+                HU = !0, AU = 64, UU = !0;
+                break;
+              case 2:
+                HU = !0, AU = 128, UU = !0;
+                break;
+              case 88:
+                qU.isRGB = !0, qU.isFourCC = !1, AU = 32, UU = !0
+            }
+            if (UU) break
+          }
+          default:
+            return void RU.d.Error(["Unsupported FourCC code:", (bU = eU, String.fromCharCode(255 & bU, bU >> 8 & 255, bU >> 16 & 255, bU >> 24 & 255))])
+        }
+        var bU;
+        const xU = pU._ExtractLongWordOrder(FU[23]),
+          NU = pU._ExtractLongWordOrder(FU[24]),
+          zU = pU._ExtractLongWordOrder(FU[25]),
+          vU = pU._ExtractLongWordOrder(FU[26]);
+        HU && (YU = UU._getRGBABufferInternalSizedFormat(qU.textureType)), OU = 1, FU[2] & kU && !1 !== VU && (OU = Math.max(1, FU[7]));
+        const tU = mU || 0,
+          gU = UU.getCaps();
+        for (let RU = tU; RU < MU; RU++) {
+          for (lU = FU[4], sU = FU[3], JU = 0; JU < OU; ++JU) {
+            if (-1 === ZU || ZU === JU) {
+              const DU = -1 === ZU ? JU : 0;
+              if (!qU.isCompressed && qU.isFourCC) {
+                oU.format = 5, GU = lU * sU * 4;
+                let qU = null;
+                if (UU._badOS || UU._badDesktopOS || !gU.textureHalfFloat && !gU.textureFloat) 128 === AU ? (qU = pU._GetFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))) : 64 === AU && (qU = pU._GetHalfFloatAsUIntRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(pU._GetHalfFloatAsFloatRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU))), oU.type = 0;
+                else {
+                  const UU = gU.textureFloat && (CU && gU.textureFloatLinearFiltering || !CU),
+                    RU = gU.textureHalfFloat && (CU && gU.textureHalfFloatLinearFiltering || !CU),
+                    VU = (128 === AU || 64 === AU && !RU) && UU ? 1 : (64 === AU || 128 === AU && !UU) && RU ? 2 : 0;
+                  let kU, MU = null;
+                  if (128 === AU) switch (VU) {
+                    case 1:
+                      kU = pU._GetFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetFloatAsHalfFloatRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetFloatAsUIntRGBAArrayBuffer, MU = pU._GetFloatRGBAArrayBuffer
+                  } else switch (VU) {
+                    case 1:
+                      kU = pU._GetHalfFloatAsFloatRGBAArrayBuffer, MU = null;
+                      break;
+                    case 2:
+                      kU = pU._GetHalfFloatRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      kU = pU._GetHalfFloatAsUIntRGBAArrayBuffer, MU = pU._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  oU.type = VU, qU = kU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU), wU && 0 == DU && wU.push(MU ? MU(lU, sU, yU.byteOffset + rU, GU, yU.buffer, DU) : qU)
+                }
+                qU && UU._uploadDataToTextureDirectly(oU, qU, RU, DU)
+              } else if (qU.isRGB) oU.type = 0, 24 === AU ? (oU.format = 4, GU = lU * sU * 3, aU = pU._GetRGBArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU)) : (oU.format = 5, GU = lU * sU * 4, aU = pU._GetRGBAArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer, xU, NU, zU, vU), UU._uploadDataToTextureDirectly(oU, aU, RU, DU));
+              else if (qU.isLuminance) {
+                const qU = UU._getUnpackAlignement(),
+                  VU = lU;
+                GU = Math.floor((lU + qU - 1) / qU) * qU * (sU - 1) + VU, aU = pU._GetLuminanceArrayBuffer(lU, sU, yU.byteOffset + rU, GU, yU.buffer), oU.format = 1, oU.type = 0, UU._uploadDataToTextureDirectly(oU, aU, RU, DU)
+              } else GU = Math.max(4, lU) / 4 * Math.max(4, sU) / 4 * QU, aU = new Uint8Array(yU.buffer, yU.byteOffset + rU, GU), oU.type = 0, UU._uploadCompressedDataToTextureDirectly(oU, YU, lU, sU, aU, RU, DU)
+            }
+            rU += AU ? lU * sU * (AU / 8) : GU, lU *= .5, sU *= .5, lU = Math.max(1, lU), sU = Math.max(1, sU)
+          }
+          if (void 0 !== mU) break
+        }
+        wU && wU.length > 0 ? qU.sphericalPolynomial = DU.e.ConvertCubeMapToSphericalPolynomial({
+          size: FU[4],
+          right: wU[0],
+          left: wU[1],
+          up: wU[2],
+          down: wU[3],
+          front: wU[4],
+          back: wU[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : qU.sphericalPolynomial = void 0
+      }
     }
-  },
-  55169: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "helperFunctions",
-      Kr = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  55242: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "logDepthDeclaration",
-      Kr = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  55468: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "logDepthFragment",
-      Kr = "#ifdef LOGARITHMICDEPTH\ngl_FragDepthEXT=log2(vFragmentDepth)*logarithmicDepthConstant*0.5;\n#endif\n";
-    pr.b.IncludesShadersStore[sr] || (pr.b.IncludesShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
-    }
-  },
-  65571: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      skyPixelShader: () => Zr
-    });
-    var pr = tr(42634),
-      sr = tr(55433),
-      Kr = tr(55242),
-      Cr = tr(55442),
-      br = tr(55169),
-      kr = tr(55446),
-      Sr = tr(55468),
-      Rr = tr(55472);
-    const Nr = "imageProcessingCompatibility",
-      yr = "#ifdef IMAGEPROCESSINGPOSTPROCESS\ngl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(2.2));\n#endif\n";
-    pr.b.IncludesShadersStore[Nr] || (pr.b.IncludesShadersStore[Nr] = yr);
-    const qr = {
-        name: Nr,
-        shader: yr
-      },
-      Br = "skyPixelShader",
-      ar = "precision highp float;varying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<clipPlaneFragmentDeclaration>\nuniform vec3 cameraPosition;uniform vec3 cameraOffset;uniform vec3 up;uniform float luminance;uniform float turbidity;uniform float rayleigh;uniform float mieCoefficient;uniform float mieDirectionalG;uniform vec3 sunPosition;uniform float cloudiness;\n#ifdef SKY_RAW_HDR_OUTPUT\nuniform float maxColorValue;\n#endif\n#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\nconst float e=2.71828182845904523536028747135266249775724709369995957;const float pi=3.141592653589793238462643383279502884197169;const float n=1.0003;const float N=2.545E25;const float pn=0.035;const vec3 lambda=vec3(680E-9,550E-9,450E-9);const vec3 K=vec3(0.686,0.678,0.666);const float v=4.0;const float rayleighZenithLength=8.4E3;const float mieZenithLength=1.25E3;const float EE=1000.0;const float sunAngularDiameterCos=0.999956676946448443553574619906976478926848692873900859324;const float cutoffAngle=pi/1.95;const float steepness=1.5;const float CLOUD_TAU_MAX=15.0;const float CLOUD_G=0.5;const float CLOUD_G_BACK=-0.5;const float CLOUD_BACK_WEIGHT=0.2;vec3 totalRayleigh(vec3 lambda)\n{return (8.0*pow(pi,3.0)*pow(pow(n,2.0)-1.0,2.0)*(6.0+3.0*pn))/(3.0*N*pow(lambda,vec3(4.0))*(6.0-7.0*pn));}\nvec3 simplifiedRayleigh()\n{return 0.0005/vec3(94,40,18);}\nfloat rayleighPhase(float cosTheta)\n{ \nreturn (3.0/(16.0*pi))*(1.0+pow(cosTheta,2.0));}\nvec3 totalMie(vec3 lambda,vec3 K,float T)\n{float c=(0.2*T )*10E-18;return 0.434*c*pi*pow((2.0*pi)/lambda,vec3(v-2.0))*K;}\nfloat hgPhase(float cosTheta,float g)\n{return (1.0/(4.0*pi))*((1.0-pow(g,2.0))/pow(1.0-2.0*g*cosTheta+pow(g,2.0),1.5));}\nfloat cloudPhase(float cosTheta,float gForward)\n{return mix(hgPhase(cosTheta,gForward),hgPhase(cosTheta,CLOUD_G_BACK),CLOUD_BACK_WEIGHT);}\nfloat sunIntensity(float zenithAngleCos)\n{return EE*max(0.0,1.0-exp((-(cutoffAngle-acos(zenithAngleCos))/steepness)));}\nfloat A=0.15;float B=0.50;float C=0.10;float D=0.20;float EEE=0.02;float F=0.30;float W=1000.0;vec3 Uncharted2Tonemap(vec3 x)\n{return ((x*(A*x+C*B)+D*EEE)/(x*(A*x+B)+D*F))-EEE/F;}\n#if DITHER\n#include<helperFunctions>\n#endif\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat sunfade=1.0-clamp(1.0-exp((sunPosition.y/450000.0)),0.0,1.0);float rayleighCoefficient=rayleigh-(1.0*(1.0-sunfade));vec3 sunDirection=normalize(sunPosition);float sunE=sunIntensity(dot(sunDirection,up));vec3 betaR=simplifiedRayleigh()*rayleighCoefficient;vec3 betaM=totalMie(lambda,K,turbidity)*mieCoefficient;float zenithAngle=acos(max(0.0,dot(up,normalize(vPositionW-cameraPosition+cameraOffset))));float sR=rayleighZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));float sM=mieZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));vec3 Fex=exp(-(betaR*sR+betaM*sM));float cosTheta=dot(normalize(vPositionW-cameraPosition),sunDirection);float rPhase=rayleighPhase(cosTheta*0.5+0.5);vec3 betaRTheta=betaR*rPhase;float mPhase=hgPhase(cosTheta,mieDirectionalG);vec3 betaMTheta=betaM*mPhase;vec3 Lin=pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*(1.0-Fex),vec3(1.5));Lin*=mix(vec3(1.0),pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*Fex,vec3(1.0/2.0)),clamp(pow(1.0-dot(up,sunDirection),5.0),0.0,1.0));vec3 direction=normalize(vPositionW-cameraPosition);float theta=acos(direction.y);float phi=atan(direction.z,direction.x);vec2 uv=vec2(phi,theta)/vec2(2.0*pi,pi)+vec2(0.5,0.0);vec3 L0=vec3(0.1)*Fex;float sundiskTerm;if (cloudiness>0.0) {float cloudTau=cloudiness*CLOUD_TAU_MAX;float cloudT=exp(-cloudTau);float cloudG=CLOUD_G*cloudT;float omegaSun=2.0*pi*(1.0-sunAngularDiameterCos);float sharpDisk=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);sundiskTerm=cloudT*sharpDisk+(1.0-cloudT)*omegaSun*cloudPhase(cosTheta,cloudG);} else {sundiskTerm=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);}\nL0+=(sunE*19000.0*Fex)*sundiskTerm;vec3 texColor=(Lin+L0);texColor*=0.04 ;texColor+=vec3(0.0,0.001,0.0025)*0.3;\n#ifdef SKY_RAW_HDR_OUTPUT\nvec3 retColor=texColor*luminance;\n#else\nvec3 whiteScale=1.0/Uncharted2Tonemap(vec3(W));float g_fMaxLuminance=1.0;float fLumScaled=0.1/luminance;float fLumCompressed=(fLumScaled*(1.0+(fLumScaled/(g_fMaxLuminance*g_fMaxLuminance))))/(1.0+fLumScaled);float ExposureBias=fLumCompressed;vec3 curr=Uncharted2Tonemap((log2(2.0/pow(luminance,4.0)))*texColor);vec3 retColor=curr*whiteScale;\n#endif\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat alpha=1.0;\n#ifdef VERTEXCOLOR\nretColor.rgb*=vColor.rgb;\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=vColor.a;\n#endif\n#if DITHER\nretColor.rgb+=dither(gl_FragCoord.xy,0.5);\n#endif\n#ifdef SKY_RAW_HDR_OUTPUT\nvec4 color=vec4(clamp(retColor.rgb,0.0,maxColorValue),alpha);\n#else\nvec4 color=clamp(vec4(retColor.rgb,alpha),0.0,1.0);\n#endif\n#include<logDepthFragment>\n#include<fogFragment>\ngl_FragColor=color;\n#ifndef SKY_RAW_HDR_OUTPUT\n#include<imageProcessingCompatibility>\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
-    pr.b.ShadersStore[Br] || (pr.b.ShadersStore[Br] = ar);
-    const er = [sr.c, Kr.e, Cr.e, br.c, kr.e, Sr.c, Rr.b, qr];
-    for (const vr of er) pr.b.IncludesShadersStore[vr.name] || (pr.b.IncludesShadersStore[vr.name] = vr.shader);
-    const Zr = {
-      name: Br,
-      shader: ar
-    }
+    pU.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

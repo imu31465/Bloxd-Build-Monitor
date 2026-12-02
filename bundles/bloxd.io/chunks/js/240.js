@@ -1,970 +1,1961 @@
 export const id = 240;
-export const ids = [240, 262];
+export const ids = [240];
 export const modules = {
-  38123: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      capturePreviewPicture: () => Ir,
-      holdPreviewsLow: () => Cr.g,
-      openLiveFigure: () => dr,
-      pageRenderBackend: () => Tr.z,
-      rasterNametag: () => mr
-    });
-    var pr = tr(1378),
-      sr = tr(3846),
-      Kr = tr(36010),
-      Cr = tr(38125),
-      br = tr(38127),
-      kr = tr(35995),
-      Sr = tr(38132),
-      Rr = tr(38232),
-      Nr = tr(5030);
-    var yr = tr(5049);
-    var qr = tr(5038);
-    const Br = new(tr(38263).e)(new URL(tr.p + tr.u(42), tr.b), {
-      name: "figurePictureWorker",
-      type: "module"
-    });
-    var ar = tr(1894),
-      er = tr(107);
-    const Zr = 3e4,
-      vr = 1e4;
-    let wr = null,
-      xr = !1,
-      jr = 0;
-    const gr = new Map;
-    const cr = !1;
-
-    function lr() {
-      return !xr && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, er.isWebKit)()
-    }
-
-    function fr(rr) {
-      var Lr;
-      xr || console.warn(`[loading-character] pictures are taken on the page, as their worker ${rr}`), xr = !0, null === (Lr = wr) || void 0 === Lr || Lr.then((rr => {
-        rr.terminate()
-      }), (() => {})), wr = null;
-      for (const tr of gr.values()) tr("failed");
-      gr.clear()
-    }
-
-    function ur() {
-      return wr ??= (async () => {
-        const rr = await async function() {
-          return await Br.ready(), Br.start()
-        }(), Lr = new Promise(((Lr, tr) => {
-          rr.onmessage = tr => {
-            var pr;
-            let {
-              data: sr
-            } = tr;
-            "started" !== sr.type ? "failed" !== sr.type ? (null === (pr = gr.get(sr.id)) || void 0 === pr || pr(sr.url), gr.delete(sr.id)) : fr(`failed a picture (${sr.message})`) : Lr(rr)
-          }, rr.onerror = rr => {
-            rr.preventDefault();
-            const Lr = rr.message || "its script did not load or run";
-            fr(`stopped (${Lr})`), tr(new Error(Lr))
-          }
-        }));
-        return (0, ar.h)(Lr, Zr, `did not start in ${Zr/1e3} s`).catch((Lr => {
-          throw rr.terminate(), Lr
-        }))
-      })(), wr
-    }
-    const Hr = 480,
-      Er = {
-        page: "bloxd-figure-picture-page",
-        snapshot: "bloxd-figure-picture-snapshot",
-        worker: "bloxd-figure-picture-worker",
-        keep: "bloxd-figure-picture-keep"
-      };
-
-    function Yr(rr, Lr) {
-      try {
-        performance.measure(rr, {
-          start: Lr,
-          end: performance.now()
-        })
-      } catch {}
-    }
-
-    function Fr(rr) {
-      const Lr = Math.min(rr.width, Math.round(rr.height * Nr.h));
-      return {
-        canvas: rr,
-        x: Math.round((rr.width - Lr) / 2),
-        width: Lr
-      }
-    }
-
-    function ir(rr, Lr, tr, pr) {
-      return new Promise((sr => {
-        let Kr = !1;
-        const br = pr => {
-          (0, Cr.d)((() => {
-            if (!Lr() || !rr.isConnected) return void sr();
-            const Cr = Fr(rr),
-              kr = nr(Cr);
-            if (null === kr) return void sr();
-            const Sr = tr.wanted(kr.height);
-            if ("take" !== Sr) return "eN" === Sr && tr.eN(), void sr();
-            const Rr = (0, qr.q)(),
-              Nr = () => {
-                pr > 1 && Lr() ? br(pr - 1) : sr()
-              },
-              yr = rr => {
-                const Lr = performance.now();
-                tr.taken(rr, kr.height, Rr), Yr(Er.keep, Lr)
-              },
-              Br = performance.now(),
-              Zr = !Kr && tr.offThread() && cr && lr() ? function(rr, Lr) {
-                const {
-                  canvas: tr,
-                  x: pr,
-                  width: sr
-                } = rr;
-                try {
-                  if ((0, er.isBlink)()) {
-                    const rr = {
-                      resizeWidth: Lr.width,
-                      resizeHeight: Lr.height,
-                      resizeQuality: "low"
-                    };
-                    return createImageBitmap(tr, pr, 0, sr, tr.height, rr).then((rr => ({
-                      bitmap: rr,
-                      crop: {
-                        x: 0,
-                        width: rr.width
-                      }
-                    })))
-                  }
-                  return createImageBitmap(tr).then((rr => ({
-                    bitmap: rr,
-                    crop: {
-                      x: pr,
-                      width: sr
-                    }
-                  })))
-                } catch {
-                  return null
-                }
-              }(Cr, kr) : null;
-            if (null === Zr) {
-              const rr = Dr(Cr);
-              return Yr(Er.page, Br), null === rr ? void Nr() : (yr(rr), void sr())
-            }
-            Yr(Er.snapshot, Br);
-            (async () => {
-              let rr;
-              try {
-                rr = await Zr
-              } catch {
-                return Kr = !0, void Nr()
-              }
-              const Lr = await async function(rr, Lr, tr, pr) {
-                let sr = null;
-                if (!xr) try {
-                  sr = await ur()
-                } catch (Sr) {
-                  fr(`did not start (${String(Sr)})`)
-                }
-                if (null === sr || xr) return rr.close(), "failed";
-                const Kr = ++jr,
-                  Cr = new Promise((rr => {
-                    gr.set(Kr, rr)
-                  })),
-                  br = {
-                    type: "picture",
-                    id: Kr,
-                    bitmap: rr,
-                    crop: Lr,
-                    width: tr,
-                    height: pr
-                  };
-                try {
-                  sr.postMessage(br, [rr])
-                } catch (Sr) {
-                  return gr.delete(Kr), rr.close(), fr(`refused a picture (${String(Sr)})`), "failed"
-                }
-                const kr = `did not answer in ${vr/1e3} s`;
-                return (0, ar.h)(Cr, vr, kr).catch((() => (fr(kr), "failed")))
-              }(rr.bitmap, rr.crop, kr.width, kr.height).catch((() => "failed"));
-              Yr(Er.worker, Br), null !== Lr && "failed" !== Lr ? (yr(Lr), sr()) : Nr()
-            })()
-          }))
-        };
-        br(pr)
-      }))
-    }
-
-    function nr(rr) {
-      let {
-        canvas: Lr,
-        width: tr
-      } = rr;
-      if (0 === tr || 0 === Lr.height) return null;
-      const pr = Math.min(1, Hr / Lr.height);
-      return {
-        width: Math.max(1, Math.round(tr * pr)),
-        height: Math.max(1, Math.round(Lr.height * pr))
-      }
-    }
-
-    function Dr(rr) {
-      const Lr = nr(rr);
-      if (null === Lr) return null;
-      const {
-        canvas: tr,
-        x: pr,
-        width: sr
-      } = rr, Kr = document.createElement("canvas");
-      Kr.width = Lr.width, Kr.height = Lr.height;
-      const Cr = Kr.getContext("2d", {
-        willReadFrequently: !0
-      });
-      return Cr ? (Cr.drawImage(tr, pr, 0, sr, tr.height, 0, 0, Kr.width, Kr.height), function(rr) {
-        for (let Lr = 3; Lr < rr.length; Lr += 4)
-          if (0 !== rr[Lr]) return !0;
-        return !1
-      }(Cr.getImageData(0, 0, Kr.width, Kr.height).data) ? Kr.toDataURL("image/webp", .85) : null) : null
-    }
-    var Tr = tr(38271);
-    const Jr = 16,
-      Wr = {
-        minGapMs: 250,
-        now: () => performance.now(),
-        skip: Cr.w
-      },
-      Pr = 30,
-      or = 1e4,
-      Or = br.e * Nr.h / Nr.e,
-      Ar = 40;
-
-    function dr(rr, Lr, tr, Sr) {
-      let Rr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
-        dx: 0,
-        dy: 0
-      });
-      const Nr = Kr.i.openCharacter(rr, "player");
-      let qr = !1,
-        Br = !1,
-        ar = null;
-      const er = {
-        alpha: Kr.e.player.yaw,
-        beta: Kr.e.player.pitch
-      };
-      let Zr = er,
-        vr = null;
-      const wr = () => {
-          var rr;
-          null === (rr = vr) || void 0 === rr || rr(), vr = null
-        },
-        xr = (rr, Lr) => {
-          Zr = (0, kr.i)(Zr, rr, Lr), Nr.setOrbit({
-            yaw: Zr.alpha,
-            pitch: Zr.beta
-          })
-        };
-      let jr = null,
-        gr = null;
-      const cr = (rr, Lr) => {
-          (0, yr.j)((() => qr ? {
-            dx: 0,
-            dy: 0
-          } : rr()), ((rr, Lr) => {
-            qr || xr(rr, Lr)
-          }), Cr.d, (() => {
-            qr || Lr()
-          }))
-        },
-        lr = async () => {
-          const rr = Nr.dev.canvas(),
-            Lr = await (pr = () => rr.isConnected && function(rr) {
-              const Lr = Mr(Fr(rr), Jr);
-              return null !== Lr && hr(Lr.pixels)
-            }(rr), sr = Cr.d, Kr = () => !qr && Nr.isReady(), br = Wr, new Promise((rr => {
-              let Lr = Number.NEGATIVE_INFINITY;
-              const tr = () => {
-                sr((() => {
-                  try {
-                    if (!Kr()) return void rr(!1);
-                    if (br.skip()) return void rr(!0);
-                    const sr = br.now();
-                    if (sr - Lr >= br.minGapMs && (Lr = sr, pr())) return void rr(!0);
-                    tr()
-                  } catch (sr) {
-                    console.warn("[loading-character] couldn't read a figure's frame", sr), rr(!1)
-                  }
-                }))
-              };
-              tr()
-            })));
-          var pr, sr, Kr, br;
-          return !Lr || qr || Br || (Br = !0, cr(Rr, (() => {
-            Br && tr(!0)
-          }))), Lr
-        };
-      return Nr.ready.then((() => {
-        if (qr) return !1;
-        for (const Cr of pr.t) {
-          var rr;
-          Nr.setCosmetic(Cr, null !== (rr = Lr.cosmetics[Cr]) && void 0 !== rr ? rr : (0, sr.b)(Cr))
-        }
-        const tr = Promise.all(pr.t.map((rr => Nr.untilDrawn(rr)))).then((() => !0)),
-          Kr = new Promise((rr => {
-            setTimeout((() => {
-              (0, Cr.d)((() => {
-                rr(!1)
-              }))
-            }), or)
-          }));
-        return Promise.race([tr, Kr])
-      })).then((async rr => {
-        if (!qr && Nr.isReady() && await lr() && rr) return ir(Nr.dev.canvas(), (() => !qr && Nr.isReady()), Sr, Pr)
-      })).catch((rr => {
-        console.warn("[loading-character] a figure couldn't draw", rr)
-      })), {
-        resize: (rr, Lr) => {
-          const pr = (0, br.g)(rr, Lr, window.devicePixelRatio, void 0, Or),
-            sr = null !== ar && (ar[0] !== pr[0] || ar[1] !== pr[1]);
-          ar = pr, Nr.resize(rr, Lr, Or), sr && Br && (Br = !1, tr(!1), lr())
-        },
-        turn: (rr, Lr) => {
-          wr(), !qr && Nr.isReady() && xr(rr, Lr)
-        },
-        settle: rr => {
-          if (wr(), qr || !Nr.isReady()) return;
-          const Lr = Zr,
-            tr = {
-              alpha: (0, yr.f)(Zr.alpha, er.alpha),
-              beta: er.beta
-            },
-            pr = performance.now();
-          let sr = 0;
-          const Kr = () => {
-            const Cr = (performance.now() - pr) / rr;
-            Zr = (0, yr.i)(Lr, tr, Cr), Nr.setOrbit({
-              yaw: Zr.alpha,
-              pitch: Zr.beta
-            }), sr = Cr < 1 ? requestAnimationFrame(Kr) : 0
-          };
-          sr = requestAnimationFrame(Kr), vr = () => {
-            cancelAnimationFrame(sr)
-          }
-        },
-        stopSettle: wr,
-        showTurned: cr,
-        readHitMask: () => {
-          var rr;
-          null === (rr = gr) || void 0 === rr || rr();
-          const Lr = rr => {
-            gr = (0, Cr.d)((() => {
-              gr = null;
-              const tr = Nr.dev.canvas(),
-                pr = !qr && Nr.isReady() && tr.isConnected ? function(rr) {
-                  const Lr = Mr({
-                    canvas: rr,
-                    x: 0,
-                    width: rr.width
-                  }, Ar);
-                  if (null === Lr || !hr(Lr.pixels)) return null;
-                  const tr = new Uint8Array(Lr.cols * Lr.rows);
-                  for (let pr = 0; pr < tr.length; pr++) tr[pr] = 0 !== Lr.pixels[4 * pr + 3] ? 1 : 0;
-                  return {
-                    cols: Lr.cols,
-                    rows: Lr.rows,
-                    drawn: tr
-                  }
-                }(tr) : null;
-              null !== pr ? jr = pr : rr > 1 && !qr && Lr(rr - 1)
-            }))
-          };
-          Lr(Pr)
-        },
-        hitMask: () => jr,
-        close: () => {
-          var rr;
-          qr = !0, wr(), null === (rr = gr) || void 0 === rr || rr(), Nr.close()
-        }
-      }
-    }
-
-    function Ir(rr, Lr) {
-      return new Promise((tr => {
-        const pr = sr => {
-          (0, Cr.d)((() => {
-            if (!Lr()) return void tr(null);
-            const Kr = rr.isConnected ? Dr(Fr(rr)) : null;
-            null !== Kr || sr <= 1 || !rr.isConnected ? tr(Kr) : pr(sr - 1)
-          }))
-        };
-        pr(Pr)
-      }))
-    }
-    let Xr = null;
-
-    function Mr(rr, Lr) {
-      let {
-        canvas: tr,
-        x: pr,
-        width: sr
-      } = rr;
-      if (0 === sr || 0 === tr.height) return null;
-      if (Xr ??= document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        }), null === Xr) return null;
-      const Kr = Xr.canvas;
-      Kr.height = Math.min(tr.height, Lr), Kr.width = Math.max(1, Math.round(sr * Kr.height / tr.height));
-      const Cr = Xr;
-      return Cr.imageSmoothingQuality = "high", Cr.drawImage(tr, pr, 0, sr, tr.height, 0, 0, Kr.width, Kr.height), {
-        cols: Kr.width,
-        rows: Kr.height,
-        pixels: Cr.getImageData(0, 0, Kr.width, Kr.height).data
-      }
-    }
-
-    function hr(rr) {
-      for (let Lr = 3; Lr < rr.length; Lr += 4)
-        if (0 !== rr[Lr]) return !0;
-      return !1
-    }
-    async function mr(rr) {
-      var Lr;
-      await Rr.n.load();
-      const tr = {
-          name: rr.name,
-          info: null,
-          colour: null !== (Lr = rr.nameColour) && void 0 !== Lr ? Lr : "default",
-          ranks: rr.ranks,
-          effects: [],
-          health: null,
-          gb: null,
-          hideNameSeed: null,
-          player: !rr.isYou && void 0 === rr.relation
-        },
-        pr = document.createElement("canvas");
-      pr.getContext("2d", {
-        willReadFrequently: !0
-      });
-      const [sr, Kr] = (0, Sr.e)((0, Sr.f)(Sr.c.Nametag, tr), pr, !0);
-      return 0 === sr || 0 === Kr ? null : {
-        src: pr.toDataURL("image/png"),
-        width: sr,
-        height: Kr
-      }
-    }
-  },
-  36017: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => br,
-      g: () => sr,
-      k: () => Nr
-    });
-    var pr = tr(1781);
-
-    function sr(rr) {
-      var Lr;
-      return {
-        ...br.store,
-        yaw: br.store.yaw + (null !== (Lr = pr.b[rr].previewYaw) && void 0 !== Lr ? Lr : 0)
-      }
-    }
-    const Kr = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      Cr = {
-        ...Kr,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      br = {
-        player: Kr,
-        store: Cr,
-        showcase: {
-          ...Cr,
-          target: [0, 1.9, 0]
-        }
-      };
-
-    function kr(rr, Lr) {
-      rr instanceof Promise ? rr.then(Lr).catch((rr => {
-        console.error("Couldn't open the preview", rr)
-      })) : Lr(rr)
-    }
-    class Sr {
-      constructor(rr) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, kr(rr, (rr => {
-          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
-        }))
-      }
-      show(rr) {
-        var Lr;
-        this.view = rr, null === (Lr = this.opened) || void 0 === Lr || Lr.show(rr)
-      }
-      resize(rr, Lr) {
-        var tr;
-        this.size = {
-          width: rr,
-          height: Lr
-        }, null === (tr = this.opened) || void 0 === tr || tr.resize(rr, Lr)
-      }
-      close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
-      }
-    }
-    class Rr {
-      constructor(rr) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), kr(rr, (rr => {
-          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(...this.size))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var rr, Lr;
-        return null !== (rr = null === (Lr = this.opened) || void 0 === Lr ? void 0 : Lr.isReady()) && void 0 !== rr && rr
-      }
-      setCosmetic(rr, Lr) {
-        var tr;
-        null === (tr = this.opened) || void 0 === tr || tr.setCosmetic(rr, Lr)
-      }
-      setNametag(rr) {
-        var Lr;
-        null === (Lr = this.opened) || void 0 === Lr || Lr.setNametag(rr)
-      }
-      playEmote(rr) {
-        var Lr;
-        null === (Lr = this.opened) || void 0 === Lr || Lr.playEmote(rr)
-      }
-      setOrbit(rr) {
-        var Lr;
-        null === (Lr = this.opened) || void 0 === Lr || Lr.setOrbit(rr)
-      }
-      resetCamera() {
-        var rr;
-        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
-      }
-      async untilDrawn(rr) {
-        var Lr;
-        await this.ready, await (null === (Lr = this.opened) || void 0 === Lr ? void 0 : Lr.untilDrawn(rr))
-      }
-      resize() {
-        for (var rr, Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        this.size = tr, null === (rr = this.opened) || void 0 === rr || rr.resize(...tr)
-      }
-      close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
-      }
-    }
-    const Nr = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(rr) {
-        this.host = rr
-      }
-      setDefaultHost(rr) {
-        this.makeDefault = rr
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(rr) {
-        return new Sr(this.current().openMob(rr))
-      }
-      openPet(rr) {
-        return new Sr(this.current().openPet(rr))
-      }
-      openMobLineup(rr) {
-        return new Sr(this.current().openMobLineup(rr))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(rr, Lr) {
-        return new Rr(this.current().openCharacter(rr, Lr))
-      }
-    }
-  },
-  36010: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => pr.e,
-      g: () => pr.g,
-      i: () => pr.k
-    });
-    var pr = tr(36017);
-    class sr {
-      constructor(rr) {
-        this.load = rr, this.loaded = null, this.loading = null
-      }
-      run(rr) {
-        return null !== this.loaded ? rr(this.loaded) : (this.loading ??= this.load().then((rr => (this.loaded = rr, rr)), (rr => {
-          throw this.loading = null, rr
-        })), this.loading.then(rr))
-      }
-    }
-    class Kr {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new sr((() => Promise.all([tr.e(89), tr.e(279), tr.e(278), tr.e(303), tr.e(119), tr.e(304), tr.e(93), tr.e(90), tr.e(301), tr.e(91), tr.e(92), tr.e(311), tr.e(305), tr.e(310), tr.e(308), tr.e(300), tr.e(323), tr.e(275), tr.e(291), tr.e(306), tr.e(309), tr.e(95), tr.e(268), tr.e(118), tr.e(281), tr.e(219), tr.e(272), tr.e(136), tr.e(94), tr.e(186)]).then((() => tr(43676))))), this.characterScene = new sr((() => Promise.all([tr.e(89), tr.e(279), tr.e(278), tr.e(303), tr.e(119), tr.e(304), tr.e(93), tr.e(90), tr.e(301), tr.e(91), tr.e(92), tr.e(311), tr.e(305), tr.e(310), tr.e(308), tr.e(300), tr.e(323), tr.e(177), tr.e(275), tr.e(291), tr.e(306), tr.e(309), tr.e(95), tr.e(236), tr.e(268), tr.e(118), tr.e(281), tr.e(219), tr.e(272), tr.e(136), tr.e(94), tr.e(292), tr.e(185)]).then((() => tr(43782)))))
-      }
-      openMob(rr) {
-        return this.mobScene.run((Lr => Lr.openMobPreview(rr)))
-      }
-      openPet(rr) {
-        return this.mobScene.run((Lr => Lr.openPetPreview(rr)))
-      }
-      openMobLineup(rr) {
-        return this.mobScene.run((Lr => Lr.openMobLineupPreview(rr)))
-      }
-      openCharacter(rr, Lr) {
-        return this.characterScene.run((tr => tr.openCharacterPreview(rr, Lr)))
-      }
-    }
-    pr.k.setDefaultHost((() => new Kr))
-  },
-  38127: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => pr,
-      g: () => Kr
-    });
-    const pr = 4e5,
-      sr = 2;
-
-    function Kr(rr, Lr, tr) {
-      let [Kr, Cr] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [rr, Lr], br = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pr, kr = Math.min(Number.isFinite(tr) && tr > 0 ? tr : 1, sr);
-      const Sr = Math.max(0, Kr, rr) * Math.max(0, Cr, Lr) * kr * kr;
-      return Sr > br && (kr *= Math.sqrt(br / Sr)), [Math.max(1, Math.floor(Math.max(0, rr) * kr)), Math.max(1, Math.floor(Math.max(0, Lr) * kr))]
-    }
-  },
-  35995: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => pr,
-      f: () => Nr,
-      i: () => Rr
-    });
-    const pr = .01,
-      sr = .08,
-      Kr = .01,
-      Cr = 5,
-      br = 100,
-      kr = 40,
-      Sr = 800;
-
-    function Rr(rr, Lr, tr) {
-      return {
-        ...rr,
-        alpha: rr.alpha - Lr * pr,
-        beta: Math.min(Math.PI - Kr, Math.max(Kr, rr.beta - tr * pr))
-      }
-    }
-
-    function Nr(rr) {
-      const {
-        canvas: Lr
-      } = rr;
-      let tr = null;
-      const pr = rr => {
-          var pr;
-          tr = {
-            pointer: rr.pointerId,
-            x: rr.clientX,
-            y: rr.clientY
-          }, null === (pr = Lr.setPointerCapture) || void 0 === pr || pr.call(Lr, rr.pointerId)
-        },
-        Kr = Lr => {
-          var pr;
-          const sr = rr.orbit;
-          if ((null === (pr = tr) || void 0 === pr ? void 0 : pr.pointer) !== Lr.pointerId || null === sr) return;
-          const Kr = Lr.clientX - tr.x,
-            Cr = Lr.clientY - tr.y;
-          tr = {
-            ...tr,
-            x: Lr.clientX,
-            y: Lr.clientY
-          }, rr.setOrbit({
-            ...Rr(sr, Kr, Cr),
-            radius: sr.radius
-          })
-        },
-        Nr = rr => {
-          var Lr;
-          (null === (Lr = tr) || void 0 === Lr ? void 0 : Lr.pointer) === rr.pointerId && (tr = null)
-        },
-        yr = Lr => {
-          const tr = rr.orbit;
-          if (null === tr) return;
-          Lr.preventDefault();
-          const pr = Lr.deltaY * (Lr.deltaMode === WheelEvent.DOM_DELTA_LINE ? kr : Lr.deltaMode === WheelEvent.DOM_DELTA_PAGE ? Sr : 1),
-            Kr = Math.min(br, Math.max(Cr, tr.radius + pr * sr));
-          rr.setOrbit({
-            ...tr,
-            radius: Kr
-          })
-        };
-      return Lr.style.touchAction = "none", Lr.addEventListener("pointerdown", pr), Lr.addEventListener("pointermove", Kr), Lr.addEventListener("pointerup", Nr), Lr.addEventListener("pointercancel", Nr), Lr.addEventListener("wheel", yr, {
-        passive: !1
-      }), () => {
-        Lr.removeEventListener("pointerdown", pr), Lr.removeEventListener("pointermove", Kr), Lr.removeEventListener("pointerup", Nr), Lr.removeEventListener("pointercancel", Nr), Lr.removeEventListener("wheel", yr)
-      }
-    }
-  },
-  38125: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => er,
-      g: () => Rr,
-      k: () => qr,
-      l: () => Nr,
-      p: () => Zr,
-      q: () => Br,
-      t: () => ar,
-      w: () => yr
-    });
-    const pr = 30,
-      sr = 4;
-    let Kr = 0,
-      Cr = !1,
-      br = !1,
-      kr = Number.NEGATIVE_INFINITY,
-      Sr = [];
-
-    function Rr() {
-      0 === Kr && (Cr = !1, br = !1), Kr++;
-      let rr = !1;
-      return () => {
-        rr || (rr = !0, Kr--)
-      }
-    }
-
-    function Nr(rr) {
-      rr && (br = !0)
-    }
-
-    function yr() {
-      return br
-    }
-
-    function qr(rr) {
-      Cr = rr
-    }
-
-    function Br() {
-      return Kr > 0
-    }
-
-    function ar(rr) {
-      return !(Kr > 0 && (Cr || rr - kr < 1e3 / pr - sr)) && (kr = rr, !0)
-    }
-
-    function er(rr) {
-      return Sr.push(rr), () => {
-        Sr = Sr.filter((Lr => Lr !== rr))
-      }
-    }
-
-    function Zr() {
-      if (0 === Sr.length) return;
-      const rr = Sr;
-      Sr = [];
-      for (const tr of rr) try {
-        tr()
-      } catch (Lr) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Lr)
-      }
-    }
-  },
-  38487: (rr, Lr, tr) => {
-    function pr(rr) {
-      return "fetch" === rr || "timeout" === rr || "integrity" === rr ? "download" : "browser"
-    }
-    tr.d(Lr, {
-      e: () => sr,
-      i: () => kr,
-      k: () => Rr,
-      o: () => br,
-      r: () => Cr,
-      t: () => Sr,
-      u: () => pr,
-      v: () => Kr
-    });
-    const sr = "https://discord.gg/playbloxd";
-
-    function Kr(rr, Lr) {
-      return "download" === rr ? {
-        icon: "wifi",
-        title: "wasmScreens:downloadFailedTitle",
-        help: "wasmScreens:downloadFailedHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : "memory" === rr || "noContext" === rr || "graphicsLost" === rr ? {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${rr}Title`,
-        help: `wasmUnsupported:${rr}Help${Lr?"App":""}`,
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : {
-        icon: "face-dizzy",
-        title: Lr ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Lr ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === rr ? "noWebAssemblyHelp" : "help"),
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
-      }
-    }
-
-    function Cr(rr, Lr) {
-      return {
-        ...Kr(rr, Lr),
-        help: Lr ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${rr}StillHelp`
-      }
-    }
-
-    function br(rr) {
-      return {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${rr}Title`,
-        help: "wasmScreens:noContextHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      }
-    }
-
-    function kr(rr, Lr) {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:crashTitle",
-        help: Lr ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
-        helpValues: {
-          code: rr.code
-        },
-        discordLink: Lr,
-        confirm: "general:reload",
-        cancel: "general:back"
-      }
-    }
-
-    function Sr() {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:turnstilePageTitle",
-        help: "wasmScreens:turnstilePageHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
-      }
-    }
-
-    function Rr(rr, Lr, tr) {
-      return {
-        icon: "wifi",
-        title: "wasmScreens:disconnectedTitle",
-        help: tr ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
-        helpValues: {
-          reason: rr.reason
-        },
-        discordLink: null === rr.name,
-        confirm: Lr ? "general:reconnect" : rr.requiresRefresh ? "general:reload" : "general:ok",
-        cancel: null
-      }
-    }
-  },
-  38263: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => sr
-    });
-    const pr = {
-      wait: function(rr) {
-        return new Promise((Lr => {
-          setTimeout(Lr, rr)
-        }))
-      },
-      stallMs: 2e4
+  42385: (UU, oU, yU) => {
+    var qU = {
+      "./breach-zero-uncaught.webp": 42388,
+      "./breach-zero.webp": 42395,
+      "./brood-father-uncaught.webp": 42403,
+      "./brood-father.webp": 42411,
+      "./carousel-uncaught.webp": 42419,
+      "./carousel.webp": 42426,
+      "./deadlock-uncaught.webp": 42433,
+      "./deadlock.webp": 42437,
+      "./doom-warlord-uncaught.webp": 42444,
+      "./doom-warlord.webp": 42449,
+      "./frost-revenant-uncaught.webp": 42451,
+      "./frost-revenant.webp": 42454,
+      "./hollow-choir-uncaught.webp": 42459,
+      "./hollow-choir.webp": 42467,
+      "./magma-warden-uncaught.webp": 42469,
+      "./magma-warden.webp": 42477,
+      "./patient-zero-uncaught.webp": 42480,
+      "./patient-zero.webp": 42489,
+      "./siege-engine-uncaught.webp": 42496,
+      "./siege-engine.webp": 42504,
+      "./warp-stalker-uncaught.webp": 42509,
+      "./warp-stalker.webp": 42511
     };
-    class sr {
-      constructor(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pr;
-        this.url = rr, this.options = Lr, this.timing = tr, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = rr
+
+    function RU(UU) {
+      var oU = DU(UU);
+      return yU(oU)
+    }
+
+    function DU(UU) {
+      if (!yU.o(qU, UU)) {
+        var oU = new Error("Cannot find module '" + UU + "'");
+        throw oU.code = "MODULE_NOT_FOUND", oU
       }
-      ready() {
-        if (null === this.fetched) {
-          const rr = new AbortController;
-          this.fetchAbort = rr, this.fetched = this.fetchWithRetries(rr.signal).then((Lr => (this.fetchAbort === rr && (this.fetchAbort = null), Lr)))
+      return qU[UU]
+    }
+    RU.keys = function() {
+      return Object.keys(qU)
+    }, RU.resolve = DU, UU.exports = RU, RU.id = 42385
+  },
+  36475: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(1548);
+
+    function VU(UU) {
+      let {
+        owned: oU,
+        total: yU
+      } = UU;
+      return yU <= 1 ? null : (0, DU.jsx)("span", {
+        className: "TierPips",
+        children: Array.from({
+          length: yU
+        }, ((UU, yU) => (0, DU.jsx)("span", {
+          className: RU()("TierPip", {
+            Filled: yU < oU
+          })
+        }, yU)))
+      })
+    }
+  },
+  42378: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => hy
+    });
+    var qU = yU(68);
+    var RU = yU(21),
+      DU = yU(2318),
+      VU = yU(28),
+      kU = yU(3796),
+      MU = yU(1350),
+      ZU = yU.n(MU),
+      nU = yU(1793),
+      TU = yU(1440),
+      hU = yU(5897),
+      PU = yU(1817),
+      pU = yU(1799),
+      mU = yU(2325),
+      CU = yU(1695),
+      wU = yU(2306),
+      KU = yU(2385),
+      FU = yU(236);
+    const eU = yU(42385),
+      lU = Object.fromEntries(eU.keys().map((UU => [UU.replace(/^\.\/(.*)\.webp$/, "$1"), eU(UU)]))),
+      sU = new Set;
+
+    function rU(UU, oU) {
+      const yU = oU ? UU : `${UU}-uncaught`,
+        qU = (0, FU.e)(lU, yU);
+      return void 0 !== qU || sU.has(yU) || (sU.add(yU), console.warn(`Containment Breach has no mugshot ${yU}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), qU
+    }
+    var aU = yU(1548);
+    const OU = "containmentBreach",
+      JU = "Gold Coin";
+
+    function GU(UU) {
+      let {
+        open: oU,
+        onDismiss: yU,
+        title: qU,
+        className: RU,
+        decor: DU,
+        headerExtra: VU,
+        status: kU,
+        statusRefused: MU = !1,
+        children: nU
+      } = UU;
+      const TU = `${RU}Title`;
+      return (0, aU.jsx)(hU.e, {
+        show: oU,
+        close: yU,
+        togglePointerLock: !1,
+        className: "ContainmentBoardOverlay",
+        children: (0, aU.jsxs)("section", {
+          className: ZU()("ContainmentBoardPanel", RU),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": TU,
+          children: [DU && (0, aU.jsx)("div", {
+            className: "BoardDecor",
+            "aria-hidden": "true",
+            children: DU
+          }), (0, aU.jsxs)("header", {
+            className: "BoardHeader",
+            children: [(0, aU.jsx)("h2", {
+              id: TU,
+              className: "VisuallyHidden",
+              children: qU
+            }), VU, (0, aU.jsx)(pU.i, {
+              onClick: yU
+            })]
+          }), (0, aU.jsx)("div", {
+            className: "BoardBody",
+            children: nU
+          }), void 0 !== kU && (0, aU.jsx)("footer", {
+            className: ZU()("BoardStatus", {
+              Refused: MU
+            }),
+            children: kU
+          })]
+        })
+      })
+    }
+
+    function YU(UU) {
+      let {
+        itemName: oU
+      } = UU;
+      return (0, aU.jsx)(mU.d, {
+        itemName: oU,
+        amount: 0
+      })
+    }
+
+    function QU(UU) {
+      let {
+        anomalyId: oU,
+        caught: yU
+      } = UU;
+      const RU = (0, qU.useRef)(null);
+      return (0, PU.b)(RU, !yU), (0, aU.jsx)("span", {
+        ref: RU,
+        className: ZU()("BoardMugshot", {
+          Uncaught: !yU
+        }),
+        children: (0, aU.jsx)("img", {
+          src: rU(oU, yU),
+          alt: "",
+          draggable: !1
+        })
+      })
+    }
+
+    function AU(UU) {
+      let {
+        itemName: oU,
+        amount: yU,
+        AZ: qU,
+        inTile: RU = !1
+      } = UU;
+      return (0, aU.jsx)(CU.h, {
+        delayShow: 200,
+        hoverOnly: RU,
+        placement: "top",
+        tooltipClassName: "BoardChipTooltipBox",
+        tooltipInner: (0, aU.jsx)(bU, {
+          itemName: oU,
+          amount: yU,
+          AZ: qU
+        }),
+        children: (0, aU.jsxs)("span", {
+          className: ZU()("BoardChip", {
+            Short: void 0 !== qU && qU < yU
+          }),
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipIcon",
+            children: (0, aU.jsx)(YU, {
+              itemName: oU
+            })
+          }), yU.toLocaleString()]
+        })
+      })
+    }
+    const HU = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+
+    function bU(UU) {
+      var oU;
+      let {
+        itemName: yU,
+        amount: qU,
+        AZ: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = (0, KU.g)("itemInfo", (UU => UU[yU])), {
+        lore: kU,
+        droppedBy: MU
+      } = function(UU) {
+        if ("string" !== typeof UU) return {
+          lore: UU,
+          droppedBy: null
+        };
+        const oU = HU.exec(UU);
+        return null === oU ? {
+          lore: UU,
+          droppedBy: null
+        } : {
+          lore: "" === oU[1] ? void 0 : oU[1],
+          droppedBy: oU[2]
         }
-        return this.fetched
-      }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(rr) {
-        for (let Lr = 0;; Lr++) {
-          const tr = new URL(this.url);
-          if (Lr > 0 && tr.searchParams.set("cache-bust", `${Date.now()}-${Lr}`), await this.fetchWhole(tr, rr)) return this.scriptUrl = tr, !0;
-          if (Lr >= 3 || rr.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Lr), rr.aborted) return !1
+      }(null === VU || void 0 === VU ? void 0 : VU.description);
+      return (0, aU.jsxs)("div", {
+        className: "BoardChipTooltip",
+        children: [(0, aU.jsxs)("div", {
+          className: "BoardChipTooltipHeader",
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipTooltipIcon",
+            children: (0, aU.jsx)(YU, {
+              itemName: yU
+            })
+          }), (0, aU.jsx)(wU.c, {
+            text: null !== (oU = null === VU || void 0 === VU ? void 0 : VU.displayName) && void 0 !== oU ? oU : yU,
+            className: "BoardChipTooltipName"
+          })]
+        }), (void 0 !== kU || null !== MU) && (0, aU.jsxs)("div", {
+          className: "BoardChipTooltipBody",
+          children: [void 0 !== kU && (0, aU.jsx)(wU.c, {
+            text: kU,
+            className: "BoardChipTooltipDescription"
+          }), null !== MU && (0, aU.jsxs)("span", {
+            className: "BoardChipTooltipSource",
+            children: [(0, aU.jsx)("span", {
+              className: "BoardChipTooltipLabel",
+              children: DU(`${OU}:chipDroppedBy`)
+            }), MU]
+          })]
+        }), void 0 !== RU && (0, aU.jsxs)("div", {
+          className: ZU()("BoardChipTooltipHeld", {
+            Short: RU < qU
+          }),
+          children: [(0, aU.jsx)("span", {
+            className: "BoardChipTooltipLabel",
+            children: DU(`${OU}:chipYouHave`)
+          }), (0, aU.jsxs)("span", {
+            className: "BoardChipTooltipCount",
+            children: [(0, aU.jsx)("span", {
+              className: "BoardChipTooltipHeldAmount",
+              children: RU.toLocaleString()
+            }), ` / ${qU.toLocaleString()}`]
+          }), (0, aU.jsx)("span", {
+            className: "BoardChipTooltipMeter",
+            children: (0, aU.jsx)("span", {
+              style: {
+                width: (qU > 0 ? 100 * Math.min(1, RU / qU) : 100) + "%"
+              }
+            })
+          })]
+        })]
+      })
+    }
+
+    function xU(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        selected: qU,
+        locked: RU,
+        className: DU,
+        buttonRef: VU,
+        onSelect: kU,
+        children: MU
+      } = UU;
+      return (0, aU.jsxs)("button", {
+        ref: VU,
+        type: "button",
+        className: ZU()("BoardTile", DU, {
+          Selected: qU,
+          Locked: RU
+        }),
+        onClick: kU,
+        children: [(0, aU.jsx)("span", {
+          className: "BoardTileIcon",
+          children: oU
+        }), (0, aU.jsx)("span", {
+          className: "BoardTileName",
+          children: yU
+        }), MU]
+      })
+    }
+
+    function NU(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        children: qU
+      } = UU;
+      return (0, aU.jsxs)("header", {
+        className: "BoardDetailHeader",
+        children: [(0, aU.jsx)("span", {
+          className: "BoardDetailIcon",
+          children: oU
+        }), (0, aU.jsxs)("div", {
+          className: "BoardDetailHeading",
+          children: [(0, aU.jsx)("h3", {
+            children: yU
+          }), (0, aU.jsx)("span", {
+            className: "BoardDetailStatus",
+            children: qU
+          })]
+        })]
+      })
+    }
+
+    function zU(UU) {
+      let {
+        coins: oU,
+        children: yU
+      } = UU;
+      return (0, aU.jsxs)("div", {
+        className: "BoardWallet",
+        children: [(0, aU.jsx)(AU, {
+          itemName: JU,
+          amount: oU
+        }), yU]
+      })
+    }
+    var vU = yU(41478);
+    const tU = "containmentCodexView";
+    class gU extends vU.d {
+      constructor() {
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = UU => {
+          this.selectedId = UU, this.emit()
         }
       }
-      async fetchWhole(rr, Lr) {
-        const tr = new AbortController;
-        let pr;
-        const sr = () => {
-            clearTimeout(pr), pr = setTimeout((() => {
-              tr.abort()
-            }), this.timing.stallMs)
-          },
-          Kr = () => {
-            tr.abort()
-          };
-        Lr.addEventListener("abort", Kr, {
-          once: !0
-        }), sr();
-        try {
-          var Cr;
-          const Lr = await fetch(rr, {
-            signal: tr.signal
-          });
-          if (!Lr.ok) return !1;
-          const pr = null === (Cr = Lr.body) || void 0 === Cr ? void 0 : Cr.getReader();
-          if (!pr) return !1;
-          for (;;) {
-            const {
-              done: rr
-            } = await pr.read();
-            if (rr) return !0;
-            sr()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(pr), Lr.removeEventListener("abort", Kr)
+      HT(UU) {
+        this.entries = UU.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          entries: this.entries,
+          selectedId: this.selectedId
         }
       }
     }
+    const LU = {
+        codexAnyDifficulty: `${OU}:codexNeedsAny`,
+        codexNormalOnly: `${OU}:codexNeedsNormal`,
+        codexHardOnly: `${OU}:codexNeedsHard`
+      },
+      IU = {
+        codexContained: "Contained",
+        codexEncountered: "Sighted",
+        codexUnidentified: "Unknown"
+      },
+      BU = {
+        codexContained: `${OU}:codexContainedBadge`,
+        codexEncountered: `${OU}:codexEncounteredBadge`,
+        codexUnidentified: `${OU}:codexUnidentifiedBadge`
+      },
+      jU = ["94%", "81%", "88%", "46%", "72%"];
+
+    function SU(UU) {
+      let {
+        entry: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)();
+      return (0, aU.jsx)("span", {
+        className: ZU()("BoardBadge", IU[oU.codexEntryState]),
+        children: yU(BU[oU.codexEntryState])
+      })
+    }
+
+    function dU(UU) {
+      const {
+        t: oU
+      } = (0, TU.J)();
+      return "codexUnidentified" === UU.codexEntryState ? oU(`${OU}:codexUnidentifiedName`) : UU.codexEntryName
+    }
+
+    function uU(UU) {
+      let {
+        entry: oU
+      } = UU;
+      return "codexUnidentified" === oU.codexEntryState ? (0, aU.jsx)(YU, {
+        itemName: "Book"
+      }) : (0, aU.jsxs)("span", {
+        className: "CodexPhoto",
+        children: [(0, aU.jsx)(QU, {
+          anomalyId: oU.codexEntryId,
+          caught: "codexContained" === oU.codexEntryState
+        }), (0, aU.jsx)("img", {
+          className: "CodexPaperclip",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function XU(UU) {
+      let {
+        entry: oU,
+        selected: yU,
+        onSelect: qU
+      } = UU;
+      const RU = "codexUnidentified" === oU.codexEntryState;
+      return (0, aU.jsxs)(xU, {
+        icon: (0, aU.jsx)(uU, {
+          entry: oU
+        }),
+        name: dU(oU),
+        selected: yU,
+        locked: RU,
+        className: ZU()("CodexFolder", IU[oU.codexEntryState]),
+        onSelect: () => {
+          qU(oU.codexEntryId)
+        },
+        children: [!RU && (0, aU.jsx)(SU, {
+          entry: oU
+        }), RU && (0, aU.jsx)("img", {
+          className: "CodexSeal",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function EU(UU) {
+      let {
+        count: oU
+      } = UU;
+      const yU = [];
+      for (let qU = Math.min(oU, 25); qU > 0; qU -= 5) yU.push(Math.min(qU, 5));
+      return (0, aU.jsx)("span", {
+        className: "CodexTallyMarks",
+        "aria-hidden": "true",
+        children: yU.map(((UU, oU) => (0, aU.jsx)("span", {
+          className: ZU()("CodexTallyGroup", {
+            Gate: 5 === UU
+          }),
+          children: Array.from({
+            length: Math.min(UU, 4)
+          }, ((UU, oU) => (0, aU.jsx)("span", {
+            className: "CodexTallyMark"
+          }, oU)))
+        }, oU)))
+      })
+    }
+
+    function WU(UU) {
+      let {
+        contained: oU,
+        total: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)("div", {
+        className: "CodexProgress",
+        children: [qU(`${OU}:codexProgress`, {
+          contained: String(oU),
+          total: String(yU)
+        }), (0, aU.jsx)("span", {
+          className: "CodexProgressMeter",
+          children: (0, aU.jsx)("span", {
+            style: {
+              width: oU / yU * 100 + "%"
+            }
+          })
+        })]
+      })
+    }
+
+    function cU(UU) {
+      let {
+        entry: oU,
+        fileNumber: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = "codexContained" === oU.codexEntryState;
+      return (0, aU.jsx)("section", {
+        className: "BoardDetail",
+        children: (0, aU.jsxs)("article", {
+          className: ZU()("CodexDossier", IU[oU.codexEntryState]),
+          children: [(0, aU.jsx)("span", {
+            className: "CodexFileNumber",
+            children: qU(`${OU}:codexFileNumber`, {
+              number: String(yU).padStart(3, "0")
+            })
+          }), (0, aU.jsx)(NU, {
+            icon: (0, aU.jsx)(uU, {
+              entry: oU
+            }),
+            name: dU(oU),
+            children: (0, aU.jsx)(SU, {
+              entry: oU
+            })
+          }), RU && (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsx)("p", {
+              className: "BoardDescription",
+              children: oU.codexEntryLore
+            }), (0, aU.jsxs)("p", {
+              className: "CodexTally",
+              children: [qU(`${OU}:codexContainments`, {
+                count: String(oU.codexEntryContainedCount)
+              }), (0, aU.jsx)(EU, {
+                count: oU.codexEntryContainedCount
+              })]
+            }), (0, aU.jsx)("span", {
+              className: "CodexClosedStamp",
+              "aria-hidden": "true",
+              children: qU(`${OU}:codexContainedBadge`)
+            })]
+          }), !RU && (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsxs)("div", {
+              className: "CodexRedaction",
+              children: [jU.map((UU => (0, aU.jsx)("span", {
+                className: "CodexRedactedLine",
+                style: {
+                  width: UU
+                }
+              }, UU))), (0, aU.jsx)("p", {
+                className: "CodexRedacted",
+                children: qU(`${OU}:codexRedacted`)
+              })]
+            }), "" !== oU.codexEntryHint && (0, aU.jsxs)("aside", {
+              className: "CodexNote",
+              children: [(0, aU.jsx)("h4", {
+                children: qU(`${OU}:codexHintLabel`)
+              }), (0, aU.jsx)("p", {
+                children: oU.codexEntryHint
+              })]
+            }), (0, aU.jsx)("p", {
+              className: "CodexClearance",
+              children: qU(LU[oU.codexEntryDifficulty])
+            })]
+          })]
+        })
+      })
+    }
+
+    function iU(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(tU, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)();
+      if (0 === yU.entries.length) return null;
+      const RU = yU.entries.find((UU => UU.codexEntryId === yU.selectedId)),
+        DU = yU.entries.filter((UU => "codexContained" === UU.codexEntryState)).length,
+        VU = yU.entries.map((UU => UU.codexEntryId)).sort().indexOf(RU.codexEntryId) + 1;
+      return (0, aU.jsxs)(GU, {
+        open: yU.open,
+        onDismiss: oU.dismiss,
+        title: qU(`${OU}:codexTitle`),
+        className: "ContainmentCodexPanel",
+        headerExtra: (0, aU.jsx)(WU, {
+          contained: DU,
+          total: yU.entries.length
+        }),
+        children: [(0, aU.jsx)("div", {
+          className: "BoardTiles",
+          children: yU.entries.map((UU => (0, aU.jsx)(XU, {
+            entry: UU,
+            selected: UU === RU,
+            onSelect: oU.select
+          }, UU.codexEntryId)))
+        }), (0, aU.jsx)(cU, {
+          entry: RU,
+          fileNumber: VU
+        })]
+      })
+    }
+    var fU = yU(411),
+      Uo = yU(36475);
+    class oo extends vU.d {
+      constructor(UU, oU, yU, qU, RU, DU) {
+        super(UU, oU, yU), this.requests = qU, this.toRequest = RU, this.predict = DU, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = UU => {
+          this.selectedId = UU, this.emit()
+        }, this.act = (UU, oU) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(UU, oU), this.rollBack)) return;
+          const yU = this.predict(this.board, UU, oU);
+          null !== yU && (this.board = yU.board, this.notice = yU.notice, this.emit())
+        }, this.rollBack = () => {
+          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
+        }, this.unsubscribeRequests = qU.subscribe((() => {
+          this.emit()
+        }))
+      }
+      HT(UU) {
+        const oU = this.messageOpens(UU);
+        if (oU && this.open) return this.board === this.confirmed && (this.board = UU), this.confirmed = UU, void this.emit();
+        this.board = UU, this.confirmed = UU;
+        const yU = this.requests.settle();
+        if (oU) return this.notice = null, this.selectedId = this.openingSelection(UU), void this.show();
+        const qU = this.messageNotice(UU);
+        (null !== qU || yU) && (this.notice = qU), this.emit()
+      }
+      dispose() {
+        this.unsubscribeRequests(), super.dispose()
+      }
+      onClosed() {
+        this.notice = null
+      }
+    }
+
+    function yo(UU, oU) {
+      return UU.loadoutCoins >= oU.loadoutCostCoins && oU.loadoutCostParts.every((oU => function(UU, oU) {
+        return qo(UU, oU).loadoutHeldPartAmount
+      }(UU, oU.loadoutPartCurrency) >= oU.loadoutPartAmount))
+    }
+
+    function qo(UU, oU) {
+      return UU.loadoutHeldParts.find((UU => UU.loadoutHeldPartCurrency === oU))
+    }
+
+    function Ro(UU, oU) {
+      return UU.loadoutSlots.find((UU => UU.loadoutSlotKind === oU))
+    }
+
+    function Do(UU) {
+      return UU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)).length >= UU.loadoutMaxPerks
+    }
+
+    function Vo(UU, oU, yU) {
+      for (const RU of UU.loadoutSlots) {
+        const qU = RU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === yU));
+        if (qU) return "loadoutArmour" === RU.loadoutSlotKind ? Mo(UU, RU, qU, oU) : ko(UU, RU, qU, oU)
+      }
+      const qU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === yU));
+      return qU ? function(UU, oU, yU) {
+        const qU = oU.loadoutPerkOwned,
+          RU = oU.loadoutPerkEquipped,
+          DU = oU.loadoutPerkName,
+          VU = Do(UU);
+        if ("loadoutUnlock" === yU) {
+          if (qU || !yo(UU, oU.loadoutPerkCost)) return null;
+          const yU = {
+            ...oU,
+            loadoutPerkOwned: !0,
+            loadoutPerkEquipped: !VU
+          };
+          return {
+            board: no(To(UU, oU.loadoutPerkCost), yU),
+            notice: ho(VU ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", DU)
+          }
+        }
+        if ("loadoutUpgrade" === yU || !qU || "loadoutEquip" === yU === RU || !RU && VU) return null;
+        return {
+          board: no(UU, {
+            ...oU,
+            loadoutPerkEquipped: !RU
+          }),
+          notice: ho(RU ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", DU)
+        }
+      }(UU, qU, oU) : null
+    }
+
+    function ko(UU, oU, yU, qU) {
+      const RU = yU.loadoutOptionOwnedTier,
+        DU = yU.loadoutOptionName;
+      if ("loadoutEquip" === qU) return 0 === RU ? null : {
+        board: Zo(UU, oU, yU.loadoutOptionId, null),
+        notice: ho("loadoutNoticeEquipped", DU)
+      };
+      const VU = "loadoutUnlock" === qU;
+      if (VU && 0 !== RU || "loadoutUpgrade" === qU && (0 === RU || RU >= yU.loadoutOptionTiers.length) || "loadoutUnequip" === qU) return null;
+      const kU = yU.loadoutOptionTiers[RU].loadoutTierCost;
+      if (!yo(UU, kU)) return null;
+      const MU = {
+          ...yU,
+          loadoutOptionOwnedTier: RU + 1
+        },
+        ZU = VU ? yU.loadoutOptionId : oU.loadoutSlotEquippedId;
+      return {
+        board: Zo(To(UU, kU), oU, ZU, MU),
+        notice: VU ? ho("loadoutNoticeUnlocked", DU) : ho("loadoutNoticeUpgraded", DU, RU + 1)
+      }
+    }
+
+    function Mo(UU, oU, yU, qU) {
+      const RU = yU.loadoutOptionOwnedTier > 0,
+        DU = yU.loadoutOptionName;
+      if ("loadoutEquip" === qU && RU) return {
+        board: Zo(UU, oU, yU.loadoutOptionId, null),
+        notice: ho("loadoutNoticeEquipped", DU)
+      };
+      const VU = yU.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== qU || RU || !yo(UU, VU) ? null : {
+        board: Zo(To(UU, VU), oU, yU.loadoutOptionId, {
+          ...yU,
+          loadoutOptionOwnedTier: 1
+        }),
+        notice: ho("loadoutNoticeUnlocked", DU)
+      }
+    }
+
+    function Zo(UU, oU, yU, qU) {
+      const RU = {
+        ...oU,
+        loadoutSlotEquippedId: yU,
+        loadoutSlotOptions: oU.loadoutSlotOptions.map((UU => null !== qU && UU.loadoutOptionId === qU.loadoutOptionId ? qU : UU))
+      };
+      return {
+        ...UU,
+        loadoutSlots: UU.loadoutSlots.map((UU => UU === oU ? RU : UU))
+      }
+    }
+
+    function no(UU, oU) {
+      return {
+        ...UU,
+        loadoutPerks: UU.loadoutPerks.map((UU => UU.loadoutPerkId === oU.loadoutPerkId ? oU : UU))
+      }
+    }
+
+    function To(UU, oU) {
+      return {
+        ...UU,
+        loadoutCoins: UU.loadoutCoins - oU.loadoutCostCoins,
+        loadoutHeldParts: UU.loadoutHeldParts.map((UU => {
+          const yU = oU.loadoutCostParts.find((oU => oU.loadoutPartCurrency === UU.loadoutHeldPartCurrency));
+          return yU ? {
+            ...UU,
+            loadoutHeldPartAmount: UU.loadoutHeldPartAmount - yU.loadoutPartAmount
+          } : UU
+        }))
+      }
+    }
+
+    function ho(UU, oU) {
+      return {
+        loadoutNoticeKey: UU,
+        loadoutNoticeRefused: !1,
+        loadoutNoticeName: oU,
+        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
+      }
+    }
+    const Po = "containmentLoadoutView";
+    class po extends oo {
+      constructor(UU, oU, yU, qU) {
+        super(UU, oU, yU, qU, ((UU, oU) => ({
+          messageType: "containmentLoadoutAction",
+          data: {
+            loadoutAction: UU,
+            loadoutOptionId: oU
+          }
+        })), Vo), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = UU => {
+          this.slot = UU, this.selectedId = mo(this.board, UU), this.emit()
+        }
+      }
+      messageOpens(UU) {
+        return UU.loadoutMessageOpens
+      }
+      messageNotice(UU) {
+        return UU.loadoutNotice
+      }
+      openingSelection(UU) {
+        return mo(UU, this.slot)
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          loadout: this.board,
+          slot: this.slot,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
+        }
+      }
+    }
+
+    function mo(UU, oU) {
+      if ("loadoutPerks" === oU) {
+        var yU;
+        const oU = UU.loadoutPerks;
+        return (null !== (yU = oU.find((UU => UU.loadoutPerkEquipped))) && void 0 !== yU ? yU : oU[0]).loadoutPerkId
+      }
+      return Ro(UU, oU).loadoutSlotEquippedId
+    }
+    const Co = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var wo = yU(39795),
+      Ko = yU(1532);
+    const Fo = {
+        loadoutPrimary: `${OU}:loadoutSlotPrimary`,
+        loadoutSecondary: `${OU}:loadoutSlotSecondary`,
+        loadoutOffensive: `${OU}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${OU}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${OU}:loadoutSlotArmour`,
+        loadoutPerks: `${OU}:loadoutSlotPerks`
+      },
+      eo = {
+        section: "right",
+        OP: "bottom",
+        act: "top"
+      },
+      so = (0, qU.createContext)({
+        step: null,
+        targetRef: () => {}
+      });
+
+    function ro() {
+      const {
+        step: UU,
+        targetRef: oU
+      } = (0, qU.useContext)(so);
+      return (yU, qU) => (null === UU || void 0 === UU ? void 0 : UU.kind) === yU && UU.id === qU ? oU : void 0
+    }
+
+    function ao(UU, oU) {
+      const yU = oU.loadoutTargetId;
+      if ("loadoutPerks" === oU.loadoutTargetSection) {
+        const oU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === yU));
+        return {
+          name: oU.loadoutPerkName,
+          owned: oU.loadoutPerkOwned,
+          equipped: oU.loadoutPerkEquipped
+        }
+      }
+      const qU = Ro(UU, oU.loadoutTargetSection),
+        RU = qU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === yU));
+      return {
+        name: RU.loadoutOptionName,
+        owned: RU.loadoutOptionOwnedTier > 0,
+        equipped: qU.loadoutSlotEquippedId === yU
+      }
+    }
+
+    function Oo(UU, oU, yU, qU) {
+      const [RU, DU] = UU(`${OU}:${oU}`, {
+        [yU]: "\x01"
+      }).split("\x01");
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [RU, (0, aU.jsx)("span", {
+          className: "LoadoutWalkthroughName",
+          children: qU
+        }), DU]
+      })
+    }
+
+    function Jo(UU) {
+      let {
+        view: oU,
+        onDismiss: yU,
+        children: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = oU.loadout, kU = oU.open ? VU.loadoutWalkthrough.map((UU => ({
+        target: UU,
+        info: ao(VU, UU)
+      }))).find((UU => {
+        let {
+          info: oU
+        } = UU;
+        return !oU.equipped
+      })) : void 0;
+      let MU = null,
+        ZU = null;
+      if (void 0 !== kU) {
+        const {
+          target: UU,
+          info: yU
+        } = kU;
+        oU.slot !== UU.loadoutTargetSection ? (MU = {
+          kind: "section",
+          id: UU.loadoutTargetSection
+        }, ZU = Oo(DU, "loadoutWalkthroughSection", "section", DU(Fo[UU.loadoutTargetSection]))) : oU.selectedId !== UU.loadoutTargetId ? (MU = {
+          kind: "OP",
+          id: UU.loadoutTargetId
+        }, ZU = Oo(DU, "loadoutWalkthroughPick", "name", yU.name)) : (MU = {
+          kind: "act",
+          id: UU.loadoutTargetId
+        }, ZU = Oo(DU, yU.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", yU.name))
+      }
+      const nU = null === MU ? null : function(UU) {
+          return `${UU.kind}:${UU.id}`
+        }(MU),
+        [hU, PU] = (0, qU.useState)(null),
+        pU = (0, qU.useCallback)((UU => {
+          PU((oU => null !== UU ? {
+            key: nU,
+            node: UU
+          } : (null === oU || void 0 === oU ? void 0 : oU.key) === nU ? null : oU))
+        }), [nU]),
+        mU = null !== nU && (null === hU || void 0 === hU ? void 0 : hU.key) === nU ? hU.node : null;
+      return (0, aU.jsxs)(so.Provider, {
+        value: {
+          step: MU,
+          targetRef: pU
+        },
+        children: [RU, null !== MU && null !== mU && (0, aU.jsx)(Go, {
+          target: mU,
+          placement: eo[MU.kind],
+          onDismiss: yU,
+          children: ZU
+        }, nU)]
+      })
+    }
+
+    function Go(UU) {
+      let {
+        target: oU,
+        placement: yU,
+        onDismiss: RU,
+        children: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, TU.J)(), kU = (0, qU.useRef)(oU);
+      return kU.current = oU, (0, Ko.u)("popup", kU, RU), (0, aU.jsxs)(wo.g, {
+        target: oU,
+        placement: yU,
+        className: "LoadoutWalkthroughStep",
+        spotlightMargin: 10,
+        children: [(0, aU.jsxs)("div", {
+          className: "LoadoutWalkthroughHeader",
+          children: [(0, aU.jsx)("img", {
+            className: "LoadoutWalkthroughPortrait",
+            src: Co,
+            alt: "",
+            draggable: !1
+          }), (0, aU.jsx)("span", {
+            className: "LoadoutWalkthroughSpeaker",
+            children: VU(`${OU}:operatorName`)
+          }), (0, aU.jsx)(pU.i, {
+            onClick: RU,
+            ariaLabel: VU(`${OU}:loadoutWalkthroughClose`),
+            padIgnore: !0
+          })]
+        }), (0, aU.jsx)("p", {
+          className: "LoadoutWalkthroughText",
+          children: DU
+        })]
+      })
+    }
+    const Yo = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+
+    function Qo(UU) {
+      let {
+        cost: oU,
+        loadout: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)();
+      return oU.loadoutCostCoins <= 0 && 0 === oU.loadoutCostParts.length ? (0, aU.jsx)("span", {
+        className: "LoadoutCost",
+        children: qU(`${OU}:loadoutFree`)
+      }) : (0, aU.jsxs)("span", {
+        className: "LoadoutCost",
+        children: [oU.loadoutCostCoins > 0 && (0, aU.jsx)(AU, {
+          itemName: JU,
+          amount: oU.loadoutCostCoins,
+          AZ: yU.loadoutCoins
+        }), oU.loadoutCostParts.map((UU => {
+          const oU = qo(yU, UU.loadoutPartCurrency);
+          return (0, aU.jsx)(AU, {
+            itemName: oU.loadoutHeldPartItem,
+            amount: UU.loadoutPartAmount,
+            AZ: oU.loadoutHeldPartAmount
+          }, UU.loadoutPartCurrency)
+        }))]
+      })
+    }
+    const Ao = {
+      loadoutStatFireRate: `${OU}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${OU}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${OU}:loadoutUnitSeconds`
+    };
+
+    function Ho(UU) {
+      return "loadoutStatPotency" === UU.loadoutStatKind ? (0, fU.ab)(UU.loadoutStatValue) : String(UU.loadoutStatValue)
+    }
+
+    function bo(UU) {
+      var oU;
+      let {
+        option: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = yU.loadoutOptionTiers, DU = null === (oU = RU[0]) || void 0 === oU ? void 0 : oU.loadoutTierStats.map((UU => UU.loadoutStatKind));
+      if (!DU || 0 === DU.length) return null;
+      const VU = yU.loadoutOptionOwnedTier,
+        kU = (UU, oU) => {
+          var yU;
+          return null === (yU = RU[UU]) || void 0 === yU ? void 0 : yU.loadoutTierStats.find((UU => UU.loadoutStatKind === oU))
+        };
+      return (0, aU.jsxs)("table", {
+        className: "LoadoutTierTable",
+        children: [(0, aU.jsx)("thead", {
+          children: (0, aU.jsxs)("tr", {
+            children: [(0, aU.jsx)("th", {}), RU.map(((UU, oU) => (0, aU.jsx)("th", {
+              className: ZU()({
+                Current: oU + 1 === VU,
+                Next: oU === VU
+              }),
+              children: qU(`${OU}:loadoutTier`, {
+                tier: (0, fU.ab)(oU + 1)
+              })
+            }, oU)))]
+          })
+        }), (0, aU.jsx)("tbody", {
+          children: DU.map((UU => {
+            const oU = Ao[UU];
+            return (0, aU.jsxs)("tr", {
+              children: [(0, aU.jsxs)("th", {
+                scope: "row",
+                children: [qU(`${OU}:${UU}`), oU && (0, aU.jsx)("span", {
+                  className: "LoadoutStatUnit",
+                  children: qU(oU)
+                })]
+              }), RU.map(((oU, yU) => {
+                const qU = kU(yU, UU),
+                  RU = yU > 0 ? kU(yU - 1, UU) : void 0,
+                  DU = qU && RU ? qU.loadoutStatValue - RU.loadoutStatValue : 0,
+                  MU = Yo.has(UU) ? DU < 0 : DU > 0,
+                  nU = yU === VU;
+                return (0, aU.jsxs)("td", {
+                  className: ZU()({
+                    Current: yU + 1 === VU,
+                    Next: nU,
+                    Gain: MU,
+                    Owned: yU < VU
+                  }),
+                  children: [nU && MU && (0, aU.jsx)("span", {
+                    className: "LoadoutGainArrow",
+                    "aria-hidden": "true",
+                    children: DU < 0 ? "\u25bc" : "\u25b2"
+                  }), qU ? Ho(qU) : "-"]
+                }, yU)
+              }))]
+            }, UU)
+          }))
+        })]
+      })
+    }
+
+    function xo(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        slot: qU,
+        option: RU
+      } = UU;
+      const {
+        t: DU
+      } = (0, TU.J)(), VU = oU.loadout, kU = RU.loadoutOptionOwnedTier, MU = RU.loadoutOptionTiers.length, ZU = qU.loadoutSlotEquippedId === RU.loadoutOptionId, nU = kU < MU ? RU.loadoutOptionTiers[kU].loadoutTierCost : null, hU = null !== nU && yo(VU, nU), PU = RU.loadoutOptionId, mU = ro();
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(zo, {
+          icon: RU.loadoutOptionIcon,
+          name: RU.loadoutOptionName,
+          status: 0 === kU ? DU(`${OU}:loadoutLocked`) : MU > 1 ? DU(`${OU}:loadoutTier`, {
+            tier: (0, fU.ab)(kU)
+          }) : null,
+          locked: 0 === kU,
+          equipped: ZU
+        }), (0, aU.jsx)("p", {
+          className: "BoardDescription",
+          children: RU.loadoutOptionDescription
+        }), (0, aU.jsx)(bo, {
+          option: RU
+        }), (0, aU.jsxs)("div", {
+          ref: mU("act", PU),
+          className: "BoardActions",
+          children: [null !== nU && (0, aU.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, aU.jsx)(Qo, {
+              cost: nU,
+              loadout: VU
+            }), (0, aU.jsx)(pU.l, {
+              disabled: !hU || oU.pending,
+              onClick: () => {
+                yU.act(0 === kU ? "loadoutUnlock" : "loadoutUpgrade", PU)
+              },
+              children: 0 === kU ? DU(`${OU}:loadoutUnlock`) : DU(`${OU}:loadoutUpgrade`, {
+                tier: (0, fU.ab)(kU + 1)
+              })
+            })]
+          }), null === nU && MU > 1 && (0, aU.jsx)("span", {
+            className: "BoardHint",
+            children: DU(`${OU}:loadoutMaxed`)
+          }), kU > 0 && !ZU && (0, aU.jsx)(pU.e, {
+            disabled: oU.pending,
+            onClick: () => {
+              yU.act("loadoutEquip", PU)
+            },
+            children: DU(`${OU}:loadoutEquip`)
+          })]
+        })]
+      })
+    }
+
+    function No(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        perk: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = oU.loadout, VU = Do(DU), kU = qU.loadoutPerkId, MU = ro();
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(zo, {
+          icon: qU.loadoutPerkIcon,
+          name: qU.loadoutPerkName,
+          status: qU.loadoutPerkOwned ? null : RU(`${OU}:loadoutLocked`),
+          locked: !qU.loadoutPerkOwned,
+          equipped: qU.loadoutPerkEquipped
+        }), (0, aU.jsx)("p", {
+          className: "BoardDescription",
+          children: qU.loadoutPerkDescription
+        }), (0, aU.jsxs)("div", {
+          ref: MU("act", kU),
+          className: "BoardActions",
+          children: [!qU.loadoutPerkOwned && (0, aU.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, aU.jsx)(Qo, {
+              cost: qU.loadoutPerkCost,
+              loadout: DU
+            }), (0, aU.jsx)(pU.l, {
+              disabled: !yo(DU, qU.loadoutPerkCost) || oU.pending,
+              onClick: () => {
+                yU.act("loadoutUnlock", kU)
+              },
+              children: RU(`${OU}:loadoutUnlock`)
+            })]
+          }), qU.loadoutPerkOwned && !qU.loadoutPerkEquipped && (0, aU.jsx)(pU.e, {
+            disabled: VU || oU.pending,
+            onClick: () => {
+              yU.act("loadoutEquip", kU)
+            },
+            children: RU(`${OU}:loadoutEquip`)
+          }), qU.loadoutPerkOwned && !qU.loadoutPerkEquipped && VU && (0, aU.jsx)("span", {
+            className: "BoardHint",
+            children: RU(`${OU}:loadoutSocketsFullHint`)
+          }), qU.loadoutPerkEquipped && (0, aU.jsx)(pU.S, {
+            disabled: oU.pending,
+            onClick: () => {
+              yU.act("loadoutUnequip", kU)
+            },
+            children: RU(`${OU}:loadoutUnequip`)
+          })]
+        })]
+      })
+    }
+
+    function zo(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        status: qU,
+        locked: RU,
+        equipped: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)(NU, {
+        icon: (0, aU.jsx)(YU, {
+          itemName: oU
+        }),
+        name: yU,
+        children: [null !== qU && (0, aU.jsx)("span", {
+          className: ZU()("LoadoutStatusText", {
+            Locked: RU
+          }),
+          children: qU
+        }), DU && (0, aU.jsx)("span", {
+          className: "BoardBadge",
+          children: VU(`${OU}:loadoutEquippedBadge`)
+        })]
+      })
+    }
+
+    function vo(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const qU = oU.loadout;
+      if ("loadoutPerks" === oU.slot) {
+        const UU = qU.loadoutPerks.find((UU => UU.loadoutPerkId === oU.selectedId));
+        return (0, aU.jsx)("section", {
+          className: "BoardDetail",
+          children: UU && (0, aU.jsx)(No, {
+            view: oU,
+            controller: yU,
+            perk: UU
+          })
+        })
+      }
+      const RU = Ro(qU, oU.slot),
+        DU = RU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === oU.selectedId));
+      return (0, aU.jsx)("section", {
+        className: "BoardDetail",
+        children: DU && (0, aU.jsx)(xo, {
+          view: oU,
+          controller: yU,
+          slot: RU,
+          option: DU
+        })
+      })
+    }
+
+    function to(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = oU.loadout, DU = ro();
+      return (0, aU.jsxs)("nav", {
+        className: "LoadoutKit",
+        "aria-label": qU(`${OU}:loadoutKit`),
+        children: [RU.loadoutSlots.map((UU => {
+          const RU = UU.loadoutSlotOptions.find((oU => oU.loadoutOptionId === UU.loadoutSlotEquippedId));
+          return (0, aU.jsxs)("button", {
+            ref: DU("section", UU.loadoutSlotKind),
+            type: "button",
+            className: ZU()("LoadoutKitSlot", {
+              Selected: oU.slot === UU.loadoutSlotKind
+            }),
+            onClick: () => {
+              yU.selectSlot(UU.loadoutSlotKind)
+            },
+            children: [(0, aU.jsx)("span", {
+              className: "LoadoutKitIcon",
+              children: RU && (0, aU.jsx)(YU, {
+                itemName: RU.loadoutOptionIcon
+              })
+            }), (0, aU.jsxs)("span", {
+              className: "LoadoutKitText",
+              children: [(0, aU.jsxs)("span", {
+                className: "LoadoutKitTop",
+                children: [(0, aU.jsx)("span", {
+                  className: "LoadoutKitLabel",
+                  children: qU(Fo[UU.loadoutSlotKind])
+                }), RU && (0, aU.jsx)(Uo.d, {
+                  owned: RU.loadoutOptionOwnedTier,
+                  total: RU.loadoutOptionTiers.length
+                })]
+              }), (0, aU.jsx)("span", {
+                className: "LoadoutKitName",
+                children: null === RU || void 0 === RU ? void 0 : RU.loadoutOptionName
+              })]
+            })]
+          }, UU.loadoutSlotKind)
+        })), (0, aU.jsx)(go, {
+          view: oU,
+          controller: yU
+        })]
+      })
+    }
+
+    function go(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const {
+        t: qU
+      } = (0, TU.J)(), RU = oU.loadout, DU = RU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)), VU = ro();
+      return (0, aU.jsxs)("button", {
+        ref: VU("section", "loadoutPerks"),
+        type: "button",
+        className: ZU()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === oU.slot
+        }),
+        onClick: () => {
+          yU.selectSlot("loadoutPerks")
+        },
+        children: [(0, aU.jsxs)("span", {
+          className: "LoadoutKitTop",
+          children: [(0, aU.jsx)("span", {
+            className: "LoadoutKitLabel",
+            children: qU(Fo.loadoutPerks)
+          }), (0, aU.jsx)("span", {
+            className: "LoadoutPerkCount",
+            children: qU(`${OU}:loadoutPerkCount`, {
+              equipped: String(DU.length),
+              max: String(RU.loadoutMaxPerks)
+            })
+          })]
+        }), (0, aU.jsx)("span", {
+          className: "LoadoutSockets",
+          children: Array.from({
+            length: RU.loadoutMaxPerks
+          }, ((UU, oU) => {
+            const yU = DU[oU];
+            return (0, aU.jsxs)("span", {
+              className: ZU()("LoadoutSocket", {
+                Filled: yU,
+                Empty: !yU
+              }),
+              children: [(0, aU.jsx)("span", {
+                className: "LoadoutSocketWell",
+                children: yU && (0, aU.jsx)(YU, {
+                  itemName: yU.loadoutPerkIcon
+                })
+              }), (0, aU.jsx)("span", {
+                className: "LoadoutSocketName",
+                children: yU ? yU.loadoutPerkName : qU(`${OU}:loadoutPerkSocketEmpty`)
+              })]
+            }, oU)
+          }))
+        })]
+      })
+    }
+
+    function Lo(UU) {
+      let {
+        icon: oU,
+        name: yU,
+        selected: qU,
+        equipped: RU,
+        locked: DU,
+        ownedTier: VU,
+        tiers: kU,
+        buttonRef: MU,
+        onSelect: ZU
+      } = UU;
+      const {
+        t: nU
+      } = (0, TU.J)();
+      return (0, aU.jsxs)(xU, {
+        icon: (0, aU.jsx)(YU, {
+          itemName: oU
+        }),
+        name: yU,
+        selected: qU,
+        locked: DU,
+        buttonRef: MU,
+        onSelect: ZU,
+        children: [RU && (0, aU.jsx)("span", {
+          className: "BoardBadge",
+          children: nU(`${OU}:loadoutEquippedBadge`)
+        }), DU && (0, aU.jsx)("span", {
+          className: "BoardBadge Muted",
+          children: nU(`${OU}:loadoutLocked`)
+        }), !DU && (0, aU.jsx)(Uo.d, {
+          owned: VU,
+          total: kU
+        })]
+      })
+    }
+
+    function Io(UU) {
+      let {
+        view: oU,
+        controller: yU
+      } = UU;
+      const qU = oU.loadout,
+        RU = ro();
+      if ("loadoutPerks" === oU.slot) return (0, aU.jsx)("div", {
+        className: "BoardTiles",
+        children: qU.loadoutPerks.map((UU => (0, aU.jsx)(Lo, {
+          icon: UU.loadoutPerkIcon,
+          name: UU.loadoutPerkName,
+          selected: oU.selectedId === UU.loadoutPerkId,
+          equipped: UU.loadoutPerkEquipped,
+          locked: !UU.loadoutPerkOwned,
+          ownedTier: 0,
+          tiers: 0,
+          buttonRef: RU("OP", UU.loadoutPerkId),
+          onSelect: () => {
+            yU.select(UU.loadoutPerkId)
+          }
+        }, UU.loadoutPerkId)))
+      });
+      const DU = Ro(qU, oU.slot);
+      return (0, aU.jsx)("div", {
+        className: "BoardTiles",
+        children: DU.loadoutSlotOptions.map((UU => (0, aU.jsx)(Lo, {
+          icon: UU.loadoutOptionIcon,
+          name: UU.loadoutOptionName,
+          selected: oU.selectedId === UU.loadoutOptionId,
+          equipped: DU.loadoutSlotEquippedId === UU.loadoutOptionId,
+          locked: 0 === UU.loadoutOptionOwnedTier,
+          ownedTier: UU.loadoutOptionOwnedTier,
+          tiers: UU.loadoutOptionTiers.length,
+          buttonRef: RU("OP", UU.loadoutOptionId),
+          onSelect: () => {
+            yU.select(UU.loadoutOptionId)
+          }
+        }, UU.loadoutOptionId)))
+      })
+    }
+
+    function Bo(UU) {
+      let {
+        loadout: oU
+      } = UU;
+      return (0, aU.jsx)(zU, {
+        coins: oU.loadoutCoins,
+        children: oU.loadoutHeldParts.filter((UU => UU.loadoutHeldPartAmount > 0)).map((UU => (0, aU.jsx)(AU, {
+          itemName: UU.loadoutHeldPartItem,
+          amount: UU.loadoutHeldPartAmount
+        }, UU.loadoutHeldPartCurrency)))
+      })
+    }
+
+    function jo(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(Po, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)();
+      if (null === yU.loadout) return null;
+      const RU = yU.notice;
+      return (0, aU.jsx)(Jo, {
+        view: yU,
+        onDismiss: oU.dismiss,
+        children: (0, aU.jsxs)(GU, {
+          open: yU.open,
+          onDismiss: oU.dismiss,
+          title: qU(`${OU}:loadoutTitle`),
+          className: "ContainmentLoadoutPanel",
+          headerExtra: (0, aU.jsx)(Bo, {
+            loadout: yU.loadout
+          }),
+          statusRefused: null === RU || void 0 === RU ? void 0 : RU.loadoutNoticeRefused,
+          status: (0, aU.jsxs)(aU.Fragment, {
+            children: [(0, aU.jsx)("span", {
+              className: "LoadoutRadioBadge",
+              children: qU(`${OU}:loadoutRadioBadge`)
+            }), null !== RU && qU(`${OU}:${RU.loadoutNoticeKey}`, {
+              name: RU.loadoutNoticeName,
+              tier: (0, fU.ab)(RU.loadoutNoticeTier),
+              max: String(yU.loadout.loadoutMaxPerks)
+            })]
+          }),
+          children: [(0, aU.jsx)(to, {
+            view: yU,
+            controller: oU
+          }), (0, aU.jsx)(Io, {
+            view: yU,
+            controller: oU
+          }), (0, aU.jsx)(vo, {
+            view: yU,
+            controller: oU
+          })]
+        })
+      })
+    }
+
+    function So(UU, oU, yU) {
+      const qU = UU.locatorEntries.find((UU => UU.locatorEntryId === yU));
+      if (!qU) return null;
+      const RU = qU.locatorEntryName;
+      if ("locatorDisarm" === oU) return qU.locatorEntryArmed ? {
+        board: uo(UU, null),
+        notice: Xo("locatorNoticeDisarmed", RU)
+      } : null;
+      if ("locatorArm" === oU) return qU.locatorEntryOwned && !qU.locatorEntryArmed ? {
+        board: uo(UU, yU),
+        notice: Xo("locatorNoticeArmed", RU)
+      } : null;
+      if (qU.locatorEntryOwned || UU.locatorCoins < qU.locatorEntryPrice) return null;
+      const DU = uo({
+        ...UU,
+        locatorCoins: UU.locatorCoins - qU.locatorEntryPrice
+      }, yU);
+      return {
+        board: {
+          ...DU,
+          locatorEntries: DU.locatorEntries.map((UU => UU.locatorEntryId === yU ? {
+            ...UU,
+            locatorEntryOwned: !0
+          } : UU))
+        },
+        notice: Xo("locatorNoticeBought", RU)
+      }
+    }
+
+    function uo(UU, oU) {
+      return {
+        ...UU,
+        locatorEntries: UU.locatorEntries.map((UU => {
+          const yU = UU.locatorEntryId === oU;
+          return UU.locatorEntryArmed === yU ? UU : {
+            ...UU,
+            locatorEntryArmed: yU
+          }
+        }))
+      }
+    }
+
+    function Xo(UU, oU) {
+      return {
+        locatorNoticeKey: UU,
+        locatorNoticeRefused: !1,
+        locatorNoticeName: oU
+      }
+    }
+    const Eo = "containmentLocatorView";
+    class Wo extends oo {
+      constructor(UU, oU, yU, qU) {
+        super(UU, oU, yU, qU, ((UU, oU) => ({
+          messageType: "containmentLocatorAction",
+          data: {
+            locatorAction: UU,
+            locatorAnomalyId: oU
+          }
+        })), So), this.snapshot = this.buildSnapshot()
+      }
+      messageOpens(UU) {
+        return UU.locatorMessageOpens
+      }
+      messageNotice(UU) {
+        return UU.locatorNotice
+      }
+      openingSelection(UU) {
+        var oU;
+        const yU = UU.locatorEntries;
+        return (null !== (oU = yU.find((UU => UU.locatorEntryArmed))) && void 0 !== oU ? oU : yU[0]).locatorEntryId
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          locators: this.board,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
+        }
+      }
+    }
+    const co = {
+        locatorContained: `${OU}:locatorFlavourContained`,
+        locatorEncountered: `${OU}:locatorFlavourEncountered`,
+        locatorUnseen: `${OU}:locatorFlavourUnseen`
+      },
+      io = {
+        codexAnyDifficulty: null,
+        codexNormalOnly: `${OU}:locatorAttunedNormal`,
+        codexHardOnly: `${OU}:locatorAttunedHard`
+      };
+
+    function fo() {
+      return (0, aU.jsx)(aU.Fragment, {
+        children: Array.from({
+          length: 5
+        }, ((UU, oU) => (0, aU.jsx)("span", {
+          className: "LocatorFly",
+          children: (0, aU.jsx)("img", {
+            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
+            alt: "",
+            draggable: !1
+          })
+        }, oU)))
+      })
+    }
+
+    function Uy(UU) {
+      let {
+        entry: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, TU.J)();
+      return oU.locatorEntryArmed ? (0, aU.jsx)("span", {
+        className: "BoardBadge Armed",
+        children: yU(`${OU}:locatorArmedBadge`)
+      }) : oU.locatorEntryOwned ? (0, aU.jsx)("span", {
+        className: "BoardBadge",
+        children: yU(`${OU}:locatorOwnedBadge`)
+      }) : null
+    }
+
+    function oy(UU) {
+      let {
+        entry: oU,
+        coins: yU,
+        inTile: qU = !1
+      } = UU;
+      return (0, aU.jsx)(AU, {
+        itemName: JU,
+        amount: oU.locatorEntryPrice,
+        AZ: yU,
+        inTile: qU
+      })
+    }
+
+    function yy(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        entry: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = qU.locatorEntryId, VU = oU.locators.locatorEntries.find((UU => UU.locatorEntryArmed && UU !== qU));
+      return (0, aU.jsxs)("div", {
+        className: "BoardActions",
+        children: [qU.locatorEntryArmed && (0, aU.jsx)(pU.S, {
+          disabled: oU.pending,
+          onClick: () => {
+            yU.act("locatorDisarm", DU)
+          },
+          children: RU(`${OU}:locatorDisarm`)
+        }), qU.locatorEntryOwned && !qU.locatorEntryArmed && (0, aU.jsx)(pU.e, {
+          disabled: oU.pending,
+          onClick: () => {
+            yU.act("locatorArm", DU)
+          },
+          children: RU(`${OU}:locatorArm`)
+        }), !qU.locatorEntryOwned && (0, aU.jsxs)("div", {
+          className: "LocatorBuy",
+          children: [(0, aU.jsx)(oy, {
+            entry: qU,
+            coins: oU.locators.locatorCoins
+          }), (0, aU.jsx)(pU.l, {
+            disabled: oU.locators.locatorCoins < qU.locatorEntryPrice || oU.pending,
+            onClick: () => {
+              yU.act("locatorBuy", DU)
+            },
+            children: RU(`${OU}:locatorBuy`)
+          })]
+        }), VU && !qU.locatorEntryArmed && (0, aU.jsx)("span", {
+          className: "BoardHint",
+          children: RU(`${OU}:locatorReplacesHint`, {
+            name: VU.locatorEntryName
+          })
+        })]
+      })
+    }
+
+    function qy(UU) {
+      let {
+        entry: oU
+      } = UU;
+      return "locatorUnseen" === oU.locatorEntryStanding ? (0, aU.jsx)(YU, {
+        itemName: "Compass"
+      }) : (0, aU.jsx)(QU, {
+        anomalyId: oU.locatorEntryId,
+        caught: "locatorContained" === oU.locatorEntryStanding
+      })
+    }
+
+    function Ry(UU) {
+      let {
+        view: oU,
+        controller: yU,
+        entry: qU
+      } = UU;
+      const {
+        t: RU
+      } = (0, TU.J)(), DU = io[qU.locatorEntryDifficulty];
+      return (0, aU.jsxs)("section", {
+        className: "BoardDetail",
+        children: [(0, aU.jsxs)("div", {
+          className: ZU()("LocatorLabel", {
+            Armed: qU.locatorEntryArmed
+          }),
+          children: [(0, aU.jsx)(NU, {
+            icon: (0, aU.jsx)(qy, {
+              entry: qU
+            }),
+            name: RU(`${OU}:locatorName`, {
+              name: qU.locatorEntryName
+            }),
+            children: (0, aU.jsx)(Uy, {
+              entry: qU
+            })
+          }), (0, aU.jsx)("p", {
+            className: "BoardDescription",
+            children: RU(qU.locatorEntryArmed ? `${OU}:locatorFlavourArmed` : co[qU.locatorEntryStanding])
+          }), null !== DU && (0, aU.jsx)("p", {
+            className: "LocatorAttuned",
+            children: RU(DU)
+          }), (0, aU.jsx)("p", {
+            className: "BoardDescription LocatorUsage",
+            children: RU(`${OU}:locatorUsage`)
+          })]
+        }), (0, aU.jsx)(yy, {
+          view: oU,
+          controller: yU,
+          entry: qU
+        })]
+      })
+    }
+
+    function Dy(UU) {
+      let {
+        controller: oU
+      } = UU;
+      const yU = (0, nU.l)(Eo, oU.getSnapshot()),
+        {
+          t: qU
+        } = (0, TU.J)(),
+        RU = yU.locators;
+      if (null === RU) return null;
+      const DU = RU.locatorEntries.find((UU => UU.locatorEntryId === yU.selectedId)),
+        VU = yU.notice;
+      return (0, aU.jsxs)(GU, {
+        open: yU.open,
+        onDismiss: oU.dismiss,
+        title: qU(`${OU}:locatorTitle`),
+        className: "ContainmentLocatorPanel",
+        decor: (0, aU.jsx)(fo, {}),
+        headerExtra: (0, aU.jsx)(zU, {
+          coins: RU.locatorCoins
+        }),
+        statusRefused: null === VU || void 0 === VU ? void 0 : VU.locatorNoticeRefused,
+        status: (0, aU.jsxs)(aU.Fragment, {
+          children: [(0, aU.jsx)("span", {
+            className: "LocatorKeeperBadge",
+            children: qU(`${OU}:locatorKeeperName`)
+          }), null !== VU && qU(`${OU}:${VU.locatorNoticeKey}`, {
+            name: VU.locatorNoticeName
+          })]
+        }),
+        children: [(0, aU.jsx)("div", {
+          className: "BoardTiles",
+          children: RU.locatorEntries.map((UU => (0, aU.jsxs)(xU, {
+            icon: (0, aU.jsx)(qy, {
+              entry: UU
+            }),
+            name: UU.locatorEntryName,
+            selected: UU === DU,
+            locked: !1,
+            className: ZU()("LocatorTag", {
+              Armed: UU.locatorEntryArmed
+            }),
+            onSelect: () => {
+              oU.select(UU.locatorEntryId)
+            },
+            children: [(0, aU.jsx)(Uy, {
+              entry: UU
+            }), !UU.locatorEntryOwned && (0, aU.jsx)(oy, {
+              entry: UU,
+              coins: RU.locatorCoins,
+              inTile: !0
+            })]
+          }, UU.locatorEntryId)))
+        }), (0, aU.jsx)(Ry, {
+          view: yU,
+          controller: oU,
+          entry: DU
+        })]
+      })
+    }
+
+    function Vy(UU) {
+      let {
+        loadout: oU,
+        codex: yU,
+        locator: qU
+      } = UU;
+      return (0, aU.jsxs)(aU.Fragment, {
+        children: [(0, aU.jsx)(jo, {
+          controller: oU
+        }), (0, aU.jsx)(iU, {
+          controller: yU
+        }), (0, aU.jsx)(Dy, {
+          controller: qU
+        })]
+      })
+    }
+    var ky = yU(41408);
+    class My {
+      constructor(UU) {
+        this.sendMessageToServer = UU, this.replyTimer = null, this.listeners = new Set
+      }
+      isPending() {
+        return null !== this.replyTimer
+      }
+      send(UU, oU) {
+        return !this.isPending() && (this.replyTimer = setTimeout((() => {
+          this.replyTimer = null, oU(), this.notify()
+        }), ky.b), this.sendMessageToServer(UU), this.notify(), !0)
+      }
+      settle() {
+        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
+      }
+      subscribe(UU) {
+        return this.listeners.add(UU), () => {
+          this.listeners.delete(UU)
+        }
+      }
+      dispose() {
+        this.settle(), this.listeners.clear()
+      }
+      notify() {
+        for (const UU of this.listeners) UU()
+      }
+    }
+    var Zy = yU(41506);
+    const ny = new Map([
+      ["npc_general", Co],
+      ["npc_tentacle_guy", Zy]
+    ]);
+
+    function Ty(UU) {
+      const oU = ny.get(UU);
+      if (void 0 === oU) return null;
+      const yU = document.createElement("img");
+      return yU.src = oU, yU.alt = "", yU.draggable = !1, yU.style.imageRendering = "pixelated", yU
+    }
+    const hy = function() {
+      let UU, oU = !1,
+        yU = null,
+        MU = null;
+      const ZU = [],
+        nU = UU => {
+          for (const oU of ZU) oU !== UU && oU.close();
+          (0, kU.E)()
+        },
+        TU = UU => {
+          UU && (0, kU.r)()
+        },
+        hU = new My((oU => {
+          UU.sendMessageToServer(oU.messageType, oU.data)
+        })),
+        PU = new po((UU => {
+          VU.m.MT(Po, UU, !0)
+        }), nU, TU, hU),
+        pU = new gU((UU => {
+          VU.m.MT(tU, UU, !0)
+        }), nU, TU),
+        mU = new Wo((UU => {
+          VU.m.MT(Eo, UU, !0)
+        }), nU, TU, hU);
+      ZU.push(PU, pU, mU);
+      return {
+        onCreate: oU => {
+          UU = oU, yU = (0, kU.T)(null, {
+            content: (0, qU.createElement)(Vy, {
+              loadout: PU,
+              codex: pU,
+              locator: mU
+            }),
+            onClose: () => {
+              for (const UU of ZU) UU.close()
+            }
+          }), MU = (0, DU.f)(Ty)
+        },
+        onReceivedMessageFromServer: (UU, oU) => {
+          "containmentLoadout" === UU ? PU.HT(oU) : "containmentLoadoutClose" === UU ? PU.isOpen() && (PU.close(), (0, kU.n)()) : "containmentCodex" === UU ? pU.HT(oU) : "containmentLocator" === UU && mU.HT(oU)
+        },
+        NT: () => {
+          oU || RU.e.get("loadingOverlayVisible") || (oU = !0, UU.sendMessageToServer("containmentEntered", null))
+        },
+        onClose: () => {
+          var UU, oU;
+          null === (UU = yU) || void 0 === UU || UU(), yU = null, null === (oU = MU) || void 0 === oU || oU(), MU = null;
+          for (const yU of ZU) yU.dispose();
+          hU.dispose()
+        }
+      }
+    }
+  },
+  42388: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  },
+  42395: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  },
+  42403: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  },
+  42411: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  },
+  42419: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  },
+  42426: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  },
+  42433: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  },
+  42437: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  },
+  42444: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  },
+  42449: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  },
+  42451: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  },
+  42454: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  },
+  42459: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  },
+  42467: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  },
+  42469: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  },
+  42477: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  },
+  42480: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  },
+  42489: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  },
+  42496: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  },
+  42504: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  },
+  42509: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  },
+  42511: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

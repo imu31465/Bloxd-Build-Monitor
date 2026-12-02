@@ -1,293 +1,105 @@
 export const id = 696;
 export const ids = [696];
 export const modules = {
-  65609: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      A: () => Sr,
-      B: () => Nr,
-      C: () => Rr,
-      X: () => yr
+  56808: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU
     });
-    var pr = tr(54999),
-      sr = (rr, Lr) => rr.order - Lr.order;
-
-    function Kr(rr, Lr, tr) {
-      rr.pendingDisposers.set(Lr, tr)
+    var qU = yU(43243);
+    const RU = "clipPlaneVertex",
+      DU = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-
-    function Cr(rr, Lr, tr) {
-      tr && rr.pendingDisposers.get(Lr) === tr && rr.pendingDisposers.delete(Lr)
+  },
+  56717: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU
+    });
+    var qU = yU(43243);
+    const RU = "clipPlaneVertexDeclaration",
+      DU = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-    var br = null,
-      kr = null;
-
-    function Sr(rr, Lr, tr, pr) {
-      if (!Lr || tr.material !== Lr) return pr ?? Promise.resolve();
-      const sr = Nr(rr, Lr._buildGroup, tr);
-      return pr ? Promise.all([pr, sr]).then((() => {})) : sr
+  },
+  56812: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU
+    });
+    var qU = yU(43243);
+    const RU = "fogVertex",
+      DU = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-
-    function Rr(rr, Lr, tr) {
-      let pr = tr;
-      for (const sr of Lr) {
-        const Lr = Array.isArray(sr),
-          tr = Lr ? sr[0] : sr;
-        pr = Sr(rr, Lr ? sr[1] : tr.material, tr, pr)
-      }
-      return (pr ?? Promise.resolve()).catch((Lr => {
-        rr._runtimeBuilds?._x(Lr)
-      }))
+  },
+  56721: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU
+    });
+    var qU = yU(43243);
+    const RU = "fogVertexDeclaration",
+      DU = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-
-    function Nr(rr, Lr, pr) {
-      if (rr._z || !rr.meshes.includes(pr)) return rr._runtimeBuilds?.all().catch((() => {})) ?? Promise.resolve();
-      if (function(rr, Lr, tr) {
-          for (const [sr, Kr] of rr._groups)
-            if (sr !== Lr) {
-              const rr = Kr.indexOf(tr);
-              rr >= 0 && Kr.splice(rr, 1)
-            } let pr = rr._groups.get(Lr);
-          pr || (pr = [], rr._groups.set(Lr, pr));
-          pr.includes(tr) || pr.push(tr)
-        }(rr, Lr, pr), "pbr" === Lr._materialFamily && (rr._built || rr._groups.get(Lr)?.r)) {
-        const Lr = rr._runtimeBuilds ?? qr(rr),
-          pr = tr.e(726).then((() => tr(66114))).then((Lr => {
-            let {
-              rebuildScenePbrPipelines: tr
-            } = Lr;
-            return rr._z ? void 0 : tr(rr, !0)
-          })).catch((Lr => {
-            rr._runtimeBuilds?._x(Lr)
-          }));
-        return Lr.track(pr)
-      }
-      return (rr._runtimeBuilds ?? qr(rr)).queue(Lr, pr).catch((() => {}))
+  },
+  56746: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU
+    });
+    var qU = yU(43243);
+    const RU = "logDepthDeclaration",
+      DU = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-
-    function yr(rr, Lr, tr) {
-      return rr._z ? Promise.resolve(void 0) : (rr._runtimeBuilds ?? qr(rr)).exclusive(Lr, tr)
+  },
+  56827: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
+    });
+    var qU = yU(43243);
+    const RU = "logDepthVertex",
+      DU = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    qU.c.IncludesShadersStoreWGSL[RU] || (qU.c.IncludesShadersStoreWGSL[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
-
-    function qr(rr) {
-      const Lr = {
-          oB: !1,
-          error: null,
-          active: new Set,
-          chains: new WeakMap,
-          generations: new WeakMap,
-          installed: new WeakMap,
-          installedMeshes: new Set,
-          pendingDisposers: new WeakMap,
-          tail: null
-        },
-        tr = rr,
-        Sr = {
-          queue: (tr, Rr) => {
-            const Nr = (Lr.generations.get(Rr) ?? 0) + 1,
-              yr = Rr.material;
-            Lr.generations.set(Rr, Nr);
-            const qr = Lr.chains.get(Rr),
-              Br = [Lr.tail, br?.get(tr)].filter((rr => !!rr));
-            let ar = () => {};
-            const wr = new Promise((rr => {
-              ar = rr
-            }));
-            Lr.tail = wr, (br ??= new WeakMap).set(tr, wr);
-            const xr = (qr ? qr.catch((() => {})) : Promise.resolve()).then((() => Promise.all(Br))).then((() => async function(rr, Lr, tr, br, Sr, Rr) {
-              if (!er(rr, Lr, tr, br, Sr, Rr)) return;
-              const Nr = rr._meshDisposables.get(br);
-              Nr && (rr._meshDisposables.delete(br), Kr(Lr, br, Nr));
-              const yr = tr._rebuildSingle,
-                qr = kr?.get(tr)?.mLr.get(rr) ?? rr._groups.get(tr)?.r,
-                Br = !!rr._groups.get(tr)?.r,
-                ar = rr._disposables.length,
-                wr = rr,
-                xr = wr._pbrGeomContext;
-              let jr, gr;
-              try {
-                gr = await tr(rr, [br]), jr = wr._pbrGeomContext
-              } catch (fr) {
-                if (Zr(rr, Lr, br, Nr), vr(rr, Lr), !er(rr, Lr, tr, br, Sr, Rr)) return;
-                throw fr
-              } finally {
-                tr._rebuildSingle = yr, "pbr" === tr._materialFamily && Br && (wr._pbrGeomContext = xr)
-              }
-              if (!er(rr, Lr, tr, br, Sr, Rr)) return Zr(rr, Lr, br, Nr), void vr(rr, Lr);
-              for (let pr = rr._renderables.length - 1; pr >= 0; pr--) rr._renderables[pr].mesh === br && rr._renderables.splice(pr, 1);
-              if (Nr) {
-                for (const Lr of Nr) {
-                  const tr = rr._disposables.indexOf(Lr);
-                  tr >= 0 && rr._disposables.splice(tr, 1);
-                  const pr = Lr.p;
-                  if (pr) {
-                    pr._disposed = !0;
-                    const rr = pr._owner;
-                    if (rr) {
-                      const Lr = rr.indexOf(pr);
-                      Lr >= 0 && rr.splice(Lr, 1), pr._owner = void 0, 0 === rr.length && pr._onOwnerEmpty?.()
-                    } else pr._onOwnerEmpty?.();
-                    pr._onOwnerEmpty && (pr._onOwnerEmpty = void 0)
-                  }
-                }(0, pr.f)(rr.surface.engine, (() => {
-                  for (const rr of Nr) rr()
-                }))
-              }
-              Cr(Lr, br, Nr), rr._renderables.push(...gr.renderables);
-              const cr = rr._groups.get(tr);
-              cr && (cr.o = [...(cr.o ?? []).filter((rr => rr.mesh !== br)), ...gr.renderables]);
-              gr.updater && rr._uniformUpdaters.push(gr.updater);
-              Br && function(rr, Lr) {
-                const tr = new Set(rr._disposables.slice(0, Lr));
-                for (let pr = rr._disposables.length - 1; pr >= Lr; pr--) tr.has(rr._disposables[pr]) && rr._disposables.splice(pr, 1)
-              }(rr, ar);
-              "pbr" === tr._materialFamily && Br && jr && (wr._pbrMeshGeomContexts ??= new WeakMap).set(br, jr);
-              (function(rr, Lr, tr, pr, sr, Kr) {
-                let Cr = kr?.get(tr);
-                if (!Cr) {
-                  const rr = new WeakMap,
-                    Lr = new WeakMap,
-                    pr = (pr, sr, Kr, Cr) => {
-                      const br = rr.get(pr)?.get(sr);
-                      if (br) return br(pr, sr, Kr, Cr);
-                      const kr = Lr.get(pr) ?? pr._groups.get(tr)?.r;
-                      if (kr) return kr(pr, sr, Kr, Cr);
-                      throw new Error("Material group has not completed its initial build")
-                    };
-                  Cr = {
-                    mLr: Lr,
-                    dispatch: pr,
-                    scenes: rr
-                  }, (kr ??= new WeakMap).set(tr, Cr)
-                }
-                let br = Cr.scenes.get(rr);
-                br || (br = new WeakMap, Cr.scenes.set(rr, br));
-                br.set(pr, sr), Cr.mLr.has(rr) || Cr.mLr.set(rr, Kr ?? sr);
-                const Sr = rr._groups.get(tr);
-                Sr && (Sr.r = Cr.dispatch);
-                let Rr = Lr.installed.get(pr);
-                Rr || (Rr = new Set, Lr.installed.set(pr, Rr));
-                Rr.add(tr), Lr.installedMeshes.add(pr)
-              })(rr, Lr, tr, br, gr.rebuildSingle, Br ? qr : gr.rebuildSingle), br.material._csmGen = (br.material._csmGen ?? 0) + 1;
-              const lr = rr._groups.get(tr);
-              lr && !Br && (lr.r = gr.rebuildSingle);
-              rr._renderables.sort(sr), rr._renderableVersion++, rr._materialEpoch++
-            }(rr, Lr, tr, Rr, yr, Nr))).catch((pr => {
-              throw er(rr, Lr, tr, Rr, yr, Nr) && (Lr.error = pr instanceof Error ? pr : new Error("Runtime mesh build failed", {
-                cause: pr
-              })), pr
-            })).finally((() => {
-              ar(), Lr.tail === wr && (Lr.tail = null), br?.get(tr) === wr && br.delete(tr)
-            })).finally((() => {
-              Lr.chains.get(Rr) === xr && Lr.chains.delete(Rr)
-            }));
-            return Lr.chains.set(Rr, xr), Sr.track(xr)
-          },
-          all: () => Promise.all(Lr.active).then((() => {})),
-          track: rr => {
-            const tr = rr.finally((() => Lr.active.delete(tr)));
-            return Lr.active.add(tr), Promise.all(Lr.active).then((() => {}))
-          },
-          base: (Lr, tr) => {
-            const pr = kr?.get(Lr);
-            return pr && pr.mLr.set(rr, tr), pr?.dispatch ?? tr
-          },
-          get w() {
-            return !!Lr.tail
-          },
-          pendingDisposers: rr => Lr.pendingDisposers.get(rr),
-          holdPendingDisposers: (rr, tr) => Kr(Lr, rr, tr),
-          releasePendingDisposers: (rr, tr) => Cr(Lr, rr, tr),
-          reset: pr => {
-            ar(rr, Lr, pr), tr._pbrMeshGeomContexts?.delete(pr)
-          },
-          remove: pr => {
-            Lr.generations.set(pr, (Lr.generations.get(pr) ?? 0) + 1), Lr.chains.delete(pr), Br(rr, Lr, pr), tr._pbrMeshGeomContexts?.delete(pr)
-          },
-          dropBase: Lr => {
-            const tr = kr?.get(Lr);
-            tr && (tr.mLr.delete(rr), tr.scenes.delete(rr))
-          },
-          wait: async rr => {
-            const tr = new Set;
-            for (const pr of rr) {
-              const rr = Lr.chains.get(pr);
-              rr && tr.add(rr)
-            }
-            await Promise.all(tr)
-          },
-          _e: function() {
-            let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-            if (Lr.error) {
-              const tr = Lr.error;
-              throw rr && (Lr.error = null), tr
-            }
-          },
-          _x: rr => {
-            Lr.error = rr instanceof Error ? rr : new Error("Runtime mesh build failed", {
-              cause: rr
-            })
-          },
-          _d: () => Lr.oB,
-          exclusive: (rr, tr) => {
-            const pr = [];
-            Lr.tail && pr.push(Lr.tail);
-            const sr = br?.get(rr);
-            sr && pr.push(sr);
-            const Kr = Promise.all(pr).then(tr),
-              Cr = Kr.then((() => {}), (() => {}));
-            return Lr.tail = Cr, (br ??= new WeakMap).set(rr, Cr), Cr.then((() => {
-              Lr.tail === Cr && (Lr.tail = null), br?.get(rr) === Cr && br.delete(rr)
-            })), Kr
-          }
-        };
-      return rr._runtimeBuilds = Sr, (rr._beforeRender ??= []).push((() => {
-        Sr._e()
-      })), rr._disposables.push((() => {
-        Lr.oB = !0, Lr.active.clear();
-        for (const tr of Lr.installedMeshes) ar(rr, Lr, tr);
-        for (const Lr of rr._groups.keys()) kr?.get(Lr)?.mLr.delete(rr);
-        rr._runtimeBuilds = void 0, tr._pbrMeshGeomContexts = void 0
-      })), Sr
-    }
-
-    function Br(rr, Lr, tr) {
-      const pr = Lr.installed.get(tr);
-      if (pr) {
-        for (const Lr of pr) kr?.get(Lr)?.scenes.get(rr)?.delete(tr);
-        Lr.installed.delete(tr), Lr.installedMeshes.delete(tr)
-      }
-    }
-
-    function ar(rr, Lr, tr) {
-      Br(rr, Lr, tr)
-    }
-
-    function er(rr, Lr, tr, pr, sr, Kr) {
-      return !Lr.oB && Lr.generations.get(pr) === Kr && rr.meshes.includes(pr) && pr.material === sr && sr._buildGroup === tr
-    }
-
-    function Zr(rr, Lr, tr, sr) {
-      const Kr = rr._meshDisposables.get(tr);
-      if (Kr && Kr !== sr) {
-        rr._meshDisposables.delete(tr);
-        for (const rr of Kr) rr()
-      }
-      if (sr)
-        if (rr.meshes.includes(tr)) rr._meshDisposables.set(tr, sr);
-        else if (Lr.oB)
-        for (const pr of sr) pr();
-      else(0, pr.f)(rr.surface.engine, (() => {
-        for (const rr of sr) rr()
-      }));
-      Cr(Lr, tr, sr)
-    }
-
-    function vr(rr, Lr) {
-      if (!Lr.oB) return;
-      const tr = rr._disposables.splice(0);
-      for (const pr of tr) pr()
+  },
+  66815: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      particlesVertexShaderWGSL: () => PU
+    });
+    var qU = yU(43243),
+      RU = yU(56717),
+      DU = yU(56721),
+      VU = yU(56746),
+      kU = yU(56808),
+      MU = yU(56812),
+      ZU = yU(56827);
+    const nU = "particlesVertexShader",
+      TU = "attribute position: vec3f;attribute color: vec4f;attribute angle: f32;attribute size: vec2f;\n#ifdef ANIMATESHEET\nattribute cellIndex: f32;\n#endif\n#ifndef BILLBOARD\nattribute direction: vec3f;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute direction: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nattribute remapData: vec4f;\n#endif\nattribute offset: vec2f;uniform view: mat4x4f;uniform projection: mat4x4f;uniform translationPivot: vec2f;\n#ifdef PREPASS\nuniform cameraInfo: vec2f;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform inverseEmitterWM: mat4x4f;uniform geometryWorldOffset: vec3f;\n#endif\n#ifdef PREPASS_POSITION\nvarying vGeometryPositionW: vec3f;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vGeometryNormalW: vec3f;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vGeometryNormalV: vec3f;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition: vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform particlesInfos: vec3f; \n#endif\nvarying vUV: vec2f;varying vColor: vec4f;\n#ifdef POSITIONW_AS_VARYING\nvarying vPositionW: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nvarying remapRanges: vec4f;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform invView: mat4x4f;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform eyePosition: vec3f;\n#endif\nfn rotate(yaxis: vec3f,rotatedCorner: vec3f)->vec3f {var xaxis: vec3f=normalize(cross( vec3f(0.,1.0,0.),yaxis));var zaxis: vec3f=normalize(cross(yaxis,xaxis));var row0: vec3f= vec3f(xaxis.x,xaxis.y,xaxis.z);var row1: vec3f= vec3f(yaxis.x,yaxis.y,yaxis.z);var row2: vec3f= vec3f(zaxis.x,zaxis.y,zaxis.z);var rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nfn rotateAlign(toCamera: vec3f,rotatedCorner: vec3f)->vec3f {var normalizedToCamera: vec3f=normalize(toCamera);var normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(vertexInputs.direction),normalizedToCamera));var row0: vec3f= vec3f(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);var row2: vec3f= vec3f(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvar row1: vec3f=normalize(vertexInputs.direction);\n#else\nvar crossProduct: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));var row1: vec3f= vec3f(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nvar rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\nfn stretchedNormal(toCamera: vec3f,stretchDirection: vec3f)->vec3f {let normalizedToCamera: vec3f=normalize(toCamera);let normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nlet row1: vec3f=normalize(stretchDirection);\n#else\nlet row1: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar cornerPos: vec2f;var vPositionW: vec3f;\n#ifdef PREPASS\nvar geometryNormalW: vec3f;\n#endif\ncornerPos=( vec2f(vertexInputs.offset.x-0.5,vertexInputs.offset.y -0.5)-uniforms.translationPivot)*vertexInputs.size;\n#ifdef BILLBOARD\nvar rotatedCorner: vec3f;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=vertexInputs.position-uniforms.eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var toCamera: vec3f=vertexInputs.position-uniforms.eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,vertexInputs.direction);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var viewPos: vec3f=(uniforms.view* vec4f(vertexInputs.position,1.0)).xyz+rotatedCorner;vPositionW=(uniforms.invView* vec4f(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((uniforms.invView*vec4f(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nvertexOutputs.remapRanges=vertexInputs.remapData;\n#endif\nvertexOutputs.position=uniforms.projection* vec4f(viewPos,1.0);\n#else\nvar rotatedCorner: vec3f;rotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=normalize(vertexInputs.direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\nvertexOutputs.position=uniforms.projection*uniforms.view* vec4f(vPositionW,1.0);\n#endif\nvertexOutputs.vColor=vertexInputs.color;\n#ifdef ANIMATESHEET\nvar rowOffset: f32=floor(vertexInputs.cellIndex*uniforms.particlesInfos.z);var columnOffset: f32=vertexInputs.cellIndex-rowOffset/uniforms.particlesInfos.z;var uvScale: vec2f=uniforms.particlesInfos.xy;var uvOffset: vec2f= vec2f(vertexInputs.offset.x ,1.0-vertexInputs.offset.y);vertexOutputs.vUV=(uvOffset+ vec2f(columnOffset,rowOffset))*uvScale;\n#else\nvertexOutputs.vUV=vertexInputs.offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvar worldPos: vec4f= vec4f(vPositionW,1.0);\n#endif\n#ifdef POSITIONW_AS_VARYING\nvertexOutputs.vPositionW=vPositionW;\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nlet geometryViewPosition: vec4f=uniforms.view*vec4f(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvar geometryNormalV=normalize((uniforms.view*vec4f(geometryNormalW,0.0)).xyz);let geometryViewDirection=select(vec3f(0.0,0.0,geometryViewPosition.z),geometryViewPosition.xyz,uniforms.projection[3][3]==0.0);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvertexOutputs.vGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvertexOutputs.vGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvertexOutputs.vGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvar geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=vertexInputs.position+(uniforms.invView*vec4f(rotatedCorner,0.0)).xyz;\n#endif\nvertexOutputs.vPosition=(uniforms.inverseEmitterWM*vec4f(geometryRenderPosition-uniforms.geometryWorldOffset,1.0)).xyz;\n#else\nvertexOutputs.vPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=(geometryViewPosition.z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    qU.c.ShadersStoreWGSL[nU] || (qU.c.ShadersStoreWGSL[nU] = TU);
+    const hU = [RU.e, DU.c, VU.c, kU.c, MU.e, ZU.d];
+    for (const pU of hU) qU.c.IncludesShadersStoreWGSL[pU.name] || (qU.c.IncludesShadersStoreWGSL[pU.name] = pU.shader);
+    const PU = {
+      name: nU,
+      shader: TU
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

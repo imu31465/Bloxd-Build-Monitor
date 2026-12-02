@@ -1,75 +1,75 @@
-export const id = 21;
-export const ids = [21];
+export const id = 22;
+export const ids = [22];
 export const modules = {
-  35935: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Kr
+  36417: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU
     });
-    var pr = tr(5678),
-      sr = tr(5684);
+    var qU = yU(5905),
+      RU = yU(5910);
 
-    function Kr(rr) {
+    function DU(UU) {
       let {
-        children: Lr,
-        showing: tr,
-        globallyUniqueKey: Kr,
-        alwaysMountChildren: Cr = !1,
-        doGameplayStartStopOnShow: br = !0,
-        keepsMovement: kr = !1
-      } = rr;
-      return (0, sr.d)(!0, tr, Kr, kr), (0, pr.c)(br, tr), tr || Cr ? Lr : null
+        children: oU,
+        showing: yU,
+        globallyUniqueKey: DU,
+        alwaysMountChildren: VU = !1,
+        doGameplayStartStopOnShow: kU = !0,
+        keepsMovement: MU = !1
+      } = UU;
+      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
     }
   },
-  38865: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr,
-      e: () => sr,
-      h: () => Kr
+  39579: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU,
+      i: () => RU,
+      m: () => DU
     });
-    var pr = tr(72);
+    var qU = yU(68);
 
-    function sr(rr) {
-      return br(rr, kr)
+    function RU(UU) {
+      return kU(UU, MU)
     }
 
-    function Kr(rr) {
-      return br(rr, Sr)
+    function DU(UU) {
+      return kU(UU, ZU)
     }
 
-    function Cr(rr) {
-      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
+    function VU(UU) {
+      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
     }
 
-    function br(rr, Lr) {
-      const [, tr] = (0, pr.useState)(null);
-      return (0, pr.useEffect)((() => {
-        if (0 === rr) return;
-        const pr = window.setInterval((() => {
-          const pr = Lr(rr);
-          tr((Lr => (null === Lr || void 0 === Lr ? void 0 : Lr.endsAt) === rr && Lr.value === pr ? Lr : {
-            endsAt: rr,
-            value: pr
+    function kU(UU, oU) {
+      const [, yU] = (0, qU.useState)(null);
+      return (0, qU.useEffect)((() => {
+        if (0 === UU) return;
+        const qU = window.setInterval((() => {
+          const qU = oU(UU);
+          yU((oU => (null === oU || void 0 === oU ? void 0 : oU.endsAt) === UU && oU.value === qU ? oU : {
+            endsAt: UU,
+            value: qU
           }))
         }), 250);
         return () => {
-          window.clearInterval(pr)
+          window.clearInterval(qU)
         }
-      }), [rr, Lr]), Lr(rr)
+      }), [UU, oU]), oU(UU)
     }
 
-    function kr(rr) {
-      return (rr - performance.now()) / 1e3
+    function MU(UU) {
+      return (UU - performance.now()) / 1e3
     }
 
-    function Sr(rr) {
-      return Math.max(0, Math.ceil(kr(rr)))
+    function ZU(UU) {
+      return Math.max(0, Math.ceil(MU(UU)))
     }
   },
-  38899: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => sr
+  39602: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU
     });
-    const pr = [{
+    const qU = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function sr(rr, Lr, tr) {
-      const sr = Math.abs(rr - Lr),
-        Kr = Date.now() - tr;
-      for (const Cr of pr)
-        if (rr < Cr.maxDist) return sr >= Cr.hardUpdateDist || Kr > Cr.timeBetweenSoftChecks && sr >= Cr.softUpdateDist;
+    function RU(UU, oU, yU) {
+      const RU = Math.abs(UU - oU),
+        DU = Date.now() - yU;
+      for (const VU of qU)
+        if (UU < VU.maxDist) return RU >= VU.hardUpdateDist || DU > VU.timeBetweenSoftChecks && RU >= VU.softUpdateDist;
       return !1
     }
   },
-  40755: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr,
-      g: () => br
+  41417: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      f: () => kU
     });
-    var pr = tr(388),
-      sr = tr(35955),
-      Kr = tr(4846);
+    var qU = yU(411),
+      RU = yU(36456),
+      DU = yU(5132);
 
-    function Cr(rr) {
-      const Lr = (0, Kr.c)(rr);
-      return (0, pr.mc)(rr, void 0 === Lr ? void 0 : (0, sr.displayNameOf)(Lr))
+    function VU(UU) {
+      const oU = (0, DU.e)(UU);
+      return (0, qU.yc)(UU, void 0 === oU ? void 0 : (0, RU.displayNameOf)(oU))
     }
 
-    function br(rr, Lr) {
-      return rr(Cr(Lr))
+    function kU(UU, oU) {
+      return UU(VU(oU))
     }
   },
-  40764: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Kr,
-      g: () => br,
-      k: () => Cr
+  41421: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      d: () => kU,
+      f: () => VU
     });
-    var pr = tr(855);
-    const sr = "(max-height: 420px), (max-width: 650px)";
+    var qU = yU(928);
+    const RU = "(max-height: 420px), (max-width: 650px)";
 
-    function Kr() {
-      return (0, pr.c)(sr)
+    function DU() {
+      return (0, qU.c)(RU)
     }
 
-    function Cr(rr) {
-      return (0, pr.j)(sr, rr)
+    function VU(UU) {
+      return (0, qU.h)(RU, UU)
     }
 
-    function br() {
-      return (0, pr.f)(sr)
+    function kU() {
+      return (0, qU.e)(RU)
     }
   },
-  40768: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr,
-      c: () => Kr
+  41426: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU,
+      d: () => DU
     });
-    const pr = new WeakMap;
+    const qU = new WeakMap;
 
-    function sr(rr) {
-      let Lr = pr.get(rr);
-      return Lr || (Lr = {
-        hidden: rr.hidden,
+    function RU(UU) {
+      let oU = qU.get(UU);
+      return oU || (oU = {
+        hidden: UU.hidden,
         x: NaN,
         y: NaN
-      }, pr.set(rr, Lr)), Lr
+      }, qU.set(UU, oU)), oU
     }
 
-    function Kr(rr, Lr) {
-      const tr = sr(rr);
-      tr.hidden !== Lr && (tr.hidden = Lr, rr.hidden = Lr)
+    function DU(UU, oU) {
+      const yU = RU(UU);
+      yU.hidden !== oU && (yU.hidden = oU, UU.hidden = oU)
     }
 
-    function Cr(rr, Lr, tr) {
-      const pr = sr(rr);
-      pr.x === Lr && pr.y === tr || (pr.x = Lr, pr.y = tr, rr.style.translate = `${Lr}vw ${tr}vh`)
+    function VU(UU, oU, yU) {
+      const qU = RU(UU);
+      qU.x === oU && qU.y === yU || (qU.x = oU, qU.y = yU, UU.style.translate = `${oU}vw ${yU}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

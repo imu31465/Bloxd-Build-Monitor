@@ -1,793 +1,1119 @@
 export const id = 128;
-export const ids = [128, 133];
+export const ids = [128];
 export const modules = {
-  6234: (rr, Lr, tr) => {
-    var pr = tr(6236);
+  6466: (UU, oU) => {
+    oU.d = function(UU, oU) {
+      if (UU && oU) {
+        var yU = Array.isArray(oU) ? oU : oU.split(","),
+          qU = UU.name || "",
+          RU = (UU.type || "").toLowerCase(),
+          DU = RU.replace(/\/.*$/, "");
+        return yU.some((function(UU) {
+          var oU = UU.trim().toLowerCase();
+          return "." === oU.charAt(0) ? qU.toLowerCase().endsWith(oU) : oU.endsWith("/*") ? DU === oU.replace(/\/.*$/, "") : RU === oU
+        }))
+      }
+      return !0
+    }
+  },
+  6440: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => Po
+    });
+    var qU = yU(68),
+      RU = yU(6446),
+      DU = yU.n(RU);
 
-    function sr() {}
-
-    function Kr() {}
-    Kr.resetWarningCache = sr, rr.exports = function() {
-      function rr(rr, Lr, tr, sr, Kr, Cr) {
-        if (Cr !== pr) {
-          var br = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw br.name = "Invariant Violation", br
+    function VU(UU, oU, yU, qU) {
+      return new(yU || (yU = Promise))((function(RU, DU) {
+        function VU(UU) {
+          try {
+            MU(qU.next(UU))
+          } catch (oU) {
+            DU(oU)
+          }
         }
-      }
 
-      function Lr() {
-        return rr
-      }
-      rr.isRequired = rr;
-      var tr = {
-        array: rr,
-        bigint: rr,
-        bool: rr,
-        func: rr,
-        number: rr,
-        object: rr,
-        string: rr,
-        symbol: rr,
-        any: rr,
-        arrayOf: Lr,
-        element: rr,
-        elementType: rr,
-        instanceOf: Lr,
-        node: rr,
-        objectOf: Lr,
-        oneOf: Lr,
-        oneOfType: Lr,
-        shape: Lr,
-        exact: Lr,
-        checkPropTypes: Kr,
-        resetWarningCache: sr
+        function kU(UU) {
+          try {
+            MU(qU.throw(UU))
+          } catch (oU) {
+            DU(oU)
+          }
+        }
+
+        function MU(UU) {
+          var oU;
+          UU.done ? RU(UU.value) : (oU = UU.value, oU instanceof yU ? oU : new yU((function(UU) {
+            UU(oU)
+          }))).then(VU, kU)
+        }
+        MU((qU = qU.apply(UU, oU || [])).next())
+      }))
+    }
+
+    function kU(UU, oU) {
+      var yU, qU, RU, DU, VU = {
+        label: 0,
+        sent: function() {
+          if (1 & RU[0]) throw RU[1];
+          return RU[1]
+        },
+        trys: [],
+        ops: []
       };
-      return tr.PropTypes = tr, tr
-    }
-  },
-  6228: (rr, Lr, tr) => {
-    rr.exports = tr(6234)()
-  },
-  6236: rr => {
-    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  6305: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Rr,
-      e: () => Sr
-    });
-    var pr = tr(72),
-      sr = tr(1678),
-      Kr = tr(1317),
-      Cr = tr(107),
-      br = tr(4686),
-      kr = tr(1423);
+      return DU = {
+        next: kU(0),
+        throw: kU(1),
+        return: kU(2)
+      }, "function" === typeof Symbol && (DU[Symbol.iterator] = function() {
+        return this
+      }), DU;
 
-    function Sr() {
-      return !(0, Cr.isMobile)()
-    }
-
-    function Rr(rr) {
-      let {
-        disabled: Lr,
-        openFolderPicker: tr,
-        onFiles: Cr
-      } = rr;
-      const {
-        t: Rr
-      } = (0, Kr.z)(), Nr = (0, pr.useRef)(null);
-      return (0, kr.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, kr.jsx)("input", {
-          ref: Nr,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(rr) {
-            const Lr = Array.from(rr.target.files);
-            rr.target.value = "", Cr(Lr)
-          }
-        }), Sr() && (0, kr.jsx)(sr.d, {
-          disabled: Lr,
-          onClick: tr,
-          children: Rr("general:chooseFolder")
-        }), (0, kr.jsx)(sr.d, {
-          disabled: Lr,
-          onClick: () => {
-            (0, br.f)(Nr.current)
-          },
-          children: Rr("general:chooseZip")
-        })]
-      })
-    }
-  },
-  6299: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => br,
-      h: () => Cr,
-      i: () => Kr
-    });
-    var pr = tr(4163);
-    const sr = [rr => rr.strict ? "strict" : "nonStrict", rr => rr.program];
-
-    function Kr(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const pr = {};
-      for (const sr in tr) pr[sr] = `\0${sr}\0`;
-      return rr(Lr, pr).replace(/\0(\w+)\0/g, ((rr, Lr) => tr[Lr]))
-    }
-
-    function Cr(rr) {
-      return null === rr.file ? null : rr.line > 0 ? `${rr.file}:${rr.line}` : rr.file
-    }
-
-    function br(rr) {
-      const Lr = new Map(rr.map((rr => [kr(rr).join("."), rr])));
-      if (0 === Lr.size) return [];
-      const tr = Rr([...Lr.values()]);
-      return 0 === tr[0].length ? [] : tr
-    }
-
-    function kr(rr) {
-      return sr.map((Lr => Lr(rr)))
-    }
-    const Sr = sr.map((rr => new Set(pr.h.map(rr)).size));
-
-    function Rr(rr) {
-      const Lr = sr.map((Lr => new Set(rr.map(Lr)))),
-        tr = Lr.reduce(((rr, Lr) => rr * Lr.size), 1),
-        pr = Lr.every(((rr, Lr) => 1 === rr.size || rr.size === Sr[Lr]));
-      if (tr === rr.length && pr) return [sr.filter(((rr, tr) => 1 === Lr[tr].size)).map((Lr => Lr(rr[0])))];
-      let Kr = null;
-      for (let Cr = 0; Cr < sr.length; Cr++) {
-        if (1 === Lr[Cr].size) continue;
-        const tr = Nr(rr, sr[Cr]).flatMap(Rr);
-        (null === Kr || tr.length < Kr.length) && (Kr = tr)
-      }
-      return Kr
-    }
-
-    function Nr(rr, Lr) {
-      const tr = new Map;
-      for (const sr of rr) {
-        var pr;
-        const rr = Lr(sr);
-        tr.set(rr, [...null !== (pr = tr.get(rr)) && void 0 !== pr ? pr : [], sr])
-      }
-      return [...tr.values()]
-    }
-  },
-  7878: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      ShaderPackPublishForm: () => wr
-    });
-    var pr = tr(72),
-      sr = tr(7848),
-      Kr = tr(200),
-      Cr = tr(4168),
-      br = tr(1554),
-      kr = tr(1678),
-      Sr = tr(1920),
-      Rr = tr(1239),
-      Nr = tr(7884),
-      yr = tr(7888),
-      qr = tr(1716),
-      Br = tr(1317),
-      ar = tr(7898),
-      er = tr(7930),
-      Zr = tr(7840),
-      vr = tr(1423);
-
-    function wr(rr) {
-      var Lr, tr, Nr;
-      let {
-        existing: wr,
-        onPublished: jr
-      } = rr;
-      const {
-        t: cr
-      } = (0, Br.z)(), {
-        userContext: lr,
-        isUserContextUpdating: fr
-      } = (0, Rr.b)(), [ur, Hr] = (0, pr.useState)(null), [Er, Yr] = (0, pr.useState)(0), [Fr, ir] = (0, pr.useState)(null !== (Lr = null === wr || void 0 === wr ? void 0 : wr.name) && void 0 !== Lr ? Lr : ""), nr = (0, pr.useRef)(Fr), Dr = (0, pr.useRef)(""), Tr = rr => {
-        nr.current = rr, ir(rr)
-      }, [Jr, Wr] = (0, pr.useState)(null !== (tr = null === wr || void 0 === wr ? void 0 : wr.description) && void 0 !== tr ? tr : ""), Pr = (0, pr.useRef)(Jr), or = (0, pr.useRef)(""), Or = rr => {
-        Pr.current = rr, Wr(rr)
-      }, [Ar, dr] = (0, pr.useState)(!1), {
-        loading: Ir,
-        error: Xr,
-        setError: Mr,
-        onFiles: hr
-      } = (0, yr.e)((async rr => {
-        const Lr = await (0, ar.loadPageShaderPackCompiler)();
-        if (!Lr) return void Mr(cr("shaderPack:compilerUnavailable"));
-        const tr = await (0, er.f)(Lr, rr.files);
-        if (Hr({
-            pack: rr,
-            validation: tr,
-            sourceBytes: (0, Cr.x)(rr.files)
-          }), !wr) {
-          var pr;
-          if ("" !== nr.current.trim() && nr.current !== Dr.current || (Dr.current = (0, sr.V)(rr.manifest.name.trim(), sr.z), Tr(Dr.current)), "" === Pr.current.trim() || Pr.current === or.current) or.current = (0, sr.V)((null !== (pr = rr.manifest.description) && void 0 !== pr ? pr : "").trim(), sr.q), Or(or.current);
-          Yr((rr => rr + 1))
-        }
-      })), mr = !fr && !lr.isLoggedIn() && !Kr.b.offlineMode, Gr = Fr.trim(), Qr = Gr.length < sr.C, Vr = null !== ur && !1 !== (null === (Nr = ur.validation) || void 0 === Nr ? void 0 : Nr.ok) && !Ir && !Qr && !mr && !fr;
-      return (0, vr.jsxs)("div", {
-        className: "ShaderPackPublishForm",
-        children: [(0, vr.jsx)("p", {
-          className: "ShaderPackPublishIntro",
-          children: wr ? cr("shaderPackListing:uploadIntro", {
-            minutes: String(sr.J / 6e4)
-          }) : cr("shaderPackListing:publishIntro")
-        }), (0, vr.jsx)(gr, {}), mr && (0, vr.jsx)("div", {
-          className: "ShaderPackPublishNote Warning",
-          children: cr("shaderPackListing:publishNeedsLogin")
-        }), (0, vr.jsx)(yr.b, {
-          busy: Ir,
-          disabled: Ir || Ar,
-          onFiles: rr => {
-            Hr(null), hr(rr)
-          }
-        }), ur && (0, vr.jsxs)("div", {
-          className: "ShaderPackPublishSummary",
-          children: [(0, vr.jsx)("div", {
-            className: "ShaderPackPublishPackName",
-            children: ur.pack.manifest.name
-          }), (0, vr.jsxs)("div", {
-            className: "ShaderPackPublishPackSize",
-            children: [cr("shaderPackListing:sizeValue", {
-              kilobytes: String((0, Zr.M)(ur.sourceBytes))
-            }), " \xb7", " ", cr("shaderPackListing:filesValue", {
-              files: String(ur.pack.files.length)
-            })]
-          }), (0, vr.jsx)(xr, {
-            picked: ur
-          })]
-        }), !wr && (0, vr.jsxs)(vr.Fragment, {
-          children: [(0, vr.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, vr.jsx)("span", {
-              children: cr("general:name")
-            }), (0, vr.jsx)(Sr.b, {
-              className: "ShaderPackPublishInput",
-              defaultValue: Fr,
-              maxLength: sr.z,
-              onValueChange: Tr
-            }, Er), ur && Qr && (0, vr.jsx)("span", {
-              className: "ShaderPackPublishHint",
-              children: cr("shaderPackListing:nameTooShort", {
-                min: String(sr.C)
-              })
-            })]
-          }), (0, vr.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, vr.jsx)("span", {
-              children: cr("general:description")
-            }), (0, vr.jsx)(Sr.b, {
-              className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: Jr,
-              maxLength: sr.q,
-              onValueChange: Or,
-              useTextarea: !0
-            }, Er)]
-          })]
-        }), Xr && (0, vr.jsx)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: Xr
-        }), (0, vr.jsxs)(kr.j, {
-          className: "ShaderPackPublishButton",
-          disabled: !Vr,
-          loading: Ar,
-          onClick: () => {
-            !async function() {
-              var rr;
-              if (!ur) return;
-              const {
-                name: Lr,
-                description: tr
-              } = null !== wr && void 0 !== wr ? wr : {
-                name: Gr,
-                description: Jr.trim()
-              }, pr = {
-                packId: null !== (rr = null === wr || void 0 === wr ? void 0 : wr.packId) && void 0 !== rr ? rr : null,
-                name: Lr,
-                description: tr,
-                apiVersion: ur.pack.manifest.apiVersion,
-                files: (0, Cr.t)(ur.pack.files),
-                keepCircleShadows: !0 === ur.pack.manifest.keepCircleShadows
-              };
-              if ((new TextEncoder).encode(JSON.stringify(pr)).byteLength > 1024 * sr.R) Mr(cr("shaderPackListing:publishTooBig", {
-                kilobytes: String(sr.R)
-              }));
-              else {
-                dr(!0), Mr(null);
-                try {
-                  jr(await qr.c.publishShaderPack(lr, pr))
-                } catch (Kr) {
-                  console.error("Failed to publish the shader pack", Kr), Mr((0, Zr.v)(Kr, cr, "shaderPackListing:publishFailed"))
-                } finally {
-                  dr(!1)
-                }
+      function kU(kU) {
+        return function(MU) {
+          return function(kU) {
+            if (yU) throw new TypeError("Generator is already executing.");
+            for (; DU && (DU = 0, kU[0] && (VU = 0)), VU;) try {
+              if (yU = 1, qU && (RU = 2 & kU[0] ? qU.return : kU[0] ? qU.throw || ((RU = qU.return) && RU.call(qU), 0) : qU.next) && !(RU = RU.call(qU, kU[1])).done) return RU;
+              switch (qU = 0, RU && (kU = [2 & kU[0], RU.value]), kU[0]) {
+                case 0:
+                case 1:
+                  RU = kU;
+                  break;
+                case 4:
+                  return VU.label++, {
+                    value: kU[1],
+                    done: !1
+                  };
+                case 5:
+                  VU.label++, qU = kU[1], kU = [0];
+                  continue;
+                case 7:
+                  kU = VU.ops.pop(), VU.trys.pop();
+                  continue;
+                default:
+                  if (!(RU = (RU = VU.trys).length > 0 && RU[RU.length - 1]) && (6 === kU[0] || 2 === kU[0])) {
+                    VU = 0;
+                    continue
+                  }
+                  if (3 === kU[0] && (!RU || kU[1] > RU[0] && kU[1] < RU[3])) {
+                    VU.label = kU[1];
+                    break
+                  }
+                  if (6 === kU[0] && VU.label < RU[1]) {
+                    VU.label = RU[1], RU = kU;
+                    break
+                  }
+                  if (RU && VU.label < RU[2]) {
+                    VU.label = RU[2], VU.ops.push(kU);
+                    break
+                  }
+                  RU[2] && VU.ops.pop(), VU.trys.pop();
+                  continue
               }
-            }()
-          },
-          children: [(0, vr.jsx)(br.d, {
-            name: "upload"
-          }), " ", cr(wr ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
-        })]
-      })
+              kU = oU.call(UU, VU)
+            } catch (MU) {
+              kU = [6, MU], qU = 0
+            } finally {
+              yU = RU = 0
+            }
+            if (5 & kU[0]) throw kU[1];
+            return {
+              value: kU[0] ? kU[1] : void 0,
+              done: !0
+            }
+          }([kU, MU])
+        }
+      }
+    }
+    Object.create;
+
+    function MU(UU, oU) {
+      var yU = "function" === typeof Symbol && UU[Symbol.iterator];
+      if (!yU) return UU;
+      var qU, RU, DU = yU.call(UU),
+        VU = [];
+      try {
+        for (;
+          (void 0 === oU || oU-- > 0) && !(qU = DU.next()).done;) VU.push(qU.value)
+      } catch (kU) {
+        RU = {
+          error: kU
+        }
+      } finally {
+        try {
+          qU && !qU.done && (yU = DU.return) && yU.call(DU)
+        } finally {
+          if (RU) throw RU.error
+        }
+      }
+      return VU
     }
 
-    function xr(rr) {
-      let {
-        picked: Lr
-      } = rr;
-      const {
-        t: tr
-      } = (0, Br.z)(), {
-        validation: pr
-      } = Lr;
-      return null === pr ? (0, vr.jsx)("div", {
-        className: "ShaderPackPublishNote",
-        children: tr("shaderPackListing:publishUnchecked")
-      }) : pr.ok ? (0, vr.jsxs)(vr.Fragment, {
-        children: [(0, vr.jsxs)("div", {
-          className: "ShaderPackPublishNote Ready",
-          children: [(0, vr.jsx)(br.d, {
-            name: "circle-check"
-          }), " ", tr("shaderPackListing:publishReady")]
-        }), pr.offInStrict.length > 0 && (0, vr.jsxs)(vr.Fragment, {
-          children: [(0, vr.jsxs)("div", {
-            className: "ShaderPackPublishNote Warning",
-            children: [(0, vr.jsx)(br.d, {
-              name: "triangle-exclamation"
-            }), " ", tr("shaderPack:offInStrict")]
-          }), (0, vr.jsx)(Nr.c, {
-            diagnostics: pr.offInStrict,
-            t: tr
-          })]
-        })]
-      }) : (0, vr.jsxs)(vr.Fragment, {
-        children: [(0, vr.jsxs)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: [(0, vr.jsx)(br.d, {
-            name: "triangle-exclamation"
-          }), " ", tr("shaderPackListing:publishHasErrors")]
-        }), (0, vr.jsx)(Nr.c, {
-          diagnostics: pr.errors,
-          more: pr.moreErrors,
-          t: tr
-        })]
-      })
+    function ZU(UU, oU, yU) {
+      if (yU || 2 === arguments.length)
+        for (var qU, RU = 0, DU = oU.length; RU < DU; RU++) !qU && RU in oU || (qU || (qU = Array.prototype.slice.call(oU, 0, RU)), qU[RU] = oU[RU]);
+      return UU.concat(qU || Array.prototype.slice.call(oU))
     }
-    const jr = "\0";
+    Object.create;
+    "function" === typeof SuppressedError && SuppressedError;
+    var nU = new Map([
+      ["aac", "audio/aac"],
+      ["abw", "application/x-abiword"],
+      ["arc", "application/x-freearc"],
+      ["avif", "image/avif"],
+      ["avi", "video/x-msvideo"],
+      ["azw", "application/vnd.amazon.ebook"],
+      ["bin", "application/octet-stream"],
+      ["bmp", "image/bmp"],
+      ["bz", "application/x-bzip"],
+      ["bz2", "application/x-bzip2"],
+      ["cda", "application/x-cdf"],
+      ["csh", "application/x-csh"],
+      ["css", "text/css"],
+      ["csv", "text/csv"],
+      ["doc", "application/msword"],
+      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+      ["eot", "application/vnd.ms-fontobject"],
+      ["epub", "application/epub+zip"],
+      ["gz", "application/gzip"],
+      ["gif", "image/gif"],
+      ["heic", "image/heic"],
+      ["heif", "image/heif"],
+      ["htm", "text/html"],
+      ["html", "text/html"],
+      ["ico", "image/vnd.microsoft.icon"],
+      ["ics", "text/calendar"],
+      ["jar", "application/java-archive"],
+      ["jpeg", "image/jpeg"],
+      ["jpg", "image/jpeg"],
+      ["js", "text/javascript"],
+      ["json", "application/json"],
+      ["jsonld", "application/ld+json"],
+      ["mid", "audio/midi"],
+      ["midi", "audio/midi"],
+      ["mjs", "text/javascript"],
+      ["mp3", "audio/mpeg"],
+      ["mp4", "video/mp4"],
+      ["mpeg", "video/mpeg"],
+      ["mpkg", "application/vnd.apple.installer+xml"],
+      ["odp", "application/vnd.oasis.opendocument.presentation"],
+      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
+      ["odt", "application/vnd.oasis.opendocument.text"],
+      ["oga", "audio/ogg"],
+      ["ogv", "video/ogg"],
+      ["ogx", "application/ogg"],
+      ["opus", "audio/opus"],
+      ["otf", "font/otf"],
+      ["png", "image/png"],
+      ["pdf", "application/pdf"],
+      ["php", "application/x-httpd-php"],
+      ["ppt", "application/vnd.ms-powerpoint"],
+      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
+      ["rar", "application/vnd.rar"],
+      ["rtf", "application/rtf"],
+      ["sh", "application/x-sh"],
+      ["svg", "image/svg+xml"],
+      ["swf", "application/x-shockwave-flash"],
+      ["tar", "application/x-tar"],
+      ["tif", "image/tiff"],
+      ["tiff", "image/tiff"],
+      ["ts", "video/mp2t"],
+      ["ttf", "font/ttf"],
+      ["txt", "text/plain"],
+      ["vsd", "application/vnd.visio"],
+      ["wav", "audio/wav"],
+      ["weba", "audio/webm"],
+      ["webm", "video/webm"],
+      ["webp", "image/webp"],
+      ["woff", "font/woff"],
+      ["woff2", "font/woff2"],
+      ["xhtml", "application/xhtml+xml"],
+      ["xls", "application/vnd.ms-excel"],
+      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
+      ["xml", "application/xml"],
+      ["xul", "application/vnd.mozilla.xul+xml"],
+      ["zip", "application/zip"],
+      ["7z", "application/x-7z-compressed"],
+      ["mkv", "video/x-matroska"],
+      ["mov", "video/quicktime"],
+      ["fV", "application/vnd.ms-outlook"]
+    ]);
 
-    function gr() {
-      const {
-        t: rr
-      } = (0, Br.z)(), [Lr, tr] = rr("shaderPackListing:bloxdhubHelp", {
-        site: jr
-      }).split(jr);
-      return (0, vr.jsxs)("p", {
-        className: "ShaderPackPublishIntro",
-        children: [Lr, (0, vr.jsx)("a", {
-          className: "ShaderPackPublishLink",
-          href: sr.i,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: sr.c
-        }), tr]
-      })
-    }
-  },
-  7873: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      default: () => Rr
-    });
-    var pr = tr(1735),
-      sr = tr(1678),
-      Kr = tr(1317),
-      Cr = tr(7878),
-      br = tr(7855),
-      kr = tr(7840),
-      Sr = tr(1423);
-
-    function Rr() {
-      const {
-        t: rr
-      } = (0, Kr.z)(), Lr = (0, pr.useNavigatePreserveSearch)();
-      return (0, br.b)(), (0, Sr.jsxs)("div", {
-        className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, Sr.jsx)("div", {
-          className: "ShaderPackPublishBack",
-          children: (0, Sr.jsx)(sr.b, {
-            onClick: () => {
-              Lr(kr.S)
-            },
-            children: rr("shaderPackListing:backToPacks")
+    function TU(UU, oU) {
+      var yU = function(UU) {
+        var oU = UU.name;
+        if (oU && -1 !== oU.lastIndexOf(".") && !UU.type) {
+          var yU = oU.split(".").pop().toLowerCase(),
+            qU = nU.get(yU);
+          qU && Object.defineProperty(UU, "type", {
+            value: qU,
+            writable: !1,
+            configurable: !1,
+            enumerable: !0
           })
-        }), (0, Sr.jsx)("h1", {
-          className: "ShaderPackPublishTitle",
-          children: rr("shaderPackListing:publishTitle")
-        }), (0, Sr.jsx)(Cr.ShaderPackPublishForm, {
-          existing: null,
-          onPublished: rr => {
-            Lr((0, kr.Z)(rr.packId), {
-              replace: !0
-            })
+        }
+        return UU
+      }(UU);
+      if ("string" !== typeof yU.path) {
+        var qU = UU.webkitRelativePath;
+        Object.defineProperty(yU, "path", {
+          value: "string" === typeof oU ? oU : "string" === typeof qU && qU.length > 0 ? qU : UU.name,
+          writable: !1,
+          configurable: !1,
+          enumerable: !0
+        })
+      }
+      return yU
+    }
+    var hU = [".DS_Store", "Thumbs.db"];
+
+    function PU(UU) {
+      return "object" === typeof UU && null !== UU
+    }
+
+    function pU(UU) {
+      return KU(UU.target.files).map((function(UU) {
+        return TU(UU)
+      }))
+    }
+
+    function mU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          switch (oU.label) {
+            case 0:
+              return [4, Promise.all(UU.map((function(UU) {
+                return UU.getFile()
+              })))];
+            case 1:
+              return [2, oU.sent().map((function(UU) {
+                return TU(UU)
+              }))]
           }
-        })]
-      })
-    }
-  },
-  7855: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => yr,
-      f: () => qr,
-      i: () => Nr,
-      m: () => Br
-    });
-    var pr = tr(72),
-      sr = tr(7848),
-      Kr = tr(1716),
-      Cr = tr(7840),
-      br = tr(7860),
-      kr = tr(1239);
-    const Sr = "shaderPackListingView",
-      Rr = "shaderPackListingFilterOpen";
-
-    function Nr() {
-      var rr;
-      const [Lr, tr] = (0, br.d)(Sr, sr.F[0]);
-      return [null !== (rr = sr.F.find((rr => rr === Lr))) && void 0 !== rr ? rr : sr.F[0], tr]
+        }))
+      }))
     }
 
-    function yr() {
-      (0, pr.useEffect)((() => () => {
-        window.location.pathname.startsWith(Cr.S) || (0, Cr.i)()
+    function CU(UU, oU) {
+      return VU(this, void 0, void 0, (function() {
+        var yU;
+        return kU(this, (function(qU) {
+          switch (qU.label) {
+            case 0:
+              return UU.items ? (yU = KU(UU.items).filter((function(UU) {
+                return "file" === UU.kind
+              })), "drop" !== oU ? [2, yU] : [4, Promise.all(yU.map(FU))]) : [3, 2];
+            case 1:
+              return [2, wU(eU(qU.sent()))];
+            case 2:
+              return [2, wU(KU(UU.files).map((function(UU) {
+                return TU(UU)
+              })))]
+          }
+        }))
+      }))
+    }
+
+    function wU(UU) {
+      return UU.filter((function(UU) {
+        return -1 === hU.indexOf(UU.name)
+      }))
+    }
+
+    function KU(UU) {
+      if (null === UU) return [];
+      for (var oU = [], yU = 0; yU < UU.length; yU++) {
+        var qU = UU[yU];
+        oU.push(qU)
+      }
+      return oU
+    }
+
+    function FU(UU) {
+      if ("function" !== typeof UU.webkitGetAsEntry) return lU(UU);
+      var oU = UU.webkitGetAsEntry();
+      return oU && oU.isDirectory ? rU(oU) : lU(UU)
+    }
+
+    function eU(UU) {
+      return UU.reduce((function(UU, oU) {
+        return ZU(ZU([], MU(UU), !1), MU(Array.isArray(oU) ? eU(oU) : [oU]), !1)
       }), [])
     }
 
-    function qr() {
-      return (0, br.d)(Rr, !1)
+    function lU(UU) {
+      var oU = UU.getAsFile();
+      if (!oU) return Promise.reject("".concat(UU, " is not a File"));
+      var yU = TU(oU);
+      return Promise.resolve(yU)
     }
 
-    function Br() {
-      const {
-        userContext: rr,
-        isUserContextUpdating: Lr
-      } = (0, kr.b)(), [tr, sr] = (0, pr.useState)(null), Cr = (0, pr.useRef)(new Set);
+    function sU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          return [2, UU.isDirectory ? rU(UU) : aU(UU)]
+        }))
+      }))
+    }
 
-      function br(rr, Lr) {
-        sr((tr => {
-          const pr = new Set(tr);
-          return Lr ? pr.add(rr) : pr.delete(rr), pr
+    function rU(UU) {
+      var oU = UU.createReader();
+      return new Promise((function(UU, yU) {
+        var qU = [];
+        ! function RU() {
+          var DU = this;
+          oU.readEntries((function(oU) {
+            return VU(DU, void 0, void 0, (function() {
+              var DU, VU, MU;
+              return kU(this, (function(kU) {
+                switch (kU.label) {
+                  case 0:
+                    if (oU.length) return [3, 5];
+                    kU.label = 1;
+                  case 1:
+                    return kU.trys.push([1, 3, , 4]), [4, Promise.all(qU)];
+                  case 2:
+                    return DU = kU.sent(), UU(DU), [3, 4];
+                  case 3:
+                    return VU = kU.sent(), yU(VU), [3, 4];
+                  case 4:
+                    return [3, 6];
+                  case 5:
+                    MU = Promise.all(oU.map(sU)), qU.push(MU), RU(), kU.label = 6;
+                  case 6:
+                    return [2]
+                }
+              }))
+            }))
+          }), (function(UU) {
+            yU(UU)
+          }))
+        }()
+      }))
+    }
+
+    function aU(UU) {
+      return VU(this, void 0, void 0, (function() {
+        return kU(this, (function(oU) {
+          return [2, new Promise((function(oU, yU) {
+            UU.file((function(yU) {
+              var qU = TU(yU, UU.fullPath);
+              oU(qU)
+            }), (function(UU) {
+              yU(UU)
+            }))
+          }))]
+        }))
+      }))
+    }
+    var OU = yU(6466);
+
+    function JU(UU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return bU(UU)
+      }(UU) || function(UU) {
+        if ("undefined" !== typeof Symbol && null != UU[Symbol.iterator] || null != UU["@@iterator"]) return Array.from(UU)
+      }(UU) || HU(UU) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function GU(UU, oU) {
+      var yU = Object.keys(UU);
+      if (Object.getOwnPropertySymbols) {
+        var qU = Object.getOwnPropertySymbols(UU);
+        oU && (qU = qU.filter((function(oU) {
+          return Object.getOwnPropertyDescriptor(UU, oU).enumerable
+        }))), yU.push.apply(yU, qU)
+      }
+      return yU
+    }
+
+    function YU(UU) {
+      for (var oU = 1; oU < arguments.length; oU++) {
+        var yU = null != arguments[oU] ? arguments[oU] : {};
+        oU % 2 ? GU(Object(yU), !0).forEach((function(oU) {
+          QU(UU, oU, yU[oU])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(UU, Object.getOwnPropertyDescriptors(yU)) : GU(Object(yU)).forEach((function(oU) {
+          Object.defineProperty(UU, oU, Object.getOwnPropertyDescriptor(yU, oU))
         }))
       }
-      return (0, pr.useEffect)((() => {
-        if (Lr) return;
-        let tr = !1;
-        return Kr.c.getFavouriteShaderPacks(rr).then((rr => {
-          tr || sr(new Set(rr))
-        })).catch((rr => {
-          console.error("Failed to get favourite shader packs", rr), tr || sr(new Set)
-        })), () => {
-          tr = !0
+      return UU
+    }
+
+    function QU(UU, oU, yU) {
+      return oU in UU ? Object.defineProperty(UU, oU, {
+        value: yU,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : UU[oU] = yU, UU
+    }
+
+    function AU(UU, oU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return UU
+      }(UU) || function(UU, oU) {
+        var yU = null == UU ? null : "undefined" !== typeof Symbol && UU[Symbol.iterator] || UU["@@iterator"];
+        if (null == yU) return;
+        var qU, RU, DU = [],
+          VU = !0,
+          kU = !1;
+        try {
+          for (yU = yU.call(UU); !(VU = (qU = yU.next()).done) && (DU.push(qU.value), !oU || DU.length !== oU); VU = !0);
+        } catch (MU) {
+          kU = !0, RU = MU
+        } finally {
+          try {
+            VU || null == yU.return || yU.return()
+          } finally {
+            if (kU) throw RU
+          }
         }
-      }), [rr, Lr]), {
-        isFavourite: rr => null === tr ? null : tr.has(rr),
-        toggle: function(Lr) {
-          if (null === tr || Cr.current.has(Lr)) return;
-          Cr.current.add(Lr);
-          const pr = !tr.has(Lr);
-          br(Lr, pr), (pr ? Kr.c.favouriteShaderPack(rr, Lr) : Kr.c.unfavouriteShaderPack(rr, Lr)).catch((rr => {
-            console.error("Failed to change a favourite shader pack", rr), br(Lr, !pr)
-          })).finally((() => {
-            Cr.current.delete(Lr)
+        return DU
+      }(UU, oU) || HU(UU, oU) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function HU(UU, oU) {
+      if (UU) {
+        if ("string" === typeof UU) return bU(UU, oU);
+        var yU = Object.prototype.toString.call(UU).slice(8, -1);
+        return "Object" === yU && UU.constructor && (yU = UU.constructor.name), "Map" === yU || "Set" === yU ? Array.from(UU) : "Arguments" === yU || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(yU) ? bU(UU, oU) : void 0
+      }
+    }
+
+    function bU(UU, oU) {
+      (null == oU || oU > UU.length) && (oU = UU.length);
+      for (var yU = 0, qU = new Array(oU); yU < oU; yU++) qU[yU] = UU[yU];
+      return qU
+    }
+    var xU = "file-invalid-type",
+      NU = "file-too-large",
+      zU = "file-too-small",
+      vU = "too-many-files",
+      tU = function(UU) {
+        UU = Array.isArray(UU) && 1 === UU.length ? UU[0] : UU;
+        var oU = Array.isArray(UU) ? "one of ".concat(UU.join(", ")) : UU;
+        return {
+          code: xU,
+          message: "File type must be ".concat(oU)
+        }
+      },
+      gU = function(UU) {
+        return {
+          code: NU,
+          message: "File is larger than ".concat(UU, " ").concat(1 === UU ? "byte" : "bytes")
+        }
+      },
+      LU = function(UU) {
+        return {
+          code: zU,
+          message: "File is smaller than ".concat(UU, " ").concat(1 === UU ? "byte" : "bytes")
+        }
+      },
+      IU = {
+        code: vU,
+        message: "Too many files"
+      };
+
+    function BU(UU, oU) {
+      var yU = "application/x-moz-file" === UU.type || (0, OU.d)(UU, oU);
+      return [yU, yU ? null : tU(oU)]
+    }
+
+    function jU(UU, oU, yU) {
+      if (SU(UU.size))
+        if (SU(oU) && SU(yU)) {
+          if (UU.size > yU) return [!1, gU(yU)];
+          if (UU.size < oU) return [!1, LU(oU)]
+        } else {
+          if (SU(oU) && UU.size < oU) return [!1, LU(oU)];
+          if (SU(yU) && UU.size > yU) return [!1, gU(yU)]
+        } return [!0, null]
+    }
+
+    function SU(UU) {
+      return void 0 !== UU && null !== UU
+    }
+
+    function dU(UU) {
+      return "function" === typeof UU.isPropagationStopped ? UU.isPropagationStopped() : "undefined" !== typeof UU.cancelBubble && UU.cancelBubble
+    }
+
+    function uU(UU) {
+      return UU.dataTransfer ? Array.prototype.some.call(UU.dataTransfer.types, (function(UU) {
+        return "Files" === UU || "application/x-moz-file" === UU
+      })) : !!UU.target && !!UU.target.files
+    }
+
+    function XU(UU) {
+      UU.preventDefault()
+    }
+
+    function EU() {
+      for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
+      return function(UU) {
+        for (var yU = arguments.length, qU = new Array(yU > 1 ? yU - 1 : 0), RU = 1; RU < yU; RU++) qU[RU - 1] = arguments[RU];
+        return oU.some((function(oU) {
+          return !dU(UU) && oU && oU.apply(void 0, [UU].concat(qU)), dU(UU)
+        }))
+      }
+    }
+
+    function WU(UU) {
+      return "audio/*" === UU || "video/*" === UU || "image/*" === UU || "text/*" === UU || /\w+\/[-+.\w]+/g.test(UU)
+    }
+
+    function cU(UU) {
+      return /^.*\.[\w]+$/.test(UU)
+    }
+    var iU = ["children"],
+      fU = ["open"],
+      Uo = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
+      oo = ["refKey", "onChange", "onClick"];
+
+    function yo(UU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return Do(UU)
+      }(UU) || function(UU) {
+        if ("undefined" !== typeof Symbol && null != UU[Symbol.iterator] || null != UU["@@iterator"]) return Array.from(UU)
+      }(UU) || Ro(UU) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function qo(UU, oU) {
+      return function(UU) {
+        if (Array.isArray(UU)) return UU
+      }(UU) || function(UU, oU) {
+        var yU = null == UU ? null : "undefined" !== typeof Symbol && UU[Symbol.iterator] || UU["@@iterator"];
+        if (null == yU) return;
+        var qU, RU, DU = [],
+          VU = !0,
+          kU = !1;
+        try {
+          for (yU = yU.call(UU); !(VU = (qU = yU.next()).done) && (DU.push(qU.value), !oU || DU.length !== oU); VU = !0);
+        } catch (MU) {
+          kU = !0, RU = MU
+        } finally {
+          try {
+            VU || null == yU.return || yU.return()
+          } finally {
+            if (kU) throw RU
+          }
+        }
+        return DU
+      }(UU, oU) || Ro(UU, oU) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function Ro(UU, oU) {
+      if (UU) {
+        if ("string" === typeof UU) return Do(UU, oU);
+        var yU = Object.prototype.toString.call(UU).slice(8, -1);
+        return "Object" === yU && UU.constructor && (yU = UU.constructor.name), "Map" === yU || "Set" === yU ? Array.from(UU) : "Arguments" === yU || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(yU) ? Do(UU, oU) : void 0
+      }
+    }
+
+    function Do(UU, oU) {
+      (null == oU || oU > UU.length) && (oU = UU.length);
+      for (var yU = 0, qU = new Array(oU); yU < oU; yU++) qU[yU] = UU[yU];
+      return qU
+    }
+
+    function Vo(UU, oU) {
+      var yU = Object.keys(UU);
+      if (Object.getOwnPropertySymbols) {
+        var qU = Object.getOwnPropertySymbols(UU);
+        oU && (qU = qU.filter((function(oU) {
+          return Object.getOwnPropertyDescriptor(UU, oU).enumerable
+        }))), yU.push.apply(yU, qU)
+      }
+      return yU
+    }
+
+    function ko(UU) {
+      for (var oU = 1; oU < arguments.length; oU++) {
+        var yU = null != arguments[oU] ? arguments[oU] : {};
+        oU % 2 ? Vo(Object(yU), !0).forEach((function(oU) {
+          Mo(UU, oU, yU[oU])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(UU, Object.getOwnPropertyDescriptors(yU)) : Vo(Object(yU)).forEach((function(oU) {
+          Object.defineProperty(UU, oU, Object.getOwnPropertyDescriptor(yU, oU))
+        }))
+      }
+      return UU
+    }
+
+    function Mo(UU, oU, yU) {
+      return oU in UU ? Object.defineProperty(UU, oU, {
+        value: yU,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : UU[oU] = yU, UU
+    }
+
+    function Zo(UU, oU) {
+      if (null == UU) return {};
+      var yU, qU, RU = function(UU, oU) {
+        if (null == UU) return {};
+        var yU, qU, RU = {},
+          DU = Object.keys(UU);
+        for (qU = 0; qU < DU.length; qU++) yU = DU[qU], oU.indexOf(yU) >= 0 || (RU[yU] = UU[yU]);
+        return RU
+      }(UU, oU);
+      if (Object.getOwnPropertySymbols) {
+        var DU = Object.getOwnPropertySymbols(UU);
+        for (qU = 0; qU < DU.length; qU++) yU = DU[qU], oU.indexOf(yU) >= 0 || Object.prototype.propertyIsEnumerable.call(UU, yU) && (RU[yU] = UU[yU])
+      }
+      return RU
+    }
+    var no = (0, qU.forwardRef)((function(UU, oU) {
+      var yU = UU.children,
+        RU = Po(Zo(UU, iU)),
+        DU = RU.open,
+        VU = Zo(RU, fU);
+      return (0, qU.useImperativeHandle)(oU, (function() {
+        return {
+          open: DU
+        }
+      }), [DU]), qU.createElement(qU.Fragment, null, yU(ko(ko({}, VU), {}, {
+        open: DU
+      })))
+    }));
+    no.displayName = "Dropzone";
+    var To = {
+      disabled: !1,
+      getFilesFromEvent: function(UU) {
+        return VU(this, void 0, void 0, (function() {
+          return kU(this, (function(oU) {
+            return PU(UU) && PU(UU.dataTransfer) ? [2, CU(UU.dataTransfer, UU.type)] : function(UU) {
+              return PU(UU) && PU(UU.target)
+            }(UU) ? [2, pU(UU)] : Array.isArray(UU) && UU.every((function(UU) {
+              return "getFile" in UU && "function" === typeof UU.getFile
+            })) ? [2, mU(UU)] : [2, []]
           }))
-        }
-      }
-    }
-  },
-  7840: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      $: () => Dr,
-      A: () => Zr,
-      B: () => Hr,
-      F: () => Rr,
-      G: () => Yr,
-      I: () => ar,
-      M: () => Pr,
-      O: () => Jr,
-      S: () => Cr,
-      V: () => Wr,
-      Z: () => kr,
-      _: () => br,
-      c: () => vr,
-      d: () => fr,
-      db: () => Tr,
-      g: () => er,
-      hb: () => wr,
-      i: () => yr,
-      j: () => Nr,
-      kb: () => Er,
-      m: () => Fr,
-      p: () => qr,
-      r: () => ir,
-      v: () => or,
-      w: () => Br
-    });
-    var pr = tr(7848),
-      sr = tr(160),
-      Kr = tr(5704);
-    const Cr = "/shader-packs",
-      br = `${Cr}/publish`;
-
-    function kr(rr) {
-      return `${Cr}/${encodeURIComponent(rr)}`
-    }
-    let Sr = null;
-
-    function Rr(rr) {
-      Sr = rr
-    }
-
-    function Nr() {
-      return Sr
-    }
-
-    function yr() {
-      Sr = null
-    }
-
-    function qr(rr) {
-      return rr.playerHasRank("developer") || rr.playerHasRank("admin")
-    }
-    const Br = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      ar = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sky: "shaderPackListing:filterSky",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
-      };
-
-    function er(rr, Lr) {
-      return rr.withFeatures.includes(Lr) ? "with" : rr.withoutFeatures.includes(Lr) ? "without" : null
-    }
-
-    function Zr(rr) {
-      return null === rr ? "with" : "with" === rr ? "without" : null
-    }
-
-    function vr(rr) {
-      return "with" === rr ? "only" : null === rr ? "include" : void 0
-    }
-
-    function wr(rr, Lr) {
-      const tr = er(rr, Lr),
-        pr = rr => rr.filter((rr => rr !== Lr));
-      return {
-        withFeatures: null === tr ? [...rr.withFeatures, Lr] : pr(rr.withFeatures),
-        withoutFeatures: "with" === tr ? [...rr.withoutFeatures, Lr] : pr(rr.withoutFeatures)
-      }
-    }
-    const xr = "section",
-      jr = "sort",
-      gr = "filters",
-      cr = "q",
-      lr = "banned",
-      fr = "popular",
-      ur = "strict";
-
-    function Hr(rr) {
-      var Lr, tr, sr;
-      const Cr = rr.get(xr),
-        br = (null !== (Lr = rr.get(gr)) && void 0 !== Lr ? Lr : ur).split(","),
-        kr = rr.get(lr);
-      return {
-        section: "favourites" === Cr || "mine" === Cr ? Cr : "explore",
-        sort: null !== (tr = pr.y.find((Lr => Lr === rr.get(jr)))) && void 0 !== tr ? tr : fr,
-        withFeatures: Br.filter((rr => br.includes(rr) && !br.includes(`-${rr}`))),
-        withoutFeatures: Br.filter((rr => br.includes(`-${rr}`))),
-        searchQuery: (null === (sr = rr.get(cr)) || void 0 === sr ? void 0 : sr.slice(0, pr.K)) || null,
-        pageNumber: (0, Kr.f)(rr.get(Kr.b)),
-        banned: "only" === kr ? "with" : "include" === kr ? null : "without"
-      }
-    }
-
-    function Er(rr, Lr) {
-      var tr;
-      const pr = nr(Lr);
-      (0, Kr.j)(rr, xr, "explore" === Lr.section ? null : Lr.section), (0, Kr.j)(rr, jr, Lr.sort === fr ? null : Lr.sort), (0, Kr.j)(rr, gr, pr === ur ? null : pr), (0, Kr.j)(rr, cr, Lr.searchQuery), (0, Kr.j)(rr, lr, null !== (tr = vr(Lr.banned)) && void 0 !== tr ? tr : null), (0, Kr.m)(rr, Lr.pageNumber)
-    }
-
-    function Yr(rr) {
-      const Lr = new URLSearchParams;
-      return Er(Lr, {
-        section: "explore",
-        sort: fr,
-        withFeatures: "strict" === rr ? [rr] : [rr, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${Cr}?${Lr.toString()}`
-    }
-
-    function Fr(rr) {
-      return nr(rr) === ur
-    }
-
-    function ir(rr) {
-      return null !== rr.searchQuery || "with" === rr.banned || nr(rr) !== ur
-    }
-
-    function nr(rr) {
-      return Br.flatMap((Lr => {
-        const tr = er(rr, Lr);
-        return "with" === tr ? [Lr] : "without" === tr ? [`-${Lr}`] : []
-      })).join(",")
-    }
-    const Dr = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
+        }))
       },
-      Tr = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
-      };
+      maxSize: 1 / 0,
+      minSize: 0,
+      multiple: !0,
+      maxFiles: 0,
+      preventDropOnDocument: !0,
+      noClick: !1,
+      noKeyboard: !1,
+      noDrag: !1,
+      noDragEventsBubbling: !1,
+      validator: null,
+      useFsAccessApi: !0,
+      autoFocus: !1
+    };
+    no.defaultProps = To, no.propTypes = {
+      children: DU().func,
+      accept: DU().objectOf(DU().arrayOf(DU().string)),
+      multiple: DU().bool,
+      preventDropOnDocument: DU().bool,
+      noClick: DU().bool,
+      noKeyboard: DU().bool,
+      noDrag: DU().bool,
+      noDragEventsBubbling: DU().bool,
+      minSize: DU().number,
+      maxSize: DU().number,
+      maxFiles: DU().number,
+      disabled: DU().bool,
+      getFilesFromEvent: DU().func,
+      onFileDialogCancel: DU().func,
+      onFileDialogOpen: DU().func,
+      useFsAccessApi: DU().bool,
+      autoFocus: DU().bool,
+      onDragEnter: DU().func,
+      onDragLeave: DU().func,
+      onDragOver: DU().func,
+      onDrop: DU().func,
+      onDropAccepted: DU().func,
+      onDropRejected: DU().func,
+      onError: DU().func,
+      validator: DU().func
+    };
+    var ho = {
+      YB: !1,
+      isFileDialogActive: !1,
+      isDragActive: !1,
+      isDragAccept: !1,
+      isDragReject: !1,
+      acceptedFiles: [],
+      fileRejections: []
+    };
 
-    function Jr(rr) {
-      return Math.round(100 * Math.max(0, 1 - 1 / rr))
+    function Po() {
+      var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+        oU = ko(ko({}, To), UU),
+        yU = oU.accept,
+        RU = oU.disabled,
+        DU = oU.getFilesFromEvent,
+        VU = oU.maxSize,
+        kU = oU.minSize,
+        MU = oU.multiple,
+        ZU = oU.maxFiles,
+        nU = oU.onDragEnter,
+        TU = oU.onDragLeave,
+        hU = oU.onDragOver,
+        PU = oU.onDrop,
+        pU = oU.onDropAccepted,
+        mU = oU.onDropRejected,
+        CU = oU.onFileDialogCancel,
+        wU = oU.onFileDialogOpen,
+        KU = oU.useFsAccessApi,
+        FU = oU.autoFocus,
+        eU = oU.preventDropOnDocument,
+        lU = oU.noClick,
+        sU = oU.noKeyboard,
+        rU = oU.noDrag,
+        aU = oU.noDragEventsBubbling,
+        OU = oU.onError,
+        GU = oU.validator,
+        HU = (0, qU.useMemo)((function() {
+          return function(UU) {
+            if (SU(UU)) return Object.entries(UU).reduce((function(UU, oU) {
+              var yU = AU(oU, 2),
+                qU = yU[0],
+                RU = yU[1];
+              return [].concat(JU(UU), [qU], JU(RU))
+            }), []).filter((function(UU) {
+              return WU(UU) || cU(UU)
+            })).join(",")
+          }(yU)
+        }), [yU]),
+        bU = (0, qU.useMemo)((function() {
+          return function(UU) {
+            return SU(UU) ? [{
+              description: "Files",
+              accept: Object.entries(UU).filter((function(UU) {
+                var oU = AU(UU, 2),
+                  yU = oU[0],
+                  qU = oU[1],
+                  RU = !0;
+                return WU(yU) || (console.warn('Skipped "'.concat(yU, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), RU = !1), Array.isArray(qU) && qU.every(cU) || (console.warn('Skipped "'.concat(yU, '" because an invalid file extension was provided.')), RU = !1), RU
+              })).reduce((function(UU, oU) {
+                var yU = AU(oU, 2),
+                  qU = yU[0],
+                  RU = yU[1];
+                return YU(YU({}, UU), {}, QU({}, qU, RU))
+              }), {})
+            }] : UU
+          }(yU)
+        }), [yU]),
+        xU = (0, qU.useMemo)((function() {
+          return "function" === typeof wU ? wU : mo
+        }), [wU]),
+        NU = (0, qU.useMemo)((function() {
+          return "function" === typeof CU ? CU : mo
+        }), [CU]),
+        zU = (0, qU.useRef)(null),
+        vU = (0, qU.useRef)(null),
+        tU = qo((0, qU.useReducer)(po, ho), 2),
+        gU = tU[0],
+        LU = tU[1],
+        iU = gU.YB,
+        fU = gU.isFileDialogActive,
+        Ro = (0, qU.useRef)("undefined" !== typeof window && window.isSecureContext && KU && "showOpenFilePicker" in window),
+        Do = function() {
+          !Ro.current && fU && setTimeout((function() {
+            vU.current && (vU.current.files.length || (LU({
+              type: "closeDialog"
+            }), NU()))
+          }), 300)
+        };
+      (0, qU.useEffect)((function() {
+        return window.addEventListener("focus", Do, !1),
+          function() {
+            window.removeEventListener("focus", Do, !1)
+          }
+      }), [vU, fU, NU, Ro]);
+      var Vo = (0, qU.useRef)([]),
+        no = function(UU) {
+          zU.current && zU.current.contains(UU.target) || (UU.preventDefault(), Vo.current = [])
+        };
+      (0, qU.useEffect)((function() {
+        return eU && (document.addEventListener("dragover", XU, !1), document.addEventListener("drop", no, !1)),
+          function() {
+            eU && (document.removeEventListener("dragover", XU), document.removeEventListener("drop", no))
+          }
+      }), [zU, eU]), (0, qU.useEffect)((function() {
+        return !RU && FU && zU.current && zU.current.focus(),
+          function() {}
+      }), [zU, FU, RU]);
+      var Po = (0, qU.useCallback)((function(UU) {
+          OU ? OU(UU) : console.error(UU)
+        }), [OU]),
+        Co = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU), Vo.current = [].concat(yo(Vo.current), [UU.target]), uU(UU) && Promise.resolve(DU(UU)).then((function(oU) {
+            if (!dU(UU) || aU) {
+              var yU = oU.length,
+                qU = yU > 0 && function(UU) {
+                  var oU = UU.files,
+                    yU = UU.accept,
+                    qU = UU.minSize,
+                    RU = UU.maxSize,
+                    DU = UU.multiple,
+                    VU = UU.maxFiles,
+                    kU = UU.validator;
+                  return !(!DU && oU.length > 1 || DU && VU >= 1 && oU.length > VU) && oU.every((function(UU) {
+                    var oU = AU(BU(UU, yU), 1)[0],
+                      DU = AU(jU(UU, qU, RU), 1)[0],
+                      VU = kU ? kU(UU) : null;
+                    return oU && DU && !VU
+                  }))
+                }({
+                  files: oU,
+                  accept: HU,
+                  minSize: kU,
+                  maxSize: VU,
+                  multiple: MU,
+                  maxFiles: ZU,
+                  validator: GU
+                });
+              LU({
+                isDragAccept: qU,
+                isDragReject: yU > 0 && !qU,
+                isDragActive: !0,
+                type: "setDraggedFiles"
+              }), nU && nU(UU)
+            }
+          })).catch((function(UU) {
+            return Po(UU)
+          }))
+        }), [DU, nU, Po, aU, HU, kU, VU, MU, ZU, GU]),
+        wo = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU);
+          var oU = uU(UU);
+          if (oU && UU.dataTransfer) try {
+            UU.dataTransfer.dropEffect = "copy"
+          } catch (yU) {}
+          return oU && hU && hU(UU), !1
+        }), [hU, aU]),
+        Ko = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU);
+          var oU = Vo.current.filter((function(UU) {
+              return zU.current && zU.current.contains(UU)
+            })),
+            yU = oU.indexOf(UU.target); - 1 !== yU && oU.splice(yU, 1), Vo.current = oU, oU.length > 0 || (LU({
+            type: "setDraggedFiles",
+            isDragActive: !1,
+            isDragAccept: !1,
+            isDragReject: !1
+          }), uU(UU) && TU && TU(UU))
+        }), [zU, TU, aU]),
+        Fo = (0, qU.useCallback)((function(UU, oU) {
+          var yU = [],
+            qU = [];
+          UU.forEach((function(UU) {
+            var oU = qo(BU(UU, HU), 2),
+              RU = oU[0],
+              DU = oU[1],
+              MU = qo(jU(UU, kU, VU), 2),
+              ZU = MU[0],
+              nU = MU[1],
+              TU = GU ? GU(UU) : null;
+            if (RU && ZU && !TU) yU.push(UU);
+            else {
+              var hU = [DU, nU];
+              TU && (hU = hU.concat(TU)), qU.push({
+                file: UU,
+                errors: hU.filter((function(UU) {
+                  return UU
+                }))
+              })
+            }
+          })), (!MU && yU.length > 1 || MU && ZU >= 1 && yU.length > ZU) && (yU.forEach((function(UU) {
+            qU.push({
+              file: UU,
+              errors: [IU]
+            })
+          })), yU.splice(0)), LU({
+            acceptedFiles: yU,
+            fileRejections: qU,
+            type: "setFiles"
+          }), PU && PU(yU, qU, oU), qU.length > 0 && mU && mU(qU, oU), yU.length > 0 && pU && pU(yU, oU)
+        }), [LU, MU, HU, kU, VU, ZU, PU, pU, mU, GU]),
+        eo = (0, qU.useCallback)((function(UU) {
+          UU.preventDefault(), UU.persist(), Ao(UU), Vo.current = [], uU(UU) && Promise.resolve(DU(UU)).then((function(oU) {
+            dU(UU) && !aU || Fo(oU, UU)
+          })).catch((function(UU) {
+            return Po(UU)
+          })), LU({
+            type: "reset"
+          })
+        }), [DU, Fo, Po, aU]),
+        so = (0, qU.useCallback)((function() {
+          if (Ro.current) {
+            LU({
+              type: "openDialog"
+            }), xU();
+            var UU = {
+              multiple: MU,
+              types: bU
+            };
+            window.showOpenFilePicker(UU).then((function(UU) {
+              return DU(UU)
+            })).then((function(UU) {
+              Fo(UU, null), LU({
+                type: "closeDialog"
+              })
+            })).catch((function(UU) {
+              var oU;
+              (oU = UU) instanceof DOMException && ("AbortError" === oU.name || oU.code === oU.ABORT_ERR) ? (NU(UU), LU({
+                type: "closeDialog"
+              })) : ! function(UU) {
+                return UU instanceof DOMException && ("SecurityError" === UU.name || UU.code === UU.SECURITY_ERR)
+              }(UU) ? Po(UU) : (Ro.current = !1, vU.current ? (vU.current.value = null, vU.current.click()) : Po(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
+            }))
+          } else vU.current && (LU({
+            type: "openDialog"
+          }), xU(), vU.current.value = null, vU.current.click())
+        }), [LU, xU, NU, KU, Fo, Po, bU, MU]),
+        ro = (0, qU.useCallback)((function(UU) {
+          zU.current && zU.current.isEqualNode(UU.target) && (" " !== UU.key && "Enter" !== UU.key && 32 !== UU.keyCode && 13 !== UU.keyCode || (UU.preventDefault(), so()))
+        }), [zU, so]),
+        ao = (0, qU.useCallback)((function() {
+          LU({
+            type: "focus"
+          })
+        }), []),
+        Oo = (0, qU.useCallback)((function() {
+          LU({
+            type: "blur"
+          })
+        }), []),
+        Jo = (0, qU.useCallback)((function() {
+          lU || (! function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
+            return function(UU) {
+              return -1 !== UU.indexOf("MSIE") || -1 !== UU.indexOf("Trident/")
+            }(UU) || function(UU) {
+              return -1 !== UU.indexOf("Edge/")
+            }(UU)
+          }() ? so() : setTimeout(so, 0))
+        }), [lU, so]),
+        Go = function(UU) {
+          return RU ? null : UU
+        },
+        Yo = function(UU) {
+          return sU ? null : Go(UU)
+        },
+        Qo = function(UU) {
+          return rU ? null : Go(UU)
+        },
+        Ao = function(UU) {
+          aU && UU.stopPropagation()
+        },
+        Ho = (0, qU.useMemo)((function() {
+          return function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              oU = UU.refKey,
+              yU = void 0 === oU ? "ref" : oU,
+              qU = UU.role,
+              DU = UU.onKeyDown,
+              VU = UU.onFocus,
+              kU = UU.onBlur,
+              MU = UU.onClick,
+              ZU = UU.onDragEnter,
+              nU = UU.onDragOver,
+              TU = UU.onDragLeave,
+              hU = UU.onDrop,
+              PU = Zo(UU, Uo);
+            return ko(ko(Mo({
+              onKeyDown: Yo(EU(DU, ro)),
+              onFocus: Yo(EU(VU, ao)),
+              onBlur: Yo(EU(kU, Oo)),
+              onClick: Go(EU(MU, Jo)),
+              onDragEnter: Qo(EU(ZU, Co)),
+              onDragOver: Qo(EU(nU, wo)),
+              onDragLeave: Qo(EU(TU, Ko)),
+              onDrop: Qo(EU(hU, eo)),
+              role: "string" === typeof qU && "" !== qU ? qU : "presentation"
+            }, yU, zU), RU || sU ? {} : {
+              tabIndex: 0
+            }), PU)
+          }
+        }), [zU, ro, ao, Oo, Jo, Co, wo, Ko, eo, sU, rU, RU]),
+        bo = (0, qU.useCallback)((function(UU) {
+          UU.stopPropagation()
+        }), []),
+        xo = (0, qU.useMemo)((function() {
+          return function() {
+            var UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              oU = UU.refKey,
+              yU = void 0 === oU ? "ref" : oU,
+              qU = UU.onChange,
+              RU = UU.onClick,
+              DU = Zo(UU, oo);
+            return ko(ko({}, Mo({
+              accept: HU,
+              multiple: MU,
+              type: "file",
+              style: {
+                display: "none"
+              },
+              onChange: Go(EU(qU, eo)),
+              onClick: Go(EU(RU, bo)),
+              tabIndex: -1
+            }, yU, vU)), DU)
+          }
+        }), [vU, yU, MU, eo, RU]);
+      return ko(ko({}, gU), {}, {
+        YB: iU && !RU,
+        getRootProps: Ho,
+        getInputProps: xo,
+        rootRef: zU,
+        inputRef: vU,
+        open: Go(so)
+      })
     }
 
-    function Wr(rr, Lr, tr, sr) {
-      const Kr = [];
-      rr.isBanned && Kr.push({
-        tone: "warning",
-        text: sr("shaderPackListing:ownerBanned"),
-        detail: null
-      });
-      const {
-        pending: Cr
-      } = rr;
-      if (null === rr.brokenError || Cr && !Cr.error || Kr.push({
-          tone: "warning",
-          text: sr("shaderPackListing:ownerBroken"),
-          detail: rr.brokenError
-        }), null !== Cr && void 0 !== Cr && Cr.error) Kr.push({
-        tone: "warning",
-        text: sr(Lr ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, pr.m)(Cr.error) ? null : Cr.error
-      });
-      else if (Cr) {
-        const rr = null === Cr.renderNotBefore ? 0 : Cr.renderNotBefore - tr,
-          pr = String(Math.ceil(rr / 6e4)),
-          br = sr(Lr ? rr > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : rr > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: pr
+    function po(UU, oU) {
+      switch (oU.type) {
+        case "focus":
+          return ko(ko({}, UU), {}, {
+            YB: !0
           });
-        Kr.push({
-          tone: "info",
-          text: br,
-          detail: null
-        })
+        case "blur":
+          return ko(ko({}, UU), {}, {
+            YB: !1
+          });
+        case "openDialog":
+          return ko(ko({}, ho), {}, {
+            isFileDialogActive: !0
+          });
+        case "closeDialog":
+          return ko(ko({}, UU), {}, {
+            isFileDialogActive: !1
+          });
+        case "setDraggedFiles":
+          return ko(ko({}, UU), {}, {
+            isDragActive: oU.isDragActive,
+            isDragAccept: oU.isDragAccept,
+            isDragReject: oU.isDragReject
+          });
+        case "setFiles":
+          return ko(ko({}, UU), {}, {
+            acceptedFiles: oU.acceptedFiles,
+            fileRejections: oU.fileRejections
+          });
+        case "reset":
+          return ko({}, ho);
+        default:
+          return UU
       }
-      return rr.listed || Kr.push({
-        tone: "info",
-        text: sr("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), Kr
     }
 
-    function Pr(rr) {
-      return Math.max(1, Math.round(rr / 1024))
-    }
-
-    function or(rr, Lr, tr) {
-      return rr instanceof sr.d && rr.errorMessageForUser ? rr.errorMessageForUser : Lr(tr)
-    }
-  },
-  7860: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Kr
-    });
-    var pr = tr(72),
-      sr = tr(50);
-
-    function Kr(rr, Lr) {
-      var tr;
-      const [Kr, Cr] = (0, pr.useState)(null !== (tr = sr.h.getItem(rr)) && void 0 !== tr ? tr : Lr);
-      return [Kr, Lr => {
-        sr.h.setItem(rr, Lr), Cr(Lr)
-      }]
-    }
-  },
-  7848: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      C: () => Cr,
-      F: () => pr,
-      J: () => yr,
-      K: () => Rr,
-      O: () => xr,
-      R: () => Nr,
-      V: () => Sr,
-      c: () => Br,
-      e: () => er,
-      i: () => ar,
-      k: () => qr,
-      m: () => wr,
-      o: () => gr,
-      q: () => kr,
-      u: () => sr,
-      v: () => jr,
-      y: () => Kr,
-      z: () => br
-    });
-    const pr = ["forest", "desert", "water", "night", "cave"];
-    const sr = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      Kr = ["popular", "updated", "newest"],
-      Cr = 3,
-      br = 32,
-      kr = 300;
-
-    function Sr(rr, Lr) {
-      return rr.slice(0, Lr).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const Rr = 64,
-      Nr = 512,
-      yr = 18e5;
-
-    function qr(rr) {
-      const Lr = rr,
-        tr = null === Lr || void 0 === Lr ? void 0 : Lr.files;
-      return "number" === typeof(null === Lr || void 0 === Lr ? void 0 : Lr.apiVersion) && "string" === typeof Lr.name && (null === Lr.author || "string" === typeof Lr.author) && (void 0 === Lr.keepCircleShadows || "boolean" === typeof Lr.keepCircleShadows) && "object" === typeof tr && null !== tr && Object.values(tr).every((rr => "string" === typeof rr))
-    }
-    const Br = "Bloxdhub",
-      ar = "https://bloxdhub.com/shaders";
-
-    function er(rr) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(rr)}`
-    }
-    const Zr = "Screenshot generation failed.",
-      vr = "Its screenshots couldn't be generated:";
-
-    function wr(rr) {
-      var Lr;
-      return rr === Zr || null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.startsWith(vr)) && void 0 !== Lr && Lr
-    }
-
-    function xr(rr, Lr) {
-      return `shaderPacks/${rr}/${Lr}.json`
-    }
-
-    function jr(rr, Lr, tr, pr) {
-      return null === Lr.renderId ? gr(rr, Lr.baselineVersion, tr, pr) : `${rr}/${function(rr,Lr,tr,pr){return`shaderPacks/${rr}/${Lr}/${tr}-${pr}.webp`}(Lr.packId,Lr.renderId,tr,pr)}`
-    }
-
-    function gr(rr, Lr, tr, pr) {
-      return `${rr}/${function(rr,Lr,tr){return`shaderPacks/baseline/${rr}/${Lr}-${tr}.webp`}(Lr,tr,pr)}`
-    }
+    function mo() {}
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,66 +1,84 @@
 export const id = 232;
-export const ids = [232];
+export const ids = [232, 233];
 export const modules = {
-  35808: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      ALL_DEV_TOOLS: () => Cr,
-      coreDevTools: () => Sr,
-      devTools: () => kr
+  36243: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      reportJsMainStall: () => kU,
+      resetJsMainStallReport: () => MU
     });
-    var pr = tr(693),
-      sr = tr(1437),
-      Kr = tr(35811);
-    const Cr = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function br() {
-      const {
-        noaDevTools: rr
-      } = await tr.e(284).then((() => tr(43656)));
-      return rr
+    var qU = yU(36248),
+      RU = yU(2150),
+      DU = yU(36256);
+    let VU = !1;
+
+    function kU(UU, oU, yU, kU) {
+      VU || (VU = !0, (0, RU.reportClientError)("wasm_load", (0, DU.e)(UU, oU, yU, kU, (0, DU.g)()), "JS-mainStall", !0, qU.CAPPED_COUNTS_VISIT_CAP))
     }
-    const kr = new class {
-        constructor() {
-          this.loadHost = br, this.tools = Cr
-        }
-        setHost(rr) {
-          this.tools = null === rr ? Cr : rr.tools, this.loadHost = null === rr ? br : async () => rr
-        }
-        supports(rr) {
-          return this.tools.has(rr)
-        }
-        async downloadScene(rr, Lr) {
-          const tr = await this.loadHost();
-          await tr.downloadScene(rr, Lr)
-        }
-        async setAmbientLightIntensity(rr) {
-          const Lr = await this.loadHost();
-          await Lr.setAmbientLightIntensity(rr)
-        }
-        async capturePhoto(rr, Lr, tr) {
-          return (await this.loadHost()).capturePhoto(rr, Lr, tr)
-        }
-        async snapshotNextFrame() {
-          return (await this.loadHost()).snapshotNextFrame()
-        }
-      },
-      Sr = {
-        tools: Kr.b,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        },
-        snapshotNextFrame: async () => {
-          throw new Error("No game is drawing yet")
-        }
-      };
-    pr.E && kr.setHost(Sr), (0, sr.M)((() => {
-      kr.setHost(Sr)
-    }))
+
+    function MU() {
+      VU = !1
+    }
+  },
+  36256: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => kU,
+      g: () => VU
+    });
+    var qU = yU(295),
+      RU = yU(138),
+      DU = yU(36258);
+
+    function VU() {
+      var UU, oU, yU;
+      return null !== (UU = (0, qU.m)(null !== (oU = null === (yU = (0, RU.k)()) || void 0 === yU ? void 0 : yU.renderer) && void 0 !== oU ? oU : null, (0, RU.h)())) && void 0 !== UU ? UU : "unknown"
+    }
+
+    function kU(UU, oU, yU, qU, RU) {
+      const VU = null === oU ? "untimed" : `${Math.round(oU)} ms`;
+      return `frames stalled, ${yU}, gpu ${(0,DU.d)(RU)}, blocking ${VU}, drawn ${Math.round(UU)} ms apart, timers ${qU.timers}, timer gap ${Math.round(qU.longestGapMs)} ms`
+    }
+  },
+  36248: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      CAPPED_COUNTS_VISIT_CAP: () => DU,
+      reportCappedWasmFailure: () => MU,
+      reportUncappedWasmFailure: () => kU,
+      reportWasmCrash: () => RU,
+      reportWasmFailure: () => VU
+    });
+    var qU = yU(2150);
+
+    function RU(UU) {
+      (0, qU.reportClientError)("wasm_load", UU.message, UU.code)
+    }
+    const DU = qU.MAX_ERRORS_PER_VISIT - 4;
+
+    function VU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, qU.MAX_ERRORS_PER_VISIT, {
+        context: RU
+      })
+    }
+
+    function kU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, 1 / 0, {
+        context: RU
+      })
+    }
+
+    function MU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, DU, {
+        context: RU
+      })
+    }
+  },
+  36258: (UU, oU, yU) => {
+    function qU(UU) {
+      return String(UU).replace(/\d/g, (UU => String.fromCharCode(97 + Number(UU))))
+    }
+    yU.d(oU, {
+      d: () => qU
+    })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

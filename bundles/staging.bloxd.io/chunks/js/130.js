@@ -1,246 +1,426 @@
 export const id = 130;
-export const ids = [130, 131];
+export const ids = [130, 135];
 export const modules = {
-  6247: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Cr,
-      f: () => Kr
-    });
-    var pr = tr(1330),
-      sr = tr(1716);
-    async function Kr(rr, Lr) {
-      try {
-        return await sr.c.getGame(rr, Lr, !0)
-      } catch (tr) {
-        if ((0, sr.d)(tr)) throw tr;
-        return console.error("Failed to get game, asking again", tr), await sr.c.getGame(rr, Lr, !0)
-      }
-    }
-    async function Cr(rr) {
-      const Lr = await fetch(`${pr.clientSideServerUrls.s3Url}/${rr}`, {
-        headers: {
-          Accept: "application/json"
+  6454: (UU, oU, yU) => {
+    var qU = yU(6458);
+
+    function RU() {}
+
+    function DU() {}
+    DU.resetWarningCache = RU, UU.exports = function() {
+      function UU(UU, oU, yU, RU, DU, VU) {
+        if (VU !== qU) {
+          var kU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw kU.name = "Invariant Violation", kU
         }
-      });
-      if (404 === Lr.status || 403 === Lr.status) return null;
-      if (!Lr.ok) throw new Error(`Failed to download the texture pack (${Lr.status})`);
-      return await Lr.json()
-    }
-  },
-  10400: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => yr,
-      f: () => kr,
-      i: () => Sr,
-      j: () => Nr,
-      l: () => qr
-    });
-    var pr = tr(160),
-      sr = tr(1387),
-      Kr = tr(2094);
-    const Cr = 5e3;
-
-    function br(rr) {
-      return rr.code !== pr.n.REQUEST_TO_MATCHMAKING || !0 === rr.debugResult.Dr ? null : void 0 !== rr.debugResult.error ? (0, Kr.d)(rr.debugResult.error) ? "unreachable" : null : rr.message === pr.o ? "noServer" : null
-    }
-
-    function kr(rr, Lr) {
-      return sr.b.errorWithCode(rr, pr.n.REQUEST_TO_MATCHMAKING, {
-        severity: "low",
-        ...void 0 !== Lr && Number.isFinite(Lr) ? {
-          retryAfterMs: Lr
-        } : {}
-      })
-    }
-
-    function Sr(rr) {
-      return sr.b.errorWithCode(String(rr), pr.n.REQUEST_TO_MATCHMAKING, {
-        error: rr,
-        severity: "medium"
-      })
-    }
-    const Rr = new WeakSet;
-
-    function Nr(rr) {
-      Rr.add(rr)
-    }
-    class yr {
-      constructor(rr, Lr) {
-        this.joinSignal = rr, this.onWaiting = Lr, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Rr.has(rr) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (this.joinSignal.aborted) return "left";
-        const tr = function(rr, Lr) {
-            let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const pr = Math.min(Math.max(rr * 2 ** Lr, 2e3), 15e3);
-            return Math.round(pr * (.75 + .5 * tr()))
-          }(rr, null === Lr ? this.restartWaits : this.transientWaits),
-          pr = performance.now();
-        let sr;
-        return null === Lr ? (this.deadline ??= pr + 18e4, sr = this.deadline) : (this.transientDeadline ??= Lr + 6e4, sr = this.transientDeadline), pr + tr > sr ? "over" : (null === Lr ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(rr, Lr) {
-            if (Lr.aborted) return Promise.resolve(!1);
-            return new Promise((tr => {
-              const pr = () => {
-                  clearTimeout(sr), tr(!1)
-                },
-                sr = setTimeout((() => {
-                  Lr.removeEventListener("abort", pr), tr(!0)
-                }), rr);
-              Lr.addEventListener("abort", pr, {
-                once: !0
-              })
-            }))
-          }(tr, this.joinSignal) ? "again" : "left")
-      }
-      placed() {
-        this.shownWaiting && this.onWaiting(!1)
-      }
-    }
-    async function qr(rr, Lr, tr) {
-      let pr = rr,
-        Kr = !1;
-      for (;;) {
-        var kr;
-        if (!pr.result.isError()) return tr.placed(), pr;
-        const rr = pr.result.asError(),
-          {
-            retryAfterMs: Sr,
-            ...Rr
-          } = rr.debugResult,
-          Nr = void 0 === Sr ? br(rr) : null;
-        if (void 0 === Sr && null === Nr) return pr;
-        const yr = await tr.waitToAskAgain(null !== Sr && void 0 !== Sr ? Sr : Cr, null === Nr ? null : null !== (kr = pr.askedAt) && void 0 !== kr ? kr : pr.at);
-        if ("left" === yr) return null;
-        if ("over" === yr) {
-          if (null !== Nr && !Kr) return pr;
-          return {
-            result: sr.b.errorWithCode(rr.message, rr.code, {
-              ...Rr,
-              serverWaitEnded: !0
-            }),
-            at: pr.at,
-            askedAt: pr.askedAt
-          }
-        }
-        Kr ||= null !== Nr, pr = await Lr("unreachable" === Nr)
-      }
-    }
-  },
-  43646: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      gamePackSource: () => sr
-    });
-    var pr = tr(6247);
 
-    function sr(rr) {
-      return {
-        packKey: async Lr => (await (0, pr.f)(rr, Lr)).customTexturePackKey,
-        fetchPack: pr.c
+      function oU() {
+        return UU
       }
-    }
-  },
-  55837: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      fetchGuestContext: () => Br,
-      guestJoinTarget: () => jr,
-      guestJoinWithPack: () => er,
-      guestPackForGame: () => ar,
-      invalidateGuestTrafficCode: () => xr
-    });
-    var pr = tr(1387),
-      sr = tr(1330),
-      Kr = tr(1716),
-      Cr = tr(107),
-      br = tr(38686),
-      kr = tr(10400),
-      Sr = tr(1244),
-      Rr = tr(38343),
-      Nr = tr(43646),
-      yr = tr(43484);
-
-    function qr() {
-      if (Cr.featureFlags.useTurnstile) throw new Rr.TurnstilePageError
-    }
-
-    function Br() {
-      return (0, Sr.fetchAnonymousUserContext)(!0).catch((rr => (console.warn("the guest context didn't load", rr), null)))
-    }
-    async function ar(rr, Lr, tr, pr) {
-      try {
-        const sr = await tr;
-        if (null === sr) return void console.warn(`the texture pack step for ${rr} has no guest context: the pack in play stays`);
-        await Lr.packForGame(rr, (0, Nr.gamePackSource)(sr), pr)
-      } catch (sr) {
-        console.warn(`the texture pack step for ${rr} failed: the pack in play stays`, sr)
-      }
-    }
-    async function er(rr, Lr, tr, pr) {
-      qr();
-      const sr = Br();
-      return await tr(((Lr, tr) => ar(rr, Lr, sr, tr))), jr(rr, Lr, pr(), await sr)
-    }
-    let Zr = null,
-      vr = null;
-    async function wr() {
-      if ((null === Zr || Zr.hasExpired()) && (vr ??= (0, Sr.fetchAnonymousUserContext)(!0).then((rr => {
-          Zr = rr
-        })).finally((() => {
-          vr = null
-        })), await vr), null === Zr) throw new Error("no guest context to post as");
-      return Zr.getMetricsCookies()
-    }
-    async function xr() {
-      var rr;
-      await (null === (rr = Zr) || void 0 === rr ? void 0 : rr.invalidateTrafficCode())
-    }
-    async function jr(rr, Lr, tr) {
-      let Cr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      qr();
-      const Rr = null !== Cr && void 0 !== Cr ? Cr : await (0, Sr.fetchAnonymousUserContext)(!0);
-      if (Zr = Rr, Rr.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const Nr = await async function(rr, Lr, tr) {
-        const sr = async sr => {
-          const Cr = performance.now();
-          let Sr;
-          try {
-            const Cr = await Kr.c.matchmakePlayer(rr, Lr, tr, (0, br.b)(), sr);
-            Sr = "gameServerHost" in Cr ? pr.b.value(Cr) : (0, kr.f)(Cr.failReason)
-          } catch (Nr) {
-            Sr = (0, kr.i)(Nr)
-          }
-          return {
-            result: Sr,
-            at: performance.now(),
-            askedAt: Cr
-          }
-        }, Cr = new kr.c((new AbortController).signal, (() => {})), Sr = await (0, kr.l)(await sr(!1), sr, Cr);
-        if (!Sr.result.isError()) return Sr.result.getValue();
-        const Rr = Sr.result.asError(),
-          {
-            error: Nr
-          } = Rr.debugResult;
-        if (Nr instanceof Error) throw Nr;
-        if (void 0 !== Nr) throw new Error(Rr.message);
-        throw new Error(`matchmaking refused: ${Rr.message}`)
-      }(Rr, Lr, rr), Br = performance.now(), ar = sr.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(Nr.gameServerHost);
-      if (ar.isError()) throw new Error(`no socket URL for ${Nr.gameServerHost}: ${ar.asError().message}`);
-      const er = {
-        endpoint: ar.getValue(),
-        gameNameWithVariation: Nr.gameNameWithVariation,
-        lobbyName: Nr.lobbyName
+      UU.isRequired = UU;
+      var yU = {
+        array: UU,
+        bigint: UU,
+        bool: UU,
+        func: UU,
+        number: UU,
+        object: UU,
+        string: UU,
+        symbol: UU,
+        any: UU,
+        arrayOf: oU,
+        element: UU,
+        elementType: UU,
+        instanceOf: oU,
+        node: UU,
+        objectOf: oU,
+        oneOf: oU,
+        oneOfType: oU,
+        shape: oU,
+        exact: oU,
+        checkPropTypes: DU,
+        resetWarningCache: RU
       };
-      return {
-        target: {
-          ...await (0, yr.c)(Rr, er, tr, !1),
-          postCookies: wr
-        },
-        matchedAt: Br,
-        freshMs: yr.b
+      return yU.PropTypes = yU, yU
+    }
+  },
+  6446: (UU, oU, yU) => {
+    UU.exports = yU(6454)()
+  },
+  6458: UU => {
+    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  6527: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => nU,
+      e: () => ZU
+    });
+    var qU = yU(68),
+      RU = yU(1799),
+      DU = yU(1440),
+      VU = yU(99),
+      kU = yU(4972),
+      MU = yU(1548);
+
+    function ZU() {
+      return !(0, VU.isMobile)()
+    }
+
+    function nU(UU) {
+      let {
+        disabled: oU,
+        openFolderPicker: yU,
+        onFiles: VU
+      } = UU;
+      const {
+        t: nU
+      } = (0, DU.J)(), TU = (0, qU.useRef)(null);
+      return (0, MU.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, MU.jsx)("input", {
+          ref: TU,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(UU) {
+            const oU = Array.from(UU.target.files);
+            UU.target.value = "", VU(oU)
+          }
+        }), ZU() && (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: yU,
+          children: nU("general:chooseFolder")
+        }), (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: () => {
+            (0, kU.f)(TU.current)
+          },
+          children: nU("general:chooseZip")
+        })]
+      })
+    }
+  },
+  6519: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      g: () => VU,
+      j: () => DU
+    });
+    var qU = yU(4459);
+    const RU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+
+    function DU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const qU = {};
+      for (const RU in yU) qU[RU] = `\0${RU}\0`;
+      return UU(oU, qU).replace(/\0(\w+)\0/g, ((UU, oU) => yU[oU]))
+    }
+
+    function VU(UU) {
+      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    }
+
+    function kU(UU) {
+      const oU = new Map(UU.map((UU => [MU(UU).join("."), UU])));
+      if (0 === oU.size) return [];
+      const yU = nU([...oU.values()]);
+      return 0 === yU[0].length ? [] : yU
+    }
+
+    function MU(UU) {
+      return RU.map((oU => oU(UU)))
+    }
+    const ZU = RU.map((UU => new Set(qU.g.map(UU)).size));
+
+    function nU(UU) {
+      const oU = RU.map((oU => new Set(UU.map(oU)))),
+        yU = oU.reduce(((UU, oU) => UU * oU.size), 1),
+        qU = oU.every(((UU, oU) => 1 === UU.size || UU.size === ZU[oU]));
+      if (yU === UU.length && qU) return [RU.filter(((UU, yU) => 1 === oU[yU].size)).map((oU => oU(UU[0])))];
+      let DU = null;
+      for (let VU = 0; VU < RU.length; VU++) {
+        if (1 === oU[VU].size) continue;
+        const yU = TU(UU, RU[VU]).flatMap(nU);
+        (null === DU || yU.length < DU.length) && (DU = yU)
       }
+      return DU
+    }
+
+    function TU(UU, oU) {
+      const yU = new Map;
+      for (const RU of UU) {
+        var qU;
+        const UU = oU(RU);
+        yU.set(UU, [...null !== (qU = yU.get(UU)) && void 0 !== qU ? qU : [], RU])
+      }
+      return [...yU.values()]
+    }
+  },
+  8089: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      ShaderPackPublishForm: () => FU
+    });
+    var qU = yU(68),
+      RU = yU(8060),
+      DU = yU(230),
+      VU = yU(4466),
+      kU = yU(1721),
+      MU = yU(1799),
+      ZU = yU(2028),
+      nU = yU(1369),
+      TU = yU(8095),
+      hU = yU(8102),
+      PU = yU(1860),
+      pU = yU(1440),
+      mU = yU(8114),
+      CU = yU(8146),
+      wU = yU(8055),
+      KU = yU(1548);
+
+    function FU(UU) {
+      var oU, yU, TU;
+      let {
+        existing: FU,
+        onPublished: lU
+      } = UU;
+      const {
+        t: rU
+      } = (0, pU.J)(), {
+        userContext: aU,
+        isUserContextUpdating: OU
+      } = (0, nU.c)(), [JU, GU] = (0, qU.useState)(null), [YU, QU] = (0, qU.useState)(0), [AU, HU] = (0, qU.useState)(null !== (oU = null === FU || void 0 === FU ? void 0 : FU.name) && void 0 !== oU ? oU : ""), bU = (0, qU.useRef)(AU), xU = (0, qU.useRef)(""), NU = UU => {
+        bU.current = UU, HU(UU)
+      }, [zU, vU] = (0, qU.useState)(null !== (yU = null === FU || void 0 === FU ? void 0 : FU.description) && void 0 !== yU ? yU : ""), tU = (0, qU.useRef)(zU), gU = (0, qU.useRef)(""), LU = UU => {
+        tU.current = UU, vU(UU)
+      }, [IU, BU] = (0, qU.useState)(!1), {
+        loading: jU,
+        error: SU,
+        setError: dU,
+        onFiles: uU
+      } = (0, hU.d)((async UU => {
+        const oU = await (0, mU.loadPageShaderPackCompiler)();
+        if (!oU) return void dU(rU("shaderPack:compilerUnavailable"));
+        const yU = await (0, CU.e)(oU, UU.files);
+        if (GU({
+            pack: UU,
+            validation: yU,
+            sourceBytes: (0, VU.B)(UU.files)
+          }), !FU) {
+          var qU;
+          if ("" !== bU.current.trim() && bU.current !== xU.current || (xU.current = (0, RU.X)(UU.manifest.name.trim(), RU.B), NU(xU.current)), "" === tU.current.trim() || tU.current === gU.current) gU.current = (0, RU.X)((null !== (qU = UU.manifest.description) && void 0 !== qU ? qU : "").trim(), RU.q), LU(gU.current);
+          QU((UU => UU + 1))
+        }
+      })), XU = !OU && !aU.isLoggedIn() && !DU.e.offlineMode, EU = AU.trim(), WU = EU.length < RU.E, cU = null !== JU && !1 !== (null === (TU = JU.validation) || void 0 === TU ? void 0 : TU.ok) && !jU && !WU && !XU && !OU;
+      return (0, KU.jsxs)("div", {
+        className: "ShaderPackPublishForm",
+        children: [(0, KU.jsx)("p", {
+          className: "ShaderPackPublishIntro",
+          children: FU ? rU("shaderPackListing:uploadIntro", {
+            minutes: String(RU.I / 6e4)
+          }) : rU("shaderPackListing:publishIntro")
+        }), (0, KU.jsx)(sU, {}), XU && (0, KU.jsx)("div", {
+          className: "ShaderPackPublishNote Warning",
+          children: rU("shaderPackListing:publishNeedsLogin")
+        }), (0, KU.jsx)(hU.b, {
+          busy: jU,
+          disabled: jU || IU,
+          onFiles: UU => {
+            GU(null), uU(UU)
+          }
+        }), JU && (0, KU.jsxs)("div", {
+          className: "ShaderPackPublishSummary",
+          children: [(0, KU.jsx)("div", {
+            className: "ShaderPackPublishPackName",
+            children: JU.pack.manifest.name
+          }), (0, KU.jsxs)("div", {
+            className: "ShaderPackPublishPackSize",
+            children: [rU("shaderPackListing:sizeValue", {
+              kilobytes: String((0, wU.M)(JU.sourceBytes))
+            }), " \xb7", " ", rU("shaderPackListing:filesValue", {
+              files: String(JU.pack.files.length)
+            })]
+          }), (0, KU.jsx)(eU, {
+            picked: JU
+          })]
+        }), !FU && (0, KU.jsxs)(KU.Fragment, {
+          children: [(0, KU.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, KU.jsx)("span", {
+              children: rU("general:name")
+            }), (0, KU.jsx)(ZU.d, {
+              className: "ShaderPackPublishInput",
+              defaultValue: AU,
+              maxLength: RU.B,
+              onValueChange: NU
+            }, YU), JU && WU && (0, KU.jsx)("span", {
+              className: "ShaderPackPublishHint",
+              children: rU("shaderPackListing:nameTooShort", {
+                min: String(RU.E)
+              })
+            })]
+          }), (0, KU.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, KU.jsx)("span", {
+              children: rU("general:description")
+            }), (0, KU.jsx)(ZU.d, {
+              className: "ShaderPackPublishInput ShaderPackPublishDescription",
+              defaultValue: zU,
+              maxLength: RU.q,
+              onValueChange: LU,
+              useTextarea: !0
+            }, YU)]
+          })]
+        }), SU && (0, KU.jsx)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: SU
+        }), (0, KU.jsxs)(MU.l, {
+          className: "ShaderPackPublishButton",
+          disabled: !cU,
+          loading: IU,
+          onClick: () => {
+            !async function() {
+              var UU;
+              if (!JU) return;
+              const {
+                name: oU,
+                description: yU
+              } = null !== FU && void 0 !== FU ? FU : {
+                name: EU,
+                description: zU.trim()
+              }, qU = {
+                packId: null !== (UU = null === FU || void 0 === FU ? void 0 : FU.packId) && void 0 !== UU ? UU : null,
+                name: oU,
+                description: yU,
+                apiVersion: JU.pack.manifest.apiVersion,
+                files: (0, VU.A)(JU.pack.files),
+                keepCircleShadows: !0 === JU.pack.manifest.keepCircleShadows
+              };
+              if ((new TextEncoder).encode(JSON.stringify(qU)).byteLength > 1024 * RU.T) dU(rU("shaderPackListing:publishTooBig", {
+                kilobytes: String(RU.T)
+              }));
+              else {
+                BU(!0), dU(null);
+                try {
+                  lU(await PU.b.publishShaderPack(aU, qU))
+                } catch (DU) {
+                  console.error("Failed to publish the shader pack", DU), dU((0, wU.y)(DU, rU, "shaderPackListing:publishFailed"))
+                } finally {
+                  BU(!1)
+                }
+              }
+            }()
+          },
+          children: [(0, KU.jsx)(kU.c, {
+            name: "upload"
+          }), " ", rU(FU ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+        })]
+      })
+    }
+
+    function eU(UU) {
+      let {
+        picked: oU
+      } = UU;
+      const {
+        t: yU
+      } = (0, pU.J)(), {
+        validation: qU
+      } = oU;
+      return null === qU ? (0, KU.jsx)("div", {
+        className: "ShaderPackPublishNote",
+        children: yU("shaderPackListing:publishUnchecked")
+      }) : qU.ok ? (0, KU.jsxs)(KU.Fragment, {
+        children: [(0, KU.jsxs)("div", {
+          className: "ShaderPackPublishNote Ready",
+          children: [(0, KU.jsx)(kU.c, {
+            name: "circle-check"
+          }), " ", yU("shaderPackListing:publishReady")]
+        }), qU.offInStrict.length > 0 && (0, KU.jsxs)(KU.Fragment, {
+          children: [(0, KU.jsxs)("div", {
+            className: "ShaderPackPublishNote Warning",
+            children: [(0, KU.jsx)(kU.c, {
+              name: "triangle-exclamation"
+            }), " ", yU("shaderPack:offInStrict")]
+          }), (0, KU.jsx)(TU.c, {
+            diagnostics: qU.offInStrict,
+            t: yU
+          })]
+        })]
+      }) : (0, KU.jsxs)(KU.Fragment, {
+        children: [(0, KU.jsxs)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: [(0, KU.jsx)(kU.c, {
+            name: "triangle-exclamation"
+          }), " ", yU("shaderPackListing:publishHasErrors")]
+        }), (0, KU.jsx)(TU.c, {
+          diagnostics: qU.errors,
+          more: qU.moreErrors,
+          t: yU
+        })]
+      })
+    }
+    const lU = "\0";
+
+    function sU() {
+      const {
+        t: UU
+      } = (0, pU.J)(), [oU, yU] = UU("shaderPackListing:bloxdhubHelp", {
+        site: lU
+      }).split(lU);
+      return (0, KU.jsxs)("p", {
+        className: "ShaderPackPublishIntro",
+        children: [oU, (0, KU.jsx)("a", {
+          className: "ShaderPackPublishLink",
+          href: RU.g,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          children: RU.c
+        }), yU]
+      })
+    }
+  },
+  8085: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      default: () => nU
+    });
+    var qU = yU(1870),
+      RU = yU(1799),
+      DU = yU(1440),
+      VU = yU(8089),
+      kU = yU(8066),
+      MU = yU(8055),
+      ZU = yU(1548);
+
+    function nU() {
+      const {
+        t: UU
+      } = (0, DU.J)(), oU = (0, qU.useNavigatePreserveSearch)();
+      return (0, kU.e)(), (0, ZU.jsxs)("div", {
+        className: "ShaderPackPublishPage AnimFadeIn",
+        children: [(0, ZU.jsx)("div", {
+          className: "ShaderPackPublishBack",
+          children: (0, ZU.jsx)(RU.c, {
+            onClick: () => {
+              oU(MU.Q)
+            },
+            children: UU("shaderPackListing:backToPacks")
+          })
+        }), (0, ZU.jsx)("h1", {
+          className: "ShaderPackPublishTitle",
+          children: UU("shaderPackListing:publishTitle")
+        }), (0, ZU.jsx)(VU.ShaderPackPublishForm, {
+          existing: null,
+          onPublished: UU => {
+            oU((0, MU.W)(UU.packId), {
+              replace: !0
+            })
+          }
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

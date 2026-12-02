@@ -1,74 +1,74 @@
-export const id = 85;
-export const ids = [85];
+export const id = 86;
+export const ids = [86];
 export const modules = {
-  38667: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      noteJsEngine: () => Or,
-      noteJsJoin: () => Ir,
-      noteWasmJoin: () => Xr,
-      noteWasmPick: () => Ar,
-      noteWebGpuLoss: () => Mr,
-      startWebGpuLossDebug: () => or
+  39344: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      noteJsEngine: () => LU,
+      noteJsJoin: () => jU,
+      noteWasmJoin: () => SU,
+      noteWasmPick: () => IU,
+      noteWebGpuLoss: () => dU,
+      startWebGpuLossDebug: () => gU
     });
-    var pr = tr(375),
-      sr = tr(26),
-      Kr = tr(4148),
-      Cr = tr(4176),
-      br = tr(693),
-      kr = tr(107),
-      Sr = tr(120),
-      Rr = tr(4153),
-      Nr = tr(50),
-      yr = tr(129),
-      qr = tr(346),
-      Br = tr(359),
-      ar = tr(682),
-      er = tr(4217),
-      Zr = tr(388),
-      vr = tr(384),
-      wr = tr(35851);
-    const xr = 40,
-      jr = 160;
+    var qU = yU(390),
+      RU = yU(21),
+      DU = yU(4434),
+      VU = yU(4470),
+      kU = yU(770),
+      MU = yU(99),
+      ZU = yU(116),
+      nU = yU(4441),
+      TU = yU(38),
+      hU = yU(128),
+      PU = yU(364),
+      pU = yU(376),
+      mU = yU(754),
+      CU = yU(4308),
+      wU = yU(411),
+      KU = yU(406),
+      FU = yU(36350);
+    const eU = 40,
+      lU = 160;
 
-    function gr(rr, Lr) {
-      return `"${(rr.length>Lr?`${rr.slice(0,Lr)}...`:rr).replace(/[^ -~]|["\\]/g,"?")}"`
+    function sU(UU, oU) {
+      return `"${(UU.length>oU?`${UU.slice(0,oU)}...`:UU).replace(/[^ -~]|["\\]/g,"?")}"`
     }
 
-    function cr(rr) {
-      return rr ? "yes" : "no"
+    function rU(UU) {
+      return UU ? "yes" : "no"
     }
 
-    function lr(rr) {
-      var Lr;
-      const tr = rr.storedRenderer;
-      return [`loss holds ${cr(rr.lossHolds)}`, `stops packs ${cr(rr.lossStopsPack)}`, `any loss ${cr(rr.anyLoss)}`, `old intel ${cr(rr.oldIntelDriver)}`, `few wasm memories ${cr(rr.fewWasmMemories)}`, `default off for packs ${cr(rr.defaultOffForPacks)}`, `default off reason ${null!==(Lr=rr.defaultOffReason)&&void 0!==Lr?Lr:"none"}`, `setting ${rr.setting?"on":"off"} (stored ${null===rr.settingStored?"unset":rr.settingStored?"on":"off"})`, `renderer url ${null===rr.urlRenderer?"none":gr(rr.urlRenderer,12)}, stored ${null===tr||void 0===tr?"none":gr(String(tr),12)}`].join(", ")
+    function aU(UU) {
+      var oU;
+      const yU = UU.storedRenderer;
+      return [`loss holds ${rU(UU.lossHolds)}`, `stops packs ${rU(UU.lossStopsPack)}`, `any loss ${rU(UU.anyLoss)}`, `old intel ${rU(UU.oldIntelDriver)}`, `few wasm memories ${rU(UU.fewWasmMemories)}`, `default off for packs ${rU(UU.defaultOffForPacks)}`, `default off reason ${null!==(oU=UU.defaultOffReason)&&void 0!==oU?oU:"none"}`, `setting ${UU.setting?"on":"off"} (stored ${null===UU.settingStored?"unset":UU.settingStored?"on":"off"})`, `renderer url ${null===UU.urlRenderer?"none":sU(UU.urlRenderer,12)}, stored ${null===yU||void 0===yU?"none":sU(String(yU),12)}`].join(", ")
     }
 
-    function fr(rr) {
-      if (null === rr) return "no renderer settled";
+    function OU(UU) {
+      if (null === UU) return "no renderer settled";
       const {
-        requested: Lr,
-        choice: tr,
-        source: pr,
-        fallbackReason: sr
-      } = rr;
-      return `renderer requested ${Lr}, runs ${tr}, from ${pr}${null===sr?"":`, fell back: ${gr(sr,80)}`}`
+        requested: oU,
+        choice: yU,
+        source: qU,
+        fallbackReason: RU
+      } = UU;
+      return `renderer requested ${oU}, runs ${yU}, from ${qU}${null===RU?"":`, fell back: ${sU(RU,80)}`}`
     }
 
-    function ur(rr, Lr) {
-      return rr ? `stopping packs: iOS, ${null!==Lr&&void 0!==Lr?Lr:1} losses in a row within a day` : "stopping packs"
+    function JU(UU, oU) {
+      return UU ? `stopping packs: iOS, ${null!==oU&&void 0!==oU?oU:1} losses in a row within a day` : "stopping packs"
     }
 
-    function Hr(rr) {
-      var Lr, tr, pr;
-      return `pick (wasm): backend ${null!==(Lr=rr.backend)&&void 0!==Lr?Lr:"none"}, webgpu fallback ${null!==(tr=rr.reason)&&void 0!==tr?tr:"none"}, from ${null!==(pr=rr.source)&&void 0!==pr?pr:"none"}, storage pull breaks ${cr(rr.storagePullBreaks)}; packs run ${cr("webgpu"===rr.backend)}, else ${rr.noWebGpu}`
+    function GU(UU) {
+      var oU, yU, qU;
+      return `pick (wasm): backend ${null!==(oU=UU.backend)&&void 0!==oU?oU:"none"}, webgpu fallback ${null!==(yU=UU.reason)&&void 0!==yU?yU:"none"}, from ${null!==(qU=UU.source)&&void 0!==qU?qU:"none"}, storage pull breaks ${rU(UU.storagePullBreaks)}; packs run ${rU("webgpu"===UU.backend)}, else ${UU.noWebGpu}`
     }
 
-    function Er(rr, Lr, tr) {
-      return `pack ${null===rr?"(name not read)":gr(rr,xr)} ${Lr}${null===tr?"":`, ${tr} variants`}`
+    function YU(UU, oU, yU) {
+      return `pack ${null===UU?"(name not read)":sU(UU,eU)} ${oU}${null===yU?"":`, ${yU} variants`}`
     }
-    const Yr = "shaderPack:failedWebGpuOff",
-      Fr = new class {
+    const QU = "shaderPack:failedWebGpuOff",
+      AU = new class {
         constructor() {
           this.joins = 0, this.losses = 0, this.noPackSaid = !1
         }
@@ -76,175 +76,175 @@ export const modules = {
           return this.joins++, this.joins <= 5 ? "detail" : this.joins <= 30 ? "outcome" : 31 === this.joins ? "cap" : "none"
         }
         noPack() {
-          const rr = !this.noPackSaid;
-          return this.noPackSaid = !0, rr
+          const UU = !this.noPackSaid;
+          return this.noPackSaid = !0, UU
         }
         loss() {
           return this.losses++, this.losses <= 10 ? "line" : 11 === this.losses ? "cap" : "none"
         }
       };
-    let ir = null,
-      nr = null,
-      Dr = 0;
+    let HU = null,
+      bU = null,
+      xU = 0;
 
-    function Tr(rr) {
-      (0, er.o)("webgpuloss", rr)
+    function NU(UU) {
+      (0, CU.j)("webgpuloss", UU)
     }
 
-    function Jr() {
+    function zU() {
       return {
-        lossHolds: (0, Br.z)(),
-        lossStopsPack: (0, Br.D)(),
-        anyLoss: (0, Br.m)(),
-        oldIntelDriver: !0 === Nr.h.getItem(yr.Z),
-        fewWasmMemories: (0, qr.e)(),
-        defaultOffForPacks: sr.d.isWebGpuDefaultOff(),
-        defaultOffReason: sr.d.webGpuDefaultOffReason(),
-        settingStored: Nr.h.getItem(pr.cc),
-        setting: sr.d.get("clientEscMenuOptions").useWebGpu,
-        urlRenderer: Sr.currentUrl.getSearchParam(Rr.e),
-        storedRenderer: Nr.h.getItem(Rr.f)
+        lossHolds: (0, pU.H)(),
+        lossStopsPack: (0, pU.P)(),
+        anyLoss: (0, pU.l)(),
+        oldIntelDriver: !0 === TU.k.getItem(hU.$),
+        fewWasmMemories: (0, PU.f)(),
+        defaultOffForPacks: RU.e.isWebGpuDefaultOff(),
+        defaultOffReason: RU.e.webGpuDefaultOffReason(),
+        settingStored: TU.k.getItem(qU.kc),
+        setting: RU.e.get("clientEscMenuOptions").useWebGpu,
+        urlRenderer: ZU.currentUrl.getSearchParam(nU.d),
+        storedRenderer: TU.k.getItem(nU.e)
       }
     }
 
-    function Wr(rr) {
-      return function(rr, Lr, tr) {
-        let pr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === rr || void 0 === rr) return "none";
-        if ("object" !== typeof rr) return `unreadable (${typeof rr})`;
-        const sr = rr,
-          Kr = "number" === typeof sr.at ? sr.at : null,
-          Cr = ["browser " + (Lr ? "this one" : "another"), null === Kr ? "no time" : `set ${((tr-Kr)/Zr.m).toFixed(1)} h ago`, `losses ${"number"===typeof sr.losses?sr.losses:"unset (1)"}${null!==Kr&&tr-Kr<Zr.l?", the last within a day":""}`, `first page ${"hidden"===sr.firstPage||"visible"===sr.firstPage?sr.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof sr.holdStep?sr.holdStep:"unset (1)"}${pr?" (not read on iOS: a kept loss holds its whole life)":""}`];
-        if (void 0 !== sr.reason || void 0 !== sr.message) {
-          const rr = "string" === typeof sr.reason ? gr(sr.reason, vr.e) : "no reason";
-          Cr.push(`cause ${rr} ${!0===sr.causeSent?"reported":"unreported"}`)
+    function vU(UU) {
+      return function(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === UU || void 0 === UU) return "none";
+        if ("object" !== typeof UU) return `unreadable (${typeof UU})`;
+        const RU = UU,
+          DU = "number" === typeof RU.at ? RU.at : null,
+          VU = ["browser " + (oU ? "this one" : "another"), null === DU ? "no time" : `set ${((yU-DU)/wU.o).toFixed(1)} h ago`, `losses ${"number"===typeof RU.losses?RU.losses:"unset (1)"}${null!==DU&&yU-DU<wU.l?", the last within a day":""}`, `first page ${"hidden"===RU.firstPage||"visible"===RU.firstPage?RU.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof RU.holdStep?RU.holdStep:"unset (1)"}${qU?" (not read on iOS: a kept loss holds its whole life)":""}`];
+        if (void 0 !== RU.reason || void 0 !== RU.message) {
+          const UU = "string" === typeof RU.reason ? sU(RU.reason, KU.e) : "no reason";
+          VU.push(`cause ${UU} ${!0===RU.causeSent?"reported":"unreported"}`)
         }
-        return Cr.join(", ")
-      }(rr, function(rr) {
+        return VU.join(", ")
+      }(UU, function(UU) {
         try {
-          return "object" === typeof rr && null !== rr && rr.browser === (0, Br.j)()
+          return "object" === typeof UU && null !== UU && UU.browser === (0, pU.i)()
         } catch {
           return !1
         }
-      }(rr), Date.now(), "ios" === (0, kr.getOperatingSystem)())
+      }(UU), Date.now(), "ios" === (0, MU.getOperatingSystem)())
     }
 
-    function Pr() {
-      const rr = (0, Br.r)().now;
-      return "number" === typeof(null === rr || void 0 === rr ? void 0 : rr.losses) ? rr.losses : null
+    function tU() {
+      const UU = (0, pU.w)().now;
+      return "number" === typeof(null === UU || void 0 === UU ? void 0 : UU.losses) ? UU.losses : null
     }
 
-    function or() {
+    function gU() {
       const {
-        atLoad: rr,
-        now: Lr,
-        unreported: tr
-      } = (0, Br.r)(), pr = JSON.stringify(rr) === JSON.stringify(Lr) ? "eN" : `now ${Wr(Lr)}`;
-      Tr(`load (${br.E?"wasm":"js"}, os ${(0,kr.getOperatingSystem)()}): stored loss ${Wr(rr)}; ${pr}; cause kept apart ${function(rr,Lr){if(null===rr||void 0===rr)return"none";const{reason:tr,at:pr}="object"===typeof rr?rr:{},sr="number"===typeof pr?`
+        atLoad: UU,
+        now: oU,
+        unreported: yU
+      } = (0, pU.w)(), qU = JSON.stringify(UU) === JSON.stringify(oU) ? "TT" : `now ${vU(oU)}`;
+      NU(`load (${kU.L?"wasm":"js"}, os ${(0,MU.getOperatingSystem)()}): stored loss ${vU(UU)}; ${qU}; cause kept apart ${function(UU,oU){if(null===UU||void 0===UU)return"none";const{reason:yU,at:qU}="object"===typeof UU?UU:{},RU="number"===typeof qU?`
         set $ {
-          ((Lr - pr) / Zr.m).toFixed(1)
+          ((oU - qU) / wU.o).toFixed(1)
         }
         h ago`:"no time";return`
         $ {
-          "string" === typeof tr ? gr(tr, vr.e) : "no reason"
+          "string" === typeof yU ? sU(yU, KU.e) : "no reason"
         }, $ {
-          sr
+          RU
         }
-        `}((0,ar.g)(),Date.now())}; unreported ${function(rr,Lr){if(null===rr||void 0===rr||"object"!==typeof rr)return"none";const tr=rr;return Lr.map((rr=>`${rr} ${"number"===typeof tr[rr]?tr[rr]:0}`)).join(", ")}(tr,Br.g)}; webgpu_loss_page ${Br.A}`), Tr(`load: ${lr(Jr())}; pack expected ${(0,Cr.e)(kr.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
+        `}((0,mU.j)(),Date.now())}; unreported ${function(UU,oU){if(null===UU||void 0===UU||"object"!==typeof UU)return"none";const yU=UU;return oU.map((UU=>`${UU} ${"number"===typeof yU[UU]?yU[UU]:0}`)).join(", ")}(yU,pU.g)}; webgpu_loss_page ${pU.L}`), NU(`load: ${aU(zU())}; pack expected ${(0,VU.c)(MU.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
     }
 
-    function Or(rr) {
-      ir = rr, Tr(function(rr, Lr, tr) {
-        const pr = rr.setting ? "the setting is on" : (0, wr.d)(rr.packActive, rr.defaultOffForPacks) ? "the pack forces it" : rr.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
-        return `engine (js): useWebGpu ${cr(rr.useWebGpu)} (${pr}); ${fr(Lr)}; webgpu fallback ${null!==tr&&void 0!==tr?tr:"unset"}`
-      }(rr, (0, Kr.h)(), (0, kr.getWebGpuFallbackReason)()))
+    function LU(UU) {
+      HU = UU, NU(function(UU, oU, yU) {
+        const qU = UU.setting ? "the setting is on" : (0, FU.c)(UU.packActive, UU.defaultOffForPacks) ? "the pack forces it" : UU.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
+        return `engine (js): useWebGpu ${rU(UU.useWebGpu)} (${qU}); ${OU(oU)}; webgpu fallback ${null!==yU&&void 0!==yU?yU:"unset"}`
+      }(UU, (0, DU.f)(), (0, MU.getWebGpuFallbackReason)()))
     }
 
-    function Ar(rr) {
-      nr = rr, Tr(Hr(rr))
+    function IU(UU) {
+      bU = UU, NU(GU(UU))
     }
-    async function dr(rr, Lr, pr, sr) {
-      const Kr = ++Dr,
-        Cr = await async function(rr) {
-          var Lr, pr;
+    async function BU(UU, oU, qU, RU) {
+      const DU = ++xU,
+        VU = await async function(UU) {
+          var oU, qU;
           const [{
-            shaderPackPage: sr,
-            harnessShaderPackMode: Kr
+            shaderPackPage: RU,
+            harnessShaderPackMode: DU
           }, {
-            getShaderPackPolicy: Cr
+            getShaderPackPolicy: VU
           }, {
-            packRunsIn: br
-          }] = await Promise.all([Promise.resolve().then((() => tr(4158))), tr.e(114).then((() => tr(52908))), tr.e(161).then((() => tr(54570)))]), kr = await sr.load();
-          if ("none" === kr.status) return null;
-          const Sr = null !== (Lr = Kr()) && void 0 !== Lr ? Lr : Cr(rr),
-            Rr = "active" === kr.status ? kr.pack.variants : kr.variants,
-            Nr = br(Rr, Sr);
+            packRunsIn: kU
+          }] = await Promise.all([Promise.resolve().then((() => yU(4447))), yU.e(116).then((() => yU(53838))), yU.e(160).then((() => yU(55720)))]), MU = await RU.load();
+          if ("none" === MU.status) return null;
+          const ZU = null !== (oU = DU()) && void 0 !== oU ? oU : VU(UU),
+            nU = "active" === MU.status ? MU.pack.variants : MU.variants,
+            TU = kU(nU, ZU);
           return {
-            text: `${"active"===kr.status?Er(kr.pack.name,"active",Rr.length):Er(null,`blocked (${kr.messageKey})`,null!==(pr=null===Rr||void 0===Rr?void 0:Rr.length)&&void 0!==pr?pr:null)}; game policy ${Sr}, runs in it ${Nr?"yes":"no"}`,
-            runs: Nr
+            text: `${"active"===MU.status?YU(MU.pack.name,"active",nU.length):YU(null,`blocked (${MU.messageKey})`,null!==(qU=null===nU||void 0===nU?void 0:nU.length)&&void 0!==qU?qU:null)}; game policy ${ZU}, runs in it ${TU?"yes":"no"}`,
+            runs: TU
           }
-        }(rr);
-      if (null === Cr) return void(Fr.noPack() && Tr(`join ${Kr}: no shader pack on this page (further joins without one not logged)`));
-      const br = Fr.join();
-      if ("none" === br) return;
-      if ("cap" === br) return void Tr(`join ${Kr}: further joins not logged`);
-      const kr = function(rr) {
-          switch (rr.status) {
+        }(UU);
+      if (null === VU) return void(AU.noPack() && NU(`join ${DU}: no shader pack on this page (further joins without one not logged)`));
+      const kU = AU.join();
+      if ("none" === kU) return;
+      if ("cap" === kU) return void NU(`join ${DU}: further joins not logged`);
+      const MU = function(UU) {
+          switch (UU.status) {
             case "ok":
-              return void 0 === rr.couldntRun ? "joined" : `joined without the pack: ${rr.couldntRun}`;
-            case "Dr":
-              return "Dr";
+              return void 0 === UU.couldntRun ? "joined" : `joined without the pack: ${UU.couldntRun}`;
+            case "MD":
+              return "MD";
             case "failed":
-              return `failed: ${rr.messageKey}`
+              return `failed: ${UU.messageKey}`
           }
-        }(Lr),
-        Sr = ("ok" === Lr.status ? Lr.couldntRun : "failed" === Lr.status ? Lr.messageKey : void 0) === Yr ? `; cause: ${sr()}` : "";
-      "outcome" !== br ? (Tr(`join ${Kr}: ${Cr.text}`), Cr.runs && (Tr(`join ${Kr}: needs WebGPU; ${pr()}`), Tr(`join ${Kr}: ${lr(Jr())}`)), Tr(`join ${Kr}: ${kr}${Sr}`)) : Tr(`join ${Kr}: ${kr}${Sr}`)
+        }(oU),
+        ZU = ("ok" === oU.status ? oU.couldntRun : "failed" === oU.status ? oU.messageKey : void 0) === QU ? `; cause: ${RU()}` : "";
+      "outcome" !== kU ? (NU(`join ${DU}: ${VU.text}`), VU.runs && (NU(`join ${DU}: needs WebGPU; ${qU()}`), NU(`join ${DU}: ${aU(zU())}`)), NU(`join ${DU}: ${MU}${ZU}`)) : NU(`join ${DU}: ${MU}${ZU}`)
     }
 
-    function Ir(rr, Lr, tr) {
-      var pr;
-      const sr = null !== (pr = null === Lr || void 0 === Lr ? void 0 : Lr.isRunning()) && void 0 !== pr && pr;
-      return dr(rr, tr, (() => `Lite runtime ${null===Lr?"no":"yes, running "+(sr?"yes":"no")}; ${fr((0,Kr.h)())}`), (() => function(rr, Lr, tr, pr) {
-        if (null === rr) return "engine choice not seen";
-        if (!rr.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (Lr.lossStopsPack ? "" : " (one that doesn't stop packs)");
-        if ((0, wr.d)(rr.packActive, rr.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
-        if (!Lr.lossStopsPack) return (Lr.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
-        return `a loss ${ur(tr,pr)}`
-      }(ir, Jr(), "ios" === (0, kr.getOperatingSystem)(), Pr())))
+    function jU(UU, oU, yU) {
+      var qU;
+      const RU = null !== (qU = null === oU || void 0 === oU ? void 0 : oU.isRunning()) && void 0 !== qU && qU;
+      return BU(UU, yU, (() => `Lite runtime ${null===oU?"no":"yes, running "+(RU?"yes":"no")}; ${OU((0,DU.f)())}`), (() => function(UU, oU, yU, qU) {
+        if (null === UU) return "engine choice not seen";
+        if (!UU.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (oU.lossStopsPack ? "" : " (one that doesn't stop packs)");
+        if ((0, FU.c)(UU.packActive, UU.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
+        if (!oU.lossStopsPack) return (oU.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
+        return `a loss ${JU(yU,qU)}`
+      }(HU, zU(), "ios" === (0, MU.getOperatingSystem)(), tU())))
     }
 
-    function Xr(rr, Lr, tr) {
-      return dr(rr, null !== Lr ? {
+    function SU(UU, oU, yU) {
+      return BU(UU, null !== oU ? {
         status: "failed",
-        messageKey: Lr
+        messageKey: oU
       } : {
         status: "ok",
-        couldntRun: null !== tr && void 0 !== tr ? tr : void 0
-      }, (() => null === nr ? "pick not seen" : Hr(nr)), (() => function(rr, Lr, tr, pr) {
-        var sr, Kr, Cr, br;
-        return null === rr ? "pick not seen" : "off_after_loss" === rr.reason ? `off after a loss, ${"pack"===rr.source?ur(tr,pr):`from ${null!==(br=rr.source)&&void 0!==br?br:"none"}`}` : "not_requested" === rr.reason ? `not requested, from ${null!==(Cr=rr.source)&&void 0!==Cr?Cr:"none"} (setting ${Lr.setting?"on":"off"})` : `${null!==(sr=rr.reason)&&void 0!==sr?sr:"none"}, from ${null!==(Kr=rr.source)&&void 0!==Kr?Kr:"none"}`
-      }(nr, Jr(), "ios" === (0, kr.getOperatingSystem)(), Pr())))
+        couldntRun: null !== yU && void 0 !== yU ? yU : void 0
+      }, (() => null === bU ? "pick not seen" : GU(bU)), (() => function(UU, oU, yU, qU) {
+        var RU, DU, VU, kU;
+        return null === UU ? "pick not seen" : "off_after_loss" === UU.reason ? `off after a loss, ${"pack"===UU.source?JU(yU,qU):`from ${null!==(kU=UU.source)&&void 0!==kU?kU:"none"}`}` : "not_requested" === UU.reason ? `not requested, from ${null!==(VU=UU.source)&&void 0!==VU?VU:"none"} (setting ${oU.setting?"on":"off"})` : `${null!==(RU=UU.reason)&&void 0!==RU?RU:"none"}, from ${null!==(DU=UU.source)&&void 0!==DU?DU:"none"}`
+      }(bU, zU(), "ios" === (0, MU.getOperatingSystem)(), tU())))
     }
 
-    function Mr(rr, Lr, tr) {
-      const pr = Fr.loss();
-      if ("none" === pr) return;
-      if ("cap" === pr) return void Tr("further losses not logged");
-      const sr = Jr();
-      Tr(function(rr, Lr, tr, pr) {
-        return `loss (${rr}): ${Lr}${null===tr?"":` ${gr(tr,jr)}`}; ${pr}`
-      }(rr, Lr, tr, `stored ${Wr((0,Br.r)().now)}; holds ${sr.lossHolds?"yes":"no"}, stops packs ${sr.lossStopsPack?"yes":"no"}`))
+    function dU(UU, oU, yU) {
+      const qU = AU.loss();
+      if ("none" === qU) return;
+      if ("cap" === qU) return void NU("further losses not logged");
+      const RU = zU();
+      NU(function(UU, oU, yU, qU) {
+        return `loss (${UU}): ${oU}${null===yU?"":` ${sU(yU,lU)}`}; ${qU}`
+      }(UU, oU, yU, `stored ${vU((0,pU.w)().now)}; holds ${RU.lossHolds?"yes":"no"}, stops packs ${RU.lossStopsPack?"yes":"no"}`))
     }
   },
-  35851: (rr, Lr, tr) => {
-    function pr(rr, Lr) {
-      return rr && !Lr
+  36350: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      return UU && !oU
     }
-    tr.d(Lr, {
-      d: () => pr
+    yU.d(oU, {
+      c: () => qU
     })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

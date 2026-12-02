@@ -1,449 +1,742 @@
 export const id = 237;
 export const ids = [237];
 export const modules = {
-  36005: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Jr
+  39211: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      isMoreOptionsInFooter: () => dU,
+      showOnboardingPopup: () => uU
     });
-    var pr = tr(72),
-      sr = tr(646),
-      Kr = tr(3215),
-      Cr = tr(4467),
-      br = tr(107),
-      kr = tr(1317),
-      Sr = tr(4527),
-      Rr = tr(4530),
-      Nr = tr(1678),
-      yr = tr(3966),
-      qr = tr(144),
-      Br = tr(1583),
-      ar = tr(1548),
-      er = tr(1423);
+    var qU = yU(68),
+      RU = yU(1440),
+      DU = yU(1687),
+      VU = yU(2630),
+      kU = yU(1799),
+      MU = yU(926),
+      ZU = yU(5608),
+      nU = yU(1913),
+      TU = yU(411),
+      hU = yU(1909),
+      PU = yU(3444),
+      pU = yU(1350),
+      mU = yU.n(pU),
+      CU = yU(1377),
+      wU = yU(36534),
+      KU = yU(3673),
+      FU = yU(2695),
+      eU = yU(1369),
+      lU = yU(1721),
+      sU = yU(1548);
+    const rU = "OnboardingMorePanel";
 
-    function Zr() {
-      const {
-        t: rr
-      } = (0, kr.z)();
-      return (0, er.jsx)("div", {
-        className: "SmallTextBold",
-        children: rr("payments:legalDocumentLoadFailed")
-      })
-    }
-    const vr = (0, pr.lazy)((() => (0, yr.b)(Promise.all([tr.e(141), tr.e(727)]).then((() => tr(7791))), (rr => rr.default), Zr))),
-      wr = (0, pr.lazy)((() => (0, yr.b)(tr.e(144).then((() => tr(7806))), (rr => rr.default), Zr))),
-      xr = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
-
-    function jr(rr, Lr) {
-      rr.preventDefault(), Br.NotificationProvider.showCustomPopup({
-        body: (0, er.jsx)("div", {
-          className: "AppLegalDocument",
-          children: (0, er.jsx)(pr.Suspense, {
-            fallback: (0, er.jsx)(ar.e, {}),
-            children: (0, er.jsx)(Lr, {})
-          })
-        }),
-        middleScreenPopupClassName: "AppLegalDocumentPopup",
-        unlockPointerKey: "appLegalDocument"
-      })
-    }
-
-    function gr(rr) {
+    function aU(UU) {
       let {
-        price: Lr,
-        perks: tr
-      } = rr;
+        open: oU,
+        onToggle: yU
+      } = UU;
       const {
-        t: pr
-      } = (0, kr.z)();
-      return (0, er.jsxs)("div", {
-        className: "StoreSubscriptionTerms",
-        children: [tr, (0, er.jsx)("div", {
-          className: "SmallTextLight",
-          children: pr("payments:subscriptionRenewsMonthly", {
-            price: Lr
-          })
-        }), (0, er.jsxs)("div", {
-          className: "StoreSubscriptionTermsLinks SmallTextLight",
-          children: ["mobileIos" === qr.siteUsed && (0, er.jsx)("a", {
-            href: xr,
-            target: "_blank",
-            rel: "noreferrer",
-            children: pr("payments:appleTermsOfUse")
-          }), "mobileIos" !== qr.siteUsed && (0, er.jsx)("a", {
-            href: "/terms-of-service",
-            onClick: rr => {
-              jr(rr, wr)
-            },
-            children: pr("homePage:termsOfService")
-          }), (0, er.jsx)("a", {
-            href: "/privacy-policy",
-            onClick: rr => {
-              jr(rr, vr)
-            },
-            children: pr("homePage:privacyPolicy")
+        t: qU
+      } = (0, RU.J)();
+      return (0, sU.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": oU,
+        "aria-controls": oU ? rU : void 0,
+        onClick: () => {
+          oU || (0, ZU.h)("more"), yU()
+        },
+        children: [qU("homePage:onboardingMoreOptions"), (0, sU.jsx)(lU.c, {
+          name: oU ? "caret-up" : "caret-down"
+        })]
+      })
+    }
+    const OU = Object.entries(nU.c).filter((UU => {
+      let [, oU] = UU;
+      return "default" === oU.cosmeticPack
+    }));
+
+    function JU(UU) {
+      return hU.b.default.colourGroups[UU].colours.map(((UU, oU) => {
+        let {
+          rbg: yU,
+          order: qU
+        } = UU;
+        return {
+          rbg: yU,
+          order: qU,
+          index: oU
+        }
+      })).sort(((UU, oU) => UU.order - oU.order))
+    }
+    const GU = JU("eyes"),
+      YU = JU("skin");
+
+    function QU(UU, oU) {
+      var yU;
+      if (void 0 === oU || "default" !== (null === (yU = (0, PU.o)(UU, oU)) || void 0 === yU ? void 0 : yU.cosmeticPack)) return null;
+      const qU = (0, PU.k)(oU);
+      return qU && [qU[0], Number(qU[1])]
+    }
+
+    function AU(UU, oU, yU) {
+      return `${UU}_${oU}_${yU}`
+    }
+
+    function HU(UU) {
+      let {
+        label: oU,
+        colours: yU,
+        picked: qU,
+        onPick: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, RU.J)();
+      return (0, sU.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, sU.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: oU
+        }), (0, sU.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": oU,
+          children: yU.map(((UU, oU) => {
+            let {
+              rbg: yU,
+              index: RU
+            } = UU;
+            return (0, sU.jsx)("button", {
+              type: "button",
+              className: mU()("OnboardingSwatch", {
+                OnboardingSwatchSelected: RU === qU
+              }),
+              style: {
+                backgroundColor: `rgb(${yU.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": RU === qU,
+              "aria-label": VU("homePage:onboardingColour", {
+                number: oU + 1
+              }),
+              onClick: () => {
+                DU(RU)
+              }
+            }, RU)
+          }))
+        })]
+      })
+    }
+
+    function bU(UU) {
+      let {
+        moreOptions: oU,
+        onToggleMoreOptions: yU,
+        moreOptionsBelowPresets: DU
+      } = UU;
+      const {
+        t: VU
+      } = (0, RU.J)(), {
+        userContext: kU,
+        isUserContextUpdating: MU
+      } = (0, eU.c)(), [, nU] = (0, qU.useReducer)((UU => UU + 1), 0), hU = (0, qU.useRef)({}), PU = (0, qU.useRef)(null), pU = (0, qU.useRef)({}), lU = (0, FU.e)(), JU = {
+        ...kU.getPlayerCosmetics(),
+        ...PU.current
+      }, bU = (0, qU.useRef)(null);
+      (0, qU.useEffect)((() => {
+        var UU;
+        oU && (null === (UU = bU.current) || void 0 === UU || UU.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [oU]);
+      const xU = (UU, oU) => {
+          (0, wU.e)(UU, Object.entries(oU)), lU.current ? nU() : UU.publishUpdateIfCurrent()
+        },
+        NU = function(UU) {
+          let {
+            isDefault: oU = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const yU = {
+            ...!MU && kU.isLoggedIn() ? pU.current : PU.current,
+            ...UU
+          };
+          if (!MU) return PU.current = null, pU.current = {}, void xU(kU, yU);
+          PU.current = yU, oU || (pU.current = {
+            ...pU.current,
+            ...UU
+          }), nU(), CU.userContextManager.getCurrentUserContext().then((UU => {
+            if (PU.current !== yU) return;
+            PU.current = null;
+            const oU = pU.current;
+            pU.current = {};
+            const qU = UU.isLoggedIn() ? oU : yU;
+            0 !== Object.keys(qU).length ? xU(UU, qU) : lU.current && nU()
+          })).catch((UU => {
+            console.warn("Couldn't put on the onboarding look held for the account", UU), PU.current === yU && (PU.current = null, pU.current = {}, lU.current && nU())
+          }))
+        },
+        zU = (0, qU.useRef)(!1);
+      (0, qU.useEffect)((() => {
+        zU.current || (zU.current = !0, !MU && kU.isLoggedIn() || NU((0, TU.Mc)(OU)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, qU.useEffect)((() => () => {
+        kU.publishUpdateIfCurrent()
+      }), [kU]);
+      const vU = QU("eyes", JU.eyes),
+        tU = QU("skin", JU.skin);
+      return (0, sU.jsxs)(sU.Fragment, {
+        children: [(0, sU.jsx)("div", {
+          className: "OnboardingPresets",
+          children: OU.map(((UU, oU) => {
+            let [yU, {
+              cosmetics: qU
+            }] = UU;
+            const RU = function(UU, oU) {
+              return Object.entries(oU).every((oU => {
+                let [yU, qU] = oU;
+                return "skin" === yU || ("eyes" === yU ? (null === (RU = QU("eyes", UU.eyes)) || void 0 === RU ? void 0 : RU[0]) === (null === (DU = QU("eyes", qU)) || void 0 === DU ? void 0 : DU[0]) : UU[yU] === qU);
+                var RU, DU
+              }))
+            }(JU, qU);
+            return (0, sU.jsx)("button", {
+              type: "button",
+              className: mU()("OnboardingPreset", {
+                OnboardingPresetSelected: RU
+              }),
+              "aria-label": VU("homePage:onboardingPreset", {
+                number: oU + 1
+              }),
+              "aria-pressed": RU,
+              onClick: () => {
+                (0, ZU.h)(`preset.${yU}`);
+                const {
+                  eyes: UU,
+                  skin: oU
+                } = hU.current;
+                NU({
+                  ...qU,
+                  ...void 0 !== UU && {
+                    eyes: AU("eyes", QU("eyes", qU.eyes)[0], UU)
+                  },
+                  ...void 0 !== oU && {
+                    skin: AU("skin", "0", oU)
+                  }
+                })
+              },
+              children: (0, sU.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${yU}_preview.png)`
+                }
+              })
+            }, yU)
+          }))
+        }), DU && (0, sU.jsx)(aU, {
+          open: oU,
+          onToggle: yU
+        }), oU && (0, sU.jsxs)("div", {
+          ref: bU,
+          id: rU,
+          className: "OnboardingMore",
+          children: [(0, sU.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, sU.jsx)(KU.b, {
+              cosmetics: JU
+            })
+          }), (0, sU.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, sU.jsx)(HU, {
+              label: VU("homePage:onboardingEyeColour"),
+              colours: GU,
+              picked: null === vU || void 0 === vU ? void 0 : vU[1],
+              onPick: UU => {
+                var oU;
+                (0, ZU.h)("eyes"), hU.current.eyes = UU, NU({
+                  eyes: AU("eyes", null !== (oU = null === vU || void 0 === vU ? void 0 : vU[0]) && void 0 !== oU ? oU : "0", UU)
+                })
+              }
+            }), (0, sU.jsx)(HU, {
+              label: VU("homePage:onboardingSkinColour"),
+              colours: YU,
+              picked: null === tU || void 0 === tU ? void 0 : tU[1],
+              onPick: UU => {
+                (0, ZU.h)("skin"), hU.current.skin = UU, NU({
+                  skin: AU("skin", "0", UU)
+                })
+              }
+            })]
           })]
         })]
       })
     }
-    var cr = tr(7820),
-      lr = tr(3323);
+    var xU = yU(305),
+      NU = yU(99),
+      zU = yU(2616);
 
-    function fr(rr) {
-      return null === rr.displayPrice ? rr.price : null
-    }
-    var ur = tr(4600),
-      Hr = tr(3489),
-      Er = tr(4604),
-      Yr = tr(4496),
-      Fr = tr(4472),
-      ir = tr(1244),
-      nr = tr(5079),
-      Dr = tr(1239);
-
-    function Tr(rr) {
+    function vU(UU) {
+      let {
+        disabled: oU,
+        loading: yU,
+        onPress: qU,
+        withIcon: DU
+      } = UU;
       const {
-        userContext: Lr
-      } = (0, Dr.b)(), {
-        purchaseUnderWay: tr,
-        notice: sr,
-        subscribe: br,
-        subscriptionsRecordedLater: kr
-      } = (0, Yr.e)(), [Sr, Rr] = (0, pr.useState)(null), [Nr, yr] = (0, pr.useState)(0), qr = (0, nr.d)(), Br = Lr !== ir.NULL_USER_CONTEXT, ar = Br && (Lr.mayBuy() || (0, Kr.guestsMayBuy)()), er = null !== Sr && Sr.loadedFor === Lr ? Sr.offer : null, Zr = null === sr || void 0 === sr ? void 0 : sr.pendingIntentId;
-      return (0, pr.useEffect)((() => {
-        if (!Br) return;
-        let tr = !1;
-        return async function(rr, Lr) {
-          const {
-            offering: tr
-          } = await (0, Fr.getBillingClient)().getOfferings(rr), pr = null === tr || void 0 === tr ? void 0 : tr.packages.find(Cr.isPricedPackage);
-          return void 0 === pr ? {
-            kind: "unavailable"
-          } : Lr ? {
-            kind: "loaded",
-            pkg: pr,
-            preview: await (0, Er.g)(pr.productId)
-          } : {
-            kind: "loaded",
-            pkg: pr,
-            preview: {
-              kind: "none"
+        t: VU
+      } = (0, RU.J)();
+      return (0, sU.jsxs)(kU.e, {
+        className: "OnboardingSignInButton",
+        disabled: oU,
+        loading: yU,
+        onClick: qU,
+        children: [DU && (0, sU.jsx)(lU.c, {
+          name: "user"
+        }), VU("appPrompts:signInAction")]
+      })
+    }
+
+    function tU(UU) {
+      const {
+        t: oU
+      } = (0, RU.J)();
+      return (0, sU.jsxs)("div", {
+        className: "OnboardingSignIn",
+        children: [(0, sU.jsx)(lU.c, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, sU.jsxs)("div", {
+          className: "OnboardingSignInText",
+          children: [(0, sU.jsx)("span", {
+            children: oU("appPrompts:signInTitle")
+          }), (0, sU.jsx)("span", {
+            className: "OnboardingSignInOptional",
+            children: oU("appPrompts:optional")
+          })]
+        }), (0, sU.jsx)(vU, {
+          ...UU,
+          withIcon: !1
+        })]
+      })
+    }
+    var gU = yU(1521),
+      LU = yU(21),
+      IU = yU(36316),
+      BU = yU(1812),
+      jU = yU(2028);
+
+    function SU(UU) {
+      const {
+        t: oU
+      } = (0, RU.J)(), {
+        userContext: yU,
+        isUserContextUpdating: DU
+      } = (0, eU.c)(), VU = DU ? null : yU.getPlayerName(), MU = (0, qU.useRef)(null), [nU, TU] = (0, qU.useState)((() => null === VU ? (0, gU.i)() : null)), [hU, PU] = (0, qU.useState)(null), [pU, mU] = (0, qU.useState)(!1), CU = (0, qU.useRef)("TT"), wU = (0, FU.e)(), KU = (0, qU.useRef)(null !== nU), rU = (0, qU.useRef)(!1), aU = (0, qU.useRef)(null), OU = null !== nU && void 0 !== nU ? nU : VU, JU = (0, qU.useRef)(null), GU = UU => {
+        MU.current && (MU.current.value = UU), TU(UU)
+      }, YU = (0, qU.useRef)(!1);
+      (0, qU.useEffect)((() => {
+        var UU, oU;
+        !pU && YU.current && (YU.current = !1, null === (UU = MU.current) || void 0 === UU || UU.focus(), null === (oU = MU.current) || void 0 === oU || oU.select())
+      }), [pU]);
+      const QU = (0, qU.useRef)(null);
+      (0, qU.useEffect)((() => {
+        var UU;
+        null !== hU && (null === (UU = QU.current) || void 0 === UU || UU.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [hU]);
+      const AU = (UU, oU) => {
+        const yU = document.activeElement === MU.current || YU.current;
+        mU(!0), PU(null), UU.then((UU => {
+          wU.current && (mU(!1), YU.current = yU, oU(UU))
+        }))
+      };
+      (0, qU.useEffect)((() => {
+        var UU, oU;
+        LU.e.get("isTouchScreen") || (null === (UU = MU.current) || void 0 === UU || UU.focus(), null === (oU = MU.current) || void 0 === oU || oU.select())
+      }), []);
+      const HU = () => {
+          (0, ZU.j)(CU.current), UU()
+        },
+        bU = (UU, oU) => {
+          var yU, qU;
+          if (aU.current === UU) return CU.current = null !== (yU = null === (qU = JU.current) || void 0 === qU ? void 0 : qU.outcome) && void 0 !== yU ? yU : "TT", void HU();
+          aU.current = UU, PU(oU)
+        },
+        xU = UU => "refused" === UU.outcome ? UU.message : oU((0, IU.e)(UU.failure)),
+        NU = UU => !(UU.length >= gU.l) && (PU({
+          kind: "error",
+          message: oU("homePage:changeNameMinLengthError", {
+            length: gU.l
+          })
+        }), !0),
+        zU = UU => {
+          var qU, RU, DU;
+          UU.toLowerCase() !== (null === (qU = null !== (RU = null === (DU = JU.current) || void 0 === DU ? void 0 : DU.name) && void 0 !== RU ? RU : VU) || void 0 === qU ? void 0 : qU.toLowerCase()) ? NU(UU) || AU((0, IU.b)(yU, UU), (yU => {
+            "taken" !== yU.outcome ? "refused" !== yU.outcome && "failed" !== yU.outcome ? yU.name !== UU ? (CU.current = "suffixed", JU.current = {
+              name: yU.name,
+              outcome: CU.current
+            }, GU(yU.name), PU({
+              kind: "suffixed",
+              taken: UU,
+              name: yU.name
+            })) : HU() : bU(UU, {
+              kind: "error",
+              message: xU(yU)
+            }) : bU(UU, {
+              kind: "error",
+              message: oU("homePage:onboardingNameAllTaken")
+            })
+          })) : HU()
+        };
+      (0, qU.useEffect)((() => {
+        if (!pU || null !== VU || !rU.current) return;
+        const UU = setTimeout((() => {
+          rU.current = !1, mU(!1), bU(OU, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(UU)
+        }
+      }), [pU, VU]), (0, qU.useEffect)((() => {
+        if (null === VU) return;
+        const UU = KU.current && "TT" === CU.current && yU.isLoggedIn();
+        KU.current = !1, aU.current = null, "noAccount" === (null === hU || void 0 === hU ? void 0 : hU.kind) && PU(null), UU && GU(VU), rU.current && (rU.current = !1, mU(!1), zU(UU ? VU : OU))
+      }), [VU]);
+      const vU = "error" === (null === hU || void 0 === hU ? void 0 : hU.kind) ? hU.message : "noAccount" === (null === hU || void 0 === hU ? void 0 : hU.kind) ? oU("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, sU.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: QU,
+          children: [(0, sU.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: oU("general:name")
+          }), null === OU && (0, sU.jsx)(BU.b, {}), null !== OU && (0, sU.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, sU.jsx)(jU.d, {
+              className: "OnboardingNameInput",
+              ariaLabel: oU("general:name"),
+              maxLength: gU.k,
+              defaultValue: OU,
+              domRef: MU,
+              forcedText: pU ? OU : null,
+              onEnter: () => {
+                var UU;
+                null === (UU = MU.current) || void 0 === UU || UU.blur()
+              },
+              onValueChange: UU => {
+                const yU = (0, gU.q)(UU);
+                yU !== UU && MU.current && (MU.current.value = yU), PU(yU !== UU ? {
+                  kind: "error",
+                  message: oU("homePage:nameCharacters")
+                } : null), yU !== OU && (CU.current = "changed"), TU(yU)
+              }
+            }), (0, sU.jsx)(kU.e, {
+              className: "OnboardingRandomName",
+              ariaLabel: oU("homePage:onboardingRandomName"),
+              disabled: pU,
+              onClick: () => {
+                (() => {
+                  if (PU(null), null === VU || yU.isLoggedIn()) return GU((0, gU.i)()), void(CU.current = "rolled");
+                  AU((0, IU.k)(yU), (UU => {
+                    var oU, qU;
+                    if ("refused" === UU.outcome || "failed" === UU.outcome) return GU(yU.getPlayerName()), CU.current = null !== (oU = null === (qU = JU.current) || void 0 === qU ? void 0 : qU.outcome) && void 0 !== oU ? oU : "TT", void PU({
+                      kind: "error",
+                      message: xU(UU)
+                    });
+                    CU.current = "rolled", JU.current = {
+                      name: UU.name,
+                      outcome: "rolled"
+                    }, GU(UU.name)
+                  }))
+                })()
+              },
+              children: (0, sU.jsx)(lU.c, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === hU || void 0 === hU ? void 0 : hU.kind) && (0, sU.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: oU("homePage:onboardingNameSuffixed", {
+              taken: hU.taken,
+              name: hU.name
+            })
+          }), null !== vU && (0, sU.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: vU
+          })]
+        }),
+        submit: () => {
+          if (!pU && null !== OU) {
+            if (null === VU) {
+              if (NU(OU)) return;
+              return YU.current = document.activeElement === MU.current, rU.current = !0, mU(!0), void PU(null)
             }
+            zU(OU)
           }
-        }(rr, ar).catch((Lr => (console.error(`Billing: loading the ${rr} subscription or its preview failed:`, Lr), {
-          kind: "loadFailed"
-        }))).then((rr => {
-          tr || Rr((tr => "loadFailed" === rr.kind && (null === tr || void 0 === tr ? void 0 : tr.loadedFor) === Lr ? tr : {
-            loadedFor: Lr,
-            offer: rr
-          }))
-        })), () => {
-          tr = !0
-        }
-      }), [rr, Lr, Br, ar, Nr, kr]), {
-        offer: er,
-        purchaseUnderWay: tr,
-        notice: sr,
-        pendingIntentId: Zr,
-        mountedRef: qr,
-        checkOut: async function(rr) {
-          const tr = await br(rr);
-          qr.current && ("unknownPackage" === tr.kind && Rr({
-            loadedFor: Lr,
-            offer: {
-              kind: "unavailable"
-            }
-          }), yr((rr => rr + 1)))
-        }
+        },
+        busy: pU,
+        ready: null !== OU
       }
     }
 
-    function Jr(rr) {
-      let {
-        onOfferedChange: Lr,
-        labelKey: tr,
-        gold: pr
-      } = rr;
-      return (0, Kr.usePurchasesAllowed)() && (0, Kr.subscriptionsSold)() ? (0, er.jsx)(Wr, {
-        onOfferedChange: Lr,
-        labelKey: tr,
-        gold: pr
-      }) : null
+    function dU(UU) {
+      return UU < 500
     }
 
-    function Wr(rr) {
-      let {
-        onOfferedChange: Lr,
-        labelKey: tr = "payments:subscribeContinue",
-        gold: Kr = !1
-      } = rr;
-      const {
-        t: yr
-      } = (0, kr.z)(), qr = Kr ? Nr.j : Nr.r, {
-        offer: Br,
-        purchaseUnderWay: ar,
-        notice: Zr,
-        pendingIntentId: vr,
-        mountedRef: wr,
-        checkOut: xr
-      } = Tr((0, Hr.l)(sr.f.id).placementId), [jr, Er] = (0, pr.useState)(!1), {
-        bundles: Yr
-      } = (0, Cr.useBillingOfferings)("gemShop"), Fr = null === Br || "loaded" === Br.kind && "refused" !== Br.preview.kind;
-      if ((0, pr.useEffect)((() => {
-          Lr(Fr)
-        }), [Fr]), null === Br || "unavailable" === Br.kind) return null;
-      if ("loadFailed" === Br.kind) return (0, er.jsx)(Rr.e, {
-        notice: {
-          kind: "error",
-          key: "payments:subscriptionLoadFailed"
+    function uU() {
+      const UU = {
+          finished: !1,
+          signIn: !1
         },
-        className: "StoreSubscribe SmallTextBold"
-      });
-      const {
-        pkg: ir,
-        preview: nr
-      } = Br;
-      if ("refused" === nr.kind) return (0, er.jsx)(Rr.e, {
-        notice: {
-          kind: "error",
-          key: "payments:subscribeRefusedGemRank",
-          values: {
-            date: new Date(nr.until).toLocaleDateString()
-          }
-        },
-        className: "StoreSubscribe SmallTextBold"
-      });
-      const Dr = (0, Sr.h)(ir),
-        Jr = function(rr, Lr) {
-          const tr = null === Lr || void 0 === Lr ? void 0 : Lr.find((rr => rr.sku === lr.m[0].sku));
-          if (!tr) return 0;
-          const pr = fr(rr),
-            Kr = fr(tr.package);
-          if (!pr || !Kr || pr.currency !== Kr.currency) return 0;
-          const Cr = sr.f.premiumCurrencyPrice * Kr.amount / tr.amount;
-          return Math.max(0, Math.floor(100 * (1 - pr.amount / Cr) + 1e-9))
-        }(ir, Yr);
-      return (0, er.jsxs)("div", {
-        className: "StoreSubscribe",
-        onClick: rr => {
-          rr.stopPropagation()
-        },
-        children: [(0, er.jsx)(Rr.e, {
-          notice: Zr,
-          className: "SmallTextBold"
-        }), (0, er.jsxs)("div", {
-          className: "StoreCta StoreSubscribeCta",
-          children: [(0, er.jsx)(qr, {
-            className: "StoreSubscribeButton",
-            isShiny: Kr,
-            onClick: () => {
-              !async function(rr, Lr) {
-                if ("refund" === Lr.kind) {
-                  Er(!0);
-                  const rr = await (0, ur.b)(Lr, null);
-                  if (!wr.current) return;
-                  if (Er(!1), !rr) return
-                }
-                await xr(rr)
-              }(ir, nr)
-            },
-            disabled: void 0 !== vr,
-            loading: ar || jr,
-            analyticsClick: {
-              id: "store.buy",
-              value: "subscription"
-            },
-            children: (0, er.jsx)("span", {
-              className: "StoreCtaLabel",
-              children: yr(tr, {
-                price: Dr
-              })
-            })
-          }), Jr > 0 && (0, er.jsx)("span", {
-            className: "StoreSubscribeSave",
-            children: yr("payments:subscribeSave", {
-              percent: Jr
-            })
-          })]
-        }), (0, br.isMobileApp)() && (0, er.jsx)(gr, {
-          price: Dr,
-          perks: (0, er.jsx)(cr.g, {})
-        })]
-      })
-    }
-  },
-  54790: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      openRankBenefitPopup: () => Jr
-    });
-    var pr = tr(1218),
-      sr = tr.n(pr),
-      Kr = tr(72),
-      Cr = tr(3493),
-      br = tr(4523),
-      kr = tr(646),
-      Sr = tr(1789),
-      Rr = tr(1703),
-      Nr = tr(1711),
-      yr = tr(3215),
-      qr = tr(4513),
-      Br = tr(1429),
-      ar = tr(1995),
-      er = tr(1317),
-      Zr = tr(1583),
-      vr = tr(3907),
-      wr = tr(1589),
-      xr = tr(4456),
-      jr = tr(3592),
-      gr = tr(1678),
-      cr = tr(1239),
-      lr = tr(36005),
-      fr = tr(35958),
-      ur = tr(2369),
-      Hr = tr(3227),
-      Er = tr(4610),
-      Yr = tr(1423);
-    let Fr = !1;
-    const ir = 4,
-      nr = "rankBenefitBuy";
-    let Dr = !1;
-
-    function Tr(rr) {
-      var Lr, tr;
-      let {
-        popup: pr,
-        closePopup: Fr
-      } = rr;
-      const {
-        t: Tr
-      } = (0, er.z)(), {
-        userContext: Jr
-      } = (0, cr.b)(), Wr = (0, fr.h)(), Pr = Jr.getPlayerRanks().includes(kr.f.rank), or = (0, Kr.useRef)(Pr), [Or, Ar] = (0, Kr.useState)(yr.subscriptionsSold), dr = Wr && (0, yr.subscriptionsSold)() && Or, Ir = null !== (Lr = pr.noteKey) && void 0 !== Lr ? Lr : Wr ? function(rr) {
-        return "homes" !== rr.benefit ? null : "rankBenefit:homeLockedTitle" === rr.titleKey ? "rankBenefit:homeLockedHint" : rr.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(pr) : null, Xr = Wr && (0, Sr.i)(kr.f.id, Date.now()), Mr = Wr ? dr || !Xr ? "cancel" : "content" : "confirm";
-      return (0, Kr.useEffect)((() => {
-        Pr && !or.current && Fr(), or.current = Pr
-      }), [Pr, Fr]), (0, Yr.jsxs)(wr.e, {
-        className: "RankBenefitPopup",
-        title: pr.titleKey,
-        subtitle: Wr ? pr.textKey : null !== (tr = pr.textKeyNoPurchase) && void 0 !== tr ? tr : pr.textKey,
-        textOpts: {
-          title: pr.params,
-          subtitle: pr.params
-        },
-        confirm: Wr ? void 0 : {
-          text: "general:ok",
-          onClick: Fr
-        },
-        padStartsOn: Mr,
-        cancel: Wr ? {
-          text: "rankBenefit:notNow",
-          onClick: Fr
-        } : void 0,
-        footer: Wr && (0, Yr.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            Fr(), (0, Hr.w)(pr.benefit, "rankBenefitPopup")
+        oU = {
+          press: null
+        };
+      return DU.NotificationProvider.showCustomPopup({
+        body: yU => (0, sU.jsx)(XU, {
+          onFinish: oU => {
+            UU.finished || ((0, ZU.g)(), oU && (0, ZU.t)(), UU.finished = !0, UU.signIn = oU, yU())
           },
-          children: Tr("rankBenefit:seeAllBenefits")
+          doneRef: oU
         }),
-        children: [(0, Yr.jsx)(ur.c, {
-          className: "RankBenefitPopupLogo"
-        }), pr.details && (0, Yr.jsx)("ul", {
-          className: sr()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: pr.details.length > ir
-          }),
-          children: pr.details.map((rr => (0, Yr.jsx)("li", {
-            children: rr
-          }, rr)))
-        }), Ir && (0, Yr.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: Tr(Ir, pr.params)
-        }), Wr && (0, Yr.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, Yr.jsx)(lr.d, {
-            onOfferedChange: Ar,
-            labelKey: pr.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
-            gold: !0
-          }), Xr && (0, Yr.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, Yr.jsxs)(gr.e, {
-              padDefaultFocus: "content" === Mr,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: function() {
-                if (!Jr.isLoggedIn() && !(0, yr.guestsMayBuy)()) return Fr(), (0, Hr.w)(pr.benefit, "rankBenefitPopup"), void(0, qr.c)("superRank", null);
-                Dr ? Fr() : ((0, Br.u)(nr), Fr(), async function() {
-                  Dr = !0;
-                  try {
-                    const rr = Cr.o.id,
-                      Lr = await (0, xr.e)(rr, null);
-                    if (!Lr) return;
-                    const tr = await vr.i.purchase(rr, null, Lr);
-                    if (null !== tr) return tr === br.b.rankTierNotSold && (0, Er.c)(rr), void Zr.NotificationProvider.showAlertPopup({
-                      title: tr,
-                      confirmText: "general:ok",
-                      unlockPointerKey: "rankBenefitBuyFailed"
-                    });
-                    (0, Rr.reportAnalyticsClick)({
-                      id: "store.purchase_done",
-                      value: "self:superRank"
-                    }), await (0, Nr.flushClientAnalyticsEvents)(), (0, ar.refreshWithoutConfirmation)("/super-rank-welcome")
-                  } finally {
-                    Dr = !1, (0, Br.r)(nr)
-                  }
-                }())
-              },
-              children: [(0, Yr.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: Tr("store:buyDays", {
-                  days: Cr.o.product.days
-                })
-              }), (0, Yr.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, Yr.jsx)(jr.b, {
-                  amount: Cr.o.price
-                })]
-              })]
-            })
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        dismiss: () => {
+          var UU;
+          null === (UU = oU.press) || void 0 === UU || UU.call(oU)
+        },
+        onClose: () => {
+          UU.finished || (0, ZU.f)(), UU.signIn && (0, VU.c)()
+        }
+      })
+    }
+
+    function XU(UU) {
+      let {
+        onFinish: oU,
+        doneRef: yU
+      } = UU;
+      const {
+        t: DU
+      } = (0, RU.J)(), [VU, nU] = (0, qU.useState)(!1), TU = (0, qU.useRef)(!1), hU = SU((() => {
+        oU(TU.current)
+      })), PU = UU => {
+        TU.current = UU, nU(UU), hU.submit()
+      };
+      (0, qU.useEffect)((() => {
+        !hU.busy && VU && nU(!1)
+      }), [hU.busy, VU]);
+      const pU = hU.busy ? VU ? "signIn" : "done" : null,
+        mU = UU => ({
+          loading: pU === UU,
+          disabled: !hU.ready || null !== pU && pU !== UU
+        }),
+        CU = hU.ready && !hU.busy ? () => {
+          PU(!1)
+        } : null,
+        wU = function() {
+          const UU = "one_screen_signin" === xU.b.onboarding_popup_v1 && (0, NU.isMobileApp)(),
+            [oU, yU] = (0, qU.useState)(!1),
+            RU = (0, FU.e)();
+          (0, qU.useEffect)((() => {
+            UU && (0, zU.g)().then((UU => {
+              RU.current && yU(UU)
+            }))
+          }), [UU, RU]);
+          const {
+            userContext: DU,
+            isUserContextUpdating: VU
+          } = (0, eU.c)(), [kU, MU] = (0, qU.useState)(!VU);
+          (0, qU.useEffect)((() => {
+            VU || MU(!0)
+          }), [VU]);
+          const nU = UU && oU && kU && !DU.isLoggedIn(),
+            TU = (0, qU.useRef)(!1);
+          return (0, qU.useEffect)((() => {
+            nU && !TU.current && (TU.current = !0, (0, ZU.r)())
+          }), [nU]), nU
+        }(),
+        KU = () => {
+          PU(!0)
+        };
+      (0, qU.useEffect)((() => (yU.press = CU, () => {
+        yU.press = null
+      })));
+      const [lU, rU] = (0, qU.useState)(!1), OU = (0, MU.k)(((UU, oU) => dU(oU))), JU = () => {
+        rU(!lU)
+      };
+      return (0, qU.useEffect)((() => {
+        (0, ZU.n)()
+      }), []), (0, sU.jsxs)("div", {
+        className: "Onboarding",
+        children: [(0, sU.jsx)("div", {
+          className: "OnboardingTitle",
+          children: DU("homePage:onboardingTitle")
+        }), (0, sU.jsxs)("div", {
+          className: "OnboardingBody",
+          children: [hU.field, (0, sU.jsx)(bU, {
+            moreOptions: lU,
+            onToggleMoreOptions: JU,
+            moreOptionsBelowPresets: !OU
+          })]
+        }), wU && !OU && (0, sU.jsx)(tU, {
+          ...mU("signIn"),
+          onPress: KU
+        }), (0, sU.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [OU && (0, sU.jsx)(aU, {
+            open: lU,
+            onToggle: JU
+          }), wU && OU && (0, sU.jsx)(vU, {
+            ...mU("signIn"),
+            onPress: KU,
+            withIcon: !0
+          }), (0, sU.jsx)(kU.l, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...mU("done"),
+            onClick: () => {
+              PU(!1)
+            },
+            children: DU("homePage:onboardingDone")
           })]
         })]
       })
     }
+  },
+  36534: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU
+    });
+    var qU = yU(2335),
+      RU = yU(1860);
+    const DU = new class {
+      constructor() {
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+      }
+      save(UU, oU) {
+        UU !== this.userContext && this.sendHeld(), this.userContext = UU;
+        for (const [qU, RU] of oU) this.pending.set(qU, RU);
+        if (null !== this.timer) return;
+        const yU = this.lastSentAt + 1100 - Date.now();
+        yU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), yU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(UU) {
+        const oU = Array.from(this.pending, (UU => {
+          let [oU, yU] = UU;
+          return {
+            hR: oU,
+            PR: yU
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now(), RU.b.updateCosmetics(UU, oU).catch((UU => {
+          console.error("Failed to update cosmetics", UU)
+        }))
+      }
+    };
 
-    function Jr(rr) {
-      if (Fr || rr.onlyWhereSold && !(0, fr.d)()) return;
-      Fr = !0;
-      Zr.NotificationProvider.showCustomPopup({
-        body: Lr => (0, Yr.jsx)(Tr, {
-          popup: rr,
-          closePopup: Lr
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        Fr = !1
-      }))
+    function VU(UU, oU) {
+      for (const [yU, qU] of oU) UU.setPlayerCosmetics(yU, qU);
+      if (null === qU.gameBridge.latest("connectedGame").websocketUrl) DU.save(UU, oU);
+      else
+        for (const [yU, RU] of oU) qU.gameBridge.send("updateMyCosmetic", {
+          hR: yU,
+          PR: RU
+        })
     }
   },
-  35958: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Kr,
-      h: () => Cr
+  36316: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => KU,
+      e: () => ZU,
+      g: () => mU,
+      k: () => pU
     });
-    var pr = tr(3215),
-      sr = tr(3230);
+    var qU = yU(183),
+      RU = yU(1521),
+      DU = yU(1449),
+      VU = yU(1377),
+      kU = yU(2098);
+    const MU = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
 
-    function Kr() {
-      return (0, pr.purchasesAllowed)() && (0, sr.c)(Date.now())
+    function ZU(UU) {
+      return MU[UU]
     }
 
-    function Cr() {
-      return (0, pr.usePurchasesAllowed)(), Kr()
+    function nU(UU) {
+      return (0, kU.e)(UU) ? "outdated" : UU instanceof qU.b ? 429 === UU.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function TU(UU, oU, yU) {
+      return (0, VU.postJsonWithMetricsCookiesAndJsonResponse)(`${DU.clientSideServerUrls.indexUrl}${oU}`, yU, {
+        retries: 3
+      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", oU, UU), {
+        outcome: "failed",
+        failure: nU(UU)
+      })))
+    }
+
+    function hU(UU) {
+      return "outcome" in UU && "failed" === UU.outcome
+    }
+
+    function PU(UU) {
+      return console.error("Error when trying to get with new name from DB", UU), {
+        outcome: "refused",
+        message: UU
+      }
+    }
+    async function pU(UU) {
+      const oU = await TU(UU, "/index/name/random", {});
+      return hU(oU) ? oU : "err" in oU ? PU(oU.err) : (UU.setPlayerName(oU.name), {
+        outcome: "changed",
+        name: oU.name
+      })
+    }
+    async function mU(UU, oU) {
+      const yU = await TU(UU, "/index/name/update", {
+        name: oU
+      });
+      return hU(yU) ? yU : "err" in yU ? PU(yU.err) : yU.nameExists ? {
+        outcome: "taken"
+      } : (UU.setPlayerName(oU), {
+        outcome: "changed",
+        name: oU
+      })
+    }
+
+    function CU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const qU = 1 === oU ? 1 : 10 ** (oU - 1),
+        DU = String(qU + Math.floor(yU() * (10 ** oU - qU)));
+      return `${UU.slice(0,RU.k-oU)}${DU}`
+    }
+    const wU = [1, 2, 3, 4];
+    async function KU(UU, oU) {
+      const yU = await mU(UU, oU);
+      if ("taken" !== yU.outcome) return yU;
+      for (const qU of wU) {
+        const yU = CU(oU, qU),
+          RU = await mU(UU, yU);
+        if ("taken" !== RU.outcome) return RU
+      }
+      return {
+        outcome: "taken"
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

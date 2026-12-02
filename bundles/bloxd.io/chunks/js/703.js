@@ -1,19 +1,19 @@
 export const id = 703;
 export const ids = [703];
 export const modules = {
-  65673: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      lodPixelShaderWGSL: () => Cr
+  66775: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      postprocessVertexShader: () => VU
     });
-    var pr = tr(42634);
-    const sr = "lodPixelShader",
-      Kr = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    pr.b.ShadersStoreWGSL[sr] || (pr.b.ShadersStoreWGSL[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = yU(43243);
+    const RU = "postprocessVertexShader",
+      DU = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    qU.c.ShadersStore[RU] || (qU.c.ShadersStore[RU] = DU);
+    const VU = {
+      name: RU,
+      shader: DU
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

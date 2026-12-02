@@ -1,949 +1,794 @@
 export const id = 113;
 export const ids = [113];
 export const modules = {
-  38539: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Rr,
-      e: () => br,
-      g: () => Sr,
-      h: () => kr,
-      l: () => wr
+  43910: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      startWasmPadGameplay: () => gU
     });
-    var pr = tr(677),
-      sr = tr(2017),
-      Kr = tr(6082);
-    class Cr {
-      constructor(rr, Lr) {
-        this.width = rr, this.Ky = Lr, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(rr * Lr)
-      }
-      push(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const tr = this.data,
-          pr = this.next * this.width;
-        for (let sr = 0; sr < this.width; sr++) tr[pr + sr] = rr[Lr + sr];
-        this.next = (this.next + 1) % this.Ky, this.size = Math.min(this.size + 1, this.Ky)
-      }
-      rows() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const tr = [],
-          pr = (this.next - this.size + this.Ky) % this.Ky;
-        for (let sr = 0; sr < this.size; sr++) {
-          const Kr = (pr + sr) % this.Ky * this.width;
-          this.data[Kr + rr] >= Lr && tr.push(Array.from(this.data.subarray(Kr, Kr + this.width)))
-        }
-        return tr
-      }
-      lines() {
-        return this.rows().map((rr => rr.join(",")))
-      }
-    }
-    const br = 10,
-      kr = {
-        idle: 0,
-        eN: 1,
-        JI: 2,
-        mI: 3,
-        Te: 4
+    yU(43916);
+    var qU = yU(43925),
+      RU = yU(43943),
+      DU = yU(2367),
+      VU = yU(43959),
+      kU = yU(6298),
+      MU = yU(6282),
+      ZU = yU(43964),
+      nU = yU(38958),
+      TU = yU(6314),
+      hU = yU(44031),
+      PU = yU(3730),
+      pU = yU(10598),
+      mU = yU(43931),
+      CU = yU(10579),
+      wU = yU(42080);
+    const KU = UU => {
+        const oU = TU.d.indexOf(UU);
+        if (oU < 0) throw new Error(`No core action "${UU}"`);
+        return oU
       },
-      Sr = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
+      FU = KU("primary-fire"),
+      eU = KU("alt-fire"),
+      lU = KU("mid-fire"),
+      sU = KU("jump"),
+      rU = KU("ReloadGun"),
+      aU = KU("SwapCameraZoom"),
+      OU = KU("Zoom"),
+      JU = KU("TouchAction1"),
+      GU = {
+        SpecialAction1: KU("SpecialAction1"),
+        SpecialAction2: KU("SpecialAction2")
       },
-      Rr = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
+      YU = (UU, oU) => {
+        (0, PU.o)(kU.R.PadAction, UU, 0, 0, (0, PU.m)(oU, performance.now()))
       },
-      Nr = 12e3,
-      yr = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      qr = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Br = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      ar = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      er = ["nowMs", "change", "count"];
-
-    function Zr(rr) {
-      return "js" === rr ? Rr.jsClient : Rr.wasmClient
-    }
-    class vr {
-      constructor() {
-        this.steps = new Cr(br, Nr), this.events = new Cr(qr.length, Nr), this.frames = new Cr(Br.length, Nr), this.cameraSets = new Cr(Kr.e, 256), this.changes = new Cr(er.length, 256)
-      }
-    }
-    const wr = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(qr.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(rr, Lr) {
-        this.startedClient = rr, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Zr(rr)) : Lr && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(Rr.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new vr, null !== this.startedClient && this.changeAt(this.startedAtMs, Zr(this.startedClient), 1))
-      }
-      step(rr, Lr) {
-        var tr;
-        rr[Lr + 6] !== kr.Te && (null === (tr = this.rings) || void 0 === tr || tr.steps.push(rr, Lr))
-      }
-      cameraSet(rr, Lr) {
-        var tr;
-        null === (tr = this.rings) || void 0 === tr || tr.cameraSets.push(rr, Lr)
-      }
-      mouseMove(rr, Lr) {
-        const tr = this.rings;
-        if (null === tr) return;
-        const pr = this.sample;
-        pr[0] = rr.timeStamp, pr[1] = performance.now(), pr[2] = rr.movementX, pr[3] = rr.movementY, pr[4] = Lr ? 1 : 0, tr.events.push(pr)
-      }
-      frame(rr, Lr, tr, pr) {
-        const sr = this.rings;
-        if (null === sr || pr === Sr.none) return;
-        const Kr = this.sample;
-        Kr[0] = performance.now(), Kr[1] = rr, Kr[2] = Lr, Kr[3] = tr, Kr[4] = pr, sr.frames.push(Kr)
-      }
-      change(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), rr, Lr)
-      }
-      changeAt(rr, Lr, tr) {
-        const pr = this.rings;
-        if (null === pr) return;
-        const sr = this.sample;
-        sr[0] = rr, sr[1] = Lr, sr[2] = tr, pr.changes.push(sr)
-      }
-      dumpText() {
-        var rr, Lr;
-        const tr = this.rings;
-        return [`look records (${this.startedClient}): ${yr.join(",")}`, ...null !== (rr = null === tr || void 0 === tr ? void 0 : tr.steps.lines()) && void 0 !== rr ? rr : [], `mousemove events: ${qr.join(",")}`, ...null !== (Lr = null === tr || void 0 === tr ? void 0 : tr.events.lines()) && void 0 !== Lr ? Lr : []].join("\n")
-      }
-      toJson(rr, Lr) {
-        var tr;
-        const sr = rr - 6e4,
-          Kr = this.rings,
-          Cr = function(rr, Lr) {
-            var tr;
-            let pr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Kr = null !== (tr = null === rr || void 0 === rr ? void 0 : rr.rows(pr, sr)) && void 0 !== tr ? tr : [];
-            return {
-              columns: Lr,
-              fromMs: 0 === Kr.length ? null : Kr[0][pr],
-              rows: Kr
-            }
+      QU = UU => {
+        YU(UU, VU.pd.Down)
+      },
+      AU = UU => {
+        YU(UU, 0)
+      },
+      HU = UU => {
+        QU(UU), AU(UU)
+      },
+      bU = () => {
+        const UU = (0, nU.j)();
+        return null !== UU && void 0 !== UU && UU.isCoreRunning ? UU : null
+      },
+      xU = UU => VU.y.playerFlags(UU.api.apiView, 0),
+      NU = UU => null !== UU && VU.y.targetBlockId(UU.api.apiView, 0) !== VU.Uc,
+      zU = () => {
+        const UU = (0, pU.e)(),
+          oU = new mU.d;
+        let yU = !1;
+        const qU = (UU, oU) => {
+            (0, PU.o)(kU.R.PadLook, VU.yd.Rate, UU, oU, 0)
+          },
+          RU = () => {
+            yU = !1, oU.reset(), qU(0, 0)
           };
         return {
-          version: pr.c,
-          client: null !== (tr = this.startedClient) && void 0 !== tr ? tr : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: rr,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
+          update: (RU, DU, MU) => {
+            yU || (UU.discardPending(), yU = !0);
+            const ZU = (0, mU.p)(oU, RU, DU, MU, performance.now());
+            qU(ZU.yawRadPerSec, ZU.pitchRadPerSec);
+            const nU = UU.drainLookDelta();
+            0 === nU.zB && 0 === nU.kS || (0, PU.o)(kU.R.PadLook, VU.yd.Gyro, nU.zB, nU.kS, 0)
           },
-          aZ: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...Lr,
-          outcomes: kr,
-          frameKinds: Sr,
-          changes: Rr,
-          lookSteps: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.steps, yr),
-          mouseMoves: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.events, qr, 1),
-          frames: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.frames, Br),
-          cameraSets: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.cameraSets, ar),
-          pageChanges: Cr(null === Kr || void 0 === Kr ? void 0 : Kr.changes, er)
+          release: RU,
+          uninstall: RU
+        }
+      },
+      vU = () => {
+        const UU = bU();
+        return null !== UU && 0 !== (xU(UU) & VU.Ed.PadSneakToggled)
+      },
+      tU = () => {
+        const UU = (UU => {
+          const oU = UU => function() {
+            return (0, hU.d)(), UU(...arguments)
+          };
+          return {
+            primaryFireDown: oU((UU => (YU(FU, VU.pd.Down | (UU ? VU.pd.Repeat : 0)), 0))),
+            primaryFireUp: oU((() => {
+              AU(FU)
+            })),
+            altFireDown: oU((() => (QU(eU), 0))),
+            altFireUp: oU((() => {
+              AU(eU)
+            })),
+            jumpDown: oU((() => {
+              HU(sU)
+            })),
+            specialActionDown: oU((UU => {
+              QU(GU[UU])
+            })),
+            specialActionUp: oU((UU => {
+              AU(GU[UU])
+            })),
+            reloadGun: oU((() => {
+              HU(rU)
+            })),
+            dropItem: oU((UU => {
+              YU(VU.td.Drop, VU.pd.Down | (UU ? VU.pd.Stack : 0))
+            })),
+            swapCameraZoom: oU((() => {
+              HU(aU)
+            })),
+            zoom: oU((UU => {
+              UU ? QU(OU) : AU(OU)
+            })),
+            pickBlock: oU((() => (HU(lU), NU(UU()))))
+          }
+        })(bU);
+        let oU = !1,
+          yU = null;
+        const qU = () => {
+          var UU;
+          null === (UU = yU) || void 0 === UU || UU(), yU = null
+        };
+        return {
+          bodies: () => UU,
+          look: zU(),
+          move: (UU, yU) => {
+            var RU;
+            qU();
+            const {
+              bits: DU,
+              flips: kU
+            } = (UU => {
+              if (null === UU) return {
+                bits: VU.xd.Peek,
+                flips: 0
+              };
+              const oU = UU.sneakHeld ? VU.xd.SneakHeld : 0;
+              return "hold" === UU.mode ? {
+                bits: oU | VU.xd.SneakHoldMode,
+                flips: UU.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: oU,
+                flips: UU.sneakPressed || UU.sneakTogglePressed ? 1 : 0
+              }
+            })(yU);
+            null !== (RU = bU()) && void 0 !== RU && RU.padMove(UU.x, UU.y, UU.magnitude, UU.headingOffset, (UU => VU.xd.Active | (UU.jumpHeld ? VU.xd.JumpHeld : 0) | (UU.jumpPressed ? VU.xd.JumpPressed : 0) | (UU.running ? VU.xd.Running : 0) | (UU.sprintHeld ? VU.xd.SprintHeld : 0))(UU) | DU, kU) && (oU = !0), (0, CU.g)(vU())
+          },
+          stopMoving: () => {
+            var UU;
+            oU && (oU = !(null !== (UU = bU()) && void 0 !== UU && UU.padMove(0, 0, 0, 0, 0, 0)), qU(), yU = (0, MU.w)((() => {
+              qU(), (0, CU.g)(vU())
+            })))
+          },
+          uninstall: qU,
+          deviceChanged: UU => {
+            var yU;
+            "touch" === UU ? ((0, CU.g)(!1), null !== (yU = bU()) && void 0 !== yU && yU.padMove(0, 0, 0, 0, VU.xd.EndToggle, 0) && (oU = !1)) : "gamepad" === UU && (0, CU.g)(vU())
+          },
+          hasPlayer: () => null !== bU(),
+          isPlayerDead: () => {
+            var UU;
+            return !1 === (null === (UU = bU()) || void 0 === UU ? void 0 : UU.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const UU = bU();
+            return null !== UU && 0 !== (xU(UU) & VU.Ed.Replay)
+          },
+          isFreeCameraOn: () => {
+            const UU = bU();
+            return null !== UU && 0 !== (xU(UU) & VU.Ed.FreeCam)
+          },
+          targetsBlock: () => NU(bU()),
+          selectedSlotEmpty: () => {
+            var UU;
+            return !(null !== (UU = bU()) && void 0 !== UU && UU.items.AZ())
+          },
+          pickBlockAllowed: () => !!DU.d.get("creative") && !!DU.d.get("canPickBlocks"),
+          zoomAllowed: () => !!DU.d.get("canUseZoomKey"),
+          scrollHotbar: UU => {
+            YU(VU.td.Hotbar, VU.pd.Down | (UU > 0 ? VU.pd.Next : 0))
+          },
+          hasFullInventory: ZU.o,
+          hasLobbyTab: () => (0, wU.e)({
+            lobbyLeaderboardInfo: DU.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: DU.d.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var UU, oU, yU, qU;
+            const RU = bU();
+            return {
+              holdingGun: !1 !== (null === RU || void 0 === RU ? void 0 : RU.localPlayerAlive()) && "Gun" === (null === RU || void 0 === RU || null === (UU = RU.items.AZ()) || void 0 === UU || null === (oU = UU.typeObj) || void 0 === oU ? void 0 : oU.type),
+              customButtons: null !== (yU = DU.d.get("customButtons")) && void 0 !== yU ? yU : null,
+              touchscreenActionButton: null !== (qU = DU.d.get("touchscreenActionButton")) && void 0 !== qU ? qU : null
+            }
+          },
+          pressTouchButton: UU => {
+            UU ? QU(JU) : AU(JU)
+          }
+        }
+      },
+      gU = () => {
+        const UU = (0, RU.b)(tU()),
+          oU = (0, qU.c)(),
+          yU = null;
+        return () => {
+          UU(), oU(), null === yU || void 0 === yU || yU()
         }
       }
-      save(rr) {
-        const Lr = JSON.stringify(this.toJson(performance.now(), rr));
-        (0, sr.b)(new Blob([Lr], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+  },
+  6282: (UU, oU, yU) => {
+    yU.d(oU, {
+      A: () => YU,
+      E: () => KU,
+      H: () => VU,
+      I: () => kU,
+      J: () => OU,
+      d: () => aU,
+      e: () => eU,
+      i: () => AU,
+      m: () => QU,
+      o: () => wU,
+      q: () => sU,
+      s: () => FU,
+      u: () => lU,
+      w: () => JU,
+      x: () => GU
+    });
+    var qU = yU(6290);
+    const RU = {
+      lockPointer: () => !1,
+      unlockPointer: () => {},
+      leaveGame: () => {}
+    };
+    let DU = RU;
+
+    function VU(UU) {
+      DU = null !== UU && void 0 !== UU ? UU : RU
+    }
+
+    function kU() {
+      return DU
+    }
+    const MU = new Set,
+      ZU = new Set;
+    let nU = -1;
+    const TU = new Set,
+      hU = new Set;
+    let PU = 0,
+      pU = 0;
+    const mU = new Set,
+      CU = new Set;
+
+    function wU(UU) {
+      return MU.add(UU), () => {
+        MU.delete(UU)
+      }
+    }
+
+    function KU(UU, oU) {
+      for (const qU of MU) try {
+        qU(UU)
+      } catch (yU) {
+        oU(yU)
+      }
+    }
+
+    function FU(UU) {
+      return ZU.add(UU), () => {
+        ZU.delete(UU)
+      }
+    }
+
+    function eU(UU, oU) {
+      const yU = nU < 0 ? 0 : UU - nU;
+      nU = UU;
+      for (const RU of ZU) try {
+        RU(yU)
+      } catch (qU) {
+        oU(qU)
+      }
+    }
+
+    function lU(UU) {
+      return TU.add(UU), () => {
+        TU.delete(UU)
+      }
+    }
+
+    function sU(UU) {
+      return hU.add(UU), () => {
+        hU.delete(UU)
+      }
+    }
+    let rU = 0;
+
+    function aU(UU) {
+      rU += UU
+    }
+
+    function OU() {
+      const UU = rU;
+      return rU = 0, UU
+    }
+
+    function JU(UU) {
+      return mU.add(UU), () => {
+        mU.delete(UU)
+      }
+    }
+
+    function GU(UU) {
+      return CU.add(UU), () => {
+        CU.delete(UU)
+      }
+    }
+
+    function YU() {
+      PU = 0, pU = 0, nU = -1
+    }
+
+    function QU(UU, oU) {
+      if ("paced" === UU) return pU += oU, null;
+      if ("drawn" !== UU && "skipped" !== UU) return null;
+      const yU = oU + pU;
+      return pU = 0, yU
+    }
+
+    function AU(UU, oU, yU, RU) {
+      const DU = (0, qU.h)(oU),
+        VU = UU > 0 ? performance.now() : 0;
+      for (let qU = 0; qU < UU; qU++)
+        for (const UU of mU) try {
+          UU()
+        } catch (kU) {
+          RU(kU)
+        }
+      if (UU > 0 && aU(performance.now() - VU), null !== yU) {
+        for (const UU of TU) try {
+          UU(yU)
+        } catch (kU) {
+          RU(kU)
+        }
+        PU += yU
+      }
+      if ("drawn" === oU) {
+        const UU = PU;
+        PU = 0;
+        for (const oU of hU) try {
+          oU(UU)
+        } catch (kU) {
+          RU(kU)
+        }
+      }
+      for (const qU of CU) try {
+        qU(UU, DU)
+      } catch (kU) {
+        RU(kU)
       }
     }
   },
-  38535: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      LOOK_DEBUG_HEADER: () => Rr,
-      endLookDebugTake: () => Zr,
-      noteLookDroppedCopy: () => vr,
-      saveLookCapture: () => wr,
-      startLookDebug: () => er
+  6314: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU,
+      h: () => DU,
+      l: () => VU,
+      n: () => qU,
+      o: () => kU
     });
-    var pr = tr(6082),
-      sr = tr(4217),
-      Kr = tr(2203);
-    const Cr = new Map(Object.entries(pr.j).map((rr => {
-      let [Lr, tr] = rr;
-      return [tr, Lr]
-    })));
+    const qU = {
+        Mouse1: 1,
+        Mouse2: 2,
+        Mouse3: 3,
+        "Alt+Left Click": 4,
+        F2: 5,
+        F4: 6,
+        F5: 7,
+        F8: 8,
+        F9: 9,
+        Digit0: 10,
+        Digit1: 11,
+        Digit2: 12,
+        Digit3: 13,
+        Digit4: 14,
+        Digit5: 15,
+        Digit6: 16,
+        Digit7: 17,
+        Digit8: 18,
+        Digit9: 19,
+        KeyQ: 20,
+        KeyW: 21,
+        KeyE: 22,
+        KeyR: 23,
+        KeyT: 24,
+        KeyY: 25,
+        KeyU: 26,
+        KeyI: 27,
+        KeyO: 28,
+        KeyP: 29,
+        KeyA: 30,
+        KeyS: 31,
+        KeyD: 32,
+        KeyF: 33,
+        KeyG: 34,
+        KeyH: 35,
+        KeyJ: 36,
+        KeyK: 37,
+        KeyL: 38,
+        KeyZ: 39,
+        KeyX: 40,
+        KeyC: 41,
+        KeyV: 42,
+        KeyB: 43,
+        KeyN: 44,
+        KeyM: 45,
+        ArrowUp: 46,
+        ArrowLeft: 47,
+        ArrowRight: 48,
+        ArrowDown: 49,
+        ShiftLeft: 50,
+        ShiftRight: 51,
+        ControlLeft: 52,
+        ControlRight: 53,
+        Minus: 54,
+        Equal: 55,
+        BracketLeft: 56,
+        BracketRight: 57,
+        Tab: 58,
+        Space: 59,
+        CapsLock: 60,
+        Backslash: 61,
+        IntlBackslash: 62,
+        PageUp: 63,
+        PageDown: 64,
+        Backquote: 65,
+        Comma: 66,
+        IntlRo: 67,
+        IntlYen: 68,
+        Period: 69,
+        Quote: 70,
+        Semicolon: 71,
+        Slash: 72,
+        AltLeft: 73,
+        AltRight: 74,
+        Backspace: 75,
+        ContextMenu: 76,
+        Enter: 77,
+        MetaLeft: 78,
+        MetaRight: 79,
+        Convert: 80,
+        KanaMode: 81,
+        Lang1: 82,
+        Lang2: 83,
+        Lang3: 84,
+        Lang4: 85,
+        Lang5: 86,
+        NonConvert: 87,
+        Delete: 88,
+        End: 89,
+        Help: 90,
+        Home: 91,
+        Insert: 92,
+        NumLock: 93,
+        Numpad0: 94,
+        Numpad1: 95,
+        Numpad2: 96,
+        Numpad3: 97,
+        Numpad4: 98,
+        Numpad5: 99,
+        Numpad6: 100,
+        Numpad7: 101,
+        Numpad8: 102,
+        Numpad9: 103,
+        NumpadAdd: 104,
+        NumpadBackspace: 105,
+        NumpadClear: 106,
+        NumpadClearEntry: 107,
+        NumpadComma: 108,
+        NumpadDecimal: 109,
+        NumpadDivide: 110,
+        NumpadEnter: 111,
+        NumpadEqual: 112,
+        NumpadHash: 113,
+        NumpadMemoryAdd: 114,
+        NumpadMemoryClear: 115,
+        NumpadMemoryRecall: 116,
+        NumpadMemoryStore: 117,
+        NumpadMemorySubtract: 118,
+        NumpadMultiply: 119,
+        NumpadParenLeft: 120,
+        NumpadParenRight: 121,
+        NumpadStar: 122,
+        NumpadSubtract: 123,
+        Escape: 124,
+        F1: 125,
+        F3: 126,
+        F6: 127,
+        F7: 128,
+        F10: 129,
+        F11: 130,
+        F12: 131,
+        F13: 132,
+        F14: 133,
+        F15: 134,
+        F16: 135,
+        F17: 136,
+        F18: 137,
+        F19: 138,
+        F20: 139,
+        F21: 140,
+        F22: 141,
+        F23: 142,
+        F24: 143,
+        Fn: 144,
+        FnLock: 145,
+        PrintScreen: 146,
+        ScrollLock: 147,
+        Pause: 148,
+        BrowserBack: 149,
+        BrowserFavorites: 150,
+        BrowserForward: 151,
+        BrowserHome: 152,
+        BrowserRefresh: 153,
+        BrowserSearch: 154,
+        BrowserStop: 155,
+        Eject: 156,
+        LaunchApp1: 157,
+        LaunchApp2: 158,
+        LaunchMail: 159,
+        MediaPlayPause: 160,
+        MediaSelect: 161,
+        MediaStop: 162,
+        MediaTrackNext: 163,
+        MediaTrackPrevious: 164,
+        Power: 165,
+        Sleep: 166,
+        AudioVolumeDown: 167,
+        AudioVolumeMute: 168,
+        AudioVolumeUp: 169,
+        WakeUp: 170,
+        Hyper: 171,
+        Super: 172,
+        Turbo: 173,
+        Abort: 174,
+        Resume: 175,
+        Suspend: 176,
+        Again: 177,
+        Copy: 178,
+        Cut: 179,
+        Find: 180,
+        Open: 181,
+        Paste: 182,
+        Props: 183,
+        Select: 184,
+        Undo: 185,
+        Hiragana: 186,
+        Katakana: 187,
+        TouchJump: 188,
+        TouchCrouch: 189,
+        TouchPov: 190,
+        TouchZoom: 191,
+        TouchAction1: 192,
+        TouchAction2: 193,
+        TouchAction3: 194,
+        TouchAttack: 195,
+        TouchUse: 196
+      },
+      RU = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      DU = {
+        forward: [21, 46],
+        backward: [31, 49],
+        left: [30, 47],
+        right: [32, 48],
+        sprint: [50, 51],
+        jump: [59],
+        crouch: [52, 41, 60, 61, 62, 53],
+        "primary-fire": [1],
+        "alt-fire": [3, 22],
+        SpecialAction1: [23],
+        SpecialAction2: [33],
+        ReloadGun: [23],
+        DropItem: [20],
+        "mid-fire": [2, 4],
+        Zoom: [42],
+        SwapCameraZoom: [29, 7],
+        OpenInventory: [58],
+        OpenLobbyLeaderboard: [34],
+        OpenShop: [43],
+        OpenCharacterCustomization: [44],
+        OpenSettings: [28],
+        OpenInviteLink: [27],
+        OpenTasksAndLeaderboard: [45],
+        OpenCodeEditor: [8],
+        OpenEmoteWheel: [39, 2],
+        HideUi: [6],
+        ShowDebugOverlay: [5],
+        HotBarSlot1: [11],
+        HotBarSlot2: [12],
+        HotBarSlot3: [13],
+        HotBarSlot4: [14],
+        HotBarSlot5: [15],
+        HotBarSlot6: [16],
+        HotBarSlot7: [17],
+        HotBarSlot8: [18],
+        HotBarSlot9: [19],
+        HotBarSlot10: [10],
+        toggleFreeCam: [9],
+        freeCamForward: [46],
+        freeCamBackward: [49],
+        freeCamLeft: [47],
+        freeCamRight: [48],
+        freeCamUp: [63],
+        freeCamDown: [64],
+        recordGame: [56],
+        recordClip: [35],
+        replayViewerOpen: [26],
+        replayPlayPause: [42, 58],
+        replaySkipBack: [20],
+        replaySkipForward: [22],
+        replayChangeCameraMode: [23],
+        replayLoad: [38],
+        replaySave: [37],
+        replaySaveAs: [36],
+        replayExit: [29],
+        replaySpeedUp: [55],
+        replaySpeedDown: [54],
+        replayTimelineZoomIn: [10],
+        replayTimelineZoomOut: [19],
+        replayRecordKeyframe: [24],
+        replayExportVideo: [40]
+      },
+      VU = {
+        jump: [188],
+        crouch: [189],
+        SwapCameraZoom: [190],
+        Zoom: [191],
+        "primary-fire": [195],
+        "alt-fire": [196]
+      },
+      kU = [16]
+  },
+  44031: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU,
+      h: () => DU,
+      l: () => RU
+    });
+    let qU = null;
 
-    function br(rr) {
-      return (0, Kr.B)(rr).toFixed(1)
+    function RU(UU) {
+      qU = UU
     }
 
-    function kr(rr, Lr) {
-      return `camera set by ${Cr.get(rr[Lr+1])}: heading ${`${br(rr[Lr+2])} -> ${br(rr[Lr+4])}`} deg, pitch ${`${br(rr[Lr+3])} -> ${br(rr[Lr+5])}`} deg, at ${rr[Lr].toFixed(1)} ms`
-    }
-    var Sr = tr(38539);
-    const Rr = 2;
-
-    function Nr(rr) {
-      return Number.isFinite(rr) ? String(Math.round(10 * rr) / 10) : String(rr)
+    function DU(UU) {
+      qU === UU && (qU = null)
     }
 
-    function yr(rr) {
-      return Number.isFinite(rr) ? rr.toFixed(1) : String(rr)
+    function VU() {
+      var UU;
+      null === (UU = qU) || void 0 === UU || UU()
     }
-    class qr {
-      constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.JI = 0, this.pastLimit = 0, this.lockSkips = 0, this.Te = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
-      }
-      moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.JI > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-      hasEvent() {
-        return this.JI > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
+  },
+  6316: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      g: () => VU,
+      k: () => ZU
+    });
+    var qU = yU(3725),
+      RU = yU(3730);
+    const DU = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+
+    function VU(UU) {
+      return UU instanceof HTMLElement && (!!(UU.isContentEditable || UU instanceof HTMLTextAreaElement || UU instanceof HTMLSelectElement) || UU instanceof HTMLInputElement && !DU.has(UU.type))
     }
-    class Br {
-      constructor() {
-        var rr = this;
-        this.topicOn = (0, sr.t)("look"), this.remote = (0, sr.u)(), this.tally = new qr, this.takes = null, this.started = !1, this.record = function(Lr) {
-          let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (Sr.l.step(Lr, tr), !rr.topicOn) return;
-          const pr = Lr[tr],
-            sr = Lr[tr + 1],
-            Kr = Lr[tr + 2],
-            Cr = Lr[tr + 3],
-            br = Lr[tr + 4],
-            kr = Lr[tr + 5],
-            Rr = Lr[tr + 6],
-            qr = Lr[tr + 7],
-            Br = Lr[tr + 8],
-            ar = Lr[tr + 9],
-            er = rr.tally;
-          switch (er.frames++, Rr) {
-            case Sr.h.idle:
-              return void er.idle++;
-            case Sr.h.Te:
-              return void er.Te++;
-            case Sr.h.mI:
-              return er.lockSkips++, void(0 === Kr && 0 === Cr || rr.outlier(`lock skip dropped raw (${Nr(Kr)}, ${Nr(Cr)}) at ${yr(pr)} ms`))
-          }
-          er.looked++, Number.isFinite(sr) && (er.dtMin = Math.min(er.dtMin, sr), er.dtMax = Math.max(er.dtMax, sr), er.dtSum += sr, sr > 0 && (er.peakRate = Math.max(er.peakRate, Math.hypot(br, kr) / sr))), er.raw[0] += Kr, er.raw[1] += Cr, er.turned[0] += br, er.turned[1] += kr;
-          const Zr = Math.abs(Kr) > ar || Math.abs(Cr) > ar,
-            vr = `raw (${Nr(Kr)}, ${Nr(Cr)}) over ${yr(sr)} ms, limit ${Nr(ar)}, filter v (${qr.toFixed(3)}, ${Br.toFixed(3)}) px/ms, at ${yr(pr)} ms`;
-          Rr === Sr.h.JI ? (er.JI++, rr.outlier(`spike put right: ${vr} -> turned (${Nr(br)}, ${Nr(kr)})`)) : Zr ? (er.pastLimit++, rr.outlier(`kept past limit: ${vr}`)) : sr > 50 && (er.longFrames++, rr.remote || rr.outlier(`long frame: ${vr}, turned in full`))
-        }, this.onMouseMove = rr => {
-          const Lr = null !== document.pointerLockElement;
-          if (Sr.l.mouseMove(rr, Lr), !this.topicOn) return;
-          const tr = this.tally,
-            {
-              movementX: pr,
-              movementY: sr
-            } = rr;
-          tr.events++;
-          const Kr = Math.max(Math.abs(pr), Math.abs(sr));
-          tr.eventMax = Math.max(tr.eventMax, Kr), Kr >= 200 && (tr.bigEvents++, this.eventOutlier(`big mousemove (${pr}, ${sr}) at ${yr(rr.timeStamp)} ms, lock ${Lr?"QS":"free"}`))
-        }, this.onLockChange = () => {
-          const rr = document.pointerLockElement;
-          rr ? Sr.l.lockGained() : Sr.l.change(Sr.d.lockLost), this.topicOn && (0, sr.o)("look", `pointer lock ${rr?`gained (${rr.tagName.toLowerCase()})`:"lost"} at ${yr(performance.now())} ms`)
-        }, this.onLockError = () => {
-          Sr.l.change(Sr.d.lockError), this.topicOn && (0, sr.o)("look", `pointer lock request failed at ${yr(performance.now())} ms`)
-        }, this.onVisibility = () => {
-          Sr.l.change("hidden" === document.visibilityState ? Sr.d.hidden : Sr.d.visible), this.topicOn && (0, sr.o)("look", `page ${document.visibilityState} at ${yr(performance.now())} ms`)
-        }, this.onFocus = () => {
-          Sr.l.change(Sr.d.focus)
-        }, this.onBlur = () => {
-          Sr.l.change(Sr.d.blur)
-        }, this.flush = () => {
-          if (this.takeRecords(), !this.topicOn) return;
-          const rr = this.tally;
-          if (this.tally = new qr, !rr.moved() || this.remote && !rr.hasEvent()) return;
-          const Lr = rr.looked > 0 ? rr.dtSum / rr.looked : NaN,
-            tr = [`${rr.frames} frames (${rr.looked} looked, ${rr.idle} idle${"wasm"===Sr.l.client?`, ${rr.Te} carried`:""})`, `dt avg ${yr(Lr)} min ${yr(rr.dtMin)} max ${yr(rr.dtMax)}, ${rr.longFrames} long`, `${rr.events} mousemoves (max ${Nr(rr.eventMax)} px, ${rr.bigEvents} big)`, `raw (${Nr(rr.raw[0])}, ${Nr(rr.raw[1])}) turned (${Nr(rr.turned[0])}, ${Nr(rr.turned[1])})`, `peak ${rr.peakRate.toFixed(2)} px/ms`, `put right ${rr.JI}, past limit ${rr.pastLimit}, lock skips ${rr.lockSkips}`, "lock " + (document.pointerLockElement ? "QS" : "free")];
-          rr.dropped > 0 && tr.push(`${rr.dropped} doubled spike copies dropped`), rr.cameraSets > 0 && tr.push(`${rr.cameraSets} camera sets`), rr.cameraSetsLost > 0 && tr.push(`${rr.cameraSetsLost} camera set records lost`), rr.lost > 0 && tr.push(`${rr.lost} records lost`), rr.suppressed > 0 && tr.push(`${rr.suppressed} outlier lines not shown`), (0, sr.o)("look", `1s: ${tr.join("; ")}`)
-        }
-      }
-      start(rr, Lr) {
-        if (Sr.l.start(rr, null !== document.pointerLockElement), this.takes = Lr, this.topicOn) {
-          const {
-            screen: Lr
-          } = window;
-          (0, sr.o)("look", `start: ${rr} client, dpr ${window.devicePixelRatio}, screen ${Lr.width}x${Lr.height}, pointer lock ${document.pointerLockElement?"QS":"free"}`)
-        }
-        this.started || (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+
+    function kU(UU) {
+      let oU = null;
+      const yU = yU => {
+          const RU = VU(yU);
+          RU !== oU && (oU = RU, UU(qU.h.UiCapture, qU.x.Keyboard, 0, 0, RU ? qU.x.Keyboard : 0))
+        },
+        RU = UU => {
+          yU(UU.target)
+        },
+        DU = UU => {
+          yU(UU.relatedTarget)
+        },
+        kU = () => {
+          yU(document.activeElement)
+        },
+        MU = {
           capture: !0,
           passive: !0
-        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, sr.l)("look", (() => Sr.l.dumpText())))
-      }
-      outlier(rr) {
-        const Lr = this.tally;
-        Lr.outliers >= 20 ? Lr.suppressed++ : (Lr.outliers++, (0, sr.o)("look", rr))
-      }
-      eventOutlier(rr) {
-        const Lr = this.tally;
-        Lr.eventLines >= 10 ? Lr.suppressed++ : (Lr.eventLines++, (0, sr.o)("look", rr))
-      }
-      takeRecords() {
-        if (null === this.takes) return;
-        const rr = this.takes.look();
-        if (rr.length >= Rr) {
-          this.counted(Sr.d.stepsLost, rr[0]), this.counted(Sr.d.droppedCopies, rr[1]);
-          for (let Lr = Rr; Lr + Sr.e <= rr.length; Lr += Sr.e) this.record(rr, Lr)
-        }
-        const Lr = this.takes.cameraSets();
-        if (Lr.length >= pr.b) {
-          this.counted(Sr.d.cameraSetsLost, Lr[0]);
-          for (let rr = pr.b; rr + pr.e <= Lr.length; rr += pr.e) Sr.l.cameraSet(Lr, rr), this.topicOn && (this.tally.cameraSets++, this.outlier(kr(Lr, rr)))
-        }
-      }
-      droppedCopy() {
-        this.counted(Sr.d.droppedCopies, 1)
-      }
-      counted(rr, Lr) {
-        if (0 === Lr) return;
-        if (Sr.l.change(rr, Lr), !this.topicOn) return;
-        const tr = this.tally;
-        rr === Sr.d.droppedCopies ? tr.dropped += Lr : rr === Sr.d.stepsLost ? tr.lost += Lr : tr.cameraSetsLost += Lr
-      }
-      endTake() {
-        this.takeRecords(), this.takes = null
+        };
+      return document.addEventListener("focusin", RU, MU), document.addEventListener("focusout", DU, MU), document.addEventListener("keydown", kU, MU), yU(document.activeElement), () => {
+        document.removeEventListener("focusin", RU, MU), document.removeEventListener("focusout", DU, MU), document.removeEventListener("keydown", kU, MU)
       }
     }
-    let ar = null;
+    const MU = new Map;
 
-    function er(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return ar ??= new Br, ar.start(rr, Lr), ar.record
-    }
-
-    function Zr() {
-      var rr;
-      null === (rr = ar) || void 0 === rr || rr.endTake()
-    }
-
-    function vr() {
-      var rr;
-      null === (rr = ar) || void 0 === rr || rr.droppedCopy()
-    }
-    async function wr(rr) {
-      var Lr;
-      null === (Lr = ar) || void 0 === Lr || Lr.takeRecords();
-      const {
-        clientHintsRead: pr,
-        debugDeviceLines: sr
-      } = await tr.e(37).then((() => tr(35800)));
-      await pr, Sr.l.save({
-        ...rr,
-        device: sr()
-      })
+    function ZU(UU, oU) {
+      var yU;
+      let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      MU.set(qU, (null !== (yU = MU.get(qU)) && void 0 !== yU ? yU : 0) & ~UU | oU & UU);
+      let DU = 0;
+      for (const RU of MU.values()) DU |= RU;
+      return (0, RU.x)(UU, DU & UU)
     }
   },
-  6082: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      Ab: () => hr,
-      B: () => Cr,
-      Bb: () => Xr,
-      Cb: () => Ar,
-      E: () => br,
-      Eb: () => Jr,
-      F: () => pr,
-      Fb: () => or,
-      J: () => Kr,
-      Jb: () => Wr,
-      Lb: () => Zr,
-      M: () => jr,
-      Nb: () => Yr,
-      Ob: () => Er,
-      P: () => Ur,
-      Pb: () => Pr,
-      Q: () => yr,
-      R: () => qr,
-      Rb: () => Mr,
-      Tb: () => Or,
-      U: () => Nr,
-      Vb: () => dr,
-      Y: () => Rr,
-      Yb: () => Ir,
-      _b: () => ur,
-      ab: () => kr,
-      b: () => wr,
-      bb: () => gr,
-      bc: () => Hr,
-      db: () => Sr,
-      dc: () => mr,
-      e: () => vr,
-      ec: () => sr,
-      f: () => Vr,
-      hb: () => er,
-      ic: () => zr,
-      j: () => xr,
-      lb: () => ar,
-      m: () => Qr,
-      p: () => Br,
-      pb: () => Fr,
-      q: () => fr,
-      rb: () => nr,
-      tb: () => Dr,
-      u: () => Gr,
-      ub: () => ir,
-      v: () => lr,
-      wb: () => Tr,
-      z: () => cr
+  39834: (UU, oU, yU) => {
+    function qU(UU) {
+      return UU.includes("Leaf Bed")
+    }
+
+    function RU(UU) {
+      return / Bed(?: Head)?(?:\||$)/.test(UU) && !qU(UU)
+    }
+
+    function DU(UU) {
+      return UU.includes(" Strongbed")
+    }
+
+    function VU(UU) {
+      return qU(UU) || RU(UU) || DU(UU)
+    }
+    yU.d(oU, {
+      d: () => VU,
+      f: () => qU,
+      i: () => DU,
+      m: () => RU
+    })
+  },
+  39831: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU
     });
-    const pr = 32,
-      sr = 33.333333333333336,
-      Kr = {
-        AbiVersion: 0,
-        Status: 1,
-        LastError: 2,
-        ErrorCount: 3,
-        FrameIndex: 4,
-        TicksRun: 5,
-        TicksDropped: 6,
-        Alpha: 7,
-        NetOutPtr: 8,
-        NetOutLen: 9,
-        WorkerOutPtr: 10,
-        WorkerOutLen: 11,
-        EventsPtr: 12,
-        EventsLen: 13,
-        ScenePtr: 14,
-        SceneLen: 15,
-        TickIndex: 16,
-        LastErrorDetail: 17,
-        RenderPending: 18,
-        GpuSampled: 19,
-        GpuTimed: 20,
-        GpuFrameUs: 21,
-        TickUs: 22,
-        RenderUs: 23,
-        FirstView: 24,
-        ChunksCancelled: 25,
-        PingSent: 26,
-        NetInKept: 27,
-        FrameDraw: 28,
-        Pacing: 29,
-        PacingLagUs: 30,
-        LoadSteps: 31
-      },
-      Cr = {
-        NotYet: 0,
-        Drawn: 1,
-        Backstop: 2,
-        HeldBackstop: 3
-      },
-      br = {
-        NotDrawn: 0,
-        Drawn: 1,
-        Paced: 2
-      },
-      kr = {
-        Refused: 0,
-        Drawn: 1,
-        Paced: 2,
-        NotDrawn: 3
-      },
-      Sr = {
-        AheadMask: 15,
-        Defaulted: 128,
-        LagsShift: 8,
-        CountMask: 4095
-      },
-      Rr = {
-        TerrainDrawn: 1,
-        ChunkRequested: 2,
-        ChunkStored: 4,
-        MeshLanded: 8,
-        PlayerChunk: 16
-      },
-      Nr = {
-        PlayerBound: 32,
-        JoinPreload: 64
-      },
-      yr = 14,
-      qr = {
-        ChunksReceived: 0,
-        ChunksStored: 1,
-        JobsSent: 2,
-        JobsDone: 3,
-        JobsInFlight: 4,
-        WorkersLive: 5,
-        WorkersRetired: 6,
-        ViewQueuedPrograms: 7,
-        FirstViewLinkMs: 8,
-        FirstViewTerrainMs: 9,
-        FirstViewHeldMs: 10,
-        FirstViewOtherMs: 11,
-        FirstViewGaps: 12,
-        FirstViewGapMs: 13
-      },
-      Br = {
-        Look: 0,
-        Remesh: 1,
-        CameraSet: 2
-      },
-      ar = 8,
-      er = 1,
-      Zr = {
-        Edit: 0,
-        Sent: 1,
-        Done: 2,
-        Failed: 3,
-        Shown: 4,
-        Replaced: 5,
-        Emptied: 6
-      },
-      vr = 6,
-      wr = 1,
-      xr = {
-        SetCamDir: 0,
-        Forced: 1,
-        ScriptedTake: 2,
-        ScriptedPose: 3,
-        ScriptedRelease: 4
-      },
-      jr = {
-        KeyDown: 1,
-        KeyUp: 2,
-        MouseMove: 3,
-        MouseDown: 4,
-        MouseUp: 5,
-        Wheel: 6,
-        TouchStart: 7,
-        TouchMove: 8,
-        TouchEnd: 9,
-        TouchCancel: 10,
-        PointerLock: 11,
-        Resize: 12,
-        Focus: 13,
-        Blur: 14,
-        UiPrefs: 15,
-        Binding: 16,
-        UiCapture: 17,
-        Sensitivity: 18,
-        Joystick: 19,
-        TouchButton: 20,
-        TouchZone: 21,
-        Options: 22,
-        AntiCheat: 23,
-        PadAction: 24,
-        PadLook: 25,
-        EnvPrefs: 32
-      },
-      gr = {
-        Frame: 1,
-        Open: 2,
-        Close: 3
-      },
-      cr = {
-        RawMessage: 1,
-        CoreErrors: 2,
-        LocalHurt: 16,
-        AttackHit: 17,
-        HealthChanged: 18,
-        LocalPlayerBound: 19,
-        ConnectionState: 20,
-        ReconnectGrace: 5,
-        GameCalls: 96,
-        JoinPreloadEnded: 6,
-        LocalTeleported: 21,
-        PhysicsType: 22,
-        VehicleEffect: 23,
-        InputAction: 24,
-        ZoomChanged: 25,
-        ZoomDisabled: 26,
-        SendRefused: 27,
-        KeepAliveDue: 28,
-        GameCamera: 29,
-        BhopDisabled: 30,
-        TickEnd: 32,
-        EntitySpawned: 33,
-        EntityDespawned: 34,
-        ChangeBlockFail: 39,
-        ChangeBlockFailEnd: 46,
-        InventoryEvent: 48,
-        HeldItemChanged: 49,
-        ShotDamage: 50,
-        EnchantOffer: 51,
-        UiEvent: 52,
-        EntityInfoChanged: 53,
-        ChunkSlot: 55,
-        PlaySound: 40,
-        SoundPos: 41,
-        SoundSet: 42,
-        SoundFade: 43,
-        SoundStop: 44,
-        SoundReset: 45,
-        EnvLighting: 54,
-        SkyImages: 64,
-        ReplayFailed: 56,
-        ReplayOption: 57,
-        ReplayFilePart: 58,
-        ReplayFileReady: 59,
-        ReplayOpened: 60,
-        ReplayUiEvent: 61,
-        RecorderEvent: 62,
-        Images: 128,
-        ModelRequests: 129,
-        ModelTaken: 130,
-        RenderReload: 3,
-        TerrainTexturesWanted: 4
-      },
-      lr = {
-        EntityInfo: 1,
-        EntityTable: 2,
-        CoreErrors: 4,
-        Other: 8,
-        NetSession: 16,
-        ItemsUi: 32,
-        PlayerHud: 64,
-        GameCalls: 128
-      },
-      fr = 4,
-      ur = 4,
-      Hr = 65535,
-      Er = {
-        Open: 1,
-        TooLarge: 2,
-        NothingStaged: 3,
-        NotPlayback: 4,
-        NotOpen: 5,
-        BadValue: 6,
-        Crop: 7,
-        NotLive: 8,
-        ModuleLoad: 9,
-        ModuleTrap: 10,
-        Port: 11
-      },
-      Yr = {
-        Busy: 0,
-        Range: 1,
-        OtherBody: 2,
-        TooLarge: 3,
-        Corrupt: 4,
-        Ended: 5
-      },
-      Fr = 88,
-      ir = 0,
-      nr = 24,
-      Dr = 48,
-      Tr = 80,
-      Jr = {
-        FilePartDone: 526,
-        FileDone: 527,
-        Control: 528,
-        Prefs: 529,
-        Option: 530,
-        FlyingText: 531,
-        PlayerKilled: 532,
-        Killfeed: 533,
-        Session: 534
-      },
-      Wr = {
-        ToggleRecording: 0,
-        SaveClip: 1,
-        ViewerOpened: 2,
-        ViewerClosed: 3
-      },
-      Pr = {
-        Clip: 0,
-        Recording: 1,
-        Edited: 2
-      },
-      or = {
-        RecordingStarted: 0,
-        RecordingStopped: 1,
-        RecordingDiscarded: 2,
-        ClipSaved: 3,
-        ClipEmpty: 4,
-        ClippingNotOn: 5,
-        Disallowed: 6,
-        ClippingOn: 7,
-        ClippingOff: 8,
-        LimitReached: 9,
-        ClipSettingsChanged: 10,
-        SaveBusy: 11,
-        CloseViewerFirst: 12,
-        FileDiscarded: 13,
-        SaveFailed: 14,
-        RecordingTurnedOff: 15
-      },
-      Or = {
-        Cleared: 0,
-        Text: 1,
-        Int: 2,
-        Double: 3
-      },
-      Ar = 65535,
-      dr = {
-        FlyingText: 1,
-        PlayerKilled: 2,
-        Killfeed: 3
-      },
-      Ir = {
-        None: 0,
-        Paused: 1,
-        Playing: 2,
-        Cropping: 3,
-        Loading: 4
-      },
-      Xr = 2,
-      Mr = {
-        UiText: 0,
-        Environment: 6,
-        Hud: 12,
-        Count: 19
-      },
-      hr = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      mr = {
-        SkyTable: 600,
-        SkyImagesReady: 601,
-        SkyTableHeaderBytes: 8,
-        SkyTableEntryBytes: 92,
-        SkyImagesReadyBytes: 32,
-        KindNone: 0,
-        KindCustom: 1,
-        KindEarth: 2,
-        AddedId: 65534,
-        MaxAdded: 32,
-        CubeFaces: 6,
-        Failed: 0
-      },
-      Gr = {
-        Bytes: 88,
-        Inclination: 0,
-        Turbidity: 1,
-        Luminance: 2,
-        Rayleigh: 3,
-        MieCoefficient: 4,
-        MieDirectionalG: 5,
-        Distance: 6,
-        Azimuth: 7,
-        Params: 8,
-        SunPosition: 256,
-        CameraOffsetX: 512,
-        CameraOffsetY: 1024,
-        CameraOffsetZ: 2048,
-        Up: 4096,
-        VertexTint: 8192,
-        UseSunPosition: 16384,
-        Dithering: 32768,
-        InfiniteDistance: 65536,
-        SunPositionAt: 32,
-        CameraOffsetAt: 44,
-        UpAt: 56,
-        VertexTintAt: 68,
-        PresentAt: 80,
-        FlagsAt: 84
-      },
-      Qr = {
-        None: 0,
-        InputOverCapacity: 1,
-        InputTruncated: 2,
-        InputUnknownKind: 3,
-        InputNonFinite: 4,
-        NetOverCapacity: 16,
-        NetTruncated: 17,
-        NetOversize: 18,
-        NetBadKind: 19,
-        NetConnUnknown: 20,
-        NetConnBackwards: 21,
-        WorkerOverCapacity: 32,
-        WorkerTruncated: 33,
-        WorkerUnknownKind: 34,
-        TimeNonFinite: 48,
-        TimeBackwards: 49,
-        GameCallThrew: 50,
-        ResumeUnconsumed: 51,
-        CallLogMismatch: 52,
-        TerrainTextureRefused: 53,
-        TerrainTextureMissing: 54,
-        ShaderPackRefused: 55,
-        ReserveTooLarge: 64,
-        ReserveFailed: 65,
-        GrowFailed: 66,
-        EventOversize: 80,
-        OutputFull: 81,
-        StateCorrupt: 128,
-        OriginRefused: 129,
-        CoreBusy: 138,
-        WorldWorldgenRefused: 88,
-        WorldWorldgenResultMalformed: 89,
-        WorldBlockDataInvalid: 90,
-        WorldNetDecode: 96,
-        WorldChunkId: 97,
-        WorldChunkVoxels: 98,
-        WorldChunkLight: 99,
-        WorldSendFailed: 100,
-        WorldEditInvalid: 101,
-        WorldPlayerInvalid: 102,
-        WorldNoVoxels: 103,
-        WorldStoreCorrupt: 224,
-        WorldWorldgenTrapped: 226,
-        WorldRegistryInvalid: 227,
-        WorldStreamStartInvalid: 228,
-        PresentationRigRefused: 160,
-        PresentationSceneRefused: 161,
-        PresentationModelMissing: 162,
-        PresentationAnimDecode: 163,
-        PresentationSettingDecode: 164,
-        PresentationParticleDecode: 165,
-        PresentationNodeUnknown: 166,
-        PresentationStateFull: 167,
-        PresentationBindingUnfit: 168,
-        PresentationClipUnplayable: 169,
-        PresentationObjectOpsDropped: 170,
-        PresentationImageFailed: 171,
-        PresentationDracoFailure: 144,
-        NetNotGameRoom: 184,
-        NetEnvelope: 185,
-        NetMessageDecode: 186,
-        NetNoHandshake: 187,
-        NetRejoin: 188,
-        NetHandshake: 189,
-        NetSchemaDesync: 136,
-        ReplicationUnknownType: 192,
-        ReplicationBadId: 193,
-        ReplicationFull: 194,
-        ReplicationNamesFull: 195,
-        ReplicationRosterFull: 196,
-        ReplicationEffectsFull: 197,
-        ReplicationNoDecoder: 198,
-        ReplicationResetFailed: 137,
-        OptionsMalformed: 56,
-        OptionsRecordBad: 57,
-        ItemsDeadlinesFull: 73,
-        ItemsThrowablesFull: 75,
-        ItemsSendLatchFull: 76,
-        ItemsBadSlotJson: 77,
-        ItemsUnknownItem: 78,
-        ItemsMessageDecode: 79,
-        ItemsRecipeBad: 82,
-        ItemsSendFailed: 83,
-        ItemsMarkerLost: 84,
-        ItemsCallStackFull: 85,
-        ItemsUiDropsFull: 272,
-        ItemsReplayRefused: 273,
-        ApiCmdUnknownKind: 67,
-        ApiCmdBadLength: 68,
-        ApiCmdTruncated: 69,
-        ApiQueryBadArgs: 70,
-        ApiScratchTooLarge: 71,
-        AudioUnknownSound: 86,
-        JobsRefused: 104,
-        JobsResultMalformed: 105,
-        JobsUnknownJob: 106,
-        JobsWorkerIndexInvalid: 107,
-        JobsWorkerOutFull: 108,
-        JobsTablesRefused: 109,
-        JobsVisInputRefused: 110,
-        JobsKeyInvalid: 111,
-        JobsTrapped: 288,
-        JobsTrapGaveUp: 289,
-        JobsTablesRetired: 290,
-        JobsHeapGaveUp: 291,
-        JobsTablesTrapped: 232,
-        JobsWorkerTablesRefused: 233,
-        EffectsUnknownPreset: 256,
-        EffectsParticleCmdBad: 257,
-        EffectsParticleKeysFull: 258,
-        EffectsUnknownAnchor: 259,
-        EffectsGrowingFull: 260,
-        EffectsMessageDecode: 261,
-        EnvUnknownSky: 264,
-        EnvSkyTableBad: 265,
-        EnvSkyRowsRefused: 266,
-        EnvSkyReleasesLost: 267,
-        EnvOverlayRowsRefused: 268,
-        SendsSendRefused: 58,
-        SendsSendMalformed: 59,
-        SendsSendQueueFull: 60,
-        SendsAntiCheatRecordBad: 61,
-        SendsSendFailed: 62,
-        RenderDeviceLost: 176,
-        RenderSceneRowNotDrawn: 177,
-        RenderChunkMeshNotDrawn: 178,
-        RenderShaderPackNotRun: 179,
-        RenderInternal: 180,
-        RenderCaveCullingOff: 181,
-        RenderGlErrorAfterRestore: 182,
-        RenderSerialLinks: 183,
-        RenderOutOfMemory: 200,
-        RenderValidation: 201,
-        RenderSurfaceUnusable: 202,
-        RenderPipelineFailed: 203,
-        RenderStateCorrupt: 204,
-        RenderDeviceUnrecoverable: 205,
-        PlayerMessageDecode: 112,
-        PlayerMovementFailed: 113,
-        PlayerPhysicsFailed: 114,
-        PlayerConfirmQueueFull: 115,
-        PlayerSendFailed: 116,
-        PlayerBadPhysicsState: 117,
-        PlayerBadOverride: 118,
-        PlayerNonFinitePosition: 119,
-        PlayerEventsFull: 120,
-        PlayerMultiplierSetDropped: 121,
-        CameraNonFinite: 126,
-        CameraCmdBad: 127,
-        CameraScriptedPoseRefused: 296,
-        InputBadKey: 122,
-        InputBadAction: 123,
-        InputBadTouch: 124,
-        InputEdgesFull: 125,
-        ReplayDrops: 87,
-        ReplayRecorderDrops: 304
-      },
-      Vr = 8,
-      zr = {
-        GameCodeMessage: 4,
-        NewOtherEntitySettings: 23,
-        NewClientOptions: 37,
-        Chat: 64,
-        ChatRemoved: 108,
-        UiRequestPopup: 8,
-        TaskProgress: 9,
-        CustomKillfeed: 15,
-        TopRightHelper: 24,
-        NewUiRequest: 51,
-        PlayerKilled: 61,
-        OverShopInfo: 43,
-        ShowShopTutorial: 76,
-        SetCookie: 0,
-        LeaveValues: 85,
-        CustomAnalyticsEvent: 31,
-        ProgressionEvent: 19,
-        ResourceEvent: 22,
-        LeaderboardResponse: 30,
-        ResumeComplete: 105,
-        ProgressBarUpdate: 33,
-        RemoveMiddleScreenBar: 90,
-        WorldVariation: 5,
-        EditItemCraftingRecipes: 78
-      },
-      Ur = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+    var qU = yU(39834),
+      RU = yU(11120);
+    const DU = [],
+      VU = [],
+      kU = [],
+      MU = [];
+    for (const nU of Object.keys(RU.m))(0, qU.f)(nU) ? DU.push(nU) : (0, qU.m)(nU) && VU.push(nU), (0, qU.i)(nU) && kU.push(nU), (nU.includes(" Bed Head") || nU.includes(" Strongbed Head")) && MU.push(nU);
+    const ZU = {
+      leafBeds: DU,
+      woolBeds: VU,
+      strongBeds: kU,
+      beds: [...DU, ...VU, ...kU],
+      bedHeads: MU,
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  7938: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU,
+      h: () => RU,
+      i: () => MU,
+      l: () => DU,
+      m: () => ZU,
+      n: () => qU,
+      o: () => kU
+    });
+    let qU = function(UU) {
+        return UU[UU.DEFAULT = 0] = "DEFAULT", UU[UU.BOAT = 1] = "BOAT", UU[UU.GLIDER = 2] = "GLIDER", UU[UU.BALLOON = 3] = "BALLOON", UU[UU.SLEEPING = 4] = "SLEEPING", UU[UU.RIDING_MOB = 5] = "RIDING_MOB", UU[UU.CAR = 6] = "CAR", UU[UU.HOVERCRAFT = 7] = "HOVERCRAFT", UU
+      }({}),
+      RU = function(UU) {
+        return UU[UU.WOOD = 0] = "WOOD", UU[UU.OBSIDIAN = 1] = "OBSIDIAN", UU[UU.SPEED = 2] = "SPEED", UU
+      }({}),
+      DU = function(UU) {
+        return UU[UU.WOOD = 0] = "WOOD", UU[UU.IRON = 1] = "IRON", UU[UU.GOLD = 2] = "GOLD", UU[UU.DIAMOND = 3] = "DIAMOND", UU
+      }({}),
+      VU = function(UU) {
+        return UU[UU.YELLOW = 0] = "YELLOW", UU[UU.WHITE = 1] = "WHITE", UU[UU.RED = 2] = "RED", UU[UU.PURPLE = 3] = "PURPLE", UU[UU.PINK = 4] = "PINK", UU[UU.ORANGE = 5] = "ORANGE", UU[UU.MAGENTA = 6] = "MAGENTA", UU[UU.LIME = 7] = "LIME", UU[UU.LIGHT_GRAY = 8] = "LIGHT_GRAY", UU[UU.LIGHT_BLUE = 9] = "LIGHT_BLUE", UU[UU.GREEN = 10] = "GREEN", UU[UU.GRAY = 11] = "GRAY", UU[UU.CYAN = 12] = "CYAN", UU[UU.BROWN = 13] = "BROWN", UU[UU.BLUE = 14] = "BLUE", UU[UU.BLACK = 15] = "BLACK", UU
+      }({}),
+      kU = function(UU) {
+        return UU[UU.ROTATION_1 = 0] = "ROTATION_1", UU[UU.ROTATION_2 = 1] = "ROTATION_2", UU[UU.ROTATION_3 = 2] = "ROTATION_3", UU[UU.ROTATION_4 = 3] = "ROTATION_4", UU
+      }({}),
+      MU = function(UU) {
+        return UU[UU.KART = 0] = "KART", UU[UU.OFF_ROADER = 1] = "OFF_ROADER", UU[UU.CAR = 2] = "CAR", UU[UU.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", UU[UU.ARMORED_CAR = 4] = "ARMORED_CAR", UU[UU.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", UU[UU.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", UU[UU.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", UU
+      }({});
+    qU.DEFAULT, qU.BOAT, RU.SPEED, qU.GLIDER, DU.DIAMOND, qU.BALLOON, VU.BLACK, qU.SLEEPING, kU.ROTATION_4, qU.RIDING_MOB, qU.CAR, MU.MOONSTONE_MINING_DRILL, qU.HOVERCRAFT;
+    let ZU = function(UU) {
+      return UU[UU.NORMAL = 0] = "NORMAL", UU[UU.GLIDING = 1] = "GLIDING", UU[UU.FLOATING = 2] = "FLOATING", UU
+    }({})
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

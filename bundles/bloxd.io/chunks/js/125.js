@@ -1,364 +1,806 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  38515: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => kr
+  6381: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => hU
     });
-    var pr = tr(1218),
-      sr = tr.n(pr),
-      Kr = tr(72),
-      Cr = tr(5728),
-      br = tr(1423);
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(1721),
+      VU = yU(1812),
+      kU = yU(5414),
+      MU = yU(142),
+      ZU = yU(4347),
+      nU = yU(5430),
+      TU = yU(1548);
 
-    function kr(rr) {
+    function hU(UU) {
       let {
-        locked: Lr,
-        children: tr
-      } = rr;
-      const pr = (0, Kr.useRef)(null),
-        kr = (0, Cr.b)(pr, "y");
-      return (0, br.jsx)("div", {
-        ref: pr,
-        className: sr()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: kr.before,
-          CreateCustomLobbyBodyMoreBelow: kr.after
-        }),
-        "data-pad-ignore": Lr || void 0,
-        children: tr
+        game: oU
+      } = UU;
+      const yU = (0, MU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        qU = (0, ZU.e)(oU, yU),
+        hU = (0, kU.f)(qU),
+        PU = void 0 !== hU.blurhash;
+      return (0, TU.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [hU.isLoading && !PU && (0, TU.jsx)(VU.b, {
+          loaderType: "Secondary"
+        }), !hU.failed && (null !== hU.src || PU) && (0, TU.jsx)("div", {
+          className: RU()("SchematicImage", nU.i, {
+            SchematicImageFadeIn: hU.fadeIn && !PU
+          }),
+          style: (0, nU.h)(hU),
+          children: (0, TU.jsx)(nU.e, {
+            image: hU
+          })
+        }), hU.failed && (0, TU.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, TU.jsx)(DU.c, {
+            name: "face-dizzy"
+          })
+        })]
       })
     }
   },
-  38673: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      showFirstWorldSetupPopup: () => ar
+  6517: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => CU
     });
-    tr(6197), tr(38504);
-    var pr = tr(5780),
-      sr = tr(72),
-      Kr = tr(5741),
-      Cr = tr(1317),
-      br = tr(1583),
-      kr = tr(38515),
-      Sr = tr(6200),
-      Rr = tr(1678),
-      Nr = tr(5079),
-      yr = tr(38513),
-      qr = tr(5778),
-      Br = tr(1423);
+    var qU = yU(68),
+      RU = yU(1350),
+      DU = yU.n(RU),
+      VU = yU(6440),
+      kU = yU(1812),
+      MU = yU(1440),
+      ZU = yU(5004),
+      nU = yU(5142),
+      TU = yU(1721),
+      hU = yU(5013),
+      PU = yU(6519),
+      pU = yU(6527),
+      mU = yU(1548);
 
-    function ar(rr) {
-      const Lr = {
-        requested: !1,
-        closed: !1
-      };
-      br.NotificationProvider.showCustomPopup({
-        body: tr => (0, Br.jsx)(er, {
-          flow: Lr,
-          close: tr,
-          ...rr
-        }),
-        middleScreenPopupClassName: "CreateCustomLobbyPopup",
-        onClose: () => {
-          Lr.closed = !0, Lr.requested || (0, qr.g)()
+    function CU(UU) {
+      let {
+        folderName: oU,
+        onTexturePackUpdated: RU,
+        disabled: CU = !1,
+        maxFileSizeMb: wU,
+        packOwner: KU
+      } = UU;
+      const {
+        t: FU
+      } = (0, MU.J)(), [eU, lU] = (0, qU.useState)(!1), [sU, rU] = (0, qU.useState)(null), [aU, OU] = (0, qU.useState)(null), JU = (0, qU.useRef)(null);
+      async function GU(UU) {
+        lU(!0);
+        try {
+          const oU = await (0, ZU.t)(UU);
+          if ("customGame" === KU && (0, nU.i)(oU)) return void rU(FU(nU.b));
+          if (void 0 !== wU) {
+            const UU = JSON.stringify(oU).length / 1048576;
+            if (UU > wU) return void rU(FU("customTexturePack:packTooBig", {
+              size: UU.toFixed(1),
+              max: wU
+            }))
+          }
+          rU(null), OU(null), RU(oU), JU.current = oU,
+            function(UU, oU) {
+              const qU = UU.modelOverrides;
+              qU && Promise.all([yU.e(256), yU.e(255)]).then((() => yU(36626))).then((yU => {
+                let {
+                  packDisplayName: RU,
+                  refusedPackModels: DU,
+                  packModelSummary: VU
+                } = yU;
+                const kU = RU(UU.metaData);
+                oU(VU(kU, DU(kU, qU, !1)))
+              })).catch((UU => {
+                console.error("Checking the texture pack's models failed:", UU)
+              }))
+            }(oU, (UU => {
+              JU.current === oU && OU(UU)
+            }))
+        } catch (oU) {
+          if (oU instanceof hU.d) {
+            const UU = "customTexturePack:invalidPack" !== oU.translationKey || (0, pU.e)() ? oU.translationKey : "customTexturePack:invalidPackZip";
+            rU((0, PU.j)(FU, UU, oU.params))
+          } else console.error("Couldn't read the texture pack", oU), rU(FU("customTexturePack:errorTitle"))
+        } finally {
+          lU(!1)
         }
+      }
+      const {
+        getRootProps: YU,
+        getInputProps: QU,
+        isDragActive: AU,
+        open: HU
+      } = (0, VU.e)({
+        onDrop: GU,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: CU
+      });
+      return (0, mU.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, mU.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [FU("settingsMenu:customTextureWarning"), ".", (0, mU.jsx)("br", {}), FU("settingsMenu:viewDocumentation"), ":", " ", (0, mU.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), sU && (0, mU.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [FU("general:error"), ": ", sU]
+        }), aU && (0, mU.jsx)("div", {
+          className: "CustomTextureError",
+          children: aU
+        }), (0, mU.jsxs)("div", {
+          ...YU({
+            className: DU()("CustomTextureFolderUpload", {
+              ActiveDrag: AU,
+              Disabled: CU
+            })
+          }),
+          children: [(0, mU.jsx)("input", {
+            ...QU({
+              webkitdirectory: "true"
+            })
+          }), eU && (0, mU.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, mU.jsx)(kU.b, {})
+          }), !eU && !AU && oU && (0, mU.jsxs)(mU.Fragment, {
+            children: [(0, mU.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, mU.jsx)(TU.c, {
+                name: "folder-image"
+              })
+            }), (0, mU.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: oU
+            })]
+          }), !eU && (AU || !oU) && (0, mU.jsxs)(mU.Fragment, {
+            children: [(0, mU.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, mU.jsx)(TU.c, {
+                name: "up-from-bracket"
+              })
+            }), (0, mU.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: FU((0, pU.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !eU && (0, mU.jsx)(pU.c, {
+            disabled: CU,
+            openFolderPicker: HU,
+            onFiles: UU => {
+              GU(UU)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  6527: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => nU,
+      e: () => ZU
+    });
+    var qU = yU(68),
+      RU = yU(1799),
+      DU = yU(1440),
+      VU = yU(99),
+      kU = yU(4972),
+      MU = yU(1548);
+
+    function ZU() {
+      return !(0, VU.isMobile)()
+    }
+
+    function nU(UU) {
+      let {
+        disabled: oU,
+        openFolderPicker: yU,
+        onFiles: VU
+      } = UU;
+      const {
+        t: nU
+      } = (0, DU.J)(), TU = (0, qU.useRef)(null);
+      return (0, MU.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, MU.jsx)("input", {
+          ref: TU,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(UU) {
+            const oU = Array.from(UU.target.files);
+            UU.target.value = "", VU(oU)
+          }
+        }), ZU() && (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: yU,
+          children: nU("general:chooseFolder")
+        }), (0, MU.jsx)(RU.e, {
+          disabled: oU,
+          onClick: () => {
+            (0, kU.f)(TU.current)
+          },
+          children: nU("general:chooseZip")
+        })]
+      })
+    }
+  },
+  6486: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => pU,
+      e: () => eU,
+      g: () => mU,
+      k: () => FU
+    });
+    var qU = yU(68),
+      RU = yU(6488),
+      DU = yU(5675),
+      VU = yU(1695),
+      kU = yU(4802),
+      MU = yU(1350),
+      ZU = yU.n(MU),
+      nU = yU(1687),
+      TU = yU(2105),
+      hU = yU(6512),
+      PU = yU(1548);
+
+    function pU(UU) {
+      let {
+        label: oU,
+        onClick: yU,
+        checked: qU,
+        circleInfoText: RU,
+        className: kU,
+        disabled: MU,
+        note: nU
+      } = UU;
+      return (0, PU.jsxs)("div", {
+        "aria-disabled": MU || void 0,
+        "data-pad-focusable": !0,
+        className: ZU()("SettingBox CheckboxContainer", {
+          [kU]: kU,
+          SettingBoxDisabled: MU
+        }),
+        onClick: () => {
+          MU || yU(!qU)
+        },
+        children: [(0, PU.jsxs)("div", {
+          className: "CheckboxInputAndText",
+          children: [(0, PU.jsx)("label", {
+            className: "CheckboxClickableLabel",
+            children: (0, PU.jsx)(DU.c, {
+              className: "SettingsCheckbox",
+              checked: qU,
+              disabled: MU,
+              onChange: () => {}
+            })
+          }), (0, PU.jsxs)("div", {
+            className: "CheckboxText",
+            children: [oU, RU && (0, PU.jsx)("span", {
+              onClick: UU => UU.stopPropagation(),
+              children: (0, PU.jsx)(VU.e, {
+                className: "SettingsTextInputCircleInfo",
+                hoverInfo: RU
+              })
+            })]
+          })]
+        }), nU && (0, PU.jsx)("div", {
+          className: "SettingNote",
+          children: nU
+        })]
       })
     }
 
-    function er(rr) {
+    function mU(UU) {
       let {
-        flow: Lr,
-        close: tr,
-        onCreating: br,
-        onCreated: ar,
-        onFailedClosed: er,
-        join: Zr
-      } = rr;
-      const {
-        t: vr
-      } = (0, Cr.z)(), [wr, xr] = (0, sr.useState)(pr.w), [jr, gr] = (0, sr.useState)(!1), [cr, lr] = (0, sr.useState)(""), fr = (0, Nr.d)();
-      (0, sr.useEffect)((() => {
-        (0, qr.n)()
+        name: oU,
+        onChange: yU,
+        min: RU,
+        max: DU,
+        step: kU,
+        initValue: MU,
+        circleInfoText: nU,
+        format: TU,
+        className: hU,
+        padStep: pU,
+        disabled: mU = !1,
+        selectableMax: CU,
+        cappedNote: wU,
+        note: FU,
+        onChangeComplete: eU,
+        labelAction: lU
+      } = UU;
+      const [sU, rU] = (0, qU.useState)(MU), aU = (0, qU.useRef)(MU);
+      (0, qU.useEffect)((() => {
+        aU.current = MU, rU(MU)
+      }), [MU]);
+      const OU = void 0 !== CU && CU < DU,
+        JU = OU ? {
+          "--slider-selectable": (CU - RU) / (DU - RU)
+        } : void 0,
+        GU = OU && wU ? wU : FU,
+        YU = (0, PU.jsxs)("div", {
+          className: "SliderText",
+          children: [`${oU}: ${TU?TU(sU):sU}`, nU && (0, PU.jsx)(VU.e, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: nU
+          })]
+        });
+      return (0, PU.jsxs)("div", {
+        className: ZU()("SettingBox SettingsSliderDiv", {
+          [hU]: hU,
+          SettingBoxDisabled: mU,
+          SliderCapped: OU
+        }),
+        style: JU,
+        children: [void 0 === lU && YU, void 0 !== lU && (0, PU.jsxs)("div", {
+          className: "SliderHeader",
+          children: [YU, lU]
+        }), (0, PU.jsx)("div", {
+          className: "SliderDiv",
+          children: (0, PU.jsx)(KU, {
+            value: sU,
+            min: RU,
+            max: DU,
+            step: kU,
+            onChange: UU => {
+              if (OU && UU >= CU && sU === CU) return;
+              const oU = OU ? Math.min(UU, CU) : UU;
+              aU.current = oU, rU(oU), yU(oU)
+            },
+            onChangeComplete: eU && (() => {
+              eU(aU.current)
+            }),
+            format: TU,
+            padStep: pU,
+            disabled: mU
+          })
+        }), GU && (0, PU.jsx)("div", {
+          className: "SettingNote",
+          children: GU
+        })]
+      })
+    }
+    const CU = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+
+    function wU(UU) {
+      var oU;
+      return (null !== (oU = String(UU).split(".")[1]) && void 0 !== oU ? oU : "").length
+    }
+
+    function KU(UU) {
+      let {
+        value: oU,
+        min: yU,
+        max: DU,
+        step: VU,
+        onChange: kU,
+        orientation: MU,
+        reverse: ZU,
+        setIsChanging: nU,
+        tooltip: TU,
+        labels: pU,
+        handleLabel: mU,
+        format: KU,
+        onChangeStart: FU,
+        onChangeComplete: eU,
+        padStep: lU,
+        disabled: sU = !1
+      } = UU;
+      const rU = (0, qU.useRef)(null),
+        aU = (0, qU.useRef)(null);
+      (0, qU.useLayoutEffect)((() => {
+        var UU, oU, yU;
+        const qU = null !== (UU = null === (oU = rU.current) || void 0 === oU ? void 0 : oU.querySelector(".rangeslider")) && void 0 !== UU ? UU : null;
+        null === qU || void 0 === qU || qU.setAttribute("data-pad-slider", ""), null === qU || void 0 === qU || qU.setAttribute("data-pad-focusable", ""), null === qU || void 0 === qU || null === (yU = qU.querySelector(".rangeslider__handle")) || void 0 === yU || yU.setAttribute("data-pad-slider-handle", ""), aU.current = qU
+      }), []), (0, qU.useLayoutEffect)((() => {
+        var UU, oU;
+        sU ? null === (UU = aU.current) || void 0 === UU || UU.setAttribute("aria-disabled", "true") : null === (oU = aU.current) || void 0 === oU || oU.removeAttribute("aria-disabled")
+      }), [sU]);
+      const OU = Math.max(wU(VU), wU(yU)),
+        JU = UU => {
+          if (UU >= DU) return DU;
+          if (UU <= yU) return yU;
+          const oU = Number((Math.round((UU - yU) / VU) * VU + yU).toFixed(OU));
+          return Math.min(DU, Math.max(yU, oU))
+        },
+        GU = (0, qU.useRef)(eU);
+      GU.current = eU, (0, qU.useEffect)((() => {
+        const UU = rU.current;
+        if (!UU) return;
+        const oU = UU => {
+          var oU;
+          CU.has(UU.key) && (null === (oU = GU.current) || void 0 === oU || oU.call(GU))
+        };
+        return UU.addEventListener("keyup", oU), () => {
+          UU.removeEventListener("keyup", oU)
+        }
       }), []);
-      const ur = rr => ({
-        isEnabled: () => wr.plugins[rr],
-        UH: Lr => {
-          (0, qr.i)({
-            plugin: rr,
-            enabled: Lr
-          }), xr({
-            ...wr,
-            plugins: {
-              ...wr.plugins,
-              [rr]: Lr
+      const YU = (0, qU.useRef)(null),
+        QU = (0, qU.useRef)((() => {}));
+      QU.current = () => {
+        null === nU || void 0 === nU || nU(!1), null === eU || void 0 === eU || eU()
+      }, (0, qU.useLayoutEffect)((() => {
+        const UU = YU.current,
+          oU = rU.current;
+        let yU = !1;
+        const qU = () => {
+            UU.state.active && UU.handleEnd()
+          },
+          RU = UU => {
+            yU = Array.from(UU.touches).some((UU => UU.target instanceof Node && oU.contains(UU.target))), "touchcancel" !== UU.type || yU || qU()
+          },
+          DU = () => {
+            yU || document.hasFocus() || qU()
+          },
+          VU = UU => {
+            yU || UU.buttons !== 1 << [0, 2, 1][UU.button] || qU()
+          };
+        return oU.addEventListener("touchstart", RU, !0), oU.addEventListener("touchend", RU, !0), oU.addEventListener("touchcancel", RU, !0), window.addEventListener("blur", DU), document.addEventListener("mousedown", VU, !0), () => {
+          oU.removeEventListener("touchstart", RU, !0), oU.removeEventListener("touchend", RU, !0), oU.removeEventListener("touchcancel", RU, !0), window.removeEventListener("blur", DU), document.removeEventListener("mousedown", VU, !0), document.removeEventListener("mousemove", UU.handleDrag), document.removeEventListener("mouseup", UU.handleEnd), UU.state.active && QU.current()
+        }
+      }), []);
+      const AU = (0, qU.useRef)(!1);
+      return (0, hU.g)(aU, {
+        adjust: UU => {
+          if (sU) return;
+          const qU = null !== lU && void 0 !== lU ? lU : Math.max(VU, Math.round((DU - yU) / 20 / VU) * VU),
+            RU = JU(oU + UU * qU * (ZU ? -1 : 1));
+          RU !== oU && (null === FU || void 0 === FU || FU(), kU(RU), null === eU || void 0 === eU || eU())
+        },
+        setFraction: UU => {
+          if (sU) return;
+          const qU = JU(yU + (ZU ? 1 - UU : UU) * (DU - yU));
+          qU !== oU && (AU.current || (AU.current = !0, null === FU || void 0 === FU || FU()), kU(qU))
+        },
+        endDrag: () => {
+          AU.current && (AU.current = !1, null === eU || void 0 === eU || eU())
+        }
+      }), (0, PU.jsx)("div", {
+        ref: rU,
+        style: {
+          display: "contents"
+        },
+        children: (0, PU.jsx)(RU.d, {
+          ref: YU,
+          value: oU,
+          min: yU,
+          max: DU,
+          step: VU,
+          onChange: (UU, oU) => {
+            if ("keydown" !== oU.type) {
+              if ("mousemove" === oU.type && 0 === oU.buttons) return void YU.current.handleEnd();
+              if (YU.current.state.limit <= 0) return
+            }
+            kU(JU(UU))
+          },
+          orientation: MU,
+          reverse: ZU,
+          tooltip: TU,
+          labels: pU,
+          handleLabel: mU,
+          format: KU,
+          onChangeStart: () => {
+            null === FU || void 0 === FU || FU(), null === nU || void 0 === nU || nU(!0)
+          },
+          onChangeComplete: () => {
+            QU.current()
+          }
+        })
+      })
+    }
+    async function FU() {
+      const UU = nU.NotificationProvider.showPromptPopup({
+        title: "settingsMenu:reloadPagePopupTitle",
+        subtitle: "settingsMenu:reloadPagePopupSubtitle",
+        confirmText: "settingsMenu:reloadPagePopupConfirm",
+        confirmTooltip: "",
+        cancelText: "general:cancel",
+        cancelTooltip: ""
+      });
+      !0 === await UU.getResult() && (0, TU.reloadBloxd)()
+    }
+
+    function eU(UU) {
+      let {
+        label: oU,
+        options: yU,
+        value: qU,
+        onChange: RU,
+        circleInfoText: DU
+      } = UU;
+      return (0, PU.jsxs)("div", {
+        className: "SettingBox SegmentedSettingRow",
+        children: [(0, PU.jsxs)("div", {
+          className: "SliderText",
+          children: [oU, DU && (0, PU.jsx)(VU.e, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: DU
+          })]
+        }), (0, PU.jsx)(kU.d, {
+          ariaLabel: oU,
+          options: yU,
+          value: qU,
+          onChange: RU
+        })]
+      })
+    }
+  },
+  6483: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => CU,
+      h: () => wU
+    });
+    var qU = yU(5004),
+      RU = yU(2720),
+      DU = yU(68),
+      VU = yU(1350),
+      kU = yU.n(VU),
+      MU = yU(1812),
+      ZU = yU(5001),
+      nU = yU(1687),
+      TU = yU(6486),
+      hU = yU(6517),
+      PU = yU(770),
+      pU = yU(6534),
+      mU = yU(1548);
+
+    function CU(UU) {
+      var oU;
+      let {
+        setApplySettingsCallback: yU
+      } = UU;
+      const [, VU] = (0, DU.useReducer)((UU => UU + 1), 0), kU = (0, DU.useRef)(!1), MU = (0, DU.useRef)(null);
+
+      function CU(UU, oU) {
+        ZU.d.setFromJson(UU, "player");
+        const qU = ZU.d.saveTexturePack();
+        if (PU.L) {
+          const UU = ZU.d.toJson();
+          qU.then((oU => {
+            oU && (0, pU.c)(UU)
+          }))
+        } else kU.current ||= oU, MU.current !== ZU.d.getId() || ZU.d.getId() === RU.r.CUSTOM && kU.current ? yU((() => TU.k)) : yU(null);
+        VU()
+      }
+      async function KU(UU) {
+        if (ZU.d.getId() !== UU.metaData.id) {
+          if (ZU.d.getId() === RU.r.CUSTOM && ZU.d.getFromFolderName()) {
+            const UU = nU.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              destructive: !0,
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await UU.getResult()) return
+          }
+          CU(UU, !1)
+        }
+      }(0, DU.useEffect)((() => {
+        MU.current = ZU.d.getId()
+      }), []);
+      const FU = qU.e,
+        eU = [FU, ...Object.values(RU.r).filter((UU => UU !== FU))];
+      return (0, mU.jsx)(mU.Fragment, {
+        children: (0, mU.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, mU.jsx)("div", {
+            className: "TexturePackList",
+            children: eU.map((UU => (0, mU.jsx)(wU, {
+              id: UU,
+              isSelected: UU === ZU.d.getId(),
+              setSelected: KU
+            }, UU)))
+          }), ZU.d.getId() === RU.r.CUSTOM && (0, mU.jsx)(hU.b, {
+            folderName: null !== (oU = ZU.d.getFromFolderName()) && void 0 !== oU ? oU : null,
+            onTexturePackUpdated: function(UU) {
+              CU(UU, !0)
+            },
+            packOwner: "player"
+          })]
+        })
+      })
+    }
+
+    function wU(UU) {
+      let {
+        id: oU,
+        isSelected: yU,
+        setSelected: VU,
+        disabled: ZU = !1
+      } = UU;
+      const [nU, TU] = (0, DU.useState)(!0), [hU, PU] = (0, DU.useState)(""), [pU, CU] = (0, DU.useState)(""), [wU, KU] = (0, DU.useState)(""), FU = (0, DU.useRef)({});
+      return (0, DU.useEffect)((() => {
+        (0, qU.r)(oU).then((UU => {
+          var oU;
+          UU && (FU.current = UU, TU(!1), PU(FU.current.metaData.name), CU(FU.current.metaData.author), KU(null !== (oU = FU.current.metaData.previewImage) && void 0 !== oU ? oU : ""))
+        })).catch((UU => {
+          console.warn(`Failed to fetch texture pack ${oU}`, UU)
+        }))
+      }), [oU]), (0, mU.jsxs)("div", {
+        "data-pad-focusable": !0,
+        "aria-disabled": ZU || void 0,
+        className: kU()("TexturePack", {
+          Selected: yU,
+          Custom: oU === RU.r.CUSTOM,
+          Disabled: ZU
+        }),
+        onClick: () => {
+          nU || ZU || VU(FU.current)
+        },
+        children: [(0, mU.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: wU ? `url(${wU})` : void 0
+          }
+        }), nU && (0, mU.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, mU.jsx)(MU.b, {})
+        }), !nU && hU && (0, mU.jsx)("div", {
+          className: "TexturePackName",
+          children: hU
+        }), !nU && pU && (0, mU.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: pU
+        })]
+      })
+    }
+  },
+  6519: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => kU,
+      g: () => VU,
+      j: () => DU
+    });
+    var qU = yU(4459);
+    const RU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+
+    function DU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const qU = {};
+      for (const RU in yU) qU[RU] = `\0${RU}\0`;
+      return UU(oU, qU).replace(/\0(\w+)\0/g, ((UU, oU) => yU[oU]))
+    }
+
+    function VU(UU) {
+      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    }
+
+    function kU(UU) {
+      const oU = new Map(UU.map((UU => [MU(UU).join("."), UU])));
+      if (0 === oU.size) return [];
+      const yU = nU([...oU.values()]);
+      return 0 === yU[0].length ? [] : yU
+    }
+
+    function MU(UU) {
+      return RU.map((oU => oU(UU)))
+    }
+    const ZU = RU.map((UU => new Set(qU.g.map(UU)).size));
+
+    function nU(UU) {
+      const oU = RU.map((oU => new Set(UU.map(oU)))),
+        yU = oU.reduce(((UU, oU) => UU * oU.size), 1),
+        qU = oU.every(((UU, oU) => 1 === UU.size || UU.size === ZU[oU]));
+      if (yU === UU.length && qU) return [RU.filter(((UU, yU) => 1 === oU[yU].size)).map((oU => oU(UU[0])))];
+      let DU = null;
+      for (let VU = 0; VU < RU.length; VU++) {
+        if (1 === oU[VU].size) continue;
+        const yU = TU(UU, RU[VU]).flatMap(nU);
+        (null === DU || yU.length < DU.length) && (DU = yU)
+      }
+      return DU
+    }
+
+    function TU(UU, oU) {
+      const yU = new Map;
+      for (const RU of UU) {
+        var qU;
+        const UU = oU(RU);
+        yU.set(UU, [...null !== (qU = yU.get(UU)) && void 0 !== qU ? qU : [], RU])
+      }
+      return [...yU.values()]
+    }
+  },
+  6512: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU,
+      g: () => VU
+    });
+    var qU = yU(68);
+    const RU = new WeakMap,
+      DU = UU => {
+        var oU;
+        const yU = UU.closest("[data-pad-slider]");
+        return yU && null !== (oU = RU.get(yU)) && void 0 !== oU ? oU : null
+      },
+      VU = (UU, oU) => {
+        const yU = (0, qU.useRef)(oU);
+        yU.current = oU, (0, qU.useEffect)((() => {
+          if (UU.current) return ((UU, oU) => (RU.set(UU, oU), () => {
+            RU.get(UU) === oU && RU.delete(UU)
+          }))(UU.current, {
+            adjust: UU => {
+              yU.current.adjust(UU)
+            },
+            setFraction: UU => {
+              yU.current.setFraction(UU)
+            },
+            endDrag: () => {
+              yU.current.endDrag()
             }
           })
-        }
-      });
-      return (0, Br.jsxs)("div", {
-        className: "CreateCustomLobby",
-        children: [(0, Br.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, Br.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: vr("homePage:myWorld")
-          })
-        }), (0, Br.jsx)(kr.d, {
-          locked: jr,
-          children: (0, Br.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [(0, Br.jsx)(yr.e, {
-              value: wr.defaultGamemode,
-              onChange: rr => {
-                (0, pr.z)(rr) && rr !== wr.defaultGamemode && ((0, qr.i)({
-                  defaultGamemode: rr
-                }), xr({
-                  ...wr,
-                  defaultGamemode: rr
-                }))
-              },
-              showAll: !1,
-              disabled: jr
-            }), (0, Br.jsx)(yr.i, {
-              mapTypes: pr.i,
-              value: wr.mapType,
-              onChange: rr => {
-                (0, pr.D)(rr) && rr !== wr.mapType && ((0, qr.i)({
-                  mapType: rr
-                }), xr({
-                  ...wr,
-                  mapType: rr
-                }))
-              },
-              showAll: !1,
-              disabled: jr
-            }), (0, Br.jsx)(Sr.d, {
-              callbacks: {
-                dayNight: ur("dayNight"),
-                fallDamage: ur("fallDamage"),
-                survivalGuns: ur("survivalGuns")
-              },
-              disabled: jr,
-              advancedMode: !1
-            })]
-          })
-        }), (0, Br.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, Br.jsx)(Rr.j, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: jr,
-            onClick: () => {
-              Lr.requested = !0, gr(!0), br(!0), lr(""), (0, qr.k)(wr), Kr.c.createPersonalWorld(wr).then((rr => {
-                br(!1);
-                const pr = ar(rr);
-                !Lr.closed && fr.current ? (tr(), Zr(rr)) : pr || (0, qr.g)()
-              }), (rr => {
-                if (console.error("Failed to create personal world:", rr), br(!1), Lr.requested = !1, Lr.closed || !fr.current) return (0, qr.g)(), void er(rr);
-                lr(rr.message), gr(!1)
-              }))
-            },
-            children: vr("general:play")
-          }), cr && (0, Br.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: cr
-          })]
-        })]
-      })
-    }
-  },
-  6200: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Sr
-    });
-    var pr = tr(1218),
-      sr = tr.n(pr),
-      Kr = tr(5780),
-      Cr = tr(1317),
-      br = tr(1423);
-    const kr = [...Kr.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
-
-    function Sr(rr) {
-      const {
-        disabled: Lr,
-        hideWrapper: tr
-      } = rr, {
-        t: pr
-      } = (0, Cr.z)(), Sr = rr.advancedMode ? kr.map((Lr => [Lr, rr.callbacks[Lr]])) : Kr.l.map((Lr => [Lr, rr.callbacks[Lr]])), Nr = (0, br.jsx)("div", {
-        className: sr()("PluginsGrid", {
-          SectionBody: !tr
-        }),
-        children: Sr.map((rr => {
-          let [tr, pr] = rr;
-          return (0, br.jsx)(Rr, {
-            plugin: tr,
-            callbacks: pr,
-            disabled: Lr
-          }, tr)
-        }))
-      });
-      return tr ? Nr : (0, br.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, br.jsx)("div", {
-          className: "SectionTitle",
-          children: pr("worldBuilder:pluginsSection")
-        }), Nr]
-      })
-    }
-
-    function Rr(rr) {
-      let {
-        plugin: Lr,
-        callbacks: {
-          isEnabled: tr,
-          UH: pr
-        },
-        disabled: Kr
-      } = rr;
-      const {
-        t: kr
-      } = (0, Cr.z)(), Sr = tr();
-      return (0, br.jsxs)("div", {
-        className: sr()("PluginCard", {
-          PluginCardEnabled: Sr,
-          PluginCardDisabledForm: Kr
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": Kr || void 0,
-        onClick: () => {
-          Kr || pr(!Sr)
-        },
-        children: [(0, br.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, br.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Lr}.png`,
-            alt: Lr
-          })
-        }), (0, br.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, br.jsx)("div", {
-            className: "PluginCardTitle",
-            children: kr(Nr[Lr])
-          }), (0, br.jsx)("div", {
-            className: "PluginCardDescription",
-            children: kr(yr[Lr])
-          })]
-        }), (0, br.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: kr(Sr ? "general:on" : "general:off")
-        })]
-      })
-    }
-    const Nr = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      yr = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
+        }), [UU])
       }
   },
-  38513: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Sr,
-      i: () => Rr
-    });
-    tr(72);
-    var pr = tr(1218),
-      sr = tr.n(pr),
-      Kr = tr(5780),
-      Cr = tr(375),
-      br = tr(1317),
-      kr = tr(1423);
-
-    function Sr(rr) {
-      let {
-        value: Lr,
-        onChange: tr,
-        showAll: pr,
-        disabled: Sr = !1
-      } = rr;
-      const {
-        t: Rr
-      } = (0, br.z)();
-      return (0, kr.jsxs)("div", {
-        className: sr()("BloxdForm GamemodeForm", {
-          BasicOptions: !pr
-        }),
-        children: [(0, kr.jsx)("div", {
-          className: "SectionTitle",
-          children: Rr("classic:defaultGamemode")
-        }), (0, kr.jsx)("div", {
-          className: "SectionBody",
-          children: Kr.I.map((rr => pr || (0, Kr.z)(rr) ? (0, kr.jsx)("button", {
-            type: "button",
-            className: sr()("WorldGamemode", {
-              Selected: Lr === rr
-            }),
-            disabled: Sr,
-            onClick: () => {
-              tr(rr)
-            },
-            style: {
-              "--background-image": `url(${Cr.r[rr]})`
-            },
-            children: Cr.q[rr]
-          }, rr) : null))
-        })]
-      })
+  6537: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      return VU(UU, oU)
     }
 
-    function Rr(rr) {
-      let {
-        mapTypes: Lr,
-        value: tr,
-        onChange: pr,
-        showAll: Sr,
-        disabled: Rr = !1,
-        children: Nr
-      } = rr;
-      const {
-        t: yr
-      } = (0, br.z)();
-      return (0, kr.jsxs)("div", {
-        className: sr()("BloxdForm MapTypeForm", {
-          BasicOptions: !Sr
-        }),
-        children: [(0, kr.jsx)("div", {
-          className: "SectionTitle",
-          children: yr("customLobby:mapType")
-        }), (0, kr.jsx)("div", {
-          className: "SectionBody",
-          children: Lr.map((rr => Sr || (0, Kr.D)(rr) ? (0, kr.jsx)("button", {
-            type: "button",
-            className: sr()("MapType", {
-              Selected: tr === rr
-            }),
-            disabled: Rr,
-            onClick: () => {
-              pr(rr)
-            },
-            style: {
-              "--background-image": `url(${Cr.m[rr]})`
-            },
-            children: Cr.k[rr]
-          }, rr) : null))
-        }), Nr]
-      })
+    function RU(UU, oU) {
+      return VU(DU(UU), DU(oU))
     }
+
+    function DU(UU) {
+      var oU, yU, qU, RU, DU;
+      return {
+        textureOverrides: null !== (oU = UU.textureOverrides) && void 0 !== oU ? oU : {},
+        modelOverrides: null !== (yU = UU.modelOverrides) && void 0 !== yU ? yU : {},
+        skyBoxes: null !== (qU = UU.skyBoxes) && void 0 !== qU ? qU : {},
+        customCss: null !== (RU = UU.customCss) && void 0 !== RU ? RU : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (DU = UU.animations) && void 0 !== DU ? DU : {}
+      }
+    }
+
+    function VU(UU, oU) {
+      if (UU === oU) return !0;
+      if ("object" !== typeof UU || "object" !== typeof oU || null === UU || null === oU || Array.isArray(UU) !== Array.isArray(oU)) return !1;
+      const yU = UU,
+        qU = oU,
+        RU = Object.keys(yU);
+      return RU.length === Object.keys(qU).length && RU.every((UU => Object.prototype.hasOwnProperty.call(qU, UU) && VU(yU[UU], qU[UU])))
+    }
+    yU.d(oU, {
+      b: () => RU,
+      e: () => qU
+    })
   },
-  6197: () => {},
-  38504: () => {}
+  6534: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => VU,
+      g: () => kU
+    });
+    var qU = yU(2720),
+      RU = yU(6537);
+    let DU = null;
+
+    function VU(UU) {
+      DU = {
+        pack: UU.metaData.id === qU.c ? null : UU
+      }
+    }
+
+    function kU(UU) {
+      return !(null === DU || !(0, RU.e)(DU.pack, UU)) && (DU = null, !0)
+    }
+  }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,152 +1,152 @@
-export const id = 79;
-export const ids = [79, 191];
+export const id = 80;
+export const ids = [80, 190];
 export const modules = {
-  38839: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => er,
-      g: () => Zr,
-      j: () => yr,
-      l: () => Nr
+  39550: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => CU,
+      d: () => wU,
+      h: () => hU,
+      i: () => TU
     });
-    var pr = tr(35935),
-      sr = tr(3672),
-      Kr = tr(3677),
-      Cr = tr(10141),
-      br = tr(1669),
-      kr = tr(72),
-      Sr = tr(88),
-      Rr = tr(1423);
+    var qU = yU(36417),
+      RU = yU(3796),
+      DU = yU(3799),
+      VU = yU(10471),
+      kU = yU(1793),
+      MU = yU(68),
+      ZU = yU(76),
+      nU = yU(1548);
 
-    function Nr() {
-      var rr;
-      return (0, br.g)(sr.g, (0, sr.A)()), (0, Rr.jsx)(Rr.Fragment, {
-        children: null === (rr = (0, sr.A)()) || void 0 === rr ? void 0 : rr.content
+    function TU() {
+      var UU;
+      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
+        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function yr(rr) {
-      var Lr;
+    function hU(UU) {
+      var oU;
       let {
-        show: tr
-      } = rr;
-      (0, br.g)(sr.g, (0, sr.A)());
-      const Sr = null === (Lr = (0, sr.A)()) || void 0 === Lr ? void 0 : Lr.menu;
-      return (0, kr.useEffect)((() => {
-        var rr;
-        tr || (null === Sr || void 0 === Sr || null === (rr = Sr.onClose) || void 0 === rr || rr.call(Sr), (0, Kr.u)())
-      }), [tr, Sr]), (0, kr.useEffect)((() => tr ? (0, Cr.d)(Kr.x, Kr.h) : void 0), [tr]), (0, Rr.jsx)(pr.c, {
-        showing: tr,
+        show: yU
+      } = UU;
+      (0, kU.l)(RU.f, (0, RU.D)());
+      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
+      return (0, MU.useEffect)((() => {
+        var UU;
+        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
+      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
+        showing: yU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Sr || void 0 === Sr ? void 0 : Sr.content
+        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
       })
     }
-    const qr = new Map,
-      Br = new Set;
+    const PU = new Map,
+      pU = new Set;
 
-    function ar(rr, Lr) {
-      Lr ? qr.set(rr, Lr) : qr.delete(rr);
-      for (const tr of Br) tr()
+    function mU(UU, oU) {
+      oU ? PU.set(UU, oU) : PU.delete(UU);
+      for (const yU of pU) yU()
     }
 
-    function er(rr) {
+    function CU(UU) {
       let {
-        placement: Lr = "bottom"
-      } = rr;
-      const tr = (0, kr.useRef)(null);
-      return (0, kr.useLayoutEffect)((() => {
-        const rr = tr.current;
-        return ar(Lr, rr), () => {
-          qr.get(Lr) === rr && ar(Lr, null)
+        placement: oU = "bottom"
+      } = UU;
+      const yU = (0, MU.useRef)(null);
+      return (0, MU.useLayoutEffect)((() => {
+        const UU = yU.current;
+        return mU(oU, UU), () => {
+          PU.get(oU) === UU && mU(oU, null)
         }
-      }), [Lr]), (0, Rr.jsx)("div", {
-        ref: tr,
-        id: `clientGameHud-${Lr}`,
+      }), [oU]), (0, nU.jsx)("div", {
+        ref: yU,
+        id: `clientGameHud-${oU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Zr(rr) {
+    function wU(UU) {
       let {
-        children: Lr,
-        placement: tr = "bottom"
-      } = rr;
-      const [pr, sr] = (0, kr.useState)((() => {
-        var rr;
-        return null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null
+        children: oU,
+        placement: yU = "bottom"
+      } = UU;
+      const [qU, RU] = (0, MU.useState)((() => {
+        var UU;
+        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
       }));
-      return (0, kr.useEffect)((() => {
-        const rr = () => {
-          var rr;
-          sr(null !== (rr = qr.get(tr)) && void 0 !== rr ? rr : null)
+      return (0, MU.useEffect)((() => {
+        const UU = () => {
+          var UU;
+          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
         };
-        return Br.add(rr), rr(), () => {
-          Br.delete(rr)
+        return pU.add(UU), UU(), () => {
+          pU.delete(UU)
         }
-      }), [tr]), pr ? (0, Sr.createPortal)(Lr, pr) : null
+      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
     }
   },
-  38869: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => ar,
-      g: () => gr
+  39582: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => mU,
+      d: () => sU
     });
-    tr(35899);
-    var pr = tr(72),
-      sr = tr(1669),
-      Kr = tr(2237),
-      Cr = tr(2282),
-      br = tr(26),
-      kr = tr(3644),
-      Sr = tr(38874),
-      Rr = tr(38878),
-      Nr = tr(35886),
-      yr = tr(35894),
-      qr = tr(35908),
-      Br = tr(1423);
-    const ar = (0, pr.memo)((function() {
-      var rr;
+    yU(36387);
+    var qU = yU(68),
+      RU = yU(1793),
+      DU = yU(2335),
+      VU = yU(2385),
+      kU = yU(21),
+      MU = yU(3761),
+      ZU = yU(39584),
+      nU = yU(39586),
+      TU = yU(36374),
+      hU = yU(36380),
+      PU = yU(36394),
+      pU = yU(1548);
+    const mU = (0, qU.memo)((function() {
+      var UU;
       const {
-        isTouchScreen: Lr,
-        clientEscMenuOptions: tr,
-        scriptedCameraFacing: Kr,
-        crosshairShownOverride: ar,
-        crosshairGameView: Zr
-      } = (0, br.q)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), vr = (0, kr.g)("gunshotOrigin"), wr = (0, pr.useRef)(null), xr = (0, pr.useRef)(!1), [jr, cr] = (0, pr.useState)(er);
-      (0, sr.d)("cameraZoomSet", cr), (0, pr.useEffect)((() => {
-        cr(er())
+        isTouchScreen: oU,
+        clientEscMenuOptions: yU,
+        scriptedCameraFacing: DU,
+        crosshairShownOverride: mU,
+        crosshairGameView: wU
+      } = (0, kU.q)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), KU = (0, MU.g)("gunshotOrigin"), FU = (0, qU.useRef)(null), eU = (0, qU.useRef)(!1), [lU, rU] = (0, qU.useState)(CU);
+      (0, RU.i)("cameraZoomSet", rU), (0, qU.useEffect)((() => {
+        rU(CU())
       }), []);
-      const lr = (0, Cr.i)("heldItemAim"),
-        ur = lr.gun,
-        Hr = (0, qr.h)(),
-        Er = (0, pr.useRef)(Hr);
-      Er.current = Hr;
-      const [Yr, Fr] = (0, pr.useState)(!1);
-      (0, pr.useEffect)((() => (0, Rr.f)("crosshairAccuracy", gr)), []), (0, sr.d)("mouseState", (rr => {
+      const aU = (0, VU.i)("heldItemAim"),
+        JU = aU.gun,
+        GU = (0, PU.d)(),
+        YU = (0, qU.useRef)(GU);
+      YU.current = GU;
+      const [QU, AU] = (0, qU.useState)(!1);
+      (0, qU.useEffect)((() => (0, nU.g)("crosshairAccuracy", sU)), []), (0, RU.i)("mouseState", (UU => {
         let {
-          isDown: Lr
-        } = rr;
-        xr.current = Lr, wr.current && (wr.current.style.transform = (0, yr.c)(Lr, Er.current.growOnClick)), "shapes" === Er.current.style && Fr(Lr)
+          isDown: oU
+        } = UU;
+        eU.current = oU, FU.current && (FU.current.style.transform = (0, hU.g)(oU, YU.current.growOnClick)), "shapes" === YU.current.style && AU(oU)
       }));
-      const ir = (0, Nr.f)(Lr, tr.touchActionButtons);
-      return (null !== (rr = (0, Sr.e)(Zr, ar)) && void 0 !== rr ? rr : (0, Sr.l)(lr, jr > 1, ir, vr)) ? "movement" === Kr || "cursor" === Kr ? null : (0, Br.jsxs)(Br.Fragment, {
-        children: [ur && (0, Br.jsx)(fr, {
-          custom: Hr.forGuns && "shapes" === Hr.style ? Hr : null,
-          touch: Lr
-        }), !ur && (0, Br.jsx)(yr.b, {
-          settings: Hr,
-          touch: Lr,
-          pressRef: wr,
-          pressed: "shapes" === Hr.style ? Yr : xr.current
+      const HU = (0, TU.f)(oU, yU.touchActionButtons);
+      return (null !== (UU = (0, ZU.d)(wU, mU)) && void 0 !== UU ? UU : (0, ZU.l)(aU, lU > 1, HU, KU)) ? "movement" === DU || "cursor" === DU ? null : (0, pU.jsxs)(pU.Fragment, {
+        children: [JU && (0, pU.jsx)(OU, {
+          custom: GU.forGuns && "shapes" === GU.style ? GU : null,
+          touch: oU
+        }), !JU && (0, pU.jsx)(hU.e, {
+          settings: GU,
+          touch: oU,
+          pressRef: FU,
+          pressed: "shapes" === GU.style ? QU : eU.current
         })]
       }) : null
     }));
 
-    function er() {
-      return Kr.gameBridge.lookup("cameraZoom", null)
+    function CU() {
+      return DU.gameBridge.lookup("cameraZoom", null)
     }
-    const Zr = [{
+    const wU = [{
         current: null
       }, {
         current: null
@@ -155,340 +155,340 @@ export const modules = {
       }, {
         current: null
       }],
-      vr = {
+      KU = {
         current: null
       },
-      wr = {
+      FU = {
         current: null
       };
-    let xr = 0,
-      jr = 0;
+    let eU = 0,
+      lU = 0;
 
-    function gr(rr) {
-      jr = rr, Zr[0].current || vr.current || wr.current ? lr(rr) : xr = rr
+    function sU(UU) {
+      lU = UU, wU[0].current || KU.current || FU.current ? aU(UU) : eU = UU
     }
 
-    function cr(rr) {
-      return ((0, Sr.h)(rr) - (0, Sr.h)(0)) * window.innerHeight / 100
+    function rU(UU) {
+      return ((0, ZU.h)(UU) - (0, ZU.h)(0)) * window.innerHeight / 100
     }
 
-    function lr(rr) {
-      var Lr;
-      if (null === (Lr = wr.current) || void 0 === Lr || Lr.call(wr, cr(rr)), Zr[0].current) {
-        const Lr = `${(0,Sr.h)(rr)}vh`;
-        Zr[0].current.style.transform = `translateX(calc(0px - ${Lr}))`, Zr[1].current.style.transform = `translateX(calc(0px + ${Lr}))`, Zr[2].current.style.transform = `translateY(calc(0px - ${Lr}))`, Zr[3].current.style.transform = `translateY(calc(0px + ${Lr}))`
+    function aU(UU) {
+      var oU;
+      if (null === (oU = FU.current) || void 0 === oU || oU.call(FU, rU(UU)), wU[0].current) {
+        const oU = `${(0,ZU.h)(UU)}vh`;
+        wU[0].current.style.transform = `translateX(calc(0px - ${oU}))`, wU[1].current.style.transform = `translateX(calc(0px + ${oU}))`, wU[2].current.style.transform = `translateY(calc(0px - ${oU}))`, wU[3].current.style.transform = `translateY(calc(0px + ${oU}))`
       }
-      vr.current && (vr.current.style.filter = `blur(${Math.round(rr/10)}px)`)
+      KU.current && (KU.current.style.filter = `blur(${Math.round(UU/10)}px)`)
     }
 
-    function fr(rr) {
+    function OU(UU) {
       let {
-        custom: Lr,
-        touch: tr
-      } = rr;
-      const Kr = (0, sr.g)("aimingOverlay", "none"),
-        Cr = "1.2vh",
-        br = "0.3vh";
-      (0, pr.useEffect)((() => {
-        xr && lr(xr)
+        custom: oU,
+        touch: yU
+      } = UU;
+      const DU = (0, RU.l)("aimingOverlay", "none"),
+        VU = "1.2vh",
+        kU = "0.3vh";
+      (0, qU.useEffect)((() => {
+        eU && aU(eU)
       }), []);
-      const kr = (0, pr.useRef)(null !== Lr);
-      return (0, pr.useLayoutEffect)((() => {
-        var rr;
-        Lr ? null === (rr = wr.current) || void 0 === rr || rr.call(wr, cr(jr)) : kr.current && lr(jr);
-        kr.current = null !== Lr
-      }), [Lr]), (0, Br.jsxs)(Br.Fragment, {
-        children: ["sniper" === Kr && (0, Br.jsxs)("div", {
-          ref: vr,
+      const MU = (0, qU.useRef)(null !== oU);
+      return (0, qU.useLayoutEffect)((() => {
+        var UU;
+        oU ? null === (UU = FU.current) || void 0 === UU || UU.call(FU, rU(lU)) : MU.current && aU(lU);
+        MU.current = null !== oU
+      }), [oU]), (0, pU.jsxs)(pU.Fragment, {
+        children: ["sniper" === DU && (0, pU.jsxs)("div", {
+          ref: KU,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, Br.jsx)("div", {
+          children: [(0, pU.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, Br.jsx)("div", {
+          }), (0, pU.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, Br.jsx)("div", {
+          }), (0, pU.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, Br.jsx)("div", {
+          }), (0, pU.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, Br.jsxs)("div", {
+        }), (0, pU.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Kr ? 0 : 1
+            opacity: "sniper" === DU ? 0 : 1
           },
-          children: [Lr && (0, Br.jsx)(yr.b, {
-            settings: Lr,
-            touch: tr,
-            spreadRef: wr
-          }), !Lr && (0, Br.jsxs)(Br.Fragment, {
-            children: [(0, Br.jsx)("div", {
+          children: [oU && (0, pU.jsx)(hU.e, {
+            settings: oU,
+            touch: yU,
+            spreadRef: FU
+          }), !oU && (0, pU.jsxs)(pU.Fragment, {
+            children: [(0, pU.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Cr,
-                height: br,
+                width: VU,
+                height: kU,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Zr[0]
-            }), (0, Br.jsx)("div", {
+              ref: wU[0]
+            }), (0, pU.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Cr,
-                height: br,
+                width: VU,
+                height: kU,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Zr[1]
-            }), (0, Br.jsx)("div", {
+              ref: wU[1]
+            }), (0, pU.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: br,
-                height: Cr,
+                width: kU,
+                height: VU,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Zr[2]
-            }), (0, Br.jsx)("div", {
+              ref: wU[2]
+            }), (0, pU.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: br,
-                height: Cr,
+                width: kU,
+                height: VU,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Zr[3]
+              ref: wU[3]
             })]
           })]
         })]
       })
     }
   },
-  35894: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => ar,
-      c: () => Br
+  36380: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => mU,
+      g: () => pU
     });
-    tr(35899);
-    var pr = tr(1218),
-      sr = tr.n(pr),
-      Kr = tr(72),
-      Cr = tr(35892);
+    yU(36387);
+    var qU = yU(1350),
+      RU = yU.n(qU),
+      DU = yU(68),
+      VU = yU(36377);
 
-    function br(rr, Lr) {
-      return Math.max(1, Math.round(rr * Lr))
+    function kU(UU, oU) {
+      return Math.max(1, Math.round(UU * oU))
     }
 
-    function kr(rr, Lr) {
-      const tr = Lr * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        pr = function(rr, Lr) {
-          if (rr.lines) return br(rr.lineThickness, Lr) % 2;
-          if (rr.dot) return br(rr.dotSize, Lr) % 2;
-          return Sr(rr, Lr) % 2
-        }(rr, Lr),
-        sr = Rr(rr.lineThickness * tr, pr),
-        Kr = br(rr.lineLength, tr),
-        Cr = Math.round(rr.gap * tr),
-        kr = rr.outline > 0 ? br(rr.outline, tr) : 0,
-        yr = [];
-      if (rr.lines && (yr.push({
-          x: sr + Cr,
+    function MU(UU, oU) {
+      const yU = oU * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        qU = function(UU, oU) {
+          if (UU.lines) return kU(UU.lineThickness, oU) % 2;
+          if (UU.dot) return kU(UU.dotSize, oU) % 2;
+          return ZU(UU, oU) % 2
+        }(UU, oU),
+        RU = nU(UU.lineThickness * yU, qU),
+        DU = kU(UU.lineLength, yU),
+        VU = Math.round(UU.gap * yU),
+        MU = UU.outline > 0 ? kU(UU.outline, yU) : 0,
+        hU = [];
+      if (UU.lines && (hU.push({
+          x: RU + VU,
           y: 0,
-          w: Kr,
-          h: sr,
+          w: DU,
+          h: RU,
           arm: "right"
-        }), yr.push({
-          x: -Cr - Kr,
+        }), hU.push({
+          x: -VU - DU,
           y: 0,
-          w: Kr,
-          h: sr,
+          w: DU,
+          h: RU,
           arm: "left"
-        }), yr.push({
+        }), hU.push({
           x: 0,
-          y: sr + Cr,
-          w: sr,
-          h: Kr,
+          y: RU + VU,
+          w: RU,
+          h: DU,
           arm: "down"
-        }), rr.tStyle || yr.push({
+        }), UU.tStyle || hU.push({
           x: 0,
-          y: -Cr - Kr,
-          w: sr,
-          h: Kr,
+          y: -VU - DU,
+          w: RU,
+          h: DU,
           arm: "up"
-        }), 0 === Cr && yr.push({
+        }), 0 === VU && hU.push({
           x: 0,
           y: 0,
-          w: sr,
-          h: sr
-        })), rr.dot) {
-        const Lr = Rr(rr.dotSize * tr, pr),
-          Kr = rr.lines && 0 === Cr && rr.dotSize > rr.lineThickness ? Math.max(Lr, sr + 2) : Lr,
-          br = (sr - Kr) / 2;
-        yr.push({
-          x: br,
-          y: br,
-          w: Kr,
-          h: Kr
+          w: RU,
+          h: RU
+        })), UU.dot) {
+        const oU = nU(UU.dotSize * yU, qU),
+          DU = UU.lines && 0 === VU && UU.dotSize > UU.lineThickness ? Math.max(oU, RU + 2) : oU,
+          kU = (RU - DU) / 2;
+        hU.push({
+          x: kU,
+          y: kU,
+          w: DU,
+          h: DU
         })
       }
-      const qr = yr.map((rr => ({
-        ...rr,
-        x: rr.x - kr,
-        y: rr.y - kr,
-        w: rr.w + 2 * kr,
-        h: rr.h + 2 * kr
+      const PU = hU.map((UU => ({
+        ...UU,
+        x: UU.x - MU,
+        y: UU.y - MU,
+        w: UU.w + 2 * MU,
+        h: UU.h + 2 * MU
       })));
-      let Br = null,
-        ar = null;
-      if (rr.circle) {
-        const Lr = br(rr.circleThickness, tr),
-          Kr = function(rr, Lr) {
-            return rr + (rr % 2 === Lr ? 0 : 1)
-          }(Sr(rr, tr), pr),
-          Cr = (sr - Kr) / 2;
-        Br = Nr(Cr, Kr, Lr), kr > 0 && (ar = Nr(Cr - kr, Kr + 2 * kr, Lr + 2 * kr))
+      let pU = null,
+        mU = null;
+      if (UU.circle) {
+        const oU = kU(UU.circleThickness, yU),
+          DU = function(UU, oU) {
+            return UU + (UU % 2 === oU ? 0 : 1)
+          }(ZU(UU, yU), qU),
+          VU = (RU - DU) / 2;
+        pU = TU(VU, DU, oU), MU > 0 && (mU = TU(VU - MU, DU + 2 * MU, oU + 2 * MU))
       }
       return {
-        cell: sr,
-        fills: yr,
-        outlines: kr > 0 ? qr : [],
-        ring: Br,
-        ringOutline: ar
+        cell: RU,
+        fills: hU,
+        outlines: MU > 0 ? PU : [],
+        ring: pU,
+        ringOutline: mU
       }
     }
 
-    function Sr(rr, Lr) {
-      return Math.round(rr.circleRadius * Lr * 2 + br(rr.circleThickness, Lr))
+    function ZU(UU, oU) {
+      return Math.round(UU.circleRadius * oU * 2 + kU(UU.circleThickness, oU))
     }
 
-    function Rr(rr, Lr) {
-      return Math.max(2 - Lr, 2 * Math.round((rr - Lr) / 2) + Lr)
+    function nU(UU, oU) {
+      return Math.max(2 - oU, 2 * Math.round((UU - oU) / 2) + oU)
     }
 
-    function Nr(rr, Lr, tr) {
-      const pr = 2 * tr >= Lr - 1;
+    function TU(UU, oU, yU) {
+      const qU = 2 * yU >= oU - 1;
       return {
-        x: rr,
-        y: rr,
-        size: Lr,
-        border: Math.min(tr, Math.floor(Lr / 2)),
-        filled: pr
+        x: UU,
+        y: UU,
+        size: oU,
+        border: Math.min(yU, Math.floor(oU / 2)),
+        filled: qU
       }
     }
-    var yr = tr(1423);
-    const qr = 1.4;
+    var hU = yU(1548);
+    const PU = 1.4;
 
-    function Br(rr, Lr) {
-      return rr && Lr ? `scale(${qr})` : "scale(1)"
+    function pU(UU, oU) {
+      return UU && oU ? `scale(${PU})` : "scale(1)"
     }
 
-    function ar(rr) {
-      return "classic" === rr.settings.style ? (0, yr.jsx)(vr, {
-        ...rr
-      }) : (0, yr.jsx)(fr, {
-        ...rr
+    function mU(UU) {
+      return "classic" === UU.settings.style ? (0, hU.jsx)(KU, {
+        ...UU
+      }) : (0, hU.jsx)(OU, {
+        ...UU
       })
     }
-    const er = .125;
+    const CU = .125;
 
-    function Zr(rr, Lr) {
-      const tr = {};
-      if (rr.color !== Cr.c.color && (tr.color = (0, Cr.k)(rr.color)), rr.opacity !== Cr.c.opacity && (tr.opacity = rr.opacity / 100), rr.outline !== Cr.c.outline || rr.outlineColor !== Cr.c.outlineColor) {
-        const Lr = rr.outline,
-          pr = (0, Cr.k)(rr.outlineColor);
-        tr.textShadow = Lr > 0 ? `-${Lr}px 0 ${pr}, 0 ${Lr}px ${pr}, ${Lr}px 0 ${pr}, 0 -${Lr}px ${pr}` : "none"
+    function wU(UU, oU) {
+      const yU = {};
+      if (UU.color !== VU.f.color && (yU.color = (0, VU.l)(UU.color)), UU.opacity !== VU.f.opacity && (yU.opacity = UU.opacity / 100), UU.outline !== VU.f.outline || UU.outlineColor !== VU.f.outlineColor) {
+        const oU = UU.outline,
+          qU = (0, VU.l)(UU.outlineColor);
+        yU.textShadow = oU > 0 ? `-${oU}px 0 ${qU}, 0 ${oU}px ${qU}, ${oU}px 0 ${qU}, 0 -${oU}px ${qU}` : "none"
       }
-      if (rr.size !== Cr.c.size) {
-        const pr = rr.size / 100;
-        tr.fontSize = Lr ? `calc(max(1.3rem, 18px) * ${pr})` : `calc(1.3rem * ${pr})`, tr.marginTop = `-${er}em`, tr.transformOrigin = `50% calc(50% + ${er}em)`
+      if (UU.size !== VU.f.size) {
+        const qU = UU.size / 100;
+        yU.fontSize = oU ? `calc(max(1.3rem, 18px) * ${qU})` : `calc(1.3rem * ${qU})`, yU.marginTop = `-${CU}em`, yU.transformOrigin = `50% calc(50% + ${CU}em)`
       }
-      return tr
+      return yU
     }
 
-    function vr(rr) {
+    function KU(UU) {
       let {
-        settings: Lr,
-        touch: tr,
-        inPreview: pr,
-        inEditor: Kr,
-        pressed: Cr = !1,
-        pressRef: br
-      } = rr;
-      return (0, yr.jsx)("div", {
-        className: sr()("Crosshair", {
-          Touch: tr,
-          CrosshairInPreview: pr,
-          CrosshairInEditor: Kr || pr
+        settings: oU,
+        touch: yU,
+        inPreview: qU,
+        inEditor: DU,
+        pressed: VU = !1,
+        pressRef: kU
+      } = UU;
+      return (0, hU.jsx)("div", {
+        className: RU()("Crosshair", {
+          Touch: yU,
+          CrosshairInPreview: qU,
+          CrosshairInEditor: DU || qU
         }),
-        ref: br,
+        ref: kU,
         style: {
-          transform: Br(Cr, Lr.growOnClick),
-          ...Zr(Lr, tr)
+          transform: pU(VU, oU.growOnClick),
+          ...wU(oU, yU)
         },
         children: "+"
       })
     }
 
-    function wr(rr, Lr) {
-      return rr / Lr + "px"
+    function FU(UU, oU) {
+      return UU / oU + "px"
     }
 
-    function xr(rr, Lr, tr, pr) {
+    function eU(UU, oU, yU, qU) {
       return {
-        ...cr(rr, Lr, tr),
-        width: wr(rr.w, tr),
-        height: wr(rr.h, tr),
-        background: pr
+        ...rU(UU, oU, yU),
+        width: FU(UU.w, yU),
+        height: FU(UU.h, yU),
+        background: qU
       }
     }
 
-    function jr(rr, Lr, tr) {
+    function lU(UU, oU, yU) {
       return {
-        left: wr(rr.x, Lr),
-        top: wr(rr.y, Lr),
-        width: wr(rr.size, Lr),
-        height: wr(rr.size, Lr),
-        borderWidth: wr(rr.border, Lr),
-        borderColor: tr,
-        background: rr.filled ? tr : void 0
+        left: FU(UU.x, oU),
+        top: FU(UU.y, oU),
+        width: FU(UU.size, oU),
+        height: FU(UU.size, oU),
+        borderWidth: FU(UU.border, oU),
+        borderColor: yU,
+        background: UU.filled ? yU : void 0
       }
     }
-    const gr = {
+    const sU = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function cr(rr, Lr, tr) {
-      const [pr, sr] = rr.arm ? gr[rr.arm] : [0, 0], Kr = Math.round(Lr * tr);
+    function rU(UU, oU, yU) {
+      const [qU, RU] = UU.arm ? sU[UU.arm] : [0, 0], DU = Math.round(oU * yU);
       return {
-        left: wr(rr.x + pr * Kr, tr),
-        top: wr(rr.y + sr * Kr, tr)
+        left: FU(UU.x + qU * DU, yU),
+        top: FU(UU.y + RU * DU, yU)
       }
     }
 
-    function lr(rr) {
-      return rr.arm ? {
-        "data-arm": rr.arm,
-        "data-x": rr.x,
-        "data-y": rr.y
+    function aU(UU) {
+      return UU.arm ? {
+        "data-arm": UU.arm,
+        "data-x": UU.x,
+        "data-y": UU.y
       } : {}
     }
 
-    function fr(rr) {
+    function OU(UU) {
       let {
-        settings: Lr,
-        inPreview: tr,
-        inEditor: pr,
-        pressed: br = !1,
-        spread: Sr,
-        spreadRef: Rr
-      } = rr;
-      const Nr = (0, Kr.useRef)(null),
+        settings: oU,
+        inPreview: yU,
+        inEditor: qU,
+        pressed: kU = !1,
+        spread: ZU,
+        spreadRef: nU
+      } = UU;
+      const TU = (0, DU.useRef)(null),
         {
-          box: Br,
-          dpr: ar
-        } = function(rr) {
-          const [Lr, tr] = (0, Kr.useState)({
+          box: pU,
+          dpr: mU
+        } = function(UU) {
+          const [oU, yU] = (0, DU.useState)({
             box: {
               left: 0,
               top: 0,
@@ -497,200 +497,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Kr.useLayoutEffect)((() => {
-            const Lr = rr.current;
-            if (!Lr) return;
-            const pr = () => {
-              const rr = Lr.getBoundingClientRect(),
-                pr = window.devicePixelRatio || 1;
-              tr((Lr => Lr.dpr === pr && Lr.box.left === rr.left && Lr.box.top === rr.top && Lr.box.width === rr.width && Lr.box.height === rr.height ? Lr : {
+          return (0, DU.useLayoutEffect)((() => {
+            const oU = UU.current;
+            if (!oU) return;
+            const qU = () => {
+              const UU = oU.getBoundingClientRect(),
+                qU = window.devicePixelRatio || 1;
+              yU((oU => oU.dpr === qU && oU.box.left === UU.left && oU.box.top === UU.top && oU.box.width === UU.width && oU.box.height === UU.height ? oU : {
                 box: {
-                  left: rr.left,
-                  top: rr.top,
-                  width: rr.width,
-                  height: rr.height
+                  left: UU.left,
+                  top: UU.top,
+                  width: UU.width,
+                  height: UU.height
                 },
-                dpr: pr
+                dpr: qU
               }))
             };
-            pr();
-            const sr = new ResizeObserver(pr);
-            return sr.observe(Lr), window.addEventListener("resize", pr), window.addEventListener("scroll", pr, !0), () => {
-              sr.disconnect(), window.removeEventListener("resize", pr), window.removeEventListener("scroll", pr, !0)
+            qU();
+            const RU = new ResizeObserver(qU);
+            return RU.observe(oU), window.addEventListener("resize", qU), window.addEventListener("scroll", qU, !0), () => {
+              RU.disconnect(), window.removeEventListener("resize", qU), window.removeEventListener("scroll", qU, !0)
             }
-          }), [rr]), Lr
-        }(Nr),
-        er = (0, Kr.useRef)(ar);
-      er.current = ar;
-      const Zr = kr(Lr, ar, br && Lr.growOnClick ? qr : 1),
-        vr = function(rr, Lr, tr) {
-          const pr = Math.round((rr.left + rr.width / 2) * tr - Lr / 2),
-            sr = Math.round((rr.top + rr.height / 2) * tr - Lr / 2);
+          }), [UU]), oU
+        }(TU),
+        CU = (0, DU.useRef)(mU);
+      CU.current = mU;
+      const wU = MU(oU, mU, kU && oU.growOnClick ? PU : 1),
+        KU = function(UU, oU, yU) {
+          const qU = Math.round((UU.left + UU.width / 2) * yU - oU / 2),
+            RU = Math.round((UU.top + UU.height / 2) * yU - oU / 2);
           return {
-            x: pr / tr - rr.left,
-            y: sr / tr - rr.top
+            x: qU / yU - UU.left,
+            y: RU / yU - UU.top
           }
-        }(Br, Zr.cell, ar),
-        wr = (0, Cr.k)(Lr.color),
-        gr = (0, Cr.k)(Lr.outlineColor),
-        fr = (0, Kr.useRef)(0);
-      (0, Kr.useLayoutEffect)((() => {
-        if (Rr) return Rr.current = rr => {
-          var Lr;
-          fr.current = rr, null === (Lr = Nr.current) || void 0 === Lr || Lr.querySelectorAll("[data-arm]").forEach((Lr => {
-            Object.assign(Lr.style, cr(function(rr) {
+        }(pU, wU.cell, mU),
+        FU = (0, VU.l)(oU.color),
+        sU = (0, VU.l)(oU.outlineColor),
+        OU = (0, DU.useRef)(0);
+      (0, DU.useLayoutEffect)((() => {
+        if (nU) return nU.current = UU => {
+          var oU;
+          OU.current = UU, null === (oU = TU.current) || void 0 === oU || oU.querySelectorAll("[data-arm]").forEach((oU => {
+            Object.assign(oU.style, rU(function(UU) {
               return {
-                x: Number(rr.dataset.x),
-                y: Number(rr.dataset.y),
-                arm: rr.dataset.arm
+                x: Number(UU.dataset.x),
+                y: Number(UU.dataset.y),
+                arm: UU.dataset.arm
               }
-            }(Lr), rr, er.current))
+            }(oU), UU, CU.current))
           }))
         }, () => {
-          Rr.current = null
+          nU.current = null
         }
-      }), [Rr]);
-      const ur = null !== Sr && void 0 !== Sr ? Sr : fr.current;
-      return (0, yr.jsx)("div", {
-        ref: Nr,
-        className: sr()("CrosshairShapes", {
-          CrosshairInPreview: tr,
-          CrosshairInEditor: pr || tr,
-          CrosshairSpreads: void 0 !== Rr
+      }), [nU]);
+      const JU = null !== ZU && void 0 !== ZU ? ZU : OU.current;
+      return (0, hU.jsx)("div", {
+        ref: TU,
+        className: RU()("CrosshairShapes", {
+          CrosshairInPreview: yU,
+          CrosshairInEditor: qU || yU,
+          CrosshairSpreads: void 0 !== nU
         }),
-        children: (0, yr.jsx)("div", {
+        children: (0, hU.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: vr.x,
-            top: vr.y,
-            opacity: Lr.opacity / 100
+            left: KU.x,
+            top: KU.y,
+            opacity: oU.opacity / 100
           },
-          children: (0, yr.jsxs)("div", {
+          children: (0, hU.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Zr.ringOutline && (0, yr.jsx)("div", {
+            children: [wU.ringOutline && (0, hU.jsx)("div", {
               className: "CrosshairRing",
-              style: jr(Zr.ringOutline, ar, gr)
-            }), Zr.outlines.map(((rr, Lr) => (0, yr.jsx)("div", {
+              style: lU(wU.ringOutline, mU, sU)
+            }), wU.outlines.map(((UU, oU) => (0, hU.jsx)("div", {
               className: "CrosshairPart",
-              ...lr(rr),
-              style: xr(rr, ur, ar, gr)
-            }, `o${Lr}`))), Zr.ring && (0, yr.jsx)("div", {
+              ...aU(UU),
+              style: eU(UU, JU, mU, sU)
+            }, `o${oU}`))), wU.ring && (0, hU.jsx)("div", {
               className: "CrosshairRing",
-              style: jr(Zr.ring, ar, wr)
-            }), Zr.fills.map(((rr, Lr) => (0, yr.jsx)("div", {
+              style: lU(wU.ring, mU, FU)
+            }), wU.fills.map(((UU, oU) => (0, hU.jsx)("div", {
               className: "CrosshairPart",
-              ...lr(rr),
-              style: xr(rr, ur, ar, wr)
-            }, `f${Lr}`)))]
+              ...aU(UU),
+              style: eU(UU, JU, mU, FU)
+            }, `f${oU}`)))]
           })
         })
       })
     }
   },
-  35903: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Rr,
-      e: () => er,
-      i: () => ar
+  36392: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => nU,
+      f: () => CU,
+      g: () => mU
     });
-    var pr = tr(35892);
-    const sr = "XH1-",
-      Kr = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Cr = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      br = ["color", "outlineColor"],
-      kr = 1 + 3 * br.length + Cr.length + 1,
-      Sr = Math.ceil(8 * kr / Math.log2(62)),
-      Rr = sr.length + Sr;
+    var qU = yU(36377);
+    const RU = "XH1-",
+      DU = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      VU = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      kU = ["color", "outlineColor"],
+      MU = 1 + 3 * kU.length + VU.length + 1,
+      ZU = Math.ceil(8 * MU / Math.log2(62)),
+      nU = RU.length + ZU;
 
-    function Nr(rr) {
-      let Lr = 90;
-      for (const tr of rr) Lr = 31 * Lr + tr & 255;
-      return Lr
+    function TU(UU) {
+      let oU = 90;
+      for (const yU of UU) oU = 31 * oU + yU & 255;
+      return oU
     }
-    const yr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      qr = BigInt(yr.length);
+    const hU = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      PU = BigInt(hU.length);
 
-    function Br(rr, Lr) {
-      let tr = 0n;
-      for (const sr of rr) {
-        const rr = yr.indexOf(sr);
-        if (rr < 0) return null;
-        tr = tr * qr + BigInt(rr)
+    function pU(UU, oU) {
+      let yU = 0n;
+      for (const RU of UU) {
+        const UU = hU.indexOf(RU);
+        if (UU < 0) return null;
+        yU = yU * PU + BigInt(UU)
       }
-      if (tr >> BigInt(8 * Lr) !== 0n) return null;
-      const pr = [];
-      for (let sr = 0; sr < Lr; sr++) pr.unshift(Number(0xffn & tr)), tr >>= 8n;
-      return pr
+      if (yU >> BigInt(8 * oU) !== 0n) return null;
+      const qU = [];
+      for (let RU = 0; RU < oU; RU++) qU.unshift(Number(0xffn & yU)), yU >>= 8n;
+      return qU
     }
 
-    function ar(rr) {
-      let Lr = "shapes" === rr.style ? 1 : 0;
-      Kr.forEach(((tr, pr) => {
-        rr[tr] && (Lr |= 1 << pr + 1)
+    function mU(UU) {
+      let oU = "shapes" === UU.style ? 1 : 0;
+      DU.forEach(((yU, qU) => {
+        UU[yU] && (oU |= 1 << qU + 1)
       }));
-      const tr = [Lr];
-      for (const sr of br) {
-        const Lr = (0, pr.g)(sr, rr[sr]);
-        tr.push(Lr >> 16 & 255, Lr >> 8 & 255, 255 & Lr)
+      const yU = [oU];
+      for (const RU of kU) {
+        const oU = (0, qU.j)(RU, UU[RU]);
+        yU.push(oU >> 16 & 255, oU >> 8 & 255, 255 & oU)
       }
-      for (const sr of Cr) {
+      for (const RU of VU) {
         const {
-          min: Lr,
-          step: Kr
-        } = pr.b[sr];
-        tr.push(Math.round(((0, pr.g)(sr, rr[sr]) - Lr) / Kr))
+          min: oU,
+          step: DU
+        } = qU.c[RU];
+        yU.push(Math.round(((0, qU.j)(RU, UU[RU]) - oU) / DU))
       }
-      return tr.push(Nr(tr)), sr + function(rr, Lr) {
-        let tr = 0n;
-        for (const sr of rr) tr = tr << 8n | BigInt(sr);
-        let pr = "";
-        for (let sr = 0; sr < Lr; sr++) pr = yr[Number(tr % qr)] + pr, tr /= qr;
-        return pr
-      }(tr, Sr)
+      return yU.push(TU(yU)), RU + function(UU, oU) {
+        let yU = 0n;
+        for (const RU of UU) yU = yU << 8n | BigInt(RU);
+        let qU = "";
+        for (let RU = 0; RU < oU; RU++) qU = hU[Number(yU % PU)] + qU, yU /= PU;
+        return qU
+      }(yU, ZU)
     }
 
-    function er(rr) {
-      for (const Lr of rr.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Sr}})`, "gi"))) {
-        const rr = Zr(Br(Lr[1], kr));
-        if (rr) return rr
+    function CU(UU) {
+      for (const oU of UU.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${ZU}})`, "gi"))) {
+        const UU = wU(pU(oU[1], MU));
+        if (UU) return UU
       }
       return null
     }
 
-    function Zr(rr) {
-      if (!rr || rr.length !== kr || Nr(rr.slice(0, -1)) !== rr[rr.length - 1]) return null;
-      const Lr = rr[0],
-        tr = {
-          ...pr.c,
-          style: 1 & Lr ? "shapes" : "classic"
+    function wU(UU) {
+      if (!UU || UU.length !== MU || TU(UU.slice(0, -1)) !== UU[UU.length - 1]) return null;
+      const oU = UU[0],
+        yU = {
+          ...qU.f,
+          style: 1 & oU ? "shapes" : "classic"
         };
-      Kr.forEach(((rr, pr) => {
-        tr[rr] = 0 !== (Lr & 1 << pr + 1)
+      DU.forEach(((UU, qU) => {
+        yU[UU] = 0 !== (oU & 1 << qU + 1)
       }));
-      let sr = 1;
-      for (const pr of br) tr[pr] = rr[sr] << 16 | rr[sr + 1] << 8 | rr[sr + 2], sr += 3;
-      for (const Kr of Cr) {
+      let RU = 1;
+      for (const qU of kU) yU[qU] = UU[RU] << 16 | UU[RU + 1] << 8 | UU[RU + 2], RU += 3;
+      for (const DU of VU) {
         const {
-          min: Lr,
-          step: Cr
-        } = pr.b[Kr];
-        tr[Kr] = (0, pr.g)(Kr, Lr + rr[sr] * Cr), sr++
+          min: oU,
+          step: VU
+        } = qU.c[DU];
+        yU[DU] = (0, qU.j)(DU, oU + UU[RU] * VU), RU++
       }
-      return tr
+      return yU
     }
   },
-  35892: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => pr,
-      c: () => sr,
-      g: () => Kr,
-      k: () => Sr,
-      l: () => kr,
-      m: () => Rr,
-      q: () => br,
-      t: () => Cr
+  36377: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => qU,
+      f: () => RU,
+      j: () => DU,
+      l: () => ZU,
+      n: () => MU,
+      r: () => nU,
+      s: () => kU,
+      u: () => VU
     });
-    const pr = {
+    const qU = {
         opacity: {
           min: 5,
           max: 100,
@@ -747,7 +747,7 @@ export const modules = {
           step: 1
         }
       },
-      sr = Object.freeze({
+      RU = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -768,687 +768,687 @@ export const modules = {
         forGuns: !1
       });
 
-    function Kr(rr, Lr) {
-      var tr;
+    function DU(UU, oU) {
+      var yU;
       const {
-        min: Kr,
-        max: Cr,
-        step: br
-      } = pr[rr];
-      if (!Number.isFinite(Lr)) return sr[rr];
-      const kr = (null !== (tr = String(br).split(".")[1]) && void 0 !== tr ? tr : "").length,
-        Sr = Number((Math.round(Lr / br) * br).toFixed(kr));
-      return Math.min(Cr, Math.max(Kr, Sr))
+        min: DU,
+        max: VU,
+        step: kU
+      } = qU[UU];
+      if (!Number.isFinite(oU)) return RU[UU];
+      const MU = (null !== (yU = String(kU).split(".")[1]) && void 0 !== yU ? yU : "").length,
+        ZU = Number((Math.round(oU / kU) * kU).toFixed(MU));
+      return Math.min(VU, Math.max(DU, ZU))
     }
 
-    function Cr(rr, Lr, tr) {
-      const pr = "number" === typeof tr ? Kr(Lr, tr) : tr;
+    function VU(UU, oU, yU) {
+      const qU = "number" === typeof yU ? DU(oU, yU) : yU;
       return {
-        ...rr,
-        [Lr]: pr
+        ...UU,
+        [oU]: qU
       }
     }
 
-    function br(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(sr).every((pr => tr.includes(pr) || rr[pr] === Lr[pr]))
+    function kU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(RU).every((qU => yU.includes(qU) || UU[qU] === oU[qU]))
     }
 
-    function kr(rr) {
-      return br(rr, sr)
+    function MU(UU) {
+      return kU(UU, RU)
     }
 
-    function Sr(rr) {
-      return `#${rr.toString(16).padStart(6,"0")}`
+    function ZU(UU) {
+      return `#${UU.toString(16).padStart(6,"0")}`
     }
 
-    function Rr(rr) {
-      const Lr = /^#?([0-9a-f]{6})$/i.exec(rr.trim());
-      return Lr ? parseInt(Lr[1], 16) : null
+    function nU(UU) {
+      const oU = /^#?([0-9a-f]{6})$/i.exec(UU.trim());
+      return oU ? parseInt(oU[1], 16) : null
     }
   },
-  35908: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Nr,
-      h: () => yr
+  36394: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => TU,
+      d: () => hU
     });
-    var pr = tr(72),
-      sr = tr(50),
-      Kr = tr(35903),
-      Cr = tr(35892);
-    const br = "crosshairCode";
-    let kr = null;
-    const Sr = new Set;
+    var qU = yU(68),
+      RU = yU(38),
+      DU = yU(36392),
+      VU = yU(36377);
+    const kU = "crosshairCode";
+    let MU = null;
+    const ZU = new Set;
 
-    function Rr() {
-      if (null === kr) {
-        var rr;
-        const Lr = sr.h.getItem(br);
-        kr = null !== (rr = "string" === typeof Lr ? (0, Kr.e)(Lr) : null) && void 0 !== rr ? rr : Cr.c
+    function nU() {
+      if (null === MU) {
+        var UU;
+        const oU = RU.k.getItem(kU);
+        MU = null !== (UU = "string" === typeof oU ? (0, DU.f)(oU) : null) && void 0 !== UU ? UU : VU.f
       }
-      return kr
+      return MU
     }
 
-    function Nr(rr) {
-      kr = rr, (0, Cr.l)(rr) ? sr.h.removeItem(br) : sr.h.setItem(br, (0, Kr.i)(rr));
-      for (const Lr of Sr) Lr()
+    function TU(UU) {
+      MU = UU, (0, VU.n)(UU) ? RU.k.removeItem(kU) : RU.k.setItem(kU, (0, DU.g)(UU));
+      for (const oU of ZU) oU()
     }
 
-    function yr() {
-      const [rr, Lr] = (0, pr.useState)(Rr);
-      return (0, pr.useEffect)((() => {
-        const rr = () => {
-          Lr(Rr())
+    function hU() {
+      const [UU, oU] = (0, qU.useState)(nU);
+      return (0, qU.useEffect)((() => {
+        const UU = () => {
+          oU(nU())
         };
-        return rr(), tr = rr, Sr.add(tr), () => {
-          Sr.delete(tr)
+        return UU(), yU = UU, ZU.add(yU), () => {
+          ZU.delete(yU)
         };
-        var tr
-      }), []), rr
+        var yU
+      }), []), UU
     }
   },
-  10378: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => sr,
-      c: () => Cr
+  10742: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU,
+      f: () => VU
     });
-    var pr = tr(183);
-    class sr {
+    var qU = yU(213);
+    class RU {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(rr) || this.marks.set(rr, Lr)
+      mark(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(UU) || this.marks.set(UU, oU)
       }
       marked() {
-        return pr.L.flatMap((rr => {
-          var Lr;
-          const tr = null !== (Lr = this.marks.get(rr)) && void 0 !== Lr ? Lr : Kr.marks.get(rr);
-          return void 0 === tr ? [] : [
-            [rr, tr]
+        return qU.L.flatMap((UU => {
+          var oU;
+          const yU = null !== (oU = this.marks.get(UU)) && void 0 !== oU ? oU : DU.marks.get(UU);
+          return void 0 === yU ? [] : [
+            [UU, yU]
           ]
         }))
       }
     }
-    const Kr = new sr;
+    const DU = new RU;
 
-    function Cr(rr) {
-      Kr.mark(rr)
+    function VU(UU) {
+      DU.mark(UU)
     }
   },
-  38874: (rr, Lr, tr) => {
-    function pr(rr, Lr, tr, pr) {
-      return !(tr && !rr.aimable) && (!Lr || rr.gun && "head" !== pr)
+  39584: (UU, oU, yU) => {
+    function qU(UU, oU, yU, qU) {
+      return !(yU && !UU.aimable) && (!oU || UU.gun && "head" !== qU)
     }
 
-    function sr(rr) {
-      return Math.max(.1 * rr, 1)
+    function RU(UU) {
+      return Math.max(.1 * UU, 1)
     }
 
-    function Kr(rr, Lr) {
-      return !rr && Lr
+    function DU(UU, oU) {
+      return !UU && oU
     }
-    tr.d(Lr, {
-      e: () => Kr,
-      h: () => sr,
-      l: () => pr
+    yU.d(oU, {
+      d: () => DU,
+      h: () => RU,
+      l: () => qU
     })
   },
-  38878: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => br,
-      f: () => Cr
+  39586: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      g: () => VU
     });
-    let pr = null;
-    const sr = {
+    let qU = null;
+    const RU = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Kr = {
-        crosshairAccuracy: rr => {
-          const Lr = sr.crosshairAccuracy.at(-1);
-          Lr ? Lr.hook(rr) : pr = rr
+      DU = {
+        crosshairAccuracy: UU => {
+          const oU = RU.crosshairAccuracy.at(-1);
+          oU ? oU.hook(UU) : qU = UU
         },
-        turnDamageIndicators: rr => {
-          var Lr;
-          null === (Lr = sr.turnDamageIndicators.at(-1)) || void 0 === Lr || Lr.hook(rr)
+        turnDamageIndicators: UU => {
+          var oU;
+          null === (oU = RU.turnDamageIndicators.at(-1)) || void 0 === oU || oU.hook(UU)
         },
-        turnSoundCues: rr => {
-          var Lr;
-          null === (Lr = sr.turnSoundCues.at(-1)) || void 0 === Lr || Lr.hook(rr)
+        turnSoundCues: UU => {
+          var oU;
+          null === (oU = RU.turnSoundCues.at(-1)) || void 0 === oU || oU.hook(UU)
         }
       };
 
-    function Cr(rr, Lr) {
-      const tr = {
-          hook: Lr
+    function VU(UU, oU) {
+      const yU = {
+          hook: oU
         },
-        Cr = sr[rr];
-      if (Cr.push(tr), "crosshairAccuracy" === rr && null !== pr) {
-        const rr = pr;
-        pr = null, Kr.crosshairAccuracy(rr)
+        VU = RU[UU];
+      if (VU.push(yU), "crosshairAccuracy" === UU && null !== qU) {
+        const UU = qU;
+        qU = null, DU.crosshairAccuracy(UU)
       }
       return () => {
-        const rr = Cr.indexOf(tr); - 1 !== rr && Cr.splice(rr, 1)
+        const UU = VU.indexOf(yU); - 1 !== UU && VU.splice(UU, 1)
       }
     }
 
-    function br() {
-      return Kr
+    function kU() {
+      return DU
     }
   },
-  35886: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Kr,
-      f: () => sr
+  36374: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => DU,
+      f: () => RU
     });
-    var pr = tr(26);
+    var qU = yU(21);
 
-    function sr(rr, Lr) {
-      return rr && !Lr
+    function RU(UU, oU) {
+      return UU && !oU
     }
 
-    function Kr() {
-      return sr(pr.d.get("isTouchScreen"), pr.d.get("clientEscMenuOptions").touchActionButtons)
+    function DU() {
+      return RU(qU.e.get("isTouchScreen"), qU.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10141: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Kr,
-      d: () => sr
+  10471: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU,
+      f: () => RU
     });
-    let pr = null;
-    const sr = function(rr) {
-        const Lr = {
-          cycle: rr,
+    let qU = null;
+    const RU = function(UU) {
+        const oU = {
+          cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return pr = Lr, () => {
-          pr === Lr && (pr = null)
+        return qU = oU, () => {
+          qU === oU && (qU = null)
         }
       },
-      Kr = () => {
-        var rr;
-        return null !== (rr = pr) && void 0 !== rr && rr.canCycle() ? pr.cycle : null
+      DU = () => {
+        var UU;
+        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
       }
   },
-  38581: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Kr,
-      e: () => Sr,
-      f: () => Cr,
-      i: () => br
+  39265: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      c: () => ZU,
+      g: () => VU,
+      k: () => kU
     });
-    var pr = tr(674),
-      sr = tr(2600);
+    var qU = yU(734),
+      RU = yU(2794);
 
-    function Kr(rr) {
-      return rr === (0, sr.g)().BX ? (0, sr.g)().EX : rr
+    function DU(UU) {
+      return UU === (0, RU.g)().FW ? (0, RU.g)().zW : UU
     }
 
-    function Cr(rr, Lr) {
-      const tr = Kr(Lr);
-      return String(tr) === String(rr.EX) ? rr.EX : tr
+    function VU(UU, oU) {
+      const yU = DU(oU);
+      return String(yU) === String(UU.zW) ? UU.zW : yU
     }
 
-    function br(rr) {
-      return !(0, pr.R)(rr) && Kr(rr) === (0, sr.g)().EX
+    function kU(UU) {
+      return !(0, qU.P)(UU) && DU(UU) === (0, RU.g)().zW
     }
-    const kr = "gravity";
+    const MU = "gravity";
 
-    function Sr() {
-      return (0, sr.g)().physics[kr][1]
+    function ZU() {
+      return (0, RU.g)().physics[MU][1]
     }
   },
-  38678: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      InGameUi: () => fr.e,
-      LobbyLeaderboard: () => Fr.b,
-      loadCharacterCustomisationUI: () => ir,
-      loadCharacterPreview: () => nr,
-      loadGameAheadOfCode: () => Yr,
-      matchmakeAndPlay: () => Wr,
-      matchmakeForAhead: () => br.e,
-      setUpGame: () => Dr
+  39370: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      InGameUi: () => OU.c,
+      LobbyLeaderboard: () => AU.e,
+      loadCharacterCustomisationUI: () => HU,
+      loadCharacterPreview: () => bU,
+      loadGameAheadOfCode: () => QU,
+      matchmakeAndPlay: () => vU,
+      matchmakeForAhead: () => kU.d,
+      setUpGame: () => xU
     });
-    var pr = tr(1387),
-      sr = tr(160),
-      Kr = tr(26),
-      Cr = tr(38682),
-      br = tr(38684),
-      kr = tr(2266),
-      Sr = tr(38701);
+    var qU = yU(1502),
+      RU = yU(183),
+      DU = yU(21),
+      VU = yU(39375),
+      kU = yU(39377),
+      MU = yU(2367),
+      ZU = yU(39407);
 
-    function Rr() {
-      return !1 !== kr.e.get("canCustomiseChar")
+    function nU() {
+      return !1 !== MU.d.get("canCustomiseChar")
     }
-    let Nr = !1;
-    var yr = tr(1516),
-      qr = tr(5859),
-      Br = tr(1389),
-      ar = tr(258),
-      er = tr(5139),
-      Zr = tr(5850),
-      vr = tr(10376);
+    let TU = !1;
+    var hU = yU(1667),
+      PU = yU(6082),
+      pU = yU(1510),
+      mU = yU(276),
+      CU = yU(5448),
+      wU = yU(6078),
+      KU = yU(10733);
 
-    function wr() {
-      return function(rr) {
-        var Lr;
-        return !0 !== (null === rr || void 0 === rr ? void 0 : rr.saveData) && !/2g$/.test(null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.effectiveType) && void 0 !== Lr ? Lr : "")
+    function FU() {
+      return function(UU) {
+        var oU;
+        return !0 !== (null === UU || void 0 === UU ? void 0 : UU.saveData) && !/2g$/.test(null !== (oU = null === UU || void 0 === UU ? void 0 : UU.effectiveType) && void 0 !== oU ? oU : "")
       }(navigator.connection)
     }
 
-    function xr() {
+    function eU() {
       return {
-        joinStarted: Zr.b,
-        language: Br.d.get().getCurrentLanguageCode()
+        joinStarted: wU.d,
+        language: pU.e.get().getCurrentLanguageCode()
       }
     }
 
-    function jr() {
-      return new Promise((rr => {
-        (0, qr.y)(rr)
+    function lU() {
+      return new Promise((UU => {
+        (0, PU.v)(UU)
       }))
     }
 
-    function gr() {
-      (0, Zr.b)() || (0, vr.loadWasmPlayAhead)().catch((rr => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", rr)
+    function sU() {
+      (0, wU.d)() || (0, KU.loadWasmPlayAhead)().catch((UU => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", UU)
       }))
     }
-    var cr = tr(5004),
-      lr = tr(898);
-    var fr = tr(38713),
-      ur = tr(340),
-      Hr = tr(4617);
-    let Er = null;
+    var rU = yU(5298),
+      aU = yU(979);
+    var OU = yU(39418),
+      JU = yU(358),
+      GU = yU(1615);
+    let YU = null;
 
-    function Yr(rr, Lr) {
-      (Er ??= (0, Hr.g)(ur.l).then((rr => !0 === rr), (() => !1)), Er).then((async tr => {
-        if (!tr || !Lr()) return;
-        const pr = await (0, vr.loadWasmPlay)();
-        Lr() && pr.loadGameAheadOfCode(rr, Lr)
+    function QU(UU, oU) {
+      (YU ??= (0, GU.k)(JU.l).then((UU => !0 === UU), (() => !1)), YU).then((async yU => {
+        if (!yU || !oU()) return;
+        const qU = await (0, KU.loadWasmPlay)();
+        oU() && qU.loadGameAheadOfCode(UU, oU)
       })).catch((() => {}))
     }
-    var Fr = tr(39189);
+    var AU = yU(39888);
 
-    function ir() {
-      return tr.e(245).then((() => tr(54573)))
+    function HU() {
+      return yU.e(252).then((() => yU(55729)))
     }
 
-    function nr() {
-      return tr.e(626).then((() => tr(54576)))
+    function bU() {
+      return yU.e(642).then((() => yU(55736)))
     }
-    async function Dr() {
+    async function xU() {
       return await async function() {
-        if ((0, qr.f)()) {
-          if (wr()) try {
-            await (0, qr.u)("wasm loads ahead");
-            const rr = await (0, vr.importClientLoad)();
-            await Promise.race([rr.startLoadAheadOfJoin(xr()), jr()]), await (0, qr.u)("wasm previews");
+        if ((0, PU.h)()) {
+          if (FU()) try {
+            await (0, PU.t)("wasm loads ahead");
+            const UU = await (0, KU.importClientLoad)();
+            await Promise.race([UU.startLoadAheadOfJoin(eU()), lU()]), await (0, PU.t)("wasm previews");
             const {
-              pagePreviews: Lr
-            } = await Promise.all([tr.e(177), tr.e(95), tr.e(236), tr.e(257), tr.e(160), tr.e(159), tr.e(98), tr.e(97), tr.e(235), tr.e(53), tr.e(259), tr.e(76)]).then((() => tr(54585)));
-            Lr().prefetch((0, qr.f)() ? qr.u : void 0)
-          } catch (rr) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", rr)
+              pagePreviews: oU
+            } = await Promise.all([yU.e(176), yU.e(97), yU.e(239), yU.e(264), yU.e(159), yU.e(267), yU.e(158), yU.e(100), yU.e(238), yU.e(99), yU.e(54), yU.e(266), yU.e(77)]).then((() => yU(55745)));
+            oU().prefetch((0, PU.h)() ? PU.t : void 0)
+          } catch (UU) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", UU)
           }
-          await jr()
+          await lU()
         }
-      }(), (0, vr.loadWasmPreviews)()
+      }(), (0, KU.loadWasmPreviews)()
     }
-    Nr || (Nr = !0, document.addEventListener("keydown", (rr => {
-      (0, Sr.c)(rr, Rr)
-    }))), wr() && (0, er.f)((() => {
-      (0, Zr.b)() || (0, vr.importClientLoad)().then((async rr => {
-        if ((0, Zr.b)()) return;
-        const Lr = rr.startLoadAheadOfJoin(xr());
-        (0, ar.b)((() => {
-          (0, Zr.b)() || rr.probeWebgl2AheadOfJoin()
-        })), await Lr, (0, ar.b)(gr)
-      }), (rr => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", rr)
+    TU || (TU = !0, document.addEventListener("keydown", (UU => {
+      (0, ZU.c)(UU, nU)
+    }))), FU() && (0, CU.f)((() => {
+      (0, wU.d)() || (0, KU.importClientLoad)().then((async UU => {
+        if ((0, wU.d)()) return;
+        const oU = UU.startLoadAheadOfJoin(eU());
+        (0, mU.b)((() => {
+          (0, wU.d)() || UU.probeWebgl2AheadOfJoin()
+        })), await oU, (0, mU.b)(sU)
+      }), (UU => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", UU)
       }))
     }));
-    const Tr = Kr.d.get("router");
-    null === Tr ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function rr(Lr) {
-      if ((0, lr.f)(Lr.state.location.pathname)) return void(0, vr.loadWasmPlay)().catch((() => {}));
-      const tr = Lr.subscribe((pr => {
-        (0, lr.f)(pr.location.pathname) && (tr(), (0, cr.e)().then((() => {
-          rr(Lr)
+    const NU = DU.e.get("router");
+    null === NU ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function UU(oU) {
+      if ((0, aU.i)(oU.state.location.pathname)) return void(0, KU.loadWasmPlay)().catch((() => {}));
+      const yU = oU.subscribe((qU => {
+        (0, aU.i)(qU.location.pathname) && (yU(), (0, rU.g)().then((() => {
+          UU(oU)
         })))
       }))
-    }(Tr), (0, Cr.c)();
-    const Jr = (0, br.b)((async function(rr, Lr) {
+    }(NU), (0, VU.b)();
+    const zU = (0, kU.b)((async function(UU, oU) {
       let {
-        place: tr,
-        userContext: Kr,
-        direct: Cr,
-        matchedAt: br,
-        rematch: kr
-      } = rr;
-      const Sr = Cr ? 1 / 0 : br;
-      let Rr;
+        place: yU,
+        userContext: DU,
+        direct: VU,
+        matchedAt: kU,
+        rematch: MU
+      } = UU;
+      const ZU = VU ? 1 / 0 : kU;
+      let nU;
       try {
-        Rr = await (0, vr.loadWasmPlay)()
-      } catch (Nr) {
-        return console.error("The wasm client did not load:", Nr), (0, yr.o)({
+        nU = await (0, KU.loadWasmPlay)()
+      } catch (TU) {
+        return console.error("The wasm client did not load:", TU), (0, hU.p)({
           websocketUrl: null
-        }), pr.b.errorWithCode(String(Nr), sr.n.CONNECT_TO_GAME_SERVER, {
-          error: Nr,
-          severity: Lr.aborted ? "low" : "medium",
-          Dr: Lr.aborted
+        }), qU.d.errorWithCode(String(TU), RU.h.CONNECT_TO_GAME_SERVER, {
+          error: TU,
+          severity: oU.aborted ? "low" : "medium",
+          MD: oU.aborted
         })
       }
-      return Rr.playWasmGame({
-        userContext: Kr,
-        place: tr,
-        matchedAt: Sr,
-        rematch: kr
-      }, Lr)
+      return nU.playWasmGame({
+        userContext: DU,
+        place: yU,
+        matchedAt: ZU,
+        rematch: MU
+      }, oU)
     }));
 
-    function Wr() {
-      return (0, vr.loadWasmPlay)().catch((() => {})), Jr(...arguments)
+    function vU() {
+      return (0, KU.loadWasmPlay)().catch((() => {})), zU(...arguments)
     }
   },
-  10376: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      importClientLoad: () => Nr,
-      loadWasmPlay: () => Br,
-      loadWasmPlayAhead: () => ar,
-      loadWasmPreviews: () => er
+  10733: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      importClientLoad: () => TU,
+      loadWasmPlay: () => pU,
+      loadWasmPlayAhead: () => mU,
+      loadWasmPreviews: () => CU
     });
-    var pr = tr(4712),
-      sr = tr(3247),
-      Kr = tr(2520),
-      Cr = tr(5829),
-      br = tr(5098),
-      kr = tr(5850),
-      Sr = tr(10378);
-    let Rr = null;
+    var qU = yU(5001),
+      RU = yU(3403),
+      DU = yU(2708),
+      VU = yU(6039),
+      kU = yU(5414),
+      MU = yU(6078),
+      ZU = yU(10742);
+    let nU = null;
 
-    function Nr() {
-      return Promise.all([tr.e(95), tr.e(112), tr.e(138), tr.e(257), tr.e(160), tr.e(159), tr.e(262), tr.e(75)]).then((() => tr(43440)))
+    function TU() {
+      return Promise.all([yU.e(97), yU.e(114), yU.e(140), yU.e(264), yU.e(159), yU.e(158), yU.e(270), yU.e(76)]).then((() => yU(44042)))
     }
 
-    function yr() {
-      return Promise.all([tr.e(92), tr.e(95), tr.e(112), tr.e(138), tr.e(257), tr.e(160), tr.e(159), tr.e(235), tr.e(187), tr.e(259), tr.e(110), tr.e(246), tr.e(262), tr.e(80)]).then((() => tr(43469)))
+    function hU() {
+      return Promise.all([yU.e(93), yU.e(97), yU.e(114), yU.e(140), yU.e(264), yU.e(159), yU.e(158), yU.e(238), yU.e(186), yU.e(266), yU.e(112), yU.e(253), yU.e(270), yU.e(81)]).then((() => yU(44063)))
     }
 
-    function qr() {
-      Promise.all([tr.e(89), tr.e(93), tr.e(90), tr.e(91), tr.e(92), tr.e(112), tr.e(109), tr.e(320), tr.e(222), tr.e(293), tr.e(260), tr.e(246), tr.e(58)]).then((() => tr(43611))).catch((() => {}))
+    function PU() {
+      Promise.all([yU.e(90), yU.e(94), yU.e(91), yU.e(95), yU.e(92), yU.e(93), yU.e(114), yU.e(111), yU.e(332), yU.e(225), yU.e(305), yU.e(268), yU.e(253), yU.e(59)]).then((() => yU(44210))).catch((() => {}))
     }
 
-    function Br() {
-      return Cr.d.cancelDownloadForJoin(), (0, br.c)(), (0, sr.f)(), (0, kr.f)(), (0, Kr.g)(), qr(), Nr().then((rr => {
+    function pU() {
+      return VU.b.cancelDownloadForJoin(), (0, kU.e)(), (0, RU.e)(), (0, MU.e)(), (0, DU.j)(), PU(), TU().then((UU => {
         let {
-          startJoinLoad: Lr
-        } = rr;
-        Lr()
-      }), (() => {})), Rr ??= yr().then((rr => ((0, Sr.c)("phase_chunk"), rr.startWasmPlay(), (0, Sr.c)("phase_start"), rr.followPageUiPack((rr => {
-        pr.c.showGamePack(rr)
-      })), rr)), (rr => {
-        throw Rr = null, rr
-      })), Rr
+          startJoinLoad: oU
+        } = UU;
+        oU()
+      }), (() => {})), nU ??= hU().then((UU => ((0, ZU.f)("phase_chunk"), UU.startWasmPlay(), (0, ZU.f)("phase_start"), UU.followPageUiPack((UU => {
+        qU.d.showGamePack(UU)
+      })), UU)), (UU => {
+        throw nU = null, UU
+      })), nU
     }
 
-    function ar() {
-      return qr(), tr.e(131).then((() => tr(43646))).catch((() => {})), yr().then((() => {
-        (0, Sr.c)("phase_chunk")
+    function mU() {
+      return PU(), yU.e(133).then((() => yU(44258))).catch((() => {})), hU().then((() => {
+        (0, ZU.f)("phase_chunk")
       }))
     }
 
-    function er() {
-      return yr().then((rr => {
-        rr.startWasmPreviews(), rr.prefetchWasmPreviews()
+    function CU() {
+      return hU().then((UU => {
+        UU.startWasmPreviews(), UU.prefetchWasmPreviews()
       }))
     }
   },
-  38690: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => yr,
-      f: () => Rr,
-      h: () => qr,
-      i: () => Nr
+  39394: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => hU,
+      h: () => nU,
+      i: () => PU,
+      m: () => TU
     });
-    var pr = tr(388),
-      sr = tr(708),
-      Kr = tr(719),
-      Cr = tr(50);
-    const br = {
+    var qU = yU(411),
+      RU = yU(785),
+      DU = yU(799),
+      VU = yU(38);
+    const kU = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      kr = "playSessionGameNameWithVariation",
-      Sr = "wasMatchmakePlayer";
+      MU = "playSessionGameNameWithVariation",
+      ZU = "wasMatchmakePlayer";
 
-    function Rr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
-      (0, Kr.m)(rr, br)
+    function nU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n;
+      (0, DU.k)(UU, kU)
     }
 
-    function Nr() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).setItem(Sr, !0)
+    function TU() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).setItem(ZU, !0)
     }
 
-    function yr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l;
-      return (0, Kr.e)(rr, br)
+    function hU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n;
+      return (0, DU.d)(UU, kU)
     }
 
-    function qr(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cr.l;
-      const tr = (0, Kr.e)(Lr, br),
-        Rr = function(rr) {
-          const Lr = rr.getItem(kr);
-          return "string" !== typeof Lr ? null : Lr
-        }(Lr),
-        Nr = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).getItem(Sr)
-        }(Lr);
-      let yr;
-      return yr = null !== tr && null !== Rr && (0, Kr.i)(Lr, br) && function(rr, Lr, tr) {
-          const sr = (0, pr.ic)(rr),
-            Kr = (0, pr.ic)(Lr),
-            Cr = (0, pr.dc)(rr),
-            br = (0, pr.dc)(Lr);
-          return !(sr !== Kr || !tr) || sr === Kr && Cr === br
-        }(Rr, rr, Nr) ? tr : (0, sr.h)(), (0, Kr.n)(Lr, br, yr), Lr.setItem(kr, rr),
+    function PU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VU.n;
+      const yU = (0, DU.d)(oU, kU),
+        nU = function(UU) {
+          const oU = UU.getItem(MU);
+          return "string" !== typeof oU ? null : oU
+        }(oU),
+        TU = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).getItem(ZU)
+        }(oU);
+      let hU;
+      return hU = null !== yU && null !== nU && (0, DU.h)(oU, kU) && function(UU, oU, yU) {
+          const RU = (0, qU.uc)(UU),
+            DU = (0, qU.uc)(oU),
+            VU = (0, qU.pc)(UU),
+            kU = (0, qU.pc)(oU);
+          return !(RU !== DU || !yU) || RU === DU && VU === kU
+        }(nU, UU, TU) ? yU : (0, RU.e)(), (0, DU.l)(oU, kU, hU), oU.setItem(MU, UU),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cr.l).removeItem(Sr)
-        }(Lr), yr
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).removeItem(ZU)
+        }(oU), hU
     }
   },
-  38686: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => gr,
-      e: () => cr
+  39385: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => sU,
+      g: () => rU
     });
-    var pr = tr(1190),
-      sr = tr(205),
-      Kr = tr(384),
-      Cr = tr(677),
-      br = tr(3169),
-      kr = tr(388),
-      Sr = tr(1194),
-      Rr = tr(693),
-      Nr = tr(733),
-      yr = tr(5653),
-      qr = tr(107),
-      Br = tr(144),
-      ar = tr(1995),
-      er = tr(122),
-      Zr = tr(38690),
-      vr = tr(50),
-      wr = tr(713),
-      xr = tr(679),
-      jr = tr(38308);
+    var qU = yU(1320),
+      RU = yU(236),
+      DU = yU(406),
+      VU = yU(741),
+      kU = yU(3343),
+      MU = yU(411),
+      ZU = yU(1327),
+      nU = yU(770),
+      TU = yU(811),
+      hU = yU(5887),
+      PU = yU(99),
+      pU = yU(142),
+      mU = yU(2105),
+      CU = yU(123),
+      wU = yU(39394),
+      KU = yU(38),
+      FU = yU(794),
+      eU = yU(748),
+      lU = yU(38850);
 
-    function gr() {
-      var rr, Lr;
-      return [...null !== (rr = navigator.languages) && void 0 !== rr ? rr : [null !== (Lr = navigator.language) && void 0 !== Lr ? Lr : "none"], "en-Gb"]
+    function sU() {
+      var UU, oU;
+      return [...null !== (UU = navigator.languages) && void 0 !== UU ? UU : [null !== (oU = navigator.language) && void 0 !== oU ? oU : "none"], "en-Gb"]
     }
 
-    function cr(rr, Lr, tr, cr, lr) {
-      const fr = (0, pr.g)(Lr) ? (0, pr.m)(Lr) : null,
-        ur = rr.isLoggedIn() && void 0 !== (0, sr.c)(Kr.q, Br.siteUsed) ? (0, xr.e)() : null,
-        Hr = {
-          cookies: (0, ar.getAllCookiesForGameNameWithVariation)(Lr),
-          isMobile: (0, qr.isMobile)(),
-          isUsingCustomGameTexturePack: null !== fr && lr(fr),
+    function rU(UU, oU, yU, rU, aU) {
+      const OU = (0, qU.m)(oU) ? (0, qU.q)(oU) : null,
+        JU = UU.isLoggedIn() && void 0 !== (0, RU.e)(DU.q, pU.siteUsed) ? (0, eU.i)() : null,
+        GU = {
+          cookies: (0, mU.getAllCookiesForGameNameWithVariation)(oU),
+          isMobile: (0, PU.isMobile)(),
+          isUsingCustomGameTexturePack: null !== OU && aU(OU),
           generalCookies: {
-            joinDiscord: !!vr.h.getItem("DiscordPressed"),
-            newGo: yr.e,
-            ...rr.getMetricsCookies(),
-            trafficCode: cr,
-            compliance: qr.compliance
+            joinDiscord: !!KU.k.getItem("DiscordPressed"),
+            newGo: hU.c,
+            ...UU.getMetricsCookies(),
+            trafficCode: rU,
+            compliance: PU.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, qr.getBrowserName)(),
-            version: (0, qr.getBrowserVersion)(),
+            name: (0, PU.getBrowserName)(),
+            version: (0, PU.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, qr.getPlatformType)(),
-            deviceType: (0, er.c)()
+            platformType: (0, PU.getPlatformType)(),
+            deviceType: (0, CU.d)()
           },
-          isLoggedIn: rr.isLoggedIn(),
-          lobbyName: tr,
-          languages: gr(),
-          version: Cr.c,
-          siteUsed: Br.siteUsed,
-          subsiteUsed: Br.subsiteUsed,
-          playSessionId: (0, Zr.h)(Lr),
-          visitSessionId: (0, wr.getVisitSessionId)(),
-          clientReason: Rr.v.reason,
-          budgetBasis: (0, jr.h)(),
-          utcOffsetMinutes: (0, br.j)(),
-          ...null !== Nr.w && {
-            diagClaim: Nr.w.claimId
+          isLoggedIn: UU.isLoggedIn(),
+          lobbyName: yU,
+          languages: sU(),
+          version: VU.d,
+          siteUsed: pU.siteUsed,
+          subsiteUsed: pU.subsiteUsed,
+          playSessionId: (0, wU.i)(oU),
+          visitSessionId: (0, FU.getVisitSessionId)(),
+          clientReason: nU.B.reason,
+          budgetBasis: (0, lU.h)(),
+          utcOffsetMinutes: (0, kU.j)(),
+          ...null !== TU.n && {
+            diagClaim: TU.n.claimId
           },
-          ...null !== ur && {
-            webGpuLoss: ur
+          ...null !== JU && {
+            webGpuLoss: JU
           }
         };
-      return null !== fr && (0, kr.ad)(fr) ? (Hr.lobbyName = (0, pr.e)(fr, (0, pr.j)(Lr), tr), {
-        roomName: `classic_${Sr.d}`,
-        joinOptions: Hr
+      return null !== OU && (0, MU.od)(OU) ? (GU.lobbyName = (0, qU.j)(OU, (0, qU.p)(oU), yU), {
+        roomName: `classic_${ZU.f}`,
+        joinOptions: GU
       }) : {
-        roomName: Lr,
-        joinOptions: Hr
+        roomName: oU,
+        joinOptions: GU
       }
     }
   },
-  38562: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => fr
+  39235: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => OU
     });
-    var pr = tr(38565),
-      sr = tr(192),
-      Kr = tr(6136),
-      Cr = tr(38573),
-      br = tr(38575),
-      kr = tr(38640),
-      Sr = tr(38581),
-      Rr = tr(397),
-      Nr = tr.n(Rr),
-      yr = tr(2600),
-      qr = tr(38635),
-      Br = tr(33),
-      ar = tr(26),
-      er = tr(38589),
-      Zr = tr(38596),
-      vr = tr(38603),
-      wr = tr(38612),
-      xr = tr(38625),
-      jr = tr(38629);
-    const gr = new Set(["note"]);
-    const cr = {
-      stop: () => cr,
-      fade: () => cr,
-      rate: () => cr,
+    var qU = yU(39243),
+      RU = yU(224),
+      DU = yU(6353),
+      VU = yU(39252),
+      kU = yU(39257),
+      MU = yU(39314),
+      ZU = yU(39265),
+      nU = yU(422),
+      TU = yU.n(nU),
+      hU = yU(2794),
+      PU = yU(39312),
+      pU = yU(28),
+      mU = yU(21),
+      CU = yU(39269),
+      wU = yU(39272),
+      KU = yU(39280),
+      FU = yU(39288),
+      eU = yU(39295),
+      lU = yU(39304);
+    const sU = new Set(["note"]);
+    const rU = {
+      stop: () => rU,
+      fade: () => rU,
+      rate: () => rU,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => cr,
-      setPannerAttr: () => cr,
-      setPosition: () => cr
+      setRelativeVolume: () => rU,
+      setPannerAttr: () => rU,
+      setPosition: () => rU
     };
-    class lr {
-      constructor(rr) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kr.k, this._howl = (0, br.countDecodesAs)(new Kr.Howl({
-          src: [...(0, pr.x)(rr).src],
+    class aU {
+      constructor(UU) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new MU.j, this._howl = (0, kU.countDecodesAs)(new DU.Howl({
+          src: [...(0, qU.v)(UU).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Lr = this._howl.play(Cr.c);
-        rr && this._howl.loop(!0, Lr);
-        let tr = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Lr);
-        const pr = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const oU = this._howl.play(VU.b);
+        UU && this._howl.loop(!0, oU);
+        let yU = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), oU);
+        const qU = {
           stop: () => {
-            var rr;
-            return null === (rr = this.liveHowl()) || void 0 === rr || rr.stop(Lr), pr
+            var UU;
+            return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(oU), qU
           },
-          fade: (rr, tr, sr) => {
-            var Kr;
-            return null === (Kr = this.liveHowl()) || void 0 === Kr || Kr.fade(rr, tr, sr, Lr), pr
+          fade: (UU, yU, RU) => {
+            var DU;
+            return null === (DU = this.liveHowl()) || void 0 === DU || DU.fade(UU, yU, RU, oU), qU
           },
-          rate: rr => {
-            var tr;
-            return null === (tr = this.liveHowl()) || void 0 === tr || tr.rate(rr, Lr), pr
+          rate: UU => {
+            var yU;
+            return null === (yU = this.liveHowl()) || void 0 === yU || yU.rate(UU, oU), qU
           },
-          stopsAtOnce: () => this._howl.playing(Lr) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(oU) && !this._howl._playLock,
           isAlive: () => {
-            const rr = this._howl._soundById(Lr);
-            return !this._loadFailed && !!rr && !rr._ended
+            const UU = this._howl._soundById(oU);
+            return !this._loadFailed && !!UU && !UU._ended
           },
-          getDurationMs: () => this._howl._soundById(Lr) ? 1e3 * this._howl.duration(Lr) / this._howl.rate(Lr) : 0,
-          getVolume: () => tr * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => tr,
-          setRelativeVolume: rr => {
-            var sr;
-            if (rr > 1) throw new Error("Volume should be <= 1");
-            return tr = ar.d.get("soundOnFromAd") ? rr : 0, null === (sr = this.liveHowl()) || void 0 === sr || sr.volume(Math.min(1, tr * this._volumeMultiplier.getTotalMultipliedVal()), Lr), pr
+          getDurationMs: () => this._howl._soundById(oU) ? 1e3 * this._howl.duration(oU) / this._howl.rate(oU) : 0,
+          getVolume: () => yU * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => yU,
+          setRelativeVolume: UU => {
+            var RU;
+            if (UU > 1) throw new Error("Volume should be <= 1");
+            return yU = mU.e.get("soundOnFromAd") ? UU : 0, null === (RU = this.liveHowl()) || void 0 === RU || RU.volume(Math.min(1, yU * this._volumeMultiplier.getTotalMultipliedVal()), oU), qU
           },
-          setPannerAttr: rr => {
+          setPannerAttr: UU => {
             let {
-              coneInnerAngle: tr,
-              coneOuterAngle: sr = 360,
-              coneOuterGain: Kr,
-              distanceModel: Cr,
-              maxDistance: br,
-              panningModel: kr,
-              refDistance: Sr,
-              rolloffFactor: Rr
-            } = rr;
+              coneInnerAngle: yU,
+              coneOuterAngle: RU = 360,
+              coneOuterGain: DU,
+              distanceModel: VU,
+              maxDistance: kU,
+              panningModel: MU,
+              refDistance: ZU,
+              rolloffFactor: nU
+            } = UU;
             return this._setPannerAttr({
-              id: Lr,
-              coneInnerAngle: tr,
-              coneOuterAngle: sr,
-              coneOuterGain: Kr,
-              distanceModel: Cr,
-              maxDistance: br,
-              panningModel: kr,
-              refDistance: Sr,
-              rolloffFactor: Rr
-            }), pr
+              id: oU,
+              coneInnerAngle: yU,
+              coneOuterAngle: RU,
+              coneOuterGain: DU,
+              distanceModel: VU,
+              maxDistance: kU,
+              panningModel: MU,
+              refDistance: ZU,
+              rolloffFactor: nU
+            }), qU
           },
-          setPosition: rr => {
-            var tr;
-            return null === (tr = this.liveHowl()) || void 0 === tr || tr.pos(rr[2], rr[1], rr[0], Lr), pr
+          setPosition: UU => {
+            var yU;
+            return null === (yU = this.liveHowl()) || void 0 === yU || yU.pos(UU[2], UU[1], UU[0], oU), qU
           }
         };
-        return pr
+        return qU
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1457,247 +1457,162 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Cr.d)(this._howl, (() => {
+        (0, VU.c)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(rr) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", rr), this._howl.volume(rr)
+      setGlobalVolume(UU) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
       }
-      _setPannerAttr(rr) {
+      _setPannerAttr(UU) {
         let {
-          id: Lr,
-          coneInnerAngle: tr = 360,
-          coneOuterAngle: pr = 360,
-          coneOuterGain: sr = 0,
-          distanceModel: Kr = "inverse",
-          maxDistance: Cr = 1e3,
-          panningModel: br = "HRTF",
-          refDistance: kr = qr.g,
-          rolloffFactor: Sr = 1
-        } = rr;
-        const Rr = this.liveHowl();
-        if (null === Rr) return;
-        Rr.pannerAttr({
-          coneOuterAngle: pr
-        }, Lr);
-        const Nr = {
-          coneInnerAngle: tr,
-          coneOuterAngle: pr,
-          coneOuterGain: sr,
-          distanceModel: Kr,
-          maxDistance: Cr,
-          panningModel: br,
-          refDistance: kr,
-          rolloffFactor: Sr
+          id: oU,
+          coneInnerAngle: yU = 360,
+          coneOuterAngle: qU = 360,
+          coneOuterGain: RU = 0,
+          distanceModel: DU = "inverse",
+          maxDistance: VU = 1e3,
+          panningModel: kU = "HRTF",
+          refDistance: MU = PU.i,
+          rolloffFactor: ZU = 1
+        } = UU;
+        const nU = this.liveHowl();
+        if (null === nU) return;
+        nU.pannerAttr({
+          coneOuterAngle: qU
+        }, oU);
+        const TU = {
+          coneInnerAngle: yU,
+          coneOuterAngle: qU,
+          coneOuterGain: RU,
+          distanceModel: DU,
+          maxDistance: VU,
+          panningModel: kU,
+          refDistance: MU,
+          rolloffFactor: ZU
         };
-        Rr.pannerAttr(Nr, Lr)
+        nU.pannerAttr(TU, oU)
       }
     }
-    const fr = new class {
+    const OU = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new er.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Br.l.subscribe("appManagerUpdated|soundVolume", (rr => {
-          const Lr = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const tr of Lr) tr.setGlobalVolume(rr)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new CU.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, pU.m.subscribe("appManagerUpdated|soundVolume", (UU => {
+          const oU = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const yU of oU) yU.setGlobalVolume(UU)
         }))
       }
-      play(rr, Lr) {
-        var tr;
-        let Kr, Cr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (tr = (0, yr.g)()) || void 0 === tr ? void 0 : tr.EX,
-          br = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : qr.f,
-          kr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : qr.g,
-          Rr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Br;
-        (0, yr.g)() ? Kr = !!Array.isArray(Cr) || (0, Sr.d)(Cr) !== (null === (Br = (0, yr.g)()) || void 0 === Br ? void 0 : Br.EX): Kr = !1;
-        const ar = (0, pr.l)(rr),
-          Zr = this.loadSound(Kr ? this.spatialSounds : this.stereoSounds, rr);
-        if (!Kr) {
-          const rr = Zr.play(Rr);
-          return rr.setRelativeVolume(Lr), rr
+      play(UU, oU) {
+        var yU;
+        let DU, VU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (yU = (0, hU.g)()) || void 0 === yU ? void 0 : yU.zW,
+          kU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : PU.f,
+          MU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : PU.i,
+          nU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var pU;
+        (0, hU.g)() ? DU = !!Array.isArray(VU) || (0, ZU.b)(VU) !== (null === (pU = (0, hU.g)()) || void 0 === pU ? void 0 : pU.zW): DU = !1;
+        const mU = (0, qU.l)(UU),
+          wU = this.loadSound(DU ? this.spatialSounds : this.stereoSounds, UU);
+        if (!DU) {
+          const UU = wU.play(nU);
+          return UU.setRelativeVolume(oU), UU
         }
-        const vr = (0, yr.g)(),
-          wr = Array.isArray(Cr) ? Cr : vr.vY.ZH(Cr),
-          xr = vr.vY.ZH(vr.EX);
-        if (!wr || Nr().sqrDist(wr, xr) > br * br) return cr;
-        let lr;
-        if (!Rr) {
+        const KU = (0, hU.g)(),
+          FU = Array.isArray(VU) ? VU : KU.YG.SF(VU),
+          eU = KU.YG.SF(KU.zW);
+        if (!FU || TU().sqrDist(FU, eU) > kU * kU) return rU;
+        let aU;
+        if (!nU) {
           if (!this.spatialVoices.admit({
-              group: gr.has(ar) ? null : (0, er.d)(rr),
-              loudness: (0, er.c)(Lr, Nr().gb(wr, xr), kr),
+              group: sU.has(mU) ? null : (0, CU.i)(UU),
+              loudness: (0, CU.h)(oU, TU().SV(FU, eU), MU),
               startMs: performance.now(),
               getDurationMs: () => {
-                var rr, Lr;
-                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.getDurationMs()) && void 0 !== rr ? rr : 0
+                var UU, oU;
+                return null !== (UU = null === (oU = aU) || void 0 === oU ? void 0 : oU.getDurationMs()) && void 0 !== UU ? UU : 0
               },
               isAlive: () => {
-                var rr, Lr;
-                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.isAlive()) && void 0 !== rr && rr
+                var UU, oU;
+                return null !== (UU = null === (oU = aU) || void 0 === oU ? void 0 : oU.isAlive()) && void 0 !== UU && UU
               },
               canStop: () => {
-                var rr, Lr;
-                return null !== (rr = null === (Lr = lr) || void 0 === Lr ? void 0 : Lr.stopsAtOnce()) && void 0 !== rr && rr
+                var UU, oU;
+                return null !== (UU = null === (oU = aU) || void 0 === oU ? void 0 : oU.stopsAtOnce()) && void 0 !== UU && UU
               },
               stop: () => {
-                var rr;
-                null === (rr = lr) || void 0 === rr || rr.stop()
+                var UU;
+                null === (UU = aU) || void 0 === UU || UU.stop()
               }
-            })) return cr
+            })) return rU
         }
-        return lr = Zr.play(Rr), lr.setRelativeVolume(Lr), lr.setPannerAttr({
-          refDistance: kr
-        }), lr.setPosition([wr[0], wr[1] + sr.i.xZ * sr.i.playerEyeToHeightRatio, wr[2]]), !Rr && (0, jr.g)() && (0, jr.f)(ar, rr, wr[0] - xr[0], wr[2] - xr[2]), lr
+        return aU = wU.play(nU), aU.setRelativeVolume(oU), aU.setPannerAttr({
+          refDistance: MU
+        }), aU.setPosition([FU[0], FU[1] + RU.f.lw * RU.f.playerEyeToHeightRatio, FU[2]]), !nU && (0, lU.h)() && (0, lU.f)(mU, UU, FU[0] - eU[0], FU[2] - eU[2]), aU
       }
-      preload(rr) {
-        const Lr = (0, pr.s)(rr) ? [rr] : (0, pr.y)(rr);
-        if (0 === Lr.length) throw new Error(`Invalid sound name ${rr} (no sound has it or starts with it)`);
-        for (const tr of Lr) this.loadSound(this.stereoSounds, tr)
+      preload(UU) {
+        const oU = (0, qU.r)(UU) ? [UU] : (0, qU.w)(UU);
+        if (0 === oU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
+        for (const yU of oU) this.loadSound(this.stereoSounds, yU)
       }
-      preloadAtIdle(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wr.d;
-        const tr = rr.filter((rr => !this.idlePreloads.has(rr)));
-        for (const sr of tr) this.idlePreloads.add(sr);
-        const pr = this.idlePreloadGeneration;
-        (0, vr.b)(tr, {
-          ...Lr,
-          Dr: () => pr !== this.idlePreloadGeneration,
-          fetchFile: rr => {
-            this.idlePreloads.delete(rr);
+      preloadAtIdle(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FU.b;
+        const yU = UU.filter((UU => !this.idlePreloads.has(UU)));
+        for (const RU of yU) this.idlePreloads.add(RU);
+        const qU = this.idlePreloadGeneration;
+        (0, KU.b)(yU, {
+          ...oU,
+          MD: () => qU !== this.idlePreloadGeneration,
+          fetchFile: UU => {
+            this.idlePreloads.delete(UU);
             try {
-              return this.preload(rr), Promise.resolve()
-            } catch (Lr) {
-              return Promise.reject(Lr)
+              return this.preload(UU), Promise.resolve()
+            } catch (oU) {
+              return Promise.reject(oU)
             }
           }
         })
       }
-      loadSound(rr, Lr) {
-        const tr = rr[Lr];
-        if (tr) return tr;
-        const sr = this.makeSound(rr, Lr);
-        for (const Cr of null !== (Kr = (0, pr.u)(Lr)) && void 0 !== Kr ? Kr : []) {
-          var Kr;
-          rr[Cr] || this.makeSound(rr, Cr)
+      loadSound(UU, oU) {
+        const yU = UU[oU];
+        if (yU) return yU;
+        const RU = this.makeSound(UU, oU);
+        for (const VU of null !== (DU = (0, qU.u)(oU)) && void 0 !== DU ? DU : []) {
+          var DU;
+          UU[VU] || this.makeSound(UU, VU)
         }
-        return sr
+        return RU
       }
-      makeSound(rr, Lr) {
-        (0, wr.e)(Lr);
-        const tr = new lr(Lr);
-        return tr.setGlobalVolume(ar.d.get("soundVolume")), rr[Lr] = tr, tr
+      makeSound(UU, oU) {
+        (0, FU.f)(oU);
+        const yU = new aU(oU);
+        return yU.setGlobalVolume(mU.e.get("soundVolume")), UU[oU] = yU, yU
       }
       freeSoundsAfterGame() {
-        (0, xr.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, eU.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const rr of [this.stereoSounds, this.spatialSounds])
-          for (const [Lr, tr] of Object.entries(rr)) !Zr.e.has((0, pr.l)(Lr)) && tr.loaded() && (tr.unloadOnceIdle(), delete rr[Lr])
+        for (const UU of [this.stereoSounds, this.spatialSounds])
+          for (const [oU, yU] of Object.entries(UU)) !wU.b.has((0, qU.l)(oU)) && yU.loaded() && (yU.unloadOnceIdle(), delete UU[oU])
       }
     }
   },
-  38162: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => gr,
-      h: () => Hr,
-      i: () => Er,
-      l: () => Yr
+  38756: (UU, oU, yU) => {
+    yU.d(oU, {
+      A: () => mU,
+      D: () => CU,
+      G: () => wU,
+      I: () => FU,
+      c: () => RU,
+      e: () => PU,
+      h: () => VU,
+      l: () => pU,
+      o: () => KU,
+      p: () => hU,
+      r: () => eU,
+      t: () => DU,
+      u: () => nU,
+      w: () => TU
     });
-    var pr = tr(38170),
-      sr = tr(8210),
-      Kr = tr(8298),
-      Cr = tr(38176),
-      br = tr(38185),
-      kr = tr(38191),
-      Sr = tr(8599),
-      Rr = tr(8721),
-      Nr = tr(38200),
-      yr = tr(8928),
-      qr = tr(8069),
-      Br = tr(9181),
-      ar = tr(38203),
-      er = tr(38210),
-      Zr = tr(9208),
-      vr = tr(38213),
-      wr = tr(38217),
-      xr = tr(388);
-    const jr = {
-        redTeam: Kr.d,
-        blueTeam: er.e,
-        greenTeam: wr.f,
-        yellowTeam: Zr.i,
-        cyanTeam: kr.d,
-        whiteTeam: qr.faPlus,
-        pinkTeam: Rr.e,
-        grayTeam: Nr.g,
-        blackTeam: ar.e,
-        orangeTeam: vr.i,
-        lilacTeam: Cr.c,
-        purpleTeam: yr.g,
-        magentaTeam: br.f,
-        brownTeam: pr.d,
-        limeTeam: sr.faBolt,
-        lightGrayTeam: Sr.e,
-        lightBlueTeam: Br.f
-      },
-      gr = Object.fromEntries(Object.values(jr).map((rr => [cr(rr), rr])));
-
-    function cr(rr) {
-      return `team-${rr.iconName}`
-    }
-    const lr = new Map;
-    for (const [Fr, ir] of Object.entries(jr)) {
-      const rr = cr(ir),
-        Lr = xr.P[Fr];
-      Lr && lr.set(Lr.toLowerCase(), {
-        icon: rr,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      })
-    }
-    let fr = !1;
-    const ur = new Set;
-
-    function Hr(rr) {
-      if (rr !== fr) {
-        fr = rr;
-        for (const rr of ur) rr()
-      }
-    }
-
-    function Er(rr) {
-      var Lr;
-      return "string" === typeof rr && fr && null !== (Lr = lr.get(rr.toLowerCase())) && void 0 !== Lr ? Lr : null
-    }
-
-    function Yr(rr) {
-      return ur.add(rr), () => {
-        ur.delete(rr)
-      }
-    }
-  },
-  38227: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      C: () => ar,
-      D: () => er,
-      E: () => Zr,
-      G: () => wr,
-      d: () => sr,
-      g: () => qr,
-      i: () => Cr,
-      m: () => Br,
-      o: () => vr,
-      q: () => yr,
-      t: () => xr,
-      u: () => Kr,
-      v: () => Rr,
-      z: () => Nr
-    });
-    var pr = tr(2203);
-    const sr = [{
+    var qU = yU(2298);
+    const RU = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1714,68 +1629,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Kr(rr) {
-      return (0, pr.u)(rr.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function DU(UU) {
+      return (0, qU.x)(UU.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Cr(rr, Lr) {
+    function VU(UU, oU) {
       const {
-        numLines: tr,
-        charsPerLine: pr
-      } = sr[Lr];
-      return jr(rr, tr, pr, !1)
+        numLines: yU,
+        charsPerLine: qU
+      } = RU[oU];
+      return lU(UU, yU, qU, !1)
     }
-    const br = 7 / 8,
-      kr = .25,
-      Sr = 8;
+    const kU = 7 / 8,
+      MU = .25,
+      ZU = 8;
 
-    function Rr(rr, Lr) {
+    function nU(UU, oU) {
       return {
-        width: Math.min(rr, Sr) - 2 * kr,
-        height: Math.min(Lr, Sr) - 2 * kr
+        width: Math.min(UU, ZU) - 2 * MU,
+        height: Math.min(oU, ZU) - 2 * MU
       }
     }
 
-    function Nr(rr, Lr, tr) {
-      const pr = Rr(rr, Lr),
+    function TU(UU, oU, yU) {
+      const qU = nU(UU, oU),
         {
-          numLines: Kr,
-          charsPerLine: Cr
-        } = sr[tr];
+          numLines: DU,
+          charsPerLine: VU
+        } = RU[yU];
       return {
-        numLines: Math.max(1, Math.floor(Kr / br * pr.height)),
-        charsPerLine: Math.max(1, Math.floor(Cr * pr.width))
+        numLines: Math.max(1, Math.floor(DU / kU * qU.height)),
+        charsPerLine: Math.max(1, Math.floor(VU * qU.width))
       }
     }
 
-    function yr(rr, Lr, tr, pr) {
+    function hU(UU, oU, yU, qU) {
       const {
-        numLines: sr,
-        charsPerLine: Kr
-      } = Nr(tr, pr, Lr);
-      return jr(rr, sr, Kr, !1)
+        numLines: RU,
+        charsPerLine: DU
+      } = TU(yU, qU, oU);
+      return lU(UU, RU, DU, !1)
     }
-    const qr = 32e3;
+    const PU = 32e3;
 
-    function Br(rr) {
-      return rr.slice(0, qr)
+    function pU(UU) {
+      return UU.slice(0, PU)
     }
-    const ar = 512e3,
-      er = 64,
-      Zr = ar;
+    const mU = 512e3,
+      CU = 64,
+      wU = mU;
 
-    function vr(rr, Lr) {
-      const tr = Math.max(0, Zr - Lr),
-        pr = Math.min(ar, tr);
-      return rr.slice(0, pr)
+    function KU(UU, oU) {
+      const yU = Math.max(0, wU - oU),
+        qU = Math.min(mU, yU);
+      return UU.slice(0, qU)
     }
-    const wr = {
+    const FU = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      dC: {
+      Gn: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1787,120 +1702,120 @@ export const modules = {
       }
     };
 
-    function xr(rr, Lr) {
+    function eU(UU, oU) {
       const {
-        numLines: tr,
-        charsPerLine: pr
-      } = wr[Lr];
-      return jr(rr, tr, pr, !1)
+        numLines: yU,
+        charsPerLine: qU
+      } = FU[oU];
+      return lU(UU, yU, qU, !1)
     }
 
-    function jr(rr, Lr, tr, pr, sr) {
-      (sr || pr) && (rr = rr.slice(0, null !== sr && void 0 !== sr ? sr : Lr * tr));
-      const Kr = rr.split("\n");
-      if (Kr.length > Lr && Kr.splice(Lr, Kr.length - Lr), !pr)
-        for (let Cr = 0; Cr < Kr.length; Cr++) {
-          const rr = Kr[Cr];
-          rr.length > tr && (Kr[Cr] = rr.substring(0, tr), Kr.length < Lr && Kr.splice(Cr + 1, 0, rr.substring(tr)))
+    function lU(UU, oU, yU, qU, RU) {
+      (RU || qU) && (UU = UU.slice(0, null !== RU && void 0 !== RU ? RU : oU * yU));
+      const DU = UU.split("\n");
+      if (DU.length > oU && DU.splice(oU, DU.length - oU), !qU)
+        for (let VU = 0; VU < DU.length; VU++) {
+          const UU = DU[VU];
+          UU.length > yU && (DU[VU] = UU.substring(0, yU), DU.length < oU && DU.splice(VU + 1, 0, UU.substring(yU)))
         }
-      return Kr.join("\n")
+      return DU.join("\n")
     }
   },
-  38991: (rr, Lr, tr) => {
-    function pr(rr, Lr) {
-      var tr, pr, sr, Kr, Cr, br, kr, Sr;
-      return rr.name === Lr.name && ((null === (tr = rr.attributes) || void 0 === tr || null === (pr = tr.customAttributes) || void 0 === pr ? void 0 : pr.stackKey) === (null === (sr = Lr.attributes) || void 0 === sr || null === (Kr = sr.customAttributes) || void 0 === Kr ? void 0 : Kr.stackKey) && (!0 !== (null === (Cr = rr.attributes) || void 0 === Cr || null === (br = Cr.customAttributes) || void 0 === br ? void 0 : br.unstackable) && !0 !== (null === (kr = Lr.attributes) || void 0 === kr || null === (Sr = kr.customAttributes) || void 0 === Sr ? void 0 : Sr.unstackable)))
+  39697: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      var yU, qU, RU, DU, VU, kU, MU, ZU;
+      return UU.name === oU.name && ((null === (yU = UU.attributes) || void 0 === yU || null === (qU = yU.customAttributes) || void 0 === qU ? void 0 : qU.stackKey) === (null === (RU = oU.attributes) || void 0 === RU || null === (DU = RU.customAttributes) || void 0 === DU ? void 0 : DU.stackKey) && (!0 !== (null === (VU = UU.attributes) || void 0 === VU || null === (kU = VU.customAttributes) || void 0 === kU ? void 0 : kU.unstackable) && !0 !== (null === (MU = oU.attributes) || void 0 === MU || null === (ZU = MU.customAttributes) || void 0 === ZU ? void 0 : ZU.unstackable)))
     }
-    tr.d(Lr, {
-      e: () => pr
+    yU.d(oU, {
+      b: () => qU
     })
   },
-  10747: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => sr,
-      g: () => Kr
+  11212: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU,
+      f: () => DU
     });
-    var pr = tr(10699);
-    const sr = "Air",
-      Kr = Object.freeze(new pr.f(sr, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var qU = yU(11155);
+    const RU = "Air",
+      DU = Object.freeze(new qU.f(RU, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  39108: (rr, Lr, tr) => {
-    function pr(rr) {
-      return rr.includes("Leaf Bed")
+  39834: (UU, oU, yU) => {
+    function qU(UU) {
+      return UU.includes("Leaf Bed")
     }
 
-    function sr(rr) {
-      return / Bed(?: Head)?(?:\||$)/.test(rr) && !pr(rr)
+    function RU(UU) {
+      return / Bed(?: Head)?(?:\||$)/.test(UU) && !qU(UU)
     }
 
-    function Kr(rr) {
-      return rr.includes(" Strongbed")
+    function DU(UU) {
+      return UU.includes(" Strongbed")
     }
 
-    function Cr(rr) {
-      return pr(rr) || sr(rr) || Kr(rr)
+    function VU(UU) {
+      return qU(UU) || RU(UU) || DU(UU)
     }
-    tr.d(Lr, {
-      d: () => Cr,
-      h: () => pr,
-      l: () => Kr,
-      o: () => sr
+    yU.d(oU, {
+      d: () => VU,
+      f: () => qU,
+      i: () => DU,
+      m: () => RU
     })
   },
-  39103: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Sr
+  39831: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU
     });
-    var pr = tr(39108),
-      sr = tr(10657);
-    const Kr = [],
-      Cr = [],
-      br = [],
-      kr = [];
-    for (const Rr of Object.keys(sr.p))(0, pr.h)(Rr) ? Kr.push(Rr) : (0, pr.o)(Rr) && Cr.push(Rr), (0, pr.l)(Rr) && br.push(Rr), (Rr.includes(" Bed Head") || Rr.includes(" Strongbed Head")) && kr.push(Rr);
-    const Sr = {
-      leafBeds: Kr,
-      woolBeds: Cr,
-      strongBeds: br,
-      beds: [...Kr, ...Cr, ...br],
-      bedHeads: kr,
+    var qU = yU(39834),
+      RU = yU(11120);
+    const DU = [],
+      VU = [],
+      kU = [],
+      MU = [];
+    for (const nU of Object.keys(RU.m))(0, qU.f)(nU) ? DU.push(nU) : (0, qU.m)(nU) && VU.push(nU), (0, qU.i)(nU) && kU.push(nU), (nU.includes(" Bed Head") || nU.includes(" Strongbed Head")) && MU.push(nU);
+    const ZU = {
+      leafBeds: DU,
+      woolBeds: VU,
+      strongBeds: kU,
+      beds: [...DU, ...VU, ...kU],
+      bedHeads: MU,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7733: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr,
-      d: () => sr,
-      f: () => kr,
-      g: () => Kr,
-      j: () => Sr,
-      k: () => pr,
-      l: () => br
+  7938: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU,
+      h: () => RU,
+      i: () => MU,
+      l: () => DU,
+      m: () => ZU,
+      n: () => qU,
+      o: () => kU
     });
-    let pr = function(rr) {
-        return rr[rr.DEFAULT = 0] = "DEFAULT", rr[rr.BOAT = 1] = "BOAT", rr[rr.GLIDER = 2] = "GLIDER", rr[rr.BALLOON = 3] = "BALLOON", rr[rr.SLEEPING = 4] = "SLEEPING", rr[rr.RIDING_MOB = 5] = "RIDING_MOB", rr[rr.CAR = 6] = "CAR", rr[rr.HOVERCRAFT = 7] = "HOVERCRAFT", rr
+    let qU = function(UU) {
+        return UU[UU.DEFAULT = 0] = "DEFAULT", UU[UU.BOAT = 1] = "BOAT", UU[UU.GLIDER = 2] = "GLIDER", UU[UU.BALLOON = 3] = "BALLOON", UU[UU.SLEEPING = 4] = "SLEEPING", UU[UU.RIDING_MOB = 5] = "RIDING_MOB", UU[UU.CAR = 6] = "CAR", UU[UU.HOVERCRAFT = 7] = "HOVERCRAFT", UU
       }({}),
-      sr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.OBSIDIAN = 1] = "OBSIDIAN", rr[rr.SPEED = 2] = "SPEED", rr
+      RU = function(UU) {
+        return UU[UU.WOOD = 0] = "WOOD", UU[UU.OBSIDIAN = 1] = "OBSIDIAN", UU[UU.SPEED = 2] = "SPEED", UU
       }({}),
-      Kr = function(rr) {
-        return rr[rr.WOOD = 0] = "WOOD", rr[rr.IRON = 1] = "IRON", rr[rr.GOLD = 2] = "GOLD", rr[rr.DIAMOND = 3] = "DIAMOND", rr
+      DU = function(UU) {
+        return UU[UU.WOOD = 0] = "WOOD", UU[UU.IRON = 1] = "IRON", UU[UU.GOLD = 2] = "GOLD", UU[UU.DIAMOND = 3] = "DIAMOND", UU
       }({}),
-      Cr = function(rr) {
-        return rr[rr.YELLOW = 0] = "YELLOW", rr[rr.WHITE = 1] = "WHITE", rr[rr.RED = 2] = "RED", rr[rr.PURPLE = 3] = "PURPLE", rr[rr.PINK = 4] = "PINK", rr[rr.ORANGE = 5] = "ORANGE", rr[rr.MAGENTA = 6] = "MAGENTA", rr[rr.LIME = 7] = "LIME", rr[rr.LIGHT_GRAY = 8] = "LIGHT_GRAY", rr[rr.LIGHT_BLUE = 9] = "LIGHT_BLUE", rr[rr.GREEN = 10] = "GREEN", rr[rr.GRAY = 11] = "GRAY", rr[rr.CYAN = 12] = "CYAN", rr[rr.BROWN = 13] = "BROWN", rr[rr.BLUE = 14] = "BLUE", rr[rr.BLACK = 15] = "BLACK", rr
+      VU = function(UU) {
+        return UU[UU.YELLOW = 0] = "YELLOW", UU[UU.WHITE = 1] = "WHITE", UU[UU.RED = 2] = "RED", UU[UU.PURPLE = 3] = "PURPLE", UU[UU.PINK = 4] = "PINK", UU[UU.ORANGE = 5] = "ORANGE", UU[UU.MAGENTA = 6] = "MAGENTA", UU[UU.LIME = 7] = "LIME", UU[UU.LIGHT_GRAY = 8] = "LIGHT_GRAY", UU[UU.LIGHT_BLUE = 9] = "LIGHT_BLUE", UU[UU.GREEN = 10] = "GREEN", UU[UU.GRAY = 11] = "GRAY", UU[UU.CYAN = 12] = "CYAN", UU[UU.BROWN = 13] = "BROWN", UU[UU.BLUE = 14] = "BLUE", UU[UU.BLACK = 15] = "BLACK", UU
       }({}),
-      br = function(rr) {
-        return rr[rr.ROTATION_1 = 0] = "ROTATION_1", rr[rr.ROTATION_2 = 1] = "ROTATION_2", rr[rr.ROTATION_3 = 2] = "ROTATION_3", rr[rr.ROTATION_4 = 3] = "ROTATION_4", rr
+      kU = function(UU) {
+        return UU[UU.ROTATION_1 = 0] = "ROTATION_1", UU[UU.ROTATION_2 = 1] = "ROTATION_2", UU[UU.ROTATION_3 = 2] = "ROTATION_3", UU[UU.ROTATION_4 = 3] = "ROTATION_4", UU
       }({}),
-      kr = function(rr) {
-        return rr[rr.KART = 0] = "KART", rr[rr.OFF_ROADER = 1] = "OFF_ROADER", rr[rr.CAR = 2] = "CAR", rr[rr.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", rr[rr.ARMORED_CAR = 4] = "ARMORED_CAR", rr[rr.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", rr[rr.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", rr[rr.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", rr
+      MU = function(UU) {
+        return UU[UU.KART = 0] = "KART", UU[UU.OFF_ROADER = 1] = "OFF_ROADER", UU[UU.CAR = 2] = "CAR", UU[UU.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", UU[UU.ARMORED_CAR = 4] = "ARMORED_CAR", UU[UU.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", UU[UU.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", UU[UU.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", UU
       }({});
-    pr.DEFAULT, pr.BOAT, sr.SPEED, pr.GLIDER, Kr.DIAMOND, pr.BALLOON, Cr.BLACK, pr.SLEEPING, br.ROTATION_4, pr.RIDING_MOB, pr.CAR, kr.MOONSTONE_MINING_DRILL, pr.HOVERCRAFT;
-    let Sr = function(rr) {
-      return rr[rr.NORMAL = 0] = "NORMAL", rr[rr.GLIDING = 1] = "GLIDING", rr[rr.FLOATING = 2] = "FLOATING", rr
+    qU.DEFAULT, qU.BOAT, RU.SPEED, qU.GLIDER, DU.DIAMOND, qU.BALLOON, VU.BLACK, qU.SLEEPING, kU.ROTATION_4, qU.RIDING_MOB, qU.CAR, MU.MOONSTONE_MINING_DRILL, qU.HOVERCRAFT;
+    let ZU = function(UU) {
+      return UU[UU.NORMAL = 0] = "NORMAL", UU[UU.GLIDING = 1] = "GLIDING", UU[UU.FLOATING = 2] = "FLOATING", UU
     }({})
   },
-  35899: () => {}
+  36387: () => {}
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

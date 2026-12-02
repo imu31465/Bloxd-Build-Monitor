@@ -1,30 +1,30 @@
-export const id = 60;
-export const ids = [60];
+export const id = 61;
+export const ids = [61];
 export const modules = {
-  5927: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Rr
+  6145: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => nU
     });
-    var pr = tr(26),
-      sr = tr(33),
-      Kr = tr(1429),
-      Cr = tr(4217);
-    const br = 3e4,
-      kr = 1e3;
+    var qU = yU(21),
+      RU = yU(28),
+      DU = yU(1560),
+      VU = yU(4308);
+    const kU = 3e4,
+      MU = 1e3;
 
-    function Sr() {
-      return "visible" === document.visibilityState && "inGame" === pr.d.get("gameState") && (0, Kr.y)()
+    function ZU() {
+      return "visible" === document.visibilityState && "inGame" === qU.e.get("gameState") && (0, DU.v)()
     }
 
-    function Rr(rr, Lr) {
-      (0, Cr.u)() || function(rr, Lr, tr) {
-        let pr = 0;
-        const sr = setInterval((() => {
-          Lr() && (pr += kr, pr >= rr && (clearInterval(sr), tr()))
-        }), kr)
-      }(br, Sr, (() => {
-        Lr().then((() => {
-          rr(`saved for the player after ${br/1e3} s of play`), (0, Cr.H)(), sr.l.qN("chat", {
+    function nU(UU, oU) {
+      (0, VU.q)() || function(UU, oU, yU) {
+        let qU = 0;
+        const RU = setInterval((() => {
+          oU() && (qU += MU, qU >= UU && (clearInterval(RU), yU()))
+        }), MU)
+      }(kU, ZU, (() => {
+        oU().then((() => {
+          UU(`saved for the player after ${kU/1e3} s of play`), (0, VU.D)(), RU.m.MT("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,461 +36,461 @@ export const modules = {
       }))
     }
   },
-  5924: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      installRenderDebug: () => OL,
-      renderDebugPlayable: () => dL,
-      startRenderDebug: () => AL,
-      waitForDraw: () => IL
+  6138: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      installRenderDebug: () => Io,
+      renderDebugPlayable: () => jo,
+      startRenderDebug: () => Bo,
+      waitForDraw: () => So
     });
-    var pr = tr(2114),
-      sr = tr(5927),
-      Kr = tr(4217);
-    const Cr = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var qU = yU(2222),
+      RU = yU(6145),
+      DU = yU(4308);
+    const VU = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function br(rr) {
-      return 7 & rr
+    function kU(UU) {
+      return 7 & UU
     }
 
-    function kr(rr) {
-      return rr >>> 11 & 1
+    function MU(UU) {
+      return UU >>> 11 & 1
     }
 
-    function Sr(rr) {
-      return [1 + (rr >>> 18 & 63), 1 + (rr >>> 24 & 63)]
+    function ZU(UU) {
+      return [1 + (UU >>> 18 & 63), 1 + (UU >>> 24 & 63)]
     }
 
-    function Rr(rr, Lr) {
-      const [tr, , pr] = rr, sr = br(pr), Kr = function(rr, Lr, tr) {
-        return Lr + (1 === (22 >>> rr & 1) ? 4 - tr : tr) & 3
-      }(sr, kr(pr), Lr), Cr = sr >>> 1, [Rr, Nr] = Sr(tr), yr = 1 === Kr || 2 === Kr ? Rr : 0, qr = Kr >= 2 ? Nr : 0, Br = [63 & tr, tr >>> 6 & 63, tr >>> 12 & 63];
-      return Br[2 === Cr ? 0 : 2] += yr, Br[1 === Cr ? 0 : 1] += qr, Br[1] += function(rr, Lr, tr) {
-        const pr = Lr >>> 1 !== 1;
-        return (pr ? tr >= 2 : 2 === Lr) ? -(rr >>> 12 & 15) / 16 : pr ? (rr >>> 24 & 15) / 16 : 0
-      }(pr, sr, Kr), Br
+    function nU(UU, oU) {
+      const [yU, , qU] = UU, RU = kU(qU), DU = function(UU, oU, yU) {
+        return oU + (1 === (22 >>> UU & 1) ? 4 - yU : yU) & 3
+      }(RU, MU(qU), oU), VU = RU >>> 1, [nU, TU] = ZU(yU), hU = 1 === DU || 2 === DU ? nU : 0, PU = DU >= 2 ? TU : 0, pU = [63 & yU, yU >>> 6 & 63, yU >>> 12 & 63];
+      return pU[2 === VU ? 0 : 2] += hU, pU[1 === VU ? 0 : 1] += PU, pU[1] += function(UU, oU, yU) {
+        const qU = oU >>> 1 !== 1;
+        return (qU ? yU >= 2 : 2 === oU) ? -(UU >>> 12 & 15) / 16 : qU ? (UU >>> 24 & 15) / 16 : 0
+      }(qU, RU, DU), pU
     }
 
-    function Nr(rr) {
-      const Lr = Math.max(...Sr(rr[0]));
-      return 1 === Lr ? "1" : Lr <= 4 ? "2-4" : Lr <= 16 ? "5-16" : "17-64"
+    function TU(UU) {
+      const oU = Math.max(...ZU(UU[0]));
+      return 1 === oU ? "1" : oU <= 4 ? "2-4" : oU <= 16 ? "5-16" : "17-64"
     }
-    const yr = 16;
+    const hU = 16;
 
-    function qr(rr) {
-      let Lr = 2166136261;
-      for (let tr = 0; tr < rr.length; tr++) Lr = Math.imul(Lr ^ rr[tr], 16777619);
-      return Lr >>> 0
+    function PU(UU) {
+      let oU = 2166136261;
+      for (let yU = 0; yU < UU.length; yU++) oU = Math.imul(oU ^ UU[yU], 16777619);
+      return oU >>> 0
     }
 
-    function Br(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const pr = Math.max(0, Lr - tr),
-        sr = Math.min(rr.length, Lr + tr),
-        Kr = [];
-      for (let Cr = pr; Cr < sr; Cr++) {
-        const tr = rr[Cr].toString(16).padStart(2, "0");
-        Kr.push(Cr === Lr ? `[${tr}]` : tr)
+    function pU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const qU = Math.max(0, oU - yU),
+        RU = Math.min(UU.length, oU + yU),
+        DU = [];
+      for (let VU = qU; VU < RU; VU++) {
+        const yU = UU[VU].toString(16).padStart(2, "0");
+        DU.push(VU === oU ? `[${yU}]` : yU)
       }
-      return Kr.join(" ")
+      return DU.join(" ")
     }
-    var ar = tr(5929);
-    class er {
-      constructor(rr, Lr) {
-        this.print = rr, this.now = Lr, this.shown = 0, this.QS = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.eN = [], this.dropped = 0
+    var mU = yU(6148);
+    class CU {
+      constructor(UU, oU) {
+        this.print = UU, this.now = oU, this.shown = 0, this.AZ = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.TT = [], this.dropped = 0
       }
-      line(rr) {
-        const Lr = this.now();
-        if (Lr - this.second >= 1e3 && (this.second = Lr, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.QS++, void this.store(rr);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${rr} (the last line here: the rest go to bloxdDebug.save())` : rr)
+      line(UU) {
+        const oU = this.now();
+        if (oU - this.second >= 1e3 && (this.second = oU, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.AZ++, void this.store(UU);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${UU} (the last line here: the rest go to bloxdDebug.save())` : UU)
       }
-      keep(rr) {
-        this.sections++, this.store(rr)
+      keep(UU) {
+        this.sections++, this.store(UU)
       }
-      store(rr) {
-        this.eN.push(`${new Date(Date.now()).toISOString()} ${rr}`), this.eN.length > 2e4 && (this.eN.shift(), this.dropped++)
+      store(UU) {
+        this.TT.push(`${new Date(Date.now()).toISOString()} ${UU}`), this.TT.length > 2e4 && (this.TT.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.QS} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.eN].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.AZ} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.TT].join("\n")
       }
     }
-    let Zr = null;
+    let wU = null;
 
-    function vr() {
-      if (null === Zr) {
-        const rr = new er((rr => {
-          (0, Kr.o)("render", rr)
+    function KU() {
+      if (null === wU) {
+        const UU = new CU((UU => {
+          (0, DU.j)("render", UU)
         }), (() => performance.now()));
-        (0, Kr.l)("render", (() => rr.dump())), Zr = rr
+        (0, DU.i)("render", (() => UU.dump())), wU = UU
       }
-      return Zr
+      return wU
     }
 
-    function wr(rr) {
-      vr().line(rr)
+    function FU(UU) {
+      KU().line(UU)
     }
 
-    function xr(rr) {
-      vr().keep(rr)
+    function eU(UU) {
+      KU().keep(UU)
     }
 
-    function jr(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return rr.length <= Lr ? rr : `${rr.slice(0,Lr)}... (${rr.length-Lr} more characters)`
+    function lU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return UU.length <= oU ? UU : `${UU.slice(0,oU)}... (${UU.length-oU} more characters)`
     }
 
-    function gr(rr, Lr, tr, pr, sr, Kr) {
-      const Cr = ar.E.pendingCheck;
-      if (null === Cr) return;
-      const br = "undefined" !== typeof WebGL2RenderingContext && rr instanceof WebGL2RenderingContext,
-        kr = {
-          gl: rr,
-          program: tr,
-          call: pr,
-          Ye: sr,
-          instances: Kr,
+    function sU(UU, oU, yU, qU, RU, DU) {
+      const VU = mU.P.pendingCheck;
+      if (null === VU) return;
+      const kU = "undefined" !== typeof WebGL2RenderingContext && UU instanceof WebGL2RenderingContext,
+        MU = {
+          gl: UU,
+          program: yU,
+          call: qU,
+          JC: RU,
+          instances: DU,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (Cr.draws.push(kr), br) try {
-        const pr = function(rr) {
-          const Lr = [],
-            tr = new Map,
-            pr = Math.min(16, rr.getParameter(ar.j.MAX_VERTEX_ATTRIBS));
-          for (let sr = 0; sr < pr; sr++) {
-            if (!rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const pr = rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              Kr = rr.getVertexAttribOffset(sr, ar.j.VERTEX_ATTRIB_ARRAY_POINTER),
-              Cr = rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_STRIDE),
-              br = rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_SIZE),
-              kr = rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_TYPE),
-              Sr = "VERTEX_ATTRIB_ARRAY_INTEGER" in rr && rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_INTEGER),
-              Rr = "VERTEX_ATTRIB_ARRAY_DIVISOR" in rr ? rr.getVertexAttrib(sr, ar.j.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            tr.set(sr, {
-              buffer: pr,
-              offset: Kr,
-              stride: Cr
-            }), Lr.push(`@${sr} buf#${(0,ar.F)(pr)} +${Kr} stride ${Cr} ${br}x0x${kr.toString(16)}${Sr?" int":""} div ${Rr}`)
+      if (VU.draws.push(MU), kU) try {
+        const qU = function(UU) {
+          const oU = [],
+            yU = new Map,
+            qU = Math.min(16, UU.getParameter(mU.m.MAX_VERTEX_ATTRIBS));
+          for (let RU = 0; RU < qU; RU++) {
+            if (!UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const qU = UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              DU = UU.getVertexAttribOffset(RU, mU.m.VERTEX_ATTRIB_ARRAY_POINTER),
+              VU = UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_STRIDE),
+              kU = UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_SIZE),
+              MU = UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_TYPE),
+              ZU = "VERTEX_ATTRIB_ARRAY_INTEGER" in UU && UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_INTEGER),
+              nU = "VERTEX_ATTRIB_ARRAY_DIVISOR" in UU ? UU.getVertexAttrib(RU, mU.m.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            yU.set(RU, {
+              buffer: qU,
+              offset: DU,
+              stride: VU
+            }), oU.push(`@${RU} buf#${(0,mU.R)(qU)} +${DU} stride ${VU} ${kU}x0x${MU.toString(16)}${ZU?" int":""} div ${nU}`)
           }
           return {
-            lines: Lr,
-            byLocation: tr
+            lines: oU,
+            byLocation: yU
           }
-        }(rr);
-        if (kr.attributes = pr.lines, "inst" === tr.terrain) {
+        }(UU);
+        if (MU.attributes = qU.lines, "inst" === yU.terrain) {
           const {
-            group: sr,
-            chunk: br
-          } = function(rr, Lr, tr) {
-            const pr = Lr.get(ar.c),
-              sr = rr.getVertexAttrib(ar.c, ar.j.CURRENT_VERTEX_ATTRIB),
-              Kr = pr ? `+${pr.offset}` : sr ? Array.from(sr).slice(0, 3).join(",") : "?";
-            let Cr = tr.groups.get(Kr);
-            return void 0 === Cr && (Cr = tr.groups.size, tr.groups.set(Kr, Cr)), {
-              group: Cr,
-              chunk: Kr
+            group: RU,
+            chunk: kU
+          } = function(UU, oU, yU) {
+            const qU = oU.get(mU.c),
+              RU = UU.getVertexAttrib(mU.c, mU.m.CURRENT_VERTEX_ATTRIB),
+              DU = qU ? `+${qU.offset}` : RU ? Array.from(RU).slice(0, 3).join(",") : "?";
+            let VU = yU.groups.get(DU);
+            return void 0 === VU && (VU = yU.groups.size, yU.groups.set(DU, VU)), {
+              group: VU,
+              chunk: DU
             }
-          }(rr, pr.byLocation, Cr);
-          kr.group = sr, kr.chunk = br;
-          for (const rr of [ar.x, ar.l]) {
-            var Sr;
-            const Lr = null === (Sr = pr.byLocation.get(rr)) || void 0 === Sr ? void 0 : Sr.buffer;
-            Lr && kr.pages.push({
+          }(UU, qU.byLocation, VU);
+          MU.group = RU, MU.chunk = kU;
+          for (const UU of [mU.L, mU.r]) {
+            var ZU;
+            const oU = null === (ZU = qU.byLocation.get(UU)) || void 0 === ZU ? void 0 : ZU.buffer;
+            oU && MU.pages.push({
               kind: "buf",
-              buffer: Lr
+              buffer: oU
             })
-          }! function(rr, Lr, tr, pr, sr, Kr, Cr) {
-            const br = pr.get(ar.x),
-              kr = Cr.parts.get(Kr);
-            if (void 0 === kr && Cr.parts.size >= ar.n) return;
-            const Sr = Math.min(sr, ar.t, ar.o - (null !== kr && void 0 !== kr ? kr : 0));
-            if (null === br || void 0 === br || !br.buffer || Sr <= 0) return;
-            const Rr = cr(rr, Lr, tr);
-            if (!Rr) return;
-            const Nr = br.stride || 12,
-              yr = Er(rr, br.buffer, br.offset, (Sr - 1) * Nr + 12),
-              qr = new DataView(yr.buffer),
-              Br = function(rr, Lr) {
-                const tr = function(rr) {
-                    const Lr = ir.get(rr);
-                    if (void 0 !== Lr && (null === Lr || rr.isProgram(Lr))) return Lr;
-                    ar.E.inProbe = !0;
-                    let tr = null;
+          }! function(UU, oU, yU, qU, RU, DU, VU) {
+            const kU = qU.get(mU.L),
+              MU = VU.parts.get(DU);
+            if (void 0 === MU && VU.parts.size >= mU.u) return;
+            const ZU = Math.min(RU, mU.F, mU.y - (null !== MU && void 0 !== MU ? MU : 0));
+            if (null === kU || void 0 === kU || !kU.buffer || ZU <= 0) return;
+            const nU = rU(UU, oU, yU);
+            if (!nU) return;
+            const TU = kU.stride || 12,
+              hU = YU(UU, kU.buffer, kU.offset, (ZU - 1) * TU + 12),
+              PU = new DataView(hU.buffer),
+              pU = function(UU, oU) {
+                const yU = function(UU) {
+                    const oU = HU.get(UU);
+                    if (void 0 !== oU && (null === oU || UU.isProgram(oU))) return oU;
+                    mU.P.inProbe = !0;
+                    let yU = null;
                     try {
-                      tr = lr(rr, Yr, Fr, "fed", "the record feed")
+                      yU = aU(UU, QU, AU, "fed", "the record feed")
                     } finally {
-                      ar.E.inProbe = !1
+                      mU.P.inProbe = !1
                     }
-                    return ir.set(rr, tr), tr
-                  }(rr),
-                  pr = tr ? Hr(rr, tr, Lr, (() => {
-                    rr.drawArraysInstanced(ar.j.POINTS, 0, 1, Lr)
+                    return HU.set(UU, yU), yU
+                  }(UU),
+                  qU = yU ? GU(UU, yU, oU, (() => {
+                    UU.drawArraysInstanced(mU.m.POINTS, 0, 1, oU)
                   }), "decode probe input (the record feed)") : null;
-                return pr ? new Uint32Array(pr.buffer) : null
-              }(rr, Sr);
-            Br || Cr.fed.failed++;
-            const er = Hr(rr, Rr, 4 * Sr, (() => {
-              rr.drawArraysInstanced(ar.j.POINTS, 0, 4, Sr)
+                return qU ? new Uint32Array(qU.buffer) : null
+              }(UU, ZU);
+            pU || VU.fed.failed++;
+            const CU = GU(UU, nU, 4 * ZU, (() => {
+              UU.drawArraysInstanced(mU.m.POINTS, 0, 4, ZU)
             }));
-            if (!er) return;
-            Cr.parts.set(Kr, (null !== kr && void 0 !== kr ? kr : 0) + Sr);
-            for (let ar = 0; ar < Sr; ar++) {
-              const rr = ar * Nr,
-                Lr = [qr.getUint32(rr, !0), qr.getUint32(rr + 4, !0), qr.getUint32(rr + 8, !0)],
-                tr = Br ? [Br[3 * ar], Br[3 * ar + 1], Br[3 * ar + 2]] : Lr;
-              Br && (Cr.fed.records++, tr.some(((rr, tr) => rr !== Lr[tr])) && (Cr.fed.differing++, Cr.fed.first.length < 8 && Cr.fed.first.push(`part ${Kr} instance ${ar}: fed ${tr.map(Wr).join(" ")} buffer ${Lr.map(Wr).join(" ")}`)));
-              for (let pr = 0; pr < 4; pr++) {
-                const rr = 3 * (4 * ar + pr);
-                Cr.vertices.push({
-                  record: tr,
-                  slot: pr,
-                  group: Kr,
-                  gpu: [er[rr], er[rr + 1], er[rr + 2]]
+            if (!CU) return;
+            VU.parts.set(DU, (null !== MU && void 0 !== MU ? MU : 0) + ZU);
+            for (let mU = 0; mU < ZU; mU++) {
+              const UU = mU * TU,
+                oU = [PU.getUint32(UU, !0), PU.getUint32(UU + 4, !0), PU.getUint32(UU + 8, !0)],
+                yU = pU ? [pU[3 * mU], pU[3 * mU + 1], pU[3 * mU + 2]] : oU;
+              pU && (VU.fed.records++, yU.some(((UU, yU) => UU !== oU[yU])) && (VU.fed.differing++, VU.fed.first.length < 8 && VU.fed.first.push(`part ${DU} instance ${mU}: fed ${yU.map(vU).join(" ")} buffer ${oU.map(vU).join(" ")}`)));
+              for (let qU = 0; qU < 4; qU++) {
+                const UU = 3 * (4 * mU + qU);
+                VU.vertices.push({
+                  record: yU,
+                  slot: qU,
+                  group: DU,
+                  gpu: [CU[UU], CU[UU + 1], CU[UU + 2]]
                 })
               }
             }
-          }(rr, Lr, tr, pr.byLocation, Kr, sr, Cr)
+          }(UU, oU, yU, qU.byLocation, DU, RU, VU)
         } else {
-          const pr = nr(rr, Lr, 16),
-            Kr = nr(rr, Lr, 8);
-          for (const rr of [pr, Kr]) rr && kr.pages.push({
+          const qU = bU(UU, oU, 16),
+            DU = bU(UU, oU, 8);
+          for (const UU of [qU, DU]) UU && MU.pages.push({
             kind: "tex",
-            texture: rr
+            texture: UU
           });
-          pr && function(rr, Lr, tr, pr, sr, Kr) {
-            if (Kr.parts.size >= ar.n) return;
-            const Cr = cr(rr, Lr, tr);
-            if (!Cr) return;
-            let br = 6 * ar.o;
-            const kr = [];
-            for (const [qr, Br] of sr) {
-              const rr = Math.min(Br, br, Math.max(6, 6 * Math.floor(ar.o / sr.length)));
-              rr > 0 && (kr.push([qr, rr]), br -= rr)
+          qU && function(UU, oU, yU, qU, RU, DU) {
+            if (DU.parts.size >= mU.u) return;
+            const VU = rU(UU, oU, yU);
+            if (!VU) return;
+            let kU = 6 * mU.y;
+            const MU = [];
+            for (const [PU, pU] of RU) {
+              const UU = Math.min(pU, kU, Math.max(6, 6 * Math.floor(mU.y / RU.length)));
+              UU > 0 && (MU.push([PU, UU]), kU -= UU)
             }
-            const Sr = kr.reduce(((rr, Lr) => {
-                let [, tr] = Lr;
-                return rr + tr
+            const ZU = MU.reduce(((UU, oU) => {
+                let [, yU] = oU;
+                return UU + yU
               }), 0),
-              Rr = Hr(rr, Cr, Sr, (() => {
-                for (const [Lr, tr] of kr) rr.drawArrays(ar.j.POINTS, Lr, tr)
+              nU = GU(UU, VU, ZU, (() => {
+                for (const [oU, yU] of MU) UU.drawArrays(mU.m.POINTS, oU, yU)
               }));
-            if (!Rr) return;
-            let Nr = 0;
-            for (const [qr, Br] of kr) {
-              const Lr = Math.floor(qr / 6),
-                tr = Math.floor((qr + Br - 1) / 6) - Lr + 1,
-                sr = Dr(rr, pr, ar.g, Lr, tr);
-              for (let rr = qr; rr < qr + Br; rr++, Nr++) {
-                var yr;
-                const tr = 4 * (Math.floor(rr / 6) - Lr),
-                  pr = [sr[tr], sr[tr + 1], sr[tr + 2]];
-                Kr.parts.set(sr[tr + 3], (null !== (yr = Kr.parts.get(sr[tr + 3])) && void 0 !== yr ? yr : 0) + (rr % 6 === 0 ? 1 : 0)), Kr.vertices.push({
-                  record: pr,
-                  slot: ar.d[rr % 6],
-                  group: sr[tr + 3],
-                  gpu: [Rr[3 * Nr], Rr[3 * Nr + 1], Rr[3 * Nr + 2]]
+            if (!nU) return;
+            let TU = 0;
+            for (const [PU, pU] of MU) {
+              const oU = Math.floor(PU / 6),
+                yU = Math.floor((PU + pU - 1) / 6) - oU + 1,
+                RU = xU(UU, qU, mU.j, oU, yU);
+              for (let UU = PU; UU < PU + pU; UU++, TU++) {
+                var hU;
+                const yU = 4 * (Math.floor(UU / 6) - oU),
+                  qU = [RU[yU], RU[yU + 1], RU[yU + 2]];
+                DU.parts.set(RU[yU + 3], (null !== (hU = DU.parts.get(RU[yU + 3])) && void 0 !== hU ? hU : 0) + (UU % 6 === 0 ? 1 : 0)), DU.vertices.push({
+                  record: qU,
+                  slot: mU.g[UU % 6],
+                  group: RU[yU + 3],
+                  gpu: [nU[3 * TU], nU[3 * TU + 1], nU[3 * TU + 2]]
                 })
               }
             }
-          }(rr, Lr, tr, pr, sr, Cr)
+          }(UU, oU, yU, qU, RU, VU)
         }
-      } catch (Rr) {
-        wr(`decode probe failed on program ${(0,ar.L)(tr)}: ${String(Rr)}`)
+      } catch (nU) {
+        FU(`decode probe failed on program ${(0,mU.Z)(yU)}: ${String(nU)}`)
       }
     }
 
-    function cr(rr, Lr, tr) {
-      if (void 0 !== tr.probe) return tr.probe && fr(rr, Lr, tr.probe), tr.probe;
-      tr.probe = null, ar.E.inProbe = !0;
+    function rU(UU, oU, yU) {
+      if (void 0 !== yU.probe) return yU.probe && OU(UU, oU, yU.probe), yU.probe;
+      yU.probe = null, mU.P.inProbe = !0;
       try {
-        tr.probe = function(rr, Lr) {
-          return lr(rr, (0, ar.K)(Lr.vertex), Lr.fragment, ar.q, `program ${(0,ar.L)(Lr)}'s twin`)
-        }(rr, tr)
+        yU.probe = function(UU, oU) {
+          return aU(UU, (0, mU.V)(oU.vertex), oU.fragment, mU.B, `program ${(0,mU.Z)(oU)}'s twin`)
+        }(UU, yU)
       } finally {
-        ar.E.inProbe = !1
+        mU.P.inProbe = !1
       }
-      return tr.probe && fr(rr, Lr, tr.probe), tr.probe
+      return yU.probe && OU(UU, oU, yU.probe), yU.probe
     }
 
-    function lr(rr, Lr, tr, pr, sr) {
-      const Kr = [rr.createShader(ar.j.VERTEX_SHADER), rr.createShader(ar.j.FRAGMENT_SHADER)],
-        Cr = rr.createProgram();
-      if (!Cr || !Kr[0] || !Kr[1]) return null;
-      rr.shaderSource(Kr[0], Lr), rr.shaderSource(Kr[1], tr);
-      for (const kr of Kr) rr.compileShader(kr), rr.attachShader(Cr, kr);
-      rr.transformFeedbackVaryings(Cr, [pr], ar.j.INTERLEAVED_ATTRIBS), rr.linkProgram(Cr);
-      for (const kr of Kr) rr.deleteShader(kr);
-      var br;
-      return rr.getProgramParameter(Cr, ar.j.LINK_STATUS) ? Cr : (wr(`decode probe: ${sr} failed to link: ${jr(null!==(br=rr.getProgramInfoLog(Cr))&&void 0!==br?br:"",300)}`), rr.deleteProgram(Cr), null)
+    function aU(UU, oU, yU, qU, RU) {
+      const DU = [UU.createShader(mU.m.VERTEX_SHADER), UU.createShader(mU.m.FRAGMENT_SHADER)],
+        VU = UU.createProgram();
+      if (!VU || !DU[0] || !DU[1]) return null;
+      UU.shaderSource(DU[0], oU), UU.shaderSource(DU[1], yU);
+      for (const MU of DU) UU.compileShader(MU), UU.attachShader(VU, MU);
+      UU.transformFeedbackVaryings(VU, [qU], mU.m.INTERLEAVED_ATTRIBS), UU.linkProgram(VU);
+      for (const MU of DU) UU.deleteShader(MU);
+      var kU;
+      return UU.getProgramParameter(VU, mU.m.LINK_STATUS) ? VU : (FU(`decode probe: ${RU} failed to link: ${lU(null!==(kU=UU.getProgramInfoLog(VU))&&void 0!==kU?kU:"",300)}`), UU.deleteProgram(VU), null)
     }
 
-    function fr(rr, Lr, tr) {
-      const pr = rr.getProgramParameter(Lr, ar.j.ACTIVE_UNIFORM_BLOCKS);
-      for (let br = 0; br < pr; br++) {
-        const pr = rr.getActiveUniformBlockName(Lr, br),
-          sr = null === pr ? ar.j.INVALID_INDEX : rr.getUniformBlockIndex(tr, pr);
-        sr !== ar.j.INVALID_INDEX && rr.uniformBlockBinding(tr, sr, rr.getActiveUniformBlockParameter(Lr, br, ar.j.UNIFORM_BLOCK_BINDING))
+    function OU(UU, oU, yU) {
+      const qU = UU.getProgramParameter(oU, mU.m.ACTIVE_UNIFORM_BLOCKS);
+      for (let kU = 0; kU < qU; kU++) {
+        const qU = UU.getActiveUniformBlockName(oU, kU),
+          RU = null === qU ? mU.m.INVALID_INDEX : UU.getUniformBlockIndex(yU, qU);
+        RU !== mU.m.INVALID_INDEX && UU.uniformBlockBinding(yU, RU, UU.getActiveUniformBlockParameter(oU, kU, mU.m.UNIFORM_BLOCK_BINDING))
       }
-      const sr = rr.getParameter(ar.j.CURRENT_PROGRAM);
-      rr.useProgram(tr);
-      const Kr = rr.getProgramParameter(Lr, ar.j.ACTIVE_UNIFORMS),
-        Cr = rr.getActiveUniforms(Lr, [...Array(Kr).keys()], ar.j.UNIFORM_BLOCK_INDEX);
-      for (let br = 0; br < Kr; br++) {
-        const pr = rr.getActiveUniform(Lr, br);
-        if (!pr || -1 !== Cr[br]) continue;
-        const sr = pr.name.replace(/\[0\]$/, "");
-        for (let Kr = 0; Kr < pr.size; Kr++) {
-          const Cr = pr.size > 1 ? `${sr}[${Kr}]` : pr.name,
-            br = rr.getUniformLocation(Lr, Cr),
-            kr = rr.getUniformLocation(tr, Cr);
-          br && kr && ur(rr, kr, pr.type, rr.getUniform(Lr, br))
+      const RU = UU.getParameter(mU.m.CURRENT_PROGRAM);
+      UU.useProgram(yU);
+      const DU = UU.getProgramParameter(oU, mU.m.ACTIVE_UNIFORMS),
+        VU = UU.getActiveUniforms(oU, [...Array(DU).keys()], mU.m.UNIFORM_BLOCK_INDEX);
+      for (let kU = 0; kU < DU; kU++) {
+        const qU = UU.getActiveUniform(oU, kU);
+        if (!qU || -1 !== VU[kU]) continue;
+        const RU = qU.name.replace(/\[0\]$/, "");
+        for (let DU = 0; DU < qU.size; DU++) {
+          const VU = qU.size > 1 ? `${RU}[${DU}]` : qU.name,
+            kU = UU.getUniformLocation(oU, VU),
+            MU = UU.getUniformLocation(yU, VU);
+          kU && MU && JU(UU, MU, qU.type, UU.getUniform(oU, kU))
         }
       }
-      rr.useProgram(sr)
+      UU.useProgram(RU)
     }
 
-    function ur(rr, Lr, tr, pr) {
-      const sr = ArrayBuffer.isView(pr) ? Array.from(pr) : [Number(pr)];
-      switch (tr) {
-        case ar.j.FLOAT:
-          return void rr.uniform1f(Lr, sr[0]);
-        case ar.j.FLOAT_VEC2:
-          return void rr.uniform2fv(Lr, sr);
-        case ar.j.FLOAT_VEC3:
-          return void rr.uniform3fv(Lr, sr);
-        case ar.j.FLOAT_VEC4:
-          return void rr.uniform4fv(Lr, sr);
-        case ar.j.FLOAT_MAT3:
-          return void rr.uniformMatrix3fv(Lr, !1, sr);
-        case ar.j.FLOAT_MAT4:
-          return void rr.uniformMatrix4fv(Lr, !1, sr);
-        case ar.j.UNSIGNED_INT:
-          return void rr.uniform1ui(Lr, sr[0]);
-        case ar.j.UNSIGNED_INT_VEC2:
-          return void rr.uniform2uiv(Lr, sr);
-        case ar.j.UNSIGNED_INT_VEC3:
-          return void rr.uniform3uiv(Lr, sr);
-        case ar.j.UNSIGNED_INT_VEC4:
-          return void rr.uniform4uiv(Lr, sr);
-        case ar.j.INT_VEC2:
-          return void rr.uniform2iv(Lr, sr);
-        case ar.j.INT_VEC3:
-          return void rr.uniform3iv(Lr, sr);
-        case ar.j.INT_VEC4:
-          return void rr.uniform4iv(Lr, sr);
+    function JU(UU, oU, yU, qU) {
+      const RU = ArrayBuffer.isView(qU) ? Array.from(qU) : [Number(qU)];
+      switch (yU) {
+        case mU.m.FLOAT:
+          return void UU.uniform1f(oU, RU[0]);
+        case mU.m.FLOAT_VEC2:
+          return void UU.uniform2fv(oU, RU);
+        case mU.m.FLOAT_VEC3:
+          return void UU.uniform3fv(oU, RU);
+        case mU.m.FLOAT_VEC4:
+          return void UU.uniform4fv(oU, RU);
+        case mU.m.FLOAT_MAT3:
+          return void UU.uniformMatrix3fv(oU, !1, RU);
+        case mU.m.FLOAT_MAT4:
+          return void UU.uniformMatrix4fv(oU, !1, RU);
+        case mU.m.UNSIGNED_INT:
+          return void UU.uniform1ui(oU, RU[0]);
+        case mU.m.UNSIGNED_INT_VEC2:
+          return void UU.uniform2uiv(oU, RU);
+        case mU.m.UNSIGNED_INT_VEC3:
+          return void UU.uniform3uiv(oU, RU);
+        case mU.m.UNSIGNED_INT_VEC4:
+          return void UU.uniform4uiv(oU, RU);
+        case mU.m.INT_VEC2:
+          return void UU.uniform2iv(oU, RU);
+        case mU.m.INT_VEC3:
+          return void UU.uniform3iv(oU, RU);
+        case mU.m.INT_VEC4:
+          return void UU.uniform4iv(oU, RU);
         default:
-          rr.uniform1i(Lr, sr[0])
+          UU.uniform1i(oU, RU[0])
       }
     }
 
-    function Hr(rr, Lr, tr, pr) {
-      let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const Kr = rr.getParameter(ar.j.CURRENT_PROGRAM),
-        Cr = rr.getParameter(ar.j.TRANSFORM_FEEDBACK_BINDING),
-        br = rr.getParameter(ar.j.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        kr = rr.getParameter(ar.j.COPY_READ_BUFFER_BINDING),
-        Sr = rr.isEnabled(ar.j.RASTERIZER_DISCARD),
-        Rr = rr.createTransformFeedback(),
-        Nr = rr.createBuffer();
-      ar.E.inProbe = !0;
+    function GU(UU, oU, yU, qU) {
+      let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const DU = UU.getParameter(mU.m.CURRENT_PROGRAM),
+        VU = UU.getParameter(mU.m.TRANSFORM_FEEDBACK_BINDING),
+        kU = UU.getParameter(mU.m.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        MU = UU.getParameter(mU.m.COPY_READ_BUFFER_BINDING),
+        ZU = UU.isEnabled(mU.m.RASTERIZER_DISCARD),
+        nU = UU.createTransformFeedback(),
+        TU = UU.createBuffer();
+      mU.P.inProbe = !0;
       try {
-        const Kr = rr.getError();
-        Kr !== ar.j.NO_ERROR && wr(`GL error 0x${Kr.toString(16)} pending before the decode probe (the renderer's)`), rr.useProgram(Lr), rr.bindTransformFeedback(ar.j.TRANSFORM_FEEDBACK, Rr), rr.bindBuffer(ar.j.TRANSFORM_FEEDBACK_BUFFER, Nr), rr.bufferData(ar.j.TRANSFORM_FEEDBACK_BUFFER, 12 * tr, ar.j.STREAM_READ), rr.bindBufferBase(ar.j.TRANSFORM_FEEDBACK_BUFFER, 0, Nr), rr.enable(ar.j.RASTERIZER_DISCARD), rr.beginTransformFeedback(ar.j.POINTS), pr(), rr.endTransformFeedback(), rr.bindBufferBase(ar.j.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const Cr = rr.getError();
-        if (Cr !== ar.j.NO_ERROR) return wr(`${sr}: GL error 0x${Cr.toString(16)} on the feedback draw`), null;
-        const br = new Float32Array(3 * tr);
-        return rr.bindBuffer(ar.j.COPY_READ_BUFFER, Nr), rr.getBufferSubData(ar.j.COPY_READ_BUFFER, 0, br), br
+        const DU = UU.getError();
+        DU !== mU.m.NO_ERROR && FU(`GL error 0x${DU.toString(16)} pending before the decode probe (the renderer's)`), UU.useProgram(oU), UU.bindTransformFeedback(mU.m.TRANSFORM_FEEDBACK, nU), UU.bindBuffer(mU.m.TRANSFORM_FEEDBACK_BUFFER, TU), UU.bufferData(mU.m.TRANSFORM_FEEDBACK_BUFFER, 12 * yU, mU.m.STREAM_READ), UU.bindBufferBase(mU.m.TRANSFORM_FEEDBACK_BUFFER, 0, TU), UU.enable(mU.m.RASTERIZER_DISCARD), UU.beginTransformFeedback(mU.m.POINTS), qU(), UU.endTransformFeedback(), UU.bindBufferBase(mU.m.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const VU = UU.getError();
+        if (VU !== mU.m.NO_ERROR) return FU(`${RU}: GL error 0x${VU.toString(16)} on the feedback draw`), null;
+        const kU = new Float32Array(3 * yU);
+        return UU.bindBuffer(mU.m.COPY_READ_BUFFER, TU), UU.getBufferSubData(mU.m.COPY_READ_BUFFER, 0, kU), kU
       } finally {
-        Sr || rr.disable(ar.j.RASTERIZER_DISCARD), rr.bindTransformFeedback(ar.j.TRANSFORM_FEEDBACK, Cr), rr.bindBuffer(ar.j.TRANSFORM_FEEDBACK_BUFFER, br), rr.bindBuffer(ar.j.COPY_READ_BUFFER, kr), rr.deleteTransformFeedback(Rr), rr.deleteBuffer(Nr), rr.useProgram(Kr), ar.E.inProbe = !1
+        ZU || UU.disable(mU.m.RASTERIZER_DISCARD), UU.bindTransformFeedback(mU.m.TRANSFORM_FEEDBACK, VU), UU.bindBuffer(mU.m.TRANSFORM_FEEDBACK_BUFFER, kU), UU.bindBuffer(mU.m.COPY_READ_BUFFER, MU), UU.deleteTransformFeedback(nU), UU.deleteBuffer(TU), UU.useProgram(DU), mU.P.inProbe = !1
       }
     }
 
-    function Er(rr, Lr, tr, pr) {
-      const sr = rr.getParameter(ar.j.COPY_READ_BUFFER_BINDING),
-        Kr = new Uint8Array(pr);
-      return rr.bindBuffer(ar.j.COPY_READ_BUFFER, Lr), rr.getBufferSubData(ar.j.COPY_READ_BUFFER, tr, Kr), rr.bindBuffer(ar.j.COPY_READ_BUFFER, sr), Kr
+    function YU(UU, oU, yU, qU) {
+      const RU = UU.getParameter(mU.m.COPY_READ_BUFFER_BINDING),
+        DU = new Uint8Array(qU);
+      return UU.bindBuffer(mU.m.COPY_READ_BUFFER, oU), UU.getBufferSubData(mU.m.COPY_READ_BUFFER, yU, DU), UU.bindBuffer(mU.m.COPY_READ_BUFFER, RU), DU
     }
-    const Yr = `#version 300 es\nlayout(location = ${ar.x}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      Fr = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      ir = new WeakMap;
+    const QU = `#version 300 es\nlayout(location = ${mU.L}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      AU = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      HU = new WeakMap;
 
-    function nr(rr, Lr, tr) {
-      const pr = rr.getProgramParameter(Lr, ar.j.ACTIVE_UNIFORMS),
-        sr = rr.getParameter(ar.j.ACTIVE_TEXTURE);
+    function bU(UU, oU, yU) {
+      const qU = UU.getProgramParameter(oU, mU.m.ACTIVE_UNIFORMS),
+        RU = UU.getParameter(mU.m.ACTIVE_TEXTURE);
       try {
-        for (let sr = 0; sr < pr; sr++) {
-          const pr = rr.getActiveUniform(Lr, sr);
-          if ((null === pr || void 0 === pr ? void 0 : pr.type) !== ar.j.UNSIGNED_INT_SAMPLER_2D) continue;
-          const Kr = rr.getUniformLocation(Lr, pr.name),
-            Cr = Kr ? rr.getUniform(Lr, Kr) : -1;
-          if (Cr < 0) continue;
-          rr.activeTexture(ar.j.TEXTURE0 + Cr);
-          const br = rr.getParameter(ar.j.TEXTURE_BINDING_2D);
-          if (br && ar.D.get(br) === tr) return br
+        for (let RU = 0; RU < qU; RU++) {
+          const qU = UU.getActiveUniform(oU, RU);
+          if ((null === qU || void 0 === qU ? void 0 : qU.type) !== mU.m.UNSIGNED_INT_SAMPLER_2D) continue;
+          const DU = UU.getUniformLocation(oU, qU.name),
+            VU = DU ? UU.getUniform(oU, DU) : -1;
+          if (VU < 0) continue;
+          UU.activeTexture(mU.m.TEXTURE0 + VU);
+          const kU = UU.getParameter(mU.m.TEXTURE_BINDING_2D);
+          if (kU && mU.O.get(kU) === yU) return kU
         }
         return null
       } finally {
-        rr.activeTexture(sr)
+        UU.activeTexture(RU)
       }
     }
 
-    function Dr(rr, Lr, tr, pr, sr) {
-      const Kr = new Uint32Array(4 * sr),
-        Cr = rr.getParameter(ar.j.READ_FRAMEBUFFER_BINDING),
-        br = rr.createFramebuffer();
-      rr.bindFramebuffer(ar.j.READ_FRAMEBUFFER, br), rr.framebufferTexture2D(ar.j.READ_FRAMEBUFFER, ar.j.COLOR_ATTACHMENT0, ar.j.TEXTURE_2D, Lr, 0);
+    function xU(UU, oU, yU, qU, RU) {
+      const DU = new Uint32Array(4 * RU),
+        VU = UU.getParameter(mU.m.READ_FRAMEBUFFER_BINDING),
+        kU = UU.createFramebuffer();
+      UU.bindFramebuffer(mU.m.READ_FRAMEBUFFER, kU), UU.framebufferTexture2D(mU.m.READ_FRAMEBUFFER, mU.m.COLOR_ATTACHMENT0, mU.m.TEXTURE_2D, oU, 0);
       try {
-        let Lr = 0;
-        for (; Lr < sr;) {
-          const Cr = pr + Lr,
-            br = Cr % tr,
-            kr = Math.min(sr - Lr, tr - br);
-          rr.readPixels(br, Math.floor(Cr / tr), kr, 1, ar.j.RGBA_INTEGER, ar.j.UNSIGNED_INT, Kr.subarray(4 * Lr, 4 * (Lr + kr))), Lr += kr
+        let oU = 0;
+        for (; oU < RU;) {
+          const VU = qU + oU,
+            kU = VU % yU,
+            MU = Math.min(RU - oU, yU - kU);
+          UU.readPixels(kU, Math.floor(VU / yU), MU, 1, mU.m.RGBA_INTEGER, mU.m.UNSIGNED_INT, DU.subarray(4 * oU, 4 * (oU + MU))), oU += MU
         }
       } finally {
-        rr.bindFramebuffer(ar.j.READ_FRAMEBUFFER, Cr), rr.deleteFramebuffer(br)
+        UU.bindFramebuffer(mU.m.READ_FRAMEBUFFER, VU), UU.deleteFramebuffer(kU)
       }
-      return Kr
+      return DU
     }
 
-    function Tr(rr, Lr, tr) {
-      let pr = 0,
-        sr = 0;
-      for (let kr = 0; kr < Lr.bytes.length; kr += ar.k) {
-        pr++;
-        const rr = Math.min(kr + ar.k, Lr.bytes.length);
-        qr(Lr.bytes.subarray(kr, rr)) !== qr(tr.subarray(kr, rr)) && sr++
+    function NU(UU, oU, yU) {
+      let qU = 0,
+        RU = 0;
+      for (let MU = 0; MU < oU.bytes.length; MU += mU.o) {
+        qU++;
+        const UU = Math.min(MU + mU.o, oU.bytes.length);
+        PU(oU.bytes.subarray(MU, UU)) !== PU(yU.subarray(MU, UU)) && RU++
       }
-      const Kr = `${rr} ${Lr.bytes.length} B cpu ${qr(Lr.bytes).toString(16)} gpu ${qr(tr).toString(16)}, ${sr}/${pr} blocks differ${Lr.missed?`, ${Lr.missed} GPU-side writes uncopied`:""}`;
-      if (0 === sr) return Kr;
+      const DU = `${UU} ${oU.bytes.length} B cpu ${PU(oU.bytes).toString(16)} gpu ${PU(yU).toString(16)}, ${RU}/${qU} blocks differ${oU.missed?`, ${oU.missed} GPU-side writes uncopied`:""}`;
+      if (0 === RU) return DU;
       const {
-        count: Cr,
-        offsets: br
-      } = function(rr, Lr) {
-        let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const pr = Math.min(rr.length, Lr.length);
-        let sr = Math.abs(rr.length - Lr.length);
-        const Kr = [];
-        for (let Cr = 0; Cr < pr; Cr++) rr[Cr] !== Lr[Cr] && (sr++, Kr.length < tr && Kr.push(Cr));
+        count: VU,
+        offsets: kU
+      } = function(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const qU = Math.min(UU.length, oU.length);
+        let RU = Math.abs(UU.length - oU.length);
+        const DU = [];
+        for (let VU = 0; VU < qU; VU++) UU[VU] !== oU[VU] && (RU++, DU.length < yU && DU.push(VU));
         return {
-          count: sr,
-          offsets: Kr
+          count: RU,
+          offsets: DU
         }
-      }(Lr.bytes, tr);
-      return xr([`${Kr}: ${Cr} bytes differ`, ...br.map((rr => `  +${rr}: cpu ${Br(Lr.bytes,rr)} | gpu ${Br(tr,rr)}`))].join("\n")), `${Kr}: ${Cr} bytes differ, first at ${br.join(", ")} (context in the saved file)`
+      }(oU.bytes, yU);
+      return eU([`${DU}: ${VU} bytes differ`, ...kU.map((UU => `  +${UU}: cpu ${pU(oU.bytes,UU)} | gpu ${pU(yU,UU)}`))].join("\n")), `${DU}: ${VU} bytes differ, first at ${kU.join(", ")} (context in the saved file)`
     }
 
-    function Jr(rr) {
-      if (0 === rr.vertices.length) return void wr(`decode probe (${rr.reason}): no terrain draw probed (${rr.draws.length} seen)`);
-      const Lr = function(rr) {
-          const Lr = new Map;
-          for (const pr of rr) {
-            const rr = Lr.get(pr.group);
-            rr ? rr.push(pr) : Lr.set(pr.group, [pr])
+    function zU(UU) {
+      if (0 === UU.vertices.length) return void FU(`decode probe (${UU.reason}): no terrain draw probed (${UU.draws.length} seen)`);
+      const oU = function(UU) {
+          const oU = new Map;
+          for (const qU of UU) {
+            const UU = oU.get(qU.group);
+            UU ? UU.push(qU) : oU.set(qU.group, [qU])
           }
-          const tr = {
-            vertices: rr.length,
+          const yU = {
+            vertices: UU.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -498,67 +498,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [pr, sr] of Lr) {
-            const rr = new Map,
-              Lr = sr.map((Lr => {
-                const tr = Rr(Lr.record, Lr.slot),
-                  pr = [Lr.gpu[0] - tr[0], Lr.gpu[1] - tr[1], Lr.gpu[2] - tr[2]],
-                  sr = pr.map((rr => Math.round(64 * rr))).join(","),
-                  Kr = rr.get(sr);
-                return Kr ? Kr.count++ : rr.set(sr, {
+          for (const [qU, RU] of oU) {
+            const UU = new Map,
+              oU = RU.map((oU => {
+                const yU = nU(oU.record, oU.slot),
+                  qU = [oU.gpu[0] - yU[0], oU.gpu[1] - yU[1], oU.gpu[2] - yU[2]],
+                  RU = qU.map((UU => Math.round(64 * UU))).join(","),
+                  DU = UU.get(RU);
+                return DU ? DU.count++ : UU.set(RU, {
                   count: 1,
-                  offset: pr
-                }), tr
+                  offset: qU
+                }), yU
               }));
-            let Kr = [0, 0, 0],
-              Cr = 0;
-            for (const tr of rr.values()) tr.count > Cr && (Cr = tr.count, Kr = tr.offset);
-            tr.translations.set(pr, Kr), sr.forEach(((rr, pr) => {
-              var sr;
-              const Cr = [Lr[pr][0] + Kr[0], Lr[pr][1] + Kr[1], Lr[pr][2] + Kr[2]];
-              if (Cr.every(((Lr, tr) => {
-                  return pr = rr.gpu[tr], sr = Lr, Math.abs(pr - sr) <= Math.max(.001, 1e-6 * Math.abs(sr));
-                  var pr, sr
+            let DU = [0, 0, 0],
+              VU = 0;
+            for (const yU of UU.values()) yU.count > VU && (VU = yU.count, DU = yU.offset);
+            yU.translations.set(qU, DU), RU.forEach(((UU, qU) => {
+              var RU;
+              const VU = [oU[qU][0] + DU[0], oU[qU][1] + DU[1], oU[qU][2] + DU[2]];
+              if (VU.every(((oU, yU) => {
+                  return qU = UU.gpu[yU], RU = oU, Math.abs(qU - RU) <= Math.max(.001, 1e-6 * Math.abs(RU));
+                  var qU, RU
                 }))) return;
-              tr.mismatches++, tr.byDirection[br(rr.record[2])]++, tr.byDiagonal[kr(rr.record[2])]++;
-              const Sr = Nr(rr.record);
-              tr.byBand[Sr] = (null !== (sr = tr.byBand[Sr]) && void 0 !== sr ? sr : 0) + 1, tr.first.length < yr && tr.first.push({
-                ...rr,
-                expected: Cr
+              yU.mismatches++, yU.byDirection[kU(UU.record[2])]++, yU.byDiagonal[MU(UU.record[2])]++;
+              const ZU = TU(UU.record);
+              yU.byBand[ZU] = (null !== (RU = yU.byBand[ZU]) && void 0 !== RU ? RU : 0) + 1, yU.first.length < hU && yU.first.push({
+                ...UU,
+                expected: VU
               })
             }))
           }
-          return tr
-        }(rr.vertices),
-        tr = Lr.byDirection.map(((rr, Lr) => rr ? `${Cr[Lr]} ${rr}` : "")).filter(Boolean).join(" "),
-        pr = Object.entries(Lr.byBand).map((rr => {
-          let [Lr, tr] = rr;
-          return `${Lr}: ${tr}`
+          return yU
+        }(UU.vertices),
+        yU = oU.byDirection.map(((UU, oU) => UU ? `${VU[oU]} ${UU}` : "")).filter(Boolean).join(" "),
+        qU = Object.entries(oU.byBand).map((UU => {
+          let [oU, yU] = UU;
+          return `${oU}: ${yU}`
         })).join(" ");
-      if (wr(`decode probe (${rr.reason}): ${Lr.mismatches}/${Lr.vertices} vertices differ from the CPU decode over ${rr.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (Lr.mismatches ? ` by direction [${tr}] diagonal [0: ${Lr.byDiagonal[0]} 1: ${Lr.byDiagonal[1]}] extent [${pr}]` : "")), rr.fed.records > 0 || rr.fed.failed > 0) {
-        wr(`decode probe input: ${rr.fed.differing}/${rr.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (rr.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (rr.fed.failed ? `; the feed failed on ${rr.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const Lr of rr.fed.first) wr(`  ${Lr}`)
+      if (FU(`decode probe (${UU.reason}): ${oU.mismatches}/${oU.vertices} vertices differ from the CPU decode over ${UU.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (oU.mismatches ? ` by direction [${yU}] diagonal [0: ${oU.byDiagonal[0]} 1: ${oU.byDiagonal[1]}] extent [${qU}]` : "")), UU.fed.records > 0 || UU.fed.failed > 0) {
+        FU(`decode probe input: ${UU.fed.differing}/${UU.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (UU.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (UU.fed.failed ? `; the feed failed on ${UU.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const oU of UU.fed.first) FU(`  ${oU}`)
       }
-      for (const sr of Lr.first) {
-        const [rr, Lr, tr] = sr.record;
-        wr(`  mismatch part ${sr.group} r0 ${rr.toString(16)} r1 ${Lr.toString(16)} r2 ${tr.toString(16)} slot ${sr.slot} (${Cr[br(tr)]}): expected ${sr.expected.map(Pr).join(",")} gpu ${sr.gpu.map(Pr).join(",")}`)
+      for (const RU of oU.first) {
+        const [UU, oU, yU] = RU.record;
+        FU(`  mismatch part ${RU.group} r0 ${UU.toString(16)} r1 ${oU.toString(16)} r2 ${yU.toString(16)} slot ${RU.slot} (${VU[kU(yU)]}): expected ${RU.expected.map(tU).join(",")} gpu ${RU.gpu.map(tU).join(",")}`)
       }
-      xr(`decode probe translations: ${[...Lr.translations].map((rr=>{let[Lr,tr]=rr;return`${Lr}: ${tr.map(Pr).join(",")}`})).join("; ")}`)
+      eU(`decode probe translations: ${[...oU.translations].map((UU=>{let[oU,yU]=UU;return`${oU}: ${yU.map(tU).join(",")}`})).join("; ")}`)
     }
 
-    function Wr(rr) {
-      return rr.toString(16)
+    function vU(UU) {
+      return UU.toString(16)
     }
 
-    function Pr(rr) {
-      return Number.isInteger(rr) ? String(rr) : rr.toFixed(3)
+    function tU(UU) {
+      return Number.isInteger(UU) ? String(UU) : UU.toFixed(3)
     }
 
-    function or(rr) {
-      return null !== ar.E.pendingCheck ? Promise.resolve() : new Promise((Lr => {
-        let tr = !1;
-        const pr = {
-          reason: rr,
+    function gU(UU) {
+      return null !== mU.P.pendingCheck ? Promise.resolve() : new Promise((oU => {
+        let yU = !1;
+        const qU = {
+          reason: UU,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -571,73 +571,73 @@ export const modules = {
             failed: 0
           }
         };
-        ar.E.pendingCheck = pr;
-        const sr = () => {
-            ar.E.pendingCheck = null;
+        mU.P.pendingCheck = qU;
+        const RU = () => {
+            mU.P.pendingCheck = null;
             try {
-              ! function(rr) {
-                wr(`draw ranges (${rr.reason}): ${rr.terrainDraws} terrain draws in the frame, the first ${rr.draws.length} here`);
-                for (const Lr of rr.draws) {
-                  const rr = Lr.Ye.slice(0, 8).map((rr => {
-                      let [Lr, tr] = rr;
-                      return `${Lr}+${tr}`
+              ! function(UU) {
+                FU(`draw ranges (${UU.reason}): ${UU.terrainDraws} terrain draws in the frame, the first ${UU.draws.length} here`);
+                for (const oU of UU.draws) {
+                  const UU = oU.JC.slice(0, 8).map((UU => {
+                      let [oU, yU] = UU;
+                      return `${oU}+${yU}`
                     })).join(" "),
-                    tr = Lr.Ye.length > 8 ? ` (+${Lr.Ye.length-8} ranges)` : "";
-                  wr(`  ${(0,ar.L)(Lr.program)} ${Lr.program.terrain} ${Lr.call} ${rr}${tr} x${Lr.instances}${Lr.group>=0?` part ${Lr.group} chunk ${Lr.chunk}`:""} | ${Lr.attributes.join(" | ")}`)
+                    yU = oU.JC.length > 8 ? ` (+${oU.JC.length-8} ranges)` : "";
+                  FU(`  ${(0,mU.Z)(oU.program)} ${oU.program.terrain} ${oU.call} ${UU}${yU} x${oU.instances}${oU.group>=0?` part ${oU.group} chunk ${oU.chunk}`:""} | ${oU.attributes.join(" | ")}`)
                 }
-              }(pr), Jr(pr);
-              pr.draws.some((rr => "undefined" !== typeof WebGL2RenderingContext && rr.gl instanceof WebGL2RenderingContext)) || 0 === pr.draws.length ? function(rr) {
-                const Lr = [],
-                  tr = new Map;
-                for (const pr of rr)
-                  if ("undefined" !== typeof WebGL2RenderingContext && pr.gl instanceof WebGL2RenderingContext)
-                    for (const rr of pr.pages) tr.set("buf" === rr.kind ? rr.buffer : rr.texture, {
-                      page: rr,
-                      gl: pr.gl
+              }(qU), zU(qU);
+              qU.draws.some((UU => "undefined" !== typeof WebGL2RenderingContext && UU.gl instanceof WebGL2RenderingContext)) || 0 === qU.draws.length ? function(UU) {
+                const oU = [],
+                  yU = new Map;
+                for (const qU of UU)
+                  if ("undefined" !== typeof WebGL2RenderingContext && qU.gl instanceof WebGL2RenderingContext)
+                    for (const UU of qU.pages) yU.set("buf" === UU.kind ? UU.buffer : UU.texture, {
+                      page: UU,
+                      gl: qU.gl
                     });
-                for (const [pr, {
-                    page: sr,
-                    gl: Kr
-                  }] of tr) {
-                  const rr = ar.N.get(pr);
-                  if (!rr) {
-                    Lr.push(`${sr.kind}#${(0,ar.F)(pr)}: no CPU copy (${ar.E.uncopied} pages over the copy budget)`);
+                for (const [qU, {
+                    page: RU,
+                    gl: DU
+                  }] of yU) {
+                  const UU = mU.$.get(qU);
+                  if (!UU) {
+                    oU.push(`${RU.kind}#${(0,mU.R)(qU)}: no CPU copy (${mU.P.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === sr.kind) {
-                    Lr.push(Tr(`buf#${rr.id}`, rr, Er(Kr, sr.buffer, 0, rr.bytes.length)));
+                  if ("buf" === RU.kind) {
+                    oU.push(NU(`buf#${UU.id}`, UU, YU(DU, RU.buffer, 0, UU.bytes.length)));
                     continue
                   }
-                  const tr = Dr(Kr, sr.texture, rr.width, 0, rr.width * rr.height),
-                    Cr = 16 === rr.texelBytes ? new Uint8Array(tr.buffer) : new Uint8Array(new Uint16Array(tr).buffer);
-                  Lr.push(Tr(`tex#${rr.id} (${16===rr.texelBytes?"records":"light"})`, rr, Cr))
+                  const yU = xU(DU, RU.texture, UU.width, 0, UU.width * UU.height),
+                    VU = 16 === UU.texelBytes ? new Uint8Array(yU.buffer) : new Uint8Array(new Uint16Array(yU).buffer);
+                  oU.push(NU(`tex#${UU.id} (${16===UU.texelBytes?"records":"light"})`, UU, VU))
                 }
-                for (const pr of Lr) wr(`page readback ${pr}`)
-              }(pr.draws) : wr("page readback: none on WebGL1 (no buffer readback)")
-            } catch (rr) {
-              wr(`check failed: ${String(rr)}`)
+                for (const qU of oU) FU(`page readback ${qU}`)
+              }(qU.draws) : FU("page readback: none on WebGL1 (no buffer readback)")
+            } catch (UU) {
+              FU(`check failed: ${String(UU)}`)
             }
-            Lr()
+            oU()
           },
-          Kr = () => {
-            if (pr.draws.length > 0 && !tr) return tr = !0, void setTimeout(sr, 0);
-            tr || requestAnimationFrame(Kr)
+          DU = () => {
+            if (qU.draws.length > 0 && !yU) return yU = !0, void setTimeout(RU, 0);
+            yU || requestAnimationFrame(DU)
           };
-        requestAnimationFrame(Kr), setTimeout((() => {
-          tr || (tr = !0, sr())
+        requestAnimationFrame(DU), setTimeout((() => {
+          yU || (yU = !0, RU())
         }), 5e3)
       }))
     }
-    var Or = tr(5937);
-    let Ar = !1;
-    const dr = new WeakMap,
-      Ir = new WeakMap,
-      Xr = new WeakMap,
-      Mr = {
+    var LU = yU(6156);
+    let IU = !1;
+    const BU = new WeakMap,
+      jU = new WeakMap,
+      SU = new WeakMap,
+      dU = {
         gl: 0,
         lost: 0
       };
-    let hr = {
+    let uU = {
         inst: {
           draws: 0,
           faces: 0
@@ -651,307 +651,307 @@ export const modules = {
           faces: 0
         }
       },
-      mr = {
+      XU = {
         buffer: 0,
         texture: 0
       },
-      Gr = 0;
+      EU = 0;
 
-    function Qr(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (rr instanceof ArrayBuffer) return new Uint8Array(rr, Lr, tr || void 0);
-      if (!ArrayBuffer.isView(rr)) return null;
-      const pr = "BYTES_PER_ELEMENT" in rr ? rr.BYTES_PER_ELEMENT : 1,
-        sr = rr.byteOffset + Lr * pr,
-        Kr = tr ? tr * pr : rr.byteLength - Lr * pr;
-      return new Uint8Array(rr.buffer, sr, Math.max(0, Kr))
+    function WU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (UU instanceof ArrayBuffer) return new Uint8Array(UU, oU, yU || void 0);
+      if (!ArrayBuffer.isView(UU)) return null;
+      const qU = "BYTES_PER_ELEMENT" in UU ? UU.BYTES_PER_ELEMENT : 1,
+        RU = UU.byteOffset + oU * qU,
+        DU = yU ? yU * qU : UU.byteLength - oU * qU;
+      return new Uint8Array(UU.buffer, RU, Math.max(0, DU))
     }
 
-    function Vr(rr, Lr) {
-      const tr = function(rr) {
-        switch (rr) {
-          case ar.j.ARRAY_BUFFER:
-            return ar.j.ARRAY_BUFFER_BINDING;
-          case ar.j.ELEMENT_ARRAY_BUFFER:
-            return ar.j.ELEMENT_ARRAY_BUFFER_BINDING;
-          case ar.j.COPY_READ_BUFFER:
-            return ar.j.COPY_READ_BUFFER_BINDING;
-          case ar.j.COPY_WRITE_BUFFER:
-            return ar.j.COPY_WRITE_BUFFER_BINDING;
-          case ar.j.UNIFORM_BUFFER:
-            return ar.j.UNIFORM_BUFFER_BINDING;
-          case ar.j.PIXEL_UNPACK_BUFFER:
-            return ar.j.PIXEL_UNPACK_BUFFER_BINDING;
-          case ar.j.TRANSFORM_FEEDBACK_BUFFER:
-            return ar.j.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function cU(UU, oU) {
+      const yU = function(UU) {
+        switch (UU) {
+          case mU.m.ARRAY_BUFFER:
+            return mU.m.ARRAY_BUFFER_BINDING;
+          case mU.m.ELEMENT_ARRAY_BUFFER:
+            return mU.m.ELEMENT_ARRAY_BUFFER_BINDING;
+          case mU.m.COPY_READ_BUFFER:
+            return mU.m.COPY_READ_BUFFER_BINDING;
+          case mU.m.COPY_WRITE_BUFFER:
+            return mU.m.COPY_WRITE_BUFFER_BINDING;
+          case mU.m.UNIFORM_BUFFER:
+            return mU.m.UNIFORM_BUFFER_BINDING;
+          case mU.m.PIXEL_UNPACK_BUFFER:
+            return mU.m.PIXEL_UNPACK_BUFFER_BINDING;
+          case mU.m.TRANSFORM_FEEDBACK_BUFFER:
+            return mU.m.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(Lr);
-      return tr ? rr.getParameter(tr) : null
+      }(oU);
+      return yU ? UU.getParameter(yU) : null
     }
 
-    function zr(rr) {
-      const Lr = ar.N.get(rr);
-      Lr && (ar.E.shadowBytes -= Lr.bytes.length, ar.N.delete(rr))
+    function iU(UU) {
+      const oU = mU.$.get(UU);
+      oU && (mU.P.shadowBytes -= oU.bytes.length, mU.$.delete(UU))
     }
 
-    function Ur(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      zr(rr), ar.E.shadowBytes + Lr > ar.z ? ar.E.uncopied++ : (ar.E.shadowBytes += Lr, ar.N.set(rr, {
-        id: (0, ar.F)(rr),
-        bytes: new Uint8Array(Lr),
-        width: tr,
-        height: pr,
-        texelBytes: sr,
+    function fU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      iU(UU), mU.P.shadowBytes + oU > mU.M ? mU.P.uncopied++ : (mU.P.shadowBytes += oU, mU.$.set(UU, {
+        id: (0, mU.R)(UU),
+        bytes: new Uint8Array(oU),
+        width: yU,
+        height: qU,
+        texelBytes: RU,
         missed: 0
       }))
     }
 
-    function rL(rr, Lr) {
-      for (const tr of ["deleteBuffer", "deleteTexture"])(0, Or.l)(rr, tr, (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return tr[0] && zr(tr[0]), (0, Or.j)(rr, this, tr)
+    function Uo(UU, oU) {
+      for (const yU of ["deleteBuffer", "deleteTexture"])(0, LU.l)(UU, yU, (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return yU[0] && iU(yU[0]), (0, LU.i)(UU, this, yU)
       }));
-      (0, Or.l)(rr, "shaderSource", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return tr[0] && "string" === typeof tr[1] && dr.set(tr[0], tr[1]), (0, Or.j)(rr, this, tr)
-      })), (0, Or.l)(rr, "attachShader", (rr => function() {
-        for (var Lr, tr = arguments.length, pr = new Array(tr), sr = 0; sr < tr; sr++) pr[sr] = arguments[sr];
-        const Kr = pr[0],
-          Cr = null !== (Lr = Ir.get(Kr)) && void 0 !== Lr ? Lr : [];
-        return Cr.push(pr[1]), Ir.set(Kr, Cr), (0, Or.j)(rr, this, pr)
-      })), (0, Or.l)(rr, "linkProgram", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        return ar.E.inProbe || function(rr, Lr) {
-          var tr, pr, sr;
-          "undefined" !== typeof HTMLCanvasElement && rr.canvas instanceof HTMLCanvasElement && function(rr) {
-            if (CL.has(rr)) return;
-            CL.add(rr);
-            for (const Lr of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) rr.addEventListener(Lr, (rr => {
-              Mr.lost < Or.e && (Mr.lost++, wr(`${Lr}${"statusMessage"in rr?`: ${String(rr.statusMessage)}`:""}`))
+      (0, LU.l)(UU, "shaderSource", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return yU[0] && "string" === typeof yU[1] && BU.set(yU[0], yU[1]), (0, LU.i)(UU, this, yU)
+      })), (0, LU.l)(UU, "attachShader", (UU => function() {
+        for (var oU, yU = arguments.length, qU = new Array(yU), RU = 0; RU < yU; RU++) qU[RU] = arguments[RU];
+        const DU = qU[0],
+          VU = null !== (oU = jU.get(DU)) && void 0 !== oU ? oU : [];
+        return VU.push(qU[1]), jU.set(DU, VU), (0, LU.i)(UU, this, qU)
+      })), (0, LU.l)(UU, "linkProgram", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        return mU.P.inProbe || function(UU, oU) {
+          var yU, qU, RU;
+          "undefined" !== typeof HTMLCanvasElement && UU.canvas instanceof HTMLCanvasElement && function(UU) {
+            if (Vo.has(UU)) return;
+            Vo.add(UU);
+            for (const oU of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) UU.addEventListener(oU, (UU => {
+              dU.lost < LU.c && (dU.lost++, FU(`${oU}${"statusMessage"in UU?`: ${String(UU.statusMessage)}`:""}`))
             }))
-          }(rr.canvas);
-          ar.E.context ??= rr;
-          const Kr = null !== (tr = Ir.get(Lr)) && void 0 !== tr ? tr : [];
-          let Cr = "",
-            br = "";
-          for (const Rr of Kr) {
-            var kr;
-            const rr = null !== (kr = dr.get(Rr)) && void 0 !== kr ? kr : "";
-            /\bgl_Position\b/.test(rr) ? Cr = rr : br = rr
+          }(UU.canvas);
+          mU.P.context ??= UU;
+          const DU = null !== (yU = jU.get(oU)) && void 0 !== yU ? yU : [];
+          let VU = "",
+            kU = "";
+          for (const nU of DU) {
+            var MU;
+            const UU = null !== (MU = BU.get(nU)) && void 0 !== MU ? MU : "";
+            /\bgl_Position\b/.test(UU) ? VU = UU : kU = UU
           }
-          const Sr = {
-            id: (0, ar.F)(Lr),
-            name: null !== (pr = null === (sr = ar.w.exec(Cr)) || void 0 === sr ? void 0 : sr[1]) && void 0 !== pr ? pr : null,
-            gl: rr,
-            vertex: Cr,
-            fragment: br,
-            terrain: tL(Cr),
+          const ZU = {
+            id: (0, mU.R)(oU),
+            name: null !== (qU = null === (RU = mU.J.exec(VU)) || void 0 === RU ? void 0 : RU[1]) && void 0 !== qU ? qU : null,
+            gl: UU,
+            vertex: VU,
+            fragment: kU,
+            terrain: yo(VU),
             checked: !1,
             firstDraw: !1
           };
-          if (Xr.set(Lr, Sr), ar.G.push([Lr, Sr]), null !== Sr.terrain) {
-            const Lr = Kr.map((Lr => {
-              var tr;
-              return null !== (tr = rr.getShaderInfoLog(Lr)) && void 0 !== tr ? tr : ""
-            })).filter((rr => "" !== rr.trim()));
-            Lr.length > 0 && xr(`program ${(0,ar.L)(Sr)} (${Sr.terrain}) shader logs:\n${jr(Lr.join("\n"))}`)
+          if (SU.set(oU, ZU), mU.U.push([oU, ZU]), null !== ZU.terrain) {
+            const oU = DU.map((oU => {
+              var yU;
+              return null !== (yU = UU.getShaderInfoLog(oU)) && void 0 !== yU ? yU : ""
+            })).filter((UU => "" !== UU.trim()));
+            oU.length > 0 && eU(`program ${(0,mU.Z)(ZU)} (${ZU.terrain}) shader logs:\n${lU(oU.join("\n"))}`)
           }
-        }(this, tr[0]), sr
-      })), (0, Or.l)(rr, "bufferData", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        if (!ar.E.inProbe) {
-          const rr = Vr(this, tr[0]);
-          if (rr) {
-            var Kr, Cr, br;
-            const Lr = "number" === typeof tr[1] ? null : Qr(tr[1], null !== (Kr = tr[3]) && void 0 !== Kr ? Kr : 0, null !== (Cr = tr[4]) && void 0 !== Cr ? Cr : 0);
-            var kr;
-            if (Ur(rr, "number" === typeof tr[1] ? tr[1] : null !== (br = null === Lr || void 0 === Lr ? void 0 : Lr.length) && void 0 !== br ? br : 0), Lr) null === (kr = ar.N.get(rr)) || void 0 === kr || kr.bytes.set(Lr)
-          }
-        }
-        return sr
-      })), (0, Or.l)(rr, "bufferSubData", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        if (!ar.E.inProbe) {
-          var Kr, Cr;
-          const rr = Vr(this, tr[0]),
-            Lr = rr ? ar.N.get(rr) : void 0,
-            pr = Qr(tr[2], null !== (Kr = tr[3]) && void 0 !== Kr ? Kr : 0, null !== (Cr = tr[4]) && void 0 !== Cr ? Cr : 0);
-          if (Lr && pr) {
-            const rr = tr[1];
-            Lr.bytes.set(pr.subarray(0, Math.max(0, Lr.bytes.length - rr)), rr), LL("buffer", Lr, rr, pr.length)
+        }(this, yU[0]), RU
+      })), (0, LU.l)(UU, "bufferData", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        if (!mU.P.inProbe) {
+          const UU = cU(this, yU[0]);
+          if (UU) {
+            var DU, VU, kU;
+            const oU = "number" === typeof yU[1] ? null : WU(yU[1], null !== (DU = yU[3]) && void 0 !== DU ? DU : 0, null !== (VU = yU[4]) && void 0 !== VU ? VU : 0);
+            var MU;
+            if (fU(UU, "number" === typeof yU[1] ? yU[1] : null !== (kU = null === oU || void 0 === oU ? void 0 : oU.length) && void 0 !== kU ? kU : 0), oU) null === (MU = mU.$.get(UU)) || void 0 === MU || MU.bytes.set(oU)
           }
         }
-        return sr
-      })), Lr && ((0, Or.l)(rr, "copyBufferSubData", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        if (!ar.E.inProbe) {
-          const [rr, Lr, pr, sr, Kr] = tr, Cr = Vr(this, rr), br = Vr(this, Lr), kr = Cr ? ar.N.get(Cr) : void 0, Sr = br ? ar.N.get(br) : void 0;
-          Sr && (kr ? Sr.bytes.set(kr.bytes.slice(pr, pr + Kr), sr) : Sr.missed++)
-        }
-        return sr
-      })), (0, Or.l)(rr, "texStorage2D", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr),
-          [, , Kr, Cr, br] = tr;
-        if (!ar.E.inProbe && (Kr === ar.j.RGBA32UI || Kr === ar.j.RGBA16UI)) {
-          const rr = this.getParameter(ar.j.TEXTURE_BINDING_2D),
-            Lr = Kr === ar.j.RGBA32UI ? 16 : 8;
-          rr && (ar.D.set(rr, Lr), Ur(rr, Cr * br * Lr, Cr, br, Lr))
-        }
-        return sr
-      })), (0, Or.l)(rr, "texSubImage2D", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        return !ar.E.inProbe && tr.length >= 9 && tr[0] === ar.j.TEXTURE_2D && 0 === tr[1] && function(rr, Lr) {
-          var tr;
-          const pr = rr.getParameter(ar.j.TEXTURE_BINDING_2D),
-            sr = pr ? ar.N.get(pr) : void 0;
-          if (!sr) return;
-          const [, , Kr, Cr, br, kr] = Lr;
-          let Sr = Qr(Lr[8], null !== (tr = Lr[9]) && void 0 !== tr ? tr : 0);
-          if (null === Sr && "number" === typeof Lr[8]) {
-            const tr = Vr(rr, ar.j.PIXEL_UNPACK_BUFFER),
-              pr = tr ? ar.N.get(tr) : void 0;
-            Sr = pr ? pr.bytes.subarray(Lr[8]) : null
+        return RU
+      })), (0, LU.l)(UU, "bufferSubData", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        if (!mU.P.inProbe) {
+          var DU, VU;
+          const UU = cU(this, yU[0]),
+            oU = UU ? mU.$.get(UU) : void 0,
+            qU = WU(yU[2], null !== (DU = yU[3]) && void 0 !== DU ? DU : 0, null !== (VU = yU[4]) && void 0 !== VU ? VU : 0);
+          if (oU && qU) {
+            const UU = yU[1];
+            oU.bytes.set(qU.subarray(0, Math.max(0, oU.bytes.length - UU)), UU), oo("buffer", oU, UU, qU.length)
           }
-          if (null === Sr) return void sr.missed++;
-          const Rr = rr.getParameter(ar.j.UNPACK_ROW_LENGTH) || br,
-            Nr = rr.getParameter(ar.j.UNPACK_SKIP_ROWS),
-            yr = rr.getParameter(ar.j.UNPACK_SKIP_PIXELS),
-            qr = sr.texelBytes;
-          for (let Br = 0; Br < kr; Br++) {
-            const rr = ((Nr + Br) * Rr + yr) * qr,
-              Lr = ((Cr + Br) * sr.width + Kr) * qr;
-            sr.bytes.set(Sr.subarray(rr, rr + br * qr), Lr)
+        }
+        return RU
+      })), oU && ((0, LU.l)(UU, "copyBufferSubData", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        if (!mU.P.inProbe) {
+          const [UU, oU, qU, RU, DU] = yU, VU = cU(this, UU), kU = cU(this, oU), MU = VU ? mU.$.get(VU) : void 0, ZU = kU ? mU.$.get(kU) : void 0;
+          ZU && (MU ? ZU.bytes.set(MU.bytes.slice(qU, qU + DU), RU) : ZU.missed++)
+        }
+        return RU
+      })), (0, LU.l)(UU, "texStorage2D", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU),
+          [, , DU, VU, kU] = yU;
+        if (!mU.P.inProbe && (DU === mU.m.RGBA32UI || DU === mU.m.RGBA16UI)) {
+          const UU = this.getParameter(mU.m.TEXTURE_BINDING_2D),
+            oU = DU === mU.m.RGBA32UI ? 16 : 8;
+          UU && (mU.O.set(UU, oU), fU(UU, VU * kU * oU, VU, kU, oU))
+        }
+        return RU
+      })), (0, LU.l)(UU, "texSubImage2D", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        return !mU.P.inProbe && yU.length >= 9 && yU[0] === mU.m.TEXTURE_2D && 0 === yU[1] && function(UU, oU) {
+          var yU;
+          const qU = UU.getParameter(mU.m.TEXTURE_BINDING_2D),
+            RU = qU ? mU.$.get(qU) : void 0;
+          if (!RU) return;
+          const [, , DU, VU, kU, MU] = oU;
+          let ZU = WU(oU[8], null !== (yU = oU[9]) && void 0 !== yU ? yU : 0);
+          if (null === ZU && "number" === typeof oU[8]) {
+            const yU = cU(UU, mU.m.PIXEL_UNPACK_BUFFER),
+              qU = yU ? mU.$.get(yU) : void 0;
+            ZU = qU ? qU.bytes.subarray(oU[8]) : null
           }
-          LL("texture", sr, (Cr * sr.width + Kr) * qr, br * kr * qr)
-        }(this, tr), sr
-      })), (0, Or.l)(rr, "copyTexSubImage2D", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = tr[0] === ar.j.TEXTURE_2D ? this.getParameter(ar.j.TEXTURE_BINDING_2D) : null,
-          Kr = sr ? ar.N.get(sr) : void 0;
-        return Kr && Kr.missed++, (0, Or.j)(rr, this, tr)
+          if (null === ZU) return void RU.missed++;
+          const nU = UU.getParameter(mU.m.UNPACK_ROW_LENGTH) || kU,
+            TU = UU.getParameter(mU.m.UNPACK_SKIP_ROWS),
+            hU = UU.getParameter(mU.m.UNPACK_SKIP_PIXELS),
+            PU = RU.texelBytes;
+          for (let pU = 0; pU < MU; pU++) {
+            const UU = ((TU + pU) * nU + hU) * PU,
+              oU = ((VU + pU) * RU.width + DU) * PU;
+            RU.bytes.set(ZU.subarray(UU, UU + kU * PU), oU)
+          }
+          oo("texture", RU, (VU * RU.width + DU) * PU, kU * MU * PU)
+        }(this, yU), RU
+      })), (0, LU.l)(UU, "copyTexSubImage2D", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = yU[0] === mU.m.TEXTURE_2D ? this.getParameter(mU.m.TEXTURE_BINDING_2D) : null,
+          DU = RU ? mU.$.get(RU) : void 0;
+        return DU && DU.missed++, (0, LU.i)(UU, this, yU)
       })));
-      for (const tr of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, Or.l)(rr, tr, (rr => function() {
-        for (var Lr = arguments.length, pr = new Array(Lr), sr = 0; sr < Lr; sr++) pr[sr] = arguments[sr];
-        const Kr = (0, Or.j)(rr, this, pr);
-        return ar.E.inProbe || sL(this, tr, pr), Kr
+      for (const yU of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, LU.l)(UU, yU, (UU => function() {
+        for (var oU = arguments.length, qU = new Array(oU), RU = 0; RU < oU; RU++) qU[RU] = arguments[RU];
+        const DU = (0, LU.i)(UU, this, qU);
+        return mU.P.inProbe || Ro(this, yU, qU), DU
       }));
-      (0, Or.l)(rr, "getExtension", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        const sr = (0, Or.j)(rr, this, tr);
-        return sr && "object" === typeof sr && function(rr, Lr, tr) {
-          const pr = {
+      (0, LU.l)(UU, "getExtension", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        const RU = (0, LU.i)(UU, this, yU);
+        return RU && "object" === typeof RU && function(UU, oU, yU) {
+          const qU = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(Lr in pr) || tr.bloxdRenderDebug) return;
-          tr.bloxdRenderDebug = !0;
-          for (const sr of pr[Lr]) {
-            const Lr = tr[sr];
-            "function" === typeof Lr && (tr[sr] = function() {
-              for (var pr = arguments.length, Kr = new Array(pr), Cr = 0; Cr < pr; Cr++) Kr[Cr] = arguments[Cr];
-              const br = (0, Or.j)(Lr, tr, Kr);
-              return ar.E.inProbe || sL(rr, sr, Kr), br
+          if (!(oU in qU) || yU.bloxdRenderDebug) return;
+          yU.bloxdRenderDebug = !0;
+          for (const RU of qU[oU]) {
+            const oU = yU[RU];
+            "function" === typeof oU && (yU[RU] = function() {
+              for (var qU = arguments.length, DU = new Array(qU), VU = 0; VU < qU; VU++) DU[VU] = arguments[VU];
+              const kU = (0, LU.i)(oU, yU, DU);
+              return mU.P.inProbe || Ro(UU, RU, DU), kU
             })
           }
-        }(this, tr[0], sr), sr
+        }(this, yU[0], RU), RU
       }))
     }
 
-    function LL(rr, Lr, tr, pr) {
-      mr[rr] += pr, Gr < 32 && Lr.bytes.length >= 1 << 20 && (Gr++, xr(`upload ${rr} #${Lr.id} +${tr} ${pr} B`))
+    function oo(UU, oU, yU, qU) {
+      XU[UU] += qU, EU < 32 && oU.bytes.length >= 1 << 20 && (EU++, eU(`upload ${UU} #${oU.id} +${yU} ${qU} B`))
     }
 
-    function tL(rr) {
-      if (!rr.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(rr) || /in uvec3 _p2vs_location0\b/.test(rr) ? "inst" : "tex"
+    function yo(UU) {
+      if (!UU.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(UU) || /in uvec3 _p2vs_location0\b/.test(UU) ? "inst" : "tex"
     }
 
-    function pL(rr, Lr, tr) {
-      var pr;
-      if (tr.checked) return;
-      tr.checked = !0;
-      const sr = rr.getProgramParameter(Lr, ar.j.LINK_STATUS),
-        Kr = (null !== (pr = rr.getProgramInfoLog(Lr)) && void 0 !== pr ? pr : "").trim();
-      var Cr;
-      null === tr.terrain && sr || (wr(`program ${(0,ar.L)(tr)} ${null!==(Cr=tr.terrain)&&void 0!==Cr?Cr:"other"} link ${sr?"ok":"FAILED"}${Kr?`: ${jr(Kr,300)}`:""}`), Kr && xr(`program ${(0,ar.L)(tr)} link log:\n${jr(Kr)}`))
+    function qo(UU, oU, yU) {
+      var qU;
+      if (yU.checked) return;
+      yU.checked = !0;
+      const RU = UU.getProgramParameter(oU, mU.m.LINK_STATUS),
+        DU = (null !== (qU = UU.getProgramInfoLog(oU)) && void 0 !== qU ? qU : "").trim();
+      var VU;
+      null === yU.terrain && RU || (FU(`program ${(0,mU.Z)(yU)} ${null!==(VU=yU.terrain)&&void 0!==VU?VU:"other"} link ${RU?"ok":"FAILED"}${DU?`: ${lU(DU,300)}`:""}`), DU && eU(`program ${(0,mU.Z)(yU)} link log:\n${lU(DU)}`))
     }
 
-    function sL(rr, Lr, tr) {
-      var pr;
-      const sr = rr.getParameter(ar.j.CURRENT_PROGRAM),
-        Kr = sr ? Xr.get(sr) : void 0;
-      if (!sr || !Kr) return;
-      const Cr = null !== (pr = Kr.terrain) && void 0 !== pr ? pr : "other",
+    function Ro(UU, oU, yU) {
+      var qU;
+      const RU = UU.getParameter(mU.m.CURRENT_PROGRAM),
+        DU = RU ? SU.get(RU) : void 0;
+      if (!RU || !DU) return;
+      const VU = null !== (qU = DU.terrain) && void 0 !== qU ? qU : "other",
         {
-          Ye: br,
-          instances: kr
-        } = function(rr, Lr) {
-          switch (rr) {
+          JC: kU,
+          instances: MU
+        } = function(UU, oU) {
+          switch (UU) {
             case "drawArrays":
               return {
-                Ye: [
-                  [Lr[1], Lr[2]]
+                JC: [
+                  [oU[1], oU[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                Ye: [
-                  [Lr[1], Lr[2]]
-                ], instances: Lr[3]
+                JC: [
+                  [oU[1], oU[2]]
+                ], instances: oU[3]
               };
             case "drawElements":
               return {
-                Ye: [
-                  [0, Lr[1]]
+                JC: [
+                  [0, oU[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                Ye: [
-                  [0, Lr[1]]
-                ], instances: Lr[4]
+                JC: [
+                  [0, oU[1]]
+                ], instances: oU[4]
               };
             case "multiDrawArraysWEBGL": {
-              const rr = Lr[1],
-                tr = Lr[3],
-                pr = Lr[2],
-                sr = Lr[4],
-                Kr = [];
-              for (let Cr = 0; Cr < Lr[5]; Cr++) Kr.push([rr[pr + Cr], tr[sr + Cr]]);
+              const UU = oU[1],
+                yU = oU[3],
+                qU = oU[2],
+                RU = oU[4],
+                DU = [];
+              for (let VU = 0; VU < oU[5]; VU++) DU.push([UU[qU + VU], yU[RU + VU]]);
               return {
-                Ye: Kr,
+                JC: DU,
                 instances: 1
               }
             }
             default:
               return {
-                Ye: [], instances: 0
+                JC: [], instances: 0
               }
           }
-        }(Lr, tr),
-        Sr = "inst" === Kr.terrain ? kr : br.reduce(((rr, Lr) => {
-          let [, tr] = Lr;
-          return rr + tr
+        }(oU, yU),
+        ZU = "inst" === DU.terrain ? MU : kU.reduce(((UU, oU) => {
+          let [, yU] = oU;
+          return UU + yU
         }), 0) / 6;
-      if (hr[Cr].draws++, hr[Cr].faces += Sr, null === Kr.terrain) return;
-      if (ar.E.context = rr, !Kr.firstDraw) {
-        Kr.firstDraw = !0, pL(rr, sr, Kr), KL || (KL = !0, wr(function(rr) {
-          var Lr;
-          const tr = rr.getParameter(ar.j.DEPTH_FUNC),
-            pr = {
+      if (uU[VU].draws++, uU[VU].faces += ZU, null === DU.terrain) return;
+      if (mU.P.context = UU, !DU.firstDraw) {
+        DU.firstDraw = !0, qo(UU, RU, DU), Do || (Do = !0, FU(function(UU) {
+          var oU;
+          const yU = UU.getParameter(mU.m.DEPTH_FUNC),
+            qU = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -959,319 +959,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let sr = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in rr && rr.getParameter(ar.j.DRAW_FRAMEBUFFER_BINDING)) {
-            const Lr = rr;
-            sr = Lr.getFramebufferAttachmentParameter(ar.j.DRAW_FRAMEBUFFER, ar.j.DEPTH_ATTACHMENT, ar.j.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(Lr.getFramebufferAttachmentParameter(ar.j.DRAW_FRAMEBUFFER,ar.j.DEPTH_ATTACHMENT,ar.j.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(Lr.getFramebufferAttachmentParameter(ar.j.DRAW_FRAMEBUFFER,ar.j.DEPTH_ATTACHMENT,ar.j.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let RU = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in UU && UU.getParameter(mU.m.DRAW_FRAMEBUFFER_BINDING)) {
+            const oU = UU;
+            RU = oU.getFramebufferAttachmentParameter(mU.m.DRAW_FRAMEBUFFER, mU.m.DEPTH_ATTACHMENT, mU.m.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(oU.getFramebufferAttachmentParameter(mU.m.DRAW_FRAMEBUFFER,mU.m.DEPTH_ATTACHMENT,mU.m.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(oU.getFramebufferAttachmentParameter(mU.m.DRAW_FRAMEBUFFER,mU.m.DEPTH_ATTACHMENT,mU.m.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const Kr = rr.getParameter(ar.j.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(Lr=pr[tr])&&void 0!==Lr?Lr:`0x${tr.toString(16)}`} clear ${Kr}${516===tr||518===tr?" (reverse-Z)":""}, samples ${String(rr.getParameter(ar.j.SAMPLES))}, ${sr}`
-        }(rr)));
-        const tr = rr.getError();
-        tr !== ar.j.NO_ERROR && Mr.gl < Or.e && (Mr.gl++, wr(`GL error 0x${tr.toString(16)} after program ${(0,ar.L)(Kr)}'s first terrain draw (${Lr})`))
+          const DU = UU.getParameter(mU.m.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(oU=qU[yU])&&void 0!==oU?oU:`0x${yU.toString(16)}`} clear ${DU}${516===yU||518===yU?" (reverse-Z)":""}, samples ${String(UU.getParameter(mU.m.SAMPLES))}, ${RU}`
+        }(UU)));
+        const yU = UU.getError();
+        yU !== mU.m.NO_ERROR && dU.gl < LU.c && (dU.gl++, FU(`GL error 0x${yU.toString(16)} after program ${(0,mU.Z)(DU)}'s first terrain draw (${oU})`))
       }
-      const Rr = ar.E.pendingCheck;
-      null !== Rr && (Rr.terrainDraws++, Rr.draws.length < Or.g && gr(rr, sr, Kr, Lr, br, kr))
+      const nU = mU.P.pendingCheck;
+      null !== nU && (nU.terrainDraws++, nU.draws.length < LU.e && sU(UU, RU, DU, oU, kU, MU))
     }
-    let KL = !1;
-    const CL = new WeakSet;
-    var bL = tr(5641),
-      kL = tr(5945);
-    const SL = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let RL = !1;
-    const NL = new WeakSet,
-      yL = new WeakMap,
-      qL = new WeakMap,
-      BL = {
+    let Do = !1;
+    const Vo = new WeakSet;
+    var ko = yU(5879),
+      Mo = yU(6169);
+    const Zo = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let no = !1;
+    const To = new WeakSet,
+      ho = new WeakMap,
+      Po = new WeakMap,
+      po = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let aL = 0,
-      eL = !1,
-      ZL = null,
-      vL = {
+    let mo = 0,
+      Co = !1,
+      wo = null,
+      Ko = {
         draws: 0,
         faces: 0
       };
 
-    function wL(rr) {
-      const Lr = globalThis[rr];
-      return null === Lr || void 0 === Lr ? void 0 : Lr.prototype
+    function Fo(UU) {
+      const oU = globalThis[UU];
+      return null === oU || void 0 === oU ? void 0 : oU.prototype
     }
 
-    function xL(rr) {
-      return rr && "function" === typeof rr[Symbol.iterator] ? [...rr].sort().join(" ") : ""
+    function eo(UU) {
+      return UU && "function" === typeof UU[Symbol.iterator] ? [...UU].sort().join(" ") : ""
     }
 
-    function jL(rr, Lr) {
-      const tr = null !== rr && void 0 !== rr ? rr : {},
-        pr = null !== Lr && void 0 !== Lr ? Lr : Object.keys(Object.getPrototypeOf(tr)).concat(Object.keys(tr));
-      return [...new Set(pr)].filter((rr => "number" === typeof tr[rr])).map((rr => `${rr} ${String(tr[rr])}`)).join(", ")
+    function so(UU, oU) {
+      const yU = null !== UU && void 0 !== UU ? UU : {},
+        qU = null !== oU && void 0 !== oU ? oU : Object.keys(Object.getPrototypeOf(yU)).concat(Object.keys(yU));
+      return [...new Set(qU)].filter((UU => "number" === typeof yU[UU])).map((UU => `${UU} ${String(yU[UU])}`)).join(", ")
     }
 
-    function gL(rr, Lr) {
-      var tr;
-      const pr = null !== (tr = Lr.vertex) && void 0 !== tr ? tr : {};
-      if (pr.module && NL.has(pr.module)) {
-        var sr;
-        const tr = String(null !== (sr = pr.entryPoint) && void 0 !== sr ? sr : "");
-        if (tr.startsWith("vs_packed") && yL.set(rr, tr), !eL) {
-          var Kr, Cr, br, kr, Sr;
-          eL = !0;
-          const rr = null !== (Kr = Lr.depthStencil) && void 0 !== Kr ? Kr : {},
-            pr = null !== (Cr = Lr.multisample) && void 0 !== Cr ? Cr : {},
-            sr = String(null !== (br = rr.depthCompare) && void 0 !== br ? br : "");
-          wr(`WebGPU terrain pipeline ${tr}: depth ${String(null!==(kr=rr.format)&&void 0!==kr?kr:"none")} ${sr}${sr.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(Sr=pr.count)&&void 0!==Sr?Sr:1)}`)
+    function ro(UU, oU) {
+      var yU;
+      const qU = null !== (yU = oU.vertex) && void 0 !== yU ? yU : {};
+      if (qU.module && To.has(qU.module)) {
+        var RU;
+        const yU = String(null !== (RU = qU.entryPoint) && void 0 !== RU ? RU : "");
+        if (yU.startsWith("vs_packed") && ho.set(UU, yU), !Co) {
+          var DU, VU, kU, MU, ZU;
+          Co = !0;
+          const UU = null !== (DU = oU.depthStencil) && void 0 !== DU ? DU : {},
+            qU = null !== (VU = oU.multisample) && void 0 !== VU ? VU : {},
+            RU = String(null !== (kU = UU.depthCompare) && void 0 !== kU ? kU : "");
+          FU(`WebGPU terrain pipeline ${yU}: depth ${String(null!==(MU=UU.format)&&void 0!==MU?MU:"none")} ${RU}${RU.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(ZU=qU.count)&&void 0!==ZU?ZU:1)}`)
         }
       }
     }
 
-    function cL(rr) {
-      (0, Or.l)(rr, "setPipeline", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return qL.set(this, tr[0]), (0, Or.j)(rr, this, tr)
+    function ao(UU) {
+      (0, LU.l)(UU, "setPipeline", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return Po.set(this, yU[0]), (0, LU.i)(UU, this, yU)
       }));
-      for (const Lr of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, Or.l)(rr, Lr, (rr => function() {
-        const tr = qL.get(this),
-          pr = tr ? yL.get(tr) : void 0;
-        for (var sr = arguments.length, Kr = new Array(sr), Cr = 0; Cr < sr; Cr++) Kr[Cr] = arguments[Cr];
-        return void 0 !== pr && lL(Lr, pr, Kr), (0, Or.j)(rr, this, Kr)
+      for (const oU of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, LU.l)(UU, oU, (UU => function() {
+        const yU = Po.get(this),
+          qU = yU ? ho.get(yU) : void 0;
+        for (var RU = arguments.length, DU = new Array(RU), VU = 0; VU < RU; VU++) DU[VU] = arguments[VU];
+        return void 0 !== qU && Oo(oU, qU, DU), (0, LU.i)(UU, this, DU)
       }))
     }
 
-    function lL(rr, Lr, tr) {
-      var pr;
-      (vL.draws++, "draw" === rr || "drawIndexed" === rr) && (vL.faces += tr[0] * (null !== (pr = tr[1]) && void 0 !== pr ? pr : 1) / 6);
-      if (null !== ZL && ZL.length < Or.g) {
-        const pr = ("draw" === rr ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === rr ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((Lr, pr) => {
-          const sr = rr.endsWith("Indirect") ? tr[1] : tr[pr];
-          return `${Lr} ${String(null!==sr&&void 0!==sr?sr:"instances"===Lr?1:0)}`
+    function Oo(UU, oU, yU) {
+      var qU;
+      (Ko.draws++, "draw" === UU || "drawIndexed" === UU) && (Ko.faces += yU[0] * (null !== (qU = yU[1]) && void 0 !== qU ? qU : 1) / 6);
+      if (null !== wo && wo.length < LU.e) {
+        const qU = ("draw" === UU ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === UU ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((oU, qU) => {
+          const RU = UU.endsWith("Indirect") ? yU[1] : yU[qU];
+          return `${oU} ${String(null!==RU&&void 0!==RU?RU:"instances"===oU?1:0)}`
         }));
-        ZL.push(`  ${Lr} ${rr} ${pr.join(" ")}`)
+        wo.push(`  ${oU} ${UU} ${qU.join(" ")}`)
       }
     }
 
-    function fL() {
-      if (RL || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      RL = !0, (0, Or.l)(wL("GPU"), "requestAdapter", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return (0, Or.j)(rr, this, tr).then((rr => {
-          var Lr;
-          rr ? function(rr) {
-            var Lr;
-            const tr = null !== (Lr = rr.info) && void 0 !== Lr ? Lr : {};
-            wr(`WebGPU adapter ${["vendor","architecture","device","description"].map((rr=>{var Lr;return`${rr} "${String(null!==(Lr=tr[rr])&&void 0!==Lr?Lr:"")}"`})).join(" ")}${rr.isFallbackAdapter?" (fallback)":""}`), wr(`WebGPU adapter features ${xL(rr.features)}`), wr(`WebGPU adapter limits ${jL(rr.limits,SL)}`), xr(`WebGPU adapter all limits ${jL(rr.limits,null)}`)
-          }(rr) : wr(`WebGPU requestAdapter(${JSON.stringify(null!==(Lr=tr[0])&&void 0!==Lr?Lr:{})}) gave none`);
-          return rr
+    function Jo() {
+      if (no || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      no = !0, (0, LU.l)(Fo("GPU"), "requestAdapter", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return (0, LU.i)(UU, this, yU).then((UU => {
+          var oU;
+          UU ? function(UU) {
+            var oU;
+            const yU = null !== (oU = UU.info) && void 0 !== oU ? oU : {};
+            FU(`WebGPU adapter ${["vendor","architecture","device","description"].map((UU=>{var oU;return`${UU} "${String(null!==(oU=yU[UU])&&void 0!==oU?oU:"")}"`})).join(" ")}${UU.isFallbackAdapter?" (fallback)":""}`), FU(`WebGPU adapter features ${eo(UU.features)}`), FU(`WebGPU adapter limits ${so(UU.limits,Zo)}`), eU(`WebGPU adapter all limits ${so(UU.limits,null)}`)
+          }(UU) : FU(`WebGPU requestAdapter(${JSON.stringify(null!==(oU=yU[0])&&void 0!==oU?oU:{})}) gave none`);
+          return UU
         }))
-      })), (0, Or.l)(wL("GPUAdapter"), "requestDevice", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return (0, Or.j)(rr, this, tr).then((rr => (function(rr) {
-          wr(`WebGPU device features ${xL(rr.features)}`), wr(`WebGPU device limits ${jL(rr.limits,SL)}`), rr.addEventListener("uncapturederror", (rr => {
-            if (BL.uncaptured < Or.e) {
-              var Lr, tr, pr;
-              BL.uncaptured++;
-              const sr = rr.error;
-              wr(`WebGPU uncaptured ${null!==(Lr=null===sr||void 0===sr||null===(tr=sr.constructor)||void 0===tr?void 0:tr.name)&&void 0!==Lr?Lr:"error"}: ${jr(String(null!==(pr=null===sr||void 0===sr?void 0:sr.message)&&void 0!==pr?pr:""),600)}`)
+      })), (0, LU.l)(Fo("GPUAdapter"), "requestDevice", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return (0, LU.i)(UU, this, yU).then((UU => (function(UU) {
+          FU(`WebGPU device features ${eo(UU.features)}`), FU(`WebGPU device limits ${so(UU.limits,Zo)}`), UU.addEventListener("uncapturederror", (UU => {
+            if (po.uncaptured < LU.c) {
+              var oU, yU, qU;
+              po.uncaptured++;
+              const RU = UU.error;
+              FU(`WebGPU uncaptured ${null!==(oU=null===RU||void 0===RU||null===(yU=RU.constructor)||void 0===yU?void 0:yU.name)&&void 0!==oU?oU:"error"}: ${lU(String(null!==(qU=null===RU||void 0===RU?void 0:RU.message)&&void 0!==qU?qU:""),600)}`)
             }
           }));
-          const Lr = rr.lost;
-          null === Lr || void 0 === Lr || Lr.then((rr => {
-            var Lr;
-            wr(`WebGPU device lost (${String(rr.reason)}): ${jr(String(null!==(Lr=rr.message)&&void 0!==Lr?Lr:""),600)}`)
+          const oU = UU.lost;
+          null === oU || void 0 === oU || oU.then((UU => {
+            var oU;
+            FU(`WebGPU device lost (${String(UU.reason)}): ${lU(String(null!==(oU=UU.message)&&void 0!==oU?oU:""),600)}`)
           }))
-        }(rr), rr)), (rr => {
-          throw wr(`WebGPU requestDevice failed: ${String(rr)}`), rr
+        }(UU), UU)), (UU => {
+          throw FU(`WebGPU requestDevice failed: ${String(UU)}`), UU
         }))
       }));
-      const rr = wL("GPUDevice");
-      (0, Or.l)(rr, "createShaderModule", (rr => function() {
-        for (var Lr, tr, pr = arguments.length, sr = new Array(pr), Kr = 0; Kr < pr; Kr++) sr[Kr] = arguments[Kr];
-        const Cr = (0, Or.j)(rr, this, sr);
-        return function(rr, Lr) {
-          const tr = Lr.includes("decodeQuad");
-          tr && NL.add(rr);
-          const pr = rr.getCompilationInfo;
-          null === pr || void 0 === pr || pr.call(rr).then((rr => {
-            if (0 === rr.messages.length && !tr) return;
-            const Lr = {};
-            for (const tr of rr.messages) {
-              var pr;
-              Lr[String(tr.type)] = (null !== (pr = Lr[String(tr.type)]) && void 0 !== pr ? pr : 0) + 1
+      const UU = Fo("GPUDevice");
+      (0, LU.l)(UU, "createShaderModule", (UU => function() {
+        for (var oU, yU, qU = arguments.length, RU = new Array(qU), DU = 0; DU < qU; DU++) RU[DU] = arguments[DU];
+        const VU = (0, LU.i)(UU, this, RU);
+        return function(UU, oU) {
+          const yU = oU.includes("decodeQuad");
+          yU && To.add(UU);
+          const qU = UU.getCompilationInfo;
+          null === qU || void 0 === qU || qU.call(UU).then((UU => {
+            if (0 === UU.messages.length && !yU) return;
+            const oU = {};
+            for (const yU of UU.messages) {
+              var qU;
+              oU[String(yU.type)] = (null !== (qU = oU[String(yU.type)]) && void 0 !== qU ? qU : 0) + 1
             }
-            const sr = rr.messages.map((rr => `${String(rr.type)} ${String(rr.lineNum)}:${String(rr.linePos)} ${String(rr.message)}`)).join("\n");
-            BL.compile < Or.e && (BL.compile++, wr(`WebGPU ${tr?"terrain ":""}shader module compiled: ${JSON.stringify(Lr)}${sr?` first: ${jr(sr.split("\n")[0],300)}`:""}`)), sr && xr(`WebGPU shader module messages:\n${jr(sr)}`)
+            const RU = UU.messages.map((UU => `${String(UU.type)} ${String(UU.lineNum)}:${String(UU.linePos)} ${String(UU.message)}`)).join("\n");
+            po.compile < LU.c && (po.compile++, FU(`WebGPU ${yU?"terrain ":""}shader module compiled: ${JSON.stringify(oU)}${RU?` first: ${lU(RU.split("\n")[0],300)}`:""}`)), RU && eU(`WebGPU shader module messages:\n${lU(RU)}`)
           }))
-        }(Cr, String(null !== (Lr = (null !== (tr = sr[0]) && void 0 !== tr ? tr : {}).code) && void 0 !== Lr ? Lr : "")), Cr
-      })), (0, Or.l)(rr, "createRenderPipeline", (rr => function() {
-        for (var Lr, tr = arguments.length, pr = new Array(tr), sr = 0; sr < tr; sr++) pr[sr] = arguments[sr];
-        const Kr = (0, Or.j)(rr, this, pr);
-        return gL(Kr, null !== (Lr = pr[0]) && void 0 !== Lr ? Lr : {}), Kr
-      })), (0, Or.l)(rr, "createRenderPipelineAsync", (rr => function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return (0, Or.j)(rr, this, tr).then((rr => {
-          var Lr;
-          return gL(rr, null !== (Lr = tr[0]) && void 0 !== Lr ? Lr : {}), rr
-        }), (rr => {
-          var Lr;
-          throw function(rr, Lr) {
-            var tr, pr, sr;
-            if (BL.rejected >= Or.e) return;
-            BL.rejected++;
+        }(VU, String(null !== (oU = (null !== (yU = RU[0]) && void 0 !== yU ? yU : {}).code) && void 0 !== oU ? oU : "")), VU
+      })), (0, LU.l)(UU, "createRenderPipeline", (UU => function() {
+        for (var oU, yU = arguments.length, qU = new Array(yU), RU = 0; RU < yU; RU++) qU[RU] = arguments[RU];
+        const DU = (0, LU.i)(UU, this, qU);
+        return ro(DU, null !== (oU = qU[0]) && void 0 !== oU ? oU : {}), DU
+      })), (0, LU.l)(UU, "createRenderPipelineAsync", (UU => function() {
+        for (var oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
+        return (0, LU.i)(UU, this, yU).then((UU => {
+          var oU;
+          return ro(UU, null !== (oU = yU[0]) && void 0 !== oU ? oU : {}), UU
+        }), (UU => {
+          var oU;
+          throw function(UU, oU) {
+            var yU, qU, RU;
+            if (po.rejected >= LU.c) return;
+            po.rejected++;
             const {
-              reason: Kr,
-              message: Cr
-            } = null !== Lr && void 0 !== Lr ? Lr : {}, br = String(null !== (tr = (null !== (pr = rr.vertex) && void 0 !== pr ? pr : {}).entryPoint) && void 0 !== tr ? tr : "");
-            wr(`WebGPU pipeline "${String(null!==(sr=rr.label)&&void 0!==sr?sr:"")}" ${br} rejected (${String(null!==Kr&&void 0!==Kr?Kr:"no reason")}): ${jr(String(null!==Cr&&void 0!==Cr?Cr:Lr),600)}`)
-          }(null !== (Lr = tr[0]) && void 0 !== Lr ? Lr : {}, rr), rr
+              reason: DU,
+              message: VU
+            } = null !== oU && void 0 !== oU ? oU : {}, kU = String(null !== (yU = (null !== (qU = UU.vertex) && void 0 !== qU ? qU : {}).entryPoint) && void 0 !== yU ? yU : "");
+            FU(`WebGPU pipeline "${String(null!==(RU=UU.label)&&void 0!==RU?RU:"")}" ${kU} rejected (${String(null!==DU&&void 0!==DU?DU:"no reason")}): ${lU(String(null!==VU&&void 0!==VU?VU:oU),600)}`)
+          }(null !== (oU = yU[0]) && void 0 !== oU ? oU : {}, UU), UU
         }))
-      })), (0, Or.l)(wL("GPUCanvasContext"), "configure", (rr => function() {
-        for (var Lr, tr = arguments.length, pr = new Array(tr), sr = 0; sr < tr; sr++) pr[sr] = arguments[sr];
-        const Kr = null !== (Lr = pr[0]) && void 0 !== Lr ? Lr : {};
-        var Cr, br;
-        aL++ < 3 && wr(`WebGPU canvas ${String(Kr.format)} ${String(null!==(Cr=Kr.colorSpace)&&void 0!==Cr?Cr:"srgb")} alpha ${String(null!==(br=Kr.alphaMode)&&void 0!==br?br:"opaque")}`);
-        return (0, Or.j)(rr, this, pr)
-      })), cL(wL("GPURenderPassEncoder")), cL(wL("GPURenderBundleEncoder"))
+      })), (0, LU.l)(Fo("GPUCanvasContext"), "configure", (UU => function() {
+        for (var oU, yU = arguments.length, qU = new Array(yU), RU = 0; RU < yU; RU++) qU[RU] = arguments[RU];
+        const DU = null !== (oU = qU[0]) && void 0 !== oU ? oU : {};
+        var VU, kU;
+        mo++ < 3 && FU(`WebGPU canvas ${String(DU.format)} ${String(null!==(VU=DU.colorSpace)&&void 0!==VU?VU:"srgb")} alpha ${String(null!==(kU=DU.alphaMode)&&void 0!==kU?kU:"opaque")}`);
+        return (0, LU.i)(UU, this, qU)
+      })), ao(Fo("GPURenderPassEncoder")), ao(Fo("GPURenderBundleEncoder"))
     }
-    const uL = 1e4,
-      HL = 6e4,
-      EL = 5e3,
-      YL = 3e3,
-      FL = 100;
-    let iL = null,
-      nL = !1,
-      DL = {
-        ...bL.c
+    const Go = 1e4,
+      Yo = 6e4,
+      Qo = 5e3,
+      Ao = 3e3,
+      Ho = 100;
+    let bo = null,
+      xo = !1,
+      No = {
+        ...ko.e
       },
-      TL = !1,
-      JL = null,
-      WL = 0,
-      PL = () => {};
-    const oL = new Promise((rr => {
-      PL = rr
+      zo = !1,
+      vo = null,
+      to = 0,
+      go = () => {};
+    const Lo = new Promise((UU => {
+      go = UU
     }));
 
-    function OL() {
-      var rr;
-      nL || (nL = !0, DL = Object.assign(window.bloxdRenderDebug ??= {
-        ...bL.c
+    function Io() {
+      var UU;
+      xo || (xo = !0, No = Object.assign(window.bloxdRenderDebug ??= {
+        ...ko.e
       }, {
-        faceCull: "0" === (0, Kr.r)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (rr = (0, Kr.r)("adrenoProbe")) && void 0 !== rr ? rr : ""
-      }), wr("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), Ar || "undefined" === typeof window || (Ar = !0, "undefined" !== typeof WebGL2RenderingContext && rL(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && rL(WebGLRenderingContext.prototype, !1)), fL(), (0, Kr.e)("renderProbe", (() => {
-        hL("console")
-      })), XL(), setInterval(GL, EL))
+        faceCull: "0" === (0, DU.k)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (UU = (0, DU.k)("adrenoProbe")) && void 0 !== UU ? UU : ""
+      }), FU("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), IU || "undefined" === typeof window || (IU = !0, "undefined" !== typeof WebGL2RenderingContext && Uo(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && Uo(WebGLRenderingContext.prototype, !1)), Jo(), (0, DU.c)("renderProbe", (() => {
+        Eo("console")
+      })), uo(), setInterval(co, Qo))
     }
 
-    function AL(rr) {
-      var Lr, tr;
-      OL(), iL = null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.backend) && void 0 !== Lr ? Lr : null;
-      const pr = `, renderer param ${null!==(tr=(0,Kr.r)("renderer"))&&void 0!==tr?tr:"none"}, faceCull ${"0"===DL.faceCull?"off (whole parts)":"on"}, adrenoProbe ${DL.adrenoProbe||"none"}`;
-      wr(`${(0,kL.e)(rr)}${null===rr?"":pr}`)
+    function Bo(UU) {
+      var oU, yU;
+      Io(), bo = null !== (oU = null === UU || void 0 === UU ? void 0 : UU.backend) && void 0 !== oU ? oU : null;
+      const qU = `, renderer param ${null!==(yU=(0,DU.k)("renderer"))&&void 0!==yU?yU:"none"}, faceCull ${"0"===No.faceCull?"off (whole parts)":"on"}, adrenoProbe ${No.adrenoProbe||"none"}`;
+      FU(`${(0,Mo.d)(UU)}${null===UU?"":qU}`)
     }
 
-    function dL() {
-      const rr = performance.now(),
-        Lr = IL(oL, uL, HL).then((Lr => hL(`${Math.round((performance.now()-rr)/1e3)} s after playable${Lr?"":", no terrain drawn yet"}`)));
-      (0, sr.e)(wr, (async () => {
-        await Lr, await JL
+    function jo() {
+      const UU = performance.now(),
+        oU = So(Lo, Go, Yo).then((oU => Eo(`${Math.round((performance.now()-UU)/1e3)} s after playable${oU?"":", no terrain drawn yet"}`)));
+      (0, RU.e)(FU, (async () => {
+        await oU, await vo
       }))
     }
-    async function IL(rr, Lr, tr) {
-      const sr = (0, pr.c)(tr).then((() => !1));
-      return await (0, pr.c)(Lr), Promise.race([rr.then((() => !0)), sr])
+    async function So(UU, oU, yU) {
+      const RU = (0, qU.b)(yU).then((() => !1));
+      return await (0, qU.b)(oU), Promise.race([UU.then((() => !0)), RU])
     }
 
-    function XL() {
+    function uo() {
       requestAnimationFrame((() => {
-        WL++, XL()
+        to++, uo()
       }))
     }
 
-    function ML() {
-      var rr, Lr, tr;
-      if (TL) return;
-      (TL = !0, wr(`renderer caps ${null!==(rr=DL.caps)&&void 0!==rr?rr:"(not noted)"}; terrain fetch ${null!==(Lr=DL.fetch)&&void 0!==Lr?Lr:"(not noted)"}`), DL.adrenoProbe) && wr(`adrenoProbe ${DL.adrenoProbe} asked; in force (storage fetch only): ${null!==(tr=DL.probe)&&void 0!==tr?tr:"(not noted)"}`);
-      const pr = ar.E.context;
-      if (pr) {
-        for (const rr of function(rr) {
-            var Lr;
-            const tr = [],
-              pr = rr.getExtension("WEBGL_debug_renderer_info"),
-              sr = pr ? rr.getParameter(pr.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              Kr = pr ? rr.getParameter(pr.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            tr.push(`GL ${String(rr.getParameter(rr.VERSION))} | ${String(rr.getParameter(rr.SHADING_LANGUAGE_VERSION))} | ${String(rr.getParameter(rr.VENDOR))} / ${String(rr.getParameter(rr.RENDERER))}`), tr.push(`GL unmasked ${sr} / ${Kr}`);
-            const Cr = [
-              ["MAX_TEXTURE_SIZE", rr.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", rr.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", rr.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", rr.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", rr.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", rr.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", rr.MAX_RENDERBUFFER_SIZE]
+    function Xo() {
+      var UU, oU, yU;
+      if (zo) return;
+      (zo = !0, FU(`renderer caps ${null!==(UU=No.caps)&&void 0!==UU?UU:"(not noted)"}; terrain fetch ${null!==(oU=No.fetch)&&void 0!==oU?oU:"(not noted)"}`), No.adrenoProbe) && FU(`adrenoProbe ${No.adrenoProbe} asked; in force (storage fetch only): ${null!==(yU=No.probe)&&void 0!==yU?yU:"(not noted)"}`);
+      const qU = mU.P.context;
+      if (qU) {
+        for (const UU of function(UU) {
+            var oU;
+            const yU = [],
+              qU = UU.getExtension("WEBGL_debug_renderer_info"),
+              RU = qU ? UU.getParameter(qU.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              DU = qU ? UU.getParameter(qU.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            yU.push(`GL ${String(UU.getParameter(UU.VERSION))} | ${String(UU.getParameter(UU.SHADING_LANGUAGE_VERSION))} | ${String(UU.getParameter(UU.VENDOR))} / ${String(UU.getParameter(UU.RENDERER))}`), yU.push(`GL unmasked ${RU} / ${DU}`);
+            const VU = [
+              ["MAX_TEXTURE_SIZE", UU.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", UU.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", UU.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", UU.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", UU.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", UU.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", UU.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in rr && Cr.push(["MAX_UNIFORM_BLOCK_SIZE", rr.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", rr.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", rr.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", rr.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), tr.push(`GL limits ${Cr.map((Lr=>{let[tr,pr]=Lr;return`${tr} ${String(rr.getParameter(pr))}`})).join(", ")}`);
-            const br = (Lr, tr) => {
-              const pr = rr.getShaderPrecisionFormat(Lr, rr.HIGH_FLOAT),
-                sr = rr.getShaderPrecisionFormat(Lr, rr.HIGH_INT);
-              return `${tr} highp float ${pr?`${pr.rangeMin}/${pr.rangeMax}/${pr.precision}`:"?"} int ${sr?`${sr.rangeMin}/${sr.rangeMax}/${sr.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in UU && VU.push(["MAX_UNIFORM_BLOCK_SIZE", UU.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", UU.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", UU.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", UU.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), yU.push(`GL limits ${VU.map((oU=>{let[yU,qU]=oU;return`${yU} ${String(UU.getParameter(qU))}`})).join(", ")}`);
+            const kU = (oU, yU) => {
+              const qU = UU.getShaderPrecisionFormat(oU, UU.HIGH_FLOAT),
+                RU = UU.getShaderPrecisionFormat(oU, UU.HIGH_INT);
+              return `${yU} highp float ${qU?`${qU.rangeMin}/${qU.rangeMax}/${qU.precision}`:"?"} int ${RU?`${RU.rangeMin}/${RU.rangeMax}/${RU.precision}`:"?"}`
             };
-            tr.push(`GL precision ${br(rr.VERTEX_SHADER,"VS")}, ${br(rr.FRAGMENT_SHADER,"FS")}`);
-            const kr = rr.getContextAttributes();
-            return tr.push(`GL context ${JSON.stringify(kr)} drawingBuffer ${rr.drawingBufferWidth}x${rr.drawingBufferHeight}${"drawingBufferFormat"in rr?` format 0x${Number(rr.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in rr?` ${String(rr.drawingBufferColorSpace)}`:""}`), tr.push(`GL extensions ${(null!==(Lr=rr.getSupportedExtensions())&&void 0!==Lr?Lr:[]).join(" ")}`), tr
-          }(pr)) wr(rr);
+            yU.push(`GL precision ${kU(UU.VERTEX_SHADER,"VS")}, ${kU(UU.FRAGMENT_SHADER,"FS")}`);
+            const MU = UU.getContextAttributes();
+            return yU.push(`GL context ${JSON.stringify(MU)} drawingBuffer ${UU.drawingBufferWidth}x${UU.drawingBufferHeight}${"drawingBufferFormat"in UU?` format 0x${Number(UU.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in UU?` ${String(UU.drawingBufferColorSpace)}`:""}`), yU.push(`GL extensions ${(null!==(oU=UU.getSupportedExtensions())&&void 0!==oU?oU:[]).join(" ")}`), yU
+          }(qU)) FU(UU);
         ! function() {
-          if (!ar.E.context) return;
-          let rr = 0,
-            Lr = 0;
-          for (const [tr, pr] of ar.G) !pr.gl.isContextLost() && pr.gl.isProgram(tr) && (Lr++, pL(pr.gl, tr, pr), null !== pr.terrain && rr++);
-          wr(`programs: ${Lr} live of ${ar.G.length} linked, ${rr} packed terrain; CPU page copies ${Math.round(ar.E.shadowBytes/1048576)} MiB (${ar.E.uncopied} over budget)`)
+          if (!mU.P.context) return;
+          let UU = 0,
+            oU = 0;
+          for (const [yU, qU] of mU.U) !qU.gl.isContextLost() && qU.gl.isProgram(yU) && (oU++, qo(qU.gl, yU, qU), null !== qU.terrain && UU++);
+          FU(`programs: ${oU} live of ${mU.U.length} linked, ${UU} packed terrain; CPU page copies ${Math.round(mU.P.shadowBytes/1048576)} MiB (${mU.P.uncopied} over budget)`)
         }()
       }
     }
 
-    function hL(rr) {
-      return JL ??= async function(rr) {
-        ML(), "webgpu" === iL ? (mL(), "1" === DL.slotCheck && wr("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), DL.slotCheck = "1", await
-          function(rr) {
-            if (null !== ZL) return Promise.resolve();
-            const Lr = [];
-            return ZL = Lr, new Promise((tr => {
+    function Eo(UU) {
+      return vo ??= async function(UU) {
+        Xo(), "webgpu" === bo ? (Wo(), "1" === No.slotCheck && FU("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), No.slotCheck = "1", await
+          function(UU) {
+            if (null !== wo) return Promise.resolve();
+            const oU = [];
+            return wo = oU, new Promise((yU => {
               setTimeout((() => {
-                ZL = null, wr(`WebGPU draw ranges (${rr}): ${Lr.length} terrain draws recorded in a second (first ${Or.g}; bundles replay without new ones)`);
-                for (const rr of Lr) wr(rr);
-                tr()
+                wo = null, FU(`WebGPU draw ranges (${UU}): ${oU.length} terrain draws recorded in a second (first ${LU.e}; bundles replay without new ones)`);
+                for (const UU of oU) FU(UU);
+                yU()
               }), 1e3)
             }))
-          }(rr), await async function() {
-            if (await (0, bL.f)(DL, "slotCheck", ["1"], YL, FL), "1" === DL.slotCheck) return void wr(`slot check: no answer in ${YL} ms (only the storage fetch has one; a later answer logs on its own)`);
-            mL()
-          }()) : await or(rr);
-        wr(`check (${rr}) done: bloxdDebug.save() downloads it all`)
-      }(rr).catch((Lr => {
-        wr(`check (${rr}) failed: ${String(Lr)}`)
+          }(UU), await async function() {
+            if (await (0, ko.k)(No, "slotCheck", ["1"], Ao, Ho), "1" === No.slotCheck) return void FU(`slot check: no answer in ${Ao} ms (only the storage fetch has one; a later answer logs on its own)`);
+            Wo()
+          }()) : await gU(UU);
+        FU(`check (${UU}) done: bloxdDebug.save() downloads it all`)
+      }(UU).catch((oU => {
+        FU(`check (${UU}) failed: ${String(oU)}`)
       })).finally((() => {
-        JL = null
-      })), JL
+        vo = null
+      })), vo
     }
 
-    function mL() {
-      void 0 !== DL.slotCheck && "1" !== DL.slotCheck && (wr(DL.slotCheck), delete DL.slotCheck)
+    function Wo() {
+      void 0 !== No.slotCheck && "1" !== No.slotCheck && (FU(No.slotCheck), delete No.slotCheck)
     }
 
-    function GL() {
-      const rr = rr => WL ? (rr / WL).toFixed(1) : "0",
-        Lr = function() {
-          const rr = vL;
-          return vL = {
+    function co() {
+      const UU = UU => to ? (UU / to).toFixed(1) : "0",
+        oU = function() {
+          const UU = Ko;
+          return Ko = {
             draws: 0,
             faces: 0
-          }, rr
+          }, UU
         }(),
-        tr = function() {
-          const rr = hr;
-          return hr = {
+        yU = function() {
+          const UU = uU;
+          return uU = {
             inst: {
               draws: 0,
               faces: 0
@@ -1284,44 +1284,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, rr
+          }, UU
         }(),
-        pr = function() {
-          const rr = mr;
-          return mr = {
+        qU = function() {
+          const UU = XU;
+          return XU = {
             buffer: 0,
             texture: 0
-          }, rr
+          }, UU
         }();
-      mL(), ("webgpu" === iL ? Lr.draws : tr.inst.draws + tr.tex.draws) > 0 && PL();
-      const sr = "webgpu" === iL ? [`terrain ${rr(Lr.draws)} draws ${rr(Lr.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((rr => tr[rr].draws > 0)).map((Lr => `${Lr} ${rr(tr[Lr].draws)} draws ${rr(tr[Lr].faces)} faces a frame`));
-      wr(`${WL} frames: ${sr.join(", ")||"no draws"}; uploaded ${Math.round(pr.buffer/1024)} KiB to buffers, ${Math.round(pr.texture/1024)} KiB to data textures`), WL = 0
+      Wo(), ("webgpu" === bo ? oU.draws : yU.inst.draws + yU.tex.draws) > 0 && go();
+      const RU = "webgpu" === bo ? [`terrain ${UU(oU.draws)} draws ${UU(oU.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((UU => yU[UU].draws > 0)).map((oU => `${oU} ${UU(yU[oU].draws)} draws ${UU(yU[oU].faces)} faces a frame`));
+      FU(`${to} frames: ${RU.join(", ")||"no draws"}; uploaded ${Math.round(qU.buffer/1024)} KiB to buffers, ${Math.round(qU.texture/1024)} KiB to data textures`), to = 0
     }
   },
-  5929: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      D: () => xr,
-      E: () => jr,
-      F: () => lr,
-      G: () => vr,
-      K: () => Kr,
-      L: () => Zr,
-      N: () => wr,
-      c: () => kr,
-      d: () => Sr,
-      g: () => Rr,
-      j: () => pr,
-      k: () => ar,
-      l: () => br,
-      n: () => Nr,
-      o: () => yr,
-      q: () => sr,
-      t: () => qr,
-      w: () => er,
-      x: () => Cr,
-      z: () => Br
+  6148: (UU, oU, yU) => {
+    yU.d(oU, {
+      $: () => FU,
+      B: () => RU,
+      F: () => PU,
+      J: () => CU,
+      L: () => VU,
+      M: () => pU,
+      O: () => eU,
+      P: () => lU,
+      R: () => aU,
+      U: () => KU,
+      V: () => DU,
+      Z: () => wU,
+      c: () => MU,
+      g: () => ZU,
+      j: () => nU,
+      m: () => qU,
+      o: () => mU,
+      r: () => kU,
+      u: () => TU,
+      y: () => hU
     });
-    const pr = {
+    const qU = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1401,76 +1401,76 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      sr = "_vs2fs_location0";
+      RU = "_vs2fs_location0";
 
-    function Kr(rr) {
-      return rr.replace(`\nvec3 ${sr} = vec3(0);\n`, `\nout vec3 ${sr};\n`)
+    function DU(UU) {
+      return UU.replace(`\nvec3 ${RU} = vec3(0);\n`, `\nout vec3 ${RU};\n`)
     }
-    const Cr = 0,
-      br = 4,
-      kr = 6,
-      Sr = [0, 1, 2, 0, 2, 3],
-      Rr = 2048,
-      Nr = 4,
-      yr = 256,
-      qr = 64,
-      Br = 268435456,
-      ar = 65536,
-      er = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const VU = 0,
+      kU = 4,
+      MU = 6,
+      ZU = [0, 1, 2, 0, 2, 3],
+      nU = 2048,
+      TU = 4,
+      hU = 256,
+      PU = 64,
+      pU = 268435456,
+      mU = 65536,
+      CU = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function Zr(rr) {
-      return null === rr.name ? `#${rr.id}` : `#${rr.id} ${rr.name}`
+    function wU(UU) {
+      return null === UU.name ? `#${UU.id}` : `#${UU.id} ${UU.name}`
     }
-    const vr = [],
-      wr = new WeakMap,
-      xr = new WeakMap,
-      jr = {
+    const KU = [],
+      FU = new WeakMap,
+      eU = new WeakMap,
+      lU = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let gr = 1;
-    const cr = new WeakMap;
+    let sU = 1;
+    const rU = new WeakMap;
 
-    function lr(rr) {
-      if (null === rr) return 0;
-      let Lr = cr.get(rr);
-      return void 0 === Lr && (Lr = gr++, cr.set(rr, Lr)), Lr
+    function aU(UU) {
+      if (null === UU) return 0;
+      let oU = rU.get(UU);
+      return void 0 === oU && (oU = sU++, rU.set(UU, oU)), oU
     }
   },
-  5937: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => sr,
-      g: () => Kr,
-      j: () => Cr,
-      l: () => br
+  6156: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU,
+      e: () => DU,
+      i: () => VU,
+      l: () => kU
     });
-    var pr = tr(5943);
-    const sr = 20,
-      Kr = 24,
-      Cr = Reflect.apply;
+    var qU = yU(6163);
+    const RU = 20,
+      DU = 24,
+      VU = Reflect.apply;
 
-    function br(rr, Lr, tr) {
-      if (!rr) return;
-      const sr = rr[Lr];
-      if ("function" === typeof sr) {
-        const Kr = tr(sr);
-        rr[Lr] = Kr, (0, pr.z)(Kr, sr)
+    function kU(UU, oU, yU) {
+      if (!UU) return;
+      const RU = UU[oU];
+      if ("function" === typeof RU) {
+        const DU = yU(RU);
+        UU[oU] = DU, (0, qU.A)(DU, RU)
       }
     }
   },
-  5945: (rr, Lr, tr) => {
-    function pr(rr) {
-      if (null === rr) return "backend: none picked (no renderer build)";
-      const Lr = rr.adapter ? `${rr.adapter.vendor}/${rr.adapter.architecture}` : "none";
-      return `backend ${rr.backend}: reason ${rr.reason}, source ${rr.source}, adapter ${Lr}`
+  6169: (UU, oU, yU) => {
+    function qU(UU) {
+      if (null === UU) return "backend: none picked (no renderer build)";
+      const oU = UU.adapter ? `${UU.adapter.vendor}/${UU.adapter.architecture}` : "none";
+      return `backend ${UU.backend}: reason ${UU.reason}, source ${UU.source}, adapter ${oU}`
     }
-    tr.d(Lr, {
-      e: () => pr
+    yU.d(oU, {
+      d: () => qU
     })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

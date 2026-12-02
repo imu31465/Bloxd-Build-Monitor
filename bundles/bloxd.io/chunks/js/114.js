@@ -1,518 +1,991 @@
 export const id = 114;
 export const ids = [114];
 export const modules = {
-  52908: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      DOCS_AGENT_PART_CHARS: () => WL.e,
-      DOCS_LLMS_FULL_TXT_PATH: () => WL.i,
-      DOCS_LLMS_TXT_PATH: () => WL.l,
-      DOCS_LLMS_TXT_URL: () => WL.m,
-      ROOT_LLMS_TXT_PATH: () => WL.n,
-      allGamemodeSettings: () => pr.b,
-      arcadeModeStaticConfig: () => ar.b,
-      arenaStaticConfig: () => KL,
-      backroomsStaticConfig: () => sL.c,
-      battleBoxStaticConfig: () => SL,
-      bedwarsStaticConfig: () => Yr.c,
-      bloxdAggregatorConfig: () => br.e,
-      bloxdPreprodAggregatorConfig: () => kr.b,
-      bloxdStagingAggregatorConfig: () => Sr.b,
-      bridgeBattleStaticConfig: () => Or.c,
-      captureTheFlagStaticConfig: () => BL,
-      classicStaticConfig: () => nr.d,
-      clutchStaticConfig: () => Gr.d,
-      conquerorStaticConfig: () => qL,
-      containmentBreachStaticConfig: () => LL.b,
-      cookingStaticConfig: () => Ir.c,
-      coolMathGamesAggregatorConfig: () => Rr.b,
-      coreDefendersStaticConfig: () => rL.c,
-      crazyGamesNinetyNineNightsBundle: () => Nr.b,
-      ctfStaticConfig: () => yL,
-      customGameSettings: () => pr.f,
-      customGamesListingHeading: () => TL.c,
-      customGamesListingPath: () => TL.d,
-      defusalStaticConfig: () => NL,
-      docsPageHtmlPath: () => WL.o,
-      docsPageMarkdownPath: () => WL.p,
-      docsPagePartPath: () => WL.t,
-      docsPageTitles: () => uL.e,
-      docsSitePageMarkdownPath: () => WL.w,
-      dodgeBowStaticConfig: () => kL,
-      doodleStaticConfig: () => Hr.e,
-      dressUpStaticConfig: () => Qr.e,
-      eatToGrowStaticConfig: () => pL.b,
-      escapeHtml: () => uL.i,
-      eviltowerStaticConfig: () => vr.b,
-      exampleStaticConfig: () => er.e,
-      extractionStaticConfig: () => Xr.c,
-      firstPartyStudioGames: () => Kr.b,
-      fishingStaticConfig: () => Br.e,
-      gameImageVariantHeights: () => lL.e,
-      gameImageVariantsEncoding: () => cL.d,
-      getAllAggregatorGameNames: () => Cr.e,
-      getConfiguredGameImagePaths: () => fL.b,
-      getCustomGameFromPath: () => uL.k,
-      getCustomGameListingPage: () => TL.f,
-      getCustomGamePagePath: () => uL.n,
-      getCustomGamePageRedirectPath: () => uL.o,
-      getCustomGameSchematicIdFromPath: () => uL.s,
-      getCustomGameThumbnailCandidates: () => xL.d,
-      getCustomGameThumbnailUrls: () => xL.e,
-      getCustomGameUrlIdFromPath: () => uL.u,
-      getFirstPartyStudioGameName: () => Kr.e,
-      getGameCanonicalUrl: () => uL.v,
-      getGameImageBlurhash: () => jL.b,
-      getGameImagePath: () => fL.f,
-      getGameImageVariantPath: () => lL.j,
-      getGameImageVariantSource: () => gL.c,
-      getGameImageVariants: () => gL.d,
-      getGamePage: () => uL.C,
-      getGamePageContentHeadings: () => HL.f,
-      getGamePagePath: () => uL.x,
-      getGamePageRedirectPath: () => uL.B,
-      getGameSeoMetadata: () => uL.E,
-      getGameTileImagePaths: () => gL.h,
-      getIndexedCustomGameListingPaths: () => TL.g,
-      getIndexedGamePages: () => uL.H,
-      getJsonLdScriptText: () => uL.L,
-      getPathGamePageContentGame: () => uL.P,
-      getPathSeoMetadata: () => uL.R,
-      getPlayableGame: () => sr.d,
-      getPlayerSeoMetadata: () => uL.T,
-      getSeoMetaTagAttributes: () => uL.X,
-      getShaderPackPolicy: () => pr.h,
-      getShaderPackSeoMetadata: () => uL.Z,
-      getStaticGameConfig: () => pr.i,
-      getStaticPageSeoMetadata: () => uL.ab,
-      getUndescribedPageSeoMetadata: () => uL.bb,
-      goalRushStaticConfig: () => zr.e,
-      goldrushStaticConfig: () => CL,
-      greenvilleStaticConfig: () => Er.d,
-      heroesvbrainrotsStaticConfig: () => Ur.b,
-      hideseekStaticConfig: () => ir.e,
-      infectionStaticConfig: () => Dr.d,
-      isGameIndexed: () => uL.db,
-      knockoutStaticConfig: () => mr.d,
-      lastStandStaticConfig: () => Pr.d,
-      loadGamePageContent: () => HL.i,
-      luckyBattlegroundsStaticConfig: () => ur.d,
-      luckyTowersStaticConfig: () => fr.d,
-      murderMysteryStaticConfig: () => Fr.c,
-      naturalDisasterStaticConfig: () => Jr.e,
-      ninetyNineNightsStaticConfig: () => Wr.d,
-      normaliseFirstPartyGameNames: () => Kr.h,
-      oneBlockStaticConfig: () => wr.c,
-      paintballStaticConfig: () => Tr.c,
-      parkourStaticConfig: () => yr.b,
-      petSimulatorStaticConfig: () => RL,
-      piratesStaticConfig: () => cr.e,
-      plotsStaticConfig: () => gr.b,
-      prisonStaticConfig: () => wL,
-      pvpCivStaticConfig: () => tL.c,
-      racingStaticConfig: () => vL,
-      rankedStaticConfig: () => Ar.c,
-      readDocsPageMarkdownPath: () => WL.y,
-      renderGamePageContentHtml: () => DL,
-      renderSeoMetaTags: () => uL.gb,
-      rocketParkourStaticConfig: () => or.d,
-      rocketSpleefStaticConfig: () => lr.c,
-      seoSiteOrigin: () => JL.b,
-      shootingStaticConfig: () => qr.c,
-      simonSaysStaticConfig: () => hr.e,
-      skyIslandsStaticConfig: () => Vr.b,
-      skyblockStaticConfig: () => xr.d,
-      skywarsStaticConfig: () => jr.e,
-      snowballFortsStaticConfig: () => Mr.c,
-      survivalRoyaleStaticConfig: () => aL,
-      testGymStaticConfig: () => Zr.d,
-      thePitStaticConfig: () => ZL,
-      tsunamiStaticConfig: () => dr.d,
-      uchStaticConfig: () => eL,
-      wallsStaticConfig: () => bL
+  6298: (UU, oU, yU) => {
+    yU.d(oU, {
+      $: () => nU,
+      C: () => rU,
+      Cb: () => uU,
+      Eb: () => SU,
+      F: () => VU,
+      Fb: () => IU,
+      G: () => kU,
+      Hb: () => zU,
+      K: () => qU,
+      Lb: () => gU,
+      Mb: () => vU,
+      O: () => DU,
+      Qb: () => wU,
+      R: () => lU,
+      Rb: () => QU,
+      T: () => fU,
+      U: () => hU,
+      Ub: () => YU,
+      X: () => PU,
+      Xb: () => tU,
+      Yb: () => dU,
+      _: () => TU,
+      _b: () => LU,
+      bb: () => MU,
+      cc: () => BU,
+      e: () => FU,
+      eb: () => sU,
+      f: () => KU,
+      fc: () => jU,
+      hb: () => ZU,
+      hc: () => JU,
+      i: () => cU,
+      ib: () => CU,
+      jb: () => mU,
+      k: () => eU,
+      lc: () => GU,
+      mb: () => AU,
+      nc: () => XU,
+      o: () => WU,
+      pb: () => bU,
+      pc: () => RU,
+      q: () => pU,
+      qc: () => iU,
+      s: () => OU,
+      tb: () => xU,
+      w: () => EU,
+      xb: () => HU,
+      z: () => aU,
+      zb: () => NU
     });
-    var pr = tr(906),
-      sr = tr(38698),
-      Kr = tr(1187),
-      Cr = tr(1207),
-      br = tr(1178),
-      kr = tr(1166),
-      Sr = tr(1173),
-      Rr = tr(1164),
-      Nr = tr(1161),
-      yr = tr(908),
-      qr = tr(936),
-      Br = tr(912),
-      ar = tr(916),
-      er = tr(923),
-      Zr = tr(931),
-      vr = tr(944),
-      wr = tr(948),
-      xr = tr(956),
-      jr = tr(964),
-      gr = tr(973),
-      cr = tr(980),
-      lr = tr(988),
-      fr = tr(997),
-      ur = tr(1005),
-      Hr = tr(1012),
-      Er = tr(1020),
-      Yr = tr(1027),
-      Fr = tr(1033),
-      ir = tr(1038),
-      nr = tr(1042),
-      Dr = tr(1050),
-      Tr = tr(1054),
-      Jr = tr(1060),
-      Wr = tr(1069),
-      Pr = tr(1071),
-      or = tr(1076),
-      Or = tr(1081),
-      Ar = tr(1083),
-      dr = tr(1088),
-      Ir = tr(1092),
-      Xr = tr(1099),
-      Mr = tr(1102),
-      hr = tr(1105),
-      mr = tr(1111),
-      Gr = tr(1118),
-      Qr = tr(1124),
-      Vr = tr(1131),
-      zr = tr(1134),
-      Ur = tr(1138),
-      rL = tr(1142),
-      LL = tr(1149),
-      tL = tr(1151),
-      pL = tr(1153),
-      sL = tr(1158);
-    const KL = {
-        type: "Arena",
-        title: "Battle Arena",
-        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
-        smallPicture: "battle_arena",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+    const qU = 32,
+      RU = 33.333333333333336,
+      DU = {
+        AbiVersion: 0,
+        Status: 1,
+        LastError: 2,
+        ErrorCount: 3,
+        FrameIndex: 4,
+        TicksRun: 5,
+        TicksDropped: 6,
+        Alpha: 7,
+        NetOutPtr: 8,
+        NetOutLen: 9,
+        WorkerOutPtr: 10,
+        WorkerOutLen: 11,
+        EventsPtr: 12,
+        EventsLen: 13,
+        ScenePtr: 14,
+        SceneLen: 15,
+        TickIndex: 16,
+        LastErrorDetail: 17,
+        RenderPending: 18,
+        GpuSampled: 19,
+        GpuTimed: 20,
+        GpuFrameUs: 21,
+        TickUs: 22,
+        RenderUs: 23,
+        FirstView: 24,
+        ChunksCancelled: 25,
+        PingSent: 26,
+        NetInKept: 27,
+        FrameDraw: 28,
+        Pacing: 29,
+        PacingLagUs: 30,
+        LoadSteps: 31
       },
-      CL = {
-        type: "Arena",
-        title: "Goldrush",
-        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
-        smallPicture: "goldrushThumbnail",
-        largePicture: "goldrushThumbnailLarge",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      VU = {
+        NotYet: 0,
+        Drawn: 1,
+        Backstop: 2,
+        HeldBackstop: 3
       },
-      bL = {
-        type: "Arena",
-        title: "Walls",
-        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
-        smallPicture: "wallsThumbnail2",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      kU = {
+        NotDrawn: 0,
+        Drawn: 1,
+        Paced: 2
       },
-      kL = {
-        type: "Arena",
-        title: "Dodge Bow",
-        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
-        smallPicture: "image-c",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
-          measurementId: "G-KYV287K7XD"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      MU = {
+        Refused: 0,
+        Drawn: 1,
+        Paced: 2,
+        NotDrawn: 3
       },
-      SL = {
-        type: "Arena",
-        title: "BattleBox",
-        description: "Battle other teams in rounds!",
-        largePicture: "bloxd_battlebox_thumbnail_large",
-        smallPicture: "bloxd_battlebox_thumbnail_small",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        countdownInformation: {
-          type: "releaseCountdown",
-          previewText: "general:comingSoon",
-          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
-          countdownToTime: new Date("2025-08-18T13:30:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: ""
+      ZU = {
+        AheadMask: 15,
+        Defaulted: 128,
+        LagsShift: 8,
+        CountMask: 4095
       },
-      RL = {
-        type: "Simulator",
-        title: "game:petSim",
-        description: "game:petSimDescription",
-        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
-        largePicture: "bloxd_pet_sim_thumbnail_large_1",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      nU = {
+        TerrainDrawn: 1,
+        ChunkRequested: 2,
+        ChunkStored: 4,
+        MeshLanded: 8,
+        PlayerChunk: 16
       },
-      NL = {
-        type: "Shooting",
-        title: "Defusal",
-        description: "Defuse or detonate the spike!",
-        smallPicture: "thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      TU = {
+        PlayerBound: 32,
+        JoinPreload: 64
       },
-      yL = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Classic 'Capture the Flag' with kits.",
-        smallPicture: "ctf",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
+      hU = 14,
+      PU = {
+        ChunksReceived: 0,
+        ChunksStored: 1,
+        JobsSent: 2,
+        JobsDone: 3,
+        JobsInFlight: 4,
+        WorkersLive: 5,
+        WorkersRetired: 6,
+        ViewQueuedPrograms: 7,
+        FirstViewLinkMs: 8,
+        FirstViewTerrainMs: 9,
+        FirstViewHeldMs: 10,
+        FirstViewOtherMs: 11,
+        FirstViewGaps: 12,
+        FirstViewGapMs: 13
       },
-      qL = {
-        type: "Arena",
-        title: "Conqueror",
-        description: "Make tactical choices to conquer your enemies!",
-        smallPicture: "duos_combined_pic",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
-          measurementId: "G-SCYFMGGGEW"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      pU = {
+        Look: 0,
+        Remesh: 1,
+        CameraSet: 2
       },
-      BL = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Capture the flag to win! It's that simple!",
-        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
-        largePicture: "bloxd_capture_the_flag_thumbnail_large",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
+      mU = 8,
+      CU = 1,
+      wU = {
+        Edit: 0,
+        Sent: 1,
+        Done: 2,
+        Failed: 3,
+        Shown: 4,
+        Replaced: 5,
+        Emptied: 6
       },
-      aL = {
-        type: "Survival",
-        title: "Survival Royale",
-        description: "Fortnite but way better ofc ;)",
-        smallPicture: "survivalRoyale",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      KU = 6,
+      FU = 1,
+      eU = {
+        SetCamDir: 0,
+        Forced: 1,
+        ScriptedTake: 2,
+        ScriptedPose: 3,
+        ScriptedRelease: 4
       },
-      eL = {
-        type: "Parkour",
-        title: "Parkour Builder",
-        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
-        smallPicture: "uchThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        visibleBetweenDates: {
-          startDate: new Date("2025-10-24T14:00:00Z"),
-          endDate: new Date("2025-10-25T14:00:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      lU = {
+        KeyDown: 1,
+        KeyUp: 2,
+        MouseMove: 3,
+        MouseDown: 4,
+        MouseUp: 5,
+        Wheel: 6,
+        TouchStart: 7,
+        TouchMove: 8,
+        TouchEnd: 9,
+        TouchCancel: 10,
+        PointerLock: 11,
+        Resize: 12,
+        Focus: 13,
+        Blur: 14,
+        UiPrefs: 15,
+        Binding: 16,
+        UiCapture: 17,
+        Sensitivity: 18,
+        Joystick: 19,
+        TouchButton: 20,
+        TouchZone: 21,
+        Options: 22,
+        AntiCheat: 23,
+        PadAction: 24,
+        PadLook: 25,
+        EnvPrefs: 32
       },
-      ZL = {
-        type: "Arena",
-        title: "The Pit",
-        description: "Jump in the pit, beat everyone else!",
-        smallPicture: "thePitThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      sU = {
+        Frame: 1,
+        Open: 2,
+        Close: 3
       },
-      vL = {
-        type: "Racing",
-        title: "Rush Racing",
-        description: "Compete against other players in a fast-paced racing game!",
-        smallPicture: "racing_thumbnail_compressed",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
+      rU = {
+        RawMessage: 1,
+        CoreErrors: 2,
+        LocalHurt: 16,
+        AttackHit: 17,
+        HealthChanged: 18,
+        LocalPlayerBound: 19,
+        ConnectionState: 20,
+        ReconnectGrace: 5,
+        GameCalls: 96,
+        JoinPreloadEnded: 6,
+        LocalTeleported: 21,
+        PhysicsType: 22,
+        VehicleEffect: 23,
+        InputAction: 24,
+        ZoomChanged: 25,
+        ZoomDisabled: 26,
+        SendRefused: 27,
+        KeepAliveDue: 28,
+        GameCamera: 29,
+        BhopDisabled: 30,
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        EnvLighting: 54,
+        SkyImages: 64,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62,
+        Images: 128,
+        ModelRequests: 129,
+        ModelTaken: 130,
+        RenderReload: 3,
+        TerrainTexturesWanted: 4
       },
-      wL = {
-        title: "Prison",
-        type: "Roleplay",
-        description: "Survive in maximum security prison!",
-        smallPicture: "prison_thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
-          measurementId: "G-3NHZG8TJSS"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      };
-    var xL = tr(1799),
-      jL = tr(1805),
-      gL = tr(5108),
-      cL = tr(5120),
-      lL = tr(1802),
-      fL = tr(5114),
-      uL = tr(1764),
-      HL = tr(1817);
-
-    function EL(rr, Lr, tr) {
-      return `<${rr}><h2>${(0,uL.i)(Lr)}</h2>${tr}</${rr}>`
-    }
-
-    function YL(rr) {
-      return rr.map((rr => `<p>${(0,uL.i)(rr)}</p>`)).join("")
-    }
-
-    function FL(rr) {
-      return `<ul>${rr.map((rr=>`<li>${rr}</li>`)).join("")}</ul>`
-    }
-
-    function iL(rr) {
-      return FL(rr.map(uL.i))
-    }
-
-    function nL(rr, Lr) {
-      return FL(rr.similarGames.map((rr => {
-        var tr, sr;
-        const Kr = null !== (tr = null === (sr = HL.d[rr]) || void 0 === sr ? void 0 : sr.name) && void 0 !== tr ? tr : Lr(pr.b[rr].title);
-        return `<a href="${(0,uL.i)((0,uL.x)(rr))}">${(0,uL.i)(Kr)}</a>`
-      })))
-    }
-    async function DL(rr, Lr) {
-      const tr = (0, uL.C)(rr);
-      if (!tr) return null;
-      const pr = await (0, HL.i)(tr),
-        sr = (0, HL.f)(pr),
-        Kr = pr.faq.map((rr => {
-          let {
-            question: Lr,
-            answer: tr
-          } = rr;
-          return `<h3>${(0,uL.i)(Lr)}</h3><p>${(0,uL.i)(tr)}</p>`
-        })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,uL.i)(pr.name)}</h1><p>${(0,uL.i)(pr.description)}</p></header>`,EL("section",sr.whatIs,YL(pr.whatIs)),EL("section",sr.howToPlay,YL(pr.howToPlay)),EL("section",sr.features,iL(pr.features)),EL("aside",sr.tips,iL(pr.tips)),EL("section",sr.faq,Kr),EL("nav",sr.similarGames,nL(pr,Lr))].join("")}</article></main>`
-    }
-    var TL = tr(1813),
-      JL = tr(1807),
-      WL = tr(6098)
+      aU = {
+        EntityInfo: 1,
+        EntityTable: 2,
+        CoreErrors: 4,
+        Other: 8,
+        NetSession: 16,
+        ItemsUi: 32,
+        PlayerHud: 64,
+        GameCalls: 128
+      },
+      OU = 4,
+      JU = 4,
+      GU = 65535,
+      YU = {
+        Open: 1,
+        TooLarge: 2,
+        NothingStaged: 3,
+        NotPlayback: 4,
+        NotOpen: 5,
+        BadValue: 6,
+        Crop: 7,
+        NotLive: 8,
+        ModuleLoad: 9,
+        ModuleTrap: 10,
+        Port: 11
+      },
+      QU = {
+        Busy: 0,
+        Range: 1,
+        OtherBody: 2,
+        TooLarge: 3,
+        Corrupt: 4,
+        Ended: 5
+      },
+      AU = 88,
+      HU = 0,
+      bU = 24,
+      xU = 48,
+      NU = 80,
+      zU = {
+        FilePartDone: 526,
+        FileDone: 527,
+        Control: 528,
+        Prefs: 529,
+        Option: 530,
+        FlyingText: 531,
+        PlayerKilled: 532,
+        Killfeed: 533,
+        Session: 534
+      },
+      vU = {
+        ToggleRecording: 0,
+        SaveClip: 1,
+        ViewerOpened: 2,
+        ViewerClosed: 3
+      },
+      tU = {
+        Clip: 0,
+        Recording: 1,
+        Edited: 2
+      },
+      gU = {
+        RecordingStarted: 0,
+        RecordingStopped: 1,
+        RecordingDiscarded: 2,
+        ClipSaved: 3,
+        ClipEmpty: 4,
+        ClippingNotOn: 5,
+        Disallowed: 6,
+        ClippingOn: 7,
+        ClippingOff: 8,
+        LimitReached: 9,
+        ClipSettingsChanged: 10,
+        SaveBusy: 11,
+        CloseViewerFirst: 12,
+        FileDiscarded: 13,
+        SaveFailed: 14,
+        RecordingTurnedOff: 15
+      },
+      LU = {
+        Cleared: 0,
+        Text: 1,
+        Int: 2,
+        Double: 3
+      },
+      IU = 65535,
+      BU = {
+        FlyingText: 1,
+        PlayerKilled: 2,
+        Killfeed: 3
+      },
+      jU = {
+        None: 0,
+        Paused: 1,
+        Playing: 2,
+        Cropping: 3,
+        Loading: 4
+      },
+      SU = 2,
+      dU = {
+        UiText: 0,
+        Environment: 6,
+        Hud: 12,
+        Count: 19
+      },
+      uU = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      XU = {
+        SkyTable: 600,
+        SkyImagesReady: 601,
+        SkyTableHeaderBytes: 8,
+        SkyTableEntryBytes: 92,
+        SkyImagesReadyBytes: 32,
+        KindNone: 0,
+        KindCustom: 1,
+        KindEarth: 2,
+        AddedId: 65534,
+        MaxAdded: 32,
+        CubeFaces: 6,
+        Failed: 0
+      },
+      EU = {
+        Bytes: 88,
+        Inclination: 0,
+        Turbidity: 1,
+        Luminance: 2,
+        Rayleigh: 3,
+        MieCoefficient: 4,
+        MieDirectionalG: 5,
+        Distance: 6,
+        Azimuth: 7,
+        Params: 8,
+        SunPosition: 256,
+        CameraOffsetX: 512,
+        CameraOffsetY: 1024,
+        CameraOffsetZ: 2048,
+        Up: 4096,
+        VertexTint: 8192,
+        UseSunPosition: 16384,
+        Dithering: 32768,
+        InfiniteDistance: 65536,
+        SunPositionAt: 32,
+        CameraOffsetAt: 44,
+        UpAt: 56,
+        VertexTintAt: 68,
+        PresentAt: 80,
+        FlagsAt: 84
+      },
+      WU = {
+        None: 0,
+        InputOverCapacity: 1,
+        InputTruncated: 2,
+        InputUnknownKind: 3,
+        InputNonFinite: 4,
+        NetOverCapacity: 16,
+        NetTruncated: 17,
+        NetOversize: 18,
+        NetBadKind: 19,
+        NetConnUnknown: 20,
+        NetConnBackwards: 21,
+        WorkerOverCapacity: 32,
+        WorkerTruncated: 33,
+        WorkerUnknownKind: 34,
+        TimeNonFinite: 48,
+        TimeBackwards: 49,
+        GameCallThrew: 50,
+        ResumeUnconsumed: 51,
+        CallLogMismatch: 52,
+        TerrainTextureRefused: 53,
+        TerrainTextureMissing: 54,
+        ShaderPackRefused: 55,
+        ReserveTooLarge: 64,
+        ReserveFailed: 65,
+        GrowFailed: 66,
+        EventOversize: 80,
+        OutputFull: 81,
+        StateCorrupt: 128,
+        OriginRefused: 129,
+        CoreBusy: 138,
+        WorldWorldgenRefused: 88,
+        WorldWorldgenResultMalformed: 89,
+        WorldBlockDataInvalid: 90,
+        WorldNetDecode: 96,
+        WorldChunkId: 97,
+        WorldChunkVoxels: 98,
+        WorldChunkLight: 99,
+        WorldSendFailed: 100,
+        WorldEditInvalid: 101,
+        WorldPlayerInvalid: 102,
+        WorldNoVoxels: 103,
+        WorldStoreCorrupt: 224,
+        WorldWorldgenTrapped: 226,
+        WorldRegistryInvalid: 227,
+        WorldStreamStartInvalid: 228,
+        PresentationRigRefused: 160,
+        PresentationSceneRefused: 161,
+        PresentationModelMissing: 162,
+        PresentationAnimDecode: 163,
+        PresentationSettingDecode: 164,
+        PresentationParticleDecode: 165,
+        PresentationNodeUnknown: 166,
+        PresentationStateFull: 167,
+        PresentationBindingUnfit: 168,
+        PresentationClipUnplayable: 169,
+        PresentationObjectOpsDropped: 170,
+        PresentationImageFailed: 171,
+        PresentationDracoFailure: 144,
+        NetNotGameRoom: 184,
+        NetEnvelope: 185,
+        NetMessageDecode: 186,
+        NetNoHandshake: 187,
+        NetRejoin: 188,
+        NetHandshake: 189,
+        NetSchemaDesync: 136,
+        ReplicationUnknownType: 192,
+        ReplicationBadId: 193,
+        ReplicationFull: 194,
+        ReplicationNamesFull: 195,
+        ReplicationRosterFull: 196,
+        ReplicationEffectsFull: 197,
+        ReplicationNoDecoder: 198,
+        ReplicationResetFailed: 137,
+        OptionsMalformed: 56,
+        OptionsRecordBad: 57,
+        ItemsDeadlinesFull: 73,
+        ItemsThrowablesFull: 75,
+        ItemsSendLatchFull: 76,
+        ItemsBadSlotJson: 77,
+        ItemsUnknownItem: 78,
+        ItemsMessageDecode: 79,
+        ItemsRecipeBad: 82,
+        ItemsSendFailed: 83,
+        ItemsMarkerLost: 84,
+        ItemsCallStackFull: 85,
+        ItemsUiDropsFull: 272,
+        ItemsReplayRefused: 273,
+        ApiCmdUnknownKind: 67,
+        ApiCmdBadLength: 68,
+        ApiCmdTruncated: 69,
+        ApiQueryBadArgs: 70,
+        ApiScratchTooLarge: 71,
+        AudioUnknownSound: 86,
+        JobsRefused: 104,
+        JobsResultMalformed: 105,
+        JobsUnknownJob: 106,
+        JobsWorkerIndexInvalid: 107,
+        JobsWorkerOutFull: 108,
+        JobsTablesRefused: 109,
+        JobsVisInputRefused: 110,
+        JobsKeyInvalid: 111,
+        JobsTrapped: 288,
+        JobsTrapGaveUp: 289,
+        JobsTablesRetired: 290,
+        JobsHeapGaveUp: 291,
+        JobsTablesTrapped: 232,
+        JobsWorkerTablesRefused: 233,
+        EffectsUnknownPreset: 256,
+        EffectsParticleCmdBad: 257,
+        EffectsParticleKeysFull: 258,
+        EffectsUnknownAnchor: 259,
+        EffectsGrowingFull: 260,
+        EffectsMessageDecode: 261,
+        EnvUnknownSky: 264,
+        EnvSkyTableBad: 265,
+        EnvSkyRowsRefused: 266,
+        EnvSkyReleasesLost: 267,
+        EnvOverlayRowsRefused: 268,
+        SendsSendRefused: 58,
+        SendsSendMalformed: 59,
+        SendsSendQueueFull: 60,
+        SendsAntiCheatRecordBad: 61,
+        SendsSendFailed: 62,
+        RenderDeviceLost: 176,
+        RenderSceneRowNotDrawn: 177,
+        RenderChunkMeshNotDrawn: 178,
+        RenderShaderPackNotRun: 179,
+        RenderInternal: 180,
+        RenderCaveCullingOff: 181,
+        RenderGlErrorAfterRestore: 182,
+        RenderSerialLinks: 183,
+        RenderOutOfMemory: 200,
+        RenderValidation: 201,
+        RenderSurfaceUnusable: 202,
+        RenderPipelineFailed: 203,
+        RenderStateCorrupt: 204,
+        RenderDeviceUnrecoverable: 205,
+        PlayerMessageDecode: 112,
+        PlayerMovementFailed: 113,
+        PlayerPhysicsFailed: 114,
+        PlayerConfirmQueueFull: 115,
+        PlayerSendFailed: 116,
+        PlayerBadPhysicsState: 117,
+        PlayerBadOverride: 118,
+        PlayerNonFinitePosition: 119,
+        PlayerEventsFull: 120,
+        PlayerMultiplierSetDropped: 121,
+        CameraNonFinite: 126,
+        CameraCmdBad: 127,
+        CameraScriptedPoseRefused: 296,
+        InputBadKey: 122,
+        InputBadAction: 123,
+        InputBadTouch: 124,
+        InputEdgesFull: 125,
+        ReplayDrops: 87,
+        ReplayRecorderDrops: 304
+      },
+      cU = 8,
+      iU = {
+        GameCodeMessage: 4,
+        NewOtherEntitySettings: 23,
+        NewClientOptions: 37,
+        Chat: 64,
+        ChatRemoved: 108,
+        UiRequestPopup: 8,
+        TaskProgress: 9,
+        CustomKillfeed: 15,
+        TopRightHelper: 24,
+        NewUiRequest: 51,
+        PlayerKilled: 61,
+        OverShopInfo: 43,
+        ShowShopTutorial: 76,
+        SetCookie: 0,
+        LeaveValues: 85,
+        CustomAnalyticsEvent: 31,
+        ProgressionEvent: 19,
+        ResourceEvent: 22,
+        LeaderboardResponse: 30,
+        ResumeComplete: 105,
+        ProgressBarUpdate: 33,
+        RemoveMiddleScreenBar: 90,
+        WorldVariation: 5,
+        EditItemCraftingRecipes: 78
+      },
+      fU = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  6098: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => sr,
-      i: () => kr,
-      l: () => Kr,
-      m: () => Cr,
-      n: () => br,
-      o: () => er,
-      p: () => Rr,
-      t: () => Nr,
-      w: () => ar,
-      y: () => qr
+  6296: (UU, oU, yU) => {
+    yU.d(oU, {
+      $b: () => AU,
+      $c: () => qU.Mb,
+      Ab: () => SU,
+      Ae: () => Ko,
+      Bc: () => qU.mb,
+      Cd: () => qU.lc,
+      Ce: () => pU,
+      D: () => bU,
+      Eb: () => oo,
+      F: () => mo,
+      Fb: () => cU,
+      Fc: () => qU.pb,
+      Gd: () => qU.pc,
+      H: () => iU,
+      Hb: () => qU.U,
+      Hc: () => qU.tb,
+      Hd: () => DU,
+      Id: () => wU,
+      K: () => qU.o,
+      Kc: () => qU.xb,
+      Lb: () => yo,
+      Mc: () => qU.zb,
+      Md: () => no,
+      O: () => ZU,
+      Ob: () => Ro,
+      Pd: () => LU,
+      Qc: () => qU.Fb,
+      Qd: () => BU,
+      S: () => qU.q,
+      Sb: () => qU.X,
+      Sc: () => Co,
+      Sd: () => gU,
+      T: () => Uo,
+      Tc: () => ho,
+      Ub: () => qU.bb,
+      Uc: () => Vo,
+      Ud: () => dU,
+      V: () => qU.s,
+      Vc: () => qU.Hb,
+      Xb: () => RU.e,
+      Y: () => WU,
+      Yc: () => qU.Lb,
+      Zb: () => OU,
+      _b: () => tU,
+      _d: () => jU,
+      ab: () => qU.C,
+      bc: () => YU,
+      be: () => XU,
+      c: () => qo,
+      d: () => CU,
+      db: () => qU.F,
+      dc: () => qU.eb,
+      dd: () => fU,
+      ee: () => uU,
+      f: () => mU,
+      fe: () => Zo,
+      gb: () => qU.G,
+      gc: () => HU,
+      gd: () => qU.Rb,
+      hb: () => TU,
+      hd: () => qU.Ub,
+      i: () => To,
+      jd: () => qU.Xb,
+      je: () => wo,
+      kb: () => FU,
+      kc: () => sU,
+      ke: () => lU,
+      m: () => JU,
+      mb: () => qU.K,
+      n: () => aU,
+      nd: () => qU._b,
+      ne: () => EU,
+      ob: () => qU.O,
+      oc: () => Mo,
+      od: () => qU.cc,
+      oe: () => zU,
+      pb: () => IU,
+      qb: () => ko,
+      qc: () => eU,
+      qd: () => qU.fc,
+      qe: () => NU,
+      r: () => qU.i,
+      sc: () => Po,
+      td: () => hU,
+      ub: () => nU,
+      uc: () => RU.j,
+      ue: () => xU,
+      v: () => po,
+      vc: () => KU,
+      ve: () => MU,
+      wb: () => qU.R,
+      wd: () => GU,
+      we: () => vU,
+      x: () => QU,
+      xc: () => Do,
+      yd: () => qU.hc,
+      z: () => VU
     });
-    var pr = tr(1807);
-    const sr = 24e3,
-      Kr = "/docs/llms.txt",
-      Cr = `${pr.b}${Kr}`,
-      br = "/llms.txt",
-      kr = "/docs/llms-full.txt";
+    var qU = yU(6298),
+      RU = yU(3725);
+    const DU = Math.round(1e3 / qU.pc),
+      VU = 4,
+      kU = 2;
 
-    function Sr(rr) {
-      return rr || "index"
+    function MU() {
+      return crypto.getRandomValues(new Uint32Array(kU))
+    }
+    const ZU = {
+        Ok: 0,
+        Errors: 1,
+        Fatal: 2
+      },
+      nU = 16,
+      TU = {
+        Draws: 1,
+        NetAll: 2,
+        StopForSends: 4
+      },
+      hU = 3,
+      PU = {
+        ShowFog: 1,
+        Lighting: 2,
+        ChunkFade: 4,
+        CellLight: 8,
+        CellLightUnlit: 16
+      };
+
+    function pU(UU) {
+      return (UU.nametagsHidden ? rU.NametagsHidden : 0) | (UU.crouchToggle ? rU.CrouchToggle : 0) | (UU.bhopDisabled ? rU.BhopDisabled : 0) | (UU.disableBobbing ? rU.DisableBobbing : 0) | (UU.hitFreezeOff ? rU.HitFreezeOff : 0) | (UU.hitFreezeFull ? rU.HitFreezeFull : 0) | (null !== UU.ezTowering ? rU.EzTowering : 0) | ("jump" === UU.ezTowering ? rU.EzTowerJump : 0) | (UU.ezBridging ? rU.EzBridging : 0) | (UU.showChunkBorders ? rU.ShowChunkBorders : 0) | (UU.touchWalk ? rU.TouchWalk : 0) | (UU.edgeGuard ? rU.EdgeGuard : 0) | (UU.edgeGuardLong ? rU.EdgeGuardLong : 0)
+    }
+    const mU = {
+        Flags: 0,
+        PhysicsVersion: 1,
+        InbuiltOverwritten: 2,
+        AltComplete: 3,
+        ProbeUsedProp: 4
+      },
+      CU = {
+        Ready: 1,
+        SendFnReplaced: 2,
+        Butto: 4,
+        IdentityChanged: 32,
+        CheckFuncHit: 128,
+        OriginStackHit: 256
+      },
+      wU = {
+        None: 0,
+        Untrusted: 2,
+        FewProperties: 3,
+        CheckFunc: 4,
+        NotEvent: 5,
+        En: 6,
+        Fr: 7
+      },
+      KU = {
+        StackCheck: 0,
+        ConfirmMesh: 1,
+        IndexPassReplaced: 2,
+        ProductSubChanged: 3,
+        RenderStatus: 4,
+        Held: 6,
+        PlayerKilledSubs: 7
+      },
+      FU = 5,
+      eU = 4294967295;
+
+    function lU(UU) {
+      const oU = {
+        off: 0,
+        lit: PU.CellLight,
+        all: PU.CellLight | PU.CellLightUnlit
+      } [UU.cellLight];
+      return (UU.showFog ? PU.ShowFog : 0) | (UU.lighting ? PU.Lighting : 0) | (UU.chunkFade ? PU.ChunkFade : 0) | oU
+    }
+    const sU = {
+        ResetFirst: 1,
+        AdStart: 2,
+        PreventMovement: 4,
+        AdEnd: 8,
+        PayloadMaxBytes: 1 << 20
+      },
+      rU = {
+        NametagsHidden: 1,
+        CrouchToggle: 2,
+        BhopDisabled: 4,
+        DisableBobbing: 8,
+        EzTowering: 16,
+        EzBridging: 32,
+        ShowChunkBorders: 64,
+        TouchWalk: 128,
+        EdgeGuard: 256,
+        EdgeGuardLong: 512,
+        EzTowerJump: 1024,
+        HitFreezeOff: 2048,
+        HitFreezeFull: 4096,
+        All: 8191
+      },
+      aU = {
+        Release: 1,
+        KeepTouches: 2
+      },
+      OU = {
+        Point: 1,
+        Stamped: 2
+      },
+      JU = {
+        Add: 1,
+        Clear: 2
+      },
+      GU = 1,
+      YU = 8,
+      QU = 16777215,
+      AU = 4,
+      HU = {
+        Resume: 1
+      },
+      bU = {
+        Held: 1
+      };
+
+    function xU(UU, oU) {
+      return (UU | oU << 8) >>> 0
     }
 
-    function Rr(rr) {
-      return `/docs/${Sr(rr)}.md`
+    function NU(UU) {
+      return 255 & UU
     }
 
-    function Nr(rr, Lr) {
-      return `/docs/${Sr(rr)}/${Lr+1}.md`
+    function zU(UU) {
+      return UU >>> 8
     }
-    const yr = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-    function qr(rr) {
-      const Lr = yr.exec(rr);
-      return null === Lr ? null : {
-        name: Lr[1],
-        part: void 0 === Lr[2] ? null : Number(Lr[2])
+    function vU(UU) {
+      return UU + 3 & -4
+    }
+    const tU = 16777216,
+      gU = 20;
+    const LU = 8,
+      IU = 8,
+      BU = 16777216,
+      jU = {
+        JobResult: 1,
+        WorkerStarted: 2,
+        WorkerLost: 3,
+        WorldgenResult: 4,
+        WorldgenStarted: 5,
+        WorldgenLost: 6
+      },
+      SU = {
+        Ok: 0,
+        Refused: 1,
+        Trapped: 2,
+        NotHeld: 3,
+        HeapRefused: 4
+      },
+      dU = 16,
+      uU = {
+        Lost: 0,
+        Gone: 1
+      },
+      XU = {
+        Init: 1,
+        Mesh: 2,
+        WorldgenSeed: 3,
+        Generate: 4,
+        Retire: 5
+      };
+
+    function EU(UU) {
+      return UU === XU.WorldgenSeed || UU === XU.Generate
+    }
+    const WU = 4,
+      cU = 99,
+      iU = {
+        PAIRS_MAX: 16,
+        FIXED_WORDS: 2,
+        PAIR_WORDS: 2,
+        WORDS_MAX: 34
+      },
+      fU = {
+        BYTES: 12,
+        WEBGPU: 1,
+        GL: 2,
+        WEBGPU_LOSSES_MAX: 2,
+        LOST: 0,
+        PIPELINE_FAILED: 1,
+        RESTORE_LOST: 2
+      },
+      Uo = {
+        FRAMES: 65535,
+        RESTORE_UNHELD: 65536,
+        LINKS_RUNNING: 1 << 17,
+        LINKS_IN_FLIGHT_SHIFT: 18,
+        LINKS_IN_FLIGHT_MAX: 15,
+        OLDEST_LINK_SHIFT: 22,
+        OLDEST_LINK_MAX: 1023,
+        OLDEST_LINK_UNIT_MS: 100
+      },
+      oo = {
+        BYTES: 20,
+        CHUNKS: 0,
+        BYTES_HELD: 1,
+        ASKED: 2,
+        REPLACED: 3,
+        DROPPED: 4
+      },
+      yo = 12,
+      qo = 16,
+      Ro = 4,
+      Do = 12,
+      Vo = {
+        SessionBased: 1,
+        ReplayOffer: 2
+      },
+      ko = 4,
+      Mo = 8,
+      Zo = 8,
+      no = {
+        HEAD_BYTES: 28,
+        UPDATE: 1,
+        REMOVE: 2
+      },
+      To = {
+        Crit: 1,
+        HitSelf: 2
+      },
+      ho = {
+        BYTES: 16,
+        STRING_TYPE_BYTES: 24,
+        STRING_TYPE: 65535,
+        ERROR: 65534
+      },
+      Po = {
+        None: 0,
+        Bytes: 1,
+        Msgpack: 2,
+        MsgpackBin: 3
+      },
+      po = 12,
+      mo = {
+        Activated: 1,
+        Error: 2,
+        Left: 3,
+        Closed: 4,
+        Held: 5,
+        Resumed: 6,
+        ResumeRefused: 7
+      },
+      Co = 67108864;
+
+    function wo(UU) {
+      for (const [oU, yU] of Object.entries(qU.o))
+        if (yU === UU) return oU;
+      return `Unknown${UU}`
+    }
+
+    function Ko(UU) {
+      return {
+        status: UU[qU.O.Status],
+        lastError: UU[qU.O.LastError],
+        lastErrorDetail: UU[qU.O.LastErrorDetail],
+        errorCount: UU[qU.O.ErrorCount],
+        frameIndex: UU[qU.O.FrameIndex],
+        tickIndex: UU[qU.O.TickIndex],
+        renderPending: UU[qU.O.RenderPending],
+        firstView: UU[qU.O.FirstView],
+        chunksCancelled: UU[qU.O.ChunksCancelled]
       }
     }
-    const Br = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
-
-    function ar(rr) {
-      const Lr = Br.exec(rr);
-      if (null === Lr) return null;
-      const [, tr = "", pr] = Lr;
-      return void 0 === pr ? Rr(tr) : Nr(tr, Number(pr) - 1)
-    }
-
-    function er(rr) {
-      return `/docsHtml/${Sr(rr)}.html`
-    }
   },
-  38698: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => sr
+  6290: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      f: () => DU,
+      h: () => RU
     });
-    var pr = tr(906);
+    var qU = yU(6296);
 
-    function sr(rr) {
-      var Lr, tr;
-      return null !== (Lr = null === (tr = (0, pr.i)(rr)) || void 0 === tr ? void 0 : tr.defaultListedVariation) && void 0 !== Lr ? Lr : rr
+    function RU(UU) {
+      return "none" !== UU
+    }
+
+    function DU(UU, oU) {
+      if (!UU) return "none";
+      switch (oU) {
+        case qU.gb.Drawn:
+          return "drawn";
+        case qU.gb.Paced:
+          return "paced";
+        default:
+          return "skipped"
+      }
+    }
+
+    function VU(UU) {
+      return "drawn" === UU
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

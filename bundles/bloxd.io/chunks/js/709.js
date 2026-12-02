@@ -1,19 +1,88 @@
 export const id = 709;
 export const ids = [709];
 export const modules = {
-  65723: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      fxaaVertexShaderWGSL: () => Cr
-    });
-    var pr = tr(42634);
-    const sr = "fxaaVertexShader",
-      Kr = "attribute position: vec2f;uniform texelSize: vec2f;varying vUV: vec2f;varying sampleCoordS: vec2f;varying sampleCoordE: vec2f;varying sampleCoordN: vec2f;varying sampleCoordW: vec2f;varying sampleCoordNW: vec2f;varying sampleCoordSE: vec2f;varying sampleCoordNE: vec2f;varying sampleCoordSW: vec2f;const madd: vec2f= vec2f(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd);vertexOutputs.sampleCoordS=vertexOutputs.vUV+ vec2f( 0.0,1.0)*uniforms.texelSize;vertexOutputs.sampleCoordE=vertexOutputs.vUV+ vec2f( 1.0,0.0)*uniforms.texelSize;vertexOutputs.sampleCoordN=vertexOutputs.vUV+ vec2f( 0.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordW=vertexOutputs.vUV+ vec2f(-1.0,0.0)*uniforms.texelSize;vertexOutputs.sampleCoordNW=vertexOutputs.vUV+ vec2f(-1.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordSE=vertexOutputs.vUV+ vec2f( 1.0,1.0)*uniforms.texelSize;vertexOutputs.sampleCoordNE=vertexOutputs.vUV+ vec2f( 1.0,-1.0)*uniforms.texelSize;vertexOutputs.sampleCoordSW=vertexOutputs.vUV+ vec2f(-1.0,1.0)*uniforms.texelSize;vertexOutputs.position=vec4f(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    pr.b.ShadersStoreWGSL[sr] || (pr.b.ShadersStoreWGSL[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+  66883: (UU, oU, yU) => {
+    function qU(UU) {
+      return UU.features.has("timestamp-query")
     }
+
+    function RU(UU) {
+      return qU(UU) ? {
+        device: UU,
+        markerPipeline: UU.createComputePipeline({
+          layout: "auto",
+          compute: {
+            module: UU.createShaderModule({
+              code: "@compute @workgroup_size(1) fn main() {}"
+            }),
+            entryPoint: "main"
+          }
+        }),
+        querySet: UU.createQuerySet({
+          type: "timestamp",
+          count: 2
+        }),
+        resolveBuf: UU.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
+        }),
+        pool: [],
+        lastMs: 0,
+        inFlight: 0
+      } : null
+    }
+
+    function DU(UU, oU) {
+      const yU = oU.beginComputePass({
+        timestampWrites: {
+          querySet: UU.querySet,
+          beginningOfPassWriteIndex: 0
+        }
+      });
+      yU.setPipeline(UU.markerPipeline), yU.dispatchWorkgroups(1), yU.end()
+    }
+
+    function VU(UU, oU) {
+      const yU = oU.beginComputePass({
+        timestampWrites: {
+          querySet: UU.querySet,
+          endOfPassWriteIndex: 1
+        }
+      });
+      yU.setPipeline(UU.markerPipeline), yU.dispatchWorkgroups(1), yU.end()
+    }
+
+    function kU(UU) {
+      if (UU.inFlight > 3) return;
+      const oU = UU.device,
+        yU = UU.pool.pop() ?? oU.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
+        }),
+        qU = oU.createCommandEncoder();
+      qU.resolveQuerySet(UU.querySet, 0, 2, UU.resolveBuf, 0), qU.copyBufferToBuffer(UU.resolveBuf, 0, yU, 0, 16), oU.queue.submit([qU.finish()]), UU.inFlight++, yU.mapAsync(GPUMapMode.READ).then((() => {
+        const oU = new BigInt64Array(yU.getMappedRange()),
+          qU = Number(oU[1] - oU[0]) / 1e6;
+        qU >= 0 && qU < 5e3 && (UU.lastMs = UU.lastMs > 0 ? .8 * UU.lastMs + .2 * qU : qU), yU.unmap(), UU.pool.push(yU), UU.inFlight--
+      }), (() => {
+        UU.inFlight--
+      }))
+    }
+
+    function MU(UU) {
+      UU.querySet.destroy(), UU.resolveBuf.destroy();
+      for (const oU of UU.pool) oU.destroy();
+      UU.pool.length = 0
+    }
+    yU.r(oU), yU.d(oU, {
+      createGpuFrameTimer: () => RU,
+      destroyGpuFrameTimer: () => MU,
+      gpuFrameTimerBegin: () => DU,
+      gpuFrameTimerEnd: () => VU,
+      gpuFrameTimerResolve: () => kU,
+      gpuTimingSupportedFor: () => qU
+    })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

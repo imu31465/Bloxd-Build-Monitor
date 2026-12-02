@@ -1,742 +1,1352 @@
 export const id = 234;
-export const ids = [234];
+export const ids = [233, 234];
 export const modules = {
-  38542: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      isMoreOptionsInFooter: () => Mr,
-      showOnboardingPopup: () => hr
+  36248: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      CAPPED_COUNTS_VISIT_CAP: () => DU,
+      reportCappedWasmFailure: () => MU,
+      reportUncappedWasmFailure: () => kU,
+      reportWasmCrash: () => RU,
+      reportWasmFailure: () => VU
     });
-    var pr = tr(72),
-      sr = tr(1317),
-      Kr = tr(1583),
-      Cr = tr(2496),
-      br = tr(1678),
-      kr = tr(848),
-      Sr = tr(5357),
-      Rr = tr(1781),
-      Nr = tr(388),
-      yr = tr(1773),
-      qr = tr(3299),
-      Br = tr(1218),
-      ar = tr.n(Br),
-      er = tr(1244),
-      Zr = tr(36040),
-      vr = tr(3534),
-      wr = tr(5079),
-      xr = tr(1239),
-      jr = tr(1554),
-      gr = tr(1423);
-    const cr = "OnboardingMorePanel";
+    var qU = yU(2150);
 
-    function lr(rr) {
-      let {
-        open: Lr,
-        onToggle: tr
-      } = rr;
-      const {
-        t: pr
-      } = (0, sr.z)();
-      return (0, gr.jsxs)("button", {
-        type: "button",
-        className: "OnboardingMoreOptions",
-        "aria-expanded": Lr,
-        "aria-controls": Lr ? cr : void 0,
-        onClick: () => {
-          Lr || (0, Sr.l)("more"), tr()
-        },
-        children: [pr("homePage:onboardingMoreOptions"), (0, gr.jsx)(jr.d, {
-          name: Lr ? "caret-up" : "caret-down"
-        })]
-      })
+    function RU(UU) {
+      (0, qU.reportClientError)("wasm_load", UU.message, UU.code)
     }
-    const fr = Object.entries(Rr.b).filter((rr => {
-      let [, Lr] = rr;
-      return "default" === Lr.cosmeticPack
-    }));
+    const DU = qU.MAX_ERRORS_PER_VISIT - 4;
 
-    function ur(rr) {
-      return yr.b.default.colourGroups[rr].colours.map(((rr, Lr) => {
-        let {
-          rbg: tr,
-          order: pr
-        } = rr;
-        return {
-          rbg: tr,
-          order: pr,
-          index: Lr
-        }
-      })).sort(((rr, Lr) => rr.order - Lr.order))
-    }
-    const Hr = ur("eyes"),
-      Er = ur("skin");
-
-    function Yr(rr, Lr) {
-      var tr;
-      if (void 0 === Lr || "default" !== (null === (tr = (0, qr.j)(rr, Lr)) || void 0 === tr ? void 0 : tr.cosmeticPack)) return null;
-      const pr = (0, qr.g)(Lr);
-      return pr && [pr[0], Number(pr[1])]
-    }
-
-    function Fr(rr, Lr, tr) {
-      return `${rr}_${Lr}_${tr}`
-    }
-
-    function ir(rr) {
-      let {
-        label: Lr,
-        colours: tr,
-        picked: pr,
-        onPick: Kr
-      } = rr;
-      const {
-        t: Cr
-      } = (0, sr.z)();
-      return (0, gr.jsxs)("div", {
-        className: "OnboardingColours",
-        children: [(0, gr.jsx)("div", {
-          className: "OnboardingColoursLabel",
-          children: Lr
-        }), (0, gr.jsx)("div", {
-          className: "OnboardingSwatches",
-          role: "radiogroup",
-          "aria-label": Lr,
-          children: tr.map(((rr, Lr) => {
-            let {
-              rbg: tr,
-              index: sr
-            } = rr;
-            return (0, gr.jsx)("button", {
-              type: "button",
-              className: ar()("OnboardingSwatch", {
-                OnboardingSwatchSelected: sr === pr
-              }),
-              style: {
-                backgroundColor: `rgb(${tr.join(",")})`
-              },
-              role: "radio",
-              "aria-checked": sr === pr,
-              "aria-label": Cr("homePage:onboardingColour", {
-                number: Lr + 1
-              }),
-              onClick: () => {
-                Kr(sr)
-              }
-            }, sr)
-          }))
-        })]
+    function VU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, qU.MAX_ERRORS_PER_VISIT, {
+        context: RU
       })
     }
 
-    function nr(rr) {
-      let {
-        moreOptions: Lr,
-        onToggleMoreOptions: tr,
-        moreOptionsBelowPresets: Kr
-      } = rr;
-      const {
-        t: Cr
-      } = (0, sr.z)(), {
-        userContext: br,
-        isUserContextUpdating: kr
-      } = (0, xr.b)(), [, Rr] = (0, pr.useReducer)((rr => rr + 1), 0), yr = (0, pr.useRef)({}), qr = (0, pr.useRef)(null), Br = (0, pr.useRef)({}), jr = (0, wr.d)(), ur = {
-        ...br.getPlayerCosmetics(),
-        ...qr.current
-      }, nr = (0, pr.useRef)(null);
-      (0, pr.useEffect)((() => {
-        var rr;
-        Lr && (null === (rr = nr.current) || void 0 === rr || rr.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [Lr]);
-      const Dr = (rr, Lr) => {
-          (0, Zr.e)(rr, Object.entries(Lr)), jr.current ? Rr() : rr.publishUpdateIfCurrent()
-        },
-        Tr = function(rr) {
-          let {
-            isDefault: Lr = !1
-          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const tr = {
-            ...!kr && br.isLoggedIn() ? Br.current : qr.current,
-            ...rr
-          };
-          if (!kr) return qr.current = null, Br.current = {}, void Dr(br, tr);
-          qr.current = tr, Lr || (Br.current = {
-            ...Br.current,
-            ...rr
-          }), Rr(), er.userContextManager.getCurrentUserContext().then((rr => {
-            if (qr.current !== tr) return;
-            qr.current = null;
-            const Lr = Br.current;
-            Br.current = {};
-            const pr = rr.isLoggedIn() ? Lr : tr;
-            0 !== Object.keys(pr).length ? Dr(rr, pr) : jr.current && Rr()
-          })).catch((rr => {
-            console.warn("Couldn't put on the onboarding look held for the account", rr), qr.current === tr && (qr.current = null, Br.current = {}, jr.current && Rr())
-          }))
-        },
-        Jr = (0, pr.useRef)(!1);
-      (0, pr.useEffect)((() => {
-        Jr.current || (Jr.current = !0, !kr && br.isLoggedIn() || Tr((0, Nr.wc)(fr)[1].cosmetics, {
-          isDefault: !0
-        }))
-      }), []), (0, pr.useEffect)((() => () => {
-        br.publishUpdateIfCurrent()
-      }), [br]);
-      const Wr = Yr("eyes", ur.eyes),
-        Pr = Yr("skin", ur.skin);
-      return (0, gr.jsxs)(gr.Fragment, {
-        children: [(0, gr.jsx)("div", {
-          className: "OnboardingPresets",
-          children: fr.map(((rr, Lr) => {
-            let [tr, {
-              cosmetics: pr
-            }] = rr;
-            const sr = function(rr, Lr) {
-              return Object.entries(Lr).every((Lr => {
-                let [tr, pr] = Lr;
-                return "skin" === tr || ("eyes" === tr ? (null === (sr = Yr("eyes", rr.eyes)) || void 0 === sr ? void 0 : sr[0]) === (null === (Kr = Yr("eyes", pr)) || void 0 === Kr ? void 0 : Kr[0]) : rr[tr] === pr);
-                var sr, Kr
-              }))
-            }(ur, pr);
-            return (0, gr.jsx)("button", {
-              type: "button",
-              className: ar()("OnboardingPreset", {
-                OnboardingPresetSelected: sr
-              }),
-              "aria-label": Cr("homePage:onboardingPreset", {
-                number: Lr + 1
-              }),
-              "aria-pressed": sr,
-              onClick: () => {
-                (0, Sr.l)(`preset.${tr}`);
-                const {
-                  eyes: rr,
-                  skin: Lr
-                } = yr.current;
-                Tr({
-                  ...pr,
-                  ...void 0 !== rr && {
-                    eyes: Fr("eyes", Yr("eyes", pr.eyes)[0], rr)
-                  },
-                  ...void 0 !== Lr && {
-                    skin: Fr("skin", "0", Lr)
-                  }
-                })
-              },
-              children: (0, gr.jsx)("div", {
-                className: "OnboardingPresetImage",
-                style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${tr}_preview.png)`
-                }
-              })
-            }, tr)
-          }))
-        }), Kr && (0, gr.jsx)(lr, {
-          open: Lr,
-          onToggle: tr
-        }), Lr && (0, gr.jsxs)("div", {
-          ref: nr,
-          id: cr,
-          className: "OnboardingMore",
-          children: [(0, gr.jsx)("div", {
-            className: "OnboardingMorePreview",
-            children: (0, gr.jsx)(vr.d, {
-              cosmetics: ur
-            })
-          }), (0, gr.jsxs)("div", {
-            className: "OnboardingMoreColours",
-            children: [(0, gr.jsx)(ir, {
-              label: Cr("homePage:onboardingEyeColour"),
-              colours: Hr,
-              picked: null === Wr || void 0 === Wr ? void 0 : Wr[1],
-              onPick: rr => {
-                var Lr;
-                (0, Sr.l)("eyes"), yr.current.eyes = rr, Tr({
-                  eyes: Fr("eyes", null !== (Lr = null === Wr || void 0 === Wr ? void 0 : Wr[0]) && void 0 !== Lr ? Lr : "0", rr)
-                })
-              }
-            }), (0, gr.jsx)(ir, {
-              label: Cr("homePage:onboardingSkinColour"),
-              colours: Er,
-              picked: null === Pr || void 0 === Pr ? void 0 : Pr[1],
-              onPick: rr => {
-                (0, Sr.l)("skin"), yr.current.skin = rr, Tr({
-                  skin: Fr("skin", "0", rr)
-                })
-              }
-            })]
-          })]
-        })]
-      })
-    }
-    var Dr = tr(289),
-      Tr = tr(107),
-      Jr = tr(2489);
-
-    function Wr(rr) {
-      let {
-        disabled: Lr,
-        loading: tr,
-        onPress: pr,
-        withIcon: Kr
-      } = rr;
-      const {
-        t: Cr
-      } = (0, sr.z)();
-      return (0, gr.jsxs)(br.d, {
-        className: "OnboardingSignInButton",
-        disabled: Lr,
-        loading: tr,
-        onClick: pr,
-        children: [Kr && (0, gr.jsx)(jr.d, {
-          name: "user"
-        }), Cr("appPrompts:signInAction")]
+    function kU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, 1 / 0, {
+        context: RU
       })
     }
 
-    function Pr(rr) {
-      const {
-        t: Lr
-      } = (0, sr.z)();
-      return (0, gr.jsxs)("div", {
-        className: "OnboardingSignIn",
-        children: [(0, gr.jsx)(jr.d, {
-          className: "OnboardingSignInIcon",
-          name: "user"
-        }), (0, gr.jsxs)("div", {
-          className: "OnboardingSignInText",
-          children: [(0, gr.jsx)("span", {
-            children: Lr("appPrompts:signInTitle")
-          }), (0, gr.jsx)("span", {
-            className: "OnboardingSignInOptional",
-            children: Lr("appPrompts:optional")
-          })]
-        }), (0, gr.jsx)(Wr, {
-          ...rr,
-          withIcon: !1
-        })]
-      })
-    }
-    var or = tr(1407),
-      Or = tr(26),
-      Ar = tr(35814),
-      dr = tr(1548),
-      Ir = tr(1920);
-
-    function Xr(rr) {
-      const {
-        t: Lr
-      } = (0, sr.z)(), {
-        userContext: tr,
-        isUserContextUpdating: Kr
-      } = (0, xr.b)(), Cr = Kr ? null : tr.getPlayerName(), kr = (0, pr.useRef)(null), [Rr, Nr] = (0, pr.useState)((() => null === Cr ? (0, or.d)() : null)), [yr, qr] = (0, pr.useState)(null), [Br, ar] = (0, pr.useState)(!1), er = (0, pr.useRef)("eN"), Zr = (0, wr.d)(), vr = (0, pr.useRef)(null !== Rr), cr = (0, pr.useRef)(!1), lr = (0, pr.useRef)(null), fr = null !== Rr && void 0 !== Rr ? Rr : Cr, ur = (0, pr.useRef)(null), Hr = rr => {
-        kr.current && (kr.current.value = rr), Nr(rr)
-      }, Er = (0, pr.useRef)(!1);
-      (0, pr.useEffect)((() => {
-        var rr, Lr;
-        !Br && Er.current && (Er.current = !1, null === (rr = kr.current) || void 0 === rr || rr.focus(), null === (Lr = kr.current) || void 0 === Lr || Lr.select())
-      }), [Br]);
-      const Yr = (0, pr.useRef)(null);
-      (0, pr.useEffect)((() => {
-        var rr;
-        null !== yr && (null === (rr = Yr.current) || void 0 === rr || rr.scrollIntoView({
-          block: "nearest"
-        }))
-      }), [yr]);
-      const Fr = (rr, Lr) => {
-        const tr = document.activeElement === kr.current || Er.current;
-        ar(!0), qr(null), rr.then((rr => {
-          Zr.current && (ar(!1), Er.current = tr, Lr(rr))
-        }))
-      };
-      (0, pr.useEffect)((() => {
-        var rr, Lr;
-        Or.d.get("isTouchScreen") || (null === (rr = kr.current) || void 0 === rr || rr.focus(), null === (Lr = kr.current) || void 0 === Lr || Lr.select())
-      }), []);
-      const ir = () => {
-          (0, Sr.p)(er.current), rr()
-        },
-        nr = (rr, Lr) => {
-          var tr, pr;
-          if (lr.current === rr) return er.current = null !== (tr = null === (pr = ur.current) || void 0 === pr ? void 0 : pr.outcome) && void 0 !== tr ? tr : "eN", void ir();
-          lr.current = rr, qr(Lr)
-        },
-        Dr = rr => "refused" === rr.outcome ? rr.message : Lr((0, Ar.g)(rr.failure)),
-        Tr = rr => !(rr.length >= or.h) && (qr({
-          kind: "error",
-          message: Lr("homePage:changeNameMinLengthError", {
-            length: or.h
-          })
-        }), !0),
-        Jr = rr => {
-          var pr, sr, Kr;
-          rr.toLowerCase() !== (null === (pr = null !== (sr = null === (Kr = ur.current) || void 0 === Kr ? void 0 : Kr.name) && void 0 !== sr ? sr : Cr) || void 0 === pr ? void 0 : pr.toLowerCase()) ? Tr(rr) || Fr((0, Ar.e)(tr, rr), (tr => {
-            "taken" !== tr.outcome ? "refused" !== tr.outcome && "failed" !== tr.outcome ? tr.name !== rr ? (er.current = "suffixed", ur.current = {
-              name: tr.name,
-              outcome: er.current
-            }, Hr(tr.name), qr({
-              kind: "suffixed",
-              taken: rr,
-              name: tr.name
-            })) : ir() : nr(rr, {
-              kind: "error",
-              message: Dr(tr)
-            }) : nr(rr, {
-              kind: "error",
-              message: Lr("homePage:onboardingNameAllTaken")
-            })
-          })) : ir()
-        };
-      (0, pr.useEffect)((() => {
-        if (!Br || null !== Cr || !cr.current) return;
-        const rr = setTimeout((() => {
-          cr.current = !1, ar(!1), nr(fr, {
-            kind: "noAccount"
-          })
-        }), 2e4);
-        return () => {
-          clearTimeout(rr)
-        }
-      }), [Br, Cr]), (0, pr.useEffect)((() => {
-        if (null === Cr) return;
-        const rr = vr.current && "eN" === er.current && tr.isLoggedIn();
-        vr.current = !1, lr.current = null, "noAccount" === (null === yr || void 0 === yr ? void 0 : yr.kind) && qr(null), rr && Hr(Cr), cr.current && (cr.current = !1, ar(!1), Jr(rr ? Cr : fr))
-      }), [Cr]);
-      const Wr = "error" === (null === yr || void 0 === yr ? void 0 : yr.kind) ? yr.message : "noAccount" === (null === yr || void 0 === yr ? void 0 : yr.kind) ? Lr("homePage:onboardingNameNoAccount") : null;
-      return {
-        field: (0, gr.jsxs)("div", {
-          className: "OnboardingNameField",
-          ref: Yr,
-          children: [(0, gr.jsx)("div", {
-            className: "OnboardingSubtitle",
-            children: Lr("general:name")
-          }), null === fr && (0, gr.jsx)(dr.e, {}), null !== fr && (0, gr.jsxs)("div", {
-            className: "OnboardingNameRow",
-            children: [(0, gr.jsx)(Ir.b, {
-              className: "OnboardingNameInput",
-              ariaLabel: Lr("general:name"),
-              maxLength: or.f,
-              defaultValue: fr,
-              domRef: kr,
-              forcedText: Br ? fr : null,
-              onEnter: () => {
-                var rr;
-                null === (rr = kr.current) || void 0 === rr || rr.blur()
-              },
-              onValueChange: rr => {
-                const tr = (0, or.m)(rr);
-                tr !== rr && kr.current && (kr.current.value = tr), qr(tr !== rr ? {
-                  kind: "error",
-                  message: Lr("homePage:nameCharacters")
-                } : null), tr !== fr && (er.current = "changed"), Nr(tr)
-              }
-            }), (0, gr.jsx)(br.d, {
-              className: "OnboardingRandomName",
-              ariaLabel: Lr("homePage:onboardingRandomName"),
-              disabled: Br,
-              onClick: () => {
-                (() => {
-                  if (qr(null), null === Cr || tr.isLoggedIn()) return Hr((0, or.d)()), void(er.current = "rolled");
-                  Fr((0, Ar.k)(tr), (rr => {
-                    var Lr, pr;
-                    if ("refused" === rr.outcome || "failed" === rr.outcome) return Hr(tr.getPlayerName()), er.current = null !== (Lr = null === (pr = ur.current) || void 0 === pr ? void 0 : pr.outcome) && void 0 !== Lr ? Lr : "eN", void qr({
-                      kind: "error",
-                      message: Dr(rr)
-                    });
-                    er.current = "rolled", ur.current = {
-                      name: rr.name,
-                      outcome: "rolled"
-                    }, Hr(rr.name)
-                  }))
-                })()
-              },
-              children: (0, gr.jsx)(jr.d, {
-                name: "dice"
-              })
-            })]
-          }), "suffixed" === (null === yr || void 0 === yr ? void 0 : yr.kind) && (0, gr.jsx)("div", {
-            className: "OnboardingNameNote",
-            children: Lr("homePage:onboardingNameSuffixed", {
-              taken: yr.taken,
-              name: yr.name
-            })
-          }), null !== Wr && (0, gr.jsx)("div", {
-            className: "OnboardingNameNote OnboardingNameError",
-            children: Wr
-          })]
-        }),
-        submit: () => {
-          if (!Br && null !== fr) {
-            if (null === Cr) {
-              if (Tr(fr)) return;
-              return Er.current = document.activeElement === kr.current, cr.current = !0, ar(!0), void qr(null)
-            }
-            Jr(fr)
-          }
-        },
-        busy: Br,
-        ready: null !== fr
-      }
-    }
-
-    function Mr(rr) {
-      return rr < 500
-    }
-
-    function hr() {
-      const rr = {
-          finished: !1,
-          signIn: !1
-        },
-        Lr = {
-          press: null
-        };
-      return Kr.NotificationProvider.showCustomPopup({
-        body: tr => (0, gr.jsx)(mr, {
-          onFinish: Lr => {
-            rr.finished || ((0, Sr.h)(), Lr && (0, Sr.y)(), rr.finished = !0, rr.signIn = Lr, tr())
-          },
-          doneRef: Lr
-        }),
-        middleScreenPopupClassName: "OnboardingPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        dismiss: () => {
-          var rr;
-          null === (rr = Lr.press) || void 0 === rr || rr.call(Lr)
-        },
-        onClose: () => {
-          rr.finished || (0, Sr.f)(), rr.signIn && (0, Cr.e)()
-        }
-      })
-    }
-
-    function mr(rr) {
-      let {
-        onFinish: Lr,
-        doneRef: tr
-      } = rr;
-      const {
-        t: Kr
-      } = (0, sr.z)(), [Cr, Rr] = (0, pr.useState)(!1), Nr = (0, pr.useRef)(!1), yr = Xr((() => {
-        Lr(Nr.current)
-      })), qr = rr => {
-        Nr.current = rr, Rr(rr), yr.submit()
-      };
-      (0, pr.useEffect)((() => {
-        !yr.busy && Cr && Rr(!1)
-      }), [yr.busy, Cr]);
-      const Br = yr.busy ? Cr ? "signIn" : "done" : null,
-        ar = rr => ({
-          loading: Br === rr,
-          disabled: !yr.ready || null !== Br && Br !== rr
-        }),
-        er = yr.ready && !yr.busy ? () => {
-          qr(!1)
-        } : null,
-        Zr = function() {
-          const rr = "one_screen_signin" === Dr.e.onboarding_popup_v1 && (0, Tr.isMobileApp)(),
-            [Lr, tr] = (0, pr.useState)(!1),
-            sr = (0, wr.d)();
-          (0, pr.useEffect)((() => {
-            rr && (0, Jr.e)().then((rr => {
-              sr.current && tr(rr)
-            }))
-          }), [rr, sr]);
-          const {
-            userContext: Kr,
-            isUserContextUpdating: Cr
-          } = (0, xr.b)(), [br, kr] = (0, pr.useState)(!Cr);
-          (0, pr.useEffect)((() => {
-            Cr || kr(!0)
-          }), [Cr]);
-          const Rr = rr && Lr && br && !Kr.isLoggedIn(),
-            Nr = (0, pr.useRef)(!1);
-          return (0, pr.useEffect)((() => {
-            Rr && !Nr.current && (Nr.current = !0, (0, Sr.u)())
-          }), [Rr]), Rr
-        }(),
-        vr = () => {
-          qr(!0)
-        };
-      (0, pr.useEffect)((() => (tr.press = er, () => {
-        tr.press = null
-      })));
-      const [jr, cr] = (0, pr.useState)(!1), fr = (0, kr.j)(((rr, Lr) => Mr(Lr))), ur = () => {
-        cr(!jr)
-      };
-      return (0, pr.useEffect)((() => {
-        (0, Sr.r)()
-      }), []), (0, gr.jsxs)("div", {
-        className: "Onboarding",
-        children: [(0, gr.jsx)("div", {
-          className: "OnboardingTitle",
-          children: Kr("homePage:onboardingTitle")
-        }), (0, gr.jsxs)("div", {
-          className: "OnboardingBody",
-          children: [yr.field, (0, gr.jsx)(nr, {
-            moreOptions: jr,
-            onToggleMoreOptions: ur,
-            moreOptionsBelowPresets: !fr
-          })]
-        }), Zr && !fr && (0, gr.jsx)(Pr, {
-          ...ar("signIn"),
-          onPress: vr
-        }), (0, gr.jsxs)("div", {
-          className: "OnboardingFooter",
-          children: [fr && (0, gr.jsx)(lr, {
-            open: jr,
-            onToggle: ur
-          }), Zr && fr && (0, gr.jsx)(Wr, {
-            ...ar("signIn"),
-            onPress: vr,
-            withIcon: !0
-          }), (0, gr.jsx)(br.j, {
-            className: "OnboardingPrimaryButton",
-            padDefaultFocus: !0,
-            ...ar("done"),
-            onClick: () => {
-              qr(!1)
-            },
-            children: Kr("homePage:onboardingDone")
-          })]
-        })]
+    function MU(UU, oU, yU, RU) {
+      (0, qU.reportClientError)(UU, oU, yU, !1, DU, {
+        context: RU
       })
     }
   },
-  36040: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr
+  38584: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => rU,
+      g: () => JU,
+      k: () => GU,
+      o: () => aU
     });
-    var pr = tr(2237),
-      sr = tr(1716);
-    const Kr = new class {
+    var qU = yU(38605),
+      RU = yU(2814),
+      DU = yU(38624),
+      VU = yU(2817),
+      kU = yU(36248),
+      MU = yU(2175),
+      ZU = yU(4623),
+      nU = yU(5075),
+      TU = yU(5068),
+      hU = yU(38591),
+      PU = yU(2150),
+      pU = yU(38595),
+      mU = yU(38603),
+      CU = yU(2807);
+    let wU = !1;
+    const KU = 40;
+    var FU = yU(364),
+      eU = yU(5448);
+    const lU = "bloxdWasmFailureReported";
+
+    function sU() {
+      return "undefined" === typeof WebAssembly
+    }
+
+    function rU() {
+      return (0, qU.g)()
+    }
+
+    function aU() {
+      if (sU()) return "this browser has no WebAssembly";
+      const UU = (0, RU.m)();
+      return "compile" === UU || "instantiate" === UU ? `the core wasm didn't load here (${(0,RU.g)()})` : null
+    }
+    async function OU(UU) {
+      return await (0, FU.p)(), await (0, DU.f)(DU.e, void 0, UU)
+    }
+
+    function JU() {
+      sU() || (0, eU.f)((() => {
+        OU()
+      }))
+    }
+
+    function GU() {
+      if (sU()) return async () => ((0, ZU.f)("unsupported", 0), YU("unsupported", "This browser has no WebAssembly"), !1);
+      const UU = {
+        reloadFailedDownload: !0
+      };
+      return OU(UU), async () => {
+        var oU;
+        const yU = performance.now();
+        await OU(UU);
+        const qU = (performance.now() - yU) / 1e3;
+        if ((0, RU.M)()) return (0, ZU.f)("ready", qU), wU || (wU = !0, (0, RU.T)((() => {
+          if ("call" !== (0, RU.m)()) return;
+          const UU = (0, RU.j)(),
+            oU = (0, hU.m)(UU, RU.A, RU.bb),
+            yU = (0, RU.r)().buffer.byteLength,
+            qU = (0, hU.g)(oU.kind, oU.refusedBytes),
+            DU = qU ? "alloc_failed" : oU.kind,
+            VU = (0, pU.i)(yU),
+            kU = qU ? `_r${Math.floor(Math.log2(oU.refusedBytes))}` : "",
+            MU = (0, CU.d)();
+          null === MU && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const ZU = new Error((0, mU.b)(UU, yU, oU));
+          if (UU instanceof Error && void 0 !== UU.stack) {
+            const oU = UU.stack.split("\n"),
+              yU = oU.length > KU ? [...oU.slice(0, KU / 2), ...oU.slice(-KU / 2)] : oU;
+            ZU.stack = yU.join("\n")
+          }(0, PU.reportClientError)("wasm_load", ZU, `wasm_call_${DU}_${null!==MU&&void 0!==MU?MU:"unnamed"}_m${VU}${kU}`)
+        }))), (0, VU.U)(DU.e.url()) && (0, MU.c)((() => {
+          (0, kU.reportCappedWasmFailure)("wasm_load", nU.c.message, nU.c.code)
+        })), !0;
+        const FU = TU.b[null !== (oU = (0, RU.m)()) && void 0 !== oU ? oU : "call"];
+        return (0, ZU.f)(FU, qU), YU(FU, (0, RU.g)()), !1
+      }
+    }
+
+    function YU(UU, oU) {
+      (0, TU.i)(lU, `Bloxd wasm ${UU}, so the game can't start: ${oU}`, oU, UU)
+    }
+  },
+  38603: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      c: () => ZU,
+      f: () => VU,
+      j: () => TU
+    });
+    var qU = yU(38591),
+      RU = yU(15);
+    const DU = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function VU(UU) {
+      if (UU instanceof WebAssembly.RuntimeError) return !0;
+      const oU = UU instanceof Error ? UU.stack : void 0;
+      return "string" === typeof oU && DU.test(oU)
+    }
+
+    function kU(UU, oU, yU) {
+      var RU;
+      const VU = UU instanceof Error ? UU.name : "thrown",
+        kU = (UU instanceof Error && null !== (RU = UU.stack) && void 0 !== RU ? RU : "").split("\n").filter((UU => DU.test(UU))).slice(0, 8).map((UU => UU.trim())),
+        MU = null === oU ? "wasm memory unknown" : `wasm memory ${Math.round(oU/2**20)} MB`,
+        ZU = null === yU.panic ? "" : `, panic: ${(0,qU.i)(yU.panic)}`,
+        nU = `${VU}: ${UU instanceof Error?UU.message:String(UU)}`;
+      return `${(0,qU.o)(yU.kind,yU.refusedBytes)} ${nU} (${MU})${ZU}${kU.length>0?` | ${kU.join(" < ")}`:""}`
+    }
+    const MU = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function ZU(UU) {
+      var oU;
+      let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(UU instanceof Error) || !MU.test(UU.message)) return {};
+      if (!("detached" in yU)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, RU.W)(null === (oU = (0, RU.N)(yU, "detached")) || void 0 === oU ? void 0 : oU.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const nU = 500;
+
+    function TU(UU) {
+      let oU = "[object Object]";
+      try {
+        oU = String(UU)
+      } catch {}
+      if ("[object Object]" !== oU) return oU;
+      try {
+        var yU, qU;
+        return null !== (yU = null === (qU = JSON.stringify(UU)) || void 0 === qU ? void 0 : qU.slice(0, nU)) && void 0 !== yU ? yU : oU
+      } catch {
+        return oU
+      }
+    }
+  },
+  38645: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/bloxd_wasm_bg.3267ee614e06ae0f5025.wasm"
+  },
+  38617: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/bloxd_wasm_textures_bg.906ea12cde56c6a40882.wasm"
+  },
+  38633: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      Do: () => qU,
+      EnvelopeKind: () => RU,
+      Lo: () => DU,
+      PhysicsEngine: () => VU,
+      sy: () => kU,
+      pq: () => MU,
+      TR: () => ZU,
+      SR: () => nU,
+      FD: () => TU,
+      HD: () => hU,
+      UV: () => PU,
+      en: () => pU,
+      LT: () => mU,
+      IT: () => CU,
+      default: () => ao,
+      initSync: () => ro,
+      BT: () => wU,
+      jT: () => KU,
+      ST: () => FU,
+      dT: () => eU,
+      uT: () => lU,
+      XT: () => sU,
+      ET: () => rU,
+      WT: () => aU,
+      cT: () => OU,
+      iT: () => JU,
+      fT: () => GU,
+      Uh: () => YU,
+      oh: () => QU,
+      yh: () => AU,
+      qh: () => HU
+    });
+    class qU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, xU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.VnOU(UU, 0)
+      }
+      Rh() {
+        const UU = Fo.QlW2(this.__wbg_ptr);
+        if (UU[2]) throw ho(UU[1]);
+        return UU[0] >>> 0
+      }
+      capacity() {
+        return Fo.T51C(this.__wbg_ptr) >>> 0
+      }
       constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+        const UU = Fo.fRYT();
+        return this.__wbg_ptr = UU, xU.register(this, this.__wbg_ptr, this), this
       }
-      save(rr, Lr) {
-        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
-        for (const [pr, sr] of Lr) this.pending.set(pr, sr);
-        if (null !== this.timer) return;
-        const tr = this.lastSentAt + 1100 - Date.now();
-        tr <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), tr), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
+      Dh() {
+        return Fo.FLgH(this.__wbg_ptr) >>> 0
       }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      Vh(UU) {
+        const oU = Fo.Co4N(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
       }
-      send(rr) {
-        const Lr = Array.from(this.pending, (rr => {
-          let [Lr, tr] = rr;
-          return {
-            XK: Lr,
-            MK: tr
-          }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now(), sr.c.updateCosmetics(rr, Lr).catch((rr => {
-          console.error("Failed to update cosmetics", rr)
-        }))
+      kh(UU) {
+        const oU = Fo.UnGo(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
       }
-    };
+    }
+    Symbol.dispose && (qU.prototype[Symbol.dispose] = qU.prototype.free);
+    const RU = Object.freeze({
+      Js: 0,
+      0: "Js",
+      Error: 1,
+      1: "Error",
+      LeaveRoom: 2,
+      2: "LeaveRoom",
+      RoomState: 3,
+      3: "RoomState",
+      RoomStatePatch: 4,
+      4: "RoomStatePatch",
+      RoomDataNone: 5,
+      5: "RoomDataNone",
+      RoomDataBin: 6,
+      6: "RoomDataBin",
+      RoomDataBytes: 7,
+      7: "RoomDataBytes",
+      Ignored: 8,
+      8: "Ignored",
+      StringType: 16,
+      16: "StringType"
+    });
+    class DU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, NU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.MXYT(UU, 0)
+      }
+      nh(UU, oU) {
+        const yU = Fo.m0MC(this.__wbg_ptr, UU, oU);
+        if (yU[2]) throw ho(yU[1]);
+        return yU[0] >>> 0
+      }
+      Th(UU) {
+        const oU = Fo.NWUp(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      hh() {
+        Fo.EO6x(this.__wbg_ptr)
+      }
+      static Ph() {
+        return Fo.HJoM() >>> 0
+      }
+      ph() {
+        return Fo.xWzm(this.__wbg_ptr) >>> 0
+      }
+      mh() {
+        const UU = Fo.inTD(this.__wbg_ptr);
+        return 0 === UU[0] ? void 0 : UU[1]
+      }
+      Ch() {
+        return Fo.MB0b(this.__wbg_ptr) >>> 0
+      }
+      Kh() {
+        return Fo.XWzi(this.__wbg_ptr) >>> 0
+      }
+      static Zh() {
+        return Fo.ciz9() >>> 0
+      }
+      constructor() {
+        const UU = Fo.qZO9();
+        return this.__wbg_ptr = UU, NU.register(this, this.__wbg_ptr, this), this
+      }
+      Fh() {
+        return Fo.mYWn(this.__wbg_ptr) >>> 0
+      }
+      eh() {
+        return Fo.SLP9(this.__wbg_ptr) >>> 0
+      }
+      sh() {
+        return Fo.rMfr(this.__wbg_ptr) >>> 0
+      }
+      Mh(UU) {
+        return Fo.HduG(this.__wbg_ptr, UU) >>> 0
+      }
+      reserve(UU, oU) {
+        const yU = Fo.PwbZ(this.__wbg_ptr, UU, oU);
+        if (yU[1]) throw ho(yU[0])
+      }
+      Oh(UU, oU) {
+        const yU = Mo(UU, Fo.Lojz),
+          qU = eo;
+        Fo.wSYJ(this.__wbg_ptr, yU, qU, oU)
+      }
+      text() {
+        let UU, oU;
+        try {
+          const yU = Fo.xZ9M(this.__wbg_ptr);
+          return UU = yU[0], oU = yU[1], cU(yU[0], yU[1])
+        } finally {
+          Fo.izQY(UU, oU, 1)
+        }
+      }
+    }
+    Symbol.dispose && (DU.prototype[Symbol.dispose] = DU.prototype.free);
+    class VU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, zU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.nXF7(UU, 0)
+      }
+      Gh(UU, oU) {
+        jU(oU, qU);
+        const yU = Fo.cJIl(this.__wbg_ptr, UU, oU.__wbg_ptr);
+        if (yU[2]) throw ho(yU[1]);
+        return yU[0] >>> 0
+      }
+      Yh() {
+        const UU = Fo.eYn3(this.__wbg_ptr);
+        if (UU[1]) throw ho(UU[0])
+      }
+      bh(UU, oU, yU, qU, RU, DU, VU, MU, ZU, nU, TU) {
+        jU(UU, kU);
+        const hU = Fo.QNVU(this.__wbg_ptr, UU.__wbg_ptr, oU, yU, qU, RU, DU, VU, MU, ZU, nU, TU);
+        if (hU[2]) throw ho(hU[1]);
+        return hU[0]
+      }
+      xh() {
+        const UU = Fo.PUAy(this.__wbg_ptr);
+        var oU = SU(UU[0], UU[1]).slice();
+        return Fo.izQY(UU[0], 8 * UU[1], 8), oU
+      }
+      Nh() {
+        return Fo.yuiP(this.__wbg_ptr) >>> 0
+      }
+      zh() {
+        return Fo.CRxF(this.__wbg_ptr) >>> 0
+      }
+      gh() {
+        return Fo.A4ih(this.__wbg_ptr) >>> 0
+      }
+      constructor(UU, oU, yU, qU, RU, DU, VU, kU) {
+        const MU = Fo.EazK(UU, oU, yU, qU, RU, DU, VU, kU);
+        if (MU[2]) throw ho(MU[1]);
+        return this.__wbg_ptr = MU[0], zU.register(this, this.__wbg_ptr, this), this
+      }
+      Bh(UU) {
+        jU(UU, qU);
+        const oU = Fo.UKgS(this.__wbg_ptr, UU.__wbg_ptr);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      jh(UU) {
+        const oU = Fo.Li2h(this.__wbg_ptr, UU);
+        if (oU[1]) throw ho(oU[0])
+      }
+      Sh() {
+        return Fo.FPTx(this.__wbg_ptr) >>> 0
+      }
+      resume(UU, oU) {
+        jU(UU, kU), jU(oU, qU);
+        const yU = Fo.ujhK(this.__wbg_ptr, UU.__wbg_ptr, oU.__wbg_ptr);
+        if (yU[2]) throw ho(yU[1]);
+        return yU[0] >>> 0
+      }
+      Wh(UU) {
+        const oU = Fo.LVaC(this.__wbg_ptr, UU);
+        if (oU[1]) throw ho(oU[0])
+      }
+      UP(UU, oU) {
+        jU(oU, qU);
+        const yU = Fo.qLwF(this.__wbg_ptr, UU, oU.__wbg_ptr);
+        if (yU[1]) throw ho(yU[0])
+      }
+      qP(UU) {
+        const oU = no(UU, Fo.Lojz),
+          yU = eo,
+          qU = Fo.h75M(this.__wbg_ptr, oU, yU);
+        if (qU[1]) throw ho(qU[0])
+      }
+      Ah(UU, oU, yU, qU, RU, DU) {
+        const VU = Fo.SUkS(this.__wbg_ptr, UU, oU, yU, qU, RU, DU);
+        if (VU[1]) throw ho(VU[0])
+      }
+      Hh(UU, oU, yU, qU) {
+        const RU = Mo(UU, Fo.Lojz),
+          DU = eo,
+          VU = no(oU, Fo.Lojz),
+          kU = eo,
+          MU = no(yU, Fo.Lojz),
+          ZU = eo,
+          nU = no(qU, Fo.Lojz),
+          TU = eo,
+          hU = Fo.YZ6r(this.__wbg_ptr, RU, DU, VU, kU, MU, ZU, nU, TU);
+        if (hU[1]) throw ho(hU[0])
+      }
+      DP(UU, oU) {
+        jU(oU, qU);
+        const yU = Fo.ByPH(this.__wbg_ptr, UU, oU.__wbg_ptr);
+        if (yU[1]) throw ho(yU[0])
+      }
+      Ih(UU, oU, yU) {
+        const qU = Fo.HZkJ(this.__wbg_ptr, UU, oU, yU);
+        if (qU[1]) throw ho(qU[0])
+      }
+      kP(UU, oU, yU, qU, RU, DU, VU, MU, ZU, nU) {
+        jU(UU, kU);
+        return Fo.KN4V(this.__wbg_ptr, UU.__wbg_ptr, oU, yU, qU, RU, DU, VU, MU, ZU, nU)
+      }
+    }
+    Symbol.dispose && (VU.prototype[Symbol.dispose] = VU.prototype.free);
+    class kU {
+      static __wrap(UU) {
+        const oU = Object.create(kU.prototype);
+        return oU.__wbg_ptr = UU, vU.register(oU, oU.__wbg_ptr, oU), oU
+      }
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, vU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.Sx9x(UU, 0)
+      }
+      ZP(UU) {
+        const oU = Fo.fyIy(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      nP(UU, oU, yU) {
+        return Fo.uAnI(this.__wbg_ptr, UU, oU, yU)
+      }
+      TP(UU, oU, yU) {
+        return Fo.t3hZ(this.__wbg_ptr, UU, oU, yU) >>> 0
+      }
+      hP(UU, oU, yU, qU) {
+        return 0 !== Fo.r5wp(this.__wbg_ptr, UU, oU, yU, qU)
+      }
+      PP() {
+        Fo.CFAb(this.__wbg_ptr)
+      }
+      pP(UU) {
+        const oU = Fo.zyrD(this.__wbg_ptr, UU);
+        if (oU[3]) throw ho(oU[2]);
+        var yU = uU(oU[0], oU[1]).slice();
+        return Fo.izQY(oU[0], 1 * oU[1], 1), yU
+      }
+      evict(UU, oU) {
+        return Fo.eb8d(this.__wbg_ptr, UU, oU) >>> 0
+      }
+      mP() {
+        Fo.zUbD(this.__wbg_ptr)
+      }
+      CP(UU, oU, yU) {
+        Fo.VPnf(this.__wbg_ptr, UU, oU, yU)
+      }
+      wP(UU) {
+        const oU = Fo.KzB9(this.__wbg_ptr, UU);
+        if (oU[1]) throw ho(oU[0])
+      }
+      KP() {
+        return Fo.Mhqc(this.__wbg_ptr) >>> 0
+      }
+      FP() {
+        return Fo.n1T0(this.__wbg_ptr) >>> 0
+      }
+      eP(UU, oU, yU) {
+        Fo.uayW(this.__wbg_ptr, UU, oU, yU)
+      }
+      lP(UU, oU, yU) {
+        Fo.YeQe(this.__wbg_ptr, UU, oU, yU)
+      }
+      sP() {
+        return Fo.grGZ(this.__wbg_ptr) >>> 0
+      }
+      rP() {
+        return Fo.N3EX(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const UU = Fo.DRpB();
+        return this.__wbg_ptr = UU, vU.register(this, this.__wbg_ptr, this), this
+      }
+      static aP() {
+        const UU = Fo.r9pG();
+        return kU.__wrap(UU)
+      }
+      OP() {
+        return Fo.YZ9M(this.__wbg_ptr) >>> 0
+      }
+      JP() {
+        return Fo.VJHl(this.__wbg_ptr) >>> 0
+      }
+      GP(UU, oU, yU, qU) {
+        const RU = Fo.ssGQ(this.__wbg_ptr, UU, oU, yU, qU);
+        if (RU[1]) throw ho(RU[0])
+      }
+      YP() {
+        return Fo.DvQT(this.__wbg_ptr) >>> 0
+      }
+      QP() {
+        return Fo.i6W1(this.__wbg_ptr) >>> 0
+      }
+      AP(UU, oU, yU, qU) {
+        Fo.FF3a(this.__wbg_ptr, UU, oU, yU, qU)
+      }
+      HP(UU) {
+        Fo.qBwm(this.__wbg_ptr, UU)
+      }
+      xP(UU) {
+        const oU = Zo(UU, Fo.Lojz),
+          yU = eo;
+        Fo.Czo7(this.__wbg_ptr, oU, yU)
+      }
+      zP(UU, oU, yU, qU, RU) {
+        const DU = Zo(oU, Fo.Lojz),
+          VU = eo,
+          kU = Mo(yU, Fo.Lojz),
+          MU = eo,
+          ZU = no(qU, Fo.Lojz),
+          nU = eo,
+          TU = Fo.NP0A(this.__wbg_ptr, UU, DU, VU, kU, MU, ZU, nU, RU);
+        if (TU[1]) throw ho(TU[0])
+      }
+      NP(UU, oU, yU, qU) {
+        const RU = Zo(UU, Fo.Lojz),
+          DU = eo,
+          VU = Mo(oU, Fo.Lojz),
+          kU = eo,
+          MU = no(yU, Fo.Lojz),
+          ZU = eo,
+          nU = Zo(qU, Fo.Lojz),
+          TU = eo,
+          hU = Fo.Ngiu(this.__wbg_ptr, RU, DU, VU, kU, MU, ZU, nU, TU);
+        if (hU[1]) throw ho(hU[0])
+      }
+      LP(UU) {
+        const oU = Zo(UU, Fo.Lojz),
+          yU = eo,
+          qU = Fo.UAjy(this.__wbg_ptr, oU, yU);
+        if (qU[1]) throw ho(qU[0])
+      }
+      IP() {
+        return Fo.xANn(this.__wbg_ptr) >>> 0
+      }
+      BP(UU) {
+        const oU = Fo.PZFl(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      steer() {
+        return Fo.rKIX(this.__wbg_ptr) >>> 0
+      }
+      jP() {
+        const UU = Fo.uurc(this.__wbg_ptr);
+        var oU = SU(UU[0], UU[1]).slice();
+        return Fo.izQY(UU[0], 8 * UU[1], 8), oU
+      }
+      SP() {
+        return Fo.BFoM(this.__wbg_ptr) >>> 0
+      }
+      uh() {
+        const UU = Fo.qyMt(this.__wbg_ptr);
+        var oU, yU, qU = (oU = UU[0], yU = UU[1], oU >>>= 0, (null !== WU && 0 !== WU.byteLength || (WU = new Int32Array(Fo.memory.buffer)), WU).subarray(oU / 4, oU / 4 + yU)).slice();
+        return Fo.izQY(UU[0], 4 * UU[1], 4), qU
+      }
+    }
+    Symbol.dispose && (kU.prototype[Symbol.dispose] = kU.prototype.free);
+    class MU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, tU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.gWG3(UU, 0)
+      }
+      OT(UU) {
+        const oU = Mo(UU, Fo.Lojz),
+          yU = eo,
+          qU = Fo.Jczw(this.__wbg_ptr, oU, yU);
+        if (qU[1]) throw ho(qU[0])
+      }
+      dP() {
+        return Fo.HG28(this.__wbg_ptr) >>> 0
+      }
+      uP() {
+        return Fo.TPSH(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const UU = Fo.UUcw();
+        return this.__wbg_ptr = UU, tU.register(this, this.__wbg_ptr, this), this
+      }
+      run(UU, oU) {
+        jU(UU, kU);
+        const yU = Fo.I51R(this.__wbg_ptr, UU.__wbg_ptr, oU);
+        if (yU[2]) throw ho(yU[1]);
+        return yU[0] >>> 0
+      }
+      XP(UU) {
+        const oU = Mo(UU, Fo.Lojz),
+          yU = eo;
+        Fo.zvWK(this.__wbg_ptr, oU, yU)
+      }
+      EP(UU) {
+        const oU = Mo(UU, Fo.Lojz),
+          yU = eo;
+        Fo.k54G(this.__wbg_ptr, oU, yU)
+      }
+    }
+    Symbol.dispose && (MU.prototype[Symbol.dispose] = MU.prototype.free);
+    class ZU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, gU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.xsEL(UU, 0)
+      }
+      cP(UU, oU) {
+        const yU = Zo(UU, Fo.Lojz),
+          qU = eo;
+        return Fo.NHq6(this.__wbg_ptr, yU, qU, oU) >>> 0
+      }
+      iP(UU, oU, yU) {
+        jU(UU, kU);
+        const qU = Zo(yU, Fo.Lojz),
+          RU = eo,
+          DU = Fo.N4sU(this.__wbg_ptr, UU.__wbg_ptr, oU, qU, RU);
+        if (DU[2]) throw ho(DU[1]);
+        return DU[0] >>> 0
+      }
+      WP(UU) {
+        return Fo.nTr5(this.__wbg_ptr, UU) >>> 0
+      }
+      constructor() {
+        const UU = Fo.TYFW();
+        return this.__wbg_ptr = UU, gU.register(this, this.__wbg_ptr, this), this
+      }
+      scan(UU, oU) {
+        jU(UU, kU);
+        const yU = Fo.jfHU(this.__wbg_ptr, UU.__wbg_ptr, oU);
+        if (yU[2]) throw ho(yU[1]);
+        return yU[0] >>> 0
+      }
+      yp(UU) {
+        const oU = Zo(UU, Fo.Lojz),
+          yU = eo;
+        Fo.jsX3(this.__wbg_ptr, oU, yU)
+      }
+      Up() {
+        return Fo.jZ7s(this.__wbg_ptr) >>> 0
+      }
+      fP() {
+        return Fo.b9Dt(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (ZU.prototype[Symbol.dispose] = ZU.prototype.free);
+    class nU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, LU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.Urzn(UU, 0)
+      }
+      Rp(UU) {
+        const oU = Fo.TMNC(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      compute(UU, oU, yU, qU) {
+        var RU = Vo(qU) ? 0 : To(qU, Fo.Lojz, Fo.E31j),
+          DU = eo;
+        const VU = Fo.rpOO(this.__wbg_ptr, UU, Vo(oU) ? Number.MAX_SAFE_INTEGER : oU | 0, yU, RU, DU);
+        if (VU[2]) throw ho(VU[1]);
+        return VU[0] >>> 0
+      }
+      Vp(UU) {
+        const oU = To(UU, Fo.Lojz, Fo.E31j),
+          yU = eo;
+        Fo.sQyU(this.__wbg_ptr, oU, yU)
+      }
+      kp() {
+        return Fo.N08C(this.__wbg_ptr)
+      }
+      Mp(UU) {
+        return Fo.BA0n(this.__wbg_ptr, UU) >>> 0
+      }
+      Zp() {
+        return Fo.vqYt(this.__wbg_ptr) >>> 0
+      }
+      np() {
+        return Fo.LC2f(this.__wbg_ptr) >>> 0
+      }
+      Tp(UU, oU) {
+        const yU = Fo.zCwB(this.__wbg_ptr, UU, oU);
+        if (yU[1]) throw ho(yU[0])
+      }
+      hp() {
+        return Fo.cp6u(this.__wbg_ptr) >>> 0
+      }
+      Pp() {
+        return Fo.twrJ(this.__wbg_ptr) >>> 0
+      }
+      mp() {
+        return Fo.OU1W(this.__wbg_ptr) >>> 0
+      }
+      Dp(UU, oU, yU) {
+        const qU = Mo(UU, Fo.Lojz),
+          RU = eo,
+          DU = Mo(oU, Fo.Lojz),
+          VU = eo,
+          kU = Fo.rOd4(this.__wbg_ptr, qU, RU, DU, VU, yU);
+        if (kU[1]) throw ho(kU[0])
+      }
+      wp() {
+        return Fo.rG8h(this.__wbg_ptr) >>> 0
+      }
+      mesh(UU, oU, yU, qU, RU) {
+        const DU = Fo.Xdiw(this.__wbg_ptr, UU, oU, yU, qU, RU);
+        if (DU[2]) throw ho(DU[1]);
+        return DU[0] >>> 0
+      }
+      constructor(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU, nU, TU, hU, PU, pU, mU, CU, wU, KU, FU, eU) {
+        const lU = ko(UU, Fo.Lojz),
+          sU = eo,
+          rU = no(oU, Fo.Lojz),
+          aU = eo,
+          OU = Mo(yU, Fo.Lojz),
+          JU = eo,
+          GU = Zo(qU, Fo.Lojz),
+          YU = eo,
+          QU = Zo(RU, Fo.Lojz),
+          AU = eo,
+          HU = Mo(DU, Fo.Lojz),
+          bU = eo,
+          xU = Mo(VU, Fo.Lojz),
+          NU = eo,
+          zU = no(kU, Fo.Lojz),
+          vU = eo,
+          tU = no(MU, Fo.Lojz),
+          gU = eo,
+          IU = Zo(ZU, Fo.Lojz),
+          BU = eo;
+        var jU = Vo(nU) ? 0 : ko(nU, Fo.Lojz),
+          SU = eo;
+        const dU = Mo(TU, Fo.Lojz),
+          uU = eo,
+          XU = Zo(hU, Fo.Lojz),
+          EU = eo;
+        var WU = Vo(PU) ? 0 : Zo(PU, Fo.Lojz),
+          cU = eo,
+          iU = Vo(pU) ? 0 : Zo(pU, Fo.Lojz),
+          fU = eo;
+        const Uo = no(mU, Fo.Lojz),
+          oo = eo,
+          yo = Fo.cnBQ(lU, sU, rU, aU, OU, JU, GU, YU, QU, AU, HU, bU, xU, NU, zU, vU, tU, gU, IU, BU, jU, SU, dU, uU, XU, EU, WU, cU, iU, fU, Uo, oo, CU, wU, KU, FU, eU);
+        if (yo[2]) throw ho(yo[1]);
+        return this.__wbg_ptr = yo[0], LU.register(this, this.__wbg_ptr, this), this
+      }
+      Cp(UU, oU) {
+        const yU = Mo(UU, Fo.Lojz),
+          qU = eo,
+          RU = Fo.uw8e(this.__wbg_ptr, yU, qU, oU);
+        if (RU[3]) throw ho(RU[2]);
+        var DU = uU(RU[0], RU[1]).slice();
+        return Fo.izQY(RU[0], 1 * RU[1], 1), DU
+      }
+      Kp(UU) {
+        Fo.fnfi(this.__wbg_ptr, Vo(UU) ? 16777215 : UU)
+      }
+      Fp(UU) {
+        return Fo.q1mc(this.__wbg_ptr, UU) >>> 0
+      }
+      sp() {
+        return Fo.nGIh(this.__wbg_ptr) >>> 0
+      }
+      lp() {
+        const UU = Fo.sXuL(this.__wbg_ptr);
+        if (UU[2]) throw ho(UU[1]);
+        return 0 !== UU[0]
+      }
+      rp() {
+        return Fo.Wj3Q(this.__wbg_ptr) >>> 0
+      }
+      ap() {
+        return Fo.YeVn(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (nU.prototype[Symbol.dispose] = nU.prototype.free);
+    class TU {
+      __destroy_into_raw() {
+        const UU = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, IU.unregister(this), UU
+      }
+      free() {
+        const UU = this.__destroy_into_raw();
+        Fo.nWNe(UU, 0)
+      }
+      compute(UU, oU, yU, qU) {
+        var RU = Vo(qU) ? 0 : To(qU, Fo.Lojz, Fo.E31j),
+          DU = eo;
+        const VU = Fo.qhez(this.__wbg_ptr, UU, Vo(oU) ? Number.MAX_SAFE_INTEGER : oU | 0, yU, RU, DU);
+        if (VU[2]) throw ho(VU[1]);
+        return VU[0] >>> 0
+      }
+      Vp(UU) {
+        const oU = To(UU, Fo.Lojz, Fo.E31j),
+          yU = eo;
+        Fo.ZTsi(this.__wbg_ptr, oU, yU)
+      }
+      Pp() {
+        return Fo.YZZ0(this.__wbg_ptr) >>> 0
+      }
+      mp() {
+        return Fo.rSy0(this.__wbg_ptr) >>> 0
+      }
+      Op(UU) {
+        const oU = Fo.xKTc(this.__wbg_ptr, UU);
+        if (oU[2]) throw ho(oU[1]);
+        return oU[0] >>> 0
+      }
+      constructor(UU, oU, yU, qU, RU, DU) {
+        const VU = ko(UU, Fo.Lojz),
+          kU = eo,
+          MU = no(oU, Fo.Lojz),
+          ZU = eo,
+          nU = Mo(yU, Fo.Lojz),
+          TU = eo,
+          hU = Zo(qU, Fo.Lojz),
+          PU = eo,
+          pU = Fo.t15N(VU, kU, MU, ZU, nU, TU, hU, PU, RU, DU);
+        if (pU[2]) throw ho(pU[1]);
+        return this.__wbg_ptr = pU[0], IU.register(this, this.__wbg_ptr, this), this
+      }
+      sp() {
+        return Fo.Q2lp(this.__wbg_ptr) >>> 0
+      }
+      lp() {
+        const UU = Fo.OzQy(this.__wbg_ptr);
+        if (UU[2]) throw ho(UU[1]);
+        return 0 !== UU[0]
+      }
+      rp() {
+        return Fo.DkpR(this.__wbg_ptr) >>> 0
+      }
+    }
 
-    function Cr(rr, Lr) {
-      for (const [tr, pr] of Lr) rr.setPlayerCosmetics(tr, pr);
-      if (null === pr.gameBridge.latest("connectedGame").websocketUrl) Kr.save(rr, Lr);
-      else
-        for (const [tr, sr] of Lr) pr.gameBridge.send("updateMyCosmetic", {
-          XK: tr,
-          MK: sr
-        })
+    function hU() {
+      const UU = Fo.lsBf();
+      var oU = dU(UU[0], UU[1]).slice();
+      return Fo.izQY(UU[0], 4 * UU[1], 4), oU
+    }
+
+    function PU(UU, oU) {
+      let yU, qU;
+      try {
+        const RU = ko(UU, Fo.Lojz),
+          DU = eo,
+          VU = To(oU, Fo.Lojz, Fo.E31j),
+          kU = eo,
+          MU = Fo.LBdJ(RU, DU, VU, kU);
+        return yU = MU[0], qU = MU[1], cU(MU[0], MU[1])
+      } finally {
+        Fo.izQY(yU, qU, 1)
+      }
+    }
+
+    function pU() {
+      const UU = Fo.tFPW();
+      var oU = dU(UU[0], UU[1]).slice();
+      return Fo.izQY(UU[0], 4 * UU[1], 4), oU
+    }
+
+    function mU(UU) {
+      return 0 !== Fo.oxEG(UU)
+    }
+
+    function CU(UU, oU) {
+      const yU = To(UU, Fo.Lojz, Fo.E31j),
+        qU = eo,
+        RU = Fo.uqQj(yU, qU, oU);
+      if (RU[1]) throw ho(RU[0])
+    }
+
+    function wU() {
+      Fo.KVOM()
+    }
+
+    function KU() {
+      return Fo.sbjW() >>> 0
+    }
+
+    function FU(UU) {
+      return 0 !== Fo.rfeg(UU)
+    }
+
+    function eU(UU) {
+      return 0 !== Fo.q94k(UU)
+    }
+
+    function lU(UU) {
+      Fo.OiuR(UU)
+    }
+
+    function sU() {
+      return Fo.z5Ae() >>> 0
+    }
+
+    function rU() {
+      return Fo.rgx6() >>> 0
+    }
+
+    function aU() {
+      return 0 !== Fo.P5O7()
+    }
+
+    function OU() {
+      const UU = Fo.nA4S();
+      var oU = dU(UU[0], UU[1]).slice();
+      return Fo.izQY(UU[0], 4 * UU[1], 4), oU
+    }
+
+    function JU() {
+      const UU = Fo.mOr7();
+      var oU = dU(UU[0], UU[1]).slice();
+      return Fo.izQY(UU[0], 4 * UU[1], 4), oU
+    }
+
+    function GU() {
+      const UU = Fo.XpzQ();
+      var oU = dU(UU[0], UU[1]).slice();
+      return Fo.izQY(UU[0], 4 * UU[1], 4), oU
+    }
+
+    function YU() {
+      return Fo.EqdS() >>> 0
+    }
+
+    function QU() {
+      Fo.POaD()
+    }
+
+    function AU() {
+      let UU, oU;
+      try {
+        const yU = Fo.UnlQ();
+        return UU = yU[0], oU = yU[1], cU(yU[0], yU[1])
+      } finally {
+        Fo.izQY(UU, oU, 1)
+      }
+    }
+
+    function HU(UU) {
+      Fo.Dvw9(BU(UU))
+    }
+
+    function bU() {
+      return {
+        __proto__: null,
+        LwIW: {
+          __proto__: null,
+          CNnw: function(UU, oU) {
+            return BU(Error(cU(UU, oU)))
+          },
+          oekl: function(UU, oU) {
+            throw new Error(cU(UU, oU))
+          },
+          KfBm: function(UU) {
+            qo(UU).call()
+          },
+          aDjf: function(UU, oU) {
+            console.error(cU(UU, oU))
+          },
+          lU0I: function() {
+            return performance.now()
+          },
+          svFc: function(UU) {
+            ho(UU)
+          }
+        }
+      }
+    }
+    Symbol.dispose && (TU.prototype[Symbol.dispose] = TU.prototype.free);
+    const xU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.VnOU(UU, 1))),
+      NU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.MXYT(UU, 1))),
+      zU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.nXF7(UU, 1))),
+      vU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.Sx9x(UU, 1))),
+      tU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.gWG3(UU, 1))),
+      gU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.xsEL(UU, 1))),
+      LU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.Urzn(UU, 1))),
+      IU = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((UU => Fo.nWNe(UU, 1)));
+
+    function BU(UU) {
+      Do === Ro.length && Ro.push(Ro.length + 1);
+      const oU = Do;
+      return Do = Ro[oU], Ro[oU] = UU, oU
+    }
+
+    function jU(UU, oU) {
+      if (!(UU instanceof oU)) throw new Error(`expected instance of ${oU.name}`)
+    }
+
+    function SU(UU, oU) {
+      return UU >>>= 0, EU().subarray(UU / 8, UU / 8 + oU)
+    }
+
+    function dU(UU, oU) {
+      return UU >>>= 0, Uo().subarray(UU / 4, UU / 4 + oU)
+    }
+
+    function uU(UU, oU) {
+      return UU >>>= 0, yo().subarray(UU / 1, UU / 1 + oU)
+    }
+    let XU = null;
+
+    function EU() {
+      return null !== XU && 0 !== XU.byteLength || (XU = new Float64Array(Fo.memory.buffer)), XU
+    }
+    let WU = null;
+
+    function cU(UU, oU) {
+      return function(UU, oU) {
+        mo += oU, mo >= po && (Po = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), Po.decode(), mo = oU);
+        return Po.decode(yo().subarray(UU, UU + oU))
+      }(UU >>> 0, oU)
+    }
+    let iU = null;
+    let fU = null;
+
+    function Uo() {
+      return null !== fU && 0 !== fU.byteLength || (fU = new Uint32Array(Fo.memory.buffer)), fU
+    }
+    let oo = null;
+
+    function yo() {
+      return null !== oo && 0 !== oo.byteLength || (oo = new Uint8Array(Fo.memory.buffer)), oo
+    }
+
+    function qo(UU) {
+      return Ro[UU]
+    }
+    let Ro = new Array(1024).fill(void 0);
+    Ro.push(void 0, null, !0, !1);
+    let Do = Ro.length;
+
+    function Vo(UU) {
+      return void 0 === UU || null === UU
+    }
+
+    function ko(UU, oU) {
+      const yU = oU(2 * UU.length, 2) >>> 0;
+      return (null !== iU && 0 !== iU.byteLength || (iU = new Uint16Array(Fo.memory.buffer)), iU).set(UU, yU / 2), eo = UU.length, yU
+    }
+
+    function Mo(UU, oU) {
+      const yU = oU(4 * UU.length, 4) >>> 0;
+      return Uo().set(UU, yU / 4), eo = UU.length, yU
+    }
+
+    function Zo(UU, oU) {
+      const yU = oU(1 * UU.length, 1) >>> 0;
+      return yo().set(UU, yU / 1), eo = UU.length, yU
+    }
+
+    function no(UU, oU) {
+      const yU = oU(8 * UU.length, 8) >>> 0;
+      return EU().set(UU, yU / 8), eo = UU.length, yU
+    }
+
+    function To(UU, oU, yU) {
+      if (void 0 === yU) {
+        const yU = Co.encode(UU),
+          qU = oU(yU.length, 1) >>> 0;
+        return yo().subarray(qU, qU + yU.length).set(yU), eo = yU.length, qU
+      }
+      let qU = UU.length,
+        RU = oU(qU, 1) >>> 0;
+      const DU = yo();
+      let VU = 0;
+      for (; VU < qU; VU++) {
+        const oU = UU.charCodeAt(VU);
+        if (oU > 127) break;
+        DU[RU + VU] = oU
+      }
+      if (VU !== qU) {
+        0 !== VU && (UU = UU.slice(VU)), RU = yU(RU, qU, qU = VU + 3 * UU.length, 1) >>> 0;
+        const oU = yo().subarray(RU + VU, RU + qU);
+        VU += Co.encodeInto(UU, oU).written, RU = yU(RU, qU, VU, 1) >>> 0
+      }
+      return eo = VU, RU
+    }
+
+    function ho(UU) {
+      const oU = qo(UU);
+      return function(UU) {
+        UU < 1028 || (Ro[UU] = Do, Do = UU)
+      }(UU), oU
+    }
+    let Po = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    Po.decode();
+    const po = 2146435072;
+    let mo = 0;
+    const Co = new TextEncoder;
+    "encodeInto" in Co || (Co.encodeInto = function(UU, oU) {
+      const yU = Co.encode(UU);
+      return oU.set(yU), {
+        read: UU.length,
+        written: yU.length
+      }
+    });
+    let wo, Ko, Fo, eo = 0;
+
+    function so(UU, oU) {
+      return Ko = UU, Fo = UU.exports, wo = oU, XU = null, WU = null, iU = null, fU = null, oo = null, Fo.YYjO(), Fo
+    }
+
+    function ro(UU) {
+      if (void 0 !== Fo) return Fo;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module: UU
+      } = UU) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const oU = bU();
+      UU instanceof WebAssembly.Module || (UU = new WebAssembly.Module(UU));
+      return so(new WebAssembly.Instance(UU, oU), UU)
+    }
+    async function ao(UU) {
+      if (void 0 !== Fo) return Fo;
+      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
+        module_or_path: UU
+      } = UU) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const oU = bU();
+      ("string" === typeof UU || "function" === typeof Request && UU instanceof Request || "function" === typeof URL && UU instanceof URL) && (UU = fetch(UU));
+      const {
+        instance: yU,
+        module: qU
+      } = await async function(UU, oU) {
+        if ("function" === typeof Response && UU instanceof Response) {
+          if (!UU.ok) throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching '${UU.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(UU, oU)
+          } catch (yU) {
+            if (! function(UU) {
+                switch (UU) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(UU.type) || "application/wasm" === UU.headers.get("Content-Type")) throw yU;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", yU)
+          }
+          const qU = await UU.arrayBuffer();
+          return await WebAssembly.instantiate(qU, oU)
+        } {
+          const yU = await WebAssembly.instantiate(UU, oU);
+          return yU instanceof WebAssembly.Instance ? {
+            instance: yU,
+            module: UU
+          } : yU
+        }
+      }(await UU, oU);
+      return so(yU, qU)
     }
   },
-  35814: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => vr,
-      g: () => Sr,
-      j: () => ar,
-      k: () => Br
+  38624: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU,
+      f: () => kU,
+      h: () => MU
     });
-    var pr = tr(160),
-      sr = tr(1407),
-      Kr = tr(1330),
-      Cr = tr(1244),
-      br = tr(1987);
-    const kr = {
-      offline: "homePage:onboardingNameNoAccount",
-      outdated: "general:updatedReloading",
-      busy: "homePage:changeNameTooFast",
-      server: "homePage:changeNameFailed"
+    var qU = yU(38633),
+      RU = yU(2814),
+      DU = yU(38636);
+    const VU = {
+      name: RU.d,
+      url: () => new yU.U(yU(38645)),
+      init: qU.default,
+      bindings: qU
     };
 
-    function Sr(rr) {
-      return kr[rr]
+    function kU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU,
+        oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VU,
+        yU = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, DU.k)(UU, oU, yU)
     }
 
-    function Rr(rr) {
-      return (0, br.b)(rr) ? "outdated" : rr instanceof pr.d ? 429 === rr.httpCode ? "busy" : "server" : "offline"
+    function MU(UU) {
+      return (0, RU.G)((() => UU), qU, VU)
     }
-
-    function Nr(rr, Lr, tr) {
-      return (0, Cr.postJsonWithMetricsCookiesAndJsonResponse)(`${Kr.clientSideServerUrls.indexUrl}${Lr}`, tr, {
-        retries: 3
-      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Lr, rr), {
-        outcome: "failed",
-        failure: Rr(rr)
-      })))
-    }
-
-    function yr(rr) {
-      return "outcome" in rr && "failed" === rr.outcome
-    }
-
-    function qr(rr) {
-      return console.error("Error when trying to get with new name from DB", rr), {
-        outcome: "refused",
-        message: rr
-      }
-    }
-    async function Br(rr) {
-      const Lr = await Nr(rr, "/index/name/random", {});
-      return yr(Lr) ? Lr : "err" in Lr ? qr(Lr.err) : (rr.setPlayerName(Lr.name), {
-        outcome: "changed",
-        name: Lr.name
+  },
+  38609: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      return new Error(`${UU}: ${oU instanceof Error?`${oU.name}: ${oU.message}`:String(oU)}`, {
+        cause: oU
       })
     }
-    async function ar(rr, Lr) {
-      const tr = await Nr(rr, "/index/name/update", {
-        name: Lr
-      });
-      return yr(tr) ? tr : "err" in tr ? qr(tr.err) : tr.nameExists ? {
-        outcome: "taken"
-      } : (rr.setPlayerName(Lr), {
-        outcome: "changed",
-        name: Lr
-      })
+    yU.d(oU, {
+      d: () => qU
+    })
+  },
+  38605: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU,
+      g: () => MU
+    });
+    var qU = yU(2817),
+      RU = yU(8121),
+      DU = yU(38609);
+
+    function VU() {
+      return new URL(new yU.U(yU(38617)).href, globalThis.location?.href).href
+    }
+    let kU = null;
+
+    function MU() {
+      return kU ??= (async () => (0, qU.M)(new URL(VU()), (0, RU.d)("bloxd_wasm_textures")))().catch((UU => {
+        throw (0, DU.d)((0, qU.Q)(UU), UU)
+      })), kU
+    }
+  },
+  38591: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => DU,
+      i: () => MU,
+      m: () => VU,
+      o: () => RU
+    });
+    const qU = /^alloc_failed (\d+) bytes$/;
+
+    function RU(UU, oU) {
+      return DU(UU, oU) ? `trap=alloc_failed ${oU} bytes` : `trap=${UU}`
     }
 
-    function er(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const pr = 1 === Lr ? 1 : 10 ** (Lr - 1),
-        Kr = String(pr + Math.floor(tr() * (10 ** Lr - pr)));
-      return `${rr.slice(0,sr.f-Lr)}${Kr}`
+    function DU(UU, oU) {
+      return "unreachable" === UU && oU > 0
     }
-    const Zr = [1, 2, 3, 4];
-    async function vr(rr, Lr) {
-      const tr = await ar(rr, Lr);
-      if ("taken" !== tr.outcome) return tr;
-      for (const pr of Zr) {
-        const tr = er(Lr, pr),
-          sr = await ar(rr, tr);
-        if ("taken" !== sr.outcome) return sr
-      }
+
+    function VU(UU, oU, yU) {
+      const qU = function(UU) {
+        return UU instanceof WebAssembly.RuntimeError ? /unreachable/i.test(UU.message) ? "unreachable" : /out of bounds/i.test(UU.message) ? "out_of_bounds" : "runtime_error" : (UU instanceof RangeError || UU instanceof Error && "InternalError" === UU.name) && /call stack|recursion/i.test(UU.message) ? "stack_overflow" : "js_error"
+      }(UU);
+      if ("unreachable" !== qU) return {
+        kind: qU,
+        panic: null,
+        refusedBytes: 0
+      };
+      const RU = oU(),
+        DU = yU();
       return {
-        outcome: "taken"
+        kind: qU,
+        panic: DU > 0 ? null : RU,
+        refusedBytes: DU
       }
+    }
+    const kU = 300;
+
+    function MU(UU) {
+      return UU.replace(/\s*\n\s*/g, " / ").slice(0, kU)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

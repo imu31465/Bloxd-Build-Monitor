@@ -1,1093 +1,786 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  10323: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Dr,
-      h: () => Wr
+  39550: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => CU,
+      d: () => wU,
+      h: () => hU,
+      i: () => TU
     });
-    var pr = tr(72),
-      sr = tr(33),
-      Kr = tr(3754),
-      Cr = tr(4970),
-      br = tr(10330);
-    const kr = 6,
-      Sr = 4,
-      Rr = ["HudMove-inventory", "HudLocked-inventory"];
+    var qU = yU(36417),
+      RU = yU(3796),
+      DU = yU(3799),
+      VU = yU(10471),
+      kU = yU(1793),
+      MU = yU(68),
+      ZU = yU(76),
+      nU = yU(1548);
 
-    function Nr(rr) {
-      let {
-        left: Lr,
-        right: tr,
-        height: pr,
-        rowTop: sr,
-        besideBottom: Kr,
-        obstacles: Cr
-      } = rr;
-      const br = Cr.filter((rr => rr.left < tr + kr && rr.right > Lr - kr));
-      let Rr = Kr;
-      for (let kr = 0; kr <= br.length; kr++) {
-        const rr = br.filter((rr => rr.top < Rr + Sr && rr.bottom > Rr - pr - Sr));
-        if (0 === rr.length) break;
-        Rr = Math.min(...rr.map((rr => rr.top))) - Sr
-      }
-      return Rr === Kr ? null : Math.ceil(sr - Rr)
-    }
-
-    function yr(rr) {
-      let {
-        start: Lr,
-        end: tr,
-        width: pr,
-        zoneRight: sr
-      } = rr;
-      const Kr = Math.max(0, Math.floor(tr - Lr - pr));
-      return null === sr ? 0 : Math.min(Kr, Math.max(0, Math.ceil(sr + kr - Lr)))
-    }
-
-    function qr(rr) {
-      var Lr;
-      const tr = rr.querySelector(".JoystickZone"),
-        pr = null === tr || void 0 === tr ? void 0 : tr.getBoundingClientRect();
-      if (!tr || !pr || 0 === pr.width) return null;
-      const sr = null === (Lr = tr.parentElement) || void 0 === Lr ? void 0 : Lr.getBoundingClientRect();
-      return sr && sr.width > 0 ? Math.min(pr.right, sr.left + sr.width * Br) : pr.right
-    }
-    const Br = .35;
-
-    function ar(rr) {
-      return Array.from(rr.children).filter((rr => !rr.classList.contains("HotBarRow")))
-    }
-
-    function er(rr) {
-      return function(rr) {
-        const Lr = [],
-          tr = (rr, pr) => {
-            const sr = rr.getBoundingClientRect();
-            if (sr.width > 0 && sr.height > 0) Lr.push(rr);
-            else if (pr < 2)
-              for (const Lr of Array.from(rr.children)) tr(Lr, pr + 1)
-          };
-        for (const pr of rr) tr(pr, 0);
-        return Lr
-      }(ar(rr).flatMap((rr => rr.classList.contains("AuraBarWrapper") ? [] : rr.classList.contains("BottomScreenStatBarList") ? Array.from(rr.children) : [rr]))).filter((rr => !rr.matches(Zr)))
-    }
-    const Zr = "[data-over-keys]",
-      vr = 8;
-
-    function wr(rr, Lr, tr) {
-      const pr = (rr.top + rr.bottom) / 2;
-      let sr = rr.bottom;
-      for (let Cr = 0; Cr <= Lr.length; Cr++) {
-        const tr = sr - (rr.bottom - rr.top),
-          Kr = Lr.filter((Lr => Lr.left < rr.right && Lr.right > rr.left && Lr.top < sr + vr && Lr.bottom > tr));
-        if (0 === Kr.length) break;
-        const Cr = Kr.reduce(((rr, Lr) => Lr.top < rr.top ? Lr : rr));
-        if (Cr.top < pr && Cr.bottom < rr.bottom) return 0;
-        sr = Cr.top - vr
-      }
-      const Kr = Math.ceil(rr.bottom - sr);
-      return rr.top - Kr < tr ? 0 : Kr
-    }
-
-    function xr(rr, Lr) {
-      var tr;
-      const pr = null === (tr = rr.querySelector(":scope > .AuraBarWrapper")) || void 0 === tr ? void 0 : tr.getBoundingClientRect();
-      return (pr && pr.height > 0 ? pr.top : Lr) - Sr
-    }
-    const jr = ".BottomScreenMessage, [data-passing-over-row]";
-
-    function gr(rr, Lr, tr, pr, sr) {
-      const Kr = rr => rr.map((rr => rr.getBoundingClientRect())),
-        Cr = Nr({
-          ...tr,
-          obstacles: Kr(tr.obstacles.filter((rr => !rr.matches(jr))))
-        }),
-        br = Lr.ownerDocument.defaultView,
-        kr = `${null===br||void 0===br?void 0:br.innerWidth}x${null===br||void 0===br?void 0:br.innerHeight}:${pr}:${Math.round(tr.rowTop)}`,
-        Sr = rr.get(Lr),
-        Rr = (null === Sr || void 0 === Sr ? void 0 : Sr.at) === kr ? (yr = Sr.rise, qr = Cr, null === yr ? qr : null === qr ? yr : Math.max(yr, qr)) : Cr;
-      var yr, qr;
-      const Br = Nr({
-        ...tr,
-        besideBottom: null === Rr ? tr.besideBottom : tr.rowTop - Rr,
-        obstacles: Kr(tr.obstacles)
-      });
-      return sr && rr.set(Lr, {
-        at: kr,
-        rise: Rr
-      }), null !== Br && void 0 !== Br ? Br : Rr
-    }
-
-    function cr(rr, Lr, tr, pr) {
-      var sr;
-      return (null === Lr || void 0 === Lr ? void 0 : Lr.shift) !== tr.shift && rr.style.setProperty(pr.shift, `${tr.shift}px`), (null === Lr || void 0 === Lr ? void 0 : Lr.rise) !== tr.rise && function(rr, Lr, tr, pr) {
-        rr.classList.toggle(Lr, null !== pr), null === pr ? rr.style.removeProperty(tr) : rr.style.setProperty(tr, `${pr}px`)
-      }(rr, pr.riseClass, pr.rise, tr.rise), (null !== (sr = null === Lr || void 0 === Lr ? void 0 : Lr.shift) && void 0 !== sr ? sr : 0) !== tr.shift
-    }
-    const lr = new WeakMap,
-      fr = new WeakMap,
-      ur = new WeakMap,
-      Hr = new WeakMap,
-      Er = "(orientation: portrait) and (max-width: 600px)";
-
-    function Yr(rr, Lr) {
-      const tr = rr.getBoundingClientRect();
-      if (0 === tr.width) return null;
-      const pr = [tr, ...Array.from(rr.children).filter((rr => !(rr => Lr.contains(rr.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(rr))).map((rr => rr.getBoundingClientRect())).filter((rr => rr.width > 0))];
-      return {
-        left: Math.min(...pr.map((rr => rr.left))),
-        top: Math.min(...pr.map((rr => rr.top))),
-        right: Math.max(...pr.map((rr => rr.right))),
-        bottom: Math.max(...pr.map((rr => rr.bottom)))
-      }
-    }
-
-    function Fr(rr) {
-      var Lr, tr, pr;
-      const sr = rr.documentElement.classList;
-      if (!sr.contains("TouchHotbar") || !sr.contains("TouchHotbarKeysAbove") || Rr.some((rr => sr.contains(rr))) || !1 !== (null === (Lr = rr.defaultView) || void 0 === Lr || null === (tr = Lr.matchMedia) || void 0 === tr ? void 0 : tr.call(Lr, Er).matches)) return !1;
-      const Kr = rr.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        Cr = null === Kr || void 0 === Kr ? void 0 : Kr.closest(".BottomMiddleElements"),
-        br = null === Kr || void 0 === Kr ? void 0 : Kr.parentElement,
-        kr = null === br || void 0 === br ? void 0 : br.querySelector(".HotBarGameItemsContainer");
-      if (!Kr || !Cr || !br || !kr || Cr.classList.contains("TouchInventoryOpen") || Kr.querySelector("[data-pressing]")) return !1;
-      const Sr = Yr(Kr, sr),
-        Nr = ur.get(Cr),
-        Br = {
-          shift: 0,
-          rise: null
-        };
-      let ar = 0;
-      if (Sr) {
-        var Zr;
-        const Lr = kr.getBoundingClientRect(),
-          tr = Sr.right - Sr.left,
-          pr = Sr.bottom - Sr.top;
-        Br.shift = yr({
-          start: Lr.left,
-          end: Lr.right,
-          width: tr,
-          zoneRight: qr(rr)
-        });
-        const Kr = br.getBoundingClientRect().top,
-          Rr = xr(Cr, Kr),
-          vr = er(Cr).filter((rr => !rr.classList.contains("BottomScreenMessage"))),
-          wr = (null !== (Zr = null === Nr || void 0 === Nr ? void 0 : Nr.shift) && void 0 !== Zr ? Zr : 0) === Br.shift,
-          jr = (rr, sr) => {
-            const br = Lr.left + sr;
-            return gr(rr, Cr, {
-              left: br,
-              right: br + tr,
-              height: pr,
-              rowTop: Kr,
-              besideBottom: Rr,
-              obstacles: vr
-            }, `${Math.round(Lr.left)}+${sr}:${Math.round(tr)}x${Math.round(pr)}`, wr)
-          };
-        if (Br.rise = jr(lr, Br.shift), 0 !== Br.shift && (sr.contains("HudMove-shop") || sr.contains("HudMove-bag"))) {
-          const rr = rr => null === rr ? Rr : Kr - rr;
-          ar = Math.round(rr(jr(fr, 0)) - rr(Br.rise))
-        }
-      }
-      return ur.set(Cr, Br), (null !== (pr = Hr.get(Cr)) && void 0 !== pr ? pr : 0) !== ar && (0 === ar ? Cr.style.removeProperty("--touch-keys-above-moved-drop") : Cr.style.setProperty("--touch-keys-above-moved-drop", `${ar}px`), Hr.set(Cr, ar)), cr(Cr, Nr, Br, {
-        shift: "--touch-keys-above-shift",
-        riseClass: "KeysAboveUp",
-        rise: "--touch-keys-above-rise"
+    function TU() {
+      var UU;
+      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
+        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
       })
     }
-    const ir = new WeakMap,
-      nr = new WeakMap;
 
-    function Dr(rr) {
-      Tr(rr) && Tr(rr),
-        function(rr) {
-          Fr(rr) && Fr(rr)
-        }(rr),
-        function(rr) {
-          const Lr = rr.querySelector(".BottomMiddleElements"),
-            tr = Lr ? Array.from(Lr.querySelectorAll(Zr)) : [];
-          if (0 === tr.length || rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-          const pr = Array.from(rr.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(br.d).filter((rr => null !== rr));
-          for (const sr of tr) {
-            const rr = sr.getBoundingClientRect(),
-              Lr = parseFloat(sr.style.getPropertyValue("--over-keys-lift")) || 0,
-              tr = rr.width > 0 ? wr({
-                left: rr.left,
-                top: rr.top + Lr,
-                right: rr.right,
-                bottom: rr.bottom + Lr
-              }, pr, 0) : 0;
-            tr !== Lr && (0 === tr ? sr.style.removeProperty("--over-keys-lift") : sr.style.setProperty("--over-keys-lift", `${tr}px`))
-          }
-        }(rr)
-    }
-
-    function Tr(rr) {
-      var Lr, tr, pr;
-      const sr = rr.documentElement.classList;
-      if (!sr.contains("TouchHotbar") || sr.contains("TouchHotbarKeysAbove") || Rr.some((rr => sr.contains(rr))) || null === (Lr = rr.defaultView) || void 0 === Lr || null === (tr = Lr.matchMedia) || void 0 === tr || !tr.call(Lr, Jr).matches) return !1;
-      const Kr = rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Cr = null === Kr || void 0 === Kr ? void 0 : Kr.parentElement,
-        br = null === Kr || void 0 === Kr ? void 0 : Kr.closest(".BottomMiddleElements"),
-        kr = null === br || void 0 === br ? void 0 : br.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!Kr || !Cr || !br || !kr || br.classList.contains("TouchInventoryOpen")) return !1;
-      const Sr = Kr.getBoundingClientRect();
-      if (0 === Sr.width) return !1;
-      const Nr = kr.getBoundingClientRect(),
-        Br = Cr.getBoundingClientRect().top,
-        ar = yr({
-          start: Nr.left,
-          end: Nr.right,
-          width: Sr.width,
-          zoneRight: qr(rr)
-        }),
-        Zr = ir.get(br),
-        vr = Nr.left + ar,
-        wr = {
-          shift: ar,
-          rise: gr(nr, br, {
-            left: vr,
-            right: vr + Sr.width,
-            height: Sr.height,
-            rowTop: Br,
-            besideBottom: xr(br, Br),
-            obstacles: er(br)
-          }, `${ar}:${Math.round(Sr.width)}`, (null !== (pr = null === Zr || void 0 === Zr ? void 0 : Zr.shift) && void 0 !== pr ? pr : 0) === ar)
-        };
-      return ir.set(br, wr), cr(br, Zr, wr, {
-        shift: "--touch-shop-above-shift",
-        riseClass: "ShopAboveUp",
-        rise: "--touch-shop-above-rise"
+    function hU(UU) {
+      var oU;
+      let {
+        show: yU
+      } = UU;
+      (0, kU.l)(RU.f, (0, RU.D)());
+      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
+      return (0, MU.useEffect)((() => {
+        var UU;
+        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
+      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
+        showing: yU,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
       })
     }
-    const Jr = "(orientation: landscape) and (max-height: 500px)";
+    const PU = new Map,
+      pU = new Set;
 
-    function Wr(rr, Lr, tr) {
-      (0, pr.useLayoutEffect)((() => {
-        var Lr;
-        const pr = null === (Lr = rr.current) || void 0 === Lr ? void 0 : Lr.closest(".BottomMiddleElements");
-        if (!pr || tr) return;
-        const br = new ResizeObserver((() => {
-            Nr(!1)
-          })),
-          kr = () => {
-            br.disconnect();
-            const rr = document.querySelector(".JoystickZone");
-            for (const Lr of [rr, pr, pr.querySelector(".HotBarGameItemsContainer"), ...er(pr), ...pr.querySelectorAll(Zr)]) Lr && br.observe(Lr)
-          };
-        let Sr = null,
-          Rr = !1;
-        const Nr = rr => {
-            Rr ||= rr, Sr ??= requestAnimationFrame((() => {
-              Sr = null, Rr && (Rr = !1, kr()), Dr(document)
-            }))
-          },
-          yr = new MutationObserver((() => {
-            Nr(!0)
-          }));
-        yr.observe(pr, {
-          childList: !0
-        });
-        for (const rr of ar(pr)) yr.observe(rr, {
-          childList: !0,
-          subtree: !0
-        });
-        Dr(document), kr();
-        const qr = () => {
-            Nr(!0)
-          },
-          Br = [(0, sr.o)(Kr.g, qr), (0, sr.o)(Cr.e, qr)],
-          vr = new MutationObserver((() => {
-            Nr(!1)
-          }));
-        return rr.current && vr.observe(rr.current, {
-          attributes: !0,
-          attributeFilter: ["data-pressing"],
-          subtree: !0
-        }), () => {
-          vr.disconnect(), null !== Sr && cancelAnimationFrame(Sr), br.disconnect(), yr.disconnect();
-          for (const rr of Br) rr()
+    function mU(UU, oU) {
+      oU ? PU.set(UU, oU) : PU.delete(UU);
+      for (const yU of pU) yU()
+    }
+
+    function CU(UU) {
+      let {
+        placement: oU = "bottom"
+      } = UU;
+      const yU = (0, MU.useRef)(null);
+      return (0, MU.useLayoutEffect)((() => {
+        const UU = yU.current;
+        return mU(oU, UU), () => {
+          PU.get(oU) === UU && mU(oU, null)
         }
-      }), [rr, Lr, tr])
-    }
-  },
-  10330: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => Nr,
-      f: () => ar
-    });
-    var pr = tr(72),
-      sr = tr(33),
-      Kr = tr(10316),
-      Cr = tr(3754),
-      br = tr(10321),
-      kr = tr(10318),
-      Sr = tr(4970);
-
-    function Rr(rr) {
-      const Lr = rr.getBoundingClientRect();
-      return Lr.width > 0 && Lr.height > 0 ? (0, Kr.h)(Lr) : null
-    }
-
-    function Nr(rr) {
-      const Lr = rr.ownerDocument.documentElement.classList,
-        tr = rr.classList.contains("ShopKey") ? "HudHide-shop" : rr.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== tr && (Lr.contains(tr) || Lr.contains("HudHide-inventory")) ? null : Rr(rr)
-    }
-
-    function yr(rr) {
-      const Lr = Rr(rr),
-        tr = rr.firstElementChild;
-      if (null === Lr) return null;
-      const {
-        x: pr,
-        y: sr
-      } = (0, Kr.c)(Lr), Cr = tr.offsetWidth / 2, br = tr.offsetHeight / 2;
-      return {
-        left: pr - Cr,
-        top: sr - br,
-        right: pr + Cr,
-        bottom: sr + br
-      }
-    }
-    const qr = `.TouchInventoryKey, .TouchSprintKey, ${Cr.c}`;
-
-    function Br(rr, Lr) {
-      const tr = Lr.map((Lr => {
-        const tr = rr.ownerDocument.createElement("div");
-        return tr.className = `TouchSlotProbe TouchSlot${Lr}`, {
-          slot: Lr,
-          probe: tr
+      }), [oU]), (0, nU.jsx)("div", {
+        ref: yU,
+        id: `clientGameHud-${oU}`,
+        style: {
+          display: "contents"
         }
+      })
+    }
+
+    function wU(UU) {
+      let {
+        children: oU,
+        placement: yU = "bottom"
+      } = UU;
+      const [qU, RU] = (0, MU.useState)((() => {
+        var UU;
+        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
       }));
-      rr.append(...tr.map((rr => {
-        let {
-          probe: Lr
-        } = rr;
-        return Lr
-      })));
-      try {
-        const pr = tr.map((rr => {
-          let {
-            slot: Lr,
-            probe: tr
-          } = rr;
-          return {
-            slot: Lr,
-            face: Rr(tr)
-          }
-        }));
-        if (pr.every((rr => {
-            let {
-              face: Lr
-            } = rr;
-            return null === Lr
-          }))) return null;
-        const sr = [...rr.querySelectorAll(":scope > .TouchKeyHit")].filter((rr => rr.classList.contains("BoostKey") || !Lr.some((Lr => rr.classList.contains(`TouchSlot${Lr}`))))).map(yr),
-          Cr = [...rr.ownerDocument.querySelectorAll(qr)].map(Nr);
-        return function(rr, Lr) {
-          const tr = [...Lr],
-            pr = [],
-            sr = [];
-          for (const {
-              face: br,
-              slot: Sr
-            }
-            of rr) null !== br && (tr.some((rr => (0, Kr.o)(br, rr, kr.c))) ? sr.push(Sr) : (pr.push(Sr), tr.push(br)));
-          const Cr = [...pr, ...sr];
-          return rr.map((rr => {
-            let {
-              slot: Lr,
-              face: tr
-            } = rr;
-            return null === tr ? Lr : Cr.shift()
-          }))
-        }(pr, [...sr, ...Cr].filter((rr => null !== rr)))
-      } finally {
-        for (const {
-            probe: rr
-          }
-          of tr) rr.remove()
-      }
-    }
-
-    function ar(rr, Lr) {
-      const [tr, Kr] = (0, pr.useState)((() => (0, br.k)(rr)));
-      return (0, pr.useLayoutEffect)((() => {
-        var tr;
-        const pr = Lr.current;
-        if (!pr) return;
-        const kr = (0, br.k)(rr),
-          Rr = () => {
-            const rr = Br(pr, kr);
-            Kr((Lr => {
-              const tr = null !== rr && void 0 !== rr ? rr : Lr.length === kr.length ? Lr : kr;
-              return tr.join() === Lr.join() ? Lr : tr
-            }))
-          };
-        Rr(), window.addEventListener("resize", Rr);
-        const Nr = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Rr);
-        null === Nr || void 0 === Nr || Nr.observe(null !== (tr = pr.closest(".BottomRightElements")) && void 0 !== tr ? tr : pr);
-        const yr = [(0, sr.o)(Cr.g, Rr), (0, sr.o)(Sr.e, Rr), (0, sr.o)(Cr.u, Rr)];
-        return () => {
-          window.removeEventListener("resize", Rr), null === Nr || void 0 === Nr || Nr.disconnect();
-          for (const rr of yr) rr()
-        }
-      }), [rr, Lr]), tr.length === (0, br.k)(rr).length ? tr : (0, br.k)(rr)
-    }
-  },
-  10316: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      A: () => Nr,
-      B: () => kr,
-      D: () => yr,
-      E: () => Sr,
-      I: () => Br,
-      K: () => Kr,
-      c: () => sr,
-      d: () => br,
-      h: () => pr,
-      l: () => ar,
-      o: () => qr,
-      r: () => Rr,
-      u: () => Cr,
-      y: () => er
-    });
-    const pr = rr => ({
-      left: rr.left,
-      top: rr.top,
-      right: rr.right,
-      bottom: rr.bottom
-    });
-
-    function sr(rr) {
-      return {
-        x: (rr.left + rr.right) / 2,
-        y: (rr.top + rr.bottom) / 2
-      }
-    }
-
-    function Kr(rr) {
-      return 0 === rr.length ? null : rr.reduce(((rr, Lr) => ({
-        left: Math.min(rr.left, Lr.left),
-        top: Math.min(rr.top, Lr.top),
-        right: Math.max(rr.right, Lr.right),
-        bottom: Math.max(rr.bottom, Lr.bottom)
-      })))
-    }
-
-    function Cr(rr, Lr) {
-      const tr = Math.max(0, (Lr - (rr.right - rr.left)) / 2),
-        pr = Math.max(0, (Lr - (rr.bottom - rr.top)) / 2);
-      return {
-        left: rr.left - tr,
-        top: rr.top - pr,
-        right: rr.right + tr,
-        bottom: rr.bottom + pr
-      }
-    }
-
-    function br(rr, Lr) {
-      return Lr.x >= rr.left && Lr.x <= rr.right && Lr.y >= rr.top && Lr.y <= rr.bottom
-    }
-
-    function kr(rr, Lr, tr) {
-      let pr = null,
-        Kr = 1 / 0;
-      for (const {
-          id: sr,
-          box: Cr
-        }
-        of Lr) {
-        const Lr = (Cr.right - Cr.left) * (Cr.bottom - Cr.top);
-        br(Cr, rr) && Lr < Kr && (Kr = Lr, pr = sr)
-      }
-      if (null !== pr) return pr;
-      let kr = 1 / 0;
-      for (const {
-          id: Sr,
-          box: Rr
-        }
-        of Lr) {
-        if (!br(Cr(Rr, tr), rr)) continue;
-        const Lr = sr(Rr),
-          Kr = Math.hypot(rr.x - Lr.x, rr.y - Lr.y);
-        Kr < kr && (kr = Kr, pr = Sr)
-      }
-      return pr
-    }
-
-    function Sr(rr, Lr, tr) {
-      return {
-        left: tr.left,
-        top: tr.top,
-        right: rr - tr.right,
-        bottom: Lr - tr.bottom
-      }
-    }
-
-    function Rr(rr, Lr, tr, pr) {
-      const sr = (rr, Lr, tr) => Math.max(Math.min(Lr, 0), Math.min(Math.max(tr, 0), rr));
-      return {
-        x: sr(Lr, pr.left - rr.left, pr.right - rr.right),
-        y: sr(tr, pr.top - rr.top, pr.bottom - rr.bottom)
-      }
-    }
-
-    function Nr(rr, Lr, tr, pr, sr) {
-      const Kr = rr.dx * pr + Lr,
-        Cr = rr.dy * sr + tr,
-        br = rr => Math.max(-1, Math.min(1, rr));
-      return {
-        dx: br(Kr / pr),
-        dy: br(Cr / sr)
-      }
-    }
-
-    function yr(rr, Lr, tr, pr) {
-      return Lr <= 0 || tr <= 0 ? 1 : Math.max(.05, Math.min(1, rr / Lr, pr / tr))
-    }
-
-    function qr(rr, Lr, tr) {
-      return Math.min(rr.right, Lr.right) - Math.max(rr.left, Lr.left) > tr && Math.min(rr.bottom, Lr.bottom) - Math.max(rr.top, Lr.top) > tr
-    }
-
-    function Br(rr, Lr) {
-      const tr = (rr, Lr, tr, pr) => Lr - rr > pr - tr ? tr - rr > Lr - pr ? pr - Lr : tr - rr : rr < tr ? tr - rr : Lr > pr ? pr - Lr : 0;
-      return {
-        x: tr(rr.left, rr.right, Lr.left, Lr.right),
-        y: tr(rr.top, rr.bottom, Lr.top, Lr.bottom)
-      }
-    }
-
-    function ar(rr, Lr, tr) {
-      return qr(rr, {
-        left: 0,
-        top: 0,
-        right: Lr,
-        bottom: tr
-      }, 0)
-    }
-
-    function er(rr, Lr) {
-      let {
-        avoid: tr = null,
-        bounds: pr = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, sr = 0, Kr = 1 / 0;
-      return rr.forEach(((rr, Cr) => {
-        const br = Lr.filter((Lr => qr(rr, Lr, 0))).length,
-          kr = null !== pr && (rr.left < pr.left || rr.top < pr.top || rr.right > pr.right || rr.bottom > pr.bottom),
-          Sr = br + (tr && qr(rr, tr, 0) ? 1e3 : 0) + (kr ? 1e6 : 0);
-        Sr < Kr && (sr = Cr, Kr = Sr)
-      })), sr
-    }
-  },
-  10314: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      A: () => Sr,
-      E: () => qr,
-      F: () => yr,
-      J: () => Nr,
-      d: () => br,
-      e: () => xr,
-      f: () => wr,
-      h: () => vr,
-      k: () => kr,
-      o: () => Br,
-      q: () => Rr,
-      t: () => gr,
-      w: () => jr
-    });
-    var pr = tr(10316),
-      sr = tr(3688);
-    const Kr = {
-        sprint: "joystick",
-        quickChat: "chat",
-        jump: "cluster",
-        crouch: "cluster",
-        attack: "cluster",
-        use: "cluster",
-        extra: "cluster",
-        game: "cluster",
-        zoom: "cluster",
-        drop: "cluster",
-        arrows: "hotbar",
-        inventory: "hotbar",
-        shop: "inventory",
-        bag: "inventory",
-        ...Object.fromEntries(sr.N.map((rr => [rr, "menu"])))
-      },
-      Cr = rr => sr.E.filter((Lr => Kr[Lr] === rr)),
-      br = new Set(Cr("cluster")),
-      kr = new Set(Cr("inventory")),
-      Sr = rr => "inventory" === rr || kr.has(rr),
-      Rr = rr => {
-        const Lr = Kr[rr];
-        return void 0 === Lr ? [] : [Lr, ...Rr(Lr)]
-      },
-      Nr = rr => [rr, ...Rr(rr)],
-      yr = (rr, Lr, tr) => "shop" === rr && Lr ? tr("inventory") ? ["inventory"] : tr("bag") ? [rr, "bag"] : [rr] : [rr],
-      qr = (rr, Lr, tr, sr) => {
-        const Kr = rr => {
-          const Kr = Lr[rr],
-            {
-              x: Cr,
-              y: br
-            } = Kr && sr(rr) ? (0, pr.I)(Kr, tr) : {
-              x: 0,
-              y: 0
-            };
-          return Kr && {
-            left: Kr.left + Cr,
-            top: Kr.top + br,
-            right: Kr.right + Cr,
-            bottom: Kr.bottom + br
-          }
+      return (0, MU.useEffect)((() => {
+        const UU = () => {
+          var UU;
+          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
         };
-        return rr.flatMap((rr => {
-          const Cr = Lr[rr];
-          if ("inventory" !== rr || !Cr || Cr.right - Cr.left <= tr.right - tr.left && Cr.bottom - Cr.top <= tr.bottom - tr.top) return [rr];
-          const [br, kr] = [Kr("shop"), Kr("bag")];
-          return br && kr && !(0, pr.o)(br, kr, 0) ? ["shop", "bag"].filter(sr) : [rr]
-        }))
-      },
-      Br = new Map([
-        ["cluster", br],
-        ["inventory", kr]
-      ]),
-      ar = ["cluster"],
-      er = [...ar, ...sr.E.filter((rr => !ar.includes(rr) && !Kr[rr]))],
-      Zr = rr => [rr, ...Cr(rr).flatMap(Zr)],
-      vr = er.flatMap(Zr).map((rr => ({
-        id: rr,
-        label: `hudLayout:${rr}`,
-        ...sr.C[rr],
-        parent: Kr[rr]
-      }))),
-      wr = Object.fromEntries(vr.map((rr => [rr.id, rr]))),
-      xr = "data-hud-el";
-
-    function jr(rr, Lr, tr, pr) {
-      const sr = tr(function(rr, Lr) {
-          return "attack" !== rr || Lr ? wr[rr].label : "hudLayout:attackContext"
-        }(rr, Lr)),
-        Kr = pr[rr];
-      return Kr ? tr("hudLayout:slotWithKey", {
-        slot: sr,
-        key: Kr
-      }) : sr
-    }
-
-    function gr(rr, Lr, tr, pr) {
-      return rr.map((rr => jr(rr, Lr, tr, pr))).join(", ")
+        return pU.add(UU), UU(), () => {
+          pU.delete(UU)
+        }
+      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
     }
   },
-  10321: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      A: () => kr,
-      c: () => br,
-      f: () => Kr,
-      j: () => sr,
-      k: () => Cr,
-      n: () => yr,
-      q: () => Sr,
-      s: () => Nr,
-      w: () => Rr
+  10471: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU,
+      f: () => RU
     });
-    var pr = tr(3688);
-    const sr = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      Kr = {
-        J: "jump",
-        C: "crouch",
-        A: "attack",
-        P: "attack",
-        U: "use",
-        X: "extra",
-        G: "game",
-        Z: "zoom",
-        D: "drop"
-      };
+    let qU = null;
+    const RU = function(UU) {
+        const oU = {
+          cycle: UU,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return qU = oU, () => {
+          qU === oU && (qU = null)
+        }
+      },
+      DU = () => {
+        var UU;
+        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
+      }
+  },
+  41629: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU
+    });
+    var qU = yU(41624),
+      RU = yU(1548);
+    const DU = 1.5;
 
-    function Cr(rr) {
-      return rr ? ["X"] : ["P", "X"]
-    }
-    const br = Object.freeze({
-      faces: null,
-      names: Object.freeze({}),
-      shop: !0,
-      bag: !0,
-      sprint: !0,
-      items: null,
-      rowIcons: pr.N,
-      pinnedIcons: Object.freeze({
-        rightOfCamera: null,
-        leftEnd: null
+    function VU(UU) {
+      let {
+        zoom: oU,
+        zoomInLabel: yU,
+        zoomOutLabel: VU
+      } = UU;
+      return (0, RU.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, RU.jsx)("button", {
+          type: "button",
+          "aria-label": yU,
+          disabled: oU.view.zoom >= qU.e,
+          onClick: () => {
+            oU.zoomBy(DU)
+          },
+          children: "+"
+        }), (0, RU.jsx)("button", {
+          type: "button",
+          "aria-label": VU,
+          disabled: oU.view.zoom <= 1,
+          onClick: () => {
+            oU.zoomBy(1 / DU)
+          },
+          children: "\u2212"
+        })]
       })
-    });
-
-    function kr(rr, Lr, tr) {
-      const pr = rr.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!pr) return br;
-      const Kr = {},
-        Cr = {};
-      for (const br of sr) {
-        const rr = pr.querySelector(`.TouchSlot${br} > .TouchKey`);
-        if (rr) {
-          var kr, Sr;
-          Kr[br] = rr.cloneNode(!0);
-          const Lr = (null !== (kr = null === (Sr = rr.querySelector(".TouchKeyLabel")) || void 0 === Sr ? void 0 : Sr.textContent) && void 0 !== kr ? kr : "").split(/\s+/).filter((rr => !/[\d\xd7]/.test(rr))).join(" ");
-          Lr && (Cr[br] = Lr)
-        }
+    }
+  },
+  41480: (UU, oU, yU) => {
+    function qU(UU, oU, yU) {
+      var qU;
+      const {
+        width: RU,
+        height: DU
+      } = yU, VU = null !== (qU = UU.text) && void 0 !== qU ? qU : UU, kU = (VU.x / 100 - .5) * RU, MU = (VU.y / 100 - .5) * DU, ZU = RU / 2 - oU.x;
+      if (null !== UU.text && Math.abs(kU) <= ZU && MU >= oU.top - DU / 2 && MU <= DU / 2 - oU.bottom) return {
+        x: VU.x,
+        y: VU.y
+      };
+      const nU = Math.min(0 === kU ? 1 / 0 : ZU / Math.abs(kU), MU > 0 ? (DU / 2 - oU.bottom) / MU : MU < 0 ? (oU.top - DU / 2) / MU : 1 / 0);
+      return !Number.isFinite(nU) || nU < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + kU * nU / RU * 100,
+        y: 50 + MU * nU / DU * 100
       }
-      const Rr = Lr => {
-          const tr = rr.querySelector(`.InGameUi ${Lr}`);
-          return null !== tr && !tr.classList.contains("Hidden")
-        },
-        Nr = [...rr.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((rr => rr.cloneNode(!0)));
+    }
+    yU.d(oU, {
+      e: () => qU
+    })
+  },
+  41624: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU,
+      i: () => qU,
+      k: () => MU,
+      n: () => nU,
+      o: () => hU,
+      q: () => TU
+    });
+    const qU = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      RU = 12,
+      DU = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      VU = .45;
+
+    function kU(UU, oU, yU) {
+      return Math.min(yU, Math.max(oU, UU))
+    }
+
+    function MU(UU, oU, yU) {
+      const qU = Math.min(1, yU * oU / UU),
+        RU = Math.min(1, UU / (yU * oU));
       return {
-        faces: Object.keys(Kr).length > 0 ? Kr : null,
-        names: Cr,
-        shop: Rr(".TouchInventoryKey.ShopKey"),
-        bag: Rr(".TouchInventoryKey.BagKey"),
-        sprint: Rr(".TouchSprintHit"),
-        items: Nr.length > 0 ? Nr : null,
-        rowIcons: Lr,
-        pinnedIcons: tr
+        x0: (1 - qU) / 2,
+        y0: (1 - RU) / 2,
+        x1: (1 + qU) / 2,
+        y1: (1 + RU) / 2
       }
     }
 
-    function Sr(rr, Lr) {
-      const {
-        faces: tr
-      } = rr;
-      return null === tr || sr.some((rr => Kr[rr] === Lr && void 0 !== tr[rr]))
+    function ZU(UU, oU, yU, qU) {
+      const RU = oU * (qU - yU);
+      if (RU <= 1) return .5 - oU * (yU + qU) / 2;
+      const DU = VU * Math.min(1, RU - 1);
+      return kU(UU, 1 - oU * qU - DU, DU - oU * yU)
     }
 
-    function Rr(rr, Lr) {
-      const tr = {};
-      for (const pr of [...Cr(Lr), "G"]) {
-        const Lr = rr.names[pr];
-        Lr && (tr[Kr[pr]] = Lr)
+    function nU(UU, oU) {
+      const yU = kU(UU.zoom, 1, RU);
+      return {
+        zoom: yU,
+        x: ZU(UU.x, yU, oU.x0, oU.x1),
+        y: ZU(UU.y, yU, oU.y0, oU.y1)
       }
-      return tr
     }
 
-    function Nr(rr, Lr) {
-      const {
-        faces: tr
-      } = rr;
-      if (null === tr) return [];
-      const pr = new Set(Object.keys(tr).map((rr => Kr[rr])));
-      return Cr(Lr).filter((rr => !pr.has(Kr[rr])))
+    function TU(UU, oU, yU, qU) {
+      let VU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : DU;
+      const MU = kU(UU.zoom * oU, 1, RU),
+        ZU = MU / UU.zoom;
+      return nU({
+        zoom: MU,
+        x: yU - (yU - UU.x) * ZU,
+        y: qU - (qU - UU.y) * ZU
+      }, VU)
     }
 
-    function yr(rr, Lr) {
-      rr.replaceChildren(...[...Lr.childNodes].map((rr => rr.cloneNode(!0))))
+    function hU(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DU;
+      return nU({
+        zoom: UU.zoom,
+        x: UU.x + oU,
+        y: UU.y + yU
+      }, qU)
     }
   },
-  10318: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => br,
-      f: () => Rr
+  41517: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => VU
     });
-    var pr = tr(10316),
-      sr = tr(10314),
-      Kr = tr(3688),
-      Cr = tr(3736);
-    const br = 2,
-      kr = new Set(["effects"]),
-      Sr = (rr, Lr, tr) => {
-        const pr = (0, sr.q)(Lr).includes(rr) ? rr : (0, sr.q)(rr).includes(Lr) ? Lr : null;
-        if (null === pr || "joystick" === pr || "chat" === pr) return !1;
-        const br = pr === rr ? Lr : rr;
-        if ("menu" === pr) return (0, Cr.v)(br, tr.hudElements[br]);
-        if ("hotbar" !== pr || !(0, sr.A)(br)) return !0;
-        if ((0, Kr.T)(tr.hudElements[br]) || (0, Kr.T)(tr.hudElements.inventory)) return !1;
-        return !(tr.hudLocked.includes(br) || tr.hudLocked.includes("inventory")) || (0, Kr.R)(tr.hudElements.hotbar)
-      };
+    var qU = yU(68),
+      RU = yU(41483),
+      DU = yU(1548);
 
-    function Rr(rr, Lr, tr, Rr) {
-      const Nr = rr => (0, sr.J)(rr).some((rr => (0, Kr.z)(tr.hudElements, rr) || (0, Cr.r)(rr, tr, Rr)));
-      if (Nr(rr) || kr.has(rr)) return [];
-      const yr = rr => {
-          var Lr, pr;
-          return "bag" === rr && 1 !== (null !== (Lr = null === (pr = tr.hudElements.shop) || void 0 === pr ? void 0 : pr[2]) && void 0 !== Lr ? Lr : 1) || (0, sr.J)(rr).some((rr => void 0 !== tr.hudElements[rr]))
-        },
-        qr = sr.o.get(rr),
-        Br = Lr.filter((Lr => {
-          let {
-            id: tr
-          } = Lr;
-          return qr ? qr.has(tr) && !Nr(tr) : tr === rr
-        })),
-        ar = new Set;
-      for (const sr of Lr) sr.id === rr || null !== qr && void 0 !== qr && qr.has(sr.id) || ar.has(sr.id) || Nr(sr.id) || kr.has(sr.id) || Br.some((rr => {
-        let {
-          id: Lr,
-          box: Kr
-        } = rr;
-        return !Sr(Lr, sr.id, tr) && (yr(Lr) || yr(sr.id)) && (0, pr.o)(Kr, sr.box, br)
-      })) && ar.add(sr.id);
-      return [...ar]
+    function VU(UU) {
+      let {
+        icon: oU
+      } = UU;
+      const yU = (0, qU.useCallback)((UU => {
+        null === UU || void 0 === UU || UU.replaceChildren((0, RU.e)(oU))
+      }), [oU]);
+      return (0, DU.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: yU
+      })
     }
   },
-  10109: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => sr,
-      e: () => pr
+  41483: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => rU,
+      g: () => sU
     });
-    const pr = "controllerOpenKeyboard",
-      sr = "controllerKeyboardVisible"
-  },
-  10210: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Zr,
-      c: () => jr,
-      f: () => xr,
-      j: () => wr,
-      l: () => gr,
-      o: () => cr
-    });
-    var pr = tr(388),
-      sr = tr(72),
-      Kr = tr(1669),
-      Cr = tr(1317),
-      br = tr(33),
-      kr = tr(50),
-      Sr = tr(10205);
-    const Rr = "quickChatPhrases",
-      Nr = "quickChatCustomPhrasesChanged",
-      yr = {
-        "quickChat:gg": "gg",
-        "quickChat:hi": "hi",
-        "quickChat:thanks": "thanks",
-        "quickChat:gl": "gl",
-        "quickChat:brb": "brb",
-        "quickChat:yes": "yes",
-        "quickChat:no": "no",
-        "quickChat:help": "help"
-      },
-      qr = rr => {
-        if ("string" !== typeof rr) return null;
-        const Lr = rr.trim().slice(0, pr.yd).trim();
-        return "" === Lr || Lr.startsWith("/") ? null : Lr
-      },
-      Br = rr => {
-        const Lr = {};
-        if (!Array.isArray(rr)) return Lr;
-        for (const tr of rr) {
-          if (!Array.isArray(tr)) continue;
-          const rr = Sr.f.find((rr => yr[rr] === tr[0])),
-            pr = qr(tr[1]);
-          void 0 !== rr && null !== pr && (Lr[rr] = pr)
-        }
-        return Lr
-      };
-    let ar = Br(kr.h.getItem(Rr));
-    const er = () => {
-      ar = Br(kr.h.getItem(Rr))
+    const qU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      RU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      DU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var VU = yU(41491);
+    const kU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var MU = yU(41497);
+    var ZU = yU(41506);
+    var nU = yU(41511);
+    const TU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    yU(68);
+    const hU = yU.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const PU = yU.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      pU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var mU = yU(20527),
+      CU = yU(22618),
+      wU = yU(24917),
+      KU = yU(26603),
+      FU = yU(28283);
+    const eU = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: mU,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: CU,
+      cow: kU,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: yU(28301),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: qU,
+      fishing_1: qU,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: RU,
+      guardian_iron: DU,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: wU,
+      mines: KU,
+      mining_1: KU,
+      npc: VU,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: kU,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: RU,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: DU,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: MU,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: ZU,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: nU,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: hU,
+      quest_talk: PU,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: pU,
+      watermelon: FU
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (rr => {
-      rr.key !== kr.h.userKeyToStorageKey(Rr) && null !== rr.key || (er(), br.l.qN(Nr, ar))
+
+    function lU(UU, oU) {
+      const yU = document.createElement("img");
+      return yU.className = oU, yU.src = UU, yU.alt = "", yU.draggable = !1, yU
+    }
+
+    function sU(UU) {
+      return Object.hasOwn(eU, UU) || UU.startsWith("npc_")
+    }
+
+    function rU(UU) {
+      var oU;
+      const yU = null !== (oU = eU[UU]) && void 0 !== oU ? oU : UU.startsWith("npc_") ? VU : pU;
+      if ("portal" !== UU) return lU(yU, "SkyblockMapIcon");
+      const qU = document.createElement("span");
+      qU.className = "SkyblockMapIcon Portal";
+      const RU = document.createElement("span");
+      return RU.className = "SkyblockMapIconTint", RU.style.maskImage = RU.style.webkitMaskImage = `url("${TU}")`, qU.append(lU(yU, "SkyblockMapIconLayer"), RU, lU(TU, "SkyblockMapIconLayer SkyblockMapIconShade")), qU
+    }
+  },
+  41641: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => DU
+    });
+    var qU = yU(4391),
+      RU = yU(1440);
+
+    function DU(UU, oU, yU) {
+      const {
+        t: DU
+      } = (0, RU.J)();
+      (0, qU.d)(15e3, yU);
+      const VU = Math.ceil((oU - Date.now()) / 6e4);
+      return VU <= 0 ? DU(UU.rotatesSoon) : VU < 60 ? DU(UU.rotatesMinutes, {
+        minutes: String(VU)
+      }) : DU(UU.rotatesHours, {
+        hours: String(Math.floor(VU / 60)),
+        minutes: String(VU % 60)
+      })
+    }
+  },
+  41648: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => RU
+    });
+    var qU = yU(39243);
+
+    function RU(UU, oU) {
+      UU.playSound(oU, (0, qU.e)("rpgHandleSmallLeather"), 1, 1), UU.playSound(oU, "chestOpen", .6, 1)
+    }
+  },
+  41620: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU
+    });
+    var qU = yU(68),
+      RU = yU(41624);
+    const DU = 4,
+      VU = .0015;
+
+    function kU(UU, oU, yU, kU) {
+      const [MU, ZU] = (0, qU.useState)(RU.i);
+      (0, qU.useEffect)((() => {
+        ZU(RU.i)
+      }), [yU]), (0, qU.useEffect)((() => {
+        const yU = UU.current;
+        if (!oU || !yU) return;
+        const qU = () => (0, RU.k)(yU.clientWidth, yU.clientHeight, kU),
+          MU = UU => {
+            const oU = yU.getBoundingClientRect();
+            return {
+              x: (UU.clientX - oU.left) / oU.width,
+              y: (UU.clientY - oU.top) / oU.height
+            }
+          },
+          nU = new Map;
+        let TU = {
+            x: 0,
+            y: 0
+          },
+          hU = !1,
+          PU = 0;
+        const pU = UU => {
+            UU.preventDefault();
+            const oU = UU.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * UU.deltaY : UU.deltaY,
+              yU = MU(UU);
+            ZU((UU => (0, RU.q)(UU, Math.exp(-oU * VU), yU.x, yU.y, qU())))
+          },
+          mU = UU => {
+            "mouse" === UU.pointerType && 0 !== UU.button || (nU.set(UU.pointerId, MU(UU)), 1 === nU.size && (TU = {
+              x: UU.clientX,
+              y: UU.clientY
+            }, hU = !1), PU = 0)
+          },
+          CU = UU => {
+            const oU = nU.get(UU.pointerId);
+            if (!oU) return;
+            const VU = MU(UU);
+            if (nU.set(UU.pointerId, VU), 2 === nU.size) {
+              const [UU, oU] = [...nU.values()], yU = Math.hypot(UU.x - oU.x, UU.y - oU.y);
+              if (PU > 0) {
+                const DU = yU / PU;
+                ZU((yU => (0, RU.q)(yU, DU, (UU.x + oU.x) / 2, (UU.y + oU.y) / 2, qU())))
+              }
+              return PU = yU, void(hU = !0)
+            }!hU && Math.hypot(UU.clientX - TU.x, UU.clientY - TU.y) < DU || (hU || (hU = !0, yU.setPointerCapture(UU.pointerId)), ZU((UU => (0, RU.o)(UU, VU.x - oU.x, VU.y - oU.y, qU()))))
+          },
+          wU = UU => {
+            nU.delete(UU.pointerId), PU = 0
+          },
+          KU = UU => {
+            hU && (UU.stopPropagation(), UU.preventDefault(), hU = !1)
+          },
+          FU = new ResizeObserver((() => {
+            ZU((UU => (0, RU.n)(UU, qU())))
+          }));
+        return FU.observe(yU), yU.addEventListener("wheel", pU, {
+          passive: !1
+        }), yU.addEventListener("pointerdown", mU), yU.addEventListener("pointermove", CU), yU.addEventListener("pointerup", wU), yU.addEventListener("pointercancel", wU), yU.addEventListener("click", KU, !0), () => {
+          FU.disconnect(), yU.removeEventListener("wheel", pU), yU.removeEventListener("pointerdown", mU), yU.removeEventListener("pointermove", CU), yU.removeEventListener("pointerup", wU), yU.removeEventListener("pointercancel", wU), yU.removeEventListener("click", KU, !0)
+        }
+      }), [UU, oU, yU, kU]);
+      return {
+        view: MU,
+        zoomBy: oU => {
+          const yU = UU.current;
+          yU && ZU((UU => (0, RU.q)(UU, oU, .5, .5, (0, RU.k)(yU.clientWidth, yU.clientHeight, kU))))
+        }
+      }
+    }
+  },
+  36495: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU,
+      g: () => VU
+    });
+    const qU = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function RU(UU) {
+      let oU, yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof UU) {
+        if (!Number.isFinite(UU)) return "0";
+        if (Math.abs(UU) < 100) {
+          const oU = UU < 0 ? "-" : "",
+            yU = Math.abs(UU);
+          return yU >= 10 ? `${oU}${yU.toFixed(1).replace(/\.0$/,"")}` : `${oU}${yU.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        oU = BigInt(Math.floor(UU))
+      } else oU = UU;
+      const RU = oU < 0n ? -oU : oU,
+        DU = oU < 0n ? "-" : "",
+        VU = RU.toString();
+      if (VU.length <= yU) return `${DU}${VU}`;
+      const kU = 3 * Math.floor((VU.length - 1) / 3);
+      if (kU < 3) return `${DU}${VU}`;
+      if (kU > 3 * qU.length) {
+        const UU = VU[0],
+          oU = VU.slice(1, 3).replace(/0+$/, "");
+        return `${DU}${oU?`${UU}.${oU}`:UU}e${VU.length-1}`
+      }
+      const {
+        threshold: MU,
+        suffix: ZU
+      } = qU[qU.length - kU / 3], nU = RU / MU, TU = Number(1000n * (RU % MU) / MU), hU = Number(nU) + TU / 1e3;
+      let PU;
+      return PU = hU >= 100 ? Math.floor(hU).toString() : hU >= 10 ? hU.toFixed(1).replace(/\.0$/, "") : hU.toFixed(2).replace(/\.?0+$/, ""), `${DU}${PU}${ZU}`
+    }
+    const DU = qU.map((UU => {
+      let {
+        threshold: oU,
+        suffix: yU
+      } = UU;
+      return {
+        threshold: Number(oU),
+        suffix: yU
+      }
+    })).filter((UU => {
+      let {
+        threshold: oU
+      } = UU;
+      return Number.isFinite(oU)
     }));
-    const Zr = () => ar,
-      vr = rr => {
-        ar = rr;
-        const Lr = (rr => Sr.f.flatMap((Lr => {
-          const tr = rr[Lr];
-          return void 0 === tr ? [] : [
-            [yr[Lr], tr]
-          ]
-        })))(rr);
-        0 === Lr.length ? kr.h.removeItem(Rr) : kr.h.setItem(Rr, Lr), br.l.qN(Nr, rr)
-      },
-      wr = (rr, Lr, tr) => {
-        const pr = qr(Lr),
-          sr = {
-            ...ar
-          };
-        null === pr || pr === tr ? delete sr[rr] : sr[rr] = pr, sr[rr] !== ar[rr] && vr(sr)
-      },
-      xr = rr => {
-        if (void 0 !== ar[rr]) {
-          const Lr = {
-            ...ar
-          };
-          delete Lr[rr], vr(Lr)
-        }
-      },
-      jr = () => {
-        Object.keys(ar).length > 0 && vr({})
-      },
-      gr = () => (0, Kr.g)(Nr, ar),
-      cr = () => {
-        const {
-          t: rr
-        } = (0, Cr.z)(), Lr = gr();
-        return (0, sr.useMemo)((() => Sr.f.map((tr => {
-          var pr;
-          return null !== (pr = Lr[tr]) && void 0 !== pr ? pr : rr(tr)
-        }))), [rr, Lr])
-      }
-  },
-  10205: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Kr,
-      f: () => pr,
-      h: () => sr
-    });
-    const pr = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const sr = new class {
-        constructor() {
-          this.lastSendMs = -1 / 0
-        }
-        claim(rr) {
-          return !(rr - this.lastSendMs < 2e3) && (this.lastSendMs = rr, !0)
-        }
-        nextClaimMs() {
-          return this.lastSendMs + 2e3
-        }
-      },
-      Kr = (rr, Lr, tr) => {
-        if (!rr.startsWith("/")) return [];
-        const pr = [];
-        for (let sr = Lr.length - 1; sr >= 0 && pr.length < tr; sr--) {
-          const tr = Lr[sr].trim();
-          tr.startsWith(rr) && tr !== rr && !pr.includes(tr) && pr.push(tr)
-        }
-        return pr
-      }
-  },
-  10297: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => br,
-      f: () => kr
-    });
-    var pr = tr(26),
-      sr = tr(1516),
-      Kr = tr(107);
-    const Cr = {
-      blockMined: {
-        pattern: [18],
-        priority: 1,
-        minGapMs: 120
-      },
-      hitLanded: {
-        pattern: [20],
-        priority: 2,
-        minGapMs: 80
-      },
-      damageTaken: {
-        pattern: [45],
-        priority: 3,
-        minGapMs: 250
-      },
-      fishBite: {
-        pattern: null,
-        priority: 3,
-        minGapMs: 0
-      },
-      death: {
-        pattern: [60, 70, 120],
-        priority: 4,
-        minGapMs: 0
-      },
-      lockReady: {
-        pattern: [8],
-        priority: 2,
-        minGapMs: 0
-      },
-      lockLocked: {
-        pattern: [15, 50, 15],
-        priority: 2,
-        minGapMs: 0
-      },
-      autorunLedgeStop: {
-        pattern: [40],
-        priority: 3,
-        minGapMs: 0
-      }
-    };
 
-    function br() {
-      return (0, Kr.isMobile)() && "function" === typeof navigator.vibrate
-    }
-    const kr = new class {
-      constructor(rr) {
-        this.deps = rr, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
-      }
-      play(rr, Lr) {
-        var tr;
-        if (!this.deps.enabled()) return;
-        const pr = Cr[rr],
-          sr = null !== Lr && void 0 !== Lr ? Lr : pr.pattern;
-        if (null === sr) return void console.warn("No vibration pattern for", rr);
-        const Kr = this.deps.now();
-        Kr - this.lastAnyAt < 40 && pr.priority < this.playingPriority || Kr - (null !== (tr = this.lastAt.get(rr)) && void 0 !== tr ? tr : -1 / 0) < pr.minGapMs || Kr < this.playingUntil && pr.priority < this.playingPriority || (this.lastAt.set(rr, Kr), this.lastAnyAt = Kr, this.playingUntil = Kr + sr.reduce(((rr, Lr) => rr + Lr), 0), this.playingPriority = pr.priority, this.deps.vibrate(sr))
-      }
-    }({
-      vibrate: rr => {
-        navigator.vibrate([...rr])
-      },
-      now: () => performance.now(),
-      enabled: () => br() && pr.d.get("isTouchScreen") && pr.d.get("clientEscMenuOptions").vibration && !(0, sr.d)()
-    })
-  },
-  10293: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      d: () => sr,
-      f: () => Cr,
-      h: () => br,
-      j: () => kr
-    });
-    var pr = tr(33);
-    const sr = "touchSprintChanged";
-    let Kr = !0;
-
-    function Cr() {
-      return Kr
-    }
-
-    function br(rr) {
-      rr !== Kr && (Kr = rr, pr.l.qN(sr, rr))
-    }
-
-    function kr(rr, Lr) {
-      return null !== rr && null !== Lr && rr > Lr
+    function VU(UU) {
+      const oU = Math.abs(UU),
+        yU = UU < 0 ? "-" : "";
+      for (const {
+          threshold: qU,
+          suffix: RU
+        }
+        of DU)
+        if (oU >= qU) {
+          const UU = oU / qU;
+          if (UU >= 1e3) return `${yU}${oU.toExponential(2).replace("e+","e")}`;
+          let DU;
+          return DU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${yU}${DU}${RU}`
+        } return `${yU}${oU}`
     }
   },
-  10199: (rr, Lr, tr) => {
-    function pr(rr, Lr) {
-      return !rr.hidden && (Lr || !rr.isRewardedAd)
-    }
-
-    function sr(rr) {
-      return "object" === typeof rr ? rr.option : rr
-    }
-
-    function Kr(rr, Lr) {
-      var tr;
-      if ("dropdown" === (null === (tr = rr.userInput) || void 0 === tr ? void 0 : tr.type) && "object" === typeof rr.userInput.dropdownOptions[0]) {
-        for (const tr of rr.userInput.dropdownOptions)
-          if (sr(tr) === Lr) return "object" === typeof tr ? tr.cost : rr.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", rr, "input:", Lr)
-      }
-      return rr.cost
-    }
-
-    function Cr(rr, Lr, tr) {
-      var pr;
-      const sr = null !== (pr = tr.excludedPlayers) && void 0 !== pr ? pr : [Lr];
-      return rr.filter((rr => !sr.includes(rr)))
-    }
-    tr.d(Lr, {
-      b: () => Kr,
-      e: () => sr,
-      h: () => Cr,
-      j: () => pr
-    })
+  20527: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  },
+  22618: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  24917: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  26603: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  28283: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  28301: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  41491: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  41497: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  41506: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  41511: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

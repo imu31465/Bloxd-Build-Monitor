@@ -1,19 +1,79 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  65732: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      fxaaVertexShader: () => Cr
+  66890: (UU, oU, yU) => {
+    yU.d(oU, {
+      createShadowTask: () => DU
     });
-    var pr = tr(42634);
-    const sr = "fxaaVertexShader",
-      Kr = "attribute vec2 position;uniform vec2 texelSize;varying vec2 vUV;varying vec2 sampleCoordS;varying vec2 sampleCoordE;varying vec2 sampleCoordN;varying vec2 sampleCoordW;varying vec2 sampleCoordNW;varying vec2 sampleCoordSE;varying vec2 sampleCoordNE;varying vec2 sampleCoordSW;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd);sampleCoordS=vUV+vec2( 0.0,1.0)*texelSize;sampleCoordE=vUV+vec2( 1.0,0.0)*texelSize;sampleCoordN=vUV+vec2( 0.0,-1.0)*texelSize;sampleCoordW=vUV+vec2(-1.0,0.0)*texelSize;sampleCoordNW=vUV+vec2(-1.0,-1.0)*texelSize;sampleCoordSE=vUV+vec2( 1.0,1.0)*texelSize;sampleCoordNE=vUV+vec2( 1.0,-1.0)*texelSize;sampleCoordSW=vUV+vec2(-1.0,1.0)*texelSize;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    pr.b.ShadersStore[sr] || (pr.b.ShadersStore[sr] = Kr);
-    const Cr = {
-      name: sr,
-      shader: Kr
+    var qU = null;
+
+    function RU(UU) {
+      return qU?.get(UU)
+    }
+
+    function DU(UU, oU) {
+      const yU = new Set;
+      0;
+      const qU = {
+        name: "vT",
+        engine: UU,
+        kC: oU,
+        _passes: [],
+        async _preload() {
+          const UU = [];
+          for (const yU of oU.lights) {
+            const oU = yU.shadowGenerator,
+              qU = oU ? RU(oU) : null;
+            oU?._preloadShadowTask && qU && UU.push(VU(oU, qU))
+          }
+          await Promise.all(UU)
+        },
+        record() {
+          qU._passes.length = 0;
+          for (const qU of oU.lights) {
+            const DU = qU.shadowGenerator,
+              VU = DU ? RU(DU) : null;
+            if (DU?._ensureShadowTaskState && VU && !DU._preloadPending) {
+              yU.add(DU);
+              const qU = DU._ensureShadowTaskState(UU, oU, VU),
+                RU = oU._renderableVersion;
+              qU._task.record(), qU._recordedVersion = RU
+            }
+          }
+        },
+        execute() {
+          let qU = 0;
+          for (const DU of oU.lights) {
+            const VU = DU.shadowGenerator,
+              kU = VU ? RU(VU) : null;
+            if (VU?._ensureShadowTaskState && VU._renderShadowMap && kU && !VU._preloadPending) {
+              yU.add(VU);
+              const RU = VU._shadowTaskState ?? null,
+                DU = VU._ensureShadowTaskState(UU, oU, kU);
+              if (DU !== RU || DU._recordedVersion !== oU._renderableVersion) {
+                const UU = oU._renderableVersion;
+                DU._task.record(), DU._recordedVersion = UU
+              }
+              qU += VU._renderShadowMap(UU, DU)
+            }
+          }
+          return qU
+        },
+        dispose() {
+          qU._passes.length = 0;
+          for (const UU of yU) {
+            const oU = UU._shadowTaskState;
+            oU && (oU._task.dispose(), UU._shadowTaskState = void 0)
+          }
+          yU.clear()
+        }
+      };
+      return qU
+    }
+    async function VU(UU, oU) {
+      UU._preloadPending = oU, await (UU._preloadShadowTask?.(oU)), UU._preloadPending === oU && (UU._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

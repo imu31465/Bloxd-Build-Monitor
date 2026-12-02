@@ -1,20 +1,330 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  38116: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      ITEM_FILES_WITHOUT_SPRITE: () => br,
-      ITEM_SPRITES: () => Kr,
-      ITEM_SPRITES_WITHOUT_FILE: () => Cr,
-      ITEM_SPRITE_RUNS: () => sr,
-      MAX_SPRITE_ITEM_ID: () => pr
+  38575: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      WasmTextureWorker: () => KU
     });
-    const pr = 10117,
-      sr = "$######$################################################%=####################################################################################################################################################$########################################$##################################$##$###?##############################)#)#####$)c'$)#$)############+$&D&#E&#F&#G&######)#)##%)###################################$c$#################$&##R'#S'#T'#U'#V'#W'#X'#Y'#Z'#['#]'#^'#_'1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#$##$&###################################'########O*#P*#Q*#,#-#.#/#0%#######$)U*$)#$)V*$)#$)W*$)#$)X*$)#$)Y*$)#$)Z*$)#$)#$)#$)#$)#$)#$)#####%#.V(G'.:b)*@N(#P'#K($$#######$)H+$)#$)##E+#G+$)###########)###################$&##Z+$/##Z+$(###############################)#)#)#)#)#)#)#)#################################$F$############################################7#9#<#8#:#;#Y-#Z-######-C&-b%-a%-`%-_%-^%-]%-[%-U%-Z%-c%-T%-Y%-X%-W%-V%####%#####$(#$)C.$)#$)##`-#c-*(#$###]-############$####%####O.#P.####%#$&I'##$2###############################################################################################1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#%#$####$##$(Y0$)###$`%#$######$######################$(#########%#######$)S1$)#$)##O1#R1*(#)#)#)#)#)#$)#####$########)#)###)###################################################################-H2-I2-J2-K2-L2-M2-N2-O2-P2-Q2-R2-S2-T2-U2-V2-W22c%#$)#######%#######$)P3$)#$)##L3#O3*(#$$###$&#########################$4#########'#'###################################################'#%###$&#$#H4###I4$#C5Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#Q$#############A#A#A#A#A#A#A##F5##)#**#**G6$*###)#'#'#'#$####'#'#'#'#'#'#'#'#'#'#'#'#'#Q$#Q$#########################$##############)#*##*##*##*##*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)###)#$&#######.##-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-###########################################C$^&%%$$#####.##-#)#######N$##)#$3#*5`9N$####)#N$.#-#-#$######)#$4#####)Y9########$#####%,(#)###A#####24115131612141S*1F+1b-1Q11N31=1>1?1D'1`&1J)1E'1B1C$1J*1K*1@1A1H*1I*1D$1E$1L*1M*1F$1G'1H'1`)1G*1a)1b)1c)1C*1c*1_&1N*1C&1b%1a%1`%1_%1^%1]%1[%1U%1Z%1c%1T%1Y%1X%1W%1V%1H21I21J21K21L21M21N21O21P21Q21R21S21T21U21V21W21X21Y21Z21[21]21^21_21`21a21b21c21C31D31E31F31G3$$#c$#1b$5b$3b$6b$2b$4b$S*b$F+b$b-b$Q1b$N3b$=b$>b$?b$D'b$`&b$J)b$E'b$Bb$C$b$J*b$K*b$@b$Ab$H*b$I*b$D$b$E$b$L*b$M*b$F$b$G'b$H'b$`)b$G*b$a)b$b)b$c)b$C*b$c*b$_&b$N*b$C&b$b%b$a%b$`%b$_%b$^%b$]%b$[%b$U%b$Z%b$c%b$T%b$Y%b$X%b$W%b$V%b$H2b$I2b$J2b$K2b$L2b$M2b$N2b$O2b$P2b$Q2b$R2b$S2b$T2b$U2b$V2b$W2b$X2b$Y2b$Z2b$[2b$]2b$^2b$_2b$`2b$a2b$b2b$c2b$C3b$D3b$E3b$F3b$G3*&#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)###b%#b%#b%#b%#b%#b%#b%#b%#b%#b%#b%#b*###########A#A#A#A#A#A#A#A#A#A#A#########$:#################$##$B#$I%#$O$#$#####Z<$L$###############$+#$0#########################$L$#$6#############$####$##$+#$U$###########c&*#c&*E>c*&E>$$W=#X=#Y=$&#)#########$=##############################################################################################################################P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?#P?#T?#Y?#^?#c?########################################################%#%#%#%#%#%#%#%##################################OA#PA#QA#RA#SA#TA#UA#VA#WA#XA#YA#ZA#[A#]A#^A#_A-###)`A#aA%#%#######################%##############CB###########################################################################################EB######################################################################################################################################%#%###%#%###%#%###%#%#########%#%###%#%###%#%#########%#%#####%###%#%###%#%###%#%###%#%#####################%#%###############%#%#%#%#)#%#%#%#%#%#%#%#%#%#%#%#%####################################################_H$#`H$#aH$#bH$#cH$#CI$#DI$#EI$#FI$#GI$#HI$#II$#JI$#KI$#LI$#MI$#################################################################################################################################################################V/#W/#X/#Y/#Z/#[/#]/#^/#_/#`/#a/#b/#c/#C0#D0#E0#F/#G/#H/#I/#J/#K/#L/#M/#N/#O/#P/#Q/#R/#S/#T/#U/#V.#W.#X.#Y.#Z.#[.#].#^.#_.#`.#a.#b.#c.#C/#D/#E/##########################################################################################################################################################################################################################A################################################################################################################bP$########/CQ$##############%#####)####################################################################################V0############%#%###############################################################################################################################################################################################################################################################################################################################################################################################################################################################################################+cE$##################################################+NB#####################################################################################################################################################################################################################################################################################################################################################################################################################################################E^$##############################################################################################-#########################################################################################################+TC%##################+#########",
-      Kr = "unloaded|dirt|coarse_dirt|sand|clay|gravel|snow|log_maple|log_pine|log_plum|log_cedar|log_aspen|log_jungle|planks_maple|planks_aspen|planks_plum|planks_jungle|planks_pine|planks_cedar|stripped_maple_log|stripped_aspen_log|stripped_plum_log|stripped_jungle_log|stripped_pine_log|stripped_cedar_log|messy_stone|stone|smooth_stone|stone_diorite|stone_diorite_smooth|stone_andesite|stone_andesite_smooth|stone_granite|stone_granite_smooth|sandstone_normal|end_stone|coal_ore|iron_ore|gold_ore|lapis_ore|emerald_ore|diamond_ore|coal_block|iron_block|gold_block|lapis_block|emerald_block|wool_colored_white|wool_colored_orange|wool_colored_magenta|wool_colored_light_blue|wool_colored_yellow|wool_colored_lime|wool_colored_pink|wool_colored_gray|wool_colored_light_grey|wool_colored_cyan|wool_colored_purple|wool_colored_blue|wool_colored_brown|wool_colored_green|wool_colored_red|wool_colored_black|hardened_clay|hardened_clay_stained_white|hardened_clay_stained_orange|hardened_clay_stained_magenta|hardened_clay_stained_light_blue|hardened_clay_stained_yellow|hardened_clay_stained_lime|hardened_clay_stained_pink|hardened_clay_stained_gray|hardened_clay_stained_silver|hardened_clay_stained_cyan|hardened_clay_stained_purple|hardened_clay_stained_blue|hardened_clay_stained_brown|hardened_clay_stained_green|hardened_clay_stained_red|hardened_clay_stained_black|gray_concrete|light_gray_concrete|black_concrete|blue_concrete|brown_concrete|cyan_concrete|light_blue_concrete|lime_concrete|magenta_concrete|orange_concrete|pink_concrete|purple_concrete|red_concrete|white_concrete|green_concrete|yellow_concrete|leaves_pine|leaves_aspen|leaves_maple|leaves_jungle|pumpkin_face_on|glass|glass_black|glass_blue|glass_brown|glass_cyan|glass_gray|glass_light_gray|glass_green|glass_light_blue|glass_lime|glass_magenta|glass_orange|glass_pink|glass_purple|glass_red|glass_white|glass_yellow|glass_silver|redstone_lamp_on|redstone_lamp_off|invisible_solid|brick|stonebrick|nether_brick|netherrack|quartz_block_side|quartz_block_chiseled|stonebrick_carved|stonebrick_mossy|stonebrick_cracked|sandstone_top|chiseled_sandstone|ice|obsidian|hay_block_side|sponge|beacon|glowstone|bedrock|small_cactus|tallgrass|dandelion|poppy|red_tulip|pink_tulip|white_tulip|orange_tulip|oxeye_daisy|blue_orchid|cornflower|allium|azure_bluet|lily_of_the_valley|shadow_rose|furnace|workbench|diamond_block|maple_door|maple_trapdoor|aspen_sapling|maple_sapling|jungle_sapling|plum_sapling|pine_sapling|cedar_sapling|protector|cactus_top|cactus_dry|ladder_maple|vine_coloured|iron_ladder|white_planks|orange_planks|magenta_planks|light_blue_planks|yellow_planks|lime_planks|pink_planks|gray_planks|light_gray_planks|cyan_planks|purple_planks|blue_planks|brown_planks|green_planks|red_planks|black_planks|artisan_bench|wheat_seeds|wheat_stage2|wheat_stage3|wheat_stage4|wheat_stage5|wheat_stage6|wheat|wheat_stage7|farmland|mossy_cobblestone|white_bed|orange_bed|magenta_bed|light_blue_bed|yellow_bed|lime_bed|pink_bed|gray_bed|light_gray_bed|cyan_bed|purple_bed|blue_bed|brown_bed|green_bed|red_bed|black_bed|moonstone_ore|moonstone_block|magma|podzol_top|cut_sandstone|red_sandstone|red_sandstone_top|chiseled_red_sandstone|cut_red_sandstone|green_stone|green_bricks|dark_green_bricks|sandstone_brick|engraved_diorite|diorite_brick|engraved_andesite|andesite_brick|engraved_granite|granite_brick|ice_brick|leaves_plum|leaves_cedar|leaves_palm|log_palm|planks_palm|palm_sapling|pine_door|plum_door|cedar_door|aspen_door|jungle_door|palm_door|pine_trapdoor|plum_trapdoor|cedar_trapdoor|aspen_trapdoor|jungle_trapdoor|palm_trapdoor|red_sand|red_sandstone_brick|rocky_dirt|leaves_maple_autumn|log_pear|planks_pear|leaves_pear|pear_door|pear_trapdoor|pear_sapling|compressed_messy_stone|extra_compressed_messy_stone|super_compressed_messy_stone|hyper_compressed_messy_stone|ultra_compressed_messy_stone|mega_compressed_messy_stone|board|net|cobweb|brown_mushroom_block|red_mushroom_block|mushroom_stem|fireball_block|iceball_block|watermelon_seeds|melon_stem|pumpkin_seeds|melon_seeds|patterned_glass_black|patterned_glass_blue|patterned_glass_brown|patterned_glass_cyan|patterned_glass_gray|patterned_glass_light_gray|patterned_glass_green|patterned_glass_light_blue|patterned_glass_lime|patterned_glass_magenta|patterned_glass_orange|patterned_glass_pink|patterned_glass_purple|patterned_glass_red|patterned_glass_white|patterned_glass_yellow|potion_table|ladder_pine|ladder_plum|ladder_cedar|ladder_aspen|ladder_jungle|ladder_palm|ladder_pear|carpet_black_icon|carpet_blue_icon|carpet_brown_icon|carpet_cyan_icon|carpet_gray_icon|carpet_light_gray_icon|carpet_green_icon|carpet_light_blue_icon|carpet_lime_icon|carpet_magenta_icon|carpet_orange_icon|carpet_pink_icon|carpet_purple_icon|carpet_red_icon|carpet_white_icon|carpet_yellow_icon|rice|rice_stage2|rice_stage3|rice_stage4|rice_stage5|rice_stage6|rice_stage7|cranberries|berry_bush_stage1|berry_bush_stage2|red_mushroom|brown_mushroom|cotton_seeds|cotton_plant_stage1|cotton_plant_stage2|cotton_plant_stage3|protector_tribe|tall_grass_bottom|tall_grass_top|protector_faction|stripped_palm_log|stripped_pear_log|mystery_block|rocket_block|super_rocket_block|grenade_block|log_cherry|stripped_cherry_log|planks_cherry|leaves_cherry|cherry_door|cherry_trapdoor|cherry_sapling|ladder_cherry|bouncy_bomb_block|spikes_wood|spikes_stone|spikes_iron|spikes_gold|spikes_diamond|spikes_kill|corn_seeds|corn_stage1|corn_stage2|corn_stage0|corn_stage3|corn_stage4|corn_stage5|melting_ice|explosive_paint_quick_yellow|explosive_paint_quick_white|explosive_paint_quick_red|explosive_paint_quick_purple|explosive_paint_quick_pink|explosive_paint_quick_orange|explosive_paint_quick_magenta|explosive_paint_quick_lime|explosive_paint_quick_light_gray|explosive_paint_quick_light_blue|explosive_paint_quick_green|explosive_paint_quick_gray|explosive_paint_quick_cyan|explosive_paint_quick_brown|explosive_paint_quick_blue|explosive_paint_quick_black|explosive_paint_seeking_yellow|explosive_paint_seeking_white|explosive_paint_seeking_red|explosive_paint_seeking_purple|explosive_paint_seeking_pink|explosive_paint_seeking_orange|explosive_paint_seeking_magenta|explosive_paint_seeking_lime|explosive_paint_seeking_light_gray|explosive_paint_seeking_light_blue|explosive_paint_seeking_green|explosive_paint_seeking_gray|explosive_paint_seeking_cyan|explosive_paint_seeking_brown|explosive_paint_seeking_blue|explosive_paint_seeking_black|explosive_paint_sticky_yellow|explosive_paint_sticky_white|explosive_paint_sticky_red|explosive_paint_sticky_purple|explosive_paint_sticky_pink|explosive_paint_sticky_orange|explosive_paint_sticky_magenta|explosive_paint_sticky_lime|explosive_paint_sticky_light_gray|explosive_paint_sticky_light_blue|explosive_paint_sticky_green|explosive_paint_sticky_gray|explosive_paint_sticky_cyan|explosive_paint_sticky_brown|explosive_paint_sticky_blue|explosive_paint_sticky_black|white_strongbed|orange_strongbed|magenta_strongbed|light_blue_strongbed|yellow_strongbed|lime_strongbed|pink_strongbed|gray_strongbed|light_gray_strongbed|cyan_strongbed|purple_strongbed|blue_strongbed|brown_strongbed|green_strongbed|red_strongbed|black_strongbed|timed_spike_bomb|fatBrownMushroom|fatRedMushroom|chili_pepper_seeds|code_block|toxin_ball_block|finish_block|obby_death_block|obby_absorb_block|obby_absorb_death_block|pig_spawner_block_icon|cow_spawner_block_icon|sheep_spawner_block_icon|cave_golem_spawner_block_icon|draugr_zombie_spawner_block_icon|draugr_skeleton_spawner_block_icon|empty_spawner_block_icon|frost_golem_spawner_block_icon|frost_zombie_spawner_block_icon|frost_skeleton_spawner_block_icon|snowy_messy_stone|draugr_knight_spawner_block_icon|packed_snow|carved_messy_stone|spectral_grass|log_spectral|stripped_spectral_log|planks_spectral|leaves_spectral|spectral_door|spectral_trapdoor|spectral_sapling|ladder_spectral|wood_enchanting_table|stone_enchanting_table|iron_enchanting_table|gold_enchanting_table|diamond_enchanting_table|pine_grass|pine_fern|fallen_pine_cone|wolf_spawner_block_icon|bear_spawner_block_icon|deer_spawner_block_icon|stag_spawner_block_icon|bone_antlers_icon|gold_antlers_icon|gold_watermelon_stag_spawner_block_icon|salvaging_table|chalk|chalk_yellow|chalk_white|chalk_red|chalk_purple|chalk_pink|chalk_orange|chalk_magenta|chalk_lime|chalk_light_gray|chalk_light_blue|chalk_green|chalk_gray|chalk_cyan|chalk_brown|chalk_blue|chalk_black|chalk_bricks_yellow|chalk_bricks_white|chalk_bricks_red|chalk_bricks_purple|chalk_bricks_pink|chalk_bricks_orange|chalk_bricks_magenta|chalk_bricks_lime|chalk_bricks_light_gray|chalk_bricks_light_blue|chalk_bricks_green|chalk_bricks_gray|chalk_bricks_cyan|chalk_bricks_brown|chalk_bricks_blue|chalk_bricks_black|leaf_bed|jungle_tall_grass_bottom|jungle_tall_grass_top|catnip|log_mango|stripped_mango_log|planks_mango|leaves_mango|mango_door|mango_trapdoor|mango_sapling|ladder_mango|banana_seeds|banana_stem|dangling_rope|dangling_vine|gorilla_spawner_block_icon|wildcat_spawner_block_icon|leaves_maple_fruity|leaves_pine_cone|leaves_plum_fruity|leaves_palm_fruity|leaves_pear_fruity|leaves_cherry_fruity|leaves_mango_fruity|draugr_huntress_spawner_block_icon|magma_golem_spawner_block_icon|horse_spawner_block_icon|tomato_plant_stage0|tomato_plant_stage1|tomato_plant_stage2|tomato_plant_stage2_top|carrot_seeds|potato_seeds|strawberry_bush_stage0|strawberry_bush_stage1|strawberry_bush_stage2|sugar_cane_plant_stage0|sugar_cane_plant_stage1|sugar_cane_plant_stage2|sugar_cane_plant_stage2_top|lettuce_plant_stage0|lettuce_plant_stage1|lettuce_plant_stage2|coffee_plant_stage0|coffee_plant_stage1|coffee_plant_stage2|cauliflower_plant_stage0|cauliflower_plant_stage1|cauliflower_plant_stage2|parsnip_plant_stage0|parsnip_plant_stage1|parsnip_plant_stage2|blueberry_bush_stage0|blueberry_bush_stage1|blueberry_bush_stage2|red_cabbage_stage0|red_cabbage_stage1|red_cabbage_stage2|beetroot_seeds|leaves_aspen_autumn|autumn_fern|crate|potato_block|banner_white|banner_orange|banner_magenta|banner_light_blue|banner_yellow|banner_lime|banner_pink|banner_gray|banner_light_gray|banner_cyan|banner_purple|banner_blue|banner_brown|banner_green|banner_red|banner_black|banner_draugr|spirit_golem_spawner_block_icon|spirit_wolf_spawner_block_icon|spirit_bear_spawner_block_icon|spirit_stag_spawner_block_icon|spirit_gorilla_spawner_block_icon|fertilised_soil|sheep_painting|cow_painting|pig_painting|horse_painting|wolf_painting|deer_painting|wildcat_painting|draugr_warper_spawner_block_icon|active_radar|inactive_radar|yellow_lucky_block|light_blue_lucky_block|gold_trophy|small_pod_magenta_icon|small_pod_light_gray_icon|small_pod_red_icon|frost_wraith_spawner_block_icon|draugr_reaver_spawner_block_icon|small_pod_white_icon|small_pod_orange_icon|small_pod_light_blue_icon|small_pod_yellow_icon|small_pod_lime_icon|small_pod_pink_icon|small_pod_gray_icon|small_pod_cyan_icon|small_pod_purple_icon|small_pod_blue_icon|small_pod_brown_icon|small_pod_green_icon|small_pod_black_icon|banner_skull|banner_rainbow|2_block|bebek_bebek_bebek|bobino_musculino|bobzilla|brra_brra_pachim|capitano_explovissimo|cappuccino_ninjino|chimpanzano_bananano|il_wizardini_del_porko|lucchia_blocchi|monsieur_bedwar|twirlina_cappucina|boiling_pot|chopping_board|frying_pan|hob_boiling|hob_frying|kitchen_worktop|slicing_board|wood_trophy|stone_trophy|iron_trophy|diamond_trophy|moonstone_trophy|white_directional_arrow|orange_directional_arrow|magenta_directional_arrow|light_blue_directional_arrow|yellow_directional_arrow|lime_directional_arrow|pink_directional_arrow|grey_directional_arrow|light_grey_directional_arrow|cyan_directional_arrow|purple_directional_arrow|blue_directional_arrow|brown_directional_arrow|green_directional_arrow|red_directional_arrow|black_directional_arrow|bin|vending_machine|job_application|john_beef|67|wheel|torch|torch_yellow|torch_white|torch_red|torch_purple|torch_pink|torch_orange|torch_magenta|torch_lime|torch_light_gray|torch_light_blue|torch_green|torch_gray|torch_cyan|torch_brown|torch_blue|torch_black|neon_yellow|neon_white|neon_red|neon_purple|neon_pink|neon_orange|neon_magenta|neon_lime|neon_light_gray|neon_light_blue|neon_green|neon_gray|neon_cyan|neon_brown|neon_blue|neon_black|landing_pad|jump_pad_weak|jump_pad|jump_pad_strong|jump_pad_super|ghost_lucky_block|ghost_mystery_block|football|glowing_mushroom|crystal|slime_trail|grass_top|pine_grass_block|jungle_grass_block|pipe|auto_miner|rocket|extractor_pipe|splitter_pipe|solar_panel|wire|filter_pipe|merger_pipe|stalker_spawner_block_icon|lunite_ore|lunite_block|autominer_lunite|bowling_alley_floor|crone_spawner_block_icon|slime_spawner_block_icon|iron_guardian_spawner_block_icon|gold_guardian_spawner_block_icon|diamond_guardian_spawner_block_icon|moonstone_guardian_spawner_block_icon|dry_grass_block|dead_bush|lantern|lily_pad|camel_spawner_block_icon|camel_painting|yellow_lucky_block_rare|yellow_lucky_block_super|log_ancient_maple|noticeboard_standing|noticeboard_standing_top|noticeboard_standing_bottom|noticeboard_standing_left|noticeboard_standing_right|noticeboard_standing_top_left|noticeboard_standing_top_right|noticeboard_standing_bottom_left|noticeboard_standing_bottom_right|noticeboard_standing_leg|noticeboard_wall|noticeboard_wall_top|noticeboard_wall_bottom|noticeboard_wall_left|noticeboard_wall_right|noticeboard_wall_top_left|noticeboard_wall_top_right|noticeboard_wall_bottom_left|noticeboard_wall_bottom_right|tiki_terror_spawner_block_icon|maple_fence|pine_fence|plum_fence|cedar_fence|aspen_fence|jungle_fence|palm_fence|pear_fence|cherry_fence|spectral_fence|mango_fence|noticeboard|pure_coal_ore|pure_iron_ore|pure_gold_ore|pure_diamond_ore|pure_moonstone_ore|maple_fence_gate|pine_fence_gate|plum_fence_gate|cedar_fence_gate|aspen_fence_gate|jungle_fence_gate|palm_fence_gate|pear_fence_gate|cherry_fence_gate|spectral_fence_gate|mango_fence_gate|iron_goofy_golem_spawner_block_icon|gold_goofy_golem_spawner_block_icon|diamond_goofy_golem_spawner_block_icon|moonstone_goofy_golem_spawner_block_icon|crystal_block|rope_block|ash|coal_deposit|iron_deposit|stone_deposit|copper_deposit|gold_deposit|homestead_core|copper_ore|voltite_ore|voltite_deposit|starframe|comet_ore|comet_heart|pure_copper_ore|pure_voltite_ore|darkstone|darkstone_bricks|darkstone_bricks_cracked|darkstone_bricks_lava|darkstone_engraved|darkstone_smooth|scorpion_eggs|showcase|pine_item_pedestal|plum_item_pedestal|cedar_item_pedestal|aspen_item_pedestal|jungle_item_pedestal|palm_item_pedestal|pear_item_pedestal|cherry_item_pedestal|spectral_item_pedestal|mango_item_pedestal|uranium_ore|uranium_deposit|fluid_tank|reactor_frame|reactor_casing|reactor_glass|fuel_port|water_port|output|fuel_rod0|graphite_block|coolant_channel0|reactor_slag|battery_casing|uranium_glass|glow_lamp|jetpack_back|atomic_spire|isotope_comet_ore|isotope_comet_heart|fluid_pipe|scaffolding|nova_trophy|uranium_block|pure_uranium_ore|copper_block|voltite_block|red_present|green_present|blue_present|yellow_present|wooden_pickaxe|stone_pickaxe|iron_pickaxe|golden_pickaxe|diamond_pickaxe|moonstone_pickaxe|golem_pickaxe|wooden_axe|stone_axe|iron_axe|golden_axe|diamond_axe|moonstone_axe|artisan_axe|wooden_shovel|stone_shovel|iron_shovel|golden_shovel|diamond_shovel|wooden_sword|stone_sword|iron_sword|golden_sword|diamond_sword|knight_sword|wooden_hoe|stone_hoe|iron_hoe|golden_hoe|diamond_hoe|flashlight|mining_helmet|wood_helmet|iron_helmet|golden_helmet|diamond_helmet|wood_chestplate|iron_chestplate|golden_chestplate|diamond_chestplate|fur_chestplate|wood_leggings|iron_leggings|golden_leggings|diamond_leggings|wood_boots|iron_boots|golden_boots|diamond_boots|spiked_boots|wood_gauntlets|iron_gauntlets|golden_gauntlets|diamond_gauntlets|military_helmet|military_chestplate|military_gauntlets|military_leggings|military_boots|shears|artisan_shears|stick|coal|raw_iron|iron_ingot|iron_fragment|raw_gold|gold_ingot|gold_fragment|diamond|diamond_fragment|moonstone|lunite|moonstone_fragment|bowl|bowl_of_cranberries_1|bowl_of_cranberries_2|bowl_of_cranberries_3|bowl_of_cranberries_4|mushroom_soup|glowing_soup|night_vision_soup|cotton|gold_crop|bucket|water_bucket|lava_bucket|oak_boat|obsidian_boat|speedboat|hang_glider|hang_glider_iron|hang_glider_gold|hang_glider_diamond|hovercraft|yellow_kart|white_kart|red_kart|purple_kart|pink_kart|orange_kart|magenta_kart|lime_kart|light_gray_kart|light_blue_kart|green_kart|gray_kart|cyan_kart|brown_kart|blue_kart|black_kart|off_roader|armored_car|light_blue_car|snowball|pebble|reinforced_pebble|arrow|ball|reinforced_ball|frag_grenade|mining_grenade|smoke_grenade|moonstone_orb|fireball|bouncy_bomb|rpg|super_rpg|grenade_launcher|iceball|67_projectile_base|67_projectile_boosted|moonstone_explosive_side|wood_bow|wood_bow_charging_2|wood_bow_charging_3|wood_bow_charging_4|stone_bow|stone_bow_charging_2|stone_bow_charging_3|stone_bow_charging_4|iron_bow|iron_bow_charging_2|iron_bow_charging_3|iron_bow_charging_4|gold_bow|gold_bow_charging_2|gold_bow_charging_3|gold_bow_charging_4|diamond_bow|diamond_bow_charging_2|diamond_bow_charging_3|diamond_bow_charging_4|wood_crossbow|wood_crossbow_charging_2|wood_crossbow_charging_3|wood_crossbow_charging_4|stone_crossbow|stone_crossbow_charging_2|stone_crossbow_charging_3|stone_crossbow_charging_4|iron_crossbow|iron_crossbow_charging_2|iron_crossbow_charging_3|iron_crossbow_charging_4|gold_crossbow|gold_crossbow_charging_2|gold_crossbow_charging_3|gold_crossbow_charging_4|diamond_crossbow|diamond_crossbow_charging_2|diamond_crossbow_charging_3|diamond_crossbow_charging_4|wood_crossbow_charged|stone_crossbow_charged|iron_crossbow_charged|gold_crossbow_charged|diamond_crossbow_charged|compass|compass_dir_2|compass_dir_3|compass_dir_4|compass_dir_5|compass_dir_6|compass_dir_7|compass_dir_8|compass_dir_9|compass_dir_10|compass_dir_11|compass_dir_12|chunk_map|bread|bowl_of_rice|apple|plum|coconut|cracked_coconut|pear|cherry|banana|watermelon_slice|glistering_watermelon_slice|melon_slice|glistering_melon_slice|pumpkin_pie|corn|cornbread|chili_pepper|mango|carrot|gold_carrot|raw_potato|baked_potato|beetroot|raw_porkchop|cooked_porkchop|raw_beef|steak|raw_mutton|cooked_mutton|raw_venison|cooked_venison|rotten_flesh|rotten_brain|bone|bone_meal|leather|saddle|spirit_saddle|fur|golem_eye|knight_heart|teleport_heart|frost_shard|molten_cog|choir_bell|siege_core|flywheel|radiant_spark|brood_sac|bandolier|name_tag|book|empty_bottle|water_bottle|slowness_potion|splash_slowness_potion|slowness_arrow|poison|splash_poison|poison_arrow|weakness_potion|splash_weakness_potion|weakness_arrow|instant_damage_potion|splash_instant_damage_potion|instant_damage_arrow|milk_potion|splash_milk_potion|milk_arrow|speed_potion|splash_speed_potion|speed_arrow|defense_potion|splash_defense_potion|defense_arrow|strength_potion|splash_strength_potion|strength_arrow|invisibility_potion|splash_invisibility_potion|invisibility_arrow|jump_potion|splash_jump_potion|jump_arrow|knockback_potion|splash_knockback_potion|knockback_arrow|regen_potion|splash_regen_potion|regen_arrow|heal_potion|splash_heal_potion|heal_arrow|haste_potion|splash_haste_potion|haste_arrow|shield_potion|splash_shield_potion|shield_arrow|double_jump_potion|splash_double_jump_potion|double_jump_arrow|heat_resistance_potion|splash_heat_resistance_potion|heat_resistance_arrow|x_ray_vision_potion|splash_x_ray_vision_potion|x_ray_vision_arrow|mining_yield_potion|splash_mining_yield_potion|mining_yield_arrow|brain_rot_potion|splash_brain_rot_potion|brain_rot_arrow|chaos_potion|teleportation_potion|ammo|AK-47|M16|MP40|TAR-21|M1911|Double-barreled|AWP|Deagle|Striker-12|VSR|DMR|Minigun|FMR|SKAR|Block-19|Mini Izu|GPMG|gold_coin|updraft|snowdash|floor_creator|moonstone_remote_explosive|moonstone_remote|ice_bridge|maple_planks_bridge|messy_stone_bridge|yellow_balloon|white_balloon|red_balloon|purple_balloon|pink_balloon|orange_balloon|magenta_balloon|lime_balloon|light_gray_balloon|light_blue_balloon|green_balloon|gray_balloon|cyan_balloon|brown_balloon|blue_balloon|black_balloon|yellow_popup_tower|white_popup_tower|red_popup_tower|purple_popup_tower|pink_popup_tower|orange_popup_tower|magenta_popup_tower|lime_popup_tower|light_gray_popup_tower|light_blue_popup_tower|green_popup_tower|gray_popup_tower|cyan_popup_tower|brown_popup_tower|blue_popup_tower|black_popup_tower|yellow_paintball_gun|white_paintball_gun|red_paintball_gun|purple_paintball_gun|pink_paintball_gun|orange_paintball_gun|magenta_paintball_gun|lime_paintball_gun|light_gray_paintball_gun|light_blue_paintball_gun|green_paintball_gun|gray_paintball_gun|cyan_paintball_gun|brown_paintball_gun|blue_paintball_gun|black_paintball_gun|yellow_paintball|white_paintball|red_paintball|purple_paintball|pink_paintball|orange_paintball|magenta_paintball|lime_paintball|light_gray_paintball|light_blue_paintball|green_paintball|gray_paintball|cyan_paintball|brown_paintball|blue_paintball|black_paintball|yellow_heavy_paintball_gun|white_heavy_paintball_gun|red_heavy_paintball_gun|purple_heavy_paintball_gun|pink_heavy_paintball_gun|orange_heavy_paintball_gun|magenta_heavy_paintball_gun|lime_heavy_paintball_gun|light_gray_heavy_paintball_gun|light_blue_heavy_paintball_gun|green_heavy_paintball_gun|gray_heavy_paintball_gun|cyan_heavy_paintball_gun|brown_heavy_paintball_gun|blue_heavy_paintball_gun|black_heavy_paintball_gun|explosive_paint_yellow|explosive_paint_white|explosive_paint_red|explosive_paint_purple|explosive_paint_pink|explosive_paint_orange|explosive_paint_magenta|explosive_paint_lime|explosive_paint_light_gray|explosive_paint_light_blue|explosive_paint_green|explosive_paint_gray|explosive_paint_cyan|explosive_paint_brown|explosive_paint_blue|explosive_paint_black|yellow_paint_bow|yellow_paint_bow_charging_2|yellow_paint_bow_charging_3|yellow_paint_bow_charging_4|white_paint_bow|white_paint_bow_charging_2|white_paint_bow_charging_3|white_paint_bow_charging_4|red_paint_bow|red_paint_bow_charging_2|red_paint_bow_charging_3|red_paint_bow_charging_4|purple_paint_bow|purple_paint_bow_charging_2|purple_paint_bow_charging_3|purple_paint_bow_charging_4|pink_paint_bow|pink_paint_bow_charging_2|pink_paint_bow_charging_3|pink_paint_bow_charging_4|orange_paint_bow|orange_paint_bow_charging_2|orange_paint_bow_charging_3|orange_paint_bow_charging_4|magenta_paint_bow|magenta_paint_bow_charging_2|magenta_paint_bow_charging_3|magenta_paint_bow_charging_4|lime_paint_bow|lime_paint_bow_charging_2|lime_paint_bow_charging_3|lime_paint_bow_charging_4|light_gray_paint_bow|light_gray_paint_bow_charging_2|light_gray_paint_bow_charging_3|light_gray_paint_bow_charging_4|light_blue_paint_bow|light_blue_paint_bow_charging_2|light_blue_paint_bow_charging_3|light_blue_paint_bow_charging_4|green_paint_bow|green_paint_bow_charging_2|green_paint_bow_charging_3|green_paint_bow_charging_4|gray_paint_bow|gray_paint_bow_charging_2|gray_paint_bow_charging_3|gray_paint_bow_charging_4|cyan_paint_bow|cyan_paint_bow_charging_2|cyan_paint_bow_charging_3|cyan_paint_bow_charging_4|brown_paint_bow|brown_paint_bow_charging_2|brown_paint_bow_charging_3|brown_paint_bow_charging_4|blue_paint_bow|blue_paint_bow_charging_2|blue_paint_bow_charging_3|blue_paint_bow_charging_4|black_paint_bow|black_paint_bow_charging_2|black_paint_bow_charging_3|black_paint_bow_charging_4|pig_spawn_orb|cow_spawn_orb|sheep_spawn_orb|horse_spawn_orb|camel_spawn_orb|iron_goofy_golem_spawn_orb|gold_goofy_golem_spawn_orb|diamond_goofy_golem_spawn_orb|moonstone_goofy_golem_spawn_orb|deer_spawn_orb|slime_spawn_orb|wolf_spawn_orb|wildcat_spawn_orb|spirit_golem_spawn_orb|spirit_wolf_spawn_orb|spirit_bear_spawn_orb|spirit_stag_spawn_orb|spirit_gorilla_spawn_orb|bear_spawn_orb|stag_spawn_orb|gold_watermelon_stag_spawn_orb|gorilla_spawn_orb|cave_golem_spawn_orb|draugr_zombie_spawn_orb|draugr_skeleton_spawn_orb|frost_golem_spawn_orb|frost_zombie_spawn_orb|frost_skeleton_spawn_orb|draugr_knight_spawn_orb|draugr_huntress_spawn_orb|magma_golem_spawn_orb|draugr_warper_spawn_orb|frost_wraith_spawn_orb|draugr_reaver_spawn_orb|stalker_spawn_orb|crone_spawn_orb|iron_guardian_spawn_orb|gold_guardian_spawn_orb|diamond_guardian_spawn_orb|moonstone_guardian_spawn_orb|tiki_terror_spawn_orb|mob_catcher|caught_pig_default|caught_cow_default|caught_cow_cream|caught_sheep_default|caught_horse_default|caught_horse_black|caught_horse_brown|caught_horse_cream|caught_camel_default|caught_camel_brown|caught_iron_goofy_golem_default|caught_iron_goofy_golem_flaking|caught_iron_goofy_golem_patchy|caught_iron_goofy_golem_shedding|caught_iron_goofy_golem_bare|caught_iron_goofy_golem_stone|caught_gold_goofy_golem_default|caught_gold_goofy_golem_flaking|caught_gold_goofy_golem_patchy|caught_gold_goofy_golem_shedding|caught_gold_goofy_golem_bare|caught_gold_goofy_golem_stone|caught_diamond_goofy_golem_default|caught_diamond_goofy_golem_flaking|caught_diamond_goofy_golem_patchy|caught_diamond_goofy_golem_shedding|caught_diamond_goofy_golem_bare|caught_diamond_goofy_golem_stone|caught_moonstone_goofy_golem_default|caught_moonstone_goofy_golem_flaking|caught_moonstone_goofy_golem_patchy|caught_moonstone_goofy_golem_shedding|caught_moonstone_goofy_golem_bare|caught_moonstone_goofy_golem_stone|caught_deer_default|caught_slime_default|caught_wolf_default|caught_wolf_white|caught_wolf_brown|caught_wolf_grey|caught_wolf_spectral|caught_wildcat_default|caught_wildcat_tabby|caught_wildcat_grey|caught_wildcat_black|caught_wildcat_calico|caught_wildcat_siamese|caught_wildcat_leopard|caught_spirit_golem_default|caught_spirit_wolf_default|caught_spirit_bear_default|caught_spirit_stag_default|caught_spirit_gorilla_default|caught_bear_default|caught_stag_default|caught_gold_watermelon_stag_default|caught_gorilla_default|caught_cave_golem_default|caught_cave_golem_iron|caught_draugr_zombie_default|caught_draugr_zombie_longHairChestplate|caught_draugr_zombie_longHairClothed|caught_draugr_zombie_shortHairClothed|caught_draugr_skeleton_default|caught_frost_golem_default|caught_frost_zombie_default|caught_frost_zombie_longHairChestplate|caught_frost_zombie_shortHairClothed|caught_frost_skeleton_default|caught_draugr_knight_default|caught_draugr_huntress_default|caught_magma_golem_default|caught_draugr_warper_default|caught_frost_wraith_default|caught_draugr_reaver_default|caught_stalker_default|caught_stalker_crimson|caught_stalker_frost|caught_stalker_void|caught_crone_default|caught_iron_guardian_default|caught_gold_guardian_default|caught_diamond_guardian_default|caught_moonstone_guardian_default|caught_tiki_terror_default|caught_tiki_terror_titan|caught_tiki_terror_tormentor|caught_tiki_terror_tyrant|caught_npc_default|caught_npc_emma|caught_npc_leo|caught_npc_isabel|caught_npc_sanjay|caught_npc_imara|caught_npc_enoch|caught_npc_sara|caught_npc_carmen|caught_npc_chef|caught_67_default|caught_bobino_musculino_default|caught_capitano_explovissimo_default|caught_desert_fennec_default|caught_armour_collector_default|caught_furnace_knight_default|caught_lil_knight_default|caught_glass_gremlin_default|caught_glass_bro_default|caught_lord_vulcan_default|caught_zombie_default|caught_skeleton_default|caught_mummy_default|caught_scorpion_default|caught_vulcanite_default|caught_evil_tome_default|caught_magma_toad_default|timed_spike_bomb_charging_2|timed_spike_bomb_charging_3|timed_spike_bomb_charging_4|toxin_ball|aura_xp_fragment|aura_xp_orb|aura_xp_potion|splash_aura_xp_potion|aura_xp_arrow|firecracker|firecracker_rainbow|firecracker_yellow|firecracker_white|firecracker_red|firecracker_purple|firecracker_pink|firecracker_orange|firecracker_magenta|firecracker_lime|firecracker_light_gray|firecracker_light_blue|firecracker_green|firecracker_gray|firecracker_cyan|firecracker_brown|firecracker_blue|firecracker_black|firecracker_pebble|firecracker_pebble_rainbow|firecracker_pebble_yellow|firecracker_pebble_white|firecracker_pebble_red|firecracker_pebble_purple|firecracker_pebble_pink|firecracker_pebble_orange|firecracker_pebble_magenta|firecracker_pebble_lime|firecracker_pebble_light_gray|firecracker_pebble_light_blue|firecracker_pebble_green|firecracker_pebble_gray|firecracker_pebble_cyan|firecracker_pebble_brown|firecracker_pebble_blue|firecracker_pebble_black|worldbuilder_wand|strongfish_red|strongfish_green|strongfish_moon|wheatfish|moonfish|bombfish|boomerang_fish|root_flounder|abyss_carp|boulder_bass|barnaclejaw|crystalized_wheatfish|darter|darter_shadow|electric_eel|grass_snapper|jungle_spinefish|mangler_catfish|mossback_arapaima|sandbelly_piranha|shadeback_ray|mudbelly_tilapia|mireback_carp|rotslab_eel|aether_minnow|murkborne_ray|eldertide_leviathan|oarfish|alpha_moon_strongfish|bamboo_catfish|blackwater_bream|blackwater_leviathan|boned_sturgeon|bull_shark|channel_sawfish|coastal_mullet|coelacanth|driftwood_catfish|eagle_ray|giant_grouper|giant_moray|giant_stingray|golden_mahseer|greenfin_loach|mangrove_herring|moonlit_boomerang_fish|moonstone_pupfish|mudline_perch|murk_stingray|needlefish|nomai_moray|pearlescent_moonfish|rainbow_guppy|red_snapper|reedglass_minnow|reef_sardine|root_perch|rust_scad|seahorse|snakehead|spined_stickleback|stone_grouper|sumpback_carp|sunset_minnow|tarpon|threadfin_bream|tri_pointed_needlefish|ellie_fish|armoured_searobin|ash_lionfish|barefrost_toothfish|blackfin_icefish|basalt_pipefish|brimstone_spikefish|cinder_leviathan|crowned_flame_angelfish|deepwater_lanternfish|driftice_capelin|ember_chub|embermark_wrasse|eviota_vader|frost_herring|frost_wolf_eel|frostpaint_notie|frozen_grenadier|giant_trevally|glacial_lanternfish|glacial_silverfish|heatwarp_flounder|hatchetfish|ice_spined_notothenia|iceshelf_skate|icy_sculpin|lavaflow_trout|lavawake_slopefish|magma_sardinella|magma_trout|marbled_moray_cod|molten_lotella_cod|northern_wolffish|paleice_rockcod|permafrost_halibut|pithead|polarflash_electron|pyroclast_eel|pyroscale_grouper|red_pyreside|rimesnouted_lancetfish|scorched_sunfish|scored_dace|silver_dragonfish|snow_haddock|volcanic_catfish|volcanic_semperi|rusty_rod|lucky_rod|sturdy_rod|jungle_rod|draugr_rod|cursed_rod|tangle_resistant_rod|speed_rod|carbon_rod|deep_sea_rod|master_rod|obsidian_rod|molten_magma_rod|frost_rod|black_ice_rod|mythic_rod|acorn|acorn_jelly|cows_milk|cheese|caught_fish|fish_fillet|meaty_bone|blinding_pebble|sheeps_milk|yoghurt_pot|truffle|truffle_oil|oats|porridge|dates|date_pudding|poop|fertiliser|medkit|wood_spear|stone_spear|iron_spear|gold_spear|diamond_spear|moonstone_spear|wood_dagger|stone_dagger|iron_dagger|gold_dagger|diamond_dagger|moonstone_dagger|wood_boomerang|stone_boomerang|iron_boomerang|gold_boomerang|diamond_boomerang|moonstone_boomerang|wood_club|stone_club|iron_club|gold_club|diamond_club|moonstone_club|wood_mace|stone_mace|iron_mace|gold_mace|diamond_mace|moonstone_mace|wood_whip|stone_whip|iron_whip|gold_whip|diamond_whip|moonstone_whip|beef_stew|chicken|coleslaw|egg|fish_n_chips|fried_rice|lettuce|omelette|onion|red_cabbage|roast_dinner|salad|stuffed_pepper|sushi|tomato|veg_soup|clock_wood_midday|clock_wood_midnight|clock_wood_late_night|clock_wood_sunrise|clock_wood_early_day|clock_wood_late_day|clock_wood_sunset|clock_wood_early_night|clock_gold_midday|clock_gold_midnight|clock_gold_late_night|clock_gold_sunrise|clock_gold_early_day|clock_gold_late_day|clock_gold_sunset|clock_gold_early_night|lucky_sword_upgrade|lucky_armour_upgrade|lucky_tools_upgrade|lucky_clover|void_net|lucky_bomb|unlucky_bomb|swap_orb|golden_lucky_clover|still_water_bucket|still_lava_bucket|amethite|amethite_fragment|amethite_pickaxe|amethite_axe|amethite_shovel|amethite_sword|amethite_hoe|amethite_helmet|amethite_chestplate|amethite_leggings|amethite_boots|amethite_gauntlets|amethite_bow|amethite_bow_charging_2|amethite_bow_charging_3|amethite_bow_charging_4|amethite_crossbow|amethite_crossbow_charging_2|amethite_crossbow_charging_3|amethite_crossbow_charging_4|amethite_crossbow_charged|amethite_spear|amethite_dagger|amethite_boomerang|amethite_club|amethite_mace|amethite_whip|magmasteel|magmasteel_fragment|magmasteel_pickaxe|magmasteel_axe|magmasteel_shovel|magmasteel_sword|magmasteel_hoe|magmasteel_helmet|magmasteel_chestplate|magmasteel_leggings|magmasteel_boots|magmasteel_gauntlets|magmasteel_bow|magmasteel_bow_charging_2|magmasteel_bow_charging_3|magmasteel_bow_charging_4|magmasteel_crossbow|magmasteel_crossbow_charging_2|magmasteel_crossbow_charging_3|magmasteel_crossbow_charging_4|magmasteel_crossbow_charged|magmasteel_spear|magmasteel_dagger|magmasteel_boomerang|magmasteel_club|magmasteel_mace|magmasteel_whip|rubellite|rubellite_fragment|rubellite_pickaxe|rubellite_axe|rubellite_shovel|rubellite_sword|rubellite_hoe|rubellite_helmet|rubellite_chestplate|rubellite_leggings|rubellite_boots|rubellite_gauntlets|rubellite_bow|rubellite_bow_charging_2|rubellite_bow_charging_3|rubellite_bow_charging_4|rubellite_crossbow|rubellite_crossbow_charging_2|rubellite_crossbow_charging_3|rubellite_crossbow_charging_4|rubellite_crossbow_charged|rubellite_spear|rubellite_dagger|rubellite_boomerang|rubellite_club|rubellite_mace|rubellite_whip|serpentite|serpentite_fragment|serpentite_pickaxe|serpentite_axe|serpentite_shovel|serpentite_sword|serpentite_hoe|serpentite_helmet|serpentite_chestplate|serpentite_leggings|serpentite_boots|serpentite_gauntlets|serpentite_bow|serpentite_bow_charging_2|serpentite_bow_charging_3|serpentite_bow_charging_4|serpentite_crossbow|serpentite_crossbow_charging_2|serpentite_crossbow_charging_3|serpentite_crossbow_charging_4|serpentite_crossbow_charged|serpentite_spear|serpentite_dagger|serpentite_boomerang|serpentite_club|serpentite_mace|serpentite_whip|cursemetal_helmet|cursemetal_chestplate|cursemetal_gauntlets|cursemetal_leggings|cursemetal_boots|kingly_amethite_helmet|kingly_amethite_chestplate|kingly_amethite_gauntlets|kingly_amethite_leggings|kingly_amethite_boots|kingly_diamond_helmet|kingly_diamond_chestplate|kingly_diamond_gauntlets|kingly_diamond_leggings|kingly_diamond_boots|sanguine_shard|sanguine_sword|sanguine_bow|sanguine_bow_charging_2|sanguine_bow_charging_3|sanguine_bow_charging_4|sanguine_crossbow|sanguine_crossbow_charging_2|sanguine_crossbow_charging_3|sanguine_crossbow_charging_4|sanguine_crossbow_charged|sanguine_spear|sanguine_dagger|sanguine_club|sanguine_mace|sanguine_whip|sanguine_staff|sanguine_helmet|sanguine_chestplate|sanguine_gauntlets|sanguine_leggings|sanguine_boots|spectral_shard|spectral_sword|spectral_bow|spectral_bow_charging_2|spectral_bow_charging_3|spectral_bow_charging_4|spectral_crossbow|spectral_crossbow_charging_2|spectral_crossbow_charging_3|spectral_crossbow_charging_4|spectral_crossbow_charged|spectral_spear|spectral_dagger|spectral_club|spectral_mace|spectral_whip|spectral_staff|spectral_helmet|spectral_chestplate|spectral_gauntlets|spectral_leggings|spectral_boots|geo_shard|geo_sword|geo_bow|geo_bow_charging_2|geo_bow_charging_3|geo_bow_charging_4|geo_crossbow|geo_crossbow_charging_2|geo_crossbow_charging_3|geo_crossbow_charging_4|geo_crossbow_charged|geo_spear|geo_dagger|geo_club|geo_mace|geo_whip|geo_staff|geo_helmet|geo_chestplate|geo_gauntlets|geo_leggings|geo_boots|astral_shard|astral_sword|astral_bow|astral_bow_charging_2|astral_bow_charging_3|astral_bow_charging_4|astral_crossbow|astral_crossbow_charging_2|astral_crossbow_charging_3|astral_crossbow_charging_4|astral_crossbow_charged|astral_spear|astral_dagger|astral_club|astral_mace|astral_whip|astral_staff|astral_helmet|astral_chestplate|astral_gauntlets|astral_leggings|astral_boots|wooden_key|stone_key|iron_key|gold_key|diamond_key|goldheart_engine|deepbite_drill_tip|empty_fuel_cell|blackfire_fuel_cell|doom_rivet|doom_crest|raw_copper|copper_bar|iron_grit|gold_grit|copper_grit|charcoal|recall_beacon|iron_hammer|iron_plate|copper_wire|motor|machine_parts|relay_coil|deposit_seed_copper|deposit_seed_gold|deposit_seed_voltite|deposit_seed_coal|deposit_seed_iron|deposit_seed_stone|steel_bar|gold_plate|logic_board|machine_hull|raw_voltite|power_coupler|ore_lens|homing_beacon|pull_charm|vein_breaker|voltite_dust|voltite_cell|sky_pack|dusk_moss|star_alloy|moonstone_dust|comet_shard|comet_core|starbore_drill|core_tier_2|core_tier_3|core_tier_4|core_tier_5|arc_caster|voltplate_helmet|voltplate_chestplate|voltplate_gauntlets|voltplate_leggings|voltplate_boots|wood_blade|wood_guard|wood_handle|stone_blade|stone_guard|stone_handle|iron_blade|iron_guard|iron_handle|gold_blade|gold_guard|gold_handle|diamond_blade|diamond_guard|diamond_handle|moonstone_blade|moonstone_guard|moonstone_handle|magmasteel_blade|magmasteel_guard|magmasteel_handle|sanguine_blade|sanguine_guard|sanguine_handle|astral_blade|astral_guard|astral_handle|moonstone_sword|magmaward_fuel|raw_uranium|uranium_grit|uranium_pellet|plutonium_pellet|spent_pellet|glow_dust|biomass|graphite|containment_plate|heat_exchanger|focus_lens|nova_matter|deposit_seed_uranium|reactor_blueprint|wrench|advanced_coupler|nova_upgrade|jetpack|nova_jetpack|nova_helmet|nova_chestplate|nova_gauntlets|nova_leggings|nova_boots|nova_blade|mob_cage|mob_cage_filled|nova_multitool|pocket_terminal|comet_beacon|nova_wrench",
-      Cr = "############################################################################################################################################4+##&###############%####$##3########################0######&#####&####$%###############<#####$#&###%##########'*######G%#####-$#$###7################################'###('######F$$#9-#8##################O$###############(#'##-#$)(##C$####2#######################.###################$$###K'N2##########################",
-      br = "amethite_armour_2|astral_armour_2|beetroot_plant_stage0|beetroot_plant_stage1|beetroot_plant_stage2|berry_bush_stage0|book_page|camel_painting_option2|carrot_plant_stage0|carrot_plant_stage1|carrot_plant_stage2|crimson_trapdoor|cursemetal_armour_2|date_pudding_option2|dates_option2|diamond_armour_2|empty_armor_slot_boots|empty_armor_slot_chestplate|empty_armor_slot_gauntlets|empty_armor_slot_helmet|empty_armor_slot_leggings|fur_armour_2|geo_armour_2|gold_armour_2|iron_armour_2|iron_trapdoor|jet_armour_2|kingly_amethite_armour_2|kingly_diamond_armour_2|magmasteel_armour_2|military_armour_2|mob_capsule|mob_capsule_filled|netherite_hoe|nova_armour_2|nova_jet_armour_2|placeholder|potato_plant_stage0|potato_plant_stage1|potato_plant_stage2|potion|rice_seeds|rubellite_armour_2|sanguine_armour_2|serpentite_armour_2|spectral_armour_2|string|vine|voltplate_armour_2|warped_trapdoor|wireless_terminal|wood_armour_2"
+    var qU = yU(727),
+      RU = yU(5038),
+      DU = yU(38577),
+      VU = yU.n(DU);
+
+    function kU() {
+      return VU()('(()=>{var UU={d:(oU,yU)=>{for(var qU in yU)UU.o(yU,qU)&&!UU.o(oU,qU)&&Object.defineProperty(oU,qU,{enumerable:!0,get:yU[qU]})},o:(UU,oU)=>Object.prototype.hasOwnProperty.call(UU,oU),r:UU=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(UU,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(UU,"__esModule",{value:!0})}},oU={};UU.r(oU),UU.d(oU,{To:()=>yU,IT:()=>qU,default:()=>AU,initSync:()=>QU,BT:()=>RU});class yU{__destroy_into_raw(){const UU=this.__wbg_ptr;return this.__wbg_ptr=0,VU.unregister(this),UU}free(){const UU=this.__destroy_into_raw();JU.JEi4(UU,0)}So(UU){const oU=function(UU,oU){const yU=oU(1*UU.length,1)>>>0;return pU().set(UU,yU/1),GU=UU.length,yU}(UU,JU.nqxc),yU=GU;return JU.BQK0(this.__wbg_ptr,oU,yU)>>>0}do(){const UU=JU.Divi(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}io(){let UU,oU;try{const yU=JU.U8nY(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}ID(){return JU.sEm4(this.__wbg_ptr)>>>0}On(){return JU.YXTv(this.__wbg_ptr)>>>0}In(){let UU,oU;try{const yU=JU.COg2(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}wh(){const UU=JU.Bkk7(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}th(){const UU=JU.qbZw(this.__wbg_ptr);var oU,yU,qU=(oU=UU[0],yU=UU[1],oU>>>=0,ZU().subarray(oU/8,oU/8+yU)).slice();return JU.VGu3(UU[0],8*UU[1],8),qU}op(){return JU.aMeK(this.__wbg_ptr)>>>0}zC(UU){const oU=JU.LGEl(this.__wbg_ptr,UU);if(oU[1])throw FU(oU[0])}vC(){JU.OT72(this.__wbg_ptr)}gC(){JU.ugnT(this.__wbg_ptr)}NC(){const UU=JU.NuuN(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}IC(){return JU.VHZY(this.__wbg_ptr)>>>0}tC(){const UU=JU.AljA(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}BC(UU,oU){const yU=JU.nGUt(this.__wbg_ptr,UU,oU);if(yU[1])throw FU(yU[0])}jC(UU){let oU,yU;try{const DU=JU.lWnf(this.__wbg_ptr,UU);var qU=DU[0],RU=DU[1];if(DU[3])throw qU=0,RU=0,FU(DU[2]);return oU=qU,yU=RU,nU(qU,RU)}finally{JU.VGu3(oU,yU,1)}}SC(UU){return JU.hCXJ(this.__wbg_ptr,UU)>>>0}dC(UU){return JU.f1EC(this.__wbg_ptr,UU)>>>0}GC(){const UU=JU.Ca5F(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}uC(){return 0!==JU.A5Ny(this.__wbg_ptr)}constructor(UU,oU,yU,qU,RU,DU){const kU=KU(UU,JU.nqxc,JU.I5t1),MU=GU,nU=wU(oU,JU.nqxc),TU=GU,hU=function(UU,oU){const yU=oU(8*UU.length,8)>>>0;return ZU().set(UU,yU/8),GU=UU.length,yU}(yU,JU.nqxc),PU=GU,pU=wU(qU,JU.nqxc),mU=GU,CU=wU(RU,JU.nqxc),eU=GU,lU=JU.dupH(kU,MU,nU,TU,hU,PU,pU,mU,CU,eU,DU);if(lU[2])throw FU(lU[1]);return this.__wbg_ptr=lU[0],VU.register(this,this.__wbg_ptr,this),this}XC(){let UU,oU;try{const yU=JU.RlaP(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}EC(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=wU(oU,JU.nqxc),DU=GU,VU=JU.rS14(this.__wbg_ptr,yU,qU,RU,DU);if(VU[1])throw FU(VU[0])}WC(){return JU.Hqd4(this.__wbg_ptr)>>>0}cC(){return JU.we8O(this.__wbg_ptr)>>>0}LC(){return JU.ovBS(this.__wbg_ptr)>>>0}xC(){return JU.r78f(this.__wbg_ptr)>>>0}warnings(){let UU,oU;try{const yU=JU.wTa6(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}}function qU(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=JU.Xae6(yU,qU,oU);if(RU[1])throw FU(RU[0])}function RU(){JU.mFfr()}function DU(){return{__proto__:null,mQNz:{__proto__:null,uCjx:function(UU,oU){return function(UU){CU===mU.length&&mU.push(mU.length+1);const oU=CU;return CU=mU[oU],mU[oU]=UU,oU}(Error(nU(UU,oU)))},aFdu:function(UU,oU){throw new Error(nU(UU,oU))},ZFB6:function(UU,oU){console.error(nU(UU,oU))}}}}Symbol.dispose&&(yU.prototype[Symbol.dispose]=yU.prototype.free);const VU="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((UU=>JU.JEi4(UU,1)));function kU(UU,oU){return UU>>>=0,hU().subarray(UU/4,UU/4+oU)}let MU=null;function ZU(){return null!==MU&&0!==MU.byteLength||(MU=new Float64Array(JU.memory.buffer)),MU}function nU(UU,oU){return function(UU,oU){sU+=oU,sU>=lU&&(eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),eU.decode(),sU=oU);return eU.decode(pU().subarray(UU,UU+oU))}(UU>>>0,oU)}let TU=null;function hU(){return null!==TU&&0!==TU.byteLength||(TU=new Uint32Array(JU.memory.buffer)),TU}let PU=null;function pU(){return null!==PU&&0!==PU.byteLength||(PU=new Uint8Array(JU.memory.buffer)),PU}let mU=new Array(1024).fill(void 0);mU.push(void 0,null,!0,!1);let CU=mU.length;function wU(UU,oU){const yU=oU(4*UU.length,4)>>>0;return hU().set(UU,yU/4),GU=UU.length,yU}function KU(UU,oU,yU){if(void 0===yU){const yU=rU.encode(UU),qU=oU(yU.length,1)>>>0;return pU().subarray(qU,qU+yU.length).set(yU),GU=yU.length,qU}let qU=UU.length,RU=oU(qU,1)>>>0;const DU=pU();let VU=0;for(;VU<qU;VU++){const oU=UU.charCodeAt(VU);if(oU>127)break;DU[RU+VU]=oU}if(VU!==qU){0!==VU&&(UU=UU.slice(VU)),RU=yU(RU,qU,qU=VU+3*UU.length,1)>>>0;const oU=pU().subarray(RU+VU,RU+qU);VU+=rU.encodeInto(UU,oU).written,RU=yU(RU,qU,VU,1)>>>0}return GU=VU,RU}function FU(UU){const oU=function(UU){return mU[UU]}(UU);return function(UU){UU<1028||(mU[UU]=CU,CU=UU)}(UU),oU}let eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});eU.decode();const lU=2146435072;let sU=0;const rU=new TextEncoder;"encodeInto"in rU||(rU.encodeInto=function(UU,oU){const yU=rU.encode(UU);return oU.set(yU),{read:UU.length,written:yU.length}});let aU,OU,JU,GU=0;function YU(UU,oU){return OU=UU,JU=UU.exports,aU=oU,MU=null,TU=null,PU=null,JU.T3kE(),JU}function QU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module:UU}=UU):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const oU=DU();UU instanceof WebAssembly.Module||(UU=new WebAssembly.Module(UU));return YU(new WebAssembly.Instance(UU,oU),UU)}async function AU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module_or_path:UU}=UU):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const oU=DU();("string"===typeof UU||"function"===typeof Request&&UU instanceof Request||"function"===typeof URL&&UU instanceof URL)&&(UU=fetch(UU));const{instance:yU,module:qU}=await async function(UU,oU){if("function"===typeof Response&&UU instanceof Response){if(!UU.ok)throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching \'${UU.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(UU,oU)}catch(yU){if(!function(UU){switch(UU){case"basic":case"cors":case"default":return!0}return!1}(UU.type)||"application/wasm"===UU.headers.get("Content-Type"))throw yU;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",yU)}const qU=await UU.arrayBuffer();return await WebAssembly.instantiate(qU,oU)}{const yU=await WebAssembly.instantiate(UU,oU);return yU instanceof WebAssembly.Instance?{instance:yU,module:UU}:yU}}(await UU,oU);return YU(yU,qU)}let HU=null,bU=null;function xU(UU){if(null!==bU)throw bU;if(null===HU)try{const{memory:yU}=QU({module:UU});HU={wasm:oU,memory:yU}}catch(yU){throw bU=function(UU,oU){return new Error(`${UU}: ${oU instanceof Error?`${oU.name}: ${oU.message}`:String(oU)}`,{cause:oU})}("instantiate",yU),bU}return HU}function NU(UU){return UU instanceof Error?UU.message:String(UU)}const zU=0,vU=1,tU=2,gU=3,LU=4;Error;function IU(UU){return`the texture module didn\'t load (${NU(UU)})`}function BU(UU){return""===UU?[]:UU.split("\\0")}const jU=self;let SU=null,dU=null,uU=zU,XU=0;function EU(UU){const oU=performance.now();var yU,qU;(UU!==uU||oU-XU>=1e3)&&(uU=UU,XU=oU,jU.postMessage({type:"progress",stage:UU,wasmBytes:null!==(yU=null===(qU=dU)||void 0===qU?void 0:qU.buffer.byteLength)&&void 0!==yU?yU:0}))}const{FileReaderSync:WU}=self;function cU(UU){return(new WU).readAsDataURL(new Blob([UU],{type:"image/png"}))}function iU(UU,oU){jU.postMessage({type:"sheet",sheet:UU,pixels:oU},[oU.buffer])}function fU(UU){let oU;EU(vU);try{oU=xU(UU.module)}catch(VU){return void jU.postMessage({type:"failed",reason:IU(VU),moduleLoad:!0})}dU=oU.memory,EU(tU);const{assets:yU,layerCap:qU,warnings:RU,generator:DU}=function(UU,oU,yU,qU,RU,DU,VU){var kU;const{wasm:MU,memory:ZU}=UU,{strings:nU,blocks:TU,numbers:hU,index:PU,armour:pU}=oU,mU=new MU.To(nU,TU,hU,PU,pU,yU),CU=qU.sources.map((UU=>(null===DU||void 0===DU||DU(tU),mU.So(UU)))),wU=new Uint32Array(2*qU.sourceOfName.length);for(const[GU,YU]of qU.sourceOfName.entries())wU[2*GU]=GU,wU[2*GU+1]=CU[YU];mU.EC(qU.names,wU),null===DU||void 0===DU||DU(gU),mU.BC(RU,null!==(kU=null===VU||void 0===VU?void 0:VU.layers)&&void 0!==kU?kU:0),null===DU||void 0===DU||DU(LU);const KU={};for(const[GU,YU]of BU(mU.XC()).entries())null===DU||void 0===DU||DU(LU),KU[YU]=mU.jC(GU);const FU={},eU=mU.do(),lU=new Map;for(const[GU,YU]of BU(mU.io()).entries()){const UU=eU[GU];lU.has(UU)||(null===DU||void 0===DU||DU(LU),lU.set(UU,mU.jC(UU))),FU[YU]=lU.get(UU)}mU.vC();const sU=Array.from(mU.GC()),rU=[],aU=[],OU=(UU,oU)=>new Uint8ClampedArray(ZU.buffer,UU,oU).slice();if(VU){for(let UU=0;UU<sU.length;UU++)null===DU||void 0===DU||DU(LU),mU.zC(UU),mU.NC(),rU.push(VU.dataUrl(new Uint8Array(ZU.buffer,mU.LC(),mU.cC()))),VU.onSheet(UU,OU(mU.xC(),mU.WC()));mU.gC()}const JU=mU.IC();for(let GU=JU;GU<JU+mU.On();GU++)null===DU||void 0===DU||DU(LU),rU.push(mU.jC(GU)),aU.push(OU(mU.dC(GU),mU.SC(GU)));return{assets:{rotatedBlockTextures:KU,animatedBlockTextures:FU,blockAtlasArr:rU,blockAtlasPixels:aU,armourAtlas:mU.jC(mU.ID()),imagesPerAtlas:sU,blockAtlasWidth:mU.op()},layerCap:mU.uC()?RU:0,warnings:mU.warnings(),generator:mU}}(oU,UU.inputs,UU.isDefaultPack,{sources:UU.sources,names:UU.names,sourceOfName:UU.sourceOfName},UU.maxLayerWidth,EU,UU.sheetLayers>0?{layers:UU.sheetLayers,onSheet:iU,dataUrl:cU}:void 0);SU=DU,jU.postMessage({type:"required",assets:yU,layerCap:qU,warnings:RU},yU.blockAtlasPixels.map((UU=>UU.buffer)))}self.onmessageerror=()=>{jU.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=UU=>{let{data:oU}=UU;try{"required"===oU.type?fU(oU):function(){if(!SU)throw new Error("No required assets to follow");const{colours:UU,warnings:oU}=function(UU){return UU.tC(),{colours:{blocks:UU.In(),counts:UU.wh(),values:UU.th()},warnings:UU.warnings()}}(SU);jU.postMessage({type:"optional",...UU,warnings:oU},[UU.counts.buffer,UU.values.buffer])}()}catch(yU){const UU=NU(yU),oU=yU instanceof WebAssembly.RuntimeError?`wasm trapped (${UU})`:UU;jU.postMessage({type:"failed",reason:oU,stack:yU instanceof Error?yU.stack:void 0})}}})();', "Worker", void 0, yU.p + "generation.worker.3192c526.worker.js")
+    }
+    var MU = yU(38584),
+      ZU = yU(5068),
+      nU = yU(5093),
+      TU = yU(5084),
+      hU = yU(5044);
+
+    function PU(UU) {
+      return "" === UU ? [] : UU.split("\0")
+    }
+
+    function pU(UU) {
+      if ("" !== UU)
+        for (const oU of UU.split("\n")) console.error(oU)
+    }
+
+    function mU(UU, oU) {
+      return async function(UU, oU) {
+        const yU = Object.keys(UU),
+          qU = [],
+          RU = new Map,
+          DU = new Uint32Array(yU.length);
+        for (const [VU, kU] of yU.entries()) {
+          const {
+            url: oU
+          } = UU[kU];
+          RU.has(oU) || (RU.set(oU, qU.length), qU.push(oU)), DU[VU] = RU.get(oU)
+        }
+        return {
+          sources: await oU(qU),
+          names: yU.join("\0"),
+          sourceOfName: DU
+        }
+      }(UU, (async UU => {
+        const yU = await async function(UU, oU) {
+          const yU = new AbortController,
+            qU = () => {
+              yU.abort()
+            };
+          oU.addEventListener("abort", qU);
+          try {
+            const oU = await Promise.all(UU.map((async UU => {
+              try {
+                const oU = await fetch(UU, {
+                  signal: yU.signal
+                });
+                if (!oU.ok) throw new Error(`HTTP ${oU.status}`);
+                return [UU, await oU.blob()]
+              } catch (oU) {
+                throw yU.abort(), new nU.m(nU.j.Fetch, `fetching ${UU} failed: ${(0,TU.c)(oU)}`)
+              }
+            })));
+            return new Map(oU)
+          } finally {
+            oU.removeEventListener("abort", qU)
+          }
+        }(UU.filter((UU => !UU.startsWith("data:"))), oU);
+        return Promise.all(UU.map((UU => {
+          var oU;
+          return (0, hU.c)(null !== (oU = yU.get(UU)) && void 0 !== oU ? oU : UU)
+        })))
+      }))
+    }
+
+    function CU(UU, oU) {
+      const yU = nU.m.from(UU, oU ? nU.j.Optional : nU.j.Error);
+      return yU.code !== nU.j.Fetch && yU.code !== nU.j.Error && (0, ZU.f)(yU.message), yU
+    }
+
+    function wU(UU) {
+      return UU.message ? new Error(`the texture worker failed: ${UU.message}`) : new nU.m(nU.j.Load, "the texture worker failed to start")
+    }
+    class KU {
+      constructor(UU) {
+        this.worker = UU, this.failure = void 0, this.abandonStep = null, UU.addEventListener("error", (UU => {
+          UU.preventDefault(), this.failure ??= wU(UU)
+        }))
+      }
+      static async generateRequired(UU, oU, yU, DU) {
+        let VU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU.e,
+          ZU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const hU = (0, MU.o)();
+        if (null !== hU) throw CU(new nU.m(nU.j.Load, hU), !1);
+        let PU;
+        const wU = new AbortController;
+        try {
+          PU = new KU(function() {
+            try {
+              return new kU
+            } catch (UU) {
+              throw new nU.m(nU.j.Load, `the texture worker failed to start: ${(0,TU.c)(UU)}`)
+            }
+          }());
+          const hU = (0, MU.e)().catch((UU => {
+              throw new nU.m(nU.j.Load, function(UU) {
+                return `the texture module didn't load (${(0,TU.c)(UU)})`
+              }(UU))
+            })),
+            CU = (async () => {
+              const DU = function(UU, oU, yU) {
+                const qU = [],
+                  RU = new Map,
+                  DU = UU => {
+                    let oU = RU.get(UU);
+                    return void 0 === oU && (oU = qU.length, qU.push(UU), RU.set(UU, oU)), oU
+                  },
+                  VU = [],
+                  kU = [],
+                  MU = new Map,
+                  ZU = (UU, oU) => {
+                    const yU = "object" === typeof UU && null !== UU && "animTextures" in UU ? UU.animTextures : void 0;
+                    if (!Array.isArray(yU) || !yU.every((UU => "string" === typeof UU))) throw new Error(`Block ${oU} has textureInfo the encoding doesn't cover`);
+                    VU.push(yU.length, ...yU.map(DU))
+                  };
+                let nU = 0;
+                for (const PU in UU) {
+                  const oU = UU[PU];
+                  VU.push(DU(PU));
+                  const yU = (oU.transTex ? 1 : 0) | (oU.bP ? 2 : 0) | (oU.particlesIgnoreBlack ? 4 : 0),
+                    qU = "string" === typeof oU.itemTexture ? DU(oU.itemTexture) : 4294967295,
+                    RU = `${yU},${qU}`,
+                    TU = oU.textureInfo,
+                    hU = MU.get(TU);
+                  if ((null === hU || void 0 === hU ? void 0 : hU.fields) !== RU)
+                    if (MU.set(TU, {
+                        entry: nU++,
+                        fields: RU
+                      }), VU.push(1, yU, qU), "string" === typeof TU) VU.push(1, DU(TU));
+                    else if (Array.isArray(TU)) {
+                    VU.push(3, TU.length);
+                    for (const UU of TU) "string" === typeof UU ? VU.push(0, DU(UU)) : "number" === typeof UU ? (VU.push(2, kU.length), kU.push(UU)) : (VU.push(1), ZU(UU, PU))
+                  } else TU ? (VU.push(2), ZU(TU, PU)) : VU.push(0);
+                  else VU.push(0, hU.entry), nU++
+                }
+                const TU = [];
+                for (const PU in oU) TU.push(DU(PU), oU[PU]);
+                const hU = new Uint32Array(yU.map(DU));
+                return {
+                  strings: qU.join("\0"),
+                  blocks: new Uint32Array(VU),
+                  numbers: new Float64Array(kU),
+                  index: new Uint32Array(TU),
+                  armour: hU
+                }
+              }(UU, oU, qU.e.map(RU.g));
+              return {
+                inputs: DU,
+                sources: await mU(yU, wU.signal)
+              }
+            })(),
+            [FU, {
+              inputs: eU,
+              sources: lU
+            }] = await Promise.all([hU, CU]),
+            sU = [eU.blocks.buffer, eU.numbers.buffer, eU.index.buffer, eU.armour.buffer, lU.sourceOfName.buffer];
+          for (const UU of lU.sources) sU.push(UU.buffer);
+          const rU = [],
+            {
+              assets: aU,
+              layerCap: OU,
+              warnings: JU
+            } = await PU.request({
+              type: "required",
+              module: FU,
+              inputs: eU,
+              isDefaultPack: DU,
+              maxLayerWidth: VU,
+              sheetLayers: ZU,
+              ...lU
+            }, sU, ((UU, oU) => {
+              rU[UU] = oU
+            }));
+          return ZU > 0 && (aU.blockAtlasPixels = function(UU, oU) {
+            const yU = [];
+            for (let qU = 0; qU < oU; qU++) {
+              const RU = UU[qU];
+              if (void 0 === RU) throw new Error(`the texture worker's sheet ${qU} of ${oU} didn't arrive`);
+              yU.push(RU)
+            }
+            return yU
+          }(rU, aU.imagesPerAtlas.length)), pU(JU), {
+            assets: aU,
+            layerCap: OU,
+            worker: PU
+          }
+        } catch (eU) {
+          var FU;
+          throw wU.abort(), null === (FU = PU) || void 0 === FU || FU.terminate(), CU(eU, !1)
+        }
+      }
+      async generateOptional() {
+        let UU;
+        try {
+          UU = await this.request({
+            type: "optional"
+          }, [])
+        } catch (oU) {
+          throw CU(oU, !0)
+        } finally {
+          this.terminate()
+        }
+        return pU(UU.warnings),
+          function(UU) {
+            let {
+              blocks: oU,
+              counts: yU,
+              values: qU
+            } = UU;
+            const RU = {};
+            let DU = 0;
+            for (const [VU, kU] of PU(oU).entries()) {
+              const UU = [];
+              for (let oU = 0; oU < yU[VU]; oU++, DU += 3) UU.push([qU[DU], qU[DU + 1], qU[DU + 2]]);
+              RU[kU] = UU
+            }
+            return RU
+          }(UU)
+      }
+      terminate() {
+        var UU;
+        this.worker.terminate(), null === (UU = this.abandonStep) || void 0 === UU || UU.call(this)
+      }
+      request(UU, oU, yU) {
+        return new Promise(((qU, RU) => {
+          if (void 0 !== this.failure) return void RU(this.failure);
+          let DU = nU.q.None,
+            VU = 0,
+            kU = null;
+          const MU = () => {
+            var UU;
+            null === (UU = kU) || void 0 === UU || UU.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            MU(), RU(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = oU => {
+            let {
+              data: ZU
+            } = oU;
+            var TU;
+            if ("progress" === ZU.type) return DU = ZU.stage, VU = ZU.wasmBytes, void(null === (TU = kU) || void 0 === TU || TU.restart(DU === nU.q.Generating ? nU.h : nU.i));
+            "sheet" === ZU.type && yU ? yU(ZU.sheet, ZU.pixels) : (MU(), "failed" === ZU.type ? RU(ZU.moduleLoad ? new nU.m(nU.j.Load, ZU.reason) : function(UU, oU) {
+              let {
+                reason: yU,
+                stack: qU
+              } = UU;
+              const RU = new Error(FU(yU, oU));
+              void 0 !== qU && (RU.stack = qU);
+              return RU
+            }(ZU, VU)) : ZU.type !== UU.type ? RU(new Error(`the texture worker answered ${ZU.type} to ${UU.type}`)) : qU(ZU))
+          }, this.worker.onerror = UU => {
+            MU(), RU(wU(UU))
+          }, this.worker.onmessageerror = () => {
+            MU(), RU(new Error("the texture worker's answer couldn't be read"))
+          };
+          try {
+            this.worker.postMessage(UU, oU), kU = (0, nU.s)((() => {
+              MU();
+              const oU = new nU.m("required" === UU.type ? `${nU.j.Stalled}${DU}` : nU.j.Optional, FU("the texture worker stopped responding", VU));
+              RU(oU)
+            }))
+          } catch (ZU) {
+            MU(), RU(ZU)
+          }
+        }))
+      }
+    }
+
+    function FU(UU, oU) {
+      return oU > 0 ? `${UU}, its module's memory ${Math.round(oU/2**20)} MiB` : UU
+    }
+  },
+  38595: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => RU,
+      i: () => DU,
+      m: () => VU
+    });
+    const qU = 1024,
+      RU = 1024 * qU;
+
+    function DU(UU) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, UU / RU)))
+    }
+
+    function VU(UU) {
+      return (UU / RU).toFixed(1)
+    }
+  },
+  38577: UU => {
+    UU.exports = function(UU, oU, yU, qU) {
+      var RU = self || window;
+      try {
+        try {
+          var DU;
+          try {
+            DU = new RU.Blob([UU])
+          } catch (ZU) {
+            (DU = new(RU.BlobBuilder || RU.WebKitBlobBuilder || RU.MozBlobBuilder || RU.MSBlobBuilder)).append(UU), DU = DU.getBlob()
+          }
+          var VU = RU.URL || RU.webkitURL,
+            kU = VU.createObjectURL(DU),
+            MU = new RU[oU](kU, yU);
+          return VU.revokeObjectURL(kU), MU
+        } catch (ZU) {
+          return new RU[oU]("data:application/javascript,".concat(encodeURIComponent(UU)), yU)
+        }
+      } catch (ZU) {
+        if (!qU) throw Error("Inline worker is not supported");
+        return new RU[oU](qU, yU)
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,399 +1,133 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  43691: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Cr,
-      f: () => Rr,
-      h: () => Sr
+  39996: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => RU
     });
-    var pr, sr = tr(39319),
-      Kr = tr(39282);
-    ! function(rr) {
-      rr[rr.CW = 0] = "CW", rr[rr.CCW = 1] = "CCW"
-    }(pr || (pr = {}));
-    class Cr {
-      static Interpolate(rr, Lr, tr, pr, sr) {
-        if (0 === rr) return 0;
-        const Kr = 1 - 3 * pr + 3 * Lr,
-          Cr = 3 * pr - 6 * Lr,
-          br = 3 * Lr;
-        let kr = rr;
-        for (let Sr = 0; Sr < 5; Sr++) {
-          const Lr = kr * kr;
-          kr -= (Kr * (Lr * kr) + Cr * Lr + br * kr - rr) * (1 / (3 * Kr * Lr + 2 * Cr * kr + br)), kr = Math.min(1, Math.max(0, kr))
-        }
-        return 3 * Math.pow(1 - kr, 2) * kr * tr + 3 * (1 - kr) * Math.pow(kr, 2) * sr + Math.pow(kr, 3)
+    var qU = yU(40003);
+    class RU {
+      static get LastCreatedEngine() {
+        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
+      }
+      static get LastCreatedScene() {
+        return this._LastCreatedScene
       }
     }
-    class br {
-      constructor(rr) {
-        this._radians = rr, this._radians < 0 && (this._radians += 2 * Math.PI)
-      }
-      degrees() {
-        return 180 * this._radians / Math.PI
-      }
-      radians() {
-        return this._radians
-      }
-      static BetweenTwoPoints(rr, Lr) {
-        const tr = Lr.subtract(rr),
-          pr = Math.atan2(tr.y, tr.x);
-        return new br(pr)
-      }
-      static BetweenTwoVectors(rr, Lr) {
-        let tr = rr.lengthSquared() * Lr.lengthSquared();
-        if (0 === tr) return new br(Math.PI / 2);
-        tr = Math.sqrt(tr);
-        let pr = rr.dot(Lr) / tr;
-        pr = (0, sr.Clamp)(pr, -1, 1);
-        const Kr = Math.acos(pr);
-        return new br(Kr)
-      }
-      static FromRadians(rr) {
-        return new br(rr)
-      }
-      static FromDegrees(rr) {
-        return new br(rr * Math.PI / 180)
-      }
-    }
-    class kr {
-      constructor(rr, Lr, tr) {
-        this.startPoint = rr, this.midPoint = Lr, this.endPoint = tr;
-        const pr = Math.pow(Lr.x, 2) + Math.pow(Lr.y, 2),
-          sr = (Math.pow(rr.x, 2) + Math.pow(rr.y, 2) - pr) / 2,
-          Cr = (pr - Math.pow(tr.x, 2) - Math.pow(tr.y, 2)) / 2,
-          kr = (rr.x - Lr.x) * (Lr.y - tr.y) - (Lr.x - tr.x) * (rr.y - Lr.y);
-        this.centerPoint = new Kr.n((sr * (Lr.y - tr.y) - Cr * (rr.y - Lr.y)) / kr, ((rr.x - Lr.x) * Cr - (Lr.x - tr.x) * sr) / kr), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = br.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const Sr = this.startAngle.degrees();
-        let Rr = br.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          Nr = br.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        Rr - Sr > 180 && (Rr -= 360), Rr - Sr < -180 && (Rr += 360), Nr - Rr > 180 && (Nr -= 360), Nr - Rr < -180 && (Nr += 360), this.orientation = Rr - Sr < 0 ? 0 : 1, this.angle = br.FromDegrees(0 === this.orientation ? Sr - Nr : Nr - Sr)
-      }
-    }
-    class Sr {
-      constructor(rr, Lr) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new Kr.n(rr, Lr))
-      }
-      addLineTo(rr, Lr) {
-        if (this.closed) return this;
-        const tr = new Kr.n(rr, Lr),
-          pr = this._points[this._points.length - 1];
-        return this._points.push(tr), this._length += tr.subtract(pr).length(), this
-      }
-      addArcTo(rr, Lr, tr, pr) {
-        let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
-        if (this.closed) return this;
-        const Cr = this._points[this._points.length - 1],
-          br = new Kr.n(rr, Lr),
-          Sr = new Kr.n(tr, pr),
-          Rr = new kr(Cr, br, Sr);
-        let Nr = Rr.angle.radians() / sr;
-        0 === Rr.orientation && (Nr *= -1);
-        let yr = Rr.startAngle.radians() + Nr;
-        for (let Kr = 0; Kr < sr; Kr++) {
-          const rr = Math.cos(yr) * Rr.radius + Rr.centerPoint.x,
-            Lr = Math.sin(yr) * Rr.radius + Rr.centerPoint.y;
-          this.addLineTo(rr, Lr), yr += Nr
-        }
-        return this
-      }
-      addQuadraticCurveTo(rr, Lr, tr, pr) {
-        let sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
-        if (this.closed) return this;
-        const Kr = (rr, Lr, tr, pr) => (1 - rr) * (1 - rr) * Lr + 2 * rr * (1 - rr) * tr + rr * rr * pr,
-          Cr = this._points[this._points.length - 1];
-        for (let br = 0; br <= sr; br++) {
-          const kr = br / sr,
-            Sr = Kr(kr, Cr.x, rr, tr),
-            Rr = Kr(kr, Cr.y, Lr, pr);
-          this.addLineTo(Sr, Rr)
-        }
-        return this
-      }
-      addBezierCurveTo(rr, Lr, tr, pr, sr, Kr) {
-        let Cr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
-        if (this.closed) return this;
-        const br = (rr, Lr, tr, pr, sr) => (1 - rr) * (1 - rr) * (1 - rr) * Lr + 3 * rr * (1 - rr) * (1 - rr) * tr + 3 * rr * rr * (1 - rr) * pr + rr * rr * rr * sr,
-          kr = this._points[this._points.length - 1];
-        for (let Sr = 0; Sr <= Cr; Sr++) {
-          const Rr = Sr / Cr,
-            Nr = br(Rr, kr.x, rr, tr, sr),
-            yr = br(Rr, kr.y, Lr, pr, Kr);
-          this.addLineTo(Nr, yr)
-        }
-        return this
-      }
-      isPointInside(rr) {
-        let Lr = !1;
-        const tr = this._points.length;
-        for (let pr = tr - 1, sr = 0; sr < tr; pr = sr++) {
-          let tr = this._points[pr],
-            Kr = this._points[sr],
-            Cr = Kr.x - tr.x,
-            br = Kr.y - tr.y;
-          if (Math.abs(br) > Number.EPSILON) {
-            if (br < 0 && (tr = this._points[sr], Cr = -Cr, Kr = this._points[pr], br = -br), rr.y < tr.y || rr.y > Kr.y) continue;
-            if (rr.y === tr.y && rr.x === tr.x) return !0;
-            {
-              const pr = br * (rr.x - tr.x) - Cr * (rr.y - tr.y);
-              if (0 === pr) return !0;
-              if (pr < 0) continue;
-              Lr = !Lr
-            }
-          } else {
-            if (rr.y !== tr.y) continue;
-            if (Kr.x <= rr.x && rr.x <= tr.x || tr.x <= rr.x && rr.x <= Kr.x) return !0
-          }
-        }
-        return Lr
-      }
-      close() {
-        return this.closed = !0, this
-      }
-      length() {
-        let rr = this._length;
-        if (this.closed) {
-          const Lr = this._points[this._points.length - 1];
-          rr += this._points[0].subtract(Lr).length()
-        }
-        return rr
-      }
-      area() {
-        const rr = this._points.length;
-        let Lr = 0;
-        for (let tr = rr - 1, pr = 0; pr < rr; tr = pr++) Lr += this._points[tr].x * this._points[pr].y - this._points[pr].x * this._points[tr].y;
-        return .5 * Lr
-      }
-      getPoints() {
-        return this._points
-      }
-      getPointAtLengthPosition(rr) {
-        if (rr < 0 || rr > 1) return Kr.n.Zero();
-        const Lr = rr * this.length();
-        let tr = 0;
-        for (let pr = 0; pr < this._points.length; pr++) {
-          const rr = (pr + 1) % this._points.length,
-            sr = this._points[pr],
-            Cr = this._points[rr].subtract(sr),
-            br = Cr.length() + tr;
-          if (Lr >= tr && Lr <= br) {
-            const rr = Cr.normalize(),
-              pr = Lr - tr;
-            return new Kr.n(sr.x + rr.x * pr, sr.y + rr.y * pr)
-          }
-          tr = br
-        }
-        return Kr.n.Zero()
-      }
-      static StartingAt(rr, Lr) {
-        return new Sr(rr, Lr)
-      }
-    }
-    class Rr {
-      static CreateQuadraticBezier(rr, Lr, tr, pr) {
-        pr = pr > 2 ? pr : 3;
-        const sr = [],
-          Cr = (rr, Lr, tr, pr) => (1 - rr) * (1 - rr) * Lr + 2 * rr * (1 - rr) * tr + rr * rr * pr;
-        for (let br = 0; br <= pr; br++) sr.push(new Kr.r(Cr(br / pr, rr.x, Lr.x, tr.x), Cr(br / pr, rr.y, Lr.y, tr.y), Cr(br / pr, rr.z, Lr.z, tr.z)));
-        return new Rr(sr)
-      }
-      static CreateCubicBezier(rr, Lr, tr, pr, sr) {
-        sr = sr > 3 ? sr : 4;
-        const Cr = [],
-          br = (rr, Lr, tr, pr, sr) => (1 - rr) * (1 - rr) * (1 - rr) * Lr + 3 * rr * (1 - rr) * (1 - rr) * tr + 3 * rr * rr * (1 - rr) * pr + rr * rr * rr * sr;
-        for (let kr = 0; kr <= sr; kr++) Cr.push(new Kr.r(br(kr / sr, rr.x, Lr.x, tr.x, pr.x), br(kr / sr, rr.y, Lr.y, tr.y, pr.y), br(kr / sr, rr.z, Lr.z, tr.z, pr.z)));
-        return new Rr(Cr)
-      }
-      static CreateHermiteSpline(rr, Lr, tr, pr, sr) {
-        const Cr = [],
-          br = 1 / sr;
-        for (let kr = 0; kr <= sr; kr++) Cr.push(Kr.r.Hermite(rr, Lr, tr, pr, kr * br));
-        return new Rr(Cr)
-      }
-      static CreateCatmullRomSpline(rr, Lr, tr) {
-        const pr = [],
-          sr = 1 / Lr;
-        let Cr = 0;
-        if (tr) {
-          const tr = rr.length;
-          for (let br = 0; br < tr; br++) {
-            Cr = 0;
-            for (let kr = 0; kr < Lr; kr++) pr.push(Kr.r.CatmullRom(rr[br % tr], rr[(br + 1) % tr], rr[(br + 2) % tr], rr[(br + 3) % tr], Cr)), Cr += sr
-          }
-          pr.push(pr[0])
-        } else {
-          const tr = [];
-          tr.push(rr[0].clone()), tr.push(...rr), tr.push(rr[rr.length - 1].clone());
-          let br = 0;
-          for (; br < tr.length - 3; br++) {
-            Cr = 0;
-            for (let rr = 0; rr < Lr; rr++) pr.push(Kr.r.CatmullRom(tr[br], tr[br + 1], tr[br + 2], tr[br + 3], Cr)), Cr += sr
-          }
-          br--, pr.push(Kr.r.CatmullRom(tr[br], tr[br + 1], tr[br + 2], tr[br + 3], Cr))
-        }
-        return new Rr(pr)
-      }
-      static ArcThru3Points(rr, Lr, tr) {
-        let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          sr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Cr = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const br = [],
-          kr = Lr.subtract(rr),
-          Sr = tr.subtract(Lr),
-          Nr = rr.subtract(tr),
-          yr = Kr.r.Cross(kr, Sr),
-          qr = yr.length();
-        if (qr < Math.pow(10, -8)) return new Rr(br);
-        const Br = kr.lengthSquared(),
-          ar = Sr.lengthSquared(),
-          er = Nr.lengthSquared(),
-          Zr = yr.lengthSquared(),
-          vr = .5 * kr.length() * Sr.length() * Nr.length() / qr,
-          wr = -.5 * ar * Kr.r.Dot(kr, Nr) / Zr,
-          xr = -.5 * er * Kr.r.Dot(kr, Sr) / Zr,
-          jr = -.5 * Br * Kr.r.Dot(Sr, Nr) / Zr,
-          gr = rr.scale(wr).add(Lr.scale(xr)).add(tr.scale(jr)),
-          cr = rr.subtract(gr).normalize(),
-          lr = Kr.r.Cross(yr, cr).normalize();
-        if (Cr) {
-          const Lr = 2 * Math.PI / pr;
-          for (let rr = 0; rr <= 2 * Math.PI; rr += Lr) br.push(gr.add(cr.scale(vr * Math.cos(rr)).add(lr.scale(vr * Math.sin(rr)))));
-          br.push(rr)
-        } else {
-          const Lr = 1 / pr;
-          let Kr, Cr = 0;
-          do {
-            Kr = gr.add(cr.scale(vr * Math.cos(Cr)).add(lr.scale(vr * Math.sin(Cr)))), br.push(Kr), Cr += Lr
-          } while (!Kr.equalsWithEpsilon(tr, vr * Lr * 1.1));
-          br.push(tr), sr && br.push(rr)
-        }
-        return new Rr(br)
-      }
-      constructor(rr) {
-        this._length = 0, this._points = rr, this._length = this._computeLength(rr)
-      }
-      getPoints() {
-        return this._points
-      }
-      length() {
-        return this._length
-      }
-      continue (rr) {
-        const Lr = this._points[this._points.length - 1],
-          tr = this._points.slice(),
-          pr = rr.getPoints();
-        for (let sr = 1; sr < pr.length; sr++) tr.push(pr[sr].subtract(pr[0]).add(Lr));
-        return new Rr(tr)
-      }
-      _computeLength(rr) {
-        let Lr = 0;
-        for (let tr = 1; tr < rr.length; tr++) Lr += rr[tr].subtract(rr[tr - 1]).length();
-        return Lr
-      }
-    }
+    RU.Instances = [], RU.OnEnginesDisposedObservable = new qU.e, RU._LastCreatedScene = null, RU.UseFallbackTexture = !0, RU.FallbackTexture = ""
   },
-  41024: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Kr
+  41678: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => DU
     });
-    var pr = tr(41029);
-    const sr = (rr, Lr, tr) => rr ? rr.getClassName && "Mesh" === rr.getClassName() ? null : !rr.getClassName || "SubMesh" !== rr.getClassName() && "PhysicsBody" !== rr.getClassName() ? rr.clone ? rr.clone() : Array.isArray(rr) ? rr.slice() : tr && "object" === typeof rr ? {
-      ...rr
-    } : null : rr.clone(Lr) : null;
-    class Kr {
-      static DeepCopy(rr, Lr, tr, Kr) {
-        let Cr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const br = function(rr) {
-          const Lr = [];
+    var qU = yU(41680);
+    const RU = (UU, oU, yU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : yU && "object" === typeof UU ? {
+      ...UU
+    } : null : UU.clone(oU) : null;
+    class DU {
+      static DeepCopy(UU, oU, yU, DU) {
+        let VU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const kU = function(UU) {
+          const oU = [];
           do {
-            const tr = Object.getOwnPropertyNames(rr);
-            for (const rr of tr) - 1 === Lr.indexOf(rr) && Lr.push(rr)
-          } while (rr = Object.getPrototypeOf(rr));
-          return Lr
-        }(rr);
-        for (const Sr of br) {
-          if ("_" === Sr[0] && (!Kr || -1 === Kr.indexOf(Sr))) continue;
-          if (Sr.endsWith("Observable")) continue;
-          if (tr && -1 !== tr.indexOf(Sr)) continue;
-          const br = rr[Sr],
-            Rr = typeof br;
-          if ("function" !== Rr) try {
-            if ("object" === Rr)
-              if (br instanceof Uint8Array) Lr[Sr] = Uint8Array.from(br);
-              else if (br instanceof Array) {
-              if (Lr[Sr] = [], br.length > 0)
-                if ("object" == typeof br[0])
-                  for (let rr = 0; rr < br.length; rr++) {
-                    const tr = sr(br[rr], Lr, Cr); - 1 === Lr[Sr].indexOf(tr) && Lr[Sr].push(tr)
-                  } else Lr[Sr] = br.slice(0)
-            } else Lr[Sr] = sr(br, Lr, Cr);
-            else Lr[Sr] = br
-          } catch (kr) {
-            pr.b.Warn(kr.message)
+            const yU = Object.getOwnPropertyNames(UU);
+            for (const UU of yU) - 1 === oU.indexOf(UU) && oU.push(UU)
+          } while (UU = Object.getPrototypeOf(UU));
+          return oU
+        }(UU);
+        for (const ZU of kU) {
+          if ("_" === ZU[0] && (!DU || -1 === DU.indexOf(ZU))) continue;
+          if (ZU.endsWith("Observable")) continue;
+          if (yU && -1 !== yU.indexOf(ZU)) continue;
+          const kU = UU[ZU],
+            nU = typeof kU;
+          if ("function" !== nU) try {
+            if ("object" === nU)
+              if (kU instanceof Uint8Array) oU[ZU] = Uint8Array.from(kU);
+              else if (kU instanceof Array) {
+              if (oU[ZU] = [], kU.length > 0)
+                if ("object" == typeof kU[0])
+                  for (let UU = 0; UU < kU.length; UU++) {
+                    const yU = RU(kU[UU], oU, VU); - 1 === oU[ZU].indexOf(yU) && oU[ZU].push(yU)
+                  } else oU[ZU] = kU.slice(0)
+            } else oU[ZU] = RU(kU, oU, VU);
+            else oU[ZU] = kU
+          } catch (MU) {
+            qU.d.Warn(MU.message)
           }
         }
       }
     }
   },
-  41029: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => pr
+  40832: (UU, oU, yU) => {
+    function qU() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (UU => {
+        const oU = 16 * Math.random() | 0;
+        return ("x" === UU ? oU : 3 & oU | 8).toString(16)
+      }))
+    }
+    yU.d(oU, {
+      c: () => qU
+    })
+  },
+  41680: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
     });
-    class pr {
-      static _CheckLimit(rr, Lr) {
-        let tr = pr._LogLimitOutputs[rr];
-        return tr ? tr.current++ : (tr = {
-          limit: Lr,
+    class qU {
+      static _CheckLimit(UU, oU) {
+        let yU = qU._LogLimitOutputs[UU];
+        return yU ? yU.current++ : (yU = {
+          limit: oU,
           current: 1
-        }, pr._LogLimitOutputs[rr] = tr), tr.current <= tr.limit
+        }, qU._LogLimitOutputs[UU] = yU), yU.current <= yU.limit
       }
-      static _GenerateLimitMessage(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const tr = pr._LogLimitOutputs[rr];
-        if (!tr || !pr.MessageLimitReached) return;
-        const sr = this._Levels[Lr];
-        tr.current === tr.limit && pr[sr.name](pr.MessageLimitReached.replace(/%LIMIT%/g, "" + tr.limit).replace(/%TYPE%/g, sr.name ?? ""))
+      static _GenerateLimitMessage(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const yU = qU._LogLimitOutputs[UU];
+        if (!yU || !qU.MessageLimitReached) return;
+        const RU = this._Levels[oU];
+        yU.current === yU.limit && qU[RU.name](qU.MessageLimitReached.replace(/%LIMIT%/g, "" + yU.limit).replace(/%TYPE%/g, RU.name ?? ""))
       }
-      static _AddLogEntry(rr) {
-        pr._LogCache = rr + pr._LogCache, pr.OnNewCacheEntry && pr.OnNewCacheEntry(rr)
+      static _AddLogEntry(UU) {
+        qU._LogCache = UU + qU._LogCache, qU.OnNewCacheEntry && qU.OnNewCacheEntry(UU)
       }
-      static _FormatMessage(rr) {
-        const Lr = rr => rr < 10 ? "0" + rr : "" + rr,
-          tr = new Date;
-        return "[" + Lr(tr.getHours()) + ":" + Lr(tr.getMinutes()) + ":" + Lr(tr.getSeconds()) + "]: " + rr
+      static _FormatMessage(UU) {
+        const oU = UU => UU < 10 ? "0" + UU : "" + UU,
+          yU = new Date;
+        return "[" + oU(yU.getHours()) + ":" + oU(yU.getMinutes()) + ":" + oU(yU.getSeconds()) + "]: " + UU
       }
-      static _LogDisabled(rr, Lr) {}
+      static _LogDisabled(UU, oU) {}
       static _LogEnabled() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Lr = arguments.length > 1 ? arguments[1] : void 0,
-          tr = arguments.length > 2 ? arguments[2] : void 0;
-        const sr = Array.isArray(Lr) ? Lr[0] : Lr;
-        if (void 0 !== tr && !pr._CheckLimit(sr, tr)) return;
-        const Kr = pr._FormatMessage(sr),
-          Cr = this._Levels[rr],
-          br = Array.isArray(Lr) ? Lr.slice(1) : [];
-        Cr.logFunc && Cr.logFunc("BJS - " + Kr, ...br);
-        const kr = `<div style='color:${Cr.color}'>${Kr}</div><br>`;
-        pr._AddLogEntry(kr), pr._GenerateLimitMessage(sr, rr)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          oU = arguments.length > 1 ? arguments[1] : void 0,
+          yU = arguments.length > 2 ? arguments[2] : void 0;
+        const RU = Array.isArray(oU) ? oU[0] : oU;
+        if (void 0 !== yU && !qU._CheckLimit(RU, yU)) return;
+        const DU = qU._FormatMessage(RU),
+          VU = this._Levels[UU],
+          kU = Array.isArray(oU) ? oU.slice(1) : [];
+        VU.logFunc && VU.logFunc("BJS - " + DU, ...kU);
+        const MU = `<div style='color:${VU.color}'>${DU}</div><br>`;
+        qU._AddLogEntry(MU), qU._GenerateLimitMessage(RU, UU)
       }
       static get LogCache() {
-        return pr._LogCache
+        return qU._LogCache
       }
       static ClearLogCache() {
-        pr._LogCache = "", pr._LogLimitOutputs = {}, pr.errorsCount = 0
+        qU._LogCache = "", qU._LogLimitOutputs = {}, qU.errorsCount = 0
       }
-      static set LogLevels(rr) {
-        pr.Log = pr._LogDisabled, pr.Warn = pr._LogDisabled, pr.Error = pr._LogDisabled;
-        const Lr = [pr.MessageLogLevel, pr.WarningLogLevel, pr.ErrorLogLevel];
-        for (const tr of Lr)
-          if ((rr & tr) === tr) {
-            const rr = this._Levels[tr];
-            pr[rr.name] = pr._LogEnabled.bind(pr, tr)
+      static set LogLevels(UU) {
+        qU.Log = qU._LogDisabled, qU.Warn = qU._LogDisabled, qU.Error = qU._LogDisabled;
+        const oU = [qU.MessageLogLevel, qU.WarningLogLevel, qU.ErrorLogLevel];
+        for (const yU of oU)
+          if ((UU & yU) === yU) {
+            const UU = this._Levels[yU];
+            qU[UU.name] = qU._LogEnabled.bind(qU, yU)
           }
       }
     }
-    pr.NoneLogLevel = 0, pr.MessageLogLevel = 1, pr.WarningLogLevel = 2, pr.ErrorLogLevel = 4, pr.AllLogLevel = 7, pr.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", pr._LogCache = "", pr._LogLimitOutputs = {}, pr._Levels = [{}, {
+    qU.NoneLogLevel = 0, qU.MessageLogLevel = 1, qU.WarningLogLevel = 2, qU.ErrorLogLevel = 4, qU.AllLogLevel = 7, qU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", qU._LogCache = "", qU._LogLimitOutputs = {}, qU._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +139,169 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], pr.errorsCount = 0, pr.Log = pr._LogEnabled.bind(pr, pr.MessageLogLevel), pr.Warn = pr._LogEnabled.bind(pr, pr.WarningLogLevel), pr.Error = pr._LogEnabled.bind(pr, pr.ErrorLogLevel)
+    }], qU.errorsCount = 0, qU.Log = qU._LogEnabled.bind(qU, qU.MessageLogLevel), qU.Warn = qU._LogEnabled.bind(qU, qU.WarningLogLevel), qU.Error = qU._LogEnabled.bind(qU, qU.ErrorLogLevel)
+  },
+  40003: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => VU
+    });
+    const qU = "undefined" !== typeof WeakRef;
+    class RU {
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yU = arguments.length > 2 ? arguments[2] : void 0,
+          qU = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(UU, oU, yU, qU)
+      }
+      initialize(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          yU = arguments.length > 2 ? arguments[2] : void 0,
+          qU = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = UU, this.skipNextObservers = oU, this.target = yU, this.currentTarget = qU, this
+      }
+    }
+    class DU {
+      constructor(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = UU, this.mask = oU, this.scope = yU, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      }
+      remove() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(UU)
+      }
+    }
+    class VU {
+      static FromPromise(UU, oU) {
+        const yU = new VU;
+        return UU.then((UU => {
+          yU.notifyObservers(UU)
+        })).catch((UU => {
+          if (!oU) throw UU;
+          oU.notifyObservers(UU)
+        })), yU
+      }
+      get observers() {
+        return this._observers
+      }
+      constructor(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = oU, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new RU(0), UU && (this._onObserverAdded = UU)
+      }
+      add(UU) {
+        let oU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          yU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!UU) return null;
+        const RU = new DU(UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        RU.unregisterOnNextCall = yU, oU ? this._observers.unshift(RU) : this._observers.push(RU), this._onObserverAdded && this._onObserverAdded(RU), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(RU, this._lastNotifiedValue);
+        const VU = qU ? new WeakRef(this) : {
+          deref: () => this
+        };
+        return RU._remove = function() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const oU = VU.deref();
+          oU && (UU ? oU.remove(RU) : oU._remove(RU))
+        }, RU
+      }
+      addOnce(UU) {
+        return this.add(UU, void 0, void 0, void 0, !0)
+      }
+      remove(UU) {
+        if (!UU) return !1;
+        UU._remove = null;
+        return -1 !== this._observers.indexOf(UU) && (this._deferUnregister(UU), !0)
+      }
+      removeCallback(UU, oU) {
+        for (let yU = 0; yU < this._observers.length; yU++) {
+          const qU = this._observers[yU];
+          if (!qU._willBeUnregistered && (qU.callback === UU && (!oU || oU === qU.scope))) return this._deferUnregister(qU), !0
+        }
+        return !1
+      }
+      _deferUnregister(UU) {
+        UU._willBeUnregistered || (this._numObserversMarkedAsDeleted++, UU.unregisterOnNextCall = !1, UU._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(UU)
+        }), 0))
+      }
+      _remove(UU) {
+        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!UU) return !1;
+        const yU = this._observers.indexOf(UU);
+        return -1 !== yU && (oU && this._numObserversMarkedAsDeleted--, this._observers.splice(yU, 1), !0)
+      }
+      makeObserverTopPriority(UU) {
+        this._remove(UU, !1), this._observers.unshift(UU)
+      }
+      makeObserverBottomPriority(UU) {
+        this._remove(UU, !1), this._observers.push(UU)
+      }
+      notifyObservers(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          yU = arguments.length > 2 ? arguments[2] : void 0,
+          qU = arguments.length > 3 ? arguments[3] : void 0,
+          RU = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = UU), !this._observers.length) return !0;
+        const DU = this._eventState;
+        DU.mask = oU, DU.target = yU, DU.currentTarget = qU, DU.skipNextObservers = !1, DU.lastReturnValue = UU, DU.userInfo = RU;
+        for (const VU of this._observers)
+          if (!VU._willBeUnregistered && (VU.mask & oU && (VU.unregisterOnNextCall && this._deferUnregister(VU), VU.scope ? DU.lastReturnValue = VU.callback.apply(VU.scope, [UU, DU]) : DU.lastReturnValue = VU.callback(UU, DU)), DU.skipNextObservers)) return !1;
+        return !0
+      }
+      notifyObserver(UU, oU) {
+        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = oU), UU._willBeUnregistered) return;
+        const qU = this._eventState;
+        qU.mask = yU, qU.skipNextObservers = !1, UU.unregisterOnNextCall && this._deferUnregister(UU), UU.callback(oU, qU)
+      }
+      hasObservers() {
+        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      }
+      clear() {
+        for (; this._observers.length;) {
+          const UU = this._observers.pop();
+          UU && (UU._remove = null)
+        }
+        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      }
+      cleanLastNotifiedState() {
+        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      }
+      clone() {
+        const UU = new VU;
+        return UU._observers = this._observers.slice(0), UU
+      }
+      hasSpecificMask() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const oU of this._observers)
+          if (oU.mask & UU || oU.mask === UU) return !0;
+        return !1
+      }
+    }
+  },
+  66761: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      AsyncLoop: () => qU.e,
+      RegisterTools: () => qU.i,
+      Tools: () => qU.m,
+      className: () => qU.p
+    });
+    var qU = yU(43483);
+    (0, qU.i)()
+  },
+  40021: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      e: () => RU
+    });
+    const qU = {};
+
+    function RU(UU, oU) {
+      qU[UU] = oU
+    }
+
+    function DU(UU) {
+      return qU[UU]
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

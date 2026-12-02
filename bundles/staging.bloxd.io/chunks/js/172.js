@@ -1,199 +1,109 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  8014: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      AdMobSdkAdaptor: () => cr
+  8226: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      AdinPlaySdkAdaptor: () => nU
     });
-    var pr = tr(1508),
-      sr = tr(26),
-      Kr = tr(1928),
-      Cr = tr(1968),
-      br = tr(183),
-      kr = tr(1705),
-      Sr = tr(1711),
-      Rr = tr(1707);
+    var qU = yU(1659),
+      RU = yU(1421),
+      DU = yU(259),
+      VU = yU(4608),
+      kU = yU(4613);
 
-    function Nr(rr, Lr, tr) {
-      try {
-        (0, Sr.reportClientAnalyticsEvent)({
-          type: "milestone",
-          milestone: rr,
-          durationMs: (0, Rr.d)(Lr, br.R),
-          ...void 0 !== tr && {
-            elementValue: tr
-          },
-          ...(0, kr.e)()
-        })
-      } catch (pr) {
-        console.error("App ad milestones failed:", pr)
-      }
-    }
-    const yr = new Set(["busy", "unsupported", "notInApp"]);
-    const qr = [];
-    let Br = !1;
-
-    function ar(rr) {
-      const Lr = qr.find((Lr => Lr.requestName === rr));
-      void 0 === Lr || Lr.opened || (Lr.opened = !0, Nr("app_ad_opened", performance.now() - Lr.requestedAtMs))
-    }
-
-    function er(rr, Lr, tr, pr, sr) {
-      const br = performance.now();
-      queueMicrotask((() => {
-        ! function(rr, Lr, tr, pr, sr, br) {
-          Nr("app_ad_requested", tr, rr), Br || (Br = !0, (0, Kr.g)(ar));
-          const kr = {
-            requestName: Lr,
-            requestedAtMs: tr,
-            opened: !1
-          };
-          qr.push(kr);
-          let Sr = !1;
-          const Rr = () => {
-            !Sr && document.hidden && (Sr = !0, Nr("app_ad_hidden_proxy", performance.now() - tr))
-          };
-          document.addEventListener("visibilitychange", Rr);
-          let er = "error";
-          pr.then((rr => {
-            er = br(rr), Zr(kr, Rr)
-          }), (rr => {
-            er = function(rr) {
-              return rr instanceof Cr.b ? "timeout" === rr.code ? "timeout" : yr.has(rr.code) ? "refused" : "error" : "error"
-            }(rr), Zr(kr, Rr)
-          })), sr.finally((() => {
-            Nr("app_ad_closed", performance.now() - tr, er)
-          }))
-        }(rr, Lr, br, tr, pr, sr)
+    function MU(UU) {
+      let oU = 0;
+      UU("addEventListener", 2, ((UU, yU) => {
+        if (!yU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === UU.gdprApplies && (0, VU.noteNoGdprChoiceComing)();
+        const qU = function(UU) {
+          const oU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
+          return UU.gdprApplies && oU ? kU.d.every((oU => !0 === UU.purpose.consents[oU])) : null
+        }(UU);
+        if (null === qU) return;
+        const RU = ++oU;
+        if (!qU) return void(0, VU.updateAnalyticsConsent)(!1);
+        const DU = window.__tcfapi;
+        DU ? DU("getNonIABVendorConsents", 2, ((UU, yU) => {
+          var qU;
+          RU === oU && (0, VU.updateAnalyticsConsent)(yU && !0 === (null === (qU = UU.nonIabVendorConsents) || void 0 === qU ? void 0 : qU[5]))
+        })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-
-    function Zr(rr, Lr) {
-      document.removeEventListener("visibilitychange", Lr), qr.splice(qr.indexOf(rr), 1)
-    }
-    var vr = tr(144),
-      wr = tr(5067),
-      xr = tr(388),
-      jr = tr(1980);
-    const gr = {
-      mobileAndroid: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
-          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
-          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
-          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
-          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
-          square_1: "ca-app-pub-5991928098122027/6381115670"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5726886857",
-        interstitial: "ca-app-pub-5991928098122027/1979213537"
-      },
-      mobileIos: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
-          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
-          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
-          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
-          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
-          square_1: "ca-app-pub-5991928098122027/2468119924"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5014392212",
-        interstitial: "ca-app-pub-5991928098122027/4405533493"
-      }
-    };
-    class cr extends pr.d {
-      constructor(rr) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = gr[rr], Kr.b.on("ads.bannerStatus", (rr => {
-          let {
-            placementId: Lr,
-            shown: tr,
-            error: pr
-          } = rr;
-          const sr = !this.bannerFirstResponseSeen.has(Lr);
-          this.bannerFirstResponseSeen.add(Lr), sr ? ((0, jr.l)(tr), tr ? console.log(`AD ${Lr}: AdMob banner loaded`) : console.warn(`AD ${Lr}: AdMob banner failed to load: ${pr}`)) : tr || console.warn(`AD ${Lr}: AdMob banner refresh failed: ${pr}`)
-        }))
+    const ZU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class nU extends qU.d {
+      constructor() {
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = ZU
       }
       static async setup() {
-        const rr = "mobileIos" === vr.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${rr}`), new cr(rr)
+        return (0, DU.canonicaliseZonesWhenIdle)(ZU), (0, VU.setUpGtag)({
+            tcfCmp: !0
+          }), await (0, RU.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          function() {
+            if (window.__tcfapi) return void MU(window.__tcfapi);
+            let UU = 0;
+            const oU = window.setInterval((() => {
+              UU++;
+              const yU = window.__tcfapi;
+              yU ? (window.clearInterval(oU), MU(yU)) : UU >= 150 && window.clearInterval(oU)
+            }), 200)
+          }(), new nU
       }
-      muteGameDuring(rr) {
-        return this.fullScreenAdsInFlight++, sr.d.set({
-          soundOnFromAd: !1
-        }), rr.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && sr.d.set({
-            soundOnFromAd: !0
+      playRewarded(UU, oU) {
+        if ("undefined" !== typeof window.aiptag.adplayer) {
+          console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
+          const yU = "video_reward";
+          window.aiptag.cmd.player.push((function() {
+            window.aiptag.adplayer.startPreRoll({
+              alias: yU
+            })
+          })), window.adStartSoPause(UU, {
+            onFailCb: oU
           })
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), oU()
+      }
+      playVideoAd(UU, oU) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (oU ? ` (alias: ${oU})` : "")), window.aiptag.cmd.player.push((function() {
+          window.aiptag.adplayer.startPreRoll({
+            alias: oU
+          })
+        })), window.adStartSoPause(UU)) : (UU(), console.error("AIP ad lib not loaded, no ad playing"))
+      }
+      willRequestBanner() {
+        return "undefined" !== typeof window.aiptag.adplayer
+      }
+      renderBanner(UU) {
+        if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
+        const {
+          divId: oU,
+          alias: yU
+        } = UU;
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.display({
+            adUnitName: oU,
+            alias: yU
+          })
+        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), yU ? `(alias: ${yU})` : "")
+      }
+      clearBanner(UU) {
+        "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.destroy(UU.divId)
+        })), console.log(`AD: Clearing aip banner ad ${UU.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+      }
+      setBannerAutoRefreshEnabled(UU, oU) {
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.setAutoRefresh(UU.divId, oU)
         }))
       }
-      playRewarded(rr, Lr) {
-        const tr = this.adUnitIds.rewarded,
-          pr = Kr.b.request("ads.showRewarded", {
-            placementId: tr
-          });
-        er("rewarded", "ads.showRewarded", pr, this.muteGameDuring(pr).then((tr => {
-          let {
-            rewarded: pr
-          } = tr;
-          pr ? rr() : Lr()
-        }), (rr => {
-          console.warn(`AD ${tr}: AdMob rewarded failed:`, rr), Lr()
-        })), (rr => {
-          let {
-            rewarded: Lr
-          } = rr;
-          return Lr ? "rewarded" : "not_rewarded"
+      newPageSession() {
+        console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
+          window.__VM.push((function(UU, oU) {
+            oU.Instances.pageManager.newPageSession(!1)
+          }))
         }))
-      }
-      playVideoAd(rr, Lr) {
-        const tr = this.adUnitIds.interstitial,
-          pr = Kr.b.request("ads.showInterstitial", {
-            placementId: tr
-          });
-        er(Lr, "ads.showInterstitial", pr, this.muteGameDuring(pr).then((() => {
-          rr()
-        }), (Lr => {
-          console.warn(`AD ${tr}: AdMob interstitial failed:`, Lr), rr()
-        })), (rr => {
-          let {
-            shown: Lr
-          } = rr;
-          return Lr ? "shown" : "not_shown"
-        }))
-      }
-      renderBanner(rr) {
-        const Lr = (0, wr.e)(rr),
-          tr = this.adUnitIds.banners[Lr];
-        if (void 0 === tr) return;
-        const pr = document.getElementById(rr.divId);
-        if (!pr) return void console.warn(`AD ${Lr}: AdMob renderBanner called but div ${rr.divId} is not in DOM`);
-        const sr = pr.getBoundingClientRect(),
-          Cr = window.innerWidth,
-          br = window.innerHeight;
-        if (0 === Cr || 0 === br) return void console.warn(`AD ${Lr}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
-        const kr = {
-          x1: xr.d.clamp(sr.left / Cr * 100, 0, 100),
-          y1: xr.d.clamp(sr.top / br * 100, 0, 100),
-          x2: xr.d.clamp(sr.right / Cr * 100, 0, 100),
-          y2: xr.d.clamp(sr.bottom / br * 100, 0, 100)
-        };
-        this.bannerPlacementByBloxdId.set(Lr, tr), console.log(`AD ${Lr}: AdMob renderBanner placementId=${tr} box=`, kr), (0, jr.k)("site_sdk"), Kr.b.emit("ads.showBanner", {
-          placementId: tr,
-          ...kr
-        })
-      }
-      clearBanner(rr) {
-        const Lr = (0, wr.e)(rr),
-          tr = this.bannerPlacementByBloxdId.get(Lr);
-        void 0 !== tr && (this.bannerPlacementByBloxdId.delete(Lr), this.bannerFirstResponseSeen.delete(tr), console.log(`AD ${Lr}: AdMob clearBanner placementId=${tr}`), Kr.b.emit("ads.hideBanner", {
-          placementId: tr
-        }))
-      }
-      canShowBloxdAd(rr) {
-        return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

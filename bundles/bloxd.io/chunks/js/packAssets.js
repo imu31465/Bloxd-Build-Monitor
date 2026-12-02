@@ -1,291 +1,291 @@
-export const id = 56;
-export const ids = [56, 248];
+export const id = 57;
+export const ids = [57, 255];
 export const modules = {
-  36123: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      packDisplayName: () => ar,
-      packModelMessage: () => er,
-      packModelSummary: () => vr,
-      refusedPackModels: () => Zr
+  36626: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      packDisplayName: () => mU,
+      packModelMessage: () => CU,
+      packModelSummary: () => KU,
+      refusedPackModels: () => wU
     });
-    var pr = tr(36132),
-      sr = tr(36139);
-    const Kr = "DRACO",
-      Cr = 0,
-      br = 1,
-      kr = 0,
-      Sr = 1,
-      Rr = 32768;
+    var qU = yU(36631),
+      RU = yU(36635);
+    const DU = "DRACO",
+      VU = 0,
+      kU = 1,
+      MU = 0,
+      ZU = 1,
+      nU = 32768;
 
-    function Nr(rr) {
-      const Lr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
-      let tr = 0;
-      const pr = () => {
-          if (tr >= rr.byteLength) throw new RangeError("past the stream");
-          return rr[tr++]
+    function TU(UU) {
+      const oU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      let yU = 0;
+      const qU = () => {
+          if (yU >= UU.byteLength) throw new RangeError("past the stream");
+          return UU[yU++]
         },
-        sr = () => {
-          if (tr + 4 > rr.byteLength) throw new RangeError("past the stream");
-          const pr = Lr.getUint32(tr, !0);
-          return tr += 4, pr
+        RU = () => {
+          if (yU + 4 > UU.byteLength) throw new RangeError("past the stream");
+          const qU = oU.getUint32(yU, !0);
+          return yU += 4, qU
         },
-        Nr = () => {
-          let rr = 0;
-          for (let Lr = 0; Lr < 35; Lr += 7) {
-            const tr = pr();
-            if (rr += (127 & tr) * 2 ** Lr, 0 === (128 & tr)) return rr
+        TU = () => {
+          let UU = 0;
+          for (let oU = 0; oU < 35; oU += 7) {
+            const yU = qU();
+            if (UU += (127 & yU) * 2 ** oU, 0 === (128 & yU)) return UU
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let rr = 0; rr < Kr.length; rr++)
-          if (pr() !== Kr.charCodeAt(rr)) return null;
-        const Lr = pr(),
-          yr = pr(),
-          qr = pr(),
-          Br = pr(),
-          ar = pr() | pr() << 8;
-        if (2 !== Lr) return null;
-        0 !== (ar & Rr) && function(rr, Lr, tr) {
-          const pr = () => {
-              Lr(tr())
+        for (let UU = 0; UU < DU.length; UU++)
+          if (qU() !== DU.charCodeAt(UU)) return null;
+        const oU = qU(),
+          hU = qU(),
+          PU = qU(),
+          pU = qU(),
+          mU = qU() | qU() << 8;
+        if (2 !== oU) return null;
+        0 !== (mU & nU) && function(UU, oU, yU) {
+          const qU = () => {
+              oU(yU())
             },
-            sr = () => {
-              let tr = 1,
-                sr = !0;
-              for (; tr > 0;) {
-                tr--, sr || pr(), sr = !1;
-                const Kr = rr();
-                for (let tr = 0; tr < Kr; tr++) pr(), Lr(rr());
-                tr += rr()
+            RU = () => {
+              let yU = 1,
+                RU = !0;
+              for (; yU > 0;) {
+                yU--, RU || qU(), RU = !1;
+                const DU = UU();
+                for (let yU = 0; yU < DU; yU++) qU(), oU(UU());
+                yU += UU()
               }
             },
-            Kr = rr();
-          for (let Cr = 0; Cr < Kr; Cr++) rr(), sr();
-          sr()
-        }(Nr, (Lr => {
-          if (tr + Lr > rr.byteLength) throw new RangeError("past the stream");
-          tr += Lr
-        }), pr);
-        const er = yr < 2 ? sr : Nr;
-        if (qr === Cr) return {
+            DU = UU();
+          for (let VU = 0; VU < DU; VU++) UU(), RU();
+          RU()
+        }(TU, (oU => {
+          if (yU + oU > UU.byteLength) throw new RangeError("past the stream");
+          yU += oU
+        }), qU);
+        const CU = hU < 2 ? RU : TU;
+        if (PU === VU) return {
           faces: 0,
-          vertices: sr(),
-          minor: yr
+          vertices: RU(),
+          minor: hU
         };
-        if (qr !== br) return null;
-        if (Br === kr) {
+        if (PU !== kU) return null;
+        if (pU === MU) {
           return {
-            faces: er(),
-            vertices: er(),
-            minor: yr
+            faces: CU(),
+            vertices: CU(),
+            minor: hU
           }
         }
-        if (Br !== Sr) return null;
-        pr(), yr < 2 && Nr();
-        const Zr = Nr();
+        if (pU !== ZU) return null;
+        qU(), hU < 2 && TU();
+        const wU = TU();
         return {
-          faces: Nr(),
-          vertices: Zr,
-          minor: yr
+          faces: TU(),
+          vertices: wU,
+          minor: hU
         }
       } catch {
         return null
       }
     }
 
-    function yr(rr, Lr, tr) {
-      var pr, sr;
-      if (null === (pr = null === (sr = rr.extensionsUsed) || void 0 === sr ? void 0 : sr.includes("KHR_draco_mesh_compression")) || void 0 === pr || !pr) return null;
-      for (const ar of null !== (Kr = rr.meshes) && void 0 !== Kr ? Kr : []) {
-        var Kr;
-        for (const pr of ar.primitives) {
-          var Cr, br, kr, Sr, Rr, yr;
-          const sr = null === (Cr = pr.extensions) || void 0 === Cr ? void 0 : Cr.KHR_draco_mesh_compression;
-          if ("object" !== typeof sr || null === sr) continue;
-          const Kr = null === (br = rr.bufferViews) || void 0 === br ? void 0 : br[sr.bufferView];
-          if (null === Lr || void 0 === Kr) return qr;
-          const ar = null !== (kr = Kr.byteOffset) && void 0 !== kr ? kr : 0,
-            er = Nr(Lr.subarray(ar, ar + Kr.byteLength));
-          if (null === er && !tr) continue;
-          const Zr = null !== (Sr = rr.accessors) && void 0 !== Sr ? Sr : [],
-            vr = null === (Rr = Zr[pr.attributes.POSITION]) || void 0 === Rr ? void 0 : Rr.count,
-            wr = void 0 === pr.indices ? 0 : null === (yr = Zr[pr.indices]) || void 0 === yr ? void 0 : yr.count;
-          if (null === er || void 0 === vr || void 0 === wr || 3 * er.faces !== wr || er.vertices > vr) return qr;
-          if (tr && er.minor < 2) return Br
+    function hU(UU, oU, yU) {
+      var qU, RU;
+      if (null === (qU = null === (RU = UU.extensionsUsed) || void 0 === RU ? void 0 : RU.includes("KHR_draco_mesh_compression")) || void 0 === qU || !qU) return null;
+      for (const mU of null !== (DU = UU.meshes) && void 0 !== DU ? DU : []) {
+        var DU;
+        for (const qU of mU.primitives) {
+          var VU, kU, MU, ZU, nU, hU;
+          const RU = null === (VU = qU.extensions) || void 0 === VU ? void 0 : VU.KHR_draco_mesh_compression;
+          if ("object" !== typeof RU || null === RU) continue;
+          const DU = null === (kU = UU.bufferViews) || void 0 === kU ? void 0 : kU[RU.bufferView];
+          if (null === oU || void 0 === DU) return PU;
+          const mU = null !== (MU = DU.byteOffset) && void 0 !== MU ? MU : 0,
+            CU = TU(oU.subarray(mU, mU + DU.byteLength));
+          if (null === CU && !yU) continue;
+          const wU = null !== (ZU = UU.accessors) && void 0 !== ZU ? ZU : [],
+            KU = null === (nU = wU[qU.attributes.POSITION]) || void 0 === nU ? void 0 : nU.count,
+            FU = void 0 === qU.indices ? 0 : null === (hU = wU[qU.indices]) || void 0 === hU ? void 0 : hU.count;
+          if (null === CU || void 0 === KU || void 0 === FU || 3 * CU.faces !== FU || CU.vertices > KU) return PU;
+          if (yU && CU.minor < 2) return pU
         }
       }
       return null
     }
-    const qr = "has a Draco stream whose counts don't match its accessors",
-      Br = "has a Draco stream too old to decode: export it again";
+    const PU = "has a Draco stream whose counts don't match its accessors",
+      pU = "has a Draco stream too old to decode: export it again";
 
-    function ar(rr) {
-      var Lr;
-      return null !== (Lr = rr.name) && void 0 !== Lr ? Lr : rr.fromFolderName || rr.id
+    function mU(UU) {
+      var oU;
+      return null !== (oU = UU.name) && void 0 !== oU ? oU : UU.fromFolderName || UU.id
     }
 
-    function er(rr, Lr, tr) {
-      return `Texture pack "${rr}": model "${Lr}" was not loaded because it ${tr}. The default model is used instead.`
+    function CU(UU, oU, yU) {
+      return `Texture pack "${UU}": model "${oU}" was not loaded because it ${yU}. The default model is used instead.`
     }
 
-    function Zr(rr, Lr, tr) {
+    function wU(UU, oU, yU) {
       let {
-        strictDraco: Kr = !1
+        strictDraco: DU = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Cr = {};
-      for (const [br, kr] of Object.entries(Lr)) {
-        let Lr;
-        if (kr.startsWith("data:")) try {
-          const rr = new Uint8Array((0, sr.p)(kr));
-          if (Lr = (0, pr.b)(rr), null === Lr) {
+      const VU = {};
+      for (const [kU, MU] of Object.entries(oU)) {
+        let oU;
+        if (MU.startsWith("data:")) try {
+          const UU = new Uint8Array((0, RU.y)(MU));
+          if (oU = (0, qU.b)(UU), null === oU) {
             const {
-              json: tr,
-              bin: pr
-            } = (0, sr.s)(rr);
-            Lr = yr(tr, pr, Kr)
+              json: yU,
+              bin: qU
+            } = (0, RU.J)(UU);
+            oU = hU(yU, qU, DU)
           }
         } catch {
-          Lr = "is not a binary glTF 2.0 file"
-        } else Lr = "loads data from outside the file";
-        Lr && (Cr[br] = Lr, tr && console.warn(er(rr, br, Lr)))
+          oU = "is not a binary glTF 2.0 file"
+        } else oU = "loads data from outside the file";
+        oU && (VU[kU] = oU, yU && console.warn(CU(UU, kU, oU)))
       }
-      return Cr
+      return VU
     }
 
-    function vr(rr, Lr) {
-      const tr = Object.keys(Lr);
-      if (0 === tr.length) return null;
-      if (1 === tr.length) return er(rr, tr[0], Lr[tr[0]]);
-      const pr = tr.map((rr => `"${rr}" ${Lr[rr]}`)).join("; ");
-      return `Texture pack "${rr}": ${tr.length} models were not loaded (${pr}). The default models are used instead.`
+    function KU(UU, oU) {
+      const yU = Object.keys(oU);
+      if (0 === yU.length) return null;
+      if (1 === yU.length) return CU(UU, yU[0], oU[yU[0]]);
+      const qU = yU.map((UU => `"${UU}" ${oU[UU]}`)).join("; ");
+      return `Texture pack "${UU}": ${yU.length} models were not loaded (${qU}). The default models are used instead.`
     }
   },
-  65698: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      packAssets: () => Zr
+  66978: (UU, oU, yU) => {
+    yU.d(oU, {
+      packAssets: () => wU
     });
-    var pr = tr(2531),
-      sr = tr(2520),
-      Kr = tr(36123),
-      Cr = tr(4772),
-      br = tr(4799);
+    var qU = yU(2720),
+      RU = yU(2708),
+      DU = yU(36626),
+      VU = yU(5055),
+      kU = yU(5093);
 
-    function kr(rr, Lr, tr, pr) {
-      const sr = `${(0,Cr.d)(rr,Lr)}|sheets${tr}`;
-      return pr === br.d ? sr : `${sr}|layers${pr}`
+    function MU(UU, oU, yU, qU) {
+      const RU = `${(0,VU.c)(UU,oU)}|sheets${yU}`;
+      return qU === kU.e ? RU : `${RU}|layers${qU}`
     }
-    var Sr = tr(4808),
-      Rr = tr(4740),
-      Nr = tr(4730),
-      yr = tr(4781);
-    var qr = tr(55864);
-    const Br = 256;
-    let ar = null,
-      er = null;
+    var ZU = yU(5096),
+      nU = yU(5025),
+      TU = yU(5016),
+      hU = yU(5064);
+    var PU = yU(57043);
+    const pU = 256;
+    let mU = null,
+      CU = null;
 
-    function Zr(rr) {
-      var Lr;
-      let tr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : br.d;
-      if ((null === (Lr = ar) || void 0 === Lr ? void 0 : Lr.pack) === rr.pack && ar.maxLayerWidth === tr) return ar.assets;
-      const Zr = (0, qr.f)(rr.pack, (0, qr.l)(rr));
-      if (null === Zr || !(0, sr.e)(Zr)) return Promise.resolve(null);
-      const wr = async function(rr, Lr, tr) {
-        var qr;
-        const ar = null !== (qr = rr.textureOverrides) && void 0 !== qr ? qr : {},
+    function wU(UU) {
+      var oU;
+      let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kU.e;
+      if ((null === (oU = mU) || void 0 === oU ? void 0 : oU.pack) === UU.pack && mU.maxLayerWidth === yU) return mU.assets;
+      const wU = (0, PU.c)(UU.pack, (0, PU.h)(UU));
+      if (null === wU || !(0, RU.h)(wU)) return Promise.resolve(null);
+      const FU = async function(UU, oU, yU) {
+        var PU;
+        const mU = null !== (PU = UU.textureOverrides) && void 0 !== PU ? PU : {},
           {
-            id: Zr,
-            version: wr
-          } = rr.metaData,
-          xr = Lr && Zr !== pr.n.CUSTOM,
-          jr = {};
-        xr && (er = jr);
-        let gr, cr, lr = xr ? await async function(rr, Lr, tr, pr) {
-          const sr = kr(rr, Lr, tr, br.d),
-            Kr = kr(rr, Lr, tr, pr),
-            Sr = await (0, Cr.i)((rr => rr === sr || rr === Kr));
-          return null !== Sr && (pr === br.d || Sr.blockAtlasWidth <= pr) ? Sr : null
-        }(Zr, wr, Br, tr): null;
-        if (null === lr) {
+            id: wU,
+            version: FU
+          } = UU.metaData,
+          eU = oU && wU !== qU.r.CUSTOM,
+          lU = {};
+        eU && (CU = lU);
+        let sU, rU, aU = eU ? await async function(UU, oU, yU, qU) {
+          const RU = MU(UU, oU, yU, kU.e),
+            DU = MU(UU, oU, yU, qU),
+            ZU = await (0, VU.j)((UU => UU === RU || UU === DU));
+          return null !== ZU && (qU === kU.e || ZU.blockAtlasWidth <= qU) ? ZU : null
+        }(wU, FU, pU, yU): null;
+        if (null === aU) {
           const {
-            blockMetadata: rr,
-            getDefaultTexture: Lr,
-            textureNameToIndex: Kr
-          } = await (0, sr.k)(), br = (0, Rr.e)(rr, ((rr, tr) => ({
-            url: vr(ar, Lr, rr, "block" === tr ? Nr.g.BLOCK : Nr.g.ITEM)
-          }))), Sr = await
-          function(rr, Lr, tr, pr, sr, Kr) {
-            return (0, yr.e)((Cr => Cr.WasmTextureWorker.generateRequired(rr, Lr, tr, pr, sr, Kr)))
-          }(rr, Kr, br, Zr === pr.e, tr, Br), qr = Sr.assets;
-          lr = {
-            ...qr,
+            blockMetadata: UU,
+            getDefaultTexture: oU,
+            textureNameToIndex: DU
+          } = await (0, RU.k)(), kU = (0, nU.d)(UU, ((UU, yU) => ({
+            url: KU(mU, oU, UU, "block" === yU ? TU.i.BLOCK : TU.i.ITEM)
+          }))), ZU = await
+          function(UU, oU, yU, qU, RU, DU) {
+            return (0, hU.c)((VU => VU.WasmTextureWorker.generateRequired(UU, oU, yU, qU, RU, DU)))
+          }(UU, DU, kU, wU === qU.c, yU, pU), PU = ZU.assets;
+          aU = {
+            ...PU,
             averageColors: {}
-          }, gr = Sr.averageColors(), xr && (cr = gr.then((async rr => {
-            null !== rr && er === jr && await
-            function(rr, Lr, tr, pr, sr) {
-              return (0, Cr.p)(kr(rr, Lr, pr, sr), tr)
-            }(Zr, wr, {
-              ...qr,
-              averageColors: rr
-            }, Br, Sr.layerCap)
+          }, sU = ZU.averageColors(), eU && (rU = sU.then((async UU => {
+            null !== UU && CU === lU && await
+            function(UU, oU, yU, qU, RU) {
+              return (0, VU.n)(MU(UU, oU, qU, RU), yU)
+            }(wU, FU, {
+              ...PU,
+              averageColors: UU
+            }, pU, ZU.layerCap)
           })))
         }
-        return function(rr, Lr) {
-          var tr, pr;
-          let sr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((br = rr.averageColors, 0 === Object.keys(null !== br && void 0 !== br ? br : {}).length ? null : rr.averageColors)),
-            Cr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var br;
-          const kr = null !== (tr = Lr.textureOverrides) && void 0 !== tr ? tr : {},
-            Rr = null !== (pr = Lr.modelOverrides) && void 0 !== pr ? pr : {},
-            Nr = 0 === Object.keys(Rr).length ? {} : (0, Kr.refusedPackModels)((0, Kr.packDisplayName)(Lr.metaData), Rr, !0, {
+        return function(UU, oU) {
+          var yU, qU;
+          let RU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((kU = UU.averageColors, 0 === Object.keys(null !== kU && void 0 !== kU ? kU : {}).length ? null : UU.averageColors)),
+            VU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var kU;
+          const MU = null !== (yU = oU.textureOverrides) && void 0 !== yU ? yU : {},
+            nU = null !== (qU = oU.modelOverrides) && void 0 !== qU ? qU : {},
+            TU = 0 === Object.keys(nU).length ? {} : (0, DU.refusedPackModels)((0, DU.packDisplayName)(oU.metaData), nU, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: yr,
-              rotatedBlockTextures: qr
-            } = rr,
-            Br = rr => {
-              var Lr, tr;
-              return null !== (Lr = null !== (tr = yr[rr]) && void 0 !== tr ? tr : qr[rr]) && void 0 !== Lr ? Lr : null
+              animatedBlockTextures: hU,
+              rotatedBlockTextures: PU
+            } = UU,
+            pU = UU => {
+              var oU, yU;
+              return null !== (oU = null !== (yU = hU[UU]) && void 0 !== yU ? yU : PU[UU]) && void 0 !== oU ? oU : null
             };
           return {
             terrain: {
-              atlasSheets: rr.blockAtlasArr,
-              texture: Br
+              atlasSheets: UU.blockAtlasArr,
+              texture: pU
             },
-            sheetPixels: [...rr.blockAtlasPixels],
-            heldUntil: Cr,
-            sheetLayout: rr.imagesPerAtlas,
-            sheetWidth: rr.blockAtlasWidth,
-            armourAtlasUrl: rr.armourAtlas,
-            texture: rr => {
-              var Lr, tr;
-              return null !== (Lr = null !== (tr = Br(rr)) && void 0 !== tr ? tr : (0, Sr.d)(kr, rr)) && void 0 !== Lr ? Lr : null
+            sheetPixels: [...UU.blockAtlasPixels],
+            heldUntil: VU,
+            sheetLayout: UU.imagesPerAtlas,
+            sheetWidth: UU.blockAtlasWidth,
+            armourAtlasUrl: UU.armourAtlas,
+            texture: UU => {
+              var oU, yU;
+              return null !== (oU = null !== (yU = pU(UU)) && void 0 !== yU ? yU : (0, ZU.d)(MU, UU)) && void 0 !== oU ? oU : null
             },
-            model: rr => void 0 === Nr[rr] && Rr[rr] || null,
-            averageColours: sr
+            model: UU => void 0 === TU[UU] && nU[UU] || null,
+            averageColours: RU
           }
-        }(lr, rr, gr, cr)
-      }(Zr, null === rr.gameSource, tr), xr = {
-        pack: rr.pack,
-        maxLayerWidth: tr,
-        assets: wr
+        }(aU, UU, sU, rU)
+      }(wU, null === UU.gameSource, yU), eU = {
+        pack: UU.pack,
+        maxLayerWidth: yU,
+        assets: FU
       };
-      return ar = xr, wr.catch((() => {
-        ar === xr && (ar = null)
-      })), wr
+      return mU = eU, FU.catch((() => {
+        mU === eU && (mU = null)
+      })), FU
     }
 
-    function vr(rr, Lr, pr, sr) {
-      const Kr = (0, Sr.d)(rr, pr);
-      if (Kr) return Kr;
+    function KU(UU, oU, qU, RU) {
+      const DU = (0, ZU.d)(UU, qU);
+      if (DU) return DU;
       try {
-        return Lr(pr, sr).url
+        return oU(qU, RU).url
       } catch {
-        return tr(4867)
+        return yU(5157)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

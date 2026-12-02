@@ -1,1512 +1,1262 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  42830: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => yr,
-      g: () => Nr,
-      k: () => kr,
-      n: () => qr,
-      o: () => Sr,
-      s: () => br,
-      v: () => Rr
-    });
-    var pr = tr(41029),
-      sr = tr(42839);
+  41808: (UU, oU, yU) => {
+    var qU = {
+      "./cape_cow_cream.png": 30059,
+      "./cape_cow_normal.png": 30063,
+      "./cape_creator_level1.png": 30069,
+      "./cape_creator_level2.png": 30075,
+      "./cape_creator_level3.png": 30080,
+      "./cape_none.png": 30085,
+      "./cape_pig.png": 30087,
+      "./cape_sheep.png": 30091,
+      "./cape_super.png": 30097,
+      "./cape_super_inverted.png": 30102,
+      "./cape_youtuber.png": 30108
+    };
 
-    function Kr(rr, Lr, tr, pr) {
-      switch (Lr) {
-        case 5120: {
-          let Lr = rr.getInt8(tr);
-          return pr && (Lr = Math.max(Lr / 127, -1)), Lr
-        }
-        case 5121: {
-          let Lr = rr.getUint8(tr);
-          return pr && (Lr /= 255), Lr
-        }
-        case 5122: {
-          let Lr = rr.getInt16(tr, !0);
-          return pr && (Lr = Math.max(Lr / 32767, -1)), Lr
-        }
-        case 5123: {
-          let Lr = rr.getUint16(tr, !0);
-          return pr && (Lr /= 65535), Lr
-        }
-        case 5131:
-          return (0, sr.c)(rr.getUint16(tr, !0));
-        case 5124:
-          return rr.getInt32(tr, !0);
-        case 5125:
-          return rr.getUint32(tr, !0);
-        case 5126:
-          return rr.getFloat32(tr, !0);
-        default:
-          throw new Error(`Invalid component type ${Lr}`)
-      }
+    function RU(UU) {
+      var oU = DU(UU);
+      return yU(oU)
     }
 
-    function Cr(rr, Lr, tr, pr, Kr) {
-      switch (Lr) {
-        case 5120:
-          pr && (Kr = Math.round(127 * Kr)), rr.setInt8(tr, Kr);
-          break;
-        case 5121:
-          pr && (Kr = Math.round(255 * Kr)), rr.setUint8(tr, Kr);
-          break;
-        case 5122:
-          pr && (Kr = Math.round(32767 * Kr)), rr.setInt16(tr, Kr, !0);
-          break;
-        case 5123:
-          pr && (Kr = Math.round(65535 * Kr)), rr.setUint16(tr, Kr, !0);
-          break;
-        case 5131:
-          rr.setUint16(tr, (0, sr.i)(Kr), !0);
-          break;
-        case 5124:
-          rr.setInt32(tr, Kr, !0);
-          break;
-        case 5125:
-          rr.setUint32(tr, Kr, !0);
-          break;
-        case 5126:
-          rr.setFloat32(tr, Kr, !0);
-          break;
-        default:
-          throw new Error(`Invalid component type ${Lr}`)
+    function DU(UU) {
+      if (!yU.o(qU, UU)) {
+        var oU = new Error("Cannot find module '" + UU + "'");
+        throw oU.code = "MODULE_NOT_FOUND", oU
       }
+      return qU[UU]
     }
-
-    function br(rr) {
-      switch (rr) {
-        case 5120:
-        case 5121:
-          return 1;
-        case 5122:
-        case 5123:
-        case 5131:
-          return 2;
-        case 5124:
-        case 5125:
-        case 5126:
-          return 4;
-        default:
-          throw new Error(`Invalid type '${rr}'`)
-      }
-    }
-
-    function kr(rr, Lr, tr, pr, sr, kr, Sr, Rr) {
-      const Nr = new Array(pr),
-        yr = new Array(pr);
-      if (rr instanceof Array) {
-        let sr = Lr / 4;
-        const Kr = tr / 4;
-        for (let Lr = 0; Lr < kr; Lr += pr) {
-          for (let Lr = 0; Lr < pr; Lr++) Nr[Lr] = yr[Lr] = rr[sr + Lr];
-          Rr(yr, Lr);
-          for (let Lr = 0; Lr < pr; Lr++) Nr[Lr] !== yr[Lr] && (rr[sr + Lr] = yr[Lr]);
-          sr += Kr
-        }
-      } else {
-        const qr = ArrayBuffer.isView(rr) ? new DataView(rr.buffer, rr.byteOffset, rr.byteLength) : new DataView(rr),
-          Br = br(sr);
-        for (let rr = 0; rr < kr; rr += pr) {
-          for (let rr = 0, tr = Lr; rr < pr; rr++, tr += Br) Nr[rr] = yr[rr] = Kr(qr, sr, tr, Sr);
-          Rr(yr, rr);
-          for (let rr = 0, tr = Lr; rr < pr; rr++, tr += Br) Nr[rr] !== yr[rr] && Cr(qr, sr, tr, Sr, yr[rr]);
-          Lr += tr
-        }
-      }
-    }
-
-    function Sr(rr, Lr, tr, sr, Kr, Cr, Sr, Rr) {
-      const Nr = Lr * br(tr),
-        yr = Sr * Lr;
-      if (5126 !== tr || Kr !== Nr) {
-        const pr = new Float32Array(yr);
-        return kr(rr, sr, Kr, Lr, tr, yr, Cr, ((rr, tr) => {
-          for (let sr = 0; sr < Lr; sr++) pr[tr + sr] = rr[sr]
-        })), pr
-      }
-      if (!(rr instanceof Array || rr instanceof Float32Array) || 0 !== sr || rr.length !== yr) {
-        if (rr instanceof Array) {
-          const Lr = sr / 4;
-          return rr.slice(Lr, Lr + yr)
-        }
-        if (ArrayBuffer.isView(rr)) {
-          const Lr = rr.byteOffset + sr;
-          return 0 !== (3 & Lr) && (pr.b.Warn("Float array must be aligned to 4-bytes border"), Rr = !0), Rr ? new Float32Array(rr.buffer.slice(Lr, Lr + yr * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(rr.buffer, Lr, yr)
-        }
-        return new Float32Array(rr, sr, yr)
-      }
-      return Rr ? rr.slice() : rr
-    }
-
-    function Rr(rr, Lr, tr, sr, Kr, Cr, Sr) {
-      const Rr = br(tr),
-        Nr = function(rr) {
-          switch (rr) {
-            case 5120:
-              return Int8Array;
-            case 5121:
-              return Uint8Array;
-            case 5122:
-              return Int16Array;
-            case 5123:
-            case 5131:
-              return Uint16Array;
-            case 5124:
-              return Int32Array;
-            case 5125:
-              return Uint32Array;
-            case 5126:
-              return Float32Array;
-            default:
-              throw new Error(`Invalid component type '${rr}'`)
-          }
-        }(tr),
-        yr = Cr * Lr;
-      if (Array.isArray(rr)) {
-        if (0 !== (3 & sr) || 0 !== (3 & Kr)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
-        const pr = sr / 4,
-          br = Kr / 4;
-        if (pr + (Cr - 1) * br + Lr > rr.length) throw new Error("Last accessed index is out of bounds.");
-        if (br < Lr) throw new Error("Data stride cannot be smaller than the component size.");
-        if (br !== Lr) {
-          const pr = new Nr(yr);
-          return kr(rr, sr, Kr, Lr, tr, yr, !1, ((rr, tr) => {
-            for (let sr = 0; sr < Lr; sr++) pr[tr + sr] = rr[sr]
-          })), pr
-        }
-        return new Nr(rr.slice(pr, pr + yr))
-      }
-      let qr, Br = sr;
-      ArrayBuffer.isView(rr) ? (qr = rr.buffer, Br += rr.byteOffset) : qr = rr;
-      if (Br + (Cr - 1) * Kr + Lr * Rr > qr.byteLength) throw new Error("Last accessed byte is out of bounds.");
-      const ar = Lr * Rr;
-      if (Kr < ar) throw new Error("Byte stride cannot be smaller than the component's byte size.");
-      if (Kr !== ar) {
-        const rr = new Nr(yr),
-          tr = new Uint8Array(qr, Br),
-          pr = new Uint8Array(rr.buffer),
-          sr = Lr * Rr;
-        for (let Lr = 0, br = 0, kr = 0; Lr < Cr; Lr++, br += Kr, kr += sr) pr.set(tr.subarray(br, br + sr), kr);
-        return rr
-      }
-      return 1 !== Rr && 0 !== (Br & Rr - 1) && (pr.b.Warn("Array must be aligned to border of element size. Data will be copied."), Sr = !0), Sr ? new Nr(qr.slice(Br, Br + yr * Rr)) : new Nr(qr, Br, yr)
-    }
-
-    function Nr(rr, Lr, tr, sr, Kr, Cr, Sr, Rr) {
-      const Nr = Lr * br(tr),
-        yr = Sr * Lr;
-      if (Rr.length !== yr) throw new Error("Output length is not valid");
-      if (5126 === tr && Kr === Nr)
-        if (rr instanceof Array) {
-          const Lr = sr / 4;
-          Rr.set(rr, Lr)
-        } else if (ArrayBuffer.isView(rr)) {
-        const Lr = rr.byteOffset + sr;
-        if (0 !== (3 & Lr)) return pr.b.Warn("Float array must be aligned to 4-bytes border"), void Rr.set(new Float32Array(rr.buffer.slice(Lr, Lr + yr * Float32Array.BYTES_PER_ELEMENT)));
-        const tr = new Float32Array(rr.buffer, Lr, yr);
-        Rr.set(tr)
-      } else {
-        const Lr = new Float32Array(rr, sr, yr);
-        Rr.set(Lr)
-      } else kr(rr, sr, Kr, Lr, tr, yr, Cr, ((rr, tr) => {
-        for (let pr = 0; pr < Lr; pr++) Rr[tr + pr] = rr[pr]
-      }))
-    }
-
-    function yr(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      if (Array.isArray(rr)) {
-        for (let sr = 0; sr < Lr; sr++)
-          if (rr[tr + sr] - pr > 65535) return !0;
-        return !1
-      }
-      return 4 === rr.BYTES_PER_ELEMENT
-    }
-
-    function qr(rr) {
-      const Lr = rr.buffer;
-      if (Lr instanceof ArrayBuffer) return rr;
-      const tr = new ArrayBuffer(rr.byteLength);
-      return new Uint8Array(tr).set(new Uint8Array(Lr, rr.byteOffset, rr.byteLength)), tr
-    }
+    RU.keys = function() {
+      return Object.keys(qU)
+    }, RU.resolve = DU, UU.exports = RU, RU.id = 41808
   },
-  42670: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => lr,
-      d: () => gr,
-      h: () => cr,
-      e: () => ir,
-      i: () => nr
-    });
-    class pr {
-      constructor() {
-        this.children = []
-      }
-      isValid(rr) {
-        return !0
-      }
-      process(rr, Lr, tr) {
-        let pr = "";
-        if (this.line) {
-          let tr = this.line;
-          const sr = Lr.processor;
-          if (sr) {
-            sr.lineProcessor && (tr = sr.lineProcessor(tr, Lr.isFragment, Lr.processingContext));
-            const pr = Lr.processor?.attributeKeywordName ?? "attribute",
-              Kr = Lr.isFragment && Lr.processor?.varyingFragmentKeywordName ? Lr.processor?.varyingFragmentKeywordName : !Lr.isFragment && Lr.processor?.varyingVertexKeywordName ? Lr.processor?.varyingVertexKeywordName : "varying";
-            if (!Lr.isFragment && sr.attributeProcessor && this.line.startsWith(pr)) tr = sr.attributeProcessor(this.line, rr, Lr.processingContext);
-            else if (sr.varyingProcessor && (sr.varyingCheck?.(this.line, Lr.isFragment) || !sr.varyingCheck && this.line.startsWith(Kr))) tr = sr.varyingProcessor(this.line, Lr.isFragment, rr, Lr.processingContext);
-            else if (sr.uniformProcessor && sr.uniformRegexp && sr.uniformRegexp.test(this.line)) Lr.lookForClosingBracketForUniformBuffer || (tr = sr.uniformProcessor(this.line, Lr.isFragment, rr, Lr.processingContext));
-            else if (sr.uniformBufferProcessor && sr.uniformBufferRegexp && sr.uniformBufferRegexp.test(this.line)) Lr.lookForClosingBracketForUniformBuffer || (tr = sr.uniformBufferProcessor(this.line, Lr.isFragment, Lr.processingContext), Lr.lookForClosingBracketForUniformBuffer = !0);
-            else if (sr.textureProcessor && sr.textureRegexp && sr.textureRegexp.test(this.line)) tr = sr.textureProcessor(this.line, Lr.isFragment, rr, Lr.processingContext);
-            else if ((sr.uniformProcessor || sr.uniformBufferProcessor) && this.line.startsWith("uniform") && !Lr.lookForClosingBracketForUniformBuffer) {
-              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? sr.uniformProcessor && (tr = sr.uniformProcessor(this.line, Lr.isFragment, rr, Lr.processingContext)) : sr.uniformBufferProcessor && (tr = sr.uniformBufferProcessor(this.line, Lr.isFragment, Lr.processingContext), Lr.lookForClosingBracketForUniformBuffer = !0)
-            }
-            Lr.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (Lr.lookForClosingBracketForUniformBuffer = !1, sr.endOfUniformBufferProcessor && (tr = sr.endOfUniformBufferProcessor(this.line, Lr.isFragment, Lr.processingContext)))
-          }
-          pr += tr + "\n"
-        }
-        for (const sr of this.children) pr += sr.process(rr, Lr, tr);
-        return this.additionalDefineKey && (rr[this.additionalDefineKey] = this.additionalDefineValue || "true", tr[this.additionalDefineKey] = rr[this.additionalDefineKey]), pr
-      }
-    }
-    class sr {
-      constructor() {
-        this._lines = []
-      }
-      get currentLine() {
-        return this._lines[this.lineIndex]
-      }
-      get canRead() {
-        return this.lineIndex < this._lines.length - 1
-      }
-      set lines(rr) {
-        this._lines.length = 0;
-        for (const Lr of rr) {
-          if (!Lr || "\r" === Lr) continue;
-          if ("#" === Lr[0]) {
-            this._lines.push(Lr);
-            continue
-          }
-          const rr = Lr.trim();
-          if (!rr) continue;
-          if (rr.startsWith("//")) {
-            this._lines.push(Lr);
-            continue
-          }
-          const tr = rr.indexOf(";");
-          if (-1 === tr) this._lines.push(rr);
-          else if (tr === rr.length - 1) rr.length > 1 && this._lines.push(rr);
-          else {
-            const rr = Lr.split(";");
-            for (let Lr = 0; Lr < rr.length; Lr++) {
-              let tr = rr[Lr];
-              tr && (tr = tr.trim(), tr && this._lines.push(tr + (Lr !== rr.length - 1 ? ";" : "")))
-            }
-          }
-        }
-      }
-    }
-    class Kr extends pr {
-      process(rr, Lr, tr) {
-        for (let pr = 0; pr < this.children.length; pr++) {
-          const sr = this.children[pr];
-          if (sr.isValid(rr)) return sr.process(rr, Lr, tr)
-        }
-        return ""
-      }
-    }
-    class Cr extends pr {
-      isValid(rr) {
-        return this.testExpression.isTrue(rr)
-      }
-    }
-    class br {
-      isTrue(rr) {
-        return !0
-      }
-      static postfixToInfix(rr) {
-        const Lr = [];
-        for (const tr of rr)
-          if (void 0 === br._OperatorPriority[tr]) Lr.push(tr);
-          else {
-            const rr = Lr[Lr.length - 1],
-              pr = Lr[Lr.length - 2];
-            Lr.length -= 2, Lr.push(`(${pr}${tr}${rr})`)
-          } return Lr[Lr.length - 1]
-      }
-      static infixToPostfix(rr) {
-        const Lr = br._InfixToPostfixCache.get(rr);
-        if (Lr) return Lr.accessTime = Date.now(), Lr.result;
-        if (!rr.includes("&&") && !rr.includes("||") && !rr.includes(")") && !rr.includes("(")) return [rr];
-        const tr = [];
-        let pr = -1;
-        const sr = () => {
-            Rr = Rr.trim(), "" !== Rr && (tr.push(Rr), Rr = "")
-          },
-          Kr = rr => {
-            pr < br._Stack.length - 1 && (br._Stack[++pr] = rr)
-          },
-          Cr = () => br._Stack[pr],
-          kr = () => -1 === pr ? "!!INVALID EXPRESSION!!" : br._Stack[pr--];
-        let Sr = 0,
-          Rr = "";
-        for (; Sr < rr.length;) {
-          const Lr = rr.charAt(Sr),
-            Nr = Sr < rr.length - 1 ? rr.substring(Sr, 2 + Sr) : "";
-          if ("(" === Lr) Rr = "", Kr(Lr);
-          else if (")" === Lr) {
-            for (sr(); - 1 !== pr && "(" !== Cr();) tr.push(kr());
-            kr()
-          } else if (br._OperatorPriority[Nr] > 1) {
-            for (sr(); - 1 !== pr && br._OperatorPriority[Cr()] >= br._OperatorPriority[Nr];) tr.push(kr());
-            Kr(Nr), Sr++
-          } else Rr += Lr;
-          Sr++
-        }
-        for (sr(); - 1 !== pr;) "(" === Cr() ? kr() : tr.push(kr());
-        return br._InfixToPostfixCache.size >= br.InfixToPostfixCacheLimitSize && br.ClearCache(), br._InfixToPostfixCache.set(rr, {
-          result: tr,
-          accessTime: Date.now()
-        }), tr
-      }
-      static ClearCache() {
-        const rr = Array.from(br._InfixToPostfixCache.entries()).sort(((rr, Lr) => rr[1].accessTime - Lr[1].accessTime));
-        for (let Lr = 0; Lr < br.InfixToPostfixCacheCleanupSize; Lr++) br._InfixToPostfixCache.delete(rr[Lr][0])
-      }
-    }
-    br.InfixToPostfixCacheLimitSize = 5e4, br.InfixToPostfixCacheCleanupSize = 25e3, br._InfixToPostfixCache = new Map, br._OperatorPriority = {
-      ")": 0,
-      "(": 1,
-      "||": 2,
-      "&&": 3
-    }, br._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
-    class kr extends br {
-      constructor(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        super(), this.define = rr, this.not = Lr
-      }
-      isTrue(rr) {
-        let Lr = void 0 !== rr[this.define];
-        return this.not && (Lr = !Lr), Lr
-      }
-    }
-    class Sr extends br {
-      isTrue(rr) {
-        return this.leftOperand.isTrue(rr) || this.rightOperand.isTrue(rr)
-      }
-    }
-    class Rr extends br {
-      isTrue(rr) {
-        return this.leftOperand.isTrue(rr) && this.rightOperand.isTrue(rr)
-      }
-    }
-    class Nr extends br {
-      constructor(rr, Lr, tr) {
-        super(), this.define = rr, this.operand = Lr, this.testValue = tr
-      }
-      toString() {
-        return `${this.define} ${this.operand} ${this.testValue}`
-      }
-      isTrue(rr) {
-        let Lr = !1;
-        const tr = parseInt(void 0 != rr[this.define] ? rr[this.define] : this.define),
-          pr = parseInt(void 0 != rr[this.testValue] ? rr[this.testValue] : this.testValue);
-        if (isNaN(tr) || isNaN(pr)) return !1;
-        switch (this.operand) {
-          case ">":
-            Lr = tr > pr;
-            break;
-          case "<":
-            Lr = tr < pr;
-            break;
-          case "<=":
-            Lr = tr <= pr;
-            break;
-          case ">=":
-            Lr = tr >= pr;
-            break;
-          case "==":
-            Lr = tr === pr;
-            break;
-          case "!=":
-            Lr = tr !== pr
-        }
-        return Lr
-      }
-    }
-    var yr = tr(42666),
-      qr = tr(42664);
-    const Br = /defined\s*?\((.+?)\)/g,
-      ar = /defined\s*?\[(.+?)\]/g,
-      er = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
-      Zr = /__decl__/,
-      vr = /light\{X\}.(\w*)/g,
-      wr = /\{X\}/g,
-      xr = [],
-      jr = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
-
-    function gr(rr) {
-      rr.processor && rr.processor.initializeShaders && rr.processor.initializeShaders(rr.processingContext)
+  42165: (UU, oU, yU) => {
+    function qU(UU) {
+      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
     }
 
-    function cr(rr, Lr, tr, pr) {
-      Lr.processor?.preProcessShaderCode && (rr = Lr.processor.preProcessShaderCode(rr, Lr.isFragment)), ir(rr, Lr, (rr => {
-        Lr.processCodeAfterIncludes && (rr = Lr.processCodeAfterIncludes(Lr.isFragment ? "fragment" : "vertex", rr, Lr.defines));
-        const sr = function(rr, Lr, tr) {
-          let pr = function(rr, Lr) {
-            if (Lr.processor?.noPrecision) return rr;
-            const tr = Lr.shouldUseHighPrecisionShader; - 1 === rr.indexOf("precision highp float") ? rr = tr ? "precision highp float;\n" + rr : "precision mediump float;\n" + rr : tr || (rr = rr.replace("precision highp float", "precision mediump float"));
-            return rr
-          }(rr, Lr);
-          if (!Lr.processor) return pr;
-          if (0 === Lr.processor.shaderLanguage && -1 !== pr.indexOf("#version 3") && (pr = pr.replace("#version 300 es", ""), !Lr.processor.parseGLES3)) return pr;
-          const sr = Lr.defines,
-            Kr = Fr(Lr, tr);
-          Lr.processor.preProcessor && (pr = Lr.processor.preProcessor(pr, sr, Kr, Lr.isFragment, Lr.processingContext));
-          const Cr = {};
-          pr = Yr(pr, Kr, Lr, Cr), Lr.processor.postProcessor && (pr = Lr.processor.postProcessor(pr, sr, Lr.isFragment, Lr.processingContext, tr ? {
-            drawBuffersExtensionDisabled: !tr.getCaps().drawBuffersExtension
-          } : {}, Kr, Cr));
-          tr?._features.needShaderCodeInlining && (pr = tr.inlineShaderCode(pr));
-          return pr
-        }(rr, Lr, pr);
-        tr(sr, rr)
-      }))
-    }
-
-    function lr(rr, Lr, tr) {
-      return tr.processor && tr.processor.finalizeShaders ? tr.processor.finalizeShaders(rr, Lr, tr.processingContext) : {
-        vertexCode: rr,
-        fragmentCode: Lr
-      }
-    }
-
-    function fr(rr) {
-      const Lr = /defined\((.+)\)/.exec(rr);
-      if (Lr && Lr.length) return new kr(Lr[1].trim(), "!" === rr[0]);
-      const tr = ["==", "!=", ">=", "<=", "<", ">"];
-      let pr = "",
-        sr = 0;
-      for (pr of tr)
-        if (sr = rr.indexOf(pr), sr > -1) break;
-      if (-1 === sr) return new kr(rr);
-      const Kr = rr.substring(0, sr).trim(),
-        Cr = rr.substring(sr + pr.length).trim();
-      return new Nr(Kr, pr, Cr)
-    }
-
-    function ur(rr, Lr) {
-      const tr = new Cr,
-        pr = rr.substring(0, Lr);
-      let sr = rr.substring(Lr);
-      return sr = sr.substring(0, (sr.indexOf("//") + 1 || sr.length + 1) - 1).trim(), tr.testExpression = "#ifdef" === pr ? new kr(sr) : "#ifndef" === pr ? new kr(sr, !0) : function(rr) {
-        rr = rr.replace(Br, "defined[$1]");
-        const Lr = br.infixToPostfix(rr),
-          tr = [];
-        for (const sr of Lr)
-          if ("||" !== sr && "&&" !== sr) tr.push(sr);
-          else if (tr.length >= 2) {
-          let rr = tr[tr.length - 1],
-            Lr = tr[tr.length - 2];
-          tr.length -= 2;
-          const pr = "&&" == sr ? new Rr : new Sr;
-          "string" === typeof rr && (rr = rr.replace(ar, "defined($1)")), "string" === typeof Lr && (Lr = Lr.replace(ar, "defined($1)")), pr.leftOperand = "string" === typeof Lr ? fr(Lr) : Lr, pr.rightOperand = "string" === typeof rr ? fr(rr) : rr, tr.push(pr)
-        }
-        let pr = tr[tr.length - 1];
-        return "string" === typeof pr && (pr = pr.replace(ar, "defined($1)")), "string" === typeof pr ? fr(pr) : pr
-      }(sr), tr
-    }
-
-    function Hr(rr, Lr, tr, sr) {
-      let Kr;
-      for (; Er(rr, tr, sr);) {
-        Kr = rr.currentLine;
-        const Cr = Kr.substring(0, 5).toLowerCase();
-        if ("#else" === Cr) {
-          const tr = new pr;
-          return Lr.children.push(tr), void Er(rr, tr, sr)
-        }
-        if ("#elif" === Cr) {
-          const rr = ur(Kr, 5);
-          Lr.children.push(rr), tr = rr
-        }
-      }
-    }
-
-    function Er(rr, Lr, tr) {
-      for (; rr.canRead;) {
-        rr.lineIndex++;
-        const sr = rr.currentLine;
-        if (sr.indexOf("#") >= 0) {
-          const pr = jr.exec(sr);
-          if (pr && pr.length) {
-            switch (pr[0]) {
-              case "#ifdef": {
-                const pr = new Kr;
-                Lr.children.push(pr);
-                const Cr = ur(sr, 6);
-                pr.children.push(Cr), Hr(rr, pr, Cr, tr);
-                break
-              }
-              case "#else":
-              case "#elif":
-                return !0;
-              case "#endif":
-                return !1;
-              case "#ifndef": {
-                const pr = new Kr;
-                Lr.children.push(pr);
-                const Cr = ur(sr, 7);
-                pr.children.push(Cr), Hr(rr, pr, Cr, tr);
-                break
-              }
-              case "#if": {
-                const pr = new Kr,
-                  Cr = ur(sr, 3);
-                Lr.children.push(pr), pr.children.push(Cr), Hr(rr, pr, Cr, tr);
-                break
-              }
-            }
-            continue
-          }
-        }
-        const Cr = new pr;
-        if (Cr.line = sr, Lr.children.push(Cr), "#" === sr[0] && "d" === sr[1]) {
-          const rr = sr.replace(";", "").split(" ");
-          Cr.additionalDefineKey = rr[1], 3 === rr.length && (Cr.additionalDefineValue = rr[2])
-        }
-      }
-      return !1
-    }
-
-    function Yr(rr, Lr, tr, Kr) {
-      const Cr = new pr,
-        br = new sr;
-      return br.lineIndex = -1, br.lines = rr.split("\n"), Er(br, Cr, Kr), Cr.process(Lr, tr, Kr)
-    }
-
-    function Fr(rr, Lr) {
-      const tr = rr.defines,
-        pr = {};
-      for (const sr of tr) {
-        const rr = sr.replace("#define", "").replace(";", "").trim().split(" ");
-        pr[rr[0]] = rr.length > 1 ? rr[1] : ""
-      }
-      return 0 === rr.processor?.shaderLanguage && (pr.GL_ES = "true"), pr.__VERSION__ = rr.version, pr[rr.platformName] = "true", (0, qr.j)(pr, Lr?.isNDCHalfZRange, Lr?.GKr, Lr?.useExactSrgbConversions), pr
-    }
-
-    function ir(rr, Lr, tr) {
-      let pr;
-      for (xr.length = 0; null !== (pr = er.exec(rr));) xr.push(pr);
-      let sr = [rr],
-        Kr = !1;
-      for (const br of xr) {
-        let rr = br[1];
-        if (-1 !== rr.indexOf("__decl__") && (rr = rr.replace(Zr, ""), Lr.supportsUniformBuffers && (rr = rr.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), rr += "Declaration"), !Lr.includesShadersStore[rr]) {
-          const pr = Lr.shadersRepository + "ShadersInclude/" + rr + ".fx";
-          return void nr.loadFile(pr, (pr => {
-            Lr.includesShadersStore[rr] = pr, ir(sr.join(""), Lr, tr)
-          }))
-        } {
-          let tr = Lr.includesShadersStore[rr];
-          if (br[2]) {
-            const rr = br[3].split(",");
-            for (let Lr = 0; Lr < rr.length; Lr += 2) {
-              const pr = new RegExp(rr[Lr], "g"),
-                sr = rr[Lr + 1];
-              tr = tr.replace(pr, sr)
-            }
-          }
-          if (br[4]) {
-            const rr = br[5];
-            if (-1 !== rr.indexOf("..")) {
-              const pr = rr.split(".."),
-                sr = parseInt(pr[0]);
-              let Kr = parseInt(pr[1]),
-                Cr = tr.slice(0);
-              tr = "", isNaN(Kr) && (Kr = Lr.indexParameters[pr[1]]);
-              for (let rr = sr; rr < Kr; rr++) Lr.supportsUniformBuffers || (Cr = Cr.replace(vr, ((rr, Lr) => Lr + "{X}"))), tr += Cr.replace(wr, rr.toString()) + "\n"
-            } else Lr.supportsUniformBuffers || (tr = tr.replace(vr, ((rr, Lr) => Lr + "{X}"))), tr = tr.replace(wr, rr)
-          }
-          const pr = [];
-          for (const rr of sr) {
-            const Lr = rr.split(br[0]);
-            for (let rr = 0; rr < Lr.length - 1; rr++) pr.push(Lr[rr]), pr.push(tr);
-            pr.push(Lr[Lr.length - 1])
-          }
-          sr = pr, Kr = Kr || tr.indexOf("#include<") >= 0 || tr.indexOf("#include <") >= 0
-        }
-      }
-      xr.length = 0;
-      const Cr = sr.join("");
-      Kr ? ir(Cr.toString(), Lr, tr) : tr(Cr)
-    }
-    const nr = {
-      loadFile: (rr, Lr, tr, pr, sr, Kr) => {
-        throw (0, yr.k)("FileTools")
-      }
-    }
-  },
-  42664: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => sr,
-      f: () => Kr,
-      j: () => br,
-      n: () => Cr,
-      r: () => kr
-    });
-    var pr = tr(42666);
-    const sr = {};
-
-    function Kr(rr, Lr) {
-      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (Lr ? Lr + "\n" : "") + rr
-    }
-
-    function Cr(rr, Lr, tr, Kr, Cr, br, kr) {
-      const Sr = kr || sr.loadFile;
-      if (!Sr) throw (0, pr.k)("FileTools");
-      return Sr(rr, Lr, tr, Kr, Cr, br)
-    }
-
-    function br(rr, Lr, tr, pr) {
-      if (rr) return Lr ? rr.IS_NDC_HALF_ZRANGE = "" : delete rr.IS_NDC_HALF_ZRANGE, tr ? rr.USE_REVERSE_DEPTHBUFFER = "" : delete rr.USE_REVERSE_DEPTHBUFFER, void(pr ? rr.USE_EXACT_SRGB_CONVERSIONS = "" : delete rr.USE_EXACT_SRGB_CONVERSIONS);
-      {
-        let rr = "";
-        return Lr && (rr += "#define IS_NDC_HALF_ZRANGE"), tr && (rr && (rr += "\n"), rr += "#define USE_REVERSE_DEPTHBUFFER"), pr && (rr && (rr += "\n"), rr += "#define USE_EXACT_SRGB_CONVERSIONS"), rr
-      }
-    }
-
-    function kr(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        pr = arguments.length > 3 ? arguments[3] : void 0;
-      switch (rr) {
-        case 3: {
-          const rr = new Int8Array(Lr);
-          return pr && rr.set(new Int8Array(pr)), rr
-        }
-        case 0: {
-          const rr = new Uint8Array(Lr);
-          return pr && rr.set(new Uint8Array(pr)), rr
-        }
-        case 4: {
-          const rr = "number" !== typeof Lr ? new Int16Array(Lr) : new Int16Array(tr ? Lr / 2 : Lr);
-          return pr && rr.set(new Int16Array(pr)), rr
-        }
-        case 5:
-        case 8:
-        case 9:
-        case 10:
-        case 2: {
-          const rr = "number" !== typeof Lr ? new Uint16Array(Lr) : new Uint16Array(tr ? Lr / 2 : Lr);
-          return pr && rr.set(new Uint16Array(pr)), rr
-        }
-        case 6: {
-          const rr = "number" !== typeof Lr ? new Int32Array(Lr) : new Int32Array(tr ? Lr / 4 : Lr);
-          return pr && rr.set(new Int32Array(pr)), rr
-        }
-        case 7:
-        case 11:
-        case 12:
-        case 13:
-        case 14:
-        case 15: {
-          const rr = "number" !== typeof Lr ? new Uint32Array(Lr) : new Uint32Array(tr ? Lr / 4 : Lr);
-          return pr && rr.set(new Uint32Array(pr)), rr
-        }
-        case 1: {
-          const rr = "number" !== typeof Lr ? new Float32Array(Lr) : new Float32Array(tr ? Lr / 4 : Lr);
-          return pr && rr.set(new Float32Array(pr)), rr
-        }
-      }
-      const sr = new Uint8Array(Lr);
-      return pr && sr.set(new Uint8Array(pr)), sr
-    }
-  },
-  42666: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => Sr,
-      e: () => Rr,
-      h: () => kr,
-      k: () => sr
-    });
-    const pr = {};
-
-    function sr(rr) {
-      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !pr[rr]) return pr[rr] = !0, `${rr} needs to be imported before as it contains a side-effect required by your code.`
-    }
-    const Kr = {};
-    let Cr = !1,
-      br = 0;
-
-    function kr(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const pr = function() {
-        if ((tr || Cr) && 0 === br) {
-          const tr = `${rr}.${Lr}`;
-          Kr[tr] || (Kr[tr] = !0, console.warn(`[Babylon.js] ${tr}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
-        }
-      };
-      return pr.__isSideEffectStub = !0, pr
-    }
-
-    function Sr(rr) {
-      return !!rr && !rr.__isSideEffectStub
-    }
-
-    function Rr(rr, Lr) {
+    function RU(UU) {
+      const oU = UU.particles;
       return {
-        get() {},
-        set(rr) {
-          Object.defineProperty(this, Lr, {
-            value: rr,
-            writable: !0,
-            configurable: !0,
-            enumerable: !0
-          })
+        opts: {
+          texture: oU.texture,
+          capacity: oU.capacity,
+          minLifeTime: oU.minLifeTime,
+          maxLifeTime: oU.maxLifeTime,
+          minSize: oU.minSize,
+          maxSize: oU.maxSize,
+          minEmitPower: oU.minEmitPower,
+          maxEmitPower: oU.maxEmitPower,
+          emitRate: oU.emitRate,
+          gravity: qU(oU.gravity),
+          dir1: qU(oU.dir1),
+          dir2: qU(oU.dir2),
+          colorGradients: oU.colorGradients,
+          blendMode: oU.blendMode
         },
-        configurable: !0,
-        enumerable: !0
+        half: [oU.width / 2, oU.height / 2, oU.depth / 2]
       }
     }
-  },
-  42648: (rr, Lr, tr) => {
-    function pr() {
-      return "undefined" !== typeof window
-    }
-
-    function sr() {
-      return "undefined" !== typeof navigator
-    }
-
-    function Kr() {
-      return "undefined" !== typeof document
-    }
-
-    function Cr(rr) {
-      let Lr = "",
-        tr = rr.firstChild;
-      for (; tr;) 3 === tr.nodeType && (Lr += tr.textContent), tr = tr.nextSibling;
-      return Lr
-    }
-    tr.d(Lr, {
-      e: () => Cr,
-      h: () => Kr,
-      j: () => sr,
-      n: () => pr
+    yU.d(oU, {
+      c: () => RU
     })
   },
-  42818: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => pr,
-      i: () => sr,
-      k: () => Kr
+  42159: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => RU,
+      h: () => qU
     });
-    class pr extends Error {}
-    pr._setPrototypeOf = Object.setPrototypeOf || ((rr, Lr) => (rr.__proto__ = Lr, rr));
-    const sr = {
-      MeshInvalidPositionsError: 0,
-      UnsupportedTextureError: 1e3,
-      GLTFLoaderUnexpectedMagicError: 2e3,
-      SceneLoaderError: 3e3,
-      LoadFileError: 4e3,
-      RequestFileError: 4001,
-      ReadFileError: 4002
-    };
-    class Kr extends pr {
-      constructor(rr, Lr, tr) {
-        super(rr), this.errorCode = Lr, this.innerError = tr, this.name = "RuntimeError", pr._setPrototypeOf(this, Kr.prototype)
+    const qU = 130,
+      RU = {
+        hat: {
+          hat_0_0: 141,
+          hat_0_1: 141,
+          hat_0_2: 141,
+          hat_0_3: 141,
+          hat_0_4: 141,
+          hat_0_5: 141,
+          hat_0_6: 141,
+          hat_13_0: 148,
+          hat_13_1: 148,
+          hat_13_2: 148,
+          hat_13_3: 148,
+          hat_13_4: 148,
+          hat_13_5: 148,
+          hat_13_6: 148,
+          hat_14_0: 170,
+          hat_14_1: 170,
+          hat_14_2: 170,
+          hat_14_3: 170,
+          hat_14_4: 170,
+          hat_14_5: 170,
+          hat_14_6: 170,
+          hat_15_0: 137,
+          hat_15_1: 137,
+          hat_15_2: 137,
+          hat_15_3: 137,
+          hat_15_4: 137,
+          hat_15_5: 137,
+          hat_15_6: 137,
+          hat_16_0: 138,
+          hat_16_1: 138,
+          hat_16_2: 138,
+          hat_16_3: 138,
+          hat_16_4: 138,
+          hat_16_5: 138,
+          hat_17_0: 164,
+          hat_17_1: 164,
+          hat_17_2: 164,
+          hat_17_3: 164,
+          hat_17_4: 164,
+          hat_18_0: 131,
+          hat_18_1: 131,
+          hat_18_2: 131,
+          hat_18_3: 131,
+          hat_18_4: 131,
+          hat_18_5: 131,
+          hat_19_0: 150,
+          hat_19_1: 150,
+          hat_19_2: 150,
+          hat_19_3: 150,
+          hat_19_4: 150,
+          hat_1_0: 133,
+          hat_1_1: 133,
+          hat_1_2: 133,
+          hat_1_3: 133,
+          hat_1_4: 133,
+          hat_1_5: 133,
+          hat_1_6: 133,
+          hat_20_0: 132,
+          hat_20_1: 132,
+          hat_20_2: 132,
+          hat_20_3: 132,
+          hat_20_4: 132,
+          hat_20_5: 132,
+          hat_22_0: 139,
+          hat_22_1: 139,
+          hat_22_2: 139,
+          hat_22_3: 139,
+          hat_22_4: 139,
+          hat_22_5: 139,
+          hat_22_6: 139,
+          hat_22_7: 139,
+          hat_23_0: 160,
+          hat_24_0: 136,
+          hat_24_1: 136,
+          hat_24_2: 136,
+          hat_25_0: 136,
+          hat_25_1: 136,
+          hat_25_2: 136,
+          hat_26_0: 147,
+          hat_27_0: 199,
+          hat_27_1: 199,
+          hat_27_2: 199,
+          hat_27_3: 199,
+          hat_27_4: 199,
+          hat_28_0: 161,
+          hat_28_1: 161,
+          hat_28_2: 161,
+          hat_29_0: 161,
+          hat_29_1: 161,
+          hat_29_2: 161,
+          hat_29_3: 161,
+          hat_2_0: 134,
+          hat_2_1: 134,
+          hat_2_2: 134,
+          hat_2_3: 134,
+          hat_2_4: 134,
+          hat_2_5: 134,
+          hat_2_6: 134,
+          hat_30_0: 172,
+          hat_30_1: 172,
+          hat_30_2: 172,
+          hat_31: 142,
+          hat_32: 154,
+          hat_33: 154,
+          hat_34: 153,
+          hat_35: 151,
+          hat_36: 170,
+          hat_37: 151
+        },
+        head: {
+          head_10_0: 139,
+          head_10_1: 139,
+          head_10_2: 139,
+          head_10_3: 139,
+          head_10_4: 139,
+          head_10_5: 139,
+          head_10_6: 139,
+          head_11_0: 156,
+          head_11_1: 156,
+          head_11_2: 156,
+          head_11_3: 156,
+          head_11_4: 156,
+          head_11_5: 156,
+          head_11_6: 156,
+          head_14_0: 141,
+          head_14_1: 141,
+          head_14_2: 141,
+          head_14_3: 141,
+          head_14_4: 141,
+          head_14_5: 141,
+          head_15_0: 137,
+          head_15_1: 137,
+          head_15_2: 137,
+          head_15_3: 137,
+          head_15_4: 137,
+          head_15_5: 137,
+          head_21_0: 131,
+          head_21_1: 131,
+          head_21_2: 131,
+          head_21_3: 131,
+          head_21_4: 131
+        },
+        back: {
+          back_11: 135
+        }
       }
+  },
+  42124: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => DU,
+      c: () => ZU,
+      g: () => MU,
+      j: () => VU
+    });
+    var qU = yU(236);
+    const RU = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      DU = "PetRoot";
+    let VU = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      kU = RU;
+    new Map, new Map;
+
+    function MU(UU) {
+      var oU;
+      return null !== (oU = (0, qU.e)(VU, UU)) && void 0 !== oU ? oU : null
+    }
+
+    function ZU(UU) {
+      var oU;
+      return null !== (oU = (0, qU.e)(kU, UU)) && void 0 !== oU ? oU : null
     }
   },
-  42811: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Fr,
-      g: () => wr,
-      k: () => ur,
-      m: () => Er,
-      q: () => lr,
-      u: () => gr,
-      y: () => cr,
-      B: () => Jr,
-      C: () => fr,
-      F: () => xr
+  42153: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      e: () => ZU,
+      h: () => MU,
+      i: () => TU
     });
-    var pr = tr(42813),
-      sr = tr(42648),
-      Kr = tr(39312);
-    class Cr {}
-    Cr.FilesToLoad = {};
-    var br = tr(42818),
-      kr = tr(42826),
-      Sr = tr(39303),
-      Rr = tr(42664),
-      Nr = tr(42670),
-      yr = tr(41029),
-      qr = tr(42678),
-      Br = tr(42830);
-    const ar = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
-    class er extends br.k {
-      constructor(rr, Lr) {
-        super(rr, br.i.LoadFileError), this.name = "LoadFileError", br.e._setPrototypeOf(this, er.prototype), Lr instanceof pr.e ? this.request = Lr : this.file = Lr
+    var qU = yU(236),
+      RU = yU(3444),
+      DU = yU(42159);
+    const VU = ["hat", "head"];
+    class kU {
+      constructor() {
+        this.pose = {
+          pos: [0, 0, 0],
+          yaw: 0,
+          mode: "flying",
+          seated: !1,
+          clip: void 0
+        }, this.HC = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
       }
-    }
-    class Zr extends br.k {
-      constructor(rr, Lr) {
-        super(rr, br.i.RequestFileError), this.request = Lr, this.name = "RequestFileError", br.e._setPrototypeOf(this, Zr.prototype)
-      }
-    }
-    class vr extends br.k {
-      constructor(rr, Lr) {
-        super(rr, br.i.ReadFileError), this.file = Lr, this.name = "ReadFileError", br.e._setPrototypeOf(this, vr.prototype)
-      }
-    }
-    const wr = {
-        DefaultRetryStrategy: class {
-          static ExponentialBackoff() {
-            let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
-              Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
-            return (tr, pr, sr) => 0 !== pr.status || sr >= rr || -1 !== tr.indexOf("file:") ? -1 : Math.pow(2, sr) * Lr
-          }
-        }.ExponentialBackoff(),
-        BaseUrl: "",
-        CorsBehavior: "anonymous",
-        PreprocessUrl: rr => rr,
-        ScriptBaseUrl: "",
-        ScriptPreprocessUrl: rr => rr,
-        CleanUrl: rr => rr = rr.replace(/#/gm, "%23")
-      },
-      xr = (rr, Lr) => {
-        if ((!rr || 0 !== rr.indexOf("data:")) && wr.CorsBehavior)
-          if ("string" === typeof wr.CorsBehavior || wr.CorsBehavior instanceof String) Lr.crossOrigin = wr.CorsBehavior;
-          else {
-            const tr = wr.CorsBehavior(rr);
-            tr && (Lr.crossOrigin = tr)
-          }
-      },
-      jr = {
-        getRequiredSize: null
-      },
-      gr = function(rr, Lr, tr, sr) {
-        let Kr, br = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-          Rr = arguments.length > 5 ? arguments[5] : void 0,
-          Nr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Sr.c.LastCreatedEngine;
-        if ("undefined" === typeof HTMLImageElement && !Nr?._features.forceBitmapOverHTMLImageElement) return tr("LoadImage is only supported in web or BabylonNative environments."), null;
-        if (Nr?._features.forceBitmapOverHTMLImageElement && "string" !== typeof rr && "undefined" !== typeof Blob) {
-          let pr;
-          if (rr instanceof Blob) pr = rr;
-          else {
-            const Lr = rr instanceof ArrayBuffer ? rr : (0, Br.n)(rr);
-            pr = new Blob([Lr], {
-              type: br
-            })
-          }
-          return Nr.createImageBitmap(pr, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            ...Rr
-          }).then(Lr).catch((Lr => {
-            tr && tr("Error while trying to load image: " + rr, Lr)
-          })), null
+      step(UU) {
+        var oU;
+        const {
+          feet: yU,
+          heading: qU,
+          tuning: RU
+        } = UU, DU = Math.min(Math.max(UU.dt, 0), .1), {
+          pose: VU,
+          HC: kU,
+          target: ZU
+        } = this;
+        if (this.started && DU > 0) {
+          const UU = Math.hypot(yU[0] - this.lastFeet[0], yU[1] - this.lastFeet[1], yU[2] - this.lastFeet[2]);
+          this.speed += (UU / DU - this.speed) * Math.min(DU / .15, 1)
         }
-        let yr = !1;
-        if (rr instanceof ArrayBuffer || ArrayBuffer.isView(rr))
-          if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
-            let Lr;
-            Lr = rr instanceof ArrayBuffer ? rr : (0, Br.n)(rr), Kr = URL.createObjectURL(new Blob([Lr], {
-              type: br
-            })), yr = !0
-          } else Kr = `data:${br};base64,` + (0, kr.i)(rr);
-        else rr instanceof Blob ? (Kr = URL.createObjectURL(rr), yr = !0) : (Kr = wr.CleanUrl(rr), Kr = wr.PreprocessUrl(Kr));
-        const qr = Lr => {
-          if (tr) {
-            const pr = Kr || rr.toString();
-            tr(`Error while trying to load image: ${0===pr.indexOf("http")||pr.length<=128?pr:pr.slice(0,128)+"..."}`, Lr)
-          }
-        };
-        if (Nr?._features.forceBitmapOverHTMLImageElement) return lr(Kr, (pr => {
-          Nr.createImageBitmap(new Blob([pr], {
-            type: br
-          }), {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            ...Rr
-          }).then((rr => {
-            Lr(rr), yr && URL.revokeObjectURL(Kr)
-          })).catch((Lr => {
-            tr && tr("Error while trying to load image: " + rr, Lr)
-          }))
-        }), void 0, sr || void 0, !0, ((rr, Lr) => {
-          qr(Lr)
-        })), null;
-        const ar = new Image;
-        if (jr.getRequiredSize) {
-          const Lr = jr.getRequiredSize(rr);
-          Lr.width && (ar.width = Lr.width), Lr.height && (ar.height = Lr.height)
-        }
-        xr(Kr, ar);
-        const er = [],
-          Zr = () => {
-            for (const rr of er) rr.target.removeEventListener(rr.name, rr.handler);
-            er.length = 0
-          };
-        er.push({
-          target: ar,
-          name: "load",
-          handler: () => {
-            Zr(), Lr(ar), yr && ar.src && URL.revokeObjectURL(ar.src)
-          }
-        }), er.push({
-          target: ar,
-          name: "error",
-          handler: rr => {
-            Zr(), qr(rr), yr && ar.src && URL.revokeObjectURL(ar.src)
-          }
-        }), er.push({
-          target: document,
-          name: "securitypolicyviolation",
-          handler: rr => {
-            if (rr.blockedURI !== ar.src || "jN" === rr.disposition) return;
-            Zr();
-            const Lr = new Error(`CSP violation of policy ${rr.effectiveDirective} ${rr.blockedURI}. Current policy is ${rr.originalPolicy}`);
-            Sr.c.UseFallbackTexture = !1, qr(Lr), yr && ar.src && URL.revokeObjectURL(ar.src), ar.src = ""
-          }
-        }), (() => {
-          for (const rr of er) rr.target.addEventListener(rr.name, rr.handler)
-        })();
-        const vr = "blob:" === Kr.substring(0, 5),
-          gr = "data:" === Kr.substring(0, 5),
-          cr = () => {
-            vr || gr || !pr.e.IsCustomRequestAvailable ? ar.src = Kr : lr(Kr, ((rr, Lr, tr) => {
-              const pr = new Blob([rr], {
-                  type: !br && tr ? tr : br
-                }),
-                sr = URL.createObjectURL(pr);
-              yr = !0, ar.src = sr
-            }), void 0, sr || void 0, !0, ((rr, Lr) => {
-              qr(Lr)
-            }))
-          },
-          fr = () => {
-            sr && sr.loadImage(Kr, ar)
-          };
-        if (!vr && !gr && sr && sr.enableTexturesOffline) sr.open(fr, cr);
+        this.lastFeet[0] = yU[0], this.lastFeet[1] = yU[1], this.lastFeet[2] = yU[2], this.stillS = this.speed > .3 ? 0 : this.stillS + DU;
+        const nU = this.stillS >= .6 ? "perched" : "flying";
+        "flying" === nU && "perched" === VU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += DU, VU.mode = nU;
+        const hU = Math.sin(qU),
+          PU = Math.cos(qU);
+        "perched" === nU ? (TU(ZU, yU, RU.perchOffset, hU, PU), ZU[1] += UU.headTopY - yU[1]) : (TU(ZU, yU, RU.followOffset, hU, PU), ZU[1] += MU(RU, UU.timeS));
+        const {
+          pos: pU
+        } = VU, mU = Math.hypot(ZU[0] - pU[0], ZU[1] - pU[1], ZU[2] - pU[2]);
+        if (!this.started || mU > 8 || "perched" === nU && (this.perchLocked || mU < .05)) this.perchLocked = this.started && "perched" === nU, pU[0] = ZU[0], pU[1] = ZU[1], pU[2] = ZU[2], kU[0] = kU[1] = kU[2] = 0;
         else {
-          if (-1 !== Kr.indexOf("file:")) {
-            const rr = decodeURIComponent(Kr.substring(5).toLowerCase());
-            if (Cr.FilesToLoad[rr] && "undefined" !== typeof URL) {
-              try {
-                let Lr;
-                try {
-                  Lr = URL.createObjectURL(Cr.FilesToLoad[rr])
-                } catch (ur) {
-                  Lr = URL.createObjectURL(Cr.FilesToLoad[rr])
-                }
-                ar.src = Lr, yr = !0
-              } catch (Hr) {
-                ar.src = ""
-              }
-              return ar
-            }
+          const UU = RU.followStiffness;
+          for (let oU = 0; oU < 3; oU++) kU[oU] += (UU * UU * (ZU[oU] - pU[oU]) - 2 * UU * kU[oU]) * DU, pU[oU] += kU[oU] * DU
+        }
+        const CU = qU + RU.yawOffset;
+        var wU;
+        return this.started ? VU.yaw += ((wU = CU - VU.yaw) - 2 * Math.PI * Math.round(wU / (2 * Math.PI))) * Math.min(8 * DU, 1) : VU.yaw = CU, this.started = !0, VU.seated = "perched" === nU && this.perchLocked, VU.clip = null === (oU = RU.clips) || void 0 === oU ? void 0 : oU[this.WU(nU)], VU
+      }
+      reset() {
+        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
+      }
+      WU(UU) {
+        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      }
+    }
+
+    function MU(UU, oU) {
+      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * oU)
+    }
+
+    function ZU(UU, oU) {
+      let yU = DU.h;
+      for (const kU of VU) {
+        const VU = UU[kU];
+        if (void 0 === VU) continue;
+        const MU = (0, qU.e)(DU.d[kU], VU);
+        void 0 !== MU && MU > yU && !nU((0, qU.e)(RU.g[kU], VU), oU) && (yU = MU)
+      }
+      return (yU - DU.h) / 64
+    }
+
+    function nU(UU, oU) {
+      var yU;
+      const qU = null !== (yU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== yU ? yU : [];
+      return qU.length > 0 && qU.every((UU => {
+        var yU, qU;
+        return null !== (yU = null === (qU = UU.hideOnArmourPartsEquip) || void 0 === qU ? void 0 : qU.some(oU)) && void 0 !== yU && yU
+      }))
+    }
+
+    function TU(UU, oU, yU, qU, RU) {
+      const [DU, VU, kU] = yU;
+      UU[0] = oU[0] + DU * RU + kU * qU, UU[1] = oU[1] + VU, UU[2] = oU[2] - DU * qU + kU * RU
+    }
+  },
+  42131: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => DU
+    });
+    var qU = yU(39972),
+      RU = yU(40778);
+
+    function DU(UU, oU) {
+      var yU;
+      UU.blendMode = oU.blendMode, UU.minLifeTime = oU.minLifeTime, UU.maxLifeTime = oU.maxLifeTime, UU.minSize = oU.minSize, UU.maxSize = oU.maxSize, UU.minEmitPower = oU.minEmitPower, UU.maxEmitPower = oU.maxEmitPower;
+      const DU = null !== (yU = oU.gravity) && void 0 !== yU ? yU : [0, 0, 0];
+      UU.gravity = new qU.cp(DU[0], DU[1], DU[2]);
+      for (const qU of oU.colorGradients) UU.addColorGradient(qU.timeFraction, (0, RU.h)(qU.minColor), qU.maxColor ? (0, RU.h)(qU.maxColor) : void 0)
+    }
+  },
+  41731: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => eU,
+      h: () => rU,
+      j: () => sU,
+      n: () => OU,
+      o: () => JU,
+      p: () => FU
+    });
+    var qU = yU(390),
+      RU = yU(41749),
+      DU = yU(4427),
+      VU = yU(4434),
+      kU = yU(41733),
+      MU = yU(41740),
+      ZU = yU(21),
+      nU = yU(116),
+      TU = yU(4594),
+      hU = yU(99),
+      PU = yU(138),
+      pU = yU(38),
+      mU = yU(364),
+      CU = yU(5448),
+      wU = yU(128);
+    const KU = {
+      no_adapter: "start_no_adapter",
+      device: "device_failed"
+    };
+
+    function FU(UU) {
+      var oU;
+      const yU = null !== (oU = nU.currentUrl.getSearchParam(UU)) && void 0 !== oU ? oU : pU.k.getItem(UU);
+      return null === yU || void 0 === yU || "" === yU ? null : "0" !== yU && "false" !== yU && !1 !== yU && 0 !== yU
+    }
+    async function eU(UU, oU) {
+      (0, DU.r)(null);
+      const yU = (0, VU.m)((0, VU.i)(oU.useWebGpu, !0));
+      (0, hU.setWebGpuRequested)("lite" === yU.requested && (0, hU.getWebGpuSupported)());
+      const kU = (0, VU.d)(yU.source);
+      null !== kU && console.info(`Renderer: ${yU.requested} from ${kU}`), null !== yU.fallbackReason && console.warn(`Renderer: ${yU.fallbackReason}`);
+      let nU = yU.fallbackReason;
+      if ("webgl2" !== yU.choice) {
+        const kU = await async function(UU, oU, yU, VU) {
+          const kU = await (0, hU.probeWebGpuAdapter)();
+          if ("usable" !== kU) return (0, hU.setWebGpuFallbackReason)(kU), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (yU && !0 !== pU.k.getItem(qU.kc)) {
+            if (!0 === pU.k.getItem(wU.$)) return (0, hU.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), wU.i;
+            if (!oU.packForcesWebGpu && !0 === pU.k.getItem(wU.R)) return (0, hU.setWebGpuFallbackReason)(wU.d), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), wU.h;
+            if (await (0, mU.p)(), (0, mU.f)()) return (0, hU.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), mU.b
           }
-          cr()
-        }
-        return ar
-      },
-      cr = (rr, Lr, tr, pr, sr) => {
-        const Cr = new FileReader,
-          br = {
-            onCompleteObservable: new Kr.c,
-            abort: () => Cr.abort()
-          };
-        return Cr.onloadend = () => br.onCompleteObservable.notifyObservers(br), sr && (Cr.onerror = () => {
-          sr(new vr(`Unable to read ${rr.name}`, rr))
-        }), Cr.onload = rr => {
-          Lr(rr.target.result)
-        }, tr && (Cr.onprogress = tr), pr ? Cr.readAsArrayBuffer(rr) : Cr.readAsText(rr), br
-      },
-      lr = (rr, Lr, tr, pr, sr, kr, Sr) => {
-        if (rr.name) return cr(rr, Lr, tr, sr, kr ? rr => {
-          kr(void 0, rr)
-        } : void 0);
-        const Rr = rr;
-        if (-1 !== Rr.indexOf("file:")) {
-          let rr = decodeURIComponent(Rr.substring(5).toLowerCase());
-          0 === rr.indexOf("./") && (rr = rr.substring(2));
-          const pr = Cr.FilesToLoad[rr];
-          if (pr) return cr(pr, Lr, tr, sr, kr ? rr => kr(void 0, new er(rr.message, rr.file)) : void 0)
-        }
-        const {
-          match: Nr,
-          type: Br
-        } = Yr(Rr);
-        if (Nr) {
-          const rr = {
-            onCompleteObservable: new Kr.c,
-            abort: () => () => {}
-          };
+          let nU = "load_failed";
           try {
-            const rr = sr ? Fr(Rr) : ir(Rr);
-            Lr(rr, void 0, Br)
-          } catch (br) {
-            kr ? kr(void 0, br) : yr.b.Error(br.message || "Failed to parse the Data URL")
+            const {
+              create: yU
+            } = await (0, DU.k)(VU).load();
+            nU = "start_failed";
+            const qU = ZU.e.antiAliasingOnWebGpuAdapter((0, PU.h)()),
+              RU = (0, MU.f)(UU),
+              kU = (0, MU.c)(RU, {
+                size: UU => (0, TU.j)(RU, UU)
+              });
+            return await yU(UU, {
+              OE: qU,
+              sceneDepth: oU.sceneDepth,
+              sunShadow: oU.sunShadow,
+              bufferSize: kU
+            })
+          } catch (CU) {
+            const UU = (0, RU.c)(CU);
+            (0, hU.setWebGpuFallbackReason)(UU ? KU[UU] : nU);
+            const oU = null === CU || void 0 === CU ? void 0 : CU.fallbackReason;
+            return "string" === typeof oU ? (console.warn(`Lite could not start, falling back to WebGL: ${String(CU)}`), oU) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", CU), "it failed to start (see the console)")
           }
-          return qr.c.SetImmediate((() => {
-            rr.onCompleteObservable.notifyObservers(rr)
-          })), rr
-        }
-        return fr(Rr, ((rr, tr) => {
-          Lr(rr, tr?.responseURL, tr?.getResponseHeader("content-type"))
-        }), tr, pr, sr, kr ? rr => {
-          kr(rr.request, new er(rr.message, rr.request))
-        } : void 0, Sr)
-      },
-      fr = (rr, Lr, tr, Cr, br, kr, Rr) => {
-        null !== Cr && (Cr ?? (Cr = Sr.c.LastCreatedScene?.offlineProvider)), rr = wr.CleanUrl(rr), rr = wr.PreprocessUrl(rr);
-        const Nr = wr.BaseUrl + rr;
-        let qr = !1;
-        const Br = {
-            onCompleteObservable: new Kr.c,
-            abort: () => qr = !0
-          },
-          ar = () => {
-            let rr, Kr = new pr.e,
-              Cr = null;
-            const Sr = () => {
-              Kr && (tr && Kr.removeEventListener("progress", tr), rr && Kr.removeEventListener("readystatechange", rr), Kr.removeEventListener("loadend", ar))
-            };
-            let ar = () => {
-              Sr(), Br.onCompleteObservable.notifyObservers(Br), Br.onCompleteObservable.clear(), tr = void 0, rr = null, ar = null, kr = void 0, Rr = void 0, Lr = void 0
-            };
-            Br.abort = () => {
-              qr = !0, ar && ar(), Kr && Kr.readyState !== (XMLHttpRequest.DONE || 4) && Kr.abort(), null !== Cr && (clearTimeout(Cr), Cr = null), Kr = null
-            };
-            const er = rr => {
-                const Lr = rr.message || "Unknown error";
-                kr && Kr ? kr(new Zr(Lr, Kr)) : yr.b.Error(Lr)
-              },
-              vr = yr => {
-                if (Kr) {
-                  if (Kr.open("GET", Nr), Rr) try {
-                    Rr(Kr)
-                  } catch (Br) {
-                    return void er(Br)
-                  }
-                  br && (Kr.responseType = "arraybuffer"), tr && Kr.addEventListener("progress", tr), ar && Kr.addEventListener("loadend", ar), rr = () => {
-                    if (!qr && Kr && Kr.readyState === (XMLHttpRequest.DONE || 4)) {
-                      if (rr && Kr.removeEventListener("readystatechange", rr), Kr.status >= 200 && Kr.status < 300 || 0 === Kr.status && (!(0, sr.n)() || Hr())) {
-                        const rr = br ? Kr.response : Kr.responseText;
-                        if (null !== rr) {
-                          try {
-                            Lr && Lr(rr, Kr)
-                          } catch (Br) {
-                            er(Br)
-                          }
-                          return
-                        }
-                      }
-                      const tr = wr.DefaultRetryStrategy;
-                      if (tr) {
-                        const rr = tr(Nr, Kr, yr);
-                        if (-1 !== rr) return Sr(), Kr = new pr.e, void(Cr = setTimeout((() => vr(yr + 1)), rr))
-                      }
-                      const Rr = new Zr("Error status: " + Kr.status + " " + Kr.statusText + " - Unable to load " + Nr, Kr);
-                      kr && kr(Rr)
-                    }
-                  }, Kr.addEventListener("readystatechange", rr), Kr.send()
-                }
-              };
-            vr(0)
-          };
-        if (Cr && Cr.enableSceneOffline && !rr.startsWith("blob:")) {
-          const pr = rr => {
-              rr && rr.status > 400 ? kr && kr(rr) : ar()
-            },
-            sr = () => {
-              Cr && Cr.loadFile(wr.BaseUrl + rr, (rr => {
-                !qr && Lr && Lr(rr), Br.onCompleteObservable.notifyObservers(Br)
-              }), tr ? rr => {
-                !qr && tr && tr(rr)
-              } : void 0, pr, br)
-            };
-          Cr.open(sr, pr)
-        } else ar();
-        return Br
-      },
-      ur = rr => {
-        const {
-          match: Lr,
-          type: tr
-        } = Yr(rr);
-        if (Lr) return tr || void 0;
-        const pr = rr.lastIndexOf(".");
-        switch (rr.substring(pr + 1).toLowerCase()) {
-          case "glb":
-            return "model/gltf-binary";
-          case "bin":
-            return "application/octet-stream";
-          case "RP":
-            return "model/gltf+json";
-          case "jpg":
-          case "jpeg":
-            return "image/jpeg";
-          case "png":
-            return "image/png";
-          case "webp":
-            return "image/webp";
-          case "ktx":
-            return "image/ktx";
-          case "ktx2":
-            return "image/ktx2";
-          case "avif":
-            return "image/avif";
-          default:
-            return
-        }
-      },
-      Hr = () => "undefined" !== typeof location && "file:" === location.protocol,
-      Er = rr => ar.test(rr),
-      Yr = rr => {
-        const Lr = ar.exec(rr);
-        if (null === Lr || 0 === Lr.length) return {
-          match: !1,
-          type: ""
+        }(UU, oU, "setting" === yU.source, yU.choice);
+        if ("lite" === yU.choice && pU.k.setItem(wU.H, "string" === typeof kU), "string" !== typeof kU) return ZU.e.followGameGpu((0, PU.h)(), kU.sampleCount > 1), (0, hU.setWebGpuFallbackReason)("none"), (0, VU.q)(yU), (0, DU.r)(kU), {
+          lite: kU
         };
-        return {
-          match: !0,
-          type: Lr[0].replace("data:", "").replace(";base64,", "")
+        nU = (0, VU.b)(yU.choice, [kU]), UU.replaceWith(UU.cloneNode(!1))
+      } else "lite" === yU.requested ? (0, hU.setWebGpuFallbackReason)("load_failed") : "default" === yU.source && oU.webGpuDefaultOffReason ? (0, hU.setWebGpuFallbackReason)(oU.webGpuDefaultOffReason) : (0, hU.setWebGpuFallbackReason)("not_requested");
+      return (0, VU.q)({
+        ...yU,
+        choice: "webgl2",
+        fallbackReason: nU
+      }), ZU.e.followGameGpu(null), {
+        lite: null
+      }
+    }
+
+    function lU() {
+      return Promise.all([yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(325), yU.e(338), yU.e(324), yU.e(318), yU.e(319), yU.e(301), yU.e(0)]).then((() => yU(55991)))
+    }
+    async function sU() {
+      return (await lU()).createSceneParticleSystem
+    }
+    async function rU() {
+      Promise.all([yU.e(315), yU.e(654)]).then((() => yU(56073))).then((UU => {
+        UU.installImageBitmapTextureLoader()
+      })).catch((() => {}));
+      const [UU, oU] = await Promise.all([lU(), Promise.all([yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(325), yU.e(338), yU.e(324), yU.e(318), yU.e(319), yU.e(301), yU.e(0)]).then((() => yU(56077))), Promise.all([yU.e(315), yU.e(316), yU.e(313), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(325), yU.e(338), yU.e(324), yU.e(318), yU.e(319), yU.e(301), yU.e(0)]).then((() => yU(44484)))]);
+      return (0, kU.d)(oU.SkyMaterial), UU.default
+    }
+
+    function aU(UU) {
+      return "lite" === (0, VU.m)((0, VU.i)(UU, !1)).choice && (0, hU.getWebGpuSupported)() && !pU.k.getItem(wU.H)
+    }
+
+    function OU(UU) {
+      aU(UU) || rU().catch((UU => {
+        console.warn("Failed to prefetch noa's Babylon backend.", UU)
+      }))
+    }
+
+    function JU(UU) {
+      (0, CU.f)((() => {
+        aU(UU) ? (0, DU.h)().load().catch((UU => {
+          console.warn("Failed to prefetch the Lite renderer.", UU)
+        })) : OU(UU)
+      }))
+    }
+  },
+  41740: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => kU,
+      f: () => VU
+    });
+    var qU = yU(21),
+      RU = yU(36362),
+      DU = yU(4594);
+
+    function VU(UU) {
+      var oU;
+      return null !== (oU = UU.parentElement) && void 0 !== oU ? oU : UU
+    }
+
+    function kU(UU, oU) {
+      if (UU.clientWidth <= 0 || UU.clientHeight <= 0 || RU.d.isHeld()) return null;
+      const yU = (0, DU.l)(),
+        [VU, kU] = oU.size(yU);
+      return (0, DU.n)(VU, kU, yU, qU.e.get("clientEscMenuOptions").pixelScale)
+    }
+  },
+  41869: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => RU
+    });
+    const qU = 2.2;
+
+    function RU(UU) {
+      let oU = 0;
+      return UU > 5 && (oU = .12 * Math.min(UU - 5, 15), UU > 20 && (oU += .01 * (UU - 20))), 1.4 + oU
+    }
+  },
+  41862: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      f: () => kU,
+      g: () => DU,
+      k: () => PU,
+      n: () => MU,
+      r: () => nU,
+      v: () => ZU,
+      x: () => hU
+    });
+    var qU = yU(39972),
+      RU = yU(40246);
+    const DU = 0,
+      VU = 1,
+      kU = 18;
+
+    function MU(UU) {
+      return !1 !== UU && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    }
+
+    function ZU(UU, oU) {
+      return null !== UU && void 0 !== UU ? UU : oU
+    }
+
+    function nU(UU, oU, yU) {
+      return oU && !yU ? Math.max(1, UU / kU) : 1
+    }
+    const TU = new WeakMap;
+
+    function hU(UU, oU, yU, RU) {
+      const DU = UU.YG.zRU(yU),
+        VU = DU.offset;
+      VU[0] = VU[1] = VU[2] = 0;
+      const kU = UU.YG.zRU(oU);
+      if (RU || !kU || !DU.mesh.isEnabled() || !DU.mesh.isVisible) return 1;
+      const MU = UU.YG.iUU(yU).poU,
+        ZU = UU.camera.moU(),
+        nU = UU.camera.aoU(),
+        hU = ZU[0] - MU[0],
+        PU = ZU[1] - MU[1],
+        pU = ZU[2] - MU[2];
+      if (-(nU[0] * hU + nU[1] * PU + nU[2] * pU) <= 0 || Math.hypot(hU, PU, pU) < .1) return 1;
+      const mU = UU.bT.iW().getFrameId();
+      let CU = TU.get(kU);
+      if (CU || (CU = {
+          frame: -1,
+          minimum: new qU.cp,
+          maximum: new qU.cp,
+          valid: !1
+        }, TU.set(kU, CU)), CU.frame !== mU)
+        if (CU.frame = mU, kU.fDU) CU.valid = UU.bT.K8.getObjectBounds(kU.W8, CU.minimum, CU.maximum);
+        else {
+          CU.minimum.jyU(1 / 0), CU.maximum.jyU(-1 / 0), CU.valid = !1;
+          const UU = [kU.mesh, ...kU.mesh.getChildMeshes(!1)];
+          for (const oU of UU) {
+            if (!("getTotalVertices" in oU) || !oU.isEnabled() || !oU.isVisible || !oU.getTotalVertices()) continue;
+            oU.computeWorldMatrix();
+            const UU = oU.n_().boundingBox;
+            CU.minimum.minimizeInPlace(UU.minimumWorld), CU.maximum.maximizeInPlace(UU.maximumWorld), CU.valid = !0
+          }
+        } if (!CU.valid) return 1;
+      const wU = function(UU, oU, yU, qU, RU) {
+        const DU = oU[0] - UU[0],
+          VU = oU[1] - UU[1],
+          kU = oU[2] - UU[2],
+          MU = Math.hypot(DU, VU, kU),
+          ZU = -(RU[0] * DU + RU[1] * VU + RU[2] * kU);
+        if (MU < .1 || ZU <= 0) return 0;
+        const nU = (Math.abs(RU[0]) * (qU.x - yU.x) + Math.abs(RU[1]) * (qU.y - yU.y) + Math.abs(RU[2]) * (qU.z - yU.z)) / 2,
+          TU = -(RU[0] * ((yU.x + qU.x) / 2 - UU[0]) + RU[1] * ((yU.y + qU.y) / 2 - UU[1]) + RU[2] * ((yU.z + qU.z) / 2 - UU[2]));
+        return Math.max(0, Math.min((TU + nU + .01) / ZU, 2 * nU / ZU, 1 - .1 / ZU))
+      }(MU, ZU, CU.minimum, CU.maximum, UU.camera.aoU());
+      for (let qU = 0; qU < 3; qU++) VU[qU] = (ZU[qU] - MU[qU]) * wU;
+      return 1 - wU
+    }
+
+    function PU(UU, oU) {
+      const {
+        mesh: yU,
+        offset: qU
+      } = UU.YG.zRU(oU), DU = UU.YG.iUU(oU).poU, VU = DU[0] + qU[0], kU = DU[1] + qU[1], MU = DU[2] + qU[2];
+      (0, RU.q)(yU, VU, kU, MU)
+    }
+  },
+  41806: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => hU
+    });
+    var qU = yU(40098),
+      RU = yU(40218),
+      DU = yU(40202),
+      VU = yU(40111),
+      kU = yU(40100);
+
+    function MU(UU) {
+      return `\n\t\t\t\t${(0,kU.C)(UU,"mat2","rotate",[{name:"ang",type:"float"}],`\
+      n\ t\ t\ t\ t\ t$ {
+        (0, kU.F)(UU, "float", "s", "sin(ang)")
+      }\
+      n\ t\ t\ t\ t\ t$ {
+        (0, kU.F)(UU, "float", "c", "cos(ang)")
+      }\
+      n\ t\ t\ t\ t\ treturn $ {
+        (0, kU.p)(UU, "mat2", "c", "s", "-s", "c")
+      };\
+      n\ t\ t\ t\ t`)}\n\t\t\t`
+    }
+
+    function ZU(UU, oU) {
+      let yU = (0, kU.Hb)(UU, "skele" + (oU - 1));
+      for (let RU = oU - 2; RU >= 0; RU--) yU = (0, kU.vb)(UU, `boneIdx == ${RU}`, (0, kU.Hb)(UU, `skele${RU}`), yU);
+      const qU = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,kU.F)(UU,"int","boneIdx",(0,kU.Cb)(UU,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,kU.F)(UU,"vec3","bone",yU)}\n\t\t\t\t${(0,kU.F)(UU,"vec2","pivot",(0,kU.p)(UU,"vec2","0.0",`${(0,kU.Ob)(UU,"position")}.z`))}\n\t\t\t\t${(0,kU.bb)(UU)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${qU}));`:`positionUpdated.yz += ${qU};`}\n\t\t`
+    }
+
+    function nU(UU) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,kU.p)(UU,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    }
+    const TU = {
+        x: 0,
+        y: 0,
+        z: 0,
+        nT(UU, oU) {
+          return this.x = UU[oU], this.y = UU[oU + 1], this.z = UU[oU + 2], this
+        }
+      },
+      hU = {
+        name: "Cape",
+        className: "CapeMaterialPlugin",
+        priority: 200,
+        defines: (UU, oU) => ({
+          ...(0, qU.d)("CAPE"),
+          BLOXD_CAPE_BONES: `${UU}`,
+          BLOXD_CAPE_MAX_Y: (0, RU.gb)(oU)
+        }),
+        getUniforms(UU) {
+          return (0, DU.d)(function(UU) {
+            const oU = [];
+            for (let yU = 0; yU < UU; yU++) oU.push({
+              name: `skele${yU}`,
+              type: "highp vec3"
+            });
+            return oU
+          }(this.skeleLen), "vertex", UU)
+        },
+        bind(UU) {
+          for (let oU = 0; oU < this.skeleLen; oU++) UU.updateVector3(`skele${oU}`, TU.nT(this.skele, 3 * oU))
+        },
+        uniformsVersion() {
+          return this.bonesVersion
+        },
+        getCustomCode(UU, oU) {
+          return "vertex" !== UU ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: MU(oU),
+            CUSTOM_VERTEX_UPDATE_POSITION: ZU(oU, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: nU(oU)
+          }
         }
       };
-
-    function Fr(rr) {
-      return (0, kr.c)(rr.split(",")[1])
-    }
-    const ir = rr => (0, kr.e)(rr.split(",")[1]);
-    let nr;
-    const Dr = (rr, Lr, tr, pr, sr, Kr, Cr, br, kr, Sr) => {
-      nr = {
-        DecodeBase64UrlToBinary: rr,
-        DecodeBase64UrlToString: Lr,
-        DefaultRetryStrategy: tr.DefaultRetryStrategy,
-        BaseUrl: tr.BaseUrl,
-        CorsBehavior: tr.CorsBehavior,
-        PreprocessUrl: tr.PreprocessUrl,
-        IsBase64DataUrl: pr,
-        IsFileURL: sr,
-        LoadFile: Kr,
-        LoadImage: Cr,
-        ReadFile: br,
-        RequestFile: kr,
-        SetCorsBehavior: Sr
-      }, Object.defineProperty(nr, "DefaultRetryStrategy", {
-        get: function() {
-          return tr.DefaultRetryStrategy
-        },
-        set: function(rr) {
-          tr.DefaultRetryStrategy = rr
-        }
-      }), Object.defineProperty(nr, "BaseUrl", {
-        get: function() {
-          return tr.BaseUrl
-        },
-        set: function(rr) {
-          tr.BaseUrl = rr
-        }
-      }), Object.defineProperty(nr, "PreprocessUrl", {
-        get: function() {
-          return tr.PreprocessUrl
-        },
-        set: function(rr) {
-          tr.PreprocessUrl = rr
-        }
-      }), Object.defineProperty(nr, "CorsBehavior", {
-        get: function() {
-          return tr.CorsBehavior
-        },
-        set: function(rr) {
-          tr.CorsBehavior = rr
-        }
-      })
-    };
-    let Tr = !1;
-
-    function Jr() {
-      Tr || (Tr = !0, Dr(Fr, ir, wr, Er, Hr, lr, gr, cr, fr, xr), Rr.c.loadFile = lr, Rr.c.loadImage = gr, Nr.i.loadFile = lr)
-    }
+    (0, VU.m)(hU)
   },
-  42839: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => br,
-      e: () => Kr,
-      i: () => Cr
+  41689: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => nU,
+      h: () => TU
     });
-    let pr = null;
-
-    function sr() {
-      if (pr) return pr;
-      const rr = new ArrayBuffer(4),
-        Lr = new Float32Array(rr),
-        tr = new Uint32Array(rr),
-        sr = new Uint32Array(512),
-        Kr = new Uint32Array(512);
-      for (let pr = 0; pr < 256; ++pr) {
-        const rr = pr - 127;
-        rr < -24 ? (sr[pr] = 0, sr[256 | pr] = 32768, Kr[pr] = 24, Kr[256 | pr] = 24) : rr < -14 ? (sr[pr] = 1024 >> -rr - 14, sr[256 | pr] = 1024 >> -rr - 14 | 32768, Kr[pr] = -rr - 1, Kr[256 | pr] = -rr - 1) : rr <= 15 ? (sr[pr] = rr + 15 << 10, sr[256 | pr] = rr + 15 << 10 | 32768, Kr[pr] = 13, Kr[256 | pr] = 13) : rr < 128 ? (sr[pr] = 31744, sr[256 | pr] = 64512, Kr[pr] = 24, Kr[256 | pr] = 24) : (sr[pr] = 31744, sr[256 | pr] = 64512, Kr[pr] = 13, Kr[256 | pr] = 13)
-      }
-      const Cr = new Uint32Array(2048),
-        br = new Uint32Array(64),
-        kr = new Uint32Array(64);
-      for (let pr = 1; pr < 1024; ++pr) {
-        let rr = pr << 13,
-          Lr = 0;
-        for (; 0 === (8388608 & rr);) rr <<= 1, Lr -= 8388608;
-        rr &= -8388609, Lr += 947912704, Cr[pr] = rr | Lr
-      }
-      for (let pr = 1024; pr < 2048; ++pr) Cr[pr] = 939524096 + (pr - 1024 << 13);
-      for (let pr = 1; pr < 31; ++pr) br[pr] = pr << 23;
-      br[31] = 1199570944, br[32] = 2147483648;
-      for (let pr = 33; pr < 63; ++pr) br[pr] = 2147483648 + (pr - 32 << 23);
-      br[63] = 3347054592;
-      for (let pr = 1; pr < 64; ++pr) 32 !== pr && (kr[pr] = 1024);
-      return pr = {
-        floatView: Lr,
-        uint32View: tr,
-        baseTable: sr,
-        shiftTable: Kr,
-        mantissaTable: Cr,
-        exponentTable: br,
-        offsetTable: kr
-      }, pr
-    }
-    const Kr = 65504;
-
-    function Cr(rr) {
-      const Lr = sr();
-      Lr.floatView[0] = rr;
-      const tr = Lr.uint32View[0],
-        pr = tr >> 23 & 511;
-      return Lr.baseTable[pr] + ((8388607 & tr) >> Lr.shiftTable[pr])
-    }
-
-    function br(rr) {
-      const Lr = sr();
-      return Lr.uint32View[0] = Lr.mantissaTable[Lr.offsetTable[rr >> 10] + (1023 & rr)] + Lr.exponentTable[rr >> 10], Lr.floatView[0]
-    }
-  },
-  42826: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Kr,
-      e: () => sr,
-      i: () => pr
-    });
-    const pr = rr => {
-        const Lr = ArrayBuffer.isView(rr) ? new Uint8Array(rr.buffer, rr.byteOffset, rr.byteLength) : new Uint8Array(rr);
-        return "function" === typeof Lr.toBase64 ? Lr.toBase64() : function(rr) {
-          const Lr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-          let tr, pr, sr, Kr, Cr, br, kr, Sr = "",
-            Rr = 0;
-          for (; Rr < rr.length;) tr = rr[Rr++], pr = Rr < rr.length ? rr[Rr++] : Number.NaN, sr = Rr < rr.length ? rr[Rr++] : Number.NaN, Kr = tr >> 2, Cr = (3 & tr) << 4 | pr >> 4, br = (15 & pr) << 2 | sr >> 6, kr = 63 & sr, isNaN(pr) ? br = kr = 64 : isNaN(sr) && (kr = 64), Sr += Lr.charAt(Kr) + Lr.charAt(Cr) + Lr.charAt(br) + Lr.charAt(kr);
-          return Sr
-        }(Lr)
+    var qU = yU(40098),
+      RU = yU(40202),
+      DU = yU(40100),
+      VU = yU(40111);
+    const kU = "bloxdTextLodBias",
+      MU = [{
+        name: kU,
+        type: "float"
+      }],
+      ZU = "bloxdTextSample",
+      nU = {
+        planes: -.5,
+        boards: -.5
       },
-      sr = rr => atob(rr),
-      Kr = rr => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(rr).buffer : function(rr) {
-        const Lr = sr(rr),
-          tr = Lr.length,
-          pr = new Uint8Array(new ArrayBuffer(tr));
-        for (let sr = 0; sr < tr; sr++) pr[sr] = Lr.charCodeAt(sr);
-        return pr.buffer
-      }(rr)
+      TU = {
+        name: "TextSampler",
+        className: "TextSamplerMaterialPlugin",
+        priority: 60,
+        defines: () => (0, qU.d)("TEXT_SAMPLER"),
+        getUniforms: UU => (0, RU.d)(MU, "fragment", UU),
+        bind(UU) {
+          UU.updateFloat(kU, this.lodBias)
+        },
+        uniformsVersion: () => 0,
+        getCustomCode(UU, oU) {
+          if ("fragment" !== UU) return null;
+          const yU = (0, DU.K)(oU, `vec4 ${ZU}(sampler2D s, vec2 uv, float bias)`, `fn ${ZU}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            qU = (0, DU.K)(oU, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            RU = `${(0,DU.V)(oU,"vDiffuseUV")} + uvOffset`,
+            VU = (0, DU.K)(oU, `${ZU}(diffuseSampler, ${RU}, ${(0,DU.Hb)(oU,kU)})`, `${ZU}(diffuseSampler, diffuseSamplerSampler, ${RU}, ${(0,DU.Hb)(oU,kU)})`);
+          return {
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${yU} {\n\t\t\t\t\t${(0,DU.F)(oU,"vec4","texel",qU)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,DU.p)(oU,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,DU.p)(oU,"vec3","0.0")}, ${(0,DU.p)(oU,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, DU.I)(oU)]: `baseColor = ${VU};`
+          }
+        }
+      };
+    (0, VU.m)(TU)
   },
-  42678: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => sr,
-      f: () => Cr
+  41733: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => ZU,
+      d: () => kU,
+      f: () => MU
     });
-    let pr = [];
-    class sr {
-      static SetImmediate(rr) {
-        0 === pr.length && setTimeout((() => {
-          const rr = pr;
-          pr = [];
-          for (const Lr of rr) Lr()
-        }), 1), pr.push(rr)
+    var qU = yU(40242),
+      RU = yU(40134);
+    const DU = new Set;
+    let VU = null;
+
+    function kU(UU) {
+      VU = UU
+    }
+
+    function MU(UU) {
+      if (!VU) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new VU("sky", UU)
+    }
+
+    function ZU(UU, oU, yU) {
+      if (!(0, qU.d)(UU)) return void UU.material.forceCompilation(UU, oU);
+      const VU = () => {
+        if (UU.FQ()) return void DU.delete(UU);
+        const qU = (0, RU.fb)(UU.material);
+        if (![null === qU || void 0 === qU ? void 0 : qU.diffuseTexture, null === qU || void 0 === qU ? void 0 : qU.opacityTexture, null === qU || void 0 === qU ? void 0 : qU.emissiveTexture, null === qU || void 0 === qU ? void 0 : qU.reflectionTexture].every((UU => !UU || yU.prepareTexture(UU)))) return DU.add(UU), void setTimeout(VU, 16);
+        DU.delete(UU), oU()
+      };
+      VU()
+    }
+  },
+  41855: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => IU,
+      d: () => Uo,
+      h: () => dU,
+      j: () => ho,
+      m: () => Mo,
+      n: () => ko,
+      p: () => SU,
+      r: () => iU,
+      u: () => uU,
+      x: () => Do,
+      y: () => Po
+    });
+    var qU = yU(1440),
+      RU = yU(1510),
+      DU = yU(390),
+      VU = yU(718),
+      kU = yU(2516),
+      MU = yU(1727),
+      ZU = yU(5848),
+      nU = yU(5864),
+      TU = yU(2794),
+      hU = yU(40157),
+      PU = yU(40151),
+      pU = yU(40824),
+      mU = yU(40418),
+      CU = yU(40281),
+      wU = yU(40077),
+      KU = yU(41862),
+      FU = yU(40856),
+      eU = yU(41684),
+      lU = yU(40120),
+      sU = yU(40227),
+      rU = yU(734),
+      aU = yU(1517),
+      OU = yU(2343),
+      JU = yU(5004),
+      GU = yU(5001),
+      YU = yU(2399),
+      QU = yU(21),
+      AU = yU(10575),
+      HU = yU(5828),
+      bU = yU(5853),
+      xU = yU(5857);
+
+    function NU(UU, oU, yU, qU, RU, DU, VU, kU) {
+      for (const MU of [-1, 1])
+        for (const DU of [-1, 1]) zU(UU, oU, yU + kU * MU, qU + kU * DU, RU, VU);
+      zU(UU, oU, yU, qU, RU, DU)
+    }
+
+    function zU(UU, oU, yU, qU, RU, DU) {
+      UU.save(), UU.translate(yU, qU), UU.scale(RU, RU), UU.fillStyle = DU, UU.fill(oU), UU.restore()
+    }
+    var vU = yU(38692),
+      tU = yU(38698);
+    const gU = Object.create(null),
+      LU = Object.create(null),
+      IU = {
+        DEFAULT_FONT_SIZE: 47,
+        DEFAULT_SUBTITLE_FONT_SIZE: 30,
+        HORIZONTAL_PADDING: 30,
+        VERTICAL_PADDING: 22,
+        TEXT_SHADOW_WIDTH: 2,
+        TEXT_PLANE_RATIO: .2 / 64,
+        LINE_SPACING: 8,
+        ICON_PADDING: 6,
+        ANIMATE_IN_DELAY: 40,
+        EFFECT_ICON_SIZE: 70
+      },
+      BU = {
+        text: UU => `bolder ${UU}px 'Jetbrains Mono'`
+      },
+      jU = 41;
+
+    function SU(UU, oU) {
+      return UU.flatMap((UU => {
+        var yU;
+        if ("object" === typeof UU && "chatTag" in UU) return [UU];
+        if (XU(UU)) return [UU];
+        if ((0, DU.Gb)(UU)) return [{
+          str: ""
+        }];
+        if ((0, DU.Db)(UU)) {
+          const yU = (0, AU.d)(UU.action);
+          if (yU) {
+            var VU;
+            const qU = UU.style;
+            return [{
+              icon: (0, AU.f)(yU),
+              style: {
+                fontSize: null !== (VU = null === qU || void 0 === qU ? void 0 : qU.fontSize) && void 0 !== VU ? VU : `${oU}px`,
+                opacity: null === qU || void 0 === qU ? void 0 : qU.opacity
+              }
+            }]
+          }
+          const qU = (0, YU.o)(UU.action, QU.e.get("isTouchScreen")),
+            RU = (0, YU.m)(UU.action);
+          null === qU && null === RU && console.warn(`No key binding found for action: ${UU.action}`), UU = {
+            str: null !== qU && void 0 !== qU ? qU : (0, YU.l)(RU),
+            style: UU.style
+          }
+        }
+        let kU;
+        return kU = "string" !== typeof UU && "str" in UU ? UU : {
+            str: UU
+          }, null !== (yU = kU.style) && void 0 !== yU && yU.fontSize ? kU.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : kU.style ? kU.style.fontSize = `${oU}px` : kU.style = {
+            fontSize: `${oU}px`
+          },
+          function(UU) {
+            if ("object" !== typeof UU.str || !("translationKey" in UU.str)) return [UU];
+            const oU = RU.e.get().getCurrentLanguageCode(),
+              yU = (0, qU.q)(UU.str.params, OU.c.shown),
+              DU = (0, qU.y)(oU, UU.str.translationKey, yU);
+            if (DU.every((UU => "string" === typeof UU))) return [UU];
+            return DU.map((oU => "string" === typeof oU ? {
+              str: oU,
+              style: UU.style
+            } : {
+              icon: oU.icon,
+              style: {
+                fontSize: UU.style.fontSize,
+                opacity: UU.style.opacity
+              }
+            }))
+          }(kU)
+      }))
+    }
+
+    function dU(UU) {
+      const oU = Object.keys(UU).length;
+      return {
+        width: IU.EFFECT_ICON_SIZE * oU,
+        height: oU > 0 ? IU.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function Kr(rr, Lr, tr) {
-      try {
-        if (rr()) return Lr(), !0
-      } catch (pr) {
-        return tr?.(pr), !0
-      }
-      return !1
+    function uU(UU) {
+      return UU && void 0 !== UU.str
     }
-    const Cr = function(rr, Lr, tr) {
-      let pr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
-        sr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
-        Cr = arguments.length > 6 ? arguments[6] : void 0;
-      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && Kr(rr, Lr, tr)) return null;
-      const br = setInterval((() => {
-        Kr(rr, Lr, tr) ? clearInterval(br) : (sr -= pr, sr < 0 && (clearInterval(br), tr?.(new Error("Operation timed out after maximum retries. " + (Cr || "")), !0)))
-      }), pr);
-      return () => clearInterval(br)
+
+    function XU(UU) {
+      return UU && "object" === typeof UU && "icon" in UU && !("mainRGB" in UU)
+    }
+
+    function EU(UU) {
+      return UU && "object" === typeof UU && "mainRGB" in UU
+    }
+
+    function WU(UU) {
+      var oU, yU;
+      const qU = null !== (oU = uU(UU) ? null === (yU = UU.style) || void 0 === yU ? void 0 : yU.fontSize : void 0) && void 0 !== oU ? oU : `${IU.DEFAULT_FONT_SIZE}px`;
+      return BU.text(Number(qU.replace("px", "")))
+    }
+
+    function cU(UU) {
+      var oU;
+      const yU = null !== (oU = Object.hasOwn(tU.c, UU) ? tU.c[UU] : null) && void 0 !== oU ? oU : (0, MU.b)(UU, (0, MU.f)(UU));
+      return yU || console.warn(`Unknown rank icon "${UU}" \u2014 not in the bundled Font Awesome subset.`), yU
+    }
+
+    function iU(UU) {
+      return EU(UU) ? "" : fU(UU)
+    }
+
+    function fU(UU) {
+      if (!uU(UU)) return "";
+      if ("string" === typeof UU.str) return UU.str;
+      if ("translationKey" in UU.str) {
+        const oU = RU.e.get().getCurrentLanguageCode(),
+          yU = (0, qU.q)(UU.str.params, OU.c.shown);
+        return (0, qU.B)(oU, UU.str.translationKey, yU)
+      }
+      return "entityName" in UU.str ? (0, aU.h)(UU.str.entityName, OU.c.shown) : ""
+    }
+
+    function Uo(UU, oU) {
+      if ((0, rU.P)(UU) || 0 === UU.length) return {
+        width: 0,
+        height: 0,
+        sizeCache: []
+      };
+      let yU = 0;
+      for (const VU of UU) {
+        const UU = To(VU);
+        yU = Math.max(yU, UU)
+      }
+      const qU = yU + IU.VERTICAL_PADDING,
+        RU = [];
+      let DU = 0;
+      DU += qo(void 0, UU[0]);
+      for (let VU = 0; VU < UU.length; VU++) {
+        const yU = UU[VU],
+          qU = {
+            x: DU,
+            width: 0
+          };
+        DU += oo(yU, oU), DU += qo(yU, UU[VU + 1]), qU.width = DU - qU.x, RU.push(qU)
+      }
+      return {
+        width: DU,
+        height: qU,
+        sizeCache: RU
+      }
+    }
+
+    function oo(UU, oU) {
+      if (XU(UU)) return To(UU);
+      if (EU(UU)) return UU.icon === VU.h ? kU.b + IU.HORIZONTAL_PADDING : function(UU) {
+        const oU = cU(UU);
+        if (!oU) return jU;
+        const [yU, qU] = oU.icon;
+        return jU * (yU / qU)
+      }(UU.icon) + IU.HORIZONTAL_PADDING;
+      const yU = WU(UU);
+      return function(UU, oU, yU) {
+        return yU.font = oU, yU.measureText(UU).width
+      }(fU(UU), yU, oU)
+    }
+
+    function yo(UU) {
+      return uU(UU) || XU(UU)
+    }
+
+    function qo(UU, oU) {
+      const yU = yo(UU),
+        qU = yo(oU);
+      return void 0 === UU && !qU || !yU && void 0 === oU ? 0 : yU !== qU ? .5 * IU.HORIZONTAL_PADDING : 0
+    }
+    let Ro;
+
+    function Do() {
+      return Ro ??= document.createElement("canvas").getContext("2d"), Ro
+    }
+    const Vo = () => 0;
+
+    function ko(UU, oU, yU, qU, RU) {
+      let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Vo;
+      oU += qo(void 0, UU[0]);
+      for (let VU = 0; VU < UU.length; VU++) {
+        const kU = UU[VU],
+          MU = Mo(kU, oU, yU, qU, RU, void 0, DU);
+        oU += 0 === MU ? 0 : MU + qo(kU, UU[VU + 1])
+      }
+    }
+
+    function Mo(UU, oU, yU, qU, RU, MU) {
+      var PU;
+      let pU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Vo;
+      if (XU(UU)) {
+        const qU = To(UU);
+        return function(UU, oU, yU, qU, RU) {
+          var VU;
+          let kU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Vo;
+          const MU = (0, hU.j)(RU);
+          yU += IU.VERTICAL_PADDING / 2;
+          const PU = kU(),
+            pU = (0, AU.k)(UU.icon),
+            mU = (0, vU.e)(UU.icon);
+          if (mU) {
+            var CU;
+            const RU = null !== (CU = (0, DU._b)(UU.style)) && void 0 !== CU ? CU : "white";
+            return void
+            function(UU, oU, yU, qU, RU, DU, VU) {
+              let {
+                width: kU,
+                height: MU,
+                path: ZU
+              } = oU;
+              const nU = RU / Math.max(kU, MU);
+              NU(UU, new Path2D(ZU), yU + (RU - kU * nU) / 2, qU + (RU - MU * nU) / 2, nU, DU, "black", VU)
+            }(MU, mU, oU, yU, qU, RU, IU.TEXT_SHADOW_WIDTH)
+          }
+          const wU = UU => {
+            if (PU === kU())
+              if (MU.imageSmoothingEnabled = pU, pU && UU.width > UU.height) {
+                const RU = qU * UU.height / UU.width;
+                MU.drawImage(UU, oU, yU + (qU - RU) / 2, qU, RU)
+              } else MU.drawImage(UU, oU, yU, qU, qU)
+          };
+          if (LU[UU.icon]) return void wU(LU[UU.icon]);
+          if (gU[UU.icon]) {
+            const oU = gU[UU.icon];
+            if (oU.complete) return void wU(oU)
+          }
+          const KU = (0, HU.k)(UU.icon, qU);
+          if (KU) return void wU(KU);
+          const FU = function(UU) {
+              const oU = (0, AU.i)(UU);
+              if (null !== oU) return {
+                url: oU,
+                type: "padGlyph"
+              };
+              if (ZU.e.includes(UU)) return {
+                url: GU.d.getTexture(UU, JU.m.ICON).url,
+                type: "ingameIcon"
+              };
+              {
+                var yU;
+                const oU = null === (yU = TU.h.itemsClient[UU]) || void 0 === yU ? void 0 : yU.type;
+                return no.includes(oU) ? (console.error(new Error(`Invalid icon type ${oU} is not supported in nametags`).stack), {
+                  url: "",
+                  type: ""
+                }) : (0, bU.b)(oU) ? {
+                  url: "",
+                  type: oU
+                } : "GrayscaleArmour" === oU || nU.d[UU] ? {
+                  url: (0, xU.g)(UU),
+                  type: oU,
+                  tint: (0, nU.f)(UU)
+                } : {
+                  url: (0, xU.g)(UU),
+                  type: oU
+                }
+              }
+            }(UU.icon),
+            lU = FU.tint;
+          let sU = FU.url;
+          if ((0, bU.b)(null === (VU = TU.h.itemsClient[UU.icon]) || void 0 === VU ? void 0 : VU.type)) {
+            const oU = UU.icon;
+            if (!TU.h.itemsClient[oU].itemTexture) return void(0, HU.h)(oU, qU).then((UU => {
+              wU(UU), (0, eU.i)(RU)
+            }), (() => {}));
+            sU = (0, xU.g)(oU)
+          }
+          if (!sU) return;
+          const rU = new Image;
+          pU && (rU.crossOrigin = "anonymous");
+          if (rU.src = sU, lU) return void(rU.onload = () => {
+            const oU = function(UU, oU) {
+              let [yU, qU, RU] = oU;
+              const DU = document.createElement("canvas");
+              DU.width = UU.naturalWidth, DU.height = UU.naturalHeight;
+              const VU = DU.getContext("2d", {
+                willReadFrequently: !0
+              });
+              return VU.drawImage(UU, 0, 0), VU.globalCompositeOperation = "multiply", VU.fillStyle = `rgb(${yU}, ${qU}, ${RU})`, VU.fillRect(0, 0, DU.width, DU.height), VU.globalCompositeOperation = "destination-in", VU.drawImage(UU, 0, 0), DU
+            }(rU, lU);
+            LU[UU.icon] = oU, wU(oU), (0, eU.i)(RU)
+          });
+          gU[UU.icon] = rU, rU.onload = () => {
+            wU(rU), (0, eU.i)(RU)
+          }
+        }(UU, oU, yU, qU, RU, pU), qU
+      }
+      const mU = (0, hU.j)(RU);
+      if (EU(UU)) {
+        const RU = null !== MU && void 0 !== MU ? MU : oo(UU, mU);
+        return function(UU, oU, yU, qU, RU, DU) {
+          var MU, ZU;
+          if (UU.icon === VU.h) {
+            const UU = DU;
+            return void(0, kU.g)(UU, oU, yU, qU, RU, ((oU, yU, qU, RU, DU, VU) => {
+              NU(UU, oU, yU, qU, RU, DU, VU, IU.TEXT_SHADOW_WIDTH)
+            }))
+          }
+          DU.fillStyle = UU.mainRGB, DU.fillRect(oU, yU, qU, RU);
+          const nU = cU(UU.icon);
+          if (!nU) return;
+          const TU = (null === (MU = UU.nameTag) || void 0 === MU ? void 0 : MU.iconRGB) || "white",
+            hU = (null === (ZU = UU.nameTag) || void 0 === ZU ? void 0 : ZU.iconShadowRGB) || "black",
+            [PU, pU, , , mU] = nU.icon,
+            CU = "string" === typeof mU ? mU : mU.join(" "),
+            wU = jU / pU,
+            KU = oU + (qU - PU * wU) / 2,
+            FU = yU + (RU - jU) / 2,
+            eU = DU;
+          NU(eU, new Path2D(CU), KU, FU, wU, TU, hU, IU.TEXT_SHADOW_WIDTH)
+        }(UU, oU, yU, RU, qU, mU), RU
+      }
+      const CU = fU(UU);
+      if (0 === CU.length) return 0;
+      const wU = WU(UU);
+      mU.font = wU;
+      const KU = null !== MU && void 0 !== MU ? MU : oo(UU, mU),
+        FU = uU(UU) && null !== (PU = (0, DU._b)(UU.style)) && void 0 !== PU ? PU : "white";
+      let lU = yU + qU;
+      return lU -= IU.VERTICAL_PADDING, lU += uU(UU) ? 5 : 0,
+        function(UU, oU, yU, qU, RU, DU, VU) {
+          let kU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : IU.TEXT_SHADOW_WIDTH;
+          for (const MU of [-1, 1])
+            for (const RU of [-1, 1]) Zo(VU, UU, oU + kU * MU, yU + kU * RU, qU, DU);
+          Zo(VU, UU, oU, yU, qU, RU)
+        }(CU, oU, lU, wU, FU, "black", mU), KU
+    }
+
+    function Zo(UU, oU, yU, qU, RU, DU) {
+      UU.font = RU, UU.fillStyle = DU, UU.fillText(oU, yU, qU)
+    }
+    const no = ["Gun"];
+
+    function To(UU) {
+      if (uU(UU) || XU(UU)) {
+        var oU, yU;
+        const qU = null !== (oU = null === (yU = UU.style) || void 0 === yU ? void 0 : yU.fontSize) && void 0 !== oU ? oU : `${IU.DEFAULT_FONT_SIZE}px`;
+        return Number(qU.replace("px", "")) || IU.DEFAULT_FONT_SIZE
+      }
+      return IU.DEFAULT_FONT_SIZE
+    }
+
+    function ho(UU, oU, yU) {
+      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        DU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const VU = UU.bT.iW(),
+        kU = (0, eU.e)(UU, `${yU}Tex`, qU, RU, {
+          mipped: PU.h.nearestLinearMipLinear,
+          unmipped: PU.h.nearestLinearMipNearest
+        }),
+        MU = (0, pU.m)(UU.bT, yU, (0, mU.g)({
+          width: 1,
+          height: 1
+        }));
+      MU.metadata = new UU.bT.nC, MU.metadata[CU.B] = !0, MU.billboardMode = wU.c.BILLBOARDMODE_ALL, MU.renderingGroupId = KU.b;
+      const ZU = UU.YG.add([0, 0, 0], 1, 1, MU, [0, 0, 0]);
+      let nU;
+      UU.YG.B5(ZU, UU.YG.names.rG, {
+        Yp: oU
+      });
+      const {
+        mirror: TU
+      } = (0, lU.b)({
+        name: `${yU}Mat`,
+        kC: VU,
+        sets: {
+          specularColor: [0, 0, 0],
+          ambientColor: [1.3, 1.3, 1.3],
+          emissiveColor: [1, 1, 1],
+          ...(0, eU.g)(kU)
+        },
+        features: oU => {
+          (0, eU.d)(oU, "planes"), nU = (0, sU.e)(oU, UU.bT, DU ? {
+            x: 1,
+            y: 1,
+            z: 1,
+            w: 1
+          } : void 0)
+        },
+        unrendered: !0,
+        freeze: !0
+      });
+      return MU.material = TU, DU ? UU.YG.zRU(ZU).HnU = !1 : (0, FU.e)(MU), MU.fW.add((() => {
+        TU.dispose(!1, !0)
+      })), {
+        planeEId: ZU,
+        plane: MU,
+        texture: kU,
+        lightState: nU
+      }
+    }
+
+    function Po(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const RU = (0, KU.n)(oU, yU, qU);
+      return UU.renderingGroupId = RU ? KU.b : KU.g, RU
     }
   },
-  42813: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => pr
+  41684: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => ZU,
+      e: () => VU,
+      g: () => MU,
+      i: () => kU
     });
-    class pr {
-      constructor() {
-        this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
-      }
-      static get IsCustomRequestAvailable() {
-        return Object.keys(pr.CustomRequestHeaders).length > 0 || pr.CustomRequestModifiers.length > 0
-      }
-      static _CleanUrl(rr) {
-        return rr = (rr = rr.replace("file:http:", "http:")).replace("file:https:", "https:")
-      }
-      static _ShouldSkipRequestModifications(rr) {
-        return pr.SkipRequestModificationForBabylonCDN && (rr.includes("preview.babylonjs.com") || rr.includes("cdn.babylonjs.com"))
-      }
-      static _CollectCustomizations(rr) {
-        const Lr = {
-          ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
-        };
-        if (pr._ShouldSkipRequestModifications(rr)) return {
-          url: rr,
-          headers: Lr
-        };
-        for (const sr in pr.CustomRequestHeaders) {
-          const rr = pr.CustomRequestHeaders[sr];
-          rr && (Lr[sr] = rr)
-        }
-        const tr = {
-          setRequestHeader: (rr, tr) => {
-            Lr[rr] = tr
-          }
-        };
-        for (const sr of pr.CustomRequestModifiers) {
-          if (pr._ShouldSkipRequestModifications(rr)) break;
-          const Lr = sr(tr, rr);
-          "string" === typeof Lr && (rr = Lr)
-        }
-        return {
-          url: rr,
-          headers: Lr
-        }
-      }
-      static async FetchAsync(rr) {
-        let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const tr = Lr.method ?? "GET";
-        if ("undefined" !== typeof fetch) {
-          const {
-            url: sr,
-            headers: Kr
-          } = pr._CollectCustomizations(pr._CleanUrl(rr), Lr.headers ?? {});
-          return await fetch(sr, {
-            method: tr,
-            headers: Kr,
-            body: Lr.body ?? void 0
-          })
-        }
-        return await new Promise(((sr, Kr) => {
-          const Cr = new pr;
-          Cr.responseType = "arraybuffer", Cr.addEventListener("readystatechange", (() => {
-            if (4 === Cr.readyState)
-              if (Cr.status >= 200 && Cr.status < 300) {
-                const rr = "undefined" !== typeof Headers ? new Headers : void 0,
-                  Lr = Cr.getResponseHeader("Content-Type");
-                Lr && rr && rr.set("Content-Type", Lr), "undefined" !== typeof Response ? sr(new Response(Cr.response, {
-                  status: Cr.status,
-                  statusText: Cr.statusText,
-                  headers: rr
-                })) : sr({
-                  ok: !0,
-                  status: Cr.status,
-                  statusText: Cr.statusText,
-                  headers: {
-                    get: rr => Cr.getResponseHeader(rr)
-                  },
-                  arrayBuffer: async () => await Promise.resolve(Cr.response)
-                })
-              } else Kr(new Error(`HTTP ${Cr.status} loading '${Cr.requestURL}': ${Cr.statusText}`))
-          })), Cr.open(tr, rr, Lr.headers), Cr.send(Lr.body ?? null)
-        }))
-      }
-      get requestURL() {
-        return this._requestURL
-      }
-      get onprogress() {
-        return this._xhr.onprogress
-      }
-      set onprogress(rr) {
-        this._xhr.onprogress = rr
-      }
-      get readyState() {
-        return this._xhr.readyState
-      }
-      get status() {
-        return this._xhr.status
-      }
-      get statusText() {
-        return this._xhr.statusText
-      }
-      get response() {
-        return this._xhr.response
-      }
-      get responseURL() {
-        return this._xhr.responseURL
-      }
-      get responseText() {
-        return this._xhr.responseText
-      }
-      get responseType() {
-        return this._xhr.responseType
-      }
-      set responseType(rr) {
-        this._xhr.responseType = rr
-      }
-      get timeout() {
-        return this._xhr.timeout
-      }
-      set timeout(rr) {
-        this._xhr.timeout = rr
-      }
-      addEventListener(rr, Lr, tr) {
-        this._xhr.addEventListener(rr, Lr, tr)
-      }
-      removeEventListener(rr, Lr, tr) {
-        this._xhr.removeEventListener(rr, Lr, tr)
-      }
-      abort() {
-        this._xhr.abort()
-      }
-      send(rr) {
-        this._xhr.send(rr)
-      }
-      open(rr, Lr, tr) {
-        const {
-          url: sr,
-          headers: Kr
-        } = pr._CollectCustomizations(Lr, tr);
-        this._requestURL = pr._CleanUrl(sr), this._xhr.open(rr, this._requestURL, !0);
-        for (const pr in Kr) this._xhr.setRequestHeader(pr, Kr[pr])
-      }
-      setRequestHeader(rr, Lr) {
-        this._xhr.setRequestHeader(rr, Lr)
-      }
-      getResponseHeader(rr) {
-        return this._xhr.getResponseHeader(rr)
+    var qU = yU(40157),
+      RU = yU(40134),
+      DU = yU(41689);
+
+    function VU(UU, oU, yU, RU, DU) {
+      const VU = function(UU) {
+          return !UU.bT.engine.needPOTTextures
+        }(UU),
+        kU = VU ? DU.mipped : DU.unmipped;
+      return (0, qU.k)(UU.bT.iW(), oU, {
+        width: yU,
+        height: RU,
+        mipmaps: VU,
+        samplingMode: kU,
+        hasAlpha: !0
+      })
+    }
+
+    function kU(UU) {
+      (0, qU.U)(UU, !0, !UU.sampler.noMipmap)
+    }
+
+    function MU(UU) {
+      return {
+        diffuseTexture: UU,
+        useAlphaFromDiffuseTexture: !0,
+        transparencyMode: RU.m.alphaTestAndBlend,
+        alphaCutOff: .05,
+        alphaMode: RU.b.premultiplied,
+        forceDepthWrite: !0
       }
     }
-    pr.CustomRequestHeaders = {}, pr.CustomRequestModifiers = new Array, pr.SkipRequestModificationForBabylonCDN = !0
+
+    function ZU(UU, oU) {
+      UU.diffuseTexture.sampler.noMipmap || (0, RU.o)(UU, DU.h, {
+        lodBias: DU.e[oU]
+      })
+    }
+  },
+  41749: (UU, oU, yU) => {
+    function qU(UU, oU) {
+      return "object" === typeof UU && null !== UU ? Object.assign(UU, {
+        startStep: oU
+      }) : UU
+    }
+
+    function RU(UU) {
+      return "object" === typeof UU && null !== UU && "startStep" in UU ? UU.startStep : null
+    }
+    yU.d(oU, {
+      c: () => RU,
+      e: () => qU
+    })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,186 +1,277 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  7981: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => Cr,
-      f: () => br
+  8192: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      BloxdDiscordActivitySdk: () => FU
     });
-    var pr = tr(107);
-    const sr = "AW-16469618203",
-      Kr = !(0, pr.isMobileApp)();
-
-    function Cr() {
-      Kr && window.gtag("config", sr)
-    }
-
-    function br() {
-      Kr && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${sr}/ipUBCJKWoJUZEJvcqa09`
-      }) : console.error("window.gtag not defined"))
-    }
-  },
-  7974: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      BloxdFirebaseSdk: () => qr
-    });
-    var pr = tr(1303),
-      sr = tr(4314),
-      Kr = tr(7981),
-      Cr = tr(120),
-      br = tr(107),
-      kr = tr(1928),
-      Sr = tr(2398);
-    const Rr = {
-      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-      authDomain: "bloxd-ee1aa.firebaseapp.com",
-      projectId: "bloxd-ee1aa",
-      storageBucket: "bloxd-ee1aa.appspot.com",
-      messagingSenderId: "758847442742",
-      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
-    };
-    var Nr = tr(2039),
-      yr = tr(1968);
-    class qr {
-      constructor() {}
+    var qU = yU(8200),
+      RU = yU(1479),
+      DU = yU(1440),
+      VU = yU(734),
+      kU = yU(1510),
+      MU = yU(2105),
+      ZU = yU(1667),
+      nU = yU(996),
+      TU = yU(21),
+      hU = yU(1456),
+      PU = yU(3667),
+      pU = function(UU) {
+        return UU.APPLICATION_COMMANDS = "applications.commands", UU.IDENTIFY = "identify", UU.EMAIL = "email", UU.GUILDS = "guilds", UU.READ_DM_CHANNELS = "dm_channels.read", UU.WRITE_ACTIVITIES = "rpc.activities.write", UU
+      }(pU || {}),
+      mU = function(UU) {
+        return UU[UU.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", UU[UU.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", UU[UU.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", UU[UU.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", UU[UU.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", UU[UU.RATELIMITED = 4002] = "RATELIMITED", UU[UU.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", UU[UU.INVALID_VERSION = 4004] = "INVALID_VERSION", UU[UU.INVALID_ENCODING = 4005] = "INVALID_ENCODING", UU
+      }(mU || {}),
+      CU = function(UU) {
+        return UU[UU.PLAYING = 0] = "PLAYING", UU[UU.STREAMING = 1] = "STREAMING", UU[UU.LISTENING = 2] = "LISTENING", UU[UU.WATCHING = 3] = "WATCHING", UU[UU.CUSTOM = 4] = "CUSTOM", UU[UU.COMPETING = 5] = "COMPETING", UU
+      }(CU || {});
+    const wU = {
+        Minigames: "Playing",
+        Puzzle: "Solving",
+        Escape: "Escaping",
+        Parkour: "Parkouring",
+        "Cool Parkour": "Parkouring",
+        "Two Player Parkour": "Parkouring",
+        "Clutch Parkour": "Parkouring",
+        "Challenging Parkour": "Parkouring",
+        "Progressive Parkour": "Parkouring",
+        "Themed Parkour": "Parkouring",
+        Obby: "Parkouring",
+        Tower: "Climbing",
+        Roleplay: "Roleplaying",
+        Arena: "Battling",
+        Duels: "Duelling",
+        Shooting: "Shooting",
+        Survival: "Surviving",
+        Simulator: "Grinding",
+        Tycoon: "Building",
+        Clicker: "Clicking",
+        PvE: "Battling",
+        Building: "Building",
+        Horror: "Surviving",
+        "Lucky Block": "Battling",
+        Racing: "Racing",
+        Driving: "Driving",
+        "Cool Build": "Building",
+        Holiday: "Celebrating",
+        Adventure: "Adventuring",
+        Other: "Being mischievous"
+      },
+      KU = {
+        goalRush: "Playing",
+        heroesvbrainrots: "Battling",
+        hideseek: "Playing",
+        bingo: "Playing"
+      };
+    class FU {
+      constructor(UU) {
+        this.discordSdk = UU, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
+      }
       static async setup() {
+        console.log("Setting up Discord SDK with client id", hU.b.discordClientID);
+        const UU = new qU.b(hU.b.discordClientID);
+        let oU = !1;
+        setTimeout((() => {
+          oU || (console.warn("Discord SDK took too long to initialize"), (0, MU.reloadBloxd)())
+        }), 15e3), await UU.ready(), oU = !0;
         try {
-          return await qr.setupInternal()
-        } catch (rr) {
-          return console.error("Failed to setup Firebase SDK:", rr), null
+          const {
+            enabled: oU
+          } = await UU.commands.encourageHardwareAcceleration();
+          oU || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (RU) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", RU)
+        }
+        const yU = new FU(UU);
+        return yU.isMobilePlatform() && (yU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          yU.applyDiscordSafeAreaNotch()
+        }))), yU
+      }
+      async updateActivityDescription(UU) {
+        const oU = ++this.activityUpdateId;
+        let yU, qU;
+        switch (UU) {
+          case "homePage":
+            yU = "Chilling in the Main Menu";
+            break;
+          case "inGame": {
+            const UU = await this.getInGameDescriptions();
+            yU = UU.primary, qU = UU.secondary;
+            break
+          }
+        }
+        oU === this.activityUpdateId && await this.discordSdk.commands.setActivity({
+          activity: {
+            type: CU.PLAYING,
+            details: yU,
+            state: qU,
+            assets: {
+              large_image: "icon",
+              large_text: yU
+            },
+            timestamps: {
+              start: this.startTime
+            }
+          }
+        }).catch((UU => {
+          console.error(`Failed to update Discord activity rich presence with description="${yU}":`, UU)
+        }))
+      }
+      async getInGameDescriptions() {
+        const UU = (0, ZU.d)(),
+          {
+            verb: oU,
+            title: yU
+          } = await this.getGameVerbAndTitle(UU.requestedGameNameWithVariation);
+        if ((0, ZU.g)(UU)) return {
+          primary: `${oU} in a Discord World`
+        };
+        const qU = `${oU} in ${yU}`;
+        return (0, VU.P)(UU.lobbyName) ? {
+          primary: qU
+        } : {
+          primary: qU,
+          secondary: `Lobby ${UU.lobbyName}`
         }
       }
-      static async setupInternal() {
-        const rr = await Promise.all([tr.e(317), tr.e(316)]).then((() => tr(43279))),
-          Lr = await Promise.all([tr.e(317), tr.e(318)]).then((() => tr(43300))),
-          Br = await Promise.all([tr.e(317), tr.e(319)]).then((() => tr(43306))),
-          ar = rr.initializeApp({
-            ...Rr,
-            measurementId: sr.bloxdGa4MeasurementId
-          });
-        (0, sr.setUpGtag)(), window.gtag("config", sr.bloxdGa4MeasurementId), (0, sr.markBloxdGa4Configured)(), (0, Kr.e)();
-        const er = Lr.getAnalytics(ar),
-          Zr = {
-            portal: Cr.currentUrl.getSearchParam("portal") || "root",
-            loggedIn: !1
-          };
-        Lr.setUserProperties(er, Zr);
-        const vr = Br.initializeAuth(ar, {
-          persistence: [Br.indexedDBLocalPersistence, Br.browserLocalPersistence, Br.browserSessionPersistence],
-          popupRedirectResolver: (0, br.isMobileApp)() ? void 0 : Br.browserPopupRedirectResolver
-        });
-        Br.useDeviceLanguage(vr);
-        const wr = new Br.GoogleAuthProvider;
-        wr.setCustomParameters({
-          prompt: "select_account"
-        });
-        const xr = new Br.OAuthProvider(pr.g[pr.b.APPLE]),
-          jr = new Br.OAuthProvider(pr.g[pr.b.MICROSOFT]);
-        jr.setCustomParameters({
-          prompt: "select_account",
-          tenant: "consumers"
-        });
-        const gr = {
-          [pr.b.GOOGLE]: wr,
-          [pr.b.APPLE]: xr,
-          [pr.b.MICROSOFT]: jr
+      async getGameVerbAndTitle(UU) {
+        var oU;
+        const yU = "Playing";
+        if ((0, VU.P)(UU)) return {
+          verb: yU,
+          title: "Bloxd"
         };
-        window.gtag("set", {
-          cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((rr => {
-          const Lr = Br.onIdTokenChanged(vr, (tr => {
-            Lr(), rr()
-          }))
-        }));
-        class cr extends qr {
-          setUserProperties(rr) {
-            Lr.setUserProperties(er, rr)
-          }
-          onIdTokenChanged(rr) {
-            Br.onIdTokenChanged(vr, rr)
-          }
-          canSignIn() {
-            return !0
-          }
-          async signInWithPopup(rr) {
-            var Lr;
-            const tr = await Br.signInWithPopup(vr, gr[rr]);
-            return null !== (Lr = null === tr || void 0 === tr ? void 0 : tr.user) && void 0 !== Lr ? Lr : null
-          }
-          async getCurrentUser(rr) {
-            const Lr = vr.currentUser;
-            if (!Lr) return null;
-            const {
-              signInProvider: tr
-            } = await Lr.getIdTokenResult(!1);
-            return tr === pr.g[rr] ? Lr : null
-          }
-          async signOut(rr) {
-            null !== await this.getCurrentUser(rr) && await Br.signOut(vr)
-          }
+        const qU = (0, nU.j)(UU);
+        var RU;
+        if (null !== qU) return {
+          verb: null !== (RU = KU[UU]) && void 0 !== RU ? RU : wU[qU.type],
+          title: await (0, DU.F)(kU.d.ENGLISH, qU.title)
+        };
+        const MU = await (0, PU.e)(UU);
+        return {
+          verb: null !== (oU = MU && wU[MU.gameCategory]) && void 0 !== oU ? oU : yU,
+          title: (null === MU || void 0 === MU ? void 0 : MU.name) || "a Custom World"
         }
-        async function lr(rr, Lr) {
-          const tr = await kr.b.request(`${rr}.${Lr}`, {});
-          if (null === tr) return null;
-          const pr = "google" === rr ? Br.GoogleAuthProvider.credential(tr.idToken) : xr.credential({
-            idToken: tr.idToken
+      }
+      getCurrentChannelType() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.getCurrentChannelAndGuild();
+        return null !== oU ? RU.e.GUILD : null !== UU ? RU.e.DM : null
+      }
+      getRequiredScopeForCurrentChannel() {
+        const UU = this.getCurrentChannelType(),
+          oU = [pU.APPLICATION_COMMANDS, pU.IDENTIFY, pU.EMAIL, pU.GUILDS, pU.WRITE_ACTIVITIES];
+        switch (UU) {
+          case RU.e.DM:
+          case RU.e.GUILD:
+            return [...oU];
+          default:
+            throw new Error(`Unknown Discord channel type: ${UU}`)
+        }
+      }
+      getCurrentChannelAndGuild() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.discordSdk;
+        return {
+          channelId: null !== UU && void 0 !== UU ? UU : null,
+          guildId: null !== oU && void 0 !== oU ? oU : null
+        }
+      }
+      getInstanceId() {
+        return this.discordSdk.instanceId
+      }
+      async askDiscordUserForAuthorization() {
+        const UU = this.getRequiredScopeForCurrentChannel(),
+          {
+            code: oU
+          } = await this.discordSdk.commands.authorize({
+            client_id: hU.b.discordClientID,
+            response_type: "code",
+            state: "",
+            prompt: "none",
+            scope: UU
           });
-          return (await Br.signInWithCredential(vr, pr)).user
+        return oU
+      }
+      getCachedAccessToken() {
+        return this.cachedAccessToken
+      }
+      setCachedAccessToken(UU) {
+        this.cachedAccessToken = UU
+      }
+      registerGuild(UU, oU) {
+        this.guildNameCache[UU] = oU
+      }
+      async authenticate(UU) {
+        return this.discordSdk.commands.authenticate({
+          access_token: UU
+        }).then((UU => null !== UU))
+      }
+      async getUserLocale() {
+        try {
+          const {
+            locale: UU
+          } = await this.discordSdk.commands.userSettingsGetLocale();
+          return UU
+        } catch (UU) {
+          return console.error("Failed to get user locale from Discord:", UU.stack), null
         }
-        class fr extends qr {
-          setUserProperties(rr) {
-            Lr.setUserProperties(er, rr)
+      }
+      async getChannelName(UU) {
+        return this.discordSdk.commands.getChannel({
+          channel_id: UU
+        }).then((UU => UU.name)).catch((UU => "Your Current Discord Chat"))
+      }
+      async getDiscordContextFromChannelId(UU) {
+        const oU = await this.getChannelName(UU);
+        return RU.g.from({
+          type: RU.e.DM,
+          channelId: UU,
+          channelName: oU
+        })
+      }
+      getDiscordContextFromGuildId(UU) {
+        const oU = this.guildNameCache[UU];
+        return (0, VU.P)(oU) ? null : RU.f.from({
+          type: RU.e.GUILD,
+          guildId: UU,
+          guildName: oU
+        })
+      }
+      async getCurrentDiscordContext() {
+        const {
+          channelId: UU,
+          guildId: oU
+        } = this.getCurrentChannelAndGuild();
+        return null !== oU ? this.getDiscordContextFromGuildId(oU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
+      }
+      exit(UU) {
+        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(mU.CLOSE_NORMAL, UU)
+      }
+      isMobilePlatform() {
+        return this.discordSdk.platform === qU.f.MOBILE
+      }
+      applyDiscordSafeAreaNotch() {
+        const UU = getComputedStyle(document.documentElement),
+          oU = (oU, yU) => {
+            const qU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${oU}`));
+            return isNaN(qU) || 0 === yU ? 0 : qU / yU * 100
+          };
+        TU.e.set({
+          notchSize: {
+            top: oU("top", window.innerHeight),
+            right: Math.max(oU("right", window.innerWidth), 7),
+            bottom: 0,
+            left: oU("left", window.innerWidth)
           }
-          onIdTokenChanged(rr) {
-            Br.onIdTokenChanged(vr, rr)
-          }
-          canSignIn(rr) {
-            return null !== (0, Sr.d)(rr)
-          }
-          async signInWithPopup(rr) {
-            const Lr = (0, Sr.d)(rr);
-            if (null === Lr) return console.warn(`The app can't sign in with ${rr}; check canSignIn first`), null;
-            try {
-              return await lr(Lr, "signIn")
-            } catch (tr) {
-              if (tr instanceof yr.b && "timeout" === tr.code) return null;
-              throw (0, Nr.reportClientError)("login_failed", tr, `app_${Lr}`), tr
-            }
-          }
-          async getCurrentUser(rr) {
-            const Lr = vr.currentUser;
-            if (Lr) {
-              const {
-                signInProvider: tr
-              } = await Lr.getIdTokenResult(!1);
-              if (tr === pr.g[rr]) return Lr
-            }
-            const tr = (0, Sr.d)(rr);
-            if (null === tr) return null;
-            try {
-              return await lr(tr, "getCurrentUser")
-            } catch (sr) {
-              return console.error(`Failed to get the current ${rr} user from the app:`, sr), null
-            }
-          }
-          async signOut(rr) {
-            const Lr = (0, Sr.d)(rr);
-            null !== Lr && kr.b.request(`${Lr}.signOut`, {}).catch((Lr => {
-              console.error(`Failed to sign out of ${rr} in the app:`, Lr)
-            }));
-            const tr = vr.currentUser;
-            if (tr) {
-              const {
-                signInProvider: Lr
-              } = await tr.getIdTokenResult(!1);
-              Lr === pr.g[rr] && await Br.signOut(vr)
-            }
-          }
-        }
-        return (0, br.isMobileApp)() ? (await kr.b.ready, new fr) : new cr
+        })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

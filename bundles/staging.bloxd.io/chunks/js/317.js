@@ -1,1237 +1,1294 @@
-/*! For license information please see 31brog.317.b8f7e2b9.chunk.js.LICENSE.txt */
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  43289: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      C: () => ur,
-      G: () => Fr,
-      J: () => Nr,
-      K: () => Rr,
-      L: () => yr,
-      N: () => Or,
-      P: () => Br,
-      S: () => er,
-      W: () => fr,
-      _: () => vr,
-      ab: () => wr,
-      d: () => qr,
-      eb: () => ar,
-      h: () => cr,
-      ib: () => Zr,
-      j: () => gr,
-      kb: () => Yr,
-      m: () => jr,
-      mb: () => Er,
-      n: () => br,
-      pb: () => xr,
-      r: () => Cr,
-      v: () => or,
-      y: () => ir
+  43807: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
     });
-    const pr = function(rr) {
-        const Lr = [];
-        let tr = 0;
-        for (let pr = 0; pr < rr.length; pr++) {
-          let sr = rr.charCodeAt(pr);
-          sr < 128 ? Lr[tr++] = sr : sr < 2048 ? (Lr[tr++] = sr >> 6 | 192, Lr[tr++] = 63 & sr | 128) : 55296 === (64512 & sr) && pr + 1 < rr.length && 56320 === (64512 & rr.charCodeAt(pr + 1)) ? (sr = 65536 + ((1023 & sr) << 10) + (1023 & rr.charCodeAt(++pr)), Lr[tr++] = sr >> 18 | 240, Lr[tr++] = sr >> 12 & 63 | 128, Lr[tr++] = sr >> 6 & 63 | 128, Lr[tr++] = 63 & sr | 128) : (Lr[tr++] = sr >> 12 | 224, Lr[tr++] = sr >> 6 & 63 | 128, Lr[tr++] = 63 & sr | 128)
-        }
-        return Lr
-      },
-      sr = {
-        byteToCharMap_: null,
-        charToByteMap_: null,
-        byteToCharMapWebSafe_: null,
-        charToByteMapWebSafe_: null,
-        ENCODED_VALS_BASE: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
-        get ENCODED_VALS() {
-          return this.ENCODED_VALS_BASE + "+/="
-        },
-        get ENCODED_VALS_WEBSAFE() {
-          return this.ENCODED_VALS_BASE + "-_."
-        },
-        HAS_NATIVE_SUPPORT: "function" === typeof atob,
-        encodeByteArray(rr, Lr) {
-          if (!Array.isArray(rr)) throw Error("encodeByteArray takes an array as a parameter");
-          this.init_();
-          const tr = Lr ? this.byteToCharMapWebSafe_ : this.byteToCharMap_,
-            pr = [];
-          for (let sr = 0; sr < rr.length; sr += 3) {
-            const Lr = rr[sr],
-              Kr = sr + 1 < rr.length,
-              Cr = Kr ? rr[sr + 1] : 0,
-              br = sr + 2 < rr.length,
-              kr = br ? rr[sr + 2] : 0,
-              Sr = Lr >> 2,
-              Rr = (3 & Lr) << 4 | Cr >> 4;
-            let Nr = (15 & Cr) << 2 | kr >> 6,
-              yr = 63 & kr;
-            br || (yr = 64, Kr || (Nr = 64)), pr.push(tr[Sr], tr[Rr], tr[Nr], tr[yr])
-          }
-          return pr.join("")
-        },
-        encodeString(rr, Lr) {
-          return this.HAS_NATIVE_SUPPORT && !Lr ? btoa(rr) : this.encodeByteArray(pr(rr), Lr)
-        },
-        decodeString(rr, Lr) {
-          return this.HAS_NATIVE_SUPPORT && !Lr ? atob(rr) : function(rr) {
-            const Lr = [];
-            let tr = 0,
-              pr = 0;
-            for (; tr < rr.length;) {
-              const sr = rr[tr++];
-              if (sr < 128) Lr[pr++] = String.fromCharCode(sr);
-              else if (sr > 191 && sr < 224) {
-                const Kr = rr[tr++];
-                Lr[pr++] = String.fromCharCode((31 & sr) << 6 | 63 & Kr)
-              } else if (sr > 239 && sr < 365) {
-                const Kr = ((7 & sr) << 18 | (63 & rr[tr++]) << 12 | (63 & rr[tr++]) << 6 | 63 & rr[tr++]) - 65536;
-                Lr[pr++] = String.fromCharCode(55296 + (Kr >> 10)), Lr[pr++] = String.fromCharCode(56320 + (1023 & Kr))
-              } else {
-                const Kr = rr[tr++],
-                  Cr = rr[tr++];
-                Lr[pr++] = String.fromCharCode((15 & sr) << 12 | (63 & Kr) << 6 | 63 & Cr)
-              }
-            }
-            return Lr.join("")
-          }(this.decodeStringToByteArray(rr, Lr))
-        },
-        decodeStringToByteArray(rr, Lr) {
-          this.init_();
-          const tr = Lr ? this.charToByteMapWebSafe_ : this.charToByteMap_,
-            pr = [];
-          for (let sr = 0; sr < rr.length;) {
-            const Lr = tr[rr.charAt(sr++)],
-              Cr = sr < rr.length ? tr[rr.charAt(sr)] : 0;
-            ++sr;
-            const br = sr < rr.length ? tr[rr.charAt(sr)] : 64;
-            ++sr;
-            const kr = sr < rr.length ? tr[rr.charAt(sr)] : 64;
-            if (++sr, null == Lr || null == Cr || null == br || null == kr) throw new Kr;
-            const Sr = Lr << 2 | Cr >> 4;
-            if (pr.push(Sr), 64 !== br) {
-              const rr = Cr << 4 & 240 | br >> 2;
-              if (pr.push(rr), 64 !== kr) {
-                const rr = br << 6 & 192 | kr;
-                pr.push(rr)
-              }
-            }
-          }
-          return pr
-        },
-        init_() {
-          if (!this.byteToCharMap_) {
-            this.byteToCharMap_ = {}, this.charToByteMap_ = {}, this.byteToCharMapWebSafe_ = {}, this.charToByteMapWebSafe_ = {};
-            for (let rr = 0; rr < this.ENCODED_VALS.length; rr++) this.byteToCharMap_[rr] = this.ENCODED_VALS.charAt(rr), this.charToByteMap_[this.byteToCharMap_[rr]] = rr, this.byteToCharMapWebSafe_[rr] = this.ENCODED_VALS_WEBSAFE.charAt(rr), this.charToByteMapWebSafe_[this.byteToCharMapWebSafe_[rr]] = rr, rr >= this.ENCODED_VALS_BASE.length && (this.charToByteMap_[this.ENCODED_VALS_WEBSAFE.charAt(rr)] = rr, this.charToByteMapWebSafe_[this.ENCODED_VALS.charAt(rr)] = rr)
-          }
-        }
-      };
-    class Kr extends Error {
-      constructor() {
-        super(...arguments), this.name = "DecodeBase64StringError"
-      }
-    }
-    const Cr = function(rr) {
-        return function(rr) {
-          const Lr = pr(rr);
-          return sr.encodeByteArray(Lr, !0)
-        }(rr).replace(/\./g, "")
-      },
-      br = function(rr) {
-        try {
-          return sr.decodeString(rr, !0)
-        } catch (Lr) {
-          console.error("base64Decode failed: ", Lr)
-        }
-        return null
-      };
-    const kr = () => function() {
-        if ("undefined" !== typeof self) return self;
-        if ("undefined" !== typeof window) return window;
-        if ("undefined" !== typeof tr.g) return tr.g;
-        throw new Error("Unable to locate global object.")
-      }().__FIREBASE_DEFAULTS__,
-      Sr = () => {
-        try {
-          return kr() || (() => {
-            if ("undefined" === typeof process) return
-          })() || (() => {
-            if ("undefined" === typeof document) return;
-            let rr;
-            try {
-              rr = document.cookie.match(/__FIREBASE_DEFAULTS__=([^;]+)/)
-            } catch (tr) {
-              return
-            }
-            const Lr = rr && br(rr[1]);
-            return Lr && JSON.parse(Lr)
-          })()
-        } catch (rr) {
-          return void console.info(`Unable to get __FIREBASE_DEFAULTS__ due to: ${rr}`)
-        }
-      },
-      Rr = rr => {
-        var Lr, tr;
-        return null === (tr = null === (Lr = Sr()) || void 0 === Lr ? void 0 : Lr.emulatorHosts) || void 0 === tr ? void 0 : tr[rr]
-      },
-      Nr = () => {
-        var rr;
-        return null === (rr = Sr()) || void 0 === rr ? void 0 : rr.config
-      },
-      yr = rr => {
-        var Lr;
-        return null === (Lr = Sr()) || void 0 === Lr ? void 0 : Lr[`_${rr}`]
-      };
-    class qr {
-      constructor() {
-        this.reject = () => {}, this.resolve = () => {}, this.promise = new Promise(((rr, Lr) => {
-          this.resolve = rr, this.reject = Lr
-        }))
-      }
-      wrapCallback(rr) {
-        return (Lr, tr) => {
-          Lr ? this.reject(Lr) : this.resolve(tr), "function" === typeof rr && (this.promise.catch((() => {})), 1 === rr.length ? rr(Lr) : rr(Lr, tr))
-        }
-      }
-    }
-
-    function Br() {
-      return "undefined" !== typeof navigator && "string" === typeof navigator.userAgent ? navigator.userAgent : ""
-    }
-
-    function ar() {
-      return "undefined" !== typeof window && !!(window.cordova || window.phonegap || window.PhoneGap) && /ios|iphone|ipod|ipad|android|blackberry|iemobile/i.test(Br())
-    }
-
-    function er() {
-      const rr = "object" === typeof chrome ? chrome.runtime : "object" === typeof browser ? browser.runtime : void 0;
-      return "object" === typeof rr && void 0 !== rr.id
-    }
-
-    function Zr() {
-      return "object" === typeof navigator && "ReactNative" === navigator.product
-    }
-
-    function vr() {
-      const rr = Br();
-      return rr.indexOf("MSIE ") >= 0 || rr.indexOf("Trident/") >= 0
-    }
-
-    function wr() {
-      try {
-        return "object" === typeof indexedDB
-      } catch (rr) {
-        return !1
-      }
-    }
-
-    function xr() {
-      return new Promise(((rr, Lr) => {
-        try {
-          let tr = !0;
-          const pr = "validate-browser-context-for-indexeddb-analytics-module",
-            sr = self.indexedDB.open(pr);
-          sr.onsuccess = () => {
-            sr.result.close(), tr || self.indexedDB.deleteDatabase(pr), rr(!0)
-          }, sr.onupgradeneeded = () => {
-            tr = !1
-          }, sr.onerror = () => {
-            var rr;
-            Lr((null === (rr = sr.error) || void 0 === rr ? void 0 : rr.message) || "")
-          }
-        } catch (tr) {
-          Lr(tr)
-        }
-      }))
-    }
-
-    function jr() {
-      return !("undefined" === typeof navigator || !navigator.cookieEnabled)
-    }
-    class gr extends Error {
-      constructor(rr, Lr, tr) {
-        super(Lr), this.code = rr, this.customData = tr, this.name = "FirebaseError", Object.setPrototypeOf(this, gr.prototype), Error.captureStackTrace && Error.captureStackTrace(this, cr.prototype.create)
-      }
-    }
-    class cr {
-      constructor(rr, Lr, tr) {
-        this.service = rr, this.serviceName = Lr, this.errors = tr
-      }
-      create(rr) {
-        const Lr = (arguments.length <= 1 ? void 0 : arguments[1]) || {},
-          tr = `${this.service}/${rr}`,
-          pr = this.errors[rr],
-          sr = pr ? function(rr, Lr) {
-            return rr.replace(lr, ((rr, tr) => {
-              const pr = Lr[tr];
-              return null != pr ? String(pr) : `<${tr}?>`
-            }))
-          }(pr, Lr) : "Error",
-          Kr = `${this.serviceName}: ${sr} (${tr}).`;
-        return new gr(tr, Kr, Lr)
-      }
-    }
-    const lr = /\{\$([^}]+)}/g;
-
-    function fr(rr) {
-      for (const Lr in rr)
-        if (Object.prototype.hasOwnProperty.call(rr, Lr)) return !1;
-      return !0
-    }
-
-    function ur(rr, Lr) {
-      if (rr === Lr) return !0;
-      const tr = Object.keys(rr),
-        pr = Object.keys(Lr);
-      for (const sr of tr) {
-        if (!pr.includes(sr)) return !1;
-        const tr = rr[sr],
-          Kr = Lr[sr];
-        if (Hr(tr) && Hr(Kr)) {
-          if (!ur(tr, Kr)) return !1
-        } else if (tr !== Kr) return !1
-      }
-      for (const sr of pr)
-        if (!tr.includes(sr)) return !1;
-      return !0
-    }
-
-    function Hr(rr) {
-      return null !== rr && "object" === typeof rr
-    }
-
-    function Er(rr) {
-      const Lr = [];
-      for (const [tr, pr] of Object.entries(rr)) Array.isArray(pr) ? pr.forEach((rr => {
-        Lr.push(encodeURIComponent(tr) + "=" + encodeURIComponent(rr))
-      })) : Lr.push(encodeURIComponent(tr) + "=" + encodeURIComponent(pr));
-      return Lr.length ? "&" + Lr.join("&") : ""
-    }
-
-    function Yr(rr) {
-      const Lr = {};
-      return rr.replace(/^\?/, "").split("&").forEach((rr => {
-        if (rr) {
-          const [tr, pr] = rr.split("=");
-          Lr[decodeURIComponent(tr)] = decodeURIComponent(pr)
-        }
-      })), Lr
-    }
-
-    function Fr(rr) {
-      const Lr = rr.indexOf("?");
-      if (!Lr) return "";
-      const tr = rr.indexOf("#", Lr);
-      return rr.substring(Lr, tr > 0 ? tr : void 0)
-    }
-
-    function ir(rr, Lr) {
-      const tr = new nr(rr, Lr);
-      return tr.subscribe.bind(tr)
-    }
-    class nr {
-      constructor(rr, Lr) {
-        this.observers = [], this.unsubscribes = [], this.observerCount = 0, this.task = Promise.resolve(), this.finalized = !1, this.onNoObservers = Lr, this.task.then((() => {
-          rr(this)
-        })).catch((rr => {
-          this.error(rr)
-        }))
-      }
-      next(rr) {
-        this.forEachObserver((Lr => {
-          Lr.next(rr)
-        }))
-      }
-      error(rr) {
-        this.forEachObserver((Lr => {
-          Lr.error(rr)
-        })), this.close(rr)
-      }
-      complete() {
-        this.forEachObserver((rr => {
-          rr.complete()
-        })), this.close()
-      }
-      subscribe(rr, Lr, tr) {
-        let pr;
-        if (void 0 === rr && void 0 === Lr && void 0 === tr) throw new Error("Missing Observer.");
-        pr = function(rr, Lr) {
-          if ("object" !== typeof rr || null === rr) return !1;
-          for (const tr of Lr)
-            if (tr in rr && "function" === typeof rr[tr]) return !0;
-          return !1
-        }(rr, ["next", "error", "complete"]) ? rr : {
-          next: rr,
-          error: Lr,
-          complete: tr
-        }, void 0 === pr.next && (pr.next = Dr), void 0 === pr.error && (pr.error = Dr), void 0 === pr.complete && (pr.complete = Dr);
-        const sr = this.unsubscribeOne.bind(this, this.observers.length);
-        return this.finalized && this.task.then((() => {
-          try {
-            this.finalError ? pr.error(this.finalError) : pr.complete()
-          } catch (rr) {}
-        })), this.observers.push(pr), sr
-      }
-      unsubscribeOne(rr) {
-        void 0 !== this.observers && void 0 !== this.observers[rr] && (delete this.observers[rr], this.observerCount -= 1, 0 === this.observerCount && void 0 !== this.onNoObservers && this.onNoObservers(this))
-      }
-      forEachObserver(rr) {
-        if (!this.finalized)
-          for (let Lr = 0; Lr < this.observers.length; Lr++) this.sendOne(Lr, rr)
-      }
-      sendOne(rr, Lr) {
-        this.task.then((() => {
-          if (void 0 !== this.observers && void 0 !== this.observers[rr]) try {
-            Lr(this.observers[rr])
-          } catch (tr) {
-            "undefined" !== typeof console && console.error && console.error(tr)
-          }
-        }))
-      }
-      close(rr) {
-        this.finalized || (this.finalized = !0, void 0 !== rr && (this.finalError = rr), this.task.then((() => {
-          this.observers = void 0, this.onNoObservers = void 0
-        })))
-      }
-    }
-
-    function Dr() {}
-    const Tr = 1e3,
-      Jr = 2,
-      Wr = 144e5,
-      Pr = .5;
-
-    function or(rr) {
-      let Lr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Jr;
-      const tr = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tr) * Math.pow(Lr, rr),
-        pr = Math.round(Pr * tr * (Math.random() - .5) * 2);
-      return Math.min(Wr, tr + pr)
-    }
-
-    function Or(rr) {
-      return rr && rr._delegate ? rr._delegate : rr
-    }
+    let qU = !1
   },
-  43282: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Kr.j,
-      e: () => NL,
-      h: () => zr,
-      j: () => tL,
-      l: () => pL,
-      p: () => rL,
-      s: () => bL,
-      w: () => LL,
-      z: () => KL,
-      D: () => sL,
-      G: () => CL,
-      I: () => aL,
-      Q: () => qL,
-      M: () => BL,
-      T: () => yL,
-      U: () => ZL,
-      X: () => eL,
-      _: () => vL
+  43375: (UU, oU, yU) => {
+    yU.d(oU, {
+      c: () => pU
     });
-    var pr = tr(43286),
-      sr = tr(43292),
-      Kr = tr(43289);
-    let Cr, br;
-    const kr = new WeakMap,
-      Sr = new WeakMap,
-      Rr = new WeakMap,
-      Nr = new WeakMap,
-      yr = new WeakMap;
-    let qr = {
-      get(rr, Lr, tr) {
-        if (rr instanceof IDBTransaction) {
-          if ("done" === Lr) return Sr.get(rr);
-          if ("objectStoreNames" === Lr) return rr.objectStoreNames || Rr.get(rr);
-          if ("store" === Lr) return tr.objectStoreNames[1] ? void 0 : tr.objectStore(tr.objectStoreNames[0])
+    var qU = yU(43384),
+      RU = yU(43388),
+      DU = yU(40003),
+      VU = yU(39975),
+      kU = yU(39996),
+      MU = yU(40832),
+      ZU = yU(43402);
+    class nU {
+      get wrapU() {
+        return this._wrapU
+      }
+      set wrapU(UU) {
+        this._wrapU = UU
+      }
+      get wrapV() {
+        return this._wrapV
+      }
+      set wrapV(UU) {
+        this._wrapV = UU
+      }
+      get coordinatesMode() {
+        return 0
+      }
+      get isCube() {
+        return !!this._texture && this._texture.isCube
+      }
+      set isCube(UU) {
+        this._texture && (this._texture.isCube = UU)
+      }
+      get is3D() {
+        return !!this._texture && this._texture.is3D
+      }
+      set is3D(UU) {
+        this._texture && (this._texture.is3D = UU)
+      }
+      get is2DArray() {
+        return !!this._texture && this._texture.is2DArray
+      }
+      set is2DArray(UU) {
+        this._texture && (this._texture.is2DArray = UU)
+      }
+      getClassName() {
+        return "ThinTexture"
+      }
+      static _IsRenderTargetWrapper(UU) {
+        return void 0 !== UU?.shareDepth
+      }
+      constructor(UU) {
+        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = ZU.d.Zero(), this._cachedBaseSize = ZU.d.Zero(), this._initialSamplingMode = 2, this._texture = nU._IsRenderTargetWrapper(UU) ? UU.texture : UU, this._texture && (this._engine = this._texture.Ep(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
+      }
+      isReady() {
+        return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
+      }
+      delayLoad() {}
+      getInternalTexture() {
+        return this._texture
+      }
+      getSize() {
+        if (this._texture) {
+          if (this._texture.width) return this._cachedSize.width = this._texture.width, this._cachedSize.height = this._texture.height, this._cachedSize;
+          if (this._texture._size) return this._cachedSize.width = this._texture._size, this._cachedSize.height = this._texture._size, this._cachedSize
         }
-        return er(rr[Lr])
-      },
-      set: (rr, Lr, tr) => (rr[Lr] = tr, !0),
-      has: (rr, Lr) => rr instanceof IDBTransaction && ("done" === Lr || "store" === Lr) || Lr in rr
-    };
-
-    function Br(rr) {
-      return rr !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (br || (br = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(rr) ? function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return rr.apply(Zr(this), tr), er(kr.get(this))
-      } : function() {
-        for (var Lr = arguments.length, tr = new Array(Lr), pr = 0; pr < Lr; pr++) tr[pr] = arguments[pr];
-        return er(rr.apply(Zr(this), tr))
-      } : function(Lr) {
-        for (var tr = arguments.length, pr = new Array(tr > 1 ? tr - 1 : 0), sr = 1; sr < tr; sr++) pr[sr - 1] = arguments[sr];
-        const Kr = rr.call(Zr(this), Lr, ...pr);
-        return Rr.set(Kr, Lr.sort ? Lr.sort() : [Lr]), er(Kr)
+        return this._cachedSize
+      }
+      getBaseSize() {
+        return this.isReady() && this._texture ? this._texture._size ? (this._cachedBaseSize.width = this._texture._size, this._cachedBaseSize.height = this._texture._size, this._cachedBaseSize) : (this._cachedBaseSize.width = this._texture.baseWidth, this._cachedBaseSize.height = this._texture.baseHeight, this._cachedBaseSize) : (this._cachedBaseSize.width = 0, this._cachedBaseSize.height = 0, this._cachedBaseSize)
+      }
+      get samplingMode() {
+        return this._texture ? this._texture.samplingMode : this._initialSamplingMode
+      }
+      updateSamplingMode(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._texture && this._engine && this._engine.updateTextureSamplingMode(UU, this._texture, this._texture.generateMipMaps && oU)
+      }
+      releaseInternalTexture() {
+        this._texture && (this._texture.dispose(), this._texture = null)
+      }
+      dispose() {
+        this._texture && (this.releaseInternalTexture(), this._engine = null)
       }
     }
-
-    function ar(rr) {
-      return "function" === typeof rr ? Br(rr) : (rr instanceof IDBTransaction && function(rr) {
-        if (Sr.has(rr)) return;
-        const Lr = new Promise(((Lr, tr) => {
-          const pr = () => {
-              rr.removeEventListener("complete", sr), rr.removeEventListener("error", Kr), rr.removeEventListener("abort", Kr)
-            },
-            sr = () => {
-              Lr(), pr()
-            },
-            Kr = () => {
-              tr(rr.error || new DOMException("AbortError", "AbortError")), pr()
-            };
-          rr.addEventListener("complete", sr), rr.addEventListener("error", Kr), rr.addEventListener("abort", Kr)
-        }));
-        Sr.set(rr, Lr)
-      }(rr), Lr = rr, (Cr || (Cr = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((rr => Lr instanceof rr)) ? new Proxy(rr, qr) : rr);
-      var Lr
-    }
-
-    function er(rr) {
-      if (rr instanceof IDBRequest) return function(rr) {
-        const Lr = new Promise(((Lr, tr) => {
-          const pr = () => {
-              rr.removeEventListener("success", sr), rr.removeEventListener("error", Kr)
-            },
-            sr = () => {
-              Lr(er(rr.result)), pr()
-            },
-            Kr = () => {
-              tr(rr.error), pr()
-            };
-          rr.addEventListener("success", sr), rr.addEventListener("error", Kr)
-        }));
-        return Lr.then((Lr => {
-          Lr instanceof IDBCursor && kr.set(Lr, rr)
-        })).catch((() => {})), yr.set(Lr, rr), Lr
-      }(rr);
-      if (Nr.has(rr)) return Nr.get(rr);
-      const Lr = ar(rr);
-      return Lr !== rr && (Nr.set(rr, Lr), yr.set(Lr, rr)), Lr
-    }
-    const Zr = rr => yr.get(rr);
-    const vr = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      wr = ["put", "add", "delete", "clear"],
-      xr = new Map;
-
-    function jr(rr, Lr) {
-      if (!(rr instanceof IDBDatabase) || Lr in rr || "string" !== typeof Lr) return;
-      if (xr.get(Lr)) return xr.get(Lr);
-      const tr = Lr.replace(/FromIndex$/, ""),
-        pr = Lr !== tr,
-        sr = wr.includes(tr);
-      if (!(tr in (pr ? IDBIndex : IDBObjectStore).prototype) || !sr && !vr.includes(tr)) return;
-      const Kr = async function(rr) {
-        const Lr = this.transaction(rr, sr ? "readwrite" : "readonly");
-        let Kr = Lr.store;
-        for (var Cr = arguments.length, br = new Array(Cr > 1 ? Cr - 1 : 0), kr = 1; kr < Cr; kr++) br[kr - 1] = arguments[kr];
-        return pr && (Kr = Kr.index(br.shift())), (await Promise.all([Kr[tr](...br), sr && Lr.done]))[0]
-      };
-      return xr.set(Lr, Kr), Kr
-    }
-    qr = (rr => ({
-      ...rr,
-      get: (Lr, tr, pr) => jr(Lr, tr) || rr.get(Lr, tr, pr),
-      has: (Lr, tr) => !!jr(Lr, tr) || rr.has(Lr, tr)
-    }))(qr);
-    class gr {
-      constructor(rr) {
-        this.container = rr
-      }
-      getPlatformInfoString() {
-        return this.container.getProviders().map((rr => {
-          if (function(rr) {
-              const Lr = rr.getComponent();
-              return "VERSION" === (null === Lr || void 0 === Lr ? void 0 : Lr.type)
-            }(rr)) {
-            const Lr = rr.getImmediate();
-            return `${Lr.library}/${Lr.version}`
+    var TU, hU = yU(43411),
+      PU = yU(43262);
+    let pU = (() => {
+      var UU;
+      let oU, yU, ZU, TU, PU, pU, mU, CU, wU, KU, FU, eU, lU, sU, rU, aU, OU, JU, GU, YU, QU, AU, HU, bU, xU, NU = nU,
+        zU = [],
+        vU = [],
+        tU = [],
+        gU = [],
+        LU = [],
+        IU = [],
+        BU = [],
+        jU = [],
+        SU = [],
+        dU = [],
+        uU = [],
+        XU = [],
+        EU = [],
+        WU = [],
+        cU = [],
+        iU = [],
+        fU = [],
+        Uo = [],
+        oo = [],
+        yo = [],
+        qo = [],
+        Ro = [],
+        Do = [],
+        Vo = [],
+        ko = [],
+        Mo = [],
+        Zo = [],
+        no = [],
+        To = [],
+        ho = [],
+        Po = [];
+      return UU = class extends NU {
+        set hasAlpha(UU) {
+          this._hasAlpha = UU
+        }
+        get hasAlpha() {
+          return this._hasAlpha
+        }
+        set getAlphaFromRGB(UU) {
+          this._getAlphaFromRGB !== UU && (this._getAlphaFromRGB = UU, this._scene && this._scene.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))))
+        }
+        get getAlphaFromRGB() {
+          return this._getAlphaFromRGB
+        }
+        set coordinatesIndex(UU) {
+          this._coordinatesIndex !== UU && (this._coordinatesIndex = UU, this._scene && this._scene.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))))
+        }
+        get coordinatesIndex() {
+          return this._coordinatesIndex
+        }
+        set coordinatesMode(UU) {
+          this._coordinatesMode !== UU && (this._coordinatesMode = UU, this._scene && this._scene.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))))
+        }
+        get coordinatesMode() {
+          return this._coordinatesMode
+        }
+        get wrapU() {
+          return this._wrapU
+        }
+        set wrapU(UU) {
+          this._wrapU = UU
+        }
+        get wrapV() {
+          return this._wrapV
+        }
+        set wrapV(UU) {
+          this._wrapV = UU
+        }
+        get isCube() {
+          return this._texture ? this._texture.isCube : this._isCube
+        }
+        set isCube(UU) {
+          this._texture ? this._texture.isCube = UU : this._isCube = UU
+        }
+        get is3D() {
+          return !!this._texture && this._texture.is3D
+        }
+        set is3D(UU) {
+          this._texture && (this._texture.is3D = UU)
+        }
+        get is2DArray() {
+          return !!this._texture && this._texture.is2DArray
+        }
+        set is2DArray(UU) {
+          this._texture && (this._texture.is2DArray = UU)
+        }
+        get gammaSpace() {
+          return this._texture ? (null === this._texture._gammaSpace && (this._texture._gammaSpace = this._gammaSpace), this._texture._gammaSpace && !this._texture._useSRGBBuffer) : this._gammaSpace
+        }
+        set gammaSpace(UU) {
+          if (this._texture) {
+            if (this._texture._gammaSpace === UU) return;
+            this._texture._gammaSpace = UU
+          } else {
+            if (this._gammaSpace === UU) return;
+            this._gammaSpace = UU
+          }
+          this.iW()?.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this)))
+        }
+        get isRGBD() {
+          return null != this._texture && this._texture._isRGBD
+        }
+        set isRGBD(UU) {
+          UU !== this.isRGBD && (this._texture && (this._texture._isRGBD = UU), this.iW()?.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))))
+        }
+        get noMipmap() {
+          return !1
+        }
+        get lodGenerationOffset() {
+          return this._texture ? this._texture._lodGenerationOffset : 0
+        }
+        set lodGenerationOffset(UU) {
+          this._texture && (this._texture._lodGenerationOffset = UU)
+        }
+        get lodGenerationScale() {
+          return this._texture ? this._texture._lodGenerationScale : 0
+        }
+        set lodGenerationScale(UU) {
+          this._texture && (this._texture._lodGenerationScale = UU)
+        }
+        get linearSpecularLOD() {
+          return !!this._texture && this._texture._linearSpecularLOD
+        }
+        set linearSpecularLOD(UU) {
+          this._texture && (this._texture._linearSpecularLOD = UU)
+        }
+        get irradianceTexture() {
+          return this._texture ? this._texture._irradianceTexture : null
+        }
+        set irradianceTexture(UU) {
+          this._texture && (this._texture._irradianceTexture = UU)
+        }
+        get uid() {
+          return this._uid || (this._uid = (0, MU.c)()), this._uid
+        }
+        toString() {
+          return this.name
+        }
+        getClassName() {
+          return "BaseTexture"
+        }
+        set onDispose(UU) {
+          this._onDisposeObserver && this.fW.remove(this._onDisposeObserver), this._onDisposeObserver = this.fW.add(UU)
+        }
+        get isBlocking() {
+          return !0
+        }
+        get loadingError() {
+          return this._loadingError
+        }
+        get errorObject() {
+          return this._errorObject
+        }
+        constructor(oU) {
+          let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          super(null), this.uniqueId = ((0, qU.j)(this, zU), (0, qU.j)(this, vU, void 0)), this.name = ((0, qU.j)(this, tU), (0, qU.j)(this, gU, void 0)), this.displayName = ((0, qU.j)(this, LU), (0, qU.j)(this, IU, void 0)), this.metadata = ((0, qU.j)(this, BU), (0, qU.j)(this, jU, null)), this._internalMetadata = (0, qU.j)(this, SU), this.reservedDataStore = null, this._hasAlpha = (0, qU.j)(this, dU, !1), this._getAlphaFromRGB = ((0, qU.j)(this, uU), (0, qU.j)(this, XU, !1)), this.level = ((0, qU.j)(this, EU), (0, qU.j)(this, WU, 1)), this._coordinatesIndex = ((0, qU.j)(this, cU), (0, qU.j)(this, iU, 0)), this.optimizeUVAllocation = ((0, qU.j)(this, fU), (0, qU.j)(this, Uo, !0)), this._coordinatesMode = ((0, qU.j)(this, oo), (0, qU.j)(this, yo, 0)), this.wrapR = ((0, qU.j)(this, qo), (0, qU.j)(this, Ro, 1)), this.anisotropicFilteringLevel = ((0, qU.j)(this, Do), (0, qU.j)(this, Vo, UU.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, qU.j)(this, ko), !1), this._gammaSpace = !0, this.invertZ = (0, qU.j)(this, Mo, !1), this.lodLevelInAlpha = ((0, qU.j)(this, Zo), (0, qU.j)(this, no, !1)), this._dominantDirection = ((0, qU.j)(this, To), null), this.isRenderTarget = (0, qU.j)(this, ho, !1), this._prefiltered = ((0, qU.j)(this, Po), !1), this._forceSerialize = !1, this.animations = [], this.fW = new DU.e, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, oU ? UU._IsScene(oU) ? this._scene = oU : this._engine = oU : this._scene = kU.c.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.Ep()), this._texture = yU, this._uid = null
+        }
+        iW() {
+          return this._scene
+        }
+        _getEngine() {
+          return this._engine
+        }
+        getTextureMatrix() {
+          return VU.e.IdentityReadOnly
+        }
+        getReflectionTextureMatrix() {
+          return VU.e.IdentityReadOnly
+        }
+        getRefractionTextureMatrix() {
+          return this.getReflectionTextureMatrix()
+        }
+        isReadyOrNotBlocking() {
+          return !this.isBlocking || this.isReady() || this.loadingError
+        }
+        scale(UU) {}
+        get canRescale() {
+          return !1
+        }
+        _getFromCache(UU, oU, yU, qU, RU, DU) {
+          const VU = this._getEngine();
+          if (!VU) return null;
+          const kU = VU._getUseSRGBBuffer(!!RU, oU),
+            MU = VU.getLoadedTexturesCache();
+          for (let ZU = 0; ZU < MU.length; ZU++) {
+            const VU = MU[ZU];
+            if ((void 0 === RU || kU === VU._useSRGBBuffer) && (void 0 === qU || qU === VU.invertY) && VU.url === UU && VU.generateMipMaps === !oU && (!yU || yU === VU.samplingMode) && (void 0 === DU || DU === VU.isCube)) return VU.incrementReferences(), VU
           }
           return null
-        })).filter((rr => rr)).join(" ")
-      }
-    }
-    const cr = "@firebase/app",
-      lr = "0.9.13",
-      fr = new sr.c("@firebase/app"),
-      ur = "@firebase/app-compat",
-      Hr = "@firebase/analytics-compat",
-      Er = "@firebase/analytics",
-      Yr = "@firebase/app-check-compat",
-      Fr = "@firebase/app-check",
-      ir = "@firebase/auth",
-      nr = "@firebase/auth-compat",
-      Dr = "@firebase/database",
-      Tr = "@firebase/database-compat",
-      Jr = "@firebase/functions",
-      Wr = "@firebase/functions-compat",
-      Pr = "@firebase/installations",
-      or = "@firebase/installations-compat",
-      Or = "@firebase/messaging",
-      Ar = "@firebase/messaging-compat",
-      dr = "@firebase/performance",
-      Ir = "@firebase/performance-compat",
-      Xr = "@firebase/remote-config",
-      Mr = "@firebase/remote-config-compat",
-      hr = "@firebase/storage",
-      mr = "@firebase/storage-compat",
-      Gr = "@firebase/firestore",
-      Qr = "@firebase/firestore-compat",
-      Vr = "firebase",
-      zr = "[DEFAULT]",
-      Ur = {
-        [cr]: "fire-core",
-        [ur]: "fire-core-compat",
-        [Er]: "fire-analytics",
-        [Hr]: "fire-analytics-compat",
-        [Fr]: "fire-app-check",
-        [Yr]: "fire-app-check-compat",
-        [ir]: "fire-auth",
-        [nr]: "fire-auth-compat",
-        [Dr]: "fire-rtdb",
-        [Tr]: "fire-rtdb-compat",
-        [Jr]: "fire-fn",
-        [Wr]: "fire-fn-compat",
-        [Pr]: "fire-iid",
-        [or]: "fire-iid-compat",
-        [Or]: "fire-fcm",
-        [Ar]: "fire-fcm-compat",
-        [dr]: "fire-perf",
-        [Ir]: "fire-perf-compat",
-        [Xr]: "fire-rc",
-        [Mr]: "fire-rc-compat",
-        [hr]: "fire-gcs",
-        [mr]: "fire-gcs-compat",
-        [Gr]: "fire-fst",
-        [Qr]: "fire-fst-compat",
-        "fire-js": "fire-js",
-        [Vr]: "fire-js-all"
-      },
-      rL = new Map,
-      LL = new Map;
-
-    function tL(rr, Lr) {
-      try {
-        rr.container.Qm(Lr)
-      } catch (tr) {
-        fr.debug(`Component ${Lr.name} failed to register with FirebaseApp ${rr.name}`, tr)
-      }
-    }
-
-    function pL(rr, Lr) {
-      rr.container.addOrOverwriteComponent(Lr)
-    }
-
-    function sL(rr) {
-      const Lr = rr.name;
-      if (LL.has(Lr)) return fr.debug(`There were multiple attempts to register component ${Lr}.`), !1;
-      LL.set(Lr, rr);
-      for (const tr of rL.values()) tL(tr, rr);
-      return !0
-    }
-
-    function KL(rr, Lr) {
-      const tr = rr.container.getProvider("heartbeat").getImmediate({
-        optional: !0
-      });
-      return tr && tr.triggerHeartbeat(), rr.container.getProvider(Lr)
-    }
-
-    function CL(rr, Lr) {
-      let tr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : zr;
-      KL(rr, Lr).clearInstance(tr)
-    }
-
-    function bL() {
-      LL.clear()
-    }
-    const kL = {
-        "no-app": "No Firebase App '{$appName}' has been created - call initializeApp() first",
-        "bad-app-name": "Illegal App name: '{$appName}",
-        "duplicate-app": "Firebase App named '{$appName}' already exists with different options or config",
-        "app-deleted": "Firebase App named '{$appName}' already deleted",
-        "no-options": "Need to provide options, when not being deployed to hosting via source.",
-        "invalid-app-argument": "firebase.{$appName}() takes either no argument or a Firebase App instance.",
-        "invalid-log-argument": "First argument to `onLog` must be null or a function.",
-        "idb-open": "Error thrown when opening IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-get": "Error thrown when reading from IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-set": "Error thrown when writing to IndexedDB. Original error: {$originalErrorMessage}.",
-        "idb-delete": "Error thrown when deleting from IndexedDB. Original error: {$originalErrorMessage}."
-      },
-      SL = new Kr.h("app", "Firebase", kL);
-    class RL {
-      constructor(rr, Lr, tr) {
-        this._isDeleted = !1, this._options = Object.assign({}, rr), this._config = Object.assign({}, Lr), this._name = Lr.name, this._automaticDataCollectionEnabled = Lr.automaticDataCollectionEnabled, this._container = tr, this.container.Qm(new pr.g("app", (() => this), "PUBLIC"))
-      }
-      get automaticDataCollectionEnabled() {
-        return this.checkDestroyed(), this._automaticDataCollectionEnabled
-      }
-      set automaticDataCollectionEnabled(rr) {
-        this.checkDestroyed(), this._automaticDataCollectionEnabled = rr
-      }
-      get name() {
-        return this.checkDestroyed(), this._name
-      }
-      get options() {
-        return this.checkDestroyed(), this._options
-      }
-      get config() {
-        return this.checkDestroyed(), this._config
-      }
-      get container() {
-        return this._container
-      }
-      get isDeleted() {
-        return this._isDeleted
-      }
-      set isDeleted(rr) {
-        this._isDeleted = rr
-      }
-      checkDestroyed() {
-        if (this.isDeleted) throw SL.create("app-deleted", {
-          appName: this._name
-        })
-      }
-    }
-    const NL = "9.23.0";
-
-    function yL(rr) {
-      let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        tr = rr;
-      if ("object" !== typeof Lr) {
-        Lr = {
-          name: Lr
         }
-      }
-      const sr = Object.assign({
-          name: zr,
-          automaticDataCollectionEnabled: !1
-        }, Lr),
-        Cr = sr.name;
-      if ("string" !== typeof Cr || !Cr) throw SL.create("bad-app-name", {
-        appName: String(Cr)
-      });
-      if (tr || (tr = (0, Kr.J)()), !tr) throw SL.create("no-options");
-      const br = rL.get(Cr);
-      if (br) {
-        if ((0, Kr.C)(tr, br.options) && (0, Kr.C)(sr, br.config)) return br;
-        throw SL.create("duplicate-app", {
-          appName: Cr
-        })
-      }
-      const kr = new pr.e(Cr);
-      for (const pr of LL.values()) kr.Qm(pr);
-      const Sr = new RL(tr, sr, kr);
-      return rL.set(Cr, Sr), Sr
-    }
-
-    function qL() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : zr;
-      const Lr = rL.get(rr);
-      if (!Lr && rr === zr && (0, Kr.J)()) return yL();
-      if (!Lr) throw SL.create("no-app", {
-        appName: rr
-      });
-      return Lr
-    }
-
-    function BL() {
-      return Array.from(rL.values())
-    }
-    async function aL(rr) {
-      const Lr = rr.name;
-      rL.has(Lr) && (rL.delete(Lr), await Promise.all(rr.container.getProviders().map((rr => rr.delete()))), rr.isDeleted = !0)
-    }
-
-    function eL(rr, Lr, tr) {
-      var sr;
-      let Kr = null !== (sr = Ur[rr]) && void 0 !== sr ? sr : rr;
-      tr && (Kr += `-${tr}`);
-      const Cr = Kr.match(/\s|\//),
-        br = Lr.match(/\s|\//);
-      if (Cr || br) {
-        const rr = [`Unable to register library "${Kr}" with version "${Lr}":`];
-        return Cr && rr.push(`library name "${Kr}" contains illegal characters (whitespace or "/")`), Cr && br && rr.push("and"), br && rr.push(`version name "${Lr}" contains illegal characters (whitespace or "/")`), void fr.warn(rr.join(" "))
-      }
-      sL(new pr.g(`${Kr}-version`, (() => ({
-        library: Kr,
-        version: Lr
-      })), "VERSION"))
-    }
-
-    function ZL(rr, Lr) {
-      if (null !== rr && "function" !== typeof rr) throw SL.create("invalid-log-argument");
-      (0, sr.i)(rr, Lr)
-    }
-
-    function vL(rr) {
-      (0, sr.g)(rr)
-    }
-    const wL = "firebase-heartbeat-store";
-    let xL = null;
-
-    function jL() {
-      return xL || (xL = function(rr, Lr) {
-        let {
-          blocked: tr,
-          upgrade: pr,
-          blocking: sr,
-          terminated: Kr
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Cr = indexedDB.open(rr, Lr),
-          br = er(Cr);
-        return pr && Cr.addEventListener("upgradeneeded", (rr => {
-          pr(er(Cr.result), rr.oldVersion, rr.newVersion, er(Cr.transaction), rr)
-        })), tr && Cr.addEventListener("blocked", (rr => tr(rr.oldVersion, rr.newVersion, rr))), br.then((rr => {
-          Kr && rr.addEventListener("close", (() => Kr())), sr && rr.addEventListener("versionchange", (rr => sr(rr.oldVersion, rr.newVersion, rr)))
-        })).catch((() => {})), br
-      }("firebase-heartbeat-database", 1, {
-        upgrade: (rr, Lr) => {
-          if (0 === Lr) rr.createObjectStore(wL)
+        _rebuild() {}
+        clone() {
+          return null
         }
-      }).catch((rr => {
-        throw SL.create("idb-open", {
-          originalErrorMessage: rr.message
-        })
-      }))), xL
-    }
-    async function gL(rr, Lr) {
-      try {
-        const tr = (await jL()).transaction(wL, "readwrite"),
-          pr = tr.objectStore(wL);
-        await pr.put(Lr, cL(rr)), await tr.done
-      } catch (tr) {
-        if (tr instanceof Kr.j) fr.warn(tr.message);
-        else {
-          const rr = SL.create("idb-set", {
-            originalErrorMessage: null === tr || void 0 === tr ? void 0 : tr.message
-          });
-          fr.warn(rr.message)
+        get textureType() {
+          return this._texture && void 0 !== this._texture.type ? this._texture.type : 0
         }
+        get textureFormat() {
+          return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
+        }
+        _markAllSubMeshesAsTexturesDirty() {
+          const UU = this.iW();
+          UU && UU.markAllMaterialsAsDirty(1)
+        }
+        readPixels() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            qU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            RU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+            DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+            VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            kU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
+            MU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
+          if (!this._texture) return null;
+          const ZU = this._getEngine();
+          if (!ZU) return null;
+          const nU = this.getSize();
+          let TU = nU.width,
+            hU = nU.height;
+          0 !== oU && (TU /= Math.pow(2, oU), hU /= Math.pow(2, oU), TU = Math.round(TU), hU = Math.round(hU)), kU = Math.min(TU, kU), MU = Math.min(hU, MU);
+          try {
+            return this._texture.isCube || this._texture.is2DArray ? ZU._readTexturePixels(this._texture, kU, MU, UU, oU, yU, qU, RU, DU, VU) : ZU._readTexturePixels(this._texture, kU, MU, -1, oU, yU, qU, RU, DU, VU)
+          } catch (PU) {
+            return null
+          }
+        }
+        _readPixelsSync() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            qU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            RU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          if (!this._texture) return null;
+          const DU = this.getSize();
+          let VU = DU.width,
+            kU = DU.height;
+          const MU = this._getEngine();
+          if (!MU) return null;
+          0 != oU && (VU /= Math.pow(2, oU), kU /= Math.pow(2, oU), VU = Math.round(VU), kU = Math.round(kU));
+          try {
+            return this._texture.isCube ? MU._readTexturePixelsSync(this._texture, VU, kU, UU, oU, yU, qU, RU) : MU._readTexturePixelsSync(this._texture, VU, kU, -1, oU, yU, qU, RU)
+          } catch (ZU) {
+            return null
+          }
+        }
+        get _lodTextureHigh() {
+          return this._texture ? this._texture._lodTextureHigh : null
+        }
+        get _lodTextureMid() {
+          return this._texture ? this._texture._lodTextureMid : null
+        }
+        get _lodTextureLow() {
+          return this._texture ? this._texture._lodTextureLow : null
+        }
+        dispose() {
+          if (this._scene) {
+            this._scene.stopAnimation && this._scene.stopAnimation(this), this._scene.removePendingData(this);
+            const UU = this._scene.textures.indexOf(this);
+            if (UU >= 0 && this._scene.textures.splice(UU, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
+              const UU = this._parentContainer.textures.indexOf(this);
+              UU > -1 && this._parentContainer.textures.splice(UU, 1), this._parentContainer = null
+            }
+          }
+          this.fW.notifyObservers(this), this.fW.clear(), this.metadata = null, super.dispose()
+        }
+        serialize() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (!this.name && !UU) return null;
+          const oU = hU.c.Serialize(this);
+          return hU.c.AppendSerializedAnimations(this, oU), oU
+        }
+        static WhenAllReady(UU, oU) {
+          let yU = UU.length;
+          if (0 !== yU)
+            for (let qU = 0; qU < UU.length; qU++) {
+              const RU = UU[qU];
+              if (RU.isReady()) 0 === --yU && oU();
+              else {
+                const UU = RU.onLoadObservable;
+                UU ? UU.addOnce((() => {
+                  0 === --yU && oU()
+                })) : 0 === --yU && oU()
+              }
+            } else oU()
+        }
+        static _IsScene(UU) {
+          return "Scene" === UU.getClassName()
+        }
+      }, (() => {
+        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(NU[Symbol.metadata] ?? null) : void 0;
+        oU = [(0, RU.L)()], yU = [(0, RU.L)()], ZU = [(0, RU.L)()], TU = [(0, RU.L)()], PU = [(0, RU.L)("hasAlpha")], pU = [(0, RU.L)("getAlphaFromRGB")], mU = [(0, RU.L)()], CU = [(0, RU.L)("coordinatesIndex")], wU = [(0, RU.L)()], KU = [(0, RU.L)("coordinatesMode")], FU = [(0, RU.L)()], eU = [(0, RU.L)()], lU = [(0, RU.L)()], sU = [(0, RU.L)()], rU = [(0, RU.L)()], aU = [(0, RU.L)()], OU = [(0, RU.L)()], JU = [(0, RU.L)()], GU = [(0, RU.L)()], YU = [(0, RU.L)()], QU = [(0, RU.L)()], AU = [(0, RU.L)()], HU = [(0, RU.L)()], bU = [(0, RU.B)()], xU = [(0, RU.L)()], (0, qU.g)(UU, null, FU, {
+          kind: "getter",
+          name: "wrapU",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wrapU" in UU,
+            get: UU => UU.wrapU
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, eU, {
+          kind: "getter",
+          name: "wrapV",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wrapV" in UU,
+            get: UU => UU.wrapV
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, rU, {
+          kind: "getter",
+          name: "isCube",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "isCube" in UU,
+            get: UU => UU.isCube
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, aU, {
+          kind: "getter",
+          name: "is3D",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "is3D" in UU,
+            get: UU => UU.is3D
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, OU, {
+          kind: "getter",
+          name: "is2DArray",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "is2DArray" in UU,
+            get: UU => UU.is2DArray
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, JU, {
+          kind: "getter",
+          name: "gammaSpace",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "gammaSpace" in UU,
+            get: UU => UU.gammaSpace
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, QU, {
+          kind: "getter",
+          name: "lodGenerationOffset",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "lodGenerationOffset" in UU,
+            get: UU => UU.lodGenerationOffset
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, AU, {
+          kind: "getter",
+          name: "lodGenerationScale",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "lodGenerationScale" in UU,
+            get: UU => UU.lodGenerationScale
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, HU, {
+          kind: "getter",
+          name: "linearSpecularLOD",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "linearSpecularLOD" in UU,
+            get: UU => UU.linearSpecularLOD
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(UU, null, bU, {
+          kind: "getter",
+          name: "irradianceTexture",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "irradianceTexture" in UU,
+            get: UU => UU.irradianceTexture
+          },
+          metadata: DU
+        }, null, zU), (0, qU.g)(null, null, oU, {
+          kind: "field",
+          name: "uniqueId",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uniqueId" in UU,
+            get: UU => UU.uniqueId,
+            set: (UU, oU) => {
+              UU.uniqueId = oU
+            }
+          },
+          metadata: DU
+        }, vU, tU), (0, qU.g)(null, null, yU, {
+          kind: "field",
+          name: "name",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "name" in UU,
+            get: UU => UU.name,
+            set: (UU, oU) => {
+              UU.name = oU
+            }
+          },
+          metadata: DU
+        }, gU, LU), (0, qU.g)(null, null, ZU, {
+          kind: "field",
+          name: "displayName",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "displayName" in UU,
+            get: UU => UU.displayName,
+            set: (UU, oU) => {
+              UU.displayName = oU
+            }
+          },
+          metadata: DU
+        }, IU, BU), (0, qU.g)(null, null, TU, {
+          kind: "field",
+          name: "metadata",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "metadata" in UU,
+            get: UU => UU.metadata,
+            set: (UU, oU) => {
+              UU.metadata = oU
+            }
+          },
+          metadata: DU
+        }, jU, SU), (0, qU.g)(null, null, PU, {
+          kind: "field",
+          name: "_hasAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_hasAlpha" in UU,
+            get: UU => UU._hasAlpha,
+            set: (UU, oU) => {
+              UU._hasAlpha = oU
+            }
+          },
+          metadata: DU
+        }, dU, uU), (0, qU.g)(null, null, pU, {
+          kind: "field",
+          name: "_getAlphaFromRGB",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_getAlphaFromRGB" in UU,
+            get: UU => UU._getAlphaFromRGB,
+            set: (UU, oU) => {
+              UU._getAlphaFromRGB = oU
+            }
+          },
+          metadata: DU
+        }, XU, EU), (0, qU.g)(null, null, mU, {
+          kind: "field",
+          name: "level",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "level" in UU,
+            get: UU => UU.level,
+            set: (UU, oU) => {
+              UU.level = oU
+            }
+          },
+          metadata: DU
+        }, WU, cU), (0, qU.g)(null, null, CU, {
+          kind: "field",
+          name: "_coordinatesIndex",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_coordinatesIndex" in UU,
+            get: UU => UU._coordinatesIndex,
+            set: (UU, oU) => {
+              UU._coordinatesIndex = oU
+            }
+          },
+          metadata: DU
+        }, iU, fU), (0, qU.g)(null, null, wU, {
+          kind: "field",
+          name: "optimizeUVAllocation",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "optimizeUVAllocation" in UU,
+            get: UU => UU.optimizeUVAllocation,
+            set: (UU, oU) => {
+              UU.optimizeUVAllocation = oU
+            }
+          },
+          metadata: DU
+        }, Uo, oo), (0, qU.g)(null, null, KU, {
+          kind: "field",
+          name: "_coordinatesMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_coordinatesMode" in UU,
+            get: UU => UU._coordinatesMode,
+            set: (UU, oU) => {
+              UU._coordinatesMode = oU
+            }
+          },
+          metadata: DU
+        }, yo, qo), (0, qU.g)(null, null, lU, {
+          kind: "field",
+          name: "wrapR",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wrapR" in UU,
+            get: UU => UU.wrapR,
+            set: (UU, oU) => {
+              UU.wrapR = oU
+            }
+          },
+          metadata: DU
+        }, Ro, Do), (0, qU.g)(null, null, sU, {
+          kind: "field",
+          name: "anisotropicFilteringLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "anisotropicFilteringLevel" in UU,
+            get: UU => UU.anisotropicFilteringLevel,
+            set: (UU, oU) => {
+              UU.anisotropicFilteringLevel = oU
+            }
+          },
+          metadata: DU
+        }, Vo, ko), (0, qU.g)(null, null, GU, {
+          kind: "field",
+          name: "invertZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "invertZ" in UU,
+            get: UU => UU.invertZ,
+            set: (UU, oU) => {
+              UU.invertZ = oU
+            }
+          },
+          metadata: DU
+        }, Mo, Zo), (0, qU.g)(null, null, YU, {
+          kind: "field",
+          name: "lodLevelInAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "lodLevelInAlpha" in UU,
+            get: UU => UU.lodLevelInAlpha,
+            set: (UU, oU) => {
+              UU.lodLevelInAlpha = oU
+            }
+          },
+          metadata: DU
+        }, no, To), (0, qU.g)(null, null, xU, {
+          kind: "field",
+          name: "isRenderTarget",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "isRenderTarget" in UU,
+            get: UU => UU.isRenderTarget,
+            set: (UU, oU) => {
+              UU.isRenderTarget = oU
+            }
+          },
+          metadata: DU
+        }, ho, Po), DU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: DU
+        })
+      })(), UU.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, UU
+    })();
+    (TU = pU.prototype).forceSphericalPolynomialsRecompute ?? (TU.forceSphericalPolynomialsRecompute = (0, PU.h)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(pU.prototype, "sphericalPolynomial") || Object.defineProperty(pU.prototype, "sphericalPolynomial", (0, PU.d)("BaseTexture", "sphericalPolynomial"))
+  },
+  43857: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => lU,
+      f: () => FU
+    });
+    var qU = yU(43384),
+      RU = yU(43388),
+      DU = yU(40003),
+      VU = yU(39975),
+      kU = yU(43375),
+      MU = yU(40021),
+      ZU = yU(43262),
+      nU = yU(43272),
+      TU = yU(43488),
+      hU = yU(40662),
+      PU = yU(43447);
+
+    function pU(UU, oU) {
+      let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const qU = oU.width,
+        RU = oU.height;
+      if (UU instanceof Float32Array) {
+        let oU = UU.byteLength / UU.BYTES_PER_ELEMENT;
+        const yU = new Uint8Array(oU);
+        for (; --oU >= 0;) {
+          let qU = UU[oU];
+          qU < 0 ? qU = 0 : qU > 1 && (qU = 1), yU[oU] = 255 * qU
+        }
+        UU = yU
       }
+      const DU = document.createElement("canvas");
+      DU.width = qU, DU.height = RU;
+      const VU = DU.getContext("2d");
+      if (!VU) return null;
+      const kU = VU.createImageData(qU, RU);
+      if (kU.data.set(UU), VU.putImageData(kU, 0, 0), yU) {
+        const UU = document.createElement("canvas");
+        UU.width = qU, UU.height = RU;
+        const oU = UU.getContext("2d");
+        return oU ? (oU.translate(0, RU), oU.scale(1, -1), oU.drawImage(DU, 0, 0), UU.toDataURL("image/png")) : null
+      }
+      return DU.toDataURL("image/png")
     }
 
-    function cL(rr) {
-      return `${rr.name}!${rr.options.appId}`
+    function mU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const qU = UU.getInternalTexture();
+      if (!qU) return null;
+      const RU = UU._readPixelsSync(oU, yU);
+      return RU ? pU(RU, UU.getSize(), qU.invertY) : null
     }
-    class lL {
-      constructor(rr) {
-        this.container = rr, this._heartbeatsCache = null;
-        const Lr = this.container.getProvider("app").getImmediate();
-        this.oa = new uL(Lr), this._heartbeatsCachePromise = this.oa.read().then((rr => (this._heartbeatsCache = rr, rr)))
-      }
-      async triggerHeartbeat() {
-        const rr = this.container.getProvider("platform-logger").getImmediate().getPlatformInfoString(),
-          Lr = fL();
-        if (null === this._heartbeatsCache && (this._heartbeatsCache = await this._heartbeatsCachePromise), this._heartbeatsCache.lastSentHeartbeatDate !== Lr && !this._heartbeatsCache.heartbeats.some((rr => rr.date === Lr))) return this._heartbeatsCache.heartbeats.push({
-          date: Lr,
-          agent: rr
-        }), this._heartbeatsCache.heartbeats = this._heartbeatsCache.heartbeats.filter((rr => {
-          const Lr = new Date(rr.date).valueOf();
-          return Date.now() - Lr <= 2592e6
-        })), this.oa.overwrite(this._heartbeatsCache)
-      }
-      async getHeartbeatsHeader() {
-        if (null === this._heartbeatsCache && await this._heartbeatsCachePromise, null === this._heartbeatsCache || 0 === this._heartbeatsCache.heartbeats.length) return "";
-        const rr = fL(),
-          {
-            heartbeatsToSend: Lr,
-            unsentEntries: tr
-          } = function(rr) {
-            let Lr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1024;
-            const tr = [];
-            let pr = rr.slice();
-            for (const sr of rr) {
-              const rr = tr.find((rr => rr.agent === sr.agent));
-              if (rr) {
-                if (rr.dates.push(sr.date), HL(tr) > Lr) {
-                  rr.dates.pop();
-                  break
-                }
-              } else if (tr.push({
-                  agent: sr.agent,
-                  dates: [sr.date]
-                }), HL(tr) > Lr) {
-                tr.pop();
+    async function CU(UU) {
+      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const qU = UU.getInternalTexture();
+      if (!qU) return null;
+      const RU = await UU.readPixels(oU, yU);
+      return RU ? pU(RU, UU.getSize(), qU.invertY) : null
+    }
+    var wU = yU(43807),
+      KU = yU(43411);
+    let FU = (() => {
+        var UU;
+        let oU, yU, pU, FU, eU, lU, sU, rU, aU, OU, JU, GU, YU, QU = kU.c,
+          AU = [],
+          HU = [],
+          bU = [],
+          xU = [],
+          NU = [],
+          zU = [],
+          vU = [],
+          tU = [],
+          gU = [],
+          LU = [],
+          IU = [],
+          BU = [],
+          jU = [],
+          SU = [],
+          dU = [],
+          uU = [],
+          XU = [],
+          EU = [],
+          WU = [],
+          cU = [],
+          iU = [],
+          fU = [],
+          Uo = [],
+          oo = [],
+          yo = [];
+        return UU = class extends QU {
+          static _CreateVideoTexture(oU, yU, qU) {
+            arguments.length > 5 && void 0 !== arguments[5] || UU.TRILINEAR_SAMPLINGMODE;
+            throw (0, ZU.k)("VideoTexture")
+          }
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get mimeType() {
+            return this._mimeType
+          }
+          set isBlocking(UU) {
+            this._isBlocking = UU
+          }
+          get isBlocking() {
+            return this._isBlocking
+          }
+          get invertY() {
+            return this._invertY
+          }
+          constructor(oU, yU, RU, VU) {
+            let kU, MU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : UU.TRILINEAR_SAMPLINGMODE,
+              ZU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              TU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              hU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              PU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              pU = arguments.length > 9 ? arguments[9] : void 0,
+              mU = arguments.length > 10 ? arguments[10] : void 0,
+              CU = arguments.length > 11 ? arguments[11] : void 0,
+              KU = arguments.length > 12 ? arguments[12] : void 0,
+              FU = arguments.length > 13 ? arguments[13] : void 0;
+            super(yU), this.url = ((0, qU.j)(this, AU), (0, qU.j)(this, HU, null)), this.uOffset = ((0, qU.j)(this, bU), (0, qU.j)(this, xU, 0)), this.vOffset = ((0, qU.j)(this, NU), (0, qU.j)(this, zU, 0)), this.uScale = ((0, qU.j)(this, vU), (0, qU.j)(this, tU, 1)), this.vScale = ((0, qU.j)(this, gU), (0, qU.j)(this, LU, 1)), this.uAng = ((0, qU.j)(this, IU), (0, qU.j)(this, BU, 0)), this.vAng = ((0, qU.j)(this, jU), (0, qU.j)(this, SU, 0)), this.wAng = ((0, qU.j)(this, dU), (0, qU.j)(this, uU, 0)), this.uRotationCenter = ((0, qU.j)(this, XU), (0, qU.j)(this, EU, .5)), this.vRotationCenter = ((0, qU.j)(this, WU), (0, qU.j)(this, cU, .5)), this.wRotationCenter = ((0, qU.j)(this, iU), (0, qU.j)(this, fU, .5)), this.homogeneousRotationInUVTransform = ((0, qU.j)(this, Uo), (0, qU.j)(this, oo, !1)), this.inspectableCustomProperties = ((0, qU.j)(this, yo), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new DU.e, this._isBlocking = !0, this.name = oU || "", this.url = oU;
+            let eU = !1,
+              lU = null,
+              sU = !0;
+            "object" === typeof RU && null !== RU ? (kU = RU.noMipmap ?? !1, VU = RU.invertY ?? !wU.d, MU = RU.samplingMode ?? UU.TRILINEAR_SAMPLINGMODE, ZU = RU.onLoad ?? null, TU = RU.onError ?? null, hU = RU.buffer ?? null, PU = RU.deleteBuffer ?? !1, pU = RU.format, mU = RU.mimeType, CU = RU.loaderOptions, KU = RU.creationFlags, eU = RU.useSRGBBuffer ?? !1, lU = RU.internalTexture ?? null, sU = RU.gammaSpace ?? sU, FU = RU.forcedExtension ?? FU) : kU = !!RU, this._gammaSpace = sU, this._noMipmap = kU, this._invertY = void 0 === VU ? !wU.d : VU, this._initialSamplingMode = MU, this._buffer = hU, this._deleteBuffer = PU, this._mimeType = mU, this._loaderOptions = CU, this._creationFlags = KU, this._useSRGBBuffer = eU, this._forcedExtension = FU, void 0 !== pU && (this._format = pU);
+            const rU = this.iW(),
+              aU = this._getEngine();
+            if (!aU) return;
+            aU.onBeforeTextureInitObservable.notifyObservers(this);
+            const OU = () => {
+                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), ZU && ZU(), !this.isBlocking && rU && rU.resetCachedMaterial()
+              },
+              JU = (oU, yU) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: oU,
+                  exception: yU
+                }, TU && TU(oU, yU), UU.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            if (!this.url && !lU) return this._delayedOnLoad = OU, void(this._delayedOnError = JU);
+            if (this._texture = lU ?? this._getFromCache(this.url, kU, MU, this._invertY, eU, this.isCube), this._texture)
+              if (this._texture.isReady) nU.b.SetImmediate((() => OU()));
+              else {
+                const UU = this._texture.onLoadedObservable.add(OU);
+                this._texture.onErrorObservable.add((oU => {
+                  JU(oU.message, oU.exception), this._texture?.onLoadedObservable.remove(UU)
+                }))
+              }
+            else if (rU && rU.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = OU, this._delayedOnError = JU;
+            else {
+              try {
+                this._texture = aU.createTexture(this.url, kU, this._invertY, rU, MU, OU, JU, this._buffer, void 0, this._format, this._forcedExtension, mU, CU, KU, eU)
+              } catch (GU) {
+                throw JU("error loading", GU), GU
+              }
+              PU && (this._buffer = null)
+            }
+          }
+          updateURL(UU) {
+            let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              yU = arguments.length > 2 ? arguments[2] : void 0,
+              qU = arguments.length > 3 ? arguments[3] : void 0;
+            this.url && (this.releaseInternalTexture(), this.iW().markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = UU), this.url = UU, this._buffer = oU, this._forcedExtension = qU, this.delayLoadState = 4;
+            const RU = this._delayedOnLoad;
+            this._delayedOnLoad = () => {
+              RU ? RU() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), yU && yU()
+            }, this.delayLoad()
+          }
+          delayLoad() {
+            if (4 !== this.delayLoadState) return;
+            const UU = this.iW();
+            if (!UU) return;
+            let oU = this.url;
+            !oU && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (oU = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(oU, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? nU.b.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = UU.Ep().createTexture(oU, this._noMipmap, this._invertY, UU, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+          }
+          _prepareRowForTextureGeneration(UU, oU, yU, qU) {
+            UU *= this._cachedUScale, oU *= this._cachedVScale, UU -= this.uRotationCenter * this._cachedUScale, oU -= this.vRotationCenter * this._cachedVScale, yU -= this.wRotationCenter, VU.q.TransformCoordinatesFromFloatsToRef(UU, oU, yU, this._rowGenerationMatrix, qU), qU.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, qU.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, qU.z += this.wRotationCenter
+          }
+          getTextureMatrix() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * UU === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
+            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * UU, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = VU.e.Zero(), this._rowGenerationMatrix = new VU.e, this._t0 = VU.q.Zero(), this._t1 = VU.q.Zero(), this._t2 = VU.q.Zero()), VU.e.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (VU.e.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, VU.l.Matrix[0]), VU.e.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, VU.l.Matrix[1]), VU.e.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, VU.l.Matrix[2]), VU.e.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, VU.l.Matrix[3]), VU.l.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(VU.l.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(VU.l.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(VU.l.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.zZU(this._t0), this._t2.zZU(this._t0), VU.e.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+            const oU = this.iW();
+            if (!oU) return this._cachedTextureMatrix;
+            const yU = this._cachedIdentity3x2;
+            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && yU !== this._cachedIdentity3x2 && oU.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))), this._cachedTextureMatrix
+          }
+          getReflectionTextureMatrix() {
+            const oU = this.iW();
+            if (!oU) return this._cachedReflectionTextureMatrix;
+            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
+              if (this.coordinatesMode !== UU.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
+              if (this._cachedReflectionProjectionMatrixId === oU.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+            }
+            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = VU.e.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = VU.e.Zero());
+            const yU = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
+              case UU.PLANAR_MODE:
+                VU.e.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+                break;
+              case UU.PROJECTION_MODE: {
+                VU.e.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+                const UU = oU.getProjectionMatrix();
+                this._cachedReflectionProjectionMatrixId = UU.updateFlag, UU.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
                 break
               }
-              pr = pr.slice(1)
+              default:
+                VU.e.IdentityToRef(this._cachedReflectionTextureMatrix)
             }
-            return {
-              heartbeatsToSend: tr,
-              unsentEntries: pr
+            return yU && oU.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))), this._cachedReflectionTextureMatrix
+          }
+          clone() {
+            const oU = {
+              noMipmap: this._noMipmap,
+              invertY: this._invertY,
+              samplingMode: this.samplingMode,
+              onLoad: void 0,
+              onError: void 0,
+              buffer: this._texture ? this._texture._buffer : void 0,
+              deleteBuffer: this._deleteBuffer,
+              format: this.textureFormat,
+              mimeType: this.mimeType,
+              loaderOptions: this._loaderOptions,
+              creationFlags: this._creationFlags,
+              useSRGBBuffer: this._useSRGBBuffer
+            };
+            return KU.c.Clone((() => new UU(this._texture ? this._texture.url : null, this.iW(), oU)), this)
+          }
+          serialize() {
+            const oU = this.name;
+            UU.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
+            const yU = super.serialize(UU._SerializeInternalTextureUniqueId);
+            if (!yU) return null;
+            if (UU.SerializeBuffers || UU.ForceSerializeBuffers)
+              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) yU.base64String = this._buffer, yU.name = yU.name.replace("data:", "");
+              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
+              const UU = this.mimeType || "image/png";
+              yU.base64String = `data:${UU};base64,${(0,PU.i)(this._buffer)}`
+            } else(UU.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (yU.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? mU(this) : CU(this));
+            return yU.invertY = this._invertY, yU.samplingMode = this.samplingMode, yU._creationFlags = this._creationFlags, yU._useSRGBBuffer = this._useSRGBBuffer, UU._SerializeInternalTextureUniqueId && (yU.internalTextureUniqueId = this._texture?.uniqueId), yU.internalTextureLabel = this._texture?.label, yU.noMipmap = this._noMipmap, this.name = oU, yU
+          }
+          getClassName() {
+            return "Texture"
+          }
+          dispose() {
+            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
+          }
+          static Parse(oU, yU, qU) {
+            if (oU.customType) {
+              const UU = TU.e.Instantiate(oU.customType).Parse(oU, yU, qU);
+              return oU.samplingMode && UU.updateSamplingMode && UU._samplingMode && UU._samplingMode !== oU.samplingMode && UU.updateSamplingMode(oU.samplingMode), UU
             }
-          }(this._heartbeatsCache.heartbeats),
-          pr = (0, Kr.r)(JSON.stringify({
-            version: 2,
-            heartbeats: Lr
-          }));
-        return this._heartbeatsCache.lastSentHeartbeatDate = rr, tr.length > 0 ? (this._heartbeatsCache.heartbeats = tr, await this.oa.overwrite(this._heartbeatsCache)) : (this._heartbeatsCache.heartbeats = [], this.oa.overwrite(this._heartbeatsCache)), pr
-      }
-    }
-
-    function fL() {
-      return (new Date).toISOString().substring(0, 10)
-    }
-    class uL {
-      constructor(rr) {
-        this.app = rr, this._canUseIndexedDBPromise = this.runIndexedDBEnvironmentCheck()
-      }
-      async runIndexedDBEnvironmentCheck() {
-        return !!(0, Kr.ab)() && (0, Kr.pb)().then((() => !0)).catch((() => !1))
-      }
-      async read() {
-        if (await this._canUseIndexedDBPromise) {
-          return await async function(rr) {
-            try {
-              const Lr = await jL();
-              return await Lr.transaction(wL).objectStore(wL).get(cL(rr))
-            } catch (Lr) {
-              if (Lr instanceof Kr.j) fr.warn(Lr.message);
-              else {
-                const rr = SL.create("idb-get", {
-                  originalErrorMessage: null === Lr || void 0 === Lr ? void 0 : Lr.message
-                });
-                fr.warn(rr.message)
+            if (oU.isCube && !oU.isRenderTarget) return UU._CubeTextureParser(oU, yU, qU);
+            const RU = void 0 !== oU.internalTextureUniqueId;
+            if (!oU.name && !oU.isRenderTarget && !RU) return null;
+            let DU;
+            if (RU) {
+              const UU = yU.Ep().getLoadedTexturesCache();
+              for (const yU of UU)
+                if (yU.uniqueId === oU.internalTextureUniqueId) {
+                  DU = yU;
+                  break
+                }
+            }
+            const VU = UU => {
+              if (UU && UU._texture && (UU._texture._cachedWrapU = null, UU._texture._cachedWrapV = null, UU._texture._cachedWrapR = null), oU.samplingMode) {
+                const yU = oU.samplingMode;
+                UU && UU.samplingMode !== yU && UU.updateSamplingMode(yU)
               }
-            }
-          }(this.app) || {
-            heartbeats: []
+              if (UU && oU.animations)
+                for (let yU = 0; yU < oU.animations.length; yU++) {
+                  const qU = oU.animations[yU],
+                    RU = (0, MU.b)("BABYLON.Animation");
+                  RU && UU.animations.push(RU.Parse(qU))
+                }
+              UU && UU._texture && (RU && !DU && UU._texture._setUniqueId(oU.internalTextureUniqueId), UU._texture.label = oU.internalTextureLabel)
+            };
+            return KU.c.Parse((() => {
+              let RU = !0;
+              if (oU.noMipmap && (RU = !1), oU.mirrorPlane) {
+                const qU = UU._CreateMirror(oU.name, oU.renderTargetSize, yU, RU);
+                return qU._waitingRenderList = oU.renderList, qU.mirrorPlane = hU.b.FromArray(oU.mirrorPlane), VU(qU), qU
+              }
+              if (oU.isRenderTarget && !oU.base64String) {
+                let qU = null;
+                if (oU.isCube) {
+                  if (yU.reflectionProbes)
+                    for (let UU = 0; UU < yU.reflectionProbes.length; UU++) {
+                      const qU = yU.reflectionProbes[UU];
+                      if (qU.name === oU.name) return qU.cubeTexture
+                    }
+                } else qU = UU._CreateRenderTargetTexture(oU.name, oU.renderTargetSize, yU, RU, oU._creationFlags ?? 0), qU._waitingRenderList = oU.renderList;
+                return VU(qU), qU
+              }
+              if (oU.isVideo) {
+                const DU = UU._CreateVideoTexture(qU + (oU.url || oU.name), qU + (oU.src || oU.url), yU, RU, oU.invertY, oU.samplingMode, oU.settings || {});
+                return VU(DU), DU
+              } {
+                let kU;
+                if ("string" === typeof oU.base64String && oU.base64String && !DU) {
+                  const qU = {
+                      buffer: oU.base64String,
+                      noMipmap: !RU,
+                      invertY: oU.invertY,
+                      samplingMode: oU.samplingMode,
+                      useSRGBBuffer: oU._useSRGBBuffer ?? !1,
+                      creationFlags: oU._creationFlags ?? 0,
+                      onLoad: () => {
+                        VU(kU)
+                      }
+                    },
+                    DU = oU.base64String,
+                    MU = DU.startsWith("data:") ? DU.substring(5) : DU;
+                  kU = UU.CreateFromBase64String("", MU, yU, qU), kU.name = oU.name
+                } else {
+                  let MU;
+                  MU = oU.name && (oU.name.indexOf("://") > 0 || oU.name.startsWith("data:")) ? oU.name : qU + oU.name, oU.url && (oU.url.startsWith("data:") || UU.UseSerializedUrlIfAny) && (MU = oU.url);
+                  const ZU = {
+                    noMipmap: !RU,
+                    invertY: oU.invertY,
+                    samplingMode: oU.samplingMode,
+                    useSRGBBuffer: oU._useSRGBBuffer ?? !1,
+                    creationFlags: oU._creationFlags ?? 0,
+                    onLoad: () => {
+                      VU(kU)
+                    },
+                    internalTexture: DU
+                  };
+                  kU = new UU(MU, yU, ZU)
+                }
+                return kU
+              }
+            }), oU, yU)
           }
-        }
-        return {
-          heartbeats: []
-        }
-      }
-      async overwrite(rr) {
-        var Lr;
-        if (await this._canUseIndexedDBPromise) {
-          const tr = await this.read();
-          return gL(this.app, {
-            lastSentHeartbeatDate: null !== (Lr = rr.lastSentHeartbeatDate) && void 0 !== Lr ? Lr : tr.lastSentHeartbeatDate,
-            heartbeats: rr.heartbeats
-          })
-        }
-      }
-      async add(rr) {
-        var Lr;
-        if (await this._canUseIndexedDBPromise) {
-          const tr = await this.read();
-          return gL(this.app, {
-            lastSentHeartbeatDate: null !== (Lr = rr.lastSentHeartbeatDate) && void 0 !== Lr ? Lr : tr.lastSentHeartbeatDate,
-            heartbeats: [...tr.heartbeats, ...rr.heartbeats]
-          })
-        }
-      }
-    }
-
-    function HL(rr) {
-      return (0, Kr.r)(JSON.stringify({
-        version: 2,
-        heartbeats: rr
-      })).length
-    }
-    var EL;
-    EL = "", sL(new pr.g("platform-logger", (rr => new gr(rr)), "PRIVATE")), sL(new pr.g("heartbeat", (rr => new lL(rr)), "PRIVATE")), eL(cr, lr, EL), eL(cr, lr, "esm2017"), eL("fire-js", "")
-  },
-  43286: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      e: () => br,
-      g: () => sr
-    });
-    var pr = tr(43289);
-    class sr {
-      constructor(rr, Lr, tr) {
-        this.name = rr, this.instanceFactory = Lr, this.type = tr, this.multipleInstances = !1, this.serviceProps = {}, this.instantiationMode = "LAZY", this.onInstanceCreated = null
-      }
-      setInstantiationMode(rr) {
-        return this.instantiationMode = rr, this
-      }
-      setMultipleInstances(rr) {
-        return this.multipleInstances = rr, this
-      }
-      setServiceProps(rr) {
-        return this.serviceProps = rr, this
-      }
-      setInstanceCreatedCallback(rr) {
-        return this.onInstanceCreated = rr, this
-      }
-    }
-    const Kr = "[DEFAULT]";
-    class Cr {
-      constructor(rr, Lr) {
-        this.name = rr, this.container = Lr, this.component = null, this.instances = new Map, this.instancesDeferred = new Map, this.instancesOptions = new Map, this.onInitCallbacks = new Map
-      }
-      get(rr) {
-        const Lr = this.normalizeInstanceIdentifier(rr);
-        if (!this.instancesDeferred.has(Lr)) {
-          const rr = new pr.d;
-          if (this.instancesDeferred.set(Lr, rr), this.isInitialized(Lr) || this.shouldAutoInitialize()) try {
-            const tr = this.getOrInitializeService({
-              instanceIdentifier: Lr
-            });
-            tr && rr.resolve(tr)
-          } catch (tr) {}
-        }
-        return this.instancesDeferred.get(Lr).promise
-      }
-      getImmediate(rr) {
-        var Lr;
-        const tr = this.normalizeInstanceIdentifier(null === rr || void 0 === rr ? void 0 : rr.identifier),
-          pr = null !== (Lr = null === rr || void 0 === rr ? void 0 : rr.optional) && void 0 !== Lr && Lr;
-        if (!this.isInitialized(tr) && !this.shouldAutoInitialize()) {
-          if (pr) return null;
-          throw Error(`Service ${this.name} is not available`)
-        }
-        try {
-          return this.getOrInitializeService({
-            instanceIdentifier: tr
-          })
-        } catch (sr) {
-          if (pr) return null;
-          throw sr
-        }
-      }
-      getComponent() {
-        return this.component
-      }
-      setComponent(rr) {
-        if (rr.name !== this.name) throw Error(`Mismatching Component ${rr.name} for Provider ${this.name}.`);
-        if (this.component) throw Error(`Component for ${this.name} has already been provided`);
-        if (this.component = rr, this.shouldAutoInitialize()) {
-          if (function(rr) {
-              return "EAGER" === rr.instantiationMode
-            }(rr)) try {
-            this.getOrInitializeService({
-              instanceIdentifier: Kr
-            })
-          } catch (Lr) {}
-          for (const [rr, tr] of this.instancesDeferred.entries()) {
-            const pr = this.normalizeInstanceIdentifier(rr);
-            try {
-              const rr = this.getOrInitializeService({
-                instanceIdentifier: pr
-              });
-              tr.resolve(rr)
-            } catch (Lr) {}
+          static CreateFromBase64String(oU, yU, qU, RU, DU) {
+            let VU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU.TRILINEAR_SAMPLINGMODE;
+            return new UU("data:" + yU, qU, RU, DU, VU, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, oU, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
           }
-        }
-      }
-      clearInstance() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Kr;
-        this.instancesDeferred.delete(rr), this.instancesOptions.delete(rr), this.instances.delete(rr)
-      }
-      async delete() {
-        const rr = Array.from(this.instances.values());
-        await Promise.all([...rr.filter((rr => "INTERNAL" in rr)).map((rr => rr.INTERNAL.delete())), ...rr.filter((rr => "_delete" in rr)).map((rr => rr._delete()))])
-      }
-      isComponentSet() {
-        return null != this.component
-      }
-      isInitialized() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Kr;
-        return this.instances.has(rr)
-      }
-      getOptions() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Kr;
-        return this.instancesOptions.get(rr) || {}
-      }
-      initialize() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const {
-          options: Lr = {}
-        } = rr, tr = this.normalizeInstanceIdentifier(rr.instanceIdentifier);
-        if (this.isInitialized(tr)) throw Error(`${this.name}(${tr}) has already been initialized`);
-        if (!this.isComponentSet()) throw Error(`Component ${this.name} has not been registered yet`);
-        const pr = this.getOrInitializeService({
-          instanceIdentifier: tr,
-          options: Lr
-        });
-        for (const [sr, Kr] of this.instancesDeferred.entries()) {
-          tr === this.normalizeInstanceIdentifier(sr) && Kr.resolve(pr)
-        }
-        return pr
-      }
-      MN(rr, Lr) {
-        var tr;
-        const pr = this.normalizeInstanceIdentifier(Lr),
-          sr = null !== (tr = this.onInitCallbacks.get(pr)) && void 0 !== tr ? tr : new Set;
-        sr.add(rr), this.onInitCallbacks.set(pr, sr);
-        const Kr = this.instances.get(pr);
-        return Kr && rr(Kr, pr), () => {
-          sr.delete(rr)
-        }
-      }
-      invokeOnInitCallbacks(rr, Lr) {
-        const tr = this.onInitCallbacks.get(Lr);
-        if (tr)
-          for (const sr of tr) try {
-            sr(rr, Lr)
-          } catch (pr) {}
-      }
-      getOrInitializeService(rr) {
-        let {
-          instanceIdentifier: Lr,
-          options: tr = {}
-        } = rr, pr = this.instances.get(Lr);
-        if (!pr && this.component && (pr = this.component.instanceFactory(this.container, {
-            instanceIdentifier: (sr = Lr, sr === Kr ? void 0 : sr),
-            options: tr
-          }), this.instances.set(Lr, pr), this.instancesOptions.set(Lr, tr), this.invokeOnInitCallbacks(pr, Lr), this.component.onInstanceCreated)) try {
-          this.component.onInstanceCreated(this.container, Lr, pr)
-        } catch (Cr) {}
-        var sr;
-        return pr || null
-      }
-      normalizeInstanceIdentifier() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Kr;
-        return this.component ? this.component.multipleInstances ? rr : Kr : rr
-      }
-      shouldAutoInitialize() {
-        return !!this.component && "EXPLICIT" !== this.component.instantiationMode
-      }
-    }
-    class br {
-      constructor(rr) {
-        this.name = rr, this.providers = new Map
-      }
-      Qm(rr) {
-        const Lr = this.getProvider(rr.name);
-        if (Lr.isComponentSet()) throw new Error(`Component ${rr.name} has already been registered with ${this.name}`);
-        Lr.setComponent(rr)
-      }
-      addOrOverwriteComponent(rr) {
-        this.getProvider(rr.name).isComponentSet() && this.providers.delete(rr.name), this.Qm(rr)
-      }
-      getProvider(rr) {
-        if (this.providers.has(rr)) return this.providers.get(rr);
-        const Lr = new Cr(rr, this);
-        return this.providers.set(rr, Lr), Lr
-      }
-      getProviders() {
-        return Array.from(this.providers.values())
-      }
+          static LoadFromDataString(oU, yU, qU) {
+            let RU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              DU = arguments.length > 4 ? arguments[4] : void 0,
+              VU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              kU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : UU.TRILINEAR_SAMPLINGMODE,
+              MU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              ZU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+              nU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+              TU = arguments.length > 10 ? arguments[10] : void 0,
+              hU = arguments.length > 11 ? arguments[11] : void 0;
+            return "data:" !== oU.substring(0, 5) && (oU = "data:" + oU), new UU(oU, qU, DU, VU, kU, MU, ZU, yU, RU, nU, void 0, void 0, TU, hU)
+          }
+        }, (() => {
+          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(QU[Symbol.metadata] ?? null) : void 0;
+          oU = [(0, RU.L)()], yU = [(0, RU.L)()], pU = [(0, RU.L)()], FU = [(0, RU.L)()], eU = [(0, RU.L)()], lU = [(0, RU.L)()], sU = [(0, RU.L)()], rU = [(0, RU.L)()], aU = [(0, RU.L)()], OU = [(0, RU.L)()], JU = [(0, RU.L)()], GU = [(0, RU.L)()], YU = [(0, RU.L)()], (0, qU.g)(UU, null, YU, {
+            kind: "getter",
+            name: "isBlocking",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "isBlocking" in UU,
+              get: UU => UU.isBlocking
+            },
+            metadata: DU
+          }, null, AU), (0, qU.g)(null, null, oU, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "url" in UU,
+              get: UU => UU.url,
+              set: (UU, oU) => {
+                UU.url = oU
+              }
+            },
+            metadata: DU
+          }, HU, bU), (0, qU.g)(null, null, yU, {
+            kind: "field",
+            name: "uOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "uOffset" in UU,
+              get: UU => UU.uOffset,
+              set: (UU, oU) => {
+                UU.uOffset = oU
+              }
+            },
+            metadata: DU
+          }, xU, NU), (0, qU.g)(null, null, pU, {
+            kind: "field",
+            name: "vOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "vOffset" in UU,
+              get: UU => UU.vOffset,
+              set: (UU, oU) => {
+                UU.vOffset = oU
+              }
+            },
+            metadata: DU
+          }, zU, vU), (0, qU.g)(null, null, FU, {
+            kind: "field",
+            name: "uScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "uScale" in UU,
+              get: UU => UU.uScale,
+              set: (UU, oU) => {
+                UU.uScale = oU
+              }
+            },
+            metadata: DU
+          }, tU, gU), (0, qU.g)(null, null, eU, {
+            kind: "field",
+            name: "vScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "vScale" in UU,
+              get: UU => UU.vScale,
+              set: (UU, oU) => {
+                UU.vScale = oU
+              }
+            },
+            metadata: DU
+          }, LU, IU), (0, qU.g)(null, null, lU, {
+            kind: "field",
+            name: "uAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "uAng" in UU,
+              get: UU => UU.uAng,
+              set: (UU, oU) => {
+                UU.uAng = oU
+              }
+            },
+            metadata: DU
+          }, BU, jU), (0, qU.g)(null, null, sU, {
+            kind: "field",
+            name: "vAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "vAng" in UU,
+              get: UU => UU.vAng,
+              set: (UU, oU) => {
+                UU.vAng = oU
+              }
+            },
+            metadata: DU
+          }, SU, dU), (0, qU.g)(null, null, rU, {
+            kind: "field",
+            name: "wAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "wAng" in UU,
+              get: UU => UU.wAng,
+              set: (UU, oU) => {
+                UU.wAng = oU
+              }
+            },
+            metadata: DU
+          }, uU, XU), (0, qU.g)(null, null, aU, {
+            kind: "field",
+            name: "uRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "uRotationCenter" in UU,
+              get: UU => UU.uRotationCenter,
+              set: (UU, oU) => {
+                UU.uRotationCenter = oU
+              }
+            },
+            metadata: DU
+          }, EU, WU), (0, qU.g)(null, null, OU, {
+            kind: "field",
+            name: "vRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "vRotationCenter" in UU,
+              get: UU => UU.vRotationCenter,
+              set: (UU, oU) => {
+                UU.vRotationCenter = oU
+              }
+            },
+            metadata: DU
+          }, cU, iU), (0, qU.g)(null, null, JU, {
+            kind: "field",
+            name: "wRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "wRotationCenter" in UU,
+              get: UU => UU.wRotationCenter,
+              set: (UU, oU) => {
+                UU.wRotationCenter = oU
+              }
+            },
+            metadata: DU
+          }, fU, Uo), (0, qU.g)(null, null, GU, {
+            kind: "field",
+            name: "homogeneousRotationInUVTransform",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "homogeneousRotationInUVTransform" in UU,
+              get: UU => UU.homogeneousRotationInUVTransform,
+              set: (UU, oU) => {
+                UU.homogeneousRotationInUVTransform = oU
+              }
+            },
+            metadata: DU
+          }, oo, yo), DU && Object.defineProperty(UU, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: DU
+          })
+        })(), UU.SerializeBuffers = !0, UU.ForceSerializeBuffers = !1, UU.OnTextureLoadErrorObservable = new DU.e, UU._SerializeInternalTextureUniqueId = !1, UU._CubeTextureParser = (UU, oU, yU) => {
+          throw (0, ZU.k)("CubeTexture")
+        }, UU._CreateMirror = (UU, oU, yU, qU) => {
+          throw (0, ZU.k)("MirrorTexture")
+        }, UU._CreateRenderTargetTexture = (UU, oU, yU, qU, RU) => {
+          throw (0, ZU.k)("RenderTargetTexture")
+        }, UU.NEAREST_SAMPLINGMODE = 1, UU.NEAREST_NEAREST_MIPLINEAR = 8, UU.BILINEAR_SAMPLINGMODE = 2, UU.LINEAR_LINEAR_MIPNEAREST = 11, UU.TRILINEAR_SAMPLINGMODE = 3, UU.LINEAR_LINEAR_MIPLINEAR = 3, UU.NEAREST_NEAREST_MIPNEAREST = 4, UU.NEAREST_LINEAR_MIPNEAREST = 5, UU.NEAREST_LINEAR_MIPLINEAR = 6, UU.NEAREST_LINEAR = 7, UU.NEAREST_NEAREST = 1, UU.LINEAR_NEAREST_MIPNEAREST = 9, UU.LINEAR_NEAREST_MIPLINEAR = 10, UU.LINEAR_LINEAR = 2, UU.LINEAR_NEAREST = 12, UU.EXPLICIT_MODE = 0, UU.SPHERICAL_MODE = 1, UU.PLANAR_MODE = 2, UU.CUBIC_MODE = 3, UU.PROJECTION_MODE = 4, UU.SKYBOX_MODE = 5, UU.INVCUBIC_MODE = 6, UU.EQUIRECTANGULAR_MODE = 7, UU.FIXED_EQUIRECTANGULAR_MODE = 8, UU.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, UU.CLAMP_ADDRESSMODE = 0, UU.WRAP_ADDRESSMODE = 1, UU.MIRROR_ADDRESSMODE = 2, UU.UseSerializedUrlIfAny = !1, UU
+      })(),
+      eU = !1;
+
+    function lU() {
+      eU || (eU = !0, (0, MU.e)("BABYLON.Texture", FU), KU.c._TextureParser = FU.Parse)
     }
   },
-  43292: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      b: () => sr,
-      c: () => Sr,
-      g: () => Rr,
-      i: () => Nr
+  43402: (UU, oU, yU) => {
+    yU.d(oU, {
+      d: () => qU
     });
-    const pr = [];
-    var sr;
-    ! function(rr) {
-      rr[rr.DEBUG = 0] = "DEBUG", rr[rr.VERBOSE = 1] = "VERBOSE", rr[rr.INFO = 2] = "INFO", rr[rr.WARN = 3] = "WARN", rr[rr.ERROR = 4] = "ERROR", rr[rr.SILENT = 5] = "SILENT"
-    }(sr || (sr = {}));
-    const Kr = {
-        debug: sr.DEBUG,
-        verbose: sr.VERBOSE,
-        info: sr.INFO,
-        warn: sr.WARN,
-        error: sr.ERROR,
-        silent: sr.SILENT
-      },
-      Cr = sr.INFO,
-      br = {
-        [sr.DEBUG]: "log",
-        [sr.VERBOSE]: "log",
-        [sr.INFO]: "info",
-        [sr.WARN]: "warn",
-        [sr.ERROR]: "error"
-      },
-      kr = function(rr, Lr) {
-        if (Lr < rr.logLevel) return;
-        const tr = (new Date).toISOString(),
-          pr = br[Lr];
-        if (!pr) throw new Error(`Attempted to log a message with an invalid logType (value: ${Lr})`);
-        for (var sr = arguments.length, Kr = new Array(sr > 2 ? sr - 2 : 0), Cr = 2; Cr < sr; Cr++) Kr[Cr - 2] = arguments[Cr];
-        console[pr](`[${tr}]  ${rr.name}:`, ...Kr)
-      };
-    class Sr {
-      constructor(rr) {
-        this.name = rr, this._logLevel = Cr, this._logHandler = kr, this._userLogHandler = null, pr.push(this)
+    class qU {
+      constructor(UU, oU) {
+        this.width = UU, this.height = oU
       }
-      get logLevel() {
-        return this._logLevel
+      toString() {
+        return `{W: ${this.width}, H: ${this.height}}`
       }
-      set logLevel(rr) {
-        if (!(rr in sr)) throw new TypeError(`Invalid value "${rr}" assigned to \`logLevel\``);
-        this._logLevel = rr
+      getClassName() {
+        return "Size"
       }
-      setLogLevel(rr) {
-        this._logLevel = "string" === typeof rr ? Kr[rr] : rr
+      getHashCode() {
+        let UU = 0 | this.width;
+        return UU = 397 * UU ^ this.height, UU
       }
-      get logHandler() {
-        return this._logHandler
+      Av(UU) {
+        this.width = UU.width, this.height = UU.height
       }
-      set logHandler(rr) {
-        if ("function" !== typeof rr) throw new TypeError("Value assigned to `logHandler` must be a function");
-        this._logHandler = rr
+      KqU(UU, oU) {
+        return this.width = UU, this.height = oU, this
       }
-      get userLogHandler() {
-        return this._userLogHandler
+      set(UU, oU) {
+        return this.KqU(UU, oU)
       }
-      set userLogHandler(rr) {
-        this._userLogHandler = rr
+      multiplyByFloats(UU, oU) {
+        return new qU(this.width * UU, this.height * oU)
       }
-      debug() {
-        for (var rr = arguments.length, Lr = new Array(rr), tr = 0; tr < rr; tr++) Lr[tr] = arguments[tr];
-        this._userLogHandler && this._userLogHandler(this, sr.DEBUG, ...Lr), this._logHandler(this, sr.DEBUG, ...Lr)
+      clone() {
+        return new qU(this.width, this.height)
       }
-      log() {
-        for (var rr = arguments.length, Lr = new Array(rr), tr = 0; tr < rr; tr++) Lr[tr] = arguments[tr];
-        this._userLogHandler && this._userLogHandler(this, sr.VERBOSE, ...Lr), this._logHandler(this, sr.VERBOSE, ...Lr)
+      equals(UU) {
+        return !!UU && (this.width === UU.width && this.height === UU.height)
       }
-      info() {
-        for (var rr = arguments.length, Lr = new Array(rr), tr = 0; tr < rr; tr++) Lr[tr] = arguments[tr];
-        this._userLogHandler && this._userLogHandler(this, sr.INFO, ...Lr), this._logHandler(this, sr.INFO, ...Lr)
+      get surface() {
+        return this.width * this.height
       }
-      warn() {
-        for (var rr = arguments.length, Lr = new Array(rr), tr = 0; tr < rr; tr++) Lr[tr] = arguments[tr];
-        this._userLogHandler && this._userLogHandler(this, sr.WARN, ...Lr), this._logHandler(this, sr.WARN, ...Lr)
+      static Zero() {
+        return new qU(0, 0)
       }
-      error() {
-        for (var rr = arguments.length, Lr = new Array(rr), tr = 0; tr < rr; tr++) Lr[tr] = arguments[tr];
-        this._userLogHandler && this._userLogHandler(this, sr.ERROR, ...Lr), this._logHandler(this, sr.ERROR, ...Lr)
+      add(UU) {
+        return new qU(this.width + UU.width, this.height + UU.height)
       }
-    }
-
-    function Rr(rr) {
-      pr.forEach((Lr => {
-        Lr.setLogLevel(rr)
-      }))
-    }
-
-    function Nr(rr, Lr) {
-      for (const tr of pr) {
-        let pr = null;
-        Lr && Lr.level && (pr = Kr[Lr.level]), tr.userLogHandler = null === rr ? null : function(Lr, tr) {
-          for (var Kr = arguments.length, Cr = new Array(Kr > 2 ? Kr - 2 : 0), br = 2; br < Kr; br++) Cr[br - 2] = arguments[br];
-          const kr = Cr.map((rr => {
-            if (null == rr) return null;
-            if ("string" === typeof rr) return rr;
-            if ("number" === typeof rr || "boolean" === typeof rr) return rr.toString();
-            if (rr instanceof Error) return rr.message;
-            try {
-              return JSON.stringify(rr)
-            } catch (Lr) {
-              return null
-            }
-          })).filter((rr => rr)).join(" ");
-          tr >= (null !== pr && void 0 !== pr ? pr : Lr.logLevel) && rr({
-            level: sr[tr].toLowerCase(),
-            message: kr,
-            args: Cr,
-            type: Lr.name
-          })
-        }
+      subtract(UU) {
+        return new qU(this.width - UU.width, this.height - UU.height)
+      }
+      scale(UU) {
+        return new qU(this.width * UU, this.height * UU)
+      }
+      static Lerp(UU, oU, yU) {
+        const RU = UU.width + (oU.width - UU.width) * yU,
+          DU = UU.height + (oU.height - UU.height) * yU;
+        return new qU(RU, DU)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

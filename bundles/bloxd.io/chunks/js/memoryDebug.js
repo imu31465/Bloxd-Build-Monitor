@@ -1,80 +1,80 @@
-export const id = 51;
-export const ids = [51];
+export const id = 52;
+export const ids = [52];
 export const modules = {
-  5987: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      startMemoryDebug: () => qr
+  6210: (UU, oU, yU) => {
+    yU.r(oU), yU.d(oU, {
+      startMemoryDebug: () => PU
     });
-    var pr = tr(2622),
-      sr = tr(4217);
-    const Kr = 6e4,
-      Cr = 5,
-      br = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const kr = 900,
-      Sr = 30;
-    var Rr = tr(702);
-    const Nr = [];
-    let yr = 0;
+    var qU = yU(2814),
+      RU = yU(4308);
+    const DU = 6e4,
+      VU = 5,
+      kU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const MU = 900,
+      ZU = 30;
+    var nU = yU(779);
+    const TU = [];
+    let hU = 0;
 
-    function qr() {
-      (0, sr.u)() && (0, sr.B)(ar), Br(), setInterval(Br, Kr)
+    function PU() {
+      (0, RU.q)() && (0, RU.x)(mU), pU(), setInterval(pU, DU)
     }
 
-    function Br() {
-      var rr;
+    function pU() {
+      var UU;
       const {
-        client: Lr,
-        playedS: tr,
-        snapshot: Kr
-      } = (0, Rr.n)(), qr = null !== (rr = Kr.wasmMainMiB) && void 0 !== rr ? rr : function() {
+        client: oU,
+        playedS: yU,
+        snapshot: DU
+      } = (0, nU.n)(), PU = null !== (UU = DU.wasmMainMiB) && void 0 !== UU ? UU : function() {
         try {
-          return (0, Rr.P)((0, pr.z)().buffer.byteLength)
+          return (0, nU.R)((0, qU.r)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), Br = {
-        client: Lr,
-        playedS: tr,
+      }(), pU = {
+        client: oU,
+        playedS: yU,
         hidden: document.hidden,
         snapshot: {
-          ...Kr,
-          wasmMainMiB: qr
+          ...DU,
+          wasmMainMiB: PU
         }
-      }, er = function(rr) {
+      }, CU = function(UU) {
         let {
-          client: Lr,
-          playedS: tr,
-          hidden: pr,
-          snapshot: sr
-        } = rr;
-        const Kr = [`client=${null!==Lr&&void 0!==Lr?Lr:"none"}`];
-        null !== tr && Kr.push(`playedS=${tr}`);
-        const Cr = sr.pageAgeS;
-        "number" === typeof Cr && Kr.push(`pageAgeS=${Cr}`), Kr.push("hidden=" + (pr ? 1 : 0));
-        for (const kr of br) {
-          const rr = sr[kr];
-          "number" === typeof rr && Number.isFinite(rr) && Kr.push(`${kr}=${rr}`)
+          client: oU,
+          playedS: yU,
+          hidden: qU,
+          snapshot: RU
+        } = UU;
+        const DU = [`client=${null!==oU&&void 0!==oU?oU:"none"}`];
+        null !== yU && DU.push(`playedS=${yU}`);
+        const VU = RU.pageAgeS;
+        "number" === typeof VU && DU.push(`pageAgeS=${VU}`), DU.push("hidden=" + (qU ? 1 : 0));
+        for (const MU of kU) {
+          const UU = RU[MU];
+          "number" === typeof UU && Number.isFinite(UU) && DU.push(`${MU}=${UU}`)
         }
-        return Kr.join(" ")
-      }(Br);
-      if (!(0, sr.u)()) return void(0, sr.o)("memory", er);
-      Nr.push(er);
-      const Zr = yr < Sr && function(rr) {
+        return DU.join(" ")
+      }(pU);
+      if (!(0, RU.q)()) return void(0, RU.j)("memory", CU);
+      TU.push(CU);
+      const wU = hU < ZU && function(UU) {
         let {
-          client: Lr,
-          playedS: tr,
-          hidden: pr,
-          snapshot: sr
-        } = rr;
-        return "home" === Lr && !0 === sr.afterJoin && !pr && null !== tr && tr < kr
-      }(Br);
-      Zr && yr++, (Zr || Nr.length >= Cr) && ar()
+          client: oU,
+          playedS: yU,
+          hidden: qU,
+          snapshot: RU
+        } = UU;
+        return "home" === oU && !0 === RU.afterJoin && !qU && null !== yU && yU < MU
+      }(pU);
+      wU && hU++, (wU || TU.length >= VU) && mU()
     }
 
-    function ar() {
-      for (const rr of Nr.splice(0))(0, sr.o)("memory", rr)
+    function mU() {
+      for (const UU of TU.splice(0))(0, RU.j)("memory", UU)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,548 +1,992 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  38510: (rr, Lr, tr) => {
-    tr.d(Lr, {
-      c: () => Rr,
-      g: () => yr
+  38678: (UU, oU, yU) => {
+    function qU(UU, oU, yU) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(UU, oU).getContext("2d", yU);
+      const qU = document.createElement("canvas");
+      return qU.width = UU, qU.height = oU, qU.getContext("2d", yU)
+    }
+
+    function RU(UU, oU) {
+      return UU.getContext("2d", oU)
+    }
+    yU.d(oU, {
+      d: () => RU,
+      f: () => qU
+    })
+  },
+  38932: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => kU
     });
-    var pr = tr(72),
-      sr = tr(1583),
-      Kr = tr(1317),
-      Cr = tr(1548),
-      br = tr(5076),
-      kr = tr(6185),
-      Sr = tr(1423);
+    const qU = 1 << 20,
+      RU = 1 << 21,
+      DU = 1024,
+      VU = 2048;
 
-    function Rr(rr) {
-      let {
-        loading: Lr,
-        schematics: tr,
-        onSchematicPicked: pr,
-        selectedSchematicIdList: sr = [],
-        disableAutoExport: kr
-      } = rr;
-      const {
-        t: Rr
-      } = (0, Kr.z)();
-      return (0, Sr.jsxs)("div", {
-        className: "SchematicList",
-        children: [Lr && (0, Sr.jsx)(Cr.e, {}), !Lr && 0 === tr.length && (0, Sr.jsx)("div", {
-          className: "NoSchematicsText",
-          children: Rr("worldBuilder:noSavedSchematic")
-        }), !Lr && tr.map((rr => (0, Sr.jsx)(br.d, {
-          source: {
-            type: "schematic",
-            schematic: rr
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            pr(rr)
-          },
-          isSelected: sr.includes(rr.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: rr.isAutoExported && kr,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, rr.schematicId)))]
-      })
-    }
-
-    function Nr(rr) {
-      let {
-        ownedSchematics: Lr,
-        currentWorldSchematicId: tr,
-        onClose: sr
-      } = rr;
-      const {
-        t: Cr
-      } = (0, Kr.z)(), [br, Nr] = (0, pr.useState)(null);
-      return (0, Sr.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === br && (0, Sr.jsxs)(Sr.Fragment, {
-          children: [(0, Sr.jsx)("h1", {
-            className: "SchematicPopupTitle",
-            children: Cr("worldBuilder:schematicList")
-          }), (0, Sr.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Cr("worldBuilder:clickSchematicForOptions")
-          }), (0, Sr.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, Sr.jsx)(Rr, {
-              loading: !1,
-              schematics: Lr,
-              onSchematicPicked: rr => {
-                Nr(rr)
-              },
-              disableAutoExport: !1
-            })
-          })]
-        }), null !== br && (0, Sr.jsx)(kr.h, {
-          schematic: br,
-          inSourceWorld: br.schematicId === tr,
-          onSchematicUpdate: rr => {
-            Nr(rr)
-          },
-          onClose: () => {
-            Nr(null), sr()
-          }
-        })]
-      })
-    }
-
-    function yr(rr) {
-      let {
-        ownedSchematics: Lr,
-        currentWorldSchematicId: tr,
-        onClose: pr
-      } = rr;
-      sr.NotificationProvider.showCustomPopup({
-        body: rr => (0, Sr.jsx)(Nr, {
-          ownedSchematics: Lr,
-          currentWorldSchematicId: tr,
-          onClose: rr
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: pr,
-        unlockPointerKey: "schematicListPopup"
-      })
+    function kU(UU, oU, yU) {
+      const kU = UU + qU,
+        MU = oU + DU,
+        ZU = yU + qU;
+      return kU < 0 || kU >= RU || ZU < 0 || ZU >= RU || MU < 0 || MU >= VU ? -1 : (kU * RU + ZU) * VU + MU
     }
   },
-  54792: (rr, Lr, tr) => {
-    tr.r(Lr), tr.d(Lr, {
-      runClientGameMessage: () => Yr
+  38924: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => VU,
+      i: () => RU,
+      l: () => DU,
+      n: () => nU,
+      q: () => ZU,
+      s: () => MU,
+      u: () => kU
     });
-    var pr = tr(2669),
-      sr = tr(2704),
-      Kr = tr(1516),
-      Cr = tr(38510),
-      br = tr(6224),
-      kr = tr(1218),
-      Sr = tr.n(kr),
-      Rr = tr(72),
-      Nr = tr(1583),
-      yr = tr(1678),
-      qr = tr(388),
-      Br = tr(1317),
-      ar = tr(1554),
-      er = tr(1423);
+    yU(4454);
+    yU(38932);
 
-    function Zr(rr) {
-      let {
-        onFilePicked: Lr
-      } = rr;
-      const {
-        t: tr
-      } = (0, Br.z)(), [pr, sr] = (0, Rr.useState)(null), {
-        getRootProps: Kr,
-        getInputProps: Cr,
-        isDragActive: kr
-      } = (0, br.e)({
-        onDrop: rr => {
-          rr.length > 0 && sr(rr[0])
-        },
-        useFsAccessApi: !1
-      }), Nr = pr && pr.size > 1024 * qr.zd;
-      return (0, er.jsxs)("div", {
-        className: "SchematicUploadContainer",
-        children: [(0, er.jsxs)("div", {
-          ...Kr({
-            className: Sr()("SchematicUpload", {
-              ActiveDrag: kr
-            })
-          }),
-          children: [(0, er.jsx)("input", {
-            ...Cr({
-              accept: ".bloxdschem"
-            })
-          }), !kr && pr ? (0, er.jsxs)(er.Fragment, {
-            children: [(0, er.jsx)("div", {
-              className: Sr()("SchematicUploadIcon", "Active", {
-                TooBig: Nr
-              }),
-              children: (0, er.jsx)(ar.d, {
-                name: "file-lines"
-              })
-            }), (0, er.jsx)("div", {
-              className: "SchematicUploadInstructions Active",
-              children: pr.name
-            })]
-          }) : (0, er.jsxs)(er.Fragment, {
-            children: [(0, er.jsx)("div", {
-              className: "SchematicUploadIcon",
-              children: (0, er.jsx)(ar.d, {
-                name: "up-from-bracket"
-              })
-            }), (0, er.jsx)("div", {
-              className: "SchematicUploadInstructions",
-              children: tr("worldBuilder:dragAFileHere")
-            })]
-          })]
-        }), (0, er.jsx)(yr.j, {
-          disabled: Nr || !pr,
-          className: "SchematicUploadButton",
-          onClick: () => {
-            !Nr && pr && Lr(pr)
-          },
-          children: Nr ? tr("worldBuilder:fileTooBig", {
-            maxSizeKb: qr.zd
-          }) : tr("worldBuilder:upload")
-        })]
-      })
-    }
+    function qU(UU) {}
 
-    function vr(rr) {
-      let {
-        ownedSchematics: Lr,
-        onClose: tr,
-        onChosenPreset: pr,
-        onChosenFile: sr
-      } = rr;
-      const {
-        t: Kr
-      } = (0, Br.z)();
-      return (0, er.jsxs)(er.Fragment, {
-        children: [(0, er.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: Kr("worldBuilder:loadSchematic")
-        }), (0, er.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Kr("worldBuilder:chooseOneOfYourSchematics")
-        }), (0, er.jsx)("div", {
-          className: "SchematicPopupSchematicListContainer",
-          children: (0, er.jsx)(Cr.c, {
-            schematics: Lr,
-            onSchematicPicked: rr => {
-              pr(rr.schematicId), tr()
-            },
-            loading: !1,
-            disableAutoExport: !0
-          })
-        }), (0, er.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Kr("worldBuilder:uploadNewSchematic")
-        }), (0, er.jsx)(Zr, {
-          onFilePicked: async rr => {
-            try {
-              await sr(rr)
-            } catch (Lr) {
-              console.warn("Schematic upload failed", Lr)
-            } finally {
-              tr()
-            }
-          }
-        })]
-      })
-    }
-    var wr = tr(6185),
-      xr = tr(1920),
-      jr = tr(5429),
-      gr = tr(1362);
+    function RU(UU) {}
 
-    function cr(rr) {
-      var Lr;
-      let {
-        ownedSchematics: tr,
-        onClose: pr,
-        onChosenEdit: sr,
-        onChosenNew: Kr,
-        onChosenDownload: br
-      } = rr;
-      const {
-        t: kr
-      } = (0, Br.z)(), [Sr, Nr] = (0, Rr.useState)("choose"), [qr, ar] = (0, Rr.useState)(null), [Zr, vr] = (0, Rr.useState)(null);
-      return (0, er.jsxs)(er.Fragment, {
-        children: [(0, er.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: kr("worldBuilder:saveSchematic")
-        }), "choose" === Sr && (0, er.jsxs)(er.Fragment, {
-          children: [(0, er.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: kr("worldBuilder:overwriteOneOfYourSchematics")
-          }), (0, er.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, er.jsx)(Cr.c, {
-              schematics: tr,
-              onSchematicPicked: rr => {
-                ar(rr.schematicId), vr("existing"), Nr("save")
-              },
-              loading: !1,
-              disableAutoExport: !1
-            })
-          }), (0, er.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: kr("general:otherOptions")
-          }), (0, er.jsxs)("div", {
-            className: "OtherOptions",
-            children: [(0, er.jsx)(yr.j, {
-              className: "ChooseUploadSchematicButton",
-              onClick: () => {
-                vr("new"), Nr("save")
-              },
-              children: kr("worldBuilder:saveAsNewSchematic")
-            }), (0, er.jsx)(yr.d, {
-              className: "ChooseUploadSchematicButton",
-              onClick: () => {
-                vr("file"), Nr("save")
-              },
-              children: kr("worldBuilder:downloadSchematic")
-            })]
-          })]
-        }), "choose" !== Sr && (0, er.jsx)(lr, {
-          type: Zr,
-          ownedSchematics: tr,
-          onSubmit: (rr, Lr, tr) => {
-            "file" === Zr ? br(Lr, rr) : "new" === Zr ? Kr(Lr, tr, rr) : sr(qr, Lr, tr, rr), pr()
-          },
-          onBack: () => {
-            Nr("choose")
-          },
-          prepopName: "existing" === Zr ? null === (Lr = tr.find((rr => rr.schematicId === qr))) || void 0 === Lr ? void 0 : Lr.name : null
-        })]
-      })
-    }
+    function DU(UU) {}
 
-    function lr(rr) {
-      let {
-        type: Lr,
-        prepopName: tr,
-        ownedSchematics: pr,
-        onSubmit: sr,
-        onBack: Kr
-      } = rr;
-      const {
-        t: Cr
-      } = (0, Br.z)(), [br, kr] = (0, Rr.useState)(""), [Nr, qr] = (0, Rr.useState)(""), [ar, Zr] = (0, Rr.useState)(null), [vr, wr] = (0, Rr.useState)(!0), cr = rr => {
-        var sr;
-        rr = null !== (sr = rr) && void 0 !== sr ? sr : br;
-        const Kr = (0, gr.ub)(rr, "new" === Lr || "existing" === Lr && rr !== tr);
-        return Kr ? (Zr(Cr(Kr.translationKey, Kr.params)), !1) : "new" === Lr && pr.find((Lr => Lr.name === rr)) ? (Zr(Cr("worldBuilder:schematicAlreadyExists")), !1) : (Zr(null), !0)
-      };
-      return (0, er.jsxs)("div", {
-        className: "SaveSchematicWindow",
-        children: [(0, er.jsx)("h2", {
-          className: "SchematicPopupSubtitle",
-          children: Cr("general:name")
-        }), (0, er.jsx)(xr.b, {
-          className: Sr()("SaveSchematicName", {
-            Error: ar
-          }),
-          forcedText: tr,
-          onValueChange: rr => {
-            kr(rr), cr(rr)
-          },
-          placeholderText: Cr("worldBuilder:schematicNamePlaceholder"),
-          maxLength: gr.kb
-        }), (0, er.jsx)("h2", {
-          className: Sr()("SaveSchematicError", {
-            Hidden: !ar
-          }),
-          children: ar
-        }), (0, er.jsx)("h2", {
-          className: Sr()("SchematicPopupSubtitle", {
-            Hidden: "file" === Lr
-          }),
-          children: Cr("general:description")
-        }), (0, er.jsx)(xr.b, {
-          className: Sr()("SaveSchematicDescription", {
-            Hidden: "file" === Lr
-          }),
-          onValueChange: qr,
-          placeholderText: Cr("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: gr.ib,
-          useTextarea: !0
-        }), (0, er.jsxs)("div", {
-          className: Sr()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === Lr
-          }),
-          children: [(0, er.jsx)(jr.b, {
-            checked: vr,
-            onChange: rr => {
-              wr(rr.target.checked)
-            },
-            disabled: !1,
-            className: "SaveSchematicCheckbox"
-          }), (0, er.jsx)("h1", {
-            className: "SchematicPopupSubtitle",
-            children: Cr("existing" === Lr ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
-          })]
-        }), "existing" === Lr && (0, er.jsx)("div", {
-          className: "SaveSchematicLobbyCodeWarning",
-          children: Cr("worldBuilder:lobbyCodeWarning")
-        }), (0, er.jsxs)("div", {
-          className: "SaveSchematicButtons",
-          children: [(0, er.jsx)(yr.j, {
-            className: "SaveSchematicButton",
-            onClick: () => {
-              cr() && sr(vr, br, Nr)
-            },
-            children: Cr("file" === Lr ? "general:download" : "general:save")
-          }), (0, er.jsx)(yr.F, {
-            className: "SaveSchematicButton",
-            onClick: Kr,
-            children: Cr("general:cancel")
-          })]
-        })]
-      })
-    }
-    var fr = tr(1330),
-      ur = tr(1995),
-      Hr = tr(38997),
-      Er = tr(1244);
+    function VU(UU) {}
 
-    function Yr(rr, Lr) {
-      if ("devDownloadJson" !== rr) ! function(rr, Lr) {
-        const tr = fr.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Kr.b)().websocketUrl);
-        let br = !1;
-        const kr = async (rr, Lr) => {
-          if (br) return;
-          br = !0;
-          const {
-            gameNameWithVariation: pr,
-            lobbyName: Cr
-          } = (0, Kr.b)(), kr = {
-            gameNameWithVariation: pr,
-            lobbyName: Cr
-          };
-          return await (0, Er.postJsonWithMetricsCookiesAndJsonResponse)(`${tr}/schematic/${rr}`, sr.C[rr].toBuffer({
-            ...kr,
-            ...Lr
-          }), {
-            retries: 1
-          })
-        };
-        if ("Plugin|WorldBuilder|SaveSchematic" === rr) ! function(rr) {
-          let {
-            ownedSchematics: Lr,
-            onChosenDownload: tr,
-            onChosenEdit: pr,
-            onChosenNew: sr,
-            onClose: Kr
-          } = rr;
-          Nr.NotificationProvider.showCustomPopup({
-            body: rr => (0, er.jsx)(cr, {
-              ownedSchematics: Lr,
-              onChosenDownload: tr,
-              onChosenEdit: pr,
-              onChosenNew: sr,
-              onClose: rr
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: Kr,
-            unlockPointerKey: "schematicSaverPopup"
-          })
-        }({
-          ownedSchematics: Lr,
-          onChosenDownload: (rr, Lr) => {
-            kr("download-schematic", {
-              name: rr,
-              includeLobbyCode: Lr
-            }).then((Lr => {
-              let {
-                buffer: {
-                  data: tr
-                }
-              } = Lr;
-              const sr = pr.BN.from(tr);
-              (0, ur.downloadBlob)(new Blob([sr], {
-                type: "application/octet-stream"
-              }), `${rr}.bloxdschem`)
-            }))
-          },
-          onClose: () => {
-            kr("cancel", {})
-          },
-          onChosenEdit: (rr, Lr, tr, pr) => {
-            kr("save-to-profile", {
-              schematicId: rr,
-              name: Lr,
-              description: tr,
-              includeLobbyCode: pr
-            })
-          },
-          onChosenNew: (rr, Lr, tr) => {
-            kr("save-to-profile", {
-              schematicId: null,
-              name: rr,
-              description: Lr,
-              includeLobbyCode: tr
-            })
-          }
-        });
-        else if ("Plugin|WorldBuilder|LoadSchematic" === rr) ! function(rr) {
-          let {
-            ownedSchematics: Lr,
-            onChosenFile: tr,
-            onChosenPreset: pr,
-            onClose: sr
-          } = rr;
-          Nr.NotificationProvider.showCustomPopup({
-            body: rr => (0, er.jsx)(vr, {
-              ownedSchematics: Lr,
-              onChosenFile: tr,
-              onChosenPreset: pr,
-              onClose: rr
-            }),
-            middleScreenPopupClassName: "SchematicPopup",
-            onClose: sr,
-            unlockPointerKey: "schematicLoaderPopup"
-          })
-        }({
-          ownedSchematics: Lr,
-          onChosenFile: async rr => {
-            const Lr = pr.BN.from(await rr.arrayBuffer()),
-              {
-                gameNameWithVariation: Cr,
-                lobbyName: br
-              } = (0, Kr.b)();
-            await (0, Er.postBinaryWithMetricsCookiesAndCustomResponse)(`${tr}/schematic/upload-schematic`, sr.C["upload-schematic"].toBuffer({
-              gameNameWithVariation: Cr,
-              lobbyName: br,
-              schematic: Lr
-            }), {
-              retries: 1
-            }, Er.HttpPayloadType.json)
-          },
-          onChosenPreset: rr => {
-            kr("load-from-profile", {
-              schematicId: rr
-            })
-          },
-          onClose: () => {
-            kr("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ListSchematics" === rr)(0, Cr.g)({
-          ownedSchematics: Array.isArray(Lr) ? Lr : Lr.schematics,
-          currentWorldSchematicId: Array.isArray(Lr) ? null : Lr.currentWorldSchematicId,
-          onClose: () => {
-            kr("cancel", {})
-          }
-        });
-        else if ("Plugin|WorldBuilder|ExportWorld" === rr) {
-          var Sr;
-          const rr = null !== (Sr = Lr.schematic) && void 0 !== Sr ? Sr : Lr;
-          (0, wr.k)({
-            schematic: rr,
-            inSourceWorld: rr.schematicId === Lr.currentWorldSchematicId,
-            presetGameCategory: (0, Hr.l)(),
-            onClose: () => {
-              kr("cancel", {})
-            }
-          })
-        } else console.error(`Unknown plugin message type ${rr}`)
-      }(rr, Lr);
-      else {
-        const rr = JSON.stringify(Lr.data, null, 2);
-        (0, ur.downloadBlob)(new Blob([rr], {
-          type: "application/json"
-        }), Lr.filename)
+    function kU(UU) {}
+
+    function MU(UU, oU, yU) {}
+
+    function ZU(UU) {}
+
+    function nU(UU) {}
+  },
+  38911: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => lU,
+      h: () => CU,
+      l: () => WU,
+      n: () => QU,
+      r: () => uU,
+      s: () => bU,
+      t: () => xU,
+      u: () => eU,
+      v: () => KU,
+      z: () => FU,
+      A: () => YU,
+      D: () => jU,
+      E: () => aU,
+      G: () => gU,
+      K: () => EU,
+      L: () => NU,
+      M: () => vU
+    });
+    var qU = yU(6296),
+      RU = yU(38915),
+      DU = (yU(38924), yU(15));
+    class VU {
+      constructor(UU, oU) {
+        this.memory = UU, this.access = oU, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new DU.l(0), this.f32 = new DU.f(0), this.u8 = new DU.c(0), this.dataView = new DU.j(new ArrayBuffer(0)), this.refresh()
       }
+      refresh() {
+        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, DU.I)(this.memory()), this.u32 = new DU.l(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new DU.f(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new DU.c(this.buffer, this.ptr, this.capacity), this.dataView = new DU.j(this.buffer, this.ptr, this.capacity)
+      }
+      ensureViews() {
+        (0, DU.I)(this.memory()) !== this.buffer && this.refresh()
+      }
+      get view() {
+        return this.ensureViews(), this.dataView
+      }
+      room(UU) {
+        return !!this.fits(UU) || (this.dropped++, !1)
+      }
+      fits(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+        this.ensureViews();
+        const yU = oU + UU;
+        return yU <= this.capacity || yU <= qU.Sc && 0 !== this.access.reserve(yU) && (this.refresh(), yU <= this.capacity)
+      }
+      consume(UU) {
+        const oU = this.cursor - UU;
+        oU > 0 && UU > 0 && (this.ensureViews(), this.u8.copyWithin(0, UU, this.cursor)), this.cursor = oU > 0 ? oU : 0
+      }
+      writeRecord(UU, oU, yU, RU, DU) {
+        if (!this.room(qU.ub)) return !1;
+        const VU = this.cursor >>> 2;
+        return this.u32[VU] = 65535 & UU | (65535 & oU) << 16, this.f32[VU + 1] = yU, this.f32[VU + 2] = RU, this.u32[VU + 3] = DU >>> 0, this.cursor += qU.ub, !0
+      }
+      writeOptions(UU, oU) {
+        const yU = oU.byteLength,
+          RU = qU.ub + (0, qU.we)(yU);
+        if (!this.fits(RU)) return !1;
+        const DU = this.cursor,
+          VU = DU >>> 2;
+        this.u32[VU] = qU.wb.Options, this.u32[VU + 1] = yU, this.u32[VU + 2] = 0, this.u32[VU + 3] = UU >>> 0;
+        const kU = DU + qU.ub;
+        return this.u8.set(oU, kU), this.u8.fill(0, kU + yU, DU + RU), this.cursor += RU, !0
+      }
+      writeWorkerRecord(UU, oU, yU, RU, DU, VU) {
+        const kU = VU.byteLength,
+          MU = qU.Sd + (0, qU.we)(kU);
+        if (kU > qU.Qd) return this.dropped++, !1;
+        if (!this.room(MU)) return !1;
+        const ZU = this.cursor,
+          nU = ZU >>> 2;
+        this.u32[nU] = UU >>> 0, this.u32[nU + 1] = 65535 & oU | (65535 & yU) << 16, this.u32[nU + 2] = RU >>> 0, this.u32[nU + 3] = DU >>> 0, this.u32[nU + 4] = kU;
+        const TU = ZU + qU.Sd;
+        return this.u8.set(VU, TU), this.u8.fill(0, TU + kU, ZU + MU), this.cursor += MU, !0
+      }
+      written() {
+        return this.ensureViews(), this.u8.subarray(0, this.cursor)
+      }
+      writeFrame(UU, oU) {
+        return this.writeNet(qU.dc.Frame, UU, oU)
+      }
+      writeOpen(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(qU.dc.Open, UU, MU(oU))
+      }
+      writeClose(UU) {
+        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(qU.dc.Close, UU, MU(oU))
+      }
+      writeNet(UU, oU, yU) {
+        const RU = yU.byteLength,
+          DU = qU.bc + (0, qU.we)(RU);
+        if (RU > qU._b) return this.dropped++, !1;
+        if (!this.room(DU)) return !1;
+        const VU = this.cursor;
+        this.u32[VU >>> 2] = RU, this.u32[1 + (VU >>> 2)] = (0, qU.ue)(UU, oU);
+        const kU = VU + qU.bc;
+        return this.u8.set(yU, kU), this.u8.fill(0, kU + RU, VU + DU), this.cursor += DU, !0
+      }
+      OT(UU, oU, yU) {
+        const RU = qU.r + (0, qU.we)(yU);
+        if (!this.room(RU)) return -1;
+        const DU = this.cursor;
+        this.u32[DU >>> 2] = 65535 & UU | (65535 & oU) << 16, this.u32[1 + (DU >>> 2)] = yU;
+        const VU = DU + qU.r;
+        return this.u8.fill(0, VU, DU + RU), this.cursor += RU, VU
+      }
+      growForCmd(UU) {
+        return this.fits(qU.r + (0, qU.we)(UU), 0)
+      }
+      writeCmd(UU, oU, yU) {
+        const qU = this.OT(UU, oU, yU.byteLength);
+        return !(qU < 0) && (this.u8.set(yU, qU), !0)
+      }
+      copyWritten(UU, oU) {
+        return this.ensureViews(), this.u8.slice(UU, UU + oU)
+      }
+    }
+    const kU = new DU.c(0);
+
+    function MU(UU) {
+      if (0 === UU) return kU;
+      const oU = new DU.c(qU.$b);
+      for (let yU = 0; yU < qU.$b; yU++) oU[yU] = UU >>> 8 * yU & 255;
+      return oU
+    }
+    class ZU {
+      constructor(UU, oU) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new VU(oU, {
+          ptr: () => UU.Kh(),
+          capacity: () => UU.OkU(),
+          reserve: oU => UU.WkU(oU)
+        }), this.net = new VU(oU, {
+          ptr: () => UU.zkU(),
+          capacity: () => UU.NkU(),
+          reserve: oU => UU.ckU(oU)
+        }), this.worker = new VU(oU, {
+          ptr: () => UU.OMU(),
+          capacity: () => UU.aMU(),
+          reserve: oU => UU.ikU(oU)
+        }), this.cmd = new VU(oU, {
+          ptr: () => UU.MkU(),
+          capacity: () => UU.VkU(),
+          reserve: oU => UU.kkU(oU)
+        })
+      }
+      reset(UU, oU, yU) {
+        this.input.consume(UU), this.worker.consume(oU), this.cmd.consume(yU)
+      }
+    }
+    var nU = yU(4641),
+      TU = yU(38603),
+      hU = yU(3730),
+      PU = yU(6290),
+      pU = yU(38939);
+    const mU = 1 << 24,
+      CU = "coreFrame",
+      wU = "fatalStatus",
+      KU = "otherCall",
+      FU = "coreRings",
+      eU = "netIn",
+      lU = "abi",
+      sU = "netOut",
+      rU = "workerOut",
+      aU = "worldgenHost",
+      OU = "eventWalker",
+      JU = "netEvent",
+      GU = "envEvent",
+      YU = "sharedTables",
+      QU = "inputAction",
+      AU = "frameSends",
+      HU = new Set([OU, JU, GU, AU, QU, YU]),
+      bU = "wasmMemory",
+      xU = "meshHost";
+
+    function NU(UU, oU) {
+      UU.forEachWorkerOut(((yU, RU, DU) => {
+        if ((0, qU.ne)(yU)) try {
+          var VU;
+          null === (VU = oU.worldgen) || void 0 === VU || VU.take(yU, DU)
+        } catch (MU) {
+          UU.crash(aU, MU)
+        } else try {
+          var kU;
+          null === (kU = oU.mesh) || void 0 === kU || kU.take(yU, RU, DU)
+        } catch (MU) {
+          UU.crash(xU, MU)
+        }
+      }))
+    }
+    const zU = 1048576;
+
+    function vU(UU, oU) {
+      let yU = !1;
+      const qU = () => {
+        yU = !1, oU()
+      };
+      return () => {
+        !yU && UU.cursor >= zU && (yU = !0, queueMicrotask(qU))
+      }
+    }
+    const tU = new Set([wU, KU, aU, xU]);
+
+    function gU(UU) {
+      return HU.has(UU.site) ? UU.error instanceof WebAssembly.RuntimeError || (0, RU.j)(UU.error) : !tU.has(UU.site) && UU.error instanceof Error
+    }
+    const LU = "events",
+      IU = [],
+      BU = "debugLog",
+      jU = "terrainTextures",
+      SU = "sunShadowTextures",
+      dU = "joinWarm",
+      uU = {
+        Home: 0,
+        Play: 1,
+        Joined: 2
+      },
+      XU = new TextDecoder;
+
+    function EU(UU, oU) {
+      const {
+        site: yU,
+        error: RU,
+        header: DU
+      } = UU, VU = DU ? (0, qU.je)(DU.lastError) : "noFrame", kU = `CORE-${yU===wU?VU:yU}`, MU = null === RU || void 0 === RU ? "" : ` ${(0,TU.j)(RU)}`, ZU = {
+        site: yU,
+        wasmBuild: oU.wasm,
+        clientVersion: oU.client
+      };
+      return DU && (ZU.status = String(DU.status), ZU.lastError = VU, ZU.lastErrorCode = String(DU.lastError), ZU.lastErrorDetail = String(DU.lastErrorDetail), ZU.errorCount = String(DU.errorCount), ZU.frameIndex = String(DU.frameIndex), ZU.tickIndex = String(DU.tickIndex)), {
+        code: kU,
+        message: `core ${yU}, last error ${VU};${MU}`,
+        details: ZU
+      }
+    }
+    class WU {
+      constructor(UU, oU, yU) {
+        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = UU, this.memory = oU, this.handlers = yU, this.webGpu = qU, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+          ptr: 0,
+          len: 0,
+          net: IU,
+          netOffsets: this.netOffsets,
+          kind: "none"
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new ZU(UU, oU)
+      }
+      get netKeptFrames() {
+        return this.keptFrames
+      }
+      get netWrittenSinceFrame() {
+        return this.rings.net.cursor - this.netKept
+      }
+      hasPendingCommands() {
+        return this.rings.cmd.cursor > 0
+      }
+      framePaces(UU) {
+        if (this.stopped || this.drawsHeld) return !1;
+        try {
+          return this.core.skU(UU)
+        } catch (oU) {
+          return this.crash(CU, oU), !1
+        }
+      }
+      renderMid(UU) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return qU.Ub.Refused;
+        try {
+          return this.core.nw(UU, this.rings.input.cursor)
+        } catch (oU) {
+          return this.crash(CU, oU), qU.Ub.Refused
+        }
+      }
+      midRefusal(UU) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.xkU) return mU;
+        try {
+          return this.core.xkU(UU)
+        } catch (oU) {
+          return this.crash(CU, oU), mU
+        }
+      }
+      get isStopped() {
+        return this.stopped
+      }
+      frame(UU, oU) {
+        var yU;
+        let DU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this.stopped) return !1;
+        if (!this.writePendingInput()) return !1;
+        const {
+          input: VU,
+          net: kU,
+          worker: MU,
+          cmd: ZU
+        } = this.rings, nU = kU.cursor, TU = oU && !this.drawsHeld;
+        let hU = qU.O.Fatal;
+        const mU = VU.cursor,
+          KU = MU.cursor,
+          FU = ZU.cursor;
+        let lU, sU = null;
+        const rU = this.handlers.onSends;
+        try {
+          const oU = (TU ? qU.hb.Draws : 0) | (DU ? qU.hb.NetAll : 0) | (rU ? qU.hb.StopForSends : 0);
+          hU = (0, pU.d)((() => {
+            let yU = this.core.frame(UU, mU, kU.cursor, KU, oU, FU);
+            for (; yU === qU.td && rU;) {
+              var RU;
+              if (lU ??= null === (RU = this.gameHost) || void 0 === RU ? void 0 : RU.takeFault(), void 0 === lU && !this.takeSends(rU)) return qU.O.Fatal;
+              yU = this.core.ww()
+            }
+            return yU
+          }))
+        } catch (jU) {
+          sU = {
+            error: jU
+          }
+        }
+        lU ??= null === (yU = this.gameHost) || void 0 === yU ? void 0 : yU.takeFault();
+        const aU = this.stopped || null !== sU || void 0 !== lU;
+        this.rings.reset(aU ? VU.cursor : mU, aU ? MU.cursor : KU, aU ? ZU.cursor : FU);
+        const GU = null === sU && void 0 === lU,
+          YU = GU && !this.stopped && hU === qU.O.Fatal && 0 === this.core.dP(),
+          QU = GU && !YU ? this.headerView() : null,
+          AU = YU ? {
+            ...null !== (HU = this.lastHeader) && void 0 !== HU ? HU : (0, qU.Ae)(new Uint32Array(qU.mb)),
+            status: qU.O.Fatal,
+            lastError: qU.K.CoreBusy,
+            lastErrorDetail: 0
+          } : null === QU ? null : (0, qU.Ae)(QU);
+        var HU;
+        null !== AU && (this.lastHeader = AU);
+        const bU = null !== AU && hU !== qU.O.Fatal,
+          xU = bU && null !== QU ? QU[qU.ob.NetInKept] : 0,
+          NU = bU && xU <= nU && xU % 4 === 0 ? xU : null;
+        var zU, vU;
+        null !== AU && null !== NU && hU === qU.O.Errors && (null === (zU = (vU = this.handlers).onErrors) || void 0 === zU || zU.call(vU, AU));
+        const tU = null === NU ? IU : this.readEvents(nU);
+        if (kU.consume(nU - (null !== NU && void 0 !== NU ? NU : 0)), this.netKept = null !== NU && void 0 !== NU ? NU : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== sU) return this.crash(CU, void 0 === lU || lU instanceof RU.c ? sU.error : lU), !1;
+        if (void 0 !== lU || null === AU) return this.crashOn(CU, lU), !1;
+        if (YU) return this.crash(wU, null), !1;
+        const gU = this.headerView()[qU.ob.FrameDraw];
+        if (this.lastFrameKind = (0, PU.f)(TU, gU), hU === qU.O.Fatal) return this.crash(wU, null), !1;
+        if (null === NU) return this.crash(eU, `the core kept ${xU} of ${nU} net-in bytes`), !1;
+        if (this.eventWalker) {
+          if (this.stopped) return !1;
+          const UU = this.frameEvents,
+            oU = this.headerView();
+          UU.ptr = oU[qU.ob.EventsPtr], UU.len = oU[qU.ob.EventsLen], UU.net = tU, UU.kind = this.lastFrameKind;
+          try {
+            this.eventWalker(UU)
+          } catch (jU) {
+            return this.crashOn(OU, jU), !1
+          }
+          return this.handEnvEvents()
+        }
+        for (const qU of tU) {
+          if (this.stopped) return !1;
+          try {
+            var LU, BU;
+            null === (LU = (BU = this.handlers).onNetEvent) || void 0 === LU || LU.call(BU, qU)
+          } catch (jU) {
+            return this.crashOn(JU, jU), !1
+          }
+        }
+        return this.handEnvEvents()
+      }
+      handEnvEvents() {
+        for (const DU of this.graceEvents) {
+          if (this.stopped) return !1;
+          try {
+            var UU, oU;
+            null === (UU = (oU = this.handlers).onReconnectGrace) || void 0 === UU || UU.call(oU, DU)
+          } catch (RU) {
+            return this.crashOn(JU, RU), !1
+          }
+        }
+        for (const DU of this.envEvents) {
+          if (this.stopped) return !1;
+          try {
+            var yU, qU;
+            null === (yU = (qU = this.handlers).onEnvEvent) || void 0 === yU || yU.call(qU, DU)
+          } catch (RU) {
+            return this.crashOn(GU, RU), !1
+          }
+        }
+        return !this.stopped
+      }
+      setEventWalker(UU) {
+        this.eventWalker = UU
+      }
+      writePendingInput() {
+        if (this.stopped) return !1;
+        const {
+          input: UU
+        } = this.rings;
+        try {
+          const oU = this.unsentUiPrefs;
+          oU && UU.writeRecord(qU.wb.UiPrefs, 0, oU.nametagCutDistance, 0, (0, qU.Ce)(oU)) && (this.unsentUiPrefs = null);
+          const yU = this.unsentEnvPrefs;
+          yU && UU.writeRecord(qU.wb.EnvPrefs, (0, qU.ke)(yU), yU.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const RU = this.unsentLookPrefs;
+          RU && UU.writeRecord(qU.wb.Sensitivity, 0, RU.mouse, RU.touch, (0, hU.i)(RU.fovPercent)) && (this.unsentLookPrefs = null);
+          let DU = 0;
+          for (const {
+              aux: qU,
+              payload: VU
+            }
+            of this.unsentOptions) {
+            if (!UU.writeOptions(qU, VU)) {
+              if (UU.cursor > 0) break;
+              this.optionsDropped++
+            }
+            DU++
+          }
+          DU > 0 && this.unsentOptions.splice(0, DU)
+        } catch (oU) {
+          return this.crash(FU, oU), !1
+        }
+        return !0
+      }
+      setHoldDraws(UU) {
+        this.drawsHeld = UU
+      }
+      setUiPrefs(UU) {
+        this.unsentUiPrefs = {
+          ...UU
+        }
+      }
+      setEnvPrefs(UU) {
+        this.unsentEnvPrefs = {
+          ...UU
+        }
+      }
+      setLookPrefs(UU) {
+        this.unsentLookPrefs = {
+          ...UU
+        }
+      }
+      queueOptions(UU, oU) {
+        return !this.isStopped && (oU.byteLength > qU.kc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: UU,
+          payload: oU
+        }), !0))
+      }
+      setChunkCap(UU) {
+        return this.callCore("setChunkCap", null, (oU => oU.MMU(UU)))
+      }
+      shedMemory(UU) {
+        const oU = this.callCore("shedMemory", null, (oU => oU.KMU(UU)));
+        return 0 === oU ? null : oU
+      }
+      releaseLeftGame() {
+        this.callCore("releaseLeftGame", void 0, (UU => {
+          UU.jkU()
+        }))
+      }
+      addDistanceInUse() {
+        const UU = this.callCore("addDistanceInUse", null, (UU => UU.fVU()));
+        return 0 === UU ? null : UU
+      }
+      setChunkAddDistance(UU, oU) {
+        return this.callCore("setChunkAddDistance", !1, (yU => yU.kMU(UU, oU)))
+      }
+      setGameHost(UU) {
+        return this.callCore("setGameHost", !1, (oU => (oU.lkU(UU), this.gameHost = UU, !0)))
+      }
+      setAntiCheatProbes(UU) {
+        return this.callCore("setAntiCheatProbes", !1, (oU => oU.RMU(UU)))
+      }
+      setAmbientOcclusion(UU) {
+        this.callCore("setAmbientOcclusion", void 0, (oU => {
+          oU.qMU(UU)
+        }))
+      }
+      setPoseLod(UU) {
+        this.callCore("setPoseLod", void 0, (oU => {
+          oU.hMU(UU)
+        }))
+      }
+      setDebugLog(UU, oU) {
+        this.callCore(BU, void 0, (yU => {
+          yU.hw(UU, oU)
+        }))
+      }
+      takeDebugLog(UU) {
+        return this.callCore(BU, [], (oU => oU.Pw(UU)))
+      }
+      setTextureLayers(UU) {
+        return this.callCore("setTextureLayers", !1, (oU => oU.wMU(UU)))
+      }
+      setBlockColours(UU) {
+        let {
+          blocks: oU,
+          counts: yU,
+          values: qU
+        } = UU;
+        return this.callCore("setBlockColours", !1, (UU => UU.eVU(oU, yU, qU)))
+      }
+      terrainTextureNames() {
+        return this.callCore(jU, [], (UU => UU.rMU()))
+      }
+      setTerrainTextures(UU, oU, yU, qU) {
+        return this.callCore(jU, !1, (RU => RU.CMU(UU, yU, oU, qU)))
+      }
+      setShaderPack(UU, oU, yU, qU, RU, DU) {
+        return this.callCore("setShaderPack", !1, (VU => {
+          var kU, MU;
+          return null !== (kU = null === (MU = VU.pMU) || void 0 === MU ? void 0 : MU.call(VU, UU, oU, yU, qU, RU, DU)) && void 0 !== kU && kU
+        }))
+      }
+      warmBeforeJoin(UU, oU) {
+        oU !== uU.Joined && (0, nU.f)(this.webGpu) || this.callCore(dU, void 0, (yU => {
+          var qU;
+          null === (qU = yU.ekU) || void 0 === qU || qU.call(yU, UU, oU)
+        }))
+      }
+      firstViewTerrainCodes() {
+        return this.callCore(dU, null, (UU => {
+          var oU, yU;
+          return null !== (oU = null === (yU = UU.sVU) || void 0 === yU ? void 0 : yU.call(UU)) && void 0 !== oU ? oU : null
+        }))
+      }
+      sunShadowWantedTextures() {
+        return this.callCore(SU, null, (UU => {
+          var oU, yU;
+          return null !== (oU = null === (yU = UU.FMU) || void 0 === yU ? void 0 : yU.call(UU)) && void 0 !== oU ? oU : null
+        }))
+      }
+      setSunShadowTexture(UU, oU, yU, qU, RU) {
+        this.callCore(SU, void 0, (DU => {
+          var VU;
+          null === (VU = DU.mMU) || void 0 === VU || VU.call(DU, UU, oU, yU, qU, RU)
+        }))
+      }
+      takeSunShadowWarnings() {
+        return this.callCore(SU, [], (UU => {
+          var oU, yU;
+          return null !== (oU = null === (yU = UU.lMU) || void 0 === yU ? void 0 : yU.call(UU)) && void 0 !== oU ? oU : []
+        }))
+      }
+      sunShadowsHeld() {
+        return this.callCore(SU, null, (UU => {
+          var oU, yU;
+          return null !== (oU = null === (yU = UU.eMU) || void 0 === yU ? void 0 : yU.call(UU)) && void 0 !== oU ? oU : null
+        }))
+      }
+      callCore(UU, oU, yU) {
+        if (this.stopped) return oU;
+        try {
+          return yU(this.core)
+        } catch (qU) {
+          return this.crash(UU, qU), oU
+        }
+      }
+      readEvents(UU) {
+        this.netOffsets.length = 0;
+        const oU = this.headerView(),
+          yU = oU[qU.ob.EventsPtr],
+          RU = oU[qU.ob.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === RU) return IU;
+        const DU = [],
+          VU = this.memory().buffer;
+        if (yU % 4 !== 0 || yU + RU > VU.byteLength) return this.crash(LU, `events of ${RU} bytes at ${yU} outside ${VU.byteLength} bytes of memory`), IU;
+        const kU = new DataView(VU, yU, RU),
+          MU = this.rings.net,
+          ZU = (oU, yU) => oU + yU <= UU ? MU.copyWritten(oU, yU) : null;
+        let nU = 0;
+        for (; nU < RU;) {
+          const UU = nU + qU.Y,
+            oU = UU <= RU ? kU.getUint32(nU, !0) : -1,
+            MU = oU >>> 16;
+          if (oU < 0 || MU > RU - UU) return this.crash(LU, `event record at ${nU} overruns its ${RU} bytes`), IU;
+          const GU = 65535 & oU,
+            YU = oU => kU.getUint32(UU + 4 * oU, !0);
+          if (GU === qU.ab.RawMessage) {
+            const UU = MU >= qU.Tc.BYTES ? 65535 & YU(1) : -1,
+              oU = UU === qU.Tc.STRING_TYPE,
+              yU = MU === (oU ? qU.Tc.STRING_TYPE_BYTES : qU.Tc.BYTES) ? ZU(YU(2), YU(3)) : null,
+              RU = oU && yU ? ZU(YU(4), YU(5)) : null;
+            if (!yU || oU && !RU) return this.crash(LU, `RawMessage at ${nU} of ${MU} bytes names bytes outside net-in`), IU;
+            this.netOffsets.push(nU), DU.push({
+              type: "message",
+              conn: YU(0),
+              fV: UU,
+              payloadKind: YU(1) >>> 16,
+              payload: yU,
+              stringType: RU ? XU.decode(RU) : null
+            })
+          } else if (GU === qU.ab.CoreErrors) {
+            var TU, hU;
+            const UU = MU >= 4 ? YU(0) : -1;
+            if (UU < 0 || UU > qU.H.PAIRS_MAX || MU !== 4 * (qU.H.FIXED_WORDS + qU.H.PAIR_WORDS * UU)) return this.crash(LU, `CoreErrors at ${nU} of ${MU} bytes`), IU;
+            const oU = [];
+            for (let yU = 0; yU < UU; yU++) oU.push({
+              code: YU(1 + 2 * yU),
+              detail: YU(2 + 2 * yU)
+            });
+            null === (TU = (hU = this.handlers).onCoreErrors) || void 0 === TU || TU.call(hU, oU, YU(1 + 2 * UU))
+          } else if (GU === qU.ab.RenderReload) {
+            var PU, pU;
+            if (MU !== qU.dd.BYTES) return this.crash(LU, `RenderReload at ${nU} of ${MU} bytes`), IU;
+            null === (PU = (pU = this.handlers).onRenderReload) || void 0 === PU || PU.call(pU, YU(0), YU(1), YU(2))
+          } else if (GU === qU.ab.JoinPreloadEnded) {
+            var mU, CU;
+            if (MU !== qU.Eb.BYTES) return this.crash(LU, `JoinPreloadEnded at ${nU} of ${MU} bytes`), IU;
+            null === (mU = (CU = this.handlers).onJoinPreloadEnded) || void 0 === mU || mU.call(CU, {
+              chunks: YU(qU.Eb.CHUNKS),
+              bytes: YU(qU.Eb.BYTES_HELD),
+              asked: YU(qU.Eb.ASKED),
+              replaced: YU(qU.Eb.REPLACED),
+              dropped: YU(qU.Eb.DROPPED)
+            })
+          } else if (GU === qU.ab.Images) {
+            var wU, KU;
+            null === (wU = (KU = this.handlers).onImages) || void 0 === wU || wU.call(KU, new Uint8Array(VU.slice(yU + UU, yU + UU + MU)))
+          } else if (GU === qU.ab.ModelRequests)
+            for (let yU = 0; yU < MU >>> 2; yU++) {
+              var FU, eU;
+              null === (FU = (eU = this.handlers).onModelRequest) || void 0 === FU || FU.call(eU, YU(yU))
+            } else if (GU === qU.ab.ModelTaken) {
+              var lU, sU;
+              if (MU < 4) return this.crash(LU, `ModelTaken at ${nU} of ${MU} bytes`), IU;
+              const UU = new Uint32Array((MU >>> 2) - 1);
+              for (let oU = 0; oU < UU.length; oU++) UU[oU] = YU(1 + oU);
+              null === (lU = (sU = this.handlers).onModelTaken) || void 0 === lU || lU.call(sU, YU(0), UU)
+            } else if (GU === qU.ab.TerrainTexturesWanted) {
+            var rU, aU;
+            if (0 !== MU) return this.crash(LU, `TerrainTexturesWanted at ${nU} of ${MU} bytes`), IU;
+            null === (rU = (aU = this.handlers).onTerrainTexturesWanted) || void 0 === rU || rU.call(aU)
+          } else if (GU === qU.ab.KeepAliveDue) {
+            var OU, JU;
+            if (MU > qU.Fb) return this.crash(LU, `KeepAliveDue at ${nU} of ${MU} bytes`), IU;
+            null === (OU = (JU = this.handlers).onKeepAlive) || void 0 === OU || OU.call(JU, new Uint8Array(VU, yU + UU, MU).slice())
+          } else if (GU === qU.ab.ConnectionState) {
+            if (MU !== qU.v) return this.crash(LU, `ConnectionState at ${nU} of ${MU} bytes`), IU;
+            this.netOffsets.push(nU), DU.push({
+              type: "connection",
+              conn: YU(0),
+              phase: YU(1),
+              code: 0 | YU(2)
+            })
+          } else if (GU === qU.ab.EnvLighting || GU === qU.ab.SkyImages) {
+            if (MU !== (GU === qU.ab.EnvLighting ? qU.V : qU.yd)) return this.crash(LU, `event ${GU} at ${nU} of ${MU} bytes`), IU;
+            this.envEvents.push({
+              kind: GU,
+              payload: new Uint8Array(VU.slice(yU + UU, yU + UU + MU))
+            })
+          } else if (GU === qU.ab.ReconnectGrace) {
+            if (MU !== qU.xc) return this.crash(LU, `ReconnectGrace at ${nU} of ${MU} bytes`), IU;
+            const UU = YU(2);
+            this.graceEvents.push({
+              conn: YU(0),
+              graceMs: YU(1),
+              sessionBased: 0 !== (UU & qU.Uc.SessionBased),
+              replayOffer: 0 !== (UU & qU.Uc.ReplayOffer)
+            })
+          }
+          nU = UU + (0, qU.we)(MU)
+        }
+        return DU
+      }
+      takeSends(UU) {
+        this.atSendsStop = !0;
+        try {
+          UU()
+        } catch (oU) {
+          this.crashOn(AU, oU)
+        } finally {
+          this.atSendsStop = !1
+        }
+        return !this.stopped
+      }
+      forEachNetOut(UU) {
+        this.forEachOut(sU, "net-out", qU.ob.NetOutPtr, qU.ob.NetOutLen, qU.bc, 0, ((oU, yU, RU, DU) => {
+          const VU = (0, qU.qe)(yU);
+          VU === qU.dc.Frame ? UU((0, qU.oe)(yU), RU) : this.crash(sU, `net-out record at ${DU} is kind ${VU}, not a frame`)
+        }))
+      }
+      forEachWorkerOut(UU) {
+        this.forEachOut(rU, "worker-out", qU.ob.WorkerOutPtr, qU.ob.WorkerOutLen, qU.Pd, 4, ((oU, yU, RU, DU) => {
+          const VU = 255 & oU,
+            kU = VU === qU.be.Init ? this.initOf(RU, DU) : RU;
+          null !== kU && UU(VU, oU >>> 8 & 16777215, kU)
+        }))
+      }
+      initOf(UU, oU) {
+        const yU = this.memory().buffer;
+        if (UU.byteLength !== qU.pb) return this.crash(rU, `worker-out Init record at ${oU} is ${UU.byteLength} bytes, not a view`), null;
+        const RU = new DataView(UU.buffer, UU.byteOffset, qU.pb),
+          DU = RU.getUint32(0, !0),
+          VU = RU.getUint32(4, !0);
+        return DU + VU > yU.byteLength ? (this.crash(rU, `worker-out Init record at ${oU} names ${VU} bytes at ${DU} outside ${yU.byteLength} bytes of memory`), null) : new Uint8Array(yU, DU, VU)
+      }
+      forEachOut(UU, oU, yU, RU, DU, VU, kU) {
+        if (!this.headerReadable()) return;
+        const MU = this.headerView(),
+          ZU = MU[yU],
+          nU = MU[RU];
+        if (0 === nU) return;
+        const TU = this.memory().buffer;
+        if (ZU % 4 !== 0 || ZU + nU > TU.byteLength) return void this.crash(UU, `${oU} of ${nU} bytes at ${ZU} outside ${TU.byteLength} bytes of memory`);
+        const hU = new DataView(TU, ZU, nU);
+        let PU = 0;
+        for (; PU < nU;) {
+          const yU = PU + DU,
+            RU = yU <= nU ? hU.getUint32(PU + VU, !0) : -1;
+          if (RU < 0 || RU > nU - yU) return void this.crash(UU, `${oU} record at ${PU} overruns its ${nU} bytes`);
+          if (kU(hU.getUint32(PU, !0), hU.getUint32(PU + 4, !0), new Uint8Array(TU, ZU + yU, RU), PU), this.stopped) return;
+          PU = yU + (0, qU.we)(RU)
+        }
+      }
+      forEachEvent(UU) {
+        if (this.stopped || null === this.lastHeader) return;
+        const oU = this.headerView(),
+          yU = oU[qU.ob.EventsPtr],
+          RU = oU[qU.ob.EventsLen];
+        if (0 === RU) return;
+        const DU = this.memory().buffer;
+        if (yU % 4 !== 0 || yU + RU > DU.byteLength) return void this.crash(LU, `events of ${RU} bytes at ${yU} outside ${DU.byteLength} bytes of memory`);
+        const VU = new DataView(DU, yU, RU);
+        let kU = 0;
+        for (; kU < RU;) {
+          const oU = kU + qU.Y,
+            yU = oU <= RU ? VU.getUint32(kU, !0) : -1,
+            DU = yU >>> 16;
+          if (yU < 0 || DU > RU - oU) return void this.crash(LU, `event record at ${kU} overruns its ${RU} bytes`);
+          UU(65535 & yU, VU, oU, DU), kU = oU + (0, qU.we)(DU)
+        }
+      }
+      crashOn(UU, oU) {
+        oU instanceof RU.c ? this.crash(LU, oU.message) : this.crash(UU, oU)
+      }
+      crash(UU, oU) {
+        this.stopped || (this.stopped = !0, this.handlers.onCrash({
+          site: UU,
+          error: oU,
+          header: this.lastHeader
+        }))
+      }
+      headerWord(UU) {
+        return this.headerReadable() ? this.headerView()[UU] : 0
+      }
+      headerReadable() {
+        return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
+      }
+      readLoadCounts(UU) {
+        const oU = this.loadCountWords();
+        return null !== oU && (UU.chunksReceived = oU[qU.Sb.ChunksReceived], UU.chunksCancelled = this.headerView()[qU.ob.ChunksCancelled], UU.chunksStored = oU[qU.Sb.ChunksStored], UU.jobsSent = oU[qU.Sb.JobsSent], UU.jobsDone = oU[qU.Sb.JobsDone], UU.jobsInFlight = oU[qU.Sb.JobsInFlight], UU.workersLive = oU[qU.Sb.WorkersLive], UU.workersRetired = oU[qU.Sb.WorkersRetired], !0)
+      }
+      readViewQueuedPrograms() {
+        var UU, oU;
+        const yU = null !== (UU = null === (oU = this.loadCountWords()) || void 0 === oU ? void 0 : oU[qU.Sb.ViewQueuedPrograms]) && void 0 !== UU ? UU : 0;
+        return 0 === yU ? null : yU - 1
+      }
+      readFirstViewWait(UU, oU) {
+        const yU = this.loadCountWords();
+        return null === yU ? null : [yU[qU.Sb.FirstViewLinkMs], yU[qU.Sb.FirstViewTerrainMs], yU[qU.Sb.FirstViewHeldMs], yU[qU.Sb.FirstViewOtherMs], yU[qU.Sb.FirstViewGaps], yU[qU.Sb.FirstViewGapMs], UU, oU]
+      }
+      loadCountWords() {
+        if (this.stopped || null === this.lastHeader) return null;
+        const UU = this.core.Tw();
+        if (0 === UU) return null;
+        const oU = this.memory().buffer;
+        return oU !== this.loadCountsBuffer && (this.loadCountsBuffer = oU, this.loadCounts = new Uint32Array(oU, UU, qU.Hb)), this.loadCounts
+      }
+      headerView() {
+        const UU = this.memory().buffer;
+        return UU !== this.headerBuffer && (this.headerBuffer = UU, this.header = new Uint32Array(UU, this.core.dP(), qU.mb)), this.header
+      }
+    }
+  },
+  38939: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => VU,
+      d: () => DU
+    });
+    var qU = yU(6163);
+    let RU = null;
+
+    function DU(UU) {
+      RU = {
+        scanned: !1
+      };
+      try {
+        return UU()
+      } finally {
+        RU = null
+      }
+    }
+
+    function VU() {
+      const UU = RU;
+      if (null === UU) return (0, qU.h)();
+      const oU = (0, qU.h)(!UU.scanned);
+      return UU.scanned = !0, oU
+    }
+  },
+  39036: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => qU
+    });
+    const qU = {
+      webgpu: "rust_webgpu",
+      webgl: "rust_webgl2",
+      webgl1: "rust_webgl1"
+    }
+  },
+  38774: (UU, oU, yU) => {
+    function qU() {
+      return yU(38778)
+    }
+
+    function RU() {
+      return yU(38785)
+    }
+
+    function DU(UU) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(UU)
+    }
+    yU.d(oU, {
+      d: () => DU,
+      e: () => qU,
+      h: () => RU
+    })
+  },
+  38603: (UU, oU, yU) => {
+    yU.d(oU, {
+      b: () => kU,
+      c: () => ZU,
+      f: () => VU,
+      j: () => TU
+    });
+    var qU = yU(38591),
+      RU = yU(15);
+    const DU = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function VU(UU) {
+      if (UU instanceof WebAssembly.RuntimeError) return !0;
+      const oU = UU instanceof Error ? UU.stack : void 0;
+      return "string" === typeof oU && DU.test(oU)
+    }
+
+    function kU(UU, oU, yU) {
+      var RU;
+      const VU = UU instanceof Error ? UU.name : "thrown",
+        kU = (UU instanceof Error && null !== (RU = UU.stack) && void 0 !== RU ? RU : "").split("\n").filter((UU => DU.test(UU))).slice(0, 8).map((UU => UU.trim())),
+        MU = null === oU ? "wasm memory unknown" : `wasm memory ${Math.round(oU/2**20)} MB`,
+        ZU = null === yU.panic ? "" : `, panic: ${(0,qU.i)(yU.panic)}`,
+        nU = `${VU}: ${UU instanceof Error?UU.message:String(UU)}`;
+      return `${(0,qU.o)(yU.kind,yU.refusedBytes)} ${nU} (${MU})${ZU}${kU.length>0?` | ${kU.join(" < ")}`:""}`
+    }
+    const MU = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function ZU(UU) {
+      var oU;
+      let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(UU instanceof Error) || !MU.test(UU.message)) return {};
+      if (!("detached" in yU)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, RU.W)(null === (oU = (0, RU.N)(yU, "detached")) || void 0 === oU ? void 0 : oU.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const nU = 500;
+
+    function TU(UU) {
+      let oU = "[object Object]";
+      try {
+        oU = String(UU)
+      } catch {}
+      if ("[object Object]" !== oU) return oU;
+      try {
+        var yU, qU;
+        return null !== (yU = null === (qU = JSON.stringify(UU)) || void 0 === qU ? void 0 : qU.slice(0, nU)) && void 0 !== yU ? yU : oU
+      } catch {
+        return oU
+      }
+    }
+  },
+  38778: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  38785: (UU, oU, yU) => {
+    UU.exports = yU.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  },
+  38591: (UU, oU, yU) => {
+    yU.d(oU, {
+      e: () => qU,
+      g: () => DU,
+      i: () => MU,
+      m: () => VU,
+      o: () => RU
+    });
+    const qU = /^alloc_failed (\d+) bytes$/;
+
+    function RU(UU, oU) {
+      return DU(UU, oU) ? `trap=alloc_failed ${oU} bytes` : `trap=${UU}`
+    }
+
+    function DU(UU, oU) {
+      return "unreachable" === UU && oU > 0
+    }
+
+    function VU(UU, oU, yU) {
+      const qU = function(UU) {
+        return UU instanceof WebAssembly.RuntimeError ? /unreachable/i.test(UU.message) ? "unreachable" : /out of bounds/i.test(UU.message) ? "out_of_bounds" : "runtime_error" : (UU instanceof RangeError || UU instanceof Error && "InternalError" === UU.name) && /call stack|recursion/i.test(UU.message) ? "stack_overflow" : "js_error"
+      }(UU);
+      if ("unreachable" !== qU) return {
+        kind: qU,
+        panic: null,
+        refusedBytes: 0
+      };
+      const RU = oU(),
+        DU = yU();
+      return {
+        kind: qU,
+        panic: DU > 0 ? null : RU,
+        refusedBytes: DU
+      }
+    }
+    const kU = 300;
+
+    function MU(UU) {
+      return UU.replace(/\s*\n\s*/g, " / ").slice(0, kU)
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const UU in modules) Object.freeze(modules[UU]);
