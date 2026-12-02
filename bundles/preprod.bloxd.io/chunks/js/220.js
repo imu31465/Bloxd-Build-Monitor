@@ -1,36 +1,36 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  35831: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      FORMER_BLOCK_IMAGE_NAMES: () => HF.b,
-      textureAnimationData: () => oF.t,
-      textureNameToIndex: () => oF.u
+  36228: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      FORMER_BLOCK_IMAGE_NAMES: () => tV.c,
+      textureAnimationData: () => pV.u,
+      textureNameToIndex: () => pV.w
     });
-    var HF = pF(35836),
-      oF = pF(10797)
+    var tV = PV(36230),
+      pV = PV(11060)
   },
-  10911: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      h: () => vF
+  11134: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      d: () => fV
     });
-    var HF = pF(10849);
-    const oF = "Air",
-      vF = Object.freeze(new HF.c(oF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tV = PV(11101);
+    const pV = "Air",
+      fV = Object.freeze(new tV.h(pV, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  35836: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => HF,
-      f: () => oF
+  36230: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => tV,
+      e: () => pV
     });
-    const HF = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((FF => [FF, `${FF}_block`])));
+    const tV = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((VV => [VV, `${VV}_block`])));
 
-    function oF(FF) {
-      var jF;
-      return null !== (jF = HF.get(FF)) && void 0 !== jF ? jF : FF
+    function pV(VV) {
+      var XV;
+      return null !== (XV = tV.get(VV)) && void 0 !== XV ? XV : VV
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

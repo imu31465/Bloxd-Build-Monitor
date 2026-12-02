@@ -249,7 +249,7 @@
 @media(pointer:coarse) {
   .LabeledInput .Label.ClickableLabel:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

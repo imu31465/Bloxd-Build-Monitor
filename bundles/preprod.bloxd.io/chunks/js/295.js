@@ -1,789 +1,715 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  42330: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF
+  44146: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV,
+      c: () => IV
     });
-    var HF = pF(5883);
-    const oF = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"];
+    var tV = PV(2312);
+    let pV = !1;
 
-    function vF(FF) {
-      return new Promise(((jF, pF) => {
-        FF.onsuccess = () => {
-          jF(FF.result)
-        }, FF.onerror = () => {
-          pF(FF.error)
-        }
-      }))
+    function fV() {
+      pV = !0
     }
 
-    function WF(FF) {
-      return new Promise(((jF, pF) => {
-        FF.oncomplete = () => {
-          jF()
-        }, FF.onerror = () => {
-          pF(FF.error)
-        }, FF.onabort = () => {
-          var jF;
-          pF(null !== (jF = FF.error) && void 0 !== jF ? jF : new Error("IndexedDB transaction aborted"))
-        }
-      }))
-    }
-
-    function tF(FF) {
-      return IDBKeyRange.bound([FF], [FF, []])
-    }
-
-    function KF(FF, jF) {
-      return IDBKeyRange.bound([FF, jF], [FF, jF, []])
-    }
-    class zF {
-      constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
-      }
-      get working() {
-        return !this.failed
-      }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
-      }
-      putRecording(FF) {
-        this.write(["recordings"], (jF => {
-          jF.objectStore("recordings").put(FF)
-        }))
-      }
-      putVideoSequence(FF, jF, pF) {
-        this.write(["recordings", "videoSequences"], (HF => {
-          HF.objectStore("recordings").put(FF), HF.objectStore("videoSequences").put({
-            recordingId: FF.recordingId,
-            segmentId: jF,
-            sequence: pF
-          })
-        }))
-      }
-      appendVideo(FF, jF) {
-        this.write(["videoHeaders", "videoChunks"], (pF => {
-          pF.objectStore("videoHeaders").put(FF);
-          const HF = pF.objectStore("videoChunks");
-          for (const FF of jF) HF.put(FF)
-        }))
-      }
-      putVideoProgress(FF, jF) {
-        this.write(["videoProgress", "videoChunks"], (pF => {
-          if (pF.objectStore("videoProgress").put(FF), jF > 0) {
-            const {
-              recordingId: HF,
-              segmentId: oF
-            } = FF;
-            pF.objectStore("videoChunks").delete(IDBKeyRange.bound([HF, oF, 0], [HF, oF, jF], !1, !0))
-          }
-        }))
-      }
-      removeVideoChunks(FF, jF) {
-        this.write(["videoChunks"], (pF => {
-          pF.objectStore("videoChunks").delete(KF(FF, jF))
-        }))
-      }
-      removeVideo(FF, jF) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (pF => {
-          pF.objectStore("videoHeaders").delete([FF, jF]), pF.objectStore("videoChunks").delete(KF(FF, jF)), pF.objectStore("videoSequences").delete([FF, jF]), pF.objectStore("videoProgress").delete([FF, jF])
-        }))
-      }
-      putTelemetry(FF) {
-        this.write(["telemetry"], (jF => {
-          jF.objectStore("telemetry").put(FF)
-        }))
-      }
-      removeTelemetry(FF, jF) {
-        this.write(["telemetry"], (pF => {
-          pF.objectStore("telemetry").delete([FF, jF])
-        }))
-      }
-      putDom(FF) {
-        this.write(["dom"], (jF => {
-          jF.objectStore("dom").put(FF)
-        }))
-      }
-      queueDom(FF, jF, pF) {
-        this.write(["recordings", "dom", "domTail"], (HF => {
-          HF.objectStore("recordings").put(FF), HF.objectStore("dom").put(jF), HF.objectStore("domTail").delete(KF(jF.recordingId, pF))
-        }), (HF => {
-          console.warn(`Session replay couldn't journal page recording chunk ${jF.sequence}; a closing tab may lose it.`, HF), this.write(["recordings", "domTail"], (HF => {
-            HF.objectStore("recordings").put(FF), HF.objectStore("domTail").delete(KF(jF.recordingId, pF))
-          }))
-        }))
-      }
-      putDomTail(FF) {
-        this.tailRecordings.add(FF.recordingId), this.write(["domTail"], (jF => {
-          jF.objectStore("domTail").put(FF)
-        }))
-      }
-      removeDomTail(FF, jF) {
-        this.write(["domTail"], (pF => {
-          pF.objectStore("domTail").delete(KF(FF, jF))
-        }))
-      }
-      removeDom(FF, jF) {
-        this.write(["dom"], (pF => {
-          pF.objectStore("dom").delete([FF, jF])
-        }))
-      }
-      async listRecordings() {
-        const FF = await this.open();
-        return await vF(FF.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(FF) {
-        const jF = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail"], "readonly"),
-          pF = tF(FF.recordingId),
-          HF = FF => vF(jF.objectStore(FF).getAll(pF)),
-          [oF, WF, KF, zF, CF, qF, gF] = await Promise.all([HF("videoHeaders"), HF("videoChunks"), HF("videoSequences"), HF("videoProgress"), HF("telemetry"), HF("dom"), HF("domTail")]);
-        return {
-          recording: FF,
-          telemetry: CF,
-          dom: qF,
-          domTails: gF,
-          video: oF.map((FF => {
-            var jF, pF, HF;
-            return {
-              header: FF,
-              sequence: null !== (jF = null === (pF = KF.find((jF => jF.segmentId === FF.segmentId))) || void 0 === pF ? void 0 : pF.sequence) && void 0 !== jF ? jF : null,
-              progress: null !== (HF = zF.find((jF => jF.segmentId === FF.segmentId))) && void 0 !== HF ? HF : null,
-              chunks: WF.filter((jF => jF.segmentId === FF.segmentId))
-            }
-          }))
-        }
-      }
-      async deleteRecording(FF) {
-        const jF = (await this.open()).transaction([...oF], "readwrite");
-        jF.objectStore("recordings").delete(FF);
-        for (const pF of oF.slice(1)) jF.objectStore(pF).delete(tF(FF));
-        await WF(jF)
-      }
-      async forgetSent(FF, jF) {
-        const pF = (await this.open()).transaction([...oF], "readwrite"),
-          {
-            recordingId: HF
-          } = FF;
-        pF.objectStore("recordings").put(FF);
-        for (const oF of jF.videoSegmentIds) pF.objectStore("videoHeaders").delete([HF, oF]), pF.objectStore("videoChunks").delete(KF(HF, oF)), pF.objectStore("videoSequences").delete([HF, oF]), pF.objectStore("videoProgress").delete([HF, oF]);
-        for (const oF of jF.telemetrySequences) pF.objectStore("telemetry").delete([HF, oF]);
-        for (const oF of jF.domSequences) pF.objectStore("dom").delete([HF, oF]);
-        for (const oF of jF.domTailChunks) pF.objectStore("domTail").delete(KF(HF, oF));
-        await WF(pF)
-      }
-      write(FF, jF) {
-        let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FF => {
-          this.fail(FF)
-        };
-        if (this.failed) return;
-        const HF = HF => {
-          try {
-            var oF;
-            const vF = HF.transaction(FF, "readwrite");
-            jF(vF), null === (oF = vF.commit) || void 0 === oF || oF.call(vF), WF(vF).catch(pF)
-          } catch (vF) {
-            pF(vF)
-          }
-        };
-        null === this.db ? this.open().then(HF, (FF => {
-          this.fail(FF)
-        })) : HF(this.db)
-      }
-      fail(FF) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", FF), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const FF = FF => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", FF)
-        };
-        try {
-          const jF = this.db.transaction(["domTail"], "readwrite");
-          for (const FF of this.tailRecordings) jF.objectStore("domTail").delete(tF(FF));
-          WF(jF).catch(FF)
-        } catch (jF) {
-          FF(jF)
-        }
-      }
-      open() {
-        return this.opening ??= new Promise(((FF, jF) => {
-          const pF = indexedDB.open(HF.k, 4);
-          pF.onupgradeneeded = FF => {
-            const jF = pF.result;
-            FF.oldVersion < 1 && (jF.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), jF.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), jF.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), jF.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), jF.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), FF.oldVersion < 2 && jF.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), FF.oldVersion < 3 && jF.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), jF.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            })
-          };
-          let oF = !1;
-          pF.onblocked = () => {
-            oF = !0, jF(new Error("An older tab holds the upload journal at an earlier version"))
-          }, pF.onsuccess = () => {
-            oF ? pF.result.close() : (this.db = pF.result, this.db.onversionchange = () => {
-              var FF;
-              this.dropTails(), null === (FF = this.db) || void 0 === FF || FF.close(), this.db = null, this.opening = null
-            }, FF(pF.result))
-          }, pF.onerror = () => {
-            jF(pF.error)
-          }
-        })), this.opening
-      }
+    function IV() {
+      pV && (pV = !1, (0, tV.d)())
     }
   },
-  42308: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => KF,
-      h: () => vF,
-      l: () => tF
+  44018: (VV, XV, PV) => {
+    PV.d(XV, {
+      A: () => vV,
+      E: () => WV,
+      H: () => JV,
+      J: () => GV,
+      M: () => iV,
+      c: () => NV,
+      g: () => QV,
+      h: () => KV,
+      i: () => RV,
+      k: () => rV,
+      m: () => FV,
+      q: () => BV,
+      r: () => aV,
+      s: () => uV,
+      v: () => zV,
+      w: () => yV,
+      y: () => DV,
+      z: () => dV
     });
-    var HF = pF(42286);
-    const oF = new TextEncoder;
+    var tV = PV(1669),
+      pV = PV(32),
+      fV = PV(1458),
+      IV = PV(3698),
+      SV = PV(6255),
+      gV = PV(6217),
+      jV = PV(5258);
+    let ZV, cV = !1,
+      bV = !1,
+      kV = !1,
+      LV = !1;
+    const TV = 1300,
+      wV = 3e3;
+    let nV = 0,
+      eV = !1,
+      sV = !1,
+      YV = 0;
+    const UV = 2;
+    let CV = !1,
+      lV = !1;
+    const EV = new Set,
+      OV = new Set;
 
-    function vF(FF, jF) {
-      return new Blob([oF.encode(`${JSON.stringify(FF)}\n`), jF], {
-        type: "text/plain"
-      })
+    function FV() {
+      return cV
     }
-    class WF {
-      constructor(FF, jF) {
-        let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = FF, this.relay = jF, this.nowMs = pF, this.refused = !1, this.skipUntilMs = 0
-      }
-      async send(FF, jF, pF, oF, WF) {
-        if (this.goesDirect(jF, pF)) return null;
-        const tF = vF({
-            token: this.token,
-            contentType: pF,
-            target: FF
-          }, jF),
-          KF = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: tF,
-            signal: oF
-          };
-        let zF;
-        try {
-          const FF = jF.byteLength <= HF.b ? await HF.f.fetch(this.relay.url, KF, tF.size, pF) : await fetch(this.relay.url, KF);
-          if (!FF.ok) throw new Error(`HTTP ${FF.status}`);
-          if (zF = await FF.json(), "refused" !== zF.outcome && ("forwarded" !== zF.outcome || !Number.isInteger(zF.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(zF)}`)
-        } catch (CF) {
-          if (!0 === (null === WF || void 0 === WF ? void 0 : WF.aborted)) throw CF;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", CF), this.skipUntilMs = this.nowMs() + 12e4, null
-        }
-        return "refused" === zF.outcome ? (console.info(`Session replay's part joiner refused to relay (${zF.reason}); uploading straight to storage.`), this.refused = !0, null) : zF.status
-      }
-      beacon(FF, jF, pF, HF) {
-        if (this.goesDirect(jF, pF)) return null;
-        const oF = vF({
-          token: this.token,
-          contentType: pF,
-          target: FF
-        }, jF);
-        return HF.sendUploadBeacon(this.relay.url, oF, oF.size)
-      }
-      goesDirect(FF, jF) {
-        return this.refused || this.nowMs() < this.skipUntilMs || FF.byteLength > this.relay.maxBytes || "video/mp4" === jF
+
+    function KV() {
+      return sV
+    }
+
+    function rV() {
+      return lV
+    }
+
+    function WV() {
+      return (0, fV.v)() && !lV
+    }
+
+    function dV(VV) {
+      let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (VV !== lV) {
+        lV = VV;
+        for (const VV of [...OV]) VV(lV);
+        XV && GV()
       }
     }
 
-    function tF(FF) {
-      return void 0 === (null === FF || void 0 === FF ? void 0 : FF.relay) ? null : new WF(FF.token, FF.relay)
+    function aV(VV) {
+      return OV.add(VV), () => {
+        OV.delete(VV)
+      }
     }
-    class KF {
-      constructor() {
-        this.relays = new Map
+
+    function iV() {
+      (0, SV.i)(IV.u.Menu, (0, fV.v)() ? 0 : IV.u.Menu)
+    }
+
+    function zV() {
+      sV = !1, YV = 0, iV(), GV()
+    }
+
+    function uV(VV) {
+      return EV.add(VV), () => {
+        EV.delete(VV)
       }
-      for (FF) {
-        let jF = this.relays.get(FF.recordingId);
-        return void 0 === jF && (jF = tF(FF.partJoiner), this.relays.set(FF.recordingId, jF)), jF
-      }
+    }
+
+    function vV(VV) {
+      bV = !1, VV !== cV && (cV = VV, LV = !1, clearTimeout(ZV), kV = !cV && CV, cV ? (eV = !1, sV = !1, YV = 0) : WV() && !CV && (sV = !0), CV = !1, cV && !WV() && AV(), xV(), kV && GV())
+    }
+
+    function DV(VV) {
+      VV !== eV && (eV = VV, VV || GV())
+    }
+
+    function BV() {
+      bV = !1, LV || !0 !== (0, jV.m)() || (LV = !0, clearTimeout(ZV), ZV = setTimeout(oV, TV))
+    }
+
+    function QV() {
+      return (!bV || performance.now() - nV > wV) && (bV = (0, gV.I)().lockPointer(), nV = performance.now()), bV
+    }
+
+    function oV() {
+      hV() && qV() && QV()
+    }
+
+    function hV() {
+      return WV() && !cV && !eV && !(0, tV.i)()
+    }
+
+    function qV() {
+      return kV && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, jV.e)()
+    }
+
+    function GV() {
+      WV() ? hV() && !sV && qV() && QV() : cV && !CV && AV()
+    }
+
+    function JV() {
+      sV ? (0, jV.i)() ? MV() : YV = UV : GV()
+    }
+
+    function NV() {
+      YV > 0 && 0 === --YV && MV()
+    }
+
+    function RV() {
+      YV = 0
+    }
+
+    function MV() {
+      hV() && !0 === (0, jV.m)() && QV()
+    }
+
+    function AV() {
+      CV = !0, (0, gV.I)().unlockPointer()
+    }
+
+    function yV() {
+      bV = !1, kV = !1, LV = !1, clearTimeout(ZV), eV = !1, sV = !1, YV = 0, CV = !1;
+      const VV = cV;
+      cV = !1, VV && xV()
+    }
+
+    function xV() {
+      for (const VV of [...EV]) VV(cV);
+      pV.j.mZ("pointerLockUpdate", cV)
     }
   },
-  42314: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => lF,
-      i: () => iF,
-      l: () => KF
+  43995: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => bV,
+      i: () => SV,
+      k: () => cV,
+      n: () => jV,
+      q: () => IV,
+      t: () => ZV,
+      u: () => gV
     });
-    var HF = pF(42286),
-      oF = pF(1335),
-      vF = pF(42310);
-    const WF = 1024;
+    let tV = null,
+      pV = null,
+      fV = null;
 
-    function tF(FF) {
-      return 6e4 + Math.ceil(FF / 16384 * 1e3)
-    }
-
-    function KF(FF, jF, pF) {
-      const oF = new FormData;
-      let vF = jF.byteLength + WF;
-      for (const [WF, tF] of Object.entries(FF.fields)) oF.append(WF, tF), vF += (0, HF.g)(WF) + (0, HF.g)(tF);
-      return oF.append("file", new Blob([jF], {
-        type: pF
-      })), {
-        form: oF,
-        byteLength: vF
-      }
+    function IV(VV) {
+      tV = VV
     }
 
-    function zF(FF, jF, pF) {
-      return new vF.e(`Segment ${FF} failed with ${jF}${null===pF?"":` (${pF})`}`, jF, pF)
+    function SV() {
+      return tV
     }
 
-    function CF(FF) {
-      if (FF < 200 || FF > 299) throw zF("POST", FF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function gV(VV) {
+      pV = VV
     }
 
-    function qF(FF, jF) {
-      if ((FF < 200 || FF > 299) && (!jF || 412 !== FF)) throw zF("PUT", FF, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function jV() {
+      return pV
     }
-    async function gF(FF) {
-      var jF, pF;
-      if (FF.ok) return null;
-      let HF;
-      try {
-        HF = await FF.text()
-      } catch (oF) {
-        return console.warn("Session replay couldn't read storage's error answer", oF), null
-      }
-      return null !== (jF = null === (pF = /<Code>([^<]+)<\/Code>/.exec(HF)) || void 0 === pF ? void 0 : pF[1]) && void 0 !== jF ? jF : null
+
+    function ZV(VV) {
+      fV = VV
     }
-    class iF {
-      constructor(FF) {
-        var jF;
-        let pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = FF, this.deadline = void 0, this.relay = void 0, this.deadline = pF.deadline, this.relay = null !== (jF = pF.relay) && void 0 !== jF ? jF : null
-      }
-      requestPutUrl(FF) {
-        return this.presign(FF)
-      }
-      requestPostTargets(FF) {
-        return this.presign(FF)
-      }
-      async presign(FF) {
-        const jF = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(FF),
-          signal: this.signal(6e4)
-        });
-        if (!jF.ok) throw new vF.e(`Segment presign failed with ${jF.status}`, jF.status);
-        return await jF.json()
-      }
-      async put(FF, jF, pF, oF) {
-        const vF = await this.sendThroughRelay({
-          method: "PUT",
-          url: FF,
-          ifNoneMatch: oF
-        }, jF, pF);
-        if (null !== vF) return void qF(vF, oF);
-        const WF = {
-            method: "PUT",
-            headers: {
-              "Content-Type": pF,
-              ...oF ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: jF,
-            signal: this.signal(tF(jF.byteLength))
-          },
-          KF = jF.byteLength <= HF.b ? await HF.f.fetch(FF, WF, jF.byteLength, pF) : await fetch(FF, WF);
-        qF(KF.status, oF, await gF(KF))
-      }
-      async post(FF, jF, pF) {
-        const oF = await this.sendThroughRelay({
-          method: "POST",
-          url: FF.url,
-          fields: FF.fields
-        }, jF, pF);
-        if (null !== oF) return void CF(oF);
-        const {
-          form: vF,
-          byteLength: WF
-        } = KF(FF, jF, pF), zF = {
-          method: "POST",
-          body: vF,
-          signal: this.signal(tF(WF))
-        }, qF = WF <= HF.b ? await HF.f.fetch(FF.url, zF, WF, pF) : await fetch(FF.url, zF);
-        CF(qF.status, await gF(qF))
-      }
-      async sendThroughRelay(FF, jF, pF) {
-        return null === this.relay ? null : await this.relay.send(FF, jF, pF, this.signal(tF(jF.byteLength)), this.deadline)
-      }
-      signal(FF) {
-        const jF = (0, oF.y)(FF);
-        return void 0 === this.deadline ? jF : (0, oF.q)([this.deadline, jF])
-      }
+
+    function cV() {
+      return fV
     }
-    class lF {
-      async requestPutUrl(FF) {
-        return {
-          uploadUrl: "",
-          ifNoneMatch: !1
-        }
-      }
-      async requestPostTargets(FF) {
-        return {
-          targets: Array.from({
-            length: FF.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
-        }
-      }
-      put() {
-        return Promise.resolve()
-      }
-      post() {
-        return Promise.resolve()
-      }
+
+    function bV() {
+      var VV, XV;
+      return !0 === (null === (VV = pV) || void 0 === VV || null === (XV = VV.currentViewer) || void 0 === XV ? void 0 : XV.inPlayback)
     }
   },
-  42262: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF
+  44142: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      f: () => fV,
+      g: () => SV
     });
-    var HF = pF(38235),
-      oF = pF.n(HF);
+    var tV = PV(43896),
+      pV = PV(39051);
 
-    function vF() {
-      return oF()('(()=>{var FF={11:(FF,jF,pF)=>{function HF(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function oF(FF){return FF instanceof Uint8Array&&(!HF()||!Buffer.isBuffer(FF))}function vF(FF){return FF instanceof ArrayBuffer}function WF(FF){return!!HF()&&Buffer.isBuffer(FF)}var tF=pF(19).c,KF=pF(21).b,zF="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";jF.c=function(FF){if(!oF(FF)&&!vF(FF)&&!WF(FF))throw new TypeError(zF);var jF=!1,pF=!1;oF(FF)?jF=!0:vF(FF)&&(pF=!0,FF=new Uint8Array(FF));var HF,tF,CF,qF=new KF(FF),gF=qF.maxCompressedLength();if(jF?(HF=new Uint8Array(gF),CF=qF.compressToBuffer(HF)):pF?(HF=new ArrayBuffer(gF),tF=new Uint8Array(HF),CF=qF.compressToBuffer(tF)):(HF=Buffer.alloc(gF),CF=qF.compressToBuffer(HF)),!HF.slice){var iF=new Uint8Array(Array.prototype.slice.call(HF,0,CF));if(jF)return iF;if(pF)return iF.buffer;throw new Error("Not implemented")}return HF.slice(0,CF)}},21:(FF,jF)=>{var pF=new Array(15);function HF(FF,jF){return 506832829*FF>>>jF}function oF(FF,jF){return FF[jF]+(FF[jF+1]<<8)+(FF[jF+2]<<16)+(FF[jF+3]<<24)}function vF(FF,jF,pF){return FF[jF]===FF[pF]&&FF[jF+1]===FF[pF+1]&&FF[jF+2]===FF[pF+2]&&FF[jF+3]===FF[pF+3]}function WF(FF,jF,pF,HF,oF){return pF<=60?(HF[oF]=pF-1<<2,oF+=1):pF<256?(HF[oF]=240,HF[oF+1]=pF-1,oF+=2):(HF[oF]=244,HF[oF+1]=pF-1&255,HF[oF+2]=pF-1>>>8,oF+=3),function(FF,jF,pF,HF,oF){var vF;for(vF=0;vF<oF;vF++)pF[HF+vF]=FF[jF+vF]}(FF,jF,HF,oF,pF),oF+pF}function tF(FF,jF,pF,HF){return HF<12&&pF<2048?(FF[jF]=1+(HF-4<<2)+(pF>>>8<<5),FF[jF+1]=255&pF,jF+2):(FF[jF]=2+(HF-1<<2),FF[jF+1]=255&pF,FF[jF+2]=pF>>>8,jF+3)}function KF(FF,jF,pF,HF){for(;HF>=68;)jF=tF(FF,jF,pF,64),HF-=64;return HF>64&&(jF=tF(FF,jF,pF,60),HF-=60),tF(FF,jF,pF,HF)}function zF(FF,jF,tF,zF,CF){for(var qF=1;1<<qF<=tF&&qF<=14;)qF+=1;var gF=32-(qF-=1);"undefined"===typeof pF[qF]&&(pF[qF]=new Uint16Array(1<<qF));var iF,lF=pF[qF];for(iF=0;iF<lF.length;iF++)lF[iF]=0;var sF,ZF,yF,JF,RF,DF,hF,bF,OF,YF,XF=jF+tF,QF=jF,mF=jF,IF=!0;if(tF>=15)for(sF=XF-15,yF=HF(oF(FF,jF+=1),gF);IF;){DF=32,JF=jF;do{if(ZF=yF,hF=DF>>>5,DF+=1,JF=(jF=JF)+hF,jF>sF){IF=!1;break}yF=HF(oF(FF,JF),gF),RF=QF+lF[ZF],lF[ZF]=jF-QF}while(!vF(FF,jF,RF));if(!IF)break;CF=WF(FF,mF,jF-mF,zF,CF);do{for(bF=jF,OF=4;jF+OF<XF&&FF[jF+OF]===FF[RF+OF];)OF+=1;if(jF+=OF,CF=KF(zF,CF,bF-RF,OF),mF=jF,jF>=sF){IF=!1;break}lF[HF(oF(FF,jF-1),gF)]=jF-1-QF,RF=QF+lF[YF=HF(oF(FF,jF),gF)],lF[YF]=jF-QF}while(vF(FF,jF,RF));if(!IF)break;yF=HF(oF(FF,jF+=1),gF)}return mF<XF&&(CF=WF(FF,mF,XF-mF,zF,CF)),CF}function CF(FF){this.array=FF}CF.prototype.maxCompressedLength=function(){var FF=this.array.length;return 32+FF+Math.floor(FF/6)},CF.prototype.compressToBuffer=function(FF){var jF,pF=this.array,HF=pF.length,oF=0,vF=0;for(vF=function(FF,jF,pF){do{jF[pF]=127&FF,(FF>>>=7)>0&&(jF[pF]+=128),pF+=1}while(FF>0);return pF}(HF,FF,vF);oF<HF;)vF=zF(pF,oF,jF=Math.min(HF-oF,65536),FF,vF),oF+=jF;return vF},jF.b=CF},19:(FF,jF)=>{var pF=[0,255,65535,16777215,4294967295];function HF(FF,jF,pF,HF,oF){var vF;for(vF=0;vF<oF;vF++)pF[HF+vF]=FF[jF+vF]}function oF(FF,jF,pF,HF){var oF;for(oF=0;oF<HF;oF++)FF[jF+oF]=FF[jF-pF+oF]}function vF(FF){this.array=FF,this.pos=0}vF.prototype.readUncompressedLength=function(){for(var FF,jF,pF=0,HF=0;HF<32&&this.pos<this.array.length;){if(FF=this.array[this.pos],this.pos+=1,(jF=127&FF)<<HF>>>HF!==jF)return-1;if(pF|=jF<<HF,FF<128)return pF;HF+=7}return-1},vF.prototype.uncompressToBuffer=function(FF){for(var jF,vF,WF,tF,KF=this.array,zF=KF.length,CF=this.pos,qF=0;CF<KF.length;)if(jF=KF[CF],CF+=1,0===(3&jF)){if((vF=1+(jF>>>2))>60){if(CF+3>=zF)return!1;WF=vF-60,vF=1+((vF=KF[CF]+(KF[CF+1]<<8)+(KF[CF+2]<<16)+(KF[CF+3]<<24))&pF[WF]),CF+=WF}if(CF+vF>zF)return!1;HF(KF,CF,FF,qF,vF),CF+=vF,qF+=vF}else{switch(3&jF){case 1:vF=4+(jF>>>2&7),tF=KF[CF]+(jF>>>5<<8),CF+=1;break;case 2:if(CF+1>=zF)return!1;vF=1+(jF>>>2),tF=KF[CF]+(KF[CF+1]<<8),CF+=2;break;case 3:if(CF+3>=zF)return!1;vF=1+(jF>>>2),tF=KF[CF]+(KF[CF+1]<<8)+(KF[CF+2]<<16)+(KF[CF+3]<<24),CF+=4}if(0===tF||tF>qF)return!1;oF(FF,qF,tF,vF),qF+=vF}return!0},jF.c=vF}},jF={};var pF=function pF(HF){var oF=jF[HF];if(void 0!==oF)return oF.exports;var vF=jF[HF]={exports:{}};return FF[HF](vF,vF.exports,pF),vF.exports}(11);function HF(FF){const jF=(new TextEncoder).encode(FF);return{bytes:(0,pF.c)(jF),inflatedBytes:jF.byteLength}}const oF=self;self.onmessage=FF=>{const{id:jF,text:pF}=FF.data,vF={id:jF,...HF(pF)};oF.postMessage(vF,[vF.bytes.buffer])}})();', "Worker", void 0, pF.p + "replayDomChunk.worker.8d2515b0.worker.js")
-    }
-    class WF {
-      constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = FF, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
-      }
-      pack(FF) {
-        return new Promise(((jF, pF) => {
-          var HF;
-          const oF = null !== (HF = this.worker) && void 0 !== HF ? HF : this.start();
-          if (null === oF) return void pF(this.failure);
-          const vF = this.nextId++;
-          this.waiting.set(vF, {
-            resolve: jF,
-            reject: pF
-          });
-          const WF = {
-            id: vF,
-            text: FF
-          };
-          oF.postMessage(WF), this.watchdog ??= this.startWatchdog()
-        }))
-      }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
-      }
-      close() {
-        this.fail(new Error("page recording packer closed"))
-      }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new vF
-        } catch (FF) {
-          return this.broke(`didn't start: ${String(FF)}`), null
-        }
-        return this.worker.onmessage = FF => {
-          const {
-            id: jF,
-            bytes: pF,
-            inflatedBytes: HF
-          } = FF.data, oF = this.waiting.get(jF);
-          this.waiting.delete(jF), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === oF || void 0 === oF || oF.resolve({
-            bytes: pF,
-            inflatedBytes: HF
-          })
-        }, this.worker.onerror = FF => {
-          this.broke(FF.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
-      }
-      startWatchdog() {
-        const FF = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - FF > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
-      }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
-      }
-      broke(FF) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${FF}`), this.fail(new Error(`page recording worker failed: ${FF}`))
-      }
-      fail(FF) {
-        var jF;
-        this.failure ??= FF, this.stopWatchdog(), null === (jF = this.worker) || void 0 === jF || jF.terminate(), this.worker = null;
-        for (const {
-            reject: pF
-          }
-          of this.waiting.values()) pF(FF);
-        this.waiting.clear()
+    function fV(VV) {
+      if (VV.queries.drawCensus() < tV.Db.BYTES) return null;
+      const XV = VV.memoryData(VV.scratch(), tV.Db.BYTES, 4, "the draw census");
+      return null === XV ? null : {
+        terrainOpaque: tV.Db.terrainOpaque(XV, 0),
+        terrainTransparent: tV.Db.terrainTransparent(XV, 0),
+        terrainPack: tV.Db.terrainPack(XV, 0),
+        earthSky: tV.Db.earthSky(XV, 0),
+        skyMeshes: tV.Db.skyMeshes(XV, 0),
+        regular: tV.Db.regular(XV, 0),
+        thin: tV.Db.thin(XV, 0),
+        line: tV.Db.line(XV, 0),
+        text: tV.Db.text(XV, 0),
+        particles: tV.Db.particles(XV, 0),
+        terrainParts: tV.Db.terrainParts(XV, 0),
+        terrainCompiling: tV.Db.terrainCompiling(XV, 0),
+        ringCopiesMax: tV.Db.ringCopiesMax(XV, 0),
+        ringBusyWrites: tV.Db.ringBusyWrites(XV, 0),
+        glCalls: tV.Db.glCalls(XV, 0),
+        glDraws: tV.Db.glDraws(XV, 0),
+        glBufferBinds: tV.Db.glBufferBinds(XV, 0),
+        glRangeBinds: tV.Db.glRangeBinds(XV, 0),
+        glAttributes: tV.Db.glAttributes(XV, 0),
+        glUniforms: tV.Db.glUniforms(XV, 0),
+        glBufferWrites: tV.Db.glBufferWrites(XV, 0),
+        glBufferBytes: tV.Db.glBufferBytes(XV, 0),
+        glTextureUploads: tV.Db.glTextureUploads(XV, 0),
+        glTextureBytes: tV.Db.glTextureBytes(XV, 0),
+        glPrograms: tV.Db.glPrograms(XV, 0),
+        glTextureBinds: tV.Db.glTextureBinds(XV, 0)
       }
     }
-  },
-  42238: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => oF
-    });
-    var HF = pF(42247);
 
-    function oF(FF) {
-      const jF = (new TextEncoder).encode(FF);
-      return {
-        bytes: (0, HF.d)(jF),
-        inflatedBytes: jF.byteLength
-      }
-    }
-  },
-  42271: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF
-    });
-    const HF = 20;
-    let oF = Date.now() - performance.now();
-
-    function vF() {
-      const FF = performance.now(),
-        jF = Date.now();
-      return Math.abs(jF - (FF + oF)) > HF && (oF = jF - FF), FF + oF
-    }
-  },
-  42273: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF
-    });
-    var HF = pF(42280),
-      oF = pF(1324);
-
-    function vF() {
-      return {
-        segmentUploadUrl: `${oF.clientSideServerUrls.indexUrl}${HF.m}`,
-        manifestUrl: `${oF.clientSideServerUrls.indexUrl}${HF.g}`
-      }
-    }
-  },
-  42286: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => HF,
-      f: () => vF,
-      g: () => oF
-    });
-    const HF = 32768;
-
-    function oF(FF) {
-      return (new TextEncoder).encode(FF).byteLength
-    }
-    const vF = new class {
-      constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
-      }
-      async fetch(FF, jF, pF, HF) {
-        if (this.inFlightBytes + pF > 49152) return await fetch(FF, jF);
-        this.inFlightBytes += pF, this.countLabel(HF, 1);
-        const oF = () => {
-          this.inFlightBytes -= pF, this.countLabel(HF, -1)
-        };
-        let vF;
-        try {
-          vF = await fetch(FF, {
-            ...jF,
-            keepalive: !0
-          })
-        } catch (tF) {
-          var WF;
-          if (oF(), null !== (WF = jF.signal) && void 0 !== WF && WF.aborted) throw tF;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", tF), await fetch(FF, jF)
-        }
-        return oF(), vF
-      }
-      isInFlight(FF) {
-        var jF;
-        return (null !== (jF = this.inFlightLabels.get(FF)) && void 0 !== jF ? jF : 0) > 0
-      }
-      sendBeacon(FF, jF) {
-        const pF = oF(jF);
-        return !(this.inFlightBytes + pF > 57344) && this.beaconSent(navigator.sendBeacon(FF, new Blob([jF], {
-          type: "text/plain"
-        })), pF)
-      }
-      sendUploadBeacon(FF, jF, pF) {
-        return !(this.inFlightBytes + pF > 40960) && this.beaconSent(navigator.sendBeacon(FF, jF), pF)
-      }
-      countLabel(FF, jF) {
-        var pF;
-        void 0 !== FF && this.inFlightLabels.set(FF, (null !== (pF = this.inFlightLabels.get(FF)) && void 0 !== pF ? pF : 0) + jF)
-      }
-      beaconSent(FF, jF) {
-        return FF && (this.inFlightBytes += jF, setTimeout((() => {
-          this.inFlightBytes -= jF
-        }), 1e4)), FF
-      }
-    }
-  },
-  42295: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF
-    });
-    var HF = pF(42286),
-      oF = pF(1335);
-    const vF = 6e4;
-    async function WF(FF, jF) {
-      const pF = JSON.stringify(jF);
-      try {
-        const jF = await HF.f.fetch(FF, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
-          },
-          body: pF,
-          signal: (0, oF.y)(vF)
-        }, (0, HF.g)(pF));
-        return await async function(FF) {
-          if (!FF.ok) return 413 === FF.status ? "refused" : "retryLater";
-          const jF = await FF.json();
-          return "rejected" in jF ? (console.warn(`Session replay manifest refused: ${jF.reason}`), jF.retryable ? "retryLater" : "refused") : "uploaded"
-        }(jF)
-      } catch (WF) {
-        return console.warn("Session replay manifest upload failed.", WF), "retryLater"
-      }
-    }
-  },
-  42304: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => tF,
-      f: () => KF
-    });
-    var HF = pF(42286);
-    const oF = 16384,
-      vF = 100,
-      WF = (0, HF.g)(',"domSegments":[]');
-
-    function tF(FF, jF) {
-      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oF;
+    function IV(VV) {
       const {
-        domSegments: tF,
-        ...KF
-      } = FF.manifest, zF = () => ({
-        ...FF,
-        manifest: {
-          ...KF,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
-        },
-        creatorGrants: []
-      }), CF = (0, HF.g)(JSON.stringify(zF())), qF = [];
-      let gF = {
-          request: zF(),
-          items: []
-        },
-        iF = CF;
-      const lF = (FF, jF) => {
-          var pF;
-          return "domSegments" === jF ? null !== (pF = FF.manifest.domSegments) && void 0 !== pF ? pF : [] : "creatorGrants" === jF ? FF.creatorGrants : FF.manifest[jF]
-        },
-        sF = (FF, jF, pF) => pF + (FF.length > 0 ? 1 : "domSegments" === jF.list ? WF : 0);
-      for (const oF of jF) {
-        const FF = (0, HF.g)(JSON.stringify(oF.value));
-        let jF = lF(gF.request, oF.list);
-        gF.items.length > 0 && (iF + sF(jF, oF, FF) > pF || jF.length >= vF) && (qF.push(gF), gF = {
-          request: zF(),
-          items: []
-        }, iF = CF, jF = lF(gF.request, oF.list)), iF += sF(jF, oF, FF), "domSegments" === oF.list && (gF.request.manifest.domSegments = jF), jF.push(oF.value), gF.items.push(oF)
-      }
-      return qF.push(gF), qF
+        terrainOpaque: XV,
+        terrainTransparent: PV,
+        earthSky: tV,
+        skyMeshes: pV,
+        regular: fV,
+        thin: IV,
+        line: SV,
+        text: gV,
+        particles: jV
+      } = VV;
+      return XV + PV + tV + pV + fV + IV + SV + gV + jV
     }
 
-    function KF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oF;
-      return tF(FF, function(FF) {
-        var jF;
-        return [...FF.creatorGrants.map((FF => ({
-          list: "creatorGrants",
-          value: FF
-        }))), ...FF.manifest.games.map((FF => ({
-          list: "games",
-          value: FF
-        }))), ...FF.manifest.videoSegments.map((FF => ({
-          list: "videoSegments",
-          value: FF
-        }))), ...FF.manifest.telemetrySegments.map((FF => ({
-          list: "telemetrySegments",
-          value: FF
-        }))), ...(null !== (jF = FF.manifest.domSegments) && void 0 !== jF ? jF : []).map((FF => ({
-          list: "domSegments",
-          value: FF
-        })))]
-      }(FF), jF).map((FF => {
-        let {
-          request: jF
-        } = FF;
-        return jF
+    function SV() {
+      const VV = (0, pV.g)();
+      return !0 === (null === VV || void 0 === VV ? void 0 : VV.isCoreRunning) ? function(VV) {
+        const XV = fV(VV);
+        if (null === XV) return [];
+        const {
+          terrainOpaque: PV,
+          terrainTransparent: tV,
+          terrainPack: pV,
+          earthSky: SV,
+          skyMeshes: gV,
+          regular: jV,
+          thin: ZV,
+          line: cV,
+          text: bV,
+          particles: kV
+        } = XV;
+        return [{
+          label: "Drawn",
+          value: `${IV(XV)}`
+        }, {
+          label: "Terrain",
+          value: `${PV} opaque / ${tV} transparent (${pV} shader pack)`
+        }, {
+          label: "Meshes / Thin bases",
+          value: `${jV} / ${ZV}`
+        }, {
+          label: "Text / Lines",
+          value: `${bV} / ${cV}`
+        }, {
+          label: "Sky / Particles",
+          value: `${SV+gV} / ${kV}`
+        }]
+      }(VV.api) : []
+    }
+  },
+  44125: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => LV,
+      c: () => bV,
+      f: () => kV
+    });
+    var tV = PV(2318),
+      pV = PV(1462),
+      fV = PV(39051),
+      IV = PV(43923),
+      SV = PV(43928),
+      gV = PV(43942);
+    const jV = new pV.e;
+    let ZV = !1;
+
+    function cV(VV) {
+      const XV = (0, fV.g)();
+      return null !== XV && +VV === XV.api.localId
+    }
+
+    function bV() {
+      ZV || (ZV = !0, (0, gV.k)(IV.g, (VV => {
+        var XV, PV;
+        const tV = (0, SV.f)(IV.g, VV);
+        if (!(0, SV.c)(tV)) return;
+        const pV = tV;
+        cV(pV.ZV) && kV(pV.cV, {
+          icon: pV.kV,
+          level: pV.TV,
+          displayName: null !== (XV = pV.bV) && void 0 !== XV ? XV : null,
+          durationMs: null !== (PV = pV.LV) && void 0 !== PV ? PV : null
+        })
+      })), (0, gV.k)(IV.H, (VV => {
+        const XV = (0, SV.f)(IV.H, VV);
+        if (!(0, SV.c)(XV)) return;
+        const PV = XV;
+        cV(PV.ZV) && tV.c.remove(PV.cV)
+      })), (0, gV.g)((() => {
+        tV.c.clear()
+      })))
+    }
+
+    function kV(VV, XV) {
+      tV.c.update(VV, XV), jV.forEach((XV => {
+        XV(VV)
       }))
     }
-  },
-  42310: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => HF
-    });
-    class HF extends Error {
-      constructor(FF, jF) {
-        let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(FF), this.status = jF, this.storageCode = pF
+    const LV = {
+      localEffectUpdated: {
+        watch: VV => jV.add(VV)
       }
     }
   },
-  42280: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      e: () => KF,
-      g: () => oF,
-      i: () => vF,
-      m: () => HF,
-      o: () => WF
+  44133: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => ZV
     });
-    const HF = "/index/replay/segment-upload-url",
-      oF = "/index/replay/manifest";
-    const vF = 65536;
+    var tV = PV(6234),
+      pV = PV(6229),
+      fV = PV(43931),
+      IV = PV(43942);
+    const SV = new Set(tV.S),
+      gV = tV.S.map((VV => (new TextEncoder).encode(VV))),
+      jV = new Map;
 
-    function WF(FF) {
+    function ZV(VV, XV) {
+      var PV;
+      return null === (PV = jV.get(VV)) || void 0 === PV ? void 0 : PV[XV]
+    }(0, IV.k)(tV.wc.NewOtherEntitySettings, (VV => {
+      VV.payloadKind === pV.yc.Msgpack && gV.some((XV => function(VV, XV) {
+        const PV = XV[0];
+        for (let tV = VV.indexOf(PV); - 1 !== tV && tV + XV.length <= VV.length; tV = VV.indexOf(PV, tV + 1)) {
+          let PV = 1;
+          for (; PV < XV.length && VV[tV + PV] === XV[PV];) PV++;
+          if (PV === XV.length) return !0
+        }
+        return !1
+      }(VV.payload, XV))) && function(VV) {
+        if (null === VV || "object" !== typeof VV || null === VV.settings || "object" !== typeof VV.settings) return;
+        const XV = String(VV.eId),
+          PV = VV.settings;
+        let tV = jV.get(XV);
+        for (const pV in PV) {
+          if (!SV.has(pV)) continue;
+          const VV = PV[pV];
+          null === VV || void 0 === VV ? tV && delete tV[pV] : (tV ??= {}, tV[pV] = VV)
+        }
+        tV && jV.set(XV, tV)
+      }((0, fV.e)(VV.payload))
+    })), (0, IV.g)((() => {
+      jV.clear()
+    }))
+  },
+  44118: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => kV,
+      e: () => jV,
+      i: () => cV
+    });
+    var tV = PV(41963),
+      pV = PV(2305),
+      fV = PV(1462),
+      IV = PV(43923),
+      SV = PV(43928),
+      gV = PV(43942);
+    const jV = new tV.e;
+    let ZV = {};
+
+    function cV(VV) {
+      return ZV[VV]
+    }
+    const bV = new fV.e;
+
+    function kV(VV) {
+      return bV.add(VV)
+    }
+
+    function LV(VV) {
+      bV.callEach(VV, "a roster listener")
+    }(0, gV.k)(IV.U, (VV => {
+      const XV = (0, SV.f)(IV.U, VV);
+      if (void 0 === XV) return;
+      const PV = XV.eV.some((VV => {
+          let {
+            sV: XV,
+            YV: PV
+          } = VV;
+          return null !== PV && jV.has(XV) && jV.getName(XV) !== PV
+        })),
+        {
+          added: tV,
+          removed: fV,
+          settingChanges: gV
+        } = jV.apply(XV),
+        ZV = new Set;
+      for (const pV of gV)
+        for (const VV in pV.settings) ZV.add(VV);
+      const cV = PV || tV.length > 0 || fV.length > 0;
+      (cV || ZV.has("hideNameSeed")) && function() {
+        const VV = new Map;
+        for (const XV of jV.ids()) {
+          const PV = jV.getName(XV),
+            tV = jV.getSetting(XV, "hideNameSeed");
+          void 0 !== PV && void 0 !== tV && null !== tV && VV.set(PV, tV)
+        }
+        pV.d.replaceAll(VV)
+      }(), LV({
+        kind: "roster",
+        members: cV,
+        settings: ZV
+      })
+    })), (0, gV.k)(IV.F, (VV => {
+      const XV = (0, SV.f)(IV.F, VV);
+      if (void 0 !== XV) {
+        for (const {
+            df: VV,
+            af: PV,
+            zf: tV
+          }
+          of XV) ZV[VV] = {
+          ...ZV[VV],
+          [PV]: tV
+        };
+        LV({
+          kind: "cosmetics",
+          updates: XV
+        })
+      }
+    })), (0, gV.g)((() => {
+      jV.clear(), ZV = {}, pV.d.clear(), LV({
+        kind: "reset"
+      })
+    })), (0, gV.h)((() => {
+      jV.clear(), LV({
+        kind: "reset"
+      })
+    }))
+  },
+  44140: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => KV,
+      f: () => wV,
+      j: () => aV,
+      k: () => iV
+    });
+    var tV = PV(1427),
+      pV = PV(670),
+      fV = PV(112),
+      IV = PV(6234),
+      SV = PV(43896),
+      gV = PV(43918),
+      jV = PV(39051),
+      ZV = PV(44133),
+      cV = PV(44118),
+      bV = PV(43928),
+      kV = PV(43942);
+
+    function LV(VV) {
+      let {
+        deadEId: XV,
+        killerEId: PV,
+        killerLifeformType: tV,
+        withItem: pV,
+        killstreak: fV
+      } = VV;
       return {
-        count: Math.ceil(FF.segmentDurationMs / FF.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * FF.bitrate / 8 * (FF.partDurationMs / 1e3)) + 32768
+        killer: YV({
+          eId: PV,
+          lifeformType: tV
+        }),
+        victim: YV({
+          eId: XV
+        }),
+        withItem: pV,
+        killstreak: fV
       }
     }
-    const tF = 24576,
-      KF = (Math.ceil(tF / 3), 432e5)
+
+    function TV(VV) {
+      let {
+        killer: XV,
+        victim: PV,
+        withItem: tV
+      } = VV;
+      return {
+        killer: YV(XV),
+        victim: YV(PV),
+        withItem: tV,
+        killstreak: 0
+      }
+    }
+
+    function wV(VV) {
+      EV && FV((() => "killed" === VV.kind ? LV(VV.body) : TV(VV.body)))
+    }
+    const nV = "#2727f1",
+      eV = "#912c2c";
+
+    function sV(VV, XV) {
+      var PV;
+      return cV.e.has(VV) ? null === (PV = cV.e.getSettings(VV)) || void 0 === PV ? void 0 : PV[XV] : (0, ZV.e)(VV, XV)
+    }
+
+    function YV(VV) {
+      var XV, PV, IV, SV, ZV;
+      let {
+        eId: bV,
+        name: kV,
+        colour: LV,
+        lifeformType: TV
+      } = VV;
+      if (void 0 === bV || null === bV || "" === bV) {
+        const VV = kV || null;
+        return {
+          id: null,
+          shownName: VV,
+          lifeformType: null === VV && null !== TV && void 0 !== TV ? TV : null,
+          colour: LV || null,
+          local: !1,
+          realName: null
+        }
+      }
+      const wV = String(bV),
+        YV = null === (XV = (0, jV.g)()) || void 0 === XV ? void 0 : XV.api,
+        UV = void 0 !== YV && String(YV.localId) === wV,
+        CV = null !== (PV = cV.e.getName(wV)) && void 0 !== PV ? PV : null,
+        lV = null !== (IV = sV(wV, "hideNameSeed")) && void 0 !== IV ? IV : null;
+      let EV = null === CV ? null : (0, tV.c)(CV, !fV.featureFlags.canSeeRealPlayerNames, lV) || null,
+        OV = null;
+      if (null === EV && void 0 !== YV) {
+        const VV = YV.getEntityType(wV);
+        "Player" !== VV && (EV = (0, gV.k)(YV, +wV) || null), OV = pV.o.includes(VV) ? VV : null
+      }
+      return {
+        id: wV,
+        shownName: EV,
+        lifeformType: null === EV && null !== (SV = null !== (ZV = OV) && void 0 !== ZV ? ZV : TV) && void 0 !== SV ? SV : null,
+        colour: LV || sV(wV, "killfeedColour") || (UV ? nV : eV),
+        local: UV,
+        realName: CV
+      }
+    }
+    const UV = 32;
+    let CV = [],
+      lV = null,
+      EV = !1,
+      OV = !1;
+
+    function FV(VV) {
+      null === lV ? (CV.length === UV && CV.shift(), CV.push(VV)) : lV(VV())
+    }
+
+    function KV() {
+      OV || (OV = !0, (0, kV.k)(IV.wc.PlayerKilled, (VV => {
+        const XV = (0, bV.j)(VV);
+        (0, bV.c)(XV) && FV((() => LV(XV)))
+      })), (0, kV.k)(IV.wc.CustomKillfeed, (VV => {
+        const XV = (0, bV.j)(VV);
+        (0, bV.c)(XV) && (0, bV.c)(XV.killer) && (0, bV.c)(XV.victim) && FV((() => TV(XV)))
+      })), (0, kV.g)((() => {
+        CV = []
+      })))
+    }
+    const rV = Object.freeze([0, 0, 0]),
+      WV = [0, 0, 0],
+      dV = [0, 0, 0],
+      aV = {
+        kill: {
+          watch(VV) {
+            if (EV = !0, 0 === CV.length) return lV = VV, () => {
+              EV = !1, lV = null
+            };
+            const XV = setTimeout((() => {
+              const XV = CV;
+              CV = [], lV = VV;
+              for (const tV of XV) try {
+                VV(tV())
+              } catch (PV) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", PV)
+              }
+            }), 0);
+            return () => {
+              clearTimeout(XV), EV = !1, lV = null
+            }
+          }
+        }
+      },
+      iV = {
+        localPos() {
+          const VV = (0, jV.g)();
+          if (null === VV) return rV;
+          const XV = VV.api.apiView;
+          for (let PV = 0; PV < 3; PV++) WV[PV] = SV.x.localPos(XV, 0, PV);
+          return WV
+        },
+        targetedBlockPos() {
+          const VV = (0, jV.g)();
+          if (null === VV || SV.x.targetBlockId(VV.api.apiView, 0) === SV.$c) return null;
+          for (let XV = 0; XV < 3; XV++) dV[XV] = SV.x.targetBlock(VV.api.apiView, 0, XV);
+          return dV
+        }
+      }
+  },
+  41963: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => tV
+    });
+    class tV {
+      constructor() {
+        this.members = new Map
+      }
+      apply(VV) {
+        const XV = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const tV of VV.eV) {
+          let VV = this.members.get(tV.sV);
+          if (VV || (VV = {
+              name: null,
+              settings: {}
+            }, this.members.set(tV.sV, VV), XV.added.push(tV.sV)), null !== tV.YV && (VV.name = tV.YV), null !== tV.CV || tV.lV.length > 0) {
+            const PV = null === tV.CV ? {} : JSON.parse(tV.CV);
+            Object.assign(VV.settings, PV);
+            for (const XV of tV.lV) delete VV.settings[XV], PV[XV] = void 0;
+            XV.settingChanges.push({
+              playerId: tV.sV,
+              settings: PV
+            })
+          }
+        }
+        for (const tV of VV.EV) {
+          const VV = this.members.get(tV);
+          var PV;
+          if (VV) this.members.delete(tV), XV.removed.push({
+            playerId: tV,
+            name: null !== (PV = VV.name) && void 0 !== PV ? PV : void 0
+          })
+        }
+        return XV
+      }
+      has(VV) {
+        return this.members.has(VV)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(VV) {
+        var XV, PV;
+        return null !== (XV = null === (PV = this.members.get(VV)) || void 0 === PV ? void 0 : PV.name) && void 0 !== XV ? XV : void 0
+      }
+      getSettings(VV) {
+        var XV;
+        return null === (XV = this.members.get(VV)) || void 0 === XV ? void 0 : XV.settings
+      }
+      getSetting(VV, XV) {
+        var PV;
+        return null === (PV = this.members.get(VV)) || void 0 === PV ? void 0 : PV.settings[XV]
+      }
+      clear() {
+        this.members.clear()
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

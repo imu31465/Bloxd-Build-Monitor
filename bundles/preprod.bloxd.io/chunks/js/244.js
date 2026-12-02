@@ -1,63 +1,63 @@
 export const id = 244;
-export const ids = [244, 625];
+export const ids = [244, 628];
 export const modules = {
-  54648: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      CharacterCustomisationUI: () => tj
+  55063: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      CharacterCustomisationUI: () => SX
     });
-    var HF = pF(51),
-      oF = pF(3139),
-      vF = pF(5093),
-      WF = pF(5065),
-      tF = pF(1247),
-      KF = pF(1252),
-      zF = pF(1233),
-      CF = pF.n(zF),
-      qF = pF(1371),
-      gF = pF(632),
-      iF = pF(619),
-      lF = pF(1314),
-      sF = pF(3232),
-      ZF = pF(1777),
-      yF = pF(3761),
-      JF = pF(36155),
-      RF = pF(3235),
-      DF = pF(4571),
-      hF = pF(2259),
-      bF = pF(1665),
-      OF = pF(3169),
-      YF = pF(3412),
-      XF = pF(20),
-      QF = pF(3823),
-      mF = pF(1712),
-      IF = pF(2150);
-    class MF {
+    var tV = PV(70),
+      pV = PV(3354),
+      fV = PV(5307),
+      IV = PV(5282),
+      SV = PV(1270),
+      gV = PV(1272),
+      jV = PV(1250),
+      ZV = PV.n(jV),
+      cV = PV(1400),
+      bV = PV(663),
+      kV = PV(653),
+      LV = PV(1338),
+      TV = PV(3413),
+      wV = PV(1850),
+      nV = PV(3929),
+      eV = PV(36548),
+      sV = PV(3415),
+      YV = PV(4885),
+      UV = PV(2337),
+      CV = PV(1736),
+      lV = PV(3360),
+      EV = PV(3596),
+      OV = PV(24),
+      FV = PV(4004),
+      KV = PV(1786),
+      rV = PV(2219);
+    class WV {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(FF) {
-        null !== FF && FF !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = FF)
+      moveTo(VV) {
+        null !== VV && VV !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = VV)
       }
-      isFor(FF) {
-        return null === this.accountId || this.accountId === FF
+      isFor(VV) {
+        return null === this.accountId || this.accountId === VV
       }
-      overlay(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return FF.map(((FF, pF) => {
-          var HF, oF;
-          return null !== (HF = null !== (oF = this.slots.get(pF)) && void 0 !== oF ? oF : jF.get(pF)) && void 0 !== HF ? HF : FF
+      overlay(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return VV.map(((VV, PV) => {
+          var tV, pV;
+          return null !== (tV = null !== (pV = this.slots.get(PV)) && void 0 !== pV ? pV : XV.get(PV)) && void 0 !== tV ? tV : VV
         }))
       }
     }
-    class TF extends QF.d {
+    class dV extends FV.c {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new MF;
-        super("saved outfits", (async jF => {
-          const pF = FF.isFor(jF.whamm),
-            HF = new Map(FF.slots),
-            oF = await mF.e.getSavedOutfits(jF);
-          return pF ? FF.overlay(oF, HF) : oF
-        })), this.unsaved = FF, this.started = !1, this.sending = !1
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new WV;
+        super("saved outfits", (async XV => {
+          const PV = VV.isFor(XV.whamm),
+            tV = new Map(VV.slots),
+            pV = await KV.e.getSavedOutfits(XV);
+          return PV ? VV.overlay(pV, tV) : pV
+        })), this.unsaved = VV, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -65,265 +65,265 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(FF, jF) {
-        var pF, HF;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(FF)) || this.unsaved.before.set(FF, null !== (pF = null === (HF = this.getState().data) || void 0 === HF ? void 0 : HF[FF]) && void 0 !== pF ? pF : {});
-        this.unsaved.slots.set(FF, jF), this.update((pF => pF.map(((pF, HF) => HF === FF ? jF : pF)))), this.sending || this.sendUnsaved()
+      save(VV, XV) {
+        var PV, tV;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(VV)) || this.unsaved.before.set(VV, null !== (PV = null === (tV = this.getState().data) || void 0 === tV ? void 0 : tV[VV]) && void 0 !== PV ? PV : {});
+        this.unsaved.slots.set(VV, XV), this.update((PV => PV.map(((PV, tV) => tV === VV ? XV : PV)))), this.sending || this.sendUnsaved()
       }
-      clear(FF) {
-        this.save(FF, {})
+      clear(VV) {
+        this.save(VV, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let FF = !1;
+        let VV = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const pF = new Map(this.unsaved.slots);
-          let HF = this.getState().accountId;
+          const PV = new Map(this.unsaved.slots);
+          let tV = this.getState().accountId;
           try {
-            const FF = await KF.userContextManager.getCurrentUserContext();
-            if (HF = FF.whamm, this.unsaved.moveTo(FF.whamm), 0 === this.unsaved.slots.size) {
+            const VV = await gV.userContextManager.getCurrentUserContext();
+            if (tV = VV.whamm, this.unsaved.moveTo(VV.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: jF,
-              data: oF
+              accountId: XV,
+              data: pV
             } = this.getState();
-            let vF = oF;
-            jF === FF.whamm && null !== vF || (vF = this.unsaved.overlay(await mF.e.getSavedOutfits(FF)), this.refresh()), await mF.e.setSavedOutfits(FF, vF), this.unsaved.isFor(FF.whamm) && vF.forEach(((FF, jF) => {
-              const HF = this.unsaved.slots.get(jF);
-              void 0 === HF || HF === pF.get(jF) ? this.unsaved.before.delete(jF) : this.unsaved.before.set(jF, FF)
+            let fV = pV;
+            XV === VV.whamm && null !== fV || (fV = this.unsaved.overlay(await KV.e.getSavedOutfits(VV)), this.refresh()), await KV.e.setSavedOutfits(VV, fV), this.unsaved.isFor(VV.whamm) && fV.forEach(((VV, XV) => {
+              const tV = this.unsaved.slots.get(XV);
+              void 0 === tV || tV === PV.get(XV) ? this.unsaved.before.delete(XV) : this.unsaved.before.set(XV, VV)
             }))
-          } catch (jF) {
-            if (console.error("Failed to save outfits", jF), this.getState().accountId === HF && [...this.unsaved.slots].every((FF => {
-                let [jF, HF] = FF;
-                return pF.get(jF) === HF
+          } catch (XV) {
+            if (console.error("Failed to save outfits", XV), this.getState().accountId === tV && [...this.unsaved.slots].every((VV => {
+                let [XV, tV] = VV;
+                return PV.get(XV) === tV
               }))) {
-              const jF = [...pF.values()].every(JF.j);
-              IF.k.showMessage({
-                translationKey: jF ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const XV = [...PV.values()].every(eV.h);
+              rV.i.showMessage({
+                translationKey: XV ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const HF = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((FF => FF.map(((FF, jF) => {
-                var pF;
-                return null !== (pF = HF.get(jF)) && void 0 !== pF ? pF : FF
-              })))), FF = !0
+              const tV = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((VV => VV.map(((VV, XV) => {
+                var PV;
+                return null !== (PV = tV.get(XV)) && void 0 !== PV ? PV : VV
+              })))), VV = !0
             }
           }
-          for (const [FF, jF] of pF) this.unsaved.slots.get(FF) === jF && this.unsaved.slots.delete(FF)
+          for (const [VV, XV] of PV) this.unsaved.slots.get(VV) === XV && this.unsaved.slots.delete(VV)
         }
-        this.sending = !1, FF && this.refresh()
+        this.sending = !1, VV && this.refresh()
       }
     }
-    const LF = new TF;
-    var xF = pF(54652),
-      fF = pF(1775),
-      aF = pF(3223),
-      VF = pF(4362),
-      EF = pF(4564),
-      dF = pF(3173),
-      nF = pF(1550);
-    pF(36104), pF(4575);
+    const aV = new dV;
+    var iV = PV(55068),
+      zV = PV(1845),
+      uV = PV(3407),
+      vV = PV(4682),
+      DV = PV(4883),
+      BV = PV(3364),
+      QV = PV(1596);
+    PV(36497), PV(4892);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    pF(5313);
-    var BF = pF(3143),
-      AF = pF(4590),
-      UF = pF(4599),
-      eF = pF(1587),
-      GF = pF(3447),
-      SF = pF(1571),
-      wF = pF(1429);
+    PV(5495);
+    var oV = PV(2421),
+      hV = PV(4290),
+      qV = PV(4902),
+      GV = PV(1646),
+      JV = PV(3633),
+      NV = PV(1634),
+      RV = PV(1452);
 
-    function cF(FF) {
+    function MV(VV) {
       let {
-        wornOutfit: jF,
-        onApply: pF,
-        onOverwrite: oF,
-        onDelete: vF
-      } = FF;
+        wornOutfit: XV,
+        onApply: PV,
+        onOverwrite: pV,
+        onDelete: fV
+      } = VV;
       const {
-        t: WF
-      } = (0, lF.C)(), {
-        accountId: KF,
-        data: zF
-      } = (0, QF.j)(LF, !1), {
-        userContext: qF
-      } = (0, tF.c)();
+        t: IV
+      } = (0, LV.F)(), {
+        accountId: gV,
+        data: jV
+      } = (0, FV.f)(aV, !1), {
+        userContext: cV
+      } = (0, SV.d)();
 
-      function gF(FF) {
-        var pF;
-        return (0, JF.c)(null !== (pF = LF.getState().data) && void 0 !== pF ? pF : [], jF, FF) ? (IF.k.showMessage({
+      function bV(VV) {
+        var PV;
+        return (0, eV.b)(null !== (PV = aV.getState().data) && void 0 !== PV ? PV : [], XV, VV) ? (rV.i.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }), !1) : (LF.save(FF, jF), !0)
+        }), !1) : (aV.save(VV, XV), !0)
       }
-      return (0, HF.useEffect)((() => {
-        LF.ensureLoaded()
-      }), []), null === zF || KF !== qF.whamm ? null : (0, wF.jsxs)("div", {
+      return (0, tV.useEffect)((() => {
+        aV.ensureLoaded()
+      }), []), null === jV || gV !== cV.whamm ? null : (0, RV.jsxs)("div", {
         className: "CosmeticPackGroup SavedOutfits",
-        children: [(0, wF.jsx)("div", {
+        children: [(0, RV.jsx)("div", {
           className: "CosmeticPackGroupLabel",
-          children: (0, wF.jsx)("span", {
+          children: (0, RV.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: WF("homePage:myOutfits")
+            children: IV("homePage:myOutfits")
           })
-        }), (0, wF.jsx)("div", {
+        }), (0, RV.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: zF.map(((FF, HF) => {
-            const tF = (0, JF.j)(FF);
-            return (0, wF.jsxs)("div", {
-              className: CF()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !tF
+          children: jV.map(((VV, tV) => {
+            const SV = (0, eV.h)(VV);
+            return (0, RV.jsxs)("div", {
+              className: ZV()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !SV
               }),
-              children: [(0, wF.jsxs)("div", {
-                ...(0, bF.U)(),
-                role: tF ? "button" : "link",
+              children: [(0, RV.jsxs)("div", {
+                ...(0, CV.W)(),
+                role: SV ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: CF()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: tF,
-                  CharacterPresetCardActive: !tF && (0, JF.d)(FF, jF)
+                className: ZV()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: SV,
+                  CharacterPresetCardActive: !SV && (0, eV.c)(VV, XV)
                 }),
                 onClick: () => {
-                  tF ? gF(HF) : pF(FF)
+                  SV ? bV(tV) : PV(VV)
                 },
-                children: [tF && (0, wF.jsxs)(wF.Fragment, {
-                  children: [(0, wF.jsx)(nF.e, {
+                children: [SV && (0, RV.jsxs)(RV.Fragment, {
+                  children: [(0, RV.jsx)(QV.e, {
                     name: "plus"
-                  }), WF("homePage:saveOutfit")]
-                }), !tF && (0, wF.jsxs)(wF.Fragment, {
-                  children: [(0, wF.jsx)("div", {
+                  }), IV("homePage:saveOutfit")]
+                }), !SV && (0, RV.jsxs)(RV.Fragment, {
+                  children: [(0, RV.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, wF.jsx)(GF.d, {
-                      cosmetics: FF
+                    children: (0, RV.jsx)(JV.b, {
+                      cosmetics: VV
                     })
-                  }), (0, wF.jsx)(bF.O, {
+                  }), (0, RV.jsx)(CV.N, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, JF.d)(jF, FF) || gF(HF) && oF(HF, FF)
+                      (0, eV.c)(XV, VV) || bV(tV) && pV(tV, VV)
                     },
-                    children: WF("general:save")
+                    children: IV("general:save")
                   })]
                 })]
-              }), !tF && (0, wF.jsx)("button", {
+              }), !SV && (0, RV.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": WF("general:delete"),
-                title: WF("general:delete"),
+                "aria-label": IV("general:delete"),
+                title: IV("general:delete"),
                 onClick: () => {
-                  !async function(FF, jF) {
-                    const pF = await SF.NotificationProvider.showPromptPopup({
+                  !async function(VV, XV) {
+                    const PV = await NV.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: HF,
-                        data: oF
-                      } = LF.getState();
-                    !0 === pF && HF === KF && null !== oF && (0, JF.h)(oF[FF], jF) && (LF.clear(FF), vF(FF))
-                  }(HF, FF)
+                        accountId: tV,
+                        data: pV
+                      } = aV.getState();
+                    !0 === PV && tV === gV && null !== pV && (0, eV.f)(pV[VV], XV) && (aV.clear(VV), fV(VV))
+                  }(tV, VV)
                 },
-                children: (0, wF.jsx)(nF.e, {
+                children: (0, RV.jsx)(QV.e, {
                   name: "trash-can"
                 })
               })]
-            }, HF)
+            }, tV)
           }))
         })]
       })
     }
-    var uF = pF(362),
-      rF = pF(1579);
+    var AV = PV(411),
+      yV = PV(1639);
 
-    function kF() {
-      (0, OF.q)({
+    function xV() {
+      (0, lV.q)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function PF(FF) {
+    function HV(VV) {
       let {
-        Vv: jF,
-        Ev: pF,
-        missingRanks: HF,
-        playerRanks: oF,
-        canBuy: vF,
-        closePopup: WF
-      } = FF;
+        af: XV,
+        zf: PV,
+        missingRanks: tV,
+        playerRanks: pV,
+        canBuy: fV,
+        closePopup: IV
+      } = VV;
       const {
-        t: tF
-      } = (0, lF.C)(), KF = (0, YF.n)(Date.now()), zF = iF.t.find((FF => oF.includes(FF.rank))), CF = tF((void 0 === zF ? KF : (0, YF.j)(zF.id)).nameKey), {
-        title: qF,
-        subtitle: sF,
-        textOpts: ZF,
-        soldRankUnlocks: yF
-      } = function(FF, jF, pF, HF) {
-        const oF = FF.find((FF => !(0, iF.k)(iF.t, FF)));
-        if (void 0 === oF) return {
-          title: pF.unlockWithKey,
+        t: SV
+      } = (0, LV.F)(), gV = (0, EV.r)(Date.now()), jV = kV.q.find((VV => pV.includes(VV.rank))), ZV = SV((void 0 === jV ? gV : (0, EV.m)(jV.id)).nameKey), {
+        title: cV,
+        subtitle: TV,
+        textOpts: wV,
+        soldRankUnlocks: nV
+      } = function(VV, XV, PV, tV) {
+        const pV = VV.find((VV => !(0, kV.k)(kV.q, VV)));
+        if (void 0 === pV) return {
+          title: PV.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === oF) return {
+        if ("youtuber" === pV) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: HF
+              tierRank: tV
             }
           },
           soldRankUnlocks: !1
         };
-        const vF = {
-          rank: gF.k[oF].chatTag[0].str
+        const fV = {
+          rank: bV.l[pV].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: jF.some(gF.s) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: XV.some(bV.t) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: vF,
+            title: fV,
             subtitle: {
-              ...vF,
-              tierRank: HF
+              ...fV,
+              tierRank: tV
             }
           },
           soldRankUnlocks: !1
         }
-      }(HF, oF, KF, CF), JF = vF && yF;
-      return (0, wF.jsx)(rF.f, {
+      }(tV, pV, gV, ZV), eV = fV && nV;
+      return (0, RV.jsx)(yV.i, {
         className: "RankLockedCosmeticPopup",
-        title: qF,
-        subtitle: sF,
-        textOpts: ZF,
-        confirm: JF ? {
+        title: cV,
+        subtitle: TV,
+        textOpts: wV,
+        confirm: eV ? {
           text: "general:getItNow",
           onClick: () => {
-            WF(), kF()
+            IV(), xV()
           }
         } : {
           text: "general:ok",
-          onClick: WF
+          onClick: IV
         },
-        cancel: JF ? {
+        cancel: eV ? {
           text: "general:cancel",
-          onClick: WF
+          onClick: IV
         } : void 0,
-        children: (0, wF.jsx)("div", {
+        children: (0, RV.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, wF.jsx)(UF.d, {
-            Vv: jF,
-            Ev: pF
+          children: (0, RV.jsx)(qV.e, {
+            af: XV,
+            zf: PV
           })
         })
       })
     }
-    var NF = pF(36146),
-      Fj = pF(36153),
-      jj = pF(3295);
-    const pj = {
+    var mV = PV(36532),
+      VX = PV(36539),
+      XX = PV(3475);
+    const PX = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -342,652 +342,652 @@ export const modules = {
       hands: "homePage:getTriedOnHands"
     };
 
-    function Hj(FF) {
+    function tX(VV) {
       let {
-        gets: jF
-      } = FF;
+        gets: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, lF.C)();
-      return (0, wF.jsx)("div", {
+        t: PV
+      } = (0, LV.F)();
+      return (0, RV.jsx)("div", {
         className: "CharCustomisationGetTriedOn",
-        children: jF.map((FF => {
+        children: XV.map((VV => {
           let {
-            kind: jF,
-            pack: HF
-          } = FF;
-          return (0, wF.jsxs)(bF.l, {
+            kind: XV,
+            pack: tV
+          } = VV;
+          return (0, RV.jsxs)(CV.k, {
             className: "CharCustomisationGetPiece",
             onClick: () => {
-              (0, VF.j)(HF, "triedOnGet")
+              (0, vV.h)(tV, "triedOnGet")
             },
-            children: [(0, wF.jsx)(nF.e, {
+            children: [(0, RV.jsx)(QV.e, {
               name: "store"
-            }), "characters" === jF ? pF("homePage:getPack", {
-              name: (0, jj.h)(HF)
-            }) : pF(pj[jF])]
-          }, jF + HF)
+            }), "characters" === XV ? PV("homePage:getPack", {
+              name: (0, XX.i)(tV)
+            }) : PV(PX[XV])]
+          }, XV + tV)
         }))
       })
     }
-    var oj = pF(36162);
+    var pX = PV(36554);
 
-    function vj(FF) {
+    function fX(VV) {
       let {
-        pack: jF,
-        ownedPacks: pF,
-        showStoreLink: HF = !1,
-        children: oF
-      } = FF;
+        pack: XV,
+        ownedPacks: PV,
+        showStoreLink: tV = !1,
+        children: pV
+      } = VV;
       const {
-        t: vF
-      } = (0, lF.C)(), WF = fF.c[jF].purchasable && !pF.includes(jF) && fF.t.includes(jF), tF = VF.k[jF];
-      return (0, wF.jsxs)("div", {
-        className: CF()("CosmeticPackGroup", {
-          CosmeticPackGroupLocked: WF
+        t: fV
+      } = (0, LV.F)(), IV = zV.e[XV].purchasable && !PV.includes(XV) && zV.t.includes(XV), SV = vV.i[XV];
+      return (0, RV.jsxs)("div", {
+        className: ZV()("CosmeticPackGroup", {
+          CosmeticPackGroupLocked: IV
         }),
-        children: [tF && (0, wF.jsx)(tF, {}), (0, wF.jsxs)("div", {
+        children: [SV && (0, RV.jsx)(SV, {}), (0, RV.jsxs)("div", {
           className: "CosmeticPackGroupLabel",
-          children: [(0, wF.jsx)("span", {
+          children: [(0, RV.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: (0, jj.h)(jF)
-          }), (WF || HF) && (0, wF.jsxs)(bF.A, {
+            children: (0, XX.i)(XV)
+          }), (IV || tV) && (0, RV.jsxs)(CV.B, {
             onClick: () => {
-              WF ? (0, VF.j)(jF) : (0, OF.q)({
+              IV ? (0, vV.h)(XV) : (0, lV.q)({
                 mode: "self",
                 source: "characterCustomisation"
               })
             },
-            children: [(0, wF.jsx)(nF.e, {
+            children: [(0, RV.jsx)(QV.e, {
               name: "store"
-            }), " ", vF("general:viewInShop")]
+            }), " ", fV("general:viewInShop")]
           })]
-        }), WF && "bee" === jF && (0, wF.jsx)(VF.e, {}), oF]
+        }), IV && "bee" === XV && (0, RV.jsx)(vV.c, {}), pV]
       })
     }
 
-    function Wj(FF) {
+    function IX(VV) {
       let {
-        equippedEmoteIds: jF,
-        ownedPacks: pF,
-        canBuy: HF,
-        onUpdateLoadout: oF,
-        onEmoteSelected: vF,
-        onEquipPreviewSkin: WF
-      } = FF;
+        equippedEmoteIds: XV,
+        ownedPacks: PV,
+        canBuy: tV,
+        onUpdateLoadout: pV,
+        onEmoteSelected: fV,
+        onEquipPreviewSkin: IV
+      } = VV;
       const {
-        t: tF
-      } = (0, lF.C)(), KF = new Set(jF), zF = new Map, gF = Object.keys(sF.f.emote).sort(((FF, jF) => {
-        var pF, HF, oF, vF;
-        return (null !== (pF = null === (HF = (0, sF.i)("emote", FF)) || void 0 === HF ? void 0 : HF.clientIdx) && void 0 !== pF ? pF : 0) - (null !== (oF = null === (vF = (0, sF.i)("emote", jF)) || void 0 === vF ? void 0 : vF.clientIdx) && void 0 !== oF ? oF : 0)
-      })).filter((FF => {
-        const jF = (0, sF.j)("emote", FF),
-          oF = (0, aF.L)("emote", FF, pF);
-        return !(jF.purchasable && !oF && !HF) && (jF.clientSelectable || oF)
+        t: SV
+      } = (0, LV.F)(), gV = new Set(XV), jV = new Map, bV = Object.keys(TV.h.emote).sort(((VV, XV) => {
+        var PV, tV, pV, fV;
+        return (null !== (PV = null === (tV = (0, TV.o)("emote", VV)) || void 0 === tV ? void 0 : tV.clientIdx) && void 0 !== PV ? PV : 0) - (null !== (pV = null === (fV = (0, TV.o)("emote", XV)) || void 0 === fV ? void 0 : fV.clientIdx) && void 0 !== pV ? pV : 0)
+      })).filter((VV => {
+        const XV = (0, TV.r)("emote", VV),
+          pV = (0, uV.G)("emote", VV, PV);
+        return !(XV.purchasable && !pV && !tV) && (XV.clientSelectable || pV)
       }));
-      for (const CF of gF) {
-        const FF = (0, sF.i)("emote", CF).cosmeticPack;
-        zF.has(FF) || zF.set(FF, []), zF.get(FF).push(CF)
+      for (const ZV of bV) {
+        const VV = (0, TV.o)("emote", ZV).cosmeticPack;
+        jV.has(VV) || jV.set(VV, []), jV.get(VV).push(ZV)
       }
-      const iF = Array.from(zF.keys());
-      return (0, wF.jsxs)("div", {
+      const kV = Array.from(jV.keys());
+      return (0, RV.jsxs)("div", {
         className: "CharCustomisPartSelectorWrapper",
-        children: [!1, (0, wF.jsxs)("div", {
+        children: [!1, (0, RV.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, wF.jsx)("span", {
+          children: [(0, RV.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: tF("emotes:equippedCount", {
-              count: jF.length,
-              max: qF.m
+            children: SV("emotes:equippedCount", {
+              count: XV.length,
+              max: cV.o
             })
-          }), (0, wF.jsx)("span", {
+          }), (0, RV.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: tF("emotes:loadoutHint")
+            children: SV("emotes:loadoutHint")
           })]
-        }), iF.map((FF => {
-          const HF = zF.get(FF);
-          return (0, wF.jsx)(vj, {
-            pack: FF,
-            ownedPacks: pF,
-            children: (0, wF.jsx)("div", {
+        }), kV.map((VV => {
+          const tV = jV.get(VV);
+          return (0, RV.jsx)(fX, {
+            pack: VV,
+            ownedPacks: PV,
+            children: (0, RV.jsx)("div", {
               className: "CosmeticPackGroupItems",
-              children: HF.map((FF => {
-                var HF;
-                const WF = jF.indexOf(FF),
-                  zF = -1 !== WF,
-                  gF = jF.length >= qF.m,
-                  iF = (0, Fj.k)("emote", FF, pF),
-                  lF = iF || !zF && gF,
-                  sF = (0, RF.h)(FF);
-                return (0, wF.jsxs)("div", {
-                  className: CF()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                    SelectedCharCustomPartWrapper: zF
+              children: tV.map((VV => {
+                var tV;
+                const IV = XV.indexOf(VV),
+                  jV = -1 !== IV,
+                  bV = XV.length >= cV.o,
+                  kV = (0, VX.p)("emote", VV, PV),
+                  LV = kV || !jV && bV,
+                  TV = (0, sV.h)(VV);
+                return (0, RV.jsxs)("div", {
+                  className: ZV()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                    SelectedCharCustomPartWrapper: jV
                   }),
                   onClick: () => {
-                    vF(FF)
+                    fV(VV)
                   },
-                  children: [(0, wF.jsxs)("div", {
+                  children: [(0, RV.jsxs)("div", {
                     className: "CharCustomPart EmoteCustomPart",
-                    children: [(0, wF.jsx)("div", {
+                    children: [(0, RV.jsx)("div", {
                       className: "EmoteCustomPartIcon",
                       style: {
-                        backgroundImage: `url(${(0,AF.g)("emote",FF)})`
+                        backgroundImage: `url(${(0,hV.c)("emote",VV)})`
                       },
                       "aria-hidden": !0
-                    }), (0, wF.jsx)("span", {
+                    }), (0, RV.jsx)("span", {
                       className: "EmoteCustomPartLabel SmallTextBold",
-                      children: null !== (HF = null === sF || void 0 === sF ? void 0 : sF.displayName) && void 0 !== HF ? HF : FF
+                      children: null !== (tV = null === TV || void 0 === TV ? void 0 : TV.displayName) && void 0 !== tV ? tV : VV
                     })]
-                  }), (0, wF.jsxs)("div", {
+                  }), (0, RV.jsxs)("div", {
                     className: "EmoteCustomPartToggleContainer",
-                    children: [zF && (0, wF.jsx)("span", {
+                    children: [jV && (0, RV.jsx)("span", {
                       className: "EmoteCustomPartSlotBadge",
-                      children: WF + 1
-                    }), iF && (0, wF.jsx)(nF.e, {
+                      children: IV + 1
+                    }), kV && (0, RV.jsx)(QV.e, {
                       name: "lock",
                       className: "LockedCosmeticIcon"
-                    }), (0, wF.jsx)(eF.f, {
-                      tooltipInner: (0, wF.jsx)(wF.Fragment, {
-                        children: tF(zF ? "general:remove" : "general:add")
+                    }), (0, RV.jsx)(GV.h, {
+                      tooltipInner: (0, RV.jsx)(RV.Fragment, {
+                        children: SV(jV ? "general:remove" : "general:add")
                       }),
                       delayShow: 0,
                       delayHide: 0,
-                      children: (0, wF.jsx)("div", {
-                        className: CF()("EmoteCustomPartToggle", {
-                          EmoteCustomPartToggleDisabled: lF,
-                          EmoteCustomPartToggleEquipped: zF
+                      children: (0, RV.jsx)("div", {
+                        className: ZV()("EmoteCustomPartToggle", {
+                          EmoteCustomPartToggleDisabled: LV,
+                          EmoteCustomPartToggleEquipped: jV
                         }),
-                        onClick: pF => {
-                          pF.stopPropagation(), lF || function(FF) {
-                            KF.has(FF) ? oF(jF.filter((jF => jF !== FF))) : jF.length >= qF.m || oF([...jF, FF])
-                          }(FF)
+                        onClick: PV => {
+                          PV.stopPropagation(), LV || function(VV) {
+                            gV.has(VV) ? pV(XV.filter((XV => XV !== VV))) : XV.length >= cV.o || pV([...XV, VV])
+                          }(VV)
                         },
-                        children: (0, wF.jsx)(nF.e, {
-                          name: zF ? "minus" : "plus",
+                        children: (0, RV.jsx)(QV.e, {
+                          name: jV ? "minus" : "plus",
                           "aria-hidden": !0
                         })
                       })
                     })]
                   })]
-                }, FF)
+                }, VV)
               }))
             })
-          }, FF)
+          }, VV)
         }))]
       })
     }
-    const tj = (0, HF.memo)((function(FF) {
-      var jF, pF;
+    const SX = (0, tV.memo)((function(VV) {
+      var XV, PV;
       let {
-        selectedTab: zF
-      } = FF;
-      const RF = "characters" === zF ? "skin" : zF,
+        selectedTab: jV
+      } = VV;
+      const sV = "characters" === jV ? "skin" : jV,
         {
-          t: OF
-        } = (0, lF.C)(),
+          t: lV
+        } = (0, LV.F)(),
         {
-          userContext: QF,
-          isUserContextUpdating: mF
-        } = (0, tF.c)(),
-        IF = (0, oF.e)(),
+          userContext: FV,
+          isUserContextUpdating: KV
+        } = (0, SV.d)(),
+        rV = (0, pV.c)(),
         {
-          gameState: MF
-        } = (0, XF.p)(["gameState"]),
-        [TF, VF] = (0, HF.useState)({}),
-        AF = (0, HF.useRef)(TF);
-      AF.current = TF;
-      const [eF, GF] = (0, HF.useState)({}), [rF, jj] = (0, HF.useState)(null), {
-        previewEmote: pj,
-        triggerEmote: tj
-      } = (0, DF.d)(), Kj = (0, HF.useRef)(qF.r.reduce(((FF, jF) => (FF[jF] = (0, yF.b)(jF), FF)), {})), zj = (0, HF.useRef)(!1), Cj = (0, HF.useRef)(null), qj = (0, HF.useRef)(pj);
-      qj.current = pj;
-      const gj = (0, HF.useRef)(null),
-        ij = (0, HF.useRef)(null);
+          gameState: WV
+        } = (0, OV.k)(["gameState"]),
+        [dV, vV] = (0, tV.useState)({}),
+        hV = (0, tV.useRef)(dV);
+      hV.current = dV;
+      const [GV, JV] = (0, tV.useState)({}), [yV, XX] = (0, tV.useState)(null), {
+        previewEmote: PX,
+        triggerEmote: SX
+      } = (0, YV.c)(), gX = (0, tV.useRef)(cV.y.reduce(((VV, XV) => (VV[XV] = (0, nV.c)(XV), VV)), {})), jX = (0, tV.useRef)(!1), ZX = (0, tV.useRef)(null), cX = (0, tV.useRef)(PX);
+      cX.current = PX;
+      const bX = (0, tV.useRef)(null),
+        kX = (0, tV.useRef)(null);
 
-      function lj() {
-        null !== gj.current && (clearTimeout(gj.current), gj.current = null);
-        const FF = ij.current;
-        null !== FF && (ij.current = null, (0, NF.d)(QF, [
-          ["emote", FF]
+      function LX() {
+        null !== bX.current && (clearTimeout(bX.current), bX.current = null);
+        const VV = kX.current;
+        null !== VV && (kX.current = null, (0, mV.b)(FV, [
+          ["emote", VV]
         ]))
       }
 
-      function sj(FF, jF, pF) {
-        var HF, oF, vF;
-        Kj.current = {
-          ...Kj.current,
-          [FF]: jF
-        }, IF(), pF && ((0, NF.d)(QF, [
-          [FF, jF]
-        ]), jj(null));
-        const WF = (0, sF.i)(FF, jF);
-        if (null !== WF && void 0 !== WF && WF.colourGroup && null !== (HF = fF.c[WF.cosmeticPack].colourGroups) && void 0 !== HF && null !== (oF = HF[WF.colourGroup]) && void 0 !== oF && oF.showSwatchSelector) {
-          const pF = (0, sF.g)(jF);
-          pF && GF((jF => ({
-            ...jF,
-            [`${WF.cosmeticPack}_${FF}_${WF.colourGroup}`]: parseInt(pF[1])
+      function TX(VV, XV, PV) {
+        var tV, pV, fV;
+        gX.current = {
+          ...gX.current,
+          [VV]: XV
+        }, rV(), PV && ((0, mV.b)(FV, [
+          [VV, XV]
+        ]), XX(null));
+        const IV = (0, TV.o)(VV, XV);
+        if (null !== IV && void 0 !== IV && IV.colourGroup && null !== (tV = zV.e[IV.cosmeticPack].colourGroups) && void 0 !== tV && null !== (pV = tV[IV.colourGroup]) && void 0 !== pV && pV.showSwatchSelector) {
+          const PV = (0, TV.k)(XV);
+          PV && JV((XV => ({
+            ...XV,
+            [`${IV.cosmeticPack}_${VV}_${IV.colourGroup}`]: parseInt(PV[1])
           })))
         }
-        null !== (vF = Cj.current) && void 0 !== vF && vF.isReady() && Cj.current.updateCosmetic(FF, jF)
+        null !== (fV = ZX.current) && void 0 !== fV && fV.isReady() && ZX.current.updateCosmetic(VV, XV)
       }
 
-      function Zj(FF) {
-        VF((jF => {
-          const pF = {
-            ...jF
+      function wX(VV) {
+        vV((XV => {
+          const PV = {
+            ...XV
           };
-          return delete pF[FF], pF
+          return delete PV[VV], PV
         }))
       }
 
-      function yj(FF, jF) {
+      function nX(VV, XV) {
         let {
-          undoable: pF
-        } = jF;
-        Object.keys(TF).length > 0 && VF({});
-        const HF = (0, Fj.i)(FF, Kj.current, Jj, ((FF, jF) => (0, oj.g)(Rj, FF, jF)));
-        pF ? HF.length > 0 && jj({
+          undoable: PV
+        } = XV;
+        Object.keys(dV).length > 0 && vV({});
+        const tV = (0, VX.j)(VV, gX.current, eX, ((VV, XV) => (0, pX.h)(sX, VV, XV)));
+        PV ? tV.length > 0 && XX({
           kind: "worn",
-          outfit: (0, JF.m)(Kj.current)
-        }) : jj(null);
-        for (const [oF, vF] of HF) sj(oF, vF, !1);
-        HF.length > 0 && (0, NF.d)(QF, HF)
-      }(0, hF.c)("cosmeticsUpdated", (FF => {
-        let jF = !1;
+          outfit: (0, eV.l)(gX.current)
+        }) : XX(null);
+        for (const [pV, fV] of tV) TX(pV, fV, !1);
+        tV.length > 0 && (0, mV.b)(FV, tV)
+      }(0, UV.c)("cosmeticsUpdated", (VV => {
+        let XV = !1;
         for (const {
-            local: pF,
-            Vv: HF,
-            Ev: oF
+            local: PV,
+            af: tV,
+            zf: pV
           }
-          of FF) {
-          if (!pF) return;
-          jF = !0, zj.current || sj(HF, oF, !1), IF()
+          of VV) {
+          if (!PV) return;
+          XV = !0, jX.current || TX(tV, pV, !1), rV()
         }
-        jF && (zj.current = !0)
-      })), (0, HF.useEffect)((() => {
-        if (!mF) {
-          for (const [FF, jF] of Object.entries(QF.getPlayerCosmetics())) sj(FF, jF, !1);
-          IF()
+        XV && (jX.current = !0)
+      })), (0, tV.useEffect)((() => {
+        if (!KV) {
+          for (const [VV, XV] of Object.entries(FV.getPlayerCosmetics())) TX(VV, XV, !1);
+          rV()
         }
-      }), [mF]), (0, HF.useEffect)((() => () => {
-        lj()
+      }), [KV]), (0, tV.useEffect)((() => () => {
+        LX()
       }), []);
-      const Jj = QF.getOwnedCosmeticPacks(),
-        Rj = (0, oj.e)(QF.dailyDrop, Jj),
-        Dj = (0, BF.usePurchasesAllowed)(),
-        hj = QF.getPlayerRanks(),
-        bj = QF === KF.NULL_USER_CONTEXT ? "" : QF.getPlayerName(),
-        Oj = null !== (jF = null !== (pF = TF.nameColour) && void 0 !== pF ? pF : QF.getPlayerCosmetics().nameColour) && void 0 !== jF ? jF : gF.d,
-        Yj = (0, HF.useMemo)((() => ({
-          name: bj,
-          ranks: hj,
-          nameColour: Oj
-        })), [bj, hj, Oj]),
-        Xj = Object.keys(sF.f[RF]).filter((FF => {
-          const jF = (0, sF.j)(RF, FF),
-            pF = (0, aF.L)(RF, FF, Jj);
-          return !(jF.purchasable && !pF && !Dj) && (jF.clientSelectable || pF)
-        })).sort(((FF, jF) => {
-          var pF, HF, oF, vF;
-          return (null !== (pF = null === (HF = (0, sF.i)(RF, FF)) || void 0 === HF ? void 0 : HF.clientIdx) && void 0 !== pF ? pF : 0) - (null !== (oF = null === (vF = (0, sF.i)(RF, jF)) || void 0 === vF ? void 0 : vF.clientIdx) && void 0 !== oF ? oF : 0)
+      const eX = FV.getOwnedCosmeticPacks(),
+        sX = (0, pX.f)(FV.dailyDrop, eX),
+        YX = (0, oV.usePurchasesAllowed)(),
+        UX = FV.getPlayerRanks(),
+        CX = FV === gV.NULL_USER_CONTEXT ? "" : FV.getPlayerName(),
+        lX = null !== (XV = null !== (PV = dV.nameColour) && void 0 !== PV ? PV : FV.getPlayerCosmetics().nameColour) && void 0 !== XV ? XV : bV.c,
+        EX = (0, tV.useMemo)((() => ({
+          name: CX,
+          ranks: UX,
+          nameColour: lX
+        })), [CX, UX, lX]),
+        OX = Object.keys(TV.h[sV]).filter((VV => {
+          const XV = (0, TV.r)(sV, VV),
+            PV = (0, uV.G)(sV, VV, eX);
+          return !(XV.purchasable && !PV && !YX) && (XV.clientSelectable || PV)
+        })).sort(((VV, XV) => {
+          var PV, tV, pV, fV;
+          return (null !== (PV = null === (tV = (0, TV.o)(sV, VV)) || void 0 === tV ? void 0 : tV.clientIdx) && void 0 !== PV ? PV : 0) - (null !== (pV = null === (fV = (0, TV.o)(sV, XV)) || void 0 === fV ? void 0 : fV.clientIdx) && void 0 !== pV ? pV : 0)
         })),
-        Qj = new Map;
-      for (const HF of Xj) {
-        var mj;
-        const FF = null === (mj = (0, sF.i)(RF, HF)) || void 0 === mj ? void 0 : mj.cosmeticPack;
-        Qj.has(FF) || Qj.set(FF, []), Qj.get(FF).push(HF)
+        FX = new Map;
+      for (const tV of OX) {
+        var KX;
+        const VV = null === (KX = (0, TV.o)(sV, tV)) || void 0 === KX ? void 0 : KX.cosmeticPack;
+        FX.has(VV) || FX.set(VV, []), FX.get(VV).push(tV)
       }
-      const Ij = function(FF, jF) {
-          const pF = new Set,
-            HF = new Set;
-          for (const [oF, vF] of Object.entries(sF.f[FF])) {
-            if (void 0 === vF.colourGroup) continue;
-            const WF = `${vF.cosmeticPack}_${vF.colourGroup}`;
-            ((0, Fj.k)(FF, oF, jF) ? HF : pF).add(WF)
+      const rX = function(VV, XV) {
+          const PV = new Set,
+            tV = new Set;
+          for (const [pV, fV] of Object.entries(TV.h[VV])) {
+            if (void 0 === fV.colourGroup) continue;
+            const IV = `${fV.cosmeticPack}_${fV.colourGroup}`;
+            ((0, VX.p)(VV, pV, XV) ? tV : PV).add(IV)
           }
-          return new Set([...pF].filter((FF => HF.has(FF))))
-        }(RF, Jj),
-        Mj = new Map;
-      for (const [HF, oF] of Qj) {
-        const FF = [],
-          jF = new Map;
-        for (const HF of oF) {
-          var Tj, Lj;
-          const pF = null !== (Tj = null === (Lj = (0, sF.i)(RF, HF)) || void 0 === Lj ? void 0 : Lj.colourGroup) && void 0 !== Tj ? Tj : null;
-          jF.has(pF) || (jF.set(pF, []), FF.push(pF)), jF.get(pF).push(HF)
+          return new Set([...PV].filter((VV => tV.has(VV))))
+        }(sV, eX),
+        WX = new Map;
+      for (const [tV, pV] of FX) {
+        const VV = [],
+          XV = new Map;
+        for (const tV of pV) {
+          var dX, aX;
+          const PV = null !== (dX = null === (aX = (0, TV.o)(sV, tV)) || void 0 === aX ? void 0 : aX.colourGroup) && void 0 !== dX ? dX : null;
+          XV.has(PV) || (XV.set(PV, []), VV.push(PV)), XV.get(PV).push(tV)
         }
-        const pF = FF.map((FF => {
-          var pF;
-          const oF = jF.get(FF),
-            vF = FF ? null === (pF = fF.c[HF].colourGroups) || void 0 === pF ? void 0 : pF[FF] : void 0,
-            WF = !0 === (null === vF || void 0 === vF ? void 0 : vF.showSwatchSelector) && !Ij.has(`${HF}_${FF}`);
-          if (WF && vF) {
-            var tF;
-            const jF = null !== (tF = eF[`${HF}_${RF}_${FF}`]) && void 0 !== tF ? tF : (0, fF.k)(vF.colours);
+        const PV = VV.map((VV => {
+          var PV;
+          const pV = XV.get(VV),
+            fV = VV ? null === (PV = zV.e[tV].colourGroups) || void 0 === PV ? void 0 : PV[VV] : void 0,
+            IV = !0 === (null === fV || void 0 === fV ? void 0 : fV.showSwatchSelector) && !rX.has(`${tV}_${VV}`);
+          if (IV && fV) {
+            var SV;
+            const XV = null !== (SV = GV[`${tV}_${sV}_${VV}`]) && void 0 !== SV ? SV : (0, zV.j)(fV.colours);
             return {
-              groupName: FF,
-              showSwatch: WF,
-              cosmetics: oF.filter((FF => {
-                const pF = (0, sF.g)(FF);
-                return !pF || jF.toString() === pF[1].toString()
+              groupName: VV,
+              showSwatch: IV,
+              cosmetics: pV.filter((VV => {
+                const PV = (0, TV.k)(VV);
+                return !PV || XV.toString() === PV[1].toString()
               }))
             }
           }
           return {
-            groupName: FF,
-            cosmetics: oF,
-            showSwatch: WF
+            groupName: VV,
+            cosmetics: pV,
+            showSwatch: IV
           }
         }));
-        Mj.set(HF, pF)
+        WX.set(tV, PV)
       }
-      const xj = Array.from(Qj.keys()),
-        fj = new Map;
-      for (const [HF, oF] of Object.entries(ZF.c)) {
-        const FF = fF.c[oF.cosmeticPack],
-          jF = (0, aF.H)(oF.cosmetics, Jj) || (0, Fj.v)(oF.cosmetics, Jj),
-          pF = void 0 !== (0, Fj.e)(HF);
-        (FF.clientSelectable || pF || jF) && ((!FF.purchasable && !pF || jF || Dj) && (fj.has(oF.cosmeticPack) || fj.set(oF.cosmeticPack, []), fj.get(oF.cosmeticPack).push([HF, oF])))
+      const iX = Array.from(FX.keys()),
+        zX = new Map;
+      for (const [tV, pV] of Object.entries(wV.c)) {
+        const VV = zV.e[pV.cosmeticPack],
+          XV = (0, uV.C)(pV.cosmetics, eX) || (0, VX.w)(pV.cosmetics, eX),
+          PV = void 0 !== (0, VX.f)(tV);
+        (VV.clientSelectable || PV || XV) && ((!VV.purchasable && !PV || XV || YX) && (zX.has(pV.cosmeticPack) || zX.set(pV.cosmeticPack, []), zX.get(pV.cosmeticPack).push([tV, pV])))
       }
-      const aj = Array.from(fj.keys()),
-        Vj = Dj ? (0, Fj.j)(zF, TF, Jj) : [],
-        [Ej, dj] = (0, HF.useState)(!1);
+      const uX = Array.from(zX.keys()),
+        vX = YX ? (0, VX.m)(jV, dV, eX) : [],
+        [DX, BX] = (0, tV.useState)(!1);
 
-      function nj(FF, jF) {
-        const pF = jF === Kj.current[FF],
-          HF = TF[FF] === jF,
-          oF = (0, Fj.k)(FF, jF, Jj),
-          vF = !oF && (0, oj.g)(Rj, FF, jF),
-          WF = oF || vF,
-          tF = WF || pF ? [] : function(FF, jF, pF) {
-            if ("cape" === FF) {
+      function QX(VV, XV) {
+        const PV = XV === gX.current[VV],
+          tV = dV[VV] === XV,
+          pV = (0, VX.p)(VV, XV, eX),
+          fV = !pV && (0, pX.h)(sX, VV, XV),
+          IV = pV || fV,
+          SV = IV || PV ? [] : function(VV, XV, PV) {
+            if ("cape" === VV) {
               const {
-                needsSuperRankPerks: FF,
-                rank: HF
-              } = gF.i[jF];
-              return [...FF && !(0, iF.d)(pF) ? [iF.v.rank] : [], ...void 0 === HF || pF.includes(HF) ? [] : [HF]]
+                needsSuperRankPerks: VV,
+                rank: tV
+              } = bV.i[XV];
+              return [...VV && !(0, kV.d)(PV) ? [kV.t.rank] : [], ...void 0 === tV || PV.includes(tV) ? [] : [tV]]
             }
-            return "nameColour" !== FF || (0, uF.Sd)(pF, jF) ? [] : [iF.v.rank]
-          }(FF, jF, hj),
-          KF = 0 === tF.length;
-        return (0, wF.jsx)(oj.c, {
-          locked: vF,
-          children: (0, wF.jsxs)("div", {
+            return "nameColour" !== VV || (0, AV.he)(PV, XV) ? [] : [kV.t.rank]
+          }(VV, XV, UX),
+          gV = 0 === SV.length;
+        return (0, RV.jsx)(pX.e, {
+          locked: fV,
+          children: (0, RV.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: CF()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: pF && !HF,
-              TryingOnCharCustomPartWrapper: HF,
-              DisabledCharCustomPartWrapper: !KF,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === FF
+            className: ZV()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: PV && !tV,
+              TryingOnCharCustomPartWrapper: tV,
+              DisabledCharCustomPartWrapper: !gV,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === VV
             }),
             onClick: () => {
-              if (!KF) return pF = {
-                Vv: FF,
-                Ev: jF,
-                missingRanks: tF,
-                playerRanks: hj,
-                canBuy: Dj
-              }, void SF.NotificationProvider.showCustomPopup({
-                body: FF => (0, wF.jsx)(PF, {
-                  ...pF,
-                  closePopup: FF
+              if (!gV) return PV = {
+                af: VV,
+                zf: XV,
+                missingRanks: SV,
+                playerRanks: UX,
+                canBuy: YX
+              }, void NV.NotificationProvider.showCustomPopup({
+                body: VV => (0, RV.jsx)(HV, {
+                  ...PV,
+                  closePopup: VV
                 }),
                 disableExitButton: !0
               });
-              var pF;
-              if (WF) VF((pF => {
-                if (pF[FF] === jF) {
-                  const jF = {
-                    ...pF
+              var PV;
+              if (IV) vV((PV => {
+                if (PV[VV] === XV) {
+                  const XV = {
+                    ...PV
                   };
-                  return delete jF[FF], jF
+                  return delete XV[VV], XV
                 }
                 return {
-                  ...pF,
-                  [FF]: jF
+                  ...PV,
+                  [VV]: XV
                 }
               }));
               else {
-                var HF;
-                if (TF[FF] && Zj(FF), jF === Kj.current[FF]) return;
-                null !== (HF = Cj.current) && void 0 !== HF && HF.isReady() && sj(FF, jF, !0)
+                var tV;
+                if (dV[VV] && wX(VV), XV === gX.current[VV]) return;
+                null !== (tV = ZX.current) && void 0 !== tV && tV.isReady() && TX(VV, XV, !0)
               }
             },
-            children: ["profileEffect" === FF ? (0, wF.jsx)(EF.d, {
-              profileEffect: jF,
-              name: QF.getPlayerName(),
-              cosmetics: QF.getPlayerCosmetics()
-            }) : (0, wF.jsx)(UF.d, {
-              Vv: FF,
-              Ev: jF
-            }), WF && (0, wF.jsx)(nF.e, {
+            children: ["profileEffect" === VV ? (0, RV.jsx)(DV.b, {
+              profileEffect: XV,
+              name: FV.getPlayerName(),
+              cosmetics: FV.getPlayerCosmetics()
+            }) : (0, RV.jsx)(qV.e, {
+              af: VV,
+              zf: XV
+            }), IV && (0, RV.jsx)(QV.e, {
               name: "lock",
               className: "LockedCosmeticIcon"
             })]
           })
-        }, jF)
+        }, XV)
       }
-      return !Ej && (Vj.length > 0 || null !== rF) && dj(!0), (0, wF.jsxs)("div", {
+      return !DX && (vX.length > 0 || null !== yV) && BX(!0), (0, RV.jsxs)("div", {
         className: "CharCustomisationBody",
-        children: [("cape" === RF || "nameColour" === RF) && !(0, iF.d)(hj) && (0, wF.jsxs)("div", {
+        children: [("cape" === sV || "nameColour" === sV) && !(0, kV.d)(UX) && (0, RV.jsxs)("div", {
           className: "CharCustomisationBodyHeader",
-          children: [(0, wF.jsx)(YF.g, {}), OF((0, YF.n)(Date.now()).unlockWithKey), Dj && (0, wF.jsx)(bF.l, {
+          children: [(0, RV.jsx)(EV.j, {}), lV((0, EV.r)(Date.now()).unlockWithKey), YX && (0, RV.jsx)(CV.k, {
             onClick: () => {
-              kF()
+              xV()
             },
-            children: OF("general:getItNow")
+            children: lV("general:getItNow")
           })]
-        }), (0, wF.jsxs)("div", {
+        }), (0, RV.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: ["characters" === zF && (0, wF.jsxs)("div", {
+          children: ["characters" === jV && (0, RV.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, (0, wF.jsx)(cF, {
-              wornOutfit: (0, JF.m)(Kj.current),
-              onApply: FF => {
-                yj(FF, {
+            children: [!1, (0, RV.jsx)(MV, {
+              wornOutfit: (0, eV.l)(gX.current),
+              onApply: VV => {
+                nX(VV, {
                   undoable: !0
                 })
               },
-              onOverwrite: (FF, jF) => {
-                jj({
+              onOverwrite: (VV, XV) => {
+                XX({
                   kind: "slot",
-                  slot: FF,
-                  outfit: jF
+                  slot: VV,
+                  outfit: XV
                 })
               },
-              onDelete: FF => {
-                jj((jF => "slot" === (null === jF || void 0 === jF ? void 0 : jF.kind) && jF.slot === FF ? null : jF))
+              onDelete: VV => {
+                XX((XV => "slot" === (null === XV || void 0 === XV ? void 0 : XV.kind) && XV.slot === VV ? null : XV))
               }
-            }), aj.map((FF => {
-              const jF = fj.get(FF);
-              return (0, wF.jsxs)(vj, {
-                pack: FF,
-                ownedPacks: Jj,
-                showStoreLink: !fF.r.includes(FF) && jF.some((FF => {
-                  let [jF, {
-                    cosmetics: pF
-                  }] = FF;
-                  const HF = (0, Fj.e)(jF);
-                  return (0, Fj.o)(pF, Jj) && void 0 !== HF && (0, Fj.r)(HF, Jj)
+            }), uX.map((VV => {
+              const XV = zX.get(VV);
+              return (0, RV.jsxs)(fX, {
+                pack: VV,
+                ownedPacks: eX,
+                showStoreLink: !zV.r.includes(VV) && XV.some((VV => {
+                  let [XV, {
+                    cosmetics: PV
+                  }] = VV;
+                  const tV = (0, VX.f)(XV);
+                  return (0, VX.r)(PV, eX) && void 0 !== tV && (0, VX.s)(tV, eX)
                 })),
-                children: [(0, wF.jsx)("div", {
+                children: [(0, RV.jsx)("div", {
                   className: "CharacterPresetsGrid",
-                  children: jF.map((FF => {
-                    let [jF, {
-                      cosmetics: pF
-                    }] = FF;
-                    const HF = (0, Fj.o)(pF, Jj),
-                      oF = !HF && (0, oj.i)(Rj, pF),
-                      vF = HF || oF,
-                      WF = (0, JF.d)(pF, TF),
-                      tF = !WF && (0, JF.d)(pF, Kj.current);
-                    return (0, wF.jsx)(oj.c, {
-                      locked: oF,
-                      children: (0, wF.jsxs)("div", {
+                  children: XV.map((VV => {
+                    let [XV, {
+                      cosmetics: PV
+                    }] = VV;
+                    const tV = (0, VX.r)(PV, eX),
+                      pV = !tV && (0, pX.j)(sX, PV),
+                      fV = tV || pV,
+                      IV = (0, eV.c)(PV, dV),
+                      SV = !IV && (0, eV.c)(PV, gX.current);
+                    return (0, RV.jsx)(pX.e, {
+                      locked: pV,
+                      children: (0, RV.jsxs)("div", {
                         "data-pad-focusable": !0,
-                        className: CF()("CharacterPresetCard", {
-                          CharacterPresetCardActive: tF,
-                          CharacterPresetCardTryingOn: WF
+                        className: ZV()("CharacterPresetCard", {
+                          CharacterPresetCardActive: SV,
+                          CharacterPresetCardTryingOn: IV
                         }),
                         onClick: () => {
-                          vF && !(0, Fj.v)(pF, Jj) ? function(FF) {
-                            (0, JF.d)(FF, TF) ? VF({}): VF({
-                              ...FF
+                          fV && !(0, VX.w)(PV, eX) ? function(VV) {
+                            (0, eV.c)(VV, dV) ? vV({}): vV({
+                              ...VV
                             })
-                          }(pF) : yj(pF, {
+                          }(PV) : nX(PV, {
                             undoable: !0
                           })
                         },
-                        children: [(0, wF.jsx)("div", {
+                        children: [(0, RV.jsx)("div", {
                           className: "CharacterPresetCardPreview",
                           style: {
-                            backgroundImage: `url(${(0,dF.j)(jF)})`
+                            backgroundImage: `url(${(0,BV.h)(XV)})`
                           }
-                        }), vF && (0, wF.jsx)(nF.e, {
+                        }), fV && (0, RV.jsx)(QV.e, {
                           name: "lock",
                           className: "LockedCosmeticIcon"
                         })]
                       })
-                    }, jF)
+                    }, XV)
                   }))
-                }), jF.map((FF => {
-                  let [jF, {
-                    cosmetics: pF
-                  }] = FF;
-                  return (0, Fj.v)(pF, Jj) && (0, wF.jsx)("div", {
+                }), XV.map((VV => {
+                  let [XV, {
+                    cosmetics: PV
+                  }] = VV;
+                  return (0, VX.w)(PV, eX) && (0, RV.jsx)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: (0, Fj.b)(pF).map((FF => {
-                      let [jF, pF] = FF;
-                      return nj(jF, pF)
+                    children: (0, VX.c)(PV).map((VV => {
+                      let [XV, PV] = VV;
+                      return QX(XV, PV)
                     }))
-                  }, jF)
+                  }, XV)
                 }))]
-              }, FF)
+              }, VV)
             }))]
-          }), "emote" === zF && (0, wF.jsx)(Wj, {
-            equippedEmoteIds: (0, yF.g)(Kj.current.emote),
-            ownedPacks: Jj,
-            canBuy: Dj,
-            onUpdateLoadout: FF => {
-              const jF = (0, yF.h)(FF);
-              var pF;
-              Kj.current = {
-                ...Kj.current,
-                emote: jF
-              }, QF.setPlayerCosmetics("emote", jF), IF(), pF = jF, ij.current = pF, null !== gj.current && clearTimeout(gj.current), gj.current = setTimeout(lj, 350)
+          }), "emote" === jV && (0, RV.jsx)(IX, {
+            equippedEmoteIds: (0, nV.j)(gX.current.emote),
+            ownedPacks: eX,
+            canBuy: YX,
+            onUpdateLoadout: VV => {
+              const XV = (0, nV.n)(VV);
+              var PV;
+              gX.current = {
+                ...gX.current,
+                emote: XV
+              }, FV.setPlayerCosmetics("emote", XV), rV(), PV = XV, kX.current = PV, null !== bX.current && clearTimeout(bX.current), bX.current = setTimeout(LX, 350)
             },
-            onEmoteSelected: tj,
+            onEmoteSelected: SX,
             onEquipPreviewSkin: () => {
-              ! function(FF, jF) {
-                for (const pF of qF.r)(0, ZF.e)(pF) && FF(pF, "skin" === pF ? "skin_preview" : `${pF}_none`, !1);
-                jF()
-              }(sj, IF)
+              ! function(VV, XV) {
+                for (const PV of cV.y)(0, wV.g)(PV) && VV(PV, "skin" === PV ? "skin_preview" : `${PV}_none`, !1);
+                XV()
+              }(TX, rV)
             }
-          }), "characters" !== zF && "emote" !== zF && (0, wF.jsxs)("div", {
+          }), "characters" !== jV && "emote" !== jV && (0, RV.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, xj.map((FF => {
-              const jF = Mj.get(FF);
-              return (0, wF.jsx)(vj, {
-                pack: FF,
-                ownedPacks: Jj,
-                children: jF.map((jF => {
-                  var pF;
+            children: [!1, iX.map((VV => {
+              const XV = WX.get(VV);
+              return (0, RV.jsx)(fX, {
+                pack: VV,
+                ownedPacks: eX,
+                children: XV.map((XV => {
+                  var PV;
                   let {
-                    groupName: HF,
-                    cosmetics: oF,
-                    showSwatch: vF
-                  } = jF;
-                  const WF = HF ? null === (pF = fF.c[FF].colourGroups) || void 0 === pF ? void 0 : pF[HF] : void 0,
-                    tF = `${FF}_${RF}_${HF}`;
-                  return (0, wF.jsxs)("div", {
+                    groupName: tV,
+                    cosmetics: pV,
+                    showSwatch: fV
+                  } = XV;
+                  const IV = tV ? null === (PV = zV.e[VV].colourGroups) || void 0 === PV ? void 0 : PV[tV] : void 0,
+                    SV = `${VV}_${sV}_${tV}`;
+                  return (0, RV.jsxs)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: [vF && WF && (0, wF.jsx)("div", {
+                    children: [fV && IV && (0, RV.jsx)("div", {
                       className: "CosmeticColorSwatchCell",
-                      children: [...WF.colours.map(((FF, jF) => ({
-                        color: FF,
-                        index: jF
-                      })))].sort(((FF, jF) => FF.color.order - jF.color.order)).map((jF => {
-                        var pF;
+                      children: [...IV.colours.map(((VV, XV) => ({
+                        color: VV,
+                        index: XV
+                      })))].sort(((VV, XV) => VV.color.order - XV.color.order)).map((XV => {
+                        var PV;
                         let {
-                          color: oF,
-                          index: vF
-                        } = jF;
-                        return (0, wF.jsx)("div", {
-                          className: CF()("CosmeticColorOption", {
-                            CosmeticColorOptionSelected: (null !== (pF = eF[tF]) && void 0 !== pF ? pF : (0, fF.k)(WF.colours)) === vF
+                          color: pV,
+                          index: fV
+                        } = XV;
+                        return (0, RV.jsx)("div", {
+                          className: ZV()("CosmeticColorOption", {
+                            CosmeticColorOptionSelected: (null !== (PV = GV[SV]) && void 0 !== PV ? PV : (0, zV.j)(IV.colours)) === fV
                           }),
                           style: {
-                            backgroundColor: `rgb(${oF.rbg.join(",")})`
+                            backgroundColor: `rgb(${pV.rbg.join(",")})`
                           },
                           onClick: () => {
-                            var jF;
-                            GF((FF => ({
-                              ...FF,
-                              [tF]: vF
+                            var XV;
+                            JV((VV => ({
+                              ...VV,
+                              [SV]: fV
                             })));
-                            const pF = TF[RF],
-                              oF = pF ? (0, sF.i)(RF, pF) : null,
-                              WF = (null === oF || void 0 === oF ? void 0 : oF.cosmeticPack) === FF,
-                              KF = WF ? pF : Kj.current[RF],
-                              zF = WF ? oF : (0, sF.i)(RF, KF);
-                            if ((null === zF || void 0 === zF ? void 0 : zF.cosmeticPack) !== FF) return;
-                            if ((null !== (jF = null === zF || void 0 === zF ? void 0 : zF.colourGroup) && void 0 !== jF ? jF : null) !== HF) return;
-                            const CF = (0, sF.g)(KF);
-                            if (CF) {
-                              const FF = `${RF}_${CF[0]}_${vF}`;
-                              (0, Fj.k)(RF, FF, Jj) || (0, oj.g)(Rj, RF, FF) ? VF((jF => ({
-                                ...jF,
-                                [RF]: FF
-                              }))): (WF && Zj(RF), sj(RF, FF, !0))
+                            const PV = dV[sV],
+                              pV = PV ? (0, TV.o)(sV, PV) : null,
+                              IV = (null === pV || void 0 === pV ? void 0 : pV.cosmeticPack) === VV,
+                              gV = IV ? PV : gX.current[sV],
+                              jV = IV ? pV : (0, TV.o)(sV, gV);
+                            if ((null === jV || void 0 === jV ? void 0 : jV.cosmeticPack) !== VV) return;
+                            if ((null !== (XV = null === jV || void 0 === jV ? void 0 : jV.colourGroup) && void 0 !== XV ? XV : null) !== tV) return;
+                            const ZV = (0, TV.k)(gV);
+                            if (ZV) {
+                              const VV = `${sV}_${ZV[0]}_${fV}`;
+                              (0, VX.p)(sV, VV, eX) || (0, pX.h)(sX, sV, VV) ? vV((XV => ({
+                                ...XV,
+                                [sV]: VV
+                              }))): (IV && wX(sV), TX(sV, VV, !0))
                             }
                           }
-                        }, oF.rbg.join())
+                        }, pV.rbg.join())
                       }))
-                    }), oF.map((FF => nj(RF, FF)))]
-                  }, null !== HF && void 0 !== HF ? HF : "ungrouped")
+                    }), pV.map((VV => QX(sV, VV)))]
+                  }, null !== tV && void 0 !== tV ? tV : "ungrouped")
                 }))
-              }, FF)
+              }, VV)
             }))]
-          }), (0, wF.jsxs)("div", {
+          }), (0, RV.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [(0, wF.jsx)(xF.CharacterPreview, {
-              ref: Cj,
-              forcedCosmetics: TF,
-              dC: pj.id,
-              emotePlaySeq: pj.seq,
-              nametag: Yj,
+            children: [(0, RV.jsx)(iV.CharacterPreview, {
+              ref: ZX,
+              forcedCosmetics: dV,
+              og: PX.id,
+              emotePlaySeq: PX.seq,
+              nametag: EX,
               onReady: () => {
-                for (const FF of qF.r) sj(FF, Kj.current[FF], !1)
+                for (const VV of cV.y) TX(VV, gX.current[VV], !1)
               },
-              onDrawn: FF => {
-                var jF, pF;
-                const HF = null === (jF = Cj.current) || void 0 === jF || null === (pF = jF.getDevTools()) || void 0 === pF ? void 0 : pF.canvas(),
-                  oF = (FF, jF) => 0 === Object.keys(AF.current).length && JSON.stringify(QF.getPlayerCosmetics()) === FF && qj.current.seq === jF.seq && null === qj.current.id,
-                  tF = JSON.stringify(QF.getPlayerCosmetics()),
-                  KF = qj.current;
-                if (!vF.p || !FF || void 0 === HF || !oF(tF, KF)) return;
-                const zF = (0, WF.e)(QF),
-                  CF = Cj.current;
-                CF.setNametagShown(!1), (0, WF.b)(HF, zF, (() => oF(tF, KF))).catch((FF => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", FF)
+              onDrawn: VV => {
+                var XV, PV;
+                const tV = null === (XV = ZX.current) || void 0 === XV || null === (PV = XV.getDevTools()) || void 0 === PV ? void 0 : PV.canvas(),
+                  pV = (VV, XV) => 0 === Object.keys(hV.current).length && JSON.stringify(FV.getPlayerCosmetics()) === VV && cX.current.seq === XV.seq && null === cX.current.id,
+                  SV = JSON.stringify(FV.getPlayerCosmetics()),
+                  gV = cX.current;
+                if (!fV.k || !VV || void 0 === tV || !pV(SV, gV)) return;
+                const jV = (0, IV.f)(FV),
+                  ZV = ZX.current;
+                ZV.setNametagShown(!1), (0, IV.c)(tV, jV, (() => pV(SV, gV))).catch((VV => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", VV)
                 })).finally((() => {
-                  CF.setNametagShown(!0)
+                  ZV.setNametagShown(!0)
                 }))
               }
-            }), Ej && (0, wF.jsxs)("div", {
+            }), DX && (0, RV.jsxs)("div", {
               className: "CharCustomisationPreviewActions",
-              children: [Vj.length > 0 && (0, wF.jsx)(Hj, {
-                gets: Vj
-              }), rF && (0, wF.jsxs)(bF.f, {
+              children: [vX.length > 0 && (0, RV.jsx)(tX, {
+                gets: vX
+              }), yV && (0, RV.jsxs)(CV.d, {
                 className: "CharCustomisationUndo",
                 onClick: () => {
-                  "worn" === rF.kind ? yj(rF.outfit, {
+                  "worn" === yV.kind ? nX(yV.outfit, {
                     undoable: !1
-                  }) : (LF.save(rF.slot, rF.outfit), jj(null))
+                  }) : (aV.save(yV.slot, yV.outfit), XX(null))
                 },
-                children: [(0, wF.jsx)(nF.e, {
+                children: [(0, RV.jsx)(QV.e, {
                   name: "rotate-left"
-                }), OF("general:undo")]
+                }), lV("general:undo")]
               })]
             })]
           })]
@@ -995,426 +995,426 @@ export const modules = {
       })
     }))
   },
-  54652: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      CharacterPreview: () => lF
+  55068: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      CharacterPreview: () => LV
     });
-    var HF = pF(51),
-      oF = pF(4049),
-      vF = pF(1371),
-      WF = pF(3761),
-      tF = pF(36104),
-      KF = pF(5225),
-      zF = pF(4612),
-      CF = pF(1429);
-    let qF = null;
-    const gF = [],
-      iF = .6 * Math.PI,
-      lF = (0, HF.memo)((0, HF.forwardRef)((function(FF, jF) {
+    var tV = PV(70),
+      pV = PV(4359),
+      fV = PV(1400),
+      IV = PV(3929),
+      SV = PV(36497),
+      gV = PV(4276),
+      jV = PV(4910),
+      ZV = PV(1452);
+    let cV = null;
+    const bV = [],
+      kV = .6 * Math.PI,
+      LV = (0, tV.memo)((0, tV.forwardRef)((function(VV, XV) {
         let {
-          onReady: pF,
-          onDrawn: lF,
-          onSetupFailed: sF,
-          owner: ZF = "other",
-          framing: yF = "player",
-          forcedCosmetics: JF,
-          dC: RF,
-          emotePlaySeq: DF,
-          turntableFromYaw: hF = null,
-          nametag: bF
-        } = FF;
-        const OF = (0, HF.useRef)(null),
+          onReady: PV,
+          onDrawn: LV,
+          onSetupFailed: TV,
+          owner: wV = "other",
+          framing: nV = "player",
+          forcedCosmetics: eV,
+          og: sV,
+          emotePlaySeq: YV,
+          turntableFromYaw: UV = null,
+          nametag: CV
+        } = VV;
+        const lV = (0, tV.useRef)(null),
           {
-            width: YF,
-            height: XF
-          } = (0, oF.d)(OF),
-          QF = (0, HF.useRef)({
-            width: YF,
-            height: XF
+            width: EV,
+            height: OV
+          } = (0, pV.c)(lV),
+          FV = (0, tV.useRef)({
+            width: EV,
+            height: OV
           });
-        QF.current = {
-          width: YF,
-          height: XF
+        FV.current = {
+          width: EV,
+          height: OV
         };
-        const mF = (0, HF.useRef)(null),
-          IF = (0, HF.useRef)({}),
-          MF = (0, HF.useRef)({}),
-          [TF, LF] = (0, HF.useState)(!1),
-          xF = (0, HF.useRef)(pF);
-        xF.current = pF;
-        const fF = (0, HF.useRef)(lF);
-        fF.current = lF;
-        const aF = (0, HF.useRef)(sF);
-        aF.current = sF;
-        const VF = (0, HF.useRef)(null),
-          EF = (0, HF.useRef)(!1),
-          dF = (0, HF.useRef)(bF);
-        dF.current = bF;
-        const nF = (0, HF.useRef)(!0),
-          BF = (0, HF.useRef)(!1),
-          AF = (0, HF.useCallback)((() => {
-            const FF = mF.current;
-            if (!FF || !fF.current || EF.current || !BF.current) return;
-            const jF = {};
-            VF.current = jF, queueMicrotask((() => {
-              if (VF.current !== jF) return;
-              const pF = Promise.all(vF.r.map((jF => FF.untilDrawn(jF)))).then((() => !0), (FF => (console.error("Failed to draw the character preview", FF), !1))),
-                HF = new Promise((FF => {
+        const KV = (0, tV.useRef)(null),
+          rV = (0, tV.useRef)({}),
+          WV = (0, tV.useRef)({}),
+          [dV, aV] = (0, tV.useState)(!1),
+          iV = (0, tV.useRef)(PV);
+        iV.current = PV;
+        const zV = (0, tV.useRef)(LV);
+        zV.current = LV;
+        const uV = (0, tV.useRef)(TV);
+        uV.current = TV;
+        const vV = (0, tV.useRef)(null),
+          DV = (0, tV.useRef)(!1),
+          BV = (0, tV.useRef)(CV);
+        BV.current = CV;
+        const QV = (0, tV.useRef)(!0),
+          oV = (0, tV.useRef)(!1),
+          hV = (0, tV.useCallback)((() => {
+            const VV = KV.current;
+            if (!VV || !zV.current || DV.current || !oV.current) return;
+            const XV = {};
+            vV.current = XV, queueMicrotask((() => {
+              if (vV.current !== XV) return;
+              const PV = Promise.all(fV.y.map((XV => VV.untilDrawn(XV)))).then((() => !0), (VV => (console.error("Failed to draw the character preview", VV), !1))),
+                tV = new Promise((VV => {
                   setTimeout((() => {
-                    FF(!1)
+                    VV(!1)
                   }), 1e4)
                 }));
-              Promise.race([pF, HF]).then((pF => {
-                const HF = fF.current;
-                mF.current === FF && VF.current === jF && !EF.current && HF && (EF.current = !0, HF(pF))
+              Promise.race([PV, tV]).then((PV => {
+                const tV = zV.current;
+                KV.current === VV && vV.current === XV && !DV.current && tV && (DV.current = !0, tV(PV))
               }))
             }))
           }), []);
-        return (0, HF.useImperativeHandle)(jF, (() => {
-          const FF = (FF, jF) => {
-            var pF;
-            (IF.current[FF] = jF, null !== JF && void 0 !== JF && JF[FF]) || (null === (pF = mF.current) || void 0 === pF || pF.setCosmetic(FF, jF), AF())
+        return (0, tV.useImperativeHandle)(XV, (() => {
+          const VV = (VV, XV) => {
+            var PV;
+            (rV.current[VV] = XV, null !== eV && void 0 !== eV && eV[VV]) || (null === (PV = KV.current) || void 0 === PV || PV.setCosmetic(VV, XV), hV())
           };
           return {
-            updateCosmetic: FF,
-            setAllCosmetics(jF) {
-              for (const HF of vF.r) {
-                var pF;
-                FF(HF, null !== (pF = jF[HF]) && void 0 !== pF ? pF : (0, WF.b)(HF))
+            updateCosmetic: VV,
+            setAllCosmetics(XV) {
+              for (const tV of fV.y) {
+                var PV;
+                VV(tV, null !== (PV = XV[tV]) && void 0 !== PV ? PV : (0, IV.c)(tV))
               }
             },
             isReady() {
-              var FF, jF;
-              return null !== (FF = null === (jF = mF.current) || void 0 === jF ? void 0 : jF.isReady()) && void 0 !== FF && FF
+              var VV, XV;
+              return null !== (VV = null === (XV = KV.current) || void 0 === XV ? void 0 : XV.isReady()) && void 0 !== VV && VV
             },
             resetCamera() {
-              var FF;
-              null === (FF = mF.current) || void 0 === FF || FF.resetCamera()
+              var VV;
+              null === (VV = KV.current) || void 0 === VV || VV.resetCamera()
             },
-            setOrbit(FF) {
-              var jF;
-              null === (jF = mF.current) || void 0 === jF || jF.setOrbit(FF)
+            setOrbit(VV) {
+              var XV;
+              null === (XV = KV.current) || void 0 === XV || XV.setOrbit(VV)
             },
-            turnCamera(FF) {
-              var jF;
-              const pF = tF.b[yF];
-              null === (jF = mF.current) || void 0 === jF || jF.setOrbit({
-                ...pF,
-                yaw: pF.yaw + FF
+            turnCamera(VV) {
+              var XV;
+              const PV = SV.b[nV];
+              null === (XV = KV.current) || void 0 === XV || XV.setOrbit({
+                ...PV,
+                yaw: PV.yaw + VV
               })
             },
-            async ensureReadyForCapture(FF) {
-              var jF;
-              await (null === (jF = mF.current) || void 0 === jF ? void 0 : jF.untilDrawn(FF))
+            async ensureReadyForCapture(VV) {
+              var XV;
+              await (null === (XV = KV.current) || void 0 === XV ? void 0 : XV.untilDrawn(VV))
             },
             getDevTools() {
-              var FF;
-              return null !== (FF = mF.current) && void 0 !== FF && FF.isReady() ? mF.current.dev : null
+              var VV;
+              return null !== (VV = KV.current) && void 0 !== VV && VV.isReady() ? KV.current.dev : null
             },
-            setNametagShown(FF) {
-              var jF, pF;
-              nF.current = FF, null === (jF = mF.current) || void 0 === jF || jF.setNametag(FF && null !== (pF = dF.current) && void 0 !== pF ? pF : null)
+            setNametagShown(VV) {
+              var XV, PV;
+              QV.current = VV, null === (XV = KV.current) || void 0 === XV || XV.setNametag(VV && null !== (PV = BV.current) && void 0 !== PV ? PV : null)
             }
           }
-        }), [JF, yF, AF]), (0, HF.useEffect)((() => {
-          const FF = KF.c.register(ZF);
-          let jF = !0;
-          const pF = FF => {
-            const pF = mF.current,
-              HF = tF.f.openCharacter(OF.current, yF);
-            if (mF.current = HF, qF = HF, pF) {
-              pF.close();
+        }), [eV, nV, hV]), (0, tV.useEffect)((() => {
+          const VV = gV.c.register(wV);
+          let XV = !0;
+          const PV = VV => {
+            const PV = KV.current,
+              tV = SV.h.openCharacter(lV.current, nV);
+            if (KV.current = tV, cV = tV, PV) {
+              PV.close();
               const {
-                width: FF,
-                height: jF
-              } = QF.current;
-              FF > 0 && jF > 0 && HF.resize(FF, jF)
+                width: VV,
+                height: XV
+              } = FV.current;
+              VV > 0 && XV > 0 && tV.resize(VV, XV)
             }
-            MF.current = {}, LF(!1), HF.ready.then((() => {
-              if (jF && mF.current === HF)
-                if (LF(!0), FF) {
-                  HF.resetCamera();
-                  for (const FF of vF.r) {
-                    var pF;
-                    HF.setCosmetic(FF, null !== (pF = IF.current[FF]) && void 0 !== pF ? pF : (0, WF.b)(FF))
+            WV.current = {}, aV(!1), tV.ready.then((() => {
+              if (XV && KV.current === tV)
+                if (aV(!0), VV) {
+                  tV.resetCamera();
+                  for (const VV of fV.y) {
+                    var PV;
+                    tV.setCosmetic(VV, null !== (PV = rV.current[VV]) && void 0 !== PV ? PV : (0, IV.c)(VV))
                   }
-                } else xF.current()
-            })).catch((FF => {
-              var pF;
-              (console.error("Failed to set up the character preview", FF), jF && mF.current === HF) && (null === (pF = aF.current) || void 0 === pF || pF.call(aF))
+                } else iV.current()
+            })).catch((VV => {
+              var PV;
+              (console.error("Failed to set up the character preview", VV), XV && KV.current === tV) && (null === (PV = uV.current) || void 0 === PV || PV.call(uV))
             }))
           };
-          pF(!1);
-          const HF = {
+          PV(!1);
+          const tV = {
             reopen: () => {
-              pF(!0)
+              PV(!0)
             }
           };
-          return gF.push(HF), () => {
-            jF = !1, FF();
-            const pF = mF.current;
-            qF === pF && (pF.resetCamera(), qF = null), pF.close(), mF.current = null;
-            const oF = gF.indexOf(HF);
-            if (gF.splice(oF, 1), oF === gF.length && oF > 0) {
-              const FF = gF[oF - 1];
+          return bV.push(tV), () => {
+            XV = !1, VV();
+            const PV = KV.current;
+            cV === PV && (PV.resetCamera(), cV = null), PV.close(), KV.current = null;
+            const pV = bV.indexOf(tV);
+            if (bV.splice(pV, 1), pV === bV.length && pV > 0) {
+              const VV = bV[pV - 1];
               queueMicrotask((() => {
-                gF.at(-1) === FF && null === qF && tF.f.sharesCharacter() && FF.reopen()
+                bV.at(-1) === VV && null === cV && SV.h.sharesCharacter() && VV.reopen()
               }))
             }
           }
-        }), []), (0, HF.useEffect)((() => {
-          YF <= 0 || XF <= 0 || mF.current.resize(YF, XF)
-        }), [YF, XF]), (0, HF.useEffect)((() => {
-          if (!TF) return;
-          const FF = MF.current;
-          for (const jF of vF.r) {
-            const pF = null === JF || void 0 === JF ? void 0 : JF[jF],
-              HF = FF[jF];
-            pF && pF !== HF ? mF.current.setCosmetic(jF, pF) : !pF && HF && IF.current[jF] && mF.current.setCosmetic(jF, IF.current[jF])
+        }), []), (0, tV.useEffect)((() => {
+          EV <= 0 || OV <= 0 || KV.current.resize(EV, OV)
+        }), [EV, OV]), (0, tV.useEffect)((() => {
+          if (!dV) return;
+          const VV = WV.current;
+          for (const XV of fV.y) {
+            const PV = null === eV || void 0 === eV ? void 0 : eV[XV],
+              tV = VV[XV];
+            PV && PV !== tV ? KV.current.setCosmetic(XV, PV) : !PV && tV && rV.current[XV] && KV.current.setCosmetic(XV, rV.current[XV])
           }
-          MF.current = {
-            ...JF
-          }, BF.current = !0, AF()
-        }), [JF, TF, AF]), (0, HF.useEffect)((() => {
-          TF && mF.current.playEmote(null !== RF && void 0 !== RF ? RF : null)
-        }), [RF, DF, TF]), (0, HF.useEffect)((() => {
-          TF && nF.current && mF.current.setNametag(null !== bF && void 0 !== bF ? bF : null)
-        }), [bF, TF]), (0, HF.useEffect)((() => {
-          if (!TF || null === hF) return;
-          const FF = mF.current,
+          WV.current = {
+            ...eV
+          }, oV.current = !0, hV()
+        }), [eV, dV, hV]), (0, tV.useEffect)((() => {
+          dV && KV.current.playEmote(null !== sV && void 0 !== sV ? sV : null)
+        }), [sV, YV, dV]), (0, tV.useEffect)((() => {
+          dV && QV.current && KV.current.setNametag(null !== CV && void 0 !== CV ? CV : null)
+        }), [CV, dV]), (0, tV.useEffect)((() => {
+          if (!dV || null === UV) return;
+          const VV = KV.current,
             {
-              pitch: jF,
-              radius: pF
-            } = tF.b[yF];
-          if ((0, zF.b)()) return FF.setOrbit({
-            yaw: hF + iF,
-            pitch: jF,
-            radius: pF
+              pitch: XV,
+              radius: PV
+            } = SV.b[nV];
+          if ((0, jV.b)()) return VV.setOrbit({
+            yaw: UV + kV,
+            pitch: XV,
+            radius: PV
           }), () => {
-            qF === FF && FF.resetCamera()
+            cV === VV && VV.resetCamera()
           };
-          const HF = performance.now();
-          let oF = 0;
-          const vF = WF => {
-            mF.current === FF && (FF.setOrbit({
-              yaw: hF + (WF - HF) / 6e3 * 2 * Math.PI,
-              pitch: jF,
-              radius: pF
-            }), oF = requestAnimationFrame(vF))
+          const tV = performance.now();
+          let pV = 0;
+          const fV = IV => {
+            KV.current === VV && (VV.setOrbit({
+              yaw: UV + (IV - tV) / 6e3 * 2 * Math.PI,
+              pitch: XV,
+              radius: PV
+            }), pV = requestAnimationFrame(fV))
           };
-          return oF = requestAnimationFrame(vF), () => {
-            cancelAnimationFrame(oF), qF === FF && FF.resetCamera()
+          return pV = requestAnimationFrame(fV), () => {
+            cancelAnimationFrame(pV), cV === VV && VV.resetCamera()
           }
-        }), [TF, hF]), (0, CF.jsx)("div", {
+        }), [dV, UV]), (0, ZV.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: OF
+          ref: lV
         })
       })))
   },
-  36162: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => gF,
-      e: () => zF,
-      g: () => CF,
-      i: () => qF
+  36554: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => bV,
+      f: () => jV,
+      h: () => ZV,
+      j: () => cV
     });
-    var HF = pF(3753),
-      oF = pF(3758),
-      vF = pF(1587),
-      WF = pF(1314),
-      tF = pF(1247),
-      KF = pF(1429);
+    var tV = PV(3924),
+      pV = PV(3926),
+      fV = PV(1646),
+      IV = PV(1338),
+      SV = PV(1270),
+      gV = PV(1452);
 
-    function zF(FF, jF) {
-      return null === FF ? null : {
-        collected: new Set(FF.collected),
-        ownedPacks: jF
+    function jV(VV, XV) {
+      return null === VV ? null : {
+        collected: new Set(VV.collected),
+        ownedPacks: XV
       }
     }
 
-    function CF(FF, jF, pF) {
-      return null !== FF && !(0, HF.f)(oF.d, jF, pF, FF.collected, FF.ownedPacks)
+    function ZV(VV, XV, PV) {
+      return null !== VV && !(0, tV.c)(pV.c, XV, PV, VV.collected, VV.ownedPacks)
     }
 
-    function qF(FF, jF) {
-      return Object.entries(jF).some((jF => {
-        let [pF, HF] = jF;
-        return CF(FF, pF, HF)
+    function cV(VV, XV) {
+      return Object.entries(XV).some((XV => {
+        let [PV, tV] = XV;
+        return ZV(VV, PV, tV)
       }))
     }
 
-    function gF(FF) {
+    function bV(VV) {
       let {
-        locked: jF,
-        children: pF
-      } = FF;
-      return jF ? (0, KF.jsx)(iF, {
-        children: pF
-      }) : pF
+        locked: XV,
+        children: PV
+      } = VV;
+      return XV ? (0, gV.jsx)(kV, {
+        children: PV
+      }) : PV
     }
 
-    function iF(FF) {
-      var jF;
+    function kV(VV) {
+      var XV;
       let {
-        children: pF
-      } = FF;
+        children: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, WF.C)(), {
-        userContext: oF
-      } = (0, tF.c)(), zF = null !== (jF = oF.dailyDrop) && void 0 !== jF && jF.hidden ? HF("dailyDrop:lockedFromHidden") : HF("dailyDrop:lockedFrom");
-      return (0, KF.jsx)(vF.f, {
-        tooltipInner: (0, KF.jsx)(KF.Fragment, {
-          children: zF
+        t: tV
+      } = (0, IV.F)(), {
+        userContext: pV
+      } = (0, SV.d)(), jV = null !== (XV = pV.dailyDrop) && void 0 !== XV && XV.hidden ? tV("dailyDrop:lockedFromHidden") : tV("dailyDrop:lockedFrom");
+      return (0, gV.jsx)(fV.h, {
+        tooltipInner: (0, gV.jsx)(gV.Fragment, {
+          children: jV
         }),
-        children: pF
+        children: PV
       })
     }
   },
-  36146: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => WF
+  36532: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV
     });
-    var HF = pF(2223),
-      oF = pF(1712);
-    const vF = new class {
+    var tV = PV(2298),
+      pV = PV(1786);
+    const fV = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(FF, jF) {
-        FF !== this.userContext && this.sendHeld(), this.userContext = FF;
-        for (const [HF, oF] of jF) this.pending.set(HF, oF);
+      save(VV, XV) {
+        VV !== this.userContext && this.sendHeld(), this.userContext = VV;
+        for (const [tV, pV] of XV) this.pending.set(tV, pV);
         if (null !== this.timer) return;
-        const pF = this.lastSentAt + 1100 - Date.now();
-        pF <= 0 ? this.send(FF) : (this.timer = setTimeout((() => {
+        const PV = this.lastSentAt + 1100 - Date.now();
+        PV <= 0 ? this.send(VV) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), pF), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), PV), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(FF) {
-        const jF = Array.from(this.pending, (FF => {
-          let [jF, pF] = FF;
+      send(VV) {
+        const XV = Array.from(this.pending, (VV => {
+          let [XV, PV] = VV;
           return {
-            Vv: jF,
-            Ev: pF
+            af: XV,
+            zf: PV
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), oF.e.updateCosmetics(FF, jF).catch((FF => {
-          console.error("Failed to update cosmetics", FF)
+        this.pending.clear(), this.lastSentAt = Date.now(), pV.e.updateCosmetics(VV, XV).catch((VV => {
+          console.error("Failed to update cosmetics", VV)
         }))
       }
     };
 
-    function WF(FF, jF) {
-      for (const [pF, HF] of jF) FF.setPlayerCosmetics(pF, HF);
-      if (null === HF.gameBridge.latest("connectedGame").websocketUrl) vF.save(FF, jF);
+    function IV(VV, XV) {
+      for (const [PV, tV] of XV) VV.setPlayerCosmetics(PV, tV);
+      if (null === tV.gameBridge.latest("connectedGame").websocketUrl) fV.save(VV, XV);
       else
-        for (const [pF, oF] of jF) HF.gameBridge.send("updateMyCosmetic", {
-          Vv: pF,
-          Ev: oF
+        for (const [PV, pV] of XV) tV.gameBridge.send("updateMyCosmetic", {
+          af: PV,
+          zf: pV
         })
     }
   },
-  36153: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => gF,
-      e: () => lF,
-      i: () => CF,
-      j: () => yF,
-      k: () => zF,
-      o: () => qF,
-      r: () => sF,
-      v: () => iF
+  36539: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => bV,
+      f: () => LV,
+      j: () => ZV,
+      m: () => nV,
+      p: () => jV,
+      r: () => cV,
+      s: () => TV,
+      w: () => kV
     });
-    var HF = pF(3223),
-      oF = pF(1775),
-      vF = pF(3232),
-      WF = pF(1777),
-      tF = pF(36155),
-      KF = pF(1371);
+    var tV = PV(3407),
+      pV = PV(1845),
+      fV = PV(3413),
+      IV = PV(1850),
+      SV = PV(36548),
+      gV = PV(1400);
 
-    function zF(FF, jF, pF) {
-      return !(0, HF.x)(FF, jF) && !(0, HF.L)(FF, jF, pF)
+    function jV(VV, XV, PV) {
+      return !(0, tV.u)(VV, XV) && !(0, tV.G)(VV, XV, PV)
     }
 
-    function CF(FF, jF, pF, HF) {
-      return Object.entries(FF).filter((FF => {
-        let [oF, vF] = FF;
-        return jF[oF] !== vF && !zF(oF, vF, pF) && !HF(oF, vF)
+    function ZV(VV, XV, PV, tV) {
+      return Object.entries(VV).filter((VV => {
+        let [pV, fV] = VV;
+        return XV[pV] !== fV && !jV(pV, fV, PV) && !tV(pV, fV)
       }))
     }
 
-    function qF(FF, jF) {
-      return !(0, HF.H)(FF, jF)
+    function cV(VV, XV) {
+      return !(0, tV.C)(VV, XV)
     }
 
-    function gF(FF) {
-      return Object.entries(FF).filter((FF => {
-        let [jF, pF] = FF;
-        return !(0, HF.x)(jF, pF)
+    function bV(VV) {
+      return Object.entries(VV).filter((VV => {
+        let [XV, PV] = VV;
+        return !(0, tV.u)(XV, PV)
       }))
     }
 
-    function iF(FF, jF) {
-      return qF(FF, jF) && gF(FF).some((FF => {
-        let [pF, oF] = FF;
-        return (0, HF.L)(pF, oF, jF)
+    function kV(VV, XV) {
+      return cV(VV, XV) && bV(VV).some((VV => {
+        let [PV, pV] = VV;
+        return (0, tV.G)(PV, pV, XV)
       }))
     }
 
-    function lF(FF) {
-      return oF.p.find((jF => (0, oF.g)(jF) === FF))
+    function LV(VV) {
+      return pV.q.find((XV => (0, pV.h)(XV) === VV))
     }
 
-    function sF(FF, jF) {
-      return oF.t.includes(FF) && null === (0, HF.m)(FF, jF)
+    function TV(VV, XV) {
+      return pV.t.includes(VV) && null === (0, tV.m)(VV, XV)
     }
 
-    function ZF(FF, jF, pF) {
-      var oF;
-      if (!zF(FF, jF, pF)) return null;
-      const WF = (0, vF.i)(FF, jF).cosmeticPack;
-      return sF(WF, pF) ? WF : null !== (oF = (0, HF.f)(FF, jF).find((FF => sF(FF, pF)))) && void 0 !== oF ? oF : null
+    function wV(VV, XV, PV) {
+      var pV;
+      if (!jV(VV, XV, PV)) return null;
+      const IV = (0, fV.o)(VV, XV).cosmeticPack;
+      return TV(IV, PV) ? IV : null !== (pV = (0, tV.e)(VV, XV).find((VV => TV(VV, PV)))) && void 0 !== pV ? pV : null
     }
 
-    function yF(FF, jF, pF) {
-      const vF = function(FF, jF) {
-          for (const [oF, vF] of Object.entries(WF.c)) {
-            var pF;
-            if (!(0, tF.d)(vF.cosmetics, FF) || !qF(vF.cosmetics, jF)) continue;
-            const WF = null !== (pF = lF(oF)) && void 0 !== pF ? pF : vF.cosmeticPack;
-            if (Object.entries(vF.cosmetics).every((FF => {
-                let [pF, oF] = FF;
-                return !zF(pF, oF, jF) || (0, HF.b)(WF, pF, oF)
-              })) && sF(WF, jF)) return WF
+    function nV(VV, XV, PV) {
+      const fV = function(VV, XV) {
+          for (const [pV, fV] of Object.entries(IV.c)) {
+            var PV;
+            if (!(0, SV.c)(fV.cosmetics, VV) || !cV(fV.cosmetics, XV)) continue;
+            const IV = null !== (PV = LV(pV)) && void 0 !== PV ? PV : fV.cosmeticPack;
+            if (Object.entries(fV.cosmetics).every((VV => {
+                let [PV, pV] = VV;
+                return !jV(PV, pV, XV) || (0, tV.c)(IV, PV, pV)
+              })) && TV(IV, XV)) return IV
           }
           return null
-        }(jF, pF),
-        CF = null === vF ? [] : [{
+        }(XV, PV),
+        ZV = null === fV ? [] : [{
           kind: "characters",
-          pack: vF
+          pack: fV
         }],
-        gF = "characters" === FF ? KF.r : [FF, ...KF.r.filter((jF => jF !== FF))];
-      for (const WF of gF) {
-        const FF = jF[WF];
-        if (void 0 === FF || null !== vF && (0, HF.b)(vF, WF, FF)) continue;
-        const tF = ZF(WF, FF, pF);
-        if (null === tF) continue;
-        const KF = void 0 === (0, oF.g)(tF) ? -1 : CF.findIndex((FF => FF.pack === tF)); - 1 === KF ? CF.push({
-          kind: WF,
-          pack: tF
-        }) : CF[KF] = {
+        bV = "characters" === VV ? gV.y : [VV, ...gV.y.filter((XV => XV !== VV))];
+      for (const IV of bV) {
+        const VV = XV[IV];
+        if (void 0 === VV || null !== fV && (0, tV.c)(fV, IV, VV)) continue;
+        const SV = wV(IV, VV, PV);
+        if (null === SV) continue;
+        const gV = void 0 === (0, pV.h)(SV) ? -1 : ZV.findIndex((VV => VV.pack === SV)); - 1 === gV ? ZV.push({
+          kind: IV,
+          pack: SV
+        }) : ZV[gV] = {
           kind: "characters",
-          pack: tF
+          pack: SV
         }
       }
-      return CF
+      return ZV
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

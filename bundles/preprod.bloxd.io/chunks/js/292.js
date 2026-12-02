@@ -1,715 +1,412 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  43657: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => vF,
-      g: () => WF
+  44194: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      i: () => ZV,
+      m: () => jV
     });
-    var HF = pF(2233);
-    let oF = !1;
-
-    function vF() {
-      oF = !0
-    }
-
-    function WF() {
-      oF && (oF = !1, (0, HF.b)())
-    }
-  },
-  43496: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => rF,
-      B: () => EF,
-      C: () => TF,
-      F: () => VF,
-      I: () => MF,
-      J: () => GF,
-      M: () => eF,
-      P: () => xF,
-      d: () => SF,
-      f: () => nF,
-      i: () => mF,
-      l: () => wF,
-      n: () => IF,
-      q: () => QF,
-      s: () => dF,
-      w: () => LF,
-      x: () => aF,
-      y: () => fF
-    });
-    var HF = pF(1603),
-      oF = pF(23),
-      vF = pF(1433),
-      WF = pF(3518),
-      tF = pF(6085),
-      KF = pF(6058),
-      zF = pF(5039);
-    let CF, qF = !1,
-      gF = !1,
-      iF = !1,
-      lF = !1;
-    const sF = 1300,
-      ZF = 3e3;
-    let yF = 0,
-      JF = !1,
-      RF = !1,
-      DF = 0;
-    const hF = 2;
-    let bF = !1,
-      OF = !1;
-    const YF = new Set,
-      XF = new Set;
-
-    function QF() {
-      return qF
-    }
-
-    function mF() {
-      return RF
-    }
-
-    function IF() {
-      return OF
-    }
-
-    function MF() {
-      return (0, vF.o)() && !OF
-    }
-
-    function TF(FF) {
-      let jF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (FF !== OF) {
-        OF = FF;
-        for (const FF of [...XF]) FF(OF);
-        jF && eF()
-      }
-    }
-
-    function LF(FF) {
-      return XF.add(FF), () => {
-        XF.delete(FF)
-      }
-    }
-
-    function xF() {
-      (0, tF.j)(WF.u.Menu, (0, vF.o)() ? 0 : WF.u.Menu)
-    }
-
-    function fF() {
-      RF = !1, DF = 0, xF(), eF()
-    }
-
-    function aF(FF) {
-      return YF.add(FF), () => {
-        YF.delete(FF)
-      }
-    }
-
-    function VF(FF) {
-      gF = !1, FF !== qF && (qF = FF, lF = !1, clearTimeout(CF), iF = !qF && bF, qF ? (JF = !1, RF = !1, DF = 0) : MF() && !bF && (RF = !0), bF = !1, qF && !MF() && uF(), kF(), iF && eF())
-    }
-
-    function EF(FF) {
-      FF !== JF && (JF = FF, FF || eF())
-    }
-
-    function dF() {
-      gF = !1, lF || !0 !== (0, zF.h)() || (lF = !0, clearTimeout(CF), CF = setTimeout(BF, sF))
-    }
-
-    function nF() {
-      return (!gF || performance.now() - yF > ZF) && (gF = (0, KF.H)().lockPointer(), yF = performance.now()), gF
-    }
-
-    function BF() {
-      AF() && UF() && nF()
-    }
-
-    function AF() {
-      return MF() && !qF && !JF && !(0, HF.o)()
-    }
-
-    function UF() {
-      return iF && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, zF.e)()
-    }
-
-    function eF() {
-      MF() ? AF() && !RF && UF() && nF() : qF && !bF && uF()
-    }
-
-    function GF() {
-      RF ? (0, zF.g)() ? cF() : DF = hF : eF()
-    }
-
-    function SF() {
-      DF > 0 && 0 === --DF && cF()
-    }
-
-    function wF() {
-      DF = 0
-    }
-
-    function cF() {
-      AF() && !0 === (0, zF.h)() && nF()
-    }
-
-    function uF() {
-      bF = !0, (0, KF.H)().unlockPointer()
-    }
-
-    function rF() {
-      gF = !1, iF = !1, lF = !1, clearTimeout(CF), JF = !1, RF = !1, DF = 0, bF = !1;
-      const FF = qF;
-      qF = !1, FF && kF()
-    }
-
-    function kF() {
-      for (const FF of [...YF]) FF(qF);
-      oF.l.Hq("pointerLockUpdate", qF)
-    }
-  },
-  43475: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => gF,
-      f: () => tF,
-      j: () => qF,
-      n: () => zF,
-      p: () => WF,
-      q: () => CF,
-      s: () => KF
-    });
-    let HF = null,
-      oF = null,
-      vF = null;
-
-    function WF(FF) {
-      HF = FF
-    }
-
-    function tF() {
-      return HF
-    }
-
-    function KF(FF) {
-      oF = FF
-    }
-
-    function zF() {
-      return oF
-    }
-
-    function CF(FF) {
-      vF = FF
-    }
-
-    function qF() {
-      return vF
-    }
-
-    function gF() {
-      var FF, jF;
-      return !0 === (null === (FF = oF) || void 0 === FF || null === (jF = FF.currentViewer) || void 0 === jF ? void 0 : jF.inPlayback)
-    }
-  },
-  43648: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      e: () => vF,
-      h: () => tF
-    });
-    var HF = pF(43346),
-      oF = pF(38593);
-
-    function vF(FF) {
-      if (FF.queries.drawCensus() < HF.Jb.BYTES) return null;
-      const jF = FF.memoryData(FF.scratch(), HF.Jb.BYTES, 4, "the draw census");
-      return null === jF ? null : {
-        terrainOpaque: HF.Jb.terrainOpaque(jF, 0),
-        terrainTransparent: HF.Jb.terrainTransparent(jF, 0),
-        terrainPack: HF.Jb.terrainPack(jF, 0),
-        earthSky: HF.Jb.earthSky(jF, 0),
-        skyMeshes: HF.Jb.skyMeshes(jF, 0),
-        regular: HF.Jb.regular(jF, 0),
-        thin: HF.Jb.thin(jF, 0),
-        line: HF.Jb.line(jF, 0),
-        text: HF.Jb.text(jF, 0),
-        particles: HF.Jb.particles(jF, 0),
-        terrainParts: HF.Jb.terrainParts(jF, 0),
-        terrainCompiling: HF.Jb.terrainCompiling(jF, 0),
-        ringCopiesMax: HF.Jb.ringCopiesMax(jF, 0),
-        ringBusyWrites: HF.Jb.ringBusyWrites(jF, 0),
-        glCalls: HF.Jb.glCalls(jF, 0),
-        glDraws: HF.Jb.glDraws(jF, 0),
-        glBufferBinds: HF.Jb.glBufferBinds(jF, 0),
-        glRangeBinds: HF.Jb.glRangeBinds(jF, 0),
-        glAttributes: HF.Jb.glAttributes(jF, 0),
-        glUniforms: HF.Jb.glUniforms(jF, 0),
-        glBufferWrites: HF.Jb.glBufferWrites(jF, 0),
-        glBufferBytes: HF.Jb.glBufferBytes(jF, 0),
-        glTextureUploads: HF.Jb.glTextureUploads(jF, 0),
-        glTextureBytes: HF.Jb.glTextureBytes(jF, 0),
-        glPrograms: HF.Jb.glPrograms(jF, 0),
-        glTextureBinds: HF.Jb.glTextureBinds(jF, 0)
-      }
-    }
-
-    function WF(FF) {
-      const {
-        terrainOpaque: jF,
-        terrainTransparent: pF,
-        earthSky: HF,
-        skyMeshes: oF,
-        regular: vF,
-        thin: WF,
-        line: tF,
-        text: KF,
-        particles: zF
-      } = FF;
-      return jF + pF + HF + oF + vF + WF + tF + KF + zF
-    }
-
-    function tF() {
-      const FF = (0, oF.i)();
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isCoreRunning) ? function(FF) {
-        const jF = vF(FF);
-        if (null === jF) return [];
-        const {
-          terrainOpaque: pF,
-          terrainTransparent: HF,
-          terrainPack: oF,
-          earthSky: tF,
-          skyMeshes: KF,
-          regular: zF,
-          thin: CF,
-          line: qF,
-          text: gF,
-          particles: iF
-        } = jF;
-        return [{
-          label: "Drawn",
-          value: `${WF(jF)}`
-        }, {
-          label: "Terrain",
-          value: `${pF} opaque / ${HF} transparent (${oF} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${zF} / ${CF}`
-        }, {
-          label: "Text / Lines",
-          value: `${gF} / ${qF}`
-        }, {
-          label: "Sky / Particles",
-          value: `${tF+KF} / ${iF}`
-        }]
-      }(FF.api) : []
-    }
-  },
-  43636: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => lF,
-      h: () => gF,
-      i: () => iF
-    });
-    var HF = pF(2238),
-      oF = pF(1441),
-      vF = pF(38593),
-      WF = pF(43381),
-      tF = pF(43383),
-      KF = pF(43407);
-    const zF = new oF.b;
-    let CF = !1;
-
-    function qF(FF) {
-      const jF = (0, vF.i)();
-      return null !== jF && +FF === jF.api.localId
-    }
-
-    function gF() {
-      CF || (CF = !0, (0, KF.m)(WF.k, (FF => {
-        var jF, pF;
-        const HF = (0, tF.f)(WF.k, FF);
-        if (!(0, tF.b)(HF)) return;
-        const oF = HF;
-        qF(oF.CF) && iF(oF.qF, {
-          icon: oF.iF,
-          level: oF.sF,
-          displayName: null !== (jF = oF.gF) && void 0 !== jF ? jF : null,
-          durationMs: null !== (pF = oF.lF) && void 0 !== pF ? pF : null
-        })
-      })), (0, KF.m)(WF.P, (FF => {
-        const jF = (0, tF.f)(WF.P, FF);
-        if (!(0, tF.b)(jF)) return;
-        const pF = jF;
-        qF(pF.CF) && HF.e.remove(pF.qF)
-      })), (0, KF.e)((() => {
-        HF.e.clear()
-      })))
-    }
-
-    function iF(FF, jF) {
-      HF.e.update(FF, jF), zF.forEach((jF => {
-        jF(FF)
-      }))
-    }
-    const lF = {
-      localEffectUpdated: {
-        watch: FF => zF.add(FF)
-      }
-    }
-  },
-  43640: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => CF
-    });
-    var HF = pF(6070),
-      oF = pF(6064),
-      vF = pF(43390),
-      WF = pF(43407);
-    const tF = new Set(HF.R),
-      KF = HF.R.map((FF => (new TextEncoder).encode(FF))),
-      zF = new Map;
-
-    function CF(FF, jF) {
-      var pF;
-      return null === (pF = zF.get(FF)) || void 0 === pF ? void 0 : pF[jF]
-    }(0, WF.m)(HF.mc.NewOtherEntitySettings, (FF => {
-      FF.payloadKind === oF.oc.Msgpack && KF.some((jF => function(FF, jF) {
-        const pF = jF[0];
-        for (let HF = FF.indexOf(pF); - 1 !== HF && HF + jF.length <= FF.length; HF = FF.indexOf(pF, HF + 1)) {
-          let pF = 1;
-          for (; pF < jF.length && FF[HF + pF] === jF[pF];) pF++;
-          if (pF === jF.length) return !0
+    var tV, pV = PV(40003),
+      fV = PV(39969);
+    ! function(VV) {
+      VV[VV.CW = 0] = "CW", VV[VV.CCW = 1] = "CCW"
+    }(tV || (tV = {}));
+    class IV {
+      static Interpolate(VV, XV, PV, tV, pV) {
+        if (0 === VV) return 0;
+        const fV = 1 - 3 * tV + 3 * XV,
+          IV = 3 * tV - 6 * XV,
+          SV = 3 * XV;
+        let gV = VV;
+        for (let jV = 0; jV < 5; jV++) {
+          const XV = gV * gV;
+          gV -= (fV * (XV * gV) + IV * XV + SV * gV - VV) * (1 / (3 * fV * XV + 2 * IV * gV + SV)), gV = Math.min(1, Math.max(0, gV))
         }
-        return !1
-      }(FF.payload, jF))) && function(FF) {
-        if (null === FF || "object" !== typeof FF || null === FF.settings || "object" !== typeof FF.settings) return;
-        const jF = String(FF.eId),
-          pF = FF.settings;
-        let HF = zF.get(jF);
-        for (const oF in pF) {
-          if (!tF.has(oF)) continue;
-          const FF = pF[oF];
-          null === FF || void 0 === FF ? HF && delete HF[oF] : (HF ??= {}, HF[oF] = FF)
+        return 3 * Math.pow(1 - gV, 2) * gV * PV + 3 * (1 - gV) * Math.pow(gV, 2) * pV + Math.pow(gV, 3)
+      }
+    }
+    class SV {
+      constructor(VV) {
+        this._radians = VV, this._radians < 0 && (this._radians += 2 * Math.PI)
+      }
+      degrees() {
+        return 180 * this._radians / Math.PI
+      }
+      radians() {
+        return this._radians
+      }
+      static BetweenTwoPoints(VV, XV) {
+        const PV = XV.subtract(VV),
+          tV = Math.atan2(PV.y, PV.x);
+        return new SV(tV)
+      }
+      static BetweenTwoVectors(VV, XV) {
+        let PV = VV.lengthSquared() * XV.lengthSquared();
+        if (0 === PV) return new SV(Math.PI / 2);
+        PV = Math.sqrt(PV);
+        let tV = VV.dot(XV) / PV;
+        tV = (0, pV.Clamp)(tV, -1, 1);
+        const fV = Math.acos(tV);
+        return new SV(fV)
+      }
+      static FromRadians(VV) {
+        return new SV(VV)
+      }
+      static FromDegrees(VV) {
+        return new SV(VV * Math.PI / 180)
+      }
+    }
+    class gV {
+      constructor(VV, XV, PV) {
+        this.startPoint = VV, this.midPoint = XV, this.endPoint = PV;
+        const tV = Math.pow(XV.x, 2) + Math.pow(XV.y, 2),
+          pV = (Math.pow(VV.x, 2) + Math.pow(VV.y, 2) - tV) / 2,
+          IV = (tV - Math.pow(PV.x, 2) - Math.pow(PV.y, 2)) / 2,
+          gV = (VV.x - XV.x) * (XV.y - PV.y) - (XV.x - PV.x) * (VV.y - XV.y);
+        this.centerPoint = new fV.n((pV * (XV.y - PV.y) - IV * (VV.y - XV.y)) / gV, ((VV.x - XV.x) * IV - (XV.x - PV.x) * pV) / gV), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = SV.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const jV = this.startAngle.degrees();
+        let ZV = SV.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          cV = SV.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        ZV - jV > 180 && (ZV -= 360), ZV - jV < -180 && (ZV += 360), cV - ZV > 180 && (cV -= 360), cV - ZV < -180 && (cV += 360), this.orientation = ZV - jV < 0 ? 0 : 1, this.angle = SV.FromDegrees(0 === this.orientation ? jV - cV : cV - jV)
+      }
+    }
+    class jV {
+      constructor(VV, XV) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new fV.n(VV, XV))
+      }
+      addLineTo(VV, XV) {
+        if (this.closed) return this;
+        const PV = new fV.n(VV, XV),
+          tV = this._points[this._points.length - 1];
+        return this._points.push(PV), this._length += PV.subtract(tV).length(), this
+      }
+      addArcTo(VV, XV, PV, tV) {
+        let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const IV = this._points[this._points.length - 1],
+          SV = new fV.n(VV, XV),
+          jV = new fV.n(PV, tV),
+          ZV = new gV(IV, SV, jV);
+        let cV = ZV.angle.radians() / pV;
+        0 === ZV.orientation && (cV *= -1);
+        let bV = ZV.startAngle.radians() + cV;
+        for (let fV = 0; fV < pV; fV++) {
+          const VV = Math.cos(bV) * ZV.radius + ZV.centerPoint.x,
+            XV = Math.sin(bV) * ZV.radius + ZV.centerPoint.y;
+          this.addLineTo(VV, XV), bV += cV
         }
-        HF && zF.set(jF, HF)
-      }((0, vF.d)(FF.payload))
-    })), (0, WF.e)((() => {
-      zF.clear()
-    }))
-  },
-  43631: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => iF,
-      d: () => zF,
-      e: () => qF
-    });
-    var HF = pF(41401),
-      oF = pF(2226),
-      vF = pF(1441),
-      WF = pF(43381),
-      tF = pF(43383),
-      KF = pF(43407);
-    const zF = new HF.d;
-    let CF = {};
-
-    function qF(FF) {
-      return CF[FF]
-    }
-    const gF = new vF.b;
-
-    function iF(FF) {
-      return gF.add(FF)
-    }
-
-    function lF(FF) {
-      gF.callEach(FF, "a roster listener")
-    }(0, KF.m)(WF.V, (FF => {
-      const jF = (0, tF.f)(WF.V, FF);
-      if (void 0 === jF) return;
-      const pF = jF.JF.some((FF => {
-          let {
-            RF: jF,
-            DF: pF
-          } = FF;
-          return null !== pF && zF.has(jF) && zF.getName(jF) !== pF
-        })),
-        {
-          added: HF,
-          removed: vF,
-          settingChanges: KF
-        } = zF.apply(jF),
-        CF = new Set;
-      for (const oF of KF)
-        for (const FF in oF.settings) CF.add(FF);
-      const qF = pF || HF.length > 0 || vF.length > 0;
-      (qF || CF.has("hideNameSeed")) && function() {
-        const FF = new Map;
-        for (const jF of zF.ids()) {
-          const pF = zF.getName(jF),
-            HF = zF.getSetting(jF, "hideNameSeed");
-          void 0 !== pF && void 0 !== HF && null !== HF && FF.set(pF, HF)
+        return this
+      }
+      addQuadraticCurveTo(VV, XV, PV, tV) {
+        let pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const fV = (VV, XV, PV, tV) => (1 - VV) * (1 - VV) * XV + 2 * VV * (1 - VV) * PV + VV * VV * tV,
+          IV = this._points[this._points.length - 1];
+        for (let SV = 0; SV <= pV; SV++) {
+          const gV = SV / pV,
+            jV = fV(gV, IV.x, VV, PV),
+            ZV = fV(gV, IV.y, XV, tV);
+          this.addLineTo(jV, ZV)
         }
-        oF.e.replaceAll(FF)
-      }(), lF({
-        kind: "roster",
-        members: qF,
-        settings: CF
-      })
-    })), (0, KF.m)(WF.O, (FF => {
-      const jF = (0, tF.f)(WF.O, FF);
-      if (void 0 !== jF) {
-        for (const {
-            av: FF,
-            Vv: pF,
-            Ev: HF
-          }
-          of jF) CF[FF] = {
-          ...CF[FF],
-          [pF]: HF
-        };
-        lF({
-          kind: "cosmetics",
-          updates: jF
-        })
+        return this
       }
-    })), (0, KF.e)((() => {
-      zF.clear(), CF = {}, oF.e.clear(), lF({
-        kind: "reset"
-      })
-    })), (0, KF.i)((() => {
-      zF.clear(), lF({
-        kind: "reset"
-      })
-    }))
-  },
-  43643: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => mF,
-      d: () => ZF,
-      e: () => LF,
-      h: () => xF
-    });
-    var HF = pF(1404),
-      oF = pF(640),
-      vF = pF(84),
-      WF = pF(6070),
-      tF = pF(43346),
-      KF = pF(43375),
-      zF = pF(38593),
-      CF = pF(43640),
-      qF = pF(43631),
-      gF = pF(43383),
-      iF = pF(43407);
-
-    function lF(FF) {
-      let {
-        deadEId: jF,
-        killerEId: pF,
-        killerLifeformType: HF,
-        withItem: oF,
-        killstreak: vF
-      } = FF;
-      return {
-        killer: DF({
-          eId: pF,
-          lifeformType: HF
-        }),
-        victim: DF({
-          eId: jF
-        }),
-        withItem: oF,
-        killstreak: vF
-      }
-    }
-
-    function sF(FF) {
-      let {
-        killer: jF,
-        victim: pF,
-        withItem: HF
-      } = FF;
-      return {
-        killer: DF(jF),
-        victim: DF(pF),
-        withItem: HF,
-        killstreak: 0
-      }
-    }
-
-    function ZF(FF) {
-      YF && QF((() => "killed" === FF.kind ? lF(FF.body) : sF(FF.body)))
-    }
-    const yF = "#2727f1",
-      JF = "#912c2c";
-
-    function RF(FF, jF) {
-      var pF;
-      return qF.d.has(FF) ? null === (pF = qF.d.getSettings(FF)) || void 0 === pF ? void 0 : pF[jF] : (0, CF.d)(FF, jF)
-    }
-
-    function DF(FF) {
-      var jF, pF, WF, tF, CF;
-      let {
-        eId: gF,
-        name: iF,
-        colour: lF,
-        lifeformType: sF
-      } = FF;
-      if (void 0 === gF || null === gF || "" === gF) {
-        const FF = iF || null;
-        return {
-          id: null,
-          shownName: FF,
-          lifeformType: null === FF && null !== sF && void 0 !== sF ? sF : null,
-          colour: lF || null,
-          local: !1,
-          realName: null
+      addBezierCurveTo(VV, XV, PV, tV, pV, fV) {
+        let IV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+        if (this.closed) return this;
+        const SV = (VV, XV, PV, tV, pV) => (1 - VV) * (1 - VV) * (1 - VV) * XV + 3 * VV * (1 - VV) * (1 - VV) * PV + 3 * VV * VV * (1 - VV) * tV + VV * VV * VV * pV,
+          gV = this._points[this._points.length - 1];
+        for (let jV = 0; jV <= IV; jV++) {
+          const ZV = jV / IV,
+            cV = SV(ZV, gV.x, VV, PV, pV),
+            bV = SV(ZV, gV.y, XV, tV, fV);
+          this.addLineTo(cV, bV)
         }
+        return this
       }
-      const ZF = String(gF),
-        DF = null === (jF = (0, zF.i)()) || void 0 === jF ? void 0 : jF.api,
-        hF = void 0 !== DF && String(DF.localId) === ZF,
-        bF = null !== (pF = qF.d.getName(ZF)) && void 0 !== pF ? pF : null,
-        OF = null !== (WF = RF(ZF, "hideNameSeed")) && void 0 !== WF ? WF : null;
-      let YF = null === bF ? null : (0, HF.b)(bF, !vF.featureFlags.canSeeRealPlayerNames, OF) || null,
-        XF = null;
-      if (null === YF && void 0 !== DF) {
-        const FF = DF.getEntityType(ZF);
-        "Player" !== FF && (YF = (0, KF.i)(DF, +ZF) || null), XF = oF.h.includes(FF) ? FF : null
-      }
-      return {
-        id: ZF,
-        shownName: YF,
-        lifeformType: null === YF && null !== (tF = null !== (CF = XF) && void 0 !== CF ? CF : sF) && void 0 !== tF ? tF : null,
-        colour: lF || RF(ZF, "killfeedColour") || (hF ? yF : JF),
-        local: hF,
-        realName: bF
-      }
-    }
-    const hF = 32;
-    let bF = [],
-      OF = null,
-      YF = !1,
-      XF = !1;
-
-    function QF(FF) {
-      null === OF ? (bF.length === hF && bF.shift(), bF.push(FF)) : OF(FF())
-    }
-
-    function mF() {
-      XF || (XF = !0, (0, iF.m)(WF.mc.PlayerKilled, (FF => {
-        const jF = (0, gF.i)(FF);
-        (0, gF.b)(jF) && QF((() => lF(jF)))
-      })), (0, iF.m)(WF.mc.CustomKillfeed, (FF => {
-        const jF = (0, gF.i)(FF);
-        (0, gF.b)(jF) && (0, gF.b)(jF.killer) && (0, gF.b)(jF.victim) && QF((() => sF(jF)))
-      })), (0, iF.e)((() => {
-        bF = []
-      })))
-    }
-    const IF = Object.freeze([0, 0, 0]),
-      MF = [0, 0, 0],
-      TF = [0, 0, 0],
-      LF = {
-        kill: {
-          watch(FF) {
-            if (YF = !0, 0 === bF.length) return OF = FF, () => {
-              YF = !1, OF = null
-            };
-            const jF = setTimeout((() => {
-              const jF = bF;
-              bF = [], OF = FF;
-              for (const HF of jF) try {
-                FF(HF())
-              } catch (pF) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", pF)
-              }
-            }), 0);
-            return () => {
-              clearTimeout(jF), YF = !1, OF = null
+      isPointInside(VV) {
+        let XV = !1;
+        const PV = this._points.length;
+        for (let tV = PV - 1, pV = 0; pV < PV; tV = pV++) {
+          let PV = this._points[tV],
+            fV = this._points[pV],
+            IV = fV.x - PV.x,
+            SV = fV.y - PV.y;
+          if (Math.abs(SV) > Number.EPSILON) {
+            if (SV < 0 && (PV = this._points[pV], IV = -IV, fV = this._points[tV], SV = -SV), VV.y < PV.y || VV.y > fV.y) continue;
+            if (VV.y === PV.y && VV.x === PV.x) return !0;
+            {
+              const tV = SV * (VV.x - PV.x) - IV * (VV.y - PV.y);
+              if (0 === tV) return !0;
+              if (tV < 0) continue;
+              XV = !XV
             }
+          } else {
+            if (VV.y !== PV.y) continue;
+            if (fV.x <= VV.x && VV.x <= PV.x || PV.x <= VV.x && VV.x <= fV.x) return !0
           }
         }
-      },
-      xF = {
-        localPos() {
-          const FF = (0, zF.i)();
-          if (null === FF) return IF;
-          const jF = FF.api.apiView;
-          for (let pF = 0; pF < 3; pF++) MF[pF] = tF.v.localPos(jF, 0, pF);
-          return MF
-        },
-        targetedBlockPos() {
-          const FF = (0, zF.i)();
-          if (null === FF || tF.v.targetBlockId(FF.api.apiView, 0) === tF.nd) return null;
-          for (let jF = 0; jF < 3; jF++) TF[jF] = tF.v.targetBlock(FF.api.apiView, 0, jF);
-          return TF
+        return XV
+      }
+      close() {
+        return this.closed = !0, this
+      }
+      length() {
+        let VV = this._length;
+        if (this.closed) {
+          const XV = this._points[this._points.length - 1];
+          VV += this._points[0].subtract(XV).length()
         }
+        return VV
       }
-  },
-  41401: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => HF
-    });
-    class HF {
-      constructor() {
-        this.members = new Map
+      area() {
+        const VV = this._points.length;
+        let XV = 0;
+        for (let PV = VV - 1, tV = 0; tV < VV; PV = tV++) XV += this._points[PV].x * this._points[tV].y - this._points[tV].x * this._points[PV].y;
+        return .5 * XV
       }
-      apply(FF) {
-        const jF = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const HF of FF.JF) {
-          let FF = this.members.get(HF.RF);
-          if (FF || (FF = {
-              name: null,
-              settings: {}
-            }, this.members.set(HF.RF, FF), jF.added.push(HF.RF)), null !== HF.DF && (FF.name = HF.DF), null !== HF.hF || HF.bF.length > 0) {
-            const pF = null === HF.hF ? {} : JSON.parse(HF.hF);
-            Object.assign(FF.settings, pF);
-            for (const jF of HF.bF) delete FF.settings[jF], pF[jF] = void 0;
-            jF.settingChanges.push({
-              playerId: HF.RF,
-              settings: pF
-            })
+      getPoints() {
+        return this._points
+      }
+      getPointAtLengthPosition(VV) {
+        if (VV < 0 || VV > 1) return fV.n.Zero();
+        const XV = VV * this.length();
+        let PV = 0;
+        for (let tV = 0; tV < this._points.length; tV++) {
+          const VV = (tV + 1) % this._points.length,
+            pV = this._points[tV],
+            IV = this._points[VV].subtract(pV),
+            SV = IV.length() + PV;
+          if (XV >= PV && XV <= SV) {
+            const VV = IV.normalize(),
+              tV = XV - PV;
+            return new fV.n(pV.x + VV.x * tV, pV.y + VV.y * tV)
           }
+          PV = SV
         }
-        for (const HF of FF.YF) {
-          const FF = this.members.get(HF);
-          var pF;
-          if (FF) this.members.delete(HF), jF.removed.push({
-            playerId: HF,
-            name: null !== (pF = FF.name) && void 0 !== pF ? pF : void 0
-          })
-        }
-        return jF
+        return fV.n.Zero()
       }
-      has(FF) {
-        return this.members.has(FF)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(FF) {
-        var jF, pF;
-        return null !== (jF = null === (pF = this.members.get(FF)) || void 0 === pF ? void 0 : pF.name) && void 0 !== jF ? jF : void 0
-      }
-      getSettings(FF) {
-        var jF;
-        return null === (jF = this.members.get(FF)) || void 0 === jF ? void 0 : jF.settings
-      }
-      getSetting(FF, jF) {
-        var pF;
-        return null === (pF = this.members.get(FF)) || void 0 === pF ? void 0 : pF.settings[jF]
-      }
-      clear() {
-        this.members.clear()
+      static StartingAt(VV, XV) {
+        return new jV(VV, XV)
       }
     }
+    class ZV {
+      static CreateQuadraticBezier(VV, XV, PV, tV) {
+        tV = tV > 2 ? tV : 3;
+        const pV = [],
+          IV = (VV, XV, PV, tV) => (1 - VV) * (1 - VV) * XV + 2 * VV * (1 - VV) * PV + VV * VV * tV;
+        for (let SV = 0; SV <= tV; SV++) pV.push(new fV.o(IV(SV / tV, VV.x, XV.x, PV.x), IV(SV / tV, VV.y, XV.y, PV.y), IV(SV / tV, VV.z, XV.z, PV.z)));
+        return new ZV(pV)
+      }
+      static CreateCubicBezier(VV, XV, PV, tV, pV) {
+        pV = pV > 3 ? pV : 4;
+        const IV = [],
+          SV = (VV, XV, PV, tV, pV) => (1 - VV) * (1 - VV) * (1 - VV) * XV + 3 * VV * (1 - VV) * (1 - VV) * PV + 3 * VV * VV * (1 - VV) * tV + VV * VV * VV * pV;
+        for (let gV = 0; gV <= pV; gV++) IV.push(new fV.o(SV(gV / pV, VV.x, XV.x, PV.x, tV.x), SV(gV / pV, VV.y, XV.y, PV.y, tV.y), SV(gV / pV, VV.z, XV.z, PV.z, tV.z)));
+        return new ZV(IV)
+      }
+      static CreateHermiteSpline(VV, XV, PV, tV, pV) {
+        const IV = [],
+          SV = 1 / pV;
+        for (let gV = 0; gV <= pV; gV++) IV.push(fV.o.Hermite(VV, XV, PV, tV, gV * SV));
+        return new ZV(IV)
+      }
+      static CreateCatmullRomSpline(VV, XV, PV) {
+        const tV = [],
+          pV = 1 / XV;
+        let IV = 0;
+        if (PV) {
+          const PV = VV.length;
+          for (let SV = 0; SV < PV; SV++) {
+            IV = 0;
+            for (let gV = 0; gV < XV; gV++) tV.push(fV.o.CatmullRom(VV[SV % PV], VV[(SV + 1) % PV], VV[(SV + 2) % PV], VV[(SV + 3) % PV], IV)), IV += pV
+          }
+          tV.push(tV[0])
+        } else {
+          const PV = [];
+          PV.push(VV[0].clone()), PV.push(...VV), PV.push(VV[VV.length - 1].clone());
+          let SV = 0;
+          for (; SV < PV.length - 3; SV++) {
+            IV = 0;
+            for (let VV = 0; VV < XV; VV++) tV.push(fV.o.CatmullRom(PV[SV], PV[SV + 1], PV[SV + 2], PV[SV + 3], IV)), IV += pV
+          }
+          SV--, tV.push(fV.o.CatmullRom(PV[SV], PV[SV + 1], PV[SV + 2], PV[SV + 3], IV))
+        }
+        return new ZV(tV)
+      }
+      static ArcThru3Points(VV, XV, PV) {
+        let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          pV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          IV = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const SV = [],
+          gV = XV.subtract(VV),
+          jV = PV.subtract(XV),
+          cV = VV.subtract(PV),
+          bV = fV.o.Cross(gV, jV),
+          kV = bV.length();
+        if (kV < Math.pow(10, -8)) return new ZV(SV);
+        const LV = gV.lengthSquared(),
+          TV = jV.lengthSquared(),
+          wV = cV.lengthSquared(),
+          nV = bV.lengthSquared(),
+          eV = .5 * gV.length() * jV.length() * cV.length() / kV,
+          sV = -.5 * TV * fV.o.Dot(gV, cV) / nV,
+          YV = -.5 * wV * fV.o.Dot(gV, jV) / nV,
+          UV = -.5 * LV * fV.o.Dot(jV, cV) / nV,
+          CV = VV.scale(sV).add(XV.scale(YV)).add(PV.scale(UV)),
+          lV = VV.subtract(CV).normalize(),
+          EV = fV.o.Cross(bV, lV).normalize();
+        if (IV) {
+          const XV = 2 * Math.PI / tV;
+          for (let VV = 0; VV <= 2 * Math.PI; VV += XV) SV.push(CV.add(lV.scale(eV * Math.cos(VV)).add(EV.scale(eV * Math.sin(VV)))));
+          SV.push(VV)
+        } else {
+          const XV = 1 / tV;
+          let fV, IV = 0;
+          do {
+            fV = CV.add(lV.scale(eV * Math.cos(IV)).add(EV.scale(eV * Math.sin(IV)))), SV.push(fV), IV += XV
+          } while (!fV.equalsWithEpsilon(PV, eV * XV * 1.1));
+          SV.push(PV), pV && SV.push(VV)
+        }
+        return new ZV(SV)
+      }
+      constructor(VV) {
+        this._length = 0, this._points = VV, this._length = this._computeLength(VV)
+      }
+      getPoints() {
+        return this._points
+      }
+      length() {
+        return this._length
+      }
+      continue (VV) {
+        const XV = this._points[this._points.length - 1],
+          PV = this._points.slice(),
+          tV = VV.getPoints();
+        for (let pV = 1; pV < tV.length; pV++) PV.push(tV[pV].subtract(tV[0]).add(XV));
+        return new ZV(PV)
+      }
+      _computeLength(VV) {
+        let XV = 0;
+        for (let PV = 1; PV < VV.length; PV++) XV += VV[PV].subtract(VV[PV - 1]).length();
+        return XV
+      }
+    }
+  },
+  41663: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV
+    });
+    var tV = PV(41666);
+    const pV = (VV, XV, PV) => VV ? VV.getClassName && "Mesh" === VV.getClassName() ? null : !VV.getClassName || "SubMesh" !== VV.getClassName() && "PhysicsBody" !== VV.getClassName() ? VV.clone ? VV.clone() : Array.isArray(VV) ? VV.slice() : PV && "object" === typeof VV ? {
+      ...VV
+    } : null : VV.clone(XV) : null;
+    class fV {
+      static DeepCopy(VV, XV, PV, fV) {
+        let IV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const SV = function(VV) {
+          const XV = [];
+          do {
+            const PV = Object.getOwnPropertyNames(VV);
+            for (const VV of PV) - 1 === XV.indexOf(VV) && XV.push(VV)
+          } while (VV = Object.getPrototypeOf(VV));
+          return XV
+        }(VV);
+        for (const jV of SV) {
+          if ("_" === jV[0] && (!fV || -1 === fV.indexOf(jV))) continue;
+          if (jV.endsWith("Observable")) continue;
+          if (PV && -1 !== PV.indexOf(jV)) continue;
+          const SV = VV[jV],
+            ZV = typeof SV;
+          if ("function" !== ZV) try {
+            if ("object" === ZV)
+              if (SV instanceof Uint8Array) XV[jV] = Uint8Array.from(SV);
+              else if (SV instanceof Array) {
+              if (XV[jV] = [], SV.length > 0)
+                if ("object" == typeof SV[0])
+                  for (let VV = 0; VV < SV.length; VV++) {
+                    const PV = pV(SV[VV], XV, IV); - 1 === XV[jV].indexOf(PV) && XV[jV].push(PV)
+                  } else XV[jV] = SV.slice(0)
+            } else XV[jV] = pV(SV, XV, IV);
+            else XV[jV] = SV
+          } catch (gV) {
+            tV.d.Warn(gV.message)
+          }
+        }
+      }
+    }
+  },
+  41666: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => tV
+    });
+    class tV {
+      static _CheckLimit(VV, XV) {
+        let PV = tV._LogLimitOutputs[VV];
+        return PV ? PV.current++ : (PV = {
+          limit: XV,
+          current: 1
+        }, tV._LogLimitOutputs[VV] = PV), PV.current <= PV.limit
+      }
+      static _GenerateLimitMessage(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const PV = tV._LogLimitOutputs[VV];
+        if (!PV || !tV.MessageLimitReached) return;
+        const pV = this._Levels[XV];
+        PV.current === PV.limit && tV[pV.name](tV.MessageLimitReached.replace(/%LIMIT%/g, "" + PV.limit).replace(/%TYPE%/g, pV.name ?? ""))
+      }
+      static _AddLogEntry(VV) {
+        tV._LogCache = VV + tV._LogCache, tV.OnNewCacheEntry && tV.OnNewCacheEntry(VV)
+      }
+      static _FormatMessage(VV) {
+        const XV = VV => VV < 10 ? "0" + VV : "" + VV,
+          PV = new Date;
+        return "[" + XV(PV.getHours()) + ":" + XV(PV.getMinutes()) + ":" + XV(PV.getSeconds()) + "]: " + VV
+      }
+      static _LogDisabled(VV, XV) {}
+      static _LogEnabled() {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          XV = arguments.length > 1 ? arguments[1] : void 0,
+          PV = arguments.length > 2 ? arguments[2] : void 0;
+        const pV = Array.isArray(XV) ? XV[0] : XV;
+        if (void 0 !== PV && !tV._CheckLimit(pV, PV)) return;
+        const fV = tV._FormatMessage(pV),
+          IV = this._Levels[VV],
+          SV = Array.isArray(XV) ? XV.slice(1) : [];
+        IV.logFunc && IV.logFunc("BJS - " + fV, ...SV);
+        const gV = `<div style='color:${IV.color}'>${fV}</div><br>`;
+        tV._AddLogEntry(gV), tV._GenerateLimitMessage(pV, VV)
+      }
+      static get LogCache() {
+        return tV._LogCache
+      }
+      static ClearLogCache() {
+        tV._LogCache = "", tV._LogLimitOutputs = {}, tV.errorsCount = 0
+      }
+      static set LogLevels(VV) {
+        tV.Log = tV._LogDisabled, tV.Warn = tV._LogDisabled, tV.Error = tV._LogDisabled;
+        const XV = [tV.MessageLogLevel, tV.WarningLogLevel, tV.ErrorLogLevel];
+        for (const PV of XV)
+          if ((VV & PV) === PV) {
+            const VV = this._Levels[PV];
+            tV[VV.name] = tV._LogEnabled.bind(tV, PV)
+          }
+      }
+    }
+    tV.NoneLogLevel = 0, tV.MessageLogLevel = 1, tV.WarningLogLevel = 2, tV.ErrorLogLevel = 4, tV.AllLogLevel = 7, tV.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tV._LogCache = "", tV._LogLimitOutputs = {}, tV._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], tV.errorsCount = 0, tV.Log = tV._LogEnabled.bind(tV, tV.MessageLogLevel), tV.Warn = tV._LogEnabled.bind(tV, tV.WarningLogLevel), tV.Error = tV._LogEnabled.bind(tV, tV.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

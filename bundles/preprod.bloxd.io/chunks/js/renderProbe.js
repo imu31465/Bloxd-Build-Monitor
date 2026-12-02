@@ -1,17 +1,17 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  56027: (FF, jF, pF) => {
-    pF.d(jF, {
-      startRenderProbe: () => qF
+  56360: (VV, XV, PV) => {
+    PV.d(XV, {
+      startRenderProbe: () => cV
     });
-    var HF = pF(657),
-      oF = pF(5488),
-      vF = pF(4155),
-      WF = pF(5666);
-    const tF = 1e3,
-      KF = 36e5,
-      zF = [{
+    var tV = PV(676),
+      pV = PV(5638),
+      fV = PV(4265),
+      IV = PV(5821);
+    const SV = 1e3,
+      gV = 36e5,
+      jV = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function CF(FF, jF, pF) {
-      var oF, vF;
-      return `${FF}; ${pF?`os ${pF.os}, gpu ${null!==(oF=pF.gpuFamily)&&void 0!==oF?oF:"unknown"} ${null!==(vF=pF.gpuModel)&&void 0!==vF?vF:"unknown"}`:"device unknown"}, version ${HF.e}; ${jF}`
+    function ZV(VV, XV, PV) {
+      var pV, fV;
+      return `${VV}; ${PV?`os ${PV.os}, gpu ${null!==(pV=PV.gpuFamily)&&void 0!==pV?pV:"unknown"} ${null!==(fV=PV.gpuModel)&&void 0!==fV?fV:"unknown"}`:"device unknown"}, version ${tV.c}; ${XV}`
     }
 
-    function qF(FF) {
-      var jF;
-      const pF = null !== (jF = null === FF || void 0 === FF ? void 0 : FF.backend) && void 0 !== jF ? jF : "none";
-      if ("webgl" !== pF) {
-        const FF = (0, WF.g)();
+    function cV(VV) {
+      var XV;
+      const PV = null !== (XV = null === VV || void 0 === VV ? void 0 : VV.backend) && void 0 !== XV ? XV : "none";
+      if ("webgl" !== PV) {
+        const VV = (0, IV.g)();
         for (const {
-            field: jF
+            field: XV
           }
-          of zF) delete FF[jF];
-        return void(0, vF.m)("renderprobe", `decode and particle probes not run: the renderer is ${pF}, and they read WebGL2's draws`)
+          of jV) delete VV[XV];
+        return void(0, fV.i)("renderprobe", `decode and particle probes not run: the renderer is ${PV}, and they read WebGL2's draws`)
       }
-      const HF = (0, WF.g)();
+      const tV = (0, IV.g)();
       for (const {
-          field: qF,
-          name: gF
+          field: cV,
+          name: bV
         }
-        of zF)(0, WF.j)(HF, qF, ["1", "pending"], KF, tF).then((FF => {
-        void 0 !== FF && (0, vF.m)("renderprobe", CF(gF, FF, (0, oF.e)(!1)))
+        of jV)(0, IV.h)(tV, cV, ["1", "pending"], gV, SV).then((VV => {
+        void 0 !== VV && (0, fV.i)("renderprobe", ZV(bV, VV, (0, pV.e)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,506 +1,506 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  6171: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => gF
+  6345: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => bV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(1550),
-      WF = pF(1545),
-      tF = pF(5129),
-      KF = pF(121),
-      zF = pF(5176),
-      CF = pF(5159),
-      qF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(1596),
+      IV = PV(1593),
+      SV = PV(5337),
+      gV = PV(146),
+      jV = PV(4300),
+      ZV = PV(5357),
+      cV = PV(1452);
 
-    function gF(FF) {
+    function bV(VV) {
       let {
-        game: jF
-      } = FF;
-      const pF = (0, KF.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        HF = (0, zF.f)(jF, pF),
-        gF = (0, tF.e)(HF),
-        iF = void 0 !== gF.blurhash;
-      return (0, qF.jsxs)("div", {
+        game: XV
+      } = VV;
+      const PV = (0, gV.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        tV = (0, jV.f)(XV, PV),
+        bV = (0, SV.d)(tV),
+        kV = void 0 !== bV.blurhash;
+      return (0, cV.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [gF.isLoading && !iF && (0, qF.jsx)(WF.b, {
+        children: [bV.isLoading && !kV && (0, cV.jsx)(IV.d, {
           loaderType: "Secondary"
-        }), !gF.failed && (null !== gF.src || iF) && (0, qF.jsx)("div", {
-          className: oF()("SchematicImage", CF.g, {
-            SchematicImageFadeIn: gF.fadeIn && !iF
+        }), !bV.failed && (null !== bV.src || kV) && (0, cV.jsx)("div", {
+          className: pV()("SchematicImage", ZV.j, {
+            SchematicImageFadeIn: bV.fadeIn && !kV
           }),
-          style: (0, CF.e)(gF),
-          children: (0, qF.jsx)(CF.d, {
-            image: gF
+          style: (0, ZV.f)(bV),
+          children: (0, cV.jsx)(ZV.e, {
+            image: bV
           })
-        }), gF.failed && (0, qF.jsx)("div", {
+        }), bV.failed && (0, cV.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, qF.jsx)(vF.e, {
+          children: (0, cV.jsx)(fV.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6306: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => ZF
+  6472: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => wV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(6240),
-      tF = pF(1545),
-      KF = pF(1314),
-      zF = pF(4687),
-      CF = pF(4850),
-      qF = pF(1550),
-      gF = pF(4696),
-      iF = pF(6312),
-      lF = pF(6315),
-      sF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(6401),
+      SV = PV(1593),
+      gV = PV(1338),
+      jV = PV(4993),
+      ZV = PV(5112),
+      cV = PV(1596),
+      bV = PV(4996),
+      kV = PV(6476),
+      LV = PV(6482),
+      TV = PV(1452);
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        folderName: jF,
-        onTexturePackUpdated: oF,
-        disabled: ZF = !1,
-        maxFileSizeMb: yF,
-        packOwner: JF
-      } = FF;
+        folderName: XV,
+        onTexturePackUpdated: pV,
+        disabled: wV = !1,
+        maxFileSizeMb: nV,
+        packOwner: eV
+      } = VV;
       const {
-        t: RF
-      } = (0, KF.C)(), [DF, hF] = (0, HF.useState)(!1), [bF, OF] = (0, HF.useState)(null), [YF, XF] = (0, HF.useState)(null), QF = (0, HF.useRef)(null);
-      async function mF(FF) {
-        hF(!0);
+        t: sV
+      } = (0, gV.F)(), [YV, UV] = (0, tV.useState)(!1), [CV, lV] = (0, tV.useState)(null), [EV, OV] = (0, tV.useState)(null), FV = (0, tV.useRef)(null);
+      async function KV(VV) {
+        UV(!0);
         try {
-          const jF = await (0, zF.k)(FF);
-          if ("customGame" === JF && (0, CF.i)(jF)) return void OF(RF(CF.e));
-          if (void 0 !== yF) {
-            const FF = JSON.stringify(jF).length / 1048576;
-            if (FF > yF) return void OF(RF("customTexturePack:packTooBig", {
-              size: FF.toFixed(1),
-              max: yF
+          const XV = await (0, jV.n)(VV);
+          if ("customGame" === eV && (0, ZV.n)(XV)) return void lV(sV(ZV.d));
+          if (void 0 !== nV) {
+            const VV = JSON.stringify(XV).length / 1048576;
+            if (VV > nV) return void lV(sV("customTexturePack:packTooBig", {
+              size: VV.toFixed(1),
+              max: nV
             }))
           }
-          OF(null), XF(null), oF(jF), QF.current = jF,
-            function(FF, jF) {
-              const HF = FF.modelOverrides;
-              HF && Promise.all([pF.e(248), pF.e(247)]).then((() => pF(36237))).then((pF => {
+          lV(null), OV(null), pV(XV), FV.current = XV,
+            function(VV, XV) {
+              const tV = VV.modelOverrides;
+              tV && Promise.all([PV.e(248), PV.e(247)]).then((() => PV(36653))).then((PV => {
                 let {
-                  packDisplayName: oF,
-                  refusedPackModels: vF,
-                  packModelSummary: WF
-                } = pF;
-                const tF = oF(FF.metaData);
-                jF(WF(tF, vF(tF, HF, !1)))
-              })).catch((FF => {
-                console.error("Checking the texture pack's models failed:", FF)
+                  packDisplayName: pV,
+                  refusedPackModels: fV,
+                  packModelSummary: IV
+                } = PV;
+                const SV = pV(VV.metaData);
+                XV(IV(SV, fV(SV, tV, !1)))
+              })).catch((VV => {
+                console.error("Checking the texture pack's models failed:", VV)
               }))
-            }(jF, (FF => {
-              QF.current === jF && XF(FF)
+            }(XV, (VV => {
+              FV.current === XV && OV(VV)
             }))
-        } catch (jF) {
-          if (jF instanceof gF.c) {
-            const FF = "customTexturePack:invalidPack" !== jF.translationKey || (0, lF.h)() ? jF.translationKey : "customTexturePack:invalidPackZip";
-            OF((0, iF.g)(RF, FF, jF.params))
-          } else console.error("Couldn't read the texture pack", jF), OF(RF("customTexturePack:errorTitle"))
+        } catch (XV) {
+          if (XV instanceof bV.c) {
+            const VV = "customTexturePack:invalidPack" !== XV.translationKey || (0, LV.g)() ? XV.translationKey : "customTexturePack:invalidPackZip";
+            lV((0, kV.i)(sV, VV, XV.params))
+          } else console.error("Couldn't read the texture pack", XV), lV(sV("customTexturePack:errorTitle"))
         } finally {
-          hF(!1)
+          UV(!1)
         }
       }
       const {
-        getRootProps: IF,
-        getInputProps: MF,
-        isDragActive: TF,
-        open: LF
-      } = (0, WF.d)({
-        onDrop: mF,
+        getRootProps: rV,
+        getInputProps: WV,
+        isDragActive: dV,
+        open: aV
+      } = (0, IV.b)({
+        onDrop: KV,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: ZF
+        disabled: wV
       });
-      return (0, sF.jsxs)("div", {
+      return (0, TV.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, sF.jsxs)("div", {
+        children: [(0, TV.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [RF("settingsMenu:customTextureWarning"), ".", (0, sF.jsx)("br", {}), RF("settingsMenu:viewDocumentation"), ":", " ", (0, sF.jsx)("a", {
+          children: [sV("settingsMenu:customTextureWarning"), ".", (0, TV.jsx)("br", {}), sV("settingsMenu:viewDocumentation"), ":", " ", (0, TV.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), bF && (0, sF.jsxs)("div", {
+        }), CV && (0, TV.jsxs)("div", {
           className: "CustomTextureError",
-          children: [RF("general:error"), ": ", bF]
-        }), YF && (0, sF.jsx)("div", {
+          children: [sV("general:error"), ": ", CV]
+        }), EV && (0, TV.jsx)("div", {
           className: "CustomTextureError",
-          children: YF
-        }), (0, sF.jsxs)("div", {
-          ...IF({
-            className: vF()("CustomTextureFolderUpload", {
-              ActiveDrag: TF,
-              Disabled: ZF
+          children: EV
+        }), (0, TV.jsxs)("div", {
+          ...rV({
+            className: fV()("CustomTextureFolderUpload", {
+              ActiveDrag: dV,
+              Disabled: wV
             })
           }),
-          children: [(0, sF.jsx)("input", {
-            ...MF({
+          children: [(0, TV.jsx)("input", {
+            ...WV({
               webkitdirectory: "true"
             })
-          }), DF && (0, sF.jsx)("div", {
+          }), YV && (0, TV.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, sF.jsx)(tF.b, {})
-          }), !DF && !TF && jF && (0, sF.jsxs)(sF.Fragment, {
-            children: [(0, sF.jsx)("div", {
+            children: (0, TV.jsx)(SV.d, {})
+          }), !YV && !dV && XV && (0, TV.jsxs)(TV.Fragment, {
+            children: [(0, TV.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, sF.jsx)(qF.e, {
+              children: (0, TV.jsx)(cV.e, {
                 name: "folder-image"
               })
-            }), (0, sF.jsx)("div", {
+            }), (0, TV.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: jF
+              children: XV
             })]
-          }), !DF && (TF || !jF) && (0, sF.jsxs)(sF.Fragment, {
-            children: [(0, sF.jsx)("div", {
+          }), !YV && (dV || !XV) && (0, TV.jsxs)(TV.Fragment, {
+            children: [(0, TV.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, sF.jsx)(qF.e, {
+              children: (0, TV.jsx)(cV.e, {
                 name: "up-from-bracket"
               })
-            }), (0, sF.jsx)("div", {
+            }), (0, TV.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: RF((0, lF.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: sV((0, LV.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !DF && (0, sF.jsx)(lF.d, {
-            disabled: ZF,
-            openFolderPicker: LF,
-            onFiles: FF => {
-              mF(FF)
+          }), !YV && (0, TV.jsx)(LV.e, {
+            disabled: wV,
+            openFolderPicker: aV,
+            onFiles: VV => {
+              KV(VV)
             }
           })]
         })]
       })
     }
   },
-  6315: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => CF,
-      h: () => zF
+  6482: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => ZV,
+      g: () => jV
     });
-    var HF = pF(51),
-      oF = pF(1665),
-      vF = pF(1314),
-      WF = pF(84),
-      tF = pF(4651),
-      KF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1736),
+      fV = PV(1338),
+      IV = PV(112),
+      SV = PV(4945),
+      gV = PV(1452);
 
-    function zF() {
-      return !(0, WF.isMobile)()
+    function jV() {
+      return !(0, IV.isMobile)()
     }
 
-    function CF(FF) {
+    function ZV(VV) {
       let {
-        disabled: jF,
-        openFolderPicker: pF,
-        onFiles: WF
-      } = FF;
+        disabled: XV,
+        openFolderPicker: PV,
+        onFiles: IV
+      } = VV;
       const {
-        t: CF
-      } = (0, vF.C)(), qF = (0, HF.useRef)(null);
-      return (0, KF.jsxs)("div", {
+        t: ZV
+      } = (0, fV.F)(), cV = (0, tV.useRef)(null);
+      return (0, gV.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, KF.jsx)("input", {
-          ref: qF,
+        children: [(0, gV.jsx)("input", {
+          ref: cV,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(FF) {
-            const jF = Array.from(FF.target.files);
-            FF.target.value = "", WF(jF)
+          onChange: function(VV) {
+            const XV = Array.from(VV.target.files);
+            VV.target.value = "", IV(XV)
           }
-        }), zF() && (0, KF.jsx)(oF.f, {
-          disabled: jF,
-          onClick: pF,
-          children: CF("general:chooseFolder")
-        }), (0, KF.jsx)(oF.f, {
-          disabled: jF,
+        }), jV() && (0, gV.jsx)(pV.d, {
+          disabled: XV,
+          onClick: PV,
+          children: ZV("general:chooseFolder")
+        }), (0, gV.jsx)(pV.d, {
+          disabled: XV,
           onClick: () => {
-            (0, tF.f)(qF.current)
+            (0, SV.g)(cV.current)
           },
-          children: CF("general:chooseZip")
+          children: ZV("general:chooseZip")
         })]
       })
     }
   },
-  6274: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => lF,
-      f: () => DF,
-      g: () => sF,
-      j: () => RF
+  6442: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => LV,
+      d: () => YV,
+      f: () => TV,
+      j: () => sV
     });
-    var HF = pF(51),
-      oF = pF(6277),
-      vF = pF(5463),
-      WF = pF(1587),
-      tF = pF(4474),
-      KF = pF(1233),
-      zF = pF.n(KF),
-      CF = pF(1571),
-      qF = pF(2007),
-      gF = pF(6299),
-      iF = pF(1429);
+    var tV = PV(70),
+      pV = PV(6445),
+      fV = PV(5604),
+      IV = PV(1646),
+      SV = PV(4786),
+      gV = PV(1250),
+      jV = PV.n(gV),
+      ZV = PV(1634),
+      cV = PV(2068),
+      bV = PV(6470),
+      kV = PV(1452);
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        label: jF,
-        onClick: pF,
-        checked: HF,
-        circleInfoText: oF,
-        className: tF,
-        disabled: KF,
-        note: CF
-      } = FF;
-      return (0, iF.jsxs)("div", {
-        "aria-disabled": KF || void 0,
+        label: XV,
+        onClick: PV,
+        checked: tV,
+        circleInfoText: pV,
+        className: SV,
+        disabled: gV,
+        note: ZV
+      } = VV;
+      return (0, kV.jsxs)("div", {
+        "aria-disabled": gV || void 0,
         "data-pad-focusable": !0,
-        className: zF()("SettingBox CheckboxContainer", {
-          [tF]: tF,
-          SettingBoxDisabled: KF
+        className: jV()("SettingBox CheckboxContainer", {
+          [SV]: SV,
+          SettingBoxDisabled: gV
         }),
         onClick: () => {
-          KF || pF(!HF)
+          gV || PV(!tV)
         },
-        children: [(0, iF.jsxs)("div", {
+        children: [(0, kV.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, iF.jsx)("label", {
+          children: [(0, kV.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, iF.jsx)(vF.e, {
+            children: (0, kV.jsx)(fV.c, {
               className: "SettingsCheckbox",
-              checked: HF,
-              disabled: KF,
+              checked: tV,
+              disabled: gV,
               onChange: () => {}
             })
-          }), (0, iF.jsxs)("div", {
+          }), (0, kV.jsxs)("div", {
             className: "CheckboxText",
-            children: [jF, oF && (0, iF.jsx)("span", {
-              onClick: FF => FF.stopPropagation(),
-              children: (0, iF.jsx)(WF.b, {
+            children: [XV, pV && (0, kV.jsx)("span", {
+              onClick: VV => VV.stopPropagation(),
+              children: (0, kV.jsx)(IV.d, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: oF
+                hoverInfo: pV
               })
             })]
           })]
-        }), CF && (0, iF.jsx)("div", {
+        }), ZV && (0, kV.jsx)("div", {
           className: "SettingNote",
-          children: CF
+          children: ZV
         })]
       })
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        name: jF,
-        onChange: pF,
-        min: oF,
-        max: vF,
-        step: tF,
-        initValue: KF,
-        circleInfoText: CF,
-        format: qF,
-        className: gF,
-        padStep: lF,
-        disabled: sF = !1,
-        selectableMax: ZF,
-        cappedNote: yF,
-        note: RF,
-        onChangeComplete: DF,
-        labelAction: hF
-      } = FF;
-      const [bF, OF] = (0, HF.useState)(KF), YF = (0, HF.useRef)(KF);
-      (0, HF.useEffect)((() => {
-        YF.current = KF, OF(KF)
-      }), [KF]);
-      const XF = void 0 !== ZF && ZF < vF,
-        QF = XF ? {
-          "--slider-selectable": (ZF - oF) / (vF - oF)
+        name: XV,
+        onChange: PV,
+        min: pV,
+        max: fV,
+        step: SV,
+        initValue: gV,
+        circleInfoText: ZV,
+        format: cV,
+        className: bV,
+        padStep: LV,
+        disabled: TV = !1,
+        selectableMax: wV,
+        cappedNote: nV,
+        note: sV,
+        onChangeComplete: YV,
+        labelAction: UV
+      } = VV;
+      const [CV, lV] = (0, tV.useState)(gV), EV = (0, tV.useRef)(gV);
+      (0, tV.useEffect)((() => {
+        EV.current = gV, lV(gV)
+      }), [gV]);
+      const OV = void 0 !== wV && wV < fV,
+        FV = OV ? {
+          "--slider-selectable": (wV - pV) / (fV - pV)
         } : void 0,
-        mF = XF && yF ? yF : RF,
-        IF = (0, iF.jsxs)("div", {
+        KV = OV && nV ? nV : sV,
+        rV = (0, kV.jsxs)("div", {
           className: "SliderText",
-          children: [`${jF}: ${qF?qF(bF):bF}`, CF && (0, iF.jsx)(WF.b, {
+          children: [`${XV}: ${cV?cV(CV):CV}`, ZV && (0, kV.jsx)(IV.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: CF
+            hoverInfo: ZV
           })]
         });
-      return (0, iF.jsxs)("div", {
-        className: zF()("SettingBox SettingsSliderDiv", {
-          [gF]: gF,
-          SettingBoxDisabled: sF,
-          SliderCapped: XF
+      return (0, kV.jsxs)("div", {
+        className: jV()("SettingBox SettingsSliderDiv", {
+          [bV]: bV,
+          SettingBoxDisabled: TV,
+          SliderCapped: OV
         }),
-        style: QF,
-        children: [void 0 === hF && IF, void 0 !== hF && (0, iF.jsxs)("div", {
+        style: FV,
+        children: [void 0 === UV && rV, void 0 !== UV && (0, kV.jsxs)("div", {
           className: "SliderHeader",
-          children: [IF, hF]
-        }), (0, iF.jsx)("div", {
+          children: [rV, UV]
+        }), (0, kV.jsx)("div", {
           className: "SliderDiv",
-          children: (0, iF.jsx)(JF, {
-            value: bF,
-            min: oF,
-            max: vF,
-            step: tF,
-            onChange: FF => {
-              if (XF && FF >= ZF && bF === ZF) return;
-              const jF = XF ? Math.min(FF, ZF) : FF;
-              YF.current = jF, OF(jF), pF(jF)
+          children: (0, kV.jsx)(eV, {
+            value: CV,
+            min: pV,
+            max: fV,
+            step: SV,
+            onChange: VV => {
+              if (OV && VV >= wV && CV === wV) return;
+              const XV = OV ? Math.min(VV, wV) : VV;
+              EV.current = XV, lV(XV), PV(XV)
             },
-            onChangeComplete: DF && (() => {
-              DF(YF.current)
+            onChangeComplete: YV && (() => {
+              YV(EV.current)
             }),
-            format: qF,
-            padStep: lF,
-            disabled: sF
+            format: cV,
+            padStep: LV,
+            disabled: TV
           })
-        }), mF && (0, iF.jsx)("div", {
+        }), KV && (0, kV.jsx)("div", {
           className: "SettingNote",
-          children: mF
+          children: KV
         })]
       })
     }
-    const ZF = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const wV = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function yF(FF) {
-      var jF;
-      return (null !== (jF = String(FF).split(".")[1]) && void 0 !== jF ? jF : "").length
+    function nV(VV) {
+      var XV;
+      return (null !== (XV = String(VV).split(".")[1]) && void 0 !== XV ? XV : "").length
     }
 
-    function JF(FF) {
+    function eV(VV) {
       let {
-        value: jF,
-        min: pF,
-        max: vF,
-        step: WF,
-        onChange: tF,
-        orientation: KF,
-        reverse: zF,
-        setIsChanging: CF,
-        tooltip: qF,
-        labels: lF,
-        handleLabel: sF,
-        format: JF,
-        onChangeStart: RF,
-        onChangeComplete: DF,
-        padStep: hF,
-        disabled: bF = !1
-      } = FF;
-      const OF = (0, HF.useRef)(null),
-        YF = (0, HF.useRef)(null);
-      (0, HF.useLayoutEffect)((() => {
-        var FF, jF, pF;
-        const HF = null !== (FF = null === (jF = OF.current) || void 0 === jF ? void 0 : jF.querySelector(".rangeslider")) && void 0 !== FF ? FF : null;
-        null === HF || void 0 === HF || HF.setAttribute("data-pad-slider", ""), null === HF || void 0 === HF || HF.setAttribute("data-pad-focusable", ""), null === HF || void 0 === HF || null === (pF = HF.querySelector(".rangeslider__handle")) || void 0 === pF || pF.setAttribute("data-pad-slider-handle", ""), YF.current = HF
-      }), []), (0, HF.useLayoutEffect)((() => {
-        var FF, jF;
-        bF ? null === (FF = YF.current) || void 0 === FF || FF.setAttribute("aria-disabled", "true") : null === (jF = YF.current) || void 0 === jF || jF.removeAttribute("aria-disabled")
-      }), [bF]);
-      const XF = Math.max(yF(WF), yF(pF)),
-        QF = FF => {
-          if (FF >= vF) return vF;
-          if (FF <= pF) return pF;
-          const jF = Number((Math.round((FF - pF) / WF) * WF + pF).toFixed(XF));
-          return Math.min(vF, Math.max(pF, jF))
+        value: XV,
+        min: PV,
+        max: fV,
+        step: IV,
+        onChange: SV,
+        orientation: gV,
+        reverse: jV,
+        setIsChanging: ZV,
+        tooltip: cV,
+        labels: LV,
+        handleLabel: TV,
+        format: eV,
+        onChangeStart: sV,
+        onChangeComplete: YV,
+        padStep: UV,
+        disabled: CV = !1
+      } = VV;
+      const lV = (0, tV.useRef)(null),
+        EV = (0, tV.useRef)(null);
+      (0, tV.useLayoutEffect)((() => {
+        var VV, XV, PV;
+        const tV = null !== (VV = null === (XV = lV.current) || void 0 === XV ? void 0 : XV.querySelector(".rangeslider")) && void 0 !== VV ? VV : null;
+        null === tV || void 0 === tV || tV.setAttribute("data-pad-slider", ""), null === tV || void 0 === tV || tV.setAttribute("data-pad-focusable", ""), null === tV || void 0 === tV || null === (PV = tV.querySelector(".rangeslider__handle")) || void 0 === PV || PV.setAttribute("data-pad-slider-handle", ""), EV.current = tV
+      }), []), (0, tV.useLayoutEffect)((() => {
+        var VV, XV;
+        CV ? null === (VV = EV.current) || void 0 === VV || VV.setAttribute("aria-disabled", "true") : null === (XV = EV.current) || void 0 === XV || XV.removeAttribute("aria-disabled")
+      }), [CV]);
+      const OV = Math.max(nV(IV), nV(PV)),
+        FV = VV => {
+          if (VV >= fV) return fV;
+          if (VV <= PV) return PV;
+          const XV = Number((Math.round((VV - PV) / IV) * IV + PV).toFixed(OV));
+          return Math.min(fV, Math.max(PV, XV))
         },
-        mF = (0, HF.useRef)(DF);
-      mF.current = DF, (0, HF.useEffect)((() => {
-        const FF = OF.current;
-        if (!FF) return;
-        const jF = FF => {
-          var jF;
-          ZF.has(FF.key) && (null === (jF = mF.current) || void 0 === jF || jF.call(mF))
+        KV = (0, tV.useRef)(YV);
+      KV.current = YV, (0, tV.useEffect)((() => {
+        const VV = lV.current;
+        if (!VV) return;
+        const XV = VV => {
+          var XV;
+          wV.has(VV.key) && (null === (XV = KV.current) || void 0 === XV || XV.call(KV))
         };
-        return FF.addEventListener("keyup", jF), () => {
-          FF.removeEventListener("keyup", jF)
+        return VV.addEventListener("keyup", XV), () => {
+          VV.removeEventListener("keyup", XV)
         }
       }), []);
-      const IF = (0, HF.useRef)(null),
-        MF = (0, HF.useRef)((() => {}));
-      MF.current = () => {
-        null === CF || void 0 === CF || CF(!1), null === DF || void 0 === DF || DF()
-      }, (0, HF.useLayoutEffect)((() => {
-        const FF = IF.current,
-          jF = OF.current;
-        let pF = !1;
-        const HF = () => {
-            FF.state.active && FF.handleEnd()
+      const rV = (0, tV.useRef)(null),
+        WV = (0, tV.useRef)((() => {}));
+      WV.current = () => {
+        null === ZV || void 0 === ZV || ZV(!1), null === YV || void 0 === YV || YV()
+      }, (0, tV.useLayoutEffect)((() => {
+        const VV = rV.current,
+          XV = lV.current;
+        let PV = !1;
+        const tV = () => {
+            VV.state.active && VV.handleEnd()
           },
-          oF = FF => {
-            pF = Array.from(FF.touches).some((FF => FF.target instanceof Node && jF.contains(FF.target))), "touchcancel" !== FF.type || pF || HF()
+          pV = VV => {
+            PV = Array.from(VV.touches).some((VV => VV.target instanceof Node && XV.contains(VV.target))), "touchcancel" !== VV.type || PV || tV()
           },
-          vF = () => {
-            pF || document.hasFocus() || HF()
+          fV = () => {
+            PV || document.hasFocus() || tV()
           },
-          WF = FF => {
-            pF || FF.buttons !== 1 << [0, 2, 1][FF.button] || HF()
+          IV = VV => {
+            PV || VV.buttons !== 1 << [0, 2, 1][VV.button] || tV()
           };
-        return jF.addEventListener("touchstart", oF, !0), jF.addEventListener("touchend", oF, !0), jF.addEventListener("touchcancel", oF, !0), window.addEventListener("blur", vF), document.addEventListener("mousedown", WF, !0), () => {
-          jF.removeEventListener("touchstart", oF, !0), jF.removeEventListener("touchend", oF, !0), jF.removeEventListener("touchcancel", oF, !0), window.removeEventListener("blur", vF), document.removeEventListener("mousedown", WF, !0), document.removeEventListener("mousemove", FF.handleDrag), document.removeEventListener("mouseup", FF.handleEnd), FF.state.active && MF.current()
+        return XV.addEventListener("touchstart", pV, !0), XV.addEventListener("touchend", pV, !0), XV.addEventListener("touchcancel", pV, !0), window.addEventListener("blur", fV), document.addEventListener("mousedown", IV, !0), () => {
+          XV.removeEventListener("touchstart", pV, !0), XV.removeEventListener("touchend", pV, !0), XV.removeEventListener("touchcancel", pV, !0), window.removeEventListener("blur", fV), document.removeEventListener("mousedown", IV, !0), document.removeEventListener("mousemove", VV.handleDrag), document.removeEventListener("mouseup", VV.handleEnd), VV.state.active && WV.current()
         }
       }), []);
-      const TF = (0, HF.useRef)(!1);
-      return (0, gF.i)(YF, {
-        adjust: FF => {
-          if (bF) return;
-          const HF = null !== hF && void 0 !== hF ? hF : Math.max(WF, Math.round((vF - pF) / 20 / WF) * WF),
-            oF = QF(jF + FF * HF * (zF ? -1 : 1));
-          oF !== jF && (null === RF || void 0 === RF || RF(), tF(oF), null === DF || void 0 === DF || DF())
+      const dV = (0, tV.useRef)(!1);
+      return (0, bV.f)(EV, {
+        adjust: VV => {
+          if (CV) return;
+          const tV = null !== UV && void 0 !== UV ? UV : Math.max(IV, Math.round((fV - PV) / 20 / IV) * IV),
+            pV = FV(XV + VV * tV * (jV ? -1 : 1));
+          pV !== XV && (null === sV || void 0 === sV || sV(), SV(pV), null === YV || void 0 === YV || YV())
         },
-        setFraction: FF => {
-          if (bF) return;
-          const HF = QF(pF + (zF ? 1 - FF : FF) * (vF - pF));
-          HF !== jF && (TF.current || (TF.current = !0, null === RF || void 0 === RF || RF()), tF(HF))
+        setFraction: VV => {
+          if (CV) return;
+          const tV = FV(PV + (jV ? 1 - VV : VV) * (fV - PV));
+          tV !== XV && (dV.current || (dV.current = !0, null === sV || void 0 === sV || sV()), SV(tV))
         },
         endDrag: () => {
-          TF.current && (TF.current = !1, null === DF || void 0 === DF || DF())
+          dV.current && (dV.current = !1, null === YV || void 0 === YV || YV())
         }
-      }), (0, iF.jsx)("div", {
-        ref: OF,
+      }), (0, kV.jsx)("div", {
+        ref: lV,
         style: {
           display: "contents"
         },
-        children: (0, iF.jsx)(oF.b, {
-          ref: IF,
-          value: jF,
-          min: pF,
-          max: vF,
-          step: WF,
-          onChange: (FF, jF) => {
-            if ("keydown" !== jF.type) {
-              if ("mousemove" === jF.type && 0 === jF.buttons) return void IF.current.handleEnd();
-              if (IF.current.state.limit <= 0) return
+        children: (0, kV.jsx)(pV.c, {
+          ref: rV,
+          value: XV,
+          min: PV,
+          max: fV,
+          step: IV,
+          onChange: (VV, XV) => {
+            if ("keydown" !== XV.type) {
+              if ("mousemove" === XV.type && 0 === XV.buttons) return void rV.current.handleEnd();
+              if (rV.current.state.limit <= 0) return
             }
-            tF(QF(FF))
+            SV(FV(VV))
           },
-          orientation: KF,
-          reverse: zF,
-          tooltip: qF,
-          labels: lF,
-          handleLabel: sF,
-          format: JF,
+          orientation: gV,
+          reverse: jV,
+          tooltip: cV,
+          labels: LV,
+          handleLabel: TV,
+          format: eV,
           onChangeStart: () => {
-            null === RF || void 0 === RF || RF(), null === CF || void 0 === CF || CF(!0)
+            null === sV || void 0 === sV || sV(), null === ZV || void 0 === ZV || ZV(!0)
           },
           onChangeComplete: () => {
-            MF.current()
+            WV.current()
           }
         })
       })
     }
-    async function RF() {
-      const FF = CF.NotificationProvider.showPromptPopup({
+    async function sV() {
+      const VV = ZV.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -508,75 +508,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await FF.getResult() && (0, qF.reloadBloxd)()
+      !0 === await VV.getResult() && (0, cV.reloadBloxd)()
     }
 
-    function DF(FF) {
+    function YV(VV) {
       let {
-        label: jF,
-        options: pF,
-        value: HF,
-        onChange: oF,
-        circleInfoText: vF
-      } = FF;
-      return (0, iF.jsxs)("div", {
+        label: XV,
+        options: PV,
+        value: tV,
+        onChange: pV,
+        circleInfoText: fV
+      } = VV;
+      return (0, kV.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, iF.jsxs)("div", {
+        children: [(0, kV.jsxs)("div", {
           className: "SliderText",
-          children: [jF, vF && (0, iF.jsx)(WF.b, {
+          children: [XV, fV && (0, kV.jsx)(IV.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: vF
+            hoverInfo: fV
           })]
-        }), (0, iF.jsx)(tF.c, {
-          ariaLabel: jF,
-          options: pF,
-          value: HF,
-          onChange: oF
+        }), (0, kV.jsx)(SV.d, {
+          ariaLabel: XV,
+          options: PV,
+          value: tV,
+          onChange: pV
         })]
       })
     }
   },
-  6270: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => ZF,
-      h: () => yF
+  6438: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => wV,
+      f: () => nV
     });
-    var HF = pF(4687),
-      oF = pF(2443),
-      vF = pF(51),
-      WF = pF(1233),
-      tF = pF.n(WF),
-      KF = pF(1545),
-      zF = pF(4678),
-      CF = pF(1571),
-      qF = pF(6274),
-      gF = pF(6306),
-      iF = pF(691),
-      lF = pF(6322),
-      sF = pF(1429);
+    var tV = PV(4993),
+      pV = PV(2637),
+      fV = PV(70),
+      IV = PV(1250),
+      SV = PV.n(IV),
+      gV = PV(1593),
+      jV = PV(4986),
+      ZV = PV(1634),
+      cV = PV(6442),
+      bV = PV(6472),
+      kV = PV(701),
+      LV = PV(6489),
+      TV = PV(1452);
 
-    function ZF(FF) {
-      var jF;
+    function wV(VV) {
+      var XV;
       let {
-        setApplySettingsCallback: pF
-      } = FF;
-      const [, WF] = (0, vF.useReducer)((FF => FF + 1), 0), tF = (0, vF.useRef)(!1), KF = (0, vF.useRef)(null);
+        setApplySettingsCallback: PV
+      } = VV;
+      const [, IV] = (0, fV.useReducer)((VV => VV + 1), 0), SV = (0, fV.useRef)(!1), gV = (0, fV.useRef)(null);
 
-      function ZF(FF, jF) {
-        zF.d.setFromJson(FF, "player");
-        const HF = zF.d.saveTexturePack();
-        if (iF.G) {
-          const FF = zF.d.toJson();
-          HF.then((jF => {
-            jF && (0, lF.e)(FF)
+      function wV(VV, XV) {
+        jV.e.setFromJson(VV, "player");
+        const tV = jV.e.saveTexturePack();
+        if (kV.F) {
+          const VV = jV.e.toJson();
+          tV.then((XV => {
+            XV && (0, LV.b)(VV)
           }))
-        } else tF.current ||= jF, KF.current !== zF.d.getId() || zF.d.getId() === oF.r.CUSTOM && tF.current ? pF((() => qF.j)) : pF(null);
-        WF()
+        } else SV.current ||= XV, gV.current !== jV.e.getId() || jV.e.getId() === pV.o.CUSTOM && SV.current ? PV((() => cV.j)) : PV(null);
+        IV()
       }
-      async function JF(FF) {
-        if (zF.d.getId() !== FF.metaData.id) {
-          if (zF.d.getId() === oF.r.CUSTOM && zF.d.getFromFolderName()) {
-            const FF = CF.NotificationProvider.showPromptPopup({
+      async function eV(VV) {
+        if (jV.e.getId() !== VV.metaData.id) {
+          if (jV.e.getId() === pV.o.CUSTOM && jV.e.getFromFolderName()) {
+            const VV = ZV.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -585,29 +585,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await FF.getResult()) return
+            if (!0 !== await VV.getResult()) return
           }
-          ZF(FF, !1)
+          wV(VV, !1)
         }
-      }(0, vF.useEffect)((() => {
-        KF.current = zF.d.getId()
+      }(0, fV.useEffect)((() => {
+        gV.current = jV.e.getId()
       }), []);
-      const RF = HF.b,
-        DF = [RF, ...Object.values(oF.r).filter((FF => FF !== RF))];
-      return (0, sF.jsx)(sF.Fragment, {
-        children: (0, sF.jsxs)("div", {
+      const sV = tV.d,
+        YV = [sV, ...Object.values(pV.o).filter((VV => VV !== sV))];
+      return (0, TV.jsx)(TV.Fragment, {
+        children: (0, TV.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, sF.jsx)("div", {
+          children: [(0, TV.jsx)("div", {
             className: "TexturePackList",
-            children: DF.map((FF => (0, sF.jsx)(yF, {
-              id: FF,
-              isSelected: FF === zF.d.getId(),
-              setSelected: JF
-            }, FF)))
-          }), zF.d.getId() === oF.r.CUSTOM && (0, sF.jsx)(gF.c, {
-            folderName: null !== (jF = zF.d.getFromFolderName()) && void 0 !== jF ? jF : null,
-            onTexturePackUpdated: function(FF) {
-              ZF(FF, !0)
+            children: YV.map((VV => (0, TV.jsx)(nV, {
+              id: VV,
+              isSelected: VV === jV.e.getId(),
+              setSelected: eV
+            }, VV)))
+          }), jV.e.getId() === pV.o.CUSTOM && (0, TV.jsx)(bV.b, {
+            folderName: null !== (XV = jV.e.getFromFolderName()) && void 0 !== XV ? XV : null,
+            onTexturePackUpdated: function(VV) {
+              wV(VV, !0)
             },
             packOwner: "player"
           })]
@@ -615,192 +615,192 @@ export const modules = {
       })
     }
 
-    function yF(FF) {
+    function nV(VV) {
       let {
-        id: jF,
-        isSelected: pF,
-        setSelected: WF,
-        disabled: zF = !1
-      } = FF;
-      const [CF, qF] = (0, vF.useState)(!0), [gF, iF] = (0, vF.useState)(""), [lF, ZF] = (0, vF.useState)(""), [yF, JF] = (0, vF.useState)(""), RF = (0, vF.useRef)({});
-      return (0, vF.useEffect)((() => {
-        (0, HF.j)(jF).then((FF => {
-          var jF;
-          FF && (RF.current = FF, qF(!1), iF(RF.current.metaData.name), ZF(RF.current.metaData.author), JF(null !== (jF = RF.current.metaData.previewImage) && void 0 !== jF ? jF : ""))
-        })).catch((FF => {
-          console.warn(`Failed to fetch texture pack ${jF}`, FF)
+        id: XV,
+        isSelected: PV,
+        setSelected: IV,
+        disabled: jV = !1
+      } = VV;
+      const [ZV, cV] = (0, fV.useState)(!0), [bV, kV] = (0, fV.useState)(""), [LV, wV] = (0, fV.useState)(""), [nV, eV] = (0, fV.useState)(""), sV = (0, fV.useRef)({});
+      return (0, fV.useEffect)((() => {
+        (0, tV.l)(XV).then((VV => {
+          var XV;
+          VV && (sV.current = VV, cV(!1), kV(sV.current.metaData.name), wV(sV.current.metaData.author), eV(null !== (XV = sV.current.metaData.previewImage) && void 0 !== XV ? XV : ""))
+        })).catch((VV => {
+          console.warn(`Failed to fetch texture pack ${XV}`, VV)
         }))
-      }), [jF]), (0, sF.jsxs)("div", {
+      }), [XV]), (0, TV.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": zF || void 0,
-        className: tF()("TexturePack", {
-          Selected: pF,
-          Custom: jF === oF.r.CUSTOM,
-          Disabled: zF
+        "aria-disabled": jV || void 0,
+        className: SV()("TexturePack", {
+          Selected: PV,
+          Custom: XV === pV.o.CUSTOM,
+          Disabled: jV
         }),
         onClick: () => {
-          CF || zF || WF(RF.current)
+          ZV || jV || IV(sV.current)
         },
-        children: [(0, sF.jsx)("div", {
+        children: [(0, TV.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: yF ? `url(${yF})` : void 0
+            backgroundImage: nV ? `url(${nV})` : void 0
           }
-        }), CF && (0, sF.jsx)("div", {
+        }), ZV && (0, TV.jsx)("div", {
           className: "TexturePackName",
-          children: (0, sF.jsx)(KF.b, {})
-        }), !CF && gF && (0, sF.jsx)("div", {
+          children: (0, TV.jsx)(gV.d, {})
+        }), !ZV && bV && (0, TV.jsx)("div", {
           className: "TexturePackName",
-          children: gF
-        }), !CF && lF && (0, sF.jsx)("div", {
+          children: bV
+        }), !ZV && LV && (0, TV.jsx)("div", {
           className: "TexturePackAuthor",
-          children: lF
+          children: LV
         })]
       })
     }
   },
-  6312: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      e: () => WF,
-      g: () => vF
+  6476: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => SV,
+      f: () => IV,
+      i: () => fV
     });
-    var HF = pF(4103);
-    const oF = [FF => FF.strict ? "strict" : "nonStrict", FF => FF.program];
+    var tV = PV(4400);
+    const pV = [VV => VV.strict ? "strict" : "nonStrict", VV => VV.program];
 
-    function vF(FF, jF) {
-      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const HF = {};
-      for (const oF in pF) HF[oF] = `\0${oF}\0`;
-      return FF(jF, HF).replace(/\0(\w+)\0/g, ((FF, jF) => pF[jF]))
+    function fV(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const tV = {};
+      for (const pV in PV) tV[pV] = `\0${pV}\0`;
+      return VV(XV, tV).replace(/\0(\w+)\0/g, ((VV, XV) => PV[XV]))
     }
 
-    function WF(FF) {
-      return null === FF.file ? null : FF.line > 0 ? `${FF.file}:${FF.line}` : FF.file
+    function IV(VV) {
+      return null === VV.file ? null : VV.line > 0 ? `${VV.file}:${VV.line}` : VV.file
     }
 
-    function tF(FF) {
-      const jF = new Map(FF.map((FF => [KF(FF).join("."), FF])));
-      if (0 === jF.size) return [];
-      const pF = CF([...jF.values()]);
-      return 0 === pF[0].length ? [] : pF
+    function SV(VV) {
+      const XV = new Map(VV.map((VV => [gV(VV).join("."), VV])));
+      if (0 === XV.size) return [];
+      const PV = ZV([...XV.values()]);
+      return 0 === PV[0].length ? [] : PV
     }
 
-    function KF(FF) {
-      return oF.map((jF => jF(FF)))
+    function gV(VV) {
+      return pV.map((XV => XV(VV)))
     }
-    const zF = oF.map((FF => new Set(HF.e.map(FF)).size));
+    const jV = pV.map((VV => new Set(tV.d.map(VV)).size));
 
-    function CF(FF) {
-      const jF = oF.map((jF => new Set(FF.map(jF)))),
-        pF = jF.reduce(((FF, jF) => FF * jF.size), 1),
-        HF = jF.every(((FF, jF) => 1 === FF.size || FF.size === zF[jF]));
-      if (pF === FF.length && HF) return [oF.filter(((FF, pF) => 1 === jF[pF].size)).map((jF => jF(FF[0])))];
-      let vF = null;
-      for (let WF = 0; WF < oF.length; WF++) {
-        if (1 === jF[WF].size) continue;
-        const pF = qF(FF, oF[WF]).flatMap(CF);
-        (null === vF || pF.length < vF.length) && (vF = pF)
+    function ZV(VV) {
+      const XV = pV.map((XV => new Set(VV.map(XV)))),
+        PV = XV.reduce(((VV, XV) => VV * XV.size), 1),
+        tV = XV.every(((VV, XV) => 1 === VV.size || VV.size === jV[XV]));
+      if (PV === VV.length && tV) return [pV.filter(((VV, PV) => 1 === XV[PV].size)).map((XV => XV(VV[0])))];
+      let fV = null;
+      for (let IV = 0; IV < pV.length; IV++) {
+        if (1 === XV[IV].size) continue;
+        const PV = cV(VV, pV[IV]).flatMap(ZV);
+        (null === fV || PV.length < fV.length) && (fV = PV)
       }
-      return vF
+      return fV
     }
 
-    function qF(FF, jF) {
-      const pF = new Map;
-      for (const oF of FF) {
-        var HF;
-        const FF = jF(oF);
-        pF.set(FF, [...null !== (HF = pF.get(FF)) && void 0 !== HF ? HF : [], oF])
+    function cV(VV, XV) {
+      const PV = new Map;
+      for (const pV of VV) {
+        var tV;
+        const VV = XV(pV);
+        PV.set(VV, [...null !== (tV = PV.get(VV)) && void 0 !== tV ? tV : [], pV])
       }
-      return [...pF.values()]
+      return [...PV.values()]
     }
   },
-  6299: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => vF,
-      i: () => WF
+  6470: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV,
+      f: () => IV
     });
-    var HF = pF(51);
-    const oF = new WeakMap,
-      vF = FF => {
-        var jF;
-        const pF = FF.closest("[data-pad-slider]");
-        return pF && null !== (jF = oF.get(pF)) && void 0 !== jF ? jF : null
+    var tV = PV(70);
+    const pV = new WeakMap,
+      fV = VV => {
+        var XV;
+        const PV = VV.closest("[data-pad-slider]");
+        return PV && null !== (XV = pV.get(PV)) && void 0 !== XV ? XV : null
       },
-      WF = (FF, jF) => {
-        const pF = (0, HF.useRef)(jF);
-        pF.current = jF, (0, HF.useEffect)((() => {
-          if (FF.current) return ((FF, jF) => (oF.set(FF, jF), () => {
-            oF.get(FF) === jF && oF.delete(FF)
-          }))(FF.current, {
-            adjust: FF => {
-              pF.current.adjust(FF)
+      IV = (VV, XV) => {
+        const PV = (0, tV.useRef)(XV);
+        PV.current = XV, (0, tV.useEffect)((() => {
+          if (VV.current) return ((VV, XV) => (pV.set(VV, XV), () => {
+            pV.get(VV) === XV && pV.delete(VV)
+          }))(VV.current, {
+            adjust: VV => {
+              PV.current.adjust(VV)
             },
-            setFraction: FF => {
-              pF.current.setFraction(FF)
+            setFraction: VV => {
+              PV.current.setFraction(VV)
             },
             endDrag: () => {
-              pF.current.endDrag()
+              PV.current.endDrag()
             }
           })
-        }), [FF])
+        }), [VV])
       }
   },
-  6327: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      return WF(FF, jF)
+  6493: (VV, XV, PV) => {
+    function tV(VV, XV) {
+      return IV(VV, XV)
     }
 
-    function oF(FF, jF) {
-      return WF(vF(FF), vF(jF))
+    function pV(VV, XV) {
+      return IV(fV(VV), fV(XV))
     }
 
-    function vF(FF) {
-      var jF, pF, HF, oF, vF;
+    function fV(VV) {
+      var XV, PV, tV, pV, fV;
       return {
-        textureOverrides: null !== (jF = FF.textureOverrides) && void 0 !== jF ? jF : {},
-        modelOverrides: null !== (pF = FF.modelOverrides) && void 0 !== pF ? pF : {},
-        skyBoxes: null !== (HF = FF.skyBoxes) && void 0 !== HF ? HF : {},
-        customCss: null !== (oF = FF.customCss) && void 0 !== oF ? oF : {
+        textureOverrides: null !== (XV = VV.textureOverrides) && void 0 !== XV ? XV : {},
+        modelOverrides: null !== (PV = VV.modelOverrides) && void 0 !== PV ? PV : {},
+        skyBoxes: null !== (tV = VV.skyBoxes) && void 0 !== tV ? tV : {},
+        customCss: null !== (pV = VV.customCss) && void 0 !== pV ? pV : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (vF = FF.animations) && void 0 !== vF ? vF : {}
+        animations: null !== (fV = VV.animations) && void 0 !== fV ? fV : {}
       }
     }
 
-    function WF(FF, jF) {
-      if (FF === jF) return !0;
-      if ("object" !== typeof FF || "object" !== typeof jF || null === FF || null === jF || Array.isArray(FF) !== Array.isArray(jF)) return !1;
-      const pF = FF,
-        HF = jF,
-        oF = Object.keys(pF);
-      return oF.length === Object.keys(HF).length && oF.every((FF => Object.prototype.hasOwnProperty.call(HF, FF) && WF(pF[FF], HF[FF])))
+    function IV(VV, XV) {
+      if (VV === XV) return !0;
+      if ("object" !== typeof VV || "object" !== typeof XV || null === VV || null === XV || Array.isArray(VV) !== Array.isArray(XV)) return !1;
+      const PV = VV,
+        tV = XV,
+        pV = Object.keys(PV);
+      return pV.length === Object.keys(tV).length && pV.every((VV => Object.prototype.hasOwnProperty.call(tV, VV) && IV(PV[VV], tV[VV])))
     }
-    pF.d(jF, {
-      b: () => oF,
-      d: () => HF
+    PV.d(XV, {
+      b: () => pV,
+      c: () => tV
     })
   },
-  6322: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF,
-      f: () => tF
+  6489: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV,
+      d: () => SV
     });
-    var HF = pF(2443),
-      oF = pF(6327);
-    let vF = null;
+    var tV = PV(2637),
+      pV = PV(6493);
+    let fV = null;
 
-    function WF(FF) {
-      vF = {
-        pack: FF.metaData.id === HF.e ? null : FF
+    function IV(VV) {
+      fV = {
+        pack: VV.metaData.id === tV.b ? null : VV
       }
     }
 
-    function tF(FF) {
-      return !(null === vF || !(0, oF.d)(vF.pack, FF)) && (vF = null, !0)
+    function SV(VV) {
+      return !(null === fV || !(0, pV.c)(fV.pack, VV)) && (fV = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

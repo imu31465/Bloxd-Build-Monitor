@@ -1,504 +1,563 @@
 export const id = 156;
-export const ids = [156, 157, 163];
+export const ids = [156];
 export const modules = {
-  35801: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      compilePagePack: () => CF,
-      prefetchCompiler: () => KF,
-      reconcileHint: () => zF
+  38746: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => mV,
+      f: () => tX,
+      g: () => yV,
+      i: () => XX,
+      k: () => xV,
+      m: () => HV
     });
-    var HF = pF(7960),
-      oF = pF(7993),
-      vF = pF(4129),
-      WF = pF(7989),
-      tF = pF(35804);
+    var tV = PV(2732),
+      pV = PV(2750),
+      fV = PV(8108),
+      IV = PV(6085),
+      SV = PV(2745),
+      gV = PV(2741);
+    const jV = "bloxd-wasmDownloaded",
+      ZV = 12;
 
-    function KF() {
-      (0, HF.loadPageShaderPackCompiler)()
-    }
-    async function zF() {
-      const FF = await (0, HF.loadPageShaderPackCompiler)();
-      await (FF ? (0, oF.reconcileStoredShaderPackHint)(FF) : (0, oF.forgetShaderPackActiveHint)())
-    }
-    async function CF(FF) {
-      const jF = await (0, HF.loadPageShaderPackCompiler)();
-      if (!jF) return {
-        status: "none"
-      };
-      const pF = await (0, WF.c)(await (0, tF.withCurrentPreset)(FF, jF), jF),
-        KF = (0, oF.storedPackOutcome)(pF, jF);
-      if ("none" === KF.kind) return {
-        status: "none"
-      };
-      const zF = jF.YV((0, oF.storedShaderPackFiles)(pF), (0, vF.shaderPackTextures)());
-      if ("blocked" === KF.kind) return {
-        status: "blocked",
-        messageKey: KF.messageKey,
-        variants: 0 === zF.errors.length ? zF.variants : null
-      };
-      if (zF.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", zF.errors), {
-        status: "none"
-      };
-      const {
-        name: CF,
-        keepCircleShadows: qF
-      } = pF.manifest, gF = (0, tF.isShaderPackPreset)(pF.preset) ? pF.preset : void 0;
-      return {
-        status: "active",
-        pack: {
-          name: CF,
-          variants: zF.variants,
-          keepCircleShadows: !0 === qF,
-          ...gF && {
-            preset: gF
-          }
-        }
-      }
-    }
-  },
-  35804: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      SHADER_PACK_PRESETS: () => vF,
-      isShaderPackPreset: () => WF,
-      loadShaderPackPreset: () => tF,
-      toStoredPreset: () => KF,
-      withCurrentPreset: () => zF
-    });
-    var HF = pF(7956),
-      oF = pF(7993);
-    const vF = ["low", "high", "ultra"];
-
-    function WF(FF) {
-      return vF.includes(FF)
-    }
-    async function tF(FF) {
-      const {
-        PRESET_SOURCES: jF
-      } = await pF.e(227).then((() => pF(35812)));
-      return (0, HF.e)(jF[FF])
+    function cV(VV) {
+      return VV.pathname.slice(VV.pathname.lastIndexOf("/") + 1)
     }
 
-    function KF(FF, jF, pF) {
-      return {
-        ...(0, oF.toStoredShaderPack)(FF, jF),
-        preset: pF
-      }
-    }
-    async function zF(FF, jF) {
-      if (!WF(FF.preset)) return FF;
-      let pF;
+    function bV() {
       try {
-        pF = KF(await tF(FF.preset), null, FF.preset)
-      } catch (HF) {
-        return console.error(`Failed to load shader pack preset ${FF.preset}`, HF), FF
-      }
-      return function(FF, jF) {
-        const pF = Object.keys(FF.files);
-        return JSON.stringify(FF.manifest) === JSON.stringify(jF.manifest) && pF.length === Object.keys(jF.files).length && pF.every((pF => Object.hasOwn(jF.files, pF) && FF.files[pF] === jF.files[pF]))
-      }(FF, pF) ? FF : await (0, oF.replaceShaderPack)(FF, pF, jF) ? pF : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), FF)
-    }
-  },
-  7956: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF,
-      e: () => CF
-    });
-    var HF = pF(4112),
-      oF = pF(4103),
-      vF = pF(4696);
-    const WF = 33554432,
-      tF = 1024,
-      KF = 65536;
-    async function zF(FF) {
-      const jF = (0, vF.j)(FF);
-      if (jF) {
-        if (jF.size > WF) throw new vF.c("shaderPack:loadZipTooBig", {
-          megabytes: String(WF / 1048576)
-        });
-        return async function(FF) {
-          return qF((0, vF.g)(FF, tF).map((jF => ({
-            path: jF.path,
-            read: pF => (0, vF.i)(FF, jF, pF)
-          }))))
-        }(new Uint8Array(await jF.arrayBuffer()))
-      }
-      return qF(FF.map((FF => ({
-        path: (0, vF.h)(FF),
-        read: jF => async function(FF, jF) {
-          return FF.size > jF ? null : new Uint8Array(await FF.arrayBuffer())
-        }(FF, jF)
-      }))))
-    }
-    async function CF(FF) {
-      return qF(Object.keys(FF).map((jF => {
-        const pF = (new TextEncoder).encode(FF[jF]);
-        return {
-          path: jF,
-          read: async FF => pF.byteLength > FF ? null : pF
-        }
-      })))
-    }
-    async function qF(FF) {
-      const jF = function(FF) {
-          const jF = FF.length > 0 ? FF[0].path.indexOf("/") : -1;
-          if (-1 === jF) return FF;
-          const pF = FF[0].path.slice(0, jF + 1);
-          if (!FF.every((FF => FF.path.startsWith(pF)))) return FF;
-          return FF.map((FF => ({
-            ...FF,
-            path: FF.path.slice(pF.length)
-          })))
-        }(FF.filter((FF => !(0, vF.d)(FF.path)))),
-        pF = jF.filter((FF => "pack.json" === FF.path.toLowerCase()));
-      if (0 === pF.length) throw new vF.c("shaderPack:loadNoManifest");
-      if (pF.length > 1) throw new vF.c("shaderPack:loadDuplicateManifest");
-      const WF = pF[0],
-        tF = await WF.read(KF);
-      if (null === tF) throw new vF.c("shaderPack:loadManifestTooBig", {
-        kilobytes: String(KF / 1024)
-      });
-      const zF = function(FF) {
-          let jF;
-          try {
-            jF = JSON.parse(FF)
-          } catch (zF) {
-            throw new vF.c("shaderPack:loadManifestNotJson", {
-              error: zF.message
-            }, {
-              cause: zF
-            })
-          }
-          if ("object" !== typeof jF || null === jF || Array.isArray(jF)) throw new vF.c("shaderPack:loadManifestNotObject");
-          const {
-            apiVersion: pF,
-            name: HF,
-            author: WF,
-            description: tF,
-            keepCircleShadows: KF
-          } = jF;
-          if (void 0 === pF) throw new vF.c("shaderPack:loadNoApiVersion", {
-            version: String(oF.b)
-          });
-          if (!(0, oF.g)(pF)) throw new vF.c("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(pF),
-            version: String(oF.b)
-          });
-          if ("string" !== typeof HF || "" === HF.trim()) throw new vF.c("shaderPack:loadNoName");
-          if (void 0 !== WF && null !== WF && "string" !== typeof WF) throw new vF.c("shaderPack:loadAuthorNotString");
-          if (void 0 !== tF && null !== tF && "string" !== typeof tF) throw new vF.c("shaderPack:loadDescriptionNotString");
-          if (void 0 !== KF && "boolean" !== typeof KF) throw new vF.c("shaderPack:loadKeepCircleShadowsNotBoolean");
-          return {
-            apiVersion: pF,
-            name: HF,
-            author: "string" === typeof WF ? WF : null,
-            description: "string" === typeof tF && "" !== tF.trim() ? tF : null,
-            keepCircleShadows: !0 === KF
-          }
-        }(gF(tF, WF.path)),
-        CF = jF.filter((FF => FF.path.toLowerCase().endsWith(".wgsl"))).sort(((FF, jF) => (0, HF.n)(FF.path, jF.path)));
-      if (0 === CF.length) throw new vF.c("shaderPack:loadNoWgsl");
-      if (CF.length > HF.c) throw new vF.c("shaderPack:loadTooManyWgsl", {
-        count: String(HF.c)
-      });
-      const qF = CF.find(((FF, jF) => jF > 0 && FF.path === CF[jF - 1].path));
-      if (qF) throw new vF.c("shaderPack:loadDuplicatePath", {
-        path: qF.path
-      });
-      const iF = [];
-      let lF = HF.e;
-      for (const oF of CF) {
-        const FF = await oF.read(lF);
-        if (null === FF) throw new vF.c("shaderPack:loadSourceTooBig", {
-          kilobytes: String(HF.e / 1024)
-        });
-        lF -= FF.byteLength, iF.push({
-          path: oF.path,
-          source: gF(FF, oF.path)
-        })
-      }
-      return {
-        manifest: zF,
-        files: iF
+        if ("undefined" === typeof localStorage) return null;
+        const VV = JSON.parse(localStorage.getItem(jV) ?? "[]");
+        return Array.isArray(VV) ? VV.filter((VV => "string" === typeof VV)) : []
+      } catch (VV) {
+        return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none", VV), null
       }
     }
-
-    function gF(FF, jF) {
-      try {
-        return new TextDecoder("utf-8", {
-          fatal: !0
-        }).decode(FF)
-      } catch (pF) {
-        throw new vF.c("shaderPack:loadNotUtf8", {
-          path: jF
-        }, {
-          cause: pF
-        })
-      }
-    }
-  },
-  7993: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      forgetOwnShaderPack: () => hF,
-      forgetShaderPackActiveHint: () => VF,
-      isOtherApiVersion: () => LF,
-      isShaderPackActive: () => mF,
-      isShaderPackChangePending: () => TF,
-      loadOwnShaderPack: () => DF,
-      markShaderPackChangePending: () => MF,
-      pageShaderPackValidationVersion: () => xF,
-      reconcileStoredShaderPackHint: () => aF,
-      removeShaderPack: () => QF,
-      replaceShaderPack: () => OF,
-      restoreOwnShaderPack: () => RF,
-      saveShaderPack: () => yF,
-      saveShaderPackIfNone: () => bF,
-      shaderPackNeedsCheck: () => fF,
-      storedPackOutcome: () => IF,
-      storedShaderPackFiles: () => lF,
-      switchShaderPack: () => JF,
-      toStoredShaderPack: () => iF
-    });
-    var HF = pF(4112),
-      oF = pF(4103),
-      vF = pF(29),
-      WF = pF(813),
-      tF = pF(4123),
-      KF = pF(4129),
-      zF = pF(807);
-    const CF = "shaderPackChangePending",
-      qF = "shaderPackOwn";
-    let gF = null;
-
-    function iF(FF, jF, pF) {
-      return {
-        manifest: FF.manifest,
-        files: (0, HF.u)(FF.files),
-        validation: jF,
-        ...pF && {
-          listing: pF
-        }
-      }
-    }
-
-    function lF(FF) {
-      return Object.keys(FF.files).map((jF => ({
-        path: jF,
-        source: FF.files[jF]
-      })))
-    }
-    let sF = Promise.resolve();
-
-    function ZF(FF) {
-      const jF = sF.then(FF);
-      return sF = jF.catch((() => {})), jF
-    }
-
-    function yF(FF, jF) {
-      return ZF((async () => {
-        const pF = await YF(FF, jF);
-        return pF && (0, zF.p)(), pF && void 0 === FF.preset && await vF.f.removeItem(qF), pF
-      }))
-    }
-
-    function JF(FF, jF) {
-      return ZF((async () => {
-        const pF = await (0, tF.f)(!0);
-        if (null !== pF && void 0 === pF.preset && !await vF.f.setItem(qF, pF)) return !1;
-        if (null === FF) return await XF(), !0;
-        const HF = await YF(FF, jF);
-        return HF && (0, zF.p)(), HF
-      }))
-    }
-
-    function RF(FF) {
-      return ZF((async () => {
-        var jF;
-        const pF = null !== (jF = await vF.f.getItem(qF)) && void 0 !== jF ? jF : null;
-        return null !== pF && await YF(pF, FF) ? (await vF.f.removeItem(qF), (0, zF.p)(), pF) : null
-      }))
-    }
-    async function DF() {
-      var FF;
-      return null !== (FF = await vF.f.getItem(qF)) && void 0 !== FF ? FF : null
-    }
-
-    function hF() {
-      return ZF((async () => {
-        await vF.f.removeItem(qF)
-      }))
-    }
-
-    function bF(FF, jF) {
-      return ZF((async () => null === await (0, tF.f)(!0) && YF(FF, jF)))
-    }
-
-    function OF(FF, jF, pF) {
-      return ZF((async () => JSON.stringify(await (0, tF.f)()) === JSON.stringify(FF) && (null === jF ? (await XF(), !0) : YF(jF, pF))))
-    }
-    async function YF(FF, jF) {
-      const pF = await vF.f.setItem(tF.c, FF);
-      return pF && EF(FF, jF), pF
-    }
-    async function XF() {
-      await vF.f.removeItem(tF.c), vF.j.removeItem(WF.d)
-    }
-
-    function QF() {
-      return ZF(XF)
-    }
-
-    function mF(FF, jF) {
-      return "active" === IF(FF, jF).kind
-    }
-
-    function IF(FF, jF) {
-      var pF;
-      if (null === FF) return {
-        kind: "none",
-        reason: "nothingStored"
-      };
-      if (LF(FF)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (pF = FF.validation) || void 0 === pF ? void 0 : pF.ok) && !FF.validation.fromRecheck) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === jF) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const HF = fF(FF, jF);
-      return !HF && FF.validation.ok ? {
-        kind: "active"
-      } : void 0 !== FF.preset ? {
-        kind: "none",
-        reason: "presetOff"
-      } : {
-        kind: "blocked",
-        messageKey: HF ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
-      }
-    }
-
-    function MF() {
-      vF.l.setItem(CF, performance.timeOrigin)
-    }
-
-    function TF() {
-      return vF.l.getItem(CF) === performance.timeOrigin
-    }
-
-    function LF(FF) {
-      return !(0, oF.g)(FF.manifest.apiVersion)
-    }
-
-    function xF(FF) {
-      return gF ??= FF.XV((0, KF.shaderPackTextures)()), gF
-    }
-
-    function fF(FF, jF) {
-      var pF;
-      return (null === (pF = FF.validation) || void 0 === pF ? void 0 : pF.headerVersion) !== xF(jF)
-    }
-
-    function aF(FF) {
-      return ZF((async () => {
-        EF(await (0, tF.f)(!0), FF)
-      }))
-    }
-
-    function VF() {
-      return ZF((async () => {
-        vF.j.removeItem(WF.d)
-      }))
-    }
-
-    function EF(FF, jF) {
-      mF(FF, jF) ? vF.j.setItem(WF.d, !0) : vF.j.removeItem(WF.d)
-    }
-  },
-  7989: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => KF,
-      f: () => tF
-    });
-    var HF = pF(7993),
-      oF = pF(4129),
-      vF = pF(107);
-    const WF = 100;
-    async function tF(FF, jF) {
-      var pF;
-      let HF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (pF = navigator.gpu) && void 0 !== pF ? pF : null;
-      const WF = FF.YV(jF, (0, oF.shaderPackTextures)());
-      if (WF.errors.length > 0) return zF(FF, WF.errors, WF.offInStrict);
-      const tF = await async function(FF) {
-        if (!FF) return null;
+    const kV = Reflect.apply,
+      LV = "undefined" === typeof Worker ? void 0 : Worker,
+      TV = LV?.prototype.postMessage,
+      wV = LV?.prototype.terminate,
+      nV = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      eV = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      sV = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      YV = function() {
         try {
-          const jF = await (0, vF.D)(FF);
-          return jF ? await jF.requestDevice() : null
-        } catch (jF) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", jF), null
+          return (0, IV.n)(LV, "Worker", !0) && (0, IV.n)(TV, "postMessage") && (0, IV.n)(wV, "terminate") && (0, IV.n)(sV, "buffer") && void 0 !== nV && void 0 !== eV
+        } catch {
+          return !1
         }
-      }(HF);
-      if (!tF) return null;
-      let KF = !1;
-      tF.lost.then((() => {
-        KF = !0
-      }));
-      try {
-        const jF = await Promise.all(WF.validationModules.map((jF => async function(FF, jF, pF) {
-          jF.pushErrorScope("validation");
-          const HF = jF.createShaderModule({
-              code: pF.code
-            }),
-            oF = jF.popErrorScope(),
-            {
-              messages: vF
-            } = await HF.getCompilationInfo(),
-            WF = vF.filter((FF => "error" === FF.type)).map((jF => FF.mapValidationMessage(pF, jF))),
-            tF = await oF;
-          tF && 0 === WF.length && WF.push({
-            file: null,
-            line: 0,
-            message: tF.message,
-            variants: [pF.key]
-          });
-          return WF
-        }(FF, tF, jF))));
-        return KF ? null : zF(FF, FF.mV(jF.flat()), WF.offInStrict)
-      } catch (CF) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", CF), null
-      } finally {
-        tF.destroy()
+      }();
+    let UV = !1;
+
+    function CV() {
+      return YV && !UV
+    }
+    class lV {
+      worker = null;
+      failed = !1;
+      constructor() {
+        if (CV()) try {
+          this.worker = OV(), kV(nV, this.worker, ["error", () => {
+            this.failed = !0
+          }])
+        } catch {
+          this.stop()
+        }
+      }
+      take() {
+        const VV = this.worker;
+        if (this.worker = null, null !== VV && this.failed) throw kV(wV, VV, []), new Error("it did not run");
+        return VV
+      }
+      stop() {
+        const VV = this.worker;
+        this.worker = null, null !== VV && kV(wV, VV, [])
       }
     }
-    async function KF(FF, jF) {
-      var pF;
-      if (!(0, HF.shaderPackNeedsCheck)(FF, jF) || (0, HF.isOtherApiVersion)(FF)) return FF;
-      const oF = await tF(jF, (0, HF.storedShaderPackFiles)(FF));
-      if (!oF) return FF;
-      const vF = !1 === (null === (pF = FF.validation) || void 0 === pF ? void 0 : pF.ok) && !FF.validation.fromRecheck,
-        WF = {
-          ...FF,
-          validation: vF ? oF : {
-            ...oF,
-            fromRecheck: !0
-          }
-        };
-      return await (0, HF.replaceShaderPack)(FF, WF, jF) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), WF
+    class EV {
+      decoded;
+      worker;
+      reject;
+      constructor(VV, XV, PV, tV, fV) {
+        try {
+          this.worker = fV?.take() ?? OV()
+        } catch (jV) {
+          throw UV = !0, new Error(`The zstd decoder's worker did not start: ${(0,SV.f)(jV)}`)
+        }
+        const IV = this.worker;
+        this.decoded = (0, pV.d)(((XV, pV) => {
+          this.reject = pV;
+          const fV = (VV, XV) => {
+            kV(nV, IV, [VV, XV])
+          };
+          fV("message", (VV => {
+            tV();
+            try {
+              const tV = kV(eV, VV, []);
+              if (!0 === tV) XV();
+              else {
+                if ("string" === typeof tV) throw tV.startsWith(SV.d) && (UV = !0), new Error(tV);
+                PV(tV, kV(gV.p, tV, []))
+              }
+            } catch (jV) {
+              pV(jV)
+            }
+          })), fV("error", (() => {
+            UV = !0, pV(new Error("The zstd decoder's worker did not run"))
+          })), fV("messageerror", (() => {
+            pV(new Error(`${VV}'s decoder sent a piece that could not be read`))
+          }))
+        })), (0, gV.P)(this.decoded), kV(TV, IV, [
+          [VV, XV]
+        ])
+      }
+      push(VV) {
+        kV(TV, this.worker, [VV, [kV(sV, VV, [])]])
+      }
+      end() {
+        kV(TV, this.worker, [null])
+      }
+      markWorkerFailed() {
+        UV = !0
+      }
+      fail(VV) {
+        this.reject(VV), this.terminate()
+      }
+      terminate() {
+        kV(wV, this.worker, [])
+      }
     }
 
-    function zF(FF, jF, pF) {
-      return {
-        headerVersion: (0, HF.pageShaderPackValidationVersion)(FF),
-        ok: 0 === jF.length,
-        errors: jF.slice(0, WF),
-        moreErrors: Math.max(0, jF.length - WF),
-        offInStrict: pF
+    function OV() {
+      if (globalThis.Worker !== LV) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(PV.p + PV.u(84), PV.b), {
+        name: "wasmZstdDecoder",
+        type: "module"
+      })
+    }
+    const FV = Reflect.apply,
+      KV = ArrayBuffer,
+      rV = "undefined" === typeof Response ? void 0 : Response,
+      WV = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      dV = function() {
+        let VV;
+        void 0 !== WV && new WV({
+          __proto__: null,
+          start(XV) {
+            const {
+              enqueue: PV,
+              close: tV,
+              error: pV
+            } = Object.getPrototypeOf(XV);
+            VV = {
+              enqueue: PV,
+              close: tV,
+              error: pV
+            }
+          }
+        }, {
+          __proto__: null
+        });
+        return VV
+      }(),
+      aV = function() {
+        try {
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== dV && (0, IV.n)(rV, "Response", !0) && (0, IV.n)(WV, "ReadableStream", !0) && (0, IV.n)(dV.enqueue, "enqueue") && (0, IV.n)(dV.close, "close") && (0, IV.n)(dV.error, "error") && (0, IV.n)(gV.U, "body") && (0, IV.n)(gV.E, "getReader") && (0, IV.n)(gV.Q, "read")
+        } catch {
+          return !1
+        }
+      }();
+    async function iV(VV, XV, PV, tV, fV, IV, jV) {
+      const ZV = new KV(XV),
+        {
+          controller: cV,
+          compiled: bV
+        } = function(VV) {
+          try {
+            let VV;
+            const XV = new WV({
+                __proto__: null,
+                start(XV) {
+                  VV = XV
+                }
+              }, {
+                __proto__: null
+              }),
+              PV = new rV(XV, {
+                __proto__: null,
+                headers: {
+                  __proto__: null,
+                  "Content-Type": "application/wasm"
+                }
+              });
+            return {
+              controller: VV,
+              compiled: (0, gV.P)((0, gV.s)((0, gV.$)(PV)))
+            }
+          } catch (XV) {
+            throw new Error(`${VV} could not be streamed into a compile: ${(0,SV.f)(XV)}`)
+          }
+        }(VV),
+        {
+          enqueue: kV,
+          close: LV,
+          error: TV
+        } = dV,
+        wV = VV => {
+          try {
+            FV(TV, cV, [VV])
+          } catch {}
+        };
+      let nV = 0;
+      const eV = (PV, tV) => {
+        if (nV + tV > XV) throw new Error(`${VV} decoded past its module's ${XV} bytes`);
+        FV(gV.V, new gV.h(ZV), [new gV.h(PV), nV]);
+        try {
+          FV(kV, cV, [new gV.h(ZV, nV, tV)])
+        } catch {}
+        nV += tV
+      };
+      let sV, YV;
+      try {
+        sV = new EV(VV, XV, eV, tV, jV)
+      } catch (OV) {
+        throw wV(OV), OV
       }
+      const UV = VV => {
+        sV.fail(VV), void 0 !== YV && zV(YV)
+      };
+      let CV = !1;
+      PV.addEventListener("abort", (() => {
+        CV && sV.markWorkerFailed(), UV(new Error(`${VV} stalled`))
+      }), {
+        once: !0
+      }), (0, pV.m)(bV, (() => {}), UV);
+      try {
+        let IV;
+        try {
+          IV = await fetch(VV, {
+            signal: PV
+          })
+        } catch (OV) {
+          throw new Error(`Fetching ${VV} failed: ${(0,SV.f)(OV)}`)
+        }
+        const {
+          ok: jV,
+          status: ZV,
+          body: cV
+        } = function(VV, XV) {
+          try {
+            const {
+              ok: VV,
+              status: PV
+            } = XV;
+            return {
+              ok: VV,
+              status: PV,
+              body: FV(gV.U, XV, [])
+            }
+          } catch {
+            throw new Error(`${VV} came in a response a page script made`)
+          }
+        }(VV, IV);
+        if (!jV) throw new Error(`Fetching ${VV} failed: HTTP ${ZV}`);
+        tV();
+        const bV = FV(gV.E, cV, []);
+        YV = bV;
+        const kV = () => {
+          zV(bV)
+        };
+        for ((0, pV.m)(sV.decoded, kV, kV);;) {
+          let XV;
+          try {
+            XV = await FV(gV.Q, bV, [])
+          } catch (OV) {
+            throw new Error(`Downloading ${VV} failed: ${(0,SV.f)(OV)}`)
+          }
+          if (XV.done) break;
+          tV(), sV.push(XV.value)
+        }
+        if (CV = !0, sV.end(), await sV.decoded, fV(), nV !== XV) throw new Error(`${VV} ended before its module did`)
+      } catch (OV) {
+        throw wV(OV), UV(OV), OV
+      }
+      sV.terminate();
+      try {
+        FV(LV, cV, [])
+      } catch {}
+      const lV = await bV;
+      return void 0 !== IV && await (0, gV.q)(VV, new gV.h(ZV), {
+        sha256: IV.sha256,
+        onMismatch: () => {}
+      }), lV
+    }
+
+    function zV(VV) {
+      try {
+        (0, gV.P)(VV.cancel())
+      } catch {}
+    }
+    const uV = ".zst.bin",
+      vV = 1e3;
+    let DV = null;
+
+    function BV(VV) {
+      return DV ??= function() {
+        const VV = new Map,
+          XV = "bloxd_wasm_webgpu:5572922,bloxd_wasm_webgl:5939310,bloxd_wasm_webgl1:5168484,bloxd_wasm_workers:218803,bloxd_wasm_models:478531,bloxd_wasm_client:3906815";
+        for (const PV of XV?.split(",") ?? []) {
+          const [XV = "", tV] = PV.split(":"), pV = Number(tV);
+          Number.isInteger(pV) && pV > 0 && VV.set(XV, pV)
+        }
+        return VV
+      }(), DV.get(VV)
+    }
+    async function QV(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const tV = BV(VV.name);
+      if (void 0 === tV) return oV(await hV(VV, XV, PV), "cold-wasm");
+      const fV = aV ? new lV : null;
+      let IV;
+      try {
+        if (jV = VV.url(), bV()?.includes(cV(jV)) && await async function(VV) {
+            const XV = new AbortController;
+            let PV;
+            const tV = (0, pV.d)((VV => {
+              PV = setTimeout((() => {
+                XV.abort(), VV(null)
+              }), vV)
+            }));
+            try {
+              const PV = fetch(VV.href, {
+                  cache: "only-if-cached",
+                  mode: "same-origin",
+                  signal: XV.signal
+                }),
+                fV = await (0, pV.l)([PV, tV]);
+              return !!fV?.ok && ((0, gV.P)(fV.body.cancel()), !0)
+            } catch {
+              return !1
+            } finally {
+              clearTimeout(PV)
+            }
+          }(VV.url())) return fV?.stop(), await async function(VV, XV, PV, tV) {
+          let pV = !1;
+          const fV = PV && {
+            sha256: PV.sha256,
+            onMismatch: () => {
+              pV = !0
+            }
+          };
+          try {
+            return oV(await hV(VV, fV, tV), "warm")
+          } catch (IV) {
+            const tV = await qV(VV, XV, PV, null);
+            if (null === tV) throw pV && PV.onMismatch(), IV;
+            return console.warn(`${VV.url().href} from the HTTP cache failed: ${(0,SV.f)(IV)}: loaded its copy instead`), oV(tV, pV ? "warm-refused" : "warm-broken")
+          }
+        }(VV, tV, XV, PV);
+        IV = await qV(VV, tV, XV, fV)
+      } finally {
+        fV?.stop()
+      }
+      var jV;
+      return null !== IV ? oV(IV, "cold-worker") : oV(await hV(VV, XV, PV), "cold-wasm")
+    }
+
+    function oV(VV, XV) {
+      return {
+        __proto__: null,
+        module: VV,
+        path: XV
+      }
+    }
+
+    function hV(VV, XV, PV) {
+      return void 0 === BV(VV.name) ? (0, gV.y)(VV.url(), XV, PV) : (0, gV.y)(VV.url(), XV, {
+        ...PV,
+        hideThen: !0,
+        onDownloaded: () => {
+          ! function(VV) {
+            const XV = bV();
+            if (null === XV) return;
+            const PV = cV(VV),
+              tV = XV.filter((VV => VV !== PV));
+            tV.push(PV);
+            try {
+              localStorage.setItem(jV, JSON.stringify(tV.slice(-ZV)))
+            } catch (pV) {
+              console.warn(`Bloxd wasm: ${PV} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`, pV)
+            }
+          }(VV.url()), PV.onDownloaded?.()
+        }
+      })
+    }
+    async function qV(VV, XV, PV, tV) {
+      if (!aV || !CV()) return null;
+      const pV = VV.url(),
+        fV = `${pV.href}${uV}`;
+      try {
+        return await (0, gV.Y)(fV, ((VV, pV, IV) => iV(fV, XV, VV, pV, IV, PV, tV)))
+      } catch (IV) {
+        return console.warn(`${(0,SV.f)(IV)}: loading ${pV.href} instead`), null
+      }
+    }
+    let GV = null,
+      JV = !1;
+    const NV = new Map,
+      RV = new Map;
+    let MV = null;
+
+    function AV(VV) {
+      const XV = XV => VV.filter((VV => NV.get(VV)?.state === XV)).length,
+        PV = XV("compiled");
+      return PV > 0 && PV === VV.length ? "compiled" : PV + XV("compiling") > 0 ? "compiling" : "none"
+    }
+
+    function yV() {
+      return MV ?? AV([...NV.keys()])
+    }
+
+    function xV(VV, XV, PV) {
+      return null === GV ? GV = VX(VV, XV, PV?.memoryMaximumBytes) : VV !== GV.build ? console.warn(`Bloxd wasm: ${VV.name} was asked for after ${GV.build.name} started loading, which this thread keeps`) : XV.name !== GV.workers.name && console.warn(`Bloxd wasm: ${XV.name} was asked for workers after ${GV.workers.name}, which this thread keeps`), PV?.reloadFailedDownload && !JV && (0, tV._)() && (JV = !0, GV = VX(GV.build, GV.workers, GV.memoryMaximumBytes)), GV.loaded
+    }
+
+    function HV(VV) {
+      return null === GV ? (0, pV.d)((VV => {
+        VV(!1)
+      })) : ((0, tV.Z)() && (GV = VX(GV.build, GV.workers, VV ?? GV.memoryMaximumBytes)), GV.loaded)
+    }
+
+    function mV(VV, XV) {
+      if (null !== GV) return (0, pV.c)([]);
+      const PV = VV.filter((VV => !NV.has(VV.name))).map((VV => {
+        const PV = new AbortController,
+          tV = {
+            compiled: hV(VV, (0, fV.c)(VV.name), {
+              priority: XV,
+              iV: PV.signal,
+              onDownloaded: () => {
+                tV.downloaded = !0
+              },
+              retries: {
+                onRetry: () => {
+                  tV.downloaded = !1, null !== GV && PV.abort()
+                }
+              }
+            }),
+            cancel: PV,
+            downloaded: !1,
+            state: "compiling"
+          };
+        return NV.set(VV.name, tV), (0, pV.d)((XV => {
+          (0, pV.m)(tV.compiled, (() => {
+            tV.downloaded = !0, tV.state = "compiled", XV()
+          }), (pV => {
+            tV.state = "failed", PV.signal.aborted || console.warn(`Bloxd wasm: ${VV.name}'s compile ahead of the load failed: the load compiles it afresh`, pV), XV()
+          }))
+        }))
+      }));
+      return (0, pV.c)(PV)
+    }
+
+    function VX(VV, XV, PV) {
+      MV ??= AV(XV.name === VV.name ? [VV.name] : [VV.name, XV.name]);
+      const fV = (0, tV.H)((async () => {
+        (0, IV.J)(), RV.clear();
+        const PV = PX(VV),
+          tV = XV.name === VV.name ? PV : PX(XV);
+        for (const {
+            cancel: VV
+          }
+          of NV.values()) VV.abort();
+        NV.clear(), await (0, pV.c)([PV, tV]);
+        const fV = await PV,
+          SV = await tV;
+        return (0, IV.J)(), {
+          module: fV,
+          workerModule: SV
+        }
+      }), VV, PV);
+      return {
+        build: VV,
+        workers: XV,
+        memoryMaximumBytes: PV,
+        loaded: fV
+      }
+    }
+
+    function XX(VV) {
+      return RV.get(VV)
+    }
+
+    function PX(VV) {
+      const XV = performance.now(),
+        PV = NV.get(VV.name);
+      NV.delete(VV.name);
+      const tV = !0 === PV?.downloaded ? PV : void 0;
+      return void 0 !== PV && void 0 === tV && PV.cancel.abort(), (0, pV.d)(((PV, fV) => {
+        const IV = (tV, pV) => {
+            RV.set(VV.name, {
+              path: pV,
+              ms: performance.now() - XV
+            }), PV(tV)
+          },
+          SV = () => {
+            (0, pV.m)(pX(VV), (VV => {
+              let {
+                module: XV,
+                path: PV
+              } = VV;
+              IV(XV, PV)
+            }), fV)
+          };
+        void 0 === tV ? SV() : (0, pV.m)(tV.compiled, (VV => {
+          IV(VV, "ahead")
+        }), SV)
+      }))
+    }
+    async function tX(VV, XV) {
+      const {
+        module: PV
+      } = await pX(VV, {
+        retries: XV
+      });
+      return PV
+    }
+    async function pX(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return await QV(VV, (0, fV.c)(VV.name), XV)
+    }
+  },
+  8108: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV
+    });
+    var tV = PV(2741);
+    const pV = {
+      bloxd_wasm: () => "b6fb4d60eb768c74a4aff6623995128faa8249e2657347cca0bd3d9e27aac3af",
+      bloxd_wasm_client: () => "518998ad9c6c8725666b761a3665e47940659f6056430c8daaa6294f8e9ef698",
+      bloxd_wasm_workers: () => "0494b81f3d7b90da70292de1a1c052cc749ea567dc2d80264adf0dd18625a09f",
+      bloxd_wasm_models: () => "56f1634c04429eec9cce4d0cfd29e22206c3580b5c0b0348e908d64612a71e20",
+      bloxd_wasm_webgpu: () => "85a659a9d74209d3fa22f0e8ad42ad1a6bd63d9f6f3243376c227edb68f02339",
+      bloxd_wasm_webgl: () => "c1e636700dd7a6f2bf394d44626845cec1d6e389891b284cc7368f296a118ab2",
+      bloxd_wasm_webgl1: () => "d1c9f38844c53a79c52ae26d40b820e9609bc86d067f3f4ea580c48c25402837",
+      bloxd_wasm_replay: () => "ee6ca64c2040430be0cdcef895604d71f81a5659ab8b91c56697bdc0984ae021",
+      bloxd_wasm_recorder: () => "6ba6f3c1bd9b86112e5816810d05b1e1e61c909e747c33911fe8ca77d4255aac",
+      bloxd_wasm_anim: () => "278e206a60a3e742d65ea14eefd6c33c9c57430786f0944a5f2a03350d2377b5",
+      bloxd_wasm_textures: () => "0ed7bc3899d2098f292f7693bddd19ee59c1420752937dd8b5c8f5875142c5a6",
+      bloxd_wasm_shader_pack: () => "0066ecf5e369f8532291239c997407a95b2a5eaff77ee40e1c4f9cb4ac4c2241"
+    };
+    var fV = PV(6085);
+
+    function IV(VV) {
+      const XV = Object.prototype.hasOwnProperty.call(pV, VV) ? pV[VV]() : void 0;
+      if (void 0 !== XV) return {
+        sha256: XV,
+        onMismatch: fV.G
+      };
+      throw new tV.f(`${VV} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

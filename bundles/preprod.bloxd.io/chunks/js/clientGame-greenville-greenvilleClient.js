@@ -1,75 +1,75 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  36028: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF
+  36429: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV
     });
-    var HF = pF(5696),
-      oF = pF(5701);
+    var tV = PV(5852),
+      pV = PV(5858);
 
-    function vF(FF) {
+    function fV(VV) {
       let {
-        children: jF,
-        showing: pF,
-        globallyUniqueKey: vF,
-        alwaysMountChildren: WF = !1,
-        doGameplayStartStopOnShow: tF = !0,
-        keepsMovement: KF = !1
-      } = FF;
-      return (0, oF.b)(!0, pF, vF, KF), (0, HF.d)(tF, pF), pF || WF ? jF : null
+        children: XV,
+        showing: PV,
+        globallyUniqueKey: fV,
+        alwaysMountChildren: IV = !1,
+        doGameplayStartStopOnShow: SV = !0,
+        keepsMovement: gV = !1
+      } = VV;
+      return (0, pV.b)(!0, PV, fV, gV), (0, tV.c)(SV, PV), PV || IV ? XV : null
     }
   },
-  39019: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      e: () => oF,
-      h: () => vF
+  39555: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      e: () => pV,
+      g: () => fV
     });
-    var HF = pF(51);
+    var tV = PV(70);
 
-    function oF(FF) {
-      return tF(FF, KF)
+    function pV(VV) {
+      return SV(VV, gV)
     }
 
-    function vF(FF) {
-      return tF(FF, zF)
+    function fV(VV) {
+      return SV(VV, jV)
     }
 
-    function WF(FF) {
-      return `${Math.floor(FF/60)}:${String(FF%60).padStart(2,"0")}`
+    function IV(VV) {
+      return `${Math.floor(VV/60)}:${String(VV%60).padStart(2,"0")}`
     }
 
-    function tF(FF, jF) {
-      const [, pF] = (0, HF.useState)(null);
-      return (0, HF.useEffect)((() => {
-        if (0 === FF) return;
-        const HF = window.setInterval((() => {
-          const HF = jF(FF);
-          pF((jF => (null === jF || void 0 === jF ? void 0 : jF.endsAt) === FF && jF.value === HF ? jF : {
-            endsAt: FF,
-            value: HF
+    function SV(VV, XV) {
+      const [, PV] = (0, tV.useState)(null);
+      return (0, tV.useEffect)((() => {
+        if (0 === VV) return;
+        const tV = window.setInterval((() => {
+          const tV = XV(VV);
+          PV((XV => (null === XV || void 0 === XV ? void 0 : XV.endsAt) === VV && XV.value === tV ? XV : {
+            endsAt: VV,
+            value: tV
           }))
         }), 250);
         return () => {
-          window.clearInterval(HF)
+          window.clearInterval(tV)
         }
-      }), [FF, jF]), jF(FF)
+      }), [VV, XV]), XV(VV)
     }
 
-    function KF(FF) {
-      return (FF - performance.now()) / 1e3
+    function gV(VV) {
+      return (VV - performance.now()) / 1e3
     }
 
-    function zF(FF) {
-      return Math.max(0, Math.ceil(KF(FF)))
+    function jV(VV) {
+      return Math.max(0, Math.ceil(gV(VV)))
     }
   },
-  39047: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF
+  39595: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV
     });
-    const HF = [{
+    const tV = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function oF(FF, jF, pF) {
-      const oF = Math.abs(FF - jF),
-        vF = Date.now() - pF;
-      for (const WF of HF)
-        if (FF < WF.maxDist) return oF >= WF.hardUpdateDist || vF > WF.timeBetweenSoftChecks && oF >= WF.softUpdateDist;
+    function pV(VV, XV, PV) {
+      const pV = Math.abs(VV - XV),
+        fV = Date.now() - PV;
+      for (const IV of tV)
+        if (VV < IV.maxDist) return pV >= IV.hardUpdateDist || fV > IV.timeBetweenSoftChecks && pV >= IV.softUpdateDist;
       return !1
     }
   },
-  40813: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF,
-      c: () => tF
+  41423: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      f: () => SV
     });
-    var HF = pF(362),
-      oF = pF(36058),
-      vF = pF(4842);
+    var tV = PV(411),
+      pV = PV(36454),
+      fV = PV(5095);
 
-    function WF(FF) {
-      const jF = (0, vF.e)(FF);
-      return (0, HF.Zb)(FF, void 0 === jF ? void 0 : (0, oF.displayNameOf)(jF))
+    function IV(VV) {
+      const XV = (0, fV.d)(VV);
+      return (0, tV.fc)(VV, void 0 === XV ? void 0 : (0, pV.displayNameOf)(XV))
     }
 
-    function tF(FF, jF) {
-      return FF(WF(jF))
+    function SV(VV, XV) {
+      return VV(IV(XV))
     }
   },
-  40822: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => vF,
-      g: () => tF,
-      h: () => WF
+  41432: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      g: () => SV,
+      i: () => IV
     });
-    var HF = pF(869);
-    const oF = "(max-height: 420px), (max-width: 650px)";
+    var tV = PV(894);
+    const pV = "(max-height: 420px), (max-width: 650px)";
 
-    function vF() {
-      return (0, HF.e)(oF)
+    function fV() {
+      return (0, tV.b)(pV)
     }
 
-    function WF(FF) {
-      return (0, HF.h)(oF, FF)
+    function IV(VV) {
+      return (0, tV.i)(pV, VV)
     }
 
-    function tF() {
-      return (0, HF.g)(oF)
+    function SV() {
+      return (0, tV.e)(pV)
     }
   },
-  40825: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF,
-      h: () => vF
+  41440: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      f: () => fV
     });
-    const HF = new WeakMap;
+    const tV = new WeakMap;
 
-    function oF(FF) {
-      let jF = HF.get(FF);
-      return jF || (jF = {
-        hidden: FF.hidden,
+    function pV(VV) {
+      let XV = tV.get(VV);
+      return XV || (XV = {
+        hidden: VV.hidden,
         x: NaN,
         y: NaN
-      }, HF.set(FF, jF)), jF
+      }, tV.set(VV, XV)), XV
     }
 
-    function vF(FF, jF) {
-      const pF = oF(FF);
-      pF.hidden !== jF && (pF.hidden = jF, FF.hidden = jF)
+    function fV(VV, XV) {
+      const PV = pV(VV);
+      PV.hidden !== XV && (PV.hidden = XV, VV.hidden = XV)
     }
 
-    function WF(FF, jF, pF) {
-      const HF = oF(FF);
-      HF.x === jF && HF.y === pF || (HF.x = jF, HF.y = pF, FF.style.translate = `${jF}vw ${pF}vh`)
+    function IV(VV, XV, PV) {
+      const tV = pV(VV);
+      tV.x === XV && tV.y === PV || (tV.x = XV, tV.y = PV, VV.style.translate = `${XV}vw ${PV}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

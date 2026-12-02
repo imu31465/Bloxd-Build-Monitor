@@ -1,27 +1,27 @@
 export const id = 54;
 export const ids = [54];
 export const modules = {
-  56078: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      MODELS_MODULE_RETRY_DELAYS_MS: () => ZF,
-      pageModelPool: () => RF
+  56406: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      MODELS_MODULE_RETRY_DELAYS_MS: () => wV,
+      pageModelPool: () => sV
     });
-    var HF = pF(2533),
-      oF = pF(38291),
-      vF = pF(43448),
-      WF = pF(4305),
-      tF = pF(5506),
-      KF = pF(5517),
-      zF = pF(317),
-      CF = pF(4231),
-      qF = pF(38637),
-      gF = pF(38640),
-      iF = pF(38253),
-      lF = pF(43562);
-    class sF {
-      constructor(FF) {
-        this.opts = FF, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1;
-        for (let jF = 0; jF < Math.max(1, FF.count); jF++) this.slots.push({
+    var tV = PV(2741),
+      pV = PV(38746),
+      fV = PV(43974),
+      IV = PV(4622),
+      SV = PV(5650),
+      gV = PV(5661),
+      jV = PV(371),
+      ZV = PV(4261),
+      cV = PV(39094),
+      bV = PV(39099),
+      kV = PV(38715),
+      LV = PV(44059);
+    class TV {
+      constructor(VV) {
+        this.opts = VV, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1;
+        for (let XV = 0; XV < Math.max(1, VV.count); XV++) this.slots.push({
           worker: null,
           starting: !1,
           timer: null,
@@ -34,15 +34,15 @@ export const modules = {
         this.pump()
       }
       get pending() {
-        return this.queue.length + this.slots.filter((FF => null !== FF.job)).length
+        return this.queue.length + this.slots.filter((VV => null !== VV.job)).length
       }
-      build(FF, jF) {
-        return null !== this.stopped ? Promise.resolve((0, gF.q)(FF, this.stopped)) : new Promise((pF => {
+      build(VV, XV) {
+        return null !== this.stopped ? Promise.resolve((0, bV.o)(VV, this.stopped)) : new Promise((PV => {
           this.queue.push({
-            word: FF,
-            glb: jF,
+            word: VV,
+            glb: XV,
             attempts: 0,
-            resolve: pF
+            resolve: PV
           }), this.pump()
         }))
       }
@@ -56,178 +56,178 @@ export const modules = {
         this.fail(null)
       }
       pump() {
-        const FF = this.resting && 0 === this.queue.length;
-        for (const jF of this.slots) {
+        const VV = this.resting && 0 === this.queue.length;
+        for (const XV of this.slots) {
           if (null !== this.stopped) return;
-          if (jF.gaveUp || jF.starting) continue;
-          if (null === jF.worker) {
-            FF || this.start(jF);
+          if (XV.gaveUp || XV.starting) continue;
+          if (null === XV.worker) {
+            VV || this.start(XV);
             continue
           }
-          if (FF) {
-            null === jF.job && this.end(jF);
+          if (VV) {
+            null === XV.job && this.end(XV);
             continue
           }
-          const pF = null === jF.job ? this.queue.shift() : void 0;
-          void 0 !== pF && this.run(jF, jF.worker, pF)
+          const PV = null === XV.job ? this.queue.shift() : void 0;
+          void 0 !== PV && this.run(XV, XV.worker, PV)
         }
       }
-      start(FF) {
-        if (FF.losses >= 6) return FF.gaveUp = !0, void(this.slots.every((FF => FF.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
-        FF.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((jF => {
-          let [pF, HF] = jF;
-          null === this.stopped && this.launch(FF, pF, HF)
-        }), (FF => {
-          this.fail(FF)
+      start(VV) {
+        if (VV.losses >= 6) return VV.gaveUp = !0, void(this.slots.every((VV => VV.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
+        VV.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((XV => {
+          let [PV, tV] = XV;
+          null === this.stopped && this.launch(VV, PV, tV)
+        }), (VV => {
+          this.fail(VV)
         }))
       }
-      launch(FF, jF, pF) {
-        let HF;
+      launch(VV, XV, PV) {
+        let tV;
         try {
-          HF = jF()
-        } catch (oF) {
-          return void this.lose(FF, `a model worker could not be created (${String(oF)})`)
+          tV = XV()
+        } catch (pV) {
+          return void this.lose(VV, `a model worker could not be created (${String(pV)})`)
         }
-        FF.worker = HF, FF.timer = new lF.i(3e4, (jF => {
-          FF.timer = null, this.lose(FF, `a model worker did not start: ${(0,lF.m)(jF)}`)
-        }), void 0, this.opts.visibility), HF.onmessage = jF => {
+        VV.worker = tV, VV.timer = new LV.i(3e4, (XV => {
+          VV.timer = null, this.lose(VV, `a model worker did not start: ${(0,LV.j)(XV)}`)
+        }), void 0, this.opts.visibility), tV.onmessage = XV => {
           let {
-            data: pF
-          } = jF;
-          this.answered(FF, pF)
-        }, HF.onerror = jF => {
-          this.lose(FF, FF.starting ? `a model worker failed to start: ${jF.message}` : `a model worker failed: ${jF.message}`)
-        }, HF.postMessage({
+            data: PV
+          } = XV;
+          this.answered(VV, PV)
+        }, tV.onerror = XV => {
+          this.lose(VV, VV.starting ? `a model worker failed to start: ${XV.message}` : `a model worker failed: ${XV.message}`)
+        }, tV.postMessage({
           type: "start",
-          module: pF
+          module: PV
         })
       }
-      end(FF) {
-        const jF = FF.worker;
-        null !== jF && (jF.onmessage = null, jF.onerror = null, jF.terminate()), FF.worker = null, FF.startedAt = void 0
+      end(VV) {
+        const XV = VV.worker;
+        null !== XV && (XV.onmessage = null, XV.onerror = null, XV.terminate()), VV.worker = null, VV.startedAt = void 0
       }
-      clearTimer(FF) {
-        var jF;
-        null === (jF = FF.timer) || void 0 === jF || jF.cancel(), FF.timer = null
+      clearTimer(VV) {
+        var XV;
+        null === (XV = VV.timer) || void 0 === XV || XV.cancel(), VV.timer = null
       }
-      answered(FF, jF) {
-        if ("lost" === jF.type) return void this.lose(FF, jF.reason);
-        if (FF.starting) return "started" !== jF.type ? void this.lose(FF, `a model worker answered ${jF.type} before it started`) : (this.clearTimer(FF), FF.starting = !1, FF.startedAt = performance.now(), void this.pump());
-        const pF = FF.job;
-        null !== pF && "started" !== jF.type && jF.seq === FF.seq && ("trapped" !== jF.type ? (FF.job = null, FF.losses = 0, this.jobLosses = 0, pF.resolve(new Uint8Array(jF.record)), this.pump()) : this.lose(FF, jF.trap))
+      answered(VV, XV) {
+        if ("lost" === XV.type) return void this.lose(VV, XV.reason);
+        if (VV.starting) return "started" !== XV.type ? void this.lose(VV, `a model worker answered ${XV.type} before it started`) : (this.clearTimer(VV), VV.starting = !1, VV.startedAt = performance.now(), void this.pump());
+        const PV = VV.job;
+        null !== PV && "started" !== XV.type && XV.seq === VV.seq && ("trapped" !== XV.type ? (VV.job = null, VV.losses = 0, this.jobLosses = 0, PV.resolve(new Uint8Array(XV.record)), this.pump()) : this.lose(VV, XV.trap))
       }
-      run(FF, jF, pF) {
-        const HF = this.nextSeq++;
-        FF.seq = HF, FF.job = pF, pF.attempts++;
-        const oF = pF.glb.slice();
-        jF.postMessage({
+      run(VV, XV, PV) {
+        const tV = this.nextSeq++;
+        VV.seq = tV, VV.job = PV, PV.attempts++;
+        const pV = PV.glb.slice();
+        XV.postMessage({
           type: "job",
-          seq: HF,
-          word: pF.word,
-          glb: oF.buffer
-        }, [oF.buffer])
+          seq: tV,
+          word: PV.word,
+          glb: pV.buffer
+        }, [pV.buffer])
       }
-      lose(FF, jF) {
-        this.clearTimer(FF), void 0 !== FF.startedAt && performance.now() - FF.startedAt >= 6e4 && (FF.losses = 0), this.end(FF), FF.starting = !1;
-        const pF = FF.job;
-        FF.job = null, null === pF && FF.losses++, this.opts.onWorkerLost(jF), null !== pF && (pF.attempts < 2 ? this.queue.unshift(pF) : pF.resolve((0, gF.m)(pF.word, jF)), 0 === (pF.word & qF.b) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
+      lose(VV, XV) {
+        this.clearTimer(VV), void 0 !== VV.startedAt && performance.now() - VV.startedAt >= 6e4 && (VV.losses = 0), this.end(VV), VV.starting = !1;
+        const PV = VV.job;
+        VV.job = null, null === PV && VV.losses++, this.opts.onWorkerLost(XV), null !== PV && (PV.attempts < 2 ? this.queue.unshift(PV) : PV.resolve((0, bV.k)(PV.word, XV)), 0 === (PV.word & cV.d) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
       }
-      fail(FF) {
+      fail(VV) {
         if (null !== this.stopped) return;
-        this.stopped = null === FF ? "the model workers stopped" : `the model workers could not start: ${(0,iF.l)(FF)}`;
-        const jF = this.stopped,
-          pF = FF => {
-            FF.resolve((0, gF.q)(FF.word, jF))
+        this.stopped = null === VV ? "the model workers stopped" : `the model workers could not start: ${(0,kV.k)(VV)}`;
+        const XV = this.stopped,
+          PV = VV => {
+            VV.resolve((0, bV.o)(VV.word, XV))
           };
-        for (const oF of this.slots) {
-          var HF;
-          this.clearTimer(oF), null === (HF = oF.worker) || void 0 === HF || HF.terminate(), oF.worker = null, null !== oF.job && pF(oF.job), oF.job = null
+        for (const pV of this.slots) {
+          var tV;
+          this.clearTimer(pV), null === (tV = pV.worker) || void 0 === tV || tV.terminate(), pV.worker = null, null !== pV.job && PV(pV.job), pV.job = null
         }
-        this.queue.splice(0).forEach(pF), null !== FF && this.opts.onUnavailable(FF)
+        this.queue.splice(0).forEach(PV), null !== VV && this.opts.onUnavailable(VV)
       }
     }
-    const ZF = [...HF.r, 5e3, 15e3, 3e4];
-    let yF = null;
-    const JF = new Set;
+    const wV = [...tV.k, 5e3, 15e3, 3e4];
+    let nV = null;
+    const eV = new Set;
 
-    function RF(FF) {
-      return JF.add(FF), yF ??= function() {
-        let FF = "fix" === (0, KF.n)() || (0, KF.i)() || (0, tF.k)() || (0, WF.i)() ? 1 : (jF = navigator.hardwareConcurrency, qF = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, jF > 2 && !(0, CF.x)(qF) ? 2 : 1);
-        var jF, qF;
-        const gF = new sF({
-          module: (0, oF.g)(vF.e, {
-            delays: ZF,
-            onRetry: (FF, jF) => {
-              yF === gF && DF((pF => {
-                pF.onModuleRetry(FF, jF)
+    function sV(VV) {
+      return eV.add(VV), nV ??= function() {
+        let VV = "fix" === (0, gV.s)() || (0, gV.g)() || (0, SV.o)() || (0, IV.g)() ? 1 : (XV = navigator.hardwareConcurrency, cV = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, XV > 2 && !(0, ZV.v)(cV) ? 2 : 1);
+        var XV, cV;
+        const bV = new TV({
+          module: (0, pV.f)(fV.e, {
+            delays: wV,
+            onRetry: (VV, XV) => {
+              nV === bV && YV((PV => {
+                PV.onModuleRetry(VV, XV)
               }))
             }
           }),
           loadWorker: async () => {
-            const [FF] = await Promise.all([pF.e(55).then((() => pF(65945))), (0, zF.n)()]);
-            return FF.createModelWorker
+            const [VV] = await Promise.all([PV.e(55).then((() => PV(66075))), (0, jV.q)()]);
+            return VV.createModelWorker
           },
-          count: FF,
-          onUnavailable: FF => {
-            if (yF === gF) {
-              yF = null;
-              const jF = function(FF) {
-                return FF instanceof HF.b ? [vF.e.url().href] : void 0
-              }(FF);
-              DF((pF => {
-                pF.onUnavailable(FF, jF)
+          count: VV,
+          onUnavailable: VV => {
+            if (nV === bV) {
+              nV = null;
+              const XV = function(VV) {
+                return VV instanceof tV.b ? [fV.e.url().href] : void 0
+              }(VV);
+              YV((PV => {
+                PV.onUnavailable(VV, XV)
               }))
             }
           },
-          onWorkerLost: FF => {
-            yF === gF && DF((jF => {
-              jF.onWorkerLost(FF)
+          onWorkerLost: VV => {
+            nV === bV && YV((XV => {
+              XV.onWorkerLost(VV)
             }))
           }
         });
-        return gF
+        return bV
       }(), {
-        pool: yF,
+        pool: nV,
         unlisten: () => {
-          JF.delete(FF)
+          eV.delete(VV)
         }
       }
     }
 
-    function DF(FF) {
-      for (const pF of [...JF]) try {
-        FF(pF)
-      } catch (jF) {
-        console.error("[pageModelPool] a listener threw", jF)
+    function YV(VV) {
+      for (const PV of [...eV]) try {
+        VV(PV)
+      } catch (XV) {
+        console.error("[pageModelPool] a listener threw", XV)
       }
     }
   },
-  43562: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      f: () => HF,
-      i: () => tF,
-      m: () => WF
+  44059: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      e: () => tV,
+      i: () => SV,
+      j: () => IV
     });
-    const HF = 12e4,
-      oF = 3e4,
-      vF = {
+    const tV = 12e4,
+      pV = 3e4,
+      fV = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: FF => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", FF), () => {
-          document.removeEventListener("visibilitychange", FF)
+        listen: VV => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", VV), () => {
+          document.removeEventListener("visibilitychange", VV)
         })
       };
 
-    function WF(FF) {
-      return `it sent no start within ${Math.round(FF)} ms`
+    function IV(VV) {
+      return `it sent no start within ${Math.round(VV)} ms`
     }
-    class tF {
-      constructor(FF, jF) {
-        let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vF;
-        this.timeoutMs = FF, this.onTimeout = jF, this.now = pF, this.visibility = HF, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = HF.listen((() => {
+    class SV {
+      constructor(VV, XV) {
+        let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fV;
+        this.timeoutMs = VV, this.onTimeout = XV, this.now = PV, this.visibility = tV, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = tV.listen((() => {
           this.onVisibility()
-        })), HF.hidden() || this.next()
+        })), tV.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -236,32 +236,32 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const FF = this.step;
-        return null === FF ? 0 : Math.min(this.now() - FF.at, FF.ms)
+        const VV = this.step;
+        return null === VV ? 0 : Math.min(this.now() - VV.at, VV.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const FF = this.timeoutMs - this.counted;
-        if (FF <= 0) return void this.arm(1e3, (() => {
+        const VV = this.timeoutMs - this.counted;
+        if (VV <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const jF = Math.min(FF, 5e3);
+        const XV = Math.min(VV, 5e3);
         this.step = {
           at: this.now(),
-          ms: jF
-        }, this.arm(jF, (() => {
+          ms: XV
+        }, this.arm(XV, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(FF, jF) {
+      arm(VV, XV) {
         this.timer = setTimeout((() => {
-          this.timer = null, jF()
-        }), FF)
+          this.timer = null, XV()
+        }), VV)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

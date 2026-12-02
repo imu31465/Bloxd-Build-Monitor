@@ -1,49 +1,49 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  35911: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      ALL_DEV_TOOLS: () => WF,
-      coreDevTools: () => zF,
-      devTools: () => KF
+  36286: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      ALL_DEV_TOOLS: () => IV,
+      coreDevTools: () => jV,
+      devTools: () => gV
     });
-    var HF = pF(691),
-      oF = pF(1446),
-      vF = pF(35919);
-    const WF = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function tF() {
+    var tV = PV(701),
+      pV = PV(1470),
+      fV = PV(36290);
+    const IV = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function SV() {
       const {
-        noaDevTools: FF
-      } = await pF.e(283).then((() => pF(43673)));
-      return FF
+        noaDevTools: VV
+      } = await PV.e(284).then((() => PV(44155)));
+      return VV
     }
-    const KF = new class {
+    const gV = new class {
         constructor() {
-          this.loadHost = tF, this.tools = WF
+          this.loadHost = SV, this.tools = IV
         }
-        setHost(FF) {
-          this.tools = null === FF ? WF : FF.tools, this.loadHost = null === FF ? tF : async () => FF
+        setHost(VV) {
+          this.tools = null === VV ? IV : VV.tools, this.loadHost = null === VV ? SV : async () => VV
         }
-        supports(FF) {
-          return this.tools.has(FF)
+        supports(VV) {
+          return this.tools.has(VV)
         }
-        async downloadScene(FF, jF) {
-          const pF = await this.loadHost();
-          await pF.downloadScene(FF, jF)
+        async downloadScene(VV, XV) {
+          const PV = await this.loadHost();
+          await PV.downloadScene(VV, XV)
         }
-        async setAmbientLightIntensity(FF) {
-          const jF = await this.loadHost();
-          await jF.setAmbientLightIntensity(FF)
+        async setAmbientLightIntensity(VV) {
+          const XV = await this.loadHost();
+          await XV.setAmbientLightIntensity(VV)
         }
-        async capturePhoto(FF, jF, pF) {
-          return (await this.loadHost()).capturePhoto(FF, jF, pF)
+        async capturePhoto(VV, XV, PV) {
+          return (await this.loadHost()).capturePhoto(VV, XV, PV)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      zF = {
-        tools: vF.b,
+      jV = {
+        tools: fV.b,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -57,10 +57,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    HF.G && KF.setHost(zF), (0, oF.L)((() => {
-      KF.setHost(zF)
+    tV.F && gV.setHost(jV), (0, pV.L)((() => {
+      gV.setHost(jV)
     }))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

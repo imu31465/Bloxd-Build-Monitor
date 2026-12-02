@@ -1,35 +1,35 @@
 export const id = 13;
 export const ids = [13, 14];
 export const modules = {
-  40829: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF
+  41450: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV
     });
-    var HF = pF(40836);
-    const oF = [0, 0, 0];
-    class vF {
-      constructor(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oF;
-        this.pool = FF, this.origin = jF, this.count = 0, this.free = []
+    var tV = PV(41454);
+    const pV = [0, 0, 0];
+    class fV {
+      constructor(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pV;
+        this.pool = VV, this.origin = XV, this.count = 0, this.free = []
       }
       take() {
-        var FF;
-        const jF = null !== (FF = this.free.pop()) && void 0 !== FF ? FF : this.count++;
-        return jF >= this.pool.Nq && this.pool.grow(Math.max(2 * this.pool.Nq, jF + 1)), this.hide(jF), jF
+        var VV;
+        const XV = null !== (VV = this.free.pop()) && void 0 !== VV ? VV : this.count++;
+        return XV >= this.pool.yc && this.pool.grow(Math.max(2 * this.pool.yc, XV + 1)), this.hide(XV), XV
       }
-      release(FF) {
-        this.hide(FF), this.free.push(FF)
+      release(VV) {
+        this.hide(VV), this.free.push(VV)
       }
-      write(FF, jF, pF, oF) {
+      write(VV, XV, PV, pV) {
         const {
-          records: vF
+          records: fV
         } = this.pool, {
-          origin: WF
-        } = this, tF = FF * HF.c;
-        vF[tF] = jF - WF[0], vF[tF + 1] = pF - WF[1], vF[tF + 2] = oF - WF[2], vF[tF + HF.f] = 0, this.pool.markDirty(FF)
+          origin: IV
+        } = this, SV = VV * tV.e;
+        fV[SV] = XV - IV[0], fV[SV + 1] = PV - IV[1], fV[SV + 2] = pV - IV[2], fV[SV + tV.i] = 0, this.pool.markDirty(VV)
       }
-      hide(FF) {
-        this.pool.records[FF * HF.c + HF.f] = 1, this.pool.markDirty(FF)
+      hide(VV) {
+        this.pool.records[VV * tV.e + tV.i] = 1, this.pool.markDirty(VV)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class WF {
-      constructor(FF, jF, pF) {
-        this.api = FF, this.model = jF, this.initialCapacity = pF, this.kinds = new Map, this.origin = [0, 0, 0]
+    class IV {
+      constructor(VV, XV, PV) {
+        this.api = VV, this.model = XV, this.initialCapacity = PV, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(FF) {
-        let jF = this.kinds.get(FF);
-        if (void 0 === jF) {
-          const pF = this.api.createInstancePool({
+      kindOf(VV) {
+        let XV = this.kinds.get(VV);
+        if (void 0 === XV) {
+          const PV = this.api.createInstancePool({
             ...this.model,
-            item: FF
+            item: VV
           }, this.initialCapacity);
-          null === pF || void 0 === pF || pF.setOrigin(this.origin[0], this.origin[1], this.origin[2]), jF = pF && new vF(pF, this.origin), this.kinds.set(FF, jF)
+          null === PV || void 0 === PV || PV.setOrigin(this.origin[0], this.origin[1], this.origin[2]), XV = PV && new fV(PV, this.origin), this.kinds.set(VV, XV)
         }
-        return jF
+        return XV
       }
-      follow(FF) {
+      follow(VV) {
         const {
-          origin: jF
+          origin: XV
         } = this;
-        if (Math.abs(FF[0] - jF[0]) <= 512 && Math.abs(FF[1] - jF[1]) <= 512 && Math.abs(FF[2] - jF[2]) <= 512) return !1;
-        jF[0] = Math.floor(FF[0]), jF[1] = Math.floor(FF[1]), jF[2] = Math.floor(FF[2]);
-        for (const pF of this.kinds.values()) null === pF || void 0 === pF || pF.pool.setOrigin(jF[0], jF[1], jF[2]);
+        if (Math.abs(VV[0] - XV[0]) <= 512 && Math.abs(VV[1] - XV[1]) <= 512 && Math.abs(VV[2] - XV[2]) <= 512) return !1;
+        XV[0] = Math.floor(VV[0]), XV[1] = Math.floor(VV[1]), XV[2] = Math.floor(VV[2]);
+        for (const PV of this.kinds.values()) null === PV || void 0 === PV || PV.pool.setOrigin(XV[0], XV[1], XV[2]);
         return !0
       }
       commit() {
-        for (const FF of this.kinds.values()) null === FF || void 0 === FF || FF.commit()
+        for (const VV of this.kinds.values()) null === VV || void 0 === VV || VV.commit()
       }
       dispose() {
-        for (const FF of this.kinds.values()) null === FF || void 0 === FF || FF.dispose();
+        for (const VV of this.kinds.values()) null === VV || void 0 === VV || VV.dispose();
         this.kinds.clear()
       }
     }
   },
-  41764: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => gF
+  42314: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => bV
     });
-    const HF = "Pipe",
-      oF = "Extractor Pipe",
-      vF = (new Set([HF, oF]), new Set([HF, oF, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var WF = pF(40829);
-    class tF {
-      constructor(FF) {
-        this.api = FF, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new WF.b(FF, {
+    const tV = "Pipe",
+      pV = "Extractor Pipe",
+      fV = (new Set([tV, pV]), new Set([tV, pV, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var IV = PV(41450);
+    class SV {
+      constructor(VV) {
+        this.api = VV, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new IV.e(VV, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(FF) {
-        if (FF.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${FF.id} with < 2 waypoints`);
-        const jF = this.kinds.kindOf(FF.itemName);
-        if (!jF) return void(this.unshown.has(FF.itemName) || (this.unshown.add(FF.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${FF.itemName}"`)));
-        this.remove(FF.id);
-        const pF = function(FF) {
-          return (FF.waypoints.length - 1) / 2 * 1e3
-        }(FF);
-        if (Date.now() - FF.startTimeMs > pF + 2e3) return;
-        const HF = jF.take();
-        this.items.set(FF.id, {
-          kind: jF,
-          slot: HF,
-          waypoints: FF.waypoints,
-          startTimeMs: FF.startTimeMs,
-          durationMs: pF
+      onSpawn(VV) {
+        if (VV.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${VV.id} with < 2 waypoints`);
+        const XV = this.kinds.kindOf(VV.itemName);
+        if (!XV) return void(this.unshown.has(VV.itemName) || (this.unshown.add(VV.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${VV.itemName}"`)));
+        this.remove(VV.id);
+        const PV = function(VV) {
+          return (VV.waypoints.length - 1) / 2 * 1e3
+        }(VV);
+        if (Date.now() - VV.startTimeMs > PV + 2e3) return;
+        const tV = XV.take();
+        this.items.set(VV.id, {
+          kind: XV,
+          slot: tV,
+          waypoints: VV.waypoints,
+          startTimeMs: VV.startTimeMs,
+          durationMs: PV
         })
       }
-      onEnd(FF) {
-        this.remove(FF.id)
+      onEnd(VV) {
+        this.remove(VV.id)
       }
-      mJ() {
+      PU() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const FF = Date.now();
+        const VV = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [jF, pF] of this.items) FF - pF.startTimeMs > pF.durationMs + 2e3 ? this.remove(jF) : this.write(pF, FF);
+        for (const [XV, PV] of this.items) VV - PV.startTimeMs > PV.durationMs + 2e3 ? this.remove(XV) : this.write(PV, VV);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(FF) {
-        const jF = this.items.get(FF);
-        jF && (jF.kind.release(jF.slot), this.items.delete(FF))
+      remove(VV) {
+        const XV = this.items.get(VV);
+        XV && (XV.kind.release(XV.slot), this.items.delete(VV))
       }
-      write(FF, jF) {
-        const pF = FF.waypoints.length - 1;
-        let HF = (jF - FF.startTimeMs) / FF.durationMs;
-        HF < 0 ? HF = 0 : HF > 1 && (HF = 1);
-        const oF = HF * pF;
-        let vF = Math.floor(oF);
-        vF >= pF && (vF = pF - 1);
-        const WF = oF - vF,
-          [tF, KF, zF] = FF.waypoints[vF],
-          [CF, qF, gF] = FF.waypoints[vF + 1];
-        FF.kind.write(FF.slot, tF + (CF - tF) * WF + .5, KF + (qF - KF) * WF + .5, zF + (gF - zF) * WF + .5)
+      write(VV, XV) {
+        const PV = VV.waypoints.length - 1;
+        let tV = (XV - VV.startTimeMs) / VV.durationMs;
+        tV < 0 ? tV = 0 : tV > 1 && (tV = 1);
+        const pV = tV * PV;
+        let fV = Math.floor(pV);
+        fV >= PV && (fV = PV - 1);
+        const IV = pV - fV,
+          [SV, gV, jV] = VV.waypoints[fV],
+          [ZV, cV, bV] = VV.waypoints[fV + 1];
+        VV.kind.write(VV.slot, SV + (ZV - SV) * IV + .5, gV + (cV - gV) * IV + .5, jV + (bV - jV) * IV + .5)
       }
     }
-    const KF = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      zF = new Set(KF);
-    class CF {
+    const gV = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      jV = new Set(gV);
+    class ZV {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(FF) {
-        this.api = FF, this.pipeVisualizer = new tF(FF)
+      onCreate(VV) {
+        this.api = VV, this.pipeVisualizer = new SV(VV)
       }
       onClose() {
-        var FF;
-        null === (FF = this.pipeVisualizer) || void 0 === FF || FF.dispose(), this.pipeVisualizer = null
+        var VV;
+        null === (VV = this.pipeVisualizer) || void 0 === VV || VV.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(FF, jF) {
+      onReceivedMessageFromServer(VV, XV) {
         const {
-          pipeVisualizer: pF
+          pipeVisualizer: PV
         } = this;
-        if (pF)
-          if ("pipeItemSpawnBatch" === FF)
-            for (const HF of jF.items) pF.onSpawn(HF);
-          else if ("pipeItemEndBatch" === FF)
-          for (const HF of jF.items) pF.onEnd(HF)
+        if (PV)
+          if ("pipeItemSpawnBatch" === VV)
+            for (const tV of XV.items) PV.onSpawn(tV);
+          else if ("pipeItemEndBatch" === VV)
+          for (const tV of XV.items) PV.onEnd(tV)
       }
-      mJ() {
-        var FF;
-        null === (FF = this.pipeVisualizer) || void 0 === FF || FF.mJ()
+      PU() {
+        var VV;
+        null === (VV = this.pipeVisualizer) || void 0 === VV || VV.PU()
       }
-      onPlayerAttemptAltAction(FF, jF, pF, HF, oF, WF) {
-        var tF;
-        if (!zF.has(this.api.getMetaInfo(oF).rootName)) return;
-        const KF = null === (tF = this.api.cHF(FF)) || void 0 === tF ? void 0 : tF.name;
-        return void 0 !== KF && vF.has(KF) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(VV, XV, PV, tV, pV, IV) {
+        var SV;
+        if (!jV.has(this.api.getMetaInfo(pV).rootName)) return;
+        const gV = null === (SV = this.api.HtV(VV)) || void 0 === SV ? void 0 : SV.name;
+        return void 0 !== gV && fV.has(gV) ? "preventAction" : void 0
       }
     }
-    var qF = pF(41769);
-    const gF = function(FF, jF, pF) {
-      if ("smp2" === pF) return (0, qF.makeSmp2ClientGame)();
-      if ("survivalFactory" !== pF && "survivalFactoryPersistent" !== pF) {
+    var cV = PV(42319);
+    const bV = function(VV, XV, PV) {
+      if ("smp2" === PV) return (0, cV.makeSmp2ClientGame)();
+      if ("survivalFactory" !== PV && "survivalFactoryPersistent" !== PV) {
         return {}
       }
-      const HF = new CF;
+      const tV = new ZV;
       return {
-        onCreate: FF => {
-          HF.onCreate(FF)
+        onCreate: VV => {
+          tV.onCreate(VV)
         },
         onClose: () => {
-          HF.onClose()
+          tV.onClose()
         },
-        onReceivedMessageFromServer: (FF, jF) => {
-          HF.onReceivedMessageFromServer(FF, jF)
+        onReceivedMessageFromServer: (VV, XV) => {
+          tV.onReceivedMessageFromServer(VV, XV)
         },
-        Mq: () => {
-          HF.mJ()
+        rc: () => {
+          tV.PU()
         },
-        altVetoBlocks: KF,
-        onPlayerAttemptAltAction: (FF, jF, pF, oF, vF, WF) => HF.onPlayerAttemptAltAction(FF, jF, pF, oF, vF, WF)
+        altVetoBlocks: gV,
+        onPlayerAttemptAltAction: (VV, XV, PV, pV, fV, IV) => tV.onPlayerAttemptAltAction(VV, XV, PV, pV, fV, IV)
       }
     }
   },
-  41773: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => vF,
-      i: () => WF,
-      m: () => tF
+  42327: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      g: () => IV,
+      i: () => SV
     });
-    var HF = pF(41778),
-      oF = pF(23);
-    const vF = "smp2OnboardingView",
-      WF = 5e3;
-    class tF {
+    var tV = PV(42334),
+      pV = PV(32);
+    const fV = "smp2OnboardingView",
+      IV = 5e3;
+    class SV {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(FF) {
-        let [jF, pF, oF] = FF;
-        const vF = HF.g[jF];
-        if (void 0 === vF) return;
+      receivePath(VV) {
+        let [XV, PV, pV] = VV;
+        const fV = tV.f[XV];
+        if (void 0 === fV) return;
         const {
-          title: WF,
-          steps: tF
-        } = HF.c[vF];
-        this.Hq({
+          title: IV,
+          steps: SV
+        } = tV.b[fV];
+        this.mZ({
           ...this.view,
-          path: pF < tF.length ? {
-            title: WF,
-            steps: tF,
-            step: pF,
-            progress: oF
+          path: PV < SV.length ? {
+            title: IV,
+            steps: SV,
+            step: PV,
+            progress: pV
           } : null
         })
       }
-      receiveReward(FF) {
-        let [jF, pF] = FF;
-        const oF = HF.j[jF];
-        if (void 0 !== oF && !this.seenRewardIds.has(pF)) {
-          var vF;
-          if (this.seenRewardIds.add(pF), this.queued.push({
-              ...oF,
-              id: pF
-            }), null === this.view.reward) this.Hq({
+      receiveReward(VV) {
+        let [XV, PV] = VV;
+        const pV = tV.i[XV];
+        if (void 0 !== pV && !this.seenRewardIds.has(PV)) {
+          var fV;
+          if (this.seenRewardIds.add(PV), this.queued.push({
+              ...pV,
+              id: PV
+            }), null === this.view.reward) this.mZ({
             ...this.view,
-            reward: null !== (vF = this.queued.shift()) && void 0 !== vF ? vF : null
+            reward: null !== (fV = this.queued.shift()) && void 0 !== fV ? fV : null
           });
           this.runTimers()
         }
       }
-      setShowing(FF) {
-        this.showing = FF, this.runTimers()
+      setShowing(VV) {
+        this.showing = VV, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var FF;
-          this.rewardTimer = null, this.Hq({
+          var VV;
+          this.rewardTimer = null, this.mZ({
             ...this.view,
-            reward: null !== (FF = this.queued.shift()) && void 0 !== FF ? FF : null
+            reward: null !== (VV = this.queued.shift()) && void 0 !== VV ? VV : null
           }), this.runTimers()
-        }), WF)) : this.clearTimers()
+        }), IV)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Hq(FF) {
-        this.view = FF, oF.l.Hq(vF, FF)
+      mZ(VV) {
+        this.view = VV, pV.j.mZ(fV, VV)
       }
     }
   },
-  41769: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      makeSmp2ClientGame: () => qF
+  42319: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      makeSmp2ClientGame: () => cV
     });
-    var HF = pF(51);
-    const oF = "smp2FirstSpawn",
-      vF = "smp2Path",
-      WF = "smp2Reward";
-    var tF = pF(1910),
-      KF = pF(3873),
-      zF = pF(3581),
-      CF = pF(41773);
+    var tV = PV(70);
+    const pV = "smp2FirstSpawn",
+      fV = "smp2Path",
+      IV = "smp2Reward";
+    var SV = PV(1968),
+      gV = PV(4067),
+      jV = PV(3750),
+      ZV = PV(42327);
 
-    function qF() {
-      let FF = !1,
-        jF = !1,
-        qF = "loading",
-        gF = !1;
-      const iF = () => {
-          !FF || jF || gF || "loading" === qF || (jF = !0, (0, tF.h)({
+    function cV() {
+      let VV = !1,
+        XV = !1,
+        cV = "loading",
+        bV = !1;
+      const kV = () => {
+          !VV || XV || bV || "loading" === cV || (XV = !0, (0, SV.d)({
             id: "smp2.first_spawn",
-            value: qF
+            value: cV
           }))
         },
-        lF = new CF.m;
-      let sF = null;
+        LV = new ZV.i;
+      let TV = null;
       return {
         onCreate: () => {
-          pF.e(183).then((() => pF(55153))).then((FF => {
+          PV.e(179).then((() => PV(55507))).then((VV => {
             let {
-              Smp2OnboardingUi: jF
-            } = FF;
-            gF || (sF = (0, zF.P)((0, HF.createElement)(jF, {
-              store: lF
-            })), qF = "cards")
-          })).catch((FF => {
-            gF || (qF = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, KF.e)(FF) ? " (chunk load failed)" : ""), FF))
-          })).finally(iF)
+              Smp2OnboardingUi: XV
+            } = VV;
+            bV || (TV = (0, jV.U)((0, tV.createElement)(XV, {
+              store: LV
+            })), cV = "cards")
+          })).catch((VV => {
+            bV || (cV = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, gV.e)(VV) ? " (chunk load failed)" : ""), VV))
+          })).finally(kV)
         },
         onClose: () => {
-          var FF;
-          "loading" === qF && (qF = "no_cards"), iF(), gF = !0, null === (FF = sF) || void 0 === FF || FF(), lF.dispose()
+          var VV;
+          "loading" === cV && (cV = "no_cards"), kV(), bV = !0, null === (VV = TV) || void 0 === VV || VV(), LV.dispose()
         },
-        onReceivedMessageFromServer: (jF, pF) => {
-          jF === oF ? (FF = !0, iF()) : jF === vF ? lF.receivePath(pF) : jF === WF && lF.receiveReward(pF)
+        onReceivedMessageFromServer: (XV, PV) => {
+          XV === pV ? (VV = !0, kV()) : XV === fV ? LV.receivePath(PV) : XV === IV && LV.receiveReward(PV)
         }
       }
     }
   },
-  41778: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => vF,
-      g: () => HF,
-      j: () => tF,
-      n: () => WF
+  42334: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV,
+      f: () => tV,
+      i: () => SV,
+      m: () => IV
     });
-    const HF = ["starter_path", "portal_first"],
-      oF = "Iron Pickaxe",
-      vF = {
+    const tV = ["starter_path", "portal_first"],
+      pV = "Iron Pickaxe",
+      fV = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function WF(FF) {
-      return "logs" === FF.goal ? FF.amount : 1
+    function IV(VV) {
+      return "logs" === VV.goal ? VV.amount : 1
     }
-    const tF = [{
+    const SV = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${oF} is waiting for you`,
-      icon: oF
+      text: `A free ${pV} is waiting for you`,
+      icon: pV
     }, {
       title: "Welcome back!",
-      text: `Here's your ${oF}`,
-      icon: oF
+      text: `Here's your ${pV}`,
+      icon: pV
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    HF.flatMap((FF => [...vF[FF].steps.map((jF => `${FF}:${jF.key}`)), `${FF}:done`]))
+    tV.flatMap((VV => [...fV[VV].steps.map((XV => `${VV}:${XV.key}`)), `${VV}:done`]))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

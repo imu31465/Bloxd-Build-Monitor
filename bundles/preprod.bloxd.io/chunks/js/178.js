@@ -1,436 +1,786 @@
-/*! For license information please see pvr3rl.178.c4d1c958.chunk.js.LICENSE.txt */
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  38336: (FF, jF) => {
-    var pF = "anchor",
-      HF = [9875],
-      oF = "f13d",
-      vF = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.f = jF.e
-  },
-  8284: (FF, jF) => {
-    Object.defineProperty(jF, "__esModule", {
-      value: !0
+  39510: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => wV,
+      g: () => nV,
+      i: () => bV,
+      m: () => cV
     });
-    var pF = "bolt",
-      HF = [9889, "zap"],
-      oF = "f0e7",
-      vF = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
-    jF.definition = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.faBolt = jF.definition, jF.prefix = "fas", jF.iconName = pF, jF.width = 448, jF.height = 512, jF.ligatures = HF, jF.unicode = oF, jF.svgPathData = vF, jF.aliases = HF
-  },
-  8373: (FF, jF) => {
-    var pF = "circle",
-      HF = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
-      oF = "f111",
-      vF = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.e = jF.c
-  },
-  38345: (FF, jF) => {
-    var pF = "cloud",
-      HF = [9729],
-      oF = "f0c2",
-      vF = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  38354: (FF, jF) => {
-    var pF = "club",
-      HF = [9827],
-      oF = "f327",
-      vF = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.b
-  },
-  38361: (FF, jF) => {
-    var pF = "diamond",
-      HF = [9830],
-      oF = "f219",
-      vF = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.h = jF.d
-  },
-  8653: (FF, jF) => {
-    var pF = "flag",
-      HF = [127988, 61725],
-      oF = "f024",
-      vF = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.h = jF.e
-  },
-  8791: (FF, jF) => {
-    var pF = "heart",
-      HF = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
-      oF = "f004",
-      vF = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.b
-  },
-  38368: (FF, jF) => {
-    var pF = "hexagon",
-      HF = [11043],
-      oF = "f312",
-      vF = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  9009: (FF, jF) => {
-    var pF = "moon",
-      HF = [127769, 9214],
-      oF = "f186",
-      vF = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.c
-  },
-  8123: (FF, jF) => {
-    Object.defineProperty(jF, "__esModule", {
-      value: !0
-    });
-    var pF = "plus",
-      HF = [10133, 61543, "add"],
-      oF = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
-    jF.definition = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, "2b", oF]
-    }, jF.faPlus = jF.definition, jF.prefix = "fas", jF.iconName = pF, jF.width = 448, jF.height = 512, jF.ligatures = HF, jF.unicode = "2b", jF.svgPathData = oF, jF.aliases = HF
-  },
-  9284: (FF, jF) => {
-    var pF = "snowflake",
-      HF = [10052, 10054],
-      oF = "f2dc",
-      vF = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.c
-  },
-  38371: (FF, jF) => {
-    var pF = "spade",
-      HF = [9824],
-      oF = "f2f4",
-      vF = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.e = jF.d
-  },
-  38380: (FF, jF) => {
-    var pF = "square",
-      HF = [9632, 9723, 9724, 61590],
-      oF = "f0c8",
-      vF = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.e = jF.c
-  },
-  9315: (FF, jF) => {
-    var pF = "star",
-      HF = [11088, 61446],
-      oF = "f005",
-      vF = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  38382: (FF, jF) => {
-    var pF = [9728],
-      HF = "f185",
-      oF = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
-    jF.b = {
-      prefix: "fas",
-      iconName: "sun",
-      icon: [576, 512, pF, HF, oF]
-    }, jF.e = jF.b
-  },
-  38384: (FF, jF) => {
-    var pF = "triangle",
-      HF = [9650],
-      oF = "f2ec",
-      vF = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.e
-  },
-  38923: (FF, jF) => {
-    function pF(FF) {
-      if (FF && "object" === typeof FF) {
-        var jF = FF.which || FF.keyCode || FF.charCode;
-        jF && (FF = jF)
-      }
-      if ("number" === typeof FF) return WF[FF];
-      var pF, vF = String(FF);
-      return (pF = HF[vF.toLowerCase()]) ? pF : (pF = oF[vF.toLowerCase()]) || (1 === vF.length ? vF.charCodeAt(0) : void 0)
+    var tV = PV(36429),
+      pV = PV(3750),
+      fV = PV(3759),
+      IV = PV(10445),
+      SV = PV(1728),
+      gV = PV(70),
+      jV = PV(87),
+      ZV = PV(1452);
+
+    function cV() {
+      var VV;
+      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
+        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
+      })
     }
-    pF.isEventKey = function(FF, jF) {
-      if (FF && "object" === typeof FF) {
-        var pF = FF.which || FF.keyCode || FF.charCode;
-        if (null === pF || void 0 === pF) return !1;
-        if ("string" === typeof jF) {
-          var vF;
-          if (vF = HF[jF.toLowerCase()]) return vF === pF;
-          if (vF = oF[jF.toLowerCase()]) return vF === pF
-        } else if ("number" === typeof jF) return jF === pF;
-        return !1
-      }
-    };
-    var HF = (jF = FF.exports = pF).code = jF.codes = {
-        backspace: 8,
-        tab: 9,
-        enter: 13,
-        shift: 16,
-        ctrl: 17,
-        alt: 18,
-        "pause/break": 19,
-        "caps lock": 20,
-        esc: 27,
-        space: 32,
-        "page up": 33,
-        "page down": 34,
-        end: 35,
-        home: 36,
-        left: 37,
-        up: 38,
-        right: 39,
-        down: 40,
-        insert: 45,
-        delete: 46,
-        command: 91,
-        "left command": 91,
-        "right command": 93,
-        "numpad *": 106,
-        "numpad +": 107,
-        "numpad -": 109,
-        "numpad .": 110,
-        "numpad /": 111,
-        "num lock": 144,
-        "scroll lock": 145,
-        "my computer": 182,
-        "my calculator": 183,
-        ";": 186,
-        "=": 187,
-        ",": 188,
-        "-": 189,
-        ".": 190,
-        "/": 191,
-        "`": 192,
-        "[": 219,
-        "\\": 220,
-        "]": 221,
-        "'": 222
-      },
-      oF = jF.aliases = {
-        windows: 91,
-        "\u21e7": 16,
-        "\u2325": 18,
-        "\u2303": 17,
-        "\u2318": 91,
-        ctl: 17,
-        control: 17,
-        option: 18,
-        pause: 19,
-        break: 19,
-        caps: 20,
-        return: 13,
-        escape: 27,
-        spc: 32,
-        spacebar: 32,
-        pgup: 33,
-        pgdn: 34,
-        ins: 45,
-        del: 46,
-        cmd: 91
-      };
-    for (vF = 97; vF < 123; vF++) HF[String.fromCharCode(vF)] = vF - 32;
-    for (var vF = 48; vF < 58; vF++) HF[vF - 48] = vF;
-    for (vF = 1; vF < 13; vF++) HF["f" + vF] = vF + 111;
-    for (vF = 0; vF < 10; vF++) HF["numpad " + vF] = vF + 96;
-    var WF = jF.names = jF.title = {};
-    for (vF in HF) WF[HF[vF]] = vF;
-    for (var tF in oF) HF[tF] = oF[tF]
-  },
-  39052: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF
-    });
-    var HF = pF(51);
-    const oF = HF.useLayoutEffect;
-    const vF = function(FF) {
-      var jF = (0, HF.useRef)(FF);
-      return oF((function() {
-        jF.current = FF
-      })), jF
-    };
-    var WF = function(FF) {
-      var jF = vF(FF);
-      (0, HF.useEffect)((function() {
-        var FF = function(FF) {
-          var pF;
-          if (null != jF.current && (pF = jF.current(FF)), FF.defaultPrevented && (FF.returnValue = ""), "string" === typeof pF) return FF.returnValue = pF, pF
+
+    function bV(VV) {
+      var XV;
+      let {
+        show: PV
+      } = VV;
+      (0, SV.j)(pV.f, (0, pV.C)());
+      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
+      return (0, gV.useEffect)((() => {
+        var VV;
+        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
+      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
+        showing: PV,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === jV || void 0 === jV ? void 0 : jV.content
+      })
+    }
+    const kV = new Map,
+      LV = new Set;
+
+    function TV(VV, XV) {
+      XV ? kV.set(VV, XV) : kV.delete(VV);
+      for (const PV of LV) PV()
+    }
+
+    function wV(VV) {
+      let {
+        placement: XV = "bottom"
+      } = VV;
+      const PV = (0, gV.useRef)(null);
+      return (0, gV.useLayoutEffect)((() => {
+        const VV = PV.current;
+        return TV(XV, VV), () => {
+          kV.get(XV) === VV && TV(XV, null)
+        }
+      }), [XV]), (0, ZV.jsx)("div", {
+        ref: PV,
+        id: `clientGameHud-${XV}`,
+        style: {
+          display: "contents"
+        }
+      })
+    }
+
+    function nV(VV) {
+      let {
+        children: XV,
+        placement: PV = "bottom"
+      } = VV;
+      const [tV, pV] = (0, gV.useState)((() => {
+        var VV;
+        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
+      }));
+      return (0, gV.useEffect)((() => {
+        const VV = () => {
+          var VV;
+          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
         };
-        return window.addEventListener("beforeunload", FF),
-          function() {
-            window.removeEventListener("beforeunload", FF)
-          }
-      }), [])
+        return LV.add(VV), VV(), () => {
+          LV.delete(VV)
+        }
+      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
     }
   },
-  38971: FF => {
-    var jF, pF = "undefined" !== typeof window ? window.navigator.userAgent : "",
-      HF = /OS X/.test(pF),
-      oF = /Opera/.test(pF),
-      vF = !/like Gecko/.test(pF) && !oF,
-      WF = FF.exports = {
-        0: HF ? "<menu>" : "<UNK>",
-        1: "<mouse 1>",
-        2: "<mouse 2>",
-        3: "<break>",
-        4: "<mouse 3>",
-        5: "<mouse 4>",
-        6: "<mouse 5>",
-        8: "<backspace>",
-        9: "<tab>",
-        12: "<clear>",
-        13: "<enter>",
-        16: "<shift>",
-        17: "<control>",
-        18: "<alt>",
-        19: "<pause>",
-        20: "<caps-lock>",
-        21: "<ime-hangul>",
-        23: "<ime-junja>",
-        24: "<ime-final>",
-        25: "<ime-kanji>",
-        27: "<escape>",
-        28: "<ime-convert>",
-        29: "<ime-nonconvert>",
-        30: "<ime-accept>",
-        31: "<ime-mode-change>",
-        32: "<space>",
-        33: "<page-up>",
-        34: "<page-down>",
-        35: "<end>",
-        36: "<home>",
-        37: "<left>",
-        38: "<up>",
-        39: "<right>",
-        40: "<down>",
-        41: "<select>",
-        42: "<print>",
-        43: "<execute>",
-        44: "<snapshot>",
-        45: "<insert>",
-        46: "<delete>",
-        47: "<help>",
-        91: "<meta>",
-        92: "<meta>",
-        93: HF ? "<meta>" : "<menu>",
-        95: "<sleep>",
-        106: "<num-*>",
-        107: "<num-+>",
-        108: "<num-enter>",
-        109: "<num--\x3e",
-        110: "<num-.>",
-        111: "<num-/>",
-        144: "<num-lock>",
-        145: "<scroll-lock>",
-        160: "<shift-left>",
-        161: "<shift-right>",
-        162: "<control-left>",
-        163: "<control-right>",
-        164: "<alt-left>",
-        165: "<alt-right>",
-        166: "<browser-back>",
-        167: "<browser-forward>",
-        168: "<browser-refresh>",
-        169: "<browser-stop>",
-        170: "<browser-search>",
-        171: "<browser-favorites>",
-        172: "<browser-home>",
-        173: HF && vF ? "-" : "<volume-mute>",
-        174: "<volume-down>",
-        175: "<volume-up>",
-        176: "<next-track>",
-        177: "<prev-track>",
-        178: "<stop>",
-        179: "<play-pause>",
-        180: "<launch-mail>",
-        181: "<launch-media-select>",
-        182: "<launch-app 1>",
-        183: "<launch-app 2>",
-        186: ";",
-        187: "=",
-        188: ",",
-        189: "-",
-        190: ".",
-        191: "/",
-        192: "`",
-        219: "[",
-        220: "\\",
-        221: "]",
-        222: "'",
-        223: "<meta>",
-        224: "<meta>",
-        226: "<alt-gr>",
-        229: "<ime-process>",
-        231: oF ? "`" : "<unicode>",
-        246: "<attention>",
-        247: "<crsel>",
-        248: "<exsel>",
-        249: "<erase-eof>",
-        250: "<play>",
-        251: "<zoom>",
-        252: "<no-name>",
-        253: "<pa-1>",
-        254: "<clear>"
+  10445: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV,
+      d: () => pV
+    });
+    let tV = null;
+    const pV = function(VV) {
+        const XV = {
+          cycle: VV,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return tV = XV, () => {
+          tV === XV && (tV = null)
+        }
+      },
+      fV = () => {
+        var VV;
+        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
+      }
+  },
+  41632: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV
+    });
+    var tV = PV(41625),
+      pV = PV(1452);
+    const fV = 1.5;
+
+    function IV(VV) {
+      let {
+        zoom: XV,
+        zoomInLabel: PV,
+        zoomOutLabel: IV
+      } = VV;
+      return (0, pV.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, pV.jsx)("button", {
+          type: "button",
+          "aria-label": PV,
+          disabled: XV.view.zoom >= tV.b,
+          onClick: () => {
+            XV.zoomBy(fV)
+          },
+          children: "+"
+        }), (0, pV.jsx)("button", {
+          type: "button",
+          "aria-label": IV,
+          disabled: XV.view.zoom <= 1,
+          onClick: () => {
+            XV.zoomBy(1 / fV)
+          },
+          children: "\u2212"
+        })]
+      })
+    }
+  },
+  41491: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      var tV;
+      const {
+        width: pV,
+        height: fV
+      } = PV, IV = null !== (tV = VV.text) && void 0 !== tV ? tV : VV, SV = (IV.x / 100 - .5) * pV, gV = (IV.y / 100 - .5) * fV, jV = pV / 2 - XV.x;
+      if (null !== VV.text && Math.abs(SV) <= jV && gV >= XV.top - fV / 2 && gV <= fV / 2 - XV.bottom) return {
+        x: IV.x,
+        y: IV.y
       };
-    for (jF = 58; jF < 65; ++jF) WF[jF] = String.fromCharCode(jF);
-    for (jF = 48; jF < 58; ++jF) WF[jF] = jF - 48 + "";
-    for (jF = 65; jF < 91; ++jF) WF[jF] = String.fromCharCode(jF);
-    for (jF = 96; jF < 106; ++jF) WF[jF] = "<num-" + (jF - 96) + ">";
-    for (jF = 112; jF < 136; ++jF) WF[jF] = "F" + (jF - 111)
+      const ZV = Math.min(0 === SV ? 1 / 0 : jV / Math.abs(SV), gV > 0 ? (fV / 2 - XV.bottom) / gV : gV < 0 ? (XV.top - fV / 2) / gV : 1 / 0);
+      return !Number.isFinite(ZV) || ZV < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + SV * ZV / pV * 100,
+        y: 50 + gV * ZV / fV * 100
+      }
+    }
+    PV.d(XV, {
+      b: () => tV
+    })
+  },
+  41625: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => pV,
+      d: () => tV,
+      h: () => gV,
+      j: () => ZV,
+      l: () => bV,
+      m: () => cV
+    });
+    const tV = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      pV = 12,
+      fV = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      IV = .45;
+
+    function SV(VV, XV, PV) {
+      return Math.min(PV, Math.max(XV, VV))
+    }
+
+    function gV(VV, XV, PV) {
+      const tV = Math.min(1, PV * XV / VV),
+        pV = Math.min(1, VV / (PV * XV));
+      return {
+        x0: (1 - tV) / 2,
+        y0: (1 - pV) / 2,
+        x1: (1 + tV) / 2,
+        y1: (1 + pV) / 2
+      }
+    }
+
+    function jV(VV, XV, PV, tV) {
+      const pV = XV * (tV - PV);
+      if (pV <= 1) return .5 - XV * (PV + tV) / 2;
+      const fV = IV * Math.min(1, pV - 1);
+      return SV(VV, 1 - XV * tV - fV, fV - XV * PV)
+    }
+
+    function ZV(VV, XV) {
+      const PV = SV(VV.zoom, 1, pV);
+      return {
+        zoom: PV,
+        x: jV(VV.x, PV, XV.x0, XV.x1),
+        y: jV(VV.y, PV, XV.y0, XV.y1)
+      }
+    }
+
+    function cV(VV, XV, PV, tV) {
+      let IV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fV;
+      const gV = SV(VV.zoom * XV, 1, pV),
+        jV = gV / VV.zoom;
+      return ZV({
+        zoom: gV,
+        x: PV - (PV - VV.x) * jV,
+        y: tV - (tV - VV.y) * jV
+      }, IV)
+    }
+
+    function bV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fV;
+      return ZV({
+        zoom: VV.zoom,
+        x: VV.x + XV,
+        y: VV.y + PV
+      }, tV)
+    }
+  },
+  41524: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => IV
+    });
+    var tV = PV(70),
+      pV = PV(41496),
+      fV = PV(1452);
+
+    function IV(VV) {
+      let {
+        icon: XV
+      } = VV;
+      const PV = (0, tV.useCallback)((VV => {
+        null === VV || void 0 === VV || VV.replaceChildren((0, pV.b)(XV))
+      }), [XV]);
+      return (0, fV.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: PV
+      })
+    }
+  },
+  41496: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => lV,
+      e: () => CV
+    });
+    const tV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      pV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      fV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var IV = PV(41504);
+    const SV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var gV = PV(41508);
+    var jV = PV(41511);
+    var ZV = PV(41516);
+    const cV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    PV(70);
+    const bV = PV.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const kV = PV.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      LV = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var TV = PV(20396),
+      wV = PV(22460),
+      nV = PV(24846),
+      eV = PV(26417),
+      sV = PV(28148);
+    const YV = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: TV,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: wV,
+      cow: SV,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: PV(28163),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: tV,
+      fishing_1: tV,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: pV,
+      guardian_iron: fV,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: nV,
+      mines: eV,
+      mining_1: eV,
+      npc: IV,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: SV,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: pV,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: fV,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: gV,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: jV,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: ZV,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: bV,
+      quest_talk: kV,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: LV,
+      watermelon: sV
+    };
+
+    function UV(VV, XV) {
+      const PV = document.createElement("img");
+      return PV.className = XV, PV.src = VV, PV.alt = "", PV.draggable = !1, PV
+    }
+
+    function CV(VV) {
+      return Object.hasOwn(YV, VV) || VV.startsWith("npc_")
+    }
+
+    function lV(VV) {
+      var XV;
+      const PV = null !== (XV = YV[VV]) && void 0 !== XV ? XV : VV.startsWith("npc_") ? IV : LV;
+      if ("portal" !== VV) return UV(PV, "SkyblockMapIcon");
+      const tV = document.createElement("span");
+      tV.className = "SkyblockMapIcon Portal";
+      const pV = document.createElement("span");
+      return pV.className = "SkyblockMapIconTint", pV.style.maskImage = pV.style.webkitMaskImage = `url("${cV}")`, tV.append(UV(PV, "SkyblockMapIconLayer"), pV, UV(cV, "SkyblockMapIconLayer SkyblockMapIconShade")), tV
+    }
+  },
+  41639: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV
+    });
+    var tV = PV(4349),
+      pV = PV(1338);
+
+    function fV(VV, XV, PV) {
+      const {
+        t: fV
+      } = (0, pV.F)();
+      (0, tV.b)(15e3, PV);
+      const IV = Math.ceil((XV - Date.now()) / 6e4);
+      return IV <= 0 ? fV(VV.rotatesSoon) : IV < 60 ? fV(VV.rotatesMinutes, {
+        minutes: String(IV)
+      }) : fV(VV.rotatesHours, {
+        hours: String(Math.floor(IV / 60)),
+        minutes: String(IV % 60)
+      })
+    }
+  },
+  41641: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => pV
+    });
+    var tV = PV(39215);
+
+    function pV(VV, XV) {
+      VV.playSound(XV, (0, tV.g)("rpgHandleSmallLeather"), 1, 1), VV.playSound(XV, "chestOpen", .6, 1)
+    }
+  },
+  41617: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => SV
+    });
+    var tV = PV(70),
+      pV = PV(41625);
+    const fV = 4,
+      IV = .0015;
+
+    function SV(VV, XV, PV, SV) {
+      const [gV, jV] = (0, tV.useState)(pV.d);
+      (0, tV.useEffect)((() => {
+        jV(pV.d)
+      }), [PV]), (0, tV.useEffect)((() => {
+        const PV = VV.current;
+        if (!XV || !PV) return;
+        const tV = () => (0, pV.h)(PV.clientWidth, PV.clientHeight, SV),
+          gV = VV => {
+            const XV = PV.getBoundingClientRect();
+            return {
+              x: (VV.clientX - XV.left) / XV.width,
+              y: (VV.clientY - XV.top) / XV.height
+            }
+          },
+          ZV = new Map;
+        let cV = {
+            x: 0,
+            y: 0
+          },
+          bV = !1,
+          kV = 0;
+        const LV = VV => {
+            VV.preventDefault();
+            const XV = VV.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * VV.deltaY : VV.deltaY,
+              PV = gV(VV);
+            jV((VV => (0, pV.m)(VV, Math.exp(-XV * IV), PV.x, PV.y, tV())))
+          },
+          TV = VV => {
+            "mouse" === VV.pointerType && 0 !== VV.button || (ZV.set(VV.pointerId, gV(VV)), 1 === ZV.size && (cV = {
+              x: VV.clientX,
+              y: VV.clientY
+            }, bV = !1), kV = 0)
+          },
+          wV = VV => {
+            const XV = ZV.get(VV.pointerId);
+            if (!XV) return;
+            const IV = gV(VV);
+            if (ZV.set(VV.pointerId, IV), 2 === ZV.size) {
+              const [VV, XV] = [...ZV.values()], PV = Math.hypot(VV.x - XV.x, VV.y - XV.y);
+              if (kV > 0) {
+                const fV = PV / kV;
+                jV((PV => (0, pV.m)(PV, fV, (VV.x + XV.x) / 2, (VV.y + XV.y) / 2, tV())))
+              }
+              return kV = PV, void(bV = !0)
+            }!bV && Math.hypot(VV.clientX - cV.x, VV.clientY - cV.y) < fV || (bV || (bV = !0, PV.setPointerCapture(VV.pointerId)), jV((VV => (0, pV.l)(VV, IV.x - XV.x, IV.y - XV.y, tV()))))
+          },
+          nV = VV => {
+            ZV.delete(VV.pointerId), kV = 0
+          },
+          eV = VV => {
+            bV && (VV.stopPropagation(), VV.preventDefault(), bV = !1)
+          },
+          sV = new ResizeObserver((() => {
+            jV((VV => (0, pV.j)(VV, tV())))
+          }));
+        return sV.observe(PV), PV.addEventListener("wheel", LV, {
+          passive: !1
+        }), PV.addEventListener("pointerdown", TV), PV.addEventListener("pointermove", wV), PV.addEventListener("pointerup", nV), PV.addEventListener("pointercancel", nV), PV.addEventListener("click", eV, !0), () => {
+          sV.disconnect(), PV.removeEventListener("wheel", LV), PV.removeEventListener("pointerdown", TV), PV.removeEventListener("pointermove", wV), PV.removeEventListener("pointerup", nV), PV.removeEventListener("pointercancel", nV), PV.removeEventListener("click", eV, !0)
+        }
+      }), [VV, XV, PV, SV]);
+      return {
+        view: gV,
+        zoomBy: XV => {
+          const PV = VV.current;
+          PV && jV((VV => (0, pV.m)(VV, XV, .5, .5, (0, pV.h)(PV.clientWidth, PV.clientHeight, SV))))
+        }
+      }
+    }
+  },
+  36489: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => pV,
+      c: () => IV
+    });
+    const tV = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function pV(VV) {
+      let XV, PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof VV) {
+        if (!Number.isFinite(VV)) return "0";
+        if (Math.abs(VV) < 100) {
+          const XV = VV < 0 ? "-" : "",
+            PV = Math.abs(VV);
+          return PV >= 10 ? `${XV}${PV.toFixed(1).replace(/\.0$/,"")}` : `${XV}${PV.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        XV = BigInt(Math.floor(VV))
+      } else XV = VV;
+      const pV = XV < 0n ? -XV : XV,
+        fV = XV < 0n ? "-" : "",
+        IV = pV.toString();
+      if (IV.length <= PV) return `${fV}${IV}`;
+      const SV = 3 * Math.floor((IV.length - 1) / 3);
+      if (SV < 3) return `${fV}${IV}`;
+      if (SV > 3 * tV.length) {
+        const VV = IV[0],
+          XV = IV.slice(1, 3).replace(/0+$/, "");
+        return `${fV}${XV?`${VV}.${XV}`:VV}e${IV.length-1}`
+      }
+      const {
+        threshold: gV,
+        suffix: jV
+      } = tV[tV.length - SV / 3], ZV = pV / gV, cV = Number(1000n * (pV % gV) / gV), bV = Number(ZV) + cV / 1e3;
+      let kV;
+      return kV = bV >= 100 ? Math.floor(bV).toString() : bV >= 10 ? bV.toFixed(1).replace(/\.0$/, "") : bV.toFixed(2).replace(/\.?0+$/, ""), `${fV}${kV}${jV}`
+    }
+    const fV = tV.map((VV => {
+      let {
+        threshold: XV,
+        suffix: PV
+      } = VV;
+      return {
+        threshold: Number(XV),
+        suffix: PV
+      }
+    })).filter((VV => {
+      let {
+        threshold: XV
+      } = VV;
+      return Number.isFinite(XV)
+    }));
+
+    function IV(VV) {
+      const XV = Math.abs(VV),
+        PV = VV < 0 ? "-" : "";
+      for (const {
+          threshold: tV,
+          suffix: pV
+        }
+        of fV)
+        if (XV >= tV) {
+          const VV = XV / tV;
+          if (VV >= 1e3) return `${PV}${XV.toExponential(2).replace("e+","e")}`;
+          let fV;
+          return fV = VV >= 100 ? Math.floor(VV).toString() : VV >= 10 ? VV.toFixed(1).replace(/\.0$/, "") : VV.toFixed(2).replace(/\.?0+$/, ""), `${PV}${fV}${pV}`
+        } return `${PV}${XV}`
+    }
+  },
+  20396: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  },
+  22460: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  24846: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  26417: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  28148: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  28163: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  41504: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  41508: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  41511: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  41516: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

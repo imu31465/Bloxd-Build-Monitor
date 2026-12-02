@@ -1,255 +1,255 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  38677: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => KF
+  39159: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => gV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(51),
-      WF = pF(5738),
-      tF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(70),
+      IV = PV(5895),
+      SV = PV(1452);
 
-    function KF(FF) {
+    function gV(VV) {
       let {
-        locked: jF,
-        children: pF
-      } = FF;
-      const HF = (0, vF.useRef)(null),
-        KF = (0, WF.d)(HF, "y");
-      return (0, tF.jsx)("div", {
-        ref: HF,
-        className: oF()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: KF.before,
-          CreateCustomLobbyBodyMoreBelow: KF.after
+        locked: XV,
+        children: PV
+      } = VV;
+      const tV = (0, fV.useRef)(null),
+        gV = (0, IV.d)(tV, "y");
+      return (0, SV.jsx)("div", {
+        ref: tV,
+        className: pV()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: gV.before,
+          CreateCustomLobbyBodyMoreBelow: gV.after
         }),
-        "data-pad-ignore": jF || void 0,
-        children: pF
+        "data-pad-ignore": XV || void 0,
+        children: PV
       })
     }
   },
-  38834: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      showFirstWorldSetupPopup: () => sF
+  39323: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      showFirstWorldSetupPopup: () => TV
     });
-    pF(6207), pF(38670);
-    var HF = pF(5785),
-      oF = pF(51),
-      vF = pF(5744),
-      WF = pF(1314),
-      tF = pF(1571),
-      KF = pF(38677),
-      zF = pF(6209),
-      CF = pF(1665),
-      qF = pF(5120),
-      gF = pF(38674),
-      iF = pF(5776),
-      lF = pF(1429);
+    PV(6368), PV(39139);
+    var tV = PV(5944),
+      pV = PV(70),
+      fV = PV(5901),
+      IV = PV(1338),
+      SV = PV(1634),
+      gV = PV(39159),
+      jV = PV(6374),
+      ZV = PV(1736),
+      cV = PV(2609),
+      bV = PV(39154),
+      kV = PV(5936),
+      LV = PV(1452);
 
-    function sF(FF) {
-      const jF = {
+    function TV(VV) {
+      const XV = {
         requested: !1,
         closed: !1
       };
-      tF.NotificationProvider.showCustomPopup({
-        body: pF => (0, lF.jsx)(ZF, {
-          flow: jF,
-          close: pF,
-          ...FF
+      SV.NotificationProvider.showCustomPopup({
+        body: PV => (0, LV.jsx)(wV, {
+          flow: XV,
+          close: PV,
+          ...VV
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          jF.closed = !0, jF.requested || (0, iF.c)()
+          XV.closed = !0, XV.requested || (0, kV.f)()
         }
       })
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        flow: jF,
-        close: pF,
-        onCreating: tF,
-        onCreated: sF,
-        onFailedClosed: ZF,
-        join: yF
-      } = FF;
+        flow: XV,
+        close: PV,
+        onCreating: SV,
+        onCreated: TV,
+        onFailedClosed: wV,
+        join: nV
+      } = VV;
       const {
-        t: JF
-      } = (0, WF.C)(), [RF, DF] = (0, oF.useState)(HF.r), [hF, bF] = (0, oF.useState)(!1), [OF, YF] = (0, oF.useState)(""), XF = (0, qF.b)();
-      (0, oF.useEffect)((() => {
-        (0, iF.i)()
+        t: eV
+      } = (0, IV.F)(), [sV, YV] = (0, pV.useState)(tV.v), [UV, CV] = (0, pV.useState)(!1), [lV, EV] = (0, pV.useState)(""), OV = (0, cV.b)();
+      (0, pV.useEffect)((() => {
+        (0, kV.n)()
       }), []);
-      const QF = FF => ({
-        isEnabled: () => RF.plugins[FF],
-        gR: jF => {
-          (0, iF.e)({
-            plugin: FF,
-            enabled: jF
-          }), DF({
-            ...RF,
+      const FV = VV => ({
+        isEnabled: () => sV.plugins[VV],
+        bC: XV => {
+          (0, kV.h)({
+            plugin: VV,
+            enabled: XV
+          }), YV({
+            ...sV,
             plugins: {
-              ...RF.plugins,
-              [FF]: jF
+              ...sV.plugins,
+              [VV]: XV
             }
           })
         }
       });
-      return (0, lF.jsxs)("div", {
+      return (0, LV.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, lF.jsx)("div", {
+        children: [(0, LV.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, lF.jsx)("div", {
+          children: (0, LV.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: JF("homePage:myWorld")
+            children: eV("homePage:myWorld")
           })
-        }), (0, lF.jsx)(KF.e, {
-          locked: hF,
-          children: (0, lF.jsxs)("div", {
+        }), (0, LV.jsx)(gV.e, {
+          locked: UV,
+          children: (0, LV.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, lF.jsx)(gF.d, {
-              value: RF.defaultGamemode,
-              onChange: FF => {
-                (0, HF.v)(FF) && FF !== RF.defaultGamemode && ((0, iF.e)({
-                  defaultGamemode: FF
-                }), DF({
-                  ...RF,
-                  defaultGamemode: FF
+            children: [(0, LV.jsx)(bV.c, {
+              value: sV.defaultGamemode,
+              onChange: VV => {
+                (0, tV.y)(VV) && VV !== sV.defaultGamemode && ((0, kV.h)({
+                  defaultGamemode: VV
+                }), YV({
+                  ...sV,
+                  defaultGamemode: VV
                 }))
               },
               showAll: !1,
-              disabled: hF
-            }), (0, lF.jsx)(gF.f, {
-              mapTypes: HF.f,
-              value: RF.mapType,
-              onChange: FF => {
-                (0, HF.w)(FF) && FF !== RF.mapType && ((0, iF.e)({
-                  mapType: FF
-                }), DF({
-                  ...RF,
-                  mapType: FF
+              disabled: UV
+            }), (0, LV.jsx)(bV.f, {
+              mapTypes: tV.i,
+              value: sV.mapType,
+              onChange: VV => {
+                (0, tV.B)(VV) && VV !== sV.mapType && ((0, kV.h)({
+                  mapType: VV
+                }), YV({
+                  ...sV,
+                  mapType: VV
                 }))
               },
               showAll: !1,
-              disabled: hF
-            }), (0, lF.jsx)(zF.e, {
+              disabled: UV
+            }), (0, LV.jsx)(jV.c, {
               callbacks: {
-                dayNight: QF("dayNight"),
-                fallDamage: QF("fallDamage"),
-                survivalGuns: QF("survivalGuns")
+                dayNight: FV("dayNight"),
+                fallDamage: FV("fallDamage"),
+                survivalGuns: FV("survivalGuns")
               },
-              disabled: hF,
+              disabled: UV,
               advancedMode: !1
             })]
           })
-        }), (0, lF.jsxs)("div", {
+        }), (0, LV.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, lF.jsx)(CF.l, {
+          children: [(0, LV.jsx)(ZV.k, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: hF,
+            loading: UV,
             onClick: () => {
-              jF.requested = !0, bF(!0), tF(!0), YF(""), (0, iF.f)(RF), vF.c.createPersonalWorld(RF).then((FF => {
-                tF(!1);
-                const HF = sF(FF);
-                !jF.closed && XF.current ? (pF(), yF(FF)) : HF || (0, iF.c)()
-              }), (FF => {
-                if (console.error("Failed to create personal world:", FF), tF(!1), jF.requested = !1, jF.closed || !XF.current) return (0, iF.c)(), void ZF(FF);
-                YF(FF.message), bF(!1)
+              XV.requested = !0, CV(!0), SV(!0), EV(""), (0, kV.k)(sV), fV.d.createPersonalWorld(sV).then((VV => {
+                SV(!1);
+                const tV = TV(VV);
+                !XV.closed && OV.current ? (PV(), nV(VV)) : tV || (0, kV.f)()
+              }), (VV => {
+                if (console.error("Failed to create personal world:", VV), SV(!1), XV.requested = !1, XV.closed || !OV.current) return (0, kV.f)(), void wV(VV);
+                EV(VV.message), CV(!1)
               }))
             },
-            children: JF("general:play")
-          }), OF && (0, lF.jsx)("div", {
+            children: eV("general:play")
+          }), lV && (0, LV.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: OF
+            children: lV
           })]
         })]
       })
     }
   },
-  6209: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => zF
+  6374: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => jV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(5785),
-      WF = pF(1314),
-      tF = pF(1429);
-    const KF = [...vF.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(5944),
+      IV = PV(1338),
+      SV = PV(1452);
+    const gV = [...fV.m, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function zF(FF) {
+    function jV(VV) {
       const {
-        disabled: jF,
-        hideWrapper: pF
-      } = FF, {
-        t: HF
-      } = (0, WF.C)(), zF = FF.advancedMode ? KF.map((jF => [jF, FF.callbacks[jF]])) : vF.i.map((jF => [jF, FF.callbacks[jF]])), qF = (0, tF.jsx)("div", {
-        className: oF()("PluginsGrid", {
-          SectionBody: !pF
+        disabled: XV,
+        hideWrapper: PV
+      } = VV, {
+        t: tV
+      } = (0, IV.F)(), jV = VV.advancedMode ? gV.map((XV => [XV, VV.callbacks[XV]])) : fV.m.map((XV => [XV, VV.callbacks[XV]])), cV = (0, SV.jsx)("div", {
+        className: pV()("PluginsGrid", {
+          SectionBody: !PV
         }),
-        children: zF.map((FF => {
-          let [pF, HF] = FF;
-          return (0, tF.jsx)(CF, {
-            plugin: pF,
-            callbacks: HF,
-            disabled: jF
-          }, pF)
+        children: jV.map((VV => {
+          let [PV, tV] = VV;
+          return (0, SV.jsx)(ZV, {
+            plugin: PV,
+            callbacks: tV,
+            disabled: XV
+          }, PV)
         }))
       });
-      return pF ? qF : (0, tF.jsxs)("div", {
+      return PV ? cV : (0, SV.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, tF.jsx)("div", {
+        children: [(0, SV.jsx)("div", {
           className: "SectionTitle",
-          children: HF("worldBuilder:pluginsSection")
-        }), qF]
+          children: tV("worldBuilder:pluginsSection")
+        }), cV]
       })
     }
 
-    function CF(FF) {
+    function ZV(VV) {
       let {
-        plugin: jF,
+        plugin: XV,
         callbacks: {
-          isEnabled: pF,
-          gR: HF
+          isEnabled: PV,
+          bC: tV
         },
-        disabled: vF
-      } = FF;
+        disabled: fV
+      } = VV;
       const {
-        t: KF
-      } = (0, WF.C)(), zF = pF();
-      return (0, tF.jsxs)("div", {
-        className: oF()("PluginCard", {
-          PluginCardEnabled: zF,
-          PluginCardDisabledForm: vF
+        t: gV
+      } = (0, IV.F)(), jV = PV();
+      return (0, SV.jsxs)("div", {
+        className: pV()("PluginCard", {
+          PluginCardEnabled: jV,
+          PluginCardDisabledForm: fV
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": vF || void 0,
+        "aria-disabled": fV || void 0,
         onClick: () => {
-          vF || HF(!zF)
+          fV || tV(!jV)
         },
-        children: [(0, tF.jsx)("div", {
+        children: [(0, SV.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, tF.jsx)("img", {
-            src: `/textures/games/classic/customGames/${jF}.png`,
-            alt: jF
+          children: (0, SV.jsx)("img", {
+            src: `/textures/games/classic/customGames/${XV}.png`,
+            alt: XV
           })
-        }), (0, tF.jsxs)("div", {
+        }), (0, SV.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, tF.jsx)("div", {
+          children: [(0, SV.jsx)("div", {
             className: "PluginCardTitle",
-            children: KF(qF[jF])
-          }), (0, tF.jsx)("div", {
+            children: gV(cV[XV])
+          }), (0, SV.jsx)("div", {
             className: "PluginCardDescription",
-            children: KF(gF[jF])
+            children: gV(bV[XV])
           })]
-        }), (0, tF.jsx)("span", {
+        }), (0, SV.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: KF(zF ? "general:on" : "general:off")
+          children: gV(jV ? "general:on" : "general:off")
         })]
       })
     }
-    const qF = {
+    const cV = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -258,7 +258,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      gF = {
+      bV = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -268,97 +268,97 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  38674: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => zF,
-      f: () => CF
+  39154: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => jV,
+      f: () => ZV
     });
-    pF(51);
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(5785),
-      WF = pF(344),
-      tF = pF(1314),
-      KF = pF(1429);
+    PV(70);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(5944),
+      IV = PV(396),
+      SV = PV(1338),
+      gV = PV(1452);
 
-    function zF(FF) {
+    function jV(VV) {
       let {
-        value: jF,
-        onChange: pF,
-        showAll: HF,
-        disabled: zF = !1
-      } = FF;
+        value: XV,
+        onChange: PV,
+        showAll: tV,
+        disabled: jV = !1
+      } = VV;
       const {
-        t: CF
-      } = (0, tF.C)();
-      return (0, KF.jsxs)("div", {
-        className: oF()("BloxdForm GamemodeForm", {
-          BasicOptions: !HF
+        t: ZV
+      } = (0, SV.F)();
+      return (0, gV.jsxs)("div", {
+        className: pV()("BloxdForm GamemodeForm", {
+          BasicOptions: !tV
         }),
-        children: [(0, KF.jsx)("div", {
+        children: [(0, gV.jsx)("div", {
           className: "SectionTitle",
-          children: CF("classic:defaultGamemode")
-        }), (0, KF.jsx)("div", {
+          children: ZV("classic:defaultGamemode")
+        }), (0, gV.jsx)("div", {
           className: "SectionBody",
-          children: vF.B.map((FF => HF || (0, vF.v)(FF) ? (0, KF.jsx)("button", {
+          children: fV.H.map((VV => tV || (0, fV.y)(VV) ? (0, gV.jsx)("button", {
             type: "button",
-            className: oF()("WorldGamemode", {
-              Selected: jF === FF
+            className: pV()("WorldGamemode", {
+              Selected: XV === VV
             }),
-            disabled: zF,
+            disabled: jV,
             onClick: () => {
-              pF(FF)
+              PV(VV)
             },
             style: {
-              "--background-image": `url(${WF.y[FF]})`
+              "--background-image": `url(${IV.t[VV]})`
             },
-            children: WF.w[FF]
-          }, FF) : null))
+            children: IV.s[VV]
+          }, VV) : null))
         })]
       })
     }
 
-    function CF(FF) {
+    function ZV(VV) {
       let {
-        mapTypes: jF,
-        value: pF,
-        onChange: HF,
-        showAll: zF,
-        disabled: CF = !1,
-        children: qF
-      } = FF;
+        mapTypes: XV,
+        value: PV,
+        onChange: tV,
+        showAll: jV,
+        disabled: ZV = !1,
+        children: cV
+      } = VV;
       const {
-        t: gF
-      } = (0, tF.C)();
-      return (0, KF.jsxs)("div", {
-        className: oF()("BloxdForm MapTypeForm", {
-          BasicOptions: !zF
+        t: bV
+      } = (0, SV.F)();
+      return (0, gV.jsxs)("div", {
+        className: pV()("BloxdForm MapTypeForm", {
+          BasicOptions: !jV
         }),
-        children: [(0, KF.jsx)("div", {
+        children: [(0, gV.jsx)("div", {
           className: "SectionTitle",
-          children: gF("customLobby:mapType")
-        }), (0, KF.jsx)("div", {
+          children: bV("customLobby:mapType")
+        }), (0, gV.jsx)("div", {
           className: "SectionBody",
-          children: jF.map((FF => zF || (0, vF.w)(FF) ? (0, KF.jsx)("button", {
+          children: XV.map((VV => jV || (0, fV.B)(VV) ? (0, gV.jsx)("button", {
             type: "button",
-            className: oF()("MapType", {
-              Selected: pF === FF
+            className: pV()("MapType", {
+              Selected: PV === VV
             }),
-            disabled: CF,
+            disabled: ZV,
             onClick: () => {
-              HF(FF)
+              tV(VV)
             },
             style: {
-              "--background-image": `url(${WF.o[FF]})`
+              "--background-image": `url(${IV.k[VV]})`
             },
-            children: WF.l[FF]
-          }, FF) : null))
-        }), qF]
+            children: IV.j[VV]
+          }, VV) : null))
+        }), cV]
       })
     }
   },
-  6207: () => {},
-  38670: () => {}
+  6368: () => {},
+  39139: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

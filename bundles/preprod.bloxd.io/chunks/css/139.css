@@ -23,6 +23,19 @@
   pointer-events: none
 }
 
+.GameInformation .GameInformationDescription {
+  color: #cfcfcf;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  max-width: 50rem;
+  text-align: center
+}
+
+.GameInformation .GameInformationDescriptionBelow {
+  display: none
+}
+
 .GameInformation .GameInformationInner {
   align-items: flex-start;
   box-sizing: border-box;
@@ -535,13 +548,7 @@
 }
 
 .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationDescription {
-  color: #cfcfcf;
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin: 0;
-  max-width: 50rem;
-  min-height: 2rem;
-  text-align: center
+  min-height: 2rem
 }
 
 .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows {
@@ -1344,7 +1351,7 @@
 @media(pointer:coarse) {
   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyAdvancedToggle .ClickableOtherInput:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -1373,7 +1380,7 @@
 @media(pointer:coarse) {
   .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 
@@ -1475,7 +1482,7 @@
   .BloxdForm.MapTypeForm .SectionBody .MapType:before,
   .BloxdForm.MapTypeForm .SectionBody .WorldGamemode:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

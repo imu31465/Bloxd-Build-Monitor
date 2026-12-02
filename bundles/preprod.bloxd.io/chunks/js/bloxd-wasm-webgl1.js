@@ -1,2078 +1,2078 @@
 export const id = 7;
 export const ids = [7];
 export const modules = {
-  44444: (FF, jF, pF) => {
-    FF.exports = pF.p + "static/media/bloxd_wasm_webgl1_bg.5146fdcb03741de9b945.wasm"
+  44921: (VV, XV, PV) => {
+    VV.exports = PV.p + "static/media/bloxd_wasm_webgl1_bg.04bfd4a569b4492f97fd.wasm"
   },
-  44437: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      bloxdWasmWebgl1: () => Ej
+  44912: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      bloxdWasmWebgl1: () => DX
     });
-    var HF = {};
-    pF.r(HF), pF.d(HF, {
-      Wy: () => oF,
-      hvF: () => vF,
-      Renderer: () => WF,
-      aq: () => tF,
-      default: () => Vj,
-      initSync: () => aj,
-      Vq: () => KF,
-      gL: () => zF,
-      WvF: () => CF,
-      Eq: () => qF,
-      dq: () => gF,
-      nq: () => iF,
-      Bq: () => lF,
-      Aq: () => sF,
-      Uq: () => ZF,
-      eq: () => yF,
-      bvF: () => JF,
-      Zy: () => RF,
-      cq: () => DF,
-      OvF: () => hF,
-      YvF: () => bF,
-      XvF: () => OF,
-      QvF: () => YF,
-      mvF: () => XF,
-      IvF: () => QF,
-      wV: () => mF,
-      jvF: () => IF,
-      MvF: () => MF,
-      TvF: () => TF,
-      ovF: () => LF,
-      rq: () => xF,
-      kq: () => fF
+    var tV = {};
+    PV.r(tV), PV.d(tV, {
+      Xn: () => pV,
+      OfV: () => fV,
+      Renderer: () => IV,
+      eg: () => SV,
+      default: () => vX,
+      initSync: () => uX,
+      cc: () => gV,
+      JB: () => jV,
+      ZfV: () => ZV,
+      ec: () => cV,
+      ac: () => bV,
+      vc: () => kV,
+      Dc: () => LV,
+      Bc: () => TV,
+      Qc: () => wV,
+      oc: () => nV,
+      FfV: () => eV,
+      bn: () => sV,
+      Jc: () => YV,
+      KfV: () => UV,
+      rfV: () => CV,
+      WfV: () => lV,
+      dfV: () => EV,
+      afV: () => OV,
+      ifV: () => FV,
+      OJ: () => KV,
+      ffV: () => rV,
+      zfV: () => WV,
+      ufV: () => dV,
+      gfV: () => aV,
+      Rc: () => iV,
+      Mc: () => zV
     });
-    class oF {
+    class pV {
       __destroy_into_raw() {
-        const FF = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, BF.unregister(this), FF
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, oV.unregister(this), VV
       }
       free() {
-        const FF = this.__destroy_into_raw();
-        Lj.hxZV(FF, 0)
+        const VV = this.__destroy_into_raw();
+        aX.mhAB(VV, 0)
       }
-      static HvF() {
-        return Lj.GWhZ() >>> 0
+      static SfV() {
+        return aX.IhKs() >>> 0
       }
-      LvF() {
-        return Lj.pEgU(this.__wbg_ptr)
+      vfV() {
+        return aX.fiGD(this.__wbg_ptr)
       }
-      xvF() {
-        return Lj.yNbU(this.__wbg_ptr) >>> 0
+      DfV() {
+        return aX.ulD4(this.__wbg_ptr) >>> 0
       }
-      fvF(FF, jF, pF) {
-        return Lj.l7Pp(this.__wbg_ptr, FF, jF, pF) >>> 0
+      QfV(VV, XV, PV) {
+        return aX.ayrz(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      Hi(FF, jF, pF) {
-        return Lj.nS03(this.__wbg_ptr, FF, jF, pF) >>> 0
+      Xk(VV, XV, PV) {
+        return aX.lwxW(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      avF() {
-        return Lj.QrXX(this.__wbg_ptr) >>> 0
+      ofV() {
+        return aX.SUgF(this.__wbg_ptr) >>> 0
       }
-      VvF(FF, jF, pF, HF, oF, vF, WF) {
-        return Lj.lgAI(this.__wbg_ptr, FF, jF, pF, HF, oF, vF, WF)
+      hfV(VV, XV, PV, tV, pV, fV, IV) {
+        return aX.z8Id(this.__wbg_ptr, VV, XV, PV, tV, pV, fV, IV)
       }
-      EvF(FF, jF, pF) {
-        return Lj.vrKX(this.__wbg_ptr, FF, jF, pF) >>> 0
+      qfV(VV, XV, PV) {
+        return aX.z40i(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      nvF() {
-        return Lj.r143(this.__wbg_ptr) >>> 0
+      GfV() {
+        return aX.kMBO(this.__wbg_ptr) >>> 0
       }
-      BvF() {
-        return Lj.ju1x(this.__wbg_ptr) >>> 0
+      JfV() {
+        return aX.Qlp1(this.__wbg_ptr) >>> 0
       }
-      UvF() {
-        return Lj.AXyg(this.__wbg_ptr) >>> 0
+      RfV() {
+        return aX.Hp3a(this.__wbg_ptr) >>> 0
       }
-      craft(FF, jF, pF) {
-        return Lj.zo5c(this.__wbg_ptr, FF, jF, pF) >>> 0
+      craft(VV, XV, PV) {
+        return aX.RPf5(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      evF(FF, jF, pF) {
-        return Lj.p8tR(this.__wbg_ptr, FF, jF, pF) >>> 0
+      MfV(VV, XV, PV) {
+        return aX.pFmR(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      GvF() {
-        return Lj.g5BE(this.__wbg_ptr) >>> 0
+      AfV() {
+        return aX.h4cA(this.__wbg_ptr) >>> 0
       }
-      SvF(FF) {
-        return Lj.ROJN(this.__wbg_ptr, FF) >>> 0
+      yfV(VV) {
+        return aX.MLQw(this.__wbg_ptr, VV) >>> 0
       }
-      wvF(FF, jF, pF, HF, oF, vF) {
-        return Lj.MtTA(this.__wbg_ptr, FF, jF, pF, HF, oF, vF) >>> 0
+      xfV(VV, XV, PV, tV, pV, fV) {
+        return aX.NMpk(this.__wbg_ptr, VV, XV, PV, tV, pV, fV) >>> 0
       }
-      cvF() {
-        return Lj.o7rR(this.__wbg_ptr) >>> 0
+      HfV() {
+        return aX.KnV9(this.__wbg_ptr) >>> 0
       }
-      uvF() {
-        return Lj.DAzn(this.__wbg_ptr) >>> 0
+      mfV() {
+        return aX.Jc6u(this.__wbg_ptr) >>> 0
       }
-      rvF(FF) {
-        return Lj.PnIu(this.__wbg_ptr, FF) >>> 0
+      VIV(VV) {
+        return aX.pDcW(this.__wbg_ptr, VV) >>> 0
       }
-      kvF(FF) {
-        return Lj.JKbF(this.__wbg_ptr, FF) >>> 0
+      XIV(VV) {
+        return aX.PHzT(this.__wbg_ptr, VV) >>> 0
       }
-      PvF(FF) {
-        return Lj.j1Sf(this.__wbg_ptr, FF) >>> 0
+      PIV(VV) {
+        return aX.VDA7(this.__wbg_ptr, VV) >>> 0
       }
-      NvF(FF) {
-        return Lj.SqhT(this.__wbg_ptr, FF) >>> 0
+      tIV(VV) {
+        return aX.FmLy(this.__wbg_ptr, VV) >>> 0
       }
-      FWF(FF) {
-        return Lj.EpPl(this.__wbg_ptr, FF) >>> 0
+      pIV(VV) {
+        return aX.tNQ3(this.__wbg_ptr, VV) >>> 0
       }
-      pvF() {
-        const FF = Lj.KlnU(this.__wbg_ptr);
-        var jF = PF(FF[0], FF[1]).slice();
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      IfV() {
+        const VV = aX.GFi4(this.__wbg_ptr);
+        var XV = HV(VV[0], VV[1]).slice();
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      frame(FF, jF, pF, HF, oF, vF) {
-        return Lj.QmWr(this.__wbg_ptr, FF, jF, pF, HF, oF, vF) >>> 0
+      frame(VV, XV, PV, tV, pV, fV) {
+        return aX.Lhhe(this.__wbg_ptr, VV, XV, PV, tV, pV, fV) >>> 0
       }
-      HWF(FF) {
-        return 0 !== Lj.YMBy(this.__wbg_ptr, FF)
+      SIV(VV) {
+        return 0 !== aX.YdPS(this.__wbg_ptr, VV)
       }
-      ly() {
-        return Lj.VT53(this.__wbg_ptr) >>> 0
+      Zn() {
+        return aX.K5bF(this.__wbg_ptr) >>> 0
       }
-      oWF(FF, jF) {
-        return Lj.GG1m(this.__wbg_ptr, FF, jF) >>> 0
+      gIV(VV, XV) {
+        return aX.styA(this.__wbg_ptr, VV, XV) >>> 0
       }
-      vWF(FF) {
-        return Lj.JCIr(this.__wbg_ptr, FF) >>> 0
+      jIV(VV) {
+        return aX.gdD2(this.__wbg_ptr, VV) >>> 0
       }
-      Gi() {
-        return Lj.ht3s(this.__wbg_ptr) >>> 0
+      hk() {
+        return aX.fjaH(this.__wbg_ptr) >>> 0
       }
-      WWF() {
-        return Lj.DVtY(this.__wbg_ptr) >>> 0
+      ZIV() {
+        return aX.Yfnp(this.__wbg_ptr) >>> 0
       }
-      ig() {
-        return Lj.hFIk(this.__wbg_ptr) >>> 0
+      jb() {
+        return aX.eH4m(this.__wbg_ptr) >>> 0
       }
-      tWF(FF, jF, pF, HF, oF) {
-        return Lj.dpkp(this.__wbg_ptr, FF, jF, pF, HF, oF) >>> 0
+      cIV(VV, XV, PV, tV, pV) {
+        return aX.PKOQ(this.__wbg_ptr, VV, XV, PV, tV, pV) >>> 0
       }
-      KWF(FF, jF, pF) {
-        return Lj.tR3F(this.__wbg_ptr, FF, jF, pF) >>> 0
+      bIV(VV, XV, PV) {
+        return aX.PYlu(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      zWF(FF, jF, pF, HF) {
-        return Lj.dWh2(this.__wbg_ptr, FF, jF, pF, HF) >>> 0
+      kIV(VV, XV, PV, tV) {
+        return aX.ooTy(this.__wbg_ptr, VV, XV, PV, tV) >>> 0
       }
-      CWF(FF, jF, pF) {
-        return Lj.Jvsw(this.__wbg_ptr, FF, jF, pF) >>> 0
+      LIV(VV, XV, PV) {
+        return aX.bJa6(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      qWF(FF, jF) {
-        return Lj.vlMw(this.__wbg_ptr, FF, jF) >>> 0
+      TIV(VV, XV) {
+        return aX.kqdn(this.__wbg_ptr, VV, XV) >>> 0
       }
-      gWF(FF) {
-        return Lj.xJ9u(this.__wbg_ptr, FF) >>> 0
+      wIV(VV) {
+        return aX.SZDH(this.__wbg_ptr, VV) >>> 0
       }
-      lL() {
-        return Lj.L08V(this.__wbg_ptr) >>> 0
+      bq() {
+        return aX.rmB0(this.__wbg_ptr) >>> 0
       }
-      iWF() {
-        return Lj.Cs1y(this.__wbg_ptr) >>> 0
+      nIV() {
+        return aX.zwSd(this.__wbg_ptr) >>> 0
       }
-      Ky() {
-        return Lj.sbqz(this.__wbg_ptr) >>> 0
+      tn() {
+        return aX.jyHn(this.__wbg_ptr) >>> 0
       }
-      lWF(FF) {
-        return Lj.lqxe(this.__wbg_ptr, FF) >>> 0
+      eIV(VV) {
+        return aX.qezx(this.__wbg_ptr, VV) >>> 0
       }
-      sWF() {
-        return Lj.eV64(this.__wbg_ptr) >>> 0
+      sIV() {
+        return aX.CzFd(this.__wbg_ptr) >>> 0
       }
-      ZWF() {
-        return Lj.vLYZ(this.__wbg_ptr) >>> 0
+      YIV() {
+        return aX.pT5f(this.__wbg_ptr) >>> 0
       }
-      constructor(FF, jF) {
-        const pF = Lj.NV2d(FF, jF);
-        return this.__wbg_ptr = pF, BF.register(this, this.__wbg_ptr, this), this
+      constructor(VV, XV) {
+        const PV = aX.uTBH(VV, XV);
+        return this.__wbg_ptr = PV, oV.register(this, this.__wbg_ptr, this), this
       }
-      yWF(FF) {
-        return Lj.VIzH(this.__wbg_ptr, FF) >>> 0
+      UIV(VV) {
+        return aX.eiEO(this.__wbg_ptr, VV) >>> 0
       }
-      hy() {
-        return Lj.gtZF(this.__wbg_ptr) >>> 0
+      sn() {
+        return aX.EexM(this.__wbg_ptr) >>> 0
       }
-      JWF(FF, jF) {
-        return Lj.L01K(this.__wbg_ptr, FF, jF) >>> 0
+      CIV(VV, XV) {
+        return aX.PCbz(this.__wbg_ptr, VV, XV) >>> 0
       }
-      hWF(FF) {
-        return Lj.aXoF(this.__wbg_ptr, FF) >>> 0
+      EIV(VV) {
+        return aX.phGm(this.__wbg_ptr, VV) >>> 0
       }
-      bWF(FF, jF, pF, HF) {
-        return Lj.F4QU(this.__wbg_ptr, FF, jF, pF, HF) >>> 0
+      OIV(VV, XV, PV, tV) {
+        return aX.LSAe(this.__wbg_ptr, VV, XV, PV, tV) >>> 0
       }
-      DWF(FF) {
-        return Lj.u8Yy(this.__wbg_ptr, FF) >>> 0
+      lIV(VV) {
+        return aX.qH1M(this.__wbg_ptr, VV) >>> 0
       }
-      OWF() {
-        Lj.xTF1(this.__wbg_ptr)
+      FIV() {
+        aX.DKdU(this.__wbg_ptr)
       }
-      YWF() {
-        Lj.R7kn(this.__wbg_ptr)
+      KIV() {
+        aX.VBcn(this.__wbg_ptr)
       }
-      ty(FF, jF) {
-        return Lj.O3mX(this.__wbg_ptr, FF, jF) >>> 0
+      Pn(VV, XV) {
+        return aX.wGSc(this.__wbg_ptr, VV, XV) >>> 0
       }
-      XWF(FF) {
-        Lj.OE1R(this.__wbg_ptr, FF)
+      rIV(VV) {
+        aX.iEbq(this.__wbg_ptr, VV)
       }
-      QWF(FF) {
-        return Lj.mszR(this.__wbg_ptr, FF)
+      WIV(VV) {
+        return aX.PBpG(this.__wbg_ptr, VV)
       }
-      mWF() {
-        return Lj.rwTL(this.__wbg_ptr) >>> 0
+      dIV() {
+        return aX.FKjt(this.__wbg_ptr) >>> 0
       }
-      qy() {
-        return Lj.xNwk(this.__wbg_ptr) >>> 0
+      Sn() {
+        return aX.YYVJ(this.__wbg_ptr) >>> 0
       }
-      TWF() {
-        return Lj.sYq1(this.__wbg_ptr) >>> 0
+      iIV() {
+        return aX.vPNI(this.__wbg_ptr) >>> 0
       }
-      AvF(FF) {
-        return Lj.NaeT(this.__wbg_ptr, FF) >>> 0
+      NfV(VV) {
+        return aX.YnKS(this.__wbg_ptr, VV) >>> 0
       }
-      LWF(FF) {
-        return Lj.dtjg(this.__wbg_ptr, FF) >>> 0
+      zIV(VV) {
+        return aX.D33E(this.__wbg_ptr, VV) >>> 0
       }
-      xWF(FF) {
-        return Lj.LrOX(this.__wbg_ptr, FF) >>> 0
+      uIV(VV) {
+        return aX.qMQe(this.__wbg_ptr, VV) >>> 0
       }
-      fWF(FF) {
-        return Lj.zens(this.__wbg_ptr, FF) >>> 0
+      vIV(VV) {
+        return aX.pLxJ(this.__wbg_ptr, VV) >>> 0
       }
-      salvage(FF, jF, pF) {
-        return Lj.iGjS(this.__wbg_ptr, FF, jF, pF) >>> 0
+      salvage(VV, XV, PV) {
+        return aX.RUaV(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      aWF(FF) {
-        return Lj.Cbsn(this.__wbg_ptr, FF) >>> 0
+      BIV(VV) {
+        return aX.FyjV(this.__wbg_ptr, VV) >>> 0
       }
-      VWF() {
-        return Lj.ajxy(this.__wbg_ptr) >>> 0
+      QIV() {
+        return aX.J1Me(this.__wbg_ptr) >>> 0
       }
-      EWF(FF) {
-        return Lj.wfZw(this.__wbg_ptr, FF) >>> 0
+      oIV(VV) {
+        return aX.Xgxk(this.__wbg_ptr, VV) >>> 0
       }
-      dWF(FF) {
-        Lj.IIYO(this.__wbg_ptr, FF)
+      hIV(VV) {
+        aX.ILmp(this.__wbg_ptr, VV)
       }
-      nWF(FF) {
-        return 0 !== Lj.Vd2p(this.__wbg_ptr, eF(FF))
+      qIV(VV) {
+        return 0 !== aX.oD54(this.__wbg_ptr, GV(VV))
       }
-      Qi(FF, jF, pF, HF) {
-        return Lj.d3PK(this.__wbg_ptr, FF, jF, pF, HF) >>> 0
+      Ek(VV, XV, PV, tV) {
+        return aX.SJJw(this.__wbg_ptr, VV, XV, PV, tV) >>> 0
       }
-      FvF(FF, jF, pF) {
-        const HF = Oj(FF, Lj.vCwA, Lj.HfIF),
-          oF = xj,
-          vF = Rj(jF, Lj.vCwA),
-          WF = xj,
-          tF = hj(pF, Lj.vCwA),
-          KF = xj;
-        return 0 !== Lj.Eh0W(this.__wbg_ptr, HF, oF, vF, WF, tF, KF)
+      pfV(VV, XV, PV) {
+        const tV = lX(VV, aX.LkCu, aX.S8fb),
+          pV = iX,
+          fV = sX(XV, aX.LkCu),
+          IV = iX,
+          SV = UX(PV, aX.LkCu),
+          gV = iX;
+        return 0 !== aX.npzN(this.__wbg_ptr, tV, pV, fV, IV, SV, gV)
       }
-      BWF(FF) {
-        Lj.D5V5(this.__wbg_ptr, FF)
+      GIV(VV) {
+        aX.SmWO(this.__wbg_ptr, VV)
       }
-      AWF(FF, jF) {
-        return 0 !== Lj.F931(this.__wbg_ptr, FF, jF)
+      JIV(VV, XV) {
+        return 0 !== aX.FggD(this.__wbg_ptr, VV, XV)
       }
-      UWF(FF) {
-        return Lj.VLpg(this.__wbg_ptr, FF) >>> 0
+      NIV(VV) {
+        return aX.pyuO(this.__wbg_ptr, VV) >>> 0
       }
-      zy(FF, jF) {
-        Lj.Ok2s(this.__wbg_ptr, FF, jF)
+      pn(VV, XV) {
+        aX.BFAn(this.__wbg_ptr, VV, XV)
       }
-      pWF(FF) {
-        Lj.YVHD(this.__wbg_ptr, eF(FF))
+      IIV(VV) {
+        aX.Lu5Y(this.__wbg_ptr, GV(VV))
       }
-      eWF(FF) {
-        Lj.qkEV(this.__wbg_ptr, FF)
+      RIV(VV) {
+        aX.Him3(this.__wbg_ptr, VV)
       }
-      GWF(FF, jF, pF) {
-        return Lj.Zd2P(this.__wbg_ptr, FF, jF, pF) >>> 0
+      MIV(VV, XV, PV) {
+        return aX.DJxi(this.__wbg_ptr, VV, XV, PV) >>> 0
       }
-      SWF(FF) {
-        return Lj.ZGWN(this.__wbg_ptr, FF) >>> 0
+      yIV(VV) {
+        return aX.Slle(this.__wbg_ptr, VV) >>> 0
       }
-      wWF(FF) {
-        Lj.Uo0m(this.__wbg_ptr, FF)
+      xIV(VV) {
+        aX.w6UW(this.__wbg_ptr, VV)
       }
-      cWF(FF) {
-        GF(FF, WF);
-        var jF = FF.__destroy_into_raw();
-        Lj.nX5i(this.__wbg_ptr, jF)
+      HIV(VV) {
+        JV(VV, IV);
+        var XV = VV.__destroy_into_raw();
+        aX.vo2z(this.__wbg_ptr, XV)
       }
-      uWF(FF, jF, pF, HF, oF, vF) {
-        var WF = Zj(FF) ? 0 : Jj(FF, Lj.vCwA),
-          tF = xj;
-        const KF = Dj(jF, Lj.vCwA),
-          zF = xj,
-          CF = bj(pF, Lj.vCwA),
-          qF = xj,
-          gF = Rj(HF, Lj.vCwA),
-          iF = xj;
-        return 0 !== Lj.AeAV(this.__wbg_ptr, WF, tF, KF, zF, CF, qF, gF, iF, oF, vF)
+      mIV(VV, XV, PV, tV, pV, fV) {
+        var IV = wX(VV) ? 0 : eX(VV, aX.LkCu),
+          SV = iX;
+        const gV = YX(XV, aX.LkCu),
+          jV = iX,
+          ZV = CX(PV, aX.LkCu),
+          cV = iX,
+          bV = sX(tV, aX.LkCu),
+          kV = iX;
+        return 0 !== aX.l0KD(this.__wbg_ptr, IV, SV, gV, jV, ZV, cV, bV, kV, pV, fV)
       }
-      rWF(FF, jF, pF, HF, oF) {
-        var vF = Zj(oF) ? 0 : Dj(oF, Lj.vCwA),
-          WF = xj;
-        Lj.sbcU(this.__wbg_ptr, FF, jF, pF, HF, vF, WF)
+      VSV(VV, XV, PV, tV, pV) {
+        var fV = wX(pV) ? 0 : YX(pV, aX.LkCu),
+          IV = iX;
+        aX.jHvN(this.__wbg_ptr, VV, XV, PV, tV, fV, IV)
       }
-      kWF(FF, jF, pF, HF) {
-        const oF = bj(FF, Lj.vCwA),
-          vF = xj,
-          WF = Rj(jF, Lj.vCwA),
-          tF = xj,
-          KF = bj(pF, Lj.vCwA),
-          zF = xj;
-        return 0 !== Lj.nXyv(this.__wbg_ptr, oF, vF, WF, tF, KF, zF, Zj(HF) ? 0 : eF(HF))
+      XSV(VV, XV, PV, tV) {
+        const pV = CX(VV, aX.LkCu),
+          fV = iX,
+          IV = sX(XV, aX.LkCu),
+          SV = iX,
+          gV = CX(PV, aX.LkCu),
+          jV = iX;
+        return 0 !== aX.NdAv(this.__wbg_ptr, pV, fV, IV, SV, gV, jV, wX(tV) ? 0 : GV(tV))
       }
-      PWF(FF) {
-        const jF = Oj(FF, Lj.vCwA, Lj.HfIF),
-          pF = xj;
-        return 0 !== Lj.CfbI(this.__wbg_ptr, jF, pF)
+      PSV(VV) {
+        const XV = lX(VV, aX.LkCu, aX.S8fb),
+          PV = iX;
+        return 0 !== aX.zvZR(this.__wbg_ptr, XV, PV)
       }
-      NWF(FF) {
-        return Lj.gKoR(this.__wbg_ptr, FF) >>> 0
+      tSV(VV) {
+        return aX.T4vr(this.__wbg_ptr, VV) >>> 0
       }
-      vvF() {
-        return Lj.cKKd(this.__wbg_ptr) >>> 0
+      jfV() {
+        return aX.MN6f(this.__wbg_ptr) >>> 0
       }
-      FtF() {
-        const FF = Lj.aJm1(this.__wbg_ptr);
-        var jF = PF(FF[0], FF[1]).slice();
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      pSV() {
+        const VV = aX.a4Nz(this.__wbg_ptr);
+        var XV = HV(VV[0], VV[1]).slice();
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      jtF() {
-        const FF = Lj.nxaL(this.__wbg_ptr);
-        return 16777215 === FF ? void 0 : 0 !== FF
+      fSV() {
+        const VV = aX.qIiY(this.__wbg_ptr);
+        return 16777215 === VV ? void 0 : 0 !== VV
       }
-      Cy(FF) {
-        const jF = Lj.Sboq(this.__wbg_ptr, FF);
-        var pF = uF(jF[0], jF[1]).slice();
-        return Lj.MRwo(jF[0], 8 * jF[1], 8), pF
+      fn(VV) {
+        const XV = aX.yZnu(this.__wbg_ptr, VV);
+        var PV = AV(XV[0], XV[1]).slice();
+        return aX.TJk5(XV[0], 8 * XV[1], 8), PV
       }
-      ptF() {
-        const FF = Lj.LLtr(this.__wbg_ptr);
-        var jF = kF(FF[0], FF[1]);
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      ISV() {
+        const VV = aX.Vufb(this.__wbg_ptr);
+        var XV = xV(VV[0], VV[1]);
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      HtF(FF, jF, pF, HF, oF) {
-        return Lj.PbVE(this.__wbg_ptr, FF, jF, pF, HF, oF) >>> 0
+      SSV(VV, XV, PV, tV, pV) {
+        return aX.MdcW(this.__wbg_ptr, VV, XV, PV, tV, pV) >>> 0
       }
-      otF() {
-        const FF = Lj.Su3e(this.__wbg_ptr);
-        var jF = kF(FF[0], FF[1]);
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      gSV() {
+        const VV = aX.vxr4(this.__wbg_ptr);
+        var XV = xV(VV[0], VV[1]);
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      jWF(FF, jF) {
-        const pF = Rj(FF, Lj.vCwA),
-          HF = xj;
-        Lj.XIps(this.__wbg_ptr, pF, HF, jF)
+      fIV(VV, XV) {
+        const PV = sX(VV, aX.LkCu),
+          tV = iX;
+        aX.nC6X(this.__wbg_ptr, PV, tV, XV)
       }
-      vtF() {
-        return Lj.amlY(this.__wbg_ptr) >>> 0
+      jSV() {
+        return aX.xMuJ(this.__wbg_ptr) >>> 0
       }
-      WtF() {
-        return Lj.CvmC(this.__wbg_ptr) >>> 0
+      ZSV() {
+        return aX.PcEf(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (oF.prototype[Symbol.dispose] = oF.prototype.free);
-    class vF {
+    Symbol.dispose && (pV.prototype[Symbol.dispose] = pV.prototype.free);
+    class fV {
       __destroy_into_raw() {
-        const FF = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, AF.unregister(this), FF
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, hV.unregister(this), VV
       }
       free() {
-        const FF = this.__destroy_into_raw();
-        Lj.bTvl(FF, 0)
+        const VV = this.__destroy_into_raw();
+        aX.k1z3(VV, 0)
       }
-      attach(FF) {
-        GF(FF, oF);
-        return 0 !== Lj.M0zv(this.__wbg_ptr, FF.__wbg_ptr)
+      attach(VV) {
+        JV(VV, pV);
+        return 0 !== aX.dsWM(this.__wbg_ptr, VV.__wbg_ptr)
       }
       attached() {
-        return 0 !== Lj.bTWZ(this.__wbg_ptr)
+        return 0 !== aX.tK1o(this.__wbg_ptr)
       }
-      close(FF) {
-        const jF = Lj.TOWg(this.__wbg_ptr, FF);
-        var pF = NF(jF[0], jF[1]).slice();
-        return Lj.MRwo(jF[0], 1 * jF[1], 1), pF
+      close(VV) {
+        const XV = aX.gtKZ(this.__wbg_ptr, VV);
+        var PV = mV(XV[0], XV[1]).slice();
+        return aX.TJk5(XV[0], 1 * XV[1], 1), PV
       }
       detach() {
-        Lj.A2oB(this.__wbg_ptr)
+        aX.du4F(this.__wbg_ptr)
       }
-      ttF() {
-        return Lj.Qpqw(this.__wbg_ptr) >>> 0
+      cSV() {
+        return aX.al5D(this.__wbg_ptr) >>> 0
       }
-      KtF() {
-        return Lj.aXvx(this.__wbg_ptr) >>> 0
+      bSV() {
+        return aX.eiG7(this.__wbg_ptr) >>> 0
       }
-      frame(FF) {
-        return Lj.hl5f(this.__wbg_ptr, FF) >>> 0
+      frame(VV) {
+        return aX.s5oh(this.__wbg_ptr, VV) >>> 0
       }
-      CtF(FF, jF, pF, HF) {
-        const oF = Dj(HF, Lj.vCwA),
-          vF = xj;
-        return Lj.gXbG(this.__wbg_ptr, FF, jF, pF, oF, vF)
+      LSV(VV, XV, PV, tV) {
+        const pV = YX(tV, aX.LkCu),
+          fV = iX;
+        return aX.wDii(this.__wbg_ptr, VV, XV, PV, pV, fV)
       }
-      qtF() {
-        return 0 !== Lj.DjEu(this.__wbg_ptr)
+      TSV() {
+        return 0 !== aX.kFEX(this.__wbg_ptr)
       }
-      gtF(FF, jF) {
-        const pF = Dj(jF, Lj.vCwA),
-          HF = xj;
-        Lj.V53h(this.__wbg_ptr, FF, pF, HF)
+      wSV(VV, XV) {
+        const PV = YX(XV, aX.LkCu),
+          tV = iX;
+        aX.bZa4(this.__wbg_ptr, VV, PV, tV)
       }
       constructor() {
-        const FF = Lj.QWUZ();
-        return this.__wbg_ptr = FF, AF.register(this, this.__wbg_ptr, this), this
+        const VV = aX.tk9x();
+        return this.__wbg_ptr = VV, hV.register(this, this.__wbg_ptr, this), this
       }
-      open(FF, jF, pF, HF) {
-        return 0 !== Lj.XZ5C(this.__wbg_ptr, FF, jF, pF, HF)
+      open(VV, XV, PV, tV) {
+        return 0 !== aX.hgYl(this.__wbg_ptr, VV, XV, PV, tV)
       }
-      orbit(FF) {
-        const jF = Lj.v0rG(this.__wbg_ptr, FF);
-        var pF = uF(jF[0], jF[1]).slice();
-        return Lj.MRwo(jF[0], 8 * jF[1], 8), pF
+      orbit(VV) {
+        const XV = aX.tbIK(this.__wbg_ptr, VV);
+        var PV = AV(XV[0], XV[1]).slice();
+        return aX.TJk5(XV[0], 8 * XV[1], 8), PV
       }
-      ztF() {
-        const FF = Lj.KxHZ(this.__wbg_ptr);
-        var jF = PF(FF[0], FF[1]).slice();
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      kSV() {
+        const VV = aX.DULr(this.__wbg_ptr);
+        var XV = HV(VV[0], VV[1]).slice();
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      replay(FF) {
-        return Lj.k17C(this.__wbg_ptr, FF) >>> 0
+      replay(VV) {
+        return aX.GPpg(this.__wbg_ptr, VV) >>> 0
       }
-      resize(FF, jF, pF) {
-        Lj.hX5k(this.__wbg_ptr, FF, jF, pF)
+      resize(VV, XV, PV) {
+        aX.x7Y6(this.__wbg_ptr, VV, XV, PV)
       }
-      itF(FF) {
-        const jF = Dj(FF, Lj.vCwA),
-          pF = xj;
-        return 0 !== Lj.OKkz(this.__wbg_ptr, jF, pF)
+      nSV(VV) {
+        const XV = YX(VV, aX.LkCu),
+          PV = iX;
+        return 0 !== aX.EPbQ(this.__wbg_ptr, XV, PV)
       }
-      ltF(FF, jF, pF, HF, oF, vF) {
-        const WF = hj(pF, Lj.vCwA),
-          tF = xj,
-          KF = Oj(HF, Lj.vCwA, Lj.HfIF),
-          zF = xj,
-          CF = Oj(oF, Lj.vCwA, Lj.HfIF),
-          qF = xj,
-          gF = hj(vF, Lj.vCwA),
-          iF = xj;
-        Lj.QPEg(this.__wbg_ptr, FF, jF, WF, tF, KF, zF, CF, qF, gF, iF)
+      eSV(VV, XV, PV, tV, pV, fV) {
+        const IV = UX(PV, aX.LkCu),
+          SV = iX,
+          gV = lX(tV, aX.LkCu, aX.S8fb),
+          jV = iX,
+          ZV = lX(pV, aX.LkCu, aX.S8fb),
+          cV = iX,
+          bV = UX(fV, aX.LkCu),
+          kV = iX;
+        aX.JT5y(this.__wbg_ptr, VV, XV, IV, SV, gV, jV, ZV, cV, bV, kV)
       }
-      ZtF(FF, jF, pF, HF, oF) {
-        const vF = Oj(jF, Lj.vCwA, Lj.HfIF),
-          WF = xj;
-        return Lj.m5JT(this.__wbg_ptr, FF, vF, WF, pF, HF, oF) >>> 0
+      YSV(VV, XV, PV, tV, pV) {
+        const fV = lX(XV, aX.LkCu, aX.S8fb),
+          IV = iX;
+        return aX.GiRp(this.__wbg_ptr, VV, fV, IV, PV, tV, pV) >>> 0
       }
-      ytF(FF) {
-        Lj.X0oo(this.__wbg_ptr, FF)
+      USV(VV) {
+        aX.vnhm(this.__wbg_ptr, VV)
       }
-      JtF(FF, jF, pF, HF, oF) {
-        const vF = Oj(pF, Lj.vCwA, Lj.HfIF),
-          WF = xj;
-        return Lj.pVwT(this.__wbg_ptr, FF, jF, vF, WF, HF, oF) >>> 0
+      lSV(VV, XV, PV, tV, pV) {
+        const fV = lX(PV, aX.LkCu, aX.S8fb),
+          IV = iX;
+        return aX.oq6o(this.__wbg_ptr, VV, XV, fV, IV, tV, pV) >>> 0
       }
-      RtF(FF, jF, pF, HF) {
-        const oF = Oj(jF, Lj.vCwA, Lj.HfIF),
-          vF = xj,
-          WF = Oj(pF, Lj.vCwA, Lj.HfIF),
-          tF = xj,
-          KF = Oj(HF, Lj.vCwA, Lj.HfIF),
-          zF = xj;
-        Lj.o41d(this.__wbg_ptr, FF, oF, vF, WF, tF, KF, zF)
+      ESV(VV, XV, PV, tV) {
+        const pV = lX(XV, aX.LkCu, aX.S8fb),
+          fV = iX,
+          IV = lX(PV, aX.LkCu, aX.S8fb),
+          SV = iX,
+          gV = lX(tV, aX.LkCu, aX.S8fb),
+          jV = iX;
+        aX.A41O(this.__wbg_ptr, VV, pV, fV, IV, SV, gV, jV)
       }
-      DtF(FF, jF, pF, HF) {
-        Lj.Jsoj(this.__wbg_ptr, FF, jF, pF, HF)
+      OSV(VV, XV, PV, tV) {
+        aX.Cyzr(this.__wbg_ptr, VV, XV, PV, tV)
       }
-      htF(FF, jF, pF, HF, oF) {
-        const vF = Oj(pF, Lj.vCwA, Lj.HfIF),
-          WF = xj,
-          tF = Oj(HF, Lj.vCwA, Lj.HfIF),
-          KF = xj;
-        return Lj.TmX4(this.__wbg_ptr, FF, jF, vF, WF, tF, KF, oF) >>> 0
+      FSV(VV, XV, PV, tV, pV) {
+        const fV = lX(PV, aX.LkCu, aX.S8fb),
+          IV = iX,
+          SV = lX(tV, aX.LkCu, aX.S8fb),
+          gV = iX;
+        return aX.D4qd(this.__wbg_ptr, VV, XV, fV, IV, SV, gV, pV) >>> 0
       }
-      stF(FF, jF, pF, HF) {
-        const oF = Oj(jF, Lj.vCwA, Lj.HfIF),
-          vF = xj,
-          WF = Rj(pF, Lj.vCwA),
-          tF = xj;
-        return Lj.ZCDd(this.__wbg_ptr, FF, oF, vF, WF, tF, HF) >>> 0
+      sSV(VV, XV, PV, tV) {
+        const pV = lX(XV, aX.LkCu, aX.S8fb),
+          fV = iX,
+          IV = sX(PV, aX.LkCu),
+          SV = iX;
+        return aX.oNCU(this.__wbg_ptr, VV, pV, fV, IV, SV, tV) >>> 0
       }
-      cWF(FF) {
-        GF(FF, WF);
-        var jF = FF.__destroy_into_raw();
-        return 0 !== Lj.Fki2(this.__wbg_ptr, jF)
+      HIV(VV) {
+        JV(VV, IV);
+        var XV = VV.__destroy_into_raw();
+        return 0 !== aX.Bxns(this.__wbg_ptr, XV)
       }
-      uWF(FF, jF, pF, HF, oF) {
-        var vF = Zj(FF) ? 0 : Jj(FF, Lj.vCwA),
-          WF = xj;
-        const tF = Dj(jF, Lj.vCwA),
-          KF = xj,
-          zF = bj(pF, Lj.vCwA),
-          CF = xj,
-          qF = Rj(HF, Lj.vCwA),
-          gF = xj;
-        return 0 !== Lj.t3aH(this.__wbg_ptr, vF, WF, tF, KF, zF, CF, qF, gF, oF)
+      mIV(VV, XV, PV, tV, pV) {
+        var fV = wX(VV) ? 0 : eX(VV, aX.LkCu),
+          IV = iX;
+        const SV = YX(XV, aX.LkCu),
+          gV = iX,
+          jV = CX(PV, aX.LkCu),
+          ZV = iX,
+          cV = sX(tV, aX.LkCu),
+          bV = iX;
+        return 0 !== aX.s9lW(this.__wbg_ptr, fV, IV, SV, gV, jV, ZV, cV, bV, pV)
       }
-      btF() {
-        const FF = Lj.nxbx(this.__wbg_ptr);
-        var jF = PF(FF[0], FF[1]).slice();
-        return Lj.MRwo(FF[0], 4 * FF[1], 4), jF
+      KSV() {
+        const VV = aX.RnKM(this.__wbg_ptr);
+        var XV = HV(VV[0], VV[1]).slice();
+        return aX.TJk5(VV[0], 4 * VV[1], 4), XV
       }
-      OtF(FF) {
-        const jF = Lj.v430(this.__wbg_ptr, FF);
-        var pF = NF(jF[0], jF[1]).slice();
-        return Lj.MRwo(jF[0], 1 * jF[1], 1), pF
+      rSV(VV) {
+        const XV = aX.IJNk(this.__wbg_ptr, VV);
+        var PV = mV(XV[0], XV[1]).slice();
+        return aX.TJk5(XV[0], 1 * XV[1], 1), PV
       }
-      YtF(FF) {
-        const jF = Lj.T4dM(this.__wbg_ptr, FF);
-        var pF = PF(jF[0], jF[1]).slice();
-        return Lj.MRwo(jF[0], 4 * jF[1], 4), pF
+      WSV(VV) {
+        const XV = aX.nbfv(this.__wbg_ptr, VV);
+        var PV = HV(XV[0], XV[1]).slice();
+        return aX.TJk5(XV[0], 4 * XV[1], 4), PV
       }
     }
-    Symbol.dispose && (vF.prototype[Symbol.dispose] = vF.prototype.free);
-    class WF {
-      static __wrap(FF) {
-        const jF = Object.create(WF.prototype);
-        return jF.__wbg_ptr = FF, UF.register(jF, jF.__wbg_ptr, jF), jF
+    Symbol.dispose && (fV.prototype[Symbol.dispose] = fV.prototype.free);
+    class IV {
+      static __wrap(VV) {
+        const XV = Object.create(IV.prototype);
+        return XV.__wbg_ptr = VV, qV.register(XV, XV.__wbg_ptr, XV), XV
       }
       __destroy_into_raw() {
-        const FF = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, UF.unregister(this), FF
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, qV.unregister(this), VV
       }
       free() {
-        const FF = this.__destroy_into_raw();
-        Lj.kkv8(FF, 0)
+        const VV = this.__destroy_into_raw();
+        aX.HtAv(VV, 0)
       }
     }
 
-    function tF(FF, jF) {
-      const pF = Oj(FF, Lj.vCwA, Lj.HfIF),
-        HF = xj,
-        oF = Lj.tlCF(pF, HF, jF);
-      if (oF[1]) throw Yj(oF[0])
+    function SV(VV, XV) {
+      const PV = lX(VV, aX.LkCu, aX.S8fb),
+        tV = iX,
+        pV = aX.zqQl(PV, tV, XV);
+      if (pV[1]) throw EX(pV[0])
     }
 
-    function KF() {
-      Lj.ex9E()
+    function gV() {
+      aX.VPOi()
     }
 
-    function zF(FF) {
-      return Lj.hs9R(FF)
+    function jV(VV) {
+      return aX.U0R2(VV)
     }
 
-    function CF() {
-      return Lj.Qd0E()
+    function ZV() {
+      return aX.WMJq()
     }
 
-    function qF() {
-      return Lj.uY1j() >>> 0
+    function cV() {
+      return aX.xhqw() >>> 0
     }
 
-    function gF(FF) {
-      return 0 !== Lj.YhzE(FF)
+    function bV(VV) {
+      return 0 !== aX.CRch(VV)
     }
 
-    function iF(FF) {
-      return 0 !== Lj.Dprg(FF)
+    function kV(VV) {
+      return 0 !== aX.fzTv(VV)
     }
 
-    function lF(FF) {
-      Lj.tLTg(FF)
+    function LV(VV) {
+      aX.gSCX(VV)
     }
 
-    function sF() {
-      return Lj.FH8F() >>> 0
+    function TV() {
+      return aX.KGdT() >>> 0
     }
 
-    function ZF() {
-      return Lj.WFtk() >>> 0
+    function wV() {
+      return aX.htWv() >>> 0
     }
 
-    function yF() {
-      return 0 !== Lj.i184()
+    function nV() {
+      return 0 !== aX.XErq()
     }
 
-    function JF(FF) {
-      Lj.OHlu(Zj(FF) ? 0 : eF(FF))
+    function eV(VV) {
+      aX.M026(wX(VV) ? 0 : GV(VV))
     }
 
-    function RF(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) {
-      return Yj(Lj.vf0P(eF(FF), jF, eF(pF), HF, oF, vF, WF, Zj(tF) ? 16777215 : tF ? 1 : 0, KF, Zj(zF) ? Number.MAX_SAFE_INTEGER : zF >>> 0))
+    function sV(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
+      return EX(aX.XYgR(GV(VV), XV, GV(PV), tV, pV, fV, IV, wX(SV) ? 16777215 : SV ? 1 : 0, gV, wX(jV) ? Number.MAX_SAFE_INTEGER : jV >>> 0))
     }
 
-    function DF() {
-      return Lj.Bfc5() >>> 0
+    function YV() {
+      return aX.b70x() >>> 0
     }
 
-    function hF(FF, jF) {
-      Lj.W88m(FF, eF(jF))
+    function UV(VV, XV) {
+      aX.zMJF(VV, GV(XV))
     }
 
-    function bF(FF, jF) {
-      Lj.eGtP(FF, eF(jF))
+    function CV(VV, XV) {
+      aX.ASVH(VV, GV(XV))
     }
 
-    function OF(FF, jF) {
-      Lj.ck8x(FF, eF(jF))
+    function lV(VV, XV) {
+      aX.NfES(VV, GV(XV))
     }
 
-    function YF(FF) {
-      Lj.vftx(FF)
+    function EV(VV) {
+      aX.T4Kn(VV)
     }
 
-    function XF(FF) {
-      Lj.SaVX(FF)
+    function OV(VV) {
+      aX.PKPX(VV)
     }
 
-    function QF(FF) {
-      const jF = Dj(FF, Lj.vCwA),
-        pF = xj;
-      return 0 !== Lj.naEe(jF, pF)
+    function FV(VV) {
+      const XV = YX(VV, aX.LkCu),
+        PV = iX;
+      return 0 !== aX.UW6Q(XV, PV)
     }
 
-    function mF(FF) {
-      Lj.ilWQ(FF)
+    function KV(VV) {
+      aX.pqNN(VV)
     }
 
-    function IF(FF) {
-      var jF = Zj(FF) ? 0 : Dj(FF, Lj.vCwA),
-        pF = xj;
-      const HF = Lj.vlvW(jF, pF);
-      let oF;
-      return 0 !== HF[0] && (oF = kF(HF[0], HF[1]), Lj.MRwo(HF[0], 4 * HF[1], 4)), oF
+    function rV(VV) {
+      var XV = wX(VV) ? 0 : YX(VV, aX.LkCu),
+        PV = iX;
+      const tV = aX.Y3FJ(XV, PV);
+      let pV;
+      return 0 !== tV[0] && (pV = xV(tV[0], tV[1]), aX.TJk5(tV[0], 4 * tV[1], 4)), pV
     }
 
-    function MF() {
-      const FF = Lj.pKsR();
-      let jF;
-      return 0 !== FF[0] && (jF = Wj(FF[0], FF[1]), Lj.MRwo(FF[0], 1 * FF[1], 1)), jF
+    function WV() {
+      const VV = aX.NHCi();
+      let XV;
+      return 0 !== VV[0] && (XV = IX(VV[0], VV[1]), aX.TJk5(VV[0], 1 * VV[1], 1)), XV
     }
 
-    function TF() {
-      const FF = Lj.Lvtz();
-      let jF;
-      return 0 !== FF[0] && (jF = Wj(FF[0], FF[1]), Lj.MRwo(FF[0], 1 * FF[1], 1)), jF
+    function dV() {
+      const VV = aX.X8GB();
+      let XV;
+      return 0 !== VV[0] && (XV = IX(VV[0], VV[1]), aX.TJk5(VV[0], 1 * VV[1], 1)), XV
     }
 
-    function LF(FF, jF) {
-      const pF = Lj.Fa5H(FF, jF);
-      let HF;
-      return 0 !== pF[0] && (HF = Wj(pF[0], pF[1]), Lj.MRwo(pF[0], 1 * pF[1], 1)), HF
+    function aV(VV, XV) {
+      const PV = aX.Ix3N(VV, XV);
+      let tV;
+      return 0 !== PV[0] && (tV = IX(PV[0], PV[1]), aX.TJk5(PV[0], 1 * PV[1], 1)), tV
     }
 
-    function xF() {
-      let FF, jF;
+    function iV() {
+      let VV, XV;
       try {
-        const pF = Lj.f5X9();
-        return FF = pF[0], jF = pF[1], Wj(pF[0], pF[1])
+        const PV = aX.B3Cv();
+        return VV = PV[0], XV = PV[1], IX(PV[0], PV[1])
       } finally {
-        Lj.MRwo(FF, jF, 1)
+        aX.TJk5(VV, XV, 1)
       }
     }
 
-    function fF(FF) {
-      Lj.dpXU(eF(FF))
+    function zV(VV) {
+      aX.BYeE(GV(VV))
     }
 
-    function aF(FF) {
-      const jF = {
+    function uV(VV) {
+      const XV = {
         __proto__: null,
-        bqjq: function(FF, jF) {
-          return eF(Error(Wj(FF, jF)))
+        Wl6R: function(VV, XV) {
+          return GV(Error(IX(VV, XV)))
         },
-        aL0l: function(FF) {
-          const jF = gj(FF),
-            pF = "boolean" === typeof jF ? jF : void 0;
-          return Zj(pF) ? 16777215 : pF ? 1 : 0
+        Pn9X: function(VV) {
+          const XV = bX(VV),
+            PV = "boolean" === typeof XV ? XV : void 0;
+          return wX(PV) ? 16777215 : PV ? 1 : 0
         },
-        Xthm: function(FF, jF) {
-          const pF = Oj(wF(gj(jF)), Lj.vCwA, Lj.HfIF),
-            HF = xj;
-          jj().setInt32(FF + 4, HF, !0), jj().setInt32(FF + 0, pF, !0)
+        ZQZT: function(VV, XV) {
+          const PV = lX(RV(bX(XV)), aX.LkCu, aX.S8fb),
+            tV = iX;
+          XX().setInt32(VV + 4, tV, !0), XX().setInt32(VV + 0, PV, !0)
         },
-        AZ3L: function(FF) {
-          return "function" === typeof gj(FF)
+        FneL: function(VV) {
+          return "function" === typeof bX(VV)
         },
-        yiy5: function(FF) {
-          const jF = gj(FF);
-          return "object" === typeof jF && null !== jF
+        bXxx: function(VV) {
+          const XV = bX(VV);
+          return "object" === typeof XV && null !== XV
         },
-        OcAV: function(FF) {
-          return void 0 === gj(FF)
+        XXde: function(VV) {
+          return void 0 === bX(VV)
         },
-        C4zh: function(FF, jF) {
-          const pF = gj(jF),
-            HF = "number" === typeof pF ? pF : void 0;
-          jj().setFloat64(FF + 8, Zj(HF) ? 0 : HF, !0), jj().setInt32(FF + 0, !Zj(HF), !0)
+        XY6i: function(VV, XV) {
+          const PV = bX(XV),
+            tV = "number" === typeof PV ? PV : void 0;
+          XX().setFloat64(VV + 8, wX(tV) ? 0 : tV, !0), XX().setInt32(VV + 0, !wX(tV), !0)
         },
-        ZL6p: function(FF) {
-          throw Yj(FF)
+        XSJJ: function(VV) {
+          throw EX(VV)
         },
-        Hiet: function(FF, jF) {
-          const pF = gj(jF),
-            HF = "string" === typeof pF ? pF : void 0;
-          var oF = Zj(HF) ? 0 : Oj(HF, Lj.vCwA, Lj.HfIF),
-            vF = xj;
-          jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        kdqr: function(VV, XV) {
+          const PV = bX(XV),
+            tV = "string" === typeof PV ? PV : void 0;
+          var pV = wX(tV) ? 0 : lX(tV, aX.LkCu, aX.S8fb),
+            fV = iX;
+          XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
         },
-        im7p: function(FF, jF) {
-          throw new Error(Wj(FF, jF))
+        hrW8: function(VV, XV) {
+          throw new Error(IX(VV, XV))
         },
-        jlRl: function(FF) {
-          gj(FF)._wbg_cb_unref()
+        mZMe: function(VV) {
+          bX(VV)._wbg_cb_unref()
         },
-        cOUn: function(FF, jF) {
-          gj(FF).activeTexture(jF >>> 0)
+        ZYV5: function(VV, XV) {
+          bX(VV).activeTexture(XV >>> 0)
         },
-        yklO: function(FF, jF) {
-          gj(FF).activeTexture(jF >>> 0)
+        QOhh: function(VV, XV) {
+          bX(VV).activeTexture(XV >>> 0)
         },
-        A0AD: function() {
-          return ij((function(FF, jF, pF, HF) {
-            gj(FF).addEventListener(Wj(jF, pF), gj(HF))
+        fblE: function() {
+          return kX((function(VV, XV, PV, tV) {
+            bX(VV).addEventListener(IX(XV, PV), bX(tV))
           }), arguments)
         },
-        WSVB: function(FF, jF, pF) {
-          gj(FF).attachShader(gj(jF), gj(pF))
+        lh2b: function(VV, XV, PV) {
+          bX(VV).attachShader(bX(XV), bX(PV))
         },
-        qd2O: function(FF, jF, pF) {
-          gj(FF).attachShader(gj(jF), gj(pF))
+        fTw3: function(VV, XV, PV) {
+          bX(VV).attachShader(bX(XV), bX(PV))
         },
-        RvA5: function(FF, jF, pF) {
-          gj(FF).beginQuery(jF >>> 0, gj(pF))
+        fwMI: function(VV, XV, PV) {
+          bX(VV).beginQuery(XV >>> 0, bX(PV))
         },
-        WD9L: function(FF, jF, pF, HF, oF) {
-          gj(FF).bindAttribLocation(gj(jF), pF >>> 0, Wj(HF, oF))
+        uh2r: function(VV, XV, PV, tV, pV) {
+          bX(VV).bindAttribLocation(bX(XV), PV >>> 0, IX(tV, pV))
         },
-        zM6R: function(FF, jF, pF, HF, oF) {
-          gj(FF).bindAttribLocation(gj(jF), pF >>> 0, Wj(HF, oF))
+        zpPD: function(VV, XV, PV, tV, pV) {
+          bX(VV).bindAttribLocation(bX(XV), PV >>> 0, IX(tV, pV))
         },
-        AnNn: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).bindBufferRange(jF >>> 0, pF >>> 0, gj(HF), oF, vF)
+        DIf6: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).bindBufferRange(XV >>> 0, PV >>> 0, bX(tV), pV, fV)
         },
-        MQHH: function(FF, jF, pF) {
-          gj(FF).bindBuffer(jF >>> 0, gj(pF))
+        pQL0: function(VV, XV, PV) {
+          bX(VV).bindBuffer(XV >>> 0, bX(PV))
         },
-        SMWQ: function(FF, jF, pF) {
-          gj(FF).bindBuffer(jF >>> 0, gj(pF))
+        BlEI: function(VV, XV, PV) {
+          bX(VV).bindBuffer(XV >>> 0, bX(PV))
         },
-        FIel: function(FF, jF, pF) {
-          gj(FF).bindFramebuffer(jF >>> 0, gj(pF))
+        bogY: function(VV, XV, PV) {
+          bX(VV).bindFramebuffer(XV >>> 0, bX(PV))
         },
-        AKSL: function(FF, jF, pF) {
-          gj(FF).bindFramebuffer(jF >>> 0, gj(pF))
+        JbzO: function(VV, XV, PV) {
+          bX(VV).bindFramebuffer(XV >>> 0, bX(PV))
         },
-        zlci: function(FF, jF, pF) {
-          gj(FF).bindRenderbuffer(jF >>> 0, gj(pF))
+        nqtU: function(VV, XV, PV) {
+          bX(VV).bindRenderbuffer(XV >>> 0, bX(PV))
         },
-        VgBR: function(FF, jF, pF) {
-          gj(FF).bindRenderbuffer(jF >>> 0, gj(pF))
+        Ll4M: function(VV, XV, PV) {
+          bX(VV).bindRenderbuffer(XV >>> 0, bX(PV))
         },
-        nqKg: function(FF, jF, pF) {
-          gj(FF).bindTexture(jF >>> 0, gj(pF))
+        gW2R: function(VV, XV, PV) {
+          bX(VV).bindTexture(XV >>> 0, bX(PV))
         },
-        rwqx: function(FF, jF, pF) {
-          gj(FF).bindTexture(jF >>> 0, gj(pF))
+        wamh: function(VV, XV, PV) {
+          bX(VV).bindTexture(XV >>> 0, bX(PV))
         },
-        Rvus: function(FF, jF) {
-          gj(FF).bindVertexArrayOES(gj(jF))
+        ZGTd: function(VV, XV) {
+          bX(VV).bindVertexArrayOES(bX(XV))
         },
-        j1hQ: function(FF, jF) {
-          gj(FF).bindVertexArray(gj(jF))
+        RQLT: function(VV, XV) {
+          bX(VV).bindVertexArray(bX(XV))
         },
-        Om12: function(FF, jF, pF) {
-          gj(FF).blendEquationSeparate(jF >>> 0, pF >>> 0)
+        ohbD: function(VV, XV, PV) {
+          bX(VV).blendEquationSeparate(XV >>> 0, PV >>> 0)
         },
-        sVBE: function(FF, jF, pF) {
-          gj(FF).blendEquationSeparate(jF >>> 0, pF >>> 0)
+        CHAN: function(VV, XV, PV) {
+          bX(VV).blendEquationSeparate(XV >>> 0, PV >>> 0)
         },
-        GVpa: function(FF, jF, pF, HF, oF) {
-          gj(FF).blendFuncSeparate(jF >>> 0, pF >>> 0, HF >>> 0, oF >>> 0)
+        z9zP: function(VV, XV, PV, tV, pV) {
+          bX(VV).blendFuncSeparate(XV >>> 0, PV >>> 0, tV >>> 0, pV >>> 0)
         },
-        goyY: function(FF, jF, pF, HF, oF) {
-          gj(FF).blendFuncSeparate(jF >>> 0, pF >>> 0, HF >>> 0, oF >>> 0)
+        h6EQ: function(VV, XV, PV, tV, pV) {
+          bX(VV).blendFuncSeparate(XV >>> 0, PV >>> 0, tV >>> 0, pV >>> 0)
         },
-        LsDp: function(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF, CF) {
-          gj(FF).blitFramebuffer(jF, pF, HF, oF, vF, WF, tF, KF, zF >>> 0, CF >>> 0)
+        LC6w: function(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV, ZV) {
+          bX(VV).blitFramebuffer(XV, PV, tV, pV, fV, IV, SV, gV, jV >>> 0, ZV >>> 0)
         },
-        vncb: function(FF, jF, pF, HF) {
-          gj(FF).bufferData(jF >>> 0, pF, HF >>> 0)
+        aQDd: function(VV, XV, PV, tV) {
+          bX(VV).bufferData(XV >>> 0, PV, tV >>> 0)
         },
-        toHa: function(FF, jF, pF, HF) {
-          gj(FF).bufferData(jF >>> 0, gj(pF), HF >>> 0)
+        WFpG: function(VV, XV, PV, tV) {
+          bX(VV).bufferData(XV >>> 0, bX(PV), tV >>> 0)
         },
-        o3K2: function(FF, jF, pF, HF) {
-          gj(FF).bufferData(jF >>> 0, gj(pF), HF >>> 0)
+        NAO9: function(VV, XV, PV, tV) {
+          bX(VV).bufferData(XV >>> 0, bX(PV), tV >>> 0)
         },
-        eDe0: function(FF, jF, pF, HF) {
-          gj(FF).bufferData(jF >>> 0, pF, HF >>> 0)
+        YDeB: function(VV, XV, PV, tV) {
+          bX(VV).bufferData(XV >>> 0, PV, tV >>> 0)
         },
-        oqSV: function(FF, jF, pF, HF, oF) {
-          gj(FF).bufferSubData(jF >>> 0, pF, NF(HF, oF))
+        cufU: function(VV, XV, PV, tV, pV) {
+          bX(VV).bufferSubData(XV >>> 0, PV, mV(tV, pV))
         },
-        UWYO: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF) {
-            return eF(gj(FF).call(gj(jF), gj(pF), gj(HF), gj(oF), gj(vF)))
+        PDr4: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV) {
+            return GV(bX(VV).call(bX(XV), bX(PV), bX(tV), bX(pV), bX(fV)))
           }), arguments)
         },
-        XJjv: function() {
-          return ij((function(FF, jF, pF, HF) {
-            return eF(gj(FF).call(gj(jF), gj(pF), gj(HF)))
+        upax: function() {
+          return kX((function(VV, XV, PV, tV) {
+            return GV(bX(VV).call(bX(XV), bX(PV), bX(tV)))
           }), arguments)
         },
-        Jz31: function() {
-          return ij((function(FF, jF, pF) {
-            return eF(gj(FF).call(gj(jF), gj(pF)))
+        kvY7: function() {
+          return kX((function(VV, XV, PV) {
+            return GV(bX(VV).call(bX(XV), bX(PV)))
           }), arguments)
         },
-        EmQ2: function(FF) {
-          gj(FF).call()
+        SsgL: function(VV) {
+          bX(VV).call()
         },
-        Wnpu: function() {
-          return ij((function(FF, jF) {
-            return eF(gj(FF).call(gj(jF)))
+        gBST: function() {
+          return kX((function(VV, XV) {
+            return GV(bX(VV).call(bX(XV)))
           }), arguments)
         },
-        V7eV: function(FF, jF, pF, HF, oF) {
-          gj(FF).clearColor(jF, pF, HF, oF)
+        hvWh: function(VV, XV, PV, tV, pV) {
+          bX(VV).clearColor(XV, PV, tV, pV)
         },
-        vOJW: function(FF, jF, pF, HF, oF) {
-          gj(FF).clearColor(jF, pF, HF, oF)
+        Cf4n: function(VV, XV, PV, tV, pV) {
+          bX(VV).clearColor(XV, PV, tV, pV)
         },
-        NiPM: function(FF, jF) {
-          gj(FF).clearDepth(jF)
+        QGvW: function(VV, XV) {
+          bX(VV).clearDepth(XV)
         },
-        LyR5: function(FF, jF) {
-          gj(FF).clearDepth(jF)
+        VpTn: function(VV, XV) {
+          bX(VV).clearDepth(XV)
         },
-        NE2k: function(FF, jF, pF, HF, oF) {
-          gj(FF).clearRect(jF, pF, HF, oF)
+        hOxj: function(VV, XV, PV, tV, pV) {
+          bX(VV).clearRect(XV, PV, tV, pV)
         },
-        eMIB: function(FF, jF) {
-          gj(FF).clear(jF >>> 0)
+        Yp7X: function(VV, XV) {
+          bX(VV).clear(XV >>> 0)
         },
-        sBNd: function(FF, jF) {
-          gj(FF).clear(jF >>> 0)
+        l0NP: function(VV, XV) {
+          bX(VV).clear(XV >>> 0)
         },
-        KGLz: function(FF) {
-          gj(FF).close()
+        m4aa: function(VV) {
+          bX(VV).close()
         },
-        rh7t: function(FF, jF, pF, HF, oF) {
-          gj(FF).colorMask(0 !== jF, 0 !== pF, 0 !== HF, 0 !== oF)
+        Trvq: function(VV, XV, PV, tV, pV) {
+          bX(VV).colorMask(0 !== XV, 0 !== PV, 0 !== tV, 0 !== pV)
         },
-        Fsxw: function(FF, jF, pF, HF, oF) {
-          gj(FF).colorMask(0 !== jF, 0 !== pF, 0 !== HF, 0 !== oF)
+        iRAy: function(VV, XV, PV, tV, pV) {
+          bX(VV).colorMask(0 !== XV, 0 !== PV, 0 !== tV, 0 !== pV)
         },
-        y2Du: function(FF, jF) {
-          gj(FF).compileShader(gj(jF))
+        vlmj: function(VV, XV) {
+          bX(VV).compileShader(bX(XV))
         },
-        wTFE: function(FF, jF) {
-          gj(FF).compileShader(gj(jF))
+        IH9B: function(VV, XV) {
+          bX(VV).compileShader(bX(XV))
         },
-        vLEk: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-          gj(FF).copyTexSubImage2D(jF >>> 0, pF, HF, oF, vF, WF, tF, KF)
+        RXOO: function(VV, XV, PV, tV, pV, fV, IV, SV, gV) {
+          bX(VV).copyTexSubImage2D(XV >>> 0, PV, tV, pV, fV, IV, SV, gV)
         },
-        J1FG: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-          gj(FF).copyTexSubImage2D(jF >>> 0, pF, HF, oF, vF, WF, tF, KF)
+        LVvD: function(VV, XV, PV, tV, pV, fV, IV, SV, gV) {
+          bX(VV).copyTexSubImage2D(XV >>> 0, PV, tV, pV, fV, IV, SV, gV)
         },
-        XskI: function(FF) {
-          const jF = gj(FF).createBuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        LO8G: function(VV) {
+          const XV = bX(VV).createBuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        Yb73: function(FF) {
-          const jF = gj(FF).createBuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        qv6c: function(VV) {
+          const XV = bX(VV).createBuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        Cy1X: function() {
-          return ij((function(FF, jF, pF) {
-            return eF(gj(FF).createElement(Wj(jF, pF)))
+        vtvd: function() {
+          return kX((function(VV, XV, PV) {
+            return GV(bX(VV).createElement(IX(XV, PV)))
           }), arguments)
         },
-        AhIm: function(FF) {
-          const jF = gj(FF).createFramebuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        cZpX: function(VV) {
+          const XV = bX(VV).createFramebuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        NmGq: function(FF) {
-          const jF = gj(FF).createFramebuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        pBPw: function(VV) {
+          const XV = bX(VV).createFramebuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        MqYX: function(FF) {
-          const jF = gj(FF).createProgram();
-          return Zj(jF) ? 0 : eF(jF)
+        NGA1: function(VV) {
+          const XV = bX(VV).createProgram();
+          return wX(XV) ? 0 : GV(XV)
         },
-        eEHD: function(FF) {
-          const jF = gj(FF).createProgram();
-          return Zj(jF) ? 0 : eF(jF)
+        cN9r: function(VV) {
+          const XV = bX(VV).createProgram();
+          return wX(XV) ? 0 : GV(XV)
         },
-        kfrV: function(FF) {
-          const jF = gj(FF).createQuery();
-          return Zj(jF) ? 0 : eF(jF)
+        g1W0: function(VV) {
+          const XV = bX(VV).createQuery();
+          return wX(XV) ? 0 : GV(XV)
         },
-        Oe2z: function(FF) {
-          const jF = gj(FF).createRenderbuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        h86b: function(VV) {
+          const XV = bX(VV).createRenderbuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        gsNR: function(FF) {
-          const jF = gj(FF).createRenderbuffer();
-          return Zj(jF) ? 0 : eF(jF)
+        Mx1X: function(VV) {
+          const XV = bX(VV).createRenderbuffer();
+          return wX(XV) ? 0 : GV(XV)
         },
-        kjTp: function(FF, jF) {
-          const pF = gj(FF).createShader(jF >>> 0);
-          return Zj(pF) ? 0 : eF(pF)
+        NXtk: function(VV, XV) {
+          const PV = bX(VV).createShader(XV >>> 0);
+          return wX(PV) ? 0 : GV(PV)
         },
-        GTVR: function(FF, jF) {
-          const pF = gj(FF).createShader(jF >>> 0);
-          return Zj(pF) ? 0 : eF(pF)
+        ZVpd: function(VV, XV) {
+          const PV = bX(VV).createShader(XV >>> 0);
+          return wX(PV) ? 0 : GV(PV)
         },
-        SC34: function(FF) {
-          const jF = gj(FF).createTexture();
-          return Zj(jF) ? 0 : eF(jF)
+        zm7r: function(VV) {
+          const XV = bX(VV).createTexture();
+          return wX(XV) ? 0 : GV(XV)
         },
-        tbmB: function(FF) {
-          const jF = gj(FF).createTexture();
-          return Zj(jF) ? 0 : eF(jF)
+        w0rb: function(VV) {
+          const XV = bX(VV).createTexture();
+          return wX(XV) ? 0 : GV(XV)
         },
-        RST7: function(FF) {
-          const jF = gj(FF).createVertexArrayOES();
-          return Zj(jF) ? 0 : eF(jF)
+        hODA: function(VV) {
+          const XV = bX(VV).createVertexArrayOES();
+          return wX(XV) ? 0 : GV(XV)
         },
-        DJH4: function(FF) {
-          const jF = gj(FF).createVertexArray();
-          return Zj(jF) ? 0 : eF(jF)
+        nlCt: function(VV) {
+          const XV = bX(VV).createVertexArray();
+          return wX(XV) ? 0 : GV(XV)
         },
-        Fksa: function(FF, jF) {
-          gj(FF).cullFace(jF >>> 0)
+        oULV: function(VV, XV) {
+          bX(VV).cullFace(XV >>> 0)
         },
-        adc5: function(FF, jF) {
-          gj(FF).cullFace(jF >>> 0)
+        qG9C: function(VV, XV) {
+          bX(VV).cullFace(XV >>> 0)
         },
-        RJsA: function(FF, jF) {
-          gj(FF).deleteBuffer(gj(jF))
+        sg7O: function(VV, XV) {
+          bX(VV).deleteBuffer(bX(XV))
         },
-        yypP: function(FF, jF) {
-          gj(FF).deleteBuffer(gj(jF))
+        CLwj: function(VV, XV) {
+          bX(VV).deleteBuffer(bX(XV))
         },
-        Q6e0: function(FF, jF) {
-          gj(FF).deleteFramebuffer(gj(jF))
+        dLYk: function(VV, XV) {
+          bX(VV).deleteFramebuffer(bX(XV))
         },
-        dCfh: function(FF, jF) {
-          gj(FF).deleteFramebuffer(gj(jF))
+        MU7t: function(VV, XV) {
+          bX(VV).deleteFramebuffer(bX(XV))
         },
-        DTdJ: function(FF, jF) {
-          gj(FF).deleteProgram(gj(jF))
+        gesd: function(VV, XV) {
+          bX(VV).deleteProgram(bX(XV))
         },
-        adBp: function(FF, jF) {
-          gj(FF).deleteProgram(gj(jF))
+        LMvv: function(VV, XV) {
+          bX(VV).deleteProgram(bX(XV))
         },
-        Vtbv: function(FF, jF) {
-          gj(FF).deleteQuery(gj(jF))
+        T5Vu: function(VV, XV) {
+          bX(VV).deleteQuery(bX(XV))
         },
-        n7S2: function(FF, jF) {
-          gj(FF).deleteRenderbuffer(gj(jF))
+        j3VP: function(VV, XV) {
+          bX(VV).deleteRenderbuffer(bX(XV))
         },
-        qgYL: function(FF, jF) {
-          gj(FF).deleteRenderbuffer(gj(jF))
+        wEIz: function(VV, XV) {
+          bX(VV).deleteRenderbuffer(bX(XV))
         },
-        TppO: function(FF, jF) {
-          gj(FF).deleteSampler(gj(jF))
+        WY81: function(VV, XV) {
+          bX(VV).deleteSampler(bX(XV))
         },
-        b4Rx: function(FF, jF) {
-          gj(FF).deleteShader(gj(jF))
+        JQbW: function(VV, XV) {
+          bX(VV).deleteShader(bX(XV))
         },
-        GSCx: function(FF, jF) {
-          gj(FF).deleteShader(gj(jF))
+        p60o: function(VV, XV) {
+          bX(VV).deleteShader(bX(XV))
         },
-        HP1w: function(FF, jF) {
-          gj(FF).deleteTexture(gj(jF))
+        p3eF: function(VV, XV) {
+          bX(VV).deleteTexture(bX(XV))
         },
-        rZkR: function(FF, jF) {
-          gj(FF).deleteTexture(gj(jF))
+        RiDH: function(VV, XV) {
+          bX(VV).deleteTexture(bX(XV))
         },
-        BwWY: function(FF, jF) {
-          gj(FF).deleteVertexArrayOES(gj(jF))
+        d2Ts: function(VV, XV) {
+          bX(VV).deleteVertexArrayOES(bX(XV))
         },
-        tQnj: function(FF, jF) {
-          gj(FF).deleteVertexArray(gj(jF))
+        Tw0b: function(VV, XV) {
+          bX(VV).deleteVertexArray(bX(XV))
         },
-        rVP5: function(FF, jF) {
-          gj(FF).depthFunc(jF >>> 0)
+        b5j1: function(VV, XV) {
+          bX(VV).depthFunc(XV >>> 0)
         },
-        qUsZ: function(FF, jF) {
-          gj(FF).depthFunc(jF >>> 0)
+        Efll: function(VV, XV) {
+          bX(VV).depthFunc(XV >>> 0)
         },
-        LR4Q: function(FF, jF) {
-          gj(FF).depthMask(0 !== jF)
+        qHQd: function(VV, XV) {
+          bX(VV).depthMask(0 !== XV)
         },
-        SH0b: function(FF, jF) {
-          gj(FF).depthMask(0 !== jF)
+        ii8m: function(VV, XV) {
+          bX(VV).depthMask(0 !== XV)
         },
-        GuXE: function(FF, jF, pF) {
-          gj(FF).depthRange(jF, pF)
+        sx7e: function(VV, XV, PV) {
+          bX(VV).depthRange(XV, PV)
         },
-        pNr4: function(FF, jF, pF) {
-          gj(FF).depthRange(jF, pF)
+        lztu: function(VV, XV, PV) {
+          bX(VV).depthRange(XV, PV)
         },
-        gjBl: function(FF, jF, pF) {
-          gj(FF).detachShader(gj(jF), gj(pF))
+        vzLq: function(VV, XV, PV) {
+          bX(VV).detachShader(bX(XV), bX(PV))
         },
-        xk4x: function(FF, jF, pF) {
-          gj(FF).detachShader(gj(jF), gj(pF))
+        x2y4: function(VV, XV, PV) {
+          bX(VV).detachShader(bX(XV), bX(PV))
         },
-        r59P: function(FF, jF) {
-          gj(FF).disable(jF >>> 0)
+        kYni: function(VV, XV) {
+          bX(VV).disable(XV >>> 0)
         },
-        BRZn: function(FF, jF) {
-          gj(FF).disable(jF >>> 0)
+        swjs: function(VV, XV) {
+          bX(VV).disable(XV >>> 0)
         },
-        Ne5V: function(FF) {
-          const jF = gj(FF).document;
-          return Zj(jF) ? 0 : eF(jF)
+        SnJw: function(VV) {
+          const XV = bX(VV).document;
+          return wX(XV) ? 0 : GV(XV)
         },
-        pUYX: function(FF, jF, pF, HF, oF) {
-          gj(FF).drawArraysInstancedANGLE(jF >>> 0, pF, HF, oF)
+        cvVR: function(VV, XV, PV, tV, pV) {
+          bX(VV).drawArraysInstancedANGLE(XV >>> 0, PV, tV, pV)
         },
-        JKRP: function(FF, jF, pF, HF, oF) {
-          gj(FF).drawArraysInstanced(jF >>> 0, pF, HF, oF)
+        T90F: function(VV, XV, PV, tV, pV) {
+          bX(VV).drawArraysInstanced(XV >>> 0, PV, tV, pV)
         },
-        sadX: function(FF, jF, pF, HF) {
-          gj(FF).drawArrays(jF >>> 0, pF, HF)
+        OPHq: function(VV, XV, PV, tV) {
+          bX(VV).drawArrays(XV >>> 0, PV, tV)
         },
-        mOYo: function(FF, jF, pF, HF) {
-          gj(FF).drawArrays(jF >>> 0, pF, HF)
+        tTlU: function(VV, XV, PV, tV) {
+          bX(VV).drawArrays(XV >>> 0, PV, tV)
         },
-        CvOF: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).drawElementsInstancedANGLE(jF >>> 0, pF, HF >>> 0, oF, vF)
+        kN0H: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).drawElementsInstancedANGLE(XV >>> 0, PV, tV >>> 0, pV, fV)
         },
-        M4fw: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).drawElementsInstanced(jF >>> 0, pF, HF >>> 0, oF, vF)
+        QULg: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).drawElementsInstanced(XV >>> 0, PV, tV >>> 0, pV, fV)
         },
-        nlCU: function(FF, jF, pF, HF, oF) {
-          gj(FF).drawElements(jF >>> 0, pF, HF >>> 0, oF)
+        o1Wb: function(VV, XV, PV, tV, pV) {
+          bX(VV).drawElements(XV >>> 0, PV, tV >>> 0, pV)
         },
-        ocFF: function(FF, jF, pF, HF, oF) {
-          gj(FF).drawElements(jF >>> 0, pF, HF >>> 0, oF)
+        DOlw: function(VV, XV, PV, tV, pV) {
+          bX(VV).drawElements(XV >>> 0, PV, tV >>> 0, pV)
         },
-        gGa0: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) {
-            gj(FF).drawImage(gj(jF), pF, HF, oF, vF, WF, tF, KF, zF)
+        Aarp: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
+            bX(VV).drawImage(bX(XV), PV, tV, pV, fV, IV, SV, gV, jV)
           }), arguments)
         },
-        b90Q: function(FF) {
-          return gj(FF).drawingBufferHeight
+        IYiv: function(VV) {
+          return bX(VV).drawingBufferHeight
         },
-        X2Ze: function(FF) {
-          return gj(FF).drawingBufferWidth
+        e5xU: function(VV) {
+          return bX(VV).drawingBufferWidth
         },
-        nTcc: function(FF, jF) {
-          gj(FF).enableVertexAttribArray(jF >>> 0)
+        fJpk: function(VV, XV) {
+          bX(VV).enableVertexAttribArray(XV >>> 0)
         },
-        FLtT: function(FF, jF) {
-          gj(FF).enableVertexAttribArray(jF >>> 0)
+        ATxM: function(VV, XV) {
+          bX(VV).enableVertexAttribArray(XV >>> 0)
         },
-        HrdN: function(FF, jF) {
-          gj(FF).enable(jF >>> 0)
+        B1TD: function(VV, XV) {
+          bX(VV).enable(XV >>> 0)
         },
-        yJDh: function(FF, jF) {
-          gj(FF).enable(jF >>> 0)
+        cSWp: function(VV, XV) {
+          bX(VV).enable(XV >>> 0)
         },
-        THji: function(FF, jF) {
-          gj(FF).endQuery(jF >>> 0)
+        g3M1: function(VV, XV) {
+          bX(VV).endQuery(XV >>> 0)
         },
-        dZlG: function(FF) {
-          console.error(gj(FF))
+        uCkk: function(VV) {
+          console.error(bX(VV))
         },
-        CJIo: function(FF, jF) {
-          console.error(Wj(FF, jF))
+        OQqU: function(VV, XV) {
+          console.error(IX(VV, XV))
         },
-        VqAI: function(FF, jF, pF, HF, oF) {
-          gj(FF).framebufferRenderbuffer(jF >>> 0, pF >>> 0, HF >>> 0, gj(oF))
+        ggA7: function(VV, XV, PV, tV, pV) {
+          bX(VV).framebufferRenderbuffer(XV >>> 0, PV >>> 0, tV >>> 0, bX(pV))
         },
-        fzZz: function(FF, jF, pF, HF, oF) {
-          gj(FF).framebufferRenderbuffer(jF >>> 0, pF >>> 0, HF >>> 0, gj(oF))
+        LqKI: function(VV, XV, PV, tV, pV) {
+          bX(VV).framebufferRenderbuffer(XV >>> 0, PV >>> 0, tV >>> 0, bX(pV))
         },
-        c6RP: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).framebufferTexture2D(jF >>> 0, pF >>> 0, HF >>> 0, gj(oF), vF)
+        FLod: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).framebufferTexture2D(XV >>> 0, PV >>> 0, tV >>> 0, bX(pV), fV)
         },
-        Q5Rn: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).framebufferTexture2D(jF >>> 0, pF >>> 0, HF >>> 0, gj(oF), vF)
+        knCc: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).framebufferTexture2D(XV >>> 0, PV >>> 0, tV >>> 0, bX(pV), fV)
         },
-        MFPS: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).framebufferTextureLayer(jF >>> 0, pF >>> 0, gj(HF), oF, vF)
+        BRGm: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).framebufferTextureLayer(XV >>> 0, PV >>> 0, bX(tV), pV, fV)
         },
-        CHrp: function(FF, jF) {
-          gj(FF).frontFace(jF >>> 0)
+        muXI: function(VV, XV) {
+          bX(VV).frontFace(XV >>> 0)
         },
-        ENyO: function(FF, jF) {
-          gj(FF).frontFace(jF >>> 0)
+        lMbl: function(VV, XV) {
+          bX(VV).frontFace(XV >>> 0)
         },
-        O8Gu: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) {
-            return gj(FF).gameCall(jF >>> 0, pF, HF, oF, vF, WF, tF, KF, zF)
+        GeUi: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
+            return bX(VV).gameCall(XV >>> 0, PV, tV, pV, fV, IV, SV, gV, jV)
           }), arguments)
         },
-        WHjk: function(FF, jF) {
-          gj(FF).generateMipmap(jF >>> 0)
+        EF1T: function(VV, XV) {
+          bX(VV).generateMipmap(XV >>> 0)
         },
-        Mjbm: function(FF, jF) {
-          gj(FF).generateMipmap(jF >>> 0)
+        Fi4r: function(VV, XV) {
+          bX(VV).generateMipmap(XV >>> 0)
         },
-        EwAs: function(FF, jF, pF) {
-          const HF = gj(FF).getActiveUniform(gj(jF), pF >>> 0);
-          return Zj(HF) ? 0 : eF(HF)
+        WpKR: function(VV, XV, PV) {
+          const tV = bX(VV).getActiveUniform(bX(XV), PV >>> 0);
+          return wX(tV) ? 0 : GV(tV)
         },
-        YJgv: function(FF, jF, pF) {
-          const HF = gj(FF).getActiveUniform(gj(jF), pF >>> 0);
-          return Zj(HF) ? 0 : eF(HF)
+        DPIE: function(VV, XV, PV) {
+          const tV = bX(VV).getActiveUniform(bX(XV), PV >>> 0);
+          return wX(tV) ? 0 : GV(tV)
         },
-        TpAn: function() {
-          return ij((function(FF, jF, pF, HF) {
-            const oF = gj(FF).getContext(Wj(jF, pF), gj(HF));
-            return Zj(oF) ? 0 : eF(oF)
+        BfSJ: function() {
+          return kX((function(VV, XV, PV, tV) {
+            const pV = bX(VV).getContext(IX(XV, PV), bX(tV));
+            return wX(pV) ? 0 : GV(pV)
           }), arguments)
         },
-        StnM: function() {
-          return ij((function(FF, jF, pF, HF) {
-            const oF = gj(FF).getContext(Wj(jF, pF), gj(HF));
-            return Zj(oF) ? 0 : eF(oF)
+        KbJF: function() {
+          return kX((function(VV, XV, PV, tV) {
+            const pV = bX(VV).getContext(IX(XV, PV), bX(tV));
+            return wX(pV) ? 0 : GV(pV)
           }), arguments)
         },
-        ANRV: function() {
-          return ij((function(FF, jF, pF) {
-            const HF = gj(FF).getContext(Wj(jF, pF));
-            return Zj(HF) ? 0 : eF(HF)
+        RWUZ: function() {
+          return kX((function(VV, XV, PV) {
+            const tV = bX(VV).getContext(IX(XV, PV));
+            return wX(tV) ? 0 : GV(tV)
           }), arguments)
         },
-        hk4o: function(FF) {
-          return gj(FF).getError()
+        xR7m: function(VV) {
+          return bX(VV).getError()
         },
-        UzXu: function(FF) {
-          return gj(FF).getError()
+        Xsth: function(VV) {
+          return bX(VV).getError()
         },
-        mH60: function() {
-          return ij((function(FF, jF, pF) {
-            const HF = gj(FF).getExtension(Wj(jF, pF));
-            return Zj(HF) ? 0 : eF(HF)
+        Ym6x: function() {
+          return kX((function(VV, XV, PV) {
+            const tV = bX(VV).getExtension(IX(XV, PV));
+            return wX(tV) ? 0 : GV(tV)
           }), arguments)
         },
-        uIwi: function() {
-          return ij((function(FF, jF, pF, HF) {
-            const oF = gj(jF).getItem(Wj(pF, HF));
-            var vF = Zj(oF) ? 0 : Oj(oF, Lj.vCwA, Lj.HfIF),
-              WF = xj;
-            jj().setInt32(FF + 4, WF, !0), jj().setInt32(FF + 0, vF, !0)
+        Gbdk: function() {
+          return kX((function(VV, XV, PV, tV) {
+            const pV = bX(XV).getItem(IX(PV, tV));
+            var fV = wX(pV) ? 0 : lX(pV, aX.LkCu, aX.S8fb),
+              IV = iX;
+            XX().setInt32(VV + 4, IV, !0), XX().setInt32(VV + 0, fV, !0)
           }), arguments)
         },
-        WvtN: function() {
-          return ij((function(FF, jF) {
-            return eF(gj(FF).getParameter(jF >>> 0))
+        Be0g: function() {
+          return kX((function(VV, XV) {
+            return GV(bX(VV).getParameter(XV >>> 0))
           }), arguments)
         },
-        vJD6: function() {
-          return ij((function(FF, jF) {
-            return eF(gj(FF).getParameter(jF >>> 0))
+        dr6z: function() {
+          return kX((function(VV, XV) {
+            return GV(bX(VV).getParameter(XV >>> 0))
           }), arguments)
         },
-        HoET: function(FF, jF, pF) {
-          const HF = gj(jF).getProgramInfoLog(gj(pF));
-          var oF = Zj(HF) ? 0 : Oj(HF, Lj.vCwA, Lj.HfIF),
-            vF = xj;
-          jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        O91y: function(VV, XV, PV) {
+          const tV = bX(XV).getProgramInfoLog(bX(PV));
+          var pV = wX(tV) ? 0 : lX(tV, aX.LkCu, aX.S8fb),
+            fV = iX;
+          XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
         },
-        sMzp: function(FF, jF, pF) {
-          const HF = gj(jF).getProgramInfoLog(gj(pF));
-          var oF = Zj(HF) ? 0 : Oj(HF, Lj.vCwA, Lj.HfIF),
-            vF = xj;
-          jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        yGtQ: function(VV, XV, PV) {
+          const tV = bX(XV).getProgramInfoLog(bX(PV));
+          var pV = wX(tV) ? 0 : lX(tV, aX.LkCu, aX.S8fb),
+            fV = iX;
+          XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
         },
-        T1I3: function(FF, jF, pF) {
-          return eF(gj(FF).getProgramParameter(gj(jF), pF >>> 0))
+        G3Tt: function(VV, XV, PV) {
+          return GV(bX(VV).getProgramParameter(bX(XV), PV >>> 0))
         },
-        rRkI: function(FF, jF, pF) {
-          return eF(gj(FF).getProgramParameter(gj(jF), pF >>> 0))
+        Hzs9: function(VV, XV, PV) {
+          return GV(bX(VV).getProgramParameter(bX(XV), PV >>> 0))
         },
-        vPDs: function() {
-          return ij((function(FF, jF, pF, HF) {
-            const oF = Oj(gj(jF).getPropertyValue(Wj(pF, HF)), Lj.vCwA, Lj.HfIF),
-              vF = xj;
-            jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        W3n1: function() {
+          return kX((function(VV, XV, PV, tV) {
+            const pV = lX(bX(XV).getPropertyValue(IX(PV, tV)), aX.LkCu, aX.S8fb),
+              fV = iX;
+            XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
           }), arguments)
         },
-        hk2o: function(FF, jF, pF) {
-          return eF(gj(FF).getQueryParameter(gj(jF), pF >>> 0))
+        adOc: function(VV, XV, PV) {
+          return GV(bX(VV).getQueryParameter(bX(XV), PV >>> 0))
         },
-        ZIbP: function(FF, jF, pF) {
-          const HF = gj(jF).getShaderInfoLog(gj(pF));
-          var oF = Zj(HF) ? 0 : Oj(HF, Lj.vCwA, Lj.HfIF),
-            vF = xj;
-          jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        MmmE: function(VV, XV, PV) {
+          const tV = bX(XV).getShaderInfoLog(bX(PV));
+          var pV = wX(tV) ? 0 : lX(tV, aX.LkCu, aX.S8fb),
+            fV = iX;
+          XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
         },
-        DYwV: function(FF, jF, pF) {
-          const HF = gj(jF).getShaderInfoLog(gj(pF));
-          var oF = Zj(HF) ? 0 : Oj(HF, Lj.vCwA, Lj.HfIF),
-            vF = xj;
-          jj().setInt32(FF + 4, vF, !0), jj().setInt32(FF + 0, oF, !0)
+        flOY: function(VV, XV, PV) {
+          const tV = bX(XV).getShaderInfoLog(bX(PV));
+          var pV = wX(tV) ? 0 : lX(tV, aX.LkCu, aX.S8fb),
+            fV = iX;
+          XX().setInt32(VV + 4, fV, !0), XX().setInt32(VV + 0, pV, !0)
         },
-        Fgbp: function(FF, jF, pF) {
-          const HF = gj(FF).getShaderPrecisionFormat(jF >>> 0, pF >>> 0);
-          return Zj(HF) ? 0 : eF(HF)
+        XzTF: function(VV, XV, PV) {
+          const tV = bX(VV).getShaderPrecisionFormat(XV >>> 0, PV >>> 0);
+          return wX(tV) ? 0 : GV(tV)
         },
-        ckjC: function(FF, jF, pF) {
-          const HF = gj(FF).getShaderPrecisionFormat(jF >>> 0, pF >>> 0);
-          return Zj(HF) ? 0 : eF(HF)
+        C9U5: function(VV, XV, PV) {
+          const tV = bX(VV).getShaderPrecisionFormat(XV >>> 0, PV >>> 0);
+          return wX(tV) ? 0 : GV(tV)
         },
-        mtff: function(FF) {
-          const jF = gj(FF).getSupportedExtensions();
-          return Zj(jF) ? 0 : eF(jF)
+        jwU9: function(VV) {
+          const XV = bX(VV).getSupportedExtensions();
+          return wX(XV) ? 0 : GV(XV)
         },
-        TFrR: function(FF, jF, pF, HF) {
-          const oF = gj(FF).getUniformLocation(gj(jF), Wj(pF, HF));
-          return Zj(oF) ? 0 : eF(oF)
+        AZZk: function(VV, XV, PV, tV) {
+          const pV = bX(VV).getUniformLocation(bX(XV), IX(PV, tV));
+          return wX(pV) ? 0 : GV(pV)
         },
-        L1W2: function(FF, jF, pF, HF) {
-          const oF = gj(FF).getUniformLocation(gj(jF), Wj(pF, HF));
-          return Zj(oF) ? 0 : eF(oF)
+        h1Ml: function(VV, XV, PV, tV) {
+          const pV = bX(VV).getUniformLocation(bX(XV), IX(PV, tV));
+          return wX(pV) ? 0 : GV(pV)
         },
-        ZDKY: function() {
-          return ij((function(FF, jF) {
-            return eF(Reflect.get(gj(FF), gj(jF)))
+        F8fy: function() {
+          return kX((function(VV, XV) {
+            return GV(Reflect.get(bX(VV), bX(XV)))
           }), arguments)
         },
-        UYF4: function(FF, jF) {
-          return eF(gj(FF)[jF >>> 0])
+        HgHy: function(VV, XV) {
+          return GV(bX(VV)[XV >>> 0])
         },
-        K0VV: function(FF, jF, pF, HF) {
-          const oF = gj(jF).get(Wj(pF, HF));
-          var vF = Zj(oF) ? 0 : Oj(oF, Lj.vCwA, Lj.HfIF),
-            WF = xj;
-          jj().setInt32(FF + 4, WF, !0), jj().setInt32(FF + 0, vF, !0)
+        kOXR: function(VV, XV, PV, tV) {
+          const pV = bX(XV).get(IX(PV, tV));
+          var fV = wX(pV) ? 0 : lX(pV, aX.LkCu, aX.S8fb),
+            IV = iX;
+          XX().setInt32(VV + 4, IV, !0), XX().setInt32(VV + 0, fV, !0)
         },
-        SxyR: function(FF, jF) {
-          return eF(gj(FF)[jF >>> 0])
+        bV3y: function(VV, XV) {
+          return GV(bX(VV)[XV >>> 0])
         },
-        O6Rn: function() {
-          return ij((function(FF, jF) {
-            return Reflect.has(gj(FF), gj(jF))
+        dgpl: function() {
+          return kX((function(VV, XV) {
+            return Reflect.has(bX(VV), bX(XV))
           }), arguments)
         },
-        D2YN: function(FF) {
-          return gj(FF).height
+        fidD: function(VV) {
+          return bX(VV).height
         },
-        FA4T: function(FF) {
-          return gj(FF).height
+        VTfv: function(VV) {
+          return bX(VV).height
         },
-        VRLm: function(FF) {
-          return gj(FF).height
+        IvmY: function(VV) {
+          return bX(VV).height
         },
-        t1oH: function(FF) {
-          console.info(gj(FF))
+        a83l: function(VV) {
+          console.info(bX(VV))
         },
-        Wetv: function(FF) {
-          let jF;
+        SK5n: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof CanvasRenderingContext2D
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof CanvasRenderingContext2D
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        q8gX: function(FF) {
-          let jF;
+        wXXr: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof Error
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof Error
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        le2a: function(FF) {
-          let jF;
+        k1h2: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof HTMLCanvasElement
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof HTMLCanvasElement
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        dQYf: function(FF) {
-          let jF;
+        DOCo: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof ImageBitmap
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof ImageBitmap
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        v7oz: function(FF) {
-          let jF;
+        A7iw: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof OffscreenCanvas
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof OffscreenCanvas
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        y11T: function(FF) {
-          let jF;
+        GKNk: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof Performance
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof Performance
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        ksuz: function(FF) {
-          let jF;
+        ot0Q: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof WebGLRenderingContext
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof WebGLRenderingContext
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        Xy73: function(FF) {
-          let jF;
+        q8DY: function(VV) {
+          let XV;
           try {
-            jF = gj(FF) instanceof Window
-          } catch (pF) {
-            jF = !1
+            XV = bX(VV) instanceof Window
+          } catch (PV) {
+            XV = !1
           }
-          return jF
+          return XV
         },
-        lWCn: function(FF) {
-          return Array.isArray(gj(FF))
+        C7bV: function(VV) {
+          return Array.isArray(bX(VV))
         },
-        N2zb: function(FF) {
-          return gj(FF).isContextLost()
+        ZY7X: function(VV) {
+          return bX(VV).isContextLost()
         },
-        T07I: function(FF) {
-          return gj(FF).length
+        AGTy: function(VV) {
+          return bX(VV).length
         },
-        LewQ: function(FF) {
-          return gj(FF).length
+        EC0N: function(VV) {
+          return bX(VV).length
         },
-        Gzps: function(FF, jF) {
-          gj(FF).linkProgram(gj(jF))
+        R9oQ: function(VV, XV) {
+          bX(VV).linkProgram(bX(XV))
         },
-        v8nm: function(FF, jF) {
-          gj(FF).linkProgram(gj(jF))
+        IBuy: function(VV, XV) {
+          bX(VV).linkProgram(bX(XV))
         },
-        zUFI: function() {
-          return ij((function(FF) {
-            const jF = gj(FF).localStorage;
-            return Zj(jF) ? 0 : eF(jF)
+        LaBg: function() {
+          return kX((function(VV) {
+            const XV = bX(VV).localStorage;
+            return wX(XV) ? 0 : GV(XV)
           }), arguments)
         },
-        THZU: function(FF) {
-          return eF(gj(FF).location)
+        CaMP: function(VV) {
+          return GV(bX(VV).location)
         },
-        t6Rm: function(FF) {
-          gj(FF).loseContext()
+        Kbnw: function(VV) {
+          bX(VV).loseContext()
         },
-        kY9k: function(FF) {
-          return eF(gj(FF).message)
+        gcJz: function(VV) {
+          return GV(bX(VV).message)
         },
-        TaNL: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-          gj(FF).multiDrawArraysWEBGL(jF >>> 0, rF(pF, HF), oF >>> 0, rF(vF, WF), tF >>> 0, KF)
+        fHKQ: function(VV, XV, PV, tV, pV, fV, IV, SV, gV) {
+          bX(VV).multiDrawArraysWEBGL(XV >>> 0, yV(PV, tV), pV >>> 0, yV(fV, IV), SV >>> 0, gV)
         },
-        t2gr: function(FF, jF) {
-          const pF = Oj(gj(jF).name, Lj.vCwA, Lj.HfIF),
-            HF = xj;
-          jj().setInt32(FF + 4, HF, !0), jj().setInt32(FF + 0, pF, !0)
+        gysh: function(VV, XV) {
+          const PV = lX(bX(XV).name, aX.LkCu, aX.S8fb),
+            tV = iX;
+          XX().setInt32(VV + 4, tV, !0), XX().setInt32(VV + 0, PV, !0)
         },
-        gDFW: function(FF) {
-          return eF(gj(FF).name)
+        DMSk: function(VV) {
+          return GV(bX(VV).name)
         },
-        Sd85: function(FF, jF) {
-          return eF(new Error(Wj(FF, jF)))
+        MD1f: function(VV, XV) {
+          return GV(new Error(IX(VV, XV)))
         },
-        jndv: function() {
-          return eF(new Object)
+        BxXg: function() {
+          return GV(new Object)
         },
-        huCF: function() {
-          return ij((function(FF, jF) {
-            return eF(new OffscreenCanvas(FF >>> 0, jF >>> 0))
+        AexI: function() {
+          return kX((function(VV, XV) {
+            return GV(new OffscreenCanvas(VV >>> 0, XV >>> 0))
           }), arguments)
         },
-        jtrq: function(FF, jF) {
-          return eF(new Uint8Array(NF(FF, jF)))
+        TgG6: function(VV, XV) {
+          return GV(new Uint8Array(mV(VV, XV)))
         },
-        jWUU: function(FF, jF) {
+        XQM8: function(VV, XV) {
           try {
-            var pF = {
-              a: FF,
-              b: jF
+            var PV = {
+              a: VV,
+              b: XV
             };
-            const HF = new Promise(((FF, jF) => {
-              const HF = pF.a;
-              pF.a = 0;
+            const tV = new Promise(((VV, XV) => {
+              const tV = PV.a;
+              PV.a = 0;
               try {
-                return function(FF, jF, pF, HF) {
-                  Lj.T3jw(FF, jF, eF(pF), eF(HF))
-                }(HF, pF.b, FF, jF)
+                return function(VV, XV, PV, tV) {
+                  aX.iiK2(VV, XV, GV(PV), GV(tV))
+                }(tV, PV.b, VV, XV)
               } finally {
-                pF.a = HF
+                PV.a = tV
               }
             }));
-            return eF(HF)
+            return GV(tV)
           } finally {
-            pF.a = 0
+            PV.a = 0
           }
         },
-        CoXn: function() {
-          return ij((function(FF, jF) {
-            return eF(new URLSearchParams(Wj(FF, jF)))
+        gGFO: function() {
+          return kX((function(VV, XV) {
+            return GV(new URLSearchParams(IX(VV, XV)))
           }), arguments)
         },
-        ci7x: function() {
+        lh3q: function() {
           return performance.now()
         },
-        BIEd: function(FF) {
-          return Performance.prototype.now.call(gj(FF))
+        D6dw: function(VV) {
+          return Performance.prototype.now.call(bX(VV))
         },
-        kASv: function() {
+        yHx0: function() {
           return Date.now()
         },
-        P8sn: function() {
+        Gp9A: function() {
           return Date.now()
         },
-        fOAU: function(FF, jF, pF) {
-          gj(FF).pixelStorei(jF >>> 0, pF)
+        ZC8T: function(VV, XV, PV) {
+          bX(VV).pixelStorei(XV >>> 0, PV)
         },
-        QgB1: function(FF, jF, pF) {
-          gj(FF).pixelStorei(jF >>> 0, pF)
+        vmOt: function(VV, XV, PV) {
+          bX(VV).pixelStorei(XV >>> 0, PV)
         },
-        OwVd: function(FF, jF, pF) {
-          gj(FF).polygonOffset(jF, pF)
+        ODhM: function(VV, XV, PV) {
+          bX(VV).polygonOffset(XV, PV)
         },
-        ZaSu: function(FF, jF, pF) {
-          gj(FF).polygonOffset(jF, pF)
+        M1VN: function(VV, XV, PV) {
+          bX(VV).polygonOffset(XV, PV)
         },
-        kUYj: function(FF) {
-          return gj(FF).precision
+        vzRh: function(VV) {
+          return bX(VV).precision
         },
-        YZz8: function(FF) {
-          gj(FF).preventDefault()
+        CSZ4: function(VV) {
+          bX(VV).preventDefault()
         },
-        FfUs: function(FF, jF, pF, HF) {
-          return gj(FF).probe(jF >>> 0, pF >>> 0, HF >>> 0)
+        Yrw7: function(VV, XV, PV, tV) {
+          return bX(VV).probe(XV >>> 0, PV >>> 0, tV >>> 0)
         },
-        MSqy: function(FF, jF, pF) {
-          Uint8Array.prototype.set.call(NF(FF, jF), gj(pF))
+        knlg: function(VV, XV, PV) {
+          Uint8Array.prototype.set.call(mV(VV, XV), bX(PV))
         },
-        cTUJ: function(FF) {
-          return eF(gj(FF).queueMicrotask)
+        PuFb: function(VV) {
+          return GV(bX(VV).queueMicrotask)
         },
-        shp2: function(FF) {
-          queueMicrotask(gj(FF))
+        uzjd: function(VV) {
+          queueMicrotask(bX(VV))
         },
-        MRFK: function(FF) {
-          return gj(FF).rangeMax
+        s0ZT: function(VV) {
+          return bX(VV).rangeMax
         },
-        NeJt: function(FF) {
-          return gj(FF).rangeMin
+        cpUP: function(VV) {
+          return bX(VV).rangeMin
         },
-        GDH8: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).readPixels(jF, pF, HF, oF, vF >>> 0, WF >>> 0, gj(tF))
+        Pbk4: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).readPixels(XV, PV, tV, pV, fV >>> 0, IV >>> 0, bX(SV))
           }), arguments)
         },
-        fMO2: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).readPixels(jF, pF, HF, oF, vF >>> 0, WF >>> 0, gj(tF))
+        rcJ4: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).readPixels(XV, PV, tV, pV, fV >>> 0, IV >>> 0, bX(SV))
           }), arguments)
         },
-        McFo: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).readPixels(jF, pF, HF, oF, vF >>> 0, WF >>> 0, tF)
+        vBZo: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).readPixels(XV, PV, tV, pV, fV >>> 0, IV >>> 0, SV)
           }), arguments)
         },
-        gqqe: function() {
-          return ij((function(FF, jF, pF, HF) {
-            gj(FF).removeEventListener(Wj(jF, pF), gj(HF))
+        iT6R: function() {
+          return kX((function(VV, XV, PV, tV) {
+            bX(VV).removeEventListener(IX(XV, PV), bX(tV))
           }), arguments)
         },
-        Xaez: function(FF, jF, pF, HF, oF) {
-          gj(FF).renderbufferStorage(jF >>> 0, pF >>> 0, HF, oF)
+        f7jG: function(VV, XV, PV, tV, pV) {
+          bX(VV).renderbufferStorage(XV >>> 0, PV >>> 0, tV, pV)
         },
-        haoK: function(FF, jF, pF, HF, oF) {
-          gj(FF).renderbufferStorage(jF >>> 0, pF >>> 0, HF, oF)
+        VwBS: function(VV, XV, PV, tV, pV) {
+          bX(VV).renderbufferStorage(XV >>> 0, PV >>> 0, tV, pV)
         },
-        fg1b: function(FF) {
-          return eF(WF.__wrap(FF))
+        qiNm: function(VV) {
+          return GV(IV.__wrap(VV))
         },
-        Uwra: function(FF) {
-          return eF(Promise.resolve(gj(FF)))
+        nNt6: function(VV) {
+          return GV(Promise.resolve(bX(VV)))
         },
-        GuIy: function(FF) {
-          gj(FF).restoreContext()
+        AZnm: function(VV) {
+          bX(VV).restoreContext()
         },
-        jzwO: function() {
-          return ij((function(FF, jF) {
-            const pF = Oj(gj(jF).search, Lj.vCwA, Lj.HfIF),
-              HF = xj;
-            jj().setInt32(FF + 4, HF, !0), jj().setInt32(FF + 0, pF, !0)
+        RYD5: function() {
+          return kX((function(VV, XV) {
+            const PV = lX(bX(XV).search, aX.LkCu, aX.S8fb),
+              tV = iX;
+            XX().setInt32(VV + 4, tV, !0), XX().setInt32(VV + 0, PV, !0)
           }), arguments)
         },
-        tITz: function() {
-          return ij((function(FF, jF, pF) {
-            return gj(FF).setTimeout(gj(jF), pF)
+        cjCb: function() {
+          return kX((function(VV, XV, PV) {
+            return bX(VV).setTimeout(bX(XV), PV)
           }), arguments)
         },
-        Tek5: function() {
-          return ij((function(FF, jF, pF) {
-            return Reflect.set(gj(FF), gj(jF), gj(pF))
+        Eaam: function() {
+          return kX((function(VV, XV, PV) {
+            return Reflect.set(bX(VV), bX(XV), bX(PV))
           }), arguments)
         },
-        oG65: function(FF, jF) {
-          gj(FF).alpha = 0 !== jF
+        odbC: function(VV, XV) {
+          bX(VV).alpha = 0 !== XV
         },
-        SXfl: function(FF, jF) {
-          gj(FF).antialias = 0 !== jF
+        U0oO: function(VV, XV) {
+          bX(VV).antialias = 0 !== XV
         },
-        IKDn: function(FF, jF) {
-          gj(FF).depth = 0 !== jF
+        b41O: function(VV, XV) {
+          bX(VV).depth = 0 !== XV
         },
-        yQSH: function(FF, jF) {
-          gj(FF).height = jF >>> 0
+        MHpZ: function(VV, XV) {
+          bX(VV).height = XV >>> 0
         },
-        AP8l: function(FF, jF) {
-          gj(FF).height = jF >>> 0
+        B7I5: function(VV, XV) {
+          bX(VV).height = XV >>> 0
         },
-        FoAp: function(FF, jF) {
-          gj(FF).powerPreference = nF[jF]
+        j35S: function(VV, XV) {
+          bX(VV).powerPreference = QV[XV]
         },
-        smJc: function(FF, jF) {
-          gj(FF).premultipliedAlpha = 0 !== jF
+        AQPC: function(VV, XV) {
+          bX(VV).premultipliedAlpha = 0 !== XV
         },
-        sEVh: function(FF, jF) {
-          gj(FF).preserveDrawingBuffer = 0 !== jF
+        Kj9y: function(VV, XV) {
+          bX(VV).preserveDrawingBuffer = 0 !== XV
         },
-        BFJ5: function(FF, jF) {
-          gj(FF).stencil = 0 !== jF
+        NpCd: function(VV, XV) {
+          bX(VV).stencil = 0 !== XV
         },
-        MxOT: function(FF, jF) {
-          gj(FF).width = jF >>> 0
+        dk82: function(VV, XV) {
+          bX(VV).width = XV >>> 0
         },
-        ujhg: function(FF, jF) {
-          gj(FF).width = jF >>> 0
+        GZKZ: function(VV, XV) {
+          bX(VV).width = XV >>> 0
         },
-        u2Kw: function(FF, jF, pF, HF) {
-          gj(FF).shaderSource(gj(jF), Wj(pF, HF))
+        KuMA: function(VV, XV, PV, tV) {
+          bX(VV).shaderSource(bX(XV), IX(PV, tV))
         },
-        tHZK: function(FF, jF, pF, HF) {
-          gj(FF).shaderSource(gj(jF), Wj(pF, HF))
+        Mg1d: function(VV, XV, PV, tV) {
+          bX(VV).shaderSource(bX(XV), IX(PV, tV))
         },
-        TrzG: function(FF) {
-          return gj(FF).size
+        y2kL: function(VV) {
+          return bX(VV).size
         },
-        qOGf: function() {
-          const FF = "undefined" === typeof global ? null : global;
-          return Zj(FF) ? 0 : eF(FF)
+        w8Y2: function() {
+          const VV = "undefined" === typeof global ? null : global;
+          return wX(VV) ? 0 : GV(VV)
         },
-        Ddc1: function() {
-          const FF = "undefined" === typeof globalThis ? null : globalThis;
-          return Zj(FF) ? 0 : eF(FF)
+        A8Z5: function() {
+          const VV = "undefined" === typeof globalThis ? null : globalThis;
+          return wX(VV) ? 0 : GV(VV)
         },
-        dA33: function() {
-          const FF = "undefined" === typeof self ? null : self;
-          return Zj(FF) ? 0 : eF(FF)
+        PEZS: function() {
+          const VV = "undefined" === typeof self ? null : self;
+          return wX(VV) ? 0 : GV(VV)
         },
-        sarB: function() {
-          const FF = "undefined" === typeof window ? null : window;
-          return Zj(FF) ? 0 : eF(FF)
+        S8ZL: function() {
+          const VV = "undefined" === typeof window ? null : window;
+          return wX(VV) ? 0 : GV(VV)
         },
-        m4Zr: function(FF) {
-          return eF(gj(FF).style)
+        Ib8d: function(VV) {
+          return GV(bX(VV).style)
         },
-        TupX: function(FF, jF, pF) {
-          return eF(gj(FF).subarray(jF >>> 0, pF >>> 0))
+        VI95: function(VV, XV, PV) {
+          return GV(bX(VV).subarray(XV >>> 0, PV >>> 0))
         },
-        gzZ6: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) {
-            gj(FF).texImage2D(jF >>> 0, pF, HF, oF, vF, WF, tF >>> 0, KF >>> 0, gj(zF))
+        JRkx: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
+            bX(VV).texImage2D(XV >>> 0, PV, tV, pV, fV, IV, SV >>> 0, gV >>> 0, bX(jV))
           }), arguments)
         },
-        ruFV: function(FF, jF, pF, HF) {
-          gj(FF).texParameterf(jF >>> 0, pF >>> 0, HF)
+        noG5: function(VV, XV, PV, tV) {
+          bX(VV).texParameterf(XV >>> 0, PV >>> 0, tV)
         },
-        oAEI: function(FF, jF, pF, HF) {
-          gj(FF).texParameterf(jF >>> 0, pF >>> 0, HF)
+        YjUg: function(VV, XV, PV, tV) {
+          bX(VV).texParameterf(XV >>> 0, PV >>> 0, tV)
         },
-        ejio: function(FF, jF, pF, HF) {
-          gj(FF).texParameteri(jF >>> 0, pF >>> 0, HF)
+        OUF4: function(VV, XV, PV, tV) {
+          bX(VV).texParameteri(XV >>> 0, PV >>> 0, tV)
         },
-        G1Qr: function(FF, jF, pF, HF) {
-          gj(FF).texParameteri(jF >>> 0, pF >>> 0, HF)
+        FdsV: function(VV, XV, PV, tV) {
+          bX(VV).texParameteri(XV >>> 0, PV >>> 0, tV)
         },
-        h3rb: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).texSubImage2D(jF >>> 0, pF, HF, oF, vF >>> 0, WF >>> 0, gj(tF))
+        UQ20: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).texSubImage2D(XV >>> 0, PV, tV, pV, fV >>> 0, IV >>> 0, bX(SV))
           }), arguments)
         },
-        jjKr: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).texSubImage2D(jF >>> 0, pF, HF, oF, vF >>> 0, WF >>> 0, gj(tF))
+        REfn: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).texSubImage2D(XV >>> 0, PV, tV, pV, fV >>> 0, IV >>> 0, bX(SV))
           }), arguments)
         },
-        LYrR: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF) {
-            gj(FF).texSubImage2D(jF >>> 0, pF, HF, oF, vF >>> 0, WF >>> 0, gj(tF))
+        VXBk: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV) {
+            bX(VV).texSubImage2D(XV >>> 0, PV, tV, pV, fV >>> 0, IV >>> 0, bX(SV))
           }), arguments)
         },
-        cjoQ: function() {
-          return ij((function(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) {
-            gj(FF).texSubImage2D(jF >>> 0, pF, HF, oF, vF, WF, tF >>> 0, KF >>> 0, gj(zF))
+        qoBv: function() {
+          return kX((function(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV) {
+            bX(VV).texSubImage2D(XV >>> 0, PV, tV, pV, fV, IV, SV >>> 0, gV >>> 0, bX(jV))
           }), arguments)
         },
-        L8Nc: function(FF, jF) {
-          return eF(gj(FF).then(gj(jF)))
+        BLLa: function(VV, XV) {
+          return GV(bX(VV).then(bX(XV)))
         },
-        LqHi: function(FF) {
-          return gj(FF).type
+        Qq0j: function(VV) {
+          return bX(VV).type
         },
-        j2QX: function(FF, jF, pF) {
-          gj(FF).uniform1f(gj(jF), pF)
+        GCNO: function(VV, XV, PV) {
+          bX(VV).uniform1f(bX(XV), PV)
         },
-        sTr7: function(FF, jF, pF) {
-          gj(FF).uniform1f(gj(jF), pF)
+        bTNQ: function(VV, XV, PV) {
+          bX(VV).uniform1f(bX(XV), PV)
         },
-        uefw: function(FF, jF, pF) {
-          gj(FF).uniform1i(gj(jF), pF)
+        IFZO: function(VV, XV, PV) {
+          bX(VV).uniform1i(bX(XV), PV)
         },
-        UgjX: function(FF, jF, pF) {
-          gj(FF).uniform1i(gj(jF), pF)
+        gbiZ: function(VV, XV, PV) {
+          bX(VV).uniform1i(bX(XV), PV)
         },
-        moML: function(FF, jF, pF) {
-          gj(FF).uniform1ui(gj(jF), pF >>> 0)
+        tNaN: function(VV, XV, PV) {
+          bX(VV).uniform1ui(bX(XV), PV >>> 0)
         },
-        Fjy7: function(FF, jF, pF, HF) {
-          gj(FF).uniform2f(gj(jF), pF, HF)
+        c2Ho: function(VV, XV, PV, tV) {
+          bX(VV).uniform2f(bX(XV), PV, tV)
         },
-        cC54: function(FF, jF, pF, HF) {
-          gj(FF).uniform2f(gj(jF), pF, HF)
+        pTHR: function(VV, XV, PV, tV) {
+          bX(VV).uniform2f(bX(XV), PV, tV)
         },
-        UouQ: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).uniform4f(gj(jF), pF, HF, oF, vF)
+        kBmC: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).uniform4f(bX(XV), PV, tV, pV, fV)
         },
-        NzDx: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).uniform4f(gj(jF), pF, HF, oF, vF)
+        i1zd: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).uniform4f(bX(XV), PV, tV, pV, fV)
         },
-        aLf7: function(FF, jF, pF, HF) {
-          gj(FF).uniform4fv(gj(jF), cF(pF, HF))
+        KF3S: function(VV, XV, PV, tV) {
+          bX(VV).uniform4fv(bX(XV), MV(PV, tV))
         },
-        uSUS: function(FF, jF, pF, HF) {
-          gj(FF).uniform4fv(gj(jF), cF(pF, HF))
+        mpB1: function(VV, XV, PV, tV) {
+          bX(VV).uniform4fv(bX(XV), MV(PV, tV))
         },
-        nhSl: function(FF, jF) {
-          gj(FF).useProgram(gj(jF))
+        x66m: function(VV, XV) {
+          bX(VV).useProgram(bX(XV))
         },
-        tTKa: function(FF, jF) {
-          gj(FF).useProgram(gj(jF))
+        S15N: function(VV, XV) {
+          bX(VV).useProgram(bX(XV))
         },
-        iR08: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).vertexAttrib4f(jF >>> 0, pF, HF, oF, vF)
+        rXZA: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).vertexAttrib4f(XV >>> 0, PV, tV, pV, fV)
         },
-        JpQB: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).vertexAttrib4f(jF >>> 0, pF, HF, oF, vF)
+        Pm1q: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).vertexAttrib4f(XV >>> 0, PV, tV, pV, fV)
         },
-        NCfy: function(FF, jF, pF) {
-          gj(FF).vertexAttribDivisorANGLE(jF >>> 0, pF >>> 0)
+        sY6N: function(VV, XV, PV) {
+          bX(VV).vertexAttribDivisorANGLE(XV >>> 0, PV >>> 0)
         },
-        kP9V: function(FF, jF, pF) {
-          gj(FF).vertexAttribDivisor(jF >>> 0, pF >>> 0)
+        Vjyj: function(VV, XV, PV) {
+          bX(VV).vertexAttribDivisor(XV >>> 0, PV >>> 0)
         },
-        cw97: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).vertexAttribI4i(jF >>> 0, pF, HF, oF, vF)
+        ICVD: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).vertexAttribI4i(XV >>> 0, PV, tV, pV, fV)
         },
-        HyKf: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).vertexAttribI4ui(jF >>> 0, pF >>> 0, HF >>> 0, oF >>> 0, vF >>> 0)
+        DY6z: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).vertexAttribI4ui(XV >>> 0, PV >>> 0, tV >>> 0, pV >>> 0, fV >>> 0)
         },
-        noXO: function(FF, jF, pF, HF, oF, vF) {
-          gj(FF).vertexAttribIPointer(jF >>> 0, pF, HF >>> 0, oF, vF)
+        Ajg7: function(VV, XV, PV, tV, pV, fV) {
+          bX(VV).vertexAttribIPointer(XV >>> 0, PV, tV >>> 0, pV, fV)
         },
-        PQ6L: function(FF, jF, pF, HF, oF, vF, WF) {
-          gj(FF).vertexAttribPointer(jF >>> 0, pF, HF >>> 0, 0 !== oF, vF, WF)
+        ul7a: function(VV, XV, PV, tV, pV, fV, IV) {
+          bX(VV).vertexAttribPointer(XV >>> 0, PV, tV >>> 0, 0 !== pV, fV, IV)
         },
-        jLlL: function(FF, jF, pF, HF, oF, vF, WF) {
-          gj(FF).vertexAttribPointer(jF >>> 0, pF, HF >>> 0, 0 !== oF, vF, WF)
+        iTpX: function(VV, XV, PV, tV, pV, fV, IV) {
+          bX(VV).vertexAttribPointer(XV >>> 0, PV, tV >>> 0, 0 !== pV, fV, IV)
         },
-        J1BG: function(FF, jF, pF, HF, oF) {
-          gj(FF).viewport(jF, pF, HF, oF)
+        WzgV: function(VV, XV, PV, tV, pV) {
+          bX(VV).viewport(XV, PV, tV, pV)
         },
-        VyYx: function(FF, jF, pF, HF, oF) {
-          gj(FF).viewport(jF, pF, HF, oF)
+        cfWr: function(VV, XV, PV, tV, pV) {
+          bX(VV).viewport(XV, PV, tV, pV)
         },
-        lfU6: function(FF, jF) {
-          console.warn(Wj(FF, jF))
+        v9D6: function(VV, XV) {
+          console.warn(IX(VV, XV))
         },
-        jkAJ: function(FF) {
-          return gj(FF).width
+        WmCm: function(VV) {
+          return bX(VV).width
         },
-        vanE: function(FF) {
-          return gj(FF).width
+        Ei22: function(VV) {
+          return bX(VV).width
         },
-        yJry: function(FF) {
-          return gj(FF).width
+        Rcaf: function(VV) {
+          return bX(VV).width
         },
-        PkzO: function(FF, jF) {
-          return eF(yj(FF, jF, dF))
+        oLh5: function(VV, XV) {
+          return GV(nX(VV, XV, BV))
         },
-        Wnxw: function(FF, jF) {
-          return eF(yj(FF, jF, EF))
+        JqBp: function(VV, XV) {
+          return GV(nX(VV, XV, DV))
         },
-        NQBv: function(FF, jF) {
-          return eF(yj(FF, jF, VF))
+        qpFF: function(VV, XV) {
+          return GV(nX(VV, XV, vV))
         },
-        j78N: function(FF) {
-          return eF(FF)
+        kbaR: function(VV) {
+          return GV(VV)
         },
-        lJ7N: function(FF, jF) {
-          return eF(NF(FF, jF))
+        Db5w: function(VV, XV) {
+          return GV(mV(VV, XV))
         },
-        cxTK: function(FF, jF) {
-          return eF(Wj(FF, jF))
+        yCAw: function(VV, XV) {
+          return GV(IX(VV, XV))
         },
-        VC6n: function(FF) {
-          return eF(gj(FF))
+        IYtY: function(VV) {
+          return GV(bX(VV))
         },
-        rboa: function(FF) {
-          Yj(FF)
+        vNFp: function(VV) {
+          EX(VV)
         },
-        WFRf: FF || new WebAssembly.Memory({
+        K7yJ: VV || new WebAssembly.Memory({
           initial: 128,
           maximum: 14648
         })
       };
       return {
         __proto__: null,
-        nJ4R: jF
+        TZLx: XV
       }
     }
 
-    function VF(FF, jF) {
-      Lj.UKja(FF, jF)
+    function vV(VV, XV) {
+      aX.ZYMt(VV, XV)
     }
 
-    function EF(FF, jF, pF) {
-      Lj.ibvI(FF, jF, eF(pF))
+    function DV(VV, XV, PV) {
+      aX.xmhq(VV, XV, GV(PV))
     }
 
-    function dF(FF, jF, pF) {
-      const HF = Lj.sUx6(FF, jF, eF(pF));
-      if (HF[1]) throw Yj(HF[0])
+    function BV(VV, XV, PV) {
+      const tV = aX.D8EQ(VV, XV, GV(PV));
+      if (tV[1]) throw EX(tV[0])
     }
-    Symbol.dispose && (WF.prototype[Symbol.dispose] = WF.prototype.free);
-    const nF = ["default", "low-power", "high-performance"],
-      BF = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (IV.prototype[Symbol.dispose] = IV.prototype.free);
+    const QV = ["default", "low-power", "high-performance"],
+      oV = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((FF => Lj.hxZV(FF, 1))),
-      AF = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((VV => aX.mhAB(VV, 1))),
+      hV = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((FF => Lj.bTvl(FF, 1))),
-      UF = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((VV => aX.k1z3(VV, 1))),
+      qV = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((FF => Lj.kkv8(FF, 1)));
+      } : new FinalizationRegistry((VV => aX.HtAv(VV, 1)));
 
-    function eF(FF) {
-      sj === lj.length && lj.push(lj.length + 1);
-      const jF = sj;
-      return sj = lj[jF], lj[jF] = FF, jF
+    function GV(VV) {
+      TX === LX.length && LX.push(LX.length + 1);
+      const XV = TX;
+      return TX = LX[XV], LX[XV] = VV, XV
     }
 
-    function GF(FF, jF) {
-      if (!(FF instanceof jF)) throw new Error(`expected instance of ${jF.name}`)
+    function JV(VV, XV) {
+      if (!(VV instanceof XV)) throw new Error(`expected instance of ${XV.name}`)
     }
-    const SF = "undefined" === typeof FinalizationRegistry ? {
+    const NV = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((FF => Lj.kGLg(FF.a, FF.b)));
+    } : new FinalizationRegistry((VV => aX.JAJG(VV.a, VV.b)));
 
-    function wF(FF) {
-      const jF = typeof FF;
-      if ("number" == jF || "boolean" == jF || null == FF) return `${FF}`;
-      if ("string" == jF) return `"${FF}"`;
-      if ("symbol" == jF) {
-        const jF = FF.description;
-        return null == jF ? "Symbol" : `Symbol(${jF})`
+    function RV(VV) {
+      const XV = typeof VV;
+      if ("number" == XV || "boolean" == XV || null == VV) return `${VV}`;
+      if ("string" == XV) return `"${VV}"`;
+      if ("symbol" == XV) {
+        const XV = VV.description;
+        return null == XV ? "Symbol" : `Symbol(${XV})`
       }
-      if ("function" == jF) {
-        const jF = FF.name;
-        return "string" == typeof jF && jF.length > 0 ? `Function(${jF})` : "Function"
+      if ("function" == XV) {
+        const XV = VV.name;
+        return "string" == typeof XV && XV.length > 0 ? `Function(${XV})` : "Function"
       }
-      if (Array.isArray(FF)) {
-        const jF = FF.length;
-        let pF = "[";
-        jF > 0 && (pF += wF(FF[0]));
-        for (let HF = 1; HF < jF; HF++) pF += ", " + wF(FF[HF]);
-        return pF += "]", pF
+      if (Array.isArray(VV)) {
+        const XV = VV.length;
+        let PV = "[";
+        XV > 0 && (PV += RV(VV[0]));
+        for (let tV = 1; tV < XV; tV++) PV += ", " + RV(VV[tV]);
+        return PV += "]", PV
       }
-      const pF = /\[object ([^\]]+)\]/.exec(toString.call(FF));
-      let HF;
-      if (!(pF && pF.length > 1)) return toString.call(FF);
-      if (HF = pF[1], "Object" == HF) try {
-        return "Object(" + JSON.stringify(FF) + ")"
-      } catch (oF) {
+      const PV = /\[object ([^\]]+)\]/.exec(toString.call(VV));
+      let tV;
+      if (!(PV && PV.length > 1)) return toString.call(VV);
+      if (tV = PV[1], "Object" == tV) try {
+        return "Object(" + JSON.stringify(VV) + ")"
+      } catch (pV) {
         return "Object"
       }
-      return FF instanceof Error ? `${FF.name}: ${FF.message}\n${FF.stack}` : HF
+      return VV instanceof Error ? `${VV.name}: ${VV.message}\n${VV.stack}` : tV
     }
 
-    function cF(FF, jF) {
-      return FF >>>= 0,
+    function MV(VV, XV) {
+      return VV >>>= 0,
         function() {
-          null !== pj && 0 !== pj.byteLength || (pj = new Float32Array(Lj.memory.buffer));
-          return pj
-        }().subarray(FF / 4, FF / 4 + jF)
+          null !== PX && 0 !== PX.byteLength || (PX = new Float32Array(aX.memory.buffer));
+          return PX
+        }().subarray(VV / 4, VV / 4 + XV)
     }
 
-    function uF(FF, jF) {
-      return FF >>>= 0, oj().subarray(FF / 8, FF / 8 + jF)
+    function AV(VV, XV) {
+      return VV >>>= 0, pX().subarray(VV / 8, VV / 8 + XV)
     }
 
-    function rF(FF, jF) {
-      return FF >>>= 0,
+    function yV(VV, XV) {
+      return VV >>>= 0,
         function() {
-          null !== vj && 0 !== vj.byteLength || (vj = new Int32Array(Lj.memory.buffer));
-          return vj
-        }().subarray(FF / 4, FF / 4 + jF)
+          null !== fX && 0 !== fX.byteLength || (fX = new Int32Array(aX.memory.buffer));
+          return fX
+        }().subarray(VV / 4, VV / 4 + XV)
     }
 
-    function kF(FF, jF) {
-      FF >>>= 0;
-      const pF = jj(),
-        HF = [];
-      for (let oF = FF; oF < FF + 4 * jF; oF += 4) HF.push(Yj(pF.getUint32(oF, !0)));
-      return HF
+    function xV(VV, XV) {
+      VV >>>= 0;
+      const PV = XX(),
+        tV = [];
+      for (let pV = VV; pV < VV + 4 * XV; pV += 4) tV.push(EX(PV.getUint32(pV, !0)));
+      return tV
     }
 
-    function PF(FF, jF) {
-      return FF >>>= 0, zj().subarray(FF / 4, FF / 4 + jF)
+    function HV(VV, XV) {
+      return VV >>>= 0, jX().subarray(VV / 4, VV / 4 + XV)
     }
 
-    function NF(FF, jF) {
-      return FF >>>= 0, qj().subarray(FF / 1, FF / 1 + jF)
+    function mV(VV, XV) {
+      return VV >>>= 0, cX().subarray(VV / 1, VV / 1 + XV)
     }
-    let Fj = null;
+    let VX = null;
 
-    function jj() {
-      return null !== Fj && Fj.buffer === Lj.memory.buffer || (Fj = new DataView(Lj.memory.buffer)), Fj
+    function XX() {
+      return null !== VX && VX.buffer === aX.memory.buffer || (VX = new DataView(aX.memory.buffer)), VX
     }
-    let pj = null;
-    let Hj = null;
+    let PX = null;
+    let tX = null;
 
-    function oj() {
-      return null !== Hj && 0 !== Hj.byteLength || (Hj = new Float64Array(Lj.memory.buffer)), Hj
+    function pX() {
+      return null !== tX && 0 !== tX.byteLength || (tX = new Float64Array(aX.memory.buffer)), tX
     }
-    let vj = null;
+    let fX = null;
 
-    function Wj(FF, jF) {
-      return function(FF, jF) {
-        mj += jF, mj >= Qj && (Xj = new TextDecoder("utf-8", {
+    function IX(VV, XV) {
+      return function(VV, XV) {
+        KX += XV, KX >= FX && (OX = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Xj.decode(), mj = jF);
-        return Xj.decode(qj().subarray(FF, FF + jF))
-      }(FF >>> 0, jF)
+        }), OX.decode(), KX = XV);
+        return OX.decode(cX().subarray(VV, VV + XV))
+      }(VV >>> 0, XV)
     }
-    let tj = null;
-    let Kj = null;
+    let SX = null;
+    let gX = null;
 
-    function zj() {
-      return null !== Kj && 0 !== Kj.byteLength || (Kj = new Uint32Array(Lj.memory.buffer)), Kj
+    function jX() {
+      return null !== gX && 0 !== gX.byteLength || (gX = new Uint32Array(aX.memory.buffer)), gX
     }
-    let Cj = null;
+    let ZX = null;
 
-    function qj() {
-      return null !== Cj && 0 !== Cj.byteLength || (Cj = new Uint8Array(Lj.memory.buffer)), Cj
-    }
-
-    function gj(FF) {
-      return lj[FF]
+    function cX() {
+      return null !== ZX && 0 !== ZX.byteLength || (ZX = new Uint8Array(aX.memory.buffer)), ZX
     }
 
-    function ij(FF, jF) {
+    function bX(VV) {
+      return LX[VV]
+    }
+
+    function kX(VV, XV) {
       try {
-        return FF.apply(this, jF)
-      } catch (pF) {
-        Lj.yVru(eF(pF))
+        return VV.apply(this, XV)
+      } catch (PV) {
+        aX.tb58(GV(PV))
       }
     }
-    let lj = new Array(1024).fill(void 0);
-    lj.push(void 0, null, !0, !1);
-    let sj = lj.length;
+    let LX = new Array(1024).fill(void 0);
+    LX.push(void 0, null, !0, !1);
+    let TX = LX.length;
 
-    function Zj(FF) {
-      return void 0 === FF || null === FF
+    function wX(VV) {
+      return void 0 === VV || null === VV
     }
 
-    function yj(FF, jF, pF) {
-      const HF = {
-          a: FF,
-          b: jF,
+    function nX(VV, XV, PV) {
+      const tV = {
+          a: VV,
+          b: XV,
           cnt: 1
         },
-        oF = function() {
-          HF.cnt++;
-          const FF = HF.a;
-          HF.a = 0;
+        pV = function() {
+          tV.cnt++;
+          const VV = tV.a;
+          tV.a = 0;
           try {
-            for (var jF = arguments.length, vF = new Array(jF), WF = 0; WF < jF; WF++) vF[WF] = arguments[WF];
-            return pF(FF, HF.b, ...vF)
+            for (var XV = arguments.length, fV = new Array(XV), IV = 0; IV < XV; IV++) fV[IV] = arguments[IV];
+            return PV(VV, tV.b, ...fV)
           } finally {
-            HF.a = FF, oF._wbg_cb_unref()
+            tV.a = VV, pV._wbg_cb_unref()
           }
         };
-      return oF._wbg_cb_unref = () => {
-        0 === --HF.cnt && (Lj.kGLg(HF.a, HF.b), HF.a = 0, SF.unregister(HF))
-      }, SF.register(oF, HF, HF), oF
+      return pV._wbg_cb_unref = () => {
+        0 === --tV.cnt && (aX.JAJG(tV.a, tV.b), tV.a = 0, NV.unregister(tV))
+      }, NV.register(pV, tV, tV), pV
     }
 
-    function Jj(FF, jF) {
-      const pF = jF(2 * FF.length, 2) >>> 0;
-      return (null !== tj && 0 !== tj.byteLength || (tj = new Uint16Array(Lj.memory.buffer)), tj).set(FF, pF / 2), xj = FF.length, pF
+    function eX(VV, XV) {
+      const PV = XV(2 * VV.length, 2) >>> 0;
+      return (null !== SX && 0 !== SX.byteLength || (SX = new Uint16Array(aX.memory.buffer)), SX).set(VV, PV / 2), iX = VV.length, PV
     }
 
-    function Rj(FF, jF) {
-      const pF = jF(4 * FF.length, 4) >>> 0;
-      return zj().set(FF, pF / 4), xj = FF.length, pF
+    function sX(VV, XV) {
+      const PV = XV(4 * VV.length, 4) >>> 0;
+      return jX().set(VV, PV / 4), iX = VV.length, PV
     }
 
-    function Dj(FF, jF) {
-      const pF = jF(1 * FF.length, 1) >>> 0;
-      return qj().set(FF, pF / 1), xj = FF.length, pF
+    function YX(VV, XV) {
+      const PV = XV(1 * VV.length, 1) >>> 0;
+      return cX().set(VV, PV / 1), iX = VV.length, PV
     }
 
-    function hj(FF, jF) {
-      const pF = jF(8 * FF.length, 8) >>> 0;
-      return oj().set(FF, pF / 8), xj = FF.length, pF
+    function UX(VV, XV) {
+      const PV = XV(8 * VV.length, 8) >>> 0;
+      return pX().set(VV, PV / 8), iX = VV.length, PV
     }
 
-    function bj(FF, jF) {
-      const pF = jF(4 * FF.length, 4) >>> 0,
-        HF = jj();
-      for (let oF = 0; oF < FF.length; oF++) HF.setUint32(pF + 4 * oF, eF(FF[oF]), !0);
-      return xj = FF.length, pF
+    function CX(VV, XV) {
+      const PV = XV(4 * VV.length, 4) >>> 0,
+        tV = XX();
+      for (let pV = 0; pV < VV.length; pV++) tV.setUint32(PV + 4 * pV, GV(VV[pV]), !0);
+      return iX = VV.length, PV
     }
 
-    function Oj(FF, jF, pF) {
-      if (void 0 === pF) {
-        const pF = Ij.encode(FF),
-          HF = jF(pF.length, 1) >>> 0;
-        return qj().subarray(HF, HF + pF.length).set(pF), xj = pF.length, HF
+    function lX(VV, XV, PV) {
+      if (void 0 === PV) {
+        const PV = rX.encode(VV),
+          tV = XV(PV.length, 1) >>> 0;
+        return cX().subarray(tV, tV + PV.length).set(PV), iX = PV.length, tV
       }
-      let HF = FF.length,
-        oF = jF(HF, 1) >>> 0;
-      const vF = qj();
-      let WF = 0;
-      for (; WF < HF; WF++) {
-        const jF = FF.charCodeAt(WF);
-        if (jF > 127) break;
-        vF[oF + WF] = jF
+      let tV = VV.length,
+        pV = XV(tV, 1) >>> 0;
+      const fV = cX();
+      let IV = 0;
+      for (; IV < tV; IV++) {
+        const XV = VV.charCodeAt(IV);
+        if (XV > 127) break;
+        fV[pV + IV] = XV
       }
-      if (WF !== HF) {
-        0 !== WF && (FF = FF.slice(WF)), oF = pF(oF, HF, HF = WF + 3 * FF.length, 1) >>> 0;
-        const jF = qj().subarray(oF + WF, oF + HF);
-        WF += Ij.encodeInto(FF, jF).written, oF = pF(oF, HF, WF, 1) >>> 0
+      if (IV !== tV) {
+        0 !== IV && (VV = VV.slice(IV)), pV = PV(pV, tV, tV = IV + 3 * VV.length, 1) >>> 0;
+        const XV = cX().subarray(pV + IV, pV + tV);
+        IV += rX.encodeInto(VV, XV).written, pV = PV(pV, tV, IV, 1) >>> 0
       }
-      return xj = WF, oF
+      return iX = IV, pV
     }
 
-    function Yj(FF) {
-      const jF = gj(FF);
-      return function(FF) {
-        FF < 1028 || (lj[FF] = sj, sj = FF)
-      }(FF), jF
+    function EX(VV) {
+      const XV = bX(VV);
+      return function(VV) {
+        VV < 1028 || (LX[VV] = TX, TX = VV)
+      }(VV), XV
     }
-    let Xj = new TextDecoder("utf-8", {
+    let OX = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Xj.decode();
-    const Qj = 2146435072;
-    let mj = 0;
-    const Ij = new TextEncoder;
-    "encodeInto" in Ij || (Ij.encodeInto = function(FF, jF) {
-      const pF = Ij.encode(FF);
-      return jF.set(pF), {
-        read: FF.length,
-        written: pF.length
+    OX.decode();
+    const FX = 2146435072;
+    let KX = 0;
+    const rX = new TextEncoder;
+    "encodeInto" in rX || (rX.encodeInto = function(VV, XV) {
+      const PV = rX.encode(VV);
+      return XV.set(PV), {
+        read: VV.length,
+        written: PV.length
       }
     });
-    let Mj, Tj, Lj, xj = 0;
+    let WX, dX, aX, iX = 0;
 
-    function fj(FF, jF) {
-      return Tj = FF, Lj = FF.exports, Mj = jF, Fj = null, pj = null, Hj = null, vj = null, tj = null, Kj = null, Cj = null, Lj.V55U(), Lj
+    function zX(VV, XV) {
+      return dX = VV, aX = VV.exports, WX = XV, VX = null, PX = null, tX = null, fX = null, SX = null, gX = null, ZX = null, aX.MLa8(), aX
     }
 
-    function aj(FF, jF) {
-      if (void 0 !== Lj) return Lj;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module: FF,
-        memory: jF
-      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const pF = aF(jF);
-      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
-      return fj(new WebAssembly.Instance(FF, pF), FF)
+    function uX(VV, XV) {
+      if (void 0 !== aX) return aX;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module: VV,
+        memory: XV
+      } = VV) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const PV = uV(XV);
+      VV instanceof WebAssembly.Module || (VV = new WebAssembly.Module(VV));
+      return zX(new WebAssembly.Instance(VV, PV), VV)
     }
-    async function Vj(FF, jF) {
-      if (void 0 !== Lj) return Lj;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module_or_path: FF,
-        memory: jF
-      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const pF = aF(jF);
-      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
+    async function vX(VV, XV) {
+      if (void 0 !== aX) return aX;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module_or_path: VV,
+        memory: XV
+      } = VV) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const PV = uV(XV);
+      ("string" === typeof VV || "function" === typeof Request && VV instanceof Request || "function" === typeof URL && VV instanceof URL) && (VV = fetch(VV));
       const {
-        instance: HF,
-        module: oF
-      } = await async function(FF, jF) {
-        if ("function" === typeof Response && FF instanceof Response) {
-          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
+        instance: tV,
+        module: pV
+      } = await async function(VV, XV) {
+        if ("function" === typeof Response && VV instanceof Response) {
+          if (!VV.ok) throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching '${VV.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(FF, jF)
-          } catch (pF) {
-            if (! function(FF) {
-                switch (FF) {
+            return await WebAssembly.instantiateStreaming(VV, XV)
+          } catch (PV) {
+            if (! function(VV) {
+                switch (VV) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw pF;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", pF)
+              }(VV.type) || "application/wasm" === VV.headers.get("Content-Type")) throw PV;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", PV)
           }
-          const HF = await FF.arrayBuffer();
-          return await WebAssembly.instantiate(HF, jF)
+          const tV = await VV.arrayBuffer();
+          return await WebAssembly.instantiate(tV, XV)
         } {
-          const pF = await WebAssembly.instantiate(FF, jF);
-          return pF instanceof WebAssembly.Instance ? {
-            instance: pF,
-            module: FF
-          } : pF
+          const PV = await WebAssembly.instantiate(VV, XV);
+          return PV instanceof WebAssembly.Instance ? {
+            instance: PV,
+            module: VV
+          } : PV
         }
-      }(await FF, pF);
-      return fj(HF, oF)
+      }(await VV, PV);
+      return zX(tV, pV)
     }
-    const Ej = {
+    const DX = {
       name: "bloxd_wasm_webgl1",
-      url: () => new pF.U(pF(44444)),
-      init: Vj,
-      bindings: HF
+      url: () => new PV.U(PV(44921)),
+      init: vX,
+      bindings: tV
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

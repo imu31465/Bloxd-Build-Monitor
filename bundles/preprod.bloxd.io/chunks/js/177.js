@@ -1,285 +1,1093 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  9706: (FF, jF) => {
-    var pF = "youtube",
-      HF = [61802],
-      oF = "f167",
-      vF = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
-    jF.e = {
-      prefix: "fab",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.h = jF.e
-  },
-  38336: (FF, jF) => {
-    var pF = "anchor",
-      HF = [9875],
-      oF = "f13d",
-      vF = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.f = jF.e
-  },
-  8284: (FF, jF) => {
-    Object.defineProperty(jF, "__esModule", {
-      value: !0
+  10671: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => zV,
+      c: () => DV
     });
-    var pF = "bolt",
-      HF = [9889, "zap"],
-      oF = "f0e7",
-      vF = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
-    jF.definition = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.faBolt = jF.definition, jF.prefix = "fas", jF.iconName = pF, jF.width = 448, jF.height = 512, jF.ligatures = HF, jF.unicode = oF, jF.svgPathData = vF, jF.aliases = HF
+    var tV = PV(70),
+      pV = PV(32),
+      fV = PV(3860),
+      IV = PV(5213),
+      SV = PV(10673);
+    const gV = 6,
+      jV = 4,
+      ZV = ["HudMove-inventory", "HudLocked-inventory"];
+
+    function cV(VV) {
+      let {
+        left: XV,
+        right: PV,
+        height: tV,
+        rowTop: pV,
+        besideBottom: fV,
+        obstacles: IV
+      } = VV;
+      const SV = IV.filter((VV => VV.left < PV + gV && VV.right > XV - gV));
+      let ZV = fV;
+      for (let gV = 0; gV <= SV.length; gV++) {
+        const VV = SV.filter((VV => VV.top < ZV + jV && VV.bottom > ZV - tV - jV));
+        if (0 === VV.length) break;
+        ZV = Math.min(...VV.map((VV => VV.top))) - jV
+      }
+      return ZV === fV ? null : Math.ceil(pV - ZV)
+    }
+
+    function bV(VV) {
+      let {
+        start: XV,
+        end: PV,
+        width: tV,
+        zoneRight: pV
+      } = VV;
+      const fV = Math.max(0, Math.floor(PV - XV - tV));
+      return null === pV ? 0 : Math.min(fV, Math.max(0, Math.ceil(pV + gV - XV)))
+    }
+
+    function kV(VV) {
+      var XV;
+      const PV = VV.querySelector(".JoystickZone"),
+        tV = null === PV || void 0 === PV ? void 0 : PV.getBoundingClientRect();
+      if (!PV || !tV || 0 === tV.width) return null;
+      const pV = null === (XV = PV.parentElement) || void 0 === XV ? void 0 : XV.getBoundingClientRect();
+      return pV && pV.width > 0 ? Math.min(tV.right, pV.left + pV.width * LV) : tV.right
+    }
+    const LV = .35;
+
+    function TV(VV) {
+      return Array.from(VV.children).filter((VV => !VV.classList.contains("HotBarRow")))
+    }
+
+    function wV(VV) {
+      return function(VV) {
+        const XV = [],
+          PV = (VV, tV) => {
+            const pV = VV.getBoundingClientRect();
+            if (pV.width > 0 && pV.height > 0) XV.push(VV);
+            else if (tV < 2)
+              for (const XV of Array.from(VV.children)) PV(XV, tV + 1)
+          };
+        for (const tV of VV) PV(tV, 0);
+        return XV
+      }(TV(VV).flatMap((VV => VV.classList.contains("AuraBarWrapper") ? [] : VV.classList.contains("BottomScreenStatBarList") ? Array.from(VV.children) : [VV]))).filter((VV => !VV.matches(nV)))
+    }
+    const nV = "[data-over-keys]",
+      eV = 8;
+
+    function sV(VV, XV, PV) {
+      const tV = (VV.top + VV.bottom) / 2;
+      let pV = VV.bottom;
+      for (let IV = 0; IV <= XV.length; IV++) {
+        const PV = pV - (VV.bottom - VV.top),
+          fV = XV.filter((XV => XV.left < VV.right && XV.right > VV.left && XV.top < pV + eV && XV.bottom > PV));
+        if (0 === fV.length) break;
+        const IV = fV.reduce(((VV, XV) => XV.top < VV.top ? XV : VV));
+        if (IV.top < tV && IV.bottom < VV.bottom) return 0;
+        pV = IV.top - eV
+      }
+      const fV = Math.ceil(VV.bottom - pV);
+      return VV.top - fV < PV ? 0 : fV
+    }
+
+    function YV(VV, XV) {
+      var PV;
+      const tV = null === (PV = VV.querySelector(":scope > .AuraBarWrapper")) || void 0 === PV ? void 0 : PV.getBoundingClientRect();
+      return (tV && tV.height > 0 ? tV.top : XV) - jV
+    }
+    const UV = ".BottomScreenMessage, [data-passing-over-row]";
+
+    function CV(VV, XV, PV, tV, pV) {
+      const fV = VV => VV.map((VV => VV.getBoundingClientRect())),
+        IV = cV({
+          ...PV,
+          obstacles: fV(PV.obstacles.filter((VV => !VV.matches(UV))))
+        }),
+        SV = XV.ownerDocument.defaultView,
+        gV = `${null===SV||void 0===SV?void 0:SV.innerWidth}x${null===SV||void 0===SV?void 0:SV.innerHeight}:${tV}:${Math.round(PV.rowTop)}`,
+        jV = VV.get(XV),
+        ZV = (null === jV || void 0 === jV ? void 0 : jV.at) === gV ? (bV = jV.rise, kV = IV, null === bV ? kV : null === kV ? bV : Math.max(bV, kV)) : IV;
+      var bV, kV;
+      const LV = cV({
+        ...PV,
+        besideBottom: null === ZV ? PV.besideBottom : PV.rowTop - ZV,
+        obstacles: fV(PV.obstacles)
+      });
+      return pV && VV.set(XV, {
+        at: gV,
+        rise: ZV
+      }), null !== LV && void 0 !== LV ? LV : ZV
+    }
+
+    function lV(VV, XV, PV, tV) {
+      var pV;
+      return (null === XV || void 0 === XV ? void 0 : XV.shift) !== PV.shift && VV.style.setProperty(tV.shift, `${PV.shift}px`), (null === XV || void 0 === XV ? void 0 : XV.rise) !== PV.rise && function(VV, XV, PV, tV) {
+        VV.classList.toggle(XV, null !== tV), null === tV ? VV.style.removeProperty(PV) : VV.style.setProperty(PV, `${tV}px`)
+      }(VV, tV.riseClass, tV.rise, PV.rise), (null !== (pV = null === XV || void 0 === XV ? void 0 : XV.shift) && void 0 !== pV ? pV : 0) !== PV.shift
+    }
+    const EV = new WeakMap,
+      OV = new WeakMap,
+      FV = new WeakMap,
+      KV = new WeakMap,
+      rV = "(orientation: portrait) and (max-width: 600px)";
+
+    function WV(VV, XV) {
+      const PV = VV.getBoundingClientRect();
+      if (0 === PV.width) return null;
+      const tV = [PV, ...Array.from(VV.children).filter((VV => !(VV => XV.contains(VV.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(VV))).map((VV => VV.getBoundingClientRect())).filter((VV => VV.width > 0))];
+      return {
+        left: Math.min(...tV.map((VV => VV.left))),
+        top: Math.min(...tV.map((VV => VV.top))),
+        right: Math.max(...tV.map((VV => VV.right))),
+        bottom: Math.max(...tV.map((VV => VV.bottom)))
+      }
+    }
+
+    function dV(VV) {
+      var XV, PV, tV;
+      const pV = VV.documentElement.classList;
+      if (!pV.contains("TouchHotbar") || !pV.contains("TouchHotbarKeysAbove") || ZV.some((VV => pV.contains(VV))) || !1 !== (null === (XV = VV.defaultView) || void 0 === XV || null === (PV = XV.matchMedia) || void 0 === PV ? void 0 : PV.call(XV, rV).matches)) return !1;
+      const fV = VV.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        IV = null === fV || void 0 === fV ? void 0 : fV.closest(".BottomMiddleElements"),
+        SV = null === fV || void 0 === fV ? void 0 : fV.parentElement,
+        gV = null === SV || void 0 === SV ? void 0 : SV.querySelector(".HotBarGameItemsContainer");
+      if (!fV || !IV || !SV || !gV || IV.classList.contains("TouchInventoryOpen") || fV.querySelector("[data-pressing]")) return !1;
+      const jV = WV(fV, pV),
+        cV = FV.get(IV),
+        LV = {
+          shift: 0,
+          rise: null
+        };
+      let TV = 0;
+      if (jV) {
+        var nV;
+        const XV = gV.getBoundingClientRect(),
+          PV = jV.right - jV.left,
+          tV = jV.bottom - jV.top;
+        LV.shift = bV({
+          start: XV.left,
+          end: XV.right,
+          width: PV,
+          zoneRight: kV(VV)
+        });
+        const fV = SV.getBoundingClientRect().top,
+          ZV = YV(IV, fV),
+          eV = wV(IV).filter((VV => !VV.classList.contains("BottomScreenMessage"))),
+          sV = (null !== (nV = null === cV || void 0 === cV ? void 0 : cV.shift) && void 0 !== nV ? nV : 0) === LV.shift,
+          UV = (VV, pV) => {
+            const SV = XV.left + pV;
+            return CV(VV, IV, {
+              left: SV,
+              right: SV + PV,
+              height: tV,
+              rowTop: fV,
+              besideBottom: ZV,
+              obstacles: eV
+            }, `${Math.round(XV.left)}+${pV}:${Math.round(PV)}x${Math.round(tV)}`, sV)
+          };
+        if (LV.rise = UV(EV, LV.shift), 0 !== LV.shift && (pV.contains("HudMove-shop") || pV.contains("HudMove-bag"))) {
+          const VV = VV => null === VV ? ZV : fV - VV;
+          TV = Math.round(VV(UV(OV, 0)) - VV(LV.rise))
+        }
+      }
+      return FV.set(IV, LV), (null !== (tV = KV.get(IV)) && void 0 !== tV ? tV : 0) !== TV && (0 === TV ? IV.style.removeProperty("--touch-keys-above-moved-drop") : IV.style.setProperty("--touch-keys-above-moved-drop", `${TV}px`), KV.set(IV, TV)), lV(IV, cV, LV, {
+        shift: "--touch-keys-above-shift",
+        riseClass: "KeysAboveUp",
+        rise: "--touch-keys-above-rise"
+      })
+    }
+    const aV = new WeakMap,
+      iV = new WeakMap;
+
+    function zV(VV) {
+      uV(VV) && uV(VV),
+        function(VV) {
+          dV(VV) && dV(VV)
+        }(VV),
+        function(VV) {
+          const XV = VV.querySelector(".BottomMiddleElements"),
+            PV = XV ? Array.from(XV.querySelectorAll(nV)) : [];
+          if (0 === PV.length || VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+          const tV = Array.from(VV.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(SV.b).filter((VV => null !== VV));
+          for (const pV of PV) {
+            const VV = pV.getBoundingClientRect(),
+              XV = parseFloat(pV.style.getPropertyValue("--over-keys-lift")) || 0,
+              PV = VV.width > 0 ? sV({
+                left: VV.left,
+                top: VV.top + XV,
+                right: VV.right,
+                bottom: VV.bottom + XV
+              }, tV, 0) : 0;
+            PV !== XV && (0 === PV ? pV.style.removeProperty("--over-keys-lift") : pV.style.setProperty("--over-keys-lift", `${PV}px`))
+          }
+        }(VV)
+    }
+
+    function uV(VV) {
+      var XV, PV, tV;
+      const pV = VV.documentElement.classList;
+      if (!pV.contains("TouchHotbar") || pV.contains("TouchHotbarKeysAbove") || ZV.some((VV => pV.contains(VV))) || null === (XV = VV.defaultView) || void 0 === XV || null === (PV = XV.matchMedia) || void 0 === PV || !PV.call(XV, vV).matches) return !1;
+      const fV = VV.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        IV = null === fV || void 0 === fV ? void 0 : fV.parentElement,
+        SV = null === fV || void 0 === fV ? void 0 : fV.closest(".BottomMiddleElements"),
+        gV = null === SV || void 0 === SV ? void 0 : SV.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!fV || !IV || !SV || !gV || SV.classList.contains("TouchInventoryOpen")) return !1;
+      const jV = fV.getBoundingClientRect();
+      if (0 === jV.width) return !1;
+      const cV = gV.getBoundingClientRect(),
+        LV = IV.getBoundingClientRect().top,
+        TV = bV({
+          start: cV.left,
+          end: cV.right,
+          width: jV.width,
+          zoneRight: kV(VV)
+        }),
+        nV = aV.get(SV),
+        eV = cV.left + TV,
+        sV = {
+          shift: TV,
+          rise: CV(iV, SV, {
+            left: eV,
+            right: eV + jV.width,
+            height: jV.height,
+            rowTop: LV,
+            besideBottom: YV(SV, LV),
+            obstacles: wV(SV)
+          }, `${TV}:${Math.round(jV.width)}`, (null !== (tV = null === nV || void 0 === nV ? void 0 : nV.shift) && void 0 !== tV ? tV : 0) === TV)
+        };
+      return aV.set(SV, sV), lV(SV, nV, sV, {
+        shift: "--touch-shop-above-shift",
+        riseClass: "ShopAboveUp",
+        rise: "--touch-shop-above-rise"
+      })
+    }
+    const vV = "(orientation: landscape) and (max-height: 500px)";
+
+    function DV(VV, XV, PV) {
+      (0, tV.useLayoutEffect)((() => {
+        var XV;
+        const tV = null === (XV = VV.current) || void 0 === XV ? void 0 : XV.closest(".BottomMiddleElements");
+        if (!tV || PV) return;
+        const SV = new ResizeObserver((() => {
+            cV(!1)
+          })),
+          gV = () => {
+            SV.disconnect();
+            const VV = document.querySelector(".JoystickZone");
+            for (const XV of [VV, tV, tV.querySelector(".HotBarGameItemsContainer"), ...wV(tV), ...tV.querySelectorAll(nV)]) XV && SV.observe(XV)
+          };
+        let jV = null,
+          ZV = !1;
+        const cV = VV => {
+            ZV ||= VV, jV ??= requestAnimationFrame((() => {
+              jV = null, ZV && (ZV = !1, gV()), zV(document)
+            }))
+          },
+          bV = new MutationObserver((() => {
+            cV(!0)
+          }));
+        bV.observe(tV, {
+          childList: !0
+        });
+        for (const VV of TV(tV)) bV.observe(VV, {
+          childList: !0,
+          subtree: !0
+        });
+        zV(document), gV();
+        const kV = () => {
+            cV(!0)
+          },
+          LV = [(0, pV.n)(fV.g, kV), (0, pV.n)(IV.c, kV)],
+          eV = new MutationObserver((() => {
+            cV(!1)
+          }));
+        return VV.current && eV.observe(VV.current, {
+          attributes: !0,
+          attributeFilter: ["data-pressing"],
+          subtree: !0
+        }), () => {
+          eV.disconnect(), null !== jV && cancelAnimationFrame(jV), SV.disconnect(), bV.disconnect();
+          for (const VV of LV) VV()
+        }
+      }), [VV, XV, PV])
+    }
   },
-  8373: (FF, jF) => {
-    var pF = "circle",
-      HF = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
-      oF = "f111",
-      vF = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.e = jF.c
-  },
-  38345: (FF, jF) => {
-    var pF = "cloud",
-      HF = [9729],
-      oF = "f0c2",
-      vF = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  38354: (FF, jF) => {
-    var pF = "club",
-      HF = [9827],
-      oF = "f327",
-      vF = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.b
-  },
-  38361: (FF, jF) => {
-    var pF = "diamond",
-      HF = [9830],
-      oF = "f219",
-      vF = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.h = jF.d
-  },
-  8653: (FF, jF) => {
-    var pF = "flag",
-      HF = [127988, 61725],
-      oF = "f024",
-      vF = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.h = jF.e
-  },
-  8791: (FF, jF) => {
-    var pF = "heart",
-      HF = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
-      oF = "f004",
-      vF = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.b
-  },
-  38368: (FF, jF) => {
-    var pF = "hexagon",
-      HF = [11043],
-      oF = "f312",
-      vF = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  9009: (FF, jF) => {
-    var pF = "moon",
-      HF = [127769, 9214],
-      oF = "f186",
-      vF = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.c
-  },
-  9110: (FF, jF) => {
-    var pF = "person-military-pointing",
-      HF = [],
-      oF = "e54a",
-      vF = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.g = jF.d
-  },
-  8123: (FF, jF) => {
-    Object.defineProperty(jF, "__esModule", {
-      value: !0
+  10673: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => cV,
+      c: () => TV
     });
-    var pF = "plus",
-      HF = [10133, 61543, "add"],
-      oF = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
-    jF.definition = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, "2b", oF]
-    }, jF.faPlus = jF.definition, jF.prefix = "fas", jF.iconName = pF, jF.width = 448, jF.height = 512, jF.ligatures = HF, jF.unicode = "2b", jF.svgPathData = oF, jF.aliases = HF
+    var tV = PV(70),
+      pV = PV(32),
+      fV = PV(10652),
+      IV = PV(3860),
+      SV = PV(10662),
+      gV = PV(10659),
+      jV = PV(5213);
+
+    function ZV(VV) {
+      const XV = VV.getBoundingClientRect();
+      return XV.width > 0 && XV.height > 0 ? (0, fV.g)(XV) : null
+    }
+
+    function cV(VV) {
+      const XV = VV.ownerDocument.documentElement.classList,
+        PV = VV.classList.contains("ShopKey") ? "HudHide-shop" : VV.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== PV && (XV.contains(PV) || XV.contains("HudHide-inventory")) ? null : ZV(VV)
+    }
+
+    function bV(VV) {
+      const XV = ZV(VV),
+        PV = VV.firstElementChild;
+      if (null === XV) return null;
+      const {
+        x: tV,
+        y: pV
+      } = (0, fV.c)(XV), IV = PV.offsetWidth / 2, SV = PV.offsetHeight / 2;
+      return {
+        left: tV - IV,
+        top: pV - SV,
+        right: tV + IV,
+        bottom: pV + SV
+      }
+    }
+    const kV = `.TouchInventoryKey, .TouchSprintKey, ${IV.e}`;
+
+    function LV(VV, XV) {
+      const PV = XV.map((XV => {
+        const PV = VV.ownerDocument.createElement("div");
+        return PV.className = `TouchSlotProbe TouchSlot${XV}`, {
+          slot: XV,
+          probe: PV
+        }
+      }));
+      VV.append(...PV.map((VV => {
+        let {
+          probe: XV
+        } = VV;
+        return XV
+      })));
+      try {
+        const tV = PV.map((VV => {
+          let {
+            slot: XV,
+            probe: PV
+          } = VV;
+          return {
+            slot: XV,
+            face: ZV(PV)
+          }
+        }));
+        if (tV.every((VV => {
+            let {
+              face: XV
+            } = VV;
+            return null === XV
+          }))) return null;
+        const pV = [...VV.querySelectorAll(":scope > .TouchKeyHit")].filter((VV => VV.classList.contains("BoostKey") || !XV.some((XV => VV.classList.contains(`TouchSlot${XV}`))))).map(bV),
+          IV = [...VV.ownerDocument.querySelectorAll(kV)].map(cV);
+        return function(VV, XV) {
+          const PV = [...XV],
+            tV = [],
+            pV = [];
+          for (const {
+              face: SV,
+              slot: jV
+            }
+            of VV) null !== SV && (PV.some((VV => (0, fV.k)(SV, VV, gV.d))) ? pV.push(jV) : (tV.push(jV), PV.push(SV)));
+          const IV = [...tV, ...pV];
+          return VV.map((VV => {
+            let {
+              slot: XV,
+              face: PV
+            } = VV;
+            return null === PV ? XV : IV.shift()
+          }))
+        }(tV, [...pV, ...IV].filter((VV => null !== VV)))
+      } finally {
+        for (const {
+            probe: VV
+          }
+          of PV) VV.remove()
+      }
+    }
+
+    function TV(VV, XV) {
+      const [PV, fV] = (0, tV.useState)((() => (0, SV.l)(VV)));
+      return (0, tV.useLayoutEffect)((() => {
+        var PV;
+        const tV = XV.current;
+        if (!tV) return;
+        const gV = (0, SV.l)(VV),
+          ZV = () => {
+            const VV = LV(tV, gV);
+            fV((XV => {
+              const PV = null !== VV && void 0 !== VV ? VV : XV.length === gV.length ? XV : gV;
+              return PV.join() === XV.join() ? XV : PV
+            }))
+          };
+        ZV(), window.addEventListener("resize", ZV);
+        const cV = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(ZV);
+        null === cV || void 0 === cV || cV.observe(null !== (PV = tV.closest(".BottomRightElements")) && void 0 !== PV ? PV : tV);
+        const bV = [(0, pV.n)(IV.g, ZV), (0, pV.n)(jV.c, ZV), (0, pV.n)(IV.u, ZV)];
+        return () => {
+          window.removeEventListener("resize", ZV), null === cV || void 0 === cV || cV.disconnect();
+          for (const VV of bV) VV()
+        }
+      }), [VV, XV]), PV.length === (0, SV.l)(VV).length ? PV : (0, SV.l)(VV)
+    }
   },
-  9284: (FF, jF) => {
-    var pF = "snowflake",
-      HF = [10052, 10054],
-      oF = "f2dc",
-      vF = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.c
-  },
-  38371: (FF, jF) => {
-    var pF = "spade",
-      HF = [9824],
-      oF = "f2f4",
-      vF = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.e = jF.d
-  },
-  9297: (FF, jF) => {
-    var pF = "sparkle",
-      HF = [],
-      oF = "e5d6",
-      vF = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.d = jF.b
-  },
-  38380: (FF, jF) => {
-    var pF = "square",
-      HF = [9632, 9723, 9724, 61590],
-      oF = "f0c8",
-      vF = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.e = jF.c
-  },
-  9315: (FF, jF) => {
-    var pF = "star",
-      HF = [11088, 61446],
-      oF = "f005",
-      vF = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
-  },
-  38382: (FF, jF) => {
-    var pF = [9728],
-      HF = "f185",
-      oF = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
-    jF.b = {
-      prefix: "fas",
-      iconName: "sun",
-      icon: [576, 512, pF, HF, oF]
-    }, jF.e = jF.b
-  },
-  38384: (FF, jF) => {
-    var pF = "triangle",
-      HF = [9650],
-      oF = "f2ec",
-      vF = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
-    jF.e = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.f = jF.e
-  },
-  9405: (FF, jF) => {
-    var pF = "trophy",
-      HF = [127942],
-      oF = "f091",
-      vF = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
-    jF.c = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [512, 512, HF, oF, vF]
-    }, jF.e = jF.c
-  },
-  9415: (FF, jF) => {
-    var pF = "user",
-      HF = [128100, 62144, 62470, "user-alt", "user-large"],
-      oF = "f007",
-      vF = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
-    jF.d = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [448, 512, HF, oF, vF]
-    }, jF.g = jF.d
-  },
-  9561: (FF, jF) => {
-    Object.defineProperty(jF, "__esModule", {
-      value: !0
+  10652: (VV, XV, PV) => {
+    PV.d(XV, {
+      B: () => jV,
+      F: () => LV,
+      I: () => fV,
+      c: () => pV,
+      d: () => SV,
+      g: () => tV,
+      i: () => TV,
+      k: () => kV,
+      l: () => ZV,
+      p: () => IV,
+      q: () => wV,
+      u: () => cV,
+      y: () => gV,
+      z: () => bV
     });
-    var pF = "wifi",
-      HF = ["wifi-3", "wifi-strong"],
-      oF = "f1eb",
-      vF = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
-    jF.definition = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.faWifi = jF.definition, jF.prefix = "fas", jF.iconName = pF, jF.width = 576, jF.height = 512, jF.ligatures = HF, jF.unicode = oF, jF.svgPathData = vF, jF.aliases = HF
+    const tV = VV => ({
+      left: VV.left,
+      top: VV.top,
+      right: VV.right,
+      bottom: VV.bottom
+    });
+
+    function pV(VV) {
+      return {
+        x: (VV.left + VV.right) / 2,
+        y: (VV.top + VV.bottom) / 2
+      }
+    }
+
+    function fV(VV) {
+      return 0 === VV.length ? null : VV.reduce(((VV, XV) => ({
+        left: Math.min(VV.left, XV.left),
+        top: Math.min(VV.top, XV.top),
+        right: Math.max(VV.right, XV.right),
+        bottom: Math.max(VV.bottom, XV.bottom)
+      })))
+    }
+
+    function IV(VV, XV) {
+      const PV = Math.max(0, (XV - (VV.right - VV.left)) / 2),
+        tV = Math.max(0, (XV - (VV.bottom - VV.top)) / 2);
+      return {
+        left: VV.left - PV,
+        top: VV.top - tV,
+        right: VV.right + PV,
+        bottom: VV.bottom + tV
+      }
+    }
+
+    function SV(VV, XV) {
+      return XV.x >= VV.left && XV.x <= VV.right && XV.y >= VV.top && XV.y <= VV.bottom
+    }
+
+    function gV(VV, XV, PV) {
+      let tV = null,
+        fV = 1 / 0;
+      for (const {
+          id: pV,
+          box: IV
+        }
+        of XV) {
+        const XV = (IV.right - IV.left) * (IV.bottom - IV.top);
+        SV(IV, VV) && XV < fV && (fV = XV, tV = pV)
+      }
+      if (null !== tV) return tV;
+      let gV = 1 / 0;
+      for (const {
+          id: jV,
+          box: ZV
+        }
+        of XV) {
+        if (!SV(IV(ZV, PV), VV)) continue;
+        const XV = pV(ZV),
+          fV = Math.hypot(VV.x - XV.x, VV.y - XV.y);
+        fV < gV && (gV = fV, tV = jV)
+      }
+      return tV
+    }
+
+    function jV(VV, XV, PV) {
+      return {
+        left: PV.left,
+        top: PV.top,
+        right: VV - PV.right,
+        bottom: XV - PV.bottom
+      }
+    }
+
+    function ZV(VV, XV, PV, tV) {
+      const pV = (VV, XV, PV) => Math.max(Math.min(XV, 0), Math.min(Math.max(PV, 0), VV));
+      return {
+        x: pV(XV, tV.left - VV.left, tV.right - VV.right),
+        y: pV(PV, tV.top - VV.top, tV.bottom - VV.bottom)
+      }
+    }
+
+    function cV(VV, XV, PV, tV, pV) {
+      const fV = VV.dx * tV + XV,
+        IV = VV.dy * pV + PV,
+        SV = VV => Math.max(-1, Math.min(1, VV));
+      return {
+        dx: SV(fV / tV),
+        dy: SV(IV / pV)
+      }
+    }
+
+    function bV(VV, XV, PV, tV) {
+      return XV <= 0 || PV <= 0 ? 1 : Math.max(.05, Math.min(1, VV / XV, tV / PV))
+    }
+
+    function kV(VV, XV, PV) {
+      return Math.min(VV.right, XV.right) - Math.max(VV.left, XV.left) > PV && Math.min(VV.bottom, XV.bottom) - Math.max(VV.top, XV.top) > PV
+    }
+
+    function LV(VV, XV) {
+      const PV = (VV, XV, PV, tV) => XV - VV > tV - PV ? PV - VV > XV - tV ? tV - XV : PV - VV : VV < PV ? PV - VV : XV > tV ? tV - XV : 0;
+      return {
+        x: PV(VV.left, VV.right, XV.left, XV.right),
+        y: PV(VV.top, VV.bottom, XV.top, XV.bottom)
+      }
+    }
+
+    function TV(VV, XV, PV) {
+      return kV(VV, {
+        left: 0,
+        top: 0,
+        right: XV,
+        bottom: PV
+      }, 0)
+    }
+
+    function wV(VV, XV) {
+      let {
+        avoid: PV = null,
+        bounds: tV = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, pV = 0, fV = 1 / 0;
+      return VV.forEach(((VV, IV) => {
+        const SV = XV.filter((XV => kV(VV, XV, 0))).length,
+          gV = null !== tV && (VV.left < tV.left || VV.top < tV.top || VV.right > tV.right || VV.bottom > tV.bottom),
+          jV = SV + (PV && kV(VV, PV, 0) ? 1e3 : 0) + (gV ? 1e6 : 0);
+        jV < fV && (pV = IV, fV = jV)
+      })), pV
+    }
   },
-  9576: (FF, jF) => {
-    var pF = "wrench",
-      HF = [128295],
-      oF = "f0ad",
-      vF = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
-    jF.b = {
-      prefix: "fas",
-      iconName: pF,
-      icon: [576, 512, HF, oF, vF]
-    }, jF.c = jF.b
+  10649: (VV, XV, PV) => {
+    PV.d(XV, {
+      A: () => UV,
+      C: () => jV,
+      G: () => kV,
+      I: () => bV,
+      L: () => cV,
+      e: () => SV,
+      h: () => YV,
+      l: () => sV,
+      p: () => eV,
+      q: () => gV,
+      t: () => LV,
+      v: () => ZV,
+      z: () => CV
+    });
+    var tV = PV(10652),
+      pV = PV(3771);
+    const fV = {
+        sprint: "joystick",
+        quickChat: "chat",
+        jump: "cluster",
+        crouch: "cluster",
+        attack: "cluster",
+        use: "cluster",
+        extra: "cluster",
+        game: "cluster",
+        zoom: "cluster",
+        drop: "cluster",
+        arrows: "hotbar",
+        inventory: "hotbar",
+        shop: "inventory",
+        bag: "inventory",
+        ...Object.fromEntries(pV.D.map((VV => [VV, "menu"])))
+      },
+      IV = VV => pV.A.filter((XV => fV[XV] === VV)),
+      SV = new Set(IV("cluster")),
+      gV = new Set(IV("inventory")),
+      jV = VV => "inventory" === VV || gV.has(VV),
+      ZV = VV => {
+        const XV = fV[VV];
+        return void 0 === XV ? [] : [XV, ...ZV(XV)]
+      },
+      cV = VV => [VV, ...ZV(VV)],
+      bV = (VV, XV, PV) => "shop" === VV && XV ? PV("inventory") ? ["inventory"] : PV("bag") ? [VV, "bag"] : [VV] : [VV],
+      kV = (VV, XV, PV, pV) => {
+        const fV = VV => {
+          const fV = XV[VV],
+            {
+              x: IV,
+              y: SV
+            } = fV && pV(VV) ? (0, tV.F)(fV, PV) : {
+              x: 0,
+              y: 0
+            };
+          return fV && {
+            left: fV.left + IV,
+            top: fV.top + SV,
+            right: fV.right + IV,
+            bottom: fV.bottom + SV
+          }
+        };
+        return VV.flatMap((VV => {
+          const IV = XV[VV];
+          if ("inventory" !== VV || !IV || IV.right - IV.left <= PV.right - PV.left && IV.bottom - IV.top <= PV.bottom - PV.top) return [VV];
+          const [SV, gV] = [fV("shop"), fV("bag")];
+          return SV && gV && !(0, tV.k)(SV, gV, 0) ? ["shop", "bag"].filter(pV) : [VV]
+        }))
+      },
+      LV = new Map([
+        ["cluster", SV],
+        ["inventory", gV]
+      ]),
+      TV = ["cluster"],
+      wV = [...TV, ...pV.A.filter((VV => !TV.includes(VV) && !fV[VV]))],
+      nV = VV => [VV, ...IV(VV).flatMap(nV)],
+      eV = wV.flatMap(nV).map((VV => ({
+        id: VV,
+        label: `hudLayout:${VV}`,
+        ...pV.w[VV],
+        parent: fV[VV]
+      }))),
+      sV = Object.fromEntries(eV.map((VV => [VV.id, VV]))),
+      YV = "data-hud-el";
+
+    function UV(VV, XV, PV, tV) {
+      const pV = PV(function(VV, XV) {
+          return "attack" !== VV || XV ? sV[VV].label : "hudLayout:attackContext"
+        }(VV, XV)),
+        fV = tV[VV];
+      return fV ? PV("hudLayout:slotWithKey", {
+        slot: pV,
+        key: fV
+      }) : pV
+    }
+
+    function CV(VV, XV, PV, tV) {
+      return VV.map((VV => UV(VV, XV, PV, tV))).join(", ")
+    }
   },
-  9588: (FF, jF, pF) => {
-    var HF = pF(8284);
-    jF.e = {
-      prefix: HF.prefix,
-      iconName: HF.iconName,
-      icon: [HF.width, HF.height, HF.aliases, HF.unicode, HF.svgPathData]
-    }, jF.f = jF.e, HF.prefix, HF.iconName, HF.width, HF.height, HF.aliases, HF.unicode, HF.svgPathData, HF.aliases
+  10662: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => SV,
+      g: () => fV,
+      i: () => pV,
+      l: () => IV,
+      p: () => bV,
+      q: () => jV,
+      u: () => cV,
+      x: () => ZV,
+      z: () => gV
+    });
+    var tV = PV(3771);
+    const pV = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      fV = {
+        J: "jump",
+        C: "crouch",
+        A: "attack",
+        P: "attack",
+        U: "use",
+        X: "extra",
+        G: "game",
+        Z: "zoom",
+        D: "drop"
+      };
+
+    function IV(VV) {
+      return VV ? ["X"] : ["P", "X"]
+    }
+    const SV = Object.freeze({
+      faces: null,
+      names: Object.freeze({}),
+      shop: !0,
+      bag: !0,
+      sprint: !0,
+      items: null,
+      rowIcons: tV.D,
+      pinnedIcons: Object.freeze({
+        rightOfCamera: null,
+        leftEnd: null
+      })
+    });
+
+    function gV(VV, XV, PV) {
+      const tV = VV.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!tV) return SV;
+      const fV = {},
+        IV = {};
+      for (const SV of pV) {
+        const VV = tV.querySelector(`.TouchSlot${SV} > .TouchKey`);
+        if (VV) {
+          var gV, jV;
+          fV[SV] = VV.cloneNode(!0);
+          const XV = (null !== (gV = null === (jV = VV.querySelector(".TouchKeyLabel")) || void 0 === jV ? void 0 : jV.textContent) && void 0 !== gV ? gV : "").split(/\s+/).filter((VV => !/[\d\xd7]/.test(VV))).join(" ");
+          XV && (IV[SV] = XV)
+        }
+      }
+      const ZV = XV => {
+          const PV = VV.querySelector(`.InGameUi ${XV}`);
+          return null !== PV && !PV.classList.contains("Hidden")
+        },
+        cV = [...VV.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((VV => VV.cloneNode(!0)));
+      return {
+        faces: Object.keys(fV).length > 0 ? fV : null,
+        names: IV,
+        shop: ZV(".TouchInventoryKey.ShopKey"),
+        bag: ZV(".TouchInventoryKey.BagKey"),
+        sprint: ZV(".TouchSprintHit"),
+        items: cV.length > 0 ? cV : null,
+        rowIcons: XV,
+        pinnedIcons: PV
+      }
+    }
+
+    function jV(VV, XV) {
+      const {
+        faces: PV
+      } = VV;
+      return null === PV || pV.some((VV => fV[VV] === XV && void 0 !== PV[VV]))
+    }
+
+    function ZV(VV, XV) {
+      const PV = {};
+      for (const tV of [...IV(XV), "G"]) {
+        const XV = VV.names[tV];
+        XV && (PV[fV[tV]] = XV)
+      }
+      return PV
+    }
+
+    function cV(VV, XV) {
+      const {
+        faces: PV
+      } = VV;
+      if (null === PV) return [];
+      const tV = new Set(Object.keys(PV).map((VV => fV[VV])));
+      return IV(XV).filter((VV => !tV.has(fV[VV])))
+    }
+
+    function bV(VV, XV) {
+      VV.replaceChildren(...[...XV.childNodes].map((VV => VV.cloneNode(!0))))
+    }
+  },
+  10659: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV,
+      e: () => ZV
+    });
+    var tV = PV(10652),
+      pV = PV(10649),
+      fV = PV(3771),
+      IV = PV(3839);
+    const SV = 2,
+      gV = new Set(["effects"]),
+      jV = (VV, XV, PV) => {
+        const tV = (0, pV.v)(XV).includes(VV) ? VV : (0, pV.v)(VV).includes(XV) ? XV : null;
+        if (null === tV || "joystick" === tV || "chat" === tV) return !1;
+        const SV = tV === VV ? XV : VV;
+        if ("menu" === tV) return (0, IV.t)(SV, PV.hudElements[SV]);
+        if ("hotbar" !== tV || !(0, pV.C)(SV)) return !0;
+        if ((0, fV.K)(PV.hudElements[SV]) || (0, fV.K)(PV.hudElements.inventory)) return !1;
+        return !(PV.hudLocked.includes(SV) || PV.hudLocked.includes("inventory")) || (0, fV.H)(PV.hudElements.hotbar)
+      };
+
+    function ZV(VV, XV, PV, ZV) {
+      const cV = VV => (0, pV.L)(VV).some((VV => (0, fV.v)(PV.hudElements, VV) || (0, IV.r)(VV, PV, ZV)));
+      if (cV(VV) || gV.has(VV)) return [];
+      const bV = VV => {
+          var XV, tV;
+          return "bag" === VV && 1 !== (null !== (XV = null === (tV = PV.hudElements.shop) || void 0 === tV ? void 0 : tV[2]) && void 0 !== XV ? XV : 1) || (0, pV.L)(VV).some((VV => void 0 !== PV.hudElements[VV]))
+        },
+        kV = pV.t.get(VV),
+        LV = XV.filter((XV => {
+          let {
+            id: PV
+          } = XV;
+          return kV ? kV.has(PV) && !cV(PV) : PV === VV
+        })),
+        TV = new Set;
+      for (const pV of XV) pV.id === VV || null !== kV && void 0 !== kV && kV.has(pV.id) || TV.has(pV.id) || cV(pV.id) || gV.has(pV.id) || LV.some((VV => {
+        let {
+          id: XV,
+          box: fV
+        } = VV;
+        return !jV(XV, pV.id, PV) && (bV(XV) || bV(pV.id)) && (0, tV.k)(fV, pV.box, SV)
+      })) && TV.add(pV.id);
+      return [...TV]
+    }
+  },
+  10397: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      d: () => tV
+    });
+    const tV = "controllerOpenKeyboard",
+      pV = "controllerKeyboardVisible"
+  },
+  10531: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => nV,
+      d: () => UV,
+      e: () => YV,
+      i: () => sV,
+      m: () => CV,
+      n: () => lV
+    });
+    var tV = PV(411),
+      pV = PV(70),
+      fV = PV(1728),
+      IV = PV(1338),
+      SV = PV(32),
+      gV = PV(42),
+      jV = PV(10522);
+    const ZV = "quickChatPhrases",
+      cV = "quickChatCustomPhrasesChanged",
+      bV = {
+        "quickChat:gg": "gg",
+        "quickChat:hi": "hi",
+        "quickChat:thanks": "thanks",
+        "quickChat:gl": "gl",
+        "quickChat:brb": "brb",
+        "quickChat:yes": "yes",
+        "quickChat:no": "no",
+        "quickChat:help": "help"
+      },
+      kV = VV => {
+        if ("string" !== typeof VV) return null;
+        const XV = VV.trim().slice(0, tV.md).trim();
+        return "" === XV || XV.startsWith("/") ? null : XV
+      },
+      LV = VV => {
+        const XV = {};
+        if (!Array.isArray(VV)) return XV;
+        for (const PV of VV) {
+          if (!Array.isArray(PV)) continue;
+          const VV = jV.f.find((VV => bV[VV] === PV[0])),
+            tV = kV(PV[1]);
+          void 0 !== VV && null !== tV && (XV[VV] = tV)
+        }
+        return XV
+      };
+    let TV = LV(gV.l.getItem(ZV));
+    const wV = () => {
+      TV = LV(gV.l.getItem(ZV))
+    };
+    "undefined" !== typeof window && window.addEventListener("storage", (VV => {
+      VV.key !== gV.l.userKeyToStorageKey(ZV) && null !== VV.key || (wV(), SV.j.mZ(cV, TV))
+    }));
+    const nV = () => TV,
+      eV = VV => {
+        TV = VV;
+        const XV = (VV => jV.f.flatMap((XV => {
+          const PV = VV[XV];
+          return void 0 === PV ? [] : [
+            [bV[XV], PV]
+          ]
+        })))(VV);
+        0 === XV.length ? gV.l.removeItem(ZV) : gV.l.setItem(ZV, XV), SV.j.mZ(cV, VV)
+      },
+      sV = (VV, XV, PV) => {
+        const tV = kV(XV),
+          pV = {
+            ...TV
+          };
+        null === tV || tV === PV ? delete pV[VV] : pV[VV] = tV, pV[VV] !== TV[VV] && eV(pV)
+      },
+      YV = VV => {
+        if (void 0 !== TV[VV]) {
+          const XV = {
+            ...TV
+          };
+          delete XV[VV], eV(XV)
+        }
+      },
+      UV = () => {
+        Object.keys(TV).length > 0 && eV({})
+      },
+      CV = () => (0, fV.j)(cV, TV),
+      lV = () => {
+        const {
+          t: VV
+        } = (0, IV.F)(), XV = CV();
+        return (0, pV.useMemo)((() => jV.f.map((PV => {
+          var tV;
+          return null !== (tV = XV[PV]) && void 0 !== tV ? tV : VV(PV)
+        }))), [VV, XV])
+      }
+  },
+  10522: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV,
+      f: () => tV,
+      j: () => pV
+    });
+    const tV = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const pV = new class {
+        constructor() {
+          this.lastSendMs = -1 / 0
+        }
+        claim(VV) {
+          return !(VV - this.lastSendMs < 2e3) && (this.lastSendMs = VV, !0)
+        }
+        nextClaimMs() {
+          return this.lastSendMs + 2e3
+        }
+      },
+      fV = (VV, XV, PV) => {
+        if (!VV.startsWith("/")) return [];
+        const tV = [];
+        for (let pV = XV.length - 1; pV >= 0 && tV.length < PV; pV--) {
+          const PV = XV[pV].trim();
+          PV.startsWith(VV) && PV !== VV && !tV.includes(PV) && tV.push(PV)
+        }
+        return tV
+      }
+  },
+  10632: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV,
+      g: () => gV
+    });
+    var tV = PV(24),
+      pV = PV(1559),
+      fV = PV(112);
+    const IV = {
+      blockMined: {
+        pattern: [18],
+        priority: 1,
+        minGapMs: 120
+      },
+      hitLanded: {
+        pattern: [20],
+        priority: 2,
+        minGapMs: 80
+      },
+      damageTaken: {
+        pattern: [45],
+        priority: 3,
+        minGapMs: 250
+      },
+      fishBite: {
+        pattern: null,
+        priority: 3,
+        minGapMs: 0
+      },
+      death: {
+        pattern: [60, 70, 120],
+        priority: 4,
+        minGapMs: 0
+      },
+      lockReady: {
+        pattern: [8],
+        priority: 2,
+        minGapMs: 0
+      },
+      lockLocked: {
+        pattern: [15, 50, 15],
+        priority: 2,
+        minGapMs: 0
+      },
+      autorunLedgeStop: {
+        pattern: [40],
+        priority: 3,
+        minGapMs: 0
+      }
+    };
+
+    function SV() {
+      return (0, fV.isMobile)() && "function" === typeof navigator.vibrate
+    }
+    const gV = new class {
+      constructor(VV) {
+        this.deps = VV, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+      }
+      play(VV, XV) {
+        var PV;
+        if (!this.deps.enabled()) return;
+        const tV = IV[VV],
+          pV = null !== XV && void 0 !== XV ? XV : tV.pattern;
+        if (null === pV) return void console.warn("No vibration pattern for", VV);
+        const fV = this.deps.now();
+        fV - this.lastAnyAt < 40 && tV.priority < this.playingPriority || fV - (null !== (PV = this.lastAt.get(VV)) && void 0 !== PV ? PV : -1 / 0) < tV.minGapMs || fV < this.playingUntil && tV.priority < this.playingPriority || (this.lastAt.set(VV, fV), this.lastAnyAt = fV, this.playingUntil = fV + pV.reduce(((VV, XV) => VV + XV), 0), this.playingPriority = tV.priority, this.deps.vibrate(pV))
+      }
+    }({
+      vibrate: VV => {
+        navigator.vibrate([...VV])
+      },
+      now: () => performance.now(),
+      enabled: () => SV() && tV.b.get("isTouchScreen") && tV.b.get("clientEscMenuOptions").vibration && !(0, pV.f)()
+    })
+  },
+  10624: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => pV,
+      i: () => IV,
+      m: () => SV,
+      n: () => gV
+    });
+    var tV = PV(32);
+    const pV = "touchSprintChanged";
+    let fV = !0;
+
+    function IV() {
+      return fV
+    }
+
+    function SV(VV) {
+      VV !== fV && (fV = VV, tV.j.mZ(pV, VV))
+    }
+
+    function gV(VV, XV) {
+      return null !== VV && null !== XV && VV > XV
+    }
+  },
+  10516: (VV, XV, PV) => {
+    function tV(VV, XV) {
+      return !VV.hidden && (XV || !VV.isRewardedAd)
+    }
+
+    function pV(VV) {
+      return "object" === typeof VV ? VV.option : VV
+    }
+
+    function fV(VV, XV) {
+      var PV;
+      if ("dropdown" === (null === (PV = VV.userInput) || void 0 === PV ? void 0 : PV.type) && "object" === typeof VV.userInput.dropdownOptions[0]) {
+        for (const PV of VV.userInput.dropdownOptions)
+          if (pV(PV) === XV) return "object" === typeof PV ? PV.cost : VV.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", VV, "input:", XV)
+      }
+      return VV.cost
+    }
+
+    function IV(VV, XV, PV) {
+      var tV;
+      const pV = null !== (tV = PV.excludedPlayers) && void 0 !== tV ? tV : [XV];
+      return VV.filter((VV => !pV.includes(VV)))
+    }
+    PV.d(XV, {
+      b: () => fV,
+      e: () => pV,
+      h: () => IV,
+      i: () => tV
+    })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

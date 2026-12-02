@@ -1,291 +1,291 @@
 export const id = 56;
 export const ids = [56, 247];
 export const modules = {
-  36237: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      packDisplayName: () => sF,
-      packModelMessage: () => ZF,
-      packModelSummary: () => JF,
-      refusedPackModels: () => yF
+  36653: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      packDisplayName: () => TV,
+      packModelMessage: () => wV,
+      packModelSummary: () => eV,
+      refusedPackModels: () => nV
     });
-    var HF = pF(36242),
-      oF = pF(36246);
-    const vF = "DRACO",
-      WF = 0,
-      tF = 1,
-      KF = 0,
-      zF = 1,
-      CF = 32768;
+    var tV = PV(36655),
+      pV = PV(36659);
+    const fV = "DRACO",
+      IV = 0,
+      SV = 1,
+      gV = 0,
+      jV = 1,
+      ZV = 32768;
 
-    function qF(FF) {
-      const jF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
-      let pF = 0;
-      const HF = () => {
-          if (pF >= FF.byteLength) throw new RangeError("past the stream");
-          return FF[pF++]
+    function cV(VV) {
+      const XV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
+      let PV = 0;
+      const tV = () => {
+          if (PV >= VV.byteLength) throw new RangeError("past the stream");
+          return VV[PV++]
         },
-        oF = () => {
-          if (pF + 4 > FF.byteLength) throw new RangeError("past the stream");
-          const HF = jF.getUint32(pF, !0);
-          return pF += 4, HF
+        pV = () => {
+          if (PV + 4 > VV.byteLength) throw new RangeError("past the stream");
+          const tV = XV.getUint32(PV, !0);
+          return PV += 4, tV
         },
-        qF = () => {
-          let FF = 0;
-          for (let jF = 0; jF < 35; jF += 7) {
-            const pF = HF();
-            if (FF += (127 & pF) * 2 ** jF, 0 === (128 & pF)) return FF
+        cV = () => {
+          let VV = 0;
+          for (let XV = 0; XV < 35; XV += 7) {
+            const PV = tV();
+            if (VV += (127 & PV) * 2 ** XV, 0 === (128 & PV)) return VV
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let FF = 0; FF < vF.length; FF++)
-          if (HF() !== vF.charCodeAt(FF)) return null;
-        const jF = HF(),
-          gF = HF(),
-          iF = HF(),
-          lF = HF(),
-          sF = HF() | HF() << 8;
-        if (2 !== jF) return null;
-        0 !== (sF & CF) && function(FF, jF, pF) {
-          const HF = () => {
-              jF(pF())
+        for (let VV = 0; VV < fV.length; VV++)
+          if (tV() !== fV.charCodeAt(VV)) return null;
+        const XV = tV(),
+          bV = tV(),
+          kV = tV(),
+          LV = tV(),
+          TV = tV() | tV() << 8;
+        if (2 !== XV) return null;
+        0 !== (TV & ZV) && function(VV, XV, PV) {
+          const tV = () => {
+              XV(PV())
             },
-            oF = () => {
-              let pF = 1,
-                oF = !0;
-              for (; pF > 0;) {
-                pF--, oF || HF(), oF = !1;
-                const vF = FF();
-                for (let pF = 0; pF < vF; pF++) HF(), jF(FF());
-                pF += FF()
+            pV = () => {
+              let PV = 1,
+                pV = !0;
+              for (; PV > 0;) {
+                PV--, pV || tV(), pV = !1;
+                const fV = VV();
+                for (let PV = 0; PV < fV; PV++) tV(), XV(VV());
+                PV += VV()
               }
             },
-            vF = FF();
-          for (let WF = 0; WF < vF; WF++) FF(), oF();
-          oF()
-        }(qF, (jF => {
-          if (pF + jF > FF.byteLength) throw new RangeError("past the stream");
-          pF += jF
-        }), HF);
-        const ZF = gF < 2 ? oF : qF;
-        if (iF === WF) return {
+            fV = VV();
+          for (let IV = 0; IV < fV; IV++) VV(), pV();
+          pV()
+        }(cV, (XV => {
+          if (PV + XV > VV.byteLength) throw new RangeError("past the stream");
+          PV += XV
+        }), tV);
+        const wV = bV < 2 ? pV : cV;
+        if (kV === IV) return {
           faces: 0,
-          vertices: oF(),
-          minor: gF
+          vertices: pV(),
+          minor: bV
         };
-        if (iF !== tF) return null;
-        if (lF === KF) {
+        if (kV !== SV) return null;
+        if (LV === gV) {
           return {
-            faces: ZF(),
-            vertices: ZF(),
-            minor: gF
+            faces: wV(),
+            vertices: wV(),
+            minor: bV
           }
         }
-        if (lF !== zF) return null;
-        HF(), gF < 2 && qF();
-        const yF = qF();
+        if (LV !== jV) return null;
+        tV(), bV < 2 && cV();
+        const nV = cV();
         return {
-          faces: qF(),
-          vertices: yF,
-          minor: gF
+          faces: cV(),
+          vertices: nV,
+          minor: bV
         }
       } catch {
         return null
       }
     }
 
-    function gF(FF, jF, pF) {
-      var HF, oF;
-      if (null === (HF = null === (oF = FF.extensionsUsed) || void 0 === oF ? void 0 : oF.includes("KHR_draco_mesh_compression")) || void 0 === HF || !HF) return null;
-      for (const sF of null !== (vF = FF.meshes) && void 0 !== vF ? vF : []) {
-        var vF;
-        for (const HF of sF.primitives) {
-          var WF, tF, KF, zF, CF, gF;
-          const oF = null === (WF = HF.extensions) || void 0 === WF ? void 0 : WF.KHR_draco_mesh_compression;
-          if ("object" !== typeof oF || null === oF) continue;
-          const vF = null === (tF = FF.bufferViews) || void 0 === tF ? void 0 : tF[oF.bufferView];
-          if (null === jF || void 0 === vF) return iF;
-          const sF = null !== (KF = vF.byteOffset) && void 0 !== KF ? KF : 0,
-            ZF = qF(jF.subarray(sF, sF + vF.byteLength));
-          if (null === ZF && !pF) continue;
-          const yF = null !== (zF = FF.accessors) && void 0 !== zF ? zF : [],
-            JF = null === (CF = yF[HF.attributes.POSITION]) || void 0 === CF ? void 0 : CF.count,
-            RF = void 0 === HF.indices ? 0 : null === (gF = yF[HF.indices]) || void 0 === gF ? void 0 : gF.count;
-          if (null === ZF || void 0 === JF || void 0 === RF || 3 * ZF.faces !== RF || ZF.vertices > JF) return iF;
-          if (pF && ZF.minor < 2) return lF
+    function bV(VV, XV, PV) {
+      var tV, pV;
+      if (null === (tV = null === (pV = VV.extensionsUsed) || void 0 === pV ? void 0 : pV.includes("KHR_draco_mesh_compression")) || void 0 === tV || !tV) return null;
+      for (const TV of null !== (fV = VV.meshes) && void 0 !== fV ? fV : []) {
+        var fV;
+        for (const tV of TV.primitives) {
+          var IV, SV, gV, jV, ZV, bV;
+          const pV = null === (IV = tV.extensions) || void 0 === IV ? void 0 : IV.KHR_draco_mesh_compression;
+          if ("object" !== typeof pV || null === pV) continue;
+          const fV = null === (SV = VV.bufferViews) || void 0 === SV ? void 0 : SV[pV.bufferView];
+          if (null === XV || void 0 === fV) return kV;
+          const TV = null !== (gV = fV.byteOffset) && void 0 !== gV ? gV : 0,
+            wV = cV(XV.subarray(TV, TV + fV.byteLength));
+          if (null === wV && !PV) continue;
+          const nV = null !== (jV = VV.accessors) && void 0 !== jV ? jV : [],
+            eV = null === (ZV = nV[tV.attributes.POSITION]) || void 0 === ZV ? void 0 : ZV.count,
+            sV = void 0 === tV.indices ? 0 : null === (bV = nV[tV.indices]) || void 0 === bV ? void 0 : bV.count;
+          if (null === wV || void 0 === eV || void 0 === sV || 3 * wV.faces !== sV || wV.vertices > eV) return kV;
+          if (PV && wV.minor < 2) return LV
         }
       }
       return null
     }
-    const iF = "has a Draco stream whose counts don't match its accessors",
-      lF = "has a Draco stream too old to decode: export it again";
+    const kV = "has a Draco stream whose counts don't match its accessors",
+      LV = "has a Draco stream too old to decode: export it again";
 
-    function sF(FF) {
-      var jF;
-      return null !== (jF = FF.name) && void 0 !== jF ? jF : FF.fromFolderName || FF.id
+    function TV(VV) {
+      var XV;
+      return null !== (XV = VV.name) && void 0 !== XV ? XV : VV.fromFolderName || VV.id
     }
 
-    function ZF(FF, jF, pF) {
-      return `Texture pack "${FF}": model "${jF}" was not loaded because it ${pF}. The default model is used instead.`
+    function wV(VV, XV, PV) {
+      return `Texture pack "${VV}": model "${XV}" was not loaded because it ${PV}. The default model is used instead.`
     }
 
-    function yF(FF, jF, pF) {
+    function nV(VV, XV, PV) {
       let {
-        strictDraco: vF = !1
+        strictDraco: fV = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const WF = {};
-      for (const [tF, KF] of Object.entries(jF)) {
-        let jF;
-        if (KF.startsWith("data:")) try {
-          const FF = new Uint8Array((0, oF.q)(KF));
-          if (jF = (0, HF.c)(FF), null === jF) {
+      const IV = {};
+      for (const [SV, gV] of Object.entries(XV)) {
+        let XV;
+        if (gV.startsWith("data:")) try {
+          const VV = new Uint8Array((0, pV.r)(gV));
+          if (XV = (0, tV.d)(VV), null === XV) {
             const {
-              json: pF,
-              bin: HF
-            } = (0, oF.z)(FF);
-            jF = gF(pF, HF, vF)
+              json: PV,
+              bin: tV
+            } = (0, pV.B)(VV);
+            XV = bV(PV, tV, fV)
           }
         } catch {
-          jF = "is not a binary glTF 2.0 file"
-        } else jF = "loads data from outside the file";
-        jF && (WF[tF] = jF, pF && console.warn(ZF(FF, tF, jF)))
+          XV = "is not a binary glTF 2.0 file"
+        } else XV = "loads data from outside the file";
+        XV && (IV[SV] = XV, PV && console.warn(wV(VV, SV, XV)))
       }
-      return WF
+      return IV
     }
 
-    function JF(FF, jF) {
-      const pF = Object.keys(jF);
-      if (0 === pF.length) return null;
-      if (1 === pF.length) return ZF(FF, pF[0], jF[pF[0]]);
-      const HF = pF.map((FF => `"${FF}" ${jF[FF]}`)).join("; ");
-      return `Texture pack "${FF}": ${pF.length} models were not loaded (${HF}). The default models are used instead.`
+    function eV(VV, XV) {
+      const PV = Object.keys(XV);
+      if (0 === PV.length) return null;
+      if (1 === PV.length) return wV(VV, PV[0], XV[PV[0]]);
+      const tV = PV.map((VV => `"${VV}" ${XV[VV]}`)).join("; ");
+      return `Texture pack "${VV}": ${PV.length} models were not loaded (${tV}). The default models are used instead.`
     }
   },
-  65937: (FF, jF, pF) => {
-    pF.d(jF, {
-      packAssets: () => yF
+  66068: (VV, XV, PV) => {
+    PV.d(XV, {
+      packAssets: () => nV
     });
-    var HF = pF(2443),
-      oF = pF(2424),
-      vF = pF(36237),
-      WF = pF(4753),
-      tF = pF(4792);
+    var tV = PV(2637),
+      pV = PV(2625),
+      fV = PV(36653),
+      IV = PV(5037),
+      SV = PV(5060);
 
-    function KF(FF, jF, pF, HF) {
-      const oF = `${(0,WF.c)(FF,jF)}|sheets${pF}`;
-      return HF === tF.d ? oF : `${oF}|layers${HF}`
+    function gV(VV, XV, PV, tV) {
+      const pV = `${(0,IV.d)(VV,XV)}|sheets${PV}`;
+      return tV === SV.b ? pV : `${pV}|layers${tV}`
     }
-    var zF = pF(4797),
-      CF = pF(4716),
-      qF = pF(4705),
-      gF = pF(4760);
-    var iF = pF(56032);
-    const lF = 256;
-    let sF = null,
-      ZF = null;
+    var jV = PV(5065),
+      ZV = PV(5011),
+      cV = PV(5002),
+      bV = PV(5043);
+    var kV = PV(56372);
+    const LV = 256;
+    let TV = null,
+      wV = null;
 
-    function yF(FF) {
-      var jF;
-      let pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tF.d;
-      if ((null === (jF = sF) || void 0 === jF ? void 0 : jF.pack) === FF.pack && sF.maxLayerWidth === pF) return sF.assets;
-      const yF = (0, iF.e)(FF.pack, (0, iF.k)(FF));
-      if (null === yF || !(0, oF.f)(yF)) return Promise.resolve(null);
-      const RF = async function(FF, jF, pF) {
-        var iF;
-        const sF = null !== (iF = FF.textureOverrides) && void 0 !== iF ? iF : {},
+    function nV(VV) {
+      var XV;
+      let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SV.b;
+      if ((null === (XV = TV) || void 0 === XV ? void 0 : XV.pack) === VV.pack && TV.maxLayerWidth === PV) return TV.assets;
+      const nV = (0, kV.h)(VV.pack, (0, kV.m)(VV));
+      if (null === nV || !(0, pV.f)(nV)) return Promise.resolve(null);
+      const sV = async function(VV, XV, PV) {
+        var kV;
+        const TV = null !== (kV = VV.textureOverrides) && void 0 !== kV ? kV : {},
           {
-            id: yF,
-            version: RF
-          } = FF.metaData,
-          DF = jF && yF !== HF.r.CUSTOM,
-          hF = {};
-        DF && (ZF = hF);
-        let bF, OF, YF = DF ? await async function(FF, jF, pF, HF) {
-          const oF = KF(FF, jF, pF, tF.d),
-            vF = KF(FF, jF, pF, HF),
-            zF = await (0, WF.j)((FF => FF === oF || FF === vF));
-          return null !== zF && (HF === tF.d || zF.blockAtlasWidth <= HF) ? zF : null
-        }(yF, RF, lF, pF): null;
-        if (null === YF) {
+            id: nV,
+            version: sV
+          } = VV.metaData,
+          YV = XV && nV !== tV.o.CUSTOM,
+          UV = {};
+        YV && (wV = UV);
+        let CV, lV, EV = YV ? await async function(VV, XV, PV, tV) {
+          const pV = gV(VV, XV, PV, SV.b),
+            fV = gV(VV, XV, PV, tV),
+            jV = await (0, IV.h)((VV => VV === pV || VV === fV));
+          return null !== jV && (tV === SV.b || jV.blockAtlasWidth <= tV) ? jV : null
+        }(nV, sV, LV, PV): null;
+        if (null === EV) {
           const {
-            blockMetadata: FF,
-            getDefaultTexture: jF,
-            textureNameToIndex: vF
-          } = await (0, oF.i)(), tF = (0, CF.b)(FF, ((FF, pF) => ({
-            url: JF(sF, jF, FF, "block" === pF ? qF.i.BLOCK : qF.i.ITEM)
-          }))), zF = await
-          function(FF, jF, pF, HF, oF, vF) {
-            return (0, gF.c)((WF => WF.WasmTextureWorker.generateRequired(FF, jF, pF, HF, oF, vF)))
-          }(FF, vF, tF, yF === HF.e, pF, lF), iF = zF.assets;
-          YF = {
-            ...iF,
+            blockMetadata: VV,
+            getDefaultTexture: XV,
+            textureNameToIndex: fV
+          } = await (0, pV.k)(), SV = (0, ZV.d)(VV, ((VV, PV) => ({
+            url: eV(TV, XV, VV, "block" === PV ? cV.h.BLOCK : cV.h.ITEM)
+          }))), jV = await
+          function(VV, XV, PV, tV, pV, fV) {
+            return (0, bV.d)((IV => IV.WasmTextureWorker.generateRequired(VV, XV, PV, tV, pV, fV)))
+          }(VV, fV, SV, nV === tV.b, PV, LV), kV = jV.assets;
+          EV = {
+            ...kV,
             averageColors: {}
-          }, bF = zF.averageColors(), DF && (OF = bF.then((async FF => {
-            null !== FF && ZF === hF && await
-            function(FF, jF, pF, HF, oF) {
-              return (0, WF.p)(KF(FF, jF, HF, oF), pF)
-            }(yF, RF, {
-              ...iF,
-              averageColors: FF
-            }, lF, zF.layerCap)
+          }, CV = jV.averageColors(), YV && (lV = CV.then((async VV => {
+            null !== VV && wV === UV && await
+            function(VV, XV, PV, tV, pV) {
+              return (0, IV.j)(gV(VV, XV, tV, pV), PV)
+            }(nV, sV, {
+              ...kV,
+              averageColors: VV
+            }, LV, jV.layerCap)
           })))
         }
-        return function(FF, jF) {
-          var pF, HF;
-          let oF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((tF = FF.averageColors, 0 === Object.keys(null !== tF && void 0 !== tF ? tF : {}).length ? null : FF.averageColors)),
-            WF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var tF;
-          const KF = null !== (pF = jF.textureOverrides) && void 0 !== pF ? pF : {},
-            CF = null !== (HF = jF.modelOverrides) && void 0 !== HF ? HF : {},
-            qF = 0 === Object.keys(CF).length ? {} : (0, vF.refusedPackModels)((0, vF.packDisplayName)(jF.metaData), CF, !0, {
+        return function(VV, XV) {
+          var PV, tV;
+          let pV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((SV = VV.averageColors, 0 === Object.keys(null !== SV && void 0 !== SV ? SV : {}).length ? null : VV.averageColors)),
+            IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var SV;
+          const gV = null !== (PV = XV.textureOverrides) && void 0 !== PV ? PV : {},
+            ZV = null !== (tV = XV.modelOverrides) && void 0 !== tV ? tV : {},
+            cV = 0 === Object.keys(ZV).length ? {} : (0, fV.refusedPackModels)((0, fV.packDisplayName)(XV.metaData), ZV, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: gF,
-              rotatedBlockTextures: iF
-            } = FF,
-            lF = FF => {
-              var jF, pF;
-              return null !== (jF = null !== (pF = gF[FF]) && void 0 !== pF ? pF : iF[FF]) && void 0 !== jF ? jF : null
+              animatedBlockTextures: bV,
+              rotatedBlockTextures: kV
+            } = VV,
+            LV = VV => {
+              var XV, PV;
+              return null !== (XV = null !== (PV = bV[VV]) && void 0 !== PV ? PV : kV[VV]) && void 0 !== XV ? XV : null
             };
           return {
             terrain: {
-              atlasSheets: FF.blockAtlasArr,
-              texture: lF
+              atlasSheets: VV.blockAtlasArr,
+              texture: LV
             },
-            sheetPixels: [...FF.blockAtlasPixels],
-            heldUntil: WF,
-            sheetLayout: FF.imagesPerAtlas,
-            sheetWidth: FF.blockAtlasWidth,
-            armourAtlasUrl: FF.armourAtlas,
-            texture: FF => {
-              var jF, pF;
-              return null !== (jF = null !== (pF = lF(FF)) && void 0 !== pF ? pF : (0, zF.c)(KF, FF)) && void 0 !== jF ? jF : null
+            sheetPixels: [...VV.blockAtlasPixels],
+            heldUntil: IV,
+            sheetLayout: VV.imagesPerAtlas,
+            sheetWidth: VV.blockAtlasWidth,
+            armourAtlasUrl: VV.armourAtlas,
+            texture: VV => {
+              var XV, PV;
+              return null !== (XV = null !== (PV = LV(VV)) && void 0 !== PV ? PV : (0, jV.e)(gV, VV)) && void 0 !== XV ? XV : null
             },
-            model: FF => void 0 === qF[FF] && CF[FF] || null,
-            averageColours: oF
+            model: VV => void 0 === cV[VV] && ZV[VV] || null,
+            averageColours: pV
           }
-        }(YF, FF, bF, OF)
-      }(yF, null === FF.gameSource, pF), DF = {
-        pack: FF.pack,
-        maxLayerWidth: pF,
-        assets: RF
+        }(EV, VV, CV, lV)
+      }(nV, null === VV.gameSource, PV), YV = {
+        pack: VV.pack,
+        maxLayerWidth: PV,
+        assets: sV
       };
-      return sF = DF, RF.catch((() => {
-        sF === DF && (sF = null)
-      })), RF
+      return TV = YV, sV.catch((() => {
+        TV === YV && (TV = null)
+      })), sV
     }
 
-    function JF(FF, jF, HF, oF) {
-      const vF = (0, zF.c)(FF, HF);
-      if (vF) return vF;
+    function eV(VV, XV, tV, pV) {
+      const fV = (0, jV.e)(VV, tV);
+      if (fV) return fV;
       try {
-        return jF(HF, oF).url
+        return XV(tV, pV).url
       } catch {
-        return pF(4864)
+        return PV(5121)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

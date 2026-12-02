@@ -1,156 +1,156 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  43383: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => KF,
-      f: () => tF,
-      i: () => WF
+  43928: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => gV,
+      f: () => SV,
+      j: () => IV
     });
-    var HF = pF(43390),
-      oF = pF(6064),
-      vF = pF(43399);
+    var tV = PV(43931),
+      pV = PV(6229),
+      fV = PV(43940);
 
-    function WF(FF) {
-      return FF.payloadKind === oF.oc.Msgpack ? (0, HF.d)(FF.payload) : void 0
+    function IV(VV) {
+      return VV.payloadKind === pV.yc.Msgpack ? (0, tV.e)(VV.payload) : void 0
     }
 
-    function tF(FF, jF) {
-      if (jF.payloadKind === oF.oc.Bytes || jF.payloadKind === oF.oc.MsgpackBin) return (0, vF.b)(FF, jF.payload)
+    function SV(VV, XV) {
+      if (XV.payloadKind === pV.yc.Bytes || XV.payloadKind === pV.yc.MsgpackBin) return (0, fV.b)(VV, XV.payload)
     }
 
-    function KF(FF) {
-      return null !== FF && "object" === typeof FF
+    function gV(VV) {
+      return null !== VV && "object" === typeof VV
     }
   },
-  43407: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => qF,
-      e: () => gF,
-      i: () => iF,
-      m: () => CF,
-      n: () => ZF
+  43942: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => cV,
+      g: () => bV,
+      h: () => kV,
+      k: () => ZV,
+      l: () => wV
     });
-    var HF = pF(6064),
-      oF = pF(38551);
-    const vF = new Map,
-      WF = new Set,
-      tF = new Set;
-    let KF = 0,
-      zF = 0;
+    var tV = PV(6229),
+      pV = PV(39019);
+    const fV = new Map,
+      IV = new Set,
+      SV = new Set;
+    let gV = 0,
+      jV = 0;
 
-    function CF(FF, jF) {
-      let pF = vF.get(FF);
-      return pF || (pF = new Set, vF.set(FF, pF)), pF.add(jF), () => {
-        pF.delete(jF)
+    function ZV(VV, XV) {
+      let PV = fV.get(VV);
+      return PV || (PV = new Set, fV.set(VV, PV)), PV.add(XV), () => {
+        PV.delete(XV)
       }
     }
 
-    function qF() {
-      return 0 !== KF
+    function cV() {
+      return 0 !== gV
     }
 
-    function gF(FF) {
-      return WF.add(FF), () => {
-        WF.delete(FF)
+    function bV(VV) {
+      return IV.add(VV), () => {
+        IV.delete(VV)
       }
     }
 
-    function iF(FF) {
-      return tF.add(FF), () => {
-        tF.delete(FF)
+    function kV(VV) {
+      return SV.add(VV), () => {
+        SV.delete(VV)
       }
     }
-    const lF = "A raw message listener threw";
+    const LV = "A raw message listener threw";
 
-    function sF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WF;
-      for (const HF of jF) try {
-        HF()
-      } catch (pF) {
-        FF ? (0, oF.i)(pF, lF) : console.error(lF, pF)
+    function TV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IV;
+      for (const tV of XV) try {
+        tV()
+      } catch (PV) {
+        VV ? (0, pV.m)(PV, LV) : console.error(LV, PV)
       }
     }
-    const ZF = {
-      fire: function(FF) {
-        if ("connection" === FF.type) {
-          const jF = FF.phase === HF.B.Activated && FF.conn !== KF && FF.conn > zF,
-            pF = (FF.phase === HF.B.Left || FF.phase === HF.B.Closed) && FF.conn === KF;
-          return void(jF || pF ? (KF = jF ? FF.conn : 0, sF(!0)) : FF.phase === HF.B.Resumed && 0 !== KF && FF.conn > zF && (KF = FF.conn, sF(!0, tF)))
+    const wV = {
+      fire: function(VV) {
+        if ("connection" === VV.type) {
+          const XV = VV.phase === tV.H.Activated && VV.conn !== gV && VV.conn > jV,
+            PV = (VV.phase === tV.H.Left || VV.phase === tV.H.Closed) && VV.conn === gV;
+          return void(XV || PV ? (gV = XV ? VV.conn : 0, TV(!0)) : VV.phase === tV.H.Resumed && 0 !== gV && VV.conn > jV && (gV = VV.conn, TV(!0, SV)))
         }
-        const jF = vF.get(FF.fW);
-        if (jF && FF.conn === KF && 0 !== KF)
-          for (const HF of jF) try {
-            HF(FF)
-          } catch (pF) {
-            (0, oF.i)(pF, lF)
+        const XV = fV.get(VV.WI);
+        if (XV && VV.conn === gV && 0 !== gV)
+          for (const tV of XV) try {
+            tV(VV)
+          } catch (PV) {
+            (0, pV.m)(PV, LV)
           }
       },
-      close: function(FF) {
-        zF = Math.max(zF, FF, KF), 0 !== KF && (KF = 0, sF(!1))
+      close: function(VV) {
+        jV = Math.max(jV, VV, gV), 0 !== gV && (gV = 0, TV(!1))
       }
     }
   },
-  43375: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => zF,
-      e: () => KF,
-      i: () => tF
+  43918: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => jV,
+      h: () => gV,
+      k: () => SV
     });
-    var HF = pF(1404),
-      oF = pF(43346);
-    const vF = new TextDecoder,
-      WF = new TextEncoder;
+    var tV = PV(1427),
+      pV = PV(43896);
+    const fV = new TextDecoder,
+      IV = new TextEncoder;
 
-    function tF(FF, jF) {
-      const pF = FF.queries.entityName(jF);
-      if (pF === oF.Uc) return;
-      const WF = FF.memoryData(FF.scratch(), 4 + pF, 4, "entity_name's answer");
-      if (!WF) return;
-      const tF = WF.getUint32(0, !0),
-        KF = vF.decode(new Uint8Array(WF.buffer, WF.byteOffset + 4, pF));
-      return (0, HF.b)(KF, !1, tF === oF.fe ? null : tF)
+    function SV(VV, XV) {
+      const PV = VV.queries.entityName(XV);
+      if (PV === pV.Ic) return;
+      const IV = VV.memoryData(VV.scratch(), 4 + PV, 4, "entity_name's answer");
+      if (!IV) return;
+      const SV = IV.getUint32(0, !0),
+        gV = fV.decode(new Uint8Array(IV.buffer, IV.byteOffset + 4, PV));
+      return (0, tV.c)(gV, !1, SV === pV.Ud ? null : SV)
     }
 
-    function KF(FF, jF, pF) {
-      const HF = WF.encode(pF);
-      if (HF.length > oF.Mb) return !1;
-      const vF = FF.memoryView(Uint8Array, FF.scratch(), HF.length, "has_effect's name");
-      return !!vF && (vF.set(HF), 1 === FF.queries.hasEffect(jF, HF.length))
+    function gV(VV, XV, PV) {
+      const tV = IV.encode(PV);
+      if (tV.length > pV.Eb) return !1;
+      const fV = VV.memoryView(Uint8Array, VV.scratch(), tV.length, "has_effect's name");
+      return !!fV && (fV.set(tV), 1 === VV.queries.hasEffect(XV, tV.length))
     }
 
-    function zF(FF, jF, pF, HF) {
-      const WF = FF.queries.blockData(jF, pF, HF);
-      if (WF === oF.Uc) return;
-      const tF = FF.memoryView(Uint8Array, FF.scratch(), WF, "block_data's answer");
-      return tF ? JSON.parse(vF.decode(tF)) : void 0
+    function jV(VV, XV, PV, tV) {
+      const IV = VV.queries.blockData(XV, PV, tV);
+      if (IV === pV.Ic) return;
+      const SV = VV.memoryView(Uint8Array, VV.scratch(), IV, "block_data's answer");
+      return SV ? JSON.parse(fV.decode(SV)) : void 0
     }
   },
-  43390: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      g: () => CF
+  43931: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => pV,
+      f: () => ZV
     });
-    const HF = new TextDecoder;
+    const tV = new TextDecoder;
 
-    function oF(FF) {
-      const jF = new vF(FF),
-        pF = jF.value();
-      if (jF.at !== FF.length) throw new Error(`msgpack: ${FF.length-jF.at} bytes after the value`);
-      return pF
+    function pV(VV) {
+      const XV = new fV(VV),
+        PV = XV.value();
+      if (XV.at !== VV.length) throw new Error(`msgpack: ${VV.length-XV.at} bytes after the value`);
+      return PV
     }
-    class vF {
-      constructor(FF) {
-        this.bytes = FF, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(FF.buffer, FF.byteOffset, FF.byteLength)
+    class fV {
+      constructor(VV) {
+        this.bytes = VV, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(VV.buffer, VV.byteOffset, VV.byteLength)
       }
       value() {
-        const FF = this.u8();
-        if (FF <= 127) return FF;
-        if (FF >= 224) return FF - 256;
-        if (FF >= 128 && FF <= 143) return this.map(15 & FF);
-        if (FF >= 144 && FF <= 159) return this.array(15 & FF);
-        if (FF >= 160 && FF <= 191) return this.str(31 & FF);
-        switch (FF) {
+        const VV = this.u8();
+        if (VV <= 127) return VV;
+        if (VV >= 224) return VV - 256;
+        if (VV >= 128 && VV <= 143) return this.map(15 & VV);
+        if (VV >= 144 && VV <= 159) return this.array(15 & VV);
+        if (VV >= 160 && VV <= 191) return this.str(31 & VV);
+        switch (VV) {
           case 192:
             return null;
           case 194:
@@ -214,13 +214,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${FF.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${VV.toString(16)} at ${this.at-1}`)
         }
       }
-      take(FF) {
-        const jF = this.at;
-        if (jF + FF > this.bytes.length) throw new Error(`msgpack: ${FF} bytes past the end at ${jF}`);
-        return this.at = jF + FF, jF
+      take(VV) {
+        const XV = this.at;
+        if (XV + VV > this.bytes.length) throw new Error(`msgpack: ${VV} bytes past the end at ${XV}`);
+        return this.at = XV + VV, XV
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -231,959 +231,960 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(FF) {
-        const jF = this.take(8);
-        return FF ? this.view.getBigInt64(jF, !1) : this.view.getBigUint64(jF, !1)
+      int64(VV) {
+        const XV = this.take(8);
+        return VV ? this.view.getBigInt64(XV, !1) : this.view.getBigUint64(XV, !1)
       }
-      str(FF) {
-        const jF = this.take(FF),
-          pF = this.bytes;
-        if (FF < 16) {
-          let oF = "";
-          for (let vF = jF; vF < jF + FF; vF++) {
-            const WF = pF[vF];
-            if (WF >= 128) return HF.decode(pF.subarray(jF, jF + FF));
-            oF += String.fromCharCode(WF)
+      str(VV) {
+        const XV = this.take(VV),
+          PV = this.bytes;
+        if (VV < 16) {
+          let pV = "";
+          for (let fV = XV; fV < XV + VV; fV++) {
+            const IV = PV[fV];
+            if (IV >= 128) return tV.decode(PV.subarray(XV, XV + VV));
+            pV += String.fromCharCode(IV)
           }
-          return oF
+          return pV
         }
-        return HF.decode(pF.subarray(jF, jF + FF))
+        return tV.decode(PV.subarray(XV, XV + VV))
       }
-      bin(FF) {
-        const jF = this.take(FF);
-        return this.bytes.subarray(jF, jF + FF)
+      bin(VV) {
+        const XV = this.take(VV);
+        return this.bytes.subarray(XV, XV + VV)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(FF) {
+      array(VV) {
         this.enter();
-        const jF = [];
-        for (let pF = 0; pF < FF; pF++) jF.push(this.value());
-        return this.depth--, jF
+        const XV = [];
+        for (let PV = 0; PV < VV; PV++) XV.push(this.value());
+        return this.depth--, XV
       }
-      map(FF) {
+      map(VV) {
         this.enter();
-        const jF = {};
-        for (let pF = 0; pF < FF; pF++) {
-          const FF = this.value(),
-            pF = this.value();
-          jF["__proto__" === FF ? "__proto_" : String(FF)] = pF
+        const XV = {};
+        for (let PV = 0; PV < VV; PV++) {
+          const VV = this.value(),
+            PV = this.value();
+          XV["__proto__" === VV ? "__proto_" : String(VV)] = PV
         }
-        return this.depth--, jF
+        return this.depth--, XV
       }
-      ext(FF) {
-        const jF = this.view.getInt8(this.take(1)),
-          pF = this.take(FF);
-        if (0 !== jF) {
-          if (-1 === jF) {
-            if (1 === FF) return new Date(NaN);
-            if (4 === FF) return new Date(1e3 * this.view.getUint32(pF, !1));
-            if (8 === FF) {
-              const FF = this.view.getUint32(pF, !1),
-                jF = FF >>> 2,
-                HF = 4294967296 * (3 & FF) + this.view.getUint32(pF + 4, !1);
-              return new Date(1e3 * HF + jF / 1e6)
+      ext(VV) {
+        const XV = this.view.getInt8(this.take(1)),
+          PV = this.take(VV);
+        if (0 !== XV) {
+          if (-1 === XV) {
+            if (1 === VV) return new Date(NaN);
+            if (4 === VV) return new Date(1e3 * this.view.getUint32(PV, !1));
+            if (8 === VV) {
+              const VV = this.view.getUint32(PV, !1),
+                XV = VV >>> 2,
+                tV = 4294967296 * (3 & VV) + this.view.getUint32(PV + 4, !1);
+              return new Date(1e3 * tV + XV / 1e6)
             }
-            if (12 === FF) {
-              const FF = this.view.getUint32(pF, !1),
-                jF = 4294967296 * this.view.getInt32(pF + 4, !1) + this.view.getUint32(pF + 8, !1);
-              return new Date(1e3 * jF + FF / 1e6)
+            if (12 === VV) {
+              const VV = this.view.getUint32(PV, !1),
+                XV = 4294967296 * this.view.getInt32(PV + 4, !1) + this.view.getUint32(PV + 8, !1);
+              return new Date(1e3 * XV + VV / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${jF} of ${FF} bytes`)
+          throw new Error(`msgpack: ext type ${XV} of ${VV} bytes`)
         }
       }
     }
-    const WF = new TextEncoder,
-      tF = -(2n ** 63n),
-      KF = 2n ** 63n - 1n,
-      zF = 2n ** 64n - 1n;
+    const IV = new TextEncoder,
+      SV = -(2n ** 63n),
+      gV = 2n ** 63n - 1n,
+      jV = 2n ** 64n - 1n;
 
-    function CF(FF) {
-      const jF = new qF;
-      return jF.value(FF, 0), jF.bytes()
+    function ZV(VV) {
+      const XV = new cV;
+      return XV.value(VV, 0), XV.bytes()
     }
-    class qF {
+    class cV {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(FF, jF) {
-        if (jF > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof FF) {
+      value(VV, XV) {
+        if (XV > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof VV) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(FF ? 195 : 194);
+            return void this.u8(VV ? 195 : 194);
           case "number":
-            return void this.number(FF);
+            return void this.number(VV);
           case "bigint":
-            return void this.bigint(FF);
+            return void this.bigint(VV);
           case "string":
-            return void this.string(FF);
+            return void this.string(VV);
           case "object":
-            if (null === FF) this.u8(192);
-            else if (FF instanceof Uint8Array) this.head(FF.length, 196, -1, 197, 198), this.room(FF.length), this.buf.set(FF, this.at), this.at += FF.length;
-            else if (Array.isArray(FF)) {
-              this.head(FF.length, 220, 144, 220, 221);
-              for (const pF of FF) this.value(pF, jF + 1)
+            if (null === VV) this.u8(192);
+            else if (VV instanceof Uint8Array) this.head(VV.length, 196, -1, 197, 198), this.room(VV.length), this.buf.set(VV, this.at), this.at += VV.length;
+            else if (Array.isArray(VV)) {
+              this.head(VV.length, 220, 144, 220, 221);
+              for (const PV of VV) this.value(PV, XV + 1)
             } else {
-              var pF, HF;
-              if (Object.getPrototypeOf(FF) !== Object.prototype && null !== Object.getPrototypeOf(FF)) throw new Error(`msgpack: can't encode a ${null!==(pF=null===(HF=FF.constructor)||void 0===HF?void 0:HF.name)&&void 0!==pF?pF:"object"}`);
+              var PV, tV;
+              if (Object.getPrototypeOf(VV) !== Object.prototype && null !== Object.getPrototypeOf(VV)) throw new Error(`msgpack: can't encode a ${null!==(PV=null===(tV=VV.constructor)||void 0===tV?void 0:tV.name)&&void 0!==PV?PV:"object"}`);
               {
-                const pF = Object.keys(FF);
-                this.head(pF.length, 222, 128, 222, 223);
-                for (const HF of pF) this.string(HF), this.value(FF[HF], jF + 1)
+                const PV = Object.keys(VV);
+                this.head(PV.length, 222, 128, 222, 223);
+                for (const tV of PV) this.string(tV), this.value(VV[tV], XV + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof FF)
+            throw new Error("msgpack: can't encode a " + typeof VV)
         }
       }
-      number(FF) {
-        Number.isInteger(FF) && FF >= -2147483648 && FF <= 4294967295 ? FF >= 0 ? FF < 128 ? this.u8(FF) : FF < 256 ? (this.u8(204), this.u8(FF)) : FF < 65536 ? (this.u8(205), this.u16(FF)) : (this.u8(206), this.u32(FF)) : FF >= -32 ? this.u8(FF + 256) : FF >= -128 ? (this.u8(208), this.u8(FF + 256)) : FF >= -32768 ? (this.u8(209), this.u16(FF + 65536)) : (this.u8(210), this.u32(FF >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, FF, !1), this.at += 8)
+      number(VV) {
+        Number.isInteger(VV) && VV >= -2147483648 && VV <= 4294967295 ? VV >= 0 ? VV < 128 ? this.u8(VV) : VV < 256 ? (this.u8(204), this.u8(VV)) : VV < 65536 ? (this.u8(205), this.u16(VV)) : (this.u8(206), this.u32(VV)) : VV >= -32 ? this.u8(VV + 256) : VV >= -128 ? (this.u8(208), this.u8(VV + 256)) : VV >= -32768 ? (this.u8(209), this.u16(VV + 65536)) : (this.u8(210), this.u32(VV >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, VV, !1), this.at += 8)
       }
-      bigint(FF) {
-        const jF = FF >= tF && FF <= KF;
-        if (!jF && (FF < 0n || FF > zF)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(jF ? 211 : 207), this.room(8), jF ? this.view.setBigInt64(this.at, FF, !1) : this.view.setBigUint64(this.at, FF, !1), this.at += 8
+      bigint(VV) {
+        const XV = VV >= SV && VV <= gV;
+        if (!XV && (VV < 0n || VV > jV)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(XV ? 211 : 207), this.room(8), XV ? this.view.setBigInt64(this.at, VV, !1) : this.view.setBigUint64(this.at, VV, !1), this.at += 8
       }
-      string(FF) {
-        const jF = WF.encode(FF);
-        this.head(jF.length, 217, 160, 218, 219), this.room(jF.length), this.buf.set(jF, this.at), this.at += jF.length
+      string(VV) {
+        const XV = IV.encode(VV);
+        this.head(XV.length, 217, 160, 218, 219), this.room(XV.length), this.buf.set(XV, this.at), this.at += XV.length
       }
-      head(FF, jF, pF, HF, oF) {
-        pF >= 0 && FF < (160 === pF ? 32 : 16) ? this.u8(pF | FF) : jF !== HF && FF < 256 ? (this.u8(jF), this.u8(FF)) : FF < 65536 ? (this.u8(HF), this.u16(FF)) : (this.u8(oF), this.u32(FF))
+      head(VV, XV, PV, tV, pV) {
+        PV >= 0 && VV < (160 === PV ? 32 : 16) ? this.u8(PV | VV) : XV !== tV && VV < 256 ? (this.u8(XV), this.u8(VV)) : VV < 65536 ? (this.u8(tV), this.u16(VV)) : (this.u8(pV), this.u32(VV))
       }
-      room(FF) {
-        if (this.at + FF <= this.buf.length) return;
-        let jF = 2 * this.buf.length;
-        for (; jF < this.at + FF;) jF *= 2;
-        const pF = new Uint8Array(jF);
-        pF.set(this.buf.subarray(0, this.at)), this.buf = pF, this.view = new DataView(pF.buffer)
+      room(VV) {
+        if (this.at + VV <= this.buf.length) return;
+        let XV = 2 * this.buf.length;
+        for (; XV < this.at + VV;) XV *= 2;
+        const PV = new Uint8Array(XV);
+        PV.set(this.buf.subarray(0, this.at)), this.buf = PV, this.view = new DataView(PV.buffer)
       }
-      u8(FF) {
-        this.room(1), this.buf[this.at++] = FF
+      u8(VV) {
+        this.room(1), this.buf[this.at++] = VV
       }
-      u16(FF) {
-        this.room(2), this.view.setUint16(this.at, FF, !1), this.at += 2
+      u16(VV) {
+        this.room(2), this.view.setUint16(this.at, VV, !1), this.at += 2
       }
-      u32(FF) {
-        this.room(4), this.view.setUint32(this.at, FF, !1), this.at += 4
+      u32(VV) {
+        this.room(4), this.view.setUint32(this.at, VV, !1), this.at += 4
       }
     }
   },
-  43399: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF
+  43940: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV
     });
-    var HF = pF(43381);
-    const oF = new TextDecoder("utf-8", {
+    var tV = PV(43923);
+    const pV = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class vF {
-      constructor(FF) {
-        this.buf = FF, this.at = 0, this.view = null
+    class fV {
+      constructor(VV) {
+        this.buf = VV, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let FF = this.u8(),
-          jF = 127 & FF,
-          pF = 128;
-        for (; 128 & FF;) {
-          if (pF > 2 ** 63) throw new RangeError("avro: varint too long");
-          FF = this.u8(), jF += (127 & FF) * pF, pF *= 128
+        let VV = this.u8(),
+          XV = 127 & VV,
+          PV = 128;
+        for (; 128 & VV;) {
+          if (PV > 2 ** 63) throw new RangeError("avro: varint too long");
+          VV = this.u8(), XV += (127 & VV) * PV, PV *= 128
         }
-        return jF % 2 === 1 ? -(jF + 1) / 2 : jF / 2
+        return XV % 2 === 1 ? -(XV + 1) / 2 : XV / 2
       }
       float() {
-        const FF = this.take(4);
-        return this.floats().getFloat32(FF, !0)
+        const VV = this.take(4);
+        return this.floats().getFloat32(VV, !0)
       }
       double() {
-        const FF = this.take(8);
-        return this.floats().getFloat64(FF, !0)
+        const VV = this.take(8);
+        return this.floats().getFloat64(VV, !0)
       }
       str() {
-        const FF = this.size(),
-          jF = this.take(FF),
-          pF = jF + FF;
-        if (FF <= 32) {
-          let FF = "";
-          for (let HF = jF; HF < pF; HF++) {
-            const vF = this.buf[HF];
-            if (vF >= 128) return oF.decode(this.buf.subarray(jF, pF));
-            FF += String.fromCharCode(vF)
+        const VV = this.size(),
+          XV = this.take(VV),
+          PV = XV + VV;
+        if (VV <= 32) {
+          let VV = "";
+          for (let tV = XV; tV < PV; tV++) {
+            const fV = this.buf[tV];
+            if (fV >= 128) return pV.decode(this.buf.subarray(XV, PV));
+            VV += String.fromCharCode(fV)
           }
-          return FF
+          return VV
         }
-        return oF.decode(this.buf.subarray(jF, pF))
+        return pV.decode(this.buf.subarray(XV, PV))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(FF) {
-        const jF = this.take(FF);
-        return this.buf.slice(jF, jF + FF)
+      fixed(VV) {
+        const XV = this.take(VV);
+        return this.buf.slice(XV, XV + VV)
       }
-      index(FF) {
-        const jF = this.long();
-        if (!(jF >= 0 && jF < FF)) throw new RangeError(`avro: index ${jF} of ${FF}`);
-        return jF
+      index(VV) {
+        const XV = this.long();
+        if (!(XV >= 0 && XV < VV)) throw new RangeError(`avro: index ${XV} of ${VV}`);
+        return XV
       }
-      zq(FF) {
-        const jF = [];
-        for (let pF = this.long(); 0 !== pF; pF = this.long()) {
-          pF = this.block(pF);
-          for (let HF = 0; HF < pF; HF++) jF.push(FF(this))
+      Ic(VV) {
+        const XV = [];
+        for (let PV = this.long(); 0 !== PV; PV = this.long()) {
+          PV = this.block(PV);
+          for (let tV = 0; tV < PV; tV++) XV.push(VV(this))
         }
-        return jF
+        return XV
       }
-      map(FF) {
-        const jF = {};
-        for (let pF = this.long(); 0 !== pF; pF = this.long()) {
-          pF = this.block(pF);
-          for (let HF = 0; HF < pF; HF++) {
-            jF[this.str()] = FF(this)
+      map(VV) {
+        const XV = {};
+        for (let PV = this.long(); 0 !== PV; PV = this.long()) {
+          PV = this.block(PV);
+          for (let tV = 0; tV < PV; tV++) {
+            XV[this.str()] = VV(this)
           }
         }
-        return jF
+        return XV
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(FF) {
-        let jF = FF;
-        if (jF < 0 && (jF = -jF, this.long()), jF > this.buf.length - this.at) throw new RangeError(`avro: block of ${jF} items in ${this.buf.length-this.at} bytes`);
-        return jF
+      block(VV) {
+        let XV = VV;
+        if (XV < 0 && (XV = -XV, this.long()), XV > this.buf.length - this.at) throw new RangeError(`avro: block of ${XV} items in ${this.buf.length-this.at} bytes`);
+        return XV
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const FF = this.long();
-        if (FF < 0) throw new RangeError(`avro: length ${FF}`);
-        return FF
+        const VV = this.long();
+        if (VV < 0) throw new RangeError(`avro: length ${VV}`);
+        return VV
       }
       u8() {
-        const FF = this.buf[this.at];
-        if (void 0 === FF) throw new RangeError("avro: truncated");
-        return this.at++, FF
+        const VV = this.buf[this.at];
+        if (void 0 === VV) throw new RangeError("avro: truncated");
+        return this.at++, VV
       }
-      take(FF) {
-        const jF = this.at;
-        if (FF > this.buf.length - jF) throw new RangeError("avro: truncated");
-        return this.at = jF + FF, jF
+      take(VV) {
+        const XV = this.at;
+        if (VV > this.buf.length - XV) throw new RangeError("avro: truncated");
+        return this.at = XV + VV, XV
       }
     }
 
-    function WF(FF, jF) {
-      const pF = new vF(jF),
-        oF = (0, HF.hb)(FF, pF);
-      return pF.end(), oF
+    function IV(VV, XV) {
+      const PV = new fV(XV),
+        pV = (0, tV.hb)(VV, PV);
+      return PV.end(), pV
     }
   },
-  43381: (FF, jF, pF) => {
-    pF.d(jF, {
-      $: () => RF,
-      D: () => mF,
-      H: () => oF,
-      J: () => tF,
-      M: () => iF,
-      O: () => XF,
-      P: () => YF,
-      S: () => bF,
-      T: () => CF,
-      U: () => qF,
-      V: () => QF,
-      Z: () => lF,
-      d: () => hF,
-      db: () => sF,
-      e: () => ZF,
-      eb: () => KF,
-      f: () => yF,
-      hb: () => IF,
-      i: () => JF,
-      k: () => OF,
-      m: () => HF,
-      n: () => vF,
-      r: () => DF,
-      v: () => gF,
-      w: () => zF,
-      z: () => WF
+  43923: (VV, XV, PV) => {
+    PV.d(XV, {
+      B: () => kV,
+      F: () => OV,
+      H: () => EV,
+      J: () => CV,
+      N: () => ZV,
+      R: () => cV,
+      U: () => FV,
+      Y: () => LV,
+      ab: () => sV,
+      c: () => UV,
+      d: () => wV,
+      db: () => TV,
+      e: () => nV,
+      f: () => eV,
+      fb: () => gV,
+      g: () => lV,
+      hb: () => rV,
+      i: () => tV,
+      j: () => fV,
+      k: () => YV,
+      m: () => bV,
+      o: () => jV,
+      q: () => IV,
+      r: () => KV,
+      u: () => pV,
+      x: () => SV
     });
-    const HF = 2,
-      oF = 12,
-      vF = 27,
-      WF = 40,
-      tF = 52,
-      KF = 59,
-      zF = 63,
-      CF = 83,
-      qF = 84,
-      gF = 89,
-      iF = 91,
-      lF = 93,
-      sF = 94,
-      ZF = 95,
-      yF = 97,
-      JF = 101,
-      RF = 102,
-      DF = 73,
-      hF = 16,
-      bF = 86,
-      OF = 60,
-      YF = 17,
-      XF = 56,
-      QF = 100,
-      mF = 81;
+    const tV = 2,
+      pV = 12,
+      fV = 27,
+      IV = 40,
+      SV = 52,
+      gV = 59,
+      jV = 63,
+      ZV = 83,
+      cV = 84,
+      bV = 89,
+      kV = 91,
+      LV = 93,
+      TV = 94,
+      wV = 95,
+      nV = 97,
+      eV = 101,
+      sV = 102,
+      YV = 73,
+      UV = 16,
+      CV = 86,
+      lV = 60,
+      EV = 17,
+      OV = 56,
+      FV = 100,
+      KV = 81;
 
-    function IF(FF, jF) {
-      switch (FF) {
-        case HF:
-          return function(FF) {
+    function rV(VV, XV) {
+      switch (VV) {
+        case tV:
+          return function(VV) {
             return {
-              UF: uF(FF),
-              SF: FF.float(),
-              wF: FF.long()
+              qV: AV(VV),
+              NV: VV.float(),
+              RV: VV.long()
             }
-          }(jF);
-        case oF:
-          return function(FF) {
+          }(XV);
+        case pV:
+          return function(VV) {
             return {
-              kj: fF(FF),
-              Pj: fF(FF)
+              xX: zV(VV),
+              HX: zV(VV)
             }
-          }(jF);
-        case vF:
-          return function(FF) {
+          }(XV);
+        case fV:
+          return function(VV) {
             return {
-              fF: FF.bool(),
-              aF: fF(FF)
+              zV: VV.bool(),
+              uV: zV(VV)
             }
-          }(jF);
-        case WF:
-          return jF.str();
-        case tF:
-          return function(FF) {
+          }(XV);
+        case IV:
+          return XV.str();
+        case SV:
+          return function(VV) {
             return {
-              id: FF.long(),
-              gH: Wj(FF)
+              id: VV.long(),
+              bt: IX(VV)
             }
-          }(jF);
-        case KF:
-          return function(FF) {
+          }(XV);
+        case gV:
+          return function(VV) {
             return {
-              Lv: fF(FF),
-              xv: Kj(FF)
+              Kf: zV(VV),
+              rf: gX(VV)
             }
-          }(jF);
-        case zF:
-          return jF.str();
-        case CF:
-        case qF:
-          return jF.long();
-        case gF:
-          return function(FF) {
+          }(XV);
+        case jV:
+          return XV.str();
+        case ZV:
+        case cV:
+          return XV.long();
+        case bV:
+          return function(VV) {
             return {
-              Tp: FF.long(),
-              Lp: FF.bool(),
-              xp: FF.float()
+              WP: VV.long(),
+              dP: VV.bool(),
+              aP: VV.float()
             }
-          }(jF);
-        case iF:
-          return jF.long();
-        case lF:
-          return function(FF) {
+          }(XV);
+        case kV:
+          return XV.long();
+        case LV:
+          return function(VV) {
             return {
-              PF: FF.bool(),
-              NF: qj(FF)
+              HV: VV.bool(),
+              mV: cX(VV)
             }
-          }(jF);
-        case sF:
-          return function(FF) {
+          }(XV);
+        case TV:
+          return function(VV) {
             return {
-              id: FF.str(),
-              position: Cj(FF),
-              ov: gj(FF),
-              style: BF(FF),
-              Wv: FF.bool()
+              id: VV.str(),
+              position: ZX(VV),
+              Hp: bX(VV),
+              style: oV(VV),
+              Vf: VV.bool()
             }
-          }(jF);
-        case ZF:
-          return function(FF) {
+          }(XV);
+        case wV:
+          return function(VV) {
             return {
-              id: fF(FF)
+              id: zV(VV)
             }
-          }(jF);
-        case yF:
-          return function(FF) {
+          }(XV);
+        case nV:
+          return function(VV) {
             return {
-              tv: FF.long(),
-              Kv: FF.str(),
-              zv: oj(FF),
-              Cv: oj(FF),
-              qv: fF(FF),
-              gv: fF(FF),
-              iv: fF(FF),
-              lv: fF(FF),
-              sv: fF(FF),
-              Zv: oj(FF),
-              yv: oj(FF),
-              Jv: fF(FF),
-              Rv: fF(FF),
-              Dv: fF(FF)
+              Xf: VV.long(),
+              Pf: VV.str(),
+              tf: pX(VV),
+              pf: pX(VV),
+              ff: zV(VV),
+              Sf: zV(VV),
+              gf: zV(VV),
+              jf: zV(VV),
+              Zf: zV(VV),
+              bf: pX(VV),
+              kf: pX(VV),
+              Lf: zV(VV),
+              Tf: zV(VV),
+              wf: zV(VV)
             }
-          }(jF);
-        case JF:
-          return jF.str();
-        case RF:
-          return jF.long();
-        case DF:
-          return function(FF) {
+          }(XV);
+        case eV:
+          return XV.str();
+        case sV:
+          return XV.long();
+        case YV:
+          return function(VV) {
             return {
-              pj: FF.long(),
-              Hj: FF.str(),
-              oj: FF.float()
+              PX: VV.long(),
+              tX: VV.str(),
+              pX: VV.float()
             }
-          }(jF);
-        case hF:
-          return function(FF) {
+          }(XV);
+        case UV:
+          return function(VV) {
             return {
-              UH: FF.bool(),
-              eH: fF(FF),
-              GH: FF.str(),
-              SH: lj(FF),
-              wH: lj(FF),
-              cH: FF.bool(),
-              uH: FF.long(),
-              rH: sj(FF)
+              Gt: VV.bool(),
+              Jt: zV(VV),
+              Nt: VV.str(),
+              Rt: LX(VV),
+              Mt: LX(VV),
+              yt: VV.bool(),
+              xt: VV.long(),
+              Ht: TX(VV)
             }
-          }(jF);
-        case bF:
-          return function(FF) {
+          }(XV);
+        case CV:
+          return function(VV) {
             return {
-              hv: fF(FF)
+              nf: zV(VV)
             }
-          }(jF);
-        case OF:
-          return function(FF) {
+          }(XV);
+        case lV:
+          return function(VV) {
             return {
-              CF: FF.str(),
-              qF: FF.str(),
-              gF: Zj(FF),
-              iF: FF.str(),
-              lF: PF(FF),
-              sF: FF.float()
+              ZV: VV.str(),
+              cV: VV.str(),
+              bV: wX(VV),
+              kV: VV.str(),
+              LV: HV(VV),
+              TV: VV.float()
             }
-          }(jF);
-        case YF:
-          return function(FF) {
+          }(XV);
+        case EV:
+          return function(VV) {
             return {
-              CF: FF.str(),
-              qF: FF.str(),
-              gF: Zj(FF)
+              ZV: VV.str(),
+              cV: VV.str(),
+              bV: wX(VV)
             }
-          }(jF);
-        case XF:
-          return function(FF) {
-            return FF.zq(yj)
-          }(jF);
-        case QF:
-          return function(FF) {
+          }(XV);
+        case OV:
+          return function(VV) {
+            return VV.Ic(nX)
+          }(XV);
+        case FV:
+          return function(VV) {
             return {
-              JF: Rj(FF),
-              YF: eF(FF)
+              eV: sX(VV),
+              EV: GV(VV)
             }
-          }(jF);
-        case mF:
-          return function(FF) {
+          }(XV);
+        case KV:
+          return function(VV) {
             return {
-              tj: FF.bool(),
-              Kj: fF(FF),
-              zj: hj(FF),
-              qj: Ej(FF)
+              SX: VV.bool(),
+              gX: zV(VV),
+              jX: UX(VV),
+              cX: DX(VV)
             }
-          }(jF);
+          }(XV);
         default:
-          throw new Error(`no reader for to-client message ${FF}`)
+          throw new Error(`no reader for to-client message ${VV}`)
       }
     }
 
-    function MF(FF) {
+    function WV(VV) {
       return {
-        entityName: FF.str()
+        entityName: VV.str()
       }
     }
 
-    function TF(FF) {
-      const jF = FF.index(4);
-      return 0 === jF ? FF.str() : 1 === jF ? FF.long() : 2 === jF ? FF.bool() : MF(FF)
+    function dV(VV) {
+      const XV = VV.index(4);
+      return 0 === XV ? VV.str() : 1 === XV ? VV.long() : 2 === XV ? VV.bool() : WV(VV)
     }
 
-    function LF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.map(TF)
-      }(FF)
+    function aV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.map(dV)
+      }(VV)
     }
 
-    function xF(FF) {
+    function iV(VV) {
       return {
-        translationKey: FF.str(),
-        params: LF(FF)
+        translationKey: VV.str(),
+        params: aV(VV)
       }
     }
 
-    function fF(FF) {
-      return 0 === FF.index(2) ? null : FF.str()
+    function zV(VV) {
+      return 0 === VV.index(2) ? null : VV.str()
     }
 
-    function aF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function uV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          color: fF(FF),
-          colour: fF(FF),
-          fontSize: fF(FF)
+          color: zV(VV),
+          colour: zV(VV),
+          fontSize: zV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function VF(FF) {
+    function vV(VV) {
       return {
-        icon: FF.str(),
-        style: aF(FF)
+        icon: VV.str(),
+        style: uV(VV)
       }
     }
 
-    function EF(FF) {
-      const jF = FF.index(3);
-      return 0 === jF ? {
-        string: FF.str()
-      } : 1 === jF ? {
-        styledEntityName: MF(FF)
+    function DV(VV) {
+      const XV = VV.index(3);
+      return 0 === XV ? {
+        string: VV.str()
+      } : 1 === XV ? {
+        styledEntityName: WV(VV)
       } : {
-        styledTranslatedText: xF(FF)
+        styledTranslatedText: iV(VV)
       }
     }
 
-    function dF(FF) {
-      const jF = FF.index(3);
-      return 0 === jF ? null : 1 === jF ? FF.str() : FF.long()
+    function BV(VV) {
+      const XV = VV.index(3);
+      return 0 === XV ? null : 1 === XV ? VV.str() : VV.long()
     }
 
-    function nF(FF) {
-      return 0 === FF.index(2) ? null : FF.float()
+    function QV(VV) {
+      return 0 === VV.index(2) ? null : VV.float()
     }
 
-    function BF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function oV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          color: fF(FF),
-          colour: fF(FF),
-          fontWeight: dF(FF),
-          fontStyle: fF(FF),
-          fontSize: fF(FF),
-          opacity: nF(FF)
+          color: zV(VV),
+          colour: zV(VV),
+          fontWeight: BV(VV),
+          fontStyle: zV(VV),
+          fontSize: zV(VV),
+          opacity: QV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function AF(FF) {
+    function hV(VV) {
       return {
-        str: EF(FF),
-        style: BF(FF),
-        clickableUrl: fF(FF)
+        str: DV(VV),
+        style: oV(VV),
+        clickableUrl: zV(VV)
       }
     }
 
-    function UF(FF) {
-      return FF.str()
+    function qV(VV) {
+      return VV.str()
     }
 
-    function eF(FF) {
-      return FF.zq(UF)
+    function GV(VV) {
+      return VV.Ic(qV)
     }
 
-    function GF(FF) {
-      return 0 === FF.index(2) ? null : eF(FF)
+    function JV(VV) {
+      return 0 === VV.index(2) ? null : GV(VV)
     }
 
-    function SF(FF) {
+    function NV(VV) {
       return {
-        type: FF.str(),
-        progress: FF.float(),
-        width: fF(FF),
-        height: fF(FF),
-        colours: GF(FF),
-        backgroundColour: fF(FF)
+        type: VV.str(),
+        progress: VV.float(),
+        width: zV(VV),
+        height: zV(VV),
+        colours: JV(VV),
+        backgroundColour: zV(VV)
       }
     }
 
-    function wF(FF) {
+    function RV(VV) {
       return {
-        type: FF.str(),
-        action: FF.str(),
-        style: BF(FF)
+        type: VV.str(),
+        action: VV.str(),
+        style: oV(VV)
       }
     }
 
-    function cF(FF) {
-      const jF = FF.index(7);
-      return 0 === jF ? {
-        string: FF.str()
-      } : 1 === jF ? {
-        entityName: MF(FF)
-      } : 2 === jF ? {
-        translatedText: xF(FF)
-      } : 3 === jF ? {
-        styledIcon: VF(FF)
-      } : 4 === jF ? {
-        eF: AF(FF)
-      } : 5 === jF ? {
-        styledProgressBar: SF(FF)
+    function MV(VV) {
+      const XV = VV.index(7);
+      return 0 === XV ? {
+        string: VV.str()
+      } : 1 === XV ? {
+        entityName: WV(VV)
+      } : 2 === XV ? {
+        translatedText: iV(VV)
+      } : 3 === XV ? {
+        styledIcon: vV(VV)
+      } : 4 === XV ? {
+        GV: hV(VV)
+      } : 5 === XV ? {
+        styledProgressBar: NV(VV)
       } : {
-        styledKeyBinding: wF(FF)
+        styledKeyBinding: RV(VV)
       }
     }
 
-    function uF(FF) {
-      return FF.zq(cF)
+    function AV(VV) {
+      return VV.Ic(MV)
     }
-    const rF = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const yV = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function kF(FF) {
-      return rF[FF.index(5)]
-    }
-
-    function PF(FF) {
-      return 0 === FF.index(2) ? null : FF.double()
+    function xV(VV) {
+      return yV[VV.index(5)]
     }
 
-    function NF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function HV(VV) {
+      return 0 === VV.index(2) ? null : VV.double()
+    }
+
+    function mV(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          ZH: PF(FF),
-          yH: FF.double(),
-          JH: FF.double(),
-          RH: FF.bool(),
-          description: uF(FF),
-          DH: FF.str(),
-          scale: PF(FF),
-          rotation: PF(FF)
+          wt: HV(VV),
+          nt: VV.double(),
+          et: VV.double(),
+          st: VV.bool(),
+          description: AV(VV),
+          Yt: VV.str(),
+          scale: HV(VV),
+          rotation: HV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function Fj(FF) {
-      return 0 === FF.index(2) ? null : FF.bool()
+    function VX(VV) {
+      return 0 === VV.index(2) ? null : VV.bool()
     }
 
-    function jj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function XX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          bH: FF.double(),
-          icon: FF.str(),
-          label: uF(FF),
-          OH: FF.bool(),
-          scale: PF(FF),
-          rotation: PF(FF),
-          YH: Fj(FF)
+          Ct: VV.double(),
+          icon: VV.str(),
+          label: AV(VV),
+          lt: VV.bool(),
+          scale: HV(VV),
+          rotation: HV(VV),
+          Et: VX(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function pj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function PX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          ZH: PF(FF),
-          QH: FF.double(),
-          mH: FF.double(),
-          IH: FF.double(),
-          gravity: FF.double(),
-          TH: FF.double(),
-          xH: FF.double(),
-          fH: FF.double(),
-          RH: FF.bool(),
-          description: uF(FF),
-          icon: fF(FF)
+          wt: HV(VV),
+          Ft: VV.double(),
+          Kt: VV.double(),
+          rt: VV.double(),
+          gravity: VV.double(),
+          Wt: VV.double(),
+          dt: VV.double(),
+          zt: VV.double(),
+          st: VV.bool(),
+          description: AV(VV),
+          icon: zV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function Hj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function tX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          speed: FF.double(),
-          VH: FF.double(),
-          label: uF(FF),
-          icon: fF(FF),
-          scale: PF(FF),
-          rotation: PF(FF)
+          speed: VV.double(),
+          vt: VV.double(),
+          label: AV(VV),
+          icon: zV(VV),
+          scale: HV(VV),
+          rotation: HV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function oj(FF) {
-      return 0 === FF.index(2) ? null : FF.long()
+    function pX(VV) {
+      return 0 === VV.index(2) ? null : VV.long()
     }
 
-    function vj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function fX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          dH: FF.long(),
-          nH: FF.double(),
-          BH: FF.double(),
-          AH: oj(FF),
-          label: uF(FF),
-          icon: fF(FF)
+          Bt: VV.long(),
+          Qt: VV.double(),
+          ot: VV.double(),
+          ht: pX(VV),
+          label: AV(VV),
+          icon: zV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function Wj(FF) {
+    function IX(VV) {
       return {
-        type: kF(FF),
-        progressBar: NF(FF),
-        timedClick: jj(FF),
-        gravityBar: pj(FF),
-        precisionBar: Hj(FF),
-        rhythmClick: vj(FF)
+        type: xV(VV),
+        progressBar: mV(VV),
+        timedClick: XX(VV),
+        gravityBar: PX(VV),
+        precisionBar: tX(VV),
+        rhythmClick: fX(VV)
       }
     }
-    const tj = ["playerGone", "rateLimited"];
+    const SX = ["playerGone", "rateLimited"];
 
-    function Kj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return tj[FF.index(2)]
-      }(FF)
+    function gX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return SX[VV.index(2)]
+      }(VV)
     }
 
-    function zj(FF) {
-      return FF.float()
+    function jX(VV) {
+      return VV.float()
     }
 
-    function Cj(FF) {
-      return FF.zq(zj)
+    function ZX(VV) {
+      return VV.Ic(jX)
     }
 
-    function qj(FF) {
-      return 0 === FF.index(2) ? null : Cj(FF)
+    function cX(VV) {
+      return 0 === VV.index(2) ? null : ZX(VV)
     }
 
-    function gj(FF) {
-      return 0 === FF.index(2) ? null : uF(FF)
+    function bX(VV) {
+      return 0 === VV.index(2) ? null : AV(VV)
     }
 
-    function ij(FF) {
-      return FF.long()
+    function kX(VV) {
+      return VV.long()
     }
 
-    function lj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.zq(ij)
-      }(FF)
+    function LX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.Ic(kX)
+      }(VV)
     }
 
-    function sj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function TX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          Fp: FF.str(),
-          tp: FF.long()
+          XP: VV.str(),
+          SP: VV.long()
         }
-      }(FF)
+      }(VV)
     }
 
-    function Zj(FF) {
-      const jF = FF.index(3);
-      return 0 === jF ? null : 1 === jF ? FF.str() : xF(FF)
+    function wX(VV) {
+      const XV = VV.index(3);
+      return 0 === XV ? null : 1 === XV ? VV.str() : iV(VV)
     }
 
-    function yj(FF) {
+    function nX(VV) {
       return {
-        av: FF.str(),
-        Vv: FF.str(),
-        Ev: FF.str()
+        df: VV.str(),
+        af: VV.str(),
+        zf: VV.str()
       }
     }
 
-    function Jj(FF) {
+    function eX(VV) {
       return {
-        RF: FF.str(),
-        DF: fF(FF),
-        hF: fF(FF),
-        bF: eF(FF)
+        sV: VV.str(),
+        YV: zV(VV),
+        CV: zV(VV),
+        lV: GV(VV)
       }
     }
 
-    function Rj(FF) {
-      return FF.zq(Jj)
+    function sX(VV) {
+      return VV.Ic(eX)
     }
 
-    function Dj(FF) {
+    function YX(VV) {
       return {
-        Cj: FF.str(),
-        x: FF.long(),
-        y: FF.long(),
-        z: FF.long()
+        ZX: VV.str(),
+        x: VV.long(),
+        y: VV.long(),
+        z: VV.long()
       }
     }
 
-    function hj(FF) {
-      return FF.zq(Dj)
+    function UX(VV) {
+      return VV.Ic(YX)
     }
 
-    function bj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function CX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          Lj: FF.float(),
-          xj: FF.long(),
-          fj: FF.long()
+          aX: VV.float(),
+          iX: VV.long(),
+          zX: VV.long()
         }
-      }(FF)
+      }(VV)
     }
 
-    function Oj(FF) {
+    function lX(VV) {
       return {
-        blockName: FF.str(),
-        Oj: FF.bool(),
-        Yj: FF.bool(),
-        Xj: FF.bool(),
-        Qj: FF.float(),
-        mj: FF.float(),
-        Ij: FF.long(),
-        Mj: bj(FF)
+        blockName: VV.str(),
+        lX: VV.bool(),
+        EX: VV.bool(),
+        OX: VV.bool(),
+        FX: VV.float(),
+        KX: VV.float(),
+        rX: VV.long(),
+        WX: CX(VV)
       }
     }
 
-    function Yj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.zq(Oj)
-      }(FF)
+    function EX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
+        return VV.Ic(lX)
+      }(VV)
     }
 
-    function Xj(FF) {
+    function OX(VV) {
       return {
-        Dj: FF.str(),
-        hj: Yj(FF)
+        YX: VV.str(),
+        UX: EX(VV)
       }
     }
 
-    function Qj(FF) {
+    function FX(VV) {
       return {
-        blockName: FF.str(),
-        frequency: FF.float()
+        blockName: VV.str(),
+        frequency: VV.float()
       }
     }
 
-    function mj(FF) {
-      return FF.zq(Qj)
+    function KX(VV) {
+      return VV.Ic(FX)
     }
 
-    function Ij(FF) {
+    function rX(VV) {
       return {
-        Ej: FF.str(),
-        dj: FF.str(),
-        frequency: FF.float(),
-        nj: mj(FF)
+        DX: VV.str(),
+        BX: VV.str(),
+        frequency: VV.float(),
+        QX: KX(VV)
       }
     }
 
-    function Mj(FF) {
-      return FF.zq(Ij)
+    function WX(VV) {
+      return VV.Ic(rX)
     }
 
-    function Tj(FF) {
+    function dX(VV) {
       return {
-        blockName: FF.str(),
-        radius: FF.long(),
-        ej: FF.long(),
-        lj: FF.long(),
-        sj: FF.long(),
-        Gj: FF.float()
+        blockName: VV.str(),
+        radius: VV.long(),
+        GX: VV.long(),
+        LX: VV.long(),
+        TX: VV.long(),
+        JX: VV.float()
       }
     }
 
-    function Lj(FF) {
-      return FF.zq(Tj)
+    function aX(VV) {
+      return VV.Ic(dX)
     }
 
-    function xj(FF) {
+    function iX(VV) {
       return {
-        lj: FF.long(),
-        sj: FF.long(),
-        Zj: FF.long(),
-        yj: FF.bool(),
-        Jj: Xj(FF),
-        aj: Mj(FF),
-        Aj: Lj(FF)
+        LX: VV.long(),
+        TX: VV.long(),
+        wX: VV.long(),
+        nX: VV.bool(),
+        eX: OX(VV),
+        uX: WX(VV),
+        hX: aX(VV)
       }
     }
 
-    function fj(FF) {
-      return FF.zq(xj)
+    function zX(VV) {
+      return VV.Ic(iX)
     }
 
-    function aj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function uX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          name: FF.str(),
-          uj: fF(FF)
+          name: VV.str(),
+          AX: zV(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function Vj(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function vX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          terrain: aj(FF),
-          rj: Lj(FF)
+          terrain: uX(VV),
+          yX: aX(VV)
         }
-      }(FF)
+      }(VV)
     }
 
-    function Ej(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function DX(VV) {
+      return 0 === VV.index(2) ? null : function(VV) {
         return {
-          layers: fj(FF),
-          Sj: Vj(FF)
+          layers: zX(VV),
+          NX: vX(VV)
         }
-      }(FF)
+      }(VV)
     }
   },
-  43360: (FF, jF, pF) => {
-    pF.d(jF, {
-      $: () => aF,
-      D: () => XF,
-      G: () => OF,
-      K: () => MF,
-      M: () => DF,
-      O: () => hF,
-      P: () => ZF,
-      T: () => QF,
-      X: () => LF,
-      _: () => lF,
-      db: () => JF,
-      e: () => oF,
-      eb: () => yF,
-      h: () => fF,
-      ib: () => RF,
-      l: () => xF,
-      mb: () => bF,
-      p: () => TF,
-      q: () => iF,
-      s: () => sF,
-      t: () => IF,
-      w: () => YF,
-      z: () => mF
+  43906: (VV, XV, PV) => {
+    PV.d(XV, {
+      C: () => uV,
+      D: () => KV,
+      H: () => OV,
+      L: () => lV,
+      N: () => WV,
+      R: () => YV,
+      S: () => UV,
+      T: () => wV,
+      V: () => FV,
+      Y: () => aV,
+      ab: () => LV,
+      e: () => pV,
+      eb: () => vV,
+      f: () => zV,
+      ib: () => eV,
+      j: () => iV,
+      m: () => dV,
+      mb: () => nV,
+      o: () => kV,
+      ob: () => sV,
+      pb: () => CV,
+      s: () => TV,
+      v: () => rV,
+      z: () => EV
     });
-    var HF = pF(3084);
-    const oF = {
+    var tV = PV(3302);
+    const pV = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -1205,6 +1206,7 @@ export const modules = {
       StopSleeping: 78,
       AnalyticsUpdate: 3,
       AchievementRequest: 97,
+      GameCodeMessage: 98,
       UiRequestResp: 15,
       QteResponse: 16,
       ItemBought: 25,
@@ -1213,164 +1215,169 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function vF(FF, jF) {
-      return !ArrayBuffer.isView(FF) || FF instanceof DataView ? Array.isArray(FF) ? FF.map((FF => jF(FF))) : FF : Array.from(FF, (FF => jF(FF)))
+    function fV(VV, XV) {
+      return !ArrayBuffer.isView(VV) || VV instanceof DataView ? Array.isArray(VV) ? VV.map((VV => XV(VV))) : VV : Array.from(VV, (VV => XV(VV)))
     }
 
-    function WF(FF) {
-      if ("string" !== typeof FF) return FF;
-      for (let jF = 0; jF < FF.length; jF++) {
-        const pF = FF.charCodeAt(jF);
-        if (pF >= 55296 && pF <= 57343) return KF.decode(tF.encode(FF))
+    function IV(VV) {
+      if ("string" !== typeof VV) return VV;
+      for (let XV = 0; XV < VV.length; XV++) {
+        const PV = VV.charCodeAt(XV);
+        if (PV >= 55296 && PV <= 57343) return gV.decode(SV.encode(VV))
       }
-      return FF
+      return VV
     }
-    const tF = new TextEncoder,
-      KF = new TextDecoder;
+    const SV = new TextEncoder,
+      gV = new TextDecoder;
 
-    function zF(FF) {
-      return FF
+    function jV(VV) {
+      return VV
     }
-    let CF;
+    let ZV;
 
-    function qF(FF) {
-      return null === FF || "object" !== typeof FF ? FF : [WF(FF.policy), WF(FF.Vz)]
-    }
-
-    function gF(FF) {
-      return null === FF || "object" !== typeof FF ? FF : [vF(FF.SH, zF), vF(FF.st, zF)]
+    function cV(VV) {
+      return null === VV || "object" !== typeof VV ? VV : [IV(VV.policy), IV(VV.gg)]
     }
 
-    function iF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.fW), WF(jF.aW)];
-      var jF
+    function bV(VV) {
+      return null === VV || "object" !== typeof VV ? VV : [fV(VV.Rt, jV), fV(VV.fS, jV)]
     }
 
-    function lF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [jF.id, jF.tC];
-      var jF
+    function kV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.WI), IV(XV.dI)];
+      var XV
     }
 
-    function sF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [jF.tv, WF(jF.Kv), jF.zv, WF(jF.gv), jF.Zv, jF.yv, jF.CC, WF(jF.qC), WF(jF.gC)];
-      var jF
+    function LV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [XV.id, XV.BZ];
+      var XV
     }
 
-    function ZF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [vF(jF.Xt, zF), jF.Qt];
-      var jF
+    function TV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [XV.Xf, IV(XV.Pf), XV.tf, IV(XV.Sf), XV.bf, XV.kf, XV.FZ, IV(XV.KZ), IV(XV.rZ)];
+      var XV
     }
 
-    function yF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [vF(jF.TW, (FF => WF(FF))), WF(jF.LW), jF.xW];
-      var jF
+    function wV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [fV(XV.KS, jV), XV.rS];
+      var XV
     }
 
-    function JF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [vF(jF.VW, zF), WF(jF.EW), WF(jF.dW), jF.nW];
-      var jF
+    function nV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [fV(XV.xI, (VV => IV(VV))), IV(XV.HI), XV.mI];
+      var XV
     }
 
-    function RF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.Vv), WF(jF.Ev)];
-      var jF
+    function eV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [fV(XV.aI, jV), IV(XV.iI), IV(XV.zI), XV.uI];
+      var XV
     }
 
-    function DF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.dC)];
-      var jF
+    function sV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.af), IV(XV.zf)];
+      var XV
     }
 
-    function hF(FF) {
-      return WF(FF)
+    function YV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.og)];
+      var XV
     }
 
-    function bF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.TC), WF(jF.xC), WF(jF.policy), WF(jF.Vz), vF(jF.fC, (FF => WF(FF)))];
-      var jF
+    function UV(VV) {
+      return IV(VV)
     }
 
-    function OF(FF) {
-      return qF(FF)
+    function CV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.uZ), IV(XV.vZ), IV(XV.policy), IV(XV.gg), fV(XV.DZ, (VV => IV(VV)))];
+      var XV
     }
 
-    function YF(FF) {
-      return qF(FF)
+    function lV(VV) {
+      return cV(VV)
     }
 
-    function XF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.uC)];
-      var jF
+    function EV(VV) {
+      return cV(VV)
     }
 
-    function QF(FF) {
-      return FF
+    function OV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.hZ)];
+      var XV
     }
 
-    function mF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.nC), WF(jF.BC)];
-      var jF
+    function FV(VV) {
+      return VV
     }
 
-    function IF(FF) {
-      return WF(FF)
+    function KV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.QZ), IV(XV.oZ)];
+      var XV
     }
 
-    function MF(FF) {
-      return gF(FF)
+    function rV(VV) {
+      return IV(VV)
     }
 
-    function TF(FF) {
-      return gF(FF)
+    function WV(VV) {
+      return bV(VV)
     }
 
-    function LF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [WF(jF.iW)];
-      var jF
+    function dV(VV) {
+      return bV(VV)
     }
 
-    function xF(FF) {
-      return (CF ??= (0, HF.f)().map((FF => FF.name)), CF).map((jF => {
-        return "string" === typeof(pF = FF[jF]) ? WF(pF) : vF(pF, zF);
-        var pF
+    function aV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.aZ)];
+      var XV
+    }
+
+    function iV(VV) {
+      return (ZV ??= (0, tV.f)().map((VV => VV.name)), ZV).map((XV => {
+        return "string" === typeof(PV = VV[XV]) ? IV(PV) : fV(PV, jV);
+        var PV
       }))
     }
 
-    function fF(FF) {
-      return WF(FF)
+    function zV(VV) {
+      return IV(VV)
     }
 
-    function aF(FF) {
-      return null === (jF = FF) || "object" !== typeof jF ? jF : [jF.Mt, jF.Tt, jF.Lt];
-      var jF
+    function uV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [IV(XV.QI), IV(XV.oI)];
+      var XV
+    }
+
+    function vV(VV) {
+      return null === (XV = VV) || "object" !== typeof XV ? XV : [XV.nI, XV.eI, XV.sI];
+      var XV
     }
   },
-  10911: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      h: () => vF
+  11134: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      d: () => fV
     });
-    var HF = pF(10849);
-    const oF = "Air",
-      vF = Object.freeze(new HF.c(oF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tV = PV(11101);
+    const pV = "Air",
+      fV = Object.freeze(new tV.h(pV, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  41651: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF,
-      g: () => tF
+  42199: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      e: () => SV
     });
-    var HF = pF(362),
-      oF = pF(5619);
-    const vF = new Set(oF.m),
-      WF = new Map;
+    var tV = PV(411),
+      pV = PV(5768);
+    const fV = new Set(pV.o),
+      IV = new Map;
 
-    function tF(FF, jF) {
-      let pF = WF.get(jF);
-      void 0 === pF && (pF = new Map, WF.set(jF, pF));
-      let oF = pF.get(FF);
-      return void 0 === oF && (oF = `${FF}${(0,HF.x)(jF)}`, pF.set(FF, oF)), oF
+    function SV(VV, XV) {
+      let PV = IV.get(XV);
+      void 0 === PV && (PV = new Map, IV.set(XV, PV));
+      let pV = PV.get(VV);
+      return void 0 === pV && (pV = `${VV}${(0,tV.B)(XV)}`, PV.set(VV, pV)), pV
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

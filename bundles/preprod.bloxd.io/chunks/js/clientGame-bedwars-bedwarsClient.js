@@ -1,741 +1,634 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  38984: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => ZF,
-      h: () => yF,
-      j: () => gF,
-      k: () => qF
+  39510: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => wV,
+      g: () => nV,
+      i: () => bV,
+      m: () => cV
     });
-    var HF = pF(36028),
-      oF = pF(3581),
-      vF = pF(3590),
-      WF = pF(10248),
-      tF = pF(1659),
-      KF = pF(51),
-      zF = pF(68),
-      CF = pF(1429);
+    var tV = PV(36429),
+      pV = PV(3750),
+      fV = PV(3759),
+      IV = PV(10445),
+      SV = PV(1728),
+      gV = PV(70),
+      jV = PV(87),
+      ZV = PV(1452);
 
-    function qF() {
-      var FF;
-      return (0, tF.j)(oF.g, (0, oF.B)()), (0, CF.jsx)(CF.Fragment, {
-        children: null === (FF = (0, oF.B)()) || void 0 === FF ? void 0 : FF.content
+    function cV() {
+      var VV;
+      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
+        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
       })
     }
 
-    function gF(FF) {
-      var jF;
+    function bV(VV) {
+      var XV;
       let {
-        show: pF
-      } = FF;
-      (0, tF.j)(oF.g, (0, oF.B)());
-      const zF = null === (jF = (0, oF.B)()) || void 0 === jF ? void 0 : jF.menu;
-      return (0, KF.useEffect)((() => {
-        var FF;
-        pF || (null === zF || void 0 === zF || null === (FF = zF.onClose) || void 0 === FF || FF.call(zF), (0, vF.o)())
-      }), [pF, zF]), (0, KF.useEffect)((() => pF ? (0, WF.g)(vF.u, vF.f) : void 0), [pF]), (0, CF.jsx)(HF.b, {
-        showing: pF,
+        show: PV
+      } = VV;
+      (0, SV.j)(pV.f, (0, pV.C)());
+      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
+      return (0, gV.useEffect)((() => {
+        var VV;
+        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
+      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
+        showing: PV,
         globallyUniqueKey: "clientGameMenu",
-        children: null === zF || void 0 === zF ? void 0 : zF.content
+        children: null === jV || void 0 === jV ? void 0 : jV.content
       })
     }
-    const iF = new Map,
-      lF = new Set;
+    const kV = new Map,
+      LV = new Set;
 
-    function sF(FF, jF) {
-      jF ? iF.set(FF, jF) : iF.delete(FF);
-      for (const pF of lF) pF()
+    function TV(VV, XV) {
+      XV ? kV.set(VV, XV) : kV.delete(VV);
+      for (const PV of LV) PV()
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        placement: jF = "bottom"
-      } = FF;
-      const pF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => {
-        const FF = pF.current;
-        return sF(jF, FF), () => {
-          iF.get(jF) === FF && sF(jF, null)
+        placement: XV = "bottom"
+      } = VV;
+      const PV = (0, gV.useRef)(null);
+      return (0, gV.useLayoutEffect)((() => {
+        const VV = PV.current;
+        return TV(XV, VV), () => {
+          kV.get(XV) === VV && TV(XV, null)
         }
-      }), [jF]), (0, CF.jsx)("div", {
-        ref: pF,
-        id: `clientGameHud-${jF}`,
+      }), [XV]), (0, ZV.jsx)("div", {
+        ref: PV,
+        id: `clientGameHud-${XV}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function yF(FF) {
+    function nV(VV) {
       let {
-        children: jF,
-        placement: pF = "bottom"
-      } = FF;
-      const [HF, oF] = (0, KF.useState)((() => {
-        var FF;
-        return null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null
+        children: XV,
+        placement: PV = "bottom"
+      } = VV;
+      const [tV, pV] = (0, gV.useState)((() => {
+        var VV;
+        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
       }));
-      return (0, KF.useEffect)((() => {
-        const FF = () => {
-          var FF;
-          oF(null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null)
+      return (0, gV.useEffect)((() => {
+        const VV = () => {
+          var VV;
+          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
         };
-        return lF.add(FF), FF(), () => {
-          lF.delete(FF)
+        return LV.add(VV), VV(), () => {
+          LV.delete(VV)
         }
-      }), [pF]), HF ? (0, zF.createPortal)(jF, HF) : null
+      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
     }
   },
-  38989: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => OF,
-      g: () => yF,
-      j: () => hF
+  39519: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => lV,
+      c: () => nV,
+      d: () => UV
     });
-    const HF = !0;
-    var oF = pF(271),
-      vF = pF(1535),
-      WF = (pF(2247), pF(2223), pF(4562)),
-      tF = pF(1659),
-      KF = pF(3139),
-      zF = pF(3549);
-    const CF = "postMatchShownChanged";
-    let qF, gF = !1,
-      iF = 0,
-      lF = 0;
-    const sF = 3e4;
+    const tV = !0;
+    var pV = PV(306),
+      fV = PV(1574),
+      IV = (PV(2323), PV(2298), PV(1516)),
+      SV = PV(1728),
+      gV = PV(3354),
+      jV = PV(3727);
+    const ZV = "postMatchShownChanged";
+    let cV, bV = !1,
+      kV = 0,
+      LV = 0;
+    const TV = 3e4;
 
-    function ZF(FF) {
-      const jF = ++iF;
-      return (0, WF.c)("post_match_screen_v1", {
-        maxAgeMs: FF
-      }).catch((FF => (console.warn("Couldn't read the post-match screen's live flag", FF), null))).then((FF => {
-        if (null !== FF && jF > lF) {
-          lF = jF;
-          const pF = qF !== FF;
-          qF = FF, pF && vF.d.Hq(CF, !FF, !0)
+    function wV(VV) {
+      const XV = ++kV;
+      return (0, IV.g)("post_match_screen_v1", {
+        maxAgeMs: VV
+      }).catch((VV => (console.warn("Couldn't read the post-match screen's live flag", VV), null))).then((VV => {
+        if (null !== VV && XV > LV) {
+          LV = XV;
+          const PV = cV !== VV;
+          cV = VV, PV && fV.d.mZ(ZV, !VV, !0)
         }
       }))
     }
 
-    function yF() {
-      HF && ZF(null === JF ? sF : 0)
+    function nV() {
+      tV && wV(null === eV ? TV : 0)
     }
-    let JF = null;
+    let eV = null;
 
-    function RF(FF) {
-      var jF;
-      return (null === (jF = JF) || void 0 === jF ? void 0 : jF.matchKey) !== FF && (JF = {
-        matchKey: FF,
-        off: qF,
+    function sV(VV) {
+      var XV;
+      return (null === (XV = eV) || void 0 === XV ? void 0 : XV.matchKey) !== VV && (eV = {
+        matchKey: VV,
+        off: cV,
         noted: !1
-      }), JF
+      }), eV
     }
 
-    function DF(FF) {
-      if (gF) return !0;
-      if (!HF || "results" !== oF.d.post_match_screen_v1) return !1;
-      const jF = null === FF ? qF : RF(FF).off;
-      return void 0 === jF ? void 0 : !jF
+    function YV(VV) {
+      if (bV) return !0;
+      if (!tV || "results" !== pV.d.post_match_screen_v1) return !1;
+      const XV = null === VV ? cV : sV(VV).off;
+      return void 0 === XV ? void 0 : !XV
     }
 
-    function hF() {
-      var FF, jF;
-      const pF = null !== (FF = null === (jF = (0, zF.h)("postMatchReport")) || void 0 === jF ? void 0 : jF.matchKey) && void 0 !== FF ? FF : null,
-        HF = (0, KF.e)();
-      return (0, tF.h)(CF, HF), DF(pF)
+    function UV() {
+      var VV, XV;
+      const PV = null !== (VV = null === (XV = (0, jV.k)("postMatchReport")) || void 0 === XV ? void 0 : XV.matchKey) && void 0 !== VV ? VV : null,
+        tV = (0, gV.c)();
+      return (0, SV.f)(ZV, tV), YV(PV)
     }
 
-    function bF(FF) {
-      FF.off || (0, oF.s)("post_match_screen_v1")
+    function CV(VV) {
+      VV.off || (0, pV.l)("post_match_screen_v1")
     }
 
-    function OF(FF) {
-      if (!HF) return;
-      const jF = RF(FF);
-      jF.noted || (jF.noted = !0, void 0 === jF.off ? ZF(sF).then((() => {
-        var pF;
-        JF === jF && (jF.off = null !== (pF = qF) && void 0 !== pF && pF, bF(jF), vF.d.Hq(CF, !0 === DF(FF), !0))
-      })).catch((FF => {
-        console.warn("Couldn't apply the post-match screen's live flag", FF)
-      })) : bF(jF))
+    function lV(VV) {
+      if (!tV) return;
+      const XV = sV(VV);
+      XV.noted || (XV.noted = !0, void 0 === XV.off ? wV(TV).then((() => {
+        var PV;
+        eV === XV && (XV.off = null !== (PV = cV) && void 0 !== PV && PV, CV(XV), fV.d.mZ(ZV, !0 === YV(VV), !0))
+      })).catch((VV => {
+        console.warn("Couldn't apply the post-match screen's live flag", VV)
+      })) : CV(XV))
     }
   },
-  6171: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => gF
+  6345: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => bV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(1550),
-      WF = pF(1545),
-      tF = pF(5129),
-      KF = pF(121),
-      zF = pF(5176),
-      CF = pF(5159),
-      qF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(1596),
+      IV = PV(1593),
+      SV = PV(5337),
+      gV = PV(146),
+      jV = PV(4300),
+      ZV = PV(5357),
+      cV = PV(1452);
 
-    function gF(FF) {
+    function bV(VV) {
       let {
-        game: jF
-      } = FF;
-      const pF = (0, KF.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        HF = (0, zF.f)(jF, pF),
-        gF = (0, tF.e)(HF),
-        iF = void 0 !== gF.blurhash;
-      return (0, qF.jsxs)("div", {
+        game: XV
+      } = VV;
+      const PV = (0, gV.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        tV = (0, jV.f)(XV, PV),
+        bV = (0, SV.d)(tV),
+        kV = void 0 !== bV.blurhash;
+      return (0, cV.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [gF.isLoading && !iF && (0, qF.jsx)(WF.b, {
+        children: [bV.isLoading && !kV && (0, cV.jsx)(IV.d, {
           loaderType: "Secondary"
-        }), !gF.failed && (null !== gF.src || iF) && (0, qF.jsx)("div", {
-          className: oF()("SchematicImage", CF.g, {
-            SchematicImageFadeIn: gF.fadeIn && !iF
+        }), !bV.failed && (null !== bV.src || kV) && (0, cV.jsx)("div", {
+          className: pV()("SchematicImage", ZV.j, {
+            SchematicImageFadeIn: bV.fadeIn && !kV
           }),
-          style: (0, CF.e)(gF),
-          children: (0, qF.jsx)(CF.d, {
-            image: gF
+          style: (0, ZV.f)(bV),
+          children: (0, cV.jsx)(ZV.e, {
+            image: bV
           })
-        }), gF.failed && (0, qF.jsx)("div", {
+        }), bV.failed && (0, cV.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, qF.jsx)(vF.e, {
+          children: (0, cV.jsx)(fV.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6179: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF
+  6351: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => SV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        columns: jF,
-        rows: pF,
-        getRowKey: oF,
-        renderRow: tF,
-        className: KF
-      } = FF;
-      return (0, WF.jsxs)("table", {
-        className: vF()("Table", KF),
-        children: [(0, WF.jsx)("thead", {
-          children: (0, WF.jsx)("tr", {
-            children: jF.map((FF => (0, WF.jsx)("th", {
-              children: FF.header
-            }, FF.key)))
+        columns: XV,
+        rows: PV,
+        getRowKey: pV,
+        renderRow: SV,
+        className: gV
+      } = VV;
+      return (0, IV.jsxs)("table", {
+        className: fV()("Table", gV),
+        children: [(0, IV.jsx)("thead", {
+          children: (0, IV.jsx)("tr", {
+            children: XV.map((VV => (0, IV.jsx)("th", {
+              children: VV.header
+            }, VV.key)))
           })
-        }), (0, WF.jsx)("tbody", {
-          children: pF.map(((FF, jF) => (0, WF.jsx)(HF.Fragment, {
-            children: tF(FF, jF)
-          }, oF(FF))))
+        }), (0, IV.jsx)("tbody", {
+          children: PV.map(((VV, XV) => (0, IV.jsx)(tV.Fragment, {
+            children: SV(VV, XV)
+          }, pV(VV))))
         })]
       })
     }
   },
-  39019: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      e: () => oF,
-      h: () => vF
+  39603: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV
     });
-    var HF = pF(51);
+    var tV = PV(2337),
+      pV = PV(1728);
 
-    function oF(FF) {
-      return tF(FF, KF)
+    function fV(VV) {
+      (0, tV.c)("shotDamageToShow", VV), (0, pV.f)("yourAttackHit", VV), (0, pV.f)("localGunHitmarker", VV), (0, pV.f)("damagedByOtherPlayer", VV)
+    }
+  },
+  39555: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      e: () => pV,
+      g: () => fV
+    });
+    var tV = PV(70);
+
+    function pV(VV) {
+      return SV(VV, gV)
     }
 
-    function vF(FF) {
-      return tF(FF, zF)
+    function fV(VV) {
+      return SV(VV, jV)
     }
 
-    function WF(FF) {
-      return `${Math.floor(FF/60)}:${String(FF%60).padStart(2,"0")}`
+    function IV(VV) {
+      return `${Math.floor(VV/60)}:${String(VV%60).padStart(2,"0")}`
     }
 
-    function tF(FF, jF) {
-      const [, pF] = (0, HF.useState)(null);
-      return (0, HF.useEffect)((() => {
-        if (0 === FF) return;
-        const HF = window.setInterval((() => {
-          const HF = jF(FF);
-          pF((jF => (null === jF || void 0 === jF ? void 0 : jF.endsAt) === FF && jF.value === HF ? jF : {
-            endsAt: FF,
-            value: HF
+    function SV(VV, XV) {
+      const [, PV] = (0, tV.useState)(null);
+      return (0, tV.useEffect)((() => {
+        if (0 === VV) return;
+        const tV = window.setInterval((() => {
+          const tV = XV(VV);
+          PV((XV => (null === XV || void 0 === XV ? void 0 : XV.endsAt) === VV && XV.value === tV ? XV : {
+            endsAt: VV,
+            value: tV
           }))
         }), 250);
         return () => {
-          window.clearInterval(HF)
+          window.clearInterval(tV)
         }
-      }), [FF, jF]), jF(FF)
+      }), [VV, XV]), XV(VV)
     }
 
-    function KF(FF) {
-      return (FF - performance.now()) / 1e3
+    function gV(VV) {
+      return (VV - performance.now()) / 1e3
     }
 
-    function zF(FF) {
-      return Math.max(0, Math.ceil(KF(FF)))
+    function jV(VV) {
+      return Math.max(0, Math.ceil(gV(VV)))
     }
   },
-  38996: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => KF
+  39528: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => gV
     });
-    var HF = pF(1537),
-      oF = pF(20),
-      vF = pF(2259),
-      WF = pF(1508),
-      tF = pF(1730);
+    var tV = PV(1579),
+      pV = PV(24),
+      fV = PV(2337),
+      IV = PV(1551),
+      SV = PV(1799);
 
-    function KF() {
-      const FF = (0, tF.useNavigatePreserveSearch)(),
+    function gV() {
+      const VV = (0, SV.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: jF
-        } = (0, vF.h)("connectedGame");
+          gameNameWithVariation: XV
+        } = (0, fV.h)("connectedGame");
       return () => {
-        (0, WF.$)((() => {
-          (0, oF.n)("inGameReplay"), FF((0, HF.c)(jF))
+        (0, IV.cb)((() => {
+          (0, pV.j)("inGameReplay"), VV((0, tV.b)(XV))
         }), "video_start")
       }
     }
   },
-  10248: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF,
-      g: () => oF
+  10445: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV,
+      d: () => pV
     });
-    let HF = null;
-    const oF = function(FF) {
-        const jF = {
-          cycle: FF,
+    let tV = null;
+    const pV = function(VV) {
+        const XV = {
+          cycle: VV,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return HF = jF, () => {
-          HF === jF && (HF = null)
+        return tV = XV, () => {
+          tV === XV && (tV = null)
         }
       },
-      vF = () => {
-        var FF;
-        return null !== (FF = HF) && void 0 !== FF && FF.canCycle() ? HF.cycle : null
+      fV = () => {
+        var VV;
+        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
       }
   },
-  40921: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF
+  42261: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => pV
     });
-    const HF = 4,
-      oF = 12e3,
-      vF = 1e3;
-    class WF {
-      constructor() {
-        let {
-          limit: FF = HF,
-          windowMs: jF = oF,
-          spacingMs: pF = vF,
-          now: WF = Date.now
-        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = FF, this.windowMs = jF, this.spacingMs = pF, this.now = WF
+    const tV = 1e3;
+
+    function pV(VV, XV) {
+      const PV = performance.now() + VV;
+      return 0 !== XV && Math.abs(PV - XV) < tV ? XV : PV
+    }
+  },
+  39435: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => ZV,
+      g: () => fV,
+      k: () => bV,
+      l: () => SV,
+      m: () => gV,
+      q: () => kV,
+      u: () => jV
+    });
+    var tV = PV(32),
+      pV = PV(1559);
+    const fV = "clientGameKillfeedChanged";
+    let IV = null;
+
+    function SV() {
+      return (0, pV.f)() ? null : IV
+    }
+
+    function gV() {
+      tV.j.mZ(fV)
+    }
+
+    function jV(VV) {
+      return IV = VV, gV(), () => {
+        IV === VV && (IV = null, gV())
       }
-      isPacing() {
-        return !this.canSendPriority() || this.isPriorityWaiting()
-      }
-      canSendPriority() {
-        return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
-      }
-      tryStart() {
-        for (const FF of this.priority) FF.flush();
-        return !this.isPacing() && (this.start(), !0)
-      }
-      start() {
-        this.prune();
-        const FF = this.now();
-        this.sent.push(FF), this.lastSentAt = FF, this.schedule(), this.notify()
-      }
-      addPriority(FF) {
-        return this.priority.add(FF), () => {
-          this.priority.delete(FF)
-        }
-      }
-      subscribe(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
-        }
-      }
-      dispose() {
-        this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
-      }
-      isPriorityWaiting() {
-        for (const FF of this.priority)
-          if (FF.waiting()) return !0;
-        return !1
-      }
-      prune() {
-        const FF = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= FF;) this.sent.shift()
-      }
-      schedule() {
-        this.clearTimer();
-        const FF = this.now(),
-          jF = this.lastSentAt + this.spacingMs,
-          pF = Math.min(jF > FF ? jF : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        pF !== 1 / 0 && (this.timer = setTimeout((() => {
-          this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, pF - FF)))
-      }
-      notify() {
-        for (const FF of this.listeners) FF()
-      }
-      clearTimer() {
-        null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+    }
+    const ZV = "clientGameHeldItemLabelChanged";
+    let cV = null;
+
+    function bV() {
+      return (0, pV.f)() ? null : cV
+    }
+
+    function kV(VV) {
+      return cV = VV, tV.j.mZ(ZV), () => {
+        cV === VV && (cV = null, tV.j.mZ(ZV))
       }
     }
   },
-  41695: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => oF
+  42255: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      g: () => IV
     });
-    const HF = 1e3;
-
-    function oF(FF, jF) {
-      const pF = performance.now() + FF;
-      return 0 !== jF && Math.abs(pF - jF) < HF ? jF : pF
-    }
-  },
-  38909: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => CF,
-      g: () => vF,
-      j: () => gF,
-      n: () => tF,
-      p: () => KF,
-      q: () => iF,
-      s: () => zF
-    });
-    var HF = pF(23),
-      oF = pF(1518);
-    const vF = "clientGameKillfeedChanged";
-    let WF = null;
-
-    function tF() {
-      return (0, oF.d)() ? null : WF
-    }
-
-    function KF() {
-      HF.l.Hq(vF)
-    }
-
-    function zF(FF) {
-      return WF = FF, KF(), () => {
-        WF === FF && (WF = null, KF())
+    var tV = PV(32),
+      pV = PV(1675);
+    class fV {
+      constructor(VV, XV) {
+        this.sliceEvent = VV, this.slices = XV, this.seq = 0
       }
-    }
-    const CF = "clientGameHeldItemLabelChanged";
-    let qF = null;
-
-    function gF() {
-      return (0, oF.d)() ? null : qF
-    }
-
-    function iF(FF) {
-      return qF = FF, HF.l.Hq(CF), () => {
-        qF === FF && (qF = null, HF.l.Hq(CF))
+      get(VV) {
+        return this.slices[VV]
       }
-    }
-  },
-  41691: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => vF,
-      i: () => WF
-    });
-    var HF = pF(23),
-      oF = pF(1607);
-    class vF {
-      constructor(FF, jF) {
-        this.sliceEvent = FF, this.slices = jF, this.seq = 0
+      set(VV, XV) {
+        this.slices[VV] = XV, tV.j.mZ(this.sliceEvent(VV), XV, !0)
       }
-      get(FF) {
-        return this.slices[FF]
-      }
-      set(FF, jF) {
-        this.slices[FF] = jF, HF.l.Hq(this.sliceEvent(FF), jF, !0)
-      }
-      entry(FF) {
+      entry(VV) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: FF
+          wire: VV
         }
       }
     }
 
-    function WF(FF, jF) {
-      return (0, oF.b)(FF.sliceEvent(jF), (() => FF.get(jF)))
+    function IV(VV, XV) {
+      return (0, pV.e)(VV.sliceEvent(XV), (() => VV.get(XV)))
     }
   },
-  41673: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => wj
+  42226: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => BX
     });
-    var HF = pF(51);
-    const oF = "bedwarsLobby";
-    var vF = pF(3581),
-      WF = pF(40351),
-      tF = pF(41681),
-      KF = pF(1233),
-      zF = pF.n(KF),
-      CF = pF(2259),
-      qF = pF(1550),
-      gF = pF(2200),
-      iF = pF(1314),
-      lF = pF(41686),
-      sF = pF(41688),
-      ZF = pF(2211),
-      yF = pF(39019),
-      JF = pF(41691),
-      RF = pF(362);
-    const DF = "bedwarsHud:",
-      hF = ["Coal", "Iron Bar", "Moonstone", "Diamond"];
+    var tV = PV(70);
+    const pV = "bedwarsLobby";
+    var fV = PV(3750),
+      IV = PV(40929),
+      SV = PV(42234),
+      gV = PV(1250),
+      jV = PV.n(gV),
+      ZV = PV(2337),
+      cV = PV(1596),
+      bV = PV(2271),
+      kV = PV(1338),
+      LV = PV(42243),
+      TV = PV(42250),
+      wV = PV(2288),
+      nV = PV(39555),
+      eV = PV(42255),
+      sV = PV(36484),
+      YV = PV(1452);
+    const UV = "bedwarsOverlays:";
 
-    function bF(FF) {
-      if ("" !== FF) return {
-        "--team": (0, RF.$)(FF),
-        "--teamText": (0, RF.db)(FF)
-      }
-    }
-
-    function OF(FF) {
-      return `${(0,RF.X)(FF)} Bed`
-    }
-
-    function YF(FF, jF) {
-      return FF(`${DF}team_${jF}`)
-    }
-
-    function XF(FF, jF) {
-      return [...FF.filter((FF => {
-        let [pF] = FF;
-        return pF === jF
-      })), ...FF.filter((FF => {
-        let [pF] = FF;
-        return pF !== jF
-      }))]
-    }
-
-    function QF(FF, jF) {
-      return FF(`${DF}phase_${jF}`)
-    }
-
-    function mF(FF) {
-      switch (FF) {
-        case "moonstone2":
-        case "moonstone3":
-          return "Moonstone";
-        case "diamond2":
-        case "diamond3":
-          return "Diamond";
-        case "bedsGone":
-          return "Red Bed";
-        case "unfortifyBeds":
-          return null
-      }
-    }
-    const IF = new Set(["armour", "damage", "generator"]);
-    var MF = pF(1429);
-    const TF = "bedwarsOverlays:";
-
-    function LF(FF, jF) {
-      const [, pF, HF, oF, vF] = jF;
-      return "spectated" === pF ? "" === oF ? FF(`${TF}matchOver`) : FF(`${TF}teamWins`, {
-        team: YF(FF, oF)
-      }) : "win" === pF ? FF(`${TF}victory`) : 0 === HF || vF.length <= 2 ? FF(`${TF}defeat`) : FF(`${TF}placeTitle`, {
-        place: String(HF)
+    function CV(VV, XV) {
+      const [, PV, tV, pV, fV] = XV;
+      return "spectated" === PV ? "" === pV ? VV(`${UV}matchOver`) : VV(`${UV}teamWins`, {
+        team: (0, sV.n)(VV, pV)
+      }) : "win" === PV ? VV(`${UV}victory`) : 0 === tV || fV.length <= 2 ? VV(`${UV}defeat`) : VV(`${UV}placeTitle`, {
+        place: String(tV)
       })
     }
 
-    function xF(FF) {
-      var jF;
-      const pF = null === (jF = (0, JF.i)(FF, "hud").wire) || void 0 === jF ? void 0 : jF[0],
+    function lV(VV) {
+      var XV;
+      const PV = null === (XV = (0, eV.g)(VV, "hud").wire) || void 0 === XV ? void 0 : XV[0],
         {
-          wire: HF,
-          lobbyAt: oF
-        } = (0, JF.i)(FF, "roundEnd"),
-        vF = (0, yF.h)(oF) > 0;
-      return "ended" === pF && "roundEnd" === HF[0] && "spectated" !== HF[1] && vF ? HF : null
+          wire: tV,
+          lobbyAt: pV
+        } = (0, eV.g)(VV, "roundEnd"),
+        fV = (0, nV.g)(pV) > 0;
+      return "ended" === PV && "roundEnd" === tV[0] && "spectated" !== tV[1] && fV ? tV : null
     }
 
-    function fF(FF) {
+    function EV(VV) {
       let {
-        result: jF
-      } = FF;
+        result: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, iF.C)(), HF = jF[3];
-      return (0, MF.jsxs)("div", {
-        className: zF()("BedwarsResultHeading", {
-          Won: "win" === jF[1]
+        t: PV
+      } = (0, kV.F)(), tV = XV[3];
+      return (0, YV.jsxs)("div", {
+        className: jV()("BedwarsResultHeading", {
+          Won: "win" === XV[1]
         }),
-        children: [(0, MF.jsx)("div", {
+        children: [(0, YV.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: LF(pF, jF)
-        }), "" !== HF && (0, MF.jsx)("div", {
+          children: CV(PV, XV)
+        }), "" !== tV && (0, YV.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: bF(HF),
-          children: pF(`${TF}teamWins`, {
-            team: YF(pF, HF)
+          style: (0, sV.o)(tV),
+          children: PV(`${UV}teamWins`, {
+            team: (0, sV.n)(PV, tV)
           })
         })]
       })
     }
 
-    function aF(FF) {
+    function OV(VV) {
       let {
-        team: jF,
-        gone: pF = !1
-      } = FF;
-      return (0, MF.jsx)("span", {
-        className: zF()("BedwarsBedIcon", {
-          Gone: pF
+        team: XV,
+        gone: PV = !1
+      } = VV;
+      return (0, YV.jsx)("span", {
+        className: jV()("BedwarsBedIcon", {
+          Gone: PV
         }),
-        children: (0, MF.jsx)(ZF.c, {
-          itemName: OF(jF),
+        children: (0, YV.jsx)(wV.e, {
+          itemName: (0, sV.i)(XV),
           amount: 0
         })
       })
     }
 
-    function VF(FF) {
-      var jF;
+    function FV(VV) {
+      var XV;
       let {
-        store: pF,
-        variation: HF
-      } = FF;
+        store: PV,
+        variation: tV
+      } = VV;
       const {
-        t: oF
-      } = (0, iF.C)(), vF = (0, JF.i)(pF, "leaderboard"), [, WF = "", tF = "", KF = "", , zF = []] = null !== (jF = (0, JF.i)(pF, "hud").wire) && void 0 !== jF ? jF : [], CF = XF(zF.filter((FF => FF[3] > 0)), KF);
-      return (0, MF.jsx)(lF.j, {
+        t: pV
+      } = (0, kV.F)(), fV = (0, eV.g)(PV, "leaderboard"), [, IV = "", SV = "", gV = "", , jV = []] = null !== (XV = (0, eV.g)(PV, "hud").wire) && void 0 !== XV ? XV : [], ZV = jV.filter((VV => VV[3] > 0)), cV = (0, sV.D)(ZV, gV);
+      return (0, YV.jsx)(LV.i, {
         titleId: "bedwarsBoardTitle",
-        title: oF(`${TF}mode_${null!==HF&&void 0!==HF?HF:"4v4v4v4"}`),
-        className: `BedwarsBoard BedwarsBoardCols${dF(CF.length)}`,
-        meta: (0, MF.jsxs)(MF.Fragment, {
-          children: [WF && (0, MF.jsx)("span", {
-            children: WF
-          }), tF && (0, MF.jsx)("span", {
+        title: pV(`${UV}mode_${null!==tV&&void 0!==tV?tV:"4v4v4v4"}`),
+        className: `BedwarsBoard BedwarsBoardCols${rV(cV.length)}`,
+        meta: (0, YV.jsxs)(YV.Fragment, {
+          children: [IV && (0, YV.jsx)("span", {
+            children: IV
+          }), SV && (0, YV.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: tF
+            children: SV
           })]
         }),
-        children: CF.map((FF => (0, MF.jsx)(EF, {
-          team: FF,
-          mine: FF[0] === KF,
-          rows: vF.filter((jF => jF[2] === FF[0]))
-        }, FF[0])))
+        children: cV.map((VV => (0, YV.jsx)(KV, {
+          team: VV,
+          mine: VV[0] === gV,
+          rows: fV.filter((XV => XV[2] === VV[0]))
+        }, VV[0])))
       })
     }
 
-    function EF(FF) {
+    function KV(VV) {
       let {
-        team: [jF, pF, HF, , oF],
-        mine: vF,
-        rows: WF
-      } = FF;
+        team: [XV, PV, tV, , pV],
+        mine: fV,
+        rows: IV
+      } = VV;
       const {
-        t: tF
-      } = (0, iF.C)(), KF = (0, sF.l)(), gF = (0, sF.i)(), ZF = (0, CF.h)("lobbyLeaderboardRows"), yF = [{
+        t: SV
+      } = (0, kV.F)(), gV = (0, TV.n)(), bV = (0, TV.h)(), wV = (0, ZV.h)("lobbyLeaderboardRows"), nV = [{
         key: "name",
-        header: (0, MF.jsxs)("span", {
+        header: (0, YV.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, MF.jsxs)("span", {
+          children: [(0, YV.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, MF.jsx)(aF, {
-              team: jF,
-              gone: "gone" === pF
-            }), YF(tF, jF), vF && (0, MF.jsxs)("span", {
+            children: [(0, YV.jsx)(OV, {
+              team: XV,
+              gone: "gone" === PV
+            }), (0, sV.n)(SV, XV), fV && (0, YV.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", tF(`${TF}you`)]
+              children: [" \xb7 ", SV(`${UV}you`)]
             })]
-          }), (0, MF.jsxs)("span", {
+          }), (0, YV.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== pF && (0, MF.jsxs)(MF.Fragment, {
-              children: [(0, MF.jsx)(qF.e, {
+            children: ["gone" !== PV && (0, YV.jsxs)(YV.Fragment, {
+              children: [(0, YV.jsx)(cV.e, {
                 name: "check"
-              }), " ", tF(`${TF}bed`)]
-            }), "gone" === pF && !oF && tF(`${TF}alive`, {
-              players: String(HF)
-            }), "gone" === pF && oF && tF(`${TF}out`)]
+              }), " ", SV(`${UV}bed`)]
+            }), "gone" === PV && !pV && SV(`${UV}alive`, {
+              players: String(tV)
+            }), "gone" === PV && pV && SV(`${UV}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, MF.jsx)("abbr", {
-          title: tF(`${TF}kills`),
-          children: tF(`${TF}killsShort`)
+        header: (0, YV.jsx)("abbr", {
+          title: SV(`${UV}kills`),
+          children: SV(`${UV}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, MF.jsx)("abbr", {
-          title: tF(`${TF}finalKills`),
-          children: tF(`${TF}finalKillsShort`)
+        header: (0, YV.jsx)("abbr", {
+          title: SV(`${UV}finalKills`),
+          children: SV(`${UV}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, MF.jsx)("abbr", {
-          title: tF(`${TF}bedsBroken`),
-          children: tF(`${TF}bedsShort`)
+        header: (0, YV.jsx)("abbr", {
+          title: SV(`${UV}bedsBroken`),
+          children: SV(`${UV}bedsShort`)
         })
       }];
-      return (0, MF.jsx)(lF.g, {
-        className: zF()("BedwarsBoardCard", {
-          Mine: vF
+      return (0, YV.jsx)(LV.f, {
+        className: jV()("BedwarsBoardCard", {
+          Mine: fV
         }),
-        columns: yF,
-        teamStyle: bF(jF),
-        rows: WF,
-        getRowKey: FF => FF[0],
-        renderRow: FF => {
-          let [jF, pF, , HF, oF, vF, WF] = FF;
-          return (0, MF.jsx)(lF.c, {
-            playerId: jF,
-            name: KF(pF),
-            mine: jF === gF,
-            dead: "alive" !== WF,
-            note: nF(ZF[jF]),
-            values: [HF, oF, vF]
+        columns: nV,
+        teamStyle: (0, sV.o)(XV),
+        rows: IV,
+        getRowKey: VV => VV[0],
+        renderRow: VV => {
+          let [XV, PV, , tV, pV, fV, IV] = VV;
+          return (0, YV.jsx)(LV.b, {
+            playerId: XV,
+            name: gV(PV),
+            mine: XV === bV,
+            dead: "alive" !== IV,
+            note: WV(wV[XV]),
+            values: [tV, pV, fV]
           })
         }
       })
     }
 
-    function dF(FF) {
-      return FF <= 2 || 4 === FF ? 2 : FF <= 6 ? 3 : 4
+    function rV(VV) {
+      return VV <= 2 || 4 === VV ? 2 : VV <= 6 ? 3 : 4
     }
 
-    function nF(FF) {
-      var jF, pF;
-      const HF = null === FF || void 0 === FF || null === (jF = FF.values) || void 0 === jF ? void 0 : jF.rank,
-        oF = null === FF || void 0 === FF || null === (pF = FF.values) || void 0 === pF ? void 0 : pF.mmrDisplay;
-      return void 0 === HF || void 0 === oF ? null : (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)(gF.d, {
-          text: HF
-        }), " \xb7 ", (0, MF.jsx)(gF.d, {
-          text: oF
+    function WV(VV) {
+      var XV, PV;
+      const tV = null === VV || void 0 === VV || null === (XV = VV.values) || void 0 === XV ? void 0 : XV.rank,
+        pV = null === VV || void 0 === VV || null === (PV = VV.values) || void 0 === PV ? void 0 : PV.mmrDisplay;
+      return void 0 === tV || void 0 === pV ? null : (0, YV.jsxs)(YV.Fragment, {
+        children: [(0, YV.jsx)(bV.b, {
+          text: tV
+        }), " \xb7 ", (0, YV.jsx)(bV.b, {
+          text: pV
         })]
       })
     }
-    var BF = pF(41695);
-    const AF = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var dV = PV(42261);
+    const aV = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function UF(FF) {
-      return `bedwars:${FF}`
+    function iV(VV) {
+      return `bedwars:${VV}`
     }
-    class eF extends JF.e {
+    class zV extends eV.d {
       constructor() {
-        super(UF, {
+        super(iV, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -759,2063 +652,2214 @@ export const modules = {
           death: null
         })
       }
-      Qq(FF, jF) {
-        switch (FF) {
+      Oc(VV, XV) {
+        switch (VV) {
           case "bedwarsHud":
-            return this.receiveHud(jF), !0;
-          case oF: {
-            const FF = jF;
+            return this.receiveHud(XV), !0;
+          case pV: {
+            const VV = XV;
             return this.set("lobby", {
-              wire: FF,
-              startsAt: "lobby" === FF[0] ? (0, BF.c)(FF[2], this.get("lobby").startsAt) : 0
+              wire: VV,
+              startsAt: "lobby" === VV[0] ? (0, dV.b)(VV[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const FF = jF;
+            const VV = XV;
             return this.set("roundEnd", {
-              wire: FF,
-              lobbyAt: "roundEnd" === FF[0] ? performance.now() + FF[9] : 0
+              wire: VV,
+              lobbyAt: "roundEnd" === VV[0] ? performance.now() + VV[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard":
-            return this.set("leaderboard", jF), !0;
+            return this.set("leaderboard", XV), !0;
           case "bedwarsEvent":
-            return this.receiveEvent(jF), !0;
+            return this.receiveEvent(XV), !0;
           default:
             return !1
         }
       }
-      receiveHud(FF) {
-        var jF;
-        const pF = this.get("hud"),
-          HF = (null === (jF = pF.wire) || void 0 === jF ? void 0 : jF[0]) === FF[0];
-        if (pF.wire && !HF && "lobby" === FF[0]) {
-          for (const FF of AF) this.set(FF, null);
+      receiveHud(VV) {
+        var XV;
+        const PV = this.get("hud"),
+          tV = (null === (XV = PV.wire) || void 0 === XV ? void 0 : XV[0]) === VV[0];
+        if (PV.wire && !tV && "lobby" === VV[0]) {
+          for (const VV of aV) this.set(VV, null);
           this.set("eliminations", [])
         }
-        const oF = new Map(HF && pF.wire ? pF.wire[6].map(((FF, jF) => {
-            let [HF] = FF;
-            return [HF, pF.scheduleAt[jF]]
+        const pV = new Map(tV && PV.wire ? PV.wire[6].map(((VV, XV) => {
+            let [tV] = VV;
+            return [tV, PV.scheduleAt[XV]]
           })) : []),
-          [vF, WF] = FF[7];
+          [fV, IV] = VV[7];
         this.set("hud", {
-          wire: FF,
-          scheduleAt: FF[6].map((FF => {
-            var jF;
-            let [pF, HF] = FF;
-            return (0, BF.c)(HF, null !== (jF = oF.get(pF)) && void 0 !== jF ? jF : 0)
+          wire: VV,
+          scheduleAt: VV[6].map((VV => {
+            var XV;
+            let [PV, tV] = VV;
+            return (0, dV.b)(tV, null !== (XV = pV.get(PV)) && void 0 !== XV ? XV : 0)
           })),
-          shrinkAt: "scheduled" === vF ? (0, BF.c)(WF, pF.shrinkAt) : 0
+          shrinkAt: "scheduled" === fV ? (0, dV.b)(IV, PV.shrinkAt) : 0
         })
       }
-      receiveEvent(FF) {
-        switch (FF[0]) {
+      receiveEvent(VV) {
+        switch (VV[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(FF)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(VV)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(FF));
+            this.set("bedDestroyed", this.entry(VV));
             break;
           case "teamEliminated": {
-            const jF = this.entry(FF);
-            this.set("teamEliminated", jF), this.set("eliminations", [...this.get("eliminations"), jF]);
+            const XV = this.entry(VV);
+            this.set("teamEliminated", XV), this.set("eliminations", [...this.get("eliminations"), XV]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(FF));
+            this.set("upgrade", this.entry(VV));
             break;
           case "alarm":
-            this.set("alarm", this.entry(FF));
+            this.set("alarm", this.entry(VV));
             break;
           case "death":
-            this.set("death", this.entry(FF))
+            this.set("death", this.entry(VV))
         }
       }
     }
-    var GF = pF(41703),
-      SF = pF(41706),
-      wF = pF(41709);
+    var uV = PV(42264),
+      vV = PV(42269),
+      DV = PV(42277);
 
-    function cF(FF) {
+    function BV(VV) {
       let {
-        store: jF,
-        votes: pF
-      } = FF;
-      const HF = (0, JF.i)(jF, "lobby");
-      if ("lobby" !== HF.wire[0]) return null;
-      const oF = HF.wire;
-      return (0, MF.jsx)(GF.d, {
-        status: (0, MF.jsx)(uF, {
-          wire: oF,
-          startsAt: HF.startsAt
+        store: XV,
+        votes: PV
+      } = VV;
+      const tV = (0, eV.g)(XV, "lobby");
+      if ("lobby" !== tV.wire[0]) return null;
+      const pV = tV.wire;
+      return (0, YV.jsx)(uV.d, {
+        status: (0, YV.jsx)(QV, {
+          wire: pV,
+          startsAt: tV.startsAt
         }),
-        cards: oF[7].length > 0 && (0, MF.jsx)(wF.b, {
-          maps: oF[7],
-          myVoteWeight: oF[8],
-          votes: pF,
+        cards: pV[7].length > 0 && (0, YV.jsx)(DV.c, {
+          maps: pV[7],
+          myVoteWeight: pV[8],
+          votes: PV,
           imageDir: "bedwars",
           className: "BedwarsVoteStrip",
-          mutationLabel: FF => "" === FF ? null : FF
+          mutationLabel: VV => "" === VV ? null : VV
         })
       })
     }
-    const uF = (0, HF.memo)((function(FF) {
+    const QV = (0, tV.memo)((function(VV) {
       let {
-        wire: jF,
-        startsAt: pF
-      } = FF;
-      const [, HF, , oF, vF, WF, tF] = jF, {
-        t: KF
-      } = (0, iF.C)();
-      return (0, MF.jsxs)(SF.i, {
-        waiting: "waiting" === HF,
-        startsAt: pF,
-        children: [WF.length > 0 && (0, MF.jsxs)("span", {
+        wire: XV,
+        startsAt: PV
+      } = VV;
+      const [, tV, , pV, fV, IV, SV] = XV, {
+        t: gV
+      } = (0, kV.F)();
+      return (0, YV.jsxs)(vV.j, {
+        waiting: "waiting" === tV,
+        startsAt: PV,
+        children: [IV.length > 0 && (0, YV.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, MF.jsx)("span", {
+          children: [(0, YV.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: WF.map((FF => {
-              let [jF, pF, HF] = FF;
-              return (0, MF.jsx)(SF.d, {
+            children: IV.map((VV => {
+              let [XV, PV, tV] = VV;
+              return (0, YV.jsx)(vV.d, {
                 className: "BedwarsLobbyPad",
-                label: tF === jF ? YF(KF, jF) : void 0,
-                title: YF(KF, jF),
-                count: pF,
-                cap: HF,
-                mine: tF === jF,
-                style: bF(jF)
-              }, jF)
+                label: SV === XV ? (0, sV.n)(gV, XV) : void 0,
+                title: (0, sV.n)(gV, XV),
+                count: PV,
+                cap: tV,
+                mine: SV === XV,
+                style: (0, sV.o)(XV)
+              }, XV)
             }))
-          }), (0, MF.jsx)(SF.k, {
-            onPad: "" !== tF
+          }), (0, YV.jsx)(vV.m, {
+            onPad: "" !== SV
           })]
-        }), 0 === WF.length && (0, MF.jsx)(SF.e, {
-          count: oF,
-          max: vF
+        }), 0 === IV.length && (0, YV.jsx)(vV.g, {
+          count: pV,
+          max: fV
         })]
       })
     }));
-    var rF = pF(1659),
-      kF = pF(38909),
-      PF = pF(20),
-      NF = pF(36217),
-      Fj = pF(41712),
-      jj = pF(41714);
+    var oV = PV(1728),
+      hV = PV(39435),
+      qV = PV(24),
+      GV = PV(36623),
+      JV = PV(42282),
+      NV = PV(42284);
 
-    function pj(FF) {
+    function RV(VV) {
       let {
-        moments: jF
-      } = FF;
+        moments: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, iF.C)(), {
-        isTouchScreen: HF
-      } = (0, PF.p)(["isTouchScreen"]), {
-        bedLost: oF,
-        stamp: vF
-      } = jF;
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [null !== oF && (0, MF.jsx)("div", {
+        t: PV
+      } = (0, kV.F)(), {
+        isTouchScreen: tV
+      } = (0, qV.k)(["isTouchScreen"]), {
+        bedLost: pV,
+        stamp: fV
+      } = XV;
+      return (0, YV.jsxs)(YV.Fragment, {
+        children: [null !== pV && (0, YV.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, oF), null !== vF && (0, MF.jsx)(jj.c, {
-          place: HF ? "BelowCrosshair" : "OverHotbar",
-          children: (0, MF.jsxs)("div", {
+        }, pV), null !== fV && (0, YV.jsx)(NV.e, {
+          place: tV ? "BelowCrosshair" : "OverHotbar",
+          children: (0, YV.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, MF.jsxs)("b", {
+            children: [(0, YV.jsxs)("b", {
               className: "SmallTextBold",
-              children: [(0, MF.jsx)(qF.e, {
+              children: [(0, YV.jsx)(cV.e, {
                 name: "skull"
-              }), pF(`${DF}finalKill`)]
-            }), (0, MF.jsx)("span", {
+              }), PV(`${sV.f}finalKill`)]
+            }), (0, YV.jsx)("span", {
               className: "SmallTextBold",
-              children: vF.victimName
+              children: fV.victimName
             })]
-          }, vF.id)
+          }, fV.id)
         })]
       })
     }
 
-    function Hj(FF) {
+    function MV(VV) {
       let {
-        myTeam: jF
-      } = FF;
+        myTeam: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, iF.C)();
-      return (0, MF.jsxs)("div", {
+        t: PV
+      } = (0, kV.F)();
+      return (0, YV.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, MF.jsxs)("div", {
+        children: [(0, YV.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, MF.jsx)("span", {
+          children: [(0, YV.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, MF.jsx)(ZF.c, {
-              itemName: OF(jF),
+            children: (0, YV.jsx)(wV.e, {
+              itemName: (0, sV.i)(XV),
               amount: 0
             })
-          }), pF(`${DF}yourBedDestroyed`)]
-        }), (0, MF.jsx)("div", {
+          }), PV(`${sV.f}yourBedDestroyed`)]
+        }), (0, YV.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: pF(`${DF}noMoreRespawns`)
+          children: PV(`${sV.f}noMoreRespawns`)
         })]
       })
     }
 
-    function oj(FF) {
+    function AV(VV) {
       let {
-        hud: jF,
-        wire: pF,
-        moments: oF
-      } = FF;
-      const [vF, WF] = (0, HF.useState)(null), [tF, KF] = (0, HF.useState)(null), zF = (0, NF.m)(tF, vF);
-      (0, Fj.d)(tF, zF);
-      const [, , , CF, , qF, gF, iF] = pF, lF = "scheduled" === iF[0] && (0 === gF.length || jF.shrinkAt < jF.scheduleAt[0]);
-      return (0, MF.jsxs)("div", {
-        ref: WF,
+        hud: XV,
+        wire: PV,
+        moments: pV
+      } = VV;
+      const [fV, IV] = (0, tV.useState)(null), [SV, gV] = (0, tV.useState)(null), jV = (0, GV.n)(SV, fV);
+      (0, JV.b)(SV, jV);
+      const [, , , ZV, , cV, bV, kV] = PV, LV = "scheduled" === kV[0] && (0 === bV.length || XV.shrinkAt < XV.scheduleAt[0]);
+      return (0, YV.jsxs)("div", {
+        ref: IV,
         className: "BedwarsTopHud",
-        style: null === zF ? void 0 : {
-          top: zF
+        style: null === jV ? void 0 : {
+          top: jV
         },
-        children: [(0, MF.jsxs)("div", {
-          ref: KF,
+        children: [(0, YV.jsxs)("div", {
+          ref: gV,
           className: "BedwarsTopStatus",
-          children: [(0, MF.jsx)("div", {
+          children: [(0, YV.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: XF(qF, CF).map((FF => (0, MF.jsx)(vj, {
-              team: FF,
-              mine: FF[0] === CF,
-              flashing: oF.flashes.has(FF[0])
-            }, FF[0])))
-          }), (0, MF.jsxs)("div", {
+            children: (0, sV.D)(cV, ZV).map((VV => (0, YV.jsx)(yV, {
+              team: VV,
+              mine: VV[0] === ZV,
+              flashing: pV.flashes.has(VV[0])
+            }, VV[0])))
+          }), (0, YV.jsxs)("div", {
             className: "BedwarsPhaseRow",
-            children: [gF.length > 0 && !lF && (0, MF.jsx)(Wj, {
-              phase: gF[0][0],
-              endsAt: jF.scheduleAt[0]
-            }), "collapsing" === iF[0] && (0, MF.jsx)(tj, {
+            children: [bV.length > 0 && !LV && (0, YV.jsx)(xV, {
+              phase: bV[0][0],
+              endsAt: XV.scheduleAt[0]
+            }), "collapsing" === kV[0] && (0, YV.jsx)(HV, {
               endsAt: 0
-            }), lF && (0, MF.jsx)(tj, {
-              endsAt: jF.shrinkAt
+            }), LV && (0, YV.jsx)(HV, {
+              endsAt: XV.shrinkAt
             })]
           })]
-        }), null !== oF.bedLost && (0, MF.jsx)(Hj, {
-          myTeam: CF
-        }, oF.bedLost), oF.toasts.length > 0 && (0, MF.jsx)("div", {
-          className: "BedwarsToasts",
-          children: oF.toasts.map((FF => (0, MF.jsx)(Kj, {
-            toast: FF
-          }, FF.id)))
-        })]
+        }), null !== pV.bedLost && (0, YV.jsx)(MV, {
+          myTeam: ZV
+        }, pV.bedLost), null !== pV.toast && (0, YV.jsx)(mV, {
+          toast: pV.toast
+        }, pV.toast.id)]
       })
     }
 
-    function vj(FF) {
+    function yV(VV) {
       let {
-        team: jF,
-        mine: pF,
-        flashing: HF
-      } = FF;
+        team: XV,
+        mine: PV,
+        flashing: tV
+      } = VV;
       const {
-        t: oF
-      } = (0, iF.C)(), {
-        isTouchScreen: vF
-      } = (0, PF.p)(["isTouchScreen"]), [WF, tF, KF, CF, gF] = jF, lF = "gone" !== tF;
-      return (0, MF.jsxs)("div", {
-        className: zF()("BedwarsTeamChip", {
-          Mine: pF,
-          Out: gF,
-          NoBed: !lF && !gF,
-          Flash: HF
+        t: pV
+      } = (0, kV.F)(), {
+        isTouchScreen: fV
+      } = (0, qV.k)(["isTouchScreen"]), [IV, SV, gV, ZV, bV] = XV, LV = "gone" !== SV;
+      return (0, YV.jsxs)("div", {
+        className: jV()("BedwarsTeamChip", {
+          Mine: PV,
+          Out: bV,
+          NoBed: !LV && !bV,
+          Flash: tV
         }),
-        style: bF(WF),
-        children: [gF && (0, MF.jsx)(qF.e, {
+        style: (0, sV.o)(IV),
+        children: [bV && (0, YV.jsx)(cV.e, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !gF && lF && (0, MF.jsx)("span", {
+        }), !bV && LV && (0, YV.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, MF.jsx)(ZF.c, {
-            itemName: OF(WF),
+          children: (0, YV.jsx)(wV.e, {
+            itemName: (0, sV.i)(IV),
             amount: 0
           })
-        }), !gF && !lF && (0, MF.jsx)("span", {
+        }), !bV && !LV && (0, YV.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: KF
-        }), !gF && CF > 1 && (0, MF.jsx)("span", {
+          children: gV
+        }), !bV && ZV > 1 && (0, YV.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: CF
-          }, ((FF, jF) => (0, MF.jsx)("i", {
-            className: zF()({
-              On: jF < KF
+            length: ZV
+          }, ((VV, XV) => (0, YV.jsx)("i", {
+            className: jV()({
+              On: XV < gV
             })
-          }, jF)))
-        }), pF && !vF && (0, MF.jsx)("span", {
+          }, XV)))
+        }), PV && !fV && (0, YV.jsx)("span", {
           className: "BedwarsYouTag",
-          children: oF(`${DF}you`)
+          children: pV(`${sV.f}you`)
         })]
       })
     }
 
-    function Wj(FF) {
+    function xV(VV) {
       let {
-        phase: jF,
-        endsAt: pF
-      } = FF;
+        phase: XV,
+        endsAt: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, iF.C)(), oF = (0, yF.h)(pF), vF = mF(jF);
-      return (0, MF.jsxs)("div", {
-        className: zF()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === jF,
-          Pulse: oF <= 10
+        t: tV
+      } = (0, kV.F)(), pV = (0, nV.g)(PV), fV = (0, sV.y)(XV);
+      return (0, YV.jsxs)("div", {
+        className: jV()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === XV,
+          Pulse: pV <= 10
         }),
-        children: [null !== vF && (0, MF.jsx)("span", {
+        children: [null !== fV && (0, YV.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, MF.jsx)(ZF.c, {
-            itemName: vF,
+          children: (0, YV.jsx)(wV.e, {
+            itemName: fV,
             amount: 0
           })
-        }), null === vF && (0, MF.jsx)(qF.e, {
+        }), null === fV && (0, YV.jsx)(cV.e, {
           name: "shield-halved",
           className: "BedwarsPhaseIcon"
-        }), (0, MF.jsx)("span", {
-          children: QF(HF, jF)
-        }), (0, MF.jsx)("b", {
-          children: (0, yF.c)(oF)
+        }), (0, YV.jsx)("span", {
+          children: (0, sV.j)(tV, XV)
+        }), (0, YV.jsx)("b", {
+          children: (0, nV.c)(pV)
         })]
       })
     }
 
-    function tj(FF) {
+    function HV(VV) {
       let {
-        endsAt: jF
-      } = FF;
+        endsAt: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, iF.C)(), HF = (0, yF.h)(jF);
-      return (0, MF.jsxs)("div", {
-        className: zF()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== jF && HF <= 10
+        t: PV
+      } = (0, kV.F)(), tV = (0, nV.g)(XV);
+      return (0, YV.jsxs)("div", {
+        className: jV()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== XV && tV <= 10
         }),
-        children: [(0, MF.jsx)(qF.e, {
+        children: [(0, YV.jsx)(cV.e, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, MF.jsx)("span", {
-          children: pF(0 === jF ? `${DF}arenaCollapsing` : `${DF}arenaCollapse`)
-        }), 0 !== jF && (0, MF.jsx)("b", {
-          children: (0, yF.c)(HF)
+        }), (0, YV.jsx)("span", {
+          children: PV(0 === XV ? `${sV.f}arenaCollapsing` : `${sV.f}arenaCollapse`)
+        }), 0 !== XV && (0, YV.jsx)("b", {
+          children: (0, nV.c)(tV)
         })]
       })
     }
 
-    function Kj(FF) {
+    function mV(VV) {
       let {
-        toast: jF
-      } = FF;
+        toast: XV
+      } = VV;
       const {
-        accent: pF,
-        iconItem: HF,
-        title: oF,
-        sub: vF
-      } = jF, WF = "team" in pF ? pF.team : null;
-      return (0, MF.jsxs)("div", {
-        className: zF()("BedwarsToast SmallTextBold", "tone" in pF ? pF.tone : "Team"),
-        style: null === WF ? void 0 : bF(WF),
-        children: [null !== HF && (0, MF.jsx)("span", {
+        accent: PV,
+        iconItem: tV,
+        title: pV,
+        sub: fV
+      } = XV, IV = "team" in PV ? PV.team : null;
+      return (0, YV.jsxs)("div", {
+        className: jV()("BedwarsToast SmallTextBold", "tone" in PV ? PV.tone : "Team"),
+        style: null === IV ? void 0 : (0, sV.o)(IV),
+        children: [null !== tV && (0, YV.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, MF.jsx)(ZF.c, {
-            itemName: HF,
+          children: (0, YV.jsx)(wV.e, {
+            itemName: tV,
             amount: 0
           })
-        }), null === HF && (0, MF.jsx)(qF.e, {
+        }), null === tV && (0, YV.jsx)(cV.e, {
           name: "arrow-up",
           className: "BedwarsToastIcon"
-        }), (0, MF.jsx)("span", {
+        }), (0, YV.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: oF
-        }), "" !== vF && (0, MF.jsx)("span", {
+          children: pV
+        }), "" !== fV && (0, YV.jsx)("span", {
           className: "BedwarsToastSub",
-          children: vF
+          children: fV
         })]
       })
     }
-    var zj = pF(344),
-      Cj = pF(3549),
-      qj = pF(38984),
-      gj = pF(41718);
-    const ij = "BedwarsWalletAboveBars";
-    let lj = 1;
+    var VX = PV(396),
+      XX = PV(3727),
+      PX = PV(39510),
+      tX = PV(42287);
+    const pX = "BedwarsWalletAboveBars";
+    let fX = 1;
 
-    function sj() {
-      const FF = (0, Cj.h)("currencyAmounts");
-      return FF ? (0, MF.jsx)(qj.h, {
+    function IX() {
+      const VV = (0, XX.k)("currencyAmounts");
+      return VV ? (0, YV.jsx)(PX.g, {
         placement: "statBars",
-        children: (0, MF.jsx)(Zj, {
-          currencies: FF
+        children: (0, YV.jsx)(SX, {
+          currencies: VV
         })
       }) : null
     }
 
-    function Zj(FF) {
+    function SX(VV) {
       let {
-        currencies: jF
-      } = FF;
-      const [pF, oF] = (0, HF.useState)(null), [vF, WF] = (0, HF.useState)(null), tF = function(FF, jF) {
-        const [pF, oF] = (0, HF.useState)(!1);
-        return (0, HF.useLayoutEffect)((() => {
-          const pF = null === FF || void 0 === FF ? void 0 : FF.closest(".BottomScreenStatBarList");
-          if (!FF || !jF || !pF) return;
-          const HF = () => {
-            const HF = pF.getBoundingClientRect(),
-              vF = pF.querySelector(".BottomScreenStatBarWrapper"),
-              WF = HF.left + jF.getBoundingClientRect().width,
-              tF = vF ? vF.getBoundingClientRect().left - 8 : HF.right;
-            oF(tF - WF < FF.scrollWidth)
+        currencies: XV
+      } = VV;
+      const [PV, pV] = (0, tV.useState)(null), [fV, IV] = (0, tV.useState)(null), SV = function(VV, XV) {
+        const [PV, pV] = (0, tV.useState)(!1);
+        return (0, tV.useLayoutEffect)((() => {
+          const PV = null === VV || void 0 === VV ? void 0 : VV.closest(".BottomScreenStatBarList");
+          if (!VV || !XV || !PV) return;
+          const tV = () => {
+            const tV = PV.getBoundingClientRect(),
+              fV = PV.querySelector(".BottomScreenStatBarWrapper"),
+              IV = tV.left + XV.getBoundingClientRect().width,
+              SV = fV ? fV.getBoundingClientRect().left - 8 : tV.right;
+            pV(SV - IV < VV.scrollWidth)
           };
-          HF();
-          const vF = new ResizeObserver(HF);
-          vF.observe(pF), vF.observe(FF), vF.observe(jF);
-          const WF = new MutationObserver(HF);
-          return WF.observe(pF, {
+          tV();
+          const fV = new ResizeObserver(tV);
+          fV.observe(PV), fV.observe(VV), fV.observe(XV);
+          const IV = new MutationObserver(tV);
+          return IV.observe(PV, {
             childList: !0
           }), () => {
-            vF.disconnect(), WF.disconnect()
+            fV.disconnect(), IV.disconnect()
           }
-        }), [FF, jF]), (0, HF.useEffect)((() => (document.body.classList.toggle(ij, pF), () => {
-          document.body.classList.remove(ij)
-        })), [pF]), pF
-      }(pF, vF), KF = function(FF) {
-        var jF, pF;
+        }), [VV, XV]), (0, tV.useEffect)((() => (document.body.classList.toggle(pX, PV), () => {
+          document.body.classList.remove(pX)
+        })), [PV]), PV
+      }(PV, fV), gV = function(VV) {
+        const XV = (0, ZV.d)("inventory", sV.t),
+          PV = (0, tV.useRef)(!1);
+        null === XV ? PV.current = !1 : !PV.current && (0, sV.u)(VV, XV) && (PV.current = !0);
+        const pV = PV.current ? XV : null;
+        return (0, tV.useMemo)((() => (0, sV.F)(VV, pV)), [VV, pV])
+      }(XV), cV = function(VV) {
+        var XV, PV;
         const {
-          openEverythingMenuName: oF
-        } = (0, PF.p)(["openEverythingMenuName"]), vF = oF === zj.q.SHOP, [WF, tF] = (0, HF.useState)([]), KF = (0, HF.useRef)({}), zF = (0, HF.useRef)({}), CF = (0, HF.useRef)(0);
-        (0, HF.useEffect)((() => {
-          let jF = !1;
-          for (const WF of hF) {
-            var pF, HF;
-            const tF = null !== (pF = null === (HF = FF[WF]) || void 0 === HF ? void 0 : HF.amount) && void 0 !== pF ? pF : 0,
-              CF = KF.current[WF];
-            var oF;
-            if (KF.current[WF] = tF, void 0 !== CF && tF > CF && !vF) zF.current[WF] = (null !== (oF = zF.current[WF]) && void 0 !== oF ? oF : 0) + tF - CF, jF = !0
+          openEverythingMenuName: pV
+        } = (0, qV.k)(["openEverythingMenuName"]), fV = pV === VX.m.SHOP, [IV, SV] = (0, tV.useState)([]), gV = (0, tV.useRef)({}), jV = (0, tV.useRef)({}), ZV = (0, tV.useRef)(0);
+        (0, tV.useEffect)((() => {
+          let XV = !1;
+          for (const tV of sV.b) {
+            const pV = VV[tV],
+              IV = gV.current[tV];
+            var PV;
+            if (gV.current[tV] = pV, void 0 !== IV && pV > IV && !fV) jV.current[tV] = (null !== (PV = jV.current[tV]) && void 0 !== PV ? PV : 0) + pV - IV, XV = !0
           }
-          jF && (window.clearTimeout(CF.current), CF.current = window.setTimeout((() => {
-            const FF = performance.now(),
-              jF = hF.flatMap((jF => {
-                var pF;
-                const HF = null !== (pF = zF.current[jF]) && void 0 !== pF ? pF : 0;
-                return HF > 0 ? [{
-                  id: lj++,
-                  currency: jF,
-                  amount: HF,
-                  until: FF + 1200
+          XV && (window.clearTimeout(ZV.current), ZV.current = window.setTimeout((() => {
+            const VV = performance.now(),
+              XV = sV.b.flatMap((XV => {
+                var PV;
+                const tV = null !== (PV = jV.current[XV]) && void 0 !== PV ? PV : 0;
+                return tV > 0 ? [{
+                  id: fX++,
+                  currency: XV,
+                  amount: tV,
+                  until: VV + 1200
                 }] : []
               }));
-            zF.current = {}, tF((pF => [...pF.filter((jF => {
+            jV.current = {}, SV((PV => [...PV.filter((XV => {
               let {
-                until: pF
-              } = jF;
-              return pF > FF
-            })), ...jF]))
+                until: PV
+              } = XV;
+              return PV > VV
+            })), ...XV]))
           }), 600))
-        }), [FF, vF]), (0, HF.useEffect)((() => () => {
-          window.clearTimeout(CF.current)
+        }), [VV, fV]), (0, tV.useEffect)((() => () => {
+          window.clearTimeout(ZV.current)
         }), []);
-        const qF = performance.now(),
-          gF = WF.filter((FF => {
+        const cV = performance.now(),
+          bV = IV.filter((VV => {
             let {
-              until: jF
-            } = FF;
-            return jF > qF
+              until: XV
+            } = VV;
+            return XV > cV
           }));
-        return (0, gj.e)(null !== (jF = null === (pF = gF[0]) || void 0 === pF ? void 0 : pF.until) && void 0 !== jF ? jF : 0), gF
-      }(jF);
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)("span", {
-          ref: WF,
+        return (0, tX.b)(null !== (XV = null === (PV = bV[0]) || void 0 === PV ? void 0 : PV.until) && void 0 !== XV ? XV : 0), bV
+      }((0, tV.useMemo)((() => (0, sV.F)(XV, null)), [XV]));
+      return (0, YV.jsxs)(YV.Fragment, {
+        children: [(0, YV.jsx)("span", {
+          ref: IV,
           className: "BedwarsWalletReach"
-        }), (0, MF.jsx)("div", {
-          ref: oF,
-          className: zF()("BedwarsWallet", {
-            AboveBars: tF
+        }), (0, YV.jsx)("div", {
+          ref: pV,
+          className: jV()("BedwarsWallet", {
+            AboveBars: SV
           }),
-          children: hF.map((FF => {
-            var pF, HF;
-            const oF = null !== (pF = null === (HF = jF[FF]) || void 0 === HF ? void 0 : HF.amount) && void 0 !== pF ? pF : 0;
-            return (0, MF.jsxs)("div", {
-              className: zF()("BedwarsWalletChip", {
-                Zero: 0 === oF
+          children: sV.b.map((VV => {
+            const XV = gV[VV];
+            return (0, YV.jsxs)("div", {
+              className: jV()("BedwarsWalletChip", {
+                Zero: 0 === XV
               }),
-              children: [(0, MF.jsx)("span", {
+              children: [(0, YV.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, MF.jsx)(ZF.c, {
-                  itemName: FF,
+                children: (0, YV.jsx)(wV.e, {
+                  itemName: VV,
                   amount: 0
                 })
-              }), (0, MF.jsx)("span", {
+              }), (0, YV.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: oF
-              }), KF.filter((jF => jF.currency === FF)).map((FF => (0, MF.jsx)("span", {
+                children: XV
+              }), cV.filter((XV => XV.currency === VV)).map((VV => (0, YV.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${FF.amount}`
-              }, FF.id)))]
-            }, FF)
+                children: `+${VV.amount}`
+              }, VV.id)))]
+            }, VV)
           }))
         })]
       })
     }
-    let yj = 1;
+    var gX = PV(39603);
+    const jX = {
+      shown: null,
+      waiting: []
+    };
+    let ZX = 1;
 
-    function Jj(FF) {
-      var jF, pF;
+    function cX(VV) {
+      var XV, PV;
       const {
-        t: oF
-      } = (0, iF.C)(), vF = (0, sF.l)(), WF = (0, sF.i)(), {
-        isTouchScreen: tF
-      } = (0, PF.p)(["isTouchScreen"]), [KF, zF] = (0, HF.useState)([]), [CF, qF] = (0, HF.useState)(new Map), [gF, lF] = (0, HF.useState)(null), [ZF, yF] = (0, HF.useState)(null), JF = (0, HF.useRef)(null);
-      JF.current ??= Rj(FF.get("hud"));
-      const hF = FF => {
-          const jF = performance.now();
-          zF((pF => {
-            const HF = pF.filter((FF => {
-              let {
-                until: pF
-              } = FF;
-              return pF > jF
-            }));
-            return [{
-              ...FF,
-              id: yj++,
-              until: jF + 3e3
-            }, ...HF]
-          }))
-        },
-        bF = FF => {
-          qF((jF => new Map(jF).set(FF, performance.now() + 1600)))
-        };
-      (0, rF.h)(UF("bedDestroyed"), (FF => {
-        if (!FF) return;
-        const [, jF, pF, , HF, , WF] = FF.wire;
-        WF ? lF({
+        t: pV
+      } = (0, kV.F)(), fV = (0, TV.n)(), IV = (0, TV.h)(), [SV, gV] = (0, tV.useState)(jX), jV = (0, tV.useRef)(0), [, ZV] = (0, tV.useReducer)((VV => VV + 1), 0), [cV, bV] = (0, tV.useState)(new Map), [LV, wV] = (0, tV.useState)(null), [nV, eV] = (0, tV.useState)(null), YV = (0, tV.useRef)(null);
+      YV.current ??= bX(VV.get("hud"));
+      const UV = VV => {
+        const XV = performance.now();
+        gV((PV => function(VV, XV) {
+          return {
+            ...VV,
+            waiting: [...VV.waiting, XV].slice(-4)
+          }
+        }(PV, {
+          ...VV,
+          id: ZX++,
+          at: XV
+        })))
+      };
+      (0, gX.c)((() => {
+        const VV = performance.now(),
+          XV = jV.current <= VV;
+        jV.current = VV + 4e3, XV && ZV()
+      }));
+      const CV = VV => {
+        bV((XV => new Map(XV).set(VV, performance.now() + 1600)))
+      };
+      (0, oV.f)(iV("bedDestroyed"), (VV => {
+        if (!VV) return;
+        const [, XV, PV, , tV, , IV] = VV.wire;
+        IV ? wV({
           until: performance.now() + 2500,
-          value: FF.seq
-        }) : (bF(jF), "phase" !== pF && hF({
+          value: VV.seq
+        }) : (CV(XV), "phase" !== PV && UV({
           accent: {
-            team: jF
+            team: XV
           },
-          iconItem: OF(jF),
-          title: oF(`${DF}bedDestroyed`, {
-            team: YF(oF, jF)
+          iconItem: (0, sV.i)(XV),
+          title: pV(`${sV.f}bedDestroyed`, {
+            team: (0, sV.n)(pV, XV)
           }),
-          sub: "" === HF ? "" : oF(`${DF}byPlayer`, {
-            name: vF(HF)
+          sub: "" === tV ? "" : pV(`${sV.f}byPlayer`, {
+            name: fV(tV)
           })
         }))
-      })), (0, rF.h)(UF("teamEliminated"), (jF => {
-        var pF;
-        const HF = null === (pF = FF.get("hud").wire) || void 0 === pF ? void 0 : pF[3];
-        if (!jF || jF.wire[1] === HF) return;
-        const vF = jF.wire[1];
-        bF(vF), hF({
+      })), (0, oV.f)(iV("teamEliminated"), (XV => {
+        var PV;
+        const tV = null === (PV = VV.get("hud").wire) || void 0 === PV ? void 0 : PV[3];
+        if (!XV || XV.wire[1] === tV) return;
+        const fV = XV.wire[1];
+        CV(fV), UV({
           accent: {
-            team: vF
+            team: fV
           },
-          iconItem: OF(vF),
-          title: oF(`${DF}teamEliminated`, {
-            team: YF(oF, vF)
+          iconItem: (0, sV.i)(fV),
+          title: pV(`${sV.f}teamEliminated`, {
+            team: (0, sV.n)(pV, fV)
           }),
           sub: ""
         })
-      })), (0, rF.h)(UF("finalKills"), (FF => {
-        const jF = FF.at(-1);
-        jF && jF.wire[1] === WF && yF({
+      })), (0, oV.f)(iV("finalKills"), (VV => {
+        const XV = VV.at(-1);
+        XV && XV.wire[1] === IV && eV({
           until: performance.now() + 1800,
           value: {
-            id: jF.seq,
-            victimName: vF(jF.wire[5])
+            id: XV.seq,
+            victimName: fV(XV.wire[5])
           }
         })
-      })), (0, rF.h)(UF("upgrade"), (FF => {
-        if (!FF) return;
-        const [, jF, pF, HF, tF] = FF.wire;
-        if (jF === WF) return;
-        const KF = function(FF, jF, pF) {
-          return IF.has(jF) ? FF(`${DF}upgrade_${jF}`, {
-            level: (0, RF.O)(pF)
-          }) : FF("alarm" === jF && pF >= 2 ? `${DF}upgrade_recallAlarm` : `${DF}upgrade_${jF}`)
-        }(oF, HF, tF);
-        hF({
+      })), (0, oV.f)(iV("upgrade"), (VV => {
+        if (!VV) return;
+        const [, XV, PV, tV, SV] = VV.wire;
+        if (XV === IV) return;
+        const gV = (0, sV.q)(pV, tV, SV);
+        UV({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === jF ? oF(`${DF}upgradeFree`, {
-            upgrade: KF
-          }) : oF(`${DF}upgradeBought`, {
-            name: vF(pF),
-            upgrade: KF
+          title: "" === XV ? pV(`${sV.f}upgradeFree`, {
+            upgrade: gV
+          }) : pV(`${sV.f}upgradeBought`, {
+            name: fV(PV),
+            upgrade: gV
           }),
           sub: ""
         })
-      })), (0, rF.h)(UF("hud"), (FF => {
-        var jF;
-        const pF = Rj(FF),
-          HF = performance.now();
-        if ("match" === (null === (jF = FF.wire) || void 0 === jF ? void 0 : jF[0]))
-          for (const [WF, tF] of null !== (vF = JF.current) && void 0 !== vF ? vF : []) {
-            var vF;
-            !pF.has(WF) && tF <= HF + 2e3 && hF({
+      })), (0, oV.f)(iV("hud"), (VV => {
+        var XV;
+        const PV = bX(VV),
+          tV = performance.now();
+        if ("match" === (null === (XV = VV.wire) || void 0 === XV ? void 0 : XV[0]))
+          for (const [IV, SV] of null !== (fV = YV.current) && void 0 !== fV ? fV : []) {
+            var fV;
+            !PV.has(IV) && SV <= tV + 2e3 && UV({
               accent: {
-                tone: "bedsGone" === WF ? "Red" : "Cyan"
+                tone: "bedsGone" === IV ? "Red" : "Cyan"
               },
-              iconItem: mF(WF),
-              title: QF(oF, WF),
-              sub: oF(`${DF}phaseReached_${WF}`)
+              iconItem: (0, sV.y)(IV),
+              title: (0, sV.j)(pV, IV),
+              sub: pV(`${sV.f}phaseReached_${IV}`)
             })
           }
-        JF.current = pF
+        YV.current = PV
       }));
-      const XF = performance.now(),
-        MF = KF.filter((FF => {
-          let {
-            until: jF
-          } = FF;
-          return jF > XF
-        })).slice(0, tF ? 2 : 3),
-        TF = new Map([...CF].filter((FF => {
-          let [, jF] = FF;
-          return jF > XF
+      const lV = performance.now(),
+        EV = jV.current > lV,
+        {
+          shown: OV
+        } = SV,
+        FV = null !== OV && OV.until > lV;
+      (0, tV.useEffect)((() => {
+        const VV = performance.now();
+        gV((XV => function(VV, XV, PV) {
+          const {
+            shown: tV,
+            waiting: pV
+          } = VV, fV = null !== tV && tV.until > XV;
+          if (PV > XV) return fV ? {
+            shown: null,
+            waiting: pV.length < 4 ? [tV.toast, ...pV] : pV
+          } : VV;
+          if (fV) return VV;
+          const IV = pV.filter((VV => {
+            let {
+              at: tV
+            } = VV;
+            return XV - Math.max(tV, PV) < 15e3
+          }));
+          if (0 === IV.length) return null === tV && 0 === pV.length ? VV : jX;
+          const [SV, ...gV] = IV;
+          return {
+            shown: {
+              toast: SV,
+              until: XV + (gV.length > 0 ? 2e3 : 3e3)
+            },
+            waiting: gV
+          }
+        }(XV, VV, jV.current)))
+      }), [SV, FV, EV]);
+      const KV = new Map([...cV].filter((VV => {
+          let [, XV] = VV;
+          return XV > lV
         }))),
-        LF = [...MF.map((FF => {
-          let {
-            until: jF
-          } = FF;
-          return jF
-        })), ...TF.values(), null !== (jF = null === gF || void 0 === gF ? void 0 : gF.until) && void 0 !== jF ? jF : 0, null !== (pF = null === ZF || void 0 === ZF ? void 0 : ZF.until) && void 0 !== pF ? pF : 0].filter((FF => FF > XF));
-      return (0, gj.e)(LF.length > 0 ? Math.min(...LF) : 0), {
-        toasts: MF,
-        flashes: TF,
-        bedLost: gF && gF.until > XF ? gF.value : null,
-        stamp: ZF && ZF.until > XF ? ZF.value : null
+        rV = [FV ? OV.until : 0, ...KV.values(), null !== (XV = null === LV || void 0 === LV ? void 0 : LV.until) && void 0 !== XV ? XV : 0, null !== (PV = null === nV || void 0 === nV ? void 0 : nV.until) && void 0 !== PV ? PV : 0, EV && SV.waiting.length > 0 ? jV.current : 0].filter((VV => VV > lV));
+      return (0, tX.b)(rV.length > 0 ? Math.min(...rV) : 0), {
+        toast: FV ? OV.toast : null,
+        flashes: KV,
+        bedLost: LV && LV.until > lV ? LV.value : null,
+        stamp: nV && nV.until > lV ? nV.value : null
       }
     }
 
-    function Rj(FF) {
-      var jF, pF;
-      return new Map((null !== (jF = null === (pF = FF.wire) || void 0 === pF ? void 0 : pF[6]) && void 0 !== jF ? jF : []).map(((jF, pF) => {
-        let [HF] = jF;
-        return [HF, FF.scheduleAt[pF]]
+    function bX(VV) {
+      var XV, PV;
+      return new Map((null !== (XV = null === (PV = VV.wire) || void 0 === PV ? void 0 : PV[6]) && void 0 !== XV ? XV : []).map(((XV, PV) => {
+        let [tV] = XV;
+        return [tV, VV.scheduleAt[PV]]
       })))
     }
 
-    function Dj(FF, jF, pF, HF) {
-      const oF = null === jF.victim.id ? function(FF) {
-        const jF = /^_?(\w+) Bed$/.exec(FF);
-        return jF ? (0, RF.N)(jF[1]) : null
-      }(jF.withItem) : null;
-      if (null !== oF) {
-        var vF;
-        return {
-          tag: null,
-          className: oF === (null === (vF = FF.get("hud").wire) || void 0 === vF ? void 0 : vF[3]) ? "BedwarsBedRow BedwarsMine" : "BedwarsBedRow",
-          victimName: HF(`${DF}bedRow`, {
-            team: YF(HF, oF)
-          })
-        }
-      }
-      const WF = jF.killer.id !== jF.victim.id && FF.get("leaderboard").some((FF => {
-        let [pF] = FF;
-        return pF === jF.killer.id
-      }));
-      return FF.get("finalKills").some((FF => {
-        let {
-          at: HF,
-          wire: oF
-        } = FF;
-        return oF[4] === jF.victim.id && (!WF || oF[1] === jF.killer.id) && Math.abs(HF - pF) < 1e3
-      })) ? {
-        tag: HF(`${DF}finalTag`),
-        className: null,
-        victimName: null
-      } : null
-    }
-
-    function hj(FF) {
+    function kX(VV) {
       let {
-        store: jF
-      } = FF;
-      const pF = (0, JF.i)(jF, "hud"),
-        oF = (0, sF.j)(),
-        vF = Jj(jF),
+        store: XV
+      } = VV;
+      const PV = (0, eV.g)(XV, "hud"),
+        pV = (0, TV.k)(),
+        fV = cX(XV),
         {
-          t: WF
-        } = (0, iF.C)();
-      ! function(FF, jF) {
-        (0, HF.useEffect)((() => (0, kF.s)({
-          mark: (pF, HF) => Dj(FF, pF, HF, jF)
-        })), [FF, jF]), (0, rF.h)(UF("finalKills"), kF.p)
-      }(jF, WF);
-      const tF = pF.wire;
-      if (!tF || "match" !== tF[0] || oF) return null;
-      const KF = tF[4];
-      return (0, MF.jsxs)("div", {
+          t: IV
+        } = (0, kV.F)();
+      ! function(VV, XV) {
+        (0, tV.useEffect)((() => (0, hV.u)({
+          mark: (PV, tV) => function(VV, XV, PV, tV) {
+            const pV = null === XV.victim.id ? (0, sV.C)(XV.withItem) : null;
+            if (null !== pV) return {
+              tag: null,
+              className: "BedwarsBedRow",
+              victimName: tV(`${sV.f}bedRow`, {
+                team: (0, sV.n)(tV, pV)
+              })
+            };
+            const fV = XV.killer.id !== XV.victim.id && VV.get("leaderboard").some((VV => {
+              let [PV] = VV;
+              return PV === XV.killer.id
+            }));
+            return VV.get("finalKills").some((VV => {
+              let {
+                at: tV,
+                wire: pV
+              } = VV;
+              return pV[4] === XV.victim.id && (!fV || pV[1] === XV.killer.id) && Math.abs(tV - PV) < 1e3
+            })) ? {
+              tag: tV(`${sV.f}finalTag`),
+              className: null,
+              victimName: null
+            } : null
+          }(VV, PV, tV, XV)
+        })), [VV, XV]), (0, oV.f)(iV("finalKills"), hV.m)
+      }(XV, IV);
+      const SV = PV.wire;
+      if (!SV || "match" !== SV[0] || pV) return null;
+      const gV = SV[4];
+      return (0, YV.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, MF.jsx)(oj, {
-          hud: pF,
-          wire: tF,
-          moments: vF
-        }), !KF && (0, MF.jsxs)(MF.Fragment, {
-          children: [(0, MF.jsx)(sj, {}), (0, MF.jsx)(pj, {
-            moments: vF
+        children: [(0, YV.jsx)(AV, {
+          hud: PV,
+          wire: SV,
+          moments: fV
+        }), !gV && (0, YV.jsxs)(YV.Fragment, {
+          children: [(0, YV.jsx)(IX, {}), (0, YV.jsx)(RV, {
+            moments: fV
           })]
         })]
       })
     }
-    var bj = pF(41726),
-      Oj = pF(36211),
-      Yj = pF(41728),
-      Xj = pF(41746);
-    const Qj = {
-      void: `${TF}diedVoid`,
-      fall: `${TF}diedFall`,
-      mob: `${TF}diedMob`,
+    var LX = PV(42294),
+      TX = PV(36620),
+      wX = PV(42302),
+      nX = PV(42309);
+    const eX = {
+      void: `${UV}diedVoid`,
+      fall: `${UV}diedFall`,
+      mob: `${UV}diedMob`,
       other: "respawnPage:youDied"
     };
 
-    function mj(FF) {
-      var jF;
+    function sX(VV) {
+      var XV;
       let {
-        store: pF,
-        state: HF
-      } = FF;
+        store: PV,
+        state: tV
+      } = VV;
       const {
-        t: oF
-      } = (0, iF.C)(), vF = (0, sF.l)(), WF = (0, Xj.d)((0, JF.i)(pF, "death"), HF.alive), tF = (0, JF.i)(pF, "hud").wire, KF = xF(pF);
-      (0, Oj.d)(HF.showing);
-      const [, CF = "other", qF = "", gF = "", lF = "", yF = "", RF = []] = null !== WF && void 0 !== WF ? WF : [], DF = "player" === CF && "" !== qF, hF = null === tF || void 0 === tF || null === (jF = tF[5].find((FF => {
-        let [jF] = FF;
-        return jF === tF[3]
-      }))) || void 0 === jF ? void 0 : jF[1], OF = DF && (0, MF.jsxs)(MF.Fragment, {
-        children: [yF && (0, MF.jsxs)(MF.Fragment, {
-          children: [(0, MF.jsx)("span", {
+        t: pV
+      } = (0, kV.F)(), fV = (0, TV.n)(), IV = (0, nX.d)((0, eV.g)(PV, "death"), tV.alive), SV = (0, eV.g)(PV, "hud").wire, gV = lV(PV);
+      (0, TX.d)(tV.showing);
+      const [, ZV = "other", cV = "", bV = "", LV = "", nV = "", CV = []] = null !== IV && void 0 !== IV ? IV : [], FV = "player" === ZV && "" !== cV, KV = null === SV || void 0 === SV || null === (XV = SV[5].find((VV => {
+        let [XV] = VV;
+        return XV === SV[3]
+      }))) || void 0 === XV ? void 0 : XV[1], rV = FV && (0, YV.jsxs)(YV.Fragment, {
+        children: [nV && (0, YV.jsxs)(YV.Fragment, {
+          children: [(0, YV.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, MF.jsx)(ZF.c, {
-              itemName: yF,
+            children: (0, YV.jsx)(wV.e, {
+              itemName: nV,
               amount: 0
             })
-          }), (0, MF.jsx)("span", {
-            children: yF
-          }), (0, MF.jsx)("span", {
+          }), (0, YV.jsx)("span", {
+            children: nV
+          }), (0, YV.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, MF.jsx)(aF, {
-          team: lF
-        }), (0, MF.jsx)("span", {
-          children: YF(oF, lF)
+        }), (0, YV.jsx)(OV, {
+          team: LV
+        }), (0, YV.jsx)("span", {
+          children: (0, sV.n)(pV, LV)
         })]
-      }), XF = !DF && "" !== gF && oF(`${TF}lastHitBy`, {
-        name: vF(gF)
+      }), WV = !FV && "" !== bV && pV(`${UV}lastHitBy`, {
+        name: fV(bV)
       });
-      return (0, MF.jsxs)("div", {
+      return (0, YV.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: DF ? bF(lF) : void 0,
-        children: [KF && (0, MF.jsx)("div", {
+        style: FV ? (0, sV.o)(LV) : void 0,
+        children: [gV && (0, YV.jsx)("div", {
           className: "BedwarsDeathResult",
-          children: (0, MF.jsx)(fF, {
-            result: KF
+          children: (0, YV.jsx)(EV, {
+            result: gV
           })
-        }), (0, MF.jsx)(Yj.d, {
-          killerId: DF ? qF : null,
-          eyebrow: DF && oF(`${TF}killedBy`),
-          title: DF ? vF(gF) : oF(Qj["player" === CF ? "other" : CF]),
-          detail: OF || XF,
-          state: HF
-        }), (0, MF.jsxs)("div", {
+        }), (0, YV.jsx)(wX.c, {
+          killerId: FV ? cV : null,
+          eyebrow: FV && pV(`${UV}killedBy`),
+          title: FV ? fV(bV) : pV(eX["player" === ZV ? "other" : ZV]),
+          detail: rV || WV,
+          state: tV
+        }), (0, YV.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [tF && hF && (0, MF.jsxs)("span", {
-            className: zF()("BedwarsDeathChip SmallTextBold", "gone" === hF ? "Bad" : "Good"),
-            children: [(0, MF.jsx)(aF, {
-              team: tF[3],
-              gone: "gone" === hF
-            }), oF("gone" === hF ? `${TF}bedGoneLastLife` : `${TF}bedSafe`)]
-          }), WF && RF.map((FF => (0, MF.jsx)(Ij, {
-            loss: FF
-          }, FF[0]))), WF && 0 === RF.length && (0, MF.jsx)("span", {
+          children: [SV && KV && (0, YV.jsxs)("span", {
+            className: jV()("BedwarsDeathChip SmallTextBold", "gone" === KV ? "Bad" : "Good"),
+            children: [(0, YV.jsx)(OV, {
+              team: SV[3],
+              gone: "gone" === KV
+            }), pV("gone" === KV ? `${UV}bedGoneLastLife` : `${UV}bedSafe`)]
+          }), IV && CV.map((VV => (0, YV.jsx)(YX, {
+            loss: VV
+          }, VV[0]))), IV && 0 === CV.length && (0, YV.jsx)("span", {
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: oF(`${TF}nothingLost`)
+            children: pV(`${UV}nothingLost`)
           })]
-        }), (0, MF.jsx)("div", {
+        }), (0, YV.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: HF.status
+          children: tV.status
         })]
       })
     }
 
-    function Ij(FF) {
+    function YX(VV) {
       let {
-        loss: [jF, pF, HF]
-      } = FF;
+        loss: [XV, PV, tV]
+      } = VV;
       const {
-        t: oF
-      } = (0, iF.C)();
-      return (0, MF.jsxs)("span", {
+        t: pV
+      } = (0, kV.F)();
+      return (0, YV.jsxs)("span", {
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== HF && (0, MF.jsx)("span", {
+        children: ["" !== tV && (0, YV.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, MF.jsx)(ZF.c, {
-            itemName: `${HF} ${jF}`,
+          children: (0, YV.jsx)(wV.e, {
+            itemName: `${tV} ${XV}`,
             amount: 0
           })
-        }), oF(`${TF}tool_${jF}`), ": ", (0, MF.jsx)("s", {
-          children: pF
-        }), "" !== HF && ` \u2192 ${HF}`]
+        }), pV(`${UV}tool_${XV}`), ": ", (0, YV.jsx)("s", {
+          children: PV
+        }), "" !== tV && ` \u2192 ${tV}`]
       })
     }
 
-    function Mj(FF) {
-      var jF;
+    function UX(VV) {
+      var XV;
       let {
-        store: pF,
-        actions: HF,
-        showing: oF
-      } = FF;
+        store: PV,
+        actions: tV,
+        showing: pV
+      } = VV;
       const {
-        t: vF
-      } = (0, iF.C)(), WF = (0, JF.i)(pF, "hud").wire, tF = (0, JF.i)(pF, "eliminations"), KF = (0, JF.i)(pF, "leaderboard"), zF = xF(pF), CF = (0, sF.i)(), gF = null !== WF && (null !== zF || "match" === WF[0] && WF[4]) && "" !== WF[3];
-      if ((0, Oj.d)(oF && gF), !WF || !gF) return (0, MF.jsx)(MF.Fragment, {
-        children: HF
+        t: fV
+      } = (0, kV.F)(), IV = (0, eV.g)(PV, "hud").wire, SV = (0, eV.g)(PV, "eliminations"), gV = (0, eV.g)(PV, "leaderboard"), jV = lV(PV), ZV = (0, TV.h)(), bV = null !== IV && (null !== jV || "match" === IV[0] && IV[4]) && "" !== IV[3];
+      if ((0, TX.d)(pV && bV), !IV || !bV) return (0, YV.jsx)(YV.Fragment, {
+        children: tV
       });
-      const lF = WF[3],
-        ZF = null === (jF = tF.find((FF => FF.wire[1] === lF))) || void 0 === jF ? void 0 : jF.wire,
-        yF = KF.find((FF => FF[0] === CF));
-      return (0, MF.jsxs)("div", {
+      const LV = IV[3],
+        wV = null === (XV = SV.find((VV => VV.wire[1] === LV))) || void 0 === XV ? void 0 : XV.wire,
+        nV = gV.find((VV => VV[0] === ZV));
+      return (0, YV.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, MF.jsxs)("div", {
+        children: [(0, YV.jsxs)("div", {
           className: "BedwarsEliminatedCard",
-          children: [zF && (0, MF.jsx)(fF, {
-            result: zF
-          }), !zF && (0, MF.jsxs)(MF.Fragment, {
-            children: [(0, MF.jsxs)("div", {
+          children: [jV && (0, YV.jsx)(EV, {
+            result: jV
+          }), !jV && (0, YV.jsxs)(YV.Fragment, {
+            children: [(0, YV.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, MF.jsx)(qF.e, {
+              children: [(0, YV.jsx)(cV.e, {
                 name: "skull"
-              }), vF(`${TF}eliminated`)]
-            }), (0, MF.jsxs)("div", {
+              }), fV(`${UV}eliminated`)]
+            }), (0, YV.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [ZF && (0, MF.jsxs)(MF.Fragment, {
-                children: ["#", ZF[2], " ", (0, MF.jsx)("span", {
-                  children: vF(`${TF}ofTeams`, {
-                    teams: String(ZF[3])
+              children: [wV && (0, YV.jsxs)(YV.Fragment, {
+                children: ["#", wV[2], " ", (0, YV.jsx)("span", {
+                  children: fV(`${UV}ofTeams`, {
+                    teams: String(wV[3])
                   })
                 })]
-              }), !ZF && (0, MF.jsx)("span", {
-                children: vF(`${TF}teamPlaysOn`)
+              }), !wV && (0, YV.jsx)("span", {
+                children: fV(`${UV}teamPlaysOn`)
               })]
             })]
-          }), yF && (0, MF.jsxs)("div", {
+          }), nV && (0, YV.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, MF.jsx)(sF.g, {
-              value: String(yF[4]),
-              label: vF(`${TF}finalKills`)
-            }), (0, MF.jsx)(sF.g, {
-              value: String(yF[5]),
-              label: vF(`${TF}bedsBroken`)
-            }), (0, MF.jsx)(sF.g, {
-              value: String(yF[3]),
-              label: vF(`${TF}kills`)
+            children: [(0, YV.jsx)(TV.d, {
+              value: String(nV[4]),
+              label: fV(`${UV}finalKills`)
+            }), (0, YV.jsx)(TV.d, {
+              value: String(nV[5]),
+              label: fV(`${UV}bedsBroken`)
+            }), (0, YV.jsx)(TV.d, {
+              value: String(nV[3]),
+              label: fV(`${UV}kills`)
             })]
           })]
-        }), (0, MF.jsx)("div", {
+        }), (0, YV.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: HF
+          children: tV
         })]
       })
     }
-    var Tj = pF(2420),
-      Lj = pF(36173),
-      xj = pF(38989),
-      fj = pF(38996),
-      aj = pF(1665),
-      Vj = pF(36028),
-      Ej = pF(5687),
-      dj = pF(41737);
+    var CX = PV(2619),
+      lX = PV(36572),
+      EX = PV(39519),
+      OX = PV(39528),
+      FX = PV(1736),
+      KX = PV(36429),
+      rX = PV(5843),
+      WX = PV(42306);
 
-    function nj(FF) {
-      var jF;
+    function dX(VV) {
+      var XV;
       let {
-        store: pF
-      } = FF;
-      const oF = (0, JF.i)(pF, "roundEnd"),
-        [vF, , , WF = ""] = null !== (jF = (0, JF.i)(pF, "hud").wire) && void 0 !== jF ? jF : [],
-        tF = (0, CF.h)("localPlayerAlive"),
-        KF = (0, yF.h)(oF.lobbyAt),
-        zF = (0, sF.j)(),
-        [qF, gF] = (0, HF.useState)(0),
+        store: PV
+      } = VV;
+      const pV = (0, eV.g)(PV, "roundEnd"),
+        [fV, , , IV = ""] = null !== (XV = (0, eV.g)(PV, "hud").wire) && void 0 !== XV ? XV : [],
+        SV = (0, ZV.h)("localPlayerAlive"),
+        gV = (0, nV.g)(pV.lobbyAt),
+        jV = (0, TV.k)(),
+        [cV, bV] = (0, tV.useState)(0),
         {
-          isUiHidden: iF
-        } = (0, PF.p)(["isUiHidden"]),
-        lF = !1 === (0, xj.j)(),
-        ZF = "roundEnd" === oF.wire[0] && "ended" === vF && tF && KF > 0 && !zF && qF !== oF.lobbyAt && !iF && lF;
-      return (0, Oj.h)(ZF), (0, MF.jsx)(Vj.b, {
-        showing: ZF,
+          isUiHidden: kV
+        } = (0, qV.k)(["isUiHidden"]),
+        LV = !1 === (0, EX.d)(),
+        wV = "roundEnd" === pV.wire[0] && "ended" === fV && SV && gV > 0 && !jV && cV !== pV.lobbyAt && !kV && LV;
+      return (0, TX.m)(wV), (0, YV.jsx)(KX.b, {
+        showing: wV,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === oF.wire[0] && (0, MF.jsx)(Bj, {
-          wire: oF.wire,
-          myTeam: WF,
-          secondsLeft: KF,
+        children: "roundEnd" === pV.wire[0] && (0, YV.jsx)(aX, {
+          wire: pV.wire,
+          myTeam: IV,
+          secondsLeft: gV,
           close: () => {
-            gF(oF.lobbyAt)
+            bV(pV.lobbyAt)
           }
         })
       })
     }
 
-    function Bj(FF) {
+    function aX(VV) {
       let {
-        wire: jF,
-        myTeam: pF,
-        secondsLeft: oF,
-        close: vF
-      } = FF;
+        wire: XV,
+        myTeam: PV,
+        secondsLeft: pV,
+        close: fV
+      } = VV;
       const {
-        t: WF
-      } = (0, iF.C)(), tF = (0, fj.c)(), KF = (0, Lj.l)(), [CF] = (0, HF.useState)((() => performance.now())), gF = (0, Oj.f)(CF), [, lF, , ZF, yF, JF, RF, DF, hF, OF] = jF;
-      return (0, MF.jsx)(Ej.b, {
-        close: vF,
+        t: IV
+      } = (0, kV.F)(), SV = (0, OX.c)(), gV = (0, lX.h)(), [ZV] = (0, tV.useState)((() => performance.now())), bV = (0, TX.i)(ZV), [, LV, , wV, nV, eV, lV, EV, OV, FV] = XV;
+      return (0, YV.jsx)(rX.c, {
+        close: fV,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, MF.jsxs)("section", {
-          className: zF()("BedwarsResults", "win" === lF ? "Won" : "Lost"),
+        children: (0, YV.jsxs)("section", {
+          className: jV()("BedwarsResults", "win" === LV ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, MF.jsxs)("header", {
+          children: [(0, YV.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, MF.jsx)(sF.f, {
-              children: LF(WF, jF)
-            }), "spectated" !== lF && "" !== ZF && (0, MF.jsx)("div", {
+            children: [(0, YV.jsx)(TV.c, {
+              children: CV(IV, XV)
+            }), "spectated" !== LV && "" !== wV && (0, YV.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: bF(ZF),
-              children: WF(`${TF}teamWins`, {
-                team: YF(WF, ZF)
+              style: (0, sV.o)(wV),
+              children: IV(`${UV}teamWins`, {
+                team: (0, sV.n)(IV, wV)
               })
             })]
-          }), (0, MF.jsxs)("div", {
+          }), (0, YV.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [JF && (0, MF.jsx)(Aj, {
-              mvp: JF
-            }), "spectated" !== lF && (0, MF.jsxs)("div", {
+            children: [eV && (0, YV.jsx)(iX, {
+              mvp: eV
+            }), "spectated" !== LV && (0, YV.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, MF.jsx)(sF.g, {
-                value: String(DF),
-                label: WF(`${TF}finalKills`)
-              }), (0, MF.jsx)(sF.g, {
-                value: String(hF),
-                label: WF(`${TF}bedsBroken`)
-              }), (0, MF.jsx)(sF.g, {
-                value: String(RF),
-                label: WF(`${TF}kills`)
+              children: [(0, YV.jsx)(TV.d, {
+                value: String(EV),
+                label: IV(`${UV}finalKills`)
+              }), (0, YV.jsx)(TV.d, {
+                value: String(OV),
+                label: IV(`${UV}bedsBroken`)
+              }), (0, YV.jsx)(TV.d, {
+                value: String(lV),
+                label: IV(`${UV}kills`)
               })]
-            }), yF.length > 0 && (0, MF.jsx)("ol", {
+            }), nV.length > 0 && (0, YV.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: yF.map((FF => (0, MF.jsx)(Uj, {
-                entry: FF,
-                mine: FF[0] === pF && "spectated" !== lF
-              }, FF[0])))
+              children: nV.map((VV => (0, YV.jsx)(zX, {
+                entry: VV,
+                mine: VV[0] === PV && "spectated" !== LV
+              }, VV[0])))
             })]
-          }), (0, MF.jsxs)("div", {
+          }), (0, YV.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, MF.jsxs)(aj.H, {
-              onClick: Tj.f,
-              disabled: !gF,
+            children: [(0, YV.jsxs)(FX.I, {
+              onClick: CX.e,
+              disabled: !bV,
               touchPressOn: "pointerup",
-              children: [(0, MF.jsx)(qF.e, {
+              children: [(0, YV.jsx)(cV.e, {
                 name: "door-open"
-              }), " ", WF(`${TF}leave`)]
-            }), (0, MF.jsx)(aj.f, {
-              onClick: vF,
-              disabled: !gF,
+              }), " ", IV(`${UV}leave`)]
+            }), (0, YV.jsx)(FX.d, {
+              onClick: fV,
+              disabled: !bV,
               touchPressOn: "pointerup",
-              children: WF("sessionBasedGame:stayInLobby")
-            }), (0, MF.jsxs)(aj.l, {
+              children: IV("sessionBasedGame:stayInLobby")
+            }), (0, YV.jsxs)(FX.k, {
               className: "BedwarsResultsPlayAgain",
-              onClick: tF,
-              disabled: !gF,
+              onClick: SV,
+              disabled: !bV,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, MF.jsx)(dj.c, {
-                secondsLeft: oF,
-                totalSeconds: Math.round(OF / 1e3),
+              children: [(0, YV.jsx)(WX.e, {
+                secondsLeft: pV,
+                totalSeconds: Math.round(FV / 1e3),
                 done: !1
-              }), WF("respawnPage:playAgain")]
+              }), IV("respawnPage:playAgain")]
             })]
-          }), null !== KF && (0, MF.jsx)(Lj.k, {
-            offer: KF
+          }), null !== gV && (0, YV.jsx)(lX.g, {
+            offer: gV
           })]
         })
       })
     }
 
-    function Aj(FF) {
+    function iX(VV) {
       let {
-        mvp: [jF, pF, HF, , , oF, vF]
-      } = FF;
+        mvp: [XV, PV, tV, , , pV, fV]
+      } = VV;
       const {
-        t: WF
-      } = (0, iF.C)(), tF = (0, sF.l)();
-      return (0, MF.jsxs)("div", {
+        t: IV
+      } = (0, kV.F)(), SV = (0, TV.n)();
+      return (0, YV.jsxs)("div", {
         className: "BedwarsResultsMvp",
-        style: bF(HF),
-        children: [(0, MF.jsx)("span", {
+        style: (0, sV.o)(tV),
+        children: [(0, YV.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, MF.jsx)(qF.e, {
+          children: (0, YV.jsx)(cV.e, {
             name: "crown"
           })
-        }), (0, MF.jsx)("div", {
+        }), (0, YV.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, MF.jsx)(sF.b, {
-            playerId: jF
+          children: (0, YV.jsx)(TV.b, {
+            playerId: XV
           })
-        }), (0, MF.jsx)("div", {
+        }), (0, YV.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: WF(`${TF}mvp`)
-        }), (0, MF.jsx)("div", {
+          children: IV(`${UV}mvp`)
+        }), (0, YV.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: tF(pF)
-        }), (0, MF.jsx)("div", {
+          children: SV(PV)
+        }), (0, YV.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: WF(`${TF}mvpStats`, {
-            finalKills: String(oF),
-            beds: String(vF)
+          children: IV(`${UV}mvpStats`, {
+            finalKills: String(pV),
+            beds: String(fV)
           })
         })]
       })
     }
 
-    function Uj(FF) {
+    function zX(VV) {
       let {
-        entry: [jF, pF],
-        mine: HF
-      } = FF;
+        entry: [XV, PV],
+        mine: tV
+      } = VV;
       const {
-        t: oF
-      } = (0, iF.C)();
-      return (0, MF.jsxs)("li", {
-        className: zF()("BedwarsResultsPlace SmallTextBold", {
-          Mine: HF
+        t: pV
+      } = (0, kV.F)();
+      return (0, YV.jsxs)("li", {
+        className: jV()("BedwarsResultsPlace SmallTextBold", {
+          Mine: tV
         }),
-        style: bF(jF),
-        children: [(0, MF.jsxs)("span", {
+        style: (0, sV.o)(XV),
+        children: [(0, YV.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", pF]
-        }), (0, MF.jsx)(aF, {
-          team: jF
-        }), (0, MF.jsx)("span", {
+          children: ["#", PV]
+        }), (0, YV.jsx)(OV, {
+          team: XV
+        }), (0, YV.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: YF(oF, jF)
+          children: (0, sV.n)(pV, XV)
         })]
       })
     }
 
-    function ej(FF) {
-      var jF, pF;
+    function uX(VV) {
+      var XV, PV;
       let {
-        store: oF
-      } = FF;
-      const WF = "lobby" !== (null !== (jF = null === (pF = (0, JF.i)(oF, "hud").wire) || void 0 === pF ? void 0 : pF[0]) && void 0 !== jF ? jF : "lobby");
-      return (0, bj.b)(WF), (0, HF.useEffect)((() => {
-        const FF = (0, vF.N)((FF => (0, MF.jsx)(mj, {
-            store: oF,
-            state: FF
+        store: pV
+      } = VV;
+      const IV = "lobby" !== (null !== (XV = null === (PV = (0, eV.g)(pV, "hud").wire) || void 0 === PV ? void 0 : PV[0]) && void 0 !== XV ? XV : "lobby");
+      return (0, LX.e)(IV), (0, tV.useEffect)((() => {
+        const VV = (0, fV.R)((VV => (0, YV.jsx)(sX, {
+            store: pV,
+            state: VV
           }))),
-          jF = (0, vF.F)(((FF, jF) => (0, MF.jsx)(Mj, {
-            store: oF,
-            actions: FF,
-            showing: jF
+          XV = (0, fV.J)(((VV, XV) => (0, YV.jsx)(UX, {
+            store: pV,
+            actions: VV,
+            showing: XV
           })));
         return () => {
-          FF(), jF()
+          VV(), XV()
         }
-      }), [oF]), (0, MF.jsx)(nj, {
-        store: oF
+      }), [pV]), (0, YV.jsx)(dX, {
+        store: pV
       })
     }
 
-    function Gj(FF) {
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)(hj, {
-          ...FF
-        }), (0, MF.jsx)(ej, {
-          ...FF
-        }), (0, MF.jsx)(cF, {
-          ...FF
+    function vX(VV) {
+      return (0, YV.jsxs)(YV.Fragment, {
+        children: [(0, YV.jsx)(kX, {
+          ...VV
+        }), (0, YV.jsx)(uX, {
+          ...VV
+        }), (0, YV.jsx)(BV, {
+          ...VV
         })]
       })
     }
-    const Sj = "BedwarsUi",
-      wj = function(FF, jF, pF) {
-        let KF;
-        const zF = new eF;
-        let CF = null,
-          qF = null;
+    const DX = "BedwarsUi",
+      BX = function(VV, XV, PV) {
+        let gV;
+        const jV = new zV;
+        let ZV = null,
+          cV = null;
         return {
           plugins: {
-            placeAgainstBeds: (0, WF.d)()
+            placeAgainstBeds: (0, IV.d)()
           },
-          onCreate: FF => {
-            KF = FF, document.body.classList.add(Sj), qF = (0, tF.d)(KF), CF = (0, vF.P)((0, HF.createElement)(Gj, {
-              store: zF,
-              votes: qF
+          onCreate: VV => {
+            gV = VV, document.body.classList.add(DX), cV = (0, SV.g)(gV), ZV = (0, fV.U)((0, tV.createElement)(vX, {
+              store: jV,
+              votes: cV
             }), {
-              content: (0, HF.createElement)(VF, {
-                store: zF,
-                variation: pF
+              content: (0, tV.createElement)(FV, {
+                store: jV,
+                variation: PV
               })
             })
           },
           onClose: () => {
-            var FF, jF;
-            document.body.classList.remove(Sj), null === (FF = CF) || void 0 === FF || FF(), CF = null, null === (jF = qF) || void 0 === jF || jF.dispose(), qF = null
+            var VV, XV;
+            document.body.classList.remove(DX), null === (VV = ZV) || void 0 === VV || VV(), ZV = null, null === (XV = cV) || void 0 === XV || XV.dispose(), cV = null
           },
-          onReceivedMessageFromServer: (FF, jF) => {
-            if (zF.Qq(FF, jF), FF === oF) {
-              var pF;
-              const FF = zF.get("lobby").wire;
-              null === (pF = qF) || void 0 === pF || pF.onCards("lobby" === FF[0] ? FF[7] : [])
+          onReceivedMessageFromServer: (VV, XV) => {
+            if (jV.Oc(VV, XV), VV === pV) {
+              var PV;
+              const VV = jV.get("lobby").wire;
+              null === (PV = cV) || void 0 === PV || PV.onCards("lobby" === VV[0] ? VV[7] : [])
             }
           },
-          onPlayerAltAction: (FF, jF, pF, HF, oF, vF) => {
-            ((FF, jF) => {
-              if (!jF || "Mesh" !== KF.getEntityType(jF)) return;
-              const pF = KF.getEntityName(jF);
-              "Upgrades" === pF ? KF.openShop(FF, !1, "Upgrades") : "Items" === pF && KF.openShop(FF, !1, "Recommended")
-            })(FF, vF)
+          onPlayerAltAction: (VV, XV, PV, tV, pV, fV) => {
+            ((VV, XV) => {
+              if (!XV || "Mesh" !== gV.getEntityType(XV)) return;
+              const PV = gV.getEntityName(XV);
+              "Upgrades" === PV ? gV.openShop(VV, !1, "Upgrades") : "Items" === PV && gV.openShop(VV, !1, "Recommended")
+            })(VV, fV)
           }
         }
       }
   },
-  40351: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => tF
+  36484: (VV, XV, PV) => {
+    PV.d(XV, {
+      C: () => gV,
+      D: () => ZV,
+      F: () => nV,
+      b: () => fV,
+      f: () => pV,
+      i: () => SV,
+      j: () => cV,
+      n: () => jV,
+      o: () => IV,
+      q: () => LV,
+      t: () => TV,
+      u: () => eV,
+      y: () => bV
     });
-    var HF = pF(362),
-      oF = pF(39274),
-      vF = pF(5639);
-    const WF = ["Leaf Bed", "_Leaf Bed Head", ...HF.Uc.flatMap((FF => [`${FF} Bed`, `_${FF} Bed Head`, `${FF} Strongbed`, `_${FF} Strongbed Head`]))];
+    var tV = PV(411);
+    const pV = "bedwarsHud:",
+      fV = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function tF() {
-      let FF;
+    function IV(VV) {
+      if ("" !== VV) return {
+        "--team": (0, tV.cb)(VV),
+        "--teamText": (0, tV.fb)(VV)
+      }
+    }
+
+    function SV(VV) {
+      return `${(0,tV.$)(VV)} Bed`
+    }
+
+    function gV(VV) {
+      const XV = /^_?(\w+) Bed$/.exec(VV);
+      return XV ? (0, tV.Q)(XV[1]) : null
+    }
+
+    function jV(VV, XV) {
+      return VV(`${pV}team_${XV}`)
+    }
+
+    function ZV(VV, XV) {
+      return [...VV.filter((VV => {
+        let [PV] = VV;
+        return PV === XV
+      })), ...VV.filter((VV => {
+        let [PV] = VV;
+        return PV !== XV
+      }))]
+    }
+
+    function cV(VV, XV) {
+      return VV(`${pV}phase_${XV}`)
+    }
+
+    function bV(VV) {
+      switch (VV) {
+        case "moonstone2":
+        case "moonstone3":
+          return "Moonstone";
+        case "diamond2":
+        case "diamond3":
+          return "Diamond";
+        case "bedsGone":
+          return "Red Bed";
+        case "unfortifyBeds":
+          return null
+      }
+    }
+    const kV = new Set(["armour", "damage", "generator"]);
+
+    function LV(VV, XV, PV) {
+      return kV.has(XV) ? VV(`${pV}upgrade_${XV}`, {
+        level: (0, tV.U)(PV)
+      }) : VV("alarm" === XV && PV >= 2 ? `${pV}upgrade_recallAlarm` : `${pV}upgrade_${XV}`)
+    }
+
+    function TV(VV) {
+      return VV.chest ? null : fV.map((XV => {
+        let PV = 0;
+        for (const pV of VV.player) {
+          var tV;
+          if ((null === pV || void 0 === pV ? void 0 : pV.name) === XV) PV += null !== (tV = pV.amount) && void 0 !== tV ? tV : 1
+        }
+        return PV
+      })).join(",")
+    }
+
+    function wV(VV) {
+      return VV.split(",").map(Number)
+    }
+
+    function nV(VV, XV) {
+      const PV = null === XV ? void 0 : wV(XV);
+      return Object.fromEntries(fV.map(((XV, tV) => {
+        var pV;
+        const fV = VV[XV],
+          IV = null !== (pV = null === fV || void 0 === fV ? void 0 : fV.amount) && void 0 !== pV ? pV : 0,
+          SV = null === fV || void 0 === fV ? void 0 : fV.inventoryAmount;
+        return [XV, PV && void 0 !== SV ? Math.max(0, IV + PV[tV] - SV) : IV]
+      })))
+    }
+
+    function eV(VV, XV) {
+      const PV = wV(XV);
+      return fV.every(((XV, tV) => {
+        var pV;
+        return (null === (pV = VV[XV]) || void 0 === pV ? void 0 : pV.inventoryAmount) === PV[tV]
+      }))
+    }
+  },
+  40929: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV
+    });
+    var tV = PV(411),
+      pV = PV(39830),
+      fV = PV(5785);
+    const IV = ["Leaf Bed", "_Leaf Bed Head", ...tV.Zc.flatMap((VV => [`${VV} Bed`, `_${VV} Bed Head`, `${VV} Strongbed`, `_${VV} Strongbed Head`]))];
+
+    function SV() {
+      let VV;
       return {
-        onCreate(jF) {
-          FF = jF
+        onCreate(XV) {
+          VV = XV
         },
-        altVetoBlocks: WF,
-        onPlayerAttemptAltAction(jF, pF, HF, WF, tF, KF) {
-          var zF;
-          if ((0, oF.c)(FF.getMetaInfo(tF).rootName) && !FF.isEntityInteractable(KF) && (0, vF.h)(null === (zF = FF.cHF(jF)) || void 0 === zF ? void 0 : zF.typeObj.type)) return "preventAction"
+        altVetoBlocks: IV,
+        onPlayerAttemptAltAction(XV, PV, tV, IV, SV, gV) {
+          var jV;
+          if ((0, pV.e)(VV.getMetaInfo(SV).rootName) && !VV.isEntityInteractable(gV) && (0, fV.f)(null === (jV = VV.HtV(XV)) || void 0 === jV ? void 0 : jV.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  41714: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF
+  42284: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => SV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(38984),
-      WF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(39510),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        place: jF,
-        hidden: pF = !1,
-        children: HF
-      } = FF;
-      return "OverHotbar" !== jF ? (0, WF.jsx)("div", {
-        className: oF()("ClientGameCentreSlot", jF, {
-          Hidden: pF
+        place: XV,
+        hidden: PV = !1,
+        children: tV
+      } = VV;
+      return "OverHotbar" !== XV ? (0, IV.jsx)("div", {
+        className: pV()("ClientGameCentreSlot", XV, {
+          Hidden: PV
         }),
-        children: HF
-      }) : (0, WF.jsx)(vF.h, {
-        children: (0, WF.jsx)("div", {
+        children: tV
+      }) : (0, IV.jsx)(fV.g, {
+        children: (0, IV.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, WF.jsx)("div", {
+          children: (0, IV.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: HF
+            children: tV
           })
         })
       })
     }
   },
-  41703: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => tF
+  42264: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV
     });
-    var HF = pF(38984),
-      oF = pF(2259),
-      vF = pF(41688),
-      WF = pF(1429);
+    var tV = PV(39510),
+      pV = PV(2337),
+      fV = PV(42250),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        status: jF,
-        cards: pF
-      } = FF;
-      const tF = (0, oF.h)("localPlayerAlive");
-      return (0, vF.j)() ? null : (0, WF.jsxs)(WF.Fragment, {
-        children: [jF, tF && pF && (0, WF.jsx)(HF.h, {
-          children: pF
+        status: XV,
+        cards: PV
+      } = VV;
+      const SV = (0, pV.h)("localPlayerAlive");
+      return (0, fV.k)() ? null : (0, IV.jsxs)(IV.Fragment, {
+        children: [XV, SV && PV && (0, IV.jsx)(tV.g, {
+          children: PV
         })]
       })
     }
   },
-  41706: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => sF,
-      e: () => yF,
-      i: () => iF,
-      k: () => ZF
+  42269: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => TV,
+      g: () => nV,
+      j: () => kV,
+      m: () => wV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(1550),
-      tF = pF(36217),
-      KF = pF(39019),
-      zF = pF(20),
-      CF = pF(1314),
-      qF = pF(1429);
-    const gF = 10;
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(1596),
+      SV = PV(36623),
+      gV = PV(39555),
+      jV = PV(24),
+      ZV = PV(1338),
+      cV = PV(1452);
+    const bV = 10;
 
-    function iF(FF) {
+    function kV(VV) {
       let {
-        waiting: jF,
-        startsAt: pF,
-        children: oF
-      } = FF;
-      const [vF, WF] = (0, HF.useState)(null), [KF, zF] = (0, HF.useState)(null), CF = (0, tF.m)(vF, KF);
-      return (0, qF.jsx)("div", {
-        ref: zF,
+        waiting: XV,
+        startsAt: PV,
+        children: pV
+      } = VV;
+      const [fV, IV] = (0, tV.useState)(null), [gV, jV] = (0, tV.useState)(null), ZV = (0, SV.n)(fV, gV);
+      return (0, cV.jsx)("div", {
+        ref: jV,
         className: "LobbyStatusContainer",
-        style: null === CF ? void 0 : {
-          top: CF
+        style: null === ZV ? void 0 : {
+          top: ZV
         },
-        children: (0, qF.jsxs)("div", {
-          ref: WF,
+        children: (0, cV.jsxs)("div", {
+          ref: IV,
           className: "LobbyStatus",
-          children: [(0, qF.jsx)(lF, {
-            waiting: jF,
-            startsAt: pF
-          }), void 0 !== oF && (0, qF.jsx)("div", {
+          children: [(0, cV.jsx)(LV, {
+            waiting: XV,
+            startsAt: PV
+          }), void 0 !== pV && (0, cV.jsx)("div", {
             className: "LobbyStatusRow",
-            children: oF
+            children: pV
           })]
         })
       })
     }
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        waiting: jF,
-        startsAt: pF
-      } = FF;
+        waiting: XV,
+        startsAt: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, CF.C)(), oF = (0, KF.h)(jF ? 0 : pF);
-      return (0, qF.jsxs)("div", {
+        t: tV
+      } = (0, ZV.F)(), pV = (0, gV.g)(XV ? 0 : PV);
+      return (0, cV.jsxs)("div", {
         className: "LobbyCountdown",
-        children: [jF && (0, qF.jsx)("span", {
+        children: [XV && (0, cV.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: HF("clientGameLobby:waiting")
-        }), !jF && (0, qF.jsxs)(qF.Fragment, {
-          children: [(0, qF.jsx)("span", {
+          children: tV("clientGameLobby:waiting")
+        }), !XV && (0, cV.jsxs)(cV.Fragment, {
+          children: [(0, cV.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: HF("clientGameLobby:startingIn")
-          }), (0, qF.jsx)("span", {
-            className: vF()("LobbyCountdownTime", {
-              Soon: oF < gF
+            children: tV("clientGameLobby:startingIn")
+          }), (0, cV.jsx)("span", {
+            className: fV()("LobbyCountdownTime", {
+              Soon: pV < bV
             }),
-            children: (0, KF.c)(oF)
+            children: (0, gV.c)(pV)
           })]
         })]
       })
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        count: jF,
-        cap: pF,
-        mine: HF,
-        style: oF,
-        label: WF,
-        className: tF,
-        title: KF
-      } = FF;
+        count: XV,
+        cap: PV,
+        mine: tV,
+        style: pV,
+        label: IV,
+        className: SV,
+        title: gV
+      } = VV;
       const {
-        t: zF
-      } = (0, CF.C)();
-      return (0, qF.jsxs)("span", {
-        className: vF()("LobbyPad", tF, {
-          Mine: HF,
-          Full: jF >= pF
+        t: jV
+      } = (0, ZV.F)();
+      return (0, cV.jsxs)("span", {
+        className: fV()("LobbyPad", SV, {
+          Mine: tV,
+          Full: XV >= PV
         }),
-        style: oF,
-        title: KF,
-        children: [WF, (0, qF.jsx)("span", {
+        style: pV,
+        title: gV,
+        children: [IV, (0, cV.jsx)("span", {
           className: "LobbyPadCount",
-          children: zF("clientGameLobby:teamCount", {
-            count: jF,
-            cap: pF
+          children: jV("clientGameLobby:teamCount", {
+            count: XV,
+            cap: PV
           })
         })]
       })
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        onPad: jF
-      } = FF;
+        onPad: XV
+      } = VV;
       const {
-        t: pF
-      } = (0, CF.C)(), {
-        isTouchScreen: HF
-      } = (0, zF.p)(["isTouchScreen"]);
-      return (0, qF.jsx)("span", {
+        t: PV
+      } = (0, ZV.F)(), {
+        isTouchScreen: tV
+      } = (0, jV.k)(["isTouchScreen"]);
+      return (0, cV.jsx)("span", {
         className: "LobbyTeamHint",
-        children: pF(HF ? "clientGameLobby:teamHintTouch" : jF ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: PV(tV ? "clientGameLobby:teamHintTouch" : XV ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function yF(FF) {
+    function nV(VV) {
       let {
-        count: jF,
-        max: pF
-      } = FF;
+        count: XV,
+        max: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, CF.C)();
-      return (0, qF.jsxs)("span", {
+        t: tV
+      } = (0, ZV.F)();
+      return (0, cV.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, qF.jsx)(WF.e, {
+        children: [(0, cV.jsx)(IV.e, {
           name: "user-group"
-        }), HF("clientGameLobby:players", {
-          count: jF,
-          max: pF
+        }), tV("clientGameLobby:players", {
+          count: XV,
+          max: PV
         })]
       })
     }
   },
-  41681: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF,
-      d: () => KF
+  42234: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => IV,
+      g: () => gV
     });
-    var HF = pF(41684),
-      oF = pF(23),
-      vF = pF(40921);
-    const WF = "clientGame:mapVote";
-    class tF {
-      constructor(FF, jF) {
-        let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vF.e;
-        this.Hq = FF, this.sendCommand = jF, this.pacer = pF, this.view = {
+    var tV = PV(42238),
+      pV = PV(41418),
+      fV = PV(32);
+    const IV = "clientGame:mapVote";
+    class SV {
+      constructor(VV, XV) {
+        this.mZ = VV, this.api = XV, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.cardsKey = "", this.pendingTimer = null, this.unsubscribePacer = void 0, this.vote = FF => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = VV => {
           this.unsent = !0, this.set({
             ...this.view,
-            pending: FF
+            pending: VV
           }), this.flush()
-        }, this.setHidden = FF => {
+        }, this.setHidden = VV => {
           this.set({
             ...this.view,
-            hidden: FF
+            hidden: VV
           })
-        }, this.flush = () => {
-          const FF = this.view.pending;
-          this.unsent && null !== FF && this.pacer.tryStart() && (this.unsent = !1, this.sendCommand(`${HF.d} ${FF}`), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-            this.pendingTimer = null, this.unsent || this.view.pending !== FF || this.set({
-              ...this.view,
-              pending: null
-            })
-          }), 5e3))
-        }, this.unsubscribePacer = pF.subscribe(this.flush)
+        }
       }
       getView() {
         return this.view
       }
-      onCards(FF) {
-        const jF = FF.map((FF => FF[0])).join("\n");
-        if (jF !== this.cardsKey) return this.cardsKey = jF, this.unsent = !1, void this.set({
+      onCards(VV) {
+        const XV = VV.map((VV => VV[0])).join("\n");
+        if (XV !== this.cardsKey) return this.cardsKey = XV, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const pF = this.view.pending;
-        if (null === pF) return;
-        const HF = FF.find((FF => FF[0] === pF));
-        (!HF || HF[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const PV = this.view.pending;
+        if (null === PV) return;
+        const tV = VV.find((VV => VV[0] === PV));
+        (!tV || tV[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
       }
       dispose() {
-        this.unsubscribePacer(), this.pacer.dispose(), this.clearPendingTimer()
+        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+      }
+      flush() {
+        const VV = this.view.pending;
+        this.unsent && null !== VV && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(tV.c, {
+          lobbyMapKey: VV
+        }), this.spacingTimer = setTimeout((() => {
+          this.spacingTimer = null, this.flush()
+        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
+          this.pendingTimer = null, this.unsent || this.view.pending !== VV || this.set({
+            ...this.view,
+            pending: null
+          })
+        }), pV.b))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(FF) {
-        this.view = FF, this.Hq(FF)
+      set(VV) {
+        this.view = VV, this.mZ(VV)
       }
     }
 
-    function KF(FF) {
-      return new tF((FF => {
-        oF.l.Hq(WF, FF, !0)
-      }), (jF => {
-        FF.sendCommand(jF)
-      }))
+    function gV(VV) {
+      return new SV((VV => {
+        fV.j.mZ(IV, VV, !0)
+      }), VV)
     }
   },
-  41709: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => IF
+  42277: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => aV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(3262),
-      tF = pF(41684),
-      KF = pF(3143),
-      zF = pF(1550),
-      CF = pF(3162),
-      qF = pF(2301),
-      gF = pF(3160),
-      iF = pF(1665),
-      lF = pF(6171),
-      sF = pF(3447),
-      ZF = pF(2269),
-      yF = pF(5701),
-      JF = pF(3848),
-      RF = pF(1659),
-      DF = pF(20),
-      hF = pF(2259),
-      bF = pF(1314),
-      OF = pF(1688),
-      YF = pF(41681),
-      XF = pF(1429);
-    const QF = "MapVoteStripOpen",
-      mF = 8;
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(42238),
+      SV = PV(2416),
+      gV = PV(2421),
+      jV = PV(1596),
+      ZV = PV(2445),
+      cV = PV(2448),
+      bV = PV(2412),
+      kV = PV(1736),
+      LV = PV(6345),
+      TV = PV(3633),
+      wV = PV(2349),
+      nV = PV(5858),
+      eV = PV(4036),
+      sV = PV(1728),
+      YV = PV(1458),
+      UV = PV(1470),
+      CV = PV(24),
+      lV = PV(2337),
+      EV = PV(1338),
+      OV = PV(1759),
+      FV = PV(42234),
+      KV = PV(1452);
+    const rV = "MapVoteStripOpen",
+      WV = "mapVoteStrip",
+      dV = 8;
 
-    function IF(FF) {
-      var jF, pF, oF, lF, sF;
+    function aV(VV) {
+      var XV, PV, pV, SV, LV;
       let {
-        maps: hF,
-        myVoteWeight: mF,
-        votes: IF,
-        imageDir: TF,
-        mutationLabel: LF,
-        className: xF
-      } = FF;
+        maps: TV,
+        myVoteWeight: lV,
+        votes: dV,
+        imageDir: aV,
+        mutationLabel: zV,
+        className: uV
+      } = VV;
       const {
-        t: fF
-      } = (0, bF.C)(), aF = (0, KF.usePurchasesAllowed)(), VF = mF > 1, EF = !VF && aF && (0, CF.b)(Date.now()), dF = (0, RF.j)(YF.b, IF.getView()), {
-        isTouchScreen: nF,
-        openInGameMenuName: BF,
-        openEverythingMenuName: AF
-      } = (0, DF.p)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName"]), UF = null !== BF || null !== AF, eF = (0, JF.e)();
-      (0, yF.b)(!0, !nF && !dF.hidden && !UF && !eF, "mapVoteStrip", !0), (0, HF.useEffect)((() => {
-        if (!dF.hidden && !nF) return document.body.classList.add(QF), () => {
-          document.body.classList.remove(QF)
+        t: vV
+      } = (0, EV.F)(), DV = (0, gV.usePurchasesAllowed)(), BV = lV > 1, QV = !BV && DV && (0, ZV.d)(Date.now()), oV = (0, sV.j)(FV.d, dV.getView()), {
+        isTouchScreen: hV,
+        openInGameMenuName: qV,
+        openEverythingMenuName: GV,
+        loadingOverlayVisible: JV
+      } = (0, CV.k)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), NV = null !== qV || null !== GV, RV = (0, eV.c)(), MV = !hV && !oV.hidden && !NV && !RV;
+      (0, nV.b)(!0, MV, WV, !0);
+      const AV = MV && !JV;
+      (0, tV.useEffect)((() => {
+        if (!AV) return;
+        const VV = VV => {
+          var XV;
+          if (!VV.isTrusted || "mouse" !== VV.pointerType || VV.target !== (null === (XV = (0, UV.O)().gameRender()) || void 0 === XV ? void 0 : XV.canvas)) return;
+          const PV = (0, YV.o)();
+          1 === PV.length && PV[0] === WV && (dV.setHidden(!0), (0, YV.p)(WV))
+        };
+        return window.addEventListener("pointerdown", VV, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("pointerdown", VV, {
+            capture: !0
+          })
         }
-      }), [dF.hidden, nF]);
-      const GF = null !== (jF = null !== (pF = dF.pending) && void 0 !== pF ? pF : null === (oF = hF.find((FF => FF[6]))) || void 0 === oF ? void 0 : oF[0]) && void 0 !== jF ? jF : null,
-        SF = null !== (lF = null === (sF = hF.find((FF => FF[0] === GF))) || void 0 === sF ? void 0 : sF[1]) && void 0 !== lF ? lF : null;
-      return dF.hidden ? (0, XF.jsxs)("button", {
+      }), [AV, dV]), (0, tV.useEffect)((() => {
+        if (!oV.hidden && !hV) return document.body.classList.add(rV), () => {
+          document.body.classList.remove(rV)
+        }
+      }), [oV.hidden, hV]);
+      const yV = null !== (XV = null !== (PV = oV.pending) && void 0 !== PV ? PV : null === (pV = TV.find((VV => VV[6]))) || void 0 === pV ? void 0 : pV[0]) && void 0 !== XV ? XV : null,
+        xV = null !== (SV = null === (LV = TV.find((VV => VV[0] === yV))) || void 0 === LV ? void 0 : LV[1]) && void 0 !== SV ? SV : null;
+      return JV ? null : oV.hidden ? (0, KV.jsxs)("button", {
         type: "button",
         className: "MapVoteChip",
         "data-over-keys": "",
-        ...(0, OF.f)((() => {
-          IF.setHidden(!1)
+        ...(0, OV.f)((() => {
+          dV.setHidden(!1)
         }), "pointerup"),
-        children: [(0, XF.jsx)("span", {
+        children: [(0, KV.jsx)("span", {
           className: "MapVoteChipLabel",
-          children: fF("clientGameLobby:mapVote")
-        }), (0, XF.jsx)("span", {
+          children: vV("clientGameLobby:mapVote")
+        }), (0, KV.jsx)("span", {
           className: "MapVoteChipVote",
-          children: null !== SF && void 0 !== SF ? SF : fF("clientGameLobby:notVoted")
-        }), !nF && (0, XF.jsxs)("span", {
+          children: null !== xV && void 0 !== xV ? xV : vV("clientGameLobby:notVoted")
+        }), !hV && (0, KV.jsxs)("span", {
           className: "MapVoteChipShop",
-          children: [fF("clientGameLobby:voteInShop"), (0, XF.jsx)(ZF.e, {
+          children: [vV("clientGameLobby:voteInShop"), (0, KV.jsx)(wV.d, {
             noaAction: "OpenShop",
             padHidesKey: !0
           })]
-        }), (0, XF.jsx)(zF.e, {
+        }), (0, KV.jsx)(jV.e, {
           name: "angle-up"
         })]
-      }) : (0, XF.jsxs)("div", {
-        className: vF()("MapVoteStrip", xF, {
-          Touch: nF
+      }) : (0, KV.jsxs)("div", {
+        className: fV()("MapVoteStrip", uV, {
+          Touch: hV
         }),
         "data-over-keys": "",
-        children: [(0, XF.jsxs)("div", {
+        children: [(0, KV.jsxs)("div", {
           className: "MapVoteHeader",
-          children: [(0, XF.jsx)("span", {
+          children: [(0, KV.jsx)("span", {
             className: "MapVoteTitle",
-            children: fF(nF && EF ? "clientGameLobby:mapVote" : "clientGameLobby:voteTitle")
-          }), (0, XF.jsx)("span", {
+            children: vV(hV && QV ? "clientGameLobby:mapVote" : "clientGameLobby:voteTitle")
+          }), (0, KV.jsx)("span", {
             className: "MapVoteHint",
-            children: fF("clientGameLobby:voteHint")
-          }), EF && (0, XF.jsxs)(iF.q, {
+            children: vV("clientGameLobby:voteHint")
+          }), QV && (0, KV.jsxs)(kV.q, {
             className: "MapVoteHyper",
             touchPressOn: "pointerup",
             onClick: () => {
-              (0, gF.o)("mapVotes", "hyperLimit")
+              (0, bV.c)()
             },
-            children: [(0, XF.jsx)(qF.e, {}), fF(nF ? "clientGameLobby:hyperUpsellShort" : "clientGameLobby:hyperUpsell", {
-              weight: WF.d
-            })]
-          }), (0, XF.jsxs)("button", {
+            children: [(0, KV.jsx)(cV.c, {}), vV("hyperMapVote:getForVote")]
+          }), (0, KV.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, OF.f)((() => {
-              IF.setHidden(!0)
+            ...(0, OV.f)((() => {
+              dV.setHidden(!0)
             }), "pointerup"),
-            children: [fF("clientGameLobby:hide"), (0, XF.jsx)(zF.e, {
+            children: [vV("clientGameLobby:hide"), (0, KV.jsx)(jV.e, {
               name: "angle-down"
             })]
           })]
-        }), (0, XF.jsx)("div", {
+        }), (0, KV.jsx)("div", {
           className: "MapVoteCards",
           style: {
-            "--map-cards": hF.length
+            "--map-cards": TV.length
           },
-          children: hF.map(((FF, jF) => (0, XF.jsx)(MF, {
-            map: FF,
-            chance: (0, tF.h)(hF, jF),
-            mine: GF === FF[0],
-            doubleVote: VF,
-            onVote: IF.vote,
-            showHeads: !nF,
-            imageDir: TF,
-            mutationLabel: LF(FF[3])
-          }, FF[0])))
+          children: TV.map(((VV, XV) => (0, KV.jsx)(iV, {
+            map: VV,
+            chance: (0, IV.e)(TV, XV),
+            mine: yV === VV[0],
+            doubleVote: BV,
+            onVote: dV.vote,
+            showHeads: !hV,
+            imageDir: aV,
+            mutationLabel: zV(VV[3])
+          }, VV[0])))
         })]
       })
     }
 
-    function MF(FF) {
+    function iV(VV) {
       let {
-        map: jF,
-        chance: pF,
-        mine: oF,
-        doubleVote: tF,
-        onVote: KF,
-        showHeads: CF,
-        imageDir: gF,
-        mutationLabel: iF
-      } = FF;
+        map: XV,
+        chance: PV,
+        mine: pV,
+        doubleVote: IV,
+        onVote: gV,
+        showHeads: ZV,
+        imageDir: bV,
+        mutationLabel: kV
+      } = VV;
       const {
-        t: sF
-      } = (0, bF.C)(), [ZF, yF, JF, , RF, , , DF, hF] = jF, [YF, QF] = (0, HF.useState)(!1);
-      return (0, XF.jsxs)("button", {
+        t: TV
+      } = (0, EV.F)(), [wV, nV, eV, , sV, , , YV, UV] = XV, [CV, lV] = (0, tV.useState)(!1);
+      return (0, KV.jsxs)("button", {
         type: "button",
-        className: vF()("MapVoteCard", {
-          Mine: oF
+        className: fV()("MapVoteCard", {
+          Mine: pV
         }),
-        "aria-pressed": oF,
-        ...(0, OF.f)((() => {
-          oF || KF(ZF)
+        "aria-pressed": pV,
+        ...(0, OV.f)((() => {
+          pV || gV(wV)
         }), "pointerup"),
-        children: [(0, XF.jsxs)("div", {
+        children: [(0, KV.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== hF && (0, XF.jsx)(lF.c, {
+          children: [null !== UV && (0, KV.jsx)(LV.d, {
             game: {
-              schematicId: hF
+              schematicId: UV
             }
-          }), null === hF && !YF && (0, XF.jsx)("img", {
+          }), null === UV && !CV && (0, KV.jsx)("img", {
             alt: "",
-            src: `/textures/games/${gF}/${JF}`,
+            src: `/textures/games/${bV}/${eV}`,
             onError: () => {
-              QF(!0)
+              lV(!0)
             }
-          }), RF && (0, XF.jsx)("span", {
+          }), sV && (0, KV.jsx)("span", {
             className: "MapVoteCardNew",
-            children: sF("clientGameLobby:new")
-          }), null !== iF && (0, XF.jsx)("span", {
+            children: TV("clientGameLobby:new")
+          }), null !== kV && (0, KV.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: iF
-          }), oF && (0, XF.jsx)("span", {
+            children: kV
+          }), !pV && (0, KV.jsx)("span", {
+            className: "MapVoteCardVoteLabel",
+            children: TV("clientGameLobby:vote")
+          }), pV && (0, KV.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, XF.jsx)(zF.e, {
+            children: (0, KV.jsx)(jV.e, {
               name: "check"
             })
           })]
-        }), (0, XF.jsxs)("div", {
+        }), (0, KV.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, XF.jsx)("span", {
+          children: [(0, KV.jsx)("span", {
             className: "MapVoteCardName",
-            children: yF
-          }), oF && tF && (0, XF.jsxs)("span", {
+            children: nV
+          }), pV && IV && (0, KV.jsxs)("span", {
             className: "MapVoteCardHyper",
-            title: sF("clientGameLobby:hyperVote", {
-              weight: WF.d
+            title: TV("clientGameLobby:hyperVote", {
+              weight: SV.e
             }),
-            children: [(0, XF.jsx)(qF.e, {}), sF("clientGameLobby:hyperVoteMark", {
-              weight: WF.d
+            children: [(0, KV.jsx)(cV.c, {}), TV("clientGameLobby:hyperVoteMark", {
+              weight: SV.e
             })]
-          }), (0, XF.jsxs)("span", {
+          }), (0, KV.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [DF.length, (0, XF.jsx)(zF.e, {
+            children: [YV.length, (0, KV.jsx)(jV.e, {
               name: "user"
             })]
           })]
-        }), (0, XF.jsx)("div", {
+        }), (0, KV.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, XF.jsx)("i", {
+          children: (0, KV.jsx)("i", {
             style: {
-              width: `${pF}%`
+              width: `${PV}%`
             }
           })
-        }), (0, XF.jsxs)("div", {
+        }), (0, KV.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [CF && (0, XF.jsx)(TF, {
-            voters: DF
-          }), (0, XF.jsx)("span", {
+          children: [ZV && (0, KV.jsx)(zV, {
+            voters: YV
+          }), (0, KV.jsx)("span", {
             className: "MapVoteCardChance",
-            children: sF("clientGameLobby:chance", {
-              percent: pF
+            children: TV("clientGameLobby:chance", {
+              percent: PV
             })
           })]
         })]
       })
     }
 
-    function TF(FF) {
+    function zV(VV) {
       let {
-        voters: jF
-      } = FF;
-      const pF = (0, hF.h)("players");
-      return (0, XF.jsx)("span", {
+        voters: XV
+      } = VV;
+      const PV = (0, lV.h)("players");
+      return (0, KV.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: jF.slice(0, mF).map((FF => {
-          var jF;
-          const HF = null === (jF = pF.byId[FF]) || void 0 === jF ? void 0 : jF.cosmetics;
-          return HF && (0, XF.jsx)(sF.d, {
-            cosmetics: HF
-          }, FF)
+        children: XV.slice(0, dV).map((VV => {
+          var XV;
+          const tV = null === (XV = PV.byId[VV]) || void 0 === XV ? void 0 : XV.cosmetics;
+          return tV && (0, KV.jsx)(TV.b, {
+            cosmetics: tV
+          }, VV)
         }))
       })
     }
   },
-  41686: (FF, jF, pF) => {
-    pF.d(jF, {
-      j: () => gF,
-      c: () => lF,
-      g: () => iF
+  42243: (VV, XV, PV) => {
+    PV.d(XV, {
+      i: () => bV,
+      b: () => LV,
+      f: () => kV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(1550),
-      WF = pF(1665),
-      tF = pF(5687),
-      KF = pF(6179),
-      zF = pF(3581),
-      CF = pF(41688),
-      qF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(1596),
+      IV = PV(1736),
+      SV = PV(5843),
+      gV = PV(6351),
+      jV = PV(3750),
+      ZV = PV(42250),
+      cV = PV(1452);
 
-    function gF(FF) {
+    function bV(VV) {
       let {
-        titleId: jF,
-        title: pF,
-        meta: HF,
-        className: KF,
-        children: CF,
-        footer: gF
-      } = FF;
-      return (0, qF.jsx)(tF.b, {
-        close: zF.n,
+        titleId: XV,
+        title: PV,
+        meta: tV,
+        className: gV,
+        children: ZV,
+        footer: bV
+      } = VV;
+      return (0, cV.jsx)(SV.c, {
+        close: jV.o,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, qF.jsxs)("section", {
-          className: oF()("MatchBoard", KF),
+        children: (0, cV.jsxs)("section", {
+          className: pV()("MatchBoard", gV),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": jF,
-          children: [(0, qF.jsxs)("header", {
+          "aria-labelledby": XV,
+          children: [(0, cV.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [(0, qF.jsxs)("h2", {
-              id: jF,
+            children: [(0, cV.jsxs)("h2", {
+              id: XV,
               className: "SmallTextBold",
-              children: [(0, qF.jsx)(vF.e, {
+              children: [(0, cV.jsx)(fV.e, {
                 name: "list"
-              }), pF]
-            }), (0, qF.jsx)("div", {
+              }), PV]
+            }), (0, cV.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: HF
-            }), (0, qF.jsx)(WF.h, {
+              children: tV
+            }), (0, cV.jsx)(IV.g, {
               className: "MatchBoardClose",
-              onClick: zF.n
+              onClick: jV.o
             })]
-          }), (0, qF.jsx)("div", {
+          }), (0, cV.jsx)("div", {
             className: "MatchBoardColumns",
-            children: CF
-          }), gF && (0, qF.jsx)("footer", {
+            children: ZV
+          }), bV && (0, cV.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: gF
+            children: bV
           })]
         })
       })
     }
 
-    function iF(FF) {
+    function kV(VV) {
       let {
-        columns: jF,
-        teamStyle: pF,
-        rows: HF,
-        getRowKey: vF,
-        renderRow: WF,
-        className: tF
-      } = FF;
-      return (0, qF.jsx)("div", {
-        className: oF()("MatchBoardColumn", tF),
-        style: pF,
-        children: (0, qF.jsx)(KF.c, {
-          className: oF()("MatchBoardTable", {
-            Team: void 0 !== pF
+        columns: XV,
+        teamStyle: PV,
+        rows: tV,
+        getRowKey: fV,
+        renderRow: IV,
+        className: SV
+      } = VV;
+      return (0, cV.jsx)("div", {
+        className: pV()("MatchBoardColumn", SV),
+        style: PV,
+        children: (0, cV.jsx)(gV.c, {
+          className: pV()("MatchBoardTable", {
+            Team: void 0 !== PV
           }),
-          columns: jF,
-          rows: HF,
-          getRowKey: vF,
-          renderRow: WF
+          columns: XV,
+          rows: tV,
+          getRowKey: fV,
+          renderRow: IV
         })
       })
     }
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        playerId: jF,
-        name: pF,
-        mine: HF,
-        dead: vF,
-        values: WF,
-        lead: tF,
-        note: KF,
-        style: zF
-      } = FF;
-      return (0, qF.jsxs)("tr", {
-        className: oF()({
-          Mine: HF,
-          Dead: vF
+        playerId: XV,
+        name: PV,
+        mine: tV,
+        dead: fV,
+        values: IV,
+        lead: SV,
+        note: gV,
+        style: jV
+      } = VV;
+      return (0, cV.jsxs)("tr", {
+        className: pV()({
+          Mine: tV,
+          Dead: fV
         }),
-        style: zF,
-        children: [(0, qF.jsx)("td", {
-          children: (0, qF.jsxs)("span", {
+        style: jV,
+        children: [(0, cV.jsx)("td", {
+          children: (0, cV.jsxs)("span", {
             className: "MatchBoardName",
-            children: [tF, (0, qF.jsx)(CF.b, {
-              playerId: jF
-            }), (0, qF.jsx)("span", {
+            children: [SV, (0, cV.jsx)(ZV.b, {
+              playerId: XV
+            }), (0, cV.jsx)("span", {
               className: "MatchBoardNameText",
-              children: pF
-            }), KF && (0, qF.jsx)("small", {
+              children: PV
+            }), gV && (0, cV.jsx)("small", {
               className: "MatchBoardNote",
-              children: KF
+              children: gV
             })]
           })
-        }), WF.map(((FF, jF) => (0, qF.jsx)("td", {
-          children: FF
-        }, jF)))]
+        }), IV.map(((VV, XV) => (0, cV.jsx)("td", {
+          children: VV
+        }, XV)))]
       })
     }
   },
-  41737: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF
+  42306: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => jV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(1550),
-      WF = pF(1429);
-    const tF = 19,
-      KF = 2 * Math.PI * tF;
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(1596),
+      IV = PV(1452);
+    const SV = 19,
+      gV = 2 * Math.PI * SV;
 
-    function zF(FF) {
+    function jV(VV) {
       let {
-        secondsLeft: jF,
-        totalSeconds: pF,
-        done: HF,
-        className: zF
-      } = FF;
-      const CF = pF > 0 ? Math.min(1, jF / pF) : 0;
-      return (0, WF.jsxs)("div", {
-        className: oF()("MatchCountdownRing", zF),
-        children: [(0, WF.jsxs)("svg", {
+        secondsLeft: XV,
+        totalSeconds: PV,
+        done: tV,
+        className: jV
+      } = VV;
+      const ZV = PV > 0 ? Math.min(1, XV / PV) : 0;
+      return (0, IV.jsxs)("div", {
+        className: pV()("MatchCountdownRing", jV),
+        children: [(0, IV.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, WF.jsx)("circle", {
+          children: [(0, IV.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: tF
-          }), (0, WF.jsx)("circle", {
+            r: SV
+          }), (0, IV.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: tF,
-            strokeDasharray: KF,
-            strokeDashoffset: KF * (1 - (HF ? 0 : CF))
+            r: SV,
+            strokeDasharray: gV,
+            strokeDashoffset: gV * (1 - (tV ? 0 : ZV))
           })]
-        }), (0, WF.jsxs)("b", {
+        }), (0, IV.jsxs)("b", {
           className: "FullyFancyText",
-          children: [HF && (0, WF.jsx)(vF.e, {
+          children: [tV && (0, IV.jsx)(fV.e, {
             name: "check"
-          }), !HF && jF]
+          }), !tV && XV]
         })]
       })
     }
   },
-  41728: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => tF
+  42302: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => SV
     });
-    var HF = pF(1550),
-      oF = pF(41737),
-      vF = pF(41688),
-      WF = pF(1429);
+    var tV = PV(1596),
+      pV = PV(42306),
+      fV = PV(42250),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        killerId: jF,
-        eyebrow: pF,
-        title: tF,
-        detail: KF,
-        state: zF
-      } = FF;
-      return (0, WF.jsxs)("div", {
+        killerId: XV,
+        eyebrow: PV,
+        title: SV,
+        detail: gV,
+        state: jV
+      } = VV;
+      return (0, IV.jsxs)("div", {
         className: "MatchDeathKiller",
-        children: [null !== jF && (0, WF.jsx)("div", {
+        children: [null !== XV && (0, IV.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, WF.jsx)(vF.b, {
-            playerId: jF
+          children: (0, IV.jsx)(fV.b, {
+            playerId: XV
           })
-        }), null === jF && (0, WF.jsx)("div", {
+        }), null === XV && (0, IV.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, WF.jsx)(HF.e, {
+          children: (0, IV.jsx)(tV.e, {
             name: "skull"
           })
-        }), (0, WF.jsxs)("div", {
+        }), (0, IV.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [pF && (0, WF.jsx)("div", {
+          children: [PV && (0, IV.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: pF
-          }), (0, WF.jsx)("div", {
+            children: PV
+          }), (0, IV.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: tF
-          }), KF && (0, WF.jsx)("div", {
+            children: SV
+          }), gV && (0, IV.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: KF
+            children: gV
           })]
-        }), (0, WF.jsx)(oF.c, {
-          secondsLeft: zF.secondsLeft,
-          totalSeconds: zF.totalSeconds,
-          done: zF.alive || zF.secondsLeft <= 0
+        }), (0, IV.jsx)(pV.e, {
+          secondsLeft: jV.secondsLeft,
+          totalSeconds: jV.totalSeconds,
+          done: jV.alive || jV.secondsLeft <= 0
         })]
       })
     }
   },
-  41688: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => qF,
-      f: () => sF,
-      g: () => lF,
-      i: () => gF,
-      j: () => iF,
-      l: () => CF
+  42250: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => cV,
+      c: () => TV,
+      d: () => LV,
+      h: () => bV,
+      k: () => kV,
+      n: () => ZV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(2259),
-      tF = pF(3447),
-      KF = pF(1396),
-      zF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(2337),
+      SV = PV(3633),
+      gV = PV(1422),
+      jV = PV(1452);
 
-    function CF() {
-      const FF = (0, WF.h)("hiddenPlayerNames");
-      return (0, HF.useCallback)((jF => "" === jF ? "" : (0, KF.e)(jF, FF)), [FF])
+    function ZV() {
+      const VV = (0, IV.h)("hiddenPlayerNames");
+      return (0, tV.useCallback)((XV => "" === XV ? "" : (0, gV.g)(XV, VV)), [VV])
     }
 
-    function qF(FF) {
-      var jF;
+    function cV(VV) {
+      var XV;
       let {
-        playerId: pF
-      } = FF;
-      const HF = null === (jF = (0, WF.h)("players").byId[pF]) || void 0 === jF ? void 0 : jF.cosmetics;
-      return (0, zF.jsx)(tF.d, {
-        cosmetics: null !== HF && void 0 !== HF ? HF : {}
+        playerId: PV
+      } = VV;
+      const tV = null === (XV = (0, IV.h)("players").byId[PV]) || void 0 === XV ? void 0 : XV.cosmetics;
+      return (0, jV.jsx)(SV.b, {
+        cosmetics: null !== tV && void 0 !== tV ? tV : {}
       })
     }
 
-    function gF() {
-      return (0, WF.g)("players", (FF => FF.localId))
+    function bV() {
+      return (0, IV.d)("players", (VV => VV.localId))
     }
 
-    function iF() {
-      return (0, WF.g)("connectedGame", (FF => FF.replay))
+    function kV() {
+      return (0, IV.d)("connectedGame", (VV => VV.replay))
     }
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        icon: jF,
-        value: pF,
-        label: HF,
-        gold: oF = !1
-      } = FF;
-      return (0, zF.jsxs)("div", {
+        icon: XV,
+        value: PV,
+        label: tV,
+        gold: pV = !1
+      } = VV;
+      return (0, jV.jsxs)("div", {
         className: "MatchStat",
-        children: [(0, zF.jsxs)("b", {
-          className: vF()("FullyFancyText", {
-            Gold: oF
+        children: [(0, jV.jsxs)("b", {
+          className: fV()("FullyFancyText", {
+            Gold: pV
           }),
-          children: [jF, pF]
-        }), (0, zF.jsx)("span", {
+          children: [XV, PV]
+        }), (0, jV.jsx)("span", {
           className: "SmallTextBold",
-          children: HF
+          children: tV
         })]
       })
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        children: jF
-      } = FF;
-      return (0, zF.jsx)("div", {
+        children: XV
+      } = VV;
+      return (0, jV.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: jF
+        children: XV
       })
     }
   },
-  41726: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF
+  42294: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV
     });
-    var HF = pF(51),
-      oF = pF(3581);
+    var tV = PV(70),
+      pV = PV(3750);
 
-    function vF(FF) {
-      (0, HF.useEffect)((() => {
-        if (!FF) return;
-        const jF = (0, oF.G)(oF.E);
+    function fV(VV) {
+      (0, tV.useEffect)((() => {
+        if (!VV) return;
+        const XV = (0, pV.M)(pV.G);
         return () => {
-          jF(), (0, oF.k)()
+          XV(), (0, pV.n)()
         }
-      }), [FF])
+      }), [VV])
     }
   },
-  41746: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF
+  42309: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV
     });
-    var HF = pF(51);
-    const oF = 3e3;
+    var tV = PV(70);
+    const pV = 3e3;
 
-    function vF(FF, jF) {
-      var pF;
-      const vF = (0, HF.useRef)(performance.now()),
-        WF = (0, HF.useRef)(jF);
-      !jF && WF.current && (vF.current = performance.now()), WF.current = jF;
-      const tF = (0, HF.useRef)(null);
-      return FF && FF.at >= vF.current - oF && (tF.current = {
-        diedAt: vF.current,
-        wire: FF.wire
-      }), (null === (pF = tF.current) || void 0 === pF ? void 0 : pF.diedAt) === vF.current ? tF.current.wire : null
+    function fV(VV, XV) {
+      var PV;
+      const fV = (0, tV.useRef)(performance.now()),
+        IV = (0, tV.useRef)(XV);
+      !XV && IV.current && (fV.current = performance.now()), IV.current = XV;
+      const SV = (0, tV.useRef)(null);
+      return VV && VV.at >= fV.current - pV && (SV.current = {
+        diedAt: fV.current,
+        wire: VV.wire
+      }), (null === (PV = SV.current) || void 0 === PV ? void 0 : PV.diedAt) === fV.current ? SV.current.wire : null
     }
   },
-  41712: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => KF
+  42282: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => gV
     });
-    var HF = pF(51),
-      oF = pF(36217),
-      vF = pF(2007);
-    const WF = "--clientGameKillfeedOffset",
-      tF = .3;
+    var tV = PV(70),
+      pV = PV(36623),
+      fV = PV(2068);
+    const IV = "--clientGameKillfeedOffset",
+      SV = .3;
 
-    function KF(FF, jF) {
-      (0, HF.useLayoutEffect)((() => {
-        if (!FF || null === jF) return;
-        let pF = null;
-        const HF = FF => {
-            pF = FF, null === FF ? document.body.style.removeProperty(WF) : document.body.style.setProperty(WF, `${FF}px`)
+    function gV(VV, XV) {
+      (0, tV.useLayoutEffect)((() => {
+        if (!VV || null === XV) return;
+        let PV = null;
+        const tV = VV => {
+            PV = VV, null === VV ? document.body.style.removeProperty(IV) : document.body.style.setProperty(IV, `${VV}px`)
           },
-          KF = () => {
-            var jF;
-            const WF = document.querySelector(".InGameUi .Killfeed");
-            if (!WF) return void HF(null);
-            const KF = tF * (0, vF.getRemInPx)(),
-              zF = WF.getBoundingClientRect().top - (null !== (jF = pF) && void 0 !== jF ? jF : KF);
-            HF(Math.max(Math.ceil(KF), Math.ceil(FF.getBoundingClientRect().bottom + oF.d - zF)))
+          gV = () => {
+            var XV;
+            const IV = document.querySelector(".InGameUi .Killfeed");
+            if (!IV) return void tV(null);
+            const gV = SV * (0, fV.getRemInPx)(),
+              jV = IV.getBoundingClientRect().top - (null !== (XV = PV) && void 0 !== XV ? XV : gV);
+            tV(Math.max(Math.ceil(gV), Math.ceil(VV.getBoundingClientRect().bottom + pV.b - jV)))
           },
-          zF = new ResizeObserver(KF);
-        zF.observe(FF);
-        const CF = document.querySelector(`.InGameUi .${oF.i}`);
-        return CF && zF.observe(CF), KF(), window.addEventListener("resize", KF), () => {
-          zF.disconnect(), window.removeEventListener("resize", KF), HF(null)
+          jV = new ResizeObserver(gV);
+        jV.observe(VV);
+        const ZV = document.querySelector(`.InGameUi .${pV.h}`);
+        return ZV && jV.observe(ZV), gV(), window.addEventListener("resize", gV), () => {
+          jV.disconnect(), window.removeEventListener("resize", gV), tV(null)
         }
-      }), [FF, jF])
+      }), [VV, XV])
     }
   },
-  41718: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => oF
+  42287: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => pV
     });
-    var HF = pF(51);
+    var tV = PV(70);
 
-    function oF(FF) {
-      const [, jF] = (0, HF.useReducer)((FF => FF + 1), 0);
-      (0, HF.useEffect)((() => {
-        const pF = FF - performance.now();
-        if (0 === FF || pF <= 0) return;
-        const HF = window.setTimeout(jF, pF);
+    function pV(VV) {
+      const [XV, PV] = (0, tV.useReducer)((VV => VV + 1), 0);
+      (0, tV.useEffect)((() => {
+        const XV = VV - performance.now();
+        if (0 === VV || XV <= 0) return;
+        const tV = window.setTimeout(PV, Math.ceil(XV));
         return () => {
-          window.clearTimeout(HF)
+          window.clearTimeout(tV)
         }
-      }), [FF])
+      }), [VV, XV])
     }
   },
-  41684: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => HF,
-      h: () => oF
+  42238: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => tV,
+      e: () => pV
     });
-    const HF = "mapvote";
+    const tV = "lobbyMapVote";
 
-    function oF(FF, jF) {
-      const pF = FF.reduce(((FF, jF) => FF + jF[5]), 0);
-      return 0 === pF ? 0 === FF.length ? 0 : Math.round(100 / FF.length) : Math.round(FF[jF][5] / pF * 100)
+    function pV(VV, XV) {
+      const PV = VV.reduce(((VV, XV) => VV + XV[5]), 0);
+      return 0 === PV ? 0 === VV.length ? 0 : Math.round(100 / VV.length) : Math.round(VV[XV][5] / PV * 100)
     }
   },
-  39274: (FF, jF, pF) => {
-    function HF(FF) {
-      return FF.includes("Leaf Bed")
+  39830: (VV, XV, PV) => {
+    function tV(VV) {
+      return VV.includes("Leaf Bed")
     }
 
-    function oF(FF) {
-      return / Bed(?: Head)?(?:\||$)/.test(FF) && !HF(FF)
+    function pV(VV) {
+      return / Bed(?: Head)?(?:\||$)/.test(VV) && !tV(VV)
     }
 
-    function vF(FF) {
-      return FF.includes(" Strongbed")
+    function fV(VV) {
+      return VV.includes(" Strongbed")
     }
 
-    function WF(FF) {
-      return HF(FF) || oF(FF) || vF(FF)
+    function IV(VV) {
+      return tV(VV) || pV(VV) || fV(VV)
     }
-    pF.d(jF, {
-      c: () => WF,
-      f: () => HF,
-      i: () => vF,
-      l: () => oF
+    PV.d(XV, {
+      e: () => IV,
+      i: () => tV,
+      m: () => fV,
+      q: () => pV
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

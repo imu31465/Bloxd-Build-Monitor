@@ -23,7 +23,7 @@
 @media(pointer:coarse) {
   .ShaderPackPublishPage .ShaderPackPublishBack .BackButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

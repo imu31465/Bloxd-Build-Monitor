@@ -1,573 +1,575 @@
 export const id = 239;
-export const ids = [239, 261];
+export const ids = [239, 262];
 export const modules = {
-  38301: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      capturePreviewPicture: () => UF,
-      holdPreviewsLow: () => WF.f,
-      openLiveFigure: () => AF,
-      pageRenderBackend: () => fF.D,
-      rasterNametag: () => wF
+  38762: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      capturePreviewPicture: () => JV,
+      holdPreviewsLow: () => IV.f,
+      openLiveFigure: () => GV,
+      pageRenderBackend: () => vV.y,
+      rasterNametag: () => AV
     });
-    var HF = pF(1371),
-      oF = pF(3761),
-      vF = pF(36104),
-      WF = pF(38305),
-      tF = pF(38307),
-      KF = pF(36091),
-      zF = pF(38309),
-      CF = pF(38405),
-      qF = pF(5060);
-    var gF = pF(5085);
-    var iF = pF(5072);
-    const lF = new(pF(38446).e)(new URL(pF.p + pF.u(42), pF.b), {
+    var tV = PV(1400),
+      pV = PV(3929),
+      fV = PV(36497),
+      IV = PV(38764),
+      SV = PV(38769),
+      gV = PV(4274),
+      jV = PV(38776),
+      ZV = PV(38781),
+      cV = PV(38888),
+      bV = PV(5280);
+    var kV = PV(5302);
+    var LV = PV(5290);
+    const TV = new(PV(38920).b)(new URL(PV.p + PV.u(42), PV.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var sF = pF(1897),
-      ZF = pF(84);
-    const yF = 3e4,
-      JF = 1e4;
-    let RF = null,
-      DF = !1,
-      hF = 0;
-    const bF = new Map;
+    var wV = PV(873),
+      nV = PV(112);
+    const eV = 3e4,
+      sV = 1e4;
+    let YV = null,
+      UV = !1,
+      CV = 0;
+    const lV = new Map;
+    const EV = !1;
 
-    function OF() {
-      return !DF && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, ZF.isWebKit)()
+    function OV() {
+      return !UV && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, nV.isWebKit)()
     }
 
-    function YF(FF) {
-      var jF;
-      DF || console.warn(`[loading-character] pictures are taken on the page, as their worker ${FF}`), DF = !0, null === (jF = RF) || void 0 === jF || jF.then((FF => {
-        FF.terminate()
-      }), (() => {})), RF = null;
-      for (const pF of bF.values()) pF("failed");
-      bF.clear()
+    function FV(VV) {
+      var XV;
+      UV || console.warn(`[loading-character] pictures are taken on the page, as their worker ${VV}`), UV = !0, null === (XV = YV) || void 0 === XV || XV.then((VV => {
+        VV.terminate()
+      }), (() => {})), YV = null;
+      for (const PV of lV.values()) PV("failed");
+      lV.clear()
     }
 
-    function XF() {
-      return RF ??= (async () => {
-        const FF = await async function() {
-          return await lF.ready(), lF.start()
-        }(), jF = new Promise(((jF, pF) => {
-          FF.onmessage = pF => {
-            var HF;
+    function KV() {
+      return YV ??= (async () => {
+        const VV = await async function() {
+          return await TV.ready(), TV.start()
+        }(), XV = new Promise(((XV, PV) => {
+          VV.onmessage = PV => {
+            var tV;
             let {
-              data: oF
-            } = pF;
-            "started" !== oF.type ? "failed" !== oF.type ? (null === (HF = bF.get(oF.id)) || void 0 === HF || HF(oF.url), bF.delete(oF.id)) : YF(`failed a picture (${oF.message})`) : jF(FF)
-          }, FF.onerror = FF => {
-            FF.preventDefault();
-            const jF = FF.message || "its script did not load or run";
-            YF(`stopped (${jF})`), pF(new Error(jF))
+              data: pV
+            } = PV;
+            "started" !== pV.type ? "failed" !== pV.type ? (null === (tV = lV.get(pV.id)) || void 0 === tV || tV(pV.url), lV.delete(pV.id)) : FV(`failed a picture (${pV.message})`) : XV(VV)
+          }, VV.onerror = VV => {
+            VV.preventDefault();
+            const XV = VV.message || "its script did not load or run";
+            FV(`stopped (${XV})`), PV(new Error(XV))
           }
         }));
-        return (0, sF.f)(jF, yF, `did not start in ${yF/1e3} s`).catch((jF => {
-          throw FF.terminate(), jF
+        return (0, wV.i)(XV, eV, `did not start in ${eV/1e3} s`).catch((XV => {
+          throw VV.terminate(), XV
         }))
-      })(), RF
+      })(), YV
     }
-    const QF = 480,
-      mF = {
+    const rV = 480,
+      WV = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function IF(FF, jF) {
+    function dV(VV, XV) {
       try {
-        performance.measure(FF, {
-          start: jF,
+        performance.measure(VV, {
+          start: XV,
           end: performance.now()
         })
       } catch {}
     }
 
-    function MF(FF) {
-      const jF = Math.min(FF.width, Math.round(FF.height * qF.g));
+    function aV(VV) {
+      const XV = Math.min(VV.width, Math.round(VV.height * bV.e));
       return {
-        canvas: FF,
-        x: Math.round((FF.width - jF) / 2),
-        width: jF
+        canvas: VV,
+        x: Math.round((VV.width - XV) / 2),
+        width: XV
       }
     }
 
-    function TF(FF, jF, pF, HF) {
-      return new Promise((oF => {
-        let vF = !1;
-        const tF = HF => {
-          (0, WF.d)((() => {
-            if (!jF() || !FF.isConnected) return void oF();
-            const WF = MF(FF),
-              KF = LF(WF);
-            if (null === KF) return void oF();
-            const zF = pF.wanted(KF.height);
-            if ("take" !== zF) return "Wq" === zF && pF.Wq(), void oF();
-            const CF = (0, iF.s)(),
-              qF = () => {
-                HF > 1 && jF() ? tF(HF - 1) : oF()
+    function iV(VV, XV, PV, tV) {
+      return new Promise((pV => {
+        let fV = !1;
+        const SV = tV => {
+          (0, IV.b)((() => {
+            if (!XV() || !VV.isConnected) return void pV();
+            const IV = aV(VV),
+              gV = zV(IV);
+            if (null === gV) return void pV();
+            const jV = PV.wanted(gV.height);
+            if ("take" !== jV) return "Pc" === jV && PV.Pc(), void pV();
+            const ZV = (0, LV.y)(),
+              cV = () => {
+                tV > 1 && XV() ? SV(tV - 1) : pV()
               },
-              gF = FF => {
-                const jF = performance.now();
-                pF.taken(FF, KF.height, CF), IF(mF.keep, jF)
+              bV = VV => {
+                const XV = performance.now();
+                PV.taken(VV, gV.height, ZV), dV(WV.keep, XV)
               },
-              lF = performance.now(),
-              yF = !vF && pF.offThread() && OF() ? function(FF, jF) {
+              kV = performance.now(),
+              TV = !fV && PV.offThread() && EV && OV() ? function(VV, XV) {
                 const {
-                  canvas: pF,
-                  x: HF,
-                  width: oF
-                } = FF;
+                  canvas: PV,
+                  x: tV,
+                  width: pV
+                } = VV;
                 try {
-                  if ((0, ZF.isBlink)()) {
-                    const FF = {
-                      resizeWidth: jF.width,
-                      resizeHeight: jF.height,
+                  if ((0, nV.isBlink)()) {
+                    const VV = {
+                      resizeWidth: XV.width,
+                      resizeHeight: XV.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(pF, HF, 0, oF, pF.height, FF).then((FF => ({
-                      bitmap: FF,
+                    return createImageBitmap(PV, tV, 0, pV, PV.height, VV).then((VV => ({
+                      bitmap: VV,
                       crop: {
                         x: 0,
-                        width: FF.width
+                        width: VV.width
                       }
                     })))
                   }
-                  return createImageBitmap(pF).then((FF => ({
-                    bitmap: FF,
+                  return createImageBitmap(PV).then((VV => ({
+                    bitmap: VV,
                     crop: {
-                      x: HF,
-                      width: oF
+                      x: tV,
+                      width: pV
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(WF, KF) : null;
-            if (null === yF) {
-              const FF = xF(WF);
-              return IF(mF.page, lF), null === FF ? void qF() : (gF(FF), void oF())
+              }(IV, gV) : null;
+            if (null === TV) {
+              const VV = uV(IV);
+              return dV(WV.page, kV), null === VV ? void cV() : (bV(VV), void pV())
             }
-            IF(mF.snapshot, lF);
+            dV(WV.snapshot, kV);
             (async () => {
-              let FF;
+              let VV;
               try {
-                FF = await yF
+                VV = await TV
               } catch {
-                return vF = !0, void qF()
+                return fV = !0, void cV()
               }
-              const jF = await async function(FF, jF, pF, HF) {
-                let oF = null;
-                if (!DF) try {
-                  oF = await XF()
-                } catch (zF) {
-                  YF(`did not start (${String(zF)})`)
+              const XV = await async function(VV, XV, PV, tV) {
+                let pV = null;
+                if (!UV) try {
+                  pV = await KV()
+                } catch (jV) {
+                  FV(`did not start (${String(jV)})`)
                 }
-                if (null === oF || DF) return FF.close(), "failed";
-                const vF = ++hF,
-                  WF = new Promise((FF => {
-                    bF.set(vF, FF)
+                if (null === pV || UV) return VV.close(), "failed";
+                const fV = ++CV,
+                  IV = new Promise((VV => {
+                    lV.set(fV, VV)
                   })),
-                  tF = {
+                  SV = {
                     type: "picture",
-                    id: vF,
-                    bitmap: FF,
-                    crop: jF,
-                    width: pF,
-                    height: HF
+                    id: fV,
+                    bitmap: VV,
+                    crop: XV,
+                    width: PV,
+                    height: tV
                   };
                 try {
-                  oF.postMessage(tF, [FF])
-                } catch (zF) {
-                  return bF.delete(vF), FF.close(), YF(`refused a picture (${String(zF)})`), "failed"
+                  pV.postMessage(SV, [VV])
+                } catch (jV) {
+                  return lV.delete(fV), VV.close(), FV(`refused a picture (${String(jV)})`), "failed"
                 }
-                const KF = `did not answer in ${JF/1e3} s`;
-                return (0, sF.f)(WF, JF, KF).catch((() => (YF(KF), "failed")))
-              }(FF.bitmap, FF.crop, KF.width, KF.height).catch((() => "failed"));
-              IF(mF.worker, lF), null !== jF && "failed" !== jF ? (gF(jF), oF()) : qF()
+                const gV = `did not answer in ${sV/1e3} s`;
+                return (0, wV.i)(IV, sV, gV).catch((() => (FV(gV), "failed")))
+              }(VV.bitmap, VV.crop, gV.width, gV.height).catch((() => "failed"));
+              dV(WV.worker, kV), null !== XV && "failed" !== XV ? (bV(XV), pV()) : cV()
             })()
           }))
         };
-        tF(HF)
+        SV(tV)
       }))
     }
 
-    function LF(FF) {
+    function zV(VV) {
       let {
-        canvas: jF,
-        width: pF
-      } = FF;
-      if (0 === pF || 0 === jF.height) return null;
-      const HF = Math.min(1, QF / jF.height);
+        canvas: XV,
+        width: PV
+      } = VV;
+      if (0 === PV || 0 === XV.height) return null;
+      const tV = Math.min(1, rV / XV.height);
       return {
-        width: Math.max(1, Math.round(pF * HF)),
-        height: Math.max(1, Math.round(jF.height * HF))
+        width: Math.max(1, Math.round(PV * tV)),
+        height: Math.max(1, Math.round(XV.height * tV))
       }
     }
 
-    function xF(FF) {
-      const jF = LF(FF);
-      if (null === jF) return null;
+    function uV(VV) {
+      const XV = zV(VV);
+      if (null === XV) return null;
       const {
-        canvas: pF,
-        x: HF,
-        width: oF
-      } = FF, vF = document.createElement("canvas");
-      vF.width = jF.width, vF.height = jF.height;
-      const WF = vF.getContext("2d", {
+        canvas: PV,
+        x: tV,
+        width: pV
+      } = VV, fV = document.createElement("canvas");
+      fV.width = XV.width, fV.height = XV.height;
+      const IV = fV.getContext("2d", {
         willReadFrequently: !0
       });
-      return WF ? (WF.drawImage(pF, HF, 0, oF, pF.height, 0, 0, vF.width, vF.height), function(FF) {
-        for (let jF = 3; jF < FF.length; jF += 4)
-          if (0 !== FF[jF]) return !0;
+      return IV ? (IV.drawImage(PV, tV, 0, pV, PV.height, 0, 0, fV.width, fV.height), function(VV) {
+        for (let XV = 3; XV < VV.length; XV += 4)
+          if (0 !== VV[XV]) return !0;
         return !1
-      }(WF.getImageData(0, 0, vF.width, vF.height).data) ? vF.toDataURL("image/webp", .85) : null) : null
+      }(IV.getImageData(0, 0, fV.width, fV.height).data) ? fV.toDataURL("image/webp", .85) : null) : null
     }
-    var fF = pF(38449);
-    const aF = 16,
-      VF = {
+    var vV = PV(38928);
+    const DV = 16,
+      BV = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: WF.s
+        skip: IV.q
       },
-      EF = 30,
-      dF = 1e4,
-      nF = tF.b * qF.g / qF.d,
-      BF = 40;
+      QV = 30,
+      oV = 1e4,
+      hV = SV.d * bV.e / bV.b,
+      qV = 40;
 
-    function AF(FF, jF, pF, zF) {
-      let CF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
+    function GV(VV, XV, PV, jV) {
+      let ZV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
         dx: 0,
         dy: 0
       });
-      const qF = vF.f.openCharacter(FF, "player");
-      let iF = !1,
-        lF = !1,
-        sF = null;
-      const ZF = {
-        alpha: vF.b.player.yaw,
-        beta: vF.b.player.pitch
+      const cV = fV.h.openCharacter(VV, "player");
+      let bV = !1,
+        LV = !1,
+        TV = null;
+      const wV = {
+        alpha: fV.b.player.yaw,
+        beta: fV.b.player.pitch
       };
-      let yF = ZF,
-        JF = null;
-      const RF = () => {
-          var FF;
-          null === (FF = JF) || void 0 === FF || FF(), JF = null
+      let nV = wV,
+        eV = null;
+      const sV = () => {
+          var VV;
+          null === (VV = eV) || void 0 === VV || VV(), eV = null
         },
-        DF = (FF, jF) => {
-          yF = (0, KF.k)(yF, FF, jF), qF.setOrbit({
-            yaw: yF.alpha,
-            pitch: yF.beta
+        YV = (VV, XV) => {
+          nV = (0, gV.g)(nV, VV, XV), cV.setOrbit({
+            yaw: nV.alpha,
+            pitch: nV.beta
           })
         };
-      let hF = null,
-        bF = null;
-      const OF = (FF, jF) => {
-          (0, gF.j)((() => iF ? {
+      let UV = null,
+        CV = null;
+      const lV = (VV, XV) => {
+          (0, kV.l)((() => bV ? {
             dx: 0,
             dy: 0
-          } : FF()), ((FF, jF) => {
-            iF || DF(FF, jF)
-          }), WF.d, (() => {
-            iF || jF()
+          } : VV()), ((VV, XV) => {
+            bV || YV(VV, XV)
+          }), IV.b, (() => {
+            bV || XV()
           }))
         },
-        YF = async () => {
-          const FF = qF.dev.canvas(),
-            jF = await (HF = () => FF.isConnected && function(FF) {
-              const jF = GF(MF(FF), aF);
-              return null !== jF && SF(jF.pixels)
-            }(FF), oF = WF.d, vF = () => !iF && qF.isReady(), tF = VF, new Promise((FF => {
-              let jF = Number.NEGATIVE_INFINITY;
-              const pF = () => {
-                oF((() => {
+        EV = async () => {
+          const VV = cV.dev.canvas(),
+            XV = await (tV = () => VV.isConnected && function(VV) {
+              const XV = RV(aV(VV), DV);
+              return null !== XV && MV(XV.pixels)
+            }(VV), pV = IV.b, fV = () => !bV && cV.isReady(), SV = BV, new Promise((VV => {
+              let XV = Number.NEGATIVE_INFINITY;
+              const PV = () => {
+                pV((() => {
                   try {
-                    if (!vF()) return void FF(!1);
-                    if (tF.skip()) return void FF(!0);
-                    const oF = tF.now();
-                    if (oF - jF >= tF.minGapMs && (jF = oF, HF())) return void FF(!0);
-                    pF()
-                  } catch (oF) {
-                    console.warn("[loading-character] couldn't read a figure's frame", oF), FF(!1)
+                    if (!fV()) return void VV(!1);
+                    if (SV.skip()) return void VV(!0);
+                    const pV = SV.now();
+                    if (pV - XV >= SV.minGapMs && (XV = pV, tV())) return void VV(!0);
+                    PV()
+                  } catch (pV) {
+                    console.warn("[loading-character] couldn't read a figure's frame", pV), VV(!1)
                   }
                 }))
               };
-              pF()
+              PV()
             })));
-          var HF, oF, vF, tF;
-          return !jF || iF || lF || (lF = !0, OF(CF, (() => {
-            lF && pF(!0)
-          }))), jF
+          var tV, pV, fV, SV;
+          return !XV || bV || LV || (LV = !0, lV(ZV, (() => {
+            LV && PV(!0)
+          }))), XV
         };
-      return qF.ready.then((() => {
-        if (iF) return !1;
-        for (const WF of HF.r) {
-          var FF;
-          qF.setCosmetic(WF, null !== (FF = jF.cosmetics[WF]) && void 0 !== FF ? FF : (0, oF.b)(WF))
+      return cV.ready.then((() => {
+        if (bV) return !1;
+        for (const IV of tV.y) {
+          var VV;
+          cV.setCosmetic(IV, null !== (VV = XV.cosmetics[IV]) && void 0 !== VV ? VV : (0, pV.c)(IV))
         }
-        const pF = Promise.all(HF.r.map((FF => qF.untilDrawn(FF)))).then((() => !0)),
-          vF = new Promise((FF => {
+        const PV = Promise.all(tV.y.map((VV => cV.untilDrawn(VV)))).then((() => !0)),
+          fV = new Promise((VV => {
             setTimeout((() => {
-              (0, WF.d)((() => {
-                FF(!1)
+              (0, IV.b)((() => {
+                VV(!1)
               }))
-            }), dF)
+            }), oV)
           }));
-        return Promise.race([pF, vF])
-      })).then((async FF => {
-        if (!iF && qF.isReady() && await YF() && FF) return TF(qF.dev.canvas(), (() => !iF && qF.isReady()), zF, EF)
-      })).catch((FF => {
-        console.warn("[loading-character] a figure couldn't draw", FF)
+        return Promise.race([PV, fV])
+      })).then((async VV => {
+        if (!bV && cV.isReady() && await EV() && VV) return iV(cV.dev.canvas(), (() => !bV && cV.isReady()), jV, QV)
+      })).catch((VV => {
+        console.warn("[loading-character] a figure couldn't draw", VV)
       })), {
-        resize: (FF, jF) => {
-          const HF = (0, tF.d)(FF, jF, window.devicePixelRatio, void 0, nF),
-            oF = null !== sF && (sF[0] !== HF[0] || sF[1] !== HF[1]);
-          sF = HF, qF.resize(FF, jF, nF), oF && lF && (lF = !1, pF(!1), YF())
+        resize: (VV, XV) => {
+          const tV = (0, SV.e)(VV, XV, window.devicePixelRatio, void 0, hV),
+            pV = null !== TV && (TV[0] !== tV[0] || TV[1] !== tV[1]);
+          TV = tV, cV.resize(VV, XV, hV), pV && LV && (LV = !1, PV(!1), EV())
         },
-        turn: (FF, jF) => {
-          RF(), !iF && qF.isReady() && DF(FF, jF)
+        turn: (VV, XV) => {
+          sV(), !bV && cV.isReady() && YV(VV, XV)
         },
-        settle: FF => {
-          if (RF(), iF || !qF.isReady()) return;
-          const jF = yF,
-            pF = {
-              alpha: (0, gF.f)(yF.alpha, ZF.alpha),
-              beta: ZF.beta
+        settle: VV => {
+          if (sV(), bV || !cV.isReady()) return;
+          const XV = nV,
+            PV = {
+              alpha: (0, kV.i)(nV.alpha, wV.alpha),
+              beta: wV.beta
             },
-            HF = performance.now();
-          let oF = 0;
-          const vF = () => {
-            const WF = (performance.now() - HF) / FF;
-            yF = (0, gF.g)(jF, pF, WF), qF.setOrbit({
-              yaw: yF.alpha,
-              pitch: yF.beta
-            }), oF = WF < 1 ? requestAnimationFrame(vF) : 0
+            tV = performance.now();
+          let pV = 0;
+          const fV = () => {
+            const IV = (performance.now() - tV) / VV;
+            nV = (0, kV.k)(XV, PV, IV), cV.setOrbit({
+              yaw: nV.alpha,
+              pitch: nV.beta
+            }), pV = IV < 1 ? requestAnimationFrame(fV) : 0
           };
-          oF = requestAnimationFrame(vF), JF = () => {
-            cancelAnimationFrame(oF)
+          pV = requestAnimationFrame(fV), eV = () => {
+            cancelAnimationFrame(pV)
           }
         },
-        stopSettle: RF,
-        showTurned: OF,
+        stopSettle: sV,
+        showTurned: lV,
         readHitMask: () => {
-          var FF;
-          null === (FF = bF) || void 0 === FF || FF();
-          const jF = FF => {
-            bF = (0, WF.d)((() => {
-              bF = null;
-              const pF = qF.dev.canvas(),
-                HF = !iF && qF.isReady() && pF.isConnected ? function(FF) {
-                  const jF = GF({
-                    canvas: FF,
+          var VV;
+          null === (VV = CV) || void 0 === VV || VV();
+          const XV = VV => {
+            CV = (0, IV.b)((() => {
+              CV = null;
+              const PV = cV.dev.canvas(),
+                tV = !bV && cV.isReady() && PV.isConnected ? function(VV) {
+                  const XV = RV({
+                    canvas: VV,
                     x: 0,
-                    width: FF.width
-                  }, BF);
-                  if (null === jF || !SF(jF.pixels)) return null;
-                  const pF = new Uint8Array(jF.cols * jF.rows);
-                  for (let HF = 0; HF < pF.length; HF++) pF[HF] = 0 !== jF.pixels[4 * HF + 3] ? 1 : 0;
+                    width: VV.width
+                  }, qV);
+                  if (null === XV || !MV(XV.pixels)) return null;
+                  const PV = new Uint8Array(XV.cols * XV.rows);
+                  for (let tV = 0; tV < PV.length; tV++) PV[tV] = 0 !== XV.pixels[4 * tV + 3] ? 1 : 0;
                   return {
-                    cols: jF.cols,
-                    rows: jF.rows,
-                    drawn: pF
+                    cols: XV.cols,
+                    rows: XV.rows,
+                    drawn: PV
                   }
-                }(pF) : null;
-              null !== HF ? hF = HF : FF > 1 && !iF && jF(FF - 1)
+                }(PV) : null;
+              null !== tV ? UV = tV : VV > 1 && !bV && XV(VV - 1)
             }))
           };
-          jF(EF)
+          XV(QV)
         },
-        hitMask: () => hF,
+        hitMask: () => UV,
         close: () => {
-          var FF;
-          iF = !0, RF(), null === (FF = bF) || void 0 === FF || FF(), qF.close()
+          var VV;
+          bV = !0, sV(), null === (VV = CV) || void 0 === VV || VV(), cV.close()
         }
       }
     }
 
-    function UF(FF, jF) {
-      return new Promise((pF => {
-        const HF = oF => {
-          (0, WF.d)((() => {
-            if (!jF()) return void pF(null);
-            const vF = FF.isConnected ? xF(MF(FF)) : null;
-            null !== vF || oF <= 1 || !FF.isConnected ? pF(vF) : HF(oF - 1)
+    function JV(VV, XV) {
+      return new Promise((PV => {
+        const tV = pV => {
+          (0, IV.b)((() => {
+            if (!XV()) return void PV(null);
+            const fV = VV.isConnected ? uV(aV(VV)) : null;
+            null !== fV || pV <= 1 || !VV.isConnected ? PV(fV) : tV(pV - 1)
           }))
         };
-        HF(EF)
+        tV(QV)
       }))
     }
-    let eF = null;
+    let NV = null;
 
-    function GF(FF, jF) {
+    function RV(VV, XV) {
       let {
-        canvas: pF,
-        x: HF,
-        width: oF
-      } = FF;
-      if (0 === oF || 0 === pF.height) return null;
-      if (eF ??= document.createElement("canvas").getContext("2d", {
+        canvas: PV,
+        x: tV,
+        width: pV
+      } = VV;
+      if (0 === pV || 0 === PV.height) return null;
+      if (NV ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === eF) return null;
-      const vF = eF.canvas;
-      vF.height = Math.min(pF.height, jF), vF.width = Math.max(1, Math.round(oF * vF.height / pF.height));
-      const WF = eF;
-      return WF.imageSmoothingQuality = "high", WF.drawImage(pF, HF, 0, oF, pF.height, 0, 0, vF.width, vF.height), {
-        cols: vF.width,
-        rows: vF.height,
-        pixels: WF.getImageData(0, 0, vF.width, vF.height).data
+        }), null === NV) return null;
+      const fV = NV.canvas;
+      fV.height = Math.min(PV.height, XV), fV.width = Math.max(1, Math.round(pV * fV.height / PV.height));
+      const IV = NV;
+      return IV.imageSmoothingQuality = "high", IV.drawImage(PV, tV, 0, pV, PV.height, 0, 0, fV.width, fV.height), {
+        cols: fV.width,
+        rows: fV.height,
+        pixels: IV.getImageData(0, 0, fV.width, fV.height).data
       }
     }
 
-    function SF(FF) {
-      for (let jF = 3; jF < FF.length; jF += 4)
-        if (0 !== FF[jF]) return !0;
+    function MV(VV) {
+      for (let XV = 3; XV < VV.length; XV += 4)
+        if (0 !== VV[XV]) return !0;
       return !1
     }
-    async function wF(FF) {
-      var jF;
-      await CF.o.load();
-      const pF = {
-          name: FF.name,
+    async function AV(VV) {
+      var XV;
+      await cV.l.load();
+      const PV = {
+          name: VV.name,
           info: null,
-          colour: null !== (jF = FF.nameColour) && void 0 !== jF ? jF : "default",
-          ranks: FF.ranks,
+          colour: null !== (XV = VV.nameColour) && void 0 !== XV ? XV : "default",
+          ranks: VV.ranks,
           effects: [],
           health: null,
-          gt: null,
+          FI: null,
           hideNameSeed: null,
-          player: !FF.isYou && void 0 === FF.relation
+          player: !VV.isYou && void 0 === VV.relation
         },
-        HF = document.createElement("canvas");
-      HF.getContext("2d", {
+        tV = document.createElement("canvas");
+      tV.getContext("2d", {
         willReadFrequently: !0
       });
-      const [oF, vF] = (0, zF.d)((0, zF.g)(zF.c.Nametag, pF), HF, !0);
-      return 0 === oF || 0 === vF ? null : {
-        src: HF.toDataURL("image/png"),
-        width: oF,
-        height: vF
+      const [pV, fV] = (0, ZV.b)((0, ZV.d)(jV.b.Nametag, PV), tV, !0);
+      return 0 === pV || 0 === fV ? null : {
+        src: tV.toDataURL("image/png"),
+        width: pV,
+        height: fV
       }
     }
   },
-  36108: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      f: () => oF,
-      i: () => qF
+  36499: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => SV,
+      g: () => pV,
+      j: () => cV
     });
-    var HF = pF(1777);
+    var tV = PV(1850);
 
-    function oF(FF) {
-      var jF;
+    function pV(VV) {
+      var XV;
       return {
-        ...tF.store,
-        yaw: tF.store.yaw + (null !== (jF = HF.c[FF].previewYaw) && void 0 !== jF ? jF : 0)
+        ...SV.store,
+        yaw: SV.store.yaw + (null !== (XV = tV.c[VV].previewYaw) && void 0 !== XV ? XV : 0)
       }
     }
-    const vF = {
+    const fV = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      WF = {
-        ...vF,
+      IV = {
+        ...fV,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      tF = {
-        player: vF,
-        store: WF,
+      SV = {
+        player: fV,
+        store: IV,
         showcase: {
-          ...WF,
+          ...IV,
           target: [0, 1.9, 0]
         }
       };
 
-    function KF(FF, jF) {
-      FF instanceof Promise ? FF.then(jF).catch((FF => {
-        console.error("Couldn't open the preview", FF)
-      })) : jF(FF)
+    function gV(VV, XV) {
+      VV instanceof Promise ? VV.then(XV).catch((VV => {
+        console.error("Couldn't open the preview", VV)
+      })) : XV(VV)
     }
-    class zF {
-      constructor(FF) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, KF(FF, (FF => {
-          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
+    class jV {
+      constructor(VV) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, gV(VV, (VV => {
+          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(this.size.width, this.size.height), null !== this.view && VV.show(this.view))
         }))
       }
-      show(FF) {
-        var jF;
-        this.view = FF, null === (jF = this.opened) || void 0 === jF || jF.show(FF)
+      show(VV) {
+        var XV;
+        this.view = VV, null === (XV = this.opened) || void 0 === XV || XV.show(VV)
       }
-      resize(FF, jF) {
-        var pF;
+      resize(VV, XV) {
+        var PV;
         this.size = {
-          width: FF,
-          height: jF
-        }, null === (pF = this.opened) || void 0 === pF || pF.resize(FF, jF)
+          width: VV,
+          height: XV
+        }, null === (PV = this.opened) || void 0 === PV || PV.resize(VV, XV)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    class CF {
-      constructor(FF) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), KF(FF, (FF => {
-          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(...this.size))
+    class ZV {
+      constructor(VV) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(VV).then((VV => VV.ready)), gV(VV, (VV => {
+          this.closed ? VV.close() : (this.opened = VV, null !== this.size && VV.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var FF, jF;
-        return null !== (FF = null === (jF = this.opened) || void 0 === jF ? void 0 : jF.isReady()) && void 0 !== FF && FF
+        var VV, XV;
+        return null !== (VV = null === (XV = this.opened) || void 0 === XV ? void 0 : XV.isReady()) && void 0 !== VV && VV
       }
-      setCosmetic(FF, jF) {
-        var pF;
-        null === (pF = this.opened) || void 0 === pF || pF.setCosmetic(FF, jF)
+      setCosmetic(VV, XV) {
+        var PV;
+        null === (PV = this.opened) || void 0 === PV || PV.setCosmetic(VV, XV)
       }
-      setNametag(FF) {
-        var jF;
-        null === (jF = this.opened) || void 0 === jF || jF.setNametag(FF)
+      setNametag(VV) {
+        var XV;
+        null === (XV = this.opened) || void 0 === XV || XV.setNametag(VV)
       }
-      playEmote(FF) {
-        var jF;
-        null === (jF = this.opened) || void 0 === jF || jF.playEmote(FF)
+      playEmote(VV) {
+        var XV;
+        null === (XV = this.opened) || void 0 === XV || XV.playEmote(VV)
       }
-      setOrbit(FF) {
-        var jF;
-        null === (jF = this.opened) || void 0 === jF || jF.setOrbit(FF)
+      setOrbit(VV) {
+        var XV;
+        null === (XV = this.opened) || void 0 === XV || XV.setOrbit(VV)
       }
       resetCamera() {
-        var FF;
-        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
+        var VV;
+        null === (VV = this.opened) || void 0 === VV || VV.resetCamera()
       }
-      async untilDrawn(FF) {
-        var jF;
-        await this.ready, await (null === (jF = this.opened) || void 0 === jF ? void 0 : jF.untilDrawn(FF))
+      async untilDrawn(VV) {
+        var XV;
+        await this.ready, await (null === (XV = this.opened) || void 0 === XV ? void 0 : XV.untilDrawn(VV))
       }
       resize() {
-        for (var FF, jF = arguments.length, pF = new Array(jF), HF = 0; HF < jF; HF++) pF[HF] = arguments[HF];
-        this.size = pF, null === (FF = this.opened) || void 0 === FF || FF.resize(...pF)
+        for (var VV, XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
+        this.size = PV, null === (VV = this.opened) || void 0 === VV || VV.resize(...PV)
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
+        var VV;
+        this.closed = !0, null === (VV = this.opened) || void 0 === VV || VV.close(), this.opened = null
       }
     }
-    const qF = new class {
+    const cV = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(FF) {
-        this.host = FF
+      setHost(VV) {
+        this.host = VV
       }
-      setDefaultHost(FF) {
-        this.makeDefault = FF
+      setDefaultHost(VV) {
+        this.makeDefault = VV
       }
       current() {
         if (null === this.host) {
@@ -576,227 +578,155 @@ export const modules = {
         }
         return this.host
       }
-      openMob(FF) {
-        return new zF(this.current().openMob(FF))
+      openMob(VV) {
+        return new jV(this.current().openMob(VV))
       }
-      openPet(FF) {
-        return new zF(this.current().openPet(FF))
+      openPet(VV) {
+        return new jV(this.current().openPet(VV))
       }
-      openMobLineup(FF) {
-        return new zF(this.current().openMobLineup(FF))
+      openMobLineup(VV) {
+        return new jV(this.current().openMobLineup(VV))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(FF, jF) {
-        return new CF(this.current().openCharacter(FF, jF))
+      openCharacter(VV, XV) {
+        return new ZV(this.current().openCharacter(VV, XV))
       }
     }
   },
-  36104: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => HF.c,
-      e: () => HF.f,
-      f: () => HF.i
+  36497: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => tV.e,
+      f: () => tV.g,
+      h: () => tV.j
     });
-    var HF = pF(36108);
-    class oF {
-      constructor(FF) {
-        this.load = FF, this.loaded = null, this.loading = null
+    var tV = PV(36499);
+    class pV {
+      constructor(VV) {
+        this.load = VV, this.loaded = null, this.loading = null
       }
-      run(FF) {
-        return null !== this.loaded ? FF(this.loaded) : (this.loading ??= this.load().then((FF => (this.loaded = FF, FF)), (FF => {
-          throw this.loading = null, FF
-        })), this.loading.then(FF))
+      run(VV) {
+        return null !== this.loaded ? VV(this.loaded) : (this.loading ??= this.load().then((VV => (this.loaded = VV, VV)), (VV => {
+          throw this.loading = null, VV
+        })), this.loading.then(VV))
       }
     }
-    class vF {
+    class fV {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new oF((() => Promise.all([pF.e(89), pF.e(278), pF.e(277), pF.e(302), pF.e(119), pF.e(303), pF.e(93), pF.e(90), pF.e(300), pF.e(91), pF.e(92), pF.e(310), pF.e(304), pF.e(309), pF.e(307), pF.e(299), pF.e(322), pF.e(274), pF.e(290), pF.e(305), pF.e(308), pF.e(95), pF.e(267), pF.e(118), pF.e(280), pF.e(219), pF.e(271), pF.e(136), pF.e(94), pF.e(186)]).then((() => pF(43693))))), this.characterScene = new oF((() => Promise.all([pF.e(89), pF.e(278), pF.e(277), pF.e(302), pF.e(119), pF.e(303), pF.e(93), pF.e(90), pF.e(300), pF.e(91), pF.e(92), pF.e(310), pF.e(304), pF.e(309), pF.e(307), pF.e(299), pF.e(322), pF.e(177), pF.e(274), pF.e(290), pF.e(305), pF.e(308), pF.e(95), pF.e(236), pF.e(267), pF.e(118), pF.e(280), pF.e(219), pF.e(271), pF.e(136), pF.e(94), pF.e(291), pF.e(185)]).then((() => pF(43790)))))
+        this.sharesCharacter = !0, this.mobScene = new pV((() => Promise.all([PV.e(89), PV.e(279), PV.e(278), PV.e(305), PV.e(119), PV.e(306), PV.e(93), PV.e(90), PV.e(303), PV.e(91), PV.e(92), PV.e(313), PV.e(307), PV.e(312), PV.e(310), PV.e(302), PV.e(325), PV.e(275), PV.e(292), PV.e(308), PV.e(311), PV.e(95), PV.e(268), PV.e(118), PV.e(281), PV.e(219), PV.e(272), PV.e(136), PV.e(94), PV.e(182)]).then((() => PV(44177))))), this.characterScene = new pV((() => Promise.all([PV.e(89), PV.e(279), PV.e(278), PV.e(305), PV.e(119), PV.e(306), PV.e(93), PV.e(90), PV.e(303), PV.e(91), PV.e(92), PV.e(313), PV.e(307), PV.e(312), PV.e(310), PV.e(302), PV.e(325), PV.e(174), PV.e(275), PV.e(292), PV.e(308), PV.e(311), PV.e(95), PV.e(236), PV.e(268), PV.e(118), PV.e(281), PV.e(219), PV.e(272), PV.e(136), PV.e(259), PV.e(94), PV.e(293), PV.e(181)]).then((() => PV(44277)))))
       }
-      openMob(FF) {
-        return this.mobScene.run((jF => jF.openMobPreview(FF)))
+      openMob(VV) {
+        return this.mobScene.run((XV => XV.openMobPreview(VV)))
       }
-      openPet(FF) {
-        return this.mobScene.run((jF => jF.openPetPreview(FF)))
+      openPet(VV) {
+        return this.mobScene.run((XV => XV.openPetPreview(VV)))
       }
-      openMobLineup(FF) {
-        return this.mobScene.run((jF => jF.openMobLineupPreview(FF)))
+      openMobLineup(VV) {
+        return this.mobScene.run((XV => XV.openMobLineupPreview(VV)))
       }
-      openCharacter(FF, jF) {
-        return this.characterScene.run((pF => pF.openCharacterPreview(FF, jF)))
+      openCharacter(VV, XV) {
+        return this.characterScene.run((PV => PV.openCharacterPreview(VV, XV)))
       }
     }
-    HF.i.setDefaultHost((() => new vF))
+    tV.j.setDefaultHost((() => new fV))
   },
-  38307: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => HF,
-      d: () => vF
+  38769: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => tV,
+      e: () => fV
     });
-    const HF = 4e5,
-      oF = 2;
+    const tV = 4e5,
+      pV = 2;
 
-    function vF(FF, jF, pF) {
-      let [vF, WF] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [FF, jF], tF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : HF, KF = Math.min(Number.isFinite(pF) && pF > 0 ? pF : 1, oF);
-      const zF = Math.max(0, vF, FF) * Math.max(0, WF, jF) * KF * KF;
-      return zF > tF && (KF *= Math.sqrt(tF / zF)), [Math.max(1, Math.floor(Math.max(0, FF) * KF)), Math.max(1, Math.floor(Math.max(0, jF) * KF))]
-    }
-  },
-  36091: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => HF,
-      g: () => qF,
-      k: () => CF
-    });
-    const HF = .01,
-      oF = .08,
-      vF = .01,
-      WF = 5,
-      tF = 100,
-      KF = 40,
-      zF = 800;
-
-    function CF(FF, jF, pF) {
-      return {
-        ...FF,
-        alpha: FF.alpha - jF * HF,
-        beta: Math.min(Math.PI - vF, Math.max(vF, FF.beta - pF * HF))
-      }
-    }
-
-    function qF(FF) {
-      const {
-        canvas: jF
-      } = FF;
-      let pF = null;
-      const HF = FF => {
-          var HF;
-          pF = {
-            pointer: FF.pointerId,
-            x: FF.clientX,
-            y: FF.clientY
-          }, null === (HF = jF.setPointerCapture) || void 0 === HF || HF.call(jF, FF.pointerId)
-        },
-        vF = jF => {
-          var HF;
-          const oF = FF.orbit;
-          if ((null === (HF = pF) || void 0 === HF ? void 0 : HF.pointer) !== jF.pointerId || null === oF) return;
-          const vF = jF.clientX - pF.x,
-            WF = jF.clientY - pF.y;
-          pF = {
-            ...pF,
-            x: jF.clientX,
-            y: jF.clientY
-          }, FF.setOrbit({
-            ...CF(oF, vF, WF),
-            radius: oF.radius
-          })
-        },
-        qF = FF => {
-          var jF;
-          (null === (jF = pF) || void 0 === jF ? void 0 : jF.pointer) === FF.pointerId && (pF = null)
-        },
-        gF = jF => {
-          const pF = FF.orbit;
-          if (null === pF) return;
-          jF.preventDefault();
-          const HF = jF.deltaY * (jF.deltaMode === WheelEvent.DOM_DELTA_LINE ? KF : jF.deltaMode === WheelEvent.DOM_DELTA_PAGE ? zF : 1),
-            vF = Math.min(tF, Math.max(WF, pF.radius + HF * oF));
-          FF.setOrbit({
-            ...pF,
-            radius: vF
-          })
-        };
-      return jF.style.touchAction = "none", jF.addEventListener("pointerdown", HF), jF.addEventListener("pointermove", vF), jF.addEventListener("pointerup", qF), jF.addEventListener("pointercancel", qF), jF.addEventListener("wheel", gF, {
-        passive: !1
-      }), () => {
-        jF.removeEventListener("pointerdown", HF), jF.removeEventListener("pointermove", vF), jF.removeEventListener("pointerup", qF), jF.removeEventListener("pointercancel", qF), jF.removeEventListener("wheel", gF)
-      }
+    function fV(VV, XV, PV) {
+      let [fV, IV] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [VV, XV], SV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tV, gV = Math.min(Number.isFinite(PV) && PV > 0 ? PV : 1, pV);
+      const jV = Math.max(0, fV, VV) * Math.max(0, IV, XV) * gV * gV;
+      return jV > SV && (gV *= Math.sqrt(SV / jV)), [Math.max(1, Math.floor(Math.max(0, VV) * gV)), Math.max(1, Math.floor(Math.max(0, XV) * gV))]
     }
   },
-  38305: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => ZF,
-      f: () => CF,
-      g: () => iF,
-      i: () => qF,
-      k: () => yF,
-      o: () => lF,
-      p: () => sF,
-      s: () => gF
+  38764: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => wV,
+      f: () => ZV,
+      i: () => kV,
+      k: () => cV,
+      l: () => nV,
+      m: () => LV,
+      n: () => TV,
+      q: () => bV
     });
-    const HF = 30,
-      oF = 4;
-    let vF = 0,
-      WF = !1,
-      tF = !1,
-      KF = Number.NEGATIVE_INFINITY,
-      zF = [];
+    const tV = 30,
+      pV = 4;
+    let fV = 0,
+      IV = !1,
+      SV = !1,
+      gV = Number.NEGATIVE_INFINITY,
+      jV = [];
 
-    function CF() {
-      0 === vF && (WF = !1, tF = !1), vF++;
-      let FF = !1;
+    function ZV() {
+      0 === fV && (IV = !1, SV = !1), fV++;
+      let VV = !1;
       return () => {
-        FF || (FF = !0, vF--)
+        VV || (VV = !0, fV--)
       }
     }
 
-    function qF(FF) {
-      FF && (tF = !0)
+    function cV(VV) {
+      VV && (SV = !0)
     }
 
-    function gF() {
-      return tF
+    function bV() {
+      return SV
     }
 
-    function iF(FF) {
-      WF = FF
+    function kV(VV) {
+      IV = VV
     }
 
-    function lF() {
-      return vF > 0
+    function LV() {
+      return fV > 0
     }
 
-    function sF(FF) {
-      return !(vF > 0 && (WF || FF - KF < 1e3 / HF - oF)) && (KF = FF, !0)
+    function TV(VV) {
+      return !(fV > 0 && (IV || VV - gV < 1e3 / tV - pV)) && (gV = VV, !0)
     }
 
-    function ZF(FF) {
-      return zF.push(FF), () => {
-        zF = zF.filter((jF => jF !== FF))
+    function wV(VV) {
+      return jV.push(VV), () => {
+        jV = jV.filter((XV => XV !== VV))
       }
     }
 
-    function yF() {
-      if (0 === zF.length) return;
-      const FF = zF;
-      zF = [];
-      for (const pF of FF) try {
-        pF()
-      } catch (jF) {
-        console.warn("[bloxd-previews] an after-draw callback threw", jF)
+    function nV() {
+      if (0 === jV.length) return;
+      const VV = jV;
+      jV = [];
+      for (const PV of VV) try {
+        PV()
+      } catch (XV) {
+        console.warn("[bloxd-previews] an after-draw callback threw", XV)
       }
     }
   },
-  38655: (FF, jF, pF) => {
-    function HF(FF) {
-      return "fetch" === FF || "timeout" === FF || "integrity" === FF ? "download" : "browser"
+  39119: (VV, XV, PV) => {
+    function tV(VV) {
+      return "fetch" === VV || "timeout" === VV || "integrity" === VV ? "download" : "browser"
     }
-    pF.d(jF, {
-      b: () => oF,
-      c: () => KF,
-      f: () => CF,
-      h: () => tF,
-      i: () => WF,
-      l: () => zF,
-      n: () => HF,
-      q: () => vF
+    PV.d(XV, {
+      b: () => pV,
+      f: () => gV,
+      i: () => ZV,
+      j: () => SV,
+      k: () => IV,
+      n: () => jV,
+      q: () => tV,
+      s: () => fV
     });
-    const oF = "https://discord.gg/playbloxd";
+    const pV = "https://discord.gg/playbloxd";
 
-    function vF(FF, jF) {
-      return "download" === FF ? {
+    function fV(VV, XV) {
+      return "download" === VV ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -804,18 +734,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === FF || "noContext" === FF || "graphicsLost" === FF ? {
+      } : "memory" === VV || "noContext" === VV || "graphicsLost" === VV ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${FF}Title`,
-        help: `wasmUnsupported:${FF}Help${jF?"App":""}`,
+        title: `wasmUnsupported:${VV}Title`,
+        help: `wasmUnsupported:${VV}Help${XV?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: jF ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: jF ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === FF ? "noWebAssemblyHelp" : "help"),
+        title: XV ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: XV ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === VV ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -823,17 +753,17 @@ export const modules = {
       }
     }
 
-    function WF(FF, jF) {
+    function IV(VV, XV) {
       return {
-        ...vF(FF, jF),
-        help: jF ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${FF}StillHelp`
+        ...fV(VV, XV),
+        help: XV ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${VV}StillHelp`
       }
     }
 
-    function tF(FF) {
+    function SV(VV) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${FF}Title`,
+        title: `wasmUnsupported:${VV}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -842,21 +772,21 @@ export const modules = {
       }
     }
 
-    function KF(FF, jF) {
+    function gV(VV, XV) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: jF ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: XV ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: FF.code
+          code: VV.code
         },
-        discordLink: jF,
+        discordLink: XV,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function zF() {
+    function jV() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -868,42 +798,42 @@ export const modules = {
       }
     }
 
-    function CF(FF, jF, pF) {
+    function ZV(VV, XV, PV) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: pF ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: PV ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: FF.reason
+          reason: VV.reason
         },
-        discordLink: null === FF.name,
-        confirm: jF ? "general:reconnect" : FF.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === VV.name,
+        confirm: XV ? "general:reconnect" : VV.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  38446: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => oF
+  38920: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => pV
     });
-    const HF = {
-      wait: function(FF) {
-        return new Promise((jF => {
-          setTimeout(jF, FF)
+    const tV = {
+      wait: function(VV) {
+        return new Promise((XV => {
+          setTimeout(XV, VV)
         }))
       },
       stallMs: 2e4
     };
-    class oF {
-      constructor(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HF;
-        this.url = FF, this.options = jF, this.timing = pF, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = FF
+    class pV {
+      constructor(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tV;
+        this.url = VV, this.options = XV, this.timing = PV, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = VV
       }
       ready() {
         if (null === this.fetched) {
-          const FF = new AbortController;
-          this.fetchAbort = FF, this.fetched = this.fetchWithRetries(FF.signal).then((jF => (this.fetchAbort === FF && (this.fetchAbort = null), jF)))
+          const VV = new AbortController;
+          this.fetchAbort = VV, this.fetched = this.fetchWithRetries(VV.signal).then((XV => (this.fetchAbort === VV && (this.fetchAbort = null), XV)))
         }
         return this.fetched
       }
@@ -919,51 +849,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(FF) {
-        for (let jF = 0;; jF++) {
-          const pF = new URL(this.url);
-          if (jF > 0 && pF.searchParams.set("cache-bust", `${Date.now()}-${jF}`), await this.fetchWhole(pF, FF)) return this.scriptUrl = pF, !0;
-          if (jF >= 3 || FF.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** jF), FF.aborted) return !1
+      async fetchWithRetries(VV) {
+        for (let XV = 0;; XV++) {
+          const PV = new URL(this.url);
+          if (XV > 0 && PV.searchParams.set("cache-bust", `${Date.now()}-${XV}`), await this.fetchWhole(PV, VV)) return this.scriptUrl = PV, !0;
+          if (XV >= 3 || VV.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** XV), VV.aborted) return !1
         }
       }
-      async fetchWhole(FF, jF) {
-        const pF = new AbortController;
-        let HF;
-        const oF = () => {
-            clearTimeout(HF), HF = setTimeout((() => {
-              pF.abort()
+      async fetchWhole(VV, XV) {
+        const PV = new AbortController;
+        let tV;
+        const pV = () => {
+            clearTimeout(tV), tV = setTimeout((() => {
+              PV.abort()
             }), this.timing.stallMs)
           },
-          vF = () => {
-            pF.abort()
+          fV = () => {
+            PV.abort()
           };
-        jF.addEventListener("abort", vF, {
+        XV.addEventListener("abort", fV, {
           once: !0
-        }), oF();
+        }), pV();
         try {
-          var WF;
-          const jF = await fetch(FF, {
-            signal: pF.signal
+          var IV;
+          const XV = await fetch(VV, {
+            signal: PV.signal
           });
-          if (!jF.ok) return !1;
-          const HF = null === (WF = jF.body) || void 0 === WF ? void 0 : WF.getReader();
-          if (!HF) return !1;
+          if (!XV.ok) return !1;
+          const tV = null === (IV = XV.body) || void 0 === IV ? void 0 : IV.getReader();
+          if (!tV) return !1;
           for (;;) {
             const {
-              done: FF
-            } = await HF.read();
-            if (FF) return !0;
-            oF()
+              done: VV
+            } = await tV.read();
+            if (VV) return !0;
+            pV()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(HF), jF.removeEventListener("abort", vF)
+          clearTimeout(tV), XV.removeEventListener("abort", fV)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

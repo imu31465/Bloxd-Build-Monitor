@@ -1,214 +1,215 @@
 export const id = 129;
-export const ids = [129, 191];
+export const ids = [129, 187];
 export const modules = {
-  10473: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => Aj
+  10684: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => qX
     });
-    var HF = pF(1742),
-      oF = pF(20),
-      vF = pF(5846),
-      WF = pF(51),
-      tF = pF(1659);
-    var KF = pF(2223),
-      zF = pF(1730),
-      CF = pF(1571),
-      qF = pF(1314),
-      gF = pF(10475),
-      iF = pF(10477),
-      lF = pF(5744),
-      sF = pF(147),
-      ZF = pF(1252),
-      yF = pF(23),
-      JF = pF(1380),
-      RF = pF(2007),
-      DF = pF(84),
-      hF = pF(1508),
-      bF = pF(1644),
-      OF = pF(5030),
-      YF = pF(5682),
-      XF = pF(5451),
-      QF = pF(5369),
-      mF = pF(4792),
-      IF = pF(3442),
-      MF = pF(1537),
-      TF = pF(10483),
-      LF = pF(930),
-      xF = pF(1354),
-      fF = pF(1200),
-      aF = pF(5385),
-      VF = pF(1348),
-      EF = pF(4850),
-      dF = pF(2443),
-      nF = pF(4678),
-      BF = pF(1579),
-      AF = pF(1545),
-      UF = pF(6262),
-      eF = pF(1712),
-      GF = pF(10495),
-      SF = pF(4331),
-      wF = pF(1429);
+    var tV = PV(1807),
+      pV = PV(24),
+      fV = PV(6012),
+      IV = PV(70),
+      SV = PV(1728);
+    var gV = PV(2298),
+      jV = PV(1799),
+      ZV = PV(1634),
+      cV = PV(1338),
+      bV = PV(10687),
+      kV = PV(10694),
+      LV = PV(5901),
+      TV = PV(185),
+      wV = PV(1272),
+      nV = PV(1332),
+      eV = PV(32),
+      sV = PV(1403),
+      YV = PV(2068),
+      UV = PV(112),
+      CV = PV(1551),
+      lV = PV(1712),
+      EV = PV(5252),
+      OV = PV(5836),
+      FV = PV(5598),
+      KV = PV(5542),
+      rV = PV(5060),
+      WV = PV(3631),
+      dV = PV(1579),
+      aV = PV(10705),
+      iV = PV(961),
+      zV = PV(1382),
+      uV = PV(1232),
+      vV = PV(5557),
+      DV = PV(1379),
+      BV = PV(5112),
+      QV = PV(2637),
+      oV = PV(4986),
+      hV = PV(1639),
+      qV = PV(1593),
+      GV = PV(6433),
+      JV = PV(1786),
+      NV = PV(10719),
+      RV = PV(4658),
+      MV = PV(1452);
 
-    function cF() {
-      (0, WF.useEffect)((() => {
-        SF.d.skipPlayWait()
+    function AV() {
+      (0, IV.useEffect)((() => {
+        RV.h.skipPlayWait()
       }), [])
     }
 
-    function uF(FF) {
+    function yV(VV) {
       let {
-        onApply: jF,
-        onSkip: pF
-      } = FF;
+        onApply: XV,
+        onSkip: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, qF.C)();
-      return cF(), (0, wF.jsx)(BF.f, {
+        t: tV
+      } = (0, cV.F)();
+      return AV(), (0, MV.jsx)(hV.i, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, wF.jsxs)("div", {
+        subtitle: (0, MV.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [HF("customTexturePack:downloadPrompt"), (0, wF.jsx)("div", {
+          children: [tV("customTexturePack:downloadPrompt"), (0, MV.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: HF("customTexturePack:authorWarning")
-          }), (0, wF.jsx)("div", {
+            children: tV("customTexturePack:authorWarning")
+          }), (0, MV.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: HF("customTexturePack:existingPackSaved")
+            children: tV("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: jF
+          onClick: XV
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: pF
+          onClick: PV
         }
       })
     }
 
-    function rF(FF) {
+    function xV(VV) {
       let {
-        onRetry: jF,
-        onSkip: pF
-      } = FF;
-      return cF(), (0, wF.jsx)(BF.f, {
+        onRetry: XV,
+        onSkip: PV
+      } = VV;
+      return AV(), (0, MV.jsx)(hV.i, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: jF
+          onClick: XV
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: pF
+          onClick: PV
         }
       })
     }
-    async function kF(FF, jF) {
-      let pF = !1;
-      const HF = CF.NotificationProvider.showCustomPopup({
-          body: jF => FF((() => {
-            pF = !0, jF()
-          }), jF),
+    async function HV(VV, XV) {
+      let PV = !1;
+      const tV = ZV.NotificationProvider.showCustomPopup({
+          body: XV => VV((() => {
+            PV = !0, XV()
+          }), XV),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        oF = () => {
-          HF.tearDownNotification()
+        pV = () => {
+          tV.tearDownNotification()
         };
-      return null === jF || void 0 === jF || jF.addEventListener("abort", oF, {
+      return null === XV || void 0 === XV || XV.addEventListener("abort", pV, {
         once: !0
-      }), await HF.getResult(), null === jF || void 0 === jF || jF.removeEventListener("abort", oF), pF && !(null !== jF && void 0 !== jF && jF.aborted)
+      }), await tV.getResult(), null === XV || void 0 === XV || XV.removeEventListener("abort", pV), PV && !(null !== XV && void 0 !== XV && XV.aborted)
     }
 
-    function PF(FF) {
-      return kF(((FF, jF) => (0, wF.jsx)(rF, {
-        onRetry: FF,
-        onSkip: jF
-      })), FF)
+    function mV(VV) {
+      return HV(((VV, XV) => (0, MV.jsx)(xV, {
+        onRetry: VV,
+        onSkip: XV
+      })), VV)
     }
 
-    function NF() {
-      return kF(((FF, jF) => (0, wF.jsx)(uF, {
-        onApply: FF,
-        onSkip: jF
+    function VX() {
+      return HV(((VV, XV) => (0, MV.jsx)(yV, {
+        onApply: VV,
+        onSkip: XV
       })))
     }
-    NF.failed = (FF, jF) => (0, eF.g)(jF) ? Promise.resolve(!1) : PF();
-    let Fj = {
+    VX.failed = (VV, XV) => (0, JV.g)(XV) ? Promise.resolve(!1) : mV();
+    let XX = {
       wanted: !1
     };
-    let jj = null;
+    let PX = null;
 
-    function pj(FF) {
-      FF.setGamePackConfirm(NF), jj = FF
+    function tX(VV) {
+      VV.setGamePackConfirm(VX), PX = VV
     }
-    var Hj = pF(5120),
-      oj = pF(29),
-      vj = pF(4806),
-      Wj = pF(6327);
-    const tj = 1e4;
-    async function Kj(FF, jF) {
-      const pF = await (0, UF.e)(jF);
-      if (pF) return {
-        pack: pF,
-        key: jF
+    var pX = PV(2609),
+      fX = PV(42),
+      IX = PV(5070),
+      SX = PV(6493);
+    const gX = 1e4;
+    async function jX(VV, XV) {
+      const PV = await (0, GV.c)(XV);
+      if (PV) return {
+        pack: PV,
+        key: XV
       };
-      const HF = await ZF.userContextManager.getCurrentUserContext(),
-        oF = (await eF.e.getGame(HF, FF, !0)).customTexturePackKey;
-      if (!oF) return null;
-      const vF = await (0, UF.e)(oF);
-      if (!vF) throw new Error("The texture pack could not be found");
+      const tV = await wV.userContextManager.getCurrentUserContext(),
+        pV = (await JV.e.getGame(tV, VV, !0)).customTexturePackKey;
+      if (!pV) return null;
+      const fV = await (0, GV.c)(pV);
+      if (!fV) throw new Error("The texture pack could not be found");
       return {
-        pack: vF,
-        key: oF
+        pack: fV,
+        key: pV
       }
     }
 
-    function zj(FF) {
+    function ZX(VV) {
       let {
-        schematicId: jF,
-        texturePackKey: pF,
-        fetched: HF,
-        onClose: oF
-      } = FF;
-      const [vF, tF] = (0, WF.useState)("prompt"), [KF, zF] = (0, WF.useState)(null), CF = (0, Hj.b)();
+        schematicId: XV,
+        texturePackKey: PV,
+        fetched: tV,
+        onClose: pV
+      } = VV;
+      const [fV, SV] = (0, IV.useState)("prompt"), [gV, jV] = (0, IV.useState)(null), ZV = (0, pX.b)();
 
-      function qF() {
-        oF()
+      function cV() {
+        pV()
       }
-      return "prompt" === vF ? (0, wF.jsx)(uF, {
+      return "prompt" === fV ? (0, MV.jsx)(yV, {
         onApply: async function() {
-          tF("downloading");
+          SV("downloading");
           try {
-            const FF = null !== HF && void 0 !== HF ? HF : await Kj(jF, pF);
-            if (!CF.current) return;
-            if (!FF) return void oF();
-            if ((0, EF.i)(FF.pack)) return void tF("refused");
-            const vF = nF.d.toJson(),
-              WF = nF.d.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (nF.d.setFromJson(FF.pack, "customGame"), await nF.d.saveTemporaryTexturePack(FF.key), CF.current) return void(0, RF.reloadBloxd)();
-            nF.d.setFromJson(vF, WF), await (0, vj.q)(oj.f)
-          } catch (FF) {
-            zF(FF instanceof Error ? FF.message : String(FF)), tF("error")
+            const VV = null !== tV && void 0 !== tV ? tV : await jX(XV, PV);
+            if (!ZV.current) return;
+            if (!VV) return void pV();
+            if ((0, BV.n)(VV.pack)) return void SV("refused");
+            const fV = oV.e.toJson(),
+              IV = oV.e.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (oV.e.setFromJson(VV.pack, "customGame"), await oV.e.saveTemporaryTexturePack(VV.key), ZV.current) return void(0, YV.reloadBloxd)();
+            oV.e.setFromJson(fV, IV), await (0, IX.p)(fX.i)
+          } catch (VV) {
+            jV(VV instanceof Error ? VV.message : String(VV)), SV("error")
           }
         },
-        onSkip: qF
-      }) : "downloading" === vF ? (0, wF.jsx)(BF.f, {
+        onSkip: cV
+      }) : "downloading" === fV ? (0, MV.jsx)(hV.i, {
         icon: "download",
         title: "customTexturePack:downloading",
-        subtitle: (0, wF.jsx)("div", {
+        subtitle: (0, MV.jsx)("div", {
           className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, wF.jsx)(AF.b, {
+          children: (0, MV.jsx)(qV.d, {
             showFace: !0
           })
         })
-      }) : "error" === vF ? (0, wF.jsx)(BF.f, {
+      }) : "error" === fV ? (0, MV.jsx)(hV.i, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
-        subtitle: KF,
+        subtitle: gV,
         confirm: {
           text: "customTexturePack:refreshPage",
           onClick: () => {
@@ -217,728 +218,731 @@ export const modules = {
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: qF
+          onClick: cV
         }
-      }) : "refused" === vF ? (0, wF.jsx)(BF.f, {
+      }) : "refused" === fV ? (0, MV.jsx)(hV.i, {
         icon: "face-worried",
         title: "customTexturePack:cantApplyTitle",
         subtitle: "customTexturePack:gamePackHasExternalUrls",
         confirm: {
           text: "general:continue",
-          onClick: qF
+          onClick: cV
         }
       }) : null
     }
-    async function Cj(FF, jF) {
-      await nF.d.indexedDbValuesAreLoaded();
-      const pF = await ZF.userContextManager.getCurrentUserContext(),
-        HF = (0, fF.m)(FF);
-      let oF;
+    async function cX(VV, XV) {
+      await oV.e.indexedDbValuesAreLoaded();
+      const PV = await wV.userContextManager.getCurrentUserContext(),
+        tV = (0, uV.p)(VV);
+      let pV;
       try {
-        oF = await (0, UF.i)(pF, HF)
-      } catch (zF) {
-        return console.error("Failed to get game", zF), void(null !== jF && void 0 !== jF && jF.aborted || (0, eF.g)(zF) || nF.d.isUsingCustomGameTexturePack(HF) || !await PF(jF) || await Cj(FF, jF))
+        pV = await (0, GV.d)(PV, tV)
+      } catch (jV) {
+        return console.error("Failed to get game", jV), void(null !== XV && void 0 !== XV && XV.aborted || (0, JV.g)(jV) || oV.e.isUsingCustomGameTexturePack(tV) || !await mV(XV) || await cX(VV, XV))
       }
-      if (null !== jF && void 0 !== jF && jF.aborted) return;
-      const vF = oF.customTexturePackKey;
-      if (!vF) return void(nF.d.isUsingTemporaryTexturePack() && ((0, RF.reloadBloxd)(), await new Promise((() => {}))));
-      if (nF.d.isUsingTemporaryTexturePack() && nF.d.getTemporaryTexturePackSource() === vF) return;
-      let WF;
-      if (!nF.d.isUsingTemporaryTexturePack() && nF.d.getId() === dF.r.CUSTOM) {
-        let FF, pF;
+      if (null !== XV && void 0 !== XV && XV.aborted) return;
+      const fV = pV.customTexturePackKey;
+      if (!fV) return void(oV.e.isUsingTemporaryTexturePack() && ((0, YV.reloadBloxd)(), await new Promise((() => {}))));
+      if (oV.e.isUsingTemporaryTexturePack() && oV.e.getTemporaryTexturePackSource() === fV) return;
+      let IV;
+      if (!oV.e.isUsingTemporaryTexturePack() && oV.e.getId() === QV.o.CUSTOM) {
+        let VV, PV;
         try {
-          FF = await Promise.race([Kj(HF, vF), new Promise((FF => {
-            pF = window.setTimeout(FF, tj)
+          VV = await Promise.race([jX(tV, fV), new Promise((VV => {
+            PV = window.setTimeout(VV, gX)
           }))])
-        } catch (zF) {
-          console.error("Failed to fetch the game's texture pack to compare", zF)
+        } catch (jV) {
+          console.error("Failed to fetch the game's texture pack to compare", jV)
         } finally {
-          window.clearTimeout(pF)
+          window.clearTimeout(PV)
         }
-        if (null !== jF && void 0 !== jF && jF.aborted || null === FF) return;
-        if (void 0 !== FF && !(0, EF.i)(FF.pack) && (0, Wj.b)(FF.pack, nF.d.toJson())) return void nF.d.noteOwnPackIsGamePack(FF.key);
-        WF = FF
+        if (null !== XV && void 0 !== XV && XV.aborted || null === VV) return;
+        if (void 0 !== VV && !(0, BV.n)(VV.pack) && (0, SX.b)(VV.pack, oV.e.toJson())) return void oV.e.noteOwnPackIsGamePack(VV.key);
+        IV = VV
       }
-      const tF = CF.NotificationProvider.showCustomPopup({
-          body: FF => (0, wF.jsx)(zj, {
-            schematicId: HF,
-            texturePackKey: vF,
-            fetched: WF,
-            onClose: FF
+      const SV = ZV.NotificationProvider.showCustomPopup({
+          body: VV => (0, MV.jsx)(ZX, {
+            schematicId: tV,
+            texturePackKey: fV,
+            fetched: IV,
+            onClose: VV
           }),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        KF = () => {
-          tF.tearDownNotification()
+        gV = () => {
+          SV.tearDownNotification()
         };
-      null === jF || void 0 === jF || jF.addEventListener("abort", KF, {
+      null === XV || void 0 === XV || XV.addEventListener("abort", gV, {
         once: !0
-      }), await tF.getResult(), null === jF || void 0 === jF || jF.removeEventListener("abort", KF)
+      }), await SV.getResult(), null === XV || void 0 === XV || XV.removeEventListener("abort", gV)
     }
-    var qj = pF(10504),
-      gj = pF(5354),
-      ij = pF(2059),
-      lj = pF(10500),
-      sj = pF(2038),
-      Zj = pF(10510),
-      yj = pF(2420),
-      Jj = pF(10519),
-      Rj = pF(5102);
-    class Dj extends Error {
+    var bX = PV(10733),
+      kX = PV(5527),
+      LX = PV(2137),
+      TX = PV(10725),
+      wX = PV(2114),
+      nX = PV(10736),
+      eX = PV(2619),
+      sX = PV(10744),
+      YX = PV(5310);
+    class UX extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var hj = pF(5903),
-      bj = pF(10525),
-      Oj = pF(1446),
-      Yj = pF(2002),
-      Xj = pF(691),
-      Qj = pF(10531),
-      mj = pF(856),
-      Ij = pF(1710),
-      Mj = pF(877),
-      Tj = pF(2479),
-      Lj = pF(271);
+    var CX = PV(6061),
+      lX = PV(10746),
+      EX = PV(1470),
+      OX = PV(2062),
+      FX = PV(701),
+      KX = PV(10755),
+      rX = PV(882),
+      WX = PV(1780),
+      dX = PV(899),
+      aX = PV(2675),
+      iX = PV(306);
 
-    function xj() {
-      !(0, Lj.l)("portrait_fov_v1") && (0, Mj.m)() && ((0, Lj.s)("portrait_fov_v1"), (0, Tj.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Ij.flushClientAnalyticsEvents)())
+    function zX() {
+      !(0, iX.g)("portrait_fov_v1") && (0, dX.h)() && ((0, iX.l)("portrait_fov_v1"), (0, aX.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, WX.flushClientAnalyticsEvents)())
     }
-    var fj = pF(1897);
+    var uX = PV(873);
 
-    function aj(FF, jF) {
-      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, TF.i)();
-      return (0, TF.e)((0, MF.c)(FF, jF), pF)
-    }
-
-    function Vj() {
-      const FF = oF.e.get("clientEscMenuOptions");
-      KF.gameBridge.send("setLookSensitivity", oF.e.get("isTouchScreen") ? (0, mj.H)(FF) : FF.mouseSensitivity)
-    }
-    const Ej = 45e3;
-
-    function dj(FF) {
-      if (null === FF || void 0 === FF || !FF.isError()) return !1;
-      const jF = FF.asError();
-      return jF.code === sF.j.REQUEST_TO_MATCHMAKING && !(0, Yj.e)(jF.debugResult.error)
+    function vX(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, aV.e)();
+      return (0, aV.d)((0, dV.b)(VV, XV), PV)
     }
 
-    function nj(FF) {
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isError()) && !0 === FF.asError().debugResult.serverWaitEnded
+    function DX() {
+      const VV = pV.b.get("clientEscMenuOptions");
+      gV.gameBridge.send("setLookSensitivity", pV.b.get("isTouchScreen") ? (0, rX.I)(VV) : VV.mouseSensitivity)
     }
-    async function Bj(FF, jF, pF, HF) {
-      const WF = (0, hj.M)(jF);
-      async function tF(FF, jF, pF, tF) {
-        if (tF.aborted) return null;
-        null === oF.e.get("gameEntrySource") && (0, oF.n)("directPlayUrl"), Xj.G && (0, GF.loadWasmPlay)().catch((() => {})), oF.e.set({
+    const BX = 45e3;
+
+    function QX(VV) {
+      if (null === VV || void 0 === VV || !VV.isError()) return !1;
+      const XV = VV.asError();
+      return XV.code === TV.m.REQUEST_TO_MATCHMAKING && !(0, OX.d)(XV.debugResult.error)
+    }
+
+    function oX(VV) {
+      return !0 === (null === VV || void 0 === VV ? void 0 : VV.isError()) && !0 === VV.asError().debugResult.serverWaitEnded
+    }
+    async function hX(VV, XV, PV, tV) {
+      const IV = (0, CX.K)(XV);
+      async function SV(VV, XV, PV, SV) {
+        if (SV.aborted) return null;
+        null === pV.b.get("gameEntrySource") && (0, pV.j)("directPlayUrl"), FX.F && (0, NV.loadWasmPlay)().catch((() => {})), pV.b.set({
           gameState: "findingLobby"
-        }), yF.l.Hq("loadingScreenState", "loadingPage:findingLobby");
-        const zF = await ZF.userContextManager.getCurrentUserContext();
-        KF.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: jF,
-          discordContext: FF instanceof xF.h ? FF.getSerialisableParams() : null
+        }), eV.j.mZ("loadingScreenState", "loadingPage:findingLobby");
+        const jV = await wV.userContextManager.getCurrentUserContext();
+        gV.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: XV,
+          discordContext: VV instanceof zV.f ? VV.getSerialisableParams() : null
         });
-        const CF = SF.d.playInputAt();
-        (0, ij.h)(null !== CF && void 0 !== CF ? CF : performance.now()), HF.fromTap = null !== CF, HF.mark("phase_join_started");
-        const qF = await async function(FF, jF, pF, HF, oF, WF, tF) {
+        const ZV = RV.h.playInputAt();
+        (0, LX.h)(null !== ZV && void 0 !== ZV ? ZV : performance.now()), tV.fromTap = null !== ZV, tV.mark("phase_join_started");
+        const cV = await async function(VV, XV, PV, tV, pV, IV, SV) {
           try {
-            await (0, fj.f)(vF.reqLibsLoadedPromise, Ej, "Required libraries timed out")
-          } catch (KF) {
-            const FF = KF instanceof fj.c ? `Required libraries still loading after ${Ej/1e3} s: ${(0,vF.requiredLibsPending)().join(", ")}` : KF.toString();
-            return JF.e.errorWithCode(FF, sF.j.LOAD_REQUIRED_LIBS, {
-              error: KF,
+            await (0, uX.i)(fV.reqLibsLoadedPromise, BX, "Required libraries timed out")
+          } catch (gV) {
+            const VV = gV instanceof uX.d ? `Required libraries still loading after ${BX/1e3} s: ${(0,fV.requiredLibsPending)().join(", ")}` : gV.toString();
+            return sV.b.errorWithCode(VV, TV.m.LOAD_REQUIRED_LIBS, {
+              error: gV,
               severity: "medium"
             })
           }
-          return yF.l.Hq("matchmakeAndPlayStepCompleted", {
-            step: sF.j.LOAD_REQUIRED_LIBS,
+          return eV.j.mZ("matchmakeAndPlayStepCompleted", {
+            step: TV.m.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), tF.mark("phase_libs"), (0, vF.matchmakeAndPlayMaybeUnloaded)(FF, jF, pF, HF, oF, WF, tF)
-        }(FF, jF, pF, zF, tF, WF, HF), gF = qF.isError() ? qF.asError() : null;
-        if (tF.aborted) return gF && (0, Zj.e)(qF), KF.gameBridge.send("leaveGame", {
+          }), SV.mark("phase_libs"), (0, fV.matchmakeAndPlayMaybeUnloaded)(VV, XV, PV, tV, pV, IV, SV)
+        }(VV, XV, PV, jV, SV, IV, tV), bV = cV.isError() ? cV.asError() : null;
+        if (SV.aborted) return bV && (0, nX.e)(cV), gV.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== gF && void 0 !== gF && gF.debugResult.xF) return console.log("Join cancelled:", gF.message), null;
-        if (gF) return qF;
+        if (null !== bV && void 0 !== bV && bV.debugResult.iV) return console.log("Join cancelled:", bV.message), null;
+        if (bV) return cV;
         const {
-          gameNameWithVariation: iF,
-          lobbyName: lF
-        } = qF.getValue();
-        return Vj(), (0, Oj.U)().setGameViewShown(!0), zF.recordJoin(iF, lF), (0, aF.i)(iF), (0, hF.N)(), qF
+          gameNameWithVariation: kV,
+          lobbyName: LV
+        } = cV.getValue();
+        return DX(), (0, EX.O)().setGameViewShown(!0), jV.recordJoin(kV, LV), (0, vV.c)(kV), (0, CV.L)(), cV
       }
-      return WF && (0, oF.n)("updateRejoin"), (0, yj.l)((async oF => {
-        HF.mark("phase_prepared");
+      return IV && (0, pV.j)("updateRejoin"), (0, eX.j)((async pV => {
+        tV.mark("phase_prepared");
+        const fV = nV.l.waitOnCheckFromPlay();
         try {
-          var vF;
-          let HF = FF,
-            KF = await tF(HF, jF, pF, oF);
-          for (let FF = 0; WF && FF < hj.m; FF++) {
-            if (nj(KF)) {
-              if ("string" !== typeof HF || !(0, VF.K)(HF)) break;
-              FF = hj.m - 1, (0, bj.l)(oF)
+          var jV;
+          let tV = VV,
+            fV = await SV(tV, XV, PV, pV);
+          for (let VV = 0; IV && VV < CX.h; VV++) {
+            if (oX(fV)) {
+              if ("string" !== typeof tV || !(0, DV.G)(tV)) break;
+              VV = CX.h - 1, (0, lX.h)(pV)
             }
-            if (!dj(KF) || !await (0, hj.N)((0, hj.u)(FF), oF)) break;
-            HF = (0, hj.y)(HF, FF + 1, "string" === typeof HF && (0, VF.K)(HF)), KF = await tF(HF, jF, pF, oF)
+            if (!QX(fV) || !await (0, CX.N)((0, CX.p)(VV), pV)) break;
+            tV = (0, CX.t)(tV, VV + 1, "string" === typeof tV && (0, DV.G)(tV)), fV = await SV(tV, XV, PV, pV)
           }
-          return null !== (vF = KF) && void 0 !== vF && vF.isError() && (0, Zj.e)(KF), KF
-        } catch (zF) {
-          if ((0, sj.reportClientError)("matchmake_failed", zF, "unexpected"), KF.gameBridge.send("leaveGame", {
-              reloadPath: oF.aborted ? null : "/"
-            }), oF.aborted) return null;
-          throw zF
+          return null !== (jV = fV) && void 0 !== jV && jV.isError() && (0, nX.e)(fV), fV
+        } catch (ZV) {
+          if ((0, wX.reportClientError)("matchmake_failed", ZV, "unexpected"), gV.gameBridge.send("leaveGame", {
+              reloadPath: pV.aborted ? null : "/"
+            }), pV.aborted) return null;
+          throw ZV
+        } finally {
+          fV()
         }
-      }), (async FF => {
-        var pF;
-        if (WF) return;
-        const HF = (0, hF.E)();
-        null !== HF && (await HF, FF.aborted) || (null !== (pF = LF.c[jF]) && void 0 !== pF && pF.playAdBeforeMatchmaking ? (SF.d.skipPlayWait(), await new Promise((FF => {
-          (0, hF.$)((() => {
-            FF(!0)
+      }), (async VV => {
+        var PV;
+        if (IV) return;
+        const tV = (0, CV.D)();
+        null !== tV && (await tV, VV.aborted) || (null !== (PV = iV.d[XV]) && void 0 !== PV && PV.playAdBeforeMatchmaking ? (RV.h.skipPlayWait(), await new Promise((VV => {
+          (0, CV.cb)((() => {
+            VV(!0)
           }), "video_start")
-        }))) : (0, hF.$)((() => {}), "video_start"))
+        }))) : (0, CV.cb)((() => {}), "video_start"))
       }))
     }
 
-    function Aj() {
+    function qX() {
       const {
-        t: FF
-      } = (0, qF.C)(), jF = (0, zF.useNavigatePreserveSearch)(), pF = (0, HF.q)(), MF = (0, HF.v)(), xF = (0, WF.useRef)({
-        t: FF,
-        navigate: jF
+        t: VV
+      } = (0, cV.F)(), XV = (0, jV.useNavigatePreserveSearch)(), PV = (0, tV.s)(), nV = (0, tV.x)(), dV = (0, IV.useRef)({
+        t: VV,
+        navigate: XV
       });
-      xF.current = {
-        t: FF,
-        navigate: jF
+      dV.current = {
+        t: VV,
+        navigate: XV
       };
-      const aF = (0, WF.useRef)("");
-      aF.current = pF.pathname + pF.search;
+      const zV = (0, IV.useRef)("");
+      zV.current = PV.pathname + PV.search;
       const {
-        gameState: EF,
-        clientEscMenuOptions: dF
-      } = (0, oF.p)(["gameState", "clientEscMenuOptions"]), nF = (0, WF.useRef)(null), BF = (0, WF.useRef)(!1), AF = (0, WF.useRef)(!1), [UF, eF] = (0, WF.useState)(0);
-      var cF;
-      (0, tF.h)(Oj.b, (() => {
-        AF.current = !0, eF((FF => FF + 1))
-      })), (0, WF.useEffect)((() => () => {
-        yF.l.Hq("leftPlayPage")
-      }), []), (0, yj.p)(), (0, yj.t)(), cF = Xj.G, (0, WF.useEffect)((() => {
-        if (!cF) return;
-        let FF = !0;
-        return (0, GF.loadWasmPlay)().then((jF => {
-          FF && pj(jF)
+        gameState: vV,
+        clientEscMenuOptions: BV
+      } = (0, pV.k)(["gameState", "clientEscMenuOptions"]), QV = (0, IV.useRef)(null), oV = (0, IV.useRef)(!1), hV = (0, IV.useRef)(!1), [qV, GV] = (0, IV.useState)(0);
+      var JV;
+      (0, SV.f)(EX.c, (() => {
+        hV.current = !0, GV((VV => VV + 1))
+      })), (0, IV.useEffect)((() => () => {
+        eV.j.mZ("leftPlayPage")
+      }), []), (0, eX.n)(), (0, eX.r)(), JV = FX.F, (0, IV.useEffect)((() => {
+        if (!JV) return;
+        let VV = !0;
+        return (0, NV.loadWasmPlay)().then((XV => {
+          VV && tX(XV)
         })).catch((() => {})), () => {
-          var jF;
-          FF = !1, Fj.wanted = !1, null === (jF = jj) || void 0 === jF || jF.setGamePackConfirm(null), jj = null
+          var XV;
+          VV = !1, XX.wanted = !1, null === (XV = PX) || void 0 === XV || XV.setGamePackConfirm(null), PX = null
         }
-      }), [cF]), (0, WF.useEffect)((() => {
-        var FF, jF, HF;
-        (0, vF.needGameClientNow)();
-        const WF = AF.current;
-        AF.current = !1;
+      }), [JV]), (0, IV.useEffect)((() => {
+        var VV, XV, tV;
+        (0, fV.needGameClientNow)();
+        const IV = hV.current;
+        hV.current = !1;
         const {
-          t: tF,
-          navigate: qF
-        } = xF.current, bF = (0, qj.d)(MF, pF.search);
-        if (MF.lobbyName && !new URLSearchParams(pF.search).has("lobby")) return void qF(aj(bF.gameNameWithVariation, bF.lobbyName), {
+          t: SV,
+          navigate: cV
+        } = dV.current, lV = (0, bX.e)(nV, PV.search);
+        if (nV.lobbyName && !new URLSearchParams(PV.search).has("lobby")) return void cV(vX(lV.gameNameWithVariation, lV.lobbyName), {
           replace: !0
         });
-        let OF = Promise.resolve({
+        let EV = Promise.resolve({
           shouldMatchmake: !0
         });
-        const EF = new AbortController;
-        if ("/play/discord-custom-lobby" === pF.pathname) {
-          const FF = oF.e.get("discordContext");
-          if (!FF) return void qF("/");
-          OF = lF.c.setupDiscordLobby(FF, "classic").then((() => ({
+        const vV = new AbortController;
+        if ("/play/discord-custom-lobby" === PV.pathname) {
+          const VV = pV.b.get("discordContext");
+          if (!VV) return void cV("/");
+          EV = LV.d.setupDiscordLobby(VV, "classic").then((() => ({
             shouldMatchmake: !0,
-            discordContext: FF
-          }))).catch((jF => (console.error("Failed to setup discord lobby", jF), {
+            discordContext: VV
+          }))).catch((XV => (console.error("Failed to setup discord lobby", XV), {
             shouldMatchmake: !1,
-            discordContext: FF
+            discordContext: VV
           })))
-        } else if (!bF.gameNameWithVariation || !(0, VF.J)(bF.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${bF.gameNameWithVariation}`), void qF(-1);
-        const dF = nF.current;
-        if (!WF && null !== dF && bF.gameNameWithVariation === dF.gameNameWithVariation && bF.lobbyName === dF.lobbyName) return;
-        if (KF.gameBridge.latest("connectedGame").replay) return void(0, yj.j)(null);
-        if ("releaseCountdown" === (null === (FF = (0, IF.j)(bF.gameNameWithVariation)) || void 0 === FF ? void 0 : FF.type)) return console.error(`Game hasn't been released yet: ${bF.gameNameWithVariation}`), void qF(-1);
-        const UF = BF.current;
-        BF.current = !1, (0, hF.H)(), oF.e.set({
+        } else if (!lV.gameNameWithVariation || !(0, DV.D)(lV.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${lV.gameNameWithVariation}`), void cV(-1);
+        const BV = QV.current;
+        if (!IV && null !== BV && lV.gameNameWithVariation === BV.gameNameWithVariation && lV.lobbyName === BV.lobbyName) return;
+        if (gV.gameBridge.latest("connectedGame").replay) return void(0, eX.i)(null);
+        if ("releaseCountdown" === (null === (VV = (0, WV.h)(lV.gameNameWithVariation)) || void 0 === VV ? void 0 : VV.type)) return console.error(`Game hasn't been released yet: ${lV.gameNameWithVariation}`), void cV(-1);
+        const qV = oV.current;
+        oV.current = !1, (0, CV.E)(), pV.b.set({
           gameState: "loadingScreen"
         });
-        const eF = function() {
-            Fj.wanted = !1;
-            const FF = {
+        const GV = function() {
+            XX.wanted = !1;
+            const VV = {
               wanted: !0
             };
-            return Fj = FF, () => FF.wanted
+            return XX = VV, () => VV.wanted
           }(),
-          cF = new lj.b,
-          uF = bF.gameNameWithVariation,
-          rF = void 0 !== uF && (0, fF.k)(uF);
-        let kF = Promise.resolve();
-        if (uF && (Xj.G || rF)) {
-          const FF = (Xj.G ? Promise.all([(0, GF.loadWasmPlay)(), ZF.userContextManager.getCurrentUserContext()]).then((FF => {
-            let [jF, pF] = FF;
-            if (cF.mark("phase_pack_begin"), eF()) return pj(jF), jF.packForGame(uF, pF, eF)
-          })) : Cj(uF, EF.signal)).catch((FF => {
-            console.error("Failed to check for custom texture pack", FF)
+          JV = new TX.c,
+          AV = lV.gameNameWithVariation,
+          yV = void 0 !== AV && (0, uV.k)(AV);
+        let xV = Promise.resolve();
+        if (AV && (FX.F || yV)) {
+          const VV = (FX.F ? Promise.all([(0, NV.loadWasmPlay)(), wV.userContextManager.getCurrentUserContext()]).then((VV => {
+            let [XV, PV] = VV;
+            if (JV.mark("phase_pack_begin"), GV()) return tX(XV), XV.packForGame(AV, PV, GV)
+          })) : cX(AV, vV.signal)).catch((VV => {
+            console.error("Failed to check for custom texture pack", VV)
           })).then((() => {
-            cF.mark("phase_pack")
+            JV.mark("phase_pack")
           }));
-          kF = FF;
-          const jF = Xj.G && !rF ? (0, GF.loadWasmPlay)().catch((() => {})) : FF,
-            pF = OF;
-          OF = jF.then((() => pF))
+          xV = VV;
+          const XV = FX.F && !yV ? (0, NV.loadWasmPlay)().catch((() => {})) : VV,
+            PV = EV;
+          EV = XV.then((() => PV))
         }
-        Xj.G && (0, Qj.d)(kF);
-        const PF = {
-          wasm: Xj.G,
-          game: bF.gameNameWithVariation,
-          custom: rF,
-          lobbyName: null !== (jF = bF.lobbyName) && void 0 !== jF ? jF : null,
-          direct: null !== bF.directJoinVmUrl && void 0 !== bF.directJoinVmUrl,
-          discord: "/play/discord-custom-lobby" === pF.pathname,
-          adBeforeMatchmaking: void 0 !== uF && !0 === (null === (HF = LF.c[uF]) || void 0 === HF ? void 0 : HF.playAdBeforeMatchmaking),
-          afterAnother: null !== nF.current || (0, yj.e)()
+        FX.F && (0, KX.g)(xV);
+        const HV = {
+          wasm: FX.F,
+          game: lV.gameNameWithVariation,
+          custom: yV,
+          lobbyName: null !== (XV = lV.lobbyName) && void 0 !== XV ? XV : null,
+          direct: null !== lV.directJoinVmUrl && void 0 !== lV.directJoinVmUrl,
+          discord: "/play/discord-custom-lobby" === PV.pathname,
+          adBeforeMatchmaking: void 0 !== AV && !0 === (null === (tV = iV.d[AV]) || void 0 === tV ? void 0 : tV.playAdBeforeMatchmaking),
+          afterAnother: null !== QV.current || (0, eX.b)()
         };
-        (0, Jj.o)(null), (0, Rj.e)();
-        const NF = !(jj = PF).wasm || void 0 === jj.game || jj.custom || jj.direct || jj.discord || jj.adBeforeMatchmaking || jj.afterAnother ? null : () => {
-          (0, ij.g)(function() {
-            var FF;
-            return null !== (FF = SF.d.playInputAt()) && void 0 !== FF ? FF : performance.now()
+        (0, sX.n)(null), (0, YX.b)();
+        const mV = !(VX = HV).wasm || void 0 === VX.game || VX.custom || VX.direct || VX.discord || VX.adBeforeMatchmaking || VX.afterAnother ? null : () => {
+          (0, LX.f)(function() {
+            var VV;
+            return null !== (VV = RV.h.playInputAt()) && void 0 !== VV ? VV : performance.now()
           }()),
-          function(FF, jF, pF, HF) {
-            const oF = (0, Jj.k)();
-            vF.matchmakingLibrariesPromise.then((FF => {
-              var pF;
-              null === (pF = FF.loadGameAheadOfCode) || void 0 === pF || pF.call(FF, jF, HF)
-            })).catch((() => {})), (0, Jj.o)({
-              key: (0, Jj.h)(FF, jF),
-              settled: Promise.all([vF.matchmakingLibrariesPromise, ZF.userContextManager.getCurrentUserContext()]).then((HF => {
-                let [vF, WF] = HF;
-                if ((0, Jj.k)() !== oF) throw new Dj;
-                if (void 0 === vF.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return pF.mark("phase_ahead_sent"), vF.matchmakeForAhead(FF, jF, WF).then((FF => (pF.mark("phase_ahead_answered", FF.at), FF)))
-              })).catch((FF => ({
-                result: FF instanceof Dj ? JF.e.errorWithCode(FF.message, sF.j.REQUEST_TO_MATCHMAKING, {
+          function(VV, XV, PV, tV) {
+            const pV = (0, sX.l)();
+            fV.matchmakingLibrariesPromise.then((VV => {
+              var PV;
+              null === (PV = VV.loadGameAheadOfCode) || void 0 === PV || PV.call(VV, XV, tV)
+            })).catch((() => {})), (0, sX.n)({
+              key: (0, sX.i)(VV, XV),
+              settled: Promise.all([fV.matchmakingLibrariesPromise, wV.userContextManager.getCurrentUserContext()]).then((tV => {
+                let [fV, IV] = tV;
+                if ((0, sX.l)() !== pV) throw new UX;
+                if (void 0 === fV.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return PV.mark("phase_ahead_sent"), fV.matchmakeForAhead(VV, XV, IV).then((VV => (PV.mark("phase_ahead_answered", VV.at), VV)))
+              })).catch((VV => ({
+                result: VV instanceof UX ? sV.b.errorWithCode(VV.message, TV.m.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  xF: !0
-                }) : JF.e.errorWithCode(String(FF), sF.j.REQUEST_TO_MATCHMAKING, {
-                  error: FF,
+                  iV: !0
+                }) : sV.b.errorWithCode(String(VV), TV.m.REQUEST_TO_MATCHMAKING, {
+                  error: VV,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(PF.lobbyName, PF.game, cF, tj)
+          }(HV.lobbyName, HV.game, JV, SX)
         };
-        var jj;
-        const Hj = null !== nF.current;
-        nF.current = null, (0, yj.j)(null);
-        const oj = () => {
-          UF ? (0, zF.navigateToHomePage)() : (BF.current = Hj, qF(-1))
+        var VX;
+        const PX = null !== QV.current;
+        QV.current = null, (0, eX.i)(null);
+        const pX = () => {
+          qV ? (0, jV.navigateToHomePage)() : (oV.current = PX, cV(-1))
         };
-        let vj = !1;
-        const Wj = pF.pathname + pF.search,
-          tj = () => !vj && aF.current === Wj;
-        return (0, Jj.d)(OF, NF, (FF => {
+        let fX = !1;
+        const IX = PV.pathname + PV.search,
+          SX = () => !fX && zV.current === IX;
+        return (0, sX.e)(EV, mV, (VV => {
           let {
-            shouldMatchmake: jF,
-            discordContext: pF
-          } = FF;
-          tj() && (cF.mark("phase_gate"), jF ? Bj(null !== pF && void 0 !== pF ? pF : bF.lobbyName, pF ? "classic" : bF.gameNameWithVariation, bF.directJoinVmUrl, cF).then((FF => {
-            if (null !== FF && tj())
-              if (FF.isError()) {
-                var jF, pF;
-                const HF = FF.asError(),
-                  vF = null !== (jF = HF.debugResult.severity) && void 0 !== jF ? jF : "high";
-                if (yF.l.Hq("joinFailed", {
-                    step: null !== (pF = HF.code) && void 0 !== pF ? pF : null,
-                    severity: vF
-                  }), (0, Yj.e)(HF.debugResult.error)) return void Yj.g.reload();
-                if (HF.code === sF.j.SHADER_PACK) return void(0, gj.d)(HF.message, qF);
-                const WF = oF.e.get("gameEntrySource"),
-                  zF = (0, TF.i)(),
-                  lF = HF.code === sF.j.INITIALISE_WEBGL ? (0, XF.c)() : null,
+            shouldMatchmake: XV,
+            discordContext: PV
+          } = VV;
+          SX() && (JV.mark("phase_gate"), XV ? hX(null !== PV && void 0 !== PV ? PV : lV.lobbyName, PV ? "classic" : lV.gameNameWithVariation, lV.directJoinVmUrl, JV).then((VV => {
+            if (null !== VV && SX())
+              if (VV.isError()) {
+                var XV, PV;
+                const tV = VV.asError(),
+                  fV = null !== (XV = tV.debugResult.severity) && void 0 !== XV ? XV : "high";
+                if (eV.j.mZ("joinFailed", {
+                    step: null !== (PV = tV.code) && void 0 !== PV ? PV : null,
+                    severity: fV
+                  }), (0, OX.d)(tV.debugResult.error)) return void OX.e.reload();
+                if (tV.code === TV.m.SHADER_PACK) return void(0, kX.e)(tV.message, cV);
+                const IV = pV.b.get("gameEntrySource"),
+                  jV = (0, aV.e)(),
+                  LV = tV.code === TV.m.INITIALISE_WEBGL ? (0, FV.d)() : null,
                   {
-                    error: ZF
-                  } = HF.debugResult;
-                let JF;
-                if ((0, iF.b)(tF, HF)) JF = Promise.resolve(!1);
-                else if (null !== lF) JF = (0, XF.h)(lF);
-                else if (ZF instanceof mF.s) JF = (0, QF.h)(ZF);
+                    error: wV
+                  } = tV.debugResult;
+                let nV;
+                if ((0, kV.b)(SV, tV)) nV = Promise.resolve(!1);
+                else if (null !== LV) nV = (0, FV.j)(LV);
+                else if (wV instanceof rV.p) nV = (0, KV.d)(wV);
                 else {
-                  let FF;
-                  switch (vF) {
+                  let VV;
+                  switch (fV) {
                     case "low":
-                      FF = "face-diagonal-mouth";
+                      VV = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      FF = "face-worried";
+                      VV = "face-worried";
                       break;
                     case "high":
-                      FF = "face-dizzy"
+                      VV = "face-dizzy"
                   }
-                  const jF = ZF instanceof fj.c;
-                  let pF = (0, gF.d)(HF.message);
-                  jF ? pF = tF("general:gameFilesStalled") : HF.debugResult.gameServerUnreachable && (pF = tF((0, DF.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
-                  JF = CF.NotificationProvider.showPromptPopup({
-                    icon: FF,
-                    title: sF.D[HF.code],
-                    subtitle: (0, wF.jsxs)(wF.Fragment, {
-                      children: [pF, ZF instanceof Error && !jF && (0, wF.jsx)("div", {
+                  const XV = wV instanceof uX.d;
+                  let PV = (0, bV.e)(tV.message);
+                  XV ? PV = SV("general:gameFilesStalled") : tV.debugResult.gameServerUnreachable && (PV = SV((0, UV.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
+                  nV = ZV.NotificationProvider.showPromptPopup({
+                    icon: VV,
+                    title: TV.A[tV.code],
+                    subtitle: (0, MV.jsxs)(MV.Fragment, {
+                      children: [PV, wV instanceof Error && !XV && (0, MV.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, wF.jsx)(YF.b, {
-                          errorString: ZF.stack
+                        children: (0, MV.jsx)(OV.c, {
+                          errorString: wV.stack
                         })
                       })]
                     }),
-                    confirmText: tF("general:tryAgain"),
-                    cancelText: tF("general:cancel")
-                  }).getResult().then((FF => !0 === FF))
+                    confirmText: SV("general:tryAgain"),
+                    cancelText: SV("general:cancel")
+                  }).getResult().then((VV => !0 === VV))
                 }
-                JF.then((FF => {
-                  if (FF) {
-                    (0, oF.n)(WF);
-                    const FF = aj(bF.gameNameWithVariation, bF.lobbyName, zF);
-                    "low" === vF ? qF(FF) : (0, RF.reloadBloxd)(FF)
+                nV.then((VV => {
+                  if (VV) {
+                    (0, pV.j)(IV);
+                    const VV = vX(lV.gameNameWithVariation, lV.lobbyName, jV);
+                    "low" === fV ? cV(VV) : (0, YV.reloadBloxd)(VV)
                   }
-                })), KF.gameBridge.send("leaveGame", {
+                })), gV.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), oj()
+                }), pX()
               } else {
                 const {
-                  gameNameWithVariation: jF,
-                  lobbyName: pF
-                } = FF.getValue();
-                nF.current = {
-                  gameNameWithVariation: jF,
-                  lobbyName: pF
+                  gameNameWithVariation: XV,
+                  lobbyName: PV
+                } = VV.getValue();
+                QV.current = {
+                  gameNameWithVariation: XV,
+                  lobbyName: PV
                 };
-                const HF = aj(jF, pF);
-                qF(HF, {
+                const tV = vX(XV, PV);
+                cV(tV, {
                   replace: !0
                 })
               }
-          })).catch((FF => {
-            if (!tj()) return;
-            yF.l.Hq("joinFailed", {
+          })).catch((VV => {
+            if (!SX()) return;
+            eV.j.mZ("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const jF = (0, TF.i)();
-            CF.NotificationProvider.showPromptPopup({
+            const XV = (0, aV.e)();
+            ZV.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, wF.jsxs)(wF.Fragment, {
-                children: [tF("homePage:pleaseCopyError"), (0, wF.jsx)("div", {
+              subtitle: (0, MV.jsxs)(MV.Fragment, {
+                children: [SV("homePage:pleaseCopyError"), (0, MV.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, wF.jsx)(YF.b, {
-                    errorString: FF.stack
+                  children: (0, MV.jsx)(OV.c, {
+                    errorString: VV.stack
                   })
                 })]
               }),
-              confirmText: tF("general:tryAgain"),
-              cancelText: tF("general:cancel")
-            }).getResult().then((FF => {
-              !0 === FF && (0, RF.reloadBloxd)(aj(bF.gameNameWithVariation, bF.lobbyName, jF))
-            })), oj()
-          })) : qF(-1))
-        }), tj), () => {
-          vj = !0, EF.abort()
+              confirmText: SV("general:tryAgain"),
+              cancelText: SV("general:cancel")
+            }).getResult().then((VV => {
+              !0 === VV && (0, YV.reloadBloxd)(vX(lV.gameNameWithVariation, lV.lobbyName, XV))
+            })), pX()
+          })) : cV(-1))
+        }), SX), () => {
+          fX = !0, vV.abort()
         }
-      }), [MF, pF.search, pF.pathname, UF]), (0, WF.useEffect)((() => {
-        const FF = "inGame" === EF && (0, OF.j)();
-        dF.disableFullscreen && (0, bF.c)() ? (0, bF.g)() : dF.disableFullscreen || !(0, bF.e)() || FF || (0, bF.m)({
+      }), [nV, PV.search, PV.pathname, qV]), (0, IV.useEffect)((() => {
+        const VV = "inGame" === vV && (0, EV.o)();
+        BV.disableFullscreen && (0, lV.h)() ? (0, lV.n)() : BV.disableFullscreen || !(0, lV.l)() || VV || (0, lV.t)({
           automatic: !0
         })
-      }), [EF, dF]), (0, WF.useEffect)((() => {
-        "inGame" === EF && Vj()
-      }), [EF, dF]), (0, WF.useEffect)((() => {
-        if ("inGame" !== EF) return;
-        const FF = (0, mj.K)(Vj),
-          jF = ((0, mj.A)() && xj(), (0, mj.K)((FF => {
-            FF && xj()
+      }), [vV, BV]), (0, IV.useEffect)((() => {
+        "inGame" === vV && DX()
+      }), [vV, BV]), (0, IV.useEffect)((() => {
+        if ("inGame" !== vV) return;
+        const VV = (0, rX.L)(DX),
+          XV = ((0, rX.C)() && zX(), (0, rX.L)((VV => {
+            VV && zX()
           })));
         return () => {
-          FF(), jF()
+          VV(), XV()
         }
-      }), [EF]), (0, WF.useEffect)((() => {
-        "inGame" !== EF && oF.e.set({
+      }), [vV]), (0, IV.useEffect)((() => {
+        "inGame" !== vV && pV.b.set({
           openInGameMenuName: null
         })
-      }), [EF]);
-      const uF = function(FF) {
-        const jF = (0, oF.l)(FF),
-          [pF, HF] = (0, WF.useState)(0),
-          [vF, KF] = (0, WF.useState)(!1);
-        (0, tF.h)("gameJoined", (() => {
-          (0, oF.l)(oF.e.get("gameState")) && (HF((FF => FF + 1)), KF(!0))
-        })), (0, WF.useEffect)((() => {
-          jF || KF(!1)
-        }), [jF]);
-        const zF = "inGame" === FF;
+      }), [vV]);
+      const AV = function(VV) {
+        const XV = (0, pV.i)(VV),
+          [PV, tV] = (0, IV.useState)(0),
+          [fV, gV] = (0, IV.useState)(!1);
+        (0, SV.f)("gameJoined", (() => {
+          (0, pV.i)(pV.b.get("gameState")) && (tV((VV => VV + 1)), gV(!0))
+        })), (0, IV.useEffect)((() => {
+          XV || gV(!1)
+        }), [XV]);
+        const jV = "inGame" === VV;
         return {
-          mounted: zF || jF && vF,
-          shown: zF,
-          key: pF
+          mounted: jV || XV && fV,
+          shown: jV,
+          key: PV
         }
-      }(EF);
-      return (0, wF.jsx)(wF.Fragment, {
-        children: uF.mounted && (0, wF.jsx)(vF.InGameUi, {
-          shown: uF.shown
-        }, uF.key)
+      }(vV);
+      return (0, MV.jsx)(MV.Fragment, {
+        children: AV.mounted && (0, MV.jsx)(fV.InGameUi, {
+          shown: AV.shown
+        }, AV.key)
       })
     }
   },
-  6262: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF,
-      i: () => vF
+  6433: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      d: () => fV
     });
-    var HF = pF(1324),
-      oF = pF(1712);
-    async function vF(FF, jF) {
+    var tV = PV(1351),
+      pV = PV(1786);
+    async function fV(VV, XV) {
       try {
-        return await oF.e.getGame(FF, jF, !0)
-      } catch (pF) {
-        if ((0, oF.g)(pF)) throw pF;
-        return console.error("Failed to get game, asking again", pF), await oF.e.getGame(FF, jF, !0)
+        return await pV.e.getGame(VV, XV, !0)
+      } catch (PV) {
+        if ((0, pV.g)(PV)) throw PV;
+        return console.error("Failed to get game, asking again", PV), await pV.e.getGame(VV, XV, !0)
       }
     }
-    async function WF(FF) {
-      const jF = await fetch(`${HF.clientSideServerUrls.s3Url}/${FF}`, {
+    async function IV(VV) {
+      const XV = await fetch(`${tV.clientSideServerUrls.s3Url}/${VV}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === jF.status || 403 === jF.status) return null;
-      if (!jF.ok) throw new Error(`Failed to download the texture pack (${jF.status})`);
-      return await jF.json()
+      if (404 === XV.status || 403 === XV.status) return null;
+      if (!XV.ok) throw new Error(`Failed to download the texture pack (${XV.status})`);
+      return await XV.json()
     }
   },
-  10477: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => ZF,
-      e: () => yF
+  10694: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => wV,
+      d: () => nV
     });
-    var HF = pF(147),
-      oF = pF(182),
-      vF = pF(1200),
-      WF = pF(1218),
-      tF = pF(1348),
-      KF = pF(2223),
-      zF = pF(3442),
-      CF = pF(1712),
-      qF = pF(1571),
-      gF = pF(1252),
-      iF = pF(10479),
-      lF = pF(1730),
-      sF = pF(1759);
+    var tV = PV(185),
+      pV = PV(219),
+      fV = PV(1232),
+      IV = PV(1239),
+      SV = PV(1379),
+      gV = PV(2298),
+      jV = PV(3631),
+      ZV = PV(1786),
+      cV = PV(1634),
+      bV = PV(1272),
+      kV = PV(10700),
+      LV = PV(1799),
+      TV = PV(1826);
 
-    function ZF(FF, jF) {
-      const pF = !0 === jF.debugResult.gameRefused,
-        vF = pF || jF.code === HF.j.REQUEST_TO_MATCHMAKING ? (0, iF.m)(jF.message) : null;
-      if (null !== vF) return hF(FF, FF((0, iF.p)(vF)), FF(iF.n[vF])), !0;
-      if (pF) return async function(FF) {
+    function wV(VV, XV) {
+      const PV = !0 === XV.debugResult.gameRefused,
+        fV = PV || XV.code === tV.m.REQUEST_TO_MATCHMAKING ? (0, kV.f)(XV.message) : null;
+      if (null !== fV) return UV(VV, VV((0, kV.k)(fV)), VV(kV.h[fV])), !0;
+      if (PV) return async function(VV) {
         const {
-          gameNameWithVariation: jF,
-          lobbyName: pF,
-          shownLobbyName: HF
-        } = KF.gameBridge.latest("connectedGame"), oF = "classic" === jF && (0, tF.I)(pF) ? HF : await (0, zF.g)(FF, jF, pF);
-        return "" !== oF ? FF("general:cantJoinGame", {
-          game: oF
-        }) : FF("general:cantJoinThisGame")
-      }(FF).then((pF => {
-        hF(FF, pF, jF.message)
+          gameNameWithVariation: XV,
+          lobbyName: PV,
+          shownLobbyName: tV
+        } = gV.gameBridge.latest("connectedGame"), pV = "classic" === XV && (0, SV.A)(PV) ? tV : await (0, jV.e)(VV, XV, PV);
+        return "" !== pV ? VV("general:cantJoinGame", {
+          game: pV
+        }) : VV("general:cantJoinThisGame")
+      }(VV).then((PV => {
+        UV(VV, PV, XV.message)
       })), !0;
       const {
-        joinFailure: WF
-      } = jF.debugResult, CF = "refused" === (null === WF || void 0 === WF ? void 0 : WF.at) ? WF.code : null;
-      return CF === oF.e.schematicNotPublished.code ? (async function(FF, jF) {
-        const pF = JF(),
-          HF = await DF(pF);
-        if (null === HF || HF.gamePublished) return void hF(FF, FF("general:cantJoinThisGame"), jF);
-        await RF(FF, "rocket-launch", FF("studio:gameNotPublishedTitle", {
-          game: HF.name
-        }), FF("studio:publishInStudio"), pF)
-      }(FF, jF.message), !0) : (CF === oF.e.schematicBanned.code || CF === oF.e.customGameTakenDown.code) && (DF(JF()).then((jF => {
-        yF(FF, jF)
+        joinFailure: IV
+      } = XV.debugResult, ZV = "refused" === (null === IV || void 0 === IV ? void 0 : IV.at) ? IV.code : null;
+      return ZV === pV.b.schematicNotPublished.code ? (async function(VV, XV) {
+        const PV = eV(),
+          tV = await YV(PV);
+        if (null === tV || tV.gamePublished) return void UV(VV, VV("general:cantJoinThisGame"), XV);
+        await sV(VV, "rocket-launch", VV("studio:gameNotPublishedTitle", {
+          game: tV.name
+        }), VV("studio:publishInStudio"), PV)
+      }(VV, XV.message), !0) : (ZV === pV.b.schematicBanned.code || ZV === pV.b.customGameTakenDown.code) && (YV(eV()).then((XV => {
+        nV(VV, XV)
       })), !0)
     }
 
-    function yF(FF, jF) {
-      !0 !== (null === jF || void 0 === jF ? void 0 : jF.takenDown) ? hF(FF, FF("general:cantJoinThisGame"), oF.e.customGameTakenDown.text) : RF(FF, "lock", FF("studio:gameTakenDownTitle", {
-        game: jF.name
-      }), FF("studio:viewInStudio"), jF.schematicId)
+    function nV(VV, XV) {
+      !0 !== (null === XV || void 0 === XV ? void 0 : XV.takenDown) ? UV(VV, VV("general:cantJoinThisGame"), pV.b.customGameTakenDown.text) : sV(VV, "lock", VV("studio:gameTakenDownTitle", {
+        game: XV.name
+      }), VV("studio:viewInStudio"), XV.schematicId)
     }
 
-    function JF() {
-      return (0, vF.m)(KF.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function eV() {
+      return (0, fV.p)(gV.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function RF(FF, jF, pF, HF, oF) {
-      !0 === await qF.NotificationProvider.showPromptPopup({
-        icon: jF,
-        title: pF,
-        confirmText: HF,
-        cancelText: FF("general:cancel")
-      }).getResult() && (0, lF.navigatePreserveSearch)((0, sF.q)((0, WF.c)(oF), "manage"))
+    async function sV(VV, XV, PV, tV, pV) {
+      !0 === await cV.NotificationProvider.showPromptPopup({
+        icon: XV,
+        title: PV,
+        confirmText: tV,
+        cancelText: VV("general:cancel")
+      }).getResult() && (0, LV.navigatePreserveSearch)((0, TV.v)((0, IV.b)(pV), "manage"))
     }
-    async function DF(FF) {
+    async function YV(VV) {
       try {
-        return await CF.e.getGame(await gF.userContextManager.getCurrentUserContext(), FF, !0)
-      } catch (jF) {
-        return (0, CF.g)(jF) || console.error(`Failed to get game ${FF}`, jF), null
+        return await ZV.e.getGame(await bV.userContextManager.getCurrentUserContext(), VV, !0)
+      } catch (XV) {
+        return (0, ZV.g)(XV) || console.error(`Failed to get game ${VV}`, XV), null
       }
     }
 
-    function hF(FF, jF, pF) {
-      qF.NotificationProvider.showPromptPopup({
+    function UV(VV, XV, PV) {
+      cV.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: jF,
-        subtitle: pF,
-        confirmText: FF("general:ok"),
+        title: XV,
+        subtitle: PV,
+        confirmText: VV("general:ok"),
         cancelText: ""
       })
     }
   },
-  10504: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => WF
+  10733: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV
     });
-    var HF = pF(1537),
-      oF = pF(1348),
-      vF = pF(654);
+    var tV = PV(1579),
+      pV = PV(1379),
+      fV = PV(674);
 
-    function WF(FF) {
-      return FF = function(FF, jF) {
-        var pF;
-        const HF = new URLSearchParams(jF),
-          oF = HF.get("lobby"),
-          vF = HF.get("vm"),
-          WF = null !== (pF = oF) && void 0 !== pF ? pF : FF.lobbyName,
-          tF = null !== vF && void 0 !== vF ? vF : FF.directJoinVmUrl;
-        if (WF === FF.lobbyName && tF === FF.directJoinVmUrl) return FF;
+    function IV(VV) {
+      return VV = function(VV, XV) {
+        var PV;
+        const tV = new URLSearchParams(XV),
+          pV = tV.get("lobby"),
+          fV = tV.get("vm"),
+          IV = null !== (PV = pV) && void 0 !== PV ? PV : VV.lobbyName,
+          SV = null !== fV && void 0 !== fV ? fV : VV.directJoinVmUrl;
+        if (IV === VV.lobbyName && SV === VV.directJoinVmUrl) return VV;
         return {
-          ...FF,
-          lobbyName: WF,
-          directJoinVmUrl: tF
+          ...VV,
+          lobbyName: IV,
+          directJoinVmUrl: SV
         }
-      }(FF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), FF = function(FF) {
-        if ((0, vF.P)(FF.directJoinVmUrl)) return FF;
-        const jF = (0, oF.bb)(FF.directJoinVmUrl);
-        null === jF && (FF.directJoinVmUrl = void 0);
-        return FF
-      }(FF = function(FF) {
-        if ((0, vF.P)(FF.gameNameWithVariation)) return FF;
-        return FF.gameNameWithVariation = (0, HF.i)(FF.gameNameWithVariation), FF
-      }(FF))
+      }(VV, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), VV = function(VV) {
+        if ((0, fV.K)(VV.directJoinVmUrl)) return VV;
+        const XV = (0, pV.W)(VV.directJoinVmUrl);
+        null === XV && (VV.directJoinVmUrl = void 0);
+        return VV
+      }(VV = function(VV) {
+        if ((0, fV.K)(VV.gameNameWithVariation)) return VV;
+        return VV.gameNameWithVariation = (0, tV.j)(VV.gameNameWithVariation), VV
+      }(VV))
     }
   },
-  10500: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => oF,
-      f: () => WF
+  10725: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      e: () => IV
     });
-    var HF = pF(175);
-    class oF {
+    var tV = PV(207);
+    class pV {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(FF) || this.marks.set(FF, jF)
+      mark(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(VV) || this.marks.set(VV, XV)
       }
       marked() {
-        return HF.K.flatMap((FF => {
-          var jF;
-          const pF = null !== (jF = this.marks.get(FF)) && void 0 !== jF ? jF : vF.marks.get(FF);
-          return void 0 === pF ? [] : [
-            [FF, pF]
+        return tV.S.flatMap((VV => {
+          var XV;
+          const PV = null !== (XV = this.marks.get(VV)) && void 0 !== XV ? XV : fV.marks.get(VV);
+          return void 0 === PV ? [] : [
+            [VV, PV]
           ]
         }))
       }
     }
-    const vF = new oF;
+    const fV = new pV;
 
-    function WF(FF) {
-      vF.mark(FF)
+    function IV(VV) {
+      fV.mark(VV)
     }
   },
-  10483: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => sF,
-      e: () => lF,
-      i: () => iF,
-      k: () => gF
+  10705: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => TV,
+      d: () => LV,
+      e: () => kV,
+      i: () => bV
     });
-    const HF = {
+    const tV = {
       reason: "matchNotKept"
     };
-    const oF = "replays/m/",
-      vF = "A-Za-z0-9_",
-      WF = new RegExp(`^${oF.replace(/\//g,"\\/")}\\d{8}\\/[${vF}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var tF = pF(147),
-      KF = pF(1712),
-      zF = pF(95),
-      CF = pF(1252),
-      qF = pF(10486);
+    const pV = "replays/m/",
+      fV = "A-Za-z0-9_",
+      IV = new RegExp(`^${pV.replace(/\//g,"\\/")}\\d{8}\\/[${fV}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var SV = PV(185),
+      gV = PV(1786),
+      jV = PV(121),
+      ZV = PV(1272),
+      cV = PV(10712);
 
-    function gF() {
-      const FF = zF.currentUrl.getSearchParam(zF.MATCH_REPLAY_PARAM);
-      return null === FF ? null : (zF.currentUrl.removeSearchParam(zF.MATCH_REPLAY_PARAM), function(FF) {
-        return "string" === typeof FF && WF.test(FF)
-      }(FF) ? FF : null)
+    function bV() {
+      const VV = jV.currentUrl.getSearchParam(jV.MATCH_REPLAY_PARAM);
+      return null === VV ? null : (jV.currentUrl.removeSearchParam(jV.MATCH_REPLAY_PARAM), function(VV) {
+        return "string" === typeof VV && IV.test(VV)
+      }(VV) ? VV : null)
     }
 
-    function iF() {
-      return zF.currentUrl.getSearchParam(zF.MATCH_REPLAY_PARAM)
+    function kV() {
+      return jV.currentUrl.getSearchParam(jV.MATCH_REPLAY_PARAM)
     }
 
-    function lF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iF();
-      if (null === jF) return FF;
-      const pF = new URL(FF, window.location.origin);
-      return pF.searchParams.set(zF.MATCH_REPLAY_PARAM, jF), pF.pathname + pF.search + pF.hash
+    function LV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kV();
+      if (null === XV) return VV;
+      const PV = new URL(VV, window.location.origin);
+      return PV.searchParams.set(jV.MATCH_REPLAY_PARAM, XV), PV.pathname + PV.search + PV.hash
     }
-    async function sF(FF) {
-      (0, qF.k)(qF.c.matchDownloading);
+    async function TV(VV) {
+      (0, cV.m)(cV.e.matchDownloading);
       try {
         return {
-          bytes: await KF.e.getMatchReplay(await CF.userContextManager.getCurrentUserContext(), FF),
+          bytes: await gV.e.getMatchReplay(await ZV.userContextManager.getCurrentUserContext(), VV),
           source: {
-            fileName: FF.slice(FF.lastIndexOf("/") + 1)
+            fileName: VV.slice(VV.lastIndexOf("/") + 1)
           }
         }
-      } catch (pF) {
-        const FF = pF instanceof tF.e && 435 === pF.httpCode && ("object" === typeof(jF = pF.responseBody) && null !== jF && jF.reason === HF.reason) ? qF.c.matchNotKept : qF.c.matchDownloadFailed;
-        throw new Error(FF.text, {
-          cause: pF
+      } catch (PV) {
+        const VV = PV instanceof SV.e && 435 === PV.httpCode && ("object" === typeof(XV = PV.responseBody) && null !== XV && XV.reason === tV.reason) ? cV.e.matchNotKept : cV.e.matchDownloadFailed;
+        throw new Error(VV.text, {
+          cause: PV
         })
       } finally {
-        (0, qF.g)(qF.c.matchDownloading)
+        (0, cV.i)(cV.e.matchDownloading)
       }
-      var jF
+      var XV
     }
   },
-  10486: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      g: () => zF,
-      k: () => CF,
-      o: () => KF
+  10712: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      i: () => jV,
+      m: () => ZV,
+      o: () => gV
     });
-    var HF = pF(23);
-    const oF = 1500,
-      vF = 1e3,
-      WF = {
+    var tV = PV(32);
+    const pV = 1500,
+      fV = 1e3,
+      IV = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -1047,382 +1051,382 @@ export const modules = {
           type: "Error"
         }
       },
-      tF = new Set(Object.values(WF).filter((FF => "Error" === FF.type)).map((FF => FF.text)));
+      SV = new Set(Object.values(IV).filter((VV => "Error" === VV.type)).map((VV => VV.text)));
 
-    function KF(FF) {
-      return FF instanceof Error && tF.has(FF.message) ? FF.message : void 0
+    function gV(VV) {
+      return VV instanceof Error && SV.has(VV.message) ? VV.message : void 0
     }
 
-    function zF(FF) {
-      HF.l.Hq("hideBottomMessage", FF.text)
+    function jV(VV) {
+      tV.j.mZ("hideBottomMessage", VV.text)
     }
 
-    function CF(FF) {
-      var jF;
-      const pF = null !== (jF = FF.timeoutMs) && void 0 !== jF ? jF : "Error" === FF.type ? oF : vF;
-      HF.l.Hq("showBottomMessage", {
-        message: FF.text,
-        timeoutLength: pF,
-        type: FF.type
+    function ZV(VV) {
+      var XV;
+      const PV = null !== (XV = VV.timeoutMs) && void 0 !== XV ? XV : "Error" === VV.type ? pV : fV;
+      tV.j.mZ("showBottomMessage", {
+        message: VV.text,
+        timeoutLength: PV,
+        type: VV.type
       })
     }
   },
-  10531: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF,
-      d: () => oF
+  10755: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV,
+      g: () => pV
     });
-    let HF = Promise.resolve();
+    let tV = Promise.resolve();
 
-    function oF(FF) {
-      HF = FF
+    function pV(VV) {
+      tV = VV
     }
 
-    function vF() {
-      return HF
+    function fV() {
+      return tV
     }
   },
-  10519: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => zF,
-      h: () => vF,
-      k: () => tF,
-      o: () => WF,
-      r: () => KF
+  10744: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => jV,
+      i: () => fV,
+      l: () => SV,
+      n: () => IV,
+      o: () => gV
     });
-    let HF = null,
-      oF = 0;
+    let tV = null,
+      pV = 0;
 
-    function vF(FF, jF) {
-      return `${jF}\n${null!==FF&&void 0!==FF?FF:""}`
+    function fV(VV, XV) {
+      return `${XV}\n${null!==VV&&void 0!==VV?VV:""}`
     }
 
-    function WF(FF) {
-      null === FF && oF++, HF = FF
+    function IV(VV) {
+      null === VV && pV++, tV = VV
     }
 
-    function tF() {
-      return oF
+    function SV() {
+      return pV
     }
 
-    function KF(FF) {
-      const jF = HF;
-      return HF = null, null !== jF && jF.key === FF ? jF.settled : null
+    function gV(VV) {
+      const XV = tV;
+      return tV = null, null !== XV && XV.key === VV ? XV.settled : null
     }
 
-    function zF(FF, jF, pF, HF) {
-      let oF = !1;
-      const vF = () => {
-        null !== jF && !oF && HF() && (oF = !0, jF())
+    function jV(VV, XV, PV, tV) {
+      let pV = !1;
+      const fV = () => {
+        null !== XV && !pV && tV() && (pV = !0, XV())
       };
-      null !== jF && setTimeout(vF, 0), FF.then((FF => {
-        vF(), pF(FF)
+      null !== XV && setTimeout(fV, 0), VV.then((VV => {
+        fV(), PV(VV)
       }))
     }
   },
-  10495: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      importClientLoad: () => qF,
-      loadWasmPlay: () => lF,
-      loadWasmPlayAhead: () => sF,
-      loadWasmPreviews: () => ZF
+  10719: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      importClientLoad: () => cV,
+      loadWasmPlay: () => LV,
+      loadWasmPlayAhead: () => TV,
+      loadWasmPreviews: () => wV
     });
-    var HF = pF(4678),
-      oF = pF(3177),
-      vF = pF(2424),
-      WF = pF(5831),
-      tF = pF(5129),
-      KF = pF(5849),
-      zF = pF(10500);
-    let CF = null;
+    var tV = PV(4986),
+      pV = PV(3369),
+      fV = PV(2625),
+      IV = PV(5986),
+      SV = PV(5337),
+      gV = PV(6015),
+      jV = PV(10725);
+    let ZV = null;
 
-    function qF() {
-      return Promise.all([pF.e(95), pF.e(112), pF.e(138), pF.e(256), pF.e(160), pF.e(159), pF.e(261), pF.e(75)]).then((() => pF(43439)))
+    function cV() {
+      return Promise.all([PV.e(95), PV.e(112), PV.e(138), PV.e(256), PV.e(157), PV.e(156), PV.e(262), PV.e(75)]).then((() => PV(43972)))
     }
 
-    function gF() {
-      return Promise.all([pF.e(92), pF.e(95), pF.e(112), pF.e(138), pF.e(256), pF.e(160), pF.e(159), pF.e(235), pF.e(187), pF.e(258), pF.e(110), pF.e(245), pF.e(261), pF.e(80)]).then((() => pF(43468)))
+    function bV() {
+      return Promise.all([PV.e(92), PV.e(95), PV.e(112), PV.e(138), PV.e(256), PV.e(157), PV.e(156), PV.e(235), PV.e(183), PV.e(258), PV.e(110), PV.e(245), PV.e(262), PV.e(80)]).then((() => PV(43993)))
     }
 
-    function iF() {
-      Promise.all([pF.e(89), pF.e(93), pF.e(90), pF.e(91), pF.e(92), pF.e(112), pF.e(109), pF.e(319), pF.e(222), pF.e(292), pF.e(259), pF.e(245), pF.e(58)]).then((() => pF(43624))).catch((() => {}))
+    function kV() {
+      Promise.all([PV.e(89), PV.e(93), PV.e(90), PV.e(91), PV.e(92), PV.e(112), PV.e(109), PV.e(322), PV.e(222), PV.e(295), PV.e(260), PV.e(245), PV.e(58)]).then((() => PV(44113))).catch((() => {}))
     }
 
-    function lF() {
-      return WF.c.cancelDownloadForJoin(), (0, tF.b)(), (0, oF.d)(), (0, KF.e)(), (0, vF.g)(), iF(), qF().then((FF => {
+    function LV() {
+      return IV.d.cancelDownloadForJoin(), (0, SV.b)(), (0, pV.d)(), (0, gV.f)(), (0, fV.h)(), kV(), cV().then((VV => {
         let {
-          startJoinLoad: jF
-        } = FF;
-        jF()
-      }), (() => {})), CF ??= gF().then((FF => ((0, zF.f)("phase_chunk"), FF.startWasmPlay(), (0, zF.f)("phase_start"), FF.followPageUiPack((FF => {
-        HF.d.showGamePack(FF)
-      })), FF)), (FF => {
-        throw CF = null, FF
-      })), CF
+          startJoinLoad: XV
+        } = VV;
+        XV()
+      }), (() => {})), ZV ??= bV().then((VV => ((0, jV.e)("phase_chunk"), VV.startWasmPlay(), (0, jV.e)("phase_start"), VV.followPageUiPack((VV => {
+        tV.e.showGamePack(VV)
+      })), VV)), (VV => {
+        throw ZV = null, VV
+      })), ZV
     }
 
-    function sF() {
-      return iF(), pF.e(131).then((() => pF(43665))).catch((() => {})), gF().then((() => {
-        (0, zF.f)("phase_chunk")
+    function TV() {
+      return kV(), PV.e(131).then((() => PV(44150))).catch((() => {})), bV().then((() => {
+        (0, jV.e)("phase_chunk")
       }))
     }
 
-    function ZF() {
-      return gF().then((FF => {
-        FF.startWasmPreviews(), FF.prefetchWasmPreviews()
+    function wV() {
+      return bV().then((VV => {
+        VV.startWasmPreviews(), VV.prefetchWasmPreviews()
       }))
     }
   },
-  10510: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF,
-      e: () => CF
+  10736: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => jV,
+      e: () => ZV
     });
-    var HF = pF(147),
-      oF = pF(2038),
-      vF = pF(4792),
-      WF = pF(5363),
-      tF = pF(2002);
-    const KF = new WeakSet;
+    var tV = PV(185),
+      pV = PV(2114),
+      fV = PV(5060),
+      IV = PV(5534),
+      SV = PV(2062);
+    const gV = new WeakSet;
 
-    function zF(FF) {
-      return !0 !== FF.xF && !(0, tF.e)(FF.error)
+    function jV(VV) {
+      return !0 !== VV.iV && !(0, SV.d)(VV.error)
     }
 
-    function CF(FF) {
-      const jF = FF.asError(),
+    function ZV(VV) {
+      const XV = VV.asError(),
         {
-          debugResult: pF
-        } = jF;
-      if (KF.has(pF) || !zF(pF)) return;
-      KF.add(pF), console.log("Failed to join lobby:", jF.message);
-      const tF = "timedOut" === pF.gameServerUnreachable;
-      (0, oF.reportClientError)("matchmake_failed", jF.message, tF ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : HF.j[jF.code]);
+          debugResult: PV
+        } = XV;
+      if (gV.has(PV) || !jV(PV)) return;
+      gV.add(PV), console.log("Failed to join lobby:", XV.message);
+      const SV = "timedOut" === PV.gameServerUnreachable;
+      (0, pV.reportClientError)("matchmake_failed", XV.message, SV ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : tV.m[XV.code]);
       const {
-        error: CF
-      } = pF;
-      if (CF instanceof vF.s && "default" !== CF.packSource) {
-        const FF = (0, WF.d)("js", "game" === CF.packSource ? "game" : "page", (0, WF.e)(CF));
-        (0, oF.reportClientError)("texture_pack", CF, FF)
+        error: ZV
+      } = PV;
+      if (ZV instanceof fV.p && "default" !== ZV.packSource) {
+        const VV = (0, IV.h)("js", "game" === ZV.packSource ? "game" : "page", (0, IV.k)(ZV));
+        (0, pV.reportClientError)("texture_pack", ZV, VV)
       }
     }
   },
-  10479: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => vF,
-      i: () => WF,
-      m: () => tF,
-      n: () => zF,
-      p: () => KF
+  10700: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV,
+      e: () => IV,
+      f: () => SV,
+      h: () => jV,
+      k: () => gV
     });
-    var HF = pF(182),
-      oF = pF(5785);
+    var tV = PV(219),
+      pV = PV(5944);
 
-    function vF(FF) {
-      return WF(FF) === HF.e.gameOrPluginOnPlayerAuthRejected.code
+    function fV(VV) {
+      return IV(VV) === tV.b.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function WF(FF) {
-      return "object" === typeof FF && null !== FF ? FF.code : void 0
+    function IV(VV) {
+      return "object" === typeof VV && null !== VV ? VV.code : void 0
     }
 
-    function tF(FF) {
-      var jF;
-      return null !== (jF = Object.keys(oF.b).find((jF => oF.b[jF] === FF))) && void 0 !== jF ? jF : null
+    function SV(VV) {
+      var XV;
+      return null !== (XV = Object.keys(pV.b).find((XV => pV.b[XV] === VV))) && void 0 !== XV ? XV : null
     }
 
-    function KF(FF) {
-      return "notWhitelisted" === FF ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function gV(VV) {
+      return "notWhitelisted" === VV ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
     }
-    const zF = {
+    const jV = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  10475: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => zF,
-      d: () => KF
+  10687: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => jV,
+      e: () => gV
     });
-    var HF = pF(362);
+    var tV = PV(411);
 
-    function oF(FF) {
-      if (!FF.startsWith("{")) return FF;
-      let jF;
+    function pV(VV) {
+      if (!VV.startsWith("{")) return VV;
+      let XV;
       try {
-        jF = JSON.parse(FF)
+        XV = JSON.parse(VV)
       } catch {
-        return FF
+        return VV
       }
-      return function(FF) {
-        if (null === (0, HF.Ke)(FF)) return !1;
+      return function(VV) {
+        if (null === (0, tV.ef)(VV)) return !1;
         const {
-          params: jF
-        } = FF;
-        return void 0 === jF || "object" === typeof jF && null !== jF && Object.values(jF).every((FF => "string" === typeof FF))
-      }(jF) ? jF : FF
+          params: XV
+        } = VV;
+        return void 0 === XV || "object" === typeof XV && null !== XV && Object.values(XV).every((VV => "string" === typeof VV))
+      }(XV) ? XV : VV
     }
-    var vF = pF(1314),
-      WF = pF(1389);
+    var fV = PV(1338),
+      IV = PV(1406);
 
-    function tF(FF) {
-      return (0, vF.v)(WF.h.get().getCurrentLanguageCode(), FF.translationKey, FF.params)
-    }
-
-    function KF(FF) {
-      const jF = oF(FF);
-      return "string" === typeof jF ? jF : tF(jF)
+    function SV(VV) {
+      return (0, fV.B)(IV.h.get().getCurrentLanguageCode(), VV.translationKey, VV.params)
     }
 
-    function zF(FF) {
-      const jF = oF(FF);
-      return "string" === typeof jF ? jF : tF({
+    function gV(VV) {
+      const XV = pV(VV);
+      return "string" === typeof XV ? XV : SV(XV)
+    }
+
+    function jV(VV) {
+      const XV = pV(VV);
+      return "string" === typeof XV ? XV : SV({
         translationKey: "moderation:kicked",
         params: {
-          reason: tF(jF)
+          reason: SV(XV)
         }
       })
     }
   },
-  10525: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => gF,
-      g: () => KF,
-      i: () => zF,
-      l: () => qF,
-      m: () => iF
+  10746: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => bV,
+      f: () => gV,
+      g: () => jV,
+      h: () => cV,
+      l: () => kV
     });
-    var HF = pF(147),
-      oF = pF(1380),
-      vF = pF(2083);
-    const WF = 5e3;
+    var tV = PV(185),
+      pV = PV(1403),
+      fV = PV(2156);
+    const IV = 5e3;
 
-    function tF(FF) {
-      return FF.code !== HF.j.REQUEST_TO_MATCHMAKING || !0 === FF.debugResult.xF ? null : void 0 !== FF.debugResult.error ? (0, vF.c)(FF.debugResult.error) ? "unreachable" : null : FF.message === HF.l ? "noServer" : null
+    function SV(VV) {
+      return VV.code !== tV.m.REQUEST_TO_MATCHMAKING || !0 === VV.debugResult.iV ? null : void 0 !== VV.debugResult.error ? (0, fV.d)(VV.debugResult.error) ? "unreachable" : null : VV.message === tV.o ? "noServer" : null
     }
 
-    function KF(FF, jF) {
-      return oF.e.errorWithCode(FF, HF.j.REQUEST_TO_MATCHMAKING, {
+    function gV(VV, XV) {
+      return pV.b.errorWithCode(VV, tV.m.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== jF && Number.isFinite(jF) ? {
-          retryAfterMs: jF
+        ...void 0 !== XV && Number.isFinite(XV) ? {
+          retryAfterMs: XV
         } : {}
       })
     }
 
-    function zF(FF) {
-      return oF.e.errorWithCode(String(FF), HF.j.REQUEST_TO_MATCHMAKING, {
-        error: FF,
+    function jV(VV) {
+      return pV.b.errorWithCode(String(VV), tV.m.REQUEST_TO_MATCHMAKING, {
+        error: VV,
         severity: "medium"
       })
     }
-    const CF = new WeakSet;
+    const ZV = new WeakSet;
 
-    function qF(FF) {
-      CF.add(FF)
+    function cV(VV) {
+      ZV.add(VV)
     }
-    class gF {
-      constructor(FF, jF) {
-        this.joinSignal = FF, this.onWaiting = jF, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, CF.has(FF) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class bV {
+      constructor(VV, XV) {
+        this.joinSignal = VV, this.onWaiting = XV, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, ZV.has(VV) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const pF = function(FF, jF) {
-            let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const HF = Math.min(Math.max(FF * 2 ** jF, 2e3), 15e3);
-            return Math.round(HF * (.75 + .5 * pF()))
-          }(FF, null === jF ? this.restartWaits : this.transientWaits),
-          HF = performance.now();
-        let oF;
-        return null === jF ? (this.deadline ??= HF + 18e4, oF = this.deadline) : (this.transientDeadline ??= jF + 6e4, oF = this.transientDeadline), HF + pF > oF ? "over" : (null === jF ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(FF, jF) {
-            if (jF.aborted) return Promise.resolve(!1);
-            return new Promise((pF => {
-              const HF = () => {
-                  clearTimeout(oF), pF(!1)
+        const PV = function(VV, XV) {
+            let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const tV = Math.min(Math.max(VV * 2 ** XV, 2e3), 15e3);
+            return Math.round(tV * (.75 + .5 * PV()))
+          }(VV, null === XV ? this.restartWaits : this.transientWaits),
+          tV = performance.now();
+        let pV;
+        return null === XV ? (this.deadline ??= tV + 18e4, pV = this.deadline) : (this.transientDeadline ??= XV + 6e4, pV = this.transientDeadline), tV + PV > pV ? "over" : (null === XV ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(VV, XV) {
+            if (XV.aborted) return Promise.resolve(!1);
+            return new Promise((PV => {
+              const tV = () => {
+                  clearTimeout(pV), PV(!1)
                 },
-                oF = setTimeout((() => {
-                  jF.removeEventListener("abort", HF), pF(!0)
-                }), FF);
-              jF.addEventListener("abort", HF, {
+                pV = setTimeout((() => {
+                  XV.removeEventListener("abort", tV), PV(!0)
+                }), VV);
+              XV.addEventListener("abort", tV, {
                 once: !0
               })
             }))
-          }(pF, this.joinSignal) ? "again" : "left")
+          }(PV, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function iF(FF, jF, pF) {
-      let HF = FF,
-        vF = !1;
+    async function kV(VV, XV, PV) {
+      let tV = VV,
+        fV = !1;
       for (;;) {
-        var KF;
-        if (!HF.result.isError()) return pF.placed(), HF;
-        const FF = HF.result.asError(),
+        var gV;
+        if (!tV.result.isError()) return PV.placed(), tV;
+        const VV = tV.result.asError(),
           {
-            retryAfterMs: zF,
-            ...CF
-          } = FF.debugResult,
-          qF = void 0 === zF ? tF(FF) : null;
-        if (void 0 === zF && null === qF) return HF;
-        const gF = await pF.waitToAskAgain(null !== zF && void 0 !== zF ? zF : WF, null === qF ? null : null !== (KF = HF.askedAt) && void 0 !== KF ? KF : HF.at);
-        if ("left" === gF) return null;
-        if ("over" === gF) {
-          if (null !== qF && !vF) return HF;
+            retryAfterMs: jV,
+            ...ZV
+          } = VV.debugResult,
+          cV = void 0 === jV ? SV(VV) : null;
+        if (void 0 === jV && null === cV) return tV;
+        const bV = await PV.waitToAskAgain(null !== jV && void 0 !== jV ? jV : IV, null === cV ? null : null !== (gV = tV.askedAt) && void 0 !== gV ? gV : tV.at);
+        if ("left" === bV) return null;
+        if ("over" === bV) {
+          if (null !== cV && !fV) return tV;
           return {
-            result: oF.e.errorWithCode(FF.message, FF.code, {
-              ...CF,
+            result: pV.b.errorWithCode(VV.message, VV.code, {
+              ...ZV,
               serverWaitEnded: !0
             }),
-            at: HF.at,
-            askedAt: HF.askedAt
+            at: tV.at,
+            askedAt: tV.askedAt
           }
         }
-        vF ||= null !== qF, HF = await jF("unreachable" === qF)
+        fV ||= null !== cV, tV = await XV("unreachable" === cV)
       }
     }
   },
-  6327: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      return WF(FF, jF)
+  6493: (VV, XV, PV) => {
+    function tV(VV, XV) {
+      return IV(VV, XV)
     }
 
-    function oF(FF, jF) {
-      return WF(vF(FF), vF(jF))
+    function pV(VV, XV) {
+      return IV(fV(VV), fV(XV))
     }
 
-    function vF(FF) {
-      var jF, pF, HF, oF, vF;
+    function fV(VV) {
+      var XV, PV, tV, pV, fV;
       return {
-        textureOverrides: null !== (jF = FF.textureOverrides) && void 0 !== jF ? jF : {},
-        modelOverrides: null !== (pF = FF.modelOverrides) && void 0 !== pF ? pF : {},
-        skyBoxes: null !== (HF = FF.skyBoxes) && void 0 !== HF ? HF : {},
-        customCss: null !== (oF = FF.customCss) && void 0 !== oF ? oF : {
+        textureOverrides: null !== (XV = VV.textureOverrides) && void 0 !== XV ? XV : {},
+        modelOverrides: null !== (PV = VV.modelOverrides) && void 0 !== PV ? PV : {},
+        skyBoxes: null !== (tV = VV.skyBoxes) && void 0 !== tV ? tV : {},
+        customCss: null !== (pV = VV.customCss) && void 0 !== pV ? pV : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (vF = FF.animations) && void 0 !== vF ? vF : {}
+        animations: null !== (fV = VV.animations) && void 0 !== fV ? fV : {}
       }
     }
 
-    function WF(FF, jF) {
-      if (FF === jF) return !0;
-      if ("object" !== typeof FF || "object" !== typeof jF || null === FF || null === jF || Array.isArray(FF) !== Array.isArray(jF)) return !1;
-      const pF = FF,
-        HF = jF,
-        oF = Object.keys(pF);
-      return oF.length === Object.keys(HF).length && oF.every((FF => Object.prototype.hasOwnProperty.call(HF, FF) && WF(pF[FF], HF[FF])))
+    function IV(VV, XV) {
+      if (VV === XV) return !0;
+      if ("object" !== typeof VV || "object" !== typeof XV || null === VV || null === XV || Array.isArray(VV) !== Array.isArray(XV)) return !1;
+      const PV = VV,
+        tV = XV,
+        pV = Object.keys(PV);
+      return pV.length === Object.keys(tV).length && pV.every((VV => Object.prototype.hasOwnProperty.call(tV, VV) && IV(PV[VV], tV[VV])))
     }
-    pF.d(jF, {
-      b: () => oF,
-      d: () => HF
+    PV.d(XV, {
+      b: () => pV,
+      c: () => tV
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

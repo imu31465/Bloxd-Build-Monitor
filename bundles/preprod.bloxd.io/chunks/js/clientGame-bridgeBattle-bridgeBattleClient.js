@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  41755: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => HF
+  42312: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => tV
     });
-    const HF = function(FF, jF, pF) {
-      let HF;
+    const tV = function(VV, XV, PV) {
+      let tV;
       return {
-        onCreate: FF => {
-          HF = FF
+        onCreate: VV => {
+          tV = VV
         },
-        onPlayerAltAction: (FF, jF, pF, oF, vF, WF) => {
-          WF && "Mesh" === HF.getEntityType(WF) && ("Permanent Upgrades" === HF.getEntityName(WF) ? HF.openShop(FF, !1, "Upgrades") : "Items" === HF.getEntityName(WF) ? HF.openShop(FF, !1, "Items") : "Prestige" === HF.getEntityName(WF) && HF.openShop(FF, !1, "Prestige"))
+        onPlayerAltAction: (VV, XV, PV, pV, fV, IV) => {
+          IV && "Mesh" === tV.getEntityType(IV) && ("Permanent Upgrades" === tV.getEntityName(IV) ? tV.openShop(VV, !1, "Upgrades") : "Items" === tV.getEntityName(IV) ? tV.openShop(VV, !1, "Items") : "Prestige" === tV.getEntityName(IV) && tV.openShop(VV, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,897 +1,897 @@
-/*! For license information please see pvr3rl.119.dcaa529c.chunk.js.LICENSE.txt */
+/*! For license information please see e4gpbt.119.de755892.chunk.js.LICENSE.txt */
 export const id = 119;
 export const ids = [119];
 export const modules = {
-  6140: (FF, jF, pF) => {
-    var HF;
+  6312: (VV, XV, PV) => {
+    var tV;
     ! function() {
-      var oF = function() {
+      var pV = function() {
         this.init()
       };
-      oF.prototype = {
+      pV.prototype = {
         init: function() {
-          var FF = this || vF;
-          return FF._counter = 1e3, FF._html5AudioPool = [], FF.html5PoolSize = 10, FF._codecs = {}, FF._howls = [], FF._muted = !1, FF._volume = 1, FF._canPlayEvent = "canplaythrough", FF._navigator = "undefined" !== typeof window && window.navigator ? window.navigator : null, FF.masterGain = null, FF.noAudio = !1, FF.usingWebAudio = !0, FF.autoSuspend = !0, FF.ctx = null, FF.autoUnlock = !0, FF._setup(), FF
+          var VV = this || fV;
+          return VV._counter = 1e3, VV._html5AudioPool = [], VV.html5PoolSize = 10, VV._codecs = {}, VV._howls = [], VV._muted = !1, VV._volume = 1, VV._canPlayEvent = "canplaythrough", VV._navigator = "undefined" !== typeof window && window.navigator ? window.navigator : null, VV.masterGain = null, VV.noAudio = !1, VV.usingWebAudio = !0, VV.autoSuspend = !0, VV.ctx = null, VV.autoUnlock = !0, VV._setup(), VV
         },
-        volume: function(FF) {
-          var jF = this || vF;
-          if (FF = parseFloat(FF), jF.ctx || iF(), "undefined" !== typeof FF && FF >= 0 && FF <= 1) {
-            if (jF._volume = FF, jF._muted) return jF;
-            jF.usingWebAudio && jF.masterGain.gain.setValueAtTime(FF, vF.ctx.currentTime);
-            for (var pF = 0; pF < jF._howls.length; pF++)
-              if (!jF._howls[pF]._webAudio)
-                for (var HF = jF._howls[pF]._getSoundIds(), oF = 0; oF < HF.length; oF++) {
-                  var WF = jF._howls[pF]._soundById(HF[oF]);
-                  WF && WF._node && (WF._node.volume = WF._volume * FF)
+        volume: function(VV) {
+          var XV = this || fV;
+          if (VV = parseFloat(VV), XV.ctx || kV(), "undefined" !== typeof VV && VV >= 0 && VV <= 1) {
+            if (XV._volume = VV, XV._muted) return XV;
+            XV.usingWebAudio && XV.masterGain.gain.setValueAtTime(VV, fV.ctx.currentTime);
+            for (var PV = 0; PV < XV._howls.length; PV++)
+              if (!XV._howls[PV]._webAudio)
+                for (var tV = XV._howls[PV]._getSoundIds(), pV = 0; pV < tV.length; pV++) {
+                  var IV = XV._howls[PV]._soundById(tV[pV]);
+                  IV && IV._node && (IV._node.volume = IV._volume * VV)
                 }
-            return jF
+            return XV
           }
-          return jF._volume
+          return XV._volume
         },
-        mute: function(FF) {
-          var jF = this || vF;
-          jF.ctx || iF(), jF._muted = FF, jF.usingWebAudio && jF.masterGain.gain.setValueAtTime(FF ? 0 : jF._volume, vF.ctx.currentTime);
-          for (var pF = 0; pF < jF._howls.length; pF++)
-            if (!jF._howls[pF]._webAudio)
-              for (var HF = jF._howls[pF]._getSoundIds(), oF = 0; oF < HF.length; oF++) {
-                var WF = jF._howls[pF]._soundById(HF[oF]);
-                WF && WF._node && (WF._node.muted = !!FF || WF._muted)
+        mute: function(VV) {
+          var XV = this || fV;
+          XV.ctx || kV(), XV._muted = VV, XV.usingWebAudio && XV.masterGain.gain.setValueAtTime(VV ? 0 : XV._volume, fV.ctx.currentTime);
+          for (var PV = 0; PV < XV._howls.length; PV++)
+            if (!XV._howls[PV]._webAudio)
+              for (var tV = XV._howls[PV]._getSoundIds(), pV = 0; pV < tV.length; pV++) {
+                var IV = XV._howls[PV]._soundById(tV[pV]);
+                IV && IV._node && (IV._node.muted = !!VV || IV._muted)
               }
-          return jF
+          return XV
         },
         stop: function() {
-          for (var FF = this || vF, jF = 0; jF < FF._howls.length; jF++) FF._howls[jF].stop();
-          return FF
+          for (var VV = this || fV, XV = 0; XV < VV._howls.length; XV++) VV._howls[XV].stop();
+          return VV
         },
         unload: function() {
-          for (var FF = this || vF, jF = FF._howls.length - 1; jF >= 0; jF--) FF._howls[jF].unload();
-          return FF.usingWebAudio && FF.ctx && "undefined" !== typeof FF.ctx.close && (FF.ctx.close(), FF.ctx = null, iF()), FF
+          for (var VV = this || fV, XV = VV._howls.length - 1; XV >= 0; XV--) VV._howls[XV].unload();
+          return VV.usingWebAudio && VV.ctx && "undefined" !== typeof VV.ctx.close && (VV.ctx.close(), VV.ctx = null, kV()), VV
         },
-        codecs: function(FF) {
-          return (this || vF)._codecs[FF.replace(/^x-/, "")]
+        codecs: function(VV) {
+          return (this || fV)._codecs[VV.replace(/^x-/, "")]
         },
         _setup: function() {
-          var FF = this || vF;
-          if (FF.state = FF.ctx && FF.ctx.state || "suspended", FF._autoSuspend(), !FF.usingWebAudio)
+          var VV = this || fV;
+          if (VV.state = VV.ctx && VV.ctx.state || "suspended", VV._autoSuspend(), !VV.usingWebAudio)
             if ("undefined" !== typeof Audio) try {
-              "undefined" === typeof(new Audio).oncanplaythrough && (FF._canPlayEvent = "canplay")
-            } catch (jF) {
-              FF.noAudio = !0
-            } else FF.noAudio = !0;
+              "undefined" === typeof(new Audio).oncanplaythrough && (VV._canPlayEvent = "canplay")
+            } catch (XV) {
+              VV.noAudio = !0
+            } else VV.noAudio = !0;
           try {
-            (new Audio).muted && (FF.noAudio = !0)
-          } catch (jF) {}
-          return FF.noAudio || FF._setupCodecs(), FF
+            (new Audio).muted && (VV.noAudio = !0)
+          } catch (XV) {}
+          return VV.noAudio || VV._setupCodecs(), VV
         },
         _setupCodecs: function() {
-          var FF = this || vF,
-            jF = null;
+          var VV = this || fV,
+            XV = null;
           try {
-            jF = "undefined" !== typeof Audio ? new Audio : null
-          } catch (CF) {
-            return FF
+            XV = "undefined" !== typeof Audio ? new Audio : null
+          } catch (ZV) {
+            return VV
           }
-          if (!jF || "function" !== typeof jF.canPlayType) return FF;
-          var pF = jF.canPlayType("audio/mpeg;").replace(/^no$/, ""),
-            HF = FF._navigator ? FF._navigator.userAgent : "",
-            oF = HF.match(/OPR\/([0-6].)/g),
-            WF = oF && parseInt(oF[0].split("/")[1], 10) < 33,
-            tF = -1 !== HF.indexOf("Safari") && -1 === HF.indexOf("Chrome"),
-            KF = HF.match(/Version\/(.*?) /),
-            zF = tF && KF && parseInt(KF[1], 10) < 15;
-          return FF._codecs = {
-            mp3: !(WF || !pF && !jF.canPlayType("audio/mp3;").replace(/^no$/, "")),
-            mpeg: !!pF,
-            opus: !!jF.canPlayType('audio/ogg; codecs="opus"').replace(/^no$/, ""),
-            ogg: !!jF.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
-            oga: !!jF.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
-            wav: !!(jF.canPlayType('audio/wav; codecs="1"') || jF.canPlayType("audio/wav")).replace(/^no$/, ""),
-            aac: !!jF.canPlayType("audio/aac;").replace(/^no$/, ""),
-            caf: !!jF.canPlayType("audio/x-caf;").replace(/^no$/, ""),
-            m4a: !!(jF.canPlayType("audio/x-m4a;") || jF.canPlayType("audio/m4a;") || jF.canPlayType("audio/aac;")).replace(/^no$/, ""),
-            m4b: !!(jF.canPlayType("audio/x-m4b;") || jF.canPlayType("audio/m4b;") || jF.canPlayType("audio/aac;")).replace(/^no$/, ""),
-            mp4: !!(jF.canPlayType("audio/x-mp4;") || jF.canPlayType("audio/mp4;") || jF.canPlayType("audio/aac;")).replace(/^no$/, ""),
-            weba: !(zF || !jF.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
-            webm: !(zF || !jF.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
-            dolby: !!jF.canPlayType('audio/mp4; codecs="ec-3"').replace(/^no$/, ""),
-            flac: !!(jF.canPlayType("audio/x-flac;") || jF.canPlayType("audio/flac;")).replace(/^no$/, "")
-          }, FF
+          if (!XV || "function" !== typeof XV.canPlayType) return VV;
+          var PV = XV.canPlayType("audio/mpeg;").replace(/^no$/, ""),
+            tV = VV._navigator ? VV._navigator.userAgent : "",
+            pV = tV.match(/OPR\/([0-6].)/g),
+            IV = pV && parseInt(pV[0].split("/")[1], 10) < 33,
+            SV = -1 !== tV.indexOf("Safari") && -1 === tV.indexOf("Chrome"),
+            gV = tV.match(/Version\/(.*?) /),
+            jV = SV && gV && parseInt(gV[1], 10) < 15;
+          return VV._codecs = {
+            mp3: !(IV || !PV && !XV.canPlayType("audio/mp3;").replace(/^no$/, "")),
+            mpeg: !!PV,
+            opus: !!XV.canPlayType('audio/ogg; codecs="opus"').replace(/^no$/, ""),
+            ogg: !!XV.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            oga: !!XV.canPlayType('audio/ogg; codecs="vorbis"').replace(/^no$/, ""),
+            wav: !!(XV.canPlayType('audio/wav; codecs="1"') || XV.canPlayType("audio/wav")).replace(/^no$/, ""),
+            aac: !!XV.canPlayType("audio/aac;").replace(/^no$/, ""),
+            caf: !!XV.canPlayType("audio/x-caf;").replace(/^no$/, ""),
+            m4a: !!(XV.canPlayType("audio/x-m4a;") || XV.canPlayType("audio/m4a;") || XV.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            m4b: !!(XV.canPlayType("audio/x-m4b;") || XV.canPlayType("audio/m4b;") || XV.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            mp4: !!(XV.canPlayType("audio/x-mp4;") || XV.canPlayType("audio/mp4;") || XV.canPlayType("audio/aac;")).replace(/^no$/, ""),
+            weba: !(jV || !XV.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            webm: !(jV || !XV.canPlayType('audio/webm; codecs="vorbis"').replace(/^no$/, "")),
+            dolby: !!XV.canPlayType('audio/mp4; codecs="ec-3"').replace(/^no$/, ""),
+            flac: !!(XV.canPlayType("audio/x-flac;") || XV.canPlayType("audio/flac;")).replace(/^no$/, "")
+          }, VV
         },
         _unlockAudio: function() {
-          var FF = this || vF;
-          if (!FF._audioUnlocked && FF.ctx) {
-            FF._audioUnlocked = !1, FF.autoUnlock = !1, FF._mobileUnloaded || 44100 === FF.ctx.sampleRate || (FF._mobileUnloaded = !0, FF.unload()), FF._scratchBuffer = FF.ctx.createBuffer(1, 1, 22050);
-            var jF = function(pF) {
-              for (; FF._html5AudioPool.length < FF.html5PoolSize;) try {
-                var HF = new Audio;
-                HF._unlocked = !0, FF._releaseHtml5Audio(HF)
-              } catch (pF) {
-                FF.noAudio = !0;
+          var VV = this || fV;
+          if (!VV._audioUnlocked && VV.ctx) {
+            VV._audioUnlocked = !1, VV.autoUnlock = !1, VV._mobileUnloaded || 44100 === VV.ctx.sampleRate || (VV._mobileUnloaded = !0, VV.unload()), VV._scratchBuffer = VV.ctx.createBuffer(1, 1, 22050);
+            var XV = function(PV) {
+              for (; VV._html5AudioPool.length < VV.html5PoolSize;) try {
+                var tV = new Audio;
+                tV._unlocked = !0, VV._releaseHtml5Audio(tV)
+              } catch (PV) {
+                VV.noAudio = !0;
                 break
               }
-              for (var oF = 0; oF < FF._howls.length; oF++)
-                if (!FF._howls[oF]._webAudio)
-                  for (var vF = FF._howls[oF]._getSoundIds(), WF = 0; WF < vF.length; WF++) {
-                    var tF = FF._howls[oF]._soundById(vF[WF]);
-                    tF && tF._node && !tF._node._unlocked && (tF._node._unlocked = !0, tF._node.load())
+              for (var pV = 0; pV < VV._howls.length; pV++)
+                if (!VV._howls[pV]._webAudio)
+                  for (var fV = VV._howls[pV]._getSoundIds(), IV = 0; IV < fV.length; IV++) {
+                    var SV = VV._howls[pV]._soundById(fV[IV]);
+                    SV && SV._node && !SV._node._unlocked && (SV._node._unlocked = !0, SV._node.load())
                   }
-              FF._autoResume();
-              var KF = FF.ctx.createBufferSource();
-              KF.buffer = FF._scratchBuffer, KF.connect(FF.ctx.destination), "undefined" === typeof KF.start ? KF.noteOn(0) : KF.start(0), "function" === typeof FF.ctx.resume && FF.ctx.resume(), KF.onended = function() {
-                KF.disconnect(0), FF._audioUnlocked = !0, document.removeEventListener("touchstart", jF, !0), document.removeEventListener("touchend", jF, !0), document.removeEventListener("click", jF, !0), document.removeEventListener("keydown", jF, !0);
-                for (var pF = 0; pF < FF._howls.length; pF++) FF._howls[pF]._emit("unlock")
+              VV._autoResume();
+              var gV = VV.ctx.createBufferSource();
+              gV.buffer = VV._scratchBuffer, gV.connect(VV.ctx.destination), "undefined" === typeof gV.start ? gV.noteOn(0) : gV.start(0), "function" === typeof VV.ctx.resume && VV.ctx.resume(), gV.onended = function() {
+                gV.disconnect(0), VV._audioUnlocked = !0, document.removeEventListener("touchstart", XV, !0), document.removeEventListener("touchend", XV, !0), document.removeEventListener("click", XV, !0), document.removeEventListener("keydown", XV, !0);
+                for (var PV = 0; PV < VV._howls.length; PV++) VV._howls[PV]._emit("unlock")
               }
             };
-            return document.addEventListener("touchstart", jF, !0), document.addEventListener("touchend", jF, !0), document.addEventListener("click", jF, !0), document.addEventListener("keydown", jF, !0), FF
+            return document.addEventListener("touchstart", XV, !0), document.addEventListener("touchend", XV, !0), document.addEventListener("click", XV, !0), document.addEventListener("keydown", XV, !0), VV
           }
         },
         _obtainHtml5Audio: function() {
-          var FF = this || vF;
-          if (FF._html5AudioPool.length) return FF._html5AudioPool.pop();
-          var jF = (new Audio).play();
-          return jF && "undefined" !== typeof Promise && (jF instanceof Promise || "function" === typeof jF.then) && jF.catch((function() {
+          var VV = this || fV;
+          if (VV._html5AudioPool.length) return VV._html5AudioPool.pop();
+          var XV = (new Audio).play();
+          return XV && "undefined" !== typeof Promise && (XV instanceof Promise || "function" === typeof XV.then) && XV.catch((function() {
             console.warn("HTML5 Audio pool exhausted, returning potentially locked audio object.")
           })), new Audio
         },
-        _releaseHtml5Audio: function(FF) {
-          var jF = this || vF;
-          return FF._unlocked && jF._html5AudioPool.push(FF), jF
+        _releaseHtml5Audio: function(VV) {
+          var XV = this || fV;
+          return VV._unlocked && XV._html5AudioPool.push(VV), XV
         },
         _autoSuspend: function() {
-          var FF = this;
-          if (FF.autoSuspend && FF.ctx && "undefined" !== typeof FF.ctx.suspend && vF.usingWebAudio) {
-            for (var jF = 0; jF < FF._howls.length; jF++)
-              if (FF._howls[jF]._webAudio)
-                for (var pF = 0; pF < FF._howls[jF]._sounds.length; pF++)
-                  if (!FF._howls[jF]._sounds[pF].Iq) return FF;
-            return FF._suspendTimer && clearTimeout(FF._suspendTimer), FF._suspendTimer = setTimeout((function() {
-              if (FF.autoSuspend) {
-                FF._suspendTimer = null, FF.state = "suspending";
-                var jF = function() {
-                  FF.state = "suspended", FF._resumeAfterSuspend && (delete FF._resumeAfterSuspend, FF._autoResume())
+          var VV = this;
+          if (VV.autoSuspend && VV.ctx && "undefined" !== typeof VV.ctx.suspend && fV.usingWebAudio) {
+            for (var XV = 0; XV < VV._howls.length; XV++)
+              if (VV._howls[XV]._webAudio)
+                for (var PV = 0; PV < VV._howls[XV]._sounds.length; PV++)
+                  if (!VV._howls[XV]._sounds[PV].Kc) return VV;
+            return VV._suspendTimer && clearTimeout(VV._suspendTimer), VV._suspendTimer = setTimeout((function() {
+              if (VV.autoSuspend) {
+                VV._suspendTimer = null, VV.state = "suspending";
+                var XV = function() {
+                  VV.state = "suspended", VV._resumeAfterSuspend && (delete VV._resumeAfterSuspend, VV._autoResume())
                 };
-                FF.ctx.suspend().then(jF, jF)
+                VV.ctx.suspend().then(XV, XV)
               }
-            }), 3e4), FF
+            }), 3e4), VV
           }
         },
         _autoResume: function() {
-          var FF = this;
-          if (FF.ctx && "undefined" !== typeof FF.ctx.resume && vF.usingWebAudio) return "running" === FF.state && "interrupted" !== FF.ctx.state && FF._suspendTimer ? (clearTimeout(FF._suspendTimer), FF._suspendTimer = null) : "suspended" === FF.state || "running" === FF.state && "interrupted" === FF.ctx.state ? (FF.ctx.resume().then((function() {
-            FF.state = "running";
-            for (var jF = 0; jF < FF._howls.length; jF++) FF._howls[jF]._emit("resume")
-          })), FF._suspendTimer && (clearTimeout(FF._suspendTimer), FF._suspendTimer = null)) : "suspending" === FF.state && (FF._resumeAfterSuspend = !0), FF
+          var VV = this;
+          if (VV.ctx && "undefined" !== typeof VV.ctx.resume && fV.usingWebAudio) return "running" === VV.state && "interrupted" !== VV.ctx.state && VV._suspendTimer ? (clearTimeout(VV._suspendTimer), VV._suspendTimer = null) : "suspended" === VV.state || "running" === VV.state && "interrupted" === VV.ctx.state ? (VV.ctx.resume().then((function() {
+            VV.state = "running";
+            for (var XV = 0; XV < VV._howls.length; XV++) VV._howls[XV]._emit("resume")
+          })), VV._suspendTimer && (clearTimeout(VV._suspendTimer), VV._suspendTimer = null)) : "suspending" === VV.state && (VV._resumeAfterSuspend = !0), VV
         }
       };
-      var vF = new oF,
-        WF = function(FF) {
-          FF.src && 0 !== FF.src.length ? this.init(FF) : console.error("An array of source files must be passed with any new Howl.")
+      var fV = new pV,
+        IV = function(VV) {
+          VV.src && 0 !== VV.src.length ? this.init(VV) : console.error("An array of source files must be passed with any new Howl.")
         };
-      WF.prototype = {
-        init: function(FF) {
-          var jF = this;
-          return vF.ctx || iF(), jF._autoplay = FF.autoplay || !1, jF._format = "string" !== typeof FF.format ? FF.format : [FF.format], jF._html5 = FF.html5 || !1, jF._muted = FF.mute || !1, jF._loop = FF.loop || !1, jF._pool = FF.pool || 5, jF._preload = "boolean" !== typeof FF.preload && "metadata" !== FF.preload || FF.preload, jF._rate = FF.rate || 1, jF._sprite = FF.sprite || {}, jF._src = "string" !== typeof FF.src ? FF.src : [FF.src], jF._volume = void 0 !== FF.volume ? FF.volume : 1, jF._xhr = {
-            method: FF.xhr && FF.xhr.method ? FF.xhr.method : "GET",
-            headers: FF.xhr && FF.xhr.headers ? FF.xhr.headers : null,
-            withCredentials: !(!FF.xhr || !FF.xhr.withCredentials) && FF.xhr.withCredentials
-          }, jF._duration = 0, jF._state = "unloaded", jF._sounds = [], jF._endTimers = {}, jF._queue = [], jF._playLock = !1, jF._onend = FF.onend ? [{
-            Cq: FF.onend
-          }] : [], jF._onfade = FF.onfade ? [{
-            Cq: FF.onfade
-          }] : [], jF._onload = FF.onload ? [{
-            Cq: FF.onload
-          }] : [], jF._onloaderror = FF.onloaderror ? [{
-            Cq: FF.onloaderror
-          }] : [], jF._onplayerror = FF.onplayerror ? [{
-            Cq: FF.onplayerror
-          }] : [], jF._onpause = FF.onpause ? [{
-            Cq: FF.onpause
-          }] : [], jF._onplay = FF.onplay ? [{
-            Cq: FF.onplay
-          }] : [], jF._onstop = FF.onstop ? [{
-            Cq: FF.onstop
-          }] : [], jF._onmute = FF.onmute ? [{
-            Cq: FF.onmute
-          }] : [], jF._onvolume = FF.onvolume ? [{
-            Cq: FF.onvolume
-          }] : [], jF._onrate = FF.onrate ? [{
-            Cq: FF.onrate
-          }] : [], jF._onseek = FF.onseek ? [{
-            Cq: FF.onseek
-          }] : [], jF._onunlock = FF.onunlock ? [{
-            Cq: FF.onunlock
-          }] : [], jF._onresume = [], jF._webAudio = vF.usingWebAudio && !jF._html5, "undefined" !== typeof vF.ctx && vF.ctx && vF.autoUnlock && vF._unlockAudio(), vF._howls.push(jF), jF._autoplay && jF._queue.push({
+      IV.prototype = {
+        init: function(VV) {
+          var XV = this;
+          return fV.ctx || kV(), XV._autoplay = VV.autoplay || !1, XV._format = "string" !== typeof VV.format ? VV.format : [VV.format], XV._html5 = VV.html5 || !1, XV._muted = VV.mute || !1, XV._loop = VV.loop || !1, XV._pool = VV.pool || 5, XV._preload = "boolean" !== typeof VV.preload && "metadata" !== VV.preload || VV.preload, XV._rate = VV.rate || 1, XV._sprite = VV.sprite || {}, XV._src = "string" !== typeof VV.src ? VV.src : [VV.src], XV._volume = void 0 !== VV.volume ? VV.volume : 1, XV._xhr = {
+            method: VV.xhr && VV.xhr.method ? VV.xhr.method : "GET",
+            headers: VV.xhr && VV.xhr.headers ? VV.xhr.headers : null,
+            withCredentials: !(!VV.xhr || !VV.xhr.withCredentials) && VV.xhr.withCredentials
+          }, XV._duration = 0, XV._state = "unloaded", XV._sounds = [], XV._endTimers = {}, XV._queue = [], XV._playLock = !1, XV._onend = VV.onend ? [{
+            Sc: VV.onend
+          }] : [], XV._onfade = VV.onfade ? [{
+            Sc: VV.onfade
+          }] : [], XV._onload = VV.onload ? [{
+            Sc: VV.onload
+          }] : [], XV._onloaderror = VV.onloaderror ? [{
+            Sc: VV.onloaderror
+          }] : [], XV._onplayerror = VV.onplayerror ? [{
+            Sc: VV.onplayerror
+          }] : [], XV._onpause = VV.onpause ? [{
+            Sc: VV.onpause
+          }] : [], XV._onplay = VV.onplay ? [{
+            Sc: VV.onplay
+          }] : [], XV._onstop = VV.onstop ? [{
+            Sc: VV.onstop
+          }] : [], XV._onmute = VV.onmute ? [{
+            Sc: VV.onmute
+          }] : [], XV._onvolume = VV.onvolume ? [{
+            Sc: VV.onvolume
+          }] : [], XV._onrate = VV.onrate ? [{
+            Sc: VV.onrate
+          }] : [], XV._onseek = VV.onseek ? [{
+            Sc: VV.onseek
+          }] : [], XV._onunlock = VV.onunlock ? [{
+            Sc: VV.onunlock
+          }] : [], XV._onresume = [], XV._webAudio = fV.usingWebAudio && !XV._html5, "undefined" !== typeof fV.ctx && fV.ctx && fV.autoUnlock && fV._unlockAudio(), fV._howls.push(XV), XV._autoplay && XV._queue.push({
             event: "play",
             action: function() {
-              jF.play()
+              XV.play()
             }
-          }), jF._preload && "none" !== jF._preload && jF.load(), jF
+          }), XV._preload && "none" !== XV._preload && XV.load(), XV
         },
         load: function() {
-          var FF = this,
-            jF = null;
-          if (vF.noAudio) FF._emit("loaderror", null, "No audio support.");
+          var VV = this,
+            XV = null;
+          if (fV.noAudio) VV._emit("loaderror", null, "No audio support.");
           else {
-            "string" === typeof FF._src && (FF._src = [FF._src]);
-            for (var pF = 0; pF < FF._src.length; pF++) {
-              var HF, oF;
-              if (FF._format && FF._format[pF]) HF = FF._format[pF];
+            "string" === typeof VV._src && (VV._src = [VV._src]);
+            for (var PV = 0; PV < VV._src.length; PV++) {
+              var tV, pV;
+              if (VV._format && VV._format[PV]) tV = VV._format[PV];
               else {
-                if ("string" !== typeof(oF = FF._src[pF])) {
-                  FF._emit("loaderror", null, "Non-string found in selected audio sources - ignoring.");
+                if ("string" !== typeof(pV = VV._src[PV])) {
+                  VV._emit("loaderror", null, "Non-string found in selected audio sources - ignoring.");
                   continue
-                }(HF = /^data:audio\/([^;,]+);/i.exec(oF)) || (HF = /\.([^.]+)$/.exec(oF.split("?", 1)[0])), HF && (HF = HF[1].toLowerCase())
+                }(tV = /^data:audio\/([^;,]+);/i.exec(pV)) || (tV = /\.([^.]+)$/.exec(pV.split("?", 1)[0])), tV && (tV = tV[1].toLowerCase())
               }
-              if (HF || console.warn('No file extension was found. Consider using the "format" property or specify an extension.'), HF && vF.codecs(HF)) {
-                jF = FF._src[pF];
+              if (tV || console.warn('No file extension was found. Consider using the "format" property or specify an extension.'), tV && fV.codecs(tV)) {
+                XV = VV._src[PV];
                 break
               }
             }
-            if (jF) return FF._src = jF, FF._state = "loading", "https:" === window.location.protocol && "http:" === jF.slice(0, 5) && (FF._html5 = !0, FF._webAudio = !1), new tF(FF), FF._webAudio && zF(FF), FF;
-            FF._emit("loaderror", null, "No codec support for selected audio sources.")
+            if (XV) return VV._src = XV, VV._state = "loading", "https:" === window.location.protocol && "http:" === XV.slice(0, 5) && (VV._html5 = !0, VV._webAudio = !1), new SV(VV), VV._webAudio && jV(VV), VV;
+            VV._emit("loaderror", null, "No codec support for selected audio sources.")
           }
         },
-        play: function(FF, jF) {
-          var pF = this,
-            HF = null;
-          if ("number" === typeof FF) HF = FF, FF = null;
+        play: function(VV, XV) {
+          var PV = this,
+            tV = null;
+          if ("number" === typeof VV) tV = VV, VV = null;
           else {
-            if ("string" === typeof FF && "loaded" === pF._state && !pF._sprite[FF]) return null;
-            if ("undefined" === typeof FF && (FF = "__default", !pF._playLock)) {
-              for (var oF = 0, WF = 0; WF < pF._sounds.length; WF++) pF._sounds[WF].Iq && !pF._sounds[WF]._ended && (oF++, HF = pF._sounds[WF]._id);
-              1 === oF ? FF = null : HF = null
+            if ("string" === typeof VV && "loaded" === PV._state && !PV._sprite[VV]) return null;
+            if ("undefined" === typeof VV && (VV = "__default", !PV._playLock)) {
+              for (var pV = 0, IV = 0; IV < PV._sounds.length; IV++) PV._sounds[IV].Kc && !PV._sounds[IV]._ended && (pV++, tV = PV._sounds[IV]._id);
+              1 === pV ? VV = null : tV = null
             }
           }
-          var tF = HF ? pF._soundById(HF) : pF._inactiveSound();
-          if (!tF) return null;
-          if (HF && !FF && (FF = tF._sprite || "__default"), "loaded" !== pF._state) {
-            tF._sprite = FF, tF._ended = !1;
-            var KF = tF._id;
-            return pF._queue.push({
+          var SV = tV ? PV._soundById(tV) : PV._inactiveSound();
+          if (!SV) return null;
+          if (tV && !VV && (VV = SV._sprite || "__default"), "loaded" !== PV._state) {
+            SV._sprite = VV, SV._ended = !1;
+            var gV = SV._id;
+            return PV._queue.push({
               event: "play",
               action: function() {
-                pF.play(KF)
+                PV.play(gV)
               }
-            }), KF
+            }), gV
           }
-          if (HF && !tF.Iq) return jF || pF._loadQueue("play"), tF._id;
-          pF._webAudio && vF._autoResume();
-          var zF = Math.max(0, tF._seek > 0 ? tF._seek : pF._sprite[FF][0] / 1e3),
-            CF = Math.max(0, (pF._sprite[FF][0] + pF._sprite[FF][1]) / 1e3 - zF),
-            qF = 1e3 * CF / Math.abs(tF._rate),
-            gF = pF._sprite[FF][0] / 1e3,
-            iF = (pF._sprite[FF][0] + pF._sprite[FF][1]) / 1e3;
-          tF._sprite = FF, tF._ended = !1;
-          var lF = function() {
-            tF.Iq = !1, tF._seek = zF, tF._start = gF, tF._stop = iF, tF._loop = !(!tF._loop && !pF._sprite[FF][2])
+          if (tV && !SV.Kc) return XV || PV._loadQueue("play"), SV._id;
+          PV._webAudio && fV._autoResume();
+          var jV = Math.max(0, SV._seek > 0 ? SV._seek : PV._sprite[VV][0] / 1e3),
+            ZV = Math.max(0, (PV._sprite[VV][0] + PV._sprite[VV][1]) / 1e3 - jV),
+            cV = 1e3 * ZV / Math.abs(SV._rate),
+            bV = PV._sprite[VV][0] / 1e3,
+            kV = (PV._sprite[VV][0] + PV._sprite[VV][1]) / 1e3;
+          SV._sprite = VV, SV._ended = !1;
+          var LV = function() {
+            SV.Kc = !1, SV._seek = jV, SV._start = bV, SV._stop = kV, SV._loop = !(!SV._loop && !PV._sprite[VV][2])
           };
-          if (!(zF >= iF)) {
-            var sF = tF._node;
-            if (pF._webAudio) {
-              var ZF = function() {
-                pF._playLock = !1, lF(), pF._refreshBuffer(tF);
-                var FF = tF._muted || pF._muted ? 0 : tF._volume;
-                sF.gain.setValueAtTime(FF, vF.ctx.currentTime), tF._playStart = vF.ctx.currentTime, "undefined" === typeof sF.bufferSource.start ? tF._loop ? sF.bufferSource.noteGrainOn(0, zF, 86400) : sF.bufferSource.noteGrainOn(0, zF, CF) : tF._loop ? sF.bufferSource.start(0, zF, 86400) : sF.bufferSource.start(0, zF, CF), qF !== 1 / 0 && (pF._endTimers[tF._id] = setTimeout(pF._ended.bind(pF, tF), qF)), jF || setTimeout((function() {
-                  pF._emit("play", tF._id), pF._loadQueue()
+          if (!(jV >= kV)) {
+            var TV = SV._node;
+            if (PV._webAudio) {
+              var wV = function() {
+                PV._playLock = !1, LV(), PV._refreshBuffer(SV);
+                var VV = SV._muted || PV._muted ? 0 : SV._volume;
+                TV.gain.setValueAtTime(VV, fV.ctx.currentTime), SV._playStart = fV.ctx.currentTime, "undefined" === typeof TV.bufferSource.start ? SV._loop ? TV.bufferSource.noteGrainOn(0, jV, 86400) : TV.bufferSource.noteGrainOn(0, jV, ZV) : SV._loop ? TV.bufferSource.start(0, jV, 86400) : TV.bufferSource.start(0, jV, ZV), cV !== 1 / 0 && (PV._endTimers[SV._id] = setTimeout(PV._ended.bind(PV, SV), cV)), XV || setTimeout((function() {
+                  PV._emit("play", SV._id), PV._loadQueue()
                 }), 0)
               };
-              "running" === vF.state && "interrupted" !== vF.ctx.state ? ZF() : (pF._playLock = !0, pF.once("resume", ZF), pF._clearTimer(tF._id))
+              "running" === fV.state && "interrupted" !== fV.ctx.state ? wV() : (PV._playLock = !0, PV.once("resume", wV), PV._clearTimer(SV._id))
             } else {
-              var yF = function() {
-                sF.currentTime = zF, sF.muted = tF._muted || pF._muted || vF._muted || sF.muted, sF.volume = tF._volume * vF.volume(), sF.playbackRate = tF._rate;
+              var nV = function() {
+                TV.currentTime = jV, TV.muted = SV._muted || PV._muted || fV._muted || TV.muted, TV.volume = SV._volume * fV.volume(), TV.playbackRate = SV._rate;
                 try {
-                  var HF = sF.play();
-                  if (HF && "undefined" !== typeof Promise && (HF instanceof Promise || "function" === typeof HF.then) ? (pF._playLock = !0, lF(), HF.then((function() {
-                      pF._playLock = !1, sF._unlocked = !0, jF ? pF._loadQueue() : pF._emit("play", tF._id)
+                  var tV = TV.play();
+                  if (tV && "undefined" !== typeof Promise && (tV instanceof Promise || "function" === typeof tV.then) ? (PV._playLock = !0, LV(), tV.then((function() {
+                      PV._playLock = !1, TV._unlocked = !0, XV ? PV._loadQueue() : PV._emit("play", SV._id)
                     })).catch((function() {
-                      pF._playLock = !1, pF._emit("playerror", tF._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction."), tF._ended = !0, tF.Iq = !0
-                    }))) : jF || (pF._playLock = !1, lF(), pF._emit("play", tF._id)), sF.playbackRate = tF._rate, sF.paused) return void pF._emit("playerror", tF._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction.");
-                  "__default" !== FF || tF._loop ? pF._endTimers[tF._id] = setTimeout(pF._ended.bind(pF, tF), qF) : (pF._endTimers[tF._id] = function() {
-                    pF._ended(tF), sF.removeEventListener("ended", pF._endTimers[tF._id], !1)
-                  }, sF.addEventListener("ended", pF._endTimers[tF._id], !1))
-                } catch (oF) {
-                  pF._emit("playerror", tF._id, oF)
+                      PV._playLock = !1, PV._emit("playerror", SV._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction."), SV._ended = !0, SV.Kc = !0
+                    }))) : XV || (PV._playLock = !1, LV(), PV._emit("play", SV._id)), TV.playbackRate = SV._rate, TV.paused) return void PV._emit("playerror", SV._id, "Playback was unable to start. This is most commonly an issue on mobile devices and Chrome where playback was not within a user interaction.");
+                  "__default" !== VV || SV._loop ? PV._endTimers[SV._id] = setTimeout(PV._ended.bind(PV, SV), cV) : (PV._endTimers[SV._id] = function() {
+                    PV._ended(SV), TV.removeEventListener("ended", PV._endTimers[SV._id], !1)
+                  }, TV.addEventListener("ended", PV._endTimers[SV._id], !1))
+                } catch (pV) {
+                  PV._emit("playerror", SV._id, pV)
                 }
               };
-              "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA" === sF.src && (sF.src = pF._src, sF.load());
-              var JF = window && window.ejecta || !sF.readyState && vF._navigator.isCocoonJS;
-              if (sF.readyState >= 3 || JF) yF();
+              "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA" === TV.src && (TV.src = PV._src, TV.load());
+              var eV = window && window.ejecta || !TV.readyState && fV._navigator.isCocoonJS;
+              if (TV.readyState >= 3 || eV) nV();
               else {
-                pF._playLock = !0, pF._state = "loading";
-                var RF = function() {
-                  pF._state = "loaded", yF(), sF.removeEventListener(vF._canPlayEvent, RF, !1)
+                PV._playLock = !0, PV._state = "loading";
+                var sV = function() {
+                  PV._state = "loaded", nV(), TV.removeEventListener(fV._canPlayEvent, sV, !1)
                 };
-                sF.addEventListener(vF._canPlayEvent, RF, !1), pF._clearTimer(tF._id)
+                TV.addEventListener(fV._canPlayEvent, sV, !1), PV._clearTimer(SV._id)
               }
             }
-            return tF._id
+            return SV._id
           }
-          pF._ended(tF)
+          PV._ended(SV)
         },
-        pause: function(FF) {
-          var jF = this;
-          if ("loaded" !== jF._state || jF._playLock) return jF._queue.push({
+        pause: function(VV) {
+          var XV = this;
+          if ("loaded" !== XV._state || XV._playLock) return XV._queue.push({
             event: "pause",
             action: function() {
-              jF.pause(FF)
+              XV.pause(VV)
             }
-          }), jF;
-          for (var pF = jF._getSoundIds(FF), HF = 0; HF < pF.length; HF++) {
-            jF._clearTimer(pF[HF]);
-            var oF = jF._soundById(pF[HF]);
-            if (oF && !oF.Iq && (oF._seek = jF.seek(pF[HF]), oF._rateSeek = 0, oF.Iq = !0, jF._stopFade(pF[HF]), oF._node))
-              if (jF._webAudio) {
-                if (!oF._node.bufferSource) continue;
-                "undefined" === typeof oF._node.bufferSource.stop ? oF._node.bufferSource.noteOff(0) : oF._node.bufferSource.stop(0), jF._cleanBuffer(oF._node)
-              } else isNaN(oF._node.duration) && oF._node.duration !== 1 / 0 || oF._node.pause();
-            arguments[1] || jF._emit("pause", oF ? oF._id : null)
+          }), XV;
+          for (var PV = XV._getSoundIds(VV), tV = 0; tV < PV.length; tV++) {
+            XV._clearTimer(PV[tV]);
+            var pV = XV._soundById(PV[tV]);
+            if (pV && !pV.Kc && (pV._seek = XV.seek(PV[tV]), pV._rateSeek = 0, pV.Kc = !0, XV._stopFade(PV[tV]), pV._node))
+              if (XV._webAudio) {
+                if (!pV._node.bufferSource) continue;
+                "undefined" === typeof pV._node.bufferSource.stop ? pV._node.bufferSource.noteOff(0) : pV._node.bufferSource.stop(0), XV._cleanBuffer(pV._node)
+              } else isNaN(pV._node.duration) && pV._node.duration !== 1 / 0 || pV._node.pause();
+            arguments[1] || XV._emit("pause", pV ? pV._id : null)
           }
-          return jF
+          return XV
         },
-        stop: function(FF, jF) {
-          var pF = this;
-          if ("loaded" !== pF._state || pF._playLock) return pF._queue.push({
+        stop: function(VV, XV) {
+          var PV = this;
+          if ("loaded" !== PV._state || PV._playLock) return PV._queue.push({
             event: "stop",
             action: function() {
-              pF.stop(FF)
+              PV.stop(VV)
             }
-          }), pF;
-          for (var HF = pF._getSoundIds(FF), oF = 0; oF < HF.length; oF++) {
-            pF._clearTimer(HF[oF]);
-            var vF = pF._soundById(HF[oF]);
-            vF && (vF._seek = vF._start || 0, vF._rateSeek = 0, vF.Iq = !0, vF._ended = !0, pF._stopFade(HF[oF]), vF._node && (pF._webAudio ? vF._node.bufferSource && ("undefined" === typeof vF._node.bufferSource.stop ? vF._node.bufferSource.noteOff(0) : vF._node.bufferSource.stop(0), pF._cleanBuffer(vF._node)) : isNaN(vF._node.duration) && vF._node.duration !== 1 / 0 || (vF._node.currentTime = vF._start || 0, vF._node.pause(), vF._node.duration === 1 / 0 && pF._clearSound(vF._node))), jF || pF._emit("stop", vF._id))
+          }), PV;
+          for (var tV = PV._getSoundIds(VV), pV = 0; pV < tV.length; pV++) {
+            PV._clearTimer(tV[pV]);
+            var fV = PV._soundById(tV[pV]);
+            fV && (fV._seek = fV._start || 0, fV._rateSeek = 0, fV.Kc = !0, fV._ended = !0, PV._stopFade(tV[pV]), fV._node && (PV._webAudio ? fV._node.bufferSource && ("undefined" === typeof fV._node.bufferSource.stop ? fV._node.bufferSource.noteOff(0) : fV._node.bufferSource.stop(0), PV._cleanBuffer(fV._node)) : isNaN(fV._node.duration) && fV._node.duration !== 1 / 0 || (fV._node.currentTime = fV._start || 0, fV._node.pause(), fV._node.duration === 1 / 0 && PV._clearSound(fV._node))), XV || PV._emit("stop", fV._id))
           }
-          return pF
+          return PV
         },
-        mute: function(FF, jF) {
-          var pF = this;
-          if ("loaded" !== pF._state || pF._playLock) return pF._queue.push({
+        mute: function(VV, XV) {
+          var PV = this;
+          if ("loaded" !== PV._state || PV._playLock) return PV._queue.push({
             event: "mute",
             action: function() {
-              pF.mute(FF, jF)
+              PV.mute(VV, XV)
             }
-          }), pF;
-          if ("undefined" === typeof jF) {
-            if ("boolean" !== typeof FF) return pF._muted;
-            pF._muted = FF
+          }), PV;
+          if ("undefined" === typeof XV) {
+            if ("boolean" !== typeof VV) return PV._muted;
+            PV._muted = VV
           }
-          for (var HF = pF._getSoundIds(jF), oF = 0; oF < HF.length; oF++) {
-            var WF = pF._soundById(HF[oF]);
-            WF && (WF._muted = FF, WF._interval && pF._stopFade(WF._id), pF._webAudio && WF._node ? WF._node.gain.setValueAtTime(FF ? 0 : WF._volume, vF.ctx.currentTime) : WF._node && (WF._node.muted = !!vF._muted || FF), pF._emit("mute", WF._id))
+          for (var tV = PV._getSoundIds(XV), pV = 0; pV < tV.length; pV++) {
+            var IV = PV._soundById(tV[pV]);
+            IV && (IV._muted = VV, IV._interval && PV._stopFade(IV._id), PV._webAudio && IV._node ? IV._node.gain.setValueAtTime(VV ? 0 : IV._volume, fV.ctx.currentTime) : IV._node && (IV._node.muted = !!fV._muted || VV), PV._emit("mute", IV._id))
           }
-          return pF
+          return PV
         },
         volume: function() {
-          var FF, jF, pF, HF = this,
-            oF = arguments;
-          if (0 === oF.length) return HF._volume;
-          if (1 === oF.length || 2 === oF.length && "undefined" === typeof oF[1] ? HF._getSoundIds().indexOf(oF[0]) >= 0 ? jF = parseInt(oF[0], 10) : FF = parseFloat(oF[0]) : oF.length >= 2 && (FF = parseFloat(oF[0]), jF = parseInt(oF[1], 10)), !("undefined" !== typeof FF && FF >= 0 && FF <= 1)) return (pF = jF ? HF._soundById(jF) : HF._sounds[0]) ? pF._volume : 0;
-          if ("loaded" !== HF._state || HF._playLock) return HF._queue.push({
+          var VV, XV, PV, tV = this,
+            pV = arguments;
+          if (0 === pV.length) return tV._volume;
+          if (1 === pV.length || 2 === pV.length && "undefined" === typeof pV[1] ? tV._getSoundIds().indexOf(pV[0]) >= 0 ? XV = parseInt(pV[0], 10) : VV = parseFloat(pV[0]) : pV.length >= 2 && (VV = parseFloat(pV[0]), XV = parseInt(pV[1], 10)), !("undefined" !== typeof VV && VV >= 0 && VV <= 1)) return (PV = XV ? tV._soundById(XV) : tV._sounds[0]) ? PV._volume : 0;
+          if ("loaded" !== tV._state || tV._playLock) return tV._queue.push({
             event: "volume",
             action: function() {
-              HF.volume.apply(HF, oF)
+              tV.volume.apply(tV, pV)
             }
-          }), HF;
-          "undefined" === typeof jF && (HF._volume = FF), jF = HF._getSoundIds(jF);
-          for (var WF = 0; WF < jF.length; WF++)(pF = HF._soundById(jF[WF])) && (pF._volume = FF, oF[2] || HF._stopFade(jF[WF]), HF._webAudio && pF._node && !pF._muted ? pF._node.gain.setValueAtTime(FF, vF.ctx.currentTime) : pF._node && !pF._muted && (pF._node.volume = FF * vF.volume()), HF._emit("volume", pF._id));
-          return HF
+          }), tV;
+          "undefined" === typeof XV && (tV._volume = VV), XV = tV._getSoundIds(XV);
+          for (var IV = 0; IV < XV.length; IV++)(PV = tV._soundById(XV[IV])) && (PV._volume = VV, pV[2] || tV._stopFade(XV[IV]), tV._webAudio && PV._node && !PV._muted ? PV._node.gain.setValueAtTime(VV, fV.ctx.currentTime) : PV._node && !PV._muted && (PV._node.volume = VV * fV.volume()), tV._emit("volume", PV._id));
+          return tV
         },
-        fade: function(FF, jF, pF, HF) {
-          var oF = this;
-          if ("loaded" !== oF._state || oF._playLock) return oF._queue.push({
+        fade: function(VV, XV, PV, tV) {
+          var pV = this;
+          if ("loaded" !== pV._state || pV._playLock) return pV._queue.push({
             event: "fade",
             action: function() {
-              oF.fade(FF, jF, pF, HF)
+              pV.fade(VV, XV, PV, tV)
             }
-          }), oF;
-          FF = Math.min(Math.max(0, parseFloat(FF)), 1), jF = Math.min(Math.max(0, parseFloat(jF)), 1), pF = parseFloat(pF), oF.volume(FF, HF);
-          for (var WF = oF._getSoundIds(HF), tF = 0; tF < WF.length; tF++) {
-            var KF = oF._soundById(WF[tF]);
-            if (KF) {
-              if (HF || oF._stopFade(WF[tF]), oF._webAudio && !KF._muted) {
-                var zF = vF.ctx.currentTime,
-                  CF = zF + pF / 1e3;
-                KF._volume = FF, KF._node.gain.setValueAtTime(FF, zF), KF._node.gain.linearRampToValueAtTime(jF, CF)
+          }), pV;
+          VV = Math.min(Math.max(0, parseFloat(VV)), 1), XV = Math.min(Math.max(0, parseFloat(XV)), 1), PV = parseFloat(PV), pV.volume(VV, tV);
+          for (var IV = pV._getSoundIds(tV), SV = 0; SV < IV.length; SV++) {
+            var gV = pV._soundById(IV[SV]);
+            if (gV) {
+              if (tV || pV._stopFade(IV[SV]), pV._webAudio && !gV._muted) {
+                var jV = fV.ctx.currentTime,
+                  ZV = jV + PV / 1e3;
+                gV._volume = VV, gV._node.gain.setValueAtTime(VV, jV), gV._node.gain.linearRampToValueAtTime(XV, ZV)
               }
-              oF._startFadeInterval(KF, FF, jF, pF, WF[tF], "undefined" === typeof HF)
+              pV._startFadeInterval(gV, VV, XV, PV, IV[SV], "undefined" === typeof tV)
             }
           }
-          return oF
+          return pV
         },
-        _startFadeInterval: function(FF, jF, pF, HF, oF, vF) {
-          var WF = this,
-            tF = jF,
-            KF = pF - jF,
-            zF = Math.abs(KF / .01),
-            CF = Math.max(4, zF > 0 ? HF / zF : HF),
-            qF = Date.now();
-          FF._fadeTo = pF, FF._interval = setInterval((function() {
-            var oF = (Date.now() - qF) / HF;
-            qF = Date.now(), tF += KF * oF, tF = Math.round(100 * tF) / 100, tF = KF < 0 ? Math.max(pF, tF) : Math.min(pF, tF), WF._webAudio ? FF._volume = tF : WF.volume(tF, FF._id, !0), vF && (WF._volume = tF), (pF < jF && tF <= pF || pF > jF && tF >= pF) && (clearInterval(FF._interval), FF._interval = null, FF._fadeTo = null, WF.volume(pF, FF._id), WF._emit("fade", FF._id))
-          }), CF)
+        _startFadeInterval: function(VV, XV, PV, tV, pV, fV) {
+          var IV = this,
+            SV = XV,
+            gV = PV - XV,
+            jV = Math.abs(gV / .01),
+            ZV = Math.max(4, jV > 0 ? tV / jV : tV),
+            cV = Date.now();
+          VV._fadeTo = PV, VV._interval = setInterval((function() {
+            var pV = (Date.now() - cV) / tV;
+            cV = Date.now(), SV += gV * pV, SV = Math.round(100 * SV) / 100, SV = gV < 0 ? Math.max(PV, SV) : Math.min(PV, SV), IV._webAudio ? VV._volume = SV : IV.volume(SV, VV._id, !0), fV && (IV._volume = SV), (PV < XV && SV <= PV || PV > XV && SV >= PV) && (clearInterval(VV._interval), VV._interval = null, VV._fadeTo = null, IV.volume(PV, VV._id), IV._emit("fade", VV._id))
+          }), ZV)
         },
-        _stopFade: function(FF) {
-          var jF = this,
-            pF = jF._soundById(FF);
-          return pF && pF._interval && (jF._webAudio && pF._node.gain.cancelScheduledValues(vF.ctx.currentTime), clearInterval(pF._interval), pF._interval = null, jF.volume(pF._fadeTo, FF), pF._fadeTo = null, jF._emit("fade", FF)), jF
+        _stopFade: function(VV) {
+          var XV = this,
+            PV = XV._soundById(VV);
+          return PV && PV._interval && (XV._webAudio && PV._node.gain.cancelScheduledValues(fV.ctx.currentTime), clearInterval(PV._interval), PV._interval = null, XV.volume(PV._fadeTo, VV), PV._fadeTo = null, XV._emit("fade", VV)), XV
         },
         loop: function() {
-          var FF, jF, pF, HF = this,
-            oF = arguments;
-          if (0 === oF.length) return HF._loop;
-          if (1 === oF.length) {
-            if ("boolean" !== typeof oF[0]) return !!(pF = HF._soundById(parseInt(oF[0], 10))) && pF._loop;
-            FF = oF[0], HF._loop = FF
-          } else 2 === oF.length && (FF = oF[0], jF = parseInt(oF[1], 10));
-          for (var vF = HF._getSoundIds(jF), WF = 0; WF < vF.length; WF++)(pF = HF._soundById(vF[WF])) && (pF._loop = FF, HF._webAudio && pF._node && pF._node.bufferSource && (pF._node.bufferSource.loop = FF, FF && (pF._node.bufferSource.loopStart = pF._start || 0, pF._node.bufferSource.loopEnd = pF._stop, HF.playing(vF[WF]) && (HF.pause(vF[WF], !0), HF.play(vF[WF], !0)))));
-          return HF
+          var VV, XV, PV, tV = this,
+            pV = arguments;
+          if (0 === pV.length) return tV._loop;
+          if (1 === pV.length) {
+            if ("boolean" !== typeof pV[0]) return !!(PV = tV._soundById(parseInt(pV[0], 10))) && PV._loop;
+            VV = pV[0], tV._loop = VV
+          } else 2 === pV.length && (VV = pV[0], XV = parseInt(pV[1], 10));
+          for (var fV = tV._getSoundIds(XV), IV = 0; IV < fV.length; IV++)(PV = tV._soundById(fV[IV])) && (PV._loop = VV, tV._webAudio && PV._node && PV._node.bufferSource && (PV._node.bufferSource.loop = VV, VV && (PV._node.bufferSource.loopStart = PV._start || 0, PV._node.bufferSource.loopEnd = PV._stop, tV.playing(fV[IV]) && (tV.pause(fV[IV], !0), tV.play(fV[IV], !0)))));
+          return tV
         },
         rate: function() {
-          var FF, jF, pF, HF = this,
-            oF = arguments;
-          if (0 === oF.length) jF = HF._sounds[0]._id;
-          else if (1 === oF.length) {
-            HF._getSoundIds().indexOf(oF[0]) >= 0 ? jF = parseInt(oF[0], 10) : FF = parseFloat(oF[0])
-          } else 2 === oF.length && (FF = parseFloat(oF[0]), jF = parseInt(oF[1], 10));
-          if ("number" !== typeof FF) return (pF = HF._soundById(jF)) ? pF._rate : HF._rate;
-          if ("loaded" !== HF._state || HF._playLock) return HF._queue.push({
+          var VV, XV, PV, tV = this,
+            pV = arguments;
+          if (0 === pV.length) XV = tV._sounds[0]._id;
+          else if (1 === pV.length) {
+            tV._getSoundIds().indexOf(pV[0]) >= 0 ? XV = parseInt(pV[0], 10) : VV = parseFloat(pV[0])
+          } else 2 === pV.length && (VV = parseFloat(pV[0]), XV = parseInt(pV[1], 10));
+          if ("number" !== typeof VV) return (PV = tV._soundById(XV)) ? PV._rate : tV._rate;
+          if ("loaded" !== tV._state || tV._playLock) return tV._queue.push({
             event: "rate",
             action: function() {
-              HF.rate.apply(HF, oF)
+              tV.rate.apply(tV, pV)
             }
-          }), HF;
-          "undefined" === typeof jF && (HF._rate = FF), jF = HF._getSoundIds(jF);
-          for (var WF = 0; WF < jF.length; WF++)
-            if (pF = HF._soundById(jF[WF])) {
-              HF.playing(jF[WF]) && (pF._rateSeek = HF.seek(jF[WF]), pF._playStart = HF._webAudio ? vF.ctx.currentTime : pF._playStart), pF._rate = FF, HF._webAudio && pF._node && pF._node.bufferSource ? pF._node.bufferSource.playbackRate.setValueAtTime(FF, vF.ctx.currentTime) : pF._node && (pF._node.playbackRate = FF);
-              var tF = HF.seek(jF[WF]),
-                KF = 1e3 * ((HF._sprite[pF._sprite][0] + HF._sprite[pF._sprite][1]) / 1e3 - tF) / Math.abs(pF._rate);
-              !HF._endTimers[jF[WF]] && pF.Iq || (HF._clearTimer(jF[WF]), HF._endTimers[jF[WF]] = setTimeout(HF._ended.bind(HF, pF), KF)), HF._emit("rate", pF._id)
-            } return HF
+          }), tV;
+          "undefined" === typeof XV && (tV._rate = VV), XV = tV._getSoundIds(XV);
+          for (var IV = 0; IV < XV.length; IV++)
+            if (PV = tV._soundById(XV[IV])) {
+              tV.playing(XV[IV]) && (PV._rateSeek = tV.seek(XV[IV]), PV._playStart = tV._webAudio ? fV.ctx.currentTime : PV._playStart), PV._rate = VV, tV._webAudio && PV._node && PV._node.bufferSource ? PV._node.bufferSource.playbackRate.setValueAtTime(VV, fV.ctx.currentTime) : PV._node && (PV._node.playbackRate = VV);
+              var SV = tV.seek(XV[IV]),
+                gV = 1e3 * ((tV._sprite[PV._sprite][0] + tV._sprite[PV._sprite][1]) / 1e3 - SV) / Math.abs(PV._rate);
+              !tV._endTimers[XV[IV]] && PV.Kc || (tV._clearTimer(XV[IV]), tV._endTimers[XV[IV]] = setTimeout(tV._ended.bind(tV, PV), gV)), tV._emit("rate", PV._id)
+            } return tV
         },
         seek: function() {
-          var FF, jF, pF = this,
-            HF = arguments;
-          if (0 === HF.length) pF._sounds.length && (jF = pF._sounds[0]._id);
-          else if (1 === HF.length) {
-            pF._getSoundIds().indexOf(HF[0]) >= 0 ? jF = parseInt(HF[0], 10) : pF._sounds.length && (jF = pF._sounds[0]._id, FF = parseFloat(HF[0]))
-          } else 2 === HF.length && (FF = parseFloat(HF[0]), jF = parseInt(HF[1], 10));
-          if ("undefined" === typeof jF) return 0;
-          if ("number" === typeof FF && ("loaded" !== pF._state || pF._playLock)) return pF._queue.push({
+          var VV, XV, PV = this,
+            tV = arguments;
+          if (0 === tV.length) PV._sounds.length && (XV = PV._sounds[0]._id);
+          else if (1 === tV.length) {
+            PV._getSoundIds().indexOf(tV[0]) >= 0 ? XV = parseInt(tV[0], 10) : PV._sounds.length && (XV = PV._sounds[0]._id, VV = parseFloat(tV[0]))
+          } else 2 === tV.length && (VV = parseFloat(tV[0]), XV = parseInt(tV[1], 10));
+          if ("undefined" === typeof XV) return 0;
+          if ("number" === typeof VV && ("loaded" !== PV._state || PV._playLock)) return PV._queue.push({
             event: "seek",
             action: function() {
-              pF.seek.apply(pF, HF)
+              PV.seek.apply(PV, tV)
             }
-          }), pF;
-          var oF = pF._soundById(jF);
-          if (oF) {
-            if (!("number" === typeof FF && FF >= 0)) {
-              if (pF._webAudio) {
-                var WF = pF.playing(jF) ? vF.ctx.currentTime - oF._playStart : 0,
-                  tF = oF._rateSeek ? oF._rateSeek - oF._seek : 0;
-                return oF._seek + (tF + WF * Math.abs(oF._rate))
+          }), PV;
+          var pV = PV._soundById(XV);
+          if (pV) {
+            if (!("number" === typeof VV && VV >= 0)) {
+              if (PV._webAudio) {
+                var IV = PV.playing(XV) ? fV.ctx.currentTime - pV._playStart : 0,
+                  SV = pV._rateSeek ? pV._rateSeek - pV._seek : 0;
+                return pV._seek + (SV + IV * Math.abs(pV._rate))
               }
-              return oF._node.currentTime
+              return pV._node.currentTime
             }
-            var KF = pF.playing(jF);
-            KF && pF.pause(jF, !0), oF._seek = FF, oF._ended = !1, pF._clearTimer(jF), pF._webAudio || !oF._node || isNaN(oF._node.duration) || (oF._node.currentTime = FF);
-            var zF = function() {
-              KF && pF.play(jF, !0), pF._emit("seek", jF)
+            var gV = PV.playing(XV);
+            gV && PV.pause(XV, !0), pV._seek = VV, pV._ended = !1, PV._clearTimer(XV), PV._webAudio || !pV._node || isNaN(pV._node.duration) || (pV._node.currentTime = VV);
+            var jV = function() {
+              gV && PV.play(XV, !0), PV._emit("seek", XV)
             };
-            if (KF && !pF._webAudio) {
-              var CF = function() {
-                pF._playLock ? setTimeout(CF, 0) : zF()
+            if (gV && !PV._webAudio) {
+              var ZV = function() {
+                PV._playLock ? setTimeout(ZV, 0) : jV()
               };
-              setTimeout(CF, 0)
-            } else zF()
+              setTimeout(ZV, 0)
+            } else jV()
           }
-          return pF
+          return PV
         },
-        playing: function(FF) {
-          var jF = this;
-          if ("number" === typeof FF) {
-            var pF = jF._soundById(FF);
-            return !!pF && !pF.Iq
+        playing: function(VV) {
+          var XV = this;
+          if ("number" === typeof VV) {
+            var PV = XV._soundById(VV);
+            return !!PV && !PV.Kc
           }
-          for (var HF = 0; HF < jF._sounds.length; HF++)
-            if (!jF._sounds[HF].Iq) return !0;
+          for (var tV = 0; tV < XV._sounds.length; tV++)
+            if (!XV._sounds[tV].Kc) return !0;
           return !1
         },
-        duration: function(FF) {
-          var jF = this,
-            pF = jF._duration,
-            HF = jF._soundById(FF);
-          return HF && (pF = jF._sprite[HF._sprite][1] / 1e3), pF
+        duration: function(VV) {
+          var XV = this,
+            PV = XV._duration,
+            tV = XV._soundById(VV);
+          return tV && (PV = XV._sprite[tV._sprite][1] / 1e3), PV
         },
         state: function() {
           return this._state
         },
         unload: function() {
-          for (var FF = this, jF = FF._sounds, pF = 0; pF < jF.length; pF++) jF[pF].Iq || FF.stop(jF[pF]._id), FF._webAudio || (FF._clearSound(jF[pF]._node), jF[pF]._node.removeEventListener("error", jF[pF]._errorFn, !1), jF[pF]._node.removeEventListener(vF._canPlayEvent, jF[pF]._loadFn, !1), jF[pF]._node.removeEventListener("ended", jF[pF]._endFn, !1), vF._releaseHtml5Audio(jF[pF]._node)), delete jF[pF]._node, FF._clearTimer(jF[pF]._id);
-          var HF = vF._howls.indexOf(FF);
-          HF >= 0 && vF._howls.splice(HF, 1);
-          var oF = !0;
-          for (pF = 0; pF < vF._howls.length; pF++)
-            if (vF._howls[pF]._src === FF._src || FF._src.indexOf(vF._howls[pF]._src) >= 0) {
-              oF = !1;
+          for (var VV = this, XV = VV._sounds, PV = 0; PV < XV.length; PV++) XV[PV].Kc || VV.stop(XV[PV]._id), VV._webAudio || (VV._clearSound(XV[PV]._node), XV[PV]._node.removeEventListener("error", XV[PV]._errorFn, !1), XV[PV]._node.removeEventListener(fV._canPlayEvent, XV[PV]._loadFn, !1), XV[PV]._node.removeEventListener("ended", XV[PV]._endFn, !1), fV._releaseHtml5Audio(XV[PV]._node)), delete XV[PV]._node, VV._clearTimer(XV[PV]._id);
+          var tV = fV._howls.indexOf(VV);
+          tV >= 0 && fV._howls.splice(tV, 1);
+          var pV = !0;
+          for (PV = 0; PV < fV._howls.length; PV++)
+            if (fV._howls[PV]._src === VV._src || VV._src.indexOf(fV._howls[PV]._src) >= 0) {
+              pV = !1;
               break
-            } return KF && oF && delete KF[FF._src], vF.noAudio = !1, FF._state = "unloaded", FF._sounds = [], FF = null, null
+            } return gV && pV && delete gV[VV._src], fV.noAudio = !1, VV._state = "unloaded", VV._sounds = [], VV = null, null
         },
-        on: function(FF, jF, pF, HF) {
-          var oF = this["_on" + FF];
-          return "function" === typeof jF && oF.push(HF ? {
-            id: pF,
-            Cq: jF,
-            once: HF
+        on: function(VV, XV, PV, tV) {
+          var pV = this["_on" + VV];
+          return "function" === typeof XV && pV.push(tV ? {
+            id: PV,
+            Sc: XV,
+            once: tV
           } : {
-            id: pF,
-            Cq: jF
+            id: PV,
+            Sc: XV
           }), this
         },
-        off: function(FF, jF, pF) {
-          var HF = this,
-            oF = HF["_on" + FF],
-            vF = 0;
-          if ("number" === typeof jF && (pF = jF, jF = null), jF || pF)
-            for (vF = 0; vF < oF.length; vF++) {
-              var WF = pF === oF[vF].id;
-              if (jF === oF[vF].Cq && WF || !jF && WF) {
-                oF.splice(vF, 1);
+        off: function(VV, XV, PV) {
+          var tV = this,
+            pV = tV["_on" + VV],
+            fV = 0;
+          if ("number" === typeof XV && (PV = XV, XV = null), XV || PV)
+            for (fV = 0; fV < pV.length; fV++) {
+              var IV = PV === pV[fV].id;
+              if (XV === pV[fV].Sc && IV || !XV && IV) {
+                pV.splice(fV, 1);
                 break
               }
-            } else if (FF) HF["_on" + FF] = [];
+            } else if (VV) tV["_on" + VV] = [];
             else {
-              var tF = Object.keys(HF);
-              for (vF = 0; vF < tF.length; vF++) 0 === tF[vF].indexOf("_on") && Array.isArray(HF[tF[vF]]) && (HF[tF[vF]] = [])
-            } return HF
+              var SV = Object.keys(tV);
+              for (fV = 0; fV < SV.length; fV++) 0 === SV[fV].indexOf("_on") && Array.isArray(tV[SV[fV]]) && (tV[SV[fV]] = [])
+            } return tV
         },
-        once: function(FF, jF, pF) {
-          return this.on(FF, jF, pF, 1), this
+        once: function(VV, XV, PV) {
+          return this.on(VV, XV, PV, 1), this
         },
-        _emit: function(FF, jF, pF) {
-          for (var HF = this, oF = HF["_on" + FF], vF = oF.length - 1; vF >= 0; vF--) oF[vF].id && oF[vF].id !== jF && "load" !== FF || (setTimeout(function(FF) {
-            FF.call(this, jF, pF)
-          }.bind(HF, oF[vF].Cq), 0), oF[vF].once && HF.off(FF, oF[vF].Cq, oF[vF].id));
-          return HF._loadQueue(FF), HF
+        _emit: function(VV, XV, PV) {
+          for (var tV = this, pV = tV["_on" + VV], fV = pV.length - 1; fV >= 0; fV--) pV[fV].id && pV[fV].id !== XV && "load" !== VV || (setTimeout(function(VV) {
+            VV.call(this, XV, PV)
+          }.bind(tV, pV[fV].Sc), 0), pV[fV].once && tV.off(VV, pV[fV].Sc, pV[fV].id));
+          return tV._loadQueue(VV), tV
         },
-        _loadQueue: function(FF) {
-          var jF = this;
-          if (jF._queue.length > 0) {
-            var pF = jF._queue[0];
-            pF.event === FF && (jF._queue.shift(), jF._loadQueue()), FF || pF.action()
+        _loadQueue: function(VV) {
+          var XV = this;
+          if (XV._queue.length > 0) {
+            var PV = XV._queue[0];
+            PV.event === VV && (XV._queue.shift(), XV._loadQueue()), VV || PV.action()
           }
-          return jF
+          return XV
         },
-        _ended: function(FF) {
-          var jF = this,
-            pF = FF._sprite;
-          if (!jF._webAudio && FF._node && !FF._node.paused && !FF._node.ended && FF._node.currentTime < FF._stop) return setTimeout(jF._ended.bind(jF, FF), 100), jF;
-          var HF = !(!FF._loop && !jF._sprite[pF][2]);
-          if (jF._emit("end", FF._id), !jF._webAudio && HF && jF.stop(FF._id, !0).play(FF._id), jF._webAudio && HF) {
-            jF._emit("play", FF._id), FF._seek = FF._start || 0, FF._rateSeek = 0, FF._playStart = vF.ctx.currentTime;
-            var oF = 1e3 * (FF._stop - FF._start) / Math.abs(FF._rate);
-            jF._endTimers[FF._id] = setTimeout(jF._ended.bind(jF, FF), oF)
+        _ended: function(VV) {
+          var XV = this,
+            PV = VV._sprite;
+          if (!XV._webAudio && VV._node && !VV._node.paused && !VV._node.ended && VV._node.currentTime < VV._stop) return setTimeout(XV._ended.bind(XV, VV), 100), XV;
+          var tV = !(!VV._loop && !XV._sprite[PV][2]);
+          if (XV._emit("end", VV._id), !XV._webAudio && tV && XV.stop(VV._id, !0).play(VV._id), XV._webAudio && tV) {
+            XV._emit("play", VV._id), VV._seek = VV._start || 0, VV._rateSeek = 0, VV._playStart = fV.ctx.currentTime;
+            var pV = 1e3 * (VV._stop - VV._start) / Math.abs(VV._rate);
+            XV._endTimers[VV._id] = setTimeout(XV._ended.bind(XV, VV), pV)
           }
-          return jF._webAudio && !HF && (FF.Iq = !0, FF._ended = !0, FF._seek = FF._start || 0, FF._rateSeek = 0, jF._clearTimer(FF._id), jF._cleanBuffer(FF._node), vF._autoSuspend()), jF._webAudio || HF || jF.stop(FF._id, !0), jF
+          return XV._webAudio && !tV && (VV.Kc = !0, VV._ended = !0, VV._seek = VV._start || 0, VV._rateSeek = 0, XV._clearTimer(VV._id), XV._cleanBuffer(VV._node), fV._autoSuspend()), XV._webAudio || tV || XV.stop(VV._id, !0), XV
         },
-        _clearTimer: function(FF) {
-          var jF = this;
-          if (jF._endTimers[FF]) {
-            if ("function" !== typeof jF._endTimers[FF]) clearTimeout(jF._endTimers[FF]);
+        _clearTimer: function(VV) {
+          var XV = this;
+          if (XV._endTimers[VV]) {
+            if ("function" !== typeof XV._endTimers[VV]) clearTimeout(XV._endTimers[VV]);
             else {
-              var pF = jF._soundById(FF);
-              pF && pF._node && pF._node.removeEventListener("ended", jF._endTimers[FF], !1)
+              var PV = XV._soundById(VV);
+              PV && PV._node && PV._node.removeEventListener("ended", XV._endTimers[VV], !1)
             }
-            delete jF._endTimers[FF]
+            delete XV._endTimers[VV]
           }
-          return jF
+          return XV
         },
-        _soundById: function(FF) {
-          for (var jF = this, pF = 0; pF < jF._sounds.length; pF++)
-            if (FF === jF._sounds[pF]._id) return jF._sounds[pF];
+        _soundById: function(VV) {
+          for (var XV = this, PV = 0; PV < XV._sounds.length; PV++)
+            if (VV === XV._sounds[PV]._id) return XV._sounds[PV];
           return null
         },
         _inactiveSound: function() {
-          var FF = this;
-          FF._drain();
-          for (var jF = 0; jF < FF._sounds.length; jF++)
-            if (FF._sounds[jF]._ended) return FF._sounds[jF].reset();
-          return new tF(FF)
+          var VV = this;
+          VV._drain();
+          for (var XV = 0; XV < VV._sounds.length; XV++)
+            if (VV._sounds[XV]._ended) return VV._sounds[XV].reset();
+          return new SV(VV)
         },
         _drain: function() {
-          var FF = this,
-            jF = FF._pool,
-            pF = 0,
-            HF = 0;
-          if (!(FF._sounds.length < jF)) {
-            for (HF = 0; HF < FF._sounds.length; HF++) FF._sounds[HF]._ended && pF++;
-            for (HF = FF._sounds.length - 1; HF >= 0; HF--) {
-              if (pF <= jF) return;
-              FF._sounds[HF]._ended && (FF._webAudio && FF._sounds[HF]._node && FF._sounds[HF]._node.disconnect(0), FF._sounds.splice(HF, 1), pF--)
+          var VV = this,
+            XV = VV._pool,
+            PV = 0,
+            tV = 0;
+          if (!(VV._sounds.length < XV)) {
+            for (tV = 0; tV < VV._sounds.length; tV++) VV._sounds[tV]._ended && PV++;
+            for (tV = VV._sounds.length - 1; tV >= 0; tV--) {
+              if (PV <= XV) return;
+              VV._sounds[tV]._ended && (VV._webAudio && VV._sounds[tV]._node && VV._sounds[tV]._node.disconnect(0), VV._sounds.splice(tV, 1), PV--)
             }
           }
         },
-        _getSoundIds: function(FF) {
-          if ("undefined" === typeof FF) {
-            for (var jF = [], pF = 0; pF < this._sounds.length; pF++) jF.push(this._sounds[pF]._id);
-            return jF
+        _getSoundIds: function(VV) {
+          if ("undefined" === typeof VV) {
+            for (var XV = [], PV = 0; PV < this._sounds.length; PV++) XV.push(this._sounds[PV]._id);
+            return XV
           }
-          return [FF]
+          return [VV]
         },
-        _refreshBuffer: function(FF) {
-          return FF._node.bufferSource = vF.ctx.createBufferSource(), FF._node.bufferSource.buffer = KF[this._src], FF._panner ? FF._node.bufferSource.connect(FF._panner) : FF._node.bufferSource.connect(FF._node), FF._node.bufferSource.loop = FF._loop, FF._loop && (FF._node.bufferSource.loopStart = FF._start || 0, FF._node.bufferSource.loopEnd = FF._stop || 0), FF._node.bufferSource.playbackRate.setValueAtTime(FF._rate, vF.ctx.currentTime), this
+        _refreshBuffer: function(VV) {
+          return VV._node.bufferSource = fV.ctx.createBufferSource(), VV._node.bufferSource.buffer = gV[this._src], VV._panner ? VV._node.bufferSource.connect(VV._panner) : VV._node.bufferSource.connect(VV._node), VV._node.bufferSource.loop = VV._loop, VV._loop && (VV._node.bufferSource.loopStart = VV._start || 0, VV._node.bufferSource.loopEnd = VV._stop || 0), VV._node.bufferSource.playbackRate.setValueAtTime(VV._rate, fV.ctx.currentTime), this
         },
-        _cleanBuffer: function(FF) {
-          var jF = vF._navigator && vF._navigator.vendor.indexOf("Apple") >= 0;
-          if (vF._scratchBuffer && FF.bufferSource && (FF.bufferSource.onended = null, FF.bufferSource.disconnect(0), jF)) try {
-            FF.bufferSource.buffer = vF._scratchBuffer
-          } catch (pF) {}
-          return FF.bufferSource = null, this
+        _cleanBuffer: function(VV) {
+          var XV = fV._navigator && fV._navigator.vendor.indexOf("Apple") >= 0;
+          if (fV._scratchBuffer && VV.bufferSource && (VV.bufferSource.onended = null, VV.bufferSource.disconnect(0), XV)) try {
+            VV.bufferSource.buffer = fV._scratchBuffer
+          } catch (PV) {}
+          return VV.bufferSource = null, this
         },
-        _clearSound: function(FF) {
-          /MSIE |Trident\//.test(vF._navigator && vF._navigator.userAgent) || (FF.src = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA")
+        _clearSound: function(VV) {
+          /MSIE |Trident\//.test(fV._navigator && fV._navigator.userAgent) || (VV.src = "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA")
         }
       };
-      var tF = function(FF) {
-        this._parent = FF, this.init()
+      var SV = function(VV) {
+        this._parent = VV, this.init()
       };
-      tF.prototype = {
+      SV.prototype = {
         init: function() {
-          var FF = this,
-            jF = FF._parent;
-          return FF._muted = jF._muted, FF._loop = jF._loop, FF._volume = jF._volume, FF._rate = jF._rate, FF._seek = 0, FF.Iq = !0, FF._ended = !0, FF._sprite = "__default", FF._id = ++vF._counter, jF._sounds.push(FF), FF.create(), FF
+          var VV = this,
+            XV = VV._parent;
+          return VV._muted = XV._muted, VV._loop = XV._loop, VV._volume = XV._volume, VV._rate = XV._rate, VV._seek = 0, VV.Kc = !0, VV._ended = !0, VV._sprite = "__default", VV._id = ++fV._counter, XV._sounds.push(VV), VV.create(), VV
         },
         create: function() {
-          var FF = this,
-            jF = FF._parent,
-            pF = vF._muted || FF._muted || FF._parent._muted ? 0 : FF._volume;
-          return jF._webAudio ? (FF._node = "undefined" === typeof vF.ctx.createGain ? vF.ctx.createGainNode() : vF.ctx.createGain(), FF._node.gain.setValueAtTime(pF, vF.ctx.currentTime), FF._node.paused = !0, FF._node.connect(vF.masterGain)) : vF.noAudio || (FF._node = vF._obtainHtml5Audio(), FF._errorFn = FF._errorListener.bind(FF), FF._node.addEventListener("error", FF._errorFn, !1), FF._loadFn = FF._loadListener.bind(FF), FF._node.addEventListener(vF._canPlayEvent, FF._loadFn, !1), FF._endFn = FF._endListener.bind(FF), FF._node.addEventListener("ended", FF._endFn, !1), FF._node.src = jF._src, FF._node.preload = !0 === jF._preload ? "auto" : jF._preload, FF._node.volume = pF * vF.volume(), FF._node.load()), FF
+          var VV = this,
+            XV = VV._parent,
+            PV = fV._muted || VV._muted || VV._parent._muted ? 0 : VV._volume;
+          return XV._webAudio ? (VV._node = "undefined" === typeof fV.ctx.createGain ? fV.ctx.createGainNode() : fV.ctx.createGain(), VV._node.gain.setValueAtTime(PV, fV.ctx.currentTime), VV._node.paused = !0, VV._node.connect(fV.masterGain)) : fV.noAudio || (VV._node = fV._obtainHtml5Audio(), VV._errorFn = VV._errorListener.bind(VV), VV._node.addEventListener("error", VV._errorFn, !1), VV._loadFn = VV._loadListener.bind(VV), VV._node.addEventListener(fV._canPlayEvent, VV._loadFn, !1), VV._endFn = VV._endListener.bind(VV), VV._node.addEventListener("ended", VV._endFn, !1), VV._node.src = XV._src, VV._node.preload = !0 === XV._preload ? "auto" : XV._preload, VV._node.volume = PV * fV.volume(), VV._node.load()), VV
         },
         reset: function() {
-          var FF = this,
-            jF = FF._parent;
-          return FF._muted = jF._muted, FF._loop = jF._loop, FF._volume = jF._volume, FF._rate = jF._rate, FF._seek = 0, FF._rateSeek = 0, FF.Iq = !0, FF._ended = !0, FF._sprite = "__default", FF._id = ++vF._counter, FF
+          var VV = this,
+            XV = VV._parent;
+          return VV._muted = XV._muted, VV._loop = XV._loop, VV._volume = XV._volume, VV._rate = XV._rate, VV._seek = 0, VV._rateSeek = 0, VV.Kc = !0, VV._ended = !0, VV._sprite = "__default", VV._id = ++fV._counter, VV
         },
         _errorListener: function() {
-          var FF = this;
-          FF._parent._emit("loaderror", FF._id, FF._node.error ? FF._node.error.code : 0), FF._node.removeEventListener("error", FF._errorFn, !1)
+          var VV = this;
+          VV._parent._emit("loaderror", VV._id, VV._node.error ? VV._node.error.code : 0), VV._node.removeEventListener("error", VV._errorFn, !1)
         },
         _loadListener: function() {
-          var FF = this,
-            jF = FF._parent;
-          jF._duration = Math.ceil(10 * FF._node.duration) / 10, 0 === Object.keys(jF._sprite).length && (jF._sprite = {
-            __default: [0, 1e3 * jF._duration]
-          }), "loaded" !== jF._state && (jF._state = "loaded", jF._emit("load"), jF._loadQueue()), FF._node.removeEventListener(vF._canPlayEvent, FF._loadFn, !1)
+          var VV = this,
+            XV = VV._parent;
+          XV._duration = Math.ceil(10 * VV._node.duration) / 10, 0 === Object.keys(XV._sprite).length && (XV._sprite = {
+            __default: [0, 1e3 * XV._duration]
+          }), "loaded" !== XV._state && (XV._state = "loaded", XV._emit("load"), XV._loadQueue()), VV._node.removeEventListener(fV._canPlayEvent, VV._loadFn, !1)
         },
         _endListener: function() {
-          var FF = this,
-            jF = FF._parent;
-          jF._duration === 1 / 0 && (jF._duration = Math.ceil(10 * FF._node.duration) / 10, jF._sprite.__default[1] === 1 / 0 && (jF._sprite.__default[1] = 1e3 * jF._duration), jF._ended(FF)), FF._node.removeEventListener("ended", FF._endFn, !1)
+          var VV = this,
+            XV = VV._parent;
+          XV._duration === 1 / 0 && (XV._duration = Math.ceil(10 * VV._node.duration) / 10, XV._sprite.__default[1] === 1 / 0 && (XV._sprite.__default[1] = 1e3 * XV._duration), XV._ended(VV)), VV._node.removeEventListener("ended", VV._endFn, !1)
         }
       };
-      var KF = {},
-        zF = function(FF) {
-          var jF = FF._src;
-          if (KF[jF]) return FF._duration = KF[jF].duration, void gF(FF);
-          if (/^data:[^;]+;base64,/.test(jF)) {
-            for (var pF = atob(jF.split(",")[1]), HF = new Uint8Array(pF.length), oF = 0; oF < pF.length; ++oF) HF[oF] = pF.charCodeAt(oF);
-            qF(HF.buffer, FF)
+      var gV = {},
+        jV = function(VV) {
+          var XV = VV._src;
+          if (gV[XV]) return VV._duration = gV[XV].duration, void bV(VV);
+          if (/^data:[^;]+;base64,/.test(XV)) {
+            for (var PV = atob(XV.split(",")[1]), tV = new Uint8Array(PV.length), pV = 0; pV < PV.length; ++pV) tV[pV] = PV.charCodeAt(pV);
+            cV(tV.buffer, VV)
           } else {
-            var vF = new XMLHttpRequest;
-            vF.open(FF._xhr.method, jF, !0), vF.withCredentials = FF._xhr.withCredentials, vF.responseType = "arraybuffer", FF._xhr.headers && Object.keys(FF._xhr.headers).forEach((function(jF) {
-              vF.setRequestHeader(jF, FF._xhr.headers[jF])
-            })), vF.onload = function() {
-              var jF = (vF.status + "")[0];
-              "0" === jF || "2" === jF || "3" === jF ? qF(vF.response, FF) : FF._emit("loaderror", null, "Failed loading audio file with status: " + vF.status + ".")
-            }, vF.onerror = function() {
-              FF._webAudio && (FF._html5 = !0, FF._webAudio = !1, FF._sounds = [], delete KF[jF], FF.load())
-            }, CF(vF)
+            var fV = new XMLHttpRequest;
+            fV.open(VV._xhr.method, XV, !0), fV.withCredentials = VV._xhr.withCredentials, fV.responseType = "arraybuffer", VV._xhr.headers && Object.keys(VV._xhr.headers).forEach((function(XV) {
+              fV.setRequestHeader(XV, VV._xhr.headers[XV])
+            })), fV.onload = function() {
+              var XV = (fV.status + "")[0];
+              "0" === XV || "2" === XV || "3" === XV ? cV(fV.response, VV) : VV._emit("loaderror", null, "Failed loading audio file with status: " + fV.status + ".")
+            }, fV.onerror = function() {
+              VV._webAudio && (VV._html5 = !0, VV._webAudio = !1, VV._sounds = [], delete gV[XV], VV.load())
+            }, ZV(fV)
           }
         },
-        CF = function(FF) {
+        ZV = function(VV) {
           try {
-            FF.send()
-          } catch (jF) {
-            FF.onerror()
+            VV.send()
+          } catch (XV) {
+            VV.onerror()
           }
         },
-        qF = function(FF, jF) {
-          var pF = function() {
-              jF._emit("loaderror", null, "Decoding audio data failed.")
+        cV = function(VV, XV) {
+          var PV = function() {
+              XV._emit("loaderror", null, "Decoding audio data failed.")
             },
-            HF = function(FF) {
-              FF && jF._sounds.length > 0 ? (KF[jF._src] = FF, gF(jF, FF)) : pF()
+            tV = function(VV) {
+              VV && XV._sounds.length > 0 ? (gV[XV._src] = VV, bV(XV, VV)) : PV()
             };
-          "undefined" !== typeof Promise && 1 === vF.ctx.decodeAudioData.length ? vF.ctx.decodeAudioData(FF).then(HF).catch(pF) : vF.ctx.decodeAudioData(FF, HF, pF)
+          "undefined" !== typeof Promise && 1 === fV.ctx.decodeAudioData.length ? fV.ctx.decodeAudioData(VV).then(tV).catch(PV) : fV.ctx.decodeAudioData(VV, tV, PV)
         },
-        gF = function(FF, jF) {
-          jF && !FF._duration && (FF._duration = jF.duration), 0 === Object.keys(FF._sprite).length && (FF._sprite = {
-            __default: [0, 1e3 * FF._duration]
-          }), "loaded" !== FF._state && (FF._state = "loaded", FF._emit("load"), FF._loadQueue())
+        bV = function(VV, XV) {
+          XV && !VV._duration && (VV._duration = XV.duration), 0 === Object.keys(VV._sprite).length && (VV._sprite = {
+            __default: [0, 1e3 * VV._duration]
+          }), "loaded" !== VV._state && (VV._state = "loaded", VV._emit("load"), VV._loadQueue())
         },
-        iF = function() {
-          if (vF.usingWebAudio) {
+        kV = function() {
+          if (fV.usingWebAudio) {
             try {
-              "undefined" !== typeof AudioContext ? vF.ctx = new AudioContext : "undefined" !== typeof webkitAudioContext ? vF.ctx = new webkitAudioContext : vF.usingWebAudio = !1
-            } catch (oF) {
-              vF.usingWebAudio = !1
+              "undefined" !== typeof AudioContext ? fV.ctx = new AudioContext : "undefined" !== typeof webkitAudioContext ? fV.ctx = new webkitAudioContext : fV.usingWebAudio = !1
+            } catch (pV) {
+              fV.usingWebAudio = !1
             }
-            vF.ctx || (vF.usingWebAudio = !1);
-            var FF = /iP(hone|od|ad)/.test(vF._navigator && vF._navigator.platform),
-              jF = vF._navigator && vF._navigator.appVersion.match(/OS (\d+)_(\d+)_?(\d+)?/),
-              pF = jF ? parseInt(jF[1], 10) : null;
-            if (FF && pF && pF < 9) {
-              var HF = /safari/.test(vF._navigator && vF._navigator.userAgent.toLowerCase());
-              vF._navigator && !HF && (vF.usingWebAudio = !1)
+            fV.ctx || (fV.usingWebAudio = !1);
+            var VV = /iP(hone|od|ad)/.test(fV._navigator && fV._navigator.platform),
+              XV = fV._navigator && fV._navigator.appVersion.match(/OS (\d+)_(\d+)_?(\d+)?/),
+              PV = XV ? parseInt(XV[1], 10) : null;
+            if (VV && PV && PV < 9) {
+              var tV = /safari/.test(fV._navigator && fV._navigator.userAgent.toLowerCase());
+              fV._navigator && !tV && (fV.usingWebAudio = !1)
             }
-            vF.usingWebAudio && (vF.masterGain = "undefined" === typeof vF.ctx.createGain ? vF.ctx.createGainNode() : vF.ctx.createGain(), vF.masterGain.gain.setValueAtTime(vF._muted ? 0 : vF._volume, vF.ctx.currentTime), vF.masterGain.connect(vF.ctx.destination)), vF._setup()
+            fV.usingWebAudio && (fV.masterGain = "undefined" === typeof fV.ctx.createGain ? fV.ctx.createGainNode() : fV.ctx.createGain(), fV.masterGain.gain.setValueAtTime(fV._muted ? 0 : fV._volume, fV.ctx.currentTime), fV.masterGain.connect(fV.ctx.destination)), fV._setup()
           }
         };
-      void 0 === (HF = function() {
+      void 0 === (tV = function() {
         return {
-          Howler: vF,
-          Howl: WF
+          Howler: fV,
+          Howl: IV
         }
-      }.apply(jF, [])) || (FF.exports = HF), jF.Howler = vF, jF.Howl = WF, "undefined" !== typeof pF.g ? (pF.g.HowlerGlobal = oF, pF.g.Howler = vF, pF.g.Howl = WF, pF.g.Sound = tF) : "undefined" !== typeof window && (window.HowlerGlobal = oF, window.Howler = vF, window.Howl = WF, window.Sound = tF)
+      }.apply(XV, [])) || (VV.exports = tV), XV.Howler = fV, XV.Howl = IV, "undefined" !== typeof PV.g ? (PV.g.HowlerGlobal = pV, PV.g.Howler = fV, PV.g.Howl = IV, PV.g.Sound = SV) : "undefined" !== typeof window && (window.HowlerGlobal = pV, window.Howler = fV, window.Howl = IV, window.Sound = SV)
     }(),
     function() {
-      var FF;
-      HowlerGlobal.prototype._pos = [0, 0, 0], HowlerGlobal.prototype._orientation = [0, 0, -1, 0, 1, 0], HowlerGlobal.prototype.stereo = function(FF) {
-        var jF = this;
-        if (!jF.ctx || !jF.ctx.listener) return jF;
-        for (var pF = jF._howls.length - 1; pF >= 0; pF--) jF._howls[pF].stereo(FF);
-        return jF
-      }, HowlerGlobal.prototype.pos = function(FF, jF, pF) {
-        var HF = this;
-        return HF.ctx && HF.ctx.listener ? (jF = "number" !== typeof jF ? HF._pos[1] : jF, pF = "number" !== typeof pF ? HF._pos[2] : pF, "number" !== typeof FF ? HF._pos : (HF._pos = [FF, jF, pF], "undefined" !== typeof HF.ctx.listener.positionX ? (HF.ctx.listener.positionX.setTargetAtTime(HF._pos[0], Howler.ctx.currentTime, .1), HF.ctx.listener.positionY.setTargetAtTime(HF._pos[1], Howler.ctx.currentTime, .1), HF.ctx.listener.positionZ.setTargetAtTime(HF._pos[2], Howler.ctx.currentTime, .1)) : HF.ctx.listener.setPosition(HF._pos[0], HF._pos[1], HF._pos[2]), HF)) : HF
-      }, HowlerGlobal.prototype.orientation = function(FF, jF, pF, HF, oF, vF) {
-        var WF = this;
-        if (!WF.ctx || !WF.ctx.listener) return WF;
-        var tF = WF._orientation;
-        return jF = "number" !== typeof jF ? tF[1] : jF, pF = "number" !== typeof pF ? tF[2] : pF, HF = "number" !== typeof HF ? tF[3] : HF, oF = "number" !== typeof oF ? tF[4] : oF, vF = "number" !== typeof vF ? tF[5] : vF, "number" !== typeof FF ? tF : (WF._orientation = [FF, jF, pF, HF, oF, vF], "undefined" !== typeof WF.ctx.listener.forwardX ? (WF.ctx.listener.forwardX.setTargetAtTime(FF, Howler.ctx.currentTime, .1), WF.ctx.listener.forwardY.setTargetAtTime(jF, Howler.ctx.currentTime, .1), WF.ctx.listener.forwardZ.setTargetAtTime(pF, Howler.ctx.currentTime, .1), WF.ctx.listener.upX.setTargetAtTime(HF, Howler.ctx.currentTime, .1), WF.ctx.listener.upY.setTargetAtTime(oF, Howler.ctx.currentTime, .1), WF.ctx.listener.upZ.setTargetAtTime(vF, Howler.ctx.currentTime, .1)) : WF.ctx.listener.setOrientation(FF, jF, pF, HF, oF, vF), WF)
-      }, Howl.prototype.init = (FF = Howl.prototype.init, function(jF) {
-        var pF = this;
-        return pF._orientation = jF.orientation || [1, 0, 0], pF._stereo = jF.stereo || null, pF._pos = jF.pos || null, pF._pannerAttr = {
-          coneInnerAngle: "undefined" !== typeof jF.coneInnerAngle ? jF.coneInnerAngle : 360,
-          coneOuterAngle: "undefined" !== typeof jF.coneOuterAngle ? jF.coneOuterAngle : 360,
-          coneOuterGain: "undefined" !== typeof jF.coneOuterGain ? jF.coneOuterGain : 0,
-          distanceModel: "undefined" !== typeof jF.distanceModel ? jF.distanceModel : "inverse",
-          maxDistance: "undefined" !== typeof jF.maxDistance ? jF.maxDistance : 1e4,
-          panningModel: "undefined" !== typeof jF.panningModel ? jF.panningModel : "HRTF",
-          refDistance: "undefined" !== typeof jF.refDistance ? jF.refDistance : 1,
-          rolloffFactor: "undefined" !== typeof jF.rolloffFactor ? jF.rolloffFactor : 1
-        }, pF._onstereo = jF.onstereo ? [{
-          Cq: jF.onstereo
-        }] : [], pF._onpos = jF.onpos ? [{
-          Cq: jF.onpos
-        }] : [], pF._onorientation = jF.onorientation ? [{
-          Cq: jF.onorientation
-        }] : [], FF.call(this, jF)
-      }), Howl.prototype.stereo = function(FF, pF) {
-        var HF = this;
-        if (!HF._webAudio) return HF;
-        if ("loaded" !== HF._state) return HF._queue.push({
+      var VV;
+      HowlerGlobal.prototype._pos = [0, 0, 0], HowlerGlobal.prototype._orientation = [0, 0, -1, 0, 1, 0], HowlerGlobal.prototype.stereo = function(VV) {
+        var XV = this;
+        if (!XV.ctx || !XV.ctx.listener) return XV;
+        for (var PV = XV._howls.length - 1; PV >= 0; PV--) XV._howls[PV].stereo(VV);
+        return XV
+      }, HowlerGlobal.prototype.pos = function(VV, XV, PV) {
+        var tV = this;
+        return tV.ctx && tV.ctx.listener ? (XV = "number" !== typeof XV ? tV._pos[1] : XV, PV = "number" !== typeof PV ? tV._pos[2] : PV, "number" !== typeof VV ? tV._pos : (tV._pos = [VV, XV, PV], "undefined" !== typeof tV.ctx.listener.positionX ? (tV.ctx.listener.positionX.setTargetAtTime(tV._pos[0], Howler.ctx.currentTime, .1), tV.ctx.listener.positionY.setTargetAtTime(tV._pos[1], Howler.ctx.currentTime, .1), tV.ctx.listener.positionZ.setTargetAtTime(tV._pos[2], Howler.ctx.currentTime, .1)) : tV.ctx.listener.setPosition(tV._pos[0], tV._pos[1], tV._pos[2]), tV)) : tV
+      }, HowlerGlobal.prototype.orientation = function(VV, XV, PV, tV, pV, fV) {
+        var IV = this;
+        if (!IV.ctx || !IV.ctx.listener) return IV;
+        var SV = IV._orientation;
+        return XV = "number" !== typeof XV ? SV[1] : XV, PV = "number" !== typeof PV ? SV[2] : PV, tV = "number" !== typeof tV ? SV[3] : tV, pV = "number" !== typeof pV ? SV[4] : pV, fV = "number" !== typeof fV ? SV[5] : fV, "number" !== typeof VV ? SV : (IV._orientation = [VV, XV, PV, tV, pV, fV], "undefined" !== typeof IV.ctx.listener.forwardX ? (IV.ctx.listener.forwardX.setTargetAtTime(VV, Howler.ctx.currentTime, .1), IV.ctx.listener.forwardY.setTargetAtTime(XV, Howler.ctx.currentTime, .1), IV.ctx.listener.forwardZ.setTargetAtTime(PV, Howler.ctx.currentTime, .1), IV.ctx.listener.upX.setTargetAtTime(tV, Howler.ctx.currentTime, .1), IV.ctx.listener.upY.setTargetAtTime(pV, Howler.ctx.currentTime, .1), IV.ctx.listener.upZ.setTargetAtTime(fV, Howler.ctx.currentTime, .1)) : IV.ctx.listener.setOrientation(VV, XV, PV, tV, pV, fV), IV)
+      }, Howl.prototype.init = (VV = Howl.prototype.init, function(XV) {
+        var PV = this;
+        return PV._orientation = XV.orientation || [1, 0, 0], PV._stereo = XV.stereo || null, PV._pos = XV.pos || null, PV._pannerAttr = {
+          coneInnerAngle: "undefined" !== typeof XV.coneInnerAngle ? XV.coneInnerAngle : 360,
+          coneOuterAngle: "undefined" !== typeof XV.coneOuterAngle ? XV.coneOuterAngle : 360,
+          coneOuterGain: "undefined" !== typeof XV.coneOuterGain ? XV.coneOuterGain : 0,
+          distanceModel: "undefined" !== typeof XV.distanceModel ? XV.distanceModel : "inverse",
+          maxDistance: "undefined" !== typeof XV.maxDistance ? XV.maxDistance : 1e4,
+          panningModel: "undefined" !== typeof XV.panningModel ? XV.panningModel : "HRTF",
+          refDistance: "undefined" !== typeof XV.refDistance ? XV.refDistance : 1,
+          rolloffFactor: "undefined" !== typeof XV.rolloffFactor ? XV.rolloffFactor : 1
+        }, PV._onstereo = XV.onstereo ? [{
+          Sc: XV.onstereo
+        }] : [], PV._onpos = XV.onpos ? [{
+          Sc: XV.onpos
+        }] : [], PV._onorientation = XV.onorientation ? [{
+          Sc: XV.onorientation
+        }] : [], VV.call(this, XV)
+      }), Howl.prototype.stereo = function(VV, PV) {
+        var tV = this;
+        if (!tV._webAudio) return tV;
+        if ("loaded" !== tV._state) return tV._queue.push({
           event: "stereo",
           action: function() {
-            HF.stereo(FF, pF)
+            tV.stereo(VV, PV)
           }
-        }), HF;
-        var oF = "undefined" === typeof Howler.ctx.createStereoPanner ? "spatial" : "stereo";
-        if ("undefined" === typeof pF) {
-          if ("number" !== typeof FF) return HF._stereo;
-          HF._stereo = FF, HF._pos = [FF, 0, 0]
+        }), tV;
+        var pV = "undefined" === typeof Howler.ctx.createStereoPanner ? "spatial" : "stereo";
+        if ("undefined" === typeof PV) {
+          if ("number" !== typeof VV) return tV._stereo;
+          tV._stereo = VV, tV._pos = [VV, 0, 0]
         }
-        for (var vF = HF._getSoundIds(pF), WF = 0; WF < vF.length; WF++) {
-          var tF = HF._soundById(vF[WF]);
-          if (tF) {
-            if ("number" !== typeof FF) return tF._stereo;
-            tF._stereo = FF, tF._pos = [FF, 0, 0], tF._node && (tF._pannerAttr.panningModel = "equalpower", tF._panner && tF._panner.pan || jF(tF, oF), "spatial" === oF ? "undefined" !== typeof tF._panner.positionX ? (tF._panner.positionX.setValueAtTime(FF, Howler.ctx.currentTime), tF._panner.positionY.setValueAtTime(0, Howler.ctx.currentTime), tF._panner.positionZ.setValueAtTime(0, Howler.ctx.currentTime)) : tF._panner.setPosition(FF, 0, 0) : tF._panner.pan.setValueAtTime(FF, Howler.ctx.currentTime)), HF._emit("stereo", tF._id)
+        for (var fV = tV._getSoundIds(PV), IV = 0; IV < fV.length; IV++) {
+          var SV = tV._soundById(fV[IV]);
+          if (SV) {
+            if ("number" !== typeof VV) return SV._stereo;
+            SV._stereo = VV, SV._pos = [VV, 0, 0], SV._node && (SV._pannerAttr.panningModel = "equalpower", SV._panner && SV._panner.pan || XV(SV, pV), "spatial" === pV ? "undefined" !== typeof SV._panner.positionX ? (SV._panner.positionX.setValueAtTime(VV, Howler.ctx.currentTime), SV._panner.positionY.setValueAtTime(0, Howler.ctx.currentTime), SV._panner.positionZ.setValueAtTime(0, Howler.ctx.currentTime)) : SV._panner.setPosition(VV, 0, 0) : SV._panner.pan.setValueAtTime(VV, Howler.ctx.currentTime)), tV._emit("stereo", SV._id)
           }
         }
-        return HF
-      }, Howl.prototype.pos = function(FF, pF, HF, oF) {
-        var vF = this;
-        if (!vF._webAudio) return vF;
-        if ("loaded" !== vF._state) return vF._queue.push({
+        return tV
+      }, Howl.prototype.pos = function(VV, PV, tV, pV) {
+        var fV = this;
+        if (!fV._webAudio) return fV;
+        if ("loaded" !== fV._state) return fV._queue.push({
           event: "pos",
           action: function() {
-            vF.pos(FF, pF, HF, oF)
+            fV.pos(VV, PV, tV, pV)
           }
-        }), vF;
-        if (pF = "number" !== typeof pF ? 0 : pF, HF = "number" !== typeof HF ? -.5 : HF, "undefined" === typeof oF) {
-          if ("number" !== typeof FF) return vF._pos;
-          vF._pos = [FF, pF, HF]
+        }), fV;
+        if (PV = "number" !== typeof PV ? 0 : PV, tV = "number" !== typeof tV ? -.5 : tV, "undefined" === typeof pV) {
+          if ("number" !== typeof VV) return fV._pos;
+          fV._pos = [VV, PV, tV]
         }
-        for (var WF = vF._getSoundIds(oF), tF = 0; tF < WF.length; tF++) {
-          var KF = vF._soundById(WF[tF]);
-          if (KF) {
-            if ("number" !== typeof FF) return KF._pos;
-            KF._pos = [FF, pF, HF], KF._node && (KF._panner && !KF._panner.pan || jF(KF, "spatial"), "undefined" !== typeof KF._panner.positionX ? (KF._panner.positionX.setValueAtTime(FF, Howler.ctx.currentTime), KF._panner.positionY.setValueAtTime(pF, Howler.ctx.currentTime), KF._panner.positionZ.setValueAtTime(HF, Howler.ctx.currentTime)) : KF._panner.setPosition(FF, pF, HF)), vF._emit("pos", KF._id)
+        for (var IV = fV._getSoundIds(pV), SV = 0; SV < IV.length; SV++) {
+          var gV = fV._soundById(IV[SV]);
+          if (gV) {
+            if ("number" !== typeof VV) return gV._pos;
+            gV._pos = [VV, PV, tV], gV._node && (gV._panner && !gV._panner.pan || XV(gV, "spatial"), "undefined" !== typeof gV._panner.positionX ? (gV._panner.positionX.setValueAtTime(VV, Howler.ctx.currentTime), gV._panner.positionY.setValueAtTime(PV, Howler.ctx.currentTime), gV._panner.positionZ.setValueAtTime(tV, Howler.ctx.currentTime)) : gV._panner.setPosition(VV, PV, tV)), fV._emit("pos", gV._id)
           }
         }
-        return vF
-      }, Howl.prototype.orientation = function(FF, pF, HF, oF) {
-        var vF = this;
-        if (!vF._webAudio) return vF;
-        if ("loaded" !== vF._state) return vF._queue.push({
+        return fV
+      }, Howl.prototype.orientation = function(VV, PV, tV, pV) {
+        var fV = this;
+        if (!fV._webAudio) return fV;
+        if ("loaded" !== fV._state) return fV._queue.push({
           event: "orientation",
           action: function() {
-            vF.orientation(FF, pF, HF, oF)
+            fV.orientation(VV, PV, tV, pV)
           }
-        }), vF;
-        if (pF = "number" !== typeof pF ? vF._orientation[1] : pF, HF = "number" !== typeof HF ? vF._orientation[2] : HF, "undefined" === typeof oF) {
-          if ("number" !== typeof FF) return vF._orientation;
-          vF._orientation = [FF, pF, HF]
+        }), fV;
+        if (PV = "number" !== typeof PV ? fV._orientation[1] : PV, tV = "number" !== typeof tV ? fV._orientation[2] : tV, "undefined" === typeof pV) {
+          if ("number" !== typeof VV) return fV._orientation;
+          fV._orientation = [VV, PV, tV]
         }
-        for (var WF = vF._getSoundIds(oF), tF = 0; tF < WF.length; tF++) {
-          var KF = vF._soundById(WF[tF]);
-          if (KF) {
-            if ("number" !== typeof FF) return KF._orientation;
-            KF._orientation = [FF, pF, HF], KF._node && (KF._panner || (KF._pos || (KF._pos = vF._pos || [0, 0, -.5]), jF(KF, "spatial")), "undefined" !== typeof KF._panner.orientationX ? (KF._panner.orientationX.setValueAtTime(FF, Howler.ctx.currentTime), KF._panner.orientationY.setValueAtTime(pF, Howler.ctx.currentTime), KF._panner.orientationZ.setValueAtTime(HF, Howler.ctx.currentTime)) : KF._panner.setOrientation(FF, pF, HF)), vF._emit("orientation", KF._id)
+        for (var IV = fV._getSoundIds(pV), SV = 0; SV < IV.length; SV++) {
+          var gV = fV._soundById(IV[SV]);
+          if (gV) {
+            if ("number" !== typeof VV) return gV._orientation;
+            gV._orientation = [VV, PV, tV], gV._node && (gV._panner || (gV._pos || (gV._pos = fV._pos || [0, 0, -.5]), XV(gV, "spatial")), "undefined" !== typeof gV._panner.orientationX ? (gV._panner.orientationX.setValueAtTime(VV, Howler.ctx.currentTime), gV._panner.orientationY.setValueAtTime(PV, Howler.ctx.currentTime), gV._panner.orientationZ.setValueAtTime(tV, Howler.ctx.currentTime)) : gV._panner.setOrientation(VV, PV, tV)), fV._emit("orientation", gV._id)
           }
         }
-        return vF
+        return fV
       }, Howl.prototype.pannerAttr = function() {
-        var FF, pF, HF, oF = this,
-          vF = arguments;
-        if (!oF._webAudio) return oF;
-        if (0 === vF.length) return oF._pannerAttr;
-        if (1 === vF.length) {
-          if ("object" !== typeof vF[0]) return (HF = oF._soundById(parseInt(vF[0], 10))) ? HF._pannerAttr : oF._pannerAttr;
-          FF = vF[0], "undefined" === typeof pF && (FF.pannerAttr || (FF.pannerAttr = {
-            coneInnerAngle: FF.coneInnerAngle,
-            coneOuterAngle: FF.coneOuterAngle,
-            coneOuterGain: FF.coneOuterGain,
-            distanceModel: FF.distanceModel,
-            maxDistance: FF.maxDistance,
-            refDistance: FF.refDistance,
-            rolloffFactor: FF.rolloffFactor,
-            panningModel: FF.panningModel
-          }), oF._pannerAttr = {
-            coneInnerAngle: "undefined" !== typeof FF.pannerAttr.coneInnerAngle ? FF.pannerAttr.coneInnerAngle : oF._coneInnerAngle,
-            coneOuterAngle: "undefined" !== typeof FF.pannerAttr.coneOuterAngle ? FF.pannerAttr.coneOuterAngle : oF._coneOuterAngle,
-            coneOuterGain: "undefined" !== typeof FF.pannerAttr.coneOuterGain ? FF.pannerAttr.coneOuterGain : oF._coneOuterGain,
-            distanceModel: "undefined" !== typeof FF.pannerAttr.distanceModel ? FF.pannerAttr.distanceModel : oF._distanceModel,
-            maxDistance: "undefined" !== typeof FF.pannerAttr.maxDistance ? FF.pannerAttr.maxDistance : oF._maxDistance,
-            refDistance: "undefined" !== typeof FF.pannerAttr.refDistance ? FF.pannerAttr.refDistance : oF._refDistance,
-            rolloffFactor: "undefined" !== typeof FF.pannerAttr.rolloffFactor ? FF.pannerAttr.rolloffFactor : oF._rolloffFactor,
-            panningModel: "undefined" !== typeof FF.pannerAttr.panningModel ? FF.pannerAttr.panningModel : oF._panningModel
+        var VV, PV, tV, pV = this,
+          fV = arguments;
+        if (!pV._webAudio) return pV;
+        if (0 === fV.length) return pV._pannerAttr;
+        if (1 === fV.length) {
+          if ("object" !== typeof fV[0]) return (tV = pV._soundById(parseInt(fV[0], 10))) ? tV._pannerAttr : pV._pannerAttr;
+          VV = fV[0], "undefined" === typeof PV && (VV.pannerAttr || (VV.pannerAttr = {
+            coneInnerAngle: VV.coneInnerAngle,
+            coneOuterAngle: VV.coneOuterAngle,
+            coneOuterGain: VV.coneOuterGain,
+            distanceModel: VV.distanceModel,
+            maxDistance: VV.maxDistance,
+            refDistance: VV.refDistance,
+            rolloffFactor: VV.rolloffFactor,
+            panningModel: VV.panningModel
+          }), pV._pannerAttr = {
+            coneInnerAngle: "undefined" !== typeof VV.pannerAttr.coneInnerAngle ? VV.pannerAttr.coneInnerAngle : pV._coneInnerAngle,
+            coneOuterAngle: "undefined" !== typeof VV.pannerAttr.coneOuterAngle ? VV.pannerAttr.coneOuterAngle : pV._coneOuterAngle,
+            coneOuterGain: "undefined" !== typeof VV.pannerAttr.coneOuterGain ? VV.pannerAttr.coneOuterGain : pV._coneOuterGain,
+            distanceModel: "undefined" !== typeof VV.pannerAttr.distanceModel ? VV.pannerAttr.distanceModel : pV._distanceModel,
+            maxDistance: "undefined" !== typeof VV.pannerAttr.maxDistance ? VV.pannerAttr.maxDistance : pV._maxDistance,
+            refDistance: "undefined" !== typeof VV.pannerAttr.refDistance ? VV.pannerAttr.refDistance : pV._refDistance,
+            rolloffFactor: "undefined" !== typeof VV.pannerAttr.rolloffFactor ? VV.pannerAttr.rolloffFactor : pV._rolloffFactor,
+            panningModel: "undefined" !== typeof VV.pannerAttr.panningModel ? VV.pannerAttr.panningModel : pV._panningModel
           })
-        } else 2 === vF.length && (FF = vF[0], pF = parseInt(vF[1], 10));
-        for (var WF = oF._getSoundIds(pF), tF = 0; tF < WF.length; tF++)
-          if (HF = oF._soundById(WF[tF])) {
-            var KF = HF._pannerAttr;
-            KF = {
-              coneInnerAngle: "undefined" !== typeof FF.coneInnerAngle ? FF.coneInnerAngle : KF.coneInnerAngle,
-              coneOuterAngle: "undefined" !== typeof FF.coneOuterAngle ? FF.coneOuterAngle : KF.coneOuterAngle,
-              coneOuterGain: "undefined" !== typeof FF.coneOuterGain ? FF.coneOuterGain : KF.coneOuterGain,
-              distanceModel: "undefined" !== typeof FF.distanceModel ? FF.distanceModel : KF.distanceModel,
-              maxDistance: "undefined" !== typeof FF.maxDistance ? FF.maxDistance : KF.maxDistance,
-              refDistance: "undefined" !== typeof FF.refDistance ? FF.refDistance : KF.refDistance,
-              rolloffFactor: "undefined" !== typeof FF.rolloffFactor ? FF.rolloffFactor : KF.rolloffFactor,
-              panningModel: "undefined" !== typeof FF.panningModel ? FF.panningModel : KF.panningModel
+        } else 2 === fV.length && (VV = fV[0], PV = parseInt(fV[1], 10));
+        for (var IV = pV._getSoundIds(PV), SV = 0; SV < IV.length; SV++)
+          if (tV = pV._soundById(IV[SV])) {
+            var gV = tV._pannerAttr;
+            gV = {
+              coneInnerAngle: "undefined" !== typeof VV.coneInnerAngle ? VV.coneInnerAngle : gV.coneInnerAngle,
+              coneOuterAngle: "undefined" !== typeof VV.coneOuterAngle ? VV.coneOuterAngle : gV.coneOuterAngle,
+              coneOuterGain: "undefined" !== typeof VV.coneOuterGain ? VV.coneOuterGain : gV.coneOuterGain,
+              distanceModel: "undefined" !== typeof VV.distanceModel ? VV.distanceModel : gV.distanceModel,
+              maxDistance: "undefined" !== typeof VV.maxDistance ? VV.maxDistance : gV.maxDistance,
+              refDistance: "undefined" !== typeof VV.refDistance ? VV.refDistance : gV.refDistance,
+              rolloffFactor: "undefined" !== typeof VV.rolloffFactor ? VV.rolloffFactor : gV.rolloffFactor,
+              panningModel: "undefined" !== typeof VV.panningModel ? VV.panningModel : gV.panningModel
             };
-            var zF = HF._panner;
-            zF ? (zF.coneInnerAngle = KF.coneInnerAngle, zF.coneOuterAngle = KF.coneOuterAngle, zF.coneOuterGain = KF.coneOuterGain, zF.distanceModel = KF.distanceModel, zF.maxDistance = KF.maxDistance, zF.refDistance = KF.refDistance, zF.rolloffFactor = KF.rolloffFactor, zF.panningModel = KF.panningModel) : (HF._pos || (HF._pos = oF._pos || [0, 0, -.5]), jF(HF, "spatial"))
-          } return oF
-      }, Sound.prototype.init = function(FF) {
+            var jV = tV._panner;
+            jV ? (jV.coneInnerAngle = gV.coneInnerAngle, jV.coneOuterAngle = gV.coneOuterAngle, jV.coneOuterGain = gV.coneOuterGain, jV.distanceModel = gV.distanceModel, jV.maxDistance = gV.maxDistance, jV.refDistance = gV.refDistance, jV.rolloffFactor = gV.rolloffFactor, jV.panningModel = gV.panningModel) : (tV._pos || (tV._pos = pV._pos || [0, 0, -.5]), XV(tV, "spatial"))
+          } return pV
+      }, Sound.prototype.init = function(VV) {
         return function() {
-          var jF = this,
-            pF = jF._parent;
-          jF._orientation = pF._orientation, jF._stereo = pF._stereo, jF._pos = pF._pos, jF._pannerAttr = pF._pannerAttr, FF.call(this), jF._stereo ? pF.stereo(jF._stereo) : jF._pos && pF.pos(jF._pos[0], jF._pos[1], jF._pos[2], jF._id)
+          var XV = this,
+            PV = XV._parent;
+          XV._orientation = PV._orientation, XV._stereo = PV._stereo, XV._pos = PV._pos, XV._pannerAttr = PV._pannerAttr, VV.call(this), XV._stereo ? PV.stereo(XV._stereo) : XV._pos && PV.pos(XV._pos[0], XV._pos[1], XV._pos[2], XV._id)
         }
-      }(Sound.prototype.init), Sound.prototype.reset = function(FF) {
+      }(Sound.prototype.init), Sound.prototype.reset = function(VV) {
         return function() {
-          var jF = this,
-            pF = jF._parent;
-          return jF._orientation = pF._orientation, jF._stereo = pF._stereo, jF._pos = pF._pos, jF._pannerAttr = pF._pannerAttr, jF._stereo ? pF.stereo(jF._stereo) : jF._pos ? pF.pos(jF._pos[0], jF._pos[1], jF._pos[2], jF._id) : jF._panner && (jF._panner.disconnect(0), jF._panner = void 0, pF._refreshBuffer(jF)), FF.call(this)
+          var XV = this,
+            PV = XV._parent;
+          return XV._orientation = PV._orientation, XV._stereo = PV._stereo, XV._pos = PV._pos, XV._pannerAttr = PV._pannerAttr, XV._stereo ? PV.stereo(XV._stereo) : XV._pos ? PV.pos(XV._pos[0], XV._pos[1], XV._pos[2], XV._id) : XV._panner && (XV._panner.disconnect(0), XV._panner = void 0, PV._refreshBuffer(XV)), VV.call(this)
         }
       }(Sound.prototype.reset);
-      var jF = function(FF, jF) {
-        "spatial" === (jF = jF || "spatial") ? (FF._panner = Howler.ctx.createPanner(), FF._panner.coneInnerAngle = FF._pannerAttr.coneInnerAngle, FF._panner.coneOuterAngle = FF._pannerAttr.coneOuterAngle, FF._panner.coneOuterGain = FF._pannerAttr.coneOuterGain, FF._panner.distanceModel = FF._pannerAttr.distanceModel, FF._panner.maxDistance = FF._pannerAttr.maxDistance, FF._panner.refDistance = FF._pannerAttr.refDistance, FF._panner.rolloffFactor = FF._pannerAttr.rolloffFactor, FF._panner.panningModel = FF._pannerAttr.panningModel, "undefined" !== typeof FF._panner.positionX ? (FF._panner.positionX.setValueAtTime(FF._pos[0], Howler.ctx.currentTime), FF._panner.positionY.setValueAtTime(FF._pos[1], Howler.ctx.currentTime), FF._panner.positionZ.setValueAtTime(FF._pos[2], Howler.ctx.currentTime)) : FF._panner.setPosition(FF._pos[0], FF._pos[1], FF._pos[2]), "undefined" !== typeof FF._panner.orientationX ? (FF._panner.orientationX.setValueAtTime(FF._orientation[0], Howler.ctx.currentTime), FF._panner.orientationY.setValueAtTime(FF._orientation[1], Howler.ctx.currentTime), FF._panner.orientationZ.setValueAtTime(FF._orientation[2], Howler.ctx.currentTime)) : FF._panner.setOrientation(FF._orientation[0], FF._orientation[1], FF._orientation[2])) : (FF._panner = Howler.ctx.createStereoPanner(), FF._panner.pan.setValueAtTime(FF._stereo, Howler.ctx.currentTime)), FF._panner.connect(FF._node), FF.Iq || FF._parent.pause(FF._id, !0).play(FF._id, !0)
+      var XV = function(VV, XV) {
+        "spatial" === (XV = XV || "spatial") ? (VV._panner = Howler.ctx.createPanner(), VV._panner.coneInnerAngle = VV._pannerAttr.coneInnerAngle, VV._panner.coneOuterAngle = VV._pannerAttr.coneOuterAngle, VV._panner.coneOuterGain = VV._pannerAttr.coneOuterGain, VV._panner.distanceModel = VV._pannerAttr.distanceModel, VV._panner.maxDistance = VV._pannerAttr.maxDistance, VV._panner.refDistance = VV._pannerAttr.refDistance, VV._panner.rolloffFactor = VV._pannerAttr.rolloffFactor, VV._panner.panningModel = VV._pannerAttr.panningModel, "undefined" !== typeof VV._panner.positionX ? (VV._panner.positionX.setValueAtTime(VV._pos[0], Howler.ctx.currentTime), VV._panner.positionY.setValueAtTime(VV._pos[1], Howler.ctx.currentTime), VV._panner.positionZ.setValueAtTime(VV._pos[2], Howler.ctx.currentTime)) : VV._panner.setPosition(VV._pos[0], VV._pos[1], VV._pos[2]), "undefined" !== typeof VV._panner.orientationX ? (VV._panner.orientationX.setValueAtTime(VV._orientation[0], Howler.ctx.currentTime), VV._panner.orientationY.setValueAtTime(VV._orientation[1], Howler.ctx.currentTime), VV._panner.orientationZ.setValueAtTime(VV._orientation[2], Howler.ctx.currentTime)) : VV._panner.setOrientation(VV._orientation[0], VV._orientation[1], VV._orientation[2])) : (VV._panner = Howler.ctx.createStereoPanner(), VV._panner.pan.setValueAtTime(VV._stereo, Howler.ctx.currentTime)), VV._panner.connect(VV._node), VV.Kc || VV._parent.pause(VV._id, !0).play(VV._id, !0)
       }
     }()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

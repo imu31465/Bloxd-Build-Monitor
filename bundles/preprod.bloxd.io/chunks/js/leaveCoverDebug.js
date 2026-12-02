@@ -1,167 +1,167 @@
 export const id = 49;
 export const ids = [49];
 export const modules = {
-  5953: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      LEAVE_POINTER_MARGIN_PX: () => WF,
-      RECHECK_MS: () => vF,
-      iframeHost: () => CF,
-      isNear: () => sF,
-      leaveCoverLine: () => gF,
-      overlaps: () => lF,
-      resetLeaveCoverDebugForTest: () => JF,
-      startLeaveCoverDebug: () => DF,
-      startLeaveCoverProbe: () => RF,
-      whereIs: () => qF
+  6100: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      LEAVE_POINTER_MARGIN_PX: () => IV,
+      RECHECK_MS: () => fV,
+      iframeHost: () => ZV,
+      isNear: () => TV,
+      leaveCoverLine: () => bV,
+      overlaps: () => LV,
+      resetLeaveCoverDebugForTest: () => eV,
+      startLeaveCoverDebug: () => YV,
+      startLeaveCoverProbe: () => sV,
+      whereIs: () => cV
     });
-    var HF = pF(5956),
-      oF = pF(4155);
-    const vF = 2e3,
-      WF = 32,
-      tF = 80,
-      KF = ".EverythingMenuBannerDiv";
+    var tV = PV(6108),
+      pV = PV(4265);
+    const fV = 2e3,
+      IV = 32,
+      SV = 80,
+      gV = ".EverythingMenuBannerDiv";
 
-    function zF(FF) {
-      const jF = FF.trim().replace(/[\s=]+/g, ".").slice(0, tF);
-      return "" === jF ? "-" : jF
+    function jV(VV) {
+      const XV = VV.trim().replace(/[\s=]+/g, ".").slice(0, SV);
+      return "" === XV ? "-" : XV
     }
 
-    function CF(FF, jF) {
-      const pF = FF.getAttribute("src");
-      if (null === pF || "" === pF.trim()) return "none";
+    function ZV(VV, XV) {
+      const PV = VV.getAttribute("src");
+      if (null === PV || "" === PV.trim()) return "none";
       try {
-        const FF = new URL(pF, jF);
-        return "http:" === FF.protocol || "https:" === FF.protocol ? FF.hostname : FF.protocol.replace(":", "")
+        const VV = new URL(PV, XV);
+        return "http:" === VV.protocol || "https:" === VV.protocol ? VV.hostname : VV.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function qF(FF, jF) {
-      return null !== FF.closest(KF) ? "banner" : null !== jF && jF.contains(FF) ? "app" : "body"
+    function cV(VV, XV) {
+      return null !== VV.closest(gV) ? "banner" : null !== XV && XV.contains(VV) ? "app" : "body"
     }
 
-    function gF(FF, jF, pF, HF) {
-      var oF, vF, WF, tF;
-      if (null === FF || FF === jF || jF.contains(FF)) return null;
-      const KF = null === (oF = FF.ownerDocument.defaultView) || void 0 === oF ? void 0 : oF.getComputedStyle(FF),
-        gF = FF.getBoundingClientRect();
-      return `leave covered ${[["trigger",HF],["where",qF(FF,pF)],["tag",FF.tagName.toLowerCase()],["id",zF(FF.id)],["class",zF(null!==(vF=FF.getAttribute("class"))&&void 0!==vF?vF:"")],["z",zF(null!==(WF=null===KF||void 0===KF?void 0:KF.zIndex)&&void 0!==WF?WF:"")],["position",zF(null!==(tF=null===KF||void 0===KF?void 0:KF.position)&&void 0!==tF?tF:"")],["size",`${Math.round(gF.width)}x${Math.round(gF.height)}`],["iframe","IFRAME"===FF.tagName?zF(CF(FF,FF.ownerDocument.baseURI)):"-"]].map((FF=>{let[jF,pF]=FF;return`${jF}=${pF}`})).join(" ")}`
+    function bV(VV, XV, PV, tV) {
+      var pV, fV, IV, SV;
+      if (null === VV || VV === XV || XV.contains(VV)) return null;
+      const gV = null === (pV = VV.ownerDocument.defaultView) || void 0 === pV ? void 0 : pV.getComputedStyle(VV),
+        bV = VV.getBoundingClientRect();
+      return `leave covered ${[["trigger",tV],["where",cV(VV,PV)],["tag",VV.tagName.toLowerCase()],["id",jV(VV.id)],["class",jV(null!==(fV=VV.getAttribute("class"))&&void 0!==fV?fV:"")],["z",jV(null!==(IV=null===gV||void 0===gV?void 0:gV.zIndex)&&void 0!==IV?IV:"")],["position",jV(null!==(SV=null===gV||void 0===gV?void 0:gV.position)&&void 0!==SV?SV:"")],["size",`${Math.round(bV.width)}x${Math.round(bV.height)}`],["iframe","IFRAME"===VV.tagName?jV(ZV(VV,VV.ownerDocument.baseURI)):"-"]].map((VV=>{let[XV,PV]=VV;return`${XV}=${PV}`})).join(" ")}`
     }
 
-    function iF(FF) {
-      const jF = FF.getBoundingClientRect();
-      return 0 === jF.width || 0 === jF.height ? null : {
-        x: jF.left + jF.width / 2,
-        y: jF.top + jF.height / 2
+    function kV(VV) {
+      const XV = VV.getBoundingClientRect();
+      return 0 === XV.width || 0 === XV.height ? null : {
+        x: XV.left + XV.width / 2,
+        y: XV.top + XV.height / 2
       }
     }
 
-    function lF(FF, jF) {
-      const pF = FF.getBoundingClientRect(),
-        HF = jF.getBoundingClientRect();
-      return Math.max(pF.left, HF.left) < Math.min(pF.right, HF.right) && Math.max(pF.top, HF.top) < Math.min(pF.bottom, HF.bottom)
+    function LV(VV, XV) {
+      const PV = VV.getBoundingClientRect(),
+        tV = XV.getBoundingClientRect();
+      return Math.max(PV.left, tV.left) < Math.min(PV.right, tV.right) && Math.max(PV.top, tV.top) < Math.min(PV.bottom, tV.bottom)
     }
 
-    function sF(FF, jF, pF, HF) {
-      const oF = FF.getBoundingClientRect();
-      return jF >= oF.left - HF && jF <= oF.right + HF && pF >= oF.top - HF && pF <= oF.bottom + HF
+    function TV(VV, XV, PV, tV) {
+      const pV = VV.getBoundingClientRect();
+      return XV >= pV.left - tV && XV <= pV.right + tV && PV >= pV.top - tV && PV <= pV.bottom + tV
     }
 
-    function ZF(FF) {
-      (0, oF.m)("leavecover", FF)
+    function wV(VV) {
+      (0, pV.i)("leavecover", VV)
     }
-    const yF = new Set;
+    const nV = new Set;
 
-    function JF() {
-      yF.clear()
+    function eV() {
+      nV.clear()
     }
 
-    function RF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZF;
-      const pF = FF.ownerDocument,
-        HF = pF.defaultView;
-      if (null === HF) return () => {};
-      const oF = (FF, pF) => {
-          null === FF || yF.has(pF) || (yF.add(pF), jF(FF))
+    function sV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wV;
+      const PV = VV.ownerDocument,
+        tV = PV.defaultView;
+      if (null === tV) return () => {};
+      const pV = (VV, PV) => {
+          null === VV || nV.has(PV) || (nV.add(PV), XV(VV))
         },
-        tF = jF => {
-          const HF = FF.isConnected ? iF(FF) : null;
-          if (null === HF) return;
-          const vF = pF.elementFromPoint(HF.x, HF.y);
-          if (null !== vF) {
-            const HF = pF.getElementById("root");
-            oF(gF(vF, FF, HF, jF), qF(vF, HF))
+        SV = XV => {
+          const tV = VV.isConnected ? kV(VV) : null;
+          if (null === tV) return;
+          const fV = PV.elementFromPoint(tV.x, tV.y);
+          if (null !== fV) {
+            const tV = PV.getElementById("root");
+            pV(bV(fV, VV, tV, XV), cV(fV, tV))
           }
         };
-      let KF = null;
-      const zF = FF => {
-        KF = {
-          x: FF.clientX,
-          y: FF.clientY
+      let gV = null;
+      const jV = VV => {
+        gV = {
+          x: VV.clientX,
+          y: VV.clientY
         }
       };
-      let CF = null;
-      const JF = () => {
-          CF = setTimeout((() => {
-            CF = null;
-            const jF = pF.activeElement;
-            if ("IFRAME" !== (null === jF || void 0 === jF ? void 0 : jF.tagName) || !FF.isConnected) return;
-            const HF = iF(FF),
-              vF = null !== HF && sF(jF, HF.x, HF.y, 0),
-              tF = KF,
-              zF = null !== tF && sF(FF, tF.x, tF.y, WF);
-            if (lF(jF, FF) && (vF || zF)) {
-              const HF = pF.getElementById("root");
-              oF(gF(jF, FF, HF, "blurIframe"), qF(jF, HF))
+      let ZV = null;
+      const eV = () => {
+          ZV = setTimeout((() => {
+            ZV = null;
+            const XV = PV.activeElement;
+            if ("IFRAME" !== (null === XV || void 0 === XV ? void 0 : XV.tagName) || !VV.isConnected) return;
+            const tV = kV(VV),
+              fV = null !== tV && TV(XV, tV.x, tV.y, 0),
+              SV = gV,
+              jV = null !== SV && TV(VV, SV.x, SV.y, IV);
+            if (LV(XV, VV) && (fV || jV)) {
+              const tV = PV.getElementById("root");
+              pV(bV(XV, VV, tV, "blurIframe"), cV(XV, tV))
             }
           }), 0)
         },
-        RF = HF.requestAnimationFrame((() => {
-          tF("open")
+        sV = tV.requestAnimationFrame((() => {
+          SV("open")
         })),
-        DF = setTimeout((() => {
-          tF("recheck")
-        }), vF);
-      return HF.addEventListener("pointermove", zF, {
+        YV = setTimeout((() => {
+          SV("recheck")
+        }), fV);
+      return tV.addEventListener("pointermove", jV, {
         capture: !0,
         passive: !0
-      }), HF.addEventListener("pointerdown", zF, {
+      }), tV.addEventListener("pointerdown", jV, {
         capture: !0,
         passive: !0
-      }), HF.addEventListener("blur", JF), () => {
-        HF.cancelAnimationFrame(RF), clearTimeout(DF), null !== CF && clearTimeout(CF), HF.removeEventListener("pointermove", zF, {
+      }), tV.addEventListener("blur", eV), () => {
+        tV.cancelAnimationFrame(sV), clearTimeout(YV), null !== ZV && clearTimeout(ZV), tV.removeEventListener("pointermove", jV, {
           capture: !0
-        }), HF.removeEventListener("pointerdown", zF, {
+        }), tV.removeEventListener("pointerdown", jV, {
           capture: !0
-        }), HF.removeEventListener("blur", JF)
+        }), tV.removeEventListener("blur", eV)
       }
     }
 
-    function DF() {
-      (0, HF.h)(RF)
+    function YV() {
+      (0, tV.l)(sV)
     }
   },
-  5956: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      d: () => vF,
-      h: () => oF
+  6108: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      h: () => fV,
+      l: () => pV
     });
-    let HF = null;
+    let tV = null;
 
-    function oF(FF) {
-      HF = FF
+    function pV(VV) {
+      tV = VV
     }
 
-    function vF() {
-      return HF
+    function fV() {
+      return tV
     }
 
-    function WF(FF) {
-      return "bloxd" === FF.site && !FF.isMobileApp && !FF.isTouchScreen
+    function IV(VV) {
+      return "bloxd" === VV.site && !VV.isMobileApp && !VV.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

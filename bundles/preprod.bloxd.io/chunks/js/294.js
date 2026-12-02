@@ -1,1710 +1,2269 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  42125: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => hj
+  42666: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => BP
     });
-    const HF = 2.5,
-      oF = 1500,
-      vF = {
-        jingle: 3,
-        scatter: 2,
-        reindeer: 0,
-        mistletoe: 0
-      };
-    var WF = pF(51),
-      tF = pF(3581),
-      KF = pF(1233),
-      zF = pF.n(KF),
-      CF = pF(38984),
-      qF = pF(1314),
-      gF = pF(1659);
+    var tV = PV(219);
+    const pV = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var fV = PV(70),
+      IV = PV(3750),
+      SV = PV(1250),
+      gV = PV.n(SV),
+      jV = PV(24),
+      ZV = PV(1669),
+      cV = PV(42),
+      bV = PV(1338),
+      kV = PV(39400),
+      LV = PV(1728),
+      TV = PV(32);
+    var wV = PV(41474),
+      nV = PV(41471);
+    const eV = 2 * Math.PI * 17;
 
-    function iF(FF, jF) {
-      (0, WF.useLayoutEffect)((() => {
-        if (!jF) return;
-        const pF = document.documentElement.classList;
-        return pF.add(FF), () => {
-          pF.remove(FF)
-        }
-      }), [FF, jF])
+    function sV(VV, XV, PV) {
+      const {
+        santaMarketMinX: tV,
+        santaMarketMinZ: pV,
+        santaMarketSize: fV
+      } = VV;
+      return (0, nV.e)(XV, PV, {
+        mapMinX: tV,
+        mapMaxX: tV + fV,
+        mapMinZ: pV,
+        mapMaxZ: pV + fV
+      })
     }
-    var lF = pF(39019),
-      sF = pF(23);
-    const ZF = "fortsRoundChanged",
-      yF = "fortsSelfChanged",
-      JF = "fortsToastChanged",
-      RF = "fortsMarkersChanged",
-      DF = "fortsRoundEndChanged",
-      hF = "fortsFrozenByChanged",
-      bF = "fortsItemChanged",
-      OF = "fortsBoardChanged";
-    class YF {
+
+    function YV(VV, XV, PV) {
+      return function(VV, XV, PV, tV, pV) {
+        const fV = PV / 3,
+          IV = VV => Math.min(2, Math.max(0, Math.floor(VV / fV)));
+        return 3 * IV(pV - XV) + 2 - IV(tV - VV)
+      }(VV.santaMarketMinX, VV.santaMarketMinZ, VV.santaMarketSize, XV, PV)
+    }
+    const UV = "secretSantaDistrictEntered",
+      CV = "data-here";
+    class lV {
       constructor() {
-        this.round = {
-          wire: ["none"],
-          endsAt: 0
-        }, this.self = {
-          reloadEndsAt: 0,
-          reloadMs: 1,
-          frozenEndsAt: 0,
-          frozenMs: 1,
-          thawing: !1,
-          protectedEndsAt: 0,
-          frost: 0,
-          frostMax: 1
-        }, this.toasts = {
-          plate: null,
-          big: null,
-          intro: null
-        }, this.markers = [], this.markersAt = 0, this.roundEnd = {
-          wire: ["none"],
-          key: 0,
-          nextAt: 0
-        }, this.frozenBy = ["", 0, 0], this.item = {
-          item: "",
-          charges: 0,
-          endsAt: 0,
-          ms: 1
-        }, this.board = ["", []], this.toastKey = 0
+        this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
-      receiveRound(FF) {
-        let jF = "round" === FF[0] && "starting" !== FF[5] ? performance.now() + FF[4] : 0;
-        const pF = this.round.endsAt;
-        0 !== jF && 0 !== pF && Math.abs(jF - pF) < 1e3 && (jF = pF), this.round = {
-          wire: FF,
-          endsAt: jF
-        }, "round" === FF[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), sF.l.Hq(ZF, this.round, !0)
+      reset() {
+        this.here = -1, this.bannerAt = [], this.setBanner(null)
       }
-      receiveSelf(FF) {
-        let [jF, pF, HF, oF, vF, WF, tF] = FF;
-        const KF = performance.now(),
-          zF = this.self.frozenEndsAt > KF;
-        this.self = {
-          reloadEndsAt: KF + jF,
-          reloadMs: Math.max(1, pF),
-          frozenEndsAt: HF > 0 ? KF + HF : 0,
-          frozenMs: HF > 0 ? zF ? this.self.frozenMs : HF : 1,
-          thawing: oF,
-          protectedEndsAt: vF > 0 ? KF + vF : 0,
-          frost: WF,
-          frostMax: Math.max(1, tF)
-        }, sF.l.Hq(yF, this.self, !0)
+      unbind() {
+        this.drawnHere = -1, this.drawnCell = null
       }
-      receiveToast(FF) {
-        this.toasts = {
-          ...this.toasts,
-          [FF[0]]: {
-            wire: FF,
-            key: ++this.toastKey,
-            until: performance.now() + FF[4]
-          }
-        }, sF.l.Hq(JF, this.toasts, !0)
+      getBanner() {
+        return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      receiveMarkers(FF) {
-        this.markers = FF, this.markersAt = performance.now(), sF.l.Hq(RF, this.markers, !0)
-      }
-      receiveRoundEnd(FF) {
-        const jF = "roundEnd" === FF[0] ? performance.now() + FF[6] : 0;
-        this.roundEnd = {
-          wire: FF,
-          key: this.roundEnd.key + 1,
-          nextAt: jF
-        }, sF.l.Hq(DF, this.roundEnd, !0)
-      }
-      receiveItem(FF) {
-        let [jF, pF, HF, oF] = FF;
-        this.item = {
-          item: jF,
-          charges: pF,
-          endsAt: performance.now() + HF,
-          ms: Math.max(1, oF)
-        }, sF.l.Hq(bF, this.item, !0)
-      }
-      receiveBoard(FF) {
-        this.board = FF, sF.l.Hq(OF, this.board, !0)
-      }
-      receiveFrozenBy(FF) {
-        this.frozenBy = FF, sF.l.Hq(hF, this.frozenBy, !0)
-      }
-    }
-    var XF = pF(1429);
-
-    function QF(FF) {
-      let {
-        className: jF
-      } = FF;
-      return (0, XF.jsx)("svg", {
-        className: jF,
-        viewBox: "-12 -12 24 24",
-        "aria-hidden": !0,
-        children: (0, XF.jsx)("g", {
-          stroke: "currentColor",
-          strokeWidth: "2.2",
-          strokeLinecap: "round",
-          fill: "none",
-          children: [0, 60, 120].map((FF => (0, XF.jsxs)("g", {
-            transform: `rotate(${FF})`,
-            children: [(0, XF.jsx)("line", {
-              x1: "0",
-              y1: "-10",
-              x2: "0",
-              y2: "10"
-            }), (0, XF.jsx)("polyline", {
-              points: "-3,-8 0,-5 3,-8"
-            }), (0, XF.jsx)("polyline", {
-              points: "-3,8 0,5 3,8"
-            })]
-          }, FF)))
-        })
-      })
-    }
-
-    function mF(FF) {
-      let {
-        className: jF
-      } = FF;
-      return (0, XF.jsxs)("svg", {
-        className: jF,
-        viewBox: "0 0 24 28",
-        "aria-hidden": !0,
-        children: [(0, XF.jsx)("circle", {
-          cx: "12",
-          cy: "19",
-          r: "7.5",
-          fill: "currentColor"
-        }), (0, XF.jsx)("circle", {
-          cx: "12",
-          cy: "8.5",
-          r: "5",
-          fill: "currentColor"
-        }), (0, XF.jsx)("rect", {
-          x: "7",
-          y: "1",
-          width: "10",
-          height: "3",
-          fill: "#2b2f3a"
-        }), (0, XF.jsx)("circle", {
-          cx: "10.2",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, XF.jsx)("circle", {
-          cx: "13.8",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, XF.jsx)("path", {
-          d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
-          fill: "#f08a24"
-        }), (0, XF.jsx)("rect", {
-          x: "6.5",
-          y: "12.6",
-          width: "11",
-          height: "2.2",
-          fill: "#d7263d"
-        })]
-      })
-    }
-
-    function IF(FF) {
-      let {
-        className: jF
-      } = FF;
-      return (0, XF.jsxs)("svg", {
-        className: jF,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: [(0, XF.jsx)("rect", {
-          x: "3",
-          y: "9",
-          width: "18",
-          height: "13",
-          fill: "#d7263d"
-        }), (0, XF.jsx)("rect", {
-          x: "2",
-          y: "6",
-          width: "20",
-          height: "4.5",
-          fill: "#e63b50"
-        }), (0, XF.jsx)("rect", {
-          x: "10.5",
-          y: "6",
-          width: "3",
-          height: "16",
-          fill: "#ffd34d"
-        }), (0, XF.jsx)("path", {
-          d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
-          fill: "#ffd34d"
-        })]
-      })
-    }
-
-    function MF(FF) {
-      let {
-        className: jF
-      } = FF;
-      return (0, XF.jsx)("svg", {
-        className: jF,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: (0, XF.jsx)("path", {
-          d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
-          fill: "#ffd23f",
-          stroke: "#12202e",
-          strokeWidth: "1.4",
-          strokeLinejoin: "round"
-        })
-      })
-    }
-    const TF = {
-      gift: {
-        Icon: IF,
-        fill: "Gold"
-      },
-      crate: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "#c98a4b",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, XF.jsx)("path", {
-              d: "M3 4 L21 20 M21 4 L3 20",
-              stroke: "#8a5428",
-              strokeWidth: "2"
-            }), (0, XF.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "none",
-              stroke: "#8a5428",
-              strokeWidth: "2.6",
-              transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, XF.jsx)("rect", {
-              x: "10.5",
-              y: "4",
-              width: "3",
-              height: "16",
-              fill: "#c8102e"
-            })]
-          })
-        },
-        fill: "Gold"
-      },
-      jingle: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("path", {
-              d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
-              fill: "#ffcc4d",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, XF.jsx)("path", {
-              d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
-              stroke: "#fff3c4",
-              strokeWidth: "1.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, XF.jsx)("circle", {
-              cx: "12",
-              cy: "20",
-              r: "2",
-              fill: "#c8102e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, XF.jsx)("path", {
-              d: "M8.5 3.5 L12 1.5 L15.5 3.5",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      scatter: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#12202e",
-              strokeWidth: "5.6",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, XF.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#ffffff",
-              strokeWidth: "3.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, XF.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#c8102e",
-              strokeWidth: "3.4",
-              strokeDasharray: "2.2 2.2",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Candy"
-      },
-      reindeer: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsxs)("g", {
-              stroke: "#b9773e",
-              strokeWidth: "2.2",
-              strokeLinecap: "round",
-              fill: "none",
-              children: [(0, XF.jsx)("path", {
-                d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, XF.jsx)("path", {
-                d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
-              })]
-            }), (0, XF.jsx)("ellipse", {
-              cx: "12",
-              cy: "16",
-              rx: "4.2",
-              ry: "5",
-              fill: "#9b5f2e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, XF.jsx)("circle", {
-              cx: "12",
-              cy: "19.6",
-              r: "2.1",
-              fill: "#e0334d",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, XF.jsx)("circle", {
-              cx: "10.3",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            }), (0, XF.jsx)("circle", {
-              cx: "13.7",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            })]
-          })
-        },
-        fill: "Brown"
-      },
-      mistletoe: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("path", {
-              d: "M12 2 L12 8",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round"
-            }), (0, XF.jsx)("path", {
-              d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, XF.jsx)("path", {
-              d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
-              fill: "#2c8a4f",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, XF.jsx)("path", {
-              d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, XF.jsx)("circle", {
-              cx: "9.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, XF.jsx)("circle", {
-              cx: "14.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            })]
-          })
-        },
-        fill: "Pine"
-      },
-      warm: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("path", {
-              d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
-              fill: "#ff7a1a",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, XF.jsx)("path", {
-              d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
-              fill: "#ffd23f"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      snowflake: {
-        Icon: QF,
-        fill: "Ice"
-      },
-      snowman: {
-        Icon: mF,
-        fill: "Ice"
-      },
-      star: {
-        Icon: MF,
-        fill: "Pine"
-      },
-      wall: {
-        Icon: function(FF) {
-          let {
-            className: jF
-          } = FF;
-          return (0, XF.jsxs)("svg", {
-            className: jF,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, XF.jsx)("rect", {
-              x: "2",
-              y: "5",
-              width: "20",
-              height: "15",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, XF.jsx)("path", {
-              d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
-              stroke: "#8fb4d6",
-              strokeWidth: "1.4"
-            })]
-          })
-        },
-        fill: "Ice"
-      }
-    };
-
-    function LF(FF) {
-      let {
-        icon: jF,
-        className: pF
-      } = FF;
-      if (!jF || !(jF in TF)) return null;
-      const {
-        Icon: HF,
-        fill: oF
-      } = TF[jF];
-      return (0, XF.jsx)("div", {
-        className: `FortsBadge Fill-${oF}${pF?` ${pF}`:""}`,
-        children: (0, XF.jsx)(HF, {})
-      })
-    }
-    var xF = pF(36217);
-
-    function fF(FF) {
-      const [jF, pF] = (0, WF.useState)(null);
-      return (0, WF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const jF = [xF.f, xF.i].map((FF => document.querySelector(`.${FF}`))).filter((FF => null !== FF)),
-          HF = () => {
-            const HF = FF.getBoundingClientRect();
-            let oF = null;
-            for (const FF of jF) {
-              const jF = FF.getBoundingClientRect();
-              var vF;
-              if (jF.width > 0 && HF.left < jF.right + xF.d && HF.right > jF.left - xF.d) oF = Math.max(null !== (vF = oF) && void 0 !== vF ? vF : 0, Math.ceil(jF.bottom) + xF.d / 2)
+      update(VV, XV, PV, tV, pV) {
+        const fV = performance.now(),
+          IV = 100 / VV.santaMarketSize,
+          SV = 4 + .008 * Math.min(1e3, fV - this.lastAt),
+          gV = Math.hypot(XV - this.lastLeft, PV - this.lastTop) > SV * IV;
+        this.lastLeft = XV, this.lastTop = PV, this.lastAt = fV;
+        const jV = gV ? -1 : this.here,
+          ZV = function(VV, XV, PV, tV, pV) {
+            if (VV >= 0) {
+              const XV = 100 / 3,
+                fV = VV % 3 * XV,
+                IV = Math.floor(VV / 3) * XV;
+              if (PV >= fV - pV && PV <= fV + XV + pV && tV >= IV - pV && tV <= IV + XV + pV) return VV
             }
-            pF(oF)
-          };
-        HF();
-        const oF = new ResizeObserver(HF);
-        oF.observe(FF);
-        for (const FF of jF) oF.observe(FF);
-        return window.addEventListener("resize", HF), () => {
-          oF.disconnect(), window.removeEventListener("resize", HF)
+            return XV
+          }(jV, tV, XV, PV, 1.5 * IV);
+        if (ZV !== this.here) {
+          var cV, bV;
+          this.here = ZV;
+          const XV = VV.santaMarketDistricts[ZV];
+          jV >= 0 && fV - (null !== (cV = this.bannerAt[ZV]) && void 0 !== cV ? cV : -1 / 0) >= 8e3 ? (this.bannerAt[ZV] = fV, this.bannerSeq++, this.setBanner({
+            key: XV,
+            seq: this.bannerSeq,
+            at: fV
+          })) : (null === (bV = this.getBanner()) || void 0 === bV ? void 0 : bV.key) !== XV && this.setBanner(null)
         }
-      }), [FF]), jF
+        var kV, LV;
+        this.here !== this.drawnHere && (null === (kV = this.drawnCell) || void 0 === kV || kV.removeAttribute(CV), this.drawnCell = pV.querySelector(`[data-district="${this.here}"]`), null === (LV = this.drawnCell) || void 0 === LV || LV.setAttribute(CV, ""), this.drawnHere = this.here)
+      }
+      dispose() {
+        this.unbind(), this.reset()
+      }
+      setBanner(VV) {
+        null === VV && null === this.banner || (this.banner = VV, TV.j.mZ(UV, VV))
+      }
     }
-    const aF = {
-        victory: "snowballFortsHud:victory",
-        defeat: "snowballFortsHud:defeat",
-        draw: "snowballFortsHud:draw"
+    const EV = {
+        blend: "person-walking",
+        clues: "magnifying-glass",
+        bells: "bells",
+        tree: "tree-christmas",
+        coal: "coins",
+        caught: "eyes",
+        coaled: "user-secret"
       },
-      VF = {
-        freezer: {
-          title: "snowballFortsHud:topFreezer",
-          count: "snowballFortsHud:freezes"
-        },
-        thawer: {
-          title: "snowballFortsHud:bestFriend",
-          count: "snowballFortsHud:thaws"
-        }
-      };
-
-    function EF(FF) {
-      let {
-        toast: jF,
-        team: pF
-      } = FF;
-      const {
-        t: HF
-      } = (0, qF.C)(), oF = function(FF) {
-        const [, jF] = (0, WF.useState)(0);
-        return (0, WF.useEffect)((() => {
-          const pF = FF ? FF.until - performance.now() : 0;
-          if (pF <= 0) return;
-          const HF = window.setTimeout((() => {
-            jF((FF => FF + 1))
-          }), pF);
-          return () => {
-            window.clearTimeout(HF)
-          }
-        }), [FF]), null !== FF && FF.until > performance.now()
-      }(jF), [vF, tF] = (0, WF.useState)(null), KF = fF(vF), CF = Boolean(oF && jF);
-      return iF("FortsStateIntro", CF), CF && jF ? (0, XF.jsxs)("div", {
-        ref: tF,
-        className: zF()("FortsIntro", `Team-${pF}`),
-        style: null === KF ? void 0 : {
-          top: KF
-        },
-        children: [jF.wire[1] && (0, XF.jsx)("div", {
-          className: "FortsIntroMap",
-          children: jF.wire[1]
-        }), (0, XF.jsx)("div", {
-          className: "FortsIntroLead",
-          children: HF("snowballFortsHud:youreOn")
-        }), (0, XF.jsxs)("div", {
-          className: "FortsIntroTeam",
-          children: ["Ice" === pF ? (0, XF.jsx)(QF, {
-            className: "FortsIntroCrest"
-          }) : (0, XF.jsx)(mF, {
-            className: "FortsIntroCrest"
-          }), HF(wF[pF])]
-        }), (0, XF.jsx)("div", {
-          className: "FortsIntroGoal",
-          children: jF.wire[2]
-        }), (0, XF.jsxs)("div", {
-          className: "FortsIntroSteps",
-          children: [(0, XF.jsx)(dF, {
-            icon: "snowflake",
-            text: HF("snowballFortsHud:stepThrow")
-          }), (0, XF.jsx)(dF, {
-            icon: "wall",
-            text: HF("snowballFortsHud:stepBuild")
-          }), (0, XF.jsx)(dF, {
-            icon: "snowman",
-            text: HF("snowballFortsHud:stepThaw")
-          })]
-        })]
-      }, jF.key) : null
-    }
-
-    function dF(FF) {
-      let {
-        icon: jF,
-        text: pF
-      } = FF;
-      return (0, XF.jsxs)("div", {
-        className: "FortsStep",
-        children: [(0, XF.jsx)(LF, {
-          icon: jF,
-          className: "FortsStepBadge"
-        }), (0, XF.jsx)("span", {
-          children: pF
-        })]
-      })
-    }
-    const nF = (0, WF.memo)((function(FF) {
-      let {
-        store: jF
-      } = FF;
-      const {
-        t: pF
-      } = (0, qF.C)(), HF = (0, gF.j)(DF, jF.roundEnd), oF = Math.max(0, Math.ceil((0, lF.e)(HF.nextAt))), vF = "roundEnd" === HF.wire[0];
-      if (iF("FortsStateRoundOver", vF), !vF) return null;
-      const [, WF, tF, KF, CF, sF, , ZF] = HF.wire;
-      return (0, XF.jsxs)("div", {
-        className: zF()("FortsRoundEnd", `Result-${WF}`, tF && `Winner-${tF}`),
-        children: [(0, XF.jsx)("div", {
-          className: "FortsRibbonWrap",
-          children: (0, XF.jsx)("div", {
-            className: "FortsRibbon",
-            children: (0, XF.jsx)("span", {
-              children: pF(aF[WF])
-            })
-          })
-        }), tF && (0, XF.jsx)("div", {
-          className: "FortsRoundEndSub",
-          children: pF("snowballFortsHud:teamWins", {
-            team: pF(wF[tF])
-          })
-        }), (0, XF.jsxs)("div", {
-          className: "FortsRoundEndLine",
-          children: [(0, XF.jsx)(QF, {
-            className: "FortsRoundEndCrest Ice"
-          }), (0, XF.jsxs)("div", {
-            className: "FortsRoundEndTrack",
-            children: [(0, XF.jsx)("i", {
-              style: {
-                width: KF / CF * 100 + "%"
-              }
-            }), (0, XF.jsx)("b", {
-              style: {
-                left: KF / CF * 100 + "%"
-              }
-            })]
-          }), (0, XF.jsx)(mF, {
-            className: "FortsRoundEndCrest Snow"
-          })]
-        }), sF.length > 0 && (0, XF.jsx)("div", {
-          className: "FortsAwards",
-          children: sF.map((FF => {
-            let [jF, HF, oF, vF] = FF;
-            return (0, XF.jsxs)("div", {
-              className: zF()("FortsAward", `Team-${vF}`),
-              children: [(0, XF.jsx)("div", {
-                className: "FortsAwardTitle",
-                children: pF(VF[jF].title)
-              }), (0, XF.jsx)("div", {
-                className: zF()("FortsAwardName", {
-                  Long: HF.length > 14
-                }),
-                children: HF
-              }), (0, XF.jsx)("div", {
-                className: "FortsAwardValue",
-                children: pF(VF[jF].count, {
-                  count: oF
-                })
-              })]
-            }, jF)
-          }))
-        }), (0, XF.jsxs)("div", {
-          className: "FortsNextRound",
-          children: [pF("snowballFortsHud:nextRound", {
-            seconds: oF
-          }), ZF && (0, XF.jsx)("b", {
-            children: pF("snowballFortsHud:nextMap", {
-              map: ZF
-            })
-          })]
-        })]
-      }, HF.key)
-    }));
-
-    function BF(FF) {
-      let {
-        store: jF
-      } = FF;
-      const {
-        t: pF
-      } = (0, qF.C)(), [HF, oF] = (0, gF.j)(OF, jF.board);
-      return HF || 0 !== oF.length ? (0, XF.jsxs)("div", {
-        className: "FortsStarBoard",
-        children: [HF && (0, XF.jsxs)("div", {
-          className: "FortsStarBoardNext",
-          children: [pF("snowballFortsHud:nextMapLabel"), (0, XF.jsx)("b", {
-            children: HF
-          })]
-        }), oF.length > 0 && (0, XF.jsxs)("div", {
-          className: "FortsStarBoardTitle",
-          children: [(0, XF.jsx)(MF, {
-            className: "FortsStarBoardIcon"
-          }), pF("snowballFortsHud:starBoard")]
-        }), oF.map(((FF, jF) => {
-          let [pF, HF] = FF;
-          return (0, XF.jsxs)("div", {
-            className: "FortsStarBoardRow",
-            children: [(0, XF.jsx)("b", {
-              children: jF + 1
-            }), (0, XF.jsx)("span", {
-              children: pF
-            }), (0, XF.jsxs)("em", {
-              children: ["\u2b50 ", HF]
-            })]
-          }, pF)
-        })), oF.length > 0 && (0, XF.jsx)("div", {
-          className: "FortsStarBoardHint",
-          children: pF("snowballFortsHud:starBoardHint")
-        })]
-      }) : null
-    }
-    const AF = {
-        jingle: "snowballFortsHud:itemJingle",
-        reindeer: "snowballFortsHud:itemReindeer",
-        mistletoe: "snowballFortsHud:itemMistletoe",
-        scatter: "snowballFortsHud:itemScatter"
-      },
-      UF = {
-        jingle: "snowballFortsHud:itemJingleHint",
-        reindeer: "snowballFortsHud:itemReindeerHint",
-        mistletoe: "snowballFortsHud:itemMistletoeHint",
-        scatter: "snowballFortsHud:itemScatterHint"
-      };
-
-    function eF(FF) {
-      let {
-        store: jF
-      } = FF;
-      const {
-        t: pF
-      } = (0, qF.C)(), HF = (0, gF.j)(bF, jF.item), oF = (0, lF.e)(HF.endsAt);
-      if (!HF.item || oF <= 0) return null;
-      const WF = vF[HF.item];
-      return (0, XF.jsxs)("div", {
-        className: zF()("FortsItemChip", `Item-${HF.item}`),
-        children: [(0, XF.jsx)(LF, {
-          icon: HF.item,
-          className: "FortsItemBadge"
-        }), (0, XF.jsxs)("div", {
-          className: "FortsItemBody",
-          children: [(0, XF.jsxs)("div", {
-            className: "FortsItemName",
-            children: [pF(AF[HF.item]), WF > 0 && (0, XF.jsx)("span", {
-              className: "FortsItemPips",
-              children: Array.from({
-                length: WF
-              }, ((FF, jF) => (0, XF.jsx)("i", {
-                className: zF()({
-                  Spent: jF >= HF.charges
-                })
-              }, jF)))
-            })]
-          }), (0, XF.jsx)("div", {
-            className: "FortsItemHint",
-            children: pF(UF[HF.item])
-          }), (0, XF.jsx)("div", {
-            className: "FortsItemTimer",
-            children: (0, XF.jsx)("i", {
-              style: {
-                animationDuration: `${HF.ms}ms`,
-                animationDelay: `${Math.round(1e3*oF-HF.ms)}ms`
-              }
-            })
-          })]
-        })]
-      }, `${HF.item}${HF.endsAt}`)
-    }
-    const GF = (0, WF.forwardRef)((function(FF, jF) {
-        let {
-          item: pF
-        } = FF;
-        const {
-          t: HF
-        } = (0, qF.C)(), {
-          Icon: oF,
-          fill: vF
-        } = TF[pF && pF in TF ? pF : "crate"];
-        return (0, XF.jsxs)("div", {
-          ref: jF,
-          className: "FortsMarker Kind-crate",
-          children: [(0, XF.jsx)("div", {
-            className: `FortsCrateBadge Fill-${vF}`,
-            children: (0, XF.jsx)(oF, {
-              className: "FortsMarkerIcon"
-            })
-          }), (0, XF.jsx)("span", {
-            children: HF(pF && pF in AF ? AF[pF] : "snowballFortsHud:grab")
-          })]
-        })
-      })),
-      SF = 2 * Math.PI * 15,
-      wF = {
-        Ice: "snowballFortsHud:teamIce",
-        Snow: "snowballFortsHud:teamSnow"
-      };
-
-    function cF(FF) {
-      let {
-        store: jF,
-        reticle: pF,
-        markers: HF
-      } = FF;
-      const oF = (0, gF.j)(ZF, jF.round),
-        vF = (0, gF.j)(yF, jF.self),
-        WF = (0, gF.j)(JF, jF.toasts),
-        tF = (0, gF.j)(RF, jF.markers),
-        KF = (0, gF.j)(hF, jF.frozenBy),
-        zF = "roundEnd" === (0, gF.j)(DF, jF.roundEnd).wire[0],
-        qF = "round" === oF.wire[0] ? oF.wire[1] : null;
-      return (0, XF.jsxs)(XF.Fragment, {
-        children: [(0, XF.jsx)(Fj, {
-          wire: tF,
-          markers: HF
-        }), (0, XF.jsx)(NF, {
-          self: vF,
-          frozenByName: KF[0],
-          markers: HF
-        }), !zF && (0, XF.jsx)(uF, {
-          round: oF,
-          markers: HF
-        }), (0, XF.jsx)(kF, {
-          reticle: pF
-        }), (0, XF.jsx)(PF, {
-          self: vF
-        }), (0, XF.jsx)(pj, {
-          toast: WF.big,
-          className: "FortsBig"
-        }), qF && (0, XF.jsx)(EF, {
-          toast: WF.intro,
-          team: qF
-        }), (0, XF.jsx)(nF, {
-          store: jF
-        }), !qF && !zF && (0, XF.jsx)(BF, {
-          store: jF
-        }), (0, XF.jsxs)(CF.h, {
-          children: [(0, XF.jsx)(eF, {
-            store: jF
-          }), (0, XF.jsx)(pj, {
-            toast: WF.plate,
-            className: "FortsPlate"
-          })]
-        })]
-      })
-    }
-    const uF = (0, WF.memo)((function(FF) {
-      let {
-        round: jF,
-        markers: pF
-      } = FF;
-      const {
-        t: HF
-      } = (0, qF.C)(), [oF, vF] = (0, WF.useState)(null), tF = fF(oF), KF = "round" === jF.wire[0] ? jF.wire[5] : null;
-      if ((0, WF.useLayoutEffect)((() => {
-          if (!oF) return;
-          const FF = oF.querySelector(".FortsClock"),
-            jF = () => {
-              pF.setTopBarBottom((null !== FF && void 0 !== FF ? FF : oF).getBoundingClientRect().bottom), pF.refreshRootFont()
+      OV = ["blend", "clues", "bells", "tree", "coal"],
+      FV = "secretSantaGiftedTipNext";
+    const KV = "secretSantaTipChanged";
+    class rV {
+      constructor() {
+        this.shown = null, this.count = 0, this.lt = null, this.hideTimer = null
+      }
+      Oc(VV) {
+        this.clearTimers(), this.lt = setTimeout((() => {
+          var XV;
+          this.lt = null;
+          const {
+            tip: PV,
+            next: tV
+          } = function(VV, XV) {
+            if ("caught" === VV || "coaled" === VV) return {
+              tip: VV,
+              next: XV
             };
-          jF();
-          const HF = new ResizeObserver(jF);
-          return HF.observe(oF), FF && HF.observe(FF), () => {
-            HF.disconnect(), pF.setTopBarBottom(0)
-          }
-        }), [oF, tF, KF, pF]), "round" !== jF.wire[0]) return null;
-      const [, CF, gF, iF, , lF] = jF.wire, sF = gF / iF * 100;
-      return (0, XF.jsxs)("div", {
-        ref: vF,
-        className: zF()("FortsTopBar", `You-${CF}`, `Phase-${lF}`),
-        style: null === tF ? void 0 : {
-          top: tF
-        },
-        children: [(0, XF.jsxs)("div", {
-          className: "FortsCrest Ice",
-          children: [(0, XF.jsx)(QF, {
-            className: "FortsCrestIcon"
-          }), (0, XF.jsx)("span", {
-            children: HF("snowballFortsHud:ice")
-          }), "Ice" === CF && (0, XF.jsx)("em", {
-            children: HF("snowballFortsHud:you")
-          })]
-        }), (0, XF.jsxs)("div", {
-          className: "FortsTrack",
-          children: [(0, XF.jsx)("div", {
-            className: "FortsTrackIce",
-            style: {
-              width: `${sF}%`
+            const PV = XV % OV.length;
+            return {
+              tip: OV[PV],
+              next: PV + 1
             }
-          }), (0, XF.jsx)("div", {
-            className: "FortsTrackLine",
-            style: {
-              left: `${sF}%`
-            }
-          }, gF)]
-        }), (0, XF.jsxs)("div", {
-          className: "FortsCrest Snow",
-          children: [(0, XF.jsx)(mF, {
-            className: "FortsCrestIcon"
-          }), (0, XF.jsx)("span", {
-            children: HF("snowballFortsHud:snow")
-          }), "Snow" === CF && (0, XF.jsx)("em", {
-            children: HF("snowballFortsHud:you")
-          })]
-        }), (0, XF.jsx)(rF, {
-          round: jF
-        })]
-      })
-    }));
-
-    function rF(FF) {
-      let {
-        round: jF
-      } = FF;
-      const {
-        t: pF
-      } = (0, qF.C)(), HF = Math.max(0, Math.ceil((0, lF.e)(jF.endsAt)));
-      if ("round" !== jF.wire[0]) return null;
-      const oF = jF.wire[5],
-        vF = "starting" === oF ? Math.ceil(jF.wire[4] / 1e3) : HF;
-      return (0, XF.jsxs)("div", {
-        className: zF()("FortsClock", {
-          Urgent: "starting" !== oF && HF <= 10
-        }),
-        children: ["blizzard" === oF && (0, XF.jsx)("span", {
-          className: "FortsClockTag",
-          children: pF("snowballFortsHud:blizzard")
-        }), "suddenDeath" === oF && (0, XF.jsx)("span", {
-          className: "FortsClockTag",
-          children: pF("snowballFortsHud:suddenDeath")
-        }), (0, XF.jsxs)("span", {
-          className: "FortsClockTime",
-          children: [Math.floor(vF / 60), ":", String(vF % 60).padStart(2, "0")]
-        })]
-      })
+          }(VV, null !== (XV = cV.l.getItem(FV)) && void 0 !== XV ? XV : 0);
+          "gifted" === VV && cV.l.setItem(FV, tV), this.set({
+            tip: PV,
+            id: ++this.count
+          }), this.hideTimer = setTimeout((() => {
+            this.hideTimer = null, this.set(null)
+          }), 6e3)
+        }), 700)
+      }
+      clear() {
+        this.clearTimers(), this.set(null)
+      }
+      getShown() {
+        return this.shown
+      }
+      set(VV) {
+        VV !== this.shown && (this.shown = VV, TV.j.mZ(KV, VV))
+      }
+      clearTimers() {
+        this.lt && (clearTimeout(this.lt), this.lt = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+      }
     }
-    const kF = (0, WF.memo)((function(FF) {
-      let {
-        reticle: jF
-      } = FF;
-      return (0, XF.jsxs)("div", {
-        className: "FortsReticle",
-        ref: jF.bindElement,
-        children: [(0, XF.jsxs)("svg", {
-          viewBox: "-20 -20 40 40",
-          children: [(0, XF.jsx)("circle", {
-            className: "FortsReticleTrack",
-            r: 15
-          }), (0, XF.jsx)("circle", {
-            className: "FortsReticleFill",
-            r: 15,
-            style: {
-              strokeDasharray: SF
-            }
-          }), (0, XF.jsx)("circle", {
-            className: "FortsReticleDot",
-            r: "2.6"
-          }), (0, XF.jsx)("path", {
-            className: "FortsReticleTicks",
-            d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
-          })]
-        }), (0, XF.jsx)(QF, {
-          className: "FortsReticleHit"
-        }), (0, XF.jsx)("div", {
-          className: "FortsReticleFrost",
-          ref: jF.bindFrost
-        })]
-      })
-    }));
-
-    function PF(FF) {
-      let {
-        self: jF
-      } = FF;
-      const {
-        frost: pF,
-        frostMax: HF,
-        frozenEndsAt: oF
-      } = jF;
-      return pF <= 0 || 0 !== oF ? null : (0, XF.jsxs)(XF.Fragment, {
-        children: [(0, XF.jsx)("div", {
-          className: "FortsChill",
-          style: {
-            opacity: pF / HF
-          }
-        }), (0, XF.jsx)("div", {
-          className: zF()("FortsFrostBar", {
-            Danger: pF >= HF - 1
-          }),
-          children: Array.from({
-            length: HF
-          }, ((FF, jF) => (0, XF.jsx)("span", {
-            className: zF()({
-              Filled: jF < pF
-            })
-          }, jF)))
-        })]
-      })
-    }
-
-    function NF(FF) {
-      let {
-        self: jF,
-        frozenByName: pF,
-        markers: HF
-      } = FF;
-      const {
-        t: oF
-      } = (0, qF.C)(), vF = (0, lF.e)(jF.frozenEndsAt), WF = 0 !== jF.frozenEndsAt && vF > 0, tF = (0, lF.e)(jF.protectedEndsAt) > 0 && 0 !== jF.protectedEndsAt;
-      return iF("FortsStateFrozen", WF), WF ? (0, XF.jsxs)("div", {
-        className: zF()("FortsFrozen", {
-          Thawing: jF.thawing
-        }),
-        children: [(0, XF.jsx)("div", {
-          className: "FortsFrost"
-        }), (0, XF.jsxs)("div", {
-          className: "FortsFrozenCard",
-          children: [(0, XF.jsxs)("div", {
-            className: "FortsFrozenTitle",
-            children: [(0, XF.jsx)(QF, {
-              className: "FortsFrozenIcon"
-            }), oF("snowballFortsHud:frozen")]
-          }), pF && (0, XF.jsxs)("div", {
-            className: "FortsFrozenBy",
-            children: [(0, XF.jsx)("span", {
-              className: "FortsFrozenArrow",
-              ref: HF.bindArrow,
-              children: "\u25b2"
-            }), oF("snowballFortsHud:frozenBy", {
-              name: pF
-            })]
-          }), (0, XF.jsxs)("div", {
-            className: "FortsFrozenMeterRow",
-            children: [(0, XF.jsx)("div", {
-              className: "FortsFrozenMeter",
-              children: (0, XF.jsx)("i", {
-                style: {
-                  animationDuration: `${jF.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*vF-jF.frozenMs)}ms`
-                }
-              }, jF.frozenEndsAt)
-            }), (0, XF.jsx)("b", {
-              className: "FortsFrozenSeconds",
-              children: Math.ceil(vF)
-            })]
-          }), (0, XF.jsx)("div", {
-            className: "FortsFrozenHint",
-            children: jF.thawing ? oF("snowballFortsHud:thawing") : oF("snowballFortsHud:friendCanThawFaster")
-          })]
-        })]
-      }) : tF ? (0, XF.jsx)("div", {
-        className: "FortsSafe",
-        children: oF("snowballFortsHud:safe")
-      }) : null
-    }
-    const Fj = (0, WF.memo)((function(FF) {
-        let {
-          wire: jF,
-          markers: pF
-        } = FF;
-        const {
-          t: HF
-        } = (0, qF.C)();
-        return (0, XF.jsxs)("div", {
-          ref: pF.bindRoot,
-          className: "FortsMarkers",
-          children: [(0, XF.jsxs)("div", {
-            ref: pF.bindThawBar,
-            className: "FortsThawBar",
-            children: [(0, XF.jsx)("span", {
-              children: HF("snowballFortsHud:thawingFriend")
-            }), (0, XF.jsx)("div", {
-              className: "FortsThawBarTrack",
-              children: (0, XF.jsx)("div", {
-                className: "FortsThawBarFill"
-              })
-            }), (0, XF.jsx)("b", {
-              className: "FortsThawBarSeconds"
-            })]
-          }), (0, XF.jsx)("svg", {
-            className: "FortsThawRings",
-            viewBox: "0 0 100 100",
-            preserveAspectRatio: "none",
-            children: jF.map(((FF, jF) => {
-              let [HF] = FF;
-              return "frozenFriend" === HF ? (0, XF.jsxs)("g", {
-                ref: pF.bindRing(jF),
-                children: [(0, XF.jsx)("path", {
-                  className: "FortsRingShade",
-                  vectorEffect: "non-scaling-stroke"
-                }), (0, XF.jsx)("path", {
-                  className: "FortsRingLine",
-                  vectorEffect: "non-scaling-stroke"
-                })]
-              }, `${HF}${jF}`) : null
-            }))
-          }), jF.map(((FF, jF) => {
-            let [oF, , , , vF, , WF] = FF;
-            return "streak" === oF ? (0, XF.jsxs)("div", {
-              ref: pF.bindMarker(jF),
-              className: "FortsMarker Kind-streak",
-              children: [(0, XF.jsx)(MF, {
-                className: "FortsMarkerIcon"
-              }), (0, XF.jsx)("span", {
-                children: HF("snowballFortsHud:streak", {
-                  count: vF
-                })
-              })]
-            }, `${oF}${jF}`) : "crate" === oF ? (0, XF.jsx)(GF, {
-              ref: pF.bindMarker(jF),
-              item: null !== WF && void 0 !== WF ? WF : ""
-            }, `${oF}${jF}`) : "present" === oF ? (0, XF.jsxs)("div", {
-              ref: pF.bindMarker(jF),
-              className: "FortsMarker Kind-present",
-              children: [(0, XF.jsx)(IF, {
-                className: "FortsMarkerIcon"
-              }), (0, XF.jsx)("span", {
-                children: HF("snowballFortsHud:grab")
-              })]
-            }, `${oF}${jF}`) : (0, XF.jsxs)("div", {
-              ref: pF.bindMarker(jF),
-              className: "FortsMarker Kind-frozenFriend",
-              children: [(0, XF.jsxs)("div", {
-                className: "FortsThawIcon",
-                children: [(0, XF.jsx)(QF, {
-                  className: "FortsMarkerIcon"
-                }), (0, XF.jsx)("svg", {
-                  className: "FortsThawMeter",
-                  viewBox: "0 0 40 40",
-                  children: (0, XF.jsx)("circle", {
-                    className: "FortsThawMeterFill",
-                    cx: "20",
-                    cy: "20",
-                    r: "18",
-                    pathLength: 100
-                  })
-                })]
-              }), (0, XF.jsx)("span", {
-                className: "FortsThawOut",
-                children: HF("snowballFortsHud:thaw")
-              }), (0, XF.jsx)("span", {
-                className: "FortsThawBlocked",
-                children: HF("snowballFortsHud:thawBlocked")
-              }), (0, XF.jsxs)("span", {
-                className: "FortsThawIn",
-                children: [HF("snowballFortsHud:thawStay"), " ", (0, XF.jsx)("b", {
-                  className: "FortsThawSeconds"
-                })]
-              })]
-            }, `${oF}${jF}`)
-          }))]
-        })
-      })),
-      jj = 180;
-
-    function pj(FF) {
-      let {
-        toast: jF,
-        className: pF
-      } = FF;
-      const HF = function(FF) {
-        const [, jF] = (0, WF.useState)(0);
-        (0, WF.useEffect)((() => {
-          if (!FF) return;
-          const pF = [FF.until, FF.until + jj].map((FF => window.setTimeout((() => {
-            jF((FF => FF + 1))
-          }), Math.max(0, FF - performance.now()))));
-          return () => {
-            for (const FF of pF) window.clearTimeout(FF)
-          }
-        }), [FF]);
-        const pF = performance.now();
-        if (!FF || pF >= FF.until + jj) return "hidden";
-        return pF >= FF.until ? "leaving" : "shown"
-      }(jF);
-      if ("hidden" === HF || !jF) return null;
-      const [, oF, vF, tF, , KF] = jF.wire, CF = (0, XF.jsxs)("div", {
-        className: zF()(pF, `Tone-${tF}`, {
-          Leaving: "leaving" === HF,
-          HasIcon: !!KF
-        }),
-        children: [(0, XF.jsx)(LF, {
-          icon: KF,
-          className: `${pF}Badge`
-        }), (0, XF.jsxs)("div", {
-          className: `${pF}Text`,
-          children: [(0, XF.jsx)("div", {
-            className: `${pF}Title`,
-            children: oF
-          }), vF && (0, XF.jsx)("div", {
-            className: `${pF}Detail`,
-            children: vF
-          })]
-        })]
-      }, jF.key);
-      return "FortsPlate" === pF ? (0, XF.jsx)("div", {
-        className: zF()("FortsPlateWrap", {
-          Leaving: "leaving" === HF
-        }),
-        children: CF
-      }, jF.key) : CF
-    }
-    var Hj = pF(40825),
-      oj = pF(40889);
-    const vj = {
-      frozenFriend: 0,
-      crate: 1,
-      present: 2,
-      streak: 3
-    };
-    class Wj {
-      constructor(FF, jF, pF) {
-        this.api = FF, this.localPlayerId = jF, this.store = pF, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
-          width: window.innerWidth,
-          height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = tj(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = FF => {
-          this.bar = FF ? {
-            root: FF,
-            fill: FF.querySelector(".FortsThawBarFill"),
-            seconds: FF.querySelector(".FortsThawBarSeconds")
-          } : null, this.barShownPct = -1
-        }, this.bindRoot = FF => {
-          this.root = FF, this.shownSelfFrozen = !1
-        }, this.bindArrow = FF => {
-          this.arrow = FF, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.RJ = () => {
-          this.viewport = {
-            width: window.innerWidth,
-            height: window.innerHeight
-          }, this.rootFontPx = tj()
-        }, window.addEventListener("resize", this.RJ)
+    class WV {
+      constructor(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = VV, this.minSpanMs = XV, this.element = null, this.animation = null
       }
-      bindMarker(FF) {
-        let jF = this.refs.get(FF);
-        return jF || (jF = jF => {
-          this.shownFlags.delete(FF), this.shownEdgeDeg.delete(FF), jF ? this.markers.set(FF, {
-            marker: jF,
-            meter: jF.querySelector(".FortsThawMeterFill"),
-            seconds: jF.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(FF)
-        }, this.refs.set(FF, jF)), jF
+      bind(VV, XV, PV) {
+        this.element = VV, this.run(XV, PV)
       }
-      bindRing(FF) {
-        let jF = this.ringRefs.get(FF);
-        return jF || (jF = jF => {
-          jF ? this.rings.set(FF, {
-            group: jF,
-            paths: [...jF.querySelectorAll("path")]
-          }) : this.rings.delete(FF)
-        }, this.ringRefs.set(FF, jF)), jF
-      }
-      setTopBarBottom(FF) {
-        this.topBarBottom = FF
-      }
-      refreshRootFont() {
-        this.rootFontPx = tj()
-      }
-      frame(FF) {
-        const jF = (50 - FF.screenBandPct.y) / 100 * this.viewport.height,
-          pF = {
-            x: 30,
-            top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + jF
-          },
-          oF = this.api.checkValid(this.localPlayerId) ? this.api.LJ(this.localPlayerId) : null,
-          vF = performance.now(),
-          WF = this.store.self.frozenEndsAt > vF;
-        this.root && WF !== this.shownSelfFrozen && (this.shownSelfFrozen = WF, this.root.classList.toggle("SelfFrozen", WF)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((FF => {
-          let [jF] = FF;
-          return "frozenFriend" === jF
-        })).length));
-        let tF = -1;
-        this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const KF = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          zF = this.store.markers.map(((FF, jF) => jF)).sort(((FF, jF) => {
-            var pF, HF;
-            return (null !== (pF = vj[this.store.markers[FF][0]]) && void 0 !== pF ? pF : 9) - (null !== (HF = vj[this.store.markers[jF][0]]) && void 0 !== HF ? HF : 9)
-          }));
-        for (const CF of zF) {
-          const [jF, zF, qF, gF, iF, lF] = this.store.markers[CF], sF = this.markers.get(CF);
-          if (!sF) continue;
-          this.target[0] = zF, this.target[1] = qF + 3.3, this.target[2] = gF;
-          const ZF = FF.projectWorldPosToViewport(this.target),
-            yF = null !== ZF && void 0 !== ZF ? ZF : FF.projectWorldPosToScreenPos(this.target),
-            JF = (0, oj.d)({
-              x: yF.x,
-              y: yF.y,
-              text: ZF
-            }, pF, this.viewport),
-            RF = !ZF || JF.x !== yF.x || JF.y !== yF.y;
-          if (RF && this.touch && JF.y > 55 && (JF.x = Math.min(JF.x, 78)), RF) {
-            this.spreadOnEdge(JF);
-            const FF = Math.round(180 * Math.atan2((JF.y - 50) / 100 * this.viewport.height, (JF.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(CF) !== FF && (this.shownEdgeDeg.set(CF, FF), sF.marker.style.setProperty("--edgeDeg", 5 * FF + "deg"))
-          }
-          RF || this.spreadOnScreen(JF);
-          const DF = !RF && Math.hypot((JF.x - 50) / 100 * this.viewport.width, (JF.y - 50) / 100 * this.viewport.height) < KF;
-          if (this.showFlags(CF, sF.marker, RF, DF), (0, Hj.e)(sF.marker, Math.round(100 * JF.x) / 100, Math.round(100 * JF.y) / 100), "frozenFriend" === jF) {
-            const jF = oF && !WF ? Math.hypot(oF[0] - zF, oF[2] - gF) : 1 / 0,
-              pF = this.runThaw(CF, sF, jF <= HF, iF, lF, vF);
-            jF <= HF && (tF = Math.max(tF, pF)), this.drawRing(CF, FF, zF, qF, gF, jF)
-          }
-        }
-        this.showBar(tF), this.turnArrow(FF.cameraHeading)
-      }
-      dispose() {
-        window.removeEventListener("resize", this.RJ), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
-      }
-      runThaw(FF, jF, pF, HF, vF, WF) {
-        let tF = this.thaw.get(FF);
-        tF || (tF = {
-          shownPct: 0,
-          enteredAt: 0,
-          inRange: !1,
-          seconds: ""
-        }, this.thaw.set(FF, tF)), pF && !tF.inRange && (tF.enteredAt = WF);
-        let KF = 0;
-        var zF;
-        (vF && (KF = HF + (WF - this.store.markersAt) / oF * 100), pF && (KF = Math.max(KF, (WF - tF.enteredAt) / oF * 100)), KF = pF || vF ? Math.min(100, Math.max(KF, tF.shownPct)) : 0, pF !== tF.inRange && (tF.inRange = pF, jF.marker.classList.toggle("InRange", pF)), Math.round(KF) !== Math.round(tF.shownPct)) && (null === (zF = jF.meter) || void 0 === zF || zF.style.setProperty("stroke-dashoffset", String(100 - Math.round(KF))));
-        tF.shownPct = KF;
-        const CF = Kj(KF);
-        return jF.seconds && CF !== tF.seconds && (tF.seconds = CF, jF.seconds.textContent = CF), KF
-      }
-      showFlags(FF, jF, pF, HF) {
-        const oF = (pF ? 1 : 0) | (HF ? 2 : 0);
-        this.shownFlags.get(FF) === oF && this.shownMarkerEls.get(FF) === jF || (this.shownFlags.set(FF, oF), this.shownMarkerEls.set(FF, jF), jF.classList.toggle("AtEdge", pF), jF.classList.toggle("NearCentre", HF))
-      }
-      spreadOnScreen(FF) {
-        const {
-          width: jF,
-          height: pF
-        } = this.viewport;
-        for (let HF = 0; HF < 4; HF++) {
-          const HF = this.screenPlaced.find((HF => Math.hypot((HF.x - FF.x) / 100 * jF, (HF.y - FF.y) / 100 * pF) < 52));
-          if (!HF) break;
-          const oF = FF.x >= HF.x ? 1 : -1;
-          FF.x = Math.max(2, Math.min(98, HF.x + oF * (60 / jF) * 100))
-        }
-        this.screenPlaced.push({
-          x: FF.x,
-          y: FF.y
+      run(VV) {
+        var XV;
+        let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (XV = this.animation) || void 0 === XV || XV.cancel(), this.animation = null, !this.element || null === VV) return;
+        const tV = Math.max(1, PV, this.minSpanMs),
+          pV = tV - PV,
+          fV = VV => Math.max(0, Math.min(1, VV / tV));
+        this.animation = this.element.animate([this.at(fV(Math.max(0, VV) + pV)), this.at(fV(pV))], {
+          duration: Math.max(1, VV),
+          fill: "forwards"
         })
       }
-      spreadOnEdge(FF) {
-        const {
-          width: jF,
-          height: pF
-        } = this.viewport, HF = Math.abs(FF.x - 50) / 100 >= Math.abs(FF.y - 50) / 100 - .001 && (FF.x < 10 || FF.x > 90);
-        for (let oF = 0; oF < 6; oF++) {
-          if (!this.edgePlaced.some((HF => Math.hypot((HF.x - FF.x) / 100 * jF, (HF.y - FF.y) / 100 * pF) < 48))) break;
-          HF ? FF.y = Math.min(90, FF.y + 48 / pF * 100) : FF.x = Math.min(90, FF.x + 48 / jF * 100)
-        }
-        this.edgePlaced.push({
-          x: FF.x,
-          y: FF.y
+    }
+
+    function dV() {
+      return new WV((VV => ({
+        opacity: .5 + .5 * VV
+      })), 5e3)
+    }
+    class aV {
+      constructor() {
+        this.state = "idle", this.ownRing = !1, this.faded = !1, this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
+      }
+      press(VV, XV, PV) {
+        var tV, pV;
+        this.forgetOldRoundTrips(VV);
+        const fV = VV - this.lastPressAt;
+        if (this.lastPressAt = VV, fV < this.quietMs() || this.awaitingTimedOut(VV) || "idle" !== this.state || PV || VV < this.cooldownUntil || null === XV) return 0;
+        const IV = Math.max(0, XV.awaySpeed) * ((null !== (tV = this.averageRoundTrip) && void 0 !== tV ? tV : 300) / 1e3);
+        return XV.distance + IV > 3.5 ? 0 : (this.state = "predicted", this.predictedAt = VV, this.ownRing = !0, this.faded = !1, 500 + (null !== (pV = this.averageRoundTrip) && void 0 !== pV ? pV : 0))
+      }
+      turnedAway(VV, XV, PV) {
+        if (!this.mayTurnAway(VV)) return !1;
+        const tV = 4.6 * (this.averageRoundTrip + 150) / 1e3;
+        return !(XV <= 40 + (tV >= PV ? 180 : 180 * Math.asin(tV / PV) / Math.PI) && PV <= 5 + Math.max(.5, tV)) && (this.faded = !0, !0)
+      }
+      mayTurnAway(VV) {
+        return null !== this.averageRoundTrip && "idle" !== this.state && this.ownRing && !this.faded && VV - this.predictedAt <= 350
+      }
+      Oc(VV, XV, PV) {
+        const tV = XV > 0 || !PV,
+          pV = "predicted" === this.state;
+        return PV && (this.cooldownUntil = VV + 1e3), tV && pV ? this.learnRoundTrip(VV, VV - this.predictedAt) : tV && this.awaitingTimedOut(VV) && (this.timedOutPressAt = null), XV > 0 ? (this.state = "confirmed", pV ? null : (this.ownRing = !1, this.faded = !1, {
+          kind: "start",
+          ms: XV
+        })) : "idle" === this.state ? null : (this.state = "idle", this.faded && !PV ? null : {
+          kind: "end",
+          done: PV
         })
       }
-      showBar(FF) {
-        var jF;
-        if (!this.bar) return;
-        const pF = Math.round(FF);
-        if (pF === this.barShownPct) return;
-        const HF = pF >= 0;
-        if (HF !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", HF), this.barShownPct = pF, pF < 0) return;
-        null === (jF = this.bar.fill) || void 0 === jF || jF.style.setProperty("transform", `scaleX(${pF/100})`);
-        const oF = Kj(FF);
-        this.bar.seconds && oF !== this.barSeconds && (this.barSeconds = oF, this.bar.seconds.textContent = oF)
+      expired(VV) {
+        var XV;
+        return !("predicted" !== this.state || VV - this.predictedAt < 1200 + (null !== (XV = this.averageRoundTrip) && void 0 !== XV ? XV : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(VV, VV - this.predictedAt), !this.faded)
       }
-      keepThawFor(FF) {
-        FF !== this.shownCount && (this.shownCount = FF, this.thaw.clear())
+      stop() {
+        this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
-      drawRing(FF, jF, pF, oF, vF, WF) {
-        var tF;
-        const KF = this.rings.get(FF);
-        if (!KF) return;
-        const zF = WF <= HF;
-        KF.group.classList.contains("InRange") !== zF && KF.group.classList.toggle("InRange", zF);
-        let CF = "";
-        if (WF <= 24) {
-          let FF = !1;
-          for (let WF = 0; WF <= 40; WF++) {
-            const tF = WF / 40 * Math.PI * 2;
-            this.target[0] = pF + Math.cos(tF) * HF, this.target[1] = oF + .06, this.target[2] = vF + Math.sin(tF) * HF;
-            const KF = jF.projectWorldPosToViewport(this.target);
-            KF ? (CF += `${FF?"L":"M"}${KF.x.toFixed(2)} ${KF.y.toFixed(2)}`, FF = !0) : FF = !1
-          }
-        }
-        if ((null === (tF = KF.paths[0]) || void 0 === tF ? void 0 : tF.getAttribute("d")) !== CF)
-          for (const HF of KF.paths) HF.setAttribute("d", CF)
+      quietMs() {
+        var VV;
+        const XV = this.recentRoundTrips.reduce(((VV, XV) => {
+          let {
+            ms: PV
+          } = XV;
+          return Math.max(VV, PV)
+        }), null !== (VV = this.averageRoundTrip) && void 0 !== VV ? VV : 0);
+        return Math.max(300, XV > 0 ? 1.5 * XV + 300 : 1e3)
       }
-      turnArrow(FF) {
-        const [jF, pF, HF] = this.store.frozenBy;
-        if (!this.arrow || !jF || !this.api.checkValid(this.localPlayerId)) return;
-        const oF = this.api.LJ(this.localPlayerId),
-          vF = Math.round(180 * (Math.atan2(pF - oF[0], HF - oF[2]) - FF) / Math.PI);
-        vF !== this.shownArrowDeg && (this.shownArrowDeg = vF, this.arrow.style.transform = `rotate(${vF}deg)`)
+      awaitingTimedOut(VV) {
+        return null !== this.timedOutPressAt && VV - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      }
+      forgetOldRoundTrips(VV) {
+        for (; this.recentRoundTrips.length > 0 && VV - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      }
+      learnRoundTrip(VV, XV) {
+        const PV = Math.min(2e3, Math.max(0, XV));
+        this.averageRoundTrip = null === this.averageRoundTrip ? PV : this.averageRoundTrip + .3 * (PV - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: VV,
+          ms: PV
+        })
       }
     }
-    const tj = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      Kj = FF => `${Math.max(0,(100-FF)/100*1.5).toFixed(1)}s`,
-      zj = "FortsHudActive";
-    class Cj {
-      constructor(FF, jF, pF) {
-        this.api = FF, this.localPlayerId = jF, this.store = pF, this.element = null, this.frostElement = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.timers = new Map, this.bindElement = FF => {
-          this.element = FF, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null
-        }, this.bindFrost = FF => {
-          this.frostElement = FF
-        }, document.body.classList.add(zj)
-      }
-      frame() {
-        const FF = this.element;
-        if (!FF) return;
-        const jF = performance.now(),
-          {
-            reloadEndsAt: pF,
-            reloadMs: HF,
-            frozenEndsAt: oF
-          } = this.store.self,
-          vF = oF > jF,
-          WF = Math.max(0, pF - jF),
-          tF = Math.round(48 * (1 - Math.min(1, WF / HF))) / 48;
-        tF !== this.shownFill && (this.shownFill = tF, FF.style.setProperty("--fortsReload", String(tF)));
-        const KF = 0 === WF;
-        KF !== this.shownReady && (KF && !1 === this.shownReady && !vF && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = KF, FF.classList.toggle("Ready", KF)), vF !== this.shownFrozen && (this.shownFrozen = vF, FF.classList.toggle("Frozen", vF))
-      }
-      hit(FF) {
-        let [, jF, pF, HF] = FF;
-        if (this.flash("Chip", 250), jF) return this.flash("Hit", 450), void this.showTargetFrost(HF, HF);
-        this.api.playSound(this.localPlayerId, "exp_collect", .7, .9 + .3 * pF), this.showTargetFrost(pF, HF)
-      }
-      showTargetFrost(FF, jF) {
-        const pF = this.frostElement;
-        pF && (pF.replaceChildren(...Array.from({
-          length: jF
-        }, ((jF, pF) => {
-          const HF = document.createElement("span");
-          return HF.className = pF < FF ? "Filled" : "", HF
-        }))), pF.classList.toggle("Full", FF >= jF), this.flash("ShowFrost", 1200))
-      }
-      tapped() {
-        const {
-          reloadEndsAt: FF,
-          frozenEndsAt: jF
-        } = this.store.self, pF = performance.now();
-        FF <= pF || jF > pF || "round" !== this.store.round.wire[0] || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
-      }
-      dispose() {
-        for (const FF of this.timers.values()) window.clearTimeout(FF);
-        document.body.classList.remove(zj), this.element = null
-      }
-      flash(FF, jF) {
-        const pF = this.element;
-        pF && (pF.classList.remove(FF), pF.offsetWidth, pF.classList.add(FF), window.clearTimeout(this.timers.get(FF)), this.timers.set(FF, window.setTimeout((() => {
-          pF.classList.remove(FF)
-        }), jF)))
-      }
-    }
-    var qj = pF(3120),
-      gj = pF(84);
-    const ij = [22, 7, 22],
-      lj = [6, 8],
-      sj = .35,
-      Zj = 1 / .6,
-      yj = {
-        light: 30,
-        heavy: 120
-      },
-      Jj = {
-        light: 12,
-        heavy: 50
+    const iV = "secretSantaHudChanged",
+      zV = "SecretSantaHudShown",
+      uV = "SecretSantaMatchOrFinish",
+      vV = "SecretSantaNaughtyLock",
+      DV = ["Wrapping", "Naughty", "Cancelled"],
+      BV = {
+        shown: !1,
+        market: null,
+        hint: null,
+        status: null,
+        endsAt: 0,
+        naughtyEndsAt: 0,
+        treeLitAt: 0,
+        nextHintAt: 0,
+        pulse: 0,
+        bells: 0,
+        rush: !1,
+        rushBannerAt: 0
       };
-    class Rj {
-      constructor(FF) {
-        this.store = FF, this.tier = (0, gj.isMobile)() ? Jj : yj, this.system = null, this.budget = 0, this.lastMs = 0, this.at = [0, 0, 0]
-      }
-      onAfterRender(FF, jF) {
-        var pF;
-        const HF = performance.now(),
-          oF = 0 === this.lastMs ? 0 : Math.min(HF - this.lastMs, 250) / 1e3;
-        this.lastMs = HF;
-        const vF = this.perS();
-        if (vF <= 0 || !FF.particlesEnabled()) return void(this.budget = 0);
-        this.budget = Math.min(this.budget + vF * oF, vF / 4);
-        const WF = Math.floor(this.budget);
-        if (WF < 1) return;
-        this.budget -= WF, this.at[0] = jF[0], this.at[1] = jF[1] + 10, this.at[2] = jF[2];
-        const tF = null !== (pF = this.system) && void 0 !== pF ? pF : this.create(FF);
-        tF.moveTo(this.at, ij), tF.emit(WF)
-      }
-      dispose() {
-        var FF;
-        null === (FF = this.system) || void 0 === FF || FF.dispose(), this.system = null
-      }
-      perS() {
-        const FF = this.store.round.wire;
-        return "round" !== FF[0] ? 0 : "blizzard" === FF[5] || "suddenDeath" === FF[5] ? this.tier.heavy : this.tier.light
-      }
-      create(FF) {
-        return this.system = FF.createParticles({
-          texture: "square_particle",
-          Nq: Math.ceil(this.tier.heavy * lj[1]),
-          minLifeTime: lj[0] / Zj,
-          maxLifeTime: lj[1] / Zj,
-          minEmitPower: 2 * Zj,
-          maxEmitPower: 2 * Zj * 1.3,
-          minSize: .07,
-          maxSize: .15,
-          emitRate: 0,
-          gravity: [0, 0, 0],
-          dir1: [-.35, -1, -.35],
-          dir2: [sj, -1, sj],
-          colorGradients: [{
-            timeFraction: 0,
-            minColor: [255, 255, 255, 0]
-          }, {
-            timeFraction: .15,
-            minColor: [255, 255, 255, .9]
-          }, {
-            timeFraction: .85,
-            minColor: [255, 255, 255, .9]
-          }, {
-            timeFraction: 1,
-            minColor: [255, 255, 255, 0]
-          }],
-          blendMode: qj.g.Standard
-        }, {
-          pos: this.at,
-          half: ij
-        }), this.system
-      }
-    }
-    class Dj {
-      constructor(FF) {
-        this.api = FF, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
-      }
-      add(FF, jF, pF) {
-        const HF = document.createElement("div");
-        HF.className = pF ? "FortsSplat Froze" : "FortsSplat", HF.hidden = !0;
-        for (let oF = 0; oF < 8; oF++) {
-          const FF = document.createElement("i");
-          FF.style.rotate = 45 * oF + "deg", HF.append(FF)
+    class QV {
+      constructor(VV) {
+        this.onWrapStart = VV, this.view = BV, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new WV((VV => ({
+          strokeDashoffset: 1 - VV
+        }))), this.targetGlow = dV(), this.circleFade = dV(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new aV, this.district = new lV, this.tips = new rV, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = VV => {
+          this.map = VV, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = VV => {
+          this.arrow = VV, this.drawnArrow = ""
+        }, this.bindCountdown = VV => {
+          this.countdown.bind(VV, this.hintMsLeft())
+        }, this.bindTargetGlow = VV => {
+          this.targetGlow.bind(VV, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = VV => {
+          this.circleFade.bind(VV, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = VV => {
+          var XV;
+          this.stopRing(), this.ring = VV, this.ringFill = null !== (XV = null === VV || void 0 === VV ? void 0 : VV.querySelector(".SecretSantaRingFill")) && void 0 !== XV ? XV : null;
+          const PV = this.view.naughtyEndsAt - performance.now();
+          VV && PV > 0 && this.runRing("Naughty", PV)
+        }, this.bindFlash = VV => {
+          var XV;
+          null === (XV = this.flashAnimation) || void 0 === XV || XV.cancel(), this.flashAnimation = null, this.flash = VV
         }
-        if (pF) {
-          const FF = document.createElement("b");
-          FF.textContent = "FROZEN!", HF.append(FF)
-        }
-        this.root.append(HF), this.splats.push({
-          element: HF,
-          victimId: FF,
-          feet: jF,
-          until: performance.now() + (pF ? 800 : 450)
+      }
+      getView() {
+        return this.view
+      }
+      receiveMarket(VV) {
+        this.district.reset(), this.tips.clear(), this.mZ({
+          ...this.view,
+          market: VV,
+          bells: 0,
+          rush: !1,
+          rushBannerAt: 0
         })
       }
-      frame(FF) {
-        if (0 === this.splats.length) return;
-        const jF = performance.now();
-        this.splats = this.splats.filter((pF => {
-          var HF;
-          if (jF >= pF.until) return pF.element.remove(), !1;
-          const oF = null !== (HF = this.api.getPositionView(pF.victimId)) && void 0 !== HF ? HF : pF.feet;
-          this.target[0] = oF[0], this.target[1] = oF[1] + 1.1, this.target[2] = oF[2];
-          const vF = FF.projectWorldPosToViewport(this.target);
-          return (0, Hj.h)(pF.element, !vF), vF && (0, Hj.e)(pF.element, vF.x, vF.y), !0
+      receiveBells(VV) {
+        VV !== this.view.bells && this.mZ({
+          ...this.view,
+          bells: VV
+        })
+      }
+      receiveHint(VV) {
+        const XV = this.view.hint,
+          PV = oV(this.view.nextHintAt, performance.now() + VV.santaHintNextInMs, 1e3),
+          tV = PV > this.view.nextHintAt,
+          pV = !XV || XV.santaHintContract !== VV.santaHintContract || XV.santaHintDistrict !== VV.santaHintDistrict || XV.santaHintCircleX !== VV.santaHintCircleX || XV.santaHintCircleZ !== VV.santaHintCircleZ,
+          fV = "hunting" === VV.santaHintState && (tV || pV) ? this.view.pulse + 1 : this.view.pulse;
+        fV !== this.view.pulse && (this.targetFreshAt = performance.now()), this.mZ({
+          ...this.view,
+          hint: VV,
+          nextHintAt: PV,
+          pulse: fV
+        }), this.restartCountdown()
+      }
+      receiveStatus(VV) {
+        var XV, PV;
+        const tV = performance.now(),
+          pV = oV(this.view.endsAt, tV + VV.santaStatusMsLeft),
+          fV = VV.santaStatusNaughtyMs > 0 ? oV(this.view.naughtyEndsAt, tV + VV.santaStatusNaughtyMs) : 0,
+          IV = 0 !== fV && 0 === this.view.naughtyEndsAt,
+          SV = null !== (XV = VV.santaStatusTreeLitInMs) && void 0 !== XV ? XV : null,
+          gV = null === SV ? 0 : oV(this.view.treeLitAt, tV + SV),
+          jV = !0 === VV.santaStatusRush,
+          ZV = jV && 0 === this.view.rushBannerAt ? tV : this.view.rushBannerAt;
+        this.mZ({
+          ...this.view,
+          status: VV,
+          endsAt: pV,
+          naughtyEndsAt: fV,
+          treeLitAt: gV,
+          rush: jV,
+          rushBannerAt: ZV,
+          shown: VV.santaStatusMsLeft > 0
+        }), this.scheduleEnd(pV - tV), IV ? this.runRing("Naughty", VV.santaStatusNaughtyMs) : 0 === fV && null !== (PV = this.ring) && void 0 !== PV && PV.classList.contains("Naughty") && this.stopRing()
+      }
+      pressGift(VV, XV) {
+        if (!this.view.shown) return !1;
+        const PV = this.wrap.press(VV, XV, this.view.naughtyEndsAt > VV);
+        return PV > 0 && this.startWrapRing(Math.max(1, PV - (performance.now() - VV))), PV > 0
+      }
+      aimAtWrap(VV, XV) {
+        const PV = performance.now();
+        return this.wrap.turnedAway(PV, VV, XV) && this.endWrapRing(!1), this.wrap.mayTurnAway(PV)
+      }
+      receiveWrap(VV, XV) {
+        const PV = this.wrap.Oc(performance.now(), VV, XV);
+        "start" === (null === PV || void 0 === PV ? void 0 : PV.kind) ? this.startWrapRing(PV.ms): "end" === (null === PV || void 0 === PV ? void 0 : PV.kind) && (PV.done && this.ring && !this.ring.classList.contains("Wrapping") && this.runRing("Wrapping", 1), this.endWrapRing(PV.done))
+      }
+      snowBlink() {
+        var VV, XV, PV;
+        null === (VV = this.flashAnimation) || void 0 === VV || VV.cancel();
+        this.flashAnimation = null !== (XV = null === (PV = this.flash) || void 0 === PV ? void 0 : PV.animate([{
+          opacity: 1
+        }, {
+          opacity: 1,
+          offset: .24,
+          easing: "ease-in"
+        }, {
+          opacity: 0
+        }], {
+          duration: 500
+        })) && void 0 !== XV ? XV : null
+      }
+      frame(VV, XV) {
+        this.wrap.expired(performance.now()) && this.endWrapRing(!1);
+        const {
+          market: PV,
+          hint: tV
+        } = this.view;
+        if (!this.view.shown || !PV || !XV || !this.arrow || !this.map) return;
+        const [pV, fV] = sV(PV, XV[0], XV[2]), IV = Math.min(100, Math.max(0, pV)), SV = Math.min(100, Math.max(0, fV)), gV = Math.min(95, Math.max(5, IV)), jV = Math.min(95, Math.max(5, SV)), ZV = Math.round(180 * function(VV) {
+          return VV - wV.f
+        }(VV) / Math.PI), cV = `${gV.toFixed(1)}% ${jV.toFixed(1)}% ${ZV}`;
+        cV !== this.drawnArrow && (this.drawnArrow = cV, this.arrow.style.left = `${gV.toFixed(1)}%`, this.arrow.style.top = `${jV.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${ZV}deg)`), this.district.update(PV, IV, SV, YV(PV, XV[0], XV[2]), this.map);
+        const bV = "hunting" === (null === tV || void 0 === tV ? void 0 : tV.santaHintState) ? tV : null,
+          kV = null !== bV && function(VV, XV) {
+            let [PV, , tV] = XV;
+            const {
+              santaHintCircleX: pV,
+              santaHintCircleZ: fV,
+              santaHintCircleR: IV
+            } = VV;
+            return null !== pV && null !== fV && IV > 0 && Math.hypot(PV - pV, tV - fV) <= IV
+          }(bV, XV);
+        kV !== this.drawnInCircle && (this.drawnInCircle = kV, this.map.toggleAttribute("data-in-circle", kV))
+      }
+      dispose() {
+        var VV;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(uV), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (VV = this.flashAnimation) || void 0 === VV || VV.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(zV, vV), this.view = BV
+      }
+      mZ(VV) {
+        this.view = VV, document.body.classList.toggle(zV, VV.shown), document.body.classList.toggle(vV, VV.shown && 0 !== VV.naughtyEndsAt), VV.shown && (this.clearFinishEnd(), document.body.classList.add(uV)), TV.j.mZ(iV, VV, !0)
+      }
+      scheduleEnd(VV) {
+        null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
+          this.endTimer = null, this.wrap.stop(), this.mZ({
+            ...this.view,
+            shown: !1,
+            endsAt: 0,
+            naughtyEndsAt: 0,
+            treeLitAt: 0,
+            bells: 0,
+            rush: !1
+          }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
+            this.finishEndTimer = null, document.body.classList.remove(uV)
+          }), 13e3)
+        }), VV)
+      }
+      clearFinishEnd() {
+        null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
+      }
+      targetFadeMs() {
+        return this.view.nextHintAt - this.targetFreshAt
+      }
+      hintMsLeft() {
+        var VV;
+        return "hunting" === (null === (VV = this.view.hint) || void 0 === VV ? void 0 : VV.santaHintState) ? this.view.nextHintAt - performance.now() : null
+      }
+      restartCountdown() {
+        const VV = this.hintMsLeft();
+        this.countdown.run(VV), this.targetGlow.run(VV, this.targetFadeMs()), this.circleFade.run(VV, this.targetFadeMs())
+      }
+      runRing(VV, XV) {
+        if (this.stopRing(), !this.ring || !this.ringFill) return;
+        this.ring.classList.add(VV);
+        const [PV, tV] = "Wrapping" === VV ? [eV, 0] : [0, eV], pV = [{
+          strokeDashoffset: PV
+        }, {
+          strokeDashoffset: tV
+        }], fV = this.ringFill.animate(pV, {
+          duration: XV,
+          fill: "forwards"
+        });
+        this.ringAnimation = fV, "Naughty" === VV && (fV.onfinish = () => {
+          this.ringAnimation === fV && this.stopRing()
+        })
+      }
+      startWrapRing(VV) {
+        this.runRing("Wrapping", VV), this.onWrapStart()
+      }
+      endWrapRing(VV) {
+        const XV = this.ring;
+        if (null === XV || void 0 === XV || !XV.classList.contains("Wrapping")) return;
+        var PV, tV;
+        VV ? null === (PV = this.ringAnimation) || void 0 === PV || PV.finish() : null === (tV = this.ringAnimation) || void 0 === tV || tV.pause();
+        XV.classList.toggle("Cancelled", !VV);
+        const pV = XV.animate([{
+          opacity: 1,
+          scale: 1
+        }, {
+          opacity: 0,
+          scale: VV ? 1.6 : .8
+        }], {
+          duration: VV ? 350 : 300,
+          easing: VV ? "ease-out" : "ease-in",
+          fill: "forwards"
+        });
+        this.ringEndAnimation = pV, pV.onfinish = () => {
+          this.ringEndAnimation === pV && this.stopRing()
+        }
+      }
+      stopRing() {
+        var VV, XV, PV;
+        null === (VV = this.ringAnimation) || void 0 === VV || VV.cancel(), null === (XV = this.ringEndAnimation) || void 0 === XV || XV.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (PV = this.ring) || void 0 === PV || PV.classList.remove(...DV)
+      }
+    }
+
+    function oV(VV, XV) {
+      return 0 === VV || XV - VV > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? XV : Math.min(VV, XV)
+    }
+    var hV = PV(1452);
+    const qV = "secretSantaControlsShown",
+      GV = (0, fV.memo)((function(VV) {
+        let {
+          controller: XV
+        } = VV;
+        const {
+          isTouchScreen: PV
+        } = (0, jV.k)(["isTouchScreen"]), tV = (0, ZV.x)(), {
+          t: pV
+        } = (0, bV.F)(), IV = (0, LV.j)(iV, XV.getView()).shown, SV = (0, kV.g)(), [TV] = (0, fV.useState)((() => {
+          var VV;
+          return null !== (VV = cV.l.getItem(qV)) && void 0 !== VV ? VV : 0
+        })), [wV, nV] = (0, fV.useState)(TV >= 2), [eV, sV] = (0, fV.useState)(!1), YV = (0, fV.useRef)(!1), UV = !wV && eV && IV && (!PV || tV);
+        return (0, fV.useEffect)((() => {
+          if (!IV || eV || wV) return;
+          const VV = setTimeout((() => {
+            sV(!0)
+          }), 16500);
+          return () => {
+            clearTimeout(VV)
+          }
+        }), [IV, eV, wV]), (0, fV.useEffect)((() => {
+          !UV || SV || YV.current || (YV.current = !0, cV.l.setItem(qV, TV + 1))
+        }), [UV, SV, TV]), (0, kV.k)(UV ? "secretSanta" : null, SV, (() => {
+          nV(!0)
+        })), UV ? (0, hV.jsxs)("div", {
+          className: gV()("ControlsTutorialDiv", {
+            Covered: SV
+          }),
+          children: [(0, hV.jsx)(kV.d, {}), (0, hV.jsx)(kV.b, {
+            header: "Jump",
+            noaAction: "jump"
+          }), (0, hV.jsx)(kV.b, {
+            header: pV("secretSantaHud:givePresent"),
+            noaAction: "alt-fire"
+          }), tV && (0, hV.jsx)(kV.b, {
+            header: pV("controller:tutorialPause"),
+            noaAction: "OpenSettings"
+          })]
+        }) : null
+      }));
+    var JV = PV(39510),
+      NV = PV(5213),
+      RV = PV(36623),
+      MV = PV(1267),
+      AV = PV(1596),
+      yV = PV(39555);
+    const xV = (0, fV.memo)((function(VV) {
+      let {
+        controller: XV,
+        naughtyEndsAt: PV
+      } = VV;
+      return (0, hV.jsxs)("div", {
+        ref: XV.bindRing,
+        className: "SecretSantaRing",
+        children: [(0, hV.jsxs)("svg", {
+          viewBox: "0 0 40 40",
+          "aria-hidden": "true",
+          children: [(0, hV.jsx)("circle", {
+            className: "SecretSantaRingTrack",
+            cx: "20",
+            cy: "20",
+            r: 17
+          }), (0, hV.jsx)("circle", {
+            className: "SecretSantaRingFill",
+            cx: "20",
+            cy: "20",
+            r: 17,
+            style: {
+              strokeDasharray: eV,
+              strokeDashoffset: eV
+            }
+          })]
+        }), PV > 0 && (0, hV.jsx)(HV, {
+          endsAt: PV
+        })]
+      })
+    }));
+
+    function HV(VV) {
+      let {
+        endsAt: XV
+      } = VV;
+      const {
+        t: PV
+      } = (0, bV.F)(), tV = (0, yV.g)(XV);
+      return tV <= 0 ? null : (0, hV.jsxs)("div", {
+        className: "SecretSantaNaughty SmallTextBold",
+        children: [(0, hV.jsxs)("span", {
+          className: "SecretSantaNaughtyTitle",
+          children: [(0, hV.jsx)(AV.e, {
+            name: "ban",
+            "aria-hidden": "true"
+          }), " ", PV("secretSantaHud:naughty")]
+        }), (0, hV.jsx)("span", {
+          children: PV("secretSantaHud:naughtyWait", {
+            seconds: tV
+          })
+        })]
+      })
+    }
+    const mV = "user-magnifying-glass",
+      VX = "tree-christmas",
+      XX = {
+        gingerbreadLane: "gingerbread-man",
+        toyRow: "teddy-bear",
+        iceRink: "ice-skate",
+        carousel: "horse-saddle",
+        greatTree: "tree-christmas",
+        cocoaCorner: "mug-hot",
+        lanternWalk: "lamp-street",
+        marketGate: "archway",
+        santasGrotto: "hat-santa"
+      };
+
+    function PX(VV) {
+      return VV && XX[VV] || "snowflake"
+    }
+    const tX = "SecretSantaDistrictBanner",
+      pX = {
+        animationDuration: "2200ms"
+      },
+      fX = (0, fV.memo)((function(VV) {
+        let {
+          controller: XV
+        } = VV;
+        const {
+          t: PV
+        } = (0, bV.F)(), tV = (0, LV.j)(UV, XV.district.getBanner());
+        return tV ? (0, hV.jsxs)("div", {
+          className: gV()(tX, `District-${tV.key}`),
+          style: pX,
+          children: [(0, hV.jsx)("span", {
+            className: "SecretSantaDistrictBannerIcon",
+            children: (0, hV.jsx)(AV.e, {
+              name: PX(tV.key)
+            })
+          }), PV(`secretSantaHud:district_${tV.key}`)]
+        }, tV.seq) : null
+      }));
+    var IX = PV(2337),
+      SX = PV(1422);
+    const gX = "\x01",
+      jX = "\x02";
+
+    function ZX(VV) {
+      let {
+        scarf: XV,
+        className: PV
+      } = VV;
+      const {
+        t: tV
+      } = (0, bV.F)();
+      return (0, hV.jsxs)("span", {
+        className: gV()("SecretSantaScarf", `Scarf-${XV}`, PV),
+        children: [(0, hV.jsx)("span", {
+          className: "SecretSantaScarfSwatch"
+        }), tV(`secretSantaHud:scarfName_${XV}`)]
+      })
+    }
+    const cX = {
+      santa: "hat-santa",
+      elf: "hat-wizard",
+      bobble: "hat-winter",
+      antlers: "deer"
+    };
+
+    function bX(VV) {
+      let {
+        hat: XV,
+        className: PV
+      } = VV;
+      const {
+        t: tV
+      } = (0, bV.F)();
+      return (0, hV.jsxs)("span", {
+        className: gV()("SecretSantaHat", `Hat-${XV}`, PV),
+        children: [(0, hV.jsx)(AV.e, {
+          name: cX[XV]
+        }), " ", tV(`secretSantaHud:hatName_${XV}`)]
+      })
+    }
+
+    function kX(VV) {
+      let {
+        scarf: XV,
+        hat: PV
+      } = VV;
+      const {
+        t: tV
+      } = (0, bV.F)();
+      return (0, hV.jsx)(hV.Fragment, {
+        children: LX(tV("secretSantaHud:lookName", {
+          scarf: gX,
+          hat: jX
+        }), (0, hV.jsx)(ZX, {
+          scarf: XV
+        }), (0, hV.jsx)(bX, {
+          hat: PV
+        }))
+      })
+    }
+
+    function LX(VV) {
+      for (var XV = arguments.length, PV = new Array(XV > 1 ? XV - 1 : 0), tV = 1; tV < XV; tV++) PV[tV - 1] = arguments[tV];
+      const pV = [];
+      return VV.split(gX).forEach(((VV, XV) => {
+        XV > 0 && pV.push(PV[0]), VV.split(jX).forEach(((VV, XV) => {
+          XV > 0 && pV.push(PV[1]), pV.push(VV)
+        }))
+      })), pV.map(((VV, XV) => (0, hV.jsx)(fV.Fragment, {
+        children: VV
+      }, XV)))
+    }
+    const TX = {
+        circle: {
+          icon: mV,
+          text: "secretSantaHud:circleNote"
+        },
+        lit: {
+          icon: VX,
+          text: "secretSantaHud:targetLit"
+        }
+      },
+      wX = (0, fV.memo)((function(VV) {
+        var XV, PV, tV;
+        let {
+          controller: pV,
+          market: IV,
+          hint: SV,
+          nextHintAt: jV,
+          pulse: ZV,
+          rush: cV
+        } = VV;
+        const {
+          t: kV
+        } = (0, bV.F)(), LV = (0, IX.h)("hiddenPlayerNames"), TV = null !== (XV = null === SV || void 0 === SV ? void 0 : SV.santaHintState) && void 0 !== XV ? XV : "none", wV = null !== (PV = null === SV || void 0 === SV ? void 0 : SV.santaHintTargetName) && void 0 !== PV ? PV : null, nV = null !== wV && (0, hV.jsx)("span", {
+          className: "SecretSantaTargetName",
+          children: (0, SX.g)(wV, LV)
+        }), eV = "hunting" === TV && null !== SV, sV = eV && !0 === SV.santaHintTreeLit, YV = function(VV, XV) {
+          const [PV, tV] = (0, fV.useState)(null);
+          XV && (null === PV || void 0 === PV ? void 0 : PV.contract) !== VV && tV({
+            contract: VV,
+            until: performance.now() + 1e4
+          });
+          const pV = (null === PV || void 0 === PV ? void 0 : PV.contract) === VV ? PV.until : 0,
+            IV = (0, yV.g)(pV);
+          0 !== pV && 0 === IV && tV({
+            contract: VV,
+            until: 0
+          });
+          return XV && IV > 0
+        }(null !== (tV = null === SV || void 0 === SV ? void 0 : SV.santaHintContract) && void 0 !== tV ? tV : 0, eV && SV.santaHintCircleR > 0 && !sV && !cV);
+        let UV, CV = `${TV}-${null!==wV&&void 0!==wV?wV:""}`;
+        if (SV && "none" !== TV && nV)
+          if ("lost" === TV) UV = (0, hV.jsxs)(hV.Fragment, {
+            children: [(0, hV.jsx)(AV.e, {
+              name: "snowflake",
+              className: "SecretSantaLostLineIcon"
+            }), " ", LX(kV("secretSantaHud:lostLine", {
+              name: gX
+            }), nV)]
+          });
+          else if (null !== SV.santaHintScarf) {
+          var lV, EV;
+          CV += `-scarf-${SV.santaHintScarf}-${null!==(lV=SV.santaHintHat)&&void 0!==lV?lV:""}`, UV = LX(kV("secretSantaHud:lookingFor", {
+            name: gX,
+            clue: jX
+          }), nV, (0, hV.jsx)(eX, {
+            scarf: SV.santaHintScarf,
+            hat: null !== (EV = SV.santaHintHat) && void 0 !== EV ? EV : null
+          }))
+        } else {
+          const VV = null === IV || void 0 === IV ? void 0 : IV.santaMarketDistricts[SV.santaHintDistrict];
+          CV += `-district-${null!==VV&&void 0!==VV?VV:"?"}`, UV = LX(kV("secretSantaHud:findIn", {
+            name: gX,
+            district: jX
+          }), nV, (0, hV.jsxs)("span", {
+            className: gV()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== VV && `District-${VV}`),
+            children: [(0, hV.jsx)(AV.e, {
+              name: PX(VV)
+            }), " ", void 0 !== VV ? kV(`secretSantaHud:district_${VV}`) : "?"]
+          }))
+        } else UV = kV("secretSantaHud:finding");
+        const [OV, FV] = (0, fV.useState)({
+          key: CV,
+          pulse: ZV
+        });
+        OV.key !== CV && FV({
+          key: CV,
+          pulse: ZV
+        });
+        const KV = OV.key === CV && ZV !== OV.pulse;
+        return (0, hV.jsxs)("div", {
+          className: gV()("SecretSantaTarget", `State-${TV}`),
+          children: [UV, "hunting" === TV && (0, hV.jsxs)(hV.Fragment, {
+            children: [(0, hV.jsx)(nX, {
+              controller: pV,
+              nextHintAt: jV,
+              note: sV ? "lit" : YV ? "circle" : null
+            }), KV && (0, hV.jsx)("div", {
+              className: "SecretSantaClueFlash",
+              "aria-hidden": "true"
+            }, ZV)]
+          })]
+        }, CV)
+      }));
+
+    function nX(VV) {
+      let {
+        controller: XV,
+        nextHintAt: PV,
+        note: tV
+      } = VV;
+      const {
+        t: pV
+      } = (0, bV.F)(), IV = (0, yV.g)(PV), [SV, gV] = (0, fV.useState)(null), [jV, ZV] = (0, fV.useState)(null);
+      (0, fV.useLayoutEffect)((() => {
+        if (!SV) return;
+        const VV = () => {
+          const VV = SV.offsetWidth,
+            XV = SV.offsetHeight;
+          ZV((PV => PV && PV.width === VV && PV.height === XV ? PV : {
+            width: VV,
+            height: XV
+          }))
+        };
+        VV();
+        const XV = new ResizeObserver(VV);
+        return XV.observe(SV), () => {
+          XV.disconnect()
+        }
+      }), [SV]);
+      return (0, hV.jsxs)(hV.Fragment, {
+        children: [(0, hV.jsx)("div", {
+          ref: gV,
+          className: "SecretSantaClueCountdown",
+          "aria-hidden": "true",
+          children: jV && jV.width > 8 && jV.height > 8 && (0, hV.jsx)("svg", {
+            viewBox: `0 0 ${jV.width} ${jV.height}`,
+            children: (0, hV.jsx)("path", {
+              ref: XV.bindCountdown,
+              d: `M${jV.width/2} 2H${jV.width-2}V${jV.height-2}H2V2Z`,
+              pathLength: 1,
+              strokeWidth: 4,
+              style: {
+                strokeDasharray: 1,
+                strokeDashoffset: 1
+              }
+            })
+          })
+        }), null === tV ? (0, hV.jsxs)("div", {
+          className: "SecretSantaClueTimer",
+          children: [(0, hV.jsx)(AV.e, {
+            name: "arrows-rotate"
+          }), " ", pV("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, IV)
+          })]
+        }) : (0, hV.jsx)(sX, {
+          kind: tV
+        }, tV)]
+      })
+    }
+
+    function eX(VV) {
+      let {
+        scarf: XV,
+        hat: PV
+      } = VV;
+      return (0, hV.jsxs)(hV.Fragment, {
+        children: [(0, hV.jsx)(ZX, {
+          scarf: XV,
+          className: "SecretSantaClueChip"
+        }), null !== PV && (0, hV.jsxs)(hV.Fragment, {
+          children: [(0, hV.jsx)("span", {
+            className: "SecretSantaClueJoin",
+            children: "+"
+          }), (0, hV.jsx)(bX, {
+            hat: PV,
+            className: "SecretSantaClueChip"
+          })]
+        })]
+      })
+    }
+
+    function sX(VV) {
+      let {
+        kind: XV
+      } = VV;
+      const {
+        t: PV
+      } = (0, bV.F)(), {
+        icon: tV,
+        text: pV
+      } = TX[XV];
+      return (0, hV.jsxs)("div", {
+        className: gV()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${XV}`),
+        children: [(0, hV.jsx)("span", {
+          className: "SecretSantaClueNoteIcon",
+          children: (0, hV.jsx)(AV.e, {
+            name: tV
+          })
+        }), " ", PV(pV)]
+      })
+    }
+    const YX = "SecretSantaTip",
+      UX = (0, fV.memo)((function(VV) {
+        let {
+          controller: XV
+        } = VV;
+        const {
+          t: PV
+        } = (0, bV.F)(), tV = (0, LV.j)(KV, XV.tips.getShown());
+        return tV ? (0, hV.jsxs)("div", {
+          className: YX,
+          style: {
+            animationDuration: "6000ms"
+          },
+          children: [(0, hV.jsx)("span", {
+            className: "SecretSantaTipIcon",
+            children: (0, hV.jsx)(AV.e, {
+              name: EV[tV.tip]
+            })
+          }), (0, hV.jsxs)("span", {
+            className: "SecretSantaTipText",
+            children: [(0, hV.jsxs)("span", {
+              className: "SecretSantaTipTitle",
+              children: [(0, hV.jsx)(AV.e, {
+                name: "lightbulb"
+              }), " ", PV("secretSantaHud:tipTitle")]
+            }), (0, hV.jsx)("span", {
+              className: "SecretSantaTipLine",
+              children: PV(`secretSantaHud:tip_${tV.tip}`)
+            })]
+          })]
+        }, tV.id) : null
+      })),
+      CX = "SecretSantaRushBanner",
+      lX = {
+        animationDuration: "4500ms"
+      },
+      EX = (0, fV.memo)((function(VV) {
+        let {
+          shownAt: XV
+        } = VV;
+        const {
+          t: PV
+        } = (0, bV.F)(), tV = (0, yV.g)(0 === XV ? 0 : XV + 4500);
+        return 0 === XV || 0 === tV ? null : (0, hV.jsxs)("div", {
+          className: CX,
+          style: lX,
+          children: [(0, hV.jsx)("span", {
+            className: "SecretSantaRushIcon",
+            children: (0, hV.jsx)(AV.e, {
+              name: "bells"
+            })
+          }), (0, hV.jsxs)("span", {
+            className: "SecretSantaRushText",
+            children: [(0, hV.jsx)("span", {
+              className: "SecretSantaRushTitle",
+              children: PV("secretSantaHud:rushTitle")
+            }), (0, hV.jsx)("span", {
+              className: "SecretSantaRushLine",
+              children: PV("secretSantaHud:rushLine", {
+                points: 150
+              })
+            })]
+          })]
+        })
+      }));
+
+    function OX(VV) {
+      let {
+        litAt: XV,
+        hunters: PV
+      } = VV;
+      const {
+        t: tV
+      } = (0, bV.F)(), pV = (0, yV.g)(XV);
+      return (0, hV.jsxs)("span", {
+        className: gV()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: pV <= 0
+        }),
+        children: [(0, hV.jsx)("span", {
+          className: "SecretSantaTreeLightsIcon",
+          children: (0, hV.jsx)(AV.e, {
+            name: VX
+          })
+        }), " ", pV > 0 ? tV("secretSantaHud:treeLightsOn", {
+          seconds: pV
+        }) : tV(PV > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+      })
+    }
+
+    function FX(VV) {
+      let {
+        on: XV
+      } = VV;
+      return (0, hV.jsx)("span", {
+        className: gV()("SecretSantaTreeLightString", {
+          On: XV
+        }),
+        "aria-hidden": "true"
+      })
+    }
+    const KX = (0, fV.memo)((function(VV) {
+      var XV, PV;
+      let {
+        controller: tV,
+        market: fV,
+        hint: IV,
+        pulse: SV,
+        treeLightsOn: jV
+      } = VV;
+      const {
+        t: ZV
+      } = (0, bV.F)(), cV = null !== (XV = null === IV || void 0 === IV ? void 0 : IV.santaHintState) && void 0 !== XV ? XV : "none", kV = "hunting" === cV && IV ? IV.santaHintDistrict : -1, LV = null !== (PV = null === fV || void 0 === fV ? void 0 : fV.santaMarketDistricts) && void 0 !== PV ? PV : pV, TV = "hunting" === cV && fV && IV ? function(VV, XV) {
+        const {
+          santaHintCircleX: PV,
+          santaHintCircleZ: tV,
+          santaHintCircleR: pV,
+          santaHintContract: fV
+        } = XV;
+        if (null === PV || null === tV || pV <= 0) return null;
+        const [IV, SV] = sV(VV, PV, tV), gV = 200 * pV / VV.santaMarketSize, jV = rX(IV), ZV = Math.sqrt(Math.max(0, (gV / 2) ** 2 - (jV - IV) ** 2)), cV = rX(SV - ZV >= 9 ? SV - ZV : SV + ZV);
+        return {
+          left: IV,
+          top: SV,
+          size: gV,
+          contract: fV,
+          badgeLeft: jV,
+          badgeTop: cV
+        }
+      }(fV, IV) : null;
+      return (0, hV.jsxs)("div", {
+        ref: tV.bindMap,
+        className: gV()("SecretSantaMinimap", `State-${cV}`, {
+          WithCircle: null !== TV
+        }),
+        children: [(0, hV.jsx)("img", {
+          className: "SecretSantaMinimapTerrain",
+          src: "data:image/png;base64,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",
+          alt: "",
+          draggable: !1
+        }), (0, hV.jsx)("div", {
+          className: "SecretSantaMinimapGrid",
+          children: LV.map(((VV, XV) => (0, hV.jsxs)("div", {
+            className: gV()("SecretSantaDistrict", `District-${VV}`, {
+              Target: XV === kV
+            }),
+            "data-district": XV,
+            children: [(0, hV.jsx)("span", {
+              className: "SecretSantaDistrictIcon",
+              children: (0, hV.jsx)(AV.e, {
+                name: PX(VV)
+              })
+            }), (0, hV.jsx)("span", {
+              className: "SecretSantaDistrictLabel",
+              children: ZV(`secretSantaHud:district_${VV}`)
+            }), "greatTree" === VV && (0, hV.jsx)(FX, {
+              on: jV
+            })]
+          }, VV)))
+        }), kV >= 0 && (0, hV.jsxs)("div", {
+          className: "SecretSantaTargetCell",
+          style: {
+            left: kV % 3 * (100 / 3) + "%",
+            top: Math.floor(kV / 3) * (100 / 3) + "%"
+          },
+          children: [(0, hV.jsx)("div", {
+            ref: tV.bindTargetGlow,
+            className: "SecretSantaTargetGlow"
+          }), (0, hV.jsx)("div", {
+            className: "SecretSantaDistrictPulse"
+          }, SV)]
+        }), TV && (0, hV.jsxs)("div", {
+          ref: tV.bindCircleFade,
+          className: "SecretSantaCircleClip",
+          children: [(0, hV.jsx)("div", {
+            className: "SecretSantaCircle",
+            style: {
+              left: `${TV.left}%`,
+              top: `${TV.top}%`,
+              width: `${TV.size}%`,
+              height: `${TV.size}%`
+            }
+          }, TV.contract), (0, hV.jsx)("span", {
+            className: "SecretSantaCircleBadge",
+            style: {
+              left: `${TV.badgeLeft}%`,
+              top: `${TV.badgeTop}%`
+            },
+            children: (0, hV.jsx)(AV.e, {
+              name: mV
+            })
+          }, `badge-${TV.contract}`)]
+        }), (0, hV.jsx)("div", {
+          className: "SecretSantaMinimapArrowClip",
+          children: (0, hV.jsx)("div", {
+            ref: tV.bindArrow,
+            className: "SecretSantaMinimapArrow",
+            children: (0, hV.jsxs)("svg", {
+              viewBox: "0 2 20 20",
+              children: [(0, hV.jsx)("path", {
+                className: "SecretSantaMinimapArrowBody",
+                d: "M10 1.5 14.2 6.4H5.8Z"
+              }), (0, hV.jsx)("circle", {
+                className: "SecretSantaMinimapArrowBody",
+                cx: "10",
+                cy: "12",
+                r: "5"
+              }), (0, hV.jsx)("circle", {
+                className: "SecretSantaMinimapArrowDot",
+                cx: "10",
+                cy: "12",
+                r: "1.8"
+              })]
+            })
+          })
+        }), "lost" === cV && (0, hV.jsxs)("div", {
+          className: "SecretSantaLost",
+          children: [(0, hV.jsx)("span", {
+            className: "SecretSantaLostIcon",
+            children: (0, hV.jsx)(AV.e, {
+              name: "snowflake"
+            })
+          }), (0, hV.jsx)("span", {
+            className: "SmallTextBold",
+            children: ZV("secretSantaHud:lost")
+          })]
+        })]
+      })
+    }));
+
+    function rX(VV) {
+      return Math.min(91, Math.max(9, VV))
+    }
+
+    function WX(VV) {
+      let {
+        bells: XV
+      } = VV;
+      return (0, hV.jsx)("div", {
+        className: gV()("SecretSantaFrost", `Bells-${XV}`),
+        "aria-hidden": "true",
+        children: (0, hV.jsx)("div", {
+          className: "SecretSantaFrostPulse"
+        })
+      })
+    }
+
+    function dX(VV) {
+      let {
+        bells: XV
+      } = VV;
+      const {
+        t: PV
+      } = (0, bV.F)();
+      return (0, hV.jsxs)("span", {
+        className: gV()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${XV}`),
+        children: [(0, hV.jsx)("span", {
+          className: "SecretSantaBell",
+          children: (0, hV.jsx)(AV.e, {
+            name: "bell"
+          })
+        }), " ", PV(2 === XV ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+      })
+    }
+    const aX = [tX, CX, YX];
+
+    function iX(VV) {
+      let {
+        controller: XV
+      } = VV;
+      const PV = (0, LV.j)(iV, XV.getView());
+      return (0, hV.jsxs)(hV.Fragment, {
+        children: [PV.shown && (0, hV.jsx)(WX, {
+          bells: PV.bells
+        }), (0, hV.jsx)("div", {
+          ref: XV.bindFlash,
+          className: "SecretSantaFlash",
+          "aria-hidden": "true"
+        }), (0, hV.jsx)(xV, {
+          controller: XV,
+          naughtyEndsAt: PV.naughtyEndsAt
+        }), PV.shown && (0, hV.jsxs)(hV.Fragment, {
+          children: [(0, hV.jsx)(QX, {
+            controller: XV,
+            status: PV.status,
+            endsAt: PV.endsAt,
+            bells: PV.bells,
+            treeLitAt: PV.treeLitAt,
+            rush: PV.rush,
+            rushBannerAt: PV.rushBannerAt
+          }), (0, hV.jsx)(zX, {
+            controller: XV,
+            market: PV.market,
+            hint: PV.hint,
+            pulse: PV.pulse,
+            treeLightsOn: 0 !== PV.treeLitAt
+          }), (0, hV.jsx)(JV.g, {
+            children: (0, hV.jsx)(wX, {
+              controller: XV,
+              market: PV.market,
+              hint: PV.hint,
+              nextHintAt: PV.nextHintAt,
+              pulse: PV.pulse,
+              rush: PV.rush
+            })
+          })]
+        })]
+      })
+    }
+
+    function zX(VV) {
+      let {
+        controller: XV,
+        market: PV,
+        hint: tV,
+        pulse: pV,
+        treeLightsOn: IV
+      } = VV;
+      const [SV, gV] = (0, fV.useState)(null);
+      return (0, NV.p)(SV, uX), (0, hV.jsx)("div", {
+        ref: gV,
+        className: "SecretSantaMapPanel",
+        children: (0, hV.jsx)(KX, {
+          controller: XV,
+          market: PV,
+          hint: tV,
+          pulse: pV,
+          treeLightsOn: IV
+        })
+      })
+    }
+
+    function uX(VV) {
+      const XV = () => {
+        const XV = VV.getBoundingClientRect();
+        let PV = 0;
+        for (const VV of BX()) VV.left < XV.right && VV.right > XV.left && (PV = Math.max(PV, VV.bottom));
+        const tV = (0, NV.h)(XV.left, XV.right, PV);
+        vX(VV, "--ss-map-top", PV + 6), vX(VV, "--ss-map-bottom", null === tV ? null : (0, NV.e)(VV) - tV + 6)
+      };
+      XV();
+      const PV = DX(XV);
+      return {
+        layout: XV,
+        clear: () => {
+          PV(), VV.style.removeProperty("--ss-map-top"), VV.style.removeProperty("--ss-map-bottom")
+        }
+      }
+    }
+
+    function vX(VV, XV, PV) {
+      const tV = null === PV ? "" : `${Math.ceil(PV)}px`;
+      VV.style.getPropertyValue(XV) !== tV && VV.style.setProperty(XV, tV)
+    }
+
+    function DX(VV) {
+      const XV = document.querySelector(`.${RV.h}`),
+        PV = new ResizeObserver(VV);
+      for (const fV of [document.querySelector(`.${RV.f}`), XV]) fV && PV.observe(fV);
+      const tV = new MutationObserver(VV),
+        pV = null === XV || void 0 === XV ? void 0 : XV.querySelector(".TopRightElementsRight");
+      return pV && tV.observe(pV, {
+        childList: !0,
+        subtree: !0,
+        characterData: !0
+      }), () => {
+        PV.disconnect(), tV.disconnect()
+      }
+    }
+
+    function BX() {
+      const VV = `.${RV.h}`,
+        XV = document.querySelectorAll(`.${RV.f}, ${VV} .TopRightIcon:not(.TopRightTray *), ${VV} .CondensedSocialBarInner`);
+      return Array.from(XV, (VV => VV.getBoundingClientRect())).filter((VV => VV.width > 0 && VV.height > 0))
+    }
+    const QX = (0, fV.memo)((function(VV) {
+      let {
+        controller: XV,
+        status: PV,
+        endsAt: tV,
+        bells: pV,
+        treeLitAt: IV,
+        rush: SV,
+        rushBannerAt: gV
+      } = VV;
+      const {
+        t: jV
+      } = (0, bV.F)(), [ZV, cV] = (0, fV.useState)(null);
+      return function(VV) {
+        (0, fV.useLayoutEffect)((() => {
+          if (!VV) return;
+          const XV = document.documentElement;
+          let PV = 0,
+            tV = window.innerWidth;
+          const pV = () => {
+              VV.style.removeProperty("top");
+              const tV = BX(),
+                pV = Array.from(VV.children).filter((VV => VV instanceof HTMLElement && !aX.some((XV => VV.classList.contains(XV))))),
+                fV = VV.getBoundingClientRect(),
+                IV = pV.map((VV => {
+                  const XV = fV.left + VV.offsetLeft,
+                    PV = fV.top + VV.offsetTop;
+                  return {
+                    left: XV,
+                    right: XV + VV.offsetWidth,
+                    top: PV,
+                    bottom: PV + VV.offsetHeight
+                  }
+                }));
+              let SV = 0;
+              for (let VV = 0; VV < tV.length; VV++) {
+                let VV = SV;
+                for (const XV of IV)
+                  for (const PV of tV) {
+                    XV.left < PV.right + RV.b && XV.right > PV.left - RV.b && XV.top + SV < PV.bottom + 4 && XV.bottom + SV > PV.top && (VV = Math.max(VV, Math.ceil(PV.bottom + 4 - XV.top)))
+                  }
+                if (VV === SV) break;
+                SV = VV
+              }
+              SV > 0 && (VV.style.top = `${VV.getBoundingClientRect().top+SV}px`);
+              const gV = Math.max(0, ...IV.map((VV => VV.bottom - fV.top)));
+              (0, MV.h)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (PV = Math.max(PV, Math.ceil(VV.getBoundingClientRect().top + gV)), XV.style.setProperty("--ss-top-bar-bottom", `${PV}px`))
+            },
+            fV = () => {
+              window.innerWidth !== tV && (tV = window.innerWidth, PV = 0), pV()
+            };
+          pV();
+          const IV = new ResizeObserver(pV);
+          IV.observe(VV);
+          const SV = DX(pV),
+            gV = new MutationObserver((VV => {
+              VV.some((VV => {
+                const XV = VV.target instanceof Element ? VV.target : VV.target.parentElement;
+                return !(null !== XV && void 0 !== XV && XV.closest(".SecretSantaClock"))
+              })) && pV()
+            }));
+          gV.observe(VV, {
+            childList: !0,
+            subtree: !0,
+            characterData: !0
+          });
+          const jV = new MutationObserver((VV => {
+              VV.some((VV => VV.target instanceof Element && VV.target.classList.contains("Chat"))) && pV()
+            })),
+            ZV = document.querySelector(".TopLeftElements");
+          return ZV && jV.observe(ZV, {
+            attributes: !0,
+            attributeFilter: ["class"],
+            subtree: !0
+          }), window.addEventListener("resize", fV), () => {
+            IV.disconnect(), SV(), gV.disconnect(), jV.disconnect(), window.removeEventListener("resize", fV), XV.style.removeProperty("--ss-top-bar-bottom")
+          }
+        }), [VV])
+      }(ZV), (0, hV.jsxs)("div", {
+        ref: cV,
+        className: "SecretSantaTop",
+        children: [(0, hV.jsxs)("div", {
+          className: "SecretSantaTopBar",
+          children: [(0, hV.jsx)(oX, {
+            endsAt: tV,
+            rush: SV
+          }), PV && (0, hV.jsxs)("span", {
+            className: "SecretSantaScore",
+            children: [(0, hV.jsxs)("span", {
+              className: "SecretSantaPoints",
+              children: [(0, hV.jsx)(AV.e, {
+                name: "star"
+              }), " ", PV.santaStatusPoints]
+            }, PV.santaStatusPoints), (0, hV.jsx)("span", {
+              className: "SecretSantaRank",
+              children: jV("secretSantaHud:rank", {
+                rank: PV.santaStatusRank,
+                players: PV.santaStatusPlayers
+              })
+            })]
+          })]
+        }), PV && (0, hV.jsx)(hX, {
+          status: PV,
+          bells: pV,
+          treeLitAt: IV
+        }), (0, hV.jsx)(fX, {
+          controller: XV
+        }), (0, hV.jsx)(EX, {
+          shownAt: gV
+        }), (0, hV.jsx)(UX, {
+          controller: XV
+        })]
+      })
+    }));
+
+    function oX(VV) {
+      let {
+        endsAt: XV,
+        rush: PV
+      } = VV;
+      const tV = (0, yV.g)(XV);
+      return 0 === XV ? (0, hV.jsx)("span", {
+        className: "SecretSantaClock"
+      }) : (0, hV.jsxs)("span", {
+        className: gV()("SecretSantaClock", {
+          Rush: PV,
+          Urgent: tV <= 30
+        }),
+        children: [(0, hV.jsx)(AV.e, {
+          name: "stopwatch",
+          className: "SecretSantaClockIcon",
+          "aria-hidden": "true"
+        }), (0, hV.jsx)("span", {
+          className: "SecretSantaClockBeat",
+          children: (0, yV.c)(tV)
+        }, PV ? tV : void 0)]
+      })
+    }
+    const hX = (0, fV.memo)((function(VV) {
+      let {
+        status: XV,
+        bells: PV,
+        treeLitAt: tV
+      } = VV;
+      const {
+        t: pV
+      } = (0, bV.F)(), fV = Math.min(2, Math.max(0, XV.santaStatusHunters)), IV = XV.santaStatusScarf, SV = (0, hV.jsx)(kX, {
+        scarf: IV,
+        hat: XV.santaStatusHat
+      });
+      let gV = (0, hV.jsx)("span", {
+        children: LX(pV("secretSantaHud:youWearLook", {
+          look: gX
+        }), SV)
+      });
+      if (XV.santaStatusKnown) {
+        const VV = XV.santaStatusHatKnown ? LX(pV("secretSantaHud:spottedLook", {
+          look: gX
+        }), SV) : LX(pV("secretSantaHud:spottedScarf", {
+          scarf: gX
+        }), (0, hV.jsx)(ZX, {
+          scarf: IV
+        }));
+        gV = (0, hV.jsxs)("span", {
+          className: "SecretSantaSpotted",
+          children: [(0, hV.jsx)(AV.e, {
+            name: "eye"
+          }), " ", VV]
+        })
+      }
+      let jV = null;
+      return 0 !== tV ? jV = (0, hV.jsx)(OX, {
+        litAt: tV,
+        hunters: fV
+      }) : 0 !== PV ? jV = (0, hV.jsx)(dX, {
+        bells: PV
+      }) : fV > 0 && (jV = (0, hV.jsxs)("span", {
+        className: "SecretSantaHuntedBanner",
+        children: [(0, hV.jsx)(AV.e, {
+          name: "eyes",
+          "aria-hidden": "true"
+        }), " ", pV(1 === fV ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, hV.jsxs)("div", {
+        className: "SecretSantaYouTab",
+        children: [jV, gV]
+      }, fV)
+    }));
+    var qX = PV(3333);
+    const GX = [226, 36, 52],
+      JX = [246, 250, 255],
+      NX = [168, 214, 255],
+      RX = [24, 24, 28],
+      MX = [44, 44, 50],
+      AX = [112, 112, 122],
+      yX = [255, 112, 36];
+
+    function xX(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return [{
+        timeFraction: 0,
+        minColor: [VV[0], VV[1], VV[2], PV],
+        maxColor: [XV[0], XV[1], XV[2], PV]
+      }, {
+        timeFraction: 1,
+        minColor: [VV[0], VV[1], VV[2], 0],
+        maxColor: [XV[0], XV[1], XV[2], 0]
+      }]
+    }
+
+    function HX(VV, XV, PV) {
+      let [tV, pV, fV] = VV;
+      return {
+        pos1: [tV - XV, pV, fV - XV],
+        pos2: [tV + XV, pV + PV, fV + XV]
+      }
+    }
+
+    function mX(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const PV = .45 * XV;
+      return [{
+        texture: "square_particle",
+        ...HX(VV, PV, 1.4 * XV),
+        dir1: [-.7, .5, -.7],
+        dir2: [.7, 1.4, .7],
+        minEmitPower: .5,
+        maxEmitPower: 1,
+        minLifeTime: .8,
+        maxLifeTime: 1.4,
+        minSize: .18 * XV,
+        maxSize: .34 * XV,
+        manualEmitCount: Math.round(26 * XV),
+        gravity: [0, .6, 0],
+        velocityGradients: [{
+          timeFraction: 0,
+          factor: 1,
+          factor2: 1
+        }, {
+          timeFraction: 1,
+          factor: .2,
+          factor2: .3
+        }],
+        colorGradients: xX(MX, AX, .95),
+        hideDist: 48,
+        blendMode: qX.g.Standard
+      }, {
+        texture: "square_particle",
+        ...HX(VV, .6 * PV, 1.2 * XV),
+        dir1: [-1.4, 1.2, -1.4],
+        dir2: [1.4, 2.6, 1.4],
+        minEmitPower: 1.2,
+        maxEmitPower: 2,
+        minLifeTime: .6,
+        maxLifeTime: 1,
+        minSize: .1,
+        maxSize: .18,
+        manualEmitCount: Math.round(14 * XV),
+        gravity: [0, -14, 0],
+        velocityGradients: [{
+          timeFraction: 0,
+          factor: 1,
+          factor2: 1
+        }],
+        colorGradients: [{
+          timeFraction: 0,
+          minColor: [RX[0], RX[1], RX[2], 1],
+          maxColor: [58, 52, 48, 1]
+        }, {
+          timeFraction: 1,
+          minColor: [RX[0], RX[1], RX[2], 1],
+          maxColor: [58, 52, 48, 1]
+        }],
+        hideDist: 48,
+        blendMode: qX.g.Standard
+      }, {
+        texture: "glint",
+        ...HX(VV, .7 * PV, 1.2 * XV),
+        dir1: [-.8, .8, -.8],
+        dir2: [.8, 2, .8],
+        minEmitPower: .6,
+        maxEmitPower: 1.2,
+        minLifeTime: .4,
+        maxLifeTime: .8,
+        minSize: .06,
+        maxSize: .14,
+        manualEmitCount: Math.round(6 * XV),
+        gravity: [0, 1, 0],
+        velocityGradients: [{
+          timeFraction: 0,
+          factor: 1,
+          factor2: 1
+        }],
+        colorGradients: xX(yX, GX),
+        hideDist: 48,
+        blendMode: qX.g.Add
+      }]
+    }
+
+    function VP(VV, XV) {
+      return {
+        texture: "glint",
+        ...HX(VV, .9, 1.9),
+        dir1: [-.5, .6, -.5],
+        dir2: [.5, 1.6, .5],
+        minEmitPower: .6,
+        maxEmitPower: 1.2,
+        minLifeTime: .8,
+        maxLifeTime: 1.5,
+        minSize: .05,
+        maxSize: .13,
+        manualEmitCount: XV,
+        gravity: [0, .4, 0],
+        velocityGradients: [{
+          timeFraction: 0,
+          factor: 1,
+          factor2: 1
+        }],
+        colorGradients: xX(JX, NX),
+        hideDist: 16,
+        blendMode: qX.g.Add
+      }
+    }
+    var XP = PV(112);
+    const PP = "harp_pling",
+      tP = "cloth1",
+      pP = [
+        [0, .55, 1],
+        [110, .55, 1.5]
+      ],
+      fP = [
+        [0, .5, 1],
+        [85, .5, 1.26],
+        [170, .5, 1.5],
+        [255, .45, 2]
+      ],
+      IP = [
+        [0, .5, 1.5],
+        [85, .45, 2]
+      ],
+      SP = [
+        [0, .4, .75],
+        [170, .4, .63]
+      ],
+      gP = "keysJingle",
+      jP = [
+        [],
+        [
+          [.45, 1]
+        ],
+        [
+          [.7, 1.25],
+          [.4, 1.6]
+        ]
+      ],
+      ZP = [.6, 1.35],
+      cP = [
+        [0, .5, 1],
+        [70, .5, 1.26],
+        [140, .5, 1.5],
+        [210, .5, 2],
+        [280, .45, 2.52]
+      ];
+
+    function bP(VV, XV) {
+      return 1 === XV ? VV : {
+        ...VV,
+        manualEmitCount: Math.max(1, Math.round(VV.manualEmitCount * XV))
+      }
+    }
+    class kP {
+      constructor(VV, XV) {
+        this.api = VV, this.localPlayerId = XV, this.layers = [{
+          sound: null,
+          volume: 0,
+          target: 0,
+          rate: 1
+        }, {
+          sound: null,
+          volume: 0,
+          target: 0,
+          rate: 1
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, XP.isMobile)() ? .6 : 1, VV.preloadSounds([PP, gP, tP])
+      }
+      reset() {
+        this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.rush = !1, this.setBells(0)
+      }
+      receiveHint(VV) {
+        const XV = this.hint;
+        this.hint = VV, "none" !== VV.santaHintState && (XV && XV.santaHintContract === VV.santaHintContract ? null === XV.santaHintScarf && null !== VV.santaHintScarf ? this.play(fP) : null === XV.santaHintHat && null !== VV.santaHintHat && this.play(IP) : this.play(pP))
+      }
+      receiveStatus(VV) {
+        (VV.santaStatusKnown && !this.spotted || VV.santaStatusHatKnown && !this.hatSpotted) && this.play(SP), this.spotted = VV.santaStatusKnown, this.hatSpotted = VV.santaStatusHatKnown;
+        const XV = !0 === VV.santaStatusRush;
+        if (XV !== this.rush) {
+          if (this.rush = XV, XV) {
+            const [VV, XV] = ZP;
+            this.api.playSound(this.localPlayerId, gP, VV, XV), this.play(cP)
+          }
+          this.setBells(this.bells)
+        }
+      }
+      wrapStarted() {
+        this.api.playSound(this.localPlayerId, tP, .5, 1.2)
+      }
+      setBells(VV) {
+        this.bells = VV;
+        const XV = jP[VV],
+          [PV, tV] = this.rush ? [1.25, 1.2] : [1, 1];
+        this.layers.forEach(((VV, pV) => {
+          var fV;
+          const [IV, SV] = null !== (fV = XV[pV]) && void 0 !== fV ? fV : [0, 1], gV = Math.min(1, IV * PV), jV = SV * tV;
+          var ZV;
+          (0 === gV && VV.target > 0 && VV.sound && this.stopLater(VV), VV.target = gV, gV > 0 && jV !== VV.rate) && (VV.rate = jV, null === (ZV = VV.sound) || void 0 === ZV || ZV.rate(jV))
         }))
       }
+      receiveFx(VV) {
+        let {
+          santaFxKind: XV,
+          santaFxAt: PV
+        } = VV;
+        if (this.api.particlesEnabled())
+          if ("caughtSanta" === XV) PV && this.burst(mX(PV));
+          else if ("toTunnel" === XV) this.later(300, (() => {
+          const [VV, XV, PV] = this.ahead();
+          this.burst([VP([VV, XV - 1, PV], 36)])
+        }));
+        else {
+          const [VV, XV, PV] = this.ahead();
+          this.burst(mX([VV, XV - .6, PV], .8))
+        }
+      }
+      frame(VV) {
+        const {
+          cameraPosition: XV,
+          cameraDirection: PV
+        } = VV;
+        this.camera[0] = XV[0], this.camera[1] = XV[1], this.camera[2] = XV[2], this.look[0] = PV[0], this.look[1] = PV[1], this.look[2] = PV[2];
+        const tV = performance.now(),
+          pV = Math.min(.1, (tV - (this.lastFrameAt || tV)) / 1e3);
+        this.lastFrameAt = tV;
+        for (const IV of this.layers) {
+          if (0 === IV.volume && 0 === IV.target && !IV.sound) continue;
+          IV.target > 0 && !IV.sound && (IV.sound = this.api.playSound(this.localPlayerId, gP, 0, IV.rate, void 0, !0));
+          const VV = (IV.target > IV.volume ? 3 : 1.2) * pV;
+          var fV;
+          if (IV.volume = IV.target > IV.volume ? Math.min(IV.target, IV.volume + VV) : Math.max(IV.target, IV.volume - VV), IV.volume <= 0 && 0 === IV.target) this.silence(IV);
+          else null === (fV = IV.sound) || void 0 === fV || fV.setRelativeVolume(IV.volume)
+        }
+      }
       dispose() {
-        this.root.remove(), this.splats = []
+        for (const VV of this.timers) window.clearTimeout(VV);
+        this.timers.clear();
+        for (const VV of this.layers) VV.target = 0, this.silence(VV)
+      }
+      silence(VV) {
+        var XV;
+        null === (XV = VV.sound) || void 0 === XV || XV.stop(), VV.sound = null, VV.volume = 0
+      }
+      stopLater(VV) {
+        const XV = VV.sound,
+          PV = window.setTimeout((() => {
+            this.timers.delete(PV), VV.sound === XV && 0 === VV.target && this.silence(VV)
+          }), VV.volume / 1.2 * 1e3 + 150);
+        this.timers.add(PV)
+      }
+      ahead() {
+        const [VV, XV, PV] = this.camera, [tV, pV, fV] = this.look;
+        return [VV + 1.8 * tV, XV + 1.8 * pV - .35, PV + 1.8 * fV]
+      }
+      later(VV, XV) {
+        const PV = window.setTimeout((() => {
+          this.timers.delete(PV), XV()
+        }), VV);
+        this.timers.add(PV)
+      }
+      play(VV) {
+        for (const [XV, PV, tV] of VV) 0 === XV ? this.api.playSound(this.localPlayerId, PP, PV, tV) : this.later(XV, (() => {
+          this.api.playSound(this.localPlayerId, PP, PV, tV)
+        }))
+      }
+      burst(VV) {
+        for (const XV of VV) this.api.playParticleEffect(bP(XV, this.particleShare))
       }
     }
-    const hj = function(FF, jF, pF, HF) {
+    class LP {
+      constructor(VV) {
+        this.api = VV, this.wait = null
+      }
+      Oc(VV) {
+        const XV = performance.now();
+        this.wait = {
+          min: VV.santaFlyoverMin,
+          max: VV.santaFlyoverMax,
+          start: VV.santaFlyoverStart,
+          until: XV + VV.santaFlyoverWaitMs,
+          loadedAt: null,
+          settledFrames: 0,
+          lastFrameAt: XV
+        }
+      }
+      frame(VV) {
+        const XV = this.wait;
+        if (!XV) return;
+        const PV = performance.now(),
+          tV = PV - XV.lastFrameAt;
+        XV.lastFrameAt = PV, PV > XV.until ? this.wait = null : null !== XV.loadedAt ? (XV.settledFrames = tV <= 60 ? XV.settledFrames + 1 : 0, XV.settledFrames >= 6 && PV - XV.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : VV && this.isLoaded(XV, VV) && (XV.loadedAt = PV)
+      }
+      isLoaded(VV, XV) {
+        let {
+          min: PV,
+          max: pV,
+          start: fV
+        } = VV;
+        if (XV[0] < PV[0] || XV[0] > pV[0] || XV[2] < PV[2] || XV[2] > pV[2]) return !1;
+        const IV = tV.e.wc,
+          SV = VV => VV.map((VV => Math.floor(VV / IV))),
+          gV = [SV(XV), SV(fV)],
+          [jV, ZV] = [SV(PV), SV(pV)];
+        for (let tV = jV[0]; tV <= ZV[0]; tV++)
+          for (let VV = jV[1]; VV <= ZV[1]; VV++)
+            for (let XV = jV[2]; XV <= ZV[2]; XV++) {
+              if (gV.some((PV => {
+                  let [pV, fV, IV] = PV;
+                  return (tV - pV) ** 2 + (VV - fV) ** 2 + (XV - IV) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(tV * IV, VV * IV, XV * IV)) return !1
+            }
+        return !0
+      }
+    }
+    var TP = PV(41833),
+      wP = PV(1470);
+    class nP {
+      constructor(VV) {
+        this.api = VV, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.gc()
+        }), 5e3), this.resized = () => {
+          null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
+            this.timer = null, this.gc()
+          }), 400)
+        }, window.addEventListener("resize", this.resized), this.gc()
+      }
+      resend() {
+        this.sent = null, this.gc()
+      }
+      dispose() {
+        window.removeEventListener("resize", this.resized), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
+      }
+      gc() {
+        var VV, XV, PV;
+        const tV = (0, wP.O)().gameRender(),
+          pV = null !== (VV = null === (XV = null !== (PV = null === tV || void 0 === tV ? void 0 : tV.backing) && void 0 !== PV ? PV : null === tV || void 0 === tV ? void 0 : tV.canvas) || void 0 === XV ? void 0 : XV.width) && void 0 !== VV ? VV : 0;
+        if (pV <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const fV = window.innerWidth / window.innerHeight,
+          IV = (0, TP.c)(pV),
+          SV = this.sent;
+        if (SV && Math.abs(fV / SV.aspect - 1) < .02 && Math.abs(IV / SV.tagScale - 1) < .02) return;
+        this.sent = {
+          aspect: fV,
+          tagScale: IV
+        };
+        const gV = {
+          santaViewAspect: fV,
+          santaTagScale: IV
+        };
+        this.api.sendMessageToServer("secretSantaView", gV)
+      }
+    }
+    var eP = PV(42107);
+    const sP = [20, 9, 20],
+      YP = [8, 12],
+      UP = .3,
+      CP = [.05, .13],
+      lP = {
+        kind: "smokePuff"
+      },
+      EP = [245, 250, 255],
+      OP = {
+        yc: 900,
+        perS: 80
+      },
+      FP = {
+        yc: 360,
+        perS: 34
+      };
+    class KP {
+      constructor(VV) {
+        this.api = VV, this.tier = (0, XP.isMobile)() ? FP : OP, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0
+      }
+      onAfterRender(VV) {
+        const XV = performance.now(),
+          PV = 0 === this.lastMs ? 0 : Math.min(XV - this.lastMs, 250) / 1e3;
+        if (this.lastMs = XV, !this.api.particlesEnabled()) return void this.dispose();
+        const tV = Math.hypot(VV[0] - this.last[0], VV[1] - this.last[1], VV[2] - this.last[2]) > 20;
+        if (this.last[0] = VV[0], this.last[1] = VV[1], this.last[2] = VV[2], tV && this.dispose(), (tV || XV >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = XV + 250, this.roofed = this.hasRoof(VV)), this.roofed) return void(this.budget = 0);
+        const pV = this.at;
+        let fV;
+        pV[0] = VV[0], pV[1] = VV[1] + 7, pV[2] = VV[2], this.system ? (this.budget = Math.min(this.budget + this.tier.perS * PV, this.tier.perS / 4), fV = Math.floor(this.budget), this.budget -= fV) : (this.system = this.api.createParticles(this.opts(), {
+          pos: pV,
+          half: sP
+        }), fV = Math.floor(this.tier.yc / 2)), fV > 0 && (this.system.moveTo(pV, sP), this.system.emit(fV))
+      }
+      dispose() {
+        var VV;
+        null === (VV = this.system) || void 0 === VV || VV.dispose(), this.system = null
+      }
+      hasRoof(VV) {
+        let [XV, PV, tV] = VV;
+        const pV = Math.floor(XV),
+          fV = Math.floor(tV);
+        let IV = 0;
+        for (let SV = Math.floor(PV) + 1; SV <= Math.floor(PV) + 16; SV++)
+          if (IV = this.api.isSolidToPlayerBlockId(this.api.getBlockId(pV, SV, fV)) ? IV + 1 : 0, IV >= 4) return !0;
+        return !1
+      }
+      opts() {
+        const [VV, XV, PV] = EP;
+        return {
+          texture: lP,
+          yc: this.tier.yc,
+          minLifeTime: YP[0] / eP.c,
+          maxLifeTime: YP[1] / eP.c,
+          minEmitPower: 1.1 * eP.c * .8,
+          maxEmitPower: 1.1 * eP.c * 1.2,
+          minSize: CP[0],
+          maxSize: CP[1],
+          emitRate: 0,
+          gravity: [0, 0, 0],
+          dir1: [-.3, -1, -.3],
+          dir2: [UP, -1, UP],
+          colorGradients: [{
+            timeFraction: 0,
+            minColor: [VV, XV, PV, 0]
+          }, {
+            timeFraction: .12,
+            minColor: [VV, XV, PV, .9]
+          }, {
+            timeFraction: .85,
+            minColor: [VV, XV, PV, .9]
+          }, {
+            timeFraction: 1,
+            minColor: [VV, XV, PV, 0]
+          }],
+          blendMode: qX.g.Standard
+        }
+      }
+    }
+    var rP = PV(39482);
+    const WP = [{
+        icon: "user-secret",
+        title: "secretSantaHud:introHideTitle",
+        line: "secretSantaHud:introHide"
+      }, {
+        icon: "gift",
+        title: "secretSantaHud:introFindTitle",
+        line: "secretSantaHud:introFind"
+      }, {
+        icon: "eyes",
+        title: "secretSantaHud:introWatchTitle",
+        line: "secretSantaHud:introWatch"
+      }],
+      dP = (0, fV.memo)((function() {
+        const {
+          t: VV
+        } = (0, bV.F)();
+        return (0, hV.jsxs)("div", {
+          className: "SecretSantaIntroSteps",
+          children: [WP.map((XV => {
+            let {
+              icon: PV,
+              title: tV,
+              line: pV
+            } = XV;
+            return (0, hV.jsxs)("div", {
+              className: "SecretSantaIntroStep",
+              children: [(0, hV.jsx)("span", {
+                className: "SecretSantaIntroBadge",
+                children: (0, hV.jsx)(AV.e, {
+                  name: PV
+                })
+              }), (0, hV.jsxs)("span", {
+                className: "SecretSantaIntroText",
+                children: [(0, hV.jsx)("span", {
+                  className: "SecretSantaIntroTitle",
+                  children: VV(tV)
+                }), (0, hV.jsx)("span", {
+                  className: "SecretSantaIntroLine",
+                  children: VV(pV)
+                })]
+              })]
+            }, tV)
+          })), (0, hV.jsxs)("div", {
+            className: "SecretSantaIntroCoal",
+            children: [(0, hV.jsx)(AV.e, {
+              name: "coins",
+              fixedWidth: !0
+            }), (0, hV.jsx)("span", {
+              children: VV("secretSantaHud:introCoal")
+            })]
+          })]
+        })
+      })),
+      aP = "secretSantaIntroShown";
+    class iP {
+      constructor() {
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = VV => {
+          this.element = VV, this.drawn = -1, this.drawnClosable = !1
+        }
+      }
+      isFirstMatches() {
+        return this.introCount() < 3
+      }
+      receiveFlyover(VV) {
+        this.armedUntil = performance.now() + VV + 3e3
+      }
+      close() {
+        const VV = performance.now();
+        this.closable(VV) && this.fadeOut(VV, 1)
+      }
+      frame(VV) {
+        const XV = performance.now(),
+          PV = this.snowAlpha(XV);
+        if ("off" === this.stage) {
+          if (!(PV >= 1 && (!VV || XV < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", XV)
+        }
+        const tV = Math.min(1, (XV - this.stageAt) / 300);
+        if ("hold" === this.stage) {
+          if (PV >= 1) return void this.draw(tV);
+          if (!(XV < this.armedUntil)) return PV > 0 ? void this.draw(tV * PV) : (this.setStage("off", XV), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(XV, tV)
+        }
+        if ("intro" === this.stage) {
+          if (this.drawClosable(this.closable(XV)), this.snowCleared ||= PV <= 0, !(XV >= this.introUntil || this.snowCleared && PV > 0)) return void this.draw(tV);
+          this.fadeOut(XV, this.drawn)
+        }
+        const pV = this.outFrom * (1 - (XV - this.stageAt) / 200);
+        pV <= 0 && this.setStage("off", XV), this.draw(Math.max(0, pV))
+      }
+      closable(VV) {
+        return "intro" === this.stage && VV - this.stageAt >= 1e3
+      }
+      setStage(VV, XV) {
+        this.stage = VV, this.stageAt = XV, this.drawClosable(!1)
+      }
+      startIntro(VV, XV) {
+        const PV = this.introCount();
+        cV.l.setItem(aP, PV + 1), this.introUntil = VV + (PV < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", VV), this.stageAt = VV - 300 * XV
+      }
+      fadeOut(VV, XV) {
+        this.outFrom = Math.max(0, XV), this.setStage("out", VV)
+      }
+      introCount() {
+        var VV;
+        return null !== (VV = cV.l.getItem(aP)) && void 0 !== VV ? VV : 0
+      }
+      snowAlpha(VV) {
+        var XV, PV, tV, pV;
+        (null === (XV = this.fade) || void 0 === XV || !XV.isConnected) && VV - this.fadeLookedAt >= 250 && (this.fadeLookedAt = VV, this.fade = document.querySelector(`[${rP.c}]`));
+        const fV = null === (PV = this.fade) || void 0 === PV ? void 0 : PV.style;
+        if (!fV || "none" === fV.display) return 0;
+        const IV = null !== (tV = null === (pV = fV.backgroundColor.match(/\d+/g)) || void 0 === pV ? void 0 : pV.slice(0, 3).map(Number)) && void 0 !== tV ? tV : [];
+        return 3 === IV.length && IV.every((VV => VV >= 200)) && Number(fV.opacity) || 0
+      }
+      draw(VV) {
+        const XV = Math.round(100 * VV) / 100;
+        this.element && XV !== this.drawn && (this.drawn = XV, this.element.style.opacity = String(XV), this.element.style.display = XV > 0 ? "flex" : "none")
+      }
+      drawClosable(VV) {
+        this.element && VV !== this.drawnClosable && (this.drawnClosable = VV, this.element.classList.toggle("Closable", VV))
+      }
+    }
+    const zP = (0, fV.memo)((function(VV) {
+        let {
+          controller: XV
+        } = VV;
+        const {
+          t: PV
+        } = (0, bV.F)(), {
+          isTouchScreen: tV
+        } = (0, jV.k)(["isTouchScreen"]), pV = (0, ZV.x)();
+        return (0, fV.useEffect)((() => {
+          const VV = () => {
+            XV.close()
+          };
+          return window.addEventListener("pointerdown", VV, !0), () => {
+            window.removeEventListener("pointerdown", VV, !0)
+          }
+        }), [XV]), (0, hV.jsx)("div", {
+          ref: XV.bind,
+          className: "SecretSantaSnowTitle",
+          "data-camera-keeper": "",
+          "aria-hidden": "true",
+          children: (0, hV.jsxs)("div", {
+            className: "SecretSantaSnowTitleCard",
+            children: [(0, hV.jsxs)("div", {
+              className: "SecretSantaSnowTitleName",
+              children: [(0, hV.jsx)(AV.e, {
+                name: "hat-santa",
+                className: "SecretSantaSnowTitleIcon"
+              }), PV("secretSantaHud:titleName")]
+            }), (0, hV.jsx)(dP, {}), !pV && (0, hV.jsxs)("div", {
+              className: "SecretSantaSnowTitleClose",
+              children: [(0, hV.jsx)(AV.e, {
+                name: tV ? "hand-back-point-up" : "computer-mouse"
+              }), PV(tV ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+            })]
+          })
+        })
+      })),
+      uP = "SecretSantaMode",
+      vP = tV.e.Ln * tV.e.playerEyeToHeightRatio;
+
+    function DP(VV) {
+      document.body.classList.toggle("SecretSantaPodium", VV)
+    }
+    const BP = function(VV, XV, PV, tV) {
       let {
-        localPlayerId: oF
-      } = HF;
-      const vF = new YF;
-      let KF = null,
-        zF = null,
-        CF = null;
-      const qF = new Rj(vF);
-      let gF = null,
-        iF = null;
+        localPlayerId: pV
+      } = tV;
+      const SV = new QV((() => {
+          var VV;
+          null === (VV = TV) || void 0 === VV || VV.wrapStarted()
+        })),
+        gV = new iP,
+        jV = [0, 0, 0];
+      let ZV = null;
+      const cV = [0, 0, 0],
+        bV = [0, 0, 0];
+      let kV = null,
+        LV = null,
+        TV = null,
+        wV = null,
+        nV = null,
+        eV = null,
+        sV = null;
+      const YV = VV => {
+          kV && null !== VV && VV !== pV && !sV && (sV = {
+            target: VV,
+            at: performance.now(),
+            first: null
+          })
+        },
+        UV = (VV, XV) => {
+          sV = null, SV.pressGift(VV.at, XV) && (ZV = VV.target)
+        },
+        CV = (VV, XV) => {
+          if (null === ZV) return;
+          if (!VV.readDrawnPosition(ZV, cV)) return void(ZV = null);
+          bV[0] = XV[0], bV[1] = XV[1] + vP, bV[2] = XV[2];
+          const PV = Math.hypot(cV[0] - XV[0], cV[1] - XV[1], cV[2] - XV[2]);
+          SV.aimAtWrap(function(VV, XV, PV) {
+            const tV = PV[0] - VV[0],
+              pV = PV[2] - VV[2],
+              fV = Math.hypot(XV[0], XV[2]);
+            let IV = VV[1];
+            const SV = fV > 0 ? (tV * XV[0] + pV * XV[2]) / fV : 0;
+            SV > 0 && (IV += XV[1] / fV * SV), IV = Math.max(PV[1], Math.min(PV[1] + 1.8, IV));
+            const gV = [tV, IV - VV[1], pV],
+              jV = Math.hypot(gV[0], gV[1], gV[2]),
+              ZV = Math.hypot(XV[0], XV[1], XV[2]);
+            if (0 === jV || 0 === ZV) return 0;
+            const cV = (gV[0] * XV[0] + gV[1] * XV[1] + gV[2] * XV[2]) / (jV * ZV);
+            return 180 * Math.acos(Math.max(-1, Math.min(1, cV))) / Math.PI
+          }(bV, VV.getActionRay().direction, cV), PV) || (ZV = null)
+        },
+        lV = (VV, XV, PV) => {
+          const tV = [0, 0, 0];
+          PV && VV.readDrawnPosition(XV.target, tV) ? XV.first ? UV(XV, function(VV, XV, PV, tV) {
+            const pV = PV[0] - VV[0],
+              fV = PV[1] - VV[1],
+              IV = PV[2] - VV[2],
+              SV = Math.hypot(pV, fV, IV);
+            return 0 === SV || tV <= 0 ? {
+              distance: SV,
+              awaySpeed: 0
+            } : {
+              distance: SV,
+              awaySpeed: (pV * (PV[0] - XV[0]) + fV * (PV[1] - XV[1]) + IV * (PV[2] - XV[2])) / SV / tV
+            }
+          }(PV, XV.first.pos, tV, (performance.now() - XV.first.at) / 1e3)) : XV.first = {
+            pos: tV,
+            at: performance.now()
+          } : UV(XV, null)
+        };
       return {
-        onCreate: FF => {
-          gF = FF, KF = new Cj(FF, oF, vF), zF = new Wj(FF, oF, vF), CF = new Dj(FF), iF = (0, tF.P)((0, WF.createElement)(cF, {
-            store: vF,
-            reticle: KF,
-            markers: zF
-          }))
+        onCreate: VV => {
+          kV = VV, document.body.classList.add(uP), TV = new kP(VV, pV), wV = new KP(VV), nV = new LP(VV), eV = new nP(VV), LV = (0, IV.U)((0, fV.createElement)(fV.Fragment, null, (0, fV.createElement)(iX, {
+            controller: SV
+          }), (0, fV.createElement)(GV, {
+            controller: SV
+          }), (0, fV.createElement)(zP, {
+            controller: gV
+          })))
         },
         onClose: () => {
-          var FF, jF, pF, HF;
-          null === (FF = iF) || void 0 === FF || FF(), null === (jF = KF) || void 0 === jF || jF.dispose(), KF = null, null === (pF = zF) || void 0 === pF || pF.dispose(), zF = null, null === (HF = CF) || void 0 === HF || HF.dispose(), CF = null, qF.dispose(), gF = null
+          var VV, XV, PV, tV;
+          document.body.classList.remove(uP), DP(!1), null === (VV = LV) || void 0 === VV || VV(), LV = null, SV.dispose(), null === (XV = TV) || void 0 === XV || XV.dispose(), TV = null, null === (PV = wV) || void 0 === PV || PV.dispose(), wV = null, nV = null, null === (tV = eV) || void 0 === tV || tV.dispose(), eV = null, kV = null
         },
-        onAfterRender: (FF, jF) => {
-          var pF, HF, vF;
-          null === (pF = KF) || void 0 === pF || pF.frame(), null === (HF = zF) || void 0 === HF || HF.frame(jF), null === (vF = CF) || void 0 === vF || vF.frame(jF), gF && qF.onAfterRender(gF, gF.getPositionView(oF))
+        onPlayerAltAction: (VV, XV, PV, tV, pV, fV) => {
+          YV(fV)
         },
-        onPlayerClick: FF => {
-          var jF;
-          FF === oF && (null === (jF = KF) || void 0 === jF || jF.tapped())
+        onPlayerAttackEntity: (VV, XV) => {
+          YV(XV)
         },
-        onReceivedMessageFromServer: (FF, jF) => {
-          switch (FF) {
-            case "fortsRound":
-              vF.receiveRound(jF);
-              break;
-            case "fortsSelf":
-              vF.receiveSelf(jF);
-              break;
-            case "fortsToast":
-              vF.receiveToast(jF);
-              break;
-            case "fortsHit": {
-              var pF, HF;
-              const FF = jF;
-              null === (pF = KF) || void 0 === pF || pF.hit(FF), null === (HF = CF) || void 0 === HF || HF.add(FF[4], [FF[5], FF[6], FF[7]], FF[1]);
-              break
-            }
-            case "fortsFrozenBy":
-              vF.receiveFrozenBy(jF);
-              break;
-            case "fortsMarkers":
-              vF.receiveMarkers(jF);
-              break;
-            case "fortsBoard":
-              vF.receiveBoard(jF);
-              break;
-            case "fortsItem":
-              vF.receiveItem(jF);
-              break;
-            case "fortsRoundEnd":
-              vF.receiveRoundEnd(jF)
+        onAfterRender: (VV, XV) => {
+          var PV, tV, fV, IV;
+          const ZV = null !== (PV = kV) && void 0 !== PV && PV.readDrawnPosition(pV, jV) ? jV : null;
+          sV && kV && lV(kV, sV, ZV), kV && ZV && CV(kV, ZV), SV.frame(XV.cameraHeading, ZV), null === (tV = TV) || void 0 === tV || tV.frame(XV), null === (fV = wV) || void 0 === fV || fV.onAfterRender(XV.cameraPosition), null === (IV = nV) || void 0 === IV || IV.frame(ZV), gV.frame(SV.getView().shown)
+        },
+        onReceivedMessageFromServer: (VV, XV) => {
+          var PV;
+          if ("secretSantaHint" === VV) SV.receiveHint(XV), null === (PV = TV) || void 0 === PV || PV.receiveHint(XV);
+          else if ("secretSantaStatus" === VV) {
+            var tV;
+            SV.receiveStatus(XV), null === (tV = TV) || void 0 === tV || tV.receiveStatus(XV)
+          } else if ("secretSantaWrap" === VV) {
+            sV && UV(sV, null);
+            const {
+              santaWrapMs: VV,
+              santaWrapDone: PV
+            } = XV;
+            SV.receiveWrap(VV, PV)
+          } else if ("secretSantaMarket" === VV) {
+            var pV;
+            null === (pV = TV) || void 0 === pV || pV.reset(), SV.receiveMarket(XV)
+          } else if ("secretSantaBells" === VV) {
+            var fV;
+            const {
+              santaBellsLevel: VV
+            } = XV;
+            SV.receiveBells(VV), null === (fV = TV) || void 0 === fV || fV.setBells(VV)
+          } else if ("secretSantaFx" === VV) {
+            var IV;
+            const VV = XV;
+            "toTunnel" === VV.santaFxKind && SV.snowBlink(), null === (IV = TV) || void 0 === IV || IV.receiveFx(VV)
+          } else if ("secretSantaTip" === VV) SV.tips.Oc(XV.santaTipMoment);
+          else if ("secretSantaFlyover" === VV) {
+            var jV, ZV;
+            if (null === (jV = nV) || void 0 === jV || jV.Oc(XV), gV.receiveFlyover(XV.santaFlyoverWaitMs), gV.isFirstMatches()) null === (ZV = kV) || void 0 === ZV || ZV.sendMessageToServer("secretSantaLongIntro", null)
+          } else if ("secretSantaPodium" === VV) {
+            const {
+              santaPodiumShown: VV
+            } = XV;
+            var cV;
+            if (DP(VV), !VV) null === (cV = eV) || void 0 === cV || cV.resend()
           }
         }
       }
+    }
+  },
+  42107: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => tV,
+      f: () => fV
+    });
+    const tV = 1 / .6,
+      pV = {
+        kind: "smokePuff"
+      };
+    class fV {
+      constructor(VV, XV, PV) {
+        this.style = VV, this.yc = XV, this.half = PV, this.particles = null, this.lastFrame = -1
+      }
+      emit(VV, XV, PV) {
+        let fV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return PV !== this.lastFrame && (this.lastFrame = PV, this.particles || (this.particles = VV.createParticles(function(VV, XV) {
+          const [
+            [PV, fV, IV],
+            [SV, gV, jV]
+          ] = VV.colours;
+          return {
+            texture: VV.soft ? pV : "square_particle",
+            yc: XV,
+            minLifeTime: VV.life[0] / tV,
+            maxLifeTime: VV.life[1] / tV,
+            minEmitPower: VV.power[0] * tV,
+            maxEmitPower: VV.power[1] * tV,
+            minSize: VV.size[0],
+            maxSize: VV.size[1],
+            emitRate: 0,
+            gravity: [0, VV.lift * tV * tV, 0],
+            dir1: [-VV.spread, 1, -VV.spread],
+            dir2: [VV.spread, 1, VV.spread],
+            colorGradients: [{
+              timeFraction: 0,
+              minColor: [PV, fV, IV, VV.alpha],
+              maxColor: [SV, gV, jV, VV.alpha]
+            }, {
+              timeFraction: 1,
+              minColor: [PV, fV, IV, 0],
+              maxColor: [SV, gV, jV, 0]
+            }],
+            blendMode: VV.blendMode
+          }
+        }(this.style, this.yc), {
+          pos: XV,
+          half: this.half
+        })), this.particles.moveTo(XV, this.half), this.particles.emit(fV), !0)
+      }
+      dispose() {
+        var VV;
+        null === (VV = this.particles) || void 0 === VV || VV.stop(), this.particles = null
+      }
+    }
+  },
+  41833: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV
+    });
+    const tV = 1400,
+      pV = .45;
+
+    function fV(VV) {
+      return VV < tV ? Math.pow(tV / VV, pV) : 1
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

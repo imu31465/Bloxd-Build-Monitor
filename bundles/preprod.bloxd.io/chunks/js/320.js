@@ -1,156 +1,1043 @@
+/*! For license information please see e4gpbt.320.519d81f3.chunk.js.LICENSE.txt */
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  43667: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      BloxdInformation: () => iF
+  43844: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      getAnalytics: () => RX,
+      getGoogleAnalyticsClientId: () => xX,
+      initializeAnalytics: () => MX,
+      isSupported: () => AX,
+      logEvent: () => PP,
+      setAnalyticsCollectionEnabled: () => VP,
+      setConsent: () => tP,
+      setCurrentScreen: () => yX,
+      setDefaultEventParameters: () => XP,
+      setUserId: () => HX,
+      setUserProperties: () => mX,
+      settings: () => JX
     });
-    var HF = pF(1314),
-      oF = pF(51),
-      vF = pF(84),
-      WF = pF(1665),
-      tF = pF(121),
-      KF = pF(1550),
-      zF = pF(1429);
-    const CF = (0, oF.lazy)((() => Promise.all([pF.e(141), pF.e(727)]).then((() => pF(7841))))),
-      qF = (0, oF.lazy)((() => pF.e(144).then((() => pF(7864)))));
+    var tV = PV(43821),
+      pV = PV(43836),
+      fV = PV(43829),
+      IV = PV(43825);
+    let SV, gV;
+    const jV = new WeakMap,
+      ZV = new WeakMap,
+      cV = new WeakMap,
+      bV = new WeakMap,
+      kV = new WeakMap;
+    let LV = {
+      get(VV, XV, PV) {
+        if (VV instanceof IDBTransaction) {
+          if ("done" === XV) return ZV.get(VV);
+          if ("objectStoreNames" === XV) return VV.objectStoreNames || cV.get(VV);
+          if ("store" === XV) return PV.objectStoreNames[1] ? void 0 : PV.objectStore(PV.objectStoreNames[0])
+        }
+        return nV(VV[XV])
+      },
+      set: (VV, XV, PV) => (VV[XV] = PV, !0),
+      has: (VV, XV) => VV instanceof IDBTransaction && ("done" === XV || "store" === XV) || XV in VV
+    };
 
-    function gF() {
-      return (0, zF.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, zF.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, zF.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, zF.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, zF.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, zF.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, zF.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, zF.jsx)("p", {
-          children: (0, zF.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, zF.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, zF.jsx)("p", {
-          children: (0, zF.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, zF.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, zF.jsx)("p", {
-          children: (0, zF.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, zF.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, zF.jsx)("p", {
-          children: (0, zF.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, zF.jsxs)("p", {
-          children: ["A:", (0, zF.jsxs)("ul", {
-            children: [(0, zF.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, zF.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, zF.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, zF.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, zF.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, zF.jsx)("p", {
-          children: (0, zF.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, zF.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
+    function TV(VV) {
+      return VV !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (gV || (gV = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(VV) ? function() {
+        for (var XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
+        return VV.apply(eV(this), PV), nV(jV.get(this))
+      } : function() {
+        for (var XV = arguments.length, PV = new Array(XV), tV = 0; tV < XV; tV++) PV[tV] = arguments[tV];
+        return nV(VV.apply(eV(this), PV))
+      } : function(XV) {
+        for (var PV = arguments.length, tV = new Array(PV > 1 ? PV - 1 : 0), pV = 1; pV < PV; pV++) tV[pV - 1] = arguments[pV];
+        const fV = VV.call(eV(this), XV, ...tV);
+        return cV.set(fV, XV.sort ? XV.sort() : [XV]), nV(fV)
+      }
+    }
+
+    function wV(VV) {
+      return "function" === typeof VV ? TV(VV) : (VV instanceof IDBTransaction && function(VV) {
+        if (ZV.has(VV)) return;
+        const XV = new Promise(((XV, PV) => {
+          const tV = () => {
+              VV.removeEventListener("complete", pV), VV.removeEventListener("error", fV), VV.removeEventListener("abort", fV)
+            },
+            pV = () => {
+              XV(), tV()
+            },
+            fV = () => {
+              PV(VV.error || new DOMException("AbortError", "AbortError")), tV()
+            };
+          VV.addEventListener("complete", pV), VV.addEventListener("error", fV), VV.addEventListener("abort", fV)
+        }));
+        ZV.set(VV, XV)
+      }(VV), XV = VV, (SV || (SV = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((VV => XV instanceof VV)) ? new Proxy(VV, LV) : VV);
+      var XV
+    }
+
+    function nV(VV) {
+      if (VV instanceof IDBRequest) return function(VV) {
+        const XV = new Promise(((XV, PV) => {
+          const tV = () => {
+              VV.removeEventListener("success", pV), VV.removeEventListener("error", fV)
+            },
+            pV = () => {
+              XV(nV(VV.result)), tV()
+            },
+            fV = () => {
+              PV(VV.error), tV()
+            };
+          VV.addEventListener("success", pV), VV.addEventListener("error", fV)
+        }));
+        return XV.then((XV => {
+          XV instanceof IDBCursor && jV.set(XV, VV)
+        })).catch((() => {})), kV.set(XV, VV), XV
+      }(VV);
+      if (bV.has(VV)) return bV.get(VV);
+      const XV = wV(VV);
+      return XV !== VV && (bV.set(VV, XV), kV.set(XV, VV)), XV
+    }
+    const eV = VV => kV.get(VV);
+    const sV = ["get", "getKey", "getAll", "getAllKeys", "count"],
+      YV = ["put", "add", "delete", "clear"],
+      UV = new Map;
+
+    function CV(VV, XV) {
+      if (!(VV instanceof IDBDatabase) || XV in VV || "string" !== typeof XV) return;
+      if (UV.get(XV)) return UV.get(XV);
+      const PV = XV.replace(/FromIndex$/, ""),
+        tV = XV !== PV,
+        pV = YV.includes(PV);
+      if (!(PV in (tV ? IDBIndex : IDBObjectStore).prototype) || !pV && !sV.includes(PV)) return;
+      const fV = async function(VV) {
+        const XV = this.transaction(VV, pV ? "readwrite" : "readonly");
+        let fV = XV.store;
+        for (var IV = arguments.length, SV = new Array(IV > 1 ? IV - 1 : 0), gV = 1; gV < IV; gV++) SV[gV - 1] = arguments[gV];
+        return tV && (fV = fV.index(SV.shift())), (await Promise.all([fV[PV](...SV), pV && XV.done]))[0]
+      };
+      return UV.set(XV, fV), fV
+    }
+    LV = (VV => ({
+      ...VV,
+      get: (XV, PV, tV) => CV(XV, PV) || VV.get(XV, PV, tV),
+      has: (XV, PV) => !!CV(XV, PV) || VV.has(XV, PV)
+    }))(LV);
+    const lV = "@firebase/installations",
+      EV = "0.6.4",
+      OV = 1e4,
+      FV = `w:${EV}`,
+      KV = "FIS_v2",
+      rV = 36e5,
+      WV = {
+        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
+        "not-registered": "Firebase Installation is not registered.",
+        "installation-not-found": "Firebase Installation not found.",
+        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
+        "app-offline": "Could not process request. Application offline.",
+        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
+      },
+      dV = new fV.i("installations", "Installations", WV);
+
+    function aV(VV) {
+      return VV instanceof fV.j && VV.code.includes("request-failed")
+    }
+
+    function iV(VV) {
+      let {
+        projectId: XV
+      } = VV;
+      return `https://firebaseinstallations.googleapis.com/v1/projects/${XV}/installations`
+    }
+
+    function zV(VV) {
+      return {
+        token: VV.token,
+        requestStatus: 2,
+        expiresIn: (XV = VV.expiresIn, Number(XV.replace("s", "000"))),
+        creationTime: Date.now()
+      };
+      var XV
+    }
+    async function uV(VV, XV) {
+      const PV = (await XV.json()).error;
+      return dV.create("request-failed", {
+        requestName: VV,
+        serverCode: PV.code,
+        serverMessage: PV.message,
+        serverStatus: PV.status
       })
     }
 
-    function iF() {
-      const {
-        t: FF
-      } = (0, HF.C)(), [jF, pF] = (0, oF.useState)("partnersAndCredits"), iF = {
-        partnersAndCredits: {
-          title: vF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits"),
-          content: (0, zF.jsxs)(zF.Fragment, {
-            children: [(0, zF.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: vF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits")
-            }), vF.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
+    function vV(VV) {
+      let {
+        apiKey: XV
+      } = VV;
+      return new Headers({
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        "x-goog-api-key": XV
+      })
+    }
+
+    function DV(VV, XV) {
+      let {
+        refreshToken: PV
+      } = XV;
+      const tV = vV(VV);
+      return tV.append("Authorization", function(VV) {
+        return `${KV} ${VV}`
+      }(PV)), tV
+    }
+    async function BV(VV) {
+      const XV = await VV();
+      return XV.status >= 500 && XV.status < 600 ? VV() : XV
+    }
+
+    function QV(VV) {
+      return new Promise((XV => {
+        setTimeout(XV, VV)
+      }))
+    }
+    const oV = /^[cdef][\w-]{21}$/;
+
+    function hV() {
+      try {
+        const VV = new Uint8Array(17);
+        (self.crypto || self.msCrypto).getRandomValues(VV), VV[0] = 112 + VV[0] % 16;
+        const XV = function(VV) {
+          const XV = (PV = VV, btoa(String.fromCharCode(...PV)).replace(/\+/g, "-").replace(/\//g, "_"));
+          var PV;
+          return XV.substr(0, 22)
+        }(VV);
+        return oV.test(XV) ? XV : ""
+      } catch (VV) {
+        return ""
+      }
+    }
+
+    function qV(VV) {
+      return `${VV.appName}!${VV.appId}`
+    }
+    const GV = new Map;
+
+    function JV(VV, XV) {
+      const PV = qV(VV);
+      NV(PV, XV),
+        function(VV, XV) {
+          const PV = MV();
+          PV && PV.postMessage({
+            key: VV,
+            fid: XV
+          });
+          AV()
+        }(PV, XV)
+    }
+
+    function NV(VV, XV) {
+      const PV = GV.get(VV);
+      if (PV)
+        for (const tV of PV) tV(XV)
+    }
+    let RV = null;
+
+    function MV() {
+      return !RV && "BroadcastChannel" in self && (RV = new BroadcastChannel("[Firebase] FID Change"), RV.onmessage = VV => {
+        NV(VV.data.key, VV.data.fid)
+      }), RV
+    }
+
+    function AV() {
+      0 === GV.size && RV && (RV.close(), RV = null)
+    }
+    const yV = "firebase-installations-store";
+    let xV = null;
+
+    function HV() {
+      return xV || (xV = function(VV, XV) {
+        let {
+          blocked: PV,
+          upgrade: tV,
+          blocking: pV,
+          terminated: fV
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const IV = indexedDB.open(VV, XV),
+          SV = nV(IV);
+        return tV && IV.addEventListener("upgradeneeded", (VV => {
+          tV(nV(IV.result), VV.oldVersion, VV.newVersion, nV(IV.transaction))
+        })), PV && IV.addEventListener("blocked", (() => PV())), SV.then((VV => {
+          fV && VV.addEventListener("close", (() => fV())), pV && VV.addEventListener("versionchange", (() => pV()))
+        })).catch((() => {})), SV
+      }("firebase-installations-database", 1, {
+        upgrade: (VV, XV) => {
+          if (0 === XV) VV.createObjectStore(yV)
+        }
+      })), xV
+    }
+    async function mV(VV, XV) {
+      const PV = qV(VV),
+        tV = (await HV()).transaction(yV, "readwrite"),
+        pV = tV.objectStore(yV),
+        fV = await pV.get(PV);
+      return await pV.put(XV, PV), await tV.done, fV && fV.fid === XV.fid || JV(VV, XV.fid), XV
+    }
+    async function VX(VV) {
+      const XV = qV(VV),
+        PV = (await HV()).transaction(yV, "readwrite");
+      await PV.objectStore(yV).delete(XV), await PV.done
+    }
+    async function XX(VV, XV) {
+      const PV = qV(VV),
+        tV = (await HV()).transaction(yV, "readwrite"),
+        pV = tV.objectStore(yV),
+        fV = await pV.get(PV),
+        IV = XV(fV);
+      return void 0 === IV ? await pV.delete(PV) : await pV.put(IV, PV), await tV.done, !IV || fV && fV.fid === IV.fid || JV(VV, IV.fid), IV
+    }
+    async function PX(VV) {
+      let XV;
+      const PV = await XX(VV.appConfig, (PV => {
+        const tV = function(VV) {
+            const XV = VV || {
+              fid: hV(),
+              registrationStatus: 0
+            };
+            return fX(XV)
+          }(PV),
+          pV = function(VV, XV) {
+            if (0 === XV.registrationStatus) {
+              if (!navigator.onLine) {
+                return {
+                  installationEntry: XV,
+                  registrationPromise: Promise.reject(dV.create("app-offline"))
+                }
+              }
+              const PV = {
+                  fid: XV.fid,
+                  registrationStatus: 1,
+                  registrationTime: Date.now()
+                },
+                tV = async function(VV, XV) {
+                  try {
+                    const PV = await async function(VV, XV) {
+                      let {
+                        appConfig: PV,
+                        heartbeatServiceProvider: tV
+                      } = VV, {
+                        fid: pV
+                      } = XV;
+                      const fV = iV(PV),
+                        IV = vV(PV),
+                        SV = tV.getImmediate({
+                          optional: !0
+                        });
+                      if (SV) {
+                        const VV = await SV.getHeartbeatsHeader();
+                        VV && IV.append("x-firebase-client", VV)
+                      }
+                      const gV = {
+                          fid: pV,
+                          authVersion: KV,
+                          appId: PV.appId,
+                          sdkVersion: FV
+                        },
+                        jV = {
+                          method: "POST",
+                          headers: IV,
+                          body: JSON.stringify(gV)
+                        },
+                        ZV = await BV((() => fetch(fV, jV)));
+                      if (ZV.ok) {
+                        const VV = await ZV.json();
+                        return {
+                          fid: VV.fid || pV,
+                          registrationStatus: 2,
+                          refreshToken: VV.refreshToken,
+                          authToken: zV(VV.authToken)
+                        }
+                      }
+                      throw await uV("Create Installation", ZV)
+                    }(VV, XV);
+                    return mV(VV.appConfig, PV)
+                  } catch (PV) {
+                    throw aV(PV) && 409 === PV.customData.serverCode ? await VX(VV.appConfig) : await mV(VV.appConfig, {
+                      fid: XV.fid,
+                      registrationStatus: 0
+                    }), PV
+                  }
+                }(VV, PV);
+              return {
+                installationEntry: PV,
+                registrationPromise: tV
+              }
+            }
+            return 1 === XV.registrationStatus ? {
+              installationEntry: XV,
+              registrationPromise: tX(VV)
+            } : {
+              installationEntry: XV
+            }
+          }(VV, tV);
+        return XV = pV.registrationPromise, pV.installationEntry
+      }));
+      return "" === PV.fid ? {
+        installationEntry: await XV
+      } : {
+        installationEntry: PV,
+        registrationPromise: XV
+      }
+    }
+    async function tX(VV) {
+      let XV = await pX(VV.appConfig);
+      for (; 1 === XV.registrationStatus;) await QV(100), XV = await pX(VV.appConfig);
+      if (0 === XV.registrationStatus) {
+        const {
+          installationEntry: XV,
+          registrationPromise: PV
+        } = await PX(VV);
+        return PV || XV
+      }
+      return XV
+    }
+
+    function pX(VV) {
+      return XX(VV, (VV => {
+        if (!VV) throw dV.create("installation-not-found");
+        return fX(VV)
+      }))
+    }
+
+    function fX(VV) {
+      return 1 === (XV = VV).registrationStatus && XV.registrationTime + OV < Date.now() ? {
+        fid: VV.fid,
+        registrationStatus: 0
+      } : VV;
+      var XV
+    }
+    async function IX(VV, XV) {
+      let {
+        appConfig: PV,
+        heartbeatServiceProvider: tV
+      } = VV;
+      const pV = function(VV, XV) {
+          let {
+            fid: PV
+          } = XV;
+          return `${iV(VV)}/${PV}/authTokens:generate`
+        }(PV, XV),
+        fV = DV(PV, XV),
+        IV = tV.getImmediate({
+          optional: !0
+        });
+      if (IV) {
+        const VV = await IV.getHeartbeatsHeader();
+        VV && fV.append("x-firebase-client", VV)
+      }
+      const SV = {
+          installation: {
+            sdkVersion: FV,
+            appId: PV.appId
+          }
         },
-        bloxdIngameRules: {
-          title: FF("homePage:bloxdIngameRules"),
-          content: (0, zF.jsxs)(zF.Fragment, {
-            children: [(0, zF.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: FF("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
+        gV = {
+          method: "POST",
+          headers: fV,
+          body: JSON.stringify(SV)
         },
-        privacyPolicy: {
-          title: FF("homePage:privacyPolicy"),
-          content: (0, zF.jsx)(oF.Suspense, {
-            fallback: null,
-            children: (0, zF.jsx)(CF, {})
-          })
-        },
-        termsOfService: {
-          title: FF("homePage:termsOfService"),
-          content: (0, zF.jsx)(oF.Suspense, {
-            fallback: null,
-            children: (0, zF.jsx)(qF, {})
-          })
-        },
-        securityExploitBounties: {
-          title: FF("homePage:securityExploitBounties"),
-          content: (0, zF.jsx)(gF, {})
+        jV = await BV((() => fetch(pV, gV)));
+      if (jV.ok) {
+        return zV(await jV.json())
+      }
+      throw await uV("Generate Auth Token", jV)
+    }
+    async function SX(VV) {
+      let XV, PV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const tV = await XX(VV.appConfig, (tV => {
+        if (!jX(tV)) throw dV.create("not-registered");
+        const pV = tV.authToken;
+        if (!PV && function(VV) {
+            return 2 === VV.requestStatus && ! function(VV) {
+              const XV = Date.now();
+              return XV < VV.creationTime || VV.creationTime + VV.expiresIn < XV + rV
+            }(VV)
+          }(pV)) return tV;
+        if (1 === pV.requestStatus) return XV = async function(VV, XV) {
+          let PV = await gX(VV.appConfig);
+          for (; 1 === PV.authToken.requestStatus;) await QV(100), PV = await gX(VV.appConfig);
+          const tV = PV.authToken;
+          return 0 === tV.requestStatus ? SX(VV, XV) : tV
+        }(VV, PV), tV;
+        {
+          if (!navigator.onLine) throw dV.create("app-offline");
+          const PV = function(VV) {
+            const XV = {
+              requestStatus: 1,
+              requestTime: Date.now()
+            };
+            return Object.assign(Object.assign({}, VV), {
+              authToken: XV
+            })
+          }(tV);
+          return XV = async function(VV, XV) {
+            try {
+              const PV = await IX(VV, XV),
+                tV = Object.assign(Object.assign({}, XV), {
+                  authToken: PV
+                });
+              return await mV(VV.appConfig, tV), PV
+            } catch (PV) {
+              if (!aV(PV) || 401 !== PV.customData.serverCode && 404 !== PV.customData.serverCode) {
+                const PV = Object.assign(Object.assign({}, XV), {
+                  authToken: {
+                    requestStatus: 0
+                  }
+                });
+                await mV(VV.appConfig, PV)
+              } else await VX(VV.appConfig);
+              throw PV
+            }
+          }(VV, PV), PV
+        }
+      }));
+      return XV ? await XV : tV.authToken
+    }
+
+    function gX(VV) {
+      return XX(VV, (VV => {
+        if (!jX(VV)) throw dV.create("not-registered");
+        const XV = VV.authToken;
+        return 1 === (PV = XV).requestStatus && PV.requestTime + OV < Date.now() ? Object.assign(Object.assign({}, VV), {
+          authToken: {
+            requestStatus: 0
+          }
+        }) : VV;
+        var PV
+      }))
+    }
+
+    function jX(VV) {
+      return void 0 !== VV && 2 === VV.registrationStatus
+    }
+    async function ZX(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const PV = VV;
+      await async function(VV) {
+        const {
+          registrationPromise: XV
+        } = await PX(VV);
+        XV && await XV
+      }(PV);
+      return (await SX(PV, XV)).token
+    }
+
+    function cX(VV) {
+      return dV.create("missing-app-config-values", {
+        valueName: VV
+      })
+    }
+    const bX = "installations",
+      kX = VV => {
+        const XV = VV.getProvider("app").getImmediate(),
+          PV = function(VV) {
+            if (!VV || !VV.options) throw cX("App Configuration");
+            if (!VV.name) throw cX("App Name");
+            const XV = ["projectId", "apiKey", "appId"];
+            for (const PV of XV)
+              if (!VV.options[PV]) throw cX(PV);
+            return {
+              appName: VV.name,
+              projectId: VV.options.projectId,
+              apiKey: VV.options.apiKey,
+              appId: VV.options.appId
+            }
+          }(XV);
+        return {
+          app: XV,
+          appConfig: PV,
+          heartbeatServiceProvider: (0, tV.t)(XV, "heartbeat"),
+          _delete: () => Promise.resolve()
+        }
+      },
+      LX = VV => {
+        const XV = VV.getProvider("app").getImmediate(),
+          PV = (0, tV.t)(XV, bX).getImmediate();
+        return {
+          getId: () => async function(VV) {
+            const XV = VV,
+              {
+                installationEntry: PV,
+                registrationPromise: tV
+              } = await PX(XV);
+            return tV ? tV.catch(console.error) : SX(XV).catch(console.error), PV.fid
+          }(PV),
+          getToken: VV => ZX(PV, VV)
         }
       };
-      return (0, zF.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, zF.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(iF).map((HF => (0, zF.jsx)(WF.O, {
-            active: jF === HF,
-            onClick: () => {
-              pF(HF)
-            },
-            children: FF(iF[HF].title)
-          }, HF))), vF.featureFlags.usePartnerLinks && (0, zF.jsx)(zF.Fragment, {
-            children: (0, zF.jsxs)(WF.O, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, zF.jsx)(KF.e, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, zF.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: iF[jF].content
-        }), (0, zF.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", tF.siteUsed, " | SubSiteUsed: ", tF.subsiteUsed]
-        })]
+    (0, tV.w)(new IV.f(bX, kX, "PUBLIC")), (0, tV.w)(new IV.f("installations-internal", LX, "PRIVATE")), (0, tV.K)(lV, EV), (0, tV.K)(lV, EV, "esm2017");
+    const TX = "analytics",
+      wX = "https://www.googletagmanager.com/gtag/js",
+      nX = new pV.f("@firebase/analytics"),
+      eX = {
+        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
+        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
+        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
+        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
+        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
+        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
+        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
+        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
+        "no-client-id": 'The "client_id" field is empty.',
+        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
+      },
+      sX = new fV.i("analytics", "Analytics", eX);
+
+    function YX(VV) {
+      if (!VV.startsWith(wX)) {
+        const XV = sX.create("invalid-gtag-resource", {
+          gtagURL: VV
+        });
+        return nX.warn(XV.message), ""
+      }
+      return VV
+    }
+
+    function UX(VV) {
+      return Promise.all(VV.map((VV => VV.catch((VV => VV)))))
+    }
+
+    function CX(VV, XV) {
+      const PV = function(VV, XV) {
+          let PV;
+          return window.trustedTypes && (PV = window.trustedTypes.createPolicy(VV, XV)), PV
+        }("firebase-js-sdk-policy", {
+          createScriptURL: YX
+        }),
+        tV = document.createElement("script"),
+        pV = `${wX}?l=${VV}&id=${XV}`;
+      tV.src = PV ? null === PV || void 0 === PV ? void 0 : PV.createScriptURL(pV) : pV, tV.async = !0, document.head.appendChild(tV)
+    }
+
+    function lX(VV, XV, PV, tV) {
+      return async function(pV) {
+        try {
+          for (var fV = arguments.length, IV = new Array(fV > 1 ? fV - 1 : 0), SV = 1; SV < fV; SV++) IV[SV - 1] = arguments[SV];
+          if ("event" === pV) {
+            const [tV, pV] = IV;
+            await async function(VV, XV, PV, tV, pV) {
+              try {
+                let fV = [];
+                if (pV && pV.send_to) {
+                  let VV = pV.send_to;
+                  Array.isArray(VV) || (VV = [VV]);
+                  const tV = await UX(PV);
+                  for (const PV of VV) {
+                    const VV = tV.find((VV => VV.measurementId === PV)),
+                      pV = VV && XV[VV.appId];
+                    if (!pV) {
+                      fV = [];
+                      break
+                    }
+                    fV.push(pV)
+                  }
+                }
+                0 === fV.length && (fV = Object.values(XV)), await Promise.all(fV), VV("event", tV, pV || {})
+              } catch (fV) {
+                nX.error(fV)
+              }
+            }(VV, XV, PV, tV, pV)
+          } else if ("config" === pV) {
+            const [pV, fV] = IV;
+            await async function(VV, XV, PV, tV, pV, fV) {
+              const IV = tV[pV];
+              try {
+                if (IV) await XV[IV];
+                else {
+                  const VV = (await UX(PV)).find((VV => VV.measurementId === pV));
+                  VV && await XV[VV.appId]
+                }
+              } catch (SV) {
+                nX.error(SV)
+              }
+              VV("config", pV, fV)
+            }(VV, XV, PV, tV, pV, fV)
+          } else if ("consent" === pV) {
+            const [XV] = IV;
+            VV("consent", "update", XV)
+          } else if ("get" === pV) {
+            const [XV, PV, tV] = IV;
+            VV("get", XV, PV, tV)
+          } else if ("set" === pV) {
+            const [XV] = IV;
+            VV("set", XV)
+          } else VV(pV, ...IV)
+        } catch (gV) {
+          nX.error(gV)
+        }
+      }
+    }
+    const EX = new class {
+      constructor() {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
+        this.throttleMetadata = VV, this.intervalMillis = XV
+      }
+      getThrottleMetadata(VV) {
+        return this.throttleMetadata[VV]
+      }
+      setThrottleMetadata(VV, XV) {
+        this.throttleMetadata[VV] = XV
+      }
+      deleteThrottleMetadata(VV) {
+        delete this.throttleMetadata[VV]
+      }
+    };
+
+    function OX(VV) {
+      return new Headers({
+        Accept: "application/json",
+        "x-goog-api-key": VV
       })
     }
+    async function FX(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EX,
+        PV = arguments.length > 2 ? arguments[2] : void 0;
+      const {
+        appId: tV,
+        apiKey: pV,
+        measurementId: fV
+      } = VV.options;
+      if (!tV) throw sX.create("no-app-id");
+      if (!pV) {
+        if (fV) return {
+          measurementId: fV,
+          appId: tV
+        };
+        throw sX.create("no-api-key")
+      }
+      const IV = XV.getThrottleMetadata(tV) || {
+          backoffCount: 0,
+          throttleEndTimeMillis: Date.now()
+        },
+        SV = new rX;
+      return setTimeout((async () => {
+        SV.abort()
+      }), void 0 !== PV ? PV : 6e4), KX({
+        appId: tV,
+        apiKey: pV,
+        measurementId: fV
+      }, IV, SV, XV)
+    }
+    async function KX(VV, XV, PV) {
+      let {
+        throttleEndTimeMillis: tV,
+        backoffCount: pV
+      } = XV, IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : EX;
+      var SV;
+      const {
+        appId: gV,
+        measurementId: jV
+      } = VV;
+      try {
+        await
+        function(VV, XV) {
+          return new Promise(((PV, tV) => {
+            const pV = Math.max(XV - Date.now(), 0),
+              fV = setTimeout(PV, pV);
+            VV.addEventListener((() => {
+              clearTimeout(fV), tV(sX.create("fetch-throttle", {
+                throttleEndTimeMillis: XV
+              }))
+            }))
+          }))
+        }(PV, tV)
+      } catch (ZV) {
+        if (jV) return nX.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${jV} provided in the "measurementId" field in the local Firebase config. [${null===ZV||void 0===ZV?void 0:ZV.message}]`), {
+          appId: gV,
+          measurementId: jV
+        };
+        throw ZV
+      }
+      try {
+        const XV = await async function(VV) {
+          var XV;
+          const {
+            appId: PV,
+            apiKey: tV
+          } = VV, pV = {
+            method: "GET",
+            headers: OX(tV)
+          }, fV = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", PV), IV = await fetch(fV, pV);
+          if (200 !== IV.status && 304 !== IV.status) {
+            let VV = "";
+            try {
+              const PV = await IV.json();
+              (null === (XV = PV.error) || void 0 === XV ? void 0 : XV.message) && (VV = PV.error.message)
+            } catch (SV) {}
+            throw sX.create("config-fetch-failed", {
+              httpStatus: IV.status,
+              responseMessage: VV
+            })
+          }
+          return IV.json()
+        }(VV);
+        return IV.deleteThrottleMetadata(gV), XV
+      } catch (ZV) {
+        const XV = ZV;
+        if (! function(VV) {
+            if (!(VV instanceof fV.j) || !VV.customData) return !1;
+            const XV = Number(VV.customData.httpStatus);
+            return 429 === XV || 500 === XV || 503 === XV || 504 === XV
+          }(XV)) {
+          if (IV.deleteThrottleMetadata(gV), jV) return nX.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${jV} provided in the "measurementId" field in the local Firebase config. [${null===XV||void 0===XV?void 0:XV.message}]`), {
+            appId: gV,
+            measurementId: jV
+          };
+          throw ZV
+        }
+        const tV = 503 === Number(null === (SV = null === XV || void 0 === XV ? void 0 : XV.customData) || void 0 === SV ? void 0 : SV.httpStatus) ? (0, fV.u)(pV, IV.intervalMillis, 30) : (0, fV.u)(pV, IV.intervalMillis),
+          cV = {
+            throttleEndTimeMillis: Date.now() + tV,
+            backoffCount: pV + 1
+          };
+        return IV.setThrottleMetadata(gV, cV), nX.debug(`Calling attemptFetch again in ${tV} millis`), KX(VV, cV, PV, IV)
+      }
+    }
+    class rX {
+      constructor() {
+        this.listeners = []
+      }
+      addEventListener(VV) {
+        this.listeners.push(VV)
+      }
+      abort() {
+        this.listeners.forEach((VV => VV()))
+      }
+    }
+    let WX, dX;
+
+    function aX(VV) {
+      dX = VV
+    }
+
+    function iX(VV) {
+      WX = VV
+    }
+    async function zX(VV, XV, PV, tV, pV, IV, SV) {
+      var gV;
+      const jV = FX(VV);
+      jV.then((XV => {
+        PV[XV.measurementId] = XV.appId, VV.options.measurementId && XV.measurementId !== VV.options.measurementId && nX.warn(`The measurement ID in the local Firebase config (${VV.options.measurementId}) does not match the measurement ID fetched from the server (${XV.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
+      })).catch((VV => nX.error(VV))), XV.push(jV);
+      const ZV = async function() {
+        if (!(0, fV._)()) return nX.warn(sX.create("indexeddb-unavailable", {
+          errorInfo: "IndexedDB is not available in this environment."
+        }).message), !1;
+        try {
+          await (0, fV.mb)()
+        } catch (VV) {
+          return nX.warn(sX.create("indexeddb-unavailable", {
+            errorInfo: null === VV || void 0 === VV ? void 0 : VV.toString()
+          }).message), !1
+        }
+        return !0
+      }().then((VV => VV ? tV.getId() : void 0)), [cV, bV] = await Promise.all([jV, ZV]);
+      (function(VV) {
+        const XV = window.document.getElementsByTagName("script");
+        for (const PV of Object.values(XV))
+          if (PV.src && PV.src.includes(wX) && PV.src.includes(VV)) return PV;
+        return null
+      })(IV) || CX(IV, cV.measurementId), dX && (pV("consent", "default", dX), aX(void 0)), pV("js", new Date);
+      const kV = null !== (gV = null === SV || void 0 === SV ? void 0 : SV.config) && void 0 !== gV ? gV : {};
+      return kV.origin = "firebase", kV.update = !0, null != bV && (kV.firebase_id = bV), pV("config", cV.measurementId, kV), WX && (pV("set", WX), iX(void 0)), cV.measurementId
+    }
+    class uX {
+      constructor(VV) {
+        this.app = VV
+      }
+      _delete() {
+        return delete vX[this.app.options.appId], Promise.resolve()
+      }
+    }
+    let vX = {},
+      DX = [];
+    const BX = {};
+    let QX, oX, hX = "dataLayer",
+      qX = "gtag",
+      GX = !1;
+
+    function JX(VV) {
+      if (GX) throw sX.create("already-initialized");
+      VV.dataLayerName && (hX = VV.dataLayerName), VV.gtagName && (qX = VV.gtagName)
+    }
+
+    function NX(VV, XV, PV) {
+      ! function() {
+        const VV = [];
+        if ((0, fV.Q)() && VV.push("This is a browser extension environment."), (0, fV.m)() || VV.push("Cookies are not available."), VV.length > 0) {
+          const XV = VV.map(((VV, XV) => `(${XV+1}) ${VV}`)).join(" "),
+            PV = sX.create("invalid-analytics-context", {
+              errorInfo: XV
+            });
+          nX.warn(PV.message)
+        }
+      }();
+      const tV = VV.options.appId;
+      if (!tV) throw sX.create("no-app-id");
+      if (!VV.options.apiKey) {
+        if (!VV.options.measurementId) throw sX.create("no-api-key");
+        nX.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${VV.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
+      }
+      if (null != vX[tV]) throw sX.create("already-exists", {
+        id: tV
+      });
+      if (!GX) {
+        ! function(VV) {
+          let XV = [];
+          Array.isArray(window[VV]) ? XV = window[VV] : window[VV] = XV
+        }(hX);
+        const {
+          wrappedGtag: VV,
+          gtagCore: XV
+        } = function(VV, XV, PV, tV, pV) {
+          let fV = function() {
+            for (var VV = arguments.length, XV = new Array(VV), PV = 0; PV < VV; PV++) XV[PV] = arguments[PV];
+            window[tV].push(arguments)
+          };
+          return window[pV] && "function" === typeof window[pV] && (fV = window[pV]), window[pV] = lX(fV, VV, XV, PV), {
+            gtagCore: fV,
+            wrappedGtag: window[pV]
+          }
+        }(vX, DX, BX, hX, qX);
+        oX = VV, QX = XV, GX = !0
+      }
+      vX[tV] = zX(VV, DX, BX, XV, QX, hX, PV);
+      return new uX(VV)
+    }
+
+    function RX() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, tV.D)();
+      VV = (0, fV.L)(VV);
+      const XV = (0, tV.t)(VV, TX);
+      return XV.isInitialized() ? XV.getImmediate() : MX(VV)
+    }
+
+    function MX(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const PV = (0, tV.t)(VV, TX);
+      if (PV.isInitialized()) {
+        const VV = PV.getImmediate();
+        if ((0, fV.A)(XV, PV.getOptions())) return VV;
+        throw sX.create("already-initialized")
+      }
+      return PV.initialize({
+        options: XV
+      })
+    }
+    async function AX() {
+      if ((0, fV.Q)()) return !1;
+      if (!(0, fV.m)()) return !1;
+      if (!(0, fV._)()) return !1;
+      try {
+        return await (0, fV.mb)()
+      } catch (VV) {
+        return !1
+      }
+    }
+
+    function yX(VV, XV, PV) {
+      VV = (0, fV.L)(VV), async function(VV, XV, PV, tV) {
+        if (tV && tV.global) return VV("set", {
+          screen_name: PV
+        }), Promise.resolve();
+        VV("config", await XV, {
+          update: !0,
+          screen_name: PV
+        })
+      }(oX, vX[VV.app.options.appId], XV, PV).catch((VV => nX.error(VV)))
+    }
+    async function xX(VV) {
+      return VV = (0, fV.L)(VV), async function(VV, XV) {
+        const PV = await XV;
+        return new Promise(((XV, tV) => {
+          VV("get", PV, "client_id", (VV => {
+            VV || tV(sX.create("no-client-id")), XV(VV)
+          }))
+        }))
+      }(oX, vX[VV.app.options.appId])
+    }
+
+    function HX(VV, XV, PV) {
+      VV = (0, fV.L)(VV), async function(VV, XV, PV, tV) {
+        if (tV && tV.global) return VV("set", {
+          user_id: PV
+        }), Promise.resolve();
+        VV("config", await XV, {
+          update: !0,
+          user_id: PV
+        })
+      }(oX, vX[VV.app.options.appId], XV, PV).catch((VV => nX.error(VV)))
+    }
+
+    function mX(VV, XV, PV) {
+      VV = (0, fV.L)(VV), async function(VV, XV, PV, tV) {
+        if (tV && tV.global) {
+          const XV = {};
+          for (const VV of Object.keys(PV)) XV[`user_properties.${VV}`] = PV[VV];
+          return VV("set", XV), Promise.resolve()
+        }
+        VV("config", await XV, {
+          update: !0,
+          user_properties: PV
+        })
+      }(oX, vX[VV.app.options.appId], XV, PV).catch((VV => nX.error(VV)))
+    }
+
+    function VP(VV, XV) {
+      VV = (0, fV.L)(VV), async function(VV, XV) {
+        const PV = await VV;
+        window[`ga-disable-${PV}`] = !XV
+      }(vX[VV.app.options.appId], XV).catch((VV => nX.error(VV)))
+    }
+
+    function XP(VV) {
+      oX ? oX("set", VV) : iX(VV)
+    }
+
+    function PP(VV, XV, PV, tV) {
+      VV = (0, fV.L)(VV), async function(VV, XV, PV, tV, pV) {
+        if (pV && pV.global) VV("event", PV, tV);
+        else {
+          const pV = await XV;
+          VV("event", PV, Object.assign(Object.assign({}, tV), {
+            send_to: pV
+          }))
+        }
+      }(oX, vX[VV.app.options.appId], XV, PV, tV).catch((VV => nX.error(VV)))
+    }
+
+    function tP(VV) {
+      oX ? oX("consent", "update", VV) : aX(VV)
+    }
+    const pP = "@firebase/analytics",
+      fP = "0.10.0";
+    (0, tV.w)(new IV.f(TX, ((VV, XV) => {
+      let {
+        options: PV
+      } = XV;
+      return NX(VV.getProvider("app").getImmediate(), VV.getProvider("installations-internal").getImmediate(), PV)
+    }), "PUBLIC")), (0, tV.w)(new IV.f("analytics-internal", (function(VV) {
+      try {
+        const XV = VV.getProvider(TX).getImmediate();
+        return {
+          logEvent: (VV, PV, tV) => PP(XV, VV, PV, tV)
+        }
+      } catch (XV) {
+        throw sX.create("interop-component-reg-failed", {
+          reason: XV
+        })
+      }
+    }), "PRIVATE")), (0, tV.K)(pP, fP), (0, tV.K)(pP, fP, "esm2017")
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

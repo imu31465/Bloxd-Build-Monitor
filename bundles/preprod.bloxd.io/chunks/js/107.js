@@ -1,11 +1,11 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  6037: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => HF
+  6187: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => tV
     });
-    const HF = String.raw`export interface GameApi {
+    const tV = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -2710,7 +2710,7 @@ export type ShopCategoryConfig = Partial<{
 	description: string | CustomTextStyling
 	smp: SmpShopCategoryKind // Set by the SMP marketplace plugin with its dedicatedUi option only: clients draw this category's body with the marketplace's own screens
 	loadout: LoadoutShopCategory // Set by Cube Warfare only: clients draw its loadout categories as one loadout screen
-	bedwars: BedwarsShopCategory // Set by classic Bedwars only: clients draw a shop of these categories alone as its icon tabs and tiles
+	bedwars: BedwarsShopCategory // Set by classic Bedwars only: clients draw a shop holding any as its icon tabs and tiles, others as tabs after them
 }>
 
 export type SmpShopCategoryKind = "sell" | "market" | "collect" | "orders" | "myOrders"
@@ -4543,4 +4543,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -173,7 +173,7 @@
 @media(pointer:coarse) {
   .PlotsGuideSkipButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -869,6 +869,10 @@
 .PlotsJournal.Spread .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide.Right:after {
   background: linear-gradient(90deg, rgba(62, 46, 36, .18), transparent);
   left: 0
+}
+
+.PlotsJournal:not(.Spread) .PlotsJournalLeaf.Back:not(.Turning) {
+  pointer-events: none
 }
 
 .PlotsJournal .PlotsJournalGuideSkip {

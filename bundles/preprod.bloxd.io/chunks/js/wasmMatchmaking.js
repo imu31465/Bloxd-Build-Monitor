@@ -1,152 +1,152 @@
 export const id = 79;
-export const ids = [79, 191];
+export const ids = [79, 187];
 export const modules = {
-  38984: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => ZF,
-      h: () => yF,
-      j: () => gF,
-      k: () => qF
+  39510: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => wV,
+      g: () => nV,
+      i: () => bV,
+      m: () => cV
     });
-    var HF = pF(36028),
-      oF = pF(3581),
-      vF = pF(3590),
-      WF = pF(10248),
-      tF = pF(1659),
-      KF = pF(51),
-      zF = pF(68),
-      CF = pF(1429);
+    var tV = PV(36429),
+      pV = PV(3750),
+      fV = PV(3759),
+      IV = PV(10445),
+      SV = PV(1728),
+      gV = PV(70),
+      jV = PV(87),
+      ZV = PV(1452);
 
-    function qF() {
-      var FF;
-      return (0, tF.j)(oF.g, (0, oF.B)()), (0, CF.jsx)(CF.Fragment, {
-        children: null === (FF = (0, oF.B)()) || void 0 === FF ? void 0 : FF.content
+    function cV() {
+      var VV;
+      return (0, SV.j)(pV.f, (0, pV.C)()), (0, ZV.jsx)(ZV.Fragment, {
+        children: null === (VV = (0, pV.C)()) || void 0 === VV ? void 0 : VV.content
       })
     }
 
-    function gF(FF) {
-      var jF;
+    function bV(VV) {
+      var XV;
       let {
-        show: pF
-      } = FF;
-      (0, tF.j)(oF.g, (0, oF.B)());
-      const zF = null === (jF = (0, oF.B)()) || void 0 === jF ? void 0 : jF.menu;
-      return (0, KF.useEffect)((() => {
-        var FF;
-        pF || (null === zF || void 0 === zF || null === (FF = zF.onClose) || void 0 === FF || FF.call(zF), (0, vF.o)())
-      }), [pF, zF]), (0, KF.useEffect)((() => pF ? (0, WF.g)(vF.u, vF.f) : void 0), [pF]), (0, CF.jsx)(HF.b, {
-        showing: pF,
+        show: PV
+      } = VV;
+      (0, SV.j)(pV.f, (0, pV.C)());
+      const jV = null === (XV = (0, pV.C)()) || void 0 === XV ? void 0 : XV.menu;
+      return (0, gV.useEffect)((() => {
+        var VV;
+        PV || (null === jV || void 0 === jV || null === (VV = jV.onClose) || void 0 === VV || VV.call(jV), (0, fV.p)())
+      }), [PV, jV]), (0, gV.useEffect)((() => PV ? (0, IV.d)(fV.v, fV.g) : void 0), [PV]), (0, ZV.jsx)(tV.b, {
+        showing: PV,
         globallyUniqueKey: "clientGameMenu",
-        children: null === zF || void 0 === zF ? void 0 : zF.content
+        children: null === jV || void 0 === jV ? void 0 : jV.content
       })
     }
-    const iF = new Map,
-      lF = new Set;
+    const kV = new Map,
+      LV = new Set;
 
-    function sF(FF, jF) {
-      jF ? iF.set(FF, jF) : iF.delete(FF);
-      for (const pF of lF) pF()
+    function TV(VV, XV) {
+      XV ? kV.set(VV, XV) : kV.delete(VV);
+      for (const PV of LV) PV()
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        placement: jF = "bottom"
-      } = FF;
-      const pF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => {
-        const FF = pF.current;
-        return sF(jF, FF), () => {
-          iF.get(jF) === FF && sF(jF, null)
+        placement: XV = "bottom"
+      } = VV;
+      const PV = (0, gV.useRef)(null);
+      return (0, gV.useLayoutEffect)((() => {
+        const VV = PV.current;
+        return TV(XV, VV), () => {
+          kV.get(XV) === VV && TV(XV, null)
         }
-      }), [jF]), (0, CF.jsx)("div", {
-        ref: pF,
-        id: `clientGameHud-${jF}`,
+      }), [XV]), (0, ZV.jsx)("div", {
+        ref: PV,
+        id: `clientGameHud-${XV}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function yF(FF) {
+    function nV(VV) {
       let {
-        children: jF,
-        placement: pF = "bottom"
-      } = FF;
-      const [HF, oF] = (0, KF.useState)((() => {
-        var FF;
-        return null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null
+        children: XV,
+        placement: PV = "bottom"
+      } = VV;
+      const [tV, pV] = (0, gV.useState)((() => {
+        var VV;
+        return null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null
       }));
-      return (0, KF.useEffect)((() => {
-        const FF = () => {
-          var FF;
-          oF(null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null)
+      return (0, gV.useEffect)((() => {
+        const VV = () => {
+          var VV;
+          pV(null !== (VV = kV.get(PV)) && void 0 !== VV ? VV : null)
         };
-        return lF.add(FF), FF(), () => {
-          lF.delete(FF)
+        return LV.add(VV), VV(), () => {
+          LV.delete(VV)
         }
-      }), [pF]), HF ? (0, zF.createPortal)(jF, HF) : null
+      }), [PV]), tV ? (0, jV.createPortal)(XV, tV) : null
     }
   },
-  39023: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => sF,
-      g: () => bF
+  39559: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => TV,
+      f: () => CV
     });
-    pF(35998);
-    var HF = pF(51),
-      oF = pF(1659),
-      vF = pF(2223),
-      WF = pF(2259),
-      tF = pF(20),
-      KF = pF(3549),
-      zF = pF(39029),
-      CF = pF(39031),
-      qF = pF(35989),
-      gF = pF(35996),
-      iF = pF(36010),
-      lF = pF(1429);
-    const sF = (0, HF.memo)((function() {
-      var FF;
+    PV(36391);
+    var tV = PV(70),
+      pV = PV(1728),
+      fV = PV(2298),
+      IV = PV(2337),
+      SV = PV(24),
+      gV = PV(3727),
+      jV = PV(39564),
+      ZV = PV(39571),
+      cV = PV(36374),
+      bV = PV(36385),
+      kV = PV(36406),
+      LV = PV(1452);
+    const TV = (0, tV.memo)((function() {
+      var VV;
       const {
-        isTouchScreen: jF,
-        clientEscMenuOptions: pF,
-        scriptedCameraFacing: vF,
-        crosshairShownOverride: sF,
-        crosshairGameView: yF
-      } = (0, tF.p)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), JF = (0, KF.h)("gunshotOrigin"), RF = (0, HF.useRef)(null), DF = (0, HF.useRef)(!1), [hF, OF] = (0, HF.useState)(ZF);
-      (0, oF.h)("cameraZoomSet", OF), (0, HF.useEffect)((() => {
-        OF(ZF())
+        isTouchScreen: XV,
+        clientEscMenuOptions: PV,
+        scriptedCameraFacing: fV,
+        crosshairShownOverride: TV,
+        crosshairGameView: nV
+      } = (0, SV.k)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), eV = (0, gV.k)("gunshotOrigin"), sV = (0, tV.useRef)(null), YV = (0, tV.useRef)(!1), [UV, lV] = (0, tV.useState)(wV);
+      (0, pV.f)("cameraZoomSet", lV), (0, tV.useEffect)((() => {
+        lV(wV())
       }), []);
-      const YF = (0, WF.h)("heldItemAim"),
-        QF = YF.gun,
-        mF = (0, iF.h)(),
-        IF = (0, HF.useRef)(mF);
-      IF.current = mF;
-      const [MF, TF] = (0, HF.useState)(!1);
-      (0, HF.useEffect)((() => (0, CF.e)("crosshairAccuracy", bF)), []), (0, oF.h)("mouseState", (FF => {
+      const EV = (0, IV.h)("heldItemAim"),
+        FV = EV.gun,
+        KV = (0, kV.e)(),
+        rV = (0, tV.useRef)(KV);
+      rV.current = KV;
+      const [WV, dV] = (0, tV.useState)(!1);
+      (0, tV.useEffect)((() => (0, ZV.e)("crosshairAccuracy", CV)), []), (0, pV.f)("mouseState", (VV => {
         let {
-          isDown: jF
-        } = FF;
-        DF.current = jF, RF.current && (RF.current.style.transform = (0, gF.h)(jF, IF.current.growOnClick)), "shapes" === IF.current.style && TF(jF)
+          isDown: XV
+        } = VV;
+        YV.current = XV, sV.current && (sV.current.style.transform = (0, bV.e)(XV, rV.current.growOnClick)), "shapes" === rV.current.style && dV(XV)
       }));
-      const LF = (0, qF.f)(jF, pF.touchActionButtons);
-      return (null !== (FF = (0, zF.e)(yF, sF)) && void 0 !== FF ? FF : (0, zF.i)(YF, hF > 1, LF, JF)) ? "movement" === vF || "cursor" === vF ? null : (0, lF.jsxs)(lF.Fragment, {
-        children: [QF && (0, lF.jsx)(XF, {
-          custom: mF.forGuns && "shapes" === mF.style ? mF : null,
-          touch: jF
-        }), !QF && (0, lF.jsx)(gF.e, {
-          settings: mF,
-          touch: jF,
-          pressRef: RF,
-          pressed: "shapes" === mF.style ? MF : DF.current
+      const aV = (0, cV.e)(XV, PV.touchActionButtons);
+      return (null !== (VV = (0, jV.c)(nV, TV)) && void 0 !== VV ? VV : (0, jV.e)(EV, UV > 1, aV, eV)) ? "movement" === fV || "cursor" === fV ? null : (0, LV.jsxs)(LV.Fragment, {
+        children: [FV && (0, LV.jsx)(OV, {
+          custom: KV.forGuns && "shapes" === KV.style ? KV : null,
+          touch: XV
+        }), !FV && (0, LV.jsx)(bV.c, {
+          settings: KV,
+          touch: XV,
+          pressRef: sV,
+          pressed: "shapes" === KV.style ? WV : YV.current
         })]
       }) : null
     }));
 
-    function ZF() {
-      return vF.gameBridge.lookup("cameraZoom", null)
+    function wV() {
+      return fV.gameBridge.lookup("cameraZoom", null)
     }
-    const yF = [{
+    const nV = [{
         current: null
       }, {
         current: null
@@ -155,340 +155,340 @@ export const modules = {
       }, {
         current: null
       }],
-      JF = {
+      eV = {
         current: null
       },
-      RF = {
+      sV = {
         current: null
       };
-    let DF = 0,
-      hF = 0;
+    let YV = 0,
+      UV = 0;
 
-    function bF(FF) {
-      hF = FF, yF[0].current || JF.current || RF.current ? YF(FF) : DF = FF
+    function CV(VV) {
+      UV = VV, nV[0].current || eV.current || sV.current ? EV(VV) : YV = VV
     }
 
-    function OF(FF) {
-      return ((0, zF.h)(FF) - (0, zF.h)(0)) * window.innerHeight / 100
+    function lV(VV) {
+      return ((0, jV.d)(VV) - (0, jV.d)(0)) * window.innerHeight / 100
     }
 
-    function YF(FF) {
-      var jF;
-      if (null === (jF = RF.current) || void 0 === jF || jF.call(RF, OF(FF)), yF[0].current) {
-        const jF = `${(0,zF.h)(FF)}vh`;
-        yF[0].current.style.transform = `translateX(calc(0px - ${jF}))`, yF[1].current.style.transform = `translateX(calc(0px + ${jF}))`, yF[2].current.style.transform = `translateY(calc(0px - ${jF}))`, yF[3].current.style.transform = `translateY(calc(0px + ${jF}))`
+    function EV(VV) {
+      var XV;
+      if (null === (XV = sV.current) || void 0 === XV || XV.call(sV, lV(VV)), nV[0].current) {
+        const XV = `${(0,jV.d)(VV)}vh`;
+        nV[0].current.style.transform = `translateX(calc(0px - ${XV}))`, nV[1].current.style.transform = `translateX(calc(0px + ${XV}))`, nV[2].current.style.transform = `translateY(calc(0px - ${XV}))`, nV[3].current.style.transform = `translateY(calc(0px + ${XV}))`
       }
-      JF.current && (JF.current.style.filter = `blur(${Math.round(FF/10)}px)`)
+      eV.current && (eV.current.style.filter = `blur(${Math.round(VV/10)}px)`)
     }
 
-    function XF(FF) {
+    function OV(VV) {
       let {
-        custom: jF,
-        touch: pF
-      } = FF;
-      const vF = (0, oF.j)("aimingOverlay", "none"),
-        WF = "1.2vh",
-        tF = "0.3vh";
-      (0, HF.useEffect)((() => {
-        DF && YF(DF)
+        custom: XV,
+        touch: PV
+      } = VV;
+      const fV = (0, pV.j)("aimingOverlay", "none"),
+        IV = "1.2vh",
+        SV = "0.3vh";
+      (0, tV.useEffect)((() => {
+        YV && EV(YV)
       }), []);
-      const KF = (0, HF.useRef)(null !== jF);
-      return (0, HF.useLayoutEffect)((() => {
-        var FF;
-        jF ? null === (FF = RF.current) || void 0 === FF || FF.call(RF, OF(hF)) : KF.current && YF(hF);
-        KF.current = null !== jF
-      }), [jF]), (0, lF.jsxs)(lF.Fragment, {
-        children: ["sniper" === vF && (0, lF.jsxs)("div", {
-          ref: JF,
+      const gV = (0, tV.useRef)(null !== XV);
+      return (0, tV.useLayoutEffect)((() => {
+        var VV;
+        XV ? null === (VV = sV.current) || void 0 === VV || VV.call(sV, lV(UV)) : gV.current && EV(UV);
+        gV.current = null !== XV
+      }), [XV]), (0, LV.jsxs)(LV.Fragment, {
+        children: ["sniper" === fV && (0, LV.jsxs)("div", {
+          ref: eV,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, lF.jsx)("div", {
+          children: [(0, LV.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, lF.jsx)("div", {
+          }), (0, LV.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, lF.jsx)("div", {
+          }), (0, LV.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, lF.jsx)("div", {
+          }), (0, LV.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, lF.jsxs)("div", {
+        }), (0, LV.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === vF ? 0 : 1
+            opacity: "sniper" === fV ? 0 : 1
           },
-          children: [jF && (0, lF.jsx)(gF.e, {
-            settings: jF,
-            touch: pF,
-            spreadRef: RF
-          }), !jF && (0, lF.jsxs)(lF.Fragment, {
-            children: [(0, lF.jsx)("div", {
+          children: [XV && (0, LV.jsx)(bV.c, {
+            settings: XV,
+            touch: PV,
+            spreadRef: sV
+          }), !XV && (0, LV.jsxs)(LV.Fragment, {
+            children: [(0, LV.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: WF,
-                height: tF,
+                width: IV,
+                height: SV,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: yF[0]
-            }), (0, lF.jsx)("div", {
+              ref: nV[0]
+            }), (0, LV.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: WF,
-                height: tF,
+                width: IV,
+                height: SV,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: yF[1]
-            }), (0, lF.jsx)("div", {
+              ref: nV[1]
+            }), (0, LV.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: tF,
-                height: WF,
+                width: SV,
+                height: IV,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: yF[2]
-            }), (0, lF.jsx)("div", {
+              ref: nV[2]
+            }), (0, LV.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: tF,
-                height: WF,
+                width: SV,
+                height: IV,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: yF[3]
+              ref: nV[3]
             })]
           })]
         })]
       })
     }
   },
-  35996: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => sF,
-      h: () => lF
+  36385: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => TV,
+      e: () => LV
     });
-    pF(35998);
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(51),
-      WF = pF(35993);
+    PV(36391);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(70),
+      IV = PV(36379);
 
-    function tF(FF, jF) {
-      return Math.max(1, Math.round(FF * jF))
+    function SV(VV, XV) {
+      return Math.max(1, Math.round(VV * XV))
     }
 
-    function KF(FF, jF) {
-      const pF = jF * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        HF = function(FF, jF) {
-          if (FF.lines) return tF(FF.lineThickness, jF) % 2;
-          if (FF.dot) return tF(FF.dotSize, jF) % 2;
-          return zF(FF, jF) % 2
-        }(FF, jF),
-        oF = CF(FF.lineThickness * pF, HF),
-        vF = tF(FF.lineLength, pF),
-        WF = Math.round(FF.gap * pF),
-        KF = FF.outline > 0 ? tF(FF.outline, pF) : 0,
-        gF = [];
-      if (FF.lines && (gF.push({
-          x: oF + WF,
+    function gV(VV, XV) {
+      const PV = XV * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        tV = function(VV, XV) {
+          if (VV.lines) return SV(VV.lineThickness, XV) % 2;
+          if (VV.dot) return SV(VV.dotSize, XV) % 2;
+          return jV(VV, XV) % 2
+        }(VV, XV),
+        pV = ZV(VV.lineThickness * PV, tV),
+        fV = SV(VV.lineLength, PV),
+        IV = Math.round(VV.gap * PV),
+        gV = VV.outline > 0 ? SV(VV.outline, PV) : 0,
+        bV = [];
+      if (VV.lines && (bV.push({
+          x: pV + IV,
           y: 0,
-          w: vF,
-          h: oF,
+          w: fV,
+          h: pV,
           arm: "right"
-        }), gF.push({
-          x: -WF - vF,
+        }), bV.push({
+          x: -IV - fV,
           y: 0,
-          w: vF,
-          h: oF,
+          w: fV,
+          h: pV,
           arm: "left"
-        }), gF.push({
+        }), bV.push({
           x: 0,
-          y: oF + WF,
-          w: oF,
-          h: vF,
+          y: pV + IV,
+          w: pV,
+          h: fV,
           arm: "down"
-        }), FF.tStyle || gF.push({
+        }), VV.tStyle || bV.push({
           x: 0,
-          y: -WF - vF,
-          w: oF,
-          h: vF,
+          y: -IV - fV,
+          w: pV,
+          h: fV,
           arm: "up"
-        }), 0 === WF && gF.push({
+        }), 0 === IV && bV.push({
           x: 0,
           y: 0,
-          w: oF,
-          h: oF
-        })), FF.dot) {
-        const jF = CF(FF.dotSize * pF, HF),
-          vF = FF.lines && 0 === WF && FF.dotSize > FF.lineThickness ? Math.max(jF, oF + 2) : jF,
-          tF = (oF - vF) / 2;
-        gF.push({
-          x: tF,
-          y: tF,
-          w: vF,
-          h: vF
+          w: pV,
+          h: pV
+        })), VV.dot) {
+        const XV = ZV(VV.dotSize * PV, tV),
+          fV = VV.lines && 0 === IV && VV.dotSize > VV.lineThickness ? Math.max(XV, pV + 2) : XV,
+          SV = (pV - fV) / 2;
+        bV.push({
+          x: SV,
+          y: SV,
+          w: fV,
+          h: fV
         })
       }
-      const iF = gF.map((FF => ({
-        ...FF,
-        x: FF.x - KF,
-        y: FF.y - KF,
-        w: FF.w + 2 * KF,
-        h: FF.h + 2 * KF
+      const kV = bV.map((VV => ({
+        ...VV,
+        x: VV.x - gV,
+        y: VV.y - gV,
+        w: VV.w + 2 * gV,
+        h: VV.h + 2 * gV
       })));
-      let lF = null,
-        sF = null;
-      if (FF.circle) {
-        const jF = tF(FF.circleThickness, pF),
-          vF = function(FF, jF) {
-            return FF + (FF % 2 === jF ? 0 : 1)
-          }(zF(FF, pF), HF),
-          WF = (oF - vF) / 2;
-        lF = qF(WF, vF, jF), KF > 0 && (sF = qF(WF - KF, vF + 2 * KF, jF + 2 * KF))
+      let LV = null,
+        TV = null;
+      if (VV.circle) {
+        const XV = SV(VV.circleThickness, PV),
+          fV = function(VV, XV) {
+            return VV + (VV % 2 === XV ? 0 : 1)
+          }(jV(VV, PV), tV),
+          IV = (pV - fV) / 2;
+        LV = cV(IV, fV, XV), gV > 0 && (TV = cV(IV - gV, fV + 2 * gV, XV + 2 * gV))
       }
       return {
-        cell: oF,
-        fills: gF,
-        outlines: KF > 0 ? iF : [],
-        ring: lF,
-        ringOutline: sF
+        cell: pV,
+        fills: bV,
+        outlines: gV > 0 ? kV : [],
+        ring: LV,
+        ringOutline: TV
       }
     }
 
-    function zF(FF, jF) {
-      return Math.round(FF.circleRadius * jF * 2 + tF(FF.circleThickness, jF))
+    function jV(VV, XV) {
+      return Math.round(VV.circleRadius * XV * 2 + SV(VV.circleThickness, XV))
     }
 
-    function CF(FF, jF) {
-      return Math.max(2 - jF, 2 * Math.round((FF - jF) / 2) + jF)
+    function ZV(VV, XV) {
+      return Math.max(2 - XV, 2 * Math.round((VV - XV) / 2) + XV)
     }
 
-    function qF(FF, jF, pF) {
-      const HF = 2 * pF >= jF - 1;
+    function cV(VV, XV, PV) {
+      const tV = 2 * PV >= XV - 1;
       return {
-        x: FF,
-        y: FF,
-        size: jF,
-        border: Math.min(pF, Math.floor(jF / 2)),
-        filled: HF
+        x: VV,
+        y: VV,
+        size: XV,
+        border: Math.min(PV, Math.floor(XV / 2)),
+        filled: tV
       }
     }
-    var gF = pF(1429);
-    const iF = 1.4;
+    var bV = PV(1452);
+    const kV = 1.4;
 
-    function lF(FF, jF) {
-      return FF && jF ? `scale(${iF})` : "scale(1)"
+    function LV(VV, XV) {
+      return VV && XV ? `scale(${kV})` : "scale(1)"
     }
 
-    function sF(FF) {
-      return "classic" === FF.settings.style ? (0, gF.jsx)(JF, {
-        ...FF
-      }) : (0, gF.jsx)(XF, {
-        ...FF
+    function TV(VV) {
+      return "classic" === VV.settings.style ? (0, bV.jsx)(eV, {
+        ...VV
+      }) : (0, bV.jsx)(OV, {
+        ...VV
       })
     }
-    const ZF = .125;
+    const wV = .125;
 
-    function yF(FF, jF) {
-      const pF = {};
-      if (FF.color !== WF.e.color && (pF.color = (0, WF.i)(FF.color)), FF.opacity !== WF.e.opacity && (pF.opacity = FF.opacity / 100), FF.outline !== WF.e.outline || FF.outlineColor !== WF.e.outlineColor) {
-        const jF = FF.outline,
-          HF = (0, WF.i)(FF.outlineColor);
-        pF.textShadow = jF > 0 ? `-${jF}px 0 ${HF}, 0 ${jF}px ${HF}, ${jF}px 0 ${HF}, 0 -${jF}px ${HF}` : "none"
+    function nV(VV, XV) {
+      const PV = {};
+      if (VV.color !== IV.f.color && (PV.color = (0, IV.l)(VV.color)), VV.opacity !== IV.f.opacity && (PV.opacity = VV.opacity / 100), VV.outline !== IV.f.outline || VV.outlineColor !== IV.f.outlineColor) {
+        const XV = VV.outline,
+          tV = (0, IV.l)(VV.outlineColor);
+        PV.textShadow = XV > 0 ? `-${XV}px 0 ${tV}, 0 ${XV}px ${tV}, ${XV}px 0 ${tV}, 0 -${XV}px ${tV}` : "none"
       }
-      if (FF.size !== WF.e.size) {
-        const HF = FF.size / 100;
-        pF.fontSize = jF ? `calc(max(1.3rem, 18px) * ${HF})` : `calc(1.3rem * ${HF})`, pF.marginTop = `-${ZF}em`, pF.transformOrigin = `50% calc(50% + ${ZF}em)`
+      if (VV.size !== IV.f.size) {
+        const tV = VV.size / 100;
+        PV.fontSize = XV ? `calc(max(1.3rem, 18px) * ${tV})` : `calc(1.3rem * ${tV})`, PV.marginTop = `-${wV}em`, PV.transformOrigin = `50% calc(50% + ${wV}em)`
       }
-      return pF
+      return PV
     }
 
-    function JF(FF) {
+    function eV(VV) {
       let {
-        settings: jF,
-        touch: pF,
-        inPreview: HF,
-        inEditor: vF,
-        pressed: WF = !1,
-        pressRef: tF
-      } = FF;
-      return (0, gF.jsx)("div", {
-        className: oF()("Crosshair", {
-          Touch: pF,
-          CrosshairInPreview: HF,
-          CrosshairInEditor: vF || HF
+        settings: XV,
+        touch: PV,
+        inPreview: tV,
+        inEditor: fV,
+        pressed: IV = !1,
+        pressRef: SV
+      } = VV;
+      return (0, bV.jsx)("div", {
+        className: pV()("Crosshair", {
+          Touch: PV,
+          CrosshairInPreview: tV,
+          CrosshairInEditor: fV || tV
         }),
-        ref: tF,
+        ref: SV,
         style: {
-          transform: lF(WF, jF.growOnClick),
-          ...yF(jF, pF)
+          transform: LV(IV, XV.growOnClick),
+          ...nV(XV, PV)
         },
         children: "+"
       })
     }
 
-    function RF(FF, jF) {
-      return FF / jF + "px"
+    function sV(VV, XV) {
+      return VV / XV + "px"
     }
 
-    function DF(FF, jF, pF, HF) {
+    function YV(VV, XV, PV, tV) {
       return {
-        ...OF(FF, jF, pF),
-        width: RF(FF.w, pF),
-        height: RF(FF.h, pF),
-        background: HF
+        ...lV(VV, XV, PV),
+        width: sV(VV.w, PV),
+        height: sV(VV.h, PV),
+        background: tV
       }
     }
 
-    function hF(FF, jF, pF) {
+    function UV(VV, XV, PV) {
       return {
-        left: RF(FF.x, jF),
-        top: RF(FF.y, jF),
-        width: RF(FF.size, jF),
-        height: RF(FF.size, jF),
-        borderWidth: RF(FF.border, jF),
-        borderColor: pF,
-        background: FF.filled ? pF : void 0
+        left: sV(VV.x, XV),
+        top: sV(VV.y, XV),
+        width: sV(VV.size, XV),
+        height: sV(VV.size, XV),
+        borderWidth: sV(VV.border, XV),
+        borderColor: PV,
+        background: VV.filled ? PV : void 0
       }
     }
-    const bF = {
+    const CV = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function OF(FF, jF, pF) {
-      const [HF, oF] = FF.arm ? bF[FF.arm] : [0, 0], vF = Math.round(jF * pF);
+    function lV(VV, XV, PV) {
+      const [tV, pV] = VV.arm ? CV[VV.arm] : [0, 0], fV = Math.round(XV * PV);
       return {
-        left: RF(FF.x + HF * vF, pF),
-        top: RF(FF.y + oF * vF, pF)
+        left: sV(VV.x + tV * fV, PV),
+        top: sV(VV.y + pV * fV, PV)
       }
     }
 
-    function YF(FF) {
-      return FF.arm ? {
-        "data-arm": FF.arm,
-        "data-x": FF.x,
-        "data-y": FF.y
+    function EV(VV) {
+      return VV.arm ? {
+        "data-arm": VV.arm,
+        "data-x": VV.x,
+        "data-y": VV.y
       } : {}
     }
 
-    function XF(FF) {
+    function OV(VV) {
       let {
-        settings: jF,
-        inPreview: pF,
-        inEditor: HF,
-        pressed: tF = !1,
-        spread: zF,
-        spreadRef: CF
-      } = FF;
-      const qF = (0, vF.useRef)(null),
+        settings: XV,
+        inPreview: PV,
+        inEditor: tV,
+        pressed: SV = !1,
+        spread: jV,
+        spreadRef: ZV
+      } = VV;
+      const cV = (0, fV.useRef)(null),
         {
-          box: lF,
-          dpr: sF
-        } = function(FF) {
-          const [jF, pF] = (0, vF.useState)({
+          box: LV,
+          dpr: TV
+        } = function(VV) {
+          const [XV, PV] = (0, fV.useState)({
             box: {
               left: 0,
               top: 0,
@@ -497,200 +497,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, vF.useLayoutEffect)((() => {
-            const jF = FF.current;
-            if (!jF) return;
-            const HF = () => {
-              const FF = jF.getBoundingClientRect(),
-                HF = window.devicePixelRatio || 1;
-              pF((jF => jF.dpr === HF && jF.box.left === FF.left && jF.box.top === FF.top && jF.box.width === FF.width && jF.box.height === FF.height ? jF : {
+          return (0, fV.useLayoutEffect)((() => {
+            const XV = VV.current;
+            if (!XV) return;
+            const tV = () => {
+              const VV = XV.getBoundingClientRect(),
+                tV = window.devicePixelRatio || 1;
+              PV((XV => XV.dpr === tV && XV.box.left === VV.left && XV.box.top === VV.top && XV.box.width === VV.width && XV.box.height === VV.height ? XV : {
                 box: {
-                  left: FF.left,
-                  top: FF.top,
-                  width: FF.width,
-                  height: FF.height
+                  left: VV.left,
+                  top: VV.top,
+                  width: VV.width,
+                  height: VV.height
                 },
-                dpr: HF
+                dpr: tV
               }))
             };
-            HF();
-            const oF = new ResizeObserver(HF);
-            return oF.observe(jF), window.addEventListener("resize", HF), window.addEventListener("scroll", HF, !0), () => {
-              oF.disconnect(), window.removeEventListener("resize", HF), window.removeEventListener("scroll", HF, !0)
+            tV();
+            const pV = new ResizeObserver(tV);
+            return pV.observe(XV), window.addEventListener("resize", tV), window.addEventListener("scroll", tV, !0), () => {
+              pV.disconnect(), window.removeEventListener("resize", tV), window.removeEventListener("scroll", tV, !0)
             }
-          }), [FF]), jF
-        }(qF),
-        ZF = (0, vF.useRef)(sF);
-      ZF.current = sF;
-      const yF = KF(jF, sF, tF && jF.growOnClick ? iF : 1),
-        JF = function(FF, jF, pF) {
-          const HF = Math.round((FF.left + FF.width / 2) * pF - jF / 2),
-            oF = Math.round((FF.top + FF.height / 2) * pF - jF / 2);
+          }), [VV]), XV
+        }(cV),
+        wV = (0, fV.useRef)(TV);
+      wV.current = TV;
+      const nV = gV(XV, TV, SV && XV.growOnClick ? kV : 1),
+        eV = function(VV, XV, PV) {
+          const tV = Math.round((VV.left + VV.width / 2) * PV - XV / 2),
+            pV = Math.round((VV.top + VV.height / 2) * PV - XV / 2);
           return {
-            x: HF / pF - FF.left,
-            y: oF / pF - FF.top
+            x: tV / PV - VV.left,
+            y: pV / PV - VV.top
           }
-        }(lF, yF.cell, sF),
-        RF = (0, WF.i)(jF.color),
-        bF = (0, WF.i)(jF.outlineColor),
-        XF = (0, vF.useRef)(0);
-      (0, vF.useLayoutEffect)((() => {
-        if (CF) return CF.current = FF => {
-          var jF;
-          XF.current = FF, null === (jF = qF.current) || void 0 === jF || jF.querySelectorAll("[data-arm]").forEach((jF => {
-            Object.assign(jF.style, OF(function(FF) {
+        }(LV, nV.cell, TV),
+        sV = (0, IV.l)(XV.color),
+        CV = (0, IV.l)(XV.outlineColor),
+        OV = (0, fV.useRef)(0);
+      (0, fV.useLayoutEffect)((() => {
+        if (ZV) return ZV.current = VV => {
+          var XV;
+          OV.current = VV, null === (XV = cV.current) || void 0 === XV || XV.querySelectorAll("[data-arm]").forEach((XV => {
+            Object.assign(XV.style, lV(function(VV) {
               return {
-                x: Number(FF.dataset.x),
-                y: Number(FF.dataset.y),
-                arm: FF.dataset.arm
+                x: Number(VV.dataset.x),
+                y: Number(VV.dataset.y),
+                arm: VV.dataset.arm
               }
-            }(jF), FF, ZF.current))
+            }(XV), VV, wV.current))
           }))
         }, () => {
-          CF.current = null
+          ZV.current = null
         }
-      }), [CF]);
-      const QF = null !== zF && void 0 !== zF ? zF : XF.current;
-      return (0, gF.jsx)("div", {
-        ref: qF,
-        className: oF()("CrosshairShapes", {
-          CrosshairInPreview: pF,
-          CrosshairInEditor: HF || pF,
-          CrosshairSpreads: void 0 !== CF
+      }), [ZV]);
+      const FV = null !== jV && void 0 !== jV ? jV : OV.current;
+      return (0, bV.jsx)("div", {
+        ref: cV,
+        className: pV()("CrosshairShapes", {
+          CrosshairInPreview: PV,
+          CrosshairInEditor: tV || PV,
+          CrosshairSpreads: void 0 !== ZV
         }),
-        children: (0, gF.jsx)("div", {
+        children: (0, bV.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: JF.x,
-            top: JF.y,
-            opacity: jF.opacity / 100
+            left: eV.x,
+            top: eV.y,
+            opacity: XV.opacity / 100
           },
-          children: (0, gF.jsxs)("div", {
+          children: (0, bV.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [yF.ringOutline && (0, gF.jsx)("div", {
+            children: [nV.ringOutline && (0, bV.jsx)("div", {
               className: "CrosshairRing",
-              style: hF(yF.ringOutline, sF, bF)
-            }), yF.outlines.map(((FF, jF) => (0, gF.jsx)("div", {
+              style: UV(nV.ringOutline, TV, CV)
+            }), nV.outlines.map(((VV, XV) => (0, bV.jsx)("div", {
               className: "CrosshairPart",
-              ...YF(FF),
-              style: DF(FF, QF, sF, bF)
-            }, `o${jF}`))), yF.ring && (0, gF.jsx)("div", {
+              ...EV(VV),
+              style: YV(VV, FV, TV, CV)
+            }, `o${XV}`))), nV.ring && (0, bV.jsx)("div", {
               className: "CrosshairRing",
-              style: hF(yF.ring, sF, RF)
-            }), yF.fills.map(((FF, jF) => (0, gF.jsx)("div", {
+              style: UV(nV.ring, TV, sV)
+            }), nV.fills.map(((VV, XV) => (0, bV.jsx)("div", {
               className: "CrosshairPart",
-              ...YF(FF),
-              style: DF(FF, QF, sF, RF)
-            }, `f${jF}`)))]
+              ...EV(VV),
+              style: YV(VV, FV, TV, sV)
+            }, `f${XV}`)))]
           })
         })
       })
     }
   },
-  36006: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => CF,
-      f: () => ZF,
-      i: () => sF
+  36399: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => ZV,
+      e: () => wV,
+      i: () => TV
     });
-    var HF = pF(35993);
-    const oF = "XH1-",
-      vF = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      WF = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      tF = ["color", "outlineColor"],
-      KF = 1 + 3 * tF.length + WF.length + 1,
-      zF = Math.ceil(8 * KF / Math.log2(62)),
-      CF = oF.length + zF;
+    var tV = PV(36379);
+    const pV = "XH1-",
+      fV = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      IV = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      SV = ["color", "outlineColor"],
+      gV = 1 + 3 * SV.length + IV.length + 1,
+      jV = Math.ceil(8 * gV / Math.log2(62)),
+      ZV = pV.length + jV;
 
-    function qF(FF) {
-      let jF = 90;
-      for (const pF of FF) jF = 31 * jF + pF & 255;
-      return jF
+    function cV(VV) {
+      let XV = 90;
+      for (const PV of VV) XV = 31 * XV + PV & 255;
+      return XV
     }
-    const gF = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      iF = BigInt(gF.length);
+    const bV = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      kV = BigInt(bV.length);
 
-    function lF(FF, jF) {
-      let pF = 0n;
-      for (const oF of FF) {
-        const FF = gF.indexOf(oF);
-        if (FF < 0) return null;
-        pF = pF * iF + BigInt(FF)
+    function LV(VV, XV) {
+      let PV = 0n;
+      for (const pV of VV) {
+        const VV = bV.indexOf(pV);
+        if (VV < 0) return null;
+        PV = PV * kV + BigInt(VV)
       }
-      if (pF >> BigInt(8 * jF) !== 0n) return null;
-      const HF = [];
-      for (let oF = 0; oF < jF; oF++) HF.unshift(Number(0xffn & pF)), pF >>= 8n;
-      return HF
+      if (PV >> BigInt(8 * XV) !== 0n) return null;
+      const tV = [];
+      for (let pV = 0; pV < XV; pV++) tV.unshift(Number(0xffn & PV)), PV >>= 8n;
+      return tV
     }
 
-    function sF(FF) {
-      let jF = "shapes" === FF.style ? 1 : 0;
-      vF.forEach(((pF, HF) => {
-        FF[pF] && (jF |= 1 << HF + 1)
+    function TV(VV) {
+      let XV = "shapes" === VV.style ? 1 : 0;
+      fV.forEach(((PV, tV) => {
+        VV[PV] && (XV |= 1 << tV + 1)
       }));
-      const pF = [jF];
-      for (const oF of tF) {
-        const jF = (0, HF.g)(oF, FF[oF]);
-        pF.push(jF >> 16 & 255, jF >> 8 & 255, 255 & jF)
+      const PV = [XV];
+      for (const pV of SV) {
+        const XV = (0, tV.j)(pV, VV[pV]);
+        PV.push(XV >> 16 & 255, XV >> 8 & 255, 255 & XV)
       }
-      for (const oF of WF) {
+      for (const pV of IV) {
         const {
-          min: jF,
-          step: vF
-        } = HF.c[oF];
-        pF.push(Math.round(((0, HF.g)(oF, FF[oF]) - jF) / vF))
+          min: XV,
+          step: fV
+        } = tV.d[pV];
+        PV.push(Math.round(((0, tV.j)(pV, VV[pV]) - XV) / fV))
       }
-      return pF.push(qF(pF)), oF + function(FF, jF) {
-        let pF = 0n;
-        for (const oF of FF) pF = pF << 8n | BigInt(oF);
-        let HF = "";
-        for (let oF = 0; oF < jF; oF++) HF = gF[Number(pF % iF)] + HF, pF /= iF;
-        return HF
-      }(pF, zF)
+      return PV.push(cV(PV)), pV + function(VV, XV) {
+        let PV = 0n;
+        for (const pV of VV) PV = PV << 8n | BigInt(pV);
+        let tV = "";
+        for (let pV = 0; pV < XV; pV++) tV = bV[Number(PV % kV)] + tV, PV /= kV;
+        return tV
+      }(PV, jV)
     }
 
-    function ZF(FF) {
-      for (const jF of FF.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${zF}})`, "gi"))) {
-        const FF = yF(lF(jF[1], KF));
-        if (FF) return FF
+    function wV(VV) {
+      for (const XV of VV.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${jV}})`, "gi"))) {
+        const VV = nV(LV(XV[1], gV));
+        if (VV) return VV
       }
       return null
     }
 
-    function yF(FF) {
-      if (!FF || FF.length !== KF || qF(FF.slice(0, -1)) !== FF[FF.length - 1]) return null;
-      const jF = FF[0],
-        pF = {
-          ...HF.e,
-          style: 1 & jF ? "shapes" : "classic"
+    function nV(VV) {
+      if (!VV || VV.length !== gV || cV(VV.slice(0, -1)) !== VV[VV.length - 1]) return null;
+      const XV = VV[0],
+        PV = {
+          ...tV.f,
+          style: 1 & XV ? "shapes" : "classic"
         };
-      vF.forEach(((FF, HF) => {
-        pF[FF] = 0 !== (jF & 1 << HF + 1)
+      fV.forEach(((VV, tV) => {
+        PV[VV] = 0 !== (XV & 1 << tV + 1)
       }));
-      let oF = 1;
-      for (const HF of tF) pF[HF] = FF[oF] << 16 | FF[oF + 1] << 8 | FF[oF + 2], oF += 3;
-      for (const vF of WF) {
+      let pV = 1;
+      for (const tV of SV) PV[tV] = VV[pV] << 16 | VV[pV + 1] << 8 | VV[pV + 2], pV += 3;
+      for (const fV of IV) {
         const {
-          min: jF,
-          step: WF
-        } = HF.c[vF];
-        pF[vF] = (0, HF.g)(vF, jF + FF[oF] * WF), oF++
+          min: XV,
+          step: IV
+        } = tV.d[fV];
+        PV[fV] = (0, tV.j)(fV, XV + VV[pV] * IV), pV++
       }
-      return pF
+      return PV
     }
   },
-  35993: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => HF,
-      e: () => oF,
-      g: () => vF,
-      i: () => zF,
-      k: () => KF,
-      n: () => CF,
-      q: () => tF,
-      t: () => WF
+  36379: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => tV,
+      f: () => pV,
+      j: () => fV,
+      l: () => jV,
+      p: () => gV,
+      s: () => ZV,
+      v: () => SV,
+      z: () => IV
     });
-    const HF = {
+    const tV = {
         opacity: {
           min: 5,
           max: 100,
@@ -747,7 +747,7 @@ export const modules = {
           step: 1
         }
       },
-      oF = Object.freeze({
+      pV = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -768,687 +768,687 @@ export const modules = {
         forGuns: !1
       });
 
-    function vF(FF, jF) {
-      var pF;
+    function fV(VV, XV) {
+      var PV;
       const {
-        min: vF,
-        max: WF,
-        step: tF
-      } = HF[FF];
-      if (!Number.isFinite(jF)) return oF[FF];
-      const KF = (null !== (pF = String(tF).split(".")[1]) && void 0 !== pF ? pF : "").length,
-        zF = Number((Math.round(jF / tF) * tF).toFixed(KF));
-      return Math.min(WF, Math.max(vF, zF))
+        min: fV,
+        max: IV,
+        step: SV
+      } = tV[VV];
+      if (!Number.isFinite(XV)) return pV[VV];
+      const gV = (null !== (PV = String(SV).split(".")[1]) && void 0 !== PV ? PV : "").length,
+        jV = Number((Math.round(XV / SV) * SV).toFixed(gV));
+      return Math.min(IV, Math.max(fV, jV))
     }
 
-    function WF(FF, jF, pF) {
-      const HF = "number" === typeof pF ? vF(jF, pF) : pF;
+    function IV(VV, XV, PV) {
+      const tV = "number" === typeof PV ? fV(XV, PV) : PV;
       return {
-        ...FF,
-        [jF]: HF
+        ...VV,
+        [XV]: tV
       }
     }
 
-    function tF(FF, jF) {
-      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(oF).every((HF => pF.includes(HF) || FF[HF] === jF[HF]))
+    function SV(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(pV).every((tV => PV.includes(tV) || VV[tV] === XV[tV]))
     }
 
-    function KF(FF) {
-      return tF(FF, oF)
+    function gV(VV) {
+      return SV(VV, pV)
     }
 
-    function zF(FF) {
-      return `#${FF.toString(16).padStart(6,"0")}`
+    function jV(VV) {
+      return `#${VV.toString(16).padStart(6,"0")}`
     }
 
-    function CF(FF) {
-      const jF = /^#?([0-9a-f]{6})$/i.exec(FF.trim());
-      return jF ? parseInt(jF[1], 16) : null
+    function ZV(VV) {
+      const XV = /^#?([0-9a-f]{6})$/i.exec(VV.trim());
+      return XV ? parseInt(XV[1], 16) : null
     }
   },
-  36010: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => qF,
-      h: () => gF
+  36406: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => cV,
+      e: () => bV
     });
-    var HF = pF(51),
-      oF = pF(29),
-      vF = pF(36006),
-      WF = pF(35993);
-    const tF = "crosshairCode";
-    let KF = null;
-    const zF = new Set;
+    var tV = PV(70),
+      pV = PV(42),
+      fV = PV(36399),
+      IV = PV(36379);
+    const SV = "crosshairCode";
+    let gV = null;
+    const jV = new Set;
 
-    function CF() {
-      if (null === KF) {
-        var FF;
-        const jF = oF.j.getItem(tF);
-        KF = null !== (FF = "string" === typeof jF ? (0, vF.f)(jF) : null) && void 0 !== FF ? FF : WF.e
+    function ZV() {
+      if (null === gV) {
+        var VV;
+        const XV = pV.l.getItem(SV);
+        gV = null !== (VV = "string" === typeof XV ? (0, fV.e)(XV) : null) && void 0 !== VV ? VV : IV.f
       }
-      return KF
+      return gV
     }
 
-    function qF(FF) {
-      KF = FF, (0, WF.k)(FF) ? oF.j.removeItem(tF) : oF.j.setItem(tF, (0, vF.i)(FF));
-      for (const jF of zF) jF()
+    function cV(VV) {
+      gV = VV, (0, IV.p)(VV) ? pV.l.removeItem(SV) : pV.l.setItem(SV, (0, fV.i)(VV));
+      for (const XV of jV) XV()
     }
 
-    function gF() {
-      const [FF, jF] = (0, HF.useState)(CF);
-      return (0, HF.useEffect)((() => {
-        const FF = () => {
-          jF(CF())
+    function bV() {
+      const [VV, XV] = (0, tV.useState)(ZV);
+      return (0, tV.useEffect)((() => {
+        const VV = () => {
+          XV(ZV())
         };
-        return FF(), pF = FF, zF.add(pF), () => {
-          zF.delete(pF)
+        return VV(), PV = VV, jV.add(PV), () => {
+          jV.delete(PV)
         };
-        var pF
-      }), []), FF
+        var PV
+      }), []), VV
     }
   },
-  10500: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => oF,
-      f: () => WF
+  10725: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      e: () => IV
     });
-    var HF = pF(175);
-    class oF {
+    var tV = PV(207);
+    class pV {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(FF) || this.marks.set(FF, jF)
+      mark(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(VV) || this.marks.set(VV, XV)
       }
       marked() {
-        return HF.K.flatMap((FF => {
-          var jF;
-          const pF = null !== (jF = this.marks.get(FF)) && void 0 !== jF ? jF : vF.marks.get(FF);
-          return void 0 === pF ? [] : [
-            [FF, pF]
+        return tV.S.flatMap((VV => {
+          var XV;
+          const PV = null !== (XV = this.marks.get(VV)) && void 0 !== XV ? XV : fV.marks.get(VV);
+          return void 0 === PV ? [] : [
+            [VV, PV]
           ]
         }))
       }
     }
-    const vF = new oF;
+    const fV = new pV;
 
-    function WF(FF) {
-      vF.mark(FF)
+    function IV(VV) {
+      fV.mark(VV)
     }
   },
-  39029: (FF, jF, pF) => {
-    function HF(FF, jF, pF, HF) {
-      return !(pF && !FF.aimable) && (!jF || FF.gun && "head" !== HF)
+  39564: (VV, XV, PV) => {
+    function tV(VV, XV, PV, tV) {
+      return !(PV && !VV.aimable) && (!XV || VV.gun && "head" !== tV)
     }
 
-    function oF(FF) {
-      return Math.max(.1 * FF, 1)
+    function pV(VV) {
+      return Math.max(.1 * VV, 1)
     }
 
-    function vF(FF, jF) {
-      return !FF && jF
+    function fV(VV, XV) {
+      return !VV && XV
     }
-    pF.d(jF, {
-      e: () => vF,
-      h: () => oF,
-      i: () => HF
+    PV.d(XV, {
+      c: () => fV,
+      d: () => pV,
+      e: () => tV
     })
   },
-  39031: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => tF,
-      e: () => WF
+  39571: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => SV,
+      e: () => IV
     });
-    let HF = null;
-    const oF = {
+    let tV = null;
+    const pV = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      vF = {
-        crosshairAccuracy: FF => {
-          const jF = oF.crosshairAccuracy.at(-1);
-          jF ? jF.hook(FF) : HF = FF
+      fV = {
+        crosshairAccuracy: VV => {
+          const XV = pV.crosshairAccuracy.at(-1);
+          XV ? XV.hook(VV) : tV = VV
         },
-        turnDamageIndicators: FF => {
-          var jF;
-          null === (jF = oF.turnDamageIndicators.at(-1)) || void 0 === jF || jF.hook(FF)
+        turnDamageIndicators: VV => {
+          var XV;
+          null === (XV = pV.turnDamageIndicators.at(-1)) || void 0 === XV || XV.hook(VV)
         },
-        turnSoundCues: FF => {
-          var jF;
-          null === (jF = oF.turnSoundCues.at(-1)) || void 0 === jF || jF.hook(FF)
+        turnSoundCues: VV => {
+          var XV;
+          null === (XV = pV.turnSoundCues.at(-1)) || void 0 === XV || XV.hook(VV)
         }
       };
 
-    function WF(FF, jF) {
-      const pF = {
-          hook: jF
+    function IV(VV, XV) {
+      const PV = {
+          hook: XV
         },
-        WF = oF[FF];
-      if (WF.push(pF), "crosshairAccuracy" === FF && null !== HF) {
-        const FF = HF;
-        HF = null, vF.crosshairAccuracy(FF)
+        IV = pV[VV];
+      if (IV.push(PV), "crosshairAccuracy" === VV && null !== tV) {
+        const VV = tV;
+        tV = null, fV.crosshairAccuracy(VV)
       }
       return () => {
-        const FF = WF.indexOf(pF); - 1 !== FF && WF.splice(FF, 1)
+        const VV = IV.indexOf(PV); - 1 !== VV && IV.splice(VV, 1)
       }
     }
 
-    function tF() {
-      return vF
+    function SV() {
+      return fV
     }
   },
-  35989: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => vF,
-      f: () => oF
+  36374: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      e: () => pV
     });
-    var HF = pF(20);
+    var tV = PV(24);
 
-    function oF(FF, jF) {
-      return FF && !jF
+    function pV(VV, XV) {
+      return VV && !XV
     }
 
-    function vF() {
-      return oF(HF.e.get("isTouchScreen"), HF.e.get("clientEscMenuOptions").touchActionButtons)
+    function fV() {
+      return pV(tV.b.get("isTouchScreen"), tV.b.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10248: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF,
-      g: () => oF
+  10445: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV,
+      d: () => pV
     });
-    let HF = null;
-    const oF = function(FF) {
-        const jF = {
-          cycle: FF,
+    let tV = null;
+    const pV = function(VV) {
+        const XV = {
+          cycle: VV,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return HF = jF, () => {
-          HF === jF && (HF = null)
+        return tV = XV, () => {
+          tV === XV && (tV = null)
         }
       },
-      vF = () => {
-        var FF;
-        return null !== (FF = HF) && void 0 !== FF && FF.canCycle() ? HF.cycle : null
+      fV = () => {
+        var VV;
+        return null !== (VV = tV) && void 0 !== VV && VV.canCycle() ? tV.cycle : null
       }
   },
-  38745: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF,
-      h: () => zF,
-      i: () => WF,
-      l: () => tF
+  39230: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV,
+      f: () => jV,
+      i: () => IV,
+      j: () => SV
     });
-    var HF = pF(654),
-      oF = pF(2511);
+    var tV = PV(674),
+      pV = PV(2718);
 
-    function vF(FF) {
-      return FF === (0, oF.g)().OE ? (0, oF.g)().XE : FF
+    function fV(VV) {
+      return VV === (0, pV.f)().QJ ? (0, pV.f)().GJ : VV
     }
 
-    function WF(FF, jF) {
-      const pF = vF(jF);
-      return String(pF) === String(FF.XE) ? FF.XE : pF
+    function IV(VV, XV) {
+      const PV = fV(XV);
+      return String(PV) === String(VV.GJ) ? VV.GJ : PV
     }
 
-    function tF(FF) {
-      return !(0, HF.P)(FF) && vF(FF) === (0, oF.g)().XE
+    function SV(VV) {
+      return !(0, tV.K)(VV) && fV(VV) === (0, pV.f)().GJ
     }
-    const KF = "gravity";
+    const gV = "gravity";
 
-    function zF() {
-      return (0, oF.g)().physics[KF][1]
+    function jV() {
+      return (0, pV.f)().physics[gV][1]
     }
   },
-  38843: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      InGameUi: () => XF.e,
-      LobbyLeaderboard: () => TF.d,
-      loadCharacterCustomisationUI: () => LF,
-      loadCharacterPreview: () => xF,
-      loadGameAheadOfCode: () => MF,
-      matchmakeAndPlay: () => EF,
-      matchmakeForAhead: () => tF.g,
-      setUpGame: () => fF
+  39337: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      InGameUi: () => OV.c,
+      LobbyLeaderboard: () => dV.d,
+      loadCharacterCustomisationUI: () => aV,
+      loadCharacterPreview: () => iV,
+      loadGameAheadOfCode: () => WV,
+      matchmakeAndPlay: () => DV,
+      matchmakeForAhead: () => SV.g,
+      setUpGame: () => zV
     });
-    var HF = pF(1380),
-      oF = pF(147),
-      vF = pF(20),
-      WF = pF(38850),
-      tF = pF(38852),
-      KF = pF(2247),
-      zF = pF(38870);
+    var tV = PV(1403),
+      pV = PV(185),
+      fV = PV(24),
+      IV = PV(39345),
+      SV = PV(39349),
+      gV = PV(2323),
+      jV = PV(39373);
 
-    function CF() {
-      return !1 !== KF.c.get("canCustomiseChar")
+    function ZV() {
+      return !1 !== gV.c.get("canCustomiseChar")
     }
-    let qF = !1;
-    var gF = pF(1518),
-      iF = pF(5852),
-      lF = pF(1389),
-      sF = pF(242),
-      ZF = pF(5174),
-      yF = pF(5849),
-      JF = pF(10495);
+    let cV = !1;
+    var bV = PV(1559),
+      kV = PV(6017),
+      LV = PV(1406),
+      TV = PV(278),
+      wV = PV(5377),
+      nV = PV(6015),
+      eV = PV(10719);
 
-    function RF() {
-      return function(FF) {
-        var jF;
-        return !0 !== (null === FF || void 0 === FF ? void 0 : FF.saveData) && !/2g$/.test(null !== (jF = null === FF || void 0 === FF ? void 0 : FF.effectiveType) && void 0 !== jF ? jF : "")
+    function sV() {
+      return function(VV) {
+        var XV;
+        return !0 !== (null === VV || void 0 === VV ? void 0 : VV.saveData) && !/2g$/.test(null !== (XV = null === VV || void 0 === VV ? void 0 : VV.effectiveType) && void 0 !== XV ? XV : "")
       }(navigator.connection)
     }
 
-    function DF() {
+    function YV() {
       return {
-        joinStarted: yF.b,
-        language: lF.h.get().getCurrentLanguageCode()
+        joinStarted: nV.b,
+        language: LV.h.get().getCurrentLanguageCode()
       }
     }
 
-    function hF() {
-      return new Promise((FF => {
-        (0, iF.s)(FF)
+    function UV() {
+      return new Promise((VV => {
+        (0, kV.y)(VV)
       }))
     }
 
-    function bF() {
-      (0, yF.b)() || (0, JF.loadWasmPlayAhead)().catch((FF => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", FF)
+    function CV() {
+      (0, nV.b)() || (0, eV.loadWasmPlayAhead)().catch((VV => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", VV)
       }))
     }
-    var OF = pF(5023),
-      YF = pF(916);
-    var XF = pF(38877),
-      QF = pF(312),
-      mF = pF(4562);
-    let IF = null;
+    var lV = PV(5249),
+      EV = PV(936);
+    var OV = PV(39384),
+      FV = PV(366),
+      KV = PV(1516);
+    let rV = null;
 
-    function MF(FF, jF) {
-      (IF ??= (0, mF.e)(QF.k).then((FF => !0 === FF), (() => !1)), IF).then((async pF => {
-        if (!pF || !jF()) return;
-        const HF = await (0, JF.loadWasmPlay)();
-        jF() && HF.loadGameAheadOfCode(FF, jF)
+    function WV(VV, XV) {
+      (rV ??= (0, KV.k)(FV.q).then((VV => !0 === VV), (() => !1)), rV).then((async PV => {
+        if (!PV || !XV()) return;
+        const tV = await (0, eV.loadWasmPlay)();
+        XV() && tV.loadGameAheadOfCode(VV, XV)
       })).catch((() => {}))
     }
-    var TF = pF(39339);
+    var dV = PV(39888);
 
-    function LF() {
-      return pF.e(244).then((() => pF(54648)))
+    function aV() {
+      return PV.e(244).then((() => PV(55063)))
     }
 
-    function xF() {
-      return pF.e(625).then((() => pF(54652)))
+    function iV() {
+      return PV.e(628).then((() => PV(55068)))
     }
-    async function fF() {
+    async function zV() {
       return await async function() {
-        if ((0, iF.g)()) {
-          if (RF()) try {
-            await (0, iF.r)("wasm loads ahead");
-            const FF = await (0, JF.importClientLoad)();
-            await Promise.race([FF.startLoadAheadOfJoin(DF()), hF()]), await (0, iF.r)("wasm previews");
+        if ((0, kV.h)()) {
+          if (sV()) try {
+            await (0, kV.u)("wasm loads ahead");
+            const VV = await (0, eV.importClientLoad)();
+            await Promise.race([VV.startLoadAheadOfJoin(YV()), UV()]), await (0, kV.u)("wasm previews");
             const {
-              pagePreviews: jF
-            } = await Promise.all([pF.e(177), pF.e(95), pF.e(236), pF.e(256), pF.e(160), pF.e(159), pF.e(98), pF.e(97), pF.e(235), pF.e(53), pF.e(258), pF.e(76)]).then((() => pF(54660)));
-            jF().prefetch((0, iF.g)() ? iF.r : void 0)
-          } catch (FF) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", FF)
+              pagePreviews: XV
+            } = await Promise.all([PV.e(174), PV.e(95), PV.e(236), PV.e(256), PV.e(157), PV.e(259), PV.e(156), PV.e(98), PV.e(235), PV.e(97), PV.e(53), PV.e(258), PV.e(76)]).then((() => PV(55076)));
+            XV().prefetch((0, kV.h)() ? kV.u : void 0)
+          } catch (VV) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", VV)
           }
-          await hF()
+          await UV()
         }
-      }(), (0, JF.loadWasmPreviews)()
+      }(), (0, eV.loadWasmPreviews)()
     }
-    qF || (qF = !0, document.addEventListener("keydown", (FF => {
-      (0, zF.d)(FF, CF)
-    }))), RF() && (0, ZF.e)((() => {
-      (0, yF.b)() || (0, JF.importClientLoad)().then((async FF => {
-        if ((0, yF.b)()) return;
-        const jF = FF.startLoadAheadOfJoin(DF());
-        (0, sF.d)((() => {
-          (0, yF.b)() || FF.probeWebgl2AheadOfJoin()
-        })), await jF, (0, sF.d)(bF)
-      }), (FF => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", FF)
+    cV || (cV = !0, document.addEventListener("keydown", (VV => {
+      (0, jV.e)(VV, ZV)
+    }))), sV() && (0, wV.d)((() => {
+      (0, nV.b)() || (0, eV.importClientLoad)().then((async VV => {
+        if ((0, nV.b)()) return;
+        const XV = VV.startLoadAheadOfJoin(YV());
+        (0, TV.c)((() => {
+          (0, nV.b)() || VV.probeWebgl2AheadOfJoin()
+        })), await XV, (0, TV.c)(CV)
+      }), (VV => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", VV)
       }))
     }));
-    const aF = vF.e.get("router");
-    null === aF ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function FF(jF) {
-      if ((0, YF.e)(jF.state.location.pathname)) return void(0, JF.loadWasmPlay)().catch((() => {}));
-      const pF = jF.subscribe((HF => {
-        (0, YF.e)(HF.location.pathname) && (pF(), (0, OF.d)().then((() => {
-          FF(jF)
+    const uV = fV.b.get("router");
+    null === uV ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function VV(XV) {
+      if ((0, EV.g)(XV.state.location.pathname)) return void(0, eV.loadWasmPlay)().catch((() => {}));
+      const PV = XV.subscribe((tV => {
+        (0, EV.g)(tV.location.pathname) && (PV(), (0, lV.d)().then((() => {
+          VV(XV)
         })))
       }))
-    }(aF), (0, WF.b)();
-    const VF = (0, tF.c)((async function(FF, jF) {
+    }(uV), (0, IV.c)();
+    const vV = (0, SV.e)((async function(VV, XV) {
       let {
-        place: pF,
-        userContext: vF,
-        direct: WF,
-        matchedAt: tF,
-        rematch: KF
-      } = FF;
-      const zF = WF ? 1 / 0 : tF;
-      let CF;
+        place: PV,
+        userContext: fV,
+        direct: IV,
+        matchedAt: SV,
+        rematch: gV
+      } = VV;
+      const jV = IV ? 1 / 0 : SV;
+      let ZV;
       try {
-        CF = await (0, JF.loadWasmPlay)()
-      } catch (qF) {
-        return console.error("The wasm client did not load:", qF), (0, gF.q)({
+        ZV = await (0, eV.loadWasmPlay)()
+      } catch (cV) {
+        return console.error("The wasm client did not load:", cV), (0, bV.n)({
           websocketUrl: null
-        }), HF.e.errorWithCode(String(qF), oF.j.CONNECT_TO_GAME_SERVER, {
-          error: qF,
-          severity: jF.aborted ? "low" : "medium",
-          xF: jF.aborted
+        }), tV.b.errorWithCode(String(cV), pV.m.CONNECT_TO_GAME_SERVER, {
+          error: cV,
+          severity: XV.aborted ? "low" : "medium",
+          iV: XV.aborted
         })
       }
-      return CF.playWasmGame({
-        userContext: vF,
-        place: pF,
-        matchedAt: zF,
-        rematch: KF
-      }, jF)
+      return ZV.playWasmGame({
+        userContext: fV,
+        place: PV,
+        matchedAt: jV,
+        rematch: gV
+      }, XV)
     }));
 
-    function EF() {
-      return (0, JF.loadWasmPlay)().catch((() => {})), VF(...arguments)
+    function DV() {
+      return (0, eV.loadWasmPlay)().catch((() => {})), vV(...arguments)
     }
   },
-  10495: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      importClientLoad: () => qF,
-      loadWasmPlay: () => lF,
-      loadWasmPlayAhead: () => sF,
-      loadWasmPreviews: () => ZF
+  10719: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      importClientLoad: () => cV,
+      loadWasmPlay: () => LV,
+      loadWasmPlayAhead: () => TV,
+      loadWasmPreviews: () => wV
     });
-    var HF = pF(4678),
-      oF = pF(3177),
-      vF = pF(2424),
-      WF = pF(5831),
-      tF = pF(5129),
-      KF = pF(5849),
-      zF = pF(10500);
-    let CF = null;
+    var tV = PV(4986),
+      pV = PV(3369),
+      fV = PV(2625),
+      IV = PV(5986),
+      SV = PV(5337),
+      gV = PV(6015),
+      jV = PV(10725);
+    let ZV = null;
 
-    function qF() {
-      return Promise.all([pF.e(95), pF.e(112), pF.e(138), pF.e(256), pF.e(160), pF.e(159), pF.e(261), pF.e(75)]).then((() => pF(43439)))
+    function cV() {
+      return Promise.all([PV.e(95), PV.e(112), PV.e(138), PV.e(256), PV.e(157), PV.e(156), PV.e(262), PV.e(75)]).then((() => PV(43972)))
     }
 
-    function gF() {
-      return Promise.all([pF.e(92), pF.e(95), pF.e(112), pF.e(138), pF.e(256), pF.e(160), pF.e(159), pF.e(235), pF.e(187), pF.e(258), pF.e(110), pF.e(245), pF.e(261), pF.e(80)]).then((() => pF(43468)))
+    function bV() {
+      return Promise.all([PV.e(92), PV.e(95), PV.e(112), PV.e(138), PV.e(256), PV.e(157), PV.e(156), PV.e(235), PV.e(183), PV.e(258), PV.e(110), PV.e(245), PV.e(262), PV.e(80)]).then((() => PV(43993)))
     }
 
-    function iF() {
-      Promise.all([pF.e(89), pF.e(93), pF.e(90), pF.e(91), pF.e(92), pF.e(112), pF.e(109), pF.e(319), pF.e(222), pF.e(292), pF.e(259), pF.e(245), pF.e(58)]).then((() => pF(43624))).catch((() => {}))
+    function kV() {
+      Promise.all([PV.e(89), PV.e(93), PV.e(90), PV.e(91), PV.e(92), PV.e(112), PV.e(109), PV.e(322), PV.e(222), PV.e(295), PV.e(260), PV.e(245), PV.e(58)]).then((() => PV(44113))).catch((() => {}))
     }
 
-    function lF() {
-      return WF.c.cancelDownloadForJoin(), (0, tF.b)(), (0, oF.d)(), (0, KF.e)(), (0, vF.g)(), iF(), qF().then((FF => {
+    function LV() {
+      return IV.d.cancelDownloadForJoin(), (0, SV.b)(), (0, pV.d)(), (0, gV.f)(), (0, fV.h)(), kV(), cV().then((VV => {
         let {
-          startJoinLoad: jF
-        } = FF;
-        jF()
-      }), (() => {})), CF ??= gF().then((FF => ((0, zF.f)("phase_chunk"), FF.startWasmPlay(), (0, zF.f)("phase_start"), FF.followPageUiPack((FF => {
-        HF.d.showGamePack(FF)
-      })), FF)), (FF => {
-        throw CF = null, FF
-      })), CF
+          startJoinLoad: XV
+        } = VV;
+        XV()
+      }), (() => {})), ZV ??= bV().then((VV => ((0, jV.e)("phase_chunk"), VV.startWasmPlay(), (0, jV.e)("phase_start"), VV.followPageUiPack((VV => {
+        tV.e.showGamePack(VV)
+      })), VV)), (VV => {
+        throw ZV = null, VV
+      })), ZV
     }
 
-    function sF() {
-      return iF(), pF.e(131).then((() => pF(43665))).catch((() => {})), gF().then((() => {
-        (0, zF.f)("phase_chunk")
+    function TV() {
+      return kV(), PV.e(131).then((() => PV(44150))).catch((() => {})), bV().then((() => {
+        (0, jV.e)("phase_chunk")
       }))
     }
 
-    function ZF() {
-      return gF().then((FF => {
-        FF.startWasmPreviews(), FF.prefetchWasmPreviews()
+    function wV() {
+      return bV().then((VV => {
+        VV.startWasmPreviews(), VV.prefetchWasmPreviews()
       }))
     }
   },
-  38862: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => gF,
-      f: () => CF,
-      g: () => iF,
-      i: () => qF
+  39358: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => bV,
+      h: () => ZV,
+      k: () => kV,
+      l: () => cV
     });
-    var HF = pF(362),
-      oF = pF(700),
-      vF = pF(715),
-      WF = pF(29);
-    const tF = {
+    var tV = PV(411),
+      pV = PV(715),
+      fV = PV(725),
+      IV = PV(42);
+    const SV = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      KF = "playSessionGameNameWithVariation",
-      zF = "wasMatchmakePlayer";
+      gV = "playSessionGameNameWithVariation",
+      jV = "wasMatchmakePlayer";
 
-    function CF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF.l;
-      (0, vF.i)(FF, tF)
+    function ZV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV.p;
+      (0, fV.h)(VV, SV)
     }
 
-    function qF() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF.l).setItem(zF, !0)
+    function cV() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV.p).setItem(jV, !0)
     }
 
-    function gF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF.l;
-      return (0, vF.c)(FF, tF)
+    function bV() {
+      let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV.p;
+      return (0, fV.c)(VV, SV)
     }
 
-    function iF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WF.l;
-      const pF = (0, vF.c)(jF, tF),
-        CF = function(FF) {
-          const jF = FF.getItem(KF);
-          return "string" !== typeof jF ? null : jF
-        }(jF),
-        qF = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF.l).getItem(zF)
-        }(jF);
-      let gF;
-      return gF = null !== pF && null !== CF && (0, vF.f)(jF, tF) && function(FF, jF, pF) {
-          const oF = (0, HF.Yb)(FF),
-            vF = (0, HF.Yb)(jF),
-            WF = (0, HF.Tb)(FF),
-            tF = (0, HF.Tb)(jF);
-          return !(oF !== vF || !pF) || oF === vF && WF === tF
-        }(CF, FF, qF) ? pF : (0, oF.c)(), (0, vF.k)(jF, tF, gF), jF.setItem(KF, FF),
+    function kV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IV.p;
+      const PV = (0, fV.c)(XV, SV),
+        ZV = function(VV) {
+          const XV = VV.getItem(gV);
+          return "string" !== typeof XV ? null : XV
+        }(XV),
+        cV = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV.p).getItem(jV)
+        }(XV);
+      let bV;
+      return bV = null !== PV && null !== ZV && (0, fV.d)(XV, SV) && function(VV, XV, PV) {
+          const pV = (0, tV.bc)(VV),
+            fV = (0, tV.bc)(XV),
+            IV = (0, tV.Vb)(VV),
+            SV = (0, tV.Vb)(XV);
+          return !(pV !== fV || !PV) || pV === fV && IV === SV
+        }(ZV, VV, cV) ? PV : (0, pV.f)(), (0, fV.l)(XV, SV, bV), XV.setItem(gV, VV),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF.l).removeItem(zF)
-        }(jF), gF
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : IV.p).removeItem(jV)
+        }(XV), bV
     }
   },
-  38854: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => bF,
-      e: () => OF
+  39352: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => CV,
+      d: () => lV
     });
-    var HF = pF(1200),
-      oF = pF(192),
-      vF = pF(358),
-      WF = pF(657),
-      tF = pF(3100),
-      KF = pF(362),
-      zF = pF(1209),
-      CF = pF(691),
-      qF = pF(739),
-      gF = pF(5675),
-      iF = pF(84),
-      lF = pF(121),
-      sF = pF(2007),
-      ZF = pF(101),
-      yF = pF(38862),
-      JF = pF(29),
-      RF = pF(708),
-      DF = pF(663),
-      hF = pF(38493);
+    var tV = PV(1232),
+      pV = PV(230),
+      fV = PV(405),
+      IV = PV(676),
+      SV = PV(3314),
+      gV = PV(411),
+      jV = PV(1236),
+      ZV = PV(701),
+      cV = PV(749),
+      bV = PV(5834),
+      kV = PV(112),
+      LV = PV(146),
+      TV = PV(2068),
+      wV = PV(124),
+      nV = PV(39358),
+      eV = PV(42),
+      sV = PV(717),
+      YV = PV(682),
+      UV = PV(38967);
 
-    function bF() {
-      var FF, jF;
-      return [...null !== (FF = navigator.languages) && void 0 !== FF ? FF : [null !== (jF = navigator.language) && void 0 !== jF ? jF : "none"], "en-Gb"]
+    function CV() {
+      var VV, XV;
+      return [...null !== (VV = navigator.languages) && void 0 !== VV ? VV : [null !== (XV = navigator.language) && void 0 !== XV ? XV : "none"], "en-Gb"]
     }
 
-    function OF(FF, jF, pF, OF, YF) {
-      const XF = (0, HF.k)(jF) ? (0, HF.m)(jF) : null,
-        QF = FF.isLoggedIn() && void 0 !== (0, oF.b)(vF.o, lF.siteUsed) ? (0, DF.c)() : null,
-        mF = {
-          cookies: (0, sF.getAllCookiesForGameNameWithVariation)(jF),
-          isMobile: (0, iF.isMobile)(),
-          isUsingCustomGameTexturePack: null !== XF && YF(XF),
+    function lV(VV, XV, PV, lV, EV) {
+      const OV = (0, tV.k)(XV) ? (0, tV.p)(XV) : null,
+        FV = VV.isLoggedIn() && void 0 !== (0, pV.b)(fV.p, LV.siteUsed) ? (0, YV.e)() : null,
+        KV = {
+          cookies: (0, TV.getAllCookiesForGameNameWithVariation)(XV),
+          isMobile: (0, kV.isMobile)(),
+          isUsingCustomGameTexturePack: null !== OV && EV(OV),
           generalCookies: {
-            joinDiscord: !!JF.j.getItem("DiscordPressed"),
-            newGo: gF.c,
-            ...FF.getMetricsCookies(),
-            trafficCode: OF,
-            compliance: iF.compliance
+            joinDiscord: !!eV.l.getItem("DiscordPressed"),
+            newGo: bV.b,
+            ...VV.getMetricsCookies(),
+            trafficCode: lV,
+            compliance: kV.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, iF.getBrowserName)(),
-            version: (0, iF.getBrowserVersion)(),
+            name: (0, kV.getBrowserName)(),
+            version: (0, kV.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, iF.getPlatformType)(),
-            deviceType: (0, ZF.b)()
+            platformType: (0, kV.getPlatformType)(),
+            deviceType: (0, wV.c)()
           },
-          isLoggedIn: FF.isLoggedIn(),
-          lobbyName: pF,
-          languages: bF(),
-          version: WF.e,
-          siteUsed: lF.siteUsed,
-          subsiteUsed: lF.subsiteUsed,
-          playSessionId: (0, yF.g)(jF),
-          visitSessionId: (0, RF.getVisitSessionId)(),
-          clientReason: CF.t.reason,
-          budgetBasis: (0, hF.h)(),
-          utcOffsetMinutes: (0, tF.l)(),
-          ...null !== qF.p && {
-            diagClaim: qF.p.claimId
+          isLoggedIn: VV.isLoggedIn(),
+          lobbyName: PV,
+          languages: CV(),
+          version: IV.c,
+          siteUsed: LV.siteUsed,
+          subsiteUsed: LV.subsiteUsed,
+          playSessionId: (0, nV.k)(XV),
+          visitSessionId: (0, sV.getVisitSessionId)(),
+          clientReason: ZV.v.reason,
+          budgetBasis: (0, UV.k)(),
+          utcOffsetMinutes: (0, SV.j)(),
+          ...null !== cV.p && {
+            diagClaim: cV.p.claimId
           },
-          ...null !== QF && {
-            webGpuLoss: QF
+          ...null !== FV && {
+            webGpuLoss: FV
           }
         };
-      return null !== XF && (0, KF.Sc)(XF) ? (mF.lobbyName = (0, HF.h)(XF, (0, HF.l)(jF), pF), {
-        roomName: `classic_${zF.f}`,
-        joinOptions: mF
+      return null !== OV && (0, gV.Wc)(OV) ? (KV.lobbyName = (0, tV.h)(OV, (0, tV.l)(XV), PV), {
+        roomName: `classic_${jV.f}`,
+        joinOptions: KV
       }) : {
-        roomName: jF,
-        joinOptions: mF
+        roomName: XV,
+        joinOptions: KV
       }
     }
   },
-  38721: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => XF
+  39210: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => OV
     });
-    var HF = pF(38723),
-      oF = pF(182),
-      vF = pF(6131),
-      WF = pF(38729),
-      tF = pF(38736),
-      KF = pF(38795),
-      zF = pF(38745),
-      CF = pF(375),
-      qF = pF.n(CF),
-      gF = pF(2511),
-      iF = pF(38790),
-      lF = pF(23),
-      sF = pF(20),
-      ZF = pF(38748),
-      yF = pF(38753),
-      JF = pF(38756),
-      RF = pF(38758),
-      DF = pF(38772),
-      hF = pF(38781);
-    const bF = new Set(["note"]);
-    const OF = {
-      stop: () => OF,
-      fade: () => OF,
-      rate: () => OF,
+    var tV = PV(39215),
+      pV = PV(219),
+      fV = PV(6303),
+      IV = PV(39218),
+      SV = PV(39224),
+      gV = PV(39278),
+      jV = PV(39230),
+      ZV = PV(420),
+      cV = PV.n(ZV),
+      bV = PV(2718),
+      kV = PV(39269),
+      LV = PV(32),
+      TV = PV(24),
+      wV = PV(39232),
+      nV = PV(39238),
+      eV = PV(39244),
+      sV = PV(39248),
+      YV = PV(39254),
+      UV = PV(39261);
+    const CV = new Set(["note"]);
+    const lV = {
+      stop: () => lV,
+      fade: () => lV,
+      rate: () => lV,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => OF,
-      setPannerAttr: () => OF,
-      setPosition: () => OF
+      setRelativeVolume: () => lV,
+      setPannerAttr: () => lV,
+      setPosition: () => lV
     };
-    class YF {
-      constructor(FF) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new KF.h, this._howl = (0, tF.countDecodesAs)(new vF.Howl({
-          src: [...(0, HF.q)(FF).src],
+    class EV {
+      constructor(VV) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new gV.f, this._howl = (0, SV.countDecodesAs)(new fV.Howl({
+          src: [...(0, tV.y)(VV).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jF = this._howl.play(WF.e);
-        FF && this._howl.loop(!0, jF);
-        let pF = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), jF);
-        const HF = {
+        let VV = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const XV = this._howl.play(IV.e);
+        VV && this._howl.loop(!0, XV);
+        let PV = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), XV);
+        const tV = {
           stop: () => {
-            var FF;
-            return null === (FF = this.liveHowl()) || void 0 === FF || FF.stop(jF), HF
+            var VV;
+            return null === (VV = this.liveHowl()) || void 0 === VV || VV.stop(XV), tV
           },
-          fade: (FF, pF, oF) => {
-            var vF;
-            return null === (vF = this.liveHowl()) || void 0 === vF || vF.fade(FF, pF, oF, jF), HF
+          fade: (VV, PV, pV) => {
+            var fV;
+            return null === (fV = this.liveHowl()) || void 0 === fV || fV.fade(VV, PV, pV, XV), tV
           },
-          rate: FF => {
-            var pF;
-            return null === (pF = this.liveHowl()) || void 0 === pF || pF.rate(FF, jF), HF
+          rate: VV => {
+            var PV;
+            return null === (PV = this.liveHowl()) || void 0 === PV || PV.rate(VV, XV), tV
           },
-          stopsAtOnce: () => this._howl.playing(jF) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(XV) && !this._howl._playLock,
           isAlive: () => {
-            const FF = this._howl._soundById(jF);
-            return !this._loadFailed && !!FF && !FF._ended
+            const VV = this._howl._soundById(XV);
+            return !this._loadFailed && !!VV && !VV._ended
           },
-          getDurationMs: () => this._howl._soundById(jF) ? 1e3 * this._howl.duration(jF) / this._howl.rate(jF) : 0,
-          getVolume: () => pF * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => pF,
-          setRelativeVolume: FF => {
-            var oF;
-            if (FF > 1) throw new Error("Volume should be <= 1");
-            return pF = sF.e.get("soundOnFromAd") ? FF : 0, null === (oF = this.liveHowl()) || void 0 === oF || oF.volume(Math.min(1, pF * this._volumeMultiplier.getTotalMultipliedVal()), jF), HF
+          getDurationMs: () => this._howl._soundById(XV) ? 1e3 * this._howl.duration(XV) / this._howl.rate(XV) : 0,
+          getVolume: () => PV * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => PV,
+          setRelativeVolume: VV => {
+            var pV;
+            if (VV > 1) throw new Error("Volume should be <= 1");
+            return PV = TV.b.get("soundOnFromAd") ? VV : 0, null === (pV = this.liveHowl()) || void 0 === pV || pV.volume(Math.min(1, PV * this._volumeMultiplier.getTotalMultipliedVal()), XV), tV
           },
-          setPannerAttr: FF => {
+          setPannerAttr: VV => {
             let {
-              coneInnerAngle: pF,
-              coneOuterAngle: oF = 360,
-              coneOuterGain: vF,
-              distanceModel: WF,
-              maxDistance: tF,
-              panningModel: KF,
-              refDistance: zF,
-              rolloffFactor: CF
-            } = FF;
+              coneInnerAngle: PV,
+              coneOuterAngle: pV = 360,
+              coneOuterGain: fV,
+              distanceModel: IV,
+              maxDistance: SV,
+              panningModel: gV,
+              refDistance: jV,
+              rolloffFactor: ZV
+            } = VV;
             return this._setPannerAttr({
-              id: jF,
-              coneInnerAngle: pF,
-              coneOuterAngle: oF,
-              coneOuterGain: vF,
-              distanceModel: WF,
-              maxDistance: tF,
-              panningModel: KF,
-              refDistance: zF,
-              rolloffFactor: CF
-            }), HF
+              id: XV,
+              coneInnerAngle: PV,
+              coneOuterAngle: pV,
+              coneOuterGain: fV,
+              distanceModel: IV,
+              maxDistance: SV,
+              panningModel: gV,
+              refDistance: jV,
+              rolloffFactor: ZV
+            }), tV
           },
-          setPosition: FF => {
-            var pF;
-            return null === (pF = this.liveHowl()) || void 0 === pF || pF.pos(FF[2], FF[1], FF[0], jF), HF
+          setPosition: VV => {
+            var PV;
+            return null === (PV = this.liveHowl()) || void 0 === PV || PV.pos(VV[2], VV[1], VV[0], XV), tV
           }
         };
-        return HF
+        return tV
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1457,247 +1457,162 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, WF.f)(this._howl, (() => {
+        (0, IV.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(FF) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", FF), this._howl.volume(FF)
+      setGlobalVolume(VV) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", VV), this._howl.volume(VV)
       }
-      _setPannerAttr(FF) {
+      _setPannerAttr(VV) {
         let {
-          id: jF,
-          coneInnerAngle: pF = 360,
-          coneOuterAngle: HF = 360,
-          coneOuterGain: oF = 0,
-          distanceModel: vF = "inverse",
-          maxDistance: WF = 1e3,
-          panningModel: tF = "HRTF",
-          refDistance: KF = iF.i,
-          rolloffFactor: zF = 1
-        } = FF;
-        const CF = this.liveHowl();
-        if (null === CF) return;
-        CF.pannerAttr({
-          coneOuterAngle: HF
-        }, jF);
-        const qF = {
-          coneInnerAngle: pF,
-          coneOuterAngle: HF,
-          coneOuterGain: oF,
-          distanceModel: vF,
-          maxDistance: WF,
-          panningModel: tF,
-          refDistance: KF,
-          rolloffFactor: zF
+          id: XV,
+          coneInnerAngle: PV = 360,
+          coneOuterAngle: tV = 360,
+          coneOuterGain: pV = 0,
+          distanceModel: fV = "inverse",
+          maxDistance: IV = 1e3,
+          panningModel: SV = "HRTF",
+          refDistance: gV = kV.i,
+          rolloffFactor: jV = 1
+        } = VV;
+        const ZV = this.liveHowl();
+        if (null === ZV) return;
+        ZV.pannerAttr({
+          coneOuterAngle: tV
+        }, XV);
+        const cV = {
+          coneInnerAngle: PV,
+          coneOuterAngle: tV,
+          coneOuterGain: pV,
+          distanceModel: fV,
+          maxDistance: IV,
+          panningModel: SV,
+          refDistance: gV,
+          rolloffFactor: jV
         };
-        CF.pannerAttr(qF, jF)
+        ZV.pannerAttr(cV, XV)
       }
     }
-    const XF = new class {
+    const OV = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ZF.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, lF.l.subscribe("appManagerUpdated|soundVolume", (FF => {
-          const jF = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const pF of jF) pF.setGlobalVolume(FF)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new wV.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, LV.j.subscribe("appManagerUpdated|soundVolume", (VV => {
+          const XV = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const PV of XV) PV.setGlobalVolume(VV)
         }))
       }
-      play(FF, jF) {
-        var pF;
-        let vF, WF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (pF = (0, gF.g)()) || void 0 === pF ? void 0 : pF.XE,
-          tF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : iF.e,
-          KF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : iF.i,
-          CF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var lF;
-        (0, gF.g)() ? vF = !!Array.isArray(WF) || (0, zF.d)(WF) !== (null === (lF = (0, gF.g)()) || void 0 === lF ? void 0 : lF.XE): vF = !1;
-        const sF = (0, HF.i)(FF),
-          yF = this.loadSound(vF ? this.spatialSounds : this.stereoSounds, FF);
-        if (!vF) {
-          const FF = yF.play(CF);
-          return FF.setRelativeVolume(jF), FF
+      play(VV, XV) {
+        var PV;
+        let fV, IV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (PV = (0, bV.f)()) || void 0 === PV ? void 0 : PV.GJ,
+          SV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kV.h,
+          gV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kV.i,
+          ZV = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var LV;
+        (0, bV.f)() ? fV = !!Array.isArray(IV) || (0, jV.e)(IV) !== (null === (LV = (0, bV.f)()) || void 0 === LV ? void 0 : LV.GJ): fV = !1;
+        const TV = (0, tV.o)(VV),
+          nV = this.loadSound(fV ? this.spatialSounds : this.stereoSounds, VV);
+        if (!fV) {
+          const VV = nV.play(ZV);
+          return VV.setRelativeVolume(XV), VV
         }
-        const JF = (0, gF.g)(),
-          RF = Array.isArray(WF) ? WF : JF.HO.LJ(WF),
-          DF = JF.HO.LJ(JF.XE);
-        if (!RF || qF().sqrDist(RF, DF) > tF * tF) return OF;
-        let YF;
-        if (!CF) {
+        const eV = (0, bV.f)(),
+          sV = Array.isArray(IV) ? IV : eV.QE.jU(IV),
+          YV = eV.QE.jU(eV.GJ);
+        if (!sV || cV().sqrDist(sV, YV) > SV * SV) return lV;
+        let EV;
+        if (!ZV) {
           if (!this.spatialVoices.admit({
-              group: bF.has(sF) ? null : (0, ZF.g)(FF),
-              loudness: (0, ZF.e)(jF, qF().gt(RF, DF), KF),
+              group: CV.has(TV) ? null : (0, wV.i)(VV),
+              loudness: (0, wV.g)(XV, cV().FI(sV, YV), gV),
               startMs: performance.now(),
               getDurationMs: () => {
-                var FF, jF;
-                return null !== (FF = null === (jF = YF) || void 0 === jF ? void 0 : jF.getDurationMs()) && void 0 !== FF ? FF : 0
+                var VV, XV;
+                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.getDurationMs()) && void 0 !== VV ? VV : 0
               },
               isAlive: () => {
-                var FF, jF;
-                return null !== (FF = null === (jF = YF) || void 0 === jF ? void 0 : jF.isAlive()) && void 0 !== FF && FF
+                var VV, XV;
+                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.isAlive()) && void 0 !== VV && VV
               },
               canStop: () => {
-                var FF, jF;
-                return null !== (FF = null === (jF = YF) || void 0 === jF ? void 0 : jF.stopsAtOnce()) && void 0 !== FF && FF
+                var VV, XV;
+                return null !== (VV = null === (XV = EV) || void 0 === XV ? void 0 : XV.stopsAtOnce()) && void 0 !== VV && VV
               },
               stop: () => {
-                var FF;
-                null === (FF = YF) || void 0 === FF || FF.stop()
+                var VV;
+                null === (VV = EV) || void 0 === VV || VV.stop()
               }
-            })) return OF
+            })) return lV
         }
-        return YF = yF.play(CF), YF.setRelativeVolume(jF), YF.setPannerAttr({
-          refDistance: KF
-        }), YF.setPosition([RF[0], RF[1] + oF.i.Jy * oF.i.playerEyeToHeightRatio, RF[2]]), !CF && (0, hF.i)() && (0, hF.g)(sF, FF, RF[0] - DF[0], RF[2] - DF[2]), YF
+        return EV = nV.play(ZV), EV.setRelativeVolume(XV), EV.setPannerAttr({
+          refDistance: gV
+        }), EV.setPosition([sV[0], sV[1] + pV.e.Ln * pV.e.playerEyeToHeightRatio, sV[2]]), !ZV && (0, UV.g)() && (0, UV.d)(TV, VV, sV[0] - YV[0], sV[2] - YV[2]), EV
       }
-      preload(FF) {
-        const jF = (0, HF.m)(FF) ? [FF] : (0, HF.s)(FF);
-        if (0 === jF.length) throw new Error(`Invalid sound name ${FF} (no sound has it or starts with it)`);
-        for (const pF of jF) this.loadSound(this.stereoSounds, pF)
+      preload(VV) {
+        const XV = (0, tV.t)(VV) ? [VV] : (0, tV.C)(VV);
+        if (0 === XV.length) throw new Error(`Invalid sound name ${VV} (no sound has it or starts with it)`);
+        for (const PV of XV) this.loadSound(this.stereoSounds, PV)
       }
-      preloadAtIdle(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RF.e;
-        const pF = FF.filter((FF => !this.idlePreloads.has(FF)));
-        for (const oF of pF) this.idlePreloads.add(oF);
-        const HF = this.idlePreloadGeneration;
-        (0, JF.c)(pF, {
-          ...jF,
-          xF: () => HF !== this.idlePreloadGeneration,
-          fetchFile: FF => {
-            this.idlePreloads.delete(FF);
+      preloadAtIdle(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sV.d;
+        const PV = VV.filter((VV => !this.idlePreloads.has(VV)));
+        for (const pV of PV) this.idlePreloads.add(pV);
+        const tV = this.idlePreloadGeneration;
+        (0, eV.e)(PV, {
+          ...XV,
+          iV: () => tV !== this.idlePreloadGeneration,
+          fetchFile: VV => {
+            this.idlePreloads.delete(VV);
             try {
-              return this.preload(FF), Promise.resolve()
-            } catch (jF) {
-              return Promise.reject(jF)
+              return this.preload(VV), Promise.resolve()
+            } catch (XV) {
+              return Promise.reject(XV)
             }
           }
         })
       }
-      loadSound(FF, jF) {
-        const pF = FF[jF];
-        if (pF) return pF;
-        const oF = this.makeSound(FF, jF);
-        for (const WF of null !== (vF = (0, HF.n)(jF)) && void 0 !== vF ? vF : []) {
-          var vF;
-          FF[WF] || this.makeSound(FF, WF)
+      loadSound(VV, XV) {
+        const PV = VV[XV];
+        if (PV) return PV;
+        const pV = this.makeSound(VV, XV);
+        for (const IV of null !== (fV = (0, tV.x)(XV)) && void 0 !== fV ? fV : []) {
+          var fV;
+          VV[IV] || this.makeSound(VV, IV)
         }
-        return oF
+        return pV
       }
-      makeSound(FF, jF) {
-        (0, RF.h)(jF);
-        const pF = new YF(jF);
-        return pF.setGlobalVolume(sF.e.get("soundVolume")), FF[jF] = pF, pF
+      makeSound(VV, XV) {
+        (0, sV.e)(XV);
+        const PV = new EV(XV);
+        return PV.setGlobalVolume(TV.b.get("soundVolume")), VV[XV] = PV, PV
       }
       freeSoundsAfterGame() {
-        (0, DF.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, YV.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const FF of [this.stereoSounds, this.spatialSounds])
-          for (const [jF, pF] of Object.entries(FF)) !yF.c.has((0, HF.i)(jF)) && pF.loaded() && (pF.unloadOnceIdle(), delete FF[jF])
+        for (const VV of [this.stereoSounds, this.spatialSounds])
+          for (const [XV, PV] of Object.entries(VV)) !nV.c.has((0, tV.o)(XV)) && PV.loaded() && (PV.unloadOnceIdle(), delete VV[XV])
       }
     }
   },
-  38329: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => bF,
-      f: () => mF,
-      i: () => IF,
-      j: () => MF
+  38882: (VV, XV, PV) => {
+    PV.d(XV, {
+      A: () => TV,
+      B: () => wV,
+      E: () => nV,
+      F: () => sV,
+      d: () => pV,
+      g: () => kV,
+      i: () => IV,
+      l: () => LV,
+      m: () => eV,
+      p: () => bV,
+      q: () => YV,
+      s: () => fV,
+      v: () => ZV,
+      x: () => cV
     });
-    var HF = pF(38336),
-      oF = pF(8284),
-      vF = pF(8373),
-      WF = pF(38345),
-      tF = pF(38354),
-      KF = pF(38361),
-      zF = pF(8653),
-      CF = pF(8791),
-      qF = pF(38368),
-      gF = pF(9009),
-      iF = pF(8123),
-      lF = pF(9284),
-      sF = pF(38371),
-      ZF = pF(38380),
-      yF = pF(9315),
-      JF = pF(38382),
-      RF = pF(38384),
-      DF = pF(362);
-    const hF = {
-        redTeam: vF.e,
-        blueTeam: ZF.e,
-        greenTeam: RF.f,
-        yellowTeam: yF.c,
-        cyanTeam: KF.h,
-        whiteTeam: iF.faPlus,
-        pinkTeam: CF.f,
-        grayTeam: qF.c,
-        blackTeam: sF.e,
-        orangeTeam: JF.e,
-        lilacTeam: WF.c,
-        purpleTeam: gF.f,
-        magentaTeam: tF.f,
-        brownTeam: HF.f,
-        limeTeam: oF.faBolt,
-        lightGrayTeam: zF.h,
-        lightBlueTeam: lF.f
-      },
-      bF = Object.fromEntries(Object.values(hF).map((FF => [OF(FF), FF])));
-
-    function OF(FF) {
-      return `team-${FF.iconName}`
-    }
-    const YF = new Map;
-    for (const [TF, LF] of Object.entries(hF)) {
-      const FF = OF(LF),
-        jF = DF.H[TF];
-      jF && YF.set(jF.toLowerCase(), {
-        icon: FF,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      })
-    }
-    let XF = !1;
-    const QF = new Set;
-
-    function mF(FF) {
-      if (FF !== XF) {
-        XF = FF;
-        for (const FF of QF) FF()
-      }
-    }
-
-    function IF(FF) {
-      var jF;
-      return "string" === typeof FF && XF && null !== (jF = YF.get(FF.toLowerCase())) && void 0 !== jF ? jF : null
-    }
-
-    function MF(FF) {
-      return QF.add(FF), () => {
-        QF.delete(FF)
-      }
-    }
-  },
-  38399: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => vF,
-      B: () => CF,
-      F: () => qF,
-      H: () => sF,
-      K: () => ZF,
-      L: () => yF,
-      N: () => RF,
-      c: () => oF,
-      f: () => iF,
-      j: () => WF,
-      l: () => lF,
-      o: () => JF,
-      s: () => gF,
-      w: () => DF
-    });
-    var HF = pF(2197);
-    const oF = [{
+    var tV = PV(2263);
+    const pV = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1714,68 +1629,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function vF(FF) {
-      return (0, HF.x)(FF.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function fV(VV) {
+      return (0, tV.t)(VV.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function WF(FF, jF) {
+    function IV(VV, XV) {
       const {
-        numLines: pF,
-        charsPerLine: HF
-      } = oF[jF];
-      return hF(FF, pF, HF, !1)
+        numLines: PV,
+        charsPerLine: tV
+      } = pV[XV];
+      return UV(VV, PV, tV, !1)
     }
-    const tF = 7 / 8,
-      KF = .25,
-      zF = 8;
+    const SV = 7 / 8,
+      gV = .25,
+      jV = 8;
 
-    function CF(FF, jF) {
+    function ZV(VV, XV) {
       return {
-        width: Math.min(FF, zF) - 2 * KF,
-        height: Math.min(jF, zF) - 2 * KF
+        width: Math.min(VV, jV) - 2 * gV,
+        height: Math.min(XV, jV) - 2 * gV
       }
     }
 
-    function qF(FF, jF, pF) {
-      const HF = CF(FF, jF),
+    function cV(VV, XV, PV) {
+      const tV = ZV(VV, XV),
         {
-          numLines: vF,
-          charsPerLine: WF
-        } = oF[pF];
+          numLines: fV,
+          charsPerLine: IV
+        } = pV[PV];
       return {
-        numLines: Math.max(1, Math.floor(vF / tF * HF.height)),
-        charsPerLine: Math.max(1, Math.floor(WF * HF.width))
+        numLines: Math.max(1, Math.floor(fV / SV * tV.height)),
+        charsPerLine: Math.max(1, Math.floor(IV * tV.width))
       }
     }
 
-    function gF(FF, jF, pF, HF) {
+    function bV(VV, XV, PV, tV) {
       const {
-        numLines: oF,
-        charsPerLine: vF
-      } = qF(pF, HF, jF);
-      return hF(FF, oF, vF, !1)
+        numLines: pV,
+        charsPerLine: fV
+      } = cV(PV, tV, XV);
+      return UV(VV, pV, fV, !1)
     }
-    const iF = 32e3;
+    const kV = 32e3;
 
-    function lF(FF) {
-      return FF.slice(0, iF)
+    function LV(VV) {
+      return VV.slice(0, kV)
     }
-    const sF = 512e3,
-      ZF = 64,
-      yF = sF;
+    const TV = 512e3,
+      wV = 64,
+      nV = TV;
 
-    function JF(FF, jF) {
-      const pF = Math.max(0, yF - jF),
-        HF = Math.min(sF, pF);
-      return FF.slice(0, HF)
+    function eV(VV, XV) {
+      const PV = Math.max(0, nV - XV),
+        tV = Math.min(TV, PV);
+      return VV.slice(0, tV)
     }
-    const RF = {
+    const sV = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      LW: {
+      HI: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1787,120 +1702,120 @@ export const modules = {
       }
     };
 
-    function DF(FF, jF) {
+    function YV(VV, XV) {
       const {
-        numLines: pF,
-        charsPerLine: HF
-      } = RF[jF];
-      return hF(FF, pF, HF, !1)
+        numLines: PV,
+        charsPerLine: tV
+      } = sV[XV];
+      return UV(VV, PV, tV, !1)
     }
 
-    function hF(FF, jF, pF, HF, oF) {
-      (oF || HF) && (FF = FF.slice(0, null !== oF && void 0 !== oF ? oF : jF * pF));
-      const vF = FF.split("\n");
-      if (vF.length > jF && vF.splice(jF, vF.length - jF), !HF)
-        for (let WF = 0; WF < vF.length; WF++) {
-          const FF = vF[WF];
-          FF.length > pF && (vF[WF] = FF.substring(0, pF), vF.length < jF && vF.splice(WF + 1, 0, FF.substring(pF)))
+    function UV(VV, XV, PV, tV, pV) {
+      (pV || tV) && (VV = VV.slice(0, null !== pV && void 0 !== pV ? pV : XV * PV));
+      const fV = VV.split("\n");
+      if (fV.length > XV && fV.splice(XV, fV.length - XV), !tV)
+        for (let IV = 0; IV < fV.length; IV++) {
+          const VV = fV[IV];
+          VV.length > PV && (fV[IV] = VV.substring(0, PV), fV.length < XV && fV.splice(IV + 1, 0, VV.substring(PV)))
         }
-      return vF.join("\n")
+      return fV.join("\n")
     }
   },
-  39138: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      var pF, HF, oF, vF, WF, tF, KF, zF;
-      return FF.name === jF.name && ((null === (pF = FF.attributes) || void 0 === pF || null === (HF = pF.customAttributes) || void 0 === HF ? void 0 : HF.stackKey) === (null === (oF = jF.attributes) || void 0 === oF || null === (vF = oF.customAttributes) || void 0 === vF ? void 0 : vF.stackKey) && (!0 !== (null === (WF = FF.attributes) || void 0 === WF || null === (tF = WF.customAttributes) || void 0 === tF ? void 0 : tF.unstackable) && !0 !== (null === (KF = jF.attributes) || void 0 === KF || null === (zF = KF.customAttributes) || void 0 === zF ? void 0 : zF.unstackable)))
+  39700: (VV, XV, PV) => {
+    function tV(VV, XV) {
+      var PV, tV, pV, fV, IV, SV, gV, jV;
+      return VV.name === XV.name && ((null === (PV = VV.attributes) || void 0 === PV || null === (tV = PV.customAttributes) || void 0 === tV ? void 0 : tV.stackKey) === (null === (pV = XV.attributes) || void 0 === pV || null === (fV = pV.customAttributes) || void 0 === fV ? void 0 : fV.stackKey) && (!0 !== (null === (IV = VV.attributes) || void 0 === IV || null === (SV = IV.customAttributes) || void 0 === SV ? void 0 : SV.unstackable) && !0 !== (null === (gV = XV.attributes) || void 0 === gV || null === (jV = gV.customAttributes) || void 0 === jV ? void 0 : jV.unstackable)))
     }
-    pF.d(jF, {
-      b: () => HF
+    PV.d(XV, {
+      d: () => tV
     })
   },
-  10911: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      h: () => vF
+  11134: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      d: () => fV
     });
-    var HF = pF(10849);
-    const oF = "Air",
-      vF = Object.freeze(new HF.c(oF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var tV = PV(11101);
+    const pV = "Air",
+      fV = Object.freeze(new tV.h(pV, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  39274: (FF, jF, pF) => {
-    function HF(FF) {
-      return FF.includes("Leaf Bed")
+  39830: (VV, XV, PV) => {
+    function tV(VV) {
+      return VV.includes("Leaf Bed")
     }
 
-    function oF(FF) {
-      return / Bed(?: Head)?(?:\||$)/.test(FF) && !HF(FF)
+    function pV(VV) {
+      return / Bed(?: Head)?(?:\||$)/.test(VV) && !tV(VV)
     }
 
-    function vF(FF) {
-      return FF.includes(" Strongbed")
+    function fV(VV) {
+      return VV.includes(" Strongbed")
     }
 
-    function WF(FF) {
-      return HF(FF) || oF(FF) || vF(FF)
+    function IV(VV) {
+      return tV(VV) || pV(VV) || fV(VV)
     }
-    pF.d(jF, {
-      c: () => WF,
-      f: () => HF,
-      i: () => vF,
-      l: () => oF
+    PV.d(XV, {
+      e: () => IV,
+      i: () => tV,
+      m: () => fV,
+      q: () => pV
     })
   },
-  39268: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF
+  39828: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => jV
     });
-    var HF = pF(39274),
-      oF = pF(10797);
-    const vF = [],
-      WF = [],
-      tF = [],
-      KF = [];
-    for (const CF of Object.keys(oF.n))(0, HF.f)(CF) ? vF.push(CF) : (0, HF.l)(CF) && WF.push(CF), (0, HF.i)(CF) && tF.push(CF), (CF.includes(" Bed Head") || CF.includes(" Strongbed Head")) && KF.push(CF);
-    const zF = {
-      leafBeds: vF,
-      woolBeds: WF,
-      strongBeds: tF,
-      beds: [...vF, ...WF, ...tF],
-      bedHeads: KF,
+    var tV = PV(39830),
+      pV = PV(11060);
+    const fV = [],
+      IV = [],
+      SV = [],
+      gV = [];
+    for (const ZV of Object.keys(pV.n))(0, tV.i)(ZV) ? fV.push(ZV) : (0, tV.q)(ZV) && IV.push(ZV), (0, tV.m)(ZV) && SV.push(ZV), (ZV.includes(" Bed Head") || ZV.includes(" Strongbed Head")) && gV.push(ZV);
+    const jV = {
+      leafBeds: fV,
+      woolBeds: IV,
+      strongBeds: SV,
+      beds: [...fV, ...IV, ...SV],
+      bedHeads: gV,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7759: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      g: () => oF,
-      h: () => KF,
-      j: () => vF,
-      l: () => zF,
-      o: () => HF,
-      s: () => tF
+  7922: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      g: () => pV,
+      i: () => gV,
+      m: () => fV,
+      n: () => jV,
+      o: () => tV,
+      s: () => SV
     });
-    let HF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
+    let tV = function(VV) {
+        return VV[VV.DEFAULT = 0] = "DEFAULT", VV[VV.BOAT = 1] = "BOAT", VV[VV.GLIDER = 2] = "GLIDER", VV[VV.BALLOON = 3] = "BALLOON", VV[VV.SLEEPING = 4] = "SLEEPING", VV[VV.RIDING_MOB = 5] = "RIDING_MOB", VV[VV.CAR = 6] = "CAR", VV[VV.HOVERCRAFT = 7] = "HOVERCRAFT", VV
       }({}),
-      oF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
+      pV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.OBSIDIAN = 1] = "OBSIDIAN", VV[VV.SPEED = 2] = "SPEED", VV
       }({}),
-      vF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
+      fV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.IRON = 1] = "IRON", VV[VV.GOLD = 2] = "GOLD", VV[VV.DIAMOND = 3] = "DIAMOND", VV
       }({}),
-      WF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
+      IV = function(VV) {
+        return VV[VV.YELLOW = 0] = "YELLOW", VV[VV.WHITE = 1] = "WHITE", VV[VV.RED = 2] = "RED", VV[VV.PURPLE = 3] = "PURPLE", VV[VV.PINK = 4] = "PINK", VV[VV.ORANGE = 5] = "ORANGE", VV[VV.MAGENTA = 6] = "MAGENTA", VV[VV.LIME = 7] = "LIME", VV[VV.LIGHT_GRAY = 8] = "LIGHT_GRAY", VV[VV.LIGHT_BLUE = 9] = "LIGHT_BLUE", VV[VV.GREEN = 10] = "GREEN", VV[VV.GRAY = 11] = "GRAY", VV[VV.CYAN = 12] = "CYAN", VV[VV.BROWN = 13] = "BROWN", VV[VV.BLUE = 14] = "BLUE", VV[VV.BLACK = 15] = "BLACK", VV
       }({}),
-      tF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
+      SV = function(VV) {
+        return VV[VV.ROTATION_1 = 0] = "ROTATION_1", VV[VV.ROTATION_2 = 1] = "ROTATION_2", VV[VV.ROTATION_3 = 2] = "ROTATION_3", VV[VV.ROTATION_4 = 3] = "ROTATION_4", VV
       }({}),
-      KF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
+      gV = function(VV) {
+        return VV[VV.KART = 0] = "KART", VV[VV.OFF_ROADER = 1] = "OFF_ROADER", VV[VV.CAR = 2] = "CAR", VV[VV.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", VV[VV.ARMORED_CAR = 4] = "ARMORED_CAR", VV[VV.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", VV[VV.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", VV[VV.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", VV
       }({});
-    HF.DEFAULT, HF.BOAT, oF.SPEED, HF.GLIDER, vF.DIAMOND, HF.BALLOON, WF.BLACK, HF.SLEEPING, tF.ROTATION_4, HF.RIDING_MOB, HF.CAR, KF.MOONSTONE_MINING_DRILL, HF.HOVERCRAFT;
-    let zF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
+    tV.DEFAULT, tV.BOAT, pV.SPEED, tV.GLIDER, fV.DIAMOND, tV.BALLOON, IV.BLACK, tV.SLEEPING, SV.ROTATION_4, tV.RIDING_MOB, tV.CAR, gV.MOONSTONE_MINING_DRILL, tV.HOVERCRAFT;
+    let jV = function(VV) {
+      return VV[VV.NORMAL = 0] = "NORMAL", VV[VV.GLIDING = 1] = "GLIDING", VV[VV.FLOATING = 2] = "FLOATING", VV
     }({})
   },
-  35998: () => {}
+  36391: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

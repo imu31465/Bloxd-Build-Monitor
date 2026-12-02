@@ -1,289 +1,467 @@
 export const id = 644;
 export const ids = [644];
 export const modules = {
-  55195: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      _BasisTextureLoader: () => JF
+  55547: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      _ENVTextureLoader: () => OV
     });
-    var HF, oF = pF(42910),
-      vF = pF(41093),
-      WF = pF(43248),
-      tF = pF(42641);
+    var tV = PV(43274),
+      pV = PV(39969),
+      fV = PV(40003),
+      IV = PV(43320),
+      SV = PV(43171),
+      gV = PV(43328),
+      jV = (PV(43431), PV(55549)),
+      ZV = PV(41666),
+      cV = (PV(55558), PV(55584), PV(43405));
+    const bV = "image/png",
+      kV = [134, 22, 135, 150, 246, 214, 150, 54];
 
-    function KF() {
-      const FF = 0,
-        jF = 1,
-        pF = 2,
-        HF = 3,
-        oF = 6,
-        vF = 8,
-        WF = 9,
-        tF = 10,
-        KF = 14;
-      let zF = null;
+    function LV(VV) {
+      const XV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
+      let PV = 0;
+      for (let IV = 0; IV < kV.length; IV++)
+        if (XV.getUint8(PV++) !== kV[IV]) return ZV.d.Error("Not a babylon environment map"), null;
+      let tV, pV = "";
+      for (; tV = XV.getUint8(PV++);) pV += String.fromCharCode(tV);
+      let fV = JSON.parse(pV);
+      return fV = TV(fV), fV.binaryDataPosition = PV, fV.specular && (fV.specular.lodGenerationScale = fV.specular.lodGenerationScale || .8), fV
+    }
 
-      function CF(FF, jF, pF, HF, oF) {
-        const vF = FF.getImageTranscodedSizeInBytes(jF, pF, HF);
-        let WF = new Uint8Array(vF);
-        if (!FF.transcodeImage(WF, jF, pF, HF, 1, 0)) return null;
-        if (oF) {
-          WF = function(FF, jF, pF, HF) {
-            const oF = new Uint16Array(4),
-              vF = new Uint16Array(pF * HF),
-              WF = pF / 4,
-              tF = HF / 4;
-            for (let KF = 0; KF < tF; KF++)
-              for (let HF = 0; HF < WF; HF++) {
-                const tF = jF + 8 * (KF * WF + HF);
-                oF[0] = FF[tF] | FF[tF + 1] << 8, oF[1] = FF[tF + 2] | FF[tF + 3] << 8, oF[2] = (2 * (31 & oF[0]) + 1 * (31 & oF[1])) / 3 | (2 * (2016 & oF[0]) + 1 * (2016 & oF[1])) / 3 & 2016 | (2 * (63488 & oF[0]) + 1 * (63488 & oF[1])) / 3 & 63488, oF[3] = (2 * (31 & oF[1]) + 1 * (31 & oF[0])) / 3 | (2 * (2016 & oF[1]) + 1 * (2016 & oF[0])) / 3 & 2016 | (2 * (63488 & oF[1]) + 1 * (63488 & oF[0])) / 3 & 63488;
-                for (let jF = 0; jF < 4; jF++) {
-                  const WF = FF[tF + 4 + jF];
-                  let zF = (4 * KF + jF) * pF + 4 * HF;
-                  vF[zF++] = oF[3 & WF], vF[zF++] = oF[WF >> 2 & 3], vF[zF++] = oF[WF >> 4 & 3], vF[zF] = oF[WF >> 6 & 3]
-                }
-              }
-            return vF
-          }(WF, 0, FF.getImageWidth(jF, pF) + 3 & -4, FF.getImageHeight(jF, pF) + 3 & -4)
-        }
-        return WF
+    function TV(VV) {
+      if (VV.version > 2) throw new Error(`Unsupported babylon environment map version "${VV.version}". Latest supported version is "2".`);
+      return 2 === VV.version ? VV : VV = {
+        ...VV,
+        version: 2,
+        imageType: bV
       }
-      onmessage = qF => {
-        if ("init" === qF.data.action) {
-          if (qF.data.url) try {
-            importScripts(qF.data.url)
-          } catch (gF) {
-            postMessage({
-              action: "error",
-              error: gF
-            })
-          }
-          zF || (zF = BASIS({
-            wasmBinary: qF.data.wasmBinary
-          })), null !== zF && zF.then((FF => {
-            BASIS = FF, FF.initializeBasis(), postMessage({
-              action: "init"
-            })
-          }))
-        } else if ("transcode" === qF.data.action) {
-          const zF = qF.data.config,
-            gF = qF.data.imageData,
-            iF = new BASIS.BasisFile(gF),
-            lF = function(FF) {
-              const jF = FF.getHasAlpha(),
-                pF = FF.getNumImages(),
-                HF = [];
-              for (let oF = 0; oF < pF; oF++) {
-                const jF = {
-                    levels: []
-                  },
-                  pF = FF.getNumLevels(oF);
-                for (let HF = 0; HF < pF; HF++) {
-                  const pF = {
-                    width: FF.getImageWidth(oF, HF),
-                    height: FF.getImageHeight(oF, HF)
-                  };
-                  jF.levels.push(pF)
-                }
-                HF.push(jF)
-              }
-              return {
-                hasAlpha: jF,
-                images: HF
-              }
-            }(iF);
-          let sF = qF.data.ignoreSupportedFormats ? null : function(zF, CF) {
-              let qF = null;
-              zF.supportedCompressionFormats && (qF = zF.supportedCompressionFormats.astc ? tF : zF.supportedCompressionFormats.bc7 ? oF : zF.supportedCompressionFormats.s3tc ? CF.hasAlpha ? HF : pF : zF.supportedCompressionFormats.pvrtc ? CF.hasAlpha ? WF : vF : zF.supportedCompressionFormats.etc2 ? jF : zF.supportedCompressionFormats.etc1 ? FF : KF);
-              return qF
-            }(qF.data.config, lF),
-            ZF = !1;
-          null === sF && (ZF = !0, sF = lF.hasAlpha ? HF : pF);
-          let yF = !0;
-          iF.startTranscoding() || (yF = !1);
-          const JF = [];
-          for (let FF = 0; FF < lF.images.length && yF; FF++) {
-            const jF = lF.images[FF];
-            if (void 0 === zF.loadSingleImage || zF.loadSingleImage === FF) {
-              let pF = jF.levels.length;
-              !1 === zF.loadMipmapLevels && (pF = 1);
-              for (let HF = 0; HF < pF; HF++) {
-                const pF = jF.levels[HF],
-                  oF = CF(iF, FF, HF, sF, ZF);
-                if (!oF) {
-                  yF = !1;
-                  break
-                }
-                pF.transcodedPixels = oF, JF.push(pF.transcodedPixels.buffer)
-              }
-            }
-          }
-          iF.close(), iF.delete(), ZF && (sF = -1), yF ? postMessage({
-            action: "transcode",
-            success: yF,
-            id: qF.data.id,
-            fileInfo: lF,
-            format: sF
-          }, JF) : postMessage({
-            action: "transcode",
-            success: yF,
-            id: qF.data.id
-          })
+    }
+
+    function wV(VV, XV) {
+      const PV = (XV = TV(XV)).specular;
+      let tV = Math.log2(XV.width);
+      if (tV = Math.round(tV) + 1, PV.mipmaps.length !== 6 * tV) throw new Error(`Unsupported specular mipmaps number "${PV.mipmaps.length}"`);
+      const pV = new Array(tV);
+      for (let fV = 0; fV < tV; fV++) {
+        pV[fV] = new Array(6);
+        for (let tV = 0; tV < 6; tV++) {
+          const IV = PV.mipmaps[6 * fV + tV];
+          pV[fV][tV] = new Uint8Array(VV.buffer, VV.byteOffset + XV.binaryDataPosition + IV.position, IV.length)
         }
       }
-    }! function(FF) {
-      FF[FF.cTFETC1 = 0] = "cTFETC1", FF[FF.cTFETC2 = 1] = "cTFETC2", FF[FF.cTFBC1 = 2] = "cTFBC1", FF[FF.cTFBC3 = 3] = "cTFBC3", FF[FF.cTFBC4 = 4] = "cTFBC4", FF[FF.cTFBC5 = 5] = "cTFBC5", FF[FF.cTFBC7 = 6] = "cTFBC7", FF[FF.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", FF[FF.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", FF[FF.cTFASTC_4x4 = 10] = "cTFASTC_4x4", FF[FF.cTFATC_RGB = 11] = "cTFATC_RGB", FF[FF.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", FF[FF.cTFRGBA32 = 13] = "cTFRGBA32", FF[FF.cTFRGB565 = 14] = "cTFRGB565", FF[FF.cTFBGR565 = 15] = "cTFBGR565", FF[FF.cTFRGBA4444 = 16] = "cTFRGBA4444", FF[FF.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", FF[FF.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", FF[FF.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", FF[FF.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", FF[FF.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
-    }(HF || (HF = {}));
-    const zF = {
-      JSModuleURL: `${oF.l._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
-      WasmModuleURL: `${oF.l._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
-    };
-    let CF = null,
-      qF = null,
-      gF = 0;
-    const iF = async () => (CF || (CF = new Promise(((FF, jF) => {
-      qF ? FF(qF) : oF.l.LoadFileAsync(oF.l.GetBabylonScriptURL(zF.WasmModuleURL)).then((pF => {
-        if ("function" !== typeof URL) return jF("Basis transcoder requires an environment with a URL constructor");
-        const HF = URL.createObjectURL(new Blob([`(${KF})()`], {
-          type: "application/javascript"
-        }));
-        qF = new Worker(HF), async function(FF, jF, pF) {
-          return await new Promise(((HF, vF) => {
-            const WF = jF => {
-              "init" === jF.data.action ? (FF.removeEventListener("message", WF), HF(FF)) : "error" === jF.data.action && vF(jF.data.error || "error initializing worker")
-            };
-            FF.addEventListener("message", WF), FF.postMessage({
-              action: "init",
-              url: pF ? oF.l.GetBabylonScriptURL(pF) : void 0,
-              wasmBinary: jF
-            }, [jF])
+      return pV
+    }
+
+    function nV(VV, XV) {
+      XV = TV(XV);
+      const PV = new Array(6),
+        tV = XV.irradiance?.irradianceTexture;
+      if (tV) {
+        if (6 !== tV.faces.length) throw new Error(`Incorrect irradiance texture faces number "${tV.faces.length}"`);
+        for (let pV = 0; pV < 6; pV++) {
+          const fV = tV.faces[pV];
+          PV[pV] = new Uint8Array(VV.buffer, VV.byteOffset + XV.binaryDataPosition + fV.position, fV.length)
+        }
+      }
+      return PV
+    }
+
+    function eV(VV, XV, PV) {
+      const tV = (PV = TV(PV)).specular;
+      if (!tV) return Promise.resolve([]);
+      VV._lodGenerationScale = tV.lodGenerationScale;
+      const fV = [],
+        IV = wV(XV, PV);
+      fV.push(YV(VV, IV, PV.imageType));
+      const SV = PV.irradiance?.irradianceTexture;
+      if (SV) {
+        const tV = nV(XV, PV);
+        let IV = null;
+        PV.irradiance?.irradianceTexture?.dominantDirection && (IV = pV.o.FromArray(PV.irradiance.irradianceTexture.dominantDirection)), fV.push(UV(VV, tV, SV.size, PV.imageType, IV))
+      }
+      return Promise.all(fV)
+    }
+    async function sV(VV, XV, PV, tV, pV, fV, IV, SV, gV, jV, ZV) {
+      return await new Promise(((cV, bV) => {
+        if (PV) {
+          const PV = XV.createTexture(null, !0, !0, null, 1, null, (VV => {
+            bV(VV)
+          }), VV);
+          tV?.onEffectCreatedObservable.addOnce((SV => {
+            SV.executeWhenCompiled((() => {
+              tV.externalTextureSamplerBinding = !0, tV.onApply = tV => {
+                tV._bindTexture("textureSampler", PV), tV.setFloat2("scale", 1, XV._features.needsInvertingBitmap && VV instanceof ImageBitmap ? -1 : 1)
+              }, XV.scenes.length && (XV.scenes[0].postProcessManager.directRender([tV], jV, !0, fV, IV), XV.restoreDefaultFramebuffer(), PV.dispose(), URL.revokeObjectURL(pV), cV())
+            }))
           }))
-        }(qF, pF, zF.JSModuleURL).then(FF, jF)
-      })).catch(jF)
-    }))), await CF), lF = async (FF, jF) => {
-      const pF = FF instanceof ArrayBuffer ? new Uint8Array(FF) : FF;
-      return await new Promise(((FF, HF) => {
-        iF().then((() => {
-          const oF = gF++,
-            vF = jF => {
-              "transcode" === jF.data.action && jF.data.id === oF && (qF.removeEventListener("message", vF), jF.data.success ? FF(jF.data) : HF("Transcode is not supported on this device"))
-            };
-          qF.addEventListener("message", vF);
-          const WF = new Uint8Array(pF.byteLength);
-          WF.set(new Uint8Array(pF.buffer, pF.byteOffset, pF.byteLength)), qF.postMessage({
-            action: "transcode",
-            id: oF,
-            imageData: WF,
-            config: jF,
-            ignoreSupportedFormats: false
-          }, [WF.buffer])
-        }), (FF => {
-          HF(FF)
-        }))
+        } else {
+          if (XV._uploadImageToTexture(ZV, VV, fV, IV), SV) {
+            const PV = gV[IV];
+            PV && XV._uploadImageToTexture(PV._texture, VV, fV, 0)
+          }
+          cV()
+        }
       }))
-    }, sF = (FF, jF) => {
-      let pF = jF._gl?.TEXTURE_2D;
-      FF.isCube && (pF = jF._gl?.TEXTURE_CUBE_MAP), jF._bindTextureDirectly(pF, FF, !0)
-    }, ZF = (FF, jF) => {
-      const pF = FF.Gl();
-      for (let oF = 0; oF < jF.fileInfo.images.length; oF++) {
-        const KF = jF.fileInfo.images[oF].levels[0];
-        if (FF._invertVScale = FF.invertY, -1 === jF.format || jF.format === HF.cTFRGB565)
-          if (FF.type = 10, FF.format = 4, !pF._features.basisNeedsPOT || Math.log2(KF.width) % 1 === 0 && Math.log2(KF.height) % 1 === 0) FF._invertVScale = !FF.invertY, FF.width = KF.width + 3 & -4, FF.height = KF.height + 3 & -4, FF.samplingMode = 2, sF(FF, pF), pF._uploadDataToTextureDirectly(FF, new Uint16Array(KF.transcodedPixels.buffer), oF, 0, 4, !0);
+    }
+    async function YV(VV, XV) {
+      let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bV;
+      const tV = VV.QL();
+      VV.format = 5, VV.type = 0, VV.generateMipMaps = !0, VV._cachedAnisotropicFilteringLevel = null, tV.updateTextureSamplingMode(3, VV), await CV(VV, XV, !0, PV), VV.isReady = !0
+    }
+    async function UV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bV,
+        pV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const fV = VV.QL(),
+        IV = new SV.e(fV, 5),
+        jV = new gV.b(fV, IV);
+      VV._irradianceTexture = jV, jV._dominantDirection = pV, IV.isCube = !0, IV.format = 5, IV.type = 0, IV.generateMipMaps = !0, IV._cachedAnisotropicFilteringLevel = null, IV.generateMipMaps = !0, IV.width = PV, IV.height = PV, fV.updateTextureSamplingMode(3, IV), await CV(IV, [XV], !1, tV), fV.generateMipMapsForCubemap(IV), IV.isReady = !0
+    }
+    async function CV(VV, XV, pV) {
+      let IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bV;
+      if (!(0, tV.d)(VV.width)) throw new Error("Texture size must be a power of two");
+      const ZV = (0, fV.ILog2)(VV.width) + 1,
+        kV = VV.QL();
+      let LV = !1,
+        TV = !1,
+        wV = null,
+        nV = null,
+        eV = null;
+      const YV = kV.getCaps();
+      YV.textureLOD ? kV._features.supportRenderAndCopyToLodForFloatTextures ? YV.textureHalfFloatRender && YV.textureHalfFloatLinearFiltering ? (LV = !0, VV.type = 2) : YV.textureFloatRender && YV.textureFloatLinearFiltering && (LV = !0, VV.type = 1) : LV = !1 : (LV = !1, TV = pV);
+      let UV = 0;
+      if (LV) kV.isWebGPU ? (UV = 1, await PV.e(678).then((() => PV(65996)))) : await PV.e(660).then((() => PV(66e3))), wV = new jV.b("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, kV, !1, void 0, VV.type, void 0, null, !1, void 0, UV), VV._isRGBD = !1, VV.invertY = !1, nV = kV.createRenderTargetCubeTexture(VV.width, {
+        generateDepthBuffer: !1,
+        generateMipMaps: !0,
+        generateStencilBuffer: !1,
+        samplingMode: 3,
+        type: VV.type,
+        format: 5
+      });
+      else if (VV._isRGBD = !0, VV.invertY = !0, TV) {
+        const XV = 3;
+        eV = {};
+        const PV = VV._lodGenerationScale,
+          tV = VV._lodGenerationOffset;
+        for (let pV = 0; pV < XV; pV++) {
+          const fV = (ZV - 1) * PV + tV,
+            IV = tV + (fV - tV) * (1 - pV / (XV - 1)),
+            jV = Math.round(Math.min(Math.max(IV, 0), fV)),
+            cV = new SV.e(kV, 2);
+          cV.isCube = !0, cV.invertY = !0, cV.generateMipMaps = !1, kV.updateTextureSamplingMode(2, cV);
+          const bV = new gV.b(null);
+          switch (bV._isCube = !0, bV._texture = cV, eV[jV] = bV, pV) {
+            case 0:
+              VV._lodTextureLow = bV;
+              break;
+            case 1:
+              VV._lodTextureMid = bV;
+              break;
+            case 2:
+              VV._lodTextureHigh = bV
+          }
+        }
+      }
+      const CV = [];
+      for (let PV = 0; PV < XV.length; PV++)
+        for (let tV = 0; tV < 6; tV++) {
+          const pV = XV[PV][tV],
+            fV = (0, cV.k)(pV),
+            SV = new Blob([fV], {
+              type: IV
+            }),
+            gV = URL.createObjectURL(SV);
+          let jV;
+          if (kV._features.forceBitmapOverHTMLImageElement) jV = kV.createImageBitmap(SV, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none"
+          }).then((async XV => await sV(XV, kV, LV, wV, gV, tV, PV, TV, eV, nV, VV)));
           else {
-            const jF = new tF.d(pF, 2);
-            FF._invertVScale = FF.invertY, jF.type = 10, jF.format = 4, jF.width = KF.width + 3 & -4, jF.height = KF.height + 3 & -4, sF(jF, pF), pF._uploadDataToTextureDirectly(jF, new Uint16Array(KF.transcodedPixels.buffer), oF, 0, 4, !0), pF._rescaleTexture(jF, FF, pF.scenes[0], pF._getInternalFormat(4), (() => {
-              pF._releaseTexture(jF), sF(FF, pF)
+            const XV = new Image;
+            XV.src = gV, jV = new Promise(((pV, fV) => {
+              XV.onload = () => {
+                sV(XV, kV, LV, wV, gV, tV, PV, TV, eV, nV, VV).then((() => pV())).catch((VV => {
+                  fV(VV)
+                }))
+              }, XV.onerror = VV => {
+                fV(VV)
+              }
             }))
           }
-        else {
-          FF.width = KF.width, FF.height = KF.height, FF.generateMipMaps = jF.fileInfo.images[oF].levels.length > 1;
-          const HF = yF.GetInternalFormatFromBasisFormat(jF.format, pF);
-          FF.format = HF, sF(FF, pF);
-          const tF = jF.fileInfo.images[oF].levels;
-          for (let jF = 0; jF < tF.length; jF++) {
-            const vF = tF[jF];
-            pF._uploadCompressedDataToTextureDirectly(FF, HF, vF.width, vF.height, vF.transcodedPixels, oF, jF)
-          }!pF._features.basisNeedsPOT || Math.log2(FF.width) % 1 === 0 && Math.log2(FF.height) % 1 === 0 || (vF.e.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), FF._cachedWrapU = WF.g.CLAMP_ADDRESSMODE, FF._cachedWrapV = WF.g.CLAMP_ADDRESSMODE)
+          CV.push(jV)
         }
+      if (await Promise.all(CV), XV.length < ZV) {
+        let PV;
+        const tV = Math.pow(2, ZV - 1 - XV.length),
+          pV = tV * tV * 4;
+        switch (VV.type) {
+          case 0:
+            PV = new Uint8Array(pV);
+            break;
+          case 2:
+            PV = new Uint16Array(pV);
+            break;
+          case 1:
+            PV = new Float32Array(pV)
+        }
+        for (let fV = XV.length; fV < ZV; fV++)
+          for (let XV = 0; XV < 6; XV++) kV._uploadArrayBufferViewToTexture(nV?.texture || VV, PV, XV, fV)
       }
-    }, yF = {
-      JSModuleURL: zF.JSModuleURL,
-      WasmModuleURL: zF.WasmModuleURL,
-      GetInternalFormatFromBasisFormat: (FF, jF) => {
-        let pF;
-        switch (FF) {
-          case HF.cTFETC1:
-            pF = 36196;
-            break;
-          case HF.cTFBC1:
-            pF = 33776;
-            break;
-          case HF.cTFBC4:
-            pF = 33779;
-            break;
-          case HF.cTFASTC_4x4:
-            pF = 37808;
-            break;
-          case HF.cTFETC2:
-            pF = 37496;
-            break;
-          case HF.cTFBC7:
-            pF = 36492
-        }
-        if (void 0 === pF) throw "The chosen Basis transcoder format is not currently supported";
-        return pF
-      },
-      TranscodeAsync: lF,
-      LoadTextureFromTranscodeResult: ZF
-    };
-    class JF {
+      if (nV) {
+        const XV = VV._irradianceTexture;
+        VV._irradianceTexture = null, kV._releaseTexture(VV), nV._swapAndDie(VV), VV._irradianceTexture = XV
+      }
+      wV && wV.dispose(), TV && (VV._lodTextureHigh && VV._lodTextureHigh._texture && (VV._lodTextureHigh._texture.isReady = !0), VV._lodTextureMid && VV._lodTextureMid._texture && (VV._lodTextureMid._texture.isReady = !0), VV._lodTextureLow && VV._lodTextureLow._texture && (VV._lodTextureLow._texture.isReady = !0))
+    }
+
+    function lV(VV, XV) {
+      const PV = (XV = TV(XV)).irradiance;
+      if (!PV) return;
+      const tV = new IV.f;
+      pV.o.FromArrayToRef(PV.x, 0, tV.x), pV.o.FromArrayToRef(PV.y, 0, tV.y), pV.o.FromArrayToRef(PV.z, 0, tV.z), pV.o.FromArrayToRef(PV.xx, 0, tV.xx), pV.o.FromArrayToRef(PV.yy, 0, tV.yy), pV.o.FromArrayToRef(PV.zz, 0, tV.zz), pV.o.FromArrayToRef(PV.yz, 0, tV.yz), pV.o.FromArrayToRef(PV.zx, 0, tV.zx), pV.o.FromArrayToRef(PV.xy, 0, tV.xy), VV._sphericalPolynomial = tV
+    }
+    var EV = PV(55587);
+    class OV {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(FF, jF, pF, HF, vF) {
-        if (Array.isArray(FF)) return;
-        const WF = jF.Gl().getCaps(),
-          tF = {
-            supportedCompressionFormats: {
-              etc1: !!WF.etc1,
-              s3tc: !!WF.s3tc,
-              pvrtc: !!WF.pvrtc,
-              etc2: !!WF.etc2,
-              astc: !!WF.astc,
-              bc7: !!WF.bptc
+      loadCubeData(VV, XV, PV, tV, pV) {
+        if (Array.isArray(VV)) return;
+        const fV = LV(VV);
+        if (fV) {
+          XV.width = fV.width, XV.height = fV.width;
+          try {
+            (0, EV.b)(), lV(XV, fV), eV(XV, VV, fV).then((() => {
+              XV.isReady = !0, XV.onLoadedObservable.notifyObservers(XV), XV.onLoadedObservable.clear(), tV && tV()
+            }), (VV => {
+              pV?.("Can not upload environment levels", VV)
+            }))
+          } catch (IV) {
+            pV?.("Can not upload environment file", IV)
+          }
+        } else pV && pV("Can not parse the environment file", null)
+      }
+      loadData() {
+        throw ".env not supported in 2d."
+      }
+    }
+  },
+  55587: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV
+    });
+    var tV = PV(55521),
+      pV = PV(43328);
+    let fV = !1;
+
+    function IV() {
+      fV || (fV = !0, pV.b.prototype._sphericalPolynomialTargetSize = 0, pV.b.prototype.forceSphericalPolynomialsRecompute = function() {
+        this._texture && (this._texture._sphericalPolynomial = null, this._texture._sphericalPolynomialPromise = null, this._texture._sphericalPolynomialComputed = !1)
+      }, Object.defineProperty(pV.b.prototype, "sphericalPolynomial", {
+        get: function() {
+          if (this._texture) {
+            if (this._texture._sphericalPolynomial || this._texture._sphericalPolynomialComputed) return this._texture._sphericalPolynomial;
+            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = tV.c.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((VV => {
+              this._texture._sphericalPolynomial = VV, this._texture._sphericalPolynomialComputed = !0
+            }))), null
+          }
+          return null
+        },
+        set: function(VV) {
+          this._texture && (this._texture._sphericalPolynomial = VV)
+        },
+        enumerable: !0,
+        configurable: !0
+      }))
+    }
+  },
+  55521: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => jV
+    });
+    var tV = PV(39969),
+      pV = PV(40003),
+      fV = PV(43320),
+      IV = PV(39975),
+      SV = PV(40089);
+    class gV {
+      constructor(VV, XV, PV, tV) {
+        this.name = VV, this.worldAxisForNormal = XV, this.worldAxisForFileX = PV, this.worldAxisForFileY = tV
+      }
+    }
+    class jV {
+      static _NearestPow2Floor(VV) {
+        return VV <= 1 ? 1 : 1 << Math.floor(Math.log2(VV))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(VV) {
+        if (!VV.isCube) return null;
+        VV.xJ()?.QL().flushFramebuffer();
+        const XV = VV.getSize().width,
+          PV = VV._sphericalPolynomialTargetSize,
+          tV = PV > 0 ? this._NearestPow2Floor(PV) : 0,
+          pV = !VV.noMipmap && !0 === VV._texture?.generateMipMaps,
+          fV = tV > 0 && tV < XV && pV,
+          IV = fV ? Math.max(0, Math.round(Math.log2(XV / tV))) : 0,
+          SV = fV ? Math.max(1, Math.floor(XV / Math.pow(2, IV))) : XV,
+          gV = VV.readPixels(0, IV, void 0, !1),
+          jV = VV.readPixels(1, IV, void 0, !1);
+        let ZV, cV;
+        VV.isRenderTarget ? (ZV = VV.readPixels(3, IV, void 0, !1), cV = VV.readPixels(2, IV, void 0, !1)) : (ZV = VV.readPixels(2, IV, void 0, !1), cV = VV.readPixels(3, IV, void 0, !1));
+        const bV = VV.readPixels(4, IV, void 0, !1),
+          kV = VV.readPixels(5, IV, void 0, !1),
+          LV = VV.gammaSpace,
+          TV = tV > 0 && tV < XV && !fV;
+        return new Promise((VV => {
+          Promise.all([jV, gV, ZV, cV, bV, kV]).then((PV => {
+            let [pV, fV, IV, gV, jV, ZV] = PV, cV = SV;
+            if (TV) {
+              const VV = 4;
+              pV = this._DownsampleFace(pV, XV, tV, VV), fV = this._DownsampleFace(fV, XV, tV, VV), IV = this._DownsampleFace(IV, XV, tV, VV), gV = this._DownsampleFace(gV, XV, tV, VV), jV = this._DownsampleFace(jV, XV, tV, VV), ZV = this._DownsampleFace(ZV, XV, tV, VV), cV = tV
             }
-          };
-        lF(FF, tF).then((FF => {
-          const pF = FF.fileInfo.images[0].levels.length > 1 && jF.generateMipMaps;
-          ZF(jF, FF), jF.Gl()._setCubeMapTextureParams(jF, pF), jF.isReady = !0, jF.onLoadedObservable.notifyObservers(jF), jF.onLoadedObservable.clear(), HF && HF()
-        })).catch((FF => {
-          oF.l.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), jF.isReady = !0, vF && vF(FF)
+            const bV = {
+              size: cV,
+              right: fV,
+              left: pV,
+              up: IV,
+              down: gV,
+              front: jV,
+              back: ZV,
+              format: 5,
+              type: pV instanceof Float32Array ? 1 : 0,
+              gammaSpace: LV
+            };
+            VV(this.ConvertCubeMapToSphericalPolynomial(bV))
+          }))
         }))
       }
-      loadData(FF, jF, pF) {
-        const HF = jF.Gl().getCaps(),
-          vF = {
-            supportedCompressionFormats: {
-              etc1: !!HF.etc1,
-              s3tc: !!HF.s3tc,
-              pvrtc: !!HF.pvrtc,
-              etc2: !!HF.etc2,
-              astc: !!HF.astc,
-              bc7: !!HF.bptc
+      static _AreaElement(VV, XV) {
+        return Math.atan2(VV * XV, Math.sqrt(VV * VV + XV * XV + 1))
+      }
+      static _DownsampleFace(VV, XV, PV, tV) {
+        const pV = VV instanceof Float32Array ? VV : Float32Array.from(VV),
+          fV = PV * PV * tV,
+          IV = new Float32Array(fV),
+          SV = XV / PV,
+          gV = 1 / (SV * SV);
+        for (let ZV = 0; ZV < PV; ZV++) {
+          const VV = Math.floor(ZV * SV),
+            fV = Math.floor((ZV + 1) * SV);
+          for (let jV = 0; jV < PV; jV++) {
+            const cV = Math.floor(jV * SV),
+              bV = Math.floor((jV + 1) * SV),
+              kV = (ZV * PV + jV) * tV;
+            for (let PV = 0; PV < tV; PV++) {
+              let SV = 0;
+              for (let IV = VV; IV < fV; IV++)
+                for (let VV = cV; VV < bV; VV++) SV += pV[(IV * XV + VV) * tV + PV];
+              IV[kV + PV] = SV * gV
             }
-          };
-        lF(FF, vF).then((FF => {
-          const HF = FF.fileInfo.images[0].levels[0],
-            oF = FF.fileInfo.images[0].levels.length > 1 && jF.generateMipMaps;
-          pF(HF.width, HF.height, oF, -1 !== FF.format, (() => {
-            ZF(jF, FF)
+          }
+        }
+        if (VV instanceof Float32Array) return IV;
+        const jV = new(0, VV.constructor)(fV);
+        for (let ZV = 0; ZV < fV; ZV++) jV[ZV] = IV[ZV] + .5 | 0;
+        return jV
+      }
+      static ConvertCubeMapToSphericalPolynomial(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const PV = XV > 0 ? this._NearestPow2Floor(XV) : 0;
+        if (PV > 0 && VV.size > PV) {
+          const XV = 5 === VV.format ? 4 : 3,
+            tV = ["right", "left", "up", "down", "front", "back"],
+            pV = {};
+          for (const fV of tV) pV[fV] = this._DownsampleFace(VV[fV], VV.size, PV, XV);
+          VV = {
+            ...VV,
+            ...pV,
+            size: PV
+          }
+        }
+        const tV = new fV.c;
+        let gV = 0;
+        const jV = 2 / VV.size,
+          ZV = jV,
+          cV = .5 * jV,
+          bV = cV - 1;
+        for (let fV = 0; fV < 6; fV++) {
+          const XV = this._FileFaces[fV],
+            PV = VV[XV.name];
+          let kV = bV;
+          const LV = 5 === VV.format ? 4 : 3;
+          for (let fV = 0; fV < VV.size; fV++) {
+            let TV = bV;
+            for (let ZV = 0; ZV < VV.size; ZV++) {
+              const bV = XV.worldAxisForFileX.scale(TV).add(XV.worldAxisForFileY.scale(kV)).add(XV.worldAxisForNormal);
+              bV.normalize();
+              const wV = this._AreaElement(TV - cV, kV - cV) - this._AreaElement(TV - cV, kV + cV) - this._AreaElement(TV + cV, kV - cV) + this._AreaElement(TV + cV, kV + cV);
+              let nV = PV[fV * VV.size * LV + ZV * LV + 0],
+                eV = PV[fV * VV.size * LV + ZV * LV + 1],
+                sV = PV[fV * VV.size * LV + ZV * LV + 2];
+              isNaN(nV) && (nV = 0), isNaN(eV) && (eV = 0), isNaN(sV) && (sV = 0), 0 === VV.type && (nV /= 255, eV /= 255, sV /= 255), VV.gammaSpace && (nV = Math.pow((0, pV.Clamp)(nV), IV.l), eV = Math.pow((0, pV.Clamp)(eV), IV.l), sV = Math.pow((0, pV.Clamp)(sV), IV.l));
+              const YV = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const VV = Math.max(nV, eV, sV);
+                if (VV > YV) {
+                  const XV = YV / VV;
+                  nV *= XV, eV *= XV, sV *= XV
+                }
+              } else nV = (0, pV.Clamp)(nV, 0, YV), eV = (0, pV.Clamp)(eV, 0, YV), sV = (0, pV.Clamp)(sV, 0, YV);
+              const UV = new SV.d(nV, eV, sV);
+              tV.addLight(bV, UV, wV), gV += wV, TV += jV
+            }
+            kV += ZV
+          }
+        }
+        const kV = 6 * (4 * Math.PI) / 6 / gV;
+        return tV.scaleInPlace(kV), tV.convertIncidentRadianceToIrradiance(), tV.convertIrradianceToLambertianRadiance(), fV.f.FromHarmonics(tV)
+      }
+    }
+    jV._FileFaces = [new gV("right", new tV.o(1, 0, 0), new tV.o(0, 0, -1), new tV.o(0, -1, 0)), new gV("left", new tV.o(-1, 0, 0), new tV.o(0, 0, 1), new tV.o(0, -1, 0)), new gV("up", new tV.o(0, 1, 0), new tV.o(1, 0, 0), new tV.o(0, 0, 1)), new gV("down", new tV.o(0, -1, 0), new tV.o(1, 0, 0), new tV.o(0, 0, -1)), new gV("front", new tV.o(0, 0, 1), new tV.o(1, 0, 0), new tV.o(0, -1, 0)), new gV("back", new tV.o(0, 0, -1), new tV.o(-1, 0, 0), new tV.o(0, -1, 0))], jV.MAX_HDRI_VALUE = 4096, jV.PRESERVE_CLAMPED_COLORS = !1
+  },
+  55558: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV
+    });
+    var tV = PV(55549),
+      pV = PV(55567);
+    class fV {
+      static ExpandRGBDTexture(VV) {
+        const XV = VV._texture;
+        if (!XV || !VV.isRGBD) return;
+        const pV = XV.QL(),
+          fV = pV.getCaps(),
+          IV = XV.isReady;
+        let SV = !1;
+        fV.textureHalfFloatRender && fV.textureHalfFloatLinearFiltering ? (SV = !0, XV.type = 2) : fV.textureFloatRender && fV.textureFloatLinearFiltering && (SV = !0, XV.type = 1), SV && (XV.isReady = !1, XV._isRGBD = !1, XV.invertY = !1);
+        const gV = async () => {
+          const fV = pV.isWebGPU,
+            IV = fV ? 1 : 0;
+          XV.isReady = !1, fV ? await PV.e(678).then((() => PV(65996))) : await PV.e(660).then((() => PV(66e3)));
+          const SV = new tV.b("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, pV, !1, void 0, XV.type, void 0, null, !1, void 0, IV);
+          SV.externalTextureSamplerBinding = !0;
+          const gV = pV.createRenderTargetTexture(XV.width, {
+            generateDepthBuffer: !1,
+            generateMipMaps: !1,
+            generateStencilBuffer: !1,
+            samplingMode: XV.samplingMode,
+            type: XV.type,
+            format: 5
+          });
+          SV.onEffectCreatedObservable.addOnce((PV => {
+            PV.executeWhenCompiled((() => {
+              SV.onApply = VV => {
+                VV._bindTexture("textureSampler", XV), VV.setFloat2("scale", 1, 1)
+              }, VV.xJ()?.postProcessManager.directRender([SV], gV, !0), pV.restoreDefaultFramebuffer(), pV._releaseTexture(XV), SV && SV.dispose(), gV._swapAndDie(XV), XV.isReady = !0
+            }))
           }))
-        })).catch((FF => {
-          oF.l.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), oF.l.Warn(`Failed to transcode Basis file: ${FF}`), pF(0, 0, !1, !1, (() => {}), !0)
-        }))
+        };
+        SV && (IV ? gV() : VV.onLoadObservable.addOnce(gV))
+      }
+      static async EncodeTextureToRGBD(VV, XV) {
+        let tV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        return XV.QL().isWebGPU ? await PV.e(679).then((() => PV(66012))) : await PV.e(661).then((() => PV(66008))), await (0, pV.d)("rgbdEncode", VV, XV, tV, 1, 5)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

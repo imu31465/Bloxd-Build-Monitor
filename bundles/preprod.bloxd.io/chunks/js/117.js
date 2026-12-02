@@ -1,217 +1,217 @@
 export const id = 117;
 export const ids = [116, 117];
 export const modules = {
-  38736: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      countDecodesAs: () => qF,
-      decodedAudio: () => gF
+  39224: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      countDecodesAs: () => cV,
+      decodedAudio: () => bV
     });
-    var HF = pF(4316),
-      oF = pF(6131);
-    const vF = oF.Howler,
-      WF = new Map;
-    let tF = 0;
-    const KF = {
+    var tV = PV(4636),
+      pV = PV(6303);
+    const fV = pV.Howler,
+      IV = new Map;
+    let SV = 0;
+    const gV = {
         song: 0,
         sound: 0
       },
-      zF = new WeakMap,
-      CF = new WeakSet;
+      jV = new WeakMap,
+      ZV = new WeakSet;
 
-    function qF(FF, jF) {
-      return zF.set(FF, jF), FF
+    function cV(VV, XV) {
+      return jV.set(VV, XV), VV
     }
 
-    function gF() {
+    function bV() {
       return {
-        bytes: tF,
-        songsDecoded: KF.song,
-        soundsDecoded: KF.sound
+        bytes: SV,
+        songsDecoded: gV.song,
+        soundsDecoded: gV.sound
       }
     }
 
-    function iF(FF) {
-      if (CF.has(FF)) return;
-      CF.add(FF);
-      const jF = 1 === FF.decodeAudioData.length,
-        pF = FF.decodeAudioData.bind(FF);
-      FF.decodeAudioData = (FF, HF, oF) => {
-        const CF = FF => {
-          const jF = vF._howls.filter((FF => "loaded" !== FF._state));
+    function kV(VV) {
+      if (ZV.has(VV)) return;
+      ZV.add(VV);
+      const XV = 1 === VV.decodeAudioData.length,
+        PV = VV.decodeAudioData.bind(VV);
+      VV.decodeAudioData = (VV, tV, pV) => {
+        const ZV = VV => {
+          const XV = fV._howls.filter((VV => "loaded" !== VV._state));
           try {
-            null === HF || void 0 === HF || HF(FF)
+            null === tV || void 0 === tV || tV(VV)
           } finally {
-            const pF = jF.find((FF => "loaded" === FF._state));
-            void 0 !== pF && "string" === typeof pF._src && function(FF, jF, pF) {
-              var HF;
-              tF += pF - (null !== (HF = WF.get(jF)) && void 0 !== HF ? HF : 0), WF.set(jF, pF);
-              const oF = zF.get(FF);
-              void 0 !== oF && KF[oF]++
-            }(pF, pF._src, FF.length * FF.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+            const PV = XV.find((VV => "loaded" === VV._state));
+            void 0 !== PV && "string" === typeof PV._src && function(VV, XV, PV) {
+              var tV;
+              SV += PV - (null !== (tV = IV.get(XV)) && void 0 !== tV ? tV : 0), IV.set(XV, PV);
+              const pV = jV.get(VV);
+              void 0 !== pV && gV[pV]++
+            }(PV, PV._src, VV.length * VV.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-          return FF
+          return VV
         };
-        if (!jF) return pF(FF, CF, oF);
-        const qF = pF(FF).then(CF);
-        return qF.catch((FF => {
-          null === oF || void 0 === oF || oF(FF)
-        })), qF
+        if (!XV) return PV(VV, ZV, pV);
+        const cV = PV(VV).then(ZV);
+        return cV.catch((VV => {
+          null === pV || void 0 === pV || pV(VV)
+        })), cV
       }
-    }(0, HF.c)(gF);
-    const lF = oF.Howl.prototype,
-      sF = lF.init;
-    lF.init = function(FF) {
-      return oF.Howler.volume(), vF.ctx && iF(vF.ctx), sF.call(this, FF)
+    }(0, tV.i)(bV);
+    const LV = pV.Howl.prototype,
+      TV = LV.init;
+    LV.init = function(VV) {
+      return pV.Howler.volume(), fV.ctx && kV(fV.ctx), TV.call(this, VV)
     };
-    const ZF = lF.unload;
-    lF.unload = function() {
-      const FF = this._src,
-        jF = ZF.call(this);
-      if ("string" !== typeof FF) return jF;
-      const pF = WF.get(FF);
-      return void 0 !== pF && function(FF) {
-        return !vF._howls.some((jF => jF._src === FF || "string" === typeof jF._src && FF.indexOf(jF._src) >= 0))
-      }(FF) && (WF.delete(FF), tF -= pF), jF
+    const wV = LV.unload;
+    LV.unload = function() {
+      const VV = this._src,
+        XV = wV.call(this);
+      if ("string" !== typeof VV) return XV;
+      const PV = IV.get(VV);
+      return void 0 !== PV && function(VV) {
+        return !fV._howls.some((XV => XV._src === VV || "string" === typeof XV._src && VV.indexOf(XV._src) >= 0))
+      }(VV) && (IV.delete(VV), SV -= PV), XV
     }
   },
-  6131: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      Howl: () => oF.Howl,
-      Howler: () => oF.Howler,
-      musicOutput: () => RF,
-      readyAudioContext: () => DF,
-      whenAudioOutput: () => sF
+  6303: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      Howl: () => pV.Howl,
+      Howler: () => pV.Howler,
+      musicOutput: () => sV,
+      readyAudioContext: () => YV,
+      whenAudioOutput: () => TV
     });
-    var HF, oF = pF(6140),
-      vF = pF(5023),
-      WF = pF(5835);
-    const tF = oF.Howler;
+    var tV, pV = PV(6312),
+      fV = PV(5249),
+      IV = PV(5990);
+    const SV = pV.Howler;
 
-    function KF() {
-      var FF, jF;
-      if (tF.ctx || !tF.usingWebAudio || "undefined" === typeof AudioContext || !(0, WF.f)()) return;
-      const pF = navigator.audioSession;
-      let HF;
-      "auto" === (null === pF || void 0 === pF ? void 0 : pF.type) && (pF.type = "ambient");
+    function gV() {
+      var VV, XV;
+      if (SV.ctx || !SV.usingWebAudio || "undefined" === typeof AudioContext || !(0, IV.j)()) return;
+      const PV = navigator.audioSession;
+      let tV;
+      "auto" === (null === PV || void 0 === PV ? void 0 : PV.type) && (PV.type = "ambient");
       try {
-        HF = new AudioContext({
+        tV = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const oF = HF.createGain();
-      oF.gain.setValueAtTime(tF._muted ? 0 : null !== (FF = tF._volume) && void 0 !== FF ? FF : 1, HF.currentTime), oF.connect(HF.destination), tF.ctx = HF, tF.masterGain = oF, null === (jF = tF._setup) || void 0 === jF || jF.call(tF)
+      const pV = tV.createGain();
+      pV.gain.setValueAtTime(SV._muted ? 0 : null !== (VV = SV._volume) && void 0 !== VV ? VV : 1, tV.currentTime), pV.connect(tV.destination), SV.ctx = tV, SV.masterGain = pV, null === (XV = SV._setup) || void 0 === XV || XV.call(SV)
     }
-    tF._mobileUnloaded = !0;
-    const zF = tF.volume.bind(oF.Howler);
-    tF.volume = function() {
-      return KF(), zF(...arguments)
+    SV._mobileUnloaded = !0;
+    const jV = SV.volume.bind(pV.Howler);
+    SV.volume = function() {
+      return gV(), jV(...arguments)
     };
-    const CF = tF.mute.bind(oF.Howler);
-    tF.mute = FF => (KF(), CF(FF));
-    const qF = oF.Howl.prototype,
-      gF = qF.init;
-    qF.init = function(FF) {
-      return KF(), gF.call(this, FF)
+    const ZV = SV.mute.bind(pV.Howler);
+    SV.mute = VV => (gV(), ZV(VV));
+    const cV = pV.Howl.prototype,
+      bV = cV.init;
+    cV.init = function(VV) {
+      return gV(), bV.call(this, VV)
     };
-    let iF = [];
-    const lF = tF._setup;
+    let kV = [];
+    const LV = SV._setup;
 
-    function sF(FF) {
-      tF.ctx && tF.masterGain ? FF() : iF.push(FF)
+    function TV(VV) {
+      SV.ctx && SV.masterGain ? VV() : kV.push(VV)
     }
 
-    function ZF() {
-      for (; tF._html5AudioPool.length < tF.html5PoolSize;) {
-        const FF = new Audio;
-        FF._unlocked = !0, tF._releaseHtml5Audio(FF)
+    function wV() {
+      for (; SV._html5AudioPool.length < SV.html5PoolSize;) {
+        const VV = new Audio;
+        VV._unlocked = !0, SV._releaseHtml5Audio(VV)
       }
-      for (const jF of tF._howls)
-        if (!jF._webAudio)
-          for (const pF of jF._getSoundIds()) {
-            var FF;
-            const HF = null === (FF = jF._soundById(pF)) || void 0 === FF ? void 0 : FF._node;
-            HF && !HF._unlocked && (HF._unlocked = !0, HF.load())
+      for (const XV of SV._howls)
+        if (!XV._webAudio)
+          for (const PV of XV._getSoundIds()) {
+            var VV;
+            const tV = null === (VV = XV._soundById(PV)) || void 0 === VV ? void 0 : VV._node;
+            tV && !tV._unlocked && (tV._unlocked = !0, tV.load())
           }
     }
-    tF._setup = function() {
-      if (null === lF || void 0 === lF || lF.call(this), tF.ctx && tF.masterGain && iF.length > 0) {
-        const jF = iF;
-        iF = [];
-        for (const pF of jF) try {
-          pF()
-        } catch (FF) {
-          console.error("Audio output waiter failed", FF)
+    SV._setup = function() {
+      if (null === LV || void 0 === LV || LV.call(this), SV.ctx && SV.masterGain && kV.length > 0) {
+        const XV = kV;
+        kV = [];
+        for (const PV of XV) try {
+          PV()
+        } catch (VV) {
+          console.error("Audio output waiter failed", VV)
         }
       }
-    }, (0, WF.f)() && (tF._unlockAudio = () => {
-      const FF = tF.ctx;
-      if (tF._audioUnlocked || !FF) return;
-      tF.autoUnlock = !1;
-      const jF = FF.createBuffer(1, 1, 22050);
-      tF._scratchBuffer = jF;
-      const pF = new AbortController;
-      let HF = "afterPaint";
-      const oF = () => {
-          var HF;
-          if (tF._audioUnlocked) return;
-          null === (HF = tF._autoResume) || void 0 === HF || HF.call(tF);
-          const oF = FF.createBufferSource();
-          oF.buffer = jF, oF.connect(FF.destination), oF.start(0), FF.resume().catch((() => {})), oF.onended = () => {
-            oF.disconnect(0), tF._audioUnlocked = !0, pF.abort();
-            for (const FF of tF._howls) FF._emit("unlock")
+    }, (0, IV.j)() && (SV._unlockAudio = () => {
+      const VV = SV.ctx;
+      if (SV._audioUnlocked || !VV) return;
+      SV.autoUnlock = !1;
+      const XV = VV.createBuffer(1, 1, 22050);
+      SV._scratchBuffer = XV;
+      const PV = new AbortController;
+      let tV = "afterPaint";
+      const pV = () => {
+          var tV;
+          if (SV._audioUnlocked) return;
+          null === (tV = SV._autoResume) || void 0 === tV || tV.call(SV);
+          const pV = VV.createBufferSource();
+          pV.buffer = XV, pV.connect(VV.destination), pV.start(0), VV.resume().catch((() => {})), pV.onended = () => {
+            pV.disconnect(0), SV._audioUnlocked = !0, PV.abort();
+            for (const VV of SV._howls) VV._emit("unlock")
           }
         },
-        KF = () => {
-          ZF(), oF()
+        gV = () => {
+          wV(), pV()
         },
-        zF = jF => {
-          if (ZF(), "inTap" === HF) {
-            if ("running" === FF.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), oF()
-          } else "afterPaint" === HF && (HF = "queued", (0, vF.b)(jF.timeStamp, (() => {
-            HF = "inTap", oF()
+        jV = XV => {
+          if (wV(), "inTap" === tV) {
+            if ("running" === VV.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), pV()
+          } else "afterPaint" === tV && (tV = "queued", (0, fV.b)(XV.timeStamp, (() => {
+            tV = "inTap", pV()
           })))
         };
-      for (const vF of ["touchstart", "touchend"]) document.addEventListener(vF, KF, {
+      for (const fV of ["touchstart", "touchend"]) document.addEventListener(fV, gV, {
         capture: !0,
-        signal: pF.signal
+        signal: PV.signal
       });
-      for (const vF of WF.c) document.addEventListener(vF, zF, {
+      for (const fV of IV.d) document.addEventListener(fV, jV, {
         capture: !0,
-        signal: pF.signal
+        signal: PV.signal
       })
     });
-    let yF = 0;
-    const JF = null === (HF = tF._autoSuspend) || void 0 === HF ? void 0 : HF.bind(oF.Howler);
+    let nV = 0;
+    const eV = null === (tV = SV._autoSuspend) || void 0 === tV ? void 0 : tV.bind(pV.Howler);
 
-    function RF() {
-      DF();
+    function sV() {
+      YV();
       const {
-        ctx: FF,
-        masterGain: jF
-      } = tF;
-      return FF && jF ? {
-        ctx: FF,
-        destination: jF,
-        holdAwake: FF => {
-          var jF, pF;
-          (yF += FF ? 1 : -1, FF) ? null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF): null === (pF = tF._autoSuspend) || void 0 === pF || pF.call(tF)
+        ctx: VV,
+        masterGain: XV
+      } = SV;
+      return VV && XV ? {
+        ctx: VV,
+        destination: XV,
+        holdAwake: VV => {
+          var XV, PV;
+          (nV += VV ? 1 : -1, VV) ? null === (XV = SV._autoResume) || void 0 === XV || XV.call(SV): null === (PV = SV._autoSuspend) || void 0 === PV || PV.call(SV)
         },
         wake: () => {
-          var jF;
-          "running" !== FF.state && (null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF), FF.resume().catch((() => {})))
+          var XV;
+          "running" !== VV.state && (null === (XV = SV._autoResume) || void 0 === XV || XV.call(SV), VV.resume().catch((() => {})))
         }
       } : null
     }
 
-    function DF() {
-      var FF;
-      (tF.volume(), tF.ctx && tF.autoUnlock) && (null === (FF = tF._unlockAudio) || void 0 === FF || FF.call(tF))
+    function YV() {
+      var VV;
+      (SV.volume(), SV.ctx && SV.autoUnlock) && (null === (VV = SV._unlockAudio) || void 0 === VV || VV.call(SV))
     }
-    JF && (tF._autoSuspend = () => yF > 0 ? oF.Howler : JF())
+    eV && (SV._autoSuspend = () => nV > 0 ? pV.Howler : eV())
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

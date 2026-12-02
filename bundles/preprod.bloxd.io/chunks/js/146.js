@@ -1,650 +1,432 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  7870: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => ZF
+  8040: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => vV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(619),
-      WF = pF(1314),
-      tF = pF(1665),
-      KF = pF(2301),
-      zF = pF(1730),
-      CF = pF(1247),
-      qF = pF(1239),
-      gF = pF(1550),
-      iF = pF(7879),
-      lF = pF(3412),
-      sF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1807),
+      fV = PV(1250),
+      IV = PV.n(fV),
+      SV = PV(396),
+      gV = PV(8046),
+      jV = PV(1596),
+      ZV = PV(1799),
+      cV = PV(5878),
+      bV = PV(1736),
+      kV = PV(4935),
+      LV = PV(5886),
+      TV = PV(1982),
+      wV = PV(5874),
+      nV = PV(1270),
+      eV = PV(24),
+      sV = PV(1786),
+      YV = PV(1351),
+      UV = PV(112),
+      CV = PV(1338),
+      lV = PV(1593),
+      EV = PV(1379),
+      OV = PV(8043),
+      FV = PV(8055),
+      KV = PV(1452);
 
-    function ZF() {
+    function rV(VV) {
+      let {
+        pack: XV,
+        view: PV,
+        favourite: tV,
+        notice: pV
+      } = VV;
       const {
-        t: FF
-      } = (0, WF.C)(), {
-        userContext: jF
-      } = (0, CF.c)(), pF = (0, qF.g)(), HF = FF((0, lF.j)(vF.h.id).nameKey), ZF = jF.getPlayerRanks().includes(vF.h.rank);
-      return (0, sF.jsx)("div", {
-        className: oF()("HyperRankWelcome AnimFadeInScaleUp", {
-          StorePortrait: pF
-        }),
-        children: (0, sF.jsxs)("div", {
-          className: "HyperRankWelcomeBody",
-          children: [(0, sF.jsx)(KF.e, {
-            className: "HyperRankWelcomeLogo"
-          }), (0, sF.jsx)("div", {
-            className: "HyperRankWelcomeTitle FullyFancyText",
-            children: FF("hyperRankWelcome:title", {
-              rank: HF
-            })
-          }), !ZF && (0, sF.jsxs)("div", {
-            className: "HyperRankWelcomeWarning",
-            children: [(0, sF.jsx)(gF.e, {
-              name: "circle-info"
-            }), (0, sF.jsx)("div", {
-              children: FF("hyperRankWelcome:pending", {
-                rank: HF
+        width: fV,
+        height: SV
+      } = gV.u.thumb, {
+        live: cV
+      } = XV;
+      return (0, KV.jsx)("div", {
+        className: "ShaderPackCard",
+        children: (0, KV.jsxs)("div", {
+          className: "ShaderPackCardTile",
+          children: [(0, KV.jsxs)(ZV.LinkPreserveSearch, {
+            to: (0, OV.W)(XV.packId),
+            className: "ShaderPackCardLink",
+            children: [cV && (0, KV.jsx)("img", {
+              className: "ShaderPackCardImage",
+              src: (0, gV.x)(YV.clientSideServerUrls.s3Url, cV, PV, "thumb"),
+              width: fV,
+              height: SV,
+              loading: "lazy",
+              alt: "",
+              draggable: !1
+            }), cV && (0, KV.jsx)(FV.c, {
+              item: cV
+            }), !cV && (0, KV.jsx)("div", {
+              className: "ShaderPackCardImage ShaderPackCardImagePending",
+              children: (0, KV.jsx)(jV.e, {
+                name: "hourglass"
               })
-            })]
-          }), (0, sF.jsx)(iF.e, {}), (0, sF.jsx)(zF.LinkPreserveSearch, {
-            to: "/",
-            children: (0, sF.jsx)(tF.q, {
-              className: "HyperRankWelcomeContinue",
-              children: FF("general:continue")
-            })
-          })]
-        })
-      })
-    }
-  },
-  7879: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => YF,
-      i: () => OF
-    });
-    var HF = pF(619),
-      oF = pF(1314),
-      vF = pF(5303),
-      WF = pF(1550),
-      tF = pF(5310),
-      KF = pF(7887),
-      zF = pF(1233),
-      CF = pF.n(zF),
-      qF = pF(51),
-      gF = pF(3160),
-      iF = pF(1429);
-
-    function lF(FF, jF, pF) {
-      return "times" === jF.unit ? FF("store:benefitTimes", {
-        count: pF
-      }) : pF.toLocaleString()
-    }
-
-    function sF() {
-      const {
-        t: FF
-      } = (0, oF.C)(), jF = function() {
-        const [FF, jF] = (0, qF.useState)(gF.i);
-        return (0, qF.useEffect)((() => (0, gF.k)(jF)), []), FF
-      }(), pF = (0, qF.useRef)(null);
-      return (0, qF.useEffect)((() => {
-        jF && function(FF) {
-          var jF;
-          let pF = null !== (jF = null === FF || void 0 === FF ? void 0 : FF.parentElement) && void 0 !== jF ? jF : null;
-          for (; pF && !(["auto", "scroll"].includes(getComputedStyle(pF).overflowY) && pF.scrollHeight > pF.clientHeight + 1);) pF = pF.parentElement;
-          if (!FF || !pF) return;
-          const HF = FF.getBoundingClientRect(),
-            oF = pF.getBoundingClientRect(),
-            vF = pF.scrollTop + HF.top - oF.top - (pF.clientHeight - HF.height) / 2;
-          pF.scrollTo({
-            top: vF,
-            behavior: "smooth"
-          })
-        }(pF.current)
-      }), [jF]), (0, iF.jsxs)("div", {
-        className: "HyperRankPerkTile HyperRankGameBenefits",
-        children: [(0, iF.jsx)("b", {
-          className: "HyperRankGameBenefitsTitle",
-          children: FF("store:benefitsTitle")
-        }), (0, iF.jsx)("ul", {
-          children: gF.b.map((HF => {
-            const oF = HF.id === (null === jF || void 0 === jF ? void 0 : jF.id);
-            return (0, iF.jsxs)("li", {
-              ref: oF ? pF : void 0,
-              className: CF()("HyperRankGameBenefit", {
-                HyperRankGameBenefitFocused: oF
-              }),
-              children: [(0, iF.jsx)("span", {
-                className: "HyperRankPerkIcon",
-                children: (0, iF.jsx)(WF.e, {
-                  name: HF.icon
-                })
-              }), (0, iF.jsxs)("span", {
-                className: "HyperRankGameBenefitText",
-                children: [(0, iF.jsx)("b", {
-                  children: FF(HF.nameKey)
-                }), HF.whereKey && (0, iF.jsx)("small", {
-                  children: FF(HF.whereKey)
-                })]
-              }), (0, iF.jsx)("span", {
-                className: "HyperRankGameBenefitFree",
-                children: lF(FF, HF, HF.free)
-              }), (0, iF.jsx)(WF.e, {
-                className: "HyperRankGameBenefitArrow",
-                name: "arrow-right"
-              }), (0, iF.jsx)("span", {
-                className: "HyperRankGameBenefitHyper",
-                children: lF(FF, HF, HF.hyper)
+            }), (0, KV.jsxs)("div", {
+              className: "ShaderPackCardText",
+              children: [pV && (0, KV.jsx)("div", {
+                className: IV()("ShaderPackCardNotice", {
+                  Warning: "warning" === pV.tone
+                }),
+                children: pV.text
+              }), (0, KV.jsx)("div", {
+                className: "ShaderPackCardName SmallTextBold",
+                children: XV.name
               })]
-            }, oF ? `${HF.id}-${jF.seq}` : HF.id)
-          }))
-        })]
-      })
-    }
-    var ZF = pF(7892),
-      yF = pF(3412);
-    const JF = 4;
-
-    function RF(FF, jF) {
-      return FF.tiers.flatMap((FF => {
-        var pF;
-        return null !== (pF = FF[jF]) && void 0 !== pF ? pF : []
-      }))
-    }
-
-    function DF(FF) {
-      const jF = RF(FF, "hyper");
-      return jF.filter((FF => "cosmetic" === FF.kind && !(0, vF.E)(FF, jF)))
-    }
-
-    function hF(FF, jF) {
-      const pF = RF(FF, jF).find((FF => "xpBoost" === FF.kind));
-      return "xpBoost" === (null === pF || void 0 === pF ? void 0 : pF.kind) ? pF.multiplier : null
-    }
-
-    function bF(FF) {
-      return [{
-        id: "colourfulNames",
-        icon: "palette",
-        title: (0, iF.jsx)(KF.f, {
-          text: FF("store:colourfulNames")
-        }),
-        detail: FF("store:perkColourfulNamesDetail")
-      }, {
-        id: "capes",
-        icon: "shirt",
-        title: FF("store:perkCapes"),
-        detail: FF("store:perkCapesDetail")
-      }, {
-        id: "nametag",
-        icon: "user",
-        title: FF("store:perkNametag", {
-          rank: FF((0, yF.j)(HF.h.id).nameKey)
-        }),
-        detail: FF("store:perkNametagDetail")
-      }]
-    }
-
-    function OF() {
-      const {
-        t: FF
-      } = (0, oF.C)(), jF = gF.b.filter((FF => "homes" !== FF.id && "protectors" !== FF.id)).length, pF = [{
-        id: "gameLimits",
-        icon: "house",
-        title: FF("store:perkGameLimits")
-      }, {
-        id: "battlePass",
-        icon: "crown",
-        title: FF("store:perkBattlePassTrack")
-      }, ...bF(FF), {
-        id: "noAdvertsAndMore",
-        icon: "plus",
-        title: FF("store:perkNoAdvertsAndMore", {
-          count: jF
-        })
-      }];
-      return (0, iF.jsx)("ul", {
-        className: "HyperRankTilePerks",
-        children: pF.map((FF => (0, iF.jsxs)("li", {
-          children: [(0, iF.jsx)("span", {
-            className: "HyperRankPerkIcon",
-            children: (0, iF.jsx)(WF.e, {
-              name: FF.icon
-            })
-          }), FF.title]
-        }, FF.id)))
-      })
-    }
-
-    function YF() {
-      const {
-        t: FF
-      } = (0, oF.C)(), jF = [...bF(FF), {
-        id: "noAdverts",
-        icon: "eye-slash",
-        title: FF("store:perkNoAdverts"),
-        detail: FF("store:perkNoAdvertsDetail")
-      }];
-      return (0, iF.jsxs)("div", {
-        className: "HyperRankPerkTiles",
-        children: [(0, iF.jsx)(sF, {}), (0, iF.jsx)(XF, {}), jF.map((FF => (0, iF.jsxs)("div", {
-          className: "HyperRankPerkTile",
-          children: [(0, iF.jsx)("span", {
-            className: "HyperRankPerkIcon",
-            children: (0, iF.jsx)(WF.e, {
-              name: FF.icon
-            })
-          }), (0, iF.jsxs)("div", {
-            className: "HyperRankPerkText",
-            children: [(0, iF.jsx)("b", {
-              children: FF.title
-            }), (0, iF.jsx)("small", {
-              children: FF.detail
             })]
-          })]
-        }, FF.id)))]
-      })
-    }
-
-    function XF() {
-      const {
-        t: FF,
-        selectedLanguage: jF
-      } = (0, oF.C)(), pF = (0, ZF.g)(Date.now()), HF = DF(pF), KF = function(FF) {
-        return DF(FF).filter((FF => null !== (0, vF.y)(FF) || null !== (0, vF.A)(FF))).reverse()
-      }(pF).slice(0, JF), zF = hF(pF, "hyper"), CF = hF(pF, "free"), qF = (0, oF.g)(jF.code, "store:battlePassTiersEnds", pF.endsAtMs, {
-        month: "long",
-        day: "numeric"
-      });
-      return (0, iF.jsxs)("div", {
-        className: "HyperRankPerkTile HyperRankBattlePassPerk",
-        children: [(0, iF.jsx)("span", {
-          className: "HyperRankPerkIcon",
-          children: (0, iF.jsx)(WF.e, {
-            name: "crown"
-          })
-        }), (0, iF.jsxs)("div", {
-          className: "HyperRankPerkText",
-          children: [(0, iF.jsx)("b", {
-            children: FF("store:battlePassSeason", {
-              season: (0, vF.B)(FF, pF.seasonId)
-            })
-          }), (0, iF.jsx)("small", {
-            children: FF("store:battlePassTiersEnds", {
-              tiers: pF.tierCount,
-              date: qF
-            })
-          })]
-        }), (0, iF.jsxs)("div", {
-          className: "HyperRankBattlePassRewards",
-          children: [(0, iF.jsx)("span", {
-            className: "HyperRankBattlePassCount",
-            children: 1 === HF.length ? FF("store:battlePassOneCosmetic") : FF("store:battlePassCosmetics", {
-              count: HF.length
-            })
-          }), (0, iF.jsxs)("div", {
-            className: "HyperRankBattlePassFeatured",
-            children: [KF.map((jF => (0, iF.jsx)("span", {
-              className: "HyperRankBattlePassReward",
-              title: (0, vF.k)(jF, FF),
-              children: (0, iF.jsx)(tF.e, {
-                reward: jF
-              })
-            }, jF.id))), HF.length > KF.length && (0, iF.jsx)("span", {
-              className: "HyperRankBattlePassReward HyperRankBattlePassMore",
-              children: FF("store:battlePassMore", {
-                count: HF.length - KF.length
-              })
-            })]
-          })]
-        }), (0, iF.jsxs)("ul", {
-          className: "HyperRankBattlePassFacts",
-          children: [null !== zF && null !== CF && (0, iF.jsxs)("li", {
-            children: [(0, iF.jsx)(WF.e, {
-              name: "angles-up"
-            }), FF("store:battlePassXp", {
-              multiplier: zF,
-              freeMultiplier: CF
-            })]
-          }), (0, iF.jsxs)("li", {
-            children: [(0, iF.jsx)(WF.e, {
-              name: "lock-open"
-            }), FF("store:battlePassUnlockAtOnce")]
-          })]
-        })]
-      })
-    }
-  },
-  7887: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => aF,
-      f: () => TF,
-      i: () => xF,
-      l: () => MF,
-      n: () => IF
-    });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(632),
-      tF = pF(1775),
-      KF = pF(3414),
-      zF = pF(1314),
-      CF = pF(3393),
-      qF = pF(1665),
-      gF = pF(4362),
-      iF = pF(3492),
-      lF = pF(3173),
-      sF = pF(1550),
-      ZF = pF(3251),
-      yF = pF(3861),
-      JF = pF(5163),
-      RF = pF(4231),
-      DF = pF(3177),
-      hF = pF(4575),
-      bF = pF(4582),
-      OF = pF(4538),
-      YF = pF(4530),
-      XF = pF(3412),
-      QF = pF(1429);
-    const mF = [WF.w.yellow, WF.w.green, WF.w.aqua, WF.w.blue, WF.w.purple, WF.w.red];
-
-    function IF(FF) {
-      return "needsRecipient" === FF || "lookingUp" === FF || "gift" === FF || "recipientOwns" === FF || "recipientSharesOwned" === FF || "recipientSubscribed" === FF
-    }
-
-    function MF(FF) {
-      const {
-        onKeyDown: jF,
-        ...pF
-      } = (0, qF.U)();
-      return {
-        ...pF,
-        "aria-label": FF,
-        onKeyDown: FF => {
-          FF.target === FF.currentTarget && (null === jF || void 0 === jF || jF(FF))
-        }
-      }
-    }
-
-    function TF(FF) {
-      let {
-        text: jF
-      } = FF;
-      return (0, QF.jsx)("span", {
-        className: "StoreRainbowText",
-        children: Array.from(jF).map(((FF, jF) => (0, QF.jsx)("span", {
-          style: {
-            color: mF[jF % mF.length]
-          },
-          children: FF
-        }, jF)))
-      })
-    }
-    const LF = {
-      recipientOwns: "store:alreadyOwns",
-      sharesOwned: "store:sharesOwned",
-      recipientSharesOwned: "store:recipientSharesOwned",
-      subscribed: "store:subscribed",
-      recipientSubscribed: "store:recipientSubscribed"
-    };
-
-    function xF(FF) {
-      let {
-        state: jF,
-        item: pF,
-        price: HF,
-        busy: oF,
-        highlight: WF = !1,
-        secondary: tF = !1,
-        onAct: KF,
-        onNeedRecipient: gF,
-        onLogin: lF
-      } = FF;
-      const {
-        t: yF
-      } = (0, zF.C)(), JF = "superRank" === pF ? (0, XF.o)(Date.now()).product.days : null, RF = "superRank" === pF && "hyper" === (0, XF.n)(Date.now()).look ? qF.q : qF.l, DF = tF ? qF.g : RF, hF = FF => null === JF ? yF(FF ? "general:gift" : "general:buy") : yF(FF ? "store:giftDays" : "store:buyDays", {
-        days: JF
-      }), bF = (FF, jF) => {
-        const pF = (0, QF.jsxs)(QF.Fragment, {
-          children: [null === FF && (0, QF.jsx)("span", {
-            className: "StoreCtaLabel StoreCtaLabelPending"
-          }), null !== FF && (0, QF.jsx)("span", {
-            className: "StoreCtaLabel",
-            title: FF,
-            children: FF
-          })]
-        });
-        return null !== JF ? (0, QF.jsxs)(QF.Fragment, {
-          children: [jF && (0, QF.jsx)("span", {
-            className: "StoreCtaIcon",
-            children: jF
-          }), pF, (0, QF.jsxs)("span", {
-            className: "StoreCtaPrice",
-            children: ["\xb7", (0, QF.jsx)(iF.c, {
-              amount: HF
-            })]
-          })]
-        }) : (0, QF.jsxs)(QF.Fragment, {
-          children: [(0, QF.jsxs)("span", {
-            className: "StoreCtaLead",
-            children: [pF, "\xb7"]
-          }), (0, QF.jsxs)("span", {
-            className: "StoreCtaPrice",
-            children: [jF, (0, QF.jsx)(iF.c, {
-              amount: HF
+          }), cV && (0, KV.jsxs)("div", {
+            className: "ShaderPackCardStats",
+            children: [(0, KV.jsxs)("div", {
+              className: "ShaderPackCardUses SmallTextBold",
+              children: [(0, KV.jsx)(jV.e, {
+                name: "download"
+              }), (0, EV.N)(cV.downloads)]
+            }), tV && (0, KV.jsx)(bV.v, {
+              onClick: tV.onToggle,
+              isLiked: !0 === tV.isFavourite,
+              isLoading: null === tV.isFavourite
             })]
           })]
         })
-      };
-      let OF;
-      switch (jF) {
-        case "pending":
-          OF = (0, QF.jsx)(RF, {
-            className: "StoreCtaButton",
-            disabled: !0,
-            children: bF(null)
-          });
-          break;
-        case "login":
-          OF = (0, QF.jsx)(DF, {
-            className: "StoreCtaButton",
-            onClick: lF,
-            children: bF(hF(!1))
-          });
-          break;
-        case "owned":
-          OF = (0, QF.jsx)(qF.g, {
-            className: "StoreCtaButton",
-            onClick: () => {
-              (0, CF.b)("store")
-            },
-            children: (0, QF.jsxs)("span", {
-              className: "StoreCtaLabel",
-              children: [(0, QF.jsx)(sF.e, {
-                name: "shirt"
-              }), " ", yF("store:equip")]
-            })
-          });
-          break;
-        case "recipientOwns":
-        case "sharesOwned":
-        case "recipientSharesOwned":
-        case "subscribed":
-        case "recipientSubscribed":
-          OF = (0, QF.jsx)(RF, {
-            className: "StoreCtaButton",
-            disabled: !0,
-            children: (0, QF.jsx)("span", {
-              className: "StoreCtaLabel",
-              children: yF(LF[jF])
-            })
-          });
-          break;
-        case "needsRecipient":
-        case "lookingUp":
-        case "gift":
-          OF = (0, QF.jsx)(RF, {
-            className: "StoreCtaButton",
-            disabled: "needsRecipient" === jF || null === HF,
-            loading: "lookingUp" === jF || oF,
-            onClick: KF,
-            analyticsClick: {
-              id: "store.gift",
-              value: pF
-            },
-            children: bF(hF(!0), ZF.d)
-          });
-          break;
-        case "buy":
-        case "recharge":
-          OF = (0, QF.jsx)(DF, {
-            className: "StoreCtaButton",
-            loading: oF,
-            disabled: null === HF,
-            onClick: KF,
-            analyticsClick: {
-              id: "store.buy",
-              value: pF
-            },
-            children: bF(hF(!1))
-          })
-      }
-      return (0, QF.jsx)("div", {
-        className: vF()("StoreCta", {
-          StoreCtaHighlight: WF,
-          StoreCtaLabelFirst: null !== JF
-        }),
-        onClick: FF => {
-          FF.stopPropagation(), "needsRecipient" === jF && gF()
-        },
-        children: OF
       })
     }
-    const fF = {
-      common: "StorePackTileCommon",
-      uncommon: "StorePackTileUncommon",
-      rare: "StorePackTileRare",
-      epic: "StorePackTileEpic",
-      legendary: "StorePackTileLegendary",
-      mythic: "StorePackTileMythic"
-    };
+    var WV = PV(8060);
 
-    function aF(FF) {
-      var jF;
+    function dV(VV) {
       let {
-        pack: pF,
-        state: oF,
-        busy: WF,
-        onOpen: CF,
-        onAct: qF,
-        onNeedRecipient: iF,
-        onLogin: ZF
-      } = FF;
+        results: XV,
+        loading: PV,
+        failed: tV,
+        onRetry: pV,
+        view: fV,
+        previewView: SV
+      } = VV;
       const {
-        t: XF
-      } = (0, zF.C)(), mF = tF.c[pF], TF = gF.k[pF], LF = (0, lF.p)(pF), aF = (0, HF.useRef)(null);
-      (0, hF.k)(pF, aF);
-      const VF = IF(oF),
-        EF = null !== (jF = mF.displayName) && void 0 !== jF ? jF : pF,
-        dF = (0, JF.b)((() => {
-          (0, yF.g)();
-          const FF = (0, hF.f)(pF);
-          void 0 !== FF && (0, DF.g)((0, hF.c)(FF))
-        })),
-        [nF] = (0, HF.useState)(RF.k);
-      return (0, QF.jsxs)("div", {
-        className: vF()("StoreTile StorePackTile", fF[mF.tier], {
-          StorePackTileOwned: "owned" === oF,
-          StorePackTileRecipientOwns: "recipientOwns" === oF,
-          StoreTileGift: VF
+        t: gV
+      } = (0, CV.F)(), jV = (0, WV.m)(), ZV = Date.now(), cV = null === XV ? 0 : "owned" === XV.kind ? XV.packs.length : XV.page.results.length;
+      return (0, KV.jsxs)("div", {
+        className: IV()("ShaderPackBrowseResults", {
+          Loading: PV && null !== XV
         }),
-        ...MF(EF),
-        ref: aF,
-        "data-store-item": pF,
-        onClick: CF,
-        onPointerMove: FF => {
-          "mouse" !== FF.pointerType || 0 === FF.movementX && 0 === FF.movementY || nF || dF.start()
-        },
-        onPointerLeave: dF.cancel,
-        children: [TF && (0, QF.jsx)(TF, {
-          simple: !0
-        }), (0, QF.jsx)("div", {
-          className: "StorePackCharacters",
-          children: LF.map((FF => (0, QF.jsx)("div", {
-            className: "StorePackCharacter",
-            style: {
-              backgroundImage: `url(${(0,lF.j)(FF)})`
+        children: [PV && null === XV && (0, KV.jsx)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: (0, KV.jsx)(lV.d, {})
+        }), tV && (0, KV.jsxs)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: [gV("shaderPackListing:loadFailed"), (0, KV.jsx)(bV.d, {
+            onClick: pV,
+            children: gV("general:tryAgain")
+          })]
+        }), "listing" === (null === XV || void 0 === XV ? void 0 : XV.kind) && cV > 0 && (0, KV.jsx)("div", {
+          className: "ShaderPackBrowseGrid",
+          children: XV.page.results.map((VV => (0, KV.jsx)(rV, {
+            pack: {
+              packId: VV.packId,
+              name: VV.name,
+              live: VV
+            },
+            view: SV,
+            favourite: {
+              isFavourite: jV.isFavourite(VV.packId),
+              onToggle: () => {
+                jV.toggle(VV.packId)
+              }
             }
-          }, FF)))
-        }), (0, QF.jsx)("div", {
-          className: "StoreTileScrim"
-        }), VF && (0, QF.jsx)("div", {
-          className: "StoreGiftRibbon"
-        }), (0, QF.jsx)(YF.d, {
-          pack: pF,
-          className: vF()({
-            PackAnimatedBadgeBesideRibbon: VF
-          })
-        }), (0, QF.jsxs)("div", {
-          className: "StoreTileContent",
-          children: [(0, QF.jsx)("div", {
-            className: "StoreTileTitle",
-            children: EF
-          }), (0, QF.jsxs)("div", {
-            className: "StoreTileMeta",
-            children: [(0, QF.jsx)(bF.d, {
-              tier: mF.tier
-            }), " \xb7 ", (0, OF.c)(XF, pF), "owned" === oF && (0, QF.jsxs)("span", {
-              className: "StoreTileOwned",
-              children: [" \xb7 ", (0, QF.jsx)(sF.e, {
-                name: "check"
-              }), " ", XF("general:owned")]
-            })]
-          }), (0, QF.jsx)(xF, {
-            state: oF,
-            item: pF,
-            price: (0, KF.i)(pF),
-            busy: WF,
-            onAct: qF,
-            onNeedRecipient: iF,
-            onLogin: ZF
-          })]
+          }, VV.packId)))
+        }), "owned" === (null === XV || void 0 === XV ? void 0 : XV.kind) && cV > 0 && (0, KV.jsx)("div", {
+          className: "ShaderPackBrowseGrid",
+          children: XV.packs.map((VV => {
+            var XV;
+            return (0, KV.jsx)(rV, {
+              pack: VV,
+              view: SV,
+              notice: VV.owner ? (0, OV.S)(VV.owner, !(null === (XV = VV.live) || void 0 === XV || !XV.renderId), ZV, gV)[0] : void 0
+            }, VV.packId)
+          }))
+        }), null !== XV && 0 === cV && (0, KV.jsx)("div", {
+          className: "ShaderPackBrowseMessage",
+          children: gV(aV(fV))
         })]
       })
     }
-  },
-  7892: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => KF,
-      g: () => tF
-    });
-    var HF = pF(1784),
-      oF = pF(619),
-      vF = pF(5303);
-    const WF = ["snowmanSet", "skis", "reindeerPet"];
 
-    function tF(FF) {
-      var jF;
-      return null !== (jF = (0, HF.k)(FF)) && void 0 !== jF ? jF : HF.p[HF.p.length - 1]
+    function aV(VV) {
+      return "mine" === VV.section ? "shaderPackListing:noOwnPacks" : (0, OV.t)(VV) ? "general:noResults" : "favourites" === VV.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
+    var iV = PV(8064);
+    const zV = 24,
+      uV = {
+        favourites: "general:favourites",
+        mine: "shaderPackListing:mine"
+      };
 
-    function KF() {
-      const FF = tF(Date.now()),
-        jF = {};
-      let pF = 0;
-      for (const oF of FF.tiers) {
-        const FF = oF.hyper;
-        var HF;
-        if ("cosmetic" === (null === FF || void 0 === FF ? void 0 : FF.kind) && WF.includes(FF.id)) Object.assign(jF, null === (HF = (0, vF.v)(FF)) || void 0 === HF ? void 0 : HF.cosmetics), pF++
+    function vV() {
+      var VV, XV, PV, fV;
+      const {
+        t: lV
+      } = (0, CV.F)(), EV = (0, ZV.useNavigatePreserveSearch)(), FV = (0, pV.s)(), {
+        userContext: rV,
+        isUserContextUpdating: aV
+      } = (0, nV.d)(), [vV, DV] = (0, WV.j)(), [BV, QV] = (0, WV.g)(), oV = (0, tV.useRef)(!1), [hV, qV] = (0, cV.j)(), GV = (0, OV.D)(hV), [JV, NV] = (0, tV.useState)(null !== (VV = GV.searchQuery) && void 0 !== VV ? VV : ""), RV = (0, tV.useRef)(null), {
+        searchQuery: MV
+      } = GV;
+      (0, tV.useEffect)((() => {
+        NV(null !== MV && void 0 !== MV ? MV : ""), RV.current && (RV.current.value = null !== MV && void 0 !== MV ? MV : "")
+      }), [MV]);
+      const [AV, yV] = (0, tV.useState)(null), [xV, HV] = (0, tV.useState)(!1), [mV, VX] = (0, tV.useState)(!1), [XX, PX] = (0, tV.useState)(0), tX = (0, tV.useRef)(0), pX = JSON.stringify(GV), fX = (0, OV.l)();
+
+      function IX() {
+        null !== fX ? (EV(fX), eV.b.set({
+          openEverythingMenuName: SV.m.SETTINGS,
+          openSettingsCategory: "sL"
+        })) : EV("/")
       }
-      return pF < WF.length && console.warn(`Hyper Rank's character wears ${pF} of its ${WF.length} rewards: ${FF.seasonId} lacks the others`), {
-        ...jF,
-        cape: oF.h.cape
+
+      function SX(VV) {
+        qV((XV => {
+          (0, OV.jb)(XV, {
+            ...GV,
+            pageNumber: 1,
+            ...VV
+          })
+        }))
       }
+
+      function gX() {
+        const VV = JV.trim() || null;
+        SX({
+          searchQuery: VV,
+          ...null !== VV && !oV.current && (0, OV.n)(GV) && {
+            withFeatures: [],
+            withoutFeatures: []
+          }
+        })
+      }(0, wV.b)(IX), (0, WV.d)(), (0, tV.useEffect)((() => {
+        if (aV) return;
+        const VV = ++tX.current,
+          XV = JSON.parse(pX);
+        HV(!0), VX(!1), async function(VV) {
+          if ("mine" === VV.section) return {
+            kind: "owned",
+            packs: await sV.e.getOwnedShaderPacks(rV)
+          };
+          const XV = "favourites" === VV.section,
+            PV = XV && (0, OV.n)(VV),
+            tV = await sV.e.getShaderPacks(rV, {
+              sort: XV ? OV.f : VV.sort,
+              features: PV ? [] : VV.withFeatures,
+              withoutFeatures: PV ? [] : VV.withoutFeatures,
+              searchQuery: VV.searchQuery,
+              pageNumber: VV.pageNumber,
+              pageSize: zV,
+              onlyFavourites: XV,
+              banned: (0, OV.q)(rV) ? (0, OV.e)(VV.banned) : void 0
+            });
+          return {
+            kind: "listing",
+            page: tV
+          }
+        }(XV).then((XV => {
+          tX.current === VV && yV(XV)
+        })).catch((XV => {
+          tX.current === VV && (console.error("Failed to get shader packs", XV), yV(null), VX(!0))
+        })).finally((() => {
+          tX.current === VV && HV(!1)
+        }))
+      }), [pX, rV, aV, XX]);
+      const [jX, ZX] = (0, tV.useState)(null), cX = null !== (PV = null === (fV = ("listing" === (null === AV || void 0 === AV ? void 0 : AV.kind) ? AV.page.results : (null !== (XV = null === AV || void 0 === AV ? void 0 : AV.packs) && void 0 !== XV ? XV : []).flatMap((VV => VV.live ? [VV.live] : [])))[0]) || void 0 === fV ? void 0 : fV.baselineVersion) && void 0 !== PV ? PV : null;
+      (0, tV.useEffect)((() => {
+        null !== cX && ZX(cX)
+      }), [cX]);
+      const bX = "mine" === GV.section,
+        kX = (0, OV.q)(rV),
+        LX = VV => {
+          "explore" !== GV.section && (VV.stopPropagation(), VV.preventDefault(), SX({
+            section: "explore"
+          }))
+        };
+      return (0, KV.jsxs)("div", {
+        className: "ShaderPackBrowse AnimFadeIn",
+        children: [(0, KV.jsx)(bV.c, {
+          onClick: IX,
+          children: lV(null === fX ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, KV.jsxs)("div", {
+          className: "ShaderPackBrowseHeader",
+          children: [(0, KV.jsxs)("div", {
+            className: "ShaderPackBrowseHeaderRow",
+            children: [(0, KV.jsx)("h1", {
+              className: "VisuallyHidden",
+              children: lV("shaderPackListing:title")
+            }), (0, KV.jsxs)("div", {
+              className: "ShaderPackBrowseTabs",
+              children: [(0, KV.jsx)("div", {
+                className: IV()("ShaderPackBrowseSort", {
+                  Active: "explore" === GV.section
+                }),
+                onMouseDownCapture: LX,
+                onTouchEndCapture: LX,
+                children: (0, KV.jsx)(kV.c, {
+                  options: gV.B.map((VV => ({
+                    value: VV,
+                    label: lV(OV.ab[VV])
+                  }))),
+                  value: GV.sort,
+                  onChange: VV => {
+                    SX({
+                      section: "explore",
+                      sort: VV.value
+                    })
+                  }
+                })
+              }), Object.keys(uV).map((VV => (0, KV.jsx)(bV.N, {
+                active: GV.section === VV,
+                onClick: () => {
+                  SX({
+                    section: VV
+                  })
+                },
+                children: lV(uV[VV])
+              }, VV)))]
+            }), !bX && (0, KV.jsx)("div", {
+              className: "ShaderPackBrowseDivider"
+            }), !bX && (0, KV.jsxs)("div", {
+              className: "ShaderPackBrowseSearch",
+              children: [(0, KV.jsx)("div", {
+                className: "ShaderPackBrowseSearchIcon",
+                children: (0, KV.jsx)(jV.e, {
+                  name: "magnifying-glass"
+                })
+              }), (0, KV.jsx)(TV.c, {
+                className: "ShaderPackBrowseSearchInput",
+                placeholderText: lV("shaderPackListing:searchPlaceholder"),
+                maxLength: gV.N,
+                defaultValue: JV,
+                domRef: RV,
+                onValueChange: NV,
+                onEnter: gX
+              }), (0, KV.jsx)(bV.d, {
+                onClick: gX,
+                children: lV("general:search")
+              })]
+            }), !bX && (0, KV.jsxs)(bV.N, {
+              className: IV()("ShaderPackBrowseFilterToggle", {
+                Open: BV
+              }),
+              pressed: BV,
+              onClick: () => {
+                QV(!BV)
+              },
+              children: [lV("shaderPackListing:filter"), " ", (0, KV.jsx)(jV.e, {
+                name: BV ? "angle-up" : "angle-down"
+              })]
+            }), (0, KV.jsx)("div", {
+              className: "ShaderPackBrowseSpace"
+            }), UV.featureFlags.settings.canUseShaderPacks && (0, KV.jsxs)(bV.k, {
+              onClick: () => {
+                EV(OV.Y)
+              },
+              children: [(0, KV.jsx)(jV.e, {
+                name: "upload"
+              }), " ", lV("shaderPackListing:publish")]
+            })]
+          }), !bX && BV && (0, KV.jsxs)("div", {
+            className: "ShaderPackBrowseFeatures",
+            children: [OV.y.map((VV => {
+              const XV = (0, OV.g)(GV, VV),
+                PV = lV(OV.I[VV]);
+              return (0, KV.jsx)(bV.N, {
+                className: IV()("ShaderPackBrowseFeature", {
+                  Without: "without" === XV
+                }),
+                active: "with" === XV,
+                pressed: null !== XV,
+                onClick: () => {
+                  oV.current = !0, SX((0, OV.fb)(GV, VV))
+                },
+                children: (0, KV.jsxs)("span", {
+                  className: "ShaderPackBrowseFeatureLabel",
+                  children: [(0, KV.jsxs)("span", {
+                    className: "ShaderPackBrowseFeatureReserve",
+                    children: [(0, KV.jsx)(jV.e, {
+                      name: "check"
+                    }), " ", PV]
+                  }), (0, KV.jsxs)("span", {
+                    children: [null !== XV && (0, KV.jsx)(jV.e, {
+                      name: "with" === XV ? "check" : "xmark"
+                    }), " ", PV]
+                  })]
+                })
+              }, VV)
+            })), kX && (0, KV.jsx)(bV.N, {
+              className: IV()("ShaderPackBrowseFeature", {
+                Without: "without" === GV.banned
+              }),
+              active: "with" === GV.banned,
+              pressed: null !== GV.banned,
+              onClick: () => {
+                const VV = "without" === GV.banned && !oV.current && (0, OV.n)(GV);
+                SX({
+                  banned: (0, OV.A)(GV.banned),
+                  ...VV && {
+                    withFeatures: [],
+                    withoutFeatures: []
+                  }
+                })
+              },
+              children: (0, KV.jsxs)("span", {
+                className: "ShaderPackBrowseFeatureLabel",
+                children: [(0, KV.jsxs)("span", {
+                  className: "ShaderPackBrowseFeatureReserve",
+                  children: [(0, KV.jsx)(jV.e, {
+                    name: "check"
+                  }), " BANNED"]
+                }), (0, KV.jsxs)("span", {
+                  children: [null !== GV.banned && (0, KV.jsx)(jV.e, {
+                    name: "with" === GV.banned ? "check" : "xmark"
+                  }), " BANNED"]
+                })]
+              })
+            })]
+          })]
+        }), (!bX || null !== jX) && (0, KV.jsx)("div", {
+          className: "ShaderPackBrowseScenes",
+          children: (0, KV.jsx)(iV.d, {
+            selected: vV,
+            onSelect: DV,
+            imageUrl: VV => null === jX ? null : (0, gV.o)(YV.clientSideServerUrls.s3Url, jX, VV, "thumb")
+          })
+        }), (0, KV.jsx)(dV, {
+          results: AV,
+          loading: xV,
+          failed: mV,
+          onRetry: () => {
+            PX((VV => VV + 1))
+          },
+          view: GV,
+          previewView: vV
+        }), "listing" === (null === AV || void 0 === AV ? void 0 : AV.kind) && (0, KV.jsx)(LV.d, {
+          className: "ShaderPackBrowsePagination",
+          page: AV.page.pageNumber,
+          totalPages: AV.page.totalPages,
+          onSetPage: VV => {
+            qV((XV => {
+              (0, cV.g)(XV, VV)
+            }))
+          },
+          getPageHref: function(VV) {
+            const XV = new URLSearchParams(hV);
+            (0, cV.g)(XV, VV);
+            const PV = XV.toString();
+            return PV ? `${FV.pathname}?${PV}` : FV.pathname
+          }
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

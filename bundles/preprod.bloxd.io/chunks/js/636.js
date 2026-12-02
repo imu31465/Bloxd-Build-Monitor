@@ -1,120 +1,82 @@
 export const id = 636;
 export const ids = [636];
 export const modules = {
-  54890: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      openRankBenefitPopup: () => YF
+  55290: (VV, XV, PV) => {
+    PV.d(XV, {
+      collectImportedWorldCodePluginNames: () => jV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(51),
-      WF = pF(619),
-      tF = pF(1781),
-      KF = pF(3414),
-      zF = pF(3143),
-      CF = pF(1314),
-      qF = pF(1571),
-      gF = pF(1579),
-      iF = pF(3492),
-      lF = pF(1665),
-      sF = pF(1247),
-      ZF = pF(36102),
-      yF = pF(36063),
-      JF = pF(2301),
-      RF = pF(3160),
-      DF = pF(1429);
-    let hF = !1;
-    const bF = 4;
+    var tV = PV(3723),
+      pV = PV(39723),
+      fV = PV(55213),
+      IV = PV.n(fV);
 
-    function OF(FF) {
-      var jF, pF;
-      let {
-        popup: HF,
-        closePopup: qF
-      } = FF;
-      const {
-        t: hF
-      } = (0, CF.C)(), {
-        userContext: OF
-      } = (0, sF.c)(), YF = (0, yF.g)(), XF = OF.getPlayerRanks().includes(WF.h.rank), QF = (0, vF.useRef)(XF), [mF, IF] = (0, vF.useState)(zF.subscriptionsSold), MF = YF && (0, zF.subscriptionsSold)() && mF, TF = null !== (jF = HF.noteKey) && void 0 !== jF ? jF : YF ? function(FF) {
-        return "homes" !== FF.benefit ? null : "rankBenefit:homeLockedTitle" === FF.titleKey ? "rankBenefit:homeLockedHint" : FF.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(HF) : null, LF = YF && (0, tF.f)(WF.h.id, Date.now()), xF = YF ? MF || !LF ? "cancel" : "content" : "confirm";
-      return (0, vF.useEffect)((() => {
-        XF && !QF.current && qF(), QF.current = XF
-      }), [XF, qF]), (0, DF.jsxs)(gF.f, {
-        className: "RankBenefitPopup",
-        title: HF.titleKey,
-        subtitle: YF ? HF.textKey : null !== (pF = HF.textKeyNoPurchase) && void 0 !== pF ? pF : HF.textKey,
-        textOpts: {
-          title: HF.params,
-          subtitle: HF.params
-        },
-        confirm: YF ? void 0 : {
-          text: "general:ok",
-          onClick: qF
-        },
-        padStartsOn: xF,
-        cancel: YF ? {
-          text: "rankBenefit:notNow",
-          onClick: qF
-        } : void 0,
-        children: [(0, DF.jsx)(JF.e, {
-          className: "RankBenefitPopupLogo"
-        }), HF.details && (0, DF.jsx)("ul", {
-          className: oF()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: HF.details.length > bF
-          }),
-          children: HF.details.map((FF => (0, DF.jsx)("li", {
-            children: FF
-          }, FF)))
-        }), TF && (0, DF.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: hF(TF, HF.params)
-        }), YF && (0, DF.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, DF.jsx)(ZF.e, {
-            onOfferedChange: IF,
-            labelKey: HF.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
-            gold: !0
-          }), LF && (0, DF.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, DF.jsxs)(lF.q, {
-              padDefaultFocus: "content" === xF,
-              touchPressOn: "pointerup",
-              onClick: () => {
-                qF(), (0, RF.o)(HF.benefit, "rankBenefitPopup")
-              },
-              children: [(0, DF.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: hF("store:buyDays", {
-                  days: KF.p.product.days
-                })
-              }), (0, DF.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, DF.jsx)(iF.c, {
-                  amount: KF.p.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
+    function SV(VV) {
+      return IV().isImportDeclaration(VV) && IV().isStringLiteral(VV.moduleSpecifier) && function(VV) {
+        const XV = VV.importClause;
+        if (!XV) return !0;
+        if (XV.isTypeOnly) return !1;
+        const PV = XV.namedBindings;
+        return !(PV && !IV().isNamespaceImport(PV)) || !!XV.name || PV.elements.some((VV => !VV.isTypeOnly))
+      }(VV) || IV().isExportDeclaration(VV) && VV.moduleSpecifier && IV().isStringLiteral(VV.moduleSpecifier) && function(VV) {
+        return !VV.isTypeOnly && (!VV.exportClause || !IV().isNamedExports(VV.exportClause) || 0 === VV.exportClause.elements.length || VV.exportClause.elements.some((VV => !VV.isTypeOnly)))
+      }(VV) ? VV.moduleSpecifier.text : IV().isImportEqualsDeclaration(VV) && !VV.isTypeOnly && IV().isExternalModuleReference(VV.moduleReference) && VV.moduleReference.expression && IV().isStringLiteral(VV.moduleReference.expression) ? VV.moduleReference.expression.text : IV().isCallExpression(VV) && IV().isIdentifier(VV.expression) && "require" === VV.expression.text && 1 === VV.arguments.length && IV().isStringLiteral(VV.arguments[0]) ? VV.arguments[0].text : void 0
     }
 
-    function YF(FF) {
-      if (hF || FF.onlyWhereSold && !(0, yF.c)()) return;
-      hF = !0;
-      qF.NotificationProvider.showCustomPopup({
-        body: jF => (0, DF.jsx)(OF, {
-          popup: FF,
-          closePopup: jF
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        hF = !1
-      }))
+    function gV(VV, XV, PV) {
+      if (!XV.startsWith("./") && !XV.startsWith("../")) return;
+      const pV = ((VV.includes("/") ? VV.slice(0, VV.lastIndexOf("/") + 1) : "") + XV).split("/"),
+        fV = [];
+      for (const tV of pV)
+        if ("" !== tV && "." !== tV)
+          if (".." !== tV) fV.push(tV);
+          else {
+            if (0 === fV.length) return;
+            fV.pop()
+          } const IV = fV.join("/");
+      for (const SV of [IV, `${IV}.ts`, `${IV}.js`])
+        if (SV in PV && !(0, tV.o)(SV)) return SV
     }
-  }
+
+    function jV(VV) {
+      const XV = new Set,
+        PV = (0, pV.b)(VV);
+      if (!PV) return [];
+      const tV = [PV],
+        fV = new Set;
+      for (; tV.length > 0;) {
+        const PV = tV.pop();
+        if (!PV || fV.has(PV)) continue;
+        fV.add(PV);
+        const jV = IV().createSourceFile(PV, VV[PV], IV().ScriptTarget.Latest, !1),
+          ZV = jV => {
+            const cV = SV(jV),
+              bV = cV ? (0, pV.o)(cV) : null;
+            if (bV) XV.add(bV);
+            else if (cV) {
+              const XV = gV(PV, cV, VV);
+              XV && !fV.has(XV) && tV.push(XV)
+            }
+            IV().forEachChild(jV, ZV)
+          };
+        ZV(jV)
+      }
+      return [...XV].sort()
+    }
+  },
+  55244: VV => {
+    function XV(VV) {
+      var XV = new Error("Cannot find module '" + VV + "'");
+      throw XV.code = "MODULE_NOT_FOUND", XV
+    }
+    XV.keys = () => [], XV.resolve = XV, XV.id = 55244, VV.exports = XV
+  },
+  55236: () => {},
+  55225: () => {},
+  55249: () => {},
+  55230: () => {},
+  55227: () => {},
+  55221: () => {},
+  55242: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

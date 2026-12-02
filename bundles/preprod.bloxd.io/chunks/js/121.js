@@ -1,117 +1,117 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  6171: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => gF
+  6345: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => bV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(1550),
-      WF = pF(1545),
-      tF = pF(5129),
-      KF = pF(121),
-      zF = pF(5176),
-      CF = pF(5159),
-      qF = pF(1429);
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(1596),
+      IV = PV(1593),
+      SV = PV(5337),
+      gV = PV(146),
+      jV = PV(4300),
+      ZV = PV(5357),
+      cV = PV(1452);
 
-    function gF(FF) {
+    function bV(VV) {
       let {
-        game: jF
-      } = FF;
-      const pF = (0, KF.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        HF = (0, zF.f)(jF, pF),
-        gF = (0, tF.e)(HF),
-        iF = void 0 !== gF.blurhash;
-      return (0, qF.jsxs)("div", {
+        game: XV
+      } = VV;
+      const PV = (0, gV.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        tV = (0, jV.f)(XV, PV),
+        bV = (0, SV.d)(tV),
+        kV = void 0 !== bV.blurhash;
+      return (0, cV.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [gF.isLoading && !iF && (0, qF.jsx)(WF.b, {
+        children: [bV.isLoading && !kV && (0, cV.jsx)(IV.d, {
           loaderType: "Secondary"
-        }), !gF.failed && (null !== gF.src || iF) && (0, qF.jsx)("div", {
-          className: oF()("SchematicImage", CF.g, {
-            SchematicImageFadeIn: gF.fadeIn && !iF
+        }), !bV.failed && (null !== bV.src || kV) && (0, cV.jsx)("div", {
+          className: pV()("SchematicImage", ZV.j, {
+            SchematicImageFadeIn: bV.fadeIn && !kV
           }),
-          style: (0, CF.e)(gF),
-          children: (0, qF.jsx)(CF.d, {
-            image: gF
+          style: (0, ZV.f)(bV),
+          children: (0, cV.jsx)(ZV.e, {
+            image: bV
           })
-        }), gF.failed && (0, qF.jsx)("div", {
+        }), bV.failed && (0, cV.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, qF.jsx)(vF.e, {
+          children: (0, cV.jsx)(fV.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6158: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => XF
+  6331: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => OV
     });
-    pF(6167);
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(344),
-      tF = pF(1218),
-      KF = pF(1348),
-      zF = pF(1314),
-      CF = pF(1247),
-      qF = pF(1712),
-      gF = pF(6171),
-      iF = pF(1665),
-      lF = pF(6179),
-      sF = pF(1545),
-      ZF = pF(1730),
-      yF = pF(5790),
-      JF = pF(1550),
-      RF = pF(1192),
-      DF = pF(3716),
-      hF = pF(6186),
-      bF = pF(1759),
-      OF = pF(1429);
+    PV(6339);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(396),
+      SV = PV(1239),
+      gV = PV(1379),
+      jV = PV(1338),
+      ZV = PV(1270),
+      cV = PV(1786),
+      bV = PV(6345),
+      kV = PV(1736),
+      LV = PV(6351),
+      TV = PV(1593),
+      wV = PV(1799),
+      nV = PV(5951),
+      eV = PV(1596),
+      sV = PV(1225),
+      YV = PV(3900),
+      UV = PV(6354),
+      CV = PV(1826),
+      lV = PV(1452);
 
-    function YF() {
+    function EV() {
       const {
-        t: FF
-      } = (0, zF.C)(), jF = (0, ZF.useNavigatePreserveSearch)(), pF = (0, DF.m)(), oF = (0, HF.useMemo)((() => [...RF.e].sort(((jF, HF) => {
-        var oF, vF;
-        const WF = (null !== (oF = (0, DF.c)(HF, pF)) && void 0 !== oF ? oF : 0) - (null !== (vF = (0, DF.c)(jF, pF)) && void 0 !== vF ? vF : 0);
-        return 0 !== WF ? WF : (0, bF.o)(jF, FF).localeCompare((0, bF.o)(HF, FF))
-      }))), [pF, FF]);
-      return (0, OF.jsxs)(OF.Fragment, {
-        children: [(0, OF.jsx)("div", {
+        t: VV
+      } = (0, jV.F)(), XV = (0, wV.useNavigatePreserveSearch)(), PV = (0, YV.r)(), pV = (0, tV.useMemo)((() => [...sV.e].sort(((XV, tV) => {
+        var pV, fV;
+        const IV = (null !== (pV = (0, YV.e)(tV, PV)) && void 0 !== pV ? pV : 0) - (null !== (fV = (0, YV.e)(XV, PV)) && void 0 !== fV ? fV : 0);
+        return 0 !== IV ? IV : (0, CV.s)(XV, VV).localeCompare((0, CV.s)(tV, VV))
+      }))), [PV, VV]);
+      return (0, lV.jsxs)(lV.Fragment, {
+        children: [(0, lV.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, OF.jsx)("h1", {
+          children: (0, lV.jsx)("h1", {
             className: "StudioPageTitle",
-            children: FF("studio:firstPartyGames")
+            children: VV("studio:firstPartyGames")
           })
-        }), (0, OF.jsx)(lF.c, {
+        }), (0, lV.jsx)(LV.c, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: FF("general:game")
+            header: VV("general:game")
           }, {
             key: "ccu",
-            header: FF("studio:metricCcu")
+            header: VV("studio:metricCcu")
           }],
-          rows: oF,
-          getRowKey: FF => FF,
-          renderRow: HF => {
-            var oF;
-            return (0, OF.jsxs)("tr", {
+          rows: pV,
+          getRowKey: VV => VV,
+          renderRow: tV => {
+            var pV;
+            return (0, lV.jsxs)("tr", {
               onClick: () => {
-                jF((0, bF.q)((0, tF.d)(HF, !0)))
+                XV((0, CV.v)((0, SV.d)(tV, !0)))
               },
-              children: [(0, OF.jsx)("td", {
-                children: (0, OF.jsx)(hF.f, {
-                  thumbnail: (0, OF.jsx)(hF.b, {
-                    game: HF
+              children: [(0, lV.jsx)("td", {
+                children: (0, lV.jsx)(UV.f, {
+                  thumbnail: (0, lV.jsx)(UV.b, {
+                    game: tV
                   }),
-                  name: (0, bF.o)(HF, FF)
+                  name: (0, CV.s)(tV, VV)
                 })
-              }), (0, OF.jsx)("td", {
-                children: (0, KF.R)(null !== (oF = (0, DF.c)(HF, pF)) && void 0 !== oF ? oF : 0)
+              }), (0, lV.jsx)("td", {
+                children: (0, gV.N)(null !== (pV = (0, YV.e)(tV, PV)) && void 0 !== pV ? pV : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function XF() {
+    function OV() {
       const {
-        t: FF
-      } = (0, zF.C)(), jF = (0, ZF.useNavigatePreserveSearch)(), {
-        userContext: pF,
-        isUserContextUpdating: oF
-      } = (0, CF.c)(), {
-        isCreating: RF,
-        create: DF
-      } = (0, yF.d)(), [XF, QF] = (0, HF.useState)(null), [mF, IF] = (0, HF.useState)(null), [MF, TF] = (0, HF.useState)(!1);
-      (0, HF.useEffect)((() => {
-        oF || (TF(!1), qF.e.getPublishedGamePreviews(pF, {
+        t: VV
+      } = (0, jV.F)(), XV = (0, wV.useNavigatePreserveSearch)(), {
+        userContext: PV,
+        isUserContextUpdating: pV
+      } = (0, ZV.d)(), {
+        isCreating: sV,
+        create: YV
+      } = (0, nV.h)(), [OV, FV] = (0, tV.useState)(null), [KV, rV] = (0, tV.useState)(null), [WV, dV] = (0, tV.useState)(!1);
+      (0, tV.useEffect)((() => {
+        pV || (dV(!1), cV.e.getPublishedGamePreviews(PV, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((FF => {
-          QF({
-            ...FF,
-            results: (0, WF.bb)(FF.results)
+        }).then((VV => {
+          FV({
+            ...VV,
+            results: (0, IV.Z)(VV.results)
           })
-        })).catch((FF => {
-          console.error("Failed to get owned published games", FF), TF(!0)
-        })), qF.e.getOwnedUnpublishedGames(pF).then((FF => {
-          IF(FF)
-        })).catch((FF => {
-          console.error("Failed to get owned unpublished games", FF), TF(!0)
+        })).catch((VV => {
+          console.error("Failed to get owned published games", VV), dV(!0)
+        })), cV.e.getOwnedUnpublishedGames(PV).then((VV => {
+          rV(VV)
+        })).catch((VV => {
+          console.error("Failed to get owned unpublished games", VV), dV(!0)
         })))
-      }), [oF, pF]);
-      const LF = null !== XF && null !== mF ? [...XF.results, ...mF] : [],
-        xF = !MF && (null === XF || null === mF),
-        fF = !xF && !MF && 0 === LF.length,
-        aF = !oF && pF.playerHasRank("developer");
-      return (0, OF.jsxs)("div", {
+      }), [pV, PV]);
+      const aV = null !== OV && null !== KV ? [...OV.results, ...KV] : [],
+        iV = !WV && (null === OV || null === KV),
+        zV = !iV && !WV && 0 === aV.length,
+        uV = !pV && PV.playerHasRank("developer");
+      return (0, lV.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, OF.jsxs)("div", {
+        children: [(0, lV.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, OF.jsx)("h1", {
+          children: [(0, lV.jsx)("h1", {
             className: "StudioPageTitle",
-            children: FF("studio:myGames")
-          }), (0, OF.jsxs)(iF.l, {
-            onClick: DF,
-            loading: RF,
-            children: [(0, OF.jsx)(JF.e, {
+            children: VV("studio:myGames")
+          }), (0, lV.jsxs)(kV.k, {
+            onClick: YV,
+            loading: sV,
+            children: [(0, lV.jsx)(eV.e, {
               name: "plus"
-            }), " ", FF("homePage:createCustomGame")]
+            }), " ", VV("homePage:createCustomGame")]
           })]
-        }), xF && (0, OF.jsx)("div", {
+        }), iV && (0, lV.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, OF.jsx)(sF.b, {})
-        }), MF && (0, OF.jsx)("div", {
+          children: (0, lV.jsx)(TV.d, {})
+        }), WV && (0, lV.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: FF("studio:failedToLoadGames")
-        }), fF && (0, OF.jsx)("div", {
+          children: VV("studio:failedToLoadGames")
+        }), zV && (0, lV.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: FF("studio:noGamesYet")
-        }), !xF && !MF && !fF && (0, OF.jsx)(lF.c, {
+          children: VV("studio:noGamesYet")
+        }), !iV && !WV && !zV && (0, lV.jsx)(LV.c, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: FF("general:game")
+            header: VV("general:game")
           }, {
             key: "status",
-            header: FF("general:status")
+            header: VV("general:status")
           }, {
             key: "ccu",
-            header: FF("studio:metricCcu")
+            header: VV("studio:metricCcu")
           }, {
             key: "favourites",
-            header: FF("general:favourites")
+            header: VV("general:favourites")
           }],
-          rows: LF,
-          getRowKey: FF => FF.schematicId,
-          renderRow: pF => {
-            const HF = function(FF) {
-              return (0, bF.d)(FF.gamePublished, "takenDown" in FF && FF.takenDown)
-            }(pF);
-            return (0, OF.jsxs)("tr", {
+          rows: aV,
+          getRowKey: VV => VV.schematicId,
+          renderRow: PV => {
+            const tV = function(VV) {
+              return (0, CV.i)(VV.gamePublished, "takenDown" in VV && VV.takenDown)
+            }(PV);
+            return (0, lV.jsxs)("tr", {
               onClick: () => {
-                var FF;
-                FF = pF.schematicId, jF((0, bF.q)((0, tF.c)(FF)))
+                var VV;
+                VV = PV.schematicId, XV((0, CV.v)((0, SV.b)(VV)))
               },
-              children: [(0, OF.jsx)("td", {
-                children: (0, OF.jsx)(hF.f, {
-                  thumbnail: (0, OF.jsx)(gF.c, {
-                    game: pF
+              children: [(0, lV.jsx)("td", {
+                children: (0, lV.jsx)(UV.f, {
+                  thumbnail: (0, lV.jsx)(bV.d, {
+                    game: PV
                   }),
-                  name: pF.name
+                  name: PV.name
                 })
-              }), (0, OF.jsx)("td", {
-                children: (0, OF.jsx)("span", {
-                  className: vF()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === HF,
-                    StudioGameListStatusChipTakenDown: "takenDown" === HF
+              }), (0, lV.jsx)("td", {
+                children: (0, lV.jsx)("span", {
+                  className: fV()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === tV,
+                    StudioGameListStatusChipTakenDown: "takenDown" === tV
                   }),
-                  children: (0, bF.c)(FF, HF)
+                  children: (0, CV.e)(VV, tV)
                 })
-              }), (0, OF.jsx)("td", {
-                children: (0, KF.R)(pF.ccu)
-              }), (0, OF.jsx)("td", {
-                children: (0, KF.R)(pF.favourites)
+              }), (0, lV.jsx)("td", {
+                children: (0, gV.N)(PV.ccu)
+              }), (0, lV.jsx)("td", {
+                children: (0, gV.N)(PV.favourites)
               })]
             })
           }
-        }), aF && (0, OF.jsx)(YF, {})]
+        }), uV && (0, lV.jsx)(EV, {})]
       })
     }
   },
-  6186: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF,
-      f: () => vF
+  6354: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV,
+      f: () => fV
     });
-    var HF = pF(1759),
-      oF = pF(1429);
+    var tV = PV(1826),
+      pV = PV(1452);
 
-    function vF(FF) {
+    function fV(VV) {
       let {
-        thumbnail: jF,
-        name: pF
-      } = FF;
-      return (0, oF.jsxs)("div", {
+        thumbnail: XV,
+        name: PV
+      } = VV;
+      return (0, pV.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, oF.jsx)("div", {
+        children: [(0, pV.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: jF
-        }), (0, oF.jsx)("span", {
+          children: XV
+        }), (0, pV.jsx)("span", {
           className: "StudioTableGameName",
-          children: pF
+          children: PV
         })]
       })
     }
 
-    function WF(FF) {
+    function IV(VV) {
       let {
-        game: jF
-      } = FF;
-      return (0, oF.jsx)("img", {
+        game: XV
+      } = VV;
+      return (0, pV.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, HF.k)(jF),
+        src: (0, tV.p)(XV),
         alt: ""
       })
     }
   },
-  6179: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF
+  6351: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => SV
     });
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(1429);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        columns: jF,
-        rows: pF,
-        getRowKey: oF,
-        renderRow: tF,
-        className: KF
-      } = FF;
-      return (0, WF.jsxs)("table", {
-        className: vF()("Table", KF),
-        children: [(0, WF.jsx)("thead", {
-          children: (0, WF.jsx)("tr", {
-            children: jF.map((FF => (0, WF.jsx)("th", {
-              children: FF.header
-            }, FF.key)))
+        columns: XV,
+        rows: PV,
+        getRowKey: pV,
+        renderRow: SV,
+        className: gV
+      } = VV;
+      return (0, IV.jsxs)("table", {
+        className: fV()("Table", gV),
+        children: [(0, IV.jsx)("thead", {
+          children: (0, IV.jsx)("tr", {
+            children: XV.map((VV => (0, IV.jsx)("th", {
+              children: VV.header
+            }, VV.key)))
           })
-        }), (0, WF.jsx)("tbody", {
-          children: pF.map(((FF, jF) => (0, WF.jsx)(HF.Fragment, {
-            children: tF(FF, jF)
-          }, oF(FF))))
+        }), (0, IV.jsx)("tbody", {
+          children: PV.map(((VV, XV) => (0, IV.jsx)(tV.Fragment, {
+            children: SV(VV, XV)
+          }, pV(VV))))
         })]
       })
     }
   },
-  6167: () => {}
+  6339: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

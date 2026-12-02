@@ -412,6 +412,7 @@
 
 .MapVoteStrip .MapVoteHeader .MapVoteHint {
   color: #cfcfcf;
+  flex: 1 1;
   font-size: .85em;
   min-width: 0;
   overflow: hidden;
@@ -445,6 +446,7 @@
   box-sizing: content-box;
   color: inherit;
   color: #cfcfcf;
+  cursor: pointer;
   display: flex;
   flex-shrink: 0;
   font: inherit;
@@ -463,7 +465,7 @@
 @media(pointer:coarse) {
   .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -485,6 +487,7 @@
 }
 
 .MapVoteStrip.Touch {
+  container: vote-strip/inline-size;
   font-size: max(1rem, 11px);
   width: min(48rem, 38vw)
 }
@@ -493,10 +496,56 @@
   display: none
 }
 
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHide {
+  align-self: stretch;
+  min-height: 32px
+}
+
 .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
+  flex-shrink: 1;
   margin-right: .4rem;
   min-height: 44px;
+  min-width: 0;
   padding: 0 .7rem
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  text-wrap: pretty;
+  display: -webkit-box;
+  line-height: 1.1;
+  max-width: 13em;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding-block: 0;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal
+}
+
+@media(orientation:portrait) {
+  @container vote-strip (max-width: 30em) {
+    .MapVoteStrip.Touch .MapVoteHeader {
+      flex-wrap: wrap;
+      row-gap: max(1rem, 14px)
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
+      flex: 1 0 100%;
+      margin: 0 0 .3rem;
+      order: 1
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
+      max-width: none
+    }
+
+    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper+.MapVoteHide {
+      margin-left: auto
+    }
+  }
 }
 
 .MapVoteStrip.Touch .MapVoteCards {
@@ -506,6 +555,10 @@
 
 .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
   aspect-ratio: 7/2
+}
+
+.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  display: none
 }
 
 .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
@@ -536,6 +589,7 @@
   border-radius: 0;
   box-sizing: content-box;
   color: inherit;
+  cursor: pointer;
   display: flex;
   flex-direction: column;
   font: inherit;
@@ -549,27 +603,62 @@
   text-align: inherit;
   text-align: left;
   text-shadow: inherit;
-  text-transform: inherit
+  text-transform: inherit;
+  transition: background-color .12s, border-color .12s
 }
 
 @media(hover:hover) {
-  .MapVoteStrip .MapVoteCard:hover {
-    background: rgba(57, 73, 128, .6)
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
   }
 }
 
-.MapVoteStrip .MapVoteCard.pad-focused {
-  background: rgba(57, 73, 128, .6)
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused {
+  background: #394980;
+  border-color: #cfcfcf
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage img {
+  filter: brightness(1.12);
+  transform: scale(1.06)
+}
+
+.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .MapVoteCardVoteLabel {
+  opacity: 1
 }
 
 @media(hover:none) {
-  .MapVoteStrip .MapVoteCard:active {
-    background: rgba(57, 73, 128, .6)
+  .MapVoteStrip .MapVoteCard:not(.Mine):active {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .SchematicImageContainer,
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage img {
+    filter: brightness(1.12);
+    transform: scale(1.06)
+  }
+
+  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .MapVoteCardVoteLabel {
+    opacity: 1
   }
 }
 
 .MapVoteStrip .MapVoteCard.Mine {
-  border-color: #ffb914
+  border-color: #ffb914;
+  cursor: default
 }
 
 .MapVoteStrip .MapVoteCard.Mine .MapVoteCardBar i {
@@ -594,6 +683,31 @@
   height: 100%;
   object-fit: cover;
   width: 100%
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer,
+.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
+  transition: transform .2s, filter .2s
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
+  background: #ffb914;
+  color: #1a1f2e;
+  font-weight: 900;
+  left: 50%;
+  letter-spacing: .05em;
+  max-width: calc(100% - .8rem);
+  opacity: 0;
+  overflow: hidden;
+  padding: .2rem .8rem;
+  pointer-events: none;
+  position: absolute;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .12s;
+  white-space: nowrap
 }
 
 .MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
@@ -722,6 +836,7 @@
   box-sizing: content-box;
   color: #fff;
   color: inherit;
+  cursor: pointer;
   display: flex;
   font-size: max(1rem, 10px);
   font: inherit;
@@ -741,7 +856,7 @@
 @media(pointer:coarse) {
   .MapVoteChip:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

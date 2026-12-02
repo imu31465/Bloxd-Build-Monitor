@@ -1,79 +1,88 @@
 export const id = 695;
 export const ids = [695];
 export const modules = {
-  65834: (FF, jF, pF) => {
-    pF.d(jF, {
-      createShadowTask: () => vF
-    });
-    var HF = null;
-
-    function oF(FF) {
-      return HF?.get(FF)
+  65975: (VV, XV, PV) => {
+    function tV(VV) {
+      return VV.features.has("timestamp-query")
     }
 
-    function vF(FF, jF) {
-      const pF = new Set;
-      0;
-      const HF = {
-        name: "Lq",
-        engine: FF,
-        CZ: jF,
-        _passes: [],
-        async _preload() {
-          const FF = [];
-          for (const pF of jF.lights) {
-            const jF = pF.shadowGenerator,
-              HF = jF ? oF(jF) : null;
-            jF?._preloadShadowTask && HF && FF.push(WF(jF, HF))
+    function pV(VV) {
+      return tV(VV) ? {
+        device: VV,
+        markerPipeline: VV.createComputePipeline({
+          layout: "auto",
+          compute: {
+            module: VV.createShaderModule({
+              code: "@compute @workgroup_size(1) fn main() {}"
+            }),
+            entryPoint: "main"
           }
-          await Promise.all(FF)
-        },
-        record() {
-          HF._passes.length = 0;
-          for (const HF of jF.lights) {
-            const vF = HF.shadowGenerator,
-              WF = vF ? oF(vF) : null;
-            if (vF?._ensureShadowTaskState && WF && !vF._preloadPending) {
-              pF.add(vF);
-              const HF = vF._ensureShadowTaskState(FF, jF, WF),
-                oF = jF._renderableVersion;
-              HF._task.record(), HF._recordedVersion = oF
-            }
-          }
-        },
-        execute() {
-          let HF = 0;
-          for (const vF of jF.lights) {
-            const WF = vF.shadowGenerator,
-              tF = WF ? oF(WF) : null;
-            if (WF?._ensureShadowTaskState && WF._renderShadowMap && tF && !WF._preloadPending) {
-              pF.add(WF);
-              const oF = WF._shadowTaskState ?? null,
-                vF = WF._ensureShadowTaskState(FF, jF, tF);
-              if (vF !== oF || vF._recordedVersion !== jF._renderableVersion) {
-                const FF = jF._renderableVersion;
-                vF._task.record(), vF._recordedVersion = FF
-              }
-              HF += WF._renderShadowMap(FF, vF)
-            }
-          }
-          return HF
-        },
-        dispose() {
-          HF._passes.length = 0;
-          for (const FF of pF) {
-            const jF = FF._shadowTaskState;
-            jF && (jF._task.dispose(), FF._shadowTaskState = void 0)
-          }
-          pF.clear()
+        }),
+        querySet: VV.createQuerySet({
+          type: "timestamp",
+          count: 2
+        }),
+        resolveBuf: VV.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
+        }),
+        pool: [],
+        lastMs: 0,
+        inFlight: 0
+      } : null
+    }
+
+    function fV(VV, XV) {
+      const PV = XV.beginComputePass({
+        timestampWrites: {
+          querySet: VV.querySet,
+          beginningOfPassWriteIndex: 0
         }
-      };
-      return HF
+      });
+      PV.setPipeline(VV.markerPipeline), PV.dispatchWorkgroups(1), PV.end()
     }
-    async function WF(FF, jF) {
-      FF._preloadPending = jF, await (FF._preloadShadowTask?.(jF)), FF._preloadPending === jF && (FF._preloadPending = void 0)
+
+    function IV(VV, XV) {
+      const PV = XV.beginComputePass({
+        timestampWrites: {
+          querySet: VV.querySet,
+          endOfPassWriteIndex: 1
+        }
+      });
+      PV.setPipeline(VV.markerPipeline), PV.dispatchWorkgroups(1), PV.end()
     }
+
+    function SV(VV) {
+      if (VV.inFlight > 3) return;
+      const XV = VV.device,
+        PV = VV.pool.pop() ?? XV.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
+        }),
+        tV = XV.createCommandEncoder();
+      tV.resolveQuerySet(VV.querySet, 0, 2, VV.resolveBuf, 0), tV.copyBufferToBuffer(VV.resolveBuf, 0, PV, 0, 16), XV.queue.submit([tV.finish()]), VV.inFlight++, PV.mapAsync(GPUMapMode.READ).then((() => {
+        const XV = new BigInt64Array(PV.getMappedRange()),
+          tV = Number(XV[1] - XV[0]) / 1e6;
+        tV >= 0 && tV < 5e3 && (VV.lastMs = VV.lastMs > 0 ? .8 * VV.lastMs + .2 * tV : tV), PV.unmap(), VV.pool.push(PV), VV.inFlight--
+      }), (() => {
+        VV.inFlight--
+      }))
+    }
+
+    function gV(VV) {
+      VV.querySet.destroy(), VV.resolveBuf.destroy();
+      for (const XV of VV.pool) XV.destroy();
+      VV.pool.length = 0
+    }
+    PV.r(XV), PV.d(XV, {
+      createGpuFrameTimer: () => pV,
+      destroyGpuFrameTimer: () => gV,
+      gpuFrameTimerBegin: () => fV,
+      gpuFrameTimerEnd: () => IV,
+      gpuFrameTimerResolve: () => SV,
+      gpuTimingSupportedFor: () => tV
+    })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

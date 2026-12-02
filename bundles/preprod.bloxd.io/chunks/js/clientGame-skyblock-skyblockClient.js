@@ -1,398 +1,370 @@
 export const id = 32;
 export const ids = [32];
 export const modules = {
-  6104: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => ZF,
-      f: () => yF
+  6279: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => wV,
+      g: () => nV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(51),
-      WF = pF(1314),
-      tF = pF(6110),
-      KF = pF(2200),
-      zF = pF(3549),
-      CF = pF(6115),
-      qF = pF(1429);
-    const gF = new WeakMap;
-    let iF = 0;
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(70),
+      IV = PV(1338),
+      SV = PV(6285),
+      gV = PV(2271),
+      jV = PV(3727),
+      ZV = PV(6290),
+      cV = PV(1452);
+    const bV = new WeakMap;
+    let kV = 0;
 
-    function lF(FF) {
-      let jF = gF.get(FF);
-      return void 0 === jF && (jF = iF++, gF.set(FF, jF)), jF
+    function LV(VV) {
+      let XV = bV.get(VV);
+      return void 0 === XV && (XV = kV++, bV.set(VV, XV)), XV
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        piece: jF
-      } = FF;
-      return "space" === jF.kind ? (0, qF.jsx)(qF.Fragment, {
-        children: jF.text
-      }) : (0, qF.jsx)("span", {
+        piece: XV
+      } = VV;
+      return "space" === XV.kind ? (0, cV.jsx)(cV.Fragment, {
+        children: XV.text
+      }) : (0, cV.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${jF.delayMs}ms`
+          "--word-delay": `${XV.delayMs}ms`
         },
-        children: (0, qF.jsx)(tF.e, {
-          text: "icon" === jF.kind ? `[[${jF.icon}]]` : jF.text
+        children: (0, cV.jsx)(SV.e, {
+          text: "icon" === XV.kind ? `[[${XV.icon}]]` : XV.text
         })
       })
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        display: jF
-      } = FF;
+        display: XV
+      } = VV;
       const {
-        selectedLanguage: pF
-      } = (0, WF.C)(), HF = (0, vF.useMemo)((() => (0, CF.e)((0, CF.h)(jF).plan.pieces)), [jF, pF.code]);
-      return (0, qF.jsxs)("div", {
-        className: oF()("Dialogue", {
-          DialogueAnimateIn: !1 !== jF.animateIn
+        selectedLanguage: PV
+      } = (0, IV.F)(), tV = (0, fV.useMemo)((() => (0, ZV.e)((0, ZV.f)(XV).plan.pieces)), [XV, PV.code]);
+      return (0, cV.jsxs)("div", {
+        className: pV()("Dialogue", {
+          DialogueAnimateIn: !1 !== XV.animateIn
         }),
-        children: [jF.speakerName && (0, qF.jsx)(KF.d, {
-          text: jF.speakerName,
+        children: [XV.speakerName && (0, cV.jsx)(gV.b, {
+          text: XV.speakerName,
           className: "DialogueSpeaker"
-        }), (0, qF.jsx)("p", {
+        }), (0, cV.jsx)("p", {
           className: "DialogueLine",
-          children: HF.map(((FF, jF) => 1 === FF.length && "space" === FF[0].kind ? FF[0].text : (0, qF.jsx)("span", {
+          children: tV.map(((VV, XV) => 1 === VV.length && "space" === VV[0].kind ? VV[0].text : (0, cV.jsx)("span", {
             className: "DialogueGlue",
-            children: FF.map(((FF, jF) => (0, qF.jsx)(sF, {
-              piece: FF
-            }, jF)))
-          }, jF)))
+            children: VV.map(((VV, XV) => (0, cV.jsx)(TV, {
+              piece: VV
+            }, XV)))
+          }, XV)))
         })]
       })
     }
-    const yF = (0, vF.memo)((function() {
-      const FF = (0, zF.h)("dialogue");
-      return (0, qF.jsx)("div", {
+    const nV = (0, fV.memo)((function() {
+      const VV = (0, jV.k)("dialogue");
+      return (0, cV.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: FF && (0, qF.jsx)(ZF, {
-          display: FF
-        }, lF(FF))
+        children: VV && (0, cV.jsx)(wV, {
+          display: VV
+        }, LV(VV))
       })
     }))
   },
-  6110: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => tF
+  6285: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => SV
     });
-    var HF = pF(51),
-      oF = pF(344),
-      vF = pF(2211),
-      WF = pF(1429);
+    var tV = PV(70),
+      pV = PV(396),
+      fV = PV(2288),
+      IV = PV(1452);
 
-    function tF(FF) {
+    function SV(VV) {
       let {
-        text: jF
-      } = FF;
-      const pF = [];
-      let tF = "";
-      return (0, oF.ec)(jF).forEach(((FF, jF) => {
-        if ("string" === typeof FF || !(0, vF.e)(FF.icon)) return void(tF += "string" === typeof FF ? FF : FF.icon);
-        const oF = Math.max(0, tF.trimEnd().search(/\S{1,12}$/));
-        pF.push((0, WF.jsxs)(HF.Fragment, {
-          children: [tF.slice(0, oF), (0, WF.jsxs)("span", {
+        text: XV
+      } = VV;
+      const PV = [];
+      let SV = "";
+      return (0, pV.cc)(XV).forEach(((VV, XV) => {
+        if ("string" === typeof VV || !(0, fV.i)(VV.icon)) return void(SV += "string" === typeof VV ? VV : VV.icon);
+        const pV = Math.max(0, SV.trimEnd().search(/\S{1,12}$/));
+        PV.push((0, IV.jsxs)(tV.Fragment, {
+          children: [SV.slice(0, pV), (0, IV.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [tF.slice(oF), (0, WF.jsx)("span", {
+            children: [SV.slice(pV), (0, IV.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": FF.icon,
-              children: (0, WF.jsx)(vF.c, {
-                itemName: FF.icon,
+              "aria-label": VV.icon,
+              children: (0, IV.jsx)(fV.e, {
+                itemName: VV.icon,
                 amount: 0
               })
             })]
           })]
-        }, jF)), tF = ""
-      })), pF.push(tF), (0, WF.jsx)(WF.Fragment, {
-        children: pF
+        }, XV)), SV = ""
+      })), PV.push(SV), (0, IV.jsx)(IV.Fragment, {
+        children: PV
       })
     }
   },
-  36028: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF
+  36429: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => fV
     });
-    var HF = pF(5696),
-      oF = pF(5701);
+    var tV = PV(5852),
+      pV = PV(5858);
 
-    function vF(FF) {
+    function fV(VV) {
       let {
-        children: jF,
-        showing: pF,
-        globallyUniqueKey: vF,
-        alwaysMountChildren: WF = !1,
-        doGameplayStartStopOnShow: tF = !0,
-        keepsMovement: KF = !1
-      } = FF;
-      return (0, oF.b)(!0, pF, vF, KF), (0, HF.d)(tF, pF), pF || WF ? jF : null
+        children: XV,
+        showing: PV,
+        globallyUniqueKey: fV,
+        alwaysMountChildren: IV = !1,
+        doGameplayStartStopOnShow: SV = !0,
+        keepsMovement: gV = !1
+      } = VV;
+      return (0, pV.b)(!0, PV, fV, gV), (0, tV.c)(SV, PV), PV || IV ? XV : null
     }
   },
-  6045: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => tF
+  6290: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => zV,
+      f: () => iV
     });
-    var HF = pF(51);
-    const oF = {
-        open: 0,
-        interrupting: 0
-      },
-      vF = new Set;
+    var tV = PV(6297),
+      pV = PV(396);
+    const fV = 120,
+      IV = 260,
+      SV = 1.15,
+      gV = 1.2,
+      jV = 2,
+      ZV = 1.08,
+      cV = .8,
+      bV = .95,
+      kV = 8,
+      LV = "[\"')\\]\u300d\u300f\uff09]*",
+      TV = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${LV}$`),
+      wV = new RegExp(`[?\uff1f]${LV}$`),
+      nV = new RegExp(`[!\uff01]${LV}$`),
+      eV = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      sV = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      YV = new RegExp(`[${sV}]`),
+      UV = new RegExp(`[${sV}]|[^${sV}]+`, "g"),
+      CV = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function WF() {
-      for (const FF of vF) FF()
+    function lV(VV) {
+      let XV = 2166136261;
+      for (let PV = 0; PV < VV.length; PV++) XV ^= VV.charCodeAt(PV), XV = Math.imul(XV, 16777619);
+      return (XV >>> 0) / 4294967295 * 2 - 1
     }
 
-    function tF(FF) {
-      let {
-        interrupts: jF = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      (0, HF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const pF = jF ? "interrupting" : "open";
-        return oF[pF]++, WF(), () => {
-          oF[pF]--, WF()
-        }
-      }), [FF, jF])
-    }
-  },
-  6115: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => fF,
-      h: () => xF
-    });
-    var HF = pF(6121),
-      oF = pF(344);
-    const vF = 120,
-      WF = 260,
-      tF = 1.15,
-      KF = 1.2,
-      zF = 2,
-      CF = 1.08,
-      qF = .8,
-      gF = .95,
-      iF = 8,
-      lF = "[\"')\\]\u300d\u300f\uff09]*",
-      sF = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${lF}$`),
-      ZF = new RegExp(`[?\uff1f]${lF}$`),
-      yF = new RegExp(`[!\uff01]${lF}$`),
-      JF = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      RF = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      DF = new RegExp(`[${RF}]`),
-      hF = new RegExp(`[${RF}]|[^${RF}]+`, "g"),
-      bF = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
-
-    function OF(FF) {
-      let jF = 2166136261;
-      for (let pF = 0; pF < FF.length; pF++) jF ^= FF.charCodeAt(pF), jF = Math.imul(jF, 16777619);
-      return (jF >>> 0) / 4294967295 * 2 - 1
-    }
-
-    function YF(FF) {
-      var jF;
-      if (DF.test(FF)) return 1;
-      const pF = FF.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        HF = pF.replace(/[^0-9]/g, "");
-      if (HF.length > 0 && !/\p{L}/u.test(pF)) return Math.min(HF.length, 4);
-      const oF = null !== (jF = pF.match(bF)) && void 0 !== jF ? jF : [];
-      if (0 === oF.length) {
-        var vF, WF;
-        const FF = null !== (vF = null === (WF = pF.match(/\p{L}/gu)) || void 0 === WF ? void 0 : WF.length) && void 0 !== vF ? vF : 0;
-        return 0 === FF ? 0 : Math.min(Math.max(1, Math.round(FF / 2.5)), iF)
+    function EV(VV) {
+      var XV;
+      if (YV.test(VV)) return 1;
+      const PV = VV.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        tV = PV.replace(/[^0-9]/g, "");
+      if (tV.length > 0 && !/\p{L}/u.test(PV)) return Math.min(tV.length, 4);
+      const pV = null !== (XV = PV.match(CV)) && void 0 !== XV ? XV : [];
+      if (0 === pV.length) {
+        var fV, IV;
+        const VV = null !== (fV = null === (IV = PV.match(/\p{L}/gu)) || void 0 === IV ? void 0 : IV.length) && void 0 !== fV ? fV : 0;
+        return 0 === VV ? 0 : Math.min(Math.max(1, Math.round(VV / 2.5)), kV)
       }
-      const tF = pF.replace(/[^\p{L}]/gu, ""),
-        KF = oF.length > 1 && "e" === oF.at(-1) && tF.endsWith("e") && !tF.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(FF.replace(/[^\p{L}]/gu, ""));
-      return Math.min(oF.length - (KF ? 1 : 0), iF)
+      const SV = PV.replace(/[^\p{L}]/gu, ""),
+        gV = pV.length > 1 && "e" === pV.at(-1) && SV.endsWith("e") && !SV.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(VV.replace(/[^\p{L}]/gu, ""));
+      return Math.min(pV.length - (gV ? 1 : 0), kV)
     }
 
-    function XF(FF) {
-      return FF.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function OV(VV) {
+      return VV.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function QF(FF) {
-      const jF = FF.replace(/[^\p{L}]/gu, "");
-      return jF.length >= 2 && jF === jF.toUpperCase() && jF !== jF.toLowerCase()
+    function FV(VV) {
+      const XV = VV.replace(/[^\p{L}]/gu, "");
+      return XV.length >= 2 && XV === XV.toUpperCase() && XV !== XV.toLowerCase()
     }
 
-    function mF(FF, jF) {
-      var pF;
-      const iF = jF && (0, HF.l)(jF),
-        lF = null !== (pF = null === iF || void 0 === iF ? void 0 : iF.syllableMs) && void 0 !== pF ? pF : HF.d,
-        RF = function(FF) {
-          const jF = [];
-          for (const HF of (0, oF.ec)(FF))
-            if ("string" === typeof HF)
-              for (const FF of HF.split(/(\s+)/)) {
-                if ("" === FF) continue;
-                if (/^\s+$/.test(FF)) {
-                  jF.push({
+    function KV(VV, XV) {
+      var PV;
+      const kV = XV && (0, tV.n)(XV),
+        LV = null !== (PV = null === kV || void 0 === kV ? void 0 : kV.syllableMs) && void 0 !== PV ? PV : tV.c,
+        sV = function(VV) {
+          const XV = [];
+          for (const tV of (0, pV.cc)(VV))
+            if ("string" === typeof tV)
+              for (const VV of tV.split(/(\s+)/)) {
+                if ("" === VV) continue;
+                if (/^\s+$/.test(VV)) {
+                  XV.push({
                     kind: "space",
-                    text: FF
+                    text: VV
                   });
                   continue
                 }
-                if (!DF.test(FF)) {
-                  jF.push({
+                if (!YV.test(VV)) {
+                  XV.push({
                     kind: "word",
-                    text: FF,
+                    text: VV,
                     delayMs: 0
                   });
                   continue
                 }
-                let HF = !0;
-                for (const oF of null !== (pF = FF.match(hF)) && void 0 !== pF ? pF : []) {
-                  var pF;
-                  const FF = jF.at(-1);
-                  HF || "word" !== (null === FF || void 0 === FF ? void 0 : FF.kind) || DF.test(oF) || /[\p{L}\p{N}]/u.test(oF) ? (HF || jF.push({
+                let tV = !0;
+                for (const pV of null !== (PV = VV.match(UV)) && void 0 !== PV ? PV : []) {
+                  var PV;
+                  const VV = XV.at(-1);
+                  tV || "word" !== (null === VV || void 0 === VV ? void 0 : VV.kind) || YV.test(pV) || /[\p{L}\p{N}]/u.test(pV) ? (tV || XV.push({
                     kind: "space",
                     text: "\u200b"
-                  }), jF.push({
+                  }), XV.push({
                     kind: "word",
-                    text: oF,
+                    text: pV,
                     delayMs: 0
-                  }), HF = !1) : FF.text += oF
+                  }), tV = !1) : VV.text += pV
                 }
-              } else jF.push({
+              } else XV.push({
                 kind: "icon",
-                text: HF.icon,
+                text: tV.icon,
                 delayMs: 0
               });
-          return jF
-        }(FF),
-        bF = [];
-      let mF = [];
-      for (const HF of RF) "space" !== HF.kind && (mF.push(HF), sF.test(HF.text) && (bF.push(mF), mF = []));
-      bF.push(mF);
-      const IF = [];
-      let MF = 0;
-      for (const HF of bF) {
-        var TF, LF;
-        const FF = null !== (TF = null === (LF = HF.at(-1)) || void 0 === LF ? void 0 : LF.text) && void 0 !== TF ? TF : "",
-          jF = ZF.test(FF),
-          pF = yF.test(FF),
-          oF = HF.map((FF => "word" === FF.kind ? YF(FF.text) : 1)),
-          RF = oF.findLastIndex((FF => FF > 0));
-        for (const [ZF, yF] of HF.entries()) {
-          const FF = "word" === yF.kind,
-            HF = oF[ZF];
-          yF.delayMs = MF;
-          for (let oF = 0; iF && oF < HF; oF++) {
+          return XV
+        }(VV),
+        CV = [];
+      let KV = [];
+      for (const tV of sV) "space" !== tV.kind && (KV.push(tV), TV.test(tV.text) && (CV.push(KV), KV = []));
+      CV.push(KV);
+      const rV = [];
+      let WV = 0;
+      for (const tV of CV) {
+        var dV, aV;
+        const VV = null !== (dV = null === (aV = tV.at(-1)) || void 0 === aV ? void 0 : aV.text) && void 0 !== dV ? dV : "",
+          XV = wV.test(VV),
+          PV = nV.test(VV),
+          pV = tV.map((VV => "word" === VV.kind ? EV(VV.text) : 1)),
+          sV = pV.findLastIndex((VV => VV > 0));
+        for (const [wV, nV] of tV.entries()) {
+          const VV = "word" === nV.kind,
+            tV = pV[wV];
+          nV.delayMs = WV;
+          for (let pV = 0; kV && pV < tV; pV++) {
             const {
-              intonation: vF
-            } = iF;
-            let WF = RF > 0 ? -vF.declineSemitones * (ZF / RF) : 0;
-            WF += OF(`${XF(yF.text)}|${oF}`) * vF.variationSemitones;
-            const sF = Math.min(1, vF.variationSemitones);
-            let JF = iF.glideSemitones,
-              DF = 1;
-            pF && (WF += vF.exclaimLiftSemitones, DF *= tF), jF && ZF === RF && (WF += vF.questionRiseSemitones * (HF > 1 ? .5 + .5 * oF / (HF - 1) : 1), oF === HF - 1 && (JF = Math.abs(JF) + vF.questionRiseSemitones / 2)), FF && QF(yF.text) && (WF += zF * sF, DF *= KF), HF > 1 && 0 === oF && (WF += qF * sF, DF *= CF), IF.push({
-              atMs: MF + oF * lF,
-              semitones: WF,
-              glideSemitones: JF,
-              durationMs: oF < HF - 1 ? Math.min(iF.durationMs, lF * gF) : iF.durationMs,
-              level: DF
+              intonation: fV
+            } = kV;
+            let IV = sV > 0 ? -fV.declineSemitones * (wV / sV) : 0;
+            IV += lV(`${OV(nV.text)}|${pV}`) * fV.variationSemitones;
+            const TV = Math.min(1, fV.variationSemitones);
+            let eV = kV.glideSemitones,
+              YV = 1;
+            PV && (IV += fV.exclaimLiftSemitones, YV *= SV), XV && wV === sV && (IV += fV.questionRiseSemitones * (tV > 1 ? .5 + .5 * pV / (tV - 1) : 1), pV === tV - 1 && (eV = Math.abs(eV) + fV.questionRiseSemitones / 2)), VV && FV(nV.text) && (IV += jV * TV, YV *= gV), tV > 1 && 0 === pV && (IV += cV * TV, YV *= ZV), rV.push({
+              atMs: WV + pV * LV,
+              semitones: IV,
+              glideSemitones: eV,
+              durationMs: pV < tV - 1 ? Math.min(kV.durationMs, LV * bV) : kV.durationMs,
+              level: YV
             })
           }
-          MF += HF * lF + (sF.test(yF.text) ? WF : JF.test(yF.text) ? vF : 0)
+          WV += tV * LV + (TV.test(nV.text) ? IV : eV.test(nV.text) ? fV : 0)
         }
       }
       return {
-        pieces: RF.map((FF => "space" === FF.kind ? FF : "icon" === FF.kind ? {
+        pieces: sV.map((VV => "space" === VV.kind ? VV : "icon" === VV.kind ? {
           kind: "icon",
-          icon: FF.text,
-          delayMs: FF.delayMs
+          icon: VV.text,
+          delayMs: VV.delayMs
         } : {
           kind: "word",
-          text: FF.text,
-          delayMs: FF.delayMs
+          text: VV.text,
+          delayMs: VV.delayMs
         })),
-        blips: IF
+        blips: rV
       }
     }
-    var IF = pF(1314),
-      MF = pF(1389),
-      TF = pF(2226);
+    var rV = PV(1338),
+      WV = PV(1406),
+      dV = PV(2305);
 
-    function LF(FF) {
-      if ("string" === typeof FF) return FF;
-      const jF = MF.h.get().getCurrentLanguageCode();
-      return (0, IF.t)(jF, FF.translationKey, (0, IF.r)(FF.params, TF.e.shown))
+    function aV(VV) {
+      if ("string" === typeof VV) return VV;
+      const XV = WV.h.get().getCurrentLanguageCode();
+      return (0, rV.w)(XV, VV.translationKey, (0, rV.v)(VV.params, dV.d.shown))
     }
 
-    function xF(FF) {
-      const jF = void 0 === FF.voice ? null : (0, HF.o)(FF.voice),
-        pF = jF && (0, HF.l)(jF);
+    function iV(VV) {
+      const XV = void 0 === VV.voice ? null : (0, tV.q)(VV.voice),
+        PV = XV && (0, tV.n)(XV);
       return {
-        plan: mF(LF(FF.line), pF),
-        synth: pF
+        plan: KV(aV(VV.line), PV),
+        synth: PV
       }
     }
 
-    function fF(FF) {
-      const jF = [];
-      let pF = [];
-      for (const [oF, vF] of FF.entries()) {
-        var HF;
-        "space" === vF.kind && (" " !== vF.text || "icon" !== (null === (HF = FF[oF + 1]) || void 0 === HF ? void 0 : HF.kind)) ? (pF.length > 0 && jF.push(pF), jF.push([vF]), pF = []) : pF.push(vF)
+    function zV(VV) {
+      const XV = [];
+      let PV = [];
+      for (const [pV, fV] of VV.entries()) {
+        var tV;
+        "space" === fV.kind && (" " !== fV.text || "icon" !== (null === (tV = VV[pV + 1]) || void 0 === tV ? void 0 : tV.kind)) ? (PV.length > 0 && XV.push(PV), XV.push([fV]), PV = []) : PV.push(fV)
       }
-      return pF.length > 0 && jF.push(pF), jF
+      return PV.length > 0 && XV.push(PV), XV
     }
   },
-  40844: (FF, jF, pF) => {
-    function HF(FF, jF, pF) {
-      const HF = new Set,
-        oF = new ResizeObserver(pF),
-        vF = () => {
-          const jF = new Set(document.querySelectorAll(FF));
-          let vF = !1;
-          for (const FF of HF) jF.has(FF) || (oF.unobserve(FF), HF.delete(FF), vF = !0);
-          for (const FF of jF) HF.has(FF) || (oF.observe(FF), WF.observe(FF, {
+  41459: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      const tV = new Set,
+        pV = new ResizeObserver(PV),
+        fV = () => {
+          const XV = new Set(document.querySelectorAll(VV));
+          let fV = !1;
+          for (const VV of tV) XV.has(VV) || (pV.unobserve(VV), tV.delete(VV), fV = !0);
+          for (const VV of XV) tV.has(VV) || (pV.observe(VV), IV.observe(VV, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), HF.add(FF));
-          vF && pF()
+          }), tV.add(VV));
+          fV && PV()
         },
-        WF = new MutationObserver((jF => {
-          jF.some((FF => "attributes" === FF.type)) && pF(), jF.some((jF => function(FF, jF, pF) {
-            if ("childList" !== FF.type) return !1;
-            for (const HF of FF.addedNodes)
-              if (HF instanceof Element && (HF.matches(jF) || HF.querySelector(jF))) return !0;
-            for (const HF of FF.removedNodes)
-              if (HF instanceof Element)
-                for (const FF of pF)
-                  if (HF.contains(FF)) return !0;
+        IV = new MutationObserver((XV => {
+          XV.some((VV => "attributes" === VV.type)) && PV(), XV.some((XV => function(VV, XV, PV) {
+            if ("childList" !== VV.type) return !1;
+            for (const tV of VV.addedNodes)
+              if (tV instanceof Element && (tV.matches(XV) || tV.querySelector(XV))) return !0;
+            for (const tV of VV.removedNodes)
+              if (tV instanceof Element)
+                for (const VV of PV)
+                  if (tV.contains(VV)) return !0;
             return !1
-          }(jF, FF, HF))) && vF()
+          }(XV, VV, tV))) && fV()
         }));
-      WF.observe(document.body, {
+      IV.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const tF of jF) oF.observe(tF);
-      return window.addEventListener("resize", pF), vF(), pF(), () => {
-        oF.disconnect(), WF.disconnect(), window.removeEventListener("resize", pF)
+      for (const SV of XV) pV.observe(SV);
+      return window.addEventListener("resize", PV), fV(), PV(), () => {
+        pV.disconnect(), IV.disconnect(), window.removeEventListener("resize", PV)
       }
     }
-    pF.d(jF, {
-      e: () => HF
+    PV.d(XV, {
+      e: () => tV
     })
   },
-  10432: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      e: () => KF
+  10632: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV,
+      g: () => gV
     });
-    var HF = pF(20),
-      oF = pF(1518),
-      vF = pF(84);
-    const WF = {
+    var tV = PV(24),
+      pV = PV(1559),
+      fV = PV(112);
+    const IV = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -435,41 +407,41 @@ export const modules = {
       }
     };
 
-    function tF() {
-      return (0, vF.isMobile)() && "function" === typeof navigator.vibrate
+    function SV() {
+      return (0, fV.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const KF = new class {
-      constructor(FF) {
-        this.deps = FF, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const gV = new class {
+      constructor(VV) {
+        this.deps = VV, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(FF, jF) {
-        var pF;
+      play(VV, XV) {
+        var PV;
         if (!this.deps.enabled()) return;
-        const HF = WF[FF],
-          oF = null !== jF && void 0 !== jF ? jF : HF.pattern;
-        if (null === oF) return void console.warn("No vibration pattern for", FF);
-        const vF = this.deps.now();
-        vF - this.lastAnyAt < 40 && HF.priority < this.playingPriority || vF - (null !== (pF = this.lastAt.get(FF)) && void 0 !== pF ? pF : -1 / 0) < HF.minGapMs || vF < this.playingUntil && HF.priority < this.playingPriority || (this.lastAt.set(FF, vF), this.lastAnyAt = vF, this.playingUntil = vF + oF.reduce(((FF, jF) => FF + jF), 0), this.playingPriority = HF.priority, this.deps.vibrate(oF))
+        const tV = IV[VV],
+          pV = null !== XV && void 0 !== XV ? XV : tV.pattern;
+        if (null === pV) return void console.warn("No vibration pattern for", VV);
+        const fV = this.deps.now();
+        fV - this.lastAnyAt < 40 && tV.priority < this.playingPriority || fV - (null !== (PV = this.lastAt.get(VV)) && void 0 !== PV ? PV : -1 / 0) < tV.minGapMs || fV < this.playingUntil && tV.priority < this.playingPriority || (this.lastAt.set(VV, fV), this.lastAnyAt = fV, this.playingUntil = fV + pV.reduce(((VV, XV) => VV + XV), 0), this.playingPriority = tV.priority, this.deps.vibrate(pV))
       }
     }({
-      vibrate: FF => {
-        navigator.vibrate([...FF])
+      vibrate: VV => {
+        navigator.vibrate([...VV])
       },
       now: () => performance.now(),
-      enabled: () => tF() && HF.e.get("isTouchScreen") && HF.e.get("clientEscMenuOptions").vibration && !(0, oF.d)()
+      enabled: () => SV() && tV.b.get("isTouchScreen") && tV.b.get("clientEscMenuOptions").vibration && !(0, pV.f)()
     })
   },
-  6121: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      h: () => HF,
-      i: () => vF,
-      l: () => KF,
-      o: () => WF
+  6297: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => pV,
+      g: () => tV,
+      k: () => fV,
+      n: () => gV,
+      q: () => IV
     });
-    const HF = ["sine", "triangle", "square", "sawtooth"],
-      oF = 55,
-      vF = {
+    const tV = ["sine", "triangle", "square", "sawtooth"],
+      pV = 55,
+      fV = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -608,39 +580,39 @@ export const modules = {
         }
       };
 
-    function WF(FF) {
-      return "string" !== typeof FF ? FF : Object.hasOwn(vF, FF) ? vF[FF] : null
+    function IV(VV) {
+      return "string" !== typeof VV ? VV : Object.hasOwn(fV, VV) ? fV[VV] : null
     }
 
-    function tF(FF, jF, pF) {
-      return Math.min(pF, Math.max(jF, FF))
+    function SV(VV, XV, PV) {
+      return Math.min(PV, Math.max(XV, VV))
     }
 
-    function KF(FF) {
-      const jF = tF(FF.durationMs, 10, 500),
-        pF = tF(FF.attackMs, 0, jF),
+    function gV(VV) {
+      const XV = SV(VV.durationMs, 10, 500),
+        PV = SV(VV.attackMs, 0, XV),
         {
-          intonation: oF
-        } = FF;
+          intonation: pV
+        } = VV;
       return {
-        waveform: HF.includes(FF.waveform) ? FF.waveform : "sine",
-        pitchHz: tF(FF.pitchHz, 20, 4e3),
-        glideSemitones: tF(FF.glideSemitones, -24, 24),
-        durationMs: jF,
-        attackMs: pF,
-        releaseMs: tF(FF.releaseMs, 0, jF - pF),
-        lowpassHz: null === FF.lowpassHz ? null : tF(FF.lowpassHz, 20, 2e4),
-        volume: tF(FF.volume, 0, 2),
+        waveform: tV.includes(VV.waveform) ? VV.waveform : "sine",
+        pitchHz: SV(VV.pitchHz, 20, 4e3),
+        glideSemitones: SV(VV.glideSemitones, -24, 24),
+        durationMs: XV,
+        attackMs: PV,
+        releaseMs: SV(VV.releaseMs, 0, XV - PV),
+        lowpassHz: null === VV.lowpassHz ? null : SV(VV.lowpassHz, 20, 2e4),
+        volume: SV(VV.volume, 0, 2),
         intonation: {
-          variationSemitones: tF(oF.variationSemitones, 0, 6),
-          declineSemitones: tF(oF.declineSemitones, 0, 12),
-          questionRiseSemitones: tF(oF.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: tF(oF.exclaimLiftSemitones, 0, 12)
+          variationSemitones: SV(pV.variationSemitones, 0, 6),
+          declineSemitones: SV(pV.declineSemitones, 0, 12),
+          questionRiseSemitones: SV(pV.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: SV(pV.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: tF(FF.syllableMs, 25, 200)
+        syllableMs: SV(VV.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

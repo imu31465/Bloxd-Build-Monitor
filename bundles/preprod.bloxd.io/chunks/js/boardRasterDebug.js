@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  5963: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => tF,
-      d: () => KF,
-      h: () => gF,
-      l: () => WF,
-      n: () => iF,
-      q: () => lF
+  6116: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => SV,
+      c: () => gV,
+      e: () => bV,
+      f: () => IV,
+      g: () => kV,
+      k: () => LV
     });
-    var HF = pF(1518),
-      oF = pF(5972);
-    const vF = "skyblock_hub";
+    var tV = PV(1559),
+      pV = PV(6122);
+    const fV = "skyblock_hub";
 
-    function WF() {
-      var FF;
-      const jF = (0, HF.b)();
-      return jF.gameNameWithVariation !== vF || null === jF.websocketUrl ? null : `${jF.websocketUrl} ${null!==(FF=jF.lobbyName)&&void 0!==FF?FF:""}`
+    function IV() {
+      var VV;
+      const XV = (0, tV.d)();
+      return XV.gameNameWithVariation !== fV || null === XV.websocketUrl ? null : `${XV.websocketUrl} ${null!==(VV=XV.lobbyName)&&void 0!==VV?VV:""}`
     }
-    const tF = new Map([
+    const SV = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      KF = "other",
-      zF = new Map;
-    let CF = null,
-      qF = new Map;
+      gV = "other",
+      jV = new Map;
+    let ZV = null,
+      cV = new Map;
 
-    function gF() {
-      zF.clear(), CF = null
+    function bV() {
+      jV.clear(), ZV = null
     }
 
-    function iF(FF, jF, pF, HF) {
-      var vF, gF;
-      const iF = WF();
-      if (null === iF) return;
-      iF !== CF && (zF.clear(), CF = iF);
-      const lF = (0, oF.k)(FF, {}),
-        sF = "string" === typeof lF.opts ? lF.opts : null,
-        ZF = "string" === typeof lF.top ? lF.top : null,
-        yF = JSON.stringify(null !== (vF = lF.around) && void 0 !== vF ? vF : null),
-        JF = function(FF) {
-          var jF;
-          const pF = null === (jF = (0, oF.k)(FF, null)) || void 0 === jF ? void 0 : jF.leaderboard;
-          return "string" === typeof pF ? pF : ""
-        }(sF),
-        RF = null !== (gF = tF.get(JF)) && void 0 !== gF ? gF : KF;
-      let DF = qF.get(RF);
-      void 0 === DF && (DF = {
+    function kV(VV, XV, PV, tV) {
+      var fV, bV;
+      const kV = IV();
+      if (null === kV) return;
+      kV !== ZV && (jV.clear(), ZV = kV);
+      const LV = (0, pV.m)(VV, {}),
+        TV = "string" === typeof LV.opts ? LV.opts : null,
+        wV = "string" === typeof LV.top ? LV.top : null,
+        nV = JSON.stringify(null !== (fV = LV.around) && void 0 !== fV ? fV : null),
+        eV = function(VV) {
+          var XV;
+          const PV = null === (XV = (0, pV.m)(VV, null)) || void 0 === XV ? void 0 : XV.leaderboard;
+          return "string" === typeof PV ? PV : ""
+        }(TV),
+        sV = null !== (bV = SV.get(eV)) && void 0 !== bV ? bV : gV;
+      let YV = cV.get(sV);
+      void 0 === YV && (YV = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, qF.set(RF, DF)), DF.rasters++, DF.pixels += jF * pF, DF.ms += HF;
-      const hF = zF.get(JF);
-      void 0 === hF ? DF.first++ : hF.text === FF ? DF.same++ : hF.top !== ZF ? DF.top++ : hF.around !== yF ? DF.around++ : DF.opts++, zF.set(JF, {
-        text: FF,
-        top: ZF,
-        around: yF
+      }, cV.set(sV, YV)), YV.rasters++, YV.pixels += XV * PV, YV.ms += tV;
+      const UV = jV.get(eV);
+      void 0 === UV ? YV.first++ : UV.text === VV ? YV.same++ : UV.top !== wV ? YV.top++ : UV.around !== nV ? YV.around++ : YV.opts++, jV.set(eV, {
+        text: VV,
+        top: wV,
+        around: nV
       })
     }
 
-    function lF() {
-      const FF = qF;
-      return qF = new Map, FF
+    function LV() {
+      const VV = cV;
+      return cV = new Map, VV
     }
   },
-  5961: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      startBoardRasterDebug: () => sF
+  6114: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      startBoardRasterDebug: () => TV
     });
-    var HF = pF(5963);
-    const oF = 6e4,
-      vF = 5,
-      WF = [...HF.b.values(), HF.d];
-    var tF = pF(4155);
-    const KF = 1e3,
-      zF = [];
-    let CF = 0,
-      qF = 0,
-      gF = 0,
-      iF = 0,
-      lF = !1;
+    var tV = PV(6116);
+    const pV = 6e4,
+      fV = 5,
+      IV = [...tV.b.values(), tV.c];
+    var SV = PV(4265);
+    const gV = 1e3,
+      jV = [];
+    let ZV = 0,
+      cV = 0,
+      bV = 0,
+      kV = 0,
+      LV = !1;
 
-    function sF() {
-      (0, tF.u)() && (0, tF.C)((() => {
-        yF(), JF()
-      })), iF = Date.now(), document.addEventListener("visibilitychange", (() => {
-        lF ||= document.hidden
-      })), setInterval(ZF, KF)
+    function TV() {
+      (0, SV.s)() && (0, SV.A)((() => {
+        nV(), eV()
+      })), kV = Date.now(), document.addEventListener("visibilitychange", (() => {
+        LV ||= document.hidden
+      })), setInterval(wV, gV)
     }
 
-    function ZF() {
-      const FF = Date.now(),
-        jF = Math.max(0, FF - iF);
-      iF = FF;
-      const pF = lF || document.hidden;
-      if (lF = document.hidden, null === (0, HF.l)()) return yF(), void(0, HF.h)();
-      qF += jF, pF && (gF += jF), qF >= oF && yF()
+    function wV() {
+      const VV = Date.now(),
+        XV = Math.max(0, VV - kV);
+      kV = VV;
+      const PV = LV || document.hidden;
+      if (LV = document.hidden, null === (0, tV.f)()) return nV(), void(0, tV.e)();
+      cV += XV, PV && (bV += XV), cV >= pV && nV()
     }
 
-    function yF() {
-      const FF = (0, HF.q)();
-      if (0 === FF.size && (0 === qF || gF >= qF)) return qF = 0, void(gF = 0);
-      const jF = function(FF) {
+    function nV() {
+      const VV = (0, tV.k)();
+      if (0 === VV.size && (0 === cV || bV >= cV)) return cV = 0, void(bV = 0);
+      const XV = function(VV) {
         let {
-          minute: jF,
-          hubMs: pF,
-          hiddenMs: HF,
-          counts: oF
-        } = FF;
-        const vF = [`boards v1 min=${jF} hubS=${Math.round(pF/1e3)} hidS=${Math.round(HF/1e3)}`];
-        for (const tF of WF) {
-          const FF = oF.get(tF);
-          if (void 0 === FF || 0 === FF.rasters) continue;
-          const jF = (FF.pixels / 1e6).toFixed(1);
-          vF.push(`${tF}=${FF.rasters}/${FF.first}/${FF.same}/${FF.top}/${FF.around}/${FF.opts}/${jF}/${Math.round(FF.ms)}`)
+          minute: XV,
+          hubMs: PV,
+          hiddenMs: tV,
+          counts: pV
+        } = VV;
+        const fV = [`boards v1 min=${XV} hubS=${Math.round(PV/1e3)} hidS=${Math.round(tV/1e3)}`];
+        for (const SV of IV) {
+          const VV = pV.get(SV);
+          if (void 0 === VV || 0 === VV.rasters) continue;
+          const XV = (VV.pixels / 1e6).toFixed(1);
+          fV.push(`${SV}=${VV.rasters}/${VV.first}/${VV.same}/${VV.top}/${VV.around}/${VV.opts}/${XV}/${Math.round(VV.ms)}`)
         }
-        return 1 === vF.length && vF.push("none"), vF.join(" ")
+        return 1 === fV.length && fV.push("none"), fV.join(" ")
       }({
-        minute: CF,
-        hubMs: qF,
-        hiddenMs: gF,
-        counts: FF
+        minute: ZV,
+        hubMs: cV,
+        hiddenMs: bV,
+        counts: VV
       });
-      CF++, qF = 0, gF = 0, (0, tF.u)() ? (zF.push(jF), zF.length >= vF && JF()) : (0, tF.m)("boards", jF)
+      ZV++, cV = 0, bV = 0, (0, SV.s)() ? (jV.push(XV), jV.length >= fV && eV()) : (0, SV.i)("boards", XV)
     }
 
-    function JF() {
-      for (const FF of zF.splice(0))(0, tF.m)("boards", FF)
+    function eV() {
+      for (const VV of jV.splice(0))(0, SV.i)("boards", VV)
     }
   },
-  5972: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => sF,
-      d: () => lF,
-      h: () => gF,
-      k: () => CF,
-      n: () => qF
+  6122: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => TV,
+      g: () => LV,
+      j: () => bV,
+      m: () => ZV,
+      p: () => cV
     });
-    var HF = pF(3120),
-      oF = pF(362);
-    const vF = 1024,
-      WF = 1536,
-      tF = 2 * HF.k + 1,
-      KF = new Intl.NumberFormat("en", {
+    var tV = PV(3333),
+      pV = PV(411);
+    const fV = 1024,
+      IV = 1536,
+      SV = 2 * tV.i + 1,
+      gV = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      zF = 1.5;
+      jV = 1.5;
 
-    function CF(FF, jF, pF) {
-      if ("string" !== typeof FF) return jF;
+    function ZV(VV, XV, PV) {
+      if ("string" !== typeof VV) return XV;
       try {
-        const pF = JSON.parse(FF);
-        return pF && "object" === typeof pF ? pF : jF
-      } catch (HF) {
-        return void 0 !== pF && console.error(`Couldn't parse ${pF}`, HF), jF
+        const PV = JSON.parse(VV);
+        return PV && "object" === typeof PV ? PV : XV
+      } catch (tV) {
+        return void 0 !== PV && console.error(`Couldn't parse ${PV}`, tV), XV
       }
     }
 
-    function qF(FF) {
-      return CF(FF, null, "a leaderboard's rows")
+    function cV(VV) {
+      return ZV(VV, null, "a leaderboard's rows")
     }
 
-    function gF(FF, jF) {
-      var pF, HF;
-      return null !== jF && void 0 !== jF ? jF : {
-        status: null !== (pF = FF.status) && void 0 !== pF ? pF : "loading",
-        entries: null !== (HF = FF.entries) && void 0 !== HF ? HF : []
+    function bV(VV, XV) {
+      var PV, tV;
+      return null !== XV && void 0 !== XV ? XV : {
+        status: null !== (PV = VV.status) && void 0 !== PV ? PV : "loading",
+        entries: null !== (tV = VV.entries) && void 0 !== tV ? tV : []
       }
     }
 
-    function iF(FF, jF) {
-      return "number" === typeof FF && Number.isFinite(FF) && FF > 0 ? FF : jF
+    function kV(VV, XV) {
+      return "number" === typeof VV && Number.isFinite(VV) && VV > 0 ? VV : XV
     }
 
-    function lF(FF, jF) {
-      const pF = iF(FF.size, 1);
-      let HF = iF(FF.width, iF(2.5 * pF, 2.5)),
-        oF = iF(FF.height, iF(3.75 * pF, 3.75));
-      Number.isFinite(vF * oF / HF) && Number.isFinite(WF * HF / oF) || (HF = 2.5, oF = 3.75);
-      const tF = oF / HF,
-        KF = Math.max(1, Math.min(vF, jF / tF));
+    function LV(VV, XV) {
+      const PV = kV(VV.size, 1);
+      let tV = kV(VV.width, kV(2.5 * PV, 2.5)),
+        pV = kV(VV.height, kV(3.75 * PV, 3.75));
+      Number.isFinite(fV * pV / tV) && Number.isFinite(IV * tV / pV) || (tV = 2.5, pV = 3.75);
+      const SV = pV / tV,
+        gV = Math.max(1, Math.min(fV, XV / SV));
       return {
-        width: HF,
-        height: oF,
-        layoutWidth: Math.max(vF, WF / tF),
-        layoutHeight: Math.max(WF, vF * tF),
-        pixelWidth: Math.round(KF),
-        pixelHeight: Math.round(Math.max(1, Math.min(jF, KF * tF)))
+        width: tV,
+        height: pV,
+        layoutWidth: Math.max(fV, IV / SV),
+        layoutHeight: Math.max(IV, fV * SV),
+        pixelWidth: Math.round(gV),
+        pixelHeight: Math.round(Math.max(1, Math.min(XV, gV * SV)))
       }
     }
 
-    function sF(FF, jF, pF, WF, CF, qF) {
-      FF.setTransform(1, 0, 0, 1, 0, 0), FF.fillStyle = oF.H.defaultNameTagBackground, FF.fillRect(0, 0, jF, pF), FF.scale(jF / WF.layoutWidth, pF / WF.layoutHeight), FF.translate((WF.layoutWidth - vF) / 2, 0),
-        function(FF, jF, pF, vF) {
-          var WF, CF, qF, gF;
+    function TV(VV, XV, PV, IV, ZV, cV) {
+      VV.setTransform(1, 0, 0, 1, 0, 0), VV.fillStyle = pV.L.defaultNameTagBackground, VV.fillRect(0, 0, XV, PV), VV.scale(XV / IV.layoutWidth, PV / IV.layoutHeight), VV.translate((IV.layoutWidth - fV) / 2, 0),
+        function(VV, XV, PV, fV) {
+          var IV, ZV, cV, bV;
           const {
-            top: iF,
-            around: lF,
-            showPlayerText: sF,
-            localPlayerDbId: JF
-          } = pF, {
-            whiteUiText: RF,
-            grayUiText: DF,
-            yellowUiText: hF
-          } = oF.H;
-          FF.textBaseline = "middle";
-          const bF = function(jF, pF, HF, oF, vF, WF) {
-              let tF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              FF.font = `bold ${oF}px 'Jetbrains Mono', monospace`, FF.fillStyle = vF, FF.textAlign = tF;
-              let KF = jF.replace(/[\r\n\t]/g, " ");
-              if (FF.measureText(KF).width > WF) {
-                for (; KF.length > 0 && FF.measureText(`${KF}\u2026`).width > WF;) KF = KF.slice(0, -1);
-                KF += "\u2026"
+            top: kV,
+            around: LV,
+            showPlayerText: TV,
+            localPlayerDbId: eV
+          } = PV, {
+            whiteUiText: sV,
+            grayUiText: YV,
+            yellowUiText: UV
+          } = pV.L;
+          VV.textBaseline = "middle";
+          const CV = function(XV, PV, tV, pV, fV, IV) {
+              let SV = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              VV.font = `bold ${pV}px 'Jetbrains Mono', monospace`, VV.fillStyle = fV, VV.textAlign = SV;
+              let gV = XV.replace(/[\r\n\t]/g, " ");
+              if (VV.measureText(gV).width > IV) {
+                for (; gV.length > 0 && VV.measureText(`${gV}\u2026`).width > IV;) gV = gV.slice(0, -1);
+                gV += "\u2026"
               }
-              FF.fillText(KF, pF, HF)
+              VV.fillText(gV, PV, tV)
             },
-            OF = jF => {
-              FF.fillStyle = RF, FF.globalAlpha = .15, FF.fillRect(24, jF, 976, 2), FF.globalAlpha = 1
+            lV = XV => {
+              VV.fillStyle = sV, VV.globalAlpha = .15, VV.fillRect(24, XV, 976, 2), VV.globalAlpha = 1
             },
-            YF = null === JF ? null : (0, oF.yc)(JF),
-            XF = FF => null !== YF && FF.playerHash === YF,
-            QF = ZF(iF.entries, HF.o),
-            mF = "ready" === iF.status && QF.length > 0,
-            IF = null === lF ? [] : ZF(lF.entries, tF),
-            MF = QF.some(XF),
-            TF = null === lF ? null : function(FF) {
-              const jF = FF;
-              if (!jF || !Number.isFinite(jF.rank) || !Number.isFinite(jF.tied) || !Number.isFinite(jF.total)) return null;
-              return jF
-            }(lF.standing),
-            LF = IF.find(XF),
-            xF = QF.find(XF),
-            fF = null === TF || void 0 === LF ? null : {
-              value: LF.value,
-              rank: TF.rank
+            EV = null === eV ? null : (0, pV.Dc)(eV),
+            OV = VV => null !== EV && VV.playerHash === EV,
+            FV = wV(kV.entries, tV.k),
+            KV = "ready" === kV.status && FV.length > 0,
+            rV = null === LV ? [] : wV(LV.entries, SV),
+            WV = FV.some(OV),
+            dV = null === LV ? null : function(VV) {
+              const XV = VV;
+              if (!XV || !Number.isFinite(XV.rank) || !Number.isFinite(XV.tied) || !Number.isFinite(XV.total)) return null;
+              return XV
+            }(LV.standing),
+            aV = rV.find(OV),
+            iV = FV.find(OV),
+            zV = null === dV || void 0 === aV ? null : {
+              value: aV.value,
+              rank: dV.rank
             },
-            aF = yF(QF, void 0 === xF || xF.value === (null === fF || void 0 === fF ? void 0 : fF.value) ? fF : null),
-            VF = yF(IF, fF),
-            EF = (FF, jF) => {
-              const pF = FF.findIndex(XF);
-              return pF >= 0 ? jF[pF] : null
+            uV = nV(FV, void 0 === iV || iV.value === (null === zV || void 0 === zV ? void 0 : zV.value) ? zV : null),
+            vV = nV(rV, zV),
+            DV = (VV, XV) => {
+              const PV = VV.findIndex(OV);
+              return PV >= 0 ? XV[PV] : null
             },
-            dF = null !== (WF = null !== (CF = null === TF || void 0 === TF ? void 0 : TF.rank) && void 0 !== CF ? CF : EF(IF, VF)) && void 0 !== WF ? WF : EF(QF, aF);
-          FF.font = "bold 34px 'Jetbrains Mono', monospace";
-          const nF = [...mF ? aF : [], ...MF ? [] : VF],
-            BF = Math.min(280, Math.max(0, ...nF.map((jF => FF.measureText(KF.format(jF)).width)))),
-            AF = BF <= 80,
-            UF = AF ? 80 : 32 + BF,
-            eF = AF ? 148 : UF + 28,
-            GF = 660 - eF;
-          bF(`TOP ${HF.o}  /  ALL TIME`, 24, 52, 28, DF, 976), bF(sF ? String(null !== (qF = jF.title) && void 0 !== qF ? qF : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, RF, 976), bF("RANK", 32, 174, 28, DF, eF - 40), bF("PLAYER", eF, 174, 28, DF, GF), bF(sF ? String(null !== (gF = jF.scoreLabel) && void 0 !== gF ? gF : "Score").slice(0, 24) : "Score", 992, 174, 28, DF, 304, "right"), OF(202);
-          const SF = (vF - 232) / (HF.o + zF + tF),
-            wF = 208 + HF.o * SF,
-            cF = wF + zF * SF,
-            uF = (jF, pF, HF, oF) => {
-              const vF = XF(jF);
-              FF.fillStyle = vF ? hF : RF, FF.globalAlpha = vF ? .15 : oF ? .035 : 0, FF.fillRect(24, HF - SF / 2 + 1, 976, SF - 2), FF.globalAlpha = 1;
-              const WF = vF ? hF : RF;
-              bF(KF.format(pF), UF, HF, 34, WF, AF ? 80 : BF, AF ? "center" : "right"), bF(sF ? String(jF.name).slice(0, 64) : "Player", eF, HF, 34, WF, GF);
-              const tF = KF.format(jF.value);
-              bF(FF.measureText(tF).width > 304 ? jF.value.toExponential(6) : tF, 992, HF, 34, WF, 304, "right")
+            BV = null !== (IV = null !== (ZV = null === dV || void 0 === dV ? void 0 : dV.rank) && void 0 !== ZV ? ZV : DV(rV, vV)) && void 0 !== IV ? IV : DV(FV, uV);
+          VV.font = "bold 34px 'Jetbrains Mono', monospace";
+          const QV = [...KV ? uV : [], ...WV ? [] : vV],
+            oV = Math.min(280, Math.max(0, ...QV.map((XV => VV.measureText(gV.format(XV)).width)))),
+            hV = oV <= 80,
+            qV = hV ? 80 : 32 + oV,
+            GV = hV ? 148 : qV + 28,
+            JV = 660 - GV;
+          CV(`TOP ${tV.k}  /  ALL TIME`, 24, 52, 28, YV, 976), CV(TV ? String(null !== (cV = XV.title) && void 0 !== cV ? cV : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, sV, 976), CV("RANK", 32, 174, 28, YV, GV - 40), CV("PLAYER", GV, 174, 28, YV, JV), CV(TV ? String(null !== (bV = XV.scoreLabel) && void 0 !== bV ? bV : "Score").slice(0, 24) : "Score", 992, 174, 28, YV, 304, "right"), lV(202);
+          const NV = (fV - 232) / (tV.k + jV + SV),
+            RV = 208 + tV.k * NV,
+            MV = RV + jV * NV,
+            AV = (XV, PV, tV, pV) => {
+              const fV = OV(XV);
+              VV.fillStyle = fV ? UV : sV, VV.globalAlpha = fV ? .15 : pV ? .035 : 0, VV.fillRect(24, tV - NV / 2 + 1, 976, NV - 2), VV.globalAlpha = 1;
+              const IV = fV ? UV : sV;
+              CV(gV.format(PV), qV, tV, 34, IV, hV ? 80 : oV, hV ? "center" : "right"), CV(TV ? String(XV.name).slice(0, 64) : "Player", GV, tV, 34, IV, JV);
+              const SV = gV.format(XV.value);
+              CV(VV.measureText(SV).width > 304 ? XV.value.toExponential(6) : SV, 992, tV, 34, IV, 304, "right")
             };
-          if (mF)
-            for (const [HF, oF] of QF.entries()) uF(oF, aF[HF], 208 + (HF + .5) * SF, HF % 2 === 0);
+          if (KV)
+            for (const [tV, pV] of FV.entries()) AV(pV, uV[tV], 208 + (tV + .5) * NV, tV % 2 === 0);
           else {
-            const FF = "error" === iF.status,
-              jF = FF ? "Couldn't load leaderboard" : "ready" === iF.status ? "No scores yet" : "Loading leaderboard\u2026",
-              pF = FF ? "Trying again shortly" : "ready" === iF.status ? "Be the first on the board!" : "Fetching the top players",
-              HF = (208 + wF) / 2;
-            bF(jF, 512, HF - 28, 40, FF ? oF.H.redUiText : RF, 960, "center"), bF(pF, 512, HF + 27, 30, DF, 960, "center")
+            const VV = "error" === kV.status,
+              XV = VV ? "Couldn't load leaderboard" : "ready" === kV.status ? "No scores yet" : "Loading leaderboard\u2026",
+              PV = VV ? "Trying again shortly" : "ready" === kV.status ? "Be the first on the board!" : "Fetching the top players",
+              tV = (208 + RV) / 2;
+            CV(XV, 512, tV - 28, 40, VV ? pV.L.redUiText : sV, 960, "center"), CV(PV, 512, tV + 27, 30, YV, 960, "center")
           }
-          const rF = wF + zF * SF / 2;
-          if (null === dF) OF(rF);
+          const yV = RV + jV * NV / 2;
+          if (null === BV) lV(yV);
           else {
-            const jF = null === TF ? 0 : TF.tied - 1,
-              pF = `YOUR RANK #${KF.format(dF)}${null===TF?"":` of ${KF.format(TF.total)}`}`;
-            FF.font = "bold 36px 'Jetbrains Mono', monospace";
-            const HF = Math.max(20, Math.min(36, Math.floor(34560 / FF.measureText(pF).width)));
-            bF(pF, 512, rF - (jF > 0 ? 15 : 0), HF, hF, 960, "center"), jF > 0 && bF(`Tied with ${KF.format(jF)} other${1===jF?"":"s"}`, 512, rF + 24, 24, DF, 960, "center")
+            const XV = null === dV ? 0 : dV.tied - 1,
+              PV = `YOUR RANK #${gV.format(BV)}${null===dV?"":` of ${gV.format(dV.total)}`}`;
+            VV.font = "bold 36px 'Jetbrains Mono', monospace";
+            const tV = Math.max(20, Math.min(36, Math.floor(34560 / VV.measureText(PV).width)));
+            CV(PV, 512, yV - (XV > 0 ? 15 : 0), tV, UV, 960, "center"), XV > 0 && CV(`Tied with ${gV.format(XV)} other${1===XV?"":"s"}`, 512, yV + 24, 24, YV, 960, "center")
           }
-          if (null === lF) return;
-          const kF = cF + tF * SF / 2;
-          if (MF) bF(`You're in the top ${HF.o}!`, 512, kF, 40, hF, 960, "center");
-          else if (0 === IF.length) bF("You're not on this board yet", 512, kF, 34, DF, 960, "center");
+          if (null === LV) return;
+          const xV = MV + SV * NV / 2;
+          if (WV) CV(`You're in the top ${tV.k}!`, 512, xV, 40, UV, 960, "center");
+          else if (0 === rV.length) CV("You're not on this board yet", 512, xV, 34, YV, 960, "center");
           else
-            for (const [HF, oF] of IF.entries()) uF(oF, VF[HF], cF + (HF + .5) * SF, HF % 2 === 0)
-        }(FF, CF, qF, WF.layoutHeight)
+            for (const [tV, pV] of rV.entries()) AV(pV, vV[tV], MV + (tV + .5) * NV, tV % 2 === 0)
+        }(VV, ZV, cV, IV.layoutHeight)
     }
 
-    function ZF(FF, jF) {
-      return Array.isArray(FF) ? FF.slice(0, jF).filter((FF => FF && Number.isFinite(FF.rank) && Number.isFinite(FF.value))) : []
+    function wV(VV, XV) {
+      return Array.isArray(VV) ? VV.slice(0, XV).filter((VV => VV && Number.isFinite(VV.rank) && Number.isFinite(VV.value))) : []
     }
 
-    function yF(FF, jF) {
-      const pF = [];
-      let HF = !1;
-      return FF.forEach(((oF, vF) => {
-        if (null !== jF && oF.value === jF.value) return void pF.push(jF.rank);
-        const WF = vF > 0 && oF.value === FF[vF - 1].value;
-        WF || (HF = 0 === vF && 1 !== oF.rank), pF.push(WF && !HF ? pF[vF - 1] : oF.rank)
-      })), pF
+    function nV(VV, XV) {
+      const PV = [];
+      let tV = !1;
+      return VV.forEach(((pV, fV) => {
+        if (null !== XV && pV.value === XV.value) return void PV.push(XV.rank);
+        const IV = fV > 0 && pV.value === VV[fV - 1].value;
+        IV || (tV = 0 === fV && 1 !== pV.rank), PV.push(IV && !tV ? PV[fV - 1] : pV.rank)
+      })), PV
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

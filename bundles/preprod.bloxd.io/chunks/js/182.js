@@ -1,857 +1,1118 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  38984: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => ZF,
-      h: () => yF,
-      j: () => gF,
-      k: () => qF
+  44221: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => kV,
+      i: () => jV,
+      k: () => cV,
+      m: () => ZV,
+      q: () => bV
     });
-    var HF = pF(36028),
-      oF = pF(3581),
-      vF = pF(3590),
-      WF = pF(10248),
-      tF = pF(1659),
-      KF = pF(51),
-      zF = pF(68),
-      CF = pF(1429);
-
-    function qF() {
-      var FF;
-      return (0, tF.j)(oF.g, (0, oF.B)()), (0, CF.jsx)(CF.Fragment, {
-        children: null === (FF = (0, oF.B)()) || void 0 === FF ? void 0 : FF.content
-      })
+    var tV = PV(1379),
+      pV = PV(3413),
+      fV = PV(40042),
+      IV = PV(40421);
+    class SV {
+      constructor(VV, XV) {
+        this.pose = VV, this.nodes = void 0, this.nodes = VV.boneNames.map((VV => XV.get(VV)))
+      }
+      write(VV) {
+        this.pose.pose(VV), (0, IV.t)(this.pose, this.nodes)
+      }
     }
 
-    function gF(FF) {
-      var jF;
+    function gV(VV) {
+      VV.unfreezeWorldMatrix();
+      for (const XV of VV.getChildren()) gV(XV)
+    }
+    async function jV(VV, XV, PV, tV) {
       let {
-        show: pF
-      } = FF;
-      (0, tF.j)(oF.g, (0, oF.B)());
-      const zF = null === (jF = (0, oF.B)()) || void 0 === jF ? void 0 : jF.menu;
-      return (0, KF.useEffect)((() => {
-        var FF;
-        pF || (null === zF || void 0 === zF || null === (FF = zF.onClose) || void 0 === FF || FF.call(zF), (0, vF.o)())
-      }), [pF, zF]), (0, KF.useEffect)((() => pF ? (0, WF.g)(vF.u, vF.f) : void 0), [pF]), (0, CF.jsx)(HF.b, {
-        showing: pF,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === zF || void 0 === zF ? void 0 : zF.content
-      })
-    }
-    const iF = new Map,
-      lF = new Set;
-
-    function sF(FF, jF) {
-      jF ? iF.set(FF, jF) : iF.delete(FF);
-      for (const pF of lF) pF()
+        keepTransforms: pV,
+        backFaceCulling: IV
+      } = tV;
+      const SV = await (0, fV.j)(XV, VV),
+        jV = (0, fV.e)(null !== PV && void 0 !== PV ? PV : XV, VV, void 0, IV);
+      (0, fV.l)(SV, jV, {
+        keepTransforms: pV,
+        backFaceCulling: IV,
+        onProcessedMesh: XV => {
+          VV.YfV(XV, !1), XV.isVisible = !1
+        }
+      });
+      for (const fV of SV.rootNodes) gV(fV);
+      return SV
     }
 
-    function ZF(FF) {
-      let {
-        placement: jF = "bottom"
-      } = FF;
-      const pF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => {
-        const FF = pF.current;
-        return sF(jF, FF), () => {
-          iF.get(jF) === FF && sF(jF, null)
-        }
-      }), [jF]), (0, CF.jsx)("div", {
-        ref: pF,
-        id: `clientGameHud-${jF}`,
-        style: {
-          display: "contents"
-        }
-      })
+    function ZV(VV, XV) {
+      for (const PV of [VV, ...VV.getChildMeshes()]) "isVisible" in PV && (PV.isVisible = XV)
     }
 
-    function yF(FF) {
-      let {
-        children: jF,
-        placement: pF = "bottom"
-      } = FF;
-      const [HF, oF] = (0, KF.useState)((() => {
-        var FF;
-        return null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null
-      }));
-      return (0, KF.useEffect)((() => {
-        const FF = () => {
-          var FF;
-          oF(null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null)
-        };
-        return lF.add(FF), FF(), () => {
-          lF.delete(FF)
-        }
-      }), [pF]), HF ? (0, zF.createPortal)(jF, HF) : null
+    function cV(VV) {
+      const XV = new Map;
+      for (const PV of VV.getNodes()) XV.set(PV.name, PV);
+      return XV
+    }
+
+    function bV(VV, XV, PV, tV) {
+      ZV(VV, !0), (0, fV.s)(VV, XV.overlayColour), PV.attachTransformNode(VV, tV, PV.getNamedNode(tV, XV.destNode))
+    }
+    class kV {
+      constructor(VV, XV, PV) {
+        this.RT = VV, this.thinInstMgr = XV, this.ZN = PV, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+      }
+      loadModel(VV, XV, PV) {
+        const tV = (0, fV.h)(VV, XV);
+        return tV in this.modelCache || (this.modelCache[tV] = (async () => {
+          try {
+            const tV = cV(await jV(this.RT, VV, XV, {
+                keepTransforms: void 0 !== PV,
+                backFaceCulling: !1
+              })),
+              pV = void 0 === PV ? null : (0, IV.m)(PV, (VV => {
+                const XV = tV.get(VV);
+                return XV ? (0, IV.i)(XV) : null
+              }));
+            return {
+              nodesByName: tV,
+              bones: null === pV ? null : new SV(pV, tV)
+            }
+          } catch (pV) {
+            throw delete this.modelCache[tV], console.error(`Failed to load preview attachment ${tV}:`, pV), pV
+          }
+        })()), this.modelCache[tV]
+      }
+      async update(VV, XV) {
+        var PV;
+        const {
+          thinInstMgr: fV,
+          ZN: IV
+        } = this;
+        this.cosmeticNames[VV] = XV;
+        const SV = this.attachmentsByType[VV];
+        if (SV)
+          for (const {
+              mesh: pV,
+              destNode: jV,
+              bones: cV
+            }
+            of SV) {
+            null !== cV && (0, tV.gb)(this.shownBones, cV), ZV(pV, !1);
+            const VV = fV.getNamedNode(IV, jV);
+            fV.detachTransformNodeIfFound(pV, IV, VV)
+          }
+        this.attachmentsByType[VV] = [];
+        const gV = (0, pV.o)(VV, XV);
+        if (null !== gV && void 0 !== gV && null !== (PV = gV.attachments) && void 0 !== PV && PV.length)
+          for (const tV of gV.attachments) {
+            let PV;
+            try {
+              PV = await this.loadModel(tV.modelGlb, tV.texture, tV.animation)
+            } catch {
+              continue
+            }
+            if (this.cosmeticNames[VV] !== XV) return;
+            const pV = PV.nodesByName.get(tV.modelNode);
+            pV ? (bV(pV, tV, fV, IV), this.attachmentsByType[VV].push({
+              mesh: pV,
+              destNode: tV.destNode,
+              bones: PV.bones
+            }), null !== PV.bones && this.shownBones.push(PV.bones)) : console.error(`Preview attachment node ${tV.modelNode} not found in ${tV.modelGlb}`)
+          }
+      }
+      writePoses(VV) {
+        for (const XV of this.shownBones) XV.write(VV)
+      }
     }
   },
-  10248: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF,
-      g: () => oF
+  44177: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      openMobLineupPreview: () => RV,
+      openMobPreview: () => NV,
+      openPetPreview: () => MV
     });
-    let HF = null;
-    const oF = function(FF) {
-        const jF = {
-          cycle: FF,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+    var tV = PV(43156),
+      pV = PV(43428),
+      fV = PV(44186),
+      IV = PV(40082),
+      SV = PV(39964),
+      gV = PV(43570),
+      jV = PV(44214),
+      ZV = PV(41402),
+      cV = PV(40038),
+      bV = PV(40021),
+      kV = PV(39958),
+      LV = PV(41293),
+      TV = PV(41285),
+      wV = PV(40993),
+      nV = PV(40042),
+      eV = PV(2718),
+      sV = PV(44221),
+      YV = PV(3413);
+    const UV = new Map;
+
+    function CV(VV, XV) {
+      const PV = function(VV) {
+        return VV.flatMap((VV => {
+          var XV;
+          let [PV, tV] = VV;
+          const pV = void 0 === tV || null === (XV = (0, YV.o)(PV, tV)) || void 0 === XV ? void 0 : XV.attachments;
+          return null !== pV && void 0 !== pV ? pV : []
+        }))
+      }(XV).map((XV => function(VV, XV) {
+        let {
+          modelGlb: PV,
+          texture: tV,
+          animation: pV
+        } = XV;
+        const fV = void 0 !== pV,
+          IV = `${(0,nV.h)(PV,tV)}|${fV}`;
+        let SV = UV.get(IV);
+        return SV || (SV = (0, sV.i)(VV, PV, tV, {
+          keepTransforms: fV,
+          backFaceCulling: !1
+        }).then(sV.k, (VV => {
+          throw UV.delete(IV), VV
+        })), UV.set(IV, SV)), SV
+      }(VV, XV).then((VV => ({
+        attachment: XV,
+        nodes: VV
+      })), (VV => (console.error(`Mob preview: could not load ${XV.modelGlb}`, VV), null)))));
+      return Promise.all(PV).then((VV => VV.filter((VV => null !== VV))))
+    }
+    var lV = PV(41044),
+      EV = PV(41014),
+      OV = PV(40676),
+      FV = PV(40504);
+    PV(44225), PV(43797), PV(44230);
+    const KV = 22,
+      rV = 13,
+      WV = Math.PI - Math.PI / 16,
+      dV = 6,
+      aV = Math.PI / 4;
+    let iV = null;
+    const zV = {},
+      uV = new Map;
+
+    function vV() {
+      if (null !== iV) return iV;
+      const VV = document.createElement("canvas");
+      VV.classList.add("MobPreviewCanvas");
+      const XV = new tV.d(VV, !0, {
+        preserveDrawingBuffer: !0
+      });
+      XV.UfV = (0, eV.f)().Fc.engine.UfV;
+      const PV = new pV.c(XV);
+      PV.clearColor = new IV.c(0, 0, 0, 0), PV.ambientColor = new IV.Color3(1, 1, 1);
+      const jV = new fV.c("gn", Math.PI / 2, Math.PI / 2, KV, SV.hL.Zero(), PV),
+        ZV = new gV.c("light", new SV.hL(-.1, 1, -.3), PV);
+      return ZV.diffuse = new IV.Color3(1, 1, 1), ZV.specular = new IV.Color3(1, 1, 1), ZV.groundColor = new IV.Color3(.5, .5, .5), iV = {
+        engine: XV,
+        RT: PV,
+        canvas: VV,
+        camera: jV
+      }, iV
+    }
+
+    function DV(VV) {
+      return zV[VV] ??= (0, wV.t)(VV, vV().RT, !0).catch((XV => {
+        throw delete zV[VV], XV
+      })), zV[VV]
+    }
+
+    function BV(VV) {
+      let XV = uV.get(VV);
+      return XV || (XV = OV.x[VV].loadModel(vV().RT, !1).then((VV => (VV.bC(!1), VV)), (XV => {
+        throw uV.delete(VV), XV
+      })), uV.set(VV, XV)), XV
+    }
+
+    function QV() {
+      return 2 * KV * Math.tan(vV().camera.fov / 2)
+    }
+
+    function oV(VV) {
+      var XV, PV, tV;
+      let {
+        mobType: pV,
+        variation: fV,
+        animation: IV
+      } = VV, gV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, YV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const UV = null !== (XV = null === gV || void 0 === gV ? void 0 : gV.size) && void 0 !== XV ? XV : 1,
+        KV = null !== (PV = null === gV || void 0 === gV ? void 0 : gV.cosmetics) && void 0 !== PV ? PV : [],
+        dV = null !== (tV = null === gV || void 0 === gV ? void 0 : gV.OE) && void 0 !== tV ? tV : null;
+      let aV = !1,
+        iV = null,
+        zV = null;
+      const {
+        engine: uV,
+        RT: oV
+      } = vV(), hV = oV.onBeforeRenderObservable.add((() => {
+        var VV;
+        null === (VV = zV) || void 0 === VV || VV.render(uV.getDeltaTime())
+      })), qV = null === dV ? null : BV(dV).catch((VV => (console.error(`Mob preview: could not load ${dV}`, VV), null)));
+      return Promise.all([DV(pV), qV, CV(vV().RT, KV)]).then((VV => {
+        var XV, PV, tV, CV;
+        let [uV, DV, BV] = VV;
+        if (aV) return;
+        const oV = (0, eV.f)().Fc.pN,
+          {
+            hitBoxDimensions: hV
+          } = (0, ZV.c)(pV),
+          qV = rV / Math.max(hV.height, hV.width);
+        if (iV = (0, wV.l)(pV, qV * UV, !0, !0), oV.setPosition(iV, YV, -hV.height * qV / 2 + (null !== (XV = null === gV || void 0 === gV ? void 0 : gV.lift) && void 0 !== XV ? XV : 0) * QV(), 0), oV.setRotationEulerY(iV, WV), uV.meshApi instanceof EV.b && KV.length > 0) {
+          for (const [VV, XV] of KV) uV.meshApi.updatePlayerCosmetic(null, iV, VV, XV, !0);
+          ! function(VV, XV) {
+            const PV = (0, eV.f)().Fc.pN;
+            for (const {
+                attachment: fV,
+                nodes: IV
+              }
+              of VV) {
+              const VV = IV.get(fV.modelNode);
+              if (!VV) {
+                console.error(`Mob preview: attachment node ${fV.modelNode} not found in ${fV.modelGlb}`);
+                continue
+              }
+              let SV = null;
+              try {
+                SV = (0, nV.b)(VV, `${VV.name}Worn`), (0, sV.q)(SV, fV, PV, XV)
+              } catch (pV) {
+                var tV;
+                console.error(`Mob preview: could not wear ${fV.modelNode} of ${fV.modelGlb}`, pV), null === (tV = SV) || void 0 === tV || tV.dispose()
+              }
+            }
+          }(BV, iV)
+        } else uV.meshApi.updateVariation(iV, pV, null !== fV && void 0 !== fV ? fV : "default");
+        null !== dV && null !== DV && function(VV, XV, PV, tV) {
+          var pV;
+          const fV = OV.x[VV],
+            IV = (0, LV.j)();
+          (0, LV.d)(fV, null === (pV = (0, lV.e)(PV).meshMetadata.heldItemPositionParams) || void 0 === pV ? void 0 : pV.itemOffset, IV);
+          const gV = FV.d * IV.Ec.y,
+            ZV = IV.usesQuaternion ? IV.quaternion : SV.Quaternion.FromEulerVector(IV.rotation),
+            cV = new jV.c(`${XV.name}Hand`, vV().RT);
+          cV.position.oB((0, TV.c)(IV.position, ZV, gV, fV.heldModelOffsetY())), cV.rotationQuaternion = ZV, cV.Ec.set(IV.Ec.x, gV, IV.Ec.z), XV.clone(`${XV.name}Held`, cV).bC(!0);
+          const bV = (0, eV.f)().Fc.pN;
+          bV.attachTransformNode(cV, tV, bV.getNamedNode(tV, "ArmRightMesh"))
+        }(dV, DV, pV, iV), oV.set(iV, "aOpacity", 1);
+        const GV = null !== (PV = (0, lV.e)(pV).meshMetadata.lifeformTypeForModelOverride) && void 0 !== PV ? PV : pV;
+        zV = new kV.AnimatorState, zV.thinInstMgr = oV, zV.ZN = iV, zV.DpV = oV.xpV(iV, 0), zV.modelLifeformType = GV, zV.nodeNameAliases = null !== (tV = null === (CV = (0, cV.c)(GV)) || void 0 === CV ? void 0 : CV.nodeNameAliases) && void 0 !== tV ? tV : null, zV.startAnimation(IV, bV.g.Movement)
+      })).catch((VV => {
+        console.error(`Mob preview: could not load ${pV}`, VV)
+      })), () => {
+        aV = !0, oV.onBeforeRenderObservable.remove(hV), null !== iV && (0, eV.f)().Fc.pN.delete(iV)
+      }
+    }
+
+    function hV(VV, XV) {
+      return oV({
+        mobType: "NPC",
+        variation: null,
+        animation: VV.animation
+      }, VV, XV)
+    }
+
+    function qV(VV) {
+      let {
+        mobType: XV,
+        variation: PV,
+        metaInfo: tV,
+        tamed: pV
+      } = VV, fV = !1, IV = null, SV = 0;
+      const gV = (0, eV.f)(),
+        jV = gV.Fc.pN,
+        ZV = VV => {
+          SV += aV * (VV / 1e3) % (2 * Math.PI), jV.setRotationEulerY(IV, SV)
         };
-        return HF = jF, () => {
-          HF === jF && (HF = null)
+      return DV(XV).then((VV => {
+        if (fV) return;
+        IV = (0, wV.l)(XV, dV, !0, !0), jV.setPosition(IV, 0, -dV, 0), VV.meshApi.updateVariation(IV, XV, PV);
+        const SV = {
+          wool: "Sheared" !== tV,
+          saddle: "Saddled" === tV,
+          antlers: "Antlers" === tV,
+          collar: pV
+        };
+        for (const [XV, PV] of Object.entries(SV)) jV.hasGroup(IV, XV) && VV.meshApi.setMeshGroupVisibility(IV, XV, PV);
+        jV.set(IV, "aOpacity", 1), gV.on("renderTickBegin", ZV)
+      })).catch((VV => {
+        console.error(`Pet preview: could not load ${XV}`, VV)
+      })), () => {
+        fV = !0, gV.off("renderTickBegin", ZV), null !== IV && jV.delete(IV)
+      }
+    }
+    class GV {
+      constructor(VV, XV) {
+        this.place = XV, this.remove = null;
+        const {
+          engine: PV,
+          RT: tV,
+          canvas: pV
+        } = vV();
+        VV.appendChild(pV), PV.resize(), PV.runRenderLoop((() => {
+          tV.render()
+        }))
+      }
+      show(VV) {
+        var XV;
+        null === (XV = this.remove) || void 0 === XV || XV.call(this), this.remove = this.place(VV)
+      }
+      resize(VV, XV) {
+        const {
+          engine: PV,
+          canvas: tV
+        } = vV();
+        tV.width = VV, tV.height = XV, PV.resize()
+      }
+      close() {
+        var VV;
+        vV().engine.stopRenderLoop(), null === (VV = this.remove) || void 0 === VV || VV.call(this), this.remove = null
+      }
+    }
+    class JV {
+      constructor(VV) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.preview = new GV(VV, (() => () => {}))
+      }
+      show(VV) {
+        VV.figures !== this.view.figures && this.preload(VV.figures), this.view = VV, this.place()
+      }
+      resize(VV, XV) {
+        this.preview.resize(VV, XV), this.aspect = VV / XV, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const VV of this.placed) null === VV || void 0 === VV || VV.remove();
+        this.placed = []
+      }
+      preload(VV) {
+        const XV = () => {};
+        DV("NPC").catch(XV);
+        for (const {
+            OE: PV,
+            cosmetics: tV
+          }
+          of VV) null !== PV && BV(PV).catch(XV), CV(vV().RT, tV).catch(XV)
+      }
+      place() {
+        const {
+          figures: VV,
+          shown: XV
+        } = this.view, PV = VV.map(((PV, tV) => {
+          var pV;
+          const fV = null !== (pV = this.placed[tV]) && void 0 !== pV ? pV : null;
+          if (!XV[tV]) return null === fV || void 0 === fV || fV.remove(), null;
+          const IV = (SV = (tV + .5) / VV.length, gV = this.aspect, (.5 - SV) * QV() * gV);
+          var SV, gV;
+          return null !== fV && fV.figure === PV && fV.x === IV ? fV : (null === fV || void 0 === fV || fV.remove(), {
+            figure: PV,
+            x: IV,
+            remove: hV(PV, IV)
+          })
+        }));
+        for (const tV of this.placed.slice(VV.length)) null === tV || void 0 === tV || tV.remove();
+        this.placed = PV
+      }
+    }
+
+    function NV(VV) {
+      return new GV(VV, oV)
+    }
+
+    function RV(VV) {
+      return new JV(VV)
+    }
+
+    function MV(VV) {
+      return new GV(VV, qV)
+    }
+  },
+  41765: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => bV
+    });
+    var tV = PV(40095),
+      pV = PV(40211),
+      fV = PV(40197),
+      IV = PV(40112),
+      SV = PV(40098);
+
+    function gV(VV) {
+      return `\n\t\t\t\t${(0,SV.y)(VV,"mat2","rotate",[{name:"ang",type:"float"}],`\
+      n\ t\ t\ t\ t\ t$ {
+        (0, SV.C)(VV, "float", "s", "sin(ang)")
+      }\
+      n\ t\ t\ t\ t\ t$ {
+        (0, SV.C)(VV, "float", "c", "cos(ang)")
+      }\
+      n\ t\ t\ t\ t\ treturn $ {
+        (0, SV.n)(VV, "mat2", "c", "s", "-s", "c")
+      };\
+      n\ t\ t\ t\ t`)}\n\t\t\t`
+    }
+
+    function jV(VV, XV) {
+      let PV = (0, SV.Fb)(VV, "skele" + (XV - 1));
+      for (let pV = XV - 2; pV >= 0; pV--) PV = (0, SV.vb)(VV, `boneIdx == ${pV}`, (0, SV.Fb)(VV, `skele${pV}`), PV);
+      const tV = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,SV.C)(VV,"int","boneIdx",(0,SV.Ab)(VV,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,SV.C)(VV,"vec3","bone",PV)}\n\t\t\t\t${(0,SV.C)(VV,"vec2","pivot",(0,SV.n)(VV,"vec2","0.0",`${(0,SV.Ob)(VV,"position")}.z`))}\n\t\t\t\t${(0,SV.db)(VV)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${tV}));`:`positionUpdated.yz += ${tV};`}\n\t\t`
+    }
+
+    function ZV(VV) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,SV.n)(VV,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    }
+    const cV = {
+        x: 0,
+        y: 0,
+        z: 0,
+        Xc(VV, XV) {
+          return this.x = VV[XV], this.y = VV[XV + 1], this.z = VV[XV + 2], this
         }
       },
-      vF = () => {
-        var FF;
-        return null !== (FF = HF) && void 0 !== FF && FF.canCycle() ? HF.cycle : null
-      }
+      bV = {
+        name: "Cape",
+        className: "CapeMaterialPlugin",
+        priority: 200,
+        defines: (VV, XV) => ({
+          ...(0, tV.e)("CAPE"),
+          BLOXD_CAPE_BONES: `${VV}`,
+          BLOXD_CAPE_MAX_Y: (0, pV.yb)(XV)
+        }),
+        getUniforms(VV) {
+          return (0, fV.e)(function(VV) {
+            const XV = [];
+            for (let PV = 0; PV < VV; PV++) XV.push({
+              name: `skele${PV}`,
+              type: "highp vec3"
+            });
+            return XV
+          }(this.skeleLen), "vertex", VV)
+        },
+        bind(VV) {
+          for (let XV = 0; XV < this.skeleLen; XV++) VV.updateVector3(`skele${XV}`, cV.Xc(this.skele, 3 * XV))
+        },
+        uniformsVersion() {
+          return this.bonesVersion
+        },
+        getCustomCode(VV, XV) {
+          return "vertex" !== VV ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: gV(XV),
+            CUSTOM_VERTEX_UPDATE_POSITION: jV(XV, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: ZV(XV)
+          }
+        }
+      };
+    (0, IV.l)(bV)
   },
-  41037: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF
+  41678: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => ZV,
+      c: () => cV
     });
-    var HF = pF(41031),
-      oF = pF(1429);
-    const vF = 1.5;
+    var tV = PV(40095),
+      pV = PV(40197),
+      fV = PV(40098),
+      IV = PV(40112);
+    const SV = "bloxdTextLodBias",
+      gV = [{
+        name: SV,
+        type: "float"
+      }],
+      jV = "bloxdTextSample",
+      ZV = {
+        planes: -.5,
+        boards: -.5
+      },
+      cV = {
+        name: "TextSampler",
+        className: "TextSamplerMaterialPlugin",
+        priority: 60,
+        defines: () => (0, tV.e)("TEXT_SAMPLER"),
+        getUniforms: VV => (0, pV.e)(gV, "fragment", VV),
+        bind(VV) {
+          VV.updateFloat(SV, this.lodBias)
+        },
+        uniformsVersion: () => 0,
+        getCustomCode(VV, XV) {
+          if ("fragment" !== VV) return null;
+          const PV = (0, fV.J)(XV, `vec4 ${jV}(sampler2D s, vec2 uv, float bias)`, `fn ${jV}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            tV = (0, fV.J)(XV, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            pV = `${(0,fV.U)(XV,"vDiffuseUV")} + uvOffset`,
+            IV = (0, fV.J)(XV, `${jV}(diffuseSampler, ${pV}, ${(0,fV.Fb)(XV,SV)})`, `${jV}(diffuseSampler, diffuseSamplerSampler, ${pV}, ${(0,fV.Fb)(XV,SV)})`);
+          return {
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${PV} {\n\t\t\t\t\t${(0,fV.C)(XV,"vec4","texel",tV)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,fV.n)(XV,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,fV.n)(XV,"vec3","0.0")}, ${(0,fV.n)(XV,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, fV.E)(XV)]: `baseColor = ${IV};`
+          }
+        }
+      };
+    (0, IV.l)(cV)
+  },
+  44230: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      CapeMaterialPlugin: () => YV,
+      HueTintMaterialPlugin: () => UV,
+      LifeformMaterialPlugin: () => CV,
+      OverlayMaterialPlugin: () => lV
+    });
+    var tV = PV(44234),
+      pV = PV(40910);
+    class fV extends((0, tV.g)(pV.c)) {}(0, tV.k)(pV.c, fV);
+    var IV = PV(40202);
+    class SV extends((0, tV.g)(IV.f)) {}(0, tV.k)(IV.f, SV);
+    var gV = PV(40727);
+    class jV extends((0, tV.g)(gV.g)) {}(0, tV.k)(gV.g, jV);
+    var ZV = PV(40225),
+      cV = PV(43591),
+      bV = PV(40220);
+    class kV extends((0, tV.g)(bV.f)) {
+      constructor(VV, XV, PV) {
+        super(VV, XV, PV), (0, ZV.m)(VV)
+      }
+      dispose(VV) {
+        (0, ZV.n)(this._material), super.dispose(VV)
+      }
+    }(0, tV.k)(bV.f, kV), (0, bV.i)({
+      disableUnusedSpecularTerm: tV.e,
+      isLightingDisabled: VV => VV instanceof cV.StandardMaterial && VV.disableLighting
+    });
+    var LV = PV(41678);
+    class TV extends((0, tV.g)(LV.c)) {}(0, tV.k)(LV.c, TV);
+    var wV = PV(41765),
+      nV = PV(40091),
+      eV = PV(41029),
+      sV = PV(40215);
+    class YV extends((0, tV.g)(wV.b)) {}(0, tV.k)(wV.b, YV);
+    class UV extends((0, tV.g)(nV.d)) {}(0, tV.k)(nV.d, UV);
+    class CV extends((0, tV.g)(eV.r)) {}(0, tV.k)(eV.r, CV);
+    class lV extends((0, tV.g)(sV.d)) {}(0, tV.k)(sV.d, lV)
+  },
+  10624: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => pV,
+      i: () => IV,
+      m: () => SV,
+      n: () => gV
+    });
+    var tV = PV(32);
+    const pV = "touchSprintChanged";
+    let fV = !0;
 
-    function WF(FF) {
-      let {
-        zoom: jF,
-        zoomInLabel: pF,
-        zoomOutLabel: WF
-      } = FF;
-      return (0, oF.jsxs)("div", {
-        className: "ClientGameMapZoomControls",
-        children: [(0, oF.jsx)("button", {
-          type: "button",
-          "aria-label": pF,
-          disabled: jF.view.zoom >= HF.e,
-          onClick: () => {
-            jF.zoomBy(vF)
-          },
-          children: "+"
-        }), (0, oF.jsx)("button", {
-          type: "button",
-          "aria-label": WF,
-          disabled: jF.view.zoom <= 1,
-          onClick: () => {
-            jF.zoomBy(1 / vF)
-          },
-          children: "\u2212"
-        })]
+    function IV() {
+      return fV
+    }
+
+    function SV(VV) {
+      VV !== fV && (fV = VV, tV.j.mZ(pV, VV))
+    }
+
+    function gV(VV, XV) {
+      return null !== VV && null !== XV && VV > XV
+    }
+  },
+  44234: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => qV,
+      g: () => sV,
+      k: () => yV
+    });
+    var tV = PV(43591),
+      pV = PV(44238),
+      fV = PV(44273),
+      IV = PV(44241),
+      SV = PV(40701),
+      gV = PV(40708),
+      jV = PV(40712),
+      ZV = PV(40721),
+      cV = PV(40183),
+      bV = PV(40141),
+      kV = PV(40148),
+      LV = PV(44245),
+      TV = PV(40112),
+      wV = PV(40125),
+      nV = PV(40098);
+
+    function eV(VV, XV) {
+      return Object.assign((function(VV, PV, tV, pV) {
+        return XV(this.featureState, VV, PV, tV, pV)
+      }), {
+        Sc: VV
       })
     }
-  },
-  40889: (FF, jF, pF) => {
-    function HF(FF, jF, pF) {
-      var HF;
-      const {
-        width: oF,
-        height: vF
-      } = pF, WF = null !== (HF = FF.text) && void 0 !== HF ? HF : FF, tF = (WF.x / 100 - .5) * oF, KF = (WF.y / 100 - .5) * vF, zF = oF / 2 - jF.x;
-      if (null !== FF.text && Math.abs(tF) <= zF && KF >= jF.top - vF / 2 && KF <= vF / 2 - jF.bottom) return {
-        x: WF.x,
-        y: WF.y
-      };
-      const CF = Math.min(0 === tF ? 1 / 0 : zF / Math.abs(tF), KF > 0 ? (vF / 2 - jF.bottom) / KF : KF < 0 ? (jF.top - vF / 2) / KF : 1 / 0);
-      return !Number.isFinite(CF) || CF < 0 ? {
-        x: 50,
-        y: 50
-      } : {
-        x: 50 + tF * CF / oF * 100,
-        y: 50 + KF * CF / vF * 100
+
+    function sV(VV) {
+      const XV = class extends LV.e {
+          constructor(XV, PV) {
+            const tV = (0, wV.eb)(XV),
+              pV = tV && (0, wV.u)(tV, VV.name);
+            for (var fV = arguments.length, IV = new Array(fV > 2 ? fV - 2 : 0), SV = 2; SV < fV; SV++) IV[SV - 2] = arguments[SV];
+            super(XV, VV.name, VV.priority, pV ? pV.defines : VV.defines(...IV), !1), this.featureState = void 0, this.featureState = PV, this._pluginManager._addPlugin(this), this._enable(!0), (0, wV.w)(this._material, VV, this.featureState, this._pluginDefineNames)
+          }
+          getClassName() {
+            return VV.className
+          }
+          isCompatible(VV) {
+            return VV === nV.d.GLSL || VV === nV.d.WGSL
+          }
+        },
+        PV = (0, TV.g)(VV);
+      for (const [tV, pV] of Object.entries(TV.e)) {
+        const fV = VV[tV];
+        if (fV) {
+          const VV = PV[tV];
+          Object.defineProperty(XV.prototype, pV, {
+            value: eV(fV, VV),
+            writable: !0,
+            configurable: !0
+          })
+        }
+      }
+      return XV
+    }
+    class YV extends(sV(SV.d)) {}
+    var UV = PV(43156),
+      CV = PV(44247),
+      lV = PV(44253);
+
+    function EV(VV, XV, PV) {
+      return (0, lV.e)(PV, XV.urls, (() => async function(VV, XV, PV) {
+        const {
+          width: tV
+        } = VV[0].getSize(), pV = VV.map(((VV, PV) => {
+          var pV;
+          const fV = Math.round(VV.getSize().height / tV),
+            IV = null === XV || void 0 === XV ? void 0 : XV[PV];
+          return {
+            pixels: IV && IV.byteLength === tV * tV * fV * 4 ? IV : null !== (pV = OV.get(VV.getInternalTexture())) && void 0 !== pV ? pV : VV._readPixelsSync(),
+            layers: fV
+          }
+        })), fV = Math.min(PV.QL().getCaps().texture2DArrayMaxLayerCount, 256), SV = (0, lV.b)(pV, tV, fV).map((VV => {
+          let {
+            pixels: XV,
+            layers: pV
+          } = VV;
+          return {
+            atlas: new CV.b(XV, tV, tV, pV, UV.d.TEXTUREFORMAT_RGBA, PV, !0, !1, IV.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: pV
+          }
+        }));
+        return VV.forEach(((VV, XV) => {
+          const tV = VV.getInternalTexture();
+          OV.has(tV) || (! function(VV, XV) {
+            const PV = XV.createRawTexture(new Uint8Array(4), 1, 1, UV.d.TEXTUREFORMAT_RGBA, !1, !1, IV.b.NEAREST_SAMPLINGMODE);
+            VV._hardwareTexture.release(), XV.unbindAllTextures(), PV._swapAndDie(VV, !1)
+          }(tV, PV.QL()), OV.set(tV, pV[XV].pixels))
+        })), SV
+      }(VV, XV.pixels, PV)))
+    }
+    const OV = new WeakMap;
+    var FV = PV(40723);
+    class KV extends(sV(gV.e)) {
+      constructor(VV, XV) {
+        super(VV, XV), this.loaded = new Set, this.mirrors = void 0, this.mirrors = XV.textures.map((VV => VV.mirror)), XV.useWebGL2 && !XV.imagesPerAtlas.length && XV.textureAtlases.splice(0, XV.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((VV, XV) => {
+          VV.onLoadObservable.add((VV => {
+            this.setTextureArrayData(VV, XV).catch((VV => {
+              console.error(`Failed to build the texture arrays, at atlas ${XV}`, VV)
+            }))
+          }))
+        })), (0, FV.i)(XV, VV.shaderLanguage)
+      }
+      async setTextureArrayData(VV, XV) {
+        const PV = this.featureState,
+          {
+            width: tV,
+            height: pV
+          } = VV.getSize(),
+          fV = this._material.shaderLanguage;
+        if (!PV.useWebGL2) return void(0, FV.e)(this._material, PV, XV, tV, Math.round(pV / tV), fV);
+        if (this.loaded.add(XV), this.loaded.size < this.mirrors.length) return;
+        const IV = await EV(this.mirrors, PV.sources, this._material.xJ());
+        (0, FV.b)(this._material, PV, IV, tV, fV)
       }
     }
-    pF.d(jF, {
-      d: () => HF
+    var rV = PV(44255),
+      WV = PV(43635),
+      dV = PV(39964),
+      aV = PV(44257),
+      iV = PV(43730),
+      zV = PV(43622),
+      uV = PV(44214),
+      vV = PV(40394),
+      DV = PV(44264);
+    class BV extends rV.d {
+      getData() {
+        return null
+      }
+      _rebuild() {}
+      restore() {
+        super._rebuild()
+      }
+    }
+    const QV = {
+      Mesh: aV.d,
+      TransformNode: uV.c,
+      Vc: rV.d,
+      VertexBuffer: rV.e,
+      BoundingInfo: WV.e,
+      hL: dV.hL,
+      ArenaBuffer: BV,
+      SubMesh: zV.e,
+      VertexData: iV.c,
+      MirroredGeometry: DV.e,
+      meshFromArrays: DV.h,
+      plainMeshFromArrays: DV.k
+    };
+    (0, vV.c)(QV);
+    var oV = PV(40225);
+    class hV extends(sV(ZV.h)) {
+      constructor(VV, XV) {
+        if (super(VV, XV), VV instanceof tV.StandardMaterial && XV.dirLightCount > 0) {
+          const XV = VV,
+            PV = XV._blockDirtyMechanism;
+          XV._blockDirtyMechanism = !0, VV.disableLighting = !0, XV._blockDirtyMechanism = PV;
+          const tV = (0, wV.eb)(VV);
+          tV && (tV.disableLighting = !0, (0, wV.db)(tV))
+        }(0, oV.m)(VV)
+      }
+      dispose(VV) {
+        (0, oV.n)(this._material), super.dispose(VV)
+      }
+    }
+
+    function qV(VV, XV) {
+      if (!(XV instanceof tV.StandardMaterial) || XV.specularTexture) return;
+      const {
+        r: PV,
+        g: pV,
+        b: fV
+      } = XV.specularColor;
+      0 === PV && 0 === pV && 0 === fV && (VV.SPECULARTERM = !1)
+    }(0, ZV.g)({
+      disableUnusedSpecularTerm: qV
+    });
+    var GV = PV(40154),
+      JV = PV(40400);
+    const NV = new RegExp(`^#define ${jV.d}\\s*$`, "m");
+    class RV extends(sV(jV.g)) {
+      constructor(VV, XV) {
+        super(VV, XV), this.KL = !1, XV.ditherOnlyWhileFading && (JV.h.add(VV), this.prewarmDitherTwins(VV))
+      }
+      prewarmDitherTwins(VV) {
+        const XV = new WeakSet;
+        VV.onEffectCreatedObservable.add((PV => {
+          let {
+            effect: tV,
+            subMesh: pV
+          } = PV;
+          if (this.featureState.prewarmingDither || XV.has(tV)) return;
+          XV.add(tV);
+          const fV = null === pV || void 0 === pV ? void 0 : pV.getMesh();
+          fV && !NV.test(tV.defines) && VV.xJ().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(fV) || XV.delete(tV)
+          }))
+        }))
+      }
+      prewarmDither(VV) {
+        if (this.KL || VV.WK()) return !1;
+        const XV = new zV.e(0, 0, 0, 0, 0, VV, void 0, !1, !1);
+        this.featureState.prewarmingDither = !0;
+        try {
+          this._material.isReadyForSubMesh(VV, XV)
+        } finally {
+          this.featureState.prewarmingDither = !1
+        }
+        return null !== XV.effect
+      }
+      dispose(VV) {
+        this.KL = !0, super.dispose(VV)
+      }
+    }
+    class MV extends(sV(cV.c)) {}
+    const AV = new Map;
+
+    function yV(VV, XV) {
+      AV.set(VV, XV)
+    }
+    yV(SV.d, YV), yV(gV.e, KV), yV(jV.g, RV), yV(ZV.h, hV), yV(cV.c, MV), (0, bV.d)({
+      create: (VV, XV) => {
+        const PV = new tV.StandardMaterial(VV.name, XV);
+        return (0, GV.o)(VV, PV), PV.detailMap._pluginDefineNames
+      },
+      write: (VV, XV, PV) => {
+        (0, GV.R)(VV.mirror, XV, PV)
+      },
+      addFeature: (VV, XV, PV) => {
+        const tV = AV.get(XV.feature);
+        if (!tV) throw new Error(`${XV.feature.name} has no plugin class (registerPluginClass)`);
+        new tV(VV.mirror, XV.state, ...PV)
+      },
+      texture: (VV, XV, PV) => {
+        let {
+          url: tV,
+          noMipmap: pV,
+          invertY: fV,
+          samplingMode: SV,
+          data: gV,
+          sets: jV
+        } = PV;
+        if (!gV) {
+          const PV = new IV.b(tV, XV, pV, fV, SV);
+          return Object.assign(PV, jV), void(0, kV.G)(VV, PV)
+        }
+        const ZV = {},
+          cV = new Promise(((VV, XV) => {
+            ZV.onLoad = VV, ZV.onError = (VV, PV) => {
+              XV(new Error(`${gV.context}: ${(null===PV||void 0===PV?void 0:PV.message)||VV||"Failed to load texture"}`))
+            }
+          })),
+          {
+            mimeType: bV,
+            bytes: LV,
+            label: TV
+          } = gV,
+          wV = {
+            noMipmap: pV,
+            invertY: !1,
+            samplingMode: SV,
+            ...ZV,
+            mimeType: bV,
+            loaderOptions: void 0,
+            useSRGBBuffer: !1
+          },
+          nV = new IV.b(null, XV, wV);
+        GV.q.set(nV, cV), Object.assign(nV, jV), nV.updateURL(tV, LV);
+        const eV = nV.getInternalTexture();
+        eV && (eV.label = TV), VV.uvSet = nV.coordinatesIndex, VV.matrix.set((0, GV.J)(nV)), (0, kV.G)(VV, nV)
+      },
+      cube: (VV, XV, PV) => {
+        let {
+          rootUrl: tV,
+          files: fV,
+          noMipmap: SV,
+          luminance: gV
+        } = PV;
+        const {
+          samplingMode: jV
+        } = VV.sampler, ZV = jV === (0, kV.v)(SV) ? null : () => {
+          (0, GV.F)(cV, jV)
+        }, cV = new pV.d(tV, XV, null, SV, fV, ZV, null, (0, kV.t)(gV));
+        cV.coordinatesMode = IV.b.SKYBOX_MODE, (0, kV.G)(VV, cV)
+      },
+      canvas: (VV, XV, PV) => {
+        let {
+          width: tV,
+          height: pV,
+          mipmaps: SV,
+          samplingMode: gV,
+          hasAlpha: jV = !1,
+          wrap: ZV = IV.b.CLAMP_ADDRESSMODE
+        } = PV;
+        const cV = new fV.b(XV, {
+          width: tV,
+          height: pV
+        }, VV, SV, gV);
+        cV.hasAlpha = jV, cV.wrapU = ZV, cV.wrapV = ZV;
+        const bV = (0, GV.y)(cV);
+        return (0, GV.z)(bV, cV), bV
+      }
     })
   },
-  40921: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF
+  44264: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => ZV,
+      h: () => cV,
+      k: () => bV
     });
-    const HF = 4,
-      oF = 12e3,
-      vF = 1e3;
-    class WF {
+    var tV = PV(44255),
+      pV = PV(43405),
+      fV = PV(43635),
+      IV = PV(43736),
+      SV = PV(44257),
+      gV = PV(43730),
+      jV = PV(40289);
+    class ZV extends IV.e {
       constructor() {
-        let {
-          limit: FF = HF,
-          windowMs: jF = oF,
-          spacingMs: pF = vF,
-          now: WF = Date.now
-        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = FF, this.windowMs = jF, this.spacingMs = pF, this.now = WF
+        super(...arguments), this.model = null, this.onGeometryUpdated = (VV, XV) => {
+          this.releaseUnlessInstanced(XV)
+        }, this.onLinked = null
       }
-      isPacing() {
-        return !this.canSendPriority() || this.isPriorityWaiting()
+      link(VV) {
+        var XV;
+        (0, jV.m)(VV), this.model = VV, null === (XV = this.onLinked) || void 0 === XV || XV.call(this, VV)
       }
-      canSendPriority() {
-        return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
+      relink() {
+        this.release();
+        const VV = [];
+        for (const pV of Object.values(this._vertexBuffers))
+          if (!pV.getIsInstanced()) {
+            const {
+              byteOffset: XV,
+              byteStride: PV,
+              type: tV,
+              normalized: fV
+            } = pV;
+            VV.push({
+              kind: pV.getKind(),
+              data: pV.getData(),
+              offset: XV,
+              stride: PV,
+              components: pV.getSize(),
+              glType: tV,
+              isNormalized: fV
+            })
+          } const XV = this._indices.length ? this._indices : null,
+          {
+            minimum: PV,
+            maximum: tV
+          } = this.extend;
+        this.link(new jV.e(VV, XV, this.getTotalVertices(), new Float64Array(PV.lfV()), new Float64Array(tV.lfV())))
       }
-      tryStart() {
-        for (const FF of this.priority) FF.flush();
-        return !this.isPacing() && (this.start(), !0)
-      }
-      start() {
-        this.prune();
-        const FF = this.now();
-        this.sent.push(FF), this.lastSentAt = FF, this.schedule(), this.notify()
-      }
-      addPriority(FF) {
-        return this.priority.add(FF), () => {
-          this.priority.delete(FF)
+      copy(VV) {
+        if (!this.model) return super.copy(VV);
+        const XV = new ZV(VV, this.xJ()),
+          PV = this.EfV(void 0, !0);
+        PV && XV.setIndices(PV);
+        let IV = !1;
+        for (const fV in this._vertexBuffers) {
+          const VV = this._vertexBuffers[fV],
+            PV = VV.getData();
+          if (!PV) continue;
+          const SV = VV.getSize(),
+            {
+              type: gV,
+              byteOffset: jV,
+              byteStride: ZV,
+              normalized: cV
+            } = VV;
+          IV ||= VV.isUpdatable();
+          const bV = VV.getIsInstanced() ? (PV instanceof Array ? 4 * PV.length : PV.byteLength) / ZV : this.getTotalVertices(),
+            kV = (0, pV.r)(PV, SV, gV, jV, ZV, bV, !0),
+            LV = {
+              updatable: VV.isUpdatable(),
+              stride: SV,
+              type: gV,
+              normalized: cV,
+              takeBufferOwnership: !0,
+              instanced: VV.getIsInstanced()
+            };
+          XV.setVerticesBuffer(new tV.e(this.QL(), kV, fV, LV), bV)
         }
+        return XV._updatable = IV, XV._boundingInfo = new fV.e(this.extend.minimum, this.extend.maximum), XV.relink(), XV
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
+      static mergeMeshes(VV, XV, PV, tV, pV, fV) {
+        const gV = VV[0].xJ(),
+          jV = new SV.d(VV[0].name + "_merged", gV),
+          cV = new ZV(IV.e.RandomId(), gV, void 0, !1, jV);
+        try {
+          if (!SV.d.MergeMeshes(VV, XV, PV, jV, pV, fV)) return jV.dispose(), null
+        } catch (bV) {
+          throw jV.dispose(), bV
         }
+        return cV.relink(), jV
+      }
+      removeVerticesData(VV) {
+        this.releaseUnlessInstanced(VV), super.removeVerticesData(VV)
       }
       dispose() {
-        this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
+        this.release(), super.dispose()
       }
-      isPriorityWaiting() {
-        for (const FF of this.priority)
-          if (FF.waiting()) return !0;
-        return !1
+      releaseUnlessInstanced(VV) {
+        var XV;
+        VV && null !== (XV = this.getVertexBuffer(VV)) && void 0 !== XV && XV.getIsInstanced() || this.release()
       }
-      prune() {
-        const FF = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= FF;) this.sent.shift()
-      }
-      schedule() {
-        this.clearTimer();
-        const FF = this.now(),
-          jF = this.lastSentAt + this.spacingMs,
-          pF = Math.min(jF > FF ? jF : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        pF !== 1 / 0 && (this.timer = setTimeout((() => {
-          this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, pF - FF)))
-      }
-      notify() {
-        for (const FF of this.listeners) FF()
-      }
-      clearTimer() {
-        null !== this.timer && (clearTimeout(this.timer), this.timer = null)
-      }
-    }
-  },
-  41031: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => oF,
-      g: () => HF,
-      j: () => KF,
-      k: () => CF,
-      l: () => gF,
-      n: () => qF
-    });
-    const HF = {
-        zoom: 1,
-        x: 0,
-        y: 0
-      },
-      oF = 12,
-      vF = {
-        x0: 0,
-        y0: 0,
-        x1: 1,
-        y1: 1
-      },
-      WF = .45;
-
-    function tF(FF, jF, pF) {
-      return Math.min(pF, Math.max(jF, FF))
-    }
-
-    function KF(FF, jF, pF) {
-      const HF = Math.min(1, pF * jF / FF),
-        oF = Math.min(1, FF / (pF * jF));
-      return {
-        x0: (1 - HF) / 2,
-        y0: (1 - oF) / 2,
-        x1: (1 + HF) / 2,
-        y1: (1 + oF) / 2
+      release() {
+        this.model && ((0, jV.u)(this.model), this.model = null)
       }
     }
 
-    function zF(FF, jF, pF, HF) {
-      const oF = jF * (HF - pF);
-      if (oF <= 1) return .5 - jF * (pF + HF) / 2;
-      const vF = WF * Math.min(1, oF - 1);
-      return tF(FF, 1 - jF * HF - vF, vF - jF * pF)
-    }
-
-    function CF(FF, jF) {
-      const pF = tF(FF.zoom, 1, oF);
-      return {
-        zoom: pF,
-        x: zF(FF.x, pF, jF.x0, jF.x1),
-        y: zF(FF.y, pF, jF.y0, jF.y1)
-      }
-    }
-
-    function qF(FF, jF, pF, HF) {
-      let WF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : vF;
-      const KF = tF(FF.zoom * jF, 1, oF),
-        zF = KF / FF.zoom;
-      return CF({
-        zoom: KF,
-        x: pF - (pF - FF.x) * zF,
-        y: HF - (HF - FF.y) * zF
-      }, WF)
-    }
-
-    function gF(FF, jF, pF) {
-      let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vF;
-      return CF({
-        zoom: FF.zoom,
-        x: FF.x + jF,
-        y: FF.y + pF
-      }, HF)
-    }
-  },
-  40928: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => WF
-    });
-    var HF = pF(51),
-      oF = pF(40893),
-      vF = pF(1429);
-
-    function WF(FF) {
-      let {
-        icon: jF
-      } = FF;
-      const pF = (0, HF.useCallback)((FF => {
-        null === FF || void 0 === FF || FF.replaceChildren((0, oF.d)(jF))
-      }), [jF]);
-      return (0, vF.jsx)("span", {
-        className: "SkyblockMapIconSlot",
-        ref: pF
-      })
-    }
-  },
-  40893: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => OF,
-      f: () => bF
-    });
-    const HF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      oF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      vF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var WF = pF(40897);
-    const tF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var KF = pF(40901);
-    var zF = pF(40909);
-    var CF = pF(40914);
-    const qF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    pF(51);
-    const gF = pF.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const iF = pF.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      lF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var sF = pF(19968),
-      ZF = pF(22048),
-      yF = pF(24420),
-      JF = pF(26007),
-      RF = pF(27674);
-    const DF = {
-      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
-      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
-      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: sF,
-      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
-      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: ZF,
-      cow: tF,
-      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
-      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
-      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
-      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: pF(27689),
-      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: HF,
-      fishing_1: HF,
-      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: oF,
-      guardian_iron: vF,
-      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
-      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: yF,
-      mines: JF,
-      mining_1: JF,
-      npc: WF,
-      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
-      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: tF,
-      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
-      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
-      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
-      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
-      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
-      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
-      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
-      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
-      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
-      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
-      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
-      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
-      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
-      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
-      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
-      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: oF,
-      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
-      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
-      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
-      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
-      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: vF,
-      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
-      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
-      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
-      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
-      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
-      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
-      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
-      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
-      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
-      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
-      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: KF,
-      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
-      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
-      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
-      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: zF,
-      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
-      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: CF,
-      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
-      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
-      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
-      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: gF,
-      quest_talk: iF,
-      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
-      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
-      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
-      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
-      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
-      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: lF,
-      watermelon: RF
-    };
-
-    function hF(FF, jF) {
-      const pF = document.createElement("img");
-      return pF.className = jF, pF.src = FF, pF.alt = "", pF.draggable = !1, pF
-    }
-
-    function bF(FF) {
-      return Object.hasOwn(DF, FF) || FF.startsWith("npc_")
-    }
-
-    function OF(FF) {
-      var jF;
-      const pF = null !== (jF = DF[FF]) && void 0 !== jF ? jF : FF.startsWith("npc_") ? WF : lF;
-      if ("portal" !== FF) return hF(pF, "SkyblockMapIcon");
-      const HF = document.createElement("span");
-      HF.className = "SkyblockMapIcon Portal";
-      const oF = document.createElement("span");
-      return oF.className = "SkyblockMapIconTint", oF.style.maskImage = oF.style.webkitMaskImage = `url("${qF}")`, HF.append(hF(pF, "SkyblockMapIconLayer"), oF, hF(qF, "SkyblockMapIconLayer SkyblockMapIconShade")), HF
-    }
-  },
-  41048: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => vF
-    });
-    var HF = pF(4032),
-      oF = pF(1314);
-
-    function vF(FF, jF, pF) {
-      const {
-        t: vF
-      } = (0, oF.C)();
-      (0, HF.e)(15e3, pF);
-      const WF = Math.ceil((jF - Date.now()) / 6e4);
-      return WF <= 0 ? vF(FF.rotatesSoon) : WF < 60 ? vF(FF.rotatesMinutes, {
-        minutes: String(WF)
-      }) : vF(FF.rotatesHours, {
-        hours: String(Math.floor(WF / 60)),
-        minutes: String(WF % 60)
-      })
-    }
-  },
-  41055: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => oF
-    });
-    var HF = pF(38723);
-
-    function oF(FF, jF) {
-      FF.playSound(jF, (0, HF.f)("rpgHandleSmallLeather"), 1, 1), FF.playSound(jF, "chestOpen", .6, 1)
-    }
-  },
-  41029: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF
-    });
-    var HF = pF(51),
-      oF = pF(41031);
-    const vF = 4,
-      WF = .0015;
-
-    function tF(FF, jF, pF, tF) {
-      const [KF, zF] = (0, HF.useState)(oF.g);
-      (0, HF.useEffect)((() => {
-        zF(oF.g)
-      }), [pF]), (0, HF.useEffect)((() => {
-        const pF = FF.current;
-        if (!jF || !pF) return;
-        const HF = () => (0, oF.j)(pF.clientWidth, pF.clientHeight, tF),
-          KF = FF => {
-            const jF = pF.getBoundingClientRect();
-            return {
-              x: (FF.clientX - jF.left) / jF.width,
-              y: (FF.clientY - jF.top) / jF.height
-            }
-          },
-          CF = new Map;
-        let qF = {
-            x: 0,
-            y: 0
-          },
-          gF = !1,
-          iF = 0;
-        const lF = FF => {
-            FF.preventDefault();
-            const jF = FF.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * FF.deltaY : FF.deltaY,
-              pF = KF(FF);
-            zF((FF => (0, oF.n)(FF, Math.exp(-jF * WF), pF.x, pF.y, HF())))
-          },
-          sF = FF => {
-            "mouse" === FF.pointerType && 0 !== FF.button || (CF.set(FF.pointerId, KF(FF)), 1 === CF.size && (qF = {
-              x: FF.clientX,
-              y: FF.clientY
-            }, gF = !1), iF = 0)
-          },
-          ZF = FF => {
-            const jF = CF.get(FF.pointerId);
-            if (!jF) return;
-            const WF = KF(FF);
-            if (CF.set(FF.pointerId, WF), 2 === CF.size) {
-              const [FF, jF] = [...CF.values()], pF = Math.hypot(FF.x - jF.x, FF.y - jF.y);
-              if (iF > 0) {
-                const vF = pF / iF;
-                zF((pF => (0, oF.n)(pF, vF, (FF.x + jF.x) / 2, (FF.y + jF.y) / 2, HF())))
-              }
-              return iF = pF, void(gF = !0)
-            }!gF && Math.hypot(FF.clientX - qF.x, FF.clientY - qF.y) < vF || (gF || (gF = !0, pF.setPointerCapture(FF.pointerId)), zF((FF => (0, oF.l)(FF, WF.x - jF.x, WF.y - jF.y, HF()))))
-          },
-          yF = FF => {
-            CF.delete(FF.pointerId), iF = 0
-          },
-          JF = FF => {
-            gF && (FF.stopPropagation(), FF.preventDefault(), gF = !1)
-          },
-          RF = new ResizeObserver((() => {
-            zF((FF => (0, oF.k)(FF, HF())))
-          }));
-        return RF.observe(pF), pF.addEventListener("wheel", lF, {
-          passive: !1
-        }), pF.addEventListener("pointerdown", sF), pF.addEventListener("pointermove", ZF), pF.addEventListener("pointerup", yF), pF.addEventListener("pointercancel", yF), pF.addEventListener("click", JF, !0), () => {
-          RF.disconnect(), pF.removeEventListener("wheel", lF), pF.removeEventListener("pointerdown", sF), pF.removeEventListener("pointermove", ZF), pF.removeEventListener("pointerup", yF), pF.removeEventListener("pointercancel", yF), pF.removeEventListener("click", JF, !0)
-        }
-      }), [FF, jF, pF, tF]);
-      return {
-        view: KF,
-        zoomBy: jF => {
-          const pF = FF.current;
-          pF && zF((FF => (0, oF.n)(FF, jF, .5, .5, (0, oF.j)(pF.clientWidth, pF.clientHeight, tF))))
-        }
-      }
-    }
-  },
-  36088: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => oF,
-      h: () => WF
-    });
-    const HF = [{
-      threshold: 10n ** 180n,
-      suffix: "NoQig"
-    }, {
-      threshold: 10n ** 177n,
-      suffix: "OcQig"
-    }, {
-      threshold: 10n ** 174n,
-      suffix: "SpQig"
-    }, {
-      threshold: 10n ** 171n,
-      suffix: "SQig"
-    }, {
-      threshold: 10n ** 168n,
-      suffix: "QiQig"
-    }, {
-      threshold: 10n ** 165n,
-      suffix: "QaQig"
-    }, {
-      threshold: 10n ** 162n,
-      suffix: "TQig"
-    }, {
-      threshold: 10n ** 159n,
-      suffix: "DQig"
-    }, {
-      threshold: 10n ** 156n,
-      suffix: "UQig"
-    }, {
-      threshold: 10n ** 153n,
-      suffix: "Qig"
-    }, {
-      threshold: 10n ** 150n,
-      suffix: "NoQag"
-    }, {
-      threshold: 10n ** 147n,
-      suffix: "OcQag"
-    }, {
-      threshold: 10n ** 144n,
-      suffix: "SpQag"
-    }, {
-      threshold: 10n ** 141n,
-      suffix: "SQag"
-    }, {
-      threshold: 10n ** 138n,
-      suffix: "QiQag"
-    }, {
-      threshold: 10n ** 135n,
-      suffix: "QaQag"
-    }, {
-      threshold: 10n ** 132n,
-      suffix: "TQag"
-    }, {
-      threshold: 10n ** 129n,
-      suffix: "DQag"
-    }, {
-      threshold: 10n ** 126n,
-      suffix: "UQag"
-    }, {
-      threshold: 10n ** 123n,
-      suffix: "Qag"
-    }, {
-      threshold: 10n ** 120n,
-      suffix: "NoTg"
-    }, {
-      threshold: 10n ** 117n,
-      suffix: "OcTg"
-    }, {
-      threshold: 10n ** 114n,
-      suffix: "SpTg"
-    }, {
-      threshold: 10n ** 111n,
-      suffix: "STg"
-    }, {
-      threshold: 10n ** 108n,
-      suffix: "QiTg"
-    }, {
-      threshold: 10n ** 105n,
-      suffix: "QaTg"
-    }, {
-      threshold: 10n ** 102n,
-      suffix: "TTg"
-    }, {
-      threshold: 10n ** 99n,
-      suffix: "DTg"
-    }, {
-      threshold: 10n ** 96n,
-      suffix: "UTg"
-    }, {
-      threshold: 10n ** 93n,
-      suffix: "Tg"
-    }, {
-      threshold: 10n ** 90n,
-      suffix: "NoVg"
-    }, {
-      threshold: 10n ** 87n,
-      suffix: "OcVg"
-    }, {
-      threshold: 10n ** 84n,
-      suffix: "SpVg"
-    }, {
-      threshold: 10n ** 81n,
-      suffix: "SVg"
-    }, {
-      threshold: 10n ** 78n,
-      suffix: "QiVg"
-    }, {
-      threshold: 10n ** 75n,
-      suffix: "QaVg"
-    }, {
-      threshold: 10n ** 72n,
-      suffix: "TVg"
-    }, {
-      threshold: 10n ** 69n,
-      suffix: "DVg"
-    }, {
-      threshold: 10n ** 66n,
-      suffix: "UVg"
-    }, {
-      threshold: 10n ** 63n,
-      suffix: "Vg"
-    }, {
-      threshold: 10n ** 60n,
-      suffix: "NoD"
-    }, {
-      threshold: 10n ** 57n,
-      suffix: "OcD"
-    }, {
-      threshold: 10n ** 54n,
-      suffix: "SpD"
-    }, {
-      threshold: 10n ** 51n,
-      suffix: "SD"
-    }, {
-      threshold: 10n ** 48n,
-      suffix: "QiD"
-    }, {
-      threshold: 10n ** 45n,
-      suffix: "QaD"
-    }, {
-      threshold: 10n ** 42n,
-      suffix: "TD"
-    }, {
-      threshold: 10n ** 39n,
-      suffix: "DD"
-    }, {
-      threshold: 10n ** 36n,
-      suffix: "UD"
-    }, {
-      threshold: 10n ** 33n,
-      suffix: "D"
-    }, {
-      threshold: 10n ** 30n,
-      suffix: "No"
-    }, {
-      threshold: 10n ** 27n,
-      suffix: "Oc"
-    }, {
-      threshold: 10n ** 24n,
-      suffix: "Sep"
-    }, {
-      threshold: 10n ** 21n,
-      suffix: "S"
-    }, {
-      threshold: 10n ** 18n,
-      suffix: "Qi"
-    }, {
-      threshold: 10n ** 15n,
-      suffix: "Qa"
-    }, {
-      threshold: 10n ** 12n,
-      suffix: "T"
-    }, {
-      threshold: 10n ** 9n,
-      suffix: "B"
-    }, {
-      threshold: 10n ** 6n,
-      suffix: "M"
-    }, {
-      threshold: 1000n,
-      suffix: "K"
-    }];
-
-    function oF(FF) {
-      let jF, pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof FF) {
-        if (!Number.isFinite(FF)) return "0";
-        if (Math.abs(FF) < 100) {
-          const jF = FF < 0 ? "-" : "",
-            pF = Math.abs(FF);
-          return pF >= 10 ? `${jF}${pF.toFixed(1).replace(/\.0$/,"")}` : `${jF}${pF.toFixed(2).replace(/\.?0+$/,"")}`
-        }
-        jF = BigInt(Math.floor(FF))
-      } else jF = FF;
-      const oF = jF < 0n ? -jF : jF,
-        vF = jF < 0n ? "-" : "",
-        WF = oF.toString();
-      if (WF.length <= pF) return `${vF}${WF}`;
-      const tF = 3 * Math.floor((WF.length - 1) / 3);
-      if (tF < 3) return `${vF}${WF}`;
-      if (tF > 3 * HF.length) {
-        const FF = WF[0],
-          jF = WF.slice(1, 3).replace(/0+$/, "");
-        return `${vF}${jF?`${FF}.${jF}`:FF}e${WF.length-1}`
-      }
-      const {
-        threshold: KF,
-        suffix: zF
-      } = HF[HF.length - tF / 3], CF = oF / KF, qF = Number(1000n * (oF % KF) / KF), gF = Number(CF) + qF / 1e3;
-      let iF;
-      return iF = gF >= 100 ? Math.floor(gF).toString() : gF >= 10 ? gF.toFixed(1).replace(/\.0$/, "") : gF.toFixed(2).replace(/\.?0+$/, ""), `${vF}${iF}${zF}`
-    }
-    const vF = HF.map((FF => {
-      let {
-        threshold: jF,
-        suffix: pF
-      } = FF;
-      return {
-        threshold: Number(jF),
-        suffix: pF
-      }
-    })).filter((FF => {
-      let {
-        threshold: jF
-      } = FF;
-      return Number.isFinite(jF)
-    }));
-
-    function WF(FF) {
-      const jF = Math.abs(FF),
-        pF = FF < 0 ? "-" : "";
+    function cV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new SV.d(VV, PV);
+      const pV = (0, jV.j)(XV),
+        {
+          positions: fV,
+          normals: cV,
+          uvs: bV,
+          indices: kV,
+          named: LV = {}
+        } = XV,
+        TV = new gV.c;
+      TV.positions = fV, TV.normals = null !== cV && void 0 !== cV ? cV : null, TV.uvs = null !== bV && void 0 !== bV ? bV : null, TV.indices = kV;
+      const wV = new ZV(IV.e.RandomId(), PV, TV, !1, tV);
       for (const {
-          threshold: HF,
-          suffix: oF
+          kind: IV,
+          components: SV
         }
-        of vF)
-        if (jF >= HF) {
-          const FF = jF / HF;
-          if (FF >= 1e3) return `${pF}${jF.toExponential(2).replace("e+","e")}`;
-          let vF;
-          return vF = FF >= 100 ? Math.floor(FF).toString() : FF >= 10 ? FF.toFixed(1).replace(/\.0$/, "") : FF.toFixed(2).replace(/\.?0+$/, ""), `${pF}${vF}${oF}`
-        } return `${pF}${jF}`
+        of pV.vertexAttributes) IV in LV && tV.setVerticesData(IV, LV[IV], !1, SV);
+      return wV.link(pV), tV
+    }
+
+    function bV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const pV = new SV.d(VV, PV),
+        {
+          positions: fV,
+          normals: IV,
+          uvs: jV,
+          indices: ZV
+        } = XV;
+      return Object.assign(new gV.c, {
+        positions: fV,
+        normals: IV,
+        uvs: jV,
+        indices: ZV
+      }).applyToMesh(pV, tV), pV
     }
   },
-  19968: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
-  },
-  22048: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
-  },
-  24420: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
-  },
-  26007: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
-  },
-  27674: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
-  },
-  27689: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
-  },
-  40897: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
-  },
-  40901: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
-  },
-  40909: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
-  },
-  40914: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
+  44253: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      const tV = XV * XV * 4,
+        pV = VV[0].layers,
+        fV = pV * (VV.length - 1) + VV[VV.length - 1].layers,
+        IV = new Uint8Array(fV * tV);
+      VV.forEach(((XV, PV) => {
+        const fV = PV + 1 < VV.length ? Math.min(XV.layers, pV) : XV.layers;
+        IV.set(new Uint8Array(XV.pixels.buffer, XV.pixels.byteOffset, fV * tV), PV * pV * tV)
+      }));
+      const SV = Math.max(1, Math.min(fV, PV || fV));
+      if (SV === fV) return [{
+        pixels: IV,
+        layers: fV
+      }];
+      const gV = [];
+      for (let jV = 0; jV < fV; jV += SV) {
+        const VV = Math.min(fV, jV + SV);
+        gV.push({
+          pixels: IV.slice(jV * tV, VV * tV),
+          layers: VV - jV
+        })
+      }
+      return gV
+    }
+    PV.d(XV, {
+      b: () => tV,
+      e: () => fV
+    });
+    const pV = new WeakMap;
+
+    function fV(VV, XV, PV) {
+      var tV, fV;
+      const IV = null !== (tV = pV.get(VV)) && void 0 !== tV ? tV : new Map;
+      pV.set(VV, IV);
+      const SV = null !== (fV = IV.get(XV[0])) && void 0 !== fV ? fV : [];
+      IV.set(XV[0], SV);
+      const gV = SV.find((VV => VV.urls.length === XV.length && VV.urls.every(((VV, PV) => VV === XV[PV]))));
+      if (gV) return gV.built;
+      const jV = {
+        urls: [...XV],
+        built: PV()
+      };
+      return SV.push(jV), jV.built.catch((() => {
+        SV.splice(SV.indexOf(jV), 1)
+      })), jV.built
+    }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

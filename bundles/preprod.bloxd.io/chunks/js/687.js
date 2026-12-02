@@ -1,19 +1,68 @@
 export const id = 687;
 export const ids = [687];
 export const modules = {
-  65710: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      postprocessVertexShader: () => WF
+  56300: (VV, XV, PV) => {
+    function tV(VV) {
+      return Math.floor(VV / 8)
+    }
+
+    function pV(VV) {
+      return 1 << VV % 8
+    }
+    PV.d(XV, {
+      OptimizeIndices: () => IV
     });
-    var HF = pF(42669);
-    const oF = "postprocessVertexShader",
-      vF = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    HF.c.ShadersStore[oF] || (HF.c.ShadersStore[oF] = vF);
-    const WF = {
-      name: oF,
-      shader: vF
+    class fV {
+      constructor(VV) {
+        this.size = VV, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(VV) {
+        if (VV >= this.size) throw new RangeError("Bit index out of range");
+        const XV = tV(VV),
+          PV = pV(VV);
+        return 0 !== (this._byteArray[XV] & PV)
+      }
+      set(VV, XV) {
+        if (VV >= this.size) throw new RangeError("Bit index out of range");
+        const PV = tV(VV),
+          fV = pV(VV);
+        XV ? this._byteArray[PV] |= fV : this._byteArray[PV] &= ~fV
+      }
+    }
+
+    function IV(VV) {
+      const XV = [],
+        PV = VV.length / 3;
+      for (let fV = 0; fV < PV; fV++) XV.push([VV[3 * fV], VV[3 * fV + 1], VV[3 * fV + 2]]);
+      const tV = new Map;
+      for (let fV = 0; fV < XV.length; fV++) {
+        const VV = XV[fV];
+        for (const XV of VV) {
+          let VV = tV.get(XV);
+          VV || tV.set(XV, VV = []), VV.push(fV)
+        }
+      }
+      const pV = new fV(PV),
+        IV = [],
+        SV = VV => {
+          const PV = [VV];
+          for (; PV.length > 0;) {
+            const VV = PV.pop();
+            if (!pV.get(VV)) {
+              pV.set(VV, !0), IV.push(XV[VV]);
+              for (const fV of XV[VV]) {
+                const VV = tV.get(fV);
+                if (!VV) return;
+                for (const XV of VV) pV.get(XV) || PV.push(XV)
+              }
+            }
+          }
+        };
+      for (let fV = 0; fV < PV; fV++) pV.get(fV) || SV(fV);
+      let gV = 0;
+      for (const fV of IV) VV[gV++] = fV[0], VV[gV++] = fV[1], VV[gV++] = fV[2]
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,1093 +1,1300 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  10461: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => fF,
-      h: () => EF
+  10579: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV,
+      e: () => jV,
+      f: () => cV,
+      i: () => ZV,
+      k: () => gV,
+      m: () => kV
     });
-    var HF = pF(51),
-      oF = pF(23),
-      vF = pF(3681),
-      WF = pF(4989),
-      tF = pF(10469);
-    const KF = 6,
-      zF = 4,
-      CF = ["HudMove-inventory", "HudLocked-inventory"];
-
-    function qF(FF) {
-      let {
-        left: jF,
-        right: pF,
-        height: HF,
-        rowTop: oF,
-        besideBottom: vF,
-        obstacles: WF
-      } = FF;
-      const tF = WF.filter((FF => FF.left < pF + KF && FF.right > jF - KF));
-      let CF = vF;
-      for (let KF = 0; KF <= tF.length; KF++) {
-        const FF = tF.filter((FF => FF.top < CF + zF && FF.bottom > CF - HF - zF));
-        if (0 === FF.length) break;
-        CF = Math.min(...FF.map((FF => FF.top))) - zF
+    var tV = PV(32),
+      pV = PV(2385),
+      fV = PV(1682),
+      IV = PV(1669);
+    const SV = VV => {
+        var XV, PV;
+        return (0, IV.i)() && null !== (XV = null === (PV = (0, fV.i)()) || void 0 === PV ? void 0 : PV.getGlyphForNoaAction(VV)) && void 0 !== XV ? XV : null
+      },
+      gV = "controllerGlyph:",
+      jV = VV => {
+        var XV, PV;
+        return null !== (XV = null === (PV = (0, fV.i)()) || void 0 === PV ? void 0 : PV.getPadGlyphIconName(VV)) && void 0 !== XV ? XV : `${gV}xbox/${VV}`
+      },
+      ZV = VV => VV.startsWith(gV),
+      cV = VV => {
+        var XV, PV;
+        return ZV(VV) && null !== (XV = null === (PV = (0, fV.i)()) || void 0 === PV ? void 0 : PV.getPadGlyphIconUrl(VV)) && void 0 !== XV ? XV : null
+      },
+      bV = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", IV.c, pV.c, pV.b],
+      kV = VV => {
+        const XV = bV.map((XV => tV.j.subscribe(XV, VV)));
+        return () => {
+          for (const VV of XV) tV.j.unsubscribe(VV)
+        }
       }
-      return CF === vF ? null : Math.ceil(oF - CF)
-    }
-
-    function gF(FF) {
-      let {
-        start: jF,
-        end: pF,
-        width: HF,
-        zoneRight: oF
-      } = FF;
-      const vF = Math.max(0, Math.floor(pF - jF - HF));
-      return null === oF ? 0 : Math.min(vF, Math.max(0, Math.ceil(oF + KF - jF)))
-    }
-
-    function iF(FF) {
-      var jF;
-      const pF = FF.querySelector(".JoystickZone"),
-        HF = null === pF || void 0 === pF ? void 0 : pF.getBoundingClientRect();
-      if (!pF || !HF || 0 === HF.width) return null;
-      const oF = null === (jF = pF.parentElement) || void 0 === jF ? void 0 : jF.getBoundingClientRect();
-      return oF && oF.width > 0 ? Math.min(HF.right, oF.left + oF.width * lF) : HF.right
-    }
-    const lF = .35;
-
-    function sF(FF) {
-      return Array.from(FF.children).filter((FF => !FF.classList.contains("HotBarRow")))
-    }
-
-    function ZF(FF) {
-      return function(FF) {
-        const jF = [],
-          pF = (FF, HF) => {
-            const oF = FF.getBoundingClientRect();
-            if (oF.width > 0 && oF.height > 0) jF.push(FF);
-            else if (HF < 2)
-              for (const jF of Array.from(FF.children)) pF(jF, HF + 1)
-          };
-        for (const HF of FF) pF(HF, 0);
-        return jF
-      }(sF(FF).flatMap((FF => FF.classList.contains("AuraBarWrapper") ? [] : FF.classList.contains("BottomScreenStatBarList") ? Array.from(FF.children) : [FF]))).filter((FF => !FF.matches(yF)))
-    }
-    const yF = "[data-over-keys]",
-      JF = 8;
-
-    function RF(FF, jF, pF) {
-      const HF = (FF.top + FF.bottom) / 2;
-      let oF = FF.bottom;
-      for (let WF = 0; WF <= jF.length; WF++) {
-        const pF = oF - (FF.bottom - FF.top),
-          vF = jF.filter((jF => jF.left < FF.right && jF.right > FF.left && jF.top < oF + JF && jF.bottom > pF));
-        if (0 === vF.length) break;
-        const WF = vF.reduce(((FF, jF) => jF.top < FF.top ? jF : FF));
-        if (WF.top < HF && WF.bottom < FF.bottom) return 0;
-        oF = WF.top - JF
+  },
+  44221: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => kV,
+      i: () => jV,
+      k: () => cV,
+      m: () => ZV,
+      q: () => bV
+    });
+    var tV = PV(1379),
+      pV = PV(3413),
+      fV = PV(40042),
+      IV = PV(40421);
+    class SV {
+      constructor(VV, XV) {
+        this.pose = VV, this.nodes = void 0, this.nodes = VV.boneNames.map((VV => XV.get(VV)))
       }
-      const vF = Math.ceil(FF.bottom - oF);
-      return FF.top - vF < pF ? 0 : vF
+      write(VV) {
+        this.pose.pose(VV), (0, IV.t)(this.pose, this.nodes)
+      }
     }
 
-    function DF(FF, jF) {
-      var pF;
-      const HF = null === (pF = FF.querySelector(":scope > .AuraBarWrapper")) || void 0 === pF ? void 0 : pF.getBoundingClientRect();
-      return (HF && HF.height > 0 ? HF.top : jF) - zF
+    function gV(VV) {
+      VV.unfreezeWorldMatrix();
+      for (const XV of VV.getChildren()) gV(XV)
     }
-    const hF = ".BottomScreenMessage, [data-passing-over-row]";
-
-    function bF(FF, jF, pF, HF, oF) {
-      const vF = FF => FF.map((FF => FF.getBoundingClientRect())),
-        WF = qF({
-          ...pF,
-          obstacles: vF(pF.obstacles.filter((FF => !FF.matches(hF))))
-        }),
-        tF = jF.ownerDocument.defaultView,
-        KF = `${null===tF||void 0===tF?void 0:tF.innerWidth}x${null===tF||void 0===tF?void 0:tF.innerHeight}:${HF}:${Math.round(pF.rowTop)}`,
-        zF = FF.get(jF),
-        CF = (null === zF || void 0 === zF ? void 0 : zF.at) === KF ? (gF = zF.rise, iF = WF, null === gF ? iF : null === iF ? gF : Math.max(gF, iF)) : WF;
-      var gF, iF;
-      const lF = qF({
-        ...pF,
-        besideBottom: null === CF ? pF.besideBottom : pF.rowTop - CF,
-        obstacles: vF(pF.obstacles)
+    async function jV(VV, XV, PV, tV) {
+      let {
+        keepTransforms: pV,
+        backFaceCulling: IV
+      } = tV;
+      const SV = await (0, fV.j)(XV, VV),
+        jV = (0, fV.e)(null !== PV && void 0 !== PV ? PV : XV, VV, void 0, IV);
+      (0, fV.l)(SV, jV, {
+        keepTransforms: pV,
+        backFaceCulling: IV,
+        onProcessedMesh: XV => {
+          VV.YfV(XV, !1), XV.isVisible = !1
+        }
       });
-      return oF && FF.set(jF, {
-        at: KF,
-        rise: CF
-      }), null !== lF && void 0 !== lF ? lF : CF
+      for (const fV of SV.rootNodes) gV(fV);
+      return SV
     }
 
-    function OF(FF, jF, pF, HF) {
-      var oF;
-      return (null === jF || void 0 === jF ? void 0 : jF.shift) !== pF.shift && FF.style.setProperty(HF.shift, `${pF.shift}px`), (null === jF || void 0 === jF ? void 0 : jF.rise) !== pF.rise && function(FF, jF, pF, HF) {
-        FF.classList.toggle(jF, null !== HF), null === HF ? FF.style.removeProperty(pF) : FF.style.setProperty(pF, `${HF}px`)
-      }(FF, HF.riseClass, HF.rise, pF.rise), (null !== (oF = null === jF || void 0 === jF ? void 0 : jF.shift) && void 0 !== oF ? oF : 0) !== pF.shift
+    function ZV(VV, XV) {
+      for (const PV of [VV, ...VV.getChildMeshes()]) "isVisible" in PV && (PV.isVisible = XV)
     }
-    const YF = new WeakMap,
-      XF = new WeakMap,
-      QF = new WeakMap,
-      mF = new WeakMap,
-      IF = "(orientation: portrait) and (max-width: 600px)";
 
-    function MF(FF, jF) {
-      const pF = FF.getBoundingClientRect();
-      if (0 === pF.width) return null;
-      const HF = [pF, ...Array.from(FF.children).filter((FF => !(FF => jF.contains(FF.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(FF))).map((FF => FF.getBoundingClientRect())).filter((FF => FF.width > 0))];
-      return {
-        left: Math.min(...HF.map((FF => FF.left))),
-        top: Math.min(...HF.map((FF => FF.top))),
-        right: Math.max(...HF.map((FF => FF.right))),
-        bottom: Math.max(...HF.map((FF => FF.bottom)))
+    function cV(VV) {
+      const XV = new Map;
+      for (const PV of VV.getNodes()) XV.set(PV.name, PV);
+      return XV
+    }
+
+    function bV(VV, XV, PV, tV) {
+      ZV(VV, !0), (0, fV.s)(VV, XV.overlayColour), PV.attachTransformNode(VV, tV, PV.getNamedNode(tV, XV.destNode))
+    }
+    class kV {
+      constructor(VV, XV, PV) {
+        this.RT = VV, this.thinInstMgr = XV, this.ZN = PV, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-    }
-
-    function TF(FF) {
-      var jF, pF, HF;
-      const oF = FF.documentElement.classList;
-      if (!oF.contains("TouchHotbar") || !oF.contains("TouchHotbarKeysAbove") || CF.some((FF => oF.contains(FF))) || !1 !== (null === (jF = FF.defaultView) || void 0 === jF || null === (pF = jF.matchMedia) || void 0 === pF ? void 0 : pF.call(jF, IF).matches)) return !1;
-      const vF = FF.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        WF = null === vF || void 0 === vF ? void 0 : vF.closest(".BottomMiddleElements"),
-        tF = null === vF || void 0 === vF ? void 0 : vF.parentElement,
-        KF = null === tF || void 0 === tF ? void 0 : tF.querySelector(".HotBarGameItemsContainer");
-      if (!vF || !WF || !tF || !KF || WF.classList.contains("TouchInventoryOpen") || vF.querySelector("[data-pressing]")) return !1;
-      const zF = MF(vF, oF),
-        qF = QF.get(WF),
-        lF = {
-          shift: 0,
-          rise: null
-        };
-      let sF = 0;
-      if (zF) {
-        var yF;
-        const jF = KF.getBoundingClientRect(),
-          pF = zF.right - zF.left,
-          HF = zF.bottom - zF.top;
-        lF.shift = gF({
-          start: jF.left,
-          end: jF.right,
-          width: pF,
-          zoneRight: iF(FF)
-        });
-        const vF = tF.getBoundingClientRect().top,
-          CF = DF(WF, vF),
-          JF = ZF(WF).filter((FF => !FF.classList.contains("BottomScreenMessage"))),
-          RF = (null !== (yF = null === qF || void 0 === qF ? void 0 : qF.shift) && void 0 !== yF ? yF : 0) === lF.shift,
-          hF = (FF, oF) => {
-            const tF = jF.left + oF;
-            return bF(FF, WF, {
-              left: tF,
-              right: tF + pF,
-              height: HF,
-              rowTop: vF,
-              besideBottom: CF,
-              obstacles: JF
-            }, `${Math.round(jF.left)}+${oF}:${Math.round(pF)}x${Math.round(HF)}`, RF)
-          };
-        if (lF.rise = hF(YF, lF.shift), 0 !== lF.shift && (oF.contains("HudMove-shop") || oF.contains("HudMove-bag"))) {
-          const FF = FF => null === FF ? CF : vF - FF;
-          sF = Math.round(FF(hF(XF, 0)) - FF(lF.rise))
-        }
-      }
-      return QF.set(WF, lF), (null !== (HF = mF.get(WF)) && void 0 !== HF ? HF : 0) !== sF && (0 === sF ? WF.style.removeProperty("--touch-keys-above-moved-drop") : WF.style.setProperty("--touch-keys-above-moved-drop", `${sF}px`), mF.set(WF, sF)), OF(WF, qF, lF, {
-        shift: "--touch-keys-above-shift",
-        riseClass: "KeysAboveUp",
-        rise: "--touch-keys-above-rise"
-      })
-    }
-    const LF = new WeakMap,
-      xF = new WeakMap;
-
-    function fF(FF) {
-      aF(FF) && aF(FF),
-        function(FF) {
-          TF(FF) && TF(FF)
-        }(FF),
-        function(FF) {
-          const jF = FF.querySelector(".BottomMiddleElements"),
-            pF = jF ? Array.from(jF.querySelectorAll(yF)) : [];
-          if (0 === pF.length || FF.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-          const HF = Array.from(FF.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(tF.e).filter((FF => null !== FF));
-          for (const oF of pF) {
-            const FF = oF.getBoundingClientRect(),
-              jF = parseFloat(oF.style.getPropertyValue("--over-keys-lift")) || 0,
-              pF = FF.width > 0 ? RF({
-                left: FF.left,
-                top: FF.top + jF,
-                right: FF.right,
-                bottom: FF.bottom + jF
-              }, HF, 0) : 0;
-            pF !== jF && (0 === pF ? oF.style.removeProperty("--over-keys-lift") : oF.style.setProperty("--over-keys-lift", `${pF}px`))
+      loadModel(VV, XV, PV) {
+        const tV = (0, fV.h)(VV, XV);
+        return tV in this.modelCache || (this.modelCache[tV] = (async () => {
+          try {
+            const tV = cV(await jV(this.RT, VV, XV, {
+                keepTransforms: void 0 !== PV,
+                backFaceCulling: !1
+              })),
+              pV = void 0 === PV ? null : (0, IV.m)(PV, (VV => {
+                const XV = tV.get(VV);
+                return XV ? (0, IV.i)(XV) : null
+              }));
+            return {
+              nodesByName: tV,
+              bones: null === pV ? null : new SV(pV, tV)
+            }
+          } catch (pV) {
+            throw delete this.modelCache[tV], console.error(`Failed to load preview attachment ${tV}:`, pV), pV
           }
-        }(FF)
-    }
-
-    function aF(FF) {
-      var jF, pF, HF;
-      const oF = FF.documentElement.classList;
-      if (!oF.contains("TouchHotbar") || oF.contains("TouchHotbarKeysAbove") || CF.some((FF => oF.contains(FF))) || null === (jF = FF.defaultView) || void 0 === jF || null === (pF = jF.matchMedia) || void 0 === pF || !pF.call(jF, VF).matches) return !1;
-      const vF = FF.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        WF = null === vF || void 0 === vF ? void 0 : vF.parentElement,
-        tF = null === vF || void 0 === vF ? void 0 : vF.closest(".BottomMiddleElements"),
-        KF = null === tF || void 0 === tF ? void 0 : tF.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!vF || !WF || !tF || !KF || tF.classList.contains("TouchInventoryOpen")) return !1;
-      const zF = vF.getBoundingClientRect();
-      if (0 === zF.width) return !1;
-      const qF = KF.getBoundingClientRect(),
-        lF = WF.getBoundingClientRect().top,
-        sF = gF({
-          start: qF.left,
-          end: qF.right,
-          width: zF.width,
-          zoneRight: iF(FF)
-        }),
-        yF = LF.get(tF),
-        JF = qF.left + sF,
-        RF = {
-          shift: sF,
-          rise: bF(xF, tF, {
-            left: JF,
-            right: JF + zF.width,
-            height: zF.height,
-            rowTop: lF,
-            besideBottom: DF(tF, lF),
-            obstacles: ZF(tF)
-          }, `${sF}:${Math.round(zF.width)}`, (null !== (HF = null === yF || void 0 === yF ? void 0 : yF.shift) && void 0 !== HF ? HF : 0) === sF)
-        };
-      return LF.set(tF, RF), OF(tF, yF, RF, {
-        shift: "--touch-shop-above-shift",
-        riseClass: "ShopAboveUp",
-        rise: "--touch-shop-above-rise"
-      })
-    }
-    const VF = "(orientation: landscape) and (max-height: 500px)";
-
-    function EF(FF, jF, pF) {
-      (0, HF.useLayoutEffect)((() => {
-        var jF;
-        const HF = null === (jF = FF.current) || void 0 === jF ? void 0 : jF.closest(".BottomMiddleElements");
-        if (!HF || pF) return;
-        const tF = new ResizeObserver((() => {
-            qF(!1)
-          })),
-          KF = () => {
-            tF.disconnect();
-            const FF = document.querySelector(".JoystickZone");
-            for (const jF of [FF, HF, HF.querySelector(".HotBarGameItemsContainer"), ...ZF(HF), ...HF.querySelectorAll(yF)]) jF && tF.observe(jF)
-          };
-        let zF = null,
-          CF = !1;
-        const qF = FF => {
-            CF ||= FF, zF ??= requestAnimationFrame((() => {
-              zF = null, CF && (CF = !1, KF()), fF(document)
-            }))
-          },
-          gF = new MutationObserver((() => {
-            qF(!0)
-          }));
-        gF.observe(HF, {
-          childList: !0
-        });
-        for (const FF of sF(HF)) gF.observe(FF, {
-          childList: !0,
-          subtree: !0
-        });
-        fF(document), KF();
-        const iF = () => {
-            qF(!0)
-          },
-          lF = [(0, oF.p)(vF.c, iF), (0, oF.p)(WF.d, iF)],
-          JF = new MutationObserver((() => {
-            qF(!1)
-          }));
-        return FF.current && JF.observe(FF.current, {
-          attributes: !0,
-          attributeFilter: ["data-pressing"],
-          subtree: !0
-        }), () => {
-          JF.disconnect(), null !== zF && cancelAnimationFrame(zF), tF.disconnect(), gF.disconnect();
-          for (const FF of lF) FF()
-        }
-      }), [FF, jF, pF])
+        })()), this.modelCache[tV]
+      }
+      async update(VV, XV) {
+        var PV;
+        const {
+          thinInstMgr: fV,
+          ZN: IV
+        } = this;
+        this.cosmeticNames[VV] = XV;
+        const SV = this.attachmentsByType[VV];
+        if (SV)
+          for (const {
+              mesh: pV,
+              destNode: jV,
+              bones: cV
+            }
+            of SV) {
+            null !== cV && (0, tV.gb)(this.shownBones, cV), ZV(pV, !1);
+            const VV = fV.getNamedNode(IV, jV);
+            fV.detachTransformNodeIfFound(pV, IV, VV)
+          }
+        this.attachmentsByType[VV] = [];
+        const gV = (0, pV.o)(VV, XV);
+        if (null !== gV && void 0 !== gV && null !== (PV = gV.attachments) && void 0 !== PV && PV.length)
+          for (const tV of gV.attachments) {
+            let PV;
+            try {
+              PV = await this.loadModel(tV.modelGlb, tV.texture, tV.animation)
+            } catch {
+              continue
+            }
+            if (this.cosmeticNames[VV] !== XV) return;
+            const pV = PV.nodesByName.get(tV.modelNode);
+            pV ? (bV(pV, tV, fV, IV), this.attachmentsByType[VV].push({
+              mesh: pV,
+              destNode: tV.destNode,
+              bones: PV.bones
+            }), null !== PV.bones && this.shownBones.push(PV.bones)) : console.error(`Preview attachment node ${tV.modelNode} not found in ${tV.modelGlb}`)
+          }
+      }
+      writePoses(VV) {
+        for (const XV of this.shownBones) XV.write(VV)
+      }
     }
   },
-  10469: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => qF,
-      f: () => sF
+  44277: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      openCharacterPreview: () => OX
     });
-    var HF = pF(51),
-      oF = pF(23),
-      vF = pF(10451),
-      WF = pF(3681),
-      tF = pF(10459),
-      KF = pF(10453),
-      zF = pF(4989);
-
-    function CF(FF) {
-      const jF = FF.getBoundingClientRect();
-      return jF.width > 0 && jF.height > 0 ? (0, vF.j)(jF) : null
-    }
-
-    function qF(FF) {
-      const jF = FF.ownerDocument.documentElement.classList,
-        pF = FF.classList.contains("ShopKey") ? "HudHide-shop" : FF.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== pF && (jF.contains(pF) || jF.contains("HudHide-inventory")) ? null : CF(FF)
-    }
-
-    function gF(FF) {
-      const jF = CF(FF),
-        pF = FF.firstElementChild;
-      if (null === jF) return null;
-      const {
-        x: HF,
-        y: oF
-      } = (0, vF.c)(jF), WF = pF.offsetWidth / 2, tF = pF.offsetHeight / 2;
-      return {
-        left: HF - WF,
-        top: oF - tF,
-        right: HF + WF,
-        bottom: oF + tF
+    var tV = PV(40993),
+      pV = PV(2718),
+      fV = PV(663),
+      IV = PV(40026),
+      SV = PV(3415),
+      gV = PV(40021),
+      jV = PV(43156),
+      ZV = PV(43428),
+      cV = PV(44186),
+      bV = PV(39964),
+      kV = PV(43570),
+      LV = PV(40082),
+      TV = PV(43591),
+      wV = PV(44241),
+      nV = PV(39958),
+      eV = PV(44221),
+      sV = PV(44214),
+      YV = PV(40148),
+      UV = PV(41714),
+      CV = PV(42082),
+      lV = PV(42112),
+      EV = PV(42123),
+      OV = PV(42091),
+      FV = PV(4986),
+      KV = PV(40421);
+    const rV = [0, 1, 0];
+    class WV {
+      constructor(VV) {
+        this.node = VV, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const XV of VV.getChildTransformNodes()) this.nodesByName.set(XV.name, XV), this.rests.set(XV.name, (0, KV.i)(XV))
+      }
+      play(VV, XV) {
+        const PV = this.clip(VV);
+        PV && (PV.pose.pose(XV), (0, KV.t)(PV.pose, PV.nodes))
+      }
+      clip(VV) {
+        let XV = this.clips.get(VV);
+        if (void 0 === XV) {
+          const PV = (0, KV.m)(VV, (VV => {
+            var XV;
+            return null !== (XV = this.rests.get(VV)) && void 0 !== XV ? XV : null
+          }));
+          XV = PV && {
+            pose: PV,
+            nodes: PV.boneNames.map((VV => this.nodesByName.get(VV)))
+          }, this.clips.set(VV, XV)
+        }
+        return XV
       }
     }
-    const iF = `.TouchInventoryKey, .TouchSprintKey, ${WF.b}`;
 
-    function lF(FF, jF) {
-      const pF = jF.map((jF => {
-        const pF = FF.ownerDocument.createElement("div");
-        return pF.className = `TouchSlotProbe TouchSlot${jF}`, {
-          slot: jF,
-          probe: pF
+    function dV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new bV.hL(VV[0] * XV, VV[1] * XV, VV[2] * XV)
+    }
+    class aV {
+      constructor(VV, XV) {
+        this.RT = VV, this.scale = XV, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+      }
+      async setPet(VV) {
+        var XV;
+        this.petName = VV, null === (XV = this.shownPet) || void 0 === XV || XV.node.bC(!1), this.shownPet = null;
+        const PV = (0, CV.i)(VV);
+        if (!PV) return;
+        let tV;
+        try {
+          tV = await this.petNode(PV.model)
+        } catch {
+          return
         }
-      }));
-      FF.append(...pF.map((FF => {
-        let {
-          probe: jF
-        } = FF;
-        return jF
-      })));
-      try {
-        const HF = pF.map((FF => {
-          let {
-            slot: jF,
-            probe: pF
-          } = FF;
+        this.petName === VV && (tV.node.bC(!0), this.shownPet = tV)
+      }
+      setAura(VV) {
+        const XV = (0, CV.h)(VV);
+        return VV === this.auraName && XV === this.auraTuning || (this.auraName = VV, this.auraTuning = XV, this.auraDrawn = this.showAura(VV, XV)), this.auraDrawn
+      }
+      async showAura(VV, XV) {
+        var PV, tV, pV;
+        const fV = ++this.auraSeq;
+        if (null === (PV = this.aura) || void 0 === PV || PV.dispose(!1), this.aura = null, !XV) return;
+        const IV = await (0, UV.j)().catch((XV => (console.error(`Couldn't load the preview's particles for ${VV}:`, XV), null)));
+        if (!IV || fV !== this.auraSeq) return;
+        const {
+          scale: SV
+        } = this, {
+          opts: gV,
+          half: jV
+        } = (0, EV.c)(XV), ZV = IV(this.RT, `aura|${VV}`, gV.yc), cV = this.particleTexture(XV.particles.texture);
+        ZV.texture = cV, (0, OV.b)(ZV, {
+          ...gV,
+          minSize: gV.minSize * SV,
+          maxSize: gV.maxSize * SV,
+          minEmitPower: gV.minEmitPower * SV,
+          maxEmitPower: gV.maxEmitPower * SV,
+          gravity: gV.gravity && [gV.gravity[0] * SV, gV.gravity[1] * SV, gV.gravity[2] * SV]
+        }), ZV.emitRate = gV.emitRate, ZV.createBoxEmitter(dV(null !== (tV = gV.dir1) && void 0 !== tV ? tV : rV), dV(null !== (pV = gV.dir2) && void 0 !== pV ? pV : rV), dV(jV, -SV), dV(jV, SV));
+        const [kV, LV, TV] = XV.offset;
+        ZV.emitter = new bV.hL(kV * SV, (LV - 1) * SV, TV * SV), ZV.start(), this.aura = ZV;
+        const wV = cV.mirror;
+        wV.isReady() || wV.loadingError || await new Promise((XV => {
+          wV.onLoadObservable.addOnce((() => {
+            XV()
+          })), wV.getInternalTexture().onErrorObservable.addOnce((PV => {
+            let {
+              message: tV
+            } = PV;
+            console.error(`Preview aura ${VV}'s texture failed to load: ${tV}`), XV()
+          }))
+        }))
+      }
+      writePose(VV) {
+        var XV;
+        if (!this.shownPet) return;
+        const PV = (0, CV.i)(this.petName),
+          {
+            scale: tV
+          } = this;
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, PV);
+        const [pV, fV, IV] = PV.followOffset, {
+          node: SV
+        } = this.shownPet;
+        SV.position.set(pV * tV, (fV + (0, lV.e)(PV, VV) - 1) * tV, IV * tV), SV.rotation.y = PV.yawOffset, SV.Ec.KXV(PV.scale * tV), null !== (XV = PV.clips) && void 0 !== XV && XV.fly && this.shownPet.play(PV.clips.fly, VV)
+      }
+      isolatePet() {
+        this.petIsolated = !0
+      }
+      writeIsolatedPose(VV, XV) {
+        var PV, tV, pV;
+        const {
+          node: fV
+        } = VV;
+        fV.position.KXV(0), fV.rotation.y = XV.yawOffset, fV.Ec.KXV(1);
+        const IV = null !== (PV = null === (tV = XV.clips) || void 0 === tV ? void 0 : tV.perch) && void 0 !== PV ? PV : null === (pV = XV.clips) || void 0 === pV ? void 0 : pV.fly;
+        IV && VV.play(IV, 0);
+        const {
+          min: SV,
+          max: gV
+        } = fV.getHierarchyBoundingVectors(!0), jV = 2 * this.scale / (gV.y - SV.y);
+        fV.Ec.KXV(jV), fV.position.set(-(SV.x + gV.x) / 2 * jV, -(SV.y + gV.y) / 2 * jV, -(SV.z + gV.z) / 2 * jV)
+      }
+      petNode(VV) {
+        let XV = this.petNodes.get(VV);
+        return XV || (XV = (0, eV.i)(this.RT, VV, void 0, {
+          keepTransforms: !0,
+          backFaceCulling: !0
+        }).then((XV => {
+          const PV = new sV.c(`pet|${VV}`, this.RT);
+          PV.bC(!1);
+          for (const VV of XV.rootNodes) VV.parent = PV, (0, eV.m)(VV, !0);
+          return new WV(PV)
+        }), (XV => {
+          throw this.petNodes.delete(VV), console.error(`Failed to load preview pet ${VV}:`, XV), XV
+        })), this.petNodes.set(VV, XV)), XV
+      }
+      particleTexture(VV) {
+        let XV = this.particleTextures.get(VV);
+        return XV || (XV = (0, YV.r)(this.RT, (0, FV.f)(VV)), this.particleTextures.set(VV, XV)), XV
+      }
+    }
+    var iV = PV(43717),
+      zV = PV(43730),
+      uV = PV(43751);
+
+    function vV(VV) {
+      const XV = [],
+        PV = [],
+        tV = [],
+        pV = [],
+        fV = void 0 !== VV.width ? VV.width : void 0 !== VV.size ? VV.size : 1,
+        IV = void 0 !== VV.height ? VV.height : void 0 !== VV.size ? VV.size : 1,
+        SV = 0 === VV.sideOrientation ? 0 : VV.sideOrientation || zV.c.DEFAULTSIDE,
+        gV = fV / 2,
+        jV = IV / 2;
+      PV.push(-gV, -jV, 0), tV.push(0, 0, -1), pV.push(0, uV.c ? 1 : 0), PV.push(gV, -jV, 0), tV.push(0, 0, -1), pV.push(1, uV.c ? 1 : 0), PV.push(gV, jV, 0), tV.push(0, 0, -1), pV.push(1, uV.c ? 0 : 1), PV.push(-gV, jV, 0), tV.push(0, 0, -1), pV.push(0, uV.c ? 0 : 1), XV.push(0), XV.push(1), XV.push(2), XV.push(0), XV.push(2), XV.push(3), zV.c._ComputeSides(SV, PV, XV, tV, pV, VV.frontUVs, VV.backUVs);
+      const ZV = new zV.c;
+      return ZV.indices = XV, ZV.positions = PV, ZV.normals = tV, ZV.uvs = pV, ZV
+    }
+
+    function DV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const tV = new iV.e(VV, PV);
+      XV.sideOrientation = iV.e._GetDefaultSideOrientation(XV.sideOrientation), tV._originalBuilderSideOrientation = XV.sideOrientation;
+      return vV(XV).applyToMesh(tV, XV.updatable), XV.sourcePlane && (tV.translate(XV.sourcePlane.normal, -XV.sourcePlane.d), tV.setDirection(XV.sourcePlane.normal.scale(-1))), tV
+    }
+    let BV = !1;
+    BV || (BV = !0, zV.c.CreatePlane = vV, iV.e.CreatePlane = (VV, XV, PV, tV, pV) => DV(VV, {
+      size: XV,
+      width: XV,
+      height: XV,
+      sideOrientation: pV,
+      updatable: tV
+    }, PV));
+    var QV = PV(44273),
+      oV = PV(44257),
+      hV = PV(38789),
+      qV = PV(38815),
+      GV = PV(38888),
+      JV = PV(41813),
+      NV = PV(41827),
+      RV = PV(41820);
+    class MV {
+      constructor(VV, XV) {
+        this.scale = XV, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new QV.b("previewNametag", this.canvas, VV, !1, wV.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const PV = new TV.StandardMaterial("previewNametag", VV);
+        PV.diffuseTexture = this.texture, PV.useAlphaFromDiffuseTexture = !0, PV.emissiveColor = LV.Color3.White(), PV.disableLighting = !0, this.plane = DV("previewNametag", {
+          size: 1
+        }, VV), this.plane.material = PV, this.plane.billboardMode = oV.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = RV.d, this.plane.AT = !1, this.plane.bC(!1)
+      }
+      set(VV) {
+        var XV;
+        if (VV !== this.shown) {
+          if (this.shown = VV, null === (XV = this.stopRedrawing) || void 0 === XV || XV.call(this), this.stopRedrawing = null, null === VV || void 0 === VV || !VV.name) return this.heightPx = 0, void this.plane.bC(!1);
+          GV.l.untilLoadedFor(VV.name).then((() => {
+            this.shown === VV && (this.draw(VV), this.stopRedrawing = (0, GV.i)((() => {
+              this.draw(VV)
+            })))
+          }))
+        }
+      }
+      update(VV, XV) {
+        if (0 === this.heightPx) return;
+        const PV = -this.scale,
+          tV = NV.b + XV,
+          pV = tV * this.scale + PV,
+          fV = VV.position,
+          IV = Math.hypot(fV.x, fV.y - pV, fV.z) / this.scale,
+          SV = 2 * IV * Math.tan(VV.fov / 2) * VV.QL().getAspectRatio(VV),
+          gV = Math.min((0, NV.f)(IV), .9 * SV / (JV.b.TEXT_PLANE_RATIO * this.widthPx)),
+          jV = gV * JV.b.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, PV + (tV + .5 * jV - .05) * this.scale, 0);
+        const ZV = gV * JV.b.TEXT_PLANE_RATIO * this.scale;
+        this.plane.Ec.set(ZV * this.widthPx, ZV * this.heightPx, 1)
+      }
+      draw(VV) {
+        const XV = (0, hV.c)(this.canvas),
+          PV = (0, qV.b)({
+            name: VV.name,
+            ranks: VV.ranks,
+            colour: VV.nameColour,
+            mesh: !0
+          }, XV, GV.s);
+        if (null === PV) return this.heightPx = 0, void this.plane.bC(!1);
+        this.texture.scaleTo(Math.ceil(2 * PV.width), Math.ceil(2 * PV.height)), XV.scale(2, 2), PV.draw(XV), this.texture.update(), this.widthPx = PV.width, this.heightPx = PV.height, this.plane.bC(!0)
+      }
+    }
+    var AV = PV(230),
+      yV = PV(42118);
+    const xV = NV.b - .05;
+    class HV {
+      constructor(VV, XV, PV) {
+        this.camera = VV, this.scale = XV, this.pitch = PV, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+      }
+      get rise() {
+        return this.nametagRise
+      }
+      wear(VV, XV) {
+        this.worn.set(VV, XV), this.raise()
+      }
+      setFits(VV) {
+        this.fits = VV, this.raise()
+      }
+      orbit(VV) {
+        this.raiseTo(0), VV(), this.raise()
+      }
+      raise() {
+        let VV = 0;
+        for (const [PV, tV] of this.worn) {
+          var XV;
+          VV = Math.max(VV, null !== (XV = (0, AV.b)(yV.b[PV], tV)) && void 0 !== XV ? XV : 0)
+        }
+        this.nametagRise = this.fits ? Math.max(0, VV / 64 + .1 - xV) : 0, this.raiseTo(this.nametagRise * this.scale)
+      }
+      raiseTo(VV) {
+        const {
+          fov: XV
+        } = this.camera, PV = this.pitch, tV = VV => Math.cos(PV) + Math.sin(PV) * Math.tan(PV - Math.PI / 2 + VV), pV = (VV - this.applied) / (tV(XV / 2) - tV(-XV / 2));
+        this.camera.radius += pV, this.camera.target.y -= pV * tV(-XV / 2), this.applied = VV
+      }
+    }
+    var mV = PV(40038),
+      VX = (PV(44225), PV(43797), PV(44230), PV(36499)),
+      XX = PV(38769),
+      PX = PV(44283);
+    let tX, pX, fX, IX, SX, gX, jX, ZX, cX, bX, kX, LX, TX;
+    const wX = 8.33,
+      nX = document.createElement("canvas");
+    async function eX() {
+      await new Promise((VV => {
+        setTimeout((() => {
+          VV()
+        }), 100)
+      }))
+    }
+    nX.classList.add("CharCustomisationPreviewCanvas");
+    const sX = {};
+
+    function YX(VV, XV) {
+      if (!IX) return;
+      const IV = (0, pV.f)();
+      if (IV.wq(!1), tV.c.Player.meshApi.updatePlayerCosmetic(IV.GJ, jX, VV, XV, !0), LX.wear(VV, XV), "cape" === VV)
+        if (XV === fV.f) SX.bC(!1);
+        else {
+          SX.bC(!0);
+          SX.material.diffuseTexture = new wV.b(PV(41774)(`./cape_${XV}.png`), SX.xJ(), {
+            invertY: !1,
+            samplingMode: wV.b.NEAREST_NEAREST_MIPLINEAR
+          })
+        }
+      "pet" === VV ? sX.pet = bX.setPet(XV) : "aura" === VV ? sX.aura = bX.setAura(XV) : sX[VV] = cX.update(VV, XV)
+    }
+
+    function UX(VV, XV) {
+      const [PV, tV] = (0, XX.e)(VV, XV, window.devicePixelRatio);
+      tX.setSize(Math.max(PV, Math.floor(VV)), Math.max(tV, Math.floor(XV)))
+    }
+    let CX = 0;
+    class lX {
+      constructor(VV, XV) {
+        var PV;
+        this.framing = XV, this.ready = TX, this.dev = {
+          canvas: () => nX,
+          captureFrame: VV => (0, PX.b)((() => this.closed ? null : nX), (VV => {
+            const XV = fX.onAfterRenderObservable.addOnce(VV);
+            return () => {
+              fX.onAfterRenderObservable.remove(XV)
+            }
+          }), VV),
+          isolateHead(VV) {
+            const XV = gX.getNodeNames(jX);
+            for (let PV = 0; PV < XV.length; PV++) "HeadMesh" !== XV[PV] && "__root__" !== XV[PV] && "TorsoNode" !== XV[PV] && gX.setNodeEnabled(jX, PV, !1);
+            if (VV) {
+              const VV = gX.getNamedNode(jX, "HeadMesh");
+              gX.setNodeDisableColorWrite(jX, VV, !0, (VV => {
+                const XV = new TV.StandardMaterial(`${VV.name}_depthOnly`, VV.xJ());
+                return XV.disableColorWrite = !0, XV
+              }))
+            }
+            gX.setPosition(jX, 0, -12, 0), kX.set(null), YX("pet", "pet_none"), YX("aura", "aura_none")
+          },
+          fitOutfit: VV => {
+            LX.setFits(VV && "player" === this.framing)
+          },
+          isolatePet() {
+            const VV = gX.getNodeNames(jX).length;
+            for (let XV = 0; XV < VV; XV++) gX.setNodeEnabled(jX, XV, !1);
+            SX.bC(!1), YX("aura", "aura_none"), kX.set(null), bX.isolatePet()
+          }
+        }, this.closed = !1, this.resetCamera(), null === (PV = kX) || void 0 === PV || PV.set(null);
+        const tV = VV.getBoundingClientRect();
+        UX(tV.width, tV.height), CX++, tX.stopRenderLoop(), tX.runRenderLoop((() => {
+          var VV, XV, PV, tV;
+          null === (VV = ZX) || void 0 === VV || VV.render(tX.getDeltaTime());
+          const pV = performance.now() / 1e3;
+          null === (XV = cX) || void 0 === XV || XV.writePoses(pV), null === (PV = bX) || void 0 === PV || PV.writePose(pV), null === (tV = kX) || void 0 === tV || tV.update(pX, LX.rise), fX.render()
+        }))
+      }
+      isReady() {
+        return !!IX
+      }
+      setCosmetic(VV, XV) {
+        YX(VV, XV)
+      }
+      setNametag(VV) {
+        var XV;
+        null === (XV = kX) || void 0 === XV || XV.set(VV)
+      }
+      playEmote(VV) {
+        if (!ZX) return;
+        if (!VV) return void ZX.stopAnimation(gV.g.Emote);
+        const XV = (0, IV.h)((0, SV.h)(VV).animation);
+        ZX.startAnimation(XV, gV.g.Emote, 0, SV.d)
+      }
+      async untilDrawn(VV) {
+        if (await eX(), "cape" === VV && SX) {
+          const VV = SX.material,
+            XV = null === VV || void 0 === VV ? void 0 : VV.diffuseTexture;
+          XV && !XV.isReady() && (await new Promise((VV => {
+            XV.onLoadObservable.addOnce((() => {
+              VV()
+            }))
+          })), await eX())
+        }
+        sX[VV] && (await sX[VV], await eX()), await fX.whenReadyAsync(), await new Promise((VV => {
+          fX.onAfterRenderObservable.addOnce((() => {
+            VV()
+          }))
+        }))
+      }
+      setOrbit(VV) {
+        EX(VV)
+      }
+      resetCamera() {
+        pX.inertialAlphaOffset = 0, pX.inertialBetaOffset = 0, pX.inertialRadiusOffset = 0, LX.setFits("player" === this.framing), EX(VX.e[this.framing])
+      }
+      resize(VV, XV) {
+        UX(VV, XV)
+      }
+      close() {
+        var VV;
+        this.closed || (this.closed = !0, CX--, 0 === CX && (tX.stopRenderLoop(), null === (VV = kX) || void 0 === VV || VV.set(null)))
+      }
+    }
+
+    function EX(VV) {
+      let {
+        yaw: XV,
+        pitch: PV,
+        radius: tV,
+        target: pV
+      } = VV;
+      LX.orbit((() => {
+        pX.alpha = XV, pX.beta = PV, tV && (pX.radius = tV), pV && pX.target.set(pV[0], pV[1], pV[2])
+      }))
+    }
+
+    function OX(VV, XV) {
+      return VV.appendChild(nX), tX || function() {
+        tX = new jV.d(nX, !0, {
+          preserveDrawingBuffer: !0
+        });
+        const VV = (0, pV.f)();
+        tX.UfV = VV.Fc.engine.UfV, fX = new ZV.c(tX), fX.clearColor = new LV.c(0, 0, 0, 0), fX.ambientColor = new LV.Color3(1, 1, 1), pX = new cV.c("gn", 0, 0, 1, bV.hL.Zero(), fX), pX.attachControl(nX, !0), pX.panningSensibility = 0, LX = new HV(pX, wX, VX.e.player.pitch), TX = (0, tV.t)("Player", fX, !0).then((XV => {
+          IX = XV.meshApi, SX = XV.capeMesh, gX = VV.Fc.pN, jX = (0, tV.l)("Player", wX, !0, !0), gX.setPosition(jX, 0, -wX, 0);
+          const PV = gX.getNamedNode(jX, "BodyMesh");
+          gX.attachTransformNode(SX, jX, PV), gX.set(jX, "aOpacity", 1), gX.JR(jX, "aOpacity", 1), cX = new eV.e(fX, gX, jX), bX = new aV(fX, wX), kX = new MV(fX, wX), ZX = new nV.AnimatorState, ZX.rb = VV, ZX.thinInstMgr = gX, ZX.ZN = jX, ZX.DpV = gX.xpV(jX, 0), ZX.modelLifeformType = "Player", ZX.nodeNameAliases = (0, mV.c)("Player").nodeNameAliases;
+          const pV = SX.oR().boundingBox;
+          SX.position.y = ((24 - pV.maximum.y + pV.minimum.y) / 2 - 1 / 32) / wX, SX.position.z = -1 / wX, SX.rotationQuaternion = null;
+          const fV = Math.PI / 18,
+            IV = pV.maximum.y / wX;
+          SX.rotation.x = fV;
+          const SV = Math.cos(fV),
+            gV = Math.sin(fV);
+          SX.position.y += IV * (1 - SV) + 0 * gV, SX.position.z -= IV * gV + 0 * (1 - SV);
+          const jV = new TV.StandardMaterial("capeMaterial", SX.xJ());
+          SX.material = jV;
+          const ZV = new LV.Color3(1, 1, 1);
+          jV.diffuseColor = new LV.Color3, jV.specularColor = new LV.Color3, jV.emissiveColor = new LV.Color3, jV.ambientColor = new LV.Color3, ZV.scaleToRef(.43, jV.diffuseColor), ZV.scaleToRef(1.75, jV.ambientColor), jV.freeze();
+          const cV = new kV.c("light", new bV.hL(-.1, 1, -.3), fX);
+          cV.diffuse = new LV.Color3(1, 1, 1), cV.specular = new LV.Color3(1, 1, 1), cV.groundColor = new LV.Color3(.5, .5, .5)
+        }))
+      }(), new lX(VV, XV)
+    }
+  },
+  44230: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      CapeMaterialPlugin: () => YV,
+      HueTintMaterialPlugin: () => UV,
+      LifeformMaterialPlugin: () => CV,
+      OverlayMaterialPlugin: () => lV
+    });
+    var tV = PV(44234),
+      pV = PV(40910);
+    class fV extends((0, tV.g)(pV.c)) {}(0, tV.k)(pV.c, fV);
+    var IV = PV(40202);
+    class SV extends((0, tV.g)(IV.f)) {}(0, tV.k)(IV.f, SV);
+    var gV = PV(40727);
+    class jV extends((0, tV.g)(gV.g)) {}(0, tV.k)(gV.g, jV);
+    var ZV = PV(40225),
+      cV = PV(43591),
+      bV = PV(40220);
+    class kV extends((0, tV.g)(bV.f)) {
+      constructor(VV, XV, PV) {
+        super(VV, XV, PV), (0, ZV.m)(VV)
+      }
+      dispose(VV) {
+        (0, ZV.n)(this._material), super.dispose(VV)
+      }
+    }(0, tV.k)(bV.f, kV), (0, bV.i)({
+      disableUnusedSpecularTerm: tV.e,
+      isLightingDisabled: VV => VV instanceof cV.StandardMaterial && VV.disableLighting
+    });
+    var LV = PV(41678);
+    class TV extends((0, tV.g)(LV.c)) {}(0, tV.k)(LV.c, TV);
+    var wV = PV(41765),
+      nV = PV(40091),
+      eV = PV(41029),
+      sV = PV(40215);
+    class YV extends((0, tV.g)(wV.b)) {}(0, tV.k)(wV.b, YV);
+    class UV extends((0, tV.g)(nV.d)) {}(0, tV.k)(nV.d, UV);
+    class CV extends((0, tV.g)(eV.r)) {}(0, tV.k)(eV.r, CV);
+    class lV extends((0, tV.g)(sV.d)) {}(0, tV.k)(sV.d, lV)
+  },
+  36363: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => fV
+    });
+    var tV = PV(1475);
+
+    function pV() {
+      var VV, XV;
+      return null !== (VV = null === (XV = screen.orientation) || void 0 === XV ? void 0 : XV.type) && void 0 !== VV ? VV : innerWidth > innerHeight ? "landscape" : "portrait"
+    }
+    const fV = new class {
+      constructor() {
+        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
+          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
+        }
+      }
+      isHeld() {
+        return this.holding && pV() !== this.heldOrientation && (this.holding = !1), this.holding
+      }
+      hold() {
+        this.heldOrientation = pV(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, tV.WT)(new Error("Game view size held for 60 s"))
+        }), 6e4)
+      }
+      release() {
+        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
+          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
+          else {
+            this.holding = !1;
+            for (const VV of this.resizers) VV()
+          }
+        }), 1e3)
+      }
+      heldSizer(VV) {
+        let XV = !1;
+        return () => {
+          if (XV && this.isHeld()) return null;
+          const PV = VV();
+          return XV ||= null !== PV, PV
+        }
+      }
+      onRelease(VV) {
+        return this.resizers.add(VV), () => {
+          this.resizers.delete(VV)
+        }
+      }
+    }
+  },
+  38789: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(VV, XV).getContext("2d", PV);
+      const tV = document.createElement("canvas");
+      return tV.width = VV, tV.height = XV, tV.getContext("2d", PV)
+    }
+
+    function pV(VV, XV) {
+      return VV.getContext("2d", XV)
+    }
+    PV.d(XV, {
+      c: () => pV,
+      d: () => tV
+    })
+  },
+  44283: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      return new Promise((tV => {
+        const pV = setTimeout((() => {
+            fV(), tV(null)
+          }), PV),
+          fV = XV((() => {
+            clearTimeout(pV);
+            const XV = VV();
+            tV(null === XV ? null : function(VV) {
+              if (0 === VV.width || 0 === VV.height) return null;
+              const XV = document.createElement("canvas");
+              XV.width = VV.width, XV.height = VV.height;
+              const PV = XV.getContext("2d");
+              return PV ? (PV.drawImage(VV, 0, 0), XV) : null
+            }(XV))
+          }))
+      }))
+    }
+    PV.d(XV, {
+      b: () => tV
+    })
+  },
+  38769: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => tV,
+      e: () => fV
+    });
+    const tV = 4e5,
+      pV = 2;
+
+    function fV(VV, XV, PV) {
+      let [fV, IV] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [VV, XV], SV = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tV, gV = Math.min(Number.isFinite(PV) && PV > 0 ? PV : 1, pV);
+      const jV = Math.max(0, fV, VV) * Math.max(0, IV, XV) * gV * gV;
+      return jV > SV && (gV *= Math.sqrt(SV / jV)), [Math.max(1, Math.floor(Math.max(0, VV) * gV)), Math.max(1, Math.floor(Math.max(0, XV) * gV))]
+    }
+  },
+  10624: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => pV,
+      i: () => IV,
+      m: () => SV,
+      n: () => gV
+    });
+    var tV = PV(32);
+    const pV = "touchSprintChanged";
+    let fV = !0;
+
+    function IV() {
+      return fV
+    }
+
+    function SV(VV) {
+      VV !== fV && (fV = VV, tV.j.mZ(pV, VV))
+    }
+
+    function gV(VV, XV) {
+      return null !== VV && null !== XV && VV > XV
+    }
+  },
+  38898: (VV, XV, PV) => {
+    function tV() {
+      return PV(38900)
+    }
+
+    function pV() {
+      return PV(38908)
+    }
+
+    function fV(VV) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(VV)
+    }
+    PV.d(XV, {
+      d: () => fV,
+      e: () => tV,
+      g: () => pV
+    })
+  },
+  44234: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => qV,
+      g: () => sV,
+      k: () => yV
+    });
+    var tV = PV(43591),
+      pV = PV(44238),
+      fV = PV(44273),
+      IV = PV(44241),
+      SV = PV(40701),
+      gV = PV(40708),
+      jV = PV(40712),
+      ZV = PV(40721),
+      cV = PV(40183),
+      bV = PV(40141),
+      kV = PV(40148),
+      LV = PV(44245),
+      TV = PV(40112),
+      wV = PV(40125),
+      nV = PV(40098);
+
+    function eV(VV, XV) {
+      return Object.assign((function(VV, PV, tV, pV) {
+        return XV(this.featureState, VV, PV, tV, pV)
+      }), {
+        Sc: VV
+      })
+    }
+
+    function sV(VV) {
+      const XV = class extends LV.e {
+          constructor(XV, PV) {
+            const tV = (0, wV.eb)(XV),
+              pV = tV && (0, wV.u)(tV, VV.name);
+            for (var fV = arguments.length, IV = new Array(fV > 2 ? fV - 2 : 0), SV = 2; SV < fV; SV++) IV[SV - 2] = arguments[SV];
+            super(XV, VV.name, VV.priority, pV ? pV.defines : VV.defines(...IV), !1), this.featureState = void 0, this.featureState = PV, this._pluginManager._addPlugin(this), this._enable(!0), (0, wV.w)(this._material, VV, this.featureState, this._pluginDefineNames)
+          }
+          getClassName() {
+            return VV.className
+          }
+          isCompatible(VV) {
+            return VV === nV.d.GLSL || VV === nV.d.WGSL
+          }
+        },
+        PV = (0, TV.g)(VV);
+      for (const [tV, pV] of Object.entries(TV.e)) {
+        const fV = VV[tV];
+        if (fV) {
+          const VV = PV[tV];
+          Object.defineProperty(XV.prototype, pV, {
+            value: eV(fV, VV),
+            writable: !0,
+            configurable: !0
+          })
+        }
+      }
+      return XV
+    }
+    class YV extends(sV(SV.d)) {}
+    var UV = PV(43156),
+      CV = PV(44247),
+      lV = PV(44253);
+
+    function EV(VV, XV, PV) {
+      return (0, lV.e)(PV, XV.urls, (() => async function(VV, XV, PV) {
+        const {
+          width: tV
+        } = VV[0].getSize(), pV = VV.map(((VV, PV) => {
+          var pV;
+          const fV = Math.round(VV.getSize().height / tV),
+            IV = null === XV || void 0 === XV ? void 0 : XV[PV];
           return {
-            slot: jF,
-            face: CF(pF)
+            pixels: IV && IV.byteLength === tV * tV * fV * 4 ? IV : null !== (pV = OV.get(VV.getInternalTexture())) && void 0 !== pV ? pV : VV._readPixelsSync(),
+            layers: fV
+          }
+        })), fV = Math.min(PV.QL().getCaps().texture2DArrayMaxLayerCount, 256), SV = (0, lV.b)(pV, tV, fV).map((VV => {
+          let {
+            pixels: XV,
+            layers: pV
+          } = VV;
+          return {
+            atlas: new CV.b(XV, tV, tV, pV, UV.d.TEXTUREFORMAT_RGBA, PV, !0, !1, IV.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: pV
           }
         }));
-        if (HF.every((FF => {
-            let {
-              face: jF
-            } = FF;
-            return null === jF
-          }))) return null;
-        const oF = [...FF.querySelectorAll(":scope > .TouchKeyHit")].filter((FF => FF.classList.contains("BoostKey") || !jF.some((jF => FF.classList.contains(`TouchSlot${jF}`))))).map(gF),
-          WF = [...FF.ownerDocument.querySelectorAll(iF)].map(qF);
-        return function(FF, jF) {
-          const pF = [...jF],
-            HF = [],
-            oF = [];
-          for (const {
-              face: tF,
-              slot: zF
-            }
-            of FF) null !== tF && (pF.some((FF => (0, vF.n)(tF, FF, KF.c))) ? oF.push(zF) : (HF.push(zF), pF.push(tF)));
-          const WF = [...HF, ...oF];
-          return FF.map((FF => {
-            let {
-              slot: jF,
-              face: pF
-            } = FF;
-            return null === pF ? jF : WF.shift()
-          }))
-        }(HF, [...oF, ...WF].filter((FF => null !== FF)))
-      } finally {
-        for (const {
-            probe: FF
-          }
-          of pF) FF.remove()
-      }
+        return VV.forEach(((VV, XV) => {
+          const tV = VV.getInternalTexture();
+          OV.has(tV) || (! function(VV, XV) {
+            const PV = XV.createRawTexture(new Uint8Array(4), 1, 1, UV.d.TEXTUREFORMAT_RGBA, !1, !1, IV.b.NEAREST_SAMPLINGMODE);
+            VV._hardwareTexture.release(), XV.unbindAllTextures(), PV._swapAndDie(VV, !1)
+          }(tV, PV.QL()), OV.set(tV, pV[XV].pixels))
+        })), SV
+      }(VV, XV.pixels, PV)))
     }
-
-    function sF(FF, jF) {
-      const [pF, vF] = (0, HF.useState)((() => (0, tF.m)(FF)));
-      return (0, HF.useLayoutEffect)((() => {
-        var pF;
-        const HF = jF.current;
-        if (!HF) return;
-        const KF = (0, tF.m)(FF),
-          CF = () => {
-            const FF = lF(HF, KF);
-            vF((jF => {
-              const pF = null !== FF && void 0 !== FF ? FF : jF.length === KF.length ? jF : KF;
-              return pF.join() === jF.join() ? jF : pF
+    const OV = new WeakMap;
+    var FV = PV(40723);
+    class KV extends(sV(gV.e)) {
+      constructor(VV, XV) {
+        super(VV, XV), this.loaded = new Set, this.mirrors = void 0, this.mirrors = XV.textures.map((VV => VV.mirror)), XV.useWebGL2 && !XV.imagesPerAtlas.length && XV.textureAtlases.splice(0, XV.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((VV, XV) => {
+          VV.onLoadObservable.add((VV => {
+            this.setTextureArrayData(VV, XV).catch((VV => {
+              console.error(`Failed to build the texture arrays, at atlas ${XV}`, VV)
             }))
-          };
-        CF(), window.addEventListener("resize", CF);
-        const qF = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(CF);
-        null === qF || void 0 === qF || qF.observe(null !== (pF = HF.closest(".BottomRightElements")) && void 0 !== pF ? pF : HF);
-        const gF = [(0, oF.p)(WF.c, CF), (0, oF.p)(zF.d, CF), (0, oF.p)(WF.o, CF)];
-        return () => {
-          window.removeEventListener("resize", CF), null === qF || void 0 === qF || qF.disconnect();
-          for (const FF of gF) FF()
-        }
-      }), [FF, jF]), pF.length === (0, tF.m)(FF).length ? pF : (0, tF.m)(FF)
+          }))
+        })), (0, FV.i)(XV, VV.shaderLanguage)
+      }
+      async setTextureArrayData(VV, XV) {
+        const PV = this.featureState,
+          {
+            width: tV,
+            height: pV
+          } = VV.getSize(),
+          fV = this._material.shaderLanguage;
+        if (!PV.useWebGL2) return void(0, FV.e)(this._material, PV, XV, tV, Math.round(pV / tV), fV);
+        if (this.loaded.add(XV), this.loaded.size < this.mirrors.length) return;
+        const IV = await EV(this.mirrors, PV.sources, this._material.xJ());
+        (0, FV.b)(this._material, PV, IV, tV, fV)
+      }
     }
-  },
-  10451: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => KF,
-      C: () => gF,
-      D: () => zF,
-      H: () => lF,
-      I: () => vF,
-      c: () => oF,
-      f: () => tF,
-      j: () => HF,
-      l: () => sF,
-      n: () => iF,
-      q: () => CF,
-      s: () => WF,
-      u: () => ZF,
-      x: () => qF
-    });
-    const HF = FF => ({
-      left: FF.left,
-      top: FF.top,
-      right: FF.right,
-      bottom: FF.bottom
-    });
-
-    function oF(FF) {
-      return {
-        x: (FF.left + FF.right) / 2,
-        y: (FF.top + FF.bottom) / 2
+    var rV = PV(44255),
+      WV = PV(43635),
+      dV = PV(39964),
+      aV = PV(44257),
+      iV = PV(43730),
+      zV = PV(43622),
+      uV = PV(44214),
+      vV = PV(40394),
+      DV = PV(44264);
+    class BV extends rV.d {
+      getData() {
+        return null
+      }
+      _rebuild() {}
+      restore() {
+        super._rebuild()
+      }
+    }
+    const QV = {
+      Mesh: aV.d,
+      TransformNode: uV.c,
+      Vc: rV.d,
+      VertexBuffer: rV.e,
+      BoundingInfo: WV.e,
+      hL: dV.hL,
+      ArenaBuffer: BV,
+      SubMesh: zV.e,
+      VertexData: iV.c,
+      MirroredGeometry: DV.e,
+      meshFromArrays: DV.h,
+      plainMeshFromArrays: DV.k
+    };
+    (0, vV.c)(QV);
+    var oV = PV(40225);
+    class hV extends(sV(ZV.h)) {
+      constructor(VV, XV) {
+        if (super(VV, XV), VV instanceof tV.StandardMaterial && XV.dirLightCount > 0) {
+          const XV = VV,
+            PV = XV._blockDirtyMechanism;
+          XV._blockDirtyMechanism = !0, VV.disableLighting = !0, XV._blockDirtyMechanism = PV;
+          const tV = (0, wV.eb)(VV);
+          tV && (tV.disableLighting = !0, (0, wV.db)(tV))
+        }(0, oV.m)(VV)
+      }
+      dispose(VV) {
+        (0, oV.n)(this._material), super.dispose(VV)
       }
     }
 
-    function vF(FF) {
-      return 0 === FF.length ? null : FF.reduce(((FF, jF) => ({
-        left: Math.min(FF.left, jF.left),
-        top: Math.min(FF.top, jF.top),
-        right: Math.max(FF.right, jF.right),
-        bottom: Math.max(FF.bottom, jF.bottom)
-      })))
-    }
-
-    function WF(FF, jF) {
-      const pF = Math.max(0, (jF - (FF.right - FF.left)) / 2),
-        HF = Math.max(0, (jF - (FF.bottom - FF.top)) / 2);
-      return {
-        left: FF.left - pF,
-        top: FF.top - HF,
-        right: FF.right + pF,
-        bottom: FF.bottom + HF
-      }
-    }
-
-    function tF(FF, jF) {
-      return jF.x >= FF.left && jF.x <= FF.right && jF.y >= FF.top && jF.y <= FF.bottom
-    }
-
-    function KF(FF, jF, pF) {
-      let HF = null,
-        vF = 1 / 0;
-      for (const {
-          id: oF,
-          box: WF
-        }
-        of jF) {
-        const jF = (WF.right - WF.left) * (WF.bottom - WF.top);
-        tF(WF, FF) && jF < vF && (vF = jF, HF = oF)
-      }
-      if (null !== HF) return HF;
-      let KF = 1 / 0;
-      for (const {
-          id: zF,
-          box: CF
-        }
-        of jF) {
-        if (!tF(WF(CF, pF), FF)) continue;
-        const jF = oF(CF),
-          vF = Math.hypot(FF.x - jF.x, FF.y - jF.y);
-        vF < KF && (KF = vF, HF = zF)
-      }
-      return HF
-    }
-
-    function zF(FF, jF, pF) {
-      return {
-        left: pF.left,
-        top: pF.top,
-        right: FF - pF.right,
-        bottom: jF - pF.bottom
-      }
-    }
-
-    function CF(FF, jF, pF, HF) {
-      const oF = (FF, jF, pF) => Math.max(Math.min(jF, 0), Math.min(Math.max(pF, 0), FF));
-      return {
-        x: oF(jF, HF.left - FF.left, HF.right - FF.right),
-        y: oF(pF, HF.top - FF.top, HF.bottom - FF.bottom)
-      }
-    }
-
-    function qF(FF, jF, pF, HF, oF) {
-      const vF = FF.dx * HF + jF,
-        WF = FF.dy * oF + pF,
-        tF = FF => Math.max(-1, Math.min(1, FF));
-      return {
-        dx: tF(vF / HF),
-        dy: tF(WF / oF)
-      }
-    }
-
-    function gF(FF, jF, pF, HF) {
-      return jF <= 0 || pF <= 0 ? 1 : Math.max(.05, Math.min(1, FF / jF, HF / pF))
-    }
-
-    function iF(FF, jF, pF) {
-      return Math.min(FF.right, jF.right) - Math.max(FF.left, jF.left) > pF && Math.min(FF.bottom, jF.bottom) - Math.max(FF.top, jF.top) > pF
-    }
-
-    function lF(FF, jF) {
-      const pF = (FF, jF, pF, HF) => jF - FF > HF - pF ? pF - FF > jF - HF ? HF - jF : pF - FF : FF < pF ? pF - FF : jF > HF ? HF - jF : 0;
-      return {
-        x: pF(FF.left, FF.right, jF.left, jF.right),
-        y: pF(FF.top, FF.bottom, jF.top, jF.bottom)
-      }
-    }
-
-    function sF(FF, jF, pF) {
-      return iF(FF, {
-        left: 0,
-        top: 0,
-        right: jF,
-        bottom: pF
-      }, 0)
-    }
-
-    function ZF(FF, jF) {
-      let {
-        avoid: pF = null,
-        bounds: HF = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, oF = 0, vF = 1 / 0;
-      return FF.forEach(((FF, WF) => {
-        const tF = jF.filter((jF => iF(FF, jF, 0))).length,
-          KF = null !== HF && (FF.left < HF.left || FF.top < HF.top || FF.right > HF.right || FF.bottom > HF.bottom),
-          zF = tF + (pF && iF(FF, pF, 0) ? 1e3 : 0) + (KF ? 1e6 : 0);
-        zF < vF && (oF = WF, vF = zF)
-      })), oF
-    }
-  },
-  10445: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => hF,
-      D: () => zF,
-      G: () => iF,
-      H: () => gF,
-      K: () => qF,
-      e: () => tF,
-      h: () => DF,
-      i: () => RF,
-      m: () => JF,
-      q: () => KF,
-      r: () => lF,
-      v: () => CF,
-      y: () => bF
-    });
-    var HF = pF(10451),
-      oF = pF(3601);
-    const vF = {
-        sprint: "joystick",
-        quickChat: "chat",
-        jump: "cluster",
-        crouch: "cluster",
-        attack: "cluster",
-        use: "cluster",
-        extra: "cluster",
-        game: "cluster",
-        zoom: "cluster",
-        drop: "cluster",
-        arrows: "hotbar",
-        inventory: "hotbar",
-        shop: "inventory",
-        bag: "inventory",
-        ...Object.fromEntries(oF.E.map((FF => [FF, "menu"])))
-      },
-      WF = FF => oF.x.filter((jF => vF[jF] === FF)),
-      tF = new Set(WF("cluster")),
-      KF = new Set(WF("inventory")),
-      zF = FF => "inventory" === FF || KF.has(FF),
-      CF = FF => {
-        const jF = vF[FF];
-        return void 0 === jF ? [] : [jF, ...CF(jF)]
-      },
-      qF = FF => [FF, ...CF(FF)],
-      gF = (FF, jF, pF) => "shop" === FF && jF ? pF("inventory") ? ["inventory"] : pF("bag") ? [FF, "bag"] : [FF] : [FF],
-      iF = (FF, jF, pF, oF) => {
-        const vF = FF => {
-          const vF = jF[FF],
-            {
-              x: WF,
-              y: tF
-            } = vF && oF(FF) ? (0, HF.H)(vF, pF) : {
-              x: 0,
-              y: 0
-            };
-          return vF && {
-            left: vF.left + WF,
-            top: vF.top + tF,
-            right: vF.right + WF,
-            bottom: vF.bottom + tF
-          }
-        };
-        return FF.flatMap((FF => {
-          const WF = jF[FF];
-          if ("inventory" !== FF || !WF || WF.right - WF.left <= pF.right - pF.left && WF.bottom - WF.top <= pF.bottom - pF.top) return [FF];
-          const [tF, KF] = [vF("shop"), vF("bag")];
-          return tF && KF && !(0, HF.n)(tF, KF, 0) ? ["shop", "bag"].filter(oF) : [FF]
-        }))
-      },
-      lF = new Map([
-        ["cluster", tF],
-        ["inventory", KF]
-      ]),
-      sF = ["cluster"],
-      ZF = [...sF, ...oF.x.filter((FF => !sF.includes(FF) && !vF[FF]))],
-      yF = FF => [FF, ...WF(FF).flatMap(yF)],
-      JF = ZF.flatMap(yF).map((FF => ({
-        id: FF,
-        label: `hudLayout:${FF}`,
-        ...oF.w[FF],
-        parent: vF[FF]
-      }))),
-      RF = Object.fromEntries(JF.map((FF => [FF.id, FF]))),
-      DF = "data-hud-el";
-
-    function hF(FF, jF, pF, HF) {
-      const oF = pF(function(FF, jF) {
-          return "attack" !== FF || jF ? RF[FF].label : "hudLayout:attackContext"
-        }(FF, jF)),
-        vF = HF[FF];
-      return vF ? pF("hudLayout:slotWithKey", {
-        slot: oF,
-        key: vF
-      }) : oF
-    }
-
-    function bF(FF, jF, pF, HF) {
-      return FF.map((FF => hF(FF, jF, pF, HF))).join(", ")
-    }
-  },
-  10459: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => KF,
-      e: () => tF,
-      h: () => vF,
-      k: () => oF,
-      m: () => WF,
-      o: () => gF,
-      q: () => zF,
-      u: () => qF,
-      w: () => CF
-    });
-    var HF = pF(3601);
-    const oF = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      vF = {
-        J: "jump",
-        C: "crouch",
-        A: "attack",
-        P: "attack",
-        U: "use",
-        X: "extra",
-        G: "game",
-        Z: "zoom",
-        D: "drop"
-      };
-
-    function WF(FF) {
-      return FF ? ["X"] : ["P", "X"]
-    }
-    const tF = Object.freeze({
-      faces: null,
-      names: Object.freeze({}),
-      shop: !0,
-      bag: !0,
-      sprint: !0,
-      items: null,
-      rowIcons: HF.E,
-      pinnedIcons: Object.freeze({
-        rightOfCamera: null,
-        leftEnd: null
-      })
-    });
-
-    function KF(FF, jF, pF) {
-      const HF = FF.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!HF) return tF;
-      const vF = {},
-        WF = {};
-      for (const tF of oF) {
-        const FF = HF.querySelector(`.TouchSlot${tF} > .TouchKey`);
-        if (FF) {
-          var KF, zF;
-          vF[tF] = FF.cloneNode(!0);
-          const jF = (null !== (KF = null === (zF = FF.querySelector(".TouchKeyLabel")) || void 0 === zF ? void 0 : zF.textContent) && void 0 !== KF ? KF : "").split(/\s+/).filter((FF => !/[\d\xd7]/.test(FF))).join(" ");
-          jF && (WF[tF] = jF)
-        }
-      }
-      const CF = jF => {
-          const pF = FF.querySelector(`.InGameUi ${jF}`);
-          return null !== pF && !pF.classList.contains("Hidden")
-        },
-        qF = [...FF.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((FF => FF.cloneNode(!0)));
-      return {
-        faces: Object.keys(vF).length > 0 ? vF : null,
-        names: WF,
-        shop: CF(".TouchInventoryKey.ShopKey"),
-        bag: CF(".TouchInventoryKey.BagKey"),
-        sprint: CF(".TouchSprintHit"),
-        items: qF.length > 0 ? qF : null,
-        rowIcons: jF,
-        pinnedIcons: pF
-      }
-    }
-
-    function zF(FF, jF) {
+    function qV(VV, XV) {
+      if (!(XV instanceof tV.StandardMaterial) || XV.specularTexture) return;
       const {
-        faces: pF
-      } = FF;
-      return null === pF || oF.some((FF => vF[FF] === jF && void 0 !== pF[FF]))
-    }
-
-    function CF(FF, jF) {
-      const pF = {};
-      for (const HF of [...WF(jF), "G"]) {
-        const jF = FF.names[HF];
-        jF && (pF[vF[HF]] = jF)
-      }
-      return pF
-    }
-
-    function qF(FF, jF) {
-      const {
-        faces: pF
-      } = FF;
-      if (null === pF) return [];
-      const HF = new Set(Object.keys(pF).map((FF => vF[FF])));
-      return WF(jF).filter((FF => !HF.has(vF[FF])))
-    }
-
-    function gF(FF, jF) {
-      FF.replaceChildren(...[...jF.childNodes].map((FF => FF.cloneNode(!0))))
-    }
-  },
-  10453: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      e: () => CF
+        r: PV,
+        g: pV,
+        b: fV
+      } = XV.specularColor;
+      0 === PV && 0 === pV && 0 === fV && (VV.SPECULARTERM = !1)
+    }(0, ZV.g)({
+      disableUnusedSpecularTerm: qV
     });
-    var HF = pF(10451),
-      oF = pF(10445),
-      vF = pF(3601),
-      WF = pF(3661);
-    const tF = 2,
-      KF = new Set(["effects"]),
-      zF = (FF, jF, pF) => {
-        const HF = (0, oF.v)(jF).includes(FF) ? FF : (0, oF.v)(FF).includes(jF) ? jF : null;
-        if (null === HF || "joystick" === HF || "chat" === HF) return !1;
-        const tF = HF === FF ? jF : FF;
-        if ("menu" === HF) return (0, WF.A)(tF, pF.hudElements[tF]);
-        if ("hotbar" !== HF || !(0, oF.D)(tF)) return !0;
-        if ((0, vF.L)(pF.hudElements[tF]) || (0, vF.L)(pF.hudElements.inventory)) return !1;
-        return !(pF.hudLocked.includes(tF) || pF.hudLocked.includes("inventory")) || (0, vF.I)(pF.hudElements.hotbar)
-      };
-
-    function CF(FF, jF, pF, CF) {
-      const qF = FF => (0, oF.K)(FF).some((FF => (0, vF.u)(pF.hudElements, FF) || (0, WF.y)(FF, pF, CF)));
-      if (qF(FF) || KF.has(FF)) return [];
-      const gF = FF => {
-          var jF, HF;
-          return "bag" === FF && 1 !== (null !== (jF = null === (HF = pF.hudElements.shop) || void 0 === HF ? void 0 : HF[2]) && void 0 !== jF ? jF : 1) || (0, oF.K)(FF).some((FF => void 0 !== pF.hudElements[FF]))
-        },
-        iF = oF.r.get(FF),
-        lF = jF.filter((jF => {
+    var GV = PV(40154),
+      JV = PV(40400);
+    const NV = new RegExp(`^#define ${jV.d}\\s*$`, "m");
+    class RV extends(sV(jV.g)) {
+      constructor(VV, XV) {
+        super(VV, XV), this.KL = !1, XV.ditherOnlyWhileFading && (JV.h.add(VV), this.prewarmDitherTwins(VV))
+      }
+      prewarmDitherTwins(VV) {
+        const XV = new WeakSet;
+        VV.onEffectCreatedObservable.add((PV => {
           let {
-            id: pF
-          } = jF;
-          return iF ? iF.has(pF) && !qF(pF) : pF === FF
-        })),
-        sF = new Set;
-      for (const oF of jF) oF.id === FF || null !== iF && void 0 !== iF && iF.has(oF.id) || sF.has(oF.id) || qF(oF.id) || KF.has(oF.id) || lF.some((FF => {
+            effect: tV,
+            subMesh: pV
+          } = PV;
+          if (this.featureState.prewarmingDither || XV.has(tV)) return;
+          XV.add(tV);
+          const fV = null === pV || void 0 === pV ? void 0 : pV.getMesh();
+          fV && !NV.test(tV.defines) && VV.xJ().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(fV) || XV.delete(tV)
+          }))
+        }))
+      }
+      prewarmDither(VV) {
+        if (this.KL || VV.WK()) return !1;
+        const XV = new zV.e(0, 0, 0, 0, 0, VV, void 0, !1, !1);
+        this.featureState.prewarmingDither = !0;
+        try {
+          this._material.isReadyForSubMesh(VV, XV)
+        } finally {
+          this.featureState.prewarmingDither = !1
+        }
+        return null !== XV.effect
+      }
+      dispose(VV) {
+        this.KL = !0, super.dispose(VV)
+      }
+    }
+    class MV extends(sV(cV.c)) {}
+    const AV = new Map;
+
+    function yV(VV, XV) {
+      AV.set(VV, XV)
+    }
+    yV(SV.d, YV), yV(gV.e, KV), yV(jV.g, RV), yV(ZV.h, hV), yV(cV.c, MV), (0, bV.d)({
+      create: (VV, XV) => {
+        const PV = new tV.StandardMaterial(VV.name, XV);
+        return (0, GV.o)(VV, PV), PV.detailMap._pluginDefineNames
+      },
+      write: (VV, XV, PV) => {
+        (0, GV.R)(VV.mirror, XV, PV)
+      },
+      addFeature: (VV, XV, PV) => {
+        const tV = AV.get(XV.feature);
+        if (!tV) throw new Error(`${XV.feature.name} has no plugin class (registerPluginClass)`);
+        new tV(VV.mirror, XV.state, ...PV)
+      },
+      texture: (VV, XV, PV) => {
         let {
-          id: jF,
-          box: vF
-        } = FF;
-        return !zF(jF, oF.id, pF) && (gF(jF) || gF(oF.id)) && (0, HF.n)(vF, oF.box, tF)
-      })) && sF.add(oF.id);
-      return [...sF]
-    }
-  },
-  10204: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => oF,
-      h: () => HF
-    });
-    const HF = "controllerOpenKeyboard",
-      oF = "controllerKeyboardVisible"
-  },
-  10325: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => yF,
-      f: () => hF,
-      h: () => DF,
-      l: () => RF,
-      m: () => bF,
-      n: () => OF
-    });
-    var HF = pF(362),
-      oF = pF(51),
-      vF = pF(1659),
-      WF = pF(1314),
-      tF = pF(23),
-      KF = pF(29),
-      zF = pF(10320);
-    const CF = "quickChatPhrases",
-      qF = "quickChatCustomPhrasesChanged",
-      gF = {
-        "quickChat:gg": "gg",
-        "quickChat:hi": "hi",
-        "quickChat:thanks": "thanks",
-        "quickChat:gl": "gl",
-        "quickChat:brb": "brb",
-        "quickChat:yes": "yes",
-        "quickChat:no": "no",
-        "quickChat:help": "help"
-      },
-      iF = FF => {
-        if ("string" !== typeof FF) return null;
-        const jF = FF.trim().slice(0, HF.kd).trim();
-        return "" === jF || jF.startsWith("/") ? null : jF
-      },
-      lF = FF => {
-        const jF = {};
-        if (!Array.isArray(FF)) return jF;
-        for (const pF of FF) {
-          if (!Array.isArray(pF)) continue;
-          const FF = zF.c.find((FF => gF[FF] === pF[0])),
-            HF = iF(pF[1]);
-          void 0 !== FF && null !== HF && (jF[FF] = HF)
+          url: tV,
+          noMipmap: pV,
+          invertY: fV,
+          samplingMode: SV,
+          data: gV,
+          sets: jV
+        } = PV;
+        if (!gV) {
+          const PV = new IV.b(tV, XV, pV, fV, SV);
+          return Object.assign(PV, jV), void(0, kV.G)(VV, PV)
         }
-        return jF
-      };
-    let sF = lF(KF.j.getItem(CF));
-    const ZF = () => {
-      sF = lF(KF.j.getItem(CF))
-    };
-    "undefined" !== typeof window && window.addEventListener("storage", (FF => {
-      FF.key !== KF.j.userKeyToStorageKey(CF) && null !== FF.key || (ZF(), tF.l.Hq(qF, sF))
-    }));
-    const yF = () => sF,
-      JF = FF => {
-        sF = FF;
-        const jF = (FF => zF.c.flatMap((jF => {
-          const pF = FF[jF];
-          return void 0 === pF ? [] : [
-            [gF[jF], pF]
-          ]
-        })))(FF);
-        0 === jF.length ? KF.j.removeItem(CF) : KF.j.setItem(CF, jF), tF.l.Hq(qF, FF)
+        const ZV = {},
+          cV = new Promise(((VV, XV) => {
+            ZV.onLoad = VV, ZV.onError = (VV, PV) => {
+              XV(new Error(`${gV.context}: ${(null===PV||void 0===PV?void 0:PV.message)||VV||"Failed to load texture"}`))
+            }
+          })),
+          {
+            mimeType: bV,
+            bytes: LV,
+            label: TV
+          } = gV,
+          wV = {
+            noMipmap: pV,
+            invertY: !1,
+            samplingMode: SV,
+            ...ZV,
+            mimeType: bV,
+            loaderOptions: void 0,
+            useSRGBBuffer: !1
+          },
+          nV = new IV.b(null, XV, wV);
+        GV.q.set(nV, cV), Object.assign(nV, jV), nV.updateURL(tV, LV);
+        const eV = nV.getInternalTexture();
+        eV && (eV.label = TV), VV.uvSet = nV.coordinatesIndex, VV.matrix.set((0, GV.J)(nV)), (0, kV.G)(VV, nV)
       },
-      RF = (FF, jF, pF) => {
-        const HF = iF(jF),
-          oF = {
-            ...sF
-          };
-        null === HF || HF === pF ? delete oF[FF] : oF[FF] = HF, oF[FF] !== sF[FF] && JF(oF)
-      },
-      DF = FF => {
-        if (void 0 !== sF[FF]) {
-          const jF = {
-            ...sF
-          };
-          delete jF[FF], JF(jF)
-        }
-      },
-      hF = () => {
-        Object.keys(sF).length > 0 && JF({})
-      },
-      bF = () => (0, vF.j)(qF, sF),
-      OF = () => {
+      cube: (VV, XV, PV) => {
+        let {
+          rootUrl: tV,
+          files: fV,
+          noMipmap: SV,
+          luminance: gV
+        } = PV;
         const {
-          t: FF
-        } = (0, WF.C)(), jF = bF();
-        return (0, oF.useMemo)((() => zF.c.map((pF => {
-          var HF;
-          return null !== (HF = jF[pF]) && void 0 !== HF ? HF : FF(pF)
-        }))), [FF, jF])
+          samplingMode: jV
+        } = VV.sampler, ZV = jV === (0, kV.v)(SV) ? null : () => {
+          (0, GV.F)(cV, jV)
+        }, cV = new pV.d(tV, XV, null, SV, fV, ZV, null, (0, kV.t)(gV));
+        cV.coordinatesMode = IV.b.SKYBOX_MODE, (0, kV.G)(VV, cV)
+      },
+      canvas: (VV, XV, PV) => {
+        let {
+          width: tV,
+          height: pV,
+          mipmaps: SV,
+          samplingMode: gV,
+          hasAlpha: jV = !1,
+          wrap: ZV = IV.b.CLAMP_ADDRESSMODE
+        } = PV;
+        const cV = new fV.b(XV, {
+          width: tV,
+          height: pV
+        }, VV, SV, gV);
+        cV.hasAlpha = jV, cV.wrapU = ZV, cV.wrapV = ZV;
+        const bV = (0, GV.y)(cV);
+        return (0, GV.z)(bV, cV), bV
       }
-  },
-  10320: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => vF,
-      c: () => HF,
-      g: () => oF
-    });
-    const HF = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const oF = new class {
-        constructor() {
-          this.lastSendMs = -1 / 0
-        }
-        claim(FF) {
-          return !(FF - this.lastSendMs < 2e3) && (this.lastSendMs = FF, !0)
-        }
-        nextClaimMs() {
-          return this.lastSendMs + 2e3
-        }
-      },
-      vF = (FF, jF, pF) => {
-        if (!FF.startsWith("/")) return [];
-        const HF = [];
-        for (let oF = jF.length - 1; oF >= 0 && HF.length < pF; oF--) {
-          const pF = jF[oF].trim();
-          pF.startsWith(FF) && pF !== FF && !HF.includes(pF) && HF.push(pF)
-        }
-        return HF
-      }
-  },
-  10432: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => tF,
-      e: () => KF
-    });
-    var HF = pF(20),
-      oF = pF(1518),
-      vF = pF(84);
-    const WF = {
-      blockMined: {
-        pattern: [18],
-        priority: 1,
-        minGapMs: 120
-      },
-      hitLanded: {
-        pattern: [20],
-        priority: 2,
-        minGapMs: 80
-      },
-      damageTaken: {
-        pattern: [45],
-        priority: 3,
-        minGapMs: 250
-      },
-      fishBite: {
-        pattern: null,
-        priority: 3,
-        minGapMs: 0
-      },
-      death: {
-        pattern: [60, 70, 120],
-        priority: 4,
-        minGapMs: 0
-      },
-      lockReady: {
-        pattern: [8],
-        priority: 2,
-        minGapMs: 0
-      },
-      lockLocked: {
-        pattern: [15, 50, 15],
-        priority: 2,
-        minGapMs: 0
-      },
-      autorunLedgeStop: {
-        pattern: [40],
-        priority: 3,
-        minGapMs: 0
-      }
-    };
-
-    function tF() {
-      return (0, vF.isMobile)() && "function" === typeof navigator.vibrate
-    }
-    const KF = new class {
-      constructor(FF) {
-        this.deps = FF, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
-      }
-      play(FF, jF) {
-        var pF;
-        if (!this.deps.enabled()) return;
-        const HF = WF[FF],
-          oF = null !== jF && void 0 !== jF ? jF : HF.pattern;
-        if (null === oF) return void console.warn("No vibration pattern for", FF);
-        const vF = this.deps.now();
-        vF - this.lastAnyAt < 40 && HF.priority < this.playingPriority || vF - (null !== (pF = this.lastAt.get(FF)) && void 0 !== pF ? pF : -1 / 0) < HF.minGapMs || vF < this.playingUntil && HF.priority < this.playingPriority || (this.lastAt.set(FF, vF), this.lastAnyAt = vF, this.playingUntil = vF + oF.reduce(((FF, jF) => FF + jF), 0), this.playingPriority = HF.priority, this.deps.vibrate(oF))
-      }
-    }({
-      vibrate: FF => {
-        navigator.vibrate([...FF])
-      },
-      now: () => performance.now(),
-      enabled: () => tF() && HF.e.get("isTouchScreen") && HF.e.get("clientEscMenuOptions").vibration && !(0, oF.d)()
     })
   },
-  10424: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => oF,
-      f: () => WF,
-      j: () => tF,
-      l: () => KF
+  44264: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => ZV,
+      h: () => cV,
+      k: () => bV
     });
-    var HF = pF(23);
-    const oF = "touchSprintChanged";
-    let vF = !0;
-
-    function WF() {
-      return vF
+    var tV = PV(44255),
+      pV = PV(43405),
+      fV = PV(43635),
+      IV = PV(43736),
+      SV = PV(44257),
+      gV = PV(43730),
+      jV = PV(40289);
+    class ZV extends IV.e {
+      constructor() {
+        super(...arguments), this.model = null, this.onGeometryUpdated = (VV, XV) => {
+          this.releaseUnlessInstanced(XV)
+        }, this.onLinked = null
+      }
+      link(VV) {
+        var XV;
+        (0, jV.m)(VV), this.model = VV, null === (XV = this.onLinked) || void 0 === XV || XV.call(this, VV)
+      }
+      relink() {
+        this.release();
+        const VV = [];
+        for (const pV of Object.values(this._vertexBuffers))
+          if (!pV.getIsInstanced()) {
+            const {
+              byteOffset: XV,
+              byteStride: PV,
+              type: tV,
+              normalized: fV
+            } = pV;
+            VV.push({
+              kind: pV.getKind(),
+              data: pV.getData(),
+              offset: XV,
+              stride: PV,
+              components: pV.getSize(),
+              glType: tV,
+              isNormalized: fV
+            })
+          } const XV = this._indices.length ? this._indices : null,
+          {
+            minimum: PV,
+            maximum: tV
+          } = this.extend;
+        this.link(new jV.e(VV, XV, this.getTotalVertices(), new Float64Array(PV.lfV()), new Float64Array(tV.lfV())))
+      }
+      copy(VV) {
+        if (!this.model) return super.copy(VV);
+        const XV = new ZV(VV, this.xJ()),
+          PV = this.EfV(void 0, !0);
+        PV && XV.setIndices(PV);
+        let IV = !1;
+        for (const fV in this._vertexBuffers) {
+          const VV = this._vertexBuffers[fV],
+            PV = VV.getData();
+          if (!PV) continue;
+          const SV = VV.getSize(),
+            {
+              type: gV,
+              byteOffset: jV,
+              byteStride: ZV,
+              normalized: cV
+            } = VV;
+          IV ||= VV.isUpdatable();
+          const bV = VV.getIsInstanced() ? (PV instanceof Array ? 4 * PV.length : PV.byteLength) / ZV : this.getTotalVertices(),
+            kV = (0, pV.r)(PV, SV, gV, jV, ZV, bV, !0),
+            LV = {
+              updatable: VV.isUpdatable(),
+              stride: SV,
+              type: gV,
+              normalized: cV,
+              takeBufferOwnership: !0,
+              instanced: VV.getIsInstanced()
+            };
+          XV.setVerticesBuffer(new tV.e(this.QL(), kV, fV, LV), bV)
+        }
+        return XV._updatable = IV, XV._boundingInfo = new fV.e(this.extend.minimum, this.extend.maximum), XV.relink(), XV
+      }
+      static mergeMeshes(VV, XV, PV, tV, pV, fV) {
+        const gV = VV[0].xJ(),
+          jV = new SV.d(VV[0].name + "_merged", gV),
+          cV = new ZV(IV.e.RandomId(), gV, void 0, !1, jV);
+        try {
+          if (!SV.d.MergeMeshes(VV, XV, PV, jV, pV, fV)) return jV.dispose(), null
+        } catch (bV) {
+          throw jV.dispose(), bV
+        }
+        return cV.relink(), jV
+      }
+      removeVerticesData(VV) {
+        this.releaseUnlessInstanced(VV), super.removeVerticesData(VV)
+      }
+      dispose() {
+        this.release(), super.dispose()
+      }
+      releaseUnlessInstanced(VV) {
+        var XV;
+        VV && null !== (XV = this.getVertexBuffer(VV)) && void 0 !== XV && XV.getIsInstanced() || this.release()
+      }
+      release() {
+        this.model && ((0, jV.u)(this.model), this.model = null)
+      }
     }
 
-    function tF(FF) {
-      FF !== vF && (vF = FF, HF.l.Hq(oF, FF))
+    function cV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new SV.d(VV, PV);
+      const pV = (0, jV.j)(XV),
+        {
+          positions: fV,
+          normals: cV,
+          uvs: bV,
+          indices: kV,
+          named: LV = {}
+        } = XV,
+        TV = new gV.c;
+      TV.positions = fV, TV.normals = null !== cV && void 0 !== cV ? cV : null, TV.uvs = null !== bV && void 0 !== bV ? bV : null, TV.indices = kV;
+      const wV = new ZV(IV.e.RandomId(), PV, TV, !1, tV);
+      for (const {
+          kind: IV,
+          components: SV
+        }
+        of pV.vertexAttributes) IV in LV && tV.setVerticesData(IV, LV[IV], !1, SV);
+      return wV.link(pV), tV
     }
 
-    function KF(FF, jF) {
-      return null !== FF && null !== jF && FF > jF
+    function bV(VV, XV, PV) {
+      let tV = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const pV = new SV.d(VV, PV),
+        {
+          positions: fV,
+          normals: IV,
+          uvs: jV,
+          indices: ZV
+        } = XV;
+      return Object.assign(new gV.c, {
+        positions: fV,
+        normals: IV,
+        uvs: jV,
+        indices: ZV
+      }).applyToMesh(pV, tV), pV
     }
   },
-  10313: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      return !FF.hidden && (jF || !FF.isRewardedAd)
-    }
-
-    function oF(FF) {
-      return "object" === typeof FF ? FF.option : FF
-    }
-
-    function vF(FF, jF) {
-      var pF;
-      if ("dropdown" === (null === (pF = FF.userInput) || void 0 === pF ? void 0 : pF.type) && "object" === typeof FF.userInput.dropdownOptions[0]) {
-        for (const pF of FF.userInput.dropdownOptions)
-          if (oF(pF) === jF) return "object" === typeof pF ? pF.cost : FF.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", FF, "input:", jF)
+  44253: (VV, XV, PV) => {
+    function tV(VV, XV, PV) {
+      const tV = XV * XV * 4,
+        pV = VV[0].layers,
+        fV = pV * (VV.length - 1) + VV[VV.length - 1].layers,
+        IV = new Uint8Array(fV * tV);
+      VV.forEach(((XV, PV) => {
+        const fV = PV + 1 < VV.length ? Math.min(XV.layers, pV) : XV.layers;
+        IV.set(new Uint8Array(XV.pixels.buffer, XV.pixels.byteOffset, fV * tV), PV * pV * tV)
+      }));
+      const SV = Math.max(1, Math.min(fV, PV || fV));
+      if (SV === fV) return [{
+        pixels: IV,
+        layers: fV
+      }];
+      const gV = [];
+      for (let jV = 0; jV < fV; jV += SV) {
+        const VV = Math.min(fV, jV + SV);
+        gV.push({
+          pixels: IV.slice(jV * tV, VV * tV),
+          layers: VV - jV
+        })
       }
-      return FF.cost
+      return gV
     }
+    PV.d(XV, {
+      b: () => tV,
+      e: () => fV
+    });
+    const pV = new WeakMap;
 
-    function WF(FF, jF, pF) {
-      var HF;
-      const oF = null !== (HF = pF.excludedPlayers) && void 0 !== HF ? HF : [jF];
-      return FF.filter((FF => !oF.includes(FF)))
+    function fV(VV, XV, PV) {
+      var tV, fV;
+      const IV = null !== (tV = pV.get(VV)) && void 0 !== tV ? tV : new Map;
+      pV.set(VV, IV);
+      const SV = null !== (fV = IV.get(XV[0])) && void 0 !== fV ? fV : [];
+      IV.set(XV[0], SV);
+      const gV = SV.find((VV => VV.urls.length === XV.length && VV.urls.every(((VV, PV) => VV === XV[PV]))));
+      if (gV) return gV.built;
+      const jV = {
+        urls: [...XV],
+        built: PV()
+      };
+      return SV.push(jV), jV.built.catch((() => {
+        SV.splice(SV.indexOf(jV), 1)
+      })), jV.built
     }
-    pF.d(jF, {
-      e: () => vF,
-      h: () => oF,
-      i: () => WF,
-      m: () => HF
-    })
+  },
+  38900: (VV, XV, PV) => {
+    VV.exports = PV.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  38908: (VV, XV, PV) => {
+    VV.exports = PV.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -48,7 +48,7 @@
 @media(pointer:coarse) {
   .PlayerProfile .PlayerProfileHeader .BackButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -239,105 +239,6 @@
   max-height: fit-content
 }
 
-@keyframes rainbowShimmer {
-  0% {
-    transform: translateX(0)
-  }
-
-  to {
-    transform: translateX(88.88889%)
-  }
-}
-
-@keyframes rainbowShimmerPosition {
-  to {
-    background-position: -200% 0
-  }
-}
-
-@keyframes fadeIn {
-  0% {
-    opacity: 0
-  }
-
-  to {
-    opacity: 1
-  }
-}
-
-@keyframes fadeInScaleUp {
-  0% {
-    opacity: 0;
-    transform: scale(.6)
-  }
-
-  50% {
-    opacity: 1;
-    transform: scale(1.1)
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1)
-  }
-}
-
-@keyframes fadeInScaleUpNoOversize {
-  0% {
-    opacity: 0;
-    transform: scale(.8)
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1)
-  }
-}
-
-@keyframes shake {
-  0% {
-    rotate: 3deg
-  }
-
-  5% {
-    rotate: -2deg
-  }
-
-  10% {
-    rotate: 2deg
-  }
-
-  15% {
-    rotate: -3deg
-  }
-
-  20% {
-    rotate: 0deg
-  }
-}
-
-@keyframes loadingShimmer {
-  0% {
-    transform: translateX(-66.6666666667%)
-  }
-
-  to {
-    transform: none
-  }
-}
-
-@keyframes topRightStackIn {
-  0% {
-    opacity: 0;
-    transform: translateX(1.5rem)
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0)
-  }
-}
-
 .PlayerProfile.PlayerProfilePortrait .PlayerProfileSocialLinksList {
   grid-template-columns: 1fr
 }
@@ -497,11 +398,115 @@
   }
 }
 
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
 .PlayerProfilePlayGraph {
+  background-color: rgba(26, 31, 46, .92);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  min-width: 0
+  min-width: 0;
+  padding: .75rem 1rem
 }
 
 .PlayerProfilePlayGraph .PlayerProfilePlayGraphHeader {

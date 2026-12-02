@@ -1,166 +1,166 @@
 export const id = 247;
 export const ids = [247];
 export const modules = {
-  36237: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      packDisplayName: () => sF,
-      packModelMessage: () => ZF,
-      packModelSummary: () => JF,
-      refusedPackModels: () => yF
+  36653: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      packDisplayName: () => TV,
+      packModelMessage: () => wV,
+      packModelSummary: () => eV,
+      refusedPackModels: () => nV
     });
-    var HF = pF(36242),
-      oF = pF(36246);
-    const vF = "DRACO",
-      WF = 0,
-      tF = 1,
-      KF = 0,
-      zF = 1,
-      CF = 32768;
+    var tV = PV(36655),
+      pV = PV(36659);
+    const fV = "DRACO",
+      IV = 0,
+      SV = 1,
+      gV = 0,
+      jV = 1,
+      ZV = 32768;
 
-    function qF(FF) {
-      const jF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
-      let pF = 0;
-      const HF = () => {
-          if (pF >= FF.byteLength) throw new RangeError("past the stream");
-          return FF[pF++]
+    function cV(VV) {
+      const XV = new DataView(VV.buffer, VV.byteOffset, VV.byteLength);
+      let PV = 0;
+      const tV = () => {
+          if (PV >= VV.byteLength) throw new RangeError("past the stream");
+          return VV[PV++]
         },
-        oF = () => {
-          if (pF + 4 > FF.byteLength) throw new RangeError("past the stream");
-          const HF = jF.getUint32(pF, !0);
-          return pF += 4, HF
+        pV = () => {
+          if (PV + 4 > VV.byteLength) throw new RangeError("past the stream");
+          const tV = XV.getUint32(PV, !0);
+          return PV += 4, tV
         },
-        qF = () => {
-          let FF = 0;
-          for (let jF = 0; jF < 35; jF += 7) {
-            const pF = HF();
-            if (FF += (127 & pF) * 2 ** jF, 0 === (128 & pF)) return FF
+        cV = () => {
+          let VV = 0;
+          for (let XV = 0; XV < 35; XV += 7) {
+            const PV = tV();
+            if (VV += (127 & PV) * 2 ** XV, 0 === (128 & PV)) return VV
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let FF = 0; FF < vF.length; FF++)
-          if (HF() !== vF.charCodeAt(FF)) return null;
-        const jF = HF(),
-          gF = HF(),
-          iF = HF(),
-          lF = HF(),
-          sF = HF() | HF() << 8;
-        if (2 !== jF) return null;
-        0 !== (sF & CF) && function(FF, jF, pF) {
-          const HF = () => {
-              jF(pF())
+        for (let VV = 0; VV < fV.length; VV++)
+          if (tV() !== fV.charCodeAt(VV)) return null;
+        const XV = tV(),
+          bV = tV(),
+          kV = tV(),
+          LV = tV(),
+          TV = tV() | tV() << 8;
+        if (2 !== XV) return null;
+        0 !== (TV & ZV) && function(VV, XV, PV) {
+          const tV = () => {
+              XV(PV())
             },
-            oF = () => {
-              let pF = 1,
-                oF = !0;
-              for (; pF > 0;) {
-                pF--, oF || HF(), oF = !1;
-                const vF = FF();
-                for (let pF = 0; pF < vF; pF++) HF(), jF(FF());
-                pF += FF()
+            pV = () => {
+              let PV = 1,
+                pV = !0;
+              for (; PV > 0;) {
+                PV--, pV || tV(), pV = !1;
+                const fV = VV();
+                for (let PV = 0; PV < fV; PV++) tV(), XV(VV());
+                PV += VV()
               }
             },
-            vF = FF();
-          for (let WF = 0; WF < vF; WF++) FF(), oF();
-          oF()
-        }(qF, (jF => {
-          if (pF + jF > FF.byteLength) throw new RangeError("past the stream");
-          pF += jF
-        }), HF);
-        const ZF = gF < 2 ? oF : qF;
-        if (iF === WF) return {
+            fV = VV();
+          for (let IV = 0; IV < fV; IV++) VV(), pV();
+          pV()
+        }(cV, (XV => {
+          if (PV + XV > VV.byteLength) throw new RangeError("past the stream");
+          PV += XV
+        }), tV);
+        const wV = bV < 2 ? pV : cV;
+        if (kV === IV) return {
           faces: 0,
-          vertices: oF(),
-          minor: gF
+          vertices: pV(),
+          minor: bV
         };
-        if (iF !== tF) return null;
-        if (lF === KF) {
+        if (kV !== SV) return null;
+        if (LV === gV) {
           return {
-            faces: ZF(),
-            vertices: ZF(),
-            minor: gF
+            faces: wV(),
+            vertices: wV(),
+            minor: bV
           }
         }
-        if (lF !== zF) return null;
-        HF(), gF < 2 && qF();
-        const yF = qF();
+        if (LV !== jV) return null;
+        tV(), bV < 2 && cV();
+        const nV = cV();
         return {
-          faces: qF(),
-          vertices: yF,
-          minor: gF
+          faces: cV(),
+          vertices: nV,
+          minor: bV
         }
       } catch {
         return null
       }
     }
 
-    function gF(FF, jF, pF) {
-      var HF, oF;
-      if (null === (HF = null === (oF = FF.extensionsUsed) || void 0 === oF ? void 0 : oF.includes("KHR_draco_mesh_compression")) || void 0 === HF || !HF) return null;
-      for (const sF of null !== (vF = FF.meshes) && void 0 !== vF ? vF : []) {
-        var vF;
-        for (const HF of sF.primitives) {
-          var WF, tF, KF, zF, CF, gF;
-          const oF = null === (WF = HF.extensions) || void 0 === WF ? void 0 : WF.KHR_draco_mesh_compression;
-          if ("object" !== typeof oF || null === oF) continue;
-          const vF = null === (tF = FF.bufferViews) || void 0 === tF ? void 0 : tF[oF.bufferView];
-          if (null === jF || void 0 === vF) return iF;
-          const sF = null !== (KF = vF.byteOffset) && void 0 !== KF ? KF : 0,
-            ZF = qF(jF.subarray(sF, sF + vF.byteLength));
-          if (null === ZF && !pF) continue;
-          const yF = null !== (zF = FF.accessors) && void 0 !== zF ? zF : [],
-            JF = null === (CF = yF[HF.attributes.POSITION]) || void 0 === CF ? void 0 : CF.count,
-            RF = void 0 === HF.indices ? 0 : null === (gF = yF[HF.indices]) || void 0 === gF ? void 0 : gF.count;
-          if (null === ZF || void 0 === JF || void 0 === RF || 3 * ZF.faces !== RF || ZF.vertices > JF) return iF;
-          if (pF && ZF.minor < 2) return lF
+    function bV(VV, XV, PV) {
+      var tV, pV;
+      if (null === (tV = null === (pV = VV.extensionsUsed) || void 0 === pV ? void 0 : pV.includes("KHR_draco_mesh_compression")) || void 0 === tV || !tV) return null;
+      for (const TV of null !== (fV = VV.meshes) && void 0 !== fV ? fV : []) {
+        var fV;
+        for (const tV of TV.primitives) {
+          var IV, SV, gV, jV, ZV, bV;
+          const pV = null === (IV = tV.extensions) || void 0 === IV ? void 0 : IV.KHR_draco_mesh_compression;
+          if ("object" !== typeof pV || null === pV) continue;
+          const fV = null === (SV = VV.bufferViews) || void 0 === SV ? void 0 : SV[pV.bufferView];
+          if (null === XV || void 0 === fV) return kV;
+          const TV = null !== (gV = fV.byteOffset) && void 0 !== gV ? gV : 0,
+            wV = cV(XV.subarray(TV, TV + fV.byteLength));
+          if (null === wV && !PV) continue;
+          const nV = null !== (jV = VV.accessors) && void 0 !== jV ? jV : [],
+            eV = null === (ZV = nV[tV.attributes.POSITION]) || void 0 === ZV ? void 0 : ZV.count,
+            sV = void 0 === tV.indices ? 0 : null === (bV = nV[tV.indices]) || void 0 === bV ? void 0 : bV.count;
+          if (null === wV || void 0 === eV || void 0 === sV || 3 * wV.faces !== sV || wV.vertices > eV) return kV;
+          if (PV && wV.minor < 2) return LV
         }
       }
       return null
     }
-    const iF = "has a Draco stream whose counts don't match its accessors",
-      lF = "has a Draco stream too old to decode: export it again";
+    const kV = "has a Draco stream whose counts don't match its accessors",
+      LV = "has a Draco stream too old to decode: export it again";
 
-    function sF(FF) {
-      var jF;
-      return null !== (jF = FF.name) && void 0 !== jF ? jF : FF.fromFolderName || FF.id
+    function TV(VV) {
+      var XV;
+      return null !== (XV = VV.name) && void 0 !== XV ? XV : VV.fromFolderName || VV.id
     }
 
-    function ZF(FF, jF, pF) {
-      return `Texture pack "${FF}": model "${jF}" was not loaded because it ${pF}. The default model is used instead.`
+    function wV(VV, XV, PV) {
+      return `Texture pack "${VV}": model "${XV}" was not loaded because it ${PV}. The default model is used instead.`
     }
 
-    function yF(FF, jF, pF) {
+    function nV(VV, XV, PV) {
       let {
-        strictDraco: vF = !1
+        strictDraco: fV = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const WF = {};
-      for (const [tF, KF] of Object.entries(jF)) {
-        let jF;
-        if (KF.startsWith("data:")) try {
-          const FF = new Uint8Array((0, oF.q)(KF));
-          if (jF = (0, HF.c)(FF), null === jF) {
+      const IV = {};
+      for (const [SV, gV] of Object.entries(XV)) {
+        let XV;
+        if (gV.startsWith("data:")) try {
+          const VV = new Uint8Array((0, pV.r)(gV));
+          if (XV = (0, tV.d)(VV), null === XV) {
             const {
-              json: pF,
-              bin: HF
-            } = (0, oF.z)(FF);
-            jF = gF(pF, HF, vF)
+              json: PV,
+              bin: tV
+            } = (0, pV.B)(VV);
+            XV = bV(PV, tV, fV)
           }
         } catch {
-          jF = "is not a binary glTF 2.0 file"
-        } else jF = "loads data from outside the file";
-        jF && (WF[tF] = jF, pF && console.warn(ZF(FF, tF, jF)))
+          XV = "is not a binary glTF 2.0 file"
+        } else XV = "loads data from outside the file";
+        XV && (IV[SV] = XV, PV && console.warn(wV(VV, SV, XV)))
       }
-      return WF
+      return IV
     }
 
-    function JF(FF, jF) {
-      const pF = Object.keys(jF);
-      if (0 === pF.length) return null;
-      if (1 === pF.length) return ZF(FF, pF[0], jF[pF[0]]);
-      const HF = pF.map((FF => `"${FF}" ${jF[FF]}`)).join("; ");
-      return `Texture pack "${FF}": ${pF.length} models were not loaded (${HF}). The default models are used instead.`
+    function eV(VV, XV) {
+      const PV = Object.keys(XV);
+      if (0 === PV.length) return null;
+      if (1 === PV.length) return wV(VV, PV[0], XV[PV[0]]);
+      const tV = PV.map((VV => `"${VV}" ${XV[VV]}`)).join("; ");
+      return `Texture pack "${VV}": ${PV.length} models were not loaded (${tV}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

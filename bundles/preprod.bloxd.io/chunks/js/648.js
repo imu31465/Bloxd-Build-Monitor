@@ -1,176 +1,176 @@
 export const id = 648;
 export const ids = [648];
 export const modules = {
-  55250: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      _TGATextureLoader: () => tF
+  55596: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      _HDRTextureLoader: () => ZV
     });
-    var HF = pF(41093);
-
-    function oF(FF) {
-      let jF = 0;
-      return {
-        id_length: FF[jF++],
-        colormap_type: FF[jF++],
-        image_type: FF[jF++],
-        colormap_index: FF[jF++] | FF[jF++] << 8,
-        colormap_length: FF[jF++] | FF[jF++] << 8,
-        colormap_size: FF[jF++],
-        origin: [FF[jF++] | FF[jF++] << 8, FF[jF++] | FF[jF++] << 8],
-        width: FF[jF++] | FF[jF++] << 8,
-        height: FF[jF++] | FF[jF++] << 8,
-        pixel_size: FF[jF++],
-        flags: FF[17]
+    var tV = PV(39969);
+    class pV {
+      static ConvertPanoramaToCubemap(VV, XV, PV, tV) {
+        let pV, fV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          IV = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!VV) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (VV.length != XV * PV * 3) {
+          if (VV.length != XV * PV * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          pV = 4
+        } else pV = 3;
+        return {
+          front: this.CreateCubemapTexture(tV, this.FACE_FRONT, VV, XV, PV, fV, IV, pV),
+          back: this.CreateCubemapTexture(tV, this.FACE_BACK, VV, XV, PV, fV, IV, pV),
+          left: this.CreateCubemapTexture(tV, this.FACE_LEFT, VV, XV, PV, fV, IV, pV),
+          right: this.CreateCubemapTexture(tV, this.FACE_RIGHT, VV, XV, PV, fV, IV, pV),
+          up: this.CreateCubemapTexture(tV, this.FACE_UP, VV, XV, PV, fV, IV, pV),
+          down: this.CreateCubemapTexture(tV, this.FACE_DOWN, VV, XV, PV, fV, IV, pV),
+          size: tV,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(VV, XV, PV, tV, pV, fV, IV, SV) {
+        const gV = new ArrayBuffer(VV * VV * 4 * 3),
+          jV = new Float32Array(gV),
+          ZV = fV ? Math.max(1, Math.round(tV / 4 / VV)) : 1,
+          cV = 1 / ZV,
+          bV = cV * cV,
+          kV = XV[1].subtract(XV[0]).scale(cV / VV),
+          LV = XV[3].subtract(XV[2]).scale(cV / VV),
+          TV = 1 / VV;
+        let wV = 0;
+        for (let nV = 0; nV < VV; nV++)
+          for (let fV = 0; fV < ZV; fV++) {
+            let fV = XV[0],
+              gV = XV[2];
+            for (let XV = 0; XV < VV; XV++)
+              for (let cV = 0; cV < ZV; cV++) {
+                const ZV = gV.subtract(fV).scale(wV).add(fV);
+                ZV.normalize();
+                const cV = this.CalcProjectionSpherical(ZV, PV, tV, pV, SV, IV);
+                jV[nV * VV * 3 + 3 * XV + 0] += cV.r * bV, jV[nV * VV * 3 + 3 * XV + 1] += cV.g * bV, jV[nV * VV * 3 + 3 * XV + 2] += cV.b * bV, fV = fV.add(kV), gV = gV.add(LV)
+              }
+            wV += TV * cV
+          }
+        return jV
+      }
+      static CalcProjectionSpherical(VV, XV, PV, tV, pV, fV) {
+        let IV = Math.atan2(VV.z, VV.x);
+        const SV = Math.acos(VV.y);
+        for (; IV < -Math.PI;) IV += 2 * Math.PI;
+        for (; IV > Math.PI;) IV -= 2 * Math.PI;
+        let gV = IV / Math.PI;
+        const jV = SV / Math.PI;
+        gV = .5 * gV + .5;
+        let ZV = Math.round(gV * PV);
+        ZV < 0 ? ZV = 0 : ZV >= PV && (ZV = PV - 1);
+        let cV = Math.round(jV * tV);
+        cV < 0 ? cV = 0 : cV >= tV && (cV = tV - 1);
+        const bV = fV ? tV - cV - 1 : cV;
+        return {
+          r: XV[bV * PV * pV + ZV * pV + 0],
+          g: XV[bV * PV * pV + ZV * pV + 1],
+          b: XV[bV * PV * pV + ZV * pV + 2]
+        }
       }
     }
 
-    function vF(FF, jF) {
-      if (jF.length < 19) return void HF.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let pF = 18;
-      const vF = oF(jF);
-      if (vF.id_length + pF > jF.length) return void HF.e.Error("Unable to load TGA file - Not enough data");
-      pF += vF.id_length;
-      let tF, KF = !1,
-        zF = !1,
-        CF = !1;
-      switch (vF.image_type) {
-        case 9:
-          KF = !0;
-        case 1:
-          zF = !0;
-          break;
-        case 10:
-          KF = !0;
-        case 2:
-          break;
-        case 11:
-          KF = !0;
-        case 3:
-          CF = !0
-      }
-      const qF = vF.pixel_size >> 3,
-        gF = vF.width * vF.height * qF;
-      let iF, lF, sF, ZF, yF, JF, RF;
-      if (zF && (iF = jF.subarray(pF, pF += vF.colormap_length * (vF.colormap_size >> 3))), KF) {
-        let FF, HF, oF;
-        tF = new Uint8Array(gF);
-        let vF = 0;
-        const WF = new Uint8Array(qF);
-        for (; pF < gF && vF < gF;)
-          if (FF = jF[pF++], HF = 1 + (127 & FF), 128 & FF) {
-            for (oF = 0; oF < qF; ++oF) WF[oF] = jF[pF++];
-            for (oF = 0; oF < HF; ++oF) tF.set(WF, vF + oF * qF);
-            vF += qF * HF
-          } else {
-            for (HF *= qF, oF = 0; oF < HF; ++oF) tF[vF + oF] = jF[pF++];
-            vF += HF
-          }
-      } else tF = jF.subarray(pF, pF + (zF ? vF.width * vF.height : gF));
-      switch ((48 & vF.flags) >> 4) {
-        default:
-        case 2:
-          lF = 0, ZF = 1, RF = vF.width, sF = 0, yF = 1, JF = vF.height;
-          break;
-        case 0:
-          lF = 0, ZF = 1, RF = vF.width, sF = vF.height - 1, yF = -1, JF = -1;
-          break;
-        case 3:
-          lF = vF.width - 1, ZF = -1, RF = -1, sF = 0, yF = 1, JF = vF.height;
-          break;
-        case 1:
-          lF = vF.width - 1, ZF = -1, RF = -1, sF = vF.height - 1, yF = -1, JF = -1
-      }
-      const DF = "_getImageData" + (CF ? "Grey" : "") + vF.pixel_size + "bits",
-        hF = WF[DF](vF, iF, tF, sF, yF, JF, lF, ZF, RF);
-      FF.Gl()._uploadDataToTextureDirectly(FF, hF)
+    function fV(VV, XV, PV, tV, pV, fV) {
+      pV > 0 ? (pV = function(VV, XV) {
+        return XV > 1023 ? VV * Math.pow(2, 1023) * Math.pow(2, XV - 1023) : XV < -1074 ? VV * Math.pow(2, -1074) * Math.pow(2, XV + 1074) : VV * Math.pow(2, XV)
+      }(1, pV - 136), VV[fV + 0] = XV * pV, VV[fV + 1] = PV * pV, VV[fV + 2] = tV * pV) : (VV[fV + 0] = 0, VV[fV + 1] = 0, VV[fV + 2] = 0)
     }
-    const WF = {
-      GetTGAHeader: oF,
-      UploadContent: vF,
-      _getImageData8bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = jF,
-          qF = FF.width,
-          gF = FF.height;
-        let iF, lF, sF, ZF = 0;
-        const yF = new Uint8Array(qF * gF * 4);
-        for (sF = HF; sF !== vF; sF += oF)
-          for (lF = WF; lF !== KF; lF += tF, ZF++) iF = zF[ZF], yF[4 * (lF + qF * sF) + 3] = 255, yF[4 * (lF + qF * sF) + 2] = CF[3 * iF + 0], yF[4 * (lF + qF * sF) + 1] = CF[3 * iF + 1], yF[4 * (lF + qF * sF) + 0] = CF[3 * iF + 2];
-        return yF
-      },
-      _getImageData16bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = FF.width,
-          qF = FF.height;
-        let gF, iF, lF, sF = 0;
-        const ZF = new Uint8Array(CF * qF * 4);
-        for (lF = HF; lF !== vF; lF += oF)
-          for (iF = WF; iF !== KF; iF += tF, sF += 2) {
-            gF = zF[sF + 0] + (zF[sF + 1] << 8);
-            const FF = 255 * ((31744 & gF) >> 10) / 31 | 0,
-              jF = 255 * ((992 & gF) >> 5) / 31 | 0,
-              pF = 255 * (31 & gF) / 31 | 0;
-            ZF[4 * (iF + CF * lF) + 0] = FF, ZF[4 * (iF + CF * lF) + 1] = jF, ZF[4 * (iF + CF * lF) + 2] = pF, ZF[4 * (iF + CF * lF) + 3] = 32768 & gF ? 0 : 255
-          }
-        return ZF
-      },
-      _getImageData24bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = FF.width,
-          qF = FF.height;
-        let gF, iF, lF = 0;
-        const sF = new Uint8Array(CF * qF * 4);
-        for (iF = HF; iF !== vF; iF += oF)
-          for (gF = WF; gF !== KF; gF += tF, lF += 3) sF[4 * (gF + CF * iF) + 3] = 255, sF[4 * (gF + CF * iF) + 2] = zF[lF + 0], sF[4 * (gF + CF * iF) + 1] = zF[lF + 1], sF[4 * (gF + CF * iF) + 0] = zF[lF + 2];
-        return sF
-      },
-      _getImageData32bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = FF.width,
-          qF = FF.height;
-        let gF, iF, lF = 0;
-        const sF = new Uint8Array(CF * qF * 4);
-        for (iF = HF; iF !== vF; iF += oF)
-          for (gF = WF; gF !== KF; gF += tF, lF += 4) sF[4 * (gF + CF * iF) + 2] = zF[lF + 0], sF[4 * (gF + CF * iF) + 1] = zF[lF + 1], sF[4 * (gF + CF * iF) + 0] = zF[lF + 2], sF[4 * (gF + CF * iF) + 3] = zF[lF + 3];
-        return sF
-      },
-      _getImageDataGrey8bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = FF.width,
-          qF = FF.height;
-        let gF, iF, lF, sF = 0;
-        const ZF = new Uint8Array(CF * qF * 4);
-        for (lF = HF; lF !== vF; lF += oF)
-          for (iF = WF; iF !== KF; iF += tF, sF++) gF = zF[sF], ZF[4 * (iF + CF * lF) + 0] = gF, ZF[4 * (iF + CF * lF) + 1] = gF, ZF[4 * (iF + CF * lF) + 2] = gF, ZF[4 * (iF + CF * lF) + 3] = 255;
-        return ZF
-      },
-      _getImageDataGrey16bits: function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
-        const zF = pF,
-          CF = FF.width,
-          qF = FF.height;
-        let gF, iF, lF = 0;
-        const sF = new Uint8Array(CF * qF * 4);
-        for (iF = HF; iF !== vF; iF += oF)
-          for (gF = WF; gF !== KF; gF += tF, lF += 2) sF[4 * (gF + CF * iF) + 0] = zF[lF + 0], sF[4 * (gF + CF * iF) + 1] = zF[lF + 0], sF[4 * (gF + CF * iF) + 2] = zF[lF + 0], sF[4 * (gF + CF * iF) + 3] = zF[lF + 1];
-        return sF
+
+    function IV(VV, XV) {
+      let PV, tV = "";
+      for (let pV = XV; pV < VV.length - XV && (PV = String.fromCharCode(VV[pV]), "\n" != PV); pV++) tV += PV;
+      return tV
+    }
+
+    function SV(VV) {
+      let XV = IV(VV, 0);
+      if ("#" != XV[0] || "?" != XV[1]) throw "Bad HDR Format.";
+      let PV = !1,
+        tV = !1,
+        pV = 0;
+      do {
+        pV += XV.length + 1, XV = IV(VV, pV), "FORMAT=32-bit_rle_rgbe" == XV ? tV = !0 : 0 == XV.length && (PV = !0)
+      } while (!PV);
+      if (!tV) throw "HDR Bad header format, unsupported FORMAT";
+      pV += XV.length + 1, XV = IV(VV, pV);
+      const fV = /^-Y (.*) \+X (.*)$/g.exec(XV);
+      if (!fV || fV.length < 3) throw "HDR Bad header format, no size";
+      const SV = parseInt(fV[2]),
+        gV = parseInt(fV[1]);
+      if (SV < 8 || SV > 32767) throw "HDR Bad header format, unsupported size";
+      return pV += XV.length + 1, {
+        height: gV,
+        width: SV,
+        dataPosition: pV
       }
-    };
-    class tF {
+    }
+
+    function gV(VV, XV) {
+      return function(VV, XV) {
+        let PV = XV.height;
+        const tV = XV.width;
+        let pV, IV, SV, gV, ZV, cV, bV, kV, LV = XV.dataPosition;
+        const TV = new ArrayBuffer(4 * tV),
+          wV = new Uint8Array(TV),
+          nV = new ArrayBuffer(XV.width * XV.height * 4 * 3),
+          eV = new Float32Array(nV);
+        for (; PV > 0;) {
+          if (pV = VV[LV++], IV = VV[LV++], SV = VV[LV++], gV = VV[LV++], 2 != pV || 2 != IV || 128 & SV || XV.width < 8 || XV.width > 32767) return jV(VV, XV);
+          if ((SV << 8 | gV) != tV) throw "HDR Bad header format, wrong scan line width";
+          for (cV = 0, kV = 0; kV < 4; kV++)
+            for (bV = (kV + 1) * tV; cV < bV;)
+              if (pV = VV[LV++], IV = VV[LV++], pV > 128) {
+                if (ZV = pV - 128, 0 == ZV || ZV > bV - cV) throw "HDR Bad Format, bad scanline data (run)";
+                for (; ZV-- > 0;) wV[cV++] = IV
+              } else {
+                if (ZV = pV, 0 == ZV || ZV > bV - cV) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (wV[cV++] = IV, --ZV > 0)
+                  for (let XV = 0; XV < ZV; XV++) wV[cV++] = VV[LV++]
+              } for (kV = 0; kV < tV; kV++) pV = wV[kV], IV = wV[kV + tV], SV = wV[kV + 2 * tV], gV = wV[kV + 3 * tV], fV(eV, pV, IV, SV, gV, (XV.height - PV) * tV * 3 + 3 * kV);
+          PV--
+        }
+        return eV
+      }(VV, XV)
+    }
+
+    function jV(VV, XV) {
+      let PV = XV.height;
+      const tV = XV.width;
+      let pV, IV, SV, gV, jV, ZV = XV.dataPosition;
+      const cV = new ArrayBuffer(XV.width * XV.height * 4 * 3),
+        bV = new Float32Array(cV);
+      for (; PV > 0;) {
+        for (jV = 0; jV < XV.width; jV++) pV = VV[ZV++], IV = VV[ZV++], SV = VV[ZV++], gV = VV[ZV++], fV(bV, pV, IV, SV, gV, (XV.height - PV) * tV * 3 + 3 * jV);
+        PV--
+      }
+      return bV
+    }
+    pV.FACE_LEFT = [new tV.o(-1, -1, -1), new tV.o(1, -1, -1), new tV.o(-1, 1, -1), new tV.o(1, 1, -1)], pV.FACE_RIGHT = [new tV.o(1, -1, 1), new tV.o(-1, -1, 1), new tV.o(1, 1, 1), new tV.o(-1, 1, 1)], pV.FACE_FRONT = [new tV.o(1, -1, -1), new tV.o(1, -1, 1), new tV.o(1, 1, -1), new tV.o(1, 1, 1)], pV.FACE_BACK = [new tV.o(-1, -1, 1), new tV.o(-1, -1, -1), new tV.o(-1, 1, 1), new tV.o(-1, 1, -1)], pV.FACE_DOWN = [new tV.o(1, 1, -1), new tV.o(1, 1, 1), new tV.o(-1, 1, -1), new tV.o(-1, 1, 1)], pV.FACE_UP = [new tV.o(-1, -1, -1), new tV.o(-1, -1, 1), new tV.o(1, -1, -1), new tV.o(1, -1, 1)];
+    class ZV {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".env not supported in Cube."
+        throw ".hdr not supported in Cube."
       }
-      loadData(FF, jF, pF) {
-        const HF = new Uint8Array(FF.buffer, FF.byteOffset, FF.byteLength),
-          WF = oF(HF);
-        pF(WF.width, WF.height, jF.generateMipMaps, !1, (() => {
-          vF(jF, HF)
+      loadData(VV, XV, PV) {
+        const tV = new Uint8Array(VV.buffer, VV.byteOffset, VV.byteLength),
+          pV = SV(tV),
+          fV = gV(tV, pV),
+          IV = pV.width * pV.height,
+          jV = new Float32Array(4 * IV);
+        for (let SV = 0; SV < IV; SV += 1) jV[4 * SV] = fV[3 * SV], jV[4 * SV + 1] = fV[3 * SV + 1], jV[4 * SV + 2] = fV[3 * SV + 2], jV[4 * SV + 3] = 1;
+        PV(pV.width, pV.height, XV.generateMipMaps, !1, (() => {
+          const VV = XV.QL();
+          XV.type = 1, XV.format = 5, XV._gammaSpace = !1, VV._uploadDataToTextureDirectly(XV, jV)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1018,7 +1018,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(orientation:portrait)and (max-width:600px)and (pointer:coarse) {
   .Chat .ChatIconWrapper:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -1364,7 +1364,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(orientation:portrait)and (max-width:600px)and (pointer:coarse) {
   .QuickChat .QuickChatIconWrapper:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -2119,7 +2119,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(pointer:coarse) {
   .rangeslider .rangeslider__handle:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -2476,7 +2476,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(pointer:coarse) {
   .WorldSocialPopup .WorldSocialHeader .WorldSocialClose .NewButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -2576,7 +2576,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(pointer:coarse) {
   .WorldSocialPopup .WorldSocialSection .SocialSectionTitle .SocialSectionTitleMeta .WorldSocialMoreRequests:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -5379,7 +5379,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 @media(pointer:coarse) {
   .TouchSprintHit:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -5986,6 +5986,10 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   .InGameUi.HiddenByPostMatch>:not(.PostMatchScreen, .MatchResultsScreen, .RespawnFramingPostMatch, .RespawnOverGameResults) .Chat:not(.Chatting) .ChatMessages * {
     visibility: hidden
   }
+}
+
+.InGameUi.ChatFoldedByPostMatch .Chat:not(.Chatting) .ChatMessages {
+  display: none
 }
 
 .InGameUi.HiddenByWorldPanel,
@@ -8678,137 +8682,614 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   }
 }
 
-.MatchReplayCard {
-  align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
+.GameBackgroundScreen.PostMatchScreen {
+  --resultColour: #ffb914;
+  --bottomBanner: 0px;
+  --sideBanner: 0px;
+  background-color: rgba(26, 31, 46, .6);
   color: #fff;
-  display: flex;
-  gap: .75rem;
-  padding: .4rem .6rem .4rem 1rem;
+  pointer-events: none;
+  z-index: 8
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchActions,
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced,
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner,
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable,
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
   pointer-events: auto
 }
 
-.MatchReplayCard .MatchReplayCardText {
+.GameBackgroundScreen.PostMatchScreen.WithBanners {
+  --bottomBanner: min(35vh, 300px)
+}
+
+.GameBackgroundScreen.PostMatchScreen.WithSideBanner {
+  --sideBanner: calc(300px + 2rem)
+}
+
+.GameBackgroundScreen.PostMatchScreen.Result-defeat {
+  --resultColour: #fc6464
+}
+
+.GameBackgroundScreen.PostMatchScreen.Result-draw,
+.GameBackgroundScreen.PostMatchScreen.Result-over {
+  --resultColour: #cfcfcf
+}
+
+.GameBackgroundScreen.PostMatchScreen.Result-coop {
+  --resultColour: #fff
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
+  align-content: flex-start;
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  inset: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 max(var(--hud-inset-right), 1.5rem) calc(var(--bottomBanner) + 1rem) max(max(var(--hud-inset-left), 1.5rem) + var(--sideBanner), max(var(--hud-inset-left), .5rem) + max(5rem, 60px));
+  position: absolute
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchHeader {
+  display: contents
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner {
+  align-items: flex-start;
+  animation: PostMatchBannerIn .45s cubic-bezier(.2, .9, .3, 1.3) both;
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  gap: .2rem;
+  isolation: isolate;
+  margin-top: max(var(--hud-inset-top), 1.25rem);
+  min-width: 0;
+  position: relative
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner:before {
+  background: linear-gradient(90deg, #26345d calc(100% - 4rem), transparent);
+  content: "";
+  inset: -.5rem -4rem -.5rem -1.5rem;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
+  color: var(--resultColour);
+  font-size: 4.6rem;
+  letter-spacing: .06em;
+  line-height: 1;
+  text-transform: uppercase
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline {
+  font-size: 1.6rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline .PostMatchTeamName {
+  font-weight: 900
+}
+
+.GameBackgroundScreen.PostMatchScreen.TouchScreen .PostMatchBanner {
+  margin-left: max(5rem, 60px)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .GameBackgroundScreen.PostMatchScreen.TouchScreen .PostMatchBanner {
+    margin-left: 0
+  }
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
+  align-items: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: .4rem;
+  margin-left: auto;
+  max-width: 100%;
+  padding-top: max(var(--hud-inset-top), 1.25rem);
+  position: sticky;
+  top: 0;
+  z-index: 2
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide .PostMatchCountdown {
+  align-self: flex-end;
+  background-color: #26345d;
+  color: #cfcfcf;
+  font-size: 1.3rem;
+  padding: .2rem .6rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchActions {
+  align-items: stretch;
   display: flex;
   flex-direction: column;
-  min-width: 0
+  gap: .4rem
 }
 
-.MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
-  color: #fcd373;
-  font-size: 1.5rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
-  color: #cfcfcf;
-  font-size: 1.3rem
-}
-
-.MatchReplayCard .MatchReplayCardClose,
-.MatchReplayCard .MatchReplayCardWatch {
-  flex-shrink: 0
+.GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction {
+  font-size: 1.7rem
 }
 
 @media(pointer:coarse) {
-
-  .MatchReplayCard .MatchReplayCardClose,
-  .MatchReplayCard .MatchReplayCardWatch {
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.MatchReplayCard .MatchReplayCardWatch {
-  font-size: 1.7rem
-}
-
-.MatchReplayCard .MatchReplayCardWatch .ButtonBody {
+.GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction .ButtonBody {
   padding: .5rem 1.2rem
 }
 
-.MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
-  font-size: 1rem;
-  margin-right: .5rem
+.GameBackgroundScreen.PostMatchScreen .PostMatchBody {
+  flex: 0 0 100%;
+  min-width: 0
 }
 
-.MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-  overflow: visible;
-  overflow-wrap: anywhere;
-  white-space: normal
+.GameBackgroundScreen.PostMatchScreen .PostMatchTeamName {
+  color: var(--teamColour, inherit)
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .MatchReplayCard.MatchReplayCardWraps {
-    gap: .5rem;
-    padding-left: .7rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-    font-size: 1.4rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardWatch .ButtonBody {
-    padding: .5rem .7rem
-  }
+.GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard {
+  grid-gap: .75rem 1rem;
+  align-items: start;
+  display: grid;
+  gap: .75rem 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
 }
 
-.MatchReplayCardStandalone {
-  left: 50%;
-  max-width: min(100% - 2rem, 50%);
-  pointer-events: none;
-  position: absolute;
-  top: max(18%, var(--below-hud, 0px));
-  transform: translateX(-50%);
-  z-index: 8
+.GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard.SingleTable {
+  grid-template-columns: minmax(0, 1fr)
 }
 
-.MatchReplayCardStandalone[data-hidden-under-hud] {
-  visibility: hidden
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MatchReplayCardStandalone {
-    left: 1rem;
-    max-width: none;
-    right: 1rem;
-    top: max(27%, var(--below-hud, 0px));
-    transform: none
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCard {
-    flex-wrap: wrap;
-    gap: .5rem .75rem;
-    padding: .6rem .8rem
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCardText {
-    flex-basis: 100%
-  }
-
-  .MatchReplayCardStandalone .MatchReplayCardWatch {
-    flex-grow: 1
-  }
-}
-
-.MatchReplayMenuRow {
-  background-color: #22283b;
-  box-sizing: border-box;
-  display: flex;
-  flex-shrink: 0;
-  justify-content: center;
-  padding: .5rem 1rem 2rem;
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable {
+  background-color: rgba(38, 52, 93, .85);
+  border-collapse: collapse;
+  border-top: .4rem solid var(--teamColour, #394980);
+  font-size: 1.3rem;
   width: 100%
 }
 
-.MatchReplayMenuRow .MatchReplayCard {
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable td,
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
+  padding: .3em .7em;
+  text-align: center;
+  white-space: nowrap
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable td {
+  font-weight: 900
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
+  background-color: rgba(57, 73, 128, .4);
+  color: #cfcfcf;
+  font-size: 1.05rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTableName {
+  text-align: left;
+  width: 100%
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTableTeam {
+  align-items: center;
+  color: var(--teamColour, #fff);
+  display: inline-flex;
+  font-size: 1.3rem;
+  gap: .4em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable.Won .PostMatchTableTeam svg {
+  color: #ffb914
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable tbody tr:nth-of-type(2n) {
+  background-color: rgba(57, 73, 128, .4)
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable tbody tr.IsLocal {
+  background-color: rgba(255, 185, 20, .15);
+  color: #fcd373
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer {
+  align-items: center;
+  display: flex;
+  font-weight: 600;
+  gap: .5rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTableAvatar {
+  box-sizing: content-box;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 1.5em;
+  isolation: isolate;
+  overflow: hidden;
+  padding-bottom: .34em;
+  width: 1.5em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlace {
+  color: #cfcfcf;
+  min-width: 1.5em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlayerName {
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchStatLabel {
+  align-items: center;
+  display: inline-flex;
+  flex-direction: column;
+  gap: .15rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchStatLabel .PostMatchStatIcon {
+  color: #fff;
+  font-size: 1.5em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchItemIcon {
+  display: inline-block;
+  height: 1.4em;
+  position: relative;
+  width: 1.4em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
+  animation: PostMatchBannerIn .45s ease-out .2s both;
   box-sizing: border-box;
-  max-width: 100%
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  margin: max(var(--hud-inset-top), 1.25rem) auto 0;
+  max-width: 100%;
+  min-width: 0;
+  position: relative;
+  width: calc(var(--figures)*6rem + 1rem)
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
+  height: 13rem;
+  position: relative
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage .PostMatchWinnersFigures {
+  inset: 0;
+  position: absolute
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersNames {
+  grid-gap: .25rem;
+  display: grid;
+  gap: .25rem;
+  grid-template-columns: repeat(var(--figures), minmax(0, 1fr))
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName .PostMatchWinnersNameText {
+  font-size: 1.2rem;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName.IsLocal .PostMatchWinnersNameText {
+  color: #fcd373
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersMore {
+  color: #cfcfcf;
+  font-size: 1.2rem;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced {
+  max-width: 100%;
+  overflow-x: auto
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced.MoreRight {
+  mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent)
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable {
+  background-color: rgba(38, 52, 93, .85);
+  border-collapse: collapse;
+  font-size: 1.25rem
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td,
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable th {
+  padding: .3em .6em;
+  text-align: center;
+  white-space: nowrap
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td {
+  font-weight: 900
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td.IsLocal {
+  background-color: rgba(255, 185, 20, .15);
+  color: #fcd373
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedCorner,
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
+  background-color: rgba(38, 52, 93, .85);
+  left: 0;
+  position: sticky;
+  z-index: 1
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
+  color: #cfcfcf;
+  font-weight: 600;
+  text-align: left
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel {
+  flex-direction: row;
+  gap: .5em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel .PostMatchStatIcon {
+  font-size: 1.1em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer {
+  border-bottom: .3rem solid var(--teamColour, #394980);
+  color: #cfcfcf;
+  font-size: 1rem;
+  max-width: 7rem;
+  vertical-align: bottom
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.IsLocal {
+  color: #fcd373
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedAvatar {
+  box-sizing: content-box;
+  display: block;
+  font-size: 1.6rem;
+  height: 1.5em;
+  isolation: isolate;
+  margin: 0 auto .2rem;
+  overflow: hidden;
+  padding-bottom: .34em;
+  width: 1.5em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedName {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSection th {
+  background-color: rgba(57, 73, 128, .4);
+  padding: 0;
+  text-align: left
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle {
+  align-items: center;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 1.15rem;
+  gap: .5em;
+  left: 0;
+  padding: .4em .6em;
+  position: sticky;
+  text-transform: uppercase
+}
+
+@media(pointer:coarse) {
+  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron {
+  transition: transform .15s
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron.Folded {
+  transform: rotate(-90deg)
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTag {
+  background-color: #cfcfcf;
+  color: #1a1f2e;
+  flex-shrink: 0;
+  font-size: .9rem;
+  font-weight: 900;
+  padding: .05em .4em
+}
+
+.GameBackgroundScreen.PostMatchScreen .PostMatchTag.Tag-mvp {
+  background-color: #ffb914
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
+    gap: .5rem 1rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide .PostMatchCountdown {
+    align-self: center
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction {
+    font-size: 1.6rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
+    font-size: 3.4rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline {
+    font-size: 1.5rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable,
+  .GameBackgroundScreen.PostMatchScreen .PostMatchTable {
+    font-size: 1.6rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable th,
+  .GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
+    font-size: 1.3rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchTag,
+  .GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTag {
+    font-size: 1.2rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
+    height: 10rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
+    align-items: stretch;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: .75rem;
+    padding-left: max(var(--hud-inset-left), 1.5rem)
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner {
+    align-items: center;
+    margin-top: calc(max(var(--hud-inset-top), 1.25rem) + 2.5rem)
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner:before {
+    content: none
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
+    font-size: 3.6rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
+    align-items: center;
+    isolation: isolate;
+    margin-left: 0;
+    order: 1;
+    padding: max(var(--hud-inset-top), .4rem) 0 .5rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide:before {
+    background: linear-gradient(90deg, transparent, #26345d 12%, #26345d 88%, transparent);
+    content: "";
+    inset: 0 -1.5rem;
+    pointer-events: none;
+    position: absolute;
+    z-index: -1
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions {
+    grid-gap: .5rem .75rem;
+    display: grid;
+    gap: .5rem .75rem;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    max-width: 100%
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAdvancedToggle,
+  .GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAdvancedToggle+.PostMatchAction:last-child {
+    grid-column: 1/-1;
+    justify-self: center
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
+    align-self: center;
+    margin-top: 0;
+    order: 2
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
+    height: 10rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchBody {
+    flex: 0 0 auto;
+    order: 3
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchTable {
+    font-size: 1.5rem
+  }
+
+  .GameBackgroundScreen.PostMatchScreen .PostMatchTable th:not(.PostMatchTableName) {
+    white-space: normal
+  }
+}
+
+@keyframes PostMatchBannerIn {
+  0% {
+    opacity: 0;
+    transform: scale(1.3)
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
 }
 
 .PanelDockGuides {
@@ -8900,750 +9381,116 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   color: #6c6f85
 }
 
-.GameBackgroundScreen.PostMatchScreen {
-  --resultColour: #ffb914;
-  --bottomBanner: 0px;
-  --sideBanner: 0px;
-  background-color: rgba(26, 31, 46, .6);
+.MatchReplayCard {
+  align-items: center;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
   color: #fff;
-  pointer-events: none;
-  z-index: 8
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchActions,
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced,
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable {
+  display: flex;
+  gap: .75rem;
+  padding: .4rem .6rem .4rem 1rem;
   pointer-events: auto
 }
 
-.GameBackgroundScreen.PostMatchScreen.WithBanners {
-  --bottomBanner: min(35vh, 300px)
-}
-
-.GameBackgroundScreen.PostMatchScreen.WithSideBanner {
-  --sideBanner: calc(300px + 2rem)
-}
-
-.GameBackgroundScreen.PostMatchScreen.Result-defeat {
-  --resultColour: #fc6464
-}
-
-.GameBackgroundScreen.PostMatchScreen.Result-draw,
-.GameBackgroundScreen.PostMatchScreen.Result-over {
-  --resultColour: #cfcfcf
-}
-
-.GameBackgroundScreen.PostMatchScreen.Result-coop {
-  --resultColour: #fff
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
-  box-sizing: border-box;
+.MatchReplayCard .MatchReplayCardText {
   display: flex;
   flex-direction: column;
-  gap: .75rem;
-  inset: 0;
-  padding: max(var(--hud-inset-top), 1.25rem) max(var(--hud-inset-right), 1.5rem) 0 max(max(var(--hud-inset-left), 1.5rem) + var(--sideBanner), max(var(--hud-inset-left), .5rem) + min(32rem, 32vw) + 1.5rem);
-  position: absolute
+  min-width: 0
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
-    padding-left: max(var(--hud-inset-left), 1.5rem)
-  }
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
+  color: #fcd373;
+  font-size: 1.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchHeader {
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  flex-wrap: wrap;
-  gap: .4rem 1rem;
-  justify-content: space-between
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchBanner {
-  align-items: flex-start;
-  animation: PostMatchBannerIn .45s cubic-bezier(.2, .9, .3, 1.3) both;
-  display: flex;
-  flex-direction: column;
-  gap: .2rem;
-  isolation: isolate;
-  min-width: 0;
-  position: relative
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchBanner:before {
-  background: linear-gradient(90deg, #26345d calc(100% - 4rem), transparent);
-  content: "";
-  inset: -.5rem -4rem -.5rem -1.5rem;
-  pointer-events: none;
-  position: absolute;
-  z-index: -1
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
-  color: var(--resultColour);
-  font-size: 4.6rem;
-  letter-spacing: .06em;
-  line-height: 1;
-  text-transform: uppercase
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline {
-  font-size: 1.6rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline .PostMatchTeamName {
-  font-weight: 900
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-  gap: .4rem;
-  margin-left: auto;
-  max-width: 100%;
-  position: relative
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide .PostMatchCountdown {
-  background-color: #26345d;
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
   color: #cfcfcf;
-  font-size: 1.3rem;
-  padding: .2rem .6rem
+  font-size: 1.3rem
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchActions {
-  display: flex;
-  gap: .75rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction {
-  font-size: 1.7rem
+.MatchReplayCard .MatchReplayCardClose,
+.MatchReplayCard .MatchReplayCardWatch {
+  flex-shrink: 0
 }
 
 @media(pointer:coarse) {
-  .GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction {
+
+  .MatchReplayCard .MatchReplayCardClose,
+  .MatchReplayCard .MatchReplayCardWatch {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchActions .PostMatchAction .ButtonBody {
+.MatchReplayCard .MatchReplayCardWatch {
+  font-size: 1.7rem
+}
+
+.MatchReplayCard .MatchReplayCardWatch .ButtonBody {
   padding: .5rem 1.2rem
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchBody {
-  flex: 1 1;
-  min-height: 0;
-  overflow-y: auto;
-  padding-bottom: calc(var(--bottomBanner) + 1rem)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchResults {
-  align-items: flex-start;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem
-}
-
-.GameBackgroundScreen.PostMatchScreen.NoColumns .PostMatchResults {
-  justify-content: center
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTeamName {
-  color: var(--teamColour, inherit)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard {
-  align-content: flex-start;
-  display: flex;
-  flex: 1 1 30rem;
-  flex-wrap: wrap;
-  gap: .75rem;
-  min-width: 0
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable {
-  background-color: rgba(38, 52, 93, .85);
-  border-collapse: collapse;
-  border-top: .4rem solid var(--teamColour, #394980);
-  flex: 1 1 30rem;
-  font-size: 1.3rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable td,
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
-  padding: .3em .7em;
-  text-align: center;
-  white-space: nowrap
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable td {
-  font-weight: 900
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
-  background-color: rgba(57, 73, 128, .4);
-  color: #cfcfcf;
-  font-size: 1.05rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTableName {
-  text-align: left;
-  width: 100%
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTableTeam {
-  align-items: center;
-  color: var(--teamColour, #fff);
-  display: inline-flex;
-  font-size: 1.3rem;
-  gap: .4em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable.Won .PostMatchTableTeam svg {
-  color: #ffb914
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable tbody tr:nth-of-type(2n) {
-  background-color: rgba(57, 73, 128, .4)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable tbody tr.IsLocal {
-  background-color: rgba(255, 185, 20, .15);
-  color: #fcd373
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer {
-  align-items: center;
-  display: flex;
-  font-weight: 600;
-  gap: .5rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTableAvatar {
-  flex-shrink: 0;
-  height: 1.8rem;
-  isolation: isolate;
-  overflow: hidden;
-  width: 1.8rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTableAvatar .ProfilePicture {
-  height: 100%;
-  width: 100%
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlace {
-  color: #cfcfcf;
-  min-width: 1.5em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTablePlayer .PostMatchTablePlayerName {
-  overflow: hidden;
-  text-overflow: ellipsis
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchStatLabel {
-  align-items: center;
-  display: inline-flex;
-  flex-direction: column;
-  gap: .15rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchStatLabel .PostMatchStatIcon {
-  color: #fff;
-  font-size: 1.5em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchItemIcon {
-  display: inline-block;
-  height: 1.4em;
-  position: relative;
-  width: 1.4em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
-  animation: PostMatchBannerIn .45s ease-out .2s both;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-sizing: border-box;
-  display: flex;
-  flex: 0 0 auto;
-  flex-direction: column;
-  padding: .5rem .5rem .6rem;
-  position: relative;
-  width: max(14rem, var(--figures)*6rem + 1rem)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersTitle {
-  align-items: center;
-  color: #ffb914;
-  display: flex;
-  font-size: 1.4rem;
-  gap: .4em;
-  justify-content: center;
-  text-transform: capitalize
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
-  height: 15rem;
-  position: relative
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage .PostMatchWinnersFigures {
-  inset: 0;
-  position: absolute
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersNames {
-  grid-gap: .25rem;
-  display: grid;
-  gap: .25rem;
-  grid-template-columns: repeat(var(--figures), minmax(0, 1fr))
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .15rem;
-  min-width: 0
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName .PostMatchWinnersNameText {
-  font-size: 1.2rem;
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersName.IsLocal .PostMatchWinnersNameText {
-  color: #fcd373
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersMore {
-  color: #cfcfcf;
-  font-size: 1.2rem;
-  position: absolute;
-  right: .6rem;
-  top: .5rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced {
-  max-width: 100%;
-  overflow-x: auto
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced.MoreRight {
-  mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent);
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 0, #000 calc(100% - 4rem), transparent)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable {
-  background-color: rgba(38, 52, 93, .85);
-  border-collapse: collapse;
-  font-size: 1.25rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td,
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable th {
-  padding: .3em .6em;
-  text-align: center;
-  white-space: nowrap
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td {
-  font-weight: 900
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable td.IsLocal {
-  background-color: rgba(255, 185, 20, .15);
-  color: #fcd373
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedCorner,
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
-  background-color: rgba(38, 52, 93, .85);
-  left: 0;
-  position: sticky;
-  z-index: 1
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat {
-  color: #cfcfcf;
-  font-weight: 600;
-  text-align: left
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel {
-  flex-direction: row;
-  gap: .5em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedStat .PostMatchStatLabel .PostMatchStatIcon {
-  font-size: 1.1em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer {
-  border-bottom: .3rem solid var(--teamColour, #394980);
-  color: #cfcfcf;
+.MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
   font-size: 1rem;
-  max-width: 7rem;
-  vertical-align: bottom
+  margin-right: .5rem
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer.IsLocal {
-  color: #fcd373
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedAvatar {
-  display: block;
-  height: 2.4rem;
-  isolation: isolate;
-  margin: 0 auto .2rem;
-  overflow: hidden;
-  width: 2.4rem
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedAvatar .ProfilePicture {
-  height: 100%;
-  width: 100%
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedPlayer .PostMatchAdvancedName {
-  display: block;
-  overflow: hidden;
-  text-overflow: ellipsis
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSection th {
-  background-color: rgba(57, 73, 128, .4);
-  padding: 0;
-  text-align: left
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle {
-  align-items: center;
-  background: none;
-  border: none;
-  color: #fff;
-  cursor: pointer;
-  display: inline-flex;
-  font-size: 1.15rem;
-  gap: .5em;
-  left: 0;
-  padding: .4em .6em;
-  position: sticky;
-  text-transform: uppercase
-}
-
-@media(pointer:coarse) {
-  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron {
-  transition: transform .15s
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchAdvancedSectionToggle .PostMatchAdvancedChevron.Folded {
-  transform: rotate(-90deg)
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTag {
-  background-color: #cfcfcf;
-  color: #1a1f2e;
-  flex-shrink: 0;
-  font-size: .9rem;
-  font-weight: 900;
-  padding: .05em .4em
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchTag.Tag-mvp {
-  background-color: #ffb914
-}
-
-.GameBackgroundScreen.PostMatchScreen .PostMatchReplayCorner {
-  bottom: calc(max(var(--bottomBanner), var(--hud-inset-bottom)) + .75rem);
-  display: flex;
-  justify-content: flex-end;
-  max-width: min(48rem, 100% - 3rem);
+.MatchReplayCardStandalone {
+  left: 50%;
+  max-width: min(100% - 2rem, 50%);
   pointer-events: none;
   position: absolute;
-  right: max(var(--hud-inset-right), 1.5rem);
-  z-index: 2
+  top: max(18%, var(--below-hud, 0px));
+  transform: translateX(-50%);
+  z-index: 8
 }
 
-.GameBackgroundScreen.PostMatchScreen .PostMatchReplayCorner .MatchReplayCard {
-  box-sizing: border-box;
-  max-width: 100%;
-  min-width: 0
-}
-
-.GameBackgroundScreen.PostMatchScreen.AdvancedOpen .PostMatchReplayCorner {
-  display: none
-}
-
-.GameBackgroundScreen.PostMatchScreen.WithReplayCard .PostMatchBody {
-  padding-bottom: calc(max(var(--bottomBanner), var(--hud-inset-bottom)) + max(9rem, 44px + 2rem))
-}
-
-@media(orientation:landscape)and (min-height:500.02px), (orientation:portrait)and (min-width:600.02px) {
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard:not(.AdvancedOpen) .PostMatchBody {
-    align-items: stretch;
-    display: flex;
-    flex-direction: column;
-    gap: .75rem;
-    padding-bottom: calc(var(--bottomBanner) + 1rem)
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard:not(.AdvancedOpen) .PostMatchReplayCorner {
-    align-self: flex-end;
-    max-width: 100%;
-    order: 1;
-    position: static
-  }
-}
-
-@media(min-width:1260px)and (min-height:500.02px) {
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners:not(.NoColumns):not(.AdvancedOpen) .PostMatchBody {
-    grid-column-gap: 1rem;
-    grid-row-gap: .75rem;
-    align-content: start;
-    column-gap: 1rem;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: auto 1fr;
-    row-gap: .75rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners:not(.NoColumns):not(.AdvancedOpen) .PostMatchResults {
-    display: contents
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners:not(.NoColumns):not(.AdvancedOpen) .PostMatchScoreboard {
-    grid-column: 1;
-    grid-row: 1/span 2
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners:not(.NoColumns):not(.AdvancedOpen) .PostMatchWinners {
-    grid-column: 2;
-    grid-row: 1
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners:not(.NoColumns):not(.AdvancedOpen) .PostMatchReplayCorner {
-    align-self: start;
-    grid-column: 2;
-    grid-row: 2;
-    max-width: max(14rem, var(--winnerFigures)*6rem + 1rem)
-  }
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .GameBackgroundScreen.PostMatchScreen .PostMatchLayout {
-    gap: .5rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchHeader {
-    align-items: flex-start;
-    flex-wrap: wrap;
-    row-gap: .4rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
-    align-items: flex-start;
-    flex-shrink: 1;
-    margin-left: 0;
-    min-width: 0
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchActions {
-    flex-wrap: wrap
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchResults {
-    align-items: stretch;
-    flex-direction: column
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard {
-    flex: 0 0 auto
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable {
-    flex: 1 1 auto
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
-    align-self: flex-start;
-    order: -1
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
-    font-size: 3.4rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchSubline {
-    font-size: 1.5rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable,
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable {
-    font-size: 1.6rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable th,
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable th {
-    font-size: 1.3rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvancedTable .PostMatchTag,
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable .PostMatchTag {
-    font-size: 1.2rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
-    height: 7rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithWinners .PostMatchReplayCorner {
-    bottom: auto;
-    height: 0;
-    max-width: none;
-    position: relative;
-    right: auto
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithWinners .PostMatchReplayCorner .MatchReplayCard {
-    max-width: calc(100% - max(14rem, var(--winnerFigures) * 6rem + 1rem) - 1rem);
-    position: absolute;
-    right: 0;
-    top: 0
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard.WithWinners .PostMatchBody {
-    padding-bottom: calc(var(--bottomBanner) + 1rem)
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.AdvancedOpen .PostMatchReplayCorner {
-    display: none
-  }
+.MatchReplayCardStandalone[data-hidden-under-hud] {
+  visibility: hidden
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  .GameBackgroundScreen.PostMatchScreen .PostMatchHeader {
-    align-items: stretch;
-    flex-direction: column;
-    isolation: isolate;
-    position: relative
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchHeader:before {
-    background: linear-gradient(90deg, transparent, #26345d 12%, #26345d 88%, transparent);
-    content: "";
-    inset: -.5rem -1.5rem;
-    pointer-events: none;
-    position: absolute;
-    z-index: -1
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner {
-    align-items: center
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner:before {
-    content: none
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBanner .PostMatchResult {
-    font-size: 3.6rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchHeaderSide {
-    align-items: center;
-    margin-left: 0
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchActions {
-    flex-wrap: wrap;
-    justify-content: center;
-    max-width: 100%
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchBody {
-    align-items: stretch;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchResults {
-    display: contents
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchAdvanced,
-  .GameBackgroundScreen.PostMatchScreen .PostMatchScoreboard {
-    flex: 0 0 auto
-  }
-
-  .GameBackgroundScreen.PostMatchScreen.AdvancedOpen .PostMatchReplayCorner {
-    display: none
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchReplayCorner {
-    flex: 0 0 auto;
+  .MatchReplayCardStandalone {
+    left: 1rem;
     max-width: none;
-    order: -1;
-    position: static
+    right: 1rem;
+    top: max(27%, var(--below-hud, 0px));
+    transform: none
   }
 
-  .GameBackgroundScreen.PostMatchScreen .PostMatchReplayCorner .MatchReplayCard {
-    flex: 1 1 auto
+  .MatchReplayCardStandalone .MatchReplayCard {
+    flex-wrap: wrap;
+    gap: .5rem .75rem;
+    padding: .6rem .8rem
   }
 
-  .GameBackgroundScreen.PostMatchScreen.WithReplayCard .PostMatchBody {
-    padding-bottom: calc(var(--bottomBanner) + 1rem)
+  .MatchReplayCardStandalone .MatchReplayCardText {
+    flex-basis: 100%
   }
 
-  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners {
-    order: -2;
-    width: 100%
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchWinners .PostMatchWinnersStage {
-    height: 11rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable {
-    font-size: 1.5rem
-  }
-
-  .GameBackgroundScreen.PostMatchScreen .PostMatchTable th:not(.PostMatchTableName) {
-    white-space: normal
+  .MatchReplayCardStandalone .MatchReplayCardWatch {
+    flex-grow: 1
   }
 }
 
-@keyframes PostMatchBannerIn {
-  0% {
-    opacity: 0;
-    transform: scale(1.3)
-  }
+.MatchReplayMenuRow {
+  background-color: #22283b;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  padding: .5rem 1rem 2rem;
+  width: 100%
+}
 
-  to {
-    opacity: 1;
-    transform: none
-  }
+.MatchReplayMenuRow .MatchReplayCard {
+  box-sizing: border-box;
+  max-width: 100%
 }
 
 .CodeEditorCentre {
@@ -13650,7 +13497,7 @@ html.ScreenshotMode :is(#root, .WasmCameraLayer) * {
 @media(pointer:coarse) {
   .ReplayFreecamTouchControls .ReplayFreecamVerticalButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -13772,7 +13619,7 @@ html.ScreenshotMode :is(#root, .WasmCameraLayer) * {
 @media(pointer:coarse) {
   .SpectatorControlsBar .SpectatorButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(max(12px, .75rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(max(12px, .75rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 

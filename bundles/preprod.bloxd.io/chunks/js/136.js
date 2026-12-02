@@ -1,92 +1,92 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  39029: (FF, jF, pF) => {
-    function HF(FF, jF, pF, HF) {
-      return !(pF && !FF.aimable) && (!jF || FF.gun && "head" !== HF)
+  39564: (VV, XV, PV) => {
+    function tV(VV, XV, PV, tV) {
+      return !(PV && !VV.aimable) && (!XV || VV.gun && "head" !== tV)
     }
 
-    function oF(FF) {
-      return Math.max(.1 * FF, 1)
+    function pV(VV) {
+      return Math.max(.1 * VV, 1)
     }
 
-    function vF(FF, jF) {
-      return !FF && jF
+    function fV(VV, XV) {
+      return !VV && XV
     }
-    pF.d(jF, {
-      e: () => vF,
-      h: () => oF,
-      i: () => HF
+    PV.d(XV, {
+      c: () => fV,
+      d: () => pV,
+      e: () => tV
     })
   },
-  39031: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => tF,
-      e: () => WF
+  39571: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => SV,
+      e: () => IV
     });
-    let HF = null;
-    const oF = {
+    let tV = null;
+    const pV = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      vF = {
-        crosshairAccuracy: FF => {
-          const jF = oF.crosshairAccuracy.at(-1);
-          jF ? jF.hook(FF) : HF = FF
+      fV = {
+        crosshairAccuracy: VV => {
+          const XV = pV.crosshairAccuracy.at(-1);
+          XV ? XV.hook(VV) : tV = VV
         },
-        turnDamageIndicators: FF => {
-          var jF;
-          null === (jF = oF.turnDamageIndicators.at(-1)) || void 0 === jF || jF.hook(FF)
+        turnDamageIndicators: VV => {
+          var XV;
+          null === (XV = pV.turnDamageIndicators.at(-1)) || void 0 === XV || XV.hook(VV)
         },
-        turnSoundCues: FF => {
-          var jF;
-          null === (jF = oF.turnSoundCues.at(-1)) || void 0 === jF || jF.hook(FF)
+        turnSoundCues: VV => {
+          var XV;
+          null === (XV = pV.turnSoundCues.at(-1)) || void 0 === XV || XV.hook(VV)
         }
       };
 
-    function WF(FF, jF) {
-      const pF = {
-          hook: jF
+    function IV(VV, XV) {
+      const PV = {
+          hook: XV
         },
-        WF = oF[FF];
-      if (WF.push(pF), "crosshairAccuracy" === FF && null !== HF) {
-        const FF = HF;
-        HF = null, vF.crosshairAccuracy(FF)
+        IV = pV[VV];
+      if (IV.push(PV), "crosshairAccuracy" === VV && null !== tV) {
+        const VV = tV;
+        tV = null, fV.crosshairAccuracy(VV)
       }
       return () => {
-        const FF = WF.indexOf(pF); - 1 !== FF && WF.splice(FF, 1)
+        const VV = IV.indexOf(PV); - 1 !== VV && IV.splice(VV, 1)
       }
     }
 
-    function tF() {
-      return vF
+    function SV() {
+      return fV
     }
   },
-  35989: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => vF,
-      f: () => oF
+  36374: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => fV,
+      e: () => pV
     });
-    var HF = pF(20);
+    var tV = PV(24);
 
-    function oF(FF, jF) {
-      return FF && !jF
+    function pV(VV, XV) {
+      return VV && !XV
     }
 
-    function vF() {
-      return oF(HF.e.get("isTouchScreen"), HF.e.get("clientEscMenuOptions").touchActionButtons)
+    function fV() {
+      return pV(tV.b.get("isTouchScreen"), tV.b.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  40133: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => qF,
-      f: () => WF
+  40689: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => cV,
+      h: () => IV
     });
-    var HF = pF(10816),
-      oF = pF(10797),
-      vF = pF(362);
-    const WF = {
+    var tV = PV(11082),
+      pV = PV(11060),
+      fV = PV(411);
+    const IV = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...tF("White"),
-      ...tF("Orange"),
-      ...tF("Magenta"),
-      ...tF("Light Blue"),
-      ...tF("Yellow"),
-      ...tF("Lime"),
-      ...tF("Pink"),
-      ...tF("Gray"),
-      ...tF("Light Gray"),
-      ...tF("Cyan"),
-      ...tF("Purple"),
-      ...tF("Blue"),
-      ...tF("Brown"),
-      ...tF("Green"),
-      ...tF("Red"),
-      ...tF("Black"),
-      ...tF("Draugr"),
-      ...tF("Skull"),
-      ...tF("Rainbow"),
-      ...KF("Sheep"),
-      ...KF("Cow"),
-      ...KF("Pig"),
-      ...KF("Horse"),
-      ...KF("Camel"),
-      ...KF("Wolf"),
-      ...KF("Deer"),
-      ...KF("Wildcat"),
-      ...zF("Radar"),
-      ...zF("Inactive Radar"),
-      ...zF("Active Radar"),
-      ...CF("Magenta"),
-      ...CF("Light Gray"),
-      ...CF("Red"),
-      ...CF("White"),
-      ...CF("Orange"),
-      ...CF("Light Blue"),
-      ...CF("Yellow"),
-      ...CF("Lime"),
-      ...CF("Pink"),
-      ...CF("Gray"),
-      ...CF("Cyan"),
-      ...CF("Purple"),
-      ...CF("Blue"),
-      ...CF("Brown"),
-      ...CF("Green"),
-      ...CF("Black"),
+      ...SV("White"),
+      ...SV("Orange"),
+      ...SV("Magenta"),
+      ...SV("Light Blue"),
+      ...SV("Yellow"),
+      ...SV("Lime"),
+      ...SV("Pink"),
+      ...SV("Gray"),
+      ...SV("Light Gray"),
+      ...SV("Cyan"),
+      ...SV("Purple"),
+      ...SV("Blue"),
+      ...SV("Brown"),
+      ...SV("Green"),
+      ...SV("Red"),
+      ...SV("Black"),
+      ...SV("Draugr"),
+      ...SV("Skull"),
+      ...SV("Rainbow"),
+      ...gV("Sheep"),
+      ...gV("Cow"),
+      ...gV("Pig"),
+      ...gV("Horse"),
+      ...gV("Camel"),
+      ...gV("Wolf"),
+      ...gV("Deer"),
+      ...gV("Wildcat"),
+      ...jV("Radar"),
+      ...jV("Inactive Radar"),
+      ...jV("Active Radar"),
+      ...ZV("Magenta"),
+      ...ZV("Light Gray"),
+      ...ZV("Red"),
+      ...ZV("White"),
+      ...ZV("Orange"),
+      ...ZV("Light Blue"),
+      ...ZV("Yellow"),
+      ...ZV("Lime"),
+      ...ZV("Pink"),
+      ...ZV("Gray"),
+      ...ZV("Cyan"),
+      ...ZV("Purple"),
+      ...ZV("Blue"),
+      ...ZV("Brown"),
+      ...ZV("Green"),
+      ...ZV("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const FF = "Lunite Auto Miner";
+        const VV = "Lunite Auto Miner";
         return {
-          [FF]: {
+          [VV]: {
             positions: [{
-              block: FF,
+              block: VV,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${FF}|meta|rot2`]: {
+          [`${VV}|meta|rot2`]: {
             positions: [{
-              block: `${FF}|meta|rot2`,
+              block: `${VV}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${FF}|meta|rot3`]: {
+          [`${VV}|meta|rot3`]: {
             positions: [{
-              block: `${FF}|meta|rot3`,
+              block: `${VV}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${FF}|meta|rot4`]: {
+          [`${VV}|meta|rot4`]: {
             positions: [{
-              block: `${FF}|meta|rot4`,
+              block: `${VV}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const FF = {
-            1: FF => ({
+        const VV = {
+            1: VV => ({
               x: 0,
-              z: FF
+              z: VV
             }),
-            2: FF => ({
-              x: FF,
+            2: VV => ({
+              x: VV,
               z: 0
             }),
-            3: FF => ({
+            3: VV => ({
               x: 0,
-              z: -FF
+              z: -VV
             }),
-            4: FF => ({
-              x: -FF,
+            4: VV => ({
+              x: -VV,
               z: 0
             })
           },
-          jF = {};
-        for (let pF = 1; pF <= 4; pF++) {
-          const oF = 1 === pF ? "" : `|meta|rot${pF}`;
-          jF[`${HF.d[0].block}${oF}`] = {
-            positions: HF.d.map((jF => {
+          XV = {};
+        for (let PV = 1; PV <= 4; PV++) {
+          const pV = 1 === PV ? "" : `|meta|rot${PV}`;
+          XV[`${tV.c[0].block}${pV}`] = {
+            positions: tV.c.map((XV => {
               let {
-                block: HF,
-                y: vF,
-                z: WF
-              } = jF;
+                block: tV,
+                y: fV,
+                z: IV
+              } = XV;
               return {
-                block: `${HF}${oF}`,
-                y: vF,
-                ...FF[pF](WF)
+                block: `${tV}${pV}`,
+                y: fV,
+                ...VV[PV](IV)
               }
             }))
           }
         }
-        return jF
+        return XV
       }(),
       ... function() {
-        const FF = {};
-        for (let jF = 1; jF <= HF.q; jF++) {
-          const pF = (0, HF.ec)(jF),
-            oF = HF.s[jF - 1],
-            vF = [{
-              block: pF,
+        const VV = {};
+        for (let XV = 1; XV <= tV.n; XV++) {
+          const PV = (0, tV.fc)(XV),
+            pV = tV.p[XV - 1],
+            fV = [{
+              block: PV,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const FF of HF.k)
-            for (let jF = 1; jF <= oF; jF++) {
-              if ("southwest" === FF && 1 === jF) continue;
+          for (const VV of tV.k)
+            for (let XV = 1; XV <= pV; XV++) {
+              if ("southwest" === VV && 1 === XV) continue;
               const {
-                x: pF,
-                z: oF
-              } = HF.m[FF];
-              vF.push({
-                block: (0, HF.bc)(FF, jF),
-                x: pF,
-                y: jF - 1,
-                z: oF
+                x: PV,
+                z: pV
+              } = tV.m[VV];
+              fV.push({
+                block: (0, tV.cc)(VV, XV),
+                x: PV,
+                y: XV - 1,
+                z: pV
               })
             }
-          FF[pF] = {
-            positions: vF
+          VV[PV] = {
+            positions: fV
           }
         }
-        return FF
+        return VV
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function tF(FF) {
+    function SV(VV) {
       return {
-        [`${FF} Banner`]: {
+        [`${VV} Banner`]: {
           positions: [{
-            block: `${FF} Banner`,
+            block: `${VV} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot1|bot`,
+            block: `_${VV} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot2|bot`]: {
+        [`${VV} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot2|bot`,
+            block: `${VV} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot2|bot`,
+            block: `_${VV} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot3|bot`]: {
+        [`${VV} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot3|bot`,
+            block: `${VV} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot3|bot`,
+            block: `_${VV} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot4|bot`]: {
+        [`${VV} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot4|bot`,
+            block: `${VV} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot4|bot`,
+            block: `_${VV} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot1|side`]: {
+        [`${VV} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot1|side`,
+            block: `${VV} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot1|side`,
+            block: `_${VV} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot2|side`]: {
+        [`${VV} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot2|side`,
+            block: `${VV} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot2|side`,
+            block: `_${VV} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot3|side`]: {
+        [`${VV} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot3|side`,
+            block: `${VV} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot3|side`,
+            block: `_${VV} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot4|side`]: {
+        [`${VV} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot4|side`,
+            block: `${VV} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot4|side`,
+            block: `_${VV} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot1|top`]: {
+        [`${VV} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot1|top`,
+            block: `${VV} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag`,
+            block: `_${VV} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot2|top`]: {
+        [`${VV} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot2|top`,
+            block: `${VV} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot2|top`,
+            block: `_${VV} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot3|top`]: {
+        [`${VV} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot3|top`,
+            block: `${VV} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot3|top`,
+            block: `_${VV} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${FF} Banner|meta|rot4|top`]: {
+        [`${VV} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${FF} Banner|meta|rot4|top`,
+            block: `${VV} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${FF} Banner Flag|meta|rot4|top`,
+            block: `_${VV} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function KF(FF) {
-      const jF = (0, vF.bc)(FF);
+    function gV(VV) {
+      const XV = (0, fV.jc)(VV);
       return {
-        [jF]: {
+        [XV]: {
           positions: [{
-            block: jF,
+            block: XV,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jF} Top Left`,
+            block: `_${XV} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Top Right`,
+            block: `_${XV} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Bottom Right`,
+            block: `_${XV} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${jF}|meta|rot2`]: {
+        [`${XV}|meta|rot2`]: {
           positions: [{
-            block: `${jF}|meta|rot2`,
+            block: `${XV}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jF} Top Left|meta|rot2`,
+            block: `_${XV} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Top Right|meta|rot2`,
+            block: `_${XV} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${jF} Bottom Right|meta|rot2`,
+            block: `_${XV} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${jF}|meta|rot3`]: {
+        [`${XV}|meta|rot3`]: {
           positions: [{
-            block: `${jF}|meta|rot3`,
+            block: `${XV}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jF} Top Left|meta|rot3`,
+            block: `_${XV} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Top Right|meta|rot3`,
+            block: `_${XV} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Bottom Right|meta|rot3`,
+            block: `_${XV} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${jF}|meta|rot4`]: {
+        [`${XV}|meta|rot4`]: {
           positions: [{
-            block: `${jF}|meta|rot4`,
+            block: `${XV}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jF} Top Left|meta|rot4`,
+            block: `_${XV} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jF} Top Right|meta|rot4`,
+            block: `_${XV} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${jF} Bottom Right|meta|rot4`,
+            block: `_${XV} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function zF(FF) {
-      const jF = `_${FF} Back`,
-        pF = `_${FF} Dish`;
+    function jV(VV) {
+      const XV = `_${VV} Back`,
+        PV = `_${VV} Dish`;
       return {
-        [FF]: {
+        [VV]: {
           positions: [{
-            block: FF,
+            block: VV,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: jF,
+            block: XV,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: pF,
+            block: PV,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${FF}|meta|rot2`]: {
+        [`${VV}|meta|rot2`]: {
           positions: [{
-            block: `${FF}|meta|rot2`,
+            block: `${VV}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jF}|meta|rot2`,
+            block: `${XV}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${pF}|meta|rot2`,
+            block: `${PV}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${FF}|meta|rot3`]: {
+        [`${VV}|meta|rot3`]: {
           positions: [{
-            block: `${FF}|meta|rot3`,
+            block: `${VV}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jF}|meta|rot3`,
+            block: `${XV}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${pF}|meta|rot3`,
+            block: `${PV}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${FF}|meta|rot4`]: {
+        [`${VV}|meta|rot4`]: {
           positions: [{
-            block: `${FF}|meta|rot4`,
+            block: `${VV}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jF}|meta|rot4`,
+            block: `${XV}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${pF}|meta|rot4`,
+            block: `${PV}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function CF(FF) {
-      const jF = `Small ${FF} Pod`;
+    function ZV(VV) {
+      const XV = `Small ${VV} Pod`;
       return {
-        [jF]: {
+        [XV]: {
           positions: [{
-            block: jF,
+            block: XV,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${FF} Pod Mid`,
+            block: `_Small ${VV} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${FF} Pod Top`,
+            block: `_Small ${VV} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,286 +3843,286 @@ export const modules = {
         }
       }
     }
-    for (const gF in WF) {
-      for (const FF of WF[gF].positions)
-        if (FF.id = oF.i[FF.block].id, gF === FF.block && (0 !== FF.x || 0 !== FF.y || 0 !== FF.z)) throw new Error(`Multiblock "${gF}" has main block "${FF.block}" at non-origin position (${FF.x}, ${FF.y}, ${FF.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      WF[oF.i[gF].id] = WF[gF]
+    for (const bV in IV) {
+      for (const VV of IV[bV].positions)
+        if (VV.id = pV.j[VV.block].id, bV === VV.block && (0 !== VV.x || 0 !== VV.y || 0 !== VV.z)) throw new Error(`Multiblock "${bV}" has main block "${VV.block}" at non-origin position (${VV.x}, ${VV.y}, ${VV.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      IV[pV.j[bV].id] = IV[bV]
     }
-    const qF = {};
-    for (const gF in WF)
+    const cV = {};
+    for (const bV in IV)
       for (const {
-          block: FF,
-          x: jF,
-          y: pF,
-          z: HF
+          block: VV,
+          x: XV,
+          y: PV,
+          z: tV
         }
-        of WF[gF].positions) {
-        const vF = {
-          mainMultiblock: gF,
-          compX: jF,
-          compY: pF,
-          compZ: HF
+        of IV[bV].positions) {
+        const fV = {
+          mainMultiblock: bV,
+          compX: XV,
+          compY: PV,
+          compZ: tV
         };
-        qF[FF] = vF, qF[oF.i[FF].id] = vF
+        cV[VV] = fV, cV[pV.j[VV].id] = fV
       }
   },
-  40531: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => KF,
-      i: () => tF
+  41117: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => gV,
+      d: () => SV
     });
-    var HF = pF(10797),
-      oF = pF(10858),
-      vF = pF(10864);
-    const WF = oF.j.map((FF => {
+    var tV = PV(11060),
+      pV = PV(11103),
+      fV = PV(11105);
+    const IV = pV.t.map((VV => {
       let {
-        dx: jF,
-        dz: pF
-      } = FF;
-      return [jF, 0, pF]
+        dx: XV,
+        dz: PV
+      } = VV;
+      return [XV, 0, PV]
     }));
 
-    function tF(FF) {
-      const jF = HF.i[FF];
-      return !!jF && FF !== HF.b && !jF.model && !jF.Ii && !1 !== jF.solid && !jF.LZ
+    function SV(VV) {
+      const XV = tV.j[VV];
+      return !!XV && VV !== tV.d && !XV.model && !XV.Fk && !1 !== XV.solid && !XV.Tw
     }
-    class KF {
-      constructor(FF) {
-        this.model = FF, this.reshapeOffsets = [...WF, [0, -1, 0]]
+    class gV {
+      constructor(VV) {
+        this.model = VV, this.reshapeOffsets = [...IV, [0, -1, 0]]
       }
-      handles(FF) {
-        const jF = HF.i[FF];
-        return (null === jF || void 0 === jF ? void 0 : jF.model) === this.model && void 0 !== jF.attachedTop
+      handles(VV) {
+        const XV = tV.j[VV];
+        return (null === XV || void 0 === XV ? void 0 : XV.model) === this.model && void 0 !== XV.attachedTop
       }
-      affects(FF) {
-        return this.handles(FF) || tF(FF) || (0, vF.r)(HF.i[FF])
+      affects(VV) {
+        return this.handles(VV) || SV(VV) || (0, fV.C)(tV.j[VV])
       }
-      shape(FF, jF, pF, WF, KF) {
-        let zF = this.handles(FF(jF, pF + 1, WF)) ? oF.d : 0;
-        return oF.j.forEach(((KF, CF) => {
+      shape(VV, XV, PV, IV, gV) {
+        let jV = this.handles(VV(XV, PV + 1, IV)) ? pV.f : 0;
+        return pV.t.forEach(((gV, ZV) => {
           let {
-            dx: qF,
-            dz: gF
-          } = KF;
-          const iF = FF(jF + qF, pF, WF + gF);
-          (this.handles(iF) || tF(iF) || function(FF, jF) {
-            const pF = HF.i[FF];
-            return (0, vF.r)(pF) && (0, vF.m)(pF.meta.rot) === (0 !== oF.j[jF].dx)
-          }(iF, CF)) && (zF |= 1 << CF)
-        })), (0, HF.l)((0, oF.e)(HF.i[KF].meta.rootName, zF))
+            dx: cV,
+            dz: bV
+          } = gV;
+          const kV = VV(XV + cV, PV, IV + bV);
+          (this.handles(kV) || SV(kV) || function(VV, XV) {
+            const PV = tV.j[VV];
+            return (0, fV.C)(PV) && (0, fV.w)(PV.meta.rot) === (0 !== pV.t[XV].dx)
+          }(kV, ZV)) && (jV |= 1 << ZV)
+        })), (0, tV.m)((0, pV.j)(tV.j[gV].meta.rootName, jV))
       }
     }
   },
-  40315: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      var pF;
-      jF || (jF = {});
-      const HF = null !== (pF = jF.customAttributes) && void 0 !== pF ? pF : {};
-      var oF, vF, WF;
-      "Gun" === (null === FF || void 0 === FF ? void 0 : FF.type) && (HF.shotsLeft = null !== (oF = null !== (vF = HF.shotsLeft) && void 0 !== vF ? vF : null === (WF = HF.gunStats) || void 0 === WF ? void 0 : WF.clipSize) && void 0 !== oF ? oF : FF.clipSize);
-      if (HF.enchantmentTier && (HF.enchantmentTier = HF.enchantmentTier.toString()), HF.enchantments)
-        for (const qF in HF.enchantments) {
-          const FF = HF.enchantments[qF];
-          if ("number" !== typeof FF) {
-            const jF = parseInt(FF);
-            isNaN(jF) || jF < 0 ? HF.enchantments[qF] = void 0 : HF.enchantments[qF] = jF > 1e9 ? 1e9 : jF
+  40900: (VV, XV, PV) => {
+    function tV(VV, XV) {
+      var PV;
+      XV || (XV = {});
+      const tV = null !== (PV = XV.customAttributes) && void 0 !== PV ? PV : {};
+      var pV, fV, IV;
+      "Gun" === (null === VV || void 0 === VV ? void 0 : VV.type) && (tV.shotsLeft = null !== (pV = null !== (fV = tV.shotsLeft) && void 0 !== fV ? fV : null === (IV = tV.gunStats) || void 0 === IV ? void 0 : IV.clipSize) && void 0 !== pV ? pV : VV.clipSize);
+      if (tV.enchantmentTier && (tV.enchantmentTier = tV.enchantmentTier.toString()), tV.enchantments)
+        for (const cV in tV.enchantments) {
+          const VV = tV.enchantments[cV];
+          if ("number" !== typeof VV) {
+            const XV = parseInt(VV);
+            isNaN(XV) || XV < 0 ? tV.enchantments[cV] = void 0 : tV.enchantments[cV] = XV > 1e9 ? 1e9 : XV
           }
         }
-      if (HF.enchantmentData)
-        for (const qF in HF.enchantmentData) {
-          const FF = HF.enchantmentData[qF];
-          if (!FF) continue;
-          if ("object" !== typeof FF) {
-            HF.enchantmentData[qF] = void 0;
+      if (tV.enchantmentData)
+        for (const cV in tV.enchantmentData) {
+          const VV = tV.enchantmentData[cV];
+          if (!VV) continue;
+          if ("object" !== typeof VV) {
+            tV.enchantmentData[cV] = void 0;
             continue
           }
-          const jF = FF.icon,
-            pF = FF.description;
-          var tF, KF, zF, CF;
-          if ("string" !== typeof jF) HF.enchantmentData[qF].icon = null !== (tF = null === jF || void 0 === jF || null === (KF = jF.toString) || void 0 === KF ? void 0 : KF.call(jF)) && void 0 !== tF ? tF : void 0;
-          if ("string" !== typeof pF) HF.enchantmentData[qF].description = null !== (zF = null === pF || void 0 === pF || null === (CF = pF.toString) || void 0 === CF ? void 0 : CF.call(pF)) && void 0 !== zF ? zF : void 0
+          const XV = VV.icon,
+            PV = VV.description;
+          var SV, gV, jV, ZV;
+          if ("string" !== typeof XV) tV.enchantmentData[cV].icon = null !== (SV = null === XV || void 0 === XV || null === (gV = XV.toString) || void 0 === gV ? void 0 : gV.call(XV)) && void 0 !== SV ? SV : void 0;
+          if ("string" !== typeof PV) tV.enchantmentData[cV].description = null !== (jV = null === PV || void 0 === PV || null === (ZV = PV.toString) || void 0 === ZV ? void 0 : ZV.call(PV)) && void 0 !== jV ? jV : void 0
         }
-      return jF.customAttributes = HF, jF
+      return XV.customAttributes = tV, XV
     }
-    pF.d(jF, {
-      c: () => HF
+    PV.d(XV, {
+      b: () => tV
     })
   },
-  40522: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => OF,
-      d: () => yF,
-      g: () => KF,
-      j: () => qF,
-      k: () => YF
+  41108: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => lV,
+      g: () => nV,
+      i: () => gV,
+      m: () => cV,
+      n: () => EV
     });
-    var HF = pF(10797),
-      oF = pF(10833),
-      vF = pF(40531);
-    const WF = (0, HF.l)("Noticeboard"),
-      tF = (0, HF.l)("Standing Noticeboard|meta|rot4|lrud");
+    var tV = PV(11060),
+      pV = PV(11089),
+      fV = PV(41117);
+    const IV = (0, tV.m)("Noticeboard"),
+      SV = (0, tV.m)("Standing Noticeboard|meta|rot4|lrud");
 
-    function KF(FF) {
-      return WF <= FF && FF <= tF
+    function gV(VV) {
+      return IV <= VV && VV <= SV
     }
-    const zF = new Uint8Array(tF - WF + 1);
-    for (let XF = WF; XF <= tF; XF++) zF[XF - WF] = (0, oF.r)(HF.i[XF].meta.metaStr);
-    const CF = 64,
-      qF = CF * CF,
-      [gF, iF, lF, sF] = [0, 1, 2, 3];
+    const jV = new Uint8Array(SV - IV + 1);
+    for (let OV = IV; OV <= SV; OV++) jV[OV - IV] = (0, pV.o)(tV.j[OV].meta.metaStr);
+    const ZV = 64,
+      cV = ZV * ZV,
+      [bV, kV, LV, TV] = [0, 1, 2, 3];
 
-    function ZF(FF) {
-      var jF, pF;
-      return "string" === typeof(null === FF || void 0 === FF || null === (jF = FF.persisted) || void 0 === jF || null === (pF = jF.shared) || void 0 === pF ? void 0 : pF.text)
-    }
-
-    function yF(FF) {
-      return ZF(FF) && "" !== FF.persisted.shared.text.trim()
+    function wV(VV) {
+      var XV, PV;
+      return "string" === typeof(null === VV || void 0 === VV || null === (XV = VV.persisted) || void 0 === XV || null === (PV = XV.shared) || void 0 === PV ? void 0 : PV.text)
     }
 
-    function JF(FF, jF) {
-      let [pF, , HF] = jF;
-      const [vF, , WF] = oF.u[FF][iF];
-      return pF * vF + HF * WF
+    function nV(VV) {
+      return wV(VV) && "" !== VV.persisted.shared.text.trim()
     }
 
-    function RF(FF, jF, pF) {
-      return pF[1] - jF[1] || JF(FF, jF) - JF(FF, pF)
+    function eV(VV, XV) {
+      let [PV, , tV] = XV;
+      const [fV, , IV] = pV.u[VV][kV];
+      return PV * fV + tV * IV
     }
 
-    function DF(FF, jF, pF, vF, tF) {
-      var KF;
-      let CF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : FF(jF[0], jF[1], jF[2]);
-      if (!(zF[CF - WF] & 1 << pF)) return null;
-      const [qF, gF, iF] = oF.u[tF][pF], lF = [jF[0] + qF, jF[1] + gF, jF[2] + iF], sF = FF(lF[0], lF[1], lF[2]), ZF = null === (KF = HF.i[sF]) || void 0 === KF ? void 0 : KF.meta;
-      return (null === ZF || void 0 === ZF ? void 0 : ZF.rootId) === vF && ZF.rot === tF && zF[sF - WF] & 1 << (1 ^ pF) ? lF : null
+    function sV(VV, XV, PV) {
+      return PV[1] - XV[1] || eV(VV, XV) - eV(VV, PV)
     }
 
-    function hF(FF, jF, pF, vF) {
-      const WF = FF(jF, pF, vF);
-      if (!KF(WF)) return null;
+    function YV(VV, XV, PV, fV, SV) {
+      var gV;
+      let ZV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : VV(XV[0], XV[1], XV[2]);
+      if (!(jV[ZV - IV] & 1 << PV)) return null;
+      const [cV, bV, kV] = pV.u[SV][PV], LV = [XV[0] + cV, XV[1] + bV, XV[2] + kV], TV = VV(LV[0], LV[1], LV[2]), wV = null === (gV = tV.j[TV]) || void 0 === gV ? void 0 : gV.meta;
+      return (null === wV || void 0 === wV ? void 0 : wV.rootId) === fV && wV.rot === SV && jV[TV - IV] & 1 << (1 ^ PV) ? LV : null
+    }
+
+    function UV(VV, XV, PV, fV) {
+      const IV = VV(XV, PV, fV);
+      if (!gV(IV)) return null;
       const {
-        rootId: tF,
-        rot: zF
-      } = HF.i[WF].meta, qF = (jF, pF) => {
-        let HF = jF,
-          oF = 1;
-        for (let vF = DF(FF, HF, pF, tF, zF); vF && oF < CF; vF = DF(FF, HF, pF, tF, zF)) HF = vF, oF++;
+        rootId: SV,
+        rot: jV
+      } = tV.j[IV].meta, cV = (XV, PV) => {
+        let tV = XV,
+          pV = 1;
+        for (let fV = YV(VV, tV, PV, SV, jV); fV && pV < ZV; fV = YV(VV, tV, PV, SV, jV)) tV = fV, pV++;
         return {
-          end: HF,
-          cells: oF
+          end: tV,
+          cells: pV
         }
-      }, ZF = qF(qF([jF, pF, vF], gF).end, lF).end, yF = qF(ZF, iF).cells, [JF, , RF] = oF.u[zF][iF];
-      let hF = 1;
-      FF: for (; hF < CF; hF++)
-        for (let jF = 0; jF < yF; jF++)
-          if (!DF(FF, [ZF[0] + JF * jF, ZF[1] - hF + 1, ZF[2] + RF * jF], sF, tF, zF)) break FF;
+      }, wV = cV(cV([XV, PV, fV], bV).end, LV).end, nV = cV(wV, kV).cells, [eV, , sV] = pV.u[jV][kV];
+      let UV = 1;
+      VV: for (; UV < ZV; UV++)
+        for (let XV = 0; XV < nV; XV++)
+          if (!YV(VV, [wV[0] + eV * XV, wV[1] - UV + 1, wV[2] + sV * XV], TV, SV, jV)) break VV;
       return {
-        anchor: ZF,
-        rootId: tF,
-        rot: zF,
-        width: yF,
-        height: hF
+        anchor: wV,
+        rootId: SV,
+        rot: jV,
+        width: nV,
+        height: UV
       }
     }
 
-    function bF(FF, jF) {
-      for (const pF of function(FF) {
+    function CV(VV, XV) {
+      for (const PV of function(VV) {
           let {
-            anchor: jF,
-            rot: pF,
-            width: HF,
-            height: vF
-          } = FF;
-          const [WF, , tF] = oF.u[pF][iF], KF = [];
-          for (let oF = 0; oF < vF; oF++)
-            for (let FF = 0; FF < HF; FF++) KF.push([jF[0] + WF * FF, jF[1] - oF, jF[2] + tF * FF]);
-          return KF
-        }(FF))
-        if (ZF(jF(pF[0], pF[1], pF[2]))) return pF;
+            anchor: XV,
+            rot: PV,
+            width: tV,
+            height: fV
+          } = VV;
+          const [IV, , SV] = pV.u[PV][kV], gV = [];
+          for (let pV = 0; pV < fV; pV++)
+            for (let VV = 0; VV < tV; VV++) gV.push([XV[0] + IV * VV, XV[1] - pV, XV[2] + SV * VV]);
+          return gV
+        }(VV))
+        if (wV(XV(PV[0], PV[1], PV[2]))) return PV;
       return null
     }
 
-    function OF(FF, jF, pF, oF, vF) {
-      const WF = FF(pF, oF, vF);
-      if (!KF(WF)) return null;
+    function lV(VV, XV, PV, pV, fV) {
+      const IV = VV(PV, pV, fV);
+      if (!gV(IV)) return null;
       const {
-        rootId: tF,
-        rot: zF
-      } = HF.i[WF].meta, CF = [
-        [pF, oF, vF]
-      ], gF = new Set([CF[0].join()]);
-      let iF = CF[0],
-        lF = null;
-      for (let HF = 0; HF < CF.length; HF++) {
-        const pF = CF[HF];
-        if (RF(zF, pF, iF) < 0 && (iF = pF), ZF(jF(pF[0], pF[1], pF[2]))) {
-          const jF = hF(FF, pF[0], pF[1], pF[2]);
-          (!lF || RF(zF, jF.anchor, lF.anchor) < 0) && (lF = jF)
+        rootId: SV,
+        rot: jV
+      } = tV.j[IV].meta, ZV = [
+        [PV, pV, fV]
+      ], bV = new Set([ZV[0].join()]);
+      let kV = ZV[0],
+        LV = null;
+      for (let tV = 0; tV < ZV.length; tV++) {
+        const PV = ZV[tV];
+        if (sV(jV, PV, kV) < 0 && (kV = PV), wV(XV(PV[0], PV[1], PV[2]))) {
+          const XV = UV(VV, PV[0], PV[1], PV[2]);
+          (!LV || sV(jV, XV.anchor, LV.anchor) < 0) && (LV = XV)
         }
-        for (let jF = 0; jF < 4 && CF.length < qF; jF++) {
-          const HF = DF(FF, pF, jF, tF, zF);
-          HF && !gF.has(HF.join()) && (gF.add(HF.join()), CF.push(HF))
+        for (let XV = 0; XV < 4 && ZV.length < cV; XV++) {
+          const tV = YV(VV, PV, XV, SV, jV);
+          tV && !bV.has(tV.join()) && (bV.add(tV.join()), ZV.push(tV))
         }
       }
-      return lF ??= hF(FF, iF[0], iF[1], iF[2]), {
-        cells: CF,
-        topLeft: iF,
-        rect: lF,
-        textCell: bF(lF, jF)
+      return LV ??= UV(VV, kV[0], kV[1], kV[2]), {
+        cells: ZV,
+        topLeft: kV,
+        rect: LV,
+        textCell: CV(LV, XV)
       }
     }
 
-    function YF(FF, jF, pF, WF, tF) {
-      if (null !== pF && KF(pF)) {
+    function EV(VV, XV, PV, IV, SV) {
+      if (null !== PV && gV(PV)) {
         const {
-          rootName: FF,
-          rot: jF
-        } = HF.i[pF].meta;
-        if (oF.u[jF].some((FF => {
-            let [jF, pF, HF] = FF;
-            return jF === WF[0] && pF === WF[1] && HF === WF[2]
+          rootName: VV,
+          rot: XV
+        } = tV.j[PV].meta;
+        if (pV.u[XV].some((VV => {
+            let [XV, PV, tV] = VV;
+            return XV === IV[0] && PV === IV[1] && tV === IV[2]
           }))) return {
-          root: FF,
-          rot: jF
+          root: VV,
+          rot: XV
         }
       }
-      const [zF, CF] = oF.n[tF], qF = FF(jF[0] - zF, jF[1], jF[2] - CF);
+      const [jV, ZV] = pV.j[SV], cV = VV(XV[0] - jV, XV[1], XV[2] - ZV);
       return {
-        root: (0, vF.i)(qF) ? oF.z : oF.w,
-        rot: tF
+        root: (0, fV.d)(cV) ? pV.z : pV.x,
+        rot: SV
       }
     }
   },
-  40519: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => yF,
-      e: () => DF,
-      f: () => OF,
-      g: () => YF,
-      j: () => lF,
-      k: () => qF,
-      l: () => iF,
-      o: () => XF,
-      r: () => QF,
-      s: () => gF
+  41104: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => nV,
+      f: () => YV,
+      g: () => lV,
+      h: () => EV,
+      j: () => LV,
+      n: () => cV,
+      o: () => kV,
+      s: () => OV,
+      t: () => FV,
+      u: () => bV
     });
-    var HF = pF(7759),
-      oF = pF(39379),
-      vF = pF(10797);
-    const WF = (0, vF.l)("Water"),
-      tF = (0, vF.l)("Lava"),
-      KF = (0, vF.l)("Air"),
-      zF = {
+    var tV = PV(7922),
+      pV = PV(39940),
+      fV = PV(11060);
+    const IV = (0, fV.m)("Water"),
+      SV = (0, fV.m)("Lava"),
+      gV = (0, fV.m)("Air"),
+      jV = {
         physicsState: {
-          type: HF.o.CAR,
-          tier: HF.h.KART
+          type: tV.o.CAR,
+          tier: tV.i.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      CF = {
+      ZV = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4131,41 +4131,41 @@ export const modules = {
           localOffset: [0, .75, -.35]
         }]
       },
-      qF = {
+      cV = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: HF.o.BOAT,
-            tier: HF.g.WOOD
+            type: tV.o.BOAT,
+            tier: tV.g.WOOD
           },
-          validBlockIds: [WF, tF],
+          validBlockIds: [IV, SV],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: HF.o.BOAT,
-            tier: HF.g.OBSIDIAN
+            type: tV.o.BOAT,
+            tier: tV.g.OBSIDIAN
           },
-          validBlockIds: [WF, tF],
+          validBlockIds: [IV, SV],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: HF.o.BOAT,
-            tier: HF.g.SPEED
+            type: tV.o.BOAT,
+            tier: tV.g.SPEED
           },
-          validBlockIds: [WF],
+          validBlockIds: [IV],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: HF.o.HOVERCRAFT,
+            type: tV.o.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4173,74 +4173,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...zF,
+          ...jV,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.OFF_ROADER
+            type: tV.o.CAR,
+            tier: tV.i.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4254,42 +4254,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...CF,
+          ...ZV,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.GOLD_MINING_DRILL
+            type: tV.o.CAR,
+            tier: tV.i.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...CF,
+          ...ZV,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.IRON_MINING_DRILL
+            type: tV.o.CAR,
+            tier: tV.i.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...CF,
+          ...ZV,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.DIAMOND_MINING_DRILL
+            type: tV.o.CAR,
+            tier: tV.i.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...CF,
+          ...ZV,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.MOONSTONE_MINING_DRILL
+            type: tV.o.CAR,
+            tier: tV.i.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.ARMORED_CAR
+            type: tV.o.CAR,
+            tier: tV.i.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4305,275 +4305,275 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: HF.o.CAR,
-            tier: HF.h.CAR
+            type: tV.o.CAR,
+            tier: tV.i.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         }
       },
-      gF = Object.values(qF).map((FF => FF.meshItemName));
+      bV = Object.values(cV).map((VV => VV.meshItemName));
 
-    function iF(FF) {
-      for (const jF of oF.c)
-        if (qF[jF].meshItemName === FF) return jF;
+    function kV(VV) {
+      for (const XV of pV.b)
+        if (cV[XV].meshItemName === VV) return XV;
       return null
     }
 
-    function lF(FF, jF) {
-      const pF = FF.validBlockIds;
-      if (Array.isArray(pF)) return pF.includes(jF);
-      if (jF === KF) return !1;
-      if ("solidBlocks" === pF) return !0 !== vF.i[jF].Ii;
-      if ("solidBlocksOrFluid" === pF) return !0;
-      throw new Error(`Unsupported validBlockIds for ${jF}: ${JSON.stringify(pF)}`)
+    function LV(VV, XV) {
+      const PV = VV.validBlockIds;
+      if (Array.isArray(PV)) return PV.includes(XV);
+      if (XV === gV) return !1;
+      if ("solidBlocks" === PV) return !0 !== fV.j[XV].Fk;
+      if ("solidBlocksOrFluid" === PV) return !0;
+      throw new Error(`Unsupported validBlockIds for ${XV}: ${JSON.stringify(PV)}`)
     }
-    const sF = {
+    const TV = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      ZF = {
+      wV = {
         "Yellow Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.YELLOW
+            type: tV.o.BALLOON,
+            tier: tV.e.YELLOW
           }
         },
         "White Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.WHITE
+            type: tV.o.BALLOON,
+            tier: tV.e.WHITE
           }
         },
         "Red Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.RED
+            type: tV.o.BALLOON,
+            tier: tV.e.RED
           }
         },
         "Purple Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.PURPLE
+            type: tV.o.BALLOON,
+            tier: tV.e.PURPLE
           }
         },
         "Pink Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.PINK
+            type: tV.o.BALLOON,
+            tier: tV.e.PINK
           }
         },
         "Orange Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.ORANGE
+            type: tV.o.BALLOON,
+            tier: tV.e.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.MAGENTA
+            type: tV.o.BALLOON,
+            tier: tV.e.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.LIME
+            type: tV.o.BALLOON,
+            tier: tV.e.LIME
           }
         },
         "Light Gray Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.LIGHT_GRAY
+            type: tV.o.BALLOON,
+            tier: tV.e.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.LIGHT_BLUE
+            type: tV.o.BALLOON,
+            tier: tV.e.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.GREEN
+            type: tV.o.BALLOON,
+            tier: tV.e.GREEN
           }
         },
         "Gray Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.GRAY
+            type: tV.o.BALLOON,
+            tier: tV.e.GRAY
           }
         },
         "Cyan Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.CYAN
+            type: tV.o.BALLOON,
+            tier: tV.e.CYAN
           }
         },
         "Brown Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.BROWN
+            type: tV.o.BALLOON,
+            tier: tV.e.BROWN
           }
         },
         "Blue Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.BLUE
+            type: tV.o.BALLOON,
+            tier: tV.e.BLUE
           }
         },
         "Black Balloon": {
-          ...sF,
+          ...TV,
           physicsState: {
-            type: HF.o.BALLOON,
-            tier: HF.c.BLACK
+            type: tV.o.BALLOON,
+            tier: tV.e.BLACK
           }
         }
       };
 
-    function yF(FF) {
-      var jF;
-      return null === FF || void 0 === FF ? null : null !== (jF = ZF[FF]) && void 0 !== jF ? jF : null
+    function nV(VV) {
+      var XV;
+      return null === VV || void 0 === VV ? null : null !== (XV = wV[VV]) && void 0 !== XV ? XV : null
     }
-    const JF = {
+    const eV = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      RF = {
+      sV = {
         "Wood Hang Glider": {
-          ...JF,
+          ...eV,
           physicsState: {
-            type: HF.o.GLIDER,
-            tier: HF.j.WOOD
+            type: tV.o.GLIDER,
+            tier: tV.m.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...JF,
+          ...eV,
           physicsState: {
-            type: HF.o.GLIDER,
-            tier: HF.j.IRON
+            type: tV.o.GLIDER,
+            tier: tV.m.IRON
           }
         },
         "Gold Hang Glider": {
-          ...JF,
+          ...eV,
           physicsState: {
-            type: HF.o.GLIDER,
-            tier: HF.j.GOLD
+            type: tV.o.GLIDER,
+            tier: tV.m.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...JF,
+          ...eV,
           physicsState: {
-            type: HF.o.GLIDER,
-            tier: HF.j.DIAMOND
+            type: tV.o.GLIDER,
+            tier: tV.m.DIAMOND
           }
         }
       };
 
-    function DF(FF) {
-      var jF;
-      return null === FF || void 0 === FF ? null : null !== (jF = RF[FF]) && void 0 !== jF ? jF : null
+    function YV(VV) {
+      var XV;
+      return null === VV || void 0 === VV ? null : null !== (XV = sV[VV]) && void 0 !== XV ? XV : null
     }
-    const hF = new Set(Object.values(ZF).map((FF => FF.physicsState.type))),
-      bF = new Set(Object.values(RF).map((FF => FF.physicsState.type)));
+    const UV = new Set(Object.values(wV).map((VV => VV.physicsState.type))),
+      CV = new Set(Object.values(sV).map((VV => VV.physicsState.type)));
 
-    function OF(FF) {
-      return hF.has(FF)
-    }
-
-    function YF(FF) {
-      return bF.has(FF)
+    function lV(VV) {
+      return UV.has(VV)
     }
 
-    function XF(FF) {
-      return FF === HF.o.DEFAULT || function(FF) {
-        return hF.has(FF) || bF.has(FF)
-      }(FF)
+    function EV(VV) {
+      return CV.has(VV)
     }
 
-    function QF(FF) {
-      return !XF(FF) && FF !== HF.o.SLEEPING
+    function OV(VV) {
+      return VV === tV.o.DEFAULT || function(VV) {
+        return UV.has(VV) || CV.has(VV)
+      }(VV)
+    }
+
+    function FV(VV) {
+      return !OV(VV) && VV !== tV.o.SLEEPING
     }
   },
-  7759: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      g: () => oF,
-      h: () => KF,
-      j: () => vF,
-      l: () => zF,
-      o: () => HF,
-      s: () => tF
+  7922: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      g: () => pV,
+      i: () => gV,
+      m: () => fV,
+      n: () => jV,
+      o: () => tV,
+      s: () => SV
     });
-    let HF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
+    let tV = function(VV) {
+        return VV[VV.DEFAULT = 0] = "DEFAULT", VV[VV.BOAT = 1] = "BOAT", VV[VV.GLIDER = 2] = "GLIDER", VV[VV.BALLOON = 3] = "BALLOON", VV[VV.SLEEPING = 4] = "SLEEPING", VV[VV.RIDING_MOB = 5] = "RIDING_MOB", VV[VV.CAR = 6] = "CAR", VV[VV.HOVERCRAFT = 7] = "HOVERCRAFT", VV
       }({}),
-      oF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
+      pV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.OBSIDIAN = 1] = "OBSIDIAN", VV[VV.SPEED = 2] = "SPEED", VV
       }({}),
-      vF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
+      fV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.IRON = 1] = "IRON", VV[VV.GOLD = 2] = "GOLD", VV[VV.DIAMOND = 3] = "DIAMOND", VV
       }({}),
-      WF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
+      IV = function(VV) {
+        return VV[VV.YELLOW = 0] = "YELLOW", VV[VV.WHITE = 1] = "WHITE", VV[VV.RED = 2] = "RED", VV[VV.PURPLE = 3] = "PURPLE", VV[VV.PINK = 4] = "PINK", VV[VV.ORANGE = 5] = "ORANGE", VV[VV.MAGENTA = 6] = "MAGENTA", VV[VV.LIME = 7] = "LIME", VV[VV.LIGHT_GRAY = 8] = "LIGHT_GRAY", VV[VV.LIGHT_BLUE = 9] = "LIGHT_BLUE", VV[VV.GREEN = 10] = "GREEN", VV[VV.GRAY = 11] = "GRAY", VV[VV.CYAN = 12] = "CYAN", VV[VV.BROWN = 13] = "BROWN", VV[VV.BLUE = 14] = "BLUE", VV[VV.BLACK = 15] = "BLACK", VV
       }({}),
-      tF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
+      SV = function(VV) {
+        return VV[VV.ROTATION_1 = 0] = "ROTATION_1", VV[VV.ROTATION_2 = 1] = "ROTATION_2", VV[VV.ROTATION_3 = 2] = "ROTATION_3", VV[VV.ROTATION_4 = 3] = "ROTATION_4", VV
       }({}),
-      KF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
+      gV = function(VV) {
+        return VV[VV.KART = 0] = "KART", VV[VV.OFF_ROADER = 1] = "OFF_ROADER", VV[VV.CAR = 2] = "CAR", VV[VV.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", VV[VV.ARMORED_CAR = 4] = "ARMORED_CAR", VV[VV.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", VV[VV.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", VV[VV.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", VV
       }({});
-    HF.DEFAULT, HF.BOAT, oF.SPEED, HF.GLIDER, vF.DIAMOND, HF.BALLOON, WF.BLACK, HF.SLEEPING, tF.ROTATION_4, HF.RIDING_MOB, HF.CAR, KF.MOONSTONE_MINING_DRILL, HF.HOVERCRAFT;
-    let zF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
+    tV.DEFAULT, tV.BOAT, pV.SPEED, tV.GLIDER, fV.DIAMOND, tV.BALLOON, IV.BLACK, tV.SLEEPING, SV.ROTATION_4, tV.RIDING_MOB, tV.CAR, gV.MOONSTONE_MINING_DRILL, tV.HOVERCRAFT;
+    let jV = function(VV) {
+      return VV[VV.NORMAL = 0] = "NORMAL", VV[VV.GLIDING = 1] = "GLIDING", VV[VV.FLOATING = 2] = "FLOATING", VV
     }({})
   },
-  40533: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => vF,
-      g: () => WF,
-      h: () => oF,
-      j: () => tF
+  41125: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV,
+      g: () => IV,
+      k: () => pV,
+      o: () => SV
     });
-    var HF = pF(368);
-    const oF = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...pF(646).t.map((FF => `${FF} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...HF.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      vF = ["Obby RPG"];
+    var tV = PV(414);
+    const pV = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...PV(672).w.map((VV => `${VV} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...tV.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      fV = ["Obby RPG"];
 
-    function WF(FF) {
-      const jF = FF.indexOf("|");
-      return -1 === jF ? {
-        item: FF,
+    function IV(VV) {
+      const XV = VV.indexOf("|");
+      return -1 === XV ? {
+        item: VV,
         clientPredictedThrower: null
       } : {
-        item: FF.slice(0, jF),
-        clientPredictedThrower: FF.slice(jF + 1)
+        item: VV.slice(0, XV),
+        clientPredictedThrower: VV.slice(XV + 1)
       }
     }
-    const tF = [...oF, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const SV = [...pV, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

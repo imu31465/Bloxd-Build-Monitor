@@ -1,246 +1,246 @@
 export const id = 130;
 export const ids = [130, 131];
 export const modules = {
-  6262: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF,
-      i: () => vF
+  6433: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV,
+      d: () => fV
     });
-    var HF = pF(1324),
-      oF = pF(1712);
-    async function vF(FF, jF) {
+    var tV = PV(1351),
+      pV = PV(1786);
+    async function fV(VV, XV) {
       try {
-        return await oF.e.getGame(FF, jF, !0)
-      } catch (pF) {
-        if ((0, oF.g)(pF)) throw pF;
-        return console.error("Failed to get game, asking again", pF), await oF.e.getGame(FF, jF, !0)
+        return await pV.e.getGame(VV, XV, !0)
+      } catch (PV) {
+        if ((0, pV.g)(PV)) throw PV;
+        return console.error("Failed to get game, asking again", PV), await pV.e.getGame(VV, XV, !0)
       }
     }
-    async function WF(FF) {
-      const jF = await fetch(`${HF.clientSideServerUrls.s3Url}/${FF}`, {
+    async function IV(VV) {
+      const XV = await fetch(`${tV.clientSideServerUrls.s3Url}/${VV}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === jF.status || 403 === jF.status) return null;
-      if (!jF.ok) throw new Error(`Failed to download the texture pack (${jF.status})`);
-      return await jF.json()
+      if (404 === XV.status || 403 === XV.status) return null;
+      if (!XV.ok) throw new Error(`Failed to download the texture pack (${XV.status})`);
+      return await XV.json()
     }
   },
-  10525: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => gF,
-      g: () => KF,
-      i: () => zF,
-      l: () => qF,
-      m: () => iF
+  10746: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => bV,
+      f: () => gV,
+      g: () => jV,
+      h: () => cV,
+      l: () => kV
     });
-    var HF = pF(147),
-      oF = pF(1380),
-      vF = pF(2083);
-    const WF = 5e3;
+    var tV = PV(185),
+      pV = PV(1403),
+      fV = PV(2156);
+    const IV = 5e3;
 
-    function tF(FF) {
-      return FF.code !== HF.j.REQUEST_TO_MATCHMAKING || !0 === FF.debugResult.xF ? null : void 0 !== FF.debugResult.error ? (0, vF.c)(FF.debugResult.error) ? "unreachable" : null : FF.message === HF.l ? "noServer" : null
+    function SV(VV) {
+      return VV.code !== tV.m.REQUEST_TO_MATCHMAKING || !0 === VV.debugResult.iV ? null : void 0 !== VV.debugResult.error ? (0, fV.d)(VV.debugResult.error) ? "unreachable" : null : VV.message === tV.o ? "noServer" : null
     }
 
-    function KF(FF, jF) {
-      return oF.e.errorWithCode(FF, HF.j.REQUEST_TO_MATCHMAKING, {
+    function gV(VV, XV) {
+      return pV.b.errorWithCode(VV, tV.m.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== jF && Number.isFinite(jF) ? {
-          retryAfterMs: jF
+        ...void 0 !== XV && Number.isFinite(XV) ? {
+          retryAfterMs: XV
         } : {}
       })
     }
 
-    function zF(FF) {
-      return oF.e.errorWithCode(String(FF), HF.j.REQUEST_TO_MATCHMAKING, {
-        error: FF,
+    function jV(VV) {
+      return pV.b.errorWithCode(String(VV), tV.m.REQUEST_TO_MATCHMAKING, {
+        error: VV,
         severity: "medium"
       })
     }
-    const CF = new WeakSet;
+    const ZV = new WeakSet;
 
-    function qF(FF) {
-      CF.add(FF)
+    function cV(VV) {
+      ZV.add(VV)
     }
-    class gF {
-      constructor(FF, jF) {
-        this.joinSignal = FF, this.onWaiting = jF, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, CF.has(FF) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class bV {
+      constructor(VV, XV) {
+        this.joinSignal = VV, this.onWaiting = XV, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, ZV.has(VV) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const pF = function(FF, jF) {
-            let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const HF = Math.min(Math.max(FF * 2 ** jF, 2e3), 15e3);
-            return Math.round(HF * (.75 + .5 * pF()))
-          }(FF, null === jF ? this.restartWaits : this.transientWaits),
-          HF = performance.now();
-        let oF;
-        return null === jF ? (this.deadline ??= HF + 18e4, oF = this.deadline) : (this.transientDeadline ??= jF + 6e4, oF = this.transientDeadline), HF + pF > oF ? "over" : (null === jF ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(FF, jF) {
-            if (jF.aborted) return Promise.resolve(!1);
-            return new Promise((pF => {
-              const HF = () => {
-                  clearTimeout(oF), pF(!1)
+        const PV = function(VV, XV) {
+            let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const tV = Math.min(Math.max(VV * 2 ** XV, 2e3), 15e3);
+            return Math.round(tV * (.75 + .5 * PV()))
+          }(VV, null === XV ? this.restartWaits : this.transientWaits),
+          tV = performance.now();
+        let pV;
+        return null === XV ? (this.deadline ??= tV + 18e4, pV = this.deadline) : (this.transientDeadline ??= XV + 6e4, pV = this.transientDeadline), tV + PV > pV ? "over" : (null === XV ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(VV, XV) {
+            if (XV.aborted) return Promise.resolve(!1);
+            return new Promise((PV => {
+              const tV = () => {
+                  clearTimeout(pV), PV(!1)
                 },
-                oF = setTimeout((() => {
-                  jF.removeEventListener("abort", HF), pF(!0)
-                }), FF);
-              jF.addEventListener("abort", HF, {
+                pV = setTimeout((() => {
+                  XV.removeEventListener("abort", tV), PV(!0)
+                }), VV);
+              XV.addEventListener("abort", tV, {
                 once: !0
               })
             }))
-          }(pF, this.joinSignal) ? "again" : "left")
+          }(PV, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function iF(FF, jF, pF) {
-      let HF = FF,
-        vF = !1;
+    async function kV(VV, XV, PV) {
+      let tV = VV,
+        fV = !1;
       for (;;) {
-        var KF;
-        if (!HF.result.isError()) return pF.placed(), HF;
-        const FF = HF.result.asError(),
+        var gV;
+        if (!tV.result.isError()) return PV.placed(), tV;
+        const VV = tV.result.asError(),
           {
-            retryAfterMs: zF,
-            ...CF
-          } = FF.debugResult,
-          qF = void 0 === zF ? tF(FF) : null;
-        if (void 0 === zF && null === qF) return HF;
-        const gF = await pF.waitToAskAgain(null !== zF && void 0 !== zF ? zF : WF, null === qF ? null : null !== (KF = HF.askedAt) && void 0 !== KF ? KF : HF.at);
-        if ("left" === gF) return null;
-        if ("over" === gF) {
-          if (null !== qF && !vF) return HF;
+            retryAfterMs: jV,
+            ...ZV
+          } = VV.debugResult,
+          cV = void 0 === jV ? SV(VV) : null;
+        if (void 0 === jV && null === cV) return tV;
+        const bV = await PV.waitToAskAgain(null !== jV && void 0 !== jV ? jV : IV, null === cV ? null : null !== (gV = tV.askedAt) && void 0 !== gV ? gV : tV.at);
+        if ("left" === bV) return null;
+        if ("over" === bV) {
+          if (null !== cV && !fV) return tV;
           return {
-            result: oF.e.errorWithCode(FF.message, FF.code, {
-              ...CF,
+            result: pV.b.errorWithCode(VV.message, VV.code, {
+              ...ZV,
               serverWaitEnded: !0
             }),
-            at: HF.at,
-            askedAt: HF.askedAt
+            at: tV.at,
+            askedAt: tV.askedAt
           }
         }
-        vF ||= null !== qF, HF = await jF("unreachable" === qF)
+        fV ||= null !== cV, tV = await XV("unreachable" === cV)
       }
     }
   },
-  43665: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      gamePackSource: () => oF
+  44150: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      gamePackSource: () => pV
     });
-    var HF = pF(6262);
+    var tV = PV(6433);
 
-    function oF(FF) {
+    function pV(VV) {
       return {
-        packKey: async jF => (await (0, HF.i)(FF, jF)).customTexturePackKey,
-        fetchPack: HF.e
+        packKey: async XV => (await (0, tV.d)(VV, XV)).customTexturePackKey,
+        fetchPack: tV.c
       }
     }
   },
-  56015: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      fetchGuestContext: () => lF,
-      guestJoinTarget: () => hF,
-      guestJoinWithPack: () => ZF,
-      guestPackForGame: () => sF,
-      invalidateGuestTrafficCode: () => DF
+  56337: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      fetchGuestContext: () => LV,
+      guestJoinTarget: () => UV,
+      guestJoinWithPack: () => wV,
+      guestPackForGame: () => TV,
+      invalidateGuestTrafficCode: () => YV
     });
-    var HF = pF(1380),
-      oF = pF(1324),
-      vF = pF(1712),
-      WF = pF(84),
-      tF = pF(38854),
-      KF = pF(10525),
-      zF = pF(1252),
-      CF = pF(38525),
-      qF = pF(43665),
-      gF = pF(43482);
+    var tV = PV(1403),
+      pV = PV(1351),
+      fV = PV(1786),
+      IV = PV(112),
+      SV = PV(39352),
+      gV = PV(10746),
+      jV = PV(1272),
+      ZV = PV(38995),
+      cV = PV(44150),
+      bV = PV(44e3);
 
-    function iF() {
-      if (WF.featureFlags.useTurnstile) throw new CF.TurnstilePageError
+    function kV() {
+      if (IV.featureFlags.useTurnstile) throw new ZV.TurnstilePageError
     }
 
-    function lF() {
-      return (0, zF.fetchAnonymousUserContext)(!0).catch((FF => (console.warn("the guest context didn't load", FF), null)))
+    function LV() {
+      return (0, jV.fetchAnonymousUserContext)(!0).catch((VV => (console.warn("the guest context didn't load", VV), null)))
     }
-    async function sF(FF, jF, pF, HF) {
+    async function TV(VV, XV, PV, tV) {
       try {
-        const oF = await pF;
-        if (null === oF) return void console.warn(`the texture pack step for ${FF} has no guest context: the pack in play stays`);
-        await jF.packForGame(FF, (0, qF.gamePackSource)(oF), HF)
-      } catch (oF) {
-        console.warn(`the texture pack step for ${FF} failed: the pack in play stays`, oF)
+        const pV = await PV;
+        if (null === pV) return void console.warn(`the texture pack step for ${VV} has no guest context: the pack in play stays`);
+        await XV.packForGame(VV, (0, cV.gamePackSource)(pV), tV)
+      } catch (pV) {
+        console.warn(`the texture pack step for ${VV} failed: the pack in play stays`, pV)
       }
     }
-    async function ZF(FF, jF, pF, HF) {
-      iF();
-      const oF = lF();
-      return await pF(((jF, pF) => sF(FF, jF, oF, pF))), hF(FF, jF, HF(), await oF)
+    async function wV(VV, XV, PV, tV) {
+      kV();
+      const pV = LV();
+      return await PV(((XV, PV) => TV(VV, XV, pV, PV))), UV(VV, XV, tV(), await pV)
     }
-    let yF = null,
-      JF = null;
-    async function RF() {
-      if ((null === yF || yF.hasExpired()) && (JF ??= (0, zF.fetchAnonymousUserContext)(!0).then((FF => {
-          yF = FF
+    let nV = null,
+      eV = null;
+    async function sV() {
+      if ((null === nV || nV.hasExpired()) && (eV ??= (0, jV.fetchAnonymousUserContext)(!0).then((VV => {
+          nV = VV
         })).finally((() => {
-          JF = null
-        })), await JF), null === yF) throw new Error("no guest context to post as");
-      return yF.getMetricsCookies()
+          eV = null
+        })), await eV), null === nV) throw new Error("no guest context to post as");
+      return nV.getMetricsCookies()
     }
-    async function DF() {
-      var FF;
-      await (null === (FF = yF) || void 0 === FF ? void 0 : FF.invalidateTrafficCode())
+    async function YV() {
+      var VV;
+      await (null === (VV = nV) || void 0 === VV ? void 0 : VV.invalidateTrafficCode())
     }
-    async function hF(FF, jF, pF) {
-      let WF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      iF();
-      const CF = null !== WF && void 0 !== WF ? WF : await (0, zF.fetchAnonymousUserContext)(!0);
-      if (yF = CF, CF.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const qF = await async function(FF, jF, pF) {
-        const oF = async oF => {
-          const WF = performance.now();
-          let zF;
+    async function UV(VV, XV, PV) {
+      let IV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      kV();
+      const ZV = null !== IV && void 0 !== IV ? IV : await (0, jV.fetchAnonymousUserContext)(!0);
+      if (nV = ZV, ZV.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const cV = await async function(VV, XV, PV) {
+        const pV = async pV => {
+          const IV = performance.now();
+          let jV;
           try {
-            const WF = await vF.e.matchmakePlayer(FF, jF, pF, (0, tF.c)(), oF);
-            zF = "gameServerHost" in WF ? HF.e.value(WF) : (0, KF.g)(WF.failReason)
-          } catch (qF) {
-            zF = (0, KF.i)(qF)
+            const IV = await fV.e.matchmakePlayer(VV, XV, PV, (0, SV.c)(), pV);
+            jV = "gameServerHost" in IV ? tV.b.value(IV) : (0, gV.f)(IV.failReason)
+          } catch (cV) {
+            jV = (0, gV.g)(cV)
           }
           return {
-            result: zF,
+            result: jV,
             at: performance.now(),
-            askedAt: WF
+            askedAt: IV
           }
-        }, WF = new KF.e((new AbortController).signal, (() => {})), zF = await (0, KF.m)(await oF(!1), oF, WF);
-        if (!zF.result.isError()) return zF.result.getValue();
-        const CF = zF.result.asError(),
+        }, IV = new gV.b((new AbortController).signal, (() => {})), jV = await (0, gV.l)(await pV(!1), pV, IV);
+        if (!jV.result.isError()) return jV.result.getValue();
+        const ZV = jV.result.asError(),
           {
-            error: qF
-          } = CF.debugResult;
-        if (qF instanceof Error) throw qF;
-        if (void 0 !== qF) throw new Error(CF.message);
-        throw new Error(`matchmaking refused: ${CF.message}`)
-      }(CF, jF, FF), lF = performance.now(), sF = oF.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(qF.gameServerHost);
-      if (sF.isError()) throw new Error(`no socket URL for ${qF.gameServerHost}: ${sF.asError().message}`);
-      const ZF = {
-        endpoint: sF.getValue(),
-        gameNameWithVariation: qF.gameNameWithVariation,
-        lobbyName: qF.lobbyName
+            error: cV
+          } = ZV.debugResult;
+        if (cV instanceof Error) throw cV;
+        if (void 0 !== cV) throw new Error(ZV.message);
+        throw new Error(`matchmaking refused: ${ZV.message}`)
+      }(ZV, XV, VV), LV = performance.now(), TV = pV.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(cV.gameServerHost);
+      if (TV.isError()) throw new Error(`no socket URL for ${cV.gameServerHost}: ${TV.asError().message}`);
+      const wV = {
+        endpoint: TV.getValue(),
+        gameNameWithVariation: cV.gameNameWithVariation,
+        lobbyName: cV.lobbyName
       };
       return {
         target: {
-          ...await (0, gF.g)(CF, ZF, pF, !1),
-          postCookies: RF
+          ...await (0, bV.f)(ZV, wV, PV, !1),
+          postCookies: sV
         },
-        matchedAt: lF,
-        freshMs: gF.e
+        matchedAt: LV,
+        freshMs: bV.e
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

@@ -1,432 +1,429 @@
 export const id = 149;
-export const ids = [149];
+export const ids = [149, 160];
 export const modules = {
-  7904: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => VF
+  36223: (VV, XV, PV) => {
+    PV.d(XV, {
+      startHarnessShaderPack: () => cV
     });
-    var HF = pF(51),
-      oF = pF(1742),
-      vF = pF(1233),
-      WF = pF.n(vF),
-      tF = pF(344),
-      KF = pF(7917),
-      zF = pF(1550),
-      CF = pF(1730),
-      qF = pF(5716),
-      gF = pF(1665),
-      iF = pF(4638),
-      lF = pF(5723),
-      sF = pF(1920),
-      ZF = pF(5710),
-      yF = pF(1247),
-      JF = pF(20),
-      RF = pF(1712),
-      DF = pF(1324),
-      hF = pF(84),
-      bF = pF(1314),
-      OF = pF(1545),
-      YF = pF(1348),
-      XF = pF(7911),
-      QF = pF(7919),
-      mF = pF(1429);
-
-    function IF(FF) {
-      let {
-        pack: jF,
-        view: pF,
-        favourite: HF,
-        notice: oF
-      } = FF;
+    var tV = PV(8046),
+      pV = PV(4408),
+      fV = PV(8121),
+      IV = PV(8105),
+      SV = PV(4400),
+      gV = PV(4394),
+      jV = PV(4436),
+      ZV = PV(8123);
+    async function cV(VV, XV) {
       const {
-        width: vF,
-        height: tF
-      } = KF.t.thumb, {
-        live: qF
-      } = jF;
-      return (0, mF.jsx)("div", {
-        className: "ShaderPackCard",
-        children: (0, mF.jsxs)("div", {
-          className: "ShaderPackCardTile",
-          children: [(0, mF.jsxs)(CF.LinkPreserveSearch, {
-            to: (0, XF.U)(jF.packId),
-            className: "ShaderPackCardLink",
-            children: [qF && (0, mF.jsx)("img", {
-              className: "ShaderPackCardImage",
-              src: (0, KF.v)(DF.clientSideServerUrls.s3Url, qF, pF, "thumb"),
-              width: vF,
-              height: tF,
-              loading: "lazy",
-              alt: "",
-              draggable: !1
-            }), qF && (0, mF.jsx)(QF.c, {
-              item: qF
-            }), !qF && (0, mF.jsx)("div", {
-              className: "ShaderPackCardImage ShaderPackCardImagePending",
-              children: (0, mF.jsx)(zF.e, {
-                name: "hourglass"
-              })
-            }), (0, mF.jsxs)("div", {
-              className: "ShaderPackCardText",
-              children: [oF && (0, mF.jsx)("div", {
-                className: WF()("ShaderPackCardNotice", {
-                  Warning: "warning" === oF.tone
-                }),
-                children: oF.text
-              }), (0, mF.jsx)("div", {
-                className: "ShaderPackCardName SmallTextBold",
-                children: jF.name
-              })]
-            })]
-          }), qF && (0, mF.jsxs)("div", {
-            className: "ShaderPackCardStats",
-            children: [(0, mF.jsxs)("div", {
-              className: "ShaderPackCardUses SmallTextBold",
-              children: [(0, mF.jsx)(zF.e, {
-                name: "download"
-              }), (0, YF.R)(qF.downloads)]
-            }), HF && (0, mF.jsx)(gF.r, {
-              onClick: HF.onToggle,
-              isLiked: !0 === HF.isFavourite,
-              isLoading: null === HF.isFavourite
-            })]
-          })]
-        })
-      })
-    }
-    var MF = pF(7925);
-
-    function TF(FF) {
-      let {
-        results: jF,
-        loading: pF,
-        failed: HF,
-        onRetry: oF,
-        view: vF,
-        previewView: tF
-      } = FF;
-      const {
-        t: KF
-      } = (0, bF.C)(), zF = (0, MF.p)(), CF = Date.now(), qF = null === jF ? 0 : "owned" === jF.kind ? jF.packs.length : jF.page.results.length;
-      return (0, mF.jsxs)("div", {
-        className: WF()("ShaderPackBrowseResults", {
-          Loading: pF && null !== jF
-        }),
-        children: [pF && null === jF && (0, mF.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: (0, mF.jsx)(OF.b, {})
-        }), HF && (0, mF.jsxs)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: [KF("shaderPackListing:loadFailed"), (0, mF.jsx)(gF.f, {
-            onClick: oF,
-            children: KF("general:tryAgain")
-          })]
-        }), "listing" === (null === jF || void 0 === jF ? void 0 : jF.kind) && qF > 0 && (0, mF.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: jF.page.results.map((FF => (0, mF.jsx)(IF, {
-            pack: {
-              packId: FF.packId,
-              name: FF.name,
-              live: FF
+        stored: PV,
+        info: cV
+      } = await async function(VV, XV) {
+        const PV = await async function(VV) {
+          const XV = await fetch(VV);
+          if (!XV.ok) throw new Error(`Couldn't fetch the shader pack at ${VV}: HTTP ${XV.status}`);
+          const PV = await XV.json();
+          if (!(0, tV.i)(PV)) throw new Error(`The shader pack at ${VV} isn't a shader pack listing source`);
+          return PV
+        }(VV);
+        if (!(0, SV.f)(PV.apiVersion)) throw new Error(`The pack is for shader pack API version ${PV.apiVersion}; this build runs version ${SV.c}`);
+        const gV = {
+            manifest: {
+              apiVersion: PV.apiVersion,
+              name: PV.name,
+              author: PV.author,
+              description: null,
+              keepCircleShadows: !0 === PV.keepCircleShadows
             },
-            view: tF,
-            favourite: {
-              isFavourite: zF.isFavourite(FF.packId),
-              onToggle: () => {
-                zF.toggle(FF.packId)
-              }
-            }
-          }, FF.packId)))
-        }), "owned" === (null === jF || void 0 === jF ? void 0 : jF.kind) && qF > 0 && (0, mF.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: jF.packs.map((FF => {
-            var jF;
-            return (0, mF.jsx)(IF, {
-              pack: FF,
-              view: tF,
-              notice: FF.owner ? (0, XF.S)(FF.owner, !(null === (jF = FF.live) || void 0 === jF || !jF.renderId), CF, KF)[0] : void 0
-            }, FF.packId)
-          }))
-        }), null !== jF && 0 === qF && (0, mF.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: KF(LF(vF))
-        })]
-      })
-    }
-
-    function LF(FF) {
-      return "mine" === FF.section ? "shaderPackListing:noOwnPacks" : (0, XF.q)(FF) ? "general:noResults" : "favourites" === FF.section ? "shaderPackListing:noFavourites" : "general:noResults"
-    }
-    var xF = pF(7931);
-    const fF = 24,
-      aF = {
-        favourites: "general:favourites",
-        mine: "shaderPackListing:mine"
-      };
-
-    function VF() {
-      var FF, jF, pF, vF;
-      const {
-        t: OF
-      } = (0, bF.C)(), YF = (0, CF.useNavigatePreserveSearch)(), QF = (0, oF.q)(), {
-        userContext: IF,
-        isUserContextUpdating: LF
-      } = (0, yF.c)(), [VF, EF] = (0, MF.l)(), [dF, nF] = (0, MF.i)(), BF = (0, HF.useRef)(!1), [AF, UF] = (0, qF.l)(), eF = (0, XF.A)(AF), [GF, SF] = (0, HF.useState)(null !== (FF = eF.searchQuery) && void 0 !== FF ? FF : ""), wF = (0, HF.useRef)(null), {
-        searchQuery: cF
-      } = eF;
-      (0, HF.useEffect)((() => {
-        SF(null !== cF && void 0 !== cF ? cF : ""), wF.current && (wF.current.value = null !== cF && void 0 !== cF ? cF : "")
-      }), [cF]);
-      const [uF, rF] = (0, HF.useState)(null), [kF, PF] = (0, HF.useState)(!1), [NF, Fj] = (0, HF.useState)(!1), [jj, pj] = (0, HF.useState)(0), Hj = (0, HF.useRef)(0), oj = JSON.stringify(eF), vj = (0, XF.k)();
-
-      function Wj() {
-        null !== vj ? (YF(vj), JF.e.set({
-          openEverythingMenuName: tF.q.SETTINGS,
-          openSettingsCategory: "Yl"
-        })) : YF("/")
-      }
-
-      function tj(FF) {
-        UF((jF => {
-          (0, XF.kb)(jF, {
-            ...eF,
-            pageNumber: 1,
-            ...FF
-          })
-        }))
-      }
-
-      function Kj() {
-        const FF = GF.trim() || null;
-        tj({
-          searchQuery: FF,
-          ...null !== FF && !BF.current && (0, XF.n)(eF) && {
-            withFeatures: [],
-            withoutFeatures: []
-          }
-        })
-      }(0, ZF.b)(Wj), (0, MF.e)(), (0, HF.useEffect)((() => {
-        if (LF) return;
-        const FF = ++Hj.current,
-          jF = JSON.parse(oj);
-        PF(!0), Fj(!1), async function(FF) {
-          if ("mine" === FF.section) return {
-            kind: "owned",
-            packs: await RF.e.getOwnedShaderPacks(IF)
-          };
-          const jF = "favourites" === FF.section,
-            pF = jF && (0, XF.n)(FF),
-            HF = await RF.e.getShaderPacks(IF, {
-              sort: jF ? XF.h : FF.sort,
-              features: pF ? [] : FF.withFeatures,
-              withoutFeatures: pF ? [] : FF.withoutFeatures,
-              searchQuery: FF.searchQuery,
-              pageNumber: FF.pageNumber,
-              pageSize: fF,
-              onlyFavourites: jF,
-              banned: (0, XF.p)(IF) ? (0, XF.d)(FF.banned) : void 0
-            });
-          return {
-            kind: "listing",
-            page: HF
-          }
-        }(jF).then((jF => {
-          Hj.current === FF && rF(jF)
-        })).catch((jF => {
-          Hj.current === FF && (console.error("Failed to get shader packs", jF), rF(null), Fj(!0))
-        })).finally((() => {
-          Hj.current === FF && PF(!1)
-        }))
-      }), [oj, IF, LF, jj]);
-      const [zj, Cj] = (0, HF.useState)(null), qj = null !== (pF = null === (vF = ("listing" === (null === uF || void 0 === uF ? void 0 : uF.kind) ? uF.page.results : (null !== (jF = null === uF || void 0 === uF ? void 0 : uF.packs) && void 0 !== jF ? jF : []).flatMap((FF => FF.live ? [FF.live] : [])))[0]) || void 0 === vF ? void 0 : vF.baselineVersion) && void 0 !== pF ? pF : null;
-      (0, HF.useEffect)((() => {
-        null !== qj && Cj(qj)
-      }), [qj]);
-      const gj = "mine" === eF.section,
-        ij = (0, XF.p)(IF),
-        lj = FF => {
-          "explore" !== eF.section && (FF.stopPropagation(), FF.preventDefault(), tj({
-            section: "explore"
-          }))
+            files: PV.files,
+            validation: null
+          },
+          cV = {
+            url: VV,
+            name: PV.name,
+            features: [],
+            errors: [],
+            runsInMode: !1
+          },
+          bV = (0, pV.t)(PV.files);
+        if ("string" === typeof bV) return cV.errors = [{
+          file: null,
+          line: 0,
+          message: bV
+        }], {
+          stored: gV,
+          info: cV
         };
-      return (0, mF.jsxs)("div", {
-        className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, mF.jsx)(gF.c, {
-          onClick: Wj,
-          children: OF(null === vj ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, mF.jsxs)("div", {
-          className: "ShaderPackBrowseHeader",
-          children: [(0, mF.jsxs)("div", {
-            className: "ShaderPackBrowseHeaderRow",
-            children: [(0, mF.jsx)("h1", {
-              className: "VisuallyHidden",
-              children: OF("shaderPackListing:title")
-            }), (0, mF.jsxs)("div", {
-              className: "ShaderPackBrowseTabs",
-              children: [(0, mF.jsx)("div", {
-                className: WF()("ShaderPackBrowseSort", {
-                  Active: "explore" === eF.section
-                }),
-                onMouseDownCapture: lj,
-                onTouchEndCapture: lj,
-                children: (0, mF.jsx)(iF.e, {
-                  options: KF.x.map((FF => ({
-                    value: FF,
-                    label: OF(XF.$[FF])
-                  }))),
-                  value: eF.sort,
-                  onChange: FF => {
-                    tj({
-                      section: "explore",
-                      sort: FF.value
-                    })
-                  }
-                })
-              }), Object.keys(aF).map((FF => (0, mF.jsx)(gF.O, {
-                active: eF.section === FF,
-                onClick: () => {
-                  tj({
-                    section: FF
-                  })
-                },
-                children: OF(aF[FF])
-              }, FF)))]
-            }), !gj && (0, mF.jsx)("div", {
-              className: "ShaderPackBrowseDivider"
-            }), !gj && (0, mF.jsxs)("div", {
-              className: "ShaderPackBrowseSearch",
-              children: [(0, mF.jsx)("div", {
-                className: "ShaderPackBrowseSearchIcon",
-                children: (0, mF.jsx)(zF.e, {
-                  name: "magnifying-glass"
-                })
-              }), (0, mF.jsx)(sF.e, {
-                className: "ShaderPackBrowseSearchInput",
-                placeholderText: OF("shaderPackListing:searchPlaceholder"),
-                maxLength: KF.L,
-                defaultValue: GF,
-                domRef: wF,
-                onValueChange: SF,
-                onEnter: Kj
-              }), (0, mF.jsx)(gF.f, {
-                onClick: Kj,
-                children: OF("general:search")
-              })]
-            }), !gj && (0, mF.jsxs)(gF.O, {
-              className: WF()("ShaderPackBrowseFilterToggle", {
-                Open: dF
-              }),
-              pressed: dF,
-              onClick: () => {
-                nF(!dF)
-              },
-              children: [OF("shaderPackListing:filter"), " ", (0, mF.jsx)(zF.e, {
-                name: dF ? "angle-up" : "angle-down"
-              })]
-            }), (0, mF.jsx)("div", {
-              className: "ShaderPackBrowseSpace"
-            }), hF.featureFlags.settings.canUseShaderPacks && (0, mF.jsxs)(gF.l, {
-              onClick: () => {
-                YF(XF.X)
-              },
-              children: [(0, mF.jsx)(zF.e, {
-                name: "upload"
-              }), " ", OF("shaderPackListing:publish")]
-            })]
-          }), !gj && dF && (0, mF.jsxs)("div", {
-            className: "ShaderPackBrowseFeatures",
-            children: [XF.w.map((FF => {
-              const jF = (0, XF.i)(eF, FF),
-                pF = OF(XF.J[FF]);
-              return (0, mF.jsx)(gF.O, {
-                className: WF()("ShaderPackBrowseFeature", {
-                  Without: "without" === jF
-                }),
-                active: "with" === jF,
-                pressed: null !== jF,
-                onClick: () => {
-                  BF.current = !0, tj((0, XF.hb)(eF, FF))
-                },
-                children: (0, mF.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, mF.jsxs)("span", {
-                    className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, mF.jsx)(zF.e, {
-                      name: "check"
-                    }), " ", pF]
-                  }), (0, mF.jsxs)("span", {
-                    children: [null !== jF && (0, mF.jsx)(zF.e, {
-                      name: "with" === jF ? "check" : "xmark"
-                    }), " ", pF]
-                  })]
-                })
-              }, FF)
-            })), ij && (0, mF.jsx)(gF.O, {
-              className: WF()("ShaderPackBrowseFeature", {
-                Without: "without" === eF.banned
-              }),
-              active: "with" === eF.banned,
-              pressed: null !== eF.banned,
-              onClick: () => {
-                const FF = "without" === eF.banned && !BF.current && (0, XF.n)(eF);
-                tj({
-                  banned: (0, XF.z)(eF.banned),
-                  ...FF && {
-                    withFeatures: [],
-                    withoutFeatures: []
-                  }
-                })
-              },
-              children: (0, mF.jsxs)("span", {
-                className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, mF.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, mF.jsx)(zF.e, {
-                    name: "check"
-                  }), " BANNED"]
-                }), (0, mF.jsxs)("span", {
-                  children: [null !== eF.banned && (0, mF.jsx)(zF.e, {
-                    name: "with" === eF.banned ? "check" : "xmark"
-                  }), " BANNED"]
-                })]
-              })
-            })]
-          })]
-        }), (!gj || null !== zj) && (0, mF.jsx)("div", {
-          className: "ShaderPackBrowseScenes",
-          children: (0, mF.jsx)(xF.b, {
-            selected: VF,
-            onSelect: EF,
-            imageUrl: FF => null === zj ? null : (0, KF.q)(DF.clientSideServerUrls.s3Url, zj, FF, "thumb")
-          })
-        }), (0, mF.jsx)(TF, {
-          results: uF,
-          loading: kF,
-          failed: NF,
-          onRetry: () => {
-            pj((FF => FF + 1))
+        const kV = await (0, IV.loadPageShaderPackCompiler)();
+        if (!kV) throw new Error("The shader pack compiler couldn't load");
+        const LV = await (0, ZV.h)(kV, bV);
+        if (!LV) throw new Error("No WebGPU device could validate the shader pack");
+        if (cV.errors = [...LV.errors], LV.ok) {
+          const VV = kV.gJ(bV, (0, jV.shaderPackTextures)());
+          cV.features = (0, pV.s)(VV), cV.runsInMode = (0, fV.m)(VV.variants, XV)
+        }
+        return {
+          stored: {
+            ...gV,
+            validation: LV
           },
-          view: eF,
-          previewView: VF
-        }), "listing" === (null === uF || void 0 === uF ? void 0 : uF.kind) && (0, mF.jsx)(lF.c, {
-          className: "ShaderPackBrowsePagination",
-          page: uF.page.pageNumber,
-          totalPages: uF.page.totalPages,
-          onSetPage: FF => {
-            UF((jF => {
-              (0, qF.k)(jF, FF)
-            }))
-          },
-          getPageHref: function(FF) {
-            const jF = new URLSearchParams(AF);
-            (0, qF.k)(jF, FF);
-            const pF = jF.toString();
-            return pF ? `${QF.pathname}?${pF}` : QF.pathname
+          info: cV
+        }
+      }(VV, XV), [bV] = cV.errors;
+      if (bV) {
+        const VV = null === bV.file ? "" : `${bV.file}:${bV.line}: `,
+          XV = cV.errors.length > 1 ? ` (${cV.errors.length-1} more)` : "";
+        return {
+          info: cV,
+          problem: `The shader pack doesn't compile: ${VV}${bV.message}${XV}`
+        }
+      }
+      return cV.runsInMode ? ((0, gV.setHarnessUrlShaderPack)(PV, XV), {
+        info: cV,
+        problem: null
+      }) : {
+        info: cV,
+        problem: `The shader pack runs nothing in ${XV} mode`
+      }
+    }
+  },
+  8130: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      forgetOwnShaderPack: () => YV,
+      forgetShaderPackActiveHint: () => uV,
+      isOtherApiVersion: () => dV,
+      isShaderPackActive: () => FV,
+      isShaderPackChangePending: () => WV,
+      loadOwnShaderPack: () => sV,
+      markShaderPackChangePending: () => rV,
+      pageShaderPackValidationVersion: () => aV,
+      reconcileStoredShaderPackHint: () => zV,
+      removeShaderPack: () => OV,
+      replaceShaderPack: () => CV,
+      restoreOwnShaderPack: () => eV,
+      saveShaderPack: () => wV,
+      saveShaderPackIfNone: () => UV,
+      shaderPackNeedsCheck: () => iV,
+      storedPackOutcome: () => KV,
+      storedShaderPackFiles: () => kV,
+      switchShaderPack: () => nV,
+      toStoredShaderPack: () => bV
+    });
+    var tV = PV(4408),
+      pV = PV(4400),
+      fV = PV(42),
+      IV = PV(820),
+      SV = PV(4422),
+      gV = PV(4436);
+    const jV = "shaderPackChangePending",
+      ZV = "shaderPackOwn";
+    let cV = null;
+
+    function bV(VV, XV, PV) {
+      return {
+        manifest: VV.manifest,
+        files: (0, tV.x)(VV.files),
+        validation: XV,
+        ...PV && {
+          listing: PV
+        }
+      }
+    }
+
+    function kV(VV) {
+      return Object.keys(VV.files).map((XV => ({
+        path: XV,
+        source: VV.files[XV]
+      })))
+    }
+    let LV = Promise.resolve();
+
+    function TV(VV) {
+      const XV = LV.then(VV);
+      return LV = XV.catch((() => {})), XV
+    }
+
+    function wV(VV, XV) {
+      return TV((async () => {
+        const PV = await lV(VV, XV);
+        return PV && void 0 === VV.preset && await fV.i.removeItem(ZV), PV
+      }))
+    }
+
+    function nV(VV, XV) {
+      return TV((async () => {
+        const PV = await (0, SV.f)(!0);
+        return !(null !== PV && void 0 === PV.preset && !await fV.i.setItem(ZV, PV)) && (null === VV ? (await EV(), !0) : lV(VV, XV))
+      }))
+    }
+
+    function eV(VV) {
+      return TV((async () => {
+        var XV;
+        const PV = null !== (XV = await fV.i.getItem(ZV)) && void 0 !== XV ? XV : null;
+        return null !== PV && await lV(PV, VV) ? (await fV.i.removeItem(ZV), PV) : null
+      }))
+    }
+    async function sV() {
+      var VV;
+      return null !== (VV = await fV.i.getItem(ZV)) && void 0 !== VV ? VV : null
+    }
+
+    function YV() {
+      return TV((async () => {
+        await fV.i.removeItem(ZV)
+      }))
+    }
+
+    function UV(VV, XV) {
+      return TV((async () => null === await (0, SV.f)(!0) && lV(VV, XV)))
+    }
+
+    function CV(VV, XV, PV) {
+      return TV((async () => JSON.stringify(await (0, SV.f)()) === JSON.stringify(VV) && (null === XV ? (await EV(), !0) : lV(XV, PV))))
+    }
+    async function lV(VV, XV) {
+      const PV = await fV.i.setItem(SV.d, VV);
+      return PV && vV(VV, XV), PV
+    }
+    async function EV() {
+      await fV.i.removeItem(SV.d), fV.l.removeItem(IV.d)
+    }
+
+    function OV() {
+      return TV(EV)
+    }
+
+    function FV(VV, XV) {
+      return "active" === KV(VV, XV).kind
+    }
+
+    function KV(VV, XV) {
+      var PV;
+      if (null === VV) return {
+        kind: "none",
+        reason: "nothingStored"
+      };
+      if (dV(VV)) return {
+        kind: "none",
+        reason: "otherApiVersion"
+      };
+      if (!1 === (null === (PV = VV.validation) || void 0 === PV ? void 0 : PV.ok) && !VV.validation.fromRecheck) return {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      };
+      if (null === XV) return {
+        kind: "none",
+        reason: "noCompiler"
+      };
+      const tV = iV(VV, XV);
+      return !tV && VV.validation.ok ? {
+        kind: "active"
+      } : void 0 !== VV.preset ? {
+        kind: "none",
+        reason: "presetOff"
+      } : {
+        kind: "blocked",
+        messageKey: tV ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+      }
+    }
+
+    function rV() {
+      fV.p.setItem(jV, performance.timeOrigin)
+    }
+
+    function WV() {
+      return fV.p.getItem(jV) === performance.timeOrigin
+    }
+
+    function dV(VV) {
+      return !(0, pV.f)(VV.manifest.apiVersion)
+    }
+
+    function aV(VV) {
+      return cV ??= VV.ZJ((0, gV.shaderPackTextures)()), cV
+    }
+
+    function iV(VV, XV) {
+      var PV;
+      return (null === (PV = VV.validation) || void 0 === PV ? void 0 : PV.headerVersion) !== aV(XV)
+    }
+
+    function zV(VV) {
+      return TV((async () => {
+        vV(await (0, SV.f)(!0), VV)
+      }))
+    }
+
+    function uV() {
+      return TV((async () => {
+        fV.l.removeItem(IV.d)
+      }))
+    }
+
+    function vV(VV, XV) {
+      FV(VV, XV) ? fV.l.setItem(IV.d, !0) : fV.l.removeItem(IV.d)
+    }
+  },
+  8123: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => gV,
+      h: () => SV
+    });
+    var tV = PV(8130),
+      pV = PV(4436),
+      fV = PV(127);
+    const IV = 100;
+    async function SV(VV, XV) {
+      var PV;
+      let tV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (PV = navigator.gpu) && void 0 !== PV ? PV : null;
+      const IV = VV.gJ(XV, (0, pV.shaderPackTextures)());
+      if (IV.errors.length > 0) return jV(VV, IV.errors, IV.offInStrict);
+      const SV = await async function(VV) {
+        if (!VV) return null;
+        try {
+          const XV = await (0, fV.D)(VV);
+          return XV ? await XV.requestDevice() : null
+        } catch (XV) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", XV), null
+        }
+      }(tV);
+      if (!SV) return null;
+      let gV = !1;
+      SV.lost.then((() => {
+        gV = !0
+      }));
+      try {
+        const XV = await Promise.all(IV.validationModules.map((XV => async function(VV, XV, PV) {
+          XV.pushErrorScope("validation");
+          const tV = XV.createShaderModule({
+              code: PV.code
+            }),
+            pV = XV.popErrorScope(),
+            {
+              messages: fV
+            } = await tV.getCompilationInfo(),
+            IV = fV.filter((VV => "error" === VV.type)).map((XV => VV.mapValidationMessage(PV, XV))),
+            SV = await pV;
+          SV && 0 === IV.length && IV.push({
+            file: null,
+            line: 0,
+            message: SV.message,
+            variants: [PV.key]
+          });
+          return IV
+        }(VV, SV, XV))));
+        return gV ? null : jV(VV, VV.LJ(XV.flat()), IV.offInStrict)
+      } catch (ZV) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", ZV), null
+      } finally {
+        SV.destroy()
+      }
+    }
+    async function gV(VV, XV) {
+      var PV;
+      if (!(0, tV.shaderPackNeedsCheck)(VV, XV) || (0, tV.isOtherApiVersion)(VV)) return VV;
+      const pV = await SV(XV, (0, tV.storedShaderPackFiles)(VV));
+      if (!pV) return VV;
+      const fV = !1 === (null === (PV = VV.validation) || void 0 === PV ? void 0 : PV.ok) && !VV.validation.fromRecheck,
+        IV = {
+          ...VV,
+          validation: fV ? pV : {
+            ...pV,
+            fromRecheck: !0
           }
-        })]
-      })
+        };
+      return await (0, tV.replaceShaderPack)(VV, IV, XV) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), IV
+    }
+
+    function jV(VV, XV, PV) {
+      return {
+        headerVersion: (0, tV.pageShaderPackValidationVersion)(VV),
+        ok: 0 === XV.length,
+        errors: XV.slice(0, IV),
+        moreErrors: Math.max(0, XV.length - IV),
+        offInStrict: PV
+      }
+    }
+  },
+  8046: (VV, XV, PV) => {
+    PV.d(XV, {
+      B: () => fV,
+      C: () => SV,
+      E: () => IV,
+      F: () => tV,
+      J: () => bV,
+      N: () => ZV,
+      R: () => YV,
+      U: () => cV,
+      Y: () => jV,
+      b: () => LV,
+      f: () => wV,
+      h: () => TV,
+      i: () => kV,
+      m: () => sV,
+      o: () => CV,
+      q: () => gV,
+      u: () => pV,
+      x: () => UV
+    });
+    const tV = ["forest", "desert", "water", "night", "cave"];
+    const pV = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      fV = ["popular", "updated", "newest"],
+      IV = 3,
+      SV = 32,
+      gV = 300;
+
+    function jV(VV, XV) {
+      return VV.slice(0, XV).replace(/[\uD800-\uDBFF]$/, "")
+    }
+    const ZV = 64,
+      cV = 512,
+      bV = 18e5;
+
+    function kV(VV) {
+      const XV = VV,
+        PV = null === XV || void 0 === XV ? void 0 : XV.files;
+      return "number" === typeof(null === XV || void 0 === XV ? void 0 : XV.apiVersion) && "string" === typeof XV.name && (null === XV.author || "string" === typeof XV.author) && (void 0 === XV.keepCircleShadows || "boolean" === typeof XV.keepCircleShadows) && "object" === typeof PV && null !== PV && Object.values(PV).every((VV => "string" === typeof VV))
+    }
+    const LV = "Bloxdhub",
+      TV = "https://bloxdhub.com/shaders";
+
+    function wV(VV) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(VV)}`
+    }
+    const nV = "Screenshot generation failed.",
+      eV = "Its screenshots couldn't be generated:";
+
+    function sV(VV) {
+      var XV;
+      return VV === nV || null !== (XV = null === VV || void 0 === VV ? void 0 : VV.startsWith(eV)) && void 0 !== XV && XV
+    }
+
+    function YV(VV, XV) {
+      return `shaderPacks/${VV}/${XV}.json`
+    }
+
+    function UV(VV, XV, PV, tV) {
+      return null === XV.renderId ? CV(VV, XV.baselineVersion, PV, tV) : `${VV}/${function(VV,XV,PV,tV){return`shaderPacks/${VV}/${XV}/${PV}-${tV}.webp`}(XV.packId,XV.renderId,PV,tV)}`
+    }
+
+    function CV(VV, XV, PV, tV) {
+      return `${VV}/${function(VV,XV,PV){return`shaderPacks/baseline/${VV}/${XV}-${PV}.webp`}(XV,PV,tV)}`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

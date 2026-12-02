@@ -1,70 +1,109 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  8066: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      GameDistributionSdkAdaptor: () => vF
+  8227: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      AdinPlaySdkAdaptor: () => ZV
     });
-    var HF = pF(1516),
-      oF = pF(1291);
-    class vF extends HF.c {
-      constructor(FF) {
-        super(), this.setOnEndCb = FF, this.name = "gamedistribution"
+    var tV = PV(1553),
+      pV = PV(1319),
+      fV = PV(254),
+      IV = PV(4548),
+      SV = PV(4553);
+
+    function gV(VV) {
+      let XV = 0;
+      VV("addEventListener", 2, ((VV, PV) => {
+        if (!PV) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === VV.gdprApplies && (0, IV.noteNoGdprChoiceComing)();
+        const tV = function(VV) {
+          const XV = "useractioncomplete" === VV.eventStatus || "tcloaded" === VV.eventStatus && !!VV.tcString;
+          return VV.gdprApplies && XV ? SV.c.every((XV => !0 === VV.purpose.consents[XV])) : null
+        }(VV);
+        if (null === tV) return;
+        const pV = ++XV;
+        if (!tV) return void(0, IV.updateAnalyticsConsent)(!1);
+        const fV = window.__tcfapi;
+        fV ? fV("getNonIABVendorConsents", 2, ((VV, PV) => {
+          var tV;
+          pV === XV && (0, IV.updateAnalyticsConsent)(PV && !0 === (null === (tV = VV.nonIabVendorConsents) || void 0 === tV ? void 0 : tV[5]))
+        })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
+      }))
+    }
+    const jV = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class ZV extends tV.e {
+      constructor() {
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = jV
       }
       static async setup() {
-        let FF;
-        let jF;
-        return window.GD_OPTIONS = {
-          gameId: "b35b336d21654aa5a378480d13ed7225",
-          onEvent: pF => {
-            const HF = () => {
-              jF && (window.adCompleteSoResume(), jF = !1), FF && (FF(), FF = null)
-            };
-            switch (pF.name) {
-              case "SDK_GAME_START":
-                console.log("Gamedis SDK_GAME_START"), jF = !1, FF ? (FF(), FF = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
-                break;
-              case "SDK_GAME_PAUSE":
-                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
-                  preventMovement: !0
-                }), jF = !0;
-                break;
-              case "SDK_ERROR":
-                console.error("Gamedis SDK_ERROR fired"), HF();
-                break;
-              case "SDK_GDPR_TRACKING":
-              case "SDK_GDPR_TARGETING":
-              default:
-                break;
-              case "AD_ERROR":
-                console.error("Gamedis AD_ERROR fired"), HF();
-                break;
-              case "AD_IS_ALREADY_RUNNING":
-                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), HF();
-                break;
-              case "DISPLAYAD_ERROR":
-                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(pF)
-            }
-          }
-        }, await (0, oF.e)("https://html5.api.gamedistribution.com/main.min.js", {
-          id: "gamedistribution-jssdk"
-        }), new vF((jF => {
-          FF = jF
-        }))
+        return (0, fV.canonicaliseZonesWhenIdle)(jV), (0, IV.setUpGtag)({
+            tcfCmp: !0
+          }), await (0, pV.e)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          function() {
+            if (window.__tcfapi) return void gV(window.__tcfapi);
+            let VV = 0;
+            const XV = window.setInterval((() => {
+              VV++;
+              const PV = window.__tcfapi;
+              PV ? (window.clearInterval(XV), gV(PV)) : VV >= 150 && window.clearInterval(XV)
+            }), 200)
+          }(), new ZV
       }
-      playVideoAd(FF, jF) {
-        this.setOnEndCb(FF), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
+      playRewarded(VV, XV) {
+        if ("undefined" !== typeof window.aiptag.adplayer) {
+          console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
+          const PV = "video_reward";
+          window.aiptag.cmd.player.push((function() {
+            window.aiptag.adplayer.startPreRoll({
+              alias: PV
+            })
+          })), window.adStartSoPause(VV, {
+            onFailCb: XV
+          })
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), XV()
+      }
+      playVideoAd(VV, XV) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (XV ? ` (alias: ${XV})` : "")), window.aiptag.cmd.player.push((function() {
+          window.aiptag.adplayer.startPreRoll({
+            alias: XV
+          })
+        })), window.adStartSoPause(VV)) : (VV(), console.error("AIP ad lib not loaded, no ad playing"))
       }
       willRequestBanner() {
-        return void 0 !== window.gdsdk.AdType.Display
+        return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(FF) {
-        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(FF.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, FF.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
-          containerId: FF.divId
-        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((FF => console.info(FF)))) : console.error("window.gdsdk.AdType.Display is undefined")
+      renderBanner(VV) {
+        if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
+        const {
+          divId: XV,
+          alias: PV
+        } = VV;
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.display({
+            adUnitName: XV,
+            alias: PV
+          })
+        })), console.log("AD: Requested aip banner", document.getElementById(VV.divId), PV ? `(alias: ${PV})` : "")
+      }
+      clearBanner(VV) {
+        "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.destroy(VV.divId)
+        })), console.log(`AD: Clearing aip banner ad ${VV.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+      }
+      setBannerAutoRefreshEnabled(VV, XV) {
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.setAutoRefresh(VV.divId, XV)
+        }))
+      }
+      newPageSession() {
+        console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
+          window.__VM.push((function(VV, XV) {
+            XV.Instances.pageManager.newPageSession(!1)
+          }))
+        }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

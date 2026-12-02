@@ -1,58 +1,58 @@
 export const id = 113;
 export const ids = [113];
 export const modules = {
-  38699: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => CF,
-      d: () => tF,
-      f: () => zF,
-      i: () => KF,
-      k: () => RF
+  39183: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => ZV,
+      f: () => SV,
+      g: () => jV,
+      k: () => gV,
+      n: () => sV
     });
-    var HF = pF(657),
-      oF = pF(2021),
-      vF = pF(6070);
-    class WF {
-      constructor(FF, jF) {
-        this.width = FF, this.Nq = jF, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(FF * jF)
+    var tV = PV(676),
+      pV = PV(2082),
+      fV = PV(6234);
+    class IV {
+      constructor(VV, XV) {
+        this.width = VV, this.yc = XV, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(VV * XV)
       }
-      push(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const pF = this.data,
-          HF = this.next * this.width;
-        for (let oF = 0; oF < this.width; oF++) pF[HF + oF] = FF[jF + oF];
-        this.next = (this.next + 1) % this.Nq, this.size = Math.min(this.size + 1, this.Nq)
+      push(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const PV = this.data,
+          tV = this.next * this.width;
+        for (let pV = 0; pV < this.width; pV++) PV[tV + pV] = VV[XV + pV];
+        this.next = (this.next + 1) % this.yc, this.size = Math.min(this.size + 1, this.yc)
       }
       rows() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const pF = [],
-          HF = (this.next - this.size + this.Nq) % this.Nq;
-        for (let oF = 0; oF < this.size; oF++) {
-          const vF = (HF + oF) % this.Nq * this.width;
-          this.data[vF + FF] >= jF && pF.push(Array.from(this.data.subarray(vF, vF + this.width)))
+        let VV = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const PV = [],
+          tV = (this.next - this.size + this.yc) % this.yc;
+        for (let pV = 0; pV < this.size; pV++) {
+          const fV = (tV + pV) % this.yc * this.width;
+          this.data[fV + VV] >= XV && PV.push(Array.from(this.data.subarray(fV, fV + this.width)))
         }
-        return pF
+        return PV
       }
       lines() {
-        return this.rows().map((FF => FF.join(",")))
+        return this.rows().map((VV => VV.join(",")))
       }
     }
-    const tF = 10,
-      KF = {
+    const SV = 16,
+      gV = {
         idle: 0,
-        Wq: 1,
-        lE: 2,
-        sE: 3,
-        VZ: 4
+        Pc: 1,
+        dJ: 2,
+        aJ: 3,
+        Yw: 4
       },
-      zF = {
+      jV = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      CF = {
+      ZV = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -66,91 +66,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      qF = 12e3,
-      gF = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      iF = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      lF = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      sF = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      ZF = ["nowMs", "change", "count"];
+      cV = 12e3,
+      bV = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      kV = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      LV = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      TV = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      wV = ["nowMs", "change", "count"];
 
-    function yF(FF) {
-      return "js" === FF ? CF.jsClient : CF.wasmClient
+    function nV(VV) {
+      return "js" === VV ? ZV.jsClient : ZV.wasmClient
     }
-    class JF {
+    class eV {
       constructor() {
-        this.steps = new WF(tF, qF), this.events = new WF(iF.length, qF), this.frames = new WF(lF.length, qF), this.cameraSets = new WF(vF.e, 256), this.changes = new WF(ZF.length, 256)
+        this.steps = new IV(SV, cV), this.events = new IV(kV.length, cV), this.frames = new IV(LV.length, cV), this.cameraSets = new IV(fV.i, 256), this.changes = new IV(wV.length, 256)
       }
     }
-    const RF = new class {
+    const sV = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(iF.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(kV.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(FF, jF) {
-        this.startedClient = FF, this.startedAtMs = performance.now(), null !== this.rings ? this.change(yF(FF)) : jF && this.allocate()
+      start(VV, XV) {
+        this.startedClient = VV, this.startedAtMs = performance.now(), null !== this.rings ? this.change(nV(VV)) : XV && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(CF.lockGained)
+        this.allocate(), this.change(ZV.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new JF, null !== this.startedClient && this.changeAt(this.startedAtMs, yF(this.startedClient), 1))
+        null === this.rings && (this.rings = new eV, null !== this.startedClient && this.changeAt(this.startedAtMs, nV(this.startedClient), 1))
       }
-      step(FF, jF) {
-        var pF;
-        FF[jF + 6] !== KF.VZ && (null === (pF = this.rings) || void 0 === pF || pF.steps.push(FF, jF))
+      step(VV, XV) {
+        var PV;
+        VV[XV + 6] !== gV.Yw && (null === (PV = this.rings) || void 0 === PV || PV.steps.push(VV, XV))
       }
-      cameraSet(FF, jF) {
-        var pF;
-        null === (pF = this.rings) || void 0 === pF || pF.cameraSets.push(FF, jF)
+      cameraSet(VV, XV) {
+        var PV;
+        null === (PV = this.rings) || void 0 === PV || PV.cameraSets.push(VV, XV)
       }
-      mouseMove(FF, jF) {
-        const pF = this.rings;
-        if (null === pF) return;
-        const HF = this.sample;
-        HF[0] = FF.timeStamp, HF[1] = performance.now(), HF[2] = FF.movementX, HF[3] = FF.movementY, HF[4] = jF ? 1 : 0, pF.events.push(HF)
+      mouseMove(VV, XV) {
+        const PV = this.rings;
+        if (null === PV) return;
+        const tV = this.sample;
+        tV[0] = VV.timeStamp, tV[1] = performance.now(), tV[2] = VV.movementX, tV[3] = VV.movementY, tV[4] = XV ? 1 : 0, PV.events.push(tV)
       }
-      frame(FF, jF, pF, HF) {
-        const oF = this.rings;
-        if (null === oF || HF === zF.none) return;
-        const vF = this.sample;
-        vF[0] = performance.now(), vF[1] = FF, vF[2] = jF, vF[3] = pF, vF[4] = HF, oF.frames.push(vF)
+      frame(VV, XV, PV, tV) {
+        const pV = this.rings;
+        if (null === pV || tV === jV.none) return;
+        const fV = this.sample;
+        fV[0] = performance.now(), fV[1] = VV, fV[2] = XV, fV[3] = PV, fV[4] = tV, pV.frames.push(fV)
       }
-      change(FF) {
-        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), FF, jF)
+      change(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), VV, XV)
       }
-      changeAt(FF, jF, pF) {
-        const HF = this.rings;
-        if (null === HF) return;
-        const oF = this.sample;
-        oF[0] = FF, oF[1] = jF, oF[2] = pF, HF.changes.push(oF)
+      changeAt(VV, XV, PV) {
+        const tV = this.rings;
+        if (null === tV) return;
+        const pV = this.sample;
+        pV[0] = VV, pV[1] = XV, pV[2] = PV, tV.changes.push(pV)
       }
       dumpText() {
-        var FF, jF;
-        const pF = this.rings;
-        return [`look records (${this.startedClient}): ${gF.join(",")}`, ...null !== (FF = null === pF || void 0 === pF ? void 0 : pF.steps.lines()) && void 0 !== FF ? FF : [], `mousemove events: ${iF.join(",")}`, ...null !== (jF = null === pF || void 0 === pF ? void 0 : pF.events.lines()) && void 0 !== jF ? jF : []].join("\n")
+        var VV, XV;
+        const PV = this.rings;
+        return [`look records (${this.startedClient}): ${bV.join(",")}`, ...null !== (VV = null === PV || void 0 === PV ? void 0 : PV.steps.lines()) && void 0 !== VV ? VV : [], `mousemove events: ${kV.join(",")}`, ...null !== (XV = null === PV || void 0 === PV ? void 0 : PV.events.lines()) && void 0 !== XV ? XV : []].join("\n")
       }
-      toJson(FF, jF) {
-        var pF;
-        const oF = FF - 6e4,
-          vF = this.rings,
-          WF = function(FF, jF) {
-            var pF;
-            let HF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const vF = null !== (pF = null === FF || void 0 === FF ? void 0 : FF.rows(HF, oF)) && void 0 !== pF ? pF : [];
+      toJson(VV, XV) {
+        var PV;
+        const pV = VV - 6e4,
+          fV = this.rings,
+          IV = function(VV, XV) {
+            var PV;
+            let tV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const fV = null !== (PV = null === VV || void 0 === VV ? void 0 : VV.rows(tV, pV)) && void 0 !== PV ? PV : [];
             return {
-              columns: jF,
-              fromMs: 0 === vF.length ? null : vF[0][HF],
-              rows: vF
+              columns: XV,
+              fromMs: 0 === fV.length ? null : fV[0][tV],
+              rows: fV
             }
           };
         return {
-          version: HF.e,
-          client: null !== (pF = this.startedClient) && void 0 !== pF ? pF : "not started",
+          version: tV.c,
+          client: null !== (PV = this.startedClient) && void 0 !== PV ? PV : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: FF,
+          savedAtMs: VV,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -159,261 +159,284 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          iy: null !== document.pointerLockElement,
+          jn: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...jF,
-          outcomes: KF,
-          frameKinds: zF,
-          changes: CF,
-          lookSteps: WF(null === vF || void 0 === vF ? void 0 : vF.steps, gF),
-          mouseMoves: WF(null === vF || void 0 === vF ? void 0 : vF.events, iF, 1),
-          frames: WF(null === vF || void 0 === vF ? void 0 : vF.frames, lF),
-          cameraSets: WF(null === vF || void 0 === vF ? void 0 : vF.cameraSets, sF),
-          pageChanges: WF(null === vF || void 0 === vF ? void 0 : vF.changes, ZF)
+          ...XV,
+          outcomes: gV,
+          frameKinds: jV,
+          changes: ZV,
+          lookSteps: IV(null === fV || void 0 === fV ? void 0 : fV.steps, bV),
+          mouseMoves: IV(null === fV || void 0 === fV ? void 0 : fV.events, kV, 1),
+          frames: IV(null === fV || void 0 === fV ? void 0 : fV.frames, LV),
+          cameraSets: IV(null === fV || void 0 === fV ? void 0 : fV.cameraSets, TV),
+          pageChanges: IV(null === fV || void 0 === fV ? void 0 : fV.changes, wV)
         }
       }
-      save(FF) {
-        const jF = JSON.stringify(this.toJson(performance.now(), FF));
-        (0, oF.d)(new Blob([jF], {
+      save(VV) {
+        const XV = JSON.stringify(this.toJson(performance.now(), VV));
+        (0, pV.d)(new Blob([XV], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  38697: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      LOOK_DEBUG_HEADER: () => CF,
-      endLookDebugTake: () => yF,
-      noteLookDroppedCopy: () => JF,
-      saveLookCapture: () => RF,
-      startLookDebug: () => ZF
+  39179: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      LOOK_DEBUG_HEADER: () => ZV,
+      endLookDebugTake: () => nV,
+      noteLookDroppedCopy: () => eV,
+      saveLookCapture: () => sV,
+      startLookDebug: () => wV
     });
-    var HF = pF(6070),
-      oF = pF(4155),
-      vF = pF(2197);
-    const WF = new Map(Object.entries(HF.l).map((FF => {
-      let [jF, pF] = FF;
-      return [pF, jF]
+    var tV = PV(6234),
+      pV = PV(4265),
+      fV = PV(2263);
+    const IV = new Map(Object.entries(tV.q).map((VV => {
+      let [XV, PV] = VV;
+      return [PV, XV]
     })));
 
-    function tF(FF) {
-      return (0, vF.D)(FF).toFixed(1)
+    function SV(VV) {
+      return (0, fV.G)(VV).toFixed(1)
     }
 
-    function KF(FF, jF) {
-      return `camera set by ${WF.get(FF[jF+1])}: heading ${`${tF(FF[jF+2])} -> ${tF(FF[jF+4])}`} deg, pitch ${`${tF(FF[jF+3])} -> ${tF(FF[jF+5])}`} deg, at ${FF[jF].toFixed(1)} ms`
+    function gV(VV, XV) {
+      return `camera set by ${IV.get(VV[XV+1])}: heading ${`${SV(VV[XV+2])} -> ${SV(VV[XV+4])}`} deg, pitch ${`${SV(VV[XV+3])} -> ${SV(VV[XV+5])}`} deg, at ${VV[XV].toFixed(1)} ms`
     }
-    var zF = pF(38699);
-    const CF = 2;
+    var jV = PV(39183);
+    const ZV = 2;
 
-    function qF(FF) {
-      return Number.isFinite(FF) ? String(Math.round(10 * FF) / 10) : String(FF)
+    function cV(VV) {
+      return Number.isFinite(VV) ? String(Math.round(10 * VV) / 10) : String(VV)
     }
 
-    function gF(FF) {
-      return Number.isFinite(FF) ? FF.toFixed(1) : String(FF)
+    function bV(VV) {
+      return Number.isFinite(VV) ? VV.toFixed(1) : String(VV)
     }
-    class iF {
+    class kV {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.lE = 0, this.pastLimit = 0, this.lockSkips = 0, this.VZ = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.dJ = 0, this.pastLimit = 0, this.lockSkips = 0, this.Yw = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.lE > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.dJ > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.lE > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.dJ > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class lF {
+    class LV {
       constructor() {
-        var FF = this;
-        this.topicOn = (0, oF.r)("look"), this.remote = (0, oF.u)(), this.tally = new iF, this.takes = null, this.started = !1, this.record = function(jF) {
-          let pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (zF.k.step(jF, pF), !FF.topicOn) return;
-          const HF = jF[pF],
-            oF = jF[pF + 1],
-            vF = jF[pF + 2],
-            WF = jF[pF + 3],
-            tF = jF[pF + 4],
-            KF = jF[pF + 5],
-            CF = jF[pF + 6],
-            iF = jF[pF + 7],
-            lF = jF[pF + 8],
-            sF = jF[pF + 9],
-            ZF = FF.tally;
-          switch (ZF.frames++, CF) {
-            case zF.i.idle:
-              return void ZF.idle++;
-            case zF.i.VZ:
-              return void ZF.VZ++;
-            case zF.i.sE:
-              return ZF.lockSkips++, void(0 === vF && 0 === WF || FF.outlier(`lock skip dropped raw (${qF(vF)}, ${qF(WF)}) at ${gF(HF)} ms`))
+        var VV = this;
+        this.topicOn = (0, pV.o)("look"), this.remote = (0, pV.s)(), this.tally = new kV, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(XV) {
+          let PV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (jV.n.step(XV, PV), !VV.topicOn) return;
+          const tV = XV[PV],
+            pV = XV[PV + 1],
+            fV = XV[PV + 2],
+            IV = XV[PV + 3],
+            SV = XV[PV + 4],
+            gV = XV[PV + 5],
+            ZV = XV[PV + 6],
+            kV = XV[PV + 7],
+            LV = XV[PV + 8],
+            TV = XV[PV + 9],
+            wV = VV.tally;
+          switch (wV.frames++, wV.menuFrames += XV[PV + 10], wV.frozenFrames += XV[PV + 11], wV.locklessFrames += XV[PV + 12], wV.unpointedDrops += XV[PV + 13], wV.menuDrops += XV[PV + 14], wV.frozenDrops += XV[PV + 15], ZV) {
+            case jV.k.idle:
+              return void wV.idle++;
+            case jV.k.Yw:
+              return void wV.Yw++;
+            case jV.k.aJ:
+              return wV.lockSkips++, void(0 === fV && 0 === IV || VV.outlier(`lock skip dropped raw (${cV(fV)}, ${cV(IV)}) at ${bV(tV)} ms`))
           }
-          ZF.looked++, Number.isFinite(oF) && (ZF.dtMin = Math.min(ZF.dtMin, oF), ZF.dtMax = Math.max(ZF.dtMax, oF), ZF.dtSum += oF, oF > 0 && (ZF.peakRate = Math.max(ZF.peakRate, Math.hypot(tF, KF) / oF))), ZF.raw[0] += vF, ZF.raw[1] += WF, ZF.turned[0] += tF, ZF.turned[1] += KF;
-          const yF = Math.abs(vF) > sF || Math.abs(WF) > sF,
-            JF = `raw (${qF(vF)}, ${qF(WF)}) over ${gF(oF)} ms, limit ${qF(sF)}, filter v (${iF.toFixed(3)}, ${lF.toFixed(3)}) px/ms, at ${gF(HF)} ms`;
-          CF === zF.i.lE ? (ZF.lE++, FF.outlier(`spike put right: ${JF} -> turned (${qF(tF)}, ${qF(KF)})`)) : yF ? (ZF.pastLimit++, FF.outlier(`kept past limit: ${JF}`)) : oF > 50 && (ZF.longFrames++, FF.remote || FF.outlier(`long frame: ${JF}, turned in full`))
-        }, this.onMouseMove = FF => {
-          const jF = null !== document.pointerLockElement;
-          if (zF.k.mouseMove(FF, jF), !this.topicOn) return;
-          const pF = this.tally,
+          wV.looked++, Number.isFinite(pV) && (wV.dtMin = Math.min(wV.dtMin, pV), wV.dtMax = Math.max(wV.dtMax, pV), wV.dtSum += pV, pV > 0 && (wV.peakRate = Math.max(wV.peakRate, Math.hypot(SV, gV) / pV))), wV.raw[0] += fV, wV.raw[1] += IV, 0 === fV && 0 === IV || wV.rawFrames++, wV.turned[0] += SV, wV.turned[1] += gV;
+          const nV = Math.abs(fV) > TV || Math.abs(IV) > TV,
+            eV = `raw (${cV(fV)}, ${cV(IV)}) over ${bV(pV)} ms, limit ${cV(TV)}, filter v (${kV.toFixed(3)}, ${LV.toFixed(3)}) px/ms, at ${bV(tV)} ms`;
+          ZV === jV.k.dJ ? (wV.dJ++, VV.outlier(`spike put right: ${eV} -> turned (${cV(SV)}, ${cV(gV)})`)) : nV ? (wV.pastLimit++, VV.outlier(`kept past limit: ${eV}`)) : pV > 50 && (wV.longFrames++, VV.remote || VV.outlier(`long frame: ${eV}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = VV => {
+          this.pointerType = VV.pointerType, this.pointerMoved = "pointermove" === VV.type
+        }, this.onMouseMove = VV => {
+          var XV;
+          const PV = null !== document.pointerLockElement;
+          if (jV.n.mouseMove(VV, PV), !this.topicOn) return;
+          const tV = this.tally,
             {
-              movementX: HF,
-              movementY: oF
-            } = FF;
-          pF.events++;
-          const vF = Math.max(Math.abs(HF), Math.abs(oF));
-          pF.eventMax = Math.max(pF.eventMax, vF), vF >= 200 && (pF.bigEvents++, this.eventOutlier(`big mousemove (${HF}, ${oF}) at ${gF(FF.timeStamp)} ms, lock ${jF?"dz":"free"}`))
+              movementX: pV,
+              movementY: fV
+            } = VV;
+          tV.events++, tV.pointers.set(this.pointerType, (null !== (XV = tV.pointers.get(this.pointerType)) && void 0 !== XV ? XV : 0) + 1);
+          const IV = Math.max(Math.abs(pV), Math.abs(fV));
+          tV.eventMax = Math.max(tV.eventMax, IV), IV > 0 && ("touch" !== this.pointerType || this.pointerMoved) && tV.pointerMoves++, IV >= 200 && (tV.bigEvents++, this.eventOutlier(`big mousemove (${pV}, ${fV}) at ${bV(VV.timeStamp)} ms, lock ${PV?"Zg":"free"}`))
         }, this.onLockChange = () => {
-          const FF = document.pointerLockElement;
-          FF ? zF.k.lockGained() : zF.k.change(zF.b.lockLost), this.topicOn && (0, oF.m)("look", `pointer lock ${FF?`gained (${FF.tagName.toLowerCase()})`:"lost"} at ${gF(performance.now())} ms`)
+          const VV = document.pointerLockElement;
+          VV ? jV.n.lockGained() : jV.n.change(jV.b.lockLost), this.topicOn && (0, pV.i)("look", `pointer lock ${VV?`gained (${VV.tagName.toLowerCase()})`:"lost"} at ${bV(performance.now())} ms`)
         }, this.onLockError = () => {
-          zF.k.change(zF.b.lockError), this.topicOn && (0, oF.m)("look", `pointer lock request failed at ${gF(performance.now())} ms`)
+          jV.n.change(jV.b.lockError), this.topicOn && (0, pV.i)("look", `pointer lock request failed at ${bV(performance.now())} ms`)
         }, this.onVisibility = () => {
-          zF.k.change("hidden" === document.visibilityState ? zF.b.hidden : zF.b.visible), this.topicOn && (0, oF.m)("look", `page ${document.visibilityState} at ${gF(performance.now())} ms`)
+          jV.n.change("hidden" === document.visibilityState ? jV.b.hidden : jV.b.visible), this.topicOn && (0, pV.i)("look", `page ${document.visibilityState} at ${bV(performance.now())} ms`)
         }, this.onFocus = () => {
-          zF.k.change(zF.b.focus)
+          jV.n.change(jV.b.focus)
         }, this.onBlur = () => {
-          zF.k.change(zF.b.blur)
+          jV.n.change(jV.b.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const FF = this.tally;
-          if (this.tally = new iF, !FF.moved() || this.remote && !FF.hasEvent()) return;
-          const jF = FF.looked > 0 ? FF.dtSum / FF.looked : NaN,
-            pF = [`${FF.frames} frames (${FF.looked} looked, ${FF.idle} idle${"wasm"===zF.k.client?`, ${FF.VZ} carried`:""})`, `dt avg ${gF(jF)} min ${gF(FF.dtMin)} max ${gF(FF.dtMax)}, ${FF.longFrames} long`, `${FF.events} mousemoves (max ${qF(FF.eventMax)} px, ${FF.bigEvents} big)`, `raw (${qF(FF.raw[0])}, ${qF(FF.raw[1])}) turned (${qF(FF.turned[0])}, ${qF(FF.turned[1])})`, `peak ${FF.peakRate.toFixed(2)} px/ms`, `put right ${FF.lE}, past limit ${FF.pastLimit}, lock skips ${FF.lockSkips}`, "lock " + (document.pointerLockElement ? "dz" : "free")];
-          FF.dropped > 0 && pF.push(`${FF.dropped} doubled spike copies dropped`), FF.cameraSets > 0 && pF.push(`${FF.cameraSets} camera sets`), FF.cameraSetsLost > 0 && pF.push(`${FF.cameraSetsLost} camera set records lost`), FF.lost > 0 && pF.push(`${FF.lost} records lost`), FF.suppressed > 0 && pF.push(`${FF.suppressed} outlier lines not shown`), (0, oF.m)("look", `1s: ${pF.join("; ")}`)
+          const VV = this.tally;
+          if (this.tally = new kV, !VV.moved()) return;
+          if (this.remote && !VV.hasEvent()) {
+            const XV = performance.now();
+            if (!VV.unlooked() || XV - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = XV
+          }
+          const XV = VV.looked > 0 ? VV.dtSum / VV.looked : NaN,
+            PV = [`${VV.frames} frames (${VV.looked} looked, ${VV.idle} idle${"wasm"===jV.n.client?`, ${VV.Yw} carried`:""})`, `dt avg ${bV(XV)} min ${bV(VV.dtMin)} max ${bV(VV.dtMax)}, ${VV.longFrames} long`, `${VV.events} mousemoves (max ${cV(VV.eventMax)} px, ${VV.bigEvents} big)`, `raw (${cV(VV.raw[0])}, ${cV(VV.raw[1])}) turned (${cV(VV.turned[0])}, ${cV(VV.turned[1])})`, `peak ${VV.peakRate.toFixed(2)} px/ms`, `put right ${VV.dJ}, past limit ${VV.pastLimit}, lock skips ${VV.lockSkips}`, "lock " + (document.pointerLockElement ? "Zg" : "free")];
+          VV.dropped > 0 && PV.push(`${VV.dropped} doubled spike copies dropped`), VV.cameraSets > 0 && PV.push(`${VV.cameraSets} camera sets`), VV.cameraSetsLost > 0 && PV.push(`${VV.cameraSetsLost} camera set records lost`), VV.lost > 0 && PV.push(`${VV.lost} records lost`), VV.suppressed > 0 && PV.push(`${VV.suppressed} outlier lines not shown`), (0, pV.i)("look", `1s: ${PV.join("; ")}`);
+          const tV = [];
+          VV.events > 0 && tV.push(`moves by pointer: ${Array.from(VV.pointers,(VV=>{let[XV,PV]=VV;return`${XV} ${PV}`})).join(", ")}`), "wasm" === jV.n.client && tV.push(`menu ${VV.menuFrames}, frozen ${VV.frozenFrames}, lockless ${VV.locklessFrames} frames`, `moves dropped: unpointed ${VV.unpointedDrops}, menu ${VV.menuDrops}, frozen ${VV.frozenDrops}`), tV.length > 0 && (!this.remote || VV.inputWorthLogging()) && (0, pV.i)("look", `1s input: ${tV.join("; ")}`)
         }
       }
-      start(FF, jF) {
-        if (zF.k.start(FF, null !== document.pointerLockElement), this.takes = jF, this.topicOn) {
+      start(VV, XV) {
+        if (jV.n.start(VV, null !== document.pointerLockElement), this.takes = XV, this.topicOn) {
           const {
-            screen: jF
+            screen: XV
           } = window;
-          (0, oF.m)("look", `start: ${FF} client, dpr ${window.devicePixelRatio}, screen ${jF.width}x${jF.height}, pointer lock ${document.pointerLockElement?"dz":"free"}`)
+          (0, pV.i)("look", `start: ${VV} client, dpr ${window.devicePixelRatio}, screen ${XV.width}x${XV.height}, pointer lock ${document.pointerLockElement?"Zg":"free"}`)
         }
-        this.started || (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
-          capture: !0,
-          passive: !0
-        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, oF.l)("look", (() => zF.k.dumpText())))
+        if (!this.started) {
+          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+              capture: !0,
+              passive: !0
+            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const VV of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(VV, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, pV.e)("look", (() => jV.n.dumpText()))
+        }
       }
-      outlier(FF) {
-        const jF = this.tally;
-        jF.outliers >= 20 ? jF.suppressed++ : (jF.outliers++, (0, oF.m)("look", FF))
+      outlier(VV) {
+        const XV = this.tally;
+        XV.outliers >= 20 ? XV.suppressed++ : (XV.outliers++, (0, pV.i)("look", VV))
       }
-      eventOutlier(FF) {
-        const jF = this.tally;
-        jF.eventLines >= 10 ? jF.suppressed++ : (jF.eventLines++, (0, oF.m)("look", FF))
+      eventOutlier(VV) {
+        const XV = this.tally;
+        XV.eventLines >= 10 ? XV.suppressed++ : (XV.eventLines++, (0, pV.i)("look", VV))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const FF = this.takes.look();
-        if (FF.length >= CF) {
-          this.counted(zF.b.stepsLost, FF[0]), this.counted(zF.b.droppedCopies, FF[1]);
-          for (let jF = CF; jF + zF.d <= FF.length; jF += zF.d) this.record(FF, jF)
+        const VV = this.takes.look();
+        if (VV.length >= ZV) {
+          this.counted(jV.b.stepsLost, VV[0]), this.counted(jV.b.droppedCopies, VV[1]);
+          for (let XV = ZV; XV + jV.f <= VV.length; XV += jV.f) this.record(VV, XV)
         }
-        const jF = this.takes.cameraSets();
-        if (jF.length >= HF.c) {
-          this.counted(zF.b.cameraSetsLost, jF[0]);
-          for (let FF = HF.c; FF + HF.e <= jF.length; FF += HF.e) zF.k.cameraSet(jF, FF), this.topicOn && (this.tally.cameraSets++, this.outlier(KF(jF, FF)))
+        const XV = this.takes.cameraSets();
+        if (XV.length >= tV.e) {
+          this.counted(jV.b.cameraSetsLost, XV[0]);
+          for (let VV = tV.e; VV + tV.i <= XV.length; VV += tV.i) jV.n.cameraSet(XV, VV), this.topicOn && (this.tally.cameraSets++, this.outlier(gV(XV, VV)))
         }
       }
       droppedCopy() {
-        this.counted(zF.b.droppedCopies, 1)
+        this.counted(jV.b.droppedCopies, 1)
       }
-      counted(FF, jF) {
-        if (0 === jF) return;
-        if (zF.k.change(FF, jF), !this.topicOn) return;
-        const pF = this.tally;
-        FF === zF.b.droppedCopies ? pF.dropped += jF : FF === zF.b.stepsLost ? pF.lost += jF : pF.cameraSetsLost += jF
+      counted(VV, XV) {
+        if (0 === XV) return;
+        if (jV.n.change(VV, XV), !this.topicOn) return;
+        const PV = this.tally;
+        VV === jV.b.droppedCopies ? PV.dropped += XV : VV === jV.b.stepsLost ? PV.lost += XV : PV.cameraSetsLost += XV
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let sF = null;
+    let TV = null;
 
-    function ZF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return sF ??= new lF, sF.start(FF, jF), sF.record
+    function wV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return TV ??= new LV, TV.start(VV, XV), TV.record
     }
 
-    function yF() {
-      var FF;
-      null === (FF = sF) || void 0 === FF || FF.endTake()
+    function nV() {
+      var VV;
+      null === (VV = TV) || void 0 === VV || VV.endTake()
     }
 
-    function JF() {
-      var FF;
-      null === (FF = sF) || void 0 === FF || FF.droppedCopy()
+    function eV() {
+      var VV;
+      null === (VV = TV) || void 0 === VV || VV.droppedCopy()
     }
-    async function RF(FF) {
-      var jF;
-      null === (jF = sF) || void 0 === jF || jF.takeRecords();
+    async function sV(VV) {
+      var XV;
+      null === (XV = TV) || void 0 === XV || XV.takeRecords();
       const {
-        clientHintsRead: HF,
-        debugDeviceLines: oF
-      } = await pF.e(37).then((() => pF(35901)));
-      await HF, zF.k.save({
-        ...FF,
-        device: oF()
+        clientHintsRead: tV,
+        debugDeviceLines: pV
+      } = await PV.e(37).then((() => PV(36193)));
+      await tV, jV.n.save({
+        ...VV,
+        device: pV()
       })
     }
   },
-  6070: (FF, jF, pF) => {
-    pF.d(jF, {
-      $: () => bF,
-      B: () => YF,
-      Bb: () => AF,
-      D: () => OF,
-      E: () => WF,
-      F: () => tF,
-      Fb: () => VF,
-      Ib: () => nF,
-      J: () => HF,
-      Jb: () => EF,
-      K: () => vF,
-      Mb: () => yF,
-      N: () => hF,
-      Nb: () => MF,
-      Pb: () => IF,
-      Qb: () => dF,
-      R: () => NF,
-      S: () => gF,
-      U: () => iF,
-      Ub: () => SF,
-      V: () => qF,
-      X: () => CF,
-      Yb: () => BF,
-      Z: () => KF,
-      ab: () => zF,
-      ac: () => UF,
-      c: () => RF,
-      cb: () => ZF,
-      dc: () => eF,
-      e: () => JF,
-      eb: () => sF,
-      ec: () => QF,
-      hc: () => mF,
-      i: () => kF,
-      ib: () => TF,
-      ic: () => cF,
-      jc: () => oF,
-      l: () => DF,
-      lb: () => xF,
-      mc: () => PF,
-      n: () => rF,
-      pb: () => fF,
-      r: () => lF,
-      sb: () => LF,
-      u: () => XF,
-      ub: () => aF,
-      xb: () => wF,
-      y: () => uF,
-      yb: () => GF
+  6234: (VV, XV, PV) => {
+    PV.d(XV, {
+      $b: () => NV,
+      A: () => AV,
+      Ab: () => JV,
+      B: () => EV,
+      C: () => lV,
+      D: () => IV,
+      Eb: () => hV,
+      Gb: () => vV,
+      H: () => SV,
+      J: () => tV,
+      Jb: () => QV,
+      Kb: () => DV,
+      L: () => fV,
+      O: () => UV,
+      Ob: () => nV,
+      Rb: () => WV,
+      S: () => mV,
+      U: () => bV,
+      Vb: () => rV,
+      W: () => kV,
+      Yb: () => BV,
+      _: () => cV,
+      bb: () => ZV,
+      bc: () => oV,
+      cb: () => gV,
+      e: () => sV,
+      ec: () => qV,
+      fb: () => CV,
+      gc: () => GV,
+      i: () => eV,
+      ib: () => jV,
+      kb: () => wV,
+      kc: () => FV,
+      m: () => xV,
+      mb: () => TV,
+      nc: () => KV,
+      ob: () => dV,
+      oc: () => MV,
+      q: () => YV,
+      sb: () => iV,
+      sc: () => pV,
+      t: () => yV,
+      tb: () => zV,
+      u: () => LV,
+      vb: () => aV,
+      w: () => OV,
+      wb: () => uV,
+      wc: () => HV,
+      zb: () => RV
     });
-    const HF = 32,
-      oF = 33.333333333333336,
-      vF = {
+    const tV = 32,
+      pV = 33.333333333333336,
+      fV = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -447,42 +470,42 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      WF = {
+      IV = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      tF = {
+      SV = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      KF = {
+      gV = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      zF = {
+      jV = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      CF = {
+      ZV = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
         MeshLanded: 8,
         PlayerChunk: 16
       },
-      qF = {
+      cV = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      gF = 14,
-      iF = {
+      bV = 14,
+      kV = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -498,14 +521,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      lF = {
+      LV = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      sF = 8,
-      ZF = 1,
-      yF = {
+      TV = 8,
+      wV = 1,
+      nV = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -514,16 +537,16 @@ export const modules = {
         Replaced: 5,
         Emptied: 6
       },
-      JF = 6,
-      RF = 1,
-      DF = {
+      eV = 6,
+      sV = 1,
+      YV = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      hF = {
+      UV = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -551,12 +574,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      bF = {
+      CV = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      OF = {
+      lV = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -610,7 +633,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      YF = {
+      EV = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -620,10 +643,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      XF = 4,
-      QF = 4,
-      mF = 65535,
-      IF = {
+      OV = 4,
+      FV = 4,
+      KV = 65535,
+      rV = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -636,7 +659,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      MF = {
+      WV = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -644,12 +667,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      TF = 88,
-      LF = 0,
-      xF = 24,
-      fF = 48,
-      aF = 80,
-      VF = {
+      dV = 88,
+      aV = 0,
+      iV = 24,
+      zV = 48,
+      uV = 80,
+      vV = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -660,18 +683,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      EF = {
+      DV = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      dF = {
+      BV = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      nF = {
+      QV = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -689,34 +712,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      BF = {
+      oV = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      AF = 65535,
-      UF = {
+      hV = 65535,
+      qV = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      eF = {
+      GV = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      GF = 2,
-      SF = {
+      JV = 2,
+      NV = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      wF = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      cF = {
+      RV = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      MV = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -730,7 +753,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      uF = {
+      AV = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -757,7 +780,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      rF = {
+      yV = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -915,8 +938,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      kF = 8,
-      PF = {
+      xV = 8,
+      HV = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -942,8 +965,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      NF = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      mV = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

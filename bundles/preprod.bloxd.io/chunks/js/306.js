@@ -1,1037 +1,617 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  43001: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => QF
+  43446: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => fV
     });
-    var HF = pF(42813),
-      oF = pF(42815),
-      vF = pF(39410),
-      WF = pF(43010),
-      tF = pF(43030),
-      KF = pF(42978),
-      zF = pF(42910);
-    let CF = (() => {
-      var FF;
-      let jF, pF, WF, tF, CF, qF, gF, iF, lF, sF, ZF, yF = [],
-        JF = [],
-        RF = [],
-        DF = [],
-        hF = [],
-        bF = [],
-        OF = [],
-        YF = [],
-        XF = [],
-        QF = [],
-        mF = [],
-        IF = [],
-        MF = [],
-        TF = [],
-        LF = [],
-        xF = [],
-        fF = [],
-        aF = [],
-        VF = [],
-        EF = [],
-        dF = [],
-        nF = [];
-      return FF = class {
-        constructor() {
-          this.keysUp = (0, HF.k)(this, yF, [38]), this.keysUpward = ((0, HF.k)(this, JF), (0, HF.k)(this, RF, [33])), this.keysDown = ((0, HF.k)(this, DF), (0, HF.k)(this, hF, [40])), this.keysDownward = ((0, HF.k)(this, bF), (0, HF.k)(this, OF, [34])), this.keysLeft = ((0, HF.k)(this, YF), (0, HF.k)(this, XF, [37])), this.keysRight = ((0, HF.k)(this, QF), (0, HF.k)(this, mF, [39])), this.rotationSpeed = ((0, HF.k)(this, IF), (0, HF.k)(this, MF, .5)), this.keysRotateLeft = ((0, HF.k)(this, TF), (0, HF.k)(this, LF, [])), this.keysRotateRight = ((0, HF.k)(this, xF), (0, HF.k)(this, fF, [])), this.keysRotateUp = ((0, HF.k)(this, aF), (0, HF.k)(this, VF, [])), this.keysRotateDown = ((0, HF.k)(this, EF), (0, HF.k)(this, dF, [])), this._keys = ((0, HF.k)(this, nF), new Array)
+    var tV = PV(41666),
+      pV = PV(40011);
+    class fV {
+      static Instantiate(VV) {
+        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[VV]) return this.RegisteredExternalClasses[VV];
+        const XV = (0, pV.d)(VV);
+        if (XV) return XV;
+        tV.d.Warn(VV + " not found, you may have missed an import.");
+        const PV = VV.split(".");
+        let fV = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
+        for (let tV = 0, pV = PV.length; tV < pV; tV++) fV = fV[PV[tV]];
+        return "function" !== typeof fV ? null : fV
+      }
+    }
+    fV.RegisteredExternalClasses = {}
+  },
+  43247: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => pV
+    });
+    var tV = PV(43203);
+    class pV {
+      static get Now() {
+        return (0, tV.k)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
+      }
+    }
+  },
+  43274: (VV, XV, PV) => {
+    function tV(VV) {
+      let XV = 1;
+      do {
+        XV *= 2
+      } while (XV < VV);
+      return XV === VV
+    }
+
+    function pV(VV, XV, PV) {
+      return VV * (1 - PV) + XV * PV
+    }
+
+    function fV(VV) {
+      const XV = IV(VV),
+        PV = SV(VV);
+      return XV - VV > VV - PV ? PV : XV
+    }
+
+    function IV(VV) {
+      return VV--, VV |= VV >> 1, VV |= VV >> 2, VV |= VV >> 4, VV |= VV >> 8, VV |= VV >> 16, ++VV
+    }
+
+    function SV(VV) {
+      return VV |= VV >> 1, VV |= VV >> 2, VV |= VV >> 4, VV |= VV >> 8, (VV |= VV >> 16) - (VV >> 1)
+    }
+
+    function gV(VV, XV) {
+      let PV;
+      switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
+        case 1:
+          PV = SV(VV);
+          break;
+        case 2:
+          PV = fV(VV);
+          break;
+        default:
+          PV = IV(VV)
+      }
+      return Math.min(PV, XV)
+    }
+    PV.d(XV, {
+      b: () => SV,
+      c: () => gV,
+      d: () => tV,
+      f: () => pV,
+      j: () => fV
+    })
+  },
+  43439: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => sV,
+      h: () => UV,
+      i: () => nV,
+      l: () => eV
+    });
+    var tV, pV = PV(39997),
+      fV = PV(43203),
+      IV = PV(41666),
+      SV = PV(41663),
+      gV = PV(43247),
+      jV = PV(43221),
+      ZV = PV(43386),
+      cV = PV(39991),
+      bV = PV(43377),
+      kV = PV(43232),
+      LV = PV(43446),
+      TV = PV(40790),
+      wV = PV(43274);
+    class nV {
+      static get BaseUrl() {
+        return bV.e.BaseUrl
+      }
+      static set BaseUrl(VV) {
+        bV.e.BaseUrl = VV
+      }
+      static get CleanUrl() {
+        return bV.e.CleanUrl
+      }
+      static set CleanUrl(VV) {
+        bV.e.CleanUrl = VV
+      }
+      static IsAbsoluteUrl(VV) {
+        return 0 === VV.indexOf("//") || -1 !== VV.indexOf("://") && (-1 !== VV.indexOf(".") && (-1 !== VV.indexOf("/") && (!(VV.indexOf(":") > VV.indexOf("/")) && (VV.indexOf("://") < VV.indexOf(".") || (0 === VV.indexOf("data:") || 0 === VV.indexOf("blob:"))))))
+      }
+      static set ScriptBaseUrl(VV) {
+        bV.e.ScriptBaseUrl = VV
+      }
+      static get ScriptBaseUrl() {
+        return bV.e.ScriptBaseUrl
+      }
+      static set CDNBaseUrl(VV) {
+        tV.ScriptBaseUrl = VV, tV.AssetBaseUrl = VV
+      }
+      static set ScriptPreprocessUrl(VV) {
+        bV.e.ScriptPreprocessUrl = VV
+      }
+      static get ScriptPreprocessUrl() {
+        return bV.e.ScriptPreprocessUrl
+      }
+      static get DefaultRetryStrategy() {
+        return bV.e.DefaultRetryStrategy
+      }
+      static set DefaultRetryStrategy(VV) {
+        bV.e.DefaultRetryStrategy = VV
+      }
+      static get CorsBehavior() {
+        return bV.e.CorsBehavior
+      }
+      static set CorsBehavior(VV) {
+        bV.e.CorsBehavior = VV
+      }
+      static get UseFallbackTexture() {
+        return cV.c.UseFallbackTexture
+      }
+      static set UseFallbackTexture(VV) {
+        cV.c.UseFallbackTexture = VV
+      }
+      static get RegisteredExternalClasses() {
+        return LV.e.RegisteredExternalClasses
+      }
+      static set RegisteredExternalClasses(VV) {
+        LV.e.RegisteredExternalClasses = VV
+      }
+      static get fallbackTexture() {
+        return cV.c.FallbackTexture
+      }
+      static set fallbackTexture(VV) {
+        cV.c.FallbackTexture = VV
+      }
+      static FetchToRef(VV, XV, PV, tV, pV, fV) {
+        const IV = 4 * ((Math.abs(VV) * PV % PV | 0) + (Math.abs(XV) * tV % tV | 0) * PV);
+        fV.r = pV[IV] / 255, fV.g = pV[IV + 1] / 255, fV.b = pV[IV + 2] / 255, fV.a = pV[IV + 3] / 255
+      }
+      static Mix(VV, XV, PV) {
+        return 0
+      }
+      static Instantiate(VV) {
+        return LV.e.Instantiate(VV)
+      }
+      static SetImmediate(VV) {
+        kV.b.SetImmediate(VV)
+      }
+      static IsExponentOfTwo(VV) {
+        return !0
+      }
+      static FloatRound(VV) {
+        return Math.fround(VV)
+      }
+      static GetFilename(VV) {
+        const XV = VV.lastIndexOf("/");
+        return XV < 0 ? VV : VV.substring(XV + 1)
+      }
+      static GetFolderPath(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const PV = VV.lastIndexOf("/");
+        return PV < 0 ? XV ? VV : "" : VV.substring(0, PV + 1)
+      }
+      static ToDegrees(VV) {
+        return 180 * VV / Math.PI
+      }
+      static ToRadians(VV) {
+        return VV * Math.PI / 180
+      }
+      static SmoothAngleChange(VV, XV) {
+        let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
+        const tV = this.ToRadians(VV),
+          pV = this.ToRadians(XV);
+        return this.ToDegrees(Math.atan2((1 - PV) * Math.sin(pV) + PV * Math.sin(tV), (1 - PV) * Math.cos(pV) + PV * Math.cos(tV)))
+      }
+      static MakeArray(VV, XV) {
+        return !0 === XV || void 0 !== VV && null != VV ? Array.isArray(VV) ? VV : [VV] : null
+      }
+      static GetPointerPrefix(VV) {
+        return (0, fV.k)() && !window.PointerEvent ? "mouse" : "pointer"
+      }
+      static SetCorsBehavior(VV, XV) {
+        (0, bV.v)(VV, XV)
+      }
+      static SetReferrerPolicyBehavior(VV, XV) {
+        XV.referrerPolicy = VV
+      }
+      static get PreprocessUrl() {
+        return bV.e.PreprocessUrl
+      }
+      static set PreprocessUrl(VV) {
+        bV.e.PreprocessUrl = VV
+      }
+      static LoadImage(VV, XV, PV, tV, pV, fV) {
+        return (0, bV.o)(VV, XV, PV, tV, pV, fV)
+      }
+      static LoadFile(VV, XV, PV, tV, pV, fV) {
+        return (0, bV.n)(VV, XV, PV, tV, pV, fV)
+      }
+      static async LoadFileAsync(VV) {
+        let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return await new Promise(((PV, tV) => {
+          (0, bV.n)(VV, (VV => {
+            PV(VV)
+          }), void 0, void 0, XV, ((VV, XV) => {
+            tV(XV)
+          }))
+        }))
+      }
+      static GetAssetUrl(VV) {
+        if (!VV) return "";
+        if (tV.AssetBaseUrl && VV.startsWith(tV._DefaultAssetsUrl)) {
+          const XV = tV.AssetBaseUrl.endsWith("/") ? tV.AssetBaseUrl.slice(0, -1) : tV.AssetBaseUrl;
+          return VV.replace(tV._DefaultAssetsUrl, XV)
         }
-        attachControl(FF) {
-          FF = zF.l.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.TE(), this._engine = this._scene.Gl(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
-            this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((jF => {
-            const pF = jF.event;
-            if (!pF.metaKey)
-              if (jF.type === KF.b.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(pF.keyCode) || -1 !== this.keysDown.indexOf(pF.keyCode) || -1 !== this.keysLeft.indexOf(pF.keyCode) || -1 !== this.keysRight.indexOf(pF.keyCode) || -1 !== this.keysUpward.indexOf(pF.keyCode) || -1 !== this.keysDownward.indexOf(pF.keyCode) || -1 !== this.keysRotateLeft.indexOf(pF.keyCode) || -1 !== this.keysRotateRight.indexOf(pF.keyCode) || -1 !== this.keysRotateUp.indexOf(pF.keyCode) || -1 !== this.keysRotateDown.indexOf(pF.keyCode)) {
-                  -1 === this._keys.indexOf(pF.keyCode) && this._keys.push(pF.keyCode), FF || pF.preventDefault()
-                }
-              } else if (-1 !== this.keysUp.indexOf(pF.keyCode) || -1 !== this.keysDown.indexOf(pF.keyCode) || -1 !== this.keysLeft.indexOf(pF.keyCode) || -1 !== this.keysRight.indexOf(pF.keyCode) || -1 !== this.keysUpward.indexOf(pF.keyCode) || -1 !== this.keysDownward.indexOf(pF.keyCode) || -1 !== this.keysRotateLeft.indexOf(pF.keyCode) || -1 !== this.keysRotateRight.indexOf(pF.keyCode) || -1 !== this.keysRotateUp.indexOf(pF.keyCode) || -1 !== this.keysRotateDown.indexOf(pF.keyCode)) {
-              const jF = this._keys.indexOf(pF.keyCode);
-              jF >= 0 && this._keys.splice(jF, 1), FF || pF.preventDefault()
-            }
-          })))
+        return VV
+      }
+      static GetBabylonScriptURL(VV, XV) {
+        if (!VV) return "";
+        if (VV.startsWith(tV._DefaultCdnUrl))
+          if (tV.ScriptBaseUrl) {
+            const XV = tV.ScriptBaseUrl.endsWith("/") ? tV.ScriptBaseUrl.slice(0, -1) : tV.ScriptBaseUrl;
+            VV = VV.replace(tV._DefaultCdnUrl, XV)
+          } else if (tV._CdnVersion) {
+          const XV = `${tV._DefaultCdnUrl}/v${tV._CdnVersion}`;
+          VV.startsWith(XV) || (VV = VV.replace(tV._DefaultCdnUrl, XV))
         }
-        detachControl() {
-          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
-        }
-        checkInputs() {
-          if (this._onKeyboardObserver) {
-            const FF = this.camera,
-              jF = FF.movement.input,
-              pF = jF.getEntry("keyboard", "translate"),
-              HF = jF.getEntry("keyboard", "rotate"),
-              oF = HF?.sensitivity ?? 1,
-              WF = FF._localDirection.FpF(0, 0, 0);
-            for (let vF = 0; vF < this._keys.length; vF++) {
-              const jF = this._keys[vF]; - 1 !== this.keysLeft.indexOf(jF) ? WF.x -= 1 : -1 !== this.keysUp.indexOf(jF) ? WF.z += 1 : -1 !== this.keysRight.indexOf(jF) ? WF.x += 1 : -1 !== this.keysDown.indexOf(jF) ? WF.z -= 1 : -1 !== this.keysUpward.indexOf(jF) ? WF.y += 1 : -1 !== this.keysDownward.indexOf(jF) ? WF.y -= 1 : -1 !== this.keysRotateLeft.indexOf(jF) ? HF && (FF.cameraRotation.y -= this._getLocalRotation() * oF) : -1 !== this.keysRotateRight.indexOf(jF) ? HF && (FF.cameraRotation.y += this._getLocalRotation() * oF) : -1 !== this.keysRotateUp.indexOf(jF) ? HF && (FF.cameraRotation.x -= this._getLocalRotation() * oF) : -1 !== this.keysRotateDown.indexOf(jF) && HF && (FF.cameraRotation.x += this._getLocalRotation() * oF)
-            }
-            if (pF && (0 !== WF.x || 0 !== WF.y || 0 !== WF.z)) {
-              const jF = FF._computeLocalCameraSpeed() * (pF.sensitivity ?? 1);
-              WF.normalize().scaleInPlace(jF), FF.TE().useRightHandedSystem && (WF.z *= -1), FF.getViewMatrix().invertToRef(FF._cameraTransformMatrix), vF.q.TransformNormalToRef(WF, FF._cameraTransformMatrix, FF._transformedDirection), FF.cameraDirection.addInPlace(FF._transformedDirection)
-            }
+        return VV = tV.ScriptPreprocessUrl(VV), XV && !tV.IsAbsoluteUrl(VV) && (VV = tV.GetAbsoluteUrl(VV)), VV
+      }
+      static LoadBabylonScript(VV, XV, PV, pV) {
+        VV = tV.GetBabylonScriptURL(VV), tV.LoadScript(VV, XV, PV)
+      }
+      static async LoadBabylonScriptAsync(VV) {
+        return VV = tV.GetBabylonScriptURL(VV), await tV.LoadScriptAsync(VV)
+      }
+      static _LoadScriptNative(VV, XV, PV, pV) {
+        if (_native) {
+          if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
+            const VV = "Loading a script as an ES module is not supported in Babylon Native";
+            return void PV?.(VV, new Error(VV))
           }
+          tV.LoadFile(VV, (VV => {
+            try {
+              Function(VV).apply(null), XV && XV()
+            } catch (tV) {
+              PV && PV("LoadScript Error", tV)
+            }
+          }), void 0, void 0, !1, ((VV, XV) => {
+            PV && PV("LoadScript Error", XV)
+          }))
         }
-        getClassName() {
-          return "FreeCameraKeyboardMoveInput"
-        }
-        _onLostFocus() {
-          this._keys.length = 0
-        }
-        getSimpleName() {
-          return "keyboard"
-        }
-        _getLocalRotation() {
-          const FF = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * FF
-        }
-      }, (() => {
-        const vF = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        jF = [(0, oF.I)()], pF = [(0, oF.I)()], WF = [(0, oF.I)()], tF = [(0, oF.I)()], CF = [(0, oF.I)()], qF = [(0, oF.I)()], gF = [(0, oF.I)()], iF = [(0, oF.I)()], lF = [(0, oF.I)()], sF = [(0, oF.I)()], ZF = [(0, oF.I)()], (0, HF.i)(null, null, jF, {
-          kind: "field",
-          name: "keysUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysUp" in FF,
-            get: FF => FF.keysUp,
-            set: (FF, jF) => {
-              FF.keysUp = jF
-            }
-          },
-          metadata: vF
-        }, yF, JF), (0, HF.i)(null, null, pF, {
-          kind: "field",
-          name: "keysUpward",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysUpward" in FF,
-            get: FF => FF.keysUpward,
-            set: (FF, jF) => {
-              FF.keysUpward = jF
-            }
-          },
-          metadata: vF
-        }, RF, DF), (0, HF.i)(null, null, WF, {
-          kind: "field",
-          name: "keysDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysDown" in FF,
-            get: FF => FF.keysDown,
-            set: (FF, jF) => {
-              FF.keysDown = jF
-            }
-          },
-          metadata: vF
-        }, hF, bF), (0, HF.i)(null, null, tF, {
-          kind: "field",
-          name: "keysDownward",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysDownward" in FF,
-            get: FF => FF.keysDownward,
-            set: (FF, jF) => {
-              FF.keysDownward = jF
-            }
-          },
-          metadata: vF
-        }, OF, YF), (0, HF.i)(null, null, CF, {
-          kind: "field",
-          name: "keysLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysLeft" in FF,
-            get: FF => FF.keysLeft,
-            set: (FF, jF) => {
-              FF.keysLeft = jF
-            }
-          },
-          metadata: vF
-        }, XF, QF), (0, HF.i)(null, null, qF, {
-          kind: "field",
-          name: "keysRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysRight" in FF,
-            get: FF => FF.keysRight,
-            set: (FF, jF) => {
-              FF.keysRight = jF
-            }
-          },
-          metadata: vF
-        }, mF, IF), (0, HF.i)(null, null, gF, {
-          kind: "field",
-          name: "rotationSpeed",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "rotationSpeed" in FF,
-            get: FF => FF.rotationSpeed,
-            set: (FF, jF) => {
-              FF.rotationSpeed = jF
-            }
-          },
-          metadata: vF
-        }, MF, TF), (0, HF.i)(null, null, iF, {
-          kind: "field",
-          name: "keysRotateLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysRotateLeft" in FF,
-            get: FF => FF.keysRotateLeft,
-            set: (FF, jF) => {
-              FF.keysRotateLeft = jF
-            }
-          },
-          metadata: vF
-        }, LF, xF), (0, HF.i)(null, null, lF, {
-          kind: "field",
-          name: "keysRotateRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysRotateRight" in FF,
-            get: FF => FF.keysRotateRight,
-            set: (FF, jF) => {
-              FF.keysRotateRight = jF
-            }
-          },
-          metadata: vF
-        }, fF, aF), (0, HF.i)(null, null, sF, {
-          kind: "field",
-          name: "keysRotateUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysRotateUp" in FF,
-            get: FF => FF.keysRotateUp,
-            set: (FF, jF) => {
-              FF.keysRotateUp = jF
-            }
-          },
-          metadata: vF
-        }, VF, EF), (0, HF.i)(null, null, ZF, {
-          kind: "field",
-          name: "keysRotateDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "keysRotateDown" in FF,
-            get: FF => FF.keysRotateDown,
-            set: (FF, jF) => {
-              FF.keysRotateDown = jF
-            }
-          },
-          metadata: vF
-        }, dF, nF), vF && Object.defineProperty(FF, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: vF
-        })
-      })(), FF
-    })();
-    tF.c.FreeCameraKeyboardMoveInput = CF;
-    var qF = pF(39429),
-      gF = pF(42975);
-    let iF = (() => {
-      var FF;
-      let jF, pF, vF = [],
-        WF = [],
-        tF = [],
-        KF = [];
-      return FF = class {
-        _applyPointerRotation(FF, jF) {
-          this._pointerConditions.button = this._currentActiveButton;
-          const pF = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!pF || "rotate" !== pF.interaction) return;
-          const HF = pF.q_ ?? pF.sensitivity ?? 1 / this.angularSensibility,
-            oF = pF.i_ ?? pF.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += FF * HF, this.camera.cameraRotation.x += jF * oF
-        }
-        constructor() {
-          let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = FF, this.buttons = (0, HF.k)(this, vF, [0, 1, 2]), this.angularSensibility = ((0, HF.k)(this, WF), (0, HF.k)(this, tF, 2e3)), this._pointerInput = (0, HF.k)(this, KF), this._previousPosition = null, this.onPointerMovedObservable = new qF.d, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
-        }
-        attachControl(FF) {
-          FF = zF.l.BackCompatCameraNoPreventDefault(arguments);
-          const jF = this.camera.Gl(),
-            pF = jF.getInputElement();
-          this._pointerInput || (this._pointerInput = HF => {
-            const oF = HF.event,
-              vF = "touch" === oF.pointerType;
-            if (!this.touchEnabled && vF) return;
-            if (HF.type !== gF.c.POINTERMOVE && -1 === this.buttons.indexOf(oF.button)) return;
-            const WF = oF.target;
-            if (HF.type === gF.c.POINTERDOWN) {
-              if (vF && -1 !== this._activePointerId || !vF && -1 !== this._currentActiveButton) return;
-              this._activePointerId = oF.pointerId;
-              try {
-                WF?.setPointerCapture(oF.pointerId)
-              } catch (tF) {} - 1 === this._currentActiveButton && (this._currentActiveButton = oF.button), this._previousPosition = {
-                x: oF.clientX,
-                y: oF.clientY
-              }, FF || (oF.preventDefault(), pF && pF.focus()), jF.isPointerLock && this._onMouseMove && this._onMouseMove(HF.event)
-            } else if (HF.type === gF.c.POINTERUP) {
-              if (vF && this._activePointerId !== oF.pointerId || !vF && this._currentActiveButton !== oF.button) return;
-              try {
-                WF?.releasePointerCapture(oF.pointerId)
-              } catch (tF) {}
-              this._currentActiveButton = -1, this._previousPosition = null, FF || oF.preventDefault(), this._activePointerId = -1
-            } else if (HF.type === gF.c.POINTERMOVE && (this._activePointerId === oF.pointerId || !vF))
-              if (jF.isPointerLock && this._onMouseMove) this._onMouseMove(HF.event);
-              else if (this._previousPosition) {
-              const jF = this.camera._calculateHandednessMultiplier(),
-                pF = (oF.clientX - this._previousPosition.x) * jF,
-                HF = (oF.clientY - this._previousPosition.y) * jF;
-              this._allowCameraRotation && this._applyPointerRotation(pF, HF), this.onPointerMovedObservable.notifyObservers({
-                offsetX: pF,
-                offsetY: HF
-              }), this._previousPosition = {
-                x: oF.clientX,
-                y: oF.clientY
-              }, FF || oF.preventDefault()
-            }
-          }), this._onMouseMove = pF => {
-            if (!jF.isPointerLock) return;
-            const HF = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(pF.movementX * HF, pF.movementY * HF), this._previousPosition = null, FF || pF.preventDefault()
-          }, this._observer = this.camera.TE()._inputManager._addCameraPointerObserver(this._pointerInput, gF.c.POINTERDOWN | gF.c.POINTERUP | gF.c.POINTERMOVE), pF && (this._contextMenuBind = FF => this.onContextMenu(FF), pF.addEventListener("contextmenu", this._contextMenuBind, !1))
-        }
-        onContextMenu(FF) {
-          FF.preventDefault()
-        }
-        detachControl() {
-          if (this._observer) {
-            if (this.camera.TE()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const FF = this.camera.Gl().getInputElement();
-              FF && FF.removeEventListener("contextmenu", this._contextMenuBind)
-            }
-            this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
+      }
+      static _LoadScriptWeb(VV, XV, PV, tV) {
+        let pV = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if ("function" === typeof importScripts) {
+          try {
+            importScripts(VV), XV && XV()
+          } catch (gV) {
+            PV?.(`Unable to load script '${VV}' in worker`, gV)
           }
-          this._activePointerId = -1, this._currentActiveButton = -1
+          return
         }
-        getClassName() {
-          return "FreeCameraMouseInput"
+        if (!(0, fV.k)()) return void PV?.(`Cannot load script '${VV}' outside of a window or a worker`);
+        const IV = document.getElementsByTagName("head")[0],
+          SV = document.createElement("script");
+        pV ? (SV.setAttribute("type", "module"), SV.innerText = VV) : (SV.setAttribute("type", "text/javascript"), SV.setAttribute("src", VV)), tV && (SV.id = tV), SV.onload = () => {
+          XV && XV()
+        }, SV.onerror = XV => {
+          PV && PV(`Unable to load script '${VV}'`, XV)
+        }, IV.appendChild(SV)
+      }
+      static async LoadScriptAsync(VV, XV) {
+        return await new Promise(((PV, tV) => {
+          this.LoadScript(VV, (() => {
+            PV()
+          }), ((VV, XV) => {
+            tV(XV || new Error(VV))
+          }), XV)
+        }))
+      }
+      static ReadFileAsDataURL(VV, XV, PV) {
+        const tV = new FileReader,
+          fV = {
+            onCompleteObservable: new pV.b,
+            abort: () => tV.abort()
+          };
+        return tV.onloadend = () => {
+          fV.onCompleteObservable.notifyObservers(fV)
+        }, tV.onload = VV => {
+          XV(VV.target.result)
+        }, tV.onprogress = PV, tV.readAsDataURL(VV), fV
+      }
+      static ReadFile(VV, XV, PV, tV, pV) {
+        return (0, bV.p)(VV, XV, PV, tV, pV)
+      }
+      static FileAsURL(VV) {
+        const XV = new Blob([VV]);
+        return window.URL.createObjectURL(XV)
+      }
+      static Format(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        return VV.toFixed(XV)
+      }
+      static DeepCopy(VV, XV, PV, tV) {
+        SV.d.DeepCopy(VV, XV, PV, tV)
+      }
+      static IsEmpty(VV) {
+        for (const XV in VV)
+          if (Object.prototype.hasOwnProperty.call(VV, XV)) return !1;
+        return !0
+      }
+      static RegisterTopRootEvents(VV, XV) {
+        for (let tV = 0; tV < XV.length; tV++) {
+          const pV = XV[tV];
+          VV.addEventListener(pV.name, pV.handler, !1);
+          try {
+            window.parent && window.parent.addEventListener(pV.name, pV.handler, !1)
+          } catch (PV) {}
         }
-        getSimpleName() {
-          return "mouse"
+      }
+      static UnregisterTopRootEvents(VV, XV) {
+        for (let tV = 0; tV < XV.length; tV++) {
+          const pV = XV[tV];
+          VV.removeEventListener(pV.name, pV.handler);
+          try {
+            VV.parent && VV.parent.removeEventListener(pV.name, pV.handler)
+          } catch (PV) {}
         }
-      }, (() => {
-        const zF = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        jF = [(0, oF.I)()], pF = [(0, oF.I)()], (0, HF.i)(null, null, jF, {
-          kind: "field",
-          name: "buttons",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "buttons" in FF,
-            get: FF => FF.buttons,
-            set: (FF, jF) => {
-              FF.buttons = jF
-            }
-          },
-          metadata: zF
-        }, vF, WF), (0, HF.i)(null, null, pF, {
-          kind: "field",
-          name: "angularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "angularSensibility" in FF,
-            get: FF => FF.angularSensibility,
-            set: (FF, jF) => {
-              FF.angularSensibility = jF
-            }
-          },
-          metadata: zF
-        }, tF, KF), zF && Object.defineProperty(FF, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: zF
-        })
-      })(), FF
-    })();
-    tF.c.FreeCameraMouseInput = iF;
-    var lF = pF(42983);
-    let sF = (() => {
-      var FF;
-      let jF, pF, vF, WF = [],
-        tF = [],
-        KF = [],
-        CF = [],
-        iF = [],
-        sF = [];
-      return FF = class {
-        constructor() {
-          this.wheelPrecisionX = (0, HF.k)(this, WF, 3), this.wheelPrecisionY = ((0, HF.k)(this, tF), (0, HF.k)(this, KF, 3)), this.wheelPrecisionZ = ((0, HF.k)(this, CF), (0, HF.k)(this, iF, 3)), this.onChangedObservable = ((0, HF.k)(this, sF), new qF.d), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
-        }
-        attachControl(FF) {
-          FF = zF.l.BackCompatCameraNoPreventDefault(arguments), this._wheel = jF => {
-            if (jF.type !== gF.c.POINTERWHEEL) return;
-            const pF = jF.event,
-              HF = pF.deltaMode === lF.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * HF * pF.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * HF * pF.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * HF * pF.deltaZ / this._normalize, pF.preventDefault && (FF || pF.preventDefault())
-          }, this._observer = this.camera.TE()._inputManager._addCameraPointerObserver(this._wheel, gF.c.POINTERWHEEL)
-        }
-        detachControl() {
-          this._observer && (this.camera.TE()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
-        }
-        checkInputs() {
-          this.onChangedObservable.notifyObservers({
-            wheelDeltaX: this._wheelDeltaX,
-            wheelDeltaY: this._wheelDeltaY,
-            wheelDeltaZ: this._wheelDeltaZ
-          }), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0
-        }
-        getClassName() {
-          return "BaseCameraMouseWheelInput"
-        }
-        getSimpleName() {
-          return "mousewheel"
-        }
-      }, (() => {
-        const zF = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        jF = [(0, oF.I)()], pF = [(0, oF.I)()], vF = [(0, oF.I)()], (0, HF.i)(null, null, jF, {
-          kind: "field",
-          name: "wheelPrecisionX",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelPrecisionX" in FF,
-            get: FF => FF.wheelPrecisionX,
-            set: (FF, jF) => {
-              FF.wheelPrecisionX = jF
-            }
-          },
-          metadata: zF
-        }, WF, tF), (0, HF.i)(null, null, pF, {
-          kind: "field",
-          name: "wheelPrecisionY",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelPrecisionY" in FF,
-            get: FF => FF.wheelPrecisionY,
-            set: (FF, jF) => {
-              FF.wheelPrecisionY = jF
-            }
-          },
-          metadata: zF
-        }, KF, CF), (0, HF.i)(null, null, vF, {
-          kind: "field",
-          name: "wheelPrecisionZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelPrecisionZ" in FF,
-            get: FF => FF.wheelPrecisionZ,
-            set: (FF, jF) => {
-              FF.wheelPrecisionZ = jF
-            }
-          },
-          metadata: zF
-        }, iF, sF), zF && Object.defineProperty(FF, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: zF
-        })
-      })(), FF
-    })();
-    var ZF;
-    ! function(FF) {
-      FF[FF.MoveRelative = 0] = "MoveRelative", FF[FF.RotateRelative = 1] = "RotateRelative", FF[FF.MoveScene = 2] = "MoveScene"
-    }(ZF || (ZF = {}));
-    let yF = (() => {
-      var FF;
-      let jF, pF, WF, tF, KF, zF, CF, qF, gF, iF = sF,
-        lF = [];
-      return FF = class extends iF {
-        constructor() {
-          super(...arguments), this.camera = (0, HF.k)(this, lF), this._moveRelative = vF.q.Zero(), this._rotateRelative = vF.q.Zero(), this._moveScene = vF.q.Zero(), this._wheelXAction = ZF.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = ZF.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
-        }
-        getClassName() {
-          return "FreeCameraMouseWheelInput"
-        }
-        set wheelXMoveRelative(FF) {
-          null === FF && this._wheelXAction !== ZF.MoveRelative || (this._wheelXAction = ZF.MoveRelative, this._wheelXActionCoordinate = FF)
-        }
-        get wheelXMoveRelative() {
-          return this._wheelXAction !== ZF.MoveRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveRelative(FF) {
-          null === FF && this._wheelYAction !== ZF.MoveRelative || (this._wheelYAction = ZF.MoveRelative, this._wheelYActionCoordinate = FF)
-        }
-        get wheelYMoveRelative() {
-          return this._wheelYAction !== ZF.MoveRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveRelative(FF) {
-          null === FF && this._wheelZAction !== ZF.MoveRelative || (this._wheelZAction = ZF.MoveRelative, this._wheelZActionCoordinate = FF)
-        }
-        get wheelZMoveRelative() {
-          return this._wheelZAction !== ZF.MoveRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXRotateRelative(FF) {
-          null === FF && this._wheelXAction !== ZF.RotateRelative || (this._wheelXAction = ZF.RotateRelative, this._wheelXActionCoordinate = FF)
-        }
-        get wheelXRotateRelative() {
-          return this._wheelXAction !== ZF.RotateRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYRotateRelative(FF) {
-          null === FF && this._wheelYAction !== ZF.RotateRelative || (this._wheelYAction = ZF.RotateRelative, this._wheelYActionCoordinate = FF)
-        }
-        get wheelYRotateRelative() {
-          return this._wheelYAction !== ZF.RotateRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZRotateRelative(FF) {
-          null === FF && this._wheelZAction !== ZF.RotateRelative || (this._wheelZAction = ZF.RotateRelative, this._wheelZActionCoordinate = FF)
-        }
-        get wheelZRotateRelative() {
-          return this._wheelZAction !== ZF.RotateRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXMoveScene(FF) {
-          null === FF && this._wheelXAction !== ZF.MoveScene || (this._wheelXAction = ZF.MoveScene, this._wheelXActionCoordinate = FF)
-        }
-        get wheelXMoveScene() {
-          return this._wheelXAction !== ZF.MoveScene ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveScene(FF) {
-          null === FF && this._wheelYAction !== ZF.MoveScene || (this._wheelYAction = ZF.MoveScene, this._wheelYActionCoordinate = FF)
-        }
-        get wheelYMoveScene() {
-          return this._wheelYAction !== ZF.MoveScene ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveScene(FF) {
-          null === FF && this._wheelZAction !== ZF.MoveScene || (this._wheelZAction = ZF.MoveScene, this._wheelZActionCoordinate = FF)
-        }
-        get wheelZMoveScene() {
-          return this._wheelZAction !== ZF.MoveScene ? null : this._wheelZActionCoordinate
-        }
-        checkInputs() {
-          if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.OjF(0), this._rotateRelative.OjF(0), this._moveScene.OjF(0), this._updateCamera(), this.camera.TE().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const FF = vF.e.Zero();
-          this.camera.getViewMatrix().invertToRef(FF);
-          const jF = vF.q.Zero();
-          vF.q.TransformNormalToRef(this._moveRelative, FF, jF), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(jF), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
-        }
-        _updateCamera() {
-          this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
-        }
-        _updateCameraProperty(FF, jF, pF) {
-          if (0 === FF) return;
-          if (null === jF || null === pF) return;
-          let HF = null;
-          switch (jF) {
-            case ZF.MoveRelative:
-              HF = this._moveRelative;
-              break;
-            case ZF.RotateRelative:
-              HF = this._rotateRelative;
-              break;
-            case ZF.MoveScene:
-              HF = this._moveScene
+      }
+      static async DumpFramebuffer(VV, XV, PV, tV) {
+        throw (0, jV.l)("DumpTools")
+      }
+      static DumpData(VV, XV, PV, tV) {
+        throw (0, jV.l)("DumpTools")
+      }
+      static async DumpDataAsync(VV, XV, PV) {
+        throw (0, jV.l)("DumpTools")
+      }
+      static _IsOffScreenCanvas(VV) {
+        return void 0 !== VV.convertToBlob
+      }
+      static ToBlob(VV, XV) {
+        let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          pV = arguments.length > 3 ? arguments[3] : void 0;
+        tV._IsOffScreenCanvas(VV) || VV.toBlob || (VV.toBlob = function(VV, XV, PV) {
+          setTimeout((() => {
+            const tV = atob(this.toDataURL(XV, PV).split(",")[1]),
+              pV = tV.length,
+              fV = new Uint8Array(pV);
+            for (let VV = 0; VV < pV; VV++) fV[VV] = tV.charCodeAt(VV);
+            VV(new Blob([fV]))
+          }))
+        }), tV._IsOffScreenCanvas(VV) ? VV.convertToBlob({
+          type: PV,
+          quality: pV
+        }).then((VV => XV(VV))) : VV.toBlob((function(VV) {
+          XV(VV)
+        }), PV, pV)
+      }
+      static DownloadBlob(VV, XV) {
+        if ("download" in document.createElement("a")) {
+          if (!XV) {
+            const VV = new Date;
+            XV = "screenshot_" + ((VV.getFullYear() + "-" + (VV.getMonth() + 1)).slice(2) + "-" + VV.getDate() + "_" + VV.getHours() + "-" + ("0" + VV.getMinutes()).slice(-2)) + ".png"
           }
-          switch (pF) {
-            case 0:
-              HF.set(FF, 0, 0);
-              break;
-            case 1:
-              HF.set(0, FF, 0);
-              break;
-            case 2:
-              HF.set(0, 0, FF)
-          }
+          tV.Download(VV, XV)
+        } else if (VV && "undefined" !== typeof URL) {
+          const XV = URL.createObjectURL(VV),
+            PV = window.open("");
+          if (!PV) return;
+          const tV = PV.document.createElement("img");
+          tV.onload = function() {
+            URL.revokeObjectURL(XV)
+          }, tV.src = XV, PV.document.body.appendChild(tV)
         }
-      }, (() => {
-        const vF = "function" === typeof Symbol && Symbol.metadata ? Object.create(iF[Symbol.metadata] ?? null) : void 0;
-        jF = [(0, oF.I)()], pF = [(0, oF.I)()], WF = [(0, oF.I)()], tF = [(0, oF.I)()], KF = [(0, oF.I)()], zF = [(0, oF.I)()], CF = [(0, oF.I)()], qF = [(0, oF.I)()], gF = [(0, oF.I)()], (0, HF.i)(FF, null, jF, {
-          kind: "setter",
-          name: "wheelXMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelXMoveRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelXMoveRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, pF, {
-          kind: "setter",
-          name: "wheelYMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelYMoveRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelYMoveRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, WF, {
-          kind: "setter",
-          name: "wheelZMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelZMoveRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelZMoveRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, tF, {
-          kind: "setter",
-          name: "wheelXRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelXRotateRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelXRotateRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, KF, {
-          kind: "setter",
-          name: "wheelYRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelYRotateRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelYRotateRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, zF, {
-          kind: "setter",
-          name: "wheelZRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelZRotateRelative" in FF,
-            set: (FF, jF) => {
-              FF.wheelZRotateRelative = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, CF, {
-          kind: "setter",
-          name: "wheelXMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelXMoveScene" in FF,
-            set: (FF, jF) => {
-              FF.wheelXMoveScene = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, qF, {
-          kind: "setter",
-          name: "wheelYMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelYMoveScene" in FF,
-            set: (FF, jF) => {
-              FF.wheelYMoveScene = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), (0, HF.i)(FF, null, gF, {
-          kind: "setter",
-          name: "wheelZMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "wheelZMoveScene" in FF,
-            set: (FF, jF) => {
-              FF.wheelZMoveScene = jF
-            }
-          },
-          metadata: vF
-        }, null, lF), vF && Object.defineProperty(FF, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: vF
-        })
-      })(), FF
-    })();
-    tF.c.FreeCameraMouseWheelInput = yF;
-    let JF = (() => {
-      var FF;
-      let jF, pF, WF = [],
-        tF = [],
-        KF = [],
-        CF = [];
-      return FF = class {
-        constructor() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = FF, this.touchAngularSensibility = (0, HF.k)(this, WF, 2e5), this.touchMoveSensibility = ((0, HF.k)(this, tF), (0, HF.k)(this, KF, 250)), this.singleFingerRotate = ((0, HF.k)(this, CF), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = zF.l.IsSafari()
-        }
-        attachControl(FF) {
-          FF = zF.l.BackCompatCameraNoPreventDefault(arguments);
-          let jF = null;
-          if (void 0 === this._pointerInput && (this._onLostFocus = () => {
-              this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = pF => {
-              const HF = pF.event,
-                oF = "mouse" === HF.pointerType || this._isSafari && "undefined" === typeof HF.pointerType;
-              if (this.allowMouse || !oF)
-                if (pF.type === gF.c.POINTERDOWN) {
-                  if (FF || HF.preventDefault(), this._pointerPressed.push(HF.pointerId), 1 !== this._pointerPressed.length) return;
-                  jF = {
-                    x: HF.clientX,
-                    y: HF.clientY
-                  }
-                } else if (pF.type === gF.c.POINTERUP) {
-                FF || HF.preventDefault();
-                const pF = this._pointerPressed.indexOf(HF.pointerId);
-                if (-1 === pF) return;
-                if (this._pointerPressed.splice(pF, 1), 0 != pF) return;
-                jF = null, this._offsetX = null, this._offsetY = null
-              } else if (pF.type === gF.c.POINTERMOVE) {
-                if (FF || HF.preventDefault(), !jF) return;
-                if (0 != this._pointerPressed.indexOf(HF.pointerId)) return;
-                this._offsetX = HF.clientX - jF.x, this._offsetY = -(HF.clientY - jF.y)
+      }
+      static EncodeScreenshotCanvasData(VV, XV) {
+        let PV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          pV = arguments.length > 3 ? arguments[3] : void 0,
+          fV = arguments.length > 4 ? arguments[4] : void 0;
+        if ("string" !== typeof pV && XV) {
+          if (XV) {
+            if (tV._IsOffScreenCanvas(VV)) return void VV.convertToBlob({
+              type: PV,
+              quality: fV
+            }).then((VV => {
+              const PV = new FileReader;
+              PV.readAsDataURL(VV), PV.onloadend = () => {
+                const VV = PV.result;
+                XV(VV)
               }
-            }), this._observer = this.camera.TE()._inputManager._addCameraPointerObserver(this._pointerInput, gF.c.POINTERDOWN | gF.c.POINTERUP | gF.c.POINTERMOVE), this._onLostFocus) {
-            const FF = this.camera.Gl().getInputElement();
-            FF && FF.addEventListener("blur", this._onLostFocus)
+            }));
+            const pV = VV.toDataURL(PV, fV);
+            XV(pV)
           }
+        } else this.ToBlob(VV, (function(VV) {
+          VV && tV.DownloadBlob(VV, pV), XV && XV("")
+        }), PV, fV)
+      }
+      static Download(VV, XV) {
+        if ("undefined" === typeof URL) return;
+        const PV = window.URL.createObjectURL(VV),
+          tV = document.createElement("a");
+        document.body.appendChild(tV), tV.style.display = "none", tV.href = PV, tV.download = XV, tV.addEventListener("click", (() => {
+          tV.parentElement && tV.parentElement.removeChild(tV)
+        })), tV.click(), window.URL.revokeObjectURL(PV)
+      }
+      static BackCompatCameraNoPreventDefault(VV) {
+        return "boolean" === typeof VV[0] ? VV[0] : "boolean" === typeof VV[1] && VV[1]
+      }
+      static CreateScreenshot(VV, XV, PV, tV) {
+        throw (0, jV.l)("ScreenshotTools")
+      }
+      static async CreateScreenshotAsync(VV, XV, PV) {
+        throw (0, jV.l)("ScreenshotTools")
+      }
+      static CreateScreenshotUsingRenderTarget(VV, XV, PV, tV) {
+        throw (0, jV.l)("ScreenshotTools")
+      }
+      static async CreateScreenshotUsingRenderTargetAsync(VV, XV, PV) {
+        throw (0, jV.l)("ScreenshotTools")
+      }
+      static RandomId() {
+        return (0, TV.b)()
+      }
+      static IsBase64(VV) {
+        return (0, bV.j)(VV)
+      }
+      static DecodeBase64(VV) {
+        return (0, bV.d)(VV)
+      }
+      static get errorsCount() {
+        return IV.d.errorsCount
+      }
+      static Log(VV) {
+        IV.d.Log(VV)
+      }
+      static Warn(VV) {
+        IV.d.Warn(VV)
+      }
+      static Error(VV) {
+        IV.d.Error(VV)
+      }
+      static get LogCache() {
+        return IV.d.LogCache
+      }
+      static ClearLogCache() {
+        IV.d.ClearLogCache()
+      }
+      static set LogLevels(VV) {
+        IV.d.LogLevels = VV
+      }
+      static set PerformanceLogLevel(VV) {
+        (VV & tV.PerformanceUserMarkLogLevel) !== tV.PerformanceUserMarkLogLevel ? (VV & tV.PerformanceConsoleLogLevel) !== tV.PerformanceConsoleLogLevel ? (tV.StartPerformanceCounter = tV._StartPerformanceCounterDisabled, tV.EndPerformanceCounter = tV._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), tV.StartPerformanceCounter = tV._StartMarkNative, tV.EndPerformanceCounter = tV._EndMarkNative) : (tV.StartPerformanceCounter = tV._StartPerformanceConsole, tV.EndPerformanceCounter = tV._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), tV.StartPerformanceCounter = tV._StartMarkNative, tV.EndPerformanceCounter = tV._EndMarkNative) : (tV.StartPerformanceCounter = tV._StartUserMark, tV.EndPerformanceCounter = tV._EndUserMark)
+      }
+      static _StartPerformanceCounterDisabled(VV, XV) {}
+      static _EndPerformanceCounterDisabled(VV, XV) {}
+      static _StartUserMark(VV) {
+        let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!tV._Performance) {
+          if (!(0, fV.k)()) return;
+          tV._Performance = window.performance
         }
-        detachControl() {
-          if (this._pointerInput) {
-            if (this._observer && (this.camera.TE()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const FF = this.camera.Gl().getInputElement();
-              FF && FF.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+        XV && tV._Performance.mark && tV._Performance.mark(VV + "-Begin")
+      }
+      static _EndUserMark(VV) {
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && tV._Performance.mark && (tV._Performance.mark(VV + "-End"), tV._Performance.measure(VV, VV + "-Begin", VV + "-End"))
+      }
+      static _StartPerformanceConsole(VV) {
+        let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        XV && (tV._StartUserMark(VV, XV), console.time && console.time(VV))
+      }
+      static _EndPerformanceConsole(VV) {
+        let XV = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        XV && (tV._EndUserMark(VV, XV), console.timeEnd(VV))
+      }
+      static _StartMarkNative(VV) {
+        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
+          if (tV._NativePerformanceCounterHandles.has(VV)) tV.Warn(`Performance counter with name ${VV} is already started.`);
+          else {
+            const XV = _native.startPerformanceCounter(VV);
+            tV._NativePerformanceCounterHandles.set(VV, XV)
+          }
+      }
+      static _EndMarkNative(VV) {
+        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
+          const XV = tV._NativePerformanceCounterHandles.get(VV);
+          XV ? (_native.endPerformanceCounter(XV), tV._NativePerformanceCounterHandles.delete(VV)) : tV.Warn(`Performance counter with name ${VV} was not started.`)
+        }
+      }
+      static get Now() {
+        return gV.d.Now
+      }
+      static GetClassName(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          PV = null;
+        if (!XV && VV.getClassName) PV = VV.getClassName();
+        else {
+          if (VV instanceof Object) {
+            PV = (XV ? VV : Object.getPrototypeOf(VV)).constructor.__bjsclassName__
+          }
+          PV || (PV = typeof VV)
+        }
+        return PV
+      }
+      static First(VV, XV) {
+        for (const PV of VV)
+          if (XV(PV)) return PV;
+        return null
+      }
+      static getFullClassName(VV) {
+        let XV = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          PV = null,
+          tV = null;
+        if (!XV && VV.getClassName) PV = VV.getClassName();
+        else {
+          if (VV instanceof Object) {
+            const pV = XV ? VV : Object.getPrototypeOf(VV);
+            PV = pV.constructor.__bjsclassName__, tV = pV.constructor.__bjsmoduleName__
+          }
+          PV || (PV = typeof VV)
+        }
+        return PV ? (null != tV ? tV + "." : "") + PV : null
+      }
+      static async DelayAsync(VV) {
+        await new Promise((XV => {
+          setTimeout((() => {
+            XV()
+          }), VV)
+        }))
+      }
+      static IsSafari() {
+        return !!(0, fV.h)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
+      }
+    }
+
+    function eV(VV, XV) {
+      return PV => {
+        PV.__bjsclassName__ = VV, PV.__bjsmoduleName__ = null != XV ? XV : null
+      }
+    }
+    tV = nV, nV.AssetBaseUrl = "", nV.UseCustomRequestHeaders = !1, nV.CustomRequestHeaders = ZV.e.CustomRequestHeaders, nV.GetDOMTextContent = fV.d, nV._DefaultCdnUrl = "https://cdn.babylonjs.com", nV._CdnVersion = "9.28.0", nV._DefaultAssetsUrl = "https://assets.babylonjs.com/core", nV.LoadScript = "undefined" === typeof _native ? tV._LoadScriptWeb : tV._LoadScriptNative, nV.GetAbsoluteUrl = "object" === typeof document ? VV => {
+      const XV = document.createElement("a");
+      return XV.href = VV, XV.href
+    } : "function" === typeof URL && "object" === typeof location ? VV => new URL(VV, location.origin).href : () => {
+      throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
+    }, nV.NoneLogLevel = IV.d.NoneLogLevel, nV.MessageLogLevel = IV.d.MessageLogLevel, nV.WarningLogLevel = IV.d.WarningLogLevel, nV.ErrorLogLevel = IV.d.ErrorLogLevel, nV.AllLogLevel = IV.d.AllLogLevel, nV.IsWindowObjectExist = fV.k, nV.PerformanceNoneLogLevel = 0, nV.PerformanceUserMarkLogLevel = 1, nV.PerformanceConsoleLogLevel = 2, nV._NativePerformanceCounterHandles = new Map, nV.StartPerformanceCounter = tV._StartPerformanceCounterDisabled, nV.EndPerformanceCounter = tV._EndPerformanceCounterDisabled;
+    class sV {
+      constructor(VV, XV, PV) {
+        let tV = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.iterations = VV, this.index = tV - 1, this._done = !1, this._fn = XV, this._successCallback = PV
+      }
+      executeNext() {
+        this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
+      }
+      breakLoop() {
+        this._done = !0, this._successCallback()
+      }
+      static Run(VV, XV, PV) {
+        const tV = new sV(VV, XV, PV, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
+        return tV.executeNext(), tV
+      }
+      static SyncAsyncForLoop(VV, XV, PV, tV, pV) {
+        let fV = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        return sV.Run(Math.ceil(VV / XV), (tV => {
+          pV && pV() ? tV.breakLoop() : setTimeout((() => {
+            for (let fV = 0; fV < XV; ++fV) {
+              const IV = tV.index * XV + fV;
+              if (IV >= VV) break;
+              if (PV(IV), pV && pV()) {
+                tV.breakLoop();
+                break
+              }
             }
-            this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
-          }
-        }
-        checkInputs() {
-          if (null === this._offsetX || null === this._offsetY) return;
-          if (0 === this._offsetX && 0 === this._offsetY) return;
-          const FF = this.camera,
-            jF = FF.movement.input,
-            pF = jF.getEntry("touch", "rotate"),
-            HF = jF.getEntry("touch", "translate"),
-            oF = FF._calculateHandednessMultiplier(),
-            WF = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (pF) {
-            const jF = pF.sensitivity ?? 1 / this.touchAngularSensibility;
-            FF.cameraRotation.y = this._offsetX * oF * jF, WF && (FF.cameraRotation.x = -this._offsetY * oF * jF)
-          }
-          if (!WF && HF) {
-            const jF = FF._computeLocalCameraSpeed(),
-              pF = HF.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              oF = vF.m.wl[0];
-            oF.FpF(0, 0, jF * this._offsetY * pF), vF.e.RotationYawPitchRollToRef(FF.rotation.y, FF.rotation.x, 0, FF._cameraRotationMatrix), vF.q.TransformCoordinatesToRef(oF, FF._cameraRotationMatrix, oF), FF.cameraDirection.addInPlace(oF)
-          }
-        }
-        getClassName() {
-          return "FreeCameraTouchInput"
-        }
-        getSimpleName() {
-          return "touch"
-        }
-      }, (() => {
-        const vF = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        jF = [(0, oF.I)()], pF = [(0, oF.I)()], (0, HF.i)(null, null, jF, {
-          kind: "field",
-          name: "touchAngularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "touchAngularSensibility" in FF,
-            get: FF => FF.touchAngularSensibility,
-            set: (FF, jF) => {
-              FF.touchAngularSensibility = jF
-            }
-          },
-          metadata: vF
-        }, WF, tF), (0, HF.i)(null, null, pF, {
-          kind: "field",
-          name: "touchMoveSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: FF => "touchMoveSensibility" in FF,
-            get: FF => FF.touchMoveSensibility,
-            set: (FF, jF) => {
-              FF.touchMoveSensibility = jF
-            }
-          },
-          metadata: vF
-        }, KF, CF), vF && Object.defineProperty(FF, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: vF
-        })
-      })(), FF
-    })();
-    tF.c.FreeCameraTouchInput = JF;
-    var RF, DF, hF, bF = pF(42697);
-    class OF extends tF.g {
-      constructor(FF) {
-        super(FF), this._mouseInput = null, this._mouseWheelInput = null
+            tV.executeNext()
+          }), fV)
+        }), tV)
       }
-      addKeyboard() {
-        return this.add(new CF), this
-      }
-      addMouse() {
-        let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new iF(FF), this.add(this._mouseInput)), this
-      }
-      removeMouse() {
-        return this._mouseInput && this.remove(this._mouseInput), this
-      }
-      addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new yF, this.add(this._mouseWheelInput)), this
-      }
-      removeMouseWheel() {
-        return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
-      }
-      addTouch() {
-        return this.add(new JF), this
-      }
-      clear() {
-        super.clear(), this._mouseInput = null
-      }
-    }(RF = OF.prototype).addDeviceOrientation ?? (RF.addDeviceOrientation = (0, bF.k)("FreeCameraInputsManager", "addDeviceOrientation")), (DF = OF.prototype).addVirtualJoystick ?? (DF.addVirtualJoystick = (0, bF.k)("FreeCameraInputsManager", "addVirtualJoystick")), (hF = OF.prototype).addGamepad ?? (hF.addGamepad = (0, bF.k)("FreeCameraInputsManager", "addGamepad"));
-    var YF = pF(42709),
-      XF = pF(39443);
-    let QF = (() => {
-        var FF;
-        let jF, pF, tF, KF, CF = WF.h,
-          qF = [],
-          gF = [],
-          iF = [],
-          lF = [],
-          sF = [],
-          ZF = [],
-          yF = [],
-          JF = [];
-        return FF = class extends CF {
-          get angularSensibility() {
-            const FF = this.inputs.attached.mouse;
-            return FF ? FF.angularSensibility : 0
-          }
-          set angularSensibility(FF) {
-            const jF = this.inputs.attached.mouse;
-            jF && (jF.angularSensibility = FF)
-          }
-          get keysUp() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysUp : []
-          }
-          set keysUp(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysUp = FF)
-          }
-          get keysUpward() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysUpward : []
-          }
-          set keysUpward(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysUpward = FF)
-          }
-          get keysDown() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysDown : []
-          }
-          set keysDown(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysDown = FF)
-          }
-          get keysDownward() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysDownward : []
-          }
-          set keysDownward(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysDownward = FF)
-          }
-          get keysLeft() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysLeft : []
-          }
-          set keysLeft(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysLeft = FF)
-          }
-          get keysRight() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysRight : []
-          }
-          set keysRight(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysRight = FF)
-          }
-          get keysRotateLeft() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysRotateLeft : []
-          }
-          set keysRotateLeft(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysRotateLeft = FF)
-          }
-          get keysRotateRight() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysRotateRight : []
-          }
-          set keysRotateRight(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysRotateRight = FF)
-          }
-          get keysRotateUp() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysRotateUp : []
-          }
-          set keysRotateUp(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysRotateUp = FF)
-          }
-          get keysRotateDown() {
-            const FF = this.inputs.attached.keyboard;
-            return FF ? FF.keysRotateDown : []
-          }
-          set keysRotateDown(FF) {
-            const jF = this.inputs.attached.keyboard;
-            jF && (jF.keysRotateDown = FF)
-          }
-          constructor(FF, jF, pF) {
-            var oF;
-            super(FF, jF, pF, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), oF = this, this.ellipsoid = (0, HF.k)(this, qF, new vF.q(.5, 1, .5)), this.ellipsoidOffset = ((0, HF.k)(this, gF), (0, HF.k)(this, iF, new vF.q(0, 0, 0))), this.checkCollisions = ((0, HF.k)(this, lF), (0, HF.k)(this, sF, !1)), this.applyGravity = ((0, HF.k)(this, ZF), (0, HF.k)(this, yF, !1)), this.inputs = (0, HF.k)(this, JF), this._needMoveForGravity = !1, this._oldPosition = vF.q.Zero(), this._diffPosition = vF.q.Zero(), this._newPosition = vF.q.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(FF, jF) {
-              let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              oF._newPosition.wT(jF), oF._newPosition.subtractToRef(oF._oldPosition, oF._diffPosition), oF._diffPosition.length() > YF.b.CollisionsEpsilon && (oF.position.addToRef(oF._diffPosition, oF._deferredPositionUpdate), oF._deferOnly ? oF._deferredUpdated = !0 : oF.position.wT(oF._deferredPositionUpdate), oF.Eg && pF && oF.Eg(pF))
-            }, this.inputs = new OF(this), this.inputs.addKeyboard().addMouse()
-          }
-          attachControl(FF, jF) {
-            jF = zF.l.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(jF)
-          }
-          detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new vF.q(0, 0, 0), this.cameraRotation = new vF.o(0, 0)
-          }
-          get collisionMask() {
-            return this._collisionMask
-          }
-          set collisionMask(FF) {
-            this._collisionMask = isNaN(FF) ? -1 : FF
-          }
-          _collideWithWorld(FF) {
-            let jF;
-            jF = this.parent ? vF.q.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, jF.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const pF = this.TE().collisionCoordinator;
-            this._collider || (this._collider = pF.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let HF = FF;
-            this.applyGravity && (HF = FF.add(this.TE().gravity)), pF.getNewPosition(this._oldPosition, HF, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
-          }
-          _checkInputs() {
-            this._localDirection || (this._localDirection = vF.q.Zero(), this._transformedDirection = vF.q.Zero()), this.inputs.checkInputs(), super._checkInputs()
-          }
-          set needMoveForGravity(FF) {
-            this._needMoveForGravity = FF
-          }
-          get needMoveForGravity() {
-            return this._needMoveForGravity
-          }
-          _decideIfNeedsToMove() {
-            return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
-          }
-          _updatePosition() {
-            this.checkCollisions && this.TE().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
-          }
-          dispose() {
-            this.inputs.clear(), super.dispose()
-          }
-          getClassName() {
-            return "FreeCamera"
-          }
-        }, (() => {
-          const vF = "function" === typeof Symbol && Symbol.metadata ? Object.create(CF[Symbol.metadata] ?? null) : void 0;
-          jF = [(0, oF.F)()], pF = [(0, oF.F)()], tF = [(0, oF.I)()], KF = [(0, oF.I)()], (0, HF.i)(null, null, jF, {
-            kind: "field",
-            name: "ellipsoid",
-            static: !1,
-            private: !1,
-            access: {
-              has: FF => "ellipsoid" in FF,
-              get: FF => FF.ellipsoid,
-              set: (FF, jF) => {
-                FF.ellipsoid = jF
-              }
-            },
-            metadata: vF
-          }, qF, gF), (0, HF.i)(null, null, pF, {
-            kind: "field",
-            name: "ellipsoidOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: FF => "ellipsoidOffset" in FF,
-              get: FF => FF.ellipsoidOffset,
-              set: (FF, jF) => {
-                FF.ellipsoidOffset = jF
-              }
-            },
-            metadata: vF
-          }, iF, lF), (0, HF.i)(null, null, tF, {
-            kind: "field",
-            name: "checkCollisions",
-            static: !1,
-            private: !1,
-            access: {
-              has: FF => "checkCollisions" in FF,
-              get: FF => FF.checkCollisions,
-              set: (FF, jF) => {
-                FF.checkCollisions = jF
-              }
-            },
-            metadata: vF
-          }, sF, ZF), (0, HF.i)(null, null, KF, {
-            kind: "field",
-            name: "applyGravity",
-            static: !1,
-            private: !1,
-            access: {
-              has: FF => "applyGravity" in FF,
-              get: FF => FF.applyGravity,
-              set: (FF, jF) => {
-                FF.applyGravity = jF
-              }
-            },
-            metadata: vF
-          }, yF, JF), vF && Object.defineProperty(FF, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: vF
-          })
-        })(), FF
-      })(),
-      mF = !1;
-    mF || (mF = !0, (0, XF.d)("BABYLON.FreeCamera", QF))
+    }
+    let YV = !1;
+
+    function UV() {
+      YV || (YV = !0, nV.Mix = wV.f, nV.IsExponentOfTwo = wV.d, cV.c.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

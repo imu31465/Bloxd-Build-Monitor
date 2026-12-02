@@ -1,88 +1,62 @@
 export const id = 693;
 export const ids = [693];
 export const modules = {
-  65820: (FF, jF, pF) => {
-    function HF(FF) {
-      return FF.features.has("timestamp-query")
+  65962: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      applyLightFoOffset: () => IV,
+      getFloatingOriginOffset: () => pV,
+      lightFoVersion: () => fV,
+      wrapRenderableForFO: () => SV
+    });
+    var tV = PV(55501);
+
+    function pV(VV) {
+      const XV = VV.camera;
+      if (!XV) return {
+        x: 0,
+        y: 0,
+        z: 0
+      };
+      const PV = XV.worldMatrix;
+      return {
+        x: PV[12],
+        y: PV[13],
+        z: PV[14]
+      }
     }
 
-    function oF(FF) {
-      return HF(FF) ? {
-        device: FF,
-        markerPipeline: FF.createComputePipeline({
-          layout: "auto",
-          compute: {
-            module: FF.createShaderModule({
-              code: "@compute @workgroup_size(1) fn main() {}"
-            }),
-            entryPoint: "main"
-          }
-        }),
-        querySet: FF.createQuerySet({
-          type: "timestamp",
-          count: 2
-        }),
-        resolveBuf: FF.createBuffer({
-          size: 16,
-          usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
-        }),
-        pool: [],
-        lastMs: 0,
-        inFlight: 0
-      } : null
+    function fV(VV) {
+      return VV.camera ? VV.camera.worldMatrixVersion : 0
     }
 
-    function vF(FF, jF) {
-      const pF = jF.beginComputePass({
-        timestampWrites: {
-          querySet: FF.querySet,
-          beginningOfPassWriteIndex: 0
+    function IV(VV, XV) {
+      const PV = XV.camera?.worldMatrix;
+      if (!PV) return;
+      const pV = PV[12],
+        fV = PV[13],
+        IV = PV[14];
+      let SV = 0;
+      for (const gV of XV.lights) {
+        if (SV >= tV.b) break;
+        if (!gV._writeLightUbo) continue;
+        const XV = 4 + 16 * SV,
+          PV = VV[XV + 3];
+        if (0 === PV || 2 === PV) {
+          const PV = gV.worldMatrix;
+          VV[XV] = PV[12] - pV, VV[XV + 1] = PV[13] - fV, VV[XV + 2] = PV[14] - IV
         }
-      });
-      pF.setPipeline(FF.markerPipeline), pF.dispatchWorkgroups(1), pF.end()
+        SV++
+      }
     }
 
-    function WF(FF, jF) {
-      const pF = jF.beginComputePass({
-        timestampWrites: {
-          querySet: FF.querySet,
-          endOfPassWriteIndex: 1
-        }
-      });
-      pF.setPipeline(FF.markerPipeline), pF.dispatchWorkgroups(1), pF.end()
+    function SV(VV, XV, PV) {
+      let tV = -1;
+      return () => {
+        const pV = XV.camera ? XV.camera.worldMatrixVersion : -1;
+        pV !== tV && (PV(), tV = pV), VV()
+      }
     }
-
-    function tF(FF) {
-      if (FF.inFlight > 3) return;
-      const jF = FF.device,
-        pF = FF.pool.pop() ?? jF.createBuffer({
-          size: 16,
-          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
-        }),
-        HF = jF.createCommandEncoder();
-      HF.resolveQuerySet(FF.querySet, 0, 2, FF.resolveBuf, 0), HF.copyBufferToBuffer(FF.resolveBuf, 0, pF, 0, 16), jF.queue.submit([HF.finish()]), FF.inFlight++, pF.mapAsync(GPUMapMode.READ).then((() => {
-        const jF = new BigInt64Array(pF.getMappedRange()),
-          HF = Number(jF[1] - jF[0]) / 1e6;
-        HF >= 0 && HF < 5e3 && (FF.lastMs = FF.lastMs > 0 ? .8 * FF.lastMs + .2 * HF : HF), pF.unmap(), FF.pool.push(pF), FF.inFlight--
-      }), (() => {
-        FF.inFlight--
-      }))
-    }
-
-    function KF(FF) {
-      FF.querySet.destroy(), FF.resolveBuf.destroy();
-      for (const jF of FF.pool) jF.destroy();
-      FF.pool.length = 0
-    }
-    pF.r(jF), pF.d(jF, {
-      createGpuFrameTimer: () => oF,
-      destroyGpuFrameTimer: () => KF,
-      gpuFrameTimerBegin: () => vF,
-      gpuFrameTimerEnd: () => WF,
-      gpuFrameTimerResolve: () => tF,
-      gpuTimingSupportedFor: () => HF
-    })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

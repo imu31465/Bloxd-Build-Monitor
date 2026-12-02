@@ -1,58 +1,55 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  8070: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      CoolMathGamesSdkAdaptor: () => vF
+  8234: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      AdsenseForGamesSdkAdaptor: () => fV
     });
-    var HF = pF(1516),
-      oF = pF(1291);
-    class vF extends HF.c {
+    var tV = PV(1553),
+      pV = PV(1319);
+    class fV extends tV.e {
       constructor() {
-        super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
-          console.error("adBreakStartCallback not set")
-        }, this.adBreakCompleteCallback = () => {
-          console.error("adBreakCompleteCallback not set")
-        }, document.addEventListener("adBreakStart", this.doAdBreakStart.bind(this)), document.addEventListener("adBreakComplete", this.doAdBreakComplete.bind(this))
-      }
-      doAdBreakStart() {
-        this.adBreakStartCallback();
-        const FF = document.getElementsByClassName("ads-popup");
-        for (const jF of FF) jF instanceof HTMLElement && (jF.style.position = "fixed")
-      }
-      doAdBreakComplete() {
-        this.adBreakCompleteCallback()
+        super(), this.name = "adsense"
       }
       static async setup() {
-        return await (0, oF.e)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, oF.e)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new vF
+        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(VV) {
+          window.adsbygoogle.push(VV)
+        }, window.adConfig({
+          preloadAdBreaks: "on",
+          sound: "on",
+          onReady: () => {
+            console.log("adsense for games ready")
+          }
+        }), await (0, pV.e)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
+          "data-ad-client": "ca-pub-5991928098122027",
+          "data-ad-frequency-hint": "120s",
+          type: "text/javascript"
+        }), console.log("Loaded adsense for games"), new fV
       }
-      playVideoAd(FF, jF) {
-        this.adBreakStartCallback = () => {
-          console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
-            preventMovement: !0
-          })
-        }, this.adBreakCompleteCallback = () => {
-          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), FF()
-        }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
+      playVideoAd(VV, XV) {
+        console.log("playPreroll requested");
+        let PV = !1;
+        const tV = setTimeout((() => {
+          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), PV = !0, VV()
+        }), 3e3);
+        window.adBreak({
+          type: "video_start" === XV ? "start" : "next",
+          name: XV,
+          beforeAd: () => {
+            console.log("beforeAd called"), clearTimeout(tV), window.adStartSoPause(null, {
+              preventMovement: !0
+            })
+          },
+          afterAd: () => {
+            console.log("afterAd called"), window.adCompleteSoResume()
+          },
+          adBreakDone: XV => {
+            console.log("adBreakDone called", XV), clearTimeout(tV), PV || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), VV())
+          }
+        })
       }
-      onGameplayStart() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameplayStop() {}
-      onGameEntered() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
-      }
-      onGameExited() {}
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

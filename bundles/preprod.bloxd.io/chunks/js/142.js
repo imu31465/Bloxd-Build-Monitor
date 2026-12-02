@@ -1,68 +1,68 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  7850: (FF, jF, pF) => {
-    pF.d(jF, {
-      WorldCodeAiChatGptNotice: () => iF,
-      WorldCodeAiDeepSeekNotice: () => gF,
-      WorldCodeAiMistralNotice: () => qF,
-      d: () => WF,
-      e: () => CF,
-      i: () => zF,
-      m: () => KF,
-      n: () => tF
+  8021: (VV, XV, PV) => {
+    PV.d(XV, {
+      WorldCodeAiChatGptNotice: () => kV,
+      WorldCodeAiDeepSeekNotice: () => bV,
+      WorldCodeAiMistralNotice: () => cV,
+      c: () => IV,
+      f: () => ZV,
+      h: () => jV,
+      i: () => gV,
+      k: () => SV
     });
-    var HF = pF(1314),
-      oF = pF(7856),
-      vF = pF(1429);
-    const WF = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      tF = "https://openai.com/policies/terms-of-use/",
-      KF = "https://openai.com/policies/privacy-policy/",
-      zF = "https://openai.com/enterprise-privacy/",
-      CF = "https://legal.mistral.ai/terms/privacy-policy";
+    var tV = PV(1338),
+      pV = PV(8025),
+      fV = PV(1452);
+    const IV = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      SV = "https://openai.com/policies/terms-of-use/",
+      gV = "https://openai.com/policies/privacy-policy/",
+      jV = "https://openai.com/enterprise-privacy/",
+      ZV = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function qF() {
+    function cV() {
       const {
-        t: FF
-      } = (0, HF.C)();
-      return (0, vF.jsxs)(vF.Fragment, {
-        children: [FF("aiHelperSafetyCheck:notice"), " ", (0, vF.jsx)(oF.d, {
-          href: zF,
-          children: FF("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, vF.jsx)(oF.d, {
-          href: CF,
-          children: FF("aiHelperSafetyCheck:privacyPolicy")
+        t: VV
+      } = (0, tV.F)();
+      return (0, fV.jsxs)(fV.Fragment, {
+        children: [VV("aiHelperSafetyCheck:notice"), " ", (0, fV.jsx)(pV.e, {
+          href: jV,
+          children: VV("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, fV.jsx)(pV.e, {
+          href: ZV,
+          children: VV("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function gF() {
+    function bV() {
       const {
-        t: FF
-      } = (0, HF.C)();
-      return (0, vF.jsxs)(vF.Fragment, {
-        children: [FF("superBotXd:deepSeekNotice"), " ", (0, vF.jsx)(oF.d, {
-          href: WF,
-          children: FF("superBotXd:deepSeekPrivacyPolicy")
+        t: VV
+      } = (0, tV.F)();
+      return (0, fV.jsxs)(fV.Fragment, {
+        children: [VV("superBotXd:deepSeekNotice"), " ", (0, fV.jsx)(pV.e, {
+          href: IV,
+          children: VV("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function iF() {
+    function kV() {
       const {
-        t: FF
-      } = (0, HF.C)();
-      return (0, vF.jsxs)(vF.Fragment, {
-        children: [FF("aiHelperChatGpt:notice"), " ", (0, vF.jsx)(oF.d, {
-          href: tF,
-          children: FF("aiHelperChatGpt:terms")
-        }), " ", (0, vF.jsx)(oF.d, {
-          href: KF,
-          children: FF("aiHelperChatGpt:privacyPolicy")
+        t: VV
+      } = (0, tV.F)();
+      return (0, fV.jsxs)(fV.Fragment, {
+        children: [VV("aiHelperChatGpt:notice"), " ", (0, fV.jsx)(pV.e, {
+          href: SV,
+          children: VV("aiHelperChatGpt:terms")
+        }), " ", (0, fV.jsx)(pV.e, {
+          href: gV,
+          children: VV("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

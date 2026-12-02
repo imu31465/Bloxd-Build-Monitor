@@ -30,6 +30,15 @@
   }
 }
 
+@media(orientation:landscape)and (max-height:500px)and (min-height:341px) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+    display: block;
+    height: max(4rem, 30px);
+    margin-bottom: .25rem;
+    width: max(4rem, 30px)
+  }
+}
+
 .PromptGenericPopup.RankBenefitPopup .PromptGenericPopupTitle {
   overflow-wrap: anywhere
 }
@@ -76,27 +85,46 @@
 }
 
 .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta {
+  margin-top: max(.6rem, 12px);
   position: relative
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton {
+  box-sizing: border-box;
+  font-size: max(1.75rem, 18px);
+  min-height: max(3.5rem, 52px)
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton:not(.DisabledNewButton) {
+  background-image: linear-gradient(180deg, #fcd373, #ffb914 45%, #ff922b);
+  border-color: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
 }
 
 .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeSave {
   background-color: #1dd06d;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #1a1f2e;
   font-size: .8rem;
+  font-size: max(1.15rem, 13px);
   font-weight: 800;
-  padding: .1rem .6rem;
+  padding: .15rem .7rem;
   pointer-events: none;
   position: absolute;
-  right: 0;
+  right: .5rem;
   text-shadow: none;
   top: 0;
-  transform: translateY(-50%);
+  transform: translateY(-55%) rotate(3deg);
   white-space: nowrap;
-  z-index: 1
+  z-index: 2
 }
 
 .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy {
   margin-top: .5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .NewButton {
+  font-size: max(1.25rem, 14px)
 }
 
 .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .ButtonBody {
@@ -145,11 +173,75 @@
   page-break-inside: avoid
 }
 
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
+  background: none;
+  border: 0;
+  color: #a4a4a4;
+  cursor: pointer;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: max(1.1rem, 13px);
+  margin-top: .75rem;
+  padding: 0;
+  text-decoration: underline
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
+    box-sizing: border-box;
+    margin-top: 0;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:hover {
+    color: #cfcfcf
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits.pad-focused {
+  color: #cfcfcf
+}
+
+@media(hover:none) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:active {
+    color: #cfcfcf
+  }
+}
+
 .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupNote {
   color: #a4a4a4;
   flex-shrink: 0;
   font-size: 1.1rem;
   margin: .5rem 0 0
+}
+
+.RestorePurchases {
+  margin-top: 1rem
+}
+
+.RestorePurchases .RestorePurchasesButton {
+  font-size: 1.4rem;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.RestorePurchases .RestorePurchasesNotice {
+  margin-top: .5rem
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesFailed {
+  color: #ff8a80
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesInfo {
+  color: #85baff
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesLoginBelow {
+  display: block
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -357,13 +449,14 @@
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk {
-  grid-gap: .6rem .8rem;
-  background-color: #463bd9;
+  grid-gap: .7rem .8rem;
+  align-items: center;
+  background: radial-gradient(circle at 78% 42%, #2e80ee, transparent 50%), linear-gradient(135deg, #1a1f2e, #222a9f 58%, #2671d7);
   display: grid;
-  gap: .6rem .8rem;
+  gap: .7rem .8rem;
   grid-column: 1/-1;
-  grid-template-areas: "icon text rewards" "facts facts facts";
-  grid-template-columns: auto minmax(0, 1fr) auto
+  grid-template-areas: "icon text" "rewards rewards" "facts facts";
+  grid-template-columns: auto minmax(0, 1fr)
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankPerkIcon {
@@ -374,59 +467,39 @@
   grid-area: text
 }
 
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassRewards {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  grid-area: rewards
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassCount {
-  color: #85baff;
-  font-size: 1.2rem;
-  font-weight: 900
-}
-
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured {
-  display: flex;
-  gap: .4rem
+  grid-gap: .6rem;
+  display: grid;
+  gap: .6rem;
+  grid-area: rewards;
+  grid-template-columns: repeat(var(--rewardColumns), minmax(0, 1fr))
 }
 
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward {
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile {
+  height: 8rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardIcon {
+  font-size: 2.5rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardTileName {
+  height: 2.3rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassMore {
+  --tileFrame: inset 0 0.4rem 0 hsla(0, 0%, 95%, .1);
   align-items: center;
-  background-color: #1a1f2e;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
+  background: linear-gradient(165deg, #545efa, #222a9f 55%, #1a1f2e);
+  border: 2px solid #ffb914;
+  box-shadow: var(--tileFrame), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fcd373;
   display: flex;
-  font-size: 1.6rem;
-  height: 3.2rem;
-  justify-content: center;
-  width: 3.2rem
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward .SeasonPassRewardIcon {
-  align-items: center;
-  display: flex;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward .SeasonPassRewardIconPreview {
-  -ms-interpolation-mode: nearest-neighbor;
-  height: 100%;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  object-fit: contain;
-  width: 100%
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward.HyperRankBattlePassMore {
-  font-size: 1.3rem;
-  font-weight: 900
+  font-size: 2.2rem;
+  font-weight: 900;
+  height: 8rem;
+  justify-content: center
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFacts {
@@ -448,7 +521,8 @@
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFacts li svg {
-  color: #3fd2f2
+  color: #3fd2f2;
+  flex: none
 }
 
 .StorePortrait .HyperRankPerkTiles {
@@ -475,19 +549,30 @@
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk {
-  grid-template-areas: "icon text" "rewards rewards" "facts facts";
-  grid-template-columns: auto minmax(0, 1fr)
+  gap: .5rem
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassRewards {
-  align-items: center;
-  flex-direction: row;
-  justify-content: space-between
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured {
+  gap: .4rem
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward {
-  height: 3rem;
-  width: 3rem
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile {
+  height: 6rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardIcon {
+  padding: .25rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardTileName {
+  font-size: .75rem;
+  height: 2rem;
+  padding: 0 .2rem .2rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassMore {
+  font-size: 1.6rem;
+  height: 6rem
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits {
@@ -503,14 +588,52 @@
   font-weight: 900
 }
 
-.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
+  grid-gap: .6rem 1.2rem;
+  display: grid;
+  gap: .6rem 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup ul {
   grid-gap: .4rem 1.2rem;
   display: grid;
   gap: .4rem 1.2rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style: none;
   margin: 0;
   padding: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  grid-column: 1/-1;
+  padding-top: .4rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0;
+  padding: 0 .3rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle small {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-left: .5em
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefit {
@@ -548,7 +671,8 @@
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitText small {
   color: #cfcfcf;
   font-size: 1.05rem;
-  font-weight: 800
+  font-weight: 800;
+  white-space: normal
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitFree {
@@ -592,8 +716,14 @@
   }
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul,
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
   grid-template-columns: minmax(0, 1fr)
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup+.HyperRankGameBenefitGroup {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  padding-top: .4rem
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankPerkIcon {

@@ -1,11 +1,11 @@
 export const id = 137;
 export const ids = [137];
 export const modules = {
-  7763: (FF, jF, pF) => {
-    pF.d(jF, {
-      d: () => HF
+  7931: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => tV
     });
-    const HF = {
+    const tV = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -165,7 +165,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: pF(2253).b,
+      _shopVersion: PV(2329).c,
       _pendingSpawn: null,
       _totalMaxHealth: null,
       _ignoreBasicBoards: !0,
@@ -175,4 +175,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

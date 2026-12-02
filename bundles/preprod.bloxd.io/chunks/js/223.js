@@ -1,594 +1,594 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  38691: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => Hj
+  39172: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => tX
     });
-    var HF = pF(51),
-      oF = pF(1742),
-      vF = pF(362),
-      WF = pF(1363),
-      tF = pF(1845),
-      KF = pF(1404),
-      zF = pF(1764),
-      CF = pF(1712),
-      qF = pF(3933);
-    const gF = {
+    var tV = PV(70),
+      pV = PV(1807),
+      fV = PV(411),
+      IV = PV(1391),
+      SV = PV(1925),
+      gV = PV(1427),
+      jV = PV(1829),
+      ZV = PV(1786),
+      cV = PV(4129);
+    const bV = {
       retries: 2,
       minTimeout: 2e3
     };
-    var iF = pF(1239),
-      lF = pF(1838),
-      sF = pF(1247),
-      ZF = pF(2200),
-      yF = pF(1314),
-      JF = pF(1348),
-      RF = pF(5115),
-      DF = pF(1545),
-      hF = pF(1665),
-      bF = pF(1730),
-      OF = pF(3861),
-      YF = pF(3876),
-      XF = pF(15556),
-      QF = pF(3298),
-      mF = pF(1233),
-      IF = pF.n(mF),
-      MF = pF(1550),
-      TF = pF(1429);
+    var kV = PV(1267),
+      LV = PV(1922),
+      TV = PV(1270),
+      wV = PV(2271),
+      nV = PV(1338),
+      eV = PV(1379),
+      sV = PV(5320),
+      YV = PV(1593),
+      UV = PV(1736),
+      CV = PV(1799),
+      lV = PV(4057),
+      EV = PV(4072),
+      OV = PV(15941),
+      FV = PV(3484),
+      KV = PV(1250),
+      rV = PV.n(KV),
+      WV = PV(1596),
+      dV = PV(1452);
 
-    function LF(FF) {
+    function aV(VV) {
       let {
-        icon: jF,
-        label: pF,
-        value: HF
-      } = FF;
-      return (0, TF.jsxs)("div", {
+        icon: XV,
+        label: PV,
+        value: tV
+      } = VV;
+      return (0, dV.jsxs)("div", {
         className: "PlayerProfileStat",
-        children: [(0, TF.jsx)(MF.e, {
-          name: jF,
+        children: [(0, dV.jsx)(WV.e, {
+          name: XV,
           className: "PlayerProfileStatIcon"
-        }), (0, TF.jsxs)("div", {
+        }), (0, dV.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, TF.jsx)("div", {
+          children: [(0, dV.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: pF
-          }), (0, TF.jsx)("div", {
+            children: PV
+          }), (0, dV.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: HF
+            children: tV
           })]
         })]
       })
     }
-    var xF = pF(35926),
-      fF = pF(5561),
-      aF = pF(1389),
-      VF = pF(1571);
-    var EF = pF(4638),
-      dF = pF(1587);
+    var iV = PV(36308),
+      zV = PV(5714),
+      uV = PV(1406),
+      vV = PV(1634);
+    var DV = PV(4935),
+      BV = PV(1646);
 
-    function nF(FF, jF, pF) {
-      const HF = [];
-      for (let oF = pF - (0, fF.t)(pF); oF + fF.c > jF; oF -= fF.c) {
-        const vF = [];
-        for (let HF = oF; HF < oF + fF.c; HF++) vF.push(HF < jF || HF > pF ? null : {
-          day: HF,
-          played: FF.has(HF)
+    function QV(VV, XV, PV) {
+      const tV = [];
+      for (let pV = PV - (0, zV.t)(PV); pV + zV.b > XV; pV -= zV.b) {
+        const fV = [];
+        for (let tV = pV; tV < pV + zV.b; tV++) fV.push(tV < XV || tV > PV ? null : {
+          day: tV,
+          played: VV.has(tV)
         });
-        HF.push({
-          start: oF,
-          days: vF
+        tV.push({
+          start: pV,
+          days: fV
         })
       }
-      return HF
+      return tV
     }
-    const BF = {
+    const oV = {
       one: "st",
       two: "nd",
       few: "rd",
       other: "th"
     };
 
-    function AF(FF, jF) {
-      var pF;
-      const HF = new Date(jF * vF.h);
-      if (FF !== aF.e.ENGLISH) return new Intl.DateTimeFormat(FF, {
+    function hV(VV, XV) {
+      var PV;
+      const tV = new Date(XV * fV.j);
+      if (VV !== uV.d.ENGLISH) return new Intl.DateTimeFormat(VV, {
         month: "short",
         day: "numeric",
         timeZone: "UTC"
-      }).format(HF);
-      const oF = HF.getUTCDate(),
-        WF = null !== (pF = BF[new Intl.PluralRules("en", {
+      }).format(tV);
+      const pV = tV.getUTCDate(),
+        IV = null !== (PV = oV[new Intl.PluralRules("en", {
           type: "ordinal"
-        }).select(oF)]) && void 0 !== pF ? pF : "th";
-      return `${new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(HF)} ${oF}${WF}`
+        }).select(pV)]) && void 0 !== PV ? PV : "th";
+      return `${new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(tV)} ${pV}${IV}`
     }
-    const UF = {
+    const qV = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function eF(FF) {
-      return FF instanceof HTMLElement && void 0 !== FF.dataset.day ? {
-        element: FF,
-        day: Number(FF.dataset.day)
+    function GV(VV) {
+      return VV instanceof HTMLElement && void 0 !== VV.dataset.day ? {
+        element: VV,
+        day: Number(VV.dataset.day)
       } : null
     }
-    const GF = (0, HF.memo)((function(FF) {
-      var jF;
+    const JV = (0, tV.memo)((function(VV) {
+      var XV;
       let {
-        playDays: pF,
-        hidden: oF,
-        extraPlayedDay: WF,
-        savedVisibility: tF,
-        userContext: KF,
-        onVisibilitySaved: zF
-      } = FF;
+        playDays: PV,
+        hidden: pV,
+        extraPlayedDay: IV,
+        savedVisibility: SV,
+        userContext: gV,
+        onVisibilitySaved: jV
+      } = VV;
       const {
-        t: qF,
-        selectedLanguage: gF
-      } = (0, yF.C)(), [iF, lF] = (0, HF.useState)("last12Months"), [sF, ZF] = (0, HF.useState)(null), {
-        visibility: JF,
-        setVisibility: RF
-      } = function(FF, jF, pF) {
-        const [oF, vF] = (0, HF.useState)(null), WF = (0, HF.useRef)(0), tF = (0, HF.useRef)(null), KF = (0, HF.useRef)(Promise.resolve()), zF = (0, HF.useRef)(!0);
-        return (0, HF.useEffect)((() => (zF.current = !0, () => {
-          zF.current = !1
+        t: cV,
+        selectedLanguage: bV
+      } = (0, nV.F)(), [kV, LV] = (0, tV.useState)("last12Months"), [TV, wV] = (0, tV.useState)(null), {
+        visibility: eV,
+        setVisibility: sV
+      } = function(VV, XV, PV) {
+        const [pV, fV] = (0, tV.useState)(null), IV = (0, tV.useRef)(0), SV = (0, tV.useRef)(null), gV = (0, tV.useRef)(Promise.resolve()), jV = (0, tV.useRef)(!0);
+        return (0, tV.useEffect)((() => (jV.current = !0, () => {
+          jV.current = !1
         })), []), {
-          visibility: null === jF ? null : null !== oF && void 0 !== oF ? oF : jF,
-          setVisibility: (0, HF.useCallback)((jF => {
-            const HF = ++WF.current;
-            vF(jF), KF.current = KF.current.then((() => CF.e.setPlayDaysVisibility(FF, jF))).then((() => {
-              tF.current = jF, HF === WF.current && pF()
-            }), (FF => {
-              var jF;
-              (console.error("Failed to set play days visibility", FF), HF === WF.current) && (zF.current && (vF(tF.current), VF.NotificationProvider.showAlertPopup({
-                title: null !== (jF = null === FF || void 0 === FF ? void 0 : FF.errorMessageForUser) && void 0 !== jF ? jF : "general:error",
+          visibility: null === XV ? null : null !== pV && void 0 !== pV ? pV : XV,
+          setVisibility: (0, tV.useCallback)((XV => {
+            const tV = ++IV.current;
+            fV(XV), gV.current = gV.current.then((() => ZV.e.setPlayDaysVisibility(VV, XV))).then((() => {
+              SV.current = XV, tV === IV.current && PV()
+            }), (VV => {
+              var XV;
+              (console.error("Failed to set play days visibility", VV), tV === IV.current) && (jV.current && (fV(SV.current), vV.NotificationProvider.showAlertPopup({
+                title: null !== (XV = null === VV || void 0 === VV ? void 0 : VV.errorMessageForUser) && void 0 !== XV ? XV : "general:error",
                 confirmText: "general:ok"
-              })), pF().then((FF => {
-                FF && zF.current && HF === WF.current && vF(null)
+              })), PV().then((VV => {
+                VV && jV.current && tV === IV.current && fV(null)
               })))
             }))
-          }), [FF, pF])
+          }), [VV, PV])
         }
-      }(KF, tF, zF), {
-        played: DF,
-        lastDay: hF
-      } = (0, HF.useMemo)((() => {
-        const FF = new Set((0, fF.r)(pF));
-        return null !== WF && FF.add(WF), {
-          played: FF,
-          lastDay: Math.max((0, fF.n)(), ...FF)
+      }(gV, SV, jV), {
+        played: YV,
+        lastDay: UV
+      } = (0, tV.useMemo)((() => {
+        const VV = new Set((0, zV.q)(PV));
+        return null !== IV && VV.add(IV), {
+          played: VV,
+          lastDay: Math.max((0, zV.o)(), ...VV)
         }
-      }), [pF, WF]), bF = (0, fF.w)(hF), {
-        weeks: OF,
-        daysPlayed: YF,
-        streak: XF
-      } = (0, HF.useMemo)((() => {
+      }), [PV, IV]), CV = (0, zV.x)(UV), {
+        weeks: lV,
+        daysPlayed: EV,
+        streak: OV
+      } = (0, tV.useMemo)((() => {
         const {
-          first: FF,
-          last: jF
-        } = (0, fF.m)(iF, hF);
-        let pF = 0;
-        for (const HF of DF) HF >= FF && HF <= jF && pF++;
+          first: VV,
+          last: XV
+        } = (0, zV.k)(kV, UV);
+        let PV = 0;
+        for (const tV of YV) tV >= VV && tV <= XV && PV++;
         return {
-          weeks: nF(DF, FF, jF),
-          daysPlayed: pF,
-          streak: (0, fF.j)(DF, hF)
+          weeks: QV(YV, VV, XV),
+          daysPlayed: PV,
+          streak: (0, zV.h)(YV, UV)
         }
-      }), [DF, hF, iF]), QF = (0, HF.useMemo)((() => {
-        const FF = [{
+      }), [YV, UV, kV]), FV = (0, tV.useMemo)((() => {
+        const VV = [{
           value: "last12Months",
-          label: qF("homePage:profileDaysPlayedLast12Months")
+          label: cV("homePage:profileDaysPlayedLast12Months")
         }];
-        for (let jF = bF; jF >= fF.g; jF--) FF.push({
-          value: String(jF),
-          label: String(jF)
+        for (let XV = CV; XV >= zV.d; XV--) VV.push({
+          value: String(XV),
+          label: String(XV)
         });
-        return FF
-      }), [bF, qF]), mF = (0, HF.useMemo)((() => new Intl.DateTimeFormat(gF.code, {
+        return VV
+      }), [CV, cV]), KV = (0, tV.useMemo)((() => new Intl.DateTimeFormat(bV.code, {
         month: "short",
         timeZone: "UTC"
-      })), [gF.code]), MF = (0, HF.useMemo)((() => fF.z.map((FF => ({
-        value: FF,
-        label: qF(UF[FF])
-      })))), [qF]), LF = (0, HF.useCallback)((FF => {
-        if ("mouse" !== FF.pointerType) return;
-        const jF = eF(FF.target),
-          pF = FF.target === FF.currentTarget || FF.target instanceof HTMLElement && FF.target.classList.contains("PlayerProfilePlayGraphWeek");
-        null === jF && pF || ZF(jF)
-      }), []), xF = (0, HF.useCallback)((FF => {
-        "mouse" === FF.pointerType && ZF(null)
-      }), []), aF = (0, HF.useCallback)((FF => {
-        ZF(eF(FF.target))
-      }), []), BF = (0, HF.useCallback)((() => {
-        ZF(null)
+      })), [bV.code]), WV = (0, tV.useMemo)((() => zV.A.map((VV => ({
+        value: VV,
+        label: cV(qV[VV])
+      })))), [cV]), aV = (0, tV.useCallback)((VV => {
+        if ("mouse" !== VV.pointerType) return;
+        const XV = GV(VV.target),
+          PV = VV.target === VV.currentTarget || VV.target instanceof HTMLElement && VV.target.classList.contains("PlayerProfilePlayGraphWeek");
+        null === XV && PV || wV(XV)
+      }), []), iV = (0, tV.useCallback)((VV => {
+        "mouse" === VV.pointerType && wV(null)
+      }), []), uV = (0, tV.useCallback)((VV => {
+        wV(GV(VV.target))
+      }), []), oV = (0, tV.useCallback)((() => {
+        wV(null)
       }), []);
-      return (0, TF.jsxs)("div", {
+      return (0, dV.jsxs)("div", {
         className: "PlayerProfilePlayGraph",
-        children: [oF && (0, TF.jsxs)(TF.Fragment, {
-          children: [(0, TF.jsx)("div", {
+        children: [pV && (0, dV.jsxs)(dV.Fragment, {
+          children: [(0, dV.jsx)("div", {
             className: "PlayerProfilePlayGraphTitle SmallTextBold",
-            children: qF("homePage:profileDaysPlayed")
-          }), (0, TF.jsx)("div", {
+            children: cV("homePage:profileDaysPlayed")
+          }), (0, dV.jsx)("div", {
             className: "PlayerProfilePlayGraphHidden",
-            children: qF("homePage:profileDaysPlayedHidden")
+            children: cV("homePage:profileDaysPlayedHidden")
           })]
-        }), !oF && (0, TF.jsxs)(TF.Fragment, {
-          children: [(0, TF.jsxs)("div", {
+        }), !pV && (0, dV.jsxs)(dV.Fragment, {
+          children: [(0, dV.jsxs)("div", {
             className: "PlayerProfilePlayGraphHeader",
-            children: [(0, TF.jsx)("div", {
+            children: [(0, dV.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: 1 === YF ? qF("homePage:profileDaysPlayedCountOne") : qF("homePage:profileDaysPlayedCount", {
-                count: YF.toLocaleString(gF.code)
+              children: 1 === EV ? cV("homePage:profileDaysPlayedCountOne") : cV("homePage:profileDaysPlayedCount", {
+                count: EV.toLocaleString(bV.code)
               })
-            }), XF > 0 && (0, TF.jsx)("div", {
+            }), OV > 0 && (0, dV.jsx)("div", {
               className: "PlayerProfilePlayGraphStreak SmallTextLight",
-              children: qF("homePage:profileDaysPlayedStreak", {
-                count: XF.toLocaleString(gF.code)
+              children: cV("homePage:profileDaysPlayedStreak", {
+                count: OV.toLocaleString(bV.code)
               })
-            }), (0, TF.jsxs)("div", {
+            }), (0, dV.jsxs)("div", {
               className: "PlayerProfilePlayGraphControls",
-              children: [(0, TF.jsx)(EF.e, {
-                options: QF,
-                value: null !== (jF = QF.find((FF => FF.value === String(iF)))) && void 0 !== jF ? jF : QF[0],
-                onChange: FF => {
-                  ZF(null), lF("last12Months" === FF.value ? "last12Months" : Number(FF.value))
+              children: [(0, dV.jsx)(DV.c, {
+                options: FV,
+                value: null !== (XV = FV.find((VV => VV.value === String(kV)))) && void 0 !== XV ? XV : FV[0],
+                onChange: VV => {
+                  wV(null), LV("last12Months" === VV.value ? "last12Months" : Number(VV.value))
                 },
                 compact: !0,
                 keyboard: !0
-              }), null !== JF && (0, TF.jsx)(EF.e, {
-                options: MF,
-                value: JF,
-                label: qF("homePage:profileVisibility"),
-                onChange: FF => {
-                  FF.value !== JF && RF(FF.value)
+              }), null !== eV && (0, dV.jsx)(DV.c, {
+                options: WV,
+                value: eV,
+                label: cV("homePage:profileVisibility"),
+                onChange: VV => {
+                  VV.value !== eV && sV(VV.value)
                 },
                 compact: !0,
                 keyboard: !0
               })]
             })]
-          }), (0, TF.jsx)("div", {
+          }), (0, dV.jsx)("div", {
             className: "PlayerProfilePlayGraphWeeks",
-            onPointerOver: LF,
-            onPointerLeave: xF,
-            onClick: aF,
-            children: OF.map((FF => {
+            onPointerOver: aV,
+            onPointerLeave: iV,
+            onClick: uV,
+            children: lV.map((VV => {
               let {
-                start: jF,
-                days: pF
-              } = FF;
-              const HF = function(FF) {
-                for (const jF of FF)
-                  if (null !== jF && 1 === new Date(jF.day * vF.h).getUTCDate()) return jF.day;
+                start: XV,
+                days: PV
+              } = VV;
+              const tV = function(VV) {
+                for (const XV of VV)
+                  if (null !== XV && 1 === new Date(XV.day * fV.j).getUTCDate()) return XV.day;
                 return null
-              }(pF);
-              return (0, TF.jsxs)("div", {
+              }(PV);
+              return (0, dV.jsxs)("div", {
                 className: "PlayerProfilePlayGraphWeek",
-                children: [(0, TF.jsx)("div", {
+                children: [(0, dV.jsx)("div", {
                   className: "PlayerProfilePlayGraphMonth",
-                  children: null === HF ? null : mF.format(HF * vF.h)
-                }), pF.map(((FF, jF) => (0, TF.jsx)("div", {
-                  className: IF()("PlayerProfilePlayGraphDay", {
-                    PlayerProfilePlayGraphPlayed: null === FF || void 0 === FF ? void 0 : FF.played,
-                    PlayerProfilePlayGraphOutside: null === FF,
-                    PlayerProfilePlayGraphShown: null !== FF && FF.day === (null === sF || void 0 === sF ? void 0 : sF.day)
+                  children: null === tV ? null : KV.format(tV * fV.j)
+                }), PV.map(((VV, XV) => (0, dV.jsx)("div", {
+                  className: rV()("PlayerProfilePlayGraphDay", {
+                    PlayerProfilePlayGraphPlayed: null === VV || void 0 === VV ? void 0 : VV.played,
+                    PlayerProfilePlayGraphOutside: null === VV,
+                    PlayerProfilePlayGraphShown: null !== VV && VV.day === (null === TV || void 0 === TV ? void 0 : TV.day)
                   }),
-                  "data-day": null === FF ? void 0 : FF.day
-                }, jF)))]
-              }, jF)
+                  "data-day": null === VV ? void 0 : VV.day
+                }, XV)))]
+              }, XV)
             }))
-          }), null !== sF && (0, TF.jsx)(dF.i, {
-            reference: sF.element,
+          }), null !== TV && (0, dV.jsx)(BV.j, {
+            reference: TV.element,
             placement: "top",
             className: "",
-            onPressOutside: BF,
-            children: AF(gF.code, sF.day)
+            onPressOutside: oV,
+            children: hV(bV.code, TV.day)
           })]
         })]
       })
     }));
-    var SF = pF(5553),
-      wF = pF(20),
-      cF = pF(2223),
-      uF = pF(5232),
-      rF = pF(2294),
-      kF = pF(5209),
-      PF = pF(84),
-      NF = pF(5710);
-    const Fj = [XF],
-      jj = null;
+    var NV = PV(5711),
+      RV = PV(24),
+      MV = PV(2298),
+      AV = PV(4295),
+      yV = PV(2396),
+      xV = PV(5424),
+      HV = PV(112),
+      mV = PV(5874);
+    const VX = [OV],
+      XX = null;
 
-    function pj(FF) {
-      var jF;
+    function PX(VV) {
+      var XV;
       let {
-        profile: pF
-      } = FF;
+        profile: PV
+      } = VV;
       const {
-        t: HF,
-        selectedLanguage: oF
-      } = (0, yF.C)();
-      let WF = HF("homePage:profileUnknown");
-      if (pF.lastOnline) {
-        const FF = (0, yF.p)(oF.code, "homePage:profileTimeAgo");
-        WF = HF("homePage:profileTimeAgo", {
-          time: (0, vF.jb)(FF, pF.lastOnline, Date.now())
+        t: tV,
+        selectedLanguage: pV
+      } = (0, nV.F)();
+      let IV = tV("homePage:profileUnknown");
+      if (PV.lastOnline) {
+        const VV = (0, nV.u)(pV.code, "homePage:profileTimeAgo");
+        IV = tV("homePage:profileTimeAgo", {
+          time: (0, fV.kb)(VV, PV.lastOnline, Date.now())
         })
       }
-      let tF = HF("homePage:profileUnknown");
-      pF.accountCreatedAt && (tF = new Date(pF.accountCreatedAt).toLocaleDateString(void 0, {
+      let SV = tV("homePage:profileUnknown");
+      PV.accountCreatedAt && (SV = new Date(PV.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const KF = null !== (jF = pF.matchesPlayed) && void 0 !== jF ? jF : 0;
-      return (0, TF.jsxs)("div", {
+      const gV = null !== (XV = PV.matchesPlayed) && void 0 !== XV ? XV : 0;
+      return (0, dV.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [(0, TF.jsx)(LF, {
+        children: [(0, dV.jsx)(aV, {
           icon: "hourglass",
-          label: HF("homePage:profileTimePlayed"),
-          value: (0, uF.d)(pF.totalPlayMinutes)
-        }), (0, TF.jsx)(LF, {
+          label: tV("homePage:profileTimePlayed"),
+          value: (0, AV.d)(PV.totalPlayMinutes)
+        }), (0, dV.jsx)(aV, {
           icon: "wifi",
-          label: HF("homePage:profileLastOnline"),
-          value: WF
-        }), (0, TF.jsx)(LF, {
+          label: tV("homePage:profileLastOnline"),
+          value: IV
+        }), (0, dV.jsx)(aV, {
           icon: "calendar",
-          label: HF("homePage:profileJoined"),
-          value: tF
-        }), KF > 0 && (0, TF.jsx)(LF, {
+          label: tV("homePage:profileJoined"),
+          value: SV
+        }), gV > 0 && (0, dV.jsx)(aV, {
           icon: "swords",
-          label: HF("homePage:profileMatchesPlayed"),
-          value: KF.toLocaleString()
+          label: tV("homePage:profileMatchesPlayed"),
+          value: gV.toLocaleString()
         })]
       })
     }
 
-    function Hj() {
-      var FF;
+    function tX() {
+      var VV;
       const {
-        t: jF
-      } = (0, yF.C)(), pF = (0, bF.useNavigatePreserveSearch)(), XF = (0, iF.g)(), {
-        playerName: mF,
-        playerUrlName: LF
-      } = (0, oF.v)(), fF = (0, oF.q)(), aF = (0, WF.f)(fF.pathname), VF = aF && ("urlId" in aF ? `urlId:${aF.urlId}` : `name:${aF.lowerCaseName}`), EF = (0, HF.useRef)(VF);
-      EF.current = VF;
+        t: XV
+      } = (0, nV.F)(), PV = (0, CV.useNavigatePreserveSearch)(), OV = (0, kV.k)(), {
+        playerName: KV,
+        playerUrlName: aV
+      } = (0, pV.x)(), zV = (0, pV.s)(), uV = (0, IV.f)(zV.pathname), vV = uV && ("urlId" in uV ? `urlId:${uV.urlId}` : `name:${uV.lowerCaseName}`), DV = (0, tV.useRef)(vV);
+      DV.current = vV;
       const {
-        userContext: dF,
-        isUserContextUpdating: nF
-      } = (0, sF.c)(), BF = (0, HF.useRef)(null), AF = (0, HF.useRef)(null), UF = (0, HF.useRef)(null), eF = (0, HF.useRef)(!1), uF = (0, HF.useRef)(null), Hj = (0, HF.useRef)((0, vF.hc)(Fj)), [oj, vj] = (0, HF.useState)((() => {
-        const FF = aF && YF.b.peek(dF, aF);
-        return FF ? {
+        userContext: BV,
+        isUserContextUpdating: QV
+      } = (0, TV.d)(), oV = (0, tV.useRef)(null), hV = (0, tV.useRef)(null), qV = (0, tV.useRef)(null), GV = (0, tV.useRef)(!1), AV = (0, tV.useRef)(null), tX = (0, tV.useRef)((0, fV.rc)(VX)), [pX, fX] = (0, tV.useState)((() => {
+        const VV = uV && EV.c.peek(BV, uV);
+        return VV ? {
           status: "loaded",
-          profile: FF,
-          playerKey: VF
+          profile: VV,
+          playerKey: vV
         } : {
           status: "loading"
         }
-      })), [Wj, tj] = (0, HF.useState)(0);
-      (0, HF.useEffect)(OF.g, []), (0, HF.useEffect)((() => {
-        cF.gameBridge.send("leaveGame", {
+      })), [IX, SX] = (0, tV.useState)(0);
+      (0, tV.useEffect)(lV.d, []), (0, tV.useEffect)((() => {
+        MV.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), wF.e.set({
+        }), RV.b.set({
           gameState: "landingPage",
           openEverythingMenuName: null,
           openInGameMenuName: null
         })
-      }), [fF.key]);
-      const Kj = () => {
-        const FF = (0, bF.getPreviousLocation)();
-        null === FF || FF.startsWith("/play") ? (0, bF.navigateToHomePage)() : pF(-1)
+      }), [zV.key]);
+      const gX = () => {
+        const VV = (0, CV.getPreviousLocation)();
+        null === VV || VV.startsWith("/play") ? (0, CV.navigateToHomePage)() : PV(-1)
       };
-      (0, NF.b)(Kj), (0, HF.useEffect)((() => {
-        var FF;
-        if (nF) return;
-        if (!aF) return void vj({
+      (0, mV.b)(gX), (0, tV.useEffect)((() => {
+        var VV;
+        if (QV) return;
+        if (!uV) return void fX({
           status: "notFound",
-          playerKey: VF
+          playerKey: vV
         });
-        const jF = "urlId" in aF && (null === (FF = AF.current) || void 0 === FF ? void 0 : FF.urlId) === aF.urlId && UF.current === dF;
-        if (jF && eF.current) return;
-        const pF = jF ? null : YF.b.peek(dF, aF);
-        let HF = !1;
-        const oF = FF => "loaded" === FF.status && (FF.playerKey === VF || "urlId" in aF && FF.profile.urlId === aF.urlId);
-        return pF ? (UF.current = dF, eF.current = !1, vj({
+        const XV = "urlId" in uV && (null === (VV = hV.current) || void 0 === VV ? void 0 : VV.urlId) === uV.urlId && qV.current === BV;
+        if (XV && GV.current) return;
+        const PV = XV ? null : EV.c.peek(BV, uV);
+        let tV = !1;
+        const pV = VV => "loaded" === VV.status && (VV.playerKey === vV || "urlId" in uV && VV.profile.urlId === uV.urlId);
+        return PV ? (qV.current = BV, GV.current = !1, fX({
           status: "loaded",
-          profile: pF,
-          playerKey: VF
-        }), YF.b.invalidate(aF)) : vj((FF => oF(FF) ? FF : {
+          profile: PV,
+          playerKey: vV
+        }), EV.c.invalidate(uV)) : fX((VV => pV(VV) ? VV : {
           status: "loading"
-        })), async function(FF, jF) {
-          if ("lowerCaseName" in jF && jF.lowerCaseName.length > KF.g) return {
+        })), async function(VV, XV) {
+          if ("lowerCaseName" in XV && XV.lowerCaseName.length > gV.e) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await CF.e.getPlayerProfile(FF, jF, gF)
+              profile: await ZV.e.getPlayerProfile(VV, XV, bV)
             }
-          } catch (pF) {
-            return (0, qF.d)(pF) ? {
+          } catch (PV) {
+            return (0, cV.e)(PV) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", pF), {
+            } : (console.error("Failed to load user profile", PV), {
               status: "failed"
             })
           }
-        }(dF, aF).then((FF => {
-          HF || ("loaded" === FF.status && (UF.current = dF, eF.current = !0), vj((jF => "failed" === FF.status && oF(jF) ? jF : {
-            ...FF,
-            playerKey: VF
+        }(BV, uV).then((VV => {
+          tV || ("loaded" === VV.status && (qV.current = BV, GV.current = !0), fX((XV => "failed" === VV.status && pV(XV) ? XV : {
+            ...VV,
+            playerKey: vV
           })))
         })), () => {
-          HF = !0
+          tV = !0
         }
-      }), [nF, VF, dF, Wj]);
-      const zj = "loading" === oj.status || oj.playerKey === VF || "loaded" === oj.status && !!aF && "urlId" in aF && oj.profile.urlId === aF.urlId ? oj : {
+      }), [QV, vV, BV, IX]);
+      const jX = "loading" === pX.status || pX.playerKey === vV || "loaded" === pX.status && !!uV && "urlId" in uV && pX.profile.urlId === uV.urlId ? pX : {
           status: "loading"
         },
-        Cj = "loaded" === zj.status ? zj.profile : null,
-        qj = "loading" === zj.status ? null : function(FF) {
-          if ("loaded" === FF.status) {
+        ZX = "loaded" === jX.status ? jX.profile : null,
+        cX = "loading" === jX.status ? null : function(VV) {
+          if ("loaded" === VV.status) {
             const {
-              profile: jF
-            } = FF;
-            return (0, zF.T)({
-              urlId: jF.urlId,
-              name: jF.player.name,
-              ranks: jF.player.ranks,
-              socialLinks: jF.socialLinks
+              profile: XV
+            } = VV;
+            return (0, jV.U)({
+              urlId: XV.urlId,
+              name: XV.player.name,
+              ranks: XV.player.ranks,
+              socialLinks: XV.socialLinks
             })
           }
-          return "notFound" === FF.status ? (0, zF._)() : null
-        }(zj),
-        gj = null !== Cj && void 0 !== Cj && Cj.urlId ? (0, WF.j)({
-          urlId: Cj.urlId,
-          name: Cj.player.name
+          return "notFound" === VV.status ? (0, jV.cb)() : null
+        }(jX),
+        bX = null !== ZX && void 0 !== ZX && ZX.urlId ? (0, IV.j)({
+          urlId: ZX.urlId,
+          name: ZX.player.name
         }) : null;
-      (0, lF.e)(gj);
-      const ij = null !== Cj && void 0 !== Cj && Cj.player.cosmetics.profileEffect ? QF.e[Cj.player.cosmetics.profileEffect] : void 0,
-        lj = null !== Cj && !nF && dF.getPlayerName().toLowerCase() === Cj.player.name.toLowerCase(),
-        sj = (0, rF.d)(null === Cj || void 0 === Cj ? void 0 : Cj.player.name),
-        Zj = lj && dF.playerHasRank("youtuber");
-      AF.current = Cj;
-      const yj = (0, HF.useCallback)((() => {
-          if (!aF) return Promise.resolve(!1);
-          YF.b.invalidate(aF);
-          const FF = YF.b.get(dF, aF).then((jF => {
-            const pF = uF.current;
-            return pF && pF !== FF ? pF : EF.current === VF && (eF.current = !0, vj({
+      (0, LV.d)(bX);
+      const kX = null !== ZX && void 0 !== ZX && ZX.player.cosmetics.profileEffect ? FV.d[ZX.player.cosmetics.profileEffect] : void 0,
+        LX = null !== ZX && !QV && BV.getPlayerName().toLowerCase() === ZX.player.name.toLowerCase(),
+        TX = (0, yV.e)(null === ZX || void 0 === ZX ? void 0 : ZX.player.name),
+        wX = LX && BV.playerHasRank("youtuber");
+      hV.current = ZX;
+      const nX = (0, tV.useCallback)((() => {
+          if (!uV) return Promise.resolve(!1);
+          EV.c.invalidate(uV);
+          const VV = EV.c.get(BV, uV).then((XV => {
+            const PV = AV.current;
+            return PV && PV !== VV ? PV : DV.current === vV && (GV.current = !0, fX({
               status: "loaded",
-              profile: jF,
-              playerKey: VF
+              profile: XV,
+              playerKey: vV
             }), !0)
-          })).catch((jF => {
-            console.error("Failed to refresh user profile", jF);
-            const pF = uF.current;
-            return !(!pF || pF === FF) && pF
+          })).catch((XV => {
+            console.error("Failed to refresh user profile", XV);
+            const PV = AV.current;
+            return !(!PV || PV === VV) && PV
           }));
-          return uF.current = FF, FF
-        }), [VF, dF]),
-        Jj = (0, HF.useCallback)((() => {
-          var FF;
-          const jF = AF.current;
-          return !(!jF || null === (FF = BF.current) || void 0 === FF || !FF.isReady()) && (BF.current.setAllCosmetics(jF.player.cosmetics), !0)
+          return AV.current = VV, VV
+        }), [vV, BV]),
+        eX = (0, tV.useCallback)((() => {
+          var VV;
+          const XV = hV.current;
+          return !(!XV || null === (VV = oV.current) || void 0 === VV || !VV.isReady()) && (oV.current.setAllCosmetics(XV.player.cosmetics), !0)
         }), []);
-      return (0, HF.useEffect)((() => {
-        if (!Cj) return;
-        let FF, jF = !1;
-        const pF = () => {
-          jF || Jj() || (FF = setTimeout(pF, 100))
+      return (0, tV.useEffect)((() => {
+        if (!ZX) return;
+        let VV, XV = !1;
+        const PV = () => {
+          XV || eX() || (VV = setTimeout(PV, 100))
         };
-        return pF(), () => {
-          jF = !0, clearTimeout(FF)
+        return PV(), () => {
+          XV = !0, clearTimeout(VV)
         }
-      }), [Cj, Jj]), (0, TF.jsxs)("div", {
-        className: IF()("PlayerProfile", {
-          PlayerProfilePortrait: XF
+      }), [ZX, eX]), (0, dV.jsxs)("div", {
+        className: rV()("PlayerProfile", {
+          PlayerProfilePortrait: OV
         }),
-        children: [qj && (0, TF.jsx)(tF.c, {
-          meta: qj
-        }), (0, TF.jsxs)("div", {
+        children: [cX && (0, dV.jsx)(SV.c, {
+          meta: cX
+        }), (0, dV.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [ij && (0, TF.jsx)(ij, {}), !ij && (0, TF.jsx)("div", {
+          children: [kX && (0, dV.jsx)(kX, {}), !kX && (0, dV.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${Hj.current})`
+              backgroundImage: `url(${tX.current})`
             }
           })]
-        }), (0, TF.jsxs)("div", {
+        }), (0, dV.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, TF.jsx)(hF.c, {
-            onClick: Kj,
-            children: jF("general:back")
-          }), Cj && !nF && !lj && PF.featureFlags.useSocialFeatures && (0, TF.jsx)("div", {
+          children: [(0, dV.jsx)(UV.c, {
+            onClick: gX,
+            children: XV("general:back")
+          }), ZX && !QV && !LX && HV.featureFlags.useSocialFeatures && (0, dV.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, TF.jsx)(kF.b, {
-              playerName: Cj.player.name,
+            children: (0, dV.jsx)(xV.d, {
+              playerName: ZX.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === zj.status && (0, TF.jsx)("div", {
+        }), "loading" === jX.status && (0, dV.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, TF.jsx)(DF.b, {})
-        }), ("notFound" === zj.status || "failed" === zj.status) && (0, TF.jsxs)("div", {
+          children: (0, dV.jsx)(YV.d, {})
+        }), ("notFound" === jX.status || "failed" === jX.status) && (0, dV.jsxs)("div", {
           className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, TF.jsx)(MF.e, {
+          children: [(0, dV.jsx)(WV.e, {
             name: "face-dizzy"
-          }), (0, TF.jsx)("div", {
+          }), (0, dV.jsx)("div", {
             className: "PlayerProfileErrorText",
-            children: "notFound" === zj.status ? jF("socialBar:playerNotFound", {
-              playerName: null !== LF && void 0 !== LF ? LF : mF
-            }) : jF("playerProfile:loadFailed")
-          }), "failed" === zj.status && (0, TF.jsx)(hF.f, {
+            children: "notFound" === jX.status ? XV("socialBar:playerNotFound", {
+              playerName: null !== aV && void 0 !== aV ? aV : KV
+            }) : XV("playerProfile:loadFailed")
+          }), "failed" === jX.status && (0, dV.jsx)(UV.d, {
             onClick: () => {
-              tj((FF => FF + 1))
+              SX((VV => VV + 1))
             },
-            children: jF("general:tryAgain")
+            children: XV("general:tryAgain")
           })]
-        }), Cj && (0, TF.jsxs)("div", {
-          className: IF()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== jj
+        }), ZX && (0, dV.jsxs)("div", {
+          className: rV()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== XX
           }),
-          children: [(0, TF.jsxs)("div", {
+          children: [(0, dV.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(0, TF.jsx)("div", {
+            children: [(0, dV.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, TF.jsx)(ZF.d, {
-                text: (0, JF.w)(Cj.player.ranks, Cj.player.name, Cj.player.nameColour),
-                friendBadgeFor: sj ? Cj.player.name : void 0
+              children: (0, dV.jsx)(wV.b, {
+                text: (0, eV.t)(ZX.player.ranks, ZX.player.name, ZX.player.nameColour),
+                friendBadgeFor: TX ? ZX.player.name : void 0
               })
-            }), (0, TF.jsx)("div", {
+            }), (0, dV.jsx)("div", {
               className: "PlayerProfileModel",
-              children: (0, TF.jsx)(HF.Suspense, {
-                fallback: (0, TF.jsx)("div", {
+              children: (0, dV.jsx)(tV.Suspense, {
+                fallback: (0, dV.jsx)("div", {
                   className: "PlayerProfileModelLoading",
-                  children: (0, TF.jsx)(DF.b, {})
+                  children: (0, dV.jsx)(YV.d, {})
                 }),
-                children: (0, TF.jsx)(OF.d, {
-                  ref: BF,
+                children: (0, dV.jsx)(lV.c, {
+                  ref: oV,
                   onReady: () => {
-                    Jj()
+                    eX()
                   }
                 })
               })
             })]
-          }), (0, TF.jsxs)("div", {
+          }), (0, dV.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: [(0, TF.jsx)(pj, {
-              profile: Cj
-            }), void 0 !== Cj.playDays && (0, TF.jsx)(GF, {
-              playDays: Cj.playDays,
-              hidden: !0 === Cj.playDaysHidden,
-              extraPlayedDay: lj && void 0 !== Cj.playDaysVisibility ? (0, SF.b)(Cj.player.name) : null,
-              savedVisibility: null !== (FF = Cj.playDaysVisibility) && void 0 !== FF ? FF : null,
-              userContext: dF,
-              onVisibilitySaved: yj
-            }, Cj.player.name), !1, (Cj.socialLinks.length > 0 || Zj) && (0, TF.jsx)(xF.b, {
-              socialLinks: Cj.socialLinks,
-              editable: Zj,
-              userContext: dF,
-              onLinksUpdated: yj
-            }), (0, TF.jsxs)("div", {
+            children: [(0, dV.jsx)(PX, {
+              profile: ZX
+            }), void 0 !== ZX.playDays && (0, dV.jsx)(JV, {
+              playDays: ZX.playDays,
+              hidden: !0 === ZX.playDaysHidden,
+              extraPlayedDay: LX && void 0 !== ZX.playDaysVisibility ? (0, NV.d)(ZX.player.name) : null,
+              savedVisibility: null !== (VV = ZX.playDaysVisibility) && void 0 !== VV ? VV : null,
+              userContext: BV,
+              onVisibilitySaved: nX
+            }, ZX.player.name), !1, (ZX.socialLinks.length > 0 || wX) && (0, dV.jsx)(iV.e, {
+              socialLinks: ZX.socialLinks,
+              editable: wX,
+              userContext: BV,
+              onLinksUpdated: nX
+            }), (0, dV.jsxs)("div", {
               className: "PlayerProfileGames",
-              children: [(0, TF.jsx)("div", {
+              children: [(0, dV.jsx)("div", {
                 className: "PlayerProfileGamesTitle SmallTextBold",
-                children: jF("homePage:profileReleasedGames")
-              }), 0 === Cj.releasedGames.length && (0, TF.jsx)("div", {
+                children: XV("homePage:profileReleasedGames")
+              }), 0 === ZX.releasedGames.length && (0, dV.jsx)("div", {
                 className: "PlayerProfileNoGames",
-                children: jF("homePage:profileNoReleasedGames")
-              }), Cj.releasedGames.length > 0 && (0, TF.jsx)("div", {
+                children: XV("homePage:profileNoReleasedGames")
+              }), ZX.releasedGames.length > 0 && (0, dV.jsx)("div", {
                 className: "PlayerProfileGamesGrid",
-                children: Cj.releasedGames.map((FF => (0, TF.jsx)(RF.f, {
+                children: ZX.releasedGames.map((VV => (0, dV.jsx)(sV.e, {
                   source: {
                     type: "preview",
-                    preview: FF
+                    preview: VV
                   },
                   gameWidth: "100%",
                   useLongRatio: !0,
                   hideFavourites: !0,
                   entrySource: "other"
-                }, FF.schematicId)))
+                }, VV.schematicId)))
               })]
             })]
           })]
@@ -596,21 +596,21 @@ export const modules = {
       })
     }
   },
-  35926: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => ZF
+  36308: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => wV
     });
-    var HF = pF(1233),
-      oF = pF.n(HF),
-      vF = pF(5796),
-      WF = pF(1314),
-      tF = pF(1550),
-      KF = pF(1665),
-      zF = pF(1712),
-      CF = pF(1571),
-      qF = pF(3700),
-      gF = pF(1429);
-    const iF = {
+    var tV = PV(1250),
+      pV = PV.n(tV),
+      fV = PV(5954),
+      IV = PV(1338),
+      SV = PV(1596),
+      gV = PV(1736),
+      jV = PV(1786),
+      ZV = PV(1634),
+      cV = PV(3883),
+      bV = PV(1452);
+    const kV = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -638,163 +638,163 @@ export const modules = {
       }
     };
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        platform: jF
-      } = FF;
-      const pF = "youtube" === jF;
-      return (0, gF.jsxs)("span", {
-        className: oF()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: pF
+        platform: XV
+      } = VV;
+      const PV = "youtube" === XV;
+      return (0, bV.jsxs)("span", {
+        className: pV()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: PV
         }),
-        children: [pF && (0, gF.jsx)(qF.b, {
+        children: [PV && (0, bV.jsx)(cV.e, {
           variant: "white"
-        }), !pF && (0, gF.jsx)(tF.e, {
-          name: iF[jF].icon,
+        }), !PV && (0, bV.jsx)(SV.e, {
+          name: kV[XV].icon,
           kit: "brands"
         })]
       })
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        platform: jF,
-        link: pF,
-        editable: HF,
-        userContext: oF,
-        onLinksUpdated: qF
-      } = FF;
+        platform: XV,
+        link: PV,
+        editable: tV,
+        userContext: pV,
+        onLinksUpdated: cV
+      } = VV;
       const {
-        t: sF
-      } = (0, WF.C)(), ZF = iF[jF];
-      if (!pF && !HF) return null;
+        t: TV
+      } = (0, IV.F)(), wV = kV[XV];
+      if (!PV && !tV) return null;
 
-      function yF() {
-        var FF;
-        if (!oF || !qF) return;
-        CF.NotificationProvider.showInputPopup({
+      function nV() {
+        var VV;
+        if (!pV || !cV) return;
+        ZV.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: ZF.name
+              platform: wV.name
             }
           },
-          prefixText: vF.u[jF],
+          prefixText: fV.t[XV],
           placeholderText: "playBloxd",
-          initialValue: null !== (FF = null === pF || void 0 === pF ? void 0 : pF.handle) && void 0 !== FF ? FF : "",
+          initialValue: null !== (VV = null === PV || void 0 === PV ? void 0 : PV.handle) && void 0 !== VV ? VV : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: pF ? "general:remove" : void 0
-        }).getResult().then((async FF => {
-          if ("notificationTornDown" !== FF && null !== FF) try {
-            "submit" === FF.type ? await zF.e.setSocialLink(oF, jF, FF.value) : await zF.e.clearSocialLink(oF, jF), qF()
-          } catch (pF) {
-            console.error("Failed to update social link", pF), CF.NotificationProvider.showAlertPopup({
-              title: pF.errorMessageForUser,
+          secondaryButtonText: PV ? "general:remove" : void 0
+        }).getResult().then((async VV => {
+          if ("notificationTornDown" !== VV && null !== VV) try {
+            "submit" === VV.type ? await jV.e.setSocialLink(pV, XV, VV.value) : await jV.e.clearSocialLink(pV, XV), cV()
+          } catch (PV) {
+            console.error("Failed to update social link", PV), ZV.NotificationProvider.showAlertPopup({
+              title: PV.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (pF) {
-        const FF = `@${pF.handle}`;
-        return (0, gF.jsxs)("a", {
+      if (PV) {
+        const VV = `@${PV.handle}`;
+        return (0, bV.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: ZF.color
+            background: wV.color
           },
-          href: pF.profileUrl,
+          href: PV.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, gF.jsxs)("div", {
+          children: [(0, bV.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, gF.jsx)(lF, {
-              platform: jF
-            }), (0, gF.jsx)("span", {
+            children: [(0, bV.jsx)(LV, {
+              platform: XV
+            }), (0, bV.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, gF.jsx)("span", {
+              children: (0, bV.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: FF
+                children: VV
               })
             })]
-          }), HF && (0, gF.jsx)("button", {
+          }), tV && (0, bV.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, KF.U)({
+            ...(0, gV.W)({
               stopPropagation: !0
             }),
-            onClick: FF => {
-              FF.stopPropagation(), FF.preventDefault(), yF()
+            onClick: VV => {
+              VV.stopPropagation(), VV.preventDefault(), nV()
             },
-            children: (0, gF.jsx)(tF.e, {
+            children: (0, bV.jsx)(SV.e, {
               name: "pen-to-square"
             })
-          }), !HF && (0, gF.jsx)("span", {
+          }), !tV && (0, bV.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, gF.jsx)(tF.e, {
+            children: (0, bV.jsx)(SV.e, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, gF.jsxs)("button", {
+      return (0, bV.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: ZF.color
+          background: wV.color
         },
-        ...(0, KF.U)(),
+        ...(0, gV.W)(),
         onClick: () => {
-          yF()
+          nV()
         },
-        children: [(0, gF.jsx)(lF, {
-          platform: jF
-        }), (0, gF.jsxs)("span", {
+        children: [(0, bV.jsx)(LV, {
+          platform: XV
+        }), (0, bV.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, gF.jsx)("span", {
+          children: [(0, bV.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: ZF.name
-          }), (0, gF.jsx)("span", {
+            children: wV.name
+          }), (0, bV.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: sF("homePage:profileSocialLinkAdd")
+            children: TV("homePage:profileSocialLinkAdd")
           })]
-        }), (0, gF.jsx)("span", {
+        }), (0, bV.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, gF.jsx)(tF.e, {
+          children: (0, bV.jsx)(SV.e, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        socialLinks: jF,
-        editable: pF = !1,
-        userContext: HF,
-        onLinksUpdated: oF
-      } = FF;
-      if (!pF && 0 === jF.length) return null;
-      const WF = new Map(jF.map((FF => [FF.platform, FF]))),
-        tF = pF ? vF.t : jF.map((FF => FF.platform));
-      return (0, gF.jsx)("div", {
+        socialLinks: XV,
+        editable: PV = !1,
+        userContext: tV,
+        onLinksUpdated: pV
+      } = VV;
+      if (!PV && 0 === XV.length) return null;
+      const IV = new Map(XV.map((VV => [VV.platform, VV]))),
+        SV = PV ? fV.r : XV.map((VV => VV.platform));
+      return (0, bV.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, gF.jsx)("div", {
+        children: (0, bV.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: tF.map((FF => (0, gF.jsx)(sF, {
-            platform: FF,
-            link: WF.get(FF),
-            editable: pF,
-            userContext: HF,
-            onLinksUpdated: oF
-          }, FF)))
+          children: SV.map((VV => (0, bV.jsx)(TV, {
+            platform: VV,
+            link: IV.get(VV),
+            editable: PV,
+            userContext: tV,
+            onLinksUpdated: pV
+          }, VV)))
         })
       })
     }
   },
-  15556: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  15941: VV => {
+    VV.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

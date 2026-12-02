@@ -1,378 +1,378 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  43313: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      startWasmPadGameplay: () => nF
+  43853: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      startWasmPadGameplay: () => QV
     });
-    pF(43315);
-    var HF = pF(43319),
-      oF = pF(43335),
-      vF = pF(2247),
-      WF = pF(43346),
-      tF = pF(6070),
-      KF = pF(6058),
-      zF = pF(43355),
-      CF = pF(38593),
-      qF = pF(6079),
-      gF = pF(43428),
-      iF = pF(3524),
-      lF = pF(10387),
-      sF = pF(43325),
-      ZF = pF(10367),
-      yF = pF(41506);
-    const JF = FF => {
-        const jF = qF.c.indexOf(FF);
-        if (jF < 0) throw new Error(`No core action "${FF}"`);
-        return jF
+    PV(43859);
+    var tV = PV(43865),
+      pV = PV(43878),
+      fV = PV(2323),
+      IV = PV(43896),
+      SV = PV(6234),
+      gV = PV(6217),
+      jV = PV(43899),
+      ZV = PV(39051),
+      cV = PV(6251),
+      bV = PV(43963),
+      kV = PV(3707),
+      LV = PV(10599),
+      TV = PV(43868),
+      wV = PV(10585),
+      nV = PV(42053);
+    const eV = VV => {
+        const XV = cV.d.indexOf(VV);
+        if (XV < 0) throw new Error(`No core action "${VV}"`);
+        return XV
       },
-      RF = JF("primary-fire"),
-      DF = JF("alt-fire"),
-      hF = JF("mid-fire"),
-      bF = JF("jump"),
-      OF = JF("ReloadGun"),
-      YF = JF("SwapCameraZoom"),
-      XF = JF("Zoom"),
-      QF = JF("TouchAction1"),
-      mF = {
-        SpecialAction1: JF("SpecialAction1"),
-        SpecialAction2: JF("SpecialAction2")
+      sV = eV("primary-fire"),
+      YV = eV("alt-fire"),
+      UV = eV("mid-fire"),
+      CV = eV("jump"),
+      lV = eV("ReloadGun"),
+      EV = eV("SwapCameraZoom"),
+      OV = eV("Zoom"),
+      FV = eV("TouchAction1"),
+      KV = {
+        SpecialAction1: eV("SpecialAction1"),
+        SpecialAction2: eV("SpecialAction2")
       },
-      IF = (FF, jF) => {
-        (0, iF.u)(tF.N.PadAction, FF, 0, 0, (0, iF.s)(jF, performance.now()))
+      rV = (VV, XV) => {
+        (0, kV.x)(SV.O.PadAction, VV, 0, 0, (0, kV.t)(XV, performance.now()))
       },
-      MF = FF => {
-        IF(FF, WF.Kd.Down)
+      WV = VV => {
+        rV(VV, IV.wd.Down)
       },
-      TF = FF => {
-        IF(FF, 0)
+      dV = VV => {
+        rV(VV, 0)
       },
-      LF = FF => {
-        MF(FF), TF(FF)
+      aV = VV => {
+        WV(VV), dV(VV)
       },
-      xF = () => {
-        const FF = (0, CF.i)();
-        return null !== FF && void 0 !== FF && FF.isCoreRunning ? FF : null
+      iV = () => {
+        const VV = (0, ZV.g)();
+        return null !== VV && void 0 !== VV && VV.isCoreRunning ? VV : null
       },
-      fF = FF => WF.v.playerFlags(FF.api.apiView, 0),
-      aF = FF => null !== FF && WF.v.targetBlockId(FF.api.apiView, 0) !== WF.nd,
-      VF = () => {
-        const FF = (0, lF.b)(),
-          jF = new sF.e;
-        let pF = !1;
-        const HF = (FF, jF) => {
-            (0, iF.u)(tF.N.PadLook, WF.Sd.Rate, FF, jF, 0)
+      zV = VV => IV.x.playerFlags(VV.api.apiView, 0),
+      uV = VV => null !== VV && IV.x.targetBlockId(VV.api.apiView, 0) !== IV.$c,
+      vV = () => {
+        const VV = (0, LV.c)(),
+          XV = new TV.d;
+        let PV = !1;
+        const tV = (VV, XV) => {
+            (0, kV.x)(SV.O.PadLook, IV.Dd.Rate, VV, XV, 0)
           },
-          oF = () => {
-            pF = !1, jF.reset(), HF(0, 0)
+          pV = () => {
+            PV = !1, XV.reset(), tV(0, 0)
           };
         return {
-          update: (oF, vF, KF) => {
-            pF || (FF.discardPending(), pF = !0);
-            const zF = (0, sF.r)(jF, oF, vF, KF, performance.now());
-            HF(zF.yawRadPerSec, zF.pitchRadPerSec);
-            const CF = FF.drainLookDelta();
-            0 === CF.lV && 0 === CF.sV || (0, iF.u)(tF.N.PadLook, WF.Sd.Gyro, CF.lV, CF.sV, 0)
+          update: (pV, fV, gV) => {
+            PV || (VV.discardPending(), PV = !0);
+            const jV = (0, TV.o)(XV, pV, fV, gV, performance.now());
+            tV(jV.yawRadPerSec, jV.pitchRadPerSec);
+            const ZV = VV.drainLookDelta();
+            0 === ZV.iG && 0 === ZV.vG || (0, kV.x)(SV.O.PadLook, IV.Dd.Gyro, ZV.iG, ZV.vG, 0)
           },
-          release: oF,
-          uninstall: oF
+          release: pV,
+          uninstall: pV
         }
       },
-      EF = () => {
-        const FF = xF();
-        return null !== FF && 0 !== (fF(FF) & WF.Vd.PadSneakToggled)
+      DV = () => {
+        const VV = iV();
+        return null !== VV && 0 !== (zV(VV) & IV.Hd.PadSneakToggled)
       },
-      dF = () => {
-        const FF = (FF => {
-          const jF = FF => function() {
-            return (0, gF.b)(), FF(...arguments)
+      BV = () => {
+        const VV = (VV => {
+          const XV = VV => function() {
+            return (0, bV.b)(), VV(...arguments)
           };
           return {
-            primaryFireDown: jF((FF => (IF(RF, WF.Kd.Down | (FF ? WF.Kd.Repeat : 0)), 0))),
-            primaryFireUp: jF((() => {
-              TF(RF)
+            primaryFireDown: XV((VV => (rV(sV, IV.wd.Down | (VV ? IV.wd.Repeat : 0)), 0))),
+            primaryFireUp: XV((() => {
+              dV(sV)
             })),
-            altFireDown: jF((() => (MF(DF), 0))),
-            altFireUp: jF((() => {
-              TF(DF)
+            altFireDown: XV((() => (WV(YV), 0))),
+            altFireUp: XV((() => {
+              dV(YV)
             })),
-            jumpDown: jF((() => {
-              LF(bF)
+            jumpDown: XV((() => {
+              aV(CV)
             })),
-            specialActionDown: jF((FF => {
-              MF(mF[FF])
+            specialActionDown: XV((VV => {
+              WV(KV[VV])
             })),
-            specialActionUp: jF((FF => {
-              TF(mF[FF])
+            specialActionUp: XV((VV => {
+              dV(KV[VV])
             })),
-            reloadGun: jF((() => {
-              LF(OF)
+            reloadGun: XV((() => {
+              aV(lV)
             })),
-            dropItem: jF((FF => {
-              IF(WF.Od.Drop, WF.Kd.Down | (FF ? WF.Kd.Stack : 0))
+            dropItem: XV((VV => {
+              rV(IV.yd.Drop, IV.wd.Down | (VV ? IV.wd.Stack : 0))
             })),
-            swapCameraZoom: jF((() => {
-              LF(YF)
+            swapCameraZoom: XV((() => {
+              aV(EV)
             })),
-            zoom: jF((FF => {
-              FF ? MF(XF) : TF(XF)
+            zoom: XV((VV => {
+              VV ? WV(OV) : dV(OV)
             })),
-            pickBlock: jF((() => (LF(hF), aF(FF()))))
+            pickBlock: XV((() => (aV(UV), uV(VV()))))
           }
-        })(xF);
-        let jF = !1,
-          pF = null;
-        const HF = () => {
-          var FF;
-          null === (FF = pF) || void 0 === FF || FF(), pF = null
+        })(iV);
+        let XV = !1,
+          PV = null;
+        const tV = () => {
+          var VV;
+          null === (VV = PV) || void 0 === VV || VV(), PV = null
         };
         return {
-          bodies: () => FF,
-          look: VF(),
-          move: (FF, pF) => {
-            var oF;
-            HF();
+          bodies: () => VV,
+          look: vV(),
+          move: (VV, PV) => {
+            var pV;
+            tV();
             const {
-              bits: vF,
-              flips: tF
-            } = (FF => {
-              if (null === FF) return {
-                bits: WF.Qd.Peek,
+              bits: fV,
+              flips: SV
+            } = (VV => {
+              if (null === VV) return {
+                bits: IV.Bd.Peek,
                 flips: 0
               };
-              const jF = FF.sneakHeld ? WF.Qd.SneakHeld : 0;
-              return "hold" === FF.mode ? {
-                bits: jF | WF.Qd.SneakHoldMode,
-                flips: FF.sneakTogglePressed ? 1 : 0
+              const XV = VV.sneakHeld ? IV.Bd.SneakHeld : 0;
+              return "hold" === VV.mode ? {
+                bits: XV | IV.Bd.SneakHoldMode,
+                flips: VV.sneakTogglePressed ? 1 : 0
               } : {
-                bits: jF,
-                flips: FF.sneakPressed || FF.sneakTogglePressed ? 1 : 0
+                bits: XV,
+                flips: VV.sneakPressed || VV.sneakTogglePressed ? 1 : 0
               }
-            })(pF);
-            null !== (oF = xF()) && void 0 !== oF && oF.padMove(FF.x, FF.y, FF.magnitude, FF.headingOffset, (FF => WF.Qd.Active | (FF.jumpHeld ? WF.Qd.JumpHeld : 0) | (FF.jumpPressed ? WF.Qd.JumpPressed : 0) | (FF.running ? WF.Qd.Running : 0) | (FF.sprintHeld ? WF.Qd.SprintHeld : 0))(FF) | vF, tF) && (jF = !0), (0, ZF.g)(EF())
+            })(PV);
+            null !== (pV = iV()) && void 0 !== pV && pV.padMove(VV.x, VV.y, VV.magnitude, VV.headingOffset, (VV => IV.Bd.Active | (VV.jumpHeld ? IV.Bd.JumpHeld : 0) | (VV.jumpPressed ? IV.Bd.JumpPressed : 0) | (VV.running ? IV.Bd.Running : 0) | (VV.sprintHeld ? IV.Bd.SprintHeld : 0))(VV) | fV, SV) && (XV = !0), (0, wV.g)(DV())
           },
           stopMoving: () => {
-            var FF;
-            jF && (jF = !(null !== (FF = xF()) && void 0 !== FF && FF.padMove(0, 0, 0, 0, 0, 0)), HF(), pF = (0, KF.x)((() => {
-              HF(), (0, ZF.g)(EF())
+            var VV;
+            XV && (XV = !(null !== (VV = iV()) && void 0 !== VV && VV.padMove(0, 0, 0, 0, 0, 0)), tV(), PV = (0, gV.x)((() => {
+              tV(), (0, wV.g)(DV())
             })))
           },
-          uninstall: HF,
-          deviceChanged: FF => {
-            var pF;
-            "touch" === FF ? ((0, ZF.g)(!1), null !== (pF = xF()) && void 0 !== pF && pF.padMove(0, 0, 0, 0, WF.Qd.EndToggle, 0) && (jF = !1)) : "gamepad" === FF && (0, ZF.g)(EF())
+          uninstall: tV,
+          deviceChanged: VV => {
+            var PV;
+            "touch" === VV ? ((0, wV.g)(!1), null !== (PV = iV()) && void 0 !== PV && PV.padMove(0, 0, 0, 0, IV.Bd.EndToggle, 0) && (XV = !1)) : "gamepad" === VV && (0, wV.g)(DV())
           },
-          hasPlayer: () => null !== xF(),
+          hasPlayer: () => null !== iV(),
           isPlayerDead: () => {
-            var FF;
-            return !1 === (null === (FF = xF()) || void 0 === FF ? void 0 : FF.localPlayerAlive())
+            var VV;
+            return !1 === (null === (VV = iV()) || void 0 === VV ? void 0 : VV.localPlayerAlive())
           },
           isReplayMode: () => {
-            const FF = xF();
-            return null !== FF && 0 !== (fF(FF) & WF.Vd.Replay)
+            const VV = iV();
+            return null !== VV && 0 !== (zV(VV) & IV.Hd.Replay)
           },
           isFreeCameraOn: () => {
-            const FF = xF();
-            return null !== FF && 0 !== (fF(FF) & WF.Vd.FreeCam)
+            const VV = iV();
+            return null !== VV && 0 !== (zV(VV) & IV.Hd.FreeCam)
           },
-          targetsBlock: () => aF(xF()),
+          targetsBlock: () => uV(iV()),
           selectedSlotEmpty: () => {
-            var FF;
-            return !(null !== (FF = xF()) && void 0 !== FF && FF.items.dz())
+            var VV;
+            return !(null !== (VV = iV()) && void 0 !== VV && VV.items.Zg())
           },
-          pickBlockAllowed: () => !!vF.c.get("creative") && !!vF.c.get("canPickBlocks"),
-          zoomAllowed: () => !!vF.c.get("canUseZoomKey"),
-          scrollHotbar: FF => {
-            IF(WF.Od.Hotbar, WF.Kd.Down | (FF > 0 ? WF.Kd.Next : 0))
+          pickBlockAllowed: () => !!fV.c.get("creative") && !!fV.c.get("canPickBlocks"),
+          zoomAllowed: () => !!fV.c.get("canUseZoomKey"),
+          scrollHotbar: VV => {
+            rV(IV.yd.Hotbar, IV.wd.Down | (VV > 0 ? IV.wd.Next : 0))
           },
-          hasFullInventory: zF.j,
-          hasLobbyTab: () => (0, yF.d)({
-            lobbyLeaderboardInfo: vF.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: vF.c.get("lobbyManage")
+          hasFullInventory: jV.n,
+          hasLobbyTab: () => (0, nV.d)({
+            lobbyLeaderboardInfo: fV.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: fV.c.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var FF, jF, pF, HF;
-            const oF = xF();
+            var VV, XV, PV, tV;
+            const pV = iV();
             return {
-              holdingGun: !1 !== (null === oF || void 0 === oF ? void 0 : oF.localPlayerAlive()) && "Gun" === (null === oF || void 0 === oF || null === (FF = oF.items.dz()) || void 0 === FF || null === (jF = FF.typeObj) || void 0 === jF ? void 0 : jF.type),
-              customButtons: null !== (pF = vF.c.get("customButtons")) && void 0 !== pF ? pF : null,
-              touchscreenActionButton: null !== (HF = vF.c.get("touchscreenActionButton")) && void 0 !== HF ? HF : null
+              holdingGun: !1 !== (null === pV || void 0 === pV ? void 0 : pV.localPlayerAlive()) && "Gun" === (null === pV || void 0 === pV || null === (VV = pV.items.Zg()) || void 0 === VV || null === (XV = VV.typeObj) || void 0 === XV ? void 0 : XV.type),
+              customButtons: null !== (PV = fV.c.get("customButtons")) && void 0 !== PV ? PV : null,
+              touchscreenActionButton: null !== (tV = fV.c.get("touchscreenActionButton")) && void 0 !== tV ? tV : null
             }
           },
-          pressTouchButton: FF => {
-            FF ? MF(QF) : TF(QF)
+          pressTouchButton: VV => {
+            VV ? WV(FV) : dV(FV)
           }
         }
       },
-      nF = () => {
-        const FF = (0, oF.e)(dF()),
-          jF = (0, HF.d)(),
-          pF = null;
+      QV = () => {
+        const VV = (0, pV.d)(BV()),
+          XV = (0, tV.c)(),
+          PV = null;
         return () => {
-          FF(), jF(), null === pF || void 0 === pF || pF()
+          VV(), XV(), null === PV || void 0 === PV || PV()
         }
       }
   },
-  6058: (FF, jF, pF) => {
-    pF.d(jF, {
-      A: () => IF,
-      E: () => JF,
-      G: () => WF,
-      H: () => tF,
-      J: () => XF,
-      e: () => YF,
-      h: () => DF,
-      i: () => TF,
-      m: () => MF,
-      q: () => yF,
-      r: () => bF,
-      t: () => RF,
-      v: () => hF,
-      x: () => QF,
-      z: () => mF
+  6217: (VV, XV, PV) => {
+    PV.d(XV, {
+      A: () => rV,
+      E: () => eV,
+      F: () => IV,
+      I: () => SV,
+      K: () => OV,
+      b: () => EV,
+      d: () => YV,
+      f: () => dV,
+      j: () => WV,
+      l: () => nV,
+      p: () => CV,
+      t: () => sV,
+      w: () => UV,
+      x: () => FV,
+      y: () => KV
     });
-    var HF = pF(6062);
-    const oF = {
+    var tV = PV(6225);
+    const pV = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let vF = oF;
+    let fV = pV;
 
-    function WF(FF) {
-      vF = null !== FF && void 0 !== FF ? FF : oF
+    function IV(VV) {
+      fV = null !== VV && void 0 !== VV ? VV : pV
     }
 
-    function tF() {
-      return vF
+    function SV() {
+      return fV
     }
-    const KF = new Set,
-      zF = new Set;
-    let CF = -1;
-    const qF = new Set,
-      gF = new Set;
-    let iF = 0,
-      lF = 0;
-    const sF = new Set,
-      ZF = new Set;
+    const gV = new Set,
+      jV = new Set;
+    let ZV = -1;
+    const cV = new Set,
+      bV = new Set;
+    let kV = 0,
+      LV = 0;
+    const TV = new Set,
+      wV = new Set;
 
-    function yF(FF) {
-      return KF.add(FF), () => {
-        KF.delete(FF)
+    function nV(VV) {
+      return gV.add(VV), () => {
+        gV.delete(VV)
       }
     }
 
-    function JF(FF, jF) {
-      for (const HF of KF) try {
-        HF(FF)
-      } catch (pF) {
-        jF(pF)
+    function eV(VV, XV) {
+      for (const tV of gV) try {
+        tV(VV)
+      } catch (PV) {
+        XV(PV)
       }
     }
 
-    function RF(FF) {
-      return zF.add(FF), () => {
-        zF.delete(FF)
+    function sV(VV) {
+      return jV.add(VV), () => {
+        jV.delete(VV)
       }
     }
 
-    function DF(FF, jF) {
-      const pF = CF < 0 ? 0 : FF - CF;
-      CF = FF;
-      for (const oF of zF) try {
-        oF(pF)
-      } catch (HF) {
-        jF(HF)
+    function YV(VV, XV) {
+      const PV = ZV < 0 ? 0 : VV - ZV;
+      ZV = VV;
+      for (const pV of jV) try {
+        pV(PV)
+      } catch (tV) {
+        XV(tV)
       }
     }
 
-    function hF(FF) {
-      return qF.add(FF), () => {
-        qF.delete(FF)
+    function UV(VV) {
+      return cV.add(VV), () => {
+        cV.delete(VV)
       }
     }
 
-    function bF(FF) {
-      return gF.add(FF), () => {
-        gF.delete(FF)
+    function CV(VV) {
+      return bV.add(VV), () => {
+        bV.delete(VV)
       }
     }
-    let OF = 0;
+    let lV = 0;
 
-    function YF(FF) {
-      OF += FF
+    function EV(VV) {
+      lV += VV
     }
 
-    function XF() {
-      const FF = OF;
-      return OF = 0, FF
+    function OV() {
+      const VV = lV;
+      return lV = 0, VV
     }
 
-    function QF(FF) {
-      return sF.add(FF), () => {
-        sF.delete(FF)
-      }
-    }
-
-    function mF(FF) {
-      return ZF.add(FF), () => {
-        ZF.delete(FF)
+    function FV(VV) {
+      return TV.add(VV), () => {
+        TV.delete(VV)
       }
     }
 
-    function IF() {
-      iF = 0, lF = 0, CF = -1
+    function KV(VV) {
+      return wV.add(VV), () => {
+        wV.delete(VV)
+      }
     }
 
-    function MF(FF, jF) {
-      if ("paced" === FF) return lF += jF, null;
-      if ("drawn" !== FF && "skipped" !== FF) return null;
-      const pF = jF + lF;
-      return lF = 0, pF
+    function rV() {
+      kV = 0, LV = 0, ZV = -1
     }
 
-    function TF(FF, jF, pF, oF) {
-      const vF = (0, HF.j)(jF),
-        WF = FF > 0 ? performance.now() : 0;
-      for (let HF = 0; HF < FF; HF++)
-        for (const FF of sF) try {
-          FF()
-        } catch (tF) {
-          oF(tF)
+    function WV(VV, XV) {
+      if ("paced" === VV) return LV += XV, null;
+      if ("drawn" !== VV && "skipped" !== VV) return null;
+      const PV = XV + LV;
+      return LV = 0, PV
+    }
+
+    function dV(VV, XV, PV, pV) {
+      const fV = (0, tV.h)(XV),
+        IV = VV > 0 ? performance.now() : 0;
+      for (let tV = 0; tV < VV; tV++)
+        for (const VV of TV) try {
+          VV()
+        } catch (SV) {
+          pV(SV)
         }
-      if (FF > 0 && YF(performance.now() - WF), null !== pF) {
-        for (const FF of qF) try {
-          FF(pF)
-        } catch (tF) {
-          oF(tF)
+      if (VV > 0 && EV(performance.now() - IV), null !== PV) {
+        for (const VV of cV) try {
+          VV(PV)
+        } catch (SV) {
+          pV(SV)
         }
-        iF += pF
+        kV += PV
       }
-      if ("drawn" === jF) {
-        const FF = iF;
-        iF = 0;
-        for (const jF of gF) try {
-          jF(FF)
-        } catch (tF) {
-          oF(tF)
+      if ("drawn" === XV) {
+        const VV = kV;
+        kV = 0;
+        for (const XV of bV) try {
+          XV(VV)
+        } catch (SV) {
+          pV(SV)
         }
       }
-      for (const HF of ZF) try {
-        HF(FF, vF)
-      } catch (tF) {
-        oF(tF)
+      for (const tV of wV) try {
+        tV(VV, fV)
+      } catch (SV) {
+        pV(SV)
       }
     }
   },
-  6079: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => oF,
-      d: () => vF,
-      h: () => WF,
-      i: () => HF,
-      k: () => tF
+  6251: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => pV,
+      e: () => fV,
+      f: () => IV,
+      h: () => tV,
+      l: () => SV
     });
-    const HF = {
+    const tV = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      oF = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      vF = {
+      pV = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      fV = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      WF = {
+      IV = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      tF = [16]
+      SV = [16]
   },
-  43428: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => WF,
-      d: () => vF,
-      h: () => oF
+  43963: (VV, XV, PV) => {
+    PV.d(XV, {
+      b: () => IV,
+      c: () => fV,
+      f: () => pV
     });
-    let HF = null;
+    let tV = null;
 
-    function oF(FF) {
-      HF = FF
+    function pV(VV) {
+      tV = VV
     }
 
-    function vF(FF) {
-      HF === FF && (HF = null)
+    function fV(VV) {
+      tV === VV && (tV = null)
     }
 
-    function WF() {
-      var FF;
-      null === (FF = HF) || void 0 === FF || FF()
+    function IV() {
+      var VV;
+      null === (VV = tV) || void 0 === VV || VV()
     }
   },
-  6085: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => tF,
-      i: () => WF,
-      j: () => zF
+  6255: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => SV,
+      h: () => IV,
+      i: () => jV
     });
-    var HF = pF(3518),
-      oF = pF(3524);
-    const vF = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var tV = PV(3698),
+      pV = PV(3707);
+    const fV = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function WF(FF) {
-      return FF instanceof HTMLElement && (!!(FF.isContentEditable || FF instanceof HTMLTextAreaElement || FF instanceof HTMLSelectElement) || FF instanceof HTMLInputElement && !vF.has(FF.type))
+    function IV(VV) {
+      return VV instanceof HTMLElement && (!!(VV.isContentEditable || VV instanceof HTMLTextAreaElement || VV instanceof HTMLSelectElement) || VV instanceof HTMLInputElement && !fV.has(VV.type))
     }
 
-    function tF(FF) {
-      let jF = null;
-      const pF = pF => {
-          const oF = WF(pF);
-          oF !== jF && (jF = oF, FF(HF.g.UiCapture, HF.u.Keyboard, 0, 0, oF ? HF.u.Keyboard : 0))
+    function SV(VV) {
+      let XV = null;
+      const PV = PV => {
+          const pV = IV(PV);
+          pV !== XV && (XV = pV, VV(tV.g.UiCapture, tV.u.Keyboard, 0, 0, pV ? tV.u.Keyboard : 0))
         },
-        oF = FF => {
-          pF(FF.target)
+        pV = VV => {
+          PV(VV.target)
         },
-        vF = FF => {
-          pF(FF.relatedTarget)
+        fV = VV => {
+          PV(VV.relatedTarget)
         },
-        tF = () => {
-          pF(document.activeElement)
+        SV = () => {
+          PV(document.activeElement)
         },
-        KF = {
+        gV = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", oF, KF), document.addEventListener("focusout", vF, KF), document.addEventListener("keydown", tF, KF), pF(document.activeElement), () => {
-        document.removeEventListener("focusin", oF, KF), document.removeEventListener("focusout", vF, KF), document.removeEventListener("keydown", tF, KF)
+      return document.addEventListener("focusin", pV, gV), document.addEventListener("focusout", fV, gV), document.addEventListener("keydown", SV, gV), PV(document.activeElement), () => {
+        document.removeEventListener("focusin", pV, gV), document.removeEventListener("focusout", fV, gV), document.removeEventListener("keydown", SV, gV)
       }
     }
-    const KF = new Map;
+    const gV = new Map;
 
-    function zF(FF, jF) {
-      var pF;
-      let HF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      KF.set(HF, (null !== (pF = KF.get(HF)) && void 0 !== pF ? pF : 0) & ~FF | jF & FF);
-      let vF = 0;
-      for (const oF of KF.values()) vF |= oF;
-      return (0, oF.C)(FF, vF & FF)
+    function jV(VV, XV) {
+      var PV;
+      let tV = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      gV.set(tV, (null !== (PV = gV.get(tV)) && void 0 !== PV ? PV : 0) & ~VV | XV & VV);
+      let fV = 0;
+      for (const pV of gV.values()) fV |= pV;
+      return (0, pV.E)(VV, fV & VV)
     }
   },
-  39274: (FF, jF, pF) => {
-    function HF(FF) {
-      return FF.includes("Leaf Bed")
+  39830: (VV, XV, PV) => {
+    function tV(VV) {
+      return VV.includes("Leaf Bed")
     }
 
-    function oF(FF) {
-      return / Bed(?: Head)?(?:\||$)/.test(FF) && !HF(FF)
+    function pV(VV) {
+      return / Bed(?: Head)?(?:\||$)/.test(VV) && !tV(VV)
     }
 
-    function vF(FF) {
-      return FF.includes(" Strongbed")
+    function fV(VV) {
+      return VV.includes(" Strongbed")
     }
 
-    function WF(FF) {
-      return HF(FF) || oF(FF) || vF(FF)
+    function IV(VV) {
+      return tV(VV) || pV(VV) || fV(VV)
     }
-    pF.d(jF, {
-      c: () => WF,
-      f: () => HF,
-      i: () => vF,
-      l: () => oF
+    PV.d(XV, {
+      e: () => IV,
+      i: () => tV,
+      m: () => fV,
+      q: () => pV
     })
   },
-  39268: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => zF
+  39828: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => jV
     });
-    var HF = pF(39274),
-      oF = pF(10797);
-    const vF = [],
-      WF = [],
-      tF = [],
-      KF = [];
-    for (const CF of Object.keys(oF.n))(0, HF.f)(CF) ? vF.push(CF) : (0, HF.l)(CF) && WF.push(CF), (0, HF.i)(CF) && tF.push(CF), (CF.includes(" Bed Head") || CF.includes(" Strongbed Head")) && KF.push(CF);
-    const zF = {
-      leafBeds: vF,
-      woolBeds: WF,
-      strongBeds: tF,
-      beds: [...vF, ...WF, ...tF],
-      bedHeads: KF,
+    var tV = PV(39830),
+      pV = PV(11060);
+    const fV = [],
+      IV = [],
+      SV = [],
+      gV = [];
+    for (const ZV of Object.keys(pV.n))(0, tV.i)(ZV) ? fV.push(ZV) : (0, tV.q)(ZV) && IV.push(ZV), (0, tV.m)(ZV) && SV.push(ZV), (ZV.includes(" Bed Head") || ZV.includes(" Strongbed Head")) && gV.push(ZV);
+    const jV = {
+      leafBeds: fV,
+      woolBeds: IV,
+      strongBeds: SV,
+      beds: [...fV, ...IV, ...SV],
+      bedHeads: gV,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7759: (FF, jF, pF) => {
-    pF.d(jF, {
-      c: () => WF,
-      g: () => oF,
-      h: () => KF,
-      j: () => vF,
-      l: () => zF,
-      o: () => HF,
-      s: () => tF
+  7922: (VV, XV, PV) => {
+    PV.d(XV, {
+      e: () => IV,
+      g: () => pV,
+      i: () => gV,
+      m: () => fV,
+      n: () => jV,
+      o: () => tV,
+      s: () => SV
     });
-    let HF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
+    let tV = function(VV) {
+        return VV[VV.DEFAULT = 0] = "DEFAULT", VV[VV.BOAT = 1] = "BOAT", VV[VV.GLIDER = 2] = "GLIDER", VV[VV.BALLOON = 3] = "BALLOON", VV[VV.SLEEPING = 4] = "SLEEPING", VV[VV.RIDING_MOB = 5] = "RIDING_MOB", VV[VV.CAR = 6] = "CAR", VV[VV.HOVERCRAFT = 7] = "HOVERCRAFT", VV
       }({}),
-      oF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
+      pV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.OBSIDIAN = 1] = "OBSIDIAN", VV[VV.SPEED = 2] = "SPEED", VV
       }({}),
-      vF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
+      fV = function(VV) {
+        return VV[VV.WOOD = 0] = "WOOD", VV[VV.IRON = 1] = "IRON", VV[VV.GOLD = 2] = "GOLD", VV[VV.DIAMOND = 3] = "DIAMOND", VV
       }({}),
-      WF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
+      IV = function(VV) {
+        return VV[VV.YELLOW = 0] = "YELLOW", VV[VV.WHITE = 1] = "WHITE", VV[VV.RED = 2] = "RED", VV[VV.PURPLE = 3] = "PURPLE", VV[VV.PINK = 4] = "PINK", VV[VV.ORANGE = 5] = "ORANGE", VV[VV.MAGENTA = 6] = "MAGENTA", VV[VV.LIME = 7] = "LIME", VV[VV.LIGHT_GRAY = 8] = "LIGHT_GRAY", VV[VV.LIGHT_BLUE = 9] = "LIGHT_BLUE", VV[VV.GREEN = 10] = "GREEN", VV[VV.GRAY = 11] = "GRAY", VV[VV.CYAN = 12] = "CYAN", VV[VV.BROWN = 13] = "BROWN", VV[VV.BLUE = 14] = "BLUE", VV[VV.BLACK = 15] = "BLACK", VV
       }({}),
-      tF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
+      SV = function(VV) {
+        return VV[VV.ROTATION_1 = 0] = "ROTATION_1", VV[VV.ROTATION_2 = 1] = "ROTATION_2", VV[VV.ROTATION_3 = 2] = "ROTATION_3", VV[VV.ROTATION_4 = 3] = "ROTATION_4", VV
       }({}),
-      KF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
+      gV = function(VV) {
+        return VV[VV.KART = 0] = "KART", VV[VV.OFF_ROADER = 1] = "OFF_ROADER", VV[VV.CAR = 2] = "CAR", VV[VV.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", VV[VV.ARMORED_CAR = 4] = "ARMORED_CAR", VV[VV.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", VV[VV.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", VV[VV.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", VV
       }({});
-    HF.DEFAULT, HF.BOAT, oF.SPEED, HF.GLIDER, vF.DIAMOND, HF.BALLOON, WF.BLACK, HF.SLEEPING, tF.ROTATION_4, HF.RIDING_MOB, HF.CAR, KF.MOONSTONE_MINING_DRILL, HF.HOVERCRAFT;
-    let zF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
+    tV.DEFAULT, tV.BOAT, pV.SPEED, tV.GLIDER, fV.DIAMOND, tV.BALLOON, IV.BLACK, tV.SLEEPING, SV.ROTATION_4, tV.RIDING_MOB, tV.CAR, gV.MOONSTONE_MINING_DRILL, tV.HOVERCRAFT;
+    let jV = function(VV) {
+      return VV[VV.NORMAL = 0] = "NORMAL", VV[VV.GLIDING = 1] = "GLIDING", VV[VV.FLOATING = 2] = "FLOATING", VV
     }({})
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

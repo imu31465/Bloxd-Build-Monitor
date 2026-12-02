@@ -1,643 +1,638 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  38712: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      default: () => pj
+  39202: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      default: () => PX
     });
-    var HF = pF(51);
-    const oF = "newPlayerDeal",
-      vF = 36e5,
-      WF = [4, 12, 20, 20, 30];
-    const tF = 12 * vF;
+    var tV = PV(70);
+    const pV = "newPlayerDeal",
+      fV = 36e5,
+      IV = [4, 12, 20, 20, 30];
+    const SV = 12 * fV;
 
-    function KF(FF) {
-      return FF - tF
+    function gV(VV) {
+      return VV - SV
     }
 
-    function zF(FF, jF, pF) {
-      const HF = KF(pF);
-      return jF >= HF && jF < pF && (null === FF.lastShownAt || FF.lastShownAt < HF)
+    function jV(VV, XV, PV) {
+      const tV = gV(PV);
+      return XV >= tV && XV < PV && (null === VV.lastShownAt || VV.lastShownAt < tV)
     }
 
-    function CF(FF, jF) {
+    function ZV(VV, XV) {
       const {
-        arrival: pF,
-        now: HF,
-        endsAt: oF,
-        playedOnDevice: tF
-      } = jF;
-      return !(HF >= oF || !tF) && (!(!zF(FF, HF, oF) && 0 !== FF.shownCount && null !== FF.lastShownAt) || "open" === pF && HF - FF.lastShownAt >= (KF = FF.shownCount, WF[Math.min(Math.max(KF, 1), WF.length) - 1] * vF));
-      var KF
+        arrival: PV,
+        now: tV,
+        endsAt: pV,
+        playedOnDevice: SV
+      } = XV;
+      return !(tV >= pV || !SV) && (!(!jV(VV, tV, pV) && 0 !== VV.shownCount && null !== VV.lastShownAt) || "open" === PV && tV - VV.lastShownAt >= (gV = VV.shownCount, IV[Math.min(Math.max(gV, 1), IV.length) - 1] * fV));
+      var gV
     }
-    var qF = pF(344),
-      gF = pF(1692),
-      iF = pF(20),
-      lF = pF(3143),
-      sF = pF(4380),
-      ZF = pF(4389),
-      yF = pF(2242),
-      JF = pF(1324),
-      RF = pF(1252);
-    var DF = pF(1571),
-      hF = pF(29),
-      bF = pF(708),
-      OF = pF(3736),
-      YF = pF(1579),
-      XF = pF(3743),
-      QF = pF(3169),
-      mF = pF(1247),
-      IF = pF(5413),
-      MF = pF(3779),
-      TF = pF(3785),
-      LF = pF(1314),
-      xF = pF(1665),
-      fF = pF(4449),
-      aF = pF(36123),
-      VF = pF(3788),
-      EF = pF(36139),
-      dF = pF(1429);
+    var cV = PV(396),
+      bV = PV(1763),
+      kV = PV(24),
+      LV = PV(2421),
+      TV = PV(4709),
+      wV = PV(4237),
+      nV = PV(2321),
+      eV = PV(1351),
+      sV = PV(1272);
+    var YV = PV(1634),
+      UV = PV(42),
+      CV = PV(717),
+      lV = PV(3911),
+      EV = PV(1639),
+      OV = PV(3918),
+      FV = PV(3360),
+      KV = PV(1270),
+      rV = PV(5571),
+      WV = PV(3945),
+      dV = PV(3954),
+      aV = PV(1338),
+      iV = PV(1736),
+      zV = PV(4766),
+      uV = PV(36508),
+      vV = PV(3957),
+      DV = PV(36524),
+      BV = PV(1452);
 
-    function nF(FF) {
+    function QV(VV) {
       let {
-        shownView: jF,
-        close: pF,
-        shownAt: oF
-      } = FF;
+        shownView: XV,
+        close: PV,
+        shownAt: pV
+      } = VV;
       const {
-        t: vF
-      } = (0, LF.C)(), WF = (0, MF.S)(), {
-        purchaseUnderWay: tF,
-        notice: KF,
-        needsLogin: zF,
-        buyPack: CF
-      } = (0, EF.d)("popup", (() => {
-        pF(!1)
-      })), qF = null === WF;
-      (0, HF.useEffect)((() => {
-        qF && pF(!1)
-      }), [qF, pF]);
-      const gF = null !== WF && void 0 !== WF ? WF : jF;
-      (0, HF.useLayoutEffect)((() => {
-        oF.current = performance.now()
-      }), [oF]);
-      const iF = FF => {
-        (0, VF.f)(oF.current, performance.now()) || FF()
+        t: fV
+      } = (0, aV.F)(), IV = (0, WV.V)(), {
+        purchaseUnderWay: SV,
+        notice: gV,
+        needsLogin: jV,
+        buyPack: ZV
+      } = (0, DV.g)("popup", (() => {
+        PV(!1)
+      })), cV = null === IV;
+      (0, tV.useEffect)((() => {
+        cV && PV(!1)
+      }), [cV, PV]);
+      const bV = null !== IV && void 0 !== IV ? IV : XV;
+      (0, tV.useLayoutEffect)((() => {
+        pV.current = performance.now()
+      }), [pV]);
+      const kV = VV => {
+        (0, vV.i)(pV.current, performance.now()) || VV()
       };
-      return (0, dF.jsxs)("div", {
+      return (0, BV.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, dF.jsx)("div", {
+        children: [(0, BV.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: vF("newPlayerDeal:title")
-        }), (0, dF.jsx)("div", {
+          children: fV("newPlayerDeal:title")
+        }), (0, BV.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: vF("newPlayerDeal:samePrice")
-        }), (0, dF.jsx)(aF.e, {
+          children: fV("newPlayerDeal:samePrice")
+        }), (0, BV.jsx)(uV.d, {
           className: "NewPlayerDealClockBig",
-          endsAt: gF.endsAt
-        }), (0, dF.jsx)(aF.i, {
-          view: gF,
-          needsLogin: zF,
-          busy: tF,
+          endsAt: bV.endsAt
+        }), (0, BV.jsx)(uV.h, {
+          view: bV,
+          needsLogin: jV,
+          busy: SV,
           highlight: null,
-          onBuy: FF => {
-            iF((() => {
-              CF(gF, FF)
+          onBuy: VV => {
+            kV((() => {
+              ZV(bV, VV)
             }))
           }
-        }), (0, dF.jsx)(fF.f, {
-          notice: KF,
+        }), (0, BV.jsx)(zV.c, {
+          notice: gV,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, dF.jsx)(xF.H, {
+        }), (0, BV.jsx)(iV.I, {
           className: "NewPlayerDealNoThanks",
           onClick: () => {
-            iF((() => {
-              pF(!0)
+            kV((() => {
+              PV(!0)
             }))
           },
-          children: vF("newPlayerDeal:noThanks")
+          children: fV("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function BF(FF) {
+    function oV(VV) {
       let {
-        arm: jF,
-        children: pF
-      } = FF;
-      return (0, HF.useEffect)((() => {
-        (0, MF.I)(!0)
-      }), []), (0, MF.V)(jF, "popup"), pF
+        arm: XV,
+        children: PV
+      } = VV;
+      return (0, tV.useEffect)((() => {
+        (0, WV.M)(!0)
+      }), []), (0, WV.W)(XV, "popup"), PV
     }
 
-    function AF(FF) {
-      let jF = null;
-      const pF = {
+    function hV(VV) {
+      let XV = null;
+      const PV = {
         current: 1 / 0
       };
-      let HF = () => {};
-      DF.NotificationProvider.showCustomPopup({
-        body: oF => (HF = oF, (0, dF.jsx)(BF, {
-          arm: FF.arm,
-          children: (0, dF.jsx)(nF, {
-            shownView: FF,
-            close: FF => {
-              jF ??= FF, oF()
+      let tV = () => {};
+      YV.NotificationProvider.showCustomPopup({
+        body: pV => (tV = pV, (0, BV.jsx)(oV, {
+          arm: VV.arm,
+          children: (0, BV.jsx)(QV, {
+            shownView: VV,
+            close: VV => {
+              XV ??= VV, pV()
             },
-            shownAt: pF
+            shownAt: PV
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, VF.f)(pF.current, performance.now()) || HF()
+          (0, vV.i)(PV.current, performance.now()) || tV()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((pF => {
-        (0, MF.I)(!1), !1 !== jF && "notificationTornDown" !== pF && (0, MF.A)("new_player_deal.close", (0, VF.d)(FF.arm, "popup"))
+      }).getResult().then((PV => {
+        (0, WV.M)(!1), !1 !== XV && "notificationTornDown" !== PV && (0, WV.F)("new_player_deal.close", (0, vV.d)(VV.arm, "popup"))
       }))
     }
-    const UF = 2500,
-      eF = 6e4;
-    const GF = 500,
-      SF = 6e4;
+    const qV = 2500,
+      GV = 6e4;
+    const JV = 500,
+      NV = 6e4;
 
-    function wF(FF) {
-      const jF = Date.now() + SF;
-      return new Promise((pF => {
-        const HF = () => {
-          FF() ? (0, XF.i)() || DF.NotificationProvider.hasPopup() || (0, YF.h)() || (0, MF.q)() || null !== iF.e.get("openEverythingMenuName") ? Date.now() > jF ? pF(!1) : setTimeout(HF, GF) : pF(!0) : pF(!1)
+    function RV(VV) {
+      const XV = Date.now() + NV;
+      return new Promise((PV => {
+        const tV = () => {
+          VV() ? (0, OV.g)() || YV.NotificationProvider.hasPopup() || (0, EV.l)() || (0, WV.v)() || null !== kV.b.get("openEverythingMenuName") ? Date.now() > XV ? PV(!1) : setTimeout(tV, JV) : PV(!0) : PV(!1)
         };
-        HF()
+        tV()
       }))
     }
-    const cF = "newPlayerDealPointerDeferred_";
-    let uF = !1,
-      rF = null;
+    const MV = "newPlayerDealPointerDeferred_";
+    let AV = !1,
+      yV = null;
 
-    function kF(FF, jF) {
-      var pF;
-      return (null === (pF = rF) || void 0 === pF ? void 0 : pF.accountId) === jF && rF.shownCount === FF.shownCount
+    function xV(VV, XV) {
+      var PV;
+      return (null === (PV = yV) || void 0 === PV ? void 0 : PV.accountId) === XV && yV.shownCount === VV.shownCount
     }
 
-    function PF(FF, jF, pF) {
-      return !!kF(jF, pF) && (rF = null, (0, MF.v)(pF), AF(FF), !0)
+    function HV(VV, XV, PV) {
+      return !!xV(XV, PV) && (yV = null, (0, WV.A)(PV), hV(VV), !0)
     }
-    async function NF(FF, jF, pF, HF) {
-      if (uF) return !1;
-      let oF;
-      uF = !0;
+    async function mV(VV, XV, PV, tV) {
+      if (AV) return !1;
+      let pV;
+      AV = !0;
       try {
-        oF = await async function(FF) {
+        pV = await async function(VV) {
           const {
-            newPlayerDeal: jF,
-            counted: pF
-          } = await (0, RF.postJsonWithMetricsCookiesAndJsonResponse)(`${JF.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: FF
+            newPlayerDeal: XV,
+            counted: PV
+          } = await (0, sV.postJsonWithMetricsCookiesAndJsonResponse)(`${eV.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: VV
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: jF,
-            counted: !0 === pF
+            newPlayerDeal: XV,
+            counted: !0 === PV
           }
-        }(jF.shownCount)
-      } catch (vF) {
-        return console.error("New player deal: counting a showing of its popup failed", vF), !1
+        }(XV.shownCount)
+      } catch (fV) {
+        return console.error("New player deal: counting a showing of its popup failed", fV), !1
       } finally {
-        uF = !1
+        AV = !1
       }
-      return (0, MF.M)(pF, oF.newPlayerDeal), oF.counted && null !== oF.newPlayerDeal && (rF = {
-        accountId: HF,
-        shownCount: oF.newPlayerDeal.shownCount
-      }, "landingPage" === iF.e.get("gameState") && PF(FF, oF.newPlayerDeal, HF)), !0
+      return (0, WV.O)(PV, pV.newPlayerDeal), pV.counted && null !== pV.newPlayerDeal && (yV = {
+        accountId: tV,
+        shownCount: pV.newPlayerDeal.shownCount
+      }, "landingPage" === kV.b.get("gameState") && HV(VV, pV.newPlayerDeal, tV)), !0
     }
-    let Fj = null;
+    let VX = null;
 
-    function jj(FF, jF, pF, oF, vF) {
-      var WF;
+    function XX(VV, XV, PV, pV, fV) {
+      var IV;
       const {
-        gameState: tF
-      } = (0, iF.p)(["gameState"]), gF = "landingPage" === tF, {
-        pointing: lF
-      } = (0, OF.h)(), sF = (0, HF.useRef)(lF);
-      sF.current = lF;
-      const ZF = (0, HF.useRef)(FF);
-      ZF.current = FF;
-      const JF = (0, HF.useRef)(jF);
-      JF.current = jF;
-      const RF = (0, HF.useRef)(pF);
-      RF.current = pF;
-      const [DF, YF] = (0, HF.useState)(null), XF = (0, HF.useRef)(0), QF = (0, HF.useRef)(0), mF = (0, HF.useRef)(!1), IF = (0, HF.useCallback)((FF => {
-        "open" === function(FF) {
-          const jF = FF ? (0, bF.getVisitSessionId)() : (0, bF.peekVisitSessionId)(),
-            pF = null !== jF && jF === Fj ? "return" : "open";
-          return Fj = jF, pF
-        }(FF) && (mF.current = !0), XF.current++, YF({
-          seq: XF.current,
-          kind: mF.current ? "open" : "return"
+        gameState: SV
+      } = (0, kV.k)(["gameState"]), bV = "landingPage" === SV, {
+        pointing: LV
+      } = (0, lV.f)(), TV = (0, tV.useRef)(LV);
+      TV.current = LV;
+      const wV = (0, tV.useRef)(VV);
+      wV.current = VV;
+      const eV = (0, tV.useRef)(XV);
+      eV.current = XV;
+      const sV = (0, tV.useRef)(PV);
+      sV.current = PV;
+      const [YV, EV] = (0, tV.useState)(null), OV = (0, tV.useRef)(0), FV = (0, tV.useRef)(0), KV = (0, tV.useRef)(!1), rV = (0, tV.useCallback)((VV => {
+        "open" === function(VV) {
+          const XV = VV ? (0, CV.getVisitSessionId)() : (0, CV.peekVisitSessionId)(),
+            PV = null !== XV && XV === VX ? "return" : "open";
+          return VX = XV, PV
+        }(VV) && (KV.current = !0), OV.current++, EV({
+          seq: OV.current,
+          kind: KV.current ? "open" : "return"
         })
       }), []);
-      (0, HF.useEffect)((() => {
-        if (!gF) return void YF(null);
-        IF(!0);
-        const FF = () => {
-          "visible" === document.visibilityState && IF(!0)
+      (0, tV.useEffect)((() => {
+        if (!bV) return void EV(null);
+        rV(!0);
+        const VV = () => {
+          "visible" === document.visibilityState && rV(!0)
         };
-        return document.addEventListener("visibilitychange", FF), () => {
-          document.removeEventListener("visibilitychange", FF)
+        return document.addEventListener("visibilitychange", VV), () => {
+          document.removeEventListener("visibilitychange", VV)
         }
-      }), [gF, IF]);
-      const MF = null !== (WF = null === FF || void 0 === FF ? void 0 : FF.endsAt) && void 0 !== WF ? WF : null;
-      (0, HF.useEffect)((() => {
-        if (!gF || null === MF) return;
-        const FF = KF(MF) - Date.now();
-        if (FF <= 0 || FF > yF.e) return;
-        const jF = setTimeout((() => {
-          IF(!1)
-        }), FF);
+      }), [bV, rV]);
+      const WV = null !== (IV = null === VV || void 0 === VV ? void 0 : VV.endsAt) && void 0 !== IV ? IV : null;
+      (0, tV.useEffect)((() => {
+        if (!bV || null === WV) return;
+        const VV = gV(WV) - Date.now();
+        if (VV <= 0 || VV > nV.d) return;
+        const XV = setTimeout((() => {
+          rV(!1)
+        }), VV);
         return () => {
-          clearTimeout(jF)
+          clearTimeout(XV)
         }
-      }), [gF, MF, IF]);
-      const TF = null !== FF && null !== oF && null === vF;
-      (0, HF.useEffect)((() => {
-        if (null === DF || !TF || QF.current >= DF.seq) return;
-        const FF = () => XF.current === DF.seq && "landingPage" === iF.e.get("gameState"),
-          jF = setTimeout((() => {
-            const jF = ZF.current,
-              pF = JF.current;
-            if (null === jF || null === pF || !FF()) return;
-            QF.current = DF.seq;
-            const HF = Date.now(),
-              vF = kF(pF, oF);
-            if (!(vF || CF(pF, {
-                arrival: DF.kind,
-                now: HF,
-                endsAt: jF.endsAt,
-                playedOnDevice: hF.j.getItem(qF.Lb) > 0
-              }))) return void(mF.current = !1);
-            const WF = zF(pF, HF, jF.endsAt);
-            wF(FF).then((async FF => {
-              const jF = ZF.current;
-              FF && null !== jF && JF.current === pF && (!sF.current || WF || function(FF, jF) {
-                return hF.j.getItem(cF + FF) === jF
-              }(oF, pF.shownCount) ? vF ? PF(jF, pF, oF) && (mF.current = !1) : await NF(jF, pF, RF.current, oF) && (mF.current = !1) : function(FF, jF) {
-                hF.j.setItem(cF + FF, jF)
-              }(oF, pF.shownCount))
+      }), [bV, WV, rV]);
+      const dV = null !== VV && null !== pV && null === fV;
+      (0, tV.useEffect)((() => {
+        if (null === YV || !dV || FV.current >= YV.seq) return;
+        const VV = () => OV.current === YV.seq && "landingPage" === kV.b.get("gameState"),
+          XV = setTimeout((() => {
+            const XV = wV.current,
+              PV = eV.current;
+            if (null === XV || null === PV || !VV()) return;
+            FV.current = YV.seq;
+            const tV = Date.now(),
+              fV = xV(PV, pV);
+            if (!(fV || ZV(PV, {
+                arrival: YV.kind,
+                now: tV,
+                endsAt: XV.endsAt,
+                playedOnDevice: UV.l.getItem(cV.Gb) > 0
+              }))) return void(KV.current = !1);
+            const IV = jV(PV, tV, XV.endsAt);
+            RV(VV).then((async VV => {
+              const XV = wV.current;
+              VV && null !== XV && eV.current === PV && (!TV.current || IV || function(VV, XV) {
+                return UV.l.getItem(MV + VV) === XV
+              }(pV, PV.shownCount) ? fV ? HV(XV, PV, pV) && (KV.current = !1) : await mV(XV, PV, sV.current, pV) && (KV.current = !1) : function(VV, XV) {
+                UV.l.setItem(MV + VV, XV)
+              }(pV, PV.shownCount))
             }))
-          }), UF);
+          }), qV);
         return () => {
-          clearTimeout(jF)
+          clearTimeout(XV)
         }
-      }), [DF, TF, oF])
+      }), [YV, dV, pV])
     }
 
-    function pj() {
+    function PX() {
       const {
-        userContext: FF
-      } = (0, mF.c)(), jF = (0, lF.usePurchasesAllowed)(), [pF, vF] = (0, HF.useState)(TF.g);
-      (0, HF.useEffect)((() => (vF((0, TF.g)()), (0, TF.k)(vF))), []);
-      const WF = (0, MF.b)(FF);
-      ! function(FF, jF, pF) {
-        const [vF, WF] = (0, HF.useState)(0);
-        (0, HF.useEffect)((() => {
-          if (!jF || null === FF) return;
-          if (null !== pF) return void(0, MF.E)(FF, (0, TF.d)());
-          if (null !== (0, MF.g)(FF)) return;
-          let HF, vF = !1;
-          return (0, ZF.getBillingClient)().getOfferings(oF).then((jF => {
+        userContext: VV
+      } = (0, KV.d)(), XV = (0, LV.usePurchasesAllowed)(), [PV, fV] = (0, tV.useState)(dV.m);
+      (0, tV.useEffect)((() => (fV((0, dV.m)()), (0, dV.o)(fV))), []);
+      const IV = (0, WV.d)(VV);
+      ! function(VV, XV, PV) {
+        const [fV, IV] = (0, tV.useState)(0);
+        (0, tV.useEffect)((() => {
+          if (!XV || null === VV) return;
+          if (null !== PV) return void(0, WV.I)(VV, (0, dV.e)());
+          if (null !== (0, WV.l)(VV)) return;
+          let tV, fV = !1;
+          return (0, wV.getBillingClient)().getOfferings(pV).then((XV => {
             let {
-              offering: pF
-            } = jF;
-            (0, MF.E)(FF, null === pF ? [] : pF.packages.filter(sF.isPricedPackage))
-          }), (FF => {
-            console.error("New player deal: loading its prices failed", FF), vF || (HF = setTimeout((() => {
-              WF((FF => FF + 1))
-            }), eF))
+              offering: PV
+            } = XV;
+            (0, WV.I)(VV, null === PV ? [] : PV.packages.filter(TV.isPricedPackage))
+          }), (VV => {
+            console.error("New player deal: loading its prices failed", VV), fV || (tV = setTimeout((() => {
+              IV((VV => VV + 1))
+            }), GV))
           })), () => {
-            vF = !0, clearTimeout(HF)
+            fV = !0, clearTimeout(tV)
           }
-        }), [FF, jF, pF, vF])
-      }(WF, null !== (0, MF.i)(FF) && (jF || null !== pF), pF);
-      const tF = (0, MF.S)();
-      return jj(tF, (0, MF.i)(FF), FF, WF, pF),
+        }), [VV, XV, PV, fV])
+      }(IV, null !== (0, WV.m)(VV) && (XV || null !== PV), PV);
+      const SV = (0, WV.V)();
+      return XX(SV, (0, WV.m)(VV), VV, IV, PV),
         function() {
           const {
-            userContext: FF
-          } = (0, mF.c)(), {
-            gameState: jF
-          } = (0, iF.p)(["gameState"]);
-          (0, HF.useEffect)((() => {
-            if ("landingPage" !== jF || !FF.isLoggedIn() && !(0, lF.guestsMayBuy)()) return;
-            const pF = (0, MF.c)(FF),
-              HF = (0, QF.A)((FF => pF.includes(FF.item)));
-            null !== HF && ((0, gF.reportAnalyticsClick)({
+            userContext: VV
+          } = (0, KV.d)(), {
+            gameState: XV
+          } = (0, kV.k)(["gameState"]);
+          (0, tV.useEffect)((() => {
+            if ("landingPage" !== XV || !VV.isLoggedIn()) return;
+            const PV = (0, WV.h)(VV),
+              tV = (0, FV.C)((VV => PV.includes(VV.item)));
+            null !== tV && ((0, bV.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: HF.item
-            }), (0, QF.q)({
+              value: tV.item
+            }), (0, FV.q)({
               mode: "self",
               source: "loginResume",
-              highlight: HF.item
+              highlight: tV.item
             }))
-          }), [FF, jF])
+          }), [VV, XV])
         }(),
-        function(FF, jF, pF) {
-          const oF = (0, HF.useRef)(null);
-          (0, HF.useEffect)((() => {
-            if (null === pF || null === FF || null === jF || oF.current === pF) return;
-            oF.current = pF;
-            const HF = FF.packs[0].pack;
-            switch (pF.show) {
+        function(VV, XV, PV) {
+          const pV = (0, tV.useRef)(null);
+          (0, tV.useEffect)((() => {
+            if (null === PV || null === VV || null === XV || pV.current === PV) return;
+            pV.current = PV;
+            const tV = VV.packs[0].pack;
+            switch (PV.show) {
               case "popup":
-                (0, MF.v)(jF), AF(FF);
+                (0, WV.A)(XV), hV(VV);
                 break;
               case "store":
-                (0, QF.q)({
+                (0, FV.q)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, QF.q)({
+                (0, FV.q)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: HF.packageId
+                  highlight: tV.packageId
                 });
                 break;
               case "bought":
-                (0, QF.q)({
+                (0, FV.q)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, MF.t)(jF), (0, EF.b)(HF.gems);
+                }), (0, WV.y)(XV), (0, DV.d)(tV.gems);
                 break;
               case "gift":
-                (0, QF.q)({
+                (0, FV.q)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, IF.d)()
+                (0, rV.d)()
             }
-          }), [pF, FF, jF])
-        }(tF, WF, pF), null
+          }), [PV, VV, XV])
+        }(SV, IV, PV), null
     }
   },
-  36123: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => lF,
-      i: () => ZF
+  36508: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => LV,
+      h: () => wV
     });
-    pF(36132);
-    var HF = pF(51),
-      oF = pF(1233),
-      vF = pF.n(oF),
-      WF = pF(1314),
-      tF = pF(1665),
-      KF = pF(3796),
-      zF = pF(1550),
-      CF = pF(3492),
-      qF = pF(4444),
-      gF = pF(3173),
-      iF = pF(1429);
+    PV(36515);
+    var tV = PV(70),
+      pV = PV(1250),
+      fV = PV.n(pV),
+      IV = PV(1338),
+      SV = PV(1736),
+      gV = PV(3972),
+      jV = PV(1596),
+      ZV = PV(3688),
+      cV = PV(4763),
+      bV = PV(3364),
+      kV = PV(1452);
 
-    function lF(FF) {
+    function LV(VV) {
       let {
-        endsAt: jF,
-        className: pF
-      } = FF;
-      return (0, iF.jsxs)("span", {
-        className: vF()("NewPlayerDealClock", pF),
-        children: [(0, iF.jsx)(zF.e, {
+        endsAt: XV,
+        className: PV
+      } = VV;
+      return (0, kV.jsxs)("span", {
+        className: fV()("NewPlayerDealClock", PV),
+        children: [(0, kV.jsx)(jV.e, {
           name: "hourglass"
-        }), (0, iF.jsx)(KF.e, {
-          toTime: jF
+        }), (0, kV.jsx)(gV.d, {
+          toTime: XV
         })]
       })
     }
 
-    function sF(FF) {
+    function TV(VV) {
       let {
-        offered: jF,
-        needsLogin: pF,
-        busy: HF,
-        highlight: oF,
-        onBuy: KF
-      } = FF;
+        offered: XV,
+        needsLogin: PV,
+        busy: tV,
+        highlight: pV,
+        onBuy: gV
+      } = VV;
       const {
-        t: zF
-      } = (0, WF.C)(), {
-        pack: lF
-      } = jF, sF = (0, qF.f)(jF.package);
-      return (0, iF.jsxs)("div", {
-        className: vF()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: oF
+        t: jV
+      } = (0, IV.F)(), {
+        pack: LV
+      } = XV, TV = (0, cV.f)(XV.package);
+      return (0, kV.jsxs)("div", {
+        className: fV()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: pV
         }),
-        children: [(0, iF.jsxs)("div", {
+        children: [(0, kV.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, iF.jsx)("img", {
-            src: gF.d[jF.tier],
+          children: [(0, kV.jsx)("img", {
+            src: bV.c[XV.tier],
             alt: "",
             draggable: !1
-          }), (0, iF.jsx)("span", {
+          }), (0, kV.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: zF("newPlayerDeal:tag")
+            children: jV("newPlayerDeal:tag")
           })]
-        }), (0, iF.jsxs)("div", {
+        }), (0, kV.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, iF.jsx)(CF.c, {
+          children: [(0, kV.jsx)(ZV.e, {
             className: "NewPlayerDealPackAmount",
-            amount: lF.gems
-          }), (0, iF.jsx)("span", {
+            amount: LV.gems
+          }), (0, kV.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: zF("newPlayerDeal:split", {
-              usual: lF.usualGems.toLocaleString(),
-              bonus: (lF.gems - lF.usualGems).toLocaleString()
+            children: jV("newPlayerDeal:split", {
+              usual: LV.usualGems.toLocaleString(),
+              bonus: (LV.gems - LV.usualGems).toLocaleString()
             })
           })]
-        }), (0, iF.jsx)(tF.l, {
+        }), (0, kV.jsx)(SV.k, {
           className: "NewPlayerDealBuy",
-          loading: HF,
-          onClick: KF,
-          ariaLabel: zF("newPlayerDeal:buyLabel", {
-            amount: lF.gems.toLocaleString(),
-            price: sF
+          loading: tV,
+          onClick: gV,
+          ariaLabel: jV("newPlayerDeal:buyLabel", {
+            amount: LV.gems.toLocaleString(),
+            price: TV
           }),
-          children: zF(pF ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: sF
+          children: jV(PV ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: TV
           })
         })]
       })
     }
 
-    function ZF(FF) {
+    function wV(VV) {
       let {
-        view: jF,
-        needsLogin: pF,
-        busy: oF,
-        highlight: tF,
-        onBuy: KF
-      } = FF;
+        view: XV,
+        needsLogin: PV,
+        busy: pV,
+        highlight: SV,
+        onBuy: gV
+      } = VV;
       const {
-        t: zF
-      } = (0, WF.C)();
-      return (0, iF.jsxs)("div", {
-        className: vF()("NewPlayerDealPacks", jF.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [jF.packs.map(((FF, jF) => (0, iF.jsxs)(HF.Fragment, {
-          children: [jF > 0 && (0, iF.jsx)("div", {
+        t: jV
+      } = (0, IV.F)();
+      return (0, kV.jsxs)("div", {
+        className: fV()("NewPlayerDealPacks", XV.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [XV.packs.map(((VV, XV) => (0, kV.jsxs)(tV.Fragment, {
+          children: [XV > 0 && (0, kV.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, iF.jsx)("i", {})
-          }), (0, iF.jsx)(sF, {
-            offered: FF,
-            needsLogin: pF,
-            busy: oF,
-            highlight: tF === FF.pack.packageId,
+            children: (0, kV.jsx)("i", {})
+          }), (0, kV.jsx)(TV, {
+            offered: VV,
+            needsLogin: PV,
+            busy: pV,
+            highlight: SV === VV.pack.packageId,
             onBuy: () => {
-              KF(FF)
+              gV(VV)
             }
           })]
-        }, FF.pack.packageId))), (0, iF.jsx)("div", {
+        }, VV.pack.packageId))), (0, kV.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, iF.jsx)("span", {
+          children: (0, kV.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: zF("newPlayerDeal:limit")
+            children: jV("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  36139: (FF, jF, pF) => {
-    pF.d(jF, {
-      b: () => XF,
-      d: () => mF
+  36524: (VV, XV, PV) => {
+    PV.d(XV, {
+      d: () => CV,
+      g: () => EV
     });
-    pF(36132);
-    var HF = pF(4437),
-      oF = pF(1692),
-      vF = pF(3143),
-      WF = pF(4427),
-      tF = pF(4403),
-      KF = pF(4433),
-      zF = pF(4389),
-      CF = pF(1314),
-      qF = pF(1571),
-      gF = pF(1247),
-      iF = pF(1665),
-      lF = pF(1550),
-      sF = pF(3492),
-      ZF = pF(3819),
-      yF = pF(3779),
-      JF = pF(3785),
-      RF = pF(3788),
-      DF = pF(1429);
-    const hF = new KF.c(zF.getBillingClient, zF.addPurchaseRecordListener);
-    let bF = !1;
+    PV(36515);
+    var tV = PV(4753),
+      pV = PV(1763),
+      fV = PV(4740),
+      IV = PV(4718),
+      SV = PV(4226),
+      gV = PV(4237),
+      jV = PV(1338),
+      ZV = PV(1634),
+      cV = PV(1270),
+      bV = PV(1736),
+      kV = PV(1596),
+      LV = PV(3688),
+      TV = PV(3997),
+      wV = PV(3945),
+      nV = PV(3954),
+      eV = PV(3957),
+      sV = PV(1452);
+    const YV = new SV.b(gV.getBillingClient, gV.addPurchaseRecordListener);
 
-    function OF(FF, jF) {
-      null !== FF && (0, yF.n)(FF) || ((0, oF.reportAnalyticsClick)({
+    function UV(VV, XV) {
+      null !== VV && (0, wV.r)(VV) || ((0, pV.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${jF.pack.packageId}`
-      }), null !== FF && (0, yF.t)(FF), XF(jF.pack.gems))
+        value: `self:${XV.pack.packageId}`
+      }), null !== VV && (0, wV.y)(VV), CV(XV.pack.gems))
     }
 
-    function YF(FF, jF, pF) {
-      const oF = (0, yF.b)(jF);
-      switch (FF.kind) {
-        case "completed":
-          OF(oF, pF);
-          break;
-        case "pending":
-        case "blocked":
-          vF = FF.intentId, WF = () => {
-            ZF.i.refresh(), OF(oF, pF)
-          }, bF || (bF = !0, hF.listen()), hF.follow(vF, WF);
-          break;
-        case "unknownPackage":
-          (0, yF.M)(jF, null);
-          break;
-        case "failed":
-          FF.errorKey === HF.b.newPlayerDealUnavailable && (0, yF.M)(jF, null)
-      }
-      var vF, WF
-    }
-
-    function XF(FF) {
-      qF.NotificationProvider.showCustomPopup({
-        body: jF => (0, DF.jsx)(QF, {
-          gems: FF,
-          close: jF
+    function CV(VV) {
+      ZV.NotificationProvider.showCustomPopup({
+        body: XV => (0, sV.jsx)(lV, {
+          gems: VV,
+          close: XV
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function QF(FF) {
+    function lV(VV) {
       let {
-        gems: jF,
-        close: pF
-      } = FF;
+        gems: XV,
+        close: PV
+      } = VV;
       const {
-        t: HF
-      } = (0, CF.C)();
-      return (0, DF.jsxs)("div", {
+        t: tV
+      } = (0, jV.F)();
+      return (0, sV.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, DF.jsxs)("div", {
+        children: [(0, sV.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, DF.jsx)(lF.e, {
+          children: [(0, sV.jsx)(kV.e, {
             name: "circle-check"
-          }), (0, DF.jsx)(sF.c, {
-            amount: jF
-          }), (0, DF.jsx)("span", {
-            children: HF("newPlayerDeal:added")
+          }), (0, sV.jsx)(LV.e, {
+            amount: XV
+          }), (0, sV.jsx)("span", {
+            children: tV("newPlayerDeal:added")
           })]
-        }), (0, DF.jsx)(iF.l, {
+        }), (0, sV.jsx)(bV.k, {
           className: "NewPlayerDealAddedOk",
-          onClick: pF,
-          children: HF("general:ok")
+          onClick: PV,
+          children: tV("general:ok")
         })]
       })
     }
 
-    function mF(FF) {
-      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function EV(VV) {
+      let XV = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: pF
-      } = (0, gF.c)(), HF = (FF, pF) => {
-        jF(), (0, WF.c)(FF, pF, {
+        userContext: PV
+      } = (0, cV.d)(), pV = (VV, PV) => {
+        XV(), (0, fV.b)(VV, PV, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: oF,
-        notice: KF,
-        buy: zF
-      } = (0, tF.e)(HF), CF = (0, JF.g)(), qF = pF.mayBuy() || (0, vF.guestsMayBuy)(), iF = null === CF ? !qF : CF.guest && !pF.isLoggedIn();
+        purchaseUnderWay: SV,
+        notice: jV,
+        buy: ZV
+      } = (0, IV.c)(pV), bV = (0, gV.usePageBillingEligible)(PV), kV = (0, nV.m)(), LV = null === kV ? !bV : kV.guest && !PV.isLoggedIn();
       return {
-        purchaseUnderWay: oF,
-        notice: KF,
-        needsLogin: iF,
-        buyPack: function(jF, oF) {
-          (0, yF.A)("new_player_deal.buy", (0, RF.d)(jF.arm, FF, oF.pack.packageId)), null === CF ? zF(function(FF) {
+        purchaseUnderWay: SV,
+        notice: jV,
+        needsLogin: LV,
+        buyPack: function(XV, fV) {
+          (0, wV.F)("new_player_deal.buy", (0, eV.d)(XV.arm, VV, fV.pack.packageId)), null === kV ? ZV(function(VV) {
             return {
-              sku: FF.pack.packageId,
-              tier: FF.tier,
-              amount: FF.pack.gems,
+              sku: VV.pack.packageId,
+              tier: VV.tier,
+              amount: VV.pack.gems,
               bonusPercent: 0,
-              package: FF.package
+              package: VV.package
             }
-          }(oF), null, {
+          }(fV), null, {
             followPending: !1
-          }).then((FF => {
-            YF(FF, pF, oF)
-          })) : iF ? HF(oF.pack.packageId, null) : OF((0, yF.b)(pF), oF)
+          }).then((VV => {
+            ! function(VV, XV, PV) {
+              const pV = (0, wV.d)(XV);
+              switch (VV.kind) {
+                case "completed":
+                  UV(pV, PV);
+                  break;
+                case "pending":
+                case "blocked":
+                  YV.followForPage(VV.intentId, (() => {
+                    TV.i.refresh(), UV(pV, PV)
+                  }));
+                  break;
+                case "unknownPackage":
+                  (0, wV.O)(XV, null);
+                  break;
+                case "failed":
+                  VV.errorKey === tV.c.newPlayerDealUnavailable && (0, wV.O)(XV, null)
+              }
+            }(VV, PV, fV)
+          })) : LV ? pV(fV.pack.packageId, null) : UV((0, wV.d)(PV), fV)
         }
       }
     }
   },
-  36132: () => {}
+  36515: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

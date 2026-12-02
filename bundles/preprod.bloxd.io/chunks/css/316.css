@@ -281,7 +281,7 @@
   .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-button:before,
   .StudioReplaysTab .StudioReplaysBody .StudioReplayViewer .StudioReplayPlayer .brv-switch:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 

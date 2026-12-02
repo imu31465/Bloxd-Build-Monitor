@@ -1,380 +1,380 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  65728: (FF, jF, pF) => {
-    FF.exports = pF.p + "static/media/bloxd_wasm_recorder_bg.835bbc7fd8c3df350d34.wasm"
+  65897: (VV, XV, PV) => {
+    VV.exports = PV.p + "static/media/bloxd_wasm_recorder_bg.6dc2721e3e25065c2017.wasm"
   },
-  65722: (FF, jF, pF) => {
-    pF.r(jF), pF.d(jF, {
-      BloxdRecorderWasmError: () => fF,
-      RECORDER_MODULE_ID: () => xF,
-      loadRecorderModule: () => EF,
-      markRecorderTrapped: () => nF,
-      prefetchRecorderModule: () => dF,
-      recorderMemoryBytes: () => AF,
-      unloadRecorderModule: () => BF
+  65888: (VV, XV, PV) => {
+    PV.r(XV), PV.d(XV, {
+      BloxdRecorderWasmError: () => zV,
+      RECORDER_MODULE_ID: () => iV,
+      loadRecorderModule: () => DV,
+      markRecorderTrapped: () => QV,
+      prefetchRecorderModule: () => BV,
+      recorderMemoryBytes: () => hV,
+      unloadRecorderModule: () => oV
     });
-    var HF = {};
-    pF.r(HF), pF.d(HF, {
-      dtF: () => oF,
-      cKF: () => MF,
-      aq: () => vF,
-      default: () => IF,
-      initSync: () => mF,
-      Vq: () => WF,
-      MWF: () => tF,
-      xtF: () => KF
+    var tV = {};
+    PV.r(tV), PV.d(tV, {
+      GSV: () => pV,
+      VjV: () => WV,
+      eg: () => fV,
+      default: () => rV,
+      initSync: () => KV,
+      cc: () => IV,
+      aIV: () => SV,
+      BSV: () => gV
     });
-    class oF {
+    class pV {
       __destroy_into_raw() {
-        const FF = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, CF.unregister(this), FF
+        const VV = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, ZV.unregister(this), VV
       }
       free() {
-        const FF = this.__destroy_into_raw();
-        YF.vtoV(FF, 0)
+        const VV = this.__destroy_into_raw();
+        EV.Mkpo(VV, 0)
       }
       busy() {
-        return 0 !== YF.iqb6(this.__wbg_ptr)
+        return 0 !== EV.WuBv(this.__wbg_ptr)
       }
-      command(FF, jF) {
-        return 0 !== YF.q8Sr(this.__wbg_ptr, FF, jF)
+      command(VV, XV) {
+        return 0 !== EV.dtnu(this.__wbg_ptr, VV, XV)
       }
-      ftF(FF) {
-        return YF.Gmcl(this.__wbg_ptr, FF) >>> 0
+      QSV(VV) {
+        return EV.OdL0(this.__wbg_ptr, VV) >>> 0
       }
-      LtF() {
-        YF.hCAY(this.__wbg_ptr)
+      DSV() {
+        EV.kXlf(this.__wbg_ptr)
       }
-      TtF() {
-        return YF.H04y(this.__wbg_ptr) >>> 0
+      vSV() {
+        return EV.px7L(this.__wbg_ptr) >>> 0
       }
-      MtF() {
-        return YF.BRXc(this.__wbg_ptr)
+      uSV() {
+        return EV.Wccq(this.__wbg_ptr)
       }
-      VtF() {
-        return YF.FEd3(this.__wbg_ptr) >>> 0
+      hSV() {
+        return EV.NWbN(this.__wbg_ptr) >>> 0
       }
-      EtF() {
-        return YF.EW5k(this.__wbg_ptr) >>> 0
+      qSV() {
+        return EV.PFcB(this.__wbg_ptr) >>> 0
       }
-      feed(FF) {
-        return YF.XHzi(this.__wbg_ptr, FF) >>> 0
+      feed(VV) {
+        return EV.eIzN(this.__wbg_ptr, VV) >>> 0
       }
       constructor() {
-        const FF = YF.MBTW();
-        return this.__wbg_ptr = FF, CF.register(this, this.__wbg_ptr, this), this
+        const VV = EV.CyHt();
+        return this.__wbg_ptr = VV, ZV.register(this, this.__wbg_ptr, this), this
       }
-      atF() {
-        return YF.UiBj(this.__wbg_ptr) >>> 0
+      oSV() {
+        return EV.qVuZ(this.__wbg_ptr) >>> 0
       }
-      uKF() {
-        return YF.Tr1b(this.__wbg_ptr) >>> 0
+      XjV() {
+        return EV.eNW4(this.__wbg_ptr) >>> 0
       }
-      ItF(FF, jF, pF) {
-        return 0 !== YF.O8dc(this.__wbg_ptr, FF, jF, pF)
+      zSV(VV, XV, PV) {
+        return 0 !== EV.uTA4(this.__wbg_ptr, VV, XV, PV)
       }
-      stage(FF) {
-        return YF.tZe5(this.__wbg_ptr, FF) >>> 0
+      stage(VV) {
+        return EV.Q86A(this.__wbg_ptr, VV) >>> 0
       }
       step() {
-        return YF.ZGbo(this.__wbg_ptr) >>> 0
+        return EV.b5CZ(this.__wbg_ptr) >>> 0
       }
     }
 
-    function vF(FF, jF) {
-      const pF = function(FF, jF, pF) {
-          if (void 0 === pF) {
-            const pF = hF.encode(FF),
-              HF = jF(pF.length, 1) >>> 0;
-            return lF().subarray(HF, HF + pF.length).set(pF), XF = pF.length, HF
+    function fV(VV, XV) {
+      const PV = function(VV, XV, PV) {
+          if (void 0 === PV) {
+            const PV = UV.encode(VV),
+              tV = XV(PV.length, 1) >>> 0;
+            return LV().subarray(tV, tV + PV.length).set(PV), OV = PV.length, tV
           }
-          let HF = FF.length,
-            oF = jF(HF, 1) >>> 0;
-          const vF = lF();
-          let WF = 0;
-          for (; WF < HF; WF++) {
-            const jF = FF.charCodeAt(WF);
-            if (jF > 127) break;
-            vF[oF + WF] = jF
+          let tV = VV.length,
+            pV = XV(tV, 1) >>> 0;
+          const fV = LV();
+          let IV = 0;
+          for (; IV < tV; IV++) {
+            const XV = VV.charCodeAt(IV);
+            if (XV > 127) break;
+            fV[pV + IV] = XV
           }
-          if (WF !== HF) {
-            0 !== WF && (FF = FF.slice(WF)), oF = pF(oF, HF, HF = WF + 3 * FF.length, 1) >>> 0;
-            const jF = lF().subarray(oF + WF, oF + HF);
-            WF += hF.encodeInto(FF, jF).written, oF = pF(oF, HF, WF, 1) >>> 0
+          if (IV !== tV) {
+            0 !== IV && (VV = VV.slice(IV)), pV = PV(pV, tV, tV = IV + 3 * VV.length, 1) >>> 0;
+            const XV = LV().subarray(pV + IV, pV + tV);
+            IV += UV.encodeInto(VV, XV).written, pV = PV(pV, tV, IV, 1) >>> 0
           }
-          return XF = WF, oF
-        }(FF, YF.VBRr, YF.Jtvi),
-        HF = XF,
-        oF = YF.d23E(pF, HF, jF);
-      if (oF[1]) throw yF(oF[0])
+          return OV = IV, pV
+        }(VV, EV.n1sT, EV.Xu1A),
+        tV = OV,
+        pV = EV.N8nJ(PV, tV, XV);
+      if (pV[1]) throw nV(pV[0])
     }
 
-    function WF() {
-      YF.ueYX()
+    function IV() {
+      EV.STnH()
     }
 
-    function tF() {
-      return YF.uPgH() >>> 0
+    function SV() {
+      return EV.SVTR() >>> 0
     }
 
-    function KF() {
-      return yF(YF.QcG0())
+    function gV() {
+      return nV(EV.SmZn())
     }
 
-    function zF() {
+    function jV() {
       return {
         __proto__: null,
-        t8pB: {
+        SqVm: {
           __proto__: null,
-          krXi: function(FF, jF) {
-            return qF(Error(gF(FF, jF)))
+          zoLc: function(VV, XV) {
+            return cV(Error(bV(VV, XV)))
           },
-          zpF5: function() {
-            return qF(YF.memory)
+          Re2k: function() {
+            return cV(EV.memory)
           },
-          yfeM: function(FF, jF) {
-            throw new Error(gF(FF, jF))
+          ARwA: function(VV, XV) {
+            throw new Error(bV(VV, XV))
           },
-          IhJ3: function(FF, jF) {
-            console.error(gF(FF, jF))
+          zl0G: function(VV, XV) {
+            console.error(bV(VV, XV))
           },
-          a7io: function() {
+          FvTy: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (oF.prototype[Symbol.dispose] = oF.prototype.free);
-    const CF = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (pV.prototype[Symbol.dispose] = pV.prototype.free);
+    const ZV = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((FF => YF?.__wbg_recordermodule_free(FF, 1)));
+    } : new FinalizationRegistry((VV => EV?.__wbg_recordermodule_free(VV, 1)));
 
-    function qF(FF) {
-      ZF === sF.length && sF.push(sF.length + 1);
-      const jF = ZF;
-      return ZF = sF[jF], sF[jF] = FF, jF
+    function cV(VV) {
+      wV === TV.length && TV.push(TV.length + 1);
+      const XV = wV;
+      return wV = TV[XV], TV[XV] = VV, XV
     }
 
-    function gF(FF, jF) {
-      return function(FF, jF) {
-        DF += jF, DF >= RF && (JF = new TextDecoder("utf-8", {
+    function bV(VV, XV) {
+      return function(VV, XV) {
+        YV += XV, YV >= sV && (eV = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), JF.decode(), DF = jF);
-        return JF.decode(lF().subarray(FF, FF + jF))
-      }(FF >>> 0, jF)
+        }), eV.decode(), YV = XV);
+        return eV.decode(LV().subarray(VV, VV + XV))
+      }(VV >>> 0, XV)
     }
-    let iF = null;
+    let kV = null;
 
-    function lF() {
-      return null !== iF && 0 !== iF.byteLength || (iF = new Uint8Array(YF.memory.buffer)), iF
+    function LV() {
+      return null !== kV && 0 !== kV.byteLength || (kV = new Uint8Array(EV.memory.buffer)), kV
     }
-    let sF = new Array(1024).fill(void 0);
-    sF.push(void 0, null, !0, !1);
-    let ZF = sF.length;
+    let TV = new Array(1024).fill(void 0);
+    TV.push(void 0, null, !0, !1);
+    let wV = TV.length;
 
-    function yF(FF) {
-      const jF = function(FF) {
-        return sF[FF]
-      }(FF);
-      return function(FF) {
-        FF < 1028 || (sF[FF] = ZF, ZF = FF)
-      }(FF), jF
+    function nV(VV) {
+      const XV = function(VV) {
+        return TV[VV]
+      }(VV);
+      return function(VV) {
+        VV < 1028 || (TV[VV] = wV, wV = VV)
+      }(VV), XV
     }
-    let JF = new TextDecoder("utf-8", {
+    let eV = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    JF.decode();
-    const RF = 2146435072;
-    let DF = 0;
-    const hF = new TextEncoder;
-    "encodeInto" in hF || (hF.encodeInto = function(FF, jF) {
-      const pF = hF.encode(FF);
-      return jF.set(pF), {
-        read: FF.length,
-        written: pF.length
+    eV.decode();
+    const sV = 2146435072;
+    let YV = 0;
+    const UV = new TextEncoder;
+    "encodeInto" in UV || (UV.encodeInto = function(VV, XV) {
+      const PV = UV.encode(VV);
+      return XV.set(PV), {
+        read: VV.length,
+        written: PV.length
       }
     });
-    let bF, OF, YF, XF = 0;
+    let CV, lV, EV, OV = 0;
 
-    function QF(FF, jF) {
-      return OF = FF, YF = FF.exports, bF = jF, iF = null, YF.hvOL(), YF
+    function FV(VV, XV) {
+      return lV = VV, EV = VV.exports, CV = XV, kV = null, EV.Eqt9(), EV
     }
 
-    function mF(FF) {
-      if (void 0 !== YF) return YF;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module: FF
-      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const jF = zF();
-      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
-      return QF(new WebAssembly.Instance(FF, jF), FF)
+    function KV(VV) {
+      if (void 0 !== EV) return EV;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module: VV
+      } = VV) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const XV = jV();
+      VV instanceof WebAssembly.Module || (VV = new WebAssembly.Module(VV));
+      return FV(new WebAssembly.Instance(VV, XV), VV)
     }
-    async function IF(FF) {
-      if (void 0 !== YF) return YF;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module_or_path: FF
-      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const jF = zF();
-      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
+    async function rV(VV) {
+      if (void 0 !== EV) return EV;
+      void 0 !== VV && (Object.getPrototypeOf(VV) === Object.prototype ? ({
+        module_or_path: VV
+      } = VV) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const XV = jV();
+      ("string" === typeof VV || "function" === typeof Request && VV instanceof Request || "function" === typeof URL && VV instanceof URL) && (VV = fetch(VV));
       const {
-        instance: pF,
-        module: HF
-      } = await async function(FF, jF) {
-        if ("function" === typeof Response && FF instanceof Response) {
-          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
+        instance: PV,
+        module: tV
+      } = await async function(VV, XV) {
+        if ("function" === typeof Response && VV instanceof Response) {
+          if (!VV.ok) throw new Error(`failed to fetch Wasm: ${VV.status} ${VV.statusText} fetching '${VV.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(FF, jF)
-          } catch (pF) {
-            if (! function(FF) {
-                switch (FF) {
+            return await WebAssembly.instantiateStreaming(VV, XV)
+          } catch (PV) {
+            if (! function(VV) {
+                switch (VV) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw pF;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", pF)
+              }(VV.type) || "application/wasm" === VV.headers.get("Content-Type")) throw PV;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", PV)
           }
-          const HF = await FF.arrayBuffer();
-          return await WebAssembly.instantiate(HF, jF)
+          const tV = await VV.arrayBuffer();
+          return await WebAssembly.instantiate(tV, XV)
         } {
-          const pF = await WebAssembly.instantiate(FF, jF);
-          return pF instanceof WebAssembly.Instance ? {
-            instance: pF,
-            module: FF
-          } : pF
+          const PV = await WebAssembly.instantiate(VV, XV);
+          return PV instanceof WebAssembly.Instance ? {
+            instance: PV,
+            module: VV
+          } : PV
         }
-      }(await FF, jF);
-      return QF(pF, HF)
+      }(await VV, XV);
+      return FV(PV, tV)
     }
 
-    function MF() {
-      YF = void 0, OF = void 0, iF = null, sF = new Array(1024).fill(void 0), sF.push(void 0, null, !0, !1), ZF = sF.length
+    function WV() {
+      EV = void 0, lV = void 0, kV = null, TV = new Array(1024).fill(void 0), TV.push(void 0, null, !0, !1), wV = TV.length
     }
-    var TF = pF(2533),
-      LF = pF(7963);
-    const xF = 2;
-    class fF extends Error {
+    var dV = PV(2741),
+      aV = PV(8108);
+    const iV = 2;
+    class zV extends Error {
       stage;
-      constructor(FF, jF) {
-        super((0, TF.E)(FF, jF), {
-          cause: jF
-        }), this.name = "BloxdRecorderWasmError", this.stage = FF
+      constructor(VV, XV) {
+        super((0, dV.w)(VV, XV), {
+          cause: XV
+        }), this.name = "BloxdRecorderWasmError", this.stage = VV
       }
     }
-    let aF = null;
-    const VF = function(FF) {
-      let jF = null,
-        pF = null,
-        HF = null,
-        oF = null;
-      const vF = async () => {
-        let pF = null;
+    let uV = null;
+    const vV = function(VV) {
+      let XV = null,
+        PV = null,
+        tV = null,
+        pV = null;
+      const fV = async () => {
+        let PV = null;
         try {
-          return pF = jF ??= (0, TF.H)(FF.url(), (0, LF.e)(FF.name)), await pF
-        } catch (HF) {
-          throw jF === pF && (jF = null), FF.error((0, TF.M)(HF), HF)
+          return PV = XV ??= (0, dV.y)(VV.url(), (0, aV.c)(VV.name)), await PV
+        } catch (tV) {
+          throw XV === PV && (XV = null), VV.error((0, dV.D)(tV), tV)
         }
       };
       return {
         load: () => {
-          if (oF) return Promise.reject(oF);
-          if (pF) return pF;
-          const jF = (async () => {
-            const jF = await vF();
+          if (pV) return Promise.reject(pV);
+          if (PV) return PV;
+          const XV = (async () => {
+            const XV = await fV();
             try {
-              await FF.init(jF)
-            } catch (pF) {
-              throw FF.error("instantiate", pF)
+              await VV.init(XV)
+            } catch (PV) {
+              throw VV.error("instantiate", PV)
             }
-            return FF.bindings
+            return VV.bindings
           })();
-          pF = jF, HF = jF;
-          const WF = () => {
-            HF === jF && (HF = null)
+          PV = XV, tV = XV;
+          const IV = () => {
+            tV === XV && (tV = null)
           };
-          return jF.then(WF, (() => {
-            WF(), pF === jF && (pF = null)
-          })), jF
+          return XV.then(IV, (() => {
+            IV(), PV === XV && (PV = null)
+          })), XV
         },
         prefetch: async () => {
-          oF || pF || await vF()
+          pV || PV || await fV()
         },
-        markTrapped: jF => (oF ??= FF.error("call", jF), oF),
+        markTrapped: XV => (pV ??= VV.error("call", XV), pV),
         unload: () => {
-          oF || !FF.reset || HF || (FF.reset(), pF = null)
+          pV || !VV.reset || tV || (VV.reset(), PV = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new pF.U(pF(65728)),
-      init: async FF => {
-        await IF({
-          module_or_path: FF
-        }), aF = KF()
+      url: () => new PV.U(PV(65897)),
+      init: async VV => {
+        await rV({
+          module_or_path: VV
+        }), uV = gV()
       },
-      bindings: HF,
-      error: (FF, jF) => new fF(FF, jF),
+      bindings: tV,
+      error: (VV, XV) => new zV(VV, XV),
       reset: () => {
-        MF(), aF = null
+        WV(), uV = null
       }
     });
 
-    function EF() {
-      return VF.load()
+    function DV() {
+      return vV.load()
     }
 
-    function dF() {
-      return VF.prefetch()
+    function BV() {
+      return vV.prefetch()
     }
 
-    function nF(FF) {
-      return VF.markTrapped(FF)
+    function QV(VV) {
+      return vV.markTrapped(VV)
     }
 
-    function BF() {
-      VF.unload()
+    function oV() {
+      vV.unload()
     }
 
-    function AF() {
-      return aF?.buffer.byteLength ?? 0
+    function hV() {
+      return uV?.buffer.byteLength ?? 0
     }
   },
-  7963: (FF, jF, pF) => {
-    pF.d(jF, {
-      e: () => WF
+  8108: (VV, XV, PV) => {
+    PV.d(XV, {
+      c: () => IV
     });
-    var HF = pF(2533);
-    const oF = {
-      bloxd_wasm: () => "4ef99a1ea7c443af7eb69887bc22fa1c23920e4fa0f1d714f8b328de0db1b19f",
-      bloxd_wasm_client: () => "e0bc2802fed16e5adba07f845c1addd2cb04d3200872330953c5d61d476b1495",
-      bloxd_wasm_workers: () => "60b6b2e21352988af43eb645316c514bf518a1029a27f3d24e5c868b23459acc",
-      bloxd_wasm_models: () => "ad5776236beb718ac3b9b09ec4fc233bb99d1ae15dc5ff42f4a8f651bec4664e",
-      bloxd_wasm_webgpu: () => "0b3797c7a18b48539cd7be2dfff6eae2ec670117bcd2d874a650b17f05a2aa21",
-      bloxd_wasm_webgl: () => "80ea3729d43beec0091990fec794209ea26b16ce06a1ef9774641e8a42d096d1",
-      bloxd_wasm_webgl1: () => "e51efee239cd3c12d07f2eadc0dc84cb65ceb46a8121cf4f56cc2482dc0d1424",
-      bloxd_wasm_replay: () => "892d9f2661aecd10794b0acfc35d8379324aa150db020c743de5c60762998c00",
-      bloxd_wasm_recorder: () => "1de89bee09e062a370a08e1ba9153d66282dffccc2094b62f31c5ebec4cd051b",
-      bloxd_wasm_anim: () => "37e13531a4d11468dc8c8fe9fa8dc65a211907244ad6898f705e33bbee1c7499",
-      bloxd_wasm_textures: () => "d8591e5ab599e7343ec3b4cde5eb403ebb5ae64ffd9444a5543a9ec2fa12cb15",
-      bloxd_wasm_shader_pack: () => "15780da8382838323f048e2150c1e8bfcfa1e0724c01ac6232a54d6c16de7c1f"
+    var tV = PV(2741);
+    const pV = {
+      bloxd_wasm: () => "b6fb4d60eb768c74a4aff6623995128faa8249e2657347cca0bd3d9e27aac3af",
+      bloxd_wasm_client: () => "518998ad9c6c8725666b761a3665e47940659f6056430c8daaa6294f8e9ef698",
+      bloxd_wasm_workers: () => "0494b81f3d7b90da70292de1a1c052cc749ea567dc2d80264adf0dd18625a09f",
+      bloxd_wasm_models: () => "56f1634c04429eec9cce4d0cfd29e22206c3580b5c0b0348e908d64612a71e20",
+      bloxd_wasm_webgpu: () => "85a659a9d74209d3fa22f0e8ad42ad1a6bd63d9f6f3243376c227edb68f02339",
+      bloxd_wasm_webgl: () => "c1e636700dd7a6f2bf394d44626845cec1d6e389891b284cc7368f296a118ab2",
+      bloxd_wasm_webgl1: () => "d1c9f38844c53a79c52ae26d40b820e9609bc86d067f3f4ea580c48c25402837",
+      bloxd_wasm_replay: () => "ee6ca64c2040430be0cdcef895604d71f81a5659ab8b91c56697bdc0984ae021",
+      bloxd_wasm_recorder: () => "6ba6f3c1bd9b86112e5816810d05b1e1e61c909e747c33911fe8ca77d4255aac",
+      bloxd_wasm_anim: () => "278e206a60a3e742d65ea14eefd6c33c9c57430786f0944a5f2a03350d2377b5",
+      bloxd_wasm_textures: () => "0ed7bc3899d2098f292f7693bddd19ee59c1420752937dd8b5c8f5875142c5a6",
+      bloxd_wasm_shader_pack: () => "0066ecf5e369f8532291239c997407a95b2a5eaff77ee40e1c4f9cb4ac4c2241"
     };
-    var vF = pF(5933);
+    var fV = PV(6085);
 
-    function WF(FF) {
-      const jF = Object.prototype.hasOwnProperty.call(oF, FF) ? oF[FF]() : void 0;
-      if (void 0 !== jF) return {
-        sha256: jF,
-        onMismatch: vF.y
+    function IV(VV) {
+      const XV = Object.prototype.hasOwnProperty.call(pV, VV) ? pV[VV]() : void 0;
+      if (void 0 !== XV) return {
+        sha256: XV,
+        onMismatch: fV.G
       };
-      throw new HF.f(`${FF} has no release digest, so this build refuses it`)
+      throw new tV.f(`${VV} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

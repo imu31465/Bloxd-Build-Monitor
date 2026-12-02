@@ -276,7 +276,7 @@
 @media(pointer:coarse) {
   .EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -373,6 +373,15 @@
   justify-content: center;
   pointer-events: none;
   width: 100%
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv.EverythingMenuBannerDivShop {
+  background-color: transparent;
+  justify-content: flex-end
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv.EverythingMenuBannerDivShop .AdBannerContainer {
+  margin-right: max(0px, min(max(.5rem, var(--notchRight)), 100% - var(--ad-slot-width, 100%)*var(--ad-banner-scale, 1)))
 }
 
 .Menu .MenuSideBar.MenuSidebarScrollColumn {
@@ -497,7 +506,11 @@
   flex-direction: column
 }
 
-.AccountSettings.AccountSettingsLocked>:not(.AccountSettingsInGameWarning) {
+.AccountSettings .AccountSettingsLockable {
+  display: contents
+}
+
+.AccountSettings .AccountSettingsLockable.AccountSettingsLocked>* {
   filter: brightness(.5);
   pointer-events: none
 }
@@ -633,61 +646,6 @@
   max-width: none
 }
 
-.AccountSettings .NoLoginOptions {
-  color: #cfcfcf;
-  font-size: 1rem
-}
-
-.AccountSettings .AccountSettingsLoginButtons {
-  display: flex;
-  flex-direction: column;
-  gap: .75rem
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LoginButton {
-  flex-grow: 1
-}
-
-@media(hover:hover) {
-  .AccountSettings .AccountSettingsLoginButtons .LoginButton:hover {
-    transform: scale(1.02)
-  }
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LoginButton.pad-focused {
-  transform: scale(1.02)
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LegacyLoginOptionsHeader {
-  align-items: center;
-  color: #cfcfcf;
-  display: flex;
-  gap: .4rem;
-  margin-top: .75rem
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LegacyLoginOptionsHeader .LegacyLoginOptionsTitle {
-  font-size: .85rem
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LegacyAccountSettingsLoginButtons {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: .5rem;
-  margin-top: .5rem;
-  width: 100%
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LegacyAccountSettingsLoginButtons .LoginButtonContainer {
-  flex: 40% 1;
-  font-size: 1rem
-}
-
-.AccountSettings .AccountSettingsLoginButtons .LegacyAccountSettingsLoginButtons .LoginButtonContainer .LoginButton {
-  background-color: #a4a4a4
-}
-
 .AccountSettings .AccountSettingsLoginDivider {
   background-color: #a4a4a4;
   height: .1rem;
@@ -793,24 +751,6 @@
   margin-top: .5rem
 }
 
-.AccountSettings .AccountSettingsSuperRank .AccountSettingsRestorePurchases {
-  margin-top: 1rem
-}
-
-.AccountSettings .AccountSettingsSuperRank .AccountSettingsRestorePurchases .AccountSettingsRestorePurchasesButton {
-  font-size: 1.4rem;
-  width: -moz-fit-content;
-  width: fit-content
-}
-
-.AccountSettings .AccountSettingsSuperRank .AccountSettingsRestorePurchases .AccountSettingsRestorePurchasesNotice {
-  margin-top: .5rem
-}
-
-.AccountSettings .AccountSettingsSuperRank .AccountSettingsRestorePurchases .AccountSettingsRestorePurchasesNotice.AccountSettingsRestorePurchasesFailed {
-  color: #ff8a80
-}
-
 .AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount {
   align-items: center;
   display: flex;
@@ -847,7 +787,7 @@
 @media(pointer:coarse) {
   .AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .AccountSettingsDeleteAccountButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 
@@ -1065,6 +1005,32 @@
   .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:active {
     opacity: 1
   }
+}
+
+.RestorePurchases {
+  margin-top: 1rem
+}
+
+.RestorePurchases .RestorePurchasesButton {
+  font-size: 1.4rem;
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+.RestorePurchases .RestorePurchasesNotice {
+  margin-top: .5rem
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesFailed {
+  color: #ff8a80
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesInfo {
+  color: #85baff
+}
+
+.RestorePurchases .RestorePurchasesNotice .RestorePurchasesLoginBelow {
+  display: block
 }
 
 .DeleteAccountSubtitle .DeleteAccountSubtitleNote {
@@ -1379,7 +1345,7 @@
 @media(pointer:coarse) {
   .rangeslider .rangeslider__handle:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -2615,6 +2581,12 @@
   width: 13rem
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody.Menu .MenuSideBar {
+    width: 11rem
+  }
+}
+
 .ShopBody .ShopResumeButton {
   font-size: 1.5rem;
   margin: .8rem;
@@ -2701,7 +2673,7 @@
   width: 100%
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopCategoryDescription {
+.ShopBody .ShopCategoryDescription {
   background-color: #394980;
   border: 1px solid #0f0f0f;
   border-radius: 0;
@@ -2710,7 +2682,7 @@
   padding: .5rem .75rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems {
+.ShopBody .ShopItems {
   grid-gap: 1rem;
   display: grid;
   grid-template-columns: calc(50% - .5rem) calc(50% - .5rem);
@@ -2722,7 +2694,14 @@
   z-index: 0
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem {
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+.ShopBody .ShopItems .ShopItem {
   align-items: center;
   animation-delay: .2s;
   background-color: #394980;
@@ -2735,86 +2714,92 @@
   transition: transform .1s, background-color .1s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:first-child {
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem {
+    flex-wrap: wrap
+  }
+}
+
+.ShopBody .ShopItems .ShopItem:first-child {
   animation-delay: .02s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(2) {
+.ShopBody .ShopItems .ShopItem:nth-child(2) {
   animation-delay: .04s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(3) {
+.ShopBody .ShopItems .ShopItem:nth-child(3) {
   animation-delay: .06s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(4) {
+.ShopBody .ShopItems .ShopItem:nth-child(4) {
   animation-delay: .08s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(5) {
+.ShopBody .ShopItems .ShopItem:nth-child(5) {
   animation-delay: .1s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(6) {
+.ShopBody .ShopItems .ShopItem:nth-child(6) {
   animation-delay: .12s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(7) {
+.ShopBody .ShopItems .ShopItem:nth-child(7) {
   animation-delay: .14s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(8) {
+.ShopBody .ShopItems .ShopItem:nth-child(8) {
   animation-delay: .16s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(9) {
+.ShopBody .ShopItems .ShopItem:nth-child(9) {
   animation-delay: .18s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem:nth-child(10) {
+.ShopBody .ShopItems .ShopItem:nth-child(10) {
   animation-delay: .2s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInput {
+.ShopBody .ShopItems .ShopItem.ShopItemNoInput {
   background-color: #838383;
   cursor: default
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputCanBuy {
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputCanBuy {
   background-color: #2e80ee;
   cursor: pointer
 }
 
 @media(hover:hover) {
-  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputCanBuy:hover {
+  .ShopBody .ShopItems .ShopItem.ShopItemNoInputCanBuy:hover {
     transform: scale(1.02)
   }
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputCanBuy.pad-focused {
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputCanBuy.pad-focused {
   transform: scale(1.02)
 }
 
 @media(hover:none) {
-  .ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputCanBuy:active {
+  .ShopBody .ShopItems .ShopItem.ShopItemNoInputCanBuy:active {
     transform: scale(1.02)
   }
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputSelected {
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputSelected {
   background-color: #2e80ee;
   border-color: #ffb914
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemNoInputSelected .ShopItemNoInputCost .BuyItemCostAndIcon {
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputSelected .ShopItemNoInputCost .BuyItemCostAndIcon {
   background-color: #ffb914
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem.ShopItemEnchant {
+.ShopBody .ShopItems .ShopItem.ShopItemEnchant {
   cursor: pointer
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .BuyItemCostAndIcon {
+.ShopBody .ShopItems .ShopItem .BuyItemCostAndIcon {
   align-items: center;
   display: flex;
   gap: .2rem;
@@ -2822,7 +2807,7 @@
   transition: background-color .1s
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .BuyItemCostAndIcon .BuyItemIcon {
+.ShopBody .ShopItems .ShopItem .BuyItemCostAndIcon .BuyItemIcon {
   align-items: center;
   display: flex;
   height: 2.5rem;
@@ -2830,7 +2815,7 @@
   width: 2.5rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemLeft {
+.ShopBody .ShopItems .ShopItem .ShopItemLeft {
   align-items: center;
   display: flex;
   font-size: 4rem;
@@ -2839,13 +2824,21 @@
   text-align: center
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight {
+.ShopBody .ShopItems .ShopItem .ShopItemRight {
   display: flex;
   flex-direction: column;
   gap: .75rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemHeader {
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight {
+    flex: 1 1 8rem;
+    min-width: 0;
+    overflow-wrap: anywhere
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader {
   align-items: flex-start;
   display: flex;
   flex-direction: column;
@@ -2854,16 +2847,16 @@
   text-align: start
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderTitle {
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderTitle {
   font-size: 1.4rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderDescription {
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderDescription {
   color: #cfcfcf;
   font-size: 1.1rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer {
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
@@ -2871,28 +2864,41 @@
   justify-content: flex-start
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput {
+    min-width: 0
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
   font-size: 1em;
   padding: .4rem 0
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputDropdown {
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
+    box-sizing: border-box;
+    max-width: 100%
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputDropdown {
   position: relative
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputColor {
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputColor {
   display: flex;
   justify-content: center
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ItemCostButton {
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ItemCostButton {
   align-items: center;
   display: flex;
   font-size: 1.2rem;
   justify-content: center
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemNoInputCost {
+.ShopBody .ShopItems .ShopItem .ShopItemNoInputCost {
   display: flex;
   flex-grow: 1;
   flex-shrink: 0;
@@ -2900,13 +2906,13 @@
   justify-content: flex-end
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemNoInputCost .BuyItemCostAndIcon {
+.ShopBody .ShopItems .ShopItem .ShopItemNoInputCost .BuyItemCostAndIcon {
   background-color: hsla(0, 0%, 64%, .4);
   border-radius: 0;
   padding: .2rem .5rem
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemEnchantInfo {
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo {
   background-color: #22283b;
   border: 1px solid #0f0f0f;
   border-radius: 0;
@@ -2925,13 +2931,13 @@
   z-index: 16
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription {
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription {
   color: #cfcfcf;
   font-size: .8rem;
   white-space: pre-line
 }
 
-.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription .TextFromServerIngameItem {
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription .TextFromServerIngameItem {
   position: relative;
   top: .3rem
 }
@@ -3085,6 +3091,63 @@
 .SchematicImageContainer .SchematicImageError {
   color: #cfcfcf;
   opacity: .4
+}
+
+.ShopHyperOffer {
+  align-items: center;
+  background-image: linear-gradient(100deg, #222a9f, #463bd9 45%, #2e80ee);
+  border: 2px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  gap: 1rem;
+  grid-column: 1/-1;
+  min-height: 44px;
+  padding: .9rem 1rem;
+  transition: transform .1s
+}
+
+@media(hover:hover) {
+  .ShopHyperOffer:hover {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer.pad-focused {
+  transform: scale(1.01)
+}
+
+@media(hover:none) {
+  .ShopHyperOffer:active {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer .ShopHyperOfferLogo {
+  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+  height: 2.6rem;
+  width: 2.6rem
+}
+
+.ShopHyperOffer .ShopHyperOfferTitle {
+  flex-grow: 1;
+  font-size: 1.4rem;
+  font-weight: 800;
+  min-width: 0;
+  text-align: start
+}
+
+.ShopHyperOffer .ShopHyperOfferButton {
+  background-color: #f2f2f2;
+  color: #222a9f;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding: .5rem 1rem;
+  white-space: nowrap
 }
 
 .SmpSlot {
@@ -3526,7 +3589,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 @media(pointer:coarse) {
   .SmpIconButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4054,23 +4117,27 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   flex-wrap: wrap
 }
 
-.SmpHyperLimit {
+.SmpLink.SmpHyperLimit {
   align-items: center;
+  background-color: rgba(46, 128, 238, .25);
+  border: 1px solid rgba(79, 148, 241, .6);
   display: inline-flex;
   font: inherit;
+  font-size: max(1em, 13px);
   gap: .3em;
+  padding: .3em .7em;
   position: relative
 }
 
 @media(pointer:coarse) {
-  .SmpHyperLimit:before {
+  .SmpLink.SmpHyperLimit:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
 
-.SmpHyperLimit .HyperRankLogo {
+.SmpLink.SmpHyperLimit .HyperRankLogo {
   height: 1.2em
 }
 
@@ -4556,6 +4623,33 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   }
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .LoadoutShop {
+    grid-template: "head" auto "slots" auto "picker" 1fr/minmax(0, 1fr)
+  }
+
+  .LoadoutShop .LoadoutSlots {
+    flex-direction: column;
+    max-height: 15em;
+    overflow-y: auto
+  }
+
+  .LoadoutShop .LoadoutSlot {
+    flex: none
+  }
+
+  .LoadoutShop .LoadoutStep {
+    flex-direction: row;
+    gap: .5em;
+    justify-content: flex-start;
+    padding: .3em 0 .3em 1.1em
+  }
+
+  .LoadoutShop .LoadoutStep .LoadoutStepArrow {
+    rotate: 90deg
+  }
+}
+
 @media(orientation:landscape)and (max-height:500px) {
   .LoadoutShop .LoadoutSlot {
     min-height: 3em;
@@ -4840,6 +4934,10 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   --bwBarSpace: calc(var(--bwBar) + var(--bwGap))
 }
 
+.BedwarsShopHost:not(.BedwarsShopScrolls) .BedwarsShopRows {
+  padding-right: calc(var(--bwBar) + var(--bwGap))
+}
+
 .BedwarsShopHost button {
   color: inherit;
   font: inherit;
@@ -5074,6 +5172,12 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell::-webkit-scrollbar {
   display: none
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopRows .ShopItems {
+  box-sizing: border-box;
+  max-width: none;
+  padding: 0
 }
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsBoardLabel {
@@ -5743,13 +5847,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   background: radial-gradient(circle at 100% 0, rgba(243, 138, 182, .16), transparent 45%)
 }
 
-.Store .StoreTempSubscribe {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0
-}
-
 .Store .StoreSubscribe {
   align-items: flex-start;
   display: flex;
@@ -5806,7 +5903,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 @media(pointer:coarse) {
   .Store .StoreSubscriptionTerms .StoreSubscriptionTermsLinks a:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(1.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(1.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -6321,7 +6418,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 @media(pointer:coarse) {
   .StoreTileNote.StoreManageSubscription:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -6741,7 +6838,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 @media(pointer:coarse) {
   .StoreSuperRankDetail .StoreDetailHeader .StoreDetailBackButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -6828,7 +6925,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 @media(pointer:coarse) {
   .StoreSuperRankDetail .StoreSuperRankVideo .StoreSuperRankPlay .NewButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -7433,75 +7530,6 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   width: 100%
 }
 
-.HyperRankStage {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  min-height: 0;
-  position: relative
-}
-
-.HyperRankStage .HyperRankStageGlow {
-  background: radial-gradient(ellipse at 50% 80%, #2671d7, transparent 60%);
-  inset: 0;
-  pointer-events: none;
-  position: absolute
-}
-
-.HyperRankStage .HyperRankStageStandIn {
-  filter: drop-shadow(0 .4rem .4rem rgba(26, 31, 46, .6));
-  height: 62%;
-  left: 50%;
-  position: absolute;
-  top: 12%;
-  transition: opacity .2s;
-  translate: -50% 0
-}
-
-.HyperRankStage .HyperRankStageLive {
-  inset: 0;
-  pointer-events: none;
-  position: absolute;
-  visibility: hidden
-}
-
-.HyperRankStage .HyperRankStageLive .CharCustomisationPreview,
-.HyperRankStage .HyperRankStageLive .CharCustomisationPreviewCanvas {
-  height: 100%;
-  outline: none;
-  width: 100%
-}
-
-.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable {
-  cursor: grab;
-  pointer-events: auto;
-  touch-action: pan-y
-}
-
-.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable:active {
-  cursor: grabbing
-}
-
-.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable .CharCustomisationPreview {
-  pointer-events: none
-}
-
-.HyperRankStage.HyperRankStageDrawn .HyperRankStageLive {
-  visibility: visible
-}
-
-.HyperRankStage.HyperRankStageDrawn .HyperRankStageStandIn {
-  opacity: 0
-}
-
-.HyperRankStage .HyperRankStageFloor {
-  background: radial-gradient(ellipse at 50% 50%, rgba(26, 31, 46, .6), transparent 70%);
-  height: 1.2rem;
-  position: relative;
-  width: 70%
-}
-
 .HyperRankTilePerks {
   grid-gap: .35rem 1.6rem;
   display: grid;
@@ -7587,13 +7615,14 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk {
-  grid-gap: .6rem .8rem;
-  background-color: #463bd9;
+  grid-gap: .7rem .8rem;
+  align-items: center;
+  background: radial-gradient(circle at 78% 42%, #2e80ee, transparent 50%), linear-gradient(135deg, #1a1f2e, #222a9f 58%, #2671d7);
   display: grid;
-  gap: .6rem .8rem;
+  gap: .7rem .8rem;
   grid-column: 1/-1;
-  grid-template-areas: "icon text rewards" "facts facts facts";
-  grid-template-columns: auto minmax(0, 1fr) auto
+  grid-template-areas: "icon text" "rewards rewards" "facts facts";
+  grid-template-columns: auto minmax(0, 1fr)
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankPerkIcon {
@@ -7604,59 +7633,39 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   grid-area: text
 }
 
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassRewards {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  grid-area: rewards
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassCount {
-  color: #85baff;
-  font-size: 1.2rem;
-  font-weight: 900
-}
-
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured {
-  display: flex;
-  gap: .4rem
+  grid-gap: .6rem;
+  display: grid;
+  gap: .6rem;
+  grid-area: rewards;
+  grid-template-columns: repeat(var(--rewardColumns), minmax(0, 1fr))
 }
 
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward {
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile {
+  height: 8rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardIcon {
+  font-size: 2.5rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardTileName {
+  height: 2.3rem
+}
+
+.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassMore {
+  --tileFrame: inset 0 0.4rem 0 hsla(0, 0%, 95%, .1);
   align-items: center;
-  background-color: #1a1f2e;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
+  background: linear-gradient(165deg, #545efa, #222a9f 55%, #1a1f2e);
+  border: 2px solid #ffb914;
+  box-shadow: var(--tileFrame), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fcd373;
   display: flex;
-  font-size: 1.6rem;
-  height: 3.2rem;
-  justify-content: center;
-  width: 3.2rem
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward .SeasonPassRewardIcon {
-  align-items: center;
-  display: flex;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward .SeasonPassRewardIconPreview {
-  -ms-interpolation-mode: nearest-neighbor;
-  height: 100%;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  object-fit: contain;
-  width: 100%
-}
-
-.HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward.HyperRankBattlePassMore {
-  font-size: 1.3rem;
-  font-weight: 900
+  font-size: 2.2rem;
+  font-weight: 900;
+  height: 8rem;
+  justify-content: center
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFacts {
@@ -7678,7 +7687,8 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 }
 
 .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFacts li svg {
-  color: #3fd2f2
+  color: #3fd2f2;
+  flex: none
 }
 
 .StorePortrait .HyperRankPerkTiles {
@@ -7705,19 +7715,30 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk {
-  grid-template-areas: "icon text" "rewards rewards" "facts facts";
-  grid-template-columns: auto minmax(0, 1fr)
+  gap: .5rem
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassRewards {
-  align-items: center;
-  flex-direction: row;
-  justify-content: space-between
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured {
+  gap: .4rem
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassReward {
-  height: 3rem;
-  width: 3rem
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile {
+  height: 6rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardIcon {
+  padding: .25rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassFeatured .SeasonPassRewardTile .SeasonPassRewardTileName {
+  font-size: .75rem;
+  height: 2rem;
+  padding: 0 .2rem .2rem
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankBattlePassPerk .HyperRankBattlePassMore {
+  font-size: 1.6rem;
+  height: 6rem
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits {
@@ -7733,14 +7754,52 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   font-weight: 900
 }
 
-.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
+  grid-gap: .6rem 1.2rem;
+  display: grid;
+  gap: .6rem 1.2rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup ul {
   grid-gap: .4rem 1.2rem;
   display: grid;
   gap: .4rem 1.2rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style: none;
   margin: 0;
   padding: 0
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  grid-column: 1/-1;
+  padding-top: .4rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0;
+  padding: 0 .3rem
+}
+
+.HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroupTitle small {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-left: .5em
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefit {
@@ -7778,7 +7837,8 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitText small {
   color: #cfcfcf;
   font-size: 1.05rem;
-  font-weight: 800
+  font-weight: 800;
+  white-space: normal
 }
 
 .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitFree {
@@ -7822,8 +7882,14 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   }
 }
 
-.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits ul {
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup.HyperRankGameBenefitGroupWide ul,
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroups {
   grid-template-columns: minmax(0, 1fr)
+}
+
+.StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankGameBenefitGroup+.HyperRankGameBenefitGroup {
+  border-top: .1rem solid hsla(0, 0%, 95%, .1);
+  padding-top: .4rem
 }
 
 .StorePortrait .HyperRankPerkTiles .HyperRankPerkTile.HyperRankGameBenefits .HyperRankPerkIcon {
@@ -8864,52 +8930,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   font-size: 1.1rem
 }
 
-.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  color: #85baff;
-  cursor: pointer;
-  font: inherit;
-  font-size: 1.1rem;
-  font-weight: 800;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  text-align: inherit;
-  text-decoration: underline;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(pointer:coarse) {
-  .DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-@media(hover:hover) {
-  .DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise:hover {
-    color: #fff
-  }
-}
-
-.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise:active {
-    color: #fff
-  }
-}
-
-.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomise .DailyDropRevealCustomiseArrow {
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomiseArrow {
   font-size: .9em
 }
 
@@ -10010,13 +10031,13 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 }
 
 .SeasonPassHeader .SeasonPassHeaderTitleBlock {
+  align-items: center;
   background-color: #394980;
   border-right: 1px solid #0f0f0f;
   box-sizing: border-box;
   display: flex;
-  flex-direction: column;
   flex-shrink: 0;
-  justify-content: center;
+  gap: .6rem;
   padding: 1rem 1.5rem;
   width: 18.75rem
 }
@@ -10040,6 +10061,11 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
+}
+
+.SeasonPassHeader .SeasonPassHeaderInfo {
+  flex-shrink: 0;
+  font-size: 1.4rem
 }
 
 .SeasonPassHeader .SeasonPassHeaderProgress {
@@ -10235,6 +10261,16 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .SeasonPassHeader .SeasonPassClaimAllButton {
     display: none
   }
+}
+
+.SeasonPassInfoTooltip {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  margin: 0;
+  max-width: 22rem;
+  padding: 0 0 0 1.1rem;
+  text-align: left
 }
 
 .SeasonPassClaimAllButton {
@@ -11483,27 +11519,6 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
 .MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
   font-size: 1rem;
   margin-right: .5rem
-}
-
-.MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-  overflow: visible;
-  overflow-wrap: anywhere;
-  white-space: normal
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MatchReplayCard.MatchReplayCardWraps {
-    gap: .5rem;
-    padding-left: .7rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardText .MatchReplayCardTitle {
-    font-size: 1.4rem
-  }
-
-  .MatchReplayCard.MatchReplayCardWraps .MatchReplayCardWatch .ButtonBody {
-    padding: .5rem .7rem
-  }
 }
 
 .MatchReplayCardStandalone {

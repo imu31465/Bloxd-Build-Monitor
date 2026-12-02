@@ -6,6 +6,175 @@
   --home-page-ad-height: 30vh
 }
 
+@media(orientation:landscape)and (max-height:500px) {
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop {
+    flex-wrap: wrap
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
+    flex-basis: 100%;
+    gap: .5rem;
+    height: auto;
+    margin-top: -1rem;
+    min-height: 100svh;
+    padding-bottom: 1rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody {
+    gap: .75rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:before {
+    flex: 0 0
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after {
+    flex: 0 0;
+    min-height: 0
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader {
+    align-items: center;
+    column-gap: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
+    row-gap: .5rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle {
+    display: contents
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitleAndChips {
+    order: 1
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitleAndChips .GameInformationTitleText {
+    font-size: 2.8rem;
+    line-height: 2.8rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList {
+    order: 2
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList {
+    box-sizing: border-box;
+    flex-basis: 100%;
+    flex-wrap: nowrap;
+    justify-content: safe center;
+    margin: -.25rem;
+    min-width: calc(100% + .5rem);
+    order: 3;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: .25rem;
+    width: 0
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (pointer:coarse) {
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList {
+    scrollbar-width: none
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList::-webkit-scrollbar {
+    display: none
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (not (pointer:coarse)) {
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList {
+    scrollbar-color: #3c4b68 transparent;
+    scrollbar-width: thin
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList::-webkit-scrollbar {
+    height: 6px;
+    width: 6px
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList::-webkit-scrollbar-track {
+    background-color: transparent
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList::-webkit-scrollbar-thumb {
+    background-color: #3c4b68;
+    border-radius: 0
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList .GameInformationVariation {
+    flex: 0 1 10rem;
+    height: max(44px, 5rem);
+    min-width: auto
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationVariationList .GameInformationVariation .GameInformationVariationTitle {
+    box-sizing: border-box;
+    min-width: max(44px, 8rem);
+    white-space: nowrap
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationDescription {
+    display: none
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows {
+    align-items: center;
+    column-gap: 1rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    min-width: 0;
+    row-gap: .75rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow {
+    justify-content: center;
+    width: auto
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowPrimary .GameInformationButton:first-of-type {
+    font-size: 2rem;
+    min-width: 25rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer,
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton,
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput {
+    height: 3.6rem
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .LobbyCollection {
+    flex-basis: 100%;
+    justify-content: center
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameInformationDescriptionBelow {
+    box-sizing: border-box;
+    display: block;
+    flex-basis: 100%;
+    margin: 0 auto;
+    padding: 0 1rem 1.5rem;
+    position: relative;
+    z-index: 3
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameEventPanel {
+    flex-basis: 100%;
+    margin: 0 1rem 1rem;
+    min-width: 0
+  }
+
+  .HomePage.HomePageReservesAd .HomePageInnerRightBody>main>.GameInformation .GameInformationInner .GameInformationTop .GameEventPanel .GameEventPanelCard {
+    position: relative
+  }
+}
+
 .HomePage .PreprodWarning {
   align-items: center;
   background-color: #ffb914;
@@ -406,7 +575,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccountButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -539,7 +708,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .LoginButtonContainer .LoginButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -592,7 +761,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderClassicShop .SocialBarWallet:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -636,7 +805,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .HomeHeaderClassicShop .HomeHeaderRankButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(var(--home-button-gap, .5rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -730,7 +899,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -845,7 +1014,7 @@
 @media(pointer:coarse) {
   .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderRightContainer .HomeLinkButtons .HomeLinkButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(var(--home-link-gap, .5rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(var(--home-link-gap, .5rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -1894,6 +2063,7 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 
 .PromptGenericPopup .PromptGenericPopupTitle {
   font-size: 2rem;
+  overflow-wrap: anywhere;
   padding-bottom: .5rem
 }
 
@@ -2071,6 +2241,10 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   image-rendering: -o-crisp-edges;
   image-rendering: pixelated;
   image-rendering: optimize-contrast
+}
+
+:where(button:not(:disabled, [aria-disabled=true]), [role=button]:not([aria-disabled=true])) {
+  cursor: pointer
 }
 
 @font-face {
@@ -3032,6 +3206,33 @@ a {
   }
 }
 
+.SecondaryButton.HyperSecondaryButton {
+  border-color: #2e80ee;
+  color: #85baff
+}
+
+@media(hover:hover) {
+  .SecondaryButton.HyperSecondaryButton:hover {
+    border-color: #3fd2f2
+  }
+}
+
+.SecondaryButton.HyperSecondaryButton.pad-focused {
+  border-color: #3fd2f2
+}
+
+@media(hover:none) {
+  .SecondaryButton.HyperSecondaryButton:active {
+    border-color: #3fd2f2
+  }
+}
+
+.SecondaryButton.HyperSecondaryButton[data-pressing] {
+  background-color: rgba(46, 128, 238, .25);
+  border-color: #3fd2f2;
+  transition: none
+}
+
 .SecondaryButton.PurpleSecondaryButton {
   border-color: #6d2e91;
   color: #d49cf9
@@ -3137,7 +3338,7 @@ a {
   transition: none
 }
 
-.SecondaryButton:not(.RainbowSecondaryButton)[data-pressing] {
+.SecondaryButton:not(.RainbowSecondaryButton, .HyperSecondaryButton)[data-pressing] {
   background-color: rgba(255, 185, 20, .2);
   border-color: #ffb914;
   transition: none
@@ -3462,6 +3663,12 @@ a {
   pointer-events: auto
 }
 
+.IndividualText.HyperVoteLink {
+  padding: .25em 0;
+  text-decoration: underline;
+  text-underline-offset: .15em
+}
+
 .TextFromServerEntityNameWithTags {
   align-items: center;
   display: inline-flex;
@@ -3754,7 +3961,7 @@ a {
 @media(pointer:coarse) {
   .LoginButtonContainer .LoginButtonUnlink:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -3789,7 +3996,7 @@ a {
   .HomeHeader .TopRightIconsContainer .TopRightIcons .NotificationBell:before,
   .HomeHeader .TopRightIconsContainer .TopRightIcons .TopRightIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(var(--header-icon-gap, 1.25rem)/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(var(--header-icon-gap, 1.25rem)/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -3878,6 +4085,18 @@ a {
   position: relative
 }
 
+.TopRightElements:has(.TopRightIcons.Column) .TopRightElementsLeft>.NotificationToasts {
+  margin-right: .75rem
+}
+
+.TopRightElements:has(.TopRightIcons.Column) .TopRightElementsLeft>.NotificationToasts .NotificationToast {
+  max-width: calc(100vw - 2rem - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+}
+
+.TopRightElements:has(.TopRightIcons.Column) .TopRightElementsLeft>.NotificationToasts .NotificationToast:not(.NotificationToastMessage) {
+  min-width: min(300px + 1.5rem + 2px, 100vw - 2rem - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+}
+
 .HudMove-menu .RightElements .TopRightIconsContainer {
   left: calc(var(--hud-menu-dx, 0)*100vw);
   top: calc(var(--hud-menu-dy, 0)*var(--hud-viewport-height))
@@ -3952,7 +4171,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4063,7 +4282,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-perspective .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCameraIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4163,7 +4382,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightScoreboardIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4263,7 +4482,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightTasksIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4363,7 +4582,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCosmeticsIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4463,7 +4682,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightInviteIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -4563,7 +4782,7 @@ a {
 @media(pointer:coarse) {
   .HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon>.UiItemIcon:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -5094,10 +5313,11 @@ a {
 }
 
 .LoginPopup .LoginPopupInner {
+  --columnGap: 1.25rem;
   align-items: stretch;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem
+  gap: var(--columnGap)
 }
 
 .LoginPopup .LoginPopupInner .LoginPopupTitle {
@@ -5111,24 +5331,6 @@ a {
   font-size: 1rem;
   line-height: 1.3;
   text-align: center
-}
-
-.LoginPopup .LoginPopupInner .LoginOptionListButtons {
-  gap: .75rem
-}
-
-.LoginPopup .LoginPopupInner .LoginOptionListButtons .LoginButton {
-  flex-grow: 1
-}
-
-@media(hover:hover) {
-  .LoginPopup .LoginPopupInner .LoginOptionListButtons .LoginButton:hover {
-    transform: scale(1.02)
-  }
-}
-
-.LoginPopup .LoginPopupInner .LoginOptionListButtons .LoginButton.pad-focused {
-  transform: scale(1.02)
 }
 
 .LoginOptionListMessage {
@@ -5151,7 +5353,7 @@ a {
 @media(pointer:coarse) {
   .LoginOptionListInGame .LoginOptionListLeave:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -5159,7 +5361,199 @@ a {
 .LoginOptionListButtons {
   display: flex;
   flex-direction: column;
-  gap: .5rem
+  gap: .75rem
+}
+
+@media(pointer:coarse) {
+  .LoginOptionListButtons>.TextLinkButton:before {
+    content: "";
+    inset: max(-1*0.75rem, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .75rem, min(0px, (100% - 44px)/2)));
+    position: absolute
+  }
+}
+
+.LoginOptionListButtons .LoginButtonContainer .LoginButton {
+  flex-grow: 1
+}
+
+@media(hover:hover) {
+  .LoginOptionListButtons .LoginButtonContainer .LoginButton:hover {
+    transform: scale(1.02)
+  }
+}
+
+.LoginOptionListButtons .LoginButtonContainer .LoginButton.pad-focused {
+  transform: scale(1.02)
+}
+
+.LoginOptionListButtons .LoginButtonContainer .LoginButton[data-pressing] {
+  transform: none;
+  transition: none
+}
+
+.LoginOptionListButtons .LoginOptionListLegacyHeader {
+  align-items: center;
+  color: #cfcfcf;
+  display: flex;
+  gap: .4rem;
+  margin-top: .75rem
+}
+
+.LoginOptionListButtons .LoginOptionListLegacyHeader .LoginOptionListLegacyTitle {
+  font-size: .85rem
+}
+
+.LoginOptionListButtons .LoginOptionListLegacyButtons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .5rem;
+  width: 100%
+}
+
+.LoginOptionListButtons .LoginOptionListLegacyButtons .LoginButtonContainer {
+  flex: 40% 1;
+  font-size: 1rem
+}
+
+.LoginOptionListButtons .LoginOptionListLegacyButtons .LoginButtonContainer .LoginButton {
+  background-color: #a4a4a4
+}
+
+.TextLinkButton {
+  align-self: center;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #85baff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  text-align: inherit;
+  text-decoration: underline;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .TextLinkButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .TextLinkButton:hover {
+    color: #fff
+  }
+}
+
+.TextLinkButton.pad-focused {
+  color: #fff
+}
+
+@media(hover:none) {
+  .TextLinkButton:active {
+    color: #fff
+  }
+}
+
+.TextLinkButton:disabled {
+  color: #cfcfcf;
+  cursor: default
+}
+
+.AccountRecoveryPopup {
+  max-width: calc(100vw - 2rem);
+  width: 30rem
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep {
+  --columnGap: 1.25rem;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--columnGap);
+  text-align: center
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryTitle {
+  font-size: 1.6rem;
+  overflow-wrap: anywhere;
+  padding-inline: 5rem
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryBody {
+  font-size: 1.25rem;
+  overflow-wrap: anywhere
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryInput {
+  font-size: 1.5rem;
+  padding: .5rem
+}
+
+@media(pointer:coarse) {
+  .AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryError {
+  color: #ff8a80;
+  font-size: 1.2rem
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryWarning {
+  color: #fcd373;
+  font-size: 1.2rem;
+  overflow-wrap: anywhere
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryNote {
+  color: #cfcfcf;
+  font-size: 1rem
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .LogoLoader {
+  align-self: center
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryPrimary {
+  align-self: center;
+  font-size: 1.4rem;
+  min-width: 9rem
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryAccounts {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  max-height: 40vh;
+  overflow-y: auto
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryAccounts .AccountRecoveryAccount {
+  font-size: 1.25rem;
+  overflow-wrap: anywhere
+}
+
+.AccountRecoveryPopup .AccountRecoveryStep .AccountRecoveryResend {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
 }
 
 .SaveProgressPopup .SaveProgressValue .SaveProgressHeader {
@@ -8895,7 +9289,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   @media(pointer:coarse) {
     .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarFooter .SocialBarActions .SocialBarActionsInner .SocialBarActionsRow .SocialBarActionButton:before {
       content: "";
-      inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+      inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
       position: absolute
     }
 
@@ -10126,6 +10520,444 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   padding: .75rem 1.5rem
 }
 
+.PurchaseProtectionPopupScreen>.MiddleScreenPopupBackground {
+  container: purchaseProtectionScreen/size
+}
+
+.PurchaseProtectionPopup {
+  max-width: calc(100vw - 2rem);
+  width: 30rem
+}
+
+.PurchaseProtectionPopup .PurchaseProtectionPopupInner {
+  --columnGap: 1.25rem;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--columnGap);
+  text-align: center
+}
+
+@container purchaseProtectionScreen (max-height: 50rem) {
+  .PurchaseProtectionPopup .PurchaseProtectionPopupInner {
+    --columnGap: 0.75rem
+  }
+
+  .PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchasedItemTile {
+    --pictureHeight: 5rem
+  }
+}
+
+@container purchaseProtectionScreen (max-height: 45rem) {
+  .PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchasedItemTile {
+    display: none
+  }
+}
+
+@supports not (container-type:size) {
+  @media(max-height:700px) {
+    .PurchaseProtectionPopup .PurchaseProtectionPopupInner {
+      --columnGap: 0.75rem
+    }
+
+    .PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchasedItemTile {
+      --pictureHeight: 5rem
+    }
+  }
+}
+
+.PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchaseProtectionPopupTitle {
+  font-size: 2rem
+}
+
+.PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchaseProtectionPopupBody {
+  font-size: 1.25rem
+}
+
+@media(pointer:coarse) {
+  .PurchaseProtectionPopup .PurchaseProtectionPopupInner>.TextLinkButton:before {
+    content: "";
+    inset: max(-1*var(--columnGap), min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) max(-1*1rem, min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * var(--columnGap), min(0px, (100% - 44px)/2))));
+    position: absolute
+  }
+}
+
+.PurchaseProtectionPopup .PurchaseProtectionPopupInner .PurchaseProtectionPopupRefused {
+  color: #ff8a80;
+  font-size: 1.2rem
+}
+
+.PurchasedItemTile {
+  --pictureHeight: 8rem;
+  align-self: center;
+  box-sizing: border-box;
+  width: min(100%, 14rem)
+}
+
+.PurchasedItemTile.PremiumCurrencyBundle .PremiumCurrencyBundlePile {
+  height: var(--pictureHeight)
+}
+
+.PurchasedItemTile.PurchasedItemTileHyperRank {
+  align-items: center;
+  background: radial-gradient(circle at 78% 42%, #2e80ee, transparent 50%), linear-gradient(135deg, #1a1f2e, #222a9f 58%, #2671d7);
+  border: 1px solid #4f94f1;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: .8rem .6rem .6rem
+}
+
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileRankName {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 900;
+  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
+}
+
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileRankName .svg-inline--fa,
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileRankName.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileRankName .svg-inline--fa path:only-of-type,
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileRankName.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.PurchasedItemTile.PurchasedItemTileHyperRank .PurchasedItemTileStage {
+  height: var(--pictureHeight);
+  width: 100%
+}
+
+.PremiumCurrencyBundle {
+  --pileGlow: rgba(243, 138, 182, .18);
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270.35%27/><stop offset=%27.7%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.2%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L18.38 -68.58Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L18.38 -68.58L35.5 -61.49Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --rayTurn: 60s;
+  align-items: center;
+  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  isolation: isolate;
+  overflow: hidden;
+  padding: .8rem .6rem .6rem;
+  position: relative
+}
+
+.PremiumCurrencyBundle:before {
+  animation: premiumCurrencyBundleRays var(--rayTurn) linear infinite;
+  aspect-ratio: 1;
+  background: var(--rays) center/100% 100%;
+  content: "";
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: 142%;
+  z-index: -1
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PremiumCurrencyBundle:before {
+    animation: none
+  }
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow {
+  align-items: baseline;
+  display: flex;
+  gap: .4rem;
+  justify-content: center;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa,
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa path:only-of-type,
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleAmount {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 900
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleUsualAmount {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile {
+  align-items: center;
+  background: radial-gradient(closest-side, var(--pileGlow), transparent);
+  display: flex;
+  height: 8rem;
+  justify-content: center;
+  position: relative;
+  width: 100%
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
+  background-color: #1dd06d;
+  bottom: 0;
+  color: #1a1f2e;
+  font-size: .8rem;
+  font-weight: 800;
+  padding: .1rem .6rem;
+  position: absolute;
+  text-shadow: none
+}
+
+.PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleHeldBonus {
+  font-size: .6rem;
+  left: .3rem;
+  max-width: 100%;
+  position: absolute;
+  top: .3rem
+}
+
+.PremiumCurrencyBundle.PremiumCurrencyBundleTier3,
+.PremiumCurrencyBundle.PremiumCurrencyBundleTier4 {
+  --pileGlow: rgba(243, 138, 182, .28);
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270.45%27/><stop offset=%27.7%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L12.33 -69.92Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L12.33 -69.92L24.28 -66.72Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
+  --rayTurn: 40s
+}
+
+.PremiumCurrencyBundle.PremiumCurrencyBundleTier5 {
+  --pileGlow: rgba(243, 138, 182, .4);
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%27.7%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L9.27 -70.39Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L9.27 -70.39L18.38 -68.58Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
+  --rayTurn: 25s
+}
+
+@keyframes premiumCurrencyBundleRays {
+  to {
+    transform: translate(-50%, -50%) rotate(1turn)
+  }
+}
+
+.SeasonPassTicket {
+  display: flex;
+  filter: drop-shadow(.12em 0 0 #0f0f0f) drop-shadow(-.12em 0 0 #0f0f0f) drop-shadow(0 .12em 0 #0f0f0f) drop-shadow(0 -.12em 0 #0f0f0f) drop-shadow(.25em .4em 0 rgba(26, 31, 46, .6));
+  font-weight: 900;
+  height: 5em;
+  line-height: 1;
+  position: relative;
+  rotate: var(--ticketTilt);
+  text-transform: uppercase
+}
+
+.SeasonPassTicket .SeasonPassTicketStub {
+  align-items: center;
+  background: linear-gradient(to top, rgba(26, 31, 46, .6) .4em, transparent .4em), var(--ticketStub);
+  border-right: .2em dashed #0f0f0f;
+  clip-path: polygon(.4em 0, 100% 0, 100% 100%, .4em 100%, .4em calc(100% - .4em), 0 calc(100% - .4em), 0 .4em, .4em .4em);
+  color: #fff;
+  display: flex;
+  flex: none;
+  font-size: 1em;
+  justify-content: center;
+  width: 3.3em
+}
+
+.SeasonPassTicket .SeasonPassTicketStub .HyperRankLogo {
+  height: 2.5em
+}
+
+.SeasonPassTicket .SeasonPassTicketStub svg {
+  filter: drop-shadow(0 .06em 0 #0f0f0f);
+  font-size: 2em
+}
+
+.SeasonPassTicket .SeasonPassTicketBody {
+  align-items: center;
+  background: var(--ticketFill);
+  box-shadow: inset 0 .3em 0 var(--ticketLight), inset 0 -.4em 0 rgba(26, 31, 46, .6);
+  clip-path: polygon(0 0, calc(100% - .4em) 0, calc(100% - .4em) .4em, 100% .4em, 100% calc(50% - .6em), calc(100% - .4em) calc(50% - .6em), calc(100% - .4em) calc(50% + .6em), 100% calc(50% + .6em), 100% calc(100% - .4em), calc(100% - .4em) calc(100% - .4em), calc(100% - .4em) 100%, 0 100%);
+  color: #fff;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15em;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa,
+.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa path:only-of-type,
+.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SeasonPassTicket .SeasonPassTicketBody:after {
+  background: linear-gradient(105deg, transparent 38%, var(--ticketShine) 44% 50%, transparent 56%);
+  content: "";
+  inset: 0;
+  position: absolute
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketPass {
+  color: var(--ticketPassInk);
+  font-size: .75em;
+  letter-spacing: .3em;
+  padding-left: .3em
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketName {
+  font-size: 1.85em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact {
+  height: 4.5em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub {
+  width: 3em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub .HyperRankLogo {
+  height: 2.2em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub svg {
+  font-size: 1.8em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody {
+  padding: 0 .7em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketPass {
+  font-size: 1.25em;
+  letter-spacing: .08em;
+  padding-left: 0;
+  white-space: nowrap
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketName {
+  font-size: 2em
+}
+
+.SeasonPassTicket.SeasonPassTicket-hyper {
+  --ticketTilt: -5deg;
+  --ticketStub: linear-gradient(#fff, #cee3ff);
+  --ticketFill: linear-gradient(135deg, #4f94f1, #2e80ee 45%, #463bd9);
+  --ticketLight: rgba(133, 186, 255, .6);
+  --ticketShine: rgba(133, 186, 255, .5);
+  --ticketPassInk: #3fd2f2
+}
+
+.SeasonPassTicket.SeasonPassTicket-free {
+  --ticketTilt: -3deg;
+  --ticketStub: linear-gradient(#1dd06d, #07940e);
+  --ticketFill: linear-gradient(135deg, #36e785, #1dd06d);
+  --ticketLight: hsla(99, 58%, 71%, .6);
+  --ticketShine: hsla(99, 58%, 71%, .5);
+  --ticketPassInk: #fff
+}
+
+.HyperRankStage {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 0;
+  position: relative
+}
+
+.HyperRankStage .HyperRankStageGlow {
+  background: radial-gradient(ellipse at 50% 80%, #2671d7, transparent 60%);
+  inset: 0;
+  pointer-events: none;
+  position: absolute
+}
+
+.HyperRankStage .HyperRankStageStandIn {
+  filter: drop-shadow(0 .4rem .4rem rgba(26, 31, 46, .6));
+  height: 62%;
+  left: 50%;
+  position: absolute;
+  top: 12%;
+  transition: opacity .2s;
+  translate: -50% 0
+}
+
+.HyperRankStage .HyperRankStageLive {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  visibility: hidden
+}
+
+.HyperRankStage .HyperRankStageLive .CharCustomisationPreview,
+.HyperRankStage .HyperRankStageLive .CharCustomisationPreviewCanvas {
+  height: 100%;
+  outline: none;
+  width: 100%
+}
+
+.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable {
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: pan-y
+}
+
+.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable:active {
+  cursor: grabbing
+}
+
+.HyperRankStage .HyperRankStageLive.HyperRankStageTurnable .CharCustomisationPreview {
+  pointer-events: none
+}
+
+.HyperRankStage.HyperRankStageDrawn .HyperRankStageLive {
+  visibility: visible
+}
+
+.HyperRankStage.HyperRankStageDrawn .HyperRankStageStandIn {
+  opacity: 0
+}
+
+.HyperRankStage .HyperRankStageFloor {
+  background: radial-gradient(ellipse at 50% 50%, rgba(26, 31, 46, .6), transparent 70%);
+  height: 1.2rem;
+  position: relative;
+  width: 70%
+}
+
 .LiveStreamPromotion {
   align-items: center;
   background: #22283b;
@@ -10655,8 +11487,8 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
 
 .AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr td:first-of-type,
 .AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr th,
-.AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr:first-of-type,
-.AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr:nth-of-type(2) {
+.AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr.SuperRankPerksTableFreeRow,
+.AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 .SuperRankAdInner .SuperRankAdTable tr:first-of-type {
   display: none
 }
 
@@ -11307,7 +12139,7 @@ html[data-app-covered] .WholeAppWrapper .AdBannerContainer .AdBanner.CosmeticPac
 @media(pointer:coarse) {
   .CosmeticShopDetail .CosmeticShopDetailHeader .CosmeticShopDetailBackButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -11999,6 +12831,11 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   padding: .8rem
 }
 
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseArt {
+  height: 6.4rem;
+  width: 6.4rem
+}
+
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon {
   align-items: flex-end;
   background: #394980;
@@ -12009,25 +12846,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   overflow: hidden;
   position: relative;
   width: 6.4rem
-}
-
-.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon img {
-  -ms-interpolation-mode: nearest-neighbor;
-  height: 92%;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast;
-  position: relative
-}
-
-.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.PremiumCurrencyPurchaseIconSuperRank {
-  align-items: center;
-  background: radial-gradient(circle at 78% 40%, rgba(255, 214, 102, .5), transparent 55%), linear-gradient(135deg, #3d2a00, #6e4800 50%, #745309)
-}
-
-.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.PremiumCurrencyPurchaseIconSuperRank img {
-  height: 80%
 }
 
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.PremiumCurrencyPurchaseIconGems {
@@ -12153,6 +12971,51 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   gap: .6rem
 }
 
+.PremiumCurrencyProductArt {
+  container-type: size;
+  align-items: flex-end;
+  background: #394980;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  overflow: hidden;
+  position: relative
+}
+
+.PremiumCurrencyProductArt .PackBackground {
+  inset: 0;
+  position: absolute
+}
+
+.PremiumCurrencyProductArt img {
+  -ms-interpolation-mode: nearest-neighbor;
+  height: 92%;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  position: relative
+}
+
+.PremiumCurrencyProductArt>.fa-shirt {
+  align-self: center;
+  color: #ffb914;
+  height: 50%;
+  width: 50%
+}
+
+.PremiumCurrencyProductArt.PremiumCurrencyProductArtRank {
+  align-items: center
+}
+
+.PremiumCurrencyProductArt.PremiumCurrencyProductArtRank img {
+  height: 80%
+}
+
+.PremiumCurrencyProductArt.PremiumCurrencyProductArtSuper {
+  background: radial-gradient(circle at 78% 40%, rgba(255, 214, 102, .5), transparent 55%), linear-gradient(135deg, #3d2a00, #6e4800 50%, #745309)
+}
+
 @keyframes loginResumeHighlight {
 
   0%,
@@ -12203,112 +13066,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
 .PremiumCurrencyBundles .PremiumCurrencyBundleGrid[data-off-screen] .PremiumCurrencyBundle:before,
 html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundle:before {
   animation-play-state: paused
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle {
-  --pileGlow: rgba(243, 138, 182, .18);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270.35%27/><stop offset=%27.7%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.2%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L18.38 -68.58Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L18.38 -68.58L35.5 -61.49Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
-  --rayTurn: 60s;
-  align-items: center;
-  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  isolation: isolate;
-  overflow: hidden;
-  padding: .8rem .6rem .6rem;
-  position: relative
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle:before {
-  animation: premiumCurrencyBundleRays var(--rayTurn) linear infinite;
-  aspect-ratio: 1;
-  background: var(--rays) center/100% 100%;
-  content: "";
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 52%;
-  transform: translate(-50%, -50%);
-  width: 142%;
-  z-index: -1
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .PremiumCurrencyBundles .PremiumCurrencyBundle:before {
-    animation: none
-  }
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow {
-  align-items: baseline;
-  display: flex;
-  gap: .4rem;
-  justify-content: center;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa,
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa path:only-of-type,
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleAmount {
-  color: #fff;
-  font-size: 1.4rem;
-  font-weight: 900
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleUsualAmount {
-  color: #cfcfcf;
-  font-size: 1rem;
-  font-weight: 800
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile {
-  align-items: center;
-  background: radial-gradient(closest-side, var(--pileGlow), transparent);
-  display: flex;
-  height: 8rem;
-  justify-content: center;
-  position: relative;
-  width: 100%
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile img {
-  max-height: 100%;
-  max-width: 100%;
-  object-fit: contain
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
-  background-color: #1dd06d;
-  bottom: 0;
-  color: #1a1f2e;
-  font-size: .8rem;
-  font-weight: 800;
-  padding: .1rem .6rem;
-  position: absolute;
-  text-shadow: none
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleHeldBonus {
-  font-size: .6rem;
-  left: .3rem;
-  max-width: 100%;
-  position: absolute;
-  top: .3rem
 }
 
 .PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleBuy {
@@ -12399,28 +13156,9 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   animation: loginResumeHighlight .8s ease-in-out 3
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleTier3,
-.PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleTier4 {
-  --pileGlow: rgba(243, 138, 182, .28);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270.45%27/><stop offset=%27.7%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L12.33 -69.92Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L12.33 -69.92L24.28 -66.72Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
-  --rayTurn: 40s
-}
-
-.PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleTier5 {
-  --pileGlow: rgba(243, 138, 182, .4);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%27.7%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L9.27 -70.39Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L9.27 -70.39L18.38 -68.58Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
-  --rayTurn: 25s
-}
-
 .PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleBestValue {
   border-color: #ffb914;
   box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
-}
-
-@keyframes premiumCurrencyBundleRays {
-  to {
-    transform: translate(-50%, -50%) rotate(1turn)
-  }
 }
 
 .CheckoutNotice {
@@ -12433,145 +13171,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 }
 
 .BundlesLoadFailed {
-  align-items: center;
+  align-items: center
+}
+
+.BundlesLoadFailed,
+.GiftChoices {
   display: flex;
   flex-direction: column;
   gap: 1rem
 }
 
-.SeasonPassTicket {
-  display: flex;
-  filter: drop-shadow(.12em 0 0 #0f0f0f) drop-shadow(-.12em 0 0 #0f0f0f) drop-shadow(0 .12em 0 #0f0f0f) drop-shadow(0 -.12em 0 #0f0f0f) drop-shadow(.25em .4em 0 rgba(26, 31, 46, .6));
-  font-weight: 900;
-  height: 5em;
-  line-height: 1;
-  position: relative;
-  rotate: var(--ticketTilt);
-  text-transform: uppercase
-}
-
-.SeasonPassTicket .SeasonPassTicketStub {
-  align-items: center;
-  background: linear-gradient(to top, rgba(26, 31, 46, .6) .4em, transparent .4em), var(--ticketStub);
-  border-right: .2em dashed #0f0f0f;
-  clip-path: polygon(.4em 0, 100% 0, 100% 100%, .4em 100%, .4em calc(100% - .4em), 0 calc(100% - .4em), 0 .4em, .4em .4em);
-  color: #fff;
-  display: flex;
-  flex: none;
-  font-size: 1em;
-  justify-content: center;
-  width: 3.3em
-}
-
-.SeasonPassTicket .SeasonPassTicketStub .HyperRankLogo {
-  height: 2.5em
-}
-
-.SeasonPassTicket .SeasonPassTicketStub svg {
-  filter: drop-shadow(0 .06em 0 #0f0f0f);
-  font-size: 2em
-}
-
-.SeasonPassTicket .SeasonPassTicketBody {
-  align-items: center;
-  background: var(--ticketFill);
-  box-shadow: inset 0 .3em 0 var(--ticketLight), inset 0 -.4em 0 rgba(26, 31, 46, .6);
-  clip-path: polygon(0 0, calc(100% - .4em) 0, calc(100% - .4em) .4em, 100% .4em, 100% calc(50% - .6em), calc(100% - .4em) calc(50% - .6em), calc(100% - .4em) calc(50% + .6em), 100% calc(50% + .6em), 100% calc(100% - .4em), calc(100% - .4em) calc(100% - .4em), calc(100% - .4em) 100%, 0 100%);
-  color: #fff;
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  gap: .15em;
-  justify-content: center;
-  overflow: hidden;
-  position: relative;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
-}
-
-.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa,
-.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa path:only-of-type,
-.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.SeasonPassTicket .SeasonPassTicketBody:after {
-  background: linear-gradient(105deg, transparent 38%, var(--ticketShine) 44% 50%, transparent 56%);
-  content: "";
-  inset: 0;
-  position: absolute
-}
-
-.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketPass {
-  color: var(--ticketPassInk);
-  font-size: .75em;
-  letter-spacing: .3em;
-  padding-left: .3em
-}
-
-.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketName {
-  font-size: 1.85em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact {
-  height: 4.5em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub {
-  width: 3em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub .HyperRankLogo {
-  height: 2.2em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub svg {
-  font-size: 1.8em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody {
-  padding: 0 .7em
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketPass {
-  font-size: 1.25em;
-  letter-spacing: .08em;
-  padding-left: 0;
-  white-space: nowrap
-}
-
-.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketName {
-  font-size: 2em
-}
-
-.SeasonPassTicket.SeasonPassTicket-hyper {
-  --ticketTilt: -5deg;
-  --ticketStub: linear-gradient(#fff, #cee3ff);
-  --ticketFill: linear-gradient(135deg, #4f94f1, #2e80ee 45%, #463bd9);
-  --ticketLight: rgba(133, 186, 255, .6);
-  --ticketShine: rgba(133, 186, 255, .5);
-  --ticketPassInk: #3fd2f2
-}
-
-.SeasonPassTicket.SeasonPassTicket-free {
-  --ticketTilt: -3deg;
-  --ticketStub: linear-gradient(#1dd06d, #07940e);
-  --ticketFill: linear-gradient(135deg, #36e785, #1dd06d);
-  --ticketLight: hsla(99, 58%, 71%, .6);
-  --ticketShine: hsla(99, 58%, 71%, .5);
-  --ticketPassInk: #fff
-}
-
 .GiftChoices {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
   text-align: left
 }
 
@@ -13051,7 +13661,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 @media(pointer:coarse) {
   .SegmentedToggle .SegmentedToggleOption:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -13801,8 +14411,13 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   height: 100%
 }
 
-.SuperRankPerksTable.SuperRankPerksTableHyper tr td {
+.SuperRankPerksTable.SuperRankPerksTableHyper {
   height: 1px
+}
+
+.SuperRankPerksTable.SuperRankPerksTableHyper tr,
+.SuperRankPerksTable.SuperRankPerksTableHyper tr td {
+  height: 100%
 }
 
 .SuperRankPerksTable.SuperRankPerksTableHyper tr td .PerkContainer .Perk {
@@ -14445,7 +15060,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 @media(pointer:coarse) {
   .BloxdDropdownControl.BloxdDropdownCompact:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -14724,14 +15339,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
 
 .LogoLoaderContainer {
   z-index: 19
-}
-
-.SuperRankWelcomeIconShower {
-  color: #ffb914
-}
-
-.SuperRankWelcomeIconShower .Icon {
-  scale: 1.5
 }
 
 .ThumbnailBadgesContainer {
@@ -15075,6 +15682,127 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   -webkit-text-stroke: initial;
   color: #cfcfcf;
   font-size: max(11px, 1.2rem)
+}
+
+.PopupsBlockedHelp {
+  align-items: center;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  background-color: rgba(26, 31, 46, .85);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: min(3vh, 18px);
+  inset: 0;
+  justify-content: center;
+  padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  pointer-events: all;
+  position: fixed;
+  text-align: center;
+  z-index: 22
+}
+
+.PopupsBlockedHelp .PopupsBlockedHelpTitle {
+  font-size: clamp(22px, 6vmin, 36px)
+}
+
+.PopupsBlockedHelp .PopupsBlockedHelpStep {
+  color: #f2f2f2;
+  font-size: clamp(15px, 4vmin, 20px);
+  font-weight: 800;
+  max-width: min(92vw, 460px)
+}
+
+.PopupsBlockedHelp .PopupsBlockedHelpOk {
+  font-size: clamp(16px, 4.5vmin, 22px);
+  min-height: 44px;
+  min-width: 140px
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture {
+  display: flex;
+  justify-content: center;
+  width: min(88vw, 400px)
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture svg {
+  max-height: min(34vh, 180px);
+  width: 100%
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedBar {
+  fill: #3c4b68
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedRow {
+  fill: #303a59
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedAction,
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedHeading,
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedLabel {
+  fill: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 15px
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedHeading {
+  font-weight: 800
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedAction {
+  fill: #85baff;
+  font-weight: 800
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedSwitchOn {
+  fill: #1dd06d
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedSwitchKnob {
+  fill: #fff
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedIconFrame {
+  fill: none;
+  stroke: #f2f2f2;
+  stroke-width: 2.5
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedIconSlash {
+  stroke: #fc6464;
+  stroke-width: 3;
+  stroke-linecap: round
+}
+
+.PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedTarget {
+  fill: none;
+  stroke: #ffb914;
+  stroke-width: 4;
+  animation: PopupsBlockedPulse 1.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .PopupsBlockedHelp .PopupsBlockedPicture .PopupsBlockedTarget {
+    animation: none
+  }
+}
+
+@keyframes PopupsBlockedPulse {
+
+  0%,
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+
+  50% {
+    opacity: .55;
+    transform: scale(1.1)
+  }
 }
 
 .LoadingOverlay {
@@ -15450,7 +16178,7 @@ html[data-app-covered=skipped] .WholeAppWrapper {
 
 .LoadingCharacters .LoadingFigure .LoadingCharacterCustomise:before {
   content: "";
-  inset: min(-.6em, min(0px, (100% - 44px)/2)) min(-1em, min(0px, (100% - 44px)/2));
+  inset: min(-.6em, min(0px, (100% - 44px)/2)) min(-1em, min(0px, (100% - 44px)/2)) min(-.6em, min(0px, (100% - 44px)/2));
   position: absolute
 }
 
@@ -17032,7 +17760,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   .NotificationToasts.NotificationToastsTouch .NotificationToast .NotificationToastButtons .NotificationToastButton:before,
   .NotificationToasts.NotificationToastsTouch .NotificationToast .NotificationToastButtons .NotificationToastClose:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -17089,13 +17817,14 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   border: 1px solid #0f0f0f;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
   display: flex;
   gap: .8rem;
   max-width: calc(100vw - 2rem);
-  min-width: min(300px, 100vw - 8rem - var(--notchLeft) - var(--notchRight));
+  min-width: min(300px + 1.5rem + 2px, 100vw - 8rem - var(--notchLeft) - var(--notchRight));
   padding: .6rem .6rem .6rem .9rem;
   pointer-events: auto;
-  width: 30rem
+  width: 31.5rem
 }
 
 .NotificationToasts .NotificationToast.NotificationToastMessage {
@@ -17204,6 +17933,136 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .NotificationToasts .NotificationToast .NotificationToastButtons .KeyboardButtonRepresentation {
   font-size: .8rem
+}
+
+@keyframes purchasedToastIn {
+  0% {
+    opacity: 0;
+    transform: translateX(110%) scale(.85)
+  }
+
+  55% {
+    opacity: 1;
+    transform: translateX(-5%) scale(1.04)
+  }
+
+  75% {
+    transform: translateX(2%) scale(.99)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes purchasedToastGlow {
+  0% {
+    box-shadow: 0 0 1.6rem .3rem #ffb914
+  }
+
+  to {
+    box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32)
+  }
+}
+
+@keyframes purchasedToastShine {
+  0% {
+    transform: translateX(-100%)
+  }
+
+  to {
+    transform: translateX(350%)
+  }
+}
+
+@keyframes purchasedToastArtPop {
+  0% {
+    transform: scale(0) rotate(-20deg)
+  }
+
+  60% {
+    transform: scale(1.25) rotate(6deg)
+  }
+
+  80% {
+    transform: scale(.95) rotate(-2deg)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes purchasedToastEyebrowIn {
+  0% {
+    opacity: 0;
+    transform: translateY(.6rem) scale(.6)
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateY(-.1rem) scale(1.15)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+.NotificationToasts .NotificationToast.PurchasedToast {
+  animation: purchasedToastIn .6s cubic-bezier(.2, .9, .3, 1) backwards, purchasedToastGlow 1.4s ease-out .35s backwards;
+  border-color: #ffb914;
+  position: relative
+}
+
+.NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastShine {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute
+}
+
+.NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastShine:after {
+  animation: purchasedToastShine .9s ease-in-out .5s both;
+  background: linear-gradient(105deg, transparent, hsla(42, 96%, 72%, .45), transparent);
+  bottom: 0;
+  content: "";
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform: translateX(-100%);
+  width: 35%
+}
+
+.NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastArt {
+  animation: purchasedToastArtPop .6s cubic-bezier(.2, .9, .3, 1) .25s backwards;
+  height: 3.9rem;
+  width: 3.9rem
+}
+
+.NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastEyebrow {
+  animation: purchasedToastEyebrowIn .5s cubic-bezier(.2, .9, .3, 1) .4s backwards;
+  color: #ffb914;
+  font-size: max(.85rem, 11px);
+  font-weight: 900;
+  text-transform: uppercase;
+  transform-origin: left center
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NotificationToasts .NotificationToast.PurchasedToast {
+    animation-duration: .25s;
+    animation-fill-mode: backwards;
+    animation-iteration-count: 1;
+    animation-name: topRightStackIn;
+    animation-timing-function: cubic-bezier(.2, .8, .2, 1)
+  }
+
+  .NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastArt,
+  .NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastEyebrow,
+  .NotificationToasts .NotificationToast.PurchasedToast .PurchasedToastShine:after {
+    animation: none
+  }
 }
 
 .SeasonPassRewardTile {
@@ -18175,7 +19034,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 @media(pointer:coarse) {
   .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselClassic .CarouselArrow:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -20366,7 +21225,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 @media(pointer:coarse) {
   .InterestSummary .SecondaryButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -20575,7 +21434,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 @media(pointer:coarse) {
   .LoginAskBanner .LoginAskBannerLogin:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -20591,7 +21450,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 @media(pointer:coarse) {
   .LoginAskBanner .LoginAskBannerExit .NewButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(24px/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(24px/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

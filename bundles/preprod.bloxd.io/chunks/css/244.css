@@ -128,10 +128,6 @@
   display: none
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CosmeticPackGroup>.PackBackground {
-  content-visibility: auto
-}
-
 .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CosmeticPackGroup .CosmeticPackGroupLabel {
   align-items: center;
   -webkit-backdrop-filter: blur(.1rem);
@@ -691,7 +687,7 @@
 @media(pointer:coarse) {
   .SavedOutfits .SavedOutfitDeleteButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) max(1.2rem/-2, min(0px, (100% - 44px)/2));
+    inset: min(0px, (100% - 44px)/2) max(1.2rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }
@@ -715,7 +711,7 @@
 @media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
   .SavedOutfits .SavedOutfitDeleteButton:before {
     content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
 }

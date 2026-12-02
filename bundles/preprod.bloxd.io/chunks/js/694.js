@@ -1,29 +1,27 @@
 export const id = 694;
 export const ids = [694];
 export const modules = {
-  65828: (FF, jF, pF) => {
-    function HF(FF, jF) {
-      for (const pF of FF._frameGraph._tasks)
-        if (pF?._config && pF._colorAttachment && (pF._config.rt === jF.scRT || pF._config.rst === jF.scRT)) return pF
+  65970: (VV, XV, PV) => {
+    function tV(VV, XV, PV, tV, pV, fV, IV) {
+      const SV = XV,
+        gV = tV,
+        jV = PV;
+      VV[jV + 0] = SV[gV + 0], VV[jV + 1] = SV[gV + 1], VV[jV + 2] = SV[gV + 2], VV[jV + 3] = SV[gV + 3], VV[jV + 4] = SV[gV + 4], VV[jV + 5] = SV[gV + 5], VV[jV + 6] = SV[gV + 6], VV[jV + 7] = SV[gV + 7], VV[jV + 8] = SV[gV + 8], VV[jV + 9] = SV[gV + 9], VV[jV + 10] = SV[gV + 10], VV[jV + 11] = SV[gV + 11], VV[jV + 12] = SV[gV + 12] - pV, VV[jV + 13] = SV[gV + 13] - fV, VV[jV + 14] = SV[gV + 14] - IV, VV[jV + 15] = SV[gV + 15]
     }
 
-    function oF(FF, jF) {
-      const pF = FF._renderingContexts[FF._renderingContexts.length - 1];
-      if (!pF?._frameGraph) return;
-      const oF = HF(jF, FF);
-      if (!oF) return;
-      if (1 === FF.msaaSamples) return void(oF._config.clr = !1);
-      const vF = oF.enabled;
-      oF._config.clr = !0, oF.enabled = !1, jF._beforeRender.unshift((() => {
-        const jF = HF(pF, FF),
-          WF = jF?._config.rst === FF.scRT && jF._config.rt._colorView;
-        oF.enabled = !!WF && vF, oF._config.clr = !WF, WF && (oF._colorAttachment.view = WF)
-      }))
+    function pV(VV) {
+      return (XV, PV, pV, fV) => {
+        const IV = VV.camera;
+        if (!IV) return void tV(XV, PV, pV, fV, 0, 0, 0);
+        const SV = IV.worldMatrix;
+        tV(XV, PV, pV, fV, SV[12], SV[13], SV[14])
+      }
     }
-    pF.r(jF), pF.d(jF, {
-      configureSwapchainOverlayScene: () => oF
+    PV.r(XV), PV.d(XV, {
+      makePackMeshWorld: () => pV,
+      packMat4IntoF32WithOffset: () => tV
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);

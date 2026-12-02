@@ -1,31 +1,31 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  35818: (FF, jF, pF) => {
-    pF.d(jF, {
-      parseShaderPack: () => HF
+  36219: (VV, XV, PV) => {
+    PV.d(XV, {
+      parseShaderPack: () => tV
     });
 
-    function HF(FF) {
-      var jF, pF;
-      const HF = FF.get("shaderPackUrl"),
-        oF = null !== (jF = FF.get("shaderPackMode")) && void 0 !== jF ? jF : "strict";
-      if (null === HF) {
-        if (FF.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function tV(VV) {
+      var XV, PV;
+      const tV = VV.get("shaderPackUrl"),
+        pV = null !== (XV = VV.get("shaderPackMode")) && void 0 !== XV ? XV : "strict";
+      if (null === tV) {
+        if (VV.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== FF.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(FF) {
-          return "strict" === FF || "allow" === FF
-        }(oF)) throw new Error(`Unknown shaderPackMode "${oF}" - use strict or allow`);
-      const vF = (null !== (pF = FF.get("variants")) && void 0 !== pF ? pF : "").split(",").find((FF => FF.trim().startsWith("liteShaderPack")));
-      if (void 0 !== vF) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${vF.trim()}`);
+      if ("lite" !== VV.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(VV) {
+          return "strict" === VV || "allow" === VV
+        }(pV)) throw new Error(`Unknown shaderPackMode "${pV}" - use strict or allow`);
+      const fV = (null !== (PV = VV.get("variants")) && void 0 !== PV ? PV : "").split(",").find((VV => VV.trim().startsWith("liteShaderPack")));
+      if (void 0 !== fV) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${fV.trim()}`);
       return {
-        url: HF,
-        mode: oF
+        url: tV,
+        mode: pV
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const VV in modules) Object.freeze(modules[VV]);
