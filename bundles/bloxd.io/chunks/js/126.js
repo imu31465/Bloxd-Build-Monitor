@@ -1,1996 +1,489 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  6401: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => TU,
-      d: () => nU,
-      g: () => hU
+  6513: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => WU
     });
-    yU(6409);
-    var qU = yU(1440),
-      RU = yU(1350),
-      DU = yU.n(RU),
-      VU = yU(1695),
-      kU = (yU(68), yU(5675)),
-      MU = yU(1721),
-      ZU = yU(1548);
+    var tU = FU(1331),
+      aU = FU.n(tU),
+      gU = FU(1712),
+      pU = FU(1811),
+      nU = FU(5548),
+      NU = FU(147),
+      dU = FU(4473),
+      AU = FU(5575),
+      oU = FU(1548);
 
-    function nU(UU) {
+    function WU(UU) {
       let {
-        children: oU,
-        label: yU,
-        className: RU,
-        circleInfoText: kU,
-        disabled: nU,
-        onLabelClick: TU
+        game: uU
       } = UU;
-      const {
-        t: hU
-      } = (0, qU.J)(), PU = (0, ZU.jsxs)("div", {
-        className: DU()("Label", {
-          ClickableLabel: void 0 !== TU
-        }),
-        onClick: TU,
-        children: [hU(yU), kU && (0, ZU.jsx)(MU.c, {
-          name: "circle-info"
-        })]
-      });
-      return (0, ZU.jsxs)("div", {
-        className: DU()("LabeledInput", {
-          [RU]: RU,
-          DisabledLabelInput: nU
-        }),
-        children: [kU && (0, ZU.jsx)(VU.h, {
-          tooltipInner: (0, ZU.jsx)("div", {
-            className: "LabeledInputTooltip",
-            children: hU(kU)
+      const FU = (0, NU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        tU = (0, dU.f)(uU, FU),
+        WU = (0, nU.g)(tU),
+        KU = void 0 !== WU.blurhash;
+      return (0, oU.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [WU.isLoading && !KU && (0, oU.jsx)(pU.d, {
+          loaderType: "Secondary"
+        }), !WU.failed && (null !== WU.src || KU) && (0, oU.jsx)("div", {
+          className: aU()("SchematicImage", AU.f, {
+            SchematicImageFadeIn: WU.fadeIn && !KU
           }),
-          children: PU
-        }), !kU && PU, oU]
-      })
-    }
-
-    function TU(UU) {
-      let {
-        checked: oU,
-        setChecked: yU,
-        disabled: qU = !1
-      } = UU;
-      return (0, ZU.jsx)("div", {
-        className: "OtherInput ClickableOtherInput",
-        "data-pad-focusable": !0,
-        "aria-disabled": qU || void 0,
-        onClick: UU => {
-          qU || yU(!oU)
-        },
-        children: (0, ZU.jsx)(kU.c, {
-          checked: oU,
-          onChange: UU => {
-            yU(UU.target.checked)
-          },
-          disabled: qU
-        })
-      })
-    }
-
-    function hU(UU) {
-      let {
-        checked: oU,
-        setChecked: yU,
-        disabled: qU
-      } = UU;
-      return (0, ZU.jsx)("div", {
-        className: DU()("SwitchContainer", {
-          SwitchContainerDisabled: qU
-        }),
-        onClick: () => {
-          qU || yU(!oU)
-        },
-        children: (0, ZU.jsx)(kU.c, {
-          className: "SwitchCheckbox",
-          checked: oU,
-          onChange: UU => {
-            yU(UU.target.checked)
-          },
-          disabled: !!qU
-        })
-      })
-    }
-  },
-  6412: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => ZU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(5995),
-      VU = yU(1440),
-      kU = yU(1548);
-    const MU = [...DU.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
-
-    function ZU(UU) {
-      const {
-        disabled: oU,
-        hideWrapper: yU
-      } = UU, {
-        t: qU
-      } = (0, VU.J)(), ZU = UU.advancedMode ? MU.map((oU => [oU, UU.callbacks[oU]])) : DU.l.map((oU => [oU, UU.callbacks[oU]])), TU = (0, kU.jsx)("div", {
-        className: RU()("PluginsGrid", {
-          SectionBody: !yU
-        }),
-        children: ZU.map((UU => {
-          let [yU, qU] = UU;
-          return (0, kU.jsx)(nU, {
-            plugin: yU,
-            callbacks: qU,
-            disabled: oU
-          }, yU)
-        }))
-      });
-      return yU ? TU : (0, kU.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, kU.jsx)("div", {
-          className: "SectionTitle",
-          children: qU("worldBuilder:pluginsSection")
-        }), TU]
-      })
-    }
-
-    function nU(UU) {
-      let {
-        plugin: oU,
-        callbacks: {
-          isEnabled: yU,
-          KJ: qU
-        },
-        disabled: DU
-      } = UU;
-      const {
-        t: MU
-      } = (0, VU.J)(), ZU = yU();
-      return (0, kU.jsxs)("div", {
-        className: RU()("PluginCard", {
-          PluginCardEnabled: ZU,
-          PluginCardDisabledForm: DU
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": DU || void 0,
-        onClick: () => {
-          DU || qU(!ZU)
-        },
-        children: [(0, kU.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, kU.jsx)("img", {
-            src: `/textures/games/classic/customGames/${oU}.png`,
-            alt: oU
+          style: (0, AU.d)(WU),
+          children: (0, oU.jsx)(AU.c, {
+            image: WU
           })
-        }), (0, kU.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, kU.jsx)("div", {
-            className: "PluginCardTitle",
-            children: MU(TU[oU])
-          }), (0, kU.jsx)("div", {
-            className: "PluginCardDescription",
-            children: MU(hU[oU])
-          })]
-        }), (0, kU.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: MU(ZU ? "general:on" : "general:off")
-        })]
-      })
-    }
-    const TU = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      hU = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
-      }
-  },
-  6423: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => ZU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1440),
-      VU = yU(1721),
-      kU = yU(1548);
-
-    function MU(UU) {
-      let {
-        textKey: oU,
-        allowed: yU
-      } = UU;
-      const {
-        t: qU
-      } = (0, DU.J)();
-      return (0, kU.jsxs)("li", {
-        className: RU()("PolicyListItem", yU ? "Allowed" : "NotAllowed"),
-        children: [(0, kU.jsx)(VU.c, {
-          name: yU ? "check" : "x"
-        }), (0, kU.jsx)("span", {
-          children: qU(oU)
-        })]
-      })
-    }
-
-    function ZU(UU) {
-      let {
-        allowed: oU,
-        notAllowed: yU
-      } = UU;
-      return (0, kU.jsxs)("ul", {
-        className: "PolicyList",
-        children: [oU.map((UU => (0, kU.jsx)(MU, {
-          textKey: UU,
-          allowed: !0
-        }, UU))), yU.map((UU => (0, kU.jsx)(MU, {
-          textKey: UU,
-          allowed: !1
-        }, UU)))]
-      })
-    }
-  },
-  6416: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => eU,
-      f: () => lU
-    });
-    var qU = yU(68),
-      RU = yU(1350),
-      DU = yU.n(RU),
-      VU = yU(76),
-      kU = yU(3372),
-      MU = yU(1440),
-      ZU = yU(6401),
-      nU = yU(1721),
-      TU = yU(1691),
-      hU = yU(1799),
-      PU = yU(5951),
-      pU = yU(6423),
-      mU = yU(1548);
-
-    function CU(UU) {
-      return (0, VU.createPortal)((0, mU.jsx)(TU.c, {
-        ...UU
-      }), document.body)
-    }
-    const wU = kU.z.map((UU => `worldBuilder:publishingPolicy_${UU}`)),
-      KU = Object.keys(kU.A).map((UU => `worldBuilder:publishingPolicy_${UU}`));
-
-    function FU(UU) {
-      let {
-        onScrolledToEnd: oU
-      } = UU;
-      const yU = (0, qU.useRef)(null),
-        {
-          after: RU
-        } = (0, PU.g)(yU, "y");
-      return (0, qU.useEffect)((() => {
-        RU || null === oU || void 0 === oU || oU()
-      }), [RU, oU]), (0, mU.jsx)("div", {
-        ref: yU,
-        className: DU()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: RU
-        }),
-        tabIndex: 0,
-        "data-pad-focusable": !0,
-        children: (0, mU.jsx)(pU.e, {
-          allowed: wU,
-          notAllowed: KU
-        })
-      })
-    }
-
-    function eU(UU) {
-      let {
-        onAnswer: oU
-      } = UU;
-      const [yU, RU] = (0, qU.useState)(!1), [DU, VU] = (0, qU.useState)(!1), kU = (0, qU.useCallback)((() => {
-        VU(!0)
-      }), []);
-      return (0, mU.jsx)(CU, {
-        close: () => {
-          oU(!1)
-        },
-        disableExitButton: !0,
-        body: (0, mU.jsxs)(TU.g, {
-          className: "PublishingPolicyPopup",
-          title: "worldBuilder:publishingPolicy",
-          padStartsOn: "content",
-          confirm: {
-            text: "worldBuilder:publishAsGame",
-            disabled: !yU,
-            onClick: () => {
-              oU(!0)
-            }
-          },
-          cancel: {
-            text: "general:cancel",
-            onClick: () => {
-              oU(!1)
-            }
-          },
-          children: [(0, mU.jsx)(FU, {
-            onScrolledToEnd: kU
-          }), (0, mU.jsx)(ZU.d, {
-            className: "PublishingPolicyAgree",
-            label: DU ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !DU,
-            onLabelClick: () => {
-              RU(!yU)
-            },
-            children: (0, mU.jsx)(ZU.c, {
-              checked: yU,
-              setChecked: RU,
-              disabled: !DU
-            })
-          })]
-        })
-      })
-    }
-
-    function lU() {
-      const {
-        t: UU
-      } = (0, MU.J)(), [oU, yU] = (0, qU.useState)(!1);
-      return (0, mU.jsxs)(mU.Fragment, {
-        children: [(0, mU.jsxs)(hU.S, {
-          className: "PublishingPolicyLink",
-          onClick: () => {
-            yU(!0)
-          },
-          children: [(0, mU.jsx)(nU.c, {
-            name: "shield-halved"
-          }), " ", UU("worldBuilder:publishingPolicy")]
-        }), oU && (0, mU.jsx)(CU, {
-          close: () => {
-            yU(!1)
-          },
-          body: (0, mU.jsx)(TU.g, {
-            className: "PublishingPolicyPopup",
-            title: "worldBuilder:publishingPolicy",
-            children: (0, mU.jsx)(FU, {})
+        }), WU.failed && (0, oU.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, oU.jsx)(gU.c, {
+            name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6397: (UU, oU, yU) => {
-    yU.d(oU, {
-      k: () => To,
-      e: () => no,
-      i: () => Zo,
-      l: () => ho
+  8198: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      default: () => kU
     });
-    var qU = yU(68),
-      RU = yU(1687),
-      DU = yU(1799),
-      VU = yU(2028),
-      kU = yU(1440),
-      MU = yU(1812),
-      ZU = yU(1695),
-      nU = yU(1721),
-      TU = yU(1477),
-      hU = yU(1350),
-      PU = yU.n(hU),
-      pU = yU(390),
-      mU = yU(5995),
-      CU = yU(1493),
-      wU = yU(6401),
-      KU = yU(4961),
-      FU = yU(6412),
-      eU = yU(1548);
+    FU(6510);
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(371),
+      nU = FU(1314),
+      NU = FU(1471),
+      dU = FU(1295),
+      AU = FU(1424),
+      oU = FU(1849),
+      WU = FU(5598),
+      KU = FU(1342),
+      xU = FU(6513),
+      LU = FU(4206),
+      eU = FU(1796),
+      bU = FU(6080),
+      qU = FU(6522),
+      CU = FU(1811),
+      vU = FU(1862),
+      iU = FU(6072),
+      sU = FU(4047),
+      GU = FU(6531),
+      PU = FU(8084),
+      hU = FU(1887),
+      EU = FU(1548);
+    const yU = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      cU = 25,
+      zU = "scope",
+      JU = "category",
+      SU = "customGames";
+    const ZU = 7,
+      jU = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
+      };
 
-    function lU(UU) {
+    function QU(UU) {
       let {
-        icon: oU,
-        title: yU,
-        disabled: qU,
-        children: RU
+        position: uU
       } = UU;
-      return (0, eU.jsxs)("div", {
-        className: PU()("ManageCard", {
-          ManageCardDisabled: qU
+      const FU = PU.e[uU];
+      return (0, EU.jsxs)("td", {
+        className: gU()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== FU,
+          [`StudioLeaderboardTopPosition${uU}`]: void 0 !== FU
         }),
-        children: [(0, eU.jsxs)("div", {
-          className: "ManageCardHead",
-          children: [(0, eU.jsx)("div", {
-            className: "ManageCardIcon",
-            children: (0, eU.jsx)(nU.c, {
-              name: oU
-            })
-          }), (0, eU.jsx)("div", {
-            children: (0, eU.jsx)("h2", {
-              className: "ManageCardTitle",
-              children: yU
-            })
-          })]
-        }), (0, eU.jsxs)("div", {
-          className: "ManageCardBody",
-          children: [RU, qU && (0, eU.jsx)("div", {
-            className: "ManageCardDisabledOverlay"
-          })]
-        })]
-      })
-    }
-
-    function sU(UU) {
-      let {
-        label: oU,
-        caption: yU,
-        children: qU
-      } = UU;
-      return (0, eU.jsxs)("div", {
-        className: "ManageStackedField",
-        children: [(0, eU.jsx)("div", {
-          className: "ManageStackedFieldLabel",
-          children: oU
-        }), qU, yU && (0, eU.jsx)("div", {
-          className: "ManageStackedFieldCaption",
-          children: yU
-        })]
+        children: [void 0 !== FU && (0, EU.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: FU,
+          alt: ""
+        }), uU]
       })
     }
 
     function rU(UU) {
       let {
-        label: oU,
-        caption: yU,
-        disabled: qU,
-        children: RU
-      } = UU;
-      return (0, eU.jsxs)("div", {
-        className: PU()("ManageField", {
-          ManageFieldDisabled: qU
-        }),
-        children: [(0, eU.jsxs)("div", {
-          className: "ManageFieldText",
-          children: [(0, eU.jsx)("div", {
-            className: "ManageFieldLabel",
-            children: oU
-          }), (0, eU.jsx)("div", {
-            className: "ManageFieldCaption",
-            children: yU
-          })]
-        }), (0, eU.jsx)("div", {
-          className: "ManageFieldControl",
-          children: RU
-        })]
-      })
-    }
-
-    function aU(UU) {
-      var oU, yU;
-      let {
-        schematicData: qU,
-        updateSchematicData: RU,
-        publishFormEnabled: DU,
-        formEnabled: VU
+        discoverability: uU
       } = UU;
       const {
-        t: MU
-      } = (0, kU.J)(), ZU = !DU, nU = {
-        tpRequests: {
-          isEnabled: () => !qU.disableTpRequests,
-          KJ: UU => RU("disableTpRequests", !UU)
-        },
-        spawnProtection: {
-          isEnabled: () => !qU.disableSpawnProtection,
-          KJ: UU => RU("disableSpawnProtection", !UU)
-        },
-        spawnReset: {
-          isEnabled: () => !!qU.enableSpawnReset,
-          KJ: UU => RU("enableSpawnReset", UU)
-        },
-        smpMarketplace: {
-          isEnabled: () => !!qU.enableSmpMarketplace,
-          KJ: UU => RU("enableSmpMarketplace", UU)
-        },
-        survivalGuns: {
-          isEnabled: () => !!qU.enableSurvivalGuns,
-          KJ: UU => RU("enableSurvivalGuns", UU)
-        },
-        fallDamage: {
-          isEnabled: () => !qU.disableFallDamage,
-          KJ: UU => RU("disableFallDamage", !UU)
-        },
-        dayNight: {
-          isEnabled: () => !!qU.enableDayNight,
-          KJ: UU => RU("enableDayNight", UU)
-        }
-      };
-      return (0, eU.jsxs)(eU.Fragment, {
-        children: [!1 === qU.schematicContainsSpawnBlock && (0, eU.jsx)("div", {
-          className: "ManageWarningBanner",
-          children: MU("worldBuilder:mustContainSpawnBlock")
-        }), (0, eU.jsxs)("div", {
-          className: "ManageSettingsGrid",
-          children: [(0, eU.jsxs)(lU, {
-            icon: "globe",
-            title: MU("worldBuilder:worldRulesSection"),
-            disabled: !VU,
-            children: [(0, eU.jsx)(rU, {
-              label: MU("classic:defaultGamemode"),
-              caption: MU("classic:defaultGamemodeDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(KU.c, {
-                controlClassName: "ManageDropdown",
-                options: mU.I.map((UU => ({
-                  value: UU,
-                  label: pU.w[UU]
-                }))),
-                value: qU.defaultGamemode,
-                onChange: UU => RU("defaultGamemode", UU.value)
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:voidDeathHeight"),
-              caption: MU("classic:voidDeathHeightDescription"),
-              disabled: ZU,
-              children: (0, eU.jsxs)("div", {
-                className: "ManageNumberField",
-                children: [(0, eU.jsx)("input", {
-                  type: "number",
-                  max: CU.G,
-                  value: null !== (oU = qU.voidDeathHeight) && void 0 !== oU ? oU : "",
-                  onChange: UU => {
-                    const oU = parseInt(UU.target.value);
-                    RU("voidDeathHeight", oU)
-                  }
-                }), (0, eU.jsx)("span", {
-                  className: "ManageFieldUnit",
-                  children: MU("worldBuilder:blocksUnit")
-                })]
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:worldBorder"),
-              caption: MU("classic:worldBorderDescription"),
-              disabled: ZU,
-              children: (0, eU.jsxs)("div", {
-                className: "ManageNumberField",
-                children: [(0, eU.jsx)("input", {
-                  type: "number",
-                  min: CU.K,
-                  max: CU.H,
-                  placeholder: MU("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (yU = qU.worldBorder) && void 0 !== yU ? yU : "",
-                  onChange: UU => {
-                    const oU = parseInt(UU.target.value);
-                    RU("worldBorder", isNaN(oU) ? null : oU)
-                  }
-                }), (0, eU.jsx)("span", {
-                  className: "ManageFieldUnit",
-                  children: MU("worldBuilder:blocksUnit")
-                })]
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:disableMobs"),
-              caption: MU("classic:disableMobsDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(wU.g, {
-                checked: qU.disableMobs,
-                setChecked: UU => RU("disableMobs", UU),
-                disabled: ZU
-              })
-            })]
-          }), (0, eU.jsxs)(lU, {
-            icon: "user-group",
-            title: MU("worldBuilder:playerAndLobbySection"),
-            disabled: !VU,
-            children: [(0, eU.jsx)(rU, {
-              label: MU("classic:disableKeepInventory"),
-              caption: MU("classic:disableKeepInventoryDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(wU.g, {
-                checked: qU.disableKeepInventory,
-                setChecked: UU => RU("disableKeepInventory", UU),
-                disabled: ZU
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:persistInventory"),
-              caption: MU("classic:persistInventoryDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(KU.c, {
-                controlClassName: "ManageDropdown",
-                options: mU.o.map((UU => ({
-                  value: UU,
-                  label: pU.i[UU]
-                }))),
-                value: qU.persistInventory,
-                onChange: UU => RU("persistInventory", UU.value)
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:persistWorld"),
-              caption: MU("classic:persistWorldDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(wU.g, {
-                checked: qU.persistWorld,
-                setChecked: UU => RU("persistWorld", UU),
-                disabled: ZU
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:disableLobbySpawn"),
-              caption: MU("classic:disableLobbySpawnDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(wU.g, {
-                checked: qU.disableLobbySpawn,
-                setChecked: UU => RU("disableLobbySpawn", UU),
-                disabled: ZU
-              })
-            }), (0, eU.jsx)(rU, {
-              label: MU("classic:hideLobbyCode"),
-              caption: MU("classic:hideLobbyCodeDescription"),
-              disabled: ZU,
-              children: (0, eU.jsx)(wU.g, {
-                checked: qU.hideLobbyCode,
-                setChecked: UU => RU("hideLobbyCode", UU),
-                disabled: ZU
-              })
-            })]
-          })]
-        }), (0, eU.jsx)(lU, {
-          icon: "layer-group",
-          title: MU("worldBuilder:pluginsSection"),
-          disabled: !VU,
-          children: (0, eU.jsx)(FU.c, {
-            callbacks: nU,
-            disabled: ZU,
-            advancedMode: !0,
-            hideWrapper: !0
-          })
+        playsPerDay: FU,
+        avgPlaytimeMinutes: aU,
+        retention: gU
+      } = null === uU ? jU : (0, WU.l)(uU);
+      return (0, EU.jsxs)(tU.Fragment, {
+        children: [(0, EU.jsx)("td", {
+          children: null !== FU ? (0, WU.e)(FU) : "-"
+        }), (0, EU.jsx)("td", {
+          children: null !== aU ? (0, WU.f)(aU) : "-"
+        }), (0, EU.jsx)("td", {
+          children: null !== gU ? (0, WU.i)(gU) : "-"
         })]
       })
     }
-    var OU = yU(6414),
-      JU = yU(1934),
-      GU = yU(1860),
-      YU = yU(2695),
-      QU = yU(1369),
-      AU = yU(6381),
-      HU = yU(6440),
-      bU = yU(1803),
-      xU = yU(6431),
-      NU = yU(6423);
-    const zU = 50,
-      vU = .3;
-    async function tU(UU) {
-      const oU = await
-      function(UU) {
-        return new Promise(((oU, yU) => {
-          const qU = new FileReader;
-          qU.onload = () => oU(qU.result), qU.onerror = yU, qU.readAsDataURL(UU)
-        }))
-      }(UU), yU = await
-      function(UU) {
-        return new Promise(((oU, yU) => {
-          const qU = new Image;
-          qU.onload = () => oU(qU), qU.onerror = () => yU(new Error("Failed to load image")), qU.src = UU
-        }))
-      }(oU);
-      if (yU.naturalHeight > yU.naturalWidth) throw new gU;
-      const qU = 1024 * zU,
-        {
-          dataUrl: RU,
-          finalQuality: DU
-        } = function(UU, oU) {
-          const yU = document.createElement("canvas");
-          yU.width = UU.naturalWidth, yU.height = UU.naturalHeight, yU.getContext("2d").drawImage(UU, 0, 0);
-          let qU = .92,
-            RU = yU.toDataURL("image/jpeg", qU);
-          for (; .75 * RU.length > oU && qU > .05;) qU -= .05, RU = yU.toDataURL("image/jpeg", qU);
-          return {
-            dataUrl: RU,
-            finalQuality: qU
-          }
-        }(yU, qU);
-      if (Math.ceil(.75 * RU.length) > qU) throw new LU;
-      return {
-        base64Jpg: RU,
-        heavilyCompressed: DU < vU
-      }
-    }
-    class gU extends Error {}
-    class LU extends Error {}
 
     function IU(UU) {
-      var oU;
       let {
-        schematicId: yU,
-        hasReadUploadPolicy: RU,
-        onPolicyValidationError: MU,
-        onThumbnailReady: ZU
+        discoverability: uU
       } = UU;
-      const {
-        t: hU
-      } = (0, kU.J)(), [pU, mU] = (0, qU.useState)(null), [CU, wU] = (0, qU.useState)(""), [KU, FU] = (0, qU.useState)(""), [lU, sU] = (0, qU.useState)(!0), [rU, aU] = (0, qU.useState)(!1), OU = (0, qU.useRef)(!1), [JU, GU] = (0, qU.useState)(null), [YU, QU] = (0, qU.useState)(!1), [AU, bU] = (0, qU.useState)(!1), xU = (0, qU.useRef)(0), {
-        getRootProps: NU,
-        getInputProps: zU,
-        isDragActive: vU
-      } = (0, HU.e)({
-        accept: {
-          "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
-        },
-        multiple: !1,
-        onDrop: async UU => {
-          if (0 === UU.length) return;
-          const oU = UU[0],
-            yU = ++xU.current;
-          GU(null), QU(!1), mU(null), wU(oU.name);
-          try {
-            const UU = await tU(oU);
-            if (yU !== xU.current) return;
-            mU(UU), QU(UU.heavilyCompressed)
-          } catch (qU) {
-            if (yU !== xU.current) return;
-            GU(hU(qU instanceof gU ? "thumbnail:portraitImagesNotAllowed" : qU instanceof LU ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
-          }
-        },
-        useFsAccessApi: !1
-      }), IU = CU.length <= 30 ? CU : `${CU.slice(0,27)}...`, BU = null !== (oU = null === pU || void 0 === pU ? void 0 : pU.base64Jpg) && void 0 !== oU ? oU : null, jU = KU.trim(), SU = jU.length >= TU.n && jU.length <= TU.k, dU = AU && !pU && !JU, uU = AU && !SU;
-      return (0, eU.jsxs)("div", {
-        className: "ThumbnailUploadContainer",
-        children: [(0, eU.jsxs)("div", {
-          ...NU({
-            className: PU()("ThumbnailUploadDropzone", {
-              ActiveDrag: vU,
-              ValidationError: dU
-            })
-          }),
-          children: [(0, eU.jsx)("input", {
-            ...zU()
-          }), !vU && BU ? (0, eU.jsxs)(eU.Fragment, {
-            children: [(0, eU.jsxs)("div", {
-              className: "ThumbnailAspectPreviews",
-              children: [(0, eU.jsxs)("div", {
-                className: "ThumbnailAspectPreview",
-                children: [(0, eU.jsx)("div", {
-                  className: "ThumbnailAspectLabel",
-                  children: "1:1"
-                }), (0, eU.jsx)("div", {
-                  className: "ThumbnailAspectFrame Square",
-                  children: (0, eU.jsx)("img", {
-                    src: BU,
-                    alt: "1:1 preview"
-                  })
-                })]
-              }), (0, eU.jsxs)("div", {
-                className: "ThumbnailAspectPreview",
-                children: [(0, eU.jsx)("div", {
-                  className: "ThumbnailAspectLabel",
-                  children: "16:9"
-                }), (0, eU.jsx)("div", {
-                  className: "ThumbnailAspectFrame Wide",
-                  children: (0, eU.jsx)("img", {
-                    src: BU,
-                    alt: "16:9 preview"
-                  })
-                })]
-              })]
-            }), (0, eU.jsxs)("div", {
-              children: [(0, eU.jsx)("div", {
-                className: "ThumbnailUploadInstructions Active",
-                children: IU
-              }), (0, eU.jsx)("div", {
-                className: "ThumbnailUploadInstructions Preview",
-                children: hU("thumbnail:preview")
-              })]
-            })]
-          }) : (0, eU.jsxs)(eU.Fragment, {
-            children: [(0, eU.jsx)("div", {
-              className: "ThumbnailUploadIcon",
-              children: (0, eU.jsx)(nU.c, {
-                name: "image"
-              })
-            }), (0, eU.jsx)("div", {
-              className: "ThumbnailUploadInstructions",
-              children: hU("thumbnail:dragImageHere")
-            })]
-          })]
-        }), dU && (0, eU.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: hU("thumbnail:imageRequired")
-        }), (0, eU.jsx)(VU.d, {
-          className: PU()("ThumbnailUploadNameInput", {
-            ValidationError: uU
-          }),
-          placeholderText: hU("thumbnail:thumbnailName"),
-          defaultValue: KU,
-          onValueChange: UU => {
-            FU(UU)
-          },
-          maxLength: TU.k
-        }), uU && (0, eU.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: hU("thumbnail:nameRequired", {
-            min: TU.n,
-            max: TU.k
-          })
-        }), (0, eU.jsxs)("label", {
-          className: "ThumbnailUploadCheckbox",
-          children: [(0, eU.jsx)("input", {
-            type: "checkbox",
-            checked: lU,
-            onChange: UU => {
-              sU(UU.target.checked)
-            }
-          }), hU("thumbnail:setAsThumbnailOnceApproved")]
-        }), YU && (0, eU.jsx)("div", {
-          className: "ThumbnailUploadWarning",
-          children: hU("thumbnail:heavyCompressionWarning")
-        }), JU && (0, eU.jsx)("div", {
-          className: "ThumbnailUploadError",
-          children: JU
-        }), (0, eU.jsx)(DU.l, {
-          disabled: rU,
-          className: "ThumbnailUploadButton",
-          onClick: async () => {
-            if (bU(!0), !OU.current && pU && SU && RU) {
-              OU.current = !0, aU(!0), GU(null);
-              try {
-                await ZU(pU.base64Jpg, jU, lU ? yU : null)
-              } catch (UU) {
-                GU(UU.errorMessageForUser ? hU(UU.errorMessageForUser, UU.errorMessageTranslationParams) : hU("thumbnail:failedToUploadImage"))
-              } finally {
-                OU.current = !1, aU(!1)
-              }
-            } else RU || MU()
-          },
-          children: hU(rU ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
-        })]
+      return (0, EU.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === uU || void 0 === uU ? void 0 : uU.engagementScore) ? (0, NU.P)(Math.round(uU.engagementScore)) : "-"
       })
     }
-    const BU = 2e3;
-
-    function jU(UU) {
-      let {
-        schematicId: oU,
-        ownedThumbnailCount: yU,
-        onClose: RU,
-        onThumbnailReady: DU
-      } = UU;
-      const {
-        t: VU
-      } = (0, kU.J)(), {
-        userContext: ZU
-      } = (0, QU.c)(), [hU, pU] = (0, qU.useState)(!1), [mU, CU] = (0, qU.useState)(!1), [wU, KU] = (0, qU.useState)(!1), FU = (0, qU.useRef)(), {
-        loading: lU,
-        eligibility: sU
-      } = (0, xU.c)(), rU = (0, xU.d)();
-      (0, qU.useEffect)((() => () => {
-        clearTimeout(FU.current)
-      }), []);
-      const aU = [];
-      ZU.isLoggedIn() || aU.push(VU("thumbnail:mustBeLoggedInToUpload")), yU >= TU.O && aU.push(VU("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: TU.O
-      }));
-      const OU = null === sU || void 0 === sU ? void 0 : sU.thumbnailUploadWait;
-      if (OU && aU.push(rU("accountAge" === OU.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", OU.until)), !hU && aU.length > 0) return (0, eU.jsxs)("div", {
-        className: "ThumbnailUploaderInner",
-        children: [(0, eU.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: VU("thumbnail:cannotUploadThumbnail")
-        }), aU.map((UU => (0, eU.jsxs)("div", {
-          className: "CannotUploadThumbnailItem",
-          children: [(0, eU.jsx)(nU.c, {
-            name: "triangle-exclamation"
-          }), (0, eU.jsx)("span", {
-            children: UU
-          })]
-        }, UU)))]
-      });
-      if (lU) return (0, eU.jsx)("div", {
-        className: "ThumbnailUploaderInner",
-        children: (0, eU.jsx)(MU.b, {})
-      });
-      return (0, eU.jsxs)("div", {
-        className: PU()("ThumbnailUploaderInner", {
-          ThumbnailUploaderSuccess: hU
-        }),
-        children: [hU && (0, eU.jsxs)("div", {
-          className: "ThumbnailUploadSuccessOverlay",
-          children: [(0, eU.jsxs)("div", {
-            className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-            children: [(0, eU.jsx)(nU.c, {
-              name: "check"
-            }), (0, eU.jsx)(bU.c, {})]
-          }), (0, eU.jsx)("div", {
-            className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-            children: VU("thumbnail:thumbnailUploaded")
-          })]
-        }), (0, eU.jsx)("h1", {
-          className: "SchematicPopupTitle",
-          children: VU("thumbnail:uploadThumbnail")
-        }), (0, eU.jsxs)("div", {
-          className: "ThumbnailUploaderBody",
-          children: [(0, eU.jsxs)("div", {
-            className: "ThumbnailUploaderLeft",
-            children: [(0, eU.jsx)("h3", {
-              className: "SchematicPopupSubtitle",
-              children: VU("thumbnail:chooseImage", {
-                maxSizeKb: zU
-              })
-            }), (0, eU.jsx)(IU, {
-              schematicId: oU,
-              hasReadUploadPolicy: mU,
-              onPolicyValidationError: () => {
-                KU(!0)
-              },
-              onThumbnailReady: async (UU, oU, yU) => {
-                await DU(UU, oU, yU), pU(!0), FU.current = setTimeout(RU, BU)
-              }
-            })]
-          }), (0, eU.jsxs)("div", {
-            className: "ThumbnailUploadPolicy",
-            children: [(0, eU.jsx)("h3", {
-              className: "ThumbnailUploadPolicyTitle",
-              children: VU("thumbnail:uploadPolicy")
-            }), (0, eU.jsx)(NU.e, {
-              allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
-              notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-            }), (0, eU.jsxs)("label", {
-              className: PU()("ThumbnailUploadCheckbox Policy", {
-                ValidationError: wU && !mU
-              }),
-              children: [(0, eU.jsx)("input", {
-                type: "checkbox",
-                checked: mU,
-                onChange: UU => {
-                  CU(UU.target.checked)
-                }
-              }), VU("thumbnail:agreeToUploadPolicy")]
-            }), wU && !mU && (0, eU.jsx)("div", {
-              className: "ThumbnailPolicyError",
-              children: VU("thumbnail:policyRequired")
-            })]
-          })]
-        })]
-      })
-    }
-
-    function SU(UU) {
-      let {
-        imageUrl: oU,
-        thumbnailName: yU,
-        onClose: qU
-      } = UU;
-      const {
-        t: RU
-      } = (0, kU.J)();
-      return (0, eU.jsxs)("div", {
-        className: "ThumbnailDeleteConfirm",
-        children: [(0, eU.jsx)("div", {
-          className: "ThumbnailDeleteConfirmTitle",
-          children: RU("thumbnail:deleteThumbnail")
-        }), (0, eU.jsxs)("div", {
-          className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== oU && (0, eU.jsx)("img", {
-            className: "ThumbnailDeleteConfirmImage",
-            src: oU,
-            alt: yU
-          }), (0, eU.jsx)("div", {
-            className: "ThumbnailGridItemLabel",
-            children: yU
-          })]
-        }), (0, eU.jsx)("div", {
-          className: "ThumbnailDeleteConfirmSubtitle",
-          children: RU("thumbnail:deleteThumbnailConfirmation")
-        }), (0, eU.jsxs)("div", {
-          className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, eU.jsxs)(DU.L, {
-            className: "ThumbnailDeleteConfirmButton",
-            onClick: () => qU(!0),
-            children: [(0, eU.jsx)(nU.c, {
-              name: "trash-can"
-            }), " ", RU("general:delete")]
-          }), (0, eU.jsx)(DU.g, {
-            className: "ThumbnailDeleteConfirmButton",
-            onClick: () => qU(!1),
-            children: RU("general:cancel")
-          })]
-        })]
-      })
-    }
-    var dU = yU(236);
-    const uU = ["thumbnail:policyFollowGuidelines"],
-      XU = {
-        "custom-game-bad-thumbnail": {
-          policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
-          example: null,
-          fix: "thumbnail:rejectionBadThumbnailFix"
-        },
-        "thumbnail-random-irrelevant-content": {
-          policyRows: ["thumbnail:policyMustReflectGame"],
-          example: "thumbnail:rejectionIrrelevantExample",
-          fix: "thumbnail:rejectionIrrelevantFix"
-        },
-        "thumbnail-copyright-content": {
-          policyRows: ["thumbnail:policyCopyrightContent"],
-          example: "thumbnail:rejectionCopyrightExample",
-          fix: "thumbnail:rejectionCopyrightFix"
-        },
-        "thumbnail-unauthorized-bloxd-branding": {
-          policyRows: ["thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags"],
-          example: "thumbnail:rejectionUnauthorisedBrandingExample",
-          fix: "thumbnail:rejectionUnauthorisedBrandingFix"
-        },
-        "thumbnail-sexual-content": {
-          policyRows: uU,
-          example: "thumbnail:rejectionSexualExample",
-          fix: "thumbnail:rejectionSexualFix"
-        },
-        "thumbnail-substances-content": {
-          policyRows: uU,
-          example: "thumbnail:rejectionSubstancesExample",
-          fix: "thumbnail:rejectionSubstancesFix"
-        },
-        "thumbnail-violent-gore-content": {
-          policyRows: uU,
-          example: "thumbnail:rejectionViolenceExample",
-          fix: "thumbnail:rejectionViolenceFix"
-        }
-      };
-
-    function EU(UU) {
-      let {
-        rejectedThumbnails: oU,
-        isAcknowledging: yU,
-        onAcknowledge: qU
-      } = UU;
-      const {
-        t: RU
-      } = (0, kU.J)();
-      return (0, eU.jsxs)("div", {
-        className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, eU.jsx)("div", {
-          className: "ThumbnailRejectionNoticeTitle",
-          children: RU("thumbnail:rejectedByModerators")
-        }), oU.map((UU => (0, eU.jsx)(WU, {
-          rejected: UU
-        }, UU.thumbnail.id))), (0, eU.jsx)(DU.l, {
-          className: "ThumbnailRejectionNoticeButton",
-          onClick: qU,
-          disabled: yU,
-          children: yU ? (0, eU.jsx)(MU.b, {}) : RU("thumbnail:gotIt")
-        })]
-      })
-    }
-
-    function WU(UU) {
-      var oU;
-      let {
-        rejected: {
-          thumbnail: yU,
-          rejection: qU
-        }
-      } = UU;
-      const {
-        t: RU
-      } = (0, kU.J)(), DU = null !== (oU = (0, dU.e)(XU, qU.policyId)) && void 0 !== oU ? oU : XU["custom-game-bad-thumbnail"], VU = new Date(qU.at).toLocaleDateString();
-      return (0, eU.jsxs)("div", {
-        className: "RejectedThumbnail",
-        children: [(0, eU.jsxs)("div", {
-          className: "RejectedThumbnailImage",
-          children: [null !== yU.preview && (0, eU.jsx)("img", {
-            src: yU.preview,
-            alt: yU.name
-          }), null === yU.preview && (0, eU.jsx)(nU.c, {
-            name: "image-slash"
-          })]
-        }), (0, eU.jsxs)("div", {
-          className: "RejectedThumbnailDetails",
-          children: [(0, eU.jsx)("div", {
-            className: "RejectedThumbnailName",
-            children: yU.name
-          }), (0, eU.jsx)("div", {
-            children: null !== qU.gameName ? RU("thumbnail:rejectedGameAndDate", {
-              game: qU.gameName,
-              date: VU
-            }) : VU
-          }), null !== qU.reason && (0, eU.jsx)("div", {
-            children: RU("creatorModeration:moderatorNote", {
-              reason: qU.reason
-            })
-          }), DU.policyRows.length > 0 && (0, eU.jsx)("ul", {
-            className: "RejectedThumbnailPolicyRows",
-            children: DU.policyRows.map((UU => (0, eU.jsxs)("li", {
-              children: [(0, eU.jsx)(nU.c, {
-                name: "x"
-              }), (0, eU.jsx)("span", {
-                children: RU(UU)
-              })]
-            }, UU)))
-          }), (0, eU.jsxs)("div", {
-            children: [null !== DU.example && null === qU.reason && `${RU(DU.example)} `, RU(DU.fix)]
-          })]
-        })]
-      })
-    }
-    var cU = yU(1449);
-
-    function iU(UU) {
-      return null !== UU.preview ? UU.preview : UU.approved ? `${cU.clientSideServerUrls.s3Url}/${(0,JU.h)(UU.id)}` : null
-    }
-
-    function fU(UU) {
-      return null !== UU.pendingKey ? {
-        pendingKey: UU.pendingKey
-      } : {
-        thumbnailId: UU.id
-      }
-    }
-
-    function Uo(UU) {
-      var oU, yU;
-      let {
-        schematicData: VU,
-        updateSchematicData: ZU,
-        publishFormEnabled: TU,
-        onClose: hU
-      } = UU;
-      const {
-        t: pU
-      } = (0, kU.J)(), {
-        userContext: mU,
-        isUserContextUpdating: CU
-      } = (0, QU.c)(), wU = (0, YU.e)(), [KU, FU] = (0, qU.useState)([]), [lU, sU] = (0, qU.useState)([]), [rU, aU] = (0, qU.useState)(!0), [OU, JU] = (0, qU.useState)(!1), [HU, bU] = (0, qU.useState)(null !== (oU = VU.customThumbnailId) && void 0 !== oU ? oU : null), [xU, NU] = (0, qU.useState)(null), zU = (0, qU.useRef)(null !== (yU = VU.customThumbnailId) && void 0 !== yU ? yU : null), vU = (0, qU.useRef)(0), tU = (0, qU.useRef)(null), gU = (0, qU.useRef)(null), LU = (0, qU.useRef)(null), IU = (0, qU.useRef)(!1);
-
-      function BU(UU, oU) {
-        LU.current && (clearTimeout(LU.current), LU.current = null), NU(UU), null !== UU && oU && (LU.current = setTimeout((() => {
-          NU(null), LU.current = null
-        }), 5e3))
-      }(0, qU.useEffect)((() => () => {
-        clearTimeout(gU.current), clearTimeout(LU.current)
-      }), []);
-      const dU = (0, qU.useCallback)((() => {
-        aU(!0), GU.b.getOwnedThumbnails(mU).then((UU => {
-          const oU = [],
-            yU = [];
-          for (const qU of UU.thumbnails) qU.rejection ? oU.push({
-            thumbnail: qU,
-            rejection: qU.rejection
-          }) : yU.push(qU);
-          oU.sort(((UU, oU) => oU.rejection.at - UU.rejection.at)), yU.sort(((UU, oU) => {
-            const yU = UU.approved ? 1 : 0,
-              qU = (oU.approved ? 1 : 0) - yU;
-            return 0 !== qU ? qU : oU.lastUpdatedAt - UU.lastUpdatedAt
-          })), sU(oU), FU(yU)
-        })).catch((UU => {
-          console.error("Failed to fetch thumbnails:", UU)
-        })).finally((() => {
-          aU(!1)
-        }))
-      }), [mU]);
-      async function uU(UU, oU, yU) {
-        return GU.b.uploadSchematicThumbnail(mU, UU, oU, yU).then((() => {
-          BU({
-            text: pU("thumbnail:uploadedAwaitingModeration"),
-            type: "success"
-          }, !0), dU()
-        }))
-      }
-
-      function XU() {
-        vU.current = Date.now(), gU.current = null;
-        const UU = tU.current;
-        tU.current = null, BU({
-          text: pU("thumbnail:settingThumbnail"),
-          type: "info"
-        }, !1), GU.b.setSchematicThumbnail(mU, VU.schematicId, UU).then((() => {
-          wU.current && (BU({
-            text: pU("thumbnail:thumbnailUpdated"),
-            type: "success"
-          }, !0), zU.current = UU, ZU("customThumbnailId", UU), ZU("customThumbnailBlurhash", void 0), ZU("customThumbnailVariants", void 0))
-        })).catch((UU => {
-          wU.current && (BU({
-            text: UU.errorMessageForUser ? pU(UU.errorMessageForUser, UU.errorMessageTranslationParams) : pU("thumbnail:failedToSetThumbnail"),
-            type: "error"
-          }, !0), bU(zU.current))
-        }))
-      }
-
-      function WU(UU) {
-        bU(UU), tU.current = UU;
-        const oU = Date.now() - vU.current;
-        oU >= 1e3 ? XU() : (BU({
-          text: pU("thumbnail:settingThumbnail"),
-          type: "info"
-        }, !1), gU.current || (gU.current = setTimeout((() => {
-          XU()
-        }), 1e3 - oU)))
-      }
-      return (0, qU.useEffect)((() => {
-        !1 === CU && dU()
-      }), [CU, dU]), (0, eU.jsxs)("div", {
-        className: "BloxdForm ThumbnailSection",
-        children: [(0, eU.jsxs)("div", {
-          className: "SectionTitle",
-          children: [pU("thumbnail:gameThumbnail"), xU && (0, eU.jsx)("span", {
-            className: PU()("ThumbnailActionMsg", `ThumbnailActionMsg--${xU.type}`),
-            children: xU.text
-          })]
-        }), (0, eU.jsxs)("div", {
-          className: "SectionBody",
-          children: [lU.length > 0 && (0, eU.jsx)(EU, {
-            rejectedThumbnails: lU,
-            isAcknowledging: OU,
-            onAcknowledge: async function() {
-              JU(!0);
-              const UU = await Promise.allSettled(lU.map((UU => {
-                let {
-                  thumbnail: oU
-                } = UU;
-                return GU.b.deleteSchematicThumbnail(mU, fU(oU))
-              })));
-              if (!wU.current) return;
-              JU(!1);
-              const oU = UU.filter((UU => "rejected" === UU.status));
-              oU.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", oU), BU({
-                text: pU("thumbnail:failedToHideRejections"),
-                type: "error"
-              }, !0)), dU()
-            }
-          }), (0, eU.jsxs)("div", {
-            className: "ThumbnailGrid",
-            children: [(0, eU.jsxs)("div", {
-              className: PU()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === HU
-              }),
-              onClick: () => WU(null),
-              children: [(0, eU.jsx)(AU.d, {
-                game: {
-                  schematicId: VU.schematicId,
-                  imageBlurhash: VU.imageBlurhash
-                }
-              }), (0, eU.jsx)("div", {
-                className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: pU("general:default")
-              })]
-            }), rU && (0, eU.jsx)(MU.b, {}), KU.map((UU => {
-              var oU;
-              const yU = iU(UU);
-              return (0, eU.jsxs)("div", {
-                className: PU()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: UU.approved && HU === UU.id,
-                  ThumbnailGridItemPending: !UU.approved
-                }),
-                onClick: () => {
-                  UU.approved && WU(UU.id)
-                },
-                children: [null !== yU && (0, eU.jsx)("img", {
-                  src: yU,
-                  alt: UU.name
-                }), (0, eU.jsx)(DU.L, {
-                  className: "ThumbnailDeleteButton",
-                  onClick: oU => async function(UU, oU) {
-                    UU.stopPropagation();
-                    const yU = await RU.NotificationProvider.showCustomPopup({
-                        body: UU => (0, eU.jsx)(SU, {
-                          imageUrl: iU(oU),
-                          thumbnailName: oU.name,
-                          onClose: oU => {
-                            oU && (IU.current = !0), UU()
-                          }
-                        }),
-                        middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: hU
-                      }).getResult(),
-                      qU = IU.current;
-                    IU.current = !1, qU && !0 === yU && (wU.current && BU({
-                      text: pU("thumbnail:deletingThumbnail"),
-                      type: "info"
-                    }, !1), GU.b.deleteSchematicThumbnail(mU, fU(oU)).then((() => {
-                      wU.current && (BU({
-                        text: pU("thumbnail:thumbnailDeleted"),
-                        type: "success"
-                      }, !0), null !== oU.id && zU.current === oU.id && WU(null), dU())
-                    })).catch((UU => {
-                      wU.current && BU({
-                        text: UU.errorMessageForUser ? pU(UU.errorMessageForUser, UU.errorMessageTranslationParams) : pU("thumbnail:failedToDeleteThumbnail"),
-                        type: "error"
-                      }, !0)
-                    })))
-                  }(oU, UU),
-                  children: (0, eU.jsx)(nU.c, {
-                    name: "trash-can"
-                  })
-                }), UU.approved && (0, eU.jsx)("div", {
-                  className: "ThumbnailGridItemLabel",
-                  children: UU.name
-                }), !UU.approved && (0, eU.jsx)("div", {
-                  className: "ThumbnailUnapprovedIcon",
-                  children: (0, eU.jsx)(nU.c, {
-                    name: "hourglass-clock"
-                  })
-                }), !UU.approved && (0, eU.jsxs)("div", {
-                  className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [UU.name, (0, eU.jsx)("br", {}), pU("thumbnail:pendingApproval")]
-                })]
-              }, null !== (oU = UU.id) && void 0 !== oU ? oU : UU.pendingKey)
-            })), (0, eU.jsxs)("div", {
-              className: PU()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !TU
-              }),
-              onClick: () => {
-                TU && function(UU) {
-                  let {
-                    schematicId: oU,
-                    ownedThumbnailCount: yU,
-                    onThumbnailReady: qU,
-                    onClose: DU
-                  } = UU;
-                  RU.NotificationProvider.showCustomPopup({
-                    body: UU => (0, eU.jsx)(jU, {
-                      schematicId: oU,
-                      ownedThumbnailCount: yU,
-                      onClose: UU,
-                      onThumbnailReady: qU
-                    }),
-                    middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: DU,
-                    unlockPointerKey: "schematicThumbnailUploaderPopup"
-                  })
-                }({
-                  schematicId: VU.schematicId,
-                  ownedThumbnailCount: KU.length,
-                  onThumbnailReady: uU,
-                  onClose: hU
-                })
-              },
-              children: [(0, eU.jsx)(nU.c, {
-                name: "plus"
-              }), (0, eU.jsx)("div", {
-                className: "ThumbnailGridItemLabel",
-                children: pU("thumbnail:uploadThumbnail")
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-    var oo = yU(2720),
-      yo = yU(6475),
-      qo = yU(6483),
-      Ro = yU(6517);
-
-    function Do(UU) {
-      let {
-        schematicData: oU,
-        setTexturePack: yU,
-        initializeTexturePack: RU,
-        publishFormEnabled: DU
-      } = UU;
-      const {
-        t: VU
-      } = (0, kU.J)(), [MU, ZU] = (0, qU.useState)(null), [nU, TU] = (0, qU.useState)(null), [hU, pU] = (0, qU.useState)(!1), mU = (0, YU.e)(), CU = DU && !hU, wU = oU.customTexturePackKey;
-
-      function KU(UU) {
-        var oU;
-        ZU(UU.metaData.id), TU(null !== (oU = UU.metaData.fromFolderName) && void 0 !== oU ? oU : null), (UU.metaData.id !== oo.r.CUSTOM || UU.metaData.fromFolderName) && yU(UU)
-      }
-      return (0, qU.useEffect)((() => {
-        wU && (pU(!0), (0, yo.c)(wU).then((UU => {
-          var oU;
-          mU.current && (UU ? (ZU(UU.metaData.id), TU(null !== (oU = UU.metaData.fromFolderName) && void 0 !== oU ? oU : null), RU(UU)) : console.error(`No texture pack at ${wU}`))
-        })).catch((UU => {
-          console.error("Error fetching texture pack: ", UU)
-        })).finally((() => {
-          pU(!1)
-        })))
-      }), [wU, RU, mU]), (0, eU.jsxs)("div", {
-        className: "BloxdForm TexturePackSection",
-        children: [(0, eU.jsx)("div", {
-          className: "SectionTitle",
-          children: VU("customTexturePack:customTexturePack")
-        }), (0, eU.jsxs)("div", {
-          className: "TexturePackList",
-          children: [(0, eU.jsx)("div", {
-            className: PU()("TexturePack", {
-              Selected: null === MU && !hU,
-              Disabled: !CU
-            }),
-            onClick: () => {
-              CU && (ZU(null), yU(null), TU(null))
-            },
-            children: (0, eU.jsx)("div", {
-              className: "TexturePackName",
-              children: "No Override"
-            })
-          }), Object.values(oo.r).map((UU => (0, eU.jsx)(qo.h, {
-            id: UU,
-            isSelected: UU === MU,
-            setSelected: KU,
-            disabled: !CU
-          }, UU)))]
-        }), MU === oo.r.CUSTOM && (0, eU.jsx)(Ro.b, {
-          folderName: nU,
-          onTexturePackUpdated: KU,
-          disabled: !CU,
-          maxFileSizeMb: 25,
-          packOwner: "customGame"
-        })]
-      })
-    }
-    var Vo = yU(6545);
-
-    function ko(UU) {
-      var oU;
-      let {
-        gameCategory: yU,
-        setGameCategory: qU,
-        disabled: RU
-      } = UU;
-      const VU = null !== (oU = (0, pU.rb)(yU)) && void 0 !== oU ? oU : "other";
-      return (0, eU.jsxs)("div", {
-        className: "GameCategoryPicker",
-        children: [(0, eU.jsx)(wU.d, {
-          label: "worldBuilder:gameCategoryGroup",
-          className: "GameCategoryGroup",
-          disabled: RU,
-          children: (0, eU.jsx)(KU.c, {
-            options: pU.hb.map((UU => ({
-              value: UU,
-              label: pU.gb[UU]
-            }))),
-            value: VU,
-            onChange: UU => {
-              UU.value !== VU && qU(pU.bb[UU.value][0])
-            }
-          })
-        }), (0, eU.jsx)(wU.d, {
-          label: "worldBuilder:gameCategory",
-          className: "GameCategory",
-          disabled: RU,
-          children: (0, eU.jsx)("div", {
-            className: "GameCategoryOptions",
-            children: pU.bb[VU].map((UU => (0, eU.jsx)(DU.S, {
-              active: UU === yU,
-              onClick: () => {
-                qU(UU)
-              },
-              children: (0, pU.pb)(UU)
-            }, UU)))
-          })
-        })]
-      })
-    }
-    var Mo = yU(6416);
-
-    function Zo(UU) {
-      let {
-        editor: oU,
-        onClose: yU
-      } = UU;
-      const {
-        t: qU
-      } = (0, kU.J)(), {
-        schematicData: RU,
-        updateSchematicData: DU,
-        publishFormEnabled: MU,
-        formEnabled: ZU
-      } = oU;
-      return (0, eU.jsxs)(eU.Fragment, {
-        children: [(0, eU.jsxs)(lU, {
-          icon: "pen-to-square",
-          title: qU("worldBuilder:basicsSection"),
-          disabled: !ZU,
-          children: [(0, eU.jsx)(sU, {
-            label: qU("general:name"),
-            caption: qU("worldBuilder:schematicNameTagsHint"),
-            children: (0, eU.jsx)(VU.d, {
-              className: "SchematicPageName",
-              defaultValue: RU.name,
-              onValueChange: UU => DU("name", UU),
-              placeholderText: qU("worldBuilder:schematicNamePlaceholder"),
-              maxLength: TU.db
-            })
-          }), (0, eU.jsx)(sU, {
-            label: qU("general:description"),
-            children: (0, eU.jsx)(VU.d, {
-              className: "SchematicPageDescription",
-              useTextarea: !0,
-              defaultValue: RU.description,
-              onValueChange: UU => DU("description", UU),
-              placeholderText: qU("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: TU.ab
-            })
-          }), (0, eU.jsx)(ko, {
-            gameCategory: RU.gameCategory,
-            setGameCategory: UU => DU("gameCategory", UU),
-            disabled: !MU
-          }), !0 === RU.gamePublished && (0, eU.jsx)(Uo, {
-            schematicData: RU,
-            updateSchematicData: DU,
-            publishFormEnabled: MU,
-            onClose: function() {
-              null === yU || void 0 === yU || yU()
-            }
-          }), (0, eU.jsx)(Mo.f, {})]
-        }), (0, eU.jsx)(aU, {
-          schematicData: RU,
-          updateSchematicData: DU,
-          publishFormEnabled: MU,
-          formEnabled: ZU
-        }), !0 === RU.gamePublished && (0, eU.jsx)(lU, {
-          icon: "palette",
-          title: qU("worldBuilder:texturePackSection"),
-          disabled: !ZU,
-          children: (0, eU.jsx)(Do, {
-            schematicData: RU,
-            setTexturePack: oU.setTexturePack,
-            initializeTexturePack: oU.initializeTexturePack,
-            publishFormEnabled: MU
-          })
-        })]
-      })
-    }
-
-    function no(UU) {
-      let {
-        editor: oU
-      } = UU;
-      const {
-        t: yU
-      } = (0, kU.J)(), {
-        schematicData: qU,
-        formEnabled: RU,
-        hasUnsavedChanges: VU,
-        publishSuspendedUntil: TU
-      } = oU, hU = (0, xU.e)(), PU = !0 === qU.gamePublished ? TU : null, pU = RU && VU && null === PU;
-      return (0, eU.jsxs)("footer", {
-        className: "SchematicPageFooter",
-        children: [null !== PU && (0, eU.jsx)("div", {
-          className: "SchematicPageFooterNotice",
-          children: hU(PU)
-        }), RU && VU && null === PU && (0, eU.jsxs)("div", {
-          className: "SchematicPageFooterStatus",
-          children: [(0, eU.jsx)("span", {
-            className: "SchematicPageFooterStatusDot"
-          }), yU("worldBuilder:unsavedChanges")]
-        }), (0, eU.jsx)(ZU.h, {
-          tooltipInner: (0, eU.jsx)("div", {
-            className: "SaveButtonTooltip",
-            children: yU(RU && !VU ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
-          }),
-          children: (0, eU.jsxs)(DU.e, {
-            className: "SaveChangesButton",
-            onClick: () => oU.saveSchematic(qU.gamePublished),
-            disabled: !pU,
-            children: [(0, eU.jsxs)("span", {
-              className: RU ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, eU.jsx)(nU.c, {
-                name: "wrench"
-              }), " ", yU("worldBuilder:saveChanges")]
-            }), !RU && (0, eU.jsx)(MU.b, {})]
-          })
-        })]
-      })
-    }
-
-    function To(UU) {
-      let {
-        schematic: oU,
-        onSchematicUpdate: yU,
-        onClose: RU,
-        inSourceWorld: VU,
-        presetGameCategory: MU
-      } = UU;
-      const {
-        t: ZU
-      } = (0, kU.J)();
-
-      function nU() {
-        null === RU || void 0 === RU || RU()
-      }
-      const TU = (0, Vo.b)(oU, {
-        onNavigateAway: nU,
-        inSourceWorld: VU,
-        presetGameCategory: MU
-      });
-      return (0, qU.useEffect)((() => {
-        null === yU || void 0 === yU || yU(TU.schematicData)
-      }), [TU.schematicData, yU]), (0, eU.jsxs)("div", {
-        className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, eU.jsxs)("div", {
-          className: "SchematicPageBody",
-          children: [(0, eU.jsx)(DU.c, {
-            onClick: nU,
-            children: ZU("worldBuilder:back")
-          }), (0, eU.jsx)(lU, {
-            icon: "rocket-launch",
-            title: ZU("worldBuilder:actionsSection"),
-            disabled: !TU.formEnabled,
-            children: (0, eU.jsx)(OU.e, {
-              editor: TU
-            })
-          }), (0, eU.jsx)(Zo, {
-            editor: TU,
-            onClose: nU
-          })]
-        }), (0, eU.jsx)(no, {
-          editor: TU
-        })]
-      })
-    }
-
-    function ho(UU) {
-      let {
-        schematic: oU,
-        onSchematicUpdate: yU,
-        onClose: qU,
-        inSourceWorld: DU,
-        presetGameCategory: VU
-      } = UU;
-      RU.NotificationProvider.showCustomPopup({
-        body: UU => (0, eU.jsx)(To, {
-          schematic: oU,
-          onSchematicUpdate: yU,
-          onClose: UU,
-          inSourceWorld: DU,
-          presetGameCategory: VU
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: qU,
-        unlockPointerKey: "schematicPagePopup"
-      })
-    }
-  },
-  6414: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => PU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1440),
-      VU = yU(1721),
-      kU = yU(1799),
-      MU = yU(1695),
-      ZU = yU(1812),
-      nU = yU(6416),
-      TU = yU(6431),
-      hU = yU(1548);
-
-    function PU(UU) {
-      let {
-        editor: oU,
-        className: yU,
-        publishRefusal: qU = null
-      } = UU;
-      const {
-        t: PU
-      } = (0, DU.J)(), {
-        schematicData: pU,
-        formEnabled: mU,
-        publishFormEnabled: CU,
-        publishSuspendedUntil: wU
-      } = oU, KU = !mU || !CU, FU = (0, TU.e)();
-      return (0, hU.jsxs)("div", {
-        className: RU()("PublishButtonContainer", yU),
-        children: [oU.canEditSourceWorld && (0, hU.jsxs)(kU.e, {
-          onClick: oU.editSourceWorld,
-          disabled: KU,
-          children: [(0, hU.jsx)(VU.c, {
-            name: "edit"
-          }), " ", PU("worldBuilder:editSourceWorld")]
-        }), !pU.gamePublished && (0, hU.jsx)(MU.h, {
-          tooltipInner: (0, hU.jsx)("div", {
-            className: "PublishButtonTooltip",
-            children: null !== qU && void 0 !== qU ? qU : PU("worldBuilder:publishAsGameDescription")
-          }),
-          children: (0, hU.jsxs)(kU.l, {
-            onClick: () => oU.saveSchematic(!0),
-            disabled: KU || null !== qU || null !== wU,
-            children: [(0, hU.jsx)(VU.c, {
-              name: "rocket-launch"
-            }), " ", PU("worldBuilder:publishAsGame"), " ", (0, hU.jsx)(VU.c, {
-              name: "info-circle"
-            })]
-          })
-        }), !0 === pU.gamePublished && (0, hU.jsxs)(hU.Fragment, {
-          children: [(0, hU.jsx)(MU.h, {
-            tooltipInner: (0, hU.jsx)("div", {
-              className: "PublishButtonTooltip",
-              children: PU("worldBuilder:unpublishAsGameDescription")
-            }),
-            children: (0, hU.jsxs)(kU.L, {
-              onClick: oU.unpublishSchematic,
-              disabled: KU,
-              children: [(0, hU.jsx)(VU.c, {
-                name: "rocket-launch"
-              }), " ", PU("worldBuilder:unpublishAsGame"), " ", (0, hU.jsx)(VU.c, {
-                name: "info-circle"
-              })]
-            })
-          }), (0, hU.jsxs)(kU.e, {
-            onClick: oU.playGame,
-            disabled: KU,
-            children: [(0, hU.jsx)(VU.c, {
-              name: "joystick"
-            }), " ", PU("general:playGame")]
-          })]
-        }), !mU && (0, hU.jsx)(ZU.b, {
-          loaderType: "Secondary"
-        }), !pU.gamePublished && null !== wU && (0, hU.jsx)("div", {
-          className: "PublishSuspendedNotice",
-          children: FU(wU)
-        }), oU.askingPublishingPolicy && (0, hU.jsx)(nU.d, {
-          onAnswer: oU.answerPublishingPolicy
-        })]
-      })
-    }
-  },
-  6475: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU,
-      d: () => DU
-    });
-    var qU = yU(1449),
-      RU = yU(1860);
-    async function DU(UU, oU) {
-      try {
-        return await RU.b.getGame(UU, oU, !0)
-      } catch (yU) {
-        if ((0, RU.d)(yU)) throw yU;
-        return console.error("Failed to get game, asking again", yU), await RU.b.getGame(UU, oU, !0)
-      }
-    }
-    async function VU(UU) {
-      const oU = await fetch(`${qU.clientSideServerUrls.s3Url}/${UU}`, {
-        headers: {
-          Accept: "application/json"
-        }
-      });
-      if (404 === oU.status || 403 === oU.status) return null;
-      if (!oU.ok) throw new Error(`Failed to download the texture pack (${oU.status})`);
-      return await oU.json()
-    }
-  },
-  6431: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => kU,
-      d: () => MU,
-      e: () => ZU
-    });
-    var qU = yU(68),
-      RU = yU(1860),
-      DU = yU(1440),
-      VU = yU(1369);
 
     function kU() {
-      let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      var UU, uU;
       const {
-        userContext: oU
-      } = (0, VU.c)(), [yU, DU] = (0, qU.useState)((() => ({
-        loading: UU && oU.isLoggedIn(),
-        eligibility: null
-      })));
-      if ((0, qU.useEffect)((() => {
-          if (!UU || !oU.isLoggedIn()) return void DU({
-            loading: !1,
-            eligibility: null
-          });
-          let yU = !1;
-          return RU.b.getCreatorEligibility(oU).then((UU => {
-            yU || DU({
-              loading: !1,
-              eligibility: UU
-            })
-          })).catch((UU => {
-            console.warn("Failed to load creator eligibility", UU), yU || DU({
-              loading: !1,
-              eligibility: null
-            })
-          })), () => {
-            yU = !0
-          }
-        }), [oU, UU]), null === yU.eligibility) return yU;
-      const kU = Date.now(),
-        {
-          thumbnailUploadWait: MU,
-          publishSuspendedUntil: ZU
-        } = yU.eligibility;
-      return {
-        loading: yU.loading,
-        eligibility: {
-          thumbnailUploadWait: null !== MU && MU.until > kU ? MU : null,
-          publishSuspendedUntil: null !== ZU && ZU > kU ? ZU : null
-        }
-      }
-    }
+        t: FU
+      } = (0, AU.C)(), aU = (0, vU.useNavigatePreserveSearch)(), {
+        userContext: gU,
+        isUserContextUpdating: PU
+      } = (0, KU.b)(), jU = (0, sU.p)(), [kU, BU] = (0, iU.p)(), MU = (XU = kU.get(zU), yU.some((UU => UU.scope === XU)) ? XU : SU);
+      var XU;
+      const RU = function(UU) {
+          return pU.hb.includes(UU) ? UU : null
+        }(kU.get(JU)),
+        fU = (0, iU.f)(kU.get(iU.b)),
+        [lU, OU] = (0, tU.useState)(null),
+        [TU, HU] = (0, tU.useState)(!1);
 
-    function MU() {
-      const {
-        t: UU,
-        selectedLanguage: oU
-      } = (0, DU.J)();
-      return (yU, qU) => UU(yU, {
-        date: (0, DU.d)(oU.code, yU, qU, {
-          dateStyle: "medium",
-          timeStyle: "short"
-        })
+      function mU(UU) {
+        BU((uU => {
+          (0, iU.i)(uU, zU, UU.scope === SU ? null : UU.scope), (0, iU.i)(uU, JU, UU.category), (0, iU.m)(uU, UU.page)
+        }))
+      }
+      const wU = !PU && gU.playerHasRank("developer"),
+        YU = wU && "allGames" === MU,
+        VU = wU && "dormantGames" === MU;
+      (0, tU.useEffect)((() => {
+        if (PU) return;
+        let UU = !1;
+        return OU(null), HU(!1), oU.e.getPublishedGamePreviews(gU, {
+          searchQuery: null,
+          pageNumber: fU,
+          pageSize: cU,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== RU ? [RU] : [],
+          upAndComing: !1,
+          dormantGames: VU,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: YU ? dU.c : void 0,
+          includeOwners: !0
+        }).then((uU => {
+          UU || OU(uU)
+        })).catch((uU => {
+          console.error("Failed to load the studio leaderboard", uU), UU || HU(!0)
+        })), () => {
+          UU = !0
+        }
+      }), [PU, YU, VU, RU, fU, gU]);
+      const DU = null !== (UU = null === lU || void 0 === lU ? void 0 : lU.results) && void 0 !== UU ? UU : null,
+        Uu = function(UU, uU, FU) {
+          const [aU, gU] = (0, tU.useState)({}), pU = FU ? (null !== UU && void 0 !== UU ? UU : []).flatMap((UU => "firstPartyGame" === UU.type ? [(0, nU.f)(UU.gameNameWithVariation, !0)] : [])).join(",") : "", NU = (0, tU.useMemo)((() => "" === pU ? [] : pU.split(",")), [pU]);
+          return (0, tU.useEffect)((() => {
+            if (0 === NU.length) return void gU({});
+            let UU = !1;
+            return oU.e.getGamesByAnalyticsIds(uU, NU).then((uU => {
+              UU || gU(uU)
+            })).catch((UU => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", UU)
+            })), () => {
+              UU = !0
+            }
+          }), [NU, uU]), aU
+        }(DU, gU, wU),
+        uu = null !== DU ? function(UU, uU, FU, tU, aU) {
+          return UU.map(((UU, gU) => {
+            var pU;
+            const NU = tU + gU + 1;
+            if ("customGame" === UU.type) {
+              const uU = UU.preview;
+              return {
+                key: uU.schematicId,
+                position: NU,
+                thumbnail: (0, EU.jsx)(xU.b, {
+                  game: uU
+                }),
+                name: uU.name,
+                owner: UU.owner,
+                category: uU.gameCategory,
+                ccu: uU.ccu,
+                favourites: uU.favourites,
+                discoverability: (0, WU.p)(uU) ? uU : null,
+                url: (0, hU.s)((0, nU.b)(uU.schematicId))
+              }
+            }
+            const dU = UU.gameNameWithVariation,
+              AU = (0, nU.f)(dU, !0);
+            return {
+              key: dU,
+              position: NU,
+              thumbnail: (0, EU.jsx)(GU.c, {
+                game: dU
+              }),
+              name: (0, hU.r)(dU, aU),
+              owner: null,
+              category: (0, hU.i)(dU),
+              ccu: (0, sU.e)(dU, uU),
+              favourites: null,
+              discoverability: null !== (pU = FU[AU]) && void 0 !== pU ? pU : null,
+              url: (0, hU.s)(AU)
+            }
+          }))
+        }(DU, jU, Uu, (fU - 1) * cU, FU) : [],
+        Fu = !TU && null === lU,
+        tu = !Fu && !TU && 0 === uu.length,
+        au = null !== (uU = null === lU || void 0 === lU ? void 0 : lU.totalPages) && void 0 !== uU ? uU : 1;
+      return (0, EU.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, EU.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, EU.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: FU("studio:leaderboard")
+          })
+        }), (0, EU.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!VU && (0, EU.jsx)("div", {
+            children: FU("studio:leaderboardBanner")
+          }), VU && (0, EU.jsx)("div", {
+            children: FU("studio:leaderboardDormantBanner")
+          }), (0, EU.jsx)("div", {
+            children: FU("studio:leaderboardMetricsBanner", {
+              days: ZU
+            })
+          })]
+        }), wU && (0, EU.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: yU.map((UU => (0, EU.jsx)(eU.bb, {
+            active: MU === UU.scope,
+            onClick: () => {
+              mU({
+                scope: UU.scope,
+                category: RU,
+                page: 1
+              })
+            },
+            children: FU(UU.title)
+          }, UU.scope)))
+        }), (0, EU.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, EU.jsx)(eU.bb, {
+            active: null === RU,
+            onClick: () => {
+              mU({
+                scope: MU,
+                category: null,
+                page: 1
+              })
+            },
+            children: FU("studio:leaderboardAllCategories")
+          }), pU.hb.map((UU => (0, EU.jsx)(eU.bb, {
+            active: RU === UU,
+            onClick: () => {
+              mU({
+                scope: MU,
+                category: UU,
+                page: 1
+              })
+            },
+            children: (0, pU.ub)(UU)
+          }, UU)))]
+        }), Fu && (0, EU.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, EU.jsx)(CU.d, {})
+        }), TU && (0, EU.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: FU("studio:failedToLoadLeaderboard")
+        }), tu && (0, EU.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: FU("studio:leaderboardEmpty")
+        }), !Fu && !TU && !tu && (0, EU.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, EU.jsx)(qU.e, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: FU("general:game")
+            }, {
+              key: "owner",
+              header: FU("general:owner")
+            }, ...null === RU ? [{
+              key: "category",
+              header: FU("general:category")
+            }] : [], ...wU ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: FU("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: FU("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: FU("studio:leaderboardSessionsPerPlayer")
+            }, ...VU ? [] : [{
+              key: "ccu",
+              header: FU("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: FU("general:favourites")
+            }],
+            rows: uu,
+            getRowKey: UU => UU.key,
+            renderRow: UU => (0, EU.jsxs)("tr", {
+              onClick: () => {
+                aU(UU.url)
+              },
+              children: [(0, EU.jsx)(QU, {
+                position: UU.position
+              }), (0, EU.jsx)("td", {
+                children: (0, EU.jsx)(GU.d, {
+                  thumbnail: UU.thumbnail,
+                  name: UU.name
+                })
+              }), (0, EU.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === UU.owner && "-", null !== UU.owner && (0, EU.jsx)(LU.d, {
+                  playerSocialPreview: UU.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === RU && (0, EU.jsx)("td", {
+                children: (0, pU.ub)(UU.category)
+              }), wU && (0, EU.jsx)(IU, {
+                discoverability: UU.discoverability
+              }), (0, EU.jsx)(rU, {
+                discoverability: UU.discoverability
+              }), !VU && (0, EU.jsx)("td", {
+                children: null !== UU.ccu ? (0, NU.P)(UU.ccu) : "-"
+              }), (0, EU.jsx)("td", {
+                children: null !== UU.favourites ? (0, NU.P)(UU.favourites) : "-"
+              })]
+            })
+          })
+        }), !TU && (0, EU.jsx)(bU.e, {
+          className: "AnimFadeIn",
+          page: fU,
+          totalPages: au,
+          onSetPage: UU => {
+            mU({
+              scope: MU,
+              category: RU,
+              page: UU
+            })
+          }
+        })]
+      })
+    }
+  },
+  6531: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => pU,
+      d: () => gU
+    });
+    var tU = FU(1887),
+      aU = FU(1548);
+
+    function gU(UU) {
+      let {
+        thumbnail: uU,
+        name: FU
+      } = UU;
+      return (0, aU.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, aU.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: uU
+        }), (0, aU.jsx)("span", {
+          className: "StudioTableGameName",
+          children: FU
+        })]
       })
     }
 
-    function ZU() {
-      const {
-        t: UU,
-        selectedLanguage: oU
-      } = (0, DU.J)();
-      return yU => {
-        const qU = "worldBuilder:publishSuspended";
-        return UU(qU, {
-          date: (0, DU.d)(oU.code, qU, yU, {
-            dateStyle: "medium",
-            timeStyle: "short",
-            timeZone: "UTC"
-          })
-        })
-      }
-    }
-  },
-  6545: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => FU
-    });
-    var qU = yU(68),
-      RU = yU(1683),
-      DU = yU(1320),
-      VU = yU(183),
-      kU = yU(3372),
-      MU = yU(1891),
-      ZU = yU(21),
-      nU = yU(2335),
-      TU = yU(1860),
-      hU = yU(5962),
-      PU = yU(1687),
-      pU = yU(2251),
-      mU = yU(1369),
-      CU = yU(1870),
-      wU = yU(6431);
-
-    function KU(UU, oU) {
-      return {
-        schematicId: UU.schematicId,
-        name: UU.name,
-        description: UU.description,
-        gamePublished: oU,
-        gameCategory: UU.gameCategory,
-        defaultGamemode: UU.defaultGamemode,
-        voidDeathHeight: UU.voidDeathHeight,
-        disableKeepInventory: UU.disableKeepInventory,
-        disableTpRequests: UU.disableTpRequests,
-        disableLobbySpawn: UU.disableLobbySpawn,
-        disableMobs: UU.disableMobs,
-        disableSpawnProtection: UU.disableSpawnProtection,
-        disableFallDamage: UU.disableFallDamage,
-        worldBorder: UU.worldBorder,
-        hideLobbyCode: UU.hideLobbyCode,
-        enableSmpMarketplace: UU.enableSmpMarketplace,
-        enableSurvivalGuns: UU.enableSurvivalGuns,
-        enableSpawnReset: UU.enableSpawnReset,
-        enableDayNight: UU.enableDayNight,
-        persistWorld: UU.persistWorld,
-        persistInventory: UU.persistInventory
-      }
-    }
-
-    function FU(UU) {
-      var oU, yU;
+    function pU(UU) {
       let {
-        onNavigateAway: FU,
-        inSourceWorld: eU = !1,
-        canManage: lU = !0,
-        presetGameCategory: sU = null
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const {
-        userContext: rU
-      } = (0, mU.c)(), aU = (0, CU.useNavigatePreserveSearch)(), [OU, JU] = (0, qU.useState)({
-        ...UU,
-        gameCategory: null !== sU && void 0 !== sU ? sU : UU.gameCategory
-      }), [GU, YU] = (0, qU.useState)("Enter"), [QU, AU] = (0, qU.useState)(void 0), [HU, bU] = (0, qU.useState)(!1), xU = (0, qU.useRef)(KU(UU, UU.gamePublished)), NU = (0, qU.useRef)(void 0), zU = "Enter" === GU, vU = null !== (oU = null === (yU = (0, wU.c)(lU).eligibility) || void 0 === yU ? void 0 : yU.publishSuspendedUntil) && void 0 !== oU ? oU : null, tU = rU.playerHasRank("developer") || rU.playerHasRank("admin") || "Enter" === GU && !1 !== OU.schematicContainsSpawnBlock, gU = void 0 !== QU && QU !== NU.current || JSON.stringify(KU(OU, OU.gamePublished)) !== JSON.stringify(xU.current);
-
-      function LU(UU, oU) {
-        JU((yU => ({
-          ...yU,
-          [UU]: oU
-        })))
-      }
-      const IU = (0, qU.useCallback)((UU => {
-        NU.current = UU, AU(UU)
-      }), []);
-
-      function BU() {
-        return (0, MU.w)((0, DU.u)(OU.schematicId), OU)
-      }
-
-      function jU(UU, oU) {
-        YU("Loading");
-        const yU = KU(OU, UU),
-          qU = QU !== NU.current ? QU : void 0;
-        TU.b.updateSchematic(rU, yU, qU, oU).then((oU => {
-          let {
-            customTexturePackKey: qU
-          } = oU;
-          YU("Success"), LU("customTexturePackKey", qU), xU.current = yU, NU.current = void 0, AU(void 0), !UU || OU.gamePublished || FU || pU.g.showGamePublished(OU.name, BU()), setTimeout((() => {
-            LU("gamePublished", UU), YU("Enter")
-          }), 1e3)
-        })).catch((UU => {
-          if (UU instanceof VU.b && UU.errorMessageForUser === kU.B && void 0 === oU) return YU("Enter"), void bU(!0);
-          var yU;
-          (console.error("Failed to save schematic:", UU), YU("Error"), UU instanceof VU.b && UU.errorMessageForUser) && PU.NotificationProvider.showAlertPopup({
-            title: "worldBuilder:changesNotSaved",
-            subtitle: UU.errorMessageForUser,
-            textOpts: {
-              subtitle: null !== (yU = UU.errorMessageTranslationParams) && void 0 !== yU ? yU : void 0
-            },
-            confirmText: "general:ok"
-          });
-          setTimeout((() => {
-            YU("Enter")
-          }), 1e3)
-        }))
-      }
-      return {
-        schematicData: OU,
-        updateSchematicData: LU,
-        setTexturePack: AU,
-        initializeTexturePack: IU,
-        updateState: GU,
-        formEnabled: zU,
-        publishFormEnabled: tU,
-        hasUnsavedChanges: gU,
-        publishSuspendedUntil: vU,
-        canEditSourceWorld: !eU,
-        saveSchematic: jU,
-        unpublishSchematic: function() {
-          PU.NotificationProvider.showPromptPopup({
-            icon: "rocket-launch",
-            title: "worldBuilder:unpublishAsGameConfirmTitle",
-            subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
-            confirmText: "worldBuilder:unpublishAsGame",
-            cancelText: "general:cancel",
-            destructive: !0,
-            unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((UU => {
-            !0 === UU && jU(!1)
-          }))
-        },
-        askingPublishingPolicy: HU,
-        answerPublishingPolicy: function(UU) {
-          bU(!1), UU && jU(!0, kU.E)
-        },
-        editSourceWorld: function() {
-          YU("Loading"), hU.d.getSourceWorld(OU.schematicId).then((UU => {
-            nU.gameBridge.send("leaveGame", {
-              reloadPath: "/"
-            }), (0, ZU.m)("other"), aU((0, RU.d)("classic", UU)), null === FU || void 0 === FU || FU()
-          })).catch((UU => {
-            console.error("Failed to get source world:", UU), YU("Error"), setTimeout((() => {
-              YU("Enter")
-            }), 1e3)
-          }))
-        },
-        playGame: function() {
-          nU.gameBridge.send("leaveGame", {
-            reloadPath: "/"
-          }), aU(BU()), null === FU || void 0 === FU || FU()
-        }
-      }
+        game: uU
+      } = UU;
+      return (0, aU.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, tU.p)(uU),
+        alt: ""
+      })
     }
   },
-  6409: () => {}
+  8084: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => tU
+    });
+    const tU = {
+      1: FU(8091),
+      2: FU(8098),
+      3: FU(8106)
+    }
+  },
+  6522: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU
+    });
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(1548);
+
+    function nU(UU) {
+      let {
+        columns: uU,
+        rows: FU,
+        getRowKey: aU,
+        renderRow: nU,
+        className: NU
+      } = UU;
+      return (0, pU.jsxs)("table", {
+        className: gU()("Table", NU),
+        children: [(0, pU.jsx)("thead", {
+          children: (0, pU.jsx)("tr", {
+            children: uU.map((UU => (0, pU.jsx)("th", {
+              children: UU.header
+            }, UU.key)))
+          })
+        }), (0, pU.jsx)("tbody", {
+          children: FU.map(((UU, uU) => (0, pU.jsx)(tU.Fragment, {
+            children: nU(UU, uU)
+          }, aU(UU))))
+        })]
+      })
+    }
+  },
+  6510: () => {},
+  8091: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  8098: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  8106: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  }
 };
 Object.freeze(modules);
 for (const UU in modules) Object.freeze(modules[UU]);

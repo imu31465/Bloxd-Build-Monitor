@@ -1,78 +1,78 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  6210: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      startMemoryDebug: () => PU
+  6337: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      startMemoryDebug: () => KU
     });
-    var qU = yU(2814),
-      RU = yU(4308);
-    const DU = 6e4,
-      VU = 5,
-      kU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const MU = 900,
-      ZU = 30;
-    var nU = yU(779);
-    const TU = [];
-    let hU = 0;
+    var tU = FU(2863),
+      aU = FU(4437);
+    const gU = 6e4,
+      pU = 5,
+      nU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const NU = 900,
+      dU = 30;
+    var AU = FU(757);
+    const oU = [];
+    let WU = 0;
 
-    function PU() {
-      (0, RU.q)() && (0, RU.x)(mU), pU(), setInterval(pU, DU)
+    function KU() {
+      (0, aU.s)() && (0, aU.C)(LU), xU(), setInterval(xU, gU)
     }
 
-    function pU() {
+    function xU() {
       var UU;
       const {
-        client: oU,
-        playedS: yU,
-        snapshot: DU
-      } = (0, nU.n)(), PU = null !== (UU = DU.wasmMainMiB) && void 0 !== UU ? UU : function() {
+        client: uU,
+        playedS: FU,
+        snapshot: gU
+      } = (0, AU.r)(), KU = null !== (UU = gU.wasmMainMiB) && void 0 !== UU ? UU : function() {
         try {
-          return (0, nU.R)((0, qU.r)().buffer.byteLength)
+          return (0, AU.W)((0, tU.v)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), pU = {
-        client: oU,
-        playedS: yU,
+      }(), xU = {
+        client: uU,
+        playedS: FU,
         hidden: document.hidden,
         snapshot: {
-          ...DU,
-          wasmMainMiB: PU
+          ...gU,
+          wasmMainMiB: KU
         }
-      }, CU = function(UU) {
+      }, eU = function(UU) {
         let {
-          client: oU,
-          playedS: yU,
-          hidden: qU,
-          snapshot: RU
+          client: uU,
+          playedS: FU,
+          hidden: tU,
+          snapshot: aU
         } = UU;
-        const DU = [`client=${null!==oU&&void 0!==oU?oU:"none"}`];
-        null !== yU && DU.push(`playedS=${yU}`);
-        const VU = RU.pageAgeS;
-        "number" === typeof VU && DU.push(`pageAgeS=${VU}`), DU.push("hidden=" + (qU ? 1 : 0));
-        for (const MU of kU) {
-          const UU = RU[MU];
-          "number" === typeof UU && Number.isFinite(UU) && DU.push(`${MU}=${UU}`)
+        const gU = [`client=${null!==uU&&void 0!==uU?uU:"none"}`];
+        null !== FU && gU.push(`playedS=${FU}`);
+        const pU = aU.pageAgeS;
+        "number" === typeof pU && gU.push(`pageAgeS=${pU}`), gU.push("hidden=" + (tU ? 1 : 0));
+        for (const NU of nU) {
+          const UU = aU[NU];
+          "number" === typeof UU && Number.isFinite(UU) && gU.push(`${NU}=${UU}`)
         }
-        return DU.join(" ")
-      }(pU);
-      if (!(0, RU.q)()) return void(0, RU.j)("memory", CU);
-      TU.push(CU);
-      const wU = hU < ZU && function(UU) {
+        return gU.join(" ")
+      }(xU);
+      if (!(0, aU.s)()) return void(0, aU.l)("memory", eU);
+      oU.push(eU);
+      const bU = WU < dU && function(UU) {
         let {
-          client: oU,
-          playedS: yU,
-          hidden: qU,
-          snapshot: RU
+          client: uU,
+          playedS: FU,
+          hidden: tU,
+          snapshot: aU
         } = UU;
-        return "home" === oU && !0 === RU.afterJoin && !qU && null !== yU && yU < MU
-      }(pU);
-      wU && hU++, (wU || TU.length >= VU) && mU()
+        return "home" === uU && !0 === aU.afterJoin && !tU && null !== FU && FU < NU
+      }(xU);
+      bU && WU++, (bU || oU.length >= pU) && LU()
     }
 
-    function mU() {
-      for (const UU of TU.splice(0))(0, RU.j)("memory", UU)
+    function LU() {
+      for (const UU of oU.splice(0))(0, aU.l)("memory", UU)
     }
   }
 };

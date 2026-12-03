@@ -1,71 +1,71 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  8226: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      AdinPlaySdkAdaptor: () => nU
+  8399: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      AdinPlaySdkAdaptor: () => AU
     });
-    var qU = yU(1659),
-      RU = yU(1421),
-      DU = yU(259),
-      VU = yU(4608),
-      kU = yU(4613);
+    var tU = FU(1643),
+      aU = FU(1398),
+      gU = FU(259),
+      pU = FU(4753),
+      nU = FU(4761);
 
-    function MU(UU) {
-      let oU = 0;
-      UU("addEventListener", 2, ((UU, yU) => {
-        if (!yU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === UU.gdprApplies && (0, VU.noteNoGdprChoiceComing)();
-        const qU = function(UU) {
-          const oU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
-          return UU.gdprApplies && oU ? kU.d.every((oU => !0 === UU.purpose.consents[oU])) : null
+    function NU(UU) {
+      let uU = 0;
+      UU("addEventListener", 2, ((UU, FU) => {
+        if (!FU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === UU.gdprApplies && (0, pU.noteNoGdprChoiceComing)();
+        const tU = function(UU) {
+          const uU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
+          return UU.gdprApplies && uU ? nU.d.every((uU => !0 === UU.purpose.consents[uU])) : null
         }(UU);
-        if (null === qU) return;
-        const RU = ++oU;
-        if (!qU) return void(0, VU.updateAnalyticsConsent)(!1);
-        const DU = window.__tcfapi;
-        DU ? DU("getNonIABVendorConsents", 2, ((UU, yU) => {
-          var qU;
-          RU === oU && (0, VU.updateAnalyticsConsent)(yU && !0 === (null === (qU = UU.nonIabVendorConsents) || void 0 === qU ? void 0 : qU[5]))
+        if (null === tU) return;
+        const aU = ++uU;
+        if (!tU) return void(0, pU.updateAnalyticsConsent)(!1);
+        const gU = window.__tcfapi;
+        gU ? gU("getNonIABVendorConsents", 2, ((UU, FU) => {
+          var tU;
+          aU === uU && (0, pU.updateAnalyticsConsent)(FU && !0 === (null === (tU = UU.nonIabVendorConsents) || void 0 === tU ? void 0 : tU[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    const ZU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
-    class nU extends qU.d {
+    const dU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class AU extends tU.c {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = ZU
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = dU
       }
       static async setup() {
-        return (0, DU.canonicaliseZonesWhenIdle)(ZU), (0, VU.setUpGtag)({
+        return (0, gU.canonicaliseZonesWhenIdle)(dU), (0, pU.setUpGtag)({
             tcfCmp: !0
-          }), await (0, RU.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), await (0, aU.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void MU(window.__tcfapi);
+            if (window.__tcfapi) return void NU(window.__tcfapi);
             let UU = 0;
-            const oU = window.setInterval((() => {
+            const uU = window.setInterval((() => {
               UU++;
-              const yU = window.__tcfapi;
-              yU ? (window.clearInterval(oU), MU(yU)) : UU >= 150 && window.clearInterval(oU)
+              const FU = window.__tcfapi;
+              FU ? (window.clearInterval(uU), NU(FU)) : UU >= 150 && window.clearInterval(uU)
             }), 200)
-          }(), new nU
+          }(), new AU
       }
-      playRewarded(UU, oU) {
+      playRewarded(UU, uU) {
         if ("undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const yU = "video_reward";
+          const FU = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: yU
+              alias: FU
             })
           })), window.adStartSoPause(UU, {
-            onFailCb: oU
+            onFailCb: uU
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), oU()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), uU()
       }
-      playVideoAd(UU, oU) {
-        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (oU ? ` (alias: ${oU})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(UU, uU) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (uU ? ` (alias: ${uU})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: oU
+            alias: uU
           })
         })), window.adStartSoPause(UU)) : (UU(), console.error("AIP ad lib not loaded, no ad playing"))
       }
@@ -75,30 +75,30 @@ export const modules = {
       renderBanner(UU) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: oU,
-          alias: yU
+          divId: uU,
+          alias: FU
         } = UU;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: oU,
-            alias: yU
+            adUnitName: uU,
+            alias: FU
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), yU ? `(alias: ${yU})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), FU ? `(alias: ${FU})` : "")
       }
       clearBanner(UU) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.destroy(UU.divId)
         })), console.log(`AD: Clearing aip banner ad ${UU.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(UU, oU) {
+      setBannerAutoRefreshEnabled(UU, uU) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(UU.divId, oU)
+          window.aipDisplayTag.setAutoRefresh(UU.divId, uU)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(UU, oU) {
-            oU.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(UU, uU) {
+            uU.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }

@@ -1,212 +1,212 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  39320: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      drawBlockIcon: () => FU,
-      drawBlockIconUrl: () => eU,
-      getDrawnBlockIcon: () => KU,
-      resetBlockIconDrawingForTests: () => mU
+  39723: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      drawBlockIcon: () => CU,
+      drawBlockIconUrl: () => vU,
+      getDrawnBlockIcon: () => qU,
+      resetBlockIconDrawingForTests: () => LU
     });
-    var qU = yU(39324);
-    const RU = {
+    var tU = FU(39732);
+    const aU = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      DU = {
+      gU = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      VU = {
+      pU = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const kU = 1e-6;
+    const nU = 1e-6;
 
-    function MU(UU, oU, yU, qU) {
+    function NU(UU, uU, FU, tU) {
       let {
-        origin: RU,
-        across: DU,
-        down: VU,
-        texture: MU,
-        rect: [ZU, nU, TU, hU],
-        shade: PU
-      } = qU;
-      const pU = DU.x * VU.y - DU.y * VU.x;
-      if (Math.abs(pU) < 1e-9) return;
-      const mU = [RU.x, RU.x + DU.x, RU.x + VU.x, RU.x + DU.x + VU.x],
-        CU = [RU.y, RU.y + DU.y, RU.y + VU.y, RU.y + DU.y + VU.y],
-        wU = Math.max(0, Math.floor(Math.min(...mU))),
-        KU = Math.min(yU - 1, Math.ceil(Math.max(...mU))),
-        FU = Math.max(0, Math.floor(Math.min(...CU))),
-        eU = Math.min(yU - 1, Math.ceil(Math.max(...CU)));
-      for (let lU = FU; lU <= eU; lU++)
-        for (let qU = wU; qU <= KU; qU++) {
-          const mU = qU + .5 - RU.x,
-            CU = lU + .5 - RU.y,
-            wU = (mU * VU.y - CU * VU.x) / pU,
-            KU = (DU.x * CU - DU.y * mU) / pU;
-          if (wU < -kU || wU > 1 + kU || KU < -kU || KU > 1 + kU) continue;
-          const FU = lU * yU + qU;
-          oU[FU] = 1;
-          const eU = ZU + Math.min(Math.max(wU, 0), 1) * (TU - ZU),
-            sU = nU + Math.min(Math.max(KU, 0), 1) * (hU - nU),
-            rU = Math.min(MU.width - 1, Math.floor(eU * MU.width)),
-            aU = 4 * (Math.min(MU.height - 1, Math.floor(sU * MU.height)) * MU.width + rU),
-            OU = MU.pixels[aU + 3] / 255;
-          if (0 === OU) continue;
-          const JU = 4 * FU,
-            GU = UU[JU + 3] / 255 * (1 - OU),
-            YU = OU + GU;
-          for (let oU = 0; oU < 3; oU++) UU[JU + oU] = (MU.pixels[aU + oU] * PU * OU + UU[JU + oU] * GU) / YU;
-          UU[JU + 3] = 255 * YU
+        origin: aU,
+        across: gU,
+        down: pU,
+        texture: NU,
+        rect: [dU, AU, oU, WU],
+        shade: KU
+      } = tU;
+      const xU = gU.x * pU.y - gU.y * pU.x;
+      if (Math.abs(xU) < 1e-9) return;
+      const LU = [aU.x, aU.x + gU.x, aU.x + pU.x, aU.x + gU.x + pU.x],
+        eU = [aU.y, aU.y + gU.y, aU.y + pU.y, aU.y + gU.y + pU.y],
+        bU = Math.max(0, Math.floor(Math.min(...LU))),
+        qU = Math.min(FU - 1, Math.ceil(Math.max(...LU))),
+        CU = Math.max(0, Math.floor(Math.min(...eU))),
+        vU = Math.min(FU - 1, Math.ceil(Math.max(...eU)));
+      for (let iU = CU; iU <= vU; iU++)
+        for (let tU = bU; tU <= qU; tU++) {
+          const LU = tU + .5 - aU.x,
+            eU = iU + .5 - aU.y,
+            bU = (LU * pU.y - eU * pU.x) / xU,
+            qU = (gU.x * eU - gU.y * LU) / xU;
+          if (bU < -nU || bU > 1 + nU || qU < -nU || qU > 1 + nU) continue;
+          const CU = iU * FU + tU;
+          uU[CU] = 1;
+          const vU = dU + Math.min(Math.max(bU, 0), 1) * (oU - dU),
+            sU = AU + Math.min(Math.max(qU, 0), 1) * (WU - AU),
+            GU = Math.min(NU.width - 1, Math.floor(vU * NU.width)),
+            PU = 4 * (Math.min(NU.height - 1, Math.floor(sU * NU.height)) * NU.width + GU),
+            hU = NU.pixels[PU + 3] / 255;
+          if (0 === hU) continue;
+          const EU = 4 * CU,
+            yU = UU[EU + 3] / 255 * (1 - hU),
+            cU = hU + yU;
+          for (let uU = 0; uU < 3; uU++) UU[EU + uU] = (NU.pixels[PU + uU] * KU * hU + UU[EU + uU] * yU) / cU;
+          UU[EU + 3] = 255 * cU
         }
     }
-    var ZU = yU(39329),
-      nU = yU(36286);
-    const TU = new Map,
-      hU = new Map,
-      PU = new Map,
-      pU = new Map;
+    var dU = FU(39737),
+      AU = FU(36579);
+    const oU = new Map,
+      WU = new Map,
+      KU = new Map,
+      xU = new Map;
 
-    function mU() {
-      TU.clear(), hU.clear(), PU.clear(), pU.clear()
+    function LU() {
+      oU.clear(), WU.clear(), KU.clear(), xU.clear()
     }
 
-    function CU(UU, oU, yU) {
-      return `${oU}|${yU}|${UU}`
+    function eU(UU, uU, FU) {
+      return `${uU}|${FU}|${UU}`
     }
 
-    function wU(UU, oU, yU) {
-      let qU = UU.get(oU);
-      return void 0 === qU && (qU = yU().catch((yU => {
-        throw UU.delete(oU), yU
-      })), UU.set(oU, qU)), qU
+    function bU(UU, uU, FU) {
+      let tU = UU.get(uU);
+      return void 0 === tU && (tU = FU().catch((FU => {
+        throw UU.delete(uU), FU
+      })), UU.set(uU, tU)), tU
     }
 
-    function KU(UU, oU) {
-      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return hU.get(CU(UU, oU, yU))
+    function qU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return WU.get(eU(UU, uU, FU))
     }
 
-    function FU(UU, oU, yU, qU) {
-      const RU = CU(UU, oU, yU);
-      return wU(TU, RU, (async () => {
-        const DU = await lU(qU(UU), oU, yU);
-        return hU.set(RU, DU), DU
+    function CU(UU, uU, FU, tU) {
+      const aU = eU(UU, uU, FU);
+      return bU(oU, aU, (async () => {
+        const gU = await iU(tU(UU), uU, FU);
+        return WU.set(aU, gU), gU
       }))
     }
 
-    function eU(UU, oU, yU, qU) {
-      return wU(PU, CU(UU, oU, yU), (async () => {
-        const RU = qU(UU),
-          DU = await (0, ZU.e)(RU, oU, yU);
-        if (null !== DU) return DU;
-        const VU = await lU(RU, oU, yU);
-        return (0, nU.m)("encodeMs", (() => VU.toDataURL()))
+    function vU(UU, uU, FU, tU) {
+      return bU(KU, eU(UU, uU, FU), (async () => {
+        const aU = tU(UU),
+          gU = await (0, dU.e)(aU, uU, FU);
+        if (null !== gU) return gU;
+        const pU = await iU(aU, uU, FU);
+        return (0, AU.q)("encodeMs", (() => pU.toDataURL()))
       }))
     }
-    async function lU(UU, oU, yU) {
+    async function iU(UU, uU, FU) {
       let {
-        top: kU,
-        left: ZU,
-        right: TU,
-        itemType: hU
+        top: nU,
+        left: dU,
+        right: oU,
+        itemType: WU
       } = UU;
-      const [PU, pU, mU] = await Promise.all([sU(kU), sU(ZU), sU(TU)]);
-      return (0, nU.i)(!1), (0, nU.m)("rasterMs", (() => {
-        const UU = function(UU, oU, yU, RU) {
-            const DU = (0, qU.k)(yU, RU),
-              VU = DU * qU.e.across,
-              kU = DU * qU.e.down,
-              ZU = DU * qU.e.up,
-              nU = Math.max(...oU.boxes.map((UU => UU[4]))),
-              TU = yU / 2,
-              hU = kU + (yU - kU - kU - nU * ZU) / 2,
-              PU = (UU, oU, yU) => ({
-                x: TU + (UU - yU) * VU,
-                y: hU - kU + (UU + yU) * kU + (nU - oU) * ZU
+      const [KU, xU, LU] = await Promise.all([sU(nU), sU(dU), sU(oU)]);
+      return (0, AU.m)(!1), (0, AU.q)("rasterMs", (() => {
+        const UU = function(UU, uU, FU, aU) {
+            const gU = (0, tU.h)(FU, aU),
+              pU = gU * tU.c.across,
+              nU = gU * tU.c.down,
+              dU = gU * tU.c.up,
+              AU = Math.max(...uU.boxes.map((UU => UU[4]))),
+              oU = FU / 2,
+              WU = nU + (FU - nU - nU - AU * dU) / 2,
+              KU = (UU, uU, FU) => ({
+                x: oU + (UU - FU) * pU,
+                y: WU - nU + (UU + FU) * nU + (AU - uU) * dU
               }),
-              pU = (UU, yU, qU, RU, DU, VU) => ({
+              xU = (UU, FU, tU, aU, gU, pU) => ({
                 origin: UU,
                 across: {
-                  x: yU.x - UU.x,
-                  y: yU.y - UU.y
+                  x: FU.x - UU.x,
+                  y: FU.y - UU.y
                 },
                 down: {
-                  x: qU.x - UU.x,
-                  y: qU.y - UU.y
+                  x: tU.x - UU.x,
+                  y: tU.y - UU.y
                 },
-                texture: RU,
-                rect: oU.cropFaces ? DU : [0, 0, 1, 1],
-                shade: VU
+                texture: aU,
+                rect: uU.cropFaces ? gU : [0, 0, 1, 1],
+                shade: pU
               }),
-              mU = new Uint8ClampedArray(yU * yU * 4),
-              CU = new Uint8Array(yU * yU),
-              wU = qU.g;
-            for (const [qU, KU, FU, eU, lU, sU] of oU.boxes) {
-              const oU = pU(PU(eU, lU, sU), PU(eU, lU, FU), PU(eU, KU, sU), UU.right, [1 - sU, 1 - lU, 1 - FU, 1 - KU], wU.right),
-                RU = pU(PU(qU, lU, sU), PU(eU, lU, sU), PU(qU, KU, sU), UU.left, [qU, 1 - lU, eU, 1 - KU], wU.left),
-                DU = pU(PU(qU, lU, FU), PU(eU, lU, FU), PU(qU, lU, sU), UU.top, [qU, FU, eU, sU], wU.top);
-              for (const UU of [oU, RU, DU]) MU(mU, CU, yU, UU)
+              LU = new Uint8ClampedArray(FU * FU * 4),
+              eU = new Uint8Array(FU * FU),
+              bU = tU.d;
+            for (const [tU, qU, CU, vU, iU, sU] of uU.boxes) {
+              const uU = xU(KU(vU, iU, sU), KU(vU, iU, CU), KU(vU, qU, sU), UU.right, [1 - sU, 1 - iU, 1 - CU, 1 - qU], bU.right),
+                aU = xU(KU(tU, iU, sU), KU(vU, iU, sU), KU(tU, qU, sU), UU.left, [tU, 1 - iU, vU, 1 - qU], bU.left),
+                gU = xU(KU(tU, iU, CU), KU(vU, iU, CU), KU(tU, iU, sU), UU.top, [tU, CU, vU, sU], bU.top);
+              for (const UU of [uU, aU, gU]) NU(LU, eU, FU, UU)
             }
-            return (0, qU.l)(mU, yU, RU, (UU => 1 === CU[UU])), mU
+            return (0, tU.i)(LU, FU, aU, (UU => 1 === eU[UU])), LU
           }({
-            top: PU,
-            left: pU,
-            right: mU
+            top: KU,
+            left: xU,
+            right: LU
           }, function(UU) {
-            return "SlabBlock" === UU ? DU : "StairsBlock" === UU ? VU : RU
-          }(hU), oU, yU),
-          kU = document.createElement("canvas");
-        kU.width = oU, kU.height = oU;
-        const ZU = kU.getContext("2d", {
+            return "SlabBlock" === UU ? gU : "StairsBlock" === UU ? pU : aU
+          }(WU), uU, FU),
+          nU = document.createElement("canvas");
+        nU.width = uU, nU.height = uU;
+        const dU = nU.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!ZU) throw new Error("Failed to get 2D context");
-        return ZU.putImageData(new ImageData(UU, oU, oU), 0, 0), kU
+        if (!dU) throw new Error("Failed to get 2D context");
+        return dU.putImageData(new ImageData(UU, uU, uU), 0, 0), nU
       }))
     }
 
     function sU(UU) {
-      return wU(pU, UU, (async () => {
-        const oU = await (0, ZU.o)(UU);
-        return (0, nU.m)("textureMs", (() => {
+      return bU(xU, UU, (async () => {
+        const uU = await (0, dU.o)(UU);
+        return (0, AU.q)("textureMs", (() => {
           const UU = document.createElement("canvas");
-          UU.width = oU.width, UU.height = oU.height;
-          const yU = UU.getContext("2d", {
+          UU.width = uU.width, UU.height = uU.height;
+          const FU = UU.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!yU) throw new Error("Failed to get 2D context");
-          return yU.drawImage(oU, 0, 0), {
-            width: oU.width,
-            height: oU.height,
-            pixels: yU.getImageData(0, 0, oU.width, oU.height).data
+          if (!FU) throw new Error("Failed to get 2D context");
+          return FU.drawImage(uU, 0, 0), {
+            width: uU.width,
+            height: uU.height,
+            pixels: FU.getImageData(0, 0, uU.width, uU.height).data
           }
         }))
       }))
     }
   },
-  36286: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => pU,
-      d: () => PU,
-      e: () => nU,
-      h: () => TU,
-      i: () => MU,
-      k: () => ZU,
-      m: () => kU
+  36579: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => xU,
+      i: () => KU,
+      k: () => AU,
+      l: () => oU,
+      m: () => NU,
+      n: () => dU,
+      q: () => nU
     });
-    var qU = yU(4308),
-      RU = yU(28);
-    const DU = {
+    var tU = FU(4437),
+      aU = FU(25);
+    const gU = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -219,367 +219,367 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function VU() {
-      return (0, qU.n)("frame")
-    }
-
-    function kU(UU, oU) {
-      if (!VU()) return oU();
-      const yU = performance.now();
-      try {
-        return oU()
-      } finally {
-        const oU = performance.now() - yU;
-        DU[UU] += oU, DU.maxMs = Math.max(DU.maxMs, oU)
-      }
-    }
-
-    function MU(UU) {
-      VU() && (UU ? DU.modelPageDraws++ : DU.pageDraws++)
-    }
-
-    function ZU() {
-      VU() && DU.workerDraws++
-    }
-
-    function nU() {
-      VU() && DU.workerAskedMs < 0 && (DU.workerAskedMs = performance.now())
-    }
-
-    function TU() {
-      VU() && DU.workerStartedMs < 0 && (DU.workerStartedMs = performance.now())
-    }
-    let hU = null;
-
-    function PU() {
-      return hU
-    }
-
     function pU() {
-      return {
-        ...DU
+      return (0, tU.q)("frame")
+    }
+
+    function nU(UU, uU) {
+      if (!pU()) return uU();
+      const FU = performance.now();
+      try {
+        return uU()
+      } finally {
+        const uU = performance.now() - FU;
+        gU[UU] += uU, gU.maxMs = Math.max(gU.maxMs, uU)
       }
     }
-    RU.m.subscribe("gameJoined", (() => {
-      VU() && (DU.maxMs = 0, hU = {
-        atJoin: pU(),
+
+    function NU(UU) {
+      pU() && (UU ? gU.modelPageDraws++ : gU.pageDraws++)
+    }
+
+    function dU() {
+      pU() && gU.workerDraws++
+    }
+
+    function AU() {
+      pU() && gU.workerAskedMs < 0 && (gU.workerAskedMs = performance.now())
+    }
+
+    function oU() {
+      pU() && gU.workerStartedMs < 0 && (gU.workerStartedMs = performance.now())
+    }
+    let WU = null;
+
+    function KU() {
+      return WU
+    }
+
+    function xU() {
+      return {
+        ...gU
+      }
+    }
+    aU.h.subscribe("gameJoined", (() => {
+      pU() && (gU.maxMs = 0, WU = {
+        atJoin: xU(),
         joinedMs: performance.now()
       })
     }))
   },
-  39329: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => YU,
-      i: () => QU,
+  39737: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => cU,
+      h: () => zU,
       l: () => sU,
-      o: () => eU,
-      s: () => rU
+      o: () => vU,
+      s: () => GU
     });
-    var qU = yU(305),
-      RU = yU(99);
-    const DU = new(yU(38802).d)(new URL(yU.p + yU.u(3), yU.b), {
+    var tU = FU(301),
+      aU = FU(101);
+    const gU = new(FU(39243).d)(new URL(FU.p + FU.u(3), FU.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var VU = yU(921),
-      kU = yU(2711),
-      MU = yU(36286);
-    const ZU = 1e4,
-      nU = 3e4;
-    let TU = null,
-      hU = null,
-      PU = null,
-      pU = !1,
-      mU = 0;
-    const CU = new Map;
-    let wU = null;
-    const KU = new Map,
-      FU = new Map;
+    var pU = FU(888),
+      nU = FU(2760),
+      NU = FU(36579);
+    const dU = 1e4,
+      AU = 3e4;
+    let oU = null,
+      WU = null,
+      KU = null,
+      xU = !1,
+      LU = 0;
+    const eU = new Map;
+    let bU = null;
+    const qU = new Map,
+      CU = new Map;
 
-    function eU(UU) {
-      const oU = new Promise(((oU, yU) => {
-        const qU = new Image;
-        qU.crossOrigin = "anonymous", qU.fetchPriority = "high", qU.onload = () => {
-          oU(qU)
-        }, qU.onerror = () => {
-          yU(new Error(`A block icon's texture did not load: ${UU.slice(0,100)}`))
-        }, qU.src = UU
+    function vU(UU) {
+      const uU = new Promise(((uU, FU) => {
+        const tU = new Image;
+        tU.crossOrigin = "anonymous", tU.fetchPriority = "high", tU.onload = () => {
+          uU(tU)
+        }, tU.onerror = () => {
+          FU(new Error(`A block icon's texture did not load: ${UU.slice(0,100)}`))
+        }, tU.src = UU
       }));
-      return (0, kU.h)(oU)
+      return (0, nU.h)(uU)
     }
 
-    function lU(UU) {
-      var oU, yU;
-      pU || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${UU}`), pU = !0, null === (oU = TU) || void 0 === oU || oU.terminate(), TU = null, hU = null, KU.clear(), FU.clear();
-      for (const qU of CU.values()) qU(null);
-      CU.clear(), null === (yU = wU) || void 0 === yU || yU()
+    function iU(UU) {
+      var uU, FU;
+      xU || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${UU}`), xU = !0, null === (uU = oU) || void 0 === uU || uU.terminate(), oU = null, WU = null, qU.clear(), CU.clear();
+      for (const tU of eU.values()) tU(null);
+      eU.clear(), null === (FU = bU) || void 0 === FU || FU()
     }
 
     function sU() {
-      return null !== hU
+      return null !== WU
     }
 
-    function rU() {
-      return (0, MU.e)(), PU ??= async function() {
+    function GU() {
+      return (0, NU.k)(), KU ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === qU.b.ios_icon_worker_v1 && (0, RU.isWebKit)()) return;
+        if ("page" === tU.d.ios_icon_worker_v1 && (0, aU.isWebKit)()) return;
         try {
-          TU = await async function() {
-            return await DU.ready(), DU.start()
+          oU = await async function() {
+            return await gU.ready(), gU.start()
           }()
-        } catch (kU) {
-          return void lU(`did not start (${String(kU)})`)
+        } catch (nU) {
+          return void iU(`did not start (${String(nU)})`)
         }
         let UU = () => {};
-        const oU = new Promise((oU => {
-          UU = oU
+        const uU = new Promise((uU => {
+          UU = uU
         }));
-        TU.onmessage = oU => {
+        oU.onmessage = uU => {
           let {
-            data: yU
-          } = oU;
-          if ("started" === yU.type) hU = TU, (0, MU.h)(), UU();
-          else if ("failed" === yU.type) lU(`failed a draw (${yU.message})`);
+            data: FU
+          } = uU;
+          if ("started" === FU.type) WU = oU, (0, NU.l)(), UU();
+          else if ("failed" === FU.type) iU(`failed a draw (${FU.message})`);
           else {
-            var qU;
-            const UU = CU.get(yU.id);
-            UU && ((0, MU.k)(), UU(yU.url), CU.delete(yU.id)), null === (qU = wU) || void 0 === qU || qU()
+            var tU;
+            const UU = eU.get(FU.id);
+            UU && ((0, NU.n)(), UU(FU.url), eU.delete(FU.id)), null === (tU = bU) || void 0 === tU || tU()
           }
-        }, TU.onerror = oU => {
-          oU.preventDefault(), lU(`stopped (${oU.message||"its script did not load or run"})`), UU()
+        }, oU.onerror = uU => {
+          uU.preventDefault(), iU(`stopped (${uU.message||"its script did not load or run"})`), UU()
         };
-        const yU = `did not start in ${nU/1e3} s`;
-        await (0, VU.i)(oU, nU, yU).catch((() => {
-          lU(yU)
+        const FU = `did not start in ${AU/1e3} s`;
+        await (0, pU.h)(uU, AU, FU).catch((() => {
+          iU(FU)
         }))
-      }(), PU
+      }(), KU
     }
 
-    function aU() {
-      if (null !== wU || 0 === CU.size) return;
+    function PU() {
+      if (null !== bU || 0 === eU.size) return;
       const UU = new Promise((UU => {
-          wU = UU
+          bU = UU
         })),
-        oU = `did not answer in ${ZU/1e3} s`;
-      (0, VU.i)(UU, ZU, oU).then((() => {
-        wU = null, aU()
+        uU = `did not answer in ${dU/1e3} s`;
+      (0, pU.h)(UU, dU, uU).then((() => {
+        bU = null, PU()
       }), (() => {
-        wU = null, lU(oU)
+        bU = null, iU(uU)
       }))
     }
 
-    function OU(UU, oU) {
-      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      UU.postMessage(oU, yU)
+    function hU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      UU.postMessage(uU, FU)
     }
 
-    function JU(UU, oU, yU, qU) {
-      let RU = oU.get(yU);
-      return void 0 === RU && (RU = qU().then((async oU => {
+    function EU(UU, uU, FU, tU) {
+      let aU = uU.get(FU);
+      return void 0 === aU && (aU = tU().then((async uU => {
         let {
-          image: yU,
-          request: qU
-        } = oU;
+          image: FU,
+          request: tU
+        } = uU;
         try {
-          const oU = await createImageBitmap(yU);
-          OU(UU, qU(oU), [oU])
-        } catch (RU) {
-          lU(`could not take an image (${String(RU)})`)
+          const uU = await createImageBitmap(FU);
+          hU(UU, tU(uU), [uU])
+        } catch (aU) {
+          iU(`could not take an image (${String(aU)})`)
         }
-      })), RU.catch((() => {
-        oU.get(yU) === RU && oU.delete(yU)
-      })), oU.set(yU, RU)), RU
+      })), aU.catch((() => {
+        uU.get(FU) === aU && uU.delete(FU)
+      })), uU.set(FU, aU)), aU
     }
-    async function GU(UU, oU) {
-      rU();
-      const yU = hU;
-      if (null === yU) return null;
-      if (await UU(yU), hU !== yU) return null;
-      const qU = ++mU;
+    async function yU(UU, uU) {
+      GU();
+      const FU = WU;
+      if (null === FU) return null;
+      if (await UU(FU), WU !== FU) return null;
+      const tU = ++LU;
       return new Promise((UU => {
-        CU.set(qU, UU), OU(yU, oU(qU)), aU()
+        eU.set(tU, UU), hU(FU, uU(tU)), PU()
       }))
     }
 
-    function YU(UU, oU, yU) {
-      return GU((oU => Promise.all([UU.top, UU.left, UU.right].map((UU => function(UU, oU) {
-        return JU(UU, KU, oU, (async () => ({
-          image: await eU(oU),
+    function cU(UU, uU, FU) {
+      return yU((uU => Promise.all([UU.top, UU.left, UU.right].map((UU => function(UU, uU) {
+        return EU(UU, qU, uU, (async () => ({
+          image: await vU(uU),
           request: UU => ({
             type: "texture",
-            url: oU,
+            url: uU,
             bitmap: UU
           })
         })))
-      }(oU, UU))))), (qU => ({
+      }(uU, UU))))), (tU => ({
         type: "draw",
-        id: qU,
+        id: tU,
         ...UU,
-        size: oU,
-        outlineWidth: yU
+        size: uU,
+        outlineWidth: FU
       })))
     }
 
-    function QU(UU, oU, yU, qU) {
-      return GU((yU => function(UU, oU, yU) {
-        return JU(UU, FU, oU, (async () => {
+    function zU(UU, uU, FU, tU) {
+      return yU((FU => function(UU, uU, FU) {
+        return EU(UU, CU, uU, (async () => {
           const {
             texture: UU,
-            ...qU
-          } = await yU();
+            ...tU
+          } = await FU();
           return {
-            image: await eU(UU),
+            image: await vU(UU),
             request: UU => ({
               type: "model",
-              name: oU,
+              name: uU,
               bitmap: UU,
-              geometry: qU
+              geometry: tU
             })
           }
         }))
-      }(yU, UU, oU)), (oU => ({
+      }(FU, UU, uU)), (uU => ({
         type: "drawModel",
-        id: oU,
+        id: uU,
         name: UU,
-        size: yU,
-        outlineWidth: qU
+        size: FU,
+        outlineWidth: tU
       })))
     }
   },
-  39324: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      g: () => MU,
-      k: () => VU,
-      l: () => hU,
-      p: () => ZU
+  39732: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU,
+      d: () => NU,
+      h: () => pU,
+      i: () => WU,
+      k: () => dU
     });
-    const qU = {
+    const tU = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      RU = .6,
-      DU = {
-        width: 2 * qU.across,
-        height: 2 * qU.down + qU.up
+      aU = .6,
+      gU = {
+        width: 2 * tU.across,
+        height: 2 * tU.down + tU.up
       };
 
-    function VU(UU, oU) {
-      const yU = oU > 0 ? oU + 1 : 0,
-        VU = UU * RU - oU / qU.across;
-      return Math.max(0, Math.min(VU, (UU - 2 * yU) / DU.height))
+    function pU(UU, uU) {
+      const FU = uU > 0 ? uU + 1 : 0,
+        pU = UU * aU - uU / tU.across;
+      return Math.max(0, Math.min(pU, (UU - 2 * FU) / gU.height))
     }
-    const kU = [15, 15, 15],
-      MU = {
+    const nU = [15, 15, 15],
+      NU = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function ZU(UU, oU, yU, qU) {
+    function dU(UU, uU, FU, tU) {
       const {
-        vertices: RU,
-        uvs: kU,
-        indices: MU,
-        shades: ZU
-      } = UU, nU = function(UU, oU) {
-        const yU = VU(UU, oU),
-          qU = DU.width * yU,
-          RU = DU.height * yU;
+        vertices: aU,
+        uvs: nU,
+        indices: NU,
+        shades: dU
+      } = UU, AU = function(UU, uU) {
+        const FU = pU(UU, uU),
+          tU = gU.width * FU,
+          aU = gU.height * FU;
         return {
-          left: (UU - qU) / 2,
-          top: (UU - RU) / 2,
-          width: qU,
-          height: RU
+          left: (UU - tU) / 2,
+          top: (UU - aU) / 2,
+          width: tU,
+          height: aU
         }
-      }(yU, qU), TU = new Float32Array(RU.length);
-      for (let DU = 0; DU < RU.length; DU += 3) TU[DU] = nU.left + RU[DU] * nU.width, TU[DU + 1] = nU.top + RU[DU + 1] * nU.height, TU[DU + 2] = RU[DU + 2];
-      const PU = new Float32Array(yU * yU).fill(-1 / 0),
-        pU = new Uint8ClampedArray(yU * yU * 4),
-        mU = 255 * UU.alphaCutoff;
-      for (let DU = 0; DU < MU.length; DU += 3) {
-        const [UU, qU, RU] = [MU[DU], MU[DU + 1], MU[DU + 2]], [VU, nU, hU] = [3 * UU, 3 * qU, 3 * RU], [CU, wU, KU, FU, eU, lU] = [TU[VU], TU[VU + 1], TU[nU], TU[nU + 1], TU[hU], TU[hU + 1]], sU = (KU - CU) * (lU - wU) - (eU - CU) * (FU - wU);
+      }(FU, tU), oU = new Float32Array(aU.length);
+      for (let gU = 0; gU < aU.length; gU += 3) oU[gU] = AU.left + aU[gU] * AU.width, oU[gU + 1] = AU.top + aU[gU + 1] * AU.height, oU[gU + 2] = aU[gU + 2];
+      const KU = new Float32Array(FU * FU).fill(-1 / 0),
+        xU = new Uint8ClampedArray(FU * FU * 4),
+        LU = 255 * UU.alphaCutoff;
+      for (let gU = 0; gU < NU.length; gU += 3) {
+        const [UU, tU, aU] = [NU[gU], NU[gU + 1], NU[gU + 2]], [pU, AU, WU] = [3 * UU, 3 * tU, 3 * aU], [eU, bU, qU, CU, vU, iU] = [oU[pU], oU[pU + 1], oU[AU], oU[AU + 1], oU[WU], oU[WU + 1]], sU = (qU - eU) * (iU - bU) - (vU - eU) * (CU - bU);
         if (Math.abs(sU) < 1e-9) continue;
-        const rU = ZU[DU / 3],
-          [aU, OU, JU, GU, YU, QU] = [kU[2 * UU], kU[2 * UU + 1], kU[2 * qU], kU[2 * qU + 1], kU[2 * RU], kU[2 * RU + 1]],
-          AU = Math.max(0, Math.floor(Math.min(CU, KU, eU))),
-          HU = Math.min(yU - 1, Math.ceil(Math.max(CU, KU, eU))),
-          bU = Math.max(0, Math.floor(Math.min(wU, FU, lU))),
-          xU = Math.min(yU - 1, Math.ceil(Math.max(wU, FU, lU)));
-        for (let DU = bU; DU <= xU; DU++)
-          for (let UU = AU; UU <= HU; UU++) {
-            const [qU, RU] = [UU + .5, DU + .5], kU = ((qU - CU) * (lU - wU) - (eU - CU) * (RU - wU)) / sU, MU = ((KU - CU) * (RU - wU) - (qU - CU) * (FU - wU)) / sU, ZU = 1 - kU - MU;
-            if (ZU < 0 || kU < 0 || MU < 0) continue;
-            const AU = ZU * TU[VU + 2] + kU * TU[nU + 2] + MU * TU[hU + 2],
-              HU = DU * yU + UU;
-            if (AU <= PU[HU]) continue;
-            const bU = Math.max(0, Math.min(oU.width - 1, Math.floor((ZU * aU + kU * JU + MU * YU) * oU.width))),
-              xU = 4 * (Math.max(0, Math.min(oU.height - 1, Math.floor((ZU * OU + kU * GU + MU * QU) * oU.height))) * oU.width + bU);
-            oU.pixels[xU + 3] < mU || (PU[HU] = AU, pU[4 * HU] = oU.pixels[xU] * rU, pU[4 * HU + 1] = oU.pixels[xU + 1] * rU, pU[4 * HU + 2] = oU.pixels[xU + 2] * rU, pU[4 * HU + 3] = 255)
+        const GU = dU[gU / 3],
+          [PU, hU, EU, yU, cU, zU] = [nU[2 * UU], nU[2 * UU + 1], nU[2 * tU], nU[2 * tU + 1], nU[2 * aU], nU[2 * aU + 1]],
+          JU = Math.max(0, Math.floor(Math.min(eU, qU, vU))),
+          SU = Math.min(FU - 1, Math.ceil(Math.max(eU, qU, vU))),
+          ZU = Math.max(0, Math.floor(Math.min(bU, CU, iU))),
+          jU = Math.min(FU - 1, Math.ceil(Math.max(bU, CU, iU)));
+        for (let gU = ZU; gU <= jU; gU++)
+          for (let UU = JU; UU <= SU; UU++) {
+            const [tU, aU] = [UU + .5, gU + .5], nU = ((tU - eU) * (iU - bU) - (vU - eU) * (aU - bU)) / sU, NU = ((qU - eU) * (aU - bU) - (tU - eU) * (CU - bU)) / sU, dU = 1 - nU - NU;
+            if (dU < 0 || nU < 0 || NU < 0) continue;
+            const JU = dU * oU[pU + 2] + nU * oU[AU + 2] + NU * oU[WU + 2],
+              SU = gU * FU + UU;
+            if (JU <= KU[SU]) continue;
+            const ZU = Math.max(0, Math.min(uU.width - 1, Math.floor((dU * PU + nU * EU + NU * cU) * uU.width))),
+              jU = 4 * (Math.max(0, Math.min(uU.height - 1, Math.floor((dU * hU + nU * yU + NU * zU) * uU.height))) * uU.width + ZU);
+            uU.pixels[jU + 3] < LU || (KU[SU] = JU, xU[4 * SU] = uU.pixels[jU] * GU, xU[4 * SU + 1] = uU.pixels[jU + 1] * GU, xU[4 * SU + 2] = uU.pixels[jU + 2] * GU, xU[4 * SU + 3] = 255)
           }
       }
-      return hU(pU, yU, qU), pU
+      return WU(xU, FU, tU), xU
     }
-    let nU = NaN,
-      TU = new Int32Array(0);
+    let AU = NaN,
+      oU = new Int32Array(0);
 
-    function hU(UU, oU, yU) {
-      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : oU => 0 !== UU[4 * oU + 3];
-      const RU = new Uint8Array(oU * oU);
-      for (let kU = 0; kU < oU * oU; kU++) RU[kU] = qU(kU) ? 1 : 0;
-      const DU = (UU, yU) => UU >= 0 && yU >= 0 && UU < oU && yU < oU && 0 === RU[yU * oU + UU],
-        VU = new Float32Array(oU * oU).fill(1 / 0),
-        MU = function(UU) {
-          if (UU !== nU) {
-            const oU = Math.ceil(UU + 1),
-              yU = [];
-            for (let qU = -oU; qU <= oU; qU++)
-              for (let RU = -oU; RU <= oU; RU++) {
-                const oU = RU * RU + qU * qU;
-                oU > 0 && oU < (UU + 1) ** 2 && yU.push(RU, qU, oU)
+    function WU(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : uU => 0 !== UU[4 * uU + 3];
+      const aU = new Uint8Array(uU * uU);
+      for (let nU = 0; nU < uU * uU; nU++) aU[nU] = tU(nU) ? 1 : 0;
+      const gU = (UU, FU) => UU >= 0 && FU >= 0 && UU < uU && FU < uU && 0 === aU[FU * uU + UU],
+        pU = new Float32Array(uU * uU).fill(1 / 0),
+        NU = function(UU) {
+          if (UU !== AU) {
+            const uU = Math.ceil(UU + 1),
+              FU = [];
+            for (let tU = -uU; tU <= uU; tU++)
+              for (let aU = -uU; aU <= uU; aU++) {
+                const uU = aU * aU + tU * tU;
+                uU > 0 && uU < (UU + 1) ** 2 && FU.push(aU, tU, uU)
               }
-            nU = UU, TU = Int32Array.from(yU)
+            AU = UU, oU = Int32Array.from(FU)
           }
-          return TU
-        }(yU);
-      for (let kU = 0; kU < oU; kU++)
-        for (let UU = 0; UU < oU; UU++) {
-          if (1 === RU[kU * oU + UU] && (DU(UU - 1, kU) || DU(UU + 1, kU) || DU(UU, kU - 1) || DU(UU, kU + 1)))
-            for (let yU = 0; yU < MU.length; yU += 3) {
-              const qU = UU + MU[yU],
-                RU = kU + MU[yU + 1];
-              if (qU >= 0 && RU >= 0 && qU < oU && RU < oU) {
-                const UU = RU * oU + qU;
-                VU[UU] = Math.min(VU[UU], MU[yU + 2])
+          return oU
+        }(FU);
+      for (let nU = 0; nU < uU; nU++)
+        for (let UU = 0; UU < uU; UU++) {
+          if (1 === aU[nU * uU + UU] && (gU(UU - 1, nU) || gU(UU + 1, nU) || gU(UU, nU - 1) || gU(UU, nU + 1)))
+            for (let FU = 0; FU < NU.length; FU += 3) {
+              const tU = UU + NU[FU],
+                aU = nU + NU[FU + 1];
+              if (tU >= 0 && aU >= 0 && tU < uU && aU < uU) {
+                const UU = aU * uU + tU;
+                pU[UU] = Math.min(pU[UU], NU[FU + 2])
               }
             }
         }
-      for (let ZU = 0; ZU < oU * oU; ZU++) 1 !== RU[ZU] && VU[ZU] !== 1 / 0 && (UU.set(kU, 4 * ZU), UU[4 * ZU + 3] = Math.round(255 * Math.min(1, yU + 1 - Math.sqrt(VU[ZU]))))
+      for (let dU = 0; dU < uU * uU; dU++) 1 !== aU[dU] && pU[dU] !== 1 / 0 && (UU.set(nU, 4 * dU), UU[4 * dU + 3] = Math.round(255 * Math.min(1, FU + 1 - Math.sqrt(pU[dU]))))
     }
   },
-  38802: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU
+  39243: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => aU
     });
-    const qU = {
+    const tU = {
       wait: function(UU) {
-        return new Promise((oU => {
-          setTimeout(oU, UU)
+        return new Promise((uU => {
+          setTimeout(uU, UU)
         }))
       },
       stallMs: 2e4
     };
-    class RU {
+    class aU {
       constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qU;
-        this.url = UU, this.options = oU, this.timing = yU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tU;
+        this.url = UU, this.options = uU, this.timing = FU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
       }
       ready() {
         if (null === this.fetched) {
           const UU = new AbortController;
-          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((oU => (this.fetchAbort === UU && (this.fetchAbort = null), oU)))
+          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((uU => (this.fetchAbort === UU && (this.fetchAbort = null), uU)))
         }
         return this.fetched
       }
@@ -596,46 +596,46 @@ export const modules = {
         return new Worker(this.scriptUrl, this.options)
       }
       async fetchWithRetries(UU) {
-        for (let oU = 0;; oU++) {
-          const yU = new URL(this.url);
-          if (oU > 0 && yU.searchParams.set("cache-bust", `${Date.now()}-${oU}`), await this.fetchWhole(yU, UU)) return this.scriptUrl = yU, !0;
-          if (oU >= 3 || UU.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** oU), UU.aborted) return !1
+        for (let uU = 0;; uU++) {
+          const FU = new URL(this.url);
+          if (uU > 0 && FU.searchParams.set("cache-bust", `${Date.now()}-${uU}`), await this.fetchWhole(FU, UU)) return this.scriptUrl = FU, !0;
+          if (uU >= 3 || UU.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** uU), UU.aborted) return !1
         }
       }
-      async fetchWhole(UU, oU) {
-        const yU = new AbortController;
-        let qU;
-        const RU = () => {
-            clearTimeout(qU), qU = setTimeout((() => {
-              yU.abort()
+      async fetchWhole(UU, uU) {
+        const FU = new AbortController;
+        let tU;
+        const aU = () => {
+            clearTimeout(tU), tU = setTimeout((() => {
+              FU.abort()
             }), this.timing.stallMs)
           },
-          DU = () => {
-            yU.abort()
+          gU = () => {
+            FU.abort()
           };
-        oU.addEventListener("abort", DU, {
+        uU.addEventListener("abort", gU, {
           once: !0
-        }), RU();
+        }), aU();
         try {
-          var VU;
-          const oU = await fetch(UU, {
-            signal: yU.signal
+          var pU;
+          const uU = await fetch(UU, {
+            signal: FU.signal
           });
-          if (!oU.ok) return !1;
-          const qU = null === (VU = oU.body) || void 0 === VU ? void 0 : VU.getReader();
-          if (!qU) return !1;
+          if (!uU.ok) return !1;
+          const tU = null === (pU = uU.body) || void 0 === pU ? void 0 : pU.getReader();
+          if (!tU) return !1;
           for (;;) {
             const {
               done: UU
-            } = await qU.read();
+            } = await tU.read();
             if (UU) return !0;
-            RU()
+            aU()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(qU), oU.removeEventListener("abort", DU)
+          clearTimeout(tU), uU.removeEventListener("abort", gU)
         }
       }
     }

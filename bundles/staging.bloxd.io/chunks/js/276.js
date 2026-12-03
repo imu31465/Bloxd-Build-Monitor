@@ -1,785 +1,387 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  39127: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => kU,
-      c: () => ZU,
-      g: () => MU
+  39533: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => yU
     });
-    var qU = yU(39110);
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(39548),
+      nU = FU(39564),
+      NU = FU(39566),
+      dU = FU(39540);
+    const AU = new Map;
 
-    function RU(UU) {
-      return Number.isInteger(UU) && UU > 0 && UU <= qU.q
+    function oU(UU) {
+      const uU = `${UU.palette.join(",")}|${UU.pixels}`;
+      let FU = AU.get(uU);
+      if (void 0 === FU) {
+        const tU = document.createElement("canvas");
+        tU.width = dU.g, tU.height = dU.g;
+        const aU = tU.getContext("2d");
+        (0, pU.d)(UU).forEach(((UU, uU) => {
+          null !== UU && (aU.fillStyle = UU, aU.fillRect(uU % dU.g, Math.floor(uU / dU.g), 1, 1))
+        })), FU = tU.toDataURL(), AU.set(uU, FU)
+      }
+      return FU
     }
-
-    function DU(UU, oU, yU, DU) {
-      const VU = (0, qU.lb)(oU);
-      return void 0 === oU.reward || DU && RU(oU.reward) || VU.push(`reward must be an integer 1-${qU.q}, in a set with a reward`), (0, qU.fb)(UU) || VU.push(`id must match ${qU.l} and not be a prototype key`), oU.progress && (Object.hasOwn(yU, oU.progress.counter) || VU.push(`progress counter "${oU.progress.counter}" is not declared`), (0, qU.jb)(oU.progress.target, qU.D) || VU.push(`progress target must be an integer ${qU.D}-${qU.p}`)), void 0 === oU.xp || Number.isInteger(oU.xp) && oU.xp > 0 && oU.xp <= qU.u || VU.push(`xp must be an integer 1-${qU.u}`), void 0 === oU.category || qU.e.includes(oU.category) || VU.push(`category must be one of ${qU.e.join(", ")}`), void 0 !== oU.addedAt && Number.isNaN(Date.parse(oU.addedAt)) && VU.push("addedAt must be an ISO date"), VU.map((oU => `${UU}: ${oU}`))
-    }
-    const VU = function(UU) {
-        var oU, yU, VU, kU, MU;
-        const ZU = null !== (oU = UU.counters) && void 0 !== oU ? oU : {},
-          nU = function(UU) {
-            const oU = [],
-              yU = UU.scope === qU.cb;
-            (0, qU.fb)(UU.scope) || oU.push(`scope must match ${qU.l} and not be a prototype key`), yU !== (UU.games === qU.x) ? oU.push(`games is "${qU.x}" exactly for the ${qU.cb} set`) : 0 === UU.games.length && oU.push("games must list at least one analytics id"), Number.isNaN(Date.parse(UU.launchedAt)) && oU.push("launchedAt must be an ISO date"), void 0 === UU.killsPerVictim || Number.isInteger(UU.killsPerVictim) && UU.killsPerVictim > 0 || oU.push("killsPerVictim must be a positive integer");
-            const {
-              seedVersion: RU = null
-            } = UU;
-            null === RU || Number.isInteger(RU) && RU > 0 || oU.push("seedVersion must be a positive integer");
-            for (const DU in UU.counters) {
-              (0, qU.fb)(DU) || oU.push(`counter ${DU} must match ${qU.l} and not be a prototype key`);
-              const {
-                kind: RU = "sum",
-                mirrorsStat: VU,
-                mirrorsMatch: kU,
-                maxPerMinute: MU,
-                counts: ZU
-              } = UU.counters[DU];
-              "derived" !== RU || yU && qU.A.includes(DU) || oU.push(`counter ${DU}: only the ${qU.cb} set has derived counters, named ${qU.A.join(", ")}`), void 0 === VU || !yU && "derived" !== RU && 0 !== VU.length || oU.push(`counter ${DU}: only a game set's stored counters mirror a stat`), void 0 === kU || !yU && "sum" === RU && "won" === kU === ("matchResults" === ZU) || oU.push(`counter ${DU}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === MU ? yU && "sum" === RU : "sum" !== RU || !(Number.isInteger(MU) && MU > 0)) && oU.push(`counter ${DU}: the ${qU.cb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 !== ZU && "sum" !== RU && oU.push(`counter ${DU}: only a "sum" counter counts events`)
-            }
-            return oU
-          }(UU),
-          TU = null !== (yU = UU.reward) && void 0 !== yU ? yU : null,
-          hU = TU && function(UU, oU) {
-            return !oU && qU.t.includes(UU.currency) && qU.h.every((oU => {
-              var yU;
-              return RU(null === (yU = UU.byDifficulty) || void 0 === yU ? void 0 : yU[oU])
-            }))
-          }(TU, UU.scope === qU.cb) ? TU : null;
-        null !== TU && null === hU && nU.push(`reward: only a game set pays one, in a known currency, an integer 1-${qU.q} for each difficulty`);
-        const PU = {};
-        for (const qU in UU.achievements) {
-          const oU = DU(qU, UU.achievements[qU], ZU, null !== TU);
-          0 === oU.length && (PU[qU] = UU.achievements[qU]), nU.push(...oU)
-        }
-        if (nU.length > 0) {
-          const oU = `Invalid achievement set "${UU.scope}":\n${nU.join("\n")}`;
-          0, console.error(oU)
-        }
-        return {
-          scope: UU.scope,
-          games: UU.games,
-          earnIn: null !== (VU = UU.earnIn) && void 0 !== VU ? VU : "publicLobbies",
-          seedVersion: null !== (kU = UU.seedVersion) && void 0 !== kU ? kU : null,
-          killsPerVictim: null !== (MU = UU.killsPerVictim) && void 0 !== MU ? MU : 3,
-          reward: hU,
-          launchedAt: UU.launchedAt,
-          counters: ZU,
-          achievements: PU
-        }
-      }({
-        scope: qU.cb,
-        games: qU.x,
-        launchedAt: "2026-11-12",
-        seedVersion: 2,
-        counters: {
-          games_played: {
-            maxPerMinute: 5,
-            publicOnly: !0
-          },
-          wins: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          losses: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          play_minutes: {
-            maxPerMinute: 5
-          },
-          blocks_placed: {
-            maxPerMinute: 600
-          },
-          blocks_broken: {
-            maxPerMinute: 600
-          },
-          player_kills: {
-            maxPerMinute: 30,
-            counts: "playerKills",
-            publicOnly: !0
-          },
-          mob_kills: {
-            maxPerMinute: 120
-          },
-          items_crafted: {
-            maxPerMinute: 600
-          },
-          fish_caught: {
-            maxPerMinute: 20
-          },
-          chests_opened: {
-            maxPerMinute: 60
-          },
-          emotes_played: {
-            maxPerMinute: 30
-          },
-          jumps: {
-            maxPerMinute: 400
-          },
-          modes_played: {
-            kind: "derived",
-            publicOnly: !0
-          }
-        },
-        achievements: {
-          welcome: {
-            title: "Welcome to Bloxd",
-            description: "Join your first game",
-            category: "general"
-          },
-          games_10: {
-            title: "Regular",
-            description: "Play 10 public games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 10
-            }
-          },
-          games_100: {
-            title: "Seasoned Player",
-            description: "Play 100 public games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          games_1000: {
-            title: "Bloxd Veteran",
-            description: "Play 1,000 public games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 1e3
-            },
-            difficulty: "hard"
-          },
-          play_hour: {
-            title: "Settling In",
-            description: "Play for an hour in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 60
-            }
-          },
-          play_10_hours: {
-            title: "Time Flies",
-            description: "Play for 10 hours in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 600
-            },
-            difficulty: "hard"
-          },
-          first_win: {
-            title: "Winner Winner",
-            description: "Win a public game",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 1
-            }
-          },
-          wins_25: {
-            title: "On a Roll",
-            description: "Win 25 public games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 25
-            },
-            difficulty: "medium"
-          },
-          wins_250: {
-            title: "Champion",
-            description: "Win 250 public games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 250
-            },
-            difficulty: "hard"
-          },
-          try_again: {
-            title: "Try, Try Again",
-            description: "Play on through 10 lost matches. Every loss is practice!",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 10
-            },
-            secret: !0,
-            hint: "Keep going, even when it doesn't go your way",
-            addedAt: "2026-11-12"
-          },
-          blocks_placed_100: {
-            title: "Builder",
-            description: "Place 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 100
-            }
-          },
-          blocks_placed_10000: {
-            title: "Master Builder",
-            description: "Place 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          blocks_broken_100: {
-            title: "Breaking Ground",
-            description: "Break 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 100
-            }
-          },
-          blocks_broken_10000: {
-            title: "Demolition Expert",
-            description: "Break 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          items_crafted_50: {
-            title: "Crafty",
-            description: "Craft 50 items",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 50
-            }
-          },
-          first_player_kill: {
-            title: "Worthy Opponent",
-            description: "Defeat another player in a public game",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 1
-            }
-          },
-          player_kills_500: {
-            title: "Battle Hardened",
-            description: "Defeat 500 players in public games",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 500
-            },
-            difficulty: "hard"
-          },
-          mob_kills_100: {
-            title: "Monster Hunter",
-            description: "Defeat 100 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          fish_10: {
-            title: "Gone Fishing",
-            description: "Catch 10 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 10
-            }
-          },
-          chests_100: {
-            title: "Treasure Seeker",
-            description: "Open 100 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "What could be inside all those boxes?"
-          },
-          jumps_1000: {
-            title: "Bouncy",
-            description: "Jump 1,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 1e3
-            }
-          },
-          first_emote: {
-            title: "Express Yourself",
-            description: "Play an emote",
-            category: "social",
-            progress: {
-              counter: "emotes_played",
-              target: 1
-            },
-            secret: !0,
-            hint: "Show everyone how you feel"
-          },
-          explorer: {
-            title: "Explorer",
-            description: "Play 5 different public games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 5
-            },
-            difficulty: "medium"
-          },
-          globetrotter: {
-            title: "Globetrotter",
-            description: "Play 15 different public games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 15
-            },
-            difficulty: "hard"
-          },
-          logged_in: {
-            title: "Making It Official",
-            description: "Log in to your Bloxd account",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          mobile_app: {
-            title: "On the Go",
-            description: "Play on the Bloxd mobile app",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          own_world: {
-            title: "Worldbuilder",
-            description: "Create a world of your own",
-            category: "building",
-            addedAt: "2026-11-17"
-          },
-          create_party: {
-            title: "Party Starter",
-            description: "Create a party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          party_game: {
-            title: "Better Together",
-            description: "Join a game with a member of your party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          met_developer: {
-            title: "Meet the Makers",
-            description: "Play in the same game as a Bloxd developer",
-            category: "social",
-            secret: !0,
-            hint: "Keep an eye out for someone with a wrench",
-            addedAt: "2026-11-17"
-          },
-          defeat_founder: {
-            title: "Kingslayer",
-            description: "Defeat Arthur, the founder of Bloxd",
-            category: "combat",
-            difficulty: "medium",
-            secret: !0,
-            hint: "Even the one who built Bloxd can be beaten",
-            addedAt: "2026-11-17"
-          },
-          add_friend: {
-            title: "Friendly Face",
-            description: "Become friends with another player",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          publish_game: {
-            title: "Game Maker",
-            description: "Publish a custom game",
-            category: "building",
-            difficulty: "medium",
-            addedAt: "2026-11-17"
-          },
-          youtube_visit: {
-            title: "Tuned In",
-            description: "Visit the Bloxd YouTube channel",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          },
-          discord_visit: {
-            title: "Come Say Hi",
-            description: "Visit the Bloxd Discord server",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          }
-        }
-      }),
-      kU = [{
-        set: VU,
-        loadIcons: () => yU.e(277).then((() => yU(54057))).then((UU => UU.globalAchievementIcons))
-      }],
-      MU = kU.map((UU => {
+    var WU = FU(39557);
+    const KU = new Map(WU.b.map((UU => {
         let {
-          set: oU
+          set: uU,
+          loadIcons: FU
         } = UU;
-        return oU.scope
-      }));
+        return [uU.scope, FU]
+      }))),
+      xU = new Map;
 
-    function ZU(UU, oU) {
-      var yU;
-      let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const RU = null === (yU = kU.find((oU => oU.set.scope === UU))) || void 0 === yU ? void 0 : yU.set;
-      return void 0 !== RU && Object.hasOwn("achievement" === qU ? RU.achievements : RU.counters, oU)
-    }
-  },
-  39140: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU,
-      f: () => DU,
-      g: () => kU,
-      k: () => MU
-    });
-    var qU = yU(39110);
-    const RU = /^custom_[A-Za-z0-9_-]{21}$/;
-
-    function DU(UU, oU) {
-      return `${UU}/${oU}`
-    }
-    const VU = DU(qU.cb, qU.o);
-
-    function kU(UU) {
-      return RU.test(UU)
+    function LU(UU) {
+      return KU.has(UU)
     }
 
-    function MU(UU) {
-      const oU = UU.indexOf("/"),
-        yU = UU.slice(0, oU),
-        RU = UU.slice(oU + 1);
-      return oU > 0 && ((0, qU.fb)(yU) || kU(yU)) && (0, qU.fb)(RU) ? {
-        scope: yU,
-        name: RU
-      } : null
+    function eU(UU) {
+      const uU = KU.get(UU);
+      if (!uU) return Promise.resolve(null);
+      let FU = xU.get(UU);
+      return FU || (FU = uU().catch((uU => (console.error(`Failed to load achievement icons for ${UU}`, uU), xU.delete(UU), null))), xU.set(UU, FU)), FU
     }
-  },
-  39184: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      g: () => pU,
-      i: () => TU
-    });
-    var qU = yU(36526);
-    const RU = !1,
-      DU = 12e3,
-      VU = 101,
-      kU = qU.d,
-      MU = (() => {
-        const UU = (DU / 1e3) ** (1 / (VU - 2)),
-          oU = 1e3 / kU,
-          yU = [0, 0];
-        for (let qU = 2; qU <= VU; qU++) yU.push(yU[qU - 1] + Math.round(oU * UU ** (qU - 2)) * kU);
-        return yU
-      })();
+    const bU = new Map([
+      [dU.ab, () => FU.e(342).then((() => FU(54276))).then((UU => UU.default))]
+    ]);
 
-    function ZU(UU) {
-      return UU < VU ? MU[UU + 1] - MU[UU] : DU
+    function qU(UU) {
+      return "svg" in UU
     }
+    var CU = FU(1712),
+      vU = FU(1548);
+    const iU = (0, pU.e)({
+        palette: {
+          a: "#b9bdc8",
+          b: "#8a8f9e",
+          c: "#5d6272"
+        },
+        grid: ["..aa..", ".aabb.", "aabbbc", ".abbc.", "..bc..", "..cc.."]
+      }),
+      sU = new Map;
 
-    function nU(UU) {
-      return UU <= VU ? MU[Math.max(UU, 1)] : MU[VU] + (UU - VU) * DU
+    function GU(UU) {
+      var uU;
+      const [FU, aU] = (0, tU.useState)(null);
+      return (0, tU.useEffect)((() => {
+        if (null === UU || sU.has(UU) || ! function(UU) {
+            return LU(UU) || bU.has(UU)
+          }(UU)) return;
+        let uU = !0;
+        return async function(UU) {
+          const uU = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bU).get(UU),
+            [FU, tU] = await Promise.all([eU(UU), uU ? uU().catch((uU => (console.error(`Failed to load achievement art for ${UU}`, uU), null))) : null]);
+          if (uU && !tU || LU(UU) && !FU) return null;
+          if (!tU) return FU;
+          const aU = {
+            ...FU
+          };
+          for (const gU of Object.keys(tU)) aU[gU] = {
+            svg: tU[gU]
+          };
+          return aU
+        }(UU).then((FU => {
+          null !== FU && (sU.set(UU, FU), uU && aU({
+            scope: UU,
+            art: FU
+          }))
+        })), () => {
+          uU = !1
+        }
+      }), [UU]), null === UU ? null : (null === FU || void 0 === FU ? void 0 : FU.scope) === UU ? FU.art : null !== (uU = sU.get(UU)) && void 0 !== uU ? uU : null
     }
+    const PU = 128;
+    let hU = 0;
 
-    function TU(UU) {
-      let oU;
-      if (UU >= MU[VU]) oU = VU + Math.floor((UU - MU[VU]) / DU);
-      else
-        for (oU = 1; MU[oU + 1] <= UU;) oU++;
-      return {
-        level: oU,
-        xpIntoLevel: UU - nU(oU),
-        xpForNextLevel: ZU(oU)
-      }
-    }
-    const hU = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      PU = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
-
-    function pU(UU) {
-      return PU[function(UU) {
-        var oU;
-        return (null !== (oU = hU.findLast((oU => {
-          let [, yU] = oU;
-          return UU >= yU
-        }))) && void 0 !== oU ? oU : hU[0])[0]
-      }(UU)]
-    }
-  },
-  39156: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => MU,
-      e: () => kU,
-      f: () => hU,
-      j: () => ZU,
-      m: () => PU
-    });
-    var qU = yU(236),
-      RU = yU(39140),
-      DU = yU(39110),
-      VU = yU(39160);
-    const kU = 3,
-      MU = 64,
-      ZU = 20,
-      nU = 64,
-      TU = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function hU() {
-      return {
-        unlocks: (0, qU.i)(),
-        claims: (0, qU.i)(),
-        counters: (0, qU.i)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, qU.i)(),
-        companions: (0, qU.i)(),
-        announcedOutOfGame: [],
-        schema: TU,
-        unknownFields: (0, qU.i)()
-      }
-    }
-
-    function PU(UU) {
-      const oU = new Set(UU.filter((UU => {
-          var oU;
-          return "string" === typeof UU && (null === (oU = (0, RU.k)(UU)) || void 0 === oU ? void 0 : oU.scope) === DU.cb
-        }))),
-        yU = VU.d.filter((UU => oU.has(UU)));
-      return [...new Set([...yU, ...oU])].slice(0, nU)
-    }
-  },
-  39131: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU,
-      g: () => kU
-    });
-    var qU = yU(39140),
-      RU = yU(39110),
-      DU = yU(39127);
-    class VU {
-      constructor(UU) {
-        this.sets = UU, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const oU = UU.filter((UU => UU.games === RU.x));
-        if (1 !== oU.length) throw new Error(`Expected one global achievement set, got ${oU.length}`);
-        this.globalSet = oU[0];
-        for (const yU of UU) this.add(yU);
-        for (const yU of this.setsByGame.values()) yU.sort(((UU, oU) => UU.games.length - oU.games.length))
-      }
-      add(UU) {
-        if (this.setByScope.has(UU.scope) || (0, qU.g)(UU.scope)) throw new Error(`Achievement set scope ${UU.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(UU.scope, UU), UU.games !== RU.x)
-          for (const yU of UU.games) {
-            var oU;
-            const qU = null !== (oU = this.setsByGame.get(yU)) && void 0 !== oU ? oU : [];
-            qU.push(UU), this.setsByGame.set(yU, qU)
-          }
-      }
-      getAchievementSet(UU) {
-        var oU;
-        return null !== (oU = this.setByScope.get(UU)) && void 0 !== oU ? oU : null
-      }
-      getAchievementSetsForGame(UU) {
-        var oU;
-        return null !== (oU = this.setsByGame.get(UU)) && void 0 !== oU ? oU : []
-      }
-      getModeKey(UU) {
-        var oU, yU;
-        return null !== (oU = null === (yU = this.getAchievementSetsForGame(UU)[0]) || void 0 === yU ? void 0 : yU.scope) && void 0 !== oU ? oU : UU
-      }
-      getDefinition(UU) {
-        const oU = (0, qU.k)(UU),
-          yU = oU && this.getAchievementSet(oU.scope);
-        return yU && Object.hasOwn(yU.achievements, oU.name) ? yU.achievements[oU.name] : null
-      }
-      getReward(UU) {
-        const oU = (0, qU.k)(UU),
-          yU = oU && this.getAchievementSet(oU.scope);
-        return yU ? (0, RU.P)(yU, oU.name) : null
-      }
-      isClaimableIn(UU, oU) {
-        var yU;
-        if (null === this.getReward(UU)) return !0;
-        const RU = null === (yU = (0, qU.k)(UU)) || void 0 === yU ? void 0 : yU.scope;
-        return void 0 !== RU && oU.includes(RU)
-      }
-      getKnownKeys(UU) {
-        return UU.filter((UU => null !== this.getDefinition(UU)))
-      }
-    }
-    const kU = new VU(DU.b.map((UU => {
+    function EU(UU) {
       let {
-        set: oU
+        src: uU,
+        silhouette: FU
       } = UU;
-      return oU
-    })).sort(((UU, oU) => Number(oU.games === RU.x) - Number(UU.games === RU.x) || (UU.scope < oU.scope ? -1 : UU.scope > oU.scope ? 1 : 0))))
+      const [aU] = (0, tU.useState)((() => hU++)), gU = `AchievementArtOutline${aU}${FU?"Silhouette":""}`;
+      return (0, vU.jsxs)("svg", {
+        className: "AchievementIconArt AchievementIconVector",
+        viewBox: "-8 -8 144 144",
+        children: [(0, vU.jsxs)("filter", {
+          id: gU,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, vU.jsx)("feComponentTransfer", {
+            in: FU ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, vU.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, vU.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), FU ? (0, vU.jsxs)(vU.Fragment, {
+            children: [(0, vU.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, vU.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, vU.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, vU.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, vU.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, gU), (0, vU.jsx)("image", {
+          href: uU,
+          width: PU,
+          height: PU,
+          filter: `url(#${gU})`
+        })]
+      })
+    }
+    const yU = (0, tU.memo)((function(UU) {
+      var uU;
+      let {
+        scope: FU,
+        id: tU,
+        locked: aU,
+        hidden: pU = !1,
+        lockBadge: dU = !0,
+        className: AU
+      } = UU;
+      const WU = GU(pU ? null : FU),
+        KU = null !== (uU = WU && Object.hasOwn(WU, tU) ? WU[tU] : null) && void 0 !== uU ? uU : iU,
+        xU = pU ? null : function(UU, uU) {
+          var FU, tU;
+          return null !== (FU = null === (tU = nU.h.getDefinition((0, NU.f)(UU, uU))) || void 0 === tU ? void 0 : tU.category) && void 0 !== FU ? FU : null
+        }(FU, tU);
+      return (0, vU.jsxs)("span", {
+        className: gU()("AchievementIcon", xU && `AchievementTile-${xU}`, AU, {
+          AchievementIconLocked: aU
+        }),
+        "aria-hidden": "true",
+        children: [(0, vU.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [pU && (0, vU.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), !pU && (qU(KU) ? (0, vU.jsx)(EU, {
+            src: KU.svg,
+            silhouette: aU
+          }) : (0, vU.jsx)("img", {
+            className: "AchievementIconArt AchievementIconPixels",
+            src: oU(KU),
+            alt: "",
+            draggable: !1
+          }))]
+        }), aU && dU && (0, vU.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, vU.jsx)(CU.c, {
+            name: "lock"
+          })
+        })]
+      })
+    }))
   },
-  39110: (UU, oU, yU) => {
-    yU.d(oU, {
-      A: () => PU,
-      D: () => eU,
-      E: () => GU,
-      I: () => aU,
-      M: () => QU,
-      P: () => JU,
-      S: () => AU,
-      V: () => HU,
-      Z: () => OU,
-      _: () => YU,
-      cb: () => TU,
-      e: () => ZU,
-      fb: () => CU,
-      h: () => RU,
-      i: () => pU,
-      jb: () => rU,
-      l: () => mU,
-      lb: () => sU,
-      o: () => hU,
-      p: () => lU,
-      q: () => MU,
-      t: () => kU,
-      u: () => VU,
-      x: () => nU
+  39573: (UU, uU, FU) => {
+    FU.d(uU, {
+      B: () => oU,
+      E: () => dU,
+      G: () => CU,
+      e: () => qU,
+      f: () => LU,
+      g: () => WU,
+      i: () => eU,
+      k: () => bU,
+      l: () => pU,
+      n: () => xU,
+      q: () => KU,
+      u: () => nU,
+      y: () => AU
     });
-    var qU = yU(236);
-    const RU = ["easy", "medium", "hard"],
-      DU = {
-        easy: 100,
-        medium: 250,
-        hard: 500
-      },
-      VU = 5e3,
-      kU = ["coins", "diamonds"],
-      MU = 1e3,
-      ZU = ["general", "combat", "building", "exploration", "social", "mastery"],
-      nU = "*",
-      TU = "account",
-      hU = "play_minutes",
-      PU = ["modes_played", "achievements_unlocked", "achievement_xp", "games_mastered"],
-      pU = 8,
-      mU = /^[a-z0-9_]{1,32}$/;
+    var tU = FU(1916),
+      aU = FU(39566),
+      gU = FU(39540);
 
-    function CU(UU) {
-      return mU.test(UU) && !(0, qU.h)(UU)
-    }
-    const wU = 32,
-      KU = 80,
-      FU = 60,
-      eU = 1,
-      lU = 1e6;
-
-    function sU(UU) {
-      const oU = [];
-      return (0 === UU.title.trim().length || UU.title.length > wU) && oU.push(`title must be 1-${wU} characters`), (0 === UU.description.trim().length || UU.description.length > KU) && oU.push(`description must be 1-${KU} characters`), void 0 !== UU.hint && (0 === UU.hint.trim().length || UU.hint.length > FU) && oU.push(`hint must be 1-${FU} characters`), void 0 === UU.hint || UU.secret || oU.push("only secret achievements have hints"), oU
+    function pU(UU, uU) {
+      return UU(`achievements:set_${uU}`)
     }
 
-    function rU(UU, oU) {
-      return Number.isInteger(UU) && UU >= oU && UU <= lU
+    function nU(UU, uU, FU, tU) {
+      const nU = tU.filter((UU => {
+        var uU;
+        return (null === (uU = (0, aU.i)(UU)) || void 0 === uU ? void 0 : uU.scope) === FU
+      })).length;
+      if (FU === gU.ab) return 1 === nU ? UU("achievements:toastBackfillAccountOne") : UU("achievements:toastBackfillAccountMany", {
+        count: nU.toLocaleString(uU)
+      });
+      const NU = pU(UU, FU);
+      return 1 === nU ? UU("achievements:toastBackfillOne", {
+        game: NU
+      }) : UU("achievements:toastBackfillMany", {
+        count: nU.toLocaleString(uU),
+        game: NU
+      })
     }
 
-    function aU(UU) {
-      var oU;
-      return null !== (oU = UU.difficulty) && void 0 !== oU ? oU : "easy"
+    function NU(UU, uU, FU) {
+      const tU = FU.amount.toLocaleString(uU);
+      return 1 === FU.amount ? UU(`achievements:reward_${FU.currency}_one`, {
+        count: tU
+      }) : UU(`achievements:reward_${FU.currency}_many`, {
+        count: tU
+      })
     }
 
-    function OU(UU) {
-      var oU;
-      return null !== (oU = UU.xp) && void 0 !== oU ? oU : DU[aU(UU)]
+    function dU(UU, uU, FU) {
+      let aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return FU <= 0 || null === (0, tU.h)(aU) ? null : UU("achievements:seasonPassXp", {
+        xp: FU.toLocaleString(uU)
+      })
     }
 
-    function JU(UU, oU) {
-      var yU;
-      if (!UU.reward || !Object.hasOwn(UU.achievements, oU)) return null;
-      const qU = UU.achievements[oU];
-      return {
-        currency: UU.reward.currency,
-        amount: null !== (yU = qU.reward) && void 0 !== yU ? yU : UU.reward.byDifficulty[aU(qU)]
-      }
+    function AU(UU, uU, FU, tU) {
+      const aU = dU(UU, uU, FU),
+        gU = null === aU ? [] : [aU];
+      for (const pU of tU) gU.push(NU(UU, uU, pU));
+      return gU
     }
 
-    function GU(UU, oU) {
-      var yU;
-      return null !== (yU = UU.counters[oU].kind) && void 0 !== yU ? yU : "sum"
+    function oU(UU, uU, FU, tU, aU) {
+      const gU = AU(UU, uU, FU, tU);
+      if (0 === gU.length) return null;
+      const nU = 1 === gU.length ? gU[0] : UU("achievements:claimAnd", {
+        first: gU.slice(0, -1).join(", "),
+        last: gU.at(-1)
+      });
+      return null === aU ? nU : UU("achievements:toastClaimIn", {
+        what: nU,
+        game: pU(UU, aU)
+      })
     }
 
-    function YU(UU) {
-      return Object.keys(UU.achievements).filter((oU => !UU.achievements[oU].retired))
+    function WU(UU, uU) {
+      return UU(`achievements:difficulty_${uU}`)
     }
 
-    function QU(UU, oU) {
-      return Object.keys(UU.achievements).filter((yU => {
-        var qU;
-        return (null === (qU = UU.achievements[yU].progress) || void 0 === qU ? void 0 : qU.counter) === oU
-      })).sort(((oU, yU) => UU.achievements[oU].progress.target - UU.achievements[yU].progress.target))
+    function KU(UU, uU) {
+      return uU.hidden ? UU("achievements:secretTitle") : uU.definition.title
     }
 
-    function AU(UU, oU) {
-      return QU(UU, oU).filter((oU => !UU.achievements[oU].retired))
+    function xU(UU, uU) {
+      return UU("achievements:tier", {
+        tier: `${uU.index}/${uU.count}`
+      })
     }
 
-    function HU(UU) {
-      const oU = [];
-      for (const yU in UU.counters) {
-        const qU = AU(UU, yU);
-        qU.length >= 2 && oU.push({
-          counter: yU,
-          ids: qU
+    function LU(UU, uU) {
+      return uU.hidden ? uU.definition.hint ? UU("achievements:secretHint", {
+        hint: uU.definition.hint
+      }) : "" : uU.definition.description
+    }
+
+    function eU(UU, uU) {
+      return null !== uU.unlockedAt || uU.hidden || null === uU.progressLimit ? null : UU(`achievements:progressLimit_${uU.progressLimit}`)
+    }
+
+    function bU(UU, uU, FU) {
+      const tU = UU(`achievements:rarity_${FU.tier}`);
+      if (FU.percent > 0 && FU.percent < .1) return UU("achievements:rarityUnderTenth", {
+        tier: tU
+      });
+      const aU = FU.percent < 1 ? 1 : 0;
+      return UU("achievements:rarityLine", {
+        tier: tU,
+        percent: (Math.floor(FU.percent * 10 ** aU) / 10 ** aU).toLocaleString(uU, {
+          maximumFractionDigits: aU
         })
-      }
-      return oU
+      })
+    }
+
+    function qU(UU, uU) {
+      return new Date(1e3 * uU).toLocaleDateString(UU, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function CU(UU, uU, FU) {
+      return UU("achievements:levelProgress", {
+        value: FU.xpIntoLevel.toLocaleString(uU),
+        target: FU.xpForNextLevel.toLocaleString(uU),
+        next: (FU.level + 1).toLocaleString(uU)
+      })
     }
   },
-  39160: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU
+  39516: (UU, uU, FU) => {
+    const tU = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public games only","progressLimit_publicGamesNotCreative":"Public games only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, FU(1424).d)(tU)
+  },
+  39548: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => dU,
+      e: () => NU
     });
-    var qU = yU(39140),
-      RU = yU(39110);
-    const DU = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((UU => (0, qU.f)(RU.cb, UU)))
+    var tU = FU(39540);
+    const aU = ".",
+      gU = "#000000",
+      pU = tU.g - 2;
+
+    function nU(UU, uU, FU) {
+      const aU = (uU, FU) => uU >= 0 && uU < tU.g && FU >= 0 && FU < tU.g && UU(uU * tU.g + FU);
+      return aU(uU - 1, FU) || aU(uU + 1, FU) || aU(uU, FU - 1) || aU(uU, FU + 1)
+    }
+
+    function NU(UU) {
+      if (UU.grid.length !== pU || UU.grid.some((UU => UU.length !== pU))) throw new Error(`Item-style achievement icons are ${pU}\xd7${pU}`);
+      const uU = [gU],
+        FU = new Map;
+      for (const tU in UU.palette) {
+        const aU = UU.palette[tU].toLowerCase();
+        if (aU === gU) throw new Error("Item art has no pure black fill; the outline is the only black");
+        FU.set(tU, uU.length), uU.push(aU)
+      }
+      const NU = new Array(tU.g * tU.g).fill(-1);
+      for (let gU = 0; gU < pU; gU++)
+        for (let uU = 0; uU < pU; uU++) {
+          const pU = UU.grid[gU][uU];
+          if (pU === aU) continue;
+          const nU = FU.get(pU);
+          if (void 0 === nU) throw new Error(`Palette has no colour for "${pU}"`);
+          NU[(gU + 1) * tU.g + uU + 1] = nU
+        }
+      const dU = UU => NU[UU] > 0;
+      let AU = "";
+      for (let gU = 0; gU < tU.g; gU++)
+        for (let UU = 0; UU < tU.g; UU++) {
+          const uU = NU[gU * tU.g + UU];
+          uU > 0 ? AU += uU.toString(36) : nU(dU, gU, UU) ? AU += "0" : AU += aU
+        }
+      return {
+        palette: uU,
+        pixels: AU
+      }
+    }
+
+    function dU(UU) {
+      const uU = [];
+      for (const FU of UU.pixels) uU.push(FU === aU ? null : UU.palette[parseInt(FU, 36)]);
+      return uU
+    }
   }
 };
 Object.freeze(modules);

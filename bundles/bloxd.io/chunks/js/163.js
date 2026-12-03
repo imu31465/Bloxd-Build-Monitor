@@ -1,14 +1,14 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  8164: (UU, oU, yU) => {
-    yU.d(oU, {
-      encodeBinaryMessageWithMetricsCookies: () => RU
+  8337: (UU, uU, FU) => {
+    FU.d(uU, {
+      encodeBinaryMessageWithMetricsCookies: () => aU
     });
-    var qU = yU(2895);
+    var tU = FU(2944);
 
-    function RU(UU) {
-      return qU.h.toBuffer(UU)
+    function aU(UU) {
+      return tU.i.toBuffer(UU)
     }
   }
 };

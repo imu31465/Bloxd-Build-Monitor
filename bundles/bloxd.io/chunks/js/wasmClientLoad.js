@@ -1,180 +1,180 @@
-export const id = 76;
-export const ids = [76];
+export const id = 78;
+export const ids = [78];
 export const modules = {
-  39293: (UU, oU, yU) => {
-    async function qU(UU) {
-      const oU = await fetch(UU, {
+  39689: (UU, uU, FU) => {
+    async function tU(UU) {
+      const uU = await fetch(UU, {
         priority: "low"
       });
-      if (!oU.ok) throw new Error(`Fetching ${UU} failed: HTTP ${oU.status}`);
-      const yU = oU.body.getReader();
-      for (; !(await yU.read()).done;);
+      if (!uU.ok) throw new Error(`Fetching ${UU} failed: HTTP ${uU.status}`);
+      const FU = uU.body.getReader();
+      for (; !(await FU.read()).done;);
     }
-    yU.d(oU, {
-      e: () => qU
+    FU.d(uU, {
+      e: () => tU
     })
   },
-  44042: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      prefetchWasmClient: () => rU,
-      probeWebgl2AheadOfJoin: () => nU.O,
-      startJoinLoad: () => FU,
-      startLoadAheadOfJoin: () => lU
+  44477: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      prefetchWasmClient: () => GU,
+      probeWebgl2AheadOfJoin: () => AU.K,
+      startJoinLoad: () => CU,
+      startLoadAheadOfJoin: () => iU
     });
-    var qU = yU(2814),
-      RU = yU(38636),
-      DU = yU(44046),
-      VU = yU(1573),
-      kU = yU(38816),
-      MU = (yU(38924), yU(39293)),
-      ZU = yU(2716),
-      nU = yU(38811),
-      TU = yU(44057),
-      hU = yU(38774);
-    const PU = "[bloxd-wasm-client]";
-    let pU = null,
-      mU = null,
-      CU = null,
-      wU = null,
-      KU = null;
+    var tU = FU(2863),
+      aU = FU(39061),
+      gU = FU(44484),
+      pU = FU(1583),
+      nU = FU(39254),
+      NU = (FU(39350), FU(39689)),
+      dU = FU(2764),
+      AU = FU(39249),
+      oU = FU(44502),
+      WU = FU(39217);
+    const KU = "[bloxd-wasm-client]";
+    let xU = null,
+      LU = null,
+      eU = null,
+      bU = null,
+      qU = null;
 
-    function FU() {
-      return wU ??= (async () => {
+    function CU() {
+      return bU ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const UU = await (0, nU.K)();
+        const UU = await (0, AU.I)();
         if (null === UU) return;
-        if ((0, kU.r)(UU)) return (0, nU.S)("none"), void eU("none");
-        (0, nU.S)(UU.backend);
-        const oU = await UU.load();
-        eU(oU.name);
-        const yU = "unloaded" === (0, qU.v)();
-        if (yU && (0, nU.n)(), !await (0, TU.d)(oU)) return void console.warn(`${PU} the join's early wasm load failed: the boot loads the client itself`);
-        if (!yU) return;
-        const DU = (0, RU.j)(oU.name);
-        void 0 !== DU ? (0, VU.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(DU.ms)
+        if ((0, nU.r)(UU)) return (0, AU.L)("none"), void vU("none");
+        (0, AU.L)(UU.backend);
+        const uU = await UU.load();
+        vU(uU.name);
+        const FU = "unloaded" === (0, tU.A)();
+        if (FU && (0, AU.j)(), !await (0, oU.b)(uU)) return void console.warn(`${KU} the join's early wasm load failed: the boot loads the client itself`);
+        if (!FU) return;
+        const gU = (0, aU.l)(uU.name);
+        void 0 !== gU ? (0, pU.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(gU.ms)
         }, {
-          path: DU.path,
-          build: oU.name
-        }) : console.warn(`${PU} the join's wasm load left no record of how it compiled ${oU.name}`)
+          path: gU.path,
+          build: uU.name
+        }) : console.warn(`${KU} the join's wasm load left no record of how it compiled ${uU.name}`)
       })().catch((UU => {
-        console.warn(`${PU} the join's early wasm load did not start: the boot loads the client itself`, UU)
-      })), wU
+        console.warn(`${KU} the join's early wasm load did not start: the boot loads the client itself`, UU)
+      })), bU
     }
 
-    function eU(UU) {
-      null !== KU && (0, VU.logClientMeasurement)("wasm_compile_ahead", {
-        hit: KU === UU ? 1 : 0
+    function vU(UU) {
+      null !== qU && (0, pU.logClientMeasurement)("wasm_compile_ahead", {
+        hit: qU === UU ? 1 : 0
       }, {
-        guessed: KU,
+        guessed: qU,
         loaded: UU
       })
     }
 
-    function lU() {
+    function iU() {
       let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === CU) {
-        var oU;
-        const yU = null !== (oU = UU.joinStarted) && void 0 !== oU ? oU : () => !1;
-        CU = Promise.all([rU(UU), sU(yU)]).then((() => {}))
+      if (null === eU) {
+        var uU;
+        const FU = null !== (uU = UU.joinStarted) && void 0 !== uU ? uU : () => !1;
+        eU = Promise.all([GU(UU), sU(FU)]).then((() => {}))
       }
-      return CU
+      return eU
     }
 
     function sU(UU) {
-      return mU ??= (async () => {
+      return LU ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const oU = await (0, nU.j)();
-        null === oU || UU() || "unloaded" !== (0, qU.v)() || (KU = oU.name, await (0, RU.e)([oU, DU.i], "low"))
+        const uU = await (0, AU.e)();
+        null === uU || UU() || "unloaded" !== (0, tU.A)() || (qU = uU.name, await (0, aU.d)([uU, gU.h], "low"))
       })().catch((UU => {
-        console.warn(`${PU} the compile ahead of the join did not start: the join loads the client itself`, UU)
-      })), mU
+        console.warn(`${KU} the compile ahead of the join did not start: the join loads the client itself`, UU)
+      })), LU
     }
 
-    function rU() {
+    function GU() {
       let {
         joinStarted: UU = () => !1,
-        language: oU = ""
+        language: uU = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return pU ??= async function(UU, oU) {
+      return xU ??= async function(UU, uU) {
         if (!await async function(UU) {
             if (UU()) return !1;
-            let oU;
+            let uU;
             try {
-              var yU;
-              const UU = await fetch((0, ZU.e)("static/js/rnibpp.wasmJoinFiles.json"), {
-                ...ZU.b,
+              var FU;
+              const UU = await fetch((0, dU.g)("static/js/gn1nl.wasmJoinFiles.json"), {
+                ...dU.c,
                 priority: "low"
               });
-              if (UU.ok && /\bno-store\b/.test(null !== (yU = UU.headers.get("Cache-Control")) && void 0 !== yU ? yU : "")) return !1;
-              oU = await (0, ZU.i)(UU)
-            } catch (RU) {
-              return console.warn(`${PU} the join's chunk list did not load: the join downloads its chunks itself`, RU), !UU()
+              if (UU.ok && /\bno-store\b/.test(null !== (FU = UU.headers.get("Cache-Control")) && void 0 !== FU ? FU : "")) return !1;
+              uU = await (0, dU.j)(UU)
+            } catch (aU) {
+              return console.warn(`${KU} the join's chunk list did not load: the join downloads its chunks itself`, aU), !UU()
             }
             if (UU()) return !1;
-            const qU = document.createElement("link").relList.supports("prefetch");
-            for (const DU of oU) {
-              const UU = (0, ZU.e)(DU);
-              qU ? aU(UU) : (0, MU.e)(UU).catch((oU => {
-                console.warn(`${PU} prefetching ${UU} failed`, oU)
+            const tU = document.createElement("link").relList.supports("prefetch");
+            for (const gU of uU) {
+              const UU = (0, dU.g)(gU);
+              tU ? PU(UU) : (0, NU.e)(UU).catch((uU => {
+                console.warn(`${KU} prefetching ${UU} failed`, uU)
               }))
             }
             return !0
           }(UU)) return;
-        const yU = [(0, MU.e)((0, hU.e)())];
-        (0, hU.d)(oU) && yU.push((0, MU.e)((0, hU.h)()));
-        await Promise.all(yU)
-      }(UU, oU).catch((UU => {
-        console.warn(`${PU} the prefetch failed: the join downloads the client itself`, UU)
-      })), pU
+        const FU = [(0, NU.e)((0, WU.f)())];
+        (0, WU.b)(uU) && FU.push((0, NU.e)((0, WU.g)()));
+        await Promise.all(FU)
+      }(UU, uU).catch((UU => {
+        console.warn(`${KU} the prefetch failed: the join downloads the client itself`, UU)
+      })), xU
     }
 
-    function aU(UU) {
-      const oU = document.createElement("link");
-      oU.rel = "prefetch", oU.href = UU, UU.endsWith(".js") && (oU.crossOrigin = "anonymous"), document.head.appendChild(oU)
+    function PU(UU) {
+      const uU = document.createElement("link");
+      uU.rel = "prefetch", uU.href = UU, UU.endsWith(".js") && (uU.crossOrigin = "anonymous"), document.head.appendChild(uU)
     }
   },
-  44057: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => MU,
-      g: () => ZU
+  44502: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => NU,
+      c: () => dU
     });
-    var qU = yU(38636),
-      RU = yU(44046),
-      DU = yU(5744),
-      VU = yU(364),
-      kU = yU(38850);
-    async function MU(UU, oU) {
-      return await Promise.all([(0, DU.i)(void 0, !0), (0, VU.p)()]), (0, qU.k)(UU, RU.i, {
-        ...oU,
-        memoryMaximumBytes: (0, kU.m)()
+    var tU = FU(39061),
+      aU = FU(44484),
+      gU = FU(5891),
+      pU = FU(349),
+      nU = FU(39287);
+    async function NU(UU, uU) {
+      return await Promise.all([(0, gU.h)(void 0, !0), (0, pU.n)()]), (0, tU.n)(UU, aU.h, {
+        ...uU,
+        memoryMaximumBytes: (0, nU.k)()
       })
     }
-    async function ZU() {
-      return await (0, DU.i)(void 0, !0), (0, qU.n)((0, kU.m)())
+    async function dU() {
+      return await (0, gU.h)(void 0, !0), (0, tU.r)((0, nU.k)())
     }
   },
-  44055: (UU, oU, yU) => {
-    UU.exports = yU.p + "static/media/bloxd_wasm_models_bg.eac4ac6e45c06e6b18ec.wasm"
+  44494: (UU, uU, FU) => {
+    UU.exports = FU.p + "static/media/bloxd_wasm_models_bg.d95f50f492cc9c753087.wasm"
   },
-  44052: (UU, oU, yU) => {
-    UU.exports = yU.p + "static/media/bloxd_wasm_workers_bg.4eab48bab264e693fdc2.wasm"
+  44487: (UU, uU, FU) => {
+    UU.exports = FU.p + "static/media/bloxd_wasm_workers_bg.f09d5a15c676a44e9dc7.wasm"
   },
-  44046: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      i: () => qU
+  44484: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU,
+      h: () => tU
     });
-    const qU = {
+    const tU = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new yU.U(yU(44052))
+        return new FU.U(FU(44487))
       }
     };
-    const RU = {
+    const aU = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new yU.U(yU(44055))
+        return new FU.U(FU(44494))
       }
     }
   }

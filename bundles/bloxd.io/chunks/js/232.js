@@ -1,83 +1,65 @@
 export const id = 232;
-export const ids = [232, 233];
+export const ids = [232];
 export const modules = {
-  36243: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      reportJsMainStall: () => kU,
-      resetJsMainStallReport: () => MU
+  36504: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      compilePagePack: () => AU,
+      prefetchCompiler: () => NU,
+      reconcileHint: () => dU
     });
-    var qU = yU(36248),
-      RU = yU(2150),
-      DU = yU(36256);
-    let VU = !1;
+    var tU = FU(8287),
+      aU = FU(8323),
+      gU = FU(4628),
+      pU = FU(8314),
+      nU = FU(8318);
 
-    function kU(UU, oU, yU, kU) {
-      VU || (VU = !0, (0, RU.reportClientError)("wasm_load", (0, DU.e)(UU, oU, yU, kU, (0, DU.g)()), "JS-mainStall", !0, qU.CAPPED_COUNTS_VISIT_CAP))
+    function NU() {
+      (0, tU.loadPageShaderPackCompiler)()
     }
-
-    function MU() {
-      VU = !1
+    async function dU() {
+      const UU = await (0, tU.loadPageShaderPackCompiler)();
+      await (UU ? (0, aU.reconcileStoredShaderPackHint)(UU) : (0, aU.forgetShaderPackActiveHint)())
     }
-  },
-  36256: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => kU,
-      g: () => VU
-    });
-    var qU = yU(295),
-      RU = yU(138),
-      DU = yU(36258);
-
-    function VU() {
-      var UU, oU, yU;
-      return null !== (UU = (0, qU.m)(null !== (oU = null === (yU = (0, RU.k)()) || void 0 === yU ? void 0 : yU.renderer) && void 0 !== oU ? oU : null, (0, RU.h)())) && void 0 !== UU ? UU : "unknown"
+    async function AU(UU) {
+      var uU;
+      const FU = await (0, tU.loadPageShaderPackCompiler)();
+      if (!FU) return {
+        status: "none"
+      };
+      const NU = await (0, nU.withCurrentPreset)(UU, FU);
+      let dU = null;
+      const AU = () => dU ??= FU.Jm((0, aU.storedShaderPackFiles)(NU), (0, gU.shaderPackTextures)()),
+        oU = await (0, pU.e)(NU, FU, AU),
+        WU = (0, aU.storedPackOutcome)(oU, FU);
+      if ("none" === WU.kind || void 0 !== (null === (uU = UU.validation) || void 0 === uU ? void 0 : uU.failedInGame)) return {
+        status: "none"
+      };
+      const KU = AU();
+      if ("blocked" === WU.kind) return {
+        status: "blocked",
+        messageKey: WU.messageKey,
+        variants: 0 === KU.errors.length ? KU.variants : null
+      };
+      if (KU.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", KU.errors), {
+        status: "none"
+      };
+      const {
+        name: xU,
+        keepCircleShadows: LU
+      } = oU.manifest, eU = (0, nU.isShaderPackPreset)(oU.preset) ? oU.preset : void 0;
+      return {
+        status: "active",
+        pack: {
+          name: xU,
+          variants: KU.variants,
+          keepCircleShadows: !0 === LU,
+          ...eU && {
+            preset: eU,
+            presetCopy: oU
+          }
+        }
+      }
     }
-
-    function kU(UU, oU, yU, qU, RU) {
-      const VU = null === oU ? "untimed" : `${Math.round(oU)} ms`;
-      return `frames stalled, ${yU}, gpu ${(0,DU.d)(RU)}, blocking ${VU}, drawn ${Math.round(UU)} ms apart, timers ${qU.timers}, timer gap ${Math.round(qU.longestGapMs)} ms`
-    }
-  },
-  36248: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      CAPPED_COUNTS_VISIT_CAP: () => DU,
-      reportCappedWasmFailure: () => MU,
-      reportUncappedWasmFailure: () => kU,
-      reportWasmCrash: () => RU,
-      reportWasmFailure: () => VU
-    });
-    var qU = yU(2150);
-
-    function RU(UU) {
-      (0, qU.reportClientError)("wasm_load", UU.message, UU.code)
-    }
-    const DU = qU.MAX_ERRORS_PER_VISIT - 4;
-
-    function VU(UU, oU, yU, RU) {
-      (0, qU.reportClientError)(UU, oU, yU, !1, qU.MAX_ERRORS_PER_VISIT, {
-        context: RU
-      })
-    }
-
-    function kU(UU, oU, yU, RU) {
-      (0, qU.reportClientError)(UU, oU, yU, !1, 1 / 0, {
-        context: RU
-      })
-    }
-
-    function MU(UU, oU, yU, RU) {
-      (0, qU.reportClientError)(UU, oU, yU, !1, DU, {
-        context: RU
-      })
-    }
-  },
-  36258: (UU, oU, yU) => {
-    function qU(UU) {
-      return String(UU).replace(/\d/g, (UU => String.fromCharCode(97 + Number(UU))))
-    }
-    yU.d(oU, {
-      d: () => qU
-    })
   }
 };
 Object.freeze(modules);

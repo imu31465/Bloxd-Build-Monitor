@@ -1,897 +1,228 @@
 export const id = 242;
-export const ids = [242, 270];
+export const ids = [242];
 export const modules = {
-  38654: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      capturePreviewPicture: () => SU,
-      holdPreviewsLow: () => VU.g,
-      openLiveFigure: () => jU,
-      pageRenderBackend: () => zU.D,
-      rasterNametag: () => EU
+  36762: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      MAX_BLOCK_ID: () => tU,
+      armourReductionOf: () => XU,
+      clipSizeOf: () => MU,
+      creativeAltNames: () => pu,
+      creativeCategoryOf: () => VU,
+      creativeItemCategories: () => nU,
+      creativeItemCategoryIcons: () => NU,
+      creativeItemIds: () => YU,
+      descriptionOf: () => IU,
+      displayNameOf: () => rU,
+      dropsNothing: () => lU,
+      enchantmentPerksOf: () => mU,
+      gunTypeOf: () => fU,
+      harvestsNullLevelOf: () => OU,
+      isDevOnlyItem: () => Fu,
+      itemIsDisabled: () => au,
+      itemTypeNameOf: () => BU,
+      itemTypeOf: () => kU,
+      rootMetaDescOf: () => HU,
+      scopeTypeOf: () => RU,
+      showInCreativeInvenOf: () => tu,
+      showOnlyInCreativeCategory: () => uu,
+      showOnlyInCreativeSearch: () => Uu,
+      showsAimingUi: () => TU
     });
-    var qU = yU(1493),
-      RU = yU(3990),
-      DU = yU(36501),
-      VU = yU(38659),
-      kU = yU(38664),
-      MU = yU(4317),
-      ZU = yU(38666),
-      nU = yU(38671),
-      TU = yU(38765),
-      hU = yU(5333);
-    var PU = yU(5358);
-    var pU = yU(5342);
-    const mU = new(yU(38802).d)(new URL(yU.p + yU.u(43), yU.b), {
-      name: "figurePictureWorker",
-      type: "module"
-    });
-    var CU = yU(921),
-      wU = yU(99);
-    const KU = 3e4,
-      FU = 1e4;
-    let eU = null,
-      lU = !1,
-      sU = 0;
-    const rU = new Map;
-    const aU = !1;
-
-    function OU() {
-      return !lU && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, wU.isWebKit)()
-    }
-
-    function JU(UU) {
-      var oU;
-      lU || console.warn(`[loading-character] pictures are taken on the page, as their worker ${UU}`), lU = !0, null === (oU = eU) || void 0 === oU || oU.then((UU => {
-        UU.terminate()
-      }), (() => {})), eU = null;
-      for (const yU of rU.values()) yU("failed");
-      rU.clear()
-    }
-
-    function GU() {
-      return eU ??= (async () => {
-        const UU = await async function() {
-          return await mU.ready(), mU.start()
-        }(), oU = new Promise(((oU, yU) => {
-          UU.onmessage = yU => {
-            var qU;
-            let {
-              data: RU
-            } = yU;
-            "started" !== RU.type ? "failed" !== RU.type ? (null === (qU = rU.get(RU.id)) || void 0 === qU || qU(RU.url), rU.delete(RU.id)) : JU(`failed a picture (${RU.message})`) : oU(UU)
-          }, UU.onerror = UU => {
-            UU.preventDefault();
-            const oU = UU.message || "its script did not load or run";
-            JU(`stopped (${oU})`), yU(new Error(oU))
-          }
-        }));
-        return (0, CU.i)(oU, KU, `did not start in ${KU/1e3} s`).catch((oU => {
-          throw UU.terminate(), oU
-        }))
-      })(), eU
-    }
-    const YU = 480,
-      QU = {
-        page: "bloxd-figure-picture-page",
-        snapshot: "bloxd-figure-picture-snapshot",
-        worker: "bloxd-figure-picture-worker",
-        keep: "bloxd-figure-picture-keep"
+    const tU = 8629,
+      aU = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$MD4/TD4T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('M%%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333[C-'PK2%QK2%%%%%%%%%'E8N7%IC%FC%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%E+'%)%%)&)&)%'%%%%%%PN2)%UC22^,T,%%%[-%%%%%%%%%%%DI1+EI1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%NI2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-^O1%aR2+S$KQ2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%VP1%%%%%I_1+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%aN/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++[M2%%%%%%NL2IU$C$C$C$SO$RN$C$C$Y_0%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%RN6QX(%%%%%%%%%%%%%%%%",
+      gU = "S-$SW$$R&$bK2$)$'$)$4$)$X*$I6$-$%$%$PH1$EI1$%%%$]5$b7$aL4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$^C1$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$cZ3$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$QF-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$PF1$[O2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$NI2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$^T1%%%S@&%'%'%'%'%%HZ0$C$$C$$C$$SO$$RN$$C$$C$$^_0%/%",
+      pU = "Crafting Table|Cauldron|Sign|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
+      nU = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
+      NU = {
+        building: "Stone Bricks",
+        colours: "Magenta Wool",
+        nature: "Grass Block",
+        decoration: "Lantern",
+        utility: "Workbench",
+        tools: "Iron Pickaxe",
+        combat: "Iron Sword",
+        food: "Apple",
+        mobs: "Pig Spawn Orb",
+        materials: "Iron Bar",
+        worldTools: "Code Block"
       };
+    var dU = FU(5294),
+      AU = FU(5300);
+    const oU = Object.freeze([]);
 
-    function AU(UU, oU) {
-      try {
-        performance.measure(UU, {
-          start: oU,
-          end: performance.now()
-        })
-      } catch {}
-    }
-
-    function HU(UU) {
-      const oU = Math.min(UU.width, Math.round(UU.height * hU.e));
-      return {
-        canvas: UU,
-        x: Math.round((UU.width - oU) / 2),
-        width: oU
+    function WU(UU) {
+      let uU = null;
+      return FU => {
+        var tU;
+        return uU ??= (0, AU.z)(UU, 10201), null !== (tU = uU[FU]) && void 0 !== tU ? tU : 0
       }
     }
 
-    function bU(UU, oU, yU, qU) {
-      return new Promise((RU => {
-        let DU = !1;
-        const kU = qU => {
-          (0, VU.c)((() => {
-            if (!oU() || !UU.isConnected) return void RU();
-            const VU = HU(UU),
-              MU = xU(VU);
-            if (null === MU) return void RU();
-            const ZU = yU.wanted(MU.height);
-            if ("take" !== ZU) return "TT" === ZU && yU.TT(), void RU();
-            const nU = (0, pU.p)(),
-              TU = () => {
-                qU > 1 && oU() ? kU(qU - 1) : RU()
-              },
-              hU = UU => {
-                const oU = performance.now();
-                yU.taken(UU, MU.height, nU), AU(QU.keep, oU)
-              },
-              PU = performance.now(),
-              mU = !DU && yU.offThread() && aU && OU() ? function(UU, oU) {
-                const {
-                  canvas: yU,
-                  x: qU,
-                  width: RU
-                } = UU;
-                try {
-                  if ((0, wU.isBlink)()) {
-                    const UU = {
-                      resizeWidth: oU.width,
-                      resizeHeight: oU.height,
-                      resizeQuality: "low"
-                    };
-                    return createImageBitmap(yU, qU, 0, RU, yU.height, UU).then((UU => ({
-                      bitmap: UU,
-                      crop: {
-                        x: 0,
-                        width: UU.width
-                      }
-                    })))
-                  }
-                  return createImageBitmap(yU).then((UU => ({
-                    bitmap: UU,
-                    crop: {
-                      x: qU,
-                      width: RU
-                    }
-                  })))
-                } catch {
-                  return null
-                }
-              }(VU, MU) : null;
-            if (null === mU) {
-              const UU = NU(VU);
-              return AU(QU.page, PU), null === UU ? void TU() : (hU(UU), void RU())
-            }
-            AU(QU.snapshot, PU);
-            (async () => {
-              let UU;
-              try {
-                UU = await mU
-              } catch {
-                return DU = !0, void TU()
-              }
-              const oU = await async function(UU, oU, yU, qU) {
-                let RU = null;
-                if (!lU) try {
-                  RU = await GU()
-                } catch (ZU) {
-                  JU(`did not start (${String(ZU)})`)
-                }
-                if (null === RU || lU) return UU.close(), "failed";
-                const DU = ++sU,
-                  VU = new Promise((UU => {
-                    rU.set(DU, UU)
-                  })),
-                  kU = {
-                    type: "picture",
-                    id: DU,
-                    bitmap: UU,
-                    crop: oU,
-                    width: yU,
-                    height: qU
-                  };
-                try {
-                  RU.postMessage(kU, [UU])
-                } catch (ZU) {
-                  return rU.delete(DU), UU.close(), JU(`refused a picture (${String(ZU)})`), "failed"
-                }
-                const MU = `did not answer in ${FU/1e3} s`;
-                return (0, CU.i)(VU, FU, MU).catch((() => (JU(MU), "failed")))
-              }(UU.bitmap, UU.crop, MU.width, MU.height).catch((() => "failed"));
-              AU(QU.worker, PU), null !== oU && "failed" !== oU ? (hU(oU), RU()) : TU()
-            })()
-          }))
-        };
-        kU(qU)
-      }))
+    function KU(UU, uU, FU) {
+      const tU = WU(UU);
+      let aU = null,
+        gU = [];
+      return UU => {
+        const pU = tU(UU);
+        if (0 !== pU) return null === aU && (aU = uU.split(AU.s), gU = new Array(aU.length)), gU[pU - 1] ??= FU(aU[pU - 1])
+      }
     }
 
     function xU(UU) {
-      let {
-        canvas: oU,
-        width: yU
-      } = UU;
-      if (0 === yU || 0 === oU.height) return null;
-      const qU = Math.min(1, YU / oU.height);
-      return {
-        width: Math.max(1, Math.round(yU * qU)),
-        height: Math.max(1, Math.round(oU.height * qU))
-      }
+      return UU
     }
 
-    function NU(UU) {
-      const oU = xU(UU);
-      if (null === oU) return null;
-      const {
-        canvas: yU,
-        x: qU,
-        width: RU
-      } = UU, DU = document.createElement("canvas");
-      DU.width = oU.width, DU.height = oU.height;
-      const VU = DU.getContext("2d", {
-        willReadFrequently: !0
-      });
-      return VU ? (VU.drawImage(yU, qU, 0, RU, yU.height, 0, 0, DU.width, DU.height), function(UU) {
-        for (let oU = 3; oU < UU.length; oU += 4)
-          if (0 !== UU[oU]) return !0;
-        return !1
-      }(VU.getImageData(0, 0, DU.width, DU.height).data) ? DU.toDataURL("image/webp", .85) : null) : null
+    function LU(UU) {
+      return UU === AU.h ? null : (0, AU.C)(UU)
     }
-    var zU = yU(38811);
-    const vU = 16,
-      tU = {
-        minGapMs: 250,
-        now: () => performance.now(),
-        skip: VU.v
-      },
-      gU = 30,
-      LU = 1e4,
-      IU = kU.c * hU.e / hU.d,
-      BU = 40;
+    const eU = KU("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,;$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##W$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', LU),
+      bU = KU("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$,S%#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#)$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", LU),
+      qU = new Map,
+      CU = new Map;
+    let vU = -1;
 
-    function jU(UU, oU, yU, ZU) {
-      let nU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
-        dx: 0,
-        dy: 0
-      });
-      const TU = DU.f.openCharacter(UU, "player");
-      let hU = !1,
-        pU = !1,
-        mU = null;
-      const CU = {
-        alpha: DU.b.player.yaw,
-        beta: DU.b.player.pitch
-      };
-      let wU = CU,
-        KU = null;
-      const FU = () => {
-          var UU;
-          null === (UU = KU) || void 0 === UU || UU(), KU = null
-        },
-        eU = (UU, oU) => {
-          wU = (0, MU.f)(wU, UU, oU), TU.setOrbit({
-            yaw: wU.alpha,
-            pitch: wU.beta
-          })
-        };
-      let lU = null,
-        sU = null;
-      const rU = (UU, oU) => {
-          (0, PU.i)((() => hU ? {
-            dx: 0,
-            dy: 0
-          } : UU()), ((UU, oU) => {
-            hU || eU(UU, oU)
-          }), VU.c, (() => {
-            hU || oU()
-          }))
-        },
-        aU = async () => {
-          const UU = TU.dev.canvas(),
-            oU = await (qU = () => UU.isConnected && function(UU) {
-              const oU = uU(HU(UU), vU);
-              return null !== oU && XU(oU.pixels)
-            }(UU), RU = VU.c, DU = () => !hU && TU.isReady(), kU = tU, new Promise((UU => {
-              let oU = Number.NEGATIVE_INFINITY;
-              const yU = () => {
-                RU((() => {
-                  try {
-                    if (!DU()) return void UU(!1);
-                    if (kU.skip()) return void UU(!0);
-                    const RU = kU.now();
-                    if (RU - oU >= kU.minGapMs && (oU = RU, qU())) return void UU(!0);
-                    yU()
-                  } catch (RU) {
-                    console.warn("[loading-character] couldn't read a figure's frame", RU), UU(!1)
-                  }
-                }))
-              };
-              yU()
-            })));
-          var qU, RU, DU, kU;
-          return !oU || hU || pU || (pU = !0, rU(nU, (() => {
-            pU && yU(!0)
-          }))), oU
-        };
-      return TU.ready.then((() => {
-        if (hU) return !1;
-        for (const VU of qU.u) {
-          var UU;
-          TU.setCosmetic(VU, null !== (UU = oU.cosmetics[VU]) && void 0 !== UU ? UU : (0, RU.d)(VU))
-        }
-        const yU = Promise.all(qU.u.map((UU => TU.untilDrawn(UU)))).then((() => !0)),
-          DU = new Promise((UU => {
-            setTimeout((() => {
-              (0, VU.c)((() => {
-                UU(!1)
-              }))
-            }), LU)
-          }));
-        return Promise.race([yU, DU])
-      })).then((async UU => {
-        if (!hU && TU.isReady() && await aU() && UU) return bU(TU.dev.canvas(), (() => !hU && TU.isReady()), ZU, gU)
-      })).catch((UU => {
-        console.warn("[loading-character] a figure couldn't draw", UU)
-      })), {
-        resize: (UU, oU) => {
-          const qU = (0, kU.e)(UU, oU, window.devicePixelRatio, void 0, IU),
-            RU = null !== mU && (mU[0] !== qU[0] || mU[1] !== qU[1]);
-          mU = qU, TU.resize(UU, oU, IU), RU && pU && (pU = !1, yU(!1), aU())
-        },
-        turn: (UU, oU) => {
-          FU(), !hU && TU.isReady() && eU(UU, oU)
-        },
-        settle: UU => {
-          if (FU(), hU || !TU.isReady()) return;
-          const oU = wU,
-            yU = {
-              alpha: (0, PU.e)(wU.alpha, CU.alpha),
-              beta: CU.beta
-            },
-            qU = performance.now();
-          let RU = 0;
-          const DU = () => {
-            const VU = (performance.now() - qU) / UU;
-            wU = (0, PU.f)(oU, yU, VU), TU.setOrbit({
-              yaw: wU.alpha,
-              pitch: wU.beta
-            }), RU = VU < 1 ? requestAnimationFrame(DU) : 0
-          };
-          RU = requestAnimationFrame(DU), KU = () => {
-            cancelAnimationFrame(RU)
-          }
-        },
-        stopSettle: FU,
-        showTurned: rU,
-        readHitMask: () => {
-          var UU;
-          null === (UU = sU) || void 0 === UU || UU();
-          const oU = UU => {
-            sU = (0, VU.c)((() => {
-              sU = null;
-              const yU = TU.dev.canvas(),
-                qU = !hU && TU.isReady() && yU.isConnected ? function(UU) {
-                  const oU = uU({
-                    canvas: UU,
-                    x: 0,
-                    width: UU.width
-                  }, BU);
-                  if (null === oU || !XU(oU.pixels)) return null;
-                  const yU = new Uint8Array(oU.cols * oU.rows);
-                  for (let qU = 0; qU < yU.length; qU++) yU[qU] = 0 !== oU.pixels[4 * qU + 3] ? 1 : 0;
-                  return {
-                    cols: oU.cols,
-                    rows: oU.rows,
-                    drawn: yU
-                  }
-                }(yU) : null;
-              null !== qU ? lU = qU : UU > 1 && !hU && oU(UU - 1)
-            }))
-          };
-          oU(gU)
-        },
-        hitMask: () => lU,
-        close: () => {
-          var UU;
-          hU = !0, FU(), null === (UU = sU) || void 0 === UU || UU(), TU.close()
-        }
-      }
+    function iU(UU, uU, FU) {
+      vU !== (0, dU.i)() && (vU = (0, dU.i)(), qU.clear(), CU.clear());
+      let tU = UU.get(uU);
+      return void 0 === tU && (tU = FU(), void 0 !== tU && UU.set(uU, tU)), tU
     }
+    const sU = KU("_$XP+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$G%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", xU),
+      GU = KU("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%G&$^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(G%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", xU),
+      PU = KU(".__+#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
+      hU = KU("&WQ+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
+      EU = KU(">__+#%#)$)%9$", "none|sniper", xU),
+      yU = KU("*__+#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", xU),
+      cU = WU("]%SX+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
+      zU = WU("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$"),
+      JU = KU("$KQ+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (UU => "" === UU ? null : Number(UU))),
+      SU = KU("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$0V*#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (UU => UU.split(AU.o).join(AU.s))),
+      ZU = KU(",XP+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (UU => Object.freeze(UU.split(",")))),
+      jU = KU(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*<U$#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", xU),
+      QU = KU("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'X=%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#", "6|2|8|10|17|9|32", Number);
 
-    function SU(UU, oU) {
-      return new Promise((yU => {
-        const qU = RU => {
-          (0, VU.c)((() => {
-            if (!oU()) return void yU(null);
-            const DU = UU.isConnected ? NU(HU(UU)) : null;
-            null !== DU || RU <= 1 || !UU.isConnected ? yU(DU) : qU(RU - 1)
-          }))
-        };
-        qU(gU)
+    function rU(UU) {
+      const uU = eU(UU);
+      return null !== uU ? uU : iU(qU, UU, (() => {
+        const uU = (0, dU.f)(UU);
+        return void 0 === uU ? void 0 : (0, AU.F)(uU)
       }))
     }
-    let dU = null;
 
-    function uU(UU, oU) {
-      let {
-        canvas: yU,
-        x: qU,
-        width: RU
-      } = UU;
-      if (0 === RU || 0 === yU.height) return null;
-      if (dU ??= document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        }), null === dU) return null;
-      const DU = dU.canvas;
-      DU.height = Math.min(yU.height, oU), DU.width = Math.max(1, Math.round(RU * DU.height / yU.height));
-      const VU = dU;
-      return VU.imageSmoothingQuality = "high", VU.drawImage(yU, qU, 0, RU, yU.height, 0, 0, DU.width, DU.height), {
-        cols: DU.width,
-        rows: DU.height,
-        pixels: VU.getImageData(0, 0, DU.width, DU.height).data
-      }
-    }
-
-    function XU(UU) {
-      for (let oU = 3; oU < UU.length; oU += 4)
-        if (0 !== UU[oU]) return !0;
-      return !1
-    }
-    async function EU(UU) {
-      var oU;
-      await TU.k.load();
-      const yU = {
-          name: UU.name,
-          info: null,
-          colour: null !== (oU = UU.nameColour) && void 0 !== oU ? oU : "default",
-          ranks: UU.ranks,
-          effects: [],
-          health: null,
-          SV: null,
-          hideNameSeed: null,
-          player: !UU.isYou && void 0 === UU.relation
-        },
-        qU = document.createElement("canvas");
-      qU.getContext("2d", {
-        willReadFrequently: !0
-      });
-      const [RU, DU] = (0, nU.d)((0, nU.g)(ZU.b.Nametag, yU), qU, !0);
-      return 0 === RU || 0 === DU ? null : {
-        src: qU.toDataURL("image/png"),
-        width: RU,
-        height: DU
-      }
-    }
-  },
-  36505: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => kU,
-      d: () => RU,
-      e: () => TU
-    });
-    var qU = yU(1913);
-
-    function RU(UU) {
-      var oU;
-      return {
-        ...kU.store,
-        yaw: kU.store.yaw + (null !== (oU = qU.c[UU].previewYaw) && void 0 !== oU ? oU : 0)
-      }
-    }
-    const DU = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      VU = {
-        ...DU,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      kU = {
-        player: DU,
-        store: VU,
-        showcase: {
-          ...VU,
-          target: [0, 1.9, 0]
-        }
-      };
-
-    function MU(UU, oU) {
-      UU instanceof Promise ? UU.then(oU).catch((UU => {
-        console.error("Couldn't open the preview", UU)
-      })) : oU(UU)
-    }
-    class ZU {
-      constructor(UU) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, MU(UU, (UU => {
-          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
-        }))
-      }
-      show(UU) {
-        var oU;
-        this.view = UU, null === (oU = this.opened) || void 0 === oU || oU.show(UU)
-      }
-      resize(UU, oU) {
-        var yU;
-        this.size = {
-          width: UU,
-          height: oU
-        }, null === (yU = this.opened) || void 0 === yU || yU.resize(UU, oU)
-      }
-      close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
-      }
-    }
-    class nU {
-      constructor(UU) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), MU(UU, (UU => {
-          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(...this.size))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var UU, oU;
-        return null !== (UU = null === (oU = this.opened) || void 0 === oU ? void 0 : oU.isReady()) && void 0 !== UU && UU
-      }
-      setCosmetic(UU, oU) {
-        var yU;
-        null === (yU = this.opened) || void 0 === yU || yU.setCosmetic(UU, oU)
-      }
-      setNametag(UU) {
-        var oU;
-        null === (oU = this.opened) || void 0 === oU || oU.setNametag(UU)
-      }
-      playEmote(UU) {
-        var oU;
-        null === (oU = this.opened) || void 0 === oU || oU.playEmote(UU)
-      }
-      setOrbit(UU) {
-        var oU;
-        null === (oU = this.opened) || void 0 === oU || oU.setOrbit(UU)
-      }
-      resetCamera() {
-        var UU;
-        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
-      }
-      async untilDrawn(UU) {
-        var oU;
-        await this.ready, await (null === (oU = this.opened) || void 0 === oU ? void 0 : oU.untilDrawn(UU))
-      }
-      resize() {
-        for (var UU, oU = arguments.length, yU = new Array(oU), qU = 0; qU < oU; qU++) yU[qU] = arguments[qU];
-        this.size = yU, null === (UU = this.opened) || void 0 === UU || UU.resize(...yU)
-      }
-      close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
-      }
-    }
-    const TU = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(UU) {
-        this.host = UU
-      }
-      setDefaultHost(UU) {
-        this.makeDefault = UU
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(UU) {
-        return new ZU(this.current().openMob(UU))
-      }
-      openPet(UU) {
-        return new ZU(this.current().openPet(UU))
-      }
-      openMobLineup(UU) {
-        return new ZU(this.current().openMobLineup(UU))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(UU, oU) {
-        return new nU(this.current().openCharacter(UU, oU))
-      }
-    }
-  },
-  36501: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => qU.c,
-      d: () => qU.d,
-      f: () => qU.e
-    });
-    var qU = yU(36505);
-    class RU {
-      constructor(UU) {
-        this.load = UU, this.loaded = null, this.loading = null
-      }
-      run(UU) {
-        return null !== this.loaded ? UU(this.loaded) : (this.loading ??= this.load().then((UU => (this.loaded = UU, UU)), (UU => {
-          throw this.loading = null, UU
-        })), this.loading.then(UU))
-      }
-    }
-    class DU {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new RU((() => Promise.all([yU.e(90), yU.e(290), yU.e(289), yU.e(315), yU.e(121), yU.e(316), yU.e(94), yU.e(91), yU.e(95), yU.e(313), yU.e(92), yU.e(93), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(338), yU.e(286), yU.e(302), yU.e(318), yU.e(321), yU.e(97), yU.e(280), yU.e(120), yU.e(292), yU.e(222), yU.e(138), yU.e(96), yU.e(185)]).then((() => yU(44437))))), this.characterScene = new RU((() => Promise.all([yU.e(90), yU.e(290), yU.e(289), yU.e(315), yU.e(121), yU.e(316), yU.e(94), yU.e(91), yU.e(95), yU.e(313), yU.e(92), yU.e(93), yU.e(323), yU.e(317), yU.e(322), yU.e(320), yU.e(312), yU.e(338), yU.e(176), yU.e(286), yU.e(302), yU.e(318), yU.e(321), yU.e(97), yU.e(239), yU.e(280), yU.e(120), yU.e(292), yU.e(222), yU.e(138), yU.e(267), yU.e(96), yU.e(303), yU.e(184)]).then((() => yU(44542)))))
-      }
-      openMob(UU) {
-        return this.mobScene.run((oU => oU.openMobPreview(UU)))
-      }
-      openPet(UU) {
-        return this.mobScene.run((oU => oU.openPetPreview(UU)))
-      }
-      openMobLineup(UU) {
-        return this.mobScene.run((oU => oU.openMobLineupPreview(UU)))
-      }
-      openCharacter(UU, oU) {
-        return this.characterScene.run((yU => yU.openCharacterPreview(UU, oU)))
-      }
-    }
-    qU.e.setDefaultHost((() => new DU))
-  },
-  38664: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU,
-      e: () => DU
-    });
-    const qU = 4e5,
-      RU = 2;
-
-    function DU(UU, oU, yU) {
-      let [DU, VU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, oU], kU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : qU, MU = Math.min(Number.isFinite(yU) && yU > 0 ? yU : 1, RU);
-      const ZU = Math.max(0, DU, UU) * Math.max(0, VU, oU) * MU * MU;
-      return ZU > kU && (MU *= Math.sqrt(kU / ZU)), [Math.max(1, Math.floor(Math.max(0, UU) * MU)), Math.max(1, Math.floor(Math.max(0, oU) * MU))]
-    }
-  },
-  38659: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU,
-      g: () => nU,
-      i: () => PU,
-      j: () => TU,
-      m: () => wU,
-      q: () => pU,
-      s: () => mU,
-      v: () => hU
-    });
-    const qU = 30,
-      RU = 4;
-    let DU = 0,
-      VU = !1,
-      kU = !1,
-      MU = Number.NEGATIVE_INFINITY,
-      ZU = [];
-
-    function nU() {
-      0 === DU && (VU = !1, kU = !1), DU++;
-      let UU = !1;
-      return () => {
-        UU || (UU = !0, DU--)
-      }
-    }
-
-    function TU(UU) {
-      UU && (kU = !0)
-    }
-
-    function hU() {
-      return kU
-    }
-
-    function PU(UU) {
-      VU = UU
-    }
-
-    function pU() {
-      return DU > 0
-    }
-
-    function mU(UU) {
-      return !(DU > 0 && (VU || UU - MU < 1e3 / qU - RU)) && (MU = UU, !0)
-    }
-
-    function CU(UU) {
-      return ZU.push(UU), () => {
-        ZU = ZU.filter((oU => oU !== UU))
-      }
-    }
-
-    function wU() {
-      if (0 === ZU.length) return;
-      const UU = ZU;
-      ZU = [];
-      for (const yU of UU) try {
-        yU()
-      } catch (oU) {
-        console.warn("[bloxd-previews] an after-draw callback threw", oU)
-      }
-    }
-  },
-  39029: (UU, oU, yU) => {
-    function qU(UU) {
-      return "fetch" === UU || "timeout" === UU || "integrity" === UU ? "download" : "browser"
-    }
-    yU.d(oU, {
-      d: () => RU,
-      e: () => MU,
-      g: () => nU,
-      j: () => kU,
-      l: () => VU,
-      o: () => ZU,
-      p: () => qU,
-      s: () => DU
-    });
-    const RU = "https://discord.gg/playbloxd";
-
-    function DU(UU, oU) {
-      return "download" === UU ? {
-        icon: "wifi",
-        title: "wasmScreens:downloadFailedTitle",
-        help: "wasmScreens:downloadFailedHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : "memory" === UU || "noContext" === UU || "graphicsLost" === UU ? {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
-        help: `wasmUnsupported:${UU}Help${oU?"App":""}`,
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : {
-        icon: "face-dizzy",
-        title: oU ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: oU ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === UU ? "noWebAssemblyHelp" : "help"),
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
-      }
-    }
-
-    function VU(UU, oU) {
-      return {
-        ...DU(UU, oU),
-        help: oU ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${UU}StillHelp`
-      }
+    function IU(UU) {
+      const uU = bU(UU);
+      return null !== uU ? uU : iU(CU, UU, (() => {
+        var uU;
+        return null !== (uU = (0, AU.D)(rU(UU))) && void 0 !== uU ? uU : void 0
+      }))
     }
 
     function kU(UU) {
-      return {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
-        help: "wasmScreens:noContextHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      }
+      return sU(UU)
     }
 
-    function MU(UU, oU) {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:crashTitle",
-        help: oU ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
-        helpValues: {
-          code: UU.code
-        },
-        discordLink: oU,
-        confirm: "general:reload",
-        cancel: "general:back"
-      }
+    function BU(UU) {
+      return GU(UU)
     }
 
-    function ZU() {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:turnstilePageTitle",
-        help: "wasmScreens:turnstilePageHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
-      }
+    function MU(UU) {
+      return PU(UU)
     }
 
-    function nU(UU, oU, yU) {
-      return {
-        icon: "wifi",
-        title: "wasmScreens:disconnectedTitle",
-        help: yU ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
-        helpValues: {
-          reason: UU.reason
-        },
-        discordLink: null === UU.name,
-        confirm: oU ? "general:reconnect" : UU.requiresRefresh ? "general:reload" : "general:ok",
-        cancel: null
-      }
+    function XU(UU) {
+      return hU(UU)
     }
-  },
-  38802: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU
-    });
-    const qU = {
-      wait: function(UU) {
-        return new Promise((oU => {
-          setTimeout(oU, UU)
-        }))
-      },
-      stallMs: 2e4
-    };
-    class RU {
-      constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qU;
-        this.url = UU, this.options = oU, this.timing = yU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+
+    function RU(UU) {
+      return EU(UU)
+    }
+
+    function fU(UU) {
+      return yU(UU)
+    }
+
+    function lU(UU) {
+      return 0 !== zU(UU)
+    }
+
+    function OU(UU) {
+      return JU(UU)
+    }
+
+    function TU(UU) {
+      return 0 !== cU(UU)
+    }
+
+    function HU(UU) {
+      const uU = SU(UU);
+      if (void 0 === uU || uU.startsWith(AU.r)) return null === uU || void 0 === uU ? void 0 : uU.slice(AU.r.length);
+      const FU = (0, dU.f)(UU);
+      return void 0 === FU ? void 0 : `${FU}${AU.s}${uU}`
+    }
+
+    function mU(UU) {
+      var uU;
+      return null !== (uU = ZU(UU)) && void 0 !== uU ? uU : oU
+    }
+    let wU = null;
+
+    function YU() {
+      if (null === wU) {
+        const UU = [],
+          uU = new AU.v(aU);
+        let FU = 0;
+        for (; !uU.done;) FU += (0, AU.G)(uU.next()), UU.push(FU);
+        wU = Object.freeze(UU)
       }
-      ready() {
-        if (null === this.fetched) {
-          const UU = new AbortController;
-          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((oU => (this.fetchAbort === UU && (this.fetchAbort = null), oU)))
+      return wU
+    }
+
+    function VU(UU) {
+      return jU(UU)
+    }
+
+    function DU(UU, uU) {
+      var FU;
+      return 0 !== ((null !== (FU = QU(UU)) && void 0 !== FU ? FU : 0) & uU)
+    }
+
+    function Uu(UU) {
+      return DU(UU, AU.d.OnlyInSearch)
+    }
+
+    function uu(UU) {
+      return DU(UU, AU.d.OnlyInCategory)
+    }
+
+    function Fu(UU) {
+      return DU(UU, AU.d.DevOnly)
+    }
+
+    function tu(UU) {
+      return !DU(UU, AU.d.HiddenByDefault) && void 0
+    }
+
+    function au(UU, uU, FU, tU) {
+      var aU;
+      const gU = null !== (aU = QU(UU)) && void 0 !== aU ? aU : 0;
+      return 0 !== (gU & AU.d.DisabledInPublicLobbies) && uU || 0 !== (gU & AU.d.DisabledInProduction) && !0 || !FU || !tU && 0 !== (gU & AU.d.DevOnly)
+    }
+    let gu = null;
+
+    function pu() {
+      if (null === gu) {
+        const UU = pU.split(AU.s),
+          uU = new Map,
+          FU = new AU.v(gU);
+        let tU = 0,
+          aU = 0;
+        for (; !FU.done;) {
+          tU += (0, AU.G)(FU.next());
+          const gU = FU.next();
+          uU.set(tU, Object.freeze(UU.slice(aU, aU + gU))), aU += gU
         }
-        return this.fetched
+        gu = uU
       }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(UU) {
-        for (let oU = 0;; oU++) {
-          const yU = new URL(this.url);
-          if (oU > 0 && yU.searchParams.set("cache-bust", `${Date.now()}-${oU}`), await this.fetchWhole(yU, UU)) return this.scriptUrl = yU, !0;
-          if (oU >= 3 || UU.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** oU), UU.aborted) return !1
-        }
-      }
-      async fetchWhole(UU, oU) {
-        const yU = new AbortController;
-        let qU;
-        const RU = () => {
-            clearTimeout(qU), qU = setTimeout((() => {
-              yU.abort()
-            }), this.timing.stallMs)
-          },
-          DU = () => {
-            yU.abort()
-          };
-        oU.addEventListener("abort", DU, {
-          once: !0
-        }), RU();
-        try {
-          var VU;
-          const oU = await fetch(UU, {
-            signal: yU.signal
-          });
-          if (!oU.ok) return !1;
-          const qU = null === (VU = oU.body) || void 0 === VU ? void 0 : VU.getReader();
-          if (!qU) return !1;
-          for (;;) {
-            const {
-              done: UU
-            } = await qU.read();
-            if (UU) return !0;
-            RU()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(qU), oU.removeEventListener("abort", DU)
-        }
-      }
+      return gu
     }
   }
 };

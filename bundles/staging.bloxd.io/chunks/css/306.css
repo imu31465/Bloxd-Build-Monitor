@@ -1,1558 +1,1613 @@
-.MatchStat {
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  flex-direction: column;
-  padding: .35rem .5rem
-}
-
-.MatchStat,
-.MatchStat b {
+.SecretSantaDistrictBanner {
   align-items: center;
-  display: flex
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-bottom: .18rem solid var(--district-colour);
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: color-mix(in srgb, var(--district-colour) 45%, #fff);
+  display: inline-flex;
+  font-size: 1.5em;
+  font-weight: 800;
+  gap: .45em;
+  line-height: 1.2;
+  margin-top: .4rem;
+  opacity: 0;
+  padding: .25rem .8rem .25rem .3rem;
+  pointer-events: none;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f;
+  white-space: nowrap
 }
 
-.MatchStat b {
-  gap: .3rem
+.SecretSantaDistrictBanner .svg-inline--fa,
+.SecretSantaDistrictBanner.svg-inline--fa {
+  paint-order: stroke fill
 }
 
-.MatchStat b.Gold {
-  color: #ffb914
+.SecretSantaDistrictBanner .svg-inline--fa path:only-of-type,
+.SecretSantaDistrictBanner.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
-.MatchStat span {
-  color: #cfcfcf;
-  font-size: .75rem;
-  text-transform: uppercase
+.SecretSantaDistrictBanner {
+  --district-colour: #a4a4a4
 }
 
-.MatchResultsTitle {
-  animation: MatchResultsTitlePop .5s cubic-bezier(.2, .8, .2, 1.2) both;
-  color: var(--result);
-  font-size: min(5.5rem, 12vw, 14vh);
-  letter-spacing: .06em;
-  line-height: 1;
-  text-transform: uppercase
+.SecretSantaDistrictBanner.District-gingerbreadLane {
+  --district-colour: #e8862f
+}
+
+.SecretSantaDistrictBanner.District-toyRow {
+  --district-colour: #3a7bd5
+}
+
+.SecretSantaDistrictBanner.District-iceRink {
+  --district-colour: #8ed8f8
+}
+
+.SecretSantaDistrictBanner.District-carousel {
+  --district-colour: #9c5bd1
+}
+
+.SecretSantaDistrictBanner.District-greatTree {
+  --district-colour: #2fa35a
+}
+
+.SecretSantaDistrictBanner.District-cocoaCorner {
+  --district-colour: #a8693f
+}
+
+.SecretSantaDistrictBanner.District-lanternWalk {
+  --district-colour: #e0414f
+}
+
+.SecretSantaDistrictBanner.District-marketGate {
+  --district-colour: #e8c547
+}
+
+.SecretSantaDistrictBanner.District-santasGrotto {
+  --district-colour: #eef1f6
+}
+
+.SecretSantaDistrictBanner {
+  animation-fill-mode: forwards;
+  animation-name: secretSantaDistrictBanner;
+  animation-timing-function: ease-out
 }
 
 @media(orientation:landscape)and (max-height:500px) {
-  .MatchResultsTitle {
-    font-size: min(3.6rem, 16vh)
+  .SecretSantaDistrictBanner {
+    font-size: 1.15em;
+    margin-top: .3rem
   }
 }
 
-@keyframes MatchResultsTitlePop {
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaDistrictBanner {
+    font-size: 1.15em;
+    margin-top: .3rem
+  }
+}
+
+.SecretSantaDistrictBanner .SecretSantaDistrictBannerIcon {
+  align-items: center;
+  background: color-mix(in srgb, var(--district-colour) 70%, #22283b);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: .85em;
+  height: 1.45em;
+  justify-content: center;
+  line-height: 1;
+  width: 1.45em
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .SecretSantaDistrictBanner {
+    animation-name: secretSantaDistrictBannerFade
+  }
+}
+
+@keyframes secretSantaDistrictBanner {
   0% {
     opacity: 0;
-    transform: scale(1.4)
-  }
-}
-
-.GameBackgroundScreen.MatchBoardOverlay {
-  z-index: 9
-}
-
-.MatchBoardOverlay {
-  background: rgba(26, 31, 46, .6);
-  box-sizing: border-box;
-  padding: max(var(--notchTop), .75rem) max(var(--notchRight), .75rem) max(var(--notchBottom), .75rem) max(var(--notchLeft), .75rem)
-}
-
-.MatchBoardOverlay .MatchBoard {
-  background: #22283b;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  font-size: 1.1rem;
-  max-height: 100%;
-  text-align: left;
-  width: min(58rem, 100%)
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardHeader {
-  align-items: center;
-  background: #303a59;
-  display: flex;
-  gap: 1rem;
-  padding: .4rem .4rem .4rem .9rem
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardHeader h2 {
-  align-items: center;
-  display: flex;
-  font-size: 1.3rem;
-  gap: .5em;
-  margin: 0;
-  white-space: nowrap
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardHeader .MatchBoardMeta {
-  color: #cfcfcf;
-  display: flex;
-  font-size: 1rem;
-  gap: 1rem;
-  margin-left: auto;
-  white-space: nowrap
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardHeader .ExitButton.MatchBoardClose {
-  flex: none
-}
-
-@media(pointer:coarse) {
-  .MatchBoardOverlay .MatchBoard .MatchBoardHeader .ExitButton.MatchBoardClose .NewButton {
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardColumns {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  min-height: 0;
-  overflow-y: auto;
-  scrollbar-color: #3c4b68 #22283b;
-  scrollbar-width: thin
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar {
-  height: 6px;
-  width: 6px
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-track {
-  background-color: #22283b
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardColumns::-webkit-scrollbar-thumb {
-  background-color: #3c4b68;
-  border-radius: 0
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardColumn+.MatchBoardColumn {
-  border-left: 1px solid #0f0f0f
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable {
-  border-collapse: collapse;
-  table-layout: fixed;
-  width: 100%
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable td,
-.MatchBoardOverlay .MatchBoard .MatchBoardTable th {
-  padding: .3em .6em;
-  text-align: right;
-  white-space: nowrap
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable td:first-child,
-.MatchBoardOverlay .MatchBoard .MatchBoardTable th:first-child {
-  text-align: left;
-  width: auto
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable td:not(:first-child),
-.MatchBoardOverlay .MatchBoard .MatchBoardTable th:not(:first-child) {
-  width: 2.6em
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable td:last-child,
-.MatchBoardOverlay .MatchBoard .MatchBoardTable th:last-child {
-  width: 3.6em
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th {
-  background: #2b3249;
-  color: #cfcfcf;
-  font-size: .8em
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th abbr {
-  text-decoration: none
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  font-size: 1.25em;
-  gap: .5em;
-  justify-content: space-between
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam b {
-  font-size: 1.3em
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable thead th .MatchBoardTeam .MatchBoardYou {
-  color: #cfcfcf
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable.Team thead th {
-  background: color-mix(in srgb, var(--team) 55%, #1a1f2e)
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr:nth-of-type(2n) {
-  background: rgba(57, 73, 128, .4)
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName {
-  color: #838383
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Dead .MatchBoardName .ProfilePicture {
-  filter: grayscale(1) brightness(.6)
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine {
-  background: rgba(255, 185, 20, .15);
-  box-shadow: inset .3rem 0 0 #ffb914
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable tbody tr.Mine .MatchBoardNameText {
-  color: #fcd373
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable td {
-  font-weight: 700
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName {
-  align-items: center;
-  display: flex;
-  gap: .5em;
-  min-width: 0
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .ProfilePicture {
-  flex: none
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNameText {
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardTable .MatchBoardName .MatchBoardNote {
-  color: #cfcfcf;
-  flex: none;
-  font-size: .75em
-}
-
-.MatchBoardOverlay .MatchBoard .MatchBoardFooter {
-  border-top: 1px solid #0f0f0f;
-  color: #a4a4a4;
-  display: flex;
-  font-size: .85rem;
-  gap: 1rem;
-  justify-content: space-between;
-  padding: .4rem .9rem
-}
-
-.LobbyStatusContainer {
-  display: flex;
-  justify-content: center;
-  left: 0;
-  pointer-events: none;
-  position: absolute;
-  right: 0;
-  top: .6rem;
-  z-index: 6
-}
-
-.LobbyStatusContainer .LobbyStatus {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  font-weight: 800;
-  gap: .35rem;
-  max-width: 60vw
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown,
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
-  align-items: center;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  display: flex
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown {
-  gap: .6rem;
-  padding: .2rem 1rem
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLabel {
-  color: #cfcfcf;
-  font-size: max(.85rem, 10px);
-  letter-spacing: .08em;
-  text-transform: uppercase
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime {
-  font-feature-settings: "tnum";
-  font-size: max(1.8rem, 18px);
-  font-variant-numeric: tabular-nums;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa,
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa path:only-of-type,
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.Soon {
-  color: #1dd06d
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
-  font-size: max(1rem, 11px);
-  gap: .8rem;
-  padding: .3rem .5rem
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyTeamHint {
-  color: #cfcfcf;
-  font-weight: 700;
-  min-width: 0;
-  text-align: center
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad {
-  align-items: center;
-  border: 2px solid transparent;
-  color: var(--team);
-  display: flex;
-  flex-shrink: 0;
-  gap: .4rem;
-  padding: .15rem .5rem;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa,
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa path:only-of-type,
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Mine {
-  background: #394980;
-  border-color: var(--team)
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .LobbyPadCount {
-  font-feature-settings: "tnum";
-  color: #fff;
-  font-variant-numeric: tabular-nums
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Full .LobbyPadCount {
-  color: #ff8a80
-}
-
-.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPlayers {
-  font-feature-settings: "tnum";
-  align-items: center;
-  display: flex;
-  font-variant-numeric: tabular-nums;
-  gap: .5rem;
-  padding: 0 .4rem
-}
-
-.MapVoteStrip {
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-sizing: border-box;
-  color: #fff;
-  font-size: max(1rem, 10px);
-  margin-bottom: calc(.6rem + var(--over-keys-lift, 0px));
-  pointer-events: auto;
-  width: min(48rem, 96vw)
-}
-
-.MapVoteStrip .MapVoteHeader {
-  align-items: center;
-  background: #394980;
-  display: flex;
-  gap: .7rem;
-  padding: .3rem .4rem .3rem .7rem
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteTitle {
-  font-weight: 800;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHint {
-  color: #cfcfcf;
-  flex: 1 1;
-  font-size: .85em;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHyper {
-  flex-shrink: 0;
-  font-size: .85em;
-  font-weight: 800;
-  margin-left: auto;
-  padding: .15rem .5rem;
-  white-space: nowrap
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHyper .HyperRankLogo {
-  filter: brightness(0) invert(1);
-  flex-shrink: 0;
-  margin-right: .35em
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHyper+.MapVoteHide {
-  margin-left: 0
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHide {
-  align-items: center;
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  color: #cfcfcf;
-  cursor: pointer;
-  display: flex;
-  flex-shrink: 0;
-  font: inherit;
-  font-weight: 700;
-  gap: .4rem;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0 0 0 auto;
-  padding: .2rem .5rem;
-  position: relative;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(pointer:coarse) {
-  .MapVoteStrip .MapVoteHeader .MapVoteHide:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-@media(hover:hover) {
-  .MapVoteStrip .MapVoteHeader .MapVoteHide:hover {
-    color: #fff
-  }
-}
-
-.MapVoteStrip .MapVoteHeader .MapVoteHide.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .MapVoteStrip .MapVoteHeader .MapVoteHide:active {
-    color: #fff
-  }
-}
-
-.MapVoteStrip.Touch {
-  container: vote-strip/inline-size;
-  font-size: max(1rem, 11px);
-  width: min(48rem, 38vw)
-}
-
-.MapVoteStrip.Touch .MapVoteHeader .MapVoteHint {
-  display: none
-}
-
-.MapVoteStrip.Touch .MapVoteHeader .MapVoteHide {
-  align-self: stretch;
-  min-height: 32px
-}
-
-.MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
-  flex-shrink: 1;
-  margin-right: .4rem;
-  min-height: 44px;
-  min-width: 0;
-  padding: 0 .7rem
-}
-
-.MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  text-wrap: pretty;
-  display: -webkit-box;
-  line-height: 1.1;
-  max-width: 13em;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  padding-block: 0;
-  text-align: start;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-@media(orientation:portrait) {
-  @container vote-strip (max-width: 30em) {
-    .MapVoteStrip.Touch .MapVoteHeader {
-      flex-wrap: wrap;
-      row-gap: max(1rem, 14px)
-    }
-
-    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper {
-      flex: 1 0 100%;
-      margin: 0 0 .3rem;
-      order: 1
-    }
-
-    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper .ButtonBody {
-      max-width: none
-    }
-
-    .MapVoteStrip.Touch .MapVoteHeader .MapVoteHyper+.MapVoteHide {
-      margin-left: auto
-    }
-  }
-}
-
-.MapVoteStrip.Touch .MapVoteCards {
-  gap: .4rem;
-  padding: .4rem
-}
-
-.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
-  aspect-ratio: 7/2
-}
-
-.MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
-  display: none
-}
-
-.MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
-  padding: .2rem .4rem
-}
-
-.MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
-  margin: 0 .4rem
-}
-
-.MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
-  min-height: 0;
-  padding: .15rem .4rem .25rem
-}
-
-.MapVoteStrip .MapVoteCards {
-  grid-gap: .5rem;
-  display: grid;
-  gap: .5rem;
-  grid-template-columns: repeat(var(--map-cards), minmax(0, 1fr));
-  padding: .5rem
-}
-
-.MapVoteStrip .MapVoteCard {
-  background: none;
-  background: rgba(57, 73, 128, .4);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-sizing: content-box;
-  color: inherit;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  min-width: 0;
-  overflow: hidden;
-  padding: 0;
-  position: relative;
-  text-align: inherit;
-  text-align: left;
-  text-shadow: inherit;
-  text-transform: inherit;
-  transition: background-color .12s, border-color .12s
-}
-
-@media(hover:hover) {
-  .MapVoteStrip .MapVoteCard:not(.Mine):hover {
-    background: #394980;
-    border-color: #cfcfcf
+    transform: translateY(-.4rem) scale(.9)
   }
 
-  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .SchematicImageContainer,
-  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage img {
-    filter: brightness(1.12);
-    transform: scale(1.06)
-  }
-
-  .MapVoteStrip .MapVoteCard:not(.Mine):hover .MapVoteCardImage .MapVoteCardVoteLabel {
-    opacity: 1
-  }
-}
-
-.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused {
-  background: #394980;
-  border-color: #cfcfcf
-}
-
-.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .SchematicImageContainer,
-.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage img {
-  filter: brightness(1.12);
-  transform: scale(1.06)
-}
-
-.MapVoteStrip .MapVoteCard:not(.Mine).pad-focused .MapVoteCardImage .MapVoteCardVoteLabel {
-  opacity: 1
-}
-
-@media(hover:none) {
-  .MapVoteStrip .MapVoteCard:not(.Mine):active {
-    background: #394980;
-    border-color: #cfcfcf
-  }
-
-  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .SchematicImageContainer,
-  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage img {
-    filter: brightness(1.12);
-    transform: scale(1.06)
-  }
-
-  .MapVoteStrip .MapVoteCard:not(.Mine):active .MapVoteCardImage .MapVoteCardVoteLabel {
-    opacity: 1
-  }
-}
-
-.MapVoteStrip .MapVoteCard.Mine {
-  border-color: #ffb914;
-  cursor: default
-}
-
-.MapVoteStrip .MapVoteCard.Mine .MapVoteCardBar i {
-  background: #ffb914
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage {
-  aspect-ratio: 2/1;
-  background: #1a1f2e;
-  overflow: hidden;
-  position: relative
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer {
-  inset: 0;
-  position: absolute;
-  z-index: auto
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
-  display: block;
-  height: 100%;
-  object-fit: cover;
-  width: 100%
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .SchematicImageContainer,
-.MapVoteStrip .MapVoteCard .MapVoteCardImage img {
-  transition: transform .2s, filter .2s
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardVoteLabel {
-  background: #ffb914;
-  color: #1a1f2e;
-  font-weight: 900;
-  left: 50%;
-  letter-spacing: .05em;
-  max-width: calc(100% - .8rem);
-  opacity: 0;
-  overflow: hidden;
-  padding: .2rem .8rem;
-  pointer-events: none;
-  position: absolute;
-  text-overflow: ellipsis;
-  text-transform: uppercase;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  transition: opacity .12s;
-  white-space: nowrap
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation,
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
-  font-size: .75em;
-  font-weight: 900;
-  left: .4rem;
-  padding: .05rem .4rem;
-  position: absolute
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardNew {
-  background: linear-gradient(125deg, #07940e, #1dd06d);
-  top: .4rem
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation {
-  background: #ffb914;
-  bottom: .4rem;
-  color: #1a1f2e;
-  letter-spacing: .05em;
-  text-transform: uppercase
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardCheck {
-  background: #ffb914;
-  color: #1a1f2e;
-  display: grid;
-  height: 1.6em;
-  place-items: center;
-  position: absolute;
-  right: .4rem;
-  top: .4rem;
-  width: 1.6em
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardInfo {
-  align-items: center;
-  display: flex;
-  gap: .4rem;
-  padding: .35rem .5rem .25rem
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
-  font-weight: 800;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardHyper {
-  align-items: center;
-  background: rgba(70, 59, 217, .45);
-  color: #3fd2f2;
-  display: flex;
-  flex-shrink: 0;
-  font-size: .8em;
-  font-weight: 900;
-  gap: .2rem;
-  padding: 0 .3rem
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
-  font-feature-settings: "tnum";
-  align-items: center;
-  display: flex;
-  flex-shrink: 0;
-  font-variant-numeric: tabular-nums;
-  font-weight: 800;
-  gap: .3rem;
-  margin-left: auto
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardBar {
-  background: #1a1f2e;
-  height: .3rem;
-  margin: 0 .5rem;
-  position: relative
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardBar i {
-  background: #4f94f1;
-  bottom: 0;
-  left: 0;
-  position: absolute;
-  top: 0;
-  transition: width .3s
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardFooter {
-  align-items: center;
-  display: flex;
-  gap: .4rem;
-  min-height: 1.6em;
-  padding: .25rem .5rem .35rem
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads {
-  display: flex;
-  font-size: .9em;
-  gap: .15rem;
-  min-width: 0
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardHeads .ProfilePicture {
-  transform: translateY(-.25em)
-}
-
-.MapVoteStrip .MapVoteCard .MapVoteCardFooter .MapVoteCardChance {
-  font-feature-settings: "tnum";
-  color: #cfcfcf;
-  flex-shrink: 0;
-  font-size: .8em;
-  font-variant-numeric: tabular-nums;
-  margin-left: auto
-}
-
-.MapVoteChip {
-  align-items: center;
-  background: none;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-sizing: content-box;
-  color: #fff;
-  color: inherit;
-  cursor: pointer;
-  display: flex;
-  font-size: max(1rem, 10px);
-  font: inherit;
-  gap: .6rem;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  margin-bottom: var(--over-keys-lift, 0);
-  padding: .35rem .8rem;
-  pointer-events: auto;
-  position: relative;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(pointer:coarse) {
-  .MapVoteChip:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.MapVoteChip .MapVoteChipLabel {
-  color: #cfcfcf;
-  font-weight: 700
-}
-
-.MapVoteChip .MapVoteChipVote {
-  font-weight: 800
-}
-
-.MapVoteChip .MapVoteChipShop {
-  align-items: center;
-  border-left: 1px solid hsla(0, 0%, 95%, .1);
-  color: #cfcfcf;
-  display: flex;
-  font-size: .85em;
-  gap: .4rem;
-  padding-left: .6rem
-}
-
-@media(hover:hover) {
-  .MapVoteChip:hover {
-    background: #394980
-  }
-}
-
-.MapVoteChip.pad-focused {
-  background: #394980
-}
-
-@media(hover:none) {
-  .MapVoteChip:active {
-    background: #394980
-  }
-}
-
-body.MapVoteStripOpen .ControlsTutorialDiv {
-  bottom: 24rem
-}
-
-.InGameUi[data-replay-ui-active] .DamageFeedback,
-body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .DirectionalDamage {
-  display: none
-}
-
-.DamageFeedback {
-  display: contents;
-  pointer-events: none
-}
-
-.DamageFeedback .DamageFeedbackFlash,
-.DamageFeedback .DamageFeedbackLow {
-  inset: 0;
-  position: fixed
-}
-
-.DamageFeedback .DamageFeedbackShade {
-  inset: 0;
-  position: absolute
-}
-
-.DamageFeedback .DamageFeedbackLow {
-  opacity: 0;
-  transition: opacity .7s ease-out
-}
-
-.DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
-  animation: DamageFeedbackHeartbeat 1.3s ease-out infinite
-}
-
-.DamageFeedback .DamageFeedbackLow.Critical .DamageFeedbackShade {
-  animation-duration: .85s
-}
-
-.DamageFeedback .DamageFeedbackShade {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 34%, rgba(204, 20, 20, .16) 46%, rgba(204, 20, 20, .34) 56%, rgba(128, 12, 12, .56) 72%, rgba(128, 12, 12, .76) 86%, rgba(49, 12, 0, .88) 100%)
-}
-
-.DamageFeedback .DamageFeedbackFlash {
-  opacity: 0
-}
-
-.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
-  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(204, 20, 20, .9) 0, rgba(204, 20, 20, .62) 18%, rgba(204, 20, 20, .3) 42%, rgba(204, 20, 20, .1) 70%, rgba(204, 20, 20, 0) 100%);
-  inset: 0;
-  position: absolute
-}
-
-.DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 55%, rgba(204, 20, 20, .3) 75%, rgba(204, 20, 20, .62) 90%, rgba(204, 20, 20, .9) 100%)
-}
-
-.DamageFeedback .DamageFeedbackArcs {
-  left: 50%;
-  position: fixed;
-  top: 50%
-}
-
-.DamageFeedback .DamageFeedbackArc {
-  height: 46vmin;
-  opacity: 0;
-  position: absolute;
-  translate: -50% -50%;
-  width: 46vmin
-}
-
-.DamageFeedback .DamageFeedbackArc .DamageFeedbackArcBand {
-  background: conic-gradient(from -34deg, rgba(231, 49, 49, 0) 0deg, rgba(231, 49, 49, .016) 2.8333333333deg, rgba(231, 49, 49, .064) 5.6666666667deg, rgba(231, 49, 49, .139) 8.5deg, rgba(231, 49, 49, .238) 11.3333333333deg, rgba(231, 49, 49, .352) 14.1666666667deg, rgba(231, 49, 49, .475) 17deg, rgba(231, 49, 49, .598) 19.8333333333deg, rgba(231, 49, 49, .713) 22.6666666667deg, rgba(231, 49, 49, .811) 25.5deg, rgba(231, 49, 49, .886) 28.3333333333deg, rgba(231, 49, 49, .934) 31.1666666667deg, rgba(231, 49, 49, .95) 34deg, rgba(231, 49, 49, .934) 36.8333333333deg, rgba(231, 49, 49, .886) 39.6666666667deg, rgba(231, 49, 49, .811) 42.5deg, rgba(231, 49, 49, .713) 45.3333333333deg, rgba(231, 49, 49, .598) 48.1666666667deg, rgba(231, 49, 49, .475) 51deg, rgba(231, 49, 49, .352) 53.8333333333deg, rgba(231, 49, 49, .238) 56.6666666667deg, rgba(231, 49, 49, .139) 59.5deg, rgba(231, 49, 49, .064) 62.3333333333deg, rgba(231, 49, 49, .016) 65.1666666667deg, rgba(231, 49, 49, 0) 68deg, transparent 0deg);
-  inset: 0;
-  -webkit-mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
-  mask: radial-gradient(closest-side, transparent 92.8%, #000 94.2%, #000 98.6%, transparent 99.6%), url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 1' preserveAspectRatio='none'%3E%3Cpath d='M0 0h2L1 1Z'/%3E%3C/svg%3E") 50% .92vmin/2.40064vmin 1.936vmin no-repeat;
-  position: absolute
-}
-
-@keyframes DamageFeedbackHeartbeat {
-  0% {
-    opacity: .66
-  }
-
-  10% {
-    opacity: 1
+  12% {
+    opacity: 1;
+    transform: translateY(0) scale(1.06)
   }
 
   20% {
-    opacity: .76
+    transform: scale(1)
   }
 
-  30% {
-    opacity: .94
+  82% {
+    opacity: 1
   }
 
-  55%,
   to {
-    opacity: .66
+    opacity: 0;
+    transform: scale(1)
+  }
+}
+
+@keyframes secretSantaDistrictBannerFade {
+
+  0%,
+  to {
+    opacity: 0
+  }
+
+  12%,
+  82% {
+    opacity: 1
+  }
+}
+
+.SecretSantaHat,
+.SecretSantaScarf {
+  --look-colour: #838383;
+  color: color-mix(in srgb, var(--look-colour) 55%, #fff);
+  font-weight: 800;
+  white-space: nowrap
+}
+
+.SecretSantaScarf.Scarf-red {
+  --look-colour: #e34f4f
+}
+
+.SecretSantaScarf.Scarf-green {
+  --look-colour: #07940e
+}
+
+.SecretSantaScarf.Scarf-blue {
+  --look-colour: #2e80ee
+}
+
+.SecretSantaScarf.Scarf-gold {
+  --look-colour: #ffb914
+}
+
+.SecretSantaScarf.Scarf-teal {
+  --look-colour: #19a3a3
+}
+
+.SecretSantaScarf.Scarf-white {
+  --look-colour: #f2f2f2
+}
+
+.SecretSantaScarf .SecretSantaScarfSwatch {
+  background: var(--look-colour);
+  border: 1px solid #0f0f0f;
+  box-sizing: border-box;
+  display: inline-block;
+  height: .85em;
+  margin: 0 .25em 0 .1em;
+  vertical-align: -.08em;
+  width: .85em
+}
+
+.SecretSantaHat.Hat-santa {
+  --look-colour: #e34f4f
+}
+
+.SecretSantaHat.Hat-elf {
+  --look-colour: #07940e
+}
+
+.SecretSantaHat.Hat-bobble {
+  --look-colour: #9b39d5
+}
+
+.SecretSantaHat.Hat-antlers {
+  --look-colour: #ffb914
+}
+
+.SecretSantaHat .SecretSantaHatIcon {
+  display: inline-block;
+  height: 1.35em;
+  margin: -.3em .2em -.15em 0;
+  pointer-events: none;
+  vertical-align: -.2em;
+  width: 1.35em
+}
+
+.SecretSantaTarget {
+  text-wrap: balance;
+  animation: secretSantaPop .35s ease-out;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  font-size: max(1.85rem, 17px);
+  font-weight: 600;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 2.5rem;
+  max-width: min(60rem, 92vw);
+  padding: .65rem 1.5rem .5rem;
+  pointer-events: none;
+  position: relative;
+  text-align: center;
+  white-space: normal
+}
+
+.SecretSantaTarget.State-lost,
+.SecretSantaTarget.State-none {
+  color: #cfcfcf;
+  font-size: max(1.35rem, 14px);
+  padding-bottom: .65rem
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTarget {
+    font-size: max(1.7rem, 15px);
+    margin-bottom: .7rem;
+    max-width: 58vw
+  }
+
+  .SecretSantaTarget,
+  .SecretSantaTarget.State-lost,
+  .SecretSantaTarget.State-none {
+    padding: .4rem .9rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTarget {
+    font-size: max(1.35rem, 15px);
+    margin-bottom: .9rem
+  }
+
+  .SecretSantaTarget,
+  .SecretSantaTarget.State-lost,
+  .SecretSantaTarget.State-none {
+    padding: .5rem .8rem
+  }
+
+  .SecretSantaTarget.State-hunting {
+    padding-bottom: .35rem
+  }
+}
+
+.SecretSantaTarget .SecretSantaTargetName {
+  color: #fff;
+  font-weight: 800;
+  overflow-wrap: anywhere
+}
+
+.SecretSantaTarget .SecretSantaClueChip {
+  --chip-colour: #a4a4a4;
+  background: color-mix(in srgb, var(--chip-colour) 22%, #22283b);
+  border: 1px solid #0f0f0f;
+  display: inline-block;
+  font-size: 1.08em;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: .08em .1em;
+  padding: 0 .3em;
+  white-space: nowrap
+}
+
+.SecretSantaTarget .SecretSantaHat,
+.SecretSantaTarget .SecretSantaScarf {
+  --chip-colour: var(--look-colour)
+}
+
+.SecretSantaTarget .SecretSantaClueJoin {
+  color: #cfcfcf;
+  margin: 0 .15em
+}
+
+.SecretSantaTarget .SecretSantaDistrictName {
+  --chip-colour: var(--district-colour);
+  --district-colour: #a4a4a4;
+  color: color-mix(in srgb, var(--district-colour) 45%, #fff)
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-gingerbreadLane {
+  --district-colour: #e8862f
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-toyRow {
+  --district-colour: #3a7bd5
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-iceRink {
+  --district-colour: #8ed8f8
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-carousel {
+  --district-colour: #9c5bd1
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-greatTree {
+  --district-colour: #2fa35a
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-cocoaCorner {
+  --district-colour: #a8693f
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-lanternWalk {
+  --district-colour: #e0414f
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-marketGate {
+  --district-colour: #e8c547
+}
+
+.SecretSantaTarget .SecretSantaDistrictName.District-santasGrotto {
+  --district-colour: #eef1f6
+}
+
+.SecretSantaTarget .SecretSantaLostLineIcon {
+  color: #85baff
+}
+
+.SecretSantaTarget .SecretSantaClueTimer {
+  font-feature-settings: "tnum";
+  color: #cfcfcf;
+  font-size: max(.5em, 11px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-top: .2rem;
+  white-space: nowrap
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTarget .SecretSantaClueTimer {
+    background: rgba(38, 52, 93, .85);
+    border: 1px solid #0f0f0f;
+    border-top: none;
+    font-size: 10px;
+    left: 0;
+    margin: 0 auto;
+    max-width: calc(100% - 1.2rem);
+    padding: 0 .4rem .1rem;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 1px);
+    width: -moz-fit-content;
+    width: fit-content
+  }
+}
+
+.SecretSantaTarget .SecretSantaClueNote {
+  text-wrap: balance;
+  animation: secretSantaPop .35s ease-out;
+  color: #fcd373;
+  font-size: max(.6em, 12px);
+  white-space: normal
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTarget .SecretSantaClueNote {
+    font-size: 11px;
+    left: calc(50% - 50vw + 1rem);
+    max-width: none;
+    right: calc(50% - 50vw + 1rem)
+  }
+}
+
+.SecretSantaTarget .SecretSantaClueNote .SecretSantaClueNoteIcon {
+  display: inline-block
+}
+
+.SecretSantaTarget .SecretSantaClueNote.Note-catchUp .SecretSantaClueNoteIcon,
+.SecretSantaTarget .SecretSantaClueNote.Note-circle .SecretSantaClueNoteIcon {
+  background: #ffb914;
+  color: #22283b;
+  padding: 0 .2em
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaTarget .SecretSantaClueNote.Note-lit .SecretSantaClueNoteIcon {
+    animation: secretSantaTreeTwinkle .8s ease-in-out infinite alternate
+  }
+}
+
+.SecretSantaTarget .SecretSantaClueCountdown,
+.SecretSantaTarget .SecretSantaClueFlash {
+  inset: -1px;
+  pointer-events: none;
+  position: absolute
+}
+
+.SecretSantaTarget .SecretSantaClueCountdown svg {
+  display: block;
+  height: 100%;
+  overflow: visible;
+  width: 100%
+}
+
+.SecretSantaTarget .SecretSantaClueCountdown path {
+  fill: none;
+  stroke: #ffb914
+}
+
+.SecretSantaTarget .SecretSantaClueFlash {
+  animation: secretSantaClueFlash .9s ease-out;
+  box-shadow: 0 0 .9rem .2rem #ffb914, inset 0 0 .9rem .1rem rgba(255, 185, 20, .15);
+  opacity: 0
+}
+
+@keyframes secretSantaClueFlash {
+  0% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+.SecretSantaTip {
+  align-items: center;
+  animation-fill-mode: forwards;
+  animation-name: secretSantaTip;
+  animation-timing-function: ease-out;
+  background: #303a59;
+  border: 1px solid #0f0f0f;
+  border-left: .25rem solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  gap: .8rem;
+  margin-top: .5rem;
+  max-width: min(90vw, 38rem);
+  opacity: 0;
+  padding: .55rem 1.1rem .6rem .6rem;
+  pointer-events: none
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTip {
+    gap: .6rem;
+    max-width: calc(100vw - min(46vh, 180px)*2 - var(--hud-safe-right, var(--notchRight))*2 - 32px);
+    padding: .35rem .8rem .4rem .4rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTip {
+    gap: 8px;
+    max-width: calc(100vw - var(--notchRight)*2 - 124px);
+    padding: 6px 10px 7px 6px;
+    padding-inline: .8rem
+  }
+}
+
+.SecretSantaTip .SecretSantaTipIcon {
+  align-items: center;
+  background: color-mix(in srgb, #ffb914 22%, #26345d);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #ffb914;
+  display: flex;
+  flex: none;
+  font-size: max(1.5rem, 15px);
+  height: max(3rem, 30px);
+  justify-content: center;
+  line-height: 1;
+  width: max(3rem, 30px)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTip .SecretSantaTipIcon {
+    font-size: 13px;
+    height: 26px;
+    width: 26px
+  }
+}
+
+.SecretSantaTip .SecretSantaTipText {
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  min-width: 0;
+  text-align: left
+}
+
+.SecretSantaTip .SecretSantaTipTitle {
+  color: #ffb914;
+  font-size: max(1.1rem, 11px);
+  font-weight: 900;
+  letter-spacing: .04em;
+  text-transform: uppercase
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTip .SecretSantaTipTitle {
+    font-size: 11px
+  }
+}
+
+.SecretSantaTip .SecretSantaTipLine {
+  font-size: max(1.45rem, 14px);
+  font-weight: 800;
+  line-height: 1.25;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+}
+
+.SecretSantaTip .SecretSantaTipLine .svg-inline--fa,
+.SecretSantaTip .SecretSantaTipLine.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaTip .SecretSantaTipLine .svg-inline--fa path:only-of-type,
+.SecretSantaTip .SecretSantaTipLine.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTip .SecretSantaTipLine {
+    font-size: 13px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTip .SecretSantaTipLine {
+    font-size: 13px
   }
 }
 
 @media(prefers-reduced-motion:reduce) {
-  .DamageFeedback .DamageFeedbackLow.Active .DamageFeedbackShade {
-    animation: none
+  .SecretSantaTip {
+    animation-name: secretSantaTipFade
   }
 }
 
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa {
-  width: min(34rem, 100%)
+@keyframes secretSantaTip {
+  0% {
+    opacity: 0;
+    transform: translateY(-.4rem) scale(.94)
+  }
+
+  6% {
+    opacity: 1;
+    transform: translateY(0) scale(1.03)
+  }
+
+  10% {
+    transform: scale(1)
+  }
+
+  92% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
 }
 
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace {
-  color: #a4a4a4;
-  flex: none;
-  text-align: center;
-  width: 1.4em
+@keyframes secretSantaTipFade {
+  0% {
+    opacity: 0
+  }
+
+  6%,
+  92% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
 }
 
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place1 {
-  color: #ffb914
-}
-
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place2 {
-  color: #cfcfcf
-}
-
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place3 {
-  color: #ff922b
-}
-
-.MatchBoardOverlay .MatchBoard.ShootingBoardFfa tbody tr:not(.Mine) {
-  box-shadow: inset .3rem 0 0 var(--team)
-}
-
-.CubeWarfareScoreBarContainer {
+.SecretSantaRushBanner {
   align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .35rem;
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: .5rem;
-  transform: translateX(-50%);
-  z-index: 6
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareScoreBar {
-  align-items: stretch;
+  animation-fill-mode: forwards;
+  animation-name: secretSantaRushBanner;
+  animation-timing-function: ease-out;
+  background: rgba(128, 12, 12, .9);
+  border: .18rem solid #ffb914;
+  border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  display: flex
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide {
-  --team: #a4a4a4;
-  align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  box-sizing: border-box;
   color: #fff;
   display: flex;
-  gap: .6rem;
-  min-width: 8.5rem;
-  padding: .225rem .9rem .525rem;
-  position: relative
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Left {
-  border-right: 0;
-  justify-content: flex-end
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Right {
-  border-left: 0
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Ffa.Mine,
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Blue,
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Red {
-  background-color: color-mix(in srgb, var(--team) 70%, #1a1f2e)
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
-  background-color: #fff;
-  color: #1a1f2e;
-  font-size: max(.6rem, 8px);
-  font-weight: 900;
-  letter-spacing: .1em;
-  padding: 0 calc(.25rem - .1em) 0 .25rem;
-  position: absolute;
-  text-transform: uppercase;
-  top: 0;
-  transform: translateY(-50%)
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareYouTag {
-  left: .4rem
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareYouTag {
-  right: .4rem
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads {
-  grid-gap: .15rem;
-  display: grid;
-  font-size: .7rem;
-  gap: .15rem;
-  grid-auto-flow: column;
-  grid-template-rows: repeat(2, 1.05rem)
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead {
-  display: block
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareHeads .CubeWarfareHead.Dead .ProfilePicture {
-  filter: grayscale(1) brightness(.6);
-  opacity: .7
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  min-width: 0
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName {
-  display: flex;
-  font-size: max(.8rem, 9px);
-  font-weight: 800;
-  gap: .3rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  white-space: nowrap
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideLabel {
-  margin-right: -.08em
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
-  letter-spacing: 0;
-  max-width: 6rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  text-transform: none
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideScore {
-  font-feature-settings: "tnum";
-  font-size: 2.1rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  line-height: 1
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip {
-  background-color: var(--team);
-  bottom: 0;
-  height: .3rem;
-  left: 0;
-  position: absolute;
-  right: 0
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip.Progress {
-  background-color: rgba(26, 31, 46, .6)
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip i {
-  background-color: #fff;
-  inset: 0;
-  position: absolute;
-  transition: transform .3s ease-out
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Left .CubeWarfareStrip i {
-  transform-origin: right
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareSide.Right .CubeWarfareStrip i {
-  transform-origin: left
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareClock {
-  align-items: center;
-  background-color: #22283b;
-  border: 1px solid #0f0f0f;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  min-width: 6.2rem;
-  padding: .25rem .9rem
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime {
-  font-feature-settings: "tnum";
-  font-size: 1.7rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  line-height: 1
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime.Urgent {
-  color: #fcd373
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
-  color: #cfcfcf;
-  font-size: max(.65rem, 8px);
-  font-weight: 800;
-  letter-spacing: .1em;
-  margin-right: -.1em;
-  margin-top: .15rem;
-  text-transform: uppercase;
-  white-space: nowrap
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
-  align-items: center;
-  background-color: rgba(26, 31, 46, .85);
-  color: #fff;
-  display: flex;
-  font-size: .9rem;
-  gap: .35rem;
-  padding: .15rem .55rem;
-  white-space: nowrap
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem {
-  height: 1.4rem;
-  width: 1.4rem
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:first-child {
-  margin-left: -.35rem
-}
-
-.CubeWarfareScoreBarContainer .CubeWarfareScoreLine .CubeWarfareScoreLineItem:last-child {
-  margin-right: -.1rem
-}
-
-@supports(text-box:trim-both cap alphabetic) {
-  .CubeWarfareScoreBarContainer .CubeWarfareSide {
-    padding-bottom: .875rem;
-    padding-top: .575rem
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
-    padding-bottom: .2rem;
-    padding-top: .2rem
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideText {
-    gap: .45rem
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareSideName .CubeWarfareSideWho {
-    margin: -.3em 0;
-    padding: .3em 0
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
-    margin-top: .5rem
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
-    min-height: 1.2rem
-  }
-
-  .CubeWarfareScoreBarContainer .CubeWarfareClockLabel,
-  .CubeWarfareScoreBarContainer .CubeWarfareClockTime,
-  .CubeWarfareScoreBarContainer .CubeWarfareScoreLine>:not(.CubeWarfareScoreLineItem),
-  .CubeWarfareScoreBarContainer .CubeWarfareSideLabel,
-  .CubeWarfareScoreBarContainer .CubeWarfareSideScore,
-  .CubeWarfareScoreBarContainer .CubeWarfareSideWho,
-  .CubeWarfareScoreBarContainer .CubeWarfareYouTag {
-    text-box: trim-both cap alphabetic
-  }
-}
-
-.CubeWarfarePerkColumn {
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: .35rem;
-  margin-bottom: .75rem;
+  gap: .8rem;
+  margin-top: .5rem;
+  max-width: min(90vw, 34rem);
+  opacity: 0;
+  padding: .55rem 1.2rem .6rem .6rem;
   pointer-events: none
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerkPoints {
-  font-feature-settings: "tnum";
-  align-items: center;
-  display: flex;
-  font-size: 1.05rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  gap: .3rem
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaRushBanner {
+    gap: .6rem;
+    max-width: calc(100vw - min(46vh, 180px)*2 - var(--hud-safe-right, var(--notchRight))*2 - 32px);
+    padding: .35rem .8rem .4rem .4rem
+  }
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk {
-  align-items: center;
-  display: flex;
-  gap: .45rem
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaRushBanner {
+    gap: 8px;
+    max-width: calc(100vw - var(--notchRight)*2 - 124px);
+    padding: 6px 10px 7px 6px;
+    padding-inline: .8rem
+  }
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
-  background-color: rgba(38, 52, 93, .85);
+.SecretSantaRushBanner .SecretSantaRushIcon {
+  align-items: center;
+  background: color-mix(in srgb, #ffb914 22%, #26345d);
   border: 1px solid #0f0f0f;
   border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #a4a4a4;
-  display: grid;
+  box-sizing: border-box;
+  color: #ffb914;
+  color: #fcd373;
+  display: flex;
   flex: none;
-  font-size: 1.25rem;
-  height: 2.6rem;
-  overflow: hidden;
-  place-items: center;
-  position: relative;
-  width: 2.6rem
+  font-size: max(1.8rem, 18px);
+  height: max(3.4rem, 34px);
+  justify-content: center;
+  line-height: 1;
+  width: max(3.4rem, 34px)
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile .CubeWarfarePerkFill {
-  background-color: rgba(63, 210, 242, .45);
-  inset: 0;
-  position: absolute;
-  transform-origin: bottom;
-  transition: transform .3s ease-out
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaRushBanner .SecretSantaRushIcon svg {
+    animation: secretSantaRushRing .25s ease-in-out 12 alternate
+  }
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile svg {
-  position: relative
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaRushBanner .SecretSantaRushIcon {
+    font-size: 15px;
+    height: 30px;
+    width: 30px
+  }
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkTile {
-  color: #fff
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaRushBanner .SecretSantaRushIcon {
+    font-size: 15px;
+    height: 30px;
+    width: 30px
+  }
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk.Reached .CubeWarfarePerkTile {
-  background-color: #ffb914;
-  border-color: #fff;
-  color: #1a1f2e
-}
-
-.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
+.SecretSantaRushBanner .SecretSantaRushText {
   display: flex;
   flex-direction: column;
-  font-size: .85rem;
-  line-height: 1.15;
-  white-space: nowrap
+  gap: .1rem;
+  min-width: 0;
+  text-align: left
 }
 
-.CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText small {
-  color: #cfcfcf;
-  font-size: max(.75rem, 9px)
+.SecretSantaRushBanner .SecretSantaRushTitle {
+  color: #fcd373;
+  font-size: max(2rem, 18px);
+  font-weight: 900;
+  letter-spacing: .04em;
+  line-height: 1.1;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f;
+  text-transform: uppercase
 }
 
-.CubeWarfarePerkColumnTouch {
-  bottom: calc(var(--hud-inset-bottom) + 40px);
-  left: calc(var(--hud-inset-left) + .5rem);
+.SecretSantaRushBanner .SecretSantaRushTitle .svg-inline--fa,
+.SecretSantaRushBanner .SecretSantaRushTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaRushBanner .SecretSantaRushTitle .svg-inline--fa path:only-of-type,
+.SecretSantaRushBanner .SecretSantaRushTitle.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaRushBanner .SecretSantaRushTitle {
+    font-size: 16px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaRushBanner .SecretSantaRushTitle {
+    font-size: 16px
+  }
+}
+
+.SecretSantaRushBanner .SecretSantaRushLine {
+  text-wrap: balance;
+  font-size: max(1.45rem, 14px);
+  font-weight: 800;
+  line-height: 1.25;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+}
+
+.SecretSantaRushBanner .SecretSantaRushLine .svg-inline--fa,
+.SecretSantaRushBanner .SecretSantaRushLine.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaRushBanner .SecretSantaRushLine .svg-inline--fa path:only-of-type,
+.SecretSantaRushBanner .SecretSantaRushLine.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaRushBanner .SecretSantaRushLine {
+    font-size: 13px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaRushBanner .SecretSantaRushLine {
+    font-size: 13px
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .SecretSantaRushBanner {
+    animation-name: secretSantaRushBannerFade
+  }
+}
+
+@keyframes secretSantaRushBanner {
+  0% {
+    opacity: 0;
+    transform: translateY(-.6rem) scale(.8)
+  }
+
+  7% {
+    opacity: 1;
+    transform: translateY(0) scale(1.08)
+  }
+
+  12% {
+    transform: scale(1)
+  }
+
+  90% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes secretSantaRushBannerFade {
+  0% {
+    opacity: 0
+  }
+
+  7%,
+  90% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes secretSantaRushRing {
+  0% {
+    transform: rotate(-14deg)
+  }
+
+  to {
+    transform: rotate(14deg)
+  }
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner.SecretSantaTreeLights {
+  animation: secretSantaPop .35s ease-out;
+  background: #07940e
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner.SecretSantaTreeLights.Lit {
+  background: #e34f4f
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner.SecretSantaTreeLights .SecretSantaTreeLightsIcon {
+  color: #fcd373;
+  display: inline-block
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaYouTab .SecretSantaHuntedBanner.SecretSantaTreeLights .SecretSantaTreeLightsIcon {
+    animation: secretSantaTreeTwinkle .8s ease-in-out infinite alternate
+  }
+}
+
+.SecretSantaMinimap .SecretSantaTreeLightString {
+  border: max(2px, var(--ss-map-size)*.012) dotted #b6830e;
+  box-sizing: border-box;
+  inset: calc(.15rem + max(2px, .12rem) + 1px);
   pointer-events: none;
-  position: fixed;
-  z-index: 2
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn {
-  gap: .2rem;
-  margin: 0
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerkPoints {
-  font-size: max(.9rem, 10px)
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk {
-  align-items: flex-start;
-  flex-direction: column;
-  gap: .1rem
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
-  font-size: 1.05rem;
-  height: 2.2rem;
-  width: 2.2rem
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
-  display: none
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText {
-  display: flex
-}
-
-.CubeWarfarePerkColumnTouch .CubeWarfarePerkColumn .CubeWarfarePerk.Next .CubeWarfarePerkText .CubeWarfarePerkName {
-  display: none
-}
-
-.ClientGameOverHotbar {
-  height: 0;
-  pointer-events: none;
-  position: relative;
-  width: 0
-}
-
-.ClientGameCentreSlot {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  pointer-events: none;
-  transform: translateX(-50%)
-}
-
-.ClientGameCentreSlot.OverHotbar {
-  bottom: 1rem;
-  left: 0;
   position: absolute
 }
 
-.ClientGameCentreSlot.AboveCrosshair,
-.ClientGameCentreSlot.BelowCrosshair {
-  left: 50%;
-  position: fixed;
+.SecretSantaMinimap .SecretSantaTreeLightString.On {
+  border-color: #fcd373
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaMinimap .SecretSantaTreeLightString {
+    animation: secretSantaTreeLightsDim 1.2s steps(1) infinite
+  }
+
+  .SecretSantaMinimap .SecretSantaTreeLightString.On {
+    animation: secretSantaTreeLightsBright .6s steps(1) infinite
+  }
+}
+
+@keyframes secretSantaTreeTwinkle {
+  0% {
+    color: #b6830e
+  }
+
+  to {
+    color: #fcd373
+  }
+}
+
+@keyframes secretSantaTreeLightsDim {
+  0% {
+    border-color: #b6830e
+  }
+
+  33% {
+    border-color: #e34f4f
+  }
+
+  66% {
+    border-color: #07940e
+  }
+}
+
+@keyframes secretSantaTreeLightsBright {
+  0% {
+    border-color: #fcd373
+  }
+
+  33% {
+    border-color: #ff8a80
+  }
+
+  66% {
+    border-color: #36e785
+  }
+}
+
+.SecretSantaMinimap {
+  aspect-ratio: 1;
+  background: #22283b;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  pointer-events: none;
+  position: relative;
+  width: var(--ss-map-size)
+}
+
+.SecretSantaMinimap .SecretSantaMinimapTerrain {
+  -ms-interpolation-mode: nearest-neighbor;
+  display: block;
+  height: 100%;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  inset: 0;
+  position: absolute;
+  width: 100%
+}
+
+.SecretSantaMinimap .SecretSantaMinimapGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  inset: 0;
+  position: absolute
+}
+
+.SecretSantaMinimap .SecretSantaDistrict {
+  --district-colour: #a4a4a4;
+  align-items: center;
+  background: color-mix(in srgb, var(--district-colour) 22%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--district-colour) 55%, rgba(26, 31, 46, .6));
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  transition: background-color .3s, box-shadow .3s
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-gingerbreadLane {
+  --district-colour: #e8862f
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-toyRow {
+  --district-colour: #3a7bd5
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-iceRink {
+  --district-colour: #8ed8f8
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-carousel {
+  --district-colour: #9c5bd1
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-greatTree {
+  --district-colour: #2fa35a
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-cocoaCorner {
+  --district-colour: #a8693f
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-lanternWalk {
+  --district-colour: #e0414f
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-marketGate {
+  --district-colour: #e8c547
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.District-santasGrotto {
+  --district-colour: #eef1f6
+}
+
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictIcon {
+  align-items: center;
+  background: color-mix(in srgb, var(--district-colour) 70%, #22283b);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: calc(var(--ss-map-size)*.055);
+  height: calc(var(--ss-map-size)*.105);
+  justify-content: center;
+  line-height: 1;
+  transition: scale .3s, background-color .3s, color .3s;
+  width: calc(var(--ss-map-size)*.105)
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictIcon {
+    font-size: calc(var(--ss-map-size)*.07);
+    height: calc(var(--ss-map-size)*.13);
+    width: calc(var(--ss-map-size)*.13)
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictIcon {
+    font-size: calc(var(--ss-map-size)*.07);
+    height: calc(var(--ss-map-size)*.13);
+    width: calc(var(--ss-map-size)*.13)
+  }
+}
+
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel {
+  box-sizing: border-box;
+  color: #fff;
+  font-size: max(var(--ss-map-size)*.038, 9px);
+  font-weight: 800;
+  line-height: 1.05;
+  padding: 0 calc(var(--ss-map-size)*.02);
+  text-align: center;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f;
+  width: 100%
+}
+
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel .svg-inline--fa,
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel .svg-inline--fa path:only-of-type,
+.SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel {
+    display: none
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel {
+    display: none
+  }
+}
+
+@container (width < 220px) or (height < 220px) {
+  .SecretSantaMinimap .SecretSantaDistrict .SecretSantaDistrictLabel {
+    display: none
+  }
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.Target {
+  background: transparent
+}
+
+.SecretSantaMinimap .SecretSantaDistrict.Target>* {
   z-index: 2
 }
 
-.ClientGameCentreSlot.Hidden {
+.SecretSantaMinimap .SecretSantaDistrict.Target .SecretSantaDistrictIcon {
+  border-color: #ffb914;
+  scale: 1.2
+}
+
+.SecretSantaMinimap.State-hunting .SecretSantaDistrict:not(.Target, [data-here]) {
+  background: color-mix(in srgb, var(--district-colour) 14%, rgba(26, 31, 46, .6))
+}
+
+.SecretSantaMinimap.State-hunting .SecretSantaDistrict:not(.Target, [data-here]) .SecretSantaDistrictIcon {
+  background: color-mix(in srgb, var(--district-colour) 45%, #22283b);
+  color: #cfcfcf
+}
+
+.SecretSantaMinimap.WithCircle .SecretSantaDistrict.Target .SecretSantaDistrictIcon,
+.SecretSantaMinimap.WithCircle .SecretSantaDistrict.Target .SecretSantaDistrictLabel {
   visibility: hidden
 }
 
-.ClientGameCentreSlot.AboveCrosshair {
-  bottom: calc(50% + max(1.5rem, 28px))
+.SecretSantaMinimap .SecretSantaDistrict[data-here]:not(.Target) {
+  background: color-mix(in srgb, var(--district-colour) 38%, transparent);
+  box-shadow: inset 0 0 0 max(2px, .12rem) #fff
 }
 
-.ClientGameCentreSlot.BelowCrosshair {
-  top: calc(50% + max(2rem, 28px))
+.SecretSantaMinimap .SecretSantaDistrict.Target[data-here] {
+  outline: max(2px, .12rem) solid #fff;
+  outline-offset: calc((.15rem + max(2px, .12rem))*-1)
 }
 
-.CubeWarfareKillPop {
+.SecretSantaMinimap .SecretSantaTargetCell {
+  height: 33.3333333333%;
+  position: absolute;
+  width: 33.3333333333%
+}
+
+.SecretSantaMinimap .SecretSantaTargetCell>* {
+  box-sizing: border-box;
+  inset: 0;
+  position: absolute
+}
+
+.SecretSantaMinimap .SecretSantaTargetGlow {
+  animation: secretSantaTargetGlow 1.6s ease-in-out infinite alternate;
+  box-shadow: inset 0 0 0 .15rem #ffb914, 0 0 .6rem .05rem #ffb914;
+  z-index: 1
+}
+
+.SecretSantaMinimap .SecretSantaDistrictPulse {
+  animation: secretSantaDistrictPulse .9s ease-out forwards;
+  border: .2rem solid #fcd373;
+  z-index: 3
+}
+
+.SecretSantaMinimap .SecretSantaSantaCell {
+  height: 33.3333333333%;
+  position: absolute;
+  width: 33.3333333333%;
+  z-index: 4
+}
+
+.SecretSantaMinimap .SecretSantaSantaCell:before {
+  background: repeating-linear-gradient(-45deg, rgba(227, 79, 79, .5) 0 3px, rgba(49, 12, 0, .25) 3px 7px);
+  border: max(2px, .12rem) dashed #fc6464;
+  box-shadow: 0 0 0 1px rgba(26, 31, 46, .6), inset 0 0 0 1px rgba(26, 31, 46, .6);
+  box-sizing: border-box;
+  content: "";
+  inset: max(3px, var(--ss-map-size)*.022);
+  position: absolute
+}
+
+.SecretSantaMinimap .SecretSantaSantaCell .SecretSantaSantaBadge {
   align-items: center;
-  animation: CubeWarfarePop .35s cubic-bezier(.2, .8, .2, 1.2) both;
+  background: #e34f4f;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: max(var(--ss-map-size)*.05, 8px);
+  height: max(var(--ss-map-size)*.085, 14px);
+  justify-content: center;
+  left: max(3px, var(--ss-map-size)*.022);
+  line-height: 1;
+  position: absolute;
+  top: max(3px, var(--ss-map-size)*.022);
+  width: max(var(--ss-map-size)*.085, 14px)
+}
+
+.SecretSantaMinimap .SecretSantaCircleClip {
+  inset: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: 5
+}
+
+.SecretSantaMinimap .SecretSantaCircle {
+  animation: secretSantaCircleIn .7s ease-out, secretSantaCircleBreathe 1.8s ease-in-out .7s infinite alternate;
+  background: radial-gradient(closest-side, rgba(255, 185, 20, .15) 55%, color-mix(in srgb, #ffb914 42%, transparent));
+  border: max(2px, .14rem) solid #ffb914;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(26, 31, 46, .6), inset 0 0 0 1px rgba(26, 31, 46, .6)
+}
+
+.SecretSantaMinimap .SecretSantaCircle,
+.SecretSantaMinimap .SecretSantaCircleBadge {
+  box-sizing: border-box;
+  position: absolute;
+  transition: left .6s ease-in-out, top .6s ease-in-out;
+  translate: -50% -50%
+}
+
+.SecretSantaMinimap .SecretSantaCircleBadge {
+  align-items: center;
+  animation: secretSantaBadgeIn .3s ease-out .6s backwards;
+  background: #ffb914;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  color: #22283b;
+  display: flex;
+  font-size: max(var(--ss-map-size)*.05, 8px);
+  height: max(var(--ss-map-size)*.085, 14px);
+  justify-content: center;
+  width: max(var(--ss-map-size)*.085, 14px)
+}
+
+.SecretSantaMinimap[data-in-circle] .SecretSantaCircle {
+  border-color: #fff
+}
+
+.SecretSantaMinimap[data-in-circle] .SecretSantaCircleBadge {
+  background: #fff
+}
+
+.SecretSantaMinimap .SecretSantaMinimapArrowClip {
+  inset: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: 6
+}
+
+.SecretSantaMinimap .SecretSantaMinimapArrow {
+  height: calc(var(--ss-map-size)*.15);
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(var(--ss-map-size)*.15)
+}
+
+.SecretSantaMinimap .SecretSantaMinimapArrow svg {
+  display: block;
+  filter: drop-shadow(0 0 1px #0f0f0f);
+  height: 100%;
+  overflow: visible;
+  width: 100%
+}
+
+.SecretSantaMinimap .SecretSantaMinimapArrow .SecretSantaMinimapArrowBody {
+  fill: #e73131;
+  stroke: #fff;
+  stroke-width: 2.4;
+  stroke-linejoin: round;
+  paint-order: stroke
+}
+
+.SecretSantaMinimap .SecretSantaMinimapArrow .SecretSantaMinimapArrowDot {
+  fill: #fff
+}
+
+.SecretSantaMinimap .SecretSantaLost {
+  align-items: center;
+  animation-duration: .3s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  background: rgba(26, 31, 46, .85);
   color: #fff;
   display: flex;
   flex-direction: column;
-  gap: .2rem
+  font-size: max(.8rem, 10px);
+  gap: .2rem;
+  inset: 0;
+  isolation: isolate;
+  justify-content: center;
+  padding: .3rem;
+  position: absolute;
+  text-align: center;
+  z-index: 7
 }
 
-.CubeWarfareKillPop .CubeWarfareMultiKill {
-  color: #fcd373;
-  font-size: 1rem;
-  font-weight: 900;
-  letter-spacing: .06em;
-  text-transform: uppercase
+.SecretSantaMinimap .SecretSantaLost .SecretSantaLostIcon {
+  animation: secretSantaLostDrift 3s ease-in-out infinite alternate;
+  font-size: calc(var(--ss-map-size)*.2);
+  line-height: 1
 }
 
-.CubeWarfareKillPop .CubeWarfareKillLine {
+@keyframes secretSantaTargetGlow {
+  0% {
+    background-color: rgba(255, 185, 20, .06)
+  }
+
+  to {
+    background-color: rgba(255, 185, 20, .22)
+  }
+}
+
+@keyframes secretSantaCircleIn {
+  0% {
+    opacity: 0;
+    scale: 1.8
+  }
+
+  to {
+    opacity: 1;
+    scale: 1
+  }
+}
+
+@keyframes secretSantaBadgeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes secretSantaCircleBreathe {
+  0% {
+    filter: brightness(1)
+  }
+
+  to {
+    filter: brightness(1.35)
+  }
+}
+
+@keyframes secretSantaDistrictPulse {
+  0% {
+    opacity: 1;
+    transform: scale(1)
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(1.45)
+  }
+}
+
+@keyframes secretSantaLostDrift {
+  0% {
+    transform: translateY(-.1rem) rotate(-15deg)
+  }
+
+  to {
+    transform: translateY(.1rem) rotate(15deg)
+  }
+}
+
+.SecretSantaFrost {
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(79, 148, 241, .25) 68%, rgba(133, 186, 255, .8) 100%);
+  box-shadow: inset 0 0 max(4vmin, 18px) max(1vmin, 4px) #6aa7f8;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  transition: opacity .6s ease-in;
+  z-index: -1
+}
+
+.SecretSantaFrost.Bells-1,
+.SecretSantaFrost.Bells-2 {
+  transition: opacity .25s ease-out
+}
+
+.SecretSantaFrost.Bells-1 {
+  opacity: .7
+}
+
+.SecretSantaFrost.Bells-2 {
+  opacity: 1
+}
+
+.SecretSantaFrost .SecretSantaFrostPulse {
+  box-shadow: inset 0 0 max(5vmin, 24px) max(1.5vmin, 6px) #c6dcf7;
+  inset: 0;
+  opacity: 0;
+  position: absolute
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaFrost.Bells-2 .SecretSantaFrostPulse {
+    animation: secretSantaFrostPulse 1.4s ease-in-out infinite
+  }
+}
+
+.SecretSantaClose .SecretSantaBell {
+  display: inline-block;
+  transform-origin: 50% 15%
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaClose.Bells-2 .SecretSantaBell {
+    animation: secretSantaBellSwing .5s ease-in-out infinite alternate
+  }
+}
+
+@keyframes secretSantaFrostPulse {
+
+  0%,
+  to {
+    opacity: 0
+  }
+
+  50% {
+    opacity: .8
+  }
+}
+
+@keyframes secretSantaBellSwing {
+  0% {
+    rotate: -16deg
+  }
+
+  to {
+    rotate: 16deg
+  }
+}
+
+body.SecretSantaHudShown .InGameUi:not([data-replay-ui-active]) .RightInfoDivContainer {
+  display: none
+}
+
+body.SecretSantaMatchOrFinish .InGameUi .BottomScreenStatBarWrapper:has(.HealthBar) {
+  display: none
+}
+
+body.SecretSantaHudShown .InGameUi:not([data-replay-ui-active]) .HotBarRow .HotBar,
+body.SecretSantaMode .LobbyLeaderboard .ProfilePicture,
+body.SecretSantaMode .LobbyManage .ProfilePicture,
+body.SecretSantaMode .ProfileCardModelPanel,
+body.SecretSantaMode .WorldSocialPopup .ProfilePicture {
+  display: none
+}
+
+body.SecretSantaMatchOrFinish .MiddleTextBottom .MiddleText:not(.NoBackground) {
+  background-color: rgba(38, 52, 93, .85)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaMatchOrFinish .MiddleTextBottom .MiddleText {
+    max-width: calc(100vw - (var(--notchRight) + 72px)*2)
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  body.SecretSantaMatchOrFinish .MiddleTextBottom .MiddleTextUpper {
+    margin-bottom: 0;
+    padding-block: .6rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaMatchOrFinish.SecretSantaHudShown .MiddleTextBottom .MiddleText {
+    font-size: 15px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    padding: .5rem .7rem
+  }
+
+  body.SecretSantaMatchOrFinish.SecretSantaHudShown .MiddleTextBottom .MiddleTextUpper {
+    margin-bottom: .25rem
+  }
+
+  body.SecretSantaMatchOrFinish.SecretSantaHudShown .MiddleTextBottom .MiddleText:not(.MiddleTextUpper) {
+    box-sizing: border-box;
+    margin-left: calc(var(--notchLeft) + 6px);
+    max-width: calc(100vw - var(--notchLeft) - var(--notchRight) - 150px)
+  }
+}
+
+body.SecretSantaMatchOrFinish .FlyingMiddleText {
+  font-size: 1.75rem;
+  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f;
+  top: calc(50% - max(3.4rem, 40px)/2 - 1.4em)
+}
+
+body.SecretSantaMatchOrFinish .FlyingMiddleText .svg-inline--fa,
+body.SecretSantaMatchOrFinish .FlyingMiddleText.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+body.SecretSantaMatchOrFinish .FlyingMiddleText .svg-inline--fa path:only-of-type,
+body.SecretSantaMatchOrFinish .FlyingMiddleText.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+body.SecretSantaHudShown .ControlsTutorialDiv {
+  bottom: 11rem;
+  transform: translateX(-50%) scale(.7);
+  transform-origin: 50% 100%
+}
+
+@media(orientation:landscape)and (max-height:500px)and (pointer:coarse) {
+  html:not(.HudMove-interact) body.SecretSantaMatchOrFinish .TouchInteractHit {
+    bottom: auto;
+    top: calc(50% + 40px)
+  }
+}
+
+body.SecretSantaNaughtyLock .CrosshairText.InteractPrompt {
+  display: none
+}
+
+body.SecretSantaNaughtyLock .SecretSantaGiveKey .TouchKey,
+body.SecretSantaNaughtyLock .TouchInteractKey {
+  filter: grayscale(1) brightness(.6)
+}
+
+.InGameUi[data-replay-ui-active] .SecretSantaFrost,
+.InGameUi[data-replay-ui-active] .SecretSantaMapPanel,
+.InGameUi[data-replay-ui-active] .SecretSantaRing,
+.InGameUi[data-replay-ui-active] .SecretSantaTarget,
+.InGameUi[data-replay-ui-active] .SecretSantaTop,
+body.SecretSantaGiveKeyOn .TouchInteractHit {
+  display: none
+}
+
+.SecretSantaTop {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
+  display: flex;
+  flex-direction: column;
+  font-size: max(1rem, 12px);
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: calc(var(--hud-safe-top, var(--notchTop)) + .25rem);
+  z-index: 14
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .InGameUi:has(.Chat.Chatting) .SecretSantaTop {
+    visibility: hidden
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaHudShown .InGameUi:not([data-replay-ui-active]):not(:has(.Chat.Chatting)) .InGameHeaderAndChat {
+    --chat-max-height: max(5rem, calc(14rem + calc(var(--InGameHeaderRowsHeight, 2.5rem) + 0.25rem) - max(calc(var(--InGameHeaderRowsHeight, 2.5rem) + 0.25rem), var(--ss-top-bar-bottom, 0px) + 0.25rem - var(--hud-inset-top))));
+    margin-top: max(calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem), var(--ss-top-bar-bottom, 0px) + .25rem - var(--hud-inset-top))
+  }
+}
+
+.SecretSantaTopBar {
+  align-items: center;
+  background: rgba(38, 52, 93, .85);
   border: 1px solid #0f0f0f;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
   display: flex;
-  font-size: 1.35rem;
-  font-weight: 900;
-  gap: .5rem;
-  padding: .25rem .9rem;
-  white-space: nowrap
+  font-weight: 600;
+  gap: .9rem;
+  line-height: 1.2;
+  padding: .3rem .9rem;
+  pointer-events: none;
+  position: relative;
+  white-space: nowrap;
+  z-index: 1
 }
 
-.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillTag {
-  color: #ff8a80;
-  font-size: max(.8rem, 9px);
-  letter-spacing: .1em;
-  text-transform: uppercase
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaTopBar {
+    gap: .6rem;
+    padding: .2rem .6rem
+  }
 }
 
-.CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillName {
-  max-width: 18rem;
-  overflow: hidden;
-  text-overflow: ellipsis
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaTopBar {
+    gap: .6rem;
+    padding: .2rem .6rem
+  }
 }
 
-.CubeWarfareKillPop .CubeWarfareKillRewards {
-  display: flex;
-  gap: .4rem
-}
-
-.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward {
+.SecretSantaClock {
+  font-feature-settings: "tnum";
   align-items: center;
-  background-color: rgba(26, 31, 46, .6);
-  display: flex;
-  font-size: 1rem;
-  font-weight: 900;
-  gap: .3rem;
-  padding: .1rem .5rem
+  display: inline-flex;
+  font-size: 1.9em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  gap: .25rem;
+  line-height: 1
 }
 
-.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Gold {
+.SecretSantaClock .SecretSantaClockIcon {
+  font-size: .6em
+}
+
+.SecretSantaClock.Rush {
   color: #fcd373
 }
 
-.CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Headshot {
-  color: #3fd2f2
-}
-
-.CubeWarfareTierBanner {
-  align-items: center;
-  animation: CubeWarfarePop .4s cubic-bezier(.2, .8, .2, 1.2) both;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #ffb914;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #fff;
-  display: flex;
-  gap: .7rem;
-  padding: .45rem 1rem .45rem .5rem;
-  white-space: nowrap
-}
-
-.CubeWarfareTierBanner .CubeWarfareTierIcon {
-  background-color: #ffb914;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  color: #1a1f2e;
-  display: grid;
-  font-size: 1.4rem;
-  height: 2.6rem;
-  place-items: center;
-  width: 2.6rem
-}
-
-.CubeWarfareTierBanner .CubeWarfareTierTitle {
-  color: #fcd373;
-  font-size: max(.75rem, 9px);
-  font-weight: 900;
-  letter-spacing: .1em;
-  text-transform: uppercase
-}
-
-.CubeWarfareTierBanner .CubeWarfareTierPerk {
-  font-size: 1.2rem;
-  font-weight: 900
-}
-
-@keyframes CubeWarfarePop {
-  0% {
-    opacity: 0;
-    transform: scale(.6)
+@media(prefers-reduced-motion:no-preference) {
+  .SecretSantaClock.Rush .SecretSantaClockBeat {
+    animation: secretSantaClockBeat .45s ease-out;
+    display: inline-block
   }
 
-  60% {
-    opacity: 1;
-    transform: scale(1.08)
+  .SecretSantaClock.Rush .SecretSantaClockIcon {
+    animation: secretSantaClockShake .5s ease-in-out infinite alternate
+  }
+}
+
+.SecretSantaClock.Urgent {
+  color: #ff8a80
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaClock {
+    font-size: 1.6em
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaClock {
+    font-size: 1.6em
+  }
+}
+
+@keyframes secretSantaClockBeat {
+  0% {
+    transform: scale(1.25)
   }
 
   to {
@@ -1560,464 +1615,603 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   }
 }
 
-.CubeWarfareWallet {
-  font-feature-settings: "tnum";
-  align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #fff;
-  display: flex;
-  font-size: 1.2rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 900;
-  gap: .35rem;
-  height: 2.5rem;
-  padding: 0 .6rem;
-  pointer-events: none
-}
-
-.CubeWarfareWallet.Bump {
-  animation: CubeWarfareBump .5s ease-out
-}
-
-@keyframes CubeWarfareBump {
-  30% {
-    color: #fcd373;
-    transform: scale(1.15)
-  }
-}
-
-.CubeWarfareProtection {
-  align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #3fd2f2;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #fff;
-  display: flex;
-  gap: .8rem;
-  overflow: hidden;
-  padding: .6rem 1.2rem .8rem .9rem;
-  pointer-events: none;
-  position: relative;
-  white-space: nowrap
-}
-
-.CubeWarfareProtection .CubeWarfareProtectionIcon {
-  color: #3fd2f2;
-  font-size: 2.2rem
-}
-
-.CubeWarfareProtection .CubeWarfareProtectionText {
-  display: flex;
-  flex-direction: column;
-  font-size: 1.5rem;
-  font-weight: 900;
-  line-height: 1.15
-}
-
-.CubeWarfareProtection .CubeWarfareProtectionText small {
-  color: #cfcfcf;
-  font-size: max(.9rem, 9px);
-  font-weight: 700
-}
-
-.CubeWarfareProtection .CubeWarfareProtectionDrain {
-  animation: CubeWarfareDrain var(--cubeWarfareDrainMs) linear both;
-  background-color: #3fd2f2;
-  bottom: 0;
-  height: .3rem;
-  left: 0;
-  position: absolute;
-  right: 0;
-  transform-origin: left
-}
-
-.CubeWarfareProtectionEdge {
-  animation: CubeWarfareEdgePulse 1.2s ease-in-out infinite;
-  box-shadow: inset 0 0 0 .3rem rgba(63, 210, 242, .7), inset 0 0 3rem rgba(63, 210, 242, .35);
-  inset: 0;
-  pointer-events: none;
-  position: fixed;
-  z-index: -1
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .CubeWarfareProtectionEdge {
-    animation: none
-  }
-}
-
-@keyframes CubeWarfareDrain {
+@keyframes secretSantaClockShake {
   0% {
-    transform: scaleX(1)
+    transform: rotate(-12deg)
   }
 
   to {
-    transform: scaleX(0)
+    transform: rotate(12deg)
   }
 }
 
-@keyframes CubeWarfareEdgePulse {
-  50% {
-    opacity: .55
+.SecretSantaScore {
+  align-items: baseline;
+  border-left: 1px solid hsla(0, 0%, 95%, .1);
+  display: inline-flex;
+  gap: .4rem;
+  padding-left: .9rem
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaScore {
+    padding-left: .6rem
   }
 }
 
-.CubeWarfareAmmo {
-  align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #fff;
-  display: flex;
-  gap: .6rem;
-  height: 2.5rem;
-  margin-left: var(--hotbar-keys-reach, 0);
-  margin-right: auto;
-  order: -1;
-  padding: 0 .7rem;
-  pointer-events: none
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaScore {
+    padding-left: .6rem
+  }
 }
 
-.CubeWarfareAmmo .CubeWarfareAmmoMag {
+.SecretSantaPoints {
   font-feature-settings: "tnum";
-  font-size: 1.7rem;
+  animation: secretSantaPop .35s ease-out;
+  color: #ffb914;
+  display: inline-block;
+  font-size: 1.5em;
   font-variant-numeric: tabular-nums;
-  font-weight: 900;
+  font-weight: 800;
   line-height: 1
 }
 
-.CubeWarfareAmmo .CubeWarfareAmmoClip {
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaPoints {
+    font-size: 1.3em
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaPoints {
+    font-size: 1.3em
+  }
+}
+
+.SecretSantaRank {
+  font-feature-settings: "tnum";
   color: #cfcfcf;
-  font-size: 1rem
+  font-variant-numeric: tabular-nums;
+  font-weight: 700
 }
 
-.CubeWarfareAmmo.Low .CubeWarfareAmmoMag {
-  color: #ff8a80
-}
-
-.CubeWarfareAmmo .CubeWarfareAmmoReloading {
-  display: flex;
-  flex-direction: column;
-  font-size: 1rem;
-  gap: .2rem;
-  position: relative;
-  white-space: nowrap
-}
-
-.CubeWarfareAmmo .CubeWarfareAmmoReloading .CubeWarfareAmmoReloadBar {
-  animation: CubeWarfareReload var(--cubeWarfareReloadMs) linear both;
-  background-color: #fff;
-  display: block;
-  height: .3rem;
-  transform-origin: left
-}
-
-.CubeWarfareAmmo .CubeWarfareAmmoGun {
-  height: 1.8rem;
-  width: 3.4rem
-}
-
-html.TouchHotbar .CubeWarfareAmmo .CubeWarfareAmmoGun {
-  display: none
-}
-
-.CubeWarfareAmmo .CubeWarfareAmmoKey {
-  font-size: .8rem
-}
-
-@keyframes CubeWarfareReload {
-  0% {
-    transform: scaleX(0)
-  }
-
-  to {
-    transform: scaleX(1)
-  }
-}
-
-.MatchCountdownRing {
-  display: grid;
-  height: 4.4rem;
-  place-items: center;
-  position: relative;
-  width: 4.4rem
-}
-
-.MatchCountdownRing>svg {
-  inset: 0;
-  position: absolute;
-  transform: rotate(-90deg)
-}
-
-.MatchCountdownRing circle {
-  fill: none;
-  stroke-width: 4
-}
-
-.MatchCountdownRing .MatchCountdownRingTrack {
-  fill: #1a1f2e;
-  stroke: hsla(0, 0%, 95%, .1)
-}
-
-.MatchCountdownRing .MatchCountdownRingFill {
-  stroke: #fff;
-  transition: stroke-dashoffset 1s linear
-}
-
-.MatchCountdownRing b {
-  font-size: 1.8rem;
-  position: relative
-}
-
-.CubeWarfareCoin {
-  color: #ffb914
-}
-
-body.CubeWarfareUi .DamageFeedback .DamageFeedbackArcs {
-  z-index: 7
-}
-
-.MatchDeathCard {
-  --team: #ff8a80;
-  --cardWidth: 36rem;
-  display: flex;
-  flex-direction: column;
-  font-size: 1rem;
-  gap: .6rem;
-  text-align: left;
-  width: min(var(--cardWidth), 90vw)
-}
-
-@media(min-width:926px) {
-  .MatchDeathCard {
-    width: clamp(22rem, 100vw - 2*(300px + 2rem) - 2rem - 8px, var(--cardWidth))
-  }
-}
-
-.MatchDeathCard .MatchDeathKiller {
-  grid-gap: .9em;
-  align-items: center;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  display: grid;
-  gap: .9em;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  padding: .7em .9em
-}
-
-.MatchDeathCard .MatchDeathKiller .MatchCountdownRing {
-  height: 4.4em;
-  width: 4.4em
-}
-
-.MatchDeathCard .MatchDeathKiller .MatchCountdownRing b {
-  font-size: 1.8em
-}
-
-.MatchDeathCard .MatchDeathHead {
-  display: grid;
-  font-size: 2.4em;
-  height: 1.5em;
-  place-items: center;
-  width: 1.5em
-}
-
-.MatchDeathCard .MatchDeathHead.MatchDeathSkull {
-  background: #1a1f2e;
-  color: #ff8a80;
-  font-size: 1.8em;
-  height: 2em;
-  width: 2em
-}
-
-.MatchDeathCard .MatchDeathWho {
-  display: flex;
-  flex-direction: column;
-  gap: .15em;
-  min-width: 0
-}
-
-.MatchDeathCard .MatchDeathWho .MatchDeathEyebrow {
-  color: #ff8a80;
-  font-size: .8em;
-  letter-spacing: .1em;
-  text-transform: uppercase
-}
-
-.MatchDeathCard .MatchDeathWho .MatchDeathName {
-  color: var(--teamText, var(--team));
-  font-size: 1.7em;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.MatchDeathCard .MatchDeathWho .MatchDeathDetail {
-  align-items: center;
-  color: #cfcfcf;
-  display: flex;
-  font-size: .95em;
-  gap: .4em
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed {
-  align-items: flex-end;
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  margin-top: var(--clientGameKillfeedOffset, .3rem)
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
+.SecretSantaYouTab {
+  align-items: stretch;
+  animation: secretSantaPop .35s ease-out;
   background: rgba(38, 52, 93, .85);
   border: 1px solid #0f0f0f;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: none;
+  box-sizing: border-box;
+  color: #fff;
+  color: #cfcfcf;
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow: hidden;
+  pointer-events: none;
+  text-align: center
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaYouTab {
+    font-size: .9em
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaYouTab {
+    font-size: .9em
+  }
+}
+
+.SecretSantaYouTab>* {
+  padding: .15rem .8rem
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner {
+  background: #e34f4f;
+  color: #fff;
+  font-size: 1.15em;
   font-weight: 800;
-  gap: .45rem;
-  margin: 0;
-  padding: .25rem .55rem;
+  padding-block: .2rem;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner .svg-inline--fa,
+.SecretSantaYouTab .SecretSantaHuntedBanner.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaYouTab .SecretSantaHuntedBanner .svg-inline--fa path:only-of-type,
+.SecretSantaYouTab .SecretSantaHuntedBanner.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SecretSantaYouTab .SecretSantaSpotted {
+  color: #ff8a80;
+  font-weight: 800
+}
+
+.SecretSantaMapPanel {
+  --ss-map-max: clamp(220px, 23rem, 400px);
+  container-type: size;
+  align-items: center;
+  bottom: max(var(--hud-safe-bottom, var(--notchBottom)) + 4.5rem, var(--ss-map-bottom, 0px));
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  position: fixed;
+  right: calc(var(--hud-safe-right, var(--notchRight)) + .5rem);
+  top: max(var(--hud-safe-top, var(--notchTop)) + 4.5rem, var(--ss-map-top, 0px));
+  width: var(--ss-map-max);
+  z-index: 0
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaMapPanel {
+    --ss-map-max: min(46vh, 180px);
+    bottom: max(var(--hud-safe-bottom, var(--notchBottom)) + .5rem, var(--ss-map-bottom, 0px));
+    top: max(var(--hud-safe-top, var(--notchTop)) + 3.5rem, var(--ss-map-top, 0px))
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaMapPanel {
+    --ss-map-max: min(38vw, 150px);
+    top: max(var(--hud-safe-top, var(--notchTop)) + 4.5rem, var(--ss-map-top, 0px), 50% - 34px)
+  }
+}
+
+.SecretSantaMapPanel .SecretSantaMapStack {
+  --ss-map-size: max(min(100cqw, 100cqh - var(--ss-map-legend-room, 0px)), 80px);
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+@supports not (width:1cqw) {
+  .SecretSantaMapPanel .SecretSantaMapStack {
+    --ss-map-size: var(--ss-map-max)
+  }
+}
+
+.SecretSantaMapPanel.WithLegendRoom {
+  --ss-map-legend-room: 1.9rem
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaMapPanel.WithLegendRoom {
+    --ss-map-legend-room: 24px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaMapPanel.WithLegendRoom {
+    --ss-map-legend-room: 2.6rem
+  }
+}
+
+.SecretSantaMapPanel .SecretSantaMapLegend {
+  align-items: center;
+  animation-duration: .3s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: max(.75rem, 11px);
+  font-weight: 800;
+  font-weight: 600;
+  gap: .35em;
+  isolation: isolate;
+  line-height: 1.2;
+  max-width: var(--ss-map-size);
+  padding: .15rem .45rem .15rem .2rem;
+  pointer-events: none;
   white-space: nowrap
 }
 
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.Local {
-  border-color: #ffb914;
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
+.SecretSantaMapPanel .SecretSantaMapLegend.Empty {
+  visibility: hidden
 }
 
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  margin: 0;
-  overflow: hidden;
-  text-overflow: ellipsis
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaMapPanel .SecretSantaMapLegend {
+    font-size: 11px
+  }
 }
 
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  color: color-mix(in srgb, var(--killfeedKillerColour, #fff) 65%, #fff)
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaMapPanel .SecretSantaMapLegend {
+    text-align: right;
+    white-space: normal
+  }
 }
 
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName {
-  color: color-mix(in srgb, var(--killfeedDeadColour, #fff) 65%, #fff)
+.SecretSantaMapPanel .SecretSantaMapLegend .SecretSantaMapLegendSwatch {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex: none;
+  font-size: .85em;
+  height: 1.5em;
+  justify-content: center;
+  position: relative;
+  width: 1.5em
 }
 
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillstreak {
-  background-color: #ffb914;
-  color: #1a1f2e;
-  font-size: .7em;
-  font-weight: 900;
-  padding: 0 .25rem;
-  text-shadow: none
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-  margin: 0
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-  font-size: 1rem
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  max-width: 8rem
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem {
-  height: 1.5rem;
-  width: 1.5rem
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedItem.Gun {
-  width: 3.2rem
-}
-
-body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedHeadshotIcon {
-  color: #fcd373;
-  font-size: .95rem
-}
-
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName {
-  color: #fff
-}
-
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before,
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
-  border: 1px solid #0f0f0f;
+.SecretSantaMapPanel .SecretSantaMapLegend .SecretSantaMapLegendSwatch:before {
+  background: repeating-linear-gradient(-45deg, rgba(227, 79, 79, .5) 0 3px, rgba(49, 12, 0, .25) 3px 7px);
+  border: max(2px, .12rem) dashed #fc6464;
+  box-shadow: 0 0 0 1px rgba(26, 31, 46, .6), inset 0 0 0 1px rgba(26, 31, 46, .6);
+  box-sizing: border-box;
   content: "";
-  display: inline-block;
-  height: .7em;
-  margin-right: .35rem;
-  width: .7em
+  inset: 0;
+  position: absolute
 }
 
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
-  background-color: var(--killfeedKillerColour)
+.SecretSantaMapPanel .SecretSantaMapLegend .SecretSantaMapLegendSwatch>* {
+  position: relative
 }
 
-body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before {
-  background-color: var(--killfeedDeadColour)
+.SecretSantaFlash {
+  background: #eef4ff;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  visibility: visible;
+  z-index: -1
 }
 
-.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun {
-  display: grid;
-  height: 1.6rem;
-  place-items: center;
-  width: 1.6rem
+.SecretSantaRing {
+  display: none;
+  height: max(3.4rem, 40px);
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: 50%;
+  translate: -50% -50%;
+  width: max(3.4rem, 40px);
+  z-index: 1
 }
 
-.ShootingDeathCard .MatchDeathDetail .ShootingDeathGun .ItemTwoDRepresentation {
+.SecretSantaRing>svg {
+  display: block;
   height: 100%;
+  overflow: visible;
+  rotate: -90deg;
   width: 100%
 }
 
-.ShootingDeathCard .MatchDeathDetail .ShootingDeathHeadshot {
-  color: #fcd373
+.SecretSantaRing circle {
+  fill: none;
+  stroke-width: 3.5
 }
 
-.ShootingDeathCard .ShootingDeathLife {
+.SecretSantaRing .SecretSantaRingTrack {
+  stroke: rgba(26, 31, 46, .6)
+}
+
+.SecretSantaRing .SecretSantaRingFill {
+  stroke: #ffb914;
+  stroke-linecap: round
+}
+
+.SecretSantaRing.Naughty,
+.SecretSantaRing.Wrapping {
+  display: block
+}
+
+.SecretSantaRing.Naughty .SecretSantaRingFill {
+  stroke: #e34f4f
+}
+
+.SecretSantaRing.Cancelled .SecretSantaRingFill {
+  stroke: #cfcfcf
+}
+
+.SecretSantaRing .SecretSantaNaughty {
+  align-items: center;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #fff;
   display: flex;
-  gap: .4rem
+  flex-direction: column;
+  font-size: max(1rem, 12px);
+  left: 50%;
+  line-height: 1.25;
+  padding: .25rem .6rem;
+  position: absolute;
+  top: calc(100% + .4rem);
+  translate: -50% 0;
+  white-space: nowrap
 }
 
-.ShootingDeathCard .ShootingDeathLife .MatchStat {
-  background: #3c4b68;
-  flex: 1 1
+@media(orientation:landscape)and (max-height:500px)and (pointer:coarse) {
+  html:not(.HudMove-interact) body.SecretSantaMatchOrFinish .SecretSantaRing .SecretSantaNaughty {
+    left: auto;
+    right: calc(100% + .4rem);
+    top: calc(50% + .4rem);
+    translate: none
+  }
 }
 
-.ShootingDeathCard .ShootingDeathLife .MatchStat b {
-  font-size: 1.3rem
+.SecretSantaRing .SecretSantaNaughtyTitle {
+  color: #ff8a80;
+  font-size: 1.15em
 }
 
-.ShootingDeathCard .ShootingDeathActions {
+@keyframes secretSantaPop {
+  0% {
+    transform: scale(1)
+  }
+
+  40% {
+    transform: scale(1.25)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi .RightInfoDivContainer .RightInfoDiv {
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  max-width: min(34rem, 46vw)
+}
+
+body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner {
+  font-size: max(1.15rem, 13px);
+  line-height: 1.35;
+  padding: .6rem .9rem
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner {
+    font-size: max(.95rem, 11px);
+    line-height: 1.25;
+    padding: .4rem .6rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi .RightInfoDivContainer .RightInfoDiv .RightInfoDivInner {
+    font-size: max(.95rem, 11px);
+    line-height: 1.25;
+    padding: .4rem .6rem
+  }
+
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi .RightInfoDivContainer .RightInfoDiv {
+    background: #22283b;
+    margin: 0;
+    max-height: none;
+    max-width: calc(100vw - var(--notchRight) - 66px);
+    position: fixed;
+    right: calc(var(--notchRight) + 58px);
+    top: calc(var(--notchTop) + 40px)
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi:has(.RespawnBackgroundScreen):not(:has(.HidableBannerWrapperHidden .RespawnBackgroundScreen)) .RightInfoDivContainer .RightInfoDiv {
+    max-width: calc(50vw - 13rem)
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi:has(.RespawnBackgroundScreen):not(:has(.HidableBannerWrapperHidden .RespawnBackgroundScreen)) .RightInfoDivContainer .RightInfoDiv {
+    visibility: hidden
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  body.SecretSantaMode:not(.SecretSantaHudShown) .InGameUi:has(.Chat.Chatting) .RightInfoDivContainer .RightInfoDiv {
+    visibility: hidden
+  }
+}
+
+body.SecretSantaMode .InGameUi.HiddenByCamera .TouchComponentsButtons,
+body.SecretSantaMode .InGameUi.HiddenByCamera .TouchInteractHit,
+body.SecretSantaMode .InGameUi.HiddenByCamera .TouchMovementWrapper,
+body.SecretSantaMode .InGameUi[data-camera-fade] .TouchComponentsButtons,
+body.SecretSantaMode .InGameUi[data-camera-fade] .TouchInteractHit,
+body.SecretSantaMode .InGameUi[data-camera-fade] .TouchMovementWrapper,
+body.SecretSantaPodium .InGameUi .Chat:not(.Chatting) .ChatMessages,
+body.SecretSantaPodium .InGameUi .EffectInfosWrapper,
+body.SecretSantaPodium .InGameUi .HotBarRow,
+body.SecretSantaPodium .InGameUi .RespawnBackgroundScreen,
+body.SecretSantaPodium .InGameUi .RightInfoDivContainer,
+body.SecretSantaPodium .InGameUi .TouchComponentsButtons,
+body.SecretSantaPodium .InGameUi .TouchInteractHit,
+body.SecretSantaPodium .InGameUi .TouchMovementWrapper {
+  visibility: hidden
+}
+
+.SecretSantaIntroSteps {
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  text-align: left
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps {
+    gap: .45rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps {
+    gap: .7rem
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroStep {
   align-items: center;
   display: flex;
-  flex-wrap: wrap;
-  gap: .6rem .8rem
+  gap: 1rem
 }
 
-.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout {
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps .SecretSantaIntroStep {
+    gap: .7rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroStep {
+    grid-gap: 3px 8px;
+    align-items: center;
+    display: grid;
+    gap: 3px 8px;
+    grid-template-columns: auto 1fr
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroBadge {
+  align-items: center;
+  background: color-mix(in srgb, #ffb914 22%, #26345d);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: border-box;
+  color: #ffb914;
+  display: flex;
   flex: none;
-  font-size: 1.15rem;
-  min-height: 44px
+  font-size: max(2.1rem, 19px);
+  height: max(4.2rem, 38px);
+  justify-content: center;
+  line-height: 1;
+  width: max(4.2rem, 38px)
 }
 
-.ShootingDeathCard .ShootingDeathActions .ShootingDeathLoadout .ShootingDeathLoadoutText {
-  align-items: center;
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps .SecretSantaIntroBadge {
+    font-size: 16px;
+    height: 32px;
+    width: 32px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroBadge {
+    font-size: 13px;
+    height: 26px;
+    width: 26px
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroText {
   display: flex;
-  gap: .5em
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
 }
 
-.ShootingDeathCard .ShootingDeathActions .ShootingDeathStatus {
-  flex: 1 1 10rem;
-  font-size: 1.4rem;
-  text-align: center
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroText {
+    display: contents
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroTitle {
+  color: #ffb914;
+  font-size: max(2.3rem, 20px);
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroTitle .svg-inline--fa,
+.SecretSantaIntroSteps .SecretSantaIntroTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroTitle .svg-inline--fa path:only-of-type,
+.SecretSantaIntroSteps .SecretSantaIntroTitle.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps .SecretSantaIntroTitle {
+    font-size: 18px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroTitle {
+    font-size: 19px
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroLine {
+  color: #fff;
+  font-size: max(1.6rem, 15px);
+  font-weight: 800;
+  line-height: 1.25
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps .SecretSantaIntroLine {
+    font-size: 14px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroLine {
+    font-size: 15px;
+    grid-column: 1/-1
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroCoal {
+  align-items: center;
+  border-top: 1px solid hsla(0, 0%, 95%, .1);
+  color: #f2f2f2;
+  display: flex;
+  font-size: max(1.35rem, 13px);
+  font-weight: 800;
+  gap: .6rem;
+  line-height: 1.25;
+  margin-top: .2rem;
+  padding-top: .8rem
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaIntroSteps .SecretSantaIntroCoal {
+    margin-top: 0;
+    padding-top: .45rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaIntroSteps .SecretSantaIntroCoal {
+    font-size: 13px
+  }
+}
+
+.SecretSantaIntroSteps .SecretSantaIntroCoal svg {
+  color: #ffb914
 }
 
 @keyframes rainbowShimmer {
@@ -2119,198 +2313,114 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
   }
 }
 
-.ShootingResults {
-  --result: #ffb914;
+.SecretSantaSnowTitle {
   align-items: center;
-  animation: fadeIn .25s ease-out both;
-  background: rgba(26, 31, 46, .85);
-  box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  display: none;
   inset: 0;
   justify-content: center;
-  padding: max(var(--notchTop), 1rem) 1rem max(var(--notchBottom), 1rem);
+  opacity: 0;
+  padding-bottom: 4vh;
   pointer-events: none;
-  position: fixed;
-  z-index: 7
+  position: fixed
 }
 
-.ShootingResults.Lost {
-  --result: #fc6464
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaSnowTitle {
+    padding-bottom: 0
+  }
 }
 
-.ShootingResults .ShootingResultsScore {
-  align-items: center;
-  display: flex;
-  font-size: 1.3rem;
-  gap: .8rem
-}
-
-.ShootingResults .ShootingResultsScore b {
-  color: var(--team);
-  font-size: 2.2rem
-}
-
-.ShootingResults .ShootingResultsScore .ShootingResultsDash,
-.ShootingResults .ShootingResultsScore .ShootingResultsTeam {
-  color: #cfcfcf
-}
-
-.ShootingResults .ShootingResultsWhy {
-  color: #cfcfcf;
-  font-size: .95rem;
-  margin-top: -.6rem
-}
-
-.ShootingResults .ShootingResultsPodium {
-  align-items: flex-end;
-  display: flex;
-  gap: .7rem;
-  margin-top: 1rem
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
-  --place: #cfcfcf;
-  align-items: center;
-  background: #22283b;
+.SecretSantaSnowTitle .SecretSantaSnowTitleCard {
+  align-items: stretch;
+  background: #303a59;
   border: 1px solid #0f0f0f;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
+  color: #fff;
   display: flex;
   flex-direction: column;
-  gap: .3rem;
-  padding: .7rem .6rem .6rem;
-  position: relative;
-  width: min(11rem, 28vw)
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 {
-  --place: #ffb914;
-  padding-top: 1.2rem
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place3 {
-  --place: #ff922b
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Mine {
-  background: #303a59;
-  outline: 2px solid #ffb914;
-  outline-offset: -2px
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumCrown {
-  color: #ffb914;
-  filter: drop-shadow(0 0 .08rem rgba(0, 0, 0, .7));
-  font-size: 1.8rem;
-  position: absolute;
-  top: -1.4rem
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
-  font-size: 2.4rem;
-  isolation: isolate;
-  margin-bottom: .3em
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
-  font-size: 3rem
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumPlace {
-  color: var(--place);
-  font-size: .8rem;
-  letter-spacing: .1em;
-  position: relative;
-  text-transform: uppercase
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumName {
-  font-size: 1.05rem;
-  max-width: 100%;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Team .ShootingPodiumName {
-  color: var(--team)
-}
-
-.ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumStats {
-  color: #cfcfcf;
-  font-size: .85rem
-}
-
-.ShootingResults .ShootingResultsYou {
-  display: flex;
-  gap: .4rem
-}
-
-.ShootingResults .ShootingResultsYou .MatchStat {
-  background: rgba(38, 52, 93, .85);
-  min-width: 6.5rem;
-  padding: .4rem .6rem
-}
-
-.ShootingResults .ShootingResultsYou .MatchStat b {
-  font-size: 1.4rem
-}
-
-.ShootingResults .ShootingResultsNext {
-  align-items: center;
-  color: #cfcfcf;
-  display: flex;
-  font-size: 1rem;
-  gap: .6rem
-}
-
-.ShootingResults .ShootingResultsNext .ShootingResultsBar {
-  background: #1a1f2e;
-  height: .4rem;
-  position: relative;
-  width: 10rem
-}
-
-.ShootingResults .ShootingResultsNext .ShootingResultsBar i {
-  animation: ShootingResultsDrain var(--lobbyMs) linear calc(var(--lobbyElapsedMs)*-1) both;
-  background: #f2f2f2;
-  inset: 0;
-  position: absolute;
-  transform-origin: left
+  max-width: min(92vw, 54rem);
+  padding: 1.4rem 2.4rem 1.2rem;
+  width: max-content
 }
 
 @media(orientation:landscape)and (max-height:500px) {
-  .ShootingResults {
-    gap: .6rem
-  }
-
-  .ShootingResults .ShootingResultsPodium {
-    margin-top: .6rem
-  }
-
-  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
-    padding: .5rem .4rem .4rem
-  }
-
-  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumHead {
-    font-size: 1.8rem
-  }
-
-  .ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Place1 .ShootingPodiumHead {
-    font-size: 2.2rem
+  .SecretSantaSnowTitle .SecretSantaSnowTitleCard {
+    max-width: min(86vw, 560px);
+    padding: .6rem 1.4rem .5rem
   }
 }
 
-@keyframes ShootingResultsDrain {
-  0% {
-    transform: scaleX(1)
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaSnowTitle .SecretSantaSnowTitleCard {
+    max-width: calc(100vw - var(--notchRight)*2 - 124px);
+    padding-block: .9rem .7rem;
+    padding-inline: .8rem
   }
+}
 
-  to {
-    transform: scaleX(0)
+.SecretSantaSnowTitle .SecretSantaSnowTitleName {
+  color: #fff;
+  font-size: max(3.6rem, 30px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 1.1rem;
+  text-align: center;
+  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f;
+  white-space: nowrap
+}
+
+.SecretSantaSnowTitle .SecretSantaSnowTitleName .svg-inline--fa,
+.SecretSantaSnowTitle .SecretSantaSnowTitleName.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SecretSantaSnowTitle .SecretSantaSnowTitleName .svg-inline--fa path:only-of-type,
+.SecretSantaSnowTitle .SecretSantaSnowTitleName.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaSnowTitle .SecretSantaSnowTitleName {
+    font-size: 24px;
+    margin-bottom: .5rem
   }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .SecretSantaSnowTitle .SecretSantaSnowTitleName {
+    font-size: 24px;
+    margin-bottom: .7rem
+  }
+}
+
+.SecretSantaSnowTitle .SecretSantaSnowTitleIcon {
+  color: #fc6464;
+  margin-right: .35em
+}
+
+.SecretSantaSnowTitle .SecretSantaSnowTitleClose {
+  align-items: center;
+  color: #cfcfcf;
+  display: flex;
+  font-size: max(1.15rem, 12px);
+  font-weight: 800;
+  gap: .45em;
+  justify-content: center;
+  margin-top: .9rem;
+  visibility: hidden
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .SecretSantaSnowTitle .SecretSantaSnowTitleClose {
+    margin-top: .35rem
+  }
+}
+
+.SecretSantaSnowTitle.Closable .SecretSantaSnowTitleClose {
+  visibility: visible
 }

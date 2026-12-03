@@ -1,25 +1,25 @@
-export const id = 65;
-export const ids = [65];
+export const id = 67;
+export const ids = [67];
 export const modules = {
-  6174: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      MAX_LINES: () => kU,
-      MAX_SETTLE_MS: () => VU,
-      SETTLE_MS: () => DU,
-      ScrollDebugLog: () => eU,
-      changeText: () => CU,
-      elementText: () => KU,
-      fullStateText: () => mU,
-      startScrollDebug: () => lU,
-      touchedText: () => FU
+  6295: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      MAX_LINES: () => nU,
+      MAX_SETTLE_MS: () => pU,
+      SETTLE_MS: () => gU,
+      ScrollDebugLog: () => vU,
+      changeText: () => eU,
+      elementText: () => qU,
+      fullStateText: () => LU,
+      startScrollDebug: () => iU,
+      touchedText: () => CU
     });
-    var qU = yU(21),
-      RU = yU(4308);
-    const DU = 300,
-      VU = 2e3,
-      kU = 40,
-      MU = 2,
-      ZU = {
+    var tU = FU(22),
+      aU = FU(4437);
+    const gU = 300,
+      pU = 2e3,
+      nU = 40,
+      NU = 2,
+      dU = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,118 +31,118 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      nU = Object.keys(ZU),
-      TU = new Set(["scrollHeight", "innerHeight"]);
+      AU = Object.keys(dU),
+      oU = new Set(["scrollHeight", "innerHeight"]);
 
-    function hU(UU, oU) {
-      const yU = 10 ** oU;
-      return Math.round(UU * yU) / yU
+    function WU(UU, uU) {
+      const FU = 10 ** uU;
+      return Math.round(UU * FU) / FU
     }
 
-    function PU() {
+    function KU() {
       const UU = window.visualViewport;
       return {
-        vvOffsetTop: hU(UU.offsetTop, 1),
-        vvOffsetLeft: hU(UU.offsetLeft, 1),
-        vvPageTop: hU(UU.pageTop, 1),
-        vvPageLeft: hU(UU.pageLeft, 1),
-        vvHeight: hU(UU.height, 1),
-        vvScale: hU(UU.scale, 3),
-        scrollX: hU(window.scrollX, 1),
-        scrollY: hU(window.scrollY, 1),
+        vvOffsetTop: WU(UU.offsetTop, 1),
+        vvOffsetLeft: WU(UU.offsetLeft, 1),
+        vvPageTop: WU(UU.pageTop, 1),
+        vvPageLeft: WU(UU.pageLeft, 1),
+        vvHeight: WU(UU.height, 1),
+        vvScale: WU(UU.scale, 3),
+        scrollX: WU(window.scrollX, 1),
+        scrollY: WU(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function pU(UU, oU) {
-      return `${ZU[UU]} ${oU}`
+    function xU(UU, uU) {
+      return `${dU[UU]} ${uU}`
     }
 
-    function mU(UU) {
-      return nU.map((oU => pU(oU, String(UU[oU])))).join(", ")
+    function LU(UU) {
+      return AU.map((uU => xU(uU, String(UU[uU])))).join(", ")
     }
 
-    function CU(UU, oU, yU, qU) {
-      return nU.flatMap((RU => {
-        const DU = UU[RU] !== oU[RU],
-          VU = yU[RU] < Math.min(UU[RU], oU[RU]) || qU[RU] > Math.max(UU[RU], oU[RU]);
-        if (!DU && !VU && !TU.has(RU)) return [];
-        return [pU(RU, `${DU?`${UU[RU]} -> ${oU[RU]}`:String(oU[RU])}${VU?` (via ${yU[RU]}..${qU[RU]})`:""}`)]
+    function eU(UU, uU, FU, tU) {
+      return AU.flatMap((aU => {
+        const gU = UU[aU] !== uU[aU],
+          pU = FU[aU] < Math.min(UU[aU], uU[aU]) || tU[aU] > Math.max(UU[aU], uU[aU]);
+        if (!gU && !pU && !oU.has(aU)) return [];
+        return [xU(aU, `${gU?`${UU[aU]} -> ${uU[aU]}`:String(uU[aU])}${pU?` (via ${FU[aU]}..${tU[aU]})`:""}`)]
       })).join(", ")
     }
 
-    function wU(UU, oU, yU) {
-      return Object.fromEntries(nU.map((qU => [qU, yU(UU[qU], oU[qU])])))
+    function bU(UU, uU, FU) {
+      return Object.fromEntries(AU.map((tU => [tU, FU(UU[tU], uU[tU])])))
     }
 
-    function KU(UU) {
-      var oU;
-      const yU = (null !== (oU = UU.getAttribute("class")) && void 0 !== oU ? oU : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${UU.tagName.toLowerCase()}${yU?`.${yU}`:""}`
+    function qU(UU) {
+      var uU;
+      const FU = (null !== (uU = UU.getAttribute("class")) && void 0 !== uU ? uU : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${UU.tagName.toLowerCase()}${FU?`.${FU}`:""}`
     }
 
-    function FU(UU, oU) {
-      const yU = [];
-      for (let qU = UU.parentElement; null !== qU && yU.length < MU; qU = qU.parentElement) {
-        const UU = oU(qU);
-        "auto" !== UU && yU.push(`${UU} on ${KU(qU)}`)
+    function CU(UU, uU) {
+      const FU = [];
+      for (let tU = UU.parentElement; null !== tU && FU.length < NU; tU = tU.parentElement) {
+        const UU = uU(tU);
+        "auto" !== UU && FU.push(`${UU} on ${qU(tU)}`)
       }
-      return `${KU(UU)} touch-action ${oU(UU)}${yU.length>0?` (${yU.join(", ")})`:""}`
+      return `${qU(UU)} touch-action ${uU(UU)}${FU.length>0?` (${FU.join(", ")})`:""}`
     }
-    class eU {
+    class vU {
       constructor(UU) {
         this.deps = UU, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
           const UU = this.deps.now(),
-            oU = UU - this.lastEventMs;
-          if (oU < DU && UU - this.burstStartMs < VU) return void(this.timer = setTimeout(this.settle, DU - oU));
+            uU = UU - this.lastEventMs;
+          if (uU < gU && UU - this.burstStartMs < pU) return void(this.timer = setTimeout(this.settle, gU - uU));
           this.timer = null;
-          const yU = this.deps.read(),
+          const FU = this.deps.read(),
             {
-              last: qU,
-              innerScrolled: RU,
-              burstTouch: MU
+              last: tU,
+              innerScrolled: aU,
+              burstTouch: NU
             } = this,
-            ZU = wU(this.low, yU, Math.min),
-            TU = wU(this.high, yU, Math.max);
-          if (this.last = yU, this.low = yU, this.high = yU, this.innerScrolled = null, PU = ZU, pU = TU, nU.every((UU => PU[UU] === pU[UU])) || !this.burstInGame || !this.deps.inGame()) return;
-          var PU, pU;
-          if (this.lines === kU) return this.capped = !0, void this.deps.log(`further changes unlogged: ${kU} lines logged`);
+            dU = bU(this.low, FU, Math.min),
+            oU = bU(this.high, FU, Math.max);
+          if (this.last = FU, this.low = FU, this.high = FU, this.innerScrolled = null, KU = dU, xU = oU, AU.every((UU => KU[UU] === xU[UU])) || !this.burstInGame || !this.deps.inGame()) return;
+          var KU, xU;
+          if (this.lines === nU) return this.capped = !0, void this.deps.log(`further changes unlogged: ${nU} lines logged`);
           this.lines++;
-          const mU = null === MU ? "no touch yet" : `touch on ${MU.text}, ${Math.round(this.burstStartMs-MU.atMs)} ms before`,
-            FU = null === RU ? "" : `; inner scroll ${KU(RU)} scrollTop ${hU(RU.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(UU-this.burstStartMs)} ms; ${mU}${FU}: ${CU(qU,yU,ZU,TU)}`)
-        }, this.last = UU.read(), this.low = this.last, this.high = this.last, UU.log(`start: ${mU(this.last)}`)
+          const LU = null === NU ? "no touch yet" : `touch on ${NU.text}, ${Math.round(this.burstStartMs-NU.atMs)} ms before`,
+            CU = null === aU ? "" : `; inner scroll ${qU(aU)} scrollTop ${WU(aU.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(UU-this.burstStartMs)} ms; ${LU}${CU}: ${eU(tU,FU,dU,oU)}`)
+        }, this.last = UU.read(), this.low = this.last, this.high = this.last, UU.log(`start: ${LU(this.last)}`)
       }
       moved() {
         let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const oU = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== UU && (null === oU || !UU.contains(oU.target))) return;
-        const yU = this.deps.now();
-        this.lastEventMs = yU, null === this.timer && (this.burstStartMs = yU, this.burstInGame = this.deps.inGame(), this.burstTouch = oU, this.timer = setTimeout(this.settle, DU));
-        const qU = this.deps.read();
-        this.low = wU(this.low, qU, Math.min), this.high = wU(this.high, qU, Math.max), this.innerScrolled = null !== UU && void 0 !== UU ? UU : this.innerScrolled
+        const uU = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== UU && (null === uU || !UU.contains(uU.target))) return;
+        const FU = this.deps.now();
+        this.lastEventMs = FU, null === this.timer && (this.burstStartMs = FU, this.burstInGame = this.deps.inGame(), this.burstTouch = uU, this.timer = setTimeout(this.settle, gU));
+        const tU = this.deps.read();
+        this.low = bU(this.low, tU, Math.min), this.high = bU(this.high, tU, Math.max), this.innerScrolled = null !== UU && void 0 !== UU ? UU : this.innerScrolled
       }
     }
 
-    function lU() {
+    function iU() {
       let UU = null;
-      const oU = new eU({
-        read: PU,
-        inGame: () => "inGame" === qU.e.get("gameState"),
+      const uU = new vU({
+        read: KU,
+        inGame: () => "inGame" === tU.d.get("gameState"),
         lastTouch: () => UU,
         log: UU => {
-          (0, RU.j)("scroll", UU)
+          (0, aU.l)("scroll", UU)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (oU => {
-        if (oU.target instanceof Element) {
-          const yU = FU(oU.target, (UU => getComputedStyle(UU).touchAction));
+      document.addEventListener("touchstart", (uU => {
+        if (uU.target instanceof Element) {
+          const FU = CU(uU.target, (UU => getComputedStyle(UU).touchAction));
           UU = {
-            target: oU.target,
-            text: yU,
+            target: uU.target,
+            text: FU,
             atMs: performance.now()
           }
         }
@@ -150,19 +150,19 @@ export const modules = {
         capture: !0,
         passive: !0
       }), document.addEventListener("scroll", (UU => {
-        oU.moved(UU.target instanceof Element ? UU.target : null)
+        uU.moved(UU.target instanceof Element ? UU.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const yU = () => {
-        oU.moved()
+      const FU = () => {
+        uU.moved()
       };
-      window.addEventListener("resize", yU, {
+      window.addEventListener("resize", FU, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", yU, {
+      }), window.visualViewport.addEventListener("scroll", FU, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", yU, {
+      }), window.visualViewport.addEventListener("resize", FU, {
         passive: !0
       })
     }

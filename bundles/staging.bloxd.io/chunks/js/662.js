@@ -1,172 +1,101 @@
 export const id = 662;
 export const ids = [662];
 export const modules = {
-  56278: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      _HDRTextureLoader: () => nU
+  56842: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      _IESTextureLoader: () => nU
     });
-    var qU = yU(39975);
-    class RU {
-      static ConvertPanoramaToCubemap(UU, oU, yU, qU) {
-        let RU, DU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          VU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!UU) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (UU.length != oU * yU * 3) {
-          if (UU.length != oU * yU * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          RU = 4
-        } else RU = 3;
-        return {
-          front: this.CreateCubemapTexture(qU, this.FACE_FRONT, UU, oU, yU, DU, VU, RU),
-          back: this.CreateCubemapTexture(qU, this.FACE_BACK, UU, oU, yU, DU, VU, RU),
-          left: this.CreateCubemapTexture(qU, this.FACE_LEFT, UU, oU, yU, DU, VU, RU),
-          right: this.CreateCubemapTexture(qU, this.FACE_RIGHT, UU, oU, yU, DU, VU, RU),
-          up: this.CreateCubemapTexture(qU, this.FACE_UP, UU, oU, yU, DU, VU, RU),
-          down: this.CreateCubemapTexture(qU, this.FACE_DOWN, UU, oU, yU, DU, VU, RU),
-          size: qU,
-          type: 1,
-          format: 4,
-          gammaSpace: !1
-        }
-      }
-      static CreateCubemapTexture(UU, oU, yU, qU, RU, DU, VU, kU) {
-        const MU = new ArrayBuffer(UU * UU * 4 * 3),
-          ZU = new Float32Array(MU),
-          nU = DU ? Math.max(1, Math.round(qU / 4 / UU)) : 1,
-          TU = 1 / nU,
-          hU = TU * TU,
-          PU = oU[1].subtract(oU[0]).scale(TU / UU),
-          pU = oU[3].subtract(oU[2]).scale(TU / UU),
-          mU = 1 / UU;
-        let CU = 0;
-        for (let wU = 0; wU < UU; wU++)
-          for (let DU = 0; DU < nU; DU++) {
-            let DU = oU[0],
-              MU = oU[2];
-            for (let oU = 0; oU < UU; oU++)
-              for (let TU = 0; TU < nU; TU++) {
-                const nU = MU.subtract(DU).scale(CU).add(DU);
-                nU.normalize();
-                const TU = this.CalcProjectionSpherical(nU, yU, qU, RU, kU, VU);
-                ZU[wU * UU * 3 + 3 * oU + 0] += TU.r * hU, ZU[wU * UU * 3 + 3 * oU + 1] += TU.g * hU, ZU[wU * UU * 3 + 3 * oU + 2] += TU.b * hU, DU = DU.add(PU), MU = MU.add(pU)
-              }
-            CU += mU * TU
-          }
-        return ZU
-      }
-      static CalcProjectionSpherical(UU, oU, yU, qU, RU, DU) {
-        let VU = Math.atan2(UU.z, UU.x);
-        const kU = Math.acos(UU.y);
-        for (; VU < -Math.PI;) VU += 2 * Math.PI;
-        for (; VU > Math.PI;) VU -= 2 * Math.PI;
-        let MU = VU / Math.PI;
-        const ZU = kU / Math.PI;
-        MU = .5 * MU + .5;
-        let nU = Math.round(MU * yU);
-        nU < 0 ? nU = 0 : nU >= yU && (nU = yU - 1);
-        let TU = Math.round(ZU * qU);
-        TU < 0 ? TU = 0 : TU >= qU && (TU = qU - 1);
-        const hU = DU ? qU - TU - 1 : TU;
-        return {
-          r: oU[hU * yU * RU + nU * RU + 0],
-          g: oU[hU * yU * RU + nU * RU + 1],
-          b: oU[hU * yU * RU + nU * RU + 2]
-        }
+    var tU = FU(40429);
+
+    function aU(UU) {
+      return UU.split(" ").filter((UU => "" !== UU)).map((UU => parseFloat(UU)))
+    }
+
+    function gU(UU, uU, FU) {
+      for (; FU.length !== uU;) {
+        const uU = aU(UU.lines[UU.index++]);
+        FU.push(...uU)
       }
     }
 
-    function DU(UU, oU, yU, qU, RU, DU) {
-      RU > 0 ? (RU = function(UU, oU) {
-        return oU > 1023 ? UU * Math.pow(2, 1023) * Math.pow(2, oU - 1023) : oU < -1074 ? UU * Math.pow(2, -1074) * Math.pow(2, oU + 1074) : UU * Math.pow(2, oU)
-      }(1, RU - 136), UU[DU + 0] = oU * RU, UU[DU + 1] = yU * RU, UU[DU + 2] = qU * RU) : (UU[DU + 0] = 0, UU[DU + 1] = 0, UU[DU + 2] = 0)
+    function pU(UU, uU, FU) {
+      let aU = 0,
+        gU = 0,
+        pU = 0,
+        nU = 0,
+        NU = 0,
+        dU = 0;
+      for (let tU = 0; tU < UU.numberOfHorizontalAngles - 1; tU++)
+        if (FU < UU.horizontalAngles[tU + 1] || tU === UU.numberOfHorizontalAngles - 2) {
+          gU = tU, pU = UU.horizontalAngles[tU], nU = UU.horizontalAngles[tU + 1];
+          break
+        } for (let tU = 0; tU < UU.numberOfVerticalAngles - 1; tU++)
+        if (uU < UU.verticalAngles[tU + 1] || tU === UU.numberOfVerticalAngles - 2) {
+          aU = tU, NU = UU.verticalAngles[tU], dU = UU.verticalAngles[tU + 1];
+          break
+        } const AU = nU - pU,
+        oU = dU - NU;
+      if (0 === oU) return 0;
+      const WU = 0 === AU ? 0 : (FU - pU) / AU,
+        KU = (uU - NU) / oU,
+        xU = 0 === AU ? gU : gU + 1,
+        LU = (0, tU.Lerp)(UU.candelaValues[gU][aU], UU.candelaValues[xU][aU], WU),
+        eU = (0, tU.Lerp)(UU.candelaValues[gU][aU + 1], UU.candelaValues[xU][aU + 1], WU);
+      return (0, tU.Lerp)(LU, eU, KU)
     }
-
-    function VU(UU, oU) {
-      let yU, qU = "";
-      for (let RU = oU; RU < UU.length - oU && (yU = String.fromCharCode(UU[RU]), "\n" != yU); RU++) qU += yU;
-      return qU
-    }
-
-    function kU(UU) {
-      let oU = VU(UU, 0);
-      if ("#" != oU[0] || "?" != oU[1]) throw "Bad HDR Format.";
-      let yU = !1,
-        qU = !1,
-        RU = 0;
-      do {
-        RU += oU.length + 1, oU = VU(UU, RU), "FORMAT=32-bit_rle_rgbe" == oU ? qU = !0 : 0 == oU.length && (yU = !0)
-      } while (!yU);
-      if (!qU) throw "HDR Bad header format, unsupported FORMAT";
-      RU += oU.length + 1, oU = VU(UU, RU);
-      const DU = /^-Y (.*) \+X (.*)$/g.exec(oU);
-      if (!DU || DU.length < 3) throw "HDR Bad header format, no size";
-      const kU = parseInt(DU[2]),
-        MU = parseInt(DU[1]);
-      if (kU < 8 || kU > 32767) throw "HDR Bad header format, unsupported size";
-      return RU += oU.length + 1, {
-        height: MU,
-        width: kU,
-        dataPosition: RU
-      }
-    }
-
-    function MU(UU, oU) {
-      return function(UU, oU) {
-        let yU = oU.height;
-        const qU = oU.width;
-        let RU, VU, kU, MU, nU, TU, hU, PU, pU = oU.dataPosition;
-        const mU = new ArrayBuffer(4 * qU),
-          CU = new Uint8Array(mU),
-          wU = new ArrayBuffer(oU.width * oU.height * 4 * 3),
-          KU = new Float32Array(wU);
-        for (; yU > 0;) {
-          if (RU = UU[pU++], VU = UU[pU++], kU = UU[pU++], MU = UU[pU++], 2 != RU || 2 != VU || 128 & kU || oU.width < 8 || oU.width > 32767) return ZU(UU, oU);
-          if ((kU << 8 | MU) != qU) throw "HDR Bad header format, wrong scan line width";
-          for (TU = 0, PU = 0; PU < 4; PU++)
-            for (hU = (PU + 1) * qU; TU < hU;)
-              if (RU = UU[pU++], VU = UU[pU++], RU > 128) {
-                if (nU = RU - 128, 0 == nU || nU > hU - TU) throw "HDR Bad Format, bad scanline data (run)";
-                for (; nU-- > 0;) CU[TU++] = VU
-              } else {
-                if (nU = RU, 0 == nU || nU > hU - TU) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (CU[TU++] = VU, --nU > 0)
-                  for (let oU = 0; oU < nU; oU++) CU[TU++] = UU[pU++]
-              } for (PU = 0; PU < qU; PU++) RU = CU[PU], VU = CU[PU + qU], kU = CU[PU + 2 * qU], MU = CU[PU + 3 * qU], DU(KU, RU, VU, kU, MU, (oU.height - yU) * qU * 3 + 3 * PU);
-          yU--
-        }
-        return KU
-      }(UU, oU)
-    }
-
-    function ZU(UU, oU) {
-      let yU = oU.height;
-      const qU = oU.width;
-      let RU, VU, kU, MU, ZU, nU = oU.dataPosition;
-      const TU = new ArrayBuffer(oU.width * oU.height * 4 * 3),
-        hU = new Float32Array(TU);
-      for (; yU > 0;) {
-        for (ZU = 0; ZU < oU.width; ZU++) RU = UU[nU++], VU = UU[nU++], kU = UU[nU++], MU = UU[nU++], DU(hU, RU, VU, kU, MU, (oU.height - yU) * qU * 3 + 3 * ZU);
-        yU--
-      }
-      return hU
-    }
-    RU.FACE_LEFT = [new qU.q(-1, -1, -1), new qU.q(1, -1, -1), new qU.q(-1, 1, -1), new qU.q(1, 1, -1)], RU.FACE_RIGHT = [new qU.q(1, -1, 1), new qU.q(-1, -1, 1), new qU.q(1, 1, 1), new qU.q(-1, 1, 1)], RU.FACE_FRONT = [new qU.q(1, -1, -1), new qU.q(1, -1, 1), new qU.q(1, 1, -1), new qU.q(1, 1, 1)], RU.FACE_BACK = [new qU.q(-1, -1, 1), new qU.q(-1, -1, -1), new qU.q(-1, 1, 1), new qU.q(-1, 1, -1)], RU.FACE_DOWN = [new qU.q(1, 1, -1), new qU.q(1, 1, 1), new qU.q(-1, 1, -1), new qU.q(-1, 1, 1)], RU.FACE_UP = [new qU.q(-1, -1, -1), new qU.q(-1, -1, 1), new qU.q(1, -1, -1), new qU.q(1, -1, 1)];
     class nU {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".hdr not supported in Cube."
+        throw ".ies not supported in Cube."
       }
-      loadData(UU, oU, yU) {
-        const qU = new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength),
-          RU = kU(qU),
-          DU = MU(qU, RU),
-          VU = RU.width * RU.height,
-          ZU = new Float32Array(4 * VU);
-        for (let kU = 0; kU < VU; kU += 1) ZU[4 * kU] = DU[3 * kU], ZU[4 * kU + 1] = DU[3 * kU + 1], ZU[4 * kU + 2] = DU[3 * kU + 2], ZU[4 * kU + 3] = 1;
-        yU(RU.width, RU.height, oU.generateMipMaps, !1, (() => {
-          const UU = oU.Ep();
-          oU.type = 1, oU.format = 5, oU._gammaSpace = !1, UU._uploadDataToTextureDirectly(oU, ZU)
+      loadData(UU, uU, FU) {
+        const tU = function(UU) {
+          const uU = {
+              lines: new TextDecoder("utf-8").decode(UU).split("\n"),
+              index: 0
+            },
+            FU = {
+              version: uU.lines[0],
+              candelaValues: [],
+              horizontalAngles: [],
+              verticalAngles: [],
+              numberOfHorizontalAngles: 0,
+              numberOfVerticalAngles: 0
+            };
+          for (uU.index = 1; uU.lines.length > 0 && !uU.lines[uU.index].includes("TILT=");) uU.index++;
+          uU.lines[uU.index].includes("INCLUDE"), uU.index++;
+          const tU = aU(uU.lines[uU.index++]);
+          FU.numberOfLights = tU[0], FU.lumensPerLamp = tU[1], FU.numberOfVerticalAngles = tU[3], FU.numberOfHorizontalAngles = tU[4], FU.photometricType = tU[5], FU.unitsType = tU[6], FU.width = tU[7], FU.length = tU[8], FU.height = tU[9], uU.index++;
+          for (let aU = 0; aU < FU.numberOfHorizontalAngles; aU++) FU.candelaValues[aU] = [];
+          gU(uU, FU.numberOfVerticalAngles, FU.verticalAngles), gU(uU, FU.numberOfHorizontalAngles, FU.horizontalAngles);
+          for (let aU = 0; aU < FU.numberOfHorizontalAngles; aU++) gU(uU, FU.numberOfVerticalAngles, FU.candelaValues[aU]);
+          let nU = -1;
+          for (let aU = 0; aU < FU.numberOfHorizontalAngles; aU++)
+            for (let UU = 0; UU < FU.numberOfVerticalAngles; UU++) nU = Math.max(nU, FU.candelaValues[aU][UU]);
+          if (nU > 0)
+            for (let aU = 0; aU < FU.numberOfHorizontalAngles; aU++)
+              for (let UU = 0; UU < FU.numberOfVerticalAngles; UU++) FU.candelaValues[aU][UU] /= nU;
+          const NU = 180,
+            dU = 360,
+            AU = new Float32Array(64800),
+            oU = FU.horizontalAngles[0],
+            WU = FU.horizontalAngles[FU.numberOfHorizontalAngles - 1];
+          for (let aU = 0; aU < 64800; aU++) {
+            let UU = aU % dU;
+            const uU = Math.floor(aU / dU);
+            WU - oU !== 0 && (UU < oU || UU >= WU) && (UU %= 2 * WU, UU > WU && (UU = 2 * WU - UU)), AU[uU + UU * NU] = pU(FU, uU, UU)
+          }
+          return {
+            width: 180,
+            height: 1,
+            data: AU
+          }
+        }(new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength));
+        FU(tU.width, tU.height, !!uU.useMipMaps, !1, (() => {
+          const UU = uU.uL();
+          uU.type = 1, uU.format = 6, uU._gammaSpace = !1, UU._uploadDataToTextureDirectly(uU, tU.data)
         }))
       }
     }

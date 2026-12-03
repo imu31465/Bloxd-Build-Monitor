@@ -1,244 +1,244 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  39550: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU,
-      d: () => wU,
-      h: () => hU,
-      i: () => TU
+  39947: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => eU,
+      g: () => bU,
+      j: () => WU,
+      m: () => oU
     });
-    var qU = yU(36417),
-      RU = yU(3796),
-      DU = yU(3799),
-      VU = yU(10471),
-      kU = yU(1793),
-      MU = yU(68),
-      ZU = yU(76),
-      nU = yU(1548);
+    var tU = FU(36733),
+      aU = FU(3919),
+      gU = FU(3925),
+      pU = FU(10709),
+      nU = FU(1789),
+      NU = FU(55),
+      dU = FU(76),
+      AU = FU(1548);
 
-    function TU() {
+    function oU() {
       var UU;
-      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
-        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
+      return (0, nU.h)(aU.h, (0, aU.B)()), (0, AU.jsx)(AU.Fragment, {
+        children: null === (UU = (0, aU.B)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function hU(UU) {
-      var oU;
+    function WU(UU) {
+      var uU;
       let {
-        show: yU
+        show: FU
       } = UU;
-      (0, kU.l)(RU.f, (0, RU.D)());
-      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
-      return (0, MU.useEffect)((() => {
+      (0, nU.h)(aU.h, (0, aU.B)());
+      const dU = null === (uU = (0, aU.B)()) || void 0 === uU ? void 0 : uU.menu;
+      return (0, NU.useEffect)((() => {
         var UU;
-        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
-      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
-        showing: yU,
+        FU || (null === dU || void 0 === dU || null === (UU = dU.onClose) || void 0 === UU || UU.call(dU), (0, gU.n)())
+      }), [FU, dU]), (0, NU.useEffect)((() => FU ? (0, pU.h)(gU.t, gU.f) : void 0), [FU]), (0, AU.jsx)(tU.e, {
+        showing: FU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
+        children: null === dU || void 0 === dU ? void 0 : dU.content
       })
     }
-    const PU = new Map,
-      pU = new Set;
+    const KU = new Map,
+      xU = new Set;
 
-    function mU(UU, oU) {
-      oU ? PU.set(UU, oU) : PU.delete(UU);
-      for (const yU of pU) yU()
+    function LU(UU, uU) {
+      uU ? KU.set(UU, uU) : KU.delete(UU);
+      for (const FU of xU) FU()
     }
 
-    function CU(UU) {
+    function eU(UU) {
       let {
-        placement: oU = "bottom"
+        placement: uU = "bottom"
       } = UU;
-      const yU = (0, MU.useRef)(null);
-      return (0, MU.useLayoutEffect)((() => {
-        const UU = yU.current;
-        return mU(oU, UU), () => {
-          PU.get(oU) === UU && mU(oU, null)
+      const FU = (0, NU.useRef)(null);
+      return (0, NU.useLayoutEffect)((() => {
+        const UU = FU.current;
+        return LU(uU, UU), () => {
+          KU.get(uU) === UU && LU(uU, null)
         }
-      }), [oU]), (0, nU.jsx)("div", {
-        ref: yU,
-        id: `clientGameHud-${oU}`,
+      }), [uU]), (0, AU.jsx)("div", {
+        ref: FU,
+        id: `clientGameHud-${uU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wU(UU) {
+    function bU(UU) {
       let {
-        children: oU,
-        placement: yU = "bottom"
+        children: uU,
+        placement: FU = "bottom"
       } = UU;
-      const [qU, RU] = (0, MU.useState)((() => {
+      const [tU, aU] = (0, NU.useState)((() => {
         var UU;
-        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
+        return null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null
       }));
-      return (0, MU.useEffect)((() => {
+      return (0, NU.useEffect)((() => {
         const UU = () => {
           var UU;
-          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
+          aU(null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null)
         };
-        return pU.add(UU), UU(), () => {
-          pU.delete(UU)
+        return xU.add(UU), UU(), () => {
+          xU.delete(UU)
         }
-      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
+      }), [FU]), tU ? (0, dU.createPortal)(uU, tU) : null
     }
   },
-  36417: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU
+  36733: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => gU
     });
-    var qU = yU(5905),
-      RU = yU(5910);
+    var tU = FU(6046),
+      aU = FU(6053);
 
-    function DU(UU) {
+    function gU(UU) {
       let {
-        children: oU,
-        showing: yU,
-        globallyUniqueKey: DU,
-        alwaysMountChildren: VU = !1,
-        doGameplayStartStopOnShow: kU = !0,
-        keepsMovement: MU = !1
+        children: uU,
+        showing: FU,
+        globallyUniqueKey: gU,
+        alwaysMountChildren: pU = !1,
+        doGameplayStartStopOnShow: nU = !0,
+        keepsMovement: NU = !1
       } = UU;
-      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
+      return (0, aU.d)(!0, FU, gU, NU), (0, tU.b)(nU, FU), FU || pU ? uU : null
     }
   },
-  10471: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU,
-      f: () => RU
+  10709: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      h: () => aU
     });
-    let qU = null;
-    const RU = function(UU) {
-        const oU = {
+    let tU = null;
+    const aU = function(UU) {
+        const uU = {
           cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return qU = oU, () => {
-          qU === oU && (qU = null)
+        return tU = uU, () => {
+          tU === uU && (tU = null)
         }
       },
-      DU = () => {
+      gU = () => {
         var UU;
-        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
+        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
       }
   },
-  56197: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      Smp2OnboardingUi: () => mU
+  56819: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      Smp2OnboardingUi: () => LU
     });
-    var qU = yU(68),
-      RU = yU(1350),
-      DU = yU.n(RU),
-      VU = yU(42370),
-      kU = yU(28),
-      MU = yU(39550),
-      ZU = yU(3513),
-      nU = yU(2325),
-      TU = yU(4084),
-      hU = yU(21),
-      PU = yU(42364),
-      pU = yU(1548);
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(42766),
+      nU = FU(25),
+      NU = FU(39947),
+      dU = FU(3589),
+      AU = FU(2539),
+      oU = FU(4199),
+      WU = FU(22),
+      KU = FU(42762),
+      xU = FU(1548);
 
-    function mU(UU) {
+    function LU(UU) {
       let {
-        store: oU
+        store: uU
       } = UU;
-      const yU = function(UU) {
-          const [oU, yU] = (0, qU.useState)((() => UU.get()));
-          return (0, qU.useEffect)((() => {
-            const oU = kU.m.subscribe(PU.b, (UU => {
-              yU(UU)
+      const FU = function(UU) {
+          const [uU, FU] = (0, tU.useState)((() => UU.get()));
+          return (0, tU.useEffect)((() => {
+            const uU = nU.h.subscribe(KU.d, (UU => {
+              FU(UU)
             }));
-            return yU(UU.get()), () => {
-              kU.m.unsubscribe(oU)
+            return FU(UU.get()), () => {
+              nU.h.unsubscribe(uU)
             }
-          }), [UU]), oU
-        }(oU),
-        RU = (0, TU.b)(),
+          }), [UU]), uU
+        }(uU),
+        aU = (0, oU.b)(),
         {
-          openInGameMenuName: DU,
-          openEverythingMenuName: VU
-        } = (0, hU.q)(["openInGameMenuName", "openEverythingMenuName"]),
-        mU = !RU && null === DU && null === VU;
-      (0, qU.useEffect)((() => {
-        oU.setShowing(mU)
-      }), [oU, mU]);
-      const wU = Boolean(yU.path);
-      return (0, qU.useEffect)((() => {
-        if (wU) return (0, ZU.e)()
-      }), [wU]), mU ? (0, pU.jsxs)(pU.Fragment, {
-        children: [yU.path && (0, pU.jsx)(MU.d, {
+          openInGameMenuName: gU,
+          openEverythingMenuName: pU
+        } = (0, WU.m)(["openInGameMenuName", "openEverythingMenuName"]),
+        LU = !aU && null === gU && null === pU;
+      (0, tU.useEffect)((() => {
+        uU.setShowing(LU)
+      }), [uU, LU]);
+      const bU = Boolean(FU.path);
+      return (0, tU.useEffect)((() => {
+        if (bU) return (0, dU.g)()
+      }), [bU]), LU ? (0, xU.jsxs)(xU.Fragment, {
+        children: [FU.path && (0, xU.jsx)(NU.g, {
           placement: "topRight",
-          children: (0, pU.jsx)(CU, {
-            path: yU.path
+          children: (0, xU.jsx)(eU, {
+            path: FU.path
           })
-        }), yU.reward && (0, pU.jsxs)("div", {
+        }), FU.reward && (0, xU.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${PU.e}ms`
+            "--smp2-reward-show-ms": `${KU.f}ms`
           },
-          children: [(0, pU.jsx)("span", {
+          children: [(0, xU.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, pU.jsx)("div", {
+          }), (0, xU.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, pU.jsx)(nU.d, {
-              itemName: yU.reward.icon,
+            children: (0, xU.jsx)(AU.e, {
+              itemName: FU.reward.icon,
               amount: 1
             })
-          }), (0, pU.jsxs)("div", {
+          }), (0, xU.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, pU.jsx)("strong", {
-              children: yU.reward.title
-            }), (0, pU.jsx)("span", {
-              children: yU.reward.text
+            children: [(0, xU.jsx)("strong", {
+              children: FU.reward.title
+            }), (0, xU.jsx)("span", {
+              children: FU.reward.text
             })]
           })]
-        }, yU.reward.id)]
+        }, FU.reward.id)]
       }) : null
     }
 
-    function CU(UU) {
+    function eU(UU) {
       let {
-        path: oU
+        path: uU
       } = UU;
-      const yU = oU.steps[oU.step],
-        qU = (0, VU.p)(yU);
-      return (0, pU.jsxs)("div", {
+      const FU = uU.steps[uU.step],
+        tU = (0, pU.n)(FU);
+      return (0, xU.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, pU.jsx)("span", {
+        children: [(0, xU.jsx)("span", {
           className: "Smp2PathTitle",
-          children: oU.title
-        }), (0, pU.jsx)("div", {
+          children: uU.title
+        }), (0, xU.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: oU.steps.map(((UU, yU) => (0, pU.jsx)("span", {
-            className: DU()("Smp2PathSegment", {
-              Filled: yU < oU.step,
-              Current: yU === oU.step
+          children: uU.steps.map(((UU, FU) => (0, xU.jsx)("span", {
+            className: gU()("Smp2PathSegment", {
+              Filled: FU < uU.step,
+              Current: FU === uU.step
             })
           }, UU.key)))
-        }), (0, pU.jsxs)("div", {
+        }), (0, xU.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, pU.jsx)("div", {
+          children: [(0, xU.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, pU.jsx)(nU.d, {
-              itemName: yU.icon,
+            children: (0, xU.jsx)(AU.e, {
+              itemName: FU.icon,
               amount: 1
             })
-          }), (0, pU.jsx)("span", {
+          }), (0, xU.jsx)("span", {
             className: "Smp2PathStepText",
-            children: yU.text
-          }), qU > 1 && (0, pU.jsxs)("span", {
+            children: FU.text
+          }), tU > 1 && (0, xU.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [oU.progress, "/", qU]
+            children: [uU.progress, "/", tU]
           })]
-        }, `${oU.step}`)]
+        }, `${uU.step}`)]
       })
     }
   }

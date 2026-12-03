@@ -1,18 +1,28 @@
 export const id = 714;
 export const ids = [714];
 export const modules = {
-  66928: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      lod3DPixelShader: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "lod3DPixelShader",
-      DU = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    qU.c.ShadersStore[RU] || (qU.c.ShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+  67437: (UU, uU, FU) => {
+    function tU(UU, uU) {
+      for (const FU of UU._frameGraph._tasks)
+        if (FU?._config && FU._colorAttachment && (FU._config.rt === uU.scRT || FU._config.rst === uU.scRT)) return FU
     }
+
+    function aU(UU, uU) {
+      const FU = UU._renderingContexts[UU._renderingContexts.length - 1];
+      if (!FU?._frameGraph) return;
+      const aU = tU(uU, UU);
+      if (!aU) return;
+      if (1 === UU.msaaSamples) return void(aU._config.clr = !1);
+      const gU = aU.enabled;
+      aU._config.clr = !0, aU.enabled = !1, uU._beforeRender.unshift((() => {
+        const uU = tU(FU, UU),
+          pU = uU?._config.rst === UU.scRT && uU._config.rt._colorView;
+        aU.enabled = !!pU && gU, aU._config.clr = !pU, pU && (aU._colorAttachment.view = pU)
+      }))
+    }
+    FU.r(uU), FU.d(uU, {
+      configureSwapchainOverlayScene: () => aU
+    })
   }
 };
 Object.freeze(modules);

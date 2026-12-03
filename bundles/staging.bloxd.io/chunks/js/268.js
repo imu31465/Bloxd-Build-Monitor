@@ -1,873 +1,954 @@
 export const id = 268;
 export const ids = [268];
 export const modules = {
-  42825: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU,
-      d: () => RU
+  44622: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => pU,
+      g: () => gU
     });
-    const qU = "The world isn't loaded, so no blocks can be seen.",
-      RU = "The world isn't loaded, so nothing in it can be seen."
-  },
-  42080: (UU, oU, yU) => {
-    function qU(UU) {
-      return !(!UU.lobbyLeaderboardInfo && !UU.lobbyManage)
+    var tU = FU(2769),
+      aU = FU(1299);
+
+    function gU(UU, uU) {
+      return null !== UU.gameSource && (0, tU.n)(uU, UU.gameSource)
     }
-    yU.d(oU, {
-      e: () => qU
-    })
+
+    function pU(UU, uU) {
+      if (null === UU.gameSource || "" === UU.gameSource || null === uU) return !0;
+      const FU = (0, aU.g)(uU) ? (0, aU.o)(uU) : null;
+      return null !== FU && gU(UU, FU)
+    }
   },
-  39671: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      h: () => qU
+  44601: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => nU
     });
-    const qU = 3,
-      RU = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
+    var tU = FU(708),
+      aU = FU(44607),
+      gU = FU(39437);
+    async function pU(UU) {
+      const uU = await (0, aU.i)({
+        Helmet: FU(41291),
+        Chestplate: FU(41299),
+        Gauntlets: FU(41319),
+        Leggings: FU(41306),
+        Boots: FU(41312)
+      } [tU.c[UU]]);
+      try {
+        return (0, gU.o)(uU)
+      } finally {
+        uU.close()
       }
-  },
-  39675: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => DU,
-      f: () => RU
-    });
-    let qU = () => null;
-
-    function RU(UU) {
-      qU = UU
     }
-
-    function DU(UU, oU) {
-      return qU(UU, oU)
-    }
-  },
-  43972: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => mU,
-      e: () => FU,
-      f: () => KU,
-      j: () => CU
-    });
-    var qU = yU(28),
-      RU = yU(43976),
-      DU = yU(38958),
-      VU = yU(43980),
-      kU = yU(43968),
-      MU = yU(43989),
-      ZU = yU(44010);
-
-    function nU(UU) {
-      var oU, yU;
-      const qU = (0, DU.j)();
-      return qU ? null === (oU = (0, RU.e)(qU.api, UU[0], UU[1], UU[2])) || void 0 === oU || null === (yU = oU.persisted) || void 0 === yU ? void 0 : yU.shared : void 0
-    }
-
-    function TU(UU) {
-      return `${UU[0]},${UU[1]},${UU[2]}`
-    }
-    const hU = new Map;
-    let PU = null,
-      pU = 0;
-
-    function mU() {
-      return pU
-    }
-
-    function CU(UU) {
-      const oU = null !== PU && PU.key === TU(UU.pos) ? PU.type : null;
-      if (null === oU) return UU;
-      let yU = null;
-      if ("Iron" === oU) {
+    const nU = new class {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aU.q;
+        this.decode = UU, this.register = uU, this.decoded = new Map
+      }
+      warm() {
+        for (let UU = 0; UU < tU.c.length; UU++) this.part(UU).catch((uU => {
+          console.warn(`The grayscale armour ${tU.c[UU]} image didn't decode ahead of use`, uU)
+        }))
+      }
+      async load(UU, uU) {
         const {
-          cachedPasskey: oU,
-          ...qU
-        } = wU(UU.pos);
-        yU = {
-          zV: null !== oU && void 0 !== oU ? oU : [0, 0, 0, 0],
-          ...qU
+          width: FU,
+          height: gU,
+          pixels: pU
+        } = await this.part(UU), nU = new ImageData(function(UU, uU) {
+          const FU = new Uint8ClampedArray(UU.length);
+          for (let tU = 0; tU < UU.length; tU += 4) FU[tU] = Math.round(UU[tU] * uU[0] / 255), FU[tU + 1] = Math.round(UU[tU + 1] * uU[1] / 255), FU[tU + 2] = Math.round(UU[tU + 2] * uU[2] / 255), FU[tU + 3] = UU[tU + 3];
+          return FU
+        }(pU, function(UU) {
+          return [UU >>> 16 & 255, UU >>> 8 & 255, 255 & UU]
+        }(uU)), FU, gU);
+        let NU;
+        try {
+          NU = await createImageBitmap(nU, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none"
+          })
+        } catch (dU) {
+          throw new aU.d("decode", `grayscale armour ${tU.c[UU]}`, {
+            cause: dU
+          })
+        }
+        return {
+          id: this.register(NU),
+          width: FU,
+          height: gU
         }
       }
+      part(UU) {
+        const uU = this.decoded.get(UU);
+        if (void 0 !== uU) return uU;
+        const FU = this.decode(UU).catch((uU => {
+          throw this.decoded.delete(UU), uU instanceof aU.d ? uU : new aU.d("decode", `grayscale armour ${tU.c[UU]}`, {
+            cause: uU
+          })
+        }));
+        return this.decoded.set(UU, FU), FU
+      }
+    }
+  },
+  44599: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => pU,
+      h: () => eU,
+      i: () => AU,
+      l: () => oU,
+      p: () => LU
+    });
+    var tU = FU(39425),
+      aU = FU(44601),
+      gU = FU(44607);
+    const pU = 396,
+      nU = 1,
+      NU = 2,
+      dU = 3,
+      AU = {
+        Glb: 1,
+        LifeformAtlas: 2,
+        ArmourAtlas: 3,
+        Cape: 4,
+        GroupAtlas: 5,
+        Particle: 6,
+        AttachmentImage: 7,
+        BlockImage: 8,
+        GreyscaleArmour: 9
+      },
+      oU = {
+        File: 0,
+        Item: 1
+      },
+      WU = 0,
+      KU = 1,
+      xU = 2;
+
+    function LU(UU) {
+      const uU = (0, tU.p)();
+      uU.catch((() => {}));
+      let aU = null;
+      return {
+        glbUrl: UU,
+        lifeformAtlasUrl: async UU => (await uU).lifeformAtlasUrl(UU),
+        armourAtlasUrl: async () => (await FU.e(259).then((() => FU(36979)))).armourAtlasUrl,
+        capeUrl: async UU => (await uU).capeUrl(UU),
+        attachmentImageUrl: async UU => (await uU).attachmentImageUrl(UU),
+        blockImageUrl: async UU => (await uU).blockImageUrl(UU),
+        groupAtlasUrl: async UU => (await uU).groupAtlasUrl(UU),
+        particleTextureUrl: async UU => (await uU).particleTextureUrl(UU),
+        particleItemUrl: async UU => (aU ??= FU.e(49).then((() => FU(57720))).catch((UU => {
+          throw aU = null, UU
+        })), (await aU).particleItemUrl(UU))
+      }
+    }
+    class eU {
+      constructor(UU, uU) {
+        var FU, pU, nU, NU;
+        let dU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = UU, this.onFailure = uU, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Rx = !1, this.load = null !== (FU = dU.load) && void 0 !== FU ? FU : (UU, uU, FU) => (0, gU.m)(this, UU, dU.fetchImage, uU, FU), this.release = null !== (pU = dU.release) && void 0 !== pU ? pU : UU => {
+          (0, gU.r)(this, UU)
+        }, this.fetchFile = null !== (nU = dU.fetchFile) && void 0 !== nU ? nU : UU => (0, tU.k)(UU), this.greyscaleArmour = null !== (NU = dU.greyscaleArmour) && void 0 !== NU ? NU : aU.b
+      }
+      get waiting() {
+        return this.ready.length
+      }
+      get inFlight() {
+        return this.loading.size
+      }
+      glbWritten(UU, uU) {
+        this.glbWrittenImages.set(UU, GU(uU))
+      }
+      glbTaken(UU, uU) {
+        const FU = this.glbWrittenImages.get(UU);
+        this.glbWrittenImages.delete(UU), uU && this.setGlbImages(UU, void 0 !== FU && FU.length > 0 ? FU : void 0)
+      }
+      setGlbImages(UU, uU) {
+        var FU;
+        this.glbTakenCount.set(UU, (null !== (FU = this.glbTakenCount.get(UU)) && void 0 !== FU ? FU : 0) + 1), void 0 === uU ? this.glbImages.delete(UU) : this.glbImages.set(UU, uU);
+        const tU = [];
+        for (const {
+            key: aU
+          }
+          of this.loading.values()) aU.kind === AU.Glb && aU.word === UU && tU.push(aU);
+        for (let aU = this.ready.length - 1; aU >= 0; aU--) {
+          const {
+            key: uU,
+            id: FU
+          } = this.ready[aU];
+          uU.kind === AU.Glb && uU.word === UU && (this.ready.splice(aU, 1), null !== FU && (this.answered.delete(FU), this.release(FU)), tU.push(uU))
+        }
+        this.loadAgain(tU)
+      }
+      onEvent(UU) {
+        if (this.Rx) return;
+        const uU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+        for (let FU = 0; FU + 8 <= UU.byteLength; FU += 8) {
+          const UU = uU.getUint8(FU),
+            tU = uU.getUint32(FU + 4, !0);
+          if (UU === dU) {
+            this.answered.delete(tU), this.release(tU);
+            continue
+          }
+          const aU = {
+            kind: uU.getUint8(FU + 1),
+            index: uU.getUint8(FU + 2),
+            word: tU
+          };
+          UU === nU ? this.want(aU) : UU === NU && this.loading.delete(bU(aU))
+        }
+      }
+      reload(UU, uU) {
+        const FU = FU => UU.includes(FU.kind) && (void 0 === uU || uU(FU)),
+          tU = new Map;
+        for (const aU of this.answered.values()) FU(aU) && tU.set(bU(aU), aU);
+        for (const [aU, {
+            key: gU
+          }] of this.loading) FU(gU) && tU.set(aU, gU);
+        this.loadAgain(tU.values())
+      }
+      loadAgain(UU) {
+        for (const uU of UU) this.loading.delete(bU(uU)), this.want(uU)
+      }
+      drain(UU) {
+        if (null !== UU)
+          for (; this.ready.length > 0;) {
+            if (!UU(pU, 0, this.ready[0].record)) return;
+            this.ready.shift()
+          }
+      }
+      dispose() {
+        this.Rx = !0, this.loading.clear(), this.ready.length = 0;
+        for (const UU of this.answered.keys()) this.release(UU);
+        this.answered.clear()
+      }
+      want(UU) {
+        const uU = bU(UU);
+        if (this.loading.has(uU)) return;
+        const FU = {
+          key: UU
+        };
+        this.loading.set(uU, FU), this.loadKey(UU).then((tU => {
+          this.Rx || this.loading.get(uU) !== FU ? this.release(tU.id) : (this.loading.delete(uU), this.answered.set(tU.id, UU), this.ready.push({
+            record: CU(UU, WU, tU),
+            key: UU,
+            id: tU.id
+          }))
+        }), (tU => {
+          if (this.Rx || this.loading.get(uU) !== FU) return;
+          this.loading.delete(uU), this.onFailure({
+            key: UU,
+            error: tU
+          });
+          const aU = tU instanceof gU.d && "decode" === tU.stage ? KU : xU;
+          this.ready.push({
+            record: CU(UU, aU, null),
+            key: UU,
+            id: null
+          })
+        }))
+      }
+      async loadKey(UU) {
+        switch (UU.kind) {
+          case AU.Glb:
+            return this.load(await this.glbImage(UU), "none");
+          case AU.LifeformAtlas:
+            return this.load(qU(await this.sources.lifeformAtlasUrl(UU.word), UU), "none", !0);
+          case AU.ArmourAtlas:
+            return this.load(qU(await this.sources.armourAtlasUrl(), UU), "none");
+          case AU.Cape:
+            return this.load(qU(await this.sources.capeUrl(UU.word), UU), "none");
+          case AU.AttachmentImage:
+            return this.load(qU(await this.sources.attachmentImageUrl(UU.word), UU), "none");
+          case AU.GroupAtlas:
+            return this.load(qU(await this.sources.groupAtlasUrl(UU.word), UU), "none");
+          case AU.BlockImage:
+            return this.load(qU(await this.sources.blockImageUrl(UU.word), UU), "none");
+          case AU.Particle: {
+            const uU = await (UU.index === oU.Item ? this.sources.particleItemUrl(UU.word) : this.sources.particleTextureUrl(UU.word));
+            return this.load(qU(uU, UU), "flipY")
+          }
+          case AU.GreyscaleArmour:
+            return this.greyscaleArmour.load(UU.index, UU.word);
+          default:
+            throw new gU.d("fetch", `image kind ${UU.kind}`, {
+              cause: null
+            })
+        }
+      }
+      async glbImage(UU) {
+        var uU;
+        let FU = this.glbImages.get(UU.word);
+        if (void 0 === FU) {
+          const uU = this.glbTakenCount.get(UU.word),
+            tU = qU(await this.sources.glbUrl(UU.word), UU);
+          try {
+            FU = GU(await this.fetchFile(tU))
+          } catch (aU) {
+            throw new gU.d("fetch", tU, {
+              cause: aU
+            })
+          }
+          this.glbTakenCount.get(UU.word) === uU && this.glbImages.set(UU.word, FU)
+        }
+        const tU = null === (uU = FU) || void 0 === uU ? void 0 : uU[UU.index];
+        if (!tU) throw new gU.d("decode", `image ${UU.index} of file ${2147483647&UU.word}`, {
+          cause: null
+        });
+        return tU
+      }
+    }
+
+    function bU(UU) {
+      let {
+        kind: uU,
+        index: FU,
+        word: tU
+      } = UU;
+      return `${uU}:${FU}:${tU}`
+    }
+
+    function qU(UU, uU) {
+      if (null === UU) throw new gU.d("fetch", `no URL for image ${bU(uU)}`, {
+        cause: null
+      });
+      return UU
+    }
+
+    function CU(UU, uU, FU) {
+      var tU, aU, gU;
+      const pU = new Uint8Array(16),
+        nU = new DataView(pU.buffer);
+      return nU.setUint8(0, UU.kind), nU.setUint8(1, UU.index), nU.setUint8(2, uU), nU.setUint32(4, UU.word, !0), nU.setUint32(8, null !== (tU = null === FU || void 0 === FU ? void 0 : FU.id) && void 0 !== tU ? tU : 0, !0), nU.setUint16(12, Math.min(null !== (aU = null === FU || void 0 === FU ? void 0 : FU.width) && void 0 !== aU ? aU : 0, 65535), !0), nU.setUint16(14, Math.min(null !== (gU = null === FU || void 0 === FU ? void 0 : FU.height) && void 0 !== gU ? gU : 0, 65535), !0), pU
+    }
+    const vU = 1179937895,
+      iU = 1313821514,
+      sU = 5130562;
+
+    function GU(UU) {
+      var uU;
+      const FU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      if (UU.byteLength < 20 || FU.getUint32(0, !0) !== vU || FU.getUint32(16, !0) !== iU) return [];
+      let tU, aU = 20 + FU.getUint32(12, !0);
+      try {
+        tU = JSON.parse((new TextDecoder).decode(UU.subarray(20, aU)))
+      } catch {
+        return []
+      }
+      for (; aU + 8 <= UU.byteLength && FU.getUint32(aU + 4, !0) !== sU;) aU += 8 + FU.getUint32(aU, !0);
+      const gU = null !== (uU = tU.images) && void 0 !== uU ? uU : [];
+      if (0 === gU.length || aU + 8 > UU.byteLength) return gU.map((() => null));
+      const pU = UU.subarray(aU + 8, Math.min(UU.byteLength, aU + 8 + FU.getUint32(aU, !0)));
+      return gU.map((UU => {
+        var uU, FU, aU;
+        const gU = void 0 === UU.bufferView || null === (uU = tU.bufferViews) || void 0 === uU ? void 0 : uU[UU.bufferView];
+        if (!gU || 0 !== (null !== (FU = gU.buffer) && void 0 !== FU ? FU : 0) || void 0 === gU.byteLength) return null;
+        const nU = null !== (aU = gU.byteOffset) && void 0 !== aU ? aU : 0,
+          NU = nU + gU.byteLength;
+        return NU <= pU.byteLength ? pU.slice(nU, NU) : null
+      }))
+    }
+  },
+  44615: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => AU,
+      i: () => gU,
+      m: () => oU,
+      p: () => pU
+    });
+    var tU = FU(44599),
+      aU = FU(39425);
+    const gU = new class {
+      constructor() {
+        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
+      }
+      get current() {
+        return void 0 === this.session ? this.page : this.session
+      }
+      setPageFiles(UU) {
+        this.change((() => {
+          this.page = UU
+        }))
+      }
+      setSessionFiles(UU) {
+        const uU = void 0 !== this.session && void 0 === UU;
+        if (this.change((() => {
+            this.session = UU
+          })), uU)
+          for (const FU of [...this.pageListeners]) FU()
+      }
+      showsPage() {
+        return void 0 === this.session
+      }
+      onPageShown(UU) {
+        return this.pageListeners.add(UU), () => {
+          this.pageListeners.delete(UU)
+        }
+      }
+      setFollower(UU) {
+        this.follower = UU, this.startFollower()
+      }
+      wanted() {
+        this.isWanted = !0;
+        for (const UU of [...this.wantedListeners]) UU();
+        this.startFollower()
+      }
+      onWanted(UU) {
+        return this.wantedListeners.add(UU), () => {
+          this.wantedListeners.delete(UU)
+        }
+      }
+      onChange(UU) {
+        return this.listeners.add(UU), () => {
+          this.listeners.delete(UU)
+        }
+      }
+      startFollower() {
+        const UU = this.follower;
+        this.isWanted && null !== UU && (this.follower = null, UU((() => {
+          this.follower = UU
+        })))
+      }
+      change(UU) {
+        const uU = this.current;
+        if (UU(), this.current !== uU)
+          for (const FU of this.listeners) FU()
+      }
+    };
+
+    function pU(UU, uU) {
       return {
         ...UU,
-        type: oU,
-        ironChest: yU
-      }
-    }
-
-    function wU(UU) {
-      const oU = nU(UU),
-        yU = null === oU || void 0 === oU ? void 0 : oU.ownerDbId,
-        qU = function(UU) {
-          var oU;
-          let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nU(UU);
-          const qU = TU(UU),
-            RU = hU.get(qU);
-          return RU ? RU.lastOpened < (null !== (oU = null === yU || void 0 === yU ? void 0 : yU.passkeyLastUpdated) && void 0 !== oU ? oU : 0) ? (hU.delete(qU), null) : [...RU.zV] : null
-        }(UU, oU);
-      return void 0 === yU ? {
-        cachedPasskey: qU
-      } : {
-        ownerDbId: yU,
-        cachedPasskey: qU
-      }
-    }(0, ZU.n)(VU.d, (UU => {
-      const oU = (0, MU.h)(VU.d, UU);
-      if (!(0, MU.d)(oU) || oU.jD) return;
-      if (pU++, !oU.vD || null === oU.LD) return void(PU = null);
-      const yU = TU(oU.LD);
-      PU = {
-        key: yU,
-        type: oU.gD
-      }, null !== oU.BD && hU.set(yU, {
-        zV: [...oU.BD],
-        lastOpened: Date.now()
-      })
-    })), (0, ZU.g)((() => {
-      hU.clear(), PU = null, pU++
-    })), (0, ZU.k)((() => {
-      null !== PU && (PU = null, pU++, qU.m.MT("chestToggleFromServer", !1, !0))
-    }));
-    const KU = {
-        boardEditRequested: {
-          watch: UU => (0, qU.o)("EditBoard", (oU => {
-            let {
-              pos: yU
-            } = oU;
-            if (null === yU) return void UU(null);
-            const qU = (0, DU.j)(),
-              RU = (0, DU.u)();
-            qU && RU && UU(RU.readBoardToEdit(qU.api, qU.chunks, yU))
-          }))
+        armourAtlasUrl: () => {
+          var FU, tU;
+          return null !== (FU = null === (tU = uU()) || void 0 === tU ? void 0 : tU.armourAtlasUrl()) && void 0 !== FU ? FU : UU.armourAtlasUrl()
         },
-        ironChestOpenRequested: {
-          watch: UU => (0, qU.o)("OpenIronChest", (oU => {
-            let {
-              pos: yU
-            } = oU;
-            UU(function(UU) {
-              return {
-                pos: UU,
-                ...wU(UU)
-              }
-            }(yU))
-          }))
-        }
-      },
-      FU = {
-        writeOnBoard(UU) {
-          var oU;
-          let {
-            pos: yU,
-            text: qU,
-            zn: RU,
-            textSize: VU
-          } = UU;
-          null === (oU = (0, DU.j)()) || void 0 === oU || oU.send(kU.e.UpdateBoard, (0, kU.W)({
-            xn: yU,
-            Nn: qU,
-            zn: RU,
-            vn: VU
-          }))
-        },
-        writeBook(UU) {
-          var oU;
-          let {
-            pages: yU,
-            title: qU,
-            published: RU
-          } = UU;
-          null === (oU = (0, DU.j)()) || void 0 === oU || oU.send(kU.e.UpdateBook, (0, kU.X)({
-            Jn: yU,
-            Gn: qU,
-            Yn: RU
-          }))
-        },
-        writeNameTag(UU) {
-          var oU;
-          null === (oU = (0, DU.j)()) || void 0 === oU || oU.send(kU.e.UpdateNameTag, UU)
-        },
-        setCustomLobbyBlock(UU) {
-          let {
-            pos: oU,
-            blockName: yU
-          } = UU;
-          const qU = (0, DU.u)(),
-            RU = (0, DU.j)();
-          qU && RU && RU.send(kU.e.SetCustomLobbyBlock, (0, kU.I)({
-            Wn: qU.blockIdOf(yU),
-            En: oU
-          }))
-        }
-      }
-  },
-  44022: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => MU,
-      f: () => VU,
-      j: () => kU
-    });
-    var qU = yU(43959),
-      RU = yU(6282),
-      DU = yU(38958);
-
-    function VU() {
-      var UU;
-      const oU = null === (UU = (0, DU.j)()) || void 0 === UU ? void 0 : UU.api.localId;
-      return void 0 === oU || oU === qU.Qc ? null : String(oU)
-    }
-
-    function kU(UU) {
-      const oU = (0, DU.j)();
-      if (null !== oU) return UU(oU);
-      let yU = null;
-      const qU = (0, RU.u)((() => {
-        const oU = (0, DU.j)();
-        null !== oU && null === yU && (qU(), yU = UU(oU))
-      }));
-      return () => {
-        var UU;
-        qU(), null === (UU = yU) || void 0 === UU || UU()
-      }
-    }
-
-    function MU(UU, oU, yU) {
-      return {
-        current: () => {
-          const yU = (0, DU.j)();
-          return null === yU ? oU : UU(yU)()
-        },
-        watch: oU => kU((qU => {
-          const RU = UU(qU);
-          let DU = RU();
-          return oU(DU), yU((() => {
-            const UU = RU();
-            UU !== DU && (DU = UU, oU(UU))
-          }))
-        }))
-      }
-    }
-  },
-  44019: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => ZU
-    });
-    var qU = yU(38958),
-      RU = yU(44022),
-      DU = yU(44028);
-
-    function VU() {
-      var UU, oU;
-      return null !== (UU = null === (oU = (0, qU.j)()) || void 0 === oU ? void 0 : oU.itemBridgeSources) && void 0 !== UU ? UU : DU.e
-    }
-
-    function kU(UU) {
-      return {
-        current: () => VU().states[UU].current(),
-        watch: oU => (0, RU.j)((yU => {
-          const qU = yU.itemBridgeSources.states[UU];
-          return oU(qU.current()), qU.watch(oU)
-        }))
-      }
-    }
-
-    function MU(UU) {
-      return {
-        watch: oU => (0, RU.j)((yU => yU.itemBridgeSources.events[UU].watch(oU)))
-      }
-    }
-    const ZU = {
-      states: {
-        inventory: kU("inventory"),
-        hotbar: kU("hotbar"),
-        crafting: kU("crafting"),
-        heldItemAim: kU("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: MU("hotbarSlotRequested"),
-        hotbarScrolled: MU("hotbarScrolled"),
-        numberKeyPressed: MU("numberKeyPressed"),
-        inventoryDropRequested: MU("inventoryDropRequested"),
-        chestToggled: MU("chestToggled"),
-        chestRefreshed: MU("chestRefreshed"),
-        inventorySynced: MU("inventorySynced"),
-        enchantingTableOpened: MU("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: UU => VU().commands.selectHotbarSlot(UU),
-        removeInventoryItem: UU => VU().commands.removeInventoryItem(UU),
-        swapInventorySlots: UU => VU().commands.swapInventorySlots(UU),
-        moveInventoryItem: UU => VU().commands.moveInventoryItem(UU),
-        quickMoveInventoryItem: UU => VU().commands.quickMoveInventoryItem(UU),
-        closeChest: UU => VU().commands.closeChest(UU),
-        focusCrafting: UU => VU().commands.focusCrafting(UU),
-        craftRecipe: UU => VU().commands.craftRecipe(UU),
-        salvageItem: UU => VU().commands.salvageItem(UU),
-        enchantItem: UU => VU().commands.enchantItem(UU)
-      },
-      queries: {
-        enchantingOffer: UU => VU().queries.enchantingOffer(UU)
-      }
-    }
-  },
-  44028: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => MU
-    });
-    var qU = yU(42825),
-      RU = yU(39671);
-
-    function DU(UU) {
-      return {
-        current: () => UU,
-        watch: () => () => {}
-      }
-    }
-
-    function VU() {}
-    const kU = Object.freeze([0, 0, 0]),
-      MU = {
-        states: {
-          health: DU({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: DU({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: DU({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: DU({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: DU({}),
-          creativeVisibility: DU({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: DU(null),
-          heldItemAim: DU({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: DU(!1),
-          gliderBoostFuel: DU(0),
-          flight: DU({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: DU({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: DU({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: DU({}),
-          fullInventory: DU(!1),
-          crosshairTarget: DU({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: DU(!0),
-          freeCamera: DU({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: DU(null),
-          replayEdits: DU(null),
-          replayRecorder: DU(RU.e),
-          replayVideoExporting: DU(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: VU,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: VU,
-          setInventoryOpen: VU,
-          changeIronChestPasskey: VU,
-          dragReplayCamera: VU,
-          applyTemporaryThirdPerson: VU,
-          holdEmoteWheel: VU,
-          recordFlyingMiddleText: VU,
-          focusCrafting: VU,
-          craftRecipe: () => ({
-            NV: 0,
-            iV: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: VU,
-          setShopOpen: VU,
-          buyShopItem: VU,
-          lobbyManage: VU,
-          sendChatMessage: () => !1,
-          ignorePlayer: VU,
-          reportPlayer: VU,
-          reportWorldCodeChat: VU,
-          requestDiscordReportKey: VU,
-          reportLobbyOrGame: VU,
-          playEmote: VU,
-          updateMyCosmetic: VU,
-          writeOnBoard: VU,
-          writeBook: VU,
-          writeNameTag: VU,
-          setCustomLobbyBlock: VU,
-          openIronChest: VU,
-          sendCodeCollab: VU,
-          clickCodeBlock: VU,
-          bindCustomButtonKeys: VU,
-          pressCustomButton: VU,
-          moveReplayFreecam: VU,
-          holdReplayFreecamVertical: VU,
-          respawn: VU,
-          wakeUp: VU,
-          requestLeaderboard: VU,
-          completeTask: VU,
-          setServerCookie: VU,
-          achievementRequest: VU,
-          answerUiRequest: VU,
-          chooseRewardedAd: VU,
-          setCameraZoom: VU,
-          setFreeCameraMovesFly: VU,
-          setBlockHighlight: VU,
-          setCrosshairInteractPrompt: VU,
-          setLookSensitivity: VU,
-          replayAction: VU,
-          setReplayPlaying: VU,
-          seekReplay: VU,
-          setReplayCameraMode: VU,
-          syncReplayCameraMode: VU,
-          setReplayCameraKeyframe: VU,
-          moveReplayCameraKeyframe: VU,
-          deleteReplayCameraKeyframes: VU,
-          setReplayPlaybackMark: VU,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: VU,
-          exportReplayVideo: VU,
-          toggleRecording: VU,
-          saveClip: VU,
-          setRecorderPrefs: VU,
-          setReplayViewerOpen: VU
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => qU.c,
-          worldCodeAiGameState: () => qU.d
-        },
-        lookups: {
-          localPos: () => kU,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  43964: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => OU,
-      e: () => aU,
-      i: () => JU,
-      m: () => rU,
-      o: () => lU
-    });
-    var qU = yU(42224),
-      RU = yU(1477),
-      DU = yU(2367),
-      VU = yU(2381),
-      kU = yU(5132),
-      MU = yU(39675),
-      ZU = yU(1667),
-      nU = yU(38958),
-      TU = yU(6316),
-      hU = yU(3725),
-      PU = yU(43968),
-      pU = yU(43972),
-      mU = yU(44019);
-    let CU = null;
-
-    function wU(UU) {
-      const oU = new Map,
-        yU = yU => {
-          if ("string" !== typeof yU) return;
-          let qU = oU.get(yU);
-          return void 0 === qU && (qU = UU(yU), void 0 !== qU && oU.set(yU, qU)), qU
-        };
-      return new Proxy({}, {
-        get: (UU, oU) => yU(oU),
-        has: (UU, oU) => void 0 !== yU(oU)
-      })
-    }
-
-    function KU(UU) {
-      const oU = (0, kU.e)(UU);
-      return void 0 !== oU && (0, kU.g)(oU) === UU
-    }
-
-    function FU(UU) {
-      var oU;
-      const yU = null === (oU = (0, nU.j)()) || void 0 === oU ? void 0 : oU.tables;
-      if (void 0 === yU || !KU(UU)) return;
-      const qU = {
-          displayName: yU.getDisplayName(UU)
-        },
-        RU = yU.getItemStat(UU, "description");
-      void 0 !== RU && null !== RU && (qU.description = RU);
-      const {
-        rootName: DU
-      } = yU.getMetaInfo(UU);
-      DU !== UU && (qU.rootName = DU);
-      const VU = yU.getItemStat(UU, "armourReduction");
-      return void 0 !== VU && null !== VU && (qU.armourReduction = VU), qU
-    }(0, nU.w)((UU => {
-      CU = UU
-    }));
-    const eU = (0, VU.l)("DisplayName", "Description");
-
-    function lU() {
-      return Boolean(DU.d.get("useInventory") && DU.d.get("useFullInventory"))
-    }
-    let sU = null;
-    const rU = {
-        inventory: function() {
-          const UU = mU.d.states.inventory;
-          let oU = null;
-          const yU = UU => {
-            var yU;
-            return null === UU.chest ? UU : ((null === (yU = oU) || void 0 === yU ? void 0 : yU.from) === UU && oU.chestVersion === (0, pU.b)() || (oU = {
-              from: UU,
-              chestVersion: (0, pU.b)(),
-              view: {
-                ...UU,
-                chest: (0, pU.j)(UU.chest)
-              }
-            }), oU.view)
-          };
-          return {
-            current: () => yU(UU.current()),
-            watch: oU => UU.watch((UU => {
-              oU(yU(UU))
-            }))
-          }
-        }(),
-        crafting: mU.d.states.crafting,
-        stationItems: {
-          current() {
-            var UU;
-            return (null === (UU = sU) || void 0 === UU ? void 0 : UU.namesVersion) !== (0, kU.i)() && (sU = {
-              namesVersion: (0, kU.i)(),
-              items: {
-                enchantable: wU((UU => {
-                  const oU = (0, kU.e)(UU);
-                  return void 0 !== oU && null !== CU && CU.enchantmentPerksOf(oU).length > 0 || void 0
-                })),
-                salvageable: wU((UU => !(!KU(UU) || null === (0, MU.e)(UU)) || void 0))
-              }
-            }), sU.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let UU = null;
-          const oU = () => {
-            var oU;
-            return (null === (oU = UU) || void 0 === oU ? void 0 : oU.namesVersion) !== (0, kU.i)() && (UU = {
-              namesVersion: (0, kU.i)(),
-              infos: wU(FU)
-            }), UU.infos
-          };
-          return {
-            current: oU,
-            watch: yU => (0, VU.x)((qU => {
-              qU.some(eU) && (UU = null, yU(oU()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, VU.r)((function() {
-          const UU = {};
-          for (const RU of null !== (oU = null === (yU = CU) || void 0 === yU ? void 0 : yU.creativeItemIds()) && void 0 !== oU ? oU : []) {
-            var oU, yU, VU, MU;
-            const ZU = (0, kU.g)(RU);
-            if (void 0 === ZU) continue;
-            const nU = null !== (VU = DU.d.get((0, qU.i)(ZU, "showInCreativeInven"))) && void 0 !== VU ? VU : null === (MU = CU) || void 0 === MU ? void 0 : MU.showInCreativeInvenOf(RU);
-            "boolean" === typeof nU && (UU[ZU] = nU)
-          }
-          return {
-            publicLobby: (0, RU.D)((0, ZU.d)().lobbyName),
-            shownInGame: UU
-          }
-        }), ["connectedGameChanged"], (0, VU.l)("ShowInCreativeInven")),
-        fullInventory: (0, VU.r)(lU, [], (0, VU.n)("useInventory", "useFullInventory"))
-      },
-      aU = {
-        inventoryDropRequested: mU.d.events.inventoryDropRequested,
-        chestToggled: mU.d.events.chestToggled,
-        chestRefreshed: mU.d.events.chestRefreshed,
-        inventorySynced: mU.d.events.inventorySynced,
-        enchantingTableOpened: mU.d.events.enchantingTableOpened
-      },
-      OU = {
-        removeInventoryItem: mU.d.commands.removeInventoryItem,
-        swapInventorySlots: mU.d.commands.swapInventorySlots,
-        moveInventoryItem: mU.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: mU.d.commands.quickMoveInventoryItem,
-        closeChest: mU.d.commands.closeChest,
-        setInventoryOpen(UU) {
-          (0, TU.k)(hU.x.InventoryOpen, UU ? hU.x.InventoryOpen : 0)
-        },
-        focusCrafting: mU.d.commands.focusCrafting,
-        craftRecipe: mU.d.commands.craftRecipe,
-        salvageItem: mU.d.commands.salvageItem,
-        enchantItem: mU.d.commands.enchantItem,
-        changeIronChestPasskey(UU) {
-          var oU;
-          let {
-            pos: yU,
-            zV: qU
-          } = UU;
-          null === (oU = (0, nU.j)()) || void 0 === oU || oU.send(PU.e.ChangeIronChestPasskey, (0, PU.j)({
-            LD: yU,
-            zV: qU
-          }))
-        },
-        openIronChest(UU) {
-          var oU;
-          let {
-            pos: yU,
-            zV: qU
-          } = UU;
-          null === (oU = (0, nU.j)()) || void 0 === oU || oU.send(PU.e.OpenIronChest, (0, PU.A)({
-            LD: yU,
-            zV: qU
-          }))
-        }
-      },
-      JU = {
-        enchantingOffer: mU.d.queries.enchantingOffer
-      }
-  },
-  38915: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU,
-      f: () => nU,
-      g: () => VU,
-      j: () => RU,
-      l: () => kU,
-      m: () => ZU
-    });
-    class qU extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
-    }
-
-    function RU(UU) {
-      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
-    }
-    const DU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function VU(UU) {
-      var oU;
-      return UU instanceof WebAssembly.RuntimeError || UU instanceof qU || RU(UU) && DU.test(null !== (oU = UU.stack) && void 0 !== oU ? oU : "")
-    }
-
-    function kU(UU, oU) {
-      if (VU(UU)) throw UU;
-      console.error(oU, UU)
-    }
-
-    function MU(UU, oU, yU, RU, DU) {
-      if (oU % RU !== 0 || oU + yU > UU.byteLength) throw new qU(`${DU}: ${yU} bytes at ${oU}, ${RU}-aligned, outside ${UU.byteLength} bytes of memory`)
-    }
-
-    function ZU(UU, oU, yU, qU, RU) {
-      return 0 === yU ? null : (MU(oU, yU, qU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, RU), new UU(oU, yU, qU))
-    }
-
-    function nU(UU, oU, yU, qU, RU) {
-      return 0 === oU ? null : (MU(UU, oU, yU, qU, RU), new DataView(UU, oU, yU))
-    }
-  },
-  38958: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      i: () => wU,
-      j: () => mU,
-      m: () => CU,
-      o: () => hU,
-      q: () => PU,
-      u: () => nU,
-      w: () => TU,
-      z: () => pU
-    });
-    class qU extends Error {
-      constructor(UU) {
-        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
-          cause: UU
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
-      }
-    }
-    let RU = null,
-      DU = null,
-      VU = null;
-    const kU = [];
-    let MU = null;
-
-    function ZU(UU, oU) {
-      try {
-        UU(oU)
-      } catch (yU) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", yU)
+        lifeformAtlasUrl: FU => NU(uU(), (UU => UU.LIFEFORM_ATLAS_PATHS[FU]), (() => UU.lifeformAtlasUrl(FU))),
+        groupAtlasUrl: FU => NU(uU(), (UU => UU.GROUP_ATLAS_PATHS[FU]), (() => UU.groupAtlasUrl(FU))),
+        particleItemUrl: tU => dU(uU(), (async () => {
+          const UU = await FU.e(49).then((() => FU(57720))).catch((() => null));
+          return (null === UU || void 0 === UU ? void 0 : UU.particleItemSprite(tU)) || null
+        }), (() => UU.particleItemUrl(tU))),
+        blockImageUrl: FU => dU(uU(), (async () => {
+          var UU, uU;
+          return null !== (UU = null === (uU = await nU()) || void 0 === uU ? void 0 : uU.blockImageName(FU)) && void 0 !== UU ? UU : null
+        }), (() => UU.blockImageUrl(FU)))
       }
     }
 
     function nU() {
-      return MU
+      return (0, aU.p)().catch((() => null))
     }
 
-    function TU(UU) {
-      kU.push(UU), null !== MU && ZU(UU, MU)
+    function NU(UU, uU, FU) {
+      return dU(UU, (async () => {
+        var UU;
+        const FU = await nU(),
+          tU = null === FU ? null : uU(FU),
+          aU = null !== (UU = null === tU || void 0 === tU ? void 0 : tU.slice(tU.lastIndexOf("/") + 1)) && void 0 !== UU ? UU : null;
+        return "Player_Atlas" === aU ? null : aU
+      }), FU)
+    }
+    async function dU(UU, uU, FU) {
+      if (null !== UU) {
+        const FU = await uU(),
+          tU = null === FU ? null : UU.textureUrl(FU);
+        if (null !== tU) return tU
+      }
+      return FU()
+    }
+    const AU = 0;
+
+    function oU(UU) {
+      const uU = [tU.i.ArmourAtlas, tU.i.LifeformAtlas, tU.i.GroupAtlas, tU.i.BlockImage, tU.i.Particle];
+      UU.reload(uU, (UU => {
+        switch (UU.kind) {
+          case tU.i.Particle:
+            return UU.index === tU.l.Item;
+          case tU.i.LifeformAtlas:
+            return UU.word !== AU;
+          default:
+            return !0
+        }
+      }))
+    }
+  },
+  44531: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU,
+      g: () => nU,
+      h: () => aU,
+      l: () => gU
+    });
+    const tU = 1e3;
+
+    function aU() {
+      NU((() => {
+        window.location.reload()
+      }))
     }
 
-    function hU(UU) {
-      return RU ??= Promise.all([yU.e(90), yU.e(121), yU.e(93), yU.e(176), yU.e(97), yU.e(239), yU.e(280), yU.e(120), yU.e(264), yU.e(138), yU.e(267), yU.e(100), yU.e(332), yU.e(238), yU.e(99), yU.e(54), yU.e(189), yU.e(225), yU.e(227), yU.e(305), yU.e(139), yU.e(112), yU.e(74)]).then((() => yU(45227))).then((oU => {
-        oU.loadAudio(UU), MU = oU;
-        for (const UU of kU) ZU(UU, oU);
-        return oU
-      })).catch((UU => {
-        throw RU = null, UU
-      })), RU
+    function gU() {
+      return new Promise((() => {}))
     }
-    async function PU(UU, oU) {
+
+    function pU(UU) {
+      NU((() => {
+        window.location.replace(UU(window.location.href))
+      }))
+    }
+
+    function nU(UU) {
+      Promise.resolve().then((() => FU(112))).then((uU => {
+        let {
+          currentUrl: FU
+        } = uU;
+        pU((() => FU.mergeSearchParamsInto(UU)))
+      }), (() => {
+        pU((() => UU))
+      }))
+    }
+
+    function NU(UU) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => FU(2155))).then((uU => {
+        let {
+          prepareForUnloadWithoutConfirmation: FU
+        } = uU;
+        try {
+          FU()
+        } catch (tU) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", tU), window.onbeforeunload = null
+        }
+        UU()
+      }), (() => {
+        window.onbeforeunload = null, UU()
+      })) : UU()
+    }
+  },
+  44502: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => NU,
+      c: () => dU
+    });
+    var tU = FU(39061),
+      aU = FU(44484),
+      gU = FU(5891),
+      pU = FU(349),
+      nU = FU(39287);
+    async function NU(UU, uU) {
+      return await Promise.all([(0, gU.h)(void 0, !0), (0, pU.n)()]), (0, tU.n)(UU, aU.h, {
+        ...uU,
+        memoryMaximumBytes: (0, nU.k)()
+      })
+    }
+    async function dU() {
+      return await (0, gU.h)(void 0, !0), (0, tU.r)((0, nU.k)())
+    }
+  },
+  39097: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => eU,
+      g: () => AU,
+      h: () => KU,
+      i: () => oU,
+      j: () => bU,
+      m: () => xU,
+      p: () => LU,
+      s: () => WU
+    });
+    const tU = 30,
+      aU = 4;
+    let gU = 0,
+      pU = !1,
+      nU = !1,
+      NU = Number.NEGATIVE_INFINITY,
+      dU = [];
+
+    function AU() {
+      0 === gU && (pU = !1, nU = !1), gU++;
+      let UU = !1;
+      return () => {
+        UU || (UU = !0, gU--)
+      }
+    }
+
+    function oU(UU) {
+      UU && (nU = !0)
+    }
+
+    function WU() {
+      return nU
+    }
+
+    function KU(UU) {
+      pU = UU
+    }
+
+    function xU() {
+      return gU > 0
+    }
+
+    function LU(UU) {
+      return !(gU > 0 && (pU || UU - NU < 1e3 / tU - aU)) && (NU = UU, !0)
+    }
+
+    function eU(UU) {
+      return dU.push(UU), () => {
+        dU = dU.filter((uU => uU !== UU))
+      }
+    }
+
+    function bU() {
+      if (0 === dU.length) return;
+      const UU = dU;
+      dU = [];
+      for (const FU of UU) try {
+        FU()
+      } catch (uU) {
+        console.warn("[bloxd-previews] an after-draw callback threw", uU)
+      }
+    }
+  },
+  44545: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => sU,
+      e: () => WU,
+      h: () => CU,
+      j: () => iU,
+      n: () => vU,
+      r: () => GU
+    });
+    var tU = FU(194),
+      aU = FU(22),
+      gU = FU(25),
+      pU = FU(4742),
+      nU = FU(1576),
+      NU = FU(36652),
+      dU = FU(326),
+      AU = FU(101),
+      oU = FU(192);
+
+    function WU() {
+      var UU;
+      const uU = (0, pU.K)(),
+        FU = function(UU, uU) {
+          return {
+            sampleCount: UU.antiAliasing ? 4 : 1,
+            n: (0, pU.D)(UU.pixelScale, uU),
+            pixelated: (0, pU.C)(UU.pixelSmoothing)
+          }
+        }(aU.d.get("clientEscMenuOptions"), uU);
+      return FU.sampleCount > 1 && (0, NU.c)() && (FU.sampleCount = 1), FU.n = null !== (UU = (0, NU.v)()) && void 0 !== UU ? UU : FU.n, tU.g.includes((0, AU.getSoftwareRenderer)()) && (FU.sampleCount = 1, FU.n = Math.max(FU.n, (0, pU.D)(oU.u.pixelScale, uU))), FU
+    }
+    let KU = null,
+      xU = null;
+    const LU = new Set;
+    let eU = null;
+
+    function bU() {
+      for (const UU of LU) UU()
+    }
+
+    function qU() {
+      if (null === KU) {
+        const UU = document.createElement("div");
+        UU.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", UU.setAttribute("aria-hidden", "true"), document.body.append(UU), xU = UU, KU = new pU.e(UU, bU)
+      }
+      return KU
+    }
+
+    function CU(UU) {
+      const uU = (0, pU.r)(),
+        [FU, tU] = qU().size(uU);
+      return (0, pU.k)(FU, tU, uU, UU.n)
+    }
+
+    function vU(UU) {
+      var uU, FU, tU, aU;
+      const gU = (0, pU.r)(),
+        [NU, dU] = qU().size(gU);
+      if (NU <= 0 || dU <= 0) return null;
+      const AU = (0, pU.k)(NU, dU, gU, WU().n);
+      return (0, pU.h)(UU, AU), UU.style.left = `${null!==(uU=null===(FU=eU)||void 0===FU?void 0:FU.rect.left)&&void 0!==uU?uU:0}px`, UU.style.top = `${null!==(tU=null===(aU=eU)||void 0===aU?void 0:aU.rect.top)&&void 0!==tU?tU:0}px`, (0, nU.X)(UU.style, eU), AU
+    }
+
+    function iU(UU) {
+      eU = UU, qU(), (0, nU.Q)(xU.style, UU, ""), bU()
+    }
+
+    function sU(UU, uU) {
+      UU.style.imageRendering = (0, pU.O)(uU.pixelated)
+    }
+
+    function GU(UU, uU) {
+      const FU = (0, gU.j)("appManagerUpdated|clientEscMenuOptions", (() => {
+          sU(UU, WU()), uU()
+        })),
+        tU = (0, NU.H)(uU),
+        aU = (0, dU.r)(uU);
+      return qU(), LU.add(uU), () => {
+        FU(), tU(), aU(), LU.delete(uU)
+      }
+    }
+  },
+  44620: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => gU
+    });
+    var tU = FU(44622),
+      aU = FU(44615);
+    const gU = new class {
+      constructor(UU) {
+        this.pack = UU, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, UU.onWanted((() => {
+          this.release()
+        }))
+      }
+      setGame(UU) {
+        if (void 0 === UU && null !== this.hold) return void(this.endedWhileHeld = !0);
+        this.hold = null, this.endedWhileHeld = !1;
+        const uU = this.inGame();
+        if (this.game = UU, this.update(), this.inGame() !== uU)
+          for (const FU of this.gameListeners) FU()
+      }
+      inGame() {
+        return void 0 !== this.game
+      }
+      onGameChange(UU) {
+        return this.gameListeners.add(UU), () => {
+          this.gameListeners.delete(UU)
+        }
+      }
+      unwantedLeave(UU) {
+        UU && void 0 !== this.game ? this.hold = {
+          game: this.game
+        } : this.release()
+      }
+      rejoinHold() {
+        return this.hold
+      }
+      releaseHold(UU) {
+        null !== UU && UU === this.hold && this.release()
+      }
+      release() {
+        if (null === this.hold) return;
+        const UU = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, UU && this.setGame(void 0)
+      }
+      setSettled(UU) {
+        this.settle = UU, this.update()
+      }
+      update() {
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, tU.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+      }
+    }(aU.i)
+  },
+  44607: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => nU,
+      e: () => qU,
+      i: () => NU,
+      m: () => GU,
+      q: () => sU,
+      r: () => hU,
+      s: () => EU
+    });
+    var tU = FU(2869);
+    const aU = 8388608,
+      gU = 1e3,
+      pU = 3e4;
+    class nU extends Error {
+      constructor(UU, uU, FU) {
+        super(`${"fetch"===UU?"fetching":"decoding"} ${uU} failed`, FU), this.stage = UU, this.source = uU, this.name = "ShellImageError"
+      }
+    }
+    async function NU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.K,
+        FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return AU(await dU(UU, uU), "string" === typeof UU ? UU : null, FU)
+    }
+    async function dU(UU, uU) {
+      if ("string" !== typeof UU) return UU;
       try {
-        const yU = await hU(UU);
-        await yU.loadClientGame(oU)
-      } catch (yU) {
-        throw new qU(yU)
+        return await uU(UU)
+      } catch (FU) {
+        throw new nU("fetch", UU, {
+          cause: FU
+        })
+      }
+    }
+    async function AU(UU, uU, FU) {
+      try {
+        const uU = new Blob([UU.slice()], {
+          type: "image/png"
+        });
+        return await createImageBitmap(uU, {
+          premultiplyAlpha: "none",
+          colorSpaceConversion: "none",
+          imageOrientation: FU
+        })
+      } catch (tU) {
+        throw new nU("decode", null !== uU && void 0 !== uU ? uU : `${UU.byteLength} bytes`, {
+          cause: tU
+        })
+      }
+    }
+    let oU = null;
+    const WU = new Map;
+    let KU = 1;
+    const xU = new Map,
+      LU = new Map,
+      eU = new Map;
+    let bU = null;
+
+    function qU(UU) {
+      var uU;
+      if (oU = UU, null !== UU) {
+        null === (uU = UU.xpU) || void 0 === uU || uU.call(UU, iU);
+        for (const [uU, FU] of WU) CU(UU, uU, FU);
+        WU.clear()
       }
     }
 
-    function pU(UU, oU) {
-      DU = {
-        running: UU,
-        shell: oU
+    function CU(UU, uU, FU) {
+      xU.has(uU) && void 0 !== UU.bpU ? UU.bpU(uU, FU) : UU.LpU(uU, FU)
+    }
+
+    function vU(UU, uU) {
+      oU ? CU(oU, UU, uU) : WU.set(UU, uU)
+    }
+
+    function iU(UU) {
+      const uU = xU.get(UU);
+      void 0 === uU || uU.decoding || (uU.decoding = !0, AU(uU.bytes, uU.url, uU.orientation).then((FU => {
+        uU.decoding = !1, xU.get(UU) === uU ? (uU.failures = 0, vU(UU, FU)) : FU.close()
+      }), (FU => {
+        uU.decoding = !1, uU.failures++, 1 === uU.failures && console.warn(`shellImages: decoding image ${UU} again failed; trying again until it decodes`, FU), setTimeout((() => {
+          iU(UU)
+        }), Math.min(gU * 2 ** (uU.failures - 1), pU))
+      })))
+    }
+
+    function sU(UU) {
+      const uU = KU++;
+      return vU(uU, UU), uU
+    }
+    async function GU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tU.K,
+        aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        gU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (gU && "string" === typeof uU && function() {
+          if (null === bU) {
+            let uU = null;
+            try {
+              var UU;
+              uU = null !== (UU = new URLSearchParams(window.location.search).get("labAtlasReuse")) && void 0 !== UU ? UU : window.localStorage.getItem("labAtlasReuse")
+            } catch {}
+            bU = "on" === uU
+          }
+          return bU
+        }()) {
+        const tU = function(UU, uU, FU, tU) {
+          const aU = `${FU} ${UU}`,
+            gU = LU.get(aU);
+          if (void 0 === gU) {
+            const gU = {
+              key: aU,
+              holders: new Set([tU]),
+              loaded: PU(UU, uU, FU, !0)
+            };
+            return LU.set(aU, gU), gU.loaded.then((UU => {
+              eU.set(UU.id, gU)
+            }), (() => {
+              LU.get(aU) === gU && LU.delete(aU)
+            })), gU.loaded
+          }
+          if (gU.holders.has(tU)) return null;
+          return gU.holders.add(tU), gU.loaded.catch((() => PU(UU, uU, FU, !0)))
+        }(uU, FU, aU, UU);
+        if (null !== tU) return tU
+      }
+      return PU(uU, FU, aU, gU)
+    }
+    async function PU(UU, uU, FU, tU) {
+      const gU = "string" === typeof UU ? UU : null,
+        pU = await dU(UU, uU),
+        nU = await AU(pU, gU, FU),
+        {
+          width: NU,
+          height: oU
+        } = nU,
+        WU = KU++;
+      return tU && NU * oU * 4 >= aU && xU.set(WU, {
+        bytes: pU.slice(),
+        url: gU,
+        orientation: FU,
+        decoding: !1,
+        failures: 0
+      }), vU(WU, nU), {
+        id: WU,
+        width: NU,
+        height: oU
       }
     }
 
-    function mU() {
-      return VU
-    }
-    async function CU(UU) {
-      const oU = DU;
-      if ((null === oU || void 0 === oU ? void 0 : oU.running) !== UU) throw new Error("the core's session has ended");
-      const yU = await hU(oU.shell.audio).catch((UU => {
-        throw new qU(UU)
-      }));
-      if (null !== VU) return VU;
-      if (DU !== oU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (VU = yU.startGameHost(UU, oU.shell), null === VU) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return VU
+    function hU(UU, uU) {
+      const FU = eU.get(uU);
+      void 0 !== FU && (!FU.holders.delete(UU) || FU.holders.size > 0) || yU(uU)
     }
 
-    function wU() {
-      null !== VU && (null !== MU ? MU.endGameHost(VU) : VU.closeGame()), VU = null, DU = null
+    function EU(UU) {
+      const uU = eU.get(UU);
+      void 0 !== uU && uU.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${UU} is shared: releaseHeldImage releases it once its last holder does`) : yU(UU)
+    }
+
+    function yU(UU) {
+      var uU;
+      const FU = eU.get(UU);
+      void 0 !== FU && (eU.delete(UU), LU.get(FU.key) === FU && LU.delete(FU.key)), xU.delete(UU);
+      const tU = WU.get(UU);
+      if (tU) return tU.close(), void WU.delete(UU);
+      null === (uU = oU) || void 0 === uU || uU.qpU(UU)
+    }
+  },
+  44494: (UU, uU, FU) => {
+    UU.exports = FU.p + "static/media/bloxd_wasm_models_bg.d95f50f492cc9c753087.wasm"
+  },
+  44487: (UU, uU, FU) => {
+    UU.exports = FU.p + "static/media/bloxd_wasm_workers_bg.f09d5a15c676a44e9dc7.wasm"
+  },
+  41312: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  },
+  41299: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  },
+  41319: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  41291: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  },
+  41306: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  44484: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU,
+      h: () => tU
+    });
+    const tU = {
+      name: "bloxd_wasm_workers",
+      url: function() {
+        return new FU.U(FU(44487))
+      }
+    };
+    const aU = {
+      name: "bloxd_wasm_models",
+      url: function() {
+        return new FU.U(FU(44494))
+      }
     }
   }
 };

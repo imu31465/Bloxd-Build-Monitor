@@ -1,9695 +1,7752 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  43520: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => kU,
-      h: () => mU,
-      k: () => ZU,
-      n: () => MU
+  43972: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => eU,
+      f: () => CU
     });
-    var qU = yU(43312),
-      RU = yU(41680),
-      DU = yU(43449),
-      VU = yU(43359);
-    class kU {
-      get FQ() {
-        return this._isDisposed
-      }
-      constructor(UU, oU, yU) {
-        let RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          DU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          kU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          MU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          ZU = arguments.length > 7 ? arguments[7] : void 0,
-          nU = arguments.length > 8 ? arguments[8] : void 0;
-        this._isAlreadyOwned = !1, this._isDisposed = !1, (0, VU.b)(), UU && UU.iW ? this._engine = UU.iW().Ep() : this._engine = UU, this._updatable = yU, this._instanced = kU, this._divisor = ZU || 1, this._label = nU, oU instanceof qU.c ? (this._data = null, this._buffer = oU) : (this._data = oU, this._buffer = null), this.byteStride = MU ? RU : RU * Float32Array.BYTES_PER_ELEMENT, DU || this.create()
-      }
-      createVertexBuffer(UU, oU, yU, qU, RU) {
-        let DU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          VU = arguments.length > 6 ? arguments[6] : void 0;
-        const kU = DU ? oU : oU * Float32Array.BYTES_PER_ELEMENT,
-          ZU = qU ? DU ? qU : qU * Float32Array.BYTES_PER_ELEMENT : this.byteStride;
-        return new MU(this._engine, this, UU, this._updatable, !0, ZU, void 0 === RU ? this._instanced : RU, kU, yU, void 0, void 0, !0, this._divisor || VU)
-      }
-      isUpdatable() {
-        return this._updatable
-      }
-      getData() {
-        return this._data
-      }
-      getBuffer() {
-        return this._buffer
-      }
-      getStrideSize() {
-        return this.byteStride / Float32Array.BYTES_PER_ELEMENT
-      }
-      create() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        !UU && this._buffer || (UU = UU || this._data, UU && (this._buffer ? this._updatable && (this._engine.updateDynamicVertexBuffer(this._buffer, UU), this._data = UU) : this._updatable ? (this._buffer = this._engine.createDynamicVertexBuffer(UU, this._label), this._data = UU) : this._buffer = this._engine.createVertexBuffer(UU, void 0, this._label)))
-      }
-      _rebuild() {
-        if (this._data) this._buffer = null, this.create(this._data);
-        else {
-          if (!this._buffer) return;
-          if (this._buffer.capacity > 0) return void(this._updatable ? this._buffer = this._engine.createDynamicVertexBuffer(this._buffer.capacity, this._label) : this._buffer = this._engine.createVertexBuffer(this._buffer.capacity, void 0, this._label));
-          RU.d.Warn(`Missing data for buffer "${this._label}" ${this._buffer?"(uniqueId: "+this._buffer.uniqueId+")":""}. Buffer reconstruction failed.`), this._buffer = null
-        }
-      }
-      update(UU) {
-        this.create(UU)
-      }
-      updateDirectly(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        this._buffer && this._updatable && (this._engine.updateDynamicVertexBuffer(this._buffer, UU, qU ? oU : oU * Float32Array.BYTES_PER_ELEMENT, yU ? yU * this.byteStride : void 0), this._data = 0 === oU && void 0 === yU ? UU : null)
-      }
-      _increaseReferences() {
-        this._buffer && (this._isAlreadyOwned ? this._buffer.references++ : this._isAlreadyOwned = !0)
-      }
-      dispose() {
-        this._buffer && this._engine._releaseBuffer(this._buffer) && (this._isDisposed = !0, this._data = null, this._buffer = null)
-      }
-    }
-    class MU {
-      get FQ() {
-        return this._isDisposed
-      }
-      get instanceDivisor() {
-        return this._instanceDivisor
-      }
-      set instanceDivisor(UU) {
-        const oU = 0 != UU;
-        this._instanceDivisor = UU, oU !== this._instanced && (this._instanced = oU, this._computeHashCode())
-      }
-      get _maxVerticesCount() {
-        const UU = this.getData();
-        return UU ? Array.isArray(UU) ? UU.length / (this.byteStride / 4) - this.byteOffset / 4 : (UU.byteLength - this.byteOffset) / this.byteStride : 0
-      }
-      constructor(UU, oU, yU, qU, RU, VU, TU, hU, PU, pU) {
-        let mU, CU = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-          wU = arguments.length > 11 && void 0 !== arguments[11] && arguments[11],
-          KU = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 1,
-          FU = arguments.length > 13 && void 0 !== arguments[13] && arguments[13];
-        if (this._isDisposed = !1, this.engine = UU, "object" === typeof qU && null !== qU ? (mU = qU.updatable ?? !1, RU = qU.postponeInternalCreation, VU = qU.stride, TU = qU.instanced, hU = qU.offset, PU = qU.size, pU = qU.type, CU = qU.normalized ?? !1, wU = qU.useBytes ?? !1, KU = qU.divisor ?? 1, FU = qU.takeBufferOwnership ?? !1, this._label = qU.label) : mU = !!qU, oU instanceof kU ? (this._buffer = oU, this._ownsBuffer = FU) : (this._buffer = new kU(UU, oU, mU, VU, RU, TU, wU, KU, this._label), this._ownsBuffer = !0), this.uniqueId = MU._Counter++, this._kind = yU, void 0 === pU) {
-          const UU = this.getData();
-          this.type = UU ? nU(UU) : MU.FLOAT
-        } else this.type = pU;
-        const eU = (0, DU.l)(this.type);
-        wU ? (this._size = PU || (VU ? VU / eU : ZU(yU)), this.byteStride = VU || this._buffer.byteStride || this._size * eU, this.byteOffset = hU || 0) : (this._size = PU || VU || ZU(yU), this.byteStride = VU ? VU * eU : this._buffer.byteStride || this._size * eU, this.byteOffset = (hU || 0) * eU), this.normalized = CU, this._instanced = void 0 !== TU && TU, this._instanceDivisor = TU ? KU : 0, this._alignBuffer(), this._computeHashCode()
-      }
-      static _GetTypeHashIndex(UU) {
-        switch (UU) {
-          case MU.BYTE:
-            return 0;
-          case MU.UNSIGNED_BYTE:
-            return 1;
-          case MU.SHORT:
-            return 2;
-          case MU.UNSIGNED_SHORT:
-            return 3;
-          case MU.INT:
-            return 4;
-          case MU.UNSIGNED_INT:
-            return 5;
-          case MU.FLOAT:
-            return 6;
-          case MU.HALF_FLOAT:
-            return 7;
-          default:
-            throw new Error(`Invalid vertex buffer type '${UU}'`)
-        }
-      }
-      _computeHashCode() {
-        this.hashCode = (MU._GetTypeHashIndex(this.type) | 0) + ((this.normalized ? 1 : 0) << 3) + (this._size - 1 << 4) + ((this._instanced ? 1 : 0) << 6) + (this.byteStride << 12)
-      }
-      _rebuild() {
-        this._buffer?._rebuild()
-      }
-      getKind() {
-        return this._kind
-      }
-      isUpdatable() {
-        return this._buffer.isUpdatable()
-      }
-      getData() {
-        return this._buffer.getData()
-      }
-      getFloatData(UU, oU) {
-        const yU = this.getData();
-        return yU ? (0, DU.k)(yU, this._size, this.type, this.byteOffset, this.byteStride, this.normalized, UU, oU) : null
-      }
-      getBuffer() {
-        return this._buffer.getBuffer()
-      }
-      getWrapperBuffer() {
-        return this._buffer
-      }
-      getStrideSize() {
-        return this.byteStride / (0, DU.l)(this.type)
-      }
-      xDU() {
-        return this.byteOffset / (0, DU.l)(this.type)
-      }
-      getSize() {
-        return arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? this._size * (0, DU.l)(this.type) : this._size
-      }
-      getIsInstanced() {
-        return this._instanced
-      }
-      getInstanceDivisor() {
-        return this._instanceDivisor
-      }
-      create(UU) {
-        this._buffer.create(UU), this._alignBuffer()
-      }
-      update(UU) {
-        this._buffer.update(UU), this._alignBuffer()
-      }
-      updateDirectly(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._buffer.updateDirectly(UU, oU, void 0, yU), this._alignBuffer()
-      }
-      dispose() {
-        this._ownsBuffer && this._buffer.dispose(), this._isDisposed = !0
-      }
-      forEach(UU, oU) {
-        (0, DU.f)(this._buffer.getData(), this.byteOffset, this.byteStride, this._size, this.type, UU, this.normalized, ((UU, yU) => {
-          for (let qU = 0; qU < this._size; qU++) oU(UU[qU], yU + qU)
-        }))
-      }
-      _alignBuffer() {}
-    }
-
-    function ZU(UU) {
-      switch (UU) {
-        case MU.UVKind:
-        case MU.UV2Kind:
-        case MU.UV3Kind:
-        case MU.UV4Kind:
-        case MU.UV5Kind:
-        case MU.UV6Kind:
-          return 2;
-        case MU.NormalKind:
-        case MU.PositionKind:
-          return 3;
-        case MU.ColorKind:
-        case MU.ColorInstanceKind:
-        case MU.MatricesIndicesKind:
-        case MU.MatricesIndicesExtraKind:
-        case MU.MatricesWeightsKind:
-        case MU.MatricesWeightsExtraKind:
-        case MU.TangentKind:
-          return 4;
-        default:
-          throw new Error("Invalid kind '" + UU + "'")
-      }
-    }
-
-    function nU(UU) {
-      return UU instanceof Int8Array ? MU.BYTE : UU instanceof Uint8Array ? MU.UNSIGNED_BYTE : UU instanceof Int16Array ? MU.SHORT : UU instanceof Uint16Array ? MU.UNSIGNED_SHORT : UU instanceof Int32Array ? MU.INT : UU instanceof Uint32Array ? MU.UNSIGNED_INT : MU.FLOAT
-    }
-
-    function TU(UU) {
-      return (0, DU.l)(UU)
-    }
-
-    function hU(UU, oU, yU, qU, RU, VU, kU, MU) {
-      (0, DU.f)(UU, oU, yU, qU, RU, VU, kU, ((UU, oU) => {
-        for (let yU = 0; yU < qU; yU++) MU(UU[yU], oU + yU)
-      }))
-    }
-
-    function PU(UU, oU, yU, qU, RU, VU, kU, MU) {
-      return (0, DU.k)(UU, oU, yU, qU, RU, VU, kU, MU)
-    }
-    MU._Counter = 0, MU.BYTE = 5120, MU.UNSIGNED_BYTE = 5121, MU.SHORT = 5122, MU.UNSIGNED_SHORT = 5123, MU.INT = 5124, MU.UNSIGNED_INT = 5125, MU.FLOAT = 5126, MU.HALF_FLOAT = 5131, MU.PositionKind = "position", MU.NormalKind = "normal", MU.TangentKind = "tangent", MU.UVKind = "uv", MU.UV2Kind = "uv2", MU.UV3Kind = "uv3", MU.UV4Kind = "uv4", MU.UV5Kind = "uv5", MU.UV6Kind = "uv6", MU.ColorKind = "color", MU.ColorInstanceKind = "instanceColor", MU.MatricesIndicesKind = "matricesIndices", MU.MatricesWeightsKind = "matricesWeights", MU.MatricesIndicesExtraKind = "matricesIndicesExtra", MU.MatricesWeightsExtraKind = "matricesWeightsExtra";
-    let pU = !1;
-
-    function mU() {
-      pU || (pU = !0, MU.DeduceStride = ZU, MU.GetDataType = nU, MU.GetTypeByteLength = TU, MU.ForEach = hU, MU.GetFloatData = PU)
-    }
-  },
-  43312: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU
-    });
-    class qU {
-      get underlyingResource() {
-        return null
-      }
-      constructor() {
-        this.references = 0, this.capacity = 0, this.is32Bits = !1, this.uniqueId = qU._Counter++
-      }
-    }
-    qU._Counter = 0
-  },
-  43518: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU
-    });
-    var qU = yU(39975),
-      RU = yU(43520);
-    class DU {
-      constructor() {
-        this.hit = !1, this.distance = 0, this.pickedPoint = null, this.pickedMesh = null, this.bu = 0, this.bv = 0, this.faceId = -1, this.subMeshFaceId = -1, this.subMeshId = 0, this.pickedSprite = null, this.thinInstanceIndex = -1, this.ray = null, this.originMesh = null, this.aimTransform = null, this.gripTransform = null
-      }
-      getNormal() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!this.pickedMesh || oU && !this.pickedMesh.isVerticesDataPresent(RU.n.NormalKind)) return null;
-        let yU, DU = this.pickedMesh.IVU();
-        0 === DU?.length && (DU = null);
-        const VU = qU.l.cp[0],
-          kU = qU.l.cp[1],
-          MU = qU.l.cp[2];
-        if (oU) {
-          const UU = this.pickedMesh.getVerticesData(RU.n.NormalKind);
-          let oU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId], VU) : VU.KqU(UU[3 * this.faceId * 3], UU[3 * this.faceId * 3 + 1], UU[3 * this.faceId * 3 + 2]),
-            ZU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId + 1], kU) : kU.KqU(UU[3 * (3 * this.faceId + 1)], UU[3 * (3 * this.faceId + 1) + 1], UU[3 * (3 * this.faceId + 1) + 2]),
-            nU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId + 2], MU) : MU.KqU(UU[3 * (3 * this.faceId + 2)], UU[3 * (3 * this.faceId + 2) + 1], UU[3 * (3 * this.faceId + 2) + 2]);
-          oU = oU.scale(this.bu), ZU = ZU.scale(this.bv), nU = nU.scale(1 - this.bu - this.bv), yU = new qU.q(oU.x + ZU.x + nU.x, oU.y + ZU.y + nU.y, oU.z + ZU.z + nU.z)
-        } else {
-          const UU = this.pickedMesh.getVerticesData(RU.n.PositionKind),
-            oU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId], VU) : VU.KqU(UU[3 * this.faceId * 3], UU[3 * this.faceId * 3 + 1], UU[3 * this.faceId * 3 + 2]),
-            ZU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId + 1], kU) : kU.KqU(UU[3 * (3 * this.faceId + 1)], UU[3 * (3 * this.faceId + 1) + 1], UU[3 * (3 * this.faceId + 1) + 2]),
-            nU = DU ? qU.q.FromArrayToRef(UU, 3 * DU[3 * this.faceId + 2], MU) : MU.KqU(UU[3 * (3 * this.faceId + 2)], UU[3 * (3 * this.faceId + 2) + 1], UU[3 * (3 * this.faceId + 2) + 2]),
-            TU = oU.subtract(ZU),
-            hU = nU.subtract(ZU);
-          yU = qU.q.Cross(TU, hU)
-        }
-        const ZU = (UU, oU) => {
-          if (-1 !== this.thinInstanceIndex) {
-            const yU = UU._thinInstanceDataStorage.matrixData,
-              RU = this.thinInstanceIndex << 4;
-            if (yU && yU.length > RU) {
-              const UU = qU.l.Matrix[0];
-              qU.e.FromArrayToRef(yU, RU, UU), qU.q.TransformNormalToRef(oU, UU, oU)
-            }
-          }
-          let yU = UU.getWorldMatrix();
-          UU.nonUniformScaling && (qU.l.Matrix[0].Av(yU), yU = qU.l.Matrix[0], yU.setTranslationFromFloats(0, 0, 0), yU.invert(), yU.transposeToRef(qU.l.Matrix[1]), yU = qU.l.Matrix[1]), qU.q.TransformNormalToRef(oU, yU, oU)
-        };
-        if (UU && ZU(this.pickedMesh, yU), this.ray) {
-          const oU = qU.l.cp[0].Av(yU);
-          UU || ZU(this.pickedMesh, oU), qU.q.Dot(oU, this.ray.direction) > 0 && yU.negateInPlace()
-        }
-        return yU.normalize(), yU
-      }
-      getTextureCoordinates() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : RU.n.UVKind;
-        if (!this.pickedMesh || !this.pickedMesh.isVerticesDataPresent(UU)) return null;
-        const oU = this.pickedMesh.IVU();
-        if (!oU) return null;
-        const yU = this.pickedMesh.getVerticesData(UU);
-        if (!yU) return null;
-        let DU = qU.p.FromArray(yU, 2 * oU[3 * this.faceId]),
-          VU = qU.p.FromArray(yU, 2 * oU[3 * this.faceId + 1]),
-          kU = qU.p.FromArray(yU, 2 * oU[3 * this.faceId + 2]);
-        return DU = DU.scale(this.bu), VU = VU.scale(this.bv), kU = kU.scale(1 - this.bu - this.bv), new qU.p(DU.x + VU.x + kU.x, DU.y + VU.y + kU.y)
-      }
-    }
-  },
-  43359: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU
-    });
-    var qU = yU(43237);
-    let RU = !1;
-
-    function DU() {
-      RU || (RU = !0, qU.ThinEngine.prototype.updateDynamicIndexBuffer = function(UU, oU) {
-        let yU;
-        this._currentBoundBuffer[this._gl.ELEMENT_ARRAY_BUFFER] = null, this.bindIndexBuffer(UU), yU = UU.is32Bits ? oU instanceof Uint32Array ? oU : new Uint32Array(oU) : oU instanceof Uint16Array ? oU : new Uint16Array(oU), this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, yU, this._gl.DYNAMIC_DRAW), this._resetIndexBufferBinding()
-      }, qU.ThinEngine.prototype.updateDynamicVertexBuffer = function(UU, oU, yU, qU) {
-        this.bindArrayBuffer(UU), void 0 === yU && (yU = 0);
-        const RU = oU.byteLength || oU.length;
-        void 0 === qU || qU >= RU && 0 === yU ? oU instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, yU, new Float32Array(oU)) : this._gl.bufferSubData(this._gl.ARRAY_BUFFER, yU, oU) : oU instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, yU, new Float32Array(oU).subarray(0, qU / 4)) : (oU = ArrayBuffer.isView(oU) ? new Uint8Array(oU.buffer, oU.byteOffset, qU) : new Uint8Array(oU, 0, qU), this._gl.bufferSubData(this._gl.ARRAY_BUFFER, yU, oU)), this._resetVertexBufferBinding()
-      })
-    }
-  },
-  43322: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => qU
-    });
-    class qU {
-      get underlyingResource() {
-        return this._webGLTexture
-      }
-      constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          oU = arguments.length > 1 ? arguments[1] : void 0;
-        if (this._MSAARenderBuffers = null, this._context = oU, !UU && (UU = oU.createTexture(), !UU)) throw new Error("Unable to create webGL texture");
-        this.set(UU)
-      }
-      setUsage() {}
-      set(UU) {
-        this._webGLTexture = UU
-      }
-      reset() {
-        this._webGLTexture = null, this._MSAARenderBuffers = null
-      }
-      addMSAARenderBuffer(UU) {
-        this._MSAARenderBuffers || (this._MSAARenderBuffers = []), this._MSAARenderBuffers.push(UU)
-      }
-      releaseMSAARenderBuffers() {
-        if (this._MSAARenderBuffers) {
-          for (const UU of this._MSAARenderBuffers) this._context.deleteRenderbuffer(UU);
-          this._MSAARenderBuffers = null
-        }
-      }
-      getMSAARenderBuffer() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._MSAARenderBuffers?.[UU] ?? null
-      }
-      release() {
-        this.releaseMSAARenderBuffers(), this._webGLTexture && this._context.deleteTexture(this._webGLTexture), this.reset()
-      }
-    }
-  },
-  43281: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => KU
-    });
-    var qU = yU(40003),
-      RU = yU(43240),
-      DU = yU(39996),
-      VU = yU(41680),
-      kU = yU(39994),
-      MU = yU(43290);
-    class ZU {
-      constructor() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._isDepthTestDirty = !1, this._isDepthMaskDirty = !1, this._isDepthFuncDirty = !1, this._isCullFaceDirty = !1, this._isCullDirty = !1, this._isZOffsetDirty = !1, this._isFrontFaceDirty = !1, UU && this.reset()
-      }
-      get isDirty() {
-        return this._isDepthFuncDirty || this._isDepthTestDirty || this._isDepthMaskDirty || this._isCullFaceDirty || this._isCullDirty || this._isZOffsetDirty || this._isFrontFaceDirty
-      }
-      get zOffset() {
-        return this._zOffset
-      }
-      set zOffset(UU) {
-        this._zOffset !== UU && (this._zOffset = UU, this._isZOffsetDirty = !0)
-      }
-      get zOffsetUnits() {
-        return this._zOffsetUnits
-      }
-      set zOffsetUnits(UU) {
-        this._zOffsetUnits !== UU && (this._zOffsetUnits = UU, this._isZOffsetDirty = !0)
-      }
-      get cullFace() {
-        return this._cullFace
-      }
-      set cullFace(UU) {
-        this._cullFace !== UU && (this._cullFace = UU, this._isCullFaceDirty = !0)
-      }
-      get cull() {
-        return this._cull
-      }
-      set cull(UU) {
-        this._cull !== UU && (this._cull = UU, this._isCullDirty = !0)
-      }
-      get depthFunc() {
-        return this._depthFunc
-      }
-      set depthFunc(UU) {
-        this._depthFunc !== UU && (this._depthFunc = UU, this._isDepthFuncDirty = !0)
-      }
-      get depthMask() {
-        return this._depthMask
-      }
-      set depthMask(UU) {
-        this._depthMask !== UU && (this._depthMask = UU, this._isDepthMaskDirty = !0)
-      }
-      get depthTest() {
-        return this._depthTest
-      }
-      set depthTest(UU) {
-        this._depthTest !== UU && (this._depthTest = UU, this._isDepthTestDirty = !0)
-      }
-      get frontFace() {
-        return this._frontFace
-      }
-      set frontFace(UU) {
-        this._frontFace !== UU && (this._frontFace = UU, this._isFrontFaceDirty = !0)
-      }
-      reset() {
-        this._depthMask = !0, this._depthTest = !0, this._depthFunc = null, this._cullFace = null, this._cull = null, this._zOffset = 0, this._zOffsetUnits = 0, this._frontFace = null, this._isDepthTestDirty = !0, this._isDepthMaskDirty = !0, this._isDepthFuncDirty = !1, this._isCullFaceDirty = !1, this._isCullDirty = !1, this._isZOffsetDirty = !0, this._isFrontFaceDirty = !1
-      }
-      apply(UU) {
-        this.isDirty && (this._isCullDirty && (this.cull ? UU.enable(UU.CULL_FACE) : UU.disable(UU.CULL_FACE), this._isCullDirty = !1), this._isCullFaceDirty && (UU.cullFace(this.cullFace), this._isCullFaceDirty = !1), this._isDepthMaskDirty && (UU.depthMask(this.depthMask), this._isDepthMaskDirty = !1), this._isDepthTestDirty && (this.depthTest ? UU.enable(UU.DEPTH_TEST) : UU.disable(UU.DEPTH_TEST), this._isDepthTestDirty = !1), this._isDepthFuncDirty && (UU.depthFunc(this.depthFunc), this._isDepthFuncDirty = !1), this._isZOffsetDirty && (this.zOffset || this.zOffsetUnits ? (UU.enable(UU.POLYGON_OFFSET_FILL), UU.polygonOffset(this.zOffset, this.zOffsetUnits)) : UU.disable(UU.POLYGON_OFFSET_FILL), this._isZOffsetDirty = !1), this._isFrontFaceDirty && (UU.frontFace(this.frontFace), this._isFrontFaceDirty = !1))
-      }
-    }
-    class nU {
-      get isDirty() {
-        return this._isStencilTestDirty || this._isStencilMaskDirty || this._isStencilFuncDirty || this._isStencilOpDirty
-      }
-      get func() {
-        return this._func
-      }
-      set func(UU) {
-        this._func !== UU && (this._func = UU, this._isStencilFuncDirty = !0)
-      }
-      get backFunc() {
-        return this._func
-      }
-      set backFunc(UU) {
-        this._backFunc !== UU && (this._backFunc = UU, this._isStencilFuncDirty = !0)
-      }
-      get funcRef() {
-        return this._funcRef
-      }
-      set funcRef(UU) {
-        this._funcRef !== UU && (this._funcRef = UU, this._isStencilFuncDirty = !0)
-      }
-      get funcMask() {
-        return this._funcMask
-      }
-      set funcMask(UU) {
-        this._funcMask !== UU && (this._funcMask = UU, this._isStencilFuncDirty = !0)
-      }
-      get opStencilFail() {
-        return this._opStencilFail
-      }
-      set opStencilFail(UU) {
-        this._opStencilFail !== UU && (this._opStencilFail = UU, this._isStencilOpDirty = !0)
-      }
-      get opDepthFail() {
-        return this._opDepthFail
-      }
-      set opDepthFail(UU) {
-        this._opDepthFail !== UU && (this._opDepthFail = UU, this._isStencilOpDirty = !0)
-      }
-      get opStencilDepthPass() {
-        return this._opStencilDepthPass
-      }
-      set opStencilDepthPass(UU) {
-        this._opStencilDepthPass !== UU && (this._opStencilDepthPass = UU, this._isStencilOpDirty = !0)
-      }
-      get backOpStencilFail() {
-        return this._backOpStencilFail
-      }
-      set backOpStencilFail(UU) {
-        this._backOpStencilFail !== UU && (this._backOpStencilFail = UU, this._isStencilOpDirty = !0)
-      }
-      get backOpDepthFail() {
-        return this._backOpDepthFail
-      }
-      set backOpDepthFail(UU) {
-        this._backOpDepthFail !== UU && (this._backOpDepthFail = UU, this._isStencilOpDirty = !0)
-      }
-      get backOpStencilDepthPass() {
-        return this._backOpStencilDepthPass
-      }
-      set backOpStencilDepthPass(UU) {
-        this._backOpStencilDepthPass !== UU && (this._backOpStencilDepthPass = UU, this._isStencilOpDirty = !0)
-      }
-      get mask() {
-        return this._mask
-      }
-      set mask(UU) {
-        this._mask !== UU && (this._mask = UU, this._isStencilMaskDirty = !0)
-      }
-      get enabled() {
-        return this._enabled
-      }
-      set enabled(UU) {
-        this._enabled !== UU && (this._enabled = UU, this._isStencilTestDirty = !0)
-      }
-      constructor() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._isStencilTestDirty = !1, this._isStencilMaskDirty = !1, this._isStencilFuncDirty = !1, this._isStencilOpDirty = !1, this.useStencilGlobalOnly = !1, UU && this.reset()
-      }
-      reset() {
-        this.stencilMaterial = void 0, this.stencilGlobal?.reset(), this._isStencilTestDirty = !0, this._isStencilMaskDirty = !0, this._isStencilFuncDirty = !0, this._isStencilOpDirty = !0
-      }
-      apply(UU) {
-        if (!UU) return;
-        const oU = !this.useStencilGlobalOnly && !!this.stencilMaterial?.enabled;
-        this.enabled = oU ? this.stencilMaterial.enabled : this.stencilGlobal.enabled, this.func = oU ? this.stencilMaterial.func : this.stencilGlobal.func, this.backFunc = oU ? this.stencilMaterial.backFunc : this.stencilGlobal.backFunc, this.funcRef = oU ? this.stencilMaterial.funcRef : this.stencilGlobal.funcRef, this.funcMask = oU ? this.stencilMaterial.funcMask : this.stencilGlobal.funcMask, this.opStencilFail = oU ? this.stencilMaterial.opStencilFail : this.stencilGlobal.opStencilFail, this.opDepthFail = oU ? this.stencilMaterial.opDepthFail : this.stencilGlobal.opDepthFail, this.opStencilDepthPass = oU ? this.stencilMaterial.opStencilDepthPass : this.stencilGlobal.opStencilDepthPass, this.backOpStencilFail = oU ? this.stencilMaterial.backOpStencilFail : this.stencilGlobal.backOpStencilFail, this.backOpDepthFail = oU ? this.stencilMaterial.backOpDepthFail : this.stencilGlobal.backOpDepthFail, this.backOpStencilDepthPass = oU ? this.stencilMaterial.backOpStencilDepthPass : this.stencilGlobal.backOpStencilDepthPass, this.mask = oU ? this.stencilMaterial.mask : this.stencilGlobal.mask, this.isDirty && (this._isStencilTestDirty && (this.enabled ? UU.enable(UU.STENCIL_TEST) : UU.disable(UU.STENCIL_TEST), this._isStencilTestDirty = !1), this._isStencilMaskDirty && (UU.stencilMask(this.mask), this._isStencilMaskDirty = !1), this._isStencilFuncDirty && (UU.stencilFuncSeparate(UU.FRONT, this.func, this.funcRef, this.funcMask), UU.stencilFuncSeparate(UU.BACK, this.backFunc, this.funcRef, this.funcMask), this._isStencilFuncDirty = !1), this._isStencilOpDirty && (UU.stencilOpSeparate(UU.FRONT, this.opStencilFail, this.opDepthFail, this.opStencilDepthPass), UU.stencilOpSeparate(UU.BACK, this.backOpStencilFail, this.backOpDepthFail, this.backOpStencilDepthPass), this._isStencilOpDirty = !1))
-      }
-    }
-    class TU {
-      constructor() {
-        this.reset()
-      }
-      reset() {
-        this.enabled = !1, this.mask = 255, this.funcRef = 1, this.funcMask = 255, this.func = TU.ALWAYS, this.opStencilFail = TU.KEEP, this.opDepthFail = TU.KEEP, this.opStencilDepthPass = TU.REPLACE, this.backFunc = TU.ALWAYS, this.backOpStencilFail = TU.KEEP, this.backOpDepthFail = TU.KEEP, this.backOpStencilDepthPass = TU.REPLACE
-      }
-      get stencilFunc() {
-        return this.func
-      }
-      set stencilFunc(UU) {
-        this.func = UU
-      }
-      get stencilBackFunc() {
-        return this.backFunc
-      }
-      set stencilBackFunc(UU) {
-        this.backFunc = UU
-      }
-      get stencilFuncRef() {
-        return this.funcRef
-      }
-      set stencilFuncRef(UU) {
-        this.funcRef = UU
-      }
-      get stencilFuncMask() {
-        return this.funcMask
-      }
-      set stencilFuncMask(UU) {
-        this.funcMask = UU
-      }
-      get stencilOpStencilFail() {
-        return this.opStencilFail
-      }
-      set stencilOpStencilFail(UU) {
-        this.opStencilFail = UU
-      }
-      get stencilOpDepthFail() {
-        return this.opDepthFail
-      }
-      set stencilOpDepthFail(UU) {
-        this.opDepthFail = UU
-      }
-      get stencilOpStencilDepthPass() {
-        return this.opStencilDepthPass
-      }
-      set stencilOpStencilDepthPass(UU) {
-        this.opStencilDepthPass = UU
-      }
-      get stencilBackOpStencilFail() {
-        return this.backOpStencilFail
-      }
-      set stencilBackOpStencilFail(UU) {
-        this.backOpStencilFail = UU
-      }
-      get stencilBackOpDepthFail() {
-        return this.backOpDepthFail
-      }
-      set stencilBackOpDepthFail(UU) {
-        this.backOpDepthFail = UU
-      }
-      get stencilBackOpStencilDepthPass() {
-        return this.backOpStencilDepthPass
-      }
-      set stencilBackOpStencilDepthPass(UU) {
-        this.backOpStencilDepthPass = UU
-      }
-      get stencilMask() {
-        return this.mask
-      }
-      set stencilMask(UU) {
-        this.mask = UU
-      }
-      get stencilTest() {
-        return this.enabled
-      }
-      set stencilTest(UU) {
-        this.enabled = UU
-      }
-    }
-    TU.ALWAYS = 519, TU.KEEP = 7680, TU.REPLACE = 7681;
-    var hU = yU(43293),
-      PU = yU(43262),
-      pU = yU(43224),
-      mU = yU(43250),
-      CU = yU(43259);
-
-    function wU(UU, oU) {
-      if (oU) {
-        const {
-          requestAnimationFrame: yU
-        } = oU;
-        if ("function" === typeof yU) return yU(UU)
-      }
-      if ((0, mU.h)()) {
-        const {
-          requestAnimationFrame: yU
-        } = oU || window;
-        if ("function" === typeof yU) return yU(UU)
-      } else if ("function" === typeof requestAnimationFrame) return requestAnimationFrame(UU);
-      return setTimeout(UU, 16)
-    }
-    class KU {
-      get frameId() {
-        return this._frameId
-      }
-      get isWebGPU() {
-        return this._isWebGPU
-      }
-      _getShaderProcessor(UU) {
-        return this._shaderProcessor
-      }
-      _resetAlphaMode() {
-        this._alphaMode.fill(-1), this._alphaEquation.fill(-1)
-      }
-      get shaderPlatformName() {
-        return this._shaderPlatformName
-      }
-      _clearEmptyResources() {
-        this._emptyTexture = null, this._emptyCubeTexture = null, this._emptyTexture3D = null, this._emptyTexture2DArray = null
-      }
-      get tVU() {
-        return this._useReverseDepthBuffer
-      }
-      set tVU(UU) {
-        UU !== this._useReverseDepthBuffer && (this._useReverseDepthBuffer = UU, this._depthCullingState.depthFunc = UU ? 518 : 515)
-      }
-      setColorWrite(UU) {
-        UU !== this._colorWrite && (this._colorWriteChanged = !0, this._colorWrite = UU)
-      }
-      getColorWrite() {
-        return this._colorWrite
-      }
-      get depthCullingState() {
-        return this._depthCullingState
-      }
-      get alphaState() {
-        return this._alphaState
-      }
-      get stencilState() {
-        return this._stencilState
-      }
-      get stencilStateComposer() {
-        return this._stencilStateComposer
-      }
-      _getGlobalDefines(UU) {
-        if (UU) return this.isNDCHalfZRange ? UU.IS_NDC_HALF_ZRANGE = "" : delete UU.IS_NDC_HALF_ZRANGE, this.tVU ? UU.USE_REVERSE_DEPTHBUFFER = "" : delete UU.USE_REVERSE_DEPTHBUFFER, void(this.useExactSrgbConversions ? UU.USE_EXACT_SRGB_CONVERSIONS = "" : delete UU.USE_EXACT_SRGB_CONVERSIONS);
-        {
-          let UU = "";
-          return this.isNDCHalfZRange && (UU += "#define IS_NDC_HALF_ZRANGE"), this.tVU && (UU && (UU += "\n"), UU += "#define USE_REVERSE_DEPTHBUFFER"), this.useExactSrgbConversions && (UU && (UU += "\n"), UU += "#define USE_EXACT_SRGB_CONVERSIONS"), UU
-        }
-      }
-      _rebuildInternalTextures() {
-        const UU = this._internalTexturesCache.slice();
-        for (const oU of UU) oU._rebuild()
-      }
-      _rebuildRenderTargetWrappers() {
-        const UU = this._renderTargetWrapperCache.slice();
-        for (const oU of UU) oU.textures?.some((UU => 15 === UU.source)) || oU._rebuild()
-      }
-      _rebuildEffects() {
-        for (const UU in this._compiledEffects) {
-          const oU = this._compiledEffects[UU];
-          oU._pipelineContext = null, oU._prepareEffect()
-        }
-        RU.e.ResetCache()
-      }
-      _rebuildGraphicsResources() {
-        this.wipeCaches(!0), this._rebuildEffects(), this._rebuildComputeEffects?.(), this._rebuildBuffers(), this._rebuildInternalTextures(), this._rebuildTextures(), this._rebuildRenderTargetWrappers(), this.wipeCaches(!0)
-      }
-      _flagContextRestored() {
-        VU.d.Warn(this.name + " context successfully restored."), this.Xp.notifyObservers(this), this._contextWasLost = !1
-      }
-      _restoreEngineAfterContextLost(UU) {
-        setTimeout((() => {
-          this._clearEmptyResources();
-          const oU = this._depthCullingState.depthTest,
-            yU = this._depthCullingState.depthFunc,
-            qU = this._depthCullingState.depthMask,
-            RU = this._stencilState.stencilTest;
-          UU(), this._rebuildGraphicsResources(), this._depthCullingState.depthTest = oU, this._depthCullingState.depthFunc = yU, this._depthCullingState.depthMask = qU, this._stencilState.stencilTest = RU, this._flagContextRestored()
-        }), 0)
-      }
-      get FQ() {
-        return this._isDisposed
-      }
-      get snapshotRendering() {
-        return !1
-      }
-      set snapshotRendering(UU) {}
-      get snapshotRenderingMode() {
-        return 0
-      }
-      set snapshotRenderingMode(UU) {}
-      getClassName() {
-        return "AbstractEngine"
-      }
-      get emptyTexture() {
-        return this._emptyTexture || (this._emptyTexture = this.createRawTexture(new Uint8Array(4), 1, 1, 5, !1, !1, 1)), this._emptyTexture
-      }
-      get emptyTexture3D() {
-        return this._emptyTexture3D || (this._emptyTexture3D = this.createRawTexture3D(new Uint8Array(4), 1, 1, 1, 5, !1, !1, 1)), this._emptyTexture3D
-      }
-      get emptyTexture2DArray() {
-        return this._emptyTexture2DArray || (this._emptyTexture2DArray = this.createRawTexture2DArray(new Uint8Array(4), 1, 1, 1, 5, !1, !1, 1)), this._emptyTexture2DArray
-      }
-      get emptyCubeTexture() {
-        if (!this._emptyCubeTexture) {
-          const UU = new Uint8Array(4),
-            oU = [UU, UU, UU, UU, UU, UU];
-          this._emptyCubeTexture = this.createRawCubeTexture(oU, 1, 5, 0, !1, !1, 1)
-        }
-        return this._emptyCubeTexture
-      }
-      set framebufferDimensionsObject(UU) {
-        this._framebufferDimensionsObject = UU
-      }
-      get activeRenderLoops() {
-        return this._activeRenderLoops
-      }
-      stopRenderLoop(UU) {
-        if (!UU) return this._activeRenderLoops.length = 0, void this._cancelFrame();
-        const oU = this._activeRenderLoops.indexOf(UU);
-        oU >= 0 && (this._activeRenderLoops.splice(oU, 1), 0 == this._activeRenderLoops.length && this._cancelFrame())
-      }
-      _cancelFrame() {
-        if (this.customAnimationFrameRequester) {
-          if (0 !== this._frameHandler) {
-            this._frameHandler = 0;
-            const {
-              cancelAnimationFrame: UU
-            } = this.customAnimationFrameRequester;
-            UU && UU(this.customAnimationFrameRequester.ip), delete this.customAnimationFrameRequester.ip
-          }
-        } else if (0 !== this._frameHandler) {
-          const UU = this._frameHandler;
-          if (this._frameHandler = 0, (0, mU.h)()) {
-            const {
-              cancelAnimationFrame: oU
-            } = this.getHostWindow() || window;
-            if ("function" === typeof oU) return oU(UU)
-          } else if ("function" === typeof cancelAnimationFrame) return cancelAnimationFrame(UU);
-          return clearTimeout(UU)
-        }
-      }
-      WG() {
-        this.onBeginFrameObservable.notifyObservers(this)
-      }
-      QT() {
-        this._frameId++, this.onEndFrameObservable.notifyObservers(this)
-      }
-      get maxFPS() {
-        return this._maxFPS
-      }
-      set maxFPS(UU) {
-        this._maxFPS = UU, void 0 !== UU && (this._minFrameTime = UU <= 0 ? Number.MAX_VALUE : 1e3 / UU)
-      }
-      _isOverFrameTime(UU) {
-        if (!UU || void 0 === this._maxFPS) return !1;
-        const oU = UU - this._lastFrameTime;
-        return this._lastFrameTime = UU, this._renderAccumulator += oU, this._renderAccumulator < this._minFrameTime || (this._renderAccumulator -= this._minFrameTime, this._renderAccumulator > this._minFrameTime && (this._renderAccumulator = this._minFrameTime), !1)
-      }
-      _processFrame(UU) {
-        if (this._frameHandler = 0, !this._contextWasLost && !this._isOverFrameTime(UU)) {
-          let UU = !0;
-          (this.FQ || !this.renderEvenInBackground && this._windowIsBackground) && (UU = !1), UU && (this.WG(), this.skipFrameRender || this._renderViews() || this._renderFrame(), this.QT())
-        }
-      }
-      _renderLoop(UU) {
-        this._processFrame(UU), this._activeRenderLoops.length > 0 && 0 === this._frameHandler && this._queueNewFrameForRenderLoop()
-      }
-      _renderFrame() {
-        for (let UU = 0; UU < this._activeRenderLoops.length; UU++) {
-          (0, this._activeRenderLoops[UU])()
-        }
-      }
-      _renderViews() {
-        return !1
-      }
-      _queueNewFrame(UU, oU) {
-        return wU(UU, oU)
-      }
-      _queueNewFrameForRenderLoop() {
-        this.customAnimationFrameRequester ? (this.customAnimationFrameRequester.ip = this._queueNewFrame(this.customAnimationFrameRequester.renderFunction || this._boundRenderFunction, this.customAnimationFrameRequester), this._frameHandler = this.customAnimationFrameRequester.ip) : this._frameHandler = this._queueNewFrame(this._boundRenderFunction, this.getHostWindow())
-      }
-      runRenderLoop(UU) {
-        -1 === this._activeRenderLoops.indexOf(UU) && (this._activeRenderLoops.push(UU), 1 === this._activeRenderLoops.length && 0 === this._frameHandler && this._queueNewFrameForRenderLoop())
-      }
-      getDepthBuffer() {
-        return this._depthCullingState.depthTest
-      }
-      setDepthBuffer(UU) {
-        this._depthCullingState.depthTest = UU
-      }
-      setZOffset(UU) {
-        this._depthCullingState.zOffset = this.tVU ? -UU : UU
-      }
-      getZOffset() {
-        const UU = this._depthCullingState.zOffset;
-        return this.tVU ? -UU : UU
-      }
-      setZOffsetUnits(UU) {
-        this._depthCullingState.zOffsetUnits = this.tVU ? -UU : UU
-      }
-      getZOffsetUnits() {
-        const UU = this._depthCullingState.zOffsetUnits;
-        return this.tVU ? -UU : UU
-      }
-      getHostWindow() {
-        return (0, mU.h)() ? this._renderingCanvas && this._renderingCanvas.ownerDocument && this._renderingCanvas.ownerDocument.defaultView ? this._renderingCanvas.ownerDocument.defaultView : window : null
-      }
-      get compatibilityMode() {
-        return this._compatibilityMode
-      }
-      set compatibilityMode(UU) {
-        this._compatibilityMode = !0
-      }
-      _rebuildTextures() {
-        for (const UU of this.scenes) UU._rebuildTextures();
-        for (const UU of this._virtualScenes) UU._rebuildTextures()
-      }
-      _releaseRenderTargetWrapper(UU) {
-        const oU = this._renderTargetWrapperCache.indexOf(UU); - 1 !== oU && this._renderTargetWrapperCache.splice(oU, 1)
-      }
-      get currentViewport() {
-        return this._cachedViewport
-      }
-      setViewport(UU, oU, yU) {
-        const qU = oU || this.getRenderWidth(),
-          RU = yU || this.getRenderHeight(),
-          DU = UU.x || 0,
-          VU = UU.y || 0;
-        this._cachedViewport = UU, this._viewport(DU * qU, VU * RU, qU * UU.width, RU * UU.height)
-      }
-      createCanvasImage() {
-        return document.createElement("img")
-      }
-      createCanvasPath2D(UU) {
-        return new Path2D(UU)
-      }
-      get description() {
-        let UU = this.name + this.version;
-        return this._caps.parallelShaderCompile && (UU += " - Parallel shader compilation"), UU
-      }
-      _createTextureBase(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          kU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          MU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          ZU = arguments.length > 7 ? arguments[7] : void 0,
-          nU = arguments.length > 8 ? arguments[8] : void 0,
-          TU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-          hU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
-          PU = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-          mU = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-          CU = arguments.length > 13 ? arguments[13] : void 0,
-          wU = arguments.length > 14 ? arguments[14] : void 0,
-          FU = arguments.length > 15 ? arguments[15] : void 0;
-        const eU = "data:" === (UU = UU || "").substring(0, 5),
-          lU = "blob:" === UU.substring(0, 5),
-          sU = eU && -1 !== UU.indexOf(";base64,"),
-          rU = hU || new pU.b(this, 1);
-        rU !== hU && (rU.label = UU.substring(0, 60));
-        const aU = UU;
-        !this._transformTextureUrl || sU || hU || TU || (UU = this._transformTextureUrl(UU)), aU !== UU && (rU._originalUrl = aU);
-        const OU = UU.lastIndexOf(".");
-        let JU = mU || (OU > -1 ? UU.substring(OU).toLowerCase() : "");
-        JU.indexOf("?") > -1 && (JU = JU.split("?")[0]);
-        const GU = KU.GetCompatibleTextureLoader(JU, CU);
-        qU && qU.addPendingData(rU), rU.url = UU, rU.generateMipMaps = !oU, rU.samplingMode = RU, rU.invertY = yU, rU._useSRGBBuffer = this._getUseSRGBBuffer(!!FU, oU), this._doNotHandleContextLost || (rU._buffer = TU);
-        let YU = null;
-        kU && !hU && (YU = rU.onLoadedObservable.add(kU)), hU || this._internalTexturesCache.push(rU);
-        const QU = (yU, hU) => {
-          qU && qU.removePendingData(rU), UU === aU ? (YU && rU.onLoadedObservable.remove(YU), DU.c.UseFallbackTexture && UU !== DU.c.FallbackTexture && this._createTextureBase(DU.c.FallbackTexture, oU, rU.invertY, qU, RU, null, MU, ZU, nU, TU, rU), yU = (yU || "Unknown error") + (DU.c.UseFallbackTexture ? " - Fallback texture was used" : ""), rU.onErrorObservable.notifyObservers({
-            message: yU,
-            exception: hU
-          }), MU && MU(yU, hU)) : (VU.d.Warn(`Failed to load ${UU}, falling back to ${aU}`), this._createTextureBase(aU, oU, rU.invertY, qU, RU, kU, MU, ZU, nU, TU, rU, PU, mU, CU, wU, FU))
-        };
-        if (GU) {
-          const oU = async UU => {
-            (await GU).loadData(UU, rU, ((UU, oU, yU, DU, VU, kU) => {
-              kU ? QU("TextureLoader failed to load data") : ZU(rU, JU, qU, {
-                width: UU,
-                height: oU
-              }, rU.invertY, !yU, DU, (() => (VU(), !1)), RU)
-            }), wU)
-          };
-          if (TU) {
-            const UU = async UU => {
-              try {
-                await oU(UU)
-              } catch (yU) {
-                QU("Failed to parse texture data", yU)
-              }
-            };
-            TU instanceof ArrayBuffer ? UU(new Uint8Array(TU)) : ArrayBuffer.isView(TU) ? UU(TU) : MU && MU("Unable to load: only ArrayBuffer or ArrayBufferView is supported", null)
-          } else this._loadFile(UU, (async UU => {
-            try {
-              await oU(new Uint8Array(UU))
-            } catch (yU) {
-              QU("Failed to parse texture data", yU)
-            }
-          }), void 0, qU ? qU.offlineProvider : void 0, !0, ((UU, oU) => {
-            QU("Unable to load " + (UU && UU.responseURL, oU))
-          }))
-        } else {
-          const yU = UU => {
-            lU && !this._doNotHandleContextLost && (rU._buffer = UU), ZU(rU, JU, qU, UU, rU.invertY, oU, !1, nU, RU)
-          };
-          !eU || sU ? TU && ("string" === typeof TU.decoding || TU.close) ? yU(TU) : KU._FileToolsLoadImage(UU || "", yU, QU, qU ? qU.offlineProvider : null, CU, rU.invertY && this._features.needsInvertingBitmap ? {
-            imageOrientation: "flipY"
-          } : void 0, this) : "string" === typeof TU || TU instanceof ArrayBuffer || ArrayBuffer.isView(TU) || TU instanceof Blob ? KU._FileToolsLoadImage(TU, yU, QU, qU ? qU.offlineProvider : null, CU, rU.invertY && this._features.needsInvertingBitmap ? {
-            imageOrientation: "flipY"
-          } : void 0, this) : TU && yU(TU)
-        }
-        return rU
-      }
-      _rebuildBuffers() {
-        for (const UU of this._uniformBuffers) UU._rebuildAfterContextLost()
-      }
-      get _shouldUseHighPrecisionShader() {
-        return !(!this._caps.highPrecisionShaderSupported || !this._highPrecisionShadersAllowed)
-      }
-      getHostDocument() {
-        return this._renderingCanvas && this._renderingCanvas.ownerDocument ? this._renderingCanvas.ownerDocument : (0, mU.c)() ? document : null
-      }
-      getLoadedTexturesCache() {
-        return this._internalTexturesCache
-      }
-      clearInternalTexturesCache() {
-        this._internalTexturesCache.length = 0
-      }
-      getCaps() {
-        return this._caps
-      }
-      resetTextureCache() {
-        for (const UU in this._boundTexturesCache) Object.prototype.hasOwnProperty.call(this._boundTexturesCache, UU) && (this._boundTexturesCache[UU] = null);
-        this._currentTextureChannel = -1
-      }
-      get name() {
-        return this._name
-      }
-      set name(UU) {
-        this._name = UU
-      }
-      static get NpmPackage() {
-        return "babylonjs@9.28.0"
-      }
-      static get Version() {
-        return "9.28.0"
-      }
-      getRenderingCanvas() {
-        return this._renderingCanvas
-      }
-      getAudioContext() {
-        return this._audioContext
-      }
-      getAudioDestination() {
-        return this._audioDestination
-      }
-      setHardwareScalingLevel(UU) {
-        this._hardwareScalingLevel = UU, this.resize()
-      }
-      getHardwareScalingLevel() {
-        return this._hardwareScalingLevel
-      }
-      get doNotHandleContextLost() {
-        return this._doNotHandleContextLost
-      }
-      set doNotHandleContextLost(UU) {
-        this._doNotHandleContextLost = UU
-      }
-      get isStencilEnable() {
-        return this._isStencilEnable
-      }
-      getCreationOptions() {
-        return this._creationOptions
-      }
-      constructor(UU, oU, yU) {
-        this._colorWrite = !0, this._colorWriteChanged = !0, this._depthCullingState = new ZU, this._stencilStateComposer = new nU, this._stencilState = new TU, this._alphaState = new hU.e(!1), this._alphaMode = Array(8).fill(-1), this._alphaEquation = Array(8).fill(-1), this._activeRequests = [], this._badOS = !1, this._badDesktopOS = !1, this._compatibilityMode = !0, this._internalTexturesCache = new Array, this._currentRenderTarget = null, this._boundTexturesCache = {}, this._activeChannel = 0, this._currentTextureChannel = -1, this._viewportCached = {
-          x: 0,
-          y: 0,
-          z: 0,
-          w: 0
-        }, this._isWebGPU = !1, this._enableGPUDebugMarkers = !1, this.onCanvasBlurObservable = new qU.e, this.onCanvasFocusObservable = new qU.e, this.onNewSceneAddedObservable = new qU.e, this.onResizeObservable = new qU.e, this.onCanvasPointerOutObservable = new qU.e, this.onEffectErrorObservable = new qU.e, this.disablePerformanceMonitorInBackground = !1, this.disableVertexArrayObjects = !1, this._frameId = 0, this.hostInformation = {
-          isMobile: !1
-        }, this.isFullscreen = !1, this.enableOfflineSupport = !1, this.disableManifestCheck = !1, this.disableContextMenu = !0, this.currentRenderPassId = 0, this.isPointerLock = !1, this.postProcesses = [], this.canvasTabIndex = 1, this._contextWasLost = !1, this._useReverseDepthBuffer = !1, this.isNDCHalfZRange = !1, this.hasOriginBottomLeft = !0, this._renderTargetWrapperCache = new Array, this._compiledEffects = {}, this._isDisposed = !1, this.scenes = [], this._virtualScenes = new Array, this.onBeforeTextureInitObservable = new qU.e, this.renderEvenInBackground = !0, this.preventCacheWipeBetweenFrames = !1, this._frameHandler = 0, this._activeRenderLoops = new Array, this.customAnimationFrameRequester = null, this._windowIsBackground = !1, this._boundRenderFunction = UU => this._renderLoop(UU), this._lastFrameTime = 0, this._renderAccumulator = 0, this.skipFrameRender = !1, this.onBeforeShaderCompilationObservable = new qU.e, this.onAfterShaderCompilationObservable = new qU.e, this.onBeginFrameObservable = new qU.e, this.onEndFrameObservable = new qU.e, this._transformTextureUrl = null, this._uniformBuffers = new Array, this._storageBuffers = new Array, this._highPrecisionShadersAllowed = !0, this.onContextLostObservable = new qU.e, this.Xp = new qU.e, this._name = "", this.premultipliedAlpha = !0, this.adaptToDeviceRatio = !1, this._lastDevicePixelRatio = 1, this._doNotHandleContextLost = !1, this.cullBackFaces = null, this._renderPassNames = ["main"], this._onReleaseRenderPassObservable = null, this._fps = 60, this._deltaTime = 0, this._deterministicLockstep = !1, this._lockstepMaxSteps = 4, this._timeStep = 1 / 60, this.fW = new qU.e, this.onReleaseEffectsObservable = new qU.e, DU.c.Instances.push(this), this.startTime = MU.d.Now, this._stencilStateComposer.stencilGlobal = this._stencilState, kU.d.SetMatrixPrecision(!!oU.useLargeWorldRendering || !!oU.useHighPrecisionMatrix), (0, mU.e)() && navigator.userAgent && (this._badOS = /iPad/i.test(navigator.userAgent) || /iPhone/i.test(navigator.userAgent), this._badDesktopOS = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)), oU.antialias = UU ?? oU.antialias, oU.deterministicLockstep = oU.deterministicLockstep ?? !1, oU.lockstepMaxSteps = oU.lockstepMaxSteps ?? 4, oU.timeStep = oU.timeStep ?? 1 / 60, oU.stencil = oU.stencil ?? !0, this._audioContext = oU.audioEngineOptions?.audioContext ?? null, this._audioDestination = oU.audioEngineOptions?.audioDestination ?? null, this.premultipliedAlpha = oU.premultipliedAlpha ?? !0, this._doNotHandleContextLost = !!oU.doNotHandleContextLost, this._isStencilEnable = !!oU.stencil, this.useExactSrgbConversions = oU.useExactSrgbConversions ?? !1, this.canvasTabIndex = oU.canvasTabIndex ?? this.canvasTabIndex;
-        const RU = (0, mU.h)() && window.devicePixelRatio || 1,
-          VU = oU.limitDeviceRatio || RU;
-        yU = yU || oU.adaptToDeviceRatio || !1, this.adaptToDeviceRatio = yU, this._hardwareScalingLevel = yU ? 1 / Math.min(VU, RU) : 1, this._lastDevicePixelRatio = RU, this._creationOptions = oU
-      }
-      resize() {
-        let UU, oU, yU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (this.adaptToDeviceRatio) {
-          const UU = (0, mU.h)() && window.devicePixelRatio || 1,
-            oU = this._lastDevicePixelRatio / UU;
-          this._lastDevicePixelRatio = UU, this._hardwareScalingLevel *= oU
-        }
-        if ((0, mU.h)() && (0, mU.c)())
-          if (this._renderingCanvas) {
-            const yU = this._renderingCanvas.getBoundingClientRect?.();
-            UU = this._renderingCanvas.clientWidth || yU?.width || this._renderingCanvas.width * this._hardwareScalingLevel || 100, oU = this._renderingCanvas.clientHeight || yU?.height || this._renderingCanvas.height * this._hardwareScalingLevel || 100
-          } else UU = window.innerWidth, oU = window.innerHeight;
-        else UU = this._renderingCanvas ? this._renderingCanvas.width : 100, oU = this._renderingCanvas ? this._renderingCanvas.height : 100;
-        this.setSize(UU / this._hardwareScalingLevel, oU / this._hardwareScalingLevel, yU)
-      }
-      setSize(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (!this._renderingCanvas) return !1;
-        if (UU |= 0, oU |= 0, !yU && this._renderingCanvas.width === UU && this._renderingCanvas.height === oU) return !1;
-        if (this._renderingCanvas.width = UU, this._renderingCanvas.height = oU, this.scenes) {
-          for (let UU = 0; UU < this.scenes.length; UU++) {
-            const oU = this.scenes[UU];
-            for (let UU = 0; UU < oU.cameras.length; UU++) {
-              oU.cameras[UU]._currentRenderId = 0
-            }
-          }
-          this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this)
-        }
-        return !0
-      }
-      createRawTexture(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU, nU, TU) {
-        throw (0, PU.k)("engine.rawTexture")
-      }
-      createRawCubeTexture(UU, oU, yU, qU, RU, DU, VU, kU) {
-        throw (0, PU.k)("engine.rawTexture")
-      }
-      createRawTexture3D(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU, nU) {
-        throw (0, PU.k)("engine.rawTexture")
-      }
-      createRawTexture2DArray(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU, nU, TU) {
-        throw (0, PU.k)("engine.rawTexture")
-      }
-      _sharedInit(UU) {
-        this._renderingCanvas = UU
-      }
-      _setupMobileChecks() {
-        navigator && navigator.userAgent && (this._checkForMobile = () => {
-          const UU = navigator.userAgent;
-          this.hostInformation.isMobile = -1 !== UU.indexOf("Mobile") || -1 !== UU.indexOf("Mac") && (0, mU.c)() && "ontouchend" in document
-        }, this._checkForMobile(), (0, mU.h)() && window.addEventListener("resize", this._checkForMobile))
-      }
-      createVideoElement(UU) {
-        return document.createElement("video")
-      }
-      _reportDrawCall() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        this._drawCalls?.addCount(UU, !1)
-      }
-      getFps() {
-        return this._fps
-      }
-      getDeltaTime() {
-        return this._deltaTime
-      }
-      isDeterministicLockStep() {
-        return this._deterministicLockstep
-      }
-      getLockstepMaxSteps() {
-        return this._lockstepMaxSteps
-      }
-      getTimeStep() {
-        return 1e3 * this._timeStep
-      }
-      _createImageBitmapFromSource(UU, oU) {
-        throw new Error("createImageBitmapFromSource is not implemented")
-      }
-      createImageBitmap(UU, oU) {
-        return createImageBitmap(UU, oU)
-      }
-      resizeImageBitmap(UU, oU, yU) {
-        throw new Error("resizeImageBitmap is not implemented")
-      }
-      getFontOffset(UU) {
-        throw new Error("getFontOffset is not implemented")
-      }
-      static _CreateCanvas(UU, oU) {
-        if ("undefined" === typeof document) return new OffscreenCanvas(UU, oU);
-        const yU = document.createElement("canvas");
-        return yU.width = UU, yU.height = oU, yU
-      }
-      createCanvas(UU, oU) {
-        return KU._CreateCanvas(UU, oU)
-      }
-      static _FileToolsLoadImage(UU, oU, yU, qU, RU, DU, VU) {
-        if (!CU.b.loadImage) throw (0, PU.k)("FileTools");
-        return CU.b.loadImage(UU, oU, yU, qU, RU, DU, VU)
-      }
-      _loadFile(UU, oU, yU, qU, RU, DU) {
-        const VU = (0, CU.j)(UU, oU, yU, qU, RU, DU);
-        return this._activeRequests.push(VU), VU.onCompleteObservable.add((() => {
-          const UU = this._activeRequests.indexOf(VU); - 1 !== UU && this._activeRequests.splice(UU, 1)
-        })), VU
-      }
-      static _FileToolsLoadFile(UU, oU, yU, qU, RU, DU) {
-        if (CU.b.loadFile) return CU.b.loadFile(UU, oU, yU, qU, RU, DU);
-        throw (0, PU.k)("FileTools")
-      }
-      dispose() {
-        for (this.releaseEffects(), this._isDisposed = !0, this.stopRenderLoop(), this._emptyTexture && (this._releaseTexture(this._emptyTexture), this._emptyTexture = null), this._emptyCubeTexture && (this._releaseTexture(this._emptyCubeTexture), this._emptyCubeTexture = null), this._renderingCanvas = null, this.onBeforeTextureInitObservable && this.onBeforeTextureInitObservable.clear(); this.postProcesses.length;) this.postProcesses[0].dispose();
-        for (; this.scenes.length;) this.scenes[0].dispose();
-        for (; this._virtualScenes.length;) this._virtualScenes[0].dispose();
-        this.releaseComputeEffects?.(), RU.e.ResetCache();
-        for (const oU of this._activeRequests) oU.abort();
-        this._boundRenderFunction = null, this.fW.notifyObservers(this), this.fW.clear(), this.onResizeObservable.clear(), this.onCanvasBlurObservable.clear(), this.onCanvasFocusObservable.clear(), this.onCanvasPointerOutObservable.clear(), this.onNewSceneAddedObservable.clear(), this.onEffectErrorObservable.clear(), (0, mU.h)() && window.removeEventListener("resize", this._checkForMobile);
-        const UU = DU.c.Instances.indexOf(this);
-        UU >= 0 && DU.c.Instances.splice(UU, 1), DU.c.Instances.length || (DU.c.OnEnginesDisposedObservable.notifyObservers(this), DU.c.OnEnginesDisposedObservable.clear()), this.onBeginFrameObservable.clear(), this.onEndFrameObservable.clear(), this._onReleaseRenderPassObservable?.clear(), this._onReleaseRenderPassObservable = null
-      }
-      static DefaultLoadingScreenFactory(UU) {
-        throw (0, PU.k)("LoadingScreen")
-      }
-      static MarkAllMaterialsAsDirty(UU, oU) {
-        for (let yU = 0; yU < DU.c.Instances.length; yU++) {
-          const qU = DU.c.Instances[yU];
-          for (let yU = 0; yU < qU.scenes.length; yU++) qU.scenes[yU].markAllMaterialsAsDirty(UU, oU)
-        }
-      }
-      static GetCompatibleTextureLoader(UU, oU) {
-        return null
-      }
-    }
-    KU._RenderPassIdCounter = 0, KU._RescalePostProcessFactory = null, KU.CollisionsEpsilon = .001, KU.QueueNewFrame = wU
-  },
-  43243: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU
-    });
-    class qU {
-      static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.ShadersRepository : qU.ShadersRepositoryWGSL
-      }
-      static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.ShadersStore : qU.ShadersStoreWGSL
-      }
-      static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.IncludesShadersStore : qU.IncludesShadersStoreWGSL
-      }
-    }
-    qU.ShadersRepository = "src/Shaders/", qU.ShadersStore = {}, qU.IncludesShadersStore = {}, qU.ShadersRepositoryWGSL = "src/ShadersWGSL/", qU.ShadersStoreWGSL = {}, qU.IncludesShadersStoreWGSL = {}
-  },
-  43255: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => hU,
-      e: () => FU,
-      i: () => pU,
-      l: () => PU,
-      m: () => mU,
-      o: () => KU,
-      p: () => TU,
-      s: () => ZU,
-      v: () => nU,
-      w: () => MU,
-      A: () => kU
-    });
-    class qU {
-      constructor() {
-        this._valueCache = {}, this._matrixValueCache = {}, this.vertexCompilationError = null, this.fragmentCompilationError = null, this.programLinkError = null, this.programValidationError = null, this._isDisposed = !1
-      }
-      get isAsync() {
-        return this.isParallelCompiled
-      }
-      get isReady() {
-        return !!this.program && (!this.isParallelCompiled || this.engine._isRenderingStateCompiled(this))
-      }
-      _handlesSpectorRebuildCallback(UU) {
-        UU && this.program && UU(this.program)
-      }
-      setEngine(UU) {
-        this.engine = UU
-      }
-      _fillEffectInformation(UU, oU, yU, qU, RU, DU, VU, kU) {
-        const MU = this.engine;
-        if (MU.supportsUniformBuffers)
-          for (const nU in oU) UU.bindUniformBlock(nU, oU[nU]);
-        let ZU;
-        for (this.engine.getUniforms(this, yU).forEach(((UU, oU) => {
-            qU[yU[oU]] = UU
-          })), this._uniforms = qU, ZU = 0; ZU < RU.length; ZU++) {
-          null == UU.getUniform(RU[ZU]) && (RU.splice(ZU, 1), ZU--)
-        }
-        RU.forEach(((UU, oU) => {
-          DU[UU] = oU
-        }));
-        for (const nU of MU.getAttributes(this, VU)) kU.push(nU)
-      }
-      dispose() {
-        this._uniforms = {}, this._isDisposed = !0
-      }
-      _cacheMatrix(UU, oU) {
-        const yU = this._valueCache[UU],
-          qU = oU.updateFlag;
-        if (void 0 !== yU && yU === qU) return !1;
-        const RU = oU.LVU();
-        let DU = this._matrixValueCache[UU];
-        if (void 0 !== yU && null !== yU && void 0 !== DU) {
-          let oU = !0;
-          for (let UU = 15; UU >= 0; UU--)
-            if (DU[UU] !== RU[UU]) {
-              oU = !1;
-              break
-            } if (oU) return this._valueCache[UU] = qU, !1
-        }
-        return void 0 === DU && (DU = this._matrixValueCache[UU] = new Float32Array(16)), DU.set(RU), this._valueCache[UU] = qU, !0
-      }
-      _cacheFloat2(UU, oU, yU) {
-        let qU = this._valueCache[UU];
-        if (!qU || 2 !== qU.length) return qU = [oU, yU], this._valueCache[UU] = qU, !0;
-        let RU = !1;
-        return qU[0] !== oU && (qU[0] = oU, RU = !0), qU[1] !== yU && (qU[1] = yU, RU = !0), RU
-      }
-      _cacheFloat3(UU, oU, yU, qU) {
-        let RU = this._valueCache[UU];
-        if (!RU || 3 !== RU.length) return RU = [oU, yU, qU], this._valueCache[UU] = RU, !0;
-        let DU = !1;
-        return RU[0] !== oU && (RU[0] = oU, DU = !0), RU[1] !== yU && (RU[1] = yU, DU = !0), RU[2] !== qU && (RU[2] = qU, DU = !0), DU
-      }
-      _cacheFloat4(UU, oU, yU, qU, RU) {
-        let DU = this._valueCache[UU];
-        if (!DU || 4 !== DU.length) return DU = [oU, yU, qU, RU], this._valueCache[UU] = DU, !0;
-        let VU = !1;
-        return DU[0] !== oU && (DU[0] = oU, VU = !0), DU[1] !== yU && (DU[1] = yU, VU = !0), DU[2] !== qU && (DU[2] = qU, VU = !0), DU[3] !== RU && (DU[3] = RU, VU = !0), VU
-      }
-      setInt(UU, oU) {
-        const yU = this._valueCache[UU];
-        void 0 !== yU && yU === oU || this.engine.setInt(this._uniforms[UU], oU) && (this._valueCache[UU] = oU)
-      }
-      setInt2(UU, oU, yU) {
-        this._cacheFloat2(UU, oU, yU) && (this.engine.setInt2(this._uniforms[UU], oU, yU) || (this._valueCache[UU] = null))
-      }
-      setInt3(UU, oU, yU, qU) {
-        this._cacheFloat3(UU, oU, yU, qU) && (this.engine.setInt3(this._uniforms[UU], oU, yU, qU) || (this._valueCache[UU] = null))
-      }
-      setInt4(UU, oU, yU, qU, RU) {
-        this._cacheFloat4(UU, oU, yU, qU, RU) && (this.engine.setInt4(this._uniforms[UU], oU, yU, qU, RU) || (this._valueCache[UU] = null))
-      }
-      setIntArray(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setIntArray(this._uniforms[UU], oU)
-      }
-      setIntArray2(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setIntArray2(this._uniforms[UU], oU)
-      }
-      setIntArray3(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setIntArray3(this._uniforms[UU], oU)
-      }
-      setIntArray4(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setIntArray4(this._uniforms[UU], oU)
-      }
-      setUInt(UU, oU) {
-        const yU = this._valueCache[UU];
-        void 0 !== yU && yU === oU || this.engine.setUInt(this._uniforms[UU], oU) && (this._valueCache[UU] = oU)
-      }
-      setUInt2(UU, oU, yU) {
-        this._cacheFloat2(UU, oU, yU) && (this.engine.setUInt2(this._uniforms[UU], oU, yU) || (this._valueCache[UU] = null))
-      }
-      setUInt3(UU, oU, yU, qU) {
-        this._cacheFloat3(UU, oU, yU, qU) && (this.engine.setUInt3(this._uniforms[UU], oU, yU, qU) || (this._valueCache[UU] = null))
-      }
-      setUInt4(UU, oU, yU, qU, RU) {
-        this._cacheFloat4(UU, oU, yU, qU, RU) && (this.engine.setUInt4(this._uniforms[UU], oU, yU, qU, RU) || (this._valueCache[UU] = null))
-      }
-      setUIntArray(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setUIntArray(this._uniforms[UU], oU)
-      }
-      setUIntArray2(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setUIntArray2(this._uniforms[UU], oU)
-      }
-      setUIntArray3(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setUIntArray3(this._uniforms[UU], oU)
-      }
-      setUIntArray4(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setUIntArray4(this._uniforms[UU], oU)
-      }
-      setArray(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setArray(this._uniforms[UU], oU)
-      }
-      setArray2(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setArray2(this._uniforms[UU], oU)
-      }
-      setArray3(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setArray3(this._uniforms[UU], oU)
-      }
-      setArray4(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setArray4(this._uniforms[UU], oU)
-      }
-      setMatrices(UU, oU) {
-        oU && (this._valueCache[UU] = null, this.engine.setMatrices(this._uniforms[UU], oU))
-      }
-      setMatrix(UU, oU) {
-        this._cacheMatrix(UU, oU) && (this.engine.setMatrices(this._uniforms[UU], oU.LVU()) || (this._valueCache[UU] = null))
-      }
-      setMatrix3x3(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setMatrix3x3(this._uniforms[UU], oU)
-      }
-      setMatrix2x2(UU, oU) {
-        this._valueCache[UU] = null, this.engine.setMatrix2x2(this._uniforms[UU], oU)
-      }
-      setFloat(UU, oU) {
-        const yU = this._valueCache[UU];
-        void 0 !== yU && yU === oU || this.engine.setFloat(this._uniforms[UU], oU) && (this._valueCache[UU] = oU)
-      }
-      setVector2(UU, oU) {
-        this._cacheFloat2(UU, oU.x, oU.y) && (this.engine.setFloat2(this._uniforms[UU], oU.x, oU.y) || (this._valueCache[UU] = null))
-      }
-      setFloat2(UU, oU, yU) {
-        this._cacheFloat2(UU, oU, yU) && (this.engine.setFloat2(this._uniforms[UU], oU, yU) || (this._valueCache[UU] = null))
-      }
-      setVector3(UU, oU) {
-        this._cacheFloat3(UU, oU.x, oU.y, oU.z) && (this.engine.setFloat3(this._uniforms[UU], oU.x, oU.y, oU.z) || (this._valueCache[UU] = null))
-      }
-      setFloat3(UU, oU, yU, qU) {
-        this._cacheFloat3(UU, oU, yU, qU) && (this.engine.setFloat3(this._uniforms[UU], oU, yU, qU) || (this._valueCache[UU] = null))
-      }
-      setVector4(UU, oU) {
-        this._cacheFloat4(UU, oU.x, oU.y, oU.z, oU.w) && (this.engine.setFloat4(this._uniforms[UU], oU.x, oU.y, oU.z, oU.w) || (this._valueCache[UU] = null))
-      }
-      setQuaternion(UU, oU) {
-        this._cacheFloat4(UU, oU.x, oU.y, oU.z, oU.w) && (this.engine.setFloat4(this._uniforms[UU], oU.x, oU.y, oU.z, oU.w) || (this._valueCache[UU] = null))
-      }
-      setFloat4(UU, oU, yU, qU, RU) {
-        this._cacheFloat4(UU, oU, yU, qU, RU) && (this.engine.setFloat4(this._uniforms[UU], oU, yU, qU, RU) || (this._valueCache[UU] = null))
-      }
-      setColor3(UU, oU) {
-        this._cacheFloat3(UU, oU.r, oU.g, oU.b) && (this.engine.setFloat3(this._uniforms[UU], oU.r, oU.g, oU.b) || (this._valueCache[UU] = null))
-      }
-      setColor4(UU, oU, yU) {
-        this._cacheFloat4(UU, oU.r, oU.g, oU.b, yU) && (this.engine.setFloat4(this._uniforms[UU], oU.r, oU.g, oU.b, yU) || (this._valueCache[UU] = null))
-      }
-      setDirectColor4(UU, oU) {
-        this._cacheFloat4(UU, oU.r, oU.g, oU.b, oU.a) && (this.engine.setFloat4(this._uniforms[UU], oU.r, oU.g, oU.b, oU.a) || (this._valueCache[UU] = null))
-      }
-      _getVertexShaderCode() {
-        return this.vertexShader ? this.engine._getShaderSource(this.vertexShader) : null
-      }
-      _getFragmentShaderCode() {
-        return this.fragmentShader ? this.engine._getShaderSource(this.fragmentShader) : null
-      }
-    }
-    var RU = yU(43259);
-    const DU = new WeakMap,
-      VU = {
-        _webGLVersion: 2,
-        cachedPipelines: {}
-      };
-
-    function kU(UU) {
-      let oU = DU.get(UU);
-      if (!oU) {
-        if (!UU) return VU;
-        oU = {
-          _webGLVersion: UU.TEXTURE_BINDING_3D ? 2 : 1,
-          _context: UU,
-          parallelShaderCompile: UU.getExtension("KHR_parallel_shader_compile") || void 0,
-          cachedPipelines: {}
-        }, DU.set(UU, oU)
-      }
-      return oU
-    }
-
-    function MU(UU) {
-      DU.delete(UU)
-    }
-
-    function ZU(UU, oU, yU, qU, RU, DU) {
-      const VU = kU(qU);
-      DU || (DU = VU._createShaderProgramInjection ?? hU);
-      return DU(UU, wU(oU, "vertex", qU, VU._contextWasLost), wU(yU, "fragment", qU, VU._contextWasLost), qU, RU, VU.validateShaderPrograms)
-    }
-
-    function nU(UU, oU, yU, qU, RU) {
-      let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-        VU = arguments.length > 6 ? arguments[6] : void 0;
-      const MU = kU(RU);
-      VU || (VU = MU._createShaderProgramInjection ?? hU);
-      const ZU = MU._webGLVersion > 1 ? "#version 300 es\n#define WEBGL2 \n" : "";
-      return VU(UU, CU(oU, "vertex", qU, ZU, RU, MU._contextWasLost), CU(yU, "fragment", qU, ZU, RU, MU._contextWasLost), RU, DU, MU.validateShaderPrograms)
-    }
-
-    function TU(UU, oU) {
-      const yU = new qU,
-        RU = kU(UU);
-      return RU.parallelShaderCompile && !RU.disableParallelShaderCompile && (yU.isParallelCompiled = !0), yU.context = RU._context, yU
-    }
-
-    function hU(UU, oU, yU, qU) {
-      let RU = arguments.length > 5 ? arguments[5] : void 0;
-      const DU = qU.createProgram();
-      if (UU.program = DU, !DU) throw new Error("Unable to create program");
-      return qU.attachShader(DU, oU), qU.attachShader(DU, yU), qU.linkProgram(DU), UU.context = qU, UU.vertexShader = oU, UU.fragmentShader = yU, UU.isParallelCompiled || pU(UU, qU, RU), DU
-    }
-
-    function PU(UU, oU, yU) {
-      const qU = UU;
-      if (qU._isDisposed) return !1;
-      const RU = kU(oU);
-      return !!(RU && RU.parallelShaderCompile && RU.parallelShaderCompile.COMPLETION_STATUS_KHR && qU.program && oU.getProgramParameter(qU.program, RU.parallelShaderCompile.COMPLETION_STATUS_KHR)) && (pU(qU, oU, yU), !0)
-    }
-
-    function pU(UU, oU, yU) {
-      const qU = UU.context,
-        RU = UU.vertexShader,
-        DU = UU.fragmentShader,
-        VU = UU.program;
-      if (!qU.getProgramParameter(VU, qU.LINK_STATUS)) {
-        if (!oU.getShaderParameter(RU, oU.COMPILE_STATUS)) {
-          const yU = oU.getShaderInfoLog(RU);
-          if (yU) throw UU.vertexCompilationError = yU, new Error("VERTEX SHADER " + yU)
-        }
-        if (!oU.getShaderParameter(DU, oU.COMPILE_STATUS)) {
-          const yU = oU.getShaderInfoLog(DU);
-          if (yU) throw UU.fragmentCompilationError = yU, new Error("FRAGMENT SHADER " + yU)
-        }
-        const yU = qU.getProgramInfoLog(VU);
-        if (yU) throw UU.programLinkError = yU, new Error(yU)
-      }
-      if (yU) {
-        qU.validateProgram(VU);
-        if (!qU.getProgramParameter(VU, qU.VALIDATE_STATUS)) {
-          const oU = qU.getProgramInfoLog(VU);
-          if (oU) throw UU.programValidationError = oU, new Error(oU)
-        }
-      }
-      qU.deleteShader(RU), qU.deleteShader(DU), UU.vertexShader = void 0, UU.fragmentShader = void 0, UU.onCompiled && (UU.onCompiled(), UU.onCompiled = void 0)
-    }
-
-    function mU(UU, oU, yU, qU, RU, DU, VU, MU, TU) {
-      let hU = arguments.length > 10 ? arguments[10] : void 0,
-        PU = arguments.length > 11 ? arguments[11] : void 0,
-        pU = arguments.length > 12 ? arguments[12] : void 0;
-      const mU = kU(UU.context);
-      PU || (PU = mU.createRawShaderProgramInjection ?? ZU), pU || (pU = mU.createShaderProgramInjection ?? nU);
-      const CU = UU;
-      CU.program = qU ? PU(CU, oU, yU, CU.context, TU) : pU(CU, oU, yU, MU, CU.context, TU), CU.program.__SPECTOR_rebuildProgram = VU, hU()
-    }
-
-    function CU(UU, oU, yU, qU, DU, VU) {
-      return wU((0, RU.c)(UU, yU, qU), oU, DU, VU)
-    }
-
-    function wU(UU, oU, yU, qU) {
-      const RU = yU.createShader("vertex" === oU ? yU.VERTEX_SHADER : yU.FRAGMENT_SHADER);
-      if (!RU) {
-        let UU, RU = yU.NO_ERROR;
-        for (;
-          (UU = yU.getError()) !== yU.NO_ERROR;) RU = UU;
-        throw new Error(`Something went wrong while creating a gl ${oU} shader object. gl error=${RU}, gl isContextLost=${yU.isContextLost()}, _contextWasLost=${qU}`)
-      }
-      return yU.shaderSource(RU, UU), yU.compileShader(RU), RU
-    }
-
-    function KU(UU, oU) {
-      oU.useProgram(UU)
-    }
-
-    function FU(UU, oU) {
-      const yU = UU;
-      if (!yU.isParallelCompiled) return void oU(UU);
-      const qU = yU.onCompiled;
-      yU.onCompiled = () => {
-        qU?.(), oU(UU)
-      }
-    }
-  },
-  43237: (UU, oU, yU) => {
-    yU.d(oU, {
-      ThinEngine: () => lU
-    });
-    var qU = yU(43240),
-      RU = yU(43255),
-      DU = yU(43281),
-      VU = yU(43297),
-      kU = yU(41680),
-      MU = yU(43250);
-    class ZU {
-      constructor() {
-        this.shaderLanguage = 0
-      }
-      postProcessor(UU, oU, yU, qU, RU) {
-        if (RU.drawBuffersExtensionDisabled) {
-          const oU = /#extension.+GL_EXT_draw_buffers.+(enable|require)/g;
-          UU = UU.replace(oU, "")
-        }
-        return UU
-      }
-    }
-    const nU = /(flat\s)?\s*varying\s*.*/;
-    class TU {
-      constructor() {
-        this.shaderLanguage = 0
-      }
-      attributeProcessor(UU) {
-        return UU.replace("attribute", "in")
-      }
-      varyingCheck(UU, oU) {
-        return nU.test(UU)
-      }
-      varyingProcessor(UU, oU) {
-        return UU.replace("varying", oU ? "in" : "out")
-      }
-      postProcessor(UU, oU, yU) {
-        const qU = -1 !== UU.search(/#extension.+GL_EXT_draw_buffers.+require/);
-        if (UU = (UU = UU.replace(/#extension.+(GL_OVR_multiview2|GL_OES_standard_derivatives|GL_EXT_shader_texture_lod|GL_EXT_frag_depth|GL_EXT_draw_buffers).+(enable|require)/g, "")).replace(/texture2D\s*\(/g, "texture("), yU) {
-          const yU = -1 !== UU.search(/layout *\(location *= *0\) *out/g),
-            RU = -1 !== oU.indexOf("#define DUAL_SOURCE_BLENDING"),
-            DU = RU ? "layout(location = 0, index = 0) out vec4 glFragColor;\nlayout(location = 0, index = 1) out vec4 glFragColor2;\n" : "layout(location = 0) out vec4 glFragColor;\n";
-          RU && (UU = "#extension GL_EXT_blend_func_extended : require\n" + UU), UU = (UU = (UU = (UU = (UU = (UU = (UU = UU.replace(/texture2DLodEXT\s*\(/g, "textureLod(")).replace(/textureCubeLodEXT\s*\(/g, "textureLod(")).replace(/textureCube\s*\(/g, "texture(")).replace(/gl_FragDepthEXT/g, "gl_FragDepth")).replace(/gl_FragColor/g, "glFragColor")).replace(/gl_FragData/g, "glFragData")).replace(/void\s+?main\s*\(/g, (qU || yU ? "" : DU) + "void main(")
-        } else {
-          oU.indexOf("#define VERTEXOUTPUT_INVARIANT") >= 0 && (UU = "invariant gl_Position;\n" + UU);
-          if (-1 !== oU.indexOf("#define MULTIVIEW")) return "#extension GL_OVR_multiview2 : require\nlayout (num_views = 2) in;\n" + UU
-        }
-        return UU
-      }
-    }
-    var hU = yU(43304),
-      PU = yU(43315),
-      pU = yU(43322),
-      mU = yU(43224),
-      CU = yU(43259),
-      wU = yU(43247),
-      KU = yU(43331),
-      FU = yU(43293);
-    class eU {}
-    class lU extends DU.d {
-      get name() {
-        return this._name
-      }
-      set name(UU) {
-        this._name = UU
-      }
-      get version() {
-        return this._webGLVersion
-      }
-      static get ShadersRepository() {
-        return qU.e.ShadersRepository
-      }
-      static set ShadersRepository(UU) {
-        qU.e.ShadersRepository = UU
-      }
-      get supportsUniformBuffers() {
-        return this.Om > 1 && !this.disableUniformBuffers
-      }
-      get needPOTTextures() {
-        return this._webGLVersion < 2 || this.forcePOTTextures
-      }
-      get _supportsHardwareTextureRescaling() {
-        return !1
-      }
-      snapshotRenderingReset() {
-        this.snapshotRendering = !1
-      }
-      constructor(UU, oU, yU, qU) {
-        if (yU = yU || {}, super(oU ?? yU.antialias, yU, qU), this._name = "WebGL", this.forcePOTTextures = !1, this.validateShaderPrograms = !1, this.disableUniformBuffers = !1, this._webGLVersion = 1, this._integerMRTAttachmentsMask = 0, this._vertexAttribArraysEnabled = [], this._uintIndicesCurrentlySet = !1, this._currentBoundBuffer = new Array, this._currentFramebuffer = null, this._dummyFramebuffer = null, this._currentBufferPointers = new Array, this._currentInstanceLocations = new Array, this._currentInstanceBuffers = new Array, this._vaoRecordInProgress = !1, this._mustWipeVertexAttributes = !1, this._nextFreeTextureSlots = new Array, this._maxSimultaneousTextures = 0, this._maxMSAASamplesOverride = null, this._unpackFlipYCached = null, this.enableUnpackFlipYCached = !0, this._boundUniforms = {}, !UU) return;
-        let DU;
-        if (UU.getContext) {
-          if (DU = UU, void 0 === yU.preserveDrawingBuffer && (yU.preserveDrawingBuffer = !1), void 0 === yU.xrCompatible && (yU.xrCompatible = !1), navigator && navigator.userAgent) {
-            this._setupMobileChecks();
-            const UU = navigator.userAgent;
-            for (const oU of lU.ExceptionList) {
-              const qU = oU.key,
-                RU = oU.targets;
-              if (new RegExp(qU).test(UU)) {
-                if (oU.capture && oU.captureConstraint) {
-                  const yU = oU.capture,
-                    qU = oU.captureConstraint,
-                    RU = new RegExp(yU).exec(UU);
-                  if (RU && RU.length > 0) {
-                    if (parseInt(RU[RU.length - 1]) >= qU) continue
-                  }
-                }
-                for (const UU of RU) switch (UU) {
-                  case "uniformBuffer":
-                    this.disableUniformBuffers = !0;
-                    break;
-                  case "vao":
-                    this.disableVertexArrayObjects = !0;
-                    break;
-                  case "antialias":
-                    yU.antialias = !1;
-                    break;
-                  case "maxMSAASamples":
-                    this._maxMSAASamplesOverride = 1
-                }
-              }
-            }
-          }
-          if (this._doNotHandleContextLost ? this._onContextLost = () => {
-              (0, RU.w)(this._gl)
-            } : (this._onContextLost = UU => {
-              UU.preventDefault(), this._contextWasLost = !0, (0, RU.w)(this._gl), kU.d.Warn("WebGL context lost."), this.onContextLostObservable.notifyObservers(this)
-            }, this._onContextRestored = () => {
-              this._restoreEngineAfterContextLost((() => this._initGLContext()))
-            }, DU.addEventListener("webglcontextrestored", this._onContextRestored, !1), yU.powerPreference = yU.powerPreference || "high-performance"), DU.addEventListener("webglcontextlost", this._onContextLost, !1), this._badDesktopOS && (yU.xrCompatible = !1), !yU.disableWebGL2Support) try {
-            this._gl = DU.getContext("webgl2", yU) || DU.getContext("experimental-webgl2", yU), this._gl && (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2", this._gl.deleteQuery || (this._webGLVersion = 1, this._shaderPlatformName = "WEBGL1"))
-          } catch (nU) {}
-          if (!this._gl) {
-            if (!DU) throw new Error("The provided canvas is null or undefined.");
-            try {
-              this._gl = DU.getContext("webgl", yU) || DU.getContext("experimental-webgl", yU)
-            } catch (nU) {
-              throw new Error("WebGL not supported", {
-                cause: nU
-              })
-            }
-          }
-          if (!this._gl) throw new Error("WebGL not supported")
-        } else {
-          this._gl = UU, DU = this._gl.canvas, this._gl.renderbufferStorageMultisample ? (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2") : this._shaderPlatformName = "WEBGL1";
-          const oU = this._gl.getContextAttributes();
-          oU && (yU.stencil = oU.stencil)
-        }
-        this._sharedInit(DU), this._gl.pixelStorei(this._gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, this._gl.NONE), void 0 !== yU.useHighPrecisionFloats && (this._highPrecisionShadersAllowed = yU.useHighPrecisionFloats), this.resize(), this._initGLContext(), this._initFeatures();
-        for (let RU = 0; RU < this._caps.maxVertexAttribs; RU++) this._currentBufferPointers[RU] = new eU;
-        this._shaderProcessor = this.Om > 1 ? new TU : new ZU;
-        const VU = `Babylon.js v${lU.Version}`;
-        kU.d.Log(VU + ` - ${this.description}`), this._renderingCanvas && this._renderingCanvas.setAttribute && this._renderingCanvas.setAttribute("data-engine", VU);
-        const MU = (0, RU.A)(this._gl);
-        MU.validateShaderPrograms = this.validateShaderPrograms, MU.parallelShaderCompile = this._caps.parallelShaderCompile
-      }
-      _clearEmptyResources() {
-        this._dummyFramebuffer = null, super._clearEmptyResources()
-      }
-      _getShaderProcessingContext(UU) {
-        return null
-      }
-      areAllEffectsReady() {
-        for (const UU in this._compiledEffects) {
-          if (!this._compiledEffects[UU].isReady()) return !1
-        }
-        return !0
-      }
-      _initGLContext() {
-        this._caps = {
-          maxTexturesImageUnits: this._gl.getParameter(this._gl.MAX_TEXTURE_IMAGE_UNITS),
-          maxCombinedTexturesImageUnits: this._gl.getParameter(this._gl.MAX_COMBINED_TEXTURE_IMAGE_UNITS),
-          maxVertexTextureImageUnits: this._gl.getParameter(this._gl.MAX_VERTEX_TEXTURE_IMAGE_UNITS),
-          maxTextureSize: this._gl.getParameter(this._gl.MAX_TEXTURE_SIZE),
-          maxSamples: this._webGLVersion > 1 ? this._gl.getParameter(this._gl.MAX_SAMPLES) : 1,
-          maxCubemapTextureSize: this._gl.getParameter(this._gl.MAX_CUBE_MAP_TEXTURE_SIZE),
-          maxRenderTextureSize: this._gl.getParameter(this._gl.MAX_RENDERBUFFER_SIZE),
-          maxVertexAttribs: this._gl.getParameter(this._gl.MAX_VERTEX_ATTRIBS),
-          maxVaryingVectors: this._gl.getParameter(this._gl.MAX_VARYING_VECTORS),
-          maxFragmentUniformVectors: this._gl.getParameter(this._gl.MAX_FRAGMENT_UNIFORM_VECTORS),
-          maxVertexUniformVectors: this._gl.getParameter(this._gl.MAX_VERTEX_UNIFORM_VECTORS),
-          shaderFloatPrecision: 0,
-          parallelShaderCompile: this._gl.getExtension("KHR_parallel_shader_compile") || void 0,
-          standardDerivatives: this._webGLVersion > 1 || null !== this._gl.getExtension("OES_standard_derivatives"),
-          maxAnisotropy: 1,
-          astc: this._gl.getExtension("WEBGL_compressed_texture_astc") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_astc"),
-          bptc: this._gl.getExtension("EXT_texture_compression_bptc") || this._gl.getExtension("WEBKIT_EXT_texture_compression_bptc"),
-          s3tc: this._gl.getExtension("WEBGL_compressed_texture_s3tc") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_s3tc"),
-          s3tc_srgb: this._gl.getExtension("WEBGL_compressed_texture_s3tc_srgb") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_s3tc_srgb"),
-          pvrtc: this._gl.getExtension("WEBGL_compressed_texture_pvrtc") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_pvrtc"),
-          etc1: this._gl.getExtension("WEBGL_compressed_texture_etc1") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_etc1"),
-          etc2: this._gl.getExtension("WEBGL_compressed_texture_etc") || this._gl.getExtension("WEBKIT_WEBGL_compressed_texture_etc") || this._gl.getExtension("WEBGL_compressed_texture_es3_0"),
-          textureAnisotropicFilterExtension: this._gl.getExtension("EXT_texture_filter_anisotropic") || this._gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic") || this._gl.getExtension("MOZ_EXT_texture_filter_anisotropic"),
-          uintIndices: this._webGLVersion > 1 || null !== this._gl.getExtension("OES_element_index_uint"),
-          fragmentDepthSupported: this._webGLVersion > 1 || null !== this._gl.getExtension("EXT_frag_depth"),
-          highPrecisionShaderSupported: !1,
-          timerQuery: this._gl.getExtension("EXT_disjoint_timer_query_webgl2") || this._gl.getExtension("EXT_disjoint_timer_query"),
-          supportOcclusionQuery: this._webGLVersion > 1,
-          canUseTimestampForTimerQuery: !1,
-          drawBuffersExtension: !1,
-          maxMSAASamples: 1,
-          colorBufferFloat: !!(this._webGLVersion > 1 && this._gl.getExtension("EXT_color_buffer_float")),
-          blendFloat: null !== this._gl.getExtension("EXT_float_blend"),
-          supportFloatTexturesResolve: !1,
-          rg11b10ufColorRenderable: !1,
-          colorBufferHalfFloat: !!(this._webGLVersion > 1 && this._gl.getExtension("EXT_color_buffer_half_float")),
-          textureFloat: !!(this._webGLVersion > 1 || this._gl.getExtension("OES_texture_float")),
-          textureHalfFloat: !!(this._webGLVersion > 1 || this._gl.getExtension("OES_texture_half_float")),
-          textureHalfFloatRender: !1,
-          textureFloatLinearFiltering: !1,
-          textureFloatRender: !1,
-          textureHalfFloatLinearFiltering: !1,
-          vertexArrayObject: !1,
-          instancedArrays: !1,
-          textureLOD: !!(this._webGLVersion > 1 || this._gl.getExtension("EXT_shader_texture_lod")),
-          texelFetch: 1 !== this._webGLVersion,
-          blendMinMax: !1,
-          multiview: this._gl.getExtension("OVR_multiview2"),
-          oculusMultiview: this._gl.getExtension("OCULUS_multiview"),
-          depthTextureExtension: !1,
-          canUseGLInstanceID: this._webGLVersion > 1,
-          canUseGLVertexID: this._webGLVersion > 1,
-          supportComputeShaders: !1,
-          supportSRGBBuffers: !1,
-          supportTransformFeedbacks: this._webGLVersion > 1,
-          textureMaxLevel: this._webGLVersion > 1,
-          texture2DArrayMaxLayerCount: this._webGLVersion > 1 ? this._gl.getParameter(this._gl.MAX_ARRAY_TEXTURE_LAYERS) : 128,
-          disableMorphTargetTexture: !1,
-          textureNorm16: !!this._gl.getExtension("EXT_texture_norm16"),
-          blendParametersPerTarget: !1,
-          dualSourceBlending: !1,
-          supportReadWriteStorageTextures: !1
-        }, this._caps.supportFloatTexturesResolve = this._caps.colorBufferFloat, this._caps.rg11b10ufColorRenderable = this._caps.colorBufferFloat, this._glVersion = this._gl.getParameter(this._gl.VERSION);
-        const UU = this._gl.getExtension("WEBGL_debug_renderer_info");
-        null != UU && (this._glRenderer = this._gl.getParameter(UU.UNMASKED_RENDERER_WEBGL), this._glVendor = this._gl.getParameter(UU.UNMASKED_VENDOR_WEBGL)), this._glVendor || (this._glVendor = this._gl.getParameter(this._gl.VENDOR) || "Unknown vendor"), this._glRenderer || (this._glRenderer = this._gl.getParameter(this._gl.RENDERER) || "Unknown renderer"), 36193 !== this._gl.HALF_FLOAT_OES && (this._gl.HALF_FLOAT_OES = 36193), 34842 !== this._gl.RGBA16F && (this._gl.RGBA16F = 34842), 34836 !== this._gl.RGBA32F && (this._gl.RGBA32F = 34836), 35056 !== this._gl.DEPTH24_STENCIL8 && (this._gl.DEPTH24_STENCIL8 = 35056), this._caps.timerQuery && (1 === this._webGLVersion && (this._gl.getQuery = this._caps.timerQuery.getQueryEXT.bind(this._caps.timerQuery)), this._caps.canUseTimestampForTimerQuery = (this._gl.getQuery(this._caps.timerQuery.TIMESTAMP_EXT, this._caps.timerQuery.QUERY_COUNTER_BITS_EXT) ?? 0) > 0), this._caps.maxAnisotropy = this._caps.textureAnisotropicFilterExtension ? this._gl.getParameter(this._caps.textureAnisotropicFilterExtension.MAX_TEXTURE_MAX_ANISOTROPY_EXT) : 0, this._caps.textureFloatLinearFiltering = !(!this._caps.textureFloat || !this._gl.getExtension("OES_texture_float_linear")), this._caps.textureFloatRender = !(!this._caps.textureFloat || !this._canRenderToFloatFramebuffer()), this._caps.textureHalfFloatLinearFiltering = !!(this._webGLVersion > 1 || this._caps.textureHalfFloat && this._gl.getExtension("OES_texture_half_float_linear")), this._caps.textureNorm16 && (this._gl.R16_EXT = 33322, this._gl.RG16_EXT = 33324, this._gl.RGB16_EXT = 32852, this._gl.RGBA16_EXT = 32859, this._gl.R16_SNORM_EXT = 36760, this._gl.RG16_SNORM_EXT = 36761, this._gl.RGB16_SNORM_EXT = 36762, this._gl.RGBA16_SNORM_EXT = 36763);
-        const oU = this._gl.getExtension("OES_draw_buffers_indexed");
-        if (this._caps.blendParametersPerTarget = !!oU, this._alphaState = new FU.e(this._caps.blendParametersPerTarget), oU && (this._gl.blendEquationSeparateIndexed = oU.blendEquationSeparateiOES.bind(oU), this._gl.blendEquationIndexed = oU.blendEquationiOES.bind(oU), this._gl.blendFuncSeparateIndexed = oU.blendFuncSeparateiOES.bind(oU), this._gl.blendFuncIndexed = oU.blendFunciOES.bind(oU), this._gl.colorMaskIndexed = oU.colorMaskiOES.bind(oU), this._gl.disableIndexed = oU.disableiOES.bind(oU), this._gl.enableIndexed = oU.enableiOES.bind(oU)), this._caps.dualSourceBlending = !!this._gl.getExtension("WEBGL_blend_func_extended"), this._caps.astc && (this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR), this._caps.bptc && (this._gl.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT = this._caps.bptc.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT), this._caps.s3tc_srgb && (this._gl.COMPRESSED_SRGB_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT), this._caps.etc2 && (this._gl.COMPRESSED_SRGB8_ETC2 = this._caps.etc2.COMPRESSED_SRGB8_ETC2, this._gl.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = this._caps.etc2.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC), this._webGLVersion > 1 && 5131 !== this._gl.HALF_FLOAT_OES && (this._gl.HALF_FLOAT_OES = 5131), this._caps.textureHalfFloatRender = this._caps.textureHalfFloat && this._canRenderToHalfFloatFramebuffer(), this._webGLVersion > 1) this._caps.drawBuffersExtension = !0, this._caps.maxMSAASamples = null !== this._maxMSAASamplesOverride ? this._maxMSAASamplesOverride : this._gl.getParameter(this._gl.MAX_SAMPLES), this._caps.maxDrawBuffers = this._gl.getParameter(this._gl.MAX_DRAW_BUFFERS);
-        else {
-          const UU = this._gl.getExtension("WEBGL_draw_buffers");
-          if (null !== UU) {
-            this._caps.drawBuffersExtension = !0, this._gl.drawBuffers = UU.drawBuffersWEBGL.bind(UU), this._caps.maxDrawBuffers = this._gl.getParameter(UU.MAX_DRAW_BUFFERS_WEBGL), this._gl.DRAW_FRAMEBUFFER = this._gl.FRAMEBUFFER;
-            for (let oU = 0; oU < 16; oU++) this._gl["COLOR_ATTACHMENT" + oU + "_WEBGL"] = UU["COLOR_ATTACHMENT" + oU + "_WEBGL"]
-          }
-        }
-        if (this._webGLVersion > 1) this._caps.depthTextureExtension = !0;
-        else {
-          const UU = this._gl.getExtension("WEBGL_depth_texture");
-          null != UU && (this._caps.depthTextureExtension = !0, this._gl.UNSIGNED_INT_24_8 = UU.UNSIGNED_INT_24_8_WEBGL)
-        }
-        if (this.disableVertexArrayObjects) this._caps.vertexArrayObject = !1;
-        else if (this._webGLVersion > 1) this._caps.vertexArrayObject = !0;
-        else {
-          const UU = this._gl.getExtension("OES_vertex_array_object");
-          null != UU && (this._caps.vertexArrayObject = !0, this._gl.createVertexArray = UU.createVertexArrayOES.bind(UU), this._gl.bindVertexArray = UU.bindVertexArrayOES.bind(UU), this._gl.deleteVertexArray = UU.deleteVertexArrayOES.bind(UU))
-        }
-        if (this._webGLVersion > 1) this._caps.instancedArrays = !0;
-        else {
-          const UU = this._gl.getExtension("ANGLE_instanced_arrays");
-          null != UU ? (this._caps.instancedArrays = !0, this._gl.drawArraysInstanced = UU.drawArraysInstancedANGLE.bind(UU), this._gl.drawElementsInstanced = UU.drawElementsInstancedANGLE.bind(UU), this._gl.vertexAttribDivisor = UU.vertexAttribDivisorANGLE.bind(UU)) : this._caps.instancedArrays = !1
-        }
-        if (this._gl.getShaderPrecisionFormat) {
-          const UU = this._gl.getShaderPrecisionFormat(this._gl.VERTEX_SHADER, this._gl.HIGH_FLOAT),
-            oU = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.HIGH_FLOAT);
-          if (UU && oU && (this._caps.highPrecisionShaderSupported = 0 !== UU.precision && 0 !== oU.precision, this._caps.shaderFloatPrecision = Math.min(UU.precision, oU.precision)), !this._shouldUseHighPrecisionShader) {
-            const UU = this._gl.getShaderPrecisionFormat(this._gl.VERTEX_SHADER, this._gl.MEDIUM_FLOAT),
-              oU = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.MEDIUM_FLOAT);
-            UU && oU && (this._caps.shaderFloatPrecision = Math.min(UU.precision, oU.precision))
-          }
-          this._caps.shaderFloatPrecision < 10 && (this._caps.shaderFloatPrecision = 10)
-        }
-        if (this._webGLVersion > 1) this._caps.blendMinMax = !0;
-        else {
-          const UU = this._gl.getExtension("EXT_blend_minmax");
-          null != UU && (this._caps.blendMinMax = !0, this._gl.MAX = UU.MAX_EXT, this._gl.MIN = UU.MIN_EXT)
-        }
-        if (!this._caps.supportSRGBBuffers) {
-          if (this._webGLVersion > 1) this._caps.supportSRGBBuffers = !0, this._glSRGBExtensionValues = {
-            SRGB: WebGL2RenderingContext.SRGB,
-            SRGB8: WebGL2RenderingContext.SRGB8,
-            SRGB8_ALPHA8: WebGL2RenderingContext.SRGB8_ALPHA8
-          };
-          else {
-            const UU = this._gl.getExtension("EXT_sRGB");
-            null != UU && (this._caps.supportSRGBBuffers = !0, this._glSRGBExtensionValues = {
-              SRGB: UU.SRGB_EXT,
-              SRGB8: UU.SRGB_ALPHA_EXT,
-              SRGB8_ALPHA8: UU.SRGB_ALPHA_EXT
-            })
-          }
-          if (this._creationOptions) {
-            const UU = this._creationOptions.forceSRGBBufferSupportState;
-            void 0 !== UU && (this._caps.supportSRGBBuffers = this._caps.supportSRGBBuffers && UU)
-          }
-        }
-        this._depthCullingState.depthTest = !0, this._depthCullingState.depthFunc = this._gl.LEQUAL, this._depthCullingState.depthMask = !0, this._maxSimultaneousTextures = this._caps.maxCombinedTexturesImageUnits;
-        for (let yU = 0; yU < this._maxSimultaneousTextures; yU++) this._nextFreeTextureSlots.push(yU);
-        "Mali-G72" === this._glRenderer && (this._caps.disableMorphTargetTexture = !0)
-      }
-      _initFeatures() {
-        this._features = {
-          forceBitmapOverHTMLImageElement: "undefined" === typeof HTMLImageElement,
-          supportRenderAndCopyToLodForFloatTextures: 1 !== this._webGLVersion,
-          supportDepthStencilTexture: 1 !== this._webGLVersion,
-          supportShadowSamplers: 1 !== this._webGLVersion,
-          uniformBufferHardCheckMatrix: !1,
-          allowTexturePrefiltering: 1 !== this._webGLVersion,
-          trackUbosInFrame: !1,
-          checkUbosContentBeforeUpload: !1,
-          supportCSM: 1 !== this._webGLVersion,
-          basisNeedsPOT: 1 === this._webGLVersion,
-          support3DTextures: 1 !== this._webGLVersion,
-          needTypeSuffixInShaderConstants: 1 !== this._webGLVersion,
-          supportMSAA: 1 !== this._webGLVersion,
-          supportSSAO2: 1 !== this._webGLVersion,
-          supportIBLShadows: 1 !== this._webGLVersion,
-          supportExtendedTextureFormats: 1 !== this._webGLVersion,
-          supportSwitchCaseInShader: 1 !== this._webGLVersion,
-          supportSyncTextureRead: !0,
-          needsInvertingBitmap: !0,
-          useUBOBindingCache: !0,
-          needShaderCodeInlining: !1,
-          needToAlwaysBindUniformBuffers: !1,
-          supportRenderPasses: !1,
-          supportSpriteInstancing: !0,
-          forceVertexBufferStrideAndOffsetMultiple4Bytes: !1,
-          _checkNonFloatVertexBuffersDontRecreatePipelineContext: !1
-        }
-      }
-      get Om() {
-        return this._webGLVersion
-      }
-      getClassName() {
-        return "ThinEngine"
-      }
-      _prepareWorkingCanvas() {
-        if (this._workingCanvas) return;
-        this._workingCanvas = this.createCanvas(1, 1);
-        const UU = this._workingCanvas.getContext("2d");
-        UU && (this._workingContext = UU)
-      }
-      getInfo() {
-        return this.getGlInfo()
-      }
-      getGlInfo() {
-        return {
-          vendor: this._glVendor,
-          renderer: this._glRenderer,
-          version: this._glVersion
-        }
-      }
-      extractDriverInfo() {
-        const UU = this.getGlInfo();
-        return UU && UU.renderer ? UU.renderer : ""
-      }
-      getRenderWidth() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && this._currentRenderTarget ? this._currentRenderTarget.width : this._framebufferDimensionsObject ? this._framebufferDimensionsObject.framebufferWidth : this._gl.drawingBufferWidth
-      }
-      getRenderHeight() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && this._currentRenderTarget ? this._currentRenderTarget.height : this._framebufferDimensionsObject ? this._framebufferDimensionsObject.framebufferHeight : this._gl.drawingBufferHeight
-      }
-      clear(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-        const DU = this.stencilStateComposer.useStencilGlobalOnly;
-        this.stencilStateComposer.useStencilGlobalOnly = !0, this.applyStates(), this.stencilStateComposer.useStencilGlobalOnly = DU;
-        let VU = 0;
-        if (oU && UU) {
-          let oU = !0;
-          if (this._currentRenderTarget) {
-            const yU = this._currentRenderTarget.texture?.format;
-            if (void 0 !== yU && (0, KU.i)(yU)) {
-              const yU = this._currentRenderTarget.texture?.type;
-              void 0 !== yU && (0, KU.m)(yU) ? (lU._TempClearColorUint32[0] = 255 * UU.r, lU._TempClearColorUint32[1] = 255 * UU.g, lU._TempClearColorUint32[2] = 255 * UU.b, lU._TempClearColorUint32[3] = 255 * UU.a, this._gl.clearBufferuiv(this._gl.COLOR, 0, lU._TempClearColorUint32), oU = !1) : (lU._TempClearColorInt32[0] = 255 * UU.r, lU._TempClearColorInt32[1] = 255 * UU.g, lU._TempClearColorInt32[2] = 255 * UU.b, lU._TempClearColorInt32[3] = 255 * UU.a, this._gl.clearBufferiv(this._gl.COLOR, 0, lU._TempClearColorInt32), oU = !1)
-            }
-          }
-          oU && (this._gl.clearColor(UU.r, UU.g, UU.b, void 0 !== UU.a ? UU.a : 1), VU |= this._gl.COLOR_BUFFER_BIT)
-        }
-        yU && (this.tVU ? (this._depthCullingState.depthFunc = this._gl.GEQUAL, this._gl.clearDepth(0)) : this._gl.clearDepth(1), VU |= this._gl.DEPTH_BUFFER_BIT), qU && (this._gl.clearStencil(RU), VU |= this._gl.STENCIL_BUFFER_BIT), this._gl.clear(VU)
-      }
-      _clearColorAttachment(UU, oU, yU, qU) {
-        if ((0, KU.i)(yU)) {
-          const yU = (0, KU.m)(qU),
-            RU = yU ? lU._TempClearColorUint32 : lU._TempClearColorInt32;
-          return RU[0] = oU.r, RU[1] = oU.g, RU[2] = oU.b, RU[3] = oU.a, void(yU ? this._gl.clearBufferuiv(this._gl.COLOR, UU, RU) : this._gl.clearBufferiv(this._gl.COLOR, UU, RU))
-        }
-        lU._TempClearColorFloat32[0] = oU.r, lU._TempClearColorFloat32[1] = oU.g, lU._TempClearColorFloat32[2] = oU.b, lU._TempClearColorFloat32[3] = oU.a, this._gl.clearBufferfv(this._gl.COLOR, UU, lU._TempClearColorFloat32)
-      }
-      _viewport(UU, oU, yU, qU) {
-        UU === this._viewportCached.x && oU === this._viewportCached.y && yU === this._viewportCached.z && qU === this._viewportCached.w || (this._viewportCached.x = UU, this._viewportCached.y = oU, this._viewportCached.z = yU, this._viewportCached.w = qU, this._gl.viewport(UU, oU, yU, qU))
-      }
-      QT() {
-        super.QT(), this._badOS && this.flushFramebuffer()
-      }
-      get performanceMonitor() {
-        throw new Error("Not Supported by ThinEngine")
-      }
-      bindFramebuffer(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          yU = arguments.length > 2 ? arguments[2] : void 0,
-          qU = arguments.length > 3 ? arguments[3] : void 0,
-          RU = arguments.length > 4 ? arguments[4] : void 0,
-          DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const MU = UU;
-        this._currentRenderTarget && this._resolveAndGenerateMipMapsFramebuffer(this._currentRenderTarget), this._currentRenderTarget = UU, this._integerMRTAttachmentsMask = !UU.isMulti && UU.texture && (0, KU.i)(UU.texture.format) ? 1 : 0, this._bindUnboundFramebuffer(MU._framebuffer);
-        const ZU = this._gl;
-        UU.isMulti || (UU.is2DArray || UU.is3D ? (ZU.framebufferTextureLayer(ZU.FRAMEBUFFER, ZU.COLOR_ATTACHMENT0, UU.texture._hardwareTexture?.underlyingResource, DU, VU), MU._currentLOD = DU) : UU.isCube ? ZU.framebufferTexture2D(ZU.FRAMEBUFFER, ZU.COLOR_ATTACHMENT0, ZU.TEXTURE_CUBE_MAP_POSITIVE_X + oU, UU.texture._hardwareTexture?.underlyingResource, DU) : MU._currentLOD !== DU && (ZU.framebufferTexture2D(ZU.FRAMEBUFFER, ZU.COLOR_ATTACHMENT0, ZU.TEXTURE_2D, UU.texture._hardwareTexture?.underlyingResource, DU), MU._currentLOD = DU));
-        const nU = UU._depthStencilTexture;
-        if (nU) {
-          UU.is3D && (UU.texture.width === nU.width && UU.texture.height === nU.height && UU.texture.depth === nU.depth || kU.d.Warn("Depth/Stencil attachment for 3D target must have same dimensions as color attachment"));
-          const yU = UU._depthStencilTextureWithStencil ? ZU.DEPTH_STENCIL_ATTACHMENT : ZU.DEPTH_ATTACHMENT;
-          UU.is2DArray || UU.is3D ? ZU.framebufferTextureLayer(ZU.FRAMEBUFFER, yU, nU._hardwareTexture?.underlyingResource, DU, VU) : UU.isCube ? ZU.framebufferTexture2D(ZU.FRAMEBUFFER, yU, ZU.TEXTURE_CUBE_MAP_POSITIVE_X + oU, nU._hardwareTexture?.underlyingResource, DU) : ZU.framebufferTexture2D(ZU.FRAMEBUFFER, yU, ZU.TEXTURE_2D, nU._hardwareTexture?.underlyingResource, DU)
-        }
-        MU._MSAAFramebuffer && this._bindUnboundFramebuffer(MU._MSAAFramebuffer), this._cachedViewport && !RU ? this.setViewport(this._cachedViewport, yU, qU) : (yU || (yU = UU.width, DU && (yU /= Math.pow(2, DU))), qU || (qU = UU.height, DU && (qU /= Math.pow(2, DU))), this._viewport(0, 0, yU, qU)), this.wipeCaches()
-      }
-      setStateCullFaceType(UU, oU) {
-        const yU = this.cullBackFaces ?? UU ?? 1 ? this._gl.BACK : this._gl.FRONT;
-        (this._depthCullingState.cullFace !== yU || oU) && (this._depthCullingState.cullFace = yU)
-      }
-      setState(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          yU = arguments.length > 2 ? arguments[2] : void 0,
-          qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          RU = arguments.length > 4 ? arguments[4] : void 0,
-          DU = arguments.length > 5 ? arguments[5] : void 0,
-          VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        (this._depthCullingState.cull !== UU || yU) && (this._depthCullingState.cull = UU), this.setStateCullFaceType(RU, yU), this.setZOffset(oU), this.setZOffsetUnits(VU);
-        const kU = qU ? this._gl.CW : this._gl.CCW;
-        (this._depthCullingState.frontFace !== kU || yU) && (this._depthCullingState.frontFace = kU), this._stencilStateComposer.stencilMaterial = DU
-      }
-      _resolveAndGenerateMipMapsFramebuffer(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        UU.disableAutomaticMSAAResolve || (UU.isMulti ? this.resolveMultiFramebuffer(UU) : this.resolveFramebuffer(UU)), oU || (UU.isMulti ? this.generateMipMapsMultiFramebuffer(UU) : this.generateMipMapsFramebuffer(UU))
-      }
-      _bindUnboundFramebuffer(UU) {
-        this._currentFramebuffer !== UU && (this._gl.bindFramebuffer(this._gl.FRAMEBUFFER, UU), this._currentFramebuffer = UU)
-      }
-      _currentFrameBufferIsDefaultFrameBuffer() {
-        return null === this._currentFramebuffer
-      }
-      generateMipmaps(UU) {
-        const oU = this._getTextureTarget(UU);
-        this._bindTextureDirectly(oU, UU, !0), this._gl.generateMipmap(oU), this._bindTextureDirectly(oU, null)
-      }
-      unBindFramebuffer(UU, oU, yU) {
-        const qU = UU;
-        this._currentRenderTarget = null, this._integerMRTAttachmentsMask = 0, this._resolveAndGenerateMipMapsFramebuffer(UU, oU), yU && (qU._MSAAFramebuffer && this._bindUnboundFramebuffer(qU._framebuffer), yU()), this._bindUnboundFramebuffer(null)
-      }
-      generateMipMapsFramebuffer(UU) {
-        UU.isMulti || !UU.texture?.generateMipMaps || UU.isCube || this.generateMipmaps(UU.texture)
-      }
-      resolveFramebuffer(UU) {
-        const oU = UU,
-          yU = this._gl;
-        if (!oU._MSAAFramebuffer || oU.isMulti) return;
-        let qU = oU.resolveMSAAColors ? yU.COLOR_BUFFER_BIT : 0;
-        qU |= oU._generateDepthBuffer && oU.resolveMSAADepth ? yU.DEPTH_BUFFER_BIT : 0, qU |= oU._generateStencilBuffer && oU.resolveMSAAStencil ? yU.STENCIL_BUFFER_BIT : 0, yU.bindFramebuffer(yU.READ_FRAMEBUFFER, oU._MSAAFramebuffer), yU.bindFramebuffer(yU.DRAW_FRAMEBUFFER, oU._framebuffer), yU.blitFramebuffer(0, 0, UU.width, UU.height, 0, 0, UU.width, UU.height, qU, yU.NEAREST)
-      }
-      flushFramebuffer() {
-        this._gl.flush()
-      }
-      restoreDefaultFramebuffer() {
-        this._currentRenderTarget ? this.unBindFramebuffer(this._currentRenderTarget) : this._bindUnboundFramebuffer(null), this._cachedViewport && this.setViewport(this._cachedViewport), this.wipeCaches()
-      }
-      _resetVertexBufferBinding() {
-        this.bindArrayBuffer(null), this._cachedVertexBuffers = null
-      }
-      createVertexBuffer(UU, oU, yU) {
-        return this._createVertexBuffer(UU, this._gl.STATIC_DRAW)
-      }
-      _createVertexBuffer(UU, oU) {
-        const yU = this._gl.createBuffer();
-        if (!yU) throw new Error("Unable to create vertex buffer");
-        const qU = new hU.d(yU);
-        return this.bindArrayBuffer(qU), "number" !== typeof UU ? UU instanceof Array ? (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Float32Array(UU), oU), qU.capacity = 4 * UU.length) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, UU, oU), qU.capacity = UU.byteLength) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Uint8Array(UU), oU), qU.capacity = UU), this._resetVertexBufferBinding(), qU.references = 1, qU
-      }
-      createDynamicVertexBuffer(UU, oU) {
-        return this._createVertexBuffer(UU, this._gl.DYNAMIC_DRAW)
-      }
-      _resetIndexBufferBinding() {
-        this.bindIndexBuffer(null), this._cachedIndexBuffer = null
-      }
-      createIndexBuffer(UU, oU, yU) {
-        const qU = this._gl.createBuffer(),
-          RU = new hU.d(qU);
-        if (!qU) throw new Error("Unable to create index buffer");
-        this.bindIndexBuffer(RU);
-        const DU = this._normalizeIndexData(UU);
-        return this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, DU, oU ? this._gl.DYNAMIC_DRAW : this._gl.STATIC_DRAW), this._resetIndexBufferBinding(), RU.references = 1, RU.is32Bits = 4 === DU.BYTES_PER_ELEMENT, RU
-      }
-      _normalizeIndexData(UU) {
-        if (2 === UU.BYTES_PER_ELEMENT) return UU;
-        if (this._caps.uintIndices) {
-          if (UU instanceof Uint32Array) return UU;
-          for (let oU = 0; oU < UU.length; oU++)
-            if (UU[oU] >= 65535) return new Uint32Array(UU);
-          return new Uint16Array(UU)
-        }
-        return new Uint16Array(UU)
-      }
-      bindArrayBuffer(UU) {
-        this._vaoRecordInProgress || this._unbindVertexArrayObject(), this._bindBuffer(UU, this._gl.ARRAY_BUFFER)
-      }
-      bindUniformBlock(UU, oU, yU) {
-        const qU = UU.program,
-          RU = this._gl.getUniformBlockIndex(qU, oU);
-        this._gl.uniformBlockBinding(qU, RU, yU)
-      }
-      bindIndexBuffer(UU) {
-        this._vaoRecordInProgress || this._unbindVertexArrayObject(), this._bindBuffer(UU, this._gl.ELEMENT_ARRAY_BUFFER)
-      }
-      _bindBuffer(UU, oU) {
-        (this._vaoRecordInProgress || this._currentBoundBuffer[oU] !== UU) && (this._gl.bindBuffer(oU, UU ? UU.underlyingResource : null), this._currentBoundBuffer[oU] = UU)
-      }
-      updateArrayBuffer(UU) {
-        this._gl.bufferSubData(this._gl.ARRAY_BUFFER, 0, UU)
-      }
-      _vertexAttribPointer(UU, oU, yU, qU, RU, DU, VU) {
-        const kU = this._currentBufferPointers[oU];
-        if (!kU) return;
-        let MU = !1;
-        kU.active ? (kU.buffer !== UU && (kU.buffer = UU, MU = !0), kU.size !== yU && (kU.size = yU, MU = !0), kU.type !== qU && (kU.type = qU, MU = !0), kU.normalized !== RU && (kU.normalized = RU, MU = !0), kU.stride !== DU && (kU.stride = DU, MU = !0), kU.offset !== VU && (kU.offset = VU, MU = !0)) : (MU = !0, kU.active = !0, kU.index = oU, kU.size = yU, kU.type = qU, kU.normalized = RU, kU.stride = DU, kU.offset = VU, kU.buffer = UU), (MU || this._vaoRecordInProgress) && (this.bindArrayBuffer(UU), qU === this._gl.UNSIGNED_INT || qU === this._gl.INT ? this._gl.vertexAttribIPointer(oU, yU, qU, DU, VU) : this._gl.vertexAttribPointer(oU, yU, qU, RU, DU, VU))
-      }
-      _bindIndexBufferWithCache(UU) {
-        null != UU && this._cachedIndexBuffer !== UU && (this._cachedIndexBuffer = UU, this.bindIndexBuffer(UU), this._uintIndicesCurrentlySet = UU.is32Bits)
-      }
-      _bindVertexBuffersAttributes(UU, oU, yU) {
-        const qU = oU.getAttributesNames();
-        this._vaoRecordInProgress || this._unbindVertexArrayObject(), this.unbindAllAttributes();
-        for (let RU = 0; RU < qU.length; RU++) {
-          const DU = oU.getAttributeLocation(RU);
-          if (DU >= 0) {
-            const oU = qU[RU];
-            let VU = null;
-            if (yU && (VU = yU[oU]), VU || (VU = UU[oU]), !VU) continue;
-            this._gl.enableVertexAttribArray(DU), this._vaoRecordInProgress || (this._vertexAttribArraysEnabled[DU] = !0);
-            const kU = VU.getBuffer();
-            kU && (this._vertexAttribPointer(kU, DU, VU.getSize(), VU.type, VU.normalized, VU.byteStride, VU.byteOffset), VU.getIsInstanced() && (this._gl.vertexAttribDivisor(DU, VU.getInstanceDivisor()), this._vaoRecordInProgress || (this._currentInstanceLocations.push(DU), this._currentInstanceBuffers.push(kU))))
-          }
-        }
-      }
-      recordVertexArrayObject(UU, oU, yU, qU) {
-        const RU = this._gl.createVertexArray();
-        if (!RU) throw new Error("Unable to create VAO");
-        return this._vaoRecordInProgress = !0, this._gl.bindVertexArray(RU), this._mustWipeVertexAttributes = !0, this._bindVertexBuffersAttributes(UU, yU, qU), this.bindIndexBuffer(oU), this._vaoRecordInProgress = !1, this._gl.bindVertexArray(null), RU
-      }
-      bindVertexArrayObject(UU, oU) {
-        this._cachedVertexArrayObject !== UU && (this._cachedVertexArrayObject = UU, this._gl.bindVertexArray(UU), this._cachedVertexBuffers = null, this._cachedIndexBuffer = null, this._uintIndicesCurrentlySet = null != oU && oU.is32Bits, this._mustWipeVertexAttributes = !0)
-      }
-      bindBuffersDirectly(UU, oU, yU, qU, RU) {
-        if (this._cachedVertexBuffers !== UU || this._cachedEffectForVertexBuffers !== RU) {
-          this._cachedVertexBuffers = UU, this._cachedEffectForVertexBuffers = RU;
-          const oU = RU.getAttributesCount();
-          this._unbindVertexArrayObject(), this.unbindAllAttributes();
-          let DU = 0;
-          for (let VU = 0; VU < oU; VU++)
-            if (VU < yU.length) {
-              const oU = RU.getAttributeLocation(VU);
-              oU >= 0 && (this._gl.enableVertexAttribArray(oU), this._vertexAttribArraysEnabled[oU] = !0, this._vertexAttribPointer(UU, oU, yU[VU], this._gl.FLOAT, !1, qU, DU)), DU += 4 * yU[VU]
-            }
-        }
-        this._bindIndexBufferWithCache(oU)
-      }
-      _unbindVertexArrayObject() {
-        this._cachedVertexArrayObject && (this._cachedVertexArrayObject = null, this._gl.bindVertexArray(null))
-      }
-      bindBuffers(UU, oU, yU, qU) {
-        this._cachedVertexBuffers === UU && this._cachedEffectForVertexBuffers === yU || (this._cachedVertexBuffers = UU, this._cachedEffectForVertexBuffers = yU, this._bindVertexBuffersAttributes(UU, yU, qU)), this._bindIndexBufferWithCache(oU)
-      }
-      unbindInstanceAttributes() {
-        let UU;
-        for (let oU = 0, yU = this._currentInstanceLocations.length; oU < yU; oU++) {
-          const yU = this._currentInstanceBuffers[oU];
-          UU != yU && yU.references && (UU = yU, this.bindArrayBuffer(yU));
-          const qU = this._currentInstanceLocations[oU];
-          this._gl.vertexAttribDivisor(qU, 0)
-        }
-        this._currentInstanceBuffers.length = 0, this._currentInstanceLocations.length = 0
-      }
-      releaseVertexArrayObject(UU) {
-        this._gl.deleteVertexArray(UU)
-      }
-      _releaseBuffer(UU) {
-        return UU.references--, 0 === UU.references && (this._deleteBuffer(UU), !0)
-      }
-      _deleteBuffer(UU) {
-        this._gl.deleteBuffer(UU.underlyingResource)
-      }
-      updateAndBindInstancesBuffer(UU, oU, yU) {
-        if (this.bindArrayBuffer(UU), oU && this._gl.bufferSubData(this._gl.ARRAY_BUFFER, 0, oU), void 0 !== yU[0].index) this.bindInstancesBuffer(UU, yU, !0);
-        else
-          for (let qU = 0; qU < 4; qU++) {
-            const oU = yU[qU];
-            this._vertexAttribArraysEnabled[oU] || (this._gl.enableVertexAttribArray(oU), this._vertexAttribArraysEnabled[oU] = !0), this._vertexAttribPointer(UU, oU, 4, this._gl.FLOAT, !1, 64, 16 * qU), this._gl.vertexAttribDivisor(oU, 1), this._currentInstanceLocations.push(oU), this._currentInstanceBuffers.push(UU)
-          }
-      }
-      bindInstancesBuffer(UU, oU) {
-        let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.bindArrayBuffer(UU);
-        let qU = 0;
-        if (yU)
-          for (let RU = 0; RU < oU.length; RU++) {
-            qU += 4 * oU[RU].attributeSize
-          }
-        for (let RU = 0; RU < oU.length; RU++) {
-          const yU = oU[RU];
-          void 0 === yU.index && (yU.index = this._currentEffect.getAttributeLocationByName(yU.attributeName)), yU.index < 0 || (this._vertexAttribArraysEnabled[yU.index] || (this._gl.enableVertexAttribArray(yU.index), this._vertexAttribArraysEnabled[yU.index] = !0), this._vertexAttribPointer(UU, yU.index, yU.attributeSize, yU.attributeType || this._gl.FLOAT, yU.normalized || !1, qU, yU.offset), this._gl.vertexAttribDivisor(yU.index, void 0 === yU.divisor ? 1 : yU.divisor), this._currentInstanceLocations.push(yU.index), this._currentInstanceBuffers.push(UU))
-        }
-      }
-      disableInstanceAttributeByName(UU) {
-        if (!this._currentEffect) return;
-        const oU = this._currentEffect.getAttributeLocationByName(UU);
-        this.disableInstanceAttribute(oU)
-      }
-      disableInstanceAttribute(UU) {
-        let oU, yU = !1;
-        for (; - 1 !== (oU = this._currentInstanceLocations.indexOf(UU));) this._currentInstanceLocations.splice(oU, 1), this._currentInstanceBuffers.splice(oU, 1), yU = !0;
-        yU && (this._gl.vertexAttribDivisor(UU, 0), this.disableAttributeByIndex(UU))
-      }
-      disableAttributeByIndex(UU) {
-        this._gl.disableVertexAttribArray(UU), this._vertexAttribArraysEnabled[UU] = !1, this._currentBufferPointers[UU].active = !1
-      }
-      draw(UU, oU, yU, qU) {
-        this.drawElementsType(UU ? 0 : 1, oU, yU, qU)
-      }
-      drawPointClouds(UU, oU, yU) {
-        this.drawArraysType(2, UU, oU, yU)
-      }
-      drawUnIndexed(UU, oU, yU, qU) {
-        this.drawArraysType(UU ? 0 : 1, oU, yU, qU)
-      }
-      drawElementsType(UU, oU, yU, qU) {
-        this.applyStates(), this._reportDrawCall();
-        const RU = this._drawMode(UU),
-          DU = this._uintIndicesCurrentlySet ? this._gl.UNSIGNED_INT : this._gl.UNSIGNED_SHORT,
-          VU = this._uintIndicesCurrentlySet ? 4 : 2;
-        qU ? this._gl.drawElementsInstanced(RU, yU, DU, oU * VU, qU) : this._gl.drawElements(RU, yU, DU, oU * VU)
-      }
-      drawArraysType(UU, oU, yU, qU) {
-        this.applyStates(), this._reportDrawCall();
-        const RU = this._drawMode(UU);
-        qU ? this._gl.drawArraysInstanced(RU, oU, yU, qU) : this._gl.drawArrays(RU, oU, yU)
-      }
-      _drawMode(UU) {
-        switch (UU) {
-          case 0:
-          default:
-            return this._gl.TRIANGLES;
-          case 2:
-          case 3:
-            return this._gl.POINTS;
-          case 1:
-          case 4:
-            return this._gl.LINES;
-          case 5:
-            return this._gl.LINE_LOOP;
-          case 6:
-            return this._gl.LINE_STRIP;
-          case 7:
-            return this._gl.TRIANGLE_STRIP;
-          case 8:
-            return this._gl.TRIANGLE_FAN
-        }
-      }
-      _releaseEffect(UU) {
-        this._compiledEffects[UU._key] && delete this._compiledEffects[UU._key];
-        const oU = UU.getPipelineContext();
-        oU && this._deletePipelineContext(oU)
-      }
-      _deletePipelineContext(UU) {
-        const oU = UU;
-        oU && oU.program && (oU.program.__SPECTOR_rebuildProgram = null, (0, wU.j)(oU), this._gl && (this._currentProgram === oU.program && this._setProgram(null), this._gl.deleteProgram(oU.program)))
-      }
-      _getGlobalDefines(UU) {
-        return (0, CU.g)(UU, this.isNDCHalfZRange, this.tVU, this.useExactSrgbConversions)
-      }
-      createEffect(UU, oU, yU, DU, VU, kU, MU, ZU, nU) {
-        let TU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          hU = arguments.length > 10 ? arguments[10] : void 0;
-        const PU = "string" === typeof UU ? UU : UU.vertexToken || UU.vertexSource || UU.vertexElement || UU.vertex,
-          pU = "string" === typeof UU ? UU : UU.fragmentToken || UU.fragmentSource || UU.fragmentElement || UU.fragment,
-          mU = this._getGlobalDefines(),
-          CU = void 0 !== oU.attributes;
-        let wU = VU ?? oU.defines ?? "";
-        mU && (wU += mU);
-        const KU = PU + "+" + pU + "@" + wU;
-        if (this._compiledEffects[KU]) {
-          const UU = this._compiledEffects[KU];
-          return MU && UU.isReady() && MU(UU), UU._refCount++, UU
-        }
-        this._gl && (0, RU.A)(this._gl);
-        const FU = new qU.e(UU, oU, CU ? this : yU, DU, this, VU, kU, MU, ZU, nU, KU, oU.shaderLanguage ?? TU, oU.extraInitializationsAsync ?? hU);
-        return this._compiledEffects[KU] = FU, FU
-      }
-      _getShaderSource(UU) {
-        return this._gl.getShaderSource(UU)
-      }
-      createRawShaderProgram(UU, oU, yU, qU) {
-        let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        const VU = (0, RU.A)(this._gl);
-        return VU._contextWasLost = this._contextWasLost, VU.validateShaderPrograms = this.validateShaderPrograms, (0, RU.s)(UU, oU, yU, qU || this._gl, DU)
-      }
-      createShaderProgram(UU, oU, yU, qU, DU) {
-        let VU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-        const kU = (0, RU.A)(this._gl);
-        return kU._contextWasLost = this._contextWasLost, kU.validateShaderPrograms = this.validateShaderPrograms, (0, RU.v)(UU, oU, yU, qU, DU || this._gl, VU)
-      }
-      inlineShaderCode(UU) {
-        return UU
-      }
-      createPipelineContext(UU) {
-        if (this._gl) {
-          (0, RU.A)(this._gl).parallelShaderCompile = this._caps.parallelShaderCompile
-        }
-        const oU = (0, RU.p)(this._gl, UU);
-        return oU.engine = this, oU
-      }
-      createMaterialContext() {}
-      createDrawContext() {}
-      _finalizePipelineContext(UU) {
-        return (0, RU.i)(UU, this._gl, this.validateShaderPrograms)
-      }
-      _preparePipelineContextAsync(UU, oU, yU, qU, DU, VU, kU, MU, ZU, nU, TU) {
-        const hU = (0, RU.A)(this._gl);
-        return hU._contextWasLost = this._contextWasLost, hU.validateShaderPrograms = this.validateShaderPrograms, hU._createShaderProgramInjection = this._createShaderProgram.bind(this), hU.createRawShaderProgramInjection = this.createRawShaderProgram.bind(this), hU.createShaderProgramInjection = this.createShaderProgram.bind(this), hU.loadFileInjection = this._loadFile.bind(this), (0, RU.m)(UU, oU, yU, qU, DU, VU, kU, MU, ZU, nU, TU)
-      }
-      _createShaderProgram(UU, oU, yU, qU) {
-        let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        return (0, RU.d)(UU, oU, yU, qU, DU)
-      }
-      _isRenderingStateCompiled(UU) {
-        return !this._isDisposed && (0, RU.l)(UU, this._gl, this.validateShaderPrograms)
-      }
-      _executeWhenRenderingStateIsCompiled(UU, oU) {
-        (0, RU.e)(UU, oU)
-      }
-      getUniforms(UU, oU) {
-        const yU = new Array,
-          qU = UU;
-        for (let RU = 0; RU < oU.length; RU++) yU.push(this._gl.getUniformLocation(qU.program, oU[RU]));
-        return yU
-      }
-      getAttributes(UU, oU) {
-        const yU = [],
-          qU = UU;
-        for (let DU = 0; DU < oU.length; DU++) try {
-          yU.push(this._gl.getAttribLocation(qU.program, oU[DU]))
-        } catch (RU) {
-          yU.push(-1)
-        }
-        return yU
-      }
-      enableEffect(UU) {
-        (UU = null !== UU && (0, VU.b)(UU) ? UU.effect : UU) && UU !== this._currentEffect && (this._stencilStateComposer.stencilMaterial = void 0, this.bindSamplers(UU), this._currentEffect = UU, UU.onBind && UU.onBind(UU), UU._onBindObservable && UU._onBindObservable.notifyObservers(UU))
-      }
-      setInt(UU, oU) {
-        return !!UU && (this._gl.uniform1i(UU, oU), !0)
-      }
-      setInt2(UU, oU, yU) {
-        return !!UU && (this._gl.uniform2i(UU, oU, yU), !0)
-      }
-      setInt3(UU, oU, yU, qU) {
-        return !!UU && (this._gl.uniform3i(UU, oU, yU, qU), !0)
-      }
-      setInt4(UU, oU, yU, qU, RU) {
-        return !!UU && (this._gl.uniform4i(UU, oU, yU, qU, RU), !0)
-      }
-      setIntArray(UU, oU) {
-        return !!UU && (this._gl.uniform1iv(UU, oU), !0)
-      }
-      setIntArray2(UU, oU) {
-        return !(!UU || oU.length % 2 !== 0) && (this._gl.uniform2iv(UU, oU), !0)
-      }
-      setIntArray3(UU, oU) {
-        return !(!UU || oU.length % 3 !== 0) && (this._gl.uniform3iv(UU, oU), !0)
-      }
-      setIntArray4(UU, oU) {
-        return !(!UU || oU.length % 4 !== 0) && (this._gl.uniform4iv(UU, oU), !0)
-      }
-      setUInt(UU, oU) {
-        return !!UU && (this._gl.uniform1ui(UU, oU), !0)
-      }
-      setUInt2(UU, oU, yU) {
-        return !!UU && (this._gl.uniform2ui(UU, oU, yU), !0)
-      }
-      setUInt3(UU, oU, yU, qU) {
-        return !!UU && (this._gl.uniform3ui(UU, oU, yU, qU), !0)
-      }
-      setUInt4(UU, oU, yU, qU, RU) {
-        return !!UU && (this._gl.uniform4ui(UU, oU, yU, qU, RU), !0)
-      }
-      setUIntArray(UU, oU) {
-        return !!UU && (this._gl.uniform1uiv(UU, oU), !0)
-      }
-      setUIntArray2(UU, oU) {
-        return !(!UU || oU.length % 2 !== 0) && (this._gl.uniform2uiv(UU, oU), !0)
-      }
-      setUIntArray3(UU, oU) {
-        return !(!UU || oU.length % 3 !== 0) && (this._gl.uniform3uiv(UU, oU), !0)
-      }
-      setUIntArray4(UU, oU) {
-        return !(!UU || oU.length % 4 !== 0) && (this._gl.uniform4uiv(UU, oU), !0)
-      }
-      setArray(UU, oU) {
-        return !!UU && (!(oU.length < 1) && (this._gl.uniform1fv(UU, oU), !0))
-      }
-      setArray2(UU, oU) {
-        return !(!UU || oU.length % 2 !== 0) && (this._gl.uniform2fv(UU, oU), !0)
-      }
-      setArray3(UU, oU) {
-        return !(!UU || oU.length % 3 !== 0) && (this._gl.uniform3fv(UU, oU), !0)
-      }
-      setArray4(UU, oU) {
-        return !(!UU || oU.length % 4 !== 0) && (this._gl.uniform4fv(UU, oU), !0)
-      }
-      setMatrices(UU, oU) {
-        return !!UU && (this._gl.uniformMatrix4fv(UU, !1, oU), !0)
-      }
-      setMatrix3x3(UU, oU) {
-        return !!UU && (this._gl.uniformMatrix3fv(UU, !1, oU), !0)
-      }
-      setMatrix2x2(UU, oU) {
-        return !!UU && (this._gl.uniformMatrix2fv(UU, !1, oU), !0)
-      }
-      setFloat(UU, oU) {
-        return !!UU && (this._gl.uniform1f(UU, oU), !0)
-      }
-      setFloat2(UU, oU, yU) {
-        return !!UU && (this._gl.uniform2f(UU, oU, yU), !0)
-      }
-      setFloat3(UU, oU, yU, qU) {
-        return !!UU && (this._gl.uniform3f(UU, oU, yU, qU), !0)
-      }
-      setFloat4(UU, oU, yU, qU, RU) {
-        return !!UU && (this._gl.uniform4f(UU, oU, yU, qU, RU), !0)
-      }
-      _applyColorWriteState() {
-        if (this._colorWriteChanged) {
-          this._colorWriteChanged = !1;
-          const UU = this._colorWrite;
-          this._gl.colorMask(UU, UU, UU, UU)
-        }
-      }
-      applyStates() {
-        this._depthCullingState.apply(this._gl), this._stencilStateComposer.apply(this._gl), this._alphaState.apply(this._gl, this._currentRenderTarget && this._currentRenderTarget.textures ? this._currentRenderTarget.textures.length : 1, this._integerMRTAttachmentsMask), this._applyColorWriteState()
-      }
-      wipeCaches(UU) {
-        this.preventCacheWipeBetweenFrames && !UU || (this._currentEffect = null, this._viewportCached.x = 0, this._viewportCached.y = 0, this._viewportCached.z = 0, this._viewportCached.w = 0, this._unbindVertexArrayObject(), UU && (this._currentProgram = null, this.resetTextureCache(), this._stencilStateComposer.reset(), this._depthCullingState.reset(), this._depthCullingState.depthFunc = this._gl.LEQUAL, this._alphaState.reset(), this._resetAlphaMode(), this._colorWrite = !0, this._colorWriteChanged = !0, this._unpackFlipYCached = null, this._gl.pixelStorei(this._gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, this._gl.NONE), this._gl.pixelStorei(this._gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), this._mustWipeVertexAttributes = !0, this.unbindAllAttributes()), this._resetVertexBufferBinding(), this._cachedIndexBuffer = null, this._cachedEffectForVertexBuffers = null, this.bindIndexBuffer(null))
-      }
-      _getSamplingParameters(UU, oU) {
-        const yU = this._gl;
-        let qU = yU.NEAREST,
-          RU = yU.NEAREST,
-          DU = !1;
-        switch (UU) {
-          case 11:
-            qU = yU.LINEAR, RU = oU ? yU.LINEAR_MIPMAP_NEAREST : yU.LINEAR;
-            break;
-          case 3:
-            qU = yU.LINEAR, DU = !0, RU = oU ? yU.LINEAR_MIPMAP_LINEAR : yU.LINEAR;
-            break;
-          case 8:
-            DU = !0, qU = yU.NEAREST, RU = oU ? yU.NEAREST_MIPMAP_LINEAR : yU.NEAREST;
-            break;
-          case 4:
-            qU = yU.NEAREST, RU = oU ? yU.NEAREST_MIPMAP_NEAREST : yU.NEAREST;
-            break;
-          case 5:
-            qU = yU.NEAREST, RU = oU ? yU.LINEAR_MIPMAP_NEAREST : yU.LINEAR;
-            break;
-          case 6:
-            DU = !0, qU = yU.NEAREST, RU = oU ? yU.LINEAR_MIPMAP_LINEAR : yU.LINEAR;
-            break;
-          case 7:
-            qU = yU.NEAREST, RU = yU.LINEAR;
-            break;
-          case 1:
-            qU = yU.NEAREST, RU = yU.NEAREST;
-            break;
-          case 9:
-            qU = yU.LINEAR, RU = oU ? yU.NEAREST_MIPMAP_NEAREST : yU.NEAREST;
-            break;
-          case 10:
-            DU = !0, qU = yU.LINEAR, RU = oU ? yU.NEAREST_MIPMAP_LINEAR : yU.NEAREST;
-            break;
-          case 2:
-            qU = yU.LINEAR, RU = yU.LINEAR;
-            break;
-          case 12:
-            qU = yU.LINEAR, RU = yU.NEAREST
-        }
-        return {
-          min: RU,
-          mag: qU,
-          hasMipMaps: DU
-        }
-      }
-      _createTexture() {
-        const UU = this._gl.createTexture();
-        if (!UU) throw new Error("Unable to create texture");
-        return UU
-      }
-      _createHardwareTexture() {
-        return new pU.d(this._createTexture(), this._gl)
-      }
-      _createInternalTexture(UU, oU) {
-        let yU, qU, RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          DU = !1,
-          VU = 0,
-          MU = 3,
-          ZU = 5,
-          nU = !1,
-          TU = 1,
-          hU = !1,
-          PU = 0,
-          pU = !1;
-        void 0 !== oU && "object" === typeof oU ? (yU = !!oU.generateMipMaps, DU = !!oU.createMipMaps, VU = void 0 === oU.type ? 0 : oU.type, MU = void 0 === oU.samplingMode ? 3 : oU.samplingMode, ZU = void 0 === oU.format ? 5 : oU.format, nU = void 0 !== oU.useSRGBBuffer && oU.useSRGBBuffer, TU = oU.samples ?? 1, qU = oU.label, hU = !!oU.createMSAATexture, PU = oU.comparisonFunction || 0, pU = !!oU.isCube) : yU = !!oU, nU && (nU = this._caps.supportSRGBBuffers && (this.Om > 1 || this.isWebGPU)), (1 !== VU || this._caps.textureFloatLinearFiltering) && (2 !== VU || this._caps.textureHalfFloatLinearFiltering) || (MU = 1), 1 !== VU || this._caps.textureFloat || (VU = 0, kU.d.Warn("Float textures are not supported. Type forced to TEXTURETYPE_UNSIGNED_BYTE"));
-        const CU = (0, KU.e)(ZU),
-          wU = (0, KU.b)(ZU),
-          FU = this._gl,
-          eU = new mU.b(this, RU),
-          lU = UU.width || UU,
-          sU = UU.height || UU,
-          rU = UU.depth || 0,
-          aU = UU.layers || 0,
-          OU = this._getSamplingParameters(MU, (yU || DU) && !CU),
-          JU = 0 !== aU ? FU.TEXTURE_2D_ARRAY : 0 !== rU ? FU.TEXTURE_3D : pU ? FU.TEXTURE_CUBE_MAP : FU.TEXTURE_2D,
-          GU = CU ? this._getInternalFormatFromDepthTextureFormat(ZU, !0, wU) : this._getRGBABufferInternalSizedFormat(VU, ZU, nU),
-          YU = CU ? wU ? FU.DEPTH_STENCIL : FU.DEPTH_COMPONENT : this._getInternalFormat(ZU),
-          QU = CU ? this._getWebGLTextureTypeFromDepthTextureFormat(ZU) : this._getWebGLTextureType(VU);
-        if (this._bindTextureDirectly(JU, eU), 0 !== aU) eU.is2DArray = !0, FU.texImage3D(JU, 0, GU, lU, sU, aU, 0, YU, QU, null);
-        else if (0 !== rU) eU.is3D = !0, FU.texImage3D(JU, 0, GU, lU, sU, rU, 0, YU, QU, null);
-        else if (pU) {
-          eU.isCube = !0;
-          for (let UU = 0; UU < 6; UU++) FU.texImage2D(FU.TEXTURE_CUBE_MAP_POSITIVE_X + UU, 0, GU, lU, sU, 0, YU, QU, null)
-        } else FU.texImage2D(JU, 0, GU, lU, sU, 0, YU, QU, null);
-        if (FU.texParameteri(JU, FU.TEXTURE_MAG_FILTER, OU.mag), FU.texParameteri(JU, FU.TEXTURE_MIN_FILTER, OU.min), FU.texParameteri(JU, FU.TEXTURE_WRAP_S, FU.CLAMP_TO_EDGE), FU.texParameteri(JU, FU.TEXTURE_WRAP_T, FU.CLAMP_TO_EDGE), CU && this.Om > 1 && (0 === PU ? (FU.texParameteri(JU, FU.TEXTURE_COMPARE_FUNC, 515), FU.texParameteri(JU, FU.TEXTURE_COMPARE_MODE, FU.NONE)) : (FU.texParameteri(JU, FU.TEXTURE_COMPARE_FUNC, PU), FU.texParameteri(JU, FU.TEXTURE_COMPARE_MODE, FU.COMPARE_REF_TO_TEXTURE))), (yU || DU) && this._gl.generateMipmap(JU), this._bindTextureDirectly(JU, null), eU._useSRGBBuffer = nU, eU.baseWidth = lU, eU.baseHeight = sU, eU.width = lU, eU.height = sU, eU.depth = aU || rU, eU.isReady = !0, eU.samples = TU, eU.generateMipMaps = yU, eU.samplingMode = MU, eU.type = VU, eU.format = ZU, eU.label = qU, eU.comparisonFunction = PU, this._internalTexturesCache.push(eU), hU) {
-          let UU;
-          if (UU = (0, KU.e)(eU.format) ? this._setupFramebufferDepthAttachments((0, KU.b)(eU.format), 19 !== eU.format, eU.width, eU.height, TU, eU.format, !0) : this._createRenderBuffer(eU.width, eU.height, TU, -1, this._getRGBABufferInternalSizedFormat(eU.type, eU.format, eU._useSRGBBuffer), -1), !UU) throw new Error("Unable to create render buffer");
-          eU._autoMSAAManagement = !0;
-          let oU = eU._hardwareTexture;
-          oU || (oU = eU._hardwareTexture = this._createHardwareTexture()), oU.addMSAARenderBuffer(UU)
-        }
-        return eU
-      }
-      _getUseSRGBBuffer(UU, oU) {
-        return UU && this._caps.supportSRGBBuffers && (this.Om > 1 || oU)
-      }
-      createTexture(UU, oU, yU, qU) {
-        var RU = this;
-        let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          VU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          kU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          MU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-          ZU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-          nU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-          TU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
-          hU = arguments.length > 11 ? arguments[11] : void 0,
-          PU = arguments.length > 12 ? arguments[12] : void 0,
-          pU = arguments.length > 13 ? arguments[13] : void 0,
-          CU = arguments.length > 14 ? arguments[14] : void 0;
-        return this._createTextureBase(UU, oU, yU, qU, DU, VU, kU, (function() {
-          for (var UU = arguments.length, oU = new Array(UU), yU = 0; yU < UU; yU++) oU[yU] = arguments[yU];
-          return RU._prepareWebGLTexture(...oU, nU)
-        }), ((UU, oU, yU, RU, DU, VU) => {
-          const kU = this._gl,
-            MU = yU.width === UU && yU.height === oU;
-          DU._creationFlags = pU ?? 0;
-          const ZU = this._getTexImageParametersForCreateTexture(DU.format, DU._useSRGBBuffer);
-          if (MU) return kU.texImage2D(kU.TEXTURE_2D, 0, ZU.internalFormat, ZU.format, ZU.type, yU), !1;
-          const nU = this._caps.maxTextureSize;
-          if (yU.width > nU || yU.height > nU || !this._supportsHardwareTextureRescaling) return this._prepareWorkingCanvas(), !(!this._workingCanvas || !this._workingContext) && (this._workingCanvas.width = UU, this._workingCanvas.height = oU, this._workingContext.drawImage(yU, 0, 0, yU.width, yU.height, 0, 0, UU, oU), kU.texImage2D(kU.TEXTURE_2D, 0, ZU.internalFormat, ZU.format, ZU.type, this._workingCanvas), DU.width = UU, DU.height = oU, !1);
-          {
-            const UU = new mU.b(this, 2);
-            this._bindTextureDirectly(kU.TEXTURE_2D, UU, !0), kU.texImage2D(kU.TEXTURE_2D, 0, ZU.internalFormat, ZU.format, ZU.type, yU), this._rescaleTexture(UU, DU, qU, ZU.format, (() => {
-              this._releaseTexture(UU), this._bindTextureDirectly(kU.TEXTURE_2D, DU, !0), VU()
-            }))
-          }
-          return !0
-        }), MU, ZU, nU, TU, hU, PU, CU)
-      }
-      _getTexImageParametersForCreateTexture(UU, oU) {
-        let yU, qU;
-        return 1 === this.Om ? (yU = this._getInternalFormat(UU, oU), qU = yU) : (yU = this._getInternalFormat(UU, !1), qU = this._getRGBABufferInternalSizedFormat(0, UU, oU)), {
-          internalFormat: qU,
-          format: yU,
-          type: this._gl.UNSIGNED_BYTE
-        }
-      }
-      _rescaleTexture(UU, oU, yU, qU, RU) {}
-      _unpackFlipY(UU) {
-        this._unpackFlipYCached !== UU && (this._gl.pixelStorei(this._gl.UNPACK_FLIP_Y_WEBGL, UU ? 1 : 0), this.enableUnpackFlipYCached && (this._unpackFlipYCached = UU))
-      }
-      _getUnpackAlignement() {
-        return this._gl.getParameter(this._gl.UNPACK_ALIGNMENT)
-      }
-      _getTextureTarget(UU) {
-        return UU.isCube ? this._gl.TEXTURE_CUBE_MAP : UU.is3D ? this._gl.TEXTURE_3D : UU.is2DArray || UU.isMultiview ? this._gl.TEXTURE_2D_ARRAY : this._gl.TEXTURE_2D
-      }
-      updateTextureSamplingMode(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const qU = this._getTextureTarget(oU),
-          RU = this._getSamplingParameters(UU, oU.useMipMaps || yU);
-        this._setTextureParameterInteger(qU, this._gl.TEXTURE_MAG_FILTER, RU.mag, oU), this._setTextureParameterInteger(qU, this._gl.TEXTURE_MIN_FILTER, RU.min), yU && RU.hasMipMaps && (oU.generateMipMaps = !0, this._gl.generateMipmap(qU)), this._bindTextureDirectly(qU, null), oU.samplingMode = UU
-      }
-      updateTextureDimensions(UU, oU, yU) {}
-      updateTextureWrappingMode(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const RU = this._getTextureTarget(UU);
-        null !== oU && (this._setTextureParameterInteger(RU, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(oU), UU), UU._cachedWrapU = oU), null !== yU && (this._setTextureParameterInteger(RU, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(yU), UU), UU._cachedWrapV = yU), (UU.is2DArray || UU.is3D) && null !== qU && (this._setTextureParameterInteger(RU, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(qU), UU), UU._cachedWrapR = qU), this._bindTextureDirectly(RU, null)
-      }
-      _uploadCompressedDataToTextureDirectly(UU, oU, yU, qU, RU) {
-        let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const kU = this._gl;
-        let MU = kU.TEXTURE_2D;
-        if (UU.isCube && (MU = kU.TEXTURE_CUBE_MAP_POSITIVE_X + DU), UU._useSRGBBuffer) switch (oU) {
-          case 37492:
-          case 36196:
-            this._caps.etc2 ? oU = kU.COMPRESSED_SRGB8_ETC2 : UU._useSRGBBuffer = !1;
-            break;
-          case 37496:
-            this._caps.etc2 ? oU = kU.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC : UU._useSRGBBuffer = !1;
-            break;
-          case 36492:
-            oU = kU.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT;
-            break;
-          case 37808:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR;
-            break;
-          case 37809:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR;
-            break;
-          case 37810:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR;
-            break;
-          case 37811:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR;
-            break;
-          case 37812:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR;
-            break;
-          case 37813:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR;
-            break;
-          case 37814:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR;
-            break;
-          case 37815:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR;
-            break;
-          case 37816:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR;
-            break;
-          case 37817:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR;
-            break;
-          case 37818:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR;
-            break;
-          case 37819:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR;
-            break;
-          case 37820:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR;
-            break;
-          case 37821:
-            oU = kU.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR;
-            break;
-          case 33776:
-            this._caps.s3tc_srgb ? oU = kU.COMPRESSED_SRGB_S3TC_DXT1_EXT : UU._useSRGBBuffer = !1;
-            break;
-          case 33777:
-            this._caps.s3tc_srgb ? oU = kU.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT : UU._useSRGBBuffer = !1;
-            break;
-          case 33779:
-            this._caps.s3tc_srgb ? oU = kU.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT : UU._useSRGBBuffer = !1;
-            break;
-          default:
-            UU._useSRGBBuffer = !1
-        }
-        if (UU.generateMipMaps) {
-          const DU = UU._hardwareTexture;
-          DU.memoryAllocated || (kU.texStorage2D(UU.isCube ? kU.TEXTURE_CUBE_MAP : kU.TEXTURE_2D, Math.floor(Math.log2(Math.max(yU, qU))) + 1, oU, UU.width, UU.height), DU.memoryAllocated = !0), this._gl.compressedTexSubImage2D(MU, VU, 0, 0, yU, qU, oU, RU)
-        } else this._gl.compressedTexImage2D(MU, VU, oU, yU, qU, 0, RU)
-      }
-      _uploadDataToTextureDirectly(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          RU = arguments.length > 4 ? arguments[4] : void 0,
-          DU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const VU = this._gl,
-          kU = this._getWebGLTextureType(UU.type),
-          MU = this._getInternalFormat(UU.format),
-          ZU = void 0 === RU ? this._getRGBABufferInternalSizedFormat(UU.type, UU.format, UU._useSRGBBuffer) : this._getInternalFormat(RU, UU._useSRGBBuffer);
-        this._unpackFlipY(UU.invertY);
-        let nU = VU.TEXTURE_2D;
-        UU.isCube && (nU = VU.TEXTURE_CUBE_MAP_POSITIVE_X + yU);
-        const TU = Math.round(Math.log(UU.width) * Math.LOG2E),
-          hU = Math.round(Math.log(UU.height) * Math.LOG2E),
-          PU = DU ? UU.width : Math.pow(2, Math.max(TU - qU, 0)),
-          pU = DU ? UU.height : Math.pow(2, Math.max(hU - qU, 0));
-        VU.texImage2D(nU, qU, ZU, PU, pU, 0, MU, kU, oU)
-      }
-      updateTextureData(UU, oU, yU, qU, RU, DU) {
-        let VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-          kU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          MU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const ZU = this._gl,
-          nU = this._getWebGLTextureType(UU.type),
-          TU = this._getInternalFormat(UU.format);
-        this._unpackFlipY(UU.invertY);
-        let hU = ZU.TEXTURE_2D,
-          PU = ZU.TEXTURE_2D;
-        UU.isCube && (PU = ZU.TEXTURE_CUBE_MAP_POSITIVE_X + VU, hU = ZU.TEXTURE_CUBE_MAP), this._bindTextureDirectly(hU, UU, !0), ZU.texSubImage2D(PU, kU, yU, qU, RU, DU, TU, nU, oU), MU && this._gl.generateMipmap(PU), this._bindTextureDirectly(hU, null)
-      }
-      _uploadArrayBufferViewToTexture(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const RU = this._gl,
-          DU = UU.isCube ? RU.TEXTURE_CUBE_MAP : RU.TEXTURE_2D;
-        this._bindTextureDirectly(DU, UU, !0), this._uploadDataToTextureDirectly(UU, oU, yU, qU), this._bindTextureDirectly(DU, null, !0)
-      }
-      _prepareWebGLTextureContinuation(UU, oU, yU, qU, RU) {
-        const DU = this._gl;
-        if (!DU) return;
-        const VU = this._getSamplingParameters(RU, !yU);
-        DU.texParameteri(DU.TEXTURE_2D, DU.TEXTURE_MAG_FILTER, VU.mag), DU.texParameteri(DU.TEXTURE_2D, DU.TEXTURE_MIN_FILTER, VU.min), yU || qU || DU.generateMipmap(DU.TEXTURE_2D), this._bindTextureDirectly(DU.TEXTURE_2D, null), oU && oU.removePendingData(UU), UU.onLoadedObservable.notifyObservers(UU), UU.onLoadedObservable.clear()
-      }
-      _prepareWebGLTexture(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU) {
-        const nU = this.getCaps().maxTextureSize,
-          TU = Math.min(nU, this.needPOTTextures ? (0, PU.e)(qU.width, nU) : qU.width),
-          hU = Math.min(nU, this.needPOTTextures ? (0, PU.e)(qU.height, nU) : qU.height),
-          pU = this._gl;
-        pU && (UU._hardwareTexture ? (this._bindTextureDirectly(pU.TEXTURE_2D, UU, !0), this._unpackFlipY(void 0 === RU || !!RU), UU.baseWidth = qU.width, UU.baseHeight = qU.height, UU.width = TU, UU.height = hU, UU.isReady = !0, UU.type = -1 !== UU.type ? UU.type : 0, UU.format = -1 !== UU.format ? UU.format : ZU ?? (".jpg" !== oU || UU._useSRGBBuffer ? 5 : 4), kU(TU, hU, qU, oU, UU, (() => {
-          this._prepareWebGLTextureContinuation(UU, yU, DU, VU, MU)
-        })) || this._prepareWebGLTextureContinuation(UU, yU, DU, VU, MU)) : yU && yU.removePendingData(UU))
-      }
-      _getInternalFormatFromDepthTextureFormat(UU, oU, yU) {
-        const qU = this._gl;
-        if (!oU) return qU.STENCIL_INDEX8;
-        let RU = yU ? qU.DEPTH_STENCIL : qU.DEPTH_COMPONENT;
-        return this.Om > 1 ? 15 === UU ? RU = qU.DEPTH_COMPONENT16 : 16 === UU ? RU = qU.DEPTH_COMPONENT24 : 17 === UU || 13 === UU ? RU = yU ? qU.DEPTH24_STENCIL8 : qU.DEPTH_COMPONENT24 : 14 === UU ? RU = qU.DEPTH_COMPONENT32F : 18 === UU && (RU = yU ? qU.DEPTH32F_STENCIL8 : qU.DEPTH_COMPONENT32F) : RU = qU.DEPTH_COMPONENT16, RU
-      }
-      _getWebGLTextureTypeFromDepthTextureFormat(UU) {
-        const oU = this._gl;
-        let yU = oU.UNSIGNED_INT;
-        return 15 === UU ? yU = oU.UNSIGNED_SHORT : 17 === UU || 13 === UU ? yU = oU.UNSIGNED_INT_24_8 : 14 === UU ? yU = oU.FLOAT : 18 === UU ? yU = oU.FLOAT_32_UNSIGNED_INT_24_8_REV : 19 === UU && (yU = oU.UNSIGNED_BYTE), yU
-      }
-      _setupFramebufferDepthAttachments(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          DU = arguments.length > 5 ? arguments[5] : void 0,
-          VU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const kU = this._gl;
-        DU = DU ?? (UU ? 13 : 14);
-        const MU = this._getInternalFormatFromDepthTextureFormat(DU, oU, UU);
-        return UU && oU ? this._createRenderBuffer(yU, qU, RU, kU.DEPTH_STENCIL, MU, VU ? -1 : kU.DEPTH_STENCIL_ATTACHMENT) : oU ? this._createRenderBuffer(yU, qU, RU, MU, MU, VU ? -1 : kU.DEPTH_ATTACHMENT) : UU ? this._createRenderBuffer(yU, qU, RU, MU, MU, VU ? -1 : kU.STENCIL_ATTACHMENT) : null
-      }
-      _createRenderBuffer(UU, oU, yU, qU, RU, DU) {
-        let VU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-        const kU = this._gl.createRenderbuffer();
-        return this._updateRenderBuffer(kU, UU, oU, yU, qU, RU, DU, VU)
-      }
-      _updateRenderBuffer(UU, oU, yU, qU, RU, DU, VU) {
-        let kU = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const MU = this._gl;
-        return MU.bindRenderbuffer(MU.RENDERBUFFER, UU), qU > 1 && MU.renderbufferStorageMultisample ? MU.renderbufferStorageMultisample(MU.RENDERBUFFER, qU, DU, oU, yU) : MU.renderbufferStorage(MU.RENDERBUFFER, RU, oU, yU), -1 !== VU && MU.framebufferRenderbuffer(MU.FRAMEBUFFER, VU, MU.RENDERBUFFER, UU), kU && MU.bindRenderbuffer(MU.RENDERBUFFER, null), UU
-      }
-      _releaseTexture(UU) {
-        this._deleteTexture(UU._hardwareTexture), this.unbindAllTextures();
-        const oU = this._internalTexturesCache.indexOf(UU); - 1 !== oU && this._internalTexturesCache.splice(oU, 1), UU._lodTextureHigh && UU._lodTextureHigh.dispose(), UU._lodTextureMid && UU._lodTextureMid.dispose(), UU._lodTextureLow && UU._lodTextureLow.dispose(), UU._irradianceTexture && UU._irradianceTexture.dispose()
-      }
-      _deleteTexture(UU) {
-        UU?.release()
-      }
-      _setProgram(UU) {
-        this._currentProgram !== UU && ((0, RU.o)(UU, this._gl), this._currentProgram = UU)
-      }
-      bindSamplers(UU) {
-        const oU = UU.getPipelineContext();
-        this._setProgram(oU.program);
-        const yU = UU.getSamplers();
-        for (let qU = 0; qU < yU.length; qU++) {
-          const oU = UU.getUniform(yU[qU]);
-          oU && (this._boundUniforms[qU] = oU)
-        }
-        this._currentEffect = null
-      }
-      _activateCurrentTexture() {
-        this._currentTextureChannel !== this._activeChannel && (this._gl.activeTexture(this._gl.TEXTURE0 + this._activeChannel), this._currentTextureChannel = this._activeChannel)
-      }
-      _bindTextureDirectly(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          RU = !1;
-        const DU = oU && oU._associatedChannel > -1;
-        yU && DU && (this._activeChannel = oU._associatedChannel);
-        if (this._boundTexturesCache[this._activeChannel] !== oU || qU) {
-          if (this._activateCurrentTexture(), oU && oU.isMultiview) throw kU.d.Error(["_bindTextureDirectly called with a multiview texture!", UU, oU]), "_bindTextureDirectly called with a multiview texture!";
-          this._gl.bindTexture(UU, oU?._hardwareTexture?.underlyingResource ?? null), this._boundTexturesCache[this._activeChannel] = oU, oU && (oU._associatedChannel = this._activeChannel)
-        } else yU && (RU = !0, this._activateCurrentTexture());
-        return DU && !yU && this._bindSamplerUniformToChannel(oU._associatedChannel, this._activeChannel), RU
-      }
-      _bindTexture(UU, oU, yU) {
-        if (void 0 === UU) return;
-        oU && (oU._associatedChannel = UU), this._activeChannel = UU;
-        const qU = oU ? this._getTextureTarget(oU) : this._gl.TEXTURE_2D;
-        this._bindTextureDirectly(qU, oU)
-      }
-      unbindAllTextures() {
-        for (let UU = 0; UU < this._maxSimultaneousTextures; UU++) this._activeChannel = UU, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.Om > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))
-      }
-      setTexture(UU, oU, yU, qU) {
-        void 0 !== UU && (oU && (this._boundUniforms[UU] = oU), this._setTexture(UU, yU))
-      }
-      _bindSamplerUniformToChannel(UU, oU) {
-        const yU = this._boundUniforms[UU];
-        yU && yU._currentState !== oU && (this._gl.uniform1i(yU, oU), yU._currentState = oU)
-      }
-      _getTextureWrapMode(UU) {
-        switch (UU) {
-          case 1:
-            return this._gl.REPEAT;
-          case 0:
-            return this._gl.CLAMP_TO_EDGE;
-          case 2:
-            return this._gl.MIRRORED_REPEAT
-        }
-        return this._gl.REPEAT
-      }
-      _setTexture(UU, oU) {
-        let yU, qU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          RU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (!oU) return null != this._boundTexturesCache[UU] && (this._activeChannel = UU, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.Om > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))), !1;
-        if (oU.video) {
-          this._activeChannel = UU;
-          const yU = oU.getInternalTexture();
-          yU && (yU._associatedChannel = UU), oU.update()
-        } else if (4 === oU.delayLoadState) return oU.delayLoad(), !1;
-        yU = RU ? oU.depthStencilTexture : oU.isReady() ? oU.getInternalTexture() : oU.isCube ? this.emptyCubeTexture : oU.is3D ? this.emptyTexture3D : oU.is2DArray ? this.emptyTexture2DArray : this.emptyTexture, !qU && yU && (yU._associatedChannel = UU);
-        let DU = !0;
-        this._boundTexturesCache[UU] === yU && (qU || this._bindSamplerUniformToChannel(yU._associatedChannel, UU), DU = !1), this._activeChannel = UU;
-        const VU = this._getTextureTarget(yU);
-        if (DU && this._bindTextureDirectly(VU, yU, qU), yU && !yU.isMultiview) {
-          if (yU.isCube && yU._cachedCoordinatesMode !== oU.coordinatesMode) {
-            yU._cachedCoordinatesMode = oU.coordinatesMode;
-            const UU = 3 !== oU.coordinatesMode && 5 !== oU.coordinatesMode ? 1 : 0;
-            oU.wrapU = UU, oU.wrapV = UU
-          }
-          yU._cachedWrapU !== oU.wrapU && (yU._cachedWrapU = oU.wrapU, this._setTextureParameterInteger(VU, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(oU.wrapU), yU)), yU._cachedWrapV !== oU.wrapV && (yU._cachedWrapV = oU.wrapV, this._setTextureParameterInteger(VU, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(oU.wrapV), yU)), yU.is3D && yU._cachedWrapR !== oU.wrapR && (yU._cachedWrapR = oU.wrapR, this._setTextureParameterInteger(VU, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(oU.wrapR), yU)), this._setAnisotropicLevel(VU, yU, oU.anisotropicFilteringLevel)
-        }
-        return !0
-      }
-      setTextureArray(UU, oU, yU, qU) {
-        if (void 0 !== UU && oU) {
-          this._textureUnits && this._textureUnits.length === yU.length || (this._textureUnits = new Int32Array(yU.length));
-          for (let oU = 0; oU < yU.length; oU++) {
-            const qU = yU[oU].getInternalTexture();
-            qU ? (this._textureUnits[oU] = UU + oU, qU._associatedChannel = UU + oU) : this._textureUnits[oU] = -1
-          }
-          this._gl.uniform1iv(oU, this._textureUnits);
-          for (let UU = 0; UU < yU.length; UU++) this._setTexture(this._textureUnits[UU], yU[UU], !0)
-        }
-      }
-      _setAnisotropicLevel(UU, oU, yU) {
-        const qU = this._caps.textureAnisotropicFilterExtension;
-        11 !== oU.samplingMode && 3 !== oU.samplingMode && 2 !== oU.samplingMode && (yU = 1), qU && oU._cachedAnisotropicFilteringLevel !== yU && (this._setTextureParameterFloat(UU, qU.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(yU, this._caps.maxAnisotropy), oU), oU._cachedAnisotropicFilteringLevel = yU)
-      }
-      _setTextureParameterFloat(UU, oU, yU, qU) {
-        this._bindTextureDirectly(UU, qU, !0, !0), this._gl.texParameterf(UU, oU, yU)
-      }
-      _setTextureParameterInteger(UU, oU, yU, qU) {
-        qU && this._bindTextureDirectly(UU, qU, !0, !0), this._gl.texParameteri(UU, oU, yU)
-      }
-      unbindAllAttributes() {
-        if (this._mustWipeVertexAttributes) {
-          this._mustWipeVertexAttributes = !1;
-          for (let UU = 0; UU < this._caps.maxVertexAttribs; UU++) this.disableAttributeByIndex(UU)
-        } else
-          for (let UU = 0, oU = this._vertexAttribArraysEnabled.length; UU < oU; UU++) UU >= this._caps.maxVertexAttribs || !this._vertexAttribArraysEnabled[UU] || this.disableAttributeByIndex(UU)
-      }
-      releaseEffects() {
-        this._compiledEffects = {}, this.onReleaseEffectsObservable.notifyObservers(this)
-      }
-      dispose() {
-        (0, MU.h)() && this._renderingCanvas && (this._renderingCanvas.removeEventListener("webglcontextlost", this._onContextLost), this._onContextRestored && this._renderingCanvas.removeEventListener("webglcontextrestored", this._onContextRestored)), super.dispose(), this._dummyFramebuffer && this._gl.deleteFramebuffer(this._dummyFramebuffer), this.unbindAllAttributes(), this._boundUniforms = {}, this._workingCanvas = null, this._workingContext = null, this._currentBufferPointers.length = 0, this._currentProgram = null, this._creationOptions.loseContextOnDispose && this._gl.getExtension("WEBGL_lose_context")?.loseContext(), (0, RU.w)(this._gl)
-      }
-      attachContextLostEvent(UU) {
-        this._renderingCanvas && this._renderingCanvas.addEventListener("webglcontextlost", UU, !1)
-      }
-      attachContextRestoredEvent(UU) {
-        this._renderingCanvas && this._renderingCanvas.addEventListener("webglcontextrestored", UU, !1)
-      }
-      getError() {
-        return this._gl.getError()
-      }
-      _canRenderToFloatFramebuffer() {
-        return this._webGLVersion > 1 ? this._caps.colorBufferFloat : this._canRenderToFramebuffer(1)
-      }
-      _canRenderToHalfFloatFramebuffer() {
-        return this._webGLVersion > 1 ? this._caps.colorBufferFloat : this._canRenderToFramebuffer(2)
-      }
-      _canRenderToFramebuffer(UU) {
-        const oU = this._gl;
-        for (; oU.getError() !== oU.NO_ERROR;);
-        let yU = !0;
-        const qU = oU.createTexture();
-        oU.bindTexture(oU.TEXTURE_2D, qU), oU.texImage2D(oU.TEXTURE_2D, 0, this._getRGBABufferInternalSizedFormat(UU), 1, 1, 0, oU.RGBA, this._getWebGLTextureType(UU), null), oU.texParameteri(oU.TEXTURE_2D, oU.TEXTURE_MIN_FILTER, oU.NEAREST), oU.texParameteri(oU.TEXTURE_2D, oU.TEXTURE_MAG_FILTER, oU.NEAREST);
-        const RU = oU.createFramebuffer();
-        oU.bindFramebuffer(oU.FRAMEBUFFER, RU), oU.framebufferTexture2D(oU.FRAMEBUFFER, oU.COLOR_ATTACHMENT0, oU.TEXTURE_2D, qU, 0);
-        const DU = oU.checkFramebufferStatus(oU.FRAMEBUFFER);
-        if (yU = yU && DU === oU.FRAMEBUFFER_COMPLETE, yU = yU && oU.getError() === oU.NO_ERROR, yU && (oU.clear(oU.COLOR_BUFFER_BIT), yU = yU && oU.getError() === oU.NO_ERROR), yU) {
-          oU.bindFramebuffer(oU.FRAMEBUFFER, null);
-          const UU = oU.RGBA,
-            qU = oU.UNSIGNED_BYTE,
-            RU = new Uint8Array(4);
-          oU.readPixels(0, 0, 1, 1, UU, qU, RU), yU = yU && oU.getError() === oU.NO_ERROR
-        }
-        for (oU.deleteTexture(qU), oU.deleteFramebuffer(RU), oU.bindFramebuffer(oU.FRAMEBUFFER, null); !yU && oU.getError() !== oU.NO_ERROR;);
-        return yU
-      }
-      _getWebGLTextureType(UU) {
-        if (1 === this._webGLVersion) {
-          switch (UU) {
-            case 1:
-              return this._gl.FLOAT;
-            case 2:
-              return this._gl.HALF_FLOAT_OES;
-            case 0:
-              return this._gl.UNSIGNED_BYTE;
-            case 8:
-              return this._gl.UNSIGNED_SHORT_4_4_4_4;
-            case 9:
-              return this._gl.UNSIGNED_SHORT_5_5_5_1;
-            case 10:
-              return this._gl.UNSIGNED_SHORT_5_6_5
-          }
-          return this._gl.UNSIGNED_BYTE
-        }
-        switch (UU) {
-          case 3:
-            return this._gl.BYTE;
-          case 0:
-            return this._gl.UNSIGNED_BYTE;
-          case 4:
-            return this._gl.SHORT;
-          case 5:
-            return this._gl.UNSIGNED_SHORT;
-          case 6:
-            return this._gl.INT;
-          case 7:
-            return this._gl.UNSIGNED_INT;
-          case 1:
-            return this._gl.FLOAT;
-          case 2:
-            return this._gl.HALF_FLOAT;
-          case 8:
-            return this._gl.UNSIGNED_SHORT_4_4_4_4;
-          case 9:
-            return this._gl.UNSIGNED_SHORT_5_5_5_1;
-          case 10:
-            return this._gl.UNSIGNED_SHORT_5_6_5;
-          case 11:
-            return this._gl.UNSIGNED_INT_2_10_10_10_REV;
-          case 12:
-            return this._gl.UNSIGNED_INT_24_8;
-          case 13:
-            return this._gl.UNSIGNED_INT_10F_11F_11F_REV;
-          case 14:
-            return this._gl.UNSIGNED_INT_5_9_9_9_REV;
-          case 15:
-            return this._gl.FLOAT_32_UNSIGNED_INT_24_8_REV
-        }
-        return this._gl.UNSIGNED_BYTE
-      }
-      _getInternalFormat(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          yU = oU ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA;
-        switch (UU) {
-          case 0:
-            yU = this._gl.ALPHA;
-            break;
-          case 1:
-            yU = this._gl.LUMINANCE;
-            break;
-          case 2:
-            yU = this._gl.LUMINANCE_ALPHA;
-            break;
-          case 6:
-          case 33322:
-          case 36760:
-            yU = this._gl.RED;
-            break;
-          case 7:
-          case 33324:
-          case 36761:
-            yU = this._gl.RG;
-            break;
-          case 4:
-          case 32852:
-          case 36762:
-            yU = oU ? this._glSRGBExtensionValues.SRGB : this._gl.RGB;
-            break;
-          case 5:
-          case 32859:
-          case 36763:
-            yU = oU ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA
-        }
-        if (this._webGLVersion > 1) switch (UU) {
-          case 8:
-            yU = this._gl.RED_INTEGER;
-            break;
-          case 9:
-            yU = this._gl.RG_INTEGER;
-            break;
-          case 10:
-            yU = this._gl.RGB_INTEGER;
-            break;
-          case 11:
-            yU = this._gl.RGBA_INTEGER
-        }
-        return yU
-      }
-      _getRGBABufferInternalSizedFormat(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (1 === this._webGLVersion) {
-          if (void 0 !== oU) switch (oU) {
-            case 0:
-              return this._gl.ALPHA;
-            case 1:
-              return this._gl.LUMINANCE;
-            case 2:
-              return this._gl.LUMINANCE_ALPHA;
-            case 4:
-              return yU ? this._glSRGBExtensionValues.SRGB : this._gl.RGB
-          }
-          return this._gl.RGBA
-        }
-        switch (UU) {
-          case 3:
-            switch (oU) {
-              case 6:
-                return this._gl.R8_SNORM;
-              case 7:
-                return this._gl.RG8_SNORM;
-              case 4:
-                return this._gl.RGB8_SNORM;
-              case 8:
-                return this._gl.R8I;
-              case 9:
-                return this._gl.RG8I;
-              case 10:
-                return this._gl.RGB8I;
-              case 11:
-                return this._gl.RGBA8I;
-              default:
-                return this._gl.RGBA8_SNORM
-            }
-          case 0:
-            switch (oU) {
-              case 6:
-                return this._gl.R8;
-              case 7:
-                return this._gl.RG8;
-              case 4:
-                return yU ? this._glSRGBExtensionValues.SRGB8 : this._gl.RGB8;
-              case 5:
-                return yU ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8;
-              case 8:
-                return this._gl.R8UI;
-              case 9:
-                return this._gl.RG8UI;
-              case 10:
-                return this._gl.RGB8UI;
-              case 11:
-                return this._gl.RGBA8UI;
-              case 0:
-                return this._gl.ALPHA;
-              case 1:
-                return this._gl.LUMINANCE;
-              case 2:
-                return this._gl.LUMINANCE_ALPHA;
-              default:
-                return this._gl.RGBA8
-            }
-          case 4:
-            switch (oU) {
-              case 8:
-                return this._gl.R16I;
-              case 36760:
-                return this._gl.R16_SNORM_EXT;
-              case 36761:
-                return this._gl.RG16_SNORM_EXT;
-              case 36762:
-                return this._gl.RGB16_SNORM_EXT;
-              case 36763:
-                return this._gl.RGBA16_SNORM_EXT;
-              case 9:
-                return this._gl.RG16I;
-              case 10:
-                return this._gl.RGB16I;
-              default:
-                return this._gl.RGBA16I
-            }
-          case 5:
-            switch (oU) {
-              case 8:
-                return this._gl.R16UI;
-              case 33322:
-                return this._gl.R16_EXT;
-              case 33324:
-                return this._gl.RG16_EXT;
-              case 32852:
-                return this._gl.RGB16_EXT;
-              case 32859:
-                return this._gl.RGBA16_EXT;
-              case 9:
-                return this._gl.RG16UI;
-              case 10:
-                return this._gl.RGB16UI;
-              default:
-                return this._gl.RGBA16UI
-            }
-          case 6:
-            switch (oU) {
-              case 8:
-                return this._gl.R32I;
-              case 9:
-                return this._gl.RG32I;
-              case 10:
-                return this._gl.RGB32I;
-              default:
-                return this._gl.RGBA32I
-            }
-          case 7:
-            switch (oU) {
-              case 8:
-                return this._gl.R32UI;
-              case 9:
-                return this._gl.RG32UI;
-              case 10:
-                return this._gl.RGB32UI;
-              default:
-                return this._gl.RGBA32UI
-            }
-          case 1:
-            switch (oU) {
-              case 6:
-                return this._gl.R32F;
-              case 7:
-                return this._gl.RG32F;
-              case 4:
-                return this._gl.RGB32F;
-              default:
-                return this._gl.RGBA32F
-            }
-          case 2:
-            switch (oU) {
-              case 6:
-                return this._gl.R16F;
-              case 7:
-                return this._gl.RG16F;
-              case 4:
-                return this._gl.RGB16F;
-              default:
-                return this._gl.RGBA16F
-            }
-          case 10:
-            return this._gl.RGB565;
-          case 13:
-            return this._gl.R11F_G11F_B10F;
-          case 14:
-            return this._gl.RGB9_E5;
-          case 8:
-            return this._gl.RGBA4;
-          case 9:
-            return this._gl.RGB5_A1;
-          case 11:
-            switch (oU) {
-              case 5:
-              default:
-                return this._gl.RGB10_A2;
-              case 11:
-                return this._gl.RGB10_A2UI
-            }
-        }
-        return yU ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8
-      }
-      readPixels(UU, oU, yU, qU) {
-        let RU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          DU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        const MU = RU ? 4 : 3,
-          ZU = RU ? this._gl.RGBA : this._gl.RGB,
-          nU = yU * qU * MU;
-        if (VU) {
-          if (VU.length < nU) return kU.d.Error(`Data buffer is too small to store the read pixels (${VU.length} should be more than ${nU})`), Promise.resolve(VU)
-        } else VU = new Uint8Array(nU);
-        return DU && this.flushFramebuffer(), this._gl.readPixels(UU, oU, yU, qU, ZU, this._gl.UNSIGNED_BYTE, VU), Promise.resolve(VU)
-      }
-      static get IsSupportedAsync() {
-        return Promise.resolve(this.isSupported())
-      }
-      static get IsSupported() {
-        return this.isSupported()
-      }
-      static isSupported() {
-        if (null !== this._HasMajorPerformanceCaveat) return !this._HasMajorPerformanceCaveat;
-        if (null === this._IsSupported) try {
-          const UU = DU.d._CreateCanvas(1, 1),
-            oU = UU.getContext("webgl") || UU.getContext("experimental-webgl");
-          this._IsSupported = null != oU && !!globalThis.WebGLRenderingContext
-        } catch (UU) {
-          this._IsSupported = !1
-        }
-        return this._IsSupported
-      }
-      static get HasMajorPerformanceCaveat() {
-        if (null === this._HasMajorPerformanceCaveat) try {
-          const UU = DU.d._CreateCanvas(1, 1),
-            oU = UU.getContext("webgl", {
-              failIfMajorPerformanceCaveat: !0
-            }) || UU.getContext("experimental-webgl", {
-              failIfMajorPerformanceCaveat: !0
-            });
-          this._HasMajorPerformanceCaveat = !oU
-        } catch (UU) {
-          this._HasMajorPerformanceCaveat = !1
-        }
-        return this._HasMajorPerformanceCaveat
-      }
-    }
-    lU._TempClearColorUint32 = new Uint32Array(4), lU._TempClearColorInt32 = new Int32Array(4), lU._TempClearColorFloat32 = new Float32Array(4), lU.ExceptionList = [{
-      key: "Chrome/63.0",
-      capture: "63\\.0\\.3239\\.(\\d+)",
-      captureConstraint: 108,
-      targets: ["uniformBuffer"]
-    }, {
-      key: "Firefox/58",
-      capture: null,
-      captureConstraint: null,
-      targets: ["uniformBuffer"]
-    }, {
-      key: "Firefox/59",
-      capture: null,
-      captureConstraint: null,
-      targets: ["uniformBuffer"]
-    }, {
-      key: "Chrome/72.+?Mobile",
-      capture: null,
-      captureConstraint: null,
-      targets: ["vao"]
-    }, {
-      key: "Chrome/73.+?Mobile",
-      capture: null,
-      captureConstraint: null,
-      targets: ["vao"]
-    }, {
-      key: "Chrome/74.+?Mobile",
-      capture: null,
-      captureConstraint: null,
-      targets: ["vao"]
-    }, {
-      key: "Mac OS.+Chrome/71",
-      capture: null,
-      captureConstraint: null,
-      targets: ["vao"]
-    }, {
-      key: "Mac OS.+Chrome/72",
-      capture: null,
-      captureConstraint: null,
-      targets: ["vao"]
-    }, {
-      key: "Mac OS.+Chrome",
-      capture: null,
-      captureConstraint: null,
-      targets: ["uniformBuffer"]
-    }, {
-      key: "Chrome/12\\d\\..+?Mobile",
-      capture: null,
-      captureConstraint: null,
-      targets: ["uniformBuffer"]
-    }, {
-      key: ".*AppleWebKit.*(15.4).*Safari",
-      capture: null,
-      captureConstraint: null,
-      targets: ["antialias", "maxMSAASamples"]
-    }, {
-      key: ".*(15.4).*AppleWebKit.*Safari",
-      capture: null,
-      captureConstraint: null,
-      targets: ["antialias", "maxMSAASamples"]
-    }], lU._ConcatenateShader = CU.c, lU._IsSupported = null, lU._HasMajorPerformanceCaveat = null
-  },
-  43565: (UU, oU, yU) => {
-    var qU;
-    yU.d(oU, {
-        e: () => RU
-      }),
-      function(UU) {
-        UU[UU.PointerMove = 0] = "PointerMove", UU[UU.PointerDown = 1] = "PointerDown", UU[UU.PointerUp = 2] = "PointerUp"
-      }(qU || (qU = {}));
-    class RU {}
-    RU.DOM_DELTA_PIXEL = 0, RU.DOM_DELTA_LINE = 1, RU.DOM_DELTA_PAGE = 2
-  },
-  43562: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      i: () => DU,
-      k: () => RU
-    });
-    class qU {}
-    qU.KEYDOWN = 1, qU.KEYUP = 2;
-    class RU {
-      constructor(UU, oU) {
-        this.type = UU, this.event = oU
-      }
-    }
-    class DU extends RU {
-      get skipOnPointerObservable() {
-        return this.skipOnKeyboardObservable
-      }
-      set skipOnPointerObservable(UU) {
-        this.skipOnKeyboardObservable = UU
-      }
-      constructor(UU, oU) {
-        super(UU, oU), this.type = UU, this.event = oU, this.skipOnKeyboardObservable = !1
-      }
-    }
-  },
-  43555: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => RU,
-      c: () => VU,
-      g: () => kU
-    });
-    var qU = yU(39975);
-    class RU {}
-    RU.POINTERDOWN = 1, RU.POINTERUP = 2, RU.POINTERMOVE = 4, RU.POINTERWHEEL = 8, RU.POINTERPICK = 16, RU.POINTERTAP = 32, RU.POINTERDOUBLETAP = 64;
-    class DU {
-      constructor(UU, oU) {
-        this.type = UU, this.event = oU
-      }
-    }
-    class VU extends DU {
-      constructor(UU, oU, yU, RU) {
-        super(UU, oU), this.ray = null, this.originalPickingInfo = null, this.skipOnPointerObservable = !1, this.localPosition = new qU.p(yU, RU)
-      }
-    }
-    class kU extends DU {
-      get pickInfo() {
-        return this._pickInfo || this._generatePickInfo(), this._pickInfo
-      }
-      constructor(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        super(UU, oU), this._pickInfo = yU, this._inputManager = qU
-      }
-      _generatePickInfo() {
-        this._inputManager && (this._pickInfo = this._inputManager._pickMove(this.event), this._inputManager._setRayOnPointerInfo(this._pickInfo, this.event), this._inputManager = null)
-      }
-    }
-  },
-  43571: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => qU
-    });
-    class qU {
-      static CompareLightsPriority(UU, oU) {
-        return UU.shadowEnabled !== oU.shadowEnabled ? (oU.shadowEnabled ? 1 : 0) - (UU.shadowEnabled ? 1 : 0) : oU.renderPriority - UU.renderPriority
-      }
-    }
-    qU.FALLOFF_DEFAULT = 0, qU.FALLOFF_PHYSICAL = 1, qU.FALLOFF_GLTF = 2, qU.FALLOFF_STANDARD = 3, qU.LIGHTMAP_DEFAULT = 0, qU.LIGHTMAP_SPECULAR = 1, qU.LIGHTMAP_SHADOWSONLY = 2, qU.INTENSITYMODE_AUTOMATIC = 0, qU.INTENSITYMODE_LUMINOUSPOWER = 1, qU.INTENSITYMODE_LUMINOUSINTENSITY = 2, qU.INTENSITYMODE_ILLUMINANCE = 3, qU.INTENSITYMODE_LUMINANCE = 4, qU.LIGHTTYPEID_POINTLIGHT = 0, qU.LIGHTTYPEID_DIRECTIONALLIGHT = 1, qU.LIGHTTYPEID_SPOTLIGHT = 2, qU.LIGHTTYPEID_HEMISPHERICLIGHT = 3, qU.LIGHTTYPEID_RECT_AREALIGHT = 4, qU.LIGHTTYPEID_CLUSTERED_CONTAINER = 5
-  },
-  43224: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU
-    });
-    var qU, RU = yU(40003),
-      DU = yU(43228);
-    ! function(UU) {
-      UU[UU.Unknown = 0] = "Unknown", UU[UU.Url = 1] = "Url", UU[UU.Temp = 2] = "Temp", UU[UU.Raw = 3] = "Raw", UU[UU.Dynamic = 4] = "Dynamic", UU[UU.RenderTarget = 5] = "RenderTarget", UU[UU.MultiRenderTarget = 6] = "MultiRenderTarget", UU[UU.Cube = 7] = "Cube", UU[UU.CubeRaw = 8] = "CubeRaw", UU[UU.CubePrefiltered = 9] = "CubePrefiltered", UU[UU.Raw3D = 10] = "Raw3D", UU[UU.Raw2DArray = 11] = "Raw2DArray", UU[UU.DepthStencil = 12] = "DepthStencil", UU[UU.CubeRawRGBD = 13] = "CubeRawRGBD", UU[UU.Depth = 14] = "Depth", UU[UU.External = 15] = "External"
-    }(qU || (qU = {}));
-    class VU extends DU.e {
-      get useMipMaps() {
-        return null === this._useMipMaps ? this.generateMipMaps : this._useMipMaps
-      }
-      set useMipMaps(UU) {
-        this._useMipMaps = UU
-      }
-      get uniqueId() {
-        return this._uniqueId
-      }
-      _setUniqueId(UU) {
-        this._uniqueId = UU
-      }
-      Ep() {
-        return this._engine
-      }
-      get source() {
-        return this._source
-      }
-      constructor(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(), this.isReady = !1, this.isCube = !1, this.is3D = !1, this.is2DArray = !1, this.isMultiview = !1, this.url = "", this.generateMipMaps = !1, this._useMipMaps = null, this.mipLevelCount = 1, this.samples = 0, this.type = -1, this.format = -1, this.onLoadedObservable = new RU.e, this.onErrorObservable = new RU.e, this.onRebuildCallback = null, this.width = 0, this.height = 0, this.depth = 0, this.baseWidth = 0, this.baseHeight = 0, this.baseDepth = 0, this.invertY = !1, this._invertVScale = !1, this._associatedChannel = -1, this._source = 0, this._buffer = null, this._bufferView = null, this._bufferViewArray = null, this._bufferViewArrayArray = null, this._size = 0, this._extension = "", this._files = null, this._workingCanvas = null, this._workingContext = null, this._cachedCoordinatesMode = null, this._isDisabled = !1, this._compression = null, this._sphericalPolynomial = null, this._sphericalPolynomialPromise = null, this._sphericalPolynomialComputed = !1, this._lodGenerationScale = 0, this._lodGenerationOffset = 0, this._useSRGBBuffer = !1, this._creationFlags = 0, this._lodTextureHigh = null, this._lodTextureMid = null, this._lodTextureLow = null, this._isRGBD = !1, this._linearSpecularLOD = !1, this._irradianceTexture = null, this._hardwareTexture = null, this._maxLodLevel = null, this._references = 1, this._gammaSpace = null, this._premulAlpha = !1, this._dynamicTextureSource = null, this._autoMSAAManagement = !1, this._engine = UU, this._source = oU, this._uniqueId = VU._Counter++, yU || (this._hardwareTexture = UU._createHardwareTexture())
-      }
-      incrementReferences() {
-        this._references++
-      }
-      updateSize(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-        this._engine.updateTextureDimensions(this, UU, oU, yU), this.width = UU, this.height = oU, this.depth = yU, this.baseWidth = UU, this.baseHeight = oU, this.baseDepth = yU, this._size = UU * oU * yU
-      }
-      _rebuild() {
-        if (this.isReady = !1, this._cachedCoordinatesMode = null, this._cachedWrapU = null, this._cachedWrapV = null, this._cachedWrapR = null, this._cachedAnisotropicFilteringLevel = null, this.onRebuildCallback) {
-          const UU = this.onRebuildCallback(this),
-            oU = oU => {
-              oU._swapAndDie(this, !1), this.isReady = UU.isReady
-            };
-          return void(UU.isAsync ? UU.proxy.then(oU) : oU(UU.proxy))
-        }
-        let UU;
-        switch (this.source) {
-          case 2:
-          case 12:
-          case 14:
-          case 15:
-            break;
-          case 1:
-            return void(UU = this._engine.createTexture(this._originalUrl ?? this.url, !this.generateMipMaps, this.invertY, null, this.samplingMode, (UU => {
-              UU._swapAndDie(this, !1), this.isReady = !0
-            }), null, this._buffer, void 0, this.format, this._extension, void 0, void 0, void 0, this._useSRGBBuffer));
-          case 3:
-            if (UU = this._engine.createRawTexture(this._bufferView, this.baseWidth, this.baseHeight, this.format, this.generateMipMaps, this.invertY, this.samplingMode, this._compression, this.type, this._creationFlags, this._useSRGBBuffer, this.mipLevelCount), UU._swapAndDie(this, !1), this._bufferViewArray)
-              for (let UU = 0; UU < this._bufferViewArray.length; UU++) {
-                const oU = this._bufferViewArray[UU];
-                oU && this._engine.updateRawTexture(this, oU, this.format, this.invertY, this._compression, this.type, this._useSRGBBuffer, UU)
-              }
-            this.isReady = !0;
-            break;
-          case 10:
-            UU = this._engine.createRawTexture3D(this._bufferView, this.baseWidth, this.baseHeight, this.baseDepth, this.format, this.generateMipMaps, this.invertY, this.samplingMode, this._compression, this.type), UU._swapAndDie(this, !1), this.isReady = !0;
-            break;
-          case 11:
-            if (UU = this._engine.createRawTexture2DArray(this._bufferView, this.baseWidth, this.baseHeight, this.baseDepth, this.format, this.generateMipMaps, this.invertY, this.samplingMode, this._compression, this.type, this._creationFlags, this.mipLevelCount), UU._swapAndDie(this, !1), this._bufferViewArray)
-              for (let UU = 0; UU < this._bufferViewArray.length; UU++) {
-                const oU = this._bufferViewArray[UU];
-                oU && this._engine.updateRawTexture2DArray(this, oU, this.format, this.invertY, this._compression, this.type, UU)
-              }
-            this.isReady = !0;
-            break;
-          case 4:
-            UU = this._engine.createDynamicTexture(this.baseWidth, this.baseHeight, this.generateMipMaps, this.samplingMode), UU._swapAndDie(this, !1), this._dynamicTextureSource && this._engine.updateDynamicTexture(this, this._dynamicTextureSource, this.invertY, this._premulAlpha, this.format, !0);
-            break;
-          case 7:
-            return void(UU = this._engine.createCubeTexture(this.url, null, this._files, !this.generateMipMaps, (() => {
-              UU._swapAndDie(this, !1), this.isReady = !0
-            }), null, this.format, this._extension, !1, 0, 0, null, void 0, this._useSRGBBuffer, ArrayBuffer.isView(this._buffer) ? this._buffer : null));
-          case 8:
-            UU = this._engine.createRawCubeTexture(this._bufferViewArray, this.width, this._originalFormat ?? this.format, this.type, this.generateMipMaps, this.invertY, this.samplingMode, this._compression), UU._swapAndDie(this, !1), this.isReady = !0;
-            break;
-          case 13:
-            return;
-          case 9:
-            return UU = this._engine.createPrefilteredCubeTexture(this.url, null, this._lodGenerationScale, this._lodGenerationOffset, (UU => {
-              UU && UU._swapAndDie(this, !1), this.isReady = !0
-            }), null, this.format, this._extension, void 0, ArrayBuffer.isView(this._buffer) ? this._buffer : null), void(UU._sphericalPolynomial = this._sphericalPolynomial)
-        }
-      }
-      _swapAndDie(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._hardwareTexture?.setUsage(UU._source, this.generateMipMaps, this.is2DArray, this.isCube, this.is3D, this.width, this.height, this.depth), UU._hardwareTexture = this._hardwareTexture, UU._setUniqueId(VU._Counter++), oU && (UU._isRGBD = this._isRGBD), this._lodTextureHigh && (UU._lodTextureHigh && UU._lodTextureHigh.dispose(), UU._lodTextureHigh = this._lodTextureHigh), this._lodTextureMid && (UU._lodTextureMid && UU._lodTextureMid.dispose(), UU._lodTextureMid = this._lodTextureMid), this._lodTextureLow && (UU._lodTextureLow && UU._lodTextureLow.dispose(), UU._lodTextureLow = this._lodTextureLow), this._irradianceTexture && (UU._irradianceTexture && UU._irradianceTexture.dispose(), UU._irradianceTexture = this._irradianceTexture);
-        const yU = this._engine.getLoadedTexturesCache();
-        let qU = yU.indexOf(this); - 1 !== qU && yU.splice(qU, 1), qU = yU.indexOf(UU), -1 === qU && yU.push(UU)
-      }
-      dispose() {
-        this._references--, 0 === this._references && (this.onLoadedObservable.clear(), this.onErrorObservable.clear(), this._engine._releaseTexture(this), this._hardwareTexture = null, this._dynamicTextureSource = null)
-      }
-    }
-    VU._Counter = 0
-  },
-  43331: (UU, oU, yU) => {
-    function qU(UU) {
-      return 13 === UU || 14 === UU || 15 === UU || 16 === UU || 17 === UU || 18 === UU || 19 === UU
-    }
-
-    function RU(UU) {
-      return 8 === UU || 9 === UU || 10 === UU || 11 === UU
-    }
-
-    function DU(UU) {
-      return 0 === UU || 5 === UU || 7 === UU || 11 === UU
-    }
-
-    function VU(UU) {
-      return 13 === UU || 17 === UU || 18 === UU || 19 === UU
-    }
-    yU.d(oU, {
-      b: () => VU,
-      e: () => qU,
-      i: () => RU,
-      m: () => DU
-    })
-  },
-  43228: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU
-    });
-    class qU {
-      get wrapU() {
-        return this._cachedWrapU
-      }
-      set wrapU(UU) {
-        this._cachedWrapU = UU
-      }
-      get wrapV() {
-        return this._cachedWrapV
-      }
-      set wrapV(UU) {
-        this._cachedWrapV = UU
-      }
-      get wrapR() {
-        return this._cachedWrapR
-      }
-      set wrapR(UU) {
-        this._cachedWrapR = UU
-      }
-      get anisotropicFilteringLevel() {
-        return this._cachedAnisotropicFilteringLevel
-      }
-      set anisotropicFilteringLevel(UU) {
-        this._cachedAnisotropicFilteringLevel = UU
-      }
-      get comparisonFunction() {
-        return this._comparisonFunction
-      }
-      set comparisonFunction(UU) {
-        this._comparisonFunction = UU
-      }
-      get useMipMaps() {
-        return this._useMipMaps
-      }
-      set useMipMaps(UU) {
-        this._useMipMaps = UU
-      }
-      constructor() {
-        this.samplingMode = -1, this._useMipMaps = !0, this._cachedWrapU = null, this._cachedWrapV = null, this._cachedWrapR = null, this._cachedAnisotropicFilteringLevel = null, this._comparisonFunction = 0
-      }
-      setParameters() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2,
-          DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return this._cachedWrapU = UU, this._cachedWrapV = oU, this._cachedWrapR = yU, this._cachedAnisotropicFilteringLevel = qU, this.samplingMode = RU, this._comparisonFunction = DU, this
-      }
-      compareSampler(UU) {
-        return this._cachedWrapU === UU._cachedWrapU && this._cachedWrapV === UU._cachedWrapV && this._cachedWrapR === UU._cachedWrapR && this._cachedAnisotropicFilteringLevel === UU._cachedAnisotropicFilteringLevel && this.samplingMode === UU.samplingMode && this._comparisonFunction === UU._comparisonFunction && this._useMipMaps === UU._useMipMaps
-      }
-    }
-  },
-  43509: (UU, oU, yU) => {
-    function qU(UU) {
-      UU.push("vCameraColorCurveNeutral", "vCameraColorCurvePositive", "vCameraColorCurveNegative")
-    }
-    yU.d(oU, {
-      b: () => qU
-    })
-  },
-  43297: (UU, oU, yU) => {
-    function qU(UU) {
-      return void 0 === UU.getPipelineContext
-    }
-    yU.d(oU, {
-      b: () => qU
-    })
-  },
-  43693: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU
-    });
-    var qU = yU(43272);
-    class RU {
-      static GetEffect(UU) {
-        return void 0 === UU.getPipelineContext ? UU.effect : UU
-      }
-      constructor(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._wasPreviouslyReady = !1, this._forceRebindOnNextCall = !0, this._wasPreviouslyUsingInstances = null, this.effect = null, this.defines = null, this.drawContext = UU.createDrawContext(), oU && (this.materialContext = UU.createMaterialContext())
-      }
-      setEffect(UU, oU) {
-        let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        yU || this.effect === UU || this.drawContext?._releaseUniformBufferSlots?.(), this.effect = UU, void 0 !== oU && (this.defines = oU), yU && this.drawContext?.reset()
-      }
-      dispose() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (this.effect) {
-          const oU = this.effect;
-          UU ? oU.dispose() : qU.b.SetImmediate((() => {
-            oU.Ep().onEndFrameObservable.addOnce((() => {
-              oU.dispose()
-            }))
-          })), this.effect = null
-        }
-        this.drawContext?.dispose()
-      }
-    }
-  },
-  43247: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => TU,
-      f: () => PU,
-      i: () => ZU,
-      j: () => nU
-    });
-    var qU = yU(43250),
-      RU = yU(43255),
-      DU = yU(43243),
-      VU = yU(41680),
-      kU = yU(43265),
-      MU = yU(43259);
-
-    function ZU(UU, oU) {
-      return (0, RU.A)(oU).cachedPipelines[UU]
-    }
-
-    function nU(UU) {
-      const oU = UU._name,
-        yU = UU.context;
-      if (oU && yU) {
-        const UU = (0, RU.A)(yU),
-          qU = UU.cachedPipelines[oU];
-        qU?.dispose(), delete UU.cachedPipelines[oU]
-      }
-    }
-
-    function TU(UU, oU, yU, RU, DU, VU, MU) {
-      let ZU, nU;
-      const TU = (0, qU.h)() ? VU?.getHostDocument() : null;
-      ZU = "string" === typeof oU ? oU : "string" === typeof oU.vertexSource ? "source:" + oU.vertexSource : "string" === typeof oU.vertexElement ? TU?.getElementById(oU.vertexElement) || oU.vertexElement : oU.vertex || oU, nU = "string" === typeof oU ? oU : "string" === typeof oU.fragmentSource ? "source:" + oU.fragmentSource : "string" === typeof oU.fragmentElement ? TU?.getElementById(oU.fragmentElement) || oU.fragmentElement : oU.fragment || oU;
-      const PU = [void 0, void 0],
-        pU = () => {
-          if (PU[0] && PU[1]) {
-            const [qU, ZU] = PU;
-            (0, kU.g)(UU), (0, kU.i)(qU, UU, ((qU, nU) => {
-              MU && (MU._vertexSourceCodeBeforeMigration = nU), yU && (qU = yU("vertex", qU)), UU.isFragment = !0, (0, kU.i)(ZU, UU, ((VU, ZU) => {
-                MU && (MU._fragmentSourceCodeBeforeMigration = ZU), yU && (VU = yU("fragment", VU));
-                const nU = (0, kU.c)(qU, VU, UU);
-                UU = null;
-                const TU = function(UU, oU, yU, qU) {
-                  if (yU) {
-                    return {
-                      vertexSourceCode: (1 === qU ? "//" : "") + "#define SHADER_NAME vertex:" + (yU.vertexElement || yU.vertex || yU.spectorName || yU) + "\n" + UU,
-                      fragmentSourceCode: (1 === qU ? "//" : "") + "#define SHADER_NAME fragment:" + (yU.fragmentElement || yU.fragment || yU.spectorName || yU) + "\n" + oU
-                    }
-                  }
-                  return {
-                    vertexSourceCode: UU,
-                    fragmentSourceCode: oU
-                  }
-                }(nU.vertexCode, nU.fragmentCode, oU, DU);
-                RU?.(TU.vertexSourceCode, TU.fragmentSourceCode)
-              }), VU)
-            }), VU)
-          }
-        };
-      hU(ZU, "Vertex", "", (UU => {
-        MU && (MU._rawVertexSourceCode = UU), PU[0] = UU, pU()
-      }), DU), hU(nU, "Fragment", "Pixel", (UU => {
-        MU && (MU._rawFragmentSourceCode = UU), PU[1] = UU, pU()
-      }), DU)
-    }
-
-    function hU(UU, oU, yU, RU, VU, kU) {
-      if ("undefined" !== typeof HTMLElement && UU instanceof HTMLElement) {
-        return void RU((0, qU.b)(UU))
-      }
-      if ("source:" === UU.substring(0, 7)) return void RU(UU.substring(7));
-      if ("base64:" === UU.substring(0, 7)) {
-        return void RU(window.atob(UU.substring(7)))
-      }
-      const ZU = DU.c.GetShadersStore(VU);
-      if (ZU[UU + oU + "Shader"]) return void RU(ZU[UU + oU + "Shader"]);
-      if (yU && ZU[UU + yU + "Shader"]) return void RU(ZU[UU + yU + "Shader"]);
-      let nU;
-      if (nU = "." === UU[0] || "/" === UU[0] || UU.indexOf("http") > -1 ? UU : DU.c.GetShadersRepository(VU) + UU, !(kU = kU || MU.j)) throw new Error("loadFileInjection is not defined");
-      kU(nU + "." + oU.toLowerCase() + ".fx", RU)
-    }
-    const PU = (UU, oU, yU, qU) => {
-      try {
-        const DU = UU.context ? (0, RU.A)(UU.context) : null;
-        DU && (DU.disableParallelShaderCompile = UU.disableParallelCompilation);
-        const VU = UU.existingPipelineContext || oU(UU.shaderProcessingContext);
-        return VU._name = UU.name, UU.name && DU && (DU.cachedPipelines[UU.name] = VU), yU(VU, UU.vertex, UU.fragment, !!UU.createAsRaw, "", "", UU.rebuildRebind, UU.defines, UU.transformFeedbackVaryings, "", (() => {
-          qU(VU, (() => {
-            UU.onRenderingStateCompiled?.(VU)
-          }))
-        })), VU
-      } catch (DU) {
-        throw VU.d.Error("Error compiling effect"), DU
-      }
-    }
-  },
-  43240: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => MU
-    });
-    var qU = yU(40003),
-      RU = yU(41680),
-      DU = yU(43243),
-      VU = yU(43247),
-      kU = yU(43272);
-    class MU {
-      static get ShadersRepository() {
-        return DU.c.ShadersRepository
-      }
-      static set ShadersRepository(UU) {
-        DU.c.ShadersRepository = UU
-      }
-      get FQ() {
-        return this._isDisposed
-      }
-      get onBindObservable() {
-        return this._onBindObservable || (this._onBindObservable = new qU.e), this._onBindObservable
-      }
-      get shaderLanguage() {
-        return this._shaderLanguage
-      }
-      constructor(UU, oU, yU) {
-        let RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          DU = arguments.length > 4 ? arguments[4] : void 0,
-          kU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          ZU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          nU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-          TU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-          hU = arguments.length > 9 ? arguments[9] : void 0,
-          PU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : "",
-          pU = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 0,
-          mU = arguments.length > 12 ? arguments[12] : void 0;
-        this.defines = "", this.onCompiled = null, this.onError = null, this.onBind = null, this.uniqueId = 0, this.onCompileObservable = new qU.e, this.onErrorObservable = new qU.e, this._onBindObservable = null, this._isDisposed = !1, this._refCount = 1, this._bonesComputationForcedToCPU = !1, this._uniformBuffersNames = {}, this._multiTarget = !1, this._samplers = {}, this._isReady = !1, this._compilationError = "", this._allFallbacksProcessed = !1, this._uniforms = {}, this._key = "", this._fallbacks = null, this._vertexSourceCodeOverride = "", this._fragmentSourceCodeOverride = "", this._transformFeedbackVaryings = null, this._disableParallelShaderCompilation = !1, this._pipelineContext = null, this._vertexSourceCode = "", this._fragmentSourceCode = "", this._vertexSourceCodeBeforeMigration = "", this._fragmentSourceCodeBeforeMigration = "", this._rawVertexSourceCode = "", this._rawFragmentSourceCode = "", this._processCodeAfterIncludes = void 0, this._processFinalCode = null, this._onReleaseEffectsObserver = null, this.name = UU, this._key = PU;
-        const CU = this._key.replace(/\r/g, "").replace(/\n/g, "|");
-        let wU;
-        if (oU.attributes) {
-          const UU = oU;
-          if (this._engine = yU, this._attributesNames = UU.attributes, this._uniformsNames = UU.uniformsNames.concat(UU.samplers), this._samplerList = UU.samplers.slice(), this.defines = UU.defines, this.onError = UU.onError, this.onCompiled = UU.onCompiled, this._fallbacks = UU.fallbacks, this._indexParameters = UU.indexParameters, this._transformFeedbackVaryings = UU.transformFeedbackVaryings || null, this._multiTarget = !!UU.multiTarget, this._shaderLanguage = UU.shaderLanguage ?? 0, this._disableParallelShaderCompilation = !!UU.disableParallelShaderCompilation, UU.uniformBuffersNames) {
-            this._uniformBuffersNamesList = UU.uniformBuffersNames.slice();
-            for (let oU = 0; oU < UU.uniformBuffersNames.length; oU++) this._uniformBuffersNames[UU.uniformBuffersNames[oU]] = oU
-          }
-          this._processFinalCode = UU.processFinalCode ?? null, this._processCodeAfterIncludes = UU.processCodeAfterIncludes ?? void 0, mU = UU.extraInitializationsAsync, wU = UU.existingPipelineContext
-        } else this._engine = DU, this.defines = null == kU ? "" : kU, this._uniformsNames = yU.concat(RU), this._samplerList = RU ? RU.slice() : [], this._attributesNames = oU, this._uniformBuffersNamesList = [], this._shaderLanguage = pU, this.onError = TU, this.onCompiled = nU, this._indexParameters = hU, this._fallbacks = ZU;
-        "WEBGL2" === this._engine.shaderPlatformName && (wU = (0, VU.i)(CU, this._engine._gl) ?? wU), this._attributeLocationByName = {}, this.uniqueId = MU._UniqueIdSeed++, wU ? (this._pipelineContext = wU, this._pipelineContext.setEngine(this._engine), this._onRenderingStateCompiled(this._pipelineContext), this._pipelineContext.program && (this._pipelineContext.program.__SPECTOR_rebuildProgram = this._rebuildProgram.bind(this))) : this._processShaderCodeAsync(null, !1, null, mU).catch((UU => {
-          const oU = UU?.message ?? String(UU),
-            yU = new Error(`Effect async shader preparation failed for "${String(this.name)}": ${oU}`);
-          UU && "string" === typeof UU.stack && (yU.stack = `${yU.message}\nCaused by: ${UU.stack}`), this._processCompilationErrors(yU)
-        })), this._onReleaseEffectsObserver = this._engine.onReleaseEffectsObservable.addOnce((() => {
-          this._onReleaseEffectsObserver = null, this.FQ || this.dispose(!0)
-        }))
-      }
-      async _processShaderCodeAsync() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          qU = arguments.length > 3 ? arguments[3] : void 0;
-        qU && await qU(), this._processingContext = yU || this._engine._getShaderProcessingContext(this._shaderLanguage, !1);
-        const RU = {
-          defines: this.defines.split("\n"),
-          indexParameters: this._indexParameters,
-          isFragment: !1,
-          shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
-          processor: UU ?? this._engine._getShaderProcessor(this._shaderLanguage),
-          supportsUniformBuffers: this._engine.supportsUniformBuffers,
-          shadersRepository: DU.c.GetShadersRepository(this._shaderLanguage),
-          includesShadersStore: DU.c.GetIncludesShadersStore(this._shaderLanguage),
-          version: (100 * this._engine.version).toString(),
-          platformName: this._engine.shaderPlatformName,
-          processingContext: this._processingContext,
-          isNDCHalfZRange: this._engine.isNDCHalfZRange,
-          tVU: this._engine.tVU,
-          processCodeAfterIncludes: this._processCodeAfterIncludes
-        };
-        (0, VU.e)(RU, this.name, this._processFinalCode, ((UU, yU) => {
-          this._vertexSourceCode = UU, this._fragmentSourceCode = yU, this._prepareEffect(oU)
-        }), this._shaderLanguage, this._engine, this)
-      }
-      get key() {
-        return this._key
-      }
-      isReady() {
-        try {
-          return this._isReadyInternal()
-        } catch {
-          return !1
-        }
-      }
-      _isReadyInternal() {
-        return !!this._engine.FQ || (!!this._isReady || !!this._pipelineContext && this._pipelineContext.isReady)
-      }
-      Ep() {
-        return this._engine
-      }
-      getPipelineContext() {
-        return this._pipelineContext
-      }
-      getAttributesNames() {
-        return this._attributesNames
-      }
-      getAttributeLocation(UU) {
-        return this._attributes[UU]
-      }
-      getAttributeLocationByName(UU) {
-        return this._attributeLocationByName[UU]
-      }
-      getAttributesCount() {
-        return this._attributes.length
-      }
-      getUniformIndex(UU) {
-        return this._uniformsNames.indexOf(UU)
-      }
-      getUniform(UU) {
-        return this._uniforms[UU]
-      }
-      getSamplers() {
-        return this._samplerList
-      }
-      getUniformNames() {
-        return this._uniformsNames
-      }
-      getUniformBuffersNames() {
-        return this._uniformBuffersNamesList
-      }
-      getIndexParameters() {
-        return this._indexParameters
-      }
-      getCompilationError() {
-        return this._compilationError
-      }
-      allFallbacksProcessed() {
-        return this._allFallbacksProcessed
-      }
-      async whenCompiledAsync() {
-        return await new Promise((UU => {
-          this.executeWhenCompiled(UU)
-        }))
-      }
-      executeWhenCompiled(UU) {
-        this.isReady() ? UU(this) : (this.onCompileObservable.add((oU => {
-          UU(oU)
-        })), this._pipelineContext && !this._pipelineContext.isAsync || this._checkIsReady(null))
-      }
-      _checkIsReady(UU) {
-        (0, kU.d)((() => this._isReadyInternal() || this._isDisposed), (() => {}), (oU => {
-          this._processCompilationErrors(oU, UU)
-        }), 16, 12e4, !0, ` - Effect: ${"string"===typeof this.name?this.name:this.key}`)
-      }
-      get vertexSourceCode() {
-        return this._vertexSourceCodeOverride && this._fragmentSourceCodeOverride ? this._vertexSourceCodeOverride : this._pipelineContext?._getVertexShaderCode() ?? this._vertexSourceCode
-      }
-      get fragmentSourceCode() {
-        return this._vertexSourceCodeOverride && this._fragmentSourceCodeOverride ? this._fragmentSourceCodeOverride : this._pipelineContext?._getFragmentShaderCode() ?? this._fragmentSourceCode
-      }
-      get vertexSourceCodeBeforeMigration() {
-        return this._vertexSourceCodeBeforeMigration
-      }
-      get fragmentSourceCodeBeforeMigration() {
-        return this._fragmentSourceCodeBeforeMigration
-      }
-      get rawVertexSourceCode() {
-        return this._rawVertexSourceCode
-      }
-      get rawFragmentSourceCode() {
-        return this._rawFragmentSourceCode
-      }
-      getPipelineGenerationOptions() {
-        return {
-          platformName: this._engine.shaderPlatformName,
-          shaderLanguage: this._shaderLanguage,
-          shaderNameOrContent: this.name,
-          key: this._key,
-          defines: this.defines.split("\n"),
-          addGlobalDefines: !1,
-          extendedProcessingOptions: {
-            indexParameters: this._indexParameters,
-            isNDCHalfZRange: this._engine.isNDCHalfZRange,
-            tVU: this._engine.tVU,
-            supportsUniformBuffers: this._engine.supportsUniformBuffers
-          },
-          extendedCreatePipelineOptions: {
-            transformFeedbackVaryings: this._transformFeedbackVaryings,
-            createAsRaw: !(!this._vertexSourceCodeOverride || !this._fragmentSourceCodeOverride)
-          }
-        }
-      }
-      _rebuildProgram(UU, oU, yU, qU) {
-        this._isReady = !1, this._vertexSourceCodeOverride = UU, this._fragmentSourceCodeOverride = oU, this.onError = (UU, oU) => {
-          qU && qU(oU)
-        }, this.onCompiled = () => {
-          const UU = this.Ep().scenes;
-          if (UU)
-            for (let oU = 0; oU < UU.length; oU++) UU[oU].markAllMaterialsAsDirty(127);
-          this._pipelineContext._handlesSpectorRebuildCallback?.(yU)
-        }, this._fallbacks = null, this._prepareEffect()
-      }
-      _onRenderingStateCompiled(UU) {
-        if (this._pipelineContext = UU, this._pipelineContext.setEngine(this._engine), this._attributes = [], this._pipelineContext._fillEffectInformation(this, this._uniformBuffersNames, this._uniformsNames, this._uniforms, this._samplerList, this._samplers, this._attributesNames, this._attributes), this._attributesNames)
-          for (let oU = 0; oU < this._attributesNames.length; oU++) {
-            const UU = this._attributesNames[oU];
-            this._attributeLocationByName[UU] = this._attributes[oU]
-          }
-        this._engine.bindSamplers(this), this._compilationError = "", this._isReady = !0, this.onCompiled && this.onCompiled(this), this.onCompileObservable.notifyObservers(this), this.onCompileObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh(), MU.AutomaticallyClearCodeCache && this.clearCodeCache()
-      }
-      _prepareEffect() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const oU = this._pipelineContext;
-        this._isReady = !1;
-        try {
-          const yU = !(!this._vertexSourceCodeOverride || !this._fragmentSourceCodeOverride),
-            qU = yU ? null : this.defines,
-            RU = yU ? this._vertexSourceCodeOverride : this._vertexSourceCode,
-            DU = yU ? this._fragmentSourceCodeOverride : this._fragmentSourceCode,
-            kU = this._engine;
-          this._pipelineContext = (0, VU.f)({
-            existingPipelineContext: UU ? oU : null,
-            vertex: RU,
-            fragment: DU,
-            context: "WEBGL2" === kU.shaderPlatformName || "WEBGL1" === kU.shaderPlatformName ? kU._gl : void 0,
-            rebuildRebind: (UU, oU, yU, qU) => this._rebuildProgram(UU, oU, yU, qU),
-            defines: qU,
-            transformFeedbackVaryings: this._transformFeedbackVaryings,
-            name: this._key.replace(/\r/g, "").replace(/\n/g, "|"),
-            createAsRaw: yU,
-            disableParallelCompilation: this._disableParallelShaderCompilation,
-            shaderProcessingContext: this._processingContext,
-            onRenderingStateCompiled: yU => {
-              oU && !UU && this._engine._deletePipelineContext(oU), yU && this._onRenderingStateCompiled(yU)
-            }
-          }, this._engine.createPipelineContext.bind(this._engine), this._engine._preparePipelineContextAsync.bind(this._engine), this._engine._executeWhenRenderingStateIsCompiled.bind(this._engine)), this._pipelineContext.isAsync && this._checkIsReady(oU)
-        } catch (yU) {
-          this._processCompilationErrors(yU, oU)
-        }
-      }
-      _getShaderCodeAndErrorLine(UU, oU, yU) {
-        const qU = yU ? /FRAGMENT SHADER ERROR: 0:(\d+?):/ : /VERTEX SHADER ERROR: 0:(\d+?):/;
-        let RU = null;
-        if (oU && UU) {
-          const DU = oU.match(qU);
-          if (DU && 2 === DU.length) {
-            const oU = parseInt(DU[1]),
-              qU = UU.split("\n", -1);
-            qU.length >= oU && (RU = `Offending line [${oU}] in ${yU?"fragment":"vertex"} code: ${qU[oU-1]}`)
-          }
-        }
-        return [UU, RU]
-      }
-      _processCompilationErrors(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this._compilationError = "string" === typeof UU?.stack ? UU.stack : UU?.message ?? String(UU);
-        const yU = this._attributesNames,
-          qU = this._fallbacks;
-        if (RU.d.Error("Unable to compile effect:"), RU.d.Error(`Uniforms: ${this._uniformsNames.join(" ")}`), RU.d.Error(`Attributes: ${yU.join(" ")}`), RU.d.Error("Defines:\n" + this.defines), MU.LogShaderCodeOnCompilationError) {
-          let UU, oU = null,
-            yU = null;
-          this._pipelineContext?._getVertexShaderCode() && ([UU, oU] = this._getShaderCodeAndErrorLine(this._pipelineContext._getVertexShaderCode(), this._compilationError, !1), UU && (RU.d.Error("Vertex code:"), RU.d.Error(UU))), this._pipelineContext?._getFragmentShaderCode() && ([UU, yU] = this._getShaderCodeAndErrorLine(this._pipelineContext?._getFragmentShaderCode(), this._compilationError, !0), UU && (RU.d.Error("Fragment code:"), RU.d.Error(UU))), oU && RU.d.Error(oU), yU && RU.d.Error(yU)
-        }
-        RU.d.Error("Error: " + this._compilationError);
-        const DU = () => {
-          this.onError && this.onError(this, this._compilationError), this.onErrorObservable.notifyObservers(this), this._engine.onEffectErrorObservable.notifyObservers({
-            effect: this,
-            errors: this._compilationError
-          })
-        };
-        oU && (this._pipelineContext = oU, this._isReady = !0, DU()), qU ? (this._pipelineContext = null, qU.hasMoreFallbacks ? (this._allFallbacksProcessed = !1, RU.d.Error("Trying next fallback."), this.defines = qU.reduce(this.defines, this), this._prepareEffect()) : (this._allFallbacksProcessed = !0, DU(), this.onErrorObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh())) : (this._allFallbacksProcessed = !0, oU || DU())
-      }
-      get isSupported() {
-        return "" === this._compilationError
-      }
-      _bindTexture(UU, oU) {
-        this._engine._bindTexture(this._samplers[UU], oU, UU)
-      }
-      setTexture(UU, oU) {
-        this._engine.setTexture(this._samplers[UU], this._uniforms[UU], oU, UU)
-      }
-      setTextureArray(UU, oU) {
-        const yU = UU + "Ex";
-        if (-1 === this._samplerList.indexOf(yU + "0")) {
-          const qU = this._samplerList.indexOf(UU);
-          for (let UU = 1; UU < oU.length; UU++) {
-            const oU = yU + (UU - 1).toString();
-            this._samplerList.splice(qU + UU, 0, oU)
-          }
-          let RU = 0;
-          for (const UU of this._samplerList) this._samplers[UU] = RU, RU += 1
-        }
-        this._engine.setTextureArray(this._samplers[UU], this._uniforms[UU], oU, UU)
-      }
-      bindUniformBuffer(UU, oU) {
-        const yU = this._uniformBuffersNames[oU];
-        void 0 === yU || MU._BaseCache[yU] === UU && this._engine._features.useUBOBindingCache || (MU._BaseCache[yU] = UU, this._engine.bindUniformBufferBase(UU, yU, oU))
-      }
-      bindUniformBlock(UU, oU) {
-        this._engine.bindUniformBlock(this._pipelineContext, UU, oU)
-      }
-      setInt(UU, oU) {
-        return this._pipelineContext.setInt(UU, oU), this
-      }
-      setInt2(UU, oU, yU) {
-        return this._pipelineContext.setInt2(UU, oU, yU), this
-      }
-      setInt3(UU, oU, yU, qU) {
-        return this._pipelineContext.setInt3(UU, oU, yU, qU), this
-      }
-      setInt4(UU, oU, yU, qU, RU) {
-        return this._pipelineContext.setInt4(UU, oU, yU, qU, RU), this
-      }
-      setIntArray(UU, oU) {
-        return this._pipelineContext.setIntArray(UU, oU), this
-      }
-      setIntArray2(UU, oU) {
-        return this._pipelineContext.setIntArray2(UU, oU), this
-      }
-      setIntArray3(UU, oU) {
-        return this._pipelineContext.setIntArray3(UU, oU), this
-      }
-      setIntArray4(UU, oU) {
-        return this._pipelineContext.setIntArray4(UU, oU), this
-      }
-      setUInt(UU, oU) {
-        return this._pipelineContext.setUInt(UU, oU), this
-      }
-      setUInt2(UU, oU, yU) {
-        return this._pipelineContext.setUInt2(UU, oU, yU), this
-      }
-      setUInt3(UU, oU, yU, qU) {
-        return this._pipelineContext.setUInt3(UU, oU, yU, qU), this
-      }
-      setUInt4(UU, oU, yU, qU, RU) {
-        return this._pipelineContext.setUInt4(UU, oU, yU, qU, RU), this
-      }
-      setUIntArray(UU, oU) {
-        return this._pipelineContext.setUIntArray(UU, oU), this
-      }
-      setUIntArray2(UU, oU) {
-        return this._pipelineContext.setUIntArray2(UU, oU), this
-      }
-      setUIntArray3(UU, oU) {
-        return this._pipelineContext.setUIntArray3(UU, oU), this
-      }
-      setUIntArray4(UU, oU) {
-        return this._pipelineContext.setUIntArray4(UU, oU), this
-      }
-      setFloatArray(UU, oU) {
-        return this._pipelineContext.setArray(UU, oU), this
-      }
-      setFloatArray2(UU, oU) {
-        return this._pipelineContext.setArray2(UU, oU), this
-      }
-      setFloatArray3(UU, oU) {
-        return this._pipelineContext.setArray3(UU, oU), this
-      }
-      setFloatArray4(UU, oU) {
-        return this._pipelineContext.setArray4(UU, oU), this
-      }
-      setArray(UU, oU) {
-        return this._pipelineContext.setArray(UU, oU), this
-      }
-      setArray2(UU, oU) {
-        return this._pipelineContext.setArray2(UU, oU), this
-      }
-      setArray3(UU, oU) {
-        return this._pipelineContext.setArray3(UU, oU), this
-      }
-      setArray4(UU, oU) {
-        return this._pipelineContext.setArray4(UU, oU), this
-      }
-      setMatrices(UU, oU) {
-        return this._pipelineContext.setMatrices(UU, oU), this
-      }
-      setMatrix(UU, oU) {
-        return this._pipelineContext.setMatrix(UU, oU), this
-      }
-      setMatrix3x3(UU, oU) {
-        return this._pipelineContext.setMatrix3x3(UU, oU), this
-      }
-      setMatrix2x2(UU, oU) {
-        return this._pipelineContext.setMatrix2x2(UU, oU), this
-      }
-      setFloat(UU, oU) {
-        return this._pipelineContext.setFloat(UU, oU), this
-      }
-      setBool(UU, oU) {
-        return this._pipelineContext.setInt(UU, oU ? 1 : 0), this
-      }
-      setVector2(UU, oU) {
-        return this._pipelineContext.setVector2(UU, oU), this
-      }
-      setFloat2(UU, oU, yU) {
-        return this._pipelineContext.setFloat2(UU, oU, yU), this
-      }
-      setVector3(UU, oU) {
-        return this._pipelineContext.setVector3(UU, oU), this
-      }
-      setFloat3(UU, oU, yU, qU) {
-        return this._pipelineContext.setFloat3(UU, oU, yU, qU), this
-      }
-      setVector4(UU, oU) {
-        return this._pipelineContext.setVector4(UU, oU), this
-      }
-      setQuaternion(UU, oU) {
-        return this._pipelineContext.setQuaternion(UU, oU), this
-      }
-      setFloat4(UU, oU, yU, qU, RU) {
-        return this._pipelineContext.setFloat4(UU, oU, yU, qU, RU), this
-      }
-      setColor3(UU, oU) {
-        return this._pipelineContext.setColor3(UU, oU), this
-      }
-      setColor4(UU, oU, yU) {
-        return this._pipelineContext.setColor4(UU, oU, yU), this
-      }
-      setDirectColor4(UU, oU) {
-        return this._pipelineContext.setDirectColor4(UU, oU), this
-      }
-      clearCodeCache() {
-        this._vertexSourceCode = "", this._fragmentSourceCode = "", this._fragmentSourceCodeBeforeMigration = "", this._vertexSourceCodeBeforeMigration = ""
-      }
-      dispose() {
-        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) this._refCount = 0;
-        else {
-          if (MU.PersistentMode) return;
-          this._refCount--
-        }
-        this._refCount > 0 || this._isDisposed || (this._onReleaseEffectsObserver && (this._engine.onReleaseEffectsObservable.remove(this._onReleaseEffectsObserver), this._onReleaseEffectsObserver = null), this._pipelineContext && (0, VU.j)(this._pipelineContext), this._engine._releaseEffect(this), this.clearCodeCache(), this._isDisposed = !0)
-      }
-      static RegisterShader(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        oU && (DU.c.GetShadersStore(qU)[`${UU}PixelShader`] = oU), yU && (DU.c.GetShadersStore(qU)[`${UU}VertexShader`] = yU)
-      }
-      static ResetCache() {
-        MU._BaseCache = {}
-      }
-    }
-    MU.LogShaderCodeOnCompilationError = !0, MU.PersistentMode = !1, MU.AutomaticallyClearCodeCache = !1, MU._UniqueIdSeed = 0, MU._BaseCache = {}, MU.ShadersStore = DU.c.ShadersStore, MU.IncludesShadersStore = DU.c.IncludesShadersStore
-  },
-  43534: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => nU,
-      d: () => rU,
-      e: () => sU
-    });
-    var qU = yU(43240),
-      RU = yU(39975),
-      DU = yU(40016),
-      VU = yU(43514);
-    const kU = new RU.e,
-      MU = new RU.e,
-      ZU = new RU.e,
-      nU = {
-        iW: () => {},
-        eyeAtCamera: !0
-      };
-
-    function TU(UU, oU, yU) {
-      const qU = yU.LVU(),
-        RU = oU.LVU();
-      for (let DU = 0; DU < 16; DU++) qU[DU] = RU[DU];
-      return qU[12] -= UU.x, qU[13] -= UU.y, qU[14] -= UU.z, yU.markAsUpdated(), yU
-    }
-
-    function hU(UU, oU, yU) {
-      return (0, DU.j)(oU, MU), TU(UU, MU, ZU), (0, DU.j)(ZU, yU), yU
-    }
-
-    function PU(UU, oU, yU) {
-      if (!nU.eyeAtCamera) return hU(UU, oU, yU);
-      const qU = yU.LVU(),
-        RU = oU.LVU();
-      for (let DU = 0; DU < 16; DU++) qU[DU] = RU[DU];
-      return qU[12] = 0, qU[13] = 0, qU[14] = 0, yU.markAsUpdated(), yU
-    }
-
-    function pU(UU, oU, yU, qU) {
-      return (0, DU.t)(PU(UU, oU, qU), yU, qU), qU
-    }
-
-    function mU(UU, oU, yU, qU) {
-      return (0, DU.j)(yU, MU), (0, DU.t)(oU, MU, ZU), TU(UU, ZU, MU), PU(UU, yU, ZU), (0, DU.t)(MU, ZU, qU), qU
-    }
-
-    function CU(UU, oU, yU, qU, RU, VU) {
-      return (0, DU.j)(yU, MU), (0, DU.t)(oU, MU, ZU), TU(UU, ZU, MU), pU(UU, qU, RU, ZU), (0, DU.t)(MU, ZU, VU), VU
-    }
-
-    function wU(UU, oU) {
-      const yU = nU.iW();
-      if (!yU || kU === oU) return oU;
-      kU.updateFlag = oU.updateFlag;
-      const qU = yU.floatingOriginOffset;
-      switch (UU) {
-        case "world":
-          return TU(qU, oU, kU);
-        case "view":
-          return PU(qU, oU, kU);
-        case "worldView":
-          return mU(qU, oU, yU.getViewMatrix(), kU);
-        case "viewProjection":
-          return pU(qU, yU.getViewMatrix(), yU.getProjectionMatrix(), kU);
-        case "worldViewProjection":
-          return CU(qU, oU, yU.getTransformMatrix(), yU.getViewMatrix(), yU.getProjectionMatrix(), kU);
-        default:
-          if (UU.startsWith("u_")) {
-            const RU = UU.toLowerCase();
-            if (RU.startsWith("u_worldviewprojection")) return CU(qU, oU, yU.getTransformMatrix(), yU.getViewMatrix(), yU.getProjectionMatrix(), kU);
-            if (RU.startsWith("u_viewprojection")) return pU(qU, yU.getViewMatrix(), yU.getProjectionMatrix(), kU);
-            if (RU.startsWith("u_worldview")) return mU(qU, oU, yU.getViewMatrix(), kU);
-            if (RU.startsWith("u_world")) return TU(qU, oU, kU);
-            if (RU.startsWith("u_view")) return PU(qU, oU, kU)
-          }
-          return oU
-      }
-    }
-    const KU = VU.c,
-      FU = qU.e,
-      eU = KU.prototype._updateMatrixForUniform,
-      lU = qU.e.prototype.setMatrix;
-
-    function sU() {
-      qU.e.prototype.setMatrix = lU, FU._setMatrixOverride = void 0, KU.prototype._updateMatrixForUniform = eU, KU.prototype._updateMatrixForUniformOverride = void 0
-    }
-
-    function rU() {
-      FU.prototype._setMatrixOverride = lU, FU.prototype.setMatrix = function(UU, oU) {
-        return this._setMatrixOverride(UU, wU(UU, oU)), this
-      }, KU.prototype._updateMatrixForUniformOverride = eU, KU.prototype._updateMatrixForUniform = function(UU, oU) {
-        this._updateMatrixForUniformOverride(UU, wU(UU, oU))
-      }
-    }
-  },
-  43512: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => DU,
-      i: () => RU
-    });
-    var qU = yU(43509);
-
-    function RU(UU, oU) {
-      oU.WHITEBALANCE && UU.push("whiteBalanceMatrix"), oU.EXPOSURE && UU.push("exposureLinear"), oU.CONTRAST && UU.push("contrast"), oU.COLORGRADING && UU.push("colorTransformSettings"), (oU.VIGNETTE || oU.DITHER) && UU.push("vInverseScreenSize"), oU.VIGNETTE && (UU.push("vignetteSettings1"), UU.push("vignetteSettings2")), oU.COLORCURVES && (0, qU.b)(UU), oU.DITHER && UU.push("ditherIntensity")
-    }
-
-    function DU(UU, oU) {
-      oU.COLORGRADING && UU.push("txColorTransform")
-    }
-  },
-  43502: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => YU,
-      f: () => HU
-    });
-    var qU = yU(43384),
-      RU = yU(43388),
-      DU = yU(40003),
-      VU = yU(40088),
-      kU = yU(40012),
-      MU = yU(39975);
-    const ZU = [
-        [0, .18006, .26352, -.24341],
-        [10, .18066, .26589, -.25479],
-        [20, .18133, .26846, -.26876],
-        [30, .18208, .27119, -.28539],
-        [40, .18293, .27407, -.3047],
-        [50, .18388, .27709, -.32675],
-        [60, .18494, .28021, -.35156],
-        [70, .18611, .28342, -.37915],
-        [80, .1874, .28668, -.40955],
-        [90, .1888, .28997, -.44278],
-        [100, .19032, .29326, -.47888],
-        [125, .19462, .30141, -.58204],
-        [150, .19962, .30921, -.70471],
-        [175, .20525, .31647, -.84901],
-        [200, .21142, .32312, -1.0182],
-        [225, .21807, .32909, -1.2168],
-        [250, .22511, .33439, -1.4512],
-        [275, .23247, .33904, -1.7298],
-        [300, .2401, .34308, -2.0637],
-        [325, .24792, .34655, -2.4681],
-        [350, .25591, .34951, -2.9641],
-        [375, .264, .352, -3.5814],
-        [400, .27218, .35407, -4.3633],
-        [425, .28039, .35577, -5.3762],
-        [450, .28863, .35714, -6.7262],
-        [475, .29685, .35823, -8.5955],
-        [500, .30505, .35907, -11.324],
-        [525, .3132, .35968, -15.628],
-        [550, .32129, .36011, -23.325],
-        [575, .32931, .36038, -40.77],
-        [600, .33724, .36051, -116.45]
-      ],
-      nU = 1e6 / ZU[ZU.length - 1][0],
-      TU = 150;
-
-    function hU(UU, oU) {
-      const yU = Number.isNaN(UU) ? nU : Math.max(UU, nU),
-        qU = (0, kU.Clamp)(1e6 / yU, ZU[0][0], ZU[ZU.length - 1][0]);
-      let RU = 0,
-        DU = ZU.length - 1;
-      for (; DU - RU > 1;) {
-        const UU = RU + DU >> 1;
-        ZU[UU][0] <= qU ? RU = UU : DU = UU
-      }
-      const VU = RU,
-        [hU, PU, pU, mU] = ZU[VU],
-        [CU, wU, KU, FU] = ZU[VU + 1],
-        eU = (qU - hU) / (CU - hU),
-        lU = MU.p.Lerp(new MU.p(PU, pU), new MU.p(wU, KU), eU),
-        sU = MU.p.Normalize(new MU.p(1, mU)),
-        rU = MU.p.Normalize(new MU.p(1, FU)),
-        aU = MU.p.Normalize(MU.p.Lerp(sU, rU, eU)),
-        OU = (0, kU.Clamp)(oU, -150, TU);
-      lU.zZU(aU.scale(OU / 3e3));
-      const JU = 2 * lU.x - 8 * lU.y + 4,
-        GU = 3 * lU.x / JU,
-        YU = 2 * lU.y / JU;
-      return new MU.q(GU / YU, 1, (1 - GU - YU) / YU)
-    }
-    const PU = MU.e.FromArray([.8951, -.7502, .0389, 0, .2664, 1.7135, -.0685, 0, -.1614, .0367, 1.0296, 0, 0, 0, 0, 1]),
-      pU = MU.e.Invert(PU);
-
-    function mU(UU, oU) {
-      const yU = oU > 0 ? UU / oU : 10;
-      return (0, kU.Clamp)(yU, .1, 10)
-    }
-
-    function CU(UU, oU) {
-      const yU = MU.q.TransformNormal(UU, PU),
-        qU = MU.q.TransformNormal(oU, PU),
-        RU = MU.e.FromArray([mU(qU.x, yU.x), 0, 0, 0, 0, mU(qU.y, yU.y), 0, 0, 0, 0, mU(qU.z, yU.z), 0, 0, 0, 0, 1]);
-      return PU.multiply(RU).multiply(pU)
-    }
-    const wU = new MU.q(.95047, 1, 1.08883),
-      KU = MU.e.FromArray([.4124564, .2126729, .0193339, 0, .3575761, .7151522, .119192, 0, .1804375, .072175, .9503041, 0, 0, 0, 0, 1]).multiply(CU(wU, hU(6500, 0))),
-      FU = MU.e.Invert(KU),
-      eU = MU.q.TransformNormal(new MU.q(1, 1, 1), KU);
-    var lU = yU(43411),
-      sU = yU(43509);
-    let rU = (() => {
+    var tU = FU(43768),
+      aU = FU(43775),
+      gU = FU(43867),
+      pU = FU(40427),
+      nU = FU(40401),
+      NU = FU(43979),
+      dU = FU(42047),
+      AU = FU(40440),
+      oU = FU(43658),
+      WU = FU(41436),
+      KU = FU(41077),
+      xU = FU(43733),
+      LU = FU(43795);
+    let eU = (() => {
       var UU;
-      let oU, yU, DU, kU, MU, ZU, nU, TU, hU, PU, pU, mU, CU = [],
-        wU = [],
-        KU = [],
-        FU = [],
-        eU = [],
-        rU = [],
-        aU = [],
-        OU = [],
-        JU = [],
-        GU = [],
-        YU = [],
+      let uU, FU, AU, eU, bU, qU, CU, vU, iU, sU, GU, PU, hU, EU, yU, cU, zU, JU, SU = NU.b,
+        ZU = [],
+        jU = [],
         QU = [],
-        AU = [],
-        HU = [],
-        bU = [],
-        xU = [],
-        NU = [],
-        zU = [],
-        vU = [],
-        tU = [],
-        gU = [],
-        LU = [],
+        rU = [],
         IU = [],
-        BU = [];
-      return UU = class {
-        constructor() {
-          this._dirty = !0, this._tempColor = new VU.e(0, 0, 0, 0), this._globalCurve = new VU.e(0, 0, 0, 0), this._highlightsCurve = new VU.e(0, 0, 0, 0), this._midtonesCurve = new VU.e(0, 0, 0, 0), this._shadowsCurve = new VU.e(0, 0, 0, 0), this._positiveCurve = new VU.e(0, 0, 0, 0), this._negativeCurve = new VU.e(0, 0, 0, 0), this._globalHue = (0, qU.j)(this, CU, 30), this._globalDensity = ((0, qU.j)(this, wU), (0, qU.j)(this, KU, 0)), this._globalSaturation = ((0, qU.j)(this, FU), (0, qU.j)(this, eU, 0)), this._globalExposure = ((0, qU.j)(this, rU), (0, qU.j)(this, aU, 0)), this._highlightsHue = ((0, qU.j)(this, OU), (0, qU.j)(this, JU, 30)), this._highlightsDensity = ((0, qU.j)(this, GU), (0, qU.j)(this, YU, 0)), this._highlightsSaturation = ((0, qU.j)(this, QU), (0, qU.j)(this, AU, 0)), this._highlightsExposure = ((0, qU.j)(this, HU), (0, qU.j)(this, bU, 0)), this._midtonesHue = ((0, qU.j)(this, xU), (0, qU.j)(this, NU, 30)), this._midtonesDensity = ((0, qU.j)(this, zU), (0, qU.j)(this, vU, 0)), this._midtonesSaturation = ((0, qU.j)(this, tU), (0, qU.j)(this, gU, 0)), this._midtonesExposure = ((0, qU.j)(this, LU), (0, qU.j)(this, IU, 0)), this._shadowsHue = ((0, qU.j)(this, BU), 30), this._shadowsDensity = 0, this._shadowsSaturation = 0, this._shadowsExposure = 0
+        kU = [],
+        BU = [],
+        MU = [],
+        XU = [],
+        RU = [],
+        fU = [],
+        lU = [],
+        OU = [],
+        TU = [],
+        HU = [],
+        mU = [],
+        wU = [],
+        YU = [],
+        VU = [],
+        DU = [],
+        Uu = [],
+        uu = [],
+        Fu = [],
+        tu = [],
+        au = [];
+      return UU = class extends SU {
+        get position() {
+          return this._position
         }
-        get globalHue() {
-          return this._globalHue
+        set position(UU) {
+          this._position = UU
         }
-        set globalHue(UU) {
-          this._globalHue = UU, this._dirty = !0
+        set upVector(UU) {
+          this._upVector = UU
         }
-        get globalDensity() {
-          return this._globalDensity
+        get upVector() {
+          return this._upVector
         }
-        set globalDensity(UU) {
-          this._globalDensity = UU, this._dirty = !0
+        get screenArea() {
+          let uU, FU;
+          if (this.mode === UU.PERSPECTIVE_CAMERA) this.fovMode === UU.FOVMODE_VERTICAL_FIXED ? (FU = 2 * this.minZ * Math.tan(this.fov / 2), uU = this.uL().getAspectRatio(this) * FU) : (uU = 2 * this.minZ * Math.tan(this.fov / 2), FU = uU / this.uL().getAspectRatio(this));
+          else {
+            const UU = this.uL().getRenderWidth() / 2,
+              tU = this.uL().getRenderHeight() / 2;
+            uU = (this.orthoRight ?? UU) - (this.orthoLeft ?? -UU), FU = (this.orthoTop ?? tU) - (this.orthoBottom ?? -tU)
+          }
+          return uU * FU
         }
-        get globalSaturation() {
-          return this._globalSaturation
+        set orthoLeft(UU) {
+          this._orthoLeft = UU;
+          for (const uU of this._rigCameras) uU.orthoLeft = UU
         }
-        set globalSaturation(UU) {
-          this._globalSaturation = UU, this._dirty = !0
+        get orthoLeft() {
+          return this._orthoLeft
         }
-        get globalExposure() {
-          return this._globalExposure
+        set orthoRight(UU) {
+          this._orthoRight = UU;
+          for (const uU of this._rigCameras) uU.orthoRight = UU
         }
-        set globalExposure(UU) {
-          this._globalExposure = UU, this._dirty = !0
+        get orthoRight() {
+          return this._orthoRight
         }
-        get highlightsHue() {
-          return this._highlightsHue
+        set orthoBottom(UU) {
+          this._orthoBottom = UU;
+          for (const uU of this._rigCameras) uU.orthoBottom = UU
         }
-        set highlightsHue(UU) {
-          this._highlightsHue = UU, this._dirty = !0
+        get orthoBottom() {
+          return this._orthoBottom
         }
-        get highlightsDensity() {
-          return this._highlightsDensity
+        set orthoTop(UU) {
+          this._orthoTop = UU;
+          for (const uU of this._rigCameras) uU.orthoTop = UU
         }
-        set highlightsDensity(UU) {
-          this._highlightsDensity = UU, this._dirty = !0
+        get orthoTop() {
+          return this._orthoTop
         }
-        get highlightsSaturation() {
-          return this._highlightsSaturation
+        setFocalLength(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 36;
+          this.fov = 2 * Math.atan(uU / (2 * UU))
         }
-        set highlightsSaturation(UU) {
-          this._highlightsSaturation = UU, this._dirty = !0
+        get inertia() {
+          return this._baseInertia
         }
-        get highlightsExposure() {
-          return this._highlightsExposure
+        set inertia(UU) {
+          this._baseInertia = UU
         }
-        set highlightsExposure(UU) {
-          this._highlightsExposure = UU, this._dirty = !0
+        set mode(UU) {
+          this._mode = UU;
+          for (const uU of this._rigCameras) uU.mode = UU
         }
-        get midtonesHue() {
-          return this._midtonesHue
+        get mode() {
+          return this._mode
         }
-        set midtonesHue(UU) {
-          this._midtonesHue = UU, this._dirty = !0
+        get hasMoved() {
+          return this._hasMoved
         }
-        get midtonesDensity() {
-          return this._midtonesDensity
+        constructor(uU, FU, aU) {
+          let NU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+          (0, xU.b)(), super(uU, aU, !1), this.inputs = (0, tU.l)(this, ZU), this._position = (0, tU.l)(this, jU, nU.p.Zero()), this._upVector = ((0, tU.l)(this, QU), (0, tU.l)(this, rU, nU.p.Up())), this.oblique = ((0, tU.l)(this, IU), null), this._orthoLeft = null, this._orthoRight = null, this._orthoBottom = null, this._orthoTop = null, this.fov = (0, tU.l)(this, kU, .8), this.projectionPlaneTilt = ((0, tU.l)(this, BU), (0, tU.l)(this, MU, 0)), this.minZ = ((0, tU.l)(this, XU), (0, tU.l)(this, RU, 1)), this.maxZ = ((0, tU.l)(this, fU), (0, tU.l)(this, lU, 1e4)), this._baseInertia = ((0, tU.l)(this, OU), .9), this._mode = UU.PERSPECTIVE_CAMERA, this.isIntermediate = !1, this.viewport = new WU.e(0, 0, 1, 1), this.layerMask = (0, tU.l)(this, TU, 268435455), this.fovMode = ((0, tU.l)(this, HU), (0, tU.l)(this, mU, UU.FOVMODE_VERTICAL_FIXED)), this.cameraRigMode = ((0, tU.l)(this, wU), (0, tU.l)(this, YU, UU.RIG_MODE_NONE)), this.interaxialDistance = ((0, tU.l)(this, VU), (0, tU.l)(this, DU, void 0)), this.isStereoscopicSideBySide = ((0, tU.l)(this, Uu), (0, tU.l)(this, uu, void 0)), this.ignoreCameraMaxZ = ((0, tU.l)(this, Fu), (0, tU.l)(this, tu, !1)), this.customRenderTargets = ((0, tU.l)(this, au), []), this.outputRenderTarget = null, this.onViewMatrixChangedObservable = new pU.c, this.onProjectionMatrixChangedObservable = new pU.c, this.onAfterCheckInputsObservable = new pU.c, this.onRestoreStateObservable = new pU.c, this.isRigCamera = !1, this._hasMoved = !1, this._rigCameras = new Array, this._skipRendering = !1, this._projectionMatrix = new nU.e, this._postProcesses = new Array, this._activeMeshes = new gU.g(256), this._globalPosition = nU.p.Zero(), this._computedViewMatrix = nU.e.Identity(), this._doNotComputeProjectionMatrix = !1, this._transformMatrix = nU.e.Zero(), this._refreshFrustumPlanes = !0, this._absoluteRotation = nU.h.Identity(), this._isCamera = !0, this._isLeftCamera = !1, this._isRightCamera = !1, this.layerMask = this.vY().defaultCameraLayerMask, this.vY().addCamera(this), NU && !this.vY().activeCamera && (this.vY().activeCamera = this), this.position = FU, this.renderPassId = this.vY().uL().createRenderPassId(`Camera ${uU}`)
         }
-        set midtonesDensity(UU) {
-          this._midtonesDensity = UU, this._dirty = !0
+        storeState() {
+          return this._stateStored = !0, this._storedFov = this.fov, this
         }
-        get midtonesSaturation() {
-          return this._midtonesSaturation
+        hasStateStored() {
+          return !!this._stateStored
         }
-        set midtonesSaturation(UU) {
-          this._midtonesSaturation = UU, this._dirty = !0
+        _restoreStateValues() {
+          return !!this._stateStored && (this.fov = this._storedFov, !0)
         }
-        get midtonesExposure() {
-          return this._midtonesExposure
-        }
-        set midtonesExposure(UU) {
-          this._midtonesExposure = UU, this._dirty = !0
-        }
-        get shadowsHue() {
-          return this._shadowsHue
-        }
-        set shadowsHue(UU) {
-          this._shadowsHue = UU, this._dirty = !0
-        }
-        get shadowsDensity() {
-          return this._shadowsDensity
-        }
-        set shadowsDensity(UU) {
-          this._shadowsDensity = UU, this._dirty = !0
-        }
-        get shadowsSaturation() {
-          return this._shadowsSaturation
-        }
-        set shadowsSaturation(UU) {
-          this._shadowsSaturation = UU, this._dirty = !0
-        }
-        get shadowsExposure() {
-          return this._shadowsExposure
-        }
-        set shadowsExposure(UU) {
-          this._shadowsExposure = UU, this._dirty = !0
+        restoreState() {
+          return !!this._restoreStateValues() && (this.onRestoreStateObservable.notifyObservers(this), !0)
         }
         getClassName() {
-          return "ColorCurves"
+          return "Cb"
         }
-        _getColorGradingDataToRef(oU, yU, qU, RU, DU) {
-          null != oU && (oU = UU._Clamp(oU, 0, 360), yU = UU._Clamp(yU, -100, 100), qU = UU._Clamp(qU, -100, 100), RU = UU._Clamp(RU, -100, 100), yU = UU._ApplyColorGradingSliderNonlinear(yU), yU *= .5, RU = UU._ApplyColorGradingSliderNonlinear(RU), yU < 0 && (yU *= -1, oU = (oU + 180) % 360), UU._FromHSBToRef(oU, yU, 50 + .25 * RU, DU), DU.scaleToRef(2, DU), DU.a = 1 + .01 * qU)
+        toString(UU) {
+          let uU = "Name: " + this.name;
+          if (uU += ", type: " + this.getClassName(), this.animations)
+            for (let FU = 0; FU < this.animations.length; FU++) uU += ", animation[0]: " + this.animations[FU].toString(UU);
+          return uU
         }
-        static _ApplyColorGradingSliderNonlinear(UU) {
-          UU /= 100;
-          let oU = Math.abs(UU);
-          return oU = Math.pow(oU, 2), UU < 0 && (oU *= -1), oU *= 100, oU
+        applyVerticalCorrection() {
+          const UU = this.absoluteRotation.toEulerAngles();
+          this.projectionPlaneTilt = this._scene.useRightHandedSystem ? -UU.x : UU.x
         }
-        static _FromHSBToRef(oU, yU, qU, RU) {
-          let DU = UU._Clamp(oU, 0, 360);
-          const VU = UU._Clamp(yU / 100, 0, 1),
-            kU = UU._Clamp(qU / 100, 0, 1);
-          if (0 === VU) RU.r = kU, RU.g = kU, RU.b = kU;
+        get globalPosition() {
+          return this._globalPosition
+        }
+        getActiveMeshes() {
+          return this._activeMeshes
+        }
+        isActiveMesh(UU) {
+          return -1 !== this._activeMeshes.indexOf(UU)
+        }
+        isReady() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (UU)
+            for (const uU of this._postProcesses)
+              if (uU && !uU.isReady()) return !1;
+          return super.isReady(UU)
+        }
+        _initCache() {
+          super._initCache(), this._cache.position = new nU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.upVector = new nU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.mode = void 0, this._cache.minZ = void 0, this._cache.maxZ = void 0, this._cache.fov = void 0, this._cache.fovMode = void 0, this._cache.aspectRatio = void 0, this._cache.orthoLeft = void 0, this._cache.orthoRight = void 0, this._cache.orthoBottom = void 0, this._cache.orthoTop = void 0, this._cache.obliqueAngle = void 0, this._cache.obliqueLength = void 0, this._cache.obliqueOffset = void 0, this._cache.renderWidth = void 0, this._cache.renderHeight = void 0
+        }
+        _updateCache(UU) {
+          UU || super._updateCache(), this._cache.position.XM(this.position), this._cache.upVector.XM(this.upVector)
+        }
+        _isSynchronized() {
+          return this._isSynchronizedViewMatrix() && this._isSynchronizedProjectionMatrix()
+        }
+        _isSynchronizedViewMatrix() {
+          return !!super._isSynchronized() && (this._cache.position.equals(this.position) && this._cache.upVector.equals(this.upVector) && this.isSynchronizedWithParent())
+        }
+        _isSynchronizedProjectionMatrix() {
+          const uU = this.ignoreCameraMaxZ ? 0 : this.maxZ;
+          let FU = this._cache.mode === this.mode && this._cache.minZ === this.minZ && this._cache.maxZ === uU;
+          if (!FU) return !1;
+          const tU = this.uL();
+          return this.mode === UU.PERSPECTIVE_CAMERA ? FU = this._cache.fov === this.fov && this._cache.fovMode === this.fovMode && this._cache.aspectRatio === tU.getAspectRatio(this) && this._cache.projectionPlaneTilt === this.projectionPlaneTilt : (FU = this._cache.orthoLeft === this.orthoLeft && this._cache.orthoRight === this.orthoRight && this._cache.orthoBottom === this.orthoBottom && this._cache.orthoTop === this.orthoTop && this._cache.renderWidth === tU.getRenderWidth() && this._cache.renderHeight === tU.getRenderHeight(), this.oblique && (FU = FU && this._cache.obliqueAngle === this.oblique.angle && this._cache.obliqueLength === this.oblique.length && this._cache.obliqueOffset === this.oblique.offset)), FU
+        }
+        attachControl(UU, uU) {}
+        detachControl(UU) {}
+        update() {
+          this._hasMoved = !1, this._checkInputs(), this.cameraRigMode !== UU.RIG_MODE_NONE && this._updateRigCameras(), this.getViewMatrix(), this.getProjectionMatrix()
+        }
+        _checkInputs() {
+          this.onAfterCheckInputsObservable.notifyObservers(this)
+        }
+        get rigCameras() {
+          return this._rigCameras
+        }
+        get rigPostProcess() {
+          return this._rigPostProcess
+        }
+        _getFirstPostProcess() {
+          for (let UU = 0; UU < this._postProcesses.length; UU++)
+            if (null !== this._postProcesses[UU]) return this._postProcesses[UU];
+          return null
+        }
+        _cascadePostProcessesToRigCams() {
+          const UU = this._getFirstPostProcess();
+          UU && UU.markTextureDirty();
+          for (let uU = 0, FU = this._rigCameras.length; uU < FU; uU++) {
+            const UU = this._rigCameras[uU],
+              FU = UU._rigPostProcess;
+            if (FU) {
+              "pass" === FU.getEffectName() && (UU.isIntermediate = 0 === this._postProcesses.length), UU._postProcesses = this._postProcesses.slice(0).concat(FU), FU.markTextureDirty()
+            } else UU._postProcesses = this._postProcesses.slice(0)
+          }
+        }
+        attachPostProcess(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          return !UU.isReusable() && this._postProcesses.indexOf(UU) > -1 ? (dU.c.Error("You're trying to reuse a post process not defined as reusable."), 0) : (null == uU || uU < 0 ? this._postProcesses.push(UU) : null === this._postProcesses[uU] ? this._postProcesses[uU] = UU : this._postProcesses.splice(uU, 0, UU), this._cascadePostProcessesToRigCams(), this._scene.prePassRenderer && this._scene.prePassRenderer.SaU(), this._postProcesses.indexOf(UU))
+        }
+        detachPostProcess(UU) {
+          const uU = this._postProcesses.indexOf(UU); - 1 !== uU && (this._postProcesses[uU] = null), this._scene.prePassRenderer && this._scene.prePassRenderer.SaU(), this._cascadePostProcessesToRigCams()
+        }
+        getWorldMatrix() {
+          return this._isSynchronizedViewMatrix() || this.getViewMatrix(), this._worldMatrix
+        }
+        _getViewMatrix() {
+          return nU.e.Identity()
+        }
+        getViewMatrix(UU) {
+          return !UU && this._isSynchronizedViewMatrix() || (this._hasMoved = !0, this.updateCache(), this._computedViewMatrix = this._getViewMatrix(), this._currentRenderId = this.vY().getRenderId(), this._childUpdateId++, this._refreshFrustumPlanes = !0, this._cameraRigParams && this._cameraRigParams.vrPreViewMatrix && this._computedViewMatrix.multiplyToRef(this._cameraRigParams.vrPreViewMatrix, this._computedViewMatrix), this.parent && this.parent.onViewMatrixChangedObservable && this.parent.onViewMatrixChangedObservable.notifyObservers(this.parent), this.onViewMatrixChangedObservable.notifyObservers(this), this._computedViewMatrix.invertToRef(this._worldMatrix), this._worldMatrix.getTranslationToRef(this._globalPosition)), this._computedViewMatrix
+        }
+        freezeProjectionMatrix(UU) {
+          this._doNotComputeProjectionMatrix = !0, void 0 !== UU && (this._projectionMatrix = UU)
+        }
+        unfreezeProjectionMatrix() {
+          this._doNotComputeProjectionMatrix = !1
+        }
+        getProjectionMatrix(uU) {
+          if (this._doNotComputeProjectionMatrix || !uU && this._isSynchronizedProjectionMatrix()) return this._projectionMatrix;
+          const FU = this.ignoreCameraMaxZ ? 0 : this.maxZ;
+          this._cache.mode = this.mode, this._cache.minZ = this.minZ, this._cache.maxZ = FU, this._refreshFrustumPlanes = !0;
+          const tU = this.uL(),
+            aU = this.vY(),
+            gU = tU.NpU;
+          if (this.mode === UU.PERSPECTIVE_CAMERA) {
+            let uU;
+            this._cache.fov = this.fov, this._cache.fovMode = this.fovMode, this._cache.aspectRatio = tU.getAspectRatio(this), this._cache.projectionPlaneTilt = this.projectionPlaneTilt, this.minZ <= 0 && (this.minZ = .1), uU = aU.useRightHandedSystem ? nU.e.PerspectiveFovRHToRef : nU.e.PerspectiveFovLHToRef, uU(this.fov, tU.getAspectRatio(this), gU ? FU : this.minZ, gU ? this.minZ : FU, this._projectionMatrix, this.fovMode === UU.FOVMODE_VERTICAL_FIXED, tU.isNDCHalfZRange, this.projectionPlaneTilt, gU)
+          } else {
+            const UU = tU.getRenderWidth() / 2,
+              uU = tU.getRenderHeight() / 2;
+            aU.useRightHandedSystem ? this.oblique ? nU.e.ObliqueOffCenterRHToRef(this.orthoLeft ?? -UU, this.orthoRight ?? UU, this.orthoBottom ?? -uU, this.orthoTop ?? uU, gU ? FU : this.minZ, gU ? this.minZ : FU, this.oblique.length, this.oblique.angle, this._computeObliqueDistance(this.oblique.offset), this._projectionMatrix, tU.isNDCHalfZRange) : nU.e.OrthoOffCenterRHToRef(this.orthoLeft ?? -UU, this.orthoRight ?? UU, this.orthoBottom ?? -uU, this.orthoTop ?? uU, gU ? FU : this.minZ, gU ? this.minZ : FU, this._projectionMatrix, tU.isNDCHalfZRange) : this.oblique ? nU.e.ObliqueOffCenterLHToRef(this.orthoLeft ?? -UU, this.orthoRight ?? UU, this.orthoBottom ?? -uU, this.orthoTop ?? uU, gU ? FU : this.minZ, gU ? this.minZ : FU, this.oblique.length, this.oblique.angle, this._computeObliqueDistance(this.oblique.offset), this._projectionMatrix, tU.isNDCHalfZRange) : nU.e.OrthoOffCenterLHToRef(this.orthoLeft ?? -UU, this.orthoRight ?? UU, this.orthoBottom ?? -uU, this.orthoTop ?? uU, gU ? FU : this.minZ, gU ? this.minZ : FU, this._projectionMatrix, tU.isNDCHalfZRange), this._cache.orthoLeft = this.orthoLeft, this._cache.orthoRight = this.orthoRight, this._cache.orthoBottom = this.orthoBottom, this._cache.orthoTop = this.orthoTop, this._cache.obliqueAngle = this.oblique?.angle, this._cache.obliqueLength = this.oblique?.length, this._cache.obliqueOffset = this.oblique?.offset, this._cache.renderWidth = tU.getRenderWidth(), this._cache.renderHeight = tU.getRenderHeight()
+          }
+          return this.onProjectionMatrixChangedObservable.notifyObservers(this), this._projectionMatrix
+        }
+        getTransformationMatrix() {
+          return this._computedViewMatrix.multiplyToRef(this._projectionMatrix, this._transformMatrix), this._transformMatrix
+        }
+        _computeObliqueDistance(UU) {
+          return (this.radius || (this.target ? nU.p.Distance(this.position, this.target) : this.position.length())) + UU
+        }
+        _updateFrustumPlanes() {
+          this._refreshFrustumPlanes && (this.getTransformationMatrix(), this._frustumPlanes ? KU.b.GetPlanesToRef(this._transformMatrix, this._frustumPlanes) : this._frustumPlanes = KU.b.GetPlanes(this._transformMatrix), this._refreshFrustumPlanes = !1)
+        }
+        isInFrustum(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this._updateFrustumPlanes(), uU && this.rigCameras.length > 0) {
+            let uU = !1;
+            for (const FU of this.rigCameras) FU._updateFrustumPlanes(), uU = uU || UU.isInFrustum(FU._frustumPlanes);
+            return uU
+          }
+          return UU.isInFrustum(this._frustumPlanes)
+        }
+        isCompletelyInFrustum(UU) {
+          return this._updateFrustumPlanes(), UU.isCompletelyInFrustum(this._frustumPlanes)
+        }
+        getForwardRay() {
+          throw (0, oU.i)("Ray")
+        }
+        getForwardRayToRef(UU) {
+          throw (0, oU.i)("Ray")
+        }
+        dispose(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          for (this.onViewMatrixChangedObservable.clear(), this.onProjectionMatrixChangedObservable.clear(), this.onAfterCheckInputsObservable.clear(), this.onRestoreStateObservable.clear(), this.inputs && this.inputs.clear(), this.vY().stopAnimation(this), this.vY().removeCamera(this); this._rigCameras.length > 0;) {
+            const UU = this._rigCameras.pop();
+            UU && UU.dispose()
+          }
+          if (this._parentContainer) {
+            const UU = this._parentContainer.cameras.indexOf(this);
+            UU > -1 && this._parentContainer.cameras.splice(UU, 1), this._parentContainer = null
+          }
+          if (this._rigPostProcess) this._rigPostProcess.dispose(this), this._rigPostProcess = null, this._postProcesses.length = 0;
+          else if (this.cameraRigMode !== UU.RIG_MODE_NONE) this._rigPostProcess = null, this._postProcesses.length = 0;
           else {
-            DU /= 60;
-            const UU = Math.floor(DU),
-              oU = DU - UU,
-              yU = kU * (1 - VU),
-              qU = kU * (1 - VU * oU),
-              MU = kU * (1 - VU * (1 - oU));
-            switch (UU) {
-              case 0:
-                RU.r = kU, RU.g = MU, RU.b = yU;
-                break;
-              case 1:
-                RU.r = qU, RU.g = kU, RU.b = yU;
-                break;
-              case 2:
-                RU.r = yU, RU.g = kU, RU.b = MU;
-                break;
-              case 3:
-                RU.r = yU, RU.g = qU, RU.b = kU;
-                break;
-              case 4:
-                RU.r = MU, RU.g = yU, RU.b = kU;
-                break;
-              default:
-                RU.r = kU, RU.g = yU, RU.b = qU
+            let UU = this._postProcesses.length;
+            for (; --UU >= 0;) {
+              const uU = this._postProcesses[UU];
+              uU && uU.dispose(this)
             }
           }
-          RU.a = 1
+          let tU = this.customRenderTargets.length;
+          for (; --tU >= 0;) this.customRenderTargets[tU].dispose();
+          this.customRenderTargets.length = 0, this._activeMeshes.dispose(), this.vY().uL().releaseRenderPassId(this.renderPassId), super.dispose(uU, FU)
         }
-        static _Clamp(UU, oU, yU) {
-          return Math.min(Math.max(UU, oU), yU)
+        get isLeftCamera() {
+          return this._isLeftCamera
         }
-        clone() {
-          return lU.c.Clone((() => new UU), this)
+        get isRightCamera() {
+          return this._isRightCamera
         }
+        get leftCamera() {
+          return this._rigCameras.length < 1 ? null : this._rigCameras[0]
+        }
+        get rightCamera() {
+          return this._rigCameras.length < 2 ? null : this._rigCameras[1]
+        }
+        getLeftTarget() {
+          return this._rigCameras.length < 1 ? null : this._rigCameras[0].getTarget()
+        }
+        getRightTarget() {
+          return this._rigCameras.length < 2 ? null : this._rigCameras[1].getTarget()
+        }
+        setCameraRigMode(uU, FU) {
+          if (this.cameraRigMode !== uU) {
+            for (; this._rigCameras.length > 0;) {
+              const UU = this._rigCameras.pop();
+              UU && UU.dispose()
+            }
+            if (this.cameraRigMode = uU, this._cameraRigParams = {}, this._cameraRigParams.interaxialDistance = FU.interaxialDistance || .0637, this._cameraRigParams.stereoHalfAngle = this._cameraRigParams.interaxialDistance / .0637 * (Math.PI / 180), this.cameraRigMode !== UU.RIG_MODE_NONE) {
+              const UU = this.createRigCamera(this.name + "_L", 0);
+              UU && (UU._isLeftCamera = !0);
+              const uU = this.createRigCamera(this.name + "_R", 1);
+              uU && (uU._isRightCamera = !0), UU && uU && (this._rigCameras.push(UU), this._rigCameras.push(uU))
+            }
+            this._setRigMode(FU), this._cascadePostProcessesToRigCams(), this.update()
+          }
+        }
+        _setRigMode(UU) {}
+        _getVRProjectionMatrix() {
+          return nU.e.PerspectiveFovLHToRef(this._cameraRigParams.vrMetrics.aspectRatioFov, this._cameraRigParams.vrMetrics.aspectRatio, this.minZ, this.ignoreCameraMaxZ ? 0 : this.maxZ, this._cameraRigParams.vrWorkMatrix, !0, this.uL().isNDCHalfZRange), this._cameraRigParams.vrWorkMatrix.multiplyToRef(this._cameraRigParams.vrHMatrix, this._projectionMatrix), this._projectionMatrix
+        }
+        setCameraRigParameter(UU, uU) {
+          this._cameraRigParams || (this._cameraRigParams = {}), this._cameraRigParams[UU] = uU, "interaxialDistance" === UU && (this._cameraRigParams.stereoHalfAngle = uU / .0637 * (Math.PI / 180))
+        }
+        createRigCamera(UU, uU) {
+          return null
+        }
+        _updateRigCameras() {
+          for (let UU = 0; UU < this._rigCameras.length; UU++) this._rigCameras[UU].minZ = this.minZ, this._rigCameras[UU].maxZ = this.ignoreCameraMaxZ ? 0 : this.maxZ, this._rigCameras[UU].fov = this.fov, this._rigCameras[UU].upVector.XM(this.upVector);
+          this.cameraRigMode === UU.RIG_MODE_STEREOSCOPIC_ANAGLYPH && (this._rigCameras[0].viewport = this._rigCameras[1].viewport = this.viewport)
+        }
+        _setupInputs() {}
         serialize() {
-          return lU.c.Serialize(this)
+          const UU = LU.b.Serialize(this);
+          return UU.uniqueId = this.uniqueId, UU.type = this.getClassName(), this.parent && this.parent._serializeAsParent(UU), this.inputs && this.inputs.serialize(UU), LU.b.AppendSerializedAnimations(this, UU), UU.Ie = this.serializeAnimationRanges(), UU.isEnabled = this.isEnabled(), UU
         }
-        _bind(UU) {
-          let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vCameraColorCurvePositive",
-            yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurveNeutral",
-            qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNegative";
-          this._dirty && (this._dirty = !1, this._getColorGradingDataToRef(this._globalHue, this._globalDensity, this._globalSaturation, this._globalExposure, this._globalCurve), this._getColorGradingDataToRef(this._highlightsHue, this._highlightsDensity, this._highlightsSaturation, this._highlightsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._highlightsCurve), this._getColorGradingDataToRef(this._midtonesHue, this._midtonesDensity, this._midtonesSaturation, this._midtonesExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._midtonesCurve), this._getColorGradingDataToRef(this._shadowsHue, this._shadowsDensity, this._shadowsSaturation, this._shadowsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._shadowsCurve), this._highlightsCurve.subtractToRef(this._midtonesCurve, this._positiveCurve), this._midtonesCurve.subtractToRef(this._shadowsCurve, this._negativeCurve)), UU && (UU.setFloat4(oU, this._positiveCurve.r, this._positiveCurve.g, this._positiveCurve.b, this._positiveCurve.a), UU.setFloat4(yU, this._midtonesCurve.r, this._midtonesCurve.g, this._midtonesCurve.b, this._midtonesCurve.a), UU.setFloat4(qU, this._negativeCurve.r, this._negativeCurve.g, this._negativeCurve.b, this._negativeCurve.a))
+        clone(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          const tU = LU.b.Clone(UU.GetConstructorFromName(this.getClassName(), uU, this.vY(), this.interaxialDistance, this.isStereoscopicSideBySide), this);
+          return tU.name = uU, tU.parent = FU, this.onClonedObservable.notifyObservers(tU), tU
+        }
+        YUU(UU) {
+          const uU = nU.p.Zero();
+          return this.getDirectionToRef(UU, uU), uU
+        }
+        get absoluteRotation() {
+          return this.getWorldMatrix().decompose(void 0, this._absoluteRotation), this._absoluteRotation
+        }
+        getDirectionToRef(UU, uU) {
+          nU.p.TransformNormalToRef(UU, this.getWorldMatrix(), uU)
+        }
+        static GetConstructorFromName(uU, FU, tU) {
+          let aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+            gU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+          const pU = NU.b.Construct(uU, FU, tU, {
+            interaxial_distance: aU,
+            isStereoscopicSideBySide: gU
+          });
+          return pU || (() => UU._CreateDefaultParsedCamera(FU, tU))
+        }
+        computeWorldMatrix() {
+          return this.getWorldMatrix()
+        }
+        _calculateHandednessMultiplier() {
+          let UU = this.vY().useRightHandedSystem ? -1 : 1;
+          return this.parent && this.parent._getWorldMatrixDeterminant() < 0 && (UU *= -1), UU
         }
       }, (() => {
-        const VU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], ZU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], PU = [(0, RU.L)()], pU = [(0, RU.L)()], mU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "_globalHue",
+        const gU = "function" === typeof Symbol && Symbol.metadata ? Object.create(SU[Symbol.metadata] ?? null) : void 0;
+        uU = [(0, aU.I)("position")], FU = [(0, aU.I)("upVector")], AU = [(0, aU.K)()], eU = [(0, aU.K)()], bU = [(0, aU.K)()], qU = [(0, aU.K)()], CU = [(0, aU.K)()], vU = [(0, aU.K)()], iU = [(0, aU.K)()], sU = [(0, aU.K)()], GU = [(0, aU.K)()], PU = [(0, aU.K)()], hU = [(0, aU.K)()], EU = [(0, aU.K)()], yU = [(0, aU.K)()], cU = [(0, aU.K)()], zU = [(0, aU.K)()], JU = [(0, aU.K)()], (0, tU.j)(UU, null, AU, {
+          kind: "getter",
+          name: "orthoLeft",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_globalHue" in UU,
-            get: UU => UU._globalHue,
-            set: (UU, oU) => {
-              UU._globalHue = oU
-            }
+            has: UU => "orthoLeft" in UU,
+            get: UU => UU.orthoLeft
           },
-          metadata: VU
-        }, CU, wU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "_globalDensity",
+          metadata: gU
+        }, null, ZU), (0, tU.j)(UU, null, eU, {
+          kind: "getter",
+          name: "orthoRight",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_globalDensity" in UU,
-            get: UU => UU._globalDensity,
-            set: (UU, oU) => {
-              UU._globalDensity = oU
-            }
+            has: UU => "orthoRight" in UU,
+            get: UU => UU.orthoRight
           },
-          metadata: VU
-        }, KU, FU), (0, qU.g)(null, null, DU, {
-          kind: "field",
-          name: "_globalSaturation",
+          metadata: gU
+        }, null, ZU), (0, tU.j)(UU, null, bU, {
+          kind: "getter",
+          name: "orthoBottom",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_globalSaturation" in UU,
-            get: UU => UU._globalSaturation,
-            set: (UU, oU) => {
-              UU._globalSaturation = oU
-            }
+            has: UU => "orthoBottom" in UU,
+            get: UU => UU.orthoBottom
           },
-          metadata: VU
-        }, eU, rU), (0, qU.g)(null, null, kU, {
-          kind: "field",
-          name: "_globalExposure",
+          metadata: gU
+        }, null, ZU), (0, tU.j)(UU, null, qU, {
+          kind: "getter",
+          name: "orthoTop",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_globalExposure" in UU,
-            get: UU => UU._globalExposure,
-            set: (UU, oU) => {
-              UU._globalExposure = oU
-            }
+            has: UU => "orthoTop" in UU,
+            get: UU => UU.orthoTop
           },
-          metadata: VU
-        }, aU, OU), (0, qU.g)(null, null, MU, {
-          kind: "field",
-          name: "_highlightsHue",
+          metadata: gU
+        }, null, ZU), (0, tU.j)(UU, null, GU, {
+          kind: "getter",
+          name: "inertia",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_highlightsHue" in UU,
-            get: UU => UU._highlightsHue,
-            set: (UU, oU) => {
-              UU._highlightsHue = oU
-            }
+            has: UU => "inertia" in UU,
+            get: UU => UU.inertia
           },
-          metadata: VU
-        }, JU, GU), (0, qU.g)(null, null, ZU, {
-          kind: "field",
-          name: "_highlightsDensity",
+          metadata: gU
+        }, null, ZU), (0, tU.j)(UU, null, PU, {
+          kind: "getter",
+          name: "mode",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_highlightsDensity" in UU,
-            get: UU => UU._highlightsDensity,
-            set: (UU, oU) => {
-              UU._highlightsDensity = oU
-            }
+            has: UU => "mode" in UU,
+            get: UU => UU.mode
           },
-          metadata: VU
-        }, YU, QU), (0, qU.g)(null, null, nU, {
+          metadata: gU
+        }, null, ZU), (0, tU.j)(null, null, uU, {
           kind: "field",
-          name: "_highlightsSaturation",
+          name: "_position",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_highlightsSaturation" in UU,
-            get: UU => UU._highlightsSaturation,
-            set: (UU, oU) => {
-              UU._highlightsSaturation = oU
+            has: UU => "_position" in UU,
+            get: UU => UU._position,
+            set: (UU, uU) => {
+              UU._position = uU
             }
           },
-          metadata: VU
-        }, AU, HU), (0, qU.g)(null, null, TU, {
+          metadata: gU
+        }, jU, QU), (0, tU.j)(null, null, FU, {
           kind: "field",
-          name: "_highlightsExposure",
+          name: "_upVector",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_highlightsExposure" in UU,
-            get: UU => UU._highlightsExposure,
-            set: (UU, oU) => {
-              UU._highlightsExposure = oU
+            has: UU => "_upVector" in UU,
+            get: UU => UU._upVector,
+            set: (UU, uU) => {
+              UU._upVector = uU
             }
           },
-          metadata: VU
-        }, bU, xU), (0, qU.g)(null, null, hU, {
+          metadata: gU
+        }, rU, IU), (0, tU.j)(null, null, CU, {
           kind: "field",
-          name: "_midtonesHue",
+          name: "fov",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_midtonesHue" in UU,
-            get: UU => UU._midtonesHue,
-            set: (UU, oU) => {
-              UU._midtonesHue = oU
+            has: UU => "fov" in UU,
+            get: UU => UU.fov,
+            set: (UU, uU) => {
+              UU.fov = uU
             }
           },
-          metadata: VU
-        }, NU, zU), (0, qU.g)(null, null, PU, {
+          metadata: gU
+        }, kU, BU), (0, tU.j)(null, null, vU, {
           kind: "field",
-          name: "_midtonesDensity",
+          name: "projectionPlaneTilt",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_midtonesDensity" in UU,
-            get: UU => UU._midtonesDensity,
-            set: (UU, oU) => {
-              UU._midtonesDensity = oU
+            has: UU => "projectionPlaneTilt" in UU,
+            get: UU => UU.projectionPlaneTilt,
+            set: (UU, uU) => {
+              UU.projectionPlaneTilt = uU
             }
           },
-          metadata: VU
-        }, vU, tU), (0, qU.g)(null, null, pU, {
+          metadata: gU
+        }, MU, XU), (0, tU.j)(null, null, iU, {
           kind: "field",
-          name: "_midtonesSaturation",
+          name: "minZ",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_midtonesSaturation" in UU,
-            get: UU => UU._midtonesSaturation,
-            set: (UU, oU) => {
-              UU._midtonesSaturation = oU
+            has: UU => "minZ" in UU,
+            get: UU => UU.minZ,
+            set: (UU, uU) => {
+              UU.minZ = uU
             }
           },
-          metadata: VU
-        }, gU, LU), (0, qU.g)(null, null, mU, {
+          metadata: gU
+        }, RU, fU), (0, tU.j)(null, null, sU, {
           kind: "field",
-          name: "_midtonesExposure",
+          name: "maxZ",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_midtonesExposure" in UU,
-            get: UU => UU._midtonesExposure,
-            set: (UU, oU) => {
-              UU._midtonesExposure = oU
+            has: UU => "maxZ" in UU,
+            get: UU => UU.maxZ,
+            set: (UU, uU) => {
+              UU.maxZ = uU
             }
           },
-          metadata: VU
-        }, IU, BU), VU && Object.defineProperty(UU, Symbol.metadata, {
+          metadata: gU
+        }, lU, OU), (0, tU.j)(null, null, hU, {
+          kind: "field",
+          name: "layerMask",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "layerMask" in UU,
+            get: UU => UU.layerMask,
+            set: (UU, uU) => {
+              UU.layerMask = uU
+            }
+          },
+          metadata: gU
+        }, TU, HU), (0, tU.j)(null, null, EU, {
+          kind: "field",
+          name: "fovMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "fovMode" in UU,
+            get: UU => UU.fovMode,
+            set: (UU, uU) => {
+              UU.fovMode = uU
+            }
+          },
+          metadata: gU
+        }, mU, wU), (0, tU.j)(null, null, yU, {
+          kind: "field",
+          name: "cameraRigMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "cameraRigMode" in UU,
+            get: UU => UU.cameraRigMode,
+            set: (UU, uU) => {
+              UU.cameraRigMode = uU
+            }
+          },
+          metadata: gU
+        }, YU, VU), (0, tU.j)(null, null, cU, {
+          kind: "field",
+          name: "interaxialDistance",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "interaxialDistance" in UU,
+            get: UU => UU.interaxialDistance,
+            set: (UU, uU) => {
+              UU.interaxialDistance = uU
+            }
+          },
+          metadata: gU
+        }, DU, Uu), (0, tU.j)(null, null, zU, {
+          kind: "field",
+          name: "isStereoscopicSideBySide",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "isStereoscopicSideBySide" in UU,
+            get: UU => UU.isStereoscopicSideBySide,
+            set: (UU, uU) => {
+              UU.isStereoscopicSideBySide = uU
+            }
+          },
+          metadata: gU
+        }, uu, Fu), (0, tU.j)(null, null, JU, {
+          kind: "field",
+          name: "ignoreCameraMaxZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "ignoreCameraMaxZ" in UU,
+            get: UU => UU.ignoreCameraMaxZ,
+            set: (UU, uU) => {
+              UU.ignoreCameraMaxZ = uU
+            }
+          },
+          metadata: gU
+        }, tu, au), gU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: VU
+          value: gU
         })
-      })(), UU.PrepareUniforms = sU.b, UU
+      })(), UU._CreateDefaultParsedCamera = (UU, uU) => {
+        throw (0, oU.i)("UniversalCamera")
+      }, UU.PERSPECTIVE_CAMERA = 0, UU.ORTHOGRAPHIC_CAMERA = 1, UU.FOVMODE_VERTICAL_FIXED = 0, UU.FOVMODE_HORIZONTAL_FIXED = 1, UU.RIG_MODE_NONE = 0, UU.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, UU.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, UU.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, UU.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, UU.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, UU.RIG_MODE_VR = 20, UU.RIG_MODE_CUSTOM = 22, UU.ForceAttachControlToAlwaysPreventDefault = !1, UU
     })();
 
-    function aU(UU, oU) {
-      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurvePositive",
-        qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNeutral",
-        RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "vCameraColorCurveNegative";
-      UU._bind(oU, yU, qU, RU)
+    function bU(UU, uU) {
+      const FU = UU.type,
+        tU = eU.GetConstructorFromName(FU, UU.name, uU, UU.interaxial_distance, UU.isStereoscopicSideBySide),
+        aU = LU.b.Parse(tU, UU, uU);
+      if (void 0 !== UU.parentId && (aU._waitingParentId = UU.parentId), void 0 !== UU.parentInstanceIndex && (aU._waitingParentInstanceIndex = UU.parentInstanceIndex), aU.inputs && (aU.inputs.parse(UU), aU._setupInputs()), UU.upVector && (aU.upVector = nU.p.FromArray(UU.upVector)), aU.setPosition && (aU.position.lFU(0, 0, 0), aU.setPosition(nU.p.FromArray(UU.position))), UU.target && aU.setTarget && aU.setTarget(nU.p.FromArray(UU.target)), UU.cameraRigMode) {
+        const uU = UU.interaxial_distance ? {
+          interaxialDistance: UU.interaxial_distance
+        } : {};
+        aU.setCameraRigMode(UU.cameraRigMode, uU)
+      }
+      if (UU.animations) {
+        for (let uU = 0; uU < UU.animations.length; uU++) {
+          const FU = UU.animations[uU],
+            tU = (0, AU.c)("BABYLON.Animation");
+          tU && aU.animations.push(tU.Parse(FU))
+        }
+        NU.b.ParseAnimationRanges(aU, UU, uU)
+      }
+      return UU.autoAnimate && uU.beginAnimation(aU, UU.autoAnimateFrom, UU.autoAnimateTo, UU.autoAnimateLoop, UU.autoAnimateSpeed || 1), void 0 !== UU.isEnabled && aU.QG(UU.isEnabled), aU
     }
-    var OU = yU(43315),
-      JU = yU(43512),
-      GU = yU(40021);
-    let YU = (() => {
+    let qU = !1;
+
+    function CU() {
+      qU || (qU = !0, eU.Parse = bU)
+    }
+  },
+  43994: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU
+    });
+    var tU = FU(40401);
+    class aU {
+      constructor(UU, uU, FU) {
+        this._cameraPosition = uU, this._behavior = FU, this.activeInput = !1, this.speed = 1, this.CUU = 1, this.panSpeed = 1, this.rotationXSpeed = 1, this.rotationYSpeed = 1, this._zoomSpeedMultiplier = 1, this._panSpeedMultiplier = 1, this.zoomInertia = .9, this.panInertia = .9, this.rotationInertia = .9, this.zoomAccumulatedPixels = 0, this.panAccumulatedPixels = new tU.p, this.rotationAccumulatedPixels = new tU.p, this.zoomDeltaCurrentFrame = 0, this.panDeltaCurrentFrame = tU.p.Zero(), this.rotationDeltaCurrentFrame = tU.p.Zero(), this._zoomVelocity = 0, this._panVelocity = new tU.p, this.referenceFrameRate = 60, this._rotationVelocity = new tU.p, this._prevFrameTimeMs = 0, this._scene = UU
+      }
+      computeCurrentFrameDeltas() {
+        const UU = this._scene.uL().getDeltaTime(),
+          uU = this._getEffectiveDeltaMs(UU);
+        if (0 === this._zoomVelocity && 0 === this.zoomAccumulatedPixels && 0 === this._panVelocity.x && 0 === this._panVelocity.y && 0 === this._panVelocity.z && 0 === this.panAccumulatedPixels.x && 0 === this.panAccumulatedPixels.y && 0 === this.panAccumulatedPixels.z && 0 === this._rotationVelocity.x && 0 === this._rotationVelocity.y && 0 === this._rotationVelocity.z && 0 === this.rotationAccumulatedPixels.x && 0 === this.rotationAccumulatedPixels.y && 0 === this.rotationAccumulatedPixels.z && !this.activeInput) return this.panDeltaCurrentFrame.xFU(0), this.rotationDeltaCurrentFrame.xFU(0), this.zoomDeltaCurrentFrame = 0, void(UU > 0 && (this._prevFrameTimeMs = UU));
+        this.panDeltaCurrentFrame.xFU(0), this.rotationDeltaCurrentFrame.xFU(0), this.zoomDeltaCurrentFrame = 0;
+        (this.panAccumulatedPixels.lengthSquared() > 0 || this.rotationAccumulatedPixels.lengthSquared() > 0 || 0 !== this.zoomAccumulatedPixels) && this._behavior?.isInterpolating && this._behavior.stopAllAnimations(), this._panVelocity.lFU(this._calculateCurrentVelocity(this._panVelocity.x, this.panAccumulatedPixels.x, this.panInertia), this._calculateCurrentVelocity(this._panVelocity.y, this.panAccumulatedPixels.y, this.panInertia), this._calculateCurrentVelocity(this._panVelocity.z, this.panAccumulatedPixels.z, this.panInertia)), this._panVelocity.scaleToRef(this.speed * this.panSpeed * this._panSpeedMultiplier * uU, this.panDeltaCurrentFrame), this._rotationVelocity.lFU(this._calculateCurrentVelocity(this._rotationVelocity.x, this.rotationAccumulatedPixels.x, this.rotationInertia), this._calculateCurrentVelocity(this._rotationVelocity.y, this.rotationAccumulatedPixels.y, this.rotationInertia), this._calculateCurrentVelocity(this._rotationVelocity.z, this.rotationAccumulatedPixels.z, this.rotationInertia)), this.rotationDeltaCurrentFrame.lFU(this._rotationVelocity.x * this.speed * this.rotationXSpeed * uU, this._rotationVelocity.y * this.speed * this.rotationYSpeed * uU, 0), this._zoomVelocity = this._calculateCurrentVelocity(this._zoomVelocity, this.zoomAccumulatedPixels, this.zoomInertia), this.zoomDeltaCurrentFrame = this._zoomVelocity * (this.speed * this.CUU * this._zoomSpeedMultiplier) * uU, UU > 0 && (this._prevFrameTimeMs = UU), this.zoomAccumulatedPixels = 0, this.panAccumulatedPixels.xFU(0), this.rotationAccumulatedPixels.xFU(0), this.activeInput = !1
+      }
+      resetRotationVelocity() {
+        this._rotationVelocity.xFU(0), this.rotationAccumulatedPixels.xFU(0)
+      }
+      resetPanVelocity() {
+        this._panVelocity.xFU(0), this.panAccumulatedPixels.xFU(0)
+      }
+      resetZoomVelocity() {
+        this._zoomVelocity = 0, this.zoomAccumulatedPixels = 0
+      }
+      get isInterpolating() {
+        return !!this._behavior?.isInterpolating
+      }
+      getFrameIndependentDecay(UU) {
+        const uU = this._scene.uL().getDeltaTime(),
+          FU = this._getEffectiveDeltaMs(uU),
+          tU = 1e3 / this.referenceFrameRate;
+        return Math.pow(UU, FU / tU)
+      }
+      getFrameIndependentInputScale(UU) {
+        const uU = 1 - UU;
+        if (uU <= 0) return 1;
+        return (1 - this.getFrameIndependentDecay(UU)) / uU
+      }
+      _getEffectiveDeltaMs(UU) {
+        return UU > 0 ? UU : this._prevFrameTimeMs > 0 ? this._prevFrameTimeMs : 1e3 / this.referenceFrameRate
+      }
+      _calculateCurrentVelocity(UU, uU, FU) {
+        let tU = UU;
+        const aU = this._scene.uL().getDeltaTime(),
+          gU = this._getEffectiveDeltaMs(aU);
+        if (0 === gU) return tU;
+        const pU = this.getFrameIndependentDecay(FU);
+        if (tU *= pU, 0 !== uU || this.activeInput) {
+          const UU = 1 - FU;
+          tU += uU / gU * (UU > 0 ? (1 - pU) / UU : 1)
+        } else Math.abs(tU) < 1e-6 && (tU = 0);
+        return tU
+      }
+    }
+  },
+  44001: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tU
+    });
+    class tU {
+      constructor(UU, uU) {
+        this.inputMap = [], this.handlers = UU, this._createDefaultEntries = uU, this.resetInputMap()
+      }
+      resolveInteraction(UU, uU) {
+        for (const FU of this.inputMap)
+          if (FU.source === UU && this._entryMatches(FU, uU)) return FU;
+        return null
+      }
+      resetInputMap() {
+        this.inputMap = this._createDefaultEntries?.() ?? []
+      }
+      getEntry(UU, uU, FU) {
+        const tU = this.inputMap;
+        for (let aU = 0; aU < tU.length; aU++) {
+          const gU = tU[aU];
+          if (gU.source === UU && gU.interaction === uU && this._entryConditionsMatch(gU, FU)) return gU
+        }
+      }
+      getEntries(UU, uU, FU) {
+        const tU = [],
+          aU = this.inputMap;
+        for (let gU = 0; gU < aU.length; gU++) {
+          const pU = aU[gU];
+          pU.source === UU && pU.interaction === uU && this._entryConditionsMatch(pU, FU) && tU.push(pU)
+        }
+        return tU
+      }
+      addEntry(UU) {
+        const uU = this._entrySpecificity(UU);
+        let FU = this.inputMap.length;
+        for (let tU = 0; tU < this.inputMap.length; tU++)
+          if (this._entrySpecificity(this.inputMap[tU]) < uU) {
+            FU = tU;
+            break
+          } this.inputMap.splice(FU, 0, UU)
+      }
+      setInteraction(UU, uU, FU) {
+        const tU = this.resolveInteraction(UU, uU);
+        return tU && this._entryCoversAllConditionsOf(tU, uU) ? (tU.interaction = FU, !0) : (this.addEntry({
+          source: UU,
+          ...uU ?? {},
+          interaction: FU
+        }), !0)
+      }
+      _entryCoversAllConditionsOf(UU, uU) {
+        if (!uU) return !0;
+        const FU = UU;
+        for (const tU of Object.keys(uU)) {
+          const UU = uU[tU];
+          if (void 0 !== UU)
+            if ("modifiers" === tU) {
+              const uU = FU.modifiers ?? {};
+              for (const FU of Object.keys(UU))
+                if (void 0 !== UU[FU] && void 0 === uU[FU]) return !1
+            } else if (void 0 === FU[tU]) return !1
+        }
+        return !0
+      }
+      setInteractions(UU, uU, FU) {
+        let tU = 0;
+        const aU = this.inputMap;
+        for (let gU = 0; gU < aU.length; gU++) {
+          const pU = aU[gU];
+          pU.source === UU && this._entryMatches(pU, uU) && (pU.interaction = FU, tU++)
+        }
+        return tU
+      }
+      _entryMatches(UU, uU) {
+        switch (UU.source) {
+          case "pointer":
+            return (void 0 === UU.button || UU.button === uU?.button) && this._matchModifiers(UU.modifiers, uU?.modifiers);
+          case "wheel":
+            return this._matchModifiers(UU.modifiers, uU?.modifiers);
+          case "touch":
+            return void 0 === UU.touchCount || UU.touchCount === uU?.touchCount;
+          case "keyboard":
+            return (void 0 === UU.key || (Array.isArray(UU.key) ? -1 !== UU.key.indexOf(uU?.key ?? -1) : UU.key === uU?.key)) && this._matchModifiers(UU.modifiers, uU?.modifiers)
+        }
+      }
+      _entryConditionsMatch(UU, uU) {
+        if (!uU) return !0;
+        switch (UU.source) {
+          case "pointer":
+            return (!("button" in uU) || UU.button === uU.button) && (!("modifiers" in uU) || this._entryModifiersMatch(UU.modifiers, uU.modifiers));
+          case "wheel":
+            return !("modifiers" in uU) || this._entryModifiersMatch(UU.modifiers, uU.modifiers);
+          case "touch":
+            return !("touchCount" in uU) || UU.touchCount === uU.touchCount;
+          case "keyboard":
+            if ("key" in uU) {
+              if (void 0 === UU.key) return void 0 === uU.key;
+              if (void 0 === uU.key || (Array.isArray(UU.key) ? -1 === UU.key.indexOf(uU.key) : UU.key !== uU.key)) return !1
+            }
+            return !("modifiers" in uU) || this._entryModifiersMatch(UU.modifiers, uU.modifiers)
+        }
+      }
+      _entrySpecificity(UU) {
+        let uU = 0;
+        return "button" in UU && void 0 !== UU.button && uU++, "key" in UU && void 0 !== UU.key && uU++, "touchCount" in UU && void 0 !== UU.touchCount && uU++, "modifiers" in UU && UU.modifiers && uU++, uU
+      }
+      _matchModifiers(UU, uU) {
+        return !UU || (void 0 === UU.ctrl || UU.ctrl === (uU?.ctrl ?? !1)) && ((void 0 === UU.shift || UU.shift === (uU?.shift ?? !1)) && (void 0 === UU.alt || UU.alt === (uU?.alt ?? !1)))
+      }
+      _entryModifiersMatch(UU, uU) {
+        if (!uU) return !UU;
+        return void 0 !== uU.ctrl || void 0 !== uU.shift || void 0 !== uU.alt ? (void 0 === uU.ctrl || UU?.ctrl === uU.ctrl) && ((void 0 === uU.shift || UU?.shift === uU.shift) && (void 0 === uU.alt || UU?.alt === uU.alt)) : !UU || void 0 === UU.ctrl && void 0 === UU.shift && void 0 === UU.alt
+      }
+    }
+  },
+  43968: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => bU,
+      e: () => LU
+    });
+    var tU = FU(43768),
+      aU = FU(43775),
+      gU = FU(43972),
+      pU = FU(40401),
+      nU = FU(40409),
+      NU = FU(43986),
+      dU = FU(43979),
+      AU = FU(43994),
+      oU = FU(44001);
+    class WU extends AU.e {
+      constructor(UU, uU, FU) {
+        super(UU, uU, FU), this.input = new oU.b({
+          translate: (UU, uU, FU) => {
+            this.panAccumulatedPixels.x += UU, this.panAccumulatedPixels.y += uU, this.panAccumulatedPixels.z += FU
+          },
+          rotate: (UU, uU) => {
+            this.rotationAccumulatedPixels.x += UU, this.rotationAccumulatedPixels.y += uU
+          }
+        }, (() => this._createDefaultInputMap()))
+      }
+      _createDefaultInputMap() {
+        return [{
+          source: "pointer",
+          interaction: "rotate"
+        }, {
+          source: "keyboard",
+          interaction: "translate"
+        }, {
+          source: "keyboard",
+          interaction: "rotate"
+        }, {
+          source: "touch",
+          interaction: "rotate"
+        }, {
+          source: "touch",
+          interaction: "translate"
+        }]
+      }
+    }
+    const KU = pU.e.Zero(),
+      xU = pU.h.Identity();
+    let LU = (() => {
         var UU;
-        let oU, yU, ZU, PU, pU, mU, wU, sU, GU, YU, QU, AU, HU, bU, xU, NU, zU, vU, tU, gU, LU, IU, BU, jU, SU, dU, uU, XU, EU = [],
-          WU = [],
-          cU = [],
+        let uU, FU, dU, AU, oU = gU.d,
+          LU = [],
+          eU = [],
+          bU = [],
+          qU = [],
+          CU = [],
+          vU = [],
           iU = [],
-          fU = [],
-          Uo = [],
-          oo = [],
-          yo = [],
-          qo = [],
-          Ro = [],
-          Do = [],
-          Vo = [],
-          ko = [],
-          Mo = [],
-          Zo = [],
-          no = [],
-          To = [],
-          ho = [],
-          Po = [],
-          po = [],
-          mo = [],
-          Co = [],
-          wo = [],
-          Ko = [],
-          Fo = [],
-          eo = [],
-          so = [],
-          ro = [],
-          ao = [],
-          Oo = [],
-          Jo = [],
-          Go = [],
-          Yo = [],
-          Qo = [],
-          Ao = [],
-          Ho = [],
-          bo = [],
-          xo = [],
-          No = [],
-          zo = [],
-          vo = [],
-          to = [],
-          go = [],
-          Lo = [],
-          Io = [],
-          Bo = [],
-          jo = [],
-          So = [],
-          uo = [],
-          Xo = [],
-          Eo = [],
-          Wo = [],
-          co = [],
-          io = [],
-          fo = [],
-          Uy = [];
-        return UU = class {
-          constructor() {
-            this.colorCurves = (0, qU.j)(this, EU, new rU), this._colorCurvesEnabled = ((0, qU.j)(this, WU), (0, qU.j)(this, cU, !1)), this._colorGradingTexture = ((0, qU.j)(this, iU), (0, qU.j)(this, fU, void 0)), this._colorGradingEnabled = ((0, qU.j)(this, Uo), (0, qU.j)(this, oo, !1)), this._colorGradingWithGreenDepth = ((0, qU.j)(this, yo), (0, qU.j)(this, qo, !0)), this._colorGradingBGR = ((0, qU.j)(this, Ro), (0, qU.j)(this, Do, !0)), this._exposure = ((0, qU.j)(this, Vo), (0, qU.j)(this, ko, 1)), this._toneMappingEnabled = ((0, qU.j)(this, Mo), (0, qU.j)(this, Zo, !1)), this._toneMappingType = ((0, qU.j)(this, no), (0, qU.j)(this, To, UU.TONEMAPPING_STANDARD)), this._contrast = ((0, qU.j)(this, ho), (0, qU.j)(this, Po, 1)), this._whiteBalanceEnabled = ((0, qU.j)(this, po), (0, qU.j)(this, mo, !1)), this._temperature = ((0, qU.j)(this, Co), (0, qU.j)(this, wo, 6500)), this._tint = ((0, qU.j)(this, Ko), (0, qU.j)(this, Fo, 0)), this._whiteBalanceMatrix = ((0, qU.j)(this, eo), null), this._whiteBalanceMatrixTemperature = null, this._whiteBalanceMatrixTint = null, this.vignetteStretch = (0, qU.j)(this, so, 0), this.vignetteCenterX = ((0, qU.j)(this, ro), (0, qU.j)(this, ao, 0)), this.vignetteCenterY = ((0, qU.j)(this, Oo), (0, qU.j)(this, Jo, 0)), this.vignetteWeight = ((0, qU.j)(this, Go), (0, qU.j)(this, Yo, 1.5)), this.vignetteColor = ((0, qU.j)(this, Qo), (0, qU.j)(this, Ao, new VU.e(0, 0, 0, 0))), this.vignetteCameraFov = ((0, qU.j)(this, Ho), (0, qU.j)(this, bo, .5)), this._vignetteBlendMode = ((0, qU.j)(this, xo), (0, qU.j)(this, No, UU.VIGNETTEMODE_MULTIPLY)), this._vignetteEnabled = ((0, qU.j)(this, zo), (0, qU.j)(this, vo, !1)), this._ditheringEnabled = ((0, qU.j)(this, to), (0, qU.j)(this, go, !1)), this._ditheringIntensity = ((0, qU.j)(this, Lo), (0, qU.j)(this, Io, 1 / 255)), this._skipFinalColorClamp = ((0, qU.j)(this, Bo), (0, qU.j)(this, jo, !1)), this._applyByPostProcess = ((0, qU.j)(this, So), (0, qU.j)(this, uo, !1)), this._isEnabled = ((0, qU.j)(this, Xo), (0, qU.j)(this, Eo, !0)), this.outputTextureWidth = ((0, qU.j)(this, Wo), (0, qU.j)(this, co, 0)), this.outputTextureHeight = ((0, qU.j)(this, io), (0, qU.j)(this, fo, 0)), this.onUpdateParameters = ((0, qU.j)(this, Uy), new DU.e)
+          sU = [];
+        return UU = class extends oU {
+          get inertia() {
+            return this._targetInertia
           }
-          get colorCurvesEnabled() {
-            return this._colorCurvesEnabled
+          set inertia(UU) {
+            this._targetInertia = UU, this.movement && (this.movement.panInertia = UU, this.movement.rotationInertia = UU)
           }
-          set colorCurvesEnabled(UU) {
-            this._colorCurvesEnabled !== UU && (this._colorCurvesEnabled = UU, this._updateParameters())
+          constructor(UU, uU, FU) {
+            super(UU, uU, FU, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), this.cameraDirection = new pU.p(0, 0, 0), this.cameraRotation = new pU.n(0, 0), this._targetInertia = .9, this.updateUpVectorFromRotation = (0, tU.l)(this, LU, !1), this.rotation = ((0, tU.l)(this, eU), (0, tU.l)(this, bU, void 0)), this.rotationQuaternion = (0, tU.l)(this, qU), this.speed = (0, tU.l)(this, CU, 2), this.noRotationConstraint = ((0, tU.l)(this, vU), !1), this.invertRotation = !1, this.inverseRotationSpeed = .2, this._panningEpsilon = nU.d, this._rotationEpsilon = nU.d, this.lockedTarget = (0, tU.l)(this, iU, null), this._currentTarget = ((0, tU.l)(this, sU), pU.p.Zero()), this._initialFocalDistance = 1, this._viewMatrix = pU.e.Zero(), this._cameraTransformMatrix = pU.e.Zero(), this._cameraRotationMatrix = pU.e.Zero(), this._transformedReferencePoint = pU.p.Zero(), this._deferredPositionUpdate = new pU.p, this._deferredRotationQuaternionUpdate = new pU.h, this._deferredRotationUpdate = new pU.p, this._deferredUpdated = !1, this._deferOnly = !1, this._cachedRotationZ = 0, this._cachedQuaternionRotationZ = 0, this._referencePoint = pU.p.Forward(this.vY().useRightHandedSystem), this.rotation = new pU.p(0, this.vY().useRightHandedSystem ? Math.PI : 0, 0), this.movement = new WU(this.vY(), this.position), this.movement.panInertia = this.inertia, this.movement.rotationInertia = this.inertia
           }
-          get colorGradingTexture() {
-            return this._colorGradingTexture
+          getFrontPosition(UU) {
+            this.getWorldMatrix();
+            const uU = pU.m.tL[0],
+              FU = pU.m.tL[1];
+            return FU.set(0, 0, this._scene.useRightHandedSystem ? -1 : 1), this.getDirectionToRef(FU, uU), uU.scaleInPlace(UU), this.globalPosition.add(uU)
           }
-          set colorGradingTexture(UU) {
-            this._colorGradingTexture !== UU && (this._colorGradingTexture = UU, this._updateParameters())
+          _getLockedTargetPosition() {
+            if (!this.lockedTarget) return null;
+            if (this.lockedTarget.absolutePosition) {
+              const UU = this.lockedTarget;
+              UU.computeWorldMatrix().getTranslationToRef(UU.absolutePosition)
+            }
+            return this.lockedTarget.absolutePosition || this.lockedTarget
           }
-          get colorGradingEnabled() {
-            return this._colorGradingEnabled
+          storeState() {
+            return this._storedPosition = this.position.clone(), this._storedRotation = this.rotation.clone(), this.rotationQuaternion && (this._storedRotationQuaternion = this.rotationQuaternion.clone()), super.storeState()
           }
-          set colorGradingEnabled(UU) {
-            this._colorGradingEnabled !== UU && (this._colorGradingEnabled = UU, this._updateParameters())
+          _restoreStateValues() {
+            return !!super._restoreStateValues() && (this.position = this._storedPosition.clone(), this.rotation = this._storedRotation.clone(), this.rotationQuaternion && this._storedRotationQuaternion && (this.rotationQuaternion = this._storedRotationQuaternion.clone()), this.cameraDirection.lFU(0, 0, 0), this.cameraRotation.lFU(0, 0), !0)
           }
-          get colorGradingWithGreenDepth() {
-            return this._colorGradingWithGreenDepth
+          _initCache() {
+            super._initCache(), this._cache.lockedTarget = new pU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.rotation = new pU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.rotationQuaternion = new pU.h(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE)
           }
-          set colorGradingWithGreenDepth(UU) {
-            this._colorGradingWithGreenDepth !== UU && (this._colorGradingWithGreenDepth = UU, this._updateParameters())
+          _updateCache(UU) {
+            UU || super._updateCache();
+            const uU = this._getLockedTargetPosition();
+            uU ? this._cache.lockedTarget ? this._cache.lockedTarget.XM(uU) : this._cache.lockedTarget = uU.clone() : this._cache.lockedTarget = null, this._cache.rotation.XM(this.rotation), this.rotationQuaternion && this._cache.rotationQuaternion.XM(this.rotationQuaternion)
           }
-          get colorGradingBGR() {
-            return this._colorGradingBGR
+          _isSynchronizedViewMatrix() {
+            if (!super._isSynchronizedViewMatrix()) return !1;
+            const UU = this._getLockedTargetPosition();
+            return (this._cache.lockedTarget ? this._cache.lockedTarget.equals(UU) : !UU) && (this.rotationQuaternion ? this.rotationQuaternion.equals(this._cache.rotationQuaternion) : this._cache.rotation.equals(this.rotation))
           }
-          set colorGradingBGR(UU) {
-            this._colorGradingBGR !== UU && (this._colorGradingBGR = UU, this._updateParameters())
+          _computeLocalCameraSpeed() {
+            const UU = this.uL();
+            return this.speed * Math.sqrt(UU.getDeltaTime() / (100 * UU.getFps()))
           }
-          get exposure() {
-            return this._exposure
+          setTarget(UU) {
+            this.upVector.normalize(), this._initialFocalDistance = UU.subtract(this.position).length(), this.position.z === UU.z && (this.position.z += nU.d), this._referencePoint.normalize().scaleInPlace(this._initialFocalDistance), this.vY().useRightHandedSystem ? pU.e.LookAtRHToRef(this.position, UU, pU.p.UpReadOnly, KU) : pU.e.LookAtLHToRef(this.position, UU, pU.p.UpReadOnly, KU), KU.invert();
+            const uU = this.rotationQuaternion || xU;
+            pU.h.FromRotationMatrixToRef(KU, uU), uU.toEulerAnglesToRef(this.rotation), this.rotation.z = 0
           }
-          set exposure(UU) {
-            this._exposure !== UU && (this._exposure = UU, this._updateParameters())
+          get target() {
+            return this.getTarget()
           }
-          get toneMappingEnabled() {
-            return this._toneMappingEnabled
+          set target(UU) {
+            this.setTarget(UU)
           }
-          set toneMappingEnabled(UU) {
-            this._toneMappingEnabled !== UU && (this._toneMappingEnabled = UU, this._updateParameters())
+          getTarget() {
+            return this._currentTarget
           }
-          get toneMappingType() {
-            return this._toneMappingType
+          _decideIfNeedsToMove() {
+            return Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
           }
-          set toneMappingType(UU) {
-            this._toneMappingType !== UU && (this._toneMappingType = UU, this._updateParameters())
+          _updatePosition() {
+            if (this.parent) return this.parent.getWorldMatrix().invertToRef(pU.m.Matrix[0]), pU.p.TransformNormalToRef(this.cameraDirection, pU.m.Matrix[0], pU.m.tL[0]), this._deferredPositionUpdate.addInPlace(pU.m.tL[0]), void(this._deferOnly ? this._deferredUpdated = !0 : this.position.XM(this._deferredPositionUpdate));
+            this._deferredPositionUpdate.addInPlace(this.cameraDirection), this._deferOnly ? this._deferredUpdated = !0 : this.position.XM(this._deferredPositionUpdate)
           }
-          get contrast() {
-            return this._contrast
+          _checkInputs() {
+            const UU = this.movement,
+              uU = 0 !== this.cameraDirection.x || 0 !== this.cameraDirection.y || 0 !== this.cameraDirection.z;
+            UU.panAccumulatedPixels.addInPlace(this.cameraDirection), UU.rotationAccumulatedPixels.x += this.cameraRotation.x, UU.rotationAccumulatedPixels.y += this.cameraRotation.y, UU.computeCurrentFrameDeltas(), this.cameraDirection.XM(UU.panDeltaCurrentFrame), this.cameraRotation.set(UU.rotationDeltaCurrentFrame.x, UU.rotationDeltaCurrentFrame.y);
+            const FU = this.speed * this._panningEpsilon;
+            !uU && Math.abs(this.cameraDirection.x) < FU && Math.abs(this.cameraDirection.y) < FU && Math.abs(this.cameraDirection.z) < FU && (this.cameraDirection.xFU(0), UU.resetPanVelocity());
+            const tU = this.invertRotation ? -this.inverseRotationSpeed : 1,
+              aU = this._decideIfNeedsToMove(),
+              gU = !(!this.cameraRotation.x && !this.cameraRotation.y);
+            if (this._deferredUpdated = !1, this._deferredRotationUpdate.XM(this.rotation), this._deferredPositionUpdate.XM(this.position), this.rotationQuaternion && this._deferredRotationQuaternionUpdate.XM(this.rotationQuaternion), aU && this._updatePosition(), gU) {
+              if (this.rotationQuaternion && this.rotationQuaternion.toEulerAnglesToRef(this._deferredRotationUpdate), this._deferredRotationUpdate.x += this.cameraRotation.x * tU, this._deferredRotationUpdate.y += this.cameraRotation.y * tU, !this.noRotationConstraint) {
+                const UU = 1.570796;
+                this._deferredRotationUpdate.x > UU && (this._deferredRotationUpdate.x = UU), this._deferredRotationUpdate.x < -UU && (this._deferredRotationUpdate.x = -UU)
+              }
+              if (this._deferOnly ? this._deferredUpdated = !0 : this.rotation.XM(this._deferredRotationUpdate), this.rotationQuaternion) {
+                this._deferredRotationUpdate.lengthSquared() && (pU.h.RotationYawPitchRollToRef(this._deferredRotationUpdate.y, this._deferredRotationUpdate.x, this._deferredRotationUpdate.z, this._deferredRotationQuaternionUpdate), this._deferOnly ? this._deferredUpdated = !0 : this.rotationQuaternion.XM(this._deferredRotationQuaternionUpdate))
+              }
+            }
+            this.cameraDirection.xFU(0), this.cameraRotation.set(0, 0), super._checkInputs()
           }
-          set contrast(UU) {
-            this._contrast !== UU && (this._contrast = UU, this._updateParameters())
+          _updateCameraRotationMatrix() {
+            this.rotationQuaternion ? this.rotationQuaternion.toRotationMatrix(this._cameraRotationMatrix) : pU.e.RotationYawPitchRollToRef(this.rotation.y, this.rotation.x, this.rotation.z, this._cameraRotationMatrix)
           }
-          get whiteBalanceEnabled() {
-            return this._whiteBalanceEnabled
+          _rotateUpVectorWithCameraRotationMatrix() {
+            return pU.p.TransformNormalToRef(pU.p.UpReadOnly, this._cameraRotationMatrix, this.upVector), this
           }
-          set whiteBalanceEnabled(UU) {
-            this._whiteBalanceEnabled !== UU && (this._whiteBalanceEnabled = UU, this._updateParameters())
+          _getViewMatrix() {
+            return this.lockedTarget && this.setTarget(this._getLockedTargetPosition()), this._updateCameraRotationMatrix(), this.rotationQuaternion && this._cachedQuaternionRotationZ != this.rotationQuaternion.z ? (this._rotateUpVectorWithCameraRotationMatrix(), this._cachedQuaternionRotationZ = this.rotationQuaternion.z) : this._cachedRotationZ !== this.rotation.z && (this._rotateUpVectorWithCameraRotationMatrix(), this._cachedRotationZ = this.rotation.z), pU.p.TransformCoordinatesToRef(this._referencePoint, this._cameraRotationMatrix, this._transformedReferencePoint), this.position.addToRef(this._transformedReferencePoint, this._currentTarget), this.updateUpVectorFromRotation && (this.rotationQuaternion ? NU.c.Y.rotateByQuaternionToRef(this.rotationQuaternion, this.upVector) : (pU.h.FromEulerVectorToRef(this.rotation, xU), NU.c.Y.rotateByQuaternionToRef(xU, this.upVector))), this._computeViewMatrix(this.position, this._currentTarget, this.upVector), this._viewMatrix
           }
-          get temperature() {
-            return this._temperature
+          _computeViewMatrix(UU, uU, FU) {
+            if (this.vY().useRightHandedSystem ? pU.e.LookAtRHToRef(UU, uU, FU, this._viewMatrix) : pU.e.LookAtLHToRef(UU, uU, FU, this._viewMatrix), this.parent) {
+              const UU = this.parent.getWorldMatrix();
+              this._viewMatrix.invert(), this._viewMatrix.multiplyToRef(UU, this._viewMatrix), this._viewMatrix.invert(), this._markSyncedWithParent()
+            }
           }
-          set temperature(UU) {
-            UU = Number.isNaN(UU) ? nU : Math.max(UU, nU), this._temperature !== UU && (this._temperature = UU, this._updateParameters())
+          createRigCamera(uU, FU) {
+            if (this.cameraRigMode !== gU.d.RIG_MODE_NONE) {
+              const FU = new UU(uU, this.position.clone(), this.vY());
+              return FU.isRigCamera = !0, FU.rigParent = this, this.cameraRigMode === gU.d.RIG_MODE_VR && (this.rotationQuaternion || (this.rotationQuaternion = new pU.h), FU._cameraRigParams = {}, FU.rotationQuaternion = new pU.h), FU.mode = this.mode, FU.orthoLeft = this.orthoLeft, FU.orthoRight = this.orthoRight, FU.orthoTop = this.orthoTop, FU.orthoBottom = this.orthoBottom, FU
+            }
+            return null
           }
-          get tint() {
-            return this._tint
+          _updateRigCameras() {
+            const UU = this._rigCameras[0],
+              uU = this._rigCameras[1];
+            switch (this.computeWorldMatrix(), this.cameraRigMode) {
+              case gU.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case gU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case gU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+              case gU.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case gU.d.RIG_MODE_STEREOSCOPIC_INTERLACED: {
+                const FU = this.cameraRigMode === gU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED ? 1 : -1,
+                  tU = this.cameraRigMode === gU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED ? -1 : 1;
+                this._getRigCamPositionAndTarget(this._cameraRigParams.stereoHalfAngle * FU, UU), this._getRigCamPositionAndTarget(this._cameraRigParams.stereoHalfAngle * tU, uU);
+                break
+              }
+              case gU.d.RIG_MODE_VR:
+                UU.rotationQuaternion && uU.rotationQuaternion && this.rotationQuaternion ? (UU.rotationQuaternion.XM(this.rotationQuaternion), uU.rotationQuaternion.XM(this.rotationQuaternion)) : (UU.rotation.XM(this.rotation), uU.rotation.XM(this.rotation)), UU.position.XM(this.position), uU.position.XM(this.position)
+            }
+            super._updateRigCameras()
           }
-          set tint(UU) {
-            UU = (0, kU.Clamp)(UU, -150, TU), this._tint !== UU && (this._tint = UU, this._updateParameters())
-          }
-          _getWhiteBalanceMatrix() {
-            return null !== this._whiteBalanceMatrix && this._whiteBalanceMatrixTemperature === this._temperature && this._whiteBalanceMatrixTint === this._tint || (this._whiteBalanceMatrixTemperature = this._temperature, this._whiteBalanceMatrixTint = this._tint, this._whiteBalanceMatrix = function(UU, oU) {
-              const yU = CU(hU(UU, oU), eU),
-                qU = KU.multiply(yU).multiply(FU);
-              return MU.e.GetAsMatrix3x3(qU)
-            }(this._temperature, this._tint)), this._whiteBalanceMatrix
-          }
-          get vignetteCentreY() {
-            return this.vignetteCenterY
-          }
-          set vignetteCentreY(UU) {
-            this.vignetteCenterY = UU
-          }
-          get vignetteCentreX() {
-            return this.vignetteCenterX
-          }
-          set vignetteCentreX(UU) {
-            this.vignetteCenterX = UU
-          }
-          get vignetteBlendMode() {
-            return this._vignetteBlendMode
-          }
-          set vignetteBlendMode(UU) {
-            this._vignetteBlendMode !== UU && (this._vignetteBlendMode = UU, this._updateParameters())
-          }
-          get vignetteEnabled() {
-            return this._vignetteEnabled
-          }
-          set vignetteEnabled(UU) {
-            this._vignetteEnabled !== UU && (this._vignetteEnabled = UU, this._updateParameters())
-          }
-          get ditheringEnabled() {
-            return this._ditheringEnabled
-          }
-          set ditheringEnabled(UU) {
-            this._ditheringEnabled !== UU && (this._ditheringEnabled = UU, this._updateParameters())
-          }
-          get ditheringIntensity() {
-            return this._ditheringIntensity
-          }
-          set ditheringIntensity(UU) {
-            this._ditheringIntensity !== UU && (this._ditheringIntensity = UU, this._updateParameters())
-          }
-          get skipFinalColorClamp() {
-            return this._skipFinalColorClamp
-          }
-          set skipFinalColorClamp(UU) {
-            this._skipFinalColorClamp !== UU && (this._skipFinalColorClamp = UU, this._updateParameters())
-          }
-          get applyByPostProcess() {
-            return this._applyByPostProcess
-          }
-          set applyByPostProcess(UU) {
-            this._applyByPostProcess !== UU && (this._applyByPostProcess = UU, this._updateParameters())
-          }
-          get isEnabled() {
-            return this._isEnabled
-          }
-          set isEnabled(UU) {
-            this._isEnabled !== UU && (this._isEnabled = UU, this._updateParameters())
-          }
-          _updateParameters() {
-            this.onUpdateParameters.notifyObservers(this)
+          _getRigCamPositionAndTarget(uU, FU) {
+            this.getTarget().subtractToRef(this.position, UU._TargetFocalPoint), UU._TargetFocalPoint.normalize().scaleInPlace(this._initialFocalDistance);
+            const tU = UU._TargetFocalPoint.addInPlace(this.position);
+            pU.e.TranslationToRef(-tU.x, -tU.y, -tU.z, UU._TargetTransformMatrix), UU._TargetTransformMatrix.multiplyToRef(pU.e.RotationAxis(FU.upVector, uU), UU._RigCamTransformMatrix), pU.e.TranslationToRef(tU.x, tU.y, tU.z, UU._TargetTransformMatrix), UU._RigCamTransformMatrix.multiplyToRef(UU._TargetTransformMatrix, UU._RigCamTransformMatrix), pU.p.TransformCoordinatesToRef(this.position, UU._RigCamTransformMatrix, FU.position), FU.setTarget(tU)
           }
           getClassName() {
-            return "ImageProcessingConfiguration"
-          }
-          prepareDefines(oU) {
-            if ((arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) !== this.applyByPostProcess || !this._isEnabled) return oU.WHITEBALANCE = !1, oU.VIGNETTE = !1, oU.TONEMAPPING = 0, oU.CONTRAST = !1, oU.EXPOSURE = !1, oU.COLORCURVES = !1, oU.COLORGRADING = !1, oU.COLORGRADING3D = !1, oU.DITHER = !1, oU.IMAGEPROCESSING = !1, oU.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, void(oU.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess && this._isEnabled);
-            if (oU.WHITEBALANCE = this._whiteBalanceEnabled, oU.VIGNETTE = this.vignetteEnabled, oU.VIGNETTEBLENDMODEMULTIPLY = this.vignetteBlendMode === UU._VIGNETTEMODE_MULTIPLY, oU.VIGNETTEBLENDMODEOPAQUE = !oU.VIGNETTEBLENDMODEMULTIPLY, this._toneMappingEnabled) switch (this._toneMappingType) {
-              case UU.TONEMAPPING_KHR_PBR_NEUTRAL:
-                oU.TONEMAPPING = 3;
-                break;
-              case UU.TONEMAPPING_ACES:
-                oU.TONEMAPPING = 2;
-                break;
-              default:
-                oU.TONEMAPPING = 1
-            } else oU.TONEMAPPING = 0;
-            oU.CONTRAST = 1 !== this.contrast, oU.EXPOSURE = 1 !== this.exposure, oU.COLORCURVES = this.colorCurvesEnabled && !!this.colorCurves, oU.COLORGRADING = this.colorGradingEnabled && !!this.colorGradingTexture, oU.COLORGRADING ? oU.COLORGRADING3D = this.colorGradingTexture.is3D : oU.COLORGRADING3D = !1, oU.SAMPLER3DGREENDEPTH = this.colorGradingWithGreenDepth, oU.SAMPLER3DBGRMAP = this.colorGradingBGR, oU.DITHER = this._ditheringEnabled, oU.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess, oU.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, oU.IMAGEPROCESSING = oU.WHITEBALANCE || oU.VIGNETTE || !!oU.TONEMAPPING || oU.CONTRAST || oU.EXPOSURE || oU.COLORCURVES || oU.COLORGRADING || oU.DITHER
-          }
-          isReady() {
-            return !this.colorGradingEnabled || !this.colorGradingTexture || this.colorGradingTexture.isReady()
-          }
-          bind(UU, oU) {
-            if (this._whiteBalanceEnabled && UU.setMatrix3x3("whiteBalanceMatrix", this._getWhiteBalanceMatrix()), this._colorCurvesEnabled && this.colorCurves && aU(this.colorCurves, UU), this._vignetteEnabled || this._ditheringEnabled) {
-              const yU = 1 / (this.outputTextureWidth || UU.Ep().getRenderWidth()),
-                qU = 1 / (this.outputTextureHeight || UU.Ep().getRenderHeight());
-              if (UU.setFloat2("vInverseScreenSize", yU, qU), this._ditheringEnabled && UU.setFloat("ditherIntensity", .5 * this._ditheringIntensity), this._vignetteEnabled) {
-                const RU = null != oU ? oU : qU / yU;
-                let DU = Math.tan(.5 * this.vignetteCameraFov),
-                  VU = DU * RU;
-                const kU = Math.sqrt(VU * DU);
-                VU = (0, OU.l)(VU, kU, this.vignetteStretch), DU = (0, OU.l)(DU, kU, this.vignetteStretch), UU.setFloat4("vignetteSettings1", VU, DU, -VU * this.vignetteCenterX, -DU * this.vignetteCenterY);
-                const MU = -2 * this.vignetteWeight;
-                UU.setFloat4("vignetteSettings2", this.vignetteColor.r, this.vignetteColor.g, this.vignetteColor.b, MU)
-              }
-            }
-            if (UU.setFloat("exposureLinear", this.exposure), UU.setFloat("contrast", this.contrast), this.colorGradingTexture) {
-              UU.setTexture("txColorTransform", this.colorGradingTexture);
-              const oU = this.colorGradingTexture.getSize().height;
-              UU.setFloat4("colorTransformSettings", (oU - 1) / oU, .5 / oU, oU, this.colorGradingTexture.level)
-            }
-          }
-          clone() {
-            return lU.c.Clone((() => new UU), this)
-          }
-          serialize() {
-            return lU.c.Serialize(this)
-          }
-          static get VIGNETTEMODE_MULTIPLY() {
-            return this._VIGNETTEMODE_MULTIPLY
-          }
-          static get VIGNETTEMODE_OPAQUE() {
-            return this._VIGNETTEMODE_OPAQUE
+            return "TargetCamera"
           }
         }, (() => {
-          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          oU = [(0, RU.i)()], yU = [(0, RU.L)()], ZU = [(0, RU.B)("colorGradingTexture")], PU = [(0, RU.L)()], pU = [(0, RU.L)()], mU = [(0, RU.L)()], wU = [(0, RU.L)()], sU = [(0, RU.L)()], GU = [(0, RU.L)()], YU = [(0, RU.L)()], QU = [(0, RU.L)()], AU = [(0, RU.L)()], HU = [(0, RU.L)()], bU = [(0, RU.L)()], xU = [(0, RU.L)()], NU = [(0, RU.L)()], zU = [(0, RU.L)()], vU = [(0, RU.q)()], tU = [(0, RU.L)()], gU = [(0, RU.L)()], LU = [(0, RU.L)()], IU = [(0, RU.L)()], BU = [(0, RU.L)()], jU = [(0, RU.L)()], SU = [(0, RU.L)()], dU = [(0, RU.L)()], uU = [(0, RU.L)()], XU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
+          const gU = "function" === typeof Symbol && Symbol.metadata ? Object.create(oU[Symbol.metadata] ?? null) : void 0;
+          uU = [(0, aU.K)()], FU = [(0, aU.I)()], dU = [(0, aU.K)()], AU = [(0, aU.x)("lockedTargetId")], (0, tU.j)(null, null, uU, {
             kind: "field",
-            name: "colorCurves",
+            name: "updateUpVectorFromRotation",
             static: !1,
             private: !1,
             access: {
-              has: UU => "colorCurves" in UU,
-              get: UU => UU.colorCurves,
-              set: (UU, oU) => {
-                UU.colorCurves = oU
+              has: UU => "updateUpVectorFromRotation" in UU,
+              get: UU => UU.updateUpVectorFromRotation,
+              set: (UU, uU) => {
+                UU.updateUpVectorFromRotation = uU
               }
             },
-            metadata: DU
-          }, EU, WU), (0, qU.g)(null, null, yU, {
+            metadata: gU
+          }, LU, eU), (0, tU.j)(null, null, FU, {
             kind: "field",
-            name: "_colorCurvesEnabled",
+            name: "rotation",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_colorCurvesEnabled" in UU,
-              get: UU => UU._colorCurvesEnabled,
-              set: (UU, oU) => {
-                UU._colorCurvesEnabled = oU
+              has: UU => "rotation" in UU,
+              get: UU => UU.rotation,
+              set: (UU, uU) => {
+                UU.rotation = uU
               }
             },
-            metadata: DU
-          }, cU, iU), (0, qU.g)(null, null, ZU, {
+            metadata: gU
+          }, bU, qU), (0, tU.j)(null, null, dU, {
             kind: "field",
-            name: "_colorGradingTexture",
+            name: "speed",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_colorGradingTexture" in UU,
-              get: UU => UU._colorGradingTexture,
-              set: (UU, oU) => {
-                UU._colorGradingTexture = oU
+              has: UU => "speed" in UU,
+              get: UU => UU.speed,
+              set: (UU, uU) => {
+                UU.speed = uU
               }
             },
-            metadata: DU
-          }, fU, Uo), (0, qU.g)(null, null, PU, {
+            metadata: gU
+          }, CU, vU), (0, tU.j)(null, null, AU, {
             kind: "field",
-            name: "_colorGradingEnabled",
+            name: "lockedTarget",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_colorGradingEnabled" in UU,
-              get: UU => UU._colorGradingEnabled,
-              set: (UU, oU) => {
-                UU._colorGradingEnabled = oU
+              has: UU => "lockedTarget" in UU,
+              get: UU => UU.lockedTarget,
+              set: (UU, uU) => {
+                UU.lockedTarget = uU
               }
             },
-            metadata: DU
-          }, oo, yo), (0, qU.g)(null, null, pU, {
-            kind: "field",
-            name: "_colorGradingWithGreenDepth",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_colorGradingWithGreenDepth" in UU,
-              get: UU => UU._colorGradingWithGreenDepth,
-              set: (UU, oU) => {
-                UU._colorGradingWithGreenDepth = oU
-              }
-            },
-            metadata: DU
-          }, qo, Ro), (0, qU.g)(null, null, mU, {
-            kind: "field",
-            name: "_colorGradingBGR",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_colorGradingBGR" in UU,
-              get: UU => UU._colorGradingBGR,
-              set: (UU, oU) => {
-                UU._colorGradingBGR = oU
-              }
-            },
-            metadata: DU
-          }, Do, Vo), (0, qU.g)(null, null, wU, {
-            kind: "field",
-            name: "_exposure",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_exposure" in UU,
-              get: UU => UU._exposure,
-              set: (UU, oU) => {
-                UU._exposure = oU
-              }
-            },
-            metadata: DU
-          }, ko, Mo), (0, qU.g)(null, null, sU, {
-            kind: "field",
-            name: "_toneMappingEnabled",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_toneMappingEnabled" in UU,
-              get: UU => UU._toneMappingEnabled,
-              set: (UU, oU) => {
-                UU._toneMappingEnabled = oU
-              }
-            },
-            metadata: DU
-          }, Zo, no), (0, qU.g)(null, null, GU, {
-            kind: "field",
-            name: "_toneMappingType",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_toneMappingType" in UU,
-              get: UU => UU._toneMappingType,
-              set: (UU, oU) => {
-                UU._toneMappingType = oU
-              }
-            },
-            metadata: DU
-          }, To, ho), (0, qU.g)(null, null, YU, {
-            kind: "field",
-            name: "_contrast",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_contrast" in UU,
-              get: UU => UU._contrast,
-              set: (UU, oU) => {
-                UU._contrast = oU
-              }
-            },
-            metadata: DU
-          }, Po, po), (0, qU.g)(null, null, QU, {
-            kind: "field",
-            name: "_whiteBalanceEnabled",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_whiteBalanceEnabled" in UU,
-              get: UU => UU._whiteBalanceEnabled,
-              set: (UU, oU) => {
-                UU._whiteBalanceEnabled = oU
-              }
-            },
-            metadata: DU
-          }, mo, Co), (0, qU.g)(null, null, AU, {
-            kind: "field",
-            name: "_temperature",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_temperature" in UU,
-              get: UU => UU._temperature,
-              set: (UU, oU) => {
-                UU._temperature = oU
-              }
-            },
-            metadata: DU
-          }, wo, Ko), (0, qU.g)(null, null, HU, {
-            kind: "field",
-            name: "_tint",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_tint" in UU,
-              get: UU => UU._tint,
-              set: (UU, oU) => {
-                UU._tint = oU
-              }
-            },
-            metadata: DU
-          }, Fo, eo), (0, qU.g)(null, null, bU, {
-            kind: "field",
-            name: "vignetteStretch",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteStretch" in UU,
-              get: UU => UU.vignetteStretch,
-              set: (UU, oU) => {
-                UU.vignetteStretch = oU
-              }
-            },
-            metadata: DU
-          }, so, ro), (0, qU.g)(null, null, xU, {
-            kind: "field",
-            name: "vignetteCenterX",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteCenterX" in UU,
-              get: UU => UU.vignetteCenterX,
-              set: (UU, oU) => {
-                UU.vignetteCenterX = oU
-              }
-            },
-            metadata: DU
-          }, ao, Oo), (0, qU.g)(null, null, NU, {
-            kind: "field",
-            name: "vignetteCenterY",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteCenterY" in UU,
-              get: UU => UU.vignetteCenterY,
-              set: (UU, oU) => {
-                UU.vignetteCenterY = oU
-              }
-            },
-            metadata: DU
-          }, Jo, Go), (0, qU.g)(null, null, zU, {
-            kind: "field",
-            name: "vignetteWeight",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteWeight" in UU,
-              get: UU => UU.vignetteWeight,
-              set: (UU, oU) => {
-                UU.vignetteWeight = oU
-              }
-            },
-            metadata: DU
-          }, Yo, Qo), (0, qU.g)(null, null, vU, {
-            kind: "field",
-            name: "vignetteColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteColor" in UU,
-              get: UU => UU.vignetteColor,
-              set: (UU, oU) => {
-                UU.vignetteColor = oU
-              }
-            },
-            metadata: DU
-          }, Ao, Ho), (0, qU.g)(null, null, tU, {
-            kind: "field",
-            name: "vignetteCameraFov",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "vignetteCameraFov" in UU,
-              get: UU => UU.vignetteCameraFov,
-              set: (UU, oU) => {
-                UU.vignetteCameraFov = oU
-              }
-            },
-            metadata: DU
-          }, bo, xo), (0, qU.g)(null, null, gU, {
-            kind: "field",
-            name: "_vignetteBlendMode",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_vignetteBlendMode" in UU,
-              get: UU => UU._vignetteBlendMode,
-              set: (UU, oU) => {
-                UU._vignetteBlendMode = oU
-              }
-            },
-            metadata: DU
-          }, No, zo), (0, qU.g)(null, null, LU, {
-            kind: "field",
-            name: "_vignetteEnabled",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_vignetteEnabled" in UU,
-              get: UU => UU._vignetteEnabled,
-              set: (UU, oU) => {
-                UU._vignetteEnabled = oU
-              }
-            },
-            metadata: DU
-          }, vo, to), (0, qU.g)(null, null, IU, {
-            kind: "field",
-            name: "_ditheringEnabled",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_ditheringEnabled" in UU,
-              get: UU => UU._ditheringEnabled,
-              set: (UU, oU) => {
-                UU._ditheringEnabled = oU
-              }
-            },
-            metadata: DU
-          }, go, Lo), (0, qU.g)(null, null, BU, {
-            kind: "field",
-            name: "_ditheringIntensity",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_ditheringIntensity" in UU,
-              get: UU => UU._ditheringIntensity,
-              set: (UU, oU) => {
-                UU._ditheringIntensity = oU
-              }
-            },
-            metadata: DU
-          }, Io, Bo), (0, qU.g)(null, null, jU, {
-            kind: "field",
-            name: "_skipFinalColorClamp",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_skipFinalColorClamp" in UU,
-              get: UU => UU._skipFinalColorClamp,
-              set: (UU, oU) => {
-                UU._skipFinalColorClamp = oU
-              }
-            },
-            metadata: DU
-          }, jo, So), (0, qU.g)(null, null, SU, {
-            kind: "field",
-            name: "_applyByPostProcess",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_applyByPostProcess" in UU,
-              get: UU => UU._applyByPostProcess,
-              set: (UU, oU) => {
-                UU._applyByPostProcess = oU
-              }
-            },
-            metadata: DU
-          }, uo, Xo), (0, qU.g)(null, null, dU, {
-            kind: "field",
-            name: "_isEnabled",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_isEnabled" in UU,
-              get: UU => UU._isEnabled,
-              set: (UU, oU) => {
-                UU._isEnabled = oU
-              }
-            },
-            metadata: DU
-          }, Eo, Wo), (0, qU.g)(null, null, uU, {
-            kind: "field",
-            name: "outputTextureWidth",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "outputTextureWidth" in UU,
-              get: UU => UU.outputTextureWidth,
-              set: (UU, oU) => {
-                UU.outputTextureWidth = oU
-              }
-            },
-            metadata: DU
-          }, co, io), (0, qU.g)(null, null, XU, {
-            kind: "field",
-            name: "outputTextureHeight",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "outputTextureHeight" in UU,
-              get: UU => UU.outputTextureHeight,
-              set: (UU, oU) => {
-                UU.outputTextureHeight = oU
-              }
-            },
-            metadata: DU
-          }, fo, Uy), DU && Object.defineProperty(UU, Symbol.metadata, {
+            metadata: gU
+          }, iU, sU), gU && Object.defineProperty(UU, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: DU
+            value: gU
           })
-        })(), UU.TONEMAPPING_STANDARD = 0, UU.TONEMAPPING_ACES = 1, UU.TONEMAPPING_KHR_PBR_NEUTRAL = 2, UU.PrepareUniforms = JU.i, UU.PrepareSamplers = JU.e, UU._VIGNETTEMODE_MULTIPLY = 0, UU._VIGNETTEMODE_OPAQUE = 1, UU
+        })(), UU._RigCamTransformMatrix = new pU.e, UU._TargetTransformMatrix = new pU.e, UU._TargetFocalPoint = new pU.p, UU
       })(),
-      QU = !1;
+      eU = !1;
 
-    function AU(UU) {
-      const oU = lU.c.Parse((() => new YU), UU, null, null);
-      return void 0 !== UU.vignetteCentreX && (oU.vignetteCenterX = UU.vignetteCentreX), void 0 !== UU.vignetteCentreY && (oU.vignetteCenterY = UU.vignetteCentreY), oU
-    }
-
-    function HU() {
-      QU || (QU = !0, YU.Parse = AU, lU.c._ImageProcessingConfigurationParser = AU, (0, GU.e)("BABYLON.ImageProcessingConfiguration", YU))
+    function bU() {
+      eU || (eU = !0, dU.b.AddNodeConstructor("TargetCamera", ((UU, uU) => () => new LU(UU, pU.p.Zero(), uU))))
     }
   },
-  43514: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU
+  43730: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU
     });
-    var qU = yU(41680),
-      RU = yU(43483);
-    class DU {
-      constructor(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          qU = arguments.length > 3 ? arguments[3] : void 0,
-          RU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          DU = arguments.length > 5 ? arguments[5] : void 0;
-        this._uniformNames = [], this._valueCache = {}, this._engine = UU, this._noUBO = !UU.supportsUniformBuffers || RU, this._dynamic = yU, this._name = qU ?? "no-name", this._data = oU || [], this._uniformLocations = {}, this._uniformSizes = {}, this._uniformArraySizes = {}, this._uniformLocationPointer = 0, this._needSync = !1, this._dataGeneration = 0, this._trackUBOsInFrame = !1, (void 0 === DU && this._engine._features.trackUbosInFrame || !0 === DU) && (this._buffers = [], this._bufferIndex = -1, this._bufferUpdatedLastFrame = !1, this._createBufferOnWrite = !1, this._currentFrameId = 0, this._trackUBOsInFrame = !0, this._resetOwnerSlots()), this._noUBO ? (this.updateMatrix3x3 = this._updateMatrix3x3ForEffect, this.updateMatrix2x2 = this._updateMatrix2x2ForEffect, this.updateFloat = this._updateFloatForEffect, this.updateFloat2 = this._updateFloat2ForEffect, this.updateFloat3 = this._updateFloat3ForEffect, this.updateFloat4 = this._updateFloat4ForEffect, this.updateFloatArray = this._updateFloatArrayForEffect, this.updateArray = this._updateArrayForEffect, this.updateIntArray = this._updateIntArrayForEffect, this.updateUIntArray = this._updateUIntArrayForEffect, this.RqU = this._updateMatrixForEffect, this.updateMatrices = this._updateMatricesForEffect, this.updateVector3 = this._updateVector3ForEffect, this.updateVector4 = this._updateVector4ForEffect, this.updateColor3 = this._updateColor3ForEffect, this.updateColor4 = this._updateColor4ForEffect, this.updateDirectColor4 = this._updateDirectColor4ForEffect, this.updateInt = this._updateIntForEffect, this.updateInt2 = this._updateInt2ForEffect, this.updateInt3 = this._updateInt3ForEffect, this.updateInt4 = this._updateInt4ForEffect, this.updateUInt = this._updateUIntForEffect, this.updateUInt2 = this._updateUInt2ForEffect, this.updateUInt3 = this._updateUInt3ForEffect, this.updateUInt4 = this._updateUInt4ForEffect) : (this._engine._uniformBuffers.push(this), this.updateMatrix3x3 = this._updateMatrix3x3ForUniform, this.updateMatrix2x2 = this._updateMatrix2x2ForUniform, this.updateFloat = this._updateFloatForUniform, this.updateFloat2 = this._updateFloat2ForUniform, this.updateFloat3 = this._updateFloat3ForUniform, this.updateFloat4 = this._updateFloat4ForUniform, this.updateFloatArray = this._updateFloatArrayForUniform, this.updateArray = this._updateArrayForUniform, this.updateIntArray = this._updateIntArrayForUniform, this.updateUIntArray = this._updateUIntArrayForUniform, this.RqU = this._updateMatrixForUniform, this.updateMatrices = this._updateMatricesForUniform, this.updateVector3 = this._updateVector3ForUniform, this.updateVector4 = this._updateVector4ForUniform, this.updateColor3 = this._updateColor3ForUniform, this.updateColor4 = this._updateColor4ForUniform, this.updateDirectColor4 = this._updateDirectColor4ForUniform, this.updateInt = this._updateIntForUniform, this.updateInt2 = this._updateInt2ForUniform, this.updateInt3 = this._updateInt3ForUniform, this.updateInt4 = this._updateInt4ForUniform, this.updateUInt = this._updateUIntForUniform, this.updateUInt2 = this._updateUInt2ForUniform, this.updateUInt3 = this._updateUInt3ForUniform, this.updateUInt4 = this._updateUInt4ForUniform)
-      }
-      get useUbo() {
-        return !this._noUBO
-      }
-      get isSync() {
-        return !this._needSync
-      }
-      isDynamic() {
-        return this._dynamic
-      }
-      getData() {
-        return this._bufferData
-      }
-      getBuffer() {
-        return this._buffer
-      }
-      getUniformNames() {
-        return this._uniformNames
-      }
-      _fillAlignment(UU) {
-        let oU;
-        if (oU = UU <= 2 ? UU : 4, this._uniformLocationPointer % oU !== 0) {
-          const UU = this._uniformLocationPointer;
-          this._uniformLocationPointer += oU - this._uniformLocationPointer % oU;
-          const yU = this._uniformLocationPointer - UU;
-          for (let oU = 0; oU < yU; oU++) this._data.push(0)
-        }
-      }
-      addUniform(UU, oU) {
-        let yU, qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (qU > 0 && "number" === typeof oU && (this._uniformArraySizes[UU] = {
-            strideSize: oU,
-            arraySize: qU
-          }), void 0 === this._uniformLocations[UU] && (this._uniformNames.push(UU), !this._noUBO)) {
-          if (qU > 0) {
-            if (oU instanceof Array) throw "addUniform should not be use with Array in UBO: " + UU;
-            if (this._fillAlignment(4), 16 == oU) oU *= qU;
-            else {
-              oU = oU * qU + (4 - oU) * qU
-            }
-            yU = [];
-            for (let UU = 0; UU < oU; UU++) yU.push(0)
-          } else {
-            if (oU instanceof Array) yU = oU, oU = yU.length;
-            else {
-              yU = [];
-              for (let UU = 0; UU < oU; UU++) yU.push(0)
-            }
-            this._fillAlignment(oU)
-          }
-          this._uniformSizes[UU] = oU, this._uniformLocations[UU] = this._uniformLocationPointer, this._uniformLocationPointer += oU;
-          for (let UU = 0; UU < oU; UU++) this._data.push(yU[UU]);
-          this._needSync = !0
-        }
-      }
-      addMatrix(UU, oU) {
-        this.addUniform(UU, Array.prototype.slice.call(oU.LVU()))
-      }
-      addFloat2(UU, oU, yU) {
-        const qU = [oU, yU];
-        this.addUniform(UU, qU)
-      }
-      addFloat3(UU, oU, yU, qU) {
-        const RU = [oU, yU, qU];
-        this.addUniform(UU, RU)
-      }
-      addColor3(UU, oU) {
-        const yU = [oU.r, oU.g, oU.b];
-        this.addUniform(UU, yU)
-      }
-      addColor4(UU, oU, yU) {
-        const qU = [oU.r, oU.g, oU.b, yU];
-        this.addUniform(UU, qU)
-      }
-      addVector3(UU, oU) {
-        const yU = [oU.x, oU.y, oU.z];
-        this.addUniform(UU, yU)
-      }
-      addMatrix3x3(UU) {
-        this.addUniform(UU, 12)
-      }
-      addMatrix2x2(UU) {
-        this.addUniform(UU, 8)
-      }
-      create() {
-        this._noUBO || this._buffer || (this._fillAlignment(4), this._bufferData = new Float32Array(this._data), this._dataGeneration++, this._rebuild(), this._needSync = !0)
-      }
-      _getNamesDebug() {
-        const UU = [];
-        let oU = 0;
-        for (const yU in this._uniformLocations)
-          if (UU.push(yU), 10 === ++oU) break;
-        return UU.join(",")
-      }
-      _rebuild() {
-        !this._noUBO && this._bufferData && (this._dynamic ? this._buffer = this._engine.createDynamicUniformBuffer(this._bufferData, this._name + "_UniformList:" + this._getNamesDebug()) : this._buffer = this._engine.createUniformBuffer(this._bufferData, this._name + "_UniformList:" + this._getNamesDebug()), this._trackUBOsInFrame && (this._buffers.push([this._buffer, this._engine._features.checkUbosContentBeforeUpload ? this._bufferData.slice() : void 0]), this._bufferIndex = this._buffers.length - 1, this._createBufferOnWrite = !1))
-      }
-      _rebuildAfterContextLost() {
-        this._trackUBOsInFrame && (this._buffers = [], this._currentFrameId = 0, this._resetOwnerSlots()), this._rebuild()
-      }
-      _resetOwnerSlots() {
-        if (this._ownerListsBySlot)
-          for (const UU of this._ownerListsBySlot.values()) this._removeOwnerBacklink(UU);
-        this._ownerListsBySlot = new Map, this._slotByOwner = new WeakMap, this._slotFrameId = [], this._ownerCount = 0, this._freeSlots = [], this._slotGeneration = []
-      }
-      get _numBuffers() {
-        return this._buffers.length
-      }
-      get _indexBuffer() {
-        return this._bufferIndex
-      }
-      get name() {
-        return this._name
-      }
-      set name(UU) {
-        this._name = UU
-      }
-      get currentEffect() {
-        return this._currentEffect
-      }
-      _buffersEqual(UU, oU) {
-        for (let yU = 0; yU < UU.length; ++yU)
-          if (UU[yU] !== oU[yU]) return !1;
-        return !0
-      }
-      _copyBuffer(UU, oU) {
-        for (let yU = 0; yU < UU.length; ++yU) oU[yU] = UU[yU]
-      }
-      update() {
-        if (!this._noUBO)
-          if (this.bindUniformBuffer(), this._buffer)
-            if (this._dynamic || this._needSync) {
-              if (this._buffers && this._buffers.length > 1 && this._buffers[this._bufferIndex][1]) {
-                if (this._buffersEqual(this._bufferData, this._buffers[this._bufferIndex][1])) return this._needSync = !1, void(this._createBufferOnWrite = this._trackUBOsInFrame);
-                this._copyBuffer(this._bufferData, this._buffers[this._bufferIndex][1])
-              }
-              this._bufferUpdatedLastFrame = !0, this._engine.updateUniformBuffer(this._buffer, this._bufferData), this._needSync = !1, this._createBufferOnWrite = this._trackUBOsInFrame
-            } else this._createBufferOnWrite = this._trackUBOsInFrame;
-        else this.create()
-      }
-      _updateOwnerKeyed(UU) {
-        if (this._noUBO || !this._trackUBOsInFrame) return void this.update();
-        this._buffer || this.create(), this._checkNewFrame();
-        let oU = this._slotByOwner.get(UU);
-        if (void 0 === oU && (oU = 0 === this._ownerCount && 1 === this._buffers.length && 0 === this._freeSlots.length ? 0 : this._takeFreeSlot(!0), this._slotByOwner.set(UU, oU), this._ownerCount++, UU._uniformBuffersWithOwnedSlot || (UU._uniformBuffersWithOwnedSlot = []), UU._uniformBuffersWithOwnedSlot.push(this), this._ownerListsBySlot.set(oU, UU._uniformBuffersWithOwnedSlot)), this._slotGeneration[oU] === this._dataGeneration) return this._bufferIndex = oU, this._buffer = this._buffers[oU][0], this.bindUniformBuffer(), this._slotFrameId[oU] = this._currentFrameId, this._needSync = !1, void(this._createBufferOnWrite = !1);
-        const yU = this._buffers[oU][1];
-        this._slotFrameId[oU] === this._currentFrameId && yU && !this._buffersEqual(this._bufferData, yU) && (oU = this._takeFreeSlot(!1)), this._bufferIndex = oU, this._buffer = this._buffers[oU][0], this.bindUniformBuffer();
-        const qU = this._buffers[oU][1];
-        qU && this._buffersEqual(this._bufferData, qU) || (qU && this._copyBuffer(this._bufferData, qU), this._bufferUpdatedLastFrame = !0, this._engine.updateUniformBuffer(this._buffer, this._bufferData)), this._slotFrameId[oU] = this._currentFrameId, this._slotGeneration[oU] = this._dataGeneration, this._needSync = !1, this._createBufferOnWrite = !1
-      }
-      _takeFreeSlot(UU) {
-        for (let yU = 0; yU < this._freeSlots.length; ++yU) {
-          const oU = this._freeSlots[yU];
-          if (this._slotFrameId[oU] !== this._currentFrameId) return UU && (this._freeSlots[yU] = this._freeSlots[this._freeSlots.length - 1], this._freeSlots.pop()), oU
-        }
-        this._rebuild();
-        const oU = this._buffers.length - 1;
-        return UU || this._freeSlots.push(oU), oU
-      }
-      _releaseOwnerSlot(UU) {
-        const oU = this._slotByOwner?.get(UU);
-        if (void 0 === oU) return;
-        this._slotByOwner.delete(UU);
-        const yU = this._ownerListsBySlot.get(oU);
-        yU && (this._removeOwnerBacklink(yU), this._ownerListsBySlot.delete(oU)), this._ownerCount--, this._freeSlots.push(oU)
-      }
-      _removeOwnerBacklink(UU) {
-        const oU = UU.indexOf(this); - 1 !== oU && (UU[oU] = UU[UU.length - 1], UU.pop())
-      }
-      _createNewBuffer() {
-        this._bufferIndex + 1 < this._buffers.length ? (this._bufferIndex++, this._buffer = this._buffers[this._bufferIndex][0], this._createBufferOnWrite = !1, this._needSync = !0) : this._rebuild()
-      }
-      _checkNewFrame() {
-        this._trackUBOsInFrame && this._currentFrameId !== this._engine.frameId && (this._currentFrameId = this._engine.frameId, this._createBufferOnWrite = !1, this._buffers && this._buffers.length > 0 ? (1 === this._buffers.length ? this._needSync = !this._bufferUpdatedLastFrame : this._needSync = 0 !== this._bufferIndex, this._bufferIndex = 0, this._buffer = this._buffers[this._bufferIndex][0]) : this._bufferIndex = -1)
-      }
-      updateUniform(UU, oU, yU) {
-        this._checkNewFrame();
-        let RU = this._uniformLocations[UU];
-        if (void 0 === RU) {
-          if (this._buffer) return void qU.d.Error("Cannot add an uniform after UBO has been created. uniformName=" + UU);
-          this.addUniform(UU, yU), RU = this._uniformLocations[UU]
-        }
-        if (this._buffer || this.create(), this._dynamic) {
-          for (let UU = 0; UU < yU; UU++) this._bufferData[RU + UU] = oU[UU];
-          this._dataGeneration++
-        } else {
-          let UU = !1;
-          for (let qU = 0; qU < yU; qU++)(16 === yU && !this._engine._features.uniformBufferHardCheckMatrix || this._bufferData[RU + qU] !== Math.fround(oU[qU])) && (UU = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[RU + qU] = oU[qU]);
-          this._needSync = this._needSync || UU, UU && this._dataGeneration++
-        }
-      }
-      updateUniformArray(UU, oU, yU) {
-        this._checkNewFrame();
-        const DU = this._uniformLocations[UU];
-        if (void 0 === DU) return void qU.d.Error("Cannot add an uniform Array dynamically. Please, add it using addUniform and make sure that uniform buffers are supported by the current engine.");
-        this._buffer || this.create();
-        const VU = this._uniformArraySizes[UU];
-        if (this._dynamic) {
-          for (let UU = 0; UU < yU; UU++) this._bufferData[DU + UU] = oU[UU];
-          this._dataGeneration++
-        } else {
-          let UU = !1,
-            qU = 0,
-            kU = 0;
-          for (let MU = 0; MU < yU; MU++)
-            if (this._bufferData[DU + 4 * kU + qU] !== RU.m.FloatRound(oU[MU]) && (UU = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[DU + 4 * kU + qU] = oU[MU]), qU++, qU === VU.strideSize) {
-              for (; qU < 4; qU++) this._bufferData[DU + 4 * kU + qU] = 0;
-              qU = 0, kU++
-            } this._needSync = this._needSync || UU, UU && this._dataGeneration++
-        }
-      }
-      _cacheMatrix(UU, oU) {
-        this._checkNewFrame();
-        const yU = this._valueCache[UU],
-          qU = oU.updateFlag;
-        return (void 0 === yU || yU !== qU) && (this._valueCache[UU] = qU, !0)
-      }
-      _updateMatrix3x3ForUniform(UU, oU) {
-        for (let yU = 0; yU < 3; yU++) DU._TempBuffer[4 * yU] = oU[3 * yU], DU._TempBuffer[4 * yU + 1] = oU[3 * yU + 1], DU._TempBuffer[4 * yU + 2] = oU[3 * yU + 2], DU._TempBuffer[4 * yU + 3] = 0;
-        this.updateUniform(UU, DU._TempBuffer, 12)
-      }
-      _updateMatrix3x3ForEffect(UU, oU) {
-        this._currentEffect.setMatrix3x3(UU, oU)
-      }
-      _updateMatrix2x2ForEffect(UU, oU) {
-        this._currentEffect.setMatrix2x2(UU, oU)
-      }
-      _updateMatrix2x2ForUniform(UU, oU) {
-        for (let yU = 0; yU < 2; yU++) DU._TempBuffer[4 * yU] = oU[2 * yU], DU._TempBuffer[4 * yU + 1] = oU[2 * yU + 1], DU._TempBuffer[4 * yU + 2] = 0, DU._TempBuffer[4 * yU + 3] = 0;
-        this.updateUniform(UU, DU._TempBuffer, 8)
-      }
-      _updateFloatForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setFloat(UU + yU, oU)
-      }
-      _updateFloatForUniform(UU, oU) {
-        DU._TempBuffer[0] = oU, this.updateUniform(UU, DU._TempBuffer, 1)
-      }
-      _updateFloat2ForEffect(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setFloat2(UU + qU, oU, yU)
-      }
-      _updateFloat2ForUniform(UU, oU, yU) {
-        DU._TempBuffer[0] = oU, DU._TempBuffer[1] = yU, this.updateUniform(UU, DU._TempBuffer, 2)
-      }
-      _updateFloat3ForEffect(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setFloat3(UU + RU, oU, yU, qU)
-      }
-      _updateFloat3ForUniform(UU, oU, yU, qU) {
-        DU._TempBuffer[0] = oU, DU._TempBuffer[1] = yU, DU._TempBuffer[2] = qU, this.updateUniform(UU, DU._TempBuffer, 3)
-      }
-      _updateFloat4ForEffect(UU, oU, yU, qU, RU) {
-        let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setFloat4(UU + DU, oU, yU, qU, RU)
-      }
-      _updateFloat4ForUniform(UU, oU, yU, qU, RU) {
-        DU._TempBuffer[0] = oU, DU._TempBuffer[1] = yU, DU._TempBuffer[2] = qU, DU._TempBuffer[3] = RU, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      _updateFloatArrayForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        switch (this._uniformArraySizes[UU]?.strideSize) {
-          case 2:
-            this._currentEffect.setFloatArray2(UU + yU, oU);
-            break;
-          case 3:
-            this._currentEffect.setFloatArray3(UU + yU, oU);
-            break;
-          case 4:
-            this._currentEffect.setFloatArray4(UU + yU, oU);
-            break;
-          default:
-            this._currentEffect.setFloatArray(UU + yU, oU)
-        }
-      }
-      _updateFloatArrayForUniform(UU, oU) {
-        this.updateUniformArray(UU, oU, oU.length)
-      }
-      _updateArrayForEffect(UU, oU) {
-        this._currentEffect.setArray(UU, oU)
-      }
-      _updateArrayForUniform(UU, oU) {
-        this.updateUniformArray(UU, oU, oU.length)
-      }
-      _updateIntArrayForEffect(UU, oU) {
-        this._currentEffect.setIntArray(UU, oU)
-      }
-      _updateIntArrayForUniform(UU, oU) {
-        DU._TempBufferInt32View.set(oU), this.updateUniformArray(UU, DU._TempBuffer, oU.length)
-      }
-      _updateUIntArrayForEffect(UU, oU) {
-        this._currentEffect.setUIntArray(UU, oU)
-      }
-      _updateUIntArrayForUniform(UU, oU) {
-        DU._TempBufferUInt32View.set(oU), this.updateUniformArray(UU, DU._TempBuffer, oU.length)
-      }
-      _updateMatrixForEffect(UU, oU) {
-        this._currentEffect.setMatrix(UU, oU)
-      }
-      _updateMatrixForUniform(UU, oU) {
-        this._cacheMatrix(UU, oU) && this.updateUniform(UU, oU.LVU(), 16)
-      }
-      _updateMatricesForEffect(UU, oU) {
-        this._currentEffect.setMatrices(UU, oU)
-      }
-      _updateMatricesForUniform(UU, oU) {
-        this.updateUniform(UU, oU, oU.length)
-      }
-      _updateVector3ForEffect(UU, oU) {
-        this._currentEffect.setVector3(UU, oU)
-      }
-      _updateVector3ForUniform(UU, oU) {
-        DU._TempBuffer[0] = oU.x, DU._TempBuffer[1] = oU.y, DU._TempBuffer[2] = oU.z, this.updateUniform(UU, DU._TempBuffer, 3)
-      }
-      _updateVector4ForEffect(UU, oU) {
-        this._currentEffect.setVector4(UU, oU)
-      }
-      _updateVector4ForUniform(UU, oU) {
-        DU._TempBuffer[0] = oU.x, DU._TempBuffer[1] = oU.y, DU._TempBuffer[2] = oU.z, DU._TempBuffer[3] = oU.w, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      _updateColor3ForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setColor3(UU + yU, oU)
-      }
-      _updateColor3ForUniform(UU, oU) {
-        DU._TempBuffer[0] = oU.r, DU._TempBuffer[1] = oU.g, DU._TempBuffer[2] = oU.b, this.updateUniform(UU, DU._TempBuffer, 3)
-      }
-      _updateColor4ForEffect(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setColor4(UU + qU, oU, yU)
-      }
-      _updateDirectColor4ForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setDirectColor4(UU + yU, oU)
-      }
-      _updateColor4ForUniform(UU, oU, yU) {
-        DU._TempBuffer[0] = oU.r, DU._TempBuffer[1] = oU.g, DU._TempBuffer[2] = oU.b, DU._TempBuffer[3] = yU, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      _updateDirectColor4ForUniform(UU, oU) {
-        DU._TempBuffer[0] = oU.r, DU._TempBuffer[1] = oU.g, DU._TempBuffer[2] = oU.b, DU._TempBuffer[3] = oU.a, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      _updateIntForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setInt(UU + yU, oU)
-      }
-      _updateIntForUniform(UU, oU) {
-        DU._TempBufferInt32View[0] = oU, this.updateUniform(UU, DU._TempBuffer, 1)
-      }
-      _updateInt2ForEffect(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setInt2(UU + qU, oU, yU)
-      }
-      _updateInt2ForUniform(UU, oU, yU) {
-        DU._TempBufferInt32View[0] = oU, DU._TempBufferInt32View[1] = yU, this.updateUniform(UU, DU._TempBuffer, 2)
-      }
-      _updateInt3ForEffect(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setInt3(UU + RU, oU, yU, qU)
-      }
-      _updateInt3ForUniform(UU, oU, yU, qU) {
-        DU._TempBufferInt32View[0] = oU, DU._TempBufferInt32View[1] = yU, DU._TempBufferInt32View[2] = qU, this.updateUniform(UU, DU._TempBuffer, 3)
-      }
-      _updateInt4ForEffect(UU, oU, yU, qU, RU) {
-        let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setInt4(UU + DU, oU, yU, qU, RU)
-      }
-      _updateInt4ForUniform(UU, oU, yU, qU, RU) {
-        DU._TempBufferInt32View[0] = oU, DU._TempBufferInt32View[1] = yU, DU._TempBufferInt32View[2] = qU, DU._TempBufferInt32View[3] = RU, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      _updateUIntForEffect(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setUInt(UU + yU, oU)
-      }
-      _updateUIntForUniform(UU, oU) {
-        DU._TempBufferUInt32View[0] = oU, this.updateUniform(UU, DU._TempBuffer, 1)
-      }
-      _updateUInt2ForEffect(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setUInt2(UU + qU, oU, yU)
-      }
-      _updateUInt2ForUniform(UU, oU, yU) {
-        DU._TempBufferUInt32View[0] = oU, DU._TempBufferUInt32View[1] = yU, this.updateUniform(UU, DU._TempBuffer, 2)
-      }
-      _updateUInt3ForEffect(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setUInt3(UU + RU, oU, yU, qU)
-      }
-      _updateUInt3ForUniform(UU, oU, yU, qU) {
-        DU._TempBufferUInt32View[0] = oU, DU._TempBufferUInt32View[1] = yU, DU._TempBufferUInt32View[2] = qU, this.updateUniform(UU, DU._TempBuffer, 3)
-      }
-      _updateUInt4ForEffect(UU, oU, yU, qU, RU) {
-        let DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setUInt4(UU + DU, oU, yU, qU, RU)
-      }
-      _updateUInt4ForUniform(UU, oU, yU, qU, RU) {
-        DU._TempBufferUInt32View[0] = oU, DU._TempBufferUInt32View[1] = yU, DU._TempBufferUInt32View[2] = qU, DU._TempBufferUInt32View[3] = RU, this.updateUniform(UU, DU._TempBuffer, 4)
-      }
-      setTexture(UU, oU) {
-        this._currentEffect.setTexture(UU, oU)
-      }
-      setTextureArray(UU, oU) {
-        this._currentEffect.setTextureArray(UU, oU)
-      }
-      bindTexture(UU, oU) {
-        this._currentEffect._bindTexture(UU, oU)
-      }
-      updateUniformDirectly(UU, oU) {
-        this.updateUniform(UU, oU, oU.length), this.update()
-      }
-      bindToEffect(UU, oU) {
-        this._currentEffect = UU, this._currentEffectName = oU
-      }
-      bindUniformBuffer() {
-        !this._noUBO && this._buffer && this._currentEffect && this._currentEffect.bindUniformBuffer(this._buffer, this._currentEffectName)
-      }
-      unbindEffect() {
-        this._currentEffect = void 0, this._currentEffectName = void 0
-      }
-      setDataBuffer(UU) {
-        if (!this._buffers) return this._buffer === UU;
-        for (let oU = 0; oU < this._buffers.length; ++oU) {
-          if (this._buffers[oU][0] === UU) return this._bufferIndex = oU, this._buffer = UU, this._createBufferOnWrite = !1, this._currentEffect = void 0, this._buffers.length > 1 && this._buffers[oU][1] && (this._bufferData.set(this._buffers[oU][1]), this._dataGeneration++), this._valueCache = {}, this._currentFrameId = this._engine.frameId, !0
-        }
-        return !1
-      }
-      has(UU) {
-        return void 0 !== this._uniformLocations[UU]
-      }
-      dispose() {
-        if (this._noUBO) return;
-        const UU = this._engine._uniformBuffers,
-          oU = UU.indexOf(this);
-        if (-1 !== oU && (UU[oU] = UU[UU.length - 1], UU.pop()), this._trackUBOsInFrame && this._buffers) {
-          this._resetOwnerSlots();
-          for (let UU = 0; UU < this._buffers.length; ++UU) {
-            const oU = this._buffers[UU][0];
-            this._engine._releaseBuffer(oU)
-          }
-          this._buffers = [], this._buffer = null, this._bufferIndex = -1
-        } else this._buffer && this._engine._releaseBuffer(this._buffer) && (this._buffer = null)
-      }
-    }
-    DU._MAX_UNIFORM_SIZE = 256, DU._TempBuffer = new Float32Array(DU._MAX_UNIFORM_SIZE), DU._TempBufferInt32View = new Int32Array(DU._TempBuffer.buffer), DU._TempBufferUInt32View = new Uint32Array(DU._TempBuffer.buffer)
-  },
-  43304: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU
-    });
-    var qU = yU(43312);
-    class RU extends qU.c {
-      constructor(UU) {
-        super(), this._buffer = UU
-      }
-      get underlyingResource() {
-        return this._buffer
-      }
+    var tU = FU(43673);
+    let aU = !1;
+
+    function gU() {
+      aU || (aU = !0, tU.b.prototype.getInputElement = function() {
+        return this._renderingCanvas
+      }, tU.b.prototype.getRenderingCanvasClientRect = function() {
+        return this._renderingCanvas ? this._renderingCanvas.getBoundingClientRect() : null
+      }, tU.b.prototype.getInputElementClientRect = function() {
+        return this._renderingCanvas ? this.getInputElement().getBoundingClientRect() : null
+      }, tU.b.prototype.getAspectRatio = function(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const FU = UU.viewport;
+        return this.getRenderWidth(uU) * FU.width / (this.getRenderHeight(uU) * FU.height)
+      }, tU.b.prototype.getScreenAspectRatio = function() {
+        return this.getRenderWidth(!0) / this.getRenderHeight(!0)
+      }, tU.b.prototype._verifyPointerLock = function() {
+        this._onPointerLockChange?.()
+      })
     }
   },
-  43395: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => MU,
-      d: () => ZU
-    });
-    const qU = "__bjs_serializable__",
-      RU = new WeakMap;
-
-    function DU(UU, oU) {
-      return Object.prototype.hasOwnProperty.call(UU, oU)
-    }
-    const VU = function() {
-      let UU = Symbol.metadata;
-      return UU || (UU = Symbol("Symbol.metadata"), Object.defineProperty(Symbol, "metadata", {
-        configurable: !0,
-        writable: !0,
-        value: UU
-      })), UU
-    }();
-
-    function kU(UU) {
-      return "function" === typeof UU ? UU : UU?.constructor
-    }
-
-    function MU(UU) {
-      if (!UU) throw new Error(`Decorator metadata is unavailable; the Symbol.metadata (${String(VU)}) polyfill must run before decorated classes are evaluated.`);
-      return DU(UU, qU) || (UU[qU] = {}), UU[qU]
-    }
-
-    function ZU(UU) {
-      const oU = kU(UU),
-        yU = oU ? oU[VU] : void 0;
-      if (!yU) return {};
-      const MU = RU.get(yU);
-      if (MU) return MU;
-      const ZU = {},
-        nU = [];
-      let TU = yU;
-      for (; TU;) nU.push(TU), TU = Object.getPrototypeOf(TU);
-      for (const RU of nU)
-        if (DU(RU, qU)) {
-          const UU = RU[qU];
-          for (const oU in UU) ZU[oU] = UU[oU]
-        } return RU.set(yU, ZU), ZU
-    }
-  },
-  43388: (UU, oU, yU) => {
-    yU.d(oU, {
-      B: () => kU,
-      F: () => nU,
-      J: () => TU,
-      L: () => VU,
-      b: () => FU,
-      f: () => DU,
-      g: () => KU,
-      i: () => PU,
-      m: () => MU,
-      q: () => pU,
-      r: () => ZU,
-      u: () => CU,
-      y: () => hU,
-      z: () => mU
-    });
-    var qU = yU(43395);
-
-    function RU(UU, oU) {
-      return (yU, RU) => {
-        if (!RU.metadata) return;
-        const DU = String(RU.name),
-          VU = (0, qU.c)(RU.metadata);
-        VU[DU] || (VU[DU] = {
-          type: UU,
-          sourceName: oU
-        })
-      }
-    }
-
-    function DU(UU) {
-      return function(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return (yU, qU) => {
-          const RU = oU || "_" + String(qU.name);
-          return {
-            init(UU) {
-              return void 0 === UU && RU in this || (this[RU] = UU), UU
-            },
-            get() {
-              return this[RU]
-            },
-            set(oU) {
-              "function" === typeof this[RU]?.equals && this[RU].equals(oU) || this[RU] !== oU && (this[RU] = oU, this[UU]())
-            }
-          }
-        }
-      }(UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function VU(UU) {
-      return RU(0, UU)
-    }
-
-    function kU(UU) {
-      return RU(1, UU)
-    }
-
-    function MU(UU) {
-      return RU(2, UU)
-    }
-
-    function ZU(UU) {
-      return RU(3, UU)
-    }
-
-    function nU(UU) {
-      return RU(4, UU)
-    }
-
-    function TU(UU) {
-      return RU(5, UU)
-    }
-
-    function hU(UU) {
-      return RU(6, UU)
-    }
-
-    function PU(UU) {
-      return RU(7, UU)
-    }
-
-    function pU(UU) {
-      return RU(8, UU)
-    }
-
-    function mU(UU) {
-      return RU(10, UU)
-    }
-
-    function CU(UU) {
-      return RU(12, UU)
-    }
-
-    function wU(UU, oU, yU) {
-      const qU = String(oU.name);
-      let RU = null;
-      const DU = function() {
-        if (null === RU) {
-          RU = UU, "undefined" !== typeof _native && _native[qU] && (RU = yU(_native[qU], UU));
-          const VU = this && (oU.static ? this : Object.getPrototypeOf(this));
-          VU?.[qU] === DU && (VU[qU] = RU)
-        }
-        for (var VU = arguments.length, kU = new Array(VU), MU = 0; MU < VU; MU++) kU[MU] = arguments[MU];
-        return RU.apply(this, kU)
-      };
-      return DU
-    }
-
-    function KU(UU, oU) {
-      return wU(UU, oU, (UU => UU))
-    }
-
-    function FU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return (yU, qU) => {
-        const RU = oU || "_" + String(qU.name);
-        return {
-          get() {
-            return this[RU]?.value
-          },
-          set(oU) {
-            "function" === typeof this[RU]?.value?.equals && this[RU].value.equals(oU) || this[RU].value !== oU && (this[RU].value = oU, this[UU]())
-          }
-        }
-      }
-    }
-    KU.filter = function(UU) {
-      return (oU, yU) => wU(oU, yU, ((oU, yU) => function() {
-        for (var qU = arguments.length, RU = new Array(qU), DU = 0; DU < qU; DU++) RU[DU] = arguments[DU];
-        return UU(...RU) ? oU(...RU) : yU.apply(this, RU)
+  43805: (UU, uU, FU) => {
+    var tU = FU(43673),
+      aU = FU(43811);
+    let gU = !1;
+    gU || (gU = !0, (0, aU.t)(), tU.b.prototype._loadFileAsync = async function(UU, uU, FU) {
+      return await new Promise(((tU, aU) => {
+        this._loadFile(UU, (UU => {
+          tU(UU)
+        }), void 0, uU, FU, ((UU, uU) => {
+          aU(uU)
+        }))
       }))
-    }
+    })
   },
-  43411: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => ZU
+  43799: (UU, uU, FU) => {
+    (0, FU(43733).b)()
+  },
+  43733: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU
     });
-    var qU = yU(43262),
-      RU = yU(43416),
-      DU = yU(40088),
-      VU = yU(39975),
-      kU = yU(43395);
-    const MU = function(UU, oU, yU) {
-      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const DU = UU();
-      RU.e && RU.e.HasTags(oU) && RU.e.AddTagsTo(DU, RU.e.GetTags(oU, !0));
-      const VU = (0, kU.d)(DU),
-        MU = {};
-      for (const RU in VU) {
-        const UU = VU[RU],
-          kU = oU[RU],
-          nU = UU.type;
-        if (void 0 !== kU && null !== kU && ("uniqueId" !== RU || ZU.AllowLoadingUniqueId)) switch (nU) {
-          case 0:
-          case 6:
-          case 9:
-          case 11:
-            "function" === typeof kU.slice ? DU[RU] = kU.slice() : DU[RU] = kU;
-            break;
-          case 1:
-            qU.cloneTexturesOnlyOnce && MU[kU.uniqueId] ? DU[RU] = MU[kU.uniqueId] : (DU[RU] = yU || kU.isRenderTarget ? kU : kU.clone(), MU[kU.uniqueId] = DU[RU]);
-            break;
-          case 2:
-          case 3:
-          case 4:
-          case 5:
-          case 7:
-          case 8:
-          case 10:
-          case 12:
-          case 13:
-            DU[RU] = yU ? kU : kU.clone()
-        }
-      }
-      return DU
-    };
-    class ZU {
-      static AppendSerializedAnimations(UU, oU) {
-        if (UU.animations) {
-          oU.animations = [];
-          for (let yU = 0; yU < UU.animations.length; yU++) {
-            const qU = UU.animations[yU];
-            oU.animations.push(qU.serialize())
+    var tU = FU(43673);
+    let aU = !1;
+
+    function gU() {
+      aU || (aU = !0, tU.b.prototype.getRenderPassNames = function() {
+        return this._renderPassNames
+      }, tU.b.prototype.getCurrentRenderPassName = function() {
+        return this._renderPassNames[this.currentRenderPassId]
+      }, tU.b.prototype.createRenderPassId = function(UU) {
+        const uU = ++tU.b._RenderPassIdCounter;
+        return this._renderPassNames[uU] = UU ?? "NONAME", uU
+      }, tU.b.prototype.releaseRenderPassId = function(UU) {
+        this._renderPassNames[UU] = void 0;
+        for (let uU = 0; uU < this.scenes.length; ++uU) {
+          const FU = this.scenes[uU];
+          for (let uU = 0; uU < FU.meshes.length; ++uU) {
+            const tU = FU.meshes[uU];
+            if (tU._releaseRenderPassId(UU), tU.LJ)
+              for (let uU = 0; uU < tU.LJ.length; ++uU) {
+                tU.LJ[uU]._removeDrawWrapper(UU)
+              }
           }
         }
-      }
-      static Serialize(UU, oU) {
-        oU || (oU = {}), RU.e && (oU.tags = RU.e.GetTags(UU));
-        const yU = (0, kU.d)(UU);
-        for (const qU in yU) {
-          const RU = yU[qU],
-            DU = RU.sourceName || qU,
-            VU = RU.type,
-            kU = UU[qU];
-          if (void 0 !== kU && null !== kU && ("uniqueId" !== qU || ZU.AllowLoadingUniqueId)) switch (VU) {
-            case 0:
-              Array.isArray(kU) ? oU[DU] = kU.slice() : oU[DU] = kU;
-              break;
-            case 1:
-            case 3:
-            case 7:
-            case 9:
-              oU[DU] = kU.serialize();
-              break;
-            case 2:
-            case 4:
-            case 5:
-            case 8:
-            case 10:
-            case 12:
-            case 13:
-              oU[DU] = kU.LVU();
-              break;
-            case 6:
-            case 11:
-              oU[DU] = kU.id
-          }
-        }
-        return oU
-      }
-      static ParseProperties(UU, oU, yU, qU) {
-        qU || (qU = "");
-        const RU = (0, kU.d)(oU);
-        for (const kU in RU) {
-          const MU = RU[kU],
-            nU = UU[MU.sourceName || kU],
-            TU = MU.type;
-          if (void 0 !== nU && null !== nU && ("uniqueId" !== kU || ZU.AllowLoadingUniqueId)) {
-            const UU = oU;
-            switch (TU) {
-              case 0:
-                UU[kU] = nU;
-                break;
-              case 1:
-                yU && (UU[kU] = ZU._TextureParser(nU, yU, qU));
-                break;
-              case 2:
-                UU[kU] = DU.d.FromArray(nU);
-                break;
-              case 3:
-                UU[kU] = ZU._FresnelParametersParser(nU);
-                break;
-              case 4:
-                UU[kU] = VU.p.FromArray(nU);
-                break;
-              case 5:
-                UU[kU] = VU.q.FromArray(nU);
-                break;
-              case 6:
-                yU && (UU[kU] = yU.getLastMeshById(nU));
-                break;
-              case 7:
-                UU[kU] = ZU._ColorCurvesParser(nU);
-                break;
-              case 8:
-                UU[kU] = DU.e.FromArray(nU);
-                break;
-              case 9:
-                UU[kU] = ZU._ImageProcessingConfigurationParser(nU);
-                break;
-              case 10:
-                UU[kU] = VU.h.FromArray(nU);
-                break;
-              case 11:
-                yU && (UU[kU] = yU.getCameraById(nU));
-                break;
-              case 12:
-                UU[kU] = VU.e.FromArray(nU);
-                break;
-              case 13:
-                UU[kU] = VU.u.FromArray(nU)
-            }
-          }
-        }
-      }
-      static Parse(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const DU = UU();
-        return RU.e && RU.e.AddTagsTo(DU, oU.tags), ZU.ParseProperties(oU, DU, yU, qU), DU
-      }
-      static Clone(UU, oU) {
-        return MU(UU, oU, !1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {})
-      }
-      static Instanciate(UU, oU) {
-        return MU(UU, oU, !0)
-      }
-    }
-    ZU.AllowLoadingUniqueId = !1, ZU._ImageProcessingConfigurationParser = UU => {
-      throw (0, qU.k)("ImageProcessingConfiguration")
-    }, ZU._FresnelParametersParser = UU => {
-      throw (0, qU.k)("FresnelParameters")
-    }, ZU._ColorCurvesParser = UU => {
-      throw (0, qU.k)("ColorCurves")
-    }, ZU._TextureParser = (UU, oU, yU) => {
-      throw (0, qU.k)("Texture")
+        this._onReleaseRenderPassObservable?.notifyObservers(UU)
+      })
     }
   },
-  43340: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => RU
-    });
-    var qU = yU(43290);
-    class RU {
-      get min() {
-        return this._min
-      }
-      get max() {
-        return this._max
-      }
-      get average() {
-        return this._average
-      }
-      get lastSecAverage() {
-        return this._lastSecAverage
-      }
-      get current() {
-        return this._current
-      }
-      get total() {
-        return this._totalAccumulated
-      }
-      get count() {
-        return this._totalValueCount
-      }
-      constructor() {
-        this._startMonitoringTime = 0, this._min = 0, this._max = 0, this._hasResult = !1, this._hasCurrentValue = !1, this._average = 0, this._lastSecAverage = 0, this._current = 0, this._totalValueCount = 0, this._totalAccumulated = 0, this._lastSecAccumulated = 0, this._lastSecTime = 0, this._lastSecValueCount = 0
-      }
-      fetchNewFrame() {
-        this._totalValueCount++, this._current = 0, this._hasCurrentValue = RU.Enabled, this._lastSecValueCount++
-      }
-      addCount(UU, oU) {
-        RU.Enabled && (this._current += UU, this._hasCurrentValue = !0, oU && this._fetchResult())
-      }
-      beginMonitoring() {
-        RU.Enabled && (this._startMonitoringTime = qU.d.Now)
-      }
-      endMonitoring() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        if (!RU.Enabled) return;
-        UU && this.fetchNewFrame();
-        const oU = qU.d.Now;
-        this._current = oU - this._startMonitoringTime, this._hasCurrentValue = !0, UU && this._fetchResult()
-      }
-      QT() {
-        this._fetchResult()
-      }
-      _fetchResult() {
-        if (!this._hasCurrentValue) return;
-        this._totalAccumulated += this._current, this._lastSecAccumulated += this._current, this._hasResult ? (this._min = Math.min(this._min, this._current), this._max = Math.max(this._max, this._current)) : (this._min = this._current, this._max = this._current, this._hasResult = !0), this._average = this._totalAccumulated / this._totalValueCount;
-        const UU = qU.d.Now;
-        UU - this._lastSecTime > 1e3 && (this._lastSecAverage = this._lastSecAccumulated / this._lastSecValueCount, this._lastSecTime = UU, this._lastSecAccumulated = 0, this._lastSecValueCount = 0)
-      }
-    }
-    RU.Enabled = !0
+  43836: (UU, uU, FU) => {
+    var tU = FU(43843),
+      aU = FU(43673);
+    let gU = !1;
+    gU || (gU = !0, aU.b.GetCompatibleTextureLoader = tU.d)
   },
-  43497: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU,
-      f: () => qU
+  43739: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => gU
     });
-    class qU {
-      constructor(UU) {
-        this.length = 0, this.data = new Array(UU), this._id = qU._GlobalId++
+    var tU = FU(43626);
+    let aU = !1;
+
+    function gU() {
+      aU || (aU = !0, tU.ThinEngine.prototype.setAlphaMode = function(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (this._alphaMode[FU] === UU) {
+          if (!uU) {
+            const uU = 0 === UU;
+            this.depthCullingState.depthMask !== uU && (this.depthCullingState.depthMask = uU)
+          }
+          return
+        }
+        const tU = 0 === UU;
+        this._alphaState.setAlphaBlend(!tU, FU), this._alphaState.setAlphaMode(UU, FU), uU || (this.depthCullingState.depthMask = tU), this._alphaMode[FU] = UU
+      })
+    }
+  },
+  43746: (UU, uU, FU) => {
+    var tU = FU(43616),
+      aU = FU(42047),
+      gU = FU(43626),
+      pU = FU(43750),
+      nU = FU(43714);
+    class NU extends pU.b {
+      setDepthStencilTexture(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (super.setDepthStencilTexture(UU, uU), !UU) return;
+        const FU = this._engine,
+          tU = this._context,
+          aU = UU._hardwareTexture;
+        if (aU && UU._autoMSAAManagement && this._MSAAFramebuffer) {
+          const uU = FU._currentFramebuffer;
+          FU._bindUnboundFramebuffer(this._MSAAFramebuffer), tU.framebufferRenderbuffer(tU.FRAMEBUFFER, (0, nU.d)(UU.format) ? tU.DEPTH_STENCIL_ATTACHMENT : tU.DEPTH_ATTACHMENT, tU.RENDERBUFFER, aU.getMSAARenderBuffer()), FU._bindUnboundFramebuffer(uU)
+        }
       }
-      push(UU) {
-        this.data[this.length++] = UU, this.length > this.data.length && (this.data.length *= 2)
+      constructor(UU, uU, FU, tU, aU) {
+        super(UU, uU, FU, tU), this._framebuffer = null, this._depthStencilBuffer = null, this._MSAAFramebuffer = null, this._colorTextureArray = null, this._depthStencilTextureArray = null, this._disposeOnlyFramebuffers = !1, this._currentLOD = 0, this._context = aU
       }
-      forEach(UU) {
-        for (let oU = 0; oU < this.length; oU++) UU(this.data[oU])
+      _cloneRenderTargetWrapper() {
+        let UU;
+        return this._colorTextureArray && this._depthStencilTextureArray ? (UU = this._engine.createMultiviewRenderTargetTexture(this.width, this.height), UU.texture.isReady = !0) : UU = super._cloneRenderTargetWrapper(), UU
       }
-      sort(UU) {
-        this.data.sort(UU)
+      _swapRenderTargetWrapper(UU) {
+        super._swapRenderTargetWrapper(UU), UU._framebuffer = this._framebuffer, UU._depthStencilBuffer = this._depthStencilBuffer, UU._MSAAFramebuffer = this._MSAAFramebuffer, UU._colorTextureArray = this._colorTextureArray, UU._depthStencilTextureArray = this._depthStencilTextureArray, this._framebuffer = this._depthStencilBuffer = this._MSAAFramebuffer = this._colorTextureArray = this._depthStencilTextureArray = null
       }
-      reset() {
-        this.length = 0
+      createDepthStencilTexture() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
+          gU = arguments.length > 5 ? arguments[5] : void 0;
+        if (this._depthStencilBuffer) {
+          const UU = this._engine,
+            uU = UU._currentFramebuffer,
+            FU = this._context;
+          UU._bindUnboundFramebuffer(this._framebuffer), FU.framebufferRenderbuffer(FU.FRAMEBUFFER, FU.DEPTH_STENCIL_ATTACHMENT, FU.RENDERBUFFER, null), FU.framebufferRenderbuffer(FU.FRAMEBUFFER, FU.DEPTH_ATTACHMENT, FU.RENDERBUFFER, null), FU.framebufferRenderbuffer(FU.FRAMEBUFFER, FU.STENCIL_ATTACHMENT, FU.RENDERBUFFER, null), UU._bindUnboundFramebuffer(uU), FU.deleteRenderbuffer(this._depthStencilBuffer), this._depthStencilBuffer = null
+        }
+        return super.createDepthStencilTexture(UU, uU, FU, tU, aU, gU)
+      }
+      shareDepth(UU) {
+        super.shareDepth(UU);
+        const uU = this._context,
+          FU = this._depthStencilBuffer,
+          tU = UU._MSAAFramebuffer || UU._framebuffer,
+          aU = this._engine;
+        UU._depthStencilBuffer && UU._depthStencilBuffer !== FU && uU.deleteRenderbuffer(UU._depthStencilBuffer), UU._depthStencilBuffer = FU;
+        const gU = UU._generateStencilBuffer ? uU.DEPTH_STENCIL_ATTACHMENT : uU.DEPTH_ATTACHMENT;
+        aU._bindUnboundFramebuffer(tU), uU.framebufferRenderbuffer(uU.FRAMEBUFFER, gU, uU.RENDERBUFFER, FU), aU._bindUnboundFramebuffer(null)
+      }
+      _bindTextureRenderTarget(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0,
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const aU = UU._hardwareTexture;
+        if (!aU) return;
+        const gU = this._framebuffer,
+          pU = this._engine,
+          nU = pU._currentFramebuffer;
+        let NU;
+        if (pU._bindUnboundFramebuffer(gU), pU.zL > 1) {
+          const gU = this._context;
+          NU = gU["COLOR_ATTACHMENT" + uU], UU.is2DArray || UU.is3D ? (FU = FU ?? this.layerIndices?.[uU] ?? 0, gU.framebufferTextureLayer(gU.FRAMEBUFFER, NU, aU.underlyingResource, tU, FU)) : UU.isCube ? (FU = FU ?? this.faceIndices?.[uU] ?? 0, gU.framebufferTexture2D(gU.FRAMEBUFFER, NU, gU.TEXTURE_CUBE_MAP_POSITIVE_X + FU, aU.underlyingResource, tU)) : gU.framebufferTexture2D(gU.FRAMEBUFFER, NU, gU.TEXTURE_2D, aU.underlyingResource, tU)
+        } else {
+          const UU = this._context;
+          NU = UU["COLOR_ATTACHMENT" + uU + "_WEBGL"];
+          const gU = void 0 !== FU ? UU.TEXTURE_CUBE_MAP_POSITIVE_X + FU : UU.TEXTURE_2D;
+          UU.framebufferTexture2D(UU.FRAMEBUFFER, NU, gU, aU.underlyingResource, tU)
+        }
+        if (UU._autoMSAAManagement && this._MSAAFramebuffer) {
+          const UU = this._context;
+          pU._bindUnboundFramebuffer(this._MSAAFramebuffer), UU.framebufferRenderbuffer(UU.FRAMEBUFFER, NU, UU.RENDERBUFFER, aU.getMSAARenderBuffer())
+        }
+        pU._bindUnboundFramebuffer(nU)
+      }
+      setTexture(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        super.setTexture(UU, uU, FU), this._bindTextureRenderTarget(UU, uU)
+      }
+      setLayerAndFaceIndices(UU, uU) {
+        if (super.setLayerAndFaceIndices(UU, uU), !this.textures || !this.layerIndices || !this.faceIndices) return;
+        const FU = this._attachments?.length ?? this.textures.length;
+        for (let tU = 0; tU < FU; tU++) {
+          const UU = this.textures[tU];
+          UU && (UU.is2DArray || UU.is3D ? this._bindTextureRenderTarget(UU, tU, this.layerIndices[tU]) : UU.isCube ? this._bindTextureRenderTarget(UU, tU, this.faceIndices[tU]) : this._bindTextureRenderTarget(UU, tU))
+        }
+      }
+      setLayerAndFaceIndex() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 ? arguments[1] : void 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        if (super.setLayerAndFaceIndex(UU, uU, FU), !this.textures || !this.layerIndices || !this.faceIndices) return;
+        const tU = this.textures[UU];
+        tU.is2DArray || tU.is3D ? this._bindTextureRenderTarget(this.textures[UU], UU, this.layerIndices[UU]) : tU.isCube && this._bindTextureRenderTarget(this.textures[UU], UU, this.faceIndices[UU])
+      }
+      resolveMSAATextures() {
+        const UU = this._engine,
+          uU = UU._currentFramebuffer;
+        UU._bindUnboundFramebuffer(this._MSAAFramebuffer), super.resolveMSAATextures(), UU._bindUnboundFramebuffer(uU)
       }
       dispose() {
-        this.reset(), this.data && (this.data.length = 0)
-      }
-      concat(UU) {
-        if (0 !== UU.length) {
-          this.length + UU.length > this.data.length && (this.data.length = 2 * (this.length + UU.length));
-          for (let oU = 0; oU < UU.length; oU++) this.data[this.length++] = (UU.data || UU)[oU]
-        }
-      }
-      indexOf(UU) {
-        const oU = this.data.indexOf(UU);
-        return oU >= this.length ? -1 : oU
-      }
-      contains(UU) {
-        return -1 !== this.indexOf(UU)
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._disposeOnlyFramebuffers;
+        const uU = this._context;
+        UU || (this._colorTextureArray && (this._context.deleteTexture(this._colorTextureArray), this._colorTextureArray = null), this._depthStencilTextureArray && (this._context.deleteTexture(this._depthStencilTextureArray), this._depthStencilTextureArray = null)), this._framebuffer && (uU.deleteFramebuffer(this._framebuffer), this._framebuffer = null), this._depthStencilBuffer && (uU.deleteRenderbuffer(this._depthStencilBuffer), this._depthStencilBuffer = null), this._MSAAFramebuffer && (uU.deleteFramebuffer(this._MSAAFramebuffer), this._MSAAFramebuffer = null), super.dispose(UU)
       }
     }
-    qU._GlobalId = 0;
-    class RU extends qU {
-      constructor() {
-        super(...arguments), this._duplicateId = 0
-      }
-      push(UU) {
-        super.push(UU), UU.__smartArrayFlags || (UU.__smartArrayFlags = {}), UU.__smartArrayFlags[this._id] = this._duplicateId
-      }
-      pushNoDuplicate(UU) {
-        return (!UU.__smartArrayFlags || UU.__smartArrayFlags[this._id] !== this._duplicateId) && (this.push(UU), !0)
-      }
-      reset() {
-        super.reset(), this._duplicateId++
-      }
-      concatWithNoDuplicate(UU) {
-        if (0 !== UU.length) {
-          this.length + UU.length > this.data.length && (this.data.length = 2 * (this.length + UU.length));
-          for (let oU = 0; oU < UU.length; oU++) {
-            const yU = (UU.data || UU)[oU];
-            this.pushNoDuplicate(yU)
-          }
+    let dU = !1;
+    dU || (dU = !0, gU.ThinEngine.prototype._createHardwareRenderTargetWrapper = function(UU, uU, FU) {
+      const tU = new NU(UU, uU, FU, this, this._gl);
+      return this._renderTargetWrapperCache.push(tU), tU
+    }, gU.ThinEngine.prototype.createRenderTargetTexture = function(UU, uU) {
+      const FU = this._createHardwareRenderTargetWrapper(!1, !1, UU);
+      let tU, aU, gU = !0,
+        pU = !1,
+        nU = !1,
+        NU = 1;
+      void 0 !== uU && "object" === typeof uU && (gU = uU.generateDepthBuffer ?? !0, pU = !!uU.generateStencilBuffer, nU = !!uU.noColorAttachment, tU = uU.colorAttachment, NU = uU.samples ?? 1, aU = uU.label);
+      const dU = tU || (nU ? null : this._createInternalTexture(UU, uU, !0, 5)),
+        AU = UU.width || UU,
+        oU = UU.height || UU,
+        WU = this._currentFramebuffer,
+        KU = this._gl,
+        xU = KU.createFramebuffer();
+      if (this._bindUnboundFramebuffer(xU), FU._depthStencilBuffer = this._setupFramebufferDepthAttachments(pU, gU, AU, oU), !dU || dU.is2DArray || dU.is3D || KU.framebufferTexture2D(KU.FRAMEBUFFER, KU.COLOR_ATTACHMENT0, KU.TEXTURE_2D, dU._hardwareTexture.underlyingResource, 0), this._bindUnboundFramebuffer(WU), FU.label = aU ?? "RenderTargetWrapper", FU._framebuffer = xU, FU._generateDepthBuffer = gU, FU._generateStencilBuffer = pU, FU.setTextures(dU), tU) {
+        if (FU._samples = tU.samples, tU.samples > 1) {
+          const UU = tU._hardwareTexture.getMSAARenderBuffer(0);
+          FU._MSAAFramebuffer = KU.createFramebuffer(), this._bindUnboundFramebuffer(FU._MSAAFramebuffer), KU.framebufferRenderbuffer(KU.FRAMEBUFFER, KU.COLOR_ATTACHMENT0, KU.RENDERBUFFER, UU), this._bindUnboundFramebuffer(null)
         }
+      } else this.updateRenderTargetTextureSampleCount(FU, NU);
+      return FU
+    }, gU.ThinEngine.prototype._createDepthStencilTexture = function(UU, uU, FU) {
+      const gU = this._gl,
+        pU = UU.layers || 0,
+        NU = UU.depth || 0;
+      let dU = gU.TEXTURE_2D;
+      0 !== pU ? dU = gU.TEXTURE_2D_ARRAY : 0 !== NU && (dU = gU.TEXTURE_3D);
+      const AU = new tU.b(this, 12);
+      if (AU.label = uU.label, !this._caps.depthTextureExtension) return aU.c.Error("Depth texture is not supported by your browser or hardware."), AU;
+      const oU = {
+        bilinearFiltering: !1,
+        comparisonFunction: 0,
+        generateStencil: !1,
+        ...uU
+      };
+      if (this._bindTextureDirectly(dU, AU, !0), this._setupDepthStencilTexture(AU, UU, 0 !== oU.comparisonFunction && oU.bilinearFiltering, oU.comparisonFunction, oU.samples), void 0 !== oU.depthTextureFormat) {
+        if (15 !== oU.depthTextureFormat && 16 !== oU.depthTextureFormat && 17 !== oU.depthTextureFormat && 13 !== oU.depthTextureFormat && 14 !== oU.depthTextureFormat && 18 !== oU.depthTextureFormat) return aU.c.Error(`Depth texture ${oU.depthTextureFormat} format is not supported.`), AU;
+        AU.format = oU.depthTextureFormat
+      } else AU.format = oU.generateStencil ? 13 : 16;
+      const WU = (0, nU.d)(AU.format),
+        KU = this._getWebGLTextureTypeFromDepthTextureFormat(AU.format),
+        xU = WU ? gU.DEPTH_STENCIL : gU.DEPTH_COMPONENT,
+        LU = this._getInternalFormatFromDepthTextureFormat(AU.format, !0, WU);
+      return AU.is2DArray ? gU.texImage3D(dU, 0, LU, AU.width, AU.height, pU, 0, xU, KU, null) : AU.is3D ? gU.texImage3D(dU, 0, LU, AU.width, AU.height, NU, 0, xU, KU, null) : gU.texImage2D(dU, 0, LU, AU.width, AU.height, 0, xU, KU, null), this._bindTextureDirectly(dU, null), this._internalTexturesCache.push(AU), FU._depthStencilBuffer && (gU.deleteRenderbuffer(FU._depthStencilBuffer), FU._depthStencilBuffer = null), this._bindUnboundFramebuffer(FU._MSAAFramebuffer ?? FU._framebuffer), FU._generateStencilBuffer = WU, FU._depthStencilTextureWithStencil = WU, FU._depthStencilBuffer = this._setupFramebufferDepthAttachments(FU._generateStencilBuffer, FU._generateDepthBuffer, FU.width, FU.height, FU.samples, AU.format), this._bindUnboundFramebuffer(null), AU
+    }, gU.ThinEngine.prototype.updateRenderTargetTextureSampleCount = function(UU, uU) {
+      if (this.zL < 2 || !UU) return 1;
+      if (UU.samples === uU) return uU;
+      const FU = this._gl;
+      uU = Math.min(uU, this.getCaps().maxMSAASamples), UU._depthStencilBuffer && (FU.deleteRenderbuffer(UU._depthStencilBuffer), UU._depthStencilBuffer = null), UU._MSAAFramebuffer && (FU.deleteFramebuffer(UU._MSAAFramebuffer), UU._MSAAFramebuffer = null);
+      const tU = UU.texture?._hardwareTexture;
+      if (tU?.releaseMSAARenderBuffers(), UU.texture && uU > 1 && "function" === typeof FU.renderbufferStorageMultisample) {
+        const aU = FU.createFramebuffer();
+        if (!aU) throw new Error("Unable to create multi sampled framebuffer");
+        UU._MSAAFramebuffer = aU, this._bindUnboundFramebuffer(UU._MSAAFramebuffer);
+        const gU = this._createRenderBuffer(UU.texture.width, UU.texture.height, uU, -1, this._getRGBABufferInternalSizedFormat(UU.texture.type, UU.texture.format, UU.texture._useSRGBBuffer), FU.COLOR_ATTACHMENT0, !1);
+        if (!gU) throw new Error("Unable to create multi sampled framebuffer");
+        tU?.addMSAARenderBuffer(gU)
       }
-    }
+      this._bindUnboundFramebuffer(UU._MSAAFramebuffer ?? UU._framebuffer), UU.texture && (UU.texture.samples = uU), UU._samples = uU;
+      const aU = UU._depthStencilTexture ? UU._depthStencilTexture.format : void 0;
+      return UU._depthStencilBuffer = this._setupFramebufferDepthAttachments(UU._generateStencilBuffer, UU._generateDepthBuffer, UU.width, UU.height, uU, aU), this._bindUnboundFramebuffer(null), uU
+    }, gU.ThinEngine.prototype._setupDepthStencilTexture = function(UU, uU, FU, tU) {
+      let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1;
+      const gU = uU.width ?? uU,
+        pU = uU.height ?? uU,
+        nU = uU.layers || 0,
+        NU = uU.depth || 0;
+      UU.baseWidth = gU, UU.baseHeight = pU, UU.width = gU, UU.height = pU, UU.is2DArray = nU > 0, UU.depth = nU || NU, UU.isReady = !0, UU.samples = aU, UU.generateMipMaps = !1, UU.samplingMode = FU ? 2 : 1, UU.type = 0, UU._comparisonFunction = tU;
+      const dU = this._gl,
+        AU = this._getTextureTarget(UU),
+        oU = this._getSamplingParameters(UU.samplingMode, !1);
+      dU.texParameteri(AU, dU.TEXTURE_MAG_FILTER, oU.mag), dU.texParameteri(AU, dU.TEXTURE_MIN_FILTER, oU.min), dU.texParameteri(AU, dU.TEXTURE_WRAP_S, dU.CLAMP_TO_EDGE), dU.texParameteri(AU, dU.TEXTURE_WRAP_T, dU.CLAMP_TO_EDGE), this.zL > 1 && (0 === tU ? (dU.texParameteri(AU, dU.TEXTURE_COMPARE_FUNC, 515), dU.texParameteri(AU, dU.TEXTURE_COMPARE_MODE, dU.NONE)) : (dU.texParameteri(AU, dU.TEXTURE_COMPARE_FUNC, tU), dU.texParameteri(AU, dU.TEXTURE_COMPARE_MODE, dU.COMPARE_REF_TO_TEXTURE)))
+    })
   },
-  43416: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU
+  43605: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => tU.b
     });
-    class qU {
-      static Eval(UU, oU) {
-        return "true" === (UU = UU.match(/\([^()]*\)/g) ? UU.replace(/\([^()]*\)/g, (UU => (UU = UU.slice(1, UU.length - 1), qU._HandleParenthesisContent(UU, oU)))) : qU._HandleParenthesisContent(UU, oU)) || "false" !== UU && qU.Eval(UU, oU)
+    var tU = FU(43614);
+    (0, FU(43739).e)();
+    var aU = FU(43626);
+    let gU = !1;
+    ! function() {
+      if (gU) return;
+      gU = !0;
+      const UU = new WeakMap,
+        uU = new WeakMap,
+        FU = new WeakMap,
+        tU = new WeakMap;
+      aU.ThinEngine.prototype.getAlphaToCoverage = function() {
+        return UU.get(this) ?? !1
+      }, aU.ThinEngine.prototype.setAlphaToCoverage = function(FU) {
+        (UU.get(this) !== FU || this._gl && uU.get(this) !== this._gl) && (UU.set(this, FU), this._gl && (FU ? this._gl.enable(this._gl.SAMPLE_ALPHA_TO_COVERAGE) : this._gl.disable(this._gl.SAMPLE_ALPHA_TO_COVERAGE), uU.set(this, this._gl)))
+      }, Object.defineProperty(aU.ThinEngine.prototype, "currentSampleCount", {
+        get: function() {
+          return this._currentRenderTarget ? this._currentRenderTarget.samples : this._gl ? (tU.get(this) !== this._gl && (FU.set(this, this._gl.getContextAttributes()?.antialias ? Math.max(1, this._gl.getParameter(this._gl.SAMPLES)) : 1), tU.set(this, this._gl)), FU.get(this)) : 1
+        },
+        enumerable: !1,
+        configurable: !0
+      })
+    }();
+    var pU = FU(43616),
+      nU = FU(42047),
+      NU = FU(43705);
+    let dU = !1;
+    ! function() {
+      function UU(UU, uU, FU, tU) {
+        let aU, gU = 1;
+        1 === tU ? aU = new Float32Array(uU * FU * 4) : 2 === tU ? (aU = new Uint16Array(uU * FU * 4), gU = 15360) : aU = 7 === tU ? new Uint32Array(uU * FU * 4) : new Uint8Array(uU * FU * 4);
+        for (let pU = 0; pU < uU; pU++)
+          for (let tU = 0; tU < FU; tU++) {
+            const FU = 3 * (tU * uU + pU),
+              nU = 4 * (tU * uU + pU);
+            aU[nU + 0] = UU[FU + 0], aU[nU + 1] = UU[FU + 1], aU[nU + 2] = UU[FU + 2], aU[nU + 3] = gU
+          }
+        return aU
       }
-      static _HandleParenthesisContent(UU, oU) {
-        let yU;
-        oU = oU || (UU => "true" === UU);
-        const RU = UU.split("||");
-        for (const DU in RU)
-          if (Object.prototype.hasOwnProperty.call(RU, DU)) {
-            let UU = qU._SimplifyNegation(RU[DU].trim());
-            const VU = UU.split("&&");
-            if (VU.length > 1)
-              for (let RU = 0; RU < VU.length; ++RU) {
-                const DU = qU._SimplifyNegation(VU[RU].trim());
-                if (yU = "true" !== DU && "false" !== DU ? "!" === DU[0] ? !oU(DU.substring(1)) : oU(DU) : "true" === DU, !yU) {
-                  UU = "false";
-                  break
+
+      function uU(UU) {
+        return function(uU, FU, tU, aU, gU, nU, NU, dU) {
+          let AU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+            oU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0;
+          const WU = UU ? this._gl.TEXTURE_3D : this._gl.TEXTURE_2D_ARRAY,
+            KU = UU ? 10 : 11,
+            xU = new pU.b(this, KU);
+          xU.baseWidth = FU, xU.baseHeight = tU, xU.baseDepth = aU, xU.width = FU, xU.height = tU, xU.depth = aU, xU.format = gU, xU.type = oU, xU.generateMipMaps = nU, xU.samplingMode = dU, UU ? xU.is3D = !0 : xU.is2DArray = !0, this._doNotHandleContextLost || (xU._bufferView = uU), UU ? this.updateRawTexture3D(xU, uU, gU, NU, AU, oU) : this.updateRawTexture2DArray(xU, uU, gU, NU, AU, oU), this._bindTextureDirectly(WU, xU, !0);
+          const LU = this._getSamplingParameters(dU, nU);
+          return this._gl.texParameteri(WU, this._gl.TEXTURE_MAG_FILTER, LU.mag), this._gl.texParameteri(WU, this._gl.TEXTURE_MIN_FILTER, LU.min), nU && this._gl.generateMipmap(WU), this._bindTextureDirectly(WU, null), this._internalTexturesCache.push(xU), xU
+        }
+      }
+
+      function FU(UU) {
+        return function(uU, FU, tU, aU) {
+          let gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+            pU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          const nU = UU ? this._gl.TEXTURE_3D : this._gl.TEXTURE_2D_ARRAY,
+            NU = this._getWebGLTextureType(pU),
+            dU = this._getInternalFormat(tU),
+            AU = this._getRGBABufferInternalSizedFormat(pU, tU);
+          this._bindTextureDirectly(nU, uU, !0), this._unpackFlipY(void 0 === aU || !!aU), this._doNotHandleContextLost || (uU._bufferView = FU, uU.format = tU, uU.invertY = aU, uU._compression = gU), uU.width % 4 !== 0 && this._gl.pixelStorei(this._gl.UNPACK_ALIGNMENT, 1), gU && FU ? this._gl.compressedTexImage3D(nU, 0, this.getCaps().s3tc[gU], uU.width, uU.height, uU.depth, 0, FU) : this._gl.texImage3D(nU, 0, AU, uU.width, uU.height, uU.depth, 0, dU, NU, FU), uU.generateMipMaps && this._gl.generateMipmap(nU), this._bindTextureDirectly(nU, null), uU.isReady = !0
+        }
+      }
+      dU || (dU = !0, aU.ThinEngine.prototype.updateRawTexture = function(UU, uU, FU, tU) {
+        let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          pU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (!UU) return;
+        const nU = this._getRGBABufferInternalSizedFormat(gU, FU, pU),
+          NU = this._getInternalFormat(FU),
+          dU = this._getWebGLTextureType(gU);
+        this._bindTextureDirectly(this._gl.TEXTURE_2D, UU, !0), this._unpackFlipY(void 0 === tU || !!tU), this._doNotHandleContextLost || (UU._bufferView = uU, UU.format = FU, UU.type = gU, UU.invertY = tU, UU._compression = aU), UU.width % 4 !== 0 && this._gl.pixelStorei(this._gl.UNPACK_ALIGNMENT, 1), aU && uU ? this._gl.compressedTexImage2D(this._gl.TEXTURE_2D, 0, this.getCaps().s3tc[aU], UU.width, UU.height, 0, uU) : this._gl.texImage2D(this._gl.TEXTURE_2D, 0, nU, UU.width, UU.height, 0, NU, dU, uU), UU.generateMipMaps && this._gl.generateMipmap(this._gl.TEXTURE_2D), this._bindTextureDirectly(this._gl.TEXTURE_2D, null), UU.isReady = !0
+      }, aU.ThinEngine.prototype.createRawTexture = function(UU, uU, FU, tU, aU, gU, nU) {
+        let NU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+          dU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          AU = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        const oU = new pU.b(this, 3);
+        oU.baseWidth = uU, oU.baseHeight = FU, oU.width = uU, oU.height = FU, oU.format = tU, oU.generateMipMaps = aU, oU.samplingMode = nU, oU.invertY = gU, oU._compression = NU, oU.type = dU, oU._useSRGBBuffer = this._getUseSRGBBuffer(AU, !aU), this._doNotHandleContextLost || (oU._bufferView = UU), this.updateRawTexture(oU, UU, tU, gU, NU, dU, oU._useSRGBBuffer), this._bindTextureDirectly(this._gl.TEXTURE_2D, oU, !0);
+        const WU = this._getSamplingParameters(nU, aU);
+        return this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_MAG_FILTER, WU.mag), this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_MIN_FILTER, WU.min), aU && this._gl.generateMipmap(this._gl.TEXTURE_2D), this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._internalTexturesCache.push(oU), oU
+      }, aU.ThinEngine.prototype.createRawCubeTexture = function(UU, uU, FU, tU, aU, gU, dU) {
+        let AU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
+        const oU = this._gl,
+          WU = new pU.b(this, 8);
+        WU.isCube = !0, WU.format = FU, WU.type = tU, this._doNotHandleContextLost || (WU._bufferViewArray = UU);
+        const KU = this._getWebGLTextureType(tU);
+        let xU = this._getInternalFormat(FU);
+        xU === oU.RGB && (xU = oU.RGBA), KU !== oU.FLOAT || this._caps.textureFloatLinearFiltering ? KU !== this._gl.HALF_FLOAT_OES || this._caps.textureHalfFloatLinearFiltering ? KU !== oU.FLOAT || this._caps.textureFloatRender ? KU !== oU.HALF_FLOAT || this._caps.colorBufferFloat || (aU = !1, nU.c.Warn("Render to half float textures is not supported. Mipmap generation forced to false.")) : (aU = !1, nU.c.Warn("Render to float textures is not supported. Mipmap generation forced to false.")) : (aU = !1, dU = 1, nU.c.Warn("Half float texture filtering is not supported. Mipmap generation and sampling mode are forced to false and TEXTURE_NEAREST_SAMPLINGMODE, respectively.")) : (aU = !1, dU = 1, nU.c.Warn("Float texture filtering is not supported. Mipmap generation and sampling mode are forced to false and TEXTURE_NEAREST_SAMPLINGMODE, respectively."));
+        const LU = uU,
+          eU = LU;
+        WU.width = LU, WU.height = eU, WU.invertY = gU, WU._compression = AU;
+        if (!this.needPOTTextures || (0, NU.g)(WU.width) && (0, NU.g)(WU.height) || (aU = !1), UU) this.updateRawCubeTexture(WU, UU, FU, tU, gU, AU);
+        else {
+          const UU = this._getRGBABufferInternalSizedFormat(tU),
+            uU = 0;
+          this._bindTextureDirectly(oU.TEXTURE_CUBE_MAP, WU, !0);
+          for (let FU = 0; FU < 6; FU++) AU ? oU.compressedTexImage2D(oU.TEXTURE_CUBE_MAP_POSITIVE_X + FU, uU, this.getCaps().s3tc[AU], WU.width, WU.height, 0, void 0) : oU.texImage2D(oU.TEXTURE_CUBE_MAP_POSITIVE_X + FU, uU, UU, WU.width, WU.height, 0, xU, KU, null);
+          this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null)
+        }
+        this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, WU, !0), UU && aU && this._gl.generateMipmap(this._gl.TEXTURE_CUBE_MAP);
+        const bU = this._getSamplingParameters(dU, aU);
+        return oU.texParameteri(oU.TEXTURE_CUBE_MAP, oU.TEXTURE_MAG_FILTER, bU.mag), oU.texParameteri(oU.TEXTURE_CUBE_MAP, oU.TEXTURE_MIN_FILTER, bU.min), oU.texParameteri(oU.TEXTURE_CUBE_MAP, oU.TEXTURE_WRAP_S, oU.CLAMP_TO_EDGE), oU.texParameteri(oU.TEXTURE_CUBE_MAP, oU.TEXTURE_WRAP_T, oU.CLAMP_TO_EDGE), this._bindTextureDirectly(oU.TEXTURE_CUBE_MAP, null), WU.generateMipMaps = aU, WU.samplingMode = dU, WU.isReady = !0, WU
+      }, aU.ThinEngine.prototype.updateRawCubeTexture = function(uU, FU, tU, aU, gU) {
+        let pU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          nU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        uU._bufferViewArray = FU, uU.format = tU, uU.type = aU, uU.invertY = gU, uU._compression = pU;
+        const dU = this._gl,
+          AU = this._getWebGLTextureType(aU);
+        let oU = this._getInternalFormat(tU);
+        const WU = this._getRGBABufferInternalSizedFormat(aU);
+        let KU = !1;
+        oU === dU.RGB && (oU = dU.RGBA, KU = !0), this._bindTextureDirectly(dU.TEXTURE_CUBE_MAP, uU, !0), this._unpackFlipY(void 0 === gU || !!gU), uU.width % 4 !== 0 && dU.pixelStorei(dU.UNPACK_ALIGNMENT, 1);
+        for (let NU = 0; NU < 6; NU++) {
+          let tU = FU[NU];
+          pU ? dU.compressedTexImage2D(dU.TEXTURE_CUBE_MAP_POSITIVE_X + NU, nU, this.getCaps().s3tc[pU], uU.width, uU.height, 0, tU) : (KU && (tU = UU(tU, uU.width, uU.height, aU)), dU.texImage2D(dU.TEXTURE_CUBE_MAP_POSITIVE_X + NU, nU, WU, uU.width, uU.height, 0, oU, AU, tU))
+        }(!this.needPOTTextures || (0, NU.g)(uU.width) && (0, NU.g)(uU.height)) && uU.generateMipMaps && 0 === nU && this._gl.generateMipmap(this._gl.TEXTURE_CUBE_MAP), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), uU.isReady = !0
+      }, aU.ThinEngine.prototype.createRawCubeTextureFromUrl = function(uU, FU, tU, aU, gU, pU, nU, NU) {
+        let dU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+          AU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+          oU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 3,
+          WU = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
+        const KU = this._gl,
+          xU = this.createRawCubeTexture(null, tU, aU, gU, !pU, WU, oU, null);
+        FU?.addPendingData(xU), xU.url = uU, xU.isReady = !1, this._internalTexturesCache.push(xU);
+        const LU = (UU, uU) => {
+            FU?.removePendingData(xU), AU && AU(UU ? UU.status + " " + UU.statusText : "Failed to parse texture data", uU)
+          },
+          eU = async uU => {
+            if (!xU._hardwareTexture) return;
+            const tU = nU(uU);
+            if (!tU) return;
+            const pU = tU instanceof Promise ? await tU : tU,
+              AU = xU.width;
+            if (NU) {
+              const uU = this._getWebGLTextureType(gU);
+              let FU = this._getInternalFormat(aU);
+              const tU = this._getRGBABufferInternalSizedFormat(gU);
+              let nU = !1;
+              FU === KU.RGB && (FU = KU.RGBA, nU = !0), this._bindTextureDirectly(KU.TEXTURE_CUBE_MAP, xU, !0), this._unpackFlipY(!1);
+              const dU = NU(pU);
+              for (let aU = 0; aU < dU.length; aU++) {
+                const pU = AU >> aU;
+                for (let NU = 0; NU < 6; NU++) {
+                  let AU = dU[aU][NU];
+                  nU && (AU = UU(AU, pU, pU, gU)), KU.texImage2D(NU, aU, tU, pU, pU, 0, FU, uU, AU)
                 }
               }
-            if (yU || "true" === UU) {
-              yU = !0;
-              break
-            }
-            yU = "true" !== UU && "false" !== UU ? "!" === UU[0] ? !oU(UU.substring(1)) : oU(UU) : "true" === UU
-          } return yU ? "true" : "false"
+              this._bindTextureDirectly(KU.TEXTURE_CUBE_MAP, null)
+            } else this.updateRawCubeTexture(xU, pU, aU, gU, WU);
+            xU.isReady = !0, FU?.removePendingData(xU), xU.onLoadedObservable.notifyObservers(xU), xU.onLoadedObservable.clear(), dU && dU()
+          };
+        return this._loadFile(uU, (UU => {
+          eU(UU).catch((UU => {
+            LU(void 0, UU)
+          }))
+        }), void 0, FU?.offlineProvider, !0, LU), xU
+      }, aU.ThinEngine.prototype.createRawTexture2DArray = uU(!1), aU.ThinEngine.prototype.createRawTexture3D = uU(!0), aU.ThinEngine.prototype.updateRawTexture2DArray = FU(!1), aU.ThinEngine.prototype.updateRawTexture3D = FU(!0))
+    }();
+    var AU = FU(43654);
+    let oU = !1;
+    oU || (oU = !0, aU.ThinEngine.prototype._readTexturePixelsSync = function(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : -1,
+        aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
+        gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        pU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+        nU = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        NU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+        dU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0;
+      const oU = this._gl;
+      if (!oU) throw new Error("Engine does not have gl rendering context.");
+      if (!this._dummyFramebuffer) {
+        const UU = oU.createFramebuffer();
+        if (!UU) throw new Error("Unable to create dummy framebuffer");
+        this._dummyFramebuffer = UU
       }
-      static _SimplifyNegation(UU) {
-        return "!true" === (UU = (UU = UU.replace(/^[\s!]+/, (UU => (UU = UU.replace(/[\s]/g, (() => ""))).length % 2 ? "!" : ""))).trim()) ? UU = "false" : "!false" === UU && (UU = "true"), UU
+      oU.bindFramebuffer(oU.FRAMEBUFFER, this._dummyFramebuffer), tU > -1 && (UU.is2DArray || UU.is3D) ? oU.framebufferTextureLayer(oU.FRAMEBUFFER, oU.COLOR_ATTACHMENT0, UU._hardwareTexture?.underlyingResource, aU, tU) : tU > -1 ? oU.framebufferTexture2D(oU.FRAMEBUFFER, oU.COLOR_ATTACHMENT0, oU.TEXTURE_CUBE_MAP_POSITIVE_X + tU, UU._hardwareTexture?.underlyingResource, aU) : oU.framebufferTexture2D(oU.FRAMEBUFFER, oU.COLOR_ATTACHMENT0, oU.TEXTURE_2D, UU._hardwareTexture?.underlyingResource, aU);
+      let WU = void 0 !== UU.type ? this._getWebGLTextureType(UU.type) : oU.UNSIGNED_BYTE;
+      return nU ? gU || (gU = (0, AU.n)(UU.type, 4 * uU * FU)) : WU === oU.UNSIGNED_BYTE ? (gU || (gU = new Uint8Array(4 * uU * FU)), WU = oU.UNSIGNED_BYTE) : (gU || (gU = new Float32Array(4 * uU * FU)), WU = oU.FLOAT), pU && this.flushFramebuffer(), oU.readPixels(NU, dU, uU, FU, oU.RGBA, WU, gU), oU.bindFramebuffer(oU.FRAMEBUFFER, this._currentFramebuffer), gU
+    }, aU.ThinEngine.prototype._readTexturePixels = function(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : -1,
+        aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
+        gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        pU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+        nU = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        NU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+        dU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0;
+      return Promise.resolve(this._readTexturePixelsSync(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU))
+    }), (0, FU(43744).c)();
+    let WU = !1;
+    WU || (WU = !0, aU.ThinEngine.prototype._createDepthStencilCubeTexture = function(UU, uU) {
+      const FU = new pU.b(this, 12);
+      if (FU.isCube = !0, 1 === this.zL) return nU.c.Error("Depth cube texture is not supported by WebGL 1."), FU;
+      const tU = {
+          bilinearFiltering: !1,
+          comparisonFunction: 0,
+          generateStencil: !1,
+          ...uU
+        },
+        aU = this._gl;
+      this._bindTextureDirectly(aU.TEXTURE_CUBE_MAP, FU, !0), this._setupDepthStencilTexture(FU, UU, tU.bilinearFiltering, tU.comparisonFunction);
+      for (let gU = 0; gU < 6; gU++) tU.generateStencil ? aU.texImage2D(aU.TEXTURE_CUBE_MAP_POSITIVE_X + gU, 0, aU.DEPTH24_STENCIL8, UU, UU, 0, aU.DEPTH_STENCIL, aU.UNSIGNED_INT_24_8, null) : aU.texImage2D(aU.TEXTURE_CUBE_MAP_POSITIVE_X + gU, 0, aU.DEPTH_COMPONENT24, UU, UU, 0, aU.DEPTH_COMPONENT, aU.UNSIGNED_INT, null);
+      return this._bindTextureDirectly(aU.TEXTURE_CUBE_MAP, null), this._internalTexturesCache.push(FU), FU
+    }, aU.ThinEngine.prototype._setCubeMapTextureParams = function(UU, uU, FU) {
+      const tU = this._gl;
+      tU.texParameteri(tU.TEXTURE_CUBE_MAP, tU.TEXTURE_MAG_FILTER, tU.LINEAR), tU.texParameteri(tU.TEXTURE_CUBE_MAP, tU.TEXTURE_MIN_FILTER, uU ? tU.LINEAR_MIPMAP_LINEAR : tU.LINEAR), tU.texParameteri(tU.TEXTURE_CUBE_MAP, tU.TEXTURE_WRAP_S, tU.CLAMP_TO_EDGE), tU.texParameteri(tU.TEXTURE_CUBE_MAP, tU.TEXTURE_WRAP_T, tU.CLAMP_TO_EDGE), UU.samplingMode = uU ? 3 : 2, uU && this.getCaps().textureMaxLevel && void 0 !== FU && FU > 0 && (tU.texParameteri(tU.TEXTURE_CUBE_MAP, tU.TEXTURE_MAX_LEVEL, FU), UU._maxLodLevel = FU), this._bindTextureDirectly(tU.TEXTURE_CUBE_MAP, null)
+    }, aU.ThinEngine.prototype.createCubeTexture = function(UU, uU, FU, tU) {
+      let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+        gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        pU = arguments.length > 6 ? arguments[6] : void 0,
+        dU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+        AU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        oU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+        WU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+        KU = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+        xU = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
+        LU = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : null;
+      const eU = this._gl;
+      return this.createCubeTextureBase(UU, uU, FU, !!tU, aU, gU, pU, dU, AU, oU, WU, KU, (UU => this._bindTextureDirectly(eU.TEXTURE_CUBE_MAP, UU, !0)), ((UU, uU) => {
+        const FU = this.needPOTTextures ? (0, NU.c)(uU[0].width, this._caps.maxCubemapTextureSize) : uU[0].width,
+          gU = FU,
+          dU = [eU.TEXTURE_CUBE_MAP_POSITIVE_X, eU.TEXTURE_CUBE_MAP_POSITIVE_Y, eU.TEXTURE_CUBE_MAP_POSITIVE_Z, eU.TEXTURE_CUBE_MAP_NEGATIVE_X, eU.TEXTURE_CUBE_MAP_NEGATIVE_Y, eU.TEXTURE_CUBE_MAP_NEGATIVE_Z];
+        this._bindTextureDirectly(eU.TEXTURE_CUBE_MAP, UU, !0), this._unpackFlipY(!1);
+        const AU = pU ? this._getInternalFormat(pU, UU._useSRGBBuffer) : UU._useSRGBBuffer ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : eU.RGBA;
+        let oU = pU ? this._getInternalFormat(pU) : eU.RGBA;
+        UU._useSRGBBuffer && 1 === this.zL && (oU = AU);
+        for (let tU = 0; tU < dU.length; tU++)
+          if (uU[tU].width !== FU || uU[tU].height !== gU) {
+            if (this._prepareWorkingCanvas(), !this._workingCanvas || !this._workingContext) return void nU.c.Warn("Cannot create canvas to resize texture.");
+            this._workingCanvas.width = FU, this._workingCanvas.height = gU, this._workingContext.drawImage(uU[tU], 0, 0, uU[tU].width, uU[tU].height, 0, 0, FU, gU), eU.texImage2D(dU[tU], 0, AU, oU, eU.UNSIGNED_BYTE, this._workingCanvas)
+          } else eU.texImage2D(dU[tU], 0, AU, oU, eU.UNSIGNED_BYTE, uU[tU]);
+        tU || eU.generateMipmap(eU.TEXTURE_CUBE_MAP), this._setCubeMapTextureParams(UU, !tU), UU.width = FU, UU.height = gU, UU.isReady = !0, pU && (UU.format = pU), UU.onLoadedObservable.notifyObservers(UU), UU.onLoadedObservable.clear(), aU && aU()
+      }), !!xU, LU)
+    }, aU.ThinEngine.prototype.generateMipMapsForCubemap = function(UU) {
+      let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (UU.generateMipMaps) {
+        const FU = this._gl;
+        this._bindTextureDirectly(FU.TEXTURE_CUBE_MAP, UU, !0), FU.generateMipmap(FU.TEXTURE_CUBE_MAP), uU && this._bindTextureDirectly(FU.TEXTURE_CUBE_MAP, null)
       }
-    }
-    class RU {
-      static EnableFor(UU) {
-        UU._tags = UU._tags || {}, UU.hasTags = () => RU.HasTags(UU), UU.addTags = oU => RU.AddTagsTo(UU, oU), UU.removeTags = oU => RU.RemoveTagsFrom(UU, oU), UU.matchesTagsQuery = oU => RU.MatchesQuery(UU, oU)
-      }
-      static DisableFor(UU) {
-        delete UU._tags, delete UU.hasTags, delete UU.addTags, delete UU.removeTags, delete UU.matchesTagsQuery
-      }
-      static HasTags(UU) {
-        if (!UU._tags) return !1;
-        const oU = UU._tags;
-        for (const yU in oU)
-          if (Object.prototype.hasOwnProperty.call(oU, yU)) return !0;
-        return !1
-      }
-      static GetTags(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!UU._tags) return null;
-        if (oU) {
-          const oU = [];
-          for (const yU in UU._tags) Object.prototype.hasOwnProperty.call(UU._tags, yU) && !0 === UU._tags[yU] && oU.push(yU);
-          return oU.join(" ")
-        }
-        return UU._tags
-      }
-      static AddTagsTo(UU, oU) {
-        if (!oU) return;
-        if ("string" !== typeof oU) return;
-        const yU = oU.split(" ");
-        for (const qU of yU) RU._AddTagTo(UU, qU)
-      }
-      static _AddTagTo(UU, oU) {
-        "" !== (oU = oU.trim()) && "true" !== oU && "false" !== oU && (oU.match(/[\s]/) || oU.match(/^([!]|([|]|[&]){2})/) || (RU.EnableFor(UU), UU._tags[oU] = !0))
-      }
-      static RemoveTagsFrom(UU, oU) {
-        if (!RU.HasTags(UU)) return;
-        const yU = oU.split(" ");
-        for (const qU in yU) RU._RemoveTagFrom(UU, yU[qU])
-      }
-      static _RemoveTagFrom(UU, oU) {
-        delete UU._tags[oU]
-      }
-      static MatchesQuery(UU, oU) {
-        return void 0 === oU || ("" === oU ? RU.HasTags(UU) : qU.Eval(oU, (oU => RU.HasTags(UU) && UU._tags[oU])))
-      }
-    }
-  },
-  43527: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => DU
     });
-    var qU = yU(43520),
-      RU = yU(40003);
-    class DU {
-      constructor(UU) {
-        this._vertexBuffers = {}, this._activePostProcesses = [], this.onBeforeRenderObservable = new RU.e, this._scene = UU
-      }
-      _prepareBuffers() {
-        if (this._vertexBuffers[qU.n.PositionKind]) return;
-        const UU = [];
-        UU.push(1, 1), UU.push(-1, 1), UU.push(-1, -1), UU.push(1, -1), this._vertexBuffers[qU.n.PositionKind] = new qU.n(this._scene.Ep(), UU, qU.n.PositionKind, !1, !1, 2), this._buildIndexBuffer()
-      }
-      _buildIndexBuffer() {
-        const UU = [];
-        UU.push(0), UU.push(1), UU.push(2), UU.push(0), UU.push(2), UU.push(3), this._indexBuffer = this._scene.Ep().createIndexBuffer(UU)
-      }
-      _getActivePostProcesses(UU) {
-        const oU = this._activePostProcesses;
-        oU.length = 0;
-        for (let yU = 0; yU < UU.length; yU++) {
-          const qU = UU[yU];
-          qU && oU.push(qU)
-        }
-        return oU
-      }
-      _rebuild() {
-        const UU = this._vertexBuffers[qU.n.PositionKind];
-        UU && (UU._rebuild(), this._buildIndexBuffer())
-      }
-      _prepareFrame() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const yU = this._scene.activeCamera;
-        return !!yU && (oU = oU || this._getActivePostProcesses(yU._postProcesses), !(!oU || 0 === oU.length || !this._scene.postProcessesEnabled) && (oU[0].activate(yU, UU, null !== oU && void 0 !== oU), !0))
-      }
-      directRender(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
-          DU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          VU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : UU.length;
-        const kU = this._scene.Ep();
-        for (let MU = 0; MU < VU; MU++) {
-          MU < UU.length - 1 ? UU[MU + 1].activate(this._scene.activeCamera || this._scene, oU?.texture) : (oU ? kU.bindFramebuffer(oU, qU, void 0, void 0, yU, RU) : DU || kU.restoreDefaultFramebuffer(), kU._debugInsertMarker?.(`post process ${UU[MU].name} output`));
-          const VU = UU[MU],
-            ZU = VU.apply();
-          ZU && (VU.onBeforeRenderObservable.notifyObservers(ZU), this._prepareBuffers(), kU.bindBuffers(this._vertexBuffers, this._indexBuffer, ZU), kU.drawElementsType(0, 0, 6), VU.onAfterRenderObservable.notifyObservers(ZU))
-        }
-        kU.setDepthBuffer(!0), kU.setDepthWrite(!0)
-      }
-      _finalizeFrame(UU, oU, yU, qU) {
-        let RU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const DU = this._scene.activeCamera;
-        if (!DU) return;
-        if (this.onBeforeRenderObservable.notifyObservers(this), 0 === (qU = qU || this._getActivePostProcesses(DU._postProcesses)).length || !this._scene.postProcessesEnabled) return;
-        const VU = this._scene.Ep();
-        for (let kU = 0, MU = qU.length; kU < MU; kU++) {
-          const ZU = qU[kU];
-          if (kU < MU - 1 ? ZU._outputTexture = qU[kU + 1].activate(DU, oU?.texture) : (oU ? (VU.bindFramebuffer(oU, yU, void 0, void 0, RU), ZU._outputTexture = oU) : (VU.restoreDefaultFramebuffer(), ZU._outputTexture = null), VU._debugInsertMarker?.(`post process ${qU[kU].name} output`)), UU) break;
-          const nU = ZU.apply();
-          nU && (ZU.onBeforeRenderObservable.notifyObservers(nU), this._prepareBuffers(), VU.bindBuffers(this._vertexBuffers, this._indexBuffer, nU), VU.drawElementsType(0, 0, 6), ZU.onAfterRenderObservable.notifyObservers(nU))
-        }
-        VU.setDepthBuffer(!0), VU.setDepthWrite(!0), VU.setAlphaMode(0)
-      }
-      dispose() {
-        const UU = this._vertexBuffers[qU.n.PositionKind];
-        UU && (UU.dispose(), this._vertexBuffers[qU.n.PositionKind] = null), this._indexBuffer && (this._scene.Ep()._releaseBuffer(this._indexBuffer), this._indexBuffer = null)
-      }
-    }
-  },
-  43550: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => ZU
+    FU(43746);
+    let KU = !1;
+    KU || (KU = !0, aU.ThinEngine.prototype.setDepthStencilTexture = function(UU, uU, FU, tU) {
+      void 0 !== UU && (uU && (this._boundUniforms[UU] = uU), FU && FU.depthStencilTexture ? this._setTexture(UU, FU, !1, !0, tU) : this._setTexture(UU, null, void 0, void 0, tU))
     });
-    var qU = yU(43497),
-      RU = yU(39975);
-    const DU = [],
-      VU = [];
-    let kU = !1;
-
-    function MU(UU, oU) {
-      for (; UU.length < oU;) UU.push(void 0)
-    }
-    class ZU {
-      set opaqueSortCompareFn(UU) {
-        this._opaqueSortCompareFn = UU || ZU.PainterSortCompare, this._renderOpaque = this._renderOpaqueSorted
-      }
-      set alphaTestSortCompareFn(UU) {
-        this._alphaTestSortCompareFn = UU || ZU.PainterSortCompare, this._renderAlphaTest = this._renderAlphaTestSorted
-      }
-      set transparentSortCompareFn(UU) {
-        this._transparentSortCompareFn = UU || ZU.defaultTransparentSortCompare, this._renderTransparent = this._renderTransparentSorted
-      }
-      constructor(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        this.index = UU, this._opaqueSubMeshes = new qU.f(256), this._transparentSubMeshes = new qU.f(256), this._alphaTestSubMeshes = new qU.f(256), this._depthOnlySubMeshes = new qU.f(256), this._particleSystems = new qU.f(256), this._spriteManagers = new qU.f(256), this._empty = !0, this._edgesRenderers = new qU.d(16), this.disableDepthPrePass = !1, this._scene = oU, this.opaqueSortCompareFn = yU, this.alphaTestSortCompareFn = RU, this.transparentSortCompareFn = DU
-      }
-      render(UU, oU, yU, qU) {
-        let RU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          DU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          VU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          kU = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          MU = arguments.length > 8 ? arguments[8] : void 0;
-        if (UU) return void UU(this._opaqueSubMeshes, this._alphaTestSubMeshes, this._transparentSubMeshes, this._depthOnlySubMeshes);
-        const ZU = this._scene.Ep();
-        RU && 0 !== this._depthOnlySubMeshes.length && (ZU.setColorWrite(!1), this._renderAlphaTest(this._depthOnlySubMeshes), ZU.setColorWrite(!0)), DU && 0 !== this._opaqueSubMeshes.length && this._renderOpaque(this._opaqueSubMeshes), VU && 0 !== this._alphaTestSubMeshes.length && this._renderAlphaTest(this._alphaTestSubMeshes);
-        const nU = ZU.getStencilBuffer();
-        if (ZU.setStencilBuffer(!1), oU && this._renderSprites(), yU && this._renderParticles(qU), this.onBeforeTransparentRendering && this.onBeforeTransparentRendering(), kU && (MU || 0 !== this._transparentSubMeshes.length || this._scene.useOrderIndependentTransparency)) {
-          if (ZU.setStencilBuffer(nU), MU) MU(this._transparentSubMeshes, this);
-          else if (this._scene.useOrderIndependentTransparency) {
-            const UU = this._scene.depthPeelingRenderer.render(this._transparentSubMeshes);
-            UU.length && this._renderTransparent(UU)
-          } else this._renderTransparent(this._transparentSubMeshes);
-          ZU.setAlphaMode(0)
-        }
-        if (ZU.setStencilBuffer(!1), DU && this._edgesRenderers.length) {
-          for (let UU = 0; UU < this._edgesRenderers.length; UU++) this._edgesRenderers.data[UU].render();
-          ZU.setAlphaMode(0)
-        }
-        ZU.setStencilBuffer(nU)
-      }
-      _renderOpaqueSorted(UU) {
-        ZU._RenderSorted(UU, this._opaqueSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
-      }
-      _renderAlphaTestSorted(UU) {
-        ZU._RenderSorted(UU, this._alphaTestSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
-      }
-      _renderTransparentSorted(UU) {
-        ZU._RenderSorted(UU, this._transparentSortCompareFn, this._scene.activeCamera, !0, this.disableDepthPrePass)
-      }
-      static _RenderSorted(UU, oU, yU, qU, DU) {
-        let nU, TU = 0;
-        const hU = yU ? yU.globalPosition : ZU._ZeroVector;
-        if (qU && oU !== ZU.PainterSortCompare)
-          for (; TU < UU.length; TU++) nU = UU.data[TU], nU._alphaIndex = nU.getMesh().alphaIndex, nU._distanceToCamera = RU.q.Distance(nU.n_().LZU.centerWorld, hU);
-        const PU = UU.length;
-        let pU = UU.data;
-        const mU = PU !== pU.length && !kU;
-        if (mU) {
-          for (kU = !0, MU(VU, PU), TU = 0; TU < PU; TU++) VU[TU] = pU[TU];
-          pU = VU
-        } else PU !== pU.length && (pU = pU.slice(0, PU));
-        try {
-          oU && ZU._StableSort(pU, PU, oU), ZU._DrawSorted(pU, PU, qU, DU)
-        } finally {
-          mU && (VU.fill(void 0, 0, PU), kU = !1)
-        }
-      }
-      static _DrawSorted(UU, oU, yU, qU) {
-        let RU;
-        const DU = UU[0].getMesh().iW();
-        for (let VU = 0; VU < oU; VU++) {
-          if (RU = UU[VU], DU._activeMeshesFrozenButKeepClipping && !RU.isInFrustum(DU._frustumPlanes)) continue;
-          let oU = !1;
-          if (yU) {
-            const UU = RU.om();
-            if (UU && UU.needDepthPrePass && !qU) {
-              oU = !0;
-              const yU = UU.iW().Ep();
-              yU.setColorWrite(!1), yU.setAlphaMode(0), RU.render(!1), yU.setColorWrite(!0)
-            }
-          }
-          const kU = RU._renderingMesh;
-          !oU && kU._renderRunFollower(RU, yU) || RU.render(yU)
-        }
-      }
-      static _StableSort(UU, oU, yU) {
-        for (let qU = 0; qU < oU; qU += 16) {
-          const RU = Math.min(qU + 16, oU);
-          for (let oU = qU + 1; oU < RU; oU++) {
-            const RU = UU[oU];
-            let DU = qU,
-              VU = oU;
-            for (; DU < VU;) {
-              const oU = DU + VU >>> 1;
-              yU(RU, UU[oU]) < 0 ? VU = oU : DU = oU + 1
-            }
-            for (let yU = oU; yU > DU; yU--) UU[yU] = UU[yU - 1];
-            UU[DU] = RU
-          }
-        }
-        if (!(oU <= 16)) {
-          MU(DU, oU);
-          try {
-            let qU = UU,
-              RU = DU;
-            for (let UU = 16; UU < oU; UU *= 2) {
-              for (let VU = 0; VU < oU; VU += 2 * UU) {
-                const DU = Math.min(VU + UU, oU),
-                  kU = Math.min(VU + 2 * UU, oU);
-                let MU = VU,
-                  ZU = DU,
-                  nU = VU;
-                if (DU < kU && yU(qU[DU], qU[DU - 1]) < 0)
-                  for (; MU < DU && ZU < kU;) RU[nU++] = yU(qU[ZU], qU[MU]) < 0 ? qU[ZU++] : qU[MU++];
-                for (; MU < DU;) RU[nU++] = qU[MU++];
-                for (; ZU < kU;) RU[nU++] = qU[ZU++]
-              }
-              const DU = RU;
-              RU = qU, qU = DU
-            }
-            if (qU !== UU)
-              for (let yU = 0; yU < oU; yU++) UU[yU] = qU[yU]
-          } finally {
-            DU.fill(void 0, 0, oU)
-          }
-        }
-      }
-      static defaultTransparentSortCompare(UU, oU) {
-        return UU._alphaIndex > oU._alphaIndex ? 1 : UU._alphaIndex < oU._alphaIndex ? -1 : ZU.backToFrontSortCompare(UU, oU)
-      }
-      static backToFrontSortCompare(UU, oU) {
-        return UU._distanceToCamera < oU._distanceToCamera ? 1 : UU._distanceToCamera > oU._distanceToCamera ? -1 : 0
-      }
-      static frontToBackSortCompare(UU, oU) {
-        return UU._distanceToCamera < oU._distanceToCamera ? -1 : UU._distanceToCamera > oU._distanceToCamera ? 1 : 0
-      }
-      static PainterSortCompare(UU, oU) {
-        const yU = UU.getMesh(),
-          qU = oU.getMesh();
-        return yU.material && qU.material ? yU.material.uniqueId - qU.material.uniqueId : yU.uniqueId - qU.uniqueId
-      }
-      prepare() {
-        this._opaqueSubMeshes.reset(), this._transparentSubMeshes.reset(), this._alphaTestSubMeshes.reset(), this._depthOnlySubMeshes.reset(), this._particleSystems.reset(), this.prepareSprites(), this._edgesRenderers.reset(), this._empty = !0
-      }
-      prepareSprites() {
-        this._spriteManagers.reset()
-      }
-      dispose() {
-        this._opaqueSubMeshes.dispose(), this._transparentSubMeshes.dispose(), this._alphaTestSubMeshes.dispose(), this._depthOnlySubMeshes.dispose(), this._particleSystems.dispose(), this._spriteManagers.dispose(), this._edgesRenderers.dispose()
-      }
-      dispatch(UU, oU, yU) {
-        void 0 === oU && (oU = UU.getMesh()), void 0 === yU && (yU = UU.om()), null !== yU && void 0 !== yU && (yU.needAlphaBlendingForMesh(oU) ? this._transparentSubMeshes.push(UU) : yU.needAlphaTestingForMesh(oU) ? (yU.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(UU), this._alphaTestSubMeshes.push(UU)) : (yU.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(UU), this._opaqueSubMeshes.push(UU)), oU._renderingGroup = this, oU._edgesRenderer && oU.isEnabled() && oU.isVisible && oU._edgesRenderer.isEnabled && this._edgesRenderers.pushNoDuplicate(oU._edgesRenderer), this._empty = !1)
-      }
-      dispatchSprites(UU) {
-        this._spriteManagers.push(UU), this._empty = !1
-      }
-      dispatchParticles(UU) {
-        this._particleSystems.push(UU), this._empty = !1
-      }
-      _renderParticles(UU) {
-        if (0 === this._particleSystems.length) return;
-        const oU = this._scene.activeCamera;
-        this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
-        for (let yU = 0; yU < this._particleSystems.length; yU++) {
-          const qU = this._particleSystems.data[yU];
-          if (0 === (oU && oU.layerMask & qU.layerMask)) continue;
-          const RU = qU.emitter;
-          RU.position && UU && -1 === UU.indexOf(RU) || this._scene._activeParticles.addCount(qU.render(), !1)
-        }
-        this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
-      }
-      _renderSprites() {
-        if (!this._scene.spritesEnabled || 0 === this._spriteManagers.length) return;
-        const UU = this._scene.activeCamera;
-        this._scene.onBeforeSpritesRenderingObservable.notifyObservers(this._scene);
-        for (let oU = 0; oU < this._spriteManagers.length; oU++) {
-          const yU = this._spriteManagers.data[oU];
-          0 !== (UU && UU.layerMask & yU.layerMask) && yU.render()
-        }
-        this._scene.onAfterSpritesRenderingObservable.notifyObservers(this._scene)
-      }
-    }
-    ZU._ZeroVector = RU.q.Zero()
-  },
-  43543: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU
-    });
-    var qU = yU(43550);
-    class RU {}
-    class DU {
-      get disableDepthPrePass() {
-        return this._disableDepthPrePass
-      }
-      set disableDepthPrePass(UU) {
-        this._disableDepthPrePass = UU;
-        for (const oU of this._renderingGroups) oU.disableDepthPrePass = UU
-      }
-      get maintainStateBetweenFrames() {
-        return this._maintainStateBetweenFrames
-      }
-      set maintainStateBetweenFrames(UU) {
-        UU !== this._maintainStateBetweenFrames && (this._maintainStateBetweenFrames = UU, this._maintainStateBetweenFrames || this.restoreDispachedFlags())
-      }
-      restoreDispachedFlags() {
-        for (const UU of this._scene.meshes)
-          if (UU.ZY)
-            for (const oU of UU.ZY) oU._wasDispatched = !1;
-        if (this._scene.spriteManagers)
-          for (const UU of this._scene.spriteManagers) UU._wasDispatched = !1;
-        for (const UU of this._scene.TY) UU._wasDispatched = !1
-      }
-      constructor(UU) {
-        this._useSceneAutoClearSetup = !1, this._disableDepthPrePass = !1, this._renderingGroups = new Array, this._autoClearDepthStencil = {}, this._customOpaqueSortCompareFn = {}, this._customAlphaTestSortCompareFn = {}, this._customTransparentSortCompareFn = {}, this._renderingGroupInfo = new RU, this._maintainStateBetweenFrames = !1, this._scene = UU;
-        for (let oU = DU.MIN_RENDERINGGROUPS; oU < DU.MAX_RENDERINGGROUPS; oU++) this._autoClearDepthStencil[oU] = {
-          autoClear: !0,
-          depth: !0,
-          stencil: !0
-        }
-      }
-      get renderingGroups() {
-        return this._renderingGroups
-      }
-      getRenderingGroup(UU) {
-        const oU = UU || 0;
-        return this._prepareRenderingGroup(oU), this._renderingGroups[oU]
-      }
-      _clearDepthStencilBuffer() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._depthStencilBufferAlreadyCleaned || (this._scene.Ep().clear(null, !1, UU, oU), this._depthStencilBufferAlreadyCleaned = !0)
-      }
-      render(UU, oU, yU, qU) {
-        let RU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          VU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          kU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          MU = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          ZU = arguments.length > 8 ? arguments[8] : void 0,
-          nU = arguments.length > 9 ? arguments[9] : void 0;
-        const TU = this._renderingGroupInfo;
-        TU.kC = this._scene, TU.camera = this._scene.activeCamera, TU.renderingManager = this;
-        const hU = nU ?? this._scene.spriteManagers;
-        if (hU && qU)
-          for (let DU = 0; DU < hU.length; DU++) {
-            const UU = hU[DU];
-            this.dispatchSprites(UU)
-          }
-        for (let PU = DU.MIN_RENDERINGGROUPS; PU < DU.MAX_RENDERINGGROUPS; PU++) {
-          this._depthStencilBufferAlreadyCleaned = PU === DU.MIN_RENDERINGGROUPS;
-          const nU = this._renderingGroups[PU];
-          if (!nU || nU._empty) continue;
-          const hU = 1 << PU;
-          if (TU.renderingGroupId = PU, this._scene.onBeforeRenderingGroupObservable.notifyObservers(TU, hU), DU.AUTOCLEAR) {
-            const UU = this._useSceneAutoClearSetup ? this._scene.getAutoClearDepthStencilSetup(PU) : this._autoClearDepthStencil[PU];
-            UU && UU.autoClear && this._clearDepthStencilBuffer(UU.depth, UU.stencil)
-          }
-          for (let UU = 0, oU = this._scene._beforeRenderingGroupDrawStage; UU < oU.length; UU++) {
-            oU[UU].action(PU)
-          }
-          nU.render(UU, qU, yU, oU, RU, VU, kU, MU, ZU);
-          for (let UU = 0, oU = this._scene._afterRenderingGroupDrawStage; UU < oU.length; UU++) {
-            oU[UU].action(PU)
-          }
-          this._scene.onAfterRenderingGroupObservable.notifyObservers(TU, hU)
-        }
-      }
-      reset() {
-        if (!this.maintainStateBetweenFrames)
-          for (let UU = DU.MIN_RENDERINGGROUPS; UU < DU.MAX_RENDERINGGROUPS; UU++) {
-            const oU = this._renderingGroups[UU];
-            oU && oU.prepare()
-          }
-      }
-      resetSprites() {
-        if (!this.maintainStateBetweenFrames)
-          for (let UU = DU.MIN_RENDERINGGROUPS; UU < DU.MAX_RENDERINGGROUPS; UU++) {
-            const oU = this._renderingGroups[UU];
-            oU && oU.prepareSprites()
-          }
-      }
-      dispose() {
-        this.freeRenderingGroups(), this._renderingGroups.length = 0, this._renderingGroupInfo = null
-      }
-      freeRenderingGroups() {
-        for (let UU = DU.MIN_RENDERINGGROUPS; UU < DU.MAX_RENDERINGGROUPS; UU++) {
-          const oU = this._renderingGroups[UU];
-          oU && oU.dispose()
-        }
-      }
-      _prepareRenderingGroup(UU) {
-        void 0 === this._renderingGroups[UU] && (this._renderingGroups[UU] = new qU.b(UU, this._scene, this._customOpaqueSortCompareFn[UU], this._customAlphaTestSortCompareFn[UU], this._customTransparentSortCompareFn[UU]), this._renderingGroups[UU].disableDepthPrePass = this._disableDepthPrePass)
-      }
-      dispatchSprites(UU) {
-        this.maintainStateBetweenFrames && UU._wasDispatched || (UU._wasDispatched = !0, this.getRenderingGroup(UU.renderingGroupId).dispatchSprites(UU))
-      }
-      dispatchParticles(UU) {
-        this.maintainStateBetweenFrames && UU._wasDispatched || (UU._wasDispatched = !0, this.getRenderingGroup(UU.renderingGroupId).dispatchParticles(UU))
-      }
-      dispatch(UU, oU, yU) {
-        void 0 === oU && (oU = UU.getMesh()), this.maintainStateBetweenFrames && UU._wasDispatched || (UU._wasDispatched = !0, this.getRenderingGroup(oU.renderingGroupId).dispatch(UU, oU, yU))
-      }
-      setRenderingOrder(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        if (this._customOpaqueSortCompareFn[UU] = oU, this._customAlphaTestSortCompareFn[UU] = yU, this._customTransparentSortCompareFn[UU] = qU, this._renderingGroups[UU]) {
-          const oU = this._renderingGroups[UU];
-          oU.opaqueSortCompareFn = this._customOpaqueSortCompareFn[UU], oU.alphaTestSortCompareFn = this._customAlphaTestSortCompareFn[UU], oU.transparentSortCompareFn = this._customTransparentSortCompareFn[UU]
-        }
-      }
-      setRenderingAutoClearDepthStencil(UU, oU) {
-        let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          qU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._autoClearDepthStencil[UU] = {
-          autoClear: oU,
-          depth: yU,
-          stencil: qU
-        }
-      }
-      getAutoClearDepthStencilSetup(UU) {
-        return this._autoClearDepthStencil[UU]
-      }
-    }
-    DU.MAX_RENDERINGGROUPS = 4, DU.MIN_RENDERINGGROUPS = 0, DU.AUTOCLEAR = !0
-  },
-  43293: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU
-    });
-    class qU {
-      constructor(UU) {
-        this._supportBlendParametersPerTarget = UU, this._blendFunctionParameters = new Array(32), this._blendEquationParameters = new Array(16), this._blendConstants = new Array(4), this._isBlendConstantsDirty = !1, this._alphaBlend = Array(8).fill(!1), this._numTargetEnabled = 0, this._isAlphaBlendDirty = !1, this._isBlendFunctionParametersDirty = !1, this._isBlendEquationParametersDirty = !1, this._blendDisabledTargetsMask = 0, this._numTargets = 1, this.reset()
-      }
-      get isDirty() {
-        return this._isAlphaBlendDirty || this._isBlendFunctionParametersDirty || this._isBlendEquationParametersDirty
-      }
-      get alphaBlend() {
-        return this._numTargetEnabled > 0
-      }
-      set alphaBlend(UU) {
-        this.setAlphaBlend(UU)
-      }
-      setAlphaBlend(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._alphaBlend[oU] !== UU && (UU ? this._numTargetEnabled++ : this._numTargetEnabled--, this._alphaBlend[oU] = UU, this._isAlphaBlendDirty = !0)
-      }
-      setAlphaBlendConstants(UU, oU, yU, qU) {
-        this._blendConstants[0] === UU && this._blendConstants[1] === oU && this._blendConstants[2] === yU && this._blendConstants[3] === qU || (this._blendConstants[0] = UU, this._blendConstants[1] = oU, this._blendConstants[2] = yU, this._blendConstants[3] = qU, this._isBlendConstantsDirty = !0)
-      }
-      setAlphaBlendFunctionParameters(UU, oU, yU, qU) {
-        const RU = 4 * (arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0);
-        this._blendFunctionParameters[RU + 0] === UU && this._blendFunctionParameters[RU + 1] === oU && this._blendFunctionParameters[RU + 2] === yU && this._blendFunctionParameters[RU + 3] === qU || (this._blendFunctionParameters[RU + 0] = UU, this._blendFunctionParameters[RU + 1] = oU, this._blendFunctionParameters[RU + 2] = yU, this._blendFunctionParameters[RU + 3] = qU, this._isBlendFunctionParametersDirty = !0)
-      }
-      setAlphaEquationParameters(UU, oU) {
-        const yU = 2 * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0);
-        this._blendEquationParameters[yU + 0] === UU && this._blendEquationParameters[yU + 1] === oU || (this._blendEquationParameters[yU + 0] = UU, this._blendEquationParameters[yU + 1] = oU, this._isBlendEquationParametersDirty = !0)
-      }
-      reset() {
-        this._alphaBlend.fill(!1), this._numTargetEnabled = 0, this._blendFunctionParameters.fill(null), this._blendEquationParameters.fill(null), this._blendConstants[0] = null, this._blendConstants[1] = null, this._blendConstants[2] = null, this._blendConstants[3] = null, this._isAlphaBlendDirty = !0, this._isBlendFunctionParametersDirty = !1, this._isBlendEquationParametersDirty = !1, this._isBlendConstantsDirty = !1, this._blendDisabledTargetsMask = 0, this._numTargets = 1
-      }
-      apply(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (this._numTargets !== oU && (this._numTargets = oU, this._isAlphaBlendDirty = !0), this._blendDisabledTargetsMask !== yU && (this._blendDisabledTargetsMask = yU, this._isAlphaBlendDirty = !0), !this.isDirty) return;
-        if (this._isBlendConstantsDirty && (UU.blendColor(this._blendConstants[0], this._blendConstants[1], this._blendConstants[2], this._blendConstants[3]), this._isBlendConstantsDirty = !1), 1 === oU || !this._supportBlendParametersPerTarget) {
-          if (this._isAlphaBlendDirty) {
-            if (oU > 1 && 0 !== yU && this.alphaBlend) throw new Error("AlphaState: blending with integer MRT attachments requires per-target blend parameters");
-            this._alphaBlend[0] && 0 === (1 & yU) ? UU.enable(UU.BLEND) : UU.disable(UU.BLEND), this._isAlphaBlendDirty = !1
-          }
-          return this._isBlendFunctionParametersDirty && (UU.blendFuncSeparate(this._blendFunctionParameters[0], this._blendFunctionParameters[1], this._blendFunctionParameters[2], this._blendFunctionParameters[3]), this._isBlendFunctionParametersDirty = !1), void(this._isBlendEquationParametersDirty && (UU.blendEquationSeparate(this._blendEquationParameters[0], this._blendEquationParameters[1]), this._isBlendEquationParametersDirty = !1))
-        }
-        const qU = UU;
-        if (this._isAlphaBlendDirty) {
-          for (let RU = 0; RU < oU; RU++) {
-            const oU = RU < this._numTargetEnabled ? RU : 0;
-            this._alphaBlend[oU] && 0 === (yU & 1 << RU) ? qU.enableIndexed(UU.BLEND, RU) : qU.disableIndexed(UU.BLEND, RU)
-          }
-          this._isAlphaBlendDirty = !1
-        }
-        if (this._isBlendFunctionParametersDirty) {
-          for (let UU = 0; UU < oU; UU++) {
-            const oU = UU < this._numTargetEnabled ? 4 * UU : 0;
-            qU.blendFuncSeparateIndexed(UU, this._blendFunctionParameters[oU + 0], this._blendFunctionParameters[oU + 1], this._blendFunctionParameters[oU + 2], this._blendFunctionParameters[oU + 3])
-          }
-          this._isBlendFunctionParametersDirty = !1
-        }
-        if (this._isBlendEquationParametersDirty) {
-          for (let UU = 0; UU < oU; UU++) {
-            const oU = UU < this._numTargetEnabled ? 2 * UU : 0;
-            qU.blendEquationSeparateIndexed(UU, this._blendEquationParameters[oU + 0], this._blendEquationParameters[oU + 1])
-          }
-          this._isBlendEquationParametersDirty = !1
-        }
-      }
-      setAlphaMode(UU, oU) {
-        let yU = 32774;
-        switch (UU) {
-          case 0:
-            break;
-          case 7:
-            this.setAlphaBlendFunctionParameters(1, 771, 1, 1, oU);
-            break;
-          case 8:
-          case 14:
-            this.setAlphaBlendFunctionParameters(1, 771, 1, 771, oU);
-            break;
-          case 2:
-            this.setAlphaBlendFunctionParameters(770, 771, 1, 1, oU);
-            break;
-          case 6:
-            this.setAlphaBlendFunctionParameters(1, 1, 0, 1, oU);
-            break;
-          case 1:
-            this.setAlphaBlendFunctionParameters(770, 1, 0, 1, oU);
-            break;
-          case 3:
-            this.setAlphaBlendFunctionParameters(0, 769, 1, 1, oU);
-            break;
-          case 4:
-            this.setAlphaBlendFunctionParameters(774, 0, 1, 1, oU);
-            break;
-          case 5:
-            this.setAlphaBlendFunctionParameters(770, 769, 1, 1, oU);
-            break;
-          case 9:
-            this.setAlphaBlendFunctionParameters(32769, 32770, 32771, 32772, oU);
-            break;
-          case 10:
-            this.setAlphaBlendFunctionParameters(1, 769, 1, 771, oU);
-            break;
-          case 11:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, oU);
-            break;
-          case 12:
-            this.setAlphaBlendFunctionParameters(772, 1, 0, 0, oU);
-            break;
-          case 13:
-            this.setAlphaBlendFunctionParameters(775, 769, 773, 771, oU);
-            break;
-          case 15:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 0, oU);
-            break;
-          case 16:
-            this.setAlphaBlendFunctionParameters(775, 769, 0, 1, oU);
-            break;
-          case 17:
-            this.setAlphaBlendFunctionParameters(770, 771, 1, 771, oU);
-            break;
-          case 18:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, oU), yU = 32775;
-            break;
-          case 19:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, oU), yU = 32776;
-            break;
-          case 20:
-            this.setAlphaBlendFunctionParameters(1, 35065, 0, 1, oU);
-            break;
-          case 21:
-            this.setAlphaBlendFunctionParameters(1, 0, 1, 771, oU)
-        }
-        this.setAlphaEquationParameters(yU, yU, oU)
-      }
-    }
-  },
-  43567: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU
-    });
-    class qU {}
-    qU._IsPickingAvailable = !1
-  },
-  43476: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => Zy,
-      i: () => ky
-    });
-    var qU = yU(43483),
-      RU = yU(43272),
-      DU = yU(43290),
-      VU = yU(40003),
-      kU = yU(43497);
-    class MU {
-      constructor() {
-        this._count = 0, this._data = {}
-      }
-      Av(UU) {
-        this.clear(), UU.forEach(((UU, oU) => this.add(UU, oU)))
-      }
-      get(UU) {
-        const oU = this._data[UU];
-        if (void 0 !== oU) return oU
-      }
-      getOrAddWithFactory(UU, oU) {
-        let yU = this.get(UU);
-        return void 0 !== yU || (yU = oU(UU), yU && this.add(UU, yU)), yU
-      }
-      getOrAdd(UU, oU) {
-        const yU = this.get(UU);
-        return void 0 !== yU ? yU : (this.add(UU, oU), oU)
-      }
-      contains(UU) {
-        return void 0 !== this._data[UU]
-      }
-      add(UU, oU) {
-        return void 0 === this._data[UU] && (this._data[UU] = oU, ++this._count, !0)
-      }
-      set(UU, oU) {
-        return void 0 !== this._data[UU] && (this._data[UU] = oU, !0)
-      }
-      getAndRemove(UU) {
-        const oU = this.get(UU);
-        return void 0 !== oU ? (delete this._data[UU], --this._count, oU) : null
-      }
-      remove(UU) {
-        return !!this.contains(UU) && (delete this._data[UU], --this._count, !0)
-      }
-      clear() {
-        this._data = {}, this._count = 0
-      }
-      get count() {
-        return this._count
-      }
-      forEach(UU) {
-        for (const oU in this._data) {
-          UU(oU, this._data[oU])
-        }
-      }
-      first(UU) {
-        for (const oU in this._data) {
-          const yU = UU(oU, this._data[oU]);
-          if (yU) return yU
-        }
-        return null
-      }
-    }
-    var ZU = yU(43416),
-      nU = yU(39975),
-      TU = yU(43502),
-      hU = yU(43514),
-      PU = yU(43518);
-    class pU {
-      constructor(UU, oU, yU, qU, RU, DU) {
-        this.source = UU, this.pointerX = oU, this.pointerY = yU, this.meshUnderPointer = qU, this.sourceEvent = RU, this.additionalData = DU
-      }
-      static CreateNew(UU, oU, yU) {
-        const qU = UU.iW();
-        return new pU(UU, qU.pointerX, qU.pointerY, qU.meshUnderPointer || UU, oU, yU)
-      }
-      static CreateNewFromSprite(UU, oU, yU, qU) {
-        return new pU(UU, oU.pointerX, oU.pointerY, oU.meshUnderPointer, yU, qU)
-      }
-      static CreateNewFromScene(UU, oU) {
-        return new pU(null, UU.pointerX, UU.pointerY, UU.meshUnderPointer, oU)
-      }
-      static CreateNewFromPrimitive(UU, oU, yU, qU) {
-        return new pU(UU, oU.x, oU.y, null, yU, qU)
-      }
-    }
-    var mU = yU(43527),
-      CU = yU(43534),
-      wU = yU(43543),
-      KU = yU(43553),
-      FU = yU(43250),
-      eU = yU(39996),
-      lU = yU(43262),
-      sU = yU(43555);
-    class rU {
-      constructor() {
-        this.hoverCursor = "", this.actions = [], this.isRecursive = !1, this.disposeWhenUnowned = !0
-      }
-      static get HasTriggers() {
-        for (const UU in rU.Triggers)
-          if (Object.prototype.hasOwnProperty.call(rU.Triggers, UU)) return !0;
-        return !1
-      }
-      static get HasPickTriggers() {
-        for (const UU in rU.Triggers)
-          if (Object.prototype.hasOwnProperty.call(rU.Triggers, UU)) {
-            const oU = parseInt(UU);
-            if (oU >= 1 && oU <= 7) return !0
-          } return !1
-      }
-      static HasSpecificTrigger(UU) {
-        for (const oU in rU.Triggers)
-          if (Object.prototype.hasOwnProperty.call(rU.Triggers, oU)) {
-            if (parseInt(oU) === UU) return !0
-          } return !1
-      }
-    }
-    rU.Triggers = {};
-    var aU, OU, JU, GU, YU, QU, AU, HU = yU(43562);
-    ! function(UU) {
-      UU[UU.Generic = 0] = "Generic", UU[UU.Keyboard = 1] = "Keyboard", UU[UU.Mouse = 2] = "Mouse", UU[UU.Touch = 3] = "Touch", UU[UU.DualShock = 4] = "DualShock", UU[UU.Xbox = 5] = "Xbox", UU[UU.Switch = 6] = "Switch", UU[UU.DualSense = 7] = "DualSense"
-    }(aU || (aU = {})),
-    function(UU) {
-      UU[UU.Horizontal = 0] = "Horizontal", UU[UU.Vertical = 1] = "Vertical", UU[UU.LeftClick = 2] = "LeftClick", UU[UU.MiddleClick = 3] = "MiddleClick", UU[UU.RightClick = 4] = "RightClick", UU[UU.BrowserBack = 5] = "BrowserBack", UU[UU.BrowserForward = 6] = "BrowserForward", UU[UU.MouseWheelX = 7] = "MouseWheelX", UU[UU.MouseWheelY = 8] = "MouseWheelY", UU[UU.MouseWheelZ = 9] = "MouseWheelZ", UU[UU.Move = 12] = "Move"
-    }(OU || (OU = {})),
-    function(UU) {
-      UU[UU.Horizontal = 0] = "Horizontal", UU[UU.Vertical = 1] = "Vertical", UU[UU.LeftClick = 2] = "LeftClick", UU[UU.MiddleClick = 3] = "MiddleClick", UU[UU.RightClick = 4] = "RightClick", UU[UU.BrowserBack = 5] = "BrowserBack", UU[UU.BrowserForward = 6] = "BrowserForward", UU[UU.MouseWheelX = 7] = "MouseWheelX", UU[UU.MouseWheelY = 8] = "MouseWheelY", UU[UU.MouseWheelZ = 9] = "MouseWheelZ", UU[UU.DeltaHorizontal = 10] = "DeltaHorizontal", UU[UU.DeltaVertical = 11] = "DeltaVertical"
-    }(JU || (JU = {})),
-    function(UU) {
-      UU[UU.Cross = 0] = "Cross", UU[UU.Circle = 1] = "Circle", UU[UU.Square = 2] = "Square", UU[UU.Triangle = 3] = "Triangle", UU[UU.L1 = 4] = "L1", UU[UU.R1 = 5] = "R1", UU[UU.L2 = 6] = "L2", UU[UU.R2 = 7] = "R2", UU[UU.Share = 8] = "Share", UU[UU.Options = 9] = "Options", UU[UU.L3 = 10] = "L3", UU[UU.R3 = 11] = "R3", UU[UU.DPadUp = 12] = "DPadUp", UU[UU.DPadDown = 13] = "DPadDown", UU[UU.DPadLeft = 14] = "DPadLeft", UU[UU.DPadRight = 15] = "DPadRight", UU[UU.Home = 16] = "Home", UU[UU.TouchPad = 17] = "TouchPad", UU[UU.LStickXAxis = 18] = "LStickXAxis", UU[UU.LStickYAxis = 19] = "LStickYAxis", UU[UU.RStickXAxis = 20] = "RStickXAxis", UU[UU.RStickYAxis = 21] = "RStickYAxis"
-    }(GU || (GU = {})),
-    function(UU) {
-      UU[UU.Cross = 0] = "Cross", UU[UU.Circle = 1] = "Circle", UU[UU.Square = 2] = "Square", UU[UU.Triangle = 3] = "Triangle", UU[UU.L1 = 4] = "L1", UU[UU.R1 = 5] = "R1", UU[UU.L2 = 6] = "L2", UU[UU.R2 = 7] = "R2", UU[UU.Create = 8] = "Create", UU[UU.Options = 9] = "Options", UU[UU.L3 = 10] = "L3", UU[UU.R3 = 11] = "R3", UU[UU.DPadUp = 12] = "DPadUp", UU[UU.DPadDown = 13] = "DPadDown", UU[UU.DPadLeft = 14] = "DPadLeft", UU[UU.DPadRight = 15] = "DPadRight", UU[UU.Home = 16] = "Home", UU[UU.TouchPad = 17] = "TouchPad", UU[UU.LStickXAxis = 18] = "LStickXAxis", UU[UU.LStickYAxis = 19] = "LStickYAxis", UU[UU.RStickXAxis = 20] = "RStickXAxis", UU[UU.RStickYAxis = 21] = "RStickYAxis"
-    }(YU || (YU = {})),
-    function(UU) {
-      UU[UU.A = 0] = "A", UU[UU.B = 1] = "B", UU[UU.X = 2] = "X", UU[UU.Y = 3] = "Y", UU[UU.LB = 4] = "LB", UU[UU.RB = 5] = "RB", UU[UU.LT = 6] = "LT", UU[UU.RT = 7] = "RT", UU[UU.Back = 8] = "Back", UU[UU.Start = 9] = "Start", UU[UU.LS = 10] = "LS", UU[UU.RS = 11] = "RS", UU[UU.DPadUp = 12] = "DPadUp", UU[UU.DPadDown = 13] = "DPadDown", UU[UU.DPadLeft = 14] = "DPadLeft", UU[UU.DPadRight = 15] = "DPadRight", UU[UU.Home = 16] = "Home", UU[UU.LStickXAxis = 17] = "LStickXAxis", UU[UU.LStickYAxis = 18] = "LStickYAxis", UU[UU.RStickXAxis = 19] = "RStickXAxis", UU[UU.RStickYAxis = 20] = "RStickYAxis"
-    }(QU || (QU = {})),
-    function(UU) {
-      UU[UU.B = 0] = "B", UU[UU.A = 1] = "A", UU[UU.Y = 2] = "Y", UU[UU.X = 3] = "X", UU[UU.L = 4] = "L", UU[UU.R = 5] = "R", UU[UU.ZL = 6] = "ZL", UU[UU.ZR = 7] = "ZR", UU[UU.Minus = 8] = "Minus", UU[UU.Plus = 9] = "Plus", UU[UU.LS = 10] = "LS", UU[UU.RS = 11] = "RS", UU[UU.DPadUp = 12] = "DPadUp", UU[UU.DPadDown = 13] = "DPadDown", UU[UU.DPadLeft = 14] = "DPadLeft", UU[UU.DPadRight = 15] = "DPadRight", UU[UU.Home = 16] = "Home", UU[UU.Capture = 17] = "Capture", UU[UU.LStickXAxis = 18] = "LStickXAxis", UU[UU.LStickYAxis = 19] = "LStickYAxis", UU[UU.RStickXAxis = 20] = "RStickXAxis", UU[UU.RStickYAxis = 21] = "RStickYAxis"
-    }(AU || (AU = {}));
-    var bU = yU(43565);
-    class xU {
-      static CreateDeviceEvent(UU, oU, yU, qU, RU, DU, VU) {
-        switch (UU) {
-          case aU.Keyboard:
-            return this._CreateKeyboardEvent(yU, qU, RU, DU);
-          case aU.Mouse:
-            if (yU === OU.MouseWheelX || yU === OU.MouseWheelY || yU === OU.MouseWheelZ) return this._CreateWheelEvent(UU, oU, yU, qU, RU, DU);
-          case aU.Touch:
-            return this._CreatePointerEvent(UU, oU, yU, qU, RU, DU, VU);
-          default:
-            throw `Unable to generate event for device ${aU[UU]}`
-        }
-      }
-      static _CreatePointerEvent(UU, oU, yU, qU, RU, DU, VU) {
-        const kU = this._CreateMouseEvent(UU, oU, yU, qU, RU, DU);
-        UU === aU.Mouse ? (kU.deviceType = aU.Mouse, kU.pointerId = 1, kU.pointerType = "mouse") : (kU.deviceType = aU.Touch, kU.pointerId = VU ?? oU, kU.pointerType = "touch");
-        let MU = 0;
-        return MU += RU.pollInput(UU, oU, OU.LeftClick), MU += 2 * RU.pollInput(UU, oU, OU.RightClick), MU += 4 * RU.pollInput(UU, oU, OU.MiddleClick), kU.buttons = MU, yU === OU.Move ? kU.type = "pointermove" : yU >= OU.LeftClick && yU <= OU.RightClick && (kU.type = 1 === qU ? "pointerdown" : "pointerup", kU.button = yU - 2), kU
-      }
-      static _CreateWheelEvent(UU, oU, yU, qU, RU, DU) {
-        const VU = this._CreateMouseEvent(UU, oU, yU, qU, RU, DU);
-        switch (VU.pointerId = 1, VU.type = "wheel", VU.deltaMode = bU.e.DOM_DELTA_PIXEL, VU.deltaX = 0, VU.deltaY = 0, VU.deltaZ = 0, yU) {
-          case OU.MouseWheelX:
-            VU.deltaX = qU;
-            break;
-          case OU.MouseWheelY:
-            VU.deltaY = qU;
-            break;
-          case OU.MouseWheelZ:
-            VU.deltaZ = qU
-        }
-        return VU
-      }
-      static _CreateMouseEvent(UU, oU, yU, qU, RU, DU) {
-        const VU = this._CreateEvent(DU),
-          kU = RU.pollInput(UU, oU, OU.Horizontal),
-          MU = RU.pollInput(UU, oU, OU.Vertical);
-        return DU ? (VU.movementX = 0, VU.movementY = 0, VU.offsetX = VU.movementX - DU.getBoundingClientRect().x, VU.offsetY = VU.movementY - DU.getBoundingClientRect().y) : (VU.movementX = RU.pollInput(UU, oU, 10), VU.movementY = RU.pollInput(UU, oU, 11), VU.offsetX = 0, VU.offsetY = 0), this._CheckNonCharacterKeys(VU, RU), VU.clientX = kU, VU.clientY = MU, VU.x = kU, VU.y = MU, VU.deviceType = UU, VU.deviceSlot = oU, VU.inputIndex = yU, VU
-      }
-      static _CreateKeyboardEvent(UU, oU, yU, qU) {
-        const RU = this._CreateEvent(qU);
-        return this._CheckNonCharacterKeys(RU, yU), RU.deviceType = aU.Keyboard, RU.deviceSlot = 0, RU.inputIndex = UU, RU.type = 1 === oU ? "keydown" : "keyup", RU.key = String.fromCharCode(UU), RU.keyCode = UU, RU
-      }
-      static _CheckNonCharacterKeys(UU, oU) {
-        const yU = oU.isDeviceAvailable(aU.Keyboard),
-          qU = yU && 1 === oU.pollInput(aU.Keyboard, 0, 18),
-          RU = yU && 1 === oU.pollInput(aU.Keyboard, 0, 17),
-          DU = yU && (1 === oU.pollInput(aU.Keyboard, 0, 91) || 1 === oU.pollInput(aU.Keyboard, 0, 92) || 1 === oU.pollInput(aU.Keyboard, 0, 93)),
-          VU = yU && 1 === oU.pollInput(aU.Keyboard, 0, 16);
-        UU.altKey = qU, UU.ctrlKey = RU, UU.metaKey = DU, UU.shiftKey = VU
-      }
-      static _CreateEvent(UU) {
-        const oU = {
-          preventDefault: () => {}
+    let xU = !1;
+    xU || (xU = !0, aU.ThinEngine.prototype.createRenderTargetCubeTexture = function(UU, uU) {
+      const FU = this._createHardwareRenderTargetWrapper(!1, !0, UU),
+        tU = {
+          generateMipMaps: !0,
+          generateDepthBuffer: !0,
+          generateStencilBuffer: !1,
+          type: 0,
+          samplingMode: 3,
+          format: 5,
+          ...uU
         };
-        return oU.target = UU, oU
+      tU.generateStencilBuffer = tU.generateDepthBuffer && tU.generateStencilBuffer, (1 !== tU.type || this._caps.textureFloatLinearFiltering) && (2 !== tU.type || this._caps.textureHalfFloatLinearFiltering) || (tU.samplingMode = 1);
+      const aU = this._gl,
+        gU = new pU.b(this, 5);
+      this._bindTextureDirectly(aU.TEXTURE_CUBE_MAP, gU, !0);
+      const NU = this._getSamplingParameters(tU.samplingMode, tU.generateMipMaps);
+      1 !== tU.type || this._caps.textureFloat || (tU.type = 0, nU.c.Warn("Float textures are not supported. Cube render target forced to TEXTURETYPE_UNESIGNED_BYTE type")), aU.texParameteri(aU.TEXTURE_CUBE_MAP, aU.TEXTURE_MAG_FILTER, NU.mag), aU.texParameteri(aU.TEXTURE_CUBE_MAP, aU.TEXTURE_MIN_FILTER, NU.min), aU.texParameteri(aU.TEXTURE_CUBE_MAP, aU.TEXTURE_WRAP_S, aU.CLAMP_TO_EDGE), aU.texParameteri(aU.TEXTURE_CUBE_MAP, aU.TEXTURE_WRAP_T, aU.CLAMP_TO_EDGE);
+      for (let pU = 0; pU < 6; pU++) aU.texImage2D(aU.TEXTURE_CUBE_MAP_POSITIVE_X + pU, 0, this._getRGBABufferInternalSizedFormat(tU.type, tU.format), UU, UU, 0, this._getInternalFormat(tU.format), this._getWebGLTextureType(tU.type), null);
+      const dU = aU.createFramebuffer();
+      return this._bindUnboundFramebuffer(dU), FU._depthStencilBuffer = this._setupFramebufferDepthAttachments(tU.generateStencilBuffer, tU.generateDepthBuffer, UU, UU), tU.generateMipMaps && aU.generateMipmap(aU.TEXTURE_CUBE_MAP), this._bindTextureDirectly(aU.TEXTURE_CUBE_MAP, null), this._bindUnboundFramebuffer(null), FU._framebuffer = dU, FU._generateDepthBuffer = tU.generateDepthBuffer, FU._generateStencilBuffer = tU.generateStencilBuffer, gU.width = UU, gU.height = UU, gU.isReady = !0, gU.isCube = !0, gU.samples = 1, gU.generateMipMaps = tU.generateMipMaps, gU.samplingMode = tU.samplingMode, gU.type = tU.type, gU.format = tU.format, this._internalTexturesCache.push(gU), FU.setTextures(gU), FU
+    });
+    var LU = FU(43759),
+      eU = FU(43761);
+    let bU = !1;
+    bU || (bU = !0, aU.ThinEngine.prototype.createPrefilteredCubeTexture = function(UU, uU, tU, aU) {
+      let gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+        NU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        dU = arguments.length > 6 ? arguments[6] : void 0,
+        AU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+        oU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+        WU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null;
+      return this.createCubeTexture(UU, uU, null, !1, (async UU => {
+        if (!UU) return void(gU && gU(null));
+        const NU = UU.texture;
+        if (oU ? UU.info.sphericalPolynomial && (NU._sphericalPolynomial = UU.info.sphericalPolynomial) : NU._sphericalPolynomial = NU._sphericalPolynomial ?? new LU.e, NU._source = 9, this.getCaps().textureLOD) return void(gU && gU(NU));
+        const dU = this._gl,
+          AU = UU.width;
+        if (!AU) return;
+        const {
+          DDSTools: WU
+        } = await FU.e(659).then((() => FU(56829))), KU = [];
+        for (let FU = 0; FU < 3; FU++) {
+          const gU = 1 - FU / 2,
+            oU = aU,
+            xU = Math.log2(AU) * tU + aU,
+            LU = oU + (xU - oU) * gU,
+            bU = Math.round(Math.min(Math.max(LU, 0), xU)),
+            qU = new pU.b(this, 2);
+          if (qU.type = NU.type, qU.format = NU.format, qU.width = Math.pow(2, Math.max(Math.log2(AU) - bU, 0)), qU.height = qU.width, qU.isCube = !0, qU._cachedWrapU = 0, qU._cachedWrapV = 0, this._bindTextureDirectly(dU.TEXTURE_CUBE_MAP, qU, !0), qU.samplingMode = 2, dU.texParameteri(dU.TEXTURE_CUBE_MAP, dU.TEXTURE_MAG_FILTER, dU.LINEAR), dU.texParameteri(dU.TEXTURE_CUBE_MAP, dU.TEXTURE_MIN_FILTER, dU.LINEAR), dU.texParameteri(dU.TEXTURE_CUBE_MAP, dU.TEXTURE_WRAP_S, dU.CLAMP_TO_EDGE), dU.texParameteri(dU.TEXTURE_CUBE_MAP, dU.TEXTURE_WRAP_T, dU.CLAMP_TO_EDGE), UU.isDDS) {
+            const uU = UU.info,
+              FU = UU.data;
+            this._unpackFlipY(uU.isCompressed), WU.UploadDDSLevels(this, qU, FU, uU, !0, 6, bU)
+          } else nU.c.Warn("DDS is the only prefiltered cube map supported so far.");
+          this._bindTextureDirectly(dU.TEXTURE_CUBE_MAP, null);
+          const CU = new eU.e(uU);
+          CU._isCube = !0, CU._texture = qU, qU.isReady = !0, KU.push(CU)
+        }
+        NU._lodTextureHigh = KU[2], NU._lodTextureMid = KU[1], NU._lodTextureLow = KU[0], gU && gU(NU)
+      }), NU, dU, AU, oU, tU, aU, null, void 0, !1, WU)
+    });
+    var qU = FU(43698);
+    let CU = !1;
+    CU || (CU = !0, aU.ThinEngine.prototype.createUniformBuffer = function(UU, uU) {
+      const FU = this._gl.createBuffer();
+      if (!FU) throw new Error("Unable to create uniform buffer");
+      const tU = new qU.d(FU);
+      return this.bindUniformBuffer(tU), UU instanceof Float32Array ? this._gl.bufferData(this._gl.UNIFORM_BUFFER, UU, this._gl.STATIC_DRAW) : this._gl.bufferData(this._gl.UNIFORM_BUFFER, new Float32Array(UU), this._gl.STATIC_DRAW), this.bindUniformBuffer(null), tU.references = 1, tU
+    }, aU.ThinEngine.prototype.createDynamicUniformBuffer = function(UU, uU) {
+      const FU = this._gl.createBuffer();
+      if (!FU) throw new Error("Unable to create dynamic uniform buffer");
+      const tU = new qU.d(FU);
+      return this.bindUniformBuffer(tU), UU instanceof Float32Array ? this._gl.bufferData(this._gl.UNIFORM_BUFFER, UU, this._gl.DYNAMIC_DRAW) : this._gl.bufferData(this._gl.UNIFORM_BUFFER, new Float32Array(UU), this._gl.DYNAMIC_DRAW), this.bindUniformBuffer(null), tU.references = 1, tU
+    }, aU.ThinEngine.prototype.updateUniformBuffer = function(UU, uU, FU, tU) {
+      this.bindUniformBuffer(UU), void 0 === FU && (FU = 0), void 0 === tU ? uU instanceof Float32Array ? this._gl.bufferSubData(this._gl.UNIFORM_BUFFER, FU, uU) : this._gl.bufferSubData(this._gl.UNIFORM_BUFFER, FU, new Float32Array(uU)) : uU instanceof Float32Array ? this._gl.bufferSubData(this._gl.UNIFORM_BUFFER, 0, uU.subarray(FU, FU + tU)) : this._gl.bufferSubData(this._gl.UNIFORM_BUFFER, 0, new Float32Array(uU).subarray(FU, FU + tU)), this.bindUniformBuffer(null)
+    }, aU.ThinEngine.prototype.bindUniformBuffer = function(UU) {
+      this._gl.bindBuffer(this._gl.UNIFORM_BUFFER, UU ? UU.underlyingResource : null)
+    }, aU.ThinEngine.prototype.bindUniformBufferBase = function(UU, uU, FU) {
+      this._gl.bindBufferBase(this._gl.UNIFORM_BUFFER, uU, UU ? UU.underlyingResource : null)
+    }, aU.ThinEngine.prototype.bindUniformBlock = function(UU, uU, FU) {
+      const tU = UU.program,
+        aU = this._gl.getUniformBlockIndex(tU, uU);
+      4294967295 !== aU && this._gl.uniformBlockBinding(tU, aU, FU)
+    });
+    var vU = FU(43644),
+      iU = FU(43673);
+    let sU = !1;
+    sU || (sU = !0, iU.b.prototype.displayLoadingUI = function() {
+      if (!(0, vU.l)()) return;
+      const UU = this.loadingScreen;
+      UU && UU.displayLoadingUI()
+    }, iU.b.prototype.hideLoadingUI = function() {
+      if (!(0, vU.l)()) return;
+      const UU = this._loadingScreen;
+      UU && UU.hideLoadingUI()
+    }, Object.defineProperty(iU.b.prototype, "loadingScreen", {
+      get: function() {
+        return !this._loadingScreen && this._renderingCanvas && (this._loadingScreen = iU.b.DefaultLoadingScreenFactory(this._renderingCanvas)), this._loadingScreen
+      },
+      set: function(UU) {
+        this._loadingScreen = UU
+      },
+      enumerable: !0,
+      configurable: !0
+    }), Object.defineProperty(iU.b.prototype, "loadingUIText", {
+      set: function(UU) {
+        this.loadingScreen.loadingUIText = UU
+      },
+      enumerable: !0,
+      configurable: !0
+    }), Object.defineProperty(iU.b.prototype, "loadingUIBackgroundColor", {
+      set: function(UU) {
+        this.loadingScreen.loadingUIBackgroundColor = UU
+      },
+      enumerable: !0,
+      configurable: !0
+    })), (0, FU(43730).b)();
+    let GU = !1;
+    GU || (GU = !0, iU.b.prototype.getInputElement = function() {
+      return this._renderingCanvas
+    }, iU.b.prototype.getDepthFunction = function() {
+      return this._depthCullingState.depthFunc
+    }, iU.b.prototype.setDepthFunction = function(UU) {
+      this._depthCullingState.depthFunc = UU
+    }, iU.b.prototype.setDepthFunctionToGreater = function() {
+      this.setDepthFunction(516)
+    }, iU.b.prototype.setDepthFunctionToGreaterOrEqual = function() {
+      this.setDepthFunction(518)
+    }, iU.b.prototype.setDepthFunctionToLess = function() {
+      this.setDepthFunction(513)
+    }, iU.b.prototype.setDepthFunctionToLessOrEqual = function() {
+      this.setDepthFunction(515)
+    }, iU.b.prototype.getDepthWrite = function() {
+      return this._depthCullingState.depthMask
+    }, iU.b.prototype.setDepthWrite = function(UU) {
+      this._depthCullingState.depthMask = UU
+    }, iU.b.prototype.setAlphaConstants = function(UU, uU, FU, tU) {
+      this._alphaState.setAlphaBlendConstants(UU, uU, FU, tU)
+    }, iU.b.prototype.getAlphaMode = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+      return this._alphaMode[UU]
+    }, iU.b.prototype.getAlphaEquation = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+      return this._alphaEquation[UU]
+    });
+    let PU = !1;
+    PU || (PU = !0, iU.b.prototype.getStencilBuffer = function() {
+      return this._stencilState.stencilTest
+    }, iU.b.prototype.setStencilBuffer = function(UU) {
+      this._stencilState.stencilTest = UU
+    }, iU.b.prototype.getStencilMask = function() {
+      return this._stencilState.stencilMask
+    }, iU.b.prototype.setStencilMask = function(UU) {
+      this._stencilState.stencilMask = UU
+    }, iU.b.prototype.getStencilFunction = function() {
+      return this._stencilState.stencilFunc
+    }, iU.b.prototype.getStencilBackFunction = function() {
+      return this._stencilState.stencilBackFunc
+    }, iU.b.prototype.getStencilFunctionReference = function() {
+      return this._stencilState.stencilFuncRef
+    }, iU.b.prototype.getStencilFunctionMask = function() {
+      return this._stencilState.stencilFuncMask
+    }, iU.b.prototype.setStencilFunction = function(UU) {
+      this._stencilState.stencilFunc = UU
+    }, iU.b.prototype.setStencilBackFunction = function(UU) {
+      this._stencilState.stencilBackFunc = UU
+    }, iU.b.prototype.setStencilFunctionReference = function(UU) {
+      this._stencilState.stencilFuncRef = UU
+    }, iU.b.prototype.setStencilFunctionMask = function(UU) {
+      this._stencilState.stencilFuncMask = UU
+    }, iU.b.prototype.getStencilOperationFail = function() {
+      return this._stencilState.stencilOpStencilFail
+    }, iU.b.prototype.getStencilBackOperationFail = function() {
+      return this._stencilState.stencilBackOpStencilFail
+    }, iU.b.prototype.getStencilOperationDepthFail = function() {
+      return this._stencilState.stencilOpDepthFail
+    }, iU.b.prototype.getStencilBackOperationDepthFail = function() {
+      return this._stencilState.stencilBackOpDepthFail
+    }, iU.b.prototype.getStencilOperationPass = function() {
+      return this._stencilState.stencilOpStencilDepthPass
+    }, iU.b.prototype.getStencilBackOperationPass = function() {
+      return this._stencilState.stencilBackOpStencilDepthPass
+    }, iU.b.prototype.setStencilOperationFail = function(UU) {
+      this._stencilState.stencilOpStencilFail = UU
+    }, iU.b.prototype.setStencilBackOperationFail = function(UU) {
+      this._stencilState.stencilBackOpStencilFail = UU
+    }, iU.b.prototype.setStencilOperationDepthFail = function(UU) {
+      this._stencilState.stencilOpDepthFail = UU
+    }, iU.b.prototype.setStencilBackOperationDepthFail = function(UU) {
+      this._stencilState.stencilBackOpDepthFail = UU
+    }, iU.b.prototype.setStencilOperationPass = function(UU) {
+      this._stencilState.stencilOpStencilDepthPass = UU
+    }, iU.b.prototype.setStencilBackOperationPass = function(UU) {
+      this._stencilState.stencilBackOpStencilDepthPass = UU
+    }, iU.b.prototype.cacheStencilState = function() {
+      this._cachedStencilBuffer = this.getStencilBuffer(), this._cachedStencilFunction = this.getStencilFunction(), this._cachedStencilMask = this.getStencilMask(), this._cachedStencilOperationPass = this.getStencilOperationPass(), this._cachedStencilOperationFail = this.getStencilOperationFail(), this._cachedStencilOperationDepthFail = this.getStencilOperationDepthFail(), this._cachedStencilReference = this.getStencilFunctionReference()
+    }, iU.b.prototype.restoreStencilState = function() {
+      this.setStencilFunction(this._cachedStencilFunction), this.setStencilMask(this._cachedStencilMask), this.setStencilBuffer(this._cachedStencilBuffer), this.setStencilOperationPass(this._cachedStencilOperationPass), this.setStencilOperationFail(this._cachedStencilOperationFail), this.setStencilOperationDepthFail(this._cachedStencilOperationDepthFail), this.setStencilFunctionReference(this._cachedStencilReference)
+    });
+    FU(43799);
+    let hU = !1;
+    hU || (hU = !0, iU.b.prototype.createDepthStencilTexture = function(UU, uU, FU) {
+      if (uU.isCube) {
+        const FU = UU.width || UU;
+        return this._createDepthStencilCubeTexture(FU, uU)
+      }
+      return this._createDepthStencilTexture(UU, uU, FU)
+    });
+    FU(43805), FU(43836);
+    let EU = !1;
+    EU || (EU = !0, aU.ThinEngine.prototype.enableScissor = function(UU, uU, FU, tU) {
+      const aU = this._gl;
+      aU.enable(aU.SCISSOR_TEST), aU.scissor(UU, uU, FU, tU)
+    }, aU.ThinEngine.prototype.disableScissor = function() {
+      const UU = this._gl;
+      UU.disable(UU.SCISSOR_TEST)
+    })
+  },
+  43614: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => iU
+    });
+    var tU = FU(43616),
+      aU = FU(40425),
+      gU = FU(43626),
+      pU = FU(43681);
+    class nU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 30;
+        this._enabled = !0, this._rollingFrameTime = new NU(UU)
+      }
+      sampleFrame() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.b.Now;
+        if (this._enabled) {
+          if (null != this._lastFrameTimeMs) {
+            const uU = UU - this._lastFrameTimeMs;
+            this._rollingFrameTime.add(uU)
+          }
+          this._lastFrameTimeMs = UU
+        }
+      }
+      get averageFrameTime() {
+        return this._rollingFrameTime.average
+      }
+      get averageFrameTimeVariance() {
+        return this._rollingFrameTime.variance
+      }
+      get instantaneousFrameTime() {
+        return this._rollingFrameTime.history(0)
+      }
+      get averageFPS() {
+        return 1e3 / this._rollingFrameTime.average
+      }
+      get instantaneousFPS() {
+        const UU = this._rollingFrameTime.history(0);
+        return 0 === UU ? 0 : 1e3 / UU
+      }
+      get isSaturated() {
+        return this._rollingFrameTime.isSaturated()
+      }
+      enable() {
+        this._enabled = !0
+      }
+      disable() {
+        this._enabled = !1, this._lastFrameTimeMs = null
+      }
+      get isEnabled() {
+        return this._enabled
+      }
+      reset() {
+        this._lastFrameTimeMs = null, this._rollingFrameTime.reset()
       }
     }
     class NU {
-      constructor(UU, oU, yU) {
-        this._nativeInput = _native.DeviceInputSystem ? new _native.DeviceInputSystem(UU, oU, ((UU, oU, qU, RU) => {
-          const DU = xU.CreateDeviceEvent(UU, oU, qU, RU, this);
-          yU(UU, oU, DU)
-        })) : this._createDummyNativeInput()
+      constructor(UU) {
+        this._samples = new Array(UU), this.reset()
       }
-      pollInput(UU, oU, yU) {
-        return this._nativeInput.pollInput(UU, oU, yU)
+      add(UU) {
+        let uU;
+        if (this.isSaturated()) {
+          const UU = this._samples[this._pos];
+          uU = UU - this.average, this.average -= uU / (this._sampleCount - 1), this._m2 -= uU * (UU - this.average)
+        } else this._sampleCount++;
+        uU = UU - this.average, this.average += uU / this._sampleCount, this._m2 += uU * (UU - this.average), this.variance = this._m2 / (this._sampleCount - 1), this._samples[this._pos] = UU, this._pos++, this._pos %= this._samples.length
       }
-      isDeviceAvailable(UU) {
-        return UU === aU.Mouse || UU === aU.Touch
+      history(UU) {
+        if (UU >= this._sampleCount || UU >= this._samples.length) return 0;
+        const uU = this._wrapPosition(this._pos - 1);
+        return this._samples[this._wrapPosition(uU - UU)]
       }
-      dispose() {
-        this._nativeInput.dispose()
+      isSaturated() {
+        return this._sampleCount >= this._samples.length
       }
-      _createDummyNativeInput() {
-        return {
-          pollInput: () => 0,
-          isDeviceAvailable: () => !1,
-          dispose: () => {}
-        }
+      reset() {
+        this.average = 0, this.variance = 0, this._sampleCount = 0, this._pos = 0, this._m2 = 0
+      }
+      _wrapPosition(UU) {
+        const uU = this._samples.length;
+        return (UU % uU + uU) % uU
       }
     }
-    const zU = Object.keys(OU).length / 2;
-    class vU {
-      constructor(UU, oU, yU, RU) {
-        this._inputs = [], this._keyboardActive = !1, this._pointerActive = !1, this._usingSafari = qU.m.IsSafari(), this._usingMacOs = (0, FU.e)() && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform), this._keyboardDownEvent = UU => {}, this._keyboardUpEvent = UU => {}, this._keyboardBlurEvent = UU => {}, this._pointerMoveEvent = UU => {}, this._pointerDownEvent = UU => {}, this._pointerUpEvent = UU => {}, this._pointerCancelEvent = UU => {}, this._pointerCancelTouch = UU => {}, this._pointerLeaveEvent = UU => {}, this._pointerWheelEvent = UU => {}, this._pointerBlurEvent = UU => {}, this._pointerMacOsChromeOutEvent = UU => {}, this._eventsAttached = !1, this._mouseId = -1, this._isUsingFirefox = (0, FU.e)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Firefox"), this._isUsingChromium = (0, FU.e)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Chrome"), this._maxTouchPoints = 0, this._pointerInputClearObserver = null, this._gamepadConnectedEvent = UU => {}, this._gamepadDisconnectedEvent = UU => {}, this._eventPrefix = qU.m.GetPointerPrefix(UU), this._engine = UU, this._onDeviceConnected = oU, this._onDeviceDisconnected = yU, this._onInputChanged = RU, this._mouseId = this._isUsingFirefox ? 0 : 1, this._enableEvents(), this._usingMacOs && (this._metaKeys = []), this._engine._onEngineViewChanged || (this._engine._onEngineViewChanged = () => {
-          this._enableEvents()
-        })
-      }
-      pollInput(UU, oU, yU) {
-        const RU = this._inputs[UU][oU];
-        if (!RU) throw `Unable to find device ${aU[UU]}`;
-        UU >= aU.DualShock && UU <= aU.DualSense && this._updateDevice(UU, oU, yU);
-        const DU = RU[yU];
-        if (void 0 === DU) throw `Unable to find input ${yU} for device ${aU[UU]} in slot ${oU}`;
-        return yU === OU.Move && qU.m.Warn("Unable to provide information for PointerInput.Move.  Try using PointerInput.Horizontal or PointerInput.Vertical for move data."), DU
-      }
-      isDeviceAvailable(UU) {
-        return void 0 !== this._inputs[UU]
-      }
-      dispose() {
-        this._onDeviceConnected = () => {}, this._onDeviceDisconnected = () => {}, this._onInputChanged = () => {}, delete this._engine._onEngineViewChanged, this._elementToAttachTo && this._disableEvents()
-      }
-      _enableEvents() {
-        const UU = this?._engine.getInputElement();
-        if (UU && (!this._eventsAttached || this._elementToAttachTo !== UU)) {
-          if (this._disableEvents(), this._inputs)
-            for (const UU of this._inputs)
-              if (UU)
-                for (const oU in UU) {
-                  const yU = UU[+oU];
-                  if (yU)
-                    for (let UU = 0; UU < yU.length; UU++) yU[UU] = 0
-                }
-          this._elementToAttachTo = UU, this._elementToAttachTo.tabIndex = -1 !== this._elementToAttachTo.tabIndex ? this._elementToAttachTo.tabIndex : this._engine.canvasTabIndex, this._handleKeyActions(), this._handlePointerActions(), this._handleGamepadActions(), this._eventsAttached = !0, this._checkForConnectedDevices()
-        }
-      }
-      _disableEvents() {
-        this._elementToAttachTo && (this._elementToAttachTo.removeEventListener("blur", this._keyboardBlurEvent), this._elementToAttachTo.removeEventListener("blur", this._pointerBlurEvent), this._elementToAttachTo.removeEventListener("keydown", this._keyboardDownEvent), this._elementToAttachTo.removeEventListener("keyup", this._keyboardUpEvent), this._elementToAttachTo.removeEventListener(this._eventPrefix + "move", this._pointerMoveEvent), this._elementToAttachTo.removeEventListener(this._eventPrefix + "down", this._pointerDownEvent), this._elementToAttachTo.removeEventListener(this._eventPrefix + "up", this._pointerUpEvent), this._elementToAttachTo.removeEventListener(this._eventPrefix + "cancel", this._pointerCancelEvent), this._elementToAttachTo.removeEventListener(this._eventPrefix + "leave", this._pointerLeaveEvent), this._elementToAttachTo.removeEventListener(this._wheelEventName, this._pointerWheelEvent), this._usingMacOs && this._isUsingChromium && this._elementToAttachTo.removeEventListener("lostpointercapture", this._pointerMacOsChromeOutEvent), window.removeEventListener("gamepadconnected", this._gamepadConnectedEvent), window.removeEventListener("gamepaddisconnected", this._gamepadDisconnectedEvent)), this._pointerInputClearObserver && this._engine.onEndFrameObservable.remove(this._pointerInputClearObserver), this._eventsAttached = !1
-      }
-      _checkForConnectedDevices() {
-        if (navigator.getGamepads) {
-          const UU = navigator.getGamepads();
-          for (const oU of UU) oU && this._addGamePad(oU)
-        }
-        "function" === typeof matchMedia && matchMedia("(pointer:fine)").matches && this._addPointerDevice(aU.Mouse, 0, 0, 0)
-      }
-      _addGamePad(UU) {
-        const oU = this._getGamepadDeviceType(UU.id),
-          yU = UU.index;
-        this._gamepads = this._gamepads || new Array(UU.index + 1), this._registerDevice(oU, yU, UU.buttons.length + UU.axes.length), this._gamepads[yU] = oU
-      }
-      _addPointerDevice(UU, oU, yU, qU) {
-        this._pointerActive || (this._pointerActive = !0), this._registerDevice(UU, oU, zU);
-        const RU = this._inputs[UU][oU];
-        RU[0] = yU, RU[1] = qU
-      }
-      _registerDevice(UU, oU, yU) {
-        if (void 0 === oU) throw `Unable to register device ${aU[UU]} to undefined slot.`;
-        if (this._inputs[UU] || (this._inputs[UU] = {}), !this._inputs[UU][oU]) {
-          const qU = new Array(yU);
-          qU.fill(0), this._inputs[UU][oU] = qU, this._onDeviceConnected(UU, oU)
-        }
-      }
-      _unregisterDevice(UU, oU) {
-        this._inputs[UU][oU] && (delete this._inputs[UU][oU], this._onDeviceDisconnected(UU, oU))
-      }
-      _handleKeyActions() {
-        this._keyboardDownEvent = UU => {
-          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(aU.Keyboard, 0, 255));
-          const oU = this._inputs[aU.Keyboard][0];
-          if (oU) {
-            oU[UU.keyCode] = 1;
-            const yU = UU;
-            yU.inputIndex = UU.keyCode, this._usingMacOs && UU.metaKey && "Meta" !== UU.key && (this._metaKeys.includes(UU.keyCode) || this._metaKeys.push(UU.keyCode)), this._onInputChanged(aU.Keyboard, 0, yU)
-          }
-        }, this._keyboardUpEvent = UU => {
-          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(aU.Keyboard, 0, 255));
-          const oU = this._inputs[aU.Keyboard][0];
-          if (oU) {
-            oU[UU.keyCode] = 0;
-            const yU = UU;
-            if (yU.inputIndex = UU.keyCode, this._usingMacOs && "Meta" === UU.key && this._metaKeys.length > 0) {
-              for (const UU of this._metaKeys) {
-                const yU = xU.CreateDeviceEvent(aU.Keyboard, 0, UU, 0, this, this._elementToAttachTo);
-                oU[UU] = 0, this._onInputChanged(aU.Keyboard, 0, yU)
-              }
-              this._metaKeys.splice(0, this._metaKeys.length)
-            }
-            this._onInputChanged(aU.Keyboard, 0, yU)
-          }
-        }, this._keyboardBlurEvent = () => {
-          if (this._keyboardActive) {
-            const UU = this._inputs[aU.Keyboard][0];
-            for (let oU = 0; oU < UU.length; oU++)
-              if (0 !== UU[oU]) {
-                UU[oU] = 0;
-                const yU = xU.CreateDeviceEvent(aU.Keyboard, 0, oU, 0, this, this._elementToAttachTo);
-                this._onInputChanged(aU.Keyboard, 0, yU)
-              } this._usingMacOs && this._metaKeys.splice(0, this._metaKeys.length)
-          }
-        }, this._elementToAttachTo.addEventListener("keydown", this._keyboardDownEvent), this._elementToAttachTo.addEventListener("keyup", this._keyboardUpEvent), this._elementToAttachTo.addEventListener("blur", this._keyboardBlurEvent)
-      }
-      _handlePointerActions() {
-        this._maxTouchPoints = (0, FU.e)() && navigator.maxTouchPoints || 2, this._activeTouchIds || (this._activeTouchIds = new Array(this._maxTouchPoints));
-        for (let qU = 0; qU < this._maxTouchPoints; qU++) this._activeTouchIds[qU] = -1;
-        this._pointerMoveEvent = UU => {
-          const oU = this._getPointerType(UU);
-          let yU = oU === aU.Mouse ? 0 : this._activeTouchIds.indexOf(UU.pointerId);
-          if (oU === aU.Touch && -1 === yU) {
-            if (0 === UU.buttons) return;
-            const RU = this._activeTouchIds.indexOf(-1);
-            if (!(RU >= 0)) return void qU.m.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
-            yU = RU, this._activeTouchIds[RU] = UU.pointerId, this._onDeviceConnected(oU, yU)
-          }
-          this._inputs[oU] || (this._inputs[oU] = {}), this._inputs[oU][yU] || this._addPointerDevice(oU, yU, UU.clientX, UU.clientY);
-          const RU = this._inputs[oU][yU];
-          if (RU) {
-            const qU = UU;
-            qU.inputIndex = OU.Move, RU[OU.Horizontal] = UU.clientX, RU[OU.Vertical] = UU.clientY, oU === aU.Touch && 0 === RU[OU.LeftClick] && (RU[OU.LeftClick] = 1), void 0 === UU.pointerId && (UU.pointerId = this._mouseId), this._onInputChanged(oU, yU, qU), this._usingSafari || -1 === UU.button || (qU.inputIndex = UU.button + 2, RU[UU.button + 2] = RU[UU.button + 2] ? 0 : 1, this._onInputChanged(oU, yU, qU))
-          }
-        }, this._pointerDownEvent = UU => {
-          const oU = this._getPointerType(UU);
-          let yU = oU === aU.Mouse ? 0 : UU.pointerId;
-          if (oU === aU.Touch) {
-            let oU = this._activeTouchIds.indexOf(UU.pointerId);
-            if (-1 === oU && (oU = this._activeTouchIds.indexOf(-1)), !(oU >= 0)) return void qU.m.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
-            yU = oU, this._activeTouchIds[oU] = UU.pointerId
-          }
-          this._inputs[oU] || (this._inputs[oU] = {}), this._inputs[oU][yU] ? oU === aU.Touch && this._onDeviceConnected(oU, yU) : this._addPointerDevice(oU, yU, UU.clientX, UU.clientY);
-          const RU = this._inputs[oU][yU];
-          if (RU) {
-            const qU = RU[OU.Horizontal],
-              VU = RU[OU.Vertical];
-            if (oU === aU.Mouse) {
-              if (void 0 === UU.pointerId && (UU.pointerId = this._mouseId), !document.pointerLockElement) try {
-                this._elementToAttachTo.setPointerCapture(this._mouseId)
-              } catch (DU) {}
-            } else if (UU.pointerId && !document.pointerLockElement) try {
-              this._elementToAttachTo.setPointerCapture(UU.pointerId)
-            } catch (DU) {}
-            RU[OU.Horizontal] = UU.clientX, RU[OU.Vertical] = UU.clientY, RU[UU.button + 2] = 1;
-            const kU = UU;
-            kU.inputIndex = UU.button + 2, this._onInputChanged(oU, yU, kU), qU === UU.clientX && VU === UU.clientY || (kU.inputIndex = OU.Move, this._onInputChanged(oU, yU, kU))
-          }
-        }, this._pointerUpEvent = UU => {
-          const oU = this._getPointerType(UU),
-            yU = oU === aU.Mouse ? 0 : this._activeTouchIds.indexOf(UU.pointerId);
-          if (oU === aU.Touch) {
-            if (-1 === yU) return;
-            this._activeTouchIds[yU] = -1
-          }
-          const qU = this._inputs[oU]?.[yU];
-          let RU = UU.button,
-            DU = qU && 0 !== qU[RU + 2];
-          if (!DU && this._isUsingFirefox && this._usingMacOs && qU && (RU = 2 === RU ? 0 : 2, DU = 0 !== qU[RU + 2]), DU) {
-            const DU = qU[OU.Horizontal],
-              VU = qU[OU.Vertical];
-            qU[OU.Horizontal] = UU.clientX, qU[OU.Vertical] = UU.clientY, qU[RU + 2] = 0;
-            const kU = UU;
-            void 0 === UU.pointerId && (UU.pointerId = this._mouseId), DU === UU.clientX && VU === UU.clientY || (kU.inputIndex = OU.Move, this._onInputChanged(oU, yU, kU)), kU.inputIndex = RU + 2, oU === aU.Mouse && this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) ? this._elementToAttachTo.releasePointerCapture(this._mouseId) : UU.pointerId && this._elementToAttachTo.hasPointerCapture?.(UU.pointerId) && this._elementToAttachTo.releasePointerCapture(UU.pointerId), this._onInputChanged(oU, yU, kU), oU === aU.Touch && this._onDeviceDisconnected(oU, yU)
-          }
-        }, this._pointerCancelTouch = UU => {
-          const oU = this._activeTouchIds.indexOf(UU);
-          if (-1 === oU) return;
-          this._elementToAttachTo.hasPointerCapture?.(UU) && this._elementToAttachTo.releasePointerCapture(UU), this._inputs[aU.Touch][oU][OU.LeftClick] = 0;
-          const yU = xU.CreateDeviceEvent(aU.Touch, oU, OU.LeftClick, 0, this, this._elementToAttachTo, UU);
-          this._onInputChanged(aU.Touch, oU, yU), this._activeTouchIds[oU] = -1, this._onDeviceDisconnected(aU.Touch, oU)
-        }, this._pointerCancelEvent = UU => {
-          if ("mouse" === UU.pointerType) {
-            const UU = this._inputs[aU.Mouse][0];
-            this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) && this._elementToAttachTo.releasePointerCapture(this._mouseId);
-            for (let oU = OU.LeftClick; oU <= OU.BrowserForward; oU++)
-              if (1 === UU[oU]) {
-                UU[oU] = 0;
-                const yU = xU.CreateDeviceEvent(aU.Mouse, 0, oU, 0, this, this._elementToAttachTo);
-                this._onInputChanged(aU.Mouse, 0, yU)
-              }
-          } else this._pointerCancelTouch(UU.pointerId)
-        }, this._pointerLeaveEvent = UU => {
-          "pen" === UU.pointerType && this._pointerCancelTouch(UU.pointerId)
-        }, this._wheelEventName = "onwheel" in document.createElement("div") ? "wheel" : void 0 !== document.onmousewheel ? "mousewheel" : "DOMMouseScroll";
-        let UU = !1;
-        const oU = function() {};
+    var dU = FU(43698),
+      AU = FU(42047),
+      oU = FU(43708),
+      WU = FU(43673),
+      KU = FU(43644);
+
+    function xU(UU) {
+      const uU = function(UU) {
+        if (!(0, KU.f)() || !document.body) return null;
+        const uU = document.createElement("span");
+        uU.textContent = "Hg", uU.style.font = UU;
+        const FU = document.createElement("div");
+        FU.style.display = "inline-block", FU.style.width = "1px", FU.style.height = "0px", FU.style.verticalAlign = "bottom";
+        const tU = document.createElement("div");
+        let aU, gU;
+        tU.style.whiteSpace = "nowrap", tU.appendChild(uU), tU.appendChild(FU), document.body.appendChild(tU);
         try {
-          const yU = Object.defineProperty({}, "passive", {
-            get: function() {
-              UU = !0
-            }
-          });
-          this._elementToAttachTo.addEventListener("test", oU, yU), this._elementToAttachTo.removeEventListener("test", oU, yU)
-        } catch (yU) {}
-        this._pointerBlurEvent = () => {
-          if (this.isDeviceAvailable(aU.Mouse)) {
-            const UU = this._inputs[aU.Mouse][0];
-            this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) && this._elementToAttachTo.releasePointerCapture(this._mouseId);
-            for (let oU = OU.LeftClick; oU <= OU.BrowserForward; oU++)
-              if (1 === UU[oU]) {
-                UU[oU] = 0;
-                const yU = xU.CreateDeviceEvent(aU.Mouse, 0, oU, 0, this, this._elementToAttachTo);
-                this._onInputChanged(aU.Mouse, 0, yU)
-              }
-          }
-          if (this.isDeviceAvailable(aU.Touch)) {
-            const UU = this._inputs[aU.Touch];
-            for (let oU = 0; oU < this._activeTouchIds.length; oU++) {
-              const yU = this._activeTouchIds[oU];
-              if (this._elementToAttachTo.hasPointerCapture?.(yU) && this._elementToAttachTo.releasePointerCapture(yU), -1 !== yU && 1 === UU[oU]?.[OU.LeftClick]) {
-                UU[oU][OU.LeftClick] = 0;
-                const qU = xU.CreateDeviceEvent(aU.Touch, oU, OU.LeftClick, 0, this, this._elementToAttachTo, yU);
-                this._onInputChanged(aU.Touch, oU, qU), this._activeTouchIds[oU] = -1, this._onDeviceDisconnected(aU.Touch, oU)
-              }
-            }
-          }
-        }, this._pointerWheelEvent = UU => {
-          const oU = aU.Mouse;
-          this._inputs[oU] || (this._inputs[oU] = []), this._inputs[oU][0] || (this._pointerActive = !0, this._registerDevice(oU, 0, zU));
-          const yU = this._inputs[oU][0];
-          if (yU) {
-            yU[OU.MouseWheelX] = UU.deltaX || 0, yU[OU.MouseWheelY] = UU.deltaY || UU.wheelDelta || 0, yU[OU.MouseWheelZ] = UU.deltaZ || 0;
-            const qU = UU;
-            void 0 === UU.pointerId && (UU.pointerId = this._mouseId), 0 !== yU[OU.MouseWheelX] && (qU.inputIndex = OU.MouseWheelX, this._onInputChanged(oU, 0, qU)), 0 !== yU[OU.MouseWheelY] && (qU.inputIndex = OU.MouseWheelY, this._onInputChanged(oU, 0, qU)), 0 !== yU[OU.MouseWheelZ] && (qU.inputIndex = OU.MouseWheelZ, this._onInputChanged(oU, 0, qU))
-          }
-        }, this._usingMacOs && this._isUsingChromium && (this._pointerMacOsChromeOutEvent = UU => {
-          UU.buttons > 1 && this._pointerCancelEvent(UU)
-        }, this._elementToAttachTo.addEventListener("lostpointercapture", this._pointerMacOsChromeOutEvent)), this._elementToAttachTo.addEventListener(this._eventPrefix + "move", this._pointerMoveEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "down", this._pointerDownEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "up", this._pointerUpEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "cancel", this._pointerCancelEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "leave", this._pointerLeaveEvent), this._elementToAttachTo.addEventListener("blur", this._pointerBlurEvent), this._elementToAttachTo.addEventListener(this._wheelEventName, this._pointerWheelEvent, !!UU && {
-          passive: !1
-        }), this._pointerInputClearObserver = this._engine.onEndFrameObservable.add((() => {
-          if (this.isDeviceAvailable(aU.Mouse)) {
-            const UU = this._inputs[aU.Mouse][0];
-            UU[OU.MouseWheelX] = 0, UU[OU.MouseWheelY] = 0, UU[OU.MouseWheelZ] = 0
-          }
-        }))
-      }
-      _handleGamepadActions() {
-        this._gamepadConnectedEvent = UU => {
-          this._addGamePad(UU.gamepad)
-        }, this._gamepadDisconnectedEvent = UU => {
-          if (this._gamepads) {
-            const oU = this._getGamepadDeviceType(UU.gamepad.id),
-              yU = UU.gamepad.index;
-            this._unregisterDevice(oU, yU), delete this._gamepads[yU]
-          }
-        }, window.addEventListener("gamepadconnected", this._gamepadConnectedEvent), window.addEventListener("gamepaddisconnected", this._gamepadDisconnectedEvent)
-      }
-      _updateDevice(UU, oU, yU) {
-        const qU = navigator.getGamepads()[oU];
-        if (qU && UU === this._gamepads[oU]) {
-          const RU = this._inputs[UU][oU];
-          yU >= qU.buttons.length ? RU[yU] = qU.axes[yU - qU.buttons.length].valueOf() : RU[yU] = qU.buttons[yU].value
+          gU = FU.getBoundingClientRect().top - uU.getBoundingClientRect().top, FU.style.verticalAlign = "baseline", aU = FU.getBoundingClientRect().top - uU.getBoundingClientRect().top
+        } finally {
+          document.body.removeChild(tU)
         }
-      }
-      _getGamepadDeviceType(UU) {
-        return -1 !== UU.indexOf("054c") ? -1 !== UU.indexOf("0ce6") ? aU.DualSense : aU.DualShock : -1 !== UU.indexOf("Xbox One") || -1 !== UU.search("Xbox 360") || -1 !== UU.search("xinput") || -1 !== UU.indexOf("045e") && -1 === UU.indexOf("Surface Dock") ? aU.Xbox : -1 !== UU.indexOf("057e") ? aU.Switch : aU.Generic
-      }
-      _getPointerType(UU) {
-        let oU = aU.Mouse;
-        return ("touch" === UU.pointerType || "pen" === UU.pointerType || UU.touches) && (oU = aU.Touch), oU
-      }
-    }
-    class tU {
-      constructor(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.deviceType = oU, this.deviceSlot = yU, this.onInputChangedObservable = new VU.e, this._deviceInputSystem = UU
-      }
-      getInput(UU) {
-        return this._deviceInputSystem.pollInput(this.deviceType, this.deviceSlot, UU)
-      }
-    }
-    class gU {
-      constructor(UU) {
-        this._registeredManagers = new Array, this._refCount = 0, this.registerManager = UU => {
-          for (let oU = 0; oU < this._devices.length; oU++) {
-            const yU = this._devices[oU];
-            for (const qU in yU) {
-              const yU = +qU;
-              UU._addDevice(new tU(this._deviceInputSystem, oU, yU))
-            }
-          }
-          this._registeredManagers.push(UU)
-        }, this.unregisterManager = UU => {
-          const oU = this._registeredManagers.indexOf(UU);
-          oU > -1 && this._registeredManagers.splice(oU, 1)
+        const pU = {
+          ascent: aU,
+          height: gU,
+          descent: gU - aU
         };
-        const oU = Object.keys(aU).length / 2;
-        this._devices = new Array(oU);
-        const yU = (UU, oU) => {
-            this._devices[UU] || (this._devices[UU] = new Array), this._devices[UU][oU] || (this._devices[UU][oU] = oU);
-            for (const yU of this._registeredManagers) {
-              const qU = new tU(this._deviceInputSystem, UU, oU);
-              yU._addDevice(qU)
-            }
-          },
-          qU = (UU, oU) => {
-            this._devices[UU]?.[oU] && delete this._devices[UU][oU];
-            for (const yU of this._registeredManagers) yU._removeDevice(UU, oU)
-          },
-          RU = (UU, oU, yU) => {
-            if (yU)
-              for (const qU of this._registeredManagers) qU._onInputChanged(UU, oU, yU)
-          };
-        "undefined" !== typeof _native ? this._deviceInputSystem = new NU(yU, qU, RU) : this._deviceInputSystem = new vU(UU, yU, qU, RU)
-      }
-      dispose() {
-        this._deviceInputSystem.dispose()
+        return LU(pU) ? pU : null
+      }(UU);
+      if (uU) return uU;
+      const FU = function(UU) {
+        let uU = null;
+        try {
+          "undefined" !== typeof OffscreenCanvas ? uU = new OffscreenCanvas(64, 64) : (0, KU.f)() && "function" === typeof document.createElement && (uU = document.createElement("canvas"), uU.width = 64, uU.height = 64);
+          const FU = uU?.getContext("2d");
+          if (!FU) return null;
+          FU.font = UU;
+          const tU = FU.measureText("Hg"),
+            aU = Number(tU.actualBoundingBoxAscent ?? tU.fontBoundingBoxAscent),
+            gU = Number(tU.actualBoundingBoxDescent ?? tU.fontBoundingBoxDescent),
+            pU = {
+              ascent: aU,
+              height: aU + gU,
+              descent: gU
+            };
+          return LU(pU) ? pU : null
+        } catch {
+          return null
+        } finally {
+          const UU = uU;
+          "function" === typeof UU?.dispose && UU.dispose()
+        }
+      }(UU);
+      return FU || function(UU) {
+        const uU = Math.max(1, function(UU) {
+            const uU = /(?:^|\s)([0-9]+(?:\.[0-9]+)?)px(?:\/|\s|$)/.exec(String(UU || ""));
+            return uU ? Number(uU[1]) : 16
+          }(UU)),
+          FU = .8 * uU,
+          tU = .2 * uU;
+        return {
+          ascent: FU,
+          height: FU + tU,
+          descent: tU
+        }
+      }(UU)
+    }
+
+    function LU(UU) {
+      return Number.isFinite(UU.ascent) && Number.isFinite(UU.height) && Number.isFinite(UU.descent) && UU.height > 0
+    }
+
+    function eU(UU) {
+      if (UU.requestPointerLock) {
+        const uU = UU.requestPointerLock();
+        uU instanceof Promise ? uU.then((() => {
+          UU.focus()
+        })).catch((() => {})) : UU.focus()
       }
     }
-    class LU {
-      getDeviceSource(UU, oU) {
-        if (void 0 === oU) {
-          if (void 0 === this._firstDevice[UU]) return null;
-          oU = this._firstDevice[UU]
+    var bU = FU(43721),
+      qU = FU(43664),
+      CU = FU(43730),
+      vU = FU(43733);
+    class iU extends gU.ThinEngine {
+      static get NpmPackage() {
+        return WU.b.NpmPackage
+      }
+      static get Version() {
+        return WU.b.Version
+      }
+      static get Instances() {
+        return aU.e.Instances
+      }
+      static get LastCreatedEngine() {
+        return aU.e.LastCreatedEngine
+      }
+      static get LastCreatedScene() {
+        return aU.e.LastCreatedScene
+      }
+      static DefaultLoadingScreenFactory(UU) {
+        return WU.b.DefaultLoadingScreenFactory(UU)
+      }
+      get _supportsHardwareTextureRescaling() {
+        return !!iU._RescalePostProcessFactory
+      }
+      _measureFps() {
+        this._performanceMonitor.sampleFrame(), this._fps = this._performanceMonitor.averageFPS, this._deltaTime = this._performanceMonitor.instantaneousFrameTime || 0
+      }
+      get performanceMonitor() {
+        return this._performanceMonitor
+      }
+      constructor(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        (0, CU.b)(), (0, vU.b)(), super(UU, uU, FU, tU), this._performanceMonitor = new nU, this._drawCalls = new bU.d, UU && (this._features.supportRenderPasses = !0)
+      }
+      _initGLContext() {
+        super._initGLContext(), this._rescalePostProcess = null
+      }
+      _sharedInit(UU) {
+        super._sharedInit(UU),
+          function(UU, uU, FU) {
+            UU._onCanvasFocus = () => {
+              UU.onCanvasFocusObservable.notifyObservers(UU)
+            }, UU._onCanvasBlur = () => {
+              UU.onCanvasBlurObservable.notifyObservers(UU)
+            }, UU._onCanvasContextMenu = uU => {
+              UU.disableContextMenu && uU.preventDefault()
+            }, uU.addEventListener("focus", UU._onCanvasFocus), uU.addEventListener("blur", UU._onCanvasBlur), uU.addEventListener("contextmenu", UU._onCanvasContextMenu), UU._onBlur = () => {
+              UU.disablePerformanceMonitorInBackground && UU.performanceMonitor.disable(), UU._windowIsBackground = !0
+            }, UU._onFocus = () => {
+              UU.disablePerformanceMonitorInBackground && UU.performanceMonitor.enable(), UU._windowIsBackground = !1
+            }, UU._onCanvasPointerOut = FU => {
+              document.elementFromPoint(FU.clientX, FU.clientY) !== uU && UU.onCanvasPointerOutObservable.notifyObservers(FU)
+            };
+            const tU = UU.getHostWindow();
+            tU && "function" === typeof tU.addEventListener && (tU.addEventListener("blur", UU._onBlur), tU.addEventListener("focus", UU._onFocus)), uU.addEventListener("pointerout", UU._onCanvasPointerOut), FU.doNotHandleTouchAction || function(UU) {
+              UU && UU.setAttribute && (UU.setAttribute("touch-action", "none"), UU.style.touchAction = "none", UU.style.webkitTapHighlightColor = "transparent")
+            }(uU), !WU.b.audioEngine && FU.audioEngine && WU.b.AudioEngineFactory && (WU.b.audioEngine = WU.b.AudioEngineFactory(UU.getRenderingCanvas(), UU.getAudioContext(), UU.getAudioDestination())), (0, KU.f)() && (UU._onFullscreenChange = () => {
+              UU.isFullscreen = !!document.fullscreenElement, UU.isFullscreen && UU._pointerLockRequested && uU && eU(uU)
+            }, document.addEventListener("fullscreenchange", UU._onFullscreenChange, !1), document.addEventListener("webkitfullscreenchange", UU._onFullscreenChange, !1), UU._onPointerLockChange = () => {
+              UU.isPointerLock = document.pointerLockElement === uU
+            }, document.addEventListener("pointerlockchange", UU._onPointerLockChange, !1), document.addEventListener("webkitpointerlockchange", UU._onPointerLockChange, !1)), UU.enableOfflineSupport = void 0 !== WU.b.OfflineProviderFactory, UU._deterministicLockstep = !!FU.deterministicLockstep, UU._lockstepMaxSteps = FU.lockstepMaxSteps || 0, UU._timeStep = FU.timeStep || 1 / 60
+          }(this, UU, this._creationOptions)
+      }
+      resizeImageBitmap(UU, uU, FU) {
+        return function(UU, uU, FU, tU) {
+          const aU = UU.createCanvas(FU, tU).getContext("2d");
+          if (!aU) throw new Error("Unable to get 2d context for resizeImageBitmap");
+          return aU.drawImage(uU, 0, 0), aU.getImageData(0, 0, FU, tU).data
+        }(this, UU, uU, FU)
+      }
+      async _createImageBitmapFromSource(UU, uU) {
+        return await async function(UU, uU, FU) {
+          return await new Promise(((tU, aU) => {
+            const gU = new Image;
+            gU.onload = () => {
+              gU.decode().then((() => {
+                UU.createImageBitmap(gU, FU).then((UU => {
+                  tU(UU)
+                }))
+              }))
+            }, gU.onerror = () => {
+              aU(`Error loading image ${gU.src}`)
+            }, gU.src = uU
+          }))
+        }(this, UU, uU)
+      }
+      switchFullscreen(UU) {
+        this.isFullscreen ? this.exitFullscreen() : this.enterFullscreen(UU)
+      }
+      enterFullscreen(UU) {
+        this.isFullscreen || (this._pointerLockRequested = UU, this._renderingCanvas && function(UU) {
+          const uU = UU.requestFullscreen || UU.webkitRequestFullscreen;
+          uU && uU.call(UU)
+        }(this._renderingCanvas))
+      }
+      exitFullscreen() {
+        this.isFullscreen && function() {
+          const UU = document;
+          document.exitFullscreen ? document.exitFullscreen() : UU.webkitCancelFullScreen && UU.webkitCancelFullScreen()
+        }()
+      }
+      setDitheringState(UU) {
+        UU ? this._gl.enable(this._gl.DITHER) : this._gl.disable(this._gl.DITHER)
+      }
+      setRasterizerState(UU) {
+        UU ? this._gl.disable(this._gl.RASTERIZER_DISCARD) : this._gl.enable(this._gl.RASTERIZER_DISCARD)
+      }
+      setDirectViewport(UU, uU, FU, tU) {
+        const aU = this._cachedViewport;
+        return this._cachedViewport = null, this._viewport(UU, uU, FU, tU), aU
+      }
+      scissorClear(UU, uU, FU, tU, aU) {
+        this.enableScissor(UU, uU, FU, tU), this.clear(aU, !0, !0, !0), this.disableScissor()
+      }
+      getVertexShaderSource(UU) {
+        const uU = this._gl.getAttachedShaders(UU);
+        return uU ? this._gl.getShaderSource(uU[0]) : null
+      }
+      getFragmentShaderSource(UU) {
+        const uU = this._gl.getAttachedShaders(UU);
+        return uU ? this._gl.getShaderSource(uU[1]) : null
+      }
+      set framebufferDimensionsObject(UU) {
+        this._framebufferDimensionsObject = UU, this._framebufferDimensionsObject && this.onResizeObservable.notifyObservers(this)
+      }
+      _rebuildBuffers() {
+        for (const UU of this.scenes) UU.resetCachedMaterial(), UU._rebuildGeometries();
+        for (const UU of this._virtualScenes) UU.resetCachedMaterial(), UU._rebuildGeometries();
+        super._rebuildBuffers()
+      }
+      getFontOffset(UU) {
+        return xU(UU)
+      }
+      enterPointerlock() {
+        this._renderingCanvas && eU(this._renderingCanvas)
+      }
+      exitPointerlock() {
+        document.exitPointerLock && document.exitPointerLock()
+      }
+      gJ() {
+        this._measureFps(), super.gJ()
+      }
+      _deletePipelineContext(UU) {
+        const uU = UU;
+        uU && uU.program && uU.transformFeedback && (this.deleteTransformFeedback(uU.transformFeedback), uU.transformFeedback = null), super._deletePipelineContext(UU)
+      }
+      createShaderProgram(UU, uU, FU, tU, aU) {
+        let gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+        aU = aU || this._gl, this.onBeforeShaderCompilationObservable.notifyObservers(this);
+        const pU = super.createShaderProgram(UU, uU, FU, tU, aU, gU);
+        return this.onAfterShaderCompilationObservable.notifyObservers(this), pU
+      }
+      _createShaderProgram(UU, uU, FU, tU) {
+        let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        const gU = tU.createProgram();
+        if (UU.program = gU, !gU) throw new Error("Unable to create program");
+        if (tU.attachShader(gU, uU), tU.attachShader(gU, FU), this.zL > 1 && aU) {
+          const uU = this.createTransformFeedback();
+          this.bindTransformFeedback(uU), this.setTranformFeedbackVaryings(gU, aU), UU.transformFeedback = uU
         }
-        return this._devices[UU] && void 0 !== this._devices[UU][oU] ? this._devices[UU][oU] : null
+        return tU.linkProgram(gU), this.zL > 1 && aU && this.bindTransformFeedback(null), UU.context = tU, UU.vertexShader = uU, UU.fragmentShader = FU, UU.isParallelCompiled || this._finalizePipelineContext(UU), gU
       }
-      getDeviceSources(UU) {
-        return this._devices[UU] ? this._devices[UU].filter((UU => !!UU)) : []
+      _releaseTexture(UU) {
+        super._releaseTexture(UU)
       }
-      constructor(UU) {
-        const oU = Object.keys(aU).length / 2;
-        this._devices = new Array(oU), this._firstDevice = new Array(oU), this._engine = UU, this._engine._deviceSourceManager || (this._engine._deviceSourceManager = new gU(UU)), this._engine._deviceSourceManager._refCount++, this.onDeviceConnectedObservable = new VU.e((UU => {
-          for (const oU of this._devices)
-            if (oU)
-              for (const yU of oU) yU && this.onDeviceConnectedObservable.notifyObserver(UU, yU)
-        })), this.onDeviceDisconnectedObservable = new VU.e, this._engine._deviceSourceManager.registerManager(this), this._onDisposeObserver = UU.fW.add((() => {
-          this.dispose()
+      _releaseRenderTargetWrapper(UU) {
+        super._releaseRenderTargetWrapper(UU);
+        for (const uU of this.scenes) {
+          for (const FU of uU.postProcesses) FU._outputTexture === UU && (FU._outputTexture = null);
+          for (const FU of uU.cameras)
+            for (const uU of FU._postProcesses) uU && uU._outputTexture === UU && (uU._outputTexture = null)
+        }
+      }
+      _rescaleTexture(UU, uU, FU, tU, aU) {
+        this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_MAG_FILTER, this._gl.LINEAR), this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_MIN_FILTER, this._gl.LINEAR), this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_WRAP_S, this._gl.CLAMP_TO_EDGE), this._gl.texParameteri(this._gl.TEXTURE_2D, this._gl.TEXTURE_WRAP_T, this._gl.CLAMP_TO_EDGE);
+        const gU = this.createRenderTargetTexture({
+          width: uU.width,
+          height: uU.height
+        }, {
+          generateMipMaps: !1,
+          type: 0,
+          samplingMode: 2,
+          generateDepthBuffer: !1,
+          generateStencilBuffer: !1
+        });
+        if (!this._rescalePostProcess && iU._RescalePostProcessFactory && (this._rescalePostProcess = iU._RescalePostProcessFactory(this)), this._rescalePostProcess) {
+          this._rescalePostProcess.externalTextureSamplerBinding = !0;
+          const pU = () => {
+              this._rescalePostProcess.onApply = function(uU) {
+                uU._bindTexture("textureSampler", UU)
+              };
+              let pU = FU;
+              pU || (pU = this.scenes[this.scenes.length - 1]), pU.postProcessManager.directRender([this._rescalePostProcess], gU, !0), this._bindTextureDirectly(this._gl.TEXTURE_2D, uU, !0), this._gl.copyTexImage2D(this._gl.TEXTURE_2D, 0, tU, 0, 0, uU.width, uU.height, 0), this.unBindFramebuffer(gU), gU.dispose(), aU && aU()
+            },
+            nU = this._rescalePostProcess.getEffect();
+          nU ? nU.executeWhenCompiled(pU) : this._rescalePostProcess.onEffectCreatedObservable.addOnce((UU => {
+            UU.executeWhenCompiled(pU)
+          }))
+        }
+      }
+      wrapWebGLTexture(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 3,
+          aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+        const pU = new oU.e(UU, this._gl),
+          nU = new tU.b(this, 15, !0);
+        return nU._hardwareTexture = pU, nU.baseWidth = aU, nU.baseHeight = gU, nU.width = aU, nU.height = gU, nU.isReady = !0, nU.useMipMaps = uU, this.updateTextureSamplingMode(FU, nU), nU
+      }
+      updateWrappedWebGLTexture(UU, uU) {
+        if (15 !== UU.source) throw new Error("updateWrappedWebGLTexture: target InternalTexture was not produced by wrapWebGLTexture.");
+        for (const tU of this._renderTargetWrapperCache)
+          if (tU.textures?.includes(UU)) {
+            if (tU.isMulti) throw new Error("updateWrappedWebGLTexture: wrapped texture is part of a multi render-target; not supported. Dispose and re-wrap.");
+            if (tU._depthStencilTexture) throw new Error("updateWrappedWebGLTexture: wrapped texture's render-target wrapper has a depth/stencil texture; not supported. Dispose and re-wrap.")
+          } UU._hardwareTexture = new oU.e(uU, this._gl), UU.isReady = !0, UU._cachedCoordinatesMode = null, UU._cachedWrapU = null, UU._cachedWrapV = null, UU._cachedWrapR = null, UU._cachedAnisotropicFilteringLevel = null;
+        for (const tU in this._boundTexturesCache) this._boundTexturesCache[tU] === UU && (this._boundTexturesCache[tU] = null);
+        this.updateTextureSamplingMode(UU.samplingMode, UU);
+        const FU = this._gl;
+        for (const tU of this._renderTargetWrapperCache) {
+          if (tU.texture !== UU) continue;
+          const aU = tU,
+            gU = tU.samples,
+            pU = gU > 1;
+          aU._framebuffer && FU.deleteFramebuffer(aU._framebuffer), !pU && aU._depthStencilBuffer && (FU.deleteRenderbuffer(aU._depthStencilBuffer), aU._depthStencilBuffer = null);
+          const nU = this._currentFramebuffer,
+            NU = FU.createFramebuffer();
+          this._bindUnboundFramebuffer(NU), FU.framebufferTexture2D(FU.FRAMEBUFFER, FU.COLOR_ATTACHMENT0, FU.TEXTURE_2D, uU, 0), pU || (aU._depthStencilBuffer = this._setupFramebufferDepthAttachments(tU._generateStencilBuffer, tU._generateDepthBuffer, tU.width, tU.height)), this._bindUnboundFramebuffer(nU), aU._framebuffer = NU, pU && (tU._samples = 1, this.updateRenderTargetTextureSampleCount(aU, gU))
+        }
+      }
+      _uploadImageToTexture(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const aU = this._gl,
+          gU = this._getWebGLTextureType(UU.type),
+          pU = this._getInternalFormat(UU.format),
+          nU = this._getRGBABufferInternalSizedFormat(UU.type, pU),
+          NU = UU.isCube ? aU.TEXTURE_CUBE_MAP : aU.TEXTURE_2D;
+        this._bindTextureDirectly(NU, UU, !0), this._unpackFlipY(UU.invertY);
+        let dU = aU.TEXTURE_2D;
+        UU.isCube && (dU = aU.TEXTURE_CUBE_MAP_POSITIVE_X + FU), aU.texImage2D(dU, tU, nU, pU, gU, uU), this._bindTextureDirectly(NU, null, !0)
+      }
+      updateTextureComparisonFunction(UU, uU) {
+        if (1 === this.zL) return void AU.c.Error("WebGL 1 does not support texture comparison.");
+        const FU = this._gl;
+        UU.isCube ? (this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, UU, !0), 0 === uU ? (FU.texParameteri(FU.TEXTURE_CUBE_MAP, FU.TEXTURE_COMPARE_FUNC, 515), FU.texParameteri(FU.TEXTURE_CUBE_MAP, FU.TEXTURE_COMPARE_MODE, FU.NONE)) : (FU.texParameteri(FU.TEXTURE_CUBE_MAP, FU.TEXTURE_COMPARE_FUNC, uU), FU.texParameteri(FU.TEXTURE_CUBE_MAP, FU.TEXTURE_COMPARE_MODE, FU.COMPARE_REF_TO_TEXTURE)), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null)) : (this._bindTextureDirectly(this._gl.TEXTURE_2D, UU, !0), 0 === uU ? (FU.texParameteri(FU.TEXTURE_2D, FU.TEXTURE_COMPARE_FUNC, 515), FU.texParameteri(FU.TEXTURE_2D, FU.TEXTURE_COMPARE_MODE, FU.NONE)) : (FU.texParameteri(FU.TEXTURE_2D, FU.TEXTURE_COMPARE_FUNC, uU), FU.texParameteri(FU.TEXTURE_2D, FU.TEXTURE_COMPARE_MODE, FU.COMPARE_REF_TO_TEXTURE)), this._bindTextureDirectly(this._gl.TEXTURE_2D, null)), UU._comparisonFunction = uU
+      }
+      createInstancesBuffer(UU) {
+        const uU = this._gl.createBuffer();
+        if (!uU) throw new Error("Unable to create instance buffer");
+        const FU = new dU.d(uU);
+        return FU.capacity = UU, this.bindArrayBuffer(FU), this._gl.bufferData(this._gl.ARRAY_BUFFER, UU, this._gl.DYNAMIC_DRAW), FU.references = 1, FU
+      }
+      deleteInstancesBuffer(UU) {
+        this._gl.deleteBuffer(UU)
+      }
+      async _clientWaitAsync(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 10;
+        const tU = this._gl;
+        return await new Promise(((aU, gU) => {
+          (0, qU.c)((() => {
+            const FU = tU.clientWaitSync(UU, uU, 0);
+            if (FU == tU.WAIT_FAILED) throw new Error("clientWaitSync failed");
+            return FU != tU.TIMEOUT_EXPIRED
+          }), aU, gU, FU)
         }))
       }
+      _readPixelsAsync(UU, uU, FU, tU, aU, gU, pU) {
+        if (this._webGLVersion < 2) throw new Error("_readPixelsAsync only work on WebGL2+");
+        const nU = this._gl,
+          NU = nU.createBuffer();
+        nU.bindBuffer(nU.PIXEL_PACK_BUFFER, NU), nU.bufferData(nU.PIXEL_PACK_BUFFER, pU.byteLength, nU.STREAM_READ), nU.readPixels(UU, uU, FU, tU, aU, gU, 0), nU.bindBuffer(nU.PIXEL_PACK_BUFFER, null);
+        const dU = nU.fenceSync(nU.SYNC_GPU_COMMANDS_COMPLETE, 0);
+        return dU ? (nU.flush(), this._clientWaitAsync(dU, 0, 10).then((() => (nU.deleteSync(dU), nU.bindBuffer(nU.PIXEL_PACK_BUFFER, NU), nU.getBufferSubData(nU.PIXEL_PACK_BUFFER, 0, pU), nU.bindBuffer(nU.PIXEL_PACK_BUFFER, null), nU.deleteBuffer(NU), pU)))) : null
+      }
       dispose() {
-        this.onDeviceConnectedObservable.clear(), this.onDeviceDisconnectedObservable.clear(), this._engine._deviceSourceManager && (this._engine._deviceSourceManager.unregisterManager(this), --this._engine._deviceSourceManager._refCount < 1 && (this._engine._deviceSourceManager.dispose(), delete this._engine._deviceSourceManager)), this._engine.fW.remove(this._onDisposeObserver)
-      }
-      _addDevice(UU) {
-        this._devices[UU.deviceType] || (this._devices[UU.deviceType] = []), this._devices[UU.deviceType][UU.deviceSlot] || (this._devices[UU.deviceType][UU.deviceSlot] = UU, this._updateFirstDevices(UU.deviceType)), this.onDeviceConnectedObservable.notifyObservers(UU)
-      }
-      _removeDevice(UU, oU) {
-        const yU = this._devices[UU]?.[oU];
-        this.onDeviceDisconnectedObservable.notifyObservers(yU), this._devices[UU]?.[oU] && delete this._devices[UU][oU], this._updateFirstDevices(UU)
-      }
-      _onInputChanged(UU, oU, yU) {
-        this._devices[UU]?.[oU]?.onInputChangedObservable.notifyObservers(yU)
-      }
-      _updateFirstDevices(UU) {
-        switch (UU) {
-          case aU.Keyboard:
-          case aU.Mouse:
-            this._firstDevice[UU] = 0;
-            break;
-          case aU.Touch:
-          case aU.DualSense:
-          case aU.DualShock:
-          case aU.Xbox:
-          case aU.Switch:
-          case aU.Generic: {
-            delete this._firstDevice[UU];
-            const oU = this._devices[UU];
-            if (oU)
-              for (let yU = 0; yU < oU.length; yU++)
-                if (oU[yU]) {
-                  this._firstDevice[UU] = yU;
-                  break
-                } break
-          }
-        }
+        this.hideLoadingUI?.(), this._rescalePostProcess && this._rescalePostProcess.dispose(),
+          function(UU, uU) {
+            1 === aU.e.Instances.length && WU.b.audioEngine && (WU.b.audioEngine.dispose(), WU.b.audioEngine = null);
+            const FU = UU.getHostWindow();
+            FU && "function" === typeof FU.removeEventListener && (FU.removeEventListener("blur", UU._onBlur), FU.removeEventListener("focus", UU._onFocus)), uU && (uU.removeEventListener("focus", UU._onCanvasFocus), uU.removeEventListener("blur", UU._onCanvasBlur), uU.removeEventListener("pointerout", UU._onCanvasPointerOut), uU.removeEventListener("contextmenu", UU._onCanvasContextMenu)), (0, KU.f)() && (document.removeEventListener("fullscreenchange", UU._onFullscreenChange), document.removeEventListener("mozfullscreenchange", UU._onFullscreenChange), document.removeEventListener("webkitfullscreenchange", UU._onFullscreenChange), document.removeEventListener("msfullscreenchange", UU._onFullscreenChange), document.removeEventListener("pointerlockchange", UU._onPointerLockChange), document.removeEventListener("mspointerlockchange", UU._onPointerLockChange), document.removeEventListener("mozpointerlockchange", UU._onPointerLockChange), document.removeEventListener("webkitpointerlockchange", UU._onPointerLockChange))
+          }(this, this._renderingCanvas), super.dispose()
       }
     }
-    var IU = yU(43567);
-    class BU {
-      constructor() {
-        this._singleClick = !1, this._doubleClick = !1, this._hasSwiped = !1, this._ignore = !1
+    iU.ALPHA_DISABLE = 0, iU.ALPHA_ADD = 1, iU.ALPHA_COMBINE = 2, iU.ALPHA_SUBTRACT = 3, iU.ALPHA_MULTIPLY = 4, iU.ALPHA_MAXIMIZED = 5, iU.ALPHA_ONEONE = 6, iU.ALPHA_PREMULTIPLIED = 7, iU.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, iU.ALPHA_INTERPOLATE = 9, iU.ALPHA_SCREENMODE = 10, iU.DELAYLOADSTATE_NONE = 0, iU.DELAYLOADSTATE_LOADED = 1, iU.DELAYLOADSTATE_LOADING = 2, iU.DELAYLOADSTATE_NOTLOADED = 4, iU.NEVER = 512, iU.ALWAYS = 519, iU.LESS = 513, iU.EQUAL = 514, iU.LEQUAL = 515, iU.GREATER = 516, iU.GEQUAL = 518, iU.NOTEQUAL = 517, iU.KEEP = 7680, iU.REPLACE = 7681, iU.INCR = 7682, iU.DECR = 7683, iU.INVERT = 5386, iU.INCR_WRAP = 34055, iU.DECR_WRAP = 34056, iU.TEXTURE_CLAMP_ADDRESSMODE = 0, iU.TEXTURE_WRAP_ADDRESSMODE = 1, iU.TEXTURE_MIRROR_ADDRESSMODE = 2, iU.TEXTUREFORMAT_ALPHA = 0, iU.TEXTUREFORMAT_LUMINANCE = 1, iU.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, iU.TEXTUREFORMAT_RGB = 4, iU.TEXTUREFORMAT_RGBA = 5, iU.TEXTUREFORMAT_RED = 6, iU.TEXTUREFORMAT_R = 6, iU.TEXTUREFORMAT_R16_UNORM = 33322, iU.TEXTUREFORMAT_RG16_UNORM = 33324, iU.TEXTUREFORMAT_RGB16_UNORM = 32852, iU.TEXTUREFORMAT_RGBA16_UNORM = 32859, iU.TEXTUREFORMAT_R16_SNORM = 36760, iU.TEXTUREFORMAT_RG16_SNORM = 36761, iU.TEXTUREFORMAT_RGB16_SNORM = 36762, iU.TEXTUREFORMAT_RGBA16_SNORM = 36763, iU.TEXTUREFORMAT_RG = 7, iU.TEXTUREFORMAT_RED_INTEGER = 8, iU.TEXTUREFORMAT_R_INTEGER = 8, iU.TEXTUREFORMAT_RG_INTEGER = 9, iU.TEXTUREFORMAT_RGB_INTEGER = 10, iU.TEXTUREFORMAT_RGBA_INTEGER = 11, iU.TEXTURETYPE_UNSIGNED_BYTE = 0, iU.TEXTURETYPE_UNSIGNED_INT = 0, iU.TEXTURETYPE_FLOAT = 1, iU.TEXTURETYPE_HALF_FLOAT = 2, iU.TEXTURETYPE_BYTE = 3, iU.TEXTURETYPE_SHORT = 4, iU.TEXTURETYPE_UNSIGNED_SHORT = 5, iU.TEXTURETYPE_INT = 6, iU.TEXTURETYPE_UNSIGNED_INTEGER = 7, iU.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, iU.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, iU.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, iU.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, iU.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, iU.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, iU.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, iU.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, iU.TEXTURE_NEAREST_SAMPLINGMODE = 1, iU.TEXTURE_BILINEAR_SAMPLINGMODE = 2, iU.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, iU.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, iU.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, iU.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, iU.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, iU.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, iU.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, iU.TEXTURE_NEAREST_LINEAR = 7, iU.TEXTURE_NEAREST_NEAREST = 1, iU.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, iU.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, iU.TEXTURE_LINEAR_LINEAR = 2, iU.TEXTURE_LINEAR_NEAREST = 12, iU.TEXTURE_EXPLICIT_MODE = 0, iU.TEXTURE_SPHERICAL_MODE = 1, iU.TEXTURE_PLANAR_MODE = 2, iU.TEXTURE_CUBIC_MODE = 3, iU.TEXTURE_PROJECTION_MODE = 4, iU.TEXTURE_SKYBOX_MODE = 5, iU.TEXTURE_INVCUBIC_MODE = 6, iU.TEXTURE_EQUIRECTANGULAR_MODE = 7, iU.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, iU.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, iU.SCALEMODE_FLOOR = 1, iU.SCALEMODE_NEAREST = 2, iU.SCALEMODE_CEILING = 3
+  },
+  43750: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => aU
+    });
+    var tU = FU(43714);
+    class aU {
+      get depthStencilTexture() {
+        return this._depthStencilTexture
       }
-      get singleClick() {
-        return this._singleClick
+      setDepthStencilTexture(UU) {
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && this._depthStencilTexture && this._depthStencilTexture.dispose(), this._depthStencilTexture = UU, this._generateDepthBuffer = this._generateStencilBuffer = this._depthStencilTextureWithStencil = !1, UU && (this._generateDepthBuffer = !0, this._generateStencilBuffer = this._depthStencilTextureWithStencil = (0, tU.d)(UU.format))
       }
-      get aZ() {
-        return this._doubleClick
+      get depthStencilTextureWithStencil() {
+        return this._depthStencilTextureWithStencil
       }
-      get hasSwiped() {
-        return this._hasSwiped
+      get isCube() {
+        return this._isCube
       }
-      get ignore() {
-        return this._ignore
+      get isMulti() {
+        return this._isMulti
       }
-      set singleClick(UU) {
-        this._singleClick = UU
+      get is2DArray() {
+        return this.layers > 0
       }
-      set aZ(UU) {
-        this._doubleClick = UU
+      get is3D() {
+        return this.depth > 0
       }
-      set hasSwiped(UU) {
-        this._hasSwiped = UU
+      get size() {
+        return this.width
       }
-      set ignore(UU) {
-        this._ignore = UU
+      get width() {
+        return this._size.width ?? this._size
       }
-    }
-    class jU {
-      constructor(UU) {
-        this._alreadyAttached = !1, this._meshPickProceed = !1, this._currentPickResult = null, this._previousPickResult = null, this._activePointerIds = new Array, this._activePointerIdsCount = 0, this._doubleClickOccured = !1, this._isSwiping = !1, this._swipeButtonPressed = -1, this._skipPointerTap = !1, this._isMultiTouchGesture = !1, this._pointerX = 0, this._pointerY = 0, this._startingPointerPosition = new nU.p(0, 0), this._previousStartingPointerPosition = new nU.p(0, 0), this._startingPointerTime = 0, this._previousStartingPointerTime = 0, this._pointerCaptures = {}, this._meshUnderPointerId = {}, this._movePointerInfo = null, this._latestPointerMoveEvents = new Map, this._cameraObserverCount = 0, this._delayedClicks = [null, null, null, null, null], this._deviceSourceManager = null, this._scene = UU || eU.c.LastCreatedScene, this._scene
+      get height() {
+        return this._size.height ?? this._size
       }
-      get meshUnderPointer() {
-        return this._movePointerInfo && (this._movePointerInfo._generatePickInfo(), this._movePointerInfo = null), this._pointerOverMesh
+      get layers() {
+        return this._size.layers || 0
       }
-      getMeshUnderPointerByPointerId(UU) {
-        return this._meshUnderPointerId[UU] || null
+      get depth() {
+        return this._size.depth || 0
       }
-      get unTranslatedPointer() {
-        return new nU.p(this._unTranslatedPointerX, this._unTranslatedPointerY)
+      get texture() {
+        return this._textures?.[0] ?? null
       }
-      get pointerX() {
-        return this._pointerX
+      get textures() {
+        return this._textures
       }
-      set pointerX(UU) {
-        this._pointerX = UU
+      get faceIndices() {
+        return this._faceIndices
       }
-      get pointerY() {
-        return this._pointerY
+      get layerIndices() {
+        return this._layerIndices
       }
-      set pointerY(UU) {
-        this._pointerY = UU
+      getBaseArrayLayer(UU) {
+        if (!this._textures) return -1;
+        const uU = this._textures[UU],
+          FU = this._layerIndices?.[UU] ?? 0,
+          tU = this._faceIndices?.[UU] ?? 0;
+        return uU.isCube ? 6 * FU + tU : uU.is3D ? 0 : FU
       }
-      _updatePointerPosition(UU) {
-        const oU = this._scene.Ep().getInputElementClientRect();
-        oU && (this._pointerX = UU.clientX - oU.left, this._pointerY = UU.clientY - oU.top, this._unTranslatedPointerX = this._pointerX, this._unTranslatedPointerY = this._pointerY)
+      get samples() {
+        return this._samples
       }
-      _processPointerMove(UU, oU) {
-        const yU = this._scene,
-          qU = yU.Ep(),
-          RU = qU.getInputElement();
-        RU && (RU.tabIndex = qU.canvasTabIndex, yU.doNotHandleCursors || (RU.style.cursor = yU.defaultCursor)), this._setCursorAndPointerOverMesh(UU, oU, yU);
-        for (const kU of yU._pointerMoveStage) {
-          UU = UU || this._pickMove(oU);
-          const yU = !!UU?.pickedMesh;
-          UU = kU.action(this._unTranslatedPointerX, this._unTranslatedPointerY, UU, yU, RU)
-        }
-        const DU = oU.inputIndex >= OU.MouseWheelX && oU.inputIndex <= OU.MouseWheelZ ? sU.b.POINTERWHEEL : sU.b.POINTERMOVE;
-        let VU;
-        yU.onPointerMove && (UU = UU || this._pickMove(oU), yU.onPointerMove(oU, UU, DU)), UU ? (VU = new sU.g(DU, oU, UU), this._setRayOnPointerInfo(UU, oU)) : (VU = new sU.g(DU, oU, null, this), this._movePointerInfo = VU), yU.onPointerObservable.hasObservers() && yU.onPointerObservable.notifyObservers(VU, DU)
+      setSamples(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this.samples === UU && !FU) return UU;
+        const tU = this._isMulti ? this._engine.updateMultipleRenderTargetTextureSampleCount(this, UU, uU) : this._engine.updateRenderTargetTextureSampleCount(this, UU);
+        return this._samples = UU, tU
       }
-      _setRayOnPointerInfo(UU, oU) {
-        const yU = this._scene;
-        UU && IU.c._IsPickingAvailable && (UU.ray || (UU.ray = yU.createPickingRay(oU.offsetX, oU.offsetY, nU.e.Identity(), yU.activeCamera)))
+      resolveMSAATextures() {
+        this.isMulti ? this._engine.resolveMultiFramebuffer(this) : this._engine.resolveFramebuffer(this)
       }
-      _addCameraPointerObserver(UU, oU) {
-        return this._cameraObserverCount++, this._scene.onPointerObservable.add(UU, oU)
+      generateMipMaps() {
+        this._engine._currentRenderTarget === this && (this.isMulti ? this._engine.unBindMultiColorAttachmentFramebuffer(this, !0) : this._engine.unBindFramebuffer(this, !0)), this.isMulti ? this._engine.generateMipMapsMultiFramebuffer(this) : this._engine.generateMipMapsFramebuffer(this)
       }
-      _removeCameraPointerObserver(UU) {
-        return this._cameraObserverCount--, this._scene.onPointerObservable.remove(UU)
+      constructor(UU, uU, FU, tU, aU) {
+        this._textures = null, this._faceIndices = null, this._layerIndices = null, this._samples = 1, this._attachments = null, this._generateStencilBuffer = !1, this._generateDepthBuffer = !1, this._depthStencilTextureWithStencil = !1, this.disableAutomaticMSAAResolve = !1, this.resolveMSAAColors = !0, this.resolveMSAADepth = !1, this.resolveMSAAStencil = !1, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._isMulti = UU, this._isCube = uU, this._size = FU, this._engine = tU, this._depthStencilTexture = null, this.label = aU
       }
-      _checkForPicking() {
-        return !!(this._scene.onPointerObservable.observers.length > this._cameraObserverCount || this._scene.onPointerPick)
+      setTextures(UU) {
+        Array.isArray(UU) ? this._textures = UU : this._textures = UU ? [UU] : null
       }
-      _checkPrePointerObservable(UU, oU, yU) {
-        const qU = this._scene,
-          RU = new sU.c(yU, oU, this._unTranslatedPointerX, this._unTranslatedPointerY);
-        return UU && (RU.originalPickingInfo = UU, RU.ray = UU.ray, "xr-near" === oU.pointerType && UU.originMesh && (RU.nearInteractionPickingInfo = UU)), qU.onPrePointerObservable.notifyObservers(RU, yU), !!RU.skipOnPointerObservable
+      setTexture(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._textures || (this._textures = []), this._textures[uU] !== UU && (this._textures[uU] && FU && this._textures[uU].dispose(), this._textures[uU] = UU)
       }
-      _pickMove(UU) {
-        const oU = this._scene,
-          yU = oU.OP(this._unTranslatedPointerX, this._unTranslatedPointerY, oU.pointerMovePredicate, oU.pointerMoveFastCheck, oU.cameraToUseForPointers, oU.pointerMoveTrianglePredicate);
-        return this._setCursorAndPointerOverMesh(yU, UU, oU), yU
+      setLayerAndFaceIndices(UU, uU) {
+        this._layerIndices = UU, this._faceIndices = uU
       }
-      _updateMeshUnderPointer() {
-        const UU = this._scene;
-        if (!UU.constantlyUpdateMeshUnderPointer || 0 === this._latestPointerMoveEvents.size || UU.skipPointerMovePicking || !UU.cameraToUseForPointers && !UU.activeCamera) return;
-        this._ensurePointerMovePredicate();
-        const oU = this._pointerX,
-          yU = this._pointerY,
-          qU = this._unTranslatedPointerX,
-          RU = this._unTranslatedPointerY;
-        for (const DU of this._latestPointerMoveEvents.values()) this._pointerX = DU.pointerX, this._pointerY = DU.pointerY, this._unTranslatedPointerX = DU.unTranslatedPointerX, this._unTranslatedPointerY = DU.unTranslatedPointerY, this._pickMove(DU.event);
-        this._pointerX = oU, this._pointerY = yU, this._unTranslatedPointerX = qU, this._unTranslatedPointerY = RU
+      setLayerAndFaceIndex() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 ? arguments[1] : void 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        this._layerIndices || (this._layerIndices = []), this._faceIndices || (this._faceIndices = []), void 0 !== uU && uU >= 0 && (this._layerIndices[UU] = uU), void 0 !== FU && FU >= 0 && (this._faceIndices[UU] = FU)
       }
-      _ensurePointerMovePredicate() {
-        const UU = this._scene;
-        UU.pointerMovePredicate || (UU.pointerMovePredicate = oU => (oU._isPointerMovePickable ?? oU.ZC) && oU.isVisible && oU.isReady() && oU.isEnabled() && (oU.enablePointerMoveEvents || UU.constantlyUpdateMeshUnderPointer || null !== oU._getActionManagerForTrigger()) && (!UU.cameraToUseForPointers || 0 !== (UU.cameraToUseForPointers.layerMask & oU.layerMask)))
+      createDepthStencilTexture() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
+          gU = arguments.length > 5 ? arguments[5] : void 0;
+        return this._depthStencilTexture?.dispose(), this._depthStencilTextureWithStencil = FU, this._depthStencilTextureLabel = gU, this._depthStencilTexture = this._engine.createDepthStencilTexture(this._size, {
+          bilinearFiltering: uU,
+          comparisonFunction: UU,
+          generateStencil: FU,
+          isCube: this._isCube,
+          samples: tU,
+          depthTextureFormat: aU,
+          label: gU
+        }, this), this._depthStencilTexture
       }
-      _setCursorAndPointerOverMesh(UU, oU, yU) {
-        const qU = yU.Ep().getInputElement();
-        if (UU?.pickedMesh) {
-          if (this.setPointerOverMesh(UU.pickedMesh, oU.pointerId, UU, oU), !yU.doNotHandleCursors && qU && this._pointerOverMesh) {
-            const UU = this._pointerOverMesh._getActionManagerForTrigger();
-            UU && UU.hasPointerTriggers && (qU.style.cursor = UU.hoverCursor || yU.hoverCursor)
-          }
-        } else this.setPointerOverMesh(null, oU.pointerId, UU, oU)
+      _shareDepth(UU) {
+        this.shareDepth(UU)
       }
-      simulatePointerMove(UU, oU) {
-        const yU = new PointerEvent("pointermove", oU);
-        yU.inputIndex = OU.Move, this._checkPrePointerObservable(UU, yU, sU.b.POINTERMOVE) || this._processPointerMove(UU, yU)
+      shareDepth(UU) {
+        this._depthStencilTexture && (UU._depthStencilTexture && UU._depthStencilTexture.dispose(), UU._depthStencilTexture = this._depthStencilTexture, UU._depthStencilTextureWithStencil = this._depthStencilTextureWithStencil, this._depthStencilTexture.incrementReferences())
       }
-      simulatePointerDown(UU, oU) {
-        const yU = new PointerEvent("pointerdown", oU);
-        yU.inputIndex = yU.button + 2, this._checkPrePointerObservable(UU, yU, sU.b.POINTERDOWN) || this._processPointerDown(UU, yU)
+      _swapAndDie(UU) {
+        this.texture && this.texture._swapAndDie(UU), this._textures = null, this.dispose(!0)
       }
-      _processPointerDown(UU, oU) {
-        const yU = this._scene;
-        if (UU?.pickedMesh) {
-          this._pickedDownMesh = UU.pickedMesh;
-          const qU = UU.pickedMesh._getActionManagerForTrigger();
-          if (qU) {
-            if (qU.hasPickTriggers) switch (qU.processTrigger(5, new pU(UU.pickedMesh, yU.pointerX, yU.pointerY, UU.pickedMesh, oU, UU)), oU.button) {
-              case 0:
-                qU.processTrigger(2, new pU(UU.pickedMesh, yU.pointerX, yU.pointerY, UU.pickedMesh, oU, UU));
-                break;
-              case 1:
-                qU.processTrigger(4, new pU(UU.pickedMesh, yU.pointerX, yU.pointerY, UU.pickedMesh, oU, UU));
-                break;
-              case 2:
-                qU.processTrigger(3, new pU(UU.pickedMesh, yU.pointerX, yU.pointerY, UU.pickedMesh, oU, UU))
+      _cloneRenderTargetWrapper() {
+        let UU = null;
+        if (this._isMulti) {
+          const uU = this.textures;
+          if (uU && uU.length > 0) {
+            let FU = !1,
+              tU = uU.length,
+              aU = -1;
+            const gU = uU[uU.length - 1]._source;
+            14 !== gU && 12 !== gU || (FU = !0, aU = uU[uU.length - 1].format, tU--);
+            const pU = [],
+              nU = [],
+              NU = [],
+              dU = [],
+              AU = [],
+              oU = [],
+              WU = [],
+              KU = {};
+            for (let UU = 0; UU < tU; ++UU) {
+              const FU = uU[UU];
+              pU.push(FU.samplingMode), nU.push(FU.type), NU.push(FU.format);
+              void 0 !== KU[FU.uniqueId] ? (dU.push(-1), WU.push(0)) : (KU[FU.uniqueId] = UU, FU.is2DArray ? (dU.push(35866), WU.push(FU.depth)) : FU.isCube ? (dU.push(34067), WU.push(0)) : FU.is3D ? (dU.push(32879), WU.push(FU.depth)) : (dU.push(3553), WU.push(0))), this._faceIndices && AU.push(this._faceIndices[UU] ?? 0), this._layerIndices && oU.push(this._layerIndices[UU] ?? 0)
             }
-            qU.hasSpecificTrigger(8) && window.setTimeout((() => {
-              const UU = yU.OP(this._unTranslatedPointerX, this._unTranslatedPointerY, (UU => UU.ZC && UU.isVisible && UU.isReady() && UU.actionManager && UU.actionManager.hasSpecificTrigger(8) && UU === this._pickedDownMesh), !1, yU.cameraToUseForPointers);
-              UU?.pickedMesh && qU && 0 !== this._activePointerIdsCount && Date.now() - this._startingPointerTime > jU.LongPressDelay && !this._isPointerSwiping() && (this._startingPointerTime = 0, qU.processTrigger(8, pU.CreateNew(UU.pickedMesh, oU)))
-            }), jU.LongPressDelay)
-          }
-        } else
-          for (const DU of yU._pointerDownStage) UU = DU.action(this._unTranslatedPointerX, this._unTranslatedPointerY, UU, oU, !1);
-        let qU;
-        const RU = sU.b.POINTERDOWN;
-        UU ? (yU.onPointerDown && yU.onPointerDown(oU, UU, RU), qU = new sU.g(RU, oU, UU), this._setRayOnPointerInfo(UU, oU)) : qU = new sU.g(RU, oU, null, this), yU.onPointerObservable.hasObservers() && yU.onPointerObservable.notifyObservers(qU, RU)
-      }
-      _isPointerSwiping() {
-        return this._isSwiping
-      }
-      simulatePointerUp(UU, oU, yU) {
-        const qU = new PointerEvent("pointerup", oU);
-        qU.inputIndex = OU.Move;
-        const RU = new BU;
-        yU ? RU.aZ = !0 : RU.singleClick = !0, this._checkPrePointerObservable(UU, qU, sU.b.POINTERUP) || this._processPointerUp(UU, qU, RU)
-      }
-      _processPointerUp(UU, oU, yU) {
-        const qU = this._scene;
-        if (UU?.pickedMesh) {
-          if (this._pickedUpMesh = UU.pickedMesh, this._pickedDownMesh === this._pickedUpMesh && (qU.onPointerPick && qU.onPointerPick(oU, UU), yU.singleClick && !yU.ignore && qU.onPointerObservable.observers.length > this._cameraObserverCount)) {
-            const yU = sU.b.POINTERPICK,
-              RU = new sU.g(yU, oU, UU);
-            this._setRayOnPointerInfo(UU, oU), qU.onPointerObservable.notifyObservers(RU, yU)
-          }
-          const RU = UU.pickedMesh._getActionManagerForTrigger();
-          if (RU && !yU.ignore) {
-            RU.processTrigger(7, pU.CreateNew(UU.pickedMesh, oU, UU)), !yU.hasSwiped && yU.singleClick && RU.processTrigger(1, pU.CreateNew(UU.pickedMesh, oU, UU));
-            const qU = UU.pickedMesh._getActionManagerForTrigger(6);
-            yU.aZ && qU && qU.processTrigger(6, pU.CreateNew(UU.pickedMesh, oU, UU))
-          }
-        } else if (!yU.ignore)
-          for (const RU of qU._pointerUpStage) UU = RU.action(this._unTranslatedPointerX, this._unTranslatedPointerY, UU, oU, yU.aZ);
-        if (this._pickedDownMesh && this._pickedDownMesh !== this._pickedUpMesh) {
-          const UU = this._pickedDownMesh._getActionManagerForTrigger(16);
-          UU && UU.processTrigger(16, pU.CreateNew(this._pickedDownMesh, oU))
-        }
-        if (!yU.ignore) {
-          const RU = new sU.g(sU.b.POINTERUP, oU, UU);
-          if (this._setRayOnPointerInfo(UU, oU), qU.onPointerObservable.notifyObservers(RU, sU.b.POINTERUP), qU.onPointerUp && qU.onPointerUp(oU, UU, sU.b.POINTERUP), !yU.hasSwiped && !this._skipPointerTap && !this._isMultiTouchGesture) {
-            let RU = 0;
-            if (yU.singleClick ? RU = sU.b.POINTERTAP : yU.aZ && (RU = sU.b.POINTERDOUBLETAP), RU) {
-              const yU = new sU.g(RU, oU, UU);
-              qU.onPointerObservable.hasObservers() && qU.onPointerObservable.hasSpecificMask(RU) && qU.onPointerObservable.notifyObservers(yU, RU)
+            const xU = {
+                samplingModes: pU,
+                generateMipMaps: uU[0].generateMipMaps,
+                generateDepthBuffer: this._generateDepthBuffer,
+                generateStencilBuffer: this._generateStencilBuffer,
+                generateDepthTexture: FU,
+                depthTextureFormat: aU,
+                types: nU,
+                formats: NU,
+                BdU: tU,
+                targetTypes: dU,
+                faceIndex: AU,
+                layerIndex: oU,
+                layerCounts: WU,
+                label: this.label
+              },
+              LU = {
+                width: this.width,
+                height: this.height,
+                depth: this.depth
+              };
+            UU = this._engine.createMultipleRenderTarget(LU, xU);
+            for (let eU = 0; eU < tU; ++eU) {
+              if (-1 !== dU[eU]) continue;
+              const FU = KU[uU[eU].uniqueId];
+              UU.setTexture(UU.textures[FU], eU)
             }
           }
+        } else {
+          const uU = {};
+          if (uU.generateDepthBuffer = this._generateDepthBuffer, uU.generateMipMaps = this.texture?.generateMipMaps ?? !1, uU.generateStencilBuffer = this._generateStencilBuffer, uU.samplingMode = this.texture?.samplingMode, uU.type = this.texture?.type, uU.format = this.texture?.format, uU.noColorAttachment = !this._textures, uU.label = this.label, this.isCube) UU = this._engine.createRenderTargetCubeTexture(this.width, uU);
+          else {
+            const FU = {
+              width: this.width,
+              height: this.height,
+              layers: this.is2DArray || this.is3D ? this.texture?.depth : void 0
+            };
+            UU = this._engine.createRenderTargetTexture(FU, uU)
+          }
+          UU.texture && (UU.texture.isReady = !0)
         }
-      }
-      isPointerCaptured() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._pointerCaptures[UU]
-      }
-      attachControl() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const RU = this._scene,
-          DU = RU.Ep();
-        qU || (qU = DU.getInputElement()), this._alreadyAttached && this.detachControl(), qU && (this._alreadyAttachedTo = qU), this._deviceSourceManager = new LU(DU), this._initActionManager = UU => {
-          if (!this._meshPickProceed) {
-            const oU = RU.skipPointerUpPicking || 0 === RU._registeredActions && !this._checkForPicking() && !RU.onPointerUp ? null : RU.OP(this._unTranslatedPointerX, this._unTranslatedPointerY, RU.pointerUpPredicate, RU.pointerUpFastCheck, RU.cameraToUseForPointers, RU.pointerUpTrianglePredicate);
-            this._currentPickResult = oU, oU && (UU = oU.hit && oU.pickedMesh ? oU.pickedMesh._getActionManagerForTrigger() : null), this._meshPickProceed = !0
-          }
-          return UU
-        }, this._delayedSimpleClick = (UU, oU, yU) => {
-          if ((Date.now() - this._previousStartingPointerTime > jU.DoubleClickDelay && !this._doubleClickOccured || UU !== this._previousButtonPressed) && (this._doubleClickOccured = !1, oU.singleClick = !0, oU.ignore = !1, this._delayedClicks[UU])) {
-            const oU = this._delayedClicks[UU].evt,
-              yU = sU.b.POINTERTAP,
-              qU = new sU.g(yU, oU, this._currentPickResult);
-            RU.onPointerObservable.hasObservers() && RU.onPointerObservable.hasSpecificMask(yU) && RU.onPointerObservable.notifyObservers(qU, yU), this._delayedClicks[UU] = null
-          }
-        }, this._initClickEvent = (UU, oU, yU, qU) => {
-          const RU = new BU;
-          this._currentPickResult = null;
-          let DU = null,
-            VU = UU.hasSpecificMask(sU.b.POINTERPICK) || oU.hasSpecificMask(sU.b.POINTERPICK) || UU.hasSpecificMask(sU.b.POINTERTAP) || oU.hasSpecificMask(sU.b.POINTERTAP) || UU.hasSpecificMask(sU.b.POINTERDOUBLETAP) || oU.hasSpecificMask(sU.b.POINTERDOUBLETAP);
-          !VU && rU && (DU = this._initActionManager(DU, RU), DU && (VU = DU.hasPickTriggers));
-          let kU = !1;
-          if (VU = VU && !this._isMultiTouchGesture, VU) {
-            const VU = yU.button;
-            if (RU.hasSwiped = this._isPointerSwiping(), !RU.hasSwiped) {
-              let MU = !jU.ExclusiveDoubleClickMode;
-              if (MU || (MU = !UU.hasSpecificMask(sU.b.POINTERDOUBLETAP) && !oU.hasSpecificMask(sU.b.POINTERDOUBLETAP), MU && !rU.HasSpecificTrigger(6) && (DU = this._initActionManager(DU, RU), DU && (MU = !DU.hasSpecificTrigger(6)))), MU)(Date.now() - this._previousStartingPointerTime > jU.DoubleClickDelay || VU !== this._previousButtonPressed) && (RU.singleClick = !0, qU(RU, this._currentPickResult), kU = !0);
-              else {
-                const UU = {
-                  evt: yU,
-                  clickInfo: RU,
-                  timeoutId: window.setTimeout(this._delayedSimpleClick.bind(this, VU, RU, qU), jU.DoubleClickDelay)
-                };
-                this._delayedClicks[VU] = UU
-              }
-              let ZU = UU.hasSpecificMask(sU.b.POINTERDOUBLETAP) || oU.hasSpecificMask(sU.b.POINTERDOUBLETAP);
-              !ZU && rU.HasSpecificTrigger(6) && (DU = this._initActionManager(DU, RU), DU && (ZU = DU.hasSpecificTrigger(6))), ZU && (VU === this._previousButtonPressed && Date.now() - this._previousStartingPointerTime < jU.DoubleClickDelay && !this._doubleClickOccured ? (RU.hasSwiped || this._isPointerSwiping() ? (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = VU, jU.ExclusiveDoubleClickMode ? (this._delayedClicks[VU] && (clearTimeout(this._delayedClicks[VU]?.timeoutId), this._delayedClicks[VU] = null), qU(RU, this._previousPickResult)) : qU(RU, this._currentPickResult)) : (this._previousStartingPointerTime = 0, this._doubleClickOccured = !0, RU.aZ = !0, RU.ignore = !1, jU.ExclusiveDoubleClickMode && this._delayedClicks[VU] && (clearTimeout(this._delayedClicks[VU]?.timeoutId), this._delayedClicks[VU] = null), qU(RU, this._currentPickResult)), kU = !0) : (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = VU))
-            }
-          }
-          kU || qU(RU, this._currentPickResult)
-        }, this._onPointerMove = UU => {
-          if (this._updatePointerPosition(UU), this._latestPointerMoveEvents.set(UU.pointerId, {
-              event: UU,
-              pointerX: this._pointerX,
-              pointerY: this._pointerY,
-              unTranslatedPointerX: this._unTranslatedPointerX,
-              unTranslatedPointerY: this._unTranslatedPointerY
-            }), this._isSwiping || -1 === this._swipeButtonPressed || (this._isSwiping = Math.abs(this._startingPointerPosition.x - this._pointerX) > jU.DragMovementThreshold || Math.abs(this._startingPointerPosition.y - this._pointerY) > jU.DragMovementThreshold), DU.isPointerLock && DU._verifyPointerLock(), this._checkPrePointerObservable(null, UU, UU.inputIndex >= OU.MouseWheelX && UU.inputIndex <= OU.MouseWheelZ ? sU.b.POINTERWHEEL : sU.b.POINTERMOVE)) return;
-          if (!RU.cameraToUseForPointers && !RU.activeCamera) return;
-          if (RU.skipPointerMovePicking) return void this._processPointerMove(new PU.d, UU);
-          this._ensurePointerMovePredicate();
-          const oU = RU._registeredActions > 0 || RU.constantlyUpdateMeshUnderPointer ? this._pickMove(UU) : null;
-          this._processPointerMove(oU, UU)
-        }, this._onPointerDown = UU => {
-          const oU = this._activePointerIds.indexOf(-1);
-          if (-1 === oU ? this._activePointerIds.push(UU.pointerId) : this._activePointerIds[oU] = UU.pointerId, this._activePointerIdsCount++, this._pickedDownMesh = null, this._meshPickProceed = !1, jU.ExclusiveDoubleClickMode)
-            for (let qU = 0; qU < this._delayedClicks.length; qU++)
-              if (this._delayedClicks[qU])
-                if (UU.button === qU) clearTimeout(this._delayedClicks[qU]?.timeoutId);
-                else {
-                  const UU = this._delayedClicks[qU].clickInfo;
-                  this._doubleClickOccured = !1, UU.singleClick = !0, UU.ignore = !1;
-                  const oU = this._delayedClicks[qU].evt,
-                    yU = sU.b.POINTERTAP,
-                    DU = new sU.g(yU, oU, this._currentPickResult);
-                  RU.onPointerObservable.hasObservers() && RU.onPointerObservable.hasSpecificMask(yU) && RU.onPointerObservable.notifyObservers(DU, yU), this._delayedClicks[qU] = null
-                } if (this._updatePointerPosition(UU), -1 === this._swipeButtonPressed && (this._swipeButtonPressed = UU.button), RU.preventDefaultOnPointerDown && qU && (UU.preventDefault(), qU.focus()), this._startingPointerPosition.x = this._pointerX, this._startingPointerPosition.y = this._pointerY, this._startingPointerTime = Date.now(), this._checkPrePointerObservable(null, UU, sU.b.POINTERDOWN)) return;
-          if (!RU.cameraToUseForPointers && !RU.activeCamera) return;
-          let yU;
-          this._pointerCaptures[UU.pointerId] = !0, RU.pointerDownPredicate || (RU.pointerDownPredicate = UU => UU.ZC && UU.isVisible && UU.isReady() && UU.isEnabled() && (!RU.cameraToUseForPointers || 0 !== (RU.cameraToUseForPointers.layerMask & UU.layerMask))), this._pickedDownMesh = null, yU = RU.skipPointerDownPicking || 0 === RU._registeredActions && !this._checkForPicking() && !RU.onPointerDown ? new PU.d : RU.OP(this._unTranslatedPointerX, this._unTranslatedPointerY, RU.pointerDownPredicate, RU.pointerDownFastCheck, RU.cameraToUseForPointers, RU.pointerDownTrianglePredicate), this._processPointerDown(yU, UU)
-        }, this._onPointerUp = UU => {
-          const oU = this._activePointerIds.indexOf(UU.pointerId); - 1 !== oU && (this._activePointerIds[oU] = -1, this._activePointerIdsCount--, "touch" === UU.pointerType && this._latestPointerMoveEvents.delete(UU.pointerId), this._pickedUpMesh = null, this._meshPickProceed = !1, this._updatePointerPosition(UU), RU.preventDefaultOnPointerUp && qU && (UU.preventDefault(), qU.focus()), this._initClickEvent(RU.onPrePointerObservable, RU.onPointerObservable, UU, ((oU, yU) => {
-            if (RU.onPrePointerObservable.hasObservers() && (this._skipPointerTap = !1, !oU.ignore)) {
-              if (this._checkPrePointerObservable(null, UU, sU.b.POINTERUP)) return this._swipeButtonPressed === UU.button && (this._isSwiping = !1, this._swipeButtonPressed = -1), void(0 === UU.buttons && (this._pointerCaptures[UU.pointerId] = !1));
-              oU.hasSwiped || (oU.singleClick && RU.onPrePointerObservable.hasSpecificMask(sU.b.POINTERTAP) && this._checkPrePointerObservable(null, UU, sU.b.POINTERTAP) && (this._skipPointerTap = !0), oU.aZ && RU.onPrePointerObservable.hasSpecificMask(sU.b.POINTERDOUBLETAP) && this._checkPrePointerObservable(null, UU, sU.b.POINTERDOUBLETAP) && (this._skipPointerTap = !0))
-            }
-            this._pointerCaptures[UU.pointerId] ? (0 === UU.buttons && (this._pointerCaptures[UU.pointerId] = !1), (RU.cameraToUseForPointers || RU.activeCamera) && (RU.pointerUpPredicate || (RU.pointerUpPredicate = UU => UU.ZC && UU.isVisible && UU.isReady() && UU.isEnabled() && (!RU.cameraToUseForPointers || 0 !== (RU.cameraToUseForPointers.layerMask & UU.layerMask))), !this._meshPickProceed && (rU && rU.HasTriggers || this._checkForPicking() || RU.onPointerUp) && this._initActionManager(null, oU), yU || (yU = this._currentPickResult), this._processPointerUp(yU, UU, oU), this._previousPickResult = this._currentPickResult, this._swipeButtonPressed === UU.button && (this._isSwiping = !1, this._swipeButtonPressed = -1))) : this._swipeButtonPressed === UU.button && (this._isSwiping = !1, this._swipeButtonPressed = -1)
-          })))
-        }, this._onKeyDown = UU => {
-          const oU = HU.e.KEYDOWN;
-          if (RU.onPreKeyboardObservable.hasObservers()) {
-            const yU = new HU.i(oU, UU);
-            if (RU.onPreKeyboardObservable.notifyObservers(yU, oU), yU.skipOnKeyboardObservable) return
-          }
-          if (RU.onKeyboardObservable.hasObservers()) {
-            const yU = new HU.k(oU, UU);
-            RU.onKeyboardObservable.notifyObservers(yU, oU)
-          }
-          RU.actionManager && RU.actionManager.processTrigger(14, pU.CreateNewFromScene(RU, UU))
-        }, this._onKeyUp = UU => {
-          const oU = HU.e.KEYUP;
-          if (RU.onPreKeyboardObservable.hasObservers()) {
-            const yU = new HU.i(oU, UU);
-            if (RU.onPreKeyboardObservable.notifyObservers(yU, oU), yU.skipOnKeyboardObservable) return
-          }
-          if (RU.onKeyboardObservable.hasObservers()) {
-            const yU = new HU.k(oU, UU);
-            RU.onKeyboardObservable.notifyObservers(yU, oU)
-          }
-          RU.actionManager && RU.actionManager.processTrigger(15, pU.CreateNewFromScene(RU, UU))
-        }, this._deviceSourceManager.onDeviceConnectedObservable.add((qU => {
-          qU.deviceType === aU.Mouse ? qU.onInputChangedObservable.add((RU => {
-            this._originMouseEvent = RU, RU.inputIndex === OU.LeftClick || RU.inputIndex === OU.MiddleClick || RU.inputIndex === OU.RightClick || RU.inputIndex === OU.BrowserBack || RU.inputIndex === OU.BrowserForward ? oU && 1 === qU.getInput(RU.inputIndex) ? this._onPointerDown(RU) : UU && 0 === qU.getInput(RU.inputIndex) && this._onPointerUp(RU) : yU && (RU.inputIndex === OU.Move ? this._onPointerMove(RU) : RU.inputIndex !== OU.MouseWheelX && RU.inputIndex !== OU.MouseWheelY && RU.inputIndex !== OU.MouseWheelZ || this._onPointerMove(RU))
-          })) : qU.deviceType === aU.Touch ? qU.onInputChangedObservable.add((RU => {
-            RU.inputIndex === OU.LeftClick && (oU && 1 === qU.getInput(RU.inputIndex) ? (this._onPointerDown(RU), this._activePointerIdsCount > 1 && (this._isMultiTouchGesture = !0)) : UU && 0 === qU.getInput(RU.inputIndex) && (this._onPointerUp(RU), 0 === this._activePointerIdsCount && (this._isMultiTouchGesture = !1))), yU && RU.inputIndex === OU.Move && this._onPointerMove(RU)
-          })) : qU.deviceType === aU.Keyboard && qU.onInputChangedObservable.add((UU => {
-            "keydown" === UU.type ? this._onKeyDown(UU) : "keyup" === UU.type && this._onKeyUp(UU)
-          }))
-        })), this._alreadyAttached = !0
-      }
-      detachControl() {
-        this._alreadyAttached && (this._deviceSourceManager.dispose(), this._deviceSourceManager = null, this._alreadyAttachedTo && !this._scene.doNotHandleCursors && (this._alreadyAttachedTo.style.cursor = this._scene.defaultCursor), this._alreadyAttached = !1, this._alreadyAttachedTo = null, this._latestPointerMoveEvents.clear())
-      }
-      setPointerOverMesh(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          yU = arguments.length > 2 ? arguments[2] : void 0,
-          qU = arguments.length > 3 ? arguments[3] : void 0;
-        if (this._meshUnderPointerId[oU] === UU && (!UU || !UU._internalAbstractMeshDataInfo._pointerOverDisableMeshTesting)) return;
-        const RU = this._meshUnderPointerId[oU];
-        let DU;
-        RU && (DU = RU._getActionManagerForTrigger(10), DU && DU.processTrigger(10, new pU(RU, this._pointerX, this._pointerY, UU, qU, {
-          pointerId: oU
-        }))), UU ? (this._meshUnderPointerId[oU] = UU, this._pointerOverMesh = UU, DU = UU._getActionManagerForTrigger(9), DU && DU.processTrigger(9, new pU(UU, this._pointerX, this._pointerY, UU, qU, {
-          pointerId: oU,
-          pickResult: yU
-        }))) : (delete this._meshUnderPointerId[oU], this._pointerOverMesh = null), this._scene.onMeshUnderPointerUpdatedObservable.hasObservers() && this._scene.onMeshUnderPointerUpdatedObservable.notifyObservers({
-          mesh: UU,
-          pointerId: oU
-        })
-      }
-      getPointerOverMesh() {
-        return this.meshUnderPointer
-      }
-      _invalidateMesh(UU) {
-        this._pointerOverMesh === UU && (this._pointerOverMesh = null), this._pickedDownMesh === UU && (this._pickedDownMesh = null), this._pickedUpMesh === UU && (this._pickedUpMesh = null);
-        for (const oU in this._meshUnderPointerId) this._meshUnderPointerId[oU] === UU && delete this._meshUnderPointerId[oU]
-      }
-    }
-    jU.DragMovementThreshold = 10, jU.LongPressDelay = 500, jU.DoubleClickDelay = 300, jU.ExclusiveDoubleClickMode = !1;
-    var SU = yU(43340),
-      dU = yU(40088),
-      uU = yU(40653);
-    class XU {
-      static get UniqueId() {
-        const UU = this._UniqueIdCounter;
-        return this._UniqueIdCounter++, UU
-      }
-    }
-    XU._UniqueIdCounter = 1;
-    var EU = yU(43432),
-      WU = yU(43571),
-      cU = yU(39985);
-    class iU {
-      constructor() {
-        this.pointerDownFastCheck = !1, this.pointerUpFastCheck = !1, this.pointerMoveFastCheck = !1, this.skipPointerMovePicking = !1, this.skipPointerDownPicking = !1, this.skipPointerUpPicking = !1
-      }
-    }
-    var fU, Uo, oo, yo, qo, Ro, Do, Vo, ko, Mo, Zo, no, To, ho, Po, po, mo, Co, wo, Ko, Fo, eo, so, ro, ao, Oo, Jo, Go, Yo, Qo, Ao, Ho, bo, xo, No, zo, vo, to, go, Lo, Io, Bo, jo, So, uo, Xo, Eo, Wo, co, io, fo, Uy, oy, yy = yU(41680),
-      qy = yU(40021);
-    const Ry = new nU.u,
-      Dy = new nU.u;
-    var Vy;
-    ! function(UU) {
-      UU[UU.BackwardCompatible = 0] = "BackwardCompatible", UU[UU.Intermediate = 1] = "Intermediate", UU[UU.Aggressive = 2] = "Aggressive"
-    }(Vy || (Vy = {}));
-    class ky {
-      static DefaultMaterialFactory(UU) {
-        throw (0, lU.k)("StandardMaterial")
-      }
-      static CollisionCoordinatorFactory() {
-        throw (0, lU.k)("DefaultCollisionCoordinator")
-      }
-      get clearColor() {
-        return this._clearColor
-      }
-      set clearColor(UU) {
-        UU !== this._clearColor && (this._clearColor = UU, this.onClearColorChangedObservable.notifyObservers(this._clearColor))
-      }
-      get imageProcessingConfiguration() {
-        return this._imageProcessingConfiguration
-      }
-      get performancePriority() {
-        return this._performancePriority
-      }
-      set performancePriority(UU) {
-        if (UU !== this._performancePriority) {
-          switch (this._performancePriority = UU, UU) {
-            case 0:
-              this.skipFrustumClipping = !1, this._renderingManager.maintainStateBetweenFrames = !1, this.skipPointerMovePicking = !1, this.autoClear = !0;
-              break;
-            case 1:
-              this.skipFrustumClipping = !1, this._renderingManager.maintainStateBetweenFrames = !1, this.skipPointerMovePicking = !0, this.autoClear = !1;
-              break;
-            case 2:
-              this.skipFrustumClipping = !0, this._renderingManager.maintainStateBetweenFrames = !0, this.skipPointerMovePicking = !0, this.autoClear = !1
-          }
-          this.onScenePerformancePriorityChangedObservable.notifyObservers(UU)
-        }
-      }
-      set forceWireframe(UU) {
-        this._forceWireframe !== UU && (this._forceWireframe = UU, this.markAllMaterialsAsDirty(16))
-      }
-      get forceWireframe() {
-        return this._forceWireframe
-      }
-      set skipFrustumClipping(UU) {
-        this._skipFrustumClipping !== UU && (this._skipFrustumClipping = UU)
-      }
-      get skipFrustumClipping() {
-        return this._skipFrustumClipping
-      }
-      set forcePointsCloud(UU) {
-        this._forcePointsCloud !== UU && (this._forcePointsCloud = UU, this.markAllMaterialsAsDirty(16))
-      }
-      get forcePointsCloud() {
-        return this._forcePointsCloud
-      }
-      get environmentTexture() {
-        return this._environmentTexture
-      }
-      set environmentTexture(UU) {
-        this._environmentTexture !== UU && (this._environmentTexture = UU, this.onEnvironmentTextureChangedObservable.notifyObservers(UU), this.markAllMaterialsAsDirty(1))
-      }
-      getNodes() {
-        let UU = [];
-        UU = UU.concat(this.meshes), UU = UU.concat(this.lights), UU = UU.concat(this.cameras), UU = UU.concat(this.transformNodes);
-        for (const oU of this.skeletons) UU = UU.concat(oU.bones);
         return UU
       }
-      get animationPropertiesOverride() {
-        return this._animationPropertiesOverride
-      }
-      set animationPropertiesOverride(UU) {
-        this._animationPropertiesOverride = UU
-      }
-      set onDispose(UU) {
-        this._onDisposeObserver && this.fW.remove(this._onDisposeObserver), this._onDisposeObserver = this.fW.add(UU)
-      }
-      set beforeRender(UU) {
-        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), UU && (this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(UU))
-      }
-      set afterRender(UU) {
-        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), UU && (this._onAfterRenderObserver = this.onAfterRenderObservable.add(UU))
-      }
-      set beforeCameraRender(UU) {
-        this._onBeforeCameraRenderObserver && this.onBeforeCameraRenderObservable.remove(this._onBeforeCameraRenderObserver), this._onBeforeCameraRenderObserver = this.onBeforeCameraRenderObservable.add(UU)
-      }
-      set afterCameraRender(UU) {
-        this._onAfterCameraRenderObserver && this.onAfterCameraRenderObservable.remove(this._onAfterCameraRenderObserver), this._onAfterCameraRenderObserver = this.onAfterCameraRenderObservable.add(UU)
-      }
-      get pointerDownPredicate() {
-        return this._pointerPickingConfiguration.pointerDownPredicate
-      }
-      set pointerDownPredicate(UU) {
-        this._pointerPickingConfiguration.pointerDownPredicate = UU
-      }
-      get pointerUpPredicate() {
-        return this._pointerPickingConfiguration.pointerUpPredicate
-      }
-      set pointerUpPredicate(UU) {
-        this._pointerPickingConfiguration.pointerUpPredicate = UU
-      }
-      get pointerMovePredicate() {
-        return this._pointerPickingConfiguration.pointerMovePredicate
-      }
-      set pointerMovePredicate(UU) {
-        this._pointerPickingConfiguration.pointerMovePredicate = UU
-      }
-      get pointerDownFastCheck() {
-        return this._pointerPickingConfiguration.pointerDownFastCheck
-      }
-      set pointerDownFastCheck(UU) {
-        this._pointerPickingConfiguration.pointerDownFastCheck = UU
-      }
-      get pointerUpFastCheck() {
-        return this._pointerPickingConfiguration.pointerUpFastCheck
-      }
-      set pointerUpFastCheck(UU) {
-        this._pointerPickingConfiguration.pointerUpFastCheck = UU
-      }
-      get pointerMoveFastCheck() {
-        return this._pointerPickingConfiguration.pointerMoveFastCheck
-      }
-      set pointerMoveFastCheck(UU) {
-        this._pointerPickingConfiguration.pointerMoveFastCheck = UU
-      }
-      get skipPointerMovePicking() {
-        return this._pointerPickingConfiguration.skipPointerMovePicking
-      }
-      set skipPointerMovePicking(UU) {
-        this._pointerPickingConfiguration.skipPointerMovePicking = UU
-      }
-      get skipPointerDownPicking() {
-        return this._pointerPickingConfiguration.skipPointerDownPicking
-      }
-      set skipPointerDownPicking(UU) {
-        this._pointerPickingConfiguration.skipPointerDownPicking = UU
-      }
-      get skipPointerUpPicking() {
-        return this._pointerPickingConfiguration.skipPointerUpPicking
-      }
-      set skipPointerUpPicking(UU) {
-        this._pointerPickingConfiguration.skipPointerUpPicking = UU
-      }
-      get unTranslatedPointer() {
-        return this._inputManager.unTranslatedPointer
-      }
-      static get DragMovementThreshold() {
-        return jU.DragMovementThreshold
-      }
-      static set DragMovementThreshold(UU) {
-        jU.DragMovementThreshold = UU
-      }
-      static get LongPressDelay() {
-        return jU.LongPressDelay
-      }
-      static set LongPressDelay(UU) {
-        jU.LongPressDelay = UU
-      }
-      static get DoubleClickDelay() {
-        return jU.DoubleClickDelay
-      }
-      static set DoubleClickDelay(UU) {
-        jU.DoubleClickDelay = UU
-      }
-      static get ExclusiveDoubleClickMode() {
-        return jU.ExclusiveDoubleClickMode
-      }
-      static set ExclusiveDoubleClickMode(UU) {
-        jU.ExclusiveDoubleClickMode = UU
-      }
-      get _eyePosition() {
-        return this._forcedViewPosition ?? this.activeCamera?.globalPosition ?? nU.q.ZeroReadOnly
-      }
-      bindEyePosition(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vEyePosition",
-          yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const qU = this._eyePosition,
-          RU = this.useRightHandedSystem === (null != this._mirroredCameraPosition),
-          DU = this.floatingOriginOffset,
-          VU = Ry.set(qU.x, qU.y, qU.z, RU ? -1 : 1),
-          kU = VU.subtractFromFloatsToRef(DU.x, DU.y, DU.z, 0, Dy);
-        return UU && (yU ? UU.setFloat3(oU, kU.x, kU.y, kU.z) : UU.setVector4(oU, kU)), VU
-      }
-      finalizeSceneUbo() {
-        const UU = this.getSceneUniformBuffer(),
-          oU = this.bindEyePosition(null),
-          yU = this.floatingOriginOffset;
-        return UU.updateFloat4("vEyePosition", oU.x - yU.x, oU.y - yU.y, oU.z - yU.z, oU.w), UU.update(), UU
-      }
-      set useRightHandedSystem(UU) {
-        this._useRightHandedSystem !== UU && (this._useRightHandedSystem = UU, this.markAllMaterialsAsDirty(16))
-      }
-      get useRightHandedSystem() {
-        return this._useRightHandedSystem
-      }
-      setStepId(UU) {
-        this._currentStepId = UU
-      }
-      getStepId() {
-        return this._currentStepId
-      }
-      getInternalStep() {
-        return this._currentInternalStep
-      }
-      set fogEnabled(UU) {
-        this._fogEnabled !== UU && (this._fogEnabled = UU, this.markAllMaterialsAsDirty(16))
-      }
-      get fogEnabled() {
-        return this._fogEnabled
-      }
-      set fogMode(UU) {
-        this._fogMode !== UU && (this._fogMode = UU, this.markAllMaterialsAsDirty(16))
-      }
-      get fogMode() {
-        return this._fogMode
-      }
-      get prePass() {
-        return !!this.prePassRenderer && this.prePassRenderer.defaultRT.enabled
-      }
-      set shadowsEnabled(UU) {
-        this._shadowsEnabled !== UU && (this._shadowsEnabled = UU, this.markAllMaterialsAsDirty(2))
-      }
-      get shadowsEnabled() {
-        return this._shadowsEnabled
-      }
-      set lightsEnabled(UU) {
-        this._lightsEnabled !== UU && (this._lightsEnabled = UU, this.markAllMaterialsAsDirty(2))
-      }
-      get lightsEnabled() {
-        return this._lightsEnabled
-      }
-      get activeCameras() {
-        return this._activeCameras
-      }
-      set activeCameras(UU) {
-        this._unObserveActiveCameras && (this._unObserveActiveCameras(), this._unObserveActiveCameras = null), UU && (this._unObserveActiveCameras = (0, cU.k)(UU, (() => {
-          this.onActiveCamerasChanged.notifyObservers(this)
-        }))), this._activeCameras = UU
-      }
-      get activeCamera() {
-        return this._activeCamera
-      }
-      set activeCamera(UU) {
-        UU !== this._activeCamera && (this._activeCamera = UU, this.onActiveCameraChanged.notifyObservers(this))
-      }
-      get _hasDefaultMaterial() {
-        return ky.DefaultMaterialFactory !== ky._OriginalDefaultMaterialFactory
-      }
-      get defaultMaterial() {
-        return this._defaultMaterial || (this._defaultMaterial = ky.DefaultMaterialFactory(this)), this._defaultMaterial
-      }
-      set defaultMaterial(UU) {
-        this._defaultMaterial = UU
-      }
-      set texturesEnabled(UU) {
-        this._texturesEnabled !== UU && (this._texturesEnabled = UU, this.markAllMaterialsAsDirty(1))
-      }
-      get texturesEnabled() {
-        return this._texturesEnabled
-      }
-      get frameGraph() {
-        return this._frameGraph
-      }
-      set frameGraph(UU) {
-        if (this._frameGraph) return this._frameGraph = UU, void(UU || (this.customRenderFunction = this._currentCustomRenderFunction));
-        this._frameGraph = UU, UU && (this._currentCustomRenderFunction = this.customRenderFunction, this.customRenderFunction = this._renderWithFrameGraph, this.activeCamera = null)
-      }
-      set skeletonsEnabled(UU) {
-        this._skeletonsEnabled !== UU && (this._skeletonsEnabled = UU, this.markAllMaterialsAsDirty(8))
-      }
-      get skeletonsEnabled() {
-        return this._skeletonsEnabled
-      }
-      get collisionCoordinator() {
-        return this._collisionCoordinator || (this._collisionCoordinator = ky.CollisionCoordinatorFactory(), this._collisionCoordinator.init(this)), this._collisionCoordinator
-      }
-      get renderingManager() {
-        return this._renderingManager
-      }
-      get frustumPlanes() {
-        return this._frustumPlanes
-      }
-      _registerTransientComponents() {
-        if (this._transientComponents.length > 0) {
-          for (const UU of this._transientComponents) UU.register();
-          this._transientComponents.length = 0
+      _swapRenderTargetWrapper(UU) {
+        if (this._textures && UU._textures)
+          for (let uU = 0; uU < this._textures.length; ++uU) this._textures[uU]._swapAndDie(UU._textures[uU], !1), UU._textures[uU].isReady = !0;
+        this._depthStencilTexture && UU._depthStencilTexture && (this._depthStencilTexture._swapAndDie(UU._depthStencilTexture), UU._depthStencilTexture.isReady = !0), this._textures = null, this._depthStencilTexture = null
+      }
+      _rebuild() {
+        const UU = this._cloneRenderTargetWrapper();
+        if (UU) {
+          if (this._depthStencilTexture) {
+            const uU = this._depthStencilTexture.samplingMode,
+              FU = this._depthStencilTexture.format,
+              tU = 2 === uU || 3 === uU || 11 === uU;
+            UU.createDepthStencilTexture(this._depthStencilTexture._comparisonFunction, tU, this._depthStencilTextureWithStencil, this._depthStencilTexture.samples, FU, this._depthStencilTextureLabel)
+          }
+          this.samples > 1 && UU.setSamples(this.samples), UU._swapRenderTargetWrapper(this), UU.dispose()
         }
       }
-      KVU(UU) {
-        this._components.push(UU), this._transientComponents.push(UU);
-        const oU = UU;
-        oU.addFromContainer && oU.serialize && this._serializableComponents.push(oU)
+      releaseTextures() {
+        if (this._textures)
+          for (let UU = 0; UU < this._textures.length; ++UU) this._textures[UU].dispose();
+        this._textures = null
       }
-      _getComponent(UU) {
-        for (const oU of this._components)
-          if (oU.name === UU) return oU;
-        return null
+      dispose() {
+        arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (this._depthStencilTexture?.dispose(), this._depthStencilTexture = null, this.releaseTextures()), this._engine._releaseRenderTargetWrapper(this)
       }
-      get uniqueId() {
-        return this._uniqueId
+    }
+  },
+  44199: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU
+    });
+    class tU {
+      static get ForceFullSceneLoadingForIncremental() {
+        return tU._ForceFullSceneLoadingForIncremental
       }
-      constructor(UU, oU) {
-        this._inputManager = new jU(this), this.cameraToUseForPointers = null, this._isScene = !0, this._blockEntityCollection = !1, this.autoClear = !0, this.autoClearDepthAndStencil = !0, this._clearColor = new dU.e(.2, .2, .3, 1), this.onClearColorChangedObservable = new VU.e, this.ambientColor = new dU.d(0, 0, 0), this.environmentIntensity = 1, this.iblIntensity = 1, this._performancePriority = 0, this.onScenePerformancePriorityChangedObservable = new VU.e, this._forceWireframe = !1, this._skipFrustumClipping = !1, this._forcePointsCloud = !1, this.rootNodes = [], this.cameras = [], this.lights = [], this.meshes = [], this.skeletons = [], this.TY = [], this.animations = [], this.animationGroups = [], this.multiMaterials = [], this.materials = [], this.morphTargetManagers = [], this.geometries = [], this.transformNodes = [], this.actionManagers = [], this.objectRenderers = [], this.textures = [], this._environmentTexture = null, this.postProcesses = [], this.effectLayers = [], this.sounds = null, this.layers = [], this.lensFlareSystems = [], this.proceduralTextures = [], this.animationsEnabled = !0, this._animationPropertiesOverride = null, this.useConstantAnimationDeltaTime = !1, this.constantlyUpdateMeshUnderPointer = !1, this.hoverCursor = "pointer", this.defaultCursor = "", this.doNotHandleCursors = !1, this.preventDefaultOnPointerDown = !0, this.preventDefaultOnPointerUp = !0, this.metadata = null, this.reservedDataStore = null, this.disableOfflineSupportExceptionRules = [], this.fW = new VU.e, this._onDisposeObserver = null, this.onBeforeRenderObservable = new VU.e, this._onBeforeRenderObserver = null, this.onAfterRenderObservable = new VU.e, this.onAfterRenderCameraObservable = new VU.e, this._onAfterRenderObserver = null, this.onBeforeAnimationsObservable = new VU.e, this.onAfterAnimationsObservable = new VU.e, this.onBeforeDrawPhaseObservable = new VU.e, this.onAfterDrawPhaseObservable = new VU.e, this.onReadyObservable = new VU.e, this.onBeforeCameraRenderObservable = new VU.e, this._onBeforeCameraRenderObserver = null, this.onAfterCameraRenderObservable = new VU.e, this._onAfterCameraRenderObserver = null, this.onBeforeActiveMeshesEvaluationObservable = new VU.e, this.onAfterActiveMeshesEvaluationObservable = new VU.e, this.onBeforeParticlesRenderingObservable = new VU.e, this.onAfterParticlesRenderingObservable = new VU.e, this.onDataLoadedObservable = new VU.e, this.onNewCameraAddedObservable = new VU.e, this.onCameraRemovedObservable = new VU.e, this.onNewLightAddedObservable = new VU.e, this.onLightRemovedObservable = new VU.e, this.onNewGeometryAddedObservable = new VU.e, this.onGeometryRemovedObservable = new VU.e, this.onNewTransformNodeAddedObservable = new VU.e, this.onTransformNodeRemovedObservable = new VU.e, this.onNewMeshAddedObservable = new VU.e, this.onMeshRemovedObservable = new VU.e, this.onNewSkeletonAddedObservable = new VU.e, this.onSkeletonRemovedObservable = new VU.e, this.onNewParticleSystemAddedObservable = new VU.e, this.onParticleSystemRemovedObservable = new VU.e, this.onNewAnimationGroupAddedObservable = new VU.e, this.onAnimationGroupRemovedObservable = new VU.e, this.onNewMaterialAddedObservable = new VU.e, this.onNewMultiMaterialAddedObservable = new VU.e, this.onMaterialRemovedObservable = new VU.e, this.onMultiMaterialRemovedObservable = new VU.e, this.onNewTextureAddedObservable = new VU.e, this.onTextureRemovedObservable = new VU.e, this.onNewFrameGraphAddedObservable = new VU.e, this.onFrameGraphRemovedObservable = new VU.e, this.onNewObjectRendererAddedObservable = new VU.e, this.onObjectRendererRemovedObservable = new VU.e, this.onNewPostProcessAddedObservable = new VU.e, this.onPostProcessRemovedObservable = new VU.e, this.onNewEffectLayerAddedObservable = new VU.e, this.onEffectLayerRemovedObservable = new VU.e, this.onBeforeRenderTargetsRenderObservable = new VU.e, this.onAfterRenderTargetsRenderObservable = new VU.e, this.onBeforeStepObservable = new VU.e, this.onAfterStepObservable = new VU.e, this.onActiveCameraChanged = new VU.e, this.onActiveCamerasChanged = new VU.e, this.onBeforeRenderingGroupObservable = new VU.e, this.onAfterRenderingGroupObservable = new VU.e, this.onMeshImportedObservable = new VU.e, this.onAnimationFileImportedObservable = new VU.e, this.onEnvironmentTextureChangedObservable = new VU.e, this.onMeshUnderPointerUpdatedObservable = new VU.e, this._registeredForLateAnimationBindings = new kU.d(256), this._pointerPickingConfiguration = new iU, this.onPrePointerObservable = new VU.e, this.onPointerObservable = new VU.e, this.onPreKeyboardObservable = new VU.e, this.onKeyboardObservable = new VU.e, this._useRightHandedSystem = !1, this._timeAccumulator = 0, this._currentStepId = 0, this._currentInternalStep = 0, this._fogEnabled = !0, this._fogMode = ky.FOGMODE_NONE, this.fogColor = new dU.d(.2, .2, .3), this.fogDensity = .1, this.fogStart = 0, this.fogEnd = 1e3, this.needsPreviousWorldMatrices = !1, this._shadowsEnabled = !0, this._lightsEnabled = !0, this._unObserveActiveCameras = null, this._texturesEnabled = !0, this._frameGraph = null, this.frameGraphs = [], this.N9 = !0, this.particlesEnabled = !0, this.spritesEnabled = !0, this._skeletonsEnabled = !0, this.lensFlaresEnabled = !0, this.collisionsEnabled = !0, this.gravity = new nU.q(0, -9.807, 0), this.postProcessesEnabled = !0, this.renderTargetsEnabled = !0, this.dumpNextRenderTargets = !1, this.customRenderTargets = [], this.importedMeshesFiles = [], this.probesEnabled = !0, this._meshesForIntersections = new kU.d(256), this.proceduralTexturesEnabled = !0, this._totalVertices = new SU.c, this._activeIndices = new SU.c, this._activeParticles = new SU.c, this._activeBones = new SU.c, this._animationTime = 0, this.animationTimeScale = 1, this._renderId = 0, this._frameId = 0, this._renderingMeshEvaluationDepth = 0, this._executeWhenReadyTimeoutId = null, this._intermediateRendering = !1, this._defaultFrameBufferCleared = !1, this._viewUpdateFlag = -1, this._projectionUpdateFlag = -1, this._toBeDisposed = new Array(256), this._activeRequests = new Array, this._delayedFileRequests = null, this._pendingData = [], this._isDisposed = !1, this._isDisposing = !1, this._isReadyChecks = [], this.dispatchAllSubMeshesOfActiveMeshes = !1, this._activeMeshes = new kU.f(256), this._processedMaterials = new kU.f(256), this._renderTargets = new kU.d(256), this._materialsRenderTargets = new kU.d(256), this._activeParticleSystems = new kU.f(256), this._activeSkeletons = new kU.d(32), this._softwareSkinnedMeshes = new kU.d(32), this._activeAnimatables = new Array, this._animationWrites = new Array, this._animationWriteCount = 0, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, this._transformMatrix = nU.e.Zero(), this.requireLightSorting = !1, this._components = [], this._serializableComponents = [], this._transientComponents = [], this._beforeCameraUpdateStage = KU.f.Create(), this._beforeClearStage = KU.f.Create(), this._beforeRenderTargetClearStage = KU.f.Create(), this._gatherRenderTargetsStage = KU.f.Create(), this._gatherActiveCameraRenderTargetsStage = KU.f.Create(), this._isReadyForMeshStage = KU.f.Create(), this._beforeEvaluateActiveMeshStage = KU.f.Create(), this._evaluateSubMeshStage = KU.f.Create(), this._preActiveMeshStage = KU.f.Create(), this._cameraDrawRenderTargetStage = KU.f.Create(), this._beforeCameraDrawStage = KU.f.Create(), this._beforeRenderTargetDrawStage = KU.f.Create(), this._beforeRenderingGroupDrawStage = KU.f.Create(), this._beforeRenderingMeshStage = KU.f.Create(), this._afterRenderingMeshStage = KU.f.Create(), this._afterRenderingGroupDrawStage = KU.f.Create(), this._afterCameraDrawStage = KU.f.Create(), this._afterCameraPostProcessStage = KU.f.Create(), this._afterRenderTargetDrawStage = KU.f.Create(), this._afterRenderTargetPostProcessStage = KU.f.Create(), this._afterRenderStage = KU.f.Create(), this._pointerMoveStage = KU.f.Create(), this._pointerDownStage = KU.f.Create(), this._pointerUpStage = KU.f.Create(), this._geometriesByUniqueId = null, this._uniqueId = 0, this._defaultMeshCandidates = {
-          data: [],
-          length: 0
-        }, this._defaultSubMeshCandidates = {
-          data: [],
-          length: 0
-        }, this.onReadyTimeoutObservable = new VU.e, this.onReadyTimeoutDuration = 12e4, this._timeoutChecksStartTime = 0, this._floatingOriginScene = void 0, this._preventFreeActiveMeshesAndRenderingGroups = !1, this._activeMeshesFrozen = !1, this._activeMeshesFrozenButKeepClipping = !1, this._skipEvaluateActiveMeshesCompletely = !1, this._freezeActiveMeshesCancel = null, this._useCurrentFrameBuffer = !1, this._allowPostProcessClearColor = !0, this.getDeterministicFrameTime = () => this._engine.getTimeStep(), this._getFloatingOriginScene = () => this._floatingOriginScene, this._registeredActions = 0, this._blockMaterialDirtyMechanism = !1, this._perfCollector = null, this.activeCameras = [], this._uniqueId = this.getUniqueId();
-        const yU = {
-          useGeometryUniqueIdsMap: !0,
-          useMaterialMeshMap: !0,
-          useClonedMeshMap: !0,
-          virtual: !1,
-          defaultCameraLayerMask: 268435455,
-          defaultRenderableLayerMask: 268435455,
-          ...oU
+      static set ForceFullSceneLoadingForIncremental(UU) {
+        tU._ForceFullSceneLoadingForIncremental = UU
+      }
+      static get ShowLoadingScreen() {
+        return tU._ShowLoadingScreen
+      }
+      static set ShowLoadingScreen(UU) {
+        tU._ShowLoadingScreen = UU
+      }
+      static get loggingLevel() {
+        return tU._LoggingLevel
+      }
+      static set loggingLevel(UU) {
+        tU._LoggingLevel = UU
+      }
+      static get CleanBoneMatrixWeights() {
+        return tU._CleanBoneMatrixWeights
+      }
+      static set CleanBoneMatrixWeights(UU) {
+        tU._CleanBoneMatrixWeights = UU
+      }
+    }
+    tU._ForceFullSceneLoadingForIncremental = !1, tU._ShowLoadingScreen = !0, tU._CleanBoneMatrixWeights = !1, tU._LoggingLevel = 0
+  },
+  43843: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => pU
+    });
+    var tU = FU(42047);
+    const aU = new Map;
+
+    function gU(UU, uU) {
+      (function(UU) {
+        return aU.delete(UU)
+      })(UU) && tU.c.Warn(`Extension with the name '${UU}' already exists`), aU.set(UU, uU)
+    }
+
+    function pU(UU, uU) {
+      "image/ktx" !== uU && "image/ktx2" !== uU || (UU = ".ktx"), aU.has(UU) || (UU.endsWith(".ies") && gU(".ies", (async () => await FU.e(662).then((() => FU(56842))).then((UU => new UU._IESTextureLoader)))), UU.endsWith(".dds") && gU(".dds", (async () => await FU.e(660).then((() => FU(56845))).then((UU => new UU._DDSTextureLoader)))), UU.endsWith(".basis") && gU(".basis", (async () => await FU.e(663).then((() => FU(56847))).then((UU => new UU._BasisTextureLoader)))), UU.endsWith(".env") && gU(".env", (async () => await Promise.all([FU.e(664), FU.e(661)]).then((() => FU(56855))).then((UU => new UU._ENVTextureLoader)))), UU.endsWith(".hdr") && gU(".hdr", (async () => await FU.e(665).then((() => FU(56895))).then((UU => new UU._HDRTextureLoader)))), (UU.endsWith(".ktx") || UU.endsWith(".ktx2")) && (gU(".ktx", (async () => await FU.e(666).then((() => FU(56904))).then((UU => new UU._KTXTextureLoader)))), gU(".ktx2", (async () => await FU.e(666).then((() => FU(56904))).then((UU => new UU._KTXTextureLoader))))), UU.endsWith(".tga") && gU(".tga", (async () => await FU.e(667).then((() => FU(56912))).then((UU => new UU._TGATextureLoader)))), UU.endsWith(".exr") && gU(".exr", (async () => await FU.e(668).then((() => FU(56920))).then((UU => new UU._ExrTextureLoader)))));
+      const tU = aU.get(UU);
+      return tU ? Promise.resolve(tU(uU)) : null
+    }
+  },
+  44227: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => pU,
+      f: () => dU
+    });
+    var tU = FU(44063),
+      aU = FU(43797),
+      gU = FU(40440);
+    class pU extends tU.c {
+      get BFU() {
+        return this._subMaterials
+      }
+      set BFU(UU) {
+        this._subMaterials = UU, this._hookArray(UU)
+      }
+      getChildren() {
+        return this.BFU
+      }
+      constructor(UU, uU) {
+        super(UU, uU, !0), this._waitingSubMaterialsUniqueIds = [], this.vY().addMultiMaterial(this), this.BFU = [], this._storeEffectOnSubMeshes = !0
+      }
+      _hookArray(UU) {
+        var uU = this;
+        const FU = UU.push;
+        UU.push = function() {
+          for (var tU = arguments.length, aU = new Array(tU), gU = 0; gU < tU; gU++) aU[gU] = arguments[gU];
+          const pU = FU.apply(UU, aU);
+          return uU._markAllSubMeshesAsTexturesDirty(), pU
         };
-        this.defaultCameraLayerMask = yU.defaultCameraLayerMask, this.defaultRenderableLayerMask = yU.defaultRenderableLayerMask, UU = this._engine = UU || eU.c.LastCreatedEngine, yU.virtual ? UU._virtualScenes.push(this) : (eU.c._LastCreatedScene = this, UU.scenes.push(this)), (UU.getCreationOptions().useLargeWorldRendering || oU?.useFloatingOrigin) && ((0, CU.d)(), this._floatingOriginScene = this, CU.b.iW = this._getFloatingOriginScene), this._uid = null, this._renderingManager = new wU.c(this), mU.e && (this.postProcessManager = new mU.e(this)), (0, FU.h)() && this.attachControl(), this._createUbo(), TU.e && (this._imageProcessingConfiguration = new TU.e), this.setDefaultCandidateProviders(), yU.useGeometryUniqueIdsMap && (this._geometriesByUniqueId = {}), this.useMaterialMeshMap = yU.useMaterialMeshMap, this.useClonedMeshMap = yU.useClonedMeshMap, oU && oU.virtual || UU.onNewSceneAddedObservable.notifyObservers(this)
+        const tU = UU.splice;
+        UU.splice = (uU, FU) => {
+          const aU = tU.call(UU, uU, FU ?? UU.length);
+          return this._markAllSubMeshesAsTexturesDirty(), aU
+        }
+      }
+      getSubMaterial(UU) {
+        return UU < 0 || UU >= this.BFU.length ? this.vY().defaultMaterial : this.BFU[UU]
+      }
+      getActiveTextures() {
+        return super.getActiveTextures().concat(...this.BFU.map((UU => UU ? UU.getActiveTextures() : [])))
+      }
+      hasTexture(UU) {
+        if (super.hasTexture(UU)) return !0;
+        for (let uU = 0; uU < this.BFU.length; uU++)
+          if (this.BFU[uU]?.hasTexture(UU)) return !0;
+        return !1
       }
       getClassName() {
-        return "Scene"
-      }
-      _getDefaultMeshCandidates() {
-        return this._defaultMeshCandidates.data = this.meshes, this._defaultMeshCandidates.length = this.meshes.length, this._defaultMeshCandidates
-      }
-      _getDefaultSubMeshCandidates(UU) {
-        return this._defaultSubMeshCandidates.data = UU.ZY, this._defaultSubMeshCandidates.length = UU.ZY.length, this._defaultSubMeshCandidates
-      }
-      setDefaultCandidateProviders() {
-        this.getActiveMeshCandidates = () => this._getDefaultMeshCandidates(), this.getActiveSubMeshCandidates = UU => this._getDefaultSubMeshCandidates(UU), this.getIntersectingSubMeshCandidates = (UU, oU) => this._getDefaultSubMeshCandidates(UU), this.getCollidingSubMeshCandidates = (UU, oU) => this._getDefaultSubMeshCandidates(UU)
-      }
-      get meshUnderPointer() {
-        return this._inputManager.meshUnderPointer
-      }
-      get pointerX() {
-        return this._inputManager.pointerX
-      }
-      set pointerX(UU) {
-        this._inputManager.pointerX = UU
-      }
-      get pointerY() {
-        return this._inputManager.pointerY
-      }
-      set pointerY(UU) {
-        this._inputManager.pointerY = UU
-      }
-      getCachedMaterial() {
-        return this._cachedMaterial
-      }
-      getCachedEffect() {
-        return this._cachedEffect
-      }
-      getCachedVisibility() {
-        return this._cachedVisibility
-      }
-      isCachedMaterialInvalid(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-        return this._cachedEffect !== oU || this._cachedMaterial !== UU || this._cachedVisibility !== yU
-      }
-      Ep() {
-        return this._engine
-      }
-      getTotalVertices() {
-        return this._totalVertices.current
-      }
-      get totalVerticesPerfCounter() {
-        return this._totalVertices
-      }
-      getActiveIndices() {
-        return this._activeIndices.current
-      }
-      get totalActiveIndicesPerfCounter() {
-        return this._activeIndices
-      }
-      getActiveParticles() {
-        return this._activeParticles.current
-      }
-      get activeParticlesPerfCounter() {
-        return this._activeParticles
-      }
-      getActiveBones() {
-        return this._activeBones.current
-      }
-      get activeBonesPerfCounter() {
-        return this._activeBones
-      }
-      getActiveMeshes() {
-        return this._activeMeshes
-      }
-      getAnimationRatio() {
-        return void 0 !== this._animationRatio ? this._animationRatio : 1
-      }
-      getRenderId() {
-        return this._renderId
-      }
-      getFrameId() {
-        return this._frameId
-      }
-      incrementRenderId() {
-        this._renderId++
-      }
-      _createUbo() {
-        this.setSceneUniformBuffer(this.createSceneUniformBuffer())
-      }
-      simulatePointerMove(UU, oU) {
-        return this._inputManager.simulatePointerMove(UU, oU), this
-      }
-      simulatePointerDown(UU, oU) {
-        return this._inputManager.simulatePointerDown(UU, oU), this
-      }
-      simulatePointerUp(UU, oU, yU) {
-        return this._inputManager.simulatePointerUp(UU, oU, yU), this
-      }
-      isPointerCaptured() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._inputManager.isPointerCaptured(UU)
-      }
-      attachControl() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._inputManager.attachControl(UU, oU, yU)
-      }
-      detachControl() {
-        this._inputManager.detachControl()
-      }
-      isReady() {
-        let UU, oU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        if (this._isDisposed) return !1;
-        const yU = this.Ep(),
-          qU = yU.currentRenderPassId;
-        yU.currentRenderPassId = this.activeCamera?.renderPassId ?? qU;
-        let RU = !0;
-        for (this._pendingData.length > 0 && (RU = !1), this.prePassRenderer?.update(), this.useOrderIndependentTransparency && this.depthPeelingRenderer && RU && (RU = this.depthPeelingRenderer.isReady()), oU && (this._processedMaterials.reset(), this._materialsRenderTargets.reset()), UU = 0; UU < this.meshes.length; UU++) {
-          const qU = this.meshes[UU];
-          if (!qU.ZY || 0 === qU.ZY.length) continue;
-          if (!qU.isReady(!0)) {
-            RU = !1;
-            continue
-          }
-          const DU = qU.hasThinInstances || "InstancedMesh" === qU.getClassName() || "InstancedLinesMesh" === qU.getClassName() || yU.getCaps().instancedArrays && qU.instances.length > 0;
-          for (let UU = 0, oU = this._isReadyForMeshStage; UU < oU.length; UU++) {
-            oU[UU].action(qU, DU) || (RU = !1)
-          }
-          if (!oU) continue;
-          const VU = qU.material || this.defaultMaterial;
-          if (VU)
-            if (VU._storeEffectOnSubMeshes)
-              for (const UU of qU.ZY) {
-                const oU = UU.om();
-                oU && oU.hasRenderTargetTextures && null != oU.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(oU) && (this._processedMaterials.push(oU), this._materialsRenderTargets.concatWithNoDuplicate(oU.getRenderTargetTextures()))
-              } else VU.hasRenderTargetTextures && null != VU.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(VU) && (this._processedMaterials.push(VU), this._materialsRenderTargets.concatWithNoDuplicate(VU.getRenderTargetTextures()))
-        }
-        if (oU) {
-          for (UU = 0; UU < this._materialsRenderTargets.length; ++UU) {
-            this._materialsRenderTargets.data[UU].isReadyForRendering() || (RU = !1)
-          }
-          for (UU = 0; UU < this.customRenderTargets.length; ++UU) {
-            this.customRenderTargets[UU].isReadyForRendering() || (RU = !1)
-          }
-        }
-        for (UU = 0; UU < this.geometries.length; UU++) {
-          2 === this.geometries[UU].delayLoadState && (RU = !1)
-        }
-        if (this.activeCameras && this.activeCameras.length > 0)
-          for (const DU of this.activeCameras) DU.isReady(!0) || (RU = !1);
-        else this.activeCamera && (this.activeCamera.isReady(!0) || (RU = !1));
-        for (const DU of this.TY) DU.isReady() || (RU = !1);
-        if (this.proceduralTexturesEnabled)
-          for (const DU of this.proceduralTextures) DU.isReady() || (RU = !1);
-        if (this.layers)
-          for (const DU of this.layers) DU.isReady() || (RU = !1);
-        if (this.effectLayers)
-          for (const DU of this.effectLayers) DU.isLayerReady() || (RU = !1);
-        for (const DU of this._isReadyChecks) DU.isReady() || (RU = !1);
-        return yU.areAllEffectsReady() || (RU = !1), yU.currentRenderPassId = qU, RU
-      }
-      resetCachedMaterial() {
-        this._cachedMaterial = null, this._cachedEffect = null, this._cachedVisibility = null
-      }
-      registerBeforeRender(UU) {
-        this.onBeforeRenderObservable.add(UU)
-      }
-      unregisterBeforeRender(UU) {
-        this.onBeforeRenderObservable.removeCallback(UU)
-      }
-      registerAfterRender(UU) {
-        this.onAfterRenderObservable.add(UU)
-      }
-      unregisterAfterRender(UU) {
-        this.onAfterRenderObservable.removeCallback(UU)
-      }
-      _executeOnceBeforeRender(UU) {
-        const oU = () => {
-          UU(), setTimeout((() => {
-            this.unregisterBeforeRender(oU)
-          }))
-        };
-        this.registerBeforeRender(oU)
-      }
-      executeOnceBeforeRender(UU, oU) {
-        void 0 !== oU ? setTimeout((() => {
-          this._executeOnceBeforeRender(UU)
-        }), oU) : this._executeOnceBeforeRender(UU)
-      }
-      addPendingData(UU) {
-        this._pendingData.push(UU)
-      }
-      removePendingData(UU) {
-        const oU = this.isLoading,
-          yU = this._pendingData.indexOf(UU); - 1 !== yU && this._pendingData.splice(yU, 1), oU && !this.isLoading && this.onDataLoadedObservable.notifyObservers(this)
-      }
-      getWaitingItemsCount() {
-        return this._pendingData.length
-      }
-      get isLoading() {
-        return this._pendingData.length > 0
-      }
-      addIsReadyCheck(UU) {
-        -1 === this._isReadyChecks.indexOf(UU) && this._isReadyChecks.push(UU)
-      }
-      removeIsReadyCheck(UU) {
-        const oU = this._isReadyChecks.indexOf(UU); - 1 !== oU && this._isReadyChecks.splice(oU, 1)
-      }
-      executeWhenReady(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.onReadyObservable.addOnce(UU), null === this._executeWhenReadyTimeoutId && this._checkIsReady(oU)
-      }
-      async whenReadyAsync() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        return await new Promise((oU => {
-          this.executeWhenReady((() => {
-            oU()
-          }), UU)
-        }))
-      }
-      _clearReadynessChecksData() {
-        this._timeoutChecksStartTime = 0, this.onReadyTimeoutObservable.clear(), this.onReadyObservable.clear(), this._executeWhenReadyTimeoutId = null
-      }
-      _checkIsReady() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (this._registerTransientComponents(), 0 === this._timeoutChecksStartTime) this._timeoutChecksStartTime = DU.d.Now;
-        else if (this.onReadyTimeoutDuration > 0 && DU.d.Now - this._timeoutChecksStartTime > this.onReadyTimeoutDuration) return this.onReadyTimeoutObservable.notifyObservers(this), void this._clearReadynessChecksData();
-        if (this.isReady(UU)) return this.onReadyObservable.notifyObservers(this), void this._clearReadynessChecksData();
-        this._isDisposed ? this._clearReadynessChecksData() : this._executeWhenReadyTimeoutId = setTimeout((() => {
-          this.incrementRenderId(), this._checkIsReady(UU)
-        }), 100)
-      }
-      get animatables() {
-        return this._activeAnimatables
-      }
-      resetLastAnimationTimeFrame() {
-        this._animationTimeLast = DU.d.Now
-      }
-      getViewMatrix() {
-        return this._viewMatrix
-      }
-      getProjectionMatrix() {
-        return this._projectionMatrix
-      }
-      getInverseProjectionMatrix() {
-        return this._inverseProjectionMatrix
-      }
-      getTransformMatrix() {
-        return this._transformMatrix
-      }
-      setTransformMatrix(UU, oU, yU, qU) {
-        this._multiviewSceneUboIsActive = !!(yU && qU && this._multiviewSceneUbo), this._viewUpdateFlag === UU.updateFlag && this._projectionUpdateFlag === oU.updateFlag || (this._viewUpdateFlag = UU.updateFlag, this._projectionUpdateFlag = oU.updateFlag, this._viewMatrix = UU, this._projectionMatrix = oU, this._inverseProjectionMatrix || (this._inverseProjectionMatrix = new nU.e), this._projectionMatrix.invertToRef(this._inverseProjectionMatrix), this._viewMatrix.multiplyToRef(this._projectionMatrix, this._transformMatrix), this._frustumPlanes ? uU.d.GetPlanesToRef(this._transformMatrix, this._frustumPlanes) : this._frustumPlanes = uU.d.GetPlanes(this._transformMatrix), this._multiviewSceneUboIsActive && this._multiviewSceneUbo.useUbo ? this._updateMultiviewUbo(yU, qU) : this._sceneUbo.useUbo && (this._sceneUbo.RqU("viewProjection", this._transformMatrix), this._sceneUbo.RqU("view", this._viewMatrix), this._sceneUbo.RqU("projection", this._projectionMatrix), this._sceneUbo.RqU("inverseProjection", this._inverseProjectionMatrix)))
-      }
-      getSceneUniformBuffer() {
-        return this._multiviewSceneUboIsActive && this._multiviewSceneUbo ? this._multiviewSceneUbo : this._sceneUbo
-      }
-      createSceneUniformBuffer(UU, oU) {
-        const yU = "boolean" === typeof oU ? oU : oU?.trackUBOsInFrame,
-          qU = new hU.c(this._engine, void 0, !1, UU ?? "kC", void 0, yU);
-        return qU.addUniform("viewProjection", 16), qU.addUniform("view", 16), qU.addUniform("projection", 16), qU.addUniform("vEyePosition", 4), qU.addUniform("inverseProjection", 16), qU
-      }
-      setSceneUniformBuffer(UU) {
-        this._sceneUbo = UU, this._viewUpdateFlag = -1, this._projectionUpdateFlag = -1
-      }
-      get floatingOriginMode() {
-        return void 0 !== this._floatingOriginScene
-      }
-      get floatingOriginOffset() {
-        return this.floatingOriginMode ? this._eyePosition : nU.q.ZeroReadOnly
-      }
-      getUniqueId() {
-        return XU.UniqueId
-      }
-      vVU(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (!this._blockEntityCollection && (this.meshes.push(UU), UU._resyncLightSources(), UU.parent || UU._addToSceneRootNodes(), RU.b.SetImmediate((() => {
-            this.onNewMeshAddedObservable.notifyObservers(UU)
-          })), oU)) {
-          const oU = UU.getChildMeshes();
-          for (const UU of oU) this.vVU(UU)
-        }
-      }
-      B3(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const yU = this.meshes.indexOf(UU);
-        if (-1 !== yU && (this.meshes.splice(yU, 1), UU.parent || UU._removeFromSceneRootNodes()), this._inputManager._invalidateMesh(UU), this.onMeshRemovedObservable.notifyObservers(UU), oU) {
-          const oU = UU.getChildMeshes();
-          for (const UU of oU) this.B3(UU)
-        }
-        return yU
-      }
-      addTransformNode(UU) {
-        this._blockEntityCollection || UU.iW() === this && -1 !== UU._indexInSceneTransformNodesArray || (UU._indexInSceneTransformNodesArray = this.transformNodes.length, this.transformNodes.push(UU), UU.parent || UU._addToSceneRootNodes(), this.onNewTransformNodeAddedObservable.notifyObservers(UU))
-      }
-      removeTransformNode(UU) {
-        const oU = UU._indexInSceneTransformNodesArray;
-        if (-1 !== oU) {
-          if (oU !== this.transformNodes.length - 1) {
-            const UU = this.transformNodes[this.transformNodes.length - 1];
-            this.transformNodes[oU] = UU, UU._indexInSceneTransformNodesArray = oU
-          }
-          UU._indexInSceneTransformNodesArray = -1, this.transformNodes.pop(), UU.parent || UU._removeFromSceneRootNodes()
-        }
-        return this.onTransformNodeRemovedObservable.notifyObservers(UU), oU
-      }
-      removeSkeleton(UU) {
-        const oU = this.skeletons.indexOf(UU);
-        return -1 !== oU && (this.skeletons.splice(oU, 1), this.onSkeletonRemovedObservable.notifyObservers(UU), this._executeActiveContainerCleanup(this._activeSkeletons)), oU
-      }
-      removeMorphTargetManager(UU) {
-        const oU = this.morphTargetManagers.indexOf(UU);
-        return -1 !== oU && this.morphTargetManagers.splice(oU, 1), oU
-      }
-      removeLight(UU) {
-        const oU = this.lights.indexOf(UU);
-        if (-1 !== oU) {
-          for (const oU of this.meshes) oU._removeLightSource(UU, !1);
-          this.lights.splice(oU, 1), this.sortLightsByPriority(), UU.parent || UU._removeFromSceneRootNodes(), this.onLightRemovedObservable.notifyObservers(UU)
-        }
-        return oU
-      }
-      removeCamera(UU) {
-        const oU = this.cameras.indexOf(UU);
-        if (-1 !== oU && (this.cameras.splice(oU, 1), UU.parent || UU._removeFromSceneRootNodes()), this.activeCameras) {
-          const oU = this.activeCameras.indexOf(UU); - 1 !== oU && this.activeCameras.splice(oU, 1)
-        }
-        return this.activeCamera === UU && (this.cameras.length > 0 ? this.activeCamera = this.cameras[0] : this.activeCamera = null), this.onCameraRemovedObservable.notifyObservers(UU), oU
-      }
-      removeParticleSystem(UU) {
-        const oU = this.TY.indexOf(UU);
-        return -1 !== oU && (this.TY.splice(oU, 1), this._executeActiveContainerCleanup(this._activeParticleSystems)), this.onParticleSystemRemovedObservable.notifyObservers(UU), oU
-      }
-      removeAnimation(UU) {
-        const oU = this.animations.indexOf(UU);
-        return -1 !== oU && this.animations.splice(oU, 1), oU
-      }
-      stopAnimation(UU, oU, yU) {}
-      removeAnimationGroup(UU) {
-        const oU = this.animationGroups.indexOf(UU);
-        return -1 !== oU && this.animationGroups.splice(oU, 1), this.onAnimationGroupRemovedObservable.notifyObservers(UU), oU
-      }
-      removeMultiMaterial(UU) {
-        const oU = this.multiMaterials.indexOf(UU);
-        return -1 !== oU && this.multiMaterials.splice(oU, 1), this.onMultiMaterialRemovedObservable.notifyObservers(UU), oU
-      }
-      removeMaterial(UU) {
-        const oU = UU._indexInSceneMaterialArray;
-        if (-1 !== oU && oU < this.materials.length) {
-          if (oU !== this.materials.length - 1) {
-            const UU = this.materials[this.materials.length - 1];
-            this.materials[oU] = UU, UU._indexInSceneMaterialArray = oU
-          }
-          UU._indexInSceneMaterialArray = -1, this.materials.pop()
-        }
-        return this.onMaterialRemovedObservable.notifyObservers(UU), oU
-      }
-      removeActionManager(UU) {
-        const oU = this.actionManagers.indexOf(UU);
-        return -1 !== oU && this.actionManagers.splice(oU, 1), oU
-      }
-      removeTexture(UU) {
-        const oU = this.textures.indexOf(UU);
-        return -1 !== oU && this.textures.splice(oU, 1), this.onTextureRemovedObservable.notifyObservers(UU), oU
-      }
-      removeFrameGraph(UU) {
-        const oU = this.frameGraphs.indexOf(UU);
-        return -1 !== oU && this.frameGraphs.splice(oU, 1), this.onFrameGraphRemovedObservable.notifyObservers(UU), oU
-      }
-      removeObjectRenderer(UU) {
-        const oU = this.objectRenderers.indexOf(UU);
-        return -1 !== oU && this.objectRenderers.splice(oU, 1), this.onObjectRendererRemovedObservable.notifyObservers(UU), oU
-      }
-      removePostProcess(UU) {
-        const oU = this.postProcesses.indexOf(UU);
-        return -1 !== oU && this.postProcesses.splice(oU, 1), this.onPostProcessRemovedObservable.notifyObservers(UU), oU
-      }
-      removeEffectLayer(UU) {
-        const oU = this.effectLayers.indexOf(UU);
-        return -1 !== oU && this.effectLayers.splice(oU, 1), this.onEffectLayerRemovedObservable.notifyObservers(UU), oU
-      }
-      addLight(UU) {
-        if (!this._blockEntityCollection) {
-          this.lights.push(UU), this.sortLightsByPriority(), UU.parent || UU._addToSceneRootNodes();
-          for (const oU of this.meshes) - 1 === oU.lightSources.indexOf(UU) && (oU.lightSources.push(UU), oU._resyncLightSources());
-          RU.b.SetImmediate((() => {
-            this.onNewLightAddedObservable.notifyObservers(UU)
-          }))
-        }
-      }
-      sortLightsByPriority() {
-        this.requireLightSorting && this.lights.sort(WU.d.CompareLightsPriority)
-      }
-      addCamera(UU) {
-        this._blockEntityCollection || (this.cameras.push(UU), RU.b.SetImmediate((() => {
-          this.onNewCameraAddedObservable.notifyObservers(UU)
-        })), UU.parent || UU._addToSceneRootNodes())
-      }
-      addSkeleton(UU) {
-        this._blockEntityCollection || (this.skeletons.push(UU), RU.b.SetImmediate((() => {
-          this.onNewSkeletonAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addParticleSystem(UU) {
-        this._blockEntityCollection || (this.TY.push(UU), RU.b.SetImmediate((() => {
-          this.onNewParticleSystemAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addAnimation(UU) {
-        this._blockEntityCollection || this.animations.push(UU)
-      }
-      addAnimationGroup(UU) {
-        this._blockEntityCollection || (this.animationGroups.push(UU), RU.b.SetImmediate((() => {
-          this.onNewAnimationGroupAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addMultiMaterial(UU) {
-        this._blockEntityCollection || (this.multiMaterials.push(UU), RU.b.SetImmediate((() => {
-          this.onNewMultiMaterialAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addMaterial(UU) {
-        this._blockEntityCollection || UU.iW() === this && -1 !== UU._indexInSceneMaterialArray || (UU._indexInSceneMaterialArray = this.materials.length, this.materials.push(UU), RU.b.SetImmediate((() => {
-          this.onNewMaterialAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addMorphTargetManager(UU) {
-        this._blockEntityCollection || this.morphTargetManagers.push(UU)
-      }
-      addGeometry(UU) {
-        this._blockEntityCollection || (this._geometriesByUniqueId && (this._geometriesByUniqueId[UU.uniqueId] = this.geometries.length), this.geometries.push(UU))
-      }
-      addActionManager(UU) {
-        this.actionManagers.push(UU)
-      }
-      addTexture(UU) {
-        this._blockEntityCollection || (this.textures.push(UU), this.onNewTextureAddedObservable.notifyObservers(UU))
-      }
-      addFrameGraph(UU) {
-        this.frameGraphs.push(UU), RU.b.SetImmediate((() => {
-          this.onNewFrameGraphAddedObservable.notifyObservers(UU)
-        }))
-      }
-      addObjectRenderer(UU) {
-        this.objectRenderers.push(UU), RU.b.SetImmediate((() => {
-          this.onNewObjectRendererAddedObservable.notifyObservers(UU)
-        }))
-      }
-      addPostProcess(UU) {
-        this._blockEntityCollection || (this.postProcesses.push(UU), RU.b.SetImmediate((() => {
-          this.onNewPostProcessAddedObservable.notifyObservers(UU)
-        })))
-      }
-      addEffectLayer(UU) {
-        this._blockEntityCollection || (this.effectLayers.push(UU), RU.b.SetImmediate((() => {
-          this.onNewEffectLayerAddedObservable.notifyObservers(UU)
-        })))
-      }
-      switchActiveCamera(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._engine.getInputElement() && (this.activeCamera && this.activeCamera.detachControl(), this.activeCamera = UU, oU && UU.attachControl())
-      }
-      setActiveCameraById(UU) {
-        const oU = this.getCameraById(UU);
-        return oU ? (this.activeCamera = oU, oU) : null
-      }
-      setActiveCameraByName(UU) {
-        const oU = this.getCameraByName(UU);
-        return oU ? (this.activeCamera = oU, oU) : null
-      }
-      getAnimationGroupByName(UU) {
-        for (let oU = 0; oU < this.animationGroups.length; oU++)
-          if (this.animationGroups[oU].name === UU) return this.animationGroups[oU];
-        return null
-      }
-      _getMaterial(UU, oU) {
-        for (let yU = 0; yU < this.materials.length; yU++) {
-          const UU = this.materials[yU];
-          if (oU(UU)) return UU
-        }
-        if (UU)
-          for (let yU = 0; yU < this.multiMaterials.length; yU++) {
-            const UU = this.multiMaterials[yU];
-            if (oU(UU)) return UU
-          }
-        return null
-      }
-      getMaterialByUniqueID(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.getMaterialByUniqueId(UU, oU)
-      }
-      getMaterialByUniqueId(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(oU, (oU => oU.uniqueId === UU))
-      }
-      getMaterialById(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(oU, (oU => oU.id === UU))
-      }
-      getMaterialByName(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(oU, (oU => oU.name === UU))
-      }
-      getLastMaterialById(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        for (let yU = this.materials.length - 1; yU >= 0; yU--)
-          if (this.materials[yU].id === UU) return this.materials[yU];
-        if (oU)
-          for (let yU = this.multiMaterials.length - 1; yU >= 0; yU--)
-            if (this.multiMaterials[yU].id === UU) return this.multiMaterials[yU];
-        return null
-      }
-      getTextureByUniqueId(UU) {
-        for (let oU = 0; oU < this.textures.length; oU++)
-          if (this.textures[oU].uniqueId === UU) return this.textures[oU];
-        return null
-      }
-      getTextureByName(UU) {
-        for (let oU = 0; oU < this.textures.length; oU++)
-          if (this.textures[oU].name === UU) return this.textures[oU];
-        return null
-      }
-      getCameraById(UU) {
-        for (let oU = 0; oU < this.cameras.length; oU++)
-          if (this.cameras[oU].id === UU) return this.cameras[oU];
-        return null
-      }
-      getCameraByUniqueId(UU) {
-        for (let oU = 0; oU < this.cameras.length; oU++)
-          if (this.cameras[oU].uniqueId === UU) return this.cameras[oU];
-        return null
-      }
-      getCameraByName(UU) {
-        for (let oU = 0; oU < this.cameras.length; oU++)
-          if (this.cameras[oU].name === UU) return this.cameras[oU];
-        return null
-      }
-      getBoneById(UU) {
-        for (let oU = 0; oU < this.skeletons.length; oU++) {
-          const yU = this.skeletons[oU];
-          for (let oU = 0; oU < yU.bones.length; oU++)
-            if (yU.bones[oU].id === UU) return yU.bones[oU]
-        }
-        return null
-      }
-      getBoneByName(UU) {
-        for (let oU = 0; oU < this.skeletons.length; oU++) {
-          const yU = this.skeletons[oU];
-          for (let oU = 0; oU < yU.bones.length; oU++)
-            if (yU.bones[oU].name === UU) return yU.bones[oU]
-        }
-        return null
-      }
-      getLightByName(UU) {
-        for (let oU = 0; oU < this.lights.length; oU++)
-          if (this.lights[oU].name === UU) return this.lights[oU];
-        return null
-      }
-      getLightById(UU) {
-        for (let oU = 0; oU < this.lights.length; oU++)
-          if (this.lights[oU].id === UU) return this.lights[oU];
-        return null
-      }
-      getLightByUniqueId(UU) {
-        for (let oU = 0; oU < this.lights.length; oU++)
-          if (this.lights[oU].uniqueId === UU) return this.lights[oU];
-        return null
-      }
-      getParticleSystemById(UU) {
-        for (let oU = 0; oU < this.TY.length; oU++)
-          if (this.TY[oU].id === UU) return this.TY[oU];
-        return null
-      }
-      getGeometryById(UU) {
-        for (let oU = 0; oU < this.geometries.length; oU++)
-          if (this.geometries[oU].id === UU) return this.geometries[oU];
-        return null
-      }
-      _getGeometryByUniqueId(UU) {
-        if (this._geometriesByUniqueId) {
-          const oU = this._geometriesByUniqueId[UU];
-          if (void 0 !== oU) return this.geometries[oU]
-        } else
-          for (let oU = 0; oU < this.geometries.length; oU++)
-            if (this.geometries[oU].uniqueId === UU) return this.geometries[oU];
-        return null
-      }
-      getFrameGraphByName(UU) {
-        for (let oU = 0; oU < this.frameGraphs.length; oU++)
-          if (this.frameGraphs[oU].name === UU) return this.frameGraphs[oU];
-        return null
-      }
-      pushGeometry(UU, oU) {
-        return !(!oU && this._getGeometryByUniqueId(UU.uniqueId)) && (this.addGeometry(UU), RU.b.SetImmediate((() => {
-          this.onNewGeometryAddedObservable.notifyObservers(UU)
-        })), !0)
-      }
-      removeGeometry(UU) {
-        let oU;
-        if (this._geometriesByUniqueId) {
-          if (oU = this._geometriesByUniqueId[UU.uniqueId], void 0 === oU) return !1
-        } else if (oU = this.geometries.indexOf(UU), oU < 0) return !1;
-        if (oU !== this.geometries.length - 1) {
-          const UU = this.geometries[this.geometries.length - 1];
-          UU && (this.geometries[oU] = UU, this._geometriesByUniqueId && (this._geometriesByUniqueId[UU.uniqueId] = oU))
-        }
-        return this._geometriesByUniqueId && (this._geometriesByUniqueId[UU.uniqueId] = void 0), this.geometries.pop(), this.onGeometryRemovedObservable.notifyObservers(UU), !0
-      }
-      getGeometries() {
-        return this.geometries
-      }
-      getMeshById(UU) {
-        for (let oU = 0; oU < this.meshes.length; oU++)
-          if (this.meshes[oU].id === UU) return this.meshes[oU];
-        return null
-      }
-      getMeshesById(UU) {
-        return this.meshes.filter((function(oU) {
-          return oU.id === UU
-        }))
-      }
-      getTransformNodeById(UU) {
-        for (let oU = 0; oU < this.transformNodes.length; oU++)
-          if (this.transformNodes[oU].id === UU) return this.transformNodes[oU];
-        return null
-      }
-      getTransformNodeByUniqueId(UU) {
-        for (let oU = 0; oU < this.transformNodes.length; oU++)
-          if (this.transformNodes[oU].uniqueId === UU) return this.transformNodes[oU];
-        return null
-      }
-      getTransformNodesById(UU) {
-        return this.transformNodes.filter((function(oU) {
-          return oU.id === UU
-        }))
-      }
-      getMeshByUniqueId(UU) {
-        for (let oU = 0; oU < this.meshes.length; oU++)
-          if (this.meshes[oU].uniqueId === UU) return this.meshes[oU];
-        return null
-      }
-      getLastMeshById(UU) {
-        for (let oU = this.meshes.length - 1; oU >= 0; oU--)
-          if (this.meshes[oU].id === UU) return this.meshes[oU];
-        return null
-      }
-      getLastTransformNodeById(UU) {
-        for (let oU = this.transformNodes.length - 1; oU >= 0; oU--)
-          if (this.transformNodes[oU].id === UU) return this.transformNodes[oU];
-        return null
-      }
-      getLastEntryById(UU) {
-        let oU;
-        for (oU = this.meshes.length - 1; oU >= 0; oU--)
-          if (this.meshes[oU].id === UU) return this.meshes[oU];
-        for (oU = this.transformNodes.length - 1; oU >= 0; oU--)
-          if (this.transformNodes[oU].id === UU) return this.transformNodes[oU];
-        for (oU = this.cameras.length - 1; oU >= 0; oU--)
-          if (this.cameras[oU].id === UU) return this.cameras[oU];
-        for (oU = this.lights.length - 1; oU >= 0; oU--)
-          if (this.lights[oU].id === UU) return this.lights[oU];
-        for (oU = this.skeletons.length - 1; oU >= 0; oU--) {
-          const yU = this.skeletons[oU];
-          for (let oU = yU.bones.length - 1; oU >= 0; oU--)
-            if (yU.bones[oU].id === UU) return yU.bones[oU]
-        }
-        return null
-      }
-      getNodeById(UU) {
-        const oU = this.getMeshById(UU);
-        if (oU) return oU;
-        const yU = this.getTransformNodeById(UU);
-        if (yU) return yU;
-        const qU = this.getLightById(UU);
-        if (qU) return qU;
-        const RU = this.getCameraById(UU);
-        if (RU) return RU;
-        const DU = this.getBoneById(UU);
-        return DU || null
-      }
-      getNodeByName(UU) {
-        const oU = this.getMeshByName(UU);
-        if (oU) return oU;
-        const yU = this.getTransformNodeByName(UU);
-        if (yU) return yU;
-        const qU = this.getLightByName(UU);
-        if (qU) return qU;
-        const RU = this.getCameraByName(UU);
-        if (RU) return RU;
-        const DU = this.getBoneByName(UU);
-        return DU || null
-      }
-      getMeshByName(UU) {
-        for (let oU = 0; oU < this.meshes.length; oU++)
-          if (this.meshes[oU].name === UU) return this.meshes[oU];
-        return null
-      }
-      getTransformNodeByName(UU) {
-        for (let oU = 0; oU < this.transformNodes.length; oU++)
-          if (this.transformNodes[oU].name === UU) return this.transformNodes[oU];
-        return null
-      }
-      getLastSkeletonById(UU) {
-        for (let oU = this.skeletons.length - 1; oU >= 0; oU--)
-          if (this.skeletons[oU].id === UU) return this.skeletons[oU];
-        return null
-      }
-      getSkeletonByUniqueId(UU) {
-        for (let oU = 0; oU < this.skeletons.length; oU++)
-          if (this.skeletons[oU].uniqueId === UU) return this.skeletons[oU];
-        return null
-      }
-      getSkeletonById(UU) {
-        for (let oU = 0; oU < this.skeletons.length; oU++)
-          if (this.skeletons[oU].id === UU) return this.skeletons[oU];
-        return null
-      }
-      getSkeletonByName(UU) {
-        for (let oU = 0; oU < this.skeletons.length; oU++)
-          if (this.skeletons[oU].name === UU) return this.skeletons[oU];
-        return null
-      }
-      getMorphTargetManagerById(UU) {
-        for (let oU = 0; oU < this.morphTargetManagers.length; oU++)
-          if (this.morphTargetManagers[oU].uniqueId === UU) return this.morphTargetManagers[oU];
-        return null
-      }
-      getMorphTargetById(UU) {
-        for (let oU = 0; oU < this.morphTargetManagers.length; ++oU) {
-          const yU = this.morphTargetManagers[oU];
-          for (let oU = 0; oU < yU.numTargets; ++oU) {
-            const qU = yU.getTarget(oU);
-            if (qU.id === UU) return qU
-          }
-        }
-        return null
-      }
-      getMorphTargetByName(UU) {
-        for (let oU = 0; oU < this.morphTargetManagers.length; ++oU) {
-          const yU = this.morphTargetManagers[oU];
-          for (let oU = 0; oU < yU.numTargets; ++oU) {
-            const qU = yU.getTarget(oU);
-            if (qU.name === UU) return qU
-          }
-        }
-        return null
-      }
-      getPostProcessByName(UU) {
-        for (let oU = 0; oU < this.postProcesses.length; ++oU) {
-          const yU = this.postProcesses[oU];
-          if (yU.name === UU) return yU
-        }
-        return null
-      }
-      isActiveMesh(UU) {
-        return -1 !== this._activeMeshes.indexOf(UU)
-      }
-      get uid() {
-        return this._uid || (this._uid = qU.m.RandomId()), this._uid
-      }
-      addExternalData(UU, oU) {
-        return this._externalData || (this._externalData = new MU), this._externalData.add(UU, oU)
-      }
-      getExternalData(UU) {
-        return this._externalData ? this._externalData.get(UU) : null
-      }
-      getOrAddExternalDataWithFactory(UU, oU) {
-        return this._externalData || (this._externalData = new MU), this._externalData.getOrAddWithFactory(UU, oU)
-      }
-      removeExternalData(UU) {
-        return this._externalData.remove(UU)
-      }
-      _evaluateSubMesh(UU, oU, yU, qU) {
-        if (qU || UU.isInFrustum(this._frustumPlanes)) {
-          for (let qU = 0, RU = this._evaluateSubMeshStage; qU < RU.length; qU++) {
-            RU[qU].action(oU, UU)
-          }
-          const yU = UU.om();
-          null !== yU && void 0 !== yU && (yU.hasRenderTargetTextures && null != yU.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(yU) && (this._processedMaterials.push(yU), this._materialsRenderTargets.concatWithNoDuplicate(yU.getRenderTargetTextures())), this._renderingManager.dispatch(UU, oU, yU))
-        }
-      }
-      freeProcessedMaterials() {
-        this._processedMaterials.dispose()
-      }
-      get blockfreeActiveMeshesAndRenderingGroups() {
-        return this._preventFreeActiveMeshesAndRenderingGroups
-      }
-      set blockfreeActiveMeshesAndRenderingGroups(UU) {
-        this._preventFreeActiveMeshesAndRenderingGroups !== UU && (UU && (this.freeActiveMeshes(), this.freeRenderingGroups()), this._preventFreeActiveMeshesAndRenderingGroups = UU)
-      }
-      freeActiveMeshes() {
-        if (!this.blockfreeActiveMeshesAndRenderingGroups && (this._activeMeshes.dispose(), this.activeCamera && this.activeCamera._activeMeshes && this.activeCamera._activeMeshes.dispose(), this.activeCameras))
-          for (let UU = 0; UU < this.activeCameras.length; UU++) {
-            const oU = this.activeCameras[UU];
-            oU && oU._activeMeshes && oU._activeMeshes.dispose()
-          }
-      }
-      freeRenderingGroups() {
-        if (!this.blockfreeActiveMeshesAndRenderingGroups && (this._renderingManager && this._renderingManager.freeRenderingGroups(), this.textures))
-          for (let UU = 0; UU < this.textures.length; UU++) {
-            const oU = this.textures[UU];
-            oU && oU.renderList && oU.freeRenderingGroups()
-          }
-      }
-      _isInIntermediateRendering() {
-        return this._intermediateRendering
-      }
-      _isInRenderingMeshEvaluation() {
-        return this._renderingMeshEvaluationDepth > 0
-      }
-      freezeActiveMeshes() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          oU = arguments.length > 1 ? arguments[1] : void 0,
-          yU = arguments.length > 2 ? arguments[2] : void 0,
-          qU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-          DU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (this.frameGraph) {
-          this._renderWithFrameGraph(!0, !1, !0);
-          const VU = this.frameGraph.getTasksByClassName(["FrameGraphObjectRendererTask", "FrameGraphGeometryRendererTask"]);
-          for (const UU of VU) UU.objectRenderer._freezeActiveMeshes(qU);
-          return this._freezeActiveMeshesCancel = (0, RU.d)((() => {
-            let UU = !0,
-              oU = !0;
-            for (const yU of VU) UU && (UU = yU.objectRenderer._isFrozen), oU && (oU = null !== yU.objectRenderer._freezeActiveMeshesCancel);
-            if (UU) return !0;
-            if (!oU) throw new Error("Freezing active meshes was cancelled");
-            return !1
-          }), (() => {
-            this._freezeActiveMeshesCancel = null, this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = DU, this._skipEvaluateActiveMeshesCompletely = UU, oU?.()
-          }), ((UU, oU) => {
-            if (this._freezeActiveMeshesCancel = null, this.unfreezeActiveMeshes(), oU) {
-              const oU = "Scene: Timeout while waiting for meshes to be frozen.";
-              yU ? yU(oU) : (yy.d.Error(oU), UU && yy.d.Error(UU))
-            } else {
-              const oU = "Scene: An unexpected error occurred while trying to freeze active meshes.";
-              yU ? yU(oU) : (yy.d.Error(oU), UU && (yy.d.Error(UU), UU.stack && yy.d.Error(UU.stack)))
+        return "MultiMaterial"
+      }
+      isReadyForSubMesh(UU, uU, FU) {
+        for (let tU = 0; tU < this.BFU.length; tU++) {
+          const aU = this.BFU[tU];
+          if (aU) {
+            if (aU._storeEffectOnSubMeshes) {
+              if (!aU.isReadyForSubMesh(UU, uU, FU)) return !1;
+              continue
             }
-          })), this
-        }
-        return this.executeWhenReady((() => {
-          if (this.activeCamera) {
-            if (this._frustumPlanes || this.updateTransformMatrix(), this._evaluateActiveMeshes(), this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = DU, this._skipEvaluateActiveMeshesCompletely = UU, qU)
-              for (let UU = 0; UU < this._activeMeshes.length; UU++) this._activeMeshes.data[UU]._freeze();
-            oU && oU()
-          } else yU && yU("No active camera found")
-        })), this
-      }
-      unfreezeActiveMeshes() {
-        for (let UU = 0; UU < this.meshes.length; UU++) {
-          const oU = this.meshes[UU];
-          oU._internalAbstractMeshDataInfo && (oU._internalAbstractMeshDataInfo._isActive = !1)
-        }
-        if (this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null, this.frameGraph) {
-          const UU = this.frameGraph.getTasksByClassName(["FrameGraphObjectRendererTask", "FrameGraphGeometryRendererTask"]);
-          for (const oU of UU) oU.objectRenderer._unfreezeActiveMeshes()
-        } else
-          for (let UU = 0; UU < this._activeMeshes.length; UU++) this._activeMeshes.data[UU]._unFreeze();
-        return this._activeMeshesFrozen = !1, this
-      }
-      _executeActiveContainerCleanup(UU) {
-        (!this._engine.snapshotRendering || 1 !== this._engine.snapshotRenderingMode) && this._activeMeshesFrozen && this._activeMeshes.length || this.onBeforeRenderObservable.addOnce((() => UU.dispose()))
-      }
-      _evaluateActiveMeshes() {
-        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) return void(this._activeMeshes.length > 0 && (this.activeCamera?._activeMeshes.reset(), this._activeMeshes.reset(), this._renderingManager.reset(), this._processedMaterials.reset(), this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset()));
-        if (this._activeMeshesFrozen && this._activeMeshes.length) {
-          if (!this._skipEvaluateActiveMeshesCompletely) {
-            const UU = this._activeMeshes.length;
-            for (let oU = 0; oU < UU; oU++) {
-              this._activeMeshes.data[oU].computeWorldMatrix()
-            }
-          }
-          if (this._activeParticleSystems) {
-            const UU = this._activeParticleSystems.length;
-            for (let oU = 0; oU < UU; oU++) this._activeParticleSystems.data[oU].animate()
-          }
-          return void this._renderingManager.resetSprites()
-        }
-        if (!this.activeCamera) return;
-        this.onBeforeActiveMeshesEvaluationObservable.notifyObservers(this), this.activeCamera._activeMeshes.reset(), this._activeMeshes.reset(), this._renderingManager.reset(), this._processedMaterials.reset(), this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset(), this._materialsRenderTargets.reset();
-        for (let RU = 0, DU = this._beforeEvaluateActiveMeshStage; RU < DU.length; RU++) {
-          DU[RU].action()
-        }
-        const UU = this.getActiveMeshCandidates(),
-          oU = UU.length,
-          yU = SU.c.Enabled,
-          qU = this.customLODSelector;
-        for (let RU = 0; RU < oU; RU++) {
-          const oU = UU.data[RU],
-            DU = !qU && !oU.w6 && !oU._internalMeshDataInfo?._LODLevels.length;
-          let VU, kU;
-          if ((DU || (VU = oU._internalAbstractMeshDataInfo._currentLOD.get(this.activeCamera), VU ? VU[1] = -1 : (VU = [oU, -1], oU._internalAbstractMeshDataInfo._currentLOD.set(this.activeCamera, VU))), !oU.isBlocked) && (yU && this._totalVertices.addCount(oU.getTotalVertices(), !1), oU.isReady() && oU.isEnabled() && !oU.AT.hasAZeroComponent)) {
-            if (oU.computeWorldMatrix(), oU.actionManager && oU.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(oU), DU) kU = oU;
-            else if (kU = qU ? qU(oU, this.activeCamera) : oU.getLOD(this.activeCamera), VU[0] = kU, VU[1] = this._frameId, void 0 === kU || null === kU) continue;
-            if (kU !== oU && 0 !== kU.billboardMode && kU.computeWorldMatrix(), oU._preActivate(), oU.isVisible && oU.visibility > 0 && 0 !== (oU.layerMask & this.activeCamera.layerMask) && (this._skipFrustumClipping || oU.Wp || oU.isInFrustum(this._frustumPlanes))) {
-              this._activeMeshes.push(oU), this.activeCamera._activeMeshes.push(oU), kU !== oU && kU._activate(this._renderId, !1);
-              for (let UU = 0, yU = this._preActiveMeshStage; UU < yU.length; UU++) {
-                yU[UU].action(oU)
-              }
-              oU._activate(this._renderId, !1) && (oU.w6 ? oU._internalAbstractMeshDataInfo._actAsRegularMesh && (kU = oU) : kU._internalAbstractMeshDataInfo._onlyForInstances = !1, kU._internalAbstractMeshDataInfo._isActive = !0, this._activeMesh(oU, kU)), oU._postActivate()
-            }
+            if (!aU.isReady(UU)) return !1
           }
         }
-        if (this.onAfterActiveMeshesEvaluationObservable.notifyObservers(this), this.particlesEnabled) {
-          this.onBeforeParticlesRenderingObservable.notifyObservers(this);
-          for (let UU = 0; UU < this.TY.length; UU++) {
-            const oU = this.TY[UU];
-            if (!oU.isStarted() || !oU.emitter) continue;
-            const yU = oU.emitter;
-            yU.position && !yU.isEnabled() || (this._activeParticleSystems.push(oU), oU.animate(), this._renderingManager.dispatchParticles(oU))
-          }
-          this.onAfterParticlesRenderingObservable.notifyObservers(this)
+        return !0
+      }
+      clone(UU, uU) {
+        const FU = new pU(UU, this.vY());
+        for (let tU = 0; tU < this.BFU.length; tU++) {
+          let aU;
+          const gU = this.BFU[tU];
+          aU = uU && gU ? gU.clone(UU + "-" + gU.name) : this.BFU[tU], FU.BFU.push(aU)
         }
+        return FU
       }
-      _prepareSkeleton(UU) {
-        this._skeletonsEnabled && UU.skeleton && (this._activeSkeletons.pushNoDuplicate(UU.skeleton) && (UU.skeleton.prepare(), this._activeBones.addCount(UU.skeleton.bones.length, !1)), UU.computeBonesUsingShaders || this._softwareSkinnedMeshes.pushNoDuplicate(UU) && this.frameGraph && UU.applySkeleton(UU.skeleton))
-      }
-      _activeMesh(UU, oU) {
-        this._prepareSkeleton(oU);
-        let yU = UU.VnU || UU.w6 || this.dispatchAllSubMeshesOfActiveMeshes || this._skipFrustumClipping || oU.Wp;
-        if (oU && oU.ZY && oU.ZY.length > 0) {
-          const qU = this.getActiveSubMeshCandidates(oU),
-            RU = qU.length;
-          yU = yU || 1 === RU;
-          for (let DU = 0; DU < RU; DU++) {
-            const RU = qU.data[DU];
-            this._evaluateSubMesh(RU, oU, UU, yU)
-          }
+      serialize() {
+        const UU = {};
+        UU.name = this.name, UU.id = this.id, UU.uniqueId = this.uniqueId, aU.d && (UU.tags = aU.d.GetTags(this)), UU.materialsUniqueIds = [], UU.materials = [];
+        for (let uU = 0; uU < this.BFU.length; uU++) {
+          const FU = this.BFU[uU];
+          FU ? (UU.materialsUniqueIds.push(FU.uniqueId), UU.materials.push(FU.id)) : (UU.materialsUniqueIds.push(null), UU.materials.push(null))
         }
-      }
-      updateTransformMatrix(UU) {
-        const oU = this.activeCamera;
-        if (oU)
-          if (oU._renderingMultiview) {
-            const yU = oU._rigCameras[0],
-              qU = oU._rigCameras[1];
-            this.setTransformMatrix(yU.getViewMatrix(), yU.getProjectionMatrix(UU), qU.getViewMatrix(), qU.getProjectionMatrix(UU))
-          } else this.setTransformMatrix(oU.getViewMatrix(), oU.getProjectionMatrix(UU))
-      }
-      _bindFrameBuffer(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._useCurrentFrameBuffer || (UU && UU._multiviewTexture ? UU._multiviewTexture._bindFrameBuffer() : UU && UU.outputRenderTarget ? UU.outputRenderTarget._bindFrameBuffer() : this._engine._currentFrameBufferIsDefaultFrameBuffer() || this._engine.restoreDefaultFramebuffer()), oU && this._clearFrameBuffer(UU)
-      }
-      _clearFrameBuffer(UU) {
-        if (UU && UU._multiviewTexture);
-        else if (UU && UU.outputRenderTarget && !UU._renderingMultiview) {
-          const oU = UU.outputRenderTarget;
-          oU.onClearObservable.hasObservers() ? oU.onClearObservable.notifyObservers(this._engine) : oU.skipInitialClear || UU.isRightCamera || (this.autoClear && this._engine.clear(oU.clearColor || this._clearColor, !oU._cleared, !0, !0), oU._cleared = !0)
-        } else this._defaultFrameBufferCleared ? this._engine.clear(null, !1, !0, !0) : (this._defaultFrameBufferCleared = !0, this._clear())
-      }
-      _renderForCamera(UU, oU) {
-        let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        if (UU && UU._skipRendering) return;
-        const RU = this._engine;
-        if (this._activeCamera = UU, !this.activeCamera) throw new Error("Active camera not set");
-        if (RU.setViewport(this.activeCamera.viewport), this.resetCachedMaterial(), this._renderId++, !this.prePass && yU) {
-          let oU = !0;
-          UU._renderingMultiview && UU.outputRenderTarget && (oU = UU.outputRenderTarget.skipInitialClear, this.autoClear && (this._defaultFrameBufferCleared = !1, UU.outputRenderTarget.skipInitialClear = !1)), this._bindFrameBuffer(this._activeCamera), UU._renderingMultiview && UU.outputRenderTarget && (UU.outputRenderTarget.skipInitialClear = oU)
-        }
-        this.updateTransformMatrix(), this.onBeforeCameraRenderObservable.notifyObservers(this.activeCamera), this._engine.currentRenderPassId = UU.outputRenderTarget?.renderPassId ?? UU.renderPassId ?? 0, this._evaluateActiveMeshes();
-        for (let qU = 0; qU < this._softwareSkinnedMeshes.length; qU++) {
-          const UU = this._softwareSkinnedMeshes.data[qU];
-          UU.applySkeleton(UU.skeleton)
-        }
-        this.onBeforeRenderTargetsRenderObservable.notifyObservers(this), this._renderTargets.concatWithNoDuplicate(this._materialsRenderTargets), UU.customRenderTargets && UU.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(UU.customRenderTargets), oU && oU.customRenderTargets && oU.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(oU.customRenderTargets), this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture);
-        for (let qU = 0, kU = this._gatherActiveCameraRenderTargetsStage; qU < kU.length; qU++) {
-          kU[qU].action(this._renderTargets)
-        }
-        let DU = !1;
-        if (this.renderTargetsEnabled) {
-          let UU;
-          if (this._intermediateRendering = !0, this._renderTargets.length > 0) {
-            qU.m.StartPerformanceCounter("Render targets", this._renderTargets.length > 0);
-            const oU = this.getBoundingBoxRenderer?.();
-            for (let yU = 0; yU < this._renderTargets.length; yU++) {
-              const qU = this._renderTargets.data[yU];
-              if (qU._shouldRender()) {
-                this._renderId++;
-                const yU = qU.activeCamera && qU.activeCamera !== this.activeCamera;
-                oU && !UU && (UU = oU.renderList.length > 0 ? oU.renderList.data.slice() : [], UU.length = oU.renderList.length), qU.render(yU, this.dumpNextRenderTargets), DU = !0
-              }
-            }
-            oU && UU && (oU.renderList.data = UU, oU.renderList.length = UU.length), qU.m.EndPerformanceCounter("Render targets", this._renderTargets.length > 0), this._renderId++
-          }
-          if (this._cameraDrawRenderTargetStage.length > 0) {
-            const oU = this.getBoundingBoxRenderer?.();
-            oU && !UU && (UU = oU.renderList.length > 0 ? oU.renderList.data.slice() : [], UU.length = oU.renderList.length);
-            for (let UU = 0, yU = this._cameraDrawRenderTargetStage; UU < yU.length; UU++) {
-              DU = yU[UU].action(this.activeCamera) || DU
-            }
-            oU && UU && (oU.renderList.data = UU, oU.renderList.length = UU.length)
-          }
-          this._intermediateRendering = !1
-        }
-        DU && !this.prePass && (this._bindFrameBuffer(this._activeCamera, !1), this.updateTransformMatrix()), this.onAfterRenderTargetsRenderObservable.notifyObservers(this), !this.postProcessManager || UU._multiviewTexture || this.prePass || this.postProcessManager._prepareFrame();
-        for (let qU = 0, kU = this._beforeCameraDrawStage; qU < kU.length; qU++) {
-          kU[qU].action(this.activeCamera)
-        }
-        this.onBeforeDrawPhaseObservable.notifyObservers(this);
-        const VU = RU.snapshotRendering && 1 === RU.snapshotRenderingMode;
-        VU && this.finalizeSceneUbo(), this._renderingManager.render(null, null, !0, !VU), this.onAfterDrawPhaseObservable.notifyObservers(this);
-        for (let qU = 0, kU = this._afterCameraDrawStage; qU < kU.length; qU++) {
-          kU[qU].action(this.activeCamera)
-        }
-        if (this.postProcessManager && !UU._multiviewTexture) {
-          const oU = UU.outputRenderTarget ? UU.outputRenderTarget.renderTarget : void 0;
-          this.postProcessManager._finalizeFrame(UU.isIntermediate, oU)
-        }
-        for (let qU = 0, kU = this._afterCameraPostProcessStage; qU < kU.length; qU++) {
-          kU[qU].action(this.activeCamera)
-        }
-        this._renderTargets.reset(), this.onAfterCameraRenderObservable.notifyObservers(this.activeCamera)
-      }
-      _processSubCameras(UU) {
-        let oU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (0 === UU.cameraRigMode || UU._renderingMultiview) return UU._renderingMultiview && !this._multiviewSceneUbo && this._createMultiviewUbo(), this._renderForCamera(UU, void 0, oU), void this.onAfterRenderCameraObservable.notifyObservers(UU);
-        if (UU._useMultiviewToSingleView) this._renderMultiviewToSingleView(UU);
-        else {
-          this.onBeforeCameraRenderObservable.notifyObservers(UU);
-          for (let oU = 0; oU < UU._rigCameras.length; oU++) this._renderForCamera(UU._rigCameras[oU], UU)
-        }
-        this._activeCamera = UU, this.updateTransformMatrix(), this.onAfterRenderCameraObservable.notifyObservers(UU)
-      }
-      _checkIntersections() {
-        for (let UU = 0; UU < this._meshesForIntersections.length; UU++) {
-          const oU = this._meshesForIntersections.data[UU];
-          if (oU.actionManager)
-            for (let UU = 0; oU.actionManager && UU < oU.actionManager.actions.length; UU++) {
-              const yU = oU.actionManager.actions[UU];
-              if (12 === yU.trigger || 13 === yU.trigger) {
-                const UU = yU.getTriggerParameter(),
-                  qU = UU.mesh ? UU.mesh : UU,
-                  RU = qU.ynU(oU, UU.usePreciseIntersection),
-                  DU = oU._intersectionsInProgress.indexOf(qU);
-                RU && -1 === DU ? 12 === yU.trigger ? (yU._executeCurrent(pU.CreateNew(oU, void 0, qU)), oU._intersectionsInProgress.push(qU)) : 13 === yU.trigger && oU._intersectionsInProgress.push(qU) : !RU && DU > -1 && (13 === yU.trigger && yU._executeCurrent(pU.CreateNew(oU, void 0, qU)), oU.actionManager.hasSpecificTrigger(13, (UU => {
-                  const oU = UU.mesh ? UU.mesh : UU;
-                  return qU === oU
-                })) && 13 !== yU.trigger || oU._intersectionsInProgress.splice(DU, 1))
-              }
-            }
-        }
-      }
-      _advancePhysicsEngineStep(UU) {}
-      _animate(UU) {}
-      animate() {
-        if (this._engine.isDeterministicLockStep()) {
-          let UU = Math.max(ky.MinDeltaTime, Math.min(this._engine.getDeltaTime(), ky.MaxDeltaTime)) + this._timeAccumulator;
-          const oU = this._engine.getTimeStep(),
-            yU = 1e3 / oU / 1e3;
-          let qU = 0;
-          const RU = this._engine.getLockstepMaxSteps();
-          let DU = Math.floor(UU / oU);
-          for (DU = Math.min(DU, RU); UU > 0 && qU < DU;) this.onBeforeStepObservable.notifyObservers(this), this._animationRatio = oU * yU, this._animate(oU), this.onAfterAnimationsObservable.notifyObservers(this), this.N9 && this._advancePhysicsEngineStep(oU), this.onAfterStepObservable.notifyObservers(this), this._currentStepId++, qU++, UU -= oU;
-          this._timeAccumulator = UU < 0 ? 0 : UU
-        } else {
-          const UU = this.useConstantAnimationDeltaTime ? 16 : Math.max(ky.MinDeltaTime, Math.min(this._engine.getDeltaTime(), ky.MaxDeltaTime));
-          this._animationRatio = .06 * UU, this._animate(), this.onAfterAnimationsObservable.notifyObservers(this), this.N9 && this._advancePhysicsEngineStep(UU)
-        }
-      }
-      _clear() {
-        (this.autoClearDepthAndStencil || this.autoClear) && this._engine.clear(this._clearColor, this.autoClear || this.forceWireframe || this.forcePointsCloud, this.autoClearDepthAndStencil, this.autoClearDepthAndStencil)
-      }
-      _checkCameraRenderTarget(UU) {
-        if (UU?.outputRenderTarget && !UU?.isRigCamera && (UU.outputRenderTarget._cleared = !1), UU?.rigCameras?.length)
-          for (let oU = 0; oU < UU.rigCameras.length; ++oU) {
-            const yU = UU.rigCameras[oU].outputRenderTarget;
-            yU && (yU._cleared = !1)
-          }
-      }
-      resetDrawCache(UU) {
-        if (this.meshes)
-          for (const oU of this.meshes) oU.resetDrawCache(UU)
-      }
-      _renderWithFrameGraph() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          oU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (this.activeCamera = null, this.activeCameras = null, UU)
-          for (const yU of this.cameras)
-            if (yU.update(), 0 !== yU.cameraRigMode)
-              for (let UU = 0; UU < yU._rigCameras.length; UU++) yU._rigCameras[UU].update();
-        this.onBeforeRenderObservable.notifyObservers(this), this._renderingMeshEvaluationDepth++;
-        try {
-          this._renderWithFrameGraphAfterBeforeRender(oU)
-        } finally {
-          this._renderingMeshEvaluationDepth--
-        }
-      }
-      _renderWithFrameGraphAfterBeforeRender(UU) {
-        this.onBeforeRenderTargetsRenderObservable.notifyObservers(this), this._renderTargets.reset();
-        const oU = this._frameGraph?.findMainCamera() ?? null;
-        if (this.renderTargetsEnabled) {
-          this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture), this._renderTargets.concatWithNoDuplicate(this.customRenderTargets), qU.m.StartPerformanceCounter("Custom render targets", this._renderTargets.length > 0);
-          for (let UU = 0; UU < this._renderTargets.length; UU++) {
-            const yU = this._renderTargets.data[UU],
-              qU = yU.activeCamera || oU;
-            this._renderRenderTarget(yU, qU, !0, this.dumpNextRenderTargets)
-          }
-          qU.m.EndPerformanceCounter("Custom render targets", this._renderTargets.length > 0), this._renderId++
-        }
-        this.onAfterRenderTargetsRenderObservable.notifyObservers(this);
-        for (let yU = 0, qU = this._beforeClearStage; yU < qU.length; yU++) {
-          qU[yU].action()
-        }
-        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset();
-        else {
-          const oU = this.getActiveMeshCandidates(),
-            yU = oU.length;
-          if (this._activeMeshesFrozen) {
-            if (!this._skipEvaluateActiveMeshesCompletely)
-              for (let UU = 0; UU < yU; UU++) {
-                const yU = oU.data[UU];
-                yU._internalAbstractMeshDataInfo._wasActiveLastFrame && yU.computeWorldMatrix()
-              }
-            if (this.particlesEnabled) {
-              const UU = this._activeParticleSystems.length;
-              for (let oU = 0; oU < UU; oU++) this._activeParticleSystems.data[oU].animate()
-            }
-          } else {
-            this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset();
-            for (let qU = 0; qU < yU; qU++) {
-              const yU = oU.data[qU];
-              yU._internalAbstractMeshDataInfo._wasActiveLastFrame = !1, yU.isBlocked || (this._totalVertices.addCount(yU.getTotalVertices(), !1), yU.isReady() && yU.isEnabled() && !yU.AT.hasAZeroComponent && (yU.computeWorldMatrix(UU), yU.actionManager && yU.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(yU)))
-            }
-            if (this.particlesEnabled)
-              for (let UU = 0; UU < this.TY.length; UU++) {
-                const oU = this.TY[UU];
-                if (!oU.isStarted() || !oU.emitter) continue;
-                const yU = oU.emitter;
-                yU.position && !yU.isEnabled() || (this._activeParticleSystems.push(oU), oU.animate())
-              }
-          }
-        }
-        this.frameGraph?.execute()
-      }
-      _renderRenderTarget(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this._intermediateRendering = !0, UU._shouldRender()) {
-          if (this._renderId++, this.activeCamera = oU, !this.activeCamera) throw new Error("Active camera not set");
-          this._engine.setViewport(this.activeCamera.viewport), this.updateTransformMatrix(), UU.render(yU, qU)
-        }
-        this._intermediateRendering = !1
-      }
-      render() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.FQ) return;
-        const yU = this._renderingMeshEvaluationDepth;
-        try {
-          this._renderFrame(UU, oU)
-        } finally {
-          this._renderingMeshEvaluationDepth = yU
-        }
-      }
-      _renderFrame(UU, oU) {
-        if (this.onReadyObservable.hasObservers() && null === this._executeWhenReadyTimeoutId && this._checkIsReady(), CU.b.iW = this._getFloatingOriginScene, this._frameId++, this._defaultFrameBufferCleared = !1, this._checkCameraRenderTarget(this.activeCamera), this.activeCameras?.length)
-          for (const yU of this.activeCameras) this._checkCameraRenderTarget(yU);
-        this._registerTransientComponents(), this._activeParticles.fetchNewFrame(), this._totalVertices.fetchNewFrame(), this._activeIndices.fetchNewFrame(), this._activeBones.fetchNewFrame(), this._meshesForIntersections.reset(), this.resetCachedMaterial(), this.onBeforeAnimationsObservable.notifyObservers(this), this.actionManager && this.actionManager.processTrigger(11), oU || this.animate();
-        for (let yU = 0, qU = this._beforeCameraUpdateStage; yU < qU.length; yU++) {
-          qU[yU].action()
-        }
-        if (UU)
-          if (this.activeCameras && this.activeCameras.length > 0)
-            for (let yU = 0; yU < this.activeCameras.length; yU++) {
-              const UU = this.activeCameras[yU];
-              if (UU.update(), 0 !== UU.cameraRigMode)
-                for (let oU = 0; oU < UU._rigCameras.length; oU++) UU._rigCameras[oU].update()
-            } else if (this.activeCamera && (this.activeCamera.update(), 0 !== this.activeCamera.cameraRigMode))
-              for (let yU = 0; yU < this.activeCamera._rigCameras.length; yU++) this.activeCamera._rigCameras[yU].update();
-        if (this.customRenderFunction) this._renderId++, this._engine.currentRenderPassId = 0, this._renderingMeshEvaluationDepth++, this.customRenderFunction(UU, oU);
-        else {
-          this.onBeforeRenderObservable.notifyObservers(this), this._renderingMeshEvaluationDepth++, this.onBeforeRenderTargetsRenderObservable.notifyObservers(this);
-          const UU = this.activeCameras?.length ? this.activeCameras[0] : this.activeCamera;
-          if (this.renderTargetsEnabled) {
-            qU.m.StartPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0);
-            for (let oU = 0; oU < this.customRenderTargets.length; oU++) {
-              const yU = this.customRenderTargets[oU],
-                qU = yU.activeCamera || this.activeCamera;
-              this._renderRenderTarget(yU, qU, UU !== qU, this.dumpNextRenderTargets)
-            }
-            qU.m.EndPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0), this._renderId++
-          }
-          this._engine.currentRenderPassId = UU?.renderPassId ?? 0, this.activeCamera = UU, this._activeCamera && 22 !== this._activeCamera.cameraRigMode && !this.prePass && this._bindFrameBuffer(this._activeCamera, !1), this.onAfterRenderTargetsRenderObservable.notifyObservers(this);
-          for (let oU = 0, yU = this._beforeClearStage; oU < yU.length; oU++) {
-            yU[oU].action()
-          }
-          this._clearFrameBuffer(this.activeCamera);
-          for (let oU = 0, yU = this._gatherRenderTargetsStage; oU < yU.length; oU++) {
-            yU[oU].action(this._renderTargets)
-          }
-          if (this.activeCameras && this.activeCameras.length > 0)
-            for (let oU = 0; oU < this.activeCameras.length; oU++) this._processSubCameras(this.activeCameras[oU], oU > 0);
-          else {
-            if (!this.activeCamera) throw new Error("No camera defined");
-            this._processSubCameras(this.activeCamera, !!this.activeCamera.outputRenderTarget)
-          }
-        }
-        this._inputManager._updateMeshUnderPointer(), this._checkIntersections();
-        for (let yU = 0, qU = this._afterRenderStage; yU < qU.length; yU++) {
-          qU[yU].action()
-        }
-        if (this.afterRender && this.afterRender(), this.onAfterRenderObservable.notifyObservers(this), this._toBeDisposed.length) {
-          for (let UU = 0; UU < this._toBeDisposed.length; UU++) {
-            const oU = this._toBeDisposed[UU];
-            oU && oU.dispose()
-          }
-          this._toBeDisposed.length = 0
-        }
-        this.dumpNextRenderTargets && (this.dumpNextRenderTargets = !1), this._activeBones.addCount(0, !0), this._activeIndices.addCount(0, !0), this._activeParticles.addCount(0, !0), this._engine.restoreDefaultFramebuffer()
-      }
-      freezeMaterials() {
-        for (let UU = 0; UU < this.materials.length; UU++) this.materials[UU].freeze()
-      }
-      unfreezeMaterials() {
-        for (let UU = 0; UU < this.materials.length; UU++) this.materials[UU].unfreeze()
-      }
-      dispose() {
-        if (this.FQ) return;
-        if (this._isDisposing = !0, this.beforeRender = null, this.afterRender = null, this.metadata = null, this.skeletons.length = 0, this.morphTargetManagers.length = 0, this._transientComponents.length = 0, this._isReadyForMeshStage.clear(), this._beforeEvaluateActiveMeshStage.clear(), this._evaluateSubMeshStage.clear(), this._preActiveMeshStage.clear(), this._cameraDrawRenderTargetStage.clear(), this._beforeCameraDrawStage.clear(), this._beforeRenderTargetDrawStage.clear(), this._beforeRenderingGroupDrawStage.clear(), this._beforeRenderingMeshStage.clear(), this._afterRenderingMeshStage.clear(), this._afterRenderingGroupDrawStage.clear(), this._afterCameraDrawStage.clear(), this._afterRenderTargetDrawStage.clear(), this._afterRenderStage.clear(), this._beforeCameraUpdateStage.clear(), this._beforeClearStage.clear(), this._gatherRenderTargetsStage.clear(), this._gatherActiveCameraRenderTargetsStage.clear(), this._pointerMoveStage.clear(), this._pointerDownStage.clear(), this._pointerUpStage.clear(), this._isReadyChecks.length = 0, this.importedMeshesFiles = [], this._activeAnimatables && (0, lU.c)(this.stopAllAnimations)) {
-          for (const UU of this._activeAnimatables) UU.onAnimationEndObservable.clear(), UU.onAnimationEnd = null;
-          this.stopAllAnimations()
-        }
-        this.resetCachedMaterial(), this.activeCamera && (this.activeCamera._activeMeshes.dispose(), this.activeCamera = null), this.activeCameras = null, this._activeMeshes.dispose(), this._renderingManager.dispose(), this._processedMaterials.dispose(), this._activeParticleSystems.dispose(), this._activeSkeletons.dispose(), this._softwareSkinnedMeshes.dispose(), this._renderTargets.dispose(), this._materialsRenderTargets.dispose(), this._registeredForLateAnimationBindings.dispose(), this._animationWrites.length = 0, this._animationWriteCount = 0, this._animationStepWriteCount = 0, this._meshesForIntersections.dispose(), this._toBeDisposed.length = 0;
-        const UU = this._activeRequests.slice();
-        for (const DU of UU) DU.abort();
-        this._activeRequests.length = 0;
-        try {
-          this.fW.notifyObservers(this)
-        } catch (RU) {
-          yy.d.Error("An error occurred while calling onDisposeObservable!", RU)
-        }
-        this.detachControl();
-        const oU = this._engine.getInputElement?.();
-        if (oU)
-          for (let DU = 0; DU < this.cameras.length; DU++) this.cameras[DU].detachControl();
-        this._disposeList(this.animationGroups), this._disposeList(this.lights), this._defaultMaterial && this._defaultMaterial.dispose(), this._disposeList(this.multiMaterials), this._disposeList(this.materials), this._disposeList(this.meshes, (UU => UU.dispose(!0))), this._disposeList(this.transformNodes, (UU => UU.dispose(!0)));
-        const yU = this.cameras;
-        this._disposeList(yU), this._disposeList(this.TY), this._disposeList(this.postProcesses), this._disposeList(this.textures), this._disposeList(this.morphTargetManagers), this._disposeList(this.frameGraphs), this._sceneUbo.dispose(), this._multiviewSceneUbo && this._multiviewSceneUbo.dispose(), this.postProcessManager.dispose(), this._disposeList(this._components);
-        let qU = this._engine.scenes.indexOf(this);
-        if (qU > -1 && this._engine.scenes.splice(qU, 1), this._floatingOriginScene = void 0, 0 === this._engine.scenes.length && (0, CU.e)(), eU.c._LastCreatedScene === this) {
-          eU.c._LastCreatedScene = null;
-          let UU = eU.c.Instances.length - 1;
-          for (; UU >= 0;) {
-            const oU = eU.c.Instances[UU];
-            if (oU.scenes.length > 0) {
-              eU.c._LastCreatedScene = oU.scenes[this._engine.scenes.length - 1];
-              break
-            }
-            UU--
-          }
-        }
-        qU = this._engine._virtualScenes.indexOf(this), qU > -1 && this._engine._virtualScenes.splice(qU, 1), this._engine.wipeCaches(!0), this.fW.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderTargetsRenderObservable.clear(), this.onAfterRenderTargetsRenderObservable.clear(), this.onAfterStepObservable.clear(), this.onBeforeStepObservable.clear(), this.onBeforeActiveMeshesEvaluationObservable.clear(), this.onAfterActiveMeshesEvaluationObservable.clear(), this.onBeforeParticlesRenderingObservable.clear(), this.onAfterParticlesRenderingObservable.clear(), this.onBeforeDrawPhaseObservable.clear(), this.onAfterDrawPhaseObservable.clear(), this.onBeforeAnimationsObservable.clear(), this.onAfterAnimationsObservable.clear(), this.onDataLoadedObservable.clear(), this.onBeforeRenderingGroupObservable.clear(), this.onAfterRenderingGroupObservable.clear(), this.onMeshImportedObservable.clear(), this.onBeforeCameraRenderObservable.clear(), this.onAfterCameraRenderObservable.clear(), this.onAfterRenderCameraObservable.clear(), this.onReadyObservable.clear(), this.onNewCameraAddedObservable.clear(), this.onCameraRemovedObservable.clear(), this.onNewLightAddedObservable.clear(), this.onLightRemovedObservable.clear(), this.onNewGeometryAddedObservable.clear(), this.onGeometryRemovedObservable.clear(), this.onNewTransformNodeAddedObservable.clear(), this.onTransformNodeRemovedObservable.clear(), this.onNewMeshAddedObservable.clear(), this.onMeshRemovedObservable.clear(), this.onNewSkeletonAddedObservable.clear(), this.onSkeletonRemovedObservable.clear(), this.onNewMaterialAddedObservable.clear(), this.onNewMultiMaterialAddedObservable.clear(), this.onMaterialRemovedObservable.clear(), this.onMultiMaterialRemovedObservable.clear(), this.onNewTextureAddedObservable.clear(), this.onTextureRemovedObservable.clear(), this.onNewFrameGraphAddedObservable.clear(), this.onFrameGraphRemovedObservable.clear(), this.onNewObjectRendererAddedObservable.clear(), this.onObjectRendererRemovedObservable.clear(), this.onPrePointerObservable.clear(), this.onPointerObservable.clear(), this.onPreKeyboardObservable.clear(), this.onKeyboardObservable.clear(), this.onActiveCameraChanged.clear(), this.onScenePerformancePriorityChangedObservable.clear(), this.onClearColorChangedObservable.clear(), this.onEnvironmentTextureChangedObservable.clear(), this.onMeshUnderPointerUpdatedObservable.clear(), this._isDisposed = !0
-      }
-      _disposeList(UU, oU) {
-        const yU = UU.slice(0);
-        oU = oU ?? (UU => UU.dispose());
-        for (const qU of yU) oU(qU);
-        UU.length = 0
-      }
-      get FQ() {
-        return this._isDisposed
-      }
-      clearCachedVertexData() {
-        for (let UU = 0; UU < this.meshes.length; UU++) {
-          const oU = this.meshes[UU].geometry;
-          oU && oU.clearCachedData()
-        }
-      }
-      cleanCachedTextureBuffer() {
-        for (const UU of this.textures) {
-          UU._buffer && (UU._buffer = null)
-        }
-      }
-      getWorldExtends(UU) {
-        const oU = new nU.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          yU = new nU.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        UU = UU || (() => !0);
-        const qU = this.meshes.filter(UU);
-        for (const RU of qU) {
-          if (RU.computeWorldMatrix(!0), !RU.ZY || 0 === RU.ZY.length || RU.infiniteDistance) continue;
-          const UU = RU.n_(),
-            qU = UU.boundingBox.minimumWorld,
-            DU = UU.boundingBox.maximumWorld;
-          nU.q.CheckExtends(qU, oU, yU), nU.q.CheckExtends(DU, oU, yU)
-        }
-        return oU.x === Number.MAX_VALUE ? {
-          min: nU.q.Zero(),
-          max: nU.q.Zero()
-        } : {
-          min: oU,
-          max: yU
-        }
-      }
-      createPickingRay(UU, oU, yU, qU) {
-        throw (0, lU.k)("Ray")
-      }
-      createPickingRayToRef(UU, oU, yU, qU, RU) {
-        throw (0, lU.k)("Ray")
-      }
-      createPickingRayInCameraSpace(UU, oU, yU) {
-        throw (0, lU.k)("Ray")
-      }
-      createPickingRayInCameraSpaceToRef(UU, oU, yU, qU) {
-        throw (0, lU.k)("Ray")
-      }
-      OP(UU, oU, yU, qU, RU, DU) {
-        const VU = (0, lU.k)("Ray", !0);
-        return VU && yy.d.Warn(VU), new PU.d
-      }
-      pickWithBoundingInfo(UU, oU, yU, qU, RU) {
-        const DU = (0, lU.k)("Ray", !0);
-        return DU && yy.d.Warn(DU), new PU.d
-      }
-      pickWithRay(UU, oU, yU, qU) {
-        throw (0, lU.k)("Ray")
-      }
-      multiPick(UU, oU, yU, qU, RU) {
-        throw (0, lU.k)("Ray")
-      }
-      multiPickWithRay(UU, oU, yU) {
-        throw (0, lU.k)("Ray")
-      }
-      setPointerOverMesh(UU, oU, yU) {
-        this._inputManager.setPointerOverMesh(UU, oU, yU)
-      }
-      getPointerOverMesh() {
-        return this._inputManager.getPointerOverMesh()
-      }
-      _rebuildGeometries() {
-        for (const UU of this.geometries) UU._rebuild();
-        for (const UU of this.meshes) UU._rebuild();
-        this.postProcessManager && this.postProcessManager._rebuild();
-        for (const UU of this._components) UU.rebuild();
-        for (const UU of this.TY) UU.rebuild();
-        if (this.spriteManagers)
-          for (const UU of this.spriteManagers) UU.rebuild()
-      }
-      _rebuildTextures() {
-        for (const UU of this.textures) UU._rebuild(!0);
-        this.markAllMaterialsAsDirty(1)
-      }
-      _getByTags(UU, oU, yU) {
-        if (void 0 === oU) return UU;
-        const qU = [];
-        for (const RU in UU) {
-          const DU = UU[RU];
-          ZU.e && ZU.e.MatchesQuery(DU, oU) && (!yU || yU(DU)) && qU.push(DU)
-        }
-        return qU
-      }
-      getMeshesByTags(UU, oU) {
-        return this._getByTags(this.meshes, UU, oU)
-      }
-      getCamerasByTags(UU, oU) {
-        return this._getByTags(this.cameras, UU, oU)
-      }
-      getLightsByTags(UU, oU) {
-        return this._getByTags(this.lights, UU, oU)
-      }
-      getMaterialByTags(UU, oU) {
-        return this._getByTags(this.materials, UU, oU).concat(this._getByTags(this.multiMaterials, UU, oU))
-      }
-      getTransformNodesByTags(UU, oU) {
-        return this._getByTags(this.transformNodes, UU, oU)
-      }
-      setRenderingOrder(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._renderingManager.setRenderingOrder(UU, oU, yU, qU)
-      }
-      setRenderingAutoClearDepthStencil(UU, oU) {
-        let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          qU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._renderingManager.setRenderingAutoClearDepthStencil(UU, oU, yU, qU)
-      }
-      getAutoClearDepthStencilSetup(UU) {
-        return this._renderingManager.getAutoClearDepthStencilSetup(UU)
-      }
-      _forceBlockMaterialDirtyMechanism(UU) {
-        this._blockMaterialDirtyMechanism = UU
-      }
-      get blockMaterialDirtyMechanism() {
-        return this._blockMaterialDirtyMechanism
-      }
-      set blockMaterialDirtyMechanism(UU) {
-        this._blockMaterialDirtyMechanism !== UU && (this._blockMaterialDirtyMechanism = UU, UU || this.markAllMaterialsAsDirty(127))
-      }
-      markAllMaterialsAsDirty(UU, oU) {
-        if (!this._blockMaterialDirtyMechanism)
-          for (const yU of this.materials) oU && !oU(yU) || yU.VDU(UU)
-      }
-      _loadFile(UU, oU, yU, qU, RU, DU, VU) {
-        const kU = (0, EU.m)(UU, oU, yU, qU ? this.offlineProvider : void 0, RU, DU, VU);
-        return this._activeRequests.push(kU), kU.onCompleteObservable.add((UU => {
-          this._activeRequests.splice(this._activeRequests.indexOf(UU), 1)
-        })), kU
-      }
-      async _loadFileAsync(UU, oU, yU, qU, RU) {
-        return await new Promise(((DU, VU) => {
-          this._loadFile(UU, (UU => {
-            DU(UU)
-          }), oU, yU, qU, ((UU, oU) => {
-            VU(oU)
-          }), RU)
-        }))
-      }
-      async _loadDelayedFileAsync(UU, oU, yU) {
-        this._delayedFileRequests || (this._delayedFileRequests = new Map);
-        const qU = `${UU}|${oU?"binary":"string"}`;
-        let RU = this._delayedFileRequests.get(qU);
-        if (!RU) {
-          RU = oU ? this._loadFileAsync(UU, void 0, yU, !0) : this._loadFileAsync(UU, void 0, yU, !1);
-          const DU = RU;
-          (async () => {
-            try {
-              await DU
-            } catch {}
-            this._delayedFileRequests?.delete(qU)
-          })(), this._delayedFileRequests.set(qU, RU)
-        }
-        return await RU
-      }
-      _requestFile(UU, oU, yU, qU, RU, DU, VU) {
-        const kU = (0, EU.z)(UU, oU, yU, qU ? this.offlineProvider : void 0, RU, DU, VU);
-        return this._activeRequests.push(kU), kU.onCompleteObservable.add((UU => {
-          this._activeRequests.splice(this._activeRequests.indexOf(UU), 1)
-        })), kU
-      }
-      async _requestFileAsync(UU, oU, yU, qU, RU) {
-        return await new Promise(((DU, VU) => {
-          this._requestFile(UU, (UU => {
-            DU(UU)
-          }), oU, yU, qU, (UU => {
-            VU(UU)
-          }), RU)
-        }))
-      }
-      _readFile(UU, oU, yU, qU, RU) {
-        const DU = (0, EU.u)(UU, oU, yU, qU, RU);
-        return this._activeRequests.push(DU), DU.onCompleteObservable.add((UU => {
-          this._activeRequests.splice(this._activeRequests.indexOf(UU), 1)
-        })), DU
-      }
-      async _readFileAsync(UU, oU, yU) {
-        return await new Promise(((qU, RU) => {
-          this._readFile(UU, (UU => {
-            qU(UU)
-          }), oU, yU, (UU => {
-            RU(UU)
-          }))
-        }))
-      }
-      getPerfCollector() {
-        throw (0, lU.k)("performanceViewerSceneExtension")
-      }
-      setActiveCameraByID(UU) {
-        return this.setActiveCameraById(UU)
-      }
-      getMaterialByID(UU) {
-        return this.getMaterialById(UU)
-      }
-      getLastMaterialByID(UU) {
-        return this.getLastMaterialById(UU)
-      }
-      getTextureByUniqueID(UU) {
-        return this.getTextureByUniqueId(UU)
-      }
-      getCameraByID(UU) {
-        return this.getCameraById(UU)
-      }
-      getCameraByUniqueID(UU) {
-        return this.getCameraByUniqueId(UU)
-      }
-      getBoneByID(UU) {
-        return this.getBoneById(UU)
-      }
-      getLightByID(UU) {
-        return this.getLightById(UU)
-      }
-      getLightByUniqueID(UU) {
-        return this.getLightByUniqueId(UU)
-      }
-      getParticleSystemByID(UU) {
-        return this.getParticleSystemById(UU)
-      }
-      getGeometryByID(UU) {
-        return this.getGeometryById(UU)
-      }
-      getMeshByID(UU) {
-        return this.getMeshById(UU)
-      }
-      getMeshByUniqueID(UU) {
-        return this.getMeshByUniqueId(UU)
-      }
-      getLastMeshByID(UU) {
-        return this.getLastMeshById(UU)
-      }
-      getMeshesByID(UU) {
-        return this.getMeshesById(UU)
-      }
-      getTransformNodeByID(UU) {
-        return this.getTransformNodeById(UU)
-      }
-      getTransformNodeByUniqueID(UU) {
-        return this.getTransformNodeByUniqueId(UU)
-      }
-      getTransformNodesByID(UU) {
-        return this.getTransformNodesById(UU)
-      }
-      getNodeByID(UU) {
-        return this.getNodeById(UU)
-      }
-      getLastEntryByID(UU) {
-        return this.getLastEntryById(UU)
-      }
-      getLastSkeletonByID(UU) {
-        return this.getLastSkeletonById(UU)
-      }
-    }
-    ky.FOGMODE_NONE = 0, ky.FOGMODE_EXP = 1, ky.FOGMODE_EXP2 = 2, ky.FOGMODE_LINEAR = 3, ky.MinDeltaTime = 1, ky.MaxDeltaTime = 1e3, ky._OriginalDefaultMaterialFactory = ky.DefaultMaterialFactory;
-    let My = !1;
-
-    function Zy() {
-      My || (My = !0, (0, qy.e)("BABYLON.Scene", ky))
-    }(fU = ky.prototype).sortActiveAnimatables ?? (fU.sortActiveAnimatables = (0, lU.h)("Scene", "sortActiveAnimatables")), (Uo = ky.prototype).beginWeightedAnimation ?? (Uo.beginWeightedAnimation = (0, lU.h)("Scene", "beginWeightedAnimation")), (oo = ky.prototype).beginAnimation ?? (oo.beginAnimation = (0, lU.h)("Scene", "beginAnimation")), (yo = ky.prototype).beginHierarchyAnimation ?? (yo.beginHierarchyAnimation = (0, lU.h)("Scene", "beginHierarchyAnimation")), (qo = ky.prototype).beginDirectAnimation ?? (qo.beginDirectAnimation = (0, lU.h)("Scene", "beginDirectAnimation")), (Ro = ky.prototype).beginDirectHierarchyAnimation ?? (Ro.beginDirectHierarchyAnimation = (0, lU.h)("Scene", "beginDirectHierarchyAnimation")), (Do = ky.prototype).getAnimatableByTarget ?? (Do.getAnimatableByTarget = (0, lU.h)("Scene", "getAnimatableByTarget")), (Vo = ky.prototype).getAllAnimatablesByTarget ?? (Vo.getAllAnimatablesByTarget = (0, lU.h)("Scene", "getAllAnimatablesByTarget")), (ko = ky.prototype).stopAllAnimations ?? (ko.stopAllAnimations = (0, lU.h)("Scene", "stopAllAnimations")), (Mo = ky.prototype).getSoundByName ?? (Mo.getSoundByName = (0, lU.h)("Scene", "getSoundByName")), (Zo = ky.prototype).createOrUpdateSelectionOctree ?? (Zo.createOrUpdateSelectionOctree = (0, lU.h)("Scene", "createOrUpdateSelectionOctree")), (no = ky.prototype).createDefaultLight ?? (no.createDefaultLight = (0, lU.h)("Scene", "createDefaultLight")), (To = ky.prototype).createDefaultCamera ?? (To.createDefaultCamera = (0, lU.h)("Scene", "createDefaultCamera")), (ho = ky.prototype).createDefaultCameraOrLight ?? (ho.createDefaultCameraOrLight = (0, lU.h)("Scene", "createDefaultCameraOrLight")), (Po = ky.prototype).createDefaultSkybox ?? (Po.createDefaultSkybox = (0, lU.h)("Scene", "createDefaultSkybox")), (po = ky.prototype).createDefaultEnvironment ?? (po.createDefaultEnvironment = (0, lU.h)("Scene", "createDefaultEnvironment")), (mo = ky.prototype).createDefaultVRExperience ?? (mo.createDefaultVRExperience = (0, lU.h)("Scene", "createDefaultVRExperience")), (Co = ky.prototype).createDefaultXRExperienceAsync ?? (Co.createDefaultXRExperienceAsync = (0, lU.h)("Scene", "createDefaultXRExperienceAsync")), (wo = ky.prototype).getGlowLayerByName ?? (wo.getGlowLayerByName = (0, lU.h)("Scene", "getGlowLayerByName")), (Ko = ky.prototype).getHighlightLayerByName ?? (Ko.getHighlightLayerByName = (0, lU.h)("Scene", "getHighlightLayerByName")), (Fo = ky.prototype).getSelectionOutlineLayerByName ?? (Fo.getSelectionOutlineLayerByName = (0, lU.h)("Scene", "getSelectionOutlineLayerByName")), (eo = ky.prototype).removeLensFlareSystem ?? (eo.removeLensFlareSystem = (0, lU.h)("Scene", "removeLensFlareSystem")), (so = ky.prototype).addLensFlareSystem ?? (so.addLensFlareSystem = (0, lU.h)("Scene", "addLensFlareSystem")), (ro = ky.prototype).getLensFlareSystemByName ?? (ro.getLensFlareSystemByName = (0, lU.h)("Scene", "getLensFlareSystemByName")), (ao = ky.prototype).getLensFlareSystemByID ?? (ao.getLensFlareSystemByID = (0, lU.h)("Scene", "getLensFlareSystemByID")), (Oo = ky.prototype).getLensFlareSystemById ?? (Oo.getLensFlareSystemById = (0, lU.h)("Scene", "getLensFlareSystemById")), (Jo = ky.prototype).getPhysicsEngine ?? (Jo.getPhysicsEngine = (0, lU.h)("Scene", "getPhysicsEngine")), (Go = ky.prototype).enablePhysics ?? (Go.enablePhysics = (0, lU.h)("Scene", "enablePhysics")), (Yo = ky.prototype).disablePhysicsEngine ?? (Yo.disablePhysicsEngine = (0, lU.h)("Scene", "disablePhysicsEngine")), (Qo = ky.prototype).isPhysicsEnabled ?? (Qo.isPhysicsEnabled = (0, lU.h)("Scene", "isPhysicsEnabled")), (Ao = ky.prototype).deleteCompoundImpostor ?? (Ao.deleteCompoundImpostor = (0, lU.h)("Scene", "deleteCompoundImpostor")), (Ho = ky.prototype).removeReflectionProbe ?? (Ho.removeReflectionProbe = (0, lU.h)("Scene", "removeReflectionProbe")), (bo = ky.prototype).addReflectionProbe ?? (bo.addReflectionProbe = (0, lU.h)("Scene", "addReflectionProbe")), (xo = ky.prototype).getBoundingBoxRenderer ?? (xo.getBoundingBoxRenderer = (0, lU.h)("Scene", "getBoundingBoxRenderer")), (No = ky.prototype).enableDepthRenderer ?? (No.enableDepthRenderer = (0, lU.h)("Scene", "enableDepthRenderer")), (zo = ky.prototype).disableDepthRenderer ?? (zo.disableDepthRenderer = (0, lU.h)("Scene", "disableDepthRenderer")), (vo = ky.prototype).enableFluidRenderer ?? (vo.enableFluidRenderer = (0, lU.h)("Scene", "enableFluidRenderer")), (to = ky.prototype).disableFluidRenderer ?? (to.disableFluidRenderer = (0, lU.h)("Scene", "disableFluidRenderer")), (go = ky.prototype).enableGeometryBufferRenderer ?? (go.enableGeometryBufferRenderer = (0, lU.h)("Scene", "enableGeometryBufferRenderer")), (Lo = ky.prototype).disableGeometryBufferRenderer ?? (Lo.disableGeometryBufferRenderer = (0, lU.h)("Scene", "disableGeometryBufferRenderer")), (Io = ky.prototype).enableIblCdfGenerator ?? (Io.enableIblCdfGenerator = (0, lU.h)("Scene", "enableIblCdfGenerator")), (Bo = ky.prototype).disableIblCdfGenerator ?? (Bo.disableIblCdfGenerator = (0, lU.h)("Scene", "disableIblCdfGenerator")), (jo = ky.prototype).getOutlineRenderer ?? (jo.getOutlineRenderer = (0, lU.h)("Scene", "getOutlineRenderer")), (So = ky.prototype).enablePrePassRenderer ?? (So.enablePrePassRenderer = (0, lU.h)("Scene", "enablePrePassRenderer")), (uo = ky.prototype).disablePrePassRenderer ?? (uo.disablePrePassRenderer = (0, lU.h)("Scene", "disablePrePassRenderer")), (Xo = ky.prototype).enableSubSurfaceForPrePass ?? (Xo.enableSubSurfaceForPrePass = (0, lU.h)("Scene", "enableSubSurfaceForPrePass")), (Eo = ky.prototype).disableSubSurfaceForPrePass ?? (Eo.disableSubSurfaceForPrePass = (0, lU.h)("Scene", "disableSubSurfaceForPrePass")), (Wo = ky.prototype).pickSprite ?? (Wo.pickSprite = (0, lU.h)("Scene", "pickSprite")), (co = ky.prototype).pickSpriteWithRay ?? (co.pickSpriteWithRay = (0, lU.h)("Scene", "pickSpriteWithRay")), (io = ky.prototype).multiPickSprite ?? (io.multiPickSprite = (0, lU.h)("Scene", "multiPickSprite")), (fo = ky.prototype).multiPickSpriteWithRay ?? (fo.multiPickSpriteWithRay = (0, lU.h)("Scene", "multiPickSpriteWithRay")), (Uy = ky.prototype).setPointerOverSprite ?? (Uy.setPointerOverSprite = (0, lU.h)("Scene", "setPointerOverSprite")), (oy = ky.prototype).getPointerOverSprite ?? (oy.getPointerOverSprite = (0, lU.h)("Scene", "getPointerOverSprite")), Object.getOwnPropertyDescriptor(ky.prototype, "mainSoundTrack") || Object.defineProperty(ky.prototype, "mainSoundTrack", (0, lU.d)("Scene", "mainSoundTrack")), Object.getOwnPropertyDescriptor(ky.prototype, "soundTracks") || Object.defineProperty(ky.prototype, "soundTracks", (0, lU.d)("Scene", "soundTracks")), Object.getOwnPropertyDescriptor(ky.prototype, "audioEnabled") || Object.defineProperty(ky.prototype, "audioEnabled", (0, lU.d)("Scene", "audioEnabled")), Object.getOwnPropertyDescriptor(ky.prototype, "headphone") || Object.defineProperty(ky.prototype, "headphone", (0, lU.d)("Scene", "headphone")), Object.getOwnPropertyDescriptor(ky.prototype, "audioListenerPositionProvider") || Object.defineProperty(ky.prototype, "audioListenerPositionProvider", (0, lU.d)("Scene", "audioListenerPositionProvider")), Object.getOwnPropertyDescriptor(ky.prototype, "audioListenerRotationProvider") || Object.defineProperty(ky.prototype, "audioListenerRotationProvider", (0, lU.d)("Scene", "audioListenerRotationProvider")), Object.getOwnPropertyDescriptor(ky.prototype, "audioPositioningRefreshRate") || Object.defineProperty(ky.prototype, "audioPositioningRefreshRate", (0, lU.d)("Scene", "audioPositioningRefreshRate")), Object.getOwnPropertyDescriptor(ky.prototype, "selectionOctree") || Object.defineProperty(ky.prototype, "selectionOctree", (0, lU.d)("Scene", "selectionOctree")), Object.getOwnPropertyDescriptor(ky.prototype, "debugLayer") || Object.defineProperty(ky.prototype, "debugLayer", (0, lU.d)("Scene", "debugLayer")), Object.getOwnPropertyDescriptor(ky.prototype, "gamepadManager") || Object.defineProperty(ky.prototype, "gamepadManager", (0, lU.d)("Scene", "gamepadManager")), Object.getOwnPropertyDescriptor(ky.prototype, "simplificationQueue") || Object.defineProperty(ky.prototype, "simplificationQueue", (0, lU.d)("Scene", "simplificationQueue")), Object.getOwnPropertyDescriptor(ky.prototype, "onBeforePhysicsObservable") || Object.defineProperty(ky.prototype, "onBeforePhysicsObservable", (0, lU.d)("Scene", "onBeforePhysicsObservable")), Object.getOwnPropertyDescriptor(ky.prototype, "onAfterPhysicsObservable") || Object.defineProperty(ky.prototype, "onAfterPhysicsObservable", (0, lU.d)("Scene", "onAfterPhysicsObservable")), Object.getOwnPropertyDescriptor(ky.prototype, "reflectionProbes") || Object.defineProperty(ky.prototype, "reflectionProbes", (0, lU.d)("Scene", "reflectionProbes")), Object.getOwnPropertyDescriptor(ky.prototype, "forceShowBoundingBoxes") || Object.defineProperty(ky.prototype, "forceShowBoundingBoxes", (0, lU.d)("Scene", "forceShowBoundingBoxes")), Object.getOwnPropertyDescriptor(ky.prototype, "depthPeelingRenderer") || Object.defineProperty(ky.prototype, "depthPeelingRenderer", (0, lU.d)("Scene", "depthPeelingRenderer")), Object.getOwnPropertyDescriptor(ky.prototype, "useOrderIndependentTransparency") || Object.defineProperty(ky.prototype, "useOrderIndependentTransparency", (0, lU.d)("Scene", "useOrderIndependentTransparency")), Object.getOwnPropertyDescriptor(ky.prototype, "fluidRenderer") || Object.defineProperty(ky.prototype, "fluidRenderer", (0, lU.d)("Scene", "fluidRenderer")), Object.getOwnPropertyDescriptor(ky.prototype, "geometryBufferRenderer") || Object.defineProperty(ky.prototype, "geometryBufferRenderer", (0, lU.d)("Scene", "geometryBufferRenderer")), Object.getOwnPropertyDescriptor(ky.prototype, "iblCdfGenerator") || Object.defineProperty(ky.prototype, "iblCdfGenerator", (0, lU.d)("Scene", "iblCdfGenerator")), Object.getOwnPropertyDescriptor(ky.prototype, "prePassRenderer") || Object.defineProperty(ky.prototype, "prePassRenderer", (0, lU.d)("Scene", "prePassRenderer")), Object.getOwnPropertyDescriptor(ky.prototype, "subSurfaceConfiguration") || Object.defineProperty(ky.prototype, "subSurfaceConfiguration", (0, lU.d)("Scene", "subSurfaceConfiguration")), Object.getOwnPropertyDescriptor(ky.prototype, "spriteManagers") || Object.defineProperty(ky.prototype, "spriteManagers", (0, lU.d)("Scene", "spriteManagers")), Object.getOwnPropertyDescriptor(ky.prototype, "onBeforeSpritesRenderingObservable") || Object.defineProperty(ky.prototype, "onBeforeSpritesRenderingObservable", (0, lU.d)("Scene", "onBeforeSpritesRenderingObservable")), Object.getOwnPropertyDescriptor(ky.prototype, "onAfterSpritesRenderingObservable") || Object.defineProperty(ky.prototype, "onAfterSpritesRenderingObservable", (0, lU.d)("Scene", "onAfterSpritesRenderingObservable"))
-  },
-  43553: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      f: () => RU
-    });
-    class qU {}
-    qU.NAME_EFFECTLAYER = "EffectLayer", qU.NAME_LAYER = "Layer", qU.NAME_LENSFLARESYSTEM = "LensFlareSystem", qU.NAME_BOUNDINGBOXRENDERER = "BoundingBoxRenderer", qU.NAME_PARTICLESYSTEM = "ParticleSystem", qU.NAME_GAMEPAD = "Gamepad", qU.NAME_SIMPLIFICATIONQUEUE = "SimplificationQueue", qU.NAME_GEOMETRYBUFFERRENDERER = "GeometryBufferRenderer", qU.NAME_PREPASSRENDERER = "PrePassRenderer", qU.NAME_DEPTHRENDERER = "DepthRenderer", qU.NAME_DEPTHPEELINGRENDERER = "DepthPeelingRenderer", qU.NAME_POSTPROCESSRENDERPIPELINEMANAGER = "PostProcessRenderPipelineManager", qU.NAME_SPRITE = "Sprite", qU.NAME_SUBSURFACE = "SubSurface", qU.NAME_OUTLINERENDERER = "Outline", qU.NAME_PROCEDURALTEXTURE = "ProceduralTexture", qU.NAME_SHADOWGENERATOR = "ShadowGenerator", qU.NAME_OCTREE = "JZU", qU.NAME_PHYSICSENGINE = "PhysicsEngine", qU.NAME_AUDIO = "Audio", qU.NAME_FLUIDRENDERER = "FluidRenderer", qU.NAME_IBLCDFGENERATOR = "iblCDFGenerator", qU.NAME_CLUSTEREDLIGHTING = "ClusteredLighting", qU.STEP_ISREADYFORMESH_EFFECTLAYER = 0, qU.STEP_ISREADYFORMESH_DEPTHRENDERER = 1, qU.STEP_BEFOREEVALUATEACTIVEMESH_BOUNDINGBOXRENDERER = 0, qU.STEP_EVALUATESUBMESH_BOUNDINGBOXRENDERER = 0, qU.STEP_PREACTIVEMESH_BOUNDINGBOXRENDERER = 0, qU.STEP_CAMERADRAWRENDERTARGET_EFFECTLAYER = 1, qU.STEP_BEFORECAMERADRAW_PREPASS = 0, qU.STEP_BEFORECAMERADRAW_EFFECTLAYER = 1, qU.STEP_BEFORECAMERADRAW_LAYER = 2, qU.STEP_BEFORERENDERTARGETDRAW_PREPASS = 0, qU.STEP_BEFORERENDERTARGETDRAW_LAYER = 1, qU.STEP_BEFORERENDERINGMESH_PREPASS = 0, qU.STEP_BEFORERENDERINGMESH_OUTLINE = 1, qU.STEP_AFTERRENDERINGMESH_PREPASS = 0, qU.STEP_AFTERRENDERINGMESH_OUTLINE = 1, qU.STEP_AFTERRENDERINGGROUPDRAW_EFFECTLAYER_DRAW = 0, qU.STEP_AFTERRENDERINGGROUPDRAW_BOUNDINGBOXRENDERER = 1, qU.STEP_BEFORECAMERAUPDATE_SIMPLIFICATIONQUEUE = 0, qU.STEP_BEFORECLEAR_PROCEDURALTEXTURE = 0, qU.STEP_BEFORECLEAR_PREPASS = 1, qU.STEP_BEFORERENDERTARGETCLEAR_PREPASS = 0, qU.STEP_AFTERRENDERTARGETDRAW_PREPASS = 0, qU.STEP_AFTERRENDERTARGETDRAW_LAYER = 1, qU.STEP_AFTERCAMERADRAW_PREPASS = 0, qU.STEP_AFTERCAMERADRAW_EFFECTLAYER = 1, qU.STEP_AFTERCAMERADRAW_LENSFLARESYSTEM = 2, qU.STEP_AFTERCAMERADRAW_EFFECTLAYER_DRAW = 3, qU.STEP_AFTERCAMERADRAW_LAYER = 4, qU.STEP_AFTERCAMERADRAW_FLUIDRENDERER = 5, qU.STEP_AFTERCAMERAPOSTPROCESS_LAYER = 0, qU.STEP_AFTERRENDERTARGETPOSTPROCESS_LAYER = 0, qU.STEP_AFTERRENDER_AUDIO = 0, qU.STEP_GATHERRENDERTARGETS_DEPTHRENDERER = 0, qU.STEP_GATHERRENDERTARGETS_GEOMETRYBUFFERRENDERER = 1, qU.STEP_GATHERRENDERTARGETS_SHADOWGENERATOR = 2, qU.STEP_GATHERRENDERTARGETS_POSTPROCESSRENDERPIPELINEMANAGER = 3, qU.STEP_GATHERACTIVECAMERARENDERTARGETS_DEPTHRENDERER = 0, qU.STEP_GATHERACTIVECAMERARENDERTARGETS_FLUIDRENDERER = 1, qU.STEP_GATHERACTIVECAMERARENDERTARGETS_CLUSTEREDLIGHTING = 2, qU.STEP_POINTERMOVE_SPRITE = 0, qU.STEP_POINTERDOWN_SPRITE = 0, qU.STEP_POINTERUP_SPRITE = 0;
-    class RU extends Array {
-      constructor(UU) {
-        super(...UU)
-      }
-      static Create() {
-        return Object.create(RU.prototype)
-      }
-      registerStep(UU, oU, yU) {
-        let qU, RU = 0;
-        for (; RU < this.length; RU++) {
-          if (qU = this[RU].index, UU < qU) break
-        }
-        this.splice(RU, 0, {
-          index: UU,
-          component: oU,
-          action: yU.bind(oU)
-        })
-      }
-      clear() {
-        this.length = 0
-      }
-    }
-  },
-  43384: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU,
-      c: () => kU,
-      g: () => qU,
-      j: () => RU,
-      m: () => DU
-    });
-
-    function qU(UU, oU, yU, qU, RU, DU) {
-      function VU(UU) {
-        if (void 0 !== UU && "function" !== typeof UU) throw new TypeError("Function expected");
         return UU
       }
-      for (var kU, MU = qU.kind, ZU = "getter" === MU ? "get" : "setter" === MU ? "set" : "value", nU = !oU && UU ? qU.static ? UU : UU.prototype : null, TU = oU || (nU ? Object.getOwnPropertyDescriptor(nU, qU.name) : {}), hU = !1, PU = yU.length - 1; PU >= 0; PU--) {
-        var pU = {};
-        for (var mU in qU) pU[mU] = "access" === mU ? {} : qU[mU];
-        for (var mU in qU.access) pU.access[mU] = qU.access[mU];
-        pU.addInitializer = function(UU) {
-          if (hU) throw new TypeError("Cannot add initializers after decoration has completed");
-          DU.push(VU(UU || null))
-        };
-        var CU = (0, yU[PU])("accessor" === MU ? {
-          get: TU.get,
-          set: TU.set
-        } : TU[ZU], pU);
-        if ("accessor" === MU) {
-          if (void 0 === CU) continue;
-          if (null === CU || "object" !== typeof CU) throw new TypeError("Object expected");
-          (kU = VU(CU.get)) && (TU.get = kU), (kU = VU(CU.set)) && (TU.set = kU), (kU = VU(CU.init)) && RU.unshift(kU)
-        } else(kU = VU(CU)) && ("field" === MU ? RU.unshift(kU) : TU[ZU] = kU)
+      dispose(UU, uU, FU) {
+        const tU = this.vY();
+        if (!tU) return;
+        if (FU)
+          for (let gU = 0; gU < this.BFU.length; gU++) {
+            const FU = this.BFU[gU];
+            FU && FU.dispose(UU, uU)
+          }
+        const aU = tU.multiMaterials.indexOf(this);
+        aU >= 0 && tU.multiMaterials.splice(aU, 1), super.dispose(UU, uU)
       }
-      nU && Object.defineProperty(nU, qU.name, TU), hU = !0
+    }
+    let nU = !1;
+
+    function NU(UU, uU) {
+      const FU = new pU(UU.name, uU);
+      if (FU.id = UU.id, FU._loadedUniqueId = UU.uniqueId, aU.d && aU.d.AddTagsTo(FU, UU.tags), UU.materialsUniqueIds) FU._waitingSubMaterialsUniqueIds = UU.materialsUniqueIds;
+      else
+        for (const tU of UU.materials) FU.BFU.push(uU.getLastMaterialById(tU));
+      return FU
     }
 
-    function RU(UU, oU, yU) {
-      for (var qU = arguments.length > 2, RU = 0; RU < oU.length; RU++) yU = qU ? oU[RU].call(UU, yU) : oU[RU].call(UU);
-      return qU ? yU : void 0
+    function dU() {
+      nU || (nU = !0, pU.ParseMultiMaterial = NU, (0, gU.f)("BABYLON.MultiMaterial", pU))
+    }
+  },
+  43986: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => pU
+    });
+    var tU, aU, gU = FU(40401);
+    ! function(UU) {
+      UU[UU.LOCAL = 0] = "LOCAL", UU[UU.WORLD = 1] = "WORLD", UU[UU.BONE = 2] = "BONE"
+    }(tU || (tU = {}));
+    class pU {}
+    pU.X = new gU.p(1, 0, 0), pU.Y = new gU.p(0, 1, 0), pU.Z = new gU.p(0, 0, 1),
+      function(UU) {
+        UU[UU.X = 0] = "X", UU[UU.Y = 1] = "Y", UU[UU.Z = 2] = "Z"
+      }(aU || (aU = {}))
+  },
+  43759: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => NU,
+      e: () => dU
+    });
+    var tU = FU(40401);
+    const aU = [Math.sqrt(1 / (4 * Math.PI)), -Math.sqrt(3 / (4 * Math.PI)), Math.sqrt(3 / (4 * Math.PI)), -Math.sqrt(3 / (4 * Math.PI)), Math.sqrt(15 / (4 * Math.PI)), -Math.sqrt(15 / (4 * Math.PI)), Math.sqrt(5 / (16 * Math.PI)), -Math.sqrt(15 / (4 * Math.PI)), Math.sqrt(15 / (16 * Math.PI))],
+      gU = [() => 1, UU => UU.y, UU => UU.z, UU => UU.x, UU => UU.x * UU.y, UU => UU.y * UU.z, UU => 3 * UU.z * UU.z - 1, UU => UU.x * UU.z, UU => UU.x * UU.x - UU.y * UU.y],
+      pU = (UU, uU) => aU[UU] * gU[UU](uU),
+      nU = [Math.PI, 2 * Math.PI / 3, 2 * Math.PI / 3, 2 * Math.PI / 3, Math.PI / 4, Math.PI / 4, Math.PI / 4, Math.PI / 4, Math.PI / 4];
+    class NU {
+      constructor() {
+        this.preScaled = !1, this.l00 = tU.p.Zero(), this.l1_1 = tU.p.Zero(), this.l10 = tU.p.Zero(), this.l11 = tU.p.Zero(), this.l2_2 = tU.p.Zero(), this.l2_1 = tU.p.Zero(), this.l20 = tU.p.Zero(), this.l21 = tU.p.Zero(), this.l22 = tU.p.Zero()
+      }
+      addLight(UU, uU, FU) {
+        tU.m.tL[0].set(uU.r, uU.g, uU.b);
+        const aU = tU.m.tL[0],
+          gU = tU.m.tL[1];
+        aU.scaleToRef(FU, gU), gU.scaleToRef(pU(0, UU), tU.m.tL[2]), this.l00.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(1, UU), tU.m.tL[2]), this.l1_1.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(2, UU), tU.m.tL[2]), this.l10.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(3, UU), tU.m.tL[2]), this.l11.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(4, UU), tU.m.tL[2]), this.l2_2.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(5, UU), tU.m.tL[2]), this.l2_1.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(6, UU), tU.m.tL[2]), this.l20.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(7, UU), tU.m.tL[2]), this.l21.addInPlace(tU.m.tL[2]), gU.scaleToRef(pU(8, UU), tU.m.tL[2]), this.l22.addInPlace(tU.m.tL[2])
+      }
+      scaleInPlace(UU) {
+        this.l00.scaleInPlace(UU), this.l1_1.scaleInPlace(UU), this.l10.scaleInPlace(UU), this.l11.scaleInPlace(UU), this.l2_2.scaleInPlace(UU), this.l2_1.scaleInPlace(UU), this.l20.scaleInPlace(UU), this.l21.scaleInPlace(UU), this.l22.scaleInPlace(UU)
+      }
+      convertIncidentRadianceToIrradiance() {
+        this.l00.scaleInPlace(nU[0]), this.l1_1.scaleInPlace(nU[1]), this.l10.scaleInPlace(nU[2]), this.l11.scaleInPlace(nU[3]), this.l2_2.scaleInPlace(nU[4]), this.l2_1.scaleInPlace(nU[5]), this.l20.scaleInPlace(nU[6]), this.l21.scaleInPlace(nU[7]), this.l22.scaleInPlace(nU[8])
+      }
+      convertIrradianceToLambertianRadiance() {
+        this.scaleInPlace(1 / Math.PI)
+      }
+      preScaleForRendering() {
+        this.preScaled = !0, this.l00.scaleInPlace(aU[0]), this.l1_1.scaleInPlace(aU[1]), this.l10.scaleInPlace(aU[2]), this.l11.scaleInPlace(aU[3]), this.l2_2.scaleInPlace(aU[4]), this.l2_1.scaleInPlace(aU[5]), this.l20.scaleInPlace(aU[6]), this.l21.scaleInPlace(aU[7]), this.l22.scaleInPlace(aU[8])
+      }
+      updateFromArray(UU) {
+        return tU.p.FromArrayToRef(UU[0], 0, this.l00), tU.p.FromArrayToRef(UU[1], 0, this.l1_1), tU.p.FromArrayToRef(UU[2], 0, this.l10), tU.p.FromArrayToRef(UU[3], 0, this.l11), tU.p.FromArrayToRef(UU[4], 0, this.l2_2), tU.p.FromArrayToRef(UU[5], 0, this.l2_1), tU.p.FromArrayToRef(UU[6], 0, this.l20), tU.p.FromArrayToRef(UU[7], 0, this.l21), tU.p.FromArrayToRef(UU[8], 0, this.l22), this
+      }
+      updateFromFloatsArray(UU) {
+        return tU.p.FromFloatsToRef(UU[0], UU[1], UU[2], this.l00), tU.p.FromFloatsToRef(UU[3], UU[4], UU[5], this.l1_1), tU.p.FromFloatsToRef(UU[6], UU[7], UU[8], this.l10), tU.p.FromFloatsToRef(UU[9], UU[10], UU[11], this.l11), tU.p.FromFloatsToRef(UU[12], UU[13], UU[14], this.l2_2), tU.p.FromFloatsToRef(UU[15], UU[16], UU[17], this.l2_1), tU.p.FromFloatsToRef(UU[18], UU[19], UU[20], this.l20), tU.p.FromFloatsToRef(UU[21], UU[22], UU[23], this.l21), tU.p.FromFloatsToRef(UU[24], UU[25], UU[26], this.l22), this
+      }
+      static FromArray(UU) {
+        return (new NU).updateFromArray(UU)
+      }
+      static FromPolynomial(UU) {
+        const uU = new NU;
+        return uU.l00 = UU.xx.scale(.376127).add(UU.yy.scale(.376127)).add(UU.zz.scale(.376126)), uU.l1_1 = UU.y.scale(.977204), uU.l10 = UU.z.scale(.977204), uU.l11 = UU.x.scale(.977204), uU.l2_2 = UU.xy.scale(1.16538), uU.l2_1 = UU.yz.scale(1.16538), uU.l20 = UU.zz.scale(1.34567).subtract(UU.xx.scale(.672834)).subtract(UU.yy.scale(.672834)), uU.l21 = UU.zx.scale(1.16538), uU.l22 = UU.xx.scale(1.16538).subtract(UU.yy.scale(1.16538)), uU.l1_1.scaleInPlace(-1), uU.l11.scaleInPlace(-1), uU.l2_1.scaleInPlace(-1), uU.l21.scaleInPlace(-1), uU.scaleInPlace(Math.PI), uU
+      }
+    }
+    class dU {
+      constructor() {
+        this.x = tU.p.Zero(), this.y = tU.p.Zero(), this.z = tU.p.Zero(), this.xx = tU.p.Zero(), this.yy = tU.p.Zero(), this.zz = tU.p.Zero(), this.xy = tU.p.Zero(), this.yz = tU.p.Zero(), this.zx = tU.p.Zero()
+      }
+      get preScaledHarmonics() {
+        return this._harmonics || (this._harmonics = NU.FromPolynomial(this)), this._harmonics.preScaled || this._harmonics.preScaleForRendering(), this._harmonics
+      }
+      addAmbient(UU) {
+        tU.m.tL[0].lFU(UU.r, UU.g, UU.b);
+        const uU = tU.m.tL[0];
+        this.xx.addInPlace(uU), this.yy.addInPlace(uU), this.zz.addInPlace(uU)
+      }
+      scaleInPlace(UU) {
+        this.x.scaleInPlace(UU), this.y.scaleInPlace(UU), this.z.scaleInPlace(UU), this.xx.scaleInPlace(UU), this.yy.scaleInPlace(UU), this.zz.scaleInPlace(UU), this.yz.scaleInPlace(UU), this.zx.scaleInPlace(UU), this.xy.scaleInPlace(UU)
+      }
+      updateFromHarmonics(UU) {
+        return this._harmonics = UU, this.x.XM(UU.l11), this.x.scaleInPlace(1.02333).scaleInPlace(-1), this.y.XM(UU.l1_1), this.y.scaleInPlace(1.02333).scaleInPlace(-1), this.z.XM(UU.l10), this.z.scaleInPlace(1.02333), this.xx.XM(UU.l00), tU.m.tL[0].XM(UU.l20).scaleInPlace(.247708), tU.m.tL[1].XM(UU.l22).scaleInPlace(.429043), this.xx.scaleInPlace(.886277).ddU(tU.m.tL[0]).addInPlace(tU.m.tL[1]), this.yy.XM(UU.l00), this.yy.scaleInPlace(.886277).ddU(tU.m.tL[0]).ddU(tU.m.tL[1]), this.zz.XM(UU.l00), tU.m.tL[0].XM(UU.l20).scaleInPlace(.495417), this.zz.scaleInPlace(.886277).addInPlace(tU.m.tL[0]), this.yz.XM(UU.l2_1), this.yz.scaleInPlace(.858086).scaleInPlace(-1), this.zx.XM(UU.l21), this.zx.scaleInPlace(.858086).scaleInPlace(-1), this.xy.XM(UU.l2_2), this.xy.scaleInPlace(.858086), this.scaleInPlace(1 / Math.PI), this
+      }
+      static FromHarmonics(UU) {
+        return (new dU).updateFromHarmonics(UU)
+      }
+      static FromArray(UU) {
+        const uU = new dU;
+        return tU.p.FromArrayToRef(UU[0], 0, uU.x), tU.p.FromArrayToRef(UU[1], 0, uU.y), tU.p.FromArrayToRef(UU[2], 0, uU.z), tU.p.FromArrayToRef(UU[3], 0, uU.xx), tU.p.FromArrayToRef(UU[4], 0, uU.yy), tU.p.FromArrayToRef(UU[5], 0, uU.zz), tU.p.FromArrayToRef(UU[6], 0, uU.yz), tU.p.FromArrayToRef(UU[7], 0, uU.zx), tU.p.FromArrayToRef(UU[8], 0, uU.xy), uU
+      }
+    }
+  },
+  44211: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => SU,
+      g: () => jU
+    });
+    var tU = FU(43768),
+      aU = FU(40427),
+      gU = FU(40401),
+      pU = FU(43903),
+      nU = FU(44188),
+      NU = FU(44219),
+      dU = FU(43899),
+      AU = FU(44078),
+      oU = FU(43897);
+    class WU {
+      constructor() {
+        this._checkCollisions = !1, this._collisionMask = -1, this._collisionGroup = -1, this._surroundingMeshes = null, this._collider = null, this._oldPositionForCollisions = new gU.p(0, 0, 0), this._diffPositionForCollisions = new gU.p(0, 0, 0), this._collisionResponse = !0
+      }
+    }
+    var KU, xU, LU, eU = FU(43658),
+      bU = FU(43832),
+      qU = FU(44086),
+      CU = FU(40516),
+      vU = FU(40409),
+      iU = FU(43986),
+      sU = FU(42047),
+      GU = FU(43775),
+      PU = FU(43673),
+      hU = FU(40440);
+
+    function EU(UU, uU) {
+      return UU - Math.floor(UU / uU) * uU
     }
 
-    function DU(UU, oU, yU) {
-      return "symbol" === typeof oU && (oU = oU.description ? "[".concat(oU.description, "]") : ""), Object.defineProperty(UU, "name", {
-        configurable: !0,
-        value: yU ? "".concat(yU, " ", oU) : oU
+    function yU(UU, uU, FU) {
+      UU instanceof Float32Array ? gU.e.FromArrayToRef(UU, uU, FU) : FU.lFU((0, bU.b)(UU[uU]), (0, bU.b)(UU[uU + 1]), (0, bU.b)(UU[uU + 2]), (0, bU.b)(UU[uU + 3]), (0, bU.b)(UU[uU + 4]), (0, bU.b)(UU[uU + 5]), (0, bU.b)(UU[uU + 6]), (0, bU.b)(UU[uU + 7]), (0, bU.b)(UU[uU + 8]), (0, bU.b)(UU[uU + 9]), (0, bU.b)(UU[uU + 10]), (0, bU.b)(UU[uU + 11]), (0, bU.b)(UU[uU + 12]), (0, bU.b)(UU[uU + 13]), (0, bU.b)(UU[uU + 14]), (0, bU.b)(UU[uU + 15]))
+    }
+
+    function cU(UU, uU, FU, tU, aU, nU, NU, dU, AU) {
+      const oU = FU.texture,
+        WU = oU?.getInternalTexture(),
+        KU = WU?._bufferView;
+      if (!(KU instanceof Float32Array) && !(KU instanceof Uint16Array)) return sU.c.Warn("Baked vertex animation bounding info requires CPU-readable Float32Array or Uint16Array texture data.", 1), !1;
+      const xU = oU.getSize(),
+        LU = function(UU, uU) {
+          const FU = UU.y - UU.x + 1,
+            tU = uU * UU.w / FU,
+            aU = tU < 1 ? 0 : 1,
+            gU = FU - aU;
+          let pU = EU(tU - Math.floor(tU), 1) * gU;
+          return pU = EU(pU + UU.z, gU), Math.floor(pU) + UU.x + aU
+        }(tU, FU.time);
+      if (!isFinite(LU) || LU < 0 || LU >= xU.height) return sU.c.Warn("Baked vertex animation bounding info could not be refreshed because the computed frame is outside the texture.", 1), !1;
+      const eU = gU.m.tL[0],
+        bU = gU.m.Matrix[0],
+        qU = gU.m.Matrix[1],
+        CU = LU * xU.width * 4,
+        vU = uU === pU.n.NormalKind ? gU.p.TransformNormalFromFloatsToRef : gU.p.TransformCoordinatesFromFloatsToRef;
+      for (let gU = 0, pU = 0; gU < UU.length; gU += 3, pU += 4) {
+        let uU, FU;
+        for (bU.reset(), uU = 0; uU < 4 && uU < AU; uU++) FU = nU[pU + uU], FU > 0 && (yU(KU, CU + 16 * Math.floor(aU[pU + uU]), qU), qU.scaleAndAddToRef(FU, bU));
+        if (NU && dU)
+          for (uU = 0; uU < 4 && uU + 4 < AU; uU++) FU = dU[pU + uU], FU > 0 && (yU(KU, CU + 16 * Math.floor(NU[pU + uU]), qU), qU.scaleAndAddToRef(FU, bU));
+        vU(UU[gU], UU[gU + 1], UU[gU + 2], bU, eU), eU.toArray(UU, gU)
+      }
+      return !0
+    }
+    class zU {
+      constructor() {
+        this.facetNb = 0, this.partitioningSubdivisions = 10, this.partitioningBBoxRatio = 1.01, this.facetDataEnabled = !1, this.facetParameters = {}, this.bbSize = gU.p.Zero(), this.subDiv = {
+          max: 1,
+          X: 1,
+          Y: 1,
+          Z: 1
+        }, this.facetDepthSort = !1, this.facetDepthSortEnabled = !1
+      }
+    }
+    class JU {
+      constructor() {
+        this._hasVertexAlpha = !1, this._useVertexColors = !0, this._numBoneInfluencers = 4, this._applyFog = !0, this._receiveShadows = !1, this._facetData = new zU, this._visibility = 1, this._skeleton = null, this._layerMask = 268435455, this._computeBonesUsingShaders = !0, this._isActive = !1, this._onlyForInstances = !1, this._isActiveIntermediate = !1, this._onlyForInstancesIntermediate = !1, this._actAsRegularMesh = !1, this._currentLOD = new Map, this._collisionRetryCount = 3, this._morphTargetManager = null, this._renderingGroupId = 0, this._meshBlendingTag = 0, this._bakedVertexAnimationManager = null, this._material = null, this._positions = null, this._pointerOverDisableMeshTesting = !1, this._meshCollisionData = new WU, this._enableDistantPicking = !1, this._rawBoundingInfo = null, this._sideOrientationHint = !1, this._wasActiveLastFrame = !1
+      }
+    }
+    let SU = (() => {
+        var UU;
+        let uU, WU = NU.e,
+          KU = [];
+        return UU = class extends WU {
+          static get BILLBOARDMODE_NONE() {
+            return NU.e.BILLBOARDMODE_NONE
+          }
+          static get BILLBOARDMODE_X() {
+            return NU.e.BILLBOARDMODE_X
+          }
+          static get BILLBOARDMODE_Y() {
+            return NU.e.BILLBOARDMODE_Y
+          }
+          static get BILLBOARDMODE_Z() {
+            return NU.e.BILLBOARDMODE_Z
+          }
+          static get BILLBOARDMODE_ALL() {
+            return NU.e.BILLBOARDMODE_ALL
+          }
+          static get BILLBOARDMODE_USE_POSITION() {
+            return NU.e.BILLBOARDMODE_USE_POSITION
+          }
+          get facetNb() {
+            return this._internalAbstractMeshDataInfo._facetData.facetNb
+          }
+          get partitioningSubdivisions() {
+            return this._internalAbstractMeshDataInfo._facetData.partitioningSubdivisions
+          }
+          set partitioningSubdivisions(UU) {
+            this._internalAbstractMeshDataInfo._facetData.partitioningSubdivisions = UU
+          }
+          get partitioningBBoxRatio() {
+            return this._internalAbstractMeshDataInfo._facetData.partitioningBBoxRatio
+          }
+          set partitioningBBoxRatio(UU) {
+            this._internalAbstractMeshDataInfo._facetData.partitioningBBoxRatio = UU
+          }
+          get mustDepthSortFacets() {
+            return this._internalAbstractMeshDataInfo._facetData.facetDepthSort
+          }
+          set mustDepthSortFacets(UU) {
+            this._internalAbstractMeshDataInfo._facetData.facetDepthSort = UU
+          }
+          get facetDepthSortFrom() {
+            return this._internalAbstractMeshDataInfo._facetData.facetDepthSortFrom
+          }
+          set facetDepthSortFrom(UU) {
+            this._internalAbstractMeshDataInfo._facetData.facetDepthSortFrom = UU
+          }
+          get collisionRetryCount() {
+            return this._internalAbstractMeshDataInfo._collisionRetryCount
+          }
+          set collisionRetryCount(UU) {
+            this._internalAbstractMeshDataInfo._collisionRetryCount = UU
+          }
+          get isFacetDataEnabled() {
+            return this._internalAbstractMeshDataInfo._facetData.facetDataEnabled
+          }
+          get morphTargetManager() {
+            return this._internalAbstractMeshDataInfo._morphTargetManager
+          }
+          set morphTargetManager(UU) {
+            this._internalAbstractMeshDataInfo._morphTargetManager !== UU && (this._internalAbstractMeshDataInfo._morphTargetManager = UU, this._syncGeometryWithMorphTargetManager())
+          }
+          get bakedVertexAnimationManager() {
+            return this._internalAbstractMeshDataInfo._bakedVertexAnimationManager
+          }
+          set bakedVertexAnimationManager(UU) {
+            this._internalAbstractMeshDataInfo._bakedVertexAnimationManager !== UU && (this._internalAbstractMeshDataInfo._bakedVertexAnimationManager = UU, this._markSubMeshesAsAttributesDirty())
+          }
+          _syncGeometryWithMorphTargetManager() {}
+          _updateNonUniformScalingState(UU) {
+            return !!super._updateNonUniformScalingState(UU) && (this._markSubMeshesAsMiscDirty(), !0)
+          }
+          get rawBoundingInfo() {
+            return this._internalAbstractMeshDataInfo._rawBoundingInfo
+          }
+          set rawBoundingInfo(UU) {
+            this._internalAbstractMeshDataInfo._rawBoundingInfo = UU
+          }
+          set TW(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._onCollideObserver && this.onCollideObservable.remove(this._internalAbstractMeshDataInfo._meshCollisionData._onCollideObserver), this._internalAbstractMeshDataInfo._meshCollisionData._onCollideObserver = this.onCollideObservable.add(UU)
+          }
+          set onCollisionPositionChange(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._onCollisionPositionChangeObserver && this.onCollisionPositionChangeObservable.remove(this._internalAbstractMeshDataInfo._meshCollisionData._onCollisionPositionChangeObserver), this._internalAbstractMeshDataInfo._meshCollisionData._onCollisionPositionChangeObserver = this.onCollisionPositionChangeObservable.add(UU)
+          }
+          get visibility() {
+            return this._internalAbstractMeshDataInfo._visibility
+          }
+          set visibility(UU) {
+            if (this._internalAbstractMeshDataInfo._visibility === UU) return;
+            const uU = this._internalAbstractMeshDataInfo._visibility;
+            this._internalAbstractMeshDataInfo._visibility = UU, (1 === uU && 1 !== UU || 1 !== uU && 1 === UU) && this._markSubMeshesAsDirty((UU => {
+              UU.markAsMiscDirty(), UU.markAsPrePassDirty()
+            }))
+          }
+          get pointerOverDisableMeshTesting() {
+            return this._internalAbstractMeshDataInfo._pointerOverDisableMeshTesting
+          }
+          set pointerOverDisableMeshTesting(UU) {
+            this._internalAbstractMeshDataInfo._pointerOverDisableMeshTesting = UU
+          }
+          get renderingGroupId() {
+            return this._internalAbstractMeshDataInfo._renderingGroupId
+          }
+          set renderingGroupId(UU) {
+            this._internalAbstractMeshDataInfo._renderingGroupId = UU
+          }
+          get meshBlendingTag() {
+            return this._internalAbstractMeshDataInfo._meshBlendingTag
+          }
+          set meshBlendingTag(UU) {
+            if (!Number.isInteger(UU) || UU < 0 || UU > 255 || 0 !== UU && 0 === (63 & UU)) throw new RangeError("Mesh-blending tag must be 0 or contain a group ID between 1 and 63.");
+            this._internalAbstractMeshDataInfo._meshBlendingTag = UU
+          }
+          get material() {
+            return this._internalAbstractMeshDataInfo._material
+          }
+          set material(UU) {
+            this._setMaterial(UU)
+          }
+          _setMaterial(UU) {
+            this._internalAbstractMeshDataInfo._material !== UU && (this._internalAbstractMeshDataInfo._material && this._internalAbstractMeshDataInfo._material.meshMap && (this._internalAbstractMeshDataInfo._material.meshMap[this.uniqueId] = void 0), this._internalAbstractMeshDataInfo._material = UU, UU && UU.meshMap && (UU.meshMap[this.uniqueId] = this), this.onMaterialChangedObservable.hasObservers() && this.onMaterialChangedObservable.notifyObservers(this), this.LJ && (this.resetDrawCache(void 0, null == UU), this._unBindEffect()))
+          }
+          getMaterialForRenderPass(UU) {
+            return this._internalAbstractMeshDataInfo._materialForRenderPass?.[UU]
+          }
+          setMaterialForRenderPass(UU, uU) {
+            this.resetDrawCache(UU), this._internalAbstractMeshDataInfo._materialForRenderPass || (this._internalAbstractMeshDataInfo._materialForRenderPass = []);
+            const FU = this._internalAbstractMeshDataInfo._materialForRenderPass[UU];
+            FU?.meshMap?.[this.uniqueId] && (FU.meshMap[this.uniqueId] = void 0), this._internalAbstractMeshDataInfo._materialForRenderPass[UU] = uU, uU && uU.meshMap && (uU.meshMap[this.uniqueId] = this)
+          }
+          get receiveShadows() {
+            return this._internalAbstractMeshDataInfo._receiveShadows
+          }
+          set receiveShadows(UU) {
+            this._internalAbstractMeshDataInfo._receiveShadows !== UU && (this._internalAbstractMeshDataInfo._receiveShadows = UU, this._markSubMeshesAsLightDirty())
+          }
+          get hasVertexAlpha() {
+            return this._internalAbstractMeshDataInfo._hasVertexAlpha
+          }
+          set hasVertexAlpha(UU) {
+            this._internalAbstractMeshDataInfo._hasVertexAlpha !== UU && (this._internalAbstractMeshDataInfo._hasVertexAlpha = UU, this._markSubMeshesAsAttributesDirty(), this._markSubMeshesAsMiscDirty())
+          }
+          get useVertexColors() {
+            return this._internalAbstractMeshDataInfo._useVertexColors
+          }
+          set useVertexColors(UU) {
+            this._internalAbstractMeshDataInfo._useVertexColors !== UU && (this._internalAbstractMeshDataInfo._useVertexColors = UU, this._markSubMeshesAsAttributesDirty())
+          }
+          get computeBonesUsingShaders() {
+            return this._internalAbstractMeshDataInfo._computeBonesUsingShaders
+          }
+          set computeBonesUsingShaders(UU) {
+            this._internalAbstractMeshDataInfo._computeBonesUsingShaders !== UU && (this._internalAbstractMeshDataInfo._computeBonesUsingShaders = UU, this._markSubMeshesAsAttributesDirty())
+          }
+          get numBoneInfluencers() {
+            return this._internalAbstractMeshDataInfo._numBoneInfluencers
+          }
+          set numBoneInfluencers(UU) {
+            this._internalAbstractMeshDataInfo._numBoneInfluencers !== UU && (this._internalAbstractMeshDataInfo._numBoneInfluencers = UU, this._markSubMeshesAsAttributesDirty())
+          }
+          get applyFog() {
+            return this._internalAbstractMeshDataInfo._applyFog
+          }
+          set applyFog(UU) {
+            this._internalAbstractMeshDataInfo._applyFog !== UU && (this._internalAbstractMeshDataInfo._applyFog = UU, this._markSubMeshesAsMiscDirty())
+          }
+          get enableDistantPicking() {
+            return this._internalAbstractMeshDataInfo._enableDistantPicking
+          }
+          set enableDistantPicking(UU) {
+            this._internalAbstractMeshDataInfo._enableDistantPicking = UU
+          }
+          get layerMask() {
+            return this._internalAbstractMeshDataInfo._layerMask
+          }
+          set layerMask(UU) {
+            UU !== this._internalAbstractMeshDataInfo._layerMask && (this._internalAbstractMeshDataInfo._layerMask = UU, this._resyncLightSources())
+          }
+          get collisionMask() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._collisionMask
+          }
+          set collisionMask(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._collisionMask = isNaN(UU) ? -1 : UU
+          }
+          get collisionResponse() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._collisionResponse
+          }
+          set collisionResponse(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._collisionResponse = UU
+          }
+          get collisionGroup() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._collisionGroup
+          }
+          set collisionGroup(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._collisionGroup = isNaN(UU) ? -1 : UU
+          }
+          get surroundingMeshes() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._surroundingMeshes
+          }
+          set surroundingMeshes(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._surroundingMeshes = UU
+          }
+          get lightSources() {
+            return this._lightSources
+          }
+          set skeleton(UU) {
+            const uU = this._internalAbstractMeshDataInfo._skeleton;
+            uU && uU.needInitialSkinMatrix && uU._unregisterMeshWithPoseMatrix(this), UU && UU.needInitialSkinMatrix && UU._registerMeshWithPoseMatrix(this), this._internalAbstractMeshDataInfo._skeleton = UU, this._internalAbstractMeshDataInfo._skeleton || (this._bonesTransformMatrices = null), this._markSubMeshesAsAttributesDirty()
+          }
+          get skeleton() {
+            return this._internalAbstractMeshDataInfo._skeleton
+          }
+          constructor(uU) {
+            var FU;
+            let tU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            switch (super(uU, tU, !1), FU = this, this._internalAbstractMeshDataInfo = new JU, this._waitingMaterialId = null, this._waitingMorphTargetManagerId = null, this._waitingSkeletonId = null, this._waitingSkeletonUniqueId = null, this.cullingStrategy = UU.CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY, this.onCollideObservable = new aU.c, this.onCollisionPositionChangeObservable = new aU.c, this.onMaterialChangedObservable = new aU.c, this.definedFacingForward = !0, this._occlusionQuery = null, this._renderingGroup = null, this.alphaIndex = Number.MAX_VALUE, this.oe = UU.DefaultIsPickable, this.isNearPickable = !1, this.isNearGrabbable = !1, this.showSubMeshesBoundingBox = !1, this.isBlocker = !1, this.enablePointerMoveEvents = !1, this.outlineColor = CU.c.Red(), this.outlineWidth = .02, this.overlayColor = CU.c.Red(), this.overlayAlpha = .5, this.useOctreeForRenderingSelection = !0, this.useOctreeForPicking = !0, this.useOctreeForCollisions = !0, this.FL = !1, this.gL = !1, this.actionManager = null, this.ellipsoid = new gU.p(.5, 1, .5), this.ellipsoidOffset = new gU.p(0, 0, 0), this.edgesWidth = 1, this.edgesColor = new CU.e(1, 0, 0, 1), this._edgesRenderer = null, this._masterMesh = null, this._boundingInfo = null, this._boundingInfoIsDirty = !0, this._renderId = 0, this._intersectionsInProgress = new Array, this._unIndexed = !1, this._lightSources = new Array, this._waitingData = {
+                lods: null,
+                actions: null,
+                fY: null
+              }, this._bonesTransformMatrices = null, this._transformMatrixTexture = null, this.onRebuildObservable = new aU.c, this._onCollisionPositionChange = function(UU, uU) {
+                let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+                uU.subtractToRef(FU._internalAbstractMeshDataInfo._meshCollisionData._oldPositionForCollisions, FU._internalAbstractMeshDataInfo._meshCollisionData._diffPositionForCollisions), FU._internalAbstractMeshDataInfo._meshCollisionData._diffPositionForCollisions.length() > PU.b.CollisionsEpsilon && FU.position.addInPlace(FU._internalAbstractMeshDataInfo._meshCollisionData._diffPositionForCollisions), tU && FU.onCollideObservable.notifyObservers(tU), FU.onCollisionPositionChangeObservable.notifyObservers(FU.position)
+              }, tU = this.vY(), this.layerMask = tU.defaultRenderableLayerMask, tU.npU(this), this._resyncLightSources(), this._uniformBuffer = new oU.b(this.vY().uL(), void 0, void 0, uU, !this.vY().uL().isWebGPU), this._buildUniformLayout(), tU.performancePriority) {
+              case 2:
+                this.gL = !0;
+              case 1:
+                this.FL = !0, this.oe = !1
+            }
+          }
+          _buildUniformLayout() {
+            this._uniformBuffer.addUniform("world", 16), this._uniformBuffer.addUniform("visibility", 1), this._uniformBuffer.create()
+          }
+          transferToEffect(UU) {
+            const uU = this._uniformBuffer;
+            uU.cFU("world", UU), uU.updateFloat("visibility", this._internalAbstractMeshDataInfo._visibility), uU.update()
+          }
+          getMeshUniformBuffer() {
+            return this._uniformBuffer
+          }
+          get _isGaussianSplatting() {
+            return !1
+          }
+          getClassName() {
+            return "AbstractMesh"
+          }
+          toString(UU) {
+            let uU = "Name: " + this.name + ", isInstance: " + ("InstancedMesh" === this.getClassName() ? "YES" : "NO");
+            uU += ", # of submeshes: " + (this.LJ ? this.LJ.length : 0);
+            const FU = this._internalAbstractMeshDataInfo._skeleton;
+            return FU && (uU += ", skeleton: " + FU.name), UU && (uU += ", billboard mode: " + ["NONE", "X", "Y", null, "Z", null, null, "ALL"][this.billboardMode], uU += ", freeze wrld mat: " + (this._isWorldMatrixFrozen || this._waitingData.fY ? "YES" : "NO")), uU
+          }
+          _getEffectiveParent() {
+            return this._masterMesh && this.billboardMode !== NU.e.BILLBOARDMODE_NONE ? this._masterMesh : super._getEffectiveParent()
+          }
+          _getActionManagerForTrigger(UU) {
+            let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+            if (this.actionManager && (uU || this.actionManager.isRecursive)) {
+              if (!UU) return this.actionManager;
+              if (this.actionManager.hasSpecificTrigger(UU)) return this.actionManager
+            }
+            return this.parent ? this.parent._getActionManagerForTrigger(UU, !1) : null
+          }
+          _releaseRenderPassId(UU) {}
+          _rebuild() {
+            if (this.onRebuildObservable.notifyObservers(this), null !== this._occlusionQuery && (this._occlusionQuery = null), this.LJ) {
+              for (const UU of this.LJ) UU._rebuild();
+              this.resetDrawCache()
+            }
+          }
+          _resyncLightSources() {
+            this._lightSources.length = 0;
+            for (const UU of this.vY().lights) UU.isEnabled() && UU.canAffectMesh(this) && this._lightSources.push(UU);
+            this._markSubMeshesAsLightDirty()
+          }
+          _resyncLightSource(UU) {
+            const uU = UU.isEnabled() && UU.canAffectMesh(this),
+              FU = this._lightSources.indexOf(UU);
+            let tU = !1;
+            if (-1 === FU) {
+              if (!uU) return;
+              this._lightSources.push(UU)
+            } else {
+              if (uU) return;
+              tU = !0, this._lightSources.splice(FU, 1)
+            }
+            this._markSubMeshesAsLightDirty(tU)
+          }
+          _unBindEffect() {
+            for (const UU of this.LJ) UU.setEffect(null)
+          }
+          _removeLightSource(UU, uU) {
+            const FU = this._lightSources.indexOf(UU); - 1 !== FU && (this._lightSources.splice(FU, 1), this._markSubMeshesAsLightDirty(uU))
+          }
+          _markSubMeshesAsDirty(UU) {
+            if (this.LJ)
+              for (const uU of this.LJ)
+                for (let FU = 0; FU < uU._drawWrappers.length; ++FU) {
+                  const tU = uU._drawWrappers[FU];
+                  tU && tU.defines && tU.defines.markAllAsDirty && UU(tU.defines)
+                }
+          }
+          _markSubMeshesAsLightDirty() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            this._markSubMeshesAsDirty((uU => uU.markAsLightDirty(UU)))
+          }
+          _markSubMeshesAsAttributesDirty() {
+            this._markSubMeshesAsDirty((UU => UU.markAsAttributesDirty()))
+          }
+          _markSubMeshesAsMiscDirty() {
+            this._markSubMeshesAsDirty((UU => UU.markAsMiscDirty()))
+          }
+          SaU(UU) {
+            return this._currentRenderId = Number.MAX_VALUE, super.SaU(UU), this._isDirty = !0, this
+          }
+          resetDrawCache(UU) {
+            let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (this.LJ)
+              for (const FU of this.LJ) FU.resetDrawCache(UU, uU)
+          }
+          get isBlocked() {
+            return !1
+          }
+          getLOD(UU) {
+            return this
+          }
+          getTotalVertices() {
+            return 0
+          }
+          getTotalIndices() {
+            return 0
+          }
+          WpU() {
+            return null
+          }
+          getVerticesData(UU) {
+            return null
+          }
+          setVerticesData(UU, uU, FU, tU) {
+            return this
+          }
+          updateVerticesData(UU, uU, FU, tU) {
+            return this
+          }
+          setIndices(UU, uU) {
+            return this
+          }
+          isVerticesDataPresent(UU) {
+            return !1
+          }
+          nD() {
+            return this._masterMesh ? this._masterMesh.nD() : (this._boundingInfoIsDirty && (this._boundingInfoIsDirty = !1, this._updateBoundingInfo()), this._boundingInfo)
+          }
+          getRawBoundingInfo() {
+            return this.rawBoundingInfo ?? this.nD()
+          }
+          setBoundingInfo(UU) {
+            return this._boundingInfo = UU, this
+          }
+          get hasBoundingInfo() {
+            return null !== this._boundingInfo
+          }
+          buildBoundingInfo(UU, uU, FU) {
+            return this._boundingInfo = new AU.e(UU, uU, FU), this._boundingInfo
+          }
+          normalizeToUnitCube() {
+            let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+              uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              FU = arguments.length > 2 ? arguments[2] : void 0;
+            return super.normalizeToUnitCube(UU, uU, FU)
+          }
+          get useBones() {
+            return this.skeleton && this.vY().skeletonsEnabled && this.isVerticesDataPresent(pU.n.MatricesIndicesKind) && this.isVerticesDataPresent(pU.n.MatricesWeightsKind)
+          }
+          _preActivate() {}
+          _preActivateForIntermediateRendering(UU) {}
+          _activate(UU, uU) {
+            return this._renderId = UU, !0
+          }
+          _postActivate() {}
+          _freeze() {}
+          _unFreeze() {}
+          getWorldMatrix() {
+            return this._masterMesh && this.billboardMode === NU.e.BILLBOARDMODE_NONE ? this._masterMesh.getWorldMatrix() : super.getWorldMatrix()
+          }
+          _getWorldMatrixDeterminant() {
+            return this._masterMesh ? this._masterMesh._getWorldMatrixDeterminant() : super._getWorldMatrixDeterminant()
+          }
+          get JY() {
+            return !1
+          }
+          get QdU() {
+            return !1
+          }
+          get hasThinInstances() {
+            return !1
+          }
+          movePOV(UU, uU, FU) {
+            return this.position.addInPlace(this.calcMovePOV(UU, uU, FU)), this
+          }
+          calcMovePOV(UU, uU, FU) {
+            const tU = new gU.e;
+            (this.rotationQuaternion ? this.rotationQuaternion : gU.h.RotationYawPitchRoll(this.rotation.y, this.rotation.x, this.rotation.z)).toRotationMatrix(tU);
+            const aU = gU.p.Zero(),
+              pU = this.definedFacingForward ? -1 : 1;
+            return gU.p.TransformCoordinatesFromFloatsToRef(UU * pU, uU, FU * pU, tU, aU), aU
+          }
+          rotatePOV(UU, uU, FU) {
+            return this.rotation.addInPlace(this.calcRotatePOV(UU, uU, FU)), this
+          }
+          calcRotatePOV(UU, uU, FU) {
+            const tU = this.definedFacingForward ? 1 : -1;
+            return new gU.p(UU * tU, uU, FU * tU)
+          }
+          _refreshBoundingInfo(UU, uU) {
+            if (UU) {
+              const FU = (0, qU.f)(UU, 0, this.getTotalVertices(), uU);
+              this._boundingInfo ? this._boundingInfo.reConstruct(FU.minimum, FU.maximum) : this._boundingInfo = new AU.e(FU.minimum, FU.maximum)
+            }
+            if (this.LJ)
+              for (let FU = 0; FU < this.LJ.length; FU++) this.LJ[FU].refreshBoundingInfo(UU);
+            this._updateBoundingInfo()
+          }
+          _refreshBoundingInfoDirect(UU) {
+            if (this._boundingInfo ? this._boundingInfo.reConstruct(UU.minimum, UU.maximum) : this._boundingInfo = new AU.e(UU.minimum, UU.maximum), this.LJ)
+              for (let uU = 0; uU < this.LJ.length; uU++) this.LJ[uU].refreshBoundingInfo(null);
+            this._updateBoundingInfo()
+          }
+          static _ApplySkeleton(UU, uU, FU, tU, aU, nU, NU) {
+            ! function(UU, uU, FU, tU, aU, nU, NU) {
+              const dU = gU.m.tL[0],
+                AU = gU.m.Matrix[0],
+                oU = gU.m.Matrix[1],
+                WU = uU === pU.n.NormalKind ? gU.p.TransformNormalFromFloatsToRef : gU.p.TransformCoordinatesFromFloatsToRef;
+              for (let pU = 0, KU = 0; pU < UU.length; pU += 3, KU += 4) {
+                let uU, xU;
+                for (AU.reset(), uU = 0; uU < 4; uU++) xU = aU[KU + uU], xU > 0 && (gU.e.FromFloat32ArrayToRefScaled(FU, Math.floor(16 * tU[KU + uU]), xU, oU), AU.addToSelf(oU));
+                if (nU && NU)
+                  for (uU = 0; uU < 4; uU++) xU = NU[KU + uU], xU > 0 && (gU.e.FromFloat32ArrayToRefScaled(FU, Math.floor(16 * nU[KU + uU]), xU, oU), AU.addToSelf(oU));
+                WU(UU[pU], UU[pU + 1], UU[pU + 2], AU, dU), dU.toArray(UU, pU)
+              }
+            }(UU, uU, FU, tU, aU, nU, NU)
+          }
+          _getData(uU, FU) {
+            let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pU.n.PositionKind;
+            const aU = uU.cache,
+              nU = UU => {
+                if (aU) {
+                  const uU = aU._vertexData || (aU._vertexData = {});
+                  return uU[UU] || this.copyVerticesData(UU, uU), uU[UU]
+                }
+                return this.getVerticesData(UU)
+              };
+            if (FU || (FU = nU(tU)), !FU) return null;
+            aU ? (aU._outputData ? aU._outputData.set(FU) : aU._outputData = new Float32Array(FU), FU = aU._outputData) : (uU.applyMorph && this.morphTargetManager || uU.applySkeleton && this.skeleton || uU.applyBakedVertexAnimation && this.bakedVertexAnimationManager?.isEnabled) && (FU = FU.slice()), uU.applyMorph && this.morphTargetManager && function(UU, uU, FU) {
+              let tU;
+              switch (uU) {
+                case pU.n.PositionKind:
+                  tU = UU => UU.getPositions();
+                  break;
+                case pU.n.NormalKind:
+                  tU = UU => UU.getNormals();
+                  break;
+                case pU.n.TangentKind:
+                  tU = UU => UU.getTangents();
+                  break;
+                case pU.n.UVKind:
+                  tU = UU => UU.getUVs();
+                  break;
+                case pU.n.UV2Kind:
+                  tU = UU => UU.getUV2s();
+                  break;
+                case pU.n.ColorKind:
+                  tU = UU => UU.getColors();
+                  break;
+                default:
+                  return
+              }
+              for (let aU = 0; aU < UU.length; aU++) {
+                let uU = UU[aU];
+                for (let gU = 0; gU < FU.numTargets; gU++) {
+                  const pU = FU.getTarget(gU),
+                    nU = pU.influence;
+                  if (0 !== nU) {
+                    const FU = tU(pU);
+                    FU && (uU += (FU[aU] - UU[aU]) * nU)
+                  }
+                }
+                UU[aU] = uU
+              }
+            }(FU, tU, this.morphTargetManager);
+            const NU = this.bakedVertexAnimationManager;
+            let dU = !1;
+            if (uU.applyBakedVertexAnimation && NU?.isEnabled) {
+              const UU = nU(pU.n.MatricesIndicesKind),
+                aU = nU(pU.n.MatricesWeightsKind);
+              if (aU && UU) {
+                const gU = this.numBoneInfluencers > 4,
+                  AU = gU ? nU(pU.n.MatricesIndicesExtraKind) : null,
+                  oU = gU ? nU(pU.n.MatricesWeightsExtraKind) : null;
+                dU = cU(FU, tU, NU, uU.bakedVertexAnimationSettings ?? NU.animationParameters, UU, aU, AU, oU, this.numBoneInfluencers)
+              }
+            }
+            if (!dU && uU.applySkeleton && this.skeleton) {
+              const uU = nU(pU.n.MatricesIndicesKind),
+                aU = nU(pU.n.MatricesWeightsKind);
+              if (aU && uU) {
+                const gU = this.numBoneInfluencers > 4,
+                  NU = gU ? nU(pU.n.MatricesIndicesExtraKind) : null,
+                  dU = gU ? nU(pU.n.MatricesWeightsExtraKind) : null,
+                  AU = this.skeleton.getTransformMatrices(this);
+                UU._ApplySkeleton(FU, tU, AU, uU, aU, NU, dU)
+              }
+            }
+            if (!1 !== uU.updatePositionsArray && tU === pU.n.PositionKind) {
+              const UU = this._internalAbstractMeshDataInfo._positions || [],
+                uU = UU.length;
+              if (UU.length = FU.length / 3, uU < UU.length)
+                for (let FU = uU; FU < UU.length; FU++) UU[FU] = new gU.p;
+              for (let tU = 0, aU = 0; tU < UU.length; tU++, aU += 3) UU[tU].lFU(FU[aU], FU[aU + 1], FU[aU + 2]);
+              this._internalAbstractMeshDataInfo._positions = UU
+            }
+            return FU
+          }
+          getNormalsData() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+              uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            return this._getData({
+              applySkeleton: UU,
+              applyMorph: uU,
+              updatePositionsArray: !1
+            }, null, pU.n.NormalKind)
+          }
+          sUU() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+              uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            return this._getData({
+              applySkeleton: UU,
+              applyMorph: uU,
+              updatePositionsArray: !1
+            }, FU, pU.n.PositionKind)
+          }
+          _updateBoundingInfo() {
+            return this._boundingInfo ? this._boundingInfo.update(this.worldMatrixFromCache) : this._boundingInfo = new AU.e(gU.p.Zero(), gU.p.Zero(), this.worldMatrixFromCache), this._updateSubMeshesBoundingInfo(this.worldMatrixFromCache), this
+          }
+          _updateSubMeshesBoundingInfo(UU) {
+            if (!this.LJ) return this;
+            const uU = this.LJ.length;
+            for (let FU = 0; FU < uU; FU++) {
+              const tU = this.LJ[FU];
+              (uU > 1 || !tU.IsGlobal) && tU.updateBoundingInfo(UU)
+            }
+            return this
+          }
+          _afterComputeWorldMatrix() {
+            this.gL || (this._boundingInfoIsDirty = !0)
+          }
+          isInFrustum(UU) {
+            return this.nD().isInFrustum(UU, this.cullingStrategy)
+          }
+          isCompletelyInFrustum(UU) {
+            return this.nD().isCompletelyInFrustum(UU)
+          }
+          JdU(UU) {
+            let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              FU = arguments.length > 2 ? arguments[2] : void 0;
+            const tU = this.nD(),
+              aU = UU.nD();
+            if (tU.intersects(aU, uU)) return !0;
+            if (FU)
+              for (const gU of this.getChildMeshes())
+                if (gU.JdU(UU, uU, !0)) return !0;
+            return !1
+          }
+          intersectsPoint(UU) {
+            return this.nD().intersectsPoint(UU)
+          }
+          get checkCollisions() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._checkCollisions
+          }
+          set checkCollisions(UU) {
+            this._internalAbstractMeshDataInfo._meshCollisionData._checkCollisions = UU
+          }
+          get collider() {
+            return this._internalAbstractMeshDataInfo._meshCollisionData._collider
+          }
+          moveWithCollisions(UU) {
+            let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+            this.getAbsolutePosition().addToRef(this.ellipsoidOffset, this._internalAbstractMeshDataInfo._meshCollisionData._oldPositionForCollisions);
+            const FU = this.vY().collisionCoordinator;
+            return this._internalAbstractMeshDataInfo._meshCollisionData._collider || (this._internalAbstractMeshDataInfo._meshCollisionData._collider = FU.createCollider()), this._internalAbstractMeshDataInfo._meshCollisionData._collider._radius = this.ellipsoid, FU.getNewPosition(this._internalAbstractMeshDataInfo._meshCollisionData._oldPositionForCollisions, UU, this._internalAbstractMeshDataInfo._meshCollisionData._collider, this.collisionRetryCount, this, this._onCollisionPositionChange, this.uniqueId, uU), this
+          }
+          _collideForSubMesh(UU, uU, FU) {
+            if (this._generatePointsArray(), !this._positions) return this;
+            if (!UU._lastColliderWorldVertices || !UU._lastColliderTransformMatrix.equals(uU)) {
+              UU._lastColliderTransformMatrix = uU.clone(), UU._lastColliderWorldVertices = [], UU._trianglePlanes = [];
+              const FU = UU.verticesStart,
+                tU = UU.verticesStart + UU.verticesCount;
+              for (let aU = FU; aU < tU; aU++) UU._lastColliderWorldVertices.push(gU.p.TransformCoordinates(this._positions[aU], uU))
+            }
+            return FU._collide(UU._trianglePlanes, UU._lastColliderWorldVertices, this.WpU(), UU.indexStart, UU.indexStart + UU.indexCount, UU.verticesStart, !!UU.pL(), this, this._shouldConvertRHS(), 7 === UU.pL()?.fillMode), this
+          }
+          _processCollisionsForSubMeshes(UU, uU) {
+            const FU = this._scene.getCollidingSubMeshCandidates(this, UU),
+              tU = FU.length;
+            for (let aU = 0; aU < tU; aU++) {
+              const gU = FU.data[aU];
+              tU > 1 && !gU._checkCollision(UU) || this._collideForSubMesh(gU, uU, UU)
+            }
+            return this
+          }
+          _shouldConvertRHS() {
+            return !1
+          }
+          _checkCollision(UU) {
+            if (!this.nD()._checkCollision(UU)) return this;
+            const uU = gU.m.Matrix[0],
+              FU = gU.m.Matrix[1];
+            return gU.e.ScalingToRef(1 / UU._radius.x, 1 / UU._radius.y, 1 / UU._radius.z, uU), this.worldMatrixFromCache.multiplyToRef(uU, FU), this._processCollisionsForSubMeshes(UU, FU), this
+          }
+          _generatePointsArray() {
+            return !1
+          }
+          intersects(UU, uU, FU) {
+            let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              aU = arguments.length > 4 ? arguments[4] : void 0,
+              pU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+            const nU = new dU.b,
+              NU = this.getClassName(),
+              AU = "InstancedLinesMesh" === NU || "LinesMesh" === NU || "GreasedLineMesh" === NU ? this.intersectionThreshold : 0,
+              oU = this.nD();
+            if (!this.LJ) return nU;
+            if (!pU && (!UU.intersectsSphere(oU.KdU, AU) || !UU.intersectsBox(oU.boundingBox, AU))) return nU;
+            if (tU) return nU.hit = !pU, nU.pickedMesh = pU ? null : this, nU.distance = pU ? 0 : gU.p.Distance(UU.origin, oU.KdU.center), nU.subMeshId = 0, nU;
+            if (!this._generatePointsArray()) return nU;
+            let WU = null;
+            const KU = this._scene.getIntersectingSubMeshCandidates(this, UU),
+              xU = KU.length;
+            let LU = !1;
+            for (let gU = 0; gU < xU; gU++) {
+              const UU = KU.data[gU].pL();
+              if (UU && (7 == UU.fillMode || 0 == UU.fillMode || 1 == UU.fillMode || 2 == UU.fillMode || 4 == UU.fillMode)) {
+                LU = !0;
+                break
+              }
+            }
+            if (!LU) return nU.hit = !0, nU.pickedMesh = this, nU.distance = gU.p.Distance(UU.origin, oU.KdU.center), nU.subMeshId = -1, nU;
+            for (let gU = 0; gU < xU; gU++) {
+              const tU = KU.data[gU];
+              if (xU > 1 && !pU && !tU.canIntersects(UU)) continue;
+              const aU = tU.intersects(UU, this._positions, this.WpU(), uU, FU);
+              if (aU && (uU || !WU || aU.distance < WU.distance) && (WU = aU, WU.subMeshId = tU._id, WU._internalSubMeshId = gU, uU)) break
+            }
+            if (WU) {
+              const uU = aU ?? this.getWorldMatrix(),
+                FU = gU.m.tL[0],
+                tU = gU.m.tL[1];
+              gU.p.TransformCoordinatesToRef(UU.origin, uU, FU), UU.direction.scaleToRef(WU.distance, tU);
+              const pU = gU.p.TransformNormal(tU, uU).addInPlace(FU);
+              return nU.hit = !0, nU.distance = gU.p.Distance(FU, pU), nU.pickedPoint = pU, nU.pickedMesh = this, nU.bu = WU.bu || 0, nU.bv = WU.bv || 0, nU.subMeshFaceId = WU.faceId, nU.faceId = WU.faceId + KU.data[WU._internalSubMeshId].indexStart / (-1 !== this.getClassName().indexOf("LinesMesh") ? 2 : 3), nU.subMeshId = WU.subMeshId, nU
+            }
+            return nU
+          }
+          clone(UU, uU, FU) {
+            return null
+          }
+          releaseSubMeshes() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            if (this.LJ)
+              for (; this.LJ.length;) this.LJ[0].dispose(UU);
+            else this.LJ = [];
+            return this
+          }
+          dispose(UU) {
+            let uU, FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            const tU = this.vY();
+            for (this._scene.useMaterialMeshMap && this._internalAbstractMeshDataInfo._material && this._internalAbstractMeshDataInfo._material.meshMap && (this._internalAbstractMeshDataInfo._material.meshMap[this.uniqueId] = void 0), tU.freeActiveMeshes(), tU.freeRenderingGroups(), tU.renderingManager.maintainStateBetweenFrames && tU.renderingManager.restoreDispachedFlags(), void 0 !== this.actionManager && null !== this.actionManager && (this.actionManager.disposeWhenUnowned && !this._scene.meshes.some((UU => UU !== this && UU.actionManager === this.actionManager)) && this.actionManager.dispose(), this.actionManager = null), this._internalAbstractMeshDataInfo._skeleton = null, this._transformMatrixTexture && (this._transformMatrixTexture.dispose(), this._transformMatrixTexture = null), uU = 0; uU < this._intersectionsInProgress.length; uU++) {
+              const UU = this._intersectionsInProgress[uU],
+                FU = UU._intersectionsInProgress.indexOf(this);
+              UU._intersectionsInProgress.splice(FU, 1)
+            }
+            this._intersectionsInProgress.length = 0;
+            const aU = tU.lights;
+            for (const pU of aU) {
+              let UU = pU.includedOnlyMeshes.indexOf(this); - 1 !== UU && pU.includedOnlyMeshes.splice(UU, 1), UU = pU.excludedMeshes.indexOf(this), -1 !== UU && pU.excludedMeshes.splice(UU, 1);
+              const uU = pU.getShadowGenerators();
+              if (uU) {
+                const FU = uU.values();
+                for (let uU = FU.next(); !0 !== uU.done; uU = FU.next()) {
+                  const FU = uU.value.getShadowMap();
+                  FU && FU.renderList && (UU = FU.renderList.indexOf(this), -1 !== UU && FU.renderList.splice(UU, 1))
+                }
+              }
+            }
+            this.releaseSubMeshes(tU._isDisposing);
+            const gU = tU.uL();
+            if (null !== this._occlusionQuery && (this.isOcclusionQueryInProgress = !1, gU.deleteQuery(this._occlusionQuery), this._occlusionQuery = null), gU.wipeCaches(), tU.VY(this), this._parentContainer) {
+              const UU = this._parentContainer.meshes.indexOf(this);
+              UU > -1 && this._parentContainer.meshes.splice(UU, 1), this._parentContainer = null
+            }
+            if (FU && this.material && ("MultiMaterial" === this.material.getClassName() ? this.material.dispose(!1, !0, !0) : this.material.dispose(!1, !0)), !UU)
+              for (uU = 0; uU < tU.bJ.length; uU++) tU.bJ[uU].emitter === this && (tU.bJ[uU].dispose(), uU--);
+            this._internalAbstractMeshDataInfo._facetData.facetDataEnabled && this.disableFacetData(), this._uniformBuffer.dispose(), this.onAfterWorldMatrixUpdateObservable.clear(), this.onCollideObservable.clear(), this.onCollisionPositionChangeObservable.clear(), this.onRebuildObservable.clear(), super.dispose(UU, FU)
+          }
+          _initFacetData() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            UU.facetNormals || (UU.facetNormals = []), UU.facetPositions || (UU.facetPositions = []), UU.facetPartitioning || (UU.facetPartitioning = new Array), UU.facetNb = this.WpU().length / 3 | 0, UU.partitioningSubdivisions = UU.partitioningSubdivisions ? UU.partitioningSubdivisions : 10, UU.partitioningBBoxRatio = UU.partitioningBBoxRatio ? UU.partitioningBBoxRatio : 1.01;
+            for (let uU = 0; uU < UU.facetNb; uU++) UU.facetNormals[uU] = gU.p.Zero(), UU.facetPositions[uU] = gU.p.Zero();
+            return UU.facetDataEnabled = !0, this
+          }
+          updateFacetData() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            UU.facetDataEnabled || this._initFacetData();
+            const uU = this.getVerticesData(pU.n.PositionKind),
+              FU = this.WpU(),
+              tU = this.getVerticesData(pU.n.NormalKind)?.slice(),
+              aU = this.nD();
+            if (UU.facetDepthSort && !UU.facetDepthSortEnabled) {
+              if (UU.facetDepthSortEnabled = !0, FU instanceof Uint16Array) UU.depthSortedIndices = new Uint16Array(FU);
+              else if (FU instanceof Uint32Array) UU.depthSortedIndices = new Uint32Array(FU);
+              else {
+                let uU = !1;
+                for (let UU = 0; UU < FU.length; UU++)
+                  if (FU[UU] > 65535) {
+                    uU = !0;
+                    break
+                  } UU.depthSortedIndices = uU ? new Uint32Array(FU) : new Uint16Array(FU)
+              }
+              if (UU.facetDepthSortFunction = function(UU, uU) {
+                  return uU.sqDistance - UU.sqDistance
+                }, !UU.facetDepthSortFrom) {
+                const uU = this.vY().activeCamera;
+                UU.facetDepthSortFrom = uU ? uU.position : gU.p.Zero()
+              }
+              UU.depthSortedFacets = [];
+              for (let uU = 0; uU < UU.facetNb; uU++) {
+                const FU = {
+                  ind: 3 * uU,
+                  sqDistance: 0
+                };
+                UU.depthSortedFacets.push(FU)
+              }
+              UU.invertedMatrix = gU.e.Identity(), UU.facetDepthSortOrigin = gU.p.Zero()
+            }
+            UU.bbSize.x = aU.maximum.x - aU.minimum.x > vU.d ? aU.maximum.x - aU.minimum.x : vU.d, UU.bbSize.y = aU.maximum.y - aU.minimum.y > vU.d ? aU.maximum.y - aU.minimum.y : vU.d, UU.bbSize.z = aU.maximum.z - aU.minimum.z > vU.d ? aU.maximum.z - aU.minimum.z : vU.d;
+            let NU = UU.bbSize.x > UU.bbSize.y ? UU.bbSize.x : UU.bbSize.y;
+            if (NU = NU > UU.bbSize.z ? NU : UU.bbSize.z, UU.subDiv.max = UU.partitioningSubdivisions, UU.subDiv.X = Math.floor(UU.subDiv.max * UU.bbSize.x / NU), UU.subDiv.Y = Math.floor(UU.subDiv.max * UU.bbSize.y / NU), UU.subDiv.Z = Math.floor(UU.subDiv.max * UU.bbSize.z / NU), UU.subDiv.X = UU.subDiv.X < 1 ? 1 : UU.subDiv.X, UU.subDiv.Y = UU.subDiv.Y < 1 ? 1 : UU.subDiv.Y, UU.subDiv.Z = UU.subDiv.Z < 1 ? 1 : UU.subDiv.Z, UU.facetParameters.facetNormals = this.getFacetLocalNormals(), UU.facetParameters.facetPositions = this.getFacetLocalPositions(), UU.facetParameters.facetPartitioning = this.getFacetLocalPartitioning(), UU.facetParameters.bInfo = aU, UU.facetParameters.bbSize = UU.bbSize, UU.facetParameters.subDiv = UU.subDiv, UU.facetParameters.ratio = this.partitioningBBoxRatio, UU.facetParameters.depthSort = UU.facetDepthSort, UU.facetDepthSort && UU.facetDepthSortEnabled && (this.computeWorldMatrix(!0), this._worldMatrix.invertToRef(UU.invertedMatrix), gU.p.TransformCoordinatesToRef(UU.facetDepthSortFrom, UU.invertedMatrix, UU.facetDepthSortOrigin), UU.facetParameters.distanceTo = UU.facetDepthSortOrigin), UU.facetParameters.depthSortedFacets = UU.depthSortedFacets, tU && nU.e.ComputeNormals(uU, FU, tU, UU.facetParameters), UU.facetDepthSort && UU.facetDepthSortEnabled) {
+              UU.depthSortedFacets.sort(UU.facetDepthSortFunction);
+              const uU = UU.depthSortedIndices.length / 3 | 0;
+              for (let tU = 0; tU < uU; tU++) {
+                const uU = UU.depthSortedFacets[tU].ind;
+                UU.depthSortedIndices[3 * tU] = FU[uU], UU.depthSortedIndices[3 * tU + 1] = FU[uU + 1], UU.depthSortedIndices[3 * tU + 2] = FU[uU + 2]
+              }
+              this.updateIndices(UU.depthSortedIndices, void 0, !0)
+            }
+            return this
+          }
+          getFacetLocalNormals() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            return UU.facetNormals || this.updateFacetData(), UU.facetNormals
+          }
+          getFacetLocalPositions() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            return UU.facetPositions || this.updateFacetData(), UU.facetPositions
+          }
+          getFacetLocalPartitioning() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            return UU.facetPartitioning || this.updateFacetData(), UU.facetPartitioning
+          }
+          getFacetPosition(UU) {
+            const uU = gU.p.Zero();
+            return this.getFacetPositionToRef(UU, uU), uU
+          }
+          getFacetPositionToRef(UU, uU) {
+            const FU = this.getFacetLocalPositions()[UU],
+              tU = this.getWorldMatrix();
+            return gU.p.TransformCoordinatesToRef(FU, tU, uU), this
+          }
+          getFacetNormal(UU) {
+            const uU = gU.p.Zero();
+            return this.getFacetNormalToRef(UU, uU), uU
+          }
+          getFacetNormalToRef(UU, uU) {
+            const FU = this.getFacetLocalNormals()[UU];
+            return gU.p.TransformNormalToRef(FU, this.getWorldMatrix(), uU), this
+          }
+          getFacetsAtLocalCoordinates(UU, uU, FU) {
+            const tU = this.nD(),
+              aU = this._internalAbstractMeshDataInfo._facetData,
+              gU = Math.floor((UU - tU.minimum.x * aU.partitioningBBoxRatio) * aU.subDiv.X * aU.partitioningBBoxRatio / aU.bbSize.x),
+              pU = Math.floor((uU - tU.minimum.y * aU.partitioningBBoxRatio) * aU.subDiv.Y * aU.partitioningBBoxRatio / aU.bbSize.y),
+              nU = Math.floor((FU - tU.minimum.z * aU.partitioningBBoxRatio) * aU.subDiv.Z * aU.partitioningBBoxRatio / aU.bbSize.z);
+            return gU < 0 || gU > aU.subDiv.max || pU < 0 || pU > aU.subDiv.max || nU < 0 || nU > aU.subDiv.max ? null : aU.facetPartitioning[gU + aU.subDiv.max * pU + aU.subDiv.max * aU.subDiv.max * nU]
+          }
+          getClosestFacetAtCoordinates(UU, uU, FU, tU) {
+            let aU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+              pU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const nU = this.getWorldMatrix(),
+              NU = gU.m.Matrix[5];
+            nU.invertToRef(NU);
+            const dU = gU.m.tL[8];
+            gU.p.TransformCoordinatesFromFloatsToRef(UU, uU, FU, NU, dU);
+            const AU = this.getClosestFacetAtLocalCoordinates(dU.x, dU.y, dU.z, tU, aU, pU);
+            return tU && gU.p.TransformCoordinatesFromFloatsToRef(tU.x, tU.y, tU.z, nU, tU), AU
+          }
+          getClosestFacetAtLocalCoordinates(UU, uU, FU, tU) {
+            let aU, gU, pU, nU, NU, dU, AU, oU, WU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+              KU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              xU = null;
+            const LU = this.getFacetLocalPositions(),
+              eU = this.getFacetLocalNormals(),
+              bU = this.getFacetsAtLocalCoordinates(UU, uU, FU);
+            if (!bU) return null;
+            let qU, CU, vU, iU, sU = Number.MAX_VALUE;
+            for (let GU = 0; GU < bU.length; GU++) CU = bU[GU], vU = eU[CU], iU = LU[CU], nU = (UU - iU.x) * vU.x + (uU - iU.y) * vU.y + (FU - iU.z) * vU.z, (!WU || WU && KU && nU >= 0 || WU && !KU && nU <= 0) && (nU = vU.x * iU.x + vU.y * iU.y + vU.z * iU.z, NU = -(vU.x * UU + vU.y * uU + vU.z * FU - nU) / (vU.x * vU.x + vU.y * vU.y + vU.z * vU.z), dU = UU + vU.x * NU, AU = uU + vU.y * NU, oU = FU + vU.z * NU, aU = dU - UU, gU = AU - uU, pU = oU - FU, qU = aU * aU + gU * gU + pU * pU, qU < sU && (sU = qU, xU = CU, tU && (tU.x = dU, tU.y = AU, tU.z = oU)));
+            return xU
+          }
+          getFacetDataParameters() {
+            return this._internalAbstractMeshDataInfo._facetData.facetParameters
+          }
+          disableFacetData() {
+            const UU = this._internalAbstractMeshDataInfo._facetData;
+            return UU.facetDataEnabled && (UU.facetDataEnabled = !1, UU.facetPositions = [], UU.facetNormals = [], UU.facetPartitioning = new Array, UU.facetParameters = {}, UU.depthSortedIndices = new Uint32Array(0)), this
+          }
+          updateIndices(UU, uU) {
+            return this
+          }
+          createNormals(UU) {
+            const uU = this.getVerticesData(pU.n.PositionKind),
+              FU = this.WpU();
+            let tU;
+            return tU = this.isVerticesDataPresent(pU.n.NormalKind) ? this.getVerticesData(pU.n.NormalKind) : [], nU.e.ComputeNormals(uU, FU, tU, {
+              useRightHandedSystem: this.vY().useRightHandedSystem
+            }), this.setVerticesData(pU.n.NormalKind, tU, UU), this
+          }
+          async optimizeIndicesAsync() {
+            const UU = this.WpU();
+            if (!UU) return this;
+            const {
+              OptimizeIndices: uU
+            } = await FU.e(704).then((() => FU(57627)));
+            return uU(UU), this.setIndices(UU, this.getTotalVertices()), this
+          }
+          alignWithNormal(UU, uU) {
+            uU || (uU = iU.c.Y);
+            const FU = gU.m.tL[0],
+              tU = gU.m.tL[1];
+            return gU.p.CrossToRef(uU, UU, tU), gU.p.CrossToRef(UU, tU, FU), this.rotationQuaternion ? gU.h.RotationQuaternionFromAxisToRef(FU, UU, tU, this.rotationQuaternion) : gU.p.RotationFromAxisToRef(FU, UU, tU, this.rotation), this
+          }
+          _checkOcclusionQuery() {
+            return !1
+          }
+          disableEdgesRendering() {
+            throw (0, eU.i)("EdgesRenderer")
+          }
+          enableEdgesRendering(UU, uU, FU) {
+            throw (0, eU.i)("EdgesRenderer")
+          }
+          getConnectedParticleSystems() {
+            return this._scene.bJ.filter((UU => UU.emitter === this))
+          }
+        }, (() => {
+          const FU = "function" === typeof Symbol && Symbol.metadata ? Object.create(WU[Symbol.metadata] ?? null) : void 0;
+          uU = [GU.i.filter((function() {
+            return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0]) && !Array.isArray(arguments.length <= 3 ? void 0 : arguments[3]) && !Array.isArray(arguments.length <= 4 ? void 0 : arguments[4]) && !Array.isArray(arguments.length <= 5 ? void 0 : arguments[5]) && !Array.isArray(arguments.length <= 6 ? void 0 : arguments[6])
+          }))], (0, tU.j)(UU, null, uU, {
+            kind: "method",
+            name: "_ApplySkeleton",
+            static: !0,
+            private: !1,
+            access: {
+              has: UU => "_ApplySkeleton" in UU,
+              get: UU => UU._ApplySkeleton
+            },
+            metadata: FU
+          }, null, KU), FU && Object.defineProperty(UU, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: FU
+          })
+        })(), UU.OCCLUSION_TYPE_NONE = ((0, tU.l)(UU, KU), 0), UU.OCCLUSION_TYPE_OPTIMISTIC = 1, UU.OCCLUSION_TYPE_STRICT = 2, UU.OCCLUSION_ALGORITHM_TYPE_ACCURATE = 0, UU.OCCLUSION_ALGORITHM_TYPE_CONSERVATIVE = 1, UU.CULLINGSTRATEGY_STANDARD = 0, UU.CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, UU.CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, UU.CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, UU.DefaultIsPickable = !0, UU
+      })(),
+      ZU = !1;
+
+    function jU() {
+      ZU || (ZU = !0, (0, hU.f)("BABYLON.AbstractMesh", SU))
+    }(KU = SU.prototype).createOrUpdateSubmeshesOctree ?? (KU.createOrUpdateSubmeshesOctree = (0, eU.g)("AbstractMesh", "createOrUpdateSubmeshesOctree")), (xU = SU.prototype).getPhysicsImpostor ?? (xU.getPhysicsImpostor = (0, eU.g)("AbstractMesh", "getPhysicsImpostor")), (LU = SU.prototype).setPhysicsLinkWith ?? (LU.setPhysicsLinkWith = (0, eU.g)("AbstractMesh", "setPhysicsLinkWith")), Object.getOwnPropertyDescriptor(SU.prototype, "occlusionRetryCount") || Object.defineProperty(SU.prototype, "occlusionRetryCount", (0, eU.c)("AbstractMesh", "occlusionRetryCount")), Object.getOwnPropertyDescriptor(SU.prototype, "occlusionType") || Object.defineProperty(SU.prototype, "occlusionType", (0, eU.c)("AbstractMesh", "occlusionType")), Object.getOwnPropertyDescriptor(SU.prototype, "occlusionQueryAlgorithmType") || Object.defineProperty(SU.prototype, "occlusionQueryAlgorithmType", (0, eU.c)("AbstractMesh", "occlusionQueryAlgorithmType")), Object.getOwnPropertyDescriptor(SU.prototype, "isOccluded") || Object.defineProperty(SU.prototype, "isOccluded", (0, eU.c)("AbstractMesh", "isOccluded")), Object.getOwnPropertyDescriptor(SU.prototype, "isOcclusionQueryInProgress") || Object.defineProperty(SU.prototype, "isOcclusionQueryInProgress", (0, eU.c)("AbstractMesh", "isOcclusionQueryInProgress")), Object.getOwnPropertyDescriptor(SU.prototype, "forceRenderingWhenOccluded") || Object.defineProperty(SU.prototype, "forceRenderingWhenOccluded", (0, eU.c)("AbstractMesh", "forceRenderingWhenOccluded")), Object.getOwnPropertyDescriptor(SU.prototype, "occlusionForRenderPassId") || Object.defineProperty(SU.prototype, "occlusionForRenderPassId", (0, eU.c)("AbstractMesh", "occlusionForRenderPassId")), Object.getOwnPropertyDescriptor(SU.prototype, "decalMap") || Object.defineProperty(SU.prototype, "decalMap", (0, eU.c)("AbstractMesh", "decalMap")), Object.getOwnPropertyDescriptor(SU.prototype, "pD") || Object.defineProperty(SU.prototype, "pD", (0, eU.c)("AbstractMesh", "pD")), Object.getOwnPropertyDescriptor(SU.prototype, "physicsImpostor") || Object.defineProperty(SU.prototype, "physicsImpostor", (0, eU.c)("AbstractMesh", "physicsImpostor")), Object.getOwnPropertyDescriptor(SU.prototype, "showBoundingBox") || Object.defineProperty(SU.prototype, "showBoundingBox", (0, eU.c)("AbstractMesh", "showBoundingBox")), Object.getOwnPropertyDescriptor(SU.prototype, "edgesRenderer") || Object.defineProperty(SU.prototype, "edgesRenderer", (0, eU.c)("AbstractMesh", "edgesRenderer")), Object.getOwnPropertyDescriptor(SU.prototype, "renderOutline") || Object.defineProperty(SU.prototype, "renderOutline", (0, eU.c)("AbstractMesh", "renderOutline")), Object.getOwnPropertyDescriptor(SU.prototype, "renderOverlay") || Object.defineProperty(SU.prototype, "renderOverlay", (0, eU.c)("AbstractMesh", "renderOverlay"))
+  },
+  44194: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => bU
+    });
+    var tU = FU(40401),
+      aU = FU(40516),
+      gU = FU(44188),
+      pU = FU(43903),
+      nU = FU(44068),
+      NU = FU(44199),
+      dU = FU(44078),
+      AU = FU(43859),
+      oU = FU(42047),
+      WU = FU(43797),
+      KU = FU(44086),
+      xU = FU(40425),
+      LU = FU(44207),
+      eU = FU(43825);
+    class bU {
+      get boundingBias() {
+        return this._boundingBias
+      }
+      set boundingBias(UU) {
+        this._boundingBias ? this._boundingBias.XM(UU) : this._boundingBias = UU.clone(), this._updateBoundingInfo(!0, null)
+      }
+      static CreateGeometryForMesh(UU) {
+        const uU = new bU(bU.RandomId(), UU.vY());
+        return uU.applyToMesh(UU), uU
+      }
+      get meshes() {
+        return this._meshes
+      }
+      constructor(UU, uU, FU) {
+        let aU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          pU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+        this.delayLoadState = 0, this._totalVertices = 0, this._isDisposed = !1, this._extend = {
+          minimum: new tU.p(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE),
+          maximum: new tU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE)
+        }, this._indexBufferIsUpdatable = !1, this._positionsCache = [], this._parentContainer = null, this.useBoundingInfoFromGeometry = !1, this._scene = uU || xU.e.LastCreatedScene, this._scene && (this.id = UU, this.uniqueId = this._scene.getUniqueId(), this._engine = this._scene.uL(), this._meshes = [], this._vertexBuffers = {}, this._indices = [], this._updatable = aU, null !== pU && (this._totalVertices = pU), FU ? this.setAllVerticesData(FU, aU) : null === pU && (this._totalVertices = 0), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObjects = {}), gU && (this.applyToMesh(gU), gU.computeWorldMatrix(!0)))
+      }
+      get extend() {
+        return this._extend
+      }
+      vY() {
+        return this._scene
+      }
+      uL() {
+        return this._engine
+      }
+      isReady() {
+        return 1 === this.delayLoadState || 0 === this.delayLoadState
+      }
+      get doNotSerialize() {
+        for (let UU = 0; UU < this._meshes.length; UU++)
+          if (!this._meshes[UU].doNotSerialize) return !1;
+        return !0
+      }
+      _rebuild() {
+        this._vertexArrayObjects && (this._vertexArrayObjects = {}), 0 !== this._meshes.length && this._indices && (this._indexBuffer = this._engine.createIndexBuffer(this._indices, this._updatable, "Geometry_" + this.id + "_IndexBuffer"));
+        const UU = new Set;
+        for (const uU in this._vertexBuffers) UU.add(this._vertexBuffers[uU].getWrapperBuffer());
+        UU.forEach((UU => {
+          UU._rebuild()
+        }))
+      }
+      setAllVerticesData(UU, uU) {
+        UU.applyToGeometry(this, uU), this._notifyUpdate()
+      }
+      setVerticesData(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 ? arguments[3] : void 0;
+        FU && Array.isArray(uU) && (uU = new Float32Array(uU));
+        const aU = new pU.n(this._engine, uU, UU, {
+          updatable: FU,
+          postponeInternalCreation: 0 === this._meshes.length,
+          stride: tU,
+          label: "Geometry_" + this.id + "_" + UU
+        });
+        this.setVerticesBuffer(aU)
+      }
+      removeVerticesData(UU) {
+        this._vertexBuffers[UU] && (this._vertexBuffers[UU].dispose(), delete this._vertexBuffers[UU]), this._vertexArrayObjects && this._disposeVertexArrayObjects()
+      }
+      setVerticesBuffer(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        const aU = UU.getKind();
+        this._vertexBuffers[aU] && FU && this._vertexBuffers[aU].dispose(), UU._buffer && UU._ownsBuffer && UU._buffer._increaseReferences(), this._vertexBuffers[aU] = UU;
+        const gU = this._meshes,
+          nU = gU.length;
+        if (aU === pU.n.PositionKind) {
+          this._totalVertices = uU ?? UU._maxVerticesCount, this._updateExtend(this.useBoundingInfoFromGeometry && this._boundingInfo ? null : UU.getFloatData(this._totalVertices)), this._resetPointsArrayCache();
+          const FU = this._extend && this._extend.minimum || new tU.p(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE),
+            aU = this._extend && this._extend.maximum || new tU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE);
+          for (let UU = 0; UU < nU; UU++) {
+            const uU = gU[UU];
+            uU.buildBoundingInfo(FU, aU), uU._createGlobalSubMesh(uU.isUnIndexed), uU.computeWorldMatrix(!0), uU.synchronizeInstances()
+          }
+        }
+        this._notifyUpdate(aU)
+      }
+      updateVerticesDataDirectly(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const aU = this.getVertexBuffer(UU);
+        aU && (aU.updateDirectly(uU, FU, tU), this._notifyUpdate(UU))
+      }
+      updateVerticesData(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const tU = this.getVertexBuffer(UU);
+        tU && (tU.update(uU), UU === pU.n.PositionKind && this._updateBoundingInfo(FU, uU), this._notifyUpdate(UU))
+      }
+      _updateBoundingInfo(UU, uU) {
+        if (UU && this._updateExtend(uU), this._resetPointsArrayCache(), UU) {
+          const UU = this._meshes;
+          for (const uU of UU) {
+            uU.hasBoundingInfo ? uU.nD().reConstruct(this._extend.minimum, this._extend.maximum) : uU.buildBoundingInfo(this._extend.minimum, this._extend.maximum);
+            const UU = uU.LJ;
+            for (const uU of UU) uU.refreshBoundingInfo()
+          }
+        }
+      }
+      _bind(UU, uU, FU, tU) {
+        if (!UU) return;
+        void 0 === uU && (uU = this._indexBuffer);
+        const aU = this.getVertexBuffers();
+        if (!aU) return;
+        if (uU != this._indexBuffer || !this._vertexArrayObjects && !tU) return void this._engine.bindBuffers(aU, uU, UU, FU);
+        const gU = tU || this._vertexArrayObjects,
+          pU = this._engine;
+        gU[UU.key] || (gU[UU.key] = pU.recordVertexArrayObject(aU, uU, UU, FU)), pU.bindVertexArrayObject(gU[UU.key], uU)
+      }
+      getTotalVertices() {
+        return this.isReady() ? this._totalVertices : 0
+      }
+      getVerticesData(UU, uU, FU) {
+        const tU = this.getVertexBuffer(UU);
+        return tU ? tU.getFloatData(this._totalVertices, FU || uU && 1 !== this._meshes.length) : null
+      }
+      copyVerticesData(UU, uU) {
+        const FU = this.getVertexBuffer(UU);
+        if (!FU) return;
+        uU[UU] || (uU[UU] = new Float32Array(this._totalVertices * FU.getSize()));
+        const tU = FU.getData();
+        tU && (0, eU.g)(tU, FU.getSize(), FU.type, FU.byteOffset, FU.byteStride, FU.normalized, this._totalVertices, uU[UU])
+      }
+      isVertexBufferUpdatable(UU) {
+        const uU = this._vertexBuffers[UU];
+        return !!uU && uU.isUpdatable()
+      }
+      getVertexBuffer(UU) {
+        return this.isReady() ? this._vertexBuffers[UU] : null
+      }
+      getVertexBuffers() {
+        return this.isReady() ? this._vertexBuffers : null
+      }
+      isVerticesDataPresent(UU) {
+        return this._vertexBuffers ? void 0 !== this._vertexBuffers[UU] : !!this._delayInfo && -1 !== this._delayInfo.indexOf(UU)
+      }
+      getVerticesDataKinds() {
+        const UU = [];
+        let uU;
+        if (!this._vertexBuffers && this._delayInfo)
+          for (uU in this._delayInfo) UU.push(uU);
+        else
+          for (uU in this._vertexBuffers) UU.push(uU);
+        return UU
+      }
+      updateIndices(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this._indexBuffer)
+          if (this._indexBufferIsUpdatable) {
+            const tU = UU.length !== this._indices.length;
+            if (FU || (this._indices = UU.slice()), this._engine.updateDynamicIndexBuffer(this._indexBuffer, UU, uU), tU)
+              for (const UU of this._meshes) UU._createGlobalSubMesh(!0)
+          } else this.setIndices(UU, null, !0)
+      }
+      setIndexBuffer(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._indices = [], this._indexBufferIsUpdatable = !1, this._indexBuffer = UU, this._totalVertices = uU, this._totalIndices = FU, UU.is32Bits = null === tU ? uU > 65535 : tU;
+        for (const aU of this._meshes) aU._createGlobalSubMesh(!0), aU.synchronizeInstances();
+        this._notifyUpdate()
+      }
+      setIndices(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this._indexBuffer && this._engine._releaseBuffer(this._indexBuffer), this._indices = UU, this._indexBufferIsUpdatable = FU, 0 !== this._meshes.length && this._indices && (this._indexBuffer = this._engine.createIndexBuffer(this._indices, FU, "Geometry_" + this.id + "_IndexBuffer")), void 0 != uU && (this._totalVertices = uU);
+        for (const aU of this._meshes) aU._createGlobalSubMesh(!tU), aU.synchronizeInstances();
+        this._notifyUpdate()
+      }
+      getTotalIndices() {
+        return this.isReady() ? void 0 !== this._totalIndices ? this._totalIndices : this._indices.length : 0
+      }
+      WpU(UU, uU) {
+        if (!this.isReady()) return null;
+        const FU = this._indices;
+        return uU || UU && 1 !== this._meshes.length ? FU.slice() : FU
+      }
+      getIndexBuffer() {
+        return this.isReady() ? this._indexBuffer : null
+      }
+      _releaseVertexArrayObject() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        UU && this._vertexArrayObjects && this._vertexArrayObjects[UU.key] && (this._engine.releaseVertexArrayObject(this._vertexArrayObjects[UU.key]), delete this._vertexArrayObjects[UU.key])
+      }
+      releaseForMesh(UU, uU) {
+        const FU = this._meshes,
+          tU = FU.indexOf(UU); - 1 !== tU && (FU.splice(tU, 1), this._vertexArrayObjects && UU._invalidateInstanceVertexArrayObject(), UU._geometry = null, 0 === FU.length && uU && this.dispose())
+      }
+      applyToMesh(UU) {
+        if (UU._geometry === this) return;
+        const uU = UU._geometry;
+        uU && uU.releaseForMesh(UU), this._vertexArrayObjects && UU._invalidateInstanceVertexArrayObject();
+        const FU = this._meshes;
+        UU._geometry = this, UU._internalAbstractMeshDataInfo._positions = null, this._scene.pushGeometry(this), FU.push(UU), this.isReady() ? this._applyToMesh(UU) : this._boundingInfo && UU.setBoundingInfo(this._boundingInfo)
+      }
+      _updateExtend() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (this.useBoundingInfoFromGeometry && this._boundingInfo) this._extend = {
+          minimum: this._boundingInfo.minimum.clone(),
+          maximum: this._boundingInfo.maximum.clone()
+        };
+        else {
+          if (!UU && (UU = this.getVerticesData(pU.n.PositionKind), !UU)) return;
+          this._extend = (0, KU.f)(UU, 0, this._totalVertices, this.boundingBias, 3)
+        }
+      }
+      _applyToMesh(UU) {
+        for (const uU in this._vertexBuffers) {
+          const FU = this._vertexBuffers[uU];
+          FU._buffer.getBuffer() || FU.create(), uU === pU.n.PositionKind && (this._extend || this._updateExtend(), UU.buildBoundingInfo(this._extend.minimum, this._extend.maximum), UU._createGlobalSubMesh(UU.isUnIndexed), UU._updateBoundingInfo())
+        }!this._indexBuffer && this._indices && this._indices.length > 0 && (this._indexBuffer = this._engine.createIndexBuffer(this._indices, this._updatable, "Geometry_" + this.id + "_IndexBuffer")), UU._syncGeometryWithMorphTargetManager(), UU.synchronizeInstances()
+      }
+      _notifyUpdate(UU) {
+        this.onGeometryUpdated && this.onGeometryUpdated(this, UU), this._vertexArrayObjects && this._disposeVertexArrayObjects();
+        for (const uU of this._meshes) uU._markSubMeshesAsAttributesDirty()
+      }
+      load(UU, uU) {
+        2 !== this.delayLoadState && (this.isReady() ? uU && uU() : (this.delayLoadState = 2, this._queueLoad(UU, uU)))
+      }
+      _queueLoad(UU, uU) {
+        this.delayLoadingFile && (UU.addPendingData(this), (async () => {
+          try {
+            const FU = await UU._loadDelayedFileAsync(this.delayLoadingFile, !1, !0);
+            if (!this._delayLoadingFunction) return void UU.removePendingData(this);
+            this._delayLoadingFunction(JSON.parse(FU), this), this.delayLoadState = 1, this._delayInfo = [], UU.removePendingData(this);
+            const tU = this._meshes,
+              aU = tU.length;
+            for (let UU = 0; UU < aU; UU++) this._applyToMesh(tU[UU]);
+            uU && uU()
+          } catch (FU) {
+            UU.removePendingData(this), UU.uZ || oU.c.Error(`Unable to delay load geometry "${this.id}" from "${this.delayLoadingFile}": ${FU}`)
+          }
+        })())
+      }
+      toLeftHanded() {
+        const UU = this.WpU(!1);
+        if (null != UU && UU.length > 0) {
+          for (let uU = 0; uU < UU.length; uU += 3) {
+            const FU = UU[uU + 0];
+            UU[uU + 0] = UU[uU + 2], UU[uU + 2] = FU
+          }
+          this.setIndices(UU)
+        }
+        const uU = this.getVerticesData(pU.n.PositionKind, !1);
+        if (null != uU && uU.length > 0) {
+          for (let UU = 0; UU < uU.length; UU += 3) uU[UU + 2] = -uU[UU + 2];
+          this.setVerticesData(pU.n.PositionKind, uU, !1)
+        }
+        const FU = this.getVerticesData(pU.n.NormalKind, !1);
+        if (null != FU && FU.length > 0) {
+          for (let UU = 0; UU < FU.length; UU += 3) FU[UU + 2] = -FU[UU + 2];
+          this.setVerticesData(pU.n.NormalKind, FU, !1)
+        }
+      }
+      _resetPointsArrayCache() {
+        this._positions = null
+      }
+      _generatePointsArray() {
+        if (this._positions) return !0;
+        const UU = this.getVerticesData(pU.n.PositionKind);
+        if (!UU || 0 === UU.length) return !1;
+        for (let uU = 3 * this._positionsCache.length, FU = this._positionsCache.length; uU < UU.length; uU += 3, ++FU) this._positionsCache[FU] = tU.p.FromArray(UU, uU);
+        for (let uU = 0, FU = 0; uU < UU.length; uU += 3, ++FU) this._positionsCache[FU].set(UU[0 + uU], UU[1 + uU], UU[2 + uU]);
+        return this._positionsCache.length = UU.length / 3, this._positions = this._positionsCache, !0
+      }
+      uZ() {
+        return this._isDisposed
+      }
+      _disposeVertexArrayObjects() {
+        if (this._vertexArrayObjects) {
+          for (const FU in this._vertexArrayObjects) this._engine.releaseVertexArrayObject(this._vertexArrayObjects[FU]);
+          this._vertexArrayObjects = {};
+          const UU = this._meshes,
+            uU = UU.length;
+          for (let FU = 0; FU < uU; FU++) UU[FU]._invalidateInstanceVertexArrayObject()
+        }
+      }
+      dispose() {
+        const UU = this._meshes,
+          uU = UU.length;
+        let FU;
+        for (FU = 0; FU < uU; FU++) this.releaseForMesh(UU[FU]);
+        this._meshes.length = 0, this._disposeVertexArrayObjects();
+        for (const tU in this._vertexBuffers) this._vertexBuffers[tU].dispose();
+        if (this._vertexBuffers = {}, this._totalVertices = 0, this._indexBuffer && this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null, this._indices = [], this.delayLoadState = 0, this.delayLoadingFile = null, this._delayLoadingFunction = null, this._delayInfo = [], this._boundingInfo = null, this._scene.removeGeometry(this), this._parentContainer) {
+          const UU = this._parentContainer.geometries.indexOf(this);
+          UU > -1 && this._parentContainer.geometries.splice(UU, 1), this._parentContainer = null
+        }
+        this._isDisposed = !0
+      }
+      copy(UU) {
+        const uU = new bU(UU, this._scene),
+          FU = this.WpU(void 0, !0);
+        FU && uU.setIndices(FU);
+        let tU, aU = !1;
+        for (tU in this._vertexBuffers) {
+          const UU = this.getVertexBuffer(tU),
+            FU = UU.getData();
+          if (!FU) continue;
+          const gU = UU.isUpdatable(),
+            nU = UU.getSize(),
+            {
+              type: NU,
+              byteOffset: dU,
+              byteStride: AU,
+              normalized: oU
+            } = UU;
+          aU = aU || gU;
+          let WU = this._totalVertices;
+          if (UU.getIsInstanced()) {
+            let UU;
+            UU = FU instanceof Array ? 4 * FU.length : FU.byteLength, WU = UU / AU
+          }
+          const KU = (0, eU.x)(FU, nU, NU, dU, AU, WU, !0),
+            xU = new pU.n(this._engine, KU, tU, {
+              updatable: gU,
+              useBytes: !1,
+              stride: nU,
+              size: nU,
+              offset: 0,
+              type: NU,
+              normalized: oU,
+              takeBufferOwnership: !0,
+              instanced: UU.getIsInstanced()
+            });
+          uU.setVerticesBuffer(xU, WU)
+        }
+        for (tU in uU._updatable = aU, uU.delayLoadState = this.delayLoadState, uU.delayLoadingFile = this.delayLoadingFile, uU._delayLoadingFunction = this._delayLoadingFunction, this._delayInfo) uU._delayInfo = uU._delayInfo || [], uU._delayInfo.push(tU);
+        return uU._boundingInfo = new dU.e(this._extend.minimum, this._extend.maximum), uU
+      }
+      serialize() {
+        const UU = {};
+        return UU.id = this.id, UU.uniqueId = this.uniqueId, UU.updatable = this._updatable, WU.d && WU.d.HasTags(this) && (UU.tags = WU.d.GetTags(this)), UU
+      }
+      _toNumberArray(UU) {
+        return Array.isArray(UU) ? UU : Array.prototype.slice.call(UU)
+      }
+      clearCachedData() {
+        this._totalIndices = this._indices.length, this._indices = [], this._resetPointsArrayCache();
+        for (const UU in this._vertexBuffers) Object.prototype.hasOwnProperty.call(this._vertexBuffers, UU) && (this._vertexBuffers[UU]._buffer._data = null)
+      }
+      serializeVerticeData() {
+        const UU = this.serialize();
+        return this.isVerticesDataPresent(pU.n.PositionKind) && (UU.positions = this._toNumberArray(this.getVerticesData(pU.n.PositionKind)), this.isVertexBufferUpdatable(pU.n.PositionKind) && (UU.positionsUpdatable = !0)), this.isVerticesDataPresent(pU.n.NormalKind) && (UU.normals = this._toNumberArray(this.getVerticesData(pU.n.NormalKind)), this.isVertexBufferUpdatable(pU.n.NormalKind) && (UU.normalsUpdatable = !0)), this.isVerticesDataPresent(pU.n.TangentKind) && (UU.tangents = this._toNumberArray(this.getVerticesData(pU.n.TangentKind)), this.isVertexBufferUpdatable(pU.n.TangentKind) && (UU.tangentsUpdatable = !0)), this.isVerticesDataPresent(pU.n.UVKind) && (UU.uvs = this._toNumberArray(this.getVerticesData(pU.n.UVKind)), this.isVertexBufferUpdatable(pU.n.UVKind) && (UU.uvsUpdatable = !0)), this.isVerticesDataPresent(pU.n.UV2Kind) && (UU.uvs2 = this._toNumberArray(this.getVerticesData(pU.n.UV2Kind)), this.isVertexBufferUpdatable(pU.n.UV2Kind) && (UU.uvs2Updatable = !0)), this.isVerticesDataPresent(pU.n.UV3Kind) && (UU.uvs3 = this._toNumberArray(this.getVerticesData(pU.n.UV3Kind)), this.isVertexBufferUpdatable(pU.n.UV3Kind) && (UU.uvs3Updatable = !0)), this.isVerticesDataPresent(pU.n.UV4Kind) && (UU.uvs4 = this._toNumberArray(this.getVerticesData(pU.n.UV4Kind)), this.isVertexBufferUpdatable(pU.n.UV4Kind) && (UU.uvs4Updatable = !0)), this.isVerticesDataPresent(pU.n.UV5Kind) && (UU.uvs5 = this._toNumberArray(this.getVerticesData(pU.n.UV5Kind)), this.isVertexBufferUpdatable(pU.n.UV5Kind) && (UU.uvs5Updatable = !0)), this.isVerticesDataPresent(pU.n.UV6Kind) && (UU.uvs6 = this._toNumberArray(this.getVerticesData(pU.n.UV6Kind)), this.isVertexBufferUpdatable(pU.n.UV6Kind) && (UU.uvs6Updatable = !0)), this.isVerticesDataPresent(pU.n.ColorKind) && (UU.colors = this._toNumberArray(this.getVerticesData(pU.n.ColorKind)), this.isVertexBufferUpdatable(pU.n.ColorKind) && (UU.colorsUpdatable = !0)), this.isVerticesDataPresent(pU.n.MatricesIndicesKind) && (UU.matricesIndices = this._toNumberArray(this.getVerticesData(pU.n.MatricesIndicesKind)), UU.matricesIndicesExpanded = !0, this.isVertexBufferUpdatable(pU.n.MatricesIndicesKind) && (UU.matricesIndicesUpdatable = !0)), this.isVerticesDataPresent(pU.n.MatricesWeightsKind) && (UU.matricesWeights = this._toNumberArray(this.getVerticesData(pU.n.MatricesWeightsKind)), this.isVertexBufferUpdatable(pU.n.MatricesWeightsKind) && (UU.matricesWeightsUpdatable = !0)), UU.indices = this._toNumberArray(this.WpU()), UU
+      }
+      static ExtractFromMesh(UU, uU) {
+        const FU = UU._geometry;
+        return FU ? FU.copy(uU) : null
+      }
+      static RandomId() {
+        return AU.i.RandomId()
+      }
+      static _GetGeometryByLoadedUniqueId(UU, uU) {
+        for (let FU = 0; FU < uU.geometries.length; FU++)
+          if (uU.geometries[FU]._loadedUniqueId === UU) return uU.geometries[FU];
+        return null
+      }
+      static _ImportGeometry(UU, uU) {
+        const FU = uU.vY(),
+          tU = UU.geometryUniqueId,
+          gU = UU.geometryId;
+        if (tU || gU) {
+          const UU = tU ? this._GetGeometryByLoadedUniqueId(tU, FU) : FU.getGeometryById(gU);
+          UU && UU.applyToMesh(uU)
+        } else if (UU instanceof ArrayBuffer) {
+          const FU = uU._binaryInfo;
+          if (FU.positionsAttrDesc && FU.positionsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.positionsAttrDesc.offset, FU.positionsAttrDesc.count);
+            uU.setVerticesData(pU.n.PositionKind, tU, !1)
+          }
+          if (FU.normalsAttrDesc && FU.normalsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.normalsAttrDesc.offset, FU.normalsAttrDesc.count);
+            uU.setVerticesData(pU.n.NormalKind, tU, !1)
+          }
+          if (FU.tangetsAttrDesc && FU.tangetsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.tangetsAttrDesc.offset, FU.tangetsAttrDesc.count);
+            uU.setVerticesData(pU.n.TangentKind, tU, !1)
+          }
+          if (FU.uvsAttrDesc && FU.uvsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvsAttrDesc.offset, FU.uvsAttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UVKind, tU, !1)
+          }
+          if (FU.uvs2AttrDesc && FU.uvs2AttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvs2AttrDesc.offset, FU.uvs2AttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UV2Kind, tU, !1)
+          }
+          if (FU.uvs3AttrDesc && FU.uvs3AttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvs3AttrDesc.offset, FU.uvs3AttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UV3Kind, tU, !1)
+          }
+          if (FU.uvs4AttrDesc && FU.uvs4AttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvs4AttrDesc.offset, FU.uvs4AttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UV4Kind, tU, !1)
+          }
+          if (FU.uvs5AttrDesc && FU.uvs5AttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvs5AttrDesc.offset, FU.uvs5AttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UV5Kind, tU, !1)
+          }
+          if (FU.uvs6AttrDesc && FU.uvs6AttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.uvs6AttrDesc.offset, FU.uvs6AttrDesc.count);
+            if (LU.d)
+              for (let UU = 1; UU < tU.length; UU += 2) tU[UU] = 1 - tU[UU];
+            uU.setVerticesData(pU.n.UV6Kind, tU, !1)
+          }
+          if (FU.colorsAttrDesc && FU.colorsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.colorsAttrDesc.offset, FU.colorsAttrDesc.count);
+            uU.setVerticesData(pU.n.ColorKind, tU, !1, FU.colorsAttrDesc.stride)
+          }
+          if (FU.matricesIndicesAttrDesc && FU.matricesIndicesAttrDesc.count > 0) {
+            const tU = new Int32Array(UU, FU.matricesIndicesAttrDesc.offset, FU.matricesIndicesAttrDesc.count),
+              aU = [];
+            for (let UU = 0; UU < tU.length; UU++) {
+              const uU = tU[UU];
+              aU.push(255 & uU), aU.push((65280 & uU) >> 8), aU.push((16711680 & uU) >> 16), aU.push(uU >> 24 & 255)
+            }
+            uU.setVerticesData(pU.n.MatricesIndicesKind, aU, !1)
+          }
+          if (FU.matricesIndicesExtraAttrDesc && FU.matricesIndicesExtraAttrDesc.count > 0) {
+            const tU = new Int32Array(UU, FU.matricesIndicesExtraAttrDesc.offset, FU.matricesIndicesExtraAttrDesc.count),
+              aU = [];
+            for (let UU = 0; UU < tU.length; UU++) {
+              const uU = tU[UU];
+              aU.push(255 & uU), aU.push((65280 & uU) >> 8), aU.push((16711680 & uU) >> 16), aU.push(uU >> 24 & 255)
+            }
+            uU.setVerticesData(pU.n.MatricesIndicesExtraKind, aU, !1)
+          }
+          if (FU.matricesWeightsAttrDesc && FU.matricesWeightsAttrDesc.count > 0) {
+            const tU = new Float32Array(UU, FU.matricesWeightsAttrDesc.offset, FU.matricesWeightsAttrDesc.count);
+            uU.setVerticesData(pU.n.MatricesWeightsKind, tU, !1)
+          }
+          if (FU.indicesAttrDesc && FU.indicesAttrDesc.count > 0) {
+            const tU = new Int32Array(UU, FU.indicesAttrDesc.offset, FU.indicesAttrDesc.count);
+            uU.setIndices(tU, null)
+          }
+          if (FU.subMeshesAttrDesc && FU.subMeshesAttrDesc.count > 0) {
+            const tU = new Int32Array(UU, FU.subMeshesAttrDesc.offset, 5 * FU.subMeshesAttrDesc.count);
+            uU.LJ = [];
+            for (let UU = 0; UU < FU.subMeshesAttrDesc.count; UU++) {
+              const FU = tU[5 * UU + 0],
+                aU = tU[5 * UU + 1],
+                gU = tU[5 * UU + 2],
+                pU = tU[5 * UU + 3],
+                NU = tU[5 * UU + 4];
+              nU.e.AddToMesh(FU, aU, gU, pU, NU, uU)
+            }
+          }
+        } else if (UU.positions && UU.normals && UU.indices) {
+          if (uU.setVerticesData(pU.n.PositionKind, UU.positions, UU.positions._updatable || UU.positionsUpdatable), uU.setVerticesData(pU.n.NormalKind, UU.normals, UU.normals._updatable || UU.normalsUpdatable), UU.tangents && uU.setVerticesData(pU.n.TangentKind, UU.tangents, UU.tangents._updatable || UU.tangentsUpdatable), UU.uvs && uU.setVerticesData(pU.n.UVKind, UU.uvs, UU.uvs._updatable || UU.uvsUpdatable), UU.uvs2 && uU.setVerticesData(pU.n.UV2Kind, UU.uvs2, UU.uvs2._updatable || UU.uvs2Updatable), UU.uvs3 && uU.setVerticesData(pU.n.UV3Kind, UU.uvs3, UU.uvs3._updatable || UU.uvs3Updatable), UU.uvs4 && uU.setVerticesData(pU.n.UV4Kind, UU.uvs4, UU.uvs4._updatable || UU.uvs4Updatable), UU.uvs5 && uU.setVerticesData(pU.n.UV5Kind, UU.uvs5, UU.uvs5._updatable || UU.uvs5Updatable), UU.uvs6 && uU.setVerticesData(pU.n.UV6Kind, UU.uvs6, UU.uvs6._updatable || UU.uvs6Updatable), UU.colors && uU.setVerticesData(pU.n.ColorKind, aU.e.CheckColors4(UU.colors, UU.positions.length / 3), UU.colors._updatable), UU.matricesIndices)
+            if (UU.matricesIndices._isExpanded || UU.matricesIndicesExpanded) delete UU.matricesIndices._isExpanded, delete UU.matricesIndicesExpanded, uU.setVerticesData(pU.n.MatricesIndicesKind, UU.matricesIndices, UU.matricesIndices._updatable || UU.matricesIndicesUpdatable);
+            else {
+              const FU = [];
+              for (let uU = 0; uU < UU.matricesIndices.length; uU++) {
+                const tU = UU.matricesIndices[uU];
+                FU.push(255 & tU), FU.push((65280 & tU) >> 8), FU.push((16711680 & tU) >> 16), FU.push(tU >> 24 & 255)
+              }
+              uU.setVerticesData(pU.n.MatricesIndicesKind, FU, UU.matricesIndices._updatable || UU.matricesIndicesUpdatable)
+            } if (UU.matricesIndicesExtra)
+            if (UU.matricesIndicesExtraExpanded || UU.matricesIndicesExtra._isExpanded) delete UU.matricesIndices._isExpanded, delete UU.matricesIndicesExtraExpanded, uU.setVerticesData(pU.n.MatricesIndicesExtraKind, UU.matricesIndicesExtra, UU.matricesIndicesExtra._updatable || UU.matricesIndicesExtraUpdatable);
+            else {
+              const FU = [];
+              for (let uU = 0; uU < UU.matricesIndicesExtra.length; uU++) {
+                const tU = UU.matricesIndicesExtra[uU];
+                FU.push(255 & tU), FU.push((65280 & tU) >> 8), FU.push((16711680 & tU) >> 16), FU.push(tU >> 24 & 255)
+              }
+              uU.setVerticesData(pU.n.MatricesIndicesExtraKind, FU, UU.matricesIndicesExtra._updatable || UU.matricesIndicesExtraUpdatable)
+            } UU.matricesWeights && (bU._CleanMatricesWeights(UU, uU), uU.setVerticesData(pU.n.MatricesWeightsKind, UU.matricesWeights, UU.matricesWeights._updatable)), UU.matricesWeightsExtra && uU.setVerticesData(pU.n.MatricesWeightsExtraKind, UU.matricesWeightsExtra, UU.matricesWeights._updatable), uU.setIndices(UU.indices, null)
+        }
+        if (UU.LJ) {
+          uU.LJ = [];
+          for (let FU = 0; FU < UU.LJ.length; FU++) {
+            const tU = UU.LJ[FU];
+            nU.e.AddToMesh(tU.materialIndex, tU.verticesStart, tU.verticesCount, tU.indexStart, tU.indexCount, uU)
+          }
+        }
+        uU._shouldGenerateFlatShading && (uU.convertToFlatShadedMesh(), uU._shouldGenerateFlatShading = !1), uU.computeWorldMatrix(!0), FU.onMeshImportedObservable.notifyObservers(uU)
+      }
+      static _CleanMatricesWeights(UU, uU) {
+        const FU = .001;
+        if (!NU.c.CleanBoneMatrixWeights) return;
+        let tU;
+        if (!(UU.skeletonId > -1)) return;
+        {
+          const FU = uU.vY().getLastSkeletonById(UU.skeletonId);
+          if (!FU) return;
+          tU = FU.bones.length
+        }
+        const aU = uU.getVerticesData(pU.n.MatricesIndicesKind),
+          gU = uU.getVerticesData(pU.n.MatricesIndicesExtraKind),
+          nU = UU.matricesWeights,
+          dU = UU.matricesWeightsExtra,
+          AU = UU.numBoneInfluencer,
+          oU = nU.length;
+        for (let pU = 0; pU < oU; pU += 4) {
+          let UU = 0,
+            uU = -1;
+          for (let tU = 0; tU < 4; tU++) {
+            const aU = nU[pU + tU];
+            UU += aU, aU < FU && uU < 0 && (uU = tU)
+          }
+          if (dU)
+            for (let tU = 0; tU < 4; tU++) {
+              const aU = dU[pU + tU];
+              UU += aU, aU < FU && uU < 0 && (uU = tU + 4)
+            }
+          if ((uU < 0 || uU > AU - 1) && (uU = AU - 1), UU > FU) {
+            const uU = 1 / UU;
+            for (let UU = 0; UU < 4; UU++) nU[pU + UU] *= uU;
+            if (dU)
+              for (let UU = 0; UU < 4; UU++) dU[pU + UU] *= uU
+          } else uU >= 4 ? (dU[pU + uU - 4] = 1 - UU, gU[pU + uU - 4] = tU) : (nU[pU + uU] = 1 - UU, aU[pU + uU] = tU)
+        }
+        uU.setVerticesData(pU.n.MatricesIndicesKind, aU), UU.matricesWeightsExtra && uU.setVerticesData(pU.n.MatricesIndicesExtraKind, gU)
+      }
+      static Parse(UU, uU, FU) {
+        const aU = new bU(UU.id, uU, void 0, UU.updatable);
+        return aU._loadedUniqueId = UU.uniqueId, WU.d && WU.d.AddTagsTo(aU, UU.tags), UU.delayLoadingFile ? (aU.delayLoadState = 4, aU.delayLoadingFile = FU + UU.delayLoadingFile, aU._boundingInfo = new dU.e(tU.p.FromArray(UU.boundingBoxMinimum), tU.p.FromArray(UU.boundingBoxMaximum)), aU._delayInfo = [], UU.hasUVs && aU._delayInfo.push(pU.n.UVKind), UU.hasUVs2 && aU._delayInfo.push(pU.n.UV2Kind), UU.hasUVs3 && aU._delayInfo.push(pU.n.UV3Kind), UU.hasUVs4 && aU._delayInfo.push(pU.n.UV4Kind), UU.hasUVs5 && aU._delayInfo.push(pU.n.UV5Kind), UU.hasUVs6 && aU._delayInfo.push(pU.n.UV6Kind), UU.hasColors && aU._delayInfo.push(pU.n.ColorKind), UU.hasMatricesIndices && aU._delayInfo.push(pU.n.MatricesIndicesKind), UU.hasMatricesWeights && aU._delayInfo.push(pU.n.MatricesWeightsKind), aU._delayLoadingFunction = gU.e.ImportVertexData) : gU.e.ImportVertexData(UU, aU), uU.pushGeometry(aU, !0), aU
+      }
+    }
+  },
+  44247: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => oU,
+      g: () => xU
+    });
+    var tU = FU(40401),
+      aU = FU(42047),
+      gU = FU(44211),
+      pU = FU(44183),
+      nU = FU(42042),
+      NU = FU(44219),
+      dU = FU(43903),
+      AU = FU(40440);
+    class oU extends gU.d {
+      constructor(UU, uU) {
+        super(UU, uU.vY()), this._indexInSourceMeshInstanceArray = -1, this._distanceToCamera = 0, uU.hFU(this), this._sourceMesh = uU, this._unIndexed = uU._unIndexed, this.position.XM(uU.position), this.rotation.XM(uU.rotation), this.Qo.XM(uU.Qo), uU.rotationQuaternion && (this.rotationQuaternion = uU.rotationQuaternion.clone()), this.animations = uU.animations.slice();
+        for (const FU of uU.getAnimationRanges()) null != FU && this.createAnimationRange(FU.name, FU.from, FU.to);
+        if (this.infiniteDistance = uU.infiniteDistance, this.setPivotMatrix(uU.getPivotMatrix()), uU.skeleton || uU.morphTargetManager || !uU.hasBoundingInfo) this.refreshBoundingInfo(!0, !0);
+        else {
+          const UU = uU.nD();
+          this.buildBoundingInfo(UU.minimum, UU.maximum)
+        }
+        this._syncSubMeshes()
+      }
+      getClassName() {
+        return "InstancedMesh"
+      }
+      get lightSources() {
+        return this._sourceMesh._lightSources
+      }
+      _resyncLightSources() {}
+      _resyncLightSource() {}
+      _removeLightSource() {}
+      get receiveShadows() {
+        return this._sourceMesh.receiveShadows
+      }
+      set receiveShadows(UU) {
+        this._sourceMesh?.receiveShadows !== UU && aU.c.Warn("Setting receiveShadows on an instanced mesh has no effect")
+      }
+      get material() {
+        return this._sourceMesh.material
+      }
+      set material(UU) {
+        this._sourceMesh?.material !== UU && aU.c.Warn("Setting material on an instanced mesh has no effect")
+      }
+      get visibility() {
+        return this._sourceMesh.visibility
+      }
+      set visibility(UU) {
+        this._sourceMesh?.visibility !== UU && aU.c.Warn("Setting visibility on an instanced mesh has no effect")
+      }
+      get skeleton() {
+        return this._sourceMesh.skeleton
+      }
+      set skeleton(UU) {
+        this._sourceMesh?.skeleton !== UU && aU.c.Warn("Setting skeleton on an instanced mesh has no effect")
+      }
+      get renderingGroupId() {
+        return this._sourceMesh.renderingGroupId
+      }
+      set renderingGroupId(UU) {
+        this._sourceMesh && UU !== this._sourceMesh.renderingGroupId && aU.c.Warn("Note - setting renderingGroupId of an instanced mesh has no effect on the scene")
+      }
+      get meshBlendingTag() {
+        return this._sourceMesh.meshBlendingTag
+      }
+      set meshBlendingTag(UU) {
+        this._sourceMesh && UU !== this._sourceMesh.meshBlendingTag && aU.c.Warn("Setting meshBlendingTag on an instanced mesh has no effect")
+      }
+      getTotalVertices() {
+        return this._sourceMesh ? this._sourceMesh.getTotalVertices() : 0
+      }
+      getTotalIndices() {
+        return this._sourceMesh.getTotalIndices()
+      }
+      get rdU() {
+        return this._sourceMesh
+      }
+      get geometry() {
+        return this._sourceMesh._geometry
+      }
+      createInstance(UU) {
+        return this._sourceMesh.createInstance(UU)
+      }
+      isReady() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        return this._sourceMesh.isReady(UU, !0)
+      }
+      getVerticesData(UU, uU, FU) {
+        return this._sourceMesh.getVerticesData(UU, uU, FU)
+      }
+      copyVerticesData(UU, uU) {
+        this._sourceMesh.copyVerticesData(UU, uU)
+      }
+      getVertexBuffer(UU, uU) {
+        return this._sourceMesh.getVertexBuffer(UU, uU)
+      }
+      setVerticesData(UU, uU, FU, tU) {
+        return this.rdU && this.rdU.setVerticesData(UU, uU, FU, tU), this.rdU
+      }
+      updateVerticesData(UU, uU, FU, tU) {
+        return this.rdU && this.rdU.updateVerticesData(UU, uU, FU, tU), this.rdU
+      }
+      setIndices(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        return this.rdU && this.rdU.setIndices(UU, uU), this.rdU
+      }
+      isVerticesDataPresent(UU) {
+        return this._sourceMesh.isVerticesDataPresent(UU)
+      }
+      WpU() {
+        return this._sourceMesh.WpU()
+      }
+      get _positions() {
+        return this._sourceMesh._positions
+      }
+      refreshBoundingInfo() {
+        let UU, uU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.hasBoundingInfo && this.nD().isLocked) return this;
+        UU = "object" === typeof uU ? uU : {
+          applySkeleton: uU,
+          applyMorph: FU
+        };
+        const tU = this._sourceMesh.geometry ? this._sourceMesh.geometry.boundingBias : null;
+        return this._refreshBoundingInfo(this._sourceMesh._getData(UU, null, dU.n.PositionKind), tU), this
+      }
+      _preActivate() {
+        return this._currentLOD && this._currentLOD._preActivate(), this
+      }
+      _activate(UU, uU) {
+        if (super._activate(UU, uU), this._sourceMesh.LJ || aU.c.Warn("Instances should only be created for meshes with geometry."), this._currentLOD) {
+          if (this._currentLOD._getWorldMatrixDeterminant() >= 0 !== this._getWorldMatrixDeterminant() >= 0) return this._internalAbstractMeshDataInfo._actAsRegularMesh = !0, !0;
+          if (this._internalAbstractMeshDataInfo._actAsRegularMesh = !1, this._currentLOD._registerInstanceForRenderId(this, UU), uU) {
+            if (!this._currentLOD._internalAbstractMeshDataInfo._isActiveIntermediate) return this._currentLOD._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !0, !0
+          } else if (!this._currentLOD._internalAbstractMeshDataInfo._isActive) return this._currentLOD._internalAbstractMeshDataInfo._onlyForInstances = !0, !0
+        }
+        return !1
+      }
+      _postActivate() {
+        this._sourceMesh.edgesShareWithInstances && this._sourceMesh._edgesRenderer && this._sourceMesh._edgesRenderer.isEnabled && this._sourceMesh._renderingGroup ? (this._sourceMesh._renderingGroup._edgesRenderers.pushNoDuplicate(this._sourceMesh._edgesRenderer), this._sourceMesh._edgesRenderer.customInstances.push(this.getWorldMatrix())) : this._edgesRenderer && this._edgesRenderer.isEnabled && this._sourceMesh._renderingGroup && this._sourceMesh._renderingGroup._edgesRenderers.push(this._edgesRenderer)
+      }
+      getWorldMatrix() {
+        if (this._currentLOD && this._currentLOD !== this._sourceMesh && this._currentLOD.billboardMode !== NU.e.BILLBOARDMODE_NONE && this._currentLOD._masterMesh !== this) {
+          this._billboardWorldMatrix || (this._billboardWorldMatrix = new tU.e);
+          const UU = this._currentLOD._masterMesh;
+          return this._currentLOD._masterMesh = this, tU.m.tL[7].XM(this._currentLOD.position), this._currentLOD.position.set(0, 0, 0), this._billboardWorldMatrix.XM(this._currentLOD.computeWorldMatrix(!0)), this._currentLOD.position.XM(tU.m.tL[7]), this._currentLOD._masterMesh = UU, this._billboardWorldMatrix
+        }
+        return super.getWorldMatrix()
+      }
+      get JY() {
+        return !0
+      }
+      getLOD(UU) {
+        if (!UU) return this;
+        const uU = this.rdU.getLODLevels();
+        if (uU && 0 !== uU.length) {
+          const uU = this.nD();
+          this._currentLOD = this.rdU.getLOD(UU, uU.KdU)
+        } else this._currentLOD = this.rdU;
+        return this._currentLOD
+      }
+      _preActivateForIntermediateRendering(UU) {
+        return this.rdU._preActivateForIntermediateRendering(UU)
+      }
+      _syncSubMeshes() {
+        if (this.releaseSubMeshes(), this._sourceMesh.LJ)
+          for (let UU = 0; UU < this._sourceMesh.LJ.length; UU++) this._sourceMesh.LJ[UU].clone(this, this._sourceMesh);
+        return this
+      }
+      _generatePointsArray() {
+        return this._sourceMesh._generatePointsArray()
+      }
+      _updateBoundingInfo() {
+        return this.hasBoundingInfo ? this.nD().update(this.worldMatrixFromCache) : this.buildBoundingInfo(this.absolutePosition, this.absolutePosition, this.worldMatrixFromCache), this._updateSubMeshesBoundingInfo(this.worldMatrixFromCache), this
+      }
+      clone(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        const tU = ((arguments.length > 3 ? arguments[3] : void 0) || this._sourceMesh).createInstance(UU);
+        if (nU.e.DeepCopy(this, tU, ["name", "LJ", "uniqueId", "parent", "lightSources", "receiveShadows", "material", "visibility", "skeleton", "rdU", "JY", "facetNb", "isFacetDataEnabled", "isBlocked", "useBones", "QdU", "collider", "edgesRenderer", "forward", "up", "right", "absolutePosition", "absoluteScaling", "absoluteRotationQuaternion", "OdU", "nonUniformScaling", "behaviors", "worldMatrixFromCache", "hasThinInstances", "hasBoundingInfo", "geometry"], []), uU && (tU.parent = uU), !FU)
+          for (let aU = 0; aU < this.vY().meshes.length; aU++) {
+            const UU = this.vY().meshes[aU];
+            UU.parent === this && UU.clone(UU.name, tU)
+          }
+        return tU.computeWorldMatrix(!0), this.onClonedObservable.notifyObservers(tU), tU
+      }
+      dispose(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._sourceMesh.yFU(this), super.dispose(UU, uU)
+      }
+      _serializeAsParent(UU) {
+        super._serializeAsParent(UU), UU.parentId = this._sourceMesh.uniqueId, UU.parentInstanceIndex = this._indexInSourceMeshInstanceArray
+      }
+      instantiateHierarchy() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          uU = arguments.length > 1 ? arguments[1] : void 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        const tU = this.clone("Clone of " + (this.name || this.id), UU || this.parent, !0, uU && uU.newSourcedMesh);
+        tU && FU && FU(this, tU);
+        for (const aU of this.getChildTransformNodes(!0)) aU.instantiateHierarchy(tU, uU, FU);
+        return tU
+      }
+    }
+    let WU = !1;
+
+    function KU(UU, uU, FU, tU, aU) {
+      for (let gU = 0; gU < uU.length; gU++) {
+        const pU = UU[uU[gU]] ?? 0,
+          nU = aU + FU[gU];
+        pU.toArray ? pU.toArray(tU, nU) : pU.copyToArray ? pU.copyToArray(tU, nU) : tU[nU] = pU
+      }
+    }
+
+    function xU() {
+      WU || (WU = !0, pU.e._instancedMeshFactory = (UU, uU) => {
+        const FU = new oU(UU, uU);
+        if (uU.pD) {
+          FU.pD = {};
+          for (const UU in uU.pD) FU.pD[UU] = uU.pD[UU]
+        }
+        return FU
+      }, pU.e.prototype.VV = function(UU, uU) {
+        if (!this.pD) {
+          this.pD = {};
+          for (const UU of this.instances) UU.pD = {}
+        }
+        this._userInstancedBuffersStorage || (this._userInstancedBuffersStorage = {
+          data: {},
+          vertexBuffers: {},
+          strides: {},
+          sizes: {},
+          vertexArrayObjects: this.uL().getCaps().vertexArrayObject ? {} : void 0
+        }), this.pD[UU] = null, this._userInstancedBuffersStorage.strides[UU] = uU;
+        const FU = this._userInstancedBuffersStorage;
+        FU.interleavedKinds = [], FU.interleavedOffsets = [], FU.interleavedRowStride = 0;
+        for (const tU in FU.strides) FU.interleavedKinds.push(tU), FU.interleavedOffsets.push(FU.interleavedRowStride), FU.interleavedRowStride += FU.strides[tU];
+        FU.interleavedData = new Float32Array(32 * FU.interleavedRowStride);
+        for (const tU in FU.interleavedBuffers) FU.interleavedBuffers[tU].buffer.dispose();
+        FU.interleavedBuffers = {}, FU.vertexBuffers[UU] = null;
+        for (const tU of this.instances) tU.pD[UU] = null;
+        this._invalidateInstanceVertexArrayObject(), this._markSubMeshesAsAttributesDirty()
+      }, pU.e.prototype._processInstancedBuffers = function(UU, uU) {
+        const FU = this._userInstancedBuffersStorage,
+          tU = FU.interleavedRowStride;
+        if (!tU) return;
+        const aU = UU ? UU.length : 0,
+          gU = (aU + 1) * tU;
+        let pU = FU.interleavedData;
+        if (pU.length < gU) {
+          let UU = pU.length;
+          for (; UU < gU;) UU *= 2;
+          pU = FU.interleavedData = new Float32Array(UU)
+        }
+        const nU = FU.interleavedKinds,
+          NU = FU.interleavedOffsets;
+        let AU = 0;
+        uU && (KU(this.pD, nU, NU, pU, AU), AU += tU);
+        for (let dU = 0; dU < aU; dU++) KU(UU[dU].pD, nU, NU, pU, AU), AU += tU;
+        let oU = "shared",
+          WU = FU.vertexBuffers;
+        this._instanceDataStorage.useMonoDataStorageRenderPass || (oU = this._instanceDataStorage.engine.currentRenderPassId, FU.renderPasses || (FU.renderPasses = {}), FU.renderPasses[oU] || (FU.renderPasses[oU] = {}), WU = FU.renderPasses[oU]);
+        const xU = FU.interleavedBuffers[oU];
+        let LU = !xU || xU.data !== pU;
+        for (let dU = 0; !LU && dU < nU.length; dU++) LU = !WU[nU[dU]];
+        if (!LU) return void xU.buffer.updateDirectly(pU, 0);
+        xU?.buffer.dispose();
+        const eU = new dU.d(this.uL(), pU, !0, tU, !1, !0);
+        for (let dU = 0; dU < nU.length; dU++) {
+          const UU = nU[dU],
+            uU = eU.createVertexBuffer(UU, NU[dU], FU.strides[UU]);
+          uU.hashCode += uU.byteOffset * 2 ** 24, WU[UU] = uU
+        }
+        FU.interleavedBuffers[oU] = {
+          buffer: eU,
+          data: pU
+        }, this._invalidateInstanceVertexArrayObject()
+      }, pU.e.prototype._invalidateInstanceVertexArrayObject = function() {
+        if (this._userInstancedBuffersStorage && void 0 !== this._userInstancedBuffersStorage.vertexArrayObjects) {
+          for (const UU in this._userInstancedBuffersStorage.vertexArrayObjects) this.uL().releaseVertexArrayObject(this._userInstancedBuffersStorage.vertexArrayObjects[UU]);
+          this._userInstancedBuffersStorage.vertexArrayObjects = {}
+        }
+      }, pU.e.prototype._disposeInstanceSpecificData = function() {
+        for (const uU in this._instanceDataStorage.renderPasses) this._instanceDataStorage.renderPasses[uU].instancesBuffer?.dispose();
+        for (this._instanceDataStorage.renderPasses = {}, this._instanceDataStorage.dataStorageRenderPass?.instancesBuffer?.dispose(); this.instances.length;) this.instances[0].dispose();
+        for (const uU in this.pD) this._userInstancedBuffersStorage.vertexBuffers[uU] && this._userInstancedBuffersStorage.vertexBuffers[uU].dispose();
+        const UU = this._userInstancedBuffersStorage?.interleavedBuffers;
+        if (UU) {
+          for (const uU in UU) UU[uU].buffer.dispose();
+          this._userInstancedBuffersStorage.interleavedBuffers = {}
+        }
+        this._invalidateInstanceVertexArrayObject(), this.pD = {}
+      }, (0, AU.f)("BABYLON.InstancedMesh", oU))
+    }
+  },
+  44183: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => YU,
+      h: () => DU,
+      i: () => fU
+    });
+    var tU, aU, gU, pU, nU, NU, dU, AU, oU, WU, KU, xU, LU, eU, bU = FU(40427),
+      qU = FU(43859),
+      CU = FU(43811),
+      vU = FU(42042),
+      iU = FU(43797),
+      sU = FU(44185),
+      GU = FU(43972),
+      PU = FU(40401),
+      hU = FU(40516),
+      EU = FU(43979),
+      yU = FU(43903),
+      cU = FU(44188),
+      zU = FU(44194),
+      JU = FU(44211),
+      SU = FU(44068),
+      ZU = FU(44063),
+      jU = FU(44148),
+      QU = FU(44227),
+      rU = FU(44199),
+      IU = FU(43795),
+      kU = FU(42047),
+      BU = FU(40440),
+      MU = FU(43658),
+      XU = FU(43929);
+    class RU {
+      constructor(UU, uU) {
+        this.distanceOrScreenCoverage = UU, this.mesh = uU
+      }
+    }
+    class fU {}
+    class lU {
+      constructor() {
+        this.batchCache = new TU(this), this.batchCacheReplacementModeInFrozenMode = new TU(this), this.instancesBufferSize = 2048
+      }
+    }
+    class OU {
+      constructor() {
+        this.renderPasses = {}
+      }
+    }
+    class TU {
+      constructor(UU) {
+        this.parent = UU, this.mustReturn = !1, this.visibleInstances = new Array, this.renderSelf = [], this.hardwareInstancedRendering = []
+      }
+    }
+    class HU {
+      constructor() {
+        this.instancesCount = 0, this.matrixBuffer = null, this.previousMatrixBuffer = null, this.matrixBufferSize = 512, this.matrixData = null, this.boundingVectors = [], this.worldMatrices = null
+      }
+    }
+    class mU {
+      constructor() {
+        this._areNormalsFrozen = !1, this._source = null, this.meshMap = null, this._preActivateId = -1, this._LODLevels = new Array, this._useLODScreenCoverage = !1, this._effectiveMaterial = null, this._forcedInstanceCount = 0, this._overrideRenderingFillMode = null
+      }
+    }
+    const wU = {
+      source: null,
+      parent: null,
+      doNotCloneChildren: !1,
+      clonePhysicsImpostor: !0,
+      cloneThinInstances: !1
+    };
+    class YU extends JU.d {
+      static _GetDefaultSideOrientation(UU) {
+        return UU || YU.FRONTSIDE
+      }
+      get useLODScreenCoverage() {
+        return this._internalMeshDataInfo._useLODScreenCoverage
+      }
+      set useLODScreenCoverage(UU) {
+        this._internalMeshDataInfo._useLODScreenCoverage = UU, this._sortLODLevels()
+      }
+      get computeBonesUsingShaders() {
+        return this._internalAbstractMeshDataInfo._computeBonesUsingShaders
+      }
+      set computeBonesUsingShaders(UU) {
+        this._internalAbstractMeshDataInfo._computeBonesUsingShaders !== UU && (UU && this._internalMeshDataInfo._sourcePositions && (this.setVerticesData(yU.n.PositionKind, this._internalMeshDataInfo._sourcePositions, !0), this._internalMeshDataInfo._sourceNormals && this.setVerticesData(yU.n.NormalKind, this._internalMeshDataInfo._sourceNormals, !0), this._internalMeshDataInfo._sourcePositions = null, this._internalMeshDataInfo._sourceNormals = null), this._internalAbstractMeshDataInfo._computeBonesUsingShaders = UU, this._markSubMeshesAsAttributesDirty())
+      }
+      get onBeforeRenderObservable() {
+        return this._internalMeshDataInfo._onBeforeRenderObservable || (this._internalMeshDataInfo._onBeforeRenderObservable = new bU.c), this._internalMeshDataInfo._onBeforeRenderObservable
+      }
+      get onBeforeBindObservable() {
+        return this._internalMeshDataInfo._onBeforeBindObservable || (this._internalMeshDataInfo._onBeforeBindObservable = new bU.c), this._internalMeshDataInfo._onBeforeBindObservable
+      }
+      get onAfterRenderObservable() {
+        return this._internalMeshDataInfo._onAfterRenderObservable || (this._internalMeshDataInfo._onAfterRenderObservable = new bU.c), this._internalMeshDataInfo._onAfterRenderObservable
+      }
+      get onBetweenPassObservable() {
+        return this._internalMeshDataInfo._onBetweenPassObservable || (this._internalMeshDataInfo._onBetweenPassObservable = new bU.c), this._internalMeshDataInfo._onBetweenPassObservable
+      }
+      get onBeforeDrawObservable() {
+        return this._internalMeshDataInfo._onBeforeDrawObservable || (this._internalMeshDataInfo._onBeforeDrawObservable = new bU.c), this._internalMeshDataInfo._onBeforeDrawObservable
+      }
+      set onBeforeDraw(UU) {
+        this._onBeforeDrawObserver && this.onBeforeDrawObservable.remove(this._onBeforeDrawObserver), this._onBeforeDrawObserver = this.onBeforeDrawObservable.add(UU)
+      }
+      get QdU() {
+        return this.instances.length > 0
+      }
+      get hasThinInstances() {
+        return (this.forcedInstanceCount || this._thinInstanceDataStorage.instancesCount || 0) > 0
+      }
+      get forcedInstanceCount() {
+        return this._internalMeshDataInfo._forcedInstanceCount
+      }
+      set forcedInstanceCount(UU) {
+        this._internalMeshDataInfo._forcedInstanceCount = UU
+      }
+      get sideOrientation() {
+        return this._internalMeshDataInfo._sideOrientation
+      }
+      set sideOrientation(UU) {
+        this._internalMeshDataInfo._sideOrientation = UU, this._internalAbstractMeshDataInfo._sideOrientationHint = this._scene.useRightHandedSystem && 1 === UU || !this._scene.useRightHandedSystem && 0 === UU
+      }
+      get _effectiveSideOrientation() {
+        return this._internalMeshDataInfo._effectiveSideOrientation
+      }
+      get overrideMaterialSideOrientation() {
+        return this.sideOrientation
+      }
+      set overrideMaterialSideOrientation(UU) {
+        this.sideOrientation = UU, this.material && (this.material.sideOrientation = null)
+      }
+      get overrideRenderingFillMode() {
+        return this._internalMeshDataInfo._overrideRenderingFillMode
+      }
+      set overrideRenderingFillMode(UU) {
+        this._internalMeshDataInfo._overrideRenderingFillMode = UU
+      }
+      get material() {
+        return this._internalAbstractMeshDataInfo._material
+      }
+      set material(UU) {
+        UU && (this.material && null === this.material.sideOrientation || this._internalAbstractMeshDataInfo._sideOrientationHint) && (UU.sideOrientation = null), this._setMaterial(UU)
+      }
+      get source() {
+        return this._internalMeshDataInfo._source
+      }
+      get cloneMeshMap() {
+        return this._internalMeshDataInfo.meshMap
+      }
+      get isUnIndexed() {
+        return this._unIndexed
+      }
+      set isUnIndexed(UU) {
+        this._unIndexed !== UU && (this._unIndexed = UU, this._markSubMeshesAsAttributesDirty())
+      }
+      get worldMatrixInstancedBuffer() {
+        const UU = this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass : this._instanceDataStorage.renderPasses[this._instanceDataStorage.engine.currentRenderPassId];
+        return UU ? UU.instancesData : void 0
+      }
+      get previousWorldMatrixInstancedBuffer() {
+        const UU = this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass : this._instanceDataStorage.renderPasses[this._instanceDataStorage.engine.currentRenderPassId];
+        return UU ? UU.instancesPreviousData : void 0
+      }
+      get manualUpdateOfWorldMatrixInstancedBuffer() {
+        return this._instanceDataStorage.manualUpdate
+      }
+      set manualUpdateOfWorldMatrixInstancedBuffer(UU) {
+        this._instanceDataStorage.manualUpdate = UU
+      }
+      get manualUpdateOfPreviousWorldMatrixInstancedBuffer() {
+        return this._instanceDataStorage.previousManualUpdate
+      }
+      set manualUpdateOfPreviousWorldMatrixInstancedBuffer(UU) {
+        this._instanceDataStorage.previousManualUpdate = UU
+      }
+      get forceWorldMatrixInstancedBufferUpdate() {
+        return this._instanceDataStorage.forceMatrixUpdates
+      }
+      set forceWorldMatrixInstancedBufferUpdate(UU) {
+        this._instanceDataStorage.forceMatrixUpdates = UU
+      }
+      _copySource(UU, uU) {
+        let FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const aU = this.vY();
+        if (UU._geometry && UU._geometry.applyToMesh(this), vU.e.DeepCopy(UU, this, ["name", "material", "skeleton", "instances", "parent", "uniqueId", "source", "metadata", "morphTargetManager", "QdU", "worldMatrixInstancedBuffer", "previousWorldMatrixInstancedBuffer", "hasLODLevels", "geometry", "isBlocked", "areNormalsFrozen", "facetNb", "isFacetDataEnabled", "lightSources", "useBones", "JY", "collider", "edgesRenderer", "forward", "up", "right", "absolutePosition", "absoluteScaling", "absoluteRotationQuaternion", "OdU", "nonUniformScaling", "behaviors", "worldMatrixFromCache", "hasThinInstances", "cloneMeshMap", "hasBoundingInfo", "physicsBody", "physicsImpostor"], ["_poseMatrix"]), this._internalMeshDataInfo._source = UU, aU.useClonedMeshMap && (UU._internalMeshDataInfo.meshMap || (UU._internalMeshDataInfo.meshMap = {}), UU._internalMeshDataInfo.meshMap[this.uniqueId] = this), this._originalBuilderSideOrientation = UU._originalBuilderSideOrientation, this._creationDataStorage = UU._creationDataStorage, UU._ranges) {
+          const uU = UU._ranges;
+          for (const UU in uU) Object.prototype.hasOwnProperty.call(uU, UU) && uU[UU] && this.createAnimationRange(UU, uU[UU].from, uU[UU].to)
+        }
+        if (UU.metadata && UU.metadata.clone ? this.metadata = UU.metadata.clone() : this.metadata = UU.metadata, this._internalMetadata = UU._internalMetadata, this.meshBlendingTag = UU.meshBlendingTag, iU.d && iU.d.HasTags(UU) && iU.d.AddTagsTo(this, iU.d.GetTags(UU, !0)), this.QG(UU.isEnabled(!1)), this.parent = UU.parent, this.setPivotMatrix(UU.getPivotMatrix(), this._postMultiplyPivotMatrix), this.id = this.name + "." + UU.id, this.material = UU.material, !uU) {
+          const aU = UU.getDescendants(!0);
+          for (let UU = 0; UU < aU.length; UU++) {
+            const gU = aU[UU];
+            gU._isMesh ? (wU.parent = this, wU.doNotCloneChildren = uU, wU.clonePhysicsImpostor = FU, wU.cloneThinInstances = tU, gU.clone(this.name + "." + gU.name, wU)) : gU.clone && gU.clone(this.name + "." + gU.name, this)
+          }
+        }
+        if (UU.morphTargetManager && (this.morphTargetManager = UU.morphTargetManager), (0, MU.b)(aU.getPhysicsEngine)) {
+          const uU = aU.getPhysicsEngine();
+          if (FU && uU)
+            if (1 === uU.getPluginVersion()) {
+              const FU = uU.getImpostorForPhysicsObject(UU);
+              FU && (this.physicsImpostor = FU.clone(this))
+            } else 2 === uU.getPluginVersion() && UU.physicsBody && UU.physicsBody.clone(this)
+        }
+        for (let gU = 0; gU < aU.bJ.length; gU++) {
+          const uU = aU.bJ[gU];
+          uU.emitter === UU && uU.clone(uU.name, this)
+        }
+        if (this.skeleton = UU.skeleton, tU && (UU._thinInstanceDataStorage.matrixData ? (this.IFU("matrix", new Float32Array(UU._thinInstanceDataStorage.matrixData), 16, !UU._thinInstanceDataStorage.matrixBuffer.isUpdatable()), this._thinInstanceDataStorage.matrixBufferSize = UU._thinInstanceDataStorage.matrixBufferSize, this._thinInstanceDataStorage.instancesCount = UU._thinInstanceDataStorage.instancesCount) : this._thinInstanceDataStorage.matrixBufferSize = UU._thinInstanceDataStorage.matrixBufferSize, UU._userThinInstanceBuffersStorage)) {
+          const uU = UU._userThinInstanceBuffersStorage;
+          for (const UU in uU.data) this.IFU(UU, new Float32Array(uU.data[UU]), uU.strides[UU], !uU.vertexBuffers?.[UU]?.isUpdatable()), this._userThinInstanceBuffersStorage.sizes[UU] = uU.sizes[UU]
+        }
+        this.refreshBoundingInfo(!0, !0), this.computeWorldMatrix(!0)
+      }
+      constructor(UU) {
+        let uU, FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          gU = arguments.length > 4 ? arguments[4] : void 0,
+          pU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        super(UU, FU), this._internalMeshDataInfo = new mU, this.delayLoadState = 0, this.instances = [], this._creationDataStorage = null, this._geometry = null, this._thinInstanceDataStorage = new HU, this._shouldGenerateFlatShading = !1, this._originalBuilderSideOrientation = YU.DEFAULTSIDE, this.ignoreCameraMaxZ = !1, FU = this.vY(), this._instanceDataStorage = new OU, this._instanceDataStorage.engine = FU.uL(), this._instanceDataStorage.useMonoDataStorageRenderPass = !this._instanceDataStorage.engine.isWebGPU, this._instanceDataStorage.useMonoDataStorageRenderPass && (this._instanceDataStorage.dataStorageRenderPass = new lU), this._scene.useRightHandedSystem ? this.sideOrientation = 0 : this.sideOrientation = 1, this._onBeforeDraw = (UU, uU, FU) => {
+          UU && FU && (this._uniformBuffer ? this.transferToEffect(uU) : FU.bindOnlyWorldMatrix(uU))
+        };
+        let nU = !1;
+        if (tU && void 0 === tU._addToSceneRootNodes) {
+          const UU = tU;
+          uU = UU.parent ?? null, aU = UU.source ?? null, gU = UU.doNotCloneChildren ?? !1, pU = UU.clonePhysicsImpostor ?? !0, nU = UU.cloneThinInstances ?? !1
+        } else uU = tU;
+        aU && this._copySource(aU, gU, pU, nU), null !== uU && (this.parent = uU), this._instanceDataStorage.hardwareInstancedRendering = this.uL().getCaps().instancedArrays, this._internalMeshDataInfo._onMeshReadyObserverAdded = UU => {
+          UU.unregisterOnNextCall = !0, this.isReady(!0) ? this.onMeshReadyObservable.notifyObservers(this) : this._internalMeshDataInfo._checkReadinessObserver || (this._internalMeshDataInfo._checkReadinessObserver = this._scene.onBeforeRenderObservable.add((() => {
+            this.isReady(!0) && (this._scene.onBeforeRenderObservable.remove(this._internalMeshDataInfo._checkReadinessObserver), this._internalMeshDataInfo._checkReadinessObserver = null, this.onMeshReadyObservable.notifyObservers(this))
+          })))
+        }, this.onMeshReadyObservable = new bU.c(this._internalMeshDataInfo._onMeshReadyObserverAdded), aU && aU.onClonedObservable.notifyObservers(this)
+      }
+      instantiateHierarchy() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          uU = arguments.length > 1 ? arguments[1] : void 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        const tU = 0 === this.getTotalVertices() || uU && uU.doNotInstantiate && (!0 === uU.doNotInstantiate || uU.doNotInstantiate(this)) ? this.clone("Clone of " + (this.name || this.id), UU || this.parent, !0) : this.createInstance("instance of " + (this.name || this.id));
+        tU.parent = UU || this.parent, tU.position = this.position.clone(), tU.Qo = this.Qo.clone(), this.rotationQuaternion ? tU.rotationQuaternion = this.rotationQuaternion.clone() : tU.rotation = this.rotation.clone(), FU && FU(this, tU);
+        for (const aU of this.getChildTransformNodes(!0)) "InstancedMesh" === aU.getClassName() && "Mesh" === tU.getClassName() && aU.rdU === this ? aU.instantiateHierarchy(tU, {
+          doNotInstantiate: uU && uU.doNotInstantiate || !1,
+          newSourcedMesh: tU
+        }, FU) : aU.instantiateHierarchy(tU, uU, FU);
+        return tU
+      }
+      getClassName() {
+        return "Mesh"
+      }
+      get _isMesh() {
+        return !0
+      }
+      toString(UU) {
+        let uU = super.toString(UU);
+        if (uU += ", n vertices: " + this.getTotalVertices(), uU += ", parent: " + (this._waitingParentId ? this._waitingParentId : this.parent ? this.parent.name : "NONE"), this.animations)
+          for (let FU = 0; FU < this.animations.length; FU++) uU += ", animation[0]: " + this.animations[FU].toString(UU);
+        if (UU)
+          if (this._geometry) {
+            const UU = this.WpU(),
+              FU = this.getVerticesData(yU.n.PositionKind);
+            FU && UU && (uU += ", flat shading: " + (FU.length / 3 === UU.length ? "YES" : "NO"))
+          } else uU += ", flat shading: UNKNOWN";
+        return uU
+      }
+      _unBindEffect() {
+        super._unBindEffect();
+        for (const UU of this.instances) UU._unBindEffect()
+      }
+      get hasLODLevels() {
+        return this._internalMeshDataInfo._LODLevels.length > 0
+      }
+      getLODLevels() {
+        return this._internalMeshDataInfo._LODLevels
+      }
+      _sortLODLevels() {
+        const UU = this._internalMeshDataInfo._useLODScreenCoverage ? -1 : 1;
+        this._internalMeshDataInfo._LODLevels.sort(((uU, FU) => uU.distanceOrScreenCoverage < FU.distanceOrScreenCoverage ? UU : uU.distanceOrScreenCoverage > FU.distanceOrScreenCoverage ? -UU : 0))
+      }
+      addLODLevel(UU, uU) {
+        if (uU && uU._masterMesh) return kU.c.Warn("You cannot use a mesh as LOD level twice"), this;
+        const FU = new RU(UU, uU);
+        return this._internalMeshDataInfo._LODLevels.push(FU), uU && (uU._masterMesh = this), this._sortLODLevels(), this
+      }
+      getLODLevelAtDistance(UU) {
+        const uU = this._internalMeshDataInfo;
+        for (let FU = 0; FU < uU._LODLevels.length; FU++) {
+          const tU = uU._LODLevels[FU];
+          if (tU.distanceOrScreenCoverage === UU) return tU.mesh
+        }
+        return null
+      }
+      removeLODLevel(UU) {
+        const uU = this._internalMeshDataInfo;
+        for (let FU = 0; FU < uU._LODLevels.length; FU++) uU._LODLevels[FU].mesh === UU && (uU._LODLevels.splice(FU, 1), UU && (UU._masterMesh = null));
+        return this._sortLODLevels(), this
+      }
+      getLOD(UU, uU) {
+        const FU = this._internalMeshDataInfo;
+        if (!FU._LODLevels || 0 === FU._LODLevels.length) return this;
+        const tU = uU || this.nD().KdU,
+          aU = UU.mode === GU.d.ORTHOGRAPHIC_CAMERA ? UU.minZ : tU.centerWorld.subtract(UU.globalPosition).length();
+        let gU = aU,
+          pU = 1;
+        if (FU._useLODScreenCoverage) {
+          const uU = UU.screenArea;
+          let FU = tU.radiusWorld * UU.minZ / aU;
+          FU = FU * FU * Math.PI, gU = FU / uU, pU = -1
+        }
+        if (pU * FU._LODLevels[FU._LODLevels.length - 1].distanceOrScreenCoverage > pU * gU) return this.onLODLevelSelection && this.onLODLevelSelection(gU, this, this), this;
+        for (let nU = 0; nU < FU._LODLevels.length; nU++) {
+          const UU = FU._LODLevels[nU];
+          if (pU * UU.distanceOrScreenCoverage < pU * gU) {
+            if (UU.mesh) {
+              if (4 === UU.mesh.delayLoadState) return UU.mesh._checkDelayState(), this;
+              if (2 === UU.mesh.delayLoadState) return this;
+              UU.mesh._preActivate(), UU.mesh._updateSubMeshesBoundingInfo(this.worldMatrixFromCache)
+            }
+            return this.onLODLevelSelection && this.onLODLevelSelection(gU, this, UU.mesh), UU.mesh
+          }
+        }
+        return this.onLODLevelSelection && this.onLODLevelSelection(gU, this, this), this
+      }
+      get geometry() {
+        return this._geometry
+      }
+      getTotalVertices() {
+        return null === this._geometry || void 0 === this._geometry ? 0 : this._geometry.getTotalVertices()
+      }
+      getVerticesData(UU, uU, FU, tU) {
+        if (!this._geometry) return null;
+        let aU = tU ? void 0 : this._userInstancedBuffersStorage?.vertexBuffers[UU]?.getFloatData(this.instances.length + 1, FU || uU && 1 !== this._geometry.meshes.length);
+        return aU || (aU = this._geometry.getVerticesData(UU, uU, FU)), aU
+      }
+      copyVerticesData(UU, uU) {
+        this._geometry && this._geometry.copyVerticesData(UU, uU)
+      }
+      getVertexBuffer(UU, uU) {
+        return this._geometry ? (uU ? void 0 : this._userInstancedBuffersStorage?.vertexBuffers[UU]) ?? this._geometry.getVertexBuffer(UU) : null
+      }
+      isVerticesDataPresent(UU, uU) {
+        return this._geometry ? !uU && void 0 !== this._userInstancedBuffersStorage?.vertexBuffers[UU] || this._geometry.isVerticesDataPresent(UU) : !!this._delayInfo && -1 !== this._delayInfo.indexOf(UU)
+      }
+      isVertexBufferUpdatable(UU, uU) {
+        if (!this._geometry) return !!this._delayInfo && -1 !== this._delayInfo.indexOf(UU);
+        if (!uU) {
+          const uU = this._userInstancedBuffersStorage?.vertexBuffers[UU];
+          if (uU) return uU.isUpdatable()
+        }
+        return this._geometry.isVertexBufferUpdatable(UU)
+      }
+      getVerticesDataKinds(UU) {
+        if (!this._geometry) {
+          const UU = [];
+          if (this._delayInfo)
+            for (const uU of this._delayInfo) UU.push(uU);
+          return UU
+        }
+        const uU = this._geometry.getVerticesDataKinds();
+        if (!UU && this._userInstancedBuffersStorage)
+          for (const FU in this._userInstancedBuffersStorage.vertexBuffers) - 1 === uU.indexOf(FU) && uU.push(FU);
+        return uU
+      }
+      getTotalIndices() {
+        return this._geometry ? this._geometry.getTotalIndices() : 0
+      }
+      WpU(UU, uU) {
+        return this._geometry ? this._geometry.WpU(UU, uU) : []
+      }
+      get isBlocked() {
+        return null !== this._masterMesh && void 0 !== this._masterMesh
+      }
+      isReady() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (2 === this.delayLoadState) return !1;
+        if (!super.isReady(UU)) return !1;
+        if (!this.LJ || 0 === this.LJ.length) return !0;
+        if (!UU) return !0;
+        const FU = this.uL(),
+          tU = this.vY(),
+          aU = uU || FU.getCaps().instancedArrays && (this.instances.length > 0 || this.hasThinInstances);
+        this.computeWorldMatrix();
+        const gU = this.material || tU.defaultMaterial;
+        if (gU)
+          if (gU._storeEffectOnSubMeshes)
+            for (const nU of this.LJ) {
+              const UU = nU.pL();
+              if (UU)
+                if (UU._storeEffectOnSubMeshes) {
+                  if (!UU.isReadyForSubMesh(this, nU, aU)) return !1
+                } else if (!UU.isReady(this, aU)) return !1
+            } else if (!gU.isReady(this, aU)) return !1;
+        const pU = FU.currentRenderPassId;
+        for (const nU of this.lightSources) {
+          const UU = nU.getShadowGenerators();
+          if (!UU) continue;
+          const uU = UU.values();
+          for (let tU = uU.next(); !0 !== tU.done; tU = uU.next()) {
+            const UU = tU.value;
+            if (UU && (!UU.getShadowMap()?.renderList || UU.getShadowMap()?.renderList && -1 !== UU.getShadowMap()?.renderList?.indexOf(this))) {
+              const uU = UU.getShadowMap().renderPassIds ?? [FU.currentRenderPassId];
+              for (let tU = 0; tU < uU.length; ++tU) {
+                FU.currentRenderPassId = uU[tU];
+                for (const uU of this.LJ)
+                  if (!UU.isReady(uU, aU, uU.pL()?.needAlphaBlendingForMesh(this) ?? !1)) return FU.currentRenderPassId = pU, !1
+              }
+              FU.currentRenderPassId = pU
+            }
+          }
+        }
+        for (const nU of this._internalMeshDataInfo._LODLevels)
+          if (nU.mesh && !nU.mesh.isReady(aU)) return !1;
+        return !0
+      }
+      get areNormalsFrozen() {
+        return this._internalMeshDataInfo._areNormalsFrozen
+      }
+      nL() {
+        return this._internalMeshDataInfo._areNormalsFrozen = !0, this
+      }
+      unfreezeNormals() {
+        return this._internalMeshDataInfo._areNormalsFrozen = !1, this
+      }
+      set overridenInstanceCount(UU) {
+        this._instanceDataStorage.overridenInstanceCount = UU
+      }
+      _getInstanceDataStorage() {
+        if (this._instanceDataStorage.useMonoDataStorageRenderPass) return this._instanceDataStorage.dataStorageRenderPass;
+        const UU = this._instanceDataStorage.engine.currentRenderPassId;
+        let uU = this._instanceDataStorage.renderPasses[UU];
+        return uU || (uU = new lU, this._instanceDataStorage.renderPasses[UU] = uU), uU
+      }
+      _preActivate() {
+        const UU = this._internalMeshDataInfo,
+          uU = this.vY().getRenderId();
+        return UU._preActivateId === uU || (UU._preActivateId = uU, this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass.visibleInstances = null : this._getInstanceDataStorage().visibleInstances = null), this
+      }
+      _preActivateForIntermediateRendering(UU) {
+        const uU = this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass : this._getInstanceDataStorage();
+        return uU.visibleInstances && (uU.visibleInstances.intermediateDefaultRenderId = UU), this
+      }
+      _registerInstanceForRenderId(UU, uU) {
+        const FU = this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass : this._getInstanceDataStorage();
+        return FU.visibleInstances || (FU.visibleInstances = {
+          defaultRenderId: uU,
+          selfDefaultRenderId: this._renderId,
+          intermediateDefaultRenderId: -1
+        }), FU.visibleInstances[uU] || (void 0 === FU.previousRenderId || this._instanceDataStorage.useMonoDataStorageRenderPass && !this._instanceDataStorage.isFrozen || delete FU.visibleInstances[FU.previousRenderId], FU.previousRenderId = uU, FU.visibleInstances[uU] = new Array), FU.visibleInstances[uU].push(UU), this
+      }
+      _afterComputeWorldMatrix() {
+        super._afterComputeWorldMatrix(), this.hasThinInstances && (this.gL || this.thinInstanceRefreshBoundingInfo(!1))
+      }
+      _postActivate() {
+        this.edgesShareWithInstances && this.edgesRenderer && this.edgesRenderer.isEnabled && this._renderingGroup && (this._renderingGroup._edgesRenderers.pushNoDuplicate(this.edgesRenderer), this.edgesRenderer.customInstances.push(this.getWorldMatrix()))
+      }
+      refreshBoundingInfo() {
+        let UU, uU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.hasBoundingInfo && this.nD().isLocked) return this;
+        UU = "object" === typeof uU ? uU : {
+          applySkeleton: uU,
+          applyMorph: FU
+        };
+        const tU = this.geometry ? this.geometry.boundingBias : null;
+        return this._refreshBoundingInfo(this._getData(UU, null, yU.n.PositionKind), tU), this
+      }
+      _createGlobalSubMesh(UU) {
+        const uU = this.getTotalVertices();
+        if (!uU || !this.WpU()) return null;
+        if (this.LJ && this.LJ.length > 0) {
+          const FU = this.WpU();
+          if (!FU) return null;
+          const tU = FU.length;
+          let aU = !1;
+          if (UU) aU = !0;
+          else
+            for (const UU of this.LJ) {
+              if (UU.indexStart + UU.indexCount > tU) {
+                aU = !0;
+                break
+              }
+              if (UU.verticesStart + UU.verticesCount > uU) {
+                aU = !0;
+                break
+              }
+            }
+          if (!aU) return this.LJ[0]
+        }
+        return this.releaseSubMeshes(), new SU.e(0, 0, uU, 0, this.getTotalIndices() || (this.isUnIndexed ? uU : 0), this)
+      }
+      subdivide(UU) {
+        if (UU < 1) return;
+        const uU = this.getTotalIndices();
+        let FU = uU / UU | 0,
+          tU = 0;
+        for (; FU % 3 !== 0;) FU++;
+        this.releaseSubMeshes();
+        for (let aU = 0; aU < UU && !(tU >= uU); aU++) SU.e.CreateFromIndices(0, tU, tU + FU >= uU ? uU - tU : FU, this, void 0, !1), tU += FU;
+        this.refreshBoundingInfo(), this.synchronizeInstances()
+      }
+      setVerticesData(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 ? arguments[3] : void 0;
+        if (this._geometry) this._geometry.setVerticesData(UU, uU, FU, tU);
+        else {
+          const tU = new cU.e;
+          tU.set(uU, UU);
+          const aU = this.vY();
+          new zU.b(zU.b.RandomId(), aU, tU, FU, this)
+        }
+        return this
+      }
+      removeVerticesData(UU) {
+        this._geometry && this._geometry.removeVerticesData(UU)
+      }
+      markVerticesDataAsUpdatable(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const FU = this.getVertexBuffer(UU);
+        FU && FU.isUpdatable() !== uU && this.setVerticesData(UU, this.getVerticesData(UU), uU)
+      }
+      setVerticesBuffer(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        return this._geometry || (this._geometry = zU.b.CreateGeometryForMesh(this)), this._geometry.setVerticesBuffer(UU, FU, uU), this
+      }
+      updateVerticesData(UU, uU, FU, tU) {
+        return this._geometry ? (tU ? (this.makeGeometryUnique(), this.updateVerticesData(UU, uU, FU, !1)) : this._geometry.updateVerticesData(UU, uU, FU), this) : this
+      }
+      updateMeshPositions(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const FU = this.getVerticesData(yU.n.PositionKind);
+        if (!FU) return this;
+        if (UU(FU), this.updateVerticesData(yU.n.PositionKind, FU, !1, !1), uU) {
+          const UU = this.WpU(),
+            uU = this.getVerticesData(yU.n.NormalKind);
+          if (!uU) return this;
+          cU.e.ComputeNormals(FU, UU, uU), this.updateVerticesData(yU.n.NormalKind, uU, !1, !1)
+        }
+        return this
+      }
+      makeGeometryUnique() {
+        if (!this._geometry) return this;
+        if (1 === this._geometry.meshes.length) return this;
+        const UU = this._geometry,
+          uU = this._geometry.copy(zU.b.RandomId());
+        return UU.releaseForMesh(this, !0), uU.applyToMesh(this), this
+      }
+      setIndexBuffer(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          aU = this._geometry;
+        aU || (aU = new zU.b(zU.b.RandomId(), this.vY(), void 0, void 0, this)), aU.setIndexBuffer(UU, uU, FU, tU)
+      }
+      setIndices(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this._geometry) this._geometry.setIndices(UU, uU, FU, tU);
+        else {
+          const tU = new cU.e;
+          tU.indices = UU;
+          const aU = this.vY();
+          new zU.b(zU.b.RandomId(), aU, tU, FU, this, uU)
+        }
+        return this
+      }
+      updateIndices(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        return this._geometry ? (this._geometry.updateIndices(UU, uU, FU), this) : this
+      }
+      toLeftHanded() {
+        return this._geometry ? (this._geometry.toLeftHanded(), this) : this
+      }
+      _bind(UU, uU, FU) {
+        let tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        if (!this._geometry) return this;
+        const aU = this.vY().uL();
+        let gU;
+        if (this._unIndexed)
+          if (this._getRenderingFillMode(FU) === ZU.c.WireFrameFillMode) gU = UU._getLinesIndexBuffer(this.WpU(), aU);
+          else gU = null;
+        else switch (this._getRenderingFillMode(FU)) {
+          case ZU.c.PointFillMode:
+            gU = null;
+            break;
+          case ZU.c.WireFrameFillMode:
+            gU = UU._getLinesIndexBuffer(this.WpU(), aU);
+            break;
+          default:
+          case ZU.c.TriangleFillMode:
+            gU = this._geometry.getIndexBuffer()
+        }
+        return this._bindDirect(uU, gU, tU)
+      }
+      _bindDirect(UU, uU) {
+        let FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        if (!this._geometry) return this;
+        if (this.morphTargetManager && this.morphTargetManager.isUsingTextureForTargets && this.morphTargetManager._bind(UU), FU && this._userInstancedBuffersStorage && !this.hasThinInstances) {
+          if (!this._instanceDataStorage.useMonoDataStorageRenderPass && this._userInstancedBuffersStorage.renderPasses && this._userInstancedBuffersStorage.renderPasses[this._instanceDataStorage.engine.currentRenderPassId]) {
+            const UU = this._userInstancedBuffersStorage.renderPasses[this._instanceDataStorage.engine.currentRenderPassId];
+            for (const uU in UU) this._userInstancedBuffersStorage.vertexBuffers[uU] = UU[uU]
+          }
+          this._geometry._bind(UU, uU, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects)
+        } else this._geometry._bind(UU, uU);
+        return this
+      }
+      _draw(UU, uU, FU) {
+        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
+        this._internalMeshDataInfo._onBeforeDrawObservable && this._internalMeshDataInfo._onBeforeDrawObservable.notifyObservers(this);
+        const tU = this.vY().uL(),
+          aU = tU._currentMaterialContext,
+          gU = aU && aU.useVertexPulling;
+        return this._unIndexed && uU !== ZU.c.WireFrameFillMode || uU == ZU.c.PointFillMode ? tU.drawArraysType(uU, UU.verticesStart, UU.verticesCount, this.forcedInstanceCount || FU) : uU == ZU.c.WireFrameFillMode ? tU.drawElementsType(uU, 0, UU._linesIndexCount, this.forcedInstanceCount || FU) : gU ? tU.drawArraysType(uU, UU.indexStart, UU.indexCount, this.forcedInstanceCount || FU) : tU.drawElementsType(uU, UU.indexStart, UU.indexCount, this.forcedInstanceCount || FU), this
+      }
+      registerBeforeRender(UU) {
+        return this.onBeforeRenderObservable.add(UU), this
+      }
+      unregisterBeforeRender(UU) {
+        return this.onBeforeRenderObservable.removeCallback(UU), this
+      }
+      registerAfterRender(UU) {
+        return this.onAfterRenderObservable.add(UU), this
+      }
+      unregisterAfterRender(UU) {
+        return this.onAfterRenderObservable.removeCallback(UU), this
+      }
+      _getInstancesRenderList(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const FU = this._instanceDataStorage.useMonoDataStorageRenderPass ? this._instanceDataStorage.dataStorageRenderPass : this._getInstanceDataStorage();
+        if (this._instanceDataStorage.isFrozen) {
+          if (uU) return FU.batchCacheReplacementModeInFrozenMode.hardwareInstancedRendering[UU] = !1, FU.batchCacheReplacementModeInFrozenMode.renderSelf[UU] = !0, FU.batchCacheReplacementModeInFrozenMode;
+          if (FU.previousBatch) return FU.previousBatch
+        }
+        const tU = this.vY(),
+          aU = tU._isInIntermediateRendering(),
+          gU = aU ? this._internalAbstractMeshDataInfo._onlyForInstancesIntermediate : this._internalAbstractMeshDataInfo._onlyForInstances,
+          pU = FU.batchCache;
+        if (pU.mustReturn = !1, pU.renderSelf[UU] = uU || !gU && this.isEnabled() && this.isVisible, pU.visibleInstances[UU] = null, FU.visibleInstances && !uU) {
+          const uU = FU.visibleInstances,
+            gU = tU.getRenderId(),
+            nU = aU ? uU.intermediateDefaultRenderId : uU.defaultRenderId;
+          pU.visibleInstances[UU] = uU[gU], !pU.visibleInstances[UU] && nU && (pU.visibleInstances[UU] = uU[nU])
+        }
+        return pU.hardwareInstancedRendering[UU] = !uU && this._instanceDataStorage.hardwareInstancedRendering && null !== pU.visibleInstances[UU] && void 0 !== pU.visibleInstances[UU], FU.previousBatch = pU, pU
+      }
+      _updateInstancedBuffers(UU, uU, FU, tU, aU, gU) {
+        const pU = uU.visibleInstances[UU._id],
+          nU = pU ? pU.length : 0,
+          NU = uU.parent,
+          dU = this._instanceDataStorage;
+        let AU = NU.instancesBuffer,
+          oU = NU.instancesPreviousBuffer,
+          WU = 0,
+          KU = 0;
+        const xU = uU.renderSelf[UU._id],
+          LU = this._scene.floatingOriginOffset,
+          eU = !AU || FU !== NU.instancesBufferSize || this._scene.needsPreviousWorldMatrices && !NU.instancesPreviousBuffer;
+        if (this._instanceDataStorage.manualUpdate || dU.isFrozen && !eU) KU = (xU ? 1 : 0) + nU;
+        else {
+          const uU = this.getWorldMatrix();
+          if (xU) {
+            this._scene.needsPreviousWorldMatrices && (dU.masterMeshPreviousWorldMatrix ? (dU.masterMeshPreviousWorldMatrix.copyToArray(NU.instancesPreviousData, WU), dU.masterMeshPreviousWorldMatrix.XM(uU)) : (dU.masterMeshPreviousWorldMatrix = uU.clone(), dU.masterMeshPreviousWorldMatrix.copyToArray(NU.instancesPreviousData, WU))), uU.copyToArray(NU.instancesData, WU);
+            const UU = uU.opU();
+            NU.instancesData[WU + 12] = UU[12] - LU.x, NU.instancesData[WU + 13] = UU[13] - LU.y, NU.instancesData[WU + 14] = UU[14] - LU.z, WU += 16, KU++
+          }
+          if (pU) {
+            if (YU.INSTANCEDMESH_SORT_TRANSPARENT && this._scene.activeCamera && UU.pL()?.needAlphaBlendingForMesh(UU.getRenderingMesh())) {
+              const UU = this._scene.activeCamera.globalPosition;
+              for (let uU = 0; uU < pU.length; uU++) {
+                const FU = pU[uU];
+                FU._distanceToCamera = PU.p.Distance(FU.nD().KdU.centerWorld, UU)
+              }
+              pU.sort(((UU, uU) => UU._distanceToCamera > uU._distanceToCamera ? -1 : UU._distanceToCamera < uU._distanceToCamera ? 1 : 0))
+            }
+            for (let UU = 0; UU < pU.length; UU++) {
+              const uU = pU[UU],
+                FU = uU.getWorldMatrix();
+              FU.copyToArray(NU.instancesData, WU), this._scene.needsPreviousWorldMatrices && (uU._previousWorldMatrix ? (uU._previousWorldMatrix.copyToArray(NU.instancesPreviousData, WU), uU._previousWorldMatrix.XM(FU)) : (uU._previousWorldMatrix = FU.clone(), uU._previousWorldMatrix.copyToArray(NU.instancesPreviousData, WU)));
+              const tU = FU.opU();
+              NU.instancesData[WU + 12] = tU[12] - LU.x, NU.instancesData[WU + 13] = tU[13] - LU.y, NU.instancesData[WU + 14] = tU[14] - LU.z, WU += 16, KU++
+            }
+          }
+        }
+        if (eU) {
+          let UU;
+          if (AU && AU.dispose(), oU && oU.dispose(), AU = new yU.d(tU, NU.instancesData, !0, 16, !1, !0), NU.instancesBuffer = AU, this._userInstancedBuffersStorage || (this._userInstancedBuffersStorage = {
+              data: {},
+              vertexBuffers: {},
+              strides: {},
+              sizes: {},
+              vertexArrayObjects: this.uL().getCaps().vertexArrayObject ? {} : void 0
+            }), this._instanceDataStorage.useMonoDataStorageRenderPass) UU = this._userInstancedBuffersStorage.vertexBuffers;
+          else {
+            this._userInstancedBuffersStorage.renderPasses || (this._userInstancedBuffersStorage.renderPasses = {});
+            const uU = this._instanceDataStorage.engine.currentRenderPassId;
+            UU = this._userInstancedBuffersStorage.renderPasses[uU], UU || (this._userInstancedBuffersStorage.renderPasses[uU] = UU = {})
+          }
+          UU.world0 = AU.createVertexBuffer("world0", 0, 4), UU.world1 = AU.createVertexBuffer("world1", 4, 4), UU.world2 = AU.createVertexBuffer("world2", 8, 4), UU.world3 = AU.createVertexBuffer("world3", 12, 4), this._scene.needsPreviousWorldMatrices && (oU = new yU.d(tU, NU.instancesPreviousData, !0, 16, !1, !0), NU.instancesPreviousBuffer = oU, UU.previousWorld0 = oU.createVertexBuffer("previousWorld0", 0, 4), UU.previousWorld1 = oU.createVertexBuffer("previousWorld1", 4, 4), UU.previousWorld2 = oU.createVertexBuffer("previousWorld2", 8, 4), UU.previousWorld3 = oU.createVertexBuffer("previousWorld3", 12, 4)), this._invalidateInstanceVertexArrayObject()
+        } else this._instanceDataStorage.isFrozen && !this._instanceDataStorage.forceMatrixUpdates || (AU.updateDirectly(NU.instancesData, 0, KU), !this._scene.needsPreviousWorldMatrices || this._instanceDataStorage.manualUpdate && !this._instanceDataStorage.previousManualUpdate || oU.updateDirectly(NU.instancesPreviousData, 0, KU));
+        this._processInstancedBuffers(pU, xU), gU && void 0 !== aU && (this.vY()._activeIndices.addCount(UU.indexCount * KU, !1), tU._currentDrawContext && (tU._currentDrawContext.useInstancing = !0), this._bind(UU, gU, aU), this._draw(UU, aU, KU)), !this._scene.needsPreviousWorldMatrices || eU || !this._instanceDataStorage.manualUpdate || this._instanceDataStorage.isFrozen && !this._instanceDataStorage.forceMatrixUpdates || this._instanceDataStorage.previousManualUpdate || oU.updateDirectly(NU.instancesData, 0, KU)
+      }
+      _renderWithInstances(UU, uU, FU, tU, aU) {
+        const gU = FU.visibleInstances[UU._id],
+          pU = gU ? gU.length : 0,
+          nU = FU.parent,
+          NU = nU.instancesBufferSize,
+          dU = 16 * (pU + 1) * 4;
+        for (; nU.instancesBufferSize < dU;) nU.instancesBufferSize *= 2;
+        return nU.instancesData && NU == nU.instancesBufferSize || (nU.instancesData = new Float32Array(nU.instancesBufferSize / 4)), (this._scene.needsPreviousWorldMatrices && !nU.instancesPreviousData || NU != nU.instancesBufferSize) && (nU.instancesPreviousData = new Float32Array(nU.instancesBufferSize / 4)), this._updateInstancedBuffers(UU, FU, NU, aU, uU, tU), aU.unbindInstanceAttributes(), this
+      }
+      _renderWithThinInstances(UU, uU, FU, tU) {
+        const aU = this._thinInstanceDataStorage?.instancesCount ?? 0;
+        this.vY()._activeIndices.addCount(UU.indexCount * aU, !1), tU._currentDrawContext && (tU._currentDrawContext.useInstancing = !0), this._bind(UU, FU, uU), this._draw(UU, uU, aU), this._scene.needsPreviousWorldMatrices && !this._thinInstanceDataStorage.previousMatrixData && this._thinInstanceDataStorage.matrixData && (this._thinInstanceDataStorage.previousMatrixBuffer ? this._thinInstanceDataStorage.previousMatrixBuffer.updateDirectly(this._thinInstanceDataStorage.matrixData, 0, aU) : this._thinInstanceDataStorage.previousMatrixBuffer = this._thinInstanceCreateMatrixBuffer("previousWorld", this._thinInstanceDataStorage.matrixData, !1)), tU.unbindInstanceAttributes()
+      }
+      _processInstancedBuffers(UU, uU) {}
+      _processRendering(UU, uU, FU, tU, aU, gU, pU, nU) {
+        const NU = this.vY(),
+          dU = NU.uL();
+        if (tU = this._getRenderingFillMode(tU), gU && uU.getRenderingMesh().hasThinInstances) return this._renderWithThinInstances(uU, tU, FU, dU), this;
+        if (gU) this._renderWithInstances(uU, tU, aU, FU, dU);
+        else {
+          dU._currentDrawContext && (dU._currentDrawContext.useInstancing = !1);
+          let FU = 0;
+          aU.renderSelf[uU._id] && (pU && pU(!1, UU.getWorldMatrix(), nU), FU++, this._draw(uU, tU, this._instanceDataStorage.overridenInstanceCount));
+          const gU = aU.visibleInstances[uU._id];
+          if (gU) {
+            const UU = gU.length;
+            FU += UU;
+            for (let FU = 0; FU < UU; FU++) {
+              const UU = gU[FU].getWorldMatrix();
+              pU && pU(!0, UU, nU), this._draw(uU, tU)
+            }
+          }
+          NU._activeIndices.addCount(uU.indexCount * FU, !1)
+        }
+        return this
+      }
+      _disposeInstanceDataStorageRenderPass(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        UU?.instancesBuffer && (uU && UU.instancesBuffer.dispose(), UU.instancesBuffer = null), UU?.instancesPreviousBuffer && (uU && UU.instancesPreviousBuffer.dispose(), UU.instancesPreviousBuffer = null)
+      }
+      _rebuild() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const uU in this._instanceDataStorage.renderPasses) {
+          const FU = this._instanceDataStorage.renderPasses[uU];
+          this._disposeInstanceDataStorageRenderPass(FU, UU)
+        }
+        if (this._disposeInstanceDataStorageRenderPass(this._instanceDataStorage.dataStorageRenderPass, UU), this._userInstancedBuffersStorage) {
+          for (const uU in this._userInstancedBuffersStorage.vertexBuffers) {
+            const FU = this._userInstancedBuffersStorage.vertexBuffers[uU];
+            FU && (UU && FU.dispose(), this._userInstancedBuffersStorage.vertexBuffers[uU] = null)
+          }
+          this._userInstancedBuffersStorage.vertexArrayObjects && (this._userInstancedBuffersStorage.vertexArrayObjects = {})
+        }
+        this._internalMeshDataInfo._effectiveMaterial = null, super._rebuild(UU)
+      }
+      _releaseRenderPassId(UU) {
+        const uU = this._instanceDataStorage.renderPasses[UU];
+        if (uU && (this._disposeInstanceDataStorageRenderPass(uU, !0), delete this._instanceDataStorage.renderPasses[UU]), this._userInstancedBuffersStorage?.renderPasses) {
+          const uU = this._userInstancedBuffersStorage.renderPasses[UU];
+          if (uU)
+            for (const UU in uU) uU[UU]?.dispose();
+          delete this._userInstancedBuffersStorage.renderPasses[UU]
+        }
+        const FU = this._userInstancedBuffersStorage?.interleavedBuffers;
+        FU?.[UU] && (FU[UU].buffer.dispose(), delete FU[UU])
+      }
+      _freeze() {
+        if (this.LJ) {
+          for (let UU = 0; UU < this.LJ.length; UU++) this._getInstancesRenderList(UU);
+          this._internalMeshDataInfo._effectiveMaterial = null, this._instanceDataStorage.isFrozen = !0
+        }
+      }
+      _unFreeze() {
+        this._instanceDataStorage.isFrozen = !1;
+        for (const UU in this._instanceDataStorage.renderPasses) {
+          this._instanceDataStorage.renderPasses[UU].previousBatch = null
+        }
+        this._instanceDataStorage.dataStorageRenderPass && (this._instanceDataStorage.dataStorageRenderPass.previousBatch = null)
+      }
+      renderWithRenderPassId(UU, uU, FU, tU) {
+        let aU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const gU = this._scene.uL(),
+          pU = gU.currentRenderPassId;
+        if (void 0 !== UU && (gU.currentRenderPassId = UU), tU)(!aU || aU && tU.isInFrustum(this._scene._frustumPlanes)) && this.render(tU, !!uU, FU);
+        else
+          for (let nU = 0; nU < this.LJ.length; nU++) {
+            const UU = this.LJ[nU];
+            (!aU || aU && UU.isInFrustum(this._scene._frustumPlanes)) && this.render(UU, !!uU, FU)
+          }
+        return void 0 !== UU && (gU.currentRenderPassId = pU), this
+      }
+      directRender() {
+        if (!this.LJ) return this;
+        for (const UU of this.LJ) this.render(UU, !1);
+        return this
+      }
+      render(UU, uU, FU) {
+        const tU = this.vY(),
+          aU = tU.uL();
+        this._internalAbstractMeshDataInfo._isActiveIntermediate ? this._internalAbstractMeshDataInfo._isActiveIntermediate = !1 : this._internalAbstractMeshDataInfo._isActive = !1;
+        const gU = tU.activeCameras?.length ?? 0,
+          pU = gU > 1 && tU.activeCamera === tU.activeCameras[0] || gU <= 1,
+          nU = this._occlusionDataStorage && -1 !== this._occlusionDataStorage.occlusionForRenderPassId && this._occlusionDataStorage.occlusionForRenderPassId !== aU.currentRenderPassId;
+        if (pU && this._checkOcclusionQuery(nU) && !this._occlusionDataStorage.forceRenderingWhenOccluded) return this;
+        const NU = this._getInstancesRenderList(UU._id, !!FU);
+        if (NU.mustReturn) return this;
+        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
+        let dU = 0,
+          AU = null;
+        this.ignoreCameraMaxZ && tU.activeCamera && !tU._isInIntermediateRendering() && (dU = tU.activeCamera.maxZ, AU = tU.activeCamera, tU.activeCamera.maxZ = 0, tU.updateTransformMatrix(!0)), this._internalMeshDataInfo._onBeforeRenderObservable && this._internalMeshDataInfo._onBeforeRenderObservable.notifyObservers(this);
+        const oU = UU.getRenderingMesh(),
+          WU = NU.hardwareInstancedRendering[UU._id] || oU.hasThinInstances || !!this._userInstancedBuffersStorage && !UU.getMesh()._internalAbstractMeshDataInfo._actAsRegularMesh,
+          KU = this._instanceDataStorage,
+          xU = UU.pL();
+        if (!xU) return AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), this;
+        if (KU.isFrozen && this._internalMeshDataInfo._effectiveMaterial && this._internalMeshDataInfo._effectiveMaterial === xU) {
+          if (xU._storeEffectOnSubMeshes && !UU._drawWrapper?._wasPreviouslyReady || !xU._storeEffectOnSubMeshes && !xU._getDrawWrapper()._wasPreviouslyReady) return AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), this
+        } else {
+          if (xU._storeEffectOnSubMeshes) {
+            if (!xU.isReadyForSubMesh(this, UU, WU)) return AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), this
+          } else if (!xU.isReady(this, WU)) return AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), this;
+          this._internalMeshDataInfo._effectiveMaterial = xU
+        }
+        if (uU) {
+          const UU = this._internalMeshDataInfo._effectiveMaterial;
+          if (1 === UU.alphaModes.length) aU.setAlphaMode(UU.alphaMode);
+          else
+            for (let uU = 0; uU < UU.alphaModes.length; uU++) {
+              const FU = UU.alphaModes[uU];
+              aU.setAlphaMode(void 0 !== FU ? FU : 2, !1, uU)
+            }
+        }
+        let LU;
+        LU = this._internalMeshDataInfo._effectiveMaterial._storeEffectOnSubMeshes ? UU._drawWrapper : this._internalMeshDataInfo._effectiveMaterial._getDrawWrapper();
+        const eU = LU?.effect ?? null;
+        for (let GU = 0, PU = tU._beforeRenderingMeshStage; GU < PU.length; GU++) {
+          PU[GU].action(this, UU, NU, eU)
+        }
+        if (!LU || !eU) return AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), this;
+        const bU = FU || this;
+        let qU;
+        if (!KU.isFrozen && (this._internalMeshDataInfo._effectiveMaterial.backFaceCulling || null !== this._internalMeshDataInfo._effectiveMaterial.sideOrientation || this._internalMeshDataInfo._effectiveMaterial._twoSidedLighting)) {
+          const UU = bU._getWorldMatrixDeterminant();
+          qU = this._internalMeshDataInfo._effectiveMaterial._getEffectiveOrientation(this), UU < 0 && (qU = qU === ZU.c.ClockWiseSideOrientation ? ZU.c.CounterClockWiseSideOrientation : ZU.c.ClockWiseSideOrientation), this._internalMeshDataInfo._effectiveSideOrientation = qU
+        }
+        const CU = this._internalMeshDataInfo._effectiveMaterial._preBind(LU, this._internalMeshDataInfo._effectiveSideOrientation);
+        this._internalMeshDataInfo._effectiveMaterial.forceDepthWrite && aU.setDepthWrite(!0);
+        const vU = this._internalMeshDataInfo._effectiveMaterial,
+          iU = vU.fillMode;
+        this._internalMeshDataInfo._onBeforeBindObservable && this._internalMeshDataInfo._onBeforeBindObservable.notifyObservers(this), WU || this._bind(UU, eU, iU, !1);
+        const sU = bU.getWorldMatrix();
+        vU._storeEffectOnSubMeshes ? vU.bindForSubMesh(sU, this, UU) : vU.bind(sU, this);
+        try {
+          jU.d._BindAttachmentsForEffect(aU, eU) && (!vU.backFaceCulling && vU.separateCullingPass && (aU.setState(!0, vU.zOffset, !1, !CU, vU.cullBackFaces, vU.stencil, vU.zOffsetUnits), this._processRendering(this, UU, eU, iU, NU, WU, this._onBeforeDraw, this._internalMeshDataInfo._effectiveMaterial), aU.setState(!0, vU.zOffset, !1, CU, vU.cullBackFaces, vU.stencil, vU.zOffsetUnits), this._internalMeshDataInfo._onBetweenPassObservable && this._internalMeshDataInfo._onBetweenPassObservable.notifyObservers(UU)), this._processRendering(this, UU, eU, iU, NU, WU, this._onBeforeDraw, this._internalMeshDataInfo._effectiveMaterial))
+        } finally {
+          jU.d._RestoreAttachments(aU)
+        }
+        this._internalMeshDataInfo._effectiveMaterial.unbind();
+        for (let GU = 0, PU = tU._afterRenderingMeshStage; GU < PU.length; GU++) {
+          PU[GU].action(this, UU, NU, eU)
+        }
+        return this._internalMeshDataInfo._onAfterRenderObservable && this._internalMeshDataInfo._onAfterRenderObservable.notifyObservers(this), AU && (AU.maxZ = dU, tU.updateTransformMatrix(!0)), 2 !== tU.performancePriority || KU.isFrozen || this._freeze(), this
+      }
+      _renderRunFollower(UU, uU) {
+        const FU = this._scene,
+          tU = FU._engine;
+        if (tU.isWebGPU || UU._mesh !== this || 0 !== this.instances.length || this.render !== YU.prototype.render) return !1;
+        const aU = UU.pL();
+        if (!aU || aU !== FU._cachedMaterial || void 0 === aU._canBindRunFollower) return !1;
+        const gU = UU._drawWrapper,
+          pU = gU?.effect;
+        if (!pU || pU !== FU._cachedEffect || this.visibility !== FU._cachedVisibility || gU._forceRebindOnNextCall) return !1;
+        const nU = this.hasThinInstances;
+        if (!nU && this._userInstancedBuffersStorage) return !1;
+        if (!gU._wasPreviouslyReady || gU._wasPreviouslyUsingInstances !== nU) return !1;
+        const NU = this._internalMeshDataInfo;
+        if (this.ignoreCameraMaxZ || this.morphTargetManager || this._instanceDataStorage.isFrozen || FU._isInIntermediateRendering() || 0 !== FU._beforeRenderingMeshStage.length || 0 !== FU._afterRenderingMeshStage.length || NU._onBeforeRenderObservable?.hasObservers() || NU._onBeforeBindObservable?.hasObservers() || NU._onAfterRenderObservable?.hasObservers()) return !1;
+        const dU = this.occlusionType;
+        if (void 0 !== dU && dU !== JU.d.OCCLUSION_TYPE_NONE || !aU._canBindRunFollower(FU, tU, this, UU, pU)) return !1;
+        const AU = this._internalAbstractMeshDataInfo,
+          oU = AU._isActiveIntermediate;
+        oU ? AU._isActiveIntermediate = !1 : AU._isActive = !1;
+        const WU = FU.activeCameras?.length ?? 0;
+        (WU > 1 && FU.activeCamera === FU.activeCameras[0] || WU <= 1) && this._checkOcclusionQuery(!1);
+        const KU = this._getInstancesRenderList(UU._id);
+        if (KU.mustReturn) return !0;
+        if (!nU && !KU.renderSelf[UU._id]) return oU ? AU._isActiveIntermediate = !0 : AU._isActive = !0, !1;
+        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return !0;
+        if (NU._effectiveMaterial = aU, uU)
+          if (1 === aU.alphaModes.length) tU.setAlphaMode(aU.alphaMode);
+          else
+            for (let LU = 0; LU < aU.alphaModes.length; LU++) {
+              const UU = aU.alphaModes[LU];
+              tU.setAlphaMode(void 0 !== UU ? UU : 2, !1, LU)
+            }
+        if (aU.backFaceCulling || null !== aU.sideOrientation || aU._twoSidedLighting) {
+          const UU = this._getWorldMatrixDeterminant();
+          let uU = aU._getEffectiveOrientation(this);
+          UU < 0 && (uU = uU === ZU.c.ClockWiseSideOrientation ? ZU.c.CounterClockWiseSideOrientation : ZU.c.ClockWiseSideOrientation), NU._effectiveSideOrientation = uU
+        }
+        aU._preBind(gU, NU._effectiveSideOrientation), aU.forceDepthWrite && tU.setDepthWrite(!0);
+        const xU = aU.fillMode;
+        return nU || this._bind(UU, pU, xU, !1), aU._bindRunFollower(this.getWorldMatrix(), this, UU, pU), this._processRendering(this, UU, pU, xU, KU, nU, this._onBeforeDraw, aU), aU.unbind(), 2 === FU.performancePriority && this._freeze(), !0
+      }
+      cleanMatrixWeights() {
+        this.isVerticesDataPresent(yU.n.MatricesWeightsKind) && (this.isVerticesDataPresent(yU.n.MatricesWeightsExtraKind) ? this._normalizeSkinWeightsAndExtra() : this._normalizeSkinFourWeights())
+      }
+      _normalizeSkinFourWeights() {
+        const UU = this.getVerticesData(yU.n.MatricesWeightsKind),
+          uU = UU.length;
+        for (let FU = 0; FU < uU; FU += 4) {
+          const uU = UU[FU] + UU[FU + 1] + UU[FU + 2] + UU[FU + 3];
+          if (0 === uU) UU[FU] = 1;
+          else {
+            const tU = 1 / uU;
+            UU[FU] *= tU, UU[FU + 1] *= tU, UU[FU + 2] *= tU, UU[FU + 3] *= tU
+          }
+        }
+        this.setVerticesData(yU.n.MatricesWeightsKind, UU)
+      }
+      _normalizeSkinWeightsAndExtra() {
+        const UU = this.getVerticesData(yU.n.MatricesWeightsExtraKind),
+          uU = this.getVerticesData(yU.n.MatricesWeightsKind),
+          FU = uU.length;
+        for (let tU = 0; tU < FU; tU += 4) {
+          let FU = uU[tU] + uU[tU + 1] + uU[tU + 2] + uU[tU + 3];
+          if (FU += UU[tU] + UU[tU + 1] + UU[tU + 2] + UU[tU + 3], 0 === FU) uU[tU] = 1;
+          else {
+            const aU = 1 / FU;
+            uU[tU] *= aU, uU[tU + 1] *= aU, uU[tU + 2] *= aU, uU[tU + 3] *= aU, UU[tU] *= aU, UU[tU + 1] *= aU, UU[tU + 2] *= aU, UU[tU + 3] *= aU
+          }
+        }
+        this.setVerticesData(yU.n.MatricesWeightsKind, uU), this.setVerticesData(yU.n.MatricesWeightsKind, UU)
+      }
+      validateSkinning() {
+        const UU = this.getVerticesData(yU.n.MatricesWeightsExtraKind),
+          uU = this.getVerticesData(yU.n.MatricesWeightsKind);
+        if (null === uU || null == this.skeleton) return {
+          skinned: !1,
+          valid: !0,
+          bo: "not skinned"
+        };
+        const FU = uU.length;
+        let tU = 0,
+          aU = 0,
+          gU = 0,
+          pU = 0;
+        const nU = null === UU ? 4 : 8,
+          NU = [];
+        for (let KU = 0; KU <= nU; KU++) NU[KU] = 0;
+        for (let KU = 0; KU < FU; KU += 4) {
+          let FU = uU[KU],
+            dU = FU,
+            AU = 0 === dU ? 0 : 1;
+          for (let aU = 1; aU < nU; aU++) {
+            const gU = aU < 4 ? uU[KU + aU] : UU[KU + aU - 4];
+            gU > FU && tU++, 0 !== gU && AU++, dU += gU, FU = gU
+          }
+          if (NU[AU]++, AU > gU && (gU = AU), 0 === dU) aU++;
+          else {
+            const FU = 1 / dU;
+            let tU = 0;
+            for (let aU = 0; aU < nU; aU++) tU += aU < 4 ? Math.abs(uU[KU + aU] - uU[KU + aU] * FU) : Math.abs(UU[KU + aU - 4] - UU[KU + aU - 4] * FU);
+            tU > .001 && pU++
+          }
+        }
+        const dU = this.skeleton.bones.length,
+          AU = this.getVerticesData(yU.n.MatricesIndicesKind),
+          oU = this.getVerticesData(yU.n.MatricesIndicesExtraKind);
+        let WU = 0;
+        for (let KU = 0; KU < FU; KU += 4)
+          for (let UU = 0; UU < nU; UU++) {
+            const uU = UU < 4 ? AU[KU + UU] : oU[KU + UU - 4];
+            (uU >= dU || uU < 0) && WU++
+          }
+        return {
+          skinned: !0,
+          valid: 0 === aU && 0 === pU && 0 === WU,
+          bo: "Number of Weights = " + FU / 4 + "\nMaximum influences = " + gU + "\nMissing Weights = " + aU + "\nNot Sorted = " + tU + "\nNot Normalized = " + pU + "\nWeightCounts = [" + NU + "]\nNumber of bones = " + dU + "\nBad Bone Indices = " + WU
+        }
+      }
+      _checkDelayState() {
+        const UU = this.vY();
+        return this._geometry ? this._geometry.load(UU) : 4 === this.delayLoadState && (this.delayLoadState = 2, this._queueLoad(UU)), this
+      }
+      _queueLoad(UU) {
+        UU.addPendingData(this);
+        const uU = -1 !== this.delayLoadingFile.indexOf(".babylonbinarymeshdata");
+        return (async () => {
+          try {
+            const FU = await UU._loadDelayedFileAsync(this.delayLoadingFile, uU, !0);
+            FU instanceof ArrayBuffer ? this._delayLoadingFunction(FU, this) : this._delayLoadingFunction(JSON.parse(FU), this);
+            for (const UU of this.instances) UU.refreshBoundingInfo(), UU._syncSubMeshes();
+            this.delayLoadState = 1, UU.removePendingData(this)
+          } catch (FU) {
+            UU.removePendingData(this), UU.uZ || kU.c.Error(`Unable to delay load geometry data for mesh "${this.name}" from "${this.delayLoadingFile}": ${FU}`)
+          }
+        })(), this
+      }
+      isInFrustum(UU) {
+        return 2 !== this.delayLoadState && (!!super.isInFrustum(UU) && (this._checkDelayState(), !0))
+      }
+      setMaterialById(UU) {
+        const uU = this.vY().materials;
+        let FU;
+        for (FU = uU.length - 1; FU > -1; FU--)
+          if (uU[FU].id === UU) return this.material = uU[FU], this;
+        const tU = this.vY().multiMaterials;
+        for (FU = tU.length - 1; FU > -1; FU--)
+          if (tU[FU].id === UU) return this.material = tU[FU], this;
+        return this
+      }
+      getAnimatables() {
+        const UU = [];
+        return this.material && UU.push(this.material), this.skeleton && UU.push(this.skeleton), UU
+      }
+      bakeTransformIntoVertices(UU) {
+        if (!this.isVerticesDataPresent(yU.n.PositionKind)) return this;
+        const uU = this.LJ.splice(0);
+        this._resetPointsArrayCache();
+        let FU = this.getVerticesData(yU.n.PositionKind);
+        const tU = PU.p.Zero();
+        let aU;
+        for (aU = 0; aU < FU.length; aU += 3) PU.p.TransformCoordinatesFromFloatsToRef(FU[aU], FU[aU + 1], FU[aU + 2], UU, tU).toArray(FU, aU);
+        if (this.setVerticesData(yU.n.PositionKind, FU, this.getVertexBuffer(yU.n.PositionKind).isUpdatable()), this.isVerticesDataPresent(yU.n.NormalKind)) {
+          for (FU = this.getVerticesData(yU.n.NormalKind), aU = 0; aU < FU.length; aU += 3) PU.p.TransformNormalFromFloatsToRef(FU[aU], FU[aU + 1], FU[aU + 2], UU, tU).normalize().toArray(FU, aU);
+          this.setVerticesData(yU.n.NormalKind, FU, this.getVertexBuffer(yU.n.NormalKind).isUpdatable())
+        }
+        if (this.isVerticesDataPresent(yU.n.TangentKind)) {
+          for (FU = this.getVerticesData(yU.n.TangentKind), aU = 0; aU < FU.length; aU += 4) PU.p.TransformNormalFromFloatsToRef(FU[aU], FU[aU + 1], FU[aU + 2], UU, tU).normalize().toArray(FU, aU);
+          this.setVerticesData(yU.n.TangentKind, FU, this.getVertexBuffer(yU.n.TangentKind).isUpdatable())
+        }
+        return UU.determinant() < 0 && this.flipFaces(), this.releaseSubMeshes(), this.LJ = uU, this
+      }
+      bakeCurrentTransformIntoVertices() {
+        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] && this.makeGeometryUnique(), this.bakeTransformIntoVertices(this.computeWorldMatrix(!0)), this.resetLocalMatrix(UU), this
+      }
+      get _positions() {
+        return this._internalAbstractMeshDataInfo._positions || this._geometry && this._geometry._positions || null
+      }
+      _resetPointsArrayCache() {
+        return this._geometry && this._geometry._resetPointsArrayCache(), this
+      }
+      _generatePointsArray() {
+        return !!this._geometry && this._geometry._generatePointsArray()
+      }
+      clone() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "",
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          FU = arguments.length > 2 ? arguments[2] : void 0,
+          tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        if (uU && void 0 === uU._addToSceneRootNodes) {
+          const FU = uU;
+          return wU.source = this, wU.doNotCloneChildren = FU.doNotCloneChildren, wU.clonePhysicsImpostor = FU.clonePhysicsImpostor, wU.cloneThinInstances = FU.cloneThinInstances, new YU(UU, this.vY(), wU)
+        }
+        return new YU(UU, this.vY(), uU, this, FU, tU)
+      }
+      dispose(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.morphTargetManager = null, this._geometry && this._geometry.releaseForMesh(this, !0);
+        const FU = this._internalMeshDataInfo;
+        if (FU._onBeforeDrawObservable && FU._onBeforeDrawObservable.clear(), FU._onBeforeBindObservable && FU._onBeforeBindObservable.clear(), FU._onBeforeRenderObservable && FU._onBeforeRenderObservable.clear(), FU._onAfterRenderObservable && FU._onAfterRenderObservable.clear(), FU._onBetweenPassObservable && FU._onBetweenPassObservable.clear(), this._scene.useClonedMeshMap) {
+          if (FU.meshMap)
+            for (const UU in FU.meshMap) {
+              const uU = FU.meshMap[UU];
+              uU && (uU._internalMeshDataInfo._source = null, FU.meshMap[UU] = void 0)
+            }
+          FU._source && FU._source._internalMeshDataInfo.meshMap && (FU._source._internalMeshDataInfo.meshMap[this.uniqueId] = void 0)
+        } else {
+          const UU = this.vY().meshes;
+          for (const uU of UU) {
+            const UU = uU;
+            UU._internalMeshDataInfo && UU._internalMeshDataInfo._source && UU._internalMeshDataInfo._source === this && (UU._internalMeshDataInfo._source = null)
+          }
+        }
+        FU._source = null, this._disposeInstanceSpecificData(), this._disposeThinInstanceSpecificData(), this._internalMeshDataInfo._checkReadinessObserver && this._scene.onBeforeRenderObservable.remove(this._internalMeshDataInfo._checkReadinessObserver), super.dispose(UU, uU)
+      }
+      _disposeInstanceSpecificData() {}
+      _disposeThinInstanceSpecificData() {}
+      _invalidateInstanceVertexArrayObject() {}
+      applyDisplacementMap(UU, uU, FU, tU, aU, gU) {
+        let pU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          nU = arguments.length > 7 ? arguments[7] : void 0;
+        const NU = this.vY();
+        return (0, CU.o)(UU, (UU => {
+          const nU = UU.width,
+            NU = UU.height,
+            dU = this.uL().createCanvas(nU, NU).getContext("2d");
+          dU.drawImage(UU, 0, 0);
+          const AU = dU.getImageData(0, 0, nU, NU).data;
+          this.applyDisplacementMapFromBuffer(AU, nU, NU, uU, FU, aU, gU, pU), tU && tU(this)
+        }), nU || (() => {}), NU.offlineProvider), this
+      }
+      applyDisplacementMapFromBuffer(UU, uU, FU, tU, aU, gU, pU) {
+        let nU = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+        if (!this.isVerticesDataPresent(yU.n.PositionKind) || !this.isVerticesDataPresent(yU.n.NormalKind) || !this.isVerticesDataPresent(yU.n.UVKind)) return kU.c.Warn("Cannot call applyDisplacementMap: Given mesh is not complete. Position, Normal or UV are missing"), this;
+        const NU = this.getVerticesData(yU.n.PositionKind, !0, !0),
+          dU = this.getVerticesData(yU.n.NormalKind),
+          AU = this.getVerticesData(yU.n.UVKind);
+        let oU = PU.p.Zero();
+        const WU = PU.p.Zero(),
+          KU = PU.n.Zero();
+        gU = gU || PU.n.Zero(), pU = pU || new PU.n(1, 1);
+        for (let xU = 0; xU < NU.length; xU += 3) {
+          PU.p.FromArrayToRef(NU, xU, oU), PU.p.FromArrayToRef(dU, xU, WU), PU.n.FromArrayToRef(AU, xU / 3 * 2, KU);
+          const nU = 4 * ((Math.abs(KU.x * pU.x + gU.x % 1) * (uU - 1) % uU | 0) + (Math.abs(KU.y * pU.y + gU.y % 1) * (FU - 1) % FU | 0) * uU),
+            LU = .3 * (UU[nU] / 255) + .59 * (UU[nU + 1] / 255) + .11 * (UU[nU + 2] / 255);
+          WU.normalize(), WU.scaleInPlace(tU + (aU - tU) * LU), oU = oU.add(WU), oU.toArray(NU, xU)
+        }
+        return cU.e.ComputeNormals(NU, this.WpU(), dU), nU ? (this.setVerticesData(yU.n.PositionKind, NU), this.setVerticesData(yU.n.NormalKind, dU), this.setVerticesData(yU.n.UVKind, AU)) : (this.updateVerticesData(yU.n.PositionKind, NU), this.updateVerticesData(yU.n.NormalKind, dU)), this
+      }
+      _getFlattenedNormals(UU, uU) {
+        const FU = new Float32Array(3 * UU.length);
+        let tU = 0;
+        const aU = this.sideOrientation === (this._scene.useRightHandedSystem ? 1 : 0);
+        for (let gU = 0; gU < UU.length; gU += 3) {
+          const pU = PU.p.FromArray(uU, 3 * UU[gU]),
+            nU = PU.p.FromArray(uU, 3 * UU[gU + 1]),
+            NU = PU.p.FromArray(uU, 3 * UU[gU + 2]),
+            dU = pU.subtract(nU),
+            AU = NU.subtract(nU),
+            oU = PU.p.Normalize(PU.p.Cross(dU, AU));
+          aU && oU.scaleInPlace(-1);
+          for (let UU = 0; UU < 3; UU++) FU[tU++] = oU.x, FU[tU++] = oU.y, FU[tU++] = oU.z
+        }
+        return FU
+      }
+      _convertToUnIndexedMesh() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = this.getVerticesDataKinds().filter((UU => !this.getVertexBuffer(UU)?.getIsInstanced())),
+          FU = this.WpU(!1, !0),
+          tU = {},
+          aU = (UU, uU) => {
+            const tU = new Float32Array(FU.length * uU);
+            let aU = 0;
+            for (let gU = 0; gU < FU.length; gU++)
+              for (let pU = 0; pU < uU; pU++) tU[aU++] = UU[FU[gU] * uU + pU];
+            return tU
+          },
+          gU = this.nD(),
+          pU = this.geometry ? this.LJ.slice(0) : [];
+        for (const nU of uU) tU[nU] = this.getVerticesData(nU);
+        for (const nU of uU) {
+          const uU = this.getVertexBuffer(nU),
+            gU = uU.getSize();
+          if (UU && nU === yU.n.NormalKind) {
+            const UU = this._getFlattenedNormals(FU, tU[yU.n.PositionKind]);
+            this.setVerticesData(yU.n.NormalKind, UU, uU.isUpdatable(), gU)
+          } else this.setVerticesData(nU, aU(tU[nU], gU), uU.isUpdatable(), gU)
+        }
+        if (this.morphTargetManager) {
+          for (let uU = 0; uU < this.morphTargetManager.numTargets; uU++) {
+            const tU = this.morphTargetManager.getTarget(uU),
+              gU = tU.getPositions();
+            tU.MdU(aU(gU, 3));
+            const pU = tU.getNormals();
+            pU && tU.setNormals(UU ? this._getFlattenedNormals(FU, gU) : aU(pU, 3));
+            const nU = tU.getTangents();
+            nU && tU.setTangents(aU(nU, 3));
+            const NU = tU.getUVs();
+            NU && tU.setUVs(aU(NU, 2));
+            const dU = tU.getColors();
+            dU && tU.setColors(aU(dU, 4))
+          }
+          this.morphTargetManager.synchronize()
+        }
+        for (let nU = 0; nU < FU.length; nU++) FU[nU] = nU;
+        this.setIndices(FU), this._unIndexed = !0, this.releaseSubMeshes();
+        for (const nU of pU) {
+          const UU = nU.nD();
+          SU.e.AddToMesh(nU.materialIndex, nU.indexStart, nU.indexCount, nU.indexStart, nU.indexCount, this).setBoundingInfo(UU)
+        }
+        return this.setBoundingInfo(gU), this.synchronizeInstances(), this
+      }
+      convertToFlatShadedMesh() {
+        return this._convertToUnIndexedMesh(!0)
+      }
+      convertToUnIndexedMesh() {
+        return this._convertToUnIndexedMesh()
+      }
+      flipFaces() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = cU.e.ExtractFromMesh(this);
+        let FU;
+        if (UU && this.isVerticesDataPresent(yU.n.NormalKind) && uU.normals) {
+          for (FU = 0; FU < uU.normals.length; FU++) uU.normals[FU] *= -1;
+          this.setVerticesData(yU.n.NormalKind, uU.normals, this.isVertexBufferUpdatable(yU.n.NormalKind))
+        }
+        if (uU.indices) {
+          let UU;
+          for (FU = 0; FU < uU.indices.length; FU += 3) UU = uU.indices[FU + 1], uU.indices[FU + 1] = uU.indices[FU + 2], uU.indices[FU + 2] = UU;
+          this.setIndices(uU.indices, null, this.isVertexBufferUpdatable(yU.n.PositionKind), !0)
+        }
+        return this
+      }
+      increaseVertices() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        const uU = cU.e.ExtractFromMesh(this),
+          FU = uU.indices && !Array.isArray(uU.indices) && Array.from ? Array.from(uU.indices) : uU.indices,
+          tU = uU.positions && !Array.isArray(uU.positions) && Array.from ? Array.from(uU.positions) : uU.positions,
+          aU = uU.uvs && !Array.isArray(uU.uvs) && Array.from ? Array.from(uU.uvs) : uU.uvs,
+          gU = uU.normals && !Array.isArray(uU.normals) && Array.from ? Array.from(uU.normals) : uU.normals;
+        if (FU && tU) {
+          uU.indices = FU, uU.positions = tU, aU && (uU.uvs = aU), gU && (uU.normals = gU);
+          const pU = UU + 1,
+            nU = [];
+          for (let UU = 0; UU < pU + 1; UU++) nU[UU] = [];
+          let NU, dU;
+          const AU = new PU.p(0, 0, 0),
+            oU = new PU.p(0, 0, 0),
+            WU = new PU.n(0, 0),
+            KU = [],
+            xU = [],
+            LU = [];
+          let eU, bU, qU, CU = tU.length;
+          aU && (bU = aU.length), gU && (qU = gU.length);
+          for (let UU = 0; UU < FU.length; UU += 3) {
+            xU[0] = FU[UU], xU[1] = FU[UU + 1], xU[2] = FU[UU + 2];
+            for (let UU = 0; UU < 3; UU++)
+              if (NU = xU[UU], dU = xU[(UU + 1) % 3], void 0 === LU[NU] && void 0 === LU[dU] ? (LU[NU] = [], LU[dU] = []) : (void 0 === LU[NU] && (LU[NU] = []), void 0 === LU[dU] && (LU[dU] = [])), void 0 === LU[NU][dU] && void 0 === LU[dU][NU]) {
+                LU[NU][dU] = [], AU.x = (tU[3 * dU] - tU[3 * NU]) / pU, AU.y = (tU[3 * dU + 1] - tU[3 * NU + 1]) / pU, AU.z = (tU[3 * dU + 2] - tU[3 * NU + 2]) / pU, gU && (oU.x = (gU[3 * dU] - gU[3 * NU]) / pU, oU.y = (gU[3 * dU + 1] - gU[3 * NU + 1]) / pU, oU.z = (gU[3 * dU + 2] - gU[3 * NU + 2]) / pU), aU && (WU.x = (aU[2 * dU] - aU[2 * NU]) / pU, WU.y = (aU[2 * dU + 1] - aU[2 * NU + 1]) / pU), LU[NU][dU].push(NU);
+                for (let UU = 1; UU < pU; UU++) LU[NU][dU].push(tU.length / 3), tU[CU++] = tU[3 * NU] + UU * AU.x, tU[CU++] = tU[3 * NU + 1] + UU * AU.y, tU[CU++] = tU[3 * NU + 2] + UU * AU.z, gU && (gU[qU++] = gU[3 * NU] + UU * oU.x, gU[qU++] = gU[3 * NU + 1] + UU * oU.y, gU[qU++] = gU[3 * NU + 2] + UU * oU.z), aU && (aU[bU++] = aU[2 * NU] + UU * WU.x, aU[bU++] = aU[2 * NU + 1] + UU * WU.y);
+                LU[NU][dU].push(dU), LU[dU][NU] = [], eU = LU[NU][dU].length;
+                for (let UU = 0; UU < eU; UU++) LU[dU][NU][UU] = LU[NU][dU][eU - 1 - UU]
+              } nU[0][0] = FU[UU], nU[1][0] = LU[FU[UU]][FU[UU + 1]][1], nU[1][1] = LU[FU[UU]][FU[UU + 2]][1];
+            for (let uU = 2; uU < pU; uU++) {
+              nU[uU][0] = LU[FU[UU]][FU[UU + 1]][uU], nU[uU][uU] = LU[FU[UU]][FU[UU + 2]][uU], AU.x = (tU[3 * nU[uU][uU]] - tU[3 * nU[uU][0]]) / uU, AU.y = (tU[3 * nU[uU][uU] + 1] - tU[3 * nU[uU][0] + 1]) / uU, AU.z = (tU[3 * nU[uU][uU] + 2] - tU[3 * nU[uU][0] + 2]) / uU, gU && (oU.x = (gU[3 * nU[uU][uU]] - gU[3 * nU[uU][0]]) / uU, oU.y = (gU[3 * nU[uU][uU] + 1] - gU[3 * nU[uU][0] + 1]) / uU, oU.z = (gU[3 * nU[uU][uU] + 2] - gU[3 * nU[uU][0] + 2]) / uU), aU && (WU.x = (aU[2 * nU[uU][uU]] - aU[2 * nU[uU][0]]) / uU, WU.y = (aU[2 * nU[uU][uU] + 1] - aU[2 * nU[uU][0] + 1]) / uU);
+              for (let UU = 1; UU < uU; UU++) nU[uU][UU] = tU.length / 3, tU[CU++] = tU[3 * nU[uU][0]] + UU * AU.x, tU[CU++] = tU[3 * nU[uU][0] + 1] + UU * AU.y, tU[CU++] = tU[3 * nU[uU][0] + 2] + UU * AU.z, gU && (gU[qU++] = gU[3 * nU[uU][0]] + UU * oU.x, gU[qU++] = gU[3 * nU[uU][0] + 1] + UU * oU.y, gU[qU++] = gU[3 * nU[uU][0] + 2] + UU * oU.z), aU && (aU[bU++] = aU[2 * nU[uU][0]] + UU * WU.x, aU[bU++] = aU[2 * nU[uU][0] + 1] + UU * WU.y)
+            }
+            nU[pU] = LU[FU[UU + 1]][FU[UU + 2]], KU.push(nU[0][0], nU[1][0], nU[1][1]);
+            for (let UU = 1; UU < pU; UU++) {
+              let uU;
+              for (uU = 0; uU < UU; uU++) KU.push(nU[UU][uU], nU[UU + 1][uU], nU[UU + 1][uU + 1]), KU.push(nU[UU][uU], nU[UU + 1][uU + 1], nU[UU][uU + 1]);
+              KU.push(nU[UU][uU], nU[UU + 1][uU], nU[UU + 1][uU + 1])
+            }
+          }
+          uU.indices = KU, uU.applyToMesh(this, this.isVertexBufferUpdatable(yU.n.PositionKind))
+        } else kU.c.Warn("Couldn't increase number of vertices : VertexData must contain at least indices and positions")
+      }
+      forceSharedVertices() {
+        const UU = cU.e.ExtractFromMesh(this),
+          uU = UU.uvs,
+          FU = UU.indices,
+          tU = UU.positions,
+          aU = UU.colors,
+          gU = UU.matricesIndices,
+          pU = UU.matricesWeights,
+          nU = UU.matricesIndicesExtra,
+          NU = UU.matricesWeightsExtra;
+        if (void 0 === FU || void 0 === tU || null === FU || null === tU) kU.c.Warn("VertexData contains empty entries");
+        else {
+          const dU = [],
+            AU = [],
+            oU = [],
+            WU = [],
+            KU = [],
+            xU = [],
+            LU = [],
+            eU = [];
+          let bU, qU = 0;
+          const CU = {};
+          let vU, iU;
+          for (let UU = 0; UU < FU.length; UU += 3) {
+            iU = [FU[UU], FU[UU + 1], FU[UU + 2]], bU = [];
+            for (let UU = 0; UU < 3; UU++) {
+              bU[UU] = "";
+              for (let uU = 0; uU < 3; uU++) Math.abs(tU[3 * iU[UU] + uU]) < 1e-8 && (tU[3 * iU[UU] + uU] = 0), bU[UU] += tU[3 * iU[UU] + uU] + "|"
+            }
+            if (bU[0] != bU[1] && bU[0] != bU[2] && bU[1] != bU[2])
+              for (let UU = 0; UU < 3; UU++) {
+                if (vU = CU[bU[UU]], void 0 === vU) {
+                  CU[bU[UU]] = qU, vU = qU++;
+                  for (let uU = 0; uU < 3; uU++) dU.push(tU[3 * iU[UU] + uU]);
+                  if (null !== aU && void 0 !== aU)
+                    for (let uU = 0; uU < 4; uU++) WU.push(aU[4 * iU[UU] + uU]);
+                  if (null !== uU && void 0 !== uU)
+                    for (let FU = 0; FU < 2; FU++) oU.push(uU[2 * iU[UU] + FU]);
+                  if (null !== gU && void 0 !== gU)
+                    for (let uU = 0; uU < 4; uU++) KU.push(gU[4 * iU[UU] + uU]);
+                  if (null !== pU && void 0 !== pU)
+                    for (let uU = 0; uU < 4; uU++) xU.push(pU[4 * iU[UU] + uU]);
+                  if (null !== nU && void 0 !== nU)
+                    for (let uU = 0; uU < 4; uU++) LU.push(nU[4 * iU[UU] + uU]);
+                  if (null !== NU && void 0 !== NU)
+                    for (let uU = 0; uU < 4; uU++) eU.push(NU[4 * iU[UU] + uU])
+                }
+                AU.push(vU)
+              }
+          }
+          const sU = [];
+          cU.e.ComputeNormals(dU, AU, sU), UU.positions = dU, UU.indices = AU, UU.normals = sU, null !== uU && void 0 !== uU && (UU.uvs = oU), null !== aU && void 0 !== aU && (UU.colors = WU), null !== gU && void 0 !== gU && (UU.matricesIndices = KU), null !== pU && void 0 !== pU && (UU.matricesWeights = xU), null !== nU && void 0 !== nU && (UU.matricesIndicesExtra = LU), null !== pU && void 0 !== pU && (UU.matricesWeightsExtra = eU), UU.applyToMesh(this, this.isVertexBufferUpdatable(yU.n.PositionKind))
+        }
+      }
+      static _instancedMeshFactory(UU, uU) {
+        throw (0, MU.i)("InstancedMesh")
+      }
+      static _PhysicsImpostorParser(UU, uU, FU) {
+        throw (0, MU.i)("PhysicsImpostor")
+      }
+      createInstance(UU) {
+        const uU = YU._instancedMeshFactory(UU, this);
+        return uU.parent = this.parent, uU
+      }
+      synchronizeInstances() {
+        for (let UU = 0; UU < this.instances.length; UU++) {
+          this.instances[UU]._syncSubMeshes()
+        }
+        return this
+      }
+      optimizeIndices(UU) {
+        const uU = this.WpU(),
+          FU = this.getVerticesData(yU.n.PositionKind);
+        if (!FU || !uU) return this;
+        const tU = [];
+        for (let gU = 0; gU < FU.length; gU += 3) tU.push(PU.p.FromArray(FU, gU));
+        const aU = [];
+        return qU.d.SyncAsyncForLoop(tU.length, 40, (UU => {
+          const uU = tU.length - 1 - UU,
+            FU = tU[uU];
+          for (let gU = 0; gU < uU; ++gU) {
+            const UU = tU[gU];
+            if (FU.equals(UU)) {
+              aU[uU] = gU;
+              break
+            }
+          }
+        }), (() => {
+          for (let UU = 0; UU < uU.length; ++UU) uU[UU] = aU[uU[UU]] || uU[UU];
+          const FU = this.LJ.slice(0);
+          this.setIndices(uU), this.LJ = FU, UU && UU(this)
+        })), this
+      }
+      serialize() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        UU.name = this.name, UU.id = this.id, UU.uniqueId = this.uniqueId, UU.type = this.getClassName(), iU.d && iU.d.HasTags(this) && (UU.tags = iU.d.GetTags(this)), UU.position = this.position.opU(), this.rotationQuaternion ? UU.rotationQuaternion = this.rotationQuaternion.opU() : this.rotation && (UU.rotation = this.rotation.opU()), UU.Qo = this.Qo.opU(), this._postMultiplyPivotMatrix ? UU.pivotMatrix = this.getPivotMatrix().opU() : UU.localMatrix = this.getPivotMatrix().opU(), UU.isEnabled = this.isEnabled(!1), UU.isVisible = this.isVisible, UU.infiniteDistance = this.infiniteDistance, UU.pickable = this.oe, UU.receiveShadows = this.receiveShadows, UU.billboardMode = this.billboardMode, UU.visibility = this.visibility, UU.FL = this.FL, UU.checkCollisions = this.checkCollisions, UU.ellipsoid = this.ellipsoid.opU(), UU.ellipsoidOffset = this.ellipsoidOffset.opU(), UU.gL = this.gL, UU.isBlocker = this.isBlocker, UU.sideOrientation = this.sideOrientation, this._isWorldMatrixFrozen && (UU.fY = !0), this.parent && this.parent._serializeAsParent(UU), UU.isUnIndexed = this.isUnIndexed;
+        const uU = this._geometry;
+        if (uU && this.LJ) {
+          UU.geometryUniqueId = uU.uniqueId, UU.geometryId = uU.id, UU.LJ = [];
+          for (let uU = 0; uU < this.LJ.length; uU++) {
+            const FU = this.LJ[uU];
+            UU.LJ.push({
+              materialIndex: FU.materialIndex,
+              verticesStart: FU.verticesStart,
+              verticesCount: FU.verticesCount,
+              indexStart: FU.indexStart,
+              indexCount: FU.indexCount
+            })
+          }
+        }
+        if (this.material ? this.material.doNotSerialize || (UU.materialUniqueId = this.material.uniqueId, UU.materialId = this.material.id) : (this.material = null, UU.materialUniqueId = this._scene.defaultMaterial.uniqueId, UU.materialId = this._scene.defaultMaterial.id), this.morphTargetManager && (UU.morphTargetManagerId = this.morphTargetManager.uniqueId), this.skeleton && (UU.skeletonId = this.skeleton.id, UU.skeletonUniqueId = this.skeleton.uniqueId, UU.numBoneInfluencers = this.numBoneInfluencers), this.vY()._getComponent(XU.e.NAME_PHYSICSENGINE)) {
+          const uU = this.getPhysicsImpostor?.();
+          uU && (UU.physicsMass = uU.getParam("YA"), UU.physicsFriction = uU.getParam("friction"), UU.physicsRestitution = uU.getParam("YA"), UU.physicsImpostor = uU.type)
+        }
+        this.metadata && (UU.metadata = this.metadata), 0 !== this.meshBlendingTag && (UU.meshBlendingTag = this.meshBlendingTag), UU.instances = [];
+        for (let FU = 0; FU < this.instances.length; FU++) {
+          const uU = this.instances[FU];
+          if (uU.doNotSerialize) continue;
+          const tU = {
+            name: uU.name,
+            id: uU.id,
+            isEnabled: uU.isEnabled(!1),
+            isVisible: uU.isVisible,
+            oe: uU.oe,
+            checkCollisions: uU.checkCollisions,
+            position: uU.position.opU(),
+            Qo: uU.Qo.opU()
+          };
+          if (uU.parent && uU.parent._serializeAsParent(tU), uU.rotationQuaternion ? tU.rotationQuaternion = uU.rotationQuaternion.opU() : uU.rotation && (tU.rotation = uU.rotation.opU()), this.vY()._getComponent(XU.e.NAME_PHYSICSENGINE)) {
+            const UU = uU.getPhysicsImpostor?.();
+            UU && (tU.physicsMass = UU.getParam("YA"), tU.physicsFriction = UU.getParam("friction"), tU.physicsRestitution = UU.getParam("YA"), tU.physicsImpostor = UU.type)
+          }
+          uU.metadata && (tU.metadata = uU.metadata), uU.actionManager && (tU.actions = uU.actionManager.serialize(uU.name)), UU.instances.push(tU), IU.b.AppendSerializedAnimations(uU, tU), tU.Ie = uU.serializeAnimationRanges()
+        }
+        if (this._thinInstanceDataStorage.instancesCount && this._thinInstanceDataStorage.matrixData && (UU.thinInstances = {
+            instancesCount: this._thinInstanceDataStorage.instancesCount,
+            matrixData: Array.from(this._thinInstanceDataStorage.matrixData),
+            matrixBufferSize: this._thinInstanceDataStorage.matrixBufferSize,
+            enablePicking: this.saU
+          }, this._userThinInstanceBuffersStorage)) {
+          const uU = {
+            data: {},
+            sizes: {},
+            strides: {}
+          };
+          for (const UU in this._userThinInstanceBuffersStorage.data) uU.data[UU] = Array.from(this._userThinInstanceBuffersStorage.data[UU]), uU.sizes[UU] = this._userThinInstanceBuffersStorage.sizes[UU], uU.strides[UU] = this._userThinInstanceBuffersStorage.strides[UU];
+          UU.thinInstances.userThinInstance = uU
+        }
+        return IU.b.AppendSerializedAnimations(this, UU), UU.Ie = this.serializeAnimationRanges(), UU.layerMask = this.layerMask, UU.alphaIndex = this.alphaIndex, UU.hasVertexAlpha = this.hasVertexAlpha, UU.overlayAlpha = this.overlayAlpha, UU.overlayColor = this.overlayColor.opU(), UU.renderOverlay = this.renderOverlay, UU.applyFog = this.applyFog, this.actionManager && (UU.actions = this.actionManager.serialize(this.name)), UU
+      }
+      _syncGeometryWithMorphTargetManager() {
+        if (!this.geometry) return;
+        this._markSubMeshesAsAttributesDirty();
+        const UU = this._internalAbstractMeshDataInfo._morphTargetManager;
+        if (UU && UU.vertexCount) {
+          if (UU.vertexCount !== this.getTotalVertices()) return kU.c.Error("Mesh is incompatible with morph targets. Targets and mesh must all have the same vertices count."), void(this.morphTargetManager = null);
+          if (UU.isUsingTextureForTargets) return;
+          for (let uU = 0; uU < UU.numInfluencers; uU++) {
+            const FU = UU.getActiveTarget(uU),
+              tU = FU.getPositions();
+            if (!tU) return void kU.c.Error("Invalid morph target. Target must have positions.");
+            this.geometry.setVerticesData(yU.n.PositionKind + uU, tU, !1, 3);
+            const aU = FU.getNormals();
+            aU && this.geometry.setVerticesData(yU.n.NormalKind + uU, aU, !1, 3);
+            const gU = FU.getTangents();
+            gU && this.geometry.setVerticesData(yU.n.TangentKind + uU, gU, !1, 3);
+            const pU = FU.getUVs();
+            pU && this.geometry.setVerticesData(yU.n.UVKind + "_" + uU, pU, !1, 2);
+            const nU = FU.getUV2s();
+            nU && this.geometry.setVerticesData(yU.n.UV2Kind + "_" + uU, nU, !1, 2);
+            const NU = FU.getColors();
+            NU && this.geometry.setVerticesData(yU.n.ColorKind + uU, NU, !1, 4)
+          }
+        } else {
+          let UU = 0;
+          for (; this.geometry.isVerticesDataPresent(yU.n.PositionKind + UU);) this.geometry.removeVerticesData(yU.n.PositionKind + UU), this.geometry.isVerticesDataPresent(yU.n.NormalKind + UU) && this.geometry.removeVerticesData(yU.n.NormalKind + UU), this.geometry.isVerticesDataPresent(yU.n.TangentKind + UU) && this.geometry.removeVerticesData(yU.n.TangentKind + UU), this.geometry.isVerticesDataPresent(yU.n.UVKind + "_" + UU) && this.geometry.removeVerticesData(yU.n.UVKind + "_" + UU), this.geometry.isVerticesDataPresent(yU.n.UV2Kind + "_" + UU) && this.geometry.removeVerticesData(yU.n.UV2Kind + "_" + UU), this.geometry.isVerticesDataPresent(yU.n.ColorKind + UU) && this.geometry.removeVerticesData(yU.n.ColorKind + UU), UU++
+        }
+      }
+      static Parse(UU, uU, FU) {
+        let tU, aU = !1;
+        if (UU.type && "LinesMesh" === UU.type ? tU = YU._LinesMeshParser(UU, uU) : UU.type && "GroundMesh" === UU.type ? tU = YU._GroundMeshParser(UU, uU) : UU.type && "GoldbergMesh" === UU.type ? tU = YU._GoldbergMeshParser(UU, uU) : UU.type && "GreasedLineMesh" === UU.type ? tU = YU._GreasedLineMeshParser(UU, uU) : UU.type && "TrailMesh" === UU.type ? tU = YU._TrailMeshParser(UU, uU) : UU.type && "GaussianSplattingMesh" === UU.type ? (tU = UU._isCompound ? YU._GaussianSplattingCompoundMeshParser(UU, uU) : YU._GaussianSplattingMeshParser(UU, uU), aU = !0) : UU.type && "GaussianSplattingPartProxyMesh" === UU.type ? (tU = YU._GaussianSplattingPartProxyMeshParser(UU, uU), aU = !0) : tU = new YU(UU.name, uU), tU.id = UU.id, tU._waitingParsedUniqueId = UU.uniqueId, iU.d && iU.d.AddTagsTo(tU, UU.tags), tU.position = PU.p.FromArray(UU.position), void 0 !== UU.metadata && (tU.metadata = UU.metadata), void 0 !== UU.meshBlendingTag && (tU.meshBlendingTag = UU.meshBlendingTag), UU.rotationQuaternion ? tU.rotationQuaternion = PU.h.FromArray(UU.rotationQuaternion) : UU.rotation && (tU.rotation = PU.p.FromArray(UU.rotation)), tU.Qo = PU.p.FromArray(UU.Qo), UU.localMatrix ? tU.setPreTransformMatrix(PU.e.FromArray(UU.localMatrix)) : UU.pivotMatrix && tU.setPivotMatrix(PU.e.FromArray(UU.pivotMatrix)), tU.QG(UU.isEnabled), tU.isVisible = UU.isVisible, tU.infiniteDistance = UU.infiniteDistance, tU.FL = !!UU.FL, tU.showBoundingBox = UU.showBoundingBox, tU.showSubMeshesBoundingBox = UU.showSubMeshesBoundingBox, void 0 !== UU.applyFog && (tU.applyFog = UU.applyFog), void 0 !== UU.pickable && (tU.oe = UU.pickable), void 0 !== UU.alphaIndex && (tU.alphaIndex = UU.alphaIndex), tU.receiveShadows = UU.receiveShadows, void 0 !== UU.billboardMode && (tU.billboardMode = UU.billboardMode), void 0 !== UU.visibility && (tU.visibility = UU.visibility), tU.checkCollisions = UU.checkCollisions, tU.gL = !!UU.gL, UU.ellipsoid && (tU.ellipsoid = PU.p.FromArray(UU.ellipsoid)), UU.ellipsoidOffset && (tU.ellipsoidOffset = PU.p.FromArray(UU.ellipsoidOffset)), null != UU.overrideMaterialSideOrientation && (tU.sideOrientation = UU.overrideMaterialSideOrientation), void 0 !== UU.sideOrientation && (tU.sideOrientation = UU.sideOrientation), void 0 !== UU.isBlocker && (tU.isBlocker = UU.isBlocker), tU._shouldGenerateFlatShading = UU.useFlatShading, UU.fY && (tU._waitingData.fY = UU.fY), void 0 !== UU.parentId && (tU._waitingParentId = UU.parentId), void 0 !== UU.parentInstanceIndex && (tU._waitingParentInstanceIndex = UU.parentInstanceIndex), void 0 !== UU.actions && (tU._waitingData.actions = UU.actions), void 0 !== UU.overlayAlpha && (tU.overlayAlpha = UU.overlayAlpha), void 0 !== UU.overlayColor && (tU.overlayColor = hU.c.FromArray(UU.overlayColor)), void 0 !== UU.renderOverlay && (tU.renderOverlay = UU.renderOverlay), tU.isUnIndexed = !!UU.isUnIndexed, tU.hasVertexAlpha = UU.hasVertexAlpha, UU.delayLoadingFile ? (tU.delayLoadState = 4, tU.delayLoadingFile = FU + UU.delayLoadingFile, tU.buildBoundingInfo(PU.p.FromArray(UU.boundingBoxMinimum), PU.p.FromArray(UU.boundingBoxMaximum)), UU._binaryInfo && (tU._binaryInfo = UU._binaryInfo), tU._delayInfo = [], UU.hasUVs && tU._delayInfo.push(yU.n.UVKind), UU.hasUVs2 && tU._delayInfo.push(yU.n.UV2Kind), UU.hasUVs3 && tU._delayInfo.push(yU.n.UV3Kind), UU.hasUVs4 && tU._delayInfo.push(yU.n.UV4Kind), UU.hasUVs5 && tU._delayInfo.push(yU.n.UV5Kind), UU.hasUVs6 && tU._delayInfo.push(yU.n.UV6Kind), UU.hasColors && tU._delayInfo.push(yU.n.ColorKind), UU.hasMatricesIndices && tU._delayInfo.push(yU.n.MatricesIndicesKind), UU.hasMatricesWeights && tU._delayInfo.push(yU.n.MatricesWeightsKind), tU._delayLoadingFunction = zU.b._ImportGeometry, rU.c.ForceFullSceneLoadingForIncremental && tU._checkDelayState()) : aU || zU.b._ImportGeometry(UU, tU), UU.materialUniqueId ? tU._waitingMaterialId = UU.materialUniqueId : UU.materialId && (tU._waitingMaterialId = UU.materialId), UU.morphTargetManagerId > -1 && (tU._waitingMorphTargetManagerId = UU.morphTargetManagerId), void 0 !== UU.skeletonId && null !== UU.skeletonId && (tU.skeleton = uU.getLastSkeletonById(UU.skeletonId), tU._waitingSkeletonId = UU.skeletonId, UU.numBoneInfluencers && (tU.numBoneInfluencers = UU.numBoneInfluencers)), void 0 !== UU.skeletonUniqueId && null !== UU.skeletonUniqueId && (tU._waitingSkeletonUniqueId = UU.skeletonUniqueId), UU.animations) {
+          for (let uU = 0; uU < UU.animations.length; uU++) {
+            const FU = UU.animations[uU],
+              aU = (0, BU.c)("BABYLON.Animation");
+            aU && tU.animations.push(aU.Parse(FU))
+          }
+          EU.b.ParseAnimationRanges(tU, UU, uU)
+        }
+        if (UU.autoAnimate && uU.beginAnimation(tU, UU.autoAnimateFrom, UU.autoAnimateTo, UU.autoAnimateLoop, UU.autoAnimateSpeed || 1), UU.layerMask && !isNaN(UU.layerMask) ? tU.layerMask = Math.abs(parseInt(UU.layerMask)) : tU.layerMask = 268435455, UU.physicsImpostor && (tU.physicsImpostor = YU._PhysicsImpostorParser(uU, tU, UU)), UU.lodMeshIds && (tU._waitingData.lods = {
+            ids: UU.lodMeshIds,
+            distances: UU.lodDistances ? UU.lodDistances : null,
+            coverages: UU.lodCoverages ? UU.lodCoverages : null
+          }), UU.instances)
+          for (let gU = 0; gU < UU.instances.length; gU++) {
+            const FU = UU.instances[gU],
+              aU = tU.createInstance(FU.name);
+            if (FU.id && (aU.id = FU.id), iU.d && (FU.tags ? iU.d.AddTagsTo(aU, FU.tags) : iU.d.AddTagsTo(aU, UU.tags)), aU.position = PU.p.FromArray(FU.position), void 0 !== FU.metadata && (aU.metadata = FU.metadata), void 0 !== FU.parentId && (aU._waitingParentId = FU.parentId), void 0 !== FU.parentInstanceIndex && (aU._waitingParentInstanceIndex = FU.parentInstanceIndex), void 0 !== FU.isEnabled && null !== FU.isEnabled && aU.QG(FU.isEnabled), void 0 !== FU.isVisible && null !== FU.isVisible && (aU.isVisible = FU.isVisible), void 0 !== FU.oe && null !== FU.oe && (aU.oe = FU.oe), FU.rotationQuaternion ? aU.rotationQuaternion = PU.h.FromArray(FU.rotationQuaternion) : FU.rotation && (aU.rotation = PU.p.FromArray(FU.rotation)), aU.Qo = PU.p.FromArray(FU.Qo), void 0 != FU.checkCollisions && null != FU.checkCollisions && (aU.checkCollisions = FU.checkCollisions), void 0 != FU.pickable && null != FU.pickable && (aU.oe = FU.pickable), void 0 != FU.showBoundingBox && null != FU.showBoundingBox && (aU.showBoundingBox = FU.showBoundingBox), void 0 != FU.showSubMeshesBoundingBox && null != FU.showSubMeshesBoundingBox && (aU.showSubMeshesBoundingBox = FU.showSubMeshesBoundingBox), void 0 != FU.alphaIndex && null != FU.showSubMeshesBoundingBox && (aU.alphaIndex = FU.alphaIndex), FU.physicsImpostor && (aU.physicsImpostor = YU._PhysicsImpostorParser(uU, aU, FU)), void 0 !== FU.actions && (aU._waitingData.actions = FU.actions), FU.animations) {
+              for (let UU = 0; UU < FU.animations.length; UU++) {
+                const uU = FU.animations[UU],
+                  tU = (0, BU.c)("BABYLON.Animation");
+                tU && aU.animations.push(tU.Parse(uU))
+              }
+              EU.b.ParseAnimationRanges(aU, FU, uU), FU.autoAnimate && uU.beginAnimation(aU, FU.autoAnimateFrom, FU.autoAnimateTo, FU.autoAnimateLoop, FU.autoAnimateSpeed || 1)
+            }
+          }
+        if (UU.thinInstances) {
+          const uU = UU.thinInstances;
+          if (tU.saU = !!uU.enablePicking, uU.matrixData ? (tU.IFU("matrix", new Float32Array(uU.matrixData), 16, !1), tU._thinInstanceDataStorage.matrixBufferSize = uU.matrixBufferSize, tU._thinInstanceDataStorage.instancesCount = uU.instancesCount) : tU._thinInstanceDataStorage.matrixBufferSize = uU.matrixBufferSize, UU.thinInstances.userThinInstance) {
+            const uU = UU.thinInstances.userThinInstance;
+            for (const UU in uU.data) tU.IFU(UU, new Float32Array(uU.data[UU]), uU.strides[UU], !1), tU._userThinInstanceBuffersStorage.sizes[UU] = uU.sizes[UU]
+          }
+        }
+        return tU
+      }
+      setPositionsForCPUSkinning() {
+        const UU = this._internalMeshDataInfo;
+        if (!UU._sourcePositions) {
+          const uU = this.getVerticesData(yU.n.PositionKind);
+          if (!uU) return UU._sourcePositions;
+          UU._sourcePositions = new Float32Array(uU), this.isVertexBufferUpdatable(yU.n.PositionKind) || this.setVerticesData(yU.n.PositionKind, uU, !0)
+        }
+        return UU._sourcePositions
+      }
+      setNormalsForCPUSkinning() {
+        const UU = this._internalMeshDataInfo;
+        if (!UU._sourceNormals) {
+          const uU = this.getVerticesData(yU.n.NormalKind);
+          if (!uU) return UU._sourceNormals;
+          UU._sourceNormals = new Float32Array(uU), this.isVertexBufferUpdatable(yU.n.NormalKind) || this.setVerticesData(yU.n.NormalKind, uU, !0)
+        }
+        return UU._sourceNormals
+      }
+      applySkeleton(UU) {
+        if (!this.geometry) return this;
+        if (this.geometry._softwareSkinningFrameId == this.vY().getFrameId()) return this;
+        if (this.geometry._softwareSkinningFrameId = this.vY().getFrameId(), !this.isVerticesDataPresent(yU.n.PositionKind)) return this;
+        if (!this.isVerticesDataPresent(yU.n.MatricesIndicesKind)) return this;
+        if (!this.isVerticesDataPresent(yU.n.MatricesWeightsKind)) return this;
+        const uU = this.isVerticesDataPresent(yU.n.NormalKind),
+          FU = this._internalMeshDataInfo;
+        if (!FU._sourcePositions) {
+          const UU = this.LJ.slice();
+          this.setPositionsForCPUSkinning(), this.LJ = UU
+        }
+        uU && !FU._sourceNormals && this.setNormalsForCPUSkinning();
+        let tU = this.getVerticesData(yU.n.PositionKind);
+        if (!tU) return this;
+        tU instanceof Float32Array || (tU = new Float32Array(tU));
+        let aU = this.getVerticesData(yU.n.NormalKind);
+        if (uU) {
+          if (!aU) return this;
+          aU instanceof Float32Array || (aU = new Float32Array(aU))
+        }
+        const gU = this.getVerticesData(yU.n.MatricesIndicesKind),
+          pU = this.getVerticesData(yU.n.MatricesWeightsKind);
+        if (!pU || !gU) return this;
+        const nU = this.numBoneInfluencers > 4,
+          NU = nU ? this.getVerticesData(yU.n.MatricesIndicesExtraKind) : null,
+          dU = nU ? this.getVerticesData(yU.n.MatricesWeightsExtraKind) : null,
+          AU = UU.getTransformMatrices(this),
+          oU = PU.p.Zero(),
+          WU = new PU.e,
+          KU = new PU.e;
+        let xU, LU = 0;
+        for (let eU = 0; eU < tU.length; eU += 3, LU += 4) {
+          let UU;
+          for (xU = 0; xU < 4; xU++) UU = pU[LU + xU], UU > 0 && (PU.e.FromFloat32ArrayToRefScaled(AU, Math.floor(16 * gU[LU + xU]), UU, KU), WU.addToSelf(KU));
+          if (nU)
+            for (xU = 0; xU < 4; xU++) UU = dU[LU + xU], UU > 0 && (PU.e.FromFloat32ArrayToRefScaled(AU, Math.floor(16 * NU[LU + xU]), UU, KU), WU.addToSelf(KU));
+          PU.p.TransformCoordinatesFromFloatsToRef(FU._sourcePositions[eU], FU._sourcePositions[eU + 1], FU._sourcePositions[eU + 2], WU, oU), oU.toArray(tU, eU), uU && (PU.p.TransformNormalFromFloatsToRef(FU._sourceNormals[eU], FU._sourceNormals[eU + 1], FU._sourceNormals[eU + 2], WU, oU), oU.toArray(aU, eU)), WU.reset()
+        }
+        return this.updateVerticesData(yU.n.PositionKind, tU), uU && this.updateVerticesData(yU.n.NormalKind, aU), this
+      }
+      static MinMax(UU) {
+        let uU = null,
+          FU = null;
+        for (const tU of UU) {
+          const UU = tU.nD().boundingBox;
+          uU && FU ? (uU.minimizeInPlace(UU.minimumWorld), FU.maximizeInPlace(UU.maximumWorld)) : (uU = UU.minimumWorld.clone(), FU = UU.maximumWorld.clone())
+        }
+        return uU && FU ? {
+          min: uU,
+          max: FU
+        } : {
+          min: PU.p.Zero(),
+          max: PU.p.Zero()
+        }
+      }
+      static Center(UU) {
+        const uU = UU instanceof Array ? YU.MinMax(UU) : UU;
+        return PU.p.Center(uU.min, uU.max)
+      }
+      static MergeMeshes(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 ? arguments[2] : void 0,
+          tU = arguments.length > 3 ? arguments[3] : void 0,
+          aU = arguments.length > 4 ? arguments[4] : void 0,
+          gU = arguments.length > 5 ? arguments[5] : void 0;
+        return (0, sU.l)(YU._MergeMeshesCoroutine(UU, uU, FU, tU, aU, gU, !1))
+      }
+      static async MergeMeshesAsync(UU) {
+        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          FU = arguments.length > 2 ? arguments[2] : void 0,
+          tU = arguments.length > 3 ? arguments[3] : void 0,
+          aU = arguments.length > 4 ? arguments[4] : void 0,
+          gU = arguments.length > 5 ? arguments[5] : void 0;
+        return await (0, sU.i)(YU._MergeMeshesCoroutine(UU, uU, FU, tU, aU, gU, !0), (0, sU.c)())
+      }
+      static * _MergeMeshesCoroutine(UU) {
+        let uU, FU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          tU = arguments.length > 2 ? arguments[2] : void 0,
+          aU = arguments.length > 3 ? arguments[3] : void 0,
+          gU = arguments.length > 4 ? arguments[4] : void 0,
+          pU = arguments.length > 5 ? arguments[5] : void 0,
+          nU = arguments.length > 6 ? arguments[6] : void 0;
+        if (0 === (UU = UU.filter(Boolean)).length) return null;
+        if (!tU) {
+          let FU = 0;
+          for (uU = 0; uU < UU.length; uU++)
+            if (FU += UU[uU].getTotalVertices(), FU >= 65536) return kU.c.Warn("Cannot merge meshes because resulting mesh will have more than 65536 vertices. Please use allow32BitsIndices = true to use 32 bits indices"), null
+        }
+        const NU = UU[0];
+        pU && (gU = !1, UU.sort(((UU, uU) => (UU.material?.uniqueId ?? -1) - (uU.material?.uniqueId ?? -1))));
+        const dU = new Array,
+          AU = new Array,
+          oU = new Array,
+          WU = UU[0].sideOrientation;
+        for (uU = 0; uU < UU.length; uU++) {
+          const FU = UU[uU];
+          if (FU.JY) return kU.c.Warn("Cannot merge instance meshes."), null;
+          if (WU !== FU.sideOrientation) return kU.c.Warn("Cannot merge meshes with different sideOrientation values."), null;
+          if (gU || pU) {
+            const UU = oU.reduce(((UU, uU) => Math.max(UU, uU.start + uU.count)), 0);
+            if (pU)
+              if (FU.material) {
+                const uU = FU.material;
+                if (uU instanceof QU.d) {
+                  for (let UU = 0; UU < uU.BFU.length; UU++) dU.indexOf(uU.BFU[UU]) < 0 && dU.push(uU.BFU[UU]);
+                  for (let tU = 0; tU < FU.LJ.length; tU++) AU.push(dU.indexOf(uU.BFU[FU.LJ[tU].materialIndex])), oU.push({
+                    start: UU + FU.LJ[tU].indexStart,
+                    count: FU.LJ[tU].indexCount
+                  })
+                } else {
+                  dU.indexOf(uU) < 0 && dU.push(uU);
+                  for (let tU = 0; tU < FU.LJ.length; tU++) AU.push(dU.indexOf(uU)), oU.push({
+                    start: UU + FU.LJ[tU].indexStart,
+                    count: FU.LJ[tU].indexCount
+                  })
+                }
+              } else
+                for (let uU = 0; uU < FU.LJ.length; uU++) AU.push(0), oU.push({
+                  start: UU + FU.LJ[uU].indexStart,
+                  count: FU.LJ[uU].indexCount
+                });
+            else oU.push({
+              start: UU,
+              count: FU.getTotalIndices()
+            })
+          }
+        }
+        if (pU && oU.length > 1) {
+          let UU = 0;
+          for (let uU = 1; uU < oU.length; uU++) {
+            const FU = oU[UU],
+              tU = oU[uU];
+            AU[uU] === AU[UU] && FU.start + FU.count === tU.start ? FU.count += tU.count : (UU++, oU[UU] = tU, AU[UU] = AU[uU])
+          }
+          oU.length = UU + 1, AU.length = UU + 1
+        }
+        const KU = UU => {
+            const uU = UU.computeWorldMatrix(!0);
+            return {
+              vertexData: cU.e.ExtractFromMesh(UU, !1, !1),
+              transform: uU
+            }
+          },
+          {
+            vertexData: xU,
+            transform: LU
+          } = KU(UU[0]);
+        nU && (yield);
+        const eU = new Array(UU.length - 1);
+        for (let sU = 1; sU < UU.length; sU++) eU[sU - 1] = KU(UU[sU]), nU && (yield);
+        const bU = xU._mergeCoroutine(LU, eU, tU, nU, !FU);
+        let qU = bU.next();
+        for (; !qU.done;) nU && (yield), qU = bU.next();
+        const CU = qU.value;
+        aU || (aU = new YU(NU.name + "_merged", NU.vY()));
+        const vU = CU._applyToCoroutine(aU, void 0, nU);
+        let iU = vU.next();
+        for (; !iU.done;) nU && (yield), iU = vU.next();
+        if (aU.checkCollisions = NU.checkCollisions, aU.sideOrientation = NU.sideOrientation, FU)
+          for (uU = 0; uU < UU.length; uU++) UU[uU].dispose();
+        if (gU || pU) {
+          for (aU.releaseSubMeshes(), uU = 0; uU < oU.length;) SU.e.CreateFromIndices(0, oU[uU].start, oU[uU].count, aU, void 0, !1), uU++;
+          for (const UU of aU.LJ) UU.refreshBoundingInfo();
+          aU.computeWorldMatrix(!0)
+        }
+        if (pU) {
+          const UU = new QU.d(NU.name + "_merged", NU.vY());
+          UU.BFU = dU;
+          for (let uU = 0; uU < aU.LJ.length; uU++) aU.LJ[uU].materialIndex = AU[uU];
+          aU.material = UU
+        } else aU.material = NU.material;
+        return aU
+      }
+      hFU(UU) {
+        UU._indexInSourceMeshInstanceArray = this.instances.length, this.instances.push(UU)
+      }
+      yFU(UU) {
+        const uU = UU._indexInSourceMeshInstanceArray;
+        if (-1 != uU) {
+          if (uU !== this.instances.length - 1) {
+            const UU = this.instances[this.instances.length - 1];
+            this.instances[uU] = UU, UU._indexInSourceMeshInstanceArray = uU
+          }
+          UU._indexInSourceMeshInstanceArray = -1, this.instances.pop()
+        }
+      }
+      _shouldConvertRHS() {
+        return this._scene.useRightHandedSystem && this.sideOrientation === ZU.c.CounterClockWiseSideOrientation
+      }
+      _getRenderingFillMode(UU) {
+        const uU = this.vY();
+        return uU.forcePointsCloud ? ZU.c.PointFillMode : uU.forceWireframe ? ZU.c.WireFrameFillMode : this.overrideRenderingFillMode ?? UU
+      }
+      setMaterialByID(UU) {
+        return this.setMaterialById(UU)
+      }
+      static CreateRibbon(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateDisc(UU, uU, FU, tU, aU, gU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateBox(UU, uU, FU, tU, aU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateSphere(UU, uU, FU, tU, aU, gU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateHemisphere(UU, uU, FU, tU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateCylinder(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateTorus(UU, uU, FU, tU, aU, gU, pU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateTorusKnot(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateLines(UU, uU, FU, tU, aU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateDashedLines(UU, uU, FU, tU, aU, gU, pU, nU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreatePolygon(UU, uU, FU, tU, aU, gU, pU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static ExtrudePolygon(UU, uU, FU, tU, aU, gU, pU, nU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static ExtrudeShape(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static ExtrudeShapeCustom(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU, AU, oU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateLathe(UU, uU, FU, tU, aU, gU, pU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreatePlane(UU, uU, FU, tU, aU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateGround(UU, uU, FU, tU, aU, gU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateTiledGround(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateGroundFromHeightMap(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU, AU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateTube(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreatePolyhedron(UU, uU, FU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateIcoSphere(UU, uU, FU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateDecal(UU, uU, FU, tU, aU, gU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static CreateCapsule(UU, uU, FU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+      static ExtendToGoldberg(UU) {
+        throw new Error("Import MeshBuilder to populate this function")
+      }
+    }
+    YU.FRONTSIDE = cU.e.FRONTSIDE, YU.BACKSIDE = cU.e.BACKSIDE, YU.DOUBLESIDE = cU.e.DOUBLESIDE, YU.DEFAULTSIDE = cU.e.DEFAULTSIDE, YU.NO_CAP = 0, YU.CAP_START = 1, YU.CAP_END = 2, YU.CAP_ALL = 3, YU.NO_FLIP = 0, YU.FLIP_TILE = 1, YU.ROTATE_TILE = 2, YU.FLIP_ROW = 3, YU.ROTATE_ROW = 4, YU.FLIP_N_ROTATE_TILE = 5, YU.FLIP_N_ROTATE_ROW = 6, YU.CENTER = 0, YU.LEFT = 1, YU.RIGHT = 2, YU.TOP = 3, YU.BOTTOM = 4, YU.INSTANCEDMESH_SORT_TRANSPARENT = !1, YU._GroundMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GroundMesh")
+    }, YU._GoldbergMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GoldbergMesh")
+    }, YU._LinesMeshParser = (UU, uU) => {
+      throw (0, MU.i)("LinesMesh")
+    }, YU._GreasedLineMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GreasedLineMesh")
+    }, YU._GreasedLineRibbonMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GreasedLineRibbonMesh")
+    }, YU._TrailMeshParser = (UU, uU) => {
+      throw (0, MU.i)("TrailMesh")
+    }, YU._GaussianSplattingMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GaussianSplattingMesh")
+    }, YU._GaussianSplattingPartProxyMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GaussianSplattingPartProxyMesh")
+    }, YU._GaussianSplattingCompoundMeshParser = (UU, uU) => {
+      throw (0, MU.i)("GaussianSplattingCompoundMesh")
+    };
+    let VU = !1;
+
+    function DU() {
+      VU || (VU = !0, (0, BU.f)("BABYLON.Mesh", YU))
+    }(tU = YU.prototype).VV ?? (tU.VV = (0, MU.g)("Mesh", "VV")), (aU = YU.prototype).simplify ?? (aU.simplify = (0, MU.g)("Mesh", "simplify")), (gU = YU.prototype).thinInstanceAdd ?? (gU.thinInstanceAdd = (0, MU.g)("Mesh", "thinInstanceAdd")), (pU = YU.prototype).thinInstanceAddSelf ?? (pU.thinInstanceAddSelf = (0, MU.g)("Mesh", "thinInstanceAddSelf")), (nU = YU.prototype).thinInstanceRegisterAttribute ?? (nU.thinInstanceRegisterAttribute = (0, MU.g)("Mesh", "thinInstanceRegisterAttribute")), (NU = YU.prototype).thinInstanceSetMatrixAt ?? (NU.thinInstanceSetMatrixAt = (0, MU.g)("Mesh", "thinInstanceSetMatrixAt")), (dU = YU.prototype).thinInstanceSetAttributeAt ?? (dU.thinInstanceSetAttributeAt = (0, MU.g)("Mesh", "thinInstanceSetAttributeAt")), (AU = YU.prototype).IFU ?? (AU.IFU = (0, MU.g)("Mesh", "IFU")), (oU = YU.prototype).thinInstanceGetWorldMatrices ?? (oU.thinInstanceGetWorldMatrices = (0, MU.g)("Mesh", "thinInstanceGetWorldMatrices")), (WU = YU.prototype).SFU ?? (WU.SFU = (0, MU.g)("Mesh", "SFU")), (KU = YU.prototype).thinInstancePartialBufferUpdate ?? (KU.thinInstancePartialBufferUpdate = (0, MU.g)("Mesh", "thinInstancePartialBufferUpdate")), (xU = YU.prototype).thinInstanceRefreshBoundingInfo ?? (xU.thinInstanceRefreshBoundingInfo = (0, MU.g)("Mesh", "thinInstanceRefreshBoundingInfo")), (LU = YU.prototype).getEmittedParticleSystems ?? (LU.getEmittedParticleSystems = (0, MU.g)("Mesh", "getEmittedParticleSystems")), (eU = YU.prototype).getHierarchyEmittedParticleSystems ?? (eU.getHierarchyEmittedParticleSystems = (0, MU.g)("Mesh", "getHierarchyEmittedParticleSystems")), Object.getOwnPropertyDescriptor(YU.prototype, "edgesShareWithInstances") || Object.defineProperty(YU.prototype, "edgesShareWithInstances", (0, MU.c)("Mesh", "edgesShareWithInstances")), Object.getOwnPropertyDescriptor(YU.prototype, "saU") || Object.defineProperty(YU.prototype, "saU", (0, MU.c)("Mesh", "saU")), Object.getOwnPropertyDescriptor(YU.prototype, "thinInstanceAllowAutomaticStaticBufferRecreation") || Object.defineProperty(YU.prototype, "thinInstanceAllowAutomaticStaticBufferRecreation", (0, MU.c)("Mesh", "thinInstanceAllowAutomaticStaticBufferRecreation")), Object.getOwnPropertyDescriptor(YU.prototype, "iFU") || Object.defineProperty(YU.prototype, "iFU", (0, MU.c)("Mesh", "iFU"))
+  },
+  44188: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => xU
+    });
+    var tU = FU(43768),
+      aU = FU(40401),
+      gU = FU(43903),
+      pU = FU(43658),
+      nU = FU(40516),
+      NU = FU(42047),
+      dU = FU(43775),
+      AU = FU(44185),
+      oU = FU(43815),
+      WU = FU(44068);
+    class KU {}
+    let xU = (() => {
+      var UU;
+      let uU, FU, xU, LU, eU = [];
+      return UU = class {
+        constructor() {
+          this.uniqueId = 0, this.metadata = {}, this._applyTo = (0, AU.g)(this._applyToCoroutine.bind(this)), this.uniqueId = UU._UniqueIdGenerator, UU._UniqueIdGenerator++
+        }
+        set(UU, uU) {
+          switch (UU.length || NU.c.Warn(`Setting vertex data kind '${uU}' with an empty array`), uU) {
+            case gU.n.PositionKind:
+              this.positions = UU;
+              break;
+            case gU.n.NormalKind:
+              this.normals = UU;
+              break;
+            case gU.n.TangentKind:
+              this.tangents = UU;
+              break;
+            case gU.n.UVKind:
+              this.uvs = UU;
+              break;
+            case gU.n.UV2Kind:
+              this.uvs2 = UU;
+              break;
+            case gU.n.UV3Kind:
+              this.uvs3 = UU;
+              break;
+            case gU.n.UV4Kind:
+              this.uvs4 = UU;
+              break;
+            case gU.n.UV5Kind:
+              this.uvs5 = UU;
+              break;
+            case gU.n.UV6Kind:
+              this.uvs6 = UU;
+              break;
+            case gU.n.ColorKind:
+              this.colors = UU;
+              break;
+            case gU.n.MatricesIndicesKind:
+              this.matricesIndices = UU;
+              break;
+            case gU.n.MatricesWeightsKind:
+              this.matricesWeights = UU;
+              break;
+            case gU.n.MatricesIndicesExtraKind:
+              this.matricesIndicesExtra = UU;
+              break;
+            case gU.n.MatricesWeightsExtraKind:
+              this.matricesWeightsExtra = UU
+          }
+        }
+        applyToMesh(UU, uU) {
+          return this._applyTo(UU, uU, !1), this
+        }
+        applyToGeometry(UU, uU) {
+          return this._applyTo(UU, uU, !1), this
+        }
+        updateMesh(UU) {
+          return this._update(UU), this
+        }
+        updateGeometry(UU) {
+          return this._update(UU), this
+        }* _applyToCoroutine(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            FU = arguments.length > 2 ? arguments[2] : void 0;
+          if (this.positions && (UU.setVerticesData(gU.n.PositionKind, this.positions, uU), FU && (yield)), this.normals && (UU.setVerticesData(gU.n.NormalKind, this.normals, uU), FU && (yield)), this.tangents && (UU.setVerticesData(gU.n.TangentKind, this.tangents, uU), FU && (yield)), this.uvs && (UU.setVerticesData(gU.n.UVKind, this.uvs, uU), FU && (yield)), this.uvs2 && (UU.setVerticesData(gU.n.UV2Kind, this.uvs2, uU), FU && (yield)), this.uvs3 && (UU.setVerticesData(gU.n.UV3Kind, this.uvs3, uU), FU && (yield)), this.uvs4 && (UU.setVerticesData(gU.n.UV4Kind, this.uvs4, uU), FU && (yield)), this.uvs5 && (UU.setVerticesData(gU.n.UV5Kind, this.uvs5, uU), FU && (yield)), this.uvs6 && (UU.setVerticesData(gU.n.UV6Kind, this.uvs6, uU), FU && (yield)), this.colors) {
+            const tU = this.positions && this.colors.length === this.positions.length ? 3 : 4;
+            UU.setVerticesData(gU.n.ColorKind, this.colors, uU, tU), this.hasVertexAlpha && void 0 !== UU.hasVertexAlpha && (UU.hasVertexAlpha = !0), FU && (yield)
+          }
+          if (this.matricesIndices && (UU.setVerticesData(gU.n.MatricesIndicesKind, this.matricesIndices, uU), FU && (yield)), this.matricesWeights && (UU.setVerticesData(gU.n.MatricesWeightsKind, this.matricesWeights, uU), FU && (yield)), this.matricesIndicesExtra && (UU.setVerticesData(gU.n.MatricesIndicesExtraKind, this.matricesIndicesExtra, uU), FU && (yield)), this.matricesWeightsExtra && (UU.setVerticesData(gU.n.MatricesWeightsExtraKind, this.matricesWeightsExtra, uU), FU && (yield)), this.indices ? (UU.setIndices(this.indices, null, uU), FU && (yield)) : UU.setIndices([], null), UU.LJ && this.materialInfos && this.materialInfos.length > 1) {
+            const uU = UU;
+            uU.LJ = [];
+            for (const UU of this.materialInfos) new WU.e(UU.materialIndex, UU.verticesStart, UU.verticesCount, UU.indexStart, UU.indexCount, uU)
+          }
+          return this
+        }
+        _update(UU, uU, FU) {
+          return this.positions && UU.updateVerticesData(gU.n.PositionKind, this.positions, uU, FU), this.normals && UU.updateVerticesData(gU.n.NormalKind, this.normals, uU, FU), this.tangents && UU.updateVerticesData(gU.n.TangentKind, this.tangents, uU, FU), this.uvs && UU.updateVerticesData(gU.n.UVKind, this.uvs, uU, FU), this.uvs2 && UU.updateVerticesData(gU.n.UV2Kind, this.uvs2, uU, FU), this.uvs3 && UU.updateVerticesData(gU.n.UV3Kind, this.uvs3, uU, FU), this.uvs4 && UU.updateVerticesData(gU.n.UV4Kind, this.uvs4, uU, FU), this.uvs5 && UU.updateVerticesData(gU.n.UV5Kind, this.uvs5, uU, FU), this.uvs6 && UU.updateVerticesData(gU.n.UV6Kind, this.uvs6, uU, FU), this.colors && UU.updateVerticesData(gU.n.ColorKind, this.colors, uU, FU), this.matricesIndices && UU.updateVerticesData(gU.n.MatricesIndicesKind, this.matricesIndices, uU, FU), this.matricesWeights && UU.updateVerticesData(gU.n.MatricesWeightsKind, this.matricesWeights, uU, FU), this.matricesIndicesExtra && UU.updateVerticesData(gU.n.MatricesIndicesExtraKind, this.matricesIndicesExtra, uU, FU), this.matricesWeightsExtra && UU.updateVerticesData(gU.n.MatricesWeightsExtraKind, this.matricesWeightsExtra, uU, FU), this.indices && UU.setIndices(this.indices, null), this
+        }
+        static _TransformVector3Coordinates(UU, uU) {
+          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+            tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.length;
+          const gU = aU.m.tL[0],
+            pU = aU.m.tL[1];
+          for (let nU = FU; nU < FU + tU; nU += 3) aU.p.FromArrayToRef(UU, nU, gU), aU.p.TransformCoordinatesToRef(gU, uU, pU), UU[nU] = pU.x, UU[nU + 1] = pU.y, UU[nU + 2] = pU.z
+        }
+        static _TransformVector3Normals(UU, uU) {
+          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+            tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.length;
+          const gU = aU.m.tL[0],
+            pU = aU.m.tL[1];
+          for (let nU = FU; nU < FU + tU; nU += 3) aU.p.FromArrayToRef(UU, nU, gU), aU.p.TransformNormalToRef(gU, uU, pU), UU[nU] = pU.x, UU[nU + 1] = pU.y, UU[nU + 2] = pU.z
+        }
+        static _TransformVector4Normals(UU, uU) {
+          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+            tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.length;
+          const gU = aU.m.Vector4[0],
+            pU = aU.m.Vector4[1];
+          for (let nU = FU; nU < FU + tU; nU += 4) aU.s.FromArrayToRef(UU, nU, gU), aU.s.TransformNormalToRef(gU, uU, pU), UU[nU] = pU.x, UU[nU + 1] = pU.y, UU[nU + 2] = pU.z, UU[nU + 3] = pU.w
+        }
+        static _FlipFaces(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UU.length;
+          for (let tU = uU; tU < uU + FU; tU += 3) {
+            const uU = UU[tU + 1];
+            UU[tU + 1] = UU[tU + 2], UU[tU + 2] = uU
+          }
+        }
+        transform(uU) {
+          const FU = uU.determinant() < 0;
+          return this.positions && UU._TransformVector3Coordinates(this.positions, uU), this.normals && UU._TransformVector3Normals(this.normals, uU), this.tangents && UU._TransformVector4Normals(this.tangents, uU), FU && this.indices && UU._FlipFaces(this.indices), this
+        }
+        splitBasedOnMaterialID() {
+          if (!this.materialInfos || this.materialInfos.length < 2) return [this];
+          const uU = [];
+          for (const FU of this.materialInfos) {
+            const tU = new UU;
+            if (this.positions && (tU.positions = this.positions.slice(3 * FU.verticesStart, 3 * (FU.verticesCount + FU.verticesStart))), this.normals && (tU.normals = this.normals.slice(3 * FU.verticesStart, 3 * (FU.verticesCount + FU.verticesStart))), this.tangents && (tU.tangents = this.tangents.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.colors && (tU.colors = this.colors.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.uvs && (tU.uvs = this.uvs.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.uvs2 && (tU.uvs2 = this.uvs2.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.uvs3 && (tU.uvs3 = this.uvs3.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.uvs4 && (tU.uvs4 = this.uvs4.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.uvs5 && (tU.uvs5 = this.uvs5.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.uvs6 && (tU.uvs6 = this.uvs6.slice(2 * FU.verticesStart, 2 * (FU.verticesCount + FU.verticesStart))), this.matricesIndices && (tU.matricesIndices = this.matricesIndices.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.matricesIndicesExtra && (tU.matricesIndicesExtra = this.matricesIndicesExtra.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.matricesWeights && (tU.matricesWeights = this.matricesWeights.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.matricesWeightsExtra && (tU.matricesWeightsExtra = this.matricesWeightsExtra.slice(4 * FU.verticesStart, 4 * (FU.verticesCount + FU.verticesStart))), this.indices) {
+              tU.indices = [];
+              for (let UU = FU.indexStart; UU < FU.indexStart + FU.indexCount; UU++) tU.indices.push(this.indices[UU] - FU.verticesStart)
+            }
+            const aU = new KU;
+            aU.indexStart = 0, aU.indexCount = tU.indices ? tU.indices.length : 0, aU.materialIndex = FU.materialIndex, aU.verticesStart = 0, aU.verticesCount = (tU.positions ? tU.positions.length : 0) / 3, tU.materialInfos = [aU], uU.push(tU)
+          }
+          return uU
+        }
+        merge(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+            tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            aU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          const gU = Array.isArray(UU) ? UU.map((UU => ({
+            vertexData: UU
+          }))) : [{
+            vertexData: UU
+          }];
+          return (0, AU.l)(this._mergeCoroutine(void 0, gU, uU, !1, FU, tU, aU))
+        }* _mergeCoroutine(uU, FU) {
+          let tU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+            aU = arguments.length > 3 ? arguments[3] : void 0,
+            pU = arguments.length > 4 ? arguments[4] : void 0,
+            nU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+            NU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+          this._validate();
+          let dU = FU.map((UU => UU.vertexData)),
+            AU = this;
+          if (NU)
+            for (const UU of dU) UU && (UU._validate(), !this.normals && UU.normals && (this.normals = new Float32Array(this.positions.length)), !this.tangents && UU.tangents && (this.tangents = new Float32Array(this.positions.length / 3 * 4)), !this.uvs && UU.uvs && (this.uvs = new Float32Array(this.positions.length / 3 * 2)), !this.uvs2 && UU.uvs2 && (this.uvs2 = new Float32Array(this.positions.length / 3 * 2)), !this.uvs3 && UU.uvs3 && (this.uvs3 = new Float32Array(this.positions.length / 3 * 2)), !this.uvs4 && UU.uvs4 && (this.uvs4 = new Float32Array(this.positions.length / 3 * 2)), !this.uvs5 && UU.uvs5 && (this.uvs5 = new Float32Array(this.positions.length / 3 * 2)), !this.uvs6 && UU.uvs6 && (this.uvs6 = new Float32Array(this.positions.length / 3 * 2)), !this.colors && UU.colors && (this.colors = new Float32Array(this.positions.length / 3 * 4), this.colors.fill(1)), !this.matricesIndices && UU.matricesIndices && (this.matricesIndices = new Float32Array(this.positions.length / 3 * 4)), !this.matricesWeights && UU.matricesWeights && (this.matricesWeights = new Float32Array(this.positions.length / 3 * 4)), !this.matricesIndicesExtra && UU.matricesIndicesExtra && (this.matricesIndicesExtra = new Float32Array(this.positions.length / 3 * 4)), !this.matricesWeightsExtra && UU.matricesWeightsExtra && (this.matricesWeightsExtra = new Float32Array(this.positions.length / 3 * 4)));
+          for (const UU of dU)
+            if (UU)
+              if (NU) this.normals && !UU.normals && (UU.normals = new Float32Array(UU.positions.length)), this.tangents && !UU.tangents && (UU.tangents = new Float32Array(UU.positions.length / 3 * 4)), this.uvs && !UU.uvs && (UU.uvs = new Float32Array(UU.positions.length / 3 * 2)), this.uvs2 && !UU.uvs2 && (UU.uvs2 = new Float32Array(UU.positions.length / 3 * 2)), this.uvs3 && !UU.uvs3 && (UU.uvs3 = new Float32Array(UU.positions.length / 3 * 2)), this.uvs4 && !UU.uvs4 && (UU.uvs4 = new Float32Array(UU.positions.length / 3 * 2)), this.uvs5 && !UU.uvs5 && (UU.uvs5 = new Float32Array(UU.positions.length / 3 * 2)), this.uvs6 && !UU.uvs6 && (UU.uvs6 = new Float32Array(UU.positions.length / 3 * 2)), this.colors && !UU.colors && (UU.colors = new Float32Array(UU.positions.length / 3 * 4), UU.colors.fill(1)), this.matricesIndices && !UU.matricesIndices && (UU.matricesIndices = new Float32Array(UU.positions.length / 3 * 4)), this.matricesWeights && !UU.matricesWeights && (UU.matricesWeights = new Float32Array(UU.positions.length / 3 * 4)), this.matricesIndicesExtra && !UU.matricesIndicesExtra && (UU.matricesIndicesExtra = new Float32Array(UU.positions.length / 3 * 4)), this.matricesWeightsExtra && !UU.matricesWeightsExtra && (UU.matricesWeightsExtra = new Float32Array(UU.positions.length / 3 * 4));
+              else if (UU._validate(), !this.normals !== !UU.normals || !this.tangents !== !UU.tangents || !this.uvs !== !UU.uvs || !this.uvs2 !== !UU.uvs2 || !this.uvs3 !== !UU.uvs3 || !this.uvs4 !== !UU.uvs4 || !this.uvs5 !== !UU.uvs5 || !this.uvs6 !== !UU.uvs6 || !this.colors !== !UU.colors || !this.matricesIndices !== !UU.matricesIndices || !this.matricesWeights !== !UU.matricesWeights || !this.matricesIndicesExtra !== !UU.matricesIndicesExtra || !this.matricesWeightsExtra !== !UU.matricesWeightsExtra) throw new Error("Cannot merge vertex data that do not have the same set of attributes");
+          if (nU) {
+            let UU, tU = 0,
+              aU = 0;
+            const gU = [];
+            let pU = null;
+            const nU = [];
+            for (const FU of this.splitBasedOnMaterialID()) nU.push({
+              vertexData: FU,
+              transform: uU
+            });
+            for (const uU of FU)
+              if (uU.vertexData)
+                for (const UU of uU.vertexData.splitBasedOnMaterialID()) nU.push({
+                  vertexData: UU,
+                  transform: uU.transform
+                });
+            nU.sort(((UU, uU) => {
+              const FU = UU.vertexData.materialInfos ? UU.vertexData.materialInfos[0].materialIndex : 0,
+                tU = uU.vertexData.materialInfos ? uU.vertexData.materialInfos[0].materialIndex : 0;
+              return FU > tU ? 1 : FU === tU ? 0 : -1
+            }));
+            for (const uU of nU) {
+              const FU = uU.vertexData;
+              if (UU = FU.materialInfos ? FU.materialInfos[0].materialIndex : 0, pU && pU.materialIndex === UU) pU.indexCount += FU.indices.length, pU.verticesCount += FU.positions.length / 3;
+              else {
+                const uU = new KU;
+                uU.materialIndex = UU, uU.indexStart = tU, uU.indexCount = FU.indices.length, uU.verticesStart = aU, uU.verticesCount = FU.positions.length / 3, gU.push(uU), pU = uU
+              }
+              tU += FU.indices.length, aU += FU.positions.length / 3
+            }
+            const NU = nU.splice(0, 1)[0];
+            AU = NU.vertexData, uU = NU.transform, dU = nU.map((UU => UU.vertexData)), FU = nU, this.materialInfos = gU
+          }
+          const oU = dU.reduce(((UU, uU) => UU + (uU.indices?.length ?? 0)), AU.indices?.length ?? 0);
+          let WU = pU || dU.some((UU => UU.indices === AU.indices)) ? AU.indices?.slice() : AU.indices;
+          if (oU > 0) {
+            let gU = WU?.length ?? 0;
+            if (WU || (WU = new Array(oU)), WU.length !== oU) {
+              if (Array.isArray(WU)) WU.length = oU;
+              else {
+                const UU = tU || WU instanceof Uint32Array ? new Uint32Array(oU) : new Uint16Array(oU);
+                UU.set(WU), WU = UU
+              }
+              uU && uU.determinant() < 0 && UU._FlipFaces(WU, 0, gU)
+            }
+            let pU = AU.positions ? AU.positions.length / 3 : 0;
+            for (const {
+                vertexData: uU,
+                transform: tU
+              }
+              of FU)
+              if (uU.indices) {
+                for (let UU = 0; UU < uU.indices.length; UU++) WU[gU + UU] = uU.indices[UU] + pU;
+                tU && tU.determinant() < 0 && UU._FlipFaces(WU, gU, uU.indices.length), pU += uU.positions.length / 3, gU += uU.indices.length, aU && (yield)
+              }
+          }
+          return this.indices = WU, this.positions = UU._MergeElement(gU.n.PositionKind, AU.positions, uU, FU.map((UU => [UU.vertexData.positions, UU.transform]))), aU && (yield), AU.normals && (this.normals = UU._MergeElement(gU.n.NormalKind, AU.normals, uU, FU.map((UU => [UU.vertexData.normals, UU.transform]))), aU && (yield)), AU.tangents && (this.tangents = UU._MergeElement(gU.n.TangentKind, AU.tangents, uU, FU.map((UU => [UU.vertexData.tangents, UU.transform]))), aU && (yield)), AU.uvs && (this.uvs = UU._MergeElement(gU.n.UVKind, AU.uvs, uU, FU.map((UU => [UU.vertexData.uvs, UU.transform]))), aU && (yield)), AU.uvs2 && (this.uvs2 = UU._MergeElement(gU.n.UV2Kind, AU.uvs2, uU, FU.map((UU => [UU.vertexData.uvs2, UU.transform]))), aU && (yield)), AU.uvs3 && (this.uvs3 = UU._MergeElement(gU.n.UV3Kind, AU.uvs3, uU, FU.map((UU => [UU.vertexData.uvs3, UU.transform]))), aU && (yield)), AU.uvs4 && (this.uvs4 = UU._MergeElement(gU.n.UV4Kind, AU.uvs4, uU, FU.map((UU => [UU.vertexData.uvs4, UU.transform]))), aU && (yield)), AU.uvs5 && (this.uvs5 = UU._MergeElement(gU.n.UV5Kind, AU.uvs5, uU, FU.map((UU => [UU.vertexData.uvs5, UU.transform]))), aU && (yield)), AU.uvs6 && (this.uvs6 = UU._MergeElement(gU.n.UV6Kind, AU.uvs6, uU, FU.map((UU => [UU.vertexData.uvs6, UU.transform]))), aU && (yield)), AU.colors && (this.colors = UU._MergeElement(gU.n.ColorKind, AU.colors, uU, FU.map((UU => [UU.vertexData.colors, UU.transform]))), (void 0 !== AU.hasVertexAlpha || FU.some((UU => void 0 !== UU.vertexData.hasVertexAlpha))) && (this.hasVertexAlpha = AU.hasVertexAlpha || FU.some((UU => UU.vertexData.hasVertexAlpha))), aU && (yield)), AU.matricesIndices && (this.matricesIndices = UU._MergeElement(gU.n.MatricesIndicesKind, AU.matricesIndices, uU, FU.map((UU => [UU.vertexData.matricesIndices, UU.transform]))), aU && (yield)), AU.matricesWeights && (this.matricesWeights = UU._MergeElement(gU.n.MatricesWeightsKind, AU.matricesWeights, uU, FU.map((UU => [UU.vertexData.matricesWeights, UU.transform]))), aU && (yield)), AU.matricesIndicesExtra && (this.matricesIndicesExtra = UU._MergeElement(gU.n.MatricesIndicesExtraKind, AU.matricesIndicesExtra, uU, FU.map((UU => [UU.vertexData.matricesIndicesExtra, UU.transform]))), aU && (yield)), AU.matricesWeightsExtra && (this.matricesWeightsExtra = UU._MergeElement(gU.n.MatricesWeightsExtraKind, AU.matricesWeightsExtra, uU, FU.map((UU => [UU.vertexData.matricesWeightsExtra, UU.transform])))), this
+        }
+        static _MergeElement(uU, FU, tU, aU) {
+          const pU = aU.filter((UU => null !== UU[0] && void 0 !== UU[0]));
+          if (!FU && 0 == pU.length) return FU;
+          if (!FU) return this._MergeElement(uU, pU[0][0], pU[0][1], pU.slice(1));
+          const nU = pU.reduce(((UU, uU) => UU + uU[0].length), FU.length),
+            NU = uU === gU.n.PositionKind ? UU._TransformVector3Coordinates : uU === gU.n.NormalKind ? UU._TransformVector3Normals : uU === gU.n.TangentKind ? UU._TransformVector4Normals : () => {};
+          if (FU instanceof Float32Array) {
+            const UU = new Float32Array(nU);
+            UU.set(FU), tU && NU(UU, tU, 0, FU.length);
+            let uU = FU.length;
+            for (const [FU, tU] of pU) UU.set(FU, uU), tU && NU(UU, tU, uU, FU.length), uU += FU.length;
+            return UU
+          } {
+            const UU = new Array(nU);
+            for (let tU = 0; tU < FU.length; tU++) UU[tU] = FU[tU];
+            tU && NU(UU, tU, 0, FU.length);
+            let uU = FU.length;
+            for (const [FU, tU] of pU) {
+              for (let tU = 0; tU < FU.length; tU++) UU[uU + tU] = FU[tU];
+              tU && NU(UU, tU, uU, FU.length), uU += FU.length
+            }
+            return UU
+          }
+        }
+        _validate() {
+          if (!this.positions) throw new oU.f("Positions are required", oU.e.MeshInvalidPositionsError);
+          const UU = (UU, uU) => {
+              const FU = (0, gU.j)(UU);
+              if (uU.length % FU !== 0) throw new Error("The " + UU + "s array count must be a multiple of " + FU);
+              return uU.length / FU
+            },
+            uU = UU(gU.n.PositionKind, this.positions),
+            FU = (FU, tU) => {
+              const aU = UU(FU, tU);
+              if (aU !== uU) throw new Error("The " + FU + "s element count (" + aU + ") does not match the positions count (" + uU + ")")
+            };
+          this.normals && FU(gU.n.NormalKind, this.normals), this.tangents && FU(gU.n.TangentKind, this.tangents), this.uvs && FU(gU.n.UVKind, this.uvs), this.uvs2 && FU(gU.n.UV2Kind, this.uvs2), this.uvs3 && FU(gU.n.UV3Kind, this.uvs3), this.uvs4 && FU(gU.n.UV4Kind, this.uvs4), this.uvs5 && FU(gU.n.UV5Kind, this.uvs5), this.uvs6 && FU(gU.n.UV6Kind, this.uvs6), this.colors && FU(gU.n.ColorKind, this.colors), this.matricesIndices && FU(gU.n.MatricesIndicesKind, this.matricesIndices), this.matricesWeights && FU(gU.n.MatricesWeightsKind, this.matricesWeights), this.matricesIndicesExtra && FU(gU.n.MatricesIndicesExtraKind, this.matricesIndicesExtra), this.matricesWeightsExtra && FU(gU.n.MatricesWeightsExtraKind, this.matricesWeightsExtra)
+        }
+        clone() {
+          const uU = this.serialize();
+          return UU.Parse(uU)
+        }
+        serialize() {
+          const UU = {};
+          if (this.positions && (UU.positions = Array.from(this.positions)), this.normals && (UU.normals = Array.from(this.normals)), this.tangents && (UU.tangents = Array.from(this.tangents)), this.uvs && (UU.uvs = Array.from(this.uvs)), this.uvs2 && (UU.uvs2 = Array.from(this.uvs2)), this.uvs3 && (UU.uvs3 = Array.from(this.uvs3)), this.uvs4 && (UU.uvs4 = Array.from(this.uvs4)), this.uvs5 && (UU.uvs5 = Array.from(this.uvs5)), this.uvs6 && (UU.uvs6 = Array.from(this.uvs6)), this.colors && (UU.colors = Array.from(this.colors), UU.hasVertexAlpha = this.hasVertexAlpha), this.matricesIndices && (UU.matricesIndices = Array.from(this.matricesIndices), UU.matricesIndicesExpanded = !0), this.matricesWeights && (UU.matricesWeights = Array.from(this.matricesWeights)), this.matricesIndicesExtra && (UU.matricesIndicesExtra = Array.from(this.matricesIndicesExtra), UU.matricesIndicesExtraExpanded = !0), this.matricesWeightsExtra && (UU.matricesWeightsExtra = Array.from(this.matricesWeightsExtra)), UU.indices = this.indices ? Array.from(this.indices) : [], this.materialInfos) {
+            UU.materialInfos = [];
+            for (const uU of this.materialInfos) {
+              const FU = {
+                indexStart: uU.indexStart,
+                indexCount: uU.indexCount,
+                materialIndex: uU.materialIndex,
+                verticesStart: uU.verticesStart,
+                verticesCount: uU.verticesCount
+              };
+              UU.materialInfos.push(FU)
+            }
+          }
+          return UU
+        }
+        static ExtractFromMesh(uU, FU, tU) {
+          return UU._ExtractFrom(uU, FU, tU)
+        }
+        static ExtractFromGeometry(uU, FU, tU) {
+          return UU._ExtractFrom(uU, FU, tU)
+        }
+        static _ExtractFrom(uU, FU, tU) {
+          const aU = new UU;
+          if (uU.isVerticesDataPresent(gU.n.PositionKind) && (aU.positions = uU.getVerticesData(gU.n.PositionKind, FU, tU)), uU.isVerticesDataPresent(gU.n.NormalKind) && (aU.normals = uU.getVerticesData(gU.n.NormalKind, FU, tU)), uU.isVerticesDataPresent(gU.n.TangentKind) && (aU.tangents = uU.getVerticesData(gU.n.TangentKind, FU, tU)), uU.isVerticesDataPresent(gU.n.UVKind) && (aU.uvs = uU.getVerticesData(gU.n.UVKind, FU, tU)), uU.isVerticesDataPresent(gU.n.UV2Kind) && (aU.uvs2 = uU.getVerticesData(gU.n.UV2Kind, FU, tU)), uU.isVerticesDataPresent(gU.n.UV3Kind) && (aU.uvs3 = uU.getVerticesData(gU.n.UV3Kind, FU, tU)), uU.isVerticesDataPresent(gU.n.UV4Kind) && (aU.uvs4 = uU.getVerticesData(gU.n.UV4Kind, FU, tU)), uU.isVerticesDataPresent(gU.n.UV5Kind) && (aU.uvs5 = uU.getVerticesData(gU.n.UV5Kind, FU, tU)), uU.isVerticesDataPresent(gU.n.UV6Kind) && (aU.uvs6 = uU.getVerticesData(gU.n.UV6Kind, FU, tU)), uU.isVerticesDataPresent(gU.n.ColorKind)) {
+            const UU = uU.geometry || uU,
+              pU = UU.getVertexBuffer(gU.n.ColorKind),
+              nU = UU.getVerticesData(gU.n.ColorKind, FU, tU);
+            if (3 === pU.getSize()) {
+              const UU = new Float32Array(4 * nU.length / 3);
+              for (let uU = 0, FU = 0; uU < nU.length; uU += 3, FU += 4) UU[FU] = nU[uU], UU[FU + 1] = nU[uU + 1], UU[FU + 2] = nU[uU + 2], UU[FU + 3] = 1;
+              aU.colors = UU
+            } else {
+              if (4 !== pU.getSize()) throw new Error(`Unexpected number of color components: ${pU.getSize()}`);
+              aU.colors = nU
+            }
+          }
+          return uU.isVerticesDataPresent(gU.n.MatricesIndicesKind) && (aU.matricesIndices = uU.getVerticesData(gU.n.MatricesIndicesKind, FU, tU)), uU.isVerticesDataPresent(gU.n.MatricesWeightsKind) && (aU.matricesWeights = uU.getVerticesData(gU.n.MatricesWeightsKind, FU, tU)), uU.isVerticesDataPresent(gU.n.MatricesIndicesExtraKind) && (aU.matricesIndicesExtra = uU.getVerticesData(gU.n.MatricesIndicesExtraKind, FU, tU)), uU.isVerticesDataPresent(gU.n.MatricesWeightsExtraKind) && (aU.matricesWeightsExtra = uU.getVerticesData(gU.n.MatricesWeightsExtraKind, FU, tU)), aU.indices = uU.WpU(FU, tU), aU
+        }
+        static CreateRibbon(UU) {
+          throw (0, pU.i)("ribbonBuilder")
+        }
+        static CreateBox(UU) {
+          throw (0, pU.i)("boxBuilder")
+        }
+        static CreateTiledBox(UU) {
+          throw (0, pU.i)("tiledBoxBuilder")
+        }
+        static CreateTiledPlane(UU) {
+          throw (0, pU.i)("tiledPlaneBuilder")
+        }
+        static CreateSphere(UU) {
+          throw (0, pU.i)("sphereBuilder")
+        }
+        static CreateCylinder(UU) {
+          throw (0, pU.i)("cylinderBuilder")
+        }
+        static CreateTorus(UU) {
+          throw (0, pU.i)("torusBuilder")
+        }
+        static CreateLineSystem(UU) {
+          throw (0, pU.i)("linesBuilder")
+        }
+        static CreateDashedLines(UU) {
+          throw (0, pU.i)("linesBuilder")
+        }
+        static CreateGround(UU) {
+          throw (0, pU.i)("groundBuilder")
+        }
+        static CreateTiledGround(UU) {
+          throw (0, pU.i)("groundBuilder")
+        }
+        static CreateGroundFromHeightMap(UU) {
+          throw (0, pU.i)("groundBuilder")
+        }
+        static CreatePlane(UU) {
+          throw (0, pU.i)("planeBuilder")
+        }
+        static CreateDisc(UU) {
+          throw (0, pU.i)("discBuilder")
+        }
+        static CreatePolygon(UU, uU, FU, tU, aU, gU, nU) {
+          throw (0, pU.i)("polygonBuilder")
+        }
+        static CreateIcoSphere(UU) {
+          throw (0, pU.i)("icoSphereBuilder")
+        }
+        static CreatePolyhedron(UU) {
+          throw (0, pU.i)("polyhedronBuilder")
+        }
+        static CreateCapsule() {
+          arguments.length > 0 && void 0 !== arguments[0] || aU.p.Up();
+          throw (0, pU.i)("capsuleBuilder")
+        }
+        static CreateTorusKnot(UU) {
+          throw (0, pU.i)("torusKnotBuilder")
+        }
+        static ComputeNormals(UU, uU, FU, tU) {
+          let gU, pU, nU, NU, dU, AU, oU, WU, KU, xU, LU, eU, bU, qU, CU, vU, iU, sU, GU, PU, hU = !1,
+            EU = !1,
+            yU = !1,
+            cU = !1,
+            zU = 1,
+            JU = 0,
+            SU = null;
+          tU && (hU = !!tU.facetNormals, EU = !!tU.facetPositions, yU = !!tU.facetPartitioning, zU = !0 === tU.useRightHandedSystem ? -1 : 1, JU = tU.ratio || 0, cU = !!tU.depthSort, SU = tU.distanceTo, cU && void 0 === SU && (SU = aU.p.Zero()));
+          let ZU = 0,
+            jU = 0,
+            QU = 0,
+            rU = 0;
+          for (yU && tU && tU.bbSize && (ZU = tU.subDiv.X * JU / tU.bbSize.x, jU = tU.subDiv.Y * JU / tU.bbSize.y, QU = tU.subDiv.Z * JU / tU.bbSize.z, rU = tU.subDiv.max * tU.subDiv.max, tU.facetPartitioning.length = 0), gU = 0; gU < UU.length; gU++) FU[gU] = 0;
+          const IU = uU.length / 3 | 0;
+          for (gU = 0; gU < IU; gU++) {
+            if (eU = 3 * uU[3 * gU], bU = eU + 1, qU = eU + 2, CU = 3 * uU[3 * gU + 1], vU = CU + 1, iU = CU + 2, sU = 3 * uU[3 * gU + 2], GU = sU + 1, PU = sU + 2, pU = UU[eU] - UU[CU], nU = UU[bU] - UU[vU], NU = UU[qU] - UU[iU], dU = UU[sU] - UU[CU], AU = UU[GU] - UU[vU], oU = UU[PU] - UU[iU], WU = zU * (nU * oU - NU * AU), KU = zU * (NU * dU - pU * oU), xU = zU * (pU * AU - nU * dU), LU = Math.sqrt(WU * WU + KU * KU + xU * xU), LU = 0 === LU ? 1 : LU, WU /= LU, KU /= LU, xU /= LU, hU && tU && (tU.facetNormals[gU].x = WU, tU.facetNormals[gU].y = KU, tU.facetNormals[gU].z = xU), EU && tU && (tU.facetPositions[gU].x = (UU[eU] + UU[CU] + UU[sU]) / 3, tU.facetPositions[gU].y = (UU[bU] + UU[vU] + UU[GU]) / 3, tU.facetPositions[gU].z = (UU[qU] + UU[iU] + UU[PU]) / 3), yU && tU) {
+              const uU = Math.floor((tU.facetPositions[gU].x - tU.bInfo.minimum.x * JU) * ZU),
+                FU = Math.floor((tU.facetPositions[gU].y - tU.bInfo.minimum.y * JU) * jU),
+                aU = Math.floor((tU.facetPositions[gU].z - tU.bInfo.minimum.z * JU) * QU),
+                pU = Math.floor((UU[eU] - tU.bInfo.minimum.x * JU) * ZU),
+                nU = Math.floor((UU[bU] - tU.bInfo.minimum.y * JU) * jU),
+                NU = Math.floor((UU[qU] - tU.bInfo.minimum.z * JU) * QU),
+                dU = Math.floor((UU[CU] - tU.bInfo.minimum.x * JU) * ZU),
+                AU = Math.floor((UU[vU] - tU.bInfo.minimum.y * JU) * jU),
+                oU = Math.floor((UU[iU] - tU.bInfo.minimum.z * JU) * QU),
+                WU = Math.floor((UU[sU] - tU.bInfo.minimum.x * JU) * ZU),
+                KU = Math.floor((UU[GU] - tU.bInfo.minimum.y * JU) * jU),
+                xU = Math.floor((UU[PU] - tU.bInfo.minimum.z * JU) * QU),
+                LU = pU + tU.subDiv.max * nU + rU * NU,
+                hU = dU + tU.subDiv.max * AU + rU * oU,
+                EU = WU + tU.subDiv.max * KU + rU * xU,
+                yU = uU + tU.subDiv.max * FU + rU * aU;
+              tU.facetPartitioning[yU] = tU.facetPartitioning[yU] ? tU.facetPartitioning[yU] : [], tU.facetPartitioning[LU] = tU.facetPartitioning[LU] ? tU.facetPartitioning[LU] : [], tU.facetPartitioning[hU] = tU.facetPartitioning[hU] ? tU.facetPartitioning[hU] : [], tU.facetPartitioning[EU] = tU.facetPartitioning[EU] ? tU.facetPartitioning[EU] : [], tU.facetPartitioning[LU].push(gU), hU != LU && tU.facetPartitioning[hU].push(gU), EU != hU && EU != LU && tU.facetPartitioning[EU].push(gU), yU != LU && yU != hU && yU != EU && tU.facetPartitioning[yU].push(gU)
+            }
+            if (cU && tU && tU.facetPositions) {
+              const UU = tU.depthSortedFacets[gU];
+              UU.ind = 3 * gU, UU.sqDistance = aU.p.DistanceSquared(tU.facetPositions[gU], SU)
+            }
+            FU[eU] += WU, FU[bU] += KU, FU[qU] += xU, FU[CU] += WU, FU[vU] += KU, FU[iU] += xU, FU[sU] += WU, FU[GU] += KU, FU[PU] += xU
+          }
+          for (gU = 0; gU < FU.length / 3; gU++) WU = FU[3 * gU], KU = FU[3 * gU + 1], xU = FU[3 * gU + 2], LU = Math.sqrt(WU * WU + KU * KU + xU * xU), LU = 0 === LU ? 1 : LU, WU /= LU, KU /= LU, xU /= LU, FU[3 * gU] = WU, FU[3 * gU + 1] = KU, FU[3 * gU + 2] = xU
+        }
+        static _ComputeSides(uU, FU, tU, gU, pU, nU, NU) {
+          const dU = tU.length,
+            AU = gU.length;
+          let oU, WU;
+          switch (uU = uU || UU.DEFAULTSIDE) {
+            case UU.FRONTSIDE:
+              break;
+            case UU.BACKSIDE:
+              for (oU = 0; oU < dU; oU += 3) {
+                const UU = tU[oU];
+                tU[oU] = tU[oU + 2], tU[oU + 2] = UU
+              }
+              for (WU = 0; WU < AU; WU++) gU[WU] = -gU[WU];
+              break;
+            case UU.DOUBLESIDE: {
+              const UU = FU.length,
+                uU = UU / 3;
+              for (let tU = 0; tU < UU; tU++) FU[UU + tU] = FU[tU];
+              for (oU = 0; oU < dU; oU += 3) tU[oU + dU] = tU[oU + 2] + uU, tU[oU + 1 + dU] = tU[oU + 1] + uU, tU[oU + 2 + dU] = tU[oU] + uU;
+              for (WU = 0; WU < AU; WU++) gU[AU + WU] = -gU[WU];
+              const KU = pU.length;
+              let xU;
+              for (xU = 0; xU < KU; xU++) pU[xU + KU] = pU[xU];
+              for (nU = nU || new aU.s(0, 0, 1, 1), NU = NU || new aU.s(0, 0, 1, 1), xU = 0, oU = 0; oU < KU / 2; oU++) pU[xU] = nU.x + (nU.z - nU.x) * pU[xU], pU[xU + 1] = nU.y + (nU.w - nU.y) * pU[xU + 1], pU[xU + KU] = NU.x + (NU.z - NU.x) * pU[xU + KU], pU[xU + KU + 1] = NU.y + (NU.w - NU.y) * pU[xU + KU + 1], xU += 2;
+              break
+            }
+          }
+        }
+        static Parse(uU) {
+          const FU = new UU,
+            tU = uU.positions;
+          tU && FU.set(tU, gU.n.PositionKind);
+          const aU = uU.normals;
+          aU && FU.set(aU, gU.n.NormalKind);
+          const pU = uU.tangents;
+          pU && FU.set(pU, gU.n.TangentKind);
+          const NU = uU.uvs;
+          NU && FU.set(NU, gU.n.UVKind);
+          const dU = uU.uvs2;
+          dU && FU.set(dU, gU.n.UV2Kind);
+          const AU = uU.uvs3;
+          AU && FU.set(AU, gU.n.UV3Kind);
+          const oU = uU.uvs4;
+          oU && FU.set(oU, gU.n.UV4Kind);
+          const WU = uU.uvs5;
+          WU && FU.set(WU, gU.n.UV5Kind);
+          const xU = uU.uvs6;
+          xU && FU.set(xU, gU.n.UV6Kind);
+          const LU = uU.colors;
+          LU && (FU.set(nU.e.CheckColors4(LU, tU.length / 3), gU.n.ColorKind), void 0 !== uU.hasVertexAlpha && (FU.hasVertexAlpha = uU.hasVertexAlpha));
+          const eU = uU.matricesIndices;
+          eU && FU.set(eU, gU.n.MatricesIndicesKind);
+          const bU = uU.matricesWeights;
+          bU && FU.set(bU, gU.n.MatricesWeightsKind);
+          const qU = uU.indices;
+          qU && (FU.indices = qU);
+          const CU = uU.materialInfos;
+          if (CU) {
+            FU.materialInfos = [];
+            for (const UU of CU) {
+              const uU = new KU;
+              uU.indexCount = UU.indexCount, uU.indexStart = UU.indexStart, uU.verticesCount = UU.verticesCount, uU.verticesStart = UU.verticesStart, uU.materialIndex = UU.materialIndex, FU.materialInfos.push(uU)
+            }
+          }
+          return FU
+        }
+        static ImportVertexData(uU, FU) {
+          const tU = UU.Parse(uU);
+          FU.setAllVerticesData(tU, uU.updatable)
+        }
+      }, (() => {
+        const aU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        uU = [dU.i.filter((function() {
+          return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0])
+        }))], FU = [dU.i.filter((function() {
+          return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0])
+        }))], xU = [dU.i.filter((function() {
+          return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0])
+        }))], LU = [dU.i.filter((function() {
+          return !Array.isArray(arguments.length <= 0 ? void 0 : arguments[0])
+        }))], (0, tU.j)(UU, null, uU, {
+          kind: "method",
+          name: "_TransformVector3Coordinates",
+          static: !0,
+          private: !1,
+          access: {
+            has: UU => "_TransformVector3Coordinates" in UU,
+            get: UU => UU._TransformVector3Coordinates
+          },
+          metadata: aU
+        }, null, eU), (0, tU.j)(UU, null, FU, {
+          kind: "method",
+          name: "_TransformVector3Normals",
+          static: !0,
+          private: !1,
+          access: {
+            has: UU => "_TransformVector3Normals" in UU,
+            get: UU => UU._TransformVector3Normals
+          },
+          metadata: aU
+        }, null, eU), (0, tU.j)(UU, null, xU, {
+          kind: "method",
+          name: "_TransformVector4Normals",
+          static: !0,
+          private: !1,
+          access: {
+            has: UU => "_TransformVector4Normals" in UU,
+            get: UU => UU._TransformVector4Normals
+          },
+          metadata: aU
+        }, null, eU), (0, tU.j)(UU, null, LU, {
+          kind: "method",
+          name: "_FlipFaces",
+          static: !0,
+          private: !1,
+          access: {
+            has: UU => "_FlipFaces" in UU,
+            get: UU => UU._FlipFaces
+          },
+          metadata: aU
+        }, null, eU), aU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: aU
+        })
+      })(), UU.FRONTSIDE = ((0, tU.l)(UU, eU), 0), UU.BACKSIDE = 1, UU.DOUBLESIDE = 2, UU.DEFAULTSIDE = 0, UU._UniqueIdGenerator = 0, UU
+    })()
+  },
+  44266: (UU, uU, FU) => {
+    var tU = FU(40401),
+      aU = FU(42047),
+      gU = FU(44078),
+      pU = FU(44183),
+      nU = FU(43903);
+    const NU = "bakedVertexAnimationSettingsInstanced";
+
+    function dU(UU) {
+      const uU = UU.bakedVertexAnimationManager?.texture?.getInternalTexture()?._bufferView;
+      return uU instanceof Float32Array || uU instanceof Uint16Array
+    }
+
+    function AU(UU, uU, FU, tU) {
+      FU.xFU(Number.POSITIVE_INFINITY), tU.xFU(Number.NEGATIVE_INFINITY);
+      for (let aU = 0; aU < 3 * uU; aU += 3) {
+        const uU = UU[aU],
+          gU = UU[aU + 1],
+          pU = UU[aU + 2];
+        uU < FU.x && (FU.x = uU), gU < FU.y && (FU.y = gU), pU < FU.z && (FU.z = pU), uU > tU.x && (tU.x = uU), gU > tU.y && (tU.y = gU), pU > tU.z && (tU.z = pU)
+      }
+    }
+
+    function oU(UU, uU, FU) {
+      FU && (UU.x -= UU.x * FU.x + FU.y, UU.y -= UU.y * FU.x + FU.y, UU.z -= UU.z * FU.x + FU.y, uU.x += uU.x * FU.x + FU.y, uU.y += uU.y * FU.x + FU.y, uU.z += uU.z * FU.x + FU.y)
+    }
+
+    function WU(UU, uU, FU, aU, gU) {
+      const pU = tU.m.tL[7],
+        nU = tU.m.tL[8];
+      for (let NU = 0; NU < 2; ++NU)
+        for (let dU = 0; dU < 2; ++dU)
+          for (let AU = 0; AU < 2; ++AU) pU.set(NU ? uU.x : UU.x, dU ? uU.y : UU.y, AU ? uU.z : UU.z), tU.p.TransformCoordinatesToRef(pU, FU, nU), aU.minimizeInPlace(nU), gU.maximizeInPlace(nU)
+    }
+
+    function KU(UU, uU, FU, aU, gU) {
+      const pU = tU.m.tL[7];
+      for (let nU = 0; nU < 3 * uU; nU += 3) tU.p.TransformCoordinatesFromFloatsToRef(UU[nU], UU[nU + 1], UU[nU + 2], FU, pU), aU.minimizeInPlace(pU), gU.maximizeInPlace(pU)
+    }
+    let xU = !1;
+    xU || (xU = !0, pU.e.prototype.thinInstanceAdd = function(UU) {
+      let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (!this.vY().uL().getCaps().instancedArrays) return aU.c.Error("Thin Instances are not supported on this device as Instanced Array extension not supported"), -1;
+      this._thinInstanceUpdateBufferSize("matrix", Array.isArray(UU) ? UU.length : 1);
+      const FU = this._thinInstanceDataStorage.instancesCount;
+      if (Array.isArray(UU))
+        for (let tU = 0; tU < UU.length; ++tU) this.thinInstanceSetMatrixAt(this._thinInstanceDataStorage.instancesCount++, UU[tU], tU === UU.length - 1 && uU);
+      else this.thinInstanceSetMatrixAt(this._thinInstanceDataStorage.instancesCount++, UU, uU);
+      return FU
+    }, pU.e.prototype.thinInstanceAddSelf = function() {
+      let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return this.thinInstanceAdd(tU.e.IdentityReadOnly, UU)
+    }, pU.e.prototype.thinInstanceRegisterAttribute = function(UU, uU) {
+      UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), this.removeVerticesData(UU), this._thinInstanceInitializeUserStorage(), this._userThinInstanceBuffersStorage.strides[UU] = uU, this._userThinInstanceBuffersStorage.sizes[UU] = uU * Math.max(32, this._thinInstanceDataStorage.instancesCount), this._userThinInstanceBuffersStorage.data[UU] = new Float32Array(this._userThinInstanceBuffersStorage.sizes[UU]), this._userThinInstanceBuffersStorage.vertexBuffers[UU] = new nU.n(this.uL(), this._userThinInstanceBuffersStorage.data[UU], UU, !0, !1, uU, !0), this.setVerticesBuffer(this._userThinInstanceBuffersStorage.vertexBuffers[UU])
+    }, pU.e.prototype.thinInstanceSetMatrixAt = function(UU, uU) {
+      let FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      if (!this._thinInstanceDataStorage.matrixData || UU >= this._thinInstanceDataStorage.instancesCount) return !1;
+      const tU = this._thinInstanceDataStorage.matrixData;
+      return uU.copyToArray(tU, 16 * UU), this._thinInstanceDataStorage.worldMatrices && (this._thinInstanceDataStorage.worldMatrices[UU] = uU), FU && (this.SFU("matrix"), this.gL || this.thinInstanceRefreshBoundingInfo(!1)), !0
+    }, pU.e.prototype.thinInstanceSetAttributeAt = function(UU, uU, FU) {
+      let tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      return UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), !(!this._userThinInstanceBuffersStorage || !this._userThinInstanceBuffersStorage.data[UU] || uU >= this._thinInstanceDataStorage.instancesCount) && (this._thinInstanceUpdateBufferSize(UU, 0), this._userThinInstanceBuffersStorage.data[UU].set(FU, uU * this._userThinInstanceBuffersStorage.strides[UU]), tU && this.SFU(UU), !0)
+    }, Object.defineProperty(pU.e.prototype, "iFU", {
+      get: function() {
+        return this._thinInstanceDataStorage.instancesCount
+      },
+      set: function(UU) {
+        const uU = this._thinInstanceDataStorage.matrixData ?? this.source?._thinInstanceDataStorage.matrixData;
+        UU <= (uU ? uU.length / 16 : 0) && (this._thinInstanceDataStorage.instancesCount = UU)
+      },
+      enumerable: !0,
+      configurable: !0
+    }), pU.e.prototype._thinInstanceCreateMatrixBuffer = function(UU, uU) {
+      let FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      const tU = new nU.d(this.uL(), uU, !FU, 16, !1, !0);
+      for (let aU = 0; aU < 4; aU++) this.setVerticesBuffer(tU.createVertexBuffer(UU + aU, 4 * aU, 4));
+      return tU
+    }, pU.e.prototype.IFU = function(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      if (FU = FU || 16, "matrix" === UU) this._thinInstanceDataStorage.matrixBuffer?.dispose(), this._thinInstanceDataStorage.matrixBuffer = null, this._thinInstanceDataStorage.matrixBufferSize = uU ? uU.length : 32 * FU, this._thinInstanceDataStorage.matrixData = uU, this._thinInstanceDataStorage.worldMatrices = null, null !== uU ? (this._thinInstanceDataStorage.instancesCount = uU.length / FU, this._thinInstanceDataStorage.matrixBuffer = this._thinInstanceCreateMatrixBuffer("world", uU, tU), this.gL || this.thinInstanceRefreshBoundingInfo(!1)) : (this._thinInstanceDataStorage.instancesCount = 0, this.gL || this.refreshBoundingInfo());
+      else if ("previousMatrix" === UU) this._thinInstanceDataStorage.previousMatrixBuffer?.dispose(), this._thinInstanceDataStorage.previousMatrixBuffer = null, this._thinInstanceDataStorage.previousMatrixData = uU, null !== uU && (this._thinInstanceDataStorage.previousMatrixBuffer = this._thinInstanceCreateMatrixBuffer("previousWorld", uU, tU));
+      else if ("splatIndex" === UU && uU) {
+        this._thinInstanceInitializeUserStorage(), this._thinInstanceDataStorage.instancesCount = uU.length / FU, this._userThinInstanceBuffersStorage.data[UU] = uU, this._userThinInstanceBuffersStorage.strides[UU] = FU, this._userThinInstanceBuffersStorage.sizes[UU] = uU.length;
+        const tU = new nU.d(this.uL(), uU, !0, 16, !1, !0);
+        this._thinInstanceDataStorage.matrixBuffer = tU;
+        for (let uU = 0; uU < 4; uU++) this.setVerticesBuffer(tU.createVertexBuffer(UU + uU, 4 * uU, 4))
+      } else UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), null === uU ? this._userThinInstanceBuffersStorage?.data[UU] && (this.removeVerticesData(UU), delete this._userThinInstanceBuffersStorage.data[UU], delete this._userThinInstanceBuffersStorage.strides[UU], delete this._userThinInstanceBuffersStorage.sizes[UU], delete this._userThinInstanceBuffersStorage.vertexBuffers[UU]) : (this._thinInstanceInitializeUserStorage(), this._userThinInstanceBuffersStorage.data[UU] = uU, this._userThinInstanceBuffersStorage.strides[UU] = FU, this._userThinInstanceBuffersStorage.sizes[UU] = uU.length, this._userThinInstanceBuffersStorage.vertexBuffers[UU] = new nU.n(this.uL(), uU, UU, !tU, !1, FU, !0), this.setVerticesBuffer(this._userThinInstanceBuffersStorage.vertexBuffers[UU]))
+    }, pU.e.prototype.SFU = function(UU) {
+      "matrix" === UU ? (this.thinInstanceAllowAutomaticStaticBufferRecreation && this._thinInstanceDataStorage.matrixBuffer && !this._thinInstanceDataStorage.matrixBuffer.isUpdatable() && this._thinInstanceRecreateBuffer(UU), this._thinInstanceDataStorage.matrixBuffer?.updateDirectly(this._thinInstanceDataStorage.matrixData, 0, this._thinInstanceDataStorage.instancesCount)) : "previousMatrix" === UU ? (this.thinInstanceAllowAutomaticStaticBufferRecreation && this._thinInstanceDataStorage.previousMatrixBuffer && !this._thinInstanceDataStorage.previousMatrixBuffer.isUpdatable() && this._thinInstanceRecreateBuffer(UU), this._thinInstanceDataStorage.previousMatrixBuffer?.updateDirectly(this._thinInstanceDataStorage.previousMatrixData, 0, this._thinInstanceDataStorage.instancesCount)) : "splatIndex" === UU ? this._thinInstanceDataStorage.matrixBuffer?.updateDirectly(this._userThinInstanceBuffersStorage.data[UU], 0, this._thinInstanceDataStorage.instancesCount) : (UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), this._userThinInstanceBuffersStorage?.vertexBuffers[UU] && (this.thinInstanceAllowAutomaticStaticBufferRecreation && !this._userThinInstanceBuffersStorage.vertexBuffers[UU].isUpdatable() && this._thinInstanceRecreateBuffer(UU), this._userThinInstanceBuffersStorage.vertexBuffers[UU].updateDirectly(this._userThinInstanceBuffersStorage.data[UU], 0)))
+    }, pU.e.prototype.thinInstancePartialBufferUpdate = function(UU, uU, FU) {
+      if ("matrix" === UU) this._thinInstanceDataStorage.matrixBuffer && ("number" === typeof uU ? this._thinInstanceDataStorage.matrixBuffer.updateDirectly(new Float32Array(this._thinInstanceDataStorage.matrixData.buffer, this._thinInstanceDataStorage.matrixData.byteOffset + 16 * FU * Float32Array.BYTES_PER_ELEMENT, 16 * uU), 16 * FU) : this._thinInstanceDataStorage.matrixBuffer.updateDirectly(uU, FU));
+      else if (UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), this._userThinInstanceBuffersStorage?.vertexBuffers[UU]) {
+        const tU = this._userThinInstanceBuffersStorage.vertexBuffers[UU];
+        if ("number" === typeof uU) {
+          const tU = new Float32Array(this._userThinInstanceBuffersStorage.data[UU].buffer, this._userThinInstanceBuffersStorage.data[UU].byteOffset + FU * this._userThinInstanceBuffersStorage.strides[UU] * Float32Array.BYTES_PER_ELEMENT, uU * this._userThinInstanceBuffersStorage.strides[UU]);
+          this._userThinInstanceBuffersStorage.vertexBuffers[UU].updateDirectly(tU, FU * this._userThinInstanceBuffersStorage.strides[UU])
+        } else tU.updateDirectly(uU, FU)
+      }
+    }, pU.e.prototype.thinInstanceGetWorldMatrices = function() {
+      if (!this._thinInstanceDataStorage.matrixData || !this._thinInstanceDataStorage.matrixBuffer) return [];
+      const UU = this._thinInstanceDataStorage.matrixData;
+      if (!this._thinInstanceDataStorage.worldMatrices) {
+        this._thinInstanceDataStorage.worldMatrices = [];
+        for (let uU = 0; uU < this._thinInstanceDataStorage.instancesCount; ++uU) this._thinInstanceDataStorage.worldMatrices[uU] = tU.e.FromArray(UU, 16 * uU)
+      }
+      return this._thinInstanceDataStorage.worldMatrices
+    }, pU.e.prototype.thinInstanceRefreshBoundingInfo = function() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+        uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+        FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        aU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (!this._thinInstanceDataStorage.matrixData || !this._thinInstanceDataStorage.matrixBuffer) return;
+      const pU = this._thinInstanceDataStorage.boundingVectors;
+      if (UU || !this.rawBoundingInfo) {
+        if (pU.length = 0, aU && function(UU, uU, FU) {
+            const aU = UU._userThinInstanceBuffersStorage,
+              pU = aU?.data[NU],
+              xU = aU?.strides[NU];
+            if (!pU || !xU || xU < 4 || !dU(UU)) return !1;
+            const LU = UU._thinInstanceDataStorage.matrixData;
+            if (!LU) return !1;
+            const eU = {},
+              bU = tU.m.Vector4[0],
+              qU = tU.m.tL[1],
+              CU = tU.m.tL[2],
+              vU = tU.m.tL[3],
+              iU = tU.m.tL[4],
+              sU = tU.m.tL[5],
+              GU = tU.m.tL[6],
+              PU = tU.m.Matrix[2],
+              hU = UU.geometry ? UU.geometry.boundingBias : null,
+              EU = UU.getTotalVertices();
+            qU.xFU(Number.POSITIVE_INFINITY), CU.xFU(Number.NEGATIVE_INFINITY), vU.xFU(Number.POSITIVE_INFINITY), iU.xFU(Number.NEGATIVE_INFINITY);
+            for (let gU = 0; gU < UU._thinInstanceDataStorage.instancesCount; ++gU) {
+              const uU = gU * xU;
+              bU.set(pU[uU], pU[uU + 1], pU[uU + 2], pU[uU + 3]);
+              const aU = UU._getData({
+                applyMorph: FU,
+                applyBakedVertexAnimation: !0,
+                bakedVertexAnimationSettings: bU,
+                updatePositionsArray: !1,
+                cache: eU
+              }, null, nU.n.PositionKind);
+              if (!aU) return !1;
+              AU(aU, EU, sU, GU), oU(sU, GU, hU), qU.minimizeInPlace(sU), CU.maximizeInPlace(GU), tU.e.FromArrayToRef(LU, 16 * gU, PU), hU ? WU(sU, GU, PU, vU, iU) : KU(aU, EU, PU, vU, iU)
+            }
+            return !(!isFinite(qU.x) || !isFinite(vU.x)) && (UU.nD().reConstruct(vU, iU), UU.rawBoundingInfo = new gU.e(qU, CU), function(UU, uU) {
+              UU.length = 0;
+              for (let FU = 0; FU < uU.boundingBox.vectors.length; ++FU) UU.push(uU.boundingBox.vectors[FU].clone())
+            }(uU, UU.rawBoundingInfo), UU._updateBoundingInfo(), !0)
+          }(this, pU, FU)) return;
+        aU && this.bakedVertexAnimationManager?.isEnabled && dU(this) ? this.refreshBoundingInfo({
+          applySkeleton: uU,
+          applyMorph: FU,
+          applyBakedVertexAnimation: !0,
+          updatePositionsArray: !1
+        }) : this.refreshBoundingInfo(uU, FU);
+        const UU = this.nD();
+        this.rawBoundingInfo = new gU.e(UU.minimum, UU.maximum)
+      }
+      const xU = this.nD(),
+        LU = this._thinInstanceDataStorage.matrixData;
+      if (0 === pU.length)
+        for (let tU = 0; tU < xU.boundingBox.vectors.length; ++tU) pU.push(xU.boundingBox.vectors[tU].clone());
+      tU.m.tL[0].xFU(Number.POSITIVE_INFINITY), tU.m.tL[1].xFU(Number.NEGATIVE_INFINITY);
+      for (let gU = 0; gU < this._thinInstanceDataStorage.instancesCount; ++gU) {
+        tU.e.FromArrayToRef(LU, 16 * gU, tU.m.Matrix[0]);
+        for (let UU = 0; UU < pU.length; ++UU) tU.p.TransformCoordinatesToRef(pU[UU], tU.m.Matrix[0], tU.m.tL[2]), tU.m.tL[0].minimizeInPlace(tU.m.tL[2]), tU.m.tL[1].maximizeInPlace(tU.m.tL[2])
+      }
+      xU.reConstruct(tU.m.tL[0], tU.m.tL[1]), this._updateBoundingInfo()
+    }, pU.e.prototype._thinInstanceRecreateBuffer = function(UU) {
+      let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      "matrix" === UU ? (this._thinInstanceDataStorage.matrixBuffer?.dispose(), this._thinInstanceDataStorage.matrixBuffer = this._thinInstanceCreateMatrixBuffer("world", this._thinInstanceDataStorage.matrixData, uU)) : "previousMatrix" === UU ? this._scene.needsPreviousWorldMatrices && (this._thinInstanceDataStorage.previousMatrixBuffer?.dispose(), this._thinInstanceDataStorage.previousMatrixBuffer = this._thinInstanceCreateMatrixBuffer("previousWorld", this._thinInstanceDataStorage.previousMatrixData ?? this._thinInstanceDataStorage.matrixData, uU)) : (UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind), this._userThinInstanceBuffersStorage.vertexBuffers[UU]?.dispose(), this._userThinInstanceBuffersStorage.vertexBuffers[UU] = new nU.n(this.uL(), this._userThinInstanceBuffersStorage.data[UU], UU, !uU, !1, this._userThinInstanceBuffersStorage.strides[UU], !0), this.setVerticesBuffer(this._userThinInstanceBuffersStorage.vertexBuffers[UU]))
+    }, pU.e.prototype._thinInstanceUpdateBufferSize = function(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      UU === nU.n.ColorKind && (UU = nU.n.ColorInstanceKind);
+      const FU = "matrix" === UU;
+      if (!FU && (!this._userThinInstanceBuffersStorage || !this._userThinInstanceBuffersStorage.strides[UU])) return;
+      const tU = FU ? 16 : this._userThinInstanceBuffersStorage.strides[UU],
+        aU = FU ? this._thinInstanceDataStorage.matrixBufferSize : this._userThinInstanceBuffersStorage.sizes[UU];
+      let gU = FU ? this._thinInstanceDataStorage.matrixData : this._userThinInstanceBuffersStorage.data[UU];
+      const pU = (this._thinInstanceDataStorage.instancesCount + uU) * tU;
+      let NU = aU;
+      for (; NU < pU;) NU *= 2;
+      if (!gU || aU != NU) {
+        if (gU) {
+          const UU = new Float32Array(NU);
+          UU.set(gU, 0), gU = UU
+        } else gU = new Float32Array(NU);
+        FU ? (this._thinInstanceDataStorage.matrixBuffer?.dispose(), this._thinInstanceDataStorage.matrixBuffer = this._thinInstanceCreateMatrixBuffer("world", gU, !1), this._thinInstanceDataStorage.matrixData = gU, this._thinInstanceDataStorage.matrixBufferSize = NU, this._scene.needsPreviousWorldMatrices && !this._thinInstanceDataStorage.previousMatrixData && (this._thinInstanceDataStorage.previousMatrixBuffer?.dispose(), this._thinInstanceDataStorage.previousMatrixBuffer = this._thinInstanceCreateMatrixBuffer("previousWorld", gU, !1))) : (this._userThinInstanceBuffersStorage.vertexBuffers[UU]?.dispose(), this._userThinInstanceBuffersStorage.data[UU] = gU, this._userThinInstanceBuffersStorage.sizes[UU] = NU, this._userThinInstanceBuffersStorage.vertexBuffers[UU] = new nU.n(this.uL(), gU, UU, !0, !1, tU, !0), this.setVerticesBuffer(this._userThinInstanceBuffersStorage.vertexBuffers[UU]))
+      }
+    }, pU.e.prototype._thinInstanceInitializeUserStorage = function() {
+      this._userThinInstanceBuffersStorage || (this._userThinInstanceBuffersStorage = {
+        data: {},
+        sizes: {},
+        vertexBuffers: {},
+        strides: {}
       })
-    }
-    Object.create;
-    Object.create;
+    }, pU.e.prototype._disposeThinInstanceSpecificData = function() {
+      this._thinInstanceDataStorage?.matrixBuffer && (this._thinInstanceDataStorage.matrixBuffer.dispose(), this._thinInstanceDataStorage.matrixBuffer = null), this._thinInstanceDataStorage?.previousMatrixBuffer && (this._thinInstanceDataStorage.previousMatrixBuffer.dispose(), this._thinInstanceDataStorage.previousMatrixBuffer = null)
+    })
+  },
+  44219: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => qU,
+      e: () => LU
+    });
+    var tU, aU, gU, pU, nU = FU(43768),
+      NU = FU(43775),
+      dU = FU(43795),
+      AU = FU(40427),
+      oU = FU(40401),
+      WU = FU(43979),
+      KU = FU(40440),
+      xU = FU(43658);
+    let LU = (() => {
+      var UU;
+      let uU, FU, tU, aU, gU, pU, KU, xU, LU, eU = WU.b,
+        bU = [],
+        qU = [],
+        CU = [],
+        vU = [],
+        iU = [],
+        sU = [],
+        GU = [],
+        PU = [],
+        hU = [],
+        EU = [],
+        yU = [],
+        cU = [],
+        zU = [],
+        JU = [],
+        SU = [],
+        ZU = [],
+        jU = [],
+        QU = [];
+      return UU = class extends eU {
+        get billboardMode() {
+          return this._billboardMode
+        }
+        set billboardMode(uU) {
+          this._billboardMode !== uU && (this._billboardMode = uU, this._cache.useBillboardPosition = 0 !== (this._billboardMode & UU.BILLBOARDMODE_USE_POSITION))
+        }
+        get infiniteDistance() {
+          return this._infiniteDistance
+        }
+        set infiniteDistance(UU) {
+          this._infiniteDistance !== UU && (this._infiniteDistance = UU)
+        }
+        constructor(uU) {
+          let FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+          super(uU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, !1), this._forward = new oU.p(0, 0, 1), this._up = new oU.p(0, 1, 0), this._right = new oU.p(1, 0, 0), this._position = (0, nU.l)(this, bU, oU.p.Zero()), this._rotation = ((0, nU.l)(this, qU), (0, nU.l)(this, CU, oU.p.Zero())), this._rotationQuaternion = ((0, nU.l)(this, vU), (0, nU.l)(this, iU, null)), this._scaling = ((0, nU.l)(this, sU), (0, nU.l)(this, GU, oU.p.One())), this._transformToBoneReferal = ((0, nU.l)(this, PU), null), this._isAbsoluteSynced = !1, this._billboardMode = (0, nU.l)(this, hU, UU.BILLBOARDMODE_NONE), this.scalingDeterminant = ((0, nU.l)(this, EU), (0, nU.l)(this, yU, 1)), this._infiniteDistance = ((0, nU.l)(this, cU), (0, nU.l)(this, zU, !1)), this.ignoreNonUniformScaling = ((0, nU.l)(this, JU), (0, nU.l)(this, SU, !1)), this.reIntegrateRotationIntoRotationQuaternion = ((0, nU.l)(this, ZU), (0, nU.l)(this, jU, !1)), this._poseMatrix = ((0, nU.l)(this, QU), null), this._localMatrix = oU.e.Zero(), this._usePivotMatrix = !1, this._absolutePosition = oU.p.Zero(), this._absoluteScaling = oU.p.Zero(), this._absoluteRotationQuaternion = oU.h.Identity(), this._pivotMatrix = oU.e.Identity(), this._postMultiplyPivotMatrix = !1, this._isWorldMatrixFrozen = !1, this._indexInSceneTransformNodesArray = -1, this.onAfterWorldMatrixUpdateObservable = new AU.c, this._nonUniformScaling = !1, FU && this.vY().addTransformNode(this)
+        }
+        getClassName() {
+          return "TransformNode"
+        }
+        get position() {
+          return this._position
+        }
+        set position(UU) {
+          this._position = UU, this._markAsDirtyInternal()
+        }
+        isUsingPivotMatrix() {
+          return this._usePivotMatrix
+        }
+        isUsingPostMultiplyPivotMatrix() {
+          return this._postMultiplyPivotMatrix
+        }
+        get rotation() {
+          return this._rotation
+        }
+        set rotation(UU) {
+          this._rotation = UU, this._rotationQuaternion = null, this._markAsDirtyInternal()
+        }
+        get Qo() {
+          return this._scaling
+        }
+        set Qo(UU) {
+          this._scaling = UU, this._markAsDirtyInternal()
+        }
+        get rotationQuaternion() {
+          return this._rotationQuaternion
+        }
+        set rotationQuaternion(UU) {
+          this._rotationQuaternion = UU, UU && this._rotation.xFU(0), this._markAsDirtyInternal()
+        }
+        _markAsDirtyInternal() {
+          this._isDirty || (this._isDirty = !0, this.customMarkAsDirty && this.customMarkAsDirty())
+        }
+        get forward() {
+          return oU.p.TransformNormalFromFloatsToRef(0, 0, this.vY().useRightHandedSystem ? -1 : 1, this.getWorldMatrix(), this._forward), this._forward.normalize()
+        }
+        get up() {
+          return oU.p.TransformNormalFromFloatsToRef(0, 1, 0, this.getWorldMatrix(), this._up), this._up.normalize()
+        }
+        get right() {
+          return oU.p.TransformNormalFromFloatsToRef(this.vY().useRightHandedSystem ? -1 : 1, 0, 0, this.getWorldMatrix(), this._right), this._right.normalize()
+        }
+        updatePoseMatrix(UU) {
+          return this._poseMatrix ? (this._poseMatrix.XM(UU), this) : (this._poseMatrix = UU.clone(), this)
+        }
+        getPoseMatrix() {
+          return this._poseMatrix || (this._poseMatrix = oU.e.Identity()), this._poseMatrix
+        }
+        _isSynchronized() {
+          const uU = this._cache;
+          return this._billboardMode === uU.billboardMode && this._billboardMode === UU.BILLBOARDMODE_NONE && (!uU.pivotMatrixUpdated && (!this._infiniteDistance && (!this._position._isDirty && (!this._scaling._isDirty && !(this._rotationQuaternion && this._rotationQuaternion._isDirty || this._rotation._isDirty)))))
+        }
+        _initCache() {
+          super._initCache();
+          const UU = this._cache;
+          UU.localMatrixUpdated = !1, UU.billboardMode = -1, UU.infiniteDistance = !1, UU.useBillboardPosition = !1
+        }
+        get absolutePosition() {
+          return this.getAbsolutePosition()
+        }
+        get absoluteScaling() {
+          return this._syncAbsoluteScalingAndRotation(), this._absoluteScaling
+        }
+        get absoluteRotationQuaternion() {
+          return this._syncAbsoluteScalingAndRotation(), this._absoluteRotationQuaternion
+        }
+        setPreTransformMatrix(UU) {
+          return this.setPivotMatrix(UU, !1)
+        }
+        setPivotMatrix(UU) {
+          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          return this._pivotMatrix.XM(UU), this._usePivotMatrix = !this._pivotMatrix.isIdentity(), this._cache.pivotMatrixUpdated = !0, this._postMultiplyPivotMatrix = uU, this._postMultiplyPivotMatrix && (this._pivotMatrixInverse ? this._pivotMatrix.invertToRef(this._pivotMatrixInverse) : this._pivotMatrixInverse = oU.e.Invert(this._pivotMatrix)), this
+        }
+        getPivotMatrix() {
+          return this._pivotMatrix
+        }
+        instantiateHierarchy() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+            uU = arguments.length > 1 ? arguments[1] : void 0,
+            FU = arguments.length > 2 ? arguments[2] : void 0;
+          const tU = this.clone("Clone of " + (this.name || this.id), UU || this.parent, !0);
+          tU && FU && FU(this, tU);
+          for (const aU of this.getChildTransformNodes(!0)) aU.instantiateHierarchy(tU, uU, FU);
+          return tU
+        }
+        fY() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return UU ? arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (this._rotation.xFU(0), this._rotationQuaternion = this._rotationQuaternion || oU.h.Identity(), UU.decompose(this._scaling, this._rotationQuaternion, this._position), this.computeWorldMatrix(!0)) : (this._worldMatrix = UU, this._absolutePosition.lFU(this._worldMatrix.m[12], this._worldMatrix.m[13], this._worldMatrix.m[14]), this._afterComputeWorldMatrix()) : (this._isWorldMatrixFrozen = !1, this.computeWorldMatrix(!0)), this._isDirty = !1, this._isWorldMatrixFrozen = !0, this
+        }
+        unfreezeWorldMatrix() {
+          return this._isWorldMatrixFrozen = !1, this.computeWorldMatrix(!0), this
+        }
+        get OdU() {
+          return this._isWorldMatrixFrozen
+        }
+        getAbsolutePosition() {
+          return this.computeWorldMatrix(), this._absolutePosition
+        }
+        setAbsolutePosition(UU) {
+          if (!UU) return this;
+          let uU, FU, tU;
+          if (void 0 === UU.x) {
+            if (arguments.length < 3) return this;
+            uU = arguments[0], FU = arguments[1], tU = arguments[2]
+          } else uU = UU.x, FU = UU.y, tU = UU.z;
+          if (this.parent) {
+            const UU = oU.m.Matrix[0];
+            this.parent.getWorldMatrix().invertToRef(UU), oU.p.TransformCoordinatesFromFloatsToRef(uU, FU, tU, UU, this.position)
+          } else this.position.x = uU, this.position.y = FU, this.position.z = tU;
+          return this._absolutePosition.XM(UU), this
+        }
+        setPositionWithLocalVector(UU) {
+          return this.computeWorldMatrix(), this.position = oU.p.TransformNormal(UU, this._localMatrix), this
+        }
+        getPositionExpressedInLocalSpace() {
+          this.computeWorldMatrix();
+          const UU = oU.m.Matrix[0];
+          return this._localMatrix.invertToRef(UU), oU.p.TransformNormal(this.position, UU)
+        }
+        locallyTranslate(UU) {
+          return this.computeWorldMatrix(!0), this.position = oU.p.TransformCoordinates(UU, this._localMatrix), this
+        }
+        lookAt(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+            aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+            gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+          const pU = UU._LookAtVectorCache,
+            nU = 0 === gU ? this.position : this.getAbsolutePosition();
+          if (uU.subtractToRef(nU, pU), this.setDirection(pU, FU, tU, aU), 1 === gU && this.parent)
+            if (this.rotationQuaternion) {
+              const UU = oU.m.Matrix[0];
+              this.rotationQuaternion.toRotationMatrix(UU);
+              const uU = oU.m.Matrix[1];
+              this.parent.getWorldMatrix().getRotationMatrixToRef(uU), uU.invert(), UU.multiplyToRef(uU, UU), this.rotationQuaternion.fromRotationMatrix(UU)
+            } else {
+              const UU = oU.m.Quaternion[0];
+              oU.h.FromEulerVectorToRef(this.rotation, UU);
+              const uU = oU.m.Matrix[0];
+              UU.toRotationMatrix(uU);
+              const FU = oU.m.Matrix[1];
+              this.parent.getWorldMatrix().getRotationMatrixToRef(FU), FU.invert(), uU.multiplyToRef(FU, uU), UU.fromRotationMatrix(uU), UU.toEulerAnglesToRef(this.rotation)
+            } return this
+        }
+        YUU(UU) {
+          const uU = oU.p.Zero();
+          return this.getDirectionToRef(UU, uU), uU
+        }
+        getDirectionToRef(UU, uU) {
+          return oU.p.TransformNormalToRef(UU, this.getWorldMatrix(), uU), this
+        }
+        setDirection(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+            tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          const aU = -Math.atan2(UU.z, UU.x) + Math.PI / 2,
+            gU = Math.sqrt(UU.x * UU.x + UU.z * UU.z),
+            pU = -Math.atan2(UU.y, gU);
+          return this.rotationQuaternion ? oU.h.RotationYawPitchRollToRef(aU + uU, pU + FU, tU, this.rotationQuaternion) : (this.rotation.x = pU + FU, this.rotation.y = aU + uU, this.rotation.z = tU), this
+        }
+        setPivotPoint(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          0 == this.vY().getRenderId() && this.computeWorldMatrix(!0);
+          const FU = this.getWorldMatrix();
+          if (1 == uU) {
+            const uU = oU.m.Matrix[0];
+            FU.invertToRef(uU), UU = oU.p.TransformCoordinates(UU, uU)
+          }
+          return this.setPivotMatrix(oU.e.Translation(-UU.x, -UU.y, -UU.z), !0)
+        }
+        getPivotPoint() {
+          const UU = oU.p.Zero();
+          return this.getPivotPointToRef(UU), UU
+        }
+        getPivotPointToRef(UU) {
+          return UU.x = -this._pivotMatrix.m[12], UU.y = -this._pivotMatrix.m[13], UU.z = -this._pivotMatrix.m[14], this
+        }
+        getAbsolutePivotPoint() {
+          const UU = oU.p.Zero();
+          return this.getAbsolutePivotPointToRef(UU), UU
+        }
+        getAbsolutePivotPointToRef(UU) {
+          return this.getPivotPointToRef(UU), oU.p.TransformCoordinatesToRef(UU, this.getWorldMatrix(), UU), this
+        }
+        SaU(UU) {
+          if (this._isDirty) return this;
+          if (this._children)
+            for (const uU of this._children) uU.SaU(UU);
+          return super.SaU(UU)
+        }
+        setParent(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            tU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          if (!uU && !this.parent) return this;
+          const aU = oU.m.Quaternion[0],
+            gU = oU.m.tL[0],
+            pU = oU.m.tL[1],
+            nU = oU.m.Matrix[1];
+          oU.e.IdentityToRef(nU);
+          const NU = oU.m.Matrix[0];
+          this.computeWorldMatrix(!0);
+          let dU = this.rotationQuaternion;
+          return dU || (dU = UU._TmpRotation, oU.h.RotationYawPitchRollToRef(this._rotation.y, this._rotation.x, this._rotation.z, dU)), oU.e.ComposeToRef(this.Qo, dU, this.position, NU), this.parent && NU.multiplyToRef(this.parent.computeWorldMatrix(!0), NU), uU && (uU.computeWorldMatrix(!0).invertToRef(nU), NU.multiplyToRef(nU, NU)), NU.decompose(pU, aU, gU, FU ? this : void 0), this.rotationQuaternion ? this.rotationQuaternion.XM(aU) : aU.toEulerAnglesToRef(this.rotation), this.Qo.XM(pU), this.position.XM(gU), this.parent = uU, tU && this.setPivotMatrix(oU.e.Identity()), this
+        }
+        addChild(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return UU.setParent(this, uU), this
+        }
+        removeChild(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return UU.parent !== this || UU.setParent(null, uU), this
+        }
+        get nonUniformScaling() {
+          return this._nonUniformScaling
+        }
+        _updateNonUniformScalingState(UU) {
+          return this._nonUniformScaling !== UU && (this._nonUniformScaling = UU, !0)
+        }
+        attachToBone(UU, uU) {
+          return this._currentParentWhenAttachingToBone = this.parent, this._transformToBoneReferal = uU, this.parent = UU, UU.getSkeleton().prepare(!0), UU.getFinalMatrix().determinant() < 0 && (this.scalingDeterminant *= -1), this
+        }
+        detachFromBone() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          return this.parent ? (this.parent.getWorldMatrix().determinant() < 0 && (this.scalingDeterminant *= -1), this._transformToBoneReferal = null, this.parent = UU ? this._currentParentWhenAttachingToBone : null, this) : (UU && (this.parent = this._currentParentWhenAttachingToBone), this)
+        }
+        rotate(uU, FU, tU) {
+          let aU;
+          if (uU.normalize(), this.rotationQuaternion || (this.rotationQuaternion = this.rotation.toQuaternion(), this.rotation.xFU(0)), tU && 0 !== tU) {
+            if (this.parent) {
+              const UU = this.parent.getWorldMatrix(),
+                tU = oU.m.Matrix[0];
+              UU.invertToRef(tU), uU = oU.p.TransformNormal(uU, tU), UU.determinant() < 0 && (FU *= -1)
+            }
+            aU = oU.h.RotationAxisToRef(uU, FU, UU._RotationAxisCache), aU.multiplyToRef(this.rotationQuaternion, this.rotationQuaternion)
+          } else aU = oU.h.RotationAxisToRef(uU, FU, UU._RotationAxisCache), this.rotationQuaternion.multiplyToRef(aU, this.rotationQuaternion);
+          return this
+        }
+        rotateAround(UU, uU, FU) {
+          uU.normalize(), this.rotationQuaternion || (this.rotationQuaternion = oU.h.RotationYawPitchRoll(this.rotation.y, this.rotation.x, this.rotation.z), this.rotation.xFU(0));
+          const tU = oU.m.tL[0],
+            aU = oU.m.tL[1],
+            gU = oU.m.tL[2],
+            pU = oU.m.Quaternion[0],
+            nU = oU.m.Matrix[0],
+            NU = oU.m.Matrix[1],
+            dU = oU.m.Matrix[2],
+            AU = oU.m.Matrix[3];
+          return UU.subtractToRef(this.position, tU), oU.e.TranslationToRef(tU.x, tU.y, tU.z, nU), oU.e.TranslationToRef(-tU.x, -tU.y, -tU.z, NU), oU.e.RotationAxisToRef(uU, FU, dU), NU.multiplyToRef(dU, AU), AU.multiplyToRef(nU, AU), AU.decompose(aU, pU, gU), this.position.addInPlace(gU), pU.multiplyToRef(this.rotationQuaternion, this.rotationQuaternion), this
+        }
+        translate(UU, uU, FU) {
+          const tU = UU.scale(uU);
+          if (FU && 0 !== FU) this.setAbsolutePosition(this.getAbsolutePosition().add(tU));
+          else {
+            const UU = this.getPositionExpressedInLocalSpace().add(tU);
+            this.setPositionWithLocalVector(UU)
+          }
+          return this
+        }
+        addRotation(UU, uU, FU) {
+          let tU;
+          this.rotationQuaternion ? tU = this.rotationQuaternion : (tU = oU.m.Quaternion[1], oU.h.RotationYawPitchRollToRef(this.rotation.y, this.rotation.x, this.rotation.z, tU));
+          const aU = oU.m.Quaternion[0];
+          return oU.h.RotationYawPitchRollToRef(uU, UU, FU, aU), tU.multiplyInPlace(aU), this.rotationQuaternion || tU.toEulerAnglesToRef(this.rotation), this
+        }
+        _getEffectiveParent() {
+          return this.parent
+        }
+        isWorldMatrixCameraDependent() {
+          return this._infiniteDistance && !this.parent || this._billboardMode !== UU.BILLBOARDMODE_NONE
+        }
+        computeWorldMatrix() {
+          let uU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+            FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (this._isWorldMatrixFrozen && !this._isDirty) return this._worldMatrix;
+          const tU = this.vY().getRenderId();
+          if (!this._isDirty && !uU && (this._currentRenderId === tU || this.isSynchronized())) return this._currentRenderId = tU, this._worldMatrix;
+          FU = FU || this.vY().activeCamera, this._updateCache();
+          const aU = this._cache;
+          aU.pivotMatrixUpdated = !1, aU.billboardMode = this.billboardMode, aU.infiniteDistance = this.infiniteDistance, aU.parent = this._parentNode, this._currentRenderId = tU, this._childUpdateId += 1, this._isDirty = !1, this._position._isDirty = !1, this._rotation._isDirty = !1, this._scaling._isDirty = !1;
+          const gU = this._getEffectiveParent(),
+            pU = UU._TmpScaling;
+          let nU, NU = this._position;
+          if (this._infiniteDistance && !this.parent && FU) {
+            const uU = FU.getWorldMatrix().m;
+            NU = UU._TmpTranslation, NU.lFU(this._position.x + uU[12], this._position.y + uU[13], this._position.z + uU[14])
+          }
+          if (pU.lFU(this._scaling.x * this.scalingDeterminant, this._scaling.y * this.scalingDeterminant, this._scaling.z * this.scalingDeterminant), this._rotationQuaternion) {
+            if (this._rotationQuaternion._isDirty = !1, nU = this._rotationQuaternion, this.reIntegrateRotationIntoRotationQuaternion) {
+              this.rotation.lengthSquared() && (this._rotationQuaternion.multiplyInPlace(oU.h.RotationYawPitchRoll(this._rotation.y, this._rotation.x, this._rotation.z)), this._rotation.lFU(0, 0, 0))
+            }
+          } else nU = UU._TmpRotation, oU.h.RotationYawPitchRollToRef(this._rotation.y, this._rotation.x, this._rotation.z, nU);
+          if (this._usePivotMatrix) {
+            const UU = oU.m.Matrix[1];
+            oU.e.ScalingToRef(pU.x, pU.y, pU.z, UU);
+            const uU = oU.m.Matrix[0];
+            nU.toRotationMatrix(uU), this._pivotMatrix.multiplyToRef(UU, oU.m.Matrix[4]), oU.m.Matrix[4].multiplyToRef(uU, this._localMatrix), this._postMultiplyPivotMatrix && this._localMatrix.multiplyToRef(this._pivotMatrixInverse, this._localMatrix), this._localMatrix.addTranslationFromFloats(NU.x, NU.y, NU.z)
+          } else oU.e.ComposeToRef(pU, nU, NU, this._localMatrix);
+          if (gU && gU.getWorldMatrix) {
+            if (uU && gU.computeWorldMatrix(uU), this.billboardMode) {
+              if (this._transformToBoneReferal) {
+                const UU = this.parent;
+                UU.getSkeleton().prepare(), UU.getFinalMatrix().multiplyToRef(this._transformToBoneReferal.getWorldMatrix(), oU.m.Matrix[7])
+              } else oU.m.Matrix[7].XM(gU.getWorldMatrix());
+              const uU = oU.m.tL[5],
+                FU = oU.m.tL[6],
+                tU = oU.m.Quaternion[0];
+              oU.m.Matrix[7].decompose(FU, tU, uU), oU.e.ScalingToRef(FU.x, FU.y, FU.z, oU.m.Matrix[7]), oU.m.Matrix[7].setTranslation(uU), UU.BillboardUseParentOrientation && (this._position.applyRotationQuaternionToRef(tU, uU), this._localMatrix.setTranslation(uU)), this._localMatrix.multiplyToRef(oU.m.Matrix[7], this._worldMatrix)
+            } else if (this._transformToBoneReferal) {
+              const UU = this.parent;
+              UU.getSkeleton().prepare(), this._localMatrix.multiplyToRef(UU.getFinalMatrix(), oU.m.Matrix[6]), oU.m.Matrix[6].multiplyToRef(this._transformToBoneReferal.getWorldMatrix(), this._worldMatrix)
+            } else this._localMatrix.multiplyToRef(gU.getWorldMatrix(), this._worldMatrix);
+            this._markSyncedWithParent()
+          } else this._worldMatrix.XM(this._localMatrix);
+          if (FU && this.billboardMode)
+            if (aU.useBillboardPosition) {
+              const uU = oU.m.tL[0];
+              this._worldMatrix.getTranslationToRef(uU);
+              const tU = FU.globalPosition;
+              this._worldMatrix.invertToRef(oU.m.Matrix[1]);
+              const aU = oU.m.tL[1];
+              oU.p.TransformCoordinatesToRef(tU, oU.m.Matrix[1], aU), aU.normalize();
+              const gU = -Math.atan2(aU.z, aU.x) + Math.PI / 2,
+                pU = Math.sqrt(aU.x * aU.x + aU.z * aU.z),
+                nU = -Math.atan2(aU.y, pU);
+              if (oU.h.RotationYawPitchRollToRef(gU, nU, 0, oU.m.Quaternion[0]), (this.billboardMode & UU.BILLBOARDMODE_ALL) !== UU.BILLBOARDMODE_ALL) {
+                const uU = oU.m.tL[1];
+                oU.m.Quaternion[0].toEulerAnglesToRef(uU), (this.billboardMode & UU.BILLBOARDMODE_X) !== UU.BILLBOARDMODE_X && (uU.x = 0), (this.billboardMode & UU.BILLBOARDMODE_Y) !== UU.BILLBOARDMODE_Y && (uU.y = 0), (this.billboardMode & UU.BILLBOARDMODE_Z) !== UU.BILLBOARDMODE_Z && (uU.z = 0), oU.e.RotationYawPitchRollToRef(uU.y, uU.x, uU.z, oU.m.Matrix[0])
+              } else oU.e.FromQuaternionToRef(oU.m.Quaternion[0], oU.m.Matrix[0]);
+              this._worldMatrix.setTranslationFromFloats(0, 0, 0), this._worldMatrix.multiplyToRef(oU.m.Matrix[0], this._worldMatrix), this._worldMatrix.setTranslation(oU.m.tL[0])
+            } else {
+              const uU = oU.m.tL[0];
+              this._worldMatrix.getTranslationToRef(uU), oU.m.Matrix[1].XM(FU.getViewMatrix());
+              const tU = this.vY().useRightHandedSystem;
+              if (tU && oU.m.Matrix[1].multiplyToRef(UU._TmpRHRestore, oU.m.Matrix[1]), oU.m.Matrix[1].setTranslationFromFloats(0, 0, 0), oU.m.Matrix[1].invertToRef(oU.m.Matrix[0]), (this.billboardMode & UU.BILLBOARDMODE_ALL) !== UU.BILLBOARDMODE_ALL) {
+                oU.m.Matrix[0].decompose(void 0, oU.m.Quaternion[0], void 0);
+                const uU = oU.m.tL[1];
+                oU.m.Quaternion[0].toEulerAnglesToRef(uU), (this.billboardMode & UU.BILLBOARDMODE_X) !== UU.BILLBOARDMODE_X && (uU.x = 0), (this.billboardMode & UU.BILLBOARDMODE_Y) !== UU.BILLBOARDMODE_Y && (uU.y = 0), (this.billboardMode & UU.BILLBOARDMODE_Z) !== UU.BILLBOARDMODE_Z && (uU.z = 0), tU && (uU.y += Math.PI), oU.e.RotationYawPitchRollToRef(uU.y, uU.x, uU.z, oU.m.Matrix[0])
+              }
+              this._worldMatrix.setTranslationFromFloats(0, 0, 0), this._worldMatrix.multiplyToRef(oU.m.Matrix[0], this._worldMatrix), this._worldMatrix.setTranslation(oU.m.tL[0])
+            } return this.ignoreNonUniformScaling ? this._updateNonUniformScalingState(!1) : this._scaling.isNonUniformWithinEpsilon(1e-6) ? this._updateNonUniformScalingState(!0) : gU && gU._nonUniformScaling ? this._updateNonUniformScalingState(gU._nonUniformScaling) : this._updateNonUniformScalingState(!1), this._afterComputeWorldMatrix(), this._absolutePosition.lFU(this._worldMatrix.m[12], this._worldMatrix.m[13], this._worldMatrix.m[14]), this._isAbsoluteSynced = !1, this.onAfterWorldMatrixUpdateObservable.notifyObservers(this), this._poseMatrix || (this._poseMatrix = oU.e.Invert(this._worldMatrix)), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix
+        }
+        resetLocalMatrix() {
+          let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          if (this.computeWorldMatrix(), UU) {
+            const UU = this.getChildren();
+            for (let uU = 0; uU < UU.length; ++uU) {
+              const FU = UU[uU];
+              if (FU) {
+                FU.computeWorldMatrix();
+                const UU = oU.m.Matrix[0];
+                FU._localMatrix.multiplyToRef(this._localMatrix, UU);
+                const uU = oU.m.Quaternion[0];
+                UU.decompose(FU.Qo, uU, FU.position), FU.rotationQuaternion ? FU.rotationQuaternion.XM(uU) : uU.toEulerAnglesToRef(FU.rotation)
+              }
+            }
+          }
+          this.Qo.lFU(1, 1, 1), this.position.lFU(0, 0, 0), this.rotation.lFU(0, 0, 0), this.rotationQuaternion && (this.rotationQuaternion = oU.h.Identity()), this._worldMatrix = oU.e.Identity()
+        }
+        _afterComputeWorldMatrix() {}
+        registerAfterWorldMatrixUpdate(UU) {
+          return this.onAfterWorldMatrixUpdateObservable.add(UU), this
+        }
+        unregisterAfterWorldMatrixUpdate(UU) {
+          return this.onAfterWorldMatrixUpdateObservable.removeCallback(UU), this
+        }
+        getPositionInCameraSpace() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return UU || (UU = this.vY().activeCamera), oU.p.TransformCoordinates(this.getAbsolutePosition(), UU.getViewMatrix())
+        }
+        getDistanceToCamera() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return UU || (UU = this.vY().activeCamera), this.getAbsolutePosition().subtract(UU.globalPosition).length()
+        }
+        clone(uU, FU, tU) {
+          const aU = dU.b.Clone((() => new UU(uU, this.vY())), this);
+          if (aU.name = uU, aU.id = uU, FU && (aU.parent = FU), !tU) {
+            const UU = this.getDescendants(!0);
+            for (let FU = 0; FU < UU.length; FU++) {
+              const tU = UU[FU];
+              tU.clone && tU.clone(uU + "." + tU.name, aU)
+            }
+          }
+          return aU
+        }
+        serialize(UU) {
+          const uU = dU.b.Serialize(this, UU);
+          return uU.type = this.getClassName(), uU.uniqueId = this.uniqueId, this.parent && this.parent._serializeAsParent(uU), uU.localMatrix = this.getPivotMatrix().opU(), uU.isEnabled = this.isEnabled(), this._isWorldMatrixFrozen && (uU.fY = !0), dU.b.AppendSerializedAnimations(this, uU), uU.Ie = this.serializeAnimationRanges(), uU
+        }
+        getChildTransformNodes(uU, FU) {
+          const tU = [];
+          return this._getDescendants(tU, uU, (uU => (!FU || FU(uU)) && uU instanceof UU)), tU
+        }
+        dispose(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this.vY().stopAnimation(this), this.vY().removeTransformNode(this), this._parentContainer) {
+            const UU = this._parentContainer.transformNodes.indexOf(this);
+            UU > -1 && this._parentContainer.transformNodes.splice(UU, 1), this._parentContainer = null
+          }
+          if (this.onAfterWorldMatrixUpdateObservable.clear(), UU) {
+            const UU = this.getChildTransformNodes(!0);
+            for (const uU of UU) uU.parent = null, uU.computeWorldMatrix(!0)
+          }
+          super.dispose(UU, uU)
+        }
+        normalizeToUnitCube() {
+          let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+            uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            FU = arguments.length > 2 ? arguments[2] : void 0,
+            tU = null,
+            aU = null;
+          uU && (this.rotationQuaternion ? (aU = this.rotationQuaternion.clone(), this.rotationQuaternion.lFU(0, 0, 0, 1)) : this.rotation && (tU = this.rotation.clone(), this.rotation.lFU(0, 0, 0)));
+          const gU = this.getHierarchyBoundingVectors(UU, FU),
+            pU = gU.max.subtract(gU.min),
+            nU = Math.max(pU.x, pU.y, pU.z);
+          if (0 === nU) return this;
+          const NU = 1 / nU;
+          return this.Qo.scaleInPlace(NU), uU && (this.rotationQuaternion && aU ? this.rotationQuaternion.XM(aU) : this.rotation && tU && this.rotation.XM(tU)), this
+        }
+        _syncAbsoluteScalingAndRotation() {
+          this._isAbsoluteSynced || (this._worldMatrix.decompose(this._absoluteScaling, this._absoluteRotationQuaternion), this._isAbsoluteSynced = !0)
+        }
+      }, (() => {
+        const dU = "function" === typeof Symbol && Symbol.metadata ? Object.create(eU[Symbol.metadata] ?? null) : void 0;
+        uU = [(0, NU.I)("position")], FU = [(0, NU.I)("rotation")], tU = [(0, NU.A)("rotationQuaternion")], aU = [(0, NU.I)("Qo")], gU = [(0, NU.K)("billboardMode")], pU = [(0, NU.K)()], KU = [(0, NU.K)("infiniteDistance")], xU = [(0, NU.K)()], LU = [(0, NU.K)()], (0, nU.j)(null, null, uU, {
+          kind: "field",
+          name: "_position",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_position" in UU,
+            get: UU => UU._position,
+            set: (UU, uU) => {
+              UU._position = uU
+            }
+          },
+          metadata: dU
+        }, bU, qU), (0, nU.j)(null, null, FU, {
+          kind: "field",
+          name: "_rotation",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_rotation" in UU,
+            get: UU => UU._rotation,
+            set: (UU, uU) => {
+              UU._rotation = uU
+            }
+          },
+          metadata: dU
+        }, CU, vU), (0, nU.j)(null, null, tU, {
+          kind: "field",
+          name: "_rotationQuaternion",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_rotationQuaternion" in UU,
+            get: UU => UU._rotationQuaternion,
+            set: (UU, uU) => {
+              UU._rotationQuaternion = uU
+            }
+          },
+          metadata: dU
+        }, iU, sU), (0, nU.j)(null, null, aU, {
+          kind: "field",
+          name: "_scaling",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_scaling" in UU,
+            get: UU => UU._scaling,
+            set: (UU, uU) => {
+              UU._scaling = uU
+            }
+          },
+          metadata: dU
+        }, GU, PU), (0, nU.j)(null, null, gU, {
+          kind: "field",
+          name: "_billboardMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_billboardMode" in UU,
+            get: UU => UU._billboardMode,
+            set: (UU, uU) => {
+              UU._billboardMode = uU
+            }
+          },
+          metadata: dU
+        }, hU, EU), (0, nU.j)(null, null, pU, {
+          kind: "field",
+          name: "scalingDeterminant",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "scalingDeterminant" in UU,
+            get: UU => UU.scalingDeterminant,
+            set: (UU, uU) => {
+              UU.scalingDeterminant = uU
+            }
+          },
+          metadata: dU
+        }, yU, cU), (0, nU.j)(null, null, KU, {
+          kind: "field",
+          name: "_infiniteDistance",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_infiniteDistance" in UU,
+            get: UU => UU._infiniteDistance,
+            set: (UU, uU) => {
+              UU._infiniteDistance = uU
+            }
+          },
+          metadata: dU
+        }, zU, JU), (0, nU.j)(null, null, xU, {
+          kind: "field",
+          name: "ignoreNonUniformScaling",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "ignoreNonUniformScaling" in UU,
+            get: UU => UU.ignoreNonUniformScaling,
+            set: (UU, uU) => {
+              UU.ignoreNonUniformScaling = uU
+            }
+          },
+          metadata: dU
+        }, SU, ZU), (0, nU.j)(null, null, LU, {
+          kind: "field",
+          name: "reIntegrateRotationIntoRotationQuaternion",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "reIntegrateRotationIntoRotationQuaternion" in UU,
+            get: UU => UU.reIntegrateRotationIntoRotationQuaternion,
+            set: (UU, uU) => {
+              UU.reIntegrateRotationIntoRotationQuaternion = uU
+            }
+          },
+          metadata: dU
+        }, jU, QU), dU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: dU
+        })
+      })(), UU.BILLBOARDMODE_NONE = 0, UU.BILLBOARDMODE_X = 1, UU.BILLBOARDMODE_Y = 2, UU.BILLBOARDMODE_Z = 4, UU.BILLBOARDMODE_ALL = 7, UU.BILLBOARDMODE_USE_POSITION = 128, UU.BillboardUseParentOrientation = !1, UU._TmpRotation = oU.h.Zero(), UU._TmpScaling = oU.p.Zero(), UU._TmpTranslation = oU.p.Zero(), UU._TmpRHRestore = oU.e.Scaling(1, 1, -1), UU._LookAtVectorCache = new oU.p(0, 0, 0), UU._RotationAxisCache = new oU.h, UU
+    })();
 
-    function VU(UU, oU, yU, qU) {
-      if ("a" === yU && !qU) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof oU ? UU !== oU || !qU : !oU.has(UU)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === yU ? qU : "a" === yU ? qU.call(UU) : qU ? qU.value : oU.get(UU)
+    function eU(UU, uU, FU) {
+      const tU = dU.b.Parse((() => new LU(UU.name, uU)), UU, uU, FU);
+      if (UU.localMatrix ? tU.setPreTransformMatrix(oU.e.FromArray(UU.localMatrix)) : UU.pivotMatrix && tU.setPivotMatrix(oU.e.FromArray(UU.pivotMatrix)), tU.QG(UU.isEnabled), tU._waitingParsedUniqueId = UU.uniqueId, void 0 !== UU.parentId && (tU._waitingParentId = UU.parentId), void 0 !== UU.parentInstanceIndex && (tU._waitingParentInstanceIndex = UU.parentInstanceIndex), UU.fY && (tU._waitingFreezeWorldMatrix = UU.fY), UU.animations) {
+        for (let uU = 0; uU < UU.animations.length; uU++) {
+          const FU = UU.animations[uU],
+            aU = (0, KU.c)("BABYLON.Animation");
+          aU && tU.animations.push(aU.Parse(FU))
+        }
+        WU.b.ParseAnimationRanges(tU, UU, uU)
+      }
+      return UU.autoAnimate && uU.beginAnimation(tU, UU.autoAnimateFrom, UU.autoAnimateTo, UU.autoAnimateLoop, UU.autoAnimateSpeed || 1), tU
+    }
+    let bU = !1;
+
+    function qU() {
+      bU || (bU = !0, LU.Parse = eU)
+    }(tU = LU.prototype).I6 ?? (tU.I6 = (0, xU.g)("TransformNode", "I6")), (aU = LU.prototype).applyImpulse ?? (aU.applyImpulse = (0, xU.g)("TransformNode", "applyImpulse")), (gU = LU.prototype).applyAngularImpulse ?? (gU.applyAngularImpulse = (0, xU.g)("TransformNode", "applyAngularImpulse")), (pU = LU.prototype).applyTorque ?? (pU.applyTorque = (0, xU.g)("TransformNode", "applyTorque")), Object.getOwnPropertyDescriptor(LU.prototype, "physicsBody") || Object.defineProperty(LU.prototype, "physicsBody", (0, xU.c)("TransformNode", "physicsBody"))
+  },
+  44185: (UU, uU, FU) => {
+    function tU(UU, uU, FU) {
+      try {
+        const tU = UU.next();
+        tU.done ? uU(tU) : tU.value ? tU.value.then((() => {
+          tU.value = void 0, uU(tU)
+        }), FU) : uU(tU)
+      } catch (tU) {
+        FU(tU)
+      }
     }
 
-    function kU(UU, oU, yU, qU, RU) {
-      if ("m" === qU) throw new TypeError("Private method is not writable");
-      if ("a" === qU && !RU) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof oU ? UU !== oU || !RU : !oU.has(UU)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === qU ? RU.call(UU, yU) : RU ? RU.value = yU : oU.set(UU, yU), yU
+    function aU() {
+      let UU, uU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 25;
+      return (FU, aU, gU) => {
+        const pU = performance.now();
+        void 0 === UU || pU - UU > uU ? (UU = pU, setTimeout((() => {
+          tU(FU, aU, gU)
+        }), 0)) : tU(FU, aU, gU)
+      }
     }
-    "function" === typeof SuppressedError && SuppressedError
+
+    function gU(UU, uU, FU, tU, aU) {
+      const gU = () => {
+        let pU;
+        const nU = UU => {
+          UU.done ? FU(UU.value) : void 0 === pU ? pU = !0 : gU()
+        };
+        do {
+          pU = void 0, aU && aU.aborted ? tU(new Error("Aborted")) : uU(UU, nU, tU), void 0 === pU && (pU = !1)
+        } while (pU)
+      };
+      gU()
+    }
+
+    function pU(UU, uU) {
+      let FU;
+      return gU(UU, tU, (UU => FU = UU), (UU => {
+        throw UU
+      }), uU), FU
+    }
+    async function nU(UU, uU, FU) {
+      return await new Promise(((tU, aU) => {
+        gU(UU, uU, tU, aU, FU)
+      }))
+    }
+
+    function NU(UU, uU) {
+      return function() {
+        return pU(UU(...arguments), uU)
+      }
+    }
+    FU.d(uU, {
+      c: () => aU,
+      g: () => NU,
+      i: () => nU,
+      l: () => pU
+    })
   }
 };
 Object.freeze(modules);

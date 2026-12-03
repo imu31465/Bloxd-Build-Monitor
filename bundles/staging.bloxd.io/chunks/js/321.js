@@ -1,2239 +1,883 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  44446: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => LU
+  44027: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => WU
     });
-    var qU = yU(43384),
-      RU = yU(43388),
-      DU = yU(40003),
-      VU = yU(39975),
-      kU = yU(40012),
-      MU = yU(43595),
-      ZU = yU(43778),
-      nU = yU(43555),
-      TU = yU(43290),
-      hU = yU(39979);
-    class PU {
-      constructor() {
-        this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
-      }
-      get name() {
-        return "AutoRotation"
-      }
-      set zoomStopsAnimation(UU) {
-        this._zoomStopsAnimation = UU
-      }
-      get zoomStopsAnimation() {
-        return this._zoomStopsAnimation
-      }
-      set idleRotationSpeed(UU) {
-        this._idleRotationSpeed = UU
-      }
-      get idleRotationSpeed() {
-        return this._idleRotationSpeed
-      }
-      set idleRotationWaitTime(UU) {
-        this._idleRotationWaitTime = UU
-      }
-      get idleRotationWaitTime() {
-        return this._idleRotationWaitTime
-      }
-      set idleRotationSpinupTime(UU) {
-        this._idleRotationSpinupTime = UU
-      }
-      get idleRotationSpinupTime() {
-        return this._idleRotationSpinupTime
-      }
-      get rotationInProgress() {
-        return Math.abs(this._cameraRotationSpeed) > 0
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(UU) {
-        this._attachedCamera = UU;
-        const oU = this._attachedCamera.iW();
-        this._onPrePointerObservableObserver = oU.onPrePointerObservable.add((UU => {
-          UU.type !== nU.b.POINTERDOWN ? UU.type === nU.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = UU.onAfterCheckInputsObservable.add((() => {
-          if (this._reachTargetAlpha()) return;
-          const UU = TU.d.Now;
-          let oU = 0;
-          null != this._lastFrameTime && (oU = UU - this._lastFrameTime), this._lastFrameTime = UU, this._applyUserInteraction();
-          const yU = UU - this._lastInteractionTime - this._idleRotationWaitTime,
-            qU = Math.max(Math.min(yU / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * qU, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (oU / 1e3))
-        }))
-      }
-      detach() {
-        if (!this._attachedCamera) return;
-        const UU = this._attachedCamera.iW();
-        this._onPrePointerObservableObserver && UU.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
-      }
-      resetLastInteractionTime(UU) {
-        this._lastInteractionTime = UU ?? TU.d.Now
-      }
-      _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < hU.b
-      }
-      _userIsZooming() {
-        return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
-      }
-      _shouldAnimationStopForInteraction() {
-        if (!this._attachedCamera) return !1;
-        let UU = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (UU = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? UU : this._userIsZooming()
-      }
-      _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = TU.d.Now)
-      }
-      _userIsMoving() {
-        return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
-      }
-    }
-    yU(44455);
-    class pU {
-      constructor() {
-        this._easingMode = pU.EASINGMODE_EASEIN
-      }
-      setEasingMode(UU) {
-        const oU = Math.min(Math.max(UU, 0), 2);
-        this._easingMode = oU
-      }
-      getEasingMode() {
-        return this._easingMode
-      }
-      easeInCore(UU) {
-        throw new Error("You must implement this method")
-      }
-      ease(UU) {
-        switch (this._easingMode) {
-          case pU.EASINGMODE_EASEIN:
-            return this.easeInCore(UU);
-          case pU.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - UU)
-        }
-        return UU >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - UU))) + .5 : .5 * this.easeInCore(2 * UU)
-      }
-    }
-    pU.EASINGMODE_EASEIN = 0, pU.EASINGMODE_EASEOUT = 1, pU.EASINGMODE_EASEINOUT = 2;
-    var mU = yU(44460);
-    class CU {
-      constructor() {
-        this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
-      }
-      get name() {
-        return "Bouncing"
-      }
-      get autoTransitionRange() {
-        return this._autoTransitionRange
-      }
-      set autoTransitionRange(UU) {
-        if (this._autoTransitionRange === UU) return;
-        this._autoTransitionRange = UU;
-        const oU = this._attachedCamera;
-        oU && (UU ? this._onMeshTargetChangedObserver = oU.onMeshTargetChangedObservable.add((UU => {
-          if (UU && (UU.computeWorldMatrix(!0), UU.n_)) {
-            const oU = UU.n_().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * oU, this.upperRadiusTransitionRange = .05 * oU
-          }
-        })) : this._onMeshTargetChangedObserver && oU.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(UU) {
-        this._attachedCamera = UU, this._onAfterCheckInputsObserver = UU.onAfterCheckInputsObservable.add((() => {
-          this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
-        }))
-      }
-      detach() {
-        this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
-      }
-      _isRadiusAtLimit(UU) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === UU && !this._radiusIsAnimating)
-      }
-      _applyBoundRadiusAnimation(UU) {
-        if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (CU.EasingFunction.setEasingMode(CU.EasingMode), this._radiusBounceTransition = mU.d.CreateAnimation("radius", mU.d.ANIMATIONTYPE_FLOAT, 60, CU.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const oU = mU.d.TransitionTo("radius", this._attachedCamera.radius + UU, this._attachedCamera, this._attachedCamera.iW(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        oU && this._animatables.push(oU)
-      }
-      _clearAnimationLocks() {
-        this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
-      }
-      stopAllAnimations() {
-        for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
-      }
-    }
-    CU.EasingFunction = new class extends pU {
-      constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = UU
-      }
-      easeInCore(UU) {
-        const oU = Math.max(0, this.amplitude);
-        return Math.pow(UU, 3) - UU * oU * Math.sin(3.141592653589793 * UU)
-      }
-    }(.3), CU.EasingMode = pU.EASINGMODE_EASEOUT;
-    class wU {
-      constructor() {
-        this.onTargetFramingAnimationEndObservable = new DU.e, this._mode = wU.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
-      }
-      get name() {
-        return "Framing"
-      }
-      set mode(UU) {
-        this._mode = UU
-      }
-      get mode() {
-        return this._mode
-      }
-      set radiusScale(UU) {
-        this._radiusScale = UU
-      }
-      get radiusScale() {
-        return this._radiusScale
-      }
-      set positionScale(UU) {
-        this._positionScale = UU
-      }
-      get positionScale() {
-        return this._positionScale
-      }
-      set defaultElevation(UU) {
-        this._defaultElevation = UU
-      }
-      get defaultElevation() {
-        return this._defaultElevation
-      }
-      set elevationReturnTime(UU) {
-        this._elevationReturnTime = UU
-      }
-      get elevationReturnTime() {
-        return this._elevationReturnTime
-      }
-      set elevationReturnWaitTime(UU) {
-        this._elevationReturnWaitTime = UU
-      }
-      get elevationReturnWaitTime() {
-        return this._elevationReturnWaitTime
-      }
-      set zoomStopsAnimation(UU) {
-        this._zoomStopsAnimation = UU
-      }
-      get zoomStopsAnimation() {
-        return this._zoomStopsAnimation
-      }
-      set framingTime(UU) {
-        this._framingTime = UU
-      }
-      get framingTime() {
-        return this._framingTime
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(UU) {
-        this._attachedCamera = UU;
-        const oU = this._attachedCamera.iW();
-        wU.EasingFunction.setEasingMode(wU.EasingMode), this._onPrePointerObservableObserver = oU.onPrePointerObservable.add((UU => {
-          UU.type !== nU.b.POINTERDOWN ? UU.type === nU.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = UU.onMeshTargetChangedObservable.add((UU => {
-          UU && UU.n_ && this.zoomOnMesh(UU, void 0, (() => {
-            this.onTargetFramingAnimationEndObservable.notifyObservers()
-          }))
-        })), this._onAfterCheckInputsObserver = UU.onAfterCheckInputsObservable.add((() => {
-          this._applyUserInteraction(), this._maintainCameraAboveGround()
-        }))
-      }
-      detach() {
-        if (!this._attachedCamera) return;
-        const UU = this._attachedCamera.iW();
-        this._onPrePointerObservableObserver && UU.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
-      }
-      zoomOnMesh(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        UU.computeWorldMatrix(!0);
-        const qU = UU.n_().boundingBox;
-        this.zoomOnBoundingInfo(qU.minimumWorld, qU.maximumWorld, oU, yU)
-      }
-      zoomOnMeshHierarchy(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        UU.computeWorldMatrix(!0);
-        const qU = UU.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(qU.min, qU.max, oU, yU)
-      }
-      zoomOnMeshesHierarchy(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const qU = new VU.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          RU = new VU.q(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let DU = 0; DU < UU.length; DU++) {
-          const oU = UU[DU].getHierarchyBoundingVectors(!0);
-          VU.q.CheckExtends(oU.min, qU, RU), VU.q.CheckExtends(oU.max, qU, RU)
-        }
-        this.zoomOnBoundingInfo(qU, RU, oU, yU)
-      }
-      zoomOnBoundingInfo(UU, oU) {
-        let yU, qU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          RU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        if (!this._attachedCamera) return !1;
-        const DU = UU.y,
-          kU = DU + (oU.y - DU) * this._positionScale,
-          MU = oU.subtract(UU).scale(.5);
-        if (!isFinite(kU)) return !1;
-        if (qU) yU = new VU.q(0, kU, 0);
-        else {
-          const oU = UU.add(MU);
-          yU = new VU.q(oU.x, kU, oU.z)
-        }
-        this._vectorTransition || (this._vectorTransition = mU.d.CreateAnimation("target", mU.d.ANIMATIONTYPE_VECTOR3, 60, wU.EasingFunction)), this._betaIsAnimating = !0;
-        let ZU = mU.d.TransitionTo("target", yU, this._attachedCamera, this._attachedCamera.iW(), 60, this._vectorTransition, this._framingTime);
-        ZU && this._animatables.push(ZU);
-        let nU = 0;
-        if (this._mode === wU.FitFrustumSidesMode) {
-          const yU = this._calculateLowerRadiusFromModelBoundingSphere(UU, oU);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = MU.length() + this._attachedCamera.minZ), nU = yU
-        } else this._mode === wU.IgnoreBoundsSizeMode && (nU = this._calculateLowerRadiusFromModelBoundingSphere(UU, oU), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
-        if (this.autoCorrectCameraLimitsAndSensibility) {
-          const yU = oU.subtract(UU).length();
-          this._attachedCamera.panningSensibility = 5e3 / yU, this._attachedCamera.wheelPrecision = 100 / nU
-        }
-        return this._radiusTransition || (this._radiusTransition = mU.d.CreateAnimation("radius", mU.d.ANIMATIONTYPE_FLOAT, 60, wU.EasingFunction)), ZU = mU.d.TransitionTo("radius", nU, this._attachedCamera, this._attachedCamera.iW(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), RU && RU(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), ZU && this._animatables.push(ZU), !0
-      }
-      _calculateLowerRadiusFromModelBoundingSphere(UU, oU) {
-        const yU = this._attachedCamera;
-        if (!yU) return 0;
-        let qU = yU._calculateLowerRadiusFromModelBoundingSphere(UU, oU, this._radiusScale);
-        return yU.lowerRadiusLimit && this._mode === wU.IgnoreBoundsSizeMode && (qU = qU < yU.lowerRadiusLimit ? yU.lowerRadiusLimit : qU), yU.upperRadiusLimit && (qU = qU > yU.upperRadiusLimit ? yU.upperRadiusLimit : qU), qU
-      }
-      _maintainCameraAboveGround() {
-        if (this._elevationReturnTime < 0) return;
-        const UU = TU.d.Now - this._lastInteractionTime,
-          oU = .5 * Math.PI - this._defaultElevation,
-          yU = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > yU && UU >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = mU.d.CreateAnimation("beta", mU.d.ANIMATIONTYPE_FLOAT, 60, wU.EasingFunction));
-          const UU = mU.d.TransitionTo("beta", oU, this._attachedCamera, this._attachedCamera.iW(), 60, this._betaTransition, this._elevationReturnTime, (() => {
-            this._clearAnimationLocks(), this.stopAllAnimations()
-          }));
-          UU && this._animatables.push(UU)
-        }
-      }
-      _clearAnimationLocks() {
-        this._betaIsAnimating = !1
-      }
-      _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = TU.d.Now, this.stopAllAnimations(), this._clearAnimationLocks())
-      }
-      stopAllAnimations() {
-        for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
-      }
-      get isUserIsMoving() {
-        return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
-      }
-    }
-    wU.EasingFunction = new class extends pU {
-      constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = UU
-      }
-      easeInCore(UU) {
-        return this.exponent <= 0 ? UU : (Math.exp(this.exponent * UU) - 1) / (Math.exp(this.exponent) - 1)
-      }
-    }, wU.EasingMode = pU.EASINGMODE_EASEINOUT, wU.IgnoreBoundsSizeMode = 0, wU.FitFrustumSidesMode = 1;
-    var KU = yU(43587),
-      FU = yU(43584),
-      eU = yU(43621),
-      lU = yU(43483);
-    let sU = (() => {
-        var UU;
-        let oU, yU = [],
-          DU = [];
-        return UU = class {
-          constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, qU.j)(this, yU, [0, 1, 2]), this._pointerInput = (0, qU.j)(this, DU)
-          }
-          attachControl(UU) {
-            UU = lU.m.BackCompatCameraNoPreventDefault(arguments);
-            const oU = this.camera.Ep(),
-              yU = oU.getInputElement();
-            let qU = 0,
-              RU = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = DU => {
-              const VU = DU.event,
-                kU = "touch" === VU.pointerType;
-              if (DU.type !== nU.b.POINTERMOVE && -1 === this.buttons.indexOf(VU.button)) return;
-              const MU = VU.target;
-              if (this._altKey = VU.altKey, this._ctrlKey = VU.ctrlKey, this._metaKey = VU.metaKey, this._shiftKey = VU.shiftKey, this._buttonsPressed = VU.buttons, oU.isPointerLock) {
-                const UU = VU.movementX,
-                  oU = VU.movementY;
-                this.onTouch(null, UU, oU), this._pointA = null, this._pointB = null
-              } else {
-                if (DU.type !== nU.b.POINTERDOWN && DU.type !== nU.b.POINTERDOUBLETAP && kU && this._pointA?.pointerId !== VU.pointerId && this._pointB?.pointerId !== VU.pointerId) return;
-                if (DU.type !== nU.b.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !kU)
-                  if (DU.type === nU.b.POINTERDOUBLETAP) this.onDoubleTap(VU.pointerType, VU);
-                  else if (DU.type !== nU.b.POINTERUP || this._currentMousePointerIdDown !== VU.pointerId && !kU) {
-                  if (DU.type === nU.b.POINTERMOVE)
-                    if (UU || VU.preventDefault(), this._pointA && null === this._pointB) {
-                      const UU = VU.clientX - this._pointA.x,
-                        oU = VU.clientY - this._pointA.y;
-                      this._pointA.x = VU.clientX, this._pointA.y = VU.clientY, this.onTouch(this._pointA, UU, oU)
-                    } else if (this._pointA && this._pointB) {
-                    const UU = this._pointA.pointerId === VU.pointerId ? this._pointA : this._pointB;
-                    UU.x = VU.clientX, UU.y = VU.clientY;
-                    const oU = this._pointA.x - this._pointB.x,
-                      yU = this._pointA.y - this._pointB.y,
-                      kU = oU * oU + yU * yU,
-                      MU = {
-                        x: (this._pointA.x + this._pointB.x) / 2,
-                        y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: VU.pointerId,
-                        type: DU.type
-                      };
-                    this.onMultiTouch(this._pointA, this._pointB, qU, kU, RU, MU), RU = MU, qU = kU
-                  }
-                } else {
-                  try {
-                    MU?.releasePointerCapture(VU.pointerId)
-                  } catch (ZU) {}
-                  kU || (this._pointB = null), oU._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == VU.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == VU.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== qU || RU) && (this.onMultiTouch(this._pointA, this._pointB, qU, 0, RU, null), qU = 0, RU = null), this._currentMousePointerIdDown = -1, this.onButtonUp(VU), UU || VU.preventDefault()
-                } else {
-                  try {
-                    MU?.setPointerCapture(VU.pointerId)
-                  } catch (ZU) {}
-                  if (null === this._pointA) this._pointA = {
-                    x: VU.clientX,
-                    y: VU.clientY,
-                    pointerId: VU.pointerId,
-                    type: VU.pointerType,
-                    button: VU.button
-                  };
-                  else {
-                    if (null !== this._pointB) return;
-                    this._pointB = {
-                      x: VU.clientX,
-                      y: VU.clientY,
-                      pointerId: VU.pointerId,
-                      type: VU.pointerType,
-                      button: VU.button
-                    }
-                  } - 1 !== this._currentMousePointerIdDown || kU || (this._currentMousePointerIdDown = VU.pointerId), this.onButtonDown(VU), UU || (VU.preventDefault(), yU && yU.focus())
-                }
-              }
-            }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._pointerInput, nU.b.POINTERDOWN | nU.b.POINTERUP | nU.b.POINTERMOVE | nU.b.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, qU = 0, RU = null, this.onLostFocus()
-            }, this._contextMenuBind = UU => this.onContextMenu(UU), yU && yU.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const DU = this.camera.iW().Ep().getHostWindow();
-            DU && lU.m.RegisterTopRootEvents(DU, [{
-              name: "blur",
-              handler: this._onLostFocus
-            }])
-          }
-          detachControl() {
-            if (this._onLostFocus) {
-              const UU = this.camera.iW().Ep().getHostWindow();
-              UU && lU.m.UnregisterTopRootEvents(UU, [{
-                name: "blur",
-                handler: this._onLostFocus
-              }])
-            }
-            if (this._observer) {
-              if (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const UU = this.camera.iW().Ep().getInputElement();
-                UU && UU.removeEventListener("contextmenu", this._contextMenuBind)
-              }
-              this._onLostFocus = null
-            }
-            this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._currentMousePointerIdDown = -1
-          }
-          getClassName() {
-            return "BaseCameraPointersInput"
-          }
-          getSimpleName() {
-            return "pointers"
-          }
-          onDoubleTap(UU, oU) {}
-          onTouch(UU, oU, yU) {}
-          onMultiTouch(UU, oU, yU, qU, RU, DU) {}
-          onContextMenu(UU) {
-            UU.preventDefault()
-          }
-          onButtonDown(UU) {}
-          onButtonUp(UU) {}
-          onLostFocus() {}
-        }, (() => {
-          const VU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          oU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "buttons",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "buttons" in UU,
-              get: UU => UU.buttons,
-              set: (UU, oU) => {
-                UU.buttons = oU
-              }
-            },
-            metadata: VU
-          }, yU, DU), VU && Object.defineProperty(UU, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: VU
-          })
-        })(), UU
-      })(),
-      rU = (() => {
-        var UU;
-        let oU, yU, DU, VU = sU,
-          kU = [],
-          MU = [],
-          ZU = [],
-          nU = [],
-          TU = [],
-          hU = [];
-        return UU = class extends VU {
-          constructor() {
-            super(...arguments), this.pinchZoom = (0, qU.j)(this, kU, !0), this.multiTouchPanning = ((0, qU.j)(this, MU), (0, qU.j)(this, ZU, !0)), this.multiTouchPanAndZoom = ((0, qU.j)(this, nU), (0, qU.j)(this, TU, !0)), this._isPinching = ((0, qU.j)(this, hU), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
-          }
-          _computePinchZoom(UU, oU) {}
-          _computeMultiTouchPanning(UU, oU) {}
-          onMultiTouch(UU, oU, yU, qU, RU, DU) {
-            0 === yU && null === RU || 0 === qU && null === DU || (this.multiTouchPanAndZoom ? (this._computePinchZoom(yU, qU), this._computeMultiTouchPanning(RU, DU)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(yU, qU), this._isPinching = !0) : this._computeMultiTouchPanning(RU, DU)) : this.multiTouchPanning ? this._computeMultiTouchPanning(RU, DU) : this.pinchZoom && this._computePinchZoom(yU, qU))
-          }
-          onButtonUp(UU) {
-            this._twoFingerActivityCount = 0, this._isPinching = !1
-          }
-          onLostFocus() {
-            this._twoFingerActivityCount = 0, this._isPinching = !1
-          }
-        }, (() => {
-          const PU = "function" === typeof Symbol && Symbol.metadata ? Object.create(VU[Symbol.metadata] ?? null) : void 0;
-          oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "pinchZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "pinchZoom" in UU,
-              get: UU => UU.pinchZoom,
-              set: (UU, oU) => {
-                UU.pinchZoom = oU
-              }
-            },
-            metadata: PU
-          }, kU, MU), (0, qU.g)(null, null, yU, {
-            kind: "field",
-            name: "multiTouchPanning",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "multiTouchPanning" in UU,
-              get: UU => UU.multiTouchPanning,
-              set: (UU, oU) => {
-                UU.multiTouchPanning = oU
-              }
-            },
-            metadata: PU
-          }, ZU, nU), (0, qU.g)(null, null, DU, {
-            kind: "field",
-            name: "multiTouchPanAndZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "multiTouchPanAndZoom" in UU,
-              get: UU => UU.multiTouchPanAndZoom,
-              set: (UU, oU) => {
-                UU.multiTouchPanAndZoom = oU
-              }
-            },
-            metadata: PU
-          }, TU, hU), PU && Object.defineProperty(UU, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: PU
-          })
-        })(), UU
-      })(),
-      aU = (() => {
-        var UU;
-        let oU, yU, DU, VU, kU, MU, ZU, nU = rU,
-          TU = [],
-          hU = [],
-          PU = [],
-          pU = [],
-          mU = [],
-          CU = [],
-          wU = [],
-          KU = [],
-          FU = [],
-          eU = [],
-          lU = [],
-          sU = [],
-          aU = [],
-          OU = [];
-        return UU = class extends nU {
-          constructor() {
-            super(...arguments), this.buttons = (0, qU.j)(this, TU, [0, 1, 2]), this.angularSensibilityX = ((0, qU.j)(this, hU), (0, qU.j)(this, PU, 1e3)), this.angularSensibilityY = ((0, qU.j)(this, pU), (0, qU.j)(this, mU, 1e3)), this.pinchPrecision = ((0, qU.j)(this, CU), (0, qU.j)(this, wU, 12)), this.pinchDeltaPercentage = ((0, qU.j)(this, KU), (0, qU.j)(this, FU, 0)), this.useNaturalPinchZoom = ((0, qU.j)(this, eU), (0, qU.j)(this, lU, !1)), this.panningSensibility = ((0, qU.j)(this, sU), (0, qU.j)(this, aU, 1e3)), this.pinchInwards = ((0, qU.j)(this, OU), !0), this._activeEntry = null, this._pointerLockConditions = {
-              button: 0,
-              modifiers: {}
-            }, this._pointerModifiers = {
-              ctrl: !1,
-              alt: !1,
-              shift: !1
-            }, this._pointerConditions = {
-              modifiers: this._pointerModifiers
-            }
-          }
-          getClassName() {
-            return "ArcRotateCameraPointersInput"
-          }
-          _computeMultiTouchPanning(UU, oU) {
-            if (UU && oU) {
-              const yU = oU.x - UU.x,
-                qU = oU.y - UU.y,
-                RU = this.camera.movement.input.getEntry("pointer", "pan"),
-                DU = RU?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== DU && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -yU * DU, this.camera.movement.panAccumulatedPixels.y += qU * DU)
-            }
-          }
-          _computePinchZoom(oU, yU) {
-            const qU = this.camera.radius || UU.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = qU * Math.sqrt(oU) / Math.sqrt(yU);
-            else if (this.pinchDeltaPercentage) {
-              const UU = .001 * (yU - oU) * qU * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += UU
-            } else {
-              const UU = (yU - oU) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += UU
-            }
-          }
-          onTouch(UU, oU, yU) {
-            const qU = this._activeEntry ?? (this.camera.Ep().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (qU)
-              if ("pan" === qU.interaction) {
-                const UU = qU.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== UU && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -oU * UU, this.camera.movement.panAccumulatedPixels.y += yU * UU)
-              } else if ("rotate" === qU.interaction) {
-              const UU = qU.dUU ?? qU.sensitivity ?? 1 / this.angularSensibilityX,
-                RU = qU.uUU ?? qU.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -oU * UU, this.camera.movement.rotationAccumulatedPixels.y += -yU * RU
-            }
-          }
-          onDoubleTap() {
-            this.camera.useInputToRestoreState && this.camera.restoreState()
-          }
-          onMultiTouch(UU, oU, yU, qU, RU, DU) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(qU) - Math.sqrt(yU)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(UU, oU, yU, qU, RU, DU)
-          }
-          onButtonDown(UU) {
-            this._pointerConditions.button = UU.button, this._pointerModifiers.ctrl = UU.ctrlKey, this._pointerModifiers.alt = UU.altKey, this._pointerModifiers.shift = UU.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(UU)
-          }
-          onButtonUp(UU) {
-            this._activeEntry = null, super.onButtonUp(UU)
-          }
-          onLostFocus() {
-            this._activeEntry = null, super.onLostFocus()
-          }
-        }, (() => {
-          const rU = "function" === typeof Symbol && Symbol.metadata ? Object.create(nU[Symbol.metadata] ?? null) : void 0;
-          oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], VU = [(0, RU.L)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], ZU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "buttons",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "buttons" in UU,
-              get: UU => UU.buttons,
-              set: (UU, oU) => {
-                UU.buttons = oU
-              }
-            },
-            metadata: rU
-          }, TU, hU), (0, qU.g)(null, null, yU, {
-            kind: "field",
-            name: "angularSensibilityX",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "angularSensibilityX" in UU,
-              get: UU => UU.angularSensibilityX,
-              set: (UU, oU) => {
-                UU.angularSensibilityX = oU
-              }
-            },
-            metadata: rU
-          }, PU, pU), (0, qU.g)(null, null, DU, {
-            kind: "field",
-            name: "angularSensibilityY",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "angularSensibilityY" in UU,
-              get: UU => UU.angularSensibilityY,
-              set: (UU, oU) => {
-                UU.angularSensibilityY = oU
-              }
-            },
-            metadata: rU
-          }, mU, CU), (0, qU.g)(null, null, VU, {
-            kind: "field",
-            name: "pinchPrecision",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "pinchPrecision" in UU,
-              get: UU => UU.pinchPrecision,
-              set: (UU, oU) => {
-                UU.pinchPrecision = oU
-              }
-            },
-            metadata: rU
-          }, wU, KU), (0, qU.g)(null, null, kU, {
-            kind: "field",
-            name: "pinchDeltaPercentage",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "pinchDeltaPercentage" in UU,
-              get: UU => UU.pinchDeltaPercentage,
-              set: (UU, oU) => {
-                UU.pinchDeltaPercentage = oU
-              }
-            },
-            metadata: rU
-          }, FU, eU), (0, qU.g)(null, null, MU, {
-            kind: "field",
-            name: "useNaturalPinchZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "useNaturalPinchZoom" in UU,
-              get: UU => UU.useNaturalPinchZoom,
-              set: (UU, oU) => {
-                UU.useNaturalPinchZoom = oU
-              }
-            },
-            metadata: rU
-          }, lU, sU), (0, qU.g)(null, null, ZU, {
-            kind: "field",
-            name: "panningSensibility",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "panningSensibility" in UU,
-              get: UU => UU.panningSensibility,
-              set: (UU, oU) => {
-                UU.panningSensibility = oU
-              }
-            },
-            metadata: rU
-          }, aU, OU), rU && Object.defineProperty(UU, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: rU
-          })
-        })(), UU.MinimumRadiusForPinch = .001, UU
-      })();
-    eU.b.ArcRotateCameraPointersInput = aU;
-    var OU = yU(43562);
-    let JU = (() => {
-      var UU;
-      let oU, yU, DU, kU, MU, ZU, nU, TU, hU, PU, pU, mU = [],
-        CU = [],
-        wU = [],
-        KU = [],
-        FU = [],
-        eU = [],
-        sU = [],
-        rU = [],
-        aU = [],
-        JU = [],
-        GU = [],
-        YU = [],
-        QU = [],
-        AU = [],
-        HU = [],
-        bU = [],
-        xU = [],
-        NU = [],
+    var tU = FU(43768),
+      aU = FU(43775),
+      gU = FU(40401),
+      pU = FU(40516),
+      nU = FU(43979),
+      NU = FU(43897),
+      dU = FU(40440),
+      AU = FU(43961),
+      oU = FU(43795);
+    let WU = (() => {
+      var UU, uU;
+      let FU, WU, KU, xU, LU, eU, bU, qU, CU, vU, iU, sU, GU, PU = nU.b,
+        hU = [],
+        EU = [],
+        yU = [],
+        cU = [],
         zU = [],
-        vU = [],
-        tU = [];
-      return UU = class {
-        constructor() {
-          this.camera = (0, qU.j)(this, mU), this.keysUp = (0, qU.j)(this, CU, [38]), this.keysDown = ((0, qU.j)(this, wU), (0, qU.j)(this, KU, [40])), this.keysLeft = ((0, qU.j)(this, FU), (0, qU.j)(this, eU, [37])), this.keysRight = ((0, qU.j)(this, sU), (0, qU.j)(this, rU, [39])), this.keysReset = ((0, qU.j)(this, aU), (0, qU.j)(this, JU, [220])), this.keysZoomIn = ((0, qU.j)(this, GU), (0, qU.j)(this, YU, [187, 107])), this.keysZoomOut = ((0, qU.j)(this, QU), (0, qU.j)(this, AU, [189, 109])), this.panningSensibility = ((0, qU.j)(this, HU), (0, qU.j)(this, bU, 50)), this.zoomingSensibility = ((0, qU.j)(this, xU), (0, qU.j)(this, NU, 25)), this.angularSpeed = ((0, qU.j)(this, zU), (0, qU.j)(this, vU, .01)), this._useAltToZoom = ((0, qU.j)(this, tU), !0), this._keys = new Array, this._keyboardModifiers = {
-            ctrl: !1,
-            alt: !1
-          }, this._keyboardConditions = {
-            modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new VU.p, this._panDirection = new VU.p
-        }
-        get useAltToZoom() {
-          return this._useAltToZoom
-        }
-        set useAltToZoom(UU) {
-          this._useAltToZoom = UU, this._applyUseAltToZoomToInputMap()
-        }
-        _applyUseAltToZoomToInputMap() {
-          if (!this.camera?.movement) return;
-          const UU = this.camera.movement.input,
-            oU = UU.getEntry("keyboard", "zoom", {
-              modifiers: {
-                alt: !0
-              }
-            });
-          !this._useAltToZoom && oU ? UU.inputMap.splice(UU.inputMap.indexOf(oU), 1) : this._useAltToZoom && !oU && UU.addEntry({
-            source: "keyboard",
-            modifiers: {
-              alt: !0
-            },
-            interaction: "zoom"
-          })
-        }
-        attachControl(UU) {
-          UU = lU.m.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.iW(), this._engine = this._scene.Ep(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
-            this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((oU => {
-            const yU = oU.event;
-            if (!yU.metaKey)
-              if (oU.type === OU.e.KEYDOWN) {
-                if (this._ctrlPressed = yU.ctrlKey, this._altPressed = yU.altKey, -1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysReset.indexOf(yU.keyCode) || -1 !== this.keysZoomIn.indexOf(yU.keyCode) || -1 !== this.keysZoomOut.indexOf(yU.keyCode)) {
-                  -1 === this._keys.indexOf(yU.keyCode) && this._keys.push(yU.keyCode), yU.preventDefault && (UU || yU.preventDefault())
-                }
-              } else if (-1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysReset.indexOf(yU.keyCode) || -1 !== this.keysZoomIn.indexOf(yU.keyCode) || -1 !== this.keysZoomOut.indexOf(yU.keyCode)) {
-              const oU = this._keys.indexOf(yU.keyCode);
-              oU >= 0 && this._keys.splice(oU, 1), yU.preventDefault && (UU || yU.preventDefault())
-            }
-          })))
-        }
-        detachControl() {
-          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
-        }
-        checkInputs() {
-          if (this._onKeyboardObserver) {
-            const UU = this.camera,
-              oU = UU.movement.input;
-            this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const yU = this._rotateDirection.set(0, 0),
-              qU = this._panDirection.set(0, 0);
-            let RU = 0,
-              DU = 0;
-            for (let VU = 0; VU < this._keys.length; VU++) {
-              const kU = this._keys[VU];
-              if (this._keyboardConditions.key = kU, -1 === this.keysReset.indexOf(kU)) {
-                const UU = oU.resolveInteraction("keyboard", this._keyboardConditions);
-                if (UU)
-                  if ("pan" === UU.interaction) DU = Math.max(DU, UU.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(kU) ? qU.x -= 1 : -1 !== this.keysRight.indexOf(kU) ? qU.x += 1 : -1 !== this.keysUp.indexOf(kU) ? qU.y += 1 : -1 !== this.keysDown.indexOf(kU) && (qU.y -= 1);
-                  else if ("zoom" === UU.interaction) {
-                  const yU = UU.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(kU) || -1 !== this.keysZoomIn.indexOf(kU) ? oU.handlers.zoom(yU) : -1 === this.keysDown.indexOf(kU) && -1 === this.keysZoomOut.indexOf(kU) || oU.handlers.zoom(-yU)
-                } else "rotate" === UU.interaction && (RU = Math.max(RU, UU.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(kU) ? yU.x -= 1 : -1 !== this.keysRight.indexOf(kU) ? yU.x += 1 : -1 !== this.keysUp.indexOf(kU) ? yU.y -= 1 : -1 !== this.keysDown.indexOf(kU) && (yU.y += 1))
-              } - 1 !== this.keysReset.indexOf(kU) && UU.useInputToRestoreState && UU.restoreState()
-            }
-            0 === yU.x && 0 === yU.y || (yU.normalize().scaleInPlace(RU), oU.handlers.rotate(yU.x, yU.y)), 0 === qU.x && 0 === qU.y || (qU.normalize().scaleInPlace(DU), oU.handlers.pan(qU.x, qU.y))
-          }
-        }
-        getClassName() {
-          return "ArcRotateCameraKeyboardMoveInput"
-        }
-        getSimpleName() {
-          return "keyboard"
-        }
-      }, (() => {
-        const VU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], ZU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], PU = [(0, RU.L)()], pU = [(0, RU.L)()], (0, qU.g)(UU, null, pU, {
-          kind: "getter",
-          name: "useAltToZoom",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "useAltToZoom" in UU,
-            get: UU => UU.useAltToZoom
-          },
-          metadata: VU
-        }, null, mU), (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "keysUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysUp" in UU,
-            get: UU => UU.keysUp,
-            set: (UU, oU) => {
-              UU.keysUp = oU
-            }
-          },
-          metadata: VU
-        }, CU, wU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "keysDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysDown" in UU,
-            get: UU => UU.keysDown,
-            set: (UU, oU) => {
-              UU.keysDown = oU
-            }
-          },
-          metadata: VU
-        }, KU, FU), (0, qU.g)(null, null, DU, {
-          kind: "field",
-          name: "keysLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysLeft" in UU,
-            get: UU => UU.keysLeft,
-            set: (UU, oU) => {
-              UU.keysLeft = oU
-            }
-          },
-          metadata: VU
-        }, eU, sU), (0, qU.g)(null, null, kU, {
-          kind: "field",
-          name: "keysRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRight" in UU,
-            get: UU => UU.keysRight,
-            set: (UU, oU) => {
-              UU.keysRight = oU
-            }
-          },
-          metadata: VU
-        }, rU, aU), (0, qU.g)(null, null, MU, {
-          kind: "field",
-          name: "keysReset",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysReset" in UU,
-            get: UU => UU.keysReset,
-            set: (UU, oU) => {
-              UU.keysReset = oU
-            }
-          },
-          metadata: VU
-        }, JU, GU), (0, qU.g)(null, null, ZU, {
-          kind: "field",
-          name: "keysZoomIn",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysZoomIn" in UU,
-            get: UU => UU.keysZoomIn,
-            set: (UU, oU) => {
-              UU.keysZoomIn = oU
-            }
-          },
-          metadata: VU
-        }, YU, QU), (0, qU.g)(null, null, nU, {
-          kind: "field",
-          name: "keysZoomOut",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysZoomOut" in UU,
-            get: UU => UU.keysZoomOut,
-            set: (UU, oU) => {
-              UU.keysZoomOut = oU
-            }
-          },
-          metadata: VU
-        }, AU, HU), (0, qU.g)(null, null, TU, {
-          kind: "field",
-          name: "panningSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "panningSensibility" in UU,
-            get: UU => UU.panningSensibility,
-            set: (UU, oU) => {
-              UU.panningSensibility = oU
-            }
-          },
-          metadata: VU
-        }, bU, xU), (0, qU.g)(null, null, hU, {
-          kind: "field",
-          name: "zoomingSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "zoomingSensibility" in UU,
-            get: UU => UU.zoomingSensibility,
-            set: (UU, oU) => {
-              UU.zoomingSensibility = oU
-            }
-          },
-          metadata: VU
-        }, NU, zU), (0, qU.g)(null, null, PU, {
-          kind: "field",
-          name: "angularSpeed",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "angularSpeed" in UU,
-            get: UU => UU.angularSpeed,
-            set: (UU, oU) => {
-              UU.angularSpeed = oU
-            }
-          },
-          metadata: VU
-        }, vU, tU), VU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: VU
-        })
-      })(), UU
-    })();
-    eU.b.ArcRotateCameraKeyboardMoveInput = JU;
-    var GU = yU(40662),
-      YU = yU(43565);
-    let QU = (() => {
-      var UU;
-      let oU, yU, DU, MU = [],
+        JU = [],
+        SU = [],
         ZU = [],
-        TU = [],
-        PU = [],
-        pU = [],
-        mU = [];
-      return UU = class {
-        constructor() {
-          this.wheelPrecision = (0, qU.j)(this, MU, 3), this.zoomToMouseLocation = ((0, qU.j)(this, ZU), (0, qU.j)(this, TU, !1)), this.wheelDeltaPercentage = ((0, qU.j)(this, PU), (0, qU.j)(this, pU, 0)), this.customComputeDeltaFromMouseWheel = ((0, qU.j)(this, mU), null), this._viewOffset = new VU.q(0, 0, 0), this._globalOffset = new VU.q(0, 0, 0), this._inertialPanning = VU.q.Zero(), this._zoomToMouseRadiusOffset = 0
+        jU = [],
+        QU = [],
+        rU = [],
+        IU = [],
+        kU = [],
+        BU = [],
+        MU = [],
+        XU = [],
+        RU = [],
+        fU = [],
+        lU = [],
+        OU = [],
+        TU = [];
+      return UU = class extends PU {
+        get range() {
+          return this._range
         }
-        _computeDeltaFromMouseWheelLegacyEvent(UU, oU) {
-          let yU;
-          const qU = .01 * UU * this.wheelDeltaPercentage * oU;
-          return yU = UU > 0 ? qU / (1 + this.wheelDeltaPercentage) : qU * (1 + this.wheelDeltaPercentage), yU
+        set range(UU) {
+          this._range = UU, this._inverseSquaredRange = 1 / (this.range * this.range)
         }
-        attachControl(UU) {
-          UU = lU.m.BackCompatCameraNoPreventDefault(arguments), this._wheel = oU => {
-            if (oU.type !== nU.b.POINTERWHEEL) return;
-            const yU = oU.event;
-            let qU;
-            const RU = yU.deltaMode === YU.e.DOM_DELTA_LINE ? 40 : 1,
-              DU = -yU.deltaY * RU;
-            if (this.customComputeDeltaFromMouseWheel) qU = this.customComputeDeltaFromMouseWheel(DU, this, yU);
-            else if (this.wheelDeltaPercentage) {
-              if (qU = this._computeDeltaFromMouseWheelLegacyEvent(DU, this.camera.radius), qU > 0) {
-                const UU = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let oU = this.camera.radius,
-                  yU = UU + qU;
-                for (let qU = 0; qU < 20 && !(oU <= yU) && !(Math.abs(yU * this.camera.inertia) < .001); qU++) oU -= yU, yU *= this.camera.inertia;
-                oU = (0, kU.Clamp)(oU, 0, Number.MAX_VALUE), qU = this._computeDeltaFromMouseWheelLegacyEvent(DU, oU)
-              }
-            } else {
-              const UU = this.camera.movement.input.getEntry("wheel", "zoom");
-              qU = DU * (UU?.sensitivity ?? 1 / (40 * this.wheelPrecision))
-            }
-            qU && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(qU)) : this.camera.movement.zoomAccumulatedPixels += qU), yU.preventDefault && (UU || yU.preventDefault())
-          }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._wheel, nU.b.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.jyU(0)
+        get intensityMode() {
+          return this._intensityMode
         }
-        detachControl() {
-          this._observer && (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
+        set intensityMode(UU) {
+          this._intensityMode = UU, this._computePhotometricScale()
         }
-        checkInputs() {
-          if (!this.zoomToMouseLocation) return;
-          const UU = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(UU.inertialAlphaOffset) + Math.abs(UU.inertialBetaOffset) + Math.abs(UU.inertialRadiusOffset)) {
-            this._updateHitPlane(), UU.target.addInPlace(this._inertialPanning), UU.radius -= this._zoomToMouseRadiusOffset;
-            const oU = UU.movement.getFrameIndependentDecay(UU.inertia);
-            this._inertialPanning.scaleInPlace(oU), this._zoomToMouseRadiusOffset *= oU, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < hU.b && (this._zoomToMouseRadiusOffset = 0)
+        get radius() {
+          return this._radius
+        }
+        set radius(UU) {
+          this._radius = UU, this._computePhotometricScale()
+        }
+        get renderPriority() {
+          return (0, tU.c)(this, uU, "f")
+        }
+        set renderPriority(UU) {
+          (0, tU.g)(this, uU, UU, "f")
+        }
+        get shadowEnabled() {
+          return this._shadowEnabled
+        }
+        set shadowEnabled(UU) {
+          this._shadowEnabled !== UU && (this._shadowEnabled = UU, this._markMeshesAsLightDirty())
+        }
+        get includedOnlyMeshes() {
+          return this._includedOnlyMeshes
+        }
+        set includedOnlyMeshes(UU) {
+          this._includedOnlyMeshes = UU, this._hookArrayForIncludedOnly(UU)
+        }
+        get excludedMeshes() {
+          return this._excludedMeshes
+        }
+        set excludedMeshes(UU) {
+          this._excludedMeshes = UU, this._hookArrayForExcluded(UU)
+        }
+        get excludeWithLayerMask() {
+          return this._excludeWithLayerMask
+        }
+        set excludeWithLayerMask(UU) {
+          this._excludeWithLayerMask = UU, this._resyncMeshes()
+        }
+        get includeOnlyWithLayerMask() {
+          return this._includeOnlyWithLayerMask
+        }
+        set includeOnlyWithLayerMask(UU) {
+          this._includeOnlyWithLayerMask = UU, this._resyncMeshes()
+        }
+        get lightmapMode() {
+          return this._lightmapMode
+        }
+        set lightmapMode(UU) {
+          this._lightmapMode !== UU && (this._lightmapMode = UU, this._markMeshesAsLightDirty())
+        }
+        getViewMatrix(UU) {
+          return null
+        }
+        getProjectionMatrix(UU, uU) {
+          return null
+        }
+        constructor(FU, aU, gU) {
+          super(FU, aU, !1), this.diffuse = ((0, tU.l)(this, hU), (0, tU.l)(this, EU, new pU.c(1, 1, 1))), this.specular = ((0, tU.l)(this, yU), (0, tU.l)(this, cU, new pU.c(1, 1, 1))), this.falloffType = ((0, tU.l)(this, zU), (0, tU.l)(this, JU, UU.FALLOFF_DEFAULT)), this.intensity = ((0, tU.l)(this, SU), (0, tU.l)(this, ZU, 1)), this._range = ((0, tU.l)(this, jU), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = UU.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, tU.l)(this, QU, void 0), uU.set(this, ((0, tU.l)(this, rU), (0, tU.l)(this, IU, 0))), this._shadowEnabled = ((0, tU.l)(this, kU), (0, tU.l)(this, BU, !0)), this._includedOnlyMeshes = (0, tU.l)(this, MU), this._excludeWithLayerMask = (0, tU.l)(this, XU, 0), this._includeOnlyWithLayerMask = ((0, tU.l)(this, RU), (0, tU.l)(this, fU, 0)), this._lightmapMode = ((0, tU.l)(this, lU), (0, tU.l)(this, OU, 0)), this._shadowGenerators = ((0, tU.l)(this, TU), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, gU || this.vY().addLight(this), this._uniformBuffer = new NU.b(this.vY().uL(), void 0, void 0, FU), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], gU || this._resyncMeshes()
+        }
+        transferTexturesToEffect(UU, uU) {
+          return this
+        }
+        _bindLight(UU, uU, FU, tU) {
+          let aU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+          const gU = UU.toString();
+          let nU = !1;
+          if (this._uniformBuffer.bindToEffect(FU, "Light" + gU), this._renderId !== uU.getRenderId() || this._lastUseSpecular !== tU || !this._uniformBuffer.useUbo) {
+            this._renderId = uU.getRenderId(), this._lastUseSpecular = tU;
+            const UU = this.getScaledIntensity();
+            this.transferToEffect(FU, gU), this.diffuse.scaleToRef(UU, pU.g.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", pU.g.Color3[0], this.range, gU), tU && (this.specular.scaleToRef(UU, pU.g.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", pU.g.Color3[1], this.radius, gU)), nU = !0
           }
+          if (this.transferTexturesToEffect(FU, gU), uU.shadowsEnabled && this.shadowEnabled && aU) {
+            const UU = this.getShadowGenerator(uU.activeCamera) ?? this.getShadowGenerator();
+            UU && (UU.bindShadowLight(gU, FU), nU = !0)
+          }
+          nU ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
         }
         getClassName() {
-          return "ArcRotateCameraMouseWheelInput"
+          return "Light"
         }
-        getSimpleName() {
-          return "mousewheel"
+        toString(UU) {
+          let uU = "Name: " + this.name;
+          if (uU += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
+            for (let FU = 0; FU < this.animations.length; FU++) uU += ", animation[0]: " + this.animations[FU].toString(UU);
+          return uU
         }
-        _updateHitPlane() {
-          const UU = this.camera,
-            oU = UU.target.subtract(UU.position);
-          this._hitPlane = GU.b.FromPositionAndNormal(UU.target, oU)
+        _syncParentEnabledState() {
+          super._syncParentEnabledState(), this.uZ() || this._resyncMeshes()
         }
-        _getPosition() {
-          const UU = this.camera,
-            oU = UU.iW(),
-            yU = oU.createPickingRay(oU.pointerX, oU.pointerY, VU.e.Identity(), UU, !1);
-          0 === UU.targetScreenOffset.x && 0 === UU.targetScreenOffset.y || (this._viewOffset.set(UU.targetScreenOffset.x, UU.targetScreenOffset.y, 0), UU.getViewMatrix().invertToRef(UU._cameraTransformMatrix), this._globalOffset = VU.q.TransformNormal(this._viewOffset, UU._cameraTransformMatrix), yU.origin.addInPlace(this._globalOffset));
-          let qU = 0;
-          return this._hitPlane && (qU = yU.intersectsPlane(this._hitPlane) ?? 0), yU.origin.addInPlace(yU.direction.scaleInPlace(qU))
+        QG(UU) {
+          super.QG(UU), this._resyncMeshes()
         }
-        _zoomToMouse(UU) {
-          const oU = this.camera,
-            yU = 1 - oU.inertia,
-            qU = oU.movement.getFrameIndependentInputScale(oU.inertia);
-          if (oU.lowerRadiusLimit) {
-            const RU = oU.lowerRadiusLimit ?? 0;
-            oU.radius - (this._zoomToMouseRadiusOffset + UU * qU) / yU < RU && (UU = ((oU.radius - RU) * yU - this._zoomToMouseRadiusOffset) / qU)
+        getShadowGenerator() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return null === this._shadowGenerators ? null : this._shadowGenerators.get(UU) ?? null
+        }
+        getShadowGenerators() {
+          return this._shadowGenerators
+        }
+        getAbsolutePosition() {
+          return gU.p.Zero()
+        }
+        canAffectMesh(UU) {
+          return !UU || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(UU)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(UU)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & UU.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & UU.layerMask)))
+        }
+        dispose(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this._shadowGenerators) {
+            const UU = this._shadowGenerators.values();
+            for (let uU = UU.next(); !0 !== uU.done; uU = UU.next()) {
+              uU.value.dispose()
+            }
+            this._shadowGenerators = null
           }
-          if (oU.upperRadiusLimit) {
-            const RU = oU.upperRadiusLimit ?? 0;
-            oU.radius - (this._zoomToMouseRadiusOffset + UU * qU) / yU > RU && (UU = ((oU.radius - RU) * yU - this._zoomToMouseRadiusOffset) / qU)
+          if (this.vY().stopAnimation(this), this._parentContainer) {
+            const UU = this._parentContainer.lights.indexOf(this);
+            UU > -1 && this._parentContainer.lights.splice(UU, 1), this._parentContainer = null
           }
-          const RU = UU / yU / oU.radius,
-            DU = this._getPosition(),
-            kU = VU.l.cp[6];
-          DU.subtractToRef(oU.target, kU), kU.scaleInPlace(RU), kU.scaleInPlace(yU), kU.scaleInPlace(qU), this._inertialPanning.addInPlace(kU), this._zoomToMouseRadiusOffset += UU * qU
+          for (const FU of this.vY().meshes) FU._removeLightSource(this, !0);
+          this._uniformBuffer.dispose(), this.vY().removeLight(this), super.dispose(UU, uU)
         }
-        _zeroIfClose(UU) {
-          Math.abs(UU.x) < hU.b && (UU.x = 0), Math.abs(UU.y) < hU.b && (UU.y = 0), Math.abs(UU.z) < hU.b && (UU.z = 0)
+        getTypeID() {
+          return 0
         }
-      }, (() => {
-        const VU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "wheelPrecision",
+        getScaledIntensity() {
+          return this._photometricScale * this.intensity
+        }
+        clone(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          const tU = UU.GetConstructorFromName(this.getTypeID(), uU, this.vY());
+          if (!tU) return null;
+          const aU = oU.b.Clone(tU, this);
+          return uU && (aU.name = uU), FU && (aU.parent = FU), aU.QG(this.isEnabled()), this.onClonedObservable.notifyObservers(aU), aU
+        }
+        serialize() {
+          const UU = oU.b.Serialize(this);
+          if (UU.uniqueId = this.uniqueId, UU.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(UU), this.excludedMeshes.length > 0) {
+            UU.excludedMeshesIds = [];
+            for (const uU of this.excludedMeshes) UU.excludedMeshesIds.push(uU.id)
+          }
+          if (this.includedOnlyMeshes.length > 0) {
+            UU.includedOnlyMeshesIds = [];
+            for (const uU of this.includedOnlyMeshes) UU.includedOnlyMeshesIds.push(uU.id)
+          }
+          return oU.b.AppendSerializedAnimations(this, UU), UU.Ie = this.serializeAnimationRanges(), UU.isEnabled = this.isEnabled(), UU
+        }
+        static GetConstructorFromName(UU, uU, FU) {
+          const tU = nU.b.Construct("Light_Type_" + UU, uU, FU);
+          return tU || null
+        }
+        static Parse(uU, FU) {
+          let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const aU = UU.GetConstructorFromName(uU.type, uU.name, FU);
+          if (!aU) return null;
+          const gU = oU.b.Parse(aU, uU, FU, tU);
+          if (uU.excludedMeshesIds && (gU._excludedMeshesIds = uU.excludedMeshesIds), uU.includedOnlyMeshesIds && (gU._includedOnlyMeshesIds = uU.includedOnlyMeshesIds), void 0 !== uU.parentId && (gU._waitingParentId = uU.parentId), void 0 !== uU.parentInstanceIndex && (gU._waitingParentInstanceIndex = uU.parentInstanceIndex), void 0 !== uU.falloffType && (gU.falloffType = uU.falloffType), void 0 !== uU.lightmapMode && (gU.lightmapMode = uU.lightmapMode), uU.animations) {
+            for (let UU = 0; UU < uU.animations.length; UU++) {
+              const FU = uU.animations[UU],
+                tU = (0, dU.c)("BABYLON.Animation");
+              tU && gU.animations.push(tU.Parse(FU))
+            }
+            nU.b.ParseAnimationRanges(gU, uU, FU)
+          }
+          return uU.autoAnimate && FU.beginAnimation(gU, uU.autoAnimateFrom, uU.autoAnimateTo, uU.autoAnimateLoop, uU.autoAnimateSpeed || 1), void 0 !== uU.isEnabled && gU.QG(uU.isEnabled), gU._onParsed(uU, FU, tU), gU
+        }
+        _onParsed(UU, uU) {}
+        _hookArrayForExcluded(UU) {
+          var uU = this;
+          const FU = UU.push;
+          UU.push = function() {
+            for (var tU = arguments.length, aU = new Array(tU), gU = 0; gU < tU; gU++) aU[gU] = arguments[gU];
+            const pU = FU.apply(UU, aU);
+            if (uU._clusteredContainer) return pU;
+            for (const UU of aU) UU._resyncLightSource(uU);
+            return pU
+          };
+          const tU = UU.splice;
+          UU.splice = (uU, FU) => {
+            const aU = tU.call(UU, uU, FU ?? UU.length);
+            if (this._clusteredContainer) return aU;
+            for (const UU of aU) UU._resyncLightSource(this);
+            return aU
+          }, this._resyncMeshes()
+        }
+        _hookArrayForIncludedOnly(UU) {
+          var uU = this;
+          const FU = UU.push;
+          UU.push = function() {
+            for (var tU = arguments.length, aU = new Array(tU), gU = 0; gU < tU; gU++) aU[gU] = arguments[gU];
+            const pU = FU.apply(UU, aU);
+            return uU._resyncMeshes(), pU
+          };
+          const tU = UU.splice;
+          UU.splice = (uU, FU) => {
+            const aU = tU.call(UU, uU, FU ?? UU.length);
+            return this._resyncMeshes(), aU
+          }, this._resyncMeshes()
+        }
+        _resyncMeshes() {
+          if (!this._clusteredContainer)
+            for (const UU of this.vY().meshes) UU._resyncLightSource(this)
+        }
+        _markMeshesAsLightDirty() {
+          for (const UU of this.vY().meshes) - 1 !== UU.lightSources.indexOf(this) && UU._markSubMeshesAsLightDirty()
+        }
+        _computePhotometricScale() {
+          this._photometricScale = this._getPhotometricScale(), this.vY().resetCachedMaterial()
+        }
+        _getPhotometricScale() {
+          let uU = 0;
+          const FU = this.getTypeID();
+          let tU = this.intensityMode;
+          switch (tU === UU.INTENSITYMODE_AUTOMATIC && (tU = FU === UU.LIGHTTYPEID_DIRECTIONALLIGHT ? UU.INTENSITYMODE_ILLUMINANCE : UU.INTENSITYMODE_LUMINOUSINTENSITY), FU) {
+            case UU.LIGHTTYPEID_POINTLIGHT:
+            case UU.LIGHTTYPEID_SPOTLIGHT:
+              switch (tU) {
+                case UU.INTENSITYMODE_LUMINOUSPOWER:
+                  uU = 1 / (4 * Math.PI);
+                  break;
+                case UU.INTENSITYMODE_LUMINOUSINTENSITY:
+                  uU = 1;
+                  break;
+                case UU.INTENSITYMODE_LUMINANCE:
+                  uU = this.radius * this.radius
+              }
+              break;
+            case UU.LIGHTTYPEID_DIRECTIONALLIGHT:
+              switch (tU) {
+                case UU.INTENSITYMODE_ILLUMINANCE:
+                  uU = 1;
+                  break;
+                case UU.INTENSITYMODE_LUMINANCE: {
+                  let UU = this.radius;
+                  UU = Math.max(UU, .001);
+                  uU = 2 * Math.PI * (1 - Math.cos(UU));
+                  break
+                }
+              }
+              break;
+            case UU.LIGHTTYPEID_HEMISPHERICLIGHT:
+            case UU.LIGHTTYPEID_RECT_AREALIGHT:
+              uU = 1
+          }
+          return uU
+        }
+        _reorderLightsInScene() {
+          const UU = this.vY();
+          0 != this._renderPriority && (UU.requireLightSorting = !0), this.vY().sortLightsByPriority()
+        }
+        areLightTexturesReady() {
+          return !0
+        }
+        _isReady() {
+          return !0
+        }
+      }, uU = new WeakMap, (() => {
+        const uU = "function" === typeof Symbol && Symbol.metadata ? Object.create(PU[Symbol.metadata] ?? null) : void 0;
+        FU = [(0, aU.m)()], WU = [(0, aU.m)()], KU = [(0, aU.K)()], xU = [(0, aU.K)()], LU = [(0, aU.K)()], eU = [(0, aU.K)()], bU = [(0, aU.K)()], qU = [(0, aU.K)()], CU = [(0, aU.e)("_reorderLightsInScene")], vU = [(0, aU.K)("shadowEnabled")], iU = [(0, aU.K)("excludeWithLayerMask")], sU = [(0, aU.K)("includeOnlyWithLayerMask")], GU = [(0, aU.K)("lightmapMode")], (0, tU.j)(UU, null, LU, {
+          kind: "getter",
+          name: "range",
           static: !1,
           private: !1,
           access: {
-            has: UU => "wheelPrecision" in UU,
-            get: UU => UU.wheelPrecision,
-            set: (UU, oU) => {
-              UU.wheelPrecision = oU
-            }
+            has: UU => "range" in UU,
+            get: UU => UU.range
           },
-          metadata: VU
-        }, MU, ZU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "zoomToMouseLocation",
+          metadata: uU
+        }, null, hU), (0, tU.j)(UU, null, eU, {
+          kind: "getter",
+          name: "intensityMode",
           static: !1,
           private: !1,
           access: {
-            has: UU => "zoomToMouseLocation" in UU,
-            get: UU => UU.zoomToMouseLocation,
-            set: (UU, oU) => {
-              UU.zoomToMouseLocation = oU
-            }
+            has: UU => "intensityMode" in UU,
+            get: UU => UU.intensityMode
           },
-          metadata: VU
-        }, TU, PU), (0, qU.g)(null, null, DU, {
-          kind: "field",
-          name: "wheelDeltaPercentage",
+          metadata: uU
+        }, null, hU), (0, tU.j)(UU, null, bU, {
+          kind: "getter",
+          name: "radius",
           static: !1,
           private: !1,
           access: {
-            has: UU => "wheelDeltaPercentage" in UU,
-            get: UU => UU.wheelDeltaPercentage,
-            set: (UU, oU) => {
-              UU.wheelDeltaPercentage = oU
+            has: UU => "radius" in UU,
+            get: UU => UU.radius
+          },
+          metadata: uU
+        }, null, hU), (0, tU.j)(UU, null, CU, {
+          kind: "accessor",
+          name: "renderPriority",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "renderPriority" in UU,
+            get: UU => UU.renderPriority,
+            set: (UU, uU) => {
+              UU.renderPriority = uU
             }
           },
-          metadata: VU
-        }, pU, mU), VU && Object.defineProperty(UU, Symbol.metadata, {
+          metadata: uU
+        }, IU, kU), (0, tU.j)(null, null, FU, {
+          kind: "field",
+          name: "diffuse",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "diffuse" in UU,
+            get: UU => UU.diffuse,
+            set: (UU, uU) => {
+              UU.diffuse = uU
+            }
+          },
+          metadata: uU
+        }, EU, yU), (0, tU.j)(null, null, WU, {
+          kind: "field",
+          name: "specular",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "specular" in UU,
+            get: UU => UU.specular,
+            set: (UU, uU) => {
+              UU.specular = uU
+            }
+          },
+          metadata: uU
+        }, cU, zU), (0, tU.j)(null, null, KU, {
+          kind: "field",
+          name: "falloffType",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "falloffType" in UU,
+            get: UU => UU.falloffType,
+            set: (UU, uU) => {
+              UU.falloffType = uU
+            }
+          },
+          metadata: uU
+        }, JU, SU), (0, tU.j)(null, null, xU, {
+          kind: "field",
+          name: "intensity",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "intensity" in UU,
+            get: UU => UU.intensity,
+            set: (UU, uU) => {
+              UU.intensity = uU
+            }
+          },
+          metadata: uU
+        }, ZU, jU), (0, tU.j)(null, null, qU, {
+          kind: "field",
+          name: "_renderPriority",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_renderPriority" in UU,
+            get: UU => UU._renderPriority,
+            set: (UU, uU) => {
+              UU._renderPriority = uU
+            }
+          },
+          metadata: uU
+        }, QU, rU), (0, tU.j)(null, null, vU, {
+          kind: "field",
+          name: "_shadowEnabled",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_shadowEnabled" in UU,
+            get: UU => UU._shadowEnabled,
+            set: (UU, uU) => {
+              UU._shadowEnabled = uU
+            }
+          },
+          metadata: uU
+        }, BU, MU), (0, tU.j)(null, null, iU, {
+          kind: "field",
+          name: "_excludeWithLayerMask",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_excludeWithLayerMask" in UU,
+            get: UU => UU._excludeWithLayerMask,
+            set: (UU, uU) => {
+              UU._excludeWithLayerMask = uU
+            }
+          },
+          metadata: uU
+        }, XU, RU), (0, tU.j)(null, null, sU, {
+          kind: "field",
+          name: "_includeOnlyWithLayerMask",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_includeOnlyWithLayerMask" in UU,
+            get: UU => UU._includeOnlyWithLayerMask,
+            set: (UU, uU) => {
+              UU._includeOnlyWithLayerMask = uU
+            }
+          },
+          metadata: uU
+        }, fU, lU), (0, tU.j)(null, null, GU, {
+          kind: "field",
+          name: "_lightmapMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "_lightmapMode" in UU,
+            get: UU => UU._lightmapMode,
+            set: (UU, uU) => {
+              UU._lightmapMode = uU
+            }
+          },
+          metadata: uU
+        }, OU, TU), uU && Object.defineProperty(UU, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: VU
+          value: uU
         })
-      })(), UU
-    })();
-    eU.b.ArcRotateCameraMouseWheelInput = QU;
-    var AU, HU, bU = yU(43262);
-    class xU extends eU.d {
-      constructor(UU) {
-        super(UU)
-      }
-      addMouseWheel() {
-        return this.add(new QU), this
-      }
-      addPointers() {
-        return this.add(new aU), this
-      }
-      addKeyboard() {
-        return this.add(new JU), this
-      }
-    }(AU = xU.prototype).addVRDeviceOrientation ?? (AU.addVRDeviceOrientation = (0, bU.h)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (HU = xU.prototype).addGamepad ?? (HU.addGamepad = (0, bU.h)("ArcRotateCameraInputsManager", "addGamepad"));
-    var NU = yU(40021),
-      zU = yU(43608),
-      vU = yU(43613);
-    class tU extends zU.c {
-      constructor(UU, oU, yU) {
-        super(UU, oU, yU), this.input = new vU.c({
-          pan: (UU, oU) => {
-            this.panAccumulatedPixels.x += UU, this.panAccumulatedPixels.y += oU
-          },
-          rotate: (UU, oU) => {
-            this.rotationAccumulatedPixels.x += UU, this.rotationAccumulatedPixels.y += oU
-          },
-          zoom: UU => {
-            this.zoomAccumulatedPixels += UU
-          }
-        }, (() => this._createDefaultInputMap()))
-      }
-      _createDefaultInputMap() {
-        return [{
-          source: "pointer",
-          button: 0,
-          modifiers: {
-            ctrl: !0
-          },
-          interaction: "pan"
-        }, {
-          source: "pointer",
-          button: 0,
-          interaction: "rotate"
-        }, {
-          source: "pointer",
-          button: 2,
-          interaction: "pan"
-        }, {
-          source: "wheel",
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          key: [187, 107, 189, 109],
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          modifiers: {
-            ctrl: !0
-          },
-          interaction: "pan"
-        }, {
-          source: "keyboard",
-          modifiers: {
-            alt: !0
-          },
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          interaction: "rotate"
-        }]
-      }
-    }
-
-    function gU(UU, oU) {
-      return isNaN(UU) ? oU : UU
-    }
-    let LU = (() => {
-        var UU;
-        let oU, yU, MU, nU, TU, pU, mU, eU, sU, rU, aU, OU, JU, GU, YU, QU, AU, HU, bU, NU, zU, vU, LU, IU, BU, jU, SU, dU, uU = FU.f,
-          XU = [],
-          EU = [],
-          WU = [],
-          cU = [],
-          iU = [],
-          fU = [],
-          Uo = [],
-          oo = [],
-          yo = [],
-          qo = [],
-          Ro = [],
-          Do = [],
-          Vo = [],
-          ko = [],
-          Mo = [],
-          Zo = [],
-          no = [],
-          To = [],
-          ho = [],
-          Po = [],
-          po = [],
-          mo = [],
-          Co = [],
-          wo = [],
-          Ko = [],
-          Fo = [],
-          eo = [],
-          so = [],
-          ro = [],
-          ao = [],
-          Oo = [],
-          Jo = [],
-          Go = [],
-          Yo = [],
-          Qo = [],
-          Ao = [],
-          Ho = [],
-          bo = [],
-          xo = [],
-          No = [],
-          zo = [],
-          vo = [],
-          to = [],
-          go = [],
-          Lo = [],
-          Io = [],
-          Bo = [];
-        return UU = class extends uU {
-          get target() {
-            return this.zT
-          }
-          set target(UU) {
-            this.setTarget(UU)
-          }
-          get targetHost() {
-            return this._targetHost
-          }
-          set targetHost(UU) {
-            UU && this.setTarget(UU)
-          }
-          getTarget() {
-            return this.target
-          }
-          get position() {
-            return this._position
-          }
-          set position(UU) {
-            this.setPosition(UU)
-          }
-          set upVector(UU) {
-            this._upToYMatrix || (this._yToUpMatrix = new VU.e, this._upToYMatrix = new VU.e, this._upVector = VU.q.Zero()), UU.normalize(), this._upVector.Av(UU), this.setMatUp()
-          }
-          get upVector() {
-            return this._upVector
-          }
-          setMatUp() {
-            VU.e.RotationAlignToRef(VU.q.UpReadOnly, this._upVector, this._yToUpMatrix), VU.e.RotationAlignToRef(this._upVector, VU.q.UpReadOnly, this._upToYMatrix)
-          }
-          get inertialAlphaOffset() {
-            if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
-            if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const UU = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(UU) < this._rotationEpsilon ? 0 : UU
-          }
-          set inertialAlphaOffset(UU) {
-            this._inertialAlphaOffset = UU, 0 === UU && this.movement.resetRotationVelocity()
-          }
-          get inertialBetaOffset() {
-            if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
-            if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const UU = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(UU) < this._rotationEpsilon ? 0 : UU
-          }
-          set inertialBetaOffset(UU) {
-            this._inertialBetaOffset = UU, 0 === UU && this.movement.resetRotationVelocity()
-          }
-          get inertialRadiusOffset() {
-            if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
-            if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const UU = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(UU) < this._rotationEpsilon ? 0 : UU
-          }
-          set inertialRadiusOffset(UU) {
-            this._inertialRadiusOffset = UU, 0 === UU && this.movement.resetZoomVelocity()
-          }
-          get panningInertia() {
-            return this._panningInertia
-          }
-          set panningInertia(UU) {
-            this._panningInertia = UU, this.movement && (this.movement.panInertia = UU)
-          }
-          get inertia() {
-            return this._inertia
-          }
-          set inertia(UU) {
-            this._inertia = UU, this.movement && (this.movement.rotationInertia = UU, this.movement.zoomInertia = UU)
-          }
-          get angularSensibilityX() {
-            const UU = this.inputs.attached.pointers;
-            return UU ? UU.angularSensibilityX : 0
-          }
-          set angularSensibilityX(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.angularSensibilityX = UU)
-          }
-          get angularSensibilityY() {
-            const UU = this.inputs.attached.pointers;
-            return UU ? UU.angularSensibilityY : 0
-          }
-          set angularSensibilityY(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.angularSensibilityY = UU)
-          }
-          get pinchPrecision() {
-            const UU = this.inputs.attached.pointers;
-            return UU ? UU.pinchPrecision : 0
-          }
-          set pinchPrecision(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.pinchPrecision = UU)
-          }
-          get pinchDeltaPercentage() {
-            const UU = this.inputs.attached.pointers;
-            return UU ? UU.pinchDeltaPercentage : 0
-          }
-          set pinchDeltaPercentage(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.pinchDeltaPercentage = UU)
-          }
-          get useNaturalPinchZoom() {
-            const UU = this.inputs.attached.pointers;
-            return !!UU && UU.useNaturalPinchZoom
-          }
-          set useNaturalPinchZoom(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.useNaturalPinchZoom = UU)
-          }
-          get panningSensibility() {
-            const UU = this.inputs.attached.pointers;
-            return UU ? UU.panningSensibility : 0
-          }
-          set panningSensibility(UU) {
-            const oU = this.inputs.attached.pointers;
-            oU && (oU.panningSensibility = UU)
-          }
-          get keysUp() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysUp : []
-          }
-          set keysUp(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysUp = UU)
-          }
-          get keysDown() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysDown : []
-          }
-          set keysDown(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysDown = UU)
-          }
-          get keysLeft() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysLeft : []
-          }
-          set keysLeft(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysLeft = UU)
-          }
-          get keysRight() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRight : []
-          }
-          set keysRight(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRight = UU)
-          }
-          get wheelPrecision() {
-            const UU = this.inputs.attached.mousewheel;
-            return UU ? UU.wheelPrecision : 0
-          }
-          set wheelPrecision(UU) {
-            const oU = this.inputs.attached.mousewheel;
-            oU && (oU.wheelPrecision = UU)
-          }
-          get zoomToMouseLocation() {
-            const UU = this.inputs.attached.mousewheel;
-            return !!UU && UU.zoomToMouseLocation
-          }
-          set zoomToMouseLocation(UU) {
-            const oU = this.inputs.attached.mousewheel;
-            oU && (oU.zoomToMouseLocation = UU)
-          }
-          get wheelDeltaPercentage() {
-            const UU = this.inputs.attached.mousewheel;
-            return UU ? UU.wheelDeltaPercentage : 0
-          }
-          set wheelDeltaPercentage(UU) {
-            const oU = this.inputs.attached.mousewheel;
-            oU && (oU.wheelDeltaPercentage = UU)
-          }
-          get _useCtrlForPanning() {
-            return this._useCtrlForPanningInternal
-          }
-          set _useCtrlForPanning(UU) {
-            this._useCtrlForPanningInternal = UU;
-            const oU = this.movement.input,
-              yU = oU.getEntry("keyboard", "pan", {
-                modifiers: {
-                  ctrl: !0
-                }
-              });
-            !UU && yU ? oU.inputMap.splice(oU.inputMap.indexOf(yU), 1) : UU && !yU && oU.addEntry({
-              source: "keyboard",
-              modifiers: {
-                ctrl: !0
-              },
-              interaction: "pan"
-            });
-            const qU = oU.getEntry("pointer", "pan", {
-              modifiers: {
-                ctrl: !0
-              }
-            });
-            !UU && qU ? oU.inputMap.splice(oU.inputMap.indexOf(qU), 1) : UU && !qU && oU.addEntry({
-              source: "pointer",
-              button: 0,
-              modifiers: {
-                ctrl: !0
-              },
-              interaction: "pan"
-            })
-          }
-          get _panningMouseButton() {
-            return this._panningMouseButtonInternal
-          }
-          set _panningMouseButton(UU) {
-            this._panningMouseButtonInternal = UU;
-            const oU = this.movement.input.getEntry("pointer", "pan", {
-              modifiers: {}
-            });
-            oU && (oU.button = UU)
-          }
-          get isInterpolating() {
-            return this._isInterpolating
-          }
-          get bouncingBehavior() {
-            return this._bouncingBehavior
-          }
-          get useBouncingBehavior() {
-            return null != this._bouncingBehavior
-          }
-          set useBouncingBehavior(UU) {
-            UU !== this.useBouncingBehavior && (UU ? (this._bouncingBehavior = new CU, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
-          }
-          get framingBehavior() {
-            return this._framingBehavior
-          }
-          get useFramingBehavior() {
-            return null != this._framingBehavior
-          }
-          set useFramingBehavior(UU) {
-            UU !== this.useFramingBehavior && (UU ? (this._framingBehavior = new wU, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
-          }
-          get autoRotationBehavior() {
-            return this._autoRotationBehavior
-          }
-          get useAutoRotationBehavior() {
-            return null != this._autoRotationBehavior
-          }
-          set useAutoRotationBehavior(UU) {
-            UU !== this.useAutoRotationBehavior && (UU ? (this._autoRotationBehavior = new PU, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
-          }
-          constructor(UU, oU, yU, RU, kU, MU) {
-            var ZU;
-            let nU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(UU, VU.q.Zero(), MU, nU), ZU = this, this.alpha = ((0, qU.j)(this, XU), (0, qU.j)(this, EU, void 0)), this.beta = ((0, qU.j)(this, WU), (0, qU.j)(this, cU, void 0)), this.radius = ((0, qU.j)(this, iU), (0, qU.j)(this, fU, void 0)), this.overrideCloneAlphaBetaRadius = ((0, qU.j)(this, Uo), (0, qU.j)(this, oo, void 0)), this.zT = ((0, qU.j)(this, yo), (0, qU.j)(this, qo, void 0)), this._targetHost = ((0, qU.j)(this, Ro), (0, qU.j)(this, Do, void 0)), this._upToYMatrix = (0, qU.j)(this, Vo), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, qU.j)(this, ko, null), this.upperAlphaLimit = ((0, qU.j)(this, Mo), (0, qU.j)(this, Zo, null)), this.lowerBetaLimit = ((0, qU.j)(this, no), (0, qU.j)(this, To, .01)), this.upperBetaLimit = ((0, qU.j)(this, ho), (0, qU.j)(this, Po, Math.PI - .01)), this.lowerRadiusLimit = ((0, qU.j)(this, po), (0, qU.j)(this, mo, null)), this.upperRadiusLimit = ((0, qU.j)(this, Co), (0, qU.j)(this, wo, null)), this.lowerTargetYLimit = ((0, qU.j)(this, Ko), (0, qU.j)(this, Fo, -1 / 0)), this.inertialPanningX = ((0, qU.j)(this, eo), (0, qU.j)(this, so, 0)), this.inertialPanningY = ((0, qU.j)(this, ro), (0, qU.j)(this, ao, 0)), this.pinchToPanMaxDistance = ((0, qU.j)(this, Oo), (0, qU.j)(this, Jo, 20)), this.panningDistanceLimit = ((0, qU.j)(this, Go), (0, qU.j)(this, Yo, null)), this.panningOriginTarget = ((0, qU.j)(this, Qo), (0, qU.j)(this, Ao, VU.q.Zero())), this._panningInertia = ((0, qU.j)(this, Ho), .9), this._inertia = .9, this.zoomOnFactor = (0, qU.j)(this, bo, 1), this.targetScreenOffset = ((0, qU.j)(this, xo), (0, qU.j)(this, No, VU.p.Zero())), this.allowUpsideDown = ((0, qU.j)(this, zo), (0, qU.j)(this, vo, !0)), this.useInputToRestoreState = ((0, qU.j)(this, to), (0, qU.j)(this, go, !0)), this.restoreStateInterpolationFactor = ((0, qU.j)(this, Lo), (0, qU.j)(this, Io, 0)), this._currentInterpolationFactor = ((0, qU.j)(this, Bo), 0), this._viewMatrix = new VU.e, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new VU.q(1, 1, 0), this._transformedDirection = new VU.q, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new DU.e, this.checkCollisions = !1, this.collisionRadius = new VU.q(.5, .5, .5), this._previousPosition = VU.q.Zero(), this._collisionVelocity = VU.q.Zero(), this._newPosition = VU.q.Zero(), this._computationVector = VU.q.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new VU.q(NaN, NaN, NaN), this._goalTargetScreenOffset = new VU.p(NaN, NaN), this._onCollisionPositionChange = function(UU, oU) {
-              let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              yU ? (ZU.setPosition(oU), ZU.dh && ZU.dh(yU)) : ZU._previousPosition.Av(ZU._position);
-              const qU = Math.cos(ZU.alpha),
-                RU = Math.sin(ZU.alpha),
-                DU = Math.cos(ZU.beta);
-              let VU = Math.sin(ZU.beta);
-              0 === VU && (VU = 1e-4);
-              const kU = ZU._getTargetPosition();
-              ZU._computationVector.KqU(ZU.radius * qU * VU, ZU.radius * DU, ZU.radius * RU * VU), kU.addToRef(ZU._computationVector, ZU._newPosition), ZU._position.Av(ZU._newPosition);
-              let MU = ZU.upVector;
-              ZU.allowUpsideDown && ZU.beta < 0 && (MU = MU.clone(), MU = MU.fp()), ZU._computeViewMatrix(ZU._position, kU, MU), ZU._viewMatrix.addAtIndex(12, ZU.targetScreenOffset.x), ZU._viewMatrix.addAtIndex(13, ZU.targetScreenOffset.y), ZU._collisionTriggered = !1
-            }, this.zT = VU.q.Zero(), kU && this.setTarget(kU), this.alpha = oU, this.beta = yU, this.radius = RU, this.getViewMatrix(), this.inputs = new xU(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new tU(this.iW(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
-          }
-          _initCache() {
-            super._initCache(), this._cache.zT = new VU.q(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = VU.p.Zero()
-          }
-          _updateCache(UU) {
-            UU || super._updateCache(), this._cache.zT.Av(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.Av(this.targetScreenOffset)
-          }
-          _getTargetPosition() {
-            if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const UU = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? UU.addToRef(this._targetBoundingCenter, this.zT) : this.zT.Av(UU)
-            }
-            const UU = this._getLockedTargetPosition();
-            return UU || this.zT
-          }
-          storeState() {
-            return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
-          }
-          _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > hU.b && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
-          }
-          stopInterpolation() {
-            this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
-          }
-          interpolateTo() {
-            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              DU = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != DU ? this._currentInterpolationFactor = DU : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = gU(UU, this._goalAlpha), this._goalBeta = gU(oU, this._goalBeta), this._goalRadius = gU(yU, this._goalRadius), this._goalTarget.set(gU(qU.x, this._goalTarget.x), gU(qU.y, this._goalTarget.y), gU(qU.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(gU(RU.x, this._goalTargetScreenOffset.x), gU(RU.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, kU.Clamp)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, kU.Clamp)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, kU.Clamp)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, kU.Clamp)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
-          }
-          _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.zT.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
-          }
-          attachControl(UU, oU) {
-            let yU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const RU = arguments;
-            oU = lU.m.BackCompatCameraNoPreventDefault(RU), this._useCtrlForPanning = yU, this._panningMouseButton = qU, "boolean" === typeof RU[0] && (RU.length > 1 && (this._useCtrlForPanning = RU[1]), RU.length > 2 && (this._panningMouseButton = RU[2])), this.inputs.attachElement(oU), this._reset = () => {
-              this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
-            }
-          }
-          detachControl() {
-            this.inputs.detachElement(), this._reset && this._reset()
-          }
-          _applyRotationAndZoomDelta(UU, oU, yU) {
-            const qU = this.invertRotation ? -1 : 1;
-            let RU = UU * this._calculateHandednessMultiplier();
-            this.beta < 0 && (RU *= -1), this.alpha += RU * qU, this.beta += oU * qU, this.radius -= yU
-          }
-          _applyPanDelta(UU, oU) {
-            const yU = VU.l.cp[0].KqU(UU, oU, oU);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), yU.multiplyInPlace(this.panningAxis), VU.q.TransformNormalToRef(yU, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const UU = this.upVector,
-                oU = VU.q.CrossToRef(this._transformedDirection, UU, this._transformedDirection);
-              VU.q.CrossToRef(UU, oU, this._transformedDirection)
-            } else this.panningAxis.y || (this._transformedDirection.y = 0);
-            if (!this._targetHost)
-              if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.zT);
-                VU.q.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.zT.Av(this._transformedDirection)
-              } else {
-                if (this.parent) {
-                  const UU = VU.l.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(UU), UU.transposeToRef(UU), VU.q.TransformCoordinatesToRef(this._transformedDirection, UU, this._transformedDirection)
-                }
-                this.zT.addInPlace(this._transformedDirection)
-              }
-          }
-          _checkInputs() {
-            if (this._collisionTriggered) return;
-            this.inputs.checkInputs();
-            let UU = !1;
-            this.movement.computeCurrentFrameDeltas();
-            const oU = this.movement.rotationDeltaCurrentFrame,
-              yU = this.movement.zoomDeltaCurrentFrame,
-              qU = this.movement.panDeltaCurrentFrame;
-            if (0 === oU.x && 0 === oU.y && 0 === yU && 0 === qU.x && 0 === qU.y || (UU = !0, 0 === oU.x && 0 === oU.y && 0 === yU || this._applyRotationAndZoomDelta(oU.x, oU.y, yU), 0 === qU.x && 0 === qU.y || this._applyPanDelta(qU.x, qU.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), UU = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
-              this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const oU = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < oU && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < oU && (this.inertialPanningY = 0), UU = !0
-            }
-            if (UU) this.stopInterpolation();
-            else if (this._isInterpolating) {
-              let UU = !1;
-              const oU = this._scene.Ep().getDeltaTime() / 1e3,
-                yU = 1 - Math.pow(2, -oU / this._currentInterpolationFactor),
-                qU = gU(this._goalRadius, this.radius);
-              if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const oU = VU.l.cp[0].set(gU(this._goalTarget.x, this.zT.x), gU(this._goalTarget.y, this.zT.y), gU(this._goalTarget.z, this.zT.z));
-                VU.q.LerpToRef(this.target, oU, yU, this.zT), 10 * VU.q.Distance(this.target, oU) / qU < hU.b ? (this._goalTarget.set(NaN, NaN, NaN), this.target.Av(oU), this.setTarget(this.target, !1, !0, !0)) : UU = !0
-              }
-              if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const oU = VU.h.RotationAlphaBetaGammaToRef(gU(this._goalAlpha, this.alpha), gU(this._goalBeta, this.beta), 0, VU.l.Quaternion[0]),
-                  qU = VU.h.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, VU.l.Quaternion[1]),
-                  RU = VU.h.SlerpToRef(qU, oU, yU, VU.l.Quaternion[2]);
-                RU.normalize();
-                const DU = RU.toAlphaBetaGammaToRef(VU.l.cp[0]);
-                if (this.alpha = DU.x, this.beta = DU.y, RU.isApprox(oU, hU.b / 5)) {
-                  this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const UU = oU.toAlphaBetaGammaToRef(VU.l.cp[0]);
-                  this.alpha = UU.x, this.beta = UU.y
-                } else UU = !0
-              }
-              if (isNaN(this._goalRadius) || (this.radius += (qU - this.radius) * yU, Math.abs(qU / this.radius - 1) < hU.b ? (this._goalRadius = NaN, this.radius = qU) : UU = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const oU = VU.l.Vector2[0].set(gU(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), gU(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                VU.p.LerpToRef(this.targetScreenOffset, oU, yU, this.targetScreenOffset), VU.p.Distance(this.targetScreenOffset, oU) < hU.b ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.Av(oU)) : UU = !0
-              }
-              this._isInterpolating = UU
-            }
-            this._checkLimits(), super._checkInputs()
-          }
-          _checkLimits() {
-            null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
-          }
-          rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || VU.q.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const UU = this.alpha;
-            var oU, yU;
-            this.alpha = function(UU) {
-              let oU = Math.PI / 2;
-              return 0 === UU.x && 0 === UU.z || (oU = Math.acos(UU.x / Math.sqrt(Math.pow(UU.x, 2) + Math.pow(UU.z, 2)))), UU.z < 0 && (oU = 2 * Math.PI - oU), oU
-            }(this._computationVector), this.beta = (oU = this._computationVector.y, yU = this.radius, Math.acos(oU / yU));
-            const qU = Math.round((UU - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * qU * Math.PI, this._checkLimits()
-          }
-          setPosition(UU) {
-            this._position.equals(UU) || (this._position.Av(UU), this.rebuildAnglesAndRadius())
-          }
-          setTarget(UU) {
-            let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (qU = this.overrideCloneAlphaBetaRadius ?? qU, UU.computeWorldMatrix) oU && UU.n_ ? this._targetBoundingCenter = UU.n_().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, UU.computeWorldMatrix(), this._targetHost = UU, this.zT = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
-            else {
-              const oU = UU,
-                qU = this._getTargetPosition();
-              if (qU && !yU && qU.equals(oU)) return;
-              this._targetHost = null, this.zT = oU, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
-            }
-            qU || this.rebuildAnglesAndRadius()
-          }
-          _getViewMatrix() {
-            const UU = Math.cos(this.alpha),
-              oU = Math.sin(this.alpha),
-              yU = Math.cos(this.beta);
-            let qU = Math.sin(this.beta);
-            0 === qU && (qU = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const RU = this._getTargetPosition();
-            if (this._computationVector.KqU(this.radius * UU * qU, this.radius * yU, this.radius * oU * qU), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || VU.q.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), RU.addToRef(this._computationVector, this._newPosition), this.iW().collisionsEnabled && this.checkCollisions) {
-              const UU = this.iW().collisionCoordinator;
-              this._collider || (this._collider = UU.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, UU.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
-            } else {
-              this._position.Av(this._newPosition);
-              let UU = this.upVector;
-              this.allowUpsideDown && qU < 0 && (UU = UU.fp()), this._computeViewMatrix(this._position, RU, UU), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
-            }
-            return this._currentTarget.Av(RU), this._viewMatrix
-          }
-          zoomOn(UU) {
-            let oU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            UU = UU || this.iW().meshes;
-            const yU = ZU.b.MinMax(UU);
-            let qU = this._calculateLowerRadiusFromModelBoundingSphere(yU.min, yU.max);
-            if (qU = Math.max(Math.min(qU, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = qU * this.zoomOnFactor, this.mode === KU.d.ORTHOGRAPHIC_CAMERA) {
-              const UU = this.iW().Ep().getAspectRatio(this),
-                oU = qU * this.zoomOnFactor / 2;
-              this.orthoLeft = -oU * UU, this.orthoRight = oU * UU, this.orthoBottom = -oU, this.orthoTop = oU
-            }
-            this.focusOn({
-              min: yU.min,
-              max: yU.max,
-              distance: qU
-            }, oU)
-          }
-          focusOn(UU) {
-            let oU, yU, qU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === UU.min) {
-              const qU = UU || this.iW().meshes;
-              oU = ZU.b.MinMax(qU), yU = VU.q.Distance(oU.min, oU.max)
-            } else {
-              oU = UU, yU = UU.distance
-            }
-            this.zT = ZU.b.Center(oU), qU || (this.maxZ = 2 * yU)
-          }
-          createRigCamera(oU, yU) {
-            let qU = 0;
-            switch (this.cameraRigMode) {
-              case KU.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case KU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case KU.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case KU.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case KU.d.RIG_MODE_VR:
-                qU = this._cameraRigParams.stereoHalfAngle * (0 === yU ? 1 : -1);
-                break;
-              case KU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                qU = this._cameraRigParams.stereoHalfAngle * (0 === yU ? -1 : 1)
-            }
-            const RU = new UU(oU, this.alpha + qU, this.beta, this.radius, this.zT, this.iW());
-            return RU._cameraRigParams = {}, RU.isRigCamera = !0, RU.rigParent = this, RU.upVector = this.upVector, RU.mode = this.mode, RU.orthoLeft = this.orthoLeft, RU.orthoRight = this.orthoRight, RU.orthoBottom = this.orthoBottom, RU.orthoTop = this.orthoTop, RU
-          }
-          _updateRigCameras() {
-            const UU = this._rigCameras[0],
-              oU = this._rigCameras[1];
-            switch (UU.beta = oU.beta = this.beta, this.cameraRigMode) {
-              case KU.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case KU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case KU.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case KU.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case KU.d.RIG_MODE_VR:
-                UU.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, oU.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
-                break;
-              case KU.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                UU.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, oU.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
-            }
-            super._updateRigCameras()
-          }
-          _calculateLowerRadiusFromModelBoundingSphere(UU, oU) {
-            let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const qU = VU.q.Distance(UU, oU),
-              RU = this.iW().Ep().getAspectRatio(this),
-              DU = Math.tan(this.fov / 2),
-              kU = DU * RU,
-              MU = .5 * qU * yU,
-              ZU = MU * Math.sqrt(1 + 1 / (kU * kU)),
-              nU = MU * Math.sqrt(1 + 1 / (DU * DU));
-            return Math.max(ZU, nU)
-          }
-          dispose() {
-            this.inputs.clear(), super.dispose()
-          }
-          getClassName() {
-            return "ArcRotateCamera"
-          }
-        }, (() => {
-          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(uU[Symbol.metadata] ?? null) : void 0;
-          oU = [(0, RU.L)()], yU = [(0, RU.L)()], MU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.J)("target")], pU = [(0, RU.y)("targetHost")], mU = [(0, RU.L)()], eU = [(0, RU.L)()], sU = [(0, RU.L)()], rU = [(0, RU.L)()], aU = [(0, RU.L)()], OU = [(0, RU.L)()], JU = [(0, RU.L)()], GU = [(0, RU.L)()], YU = [(0, RU.L)()], QU = [(0, RU.L)()], AU = [(0, RU.L)()], HU = [(0, RU.L)()], bU = [(0, RU.L)()], NU = [(0, RU.L)()], zU = [(0, RU.J)()], vU = [(0, RU.L)()], LU = [(0, RU.L)()], IU = [(0, RU.L)()], BU = [(0, RU.F)()], jU = [(0, RU.L)()], SU = [(0, RU.L)()], dU = [(0, RU.L)()], (0, qU.g)(UU, null, mU, {
-            kind: "getter",
-            name: "inertialAlphaOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "inertialAlphaOffset" in UU,
-              get: UU => UU.inertialAlphaOffset
-            },
-            metadata: DU
-          }, null, XU), (0, qU.g)(UU, null, eU, {
-            kind: "getter",
-            name: "inertialBetaOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "inertialBetaOffset" in UU,
-              get: UU => UU.inertialBetaOffset
-            },
-            metadata: DU
-          }, null, XU), (0, qU.g)(UU, null, sU, {
-            kind: "getter",
-            name: "inertialRadiusOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "inertialRadiusOffset" in UU,
-              get: UU => UU.inertialRadiusOffset
-            },
-            metadata: DU
-          }, null, XU), (0, qU.g)(UU, null, vU, {
-            kind: "getter",
-            name: "panningInertia",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "panningInertia" in UU,
-              get: UU => UU.panningInertia
-            },
-            metadata: DU
-          }, null, XU), (0, qU.g)(UU, null, LU, {
-            kind: "getter",
-            name: "zoomToMouseLocation",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "zoomToMouseLocation" in UU,
-              get: UU => UU.zoomToMouseLocation
-            },
-            metadata: DU
-          }, null, XU), (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "alpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "alpha" in UU,
-              get: UU => UU.alpha,
-              set: (UU, oU) => {
-                UU.alpha = oU
-              }
-            },
-            metadata: DU
-          }, EU, WU), (0, qU.g)(null, null, yU, {
-            kind: "field",
-            name: "beta",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "beta" in UU,
-              get: UU => UU.beta,
-              set: (UU, oU) => {
-                UU.beta = oU
-              }
-            },
-            metadata: DU
-          }, cU, iU), (0, qU.g)(null, null, MU, {
-            kind: "field",
-            name: "radius",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "radius" in UU,
-              get: UU => UU.radius,
-              set: (UU, oU) => {
-                UU.radius = oU
-              }
-            },
-            metadata: DU
-          }, fU, Uo), (0, qU.g)(null, null, nU, {
-            kind: "field",
-            name: "overrideCloneAlphaBetaRadius",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "overrideCloneAlphaBetaRadius" in UU,
-              get: UU => UU.overrideCloneAlphaBetaRadius,
-              set: (UU, oU) => {
-                UU.overrideCloneAlphaBetaRadius = oU
-              }
-            },
-            metadata: DU
-          }, oo, yo), (0, qU.g)(null, null, TU, {
-            kind: "field",
-            name: "zT",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "zT" in UU,
-              get: UU => UU.zT,
-              set: (UU, oU) => {
-                UU.zT = oU
-              }
-            },
-            metadata: DU
-          }, qo, Ro), (0, qU.g)(null, null, pU, {
-            kind: "field",
-            name: "_targetHost",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "_targetHost" in UU,
-              get: UU => UU._targetHost,
-              set: (UU, oU) => {
-                UU._targetHost = oU
-              }
-            },
-            metadata: DU
-          }, Do, Vo), (0, qU.g)(null, null, rU, {
-            kind: "field",
-            name: "lowerAlphaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "lowerAlphaLimit" in UU,
-              get: UU => UU.lowerAlphaLimit,
-              set: (UU, oU) => {
-                UU.lowerAlphaLimit = oU
-              }
-            },
-            metadata: DU
-          }, ko, Mo), (0, qU.g)(null, null, aU, {
-            kind: "field",
-            name: "upperAlphaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "upperAlphaLimit" in UU,
-              get: UU => UU.upperAlphaLimit,
-              set: (UU, oU) => {
-                UU.upperAlphaLimit = oU
-              }
-            },
-            metadata: DU
-          }, Zo, no), (0, qU.g)(null, null, OU, {
-            kind: "field",
-            name: "lowerBetaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "lowerBetaLimit" in UU,
-              get: UU => UU.lowerBetaLimit,
-              set: (UU, oU) => {
-                UU.lowerBetaLimit = oU
-              }
-            },
-            metadata: DU
-          }, To, ho), (0, qU.g)(null, null, JU, {
-            kind: "field",
-            name: "upperBetaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "upperBetaLimit" in UU,
-              get: UU => UU.upperBetaLimit,
-              set: (UU, oU) => {
-                UU.upperBetaLimit = oU
-              }
-            },
-            metadata: DU
-          }, Po, po), (0, qU.g)(null, null, GU, {
-            kind: "field",
-            name: "lowerRadiusLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "lowerRadiusLimit" in UU,
-              get: UU => UU.lowerRadiusLimit,
-              set: (UU, oU) => {
-                UU.lowerRadiusLimit = oU
-              }
-            },
-            metadata: DU
-          }, mo, Co), (0, qU.g)(null, null, YU, {
-            kind: "field",
-            name: "upperRadiusLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "upperRadiusLimit" in UU,
-              get: UU => UU.upperRadiusLimit,
-              set: (UU, oU) => {
-                UU.upperRadiusLimit = oU
-              }
-            },
-            metadata: DU
-          }, wo, Ko), (0, qU.g)(null, null, QU, {
-            kind: "field",
-            name: "lowerTargetYLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "lowerTargetYLimit" in UU,
-              get: UU => UU.lowerTargetYLimit,
-              set: (UU, oU) => {
-                UU.lowerTargetYLimit = oU
-              }
-            },
-            metadata: DU
-          }, Fo, eo), (0, qU.g)(null, null, AU, {
-            kind: "field",
-            name: "inertialPanningX",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "inertialPanningX" in UU,
-              get: UU => UU.inertialPanningX,
-              set: (UU, oU) => {
-                UU.inertialPanningX = oU
-              }
-            },
-            metadata: DU
-          }, so, ro), (0, qU.g)(null, null, HU, {
-            kind: "field",
-            name: "inertialPanningY",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "inertialPanningY" in UU,
-              get: UU => UU.inertialPanningY,
-              set: (UU, oU) => {
-                UU.inertialPanningY = oU
-              }
-            },
-            metadata: DU
-          }, ao, Oo), (0, qU.g)(null, null, bU, {
-            kind: "field",
-            name: "pinchToPanMaxDistance",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "pinchToPanMaxDistance" in UU,
-              get: UU => UU.pinchToPanMaxDistance,
-              set: (UU, oU) => {
-                UU.pinchToPanMaxDistance = oU
-              }
-            },
-            metadata: DU
-          }, Jo, Go), (0, qU.g)(null, null, NU, {
-            kind: "field",
-            name: "panningDistanceLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "panningDistanceLimit" in UU,
-              get: UU => UU.panningDistanceLimit,
-              set: (UU, oU) => {
-                UU.panningDistanceLimit = oU
-              }
-            },
-            metadata: DU
-          }, Yo, Qo), (0, qU.g)(null, null, zU, {
-            kind: "field",
-            name: "panningOriginTarget",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "panningOriginTarget" in UU,
-              get: UU => UU.panningOriginTarget,
-              set: (UU, oU) => {
-                UU.panningOriginTarget = oU
-              }
-            },
-            metadata: DU
-          }, Ao, Ho), (0, qU.g)(null, null, IU, {
-            kind: "field",
-            name: "zoomOnFactor",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "zoomOnFactor" in UU,
-              get: UU => UU.zoomOnFactor,
-              set: (UU, oU) => {
-                UU.zoomOnFactor = oU
-              }
-            },
-            metadata: DU
-          }, bo, xo), (0, qU.g)(null, null, BU, {
-            kind: "field",
-            name: "targetScreenOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "targetScreenOffset" in UU,
-              get: UU => UU.targetScreenOffset,
-              set: (UU, oU) => {
-                UU.targetScreenOffset = oU
-              }
-            },
-            metadata: DU
-          }, No, zo), (0, qU.g)(null, null, jU, {
-            kind: "field",
-            name: "allowUpsideDown",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "allowUpsideDown" in UU,
-              get: UU => UU.allowUpsideDown,
-              set: (UU, oU) => {
-                UU.allowUpsideDown = oU
-              }
-            },
-            metadata: DU
-          }, vo, to), (0, qU.g)(null, null, SU, {
-            kind: "field",
-            name: "useInputToRestoreState",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "useInputToRestoreState" in UU,
-              get: UU => UU.useInputToRestoreState,
-              set: (UU, oU) => {
-                UU.useInputToRestoreState = oU
-              }
-            },
-            metadata: DU
-          }, go, Lo), (0, qU.g)(null, null, dU, {
-            kind: "field",
-            name: "restoreStateInterpolationFactor",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "restoreStateInterpolationFactor" in UU,
-              get: UU => UU.restoreStateInterpolationFactor,
-              set: (UU, oU) => {
-                UU.restoreStateInterpolationFactor = oU
-              }
-            },
-            metadata: DU
-          }, Io, Bo), DU && Object.defineProperty(UU, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: DU
-          })
-        })(), UU
-      })(),
-      IU = !1;
-    IU || (IU = !0, MU.b.AddNodeConstructor("ArcRotateCamera", ((UU, oU) => () => new LU(UU, 0, 0, 1, VU.q.Zero(), oU))), (0, NU.e)("BABYLON.ArcRotateCamera", LU))
+      })(), UU.FALLOFF_DEFAULT = AU.b.FALLOFF_DEFAULT, UU.FALLOFF_PHYSICAL = AU.b.FALLOFF_PHYSICAL, UU.FALLOFF_GLTF = AU.b.FALLOFF_GLTF, UU.FALLOFF_STANDARD = AU.b.FALLOFF_STANDARD, UU.LIGHTMAP_DEFAULT = AU.b.LIGHTMAP_DEFAULT, UU.LIGHTMAP_SPECULAR = AU.b.LIGHTMAP_SPECULAR, UU.LIGHTMAP_SHADOWSONLY = AU.b.LIGHTMAP_SHADOWSONLY, UU.INTENSITYMODE_AUTOMATIC = AU.b.INTENSITYMODE_AUTOMATIC, UU.INTENSITYMODE_LUMINOUSPOWER = AU.b.INTENSITYMODE_LUMINOUSPOWER, UU.INTENSITYMODE_LUMINOUSINTENSITY = AU.b.INTENSITYMODE_LUMINOUSINTENSITY, UU.INTENSITYMODE_ILLUMINANCE = AU.b.INTENSITYMODE_ILLUMINANCE, UU.INTENSITYMODE_LUMINANCE = AU.b.INTENSITYMODE_LUMINANCE, UU.LIGHTTYPEID_POINTLIGHT = AU.b.LIGHTTYPEID_POINTLIGHT, UU.LIGHTTYPEID_DIRECTIONALLIGHT = AU.b.LIGHTTYPEID_DIRECTIONALLIGHT, UU.LIGHTTYPEID_SPOTLIGHT = AU.b.LIGHTTYPEID_SPOTLIGHT, UU.LIGHTTYPEID_HEMISPHERICLIGHT = AU.b.LIGHTTYPEID_HEMISPHERICLIGHT, UU.LIGHTTYPEID_RECT_AREALIGHT = AU.b.LIGHTTYPEID_RECT_AREALIGHT, UU
+    })()
   },
-  43623: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => qU.c
+  43979: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => oU
     });
-    var qU = yU(43625);
-    (0, qU.g)()
-  },
-  43625: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => nU,
-      g: () => hU
-    });
-    var qU = yU(43384),
-      RU = yU(43388),
-      DU = yU(39975),
-      VU = yU(40088),
-      kU = yU(43633),
-      MU = yU(43595),
-      ZU = yU(40021);
-    let nU = (() => {
-        var UU;
-        let oU, yU, MU = kU.c,
-          ZU = [],
-          nU = [],
-          TU = [],
-          hU = [];
-        return UU = class extends MU {
-          constructor(UU, oU, yU, RU) {
-            super(UU, yU, RU), this.groundColor = (0, qU.j)(this, ZU, new VU.d(0, 0, 0)), this.direction = ((0, qU.j)(this, nU), (0, qU.j)(this, TU, void 0)), (0, qU.j)(this, hU), this.direction = oU || DU.q.Up()
-          }
-          _buildUniformLayout() {
-            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
-          }
-          getClassName() {
-            return "HemisphericLight"
-          }
-          setDirectionToTarget(UU) {
-            return this.direction = DU.q.Normalize(UU.subtract(DU.q.Zero())), this.direction
-          }
-          getShadowGenerator() {
-            return null
-          }
-          transferToEffect(UU, oU) {
-            const yU = DU.q.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", yU.x, yU.y, yU.z, 0, oU), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), oU), this
-          }
-          transferToNodeMaterialEffect(UU, oU) {
-            const yU = DU.q.Normalize(this.direction);
-            return UU.setFloat3(oU, yU.x, yU.y, yU.z), this
-          }
-          computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = DU.e.Identity()), this._worldMatrix
-          }
-          getTypeID() {
-            return kU.c.LIGHTTYPEID_HEMISPHERICLIGHT
-          }
-          prepareLightSpecificDefines(UU, oU) {
-            UU["HEMILIGHT" + oU] = !0
-          }
-        }, (() => {
-          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(MU[Symbol.metadata] ?? null) : void 0;
-          oU = [(0, RU.m)()], yU = [(0, RU.J)()], (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "groundColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "groundColor" in UU,
-              get: UU => UU.groundColor,
-              set: (UU, oU) => {
-                UU.groundColor = oU
-              }
-            },
-            metadata: DU
-          }, ZU, nU), (0, qU.g)(null, null, yU, {
-            kind: "field",
-            name: "direction",
-            static: !1,
-            private: !1,
-            access: {
-              has: UU => "direction" in UU,
-              get: UU => UU.direction,
-              set: (UU, oU) => {
-                UU.direction = oU
-              }
-            },
-            metadata: DU
-          }, TU, hU), DU && Object.defineProperty(UU, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: DU
-          })
-        })(), UU
-      })(),
-      TU = !1;
-
-    function hU() {
-      TU || (TU = !0, MU.b.AddNodeConstructor("Light_Type_3", ((UU, oU) => () => new nU(UU, DU.q.Zero(), oU))), (0, ZU.e)("BABYLON.HemisphericLight", nU))
+    var tU = FU(43768),
+      aU = FU(40401),
+      gU = FU(43775),
+      pU = FU(40427),
+      nU = FU(40425),
+      NU = FU(43658),
+      dU = FU(43795);
+    class AU {
+      constructor() {
+        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new pU.c, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new pU.c, this._inheritVisibility = !1, this._isVisible = !0
+      }
     }
+    let oU = (() => {
+      var UU;
+      let uU, FU, oU, WU, KU, xU = [],
+        LU = [],
+        eU = [],
+        bU = [],
+        qU = [],
+        CU = [],
+        vU = [],
+        iU = [],
+        sU = [],
+        GU = [];
+      return UU = class {
+        static AddNodeConstructor(UU, uU) {
+          this._NodeConstructors[UU] = uU
+        }
+        static Construct(UU, uU, FU, tU) {
+          const aU = this._NodeConstructors[UU];
+          return aU ? aU(uU, FU, tU) : null
+        }
+        set accessibilityTag(UU) {
+          this._accessibilityTag = UU, this.onAccessibilityTagChangedObservable.notifyObservers(UU)
+        }
+        get accessibilityTag() {
+          return this._accessibilityTag
+        }
+        get doNotSerialize() {
+          return !!this._nodeDataStorage._doNotSerialize || !!this._parentNode && this._parentNode.doNotSerialize
+        }
+        set doNotSerialize(UU) {
+          this._nodeDataStorage._doNotSerialize = UU
+        }
+        uZ() {
+          return this._nodeDataStorage._isDisposed
+        }
+        set parent(UU) {
+          if (this._parentNode === UU) return;
+          const uU = this._parentNode;
+          if (this._parentNode && void 0 !== this._parentNode._children && null !== this._parentNode._children) {
+            const uU = this._parentNode._children.indexOf(this); - 1 !== uU && this._parentNode._children.splice(uU, 1), UU || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
+          }
+          this._parentNode = UU, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), uU || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
+        }
+        get parent() {
+          return this._parentNode
+        }
+        get inheritVisibility() {
+          return this._nodeDataStorage._inheritVisibility
+        }
+        set inheritVisibility(UU) {
+          this._nodeDataStorage._inheritVisibility = UU
+        }
+        get isVisible() {
+          return !(this.inheritVisibility && this._parentNode && !this._parentNode.isVisible) && this._nodeDataStorage._isVisible
+        }
+        set isVisible(UU) {
+          this._nodeDataStorage._isVisible = UU
+        }
+        _serializeAsParent(UU) {
+          UU.parentId = this.uniqueId
+        }
+        _addToSceneRootNodes() {
+          -1 === this._nodeDataStorage._sceneRootNodesIndex && (this._nodeDataStorage._sceneRootNodesIndex = this._scene.rootNodes.length, this._scene.rootNodes.push(this))
+        }
+        _removeFromSceneRootNodes() {
+          if (-1 !== this._nodeDataStorage._sceneRootNodesIndex) {
+            const UU = this._scene.rootNodes,
+              uU = UU.length - 1;
+            UU[this._nodeDataStorage._sceneRootNodesIndex] = UU[uU], UU[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
+          }
+        }
+        get animationPropertiesOverride() {
+          return this._animationPropertiesOverride ? this._animationPropertiesOverride : this._scene.animationPropertiesOverride
+        }
+        set animationPropertiesOverride(UU) {
+          this._animationPropertiesOverride = UU
+        }
+        getClassName() {
+          return "Node"
+        }
+        set onDispose(UU) {
+          this._onDisposeObserver && this.EY.remove(this._onDisposeObserver), this._onDisposeObserver = this.EY.add(UU)
+        }
+        get onEnabledStateChangedObservable() {
+          return this._nodeDataStorage._onEnabledStateChangedObservable
+        }
+        get onEffectiveEnabledStateChangedObservable() {
+          var UU;
+          return (UU = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (UU._onEffectiveEnabledStateChangedObservable = new pU.c)
+        }
+        get onClonedObservable() {
+          return this._nodeDataStorage._onClonedObservable
+        }
+        constructor(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+            FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+          this._isDirty = !1, this._nodeDataStorage = new AU, this.name = (0, tU.l)(this, xU, void 0), this.id = ((0, tU.l)(this, LU), (0, tU.l)(this, eU, void 0)), this.uniqueId = ((0, tU.l)(this, bU), (0, tU.l)(this, qU, void 0)), this.state = ((0, tU.l)(this, CU), (0, tU.l)(this, vU, "")), this.metadata = ((0, tU.l)(this, iU), (0, tU.l)(this, sU, null)), this._internalMetadata = (0, tU.l)(this, GU), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new pU.c, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = aU.e.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.EY = new pU.c, this._onDisposeObserver = null, this._behaviors = new Array, this.name = UU, this.id = UU, this._scene = uU || nU.e.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), FU && this._addToSceneRootNodes()
+        }
+        vY() {
+          return this._scene
+        }
+        uL() {
+          return this._scene.uL()
+        }
+        addBehavior(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return -1 !== this._behaviors.indexOf(UU) || (UU.init(), this._scene.isLoading && !uU ? this._scene.onDataLoadedObservable.addOnce((() => {
+            this._behaviors.includes(UU) && UU.attach(this)
+          })) : UU.attach(this), this._behaviors.push(UU)), this
+        }
+        removeBehavior(UU) {
+          const uU = this._behaviors.indexOf(UU);
+          return -1 === uU || (this._behaviors.splice(uU, 1), UU.detach()), this
+        }
+        get behaviors() {
+          return this._behaviors
+        }
+        getBehaviorByName(UU) {
+          for (const uU of this._behaviors)
+            if (uU.name === UU) return uU;
+          return null
+        }
+        getWorldMatrix() {
+          return this._currentRenderId !== this._scene.getRenderId() && this.computeWorldMatrix(), this._worldMatrix
+        }
+        _getWorldMatrixDeterminant() {
+          return this._worldMatrixDeterminantIsDirty && (this._worldMatrixDeterminantIsDirty = !1, this._worldMatrixDeterminant = this._worldMatrix.determinant()), this._worldMatrixDeterminant
+        }
+        get worldMatrixFromCache() {
+          return this._worldMatrix
+        }
+        _initCache() {
+          this._cache = {}
+        }
+        updateCache(UU) {
+          !UU && this.isSynchronized() || this._updateCache()
+        }
+        _getActionManagerForTrigger(UU) {
+          return this.parent ? this.parent._getActionManagerForTrigger(UU, !1) : null
+        }
+        _updateCache(UU) {}
+        _isSynchronized() {
+          return !0
+        }
+        _markSyncedWithParent() {
+          this._parentNode && (this._parentUpdateId = this._parentNode._childUpdateId)
+        }
+        isSynchronizedWithParent() {
+          return !this._parentNode || !this._parentNode._isDirty && this._parentUpdateId === this._parentNode._childUpdateId && this._parentNode.isSynchronized()
+        }
+        isSynchronized() {
+          return !(this._parentNode && !this.isSynchronizedWithParent()) && this._isSynchronized()
+        }
+        isReady() {
+          return this._nodeDataStorage._isReady
+        }
+        SaU(UU) {
+          return this._currentRenderId = Number.MAX_VALUE, this._isDirty = !0, this
+        }
+        isEnabled() {
+          return !1 === (!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) ? this._nodeDataStorage._isEnabled : !!this._nodeDataStorage._isEnabled && this._nodeDataStorage._isParentEnabled
+        }
+        _hasEffectiveEnabledStateObservers() {
+          const UU = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
+          return !!UU && UU.hasObservers()
+        }
+        _syncParentEnabledState() {
+          const UU = this._hasEffectiveEnabledStateObservers(),
+            uU = UU ? this.isEnabled() : null;
+          if (this._nodeDataStorage._isParentEnabled = !this._parentNode || this._parentNode.isEnabled(), this._children)
+            for (const FU of this._children) FU._syncParentEnabledState();
+          if (UU) {
+            const UU = this.isEnabled();
+            UU !== uU && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(UU)
+          }
+        }
+        QG(UU) {
+          if (this._nodeDataStorage._isEnabled === UU) return;
+          const uU = this._hasEffectiveEnabledStateObservers(),
+            FU = uU ? this.isEnabled() : null;
+          if (this._nodeDataStorage._isEnabled = UU, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(UU), uU) {
+            const UU = this.isEnabled();
+            UU !== FU && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(UU)
+          }
+        }
+        isDescendantOf(UU) {
+          return !!this.parent && (this.parent === UU || this.parent.isDescendantOf(UU))
+        }
+        _getDescendants(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            FU = arguments.length > 2 ? arguments[2] : void 0;
+          if (this._children)
+            for (let tU = 0; tU < this._children.length; tU++) {
+              const aU = this._children[tU];
+              FU && !FU(aU) || UU.push(aU), uU || aU._getDescendants(UU, !1, FU)
+            }
+        }
+        getDescendants(UU, uU) {
+          const FU = [];
+          return this._getDescendants(FU, UU, uU), FU
+        }
+        getChildMeshes(UU, uU) {
+          const FU = [];
+          return this._getDescendants(FU, UU, (UU => (!uU || uU(UU)) && void 0 !== UU.cullingStrategy)), FU
+        }
+        getChildren(UU) {
+          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          return this.getDescendants(uU, UU)
+        }
+        _setReady(UU) {
+          UU !== this._nodeDataStorage._isReady && (UU ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
+        }
+        getAnimationByName(UU) {
+          for (let uU = 0; uU < this.animations.length; uU++) {
+            const FU = this.animations[uU];
+            if (FU.name === UU) return FU
+          }
+          return null
+        }
+        createAnimationRange(uU, FU, tU) {
+          if (!this._ranges[uU]) {
+            this._ranges[uU] = UU._AnimationRangeFactory(uU, FU, tU);
+            for (let UU = 0, aU = this.animations.length; UU < aU; UU++) this.animations[UU] && this.animations[UU].createRange(uU, FU, tU)
+          }
+        }
+        deleteAnimationRange(UU) {
+          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          for (let FU = 0, tU = this.animations.length; FU < tU; FU++) this.animations[FU] && this.animations[FU].deleteRange(UU, uU);
+          this._ranges[UU] = null
+        }
+        getAnimationRange(UU) {
+          return this._ranges[UU] || null
+        }
+        clone(uU, FU, tU) {
+          const aU = dU.b.Clone((() => new UU(uU, this.vY())), this);
+          if (FU && (aU.parent = FU), !tU) {
+            const UU = this.getDescendants(!0);
+            for (let FU = 0; FU < UU.length; FU++) {
+              const tU = UU[FU];
+              tU.clone(uU + "." + tU.name, aU)
+            }
+          }
+          return aU
+        }
+        getAnimationRanges() {
+          const UU = [];
+          let uU;
+          for (uU in this._ranges) UU.push(this._ranges[uU]);
+          return UU
+        }
+        beginAnimation(UU, uU, FU, tU) {
+          const aU = this.getAnimationRange(UU);
+          return aU ? this._scene.beginAnimation(this, aU.from, aU.to, uU, FU, tU) : null
+        }
+        serializeAnimationRanges() {
+          const UU = [];
+          for (const uU in this._ranges) {
+            const FU = this._ranges[uU];
+            if (!FU) continue;
+            const tU = {};
+            tU.name = uU, tU.from = FU.from, tU.to = FU.to, UU.push(tU)
+          }
+          return UU
+        }
+        computeWorldMatrix(UU) {
+          return this._worldMatrix || (this._worldMatrix = aU.e.Identity()), this._worldMatrix
+        }
+        dispose(UU) {
+          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this._nodeDataStorage._isDisposed = !0, !UU) {
+            const FU = this.getDescendants(!0);
+            for (const tU of FU) tU.dispose(UU, uU)
+          }
+          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.EY.notifyObservers(this), this.EY.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
+          for (const FU of this._behaviors) FU.detach();
+          this._behaviors.length = 0, this.metadata = null
+        }
+        static ParseAnimationRanges(UU, uU, FU) {
+          if (uU.Ie)
+            for (let tU = 0; tU < uU.Ie.length; tU++) {
+              const FU = uU.Ie[tU];
+              UU.createAnimationRange(FU.name, FU.from, FU.to)
+            }
+        }
+        getHierarchyBoundingVectors() {
+          let UU, uU, FU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+            tU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          this.vY().incrementRenderId(), this.computeWorldMatrix(!0);
+          const gU = this;
+          if (gU.nD && gU.LJ) {
+            const FU = gU.nD();
+            UU = FU.boundingBox.minimumWorld.clone(), uU = FU.boundingBox.maximumWorld.clone()
+          } else UU = new aU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), uU = new aU.p(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+          if (FU) {
+            const FU = this.getDescendants(!1);
+            for (const gU of FU) {
+              const FU = gU;
+              if (FU.computeWorldMatrix(!0), tU && !tU(FU)) continue;
+              if (!FU.nD || 0 === FU.getTotalVertices()) continue;
+              const pU = FU.nD().boundingBox,
+                nU = pU.minimumWorld,
+                NU = pU.maximumWorld;
+              aU.p.CheckExtends(nU, UU, uU), aU.p.CheckExtends(NU, UU, uU)
+            }
+          }
+          return {
+            min: UU,
+            max: uU
+          }
+        }
+      }, (() => {
+        const aU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        uU = [(0, gU.K)()], FU = [(0, gU.K)()], oU = [(0, gU.K)()], WU = [(0, gU.K)()], KU = [(0, gU.K)()], (0, tU.j)(null, null, uU, {
+          kind: "field",
+          name: "name",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "name" in UU,
+            get: UU => UU.name,
+            set: (UU, uU) => {
+              UU.name = uU
+            }
+          },
+          metadata: aU
+        }, xU, LU), (0, tU.j)(null, null, FU, {
+          kind: "field",
+          name: "id",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "id" in UU,
+            get: UU => UU.id,
+            set: (UU, uU) => {
+              UU.id = uU
+            }
+          },
+          metadata: aU
+        }, eU, bU), (0, tU.j)(null, null, oU, {
+          kind: "field",
+          name: "uniqueId",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uniqueId" in UU,
+            get: UU => UU.uniqueId,
+            set: (UU, uU) => {
+              UU.uniqueId = uU
+            }
+          },
+          metadata: aU
+        }, qU, CU), (0, tU.j)(null, null, WU, {
+          kind: "field",
+          name: "state",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "state" in UU,
+            get: UU => UU.state,
+            set: (UU, uU) => {
+              UU.state = uU
+            }
+          },
+          metadata: aU
+        }, vU, iU), (0, tU.j)(null, null, KU, {
+          kind: "field",
+          name: "metadata",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "metadata" in UU,
+            get: UU => UU.metadata,
+            set: (UU, uU) => {
+              UU.metadata = uU
+            }
+          },
+          metadata: aU
+        }, sU, GU), aU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: aU
+        })
+      })(), UU._AnimationRangeFactory = (UU, uU, FU) => {
+        throw (0, NU.i)("AnimationRange")
+      }, UU._NodeConstructors = {}, UU
+    })()
   }
 };
 Object.freeze(modules);

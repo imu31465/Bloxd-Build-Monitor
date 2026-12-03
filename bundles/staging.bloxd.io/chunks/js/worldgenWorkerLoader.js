@@ -1,28 +1,28 @@
-export const id = 89;
-export const ids = [89];
+export const id = 91;
+export const ids = [91];
 export const modules = {
-  38802: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU
+  39243: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => aU
     });
-    const qU = {
+    const tU = {
       wait: function(UU) {
-        return new Promise((oU => {
-          setTimeout(oU, UU)
+        return new Promise((uU => {
+          setTimeout(uU, UU)
         }))
       },
       stallMs: 2e4
     };
-    class RU {
+    class aU {
       constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qU;
-        this.url = UU, this.options = oU, this.timing = yU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tU;
+        this.url = UU, this.options = uU, this.timing = FU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
       }
       ready() {
         if (null === this.fetched) {
           const UU = new AbortController;
-          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((oU => (this.fetchAbort === UU && (this.fetchAbort = null), oU)))
+          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((uU => (this.fetchAbort === UU && (this.fetchAbort = null), uU)))
         }
         return this.fetched
       }
@@ -39,83 +39,83 @@ export const modules = {
         return new Worker(this.scriptUrl, this.options)
       }
       async fetchWithRetries(UU) {
-        for (let oU = 0;; oU++) {
-          const yU = new URL(this.url);
-          if (oU > 0 && yU.searchParams.set("cache-bust", `${Date.now()}-${oU}`), await this.fetchWhole(yU, UU)) return this.scriptUrl = yU, !0;
-          if (oU >= 3 || UU.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** oU), UU.aborted) return !1
+        for (let uU = 0;; uU++) {
+          const FU = new URL(this.url);
+          if (uU > 0 && FU.searchParams.set("cache-bust", `${Date.now()}-${uU}`), await this.fetchWhole(FU, UU)) return this.scriptUrl = FU, !0;
+          if (uU >= 3 || UU.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** uU), UU.aborted) return !1
         }
       }
-      async fetchWhole(UU, oU) {
-        const yU = new AbortController;
-        let qU;
-        const RU = () => {
-            clearTimeout(qU), qU = setTimeout((() => {
-              yU.abort()
+      async fetchWhole(UU, uU) {
+        const FU = new AbortController;
+        let tU;
+        const aU = () => {
+            clearTimeout(tU), tU = setTimeout((() => {
+              FU.abort()
             }), this.timing.stallMs)
           },
-          DU = () => {
-            yU.abort()
+          gU = () => {
+            FU.abort()
           };
-        oU.addEventListener("abort", DU, {
+        uU.addEventListener("abort", gU, {
           once: !0
-        }), RU();
+        }), aU();
         try {
-          var VU;
-          const oU = await fetch(UU, {
-            signal: yU.signal
+          var pU;
+          const uU = await fetch(UU, {
+            signal: FU.signal
           });
-          if (!oU.ok) return !1;
-          const qU = null === (VU = oU.body) || void 0 === VU ? void 0 : VU.getReader();
-          if (!qU) return !1;
+          if (!uU.ok) return !1;
+          const tU = null === (pU = uU.body) || void 0 === pU ? void 0 : pU.getReader();
+          if (!tU) return !1;
           for (;;) {
             const {
               done: UU
-            } = await qU.read();
+            } = await tU.read();
             if (UU) return !0;
-            RU()
+            aU()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(qU), oU.removeEventListener("abort", DU)
+          clearTimeout(tU), uU.removeEventListener("abort", gU)
         }
       }
     }
   },
-  57063: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      createWorldgenWorker: () => nU,
-      prefetchWorldgenWorker: () => kU,
-      stopWorldgenWorkerPrefetch: () => MU,
-      worldgenWorkerReady: () => VU,
-      worldgenWorkerScriptUrl: () => ZU
+  57704: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      createWorldgenWorker: () => AU,
+      prefetchWorldgenWorker: () => nU,
+      stopWorldgenWorkerPrefetch: () => NU,
+      worldgenWorkerReady: () => pU,
+      worldgenWorkerScriptUrl: () => dU
     });
-    const qU = new(yU(38802).d)(new URL(yU.p + yU.u(88), yU.b), {
+    const tU = new(FU(39243).d)(new URL(FU.p + FU.u(90), FU.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let RU = !1,
-      DU = !1;
+    let aU = !1,
+      gU = !1;
 
-    function VU() {
-      return RU = !0, qU.ready()
-    }
-
-    function kU() {
-      qU.ready()
-    }
-
-    function MU() {
-      RU || DU || (DU = !0, qU.cancel())
-    }
-
-    function ZU() {
-      return qU.href
+    function pU() {
+      return aU = !0, tU.ready()
     }
 
     function nU() {
-      return qU.start()
+      tU.ready()
+    }
+
+    function NU() {
+      aU || gU || (gU = !0, tU.cancel())
+    }
+
+    function dU() {
+      return tU.href
+    }
+
+    function AU() {
+      return tU.start()
     }
   }
 };

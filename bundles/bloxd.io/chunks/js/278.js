@@ -1,514 +1,364 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  44350: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => MU,
-      e: () => kU
+  39548: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => dU,
+      e: () => NU
     });
-    var qU = yU(39110),
-      RU = yU(1440),
-      DU = yU(39149),
-      VU = yU(1548);
+    var tU = FU(39540);
+    const aU = ".",
+      gU = "#000000",
+      pU = tU.g - 2;
 
-    function kU(UU) {
-      return `AchievementDifficulty-${UU}`
+    function nU(UU, uU, FU) {
+      const aU = (uU, FU) => uU >= 0 && uU < tU.g && FU >= 0 && FU < tU.g && UU(uU * tU.g + FU);
+      return aU(uU - 1, FU) || aU(uU + 1, FU) || aU(uU, FU - 1) || aU(uU, FU + 1)
     }
 
-    function MU(UU) {
-      let {
-        difficulty: oU,
-        labelShown: yU = !0
-      } = UU;
-      const {
-        t: MU
-      } = (0, RU.J)(), ZU = qU.h.indexOf(oU) + 1;
-      return (0, VU.jsxs)("span", {
-        className: `AchievementDifficultyPips ${kU(oU)}`,
-        children: [(0, VU.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: qU.h.map(((UU, oU) => (0, VU.jsx)("span", {
-            className: oU < ZU ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, UU)))
-        }), (0, VU.jsx)("span", {
-          className: yU ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, DU.k)(MU, oU)
-        })]
-      })
-    }
-  },
-  44363: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => kU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1440),
-      VU = yU(1548);
-
-    function kU(UU) {
-      let {
-        value: oU,
-        target: yU,
-        compact: qU = !1
-      } = UU;
-      const {
-        t: kU,
-        selectedLanguage: MU
-      } = (0, DU.J)(), ZU = kU("achievements:progress", {
-        value: oU.toLocaleString(MU.code),
-        target: yU.toLocaleString(MU.code)
-      });
-      return (0, VU.jsxs)("div", {
-        className: RU()("AchievementProgress", {
-          Compact: qU
-        }),
-        children: [(0, VU.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": yU,
-          "aria-valuenow": oU,
-          "aria-valuetext": ZU,
-          children: (0, VU.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*oU/yU)}%`
-            }
-          })
-        }), (0, VU.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: ZU
-        })]
-      })
-    }
-  },
-  44367: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => ZU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1440),
-      VU = yU(1721),
-      kU = yU(39149),
-      MU = yU(1548);
-
-    function ZU(UU) {
-      let {
-        rarity: oU,
-        className: yU
-      } = UU;
-      const {
-        t: qU,
-        selectedLanguage: ZU
-      } = (0, DU.J)();
-      return (0, MU.jsxs)("span", {
-        className: RU()("AchievementRarityLabel", `AchievementRarity-${oU.tier}`, yU),
-        children: [(0, MU.jsx)(VU.c, {
-          name: "gem"
-        }), (0, kU.o)(qU, ZU.code, oU)]
-      })
-    }
-  },
-  44314: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => TU,
-      g: () => ZU,
-      h: () => PU
-    });
-    var qU = yU(68),
-      RU = yU(44273);
-
-    function DU(UU) {
-      let {
-        achRarities: oU
-      } = UU;
-      return new Map(Object.entries(oU).map((UU => {
-        let [oU, {
-          achPercent: yU,
-          achTier: qU
-        }] = UU;
-        return [oU, {
-          percent: yU,
-          tier: qU
-        }]
-      })))
-    }
-    var VU = yU(1860),
-      kU = yU(1377),
-      MU = yU(21);
-
-    function ZU() {
-      const [UU, oU] = (0, qU.useState)((() => RU.achievementClientState.getSnapshot()));
-      return (0, qU.useEffect)((() => (oU(RU.achievementClientState.getSnapshot()), RU.achievementClientState.subscribe((() => {
-        oU(RU.achievementClientState.getSnapshot())
-      })))), []), UU
-    }
-    const nU = new class {
-      constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = UU, this.now = oU, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    function NU(UU) {
+      if (UU.grid.length !== pU || UU.grid.some((UU => UU.length !== pU))) throw new Error(`Item-style achievement icons are ${pU}\xd7${pU}`);
+      const uU = [gU],
+        FU = new Map;
+      for (const tU in UU.palette) {
+        const aU = UU.palette[tU].toLowerCase();
+        if (aU === gU) throw new Error("Item art has no pure black fill; the outline is the only black");
+        FU.set(tU, uU.length), uU.push(aU)
       }
-      get() {
-        return this.rarities
-      }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      const NU = new Array(tU.g * tU.g).fill(-1);
+      for (let gU = 0; gU < pU; gU++)
+        for (let uU = 0; uU < pU; uU++) {
+          const pU = UU.grid[gU][uU];
+          if (pU === aU) continue;
+          const nU = FU.get(pU);
+          if (void 0 === nU) throw new Error(`Palette has no colour for "${pU}"`);
+          NU[(gU + 1) * tU.g + uU + 1] = nU
         }
-      }
-      load() {
-        const UU = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && UU - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = UU, this.fetchRarities().then((UU => {
-          this.mocked || this.set(DU(UU))
-        }), (UU => {
-          console.error("Failed to load achievement rarities", UU)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(UU) {
-        this.mocked = !0, this.set(DU(UU))
-      }
-      set(UU) {
-        this.rarities = UU;
-        for (const oU of this.listeners) oU()
-      }
-    }((async () => VU.b.makeSocialApiRequest("/social/get-achievement-rarity", await kU.userContextManager.getCurrentUserContext())));
-
-    function TU() {
-      const [UU, oU] = (0, qU.useState)((() => nU.get()));
-      return (0, qU.useEffect)((() => (nU.load(), oU(nU.get()), nU.subscribe((() => {
-        oU(nU.get())
-      })))), []), UU
-    }
-    const hU = (0, qU.createContext)(null);
-
-    function PU() {
-      const UU = (0, qU.useContext)(hU),
-        {
-          gameState: oU
-        } = (0, MU.q)(["gameState"]),
-        {
-          hasRecord: yU
-        } = ZU();
-      return null !== UU && void 0 !== UU ? UU : "inGame" === oU && yU
-    }
-  },
-  44335: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => PU,
-      g: () => lU,
-      j: () => CU,
-      m: () => mU,
-      n: () => wU,
-      r: () => pU,
-      s: () => eU,
-      t: () => KU,
-      v: () => rU
-    });
-    var qU = yU(236),
-      RU = yU(39110),
-      DU = yU(39140),
-      VU = yU(39131),
-      kU = yU(44297),
-      MU = yU(39184);
-    const ZU = new Map;
-
-    function nU(UU) {
-      let oU = ZU.get(UU);
-      if (!oU) {
-        oU = new Map;
-        for (const yU of (0, RU.V)(UU)) yU.ids.forEach(((UU, qU) => {
-          oU.set(UU, {
-            index: qU + 1,
-            count: yU.ids.length
-          })
-        }));
-        ZU.set(UU, oU)
-      }
-      return oU
-    }
-
-    function TU(UU, oU) {
-      var yU;
-      const qU = null === (yU = oU.progress) || void 0 === yU ? void 0 : yU.counter;
-      return UU.scope === RU.cb && void 0 !== qU && RU.A.includes(qU)
-    }
-
-    function hU(UU, oU, yU) {
-      var kU, MU, ZU, hU;
-      const PU = oU.achievements[yU],
-        pU = (0, DU.f)(oU.scope, yU),
-        mU = Object.hasOwn(UU.unlocks, pU) ? UU.unlocks[pU] : null,
-        CU = null !== mU && !Object.hasOwn(UU.claims, pU),
-        wU = null !== (kU = null === (MU = PU.progress) || void 0 === MU ? void 0 : MU.target) && void 0 !== kU ? kU : 0,
-        KU = PU.progress && (0, DU.f)(oU.scope, PU.progress.counter),
-        FU = KU && Object.hasOwn(UU.counters, KU) ? UU.counters[KU] : 0,
-        eU = void 0 !== UU.otherPlayer,
-        lU = !eU && null === mU && void 0 !== PU.progress && wU > 1;
+      const dU = UU => NU[UU] > 0;
+      let AU = "";
+      for (let gU = 0; gU < tU.g; gU++)
+        for (let UU = 0; UU < tU.g; UU++) {
+          const uU = NU[gU * tU.g + UU];
+          uU > 0 ? AU += uU.toString(36) : nU(dU, gU, UU) ? AU += "0" : AU += aU
+        }
       return {
-        key: pU,
-        scope: oU.scope,
-        id: yU,
-        definition: PU,
-        difficulty: (0, RU.I)(PU),
-        xp: (0, RU.Z)(PU),
-        unlockedAt: mU,
-        undated: eU && null !== mU,
-        toClaim: CU,
-        claimableHere: CU && VU.g.isClaimableIn(pU, UU.rewardScopes),
-        reward: VU.g.getReward(pU),
-        progress: lU ? {
-          value: Math.min(FU, wU),
-          target: wU
-        } : null,
-        tier: null !== (ZU = nU(oU).get(yU)) && void 0 !== ZU ? ZU : null,
-        hidden: null === mU && !0 === PU.secret,
-        meta: TU(oU, PU),
-        companion: null === mU ? null : null !== (hU = (0, qU.e)(UU.companions, pU)) && void 0 !== hU ? hU : null
+        palette: uU,
+        pixels: AU
       }
     }
 
-    function PU(UU, oU, yU) {
-      var RU, DU;
-      const ZU = (0, qU.i)();
-      for (const qU of oU.achUnlocked) ZU[qU] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: yU,
-        shown: (0, kU.c)(VU.g, yU).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: ZU,
-        claims: ZU,
-        counters: (0, qU.i)(),
-        xp: null !== (RU = UU.achXp) && void 0 !== RU ? RU : 0,
-        level: (0, MU.i)(null !== (DU = UU.achXp) && void 0 !== DU ? DU : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: UU.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, qU.i)(),
-        otherPlayer: {
-          secrets: oU.achSecrets
-        }
-      }
-    }
-
-    function pU(UU, oU) {
-      var yU, RU, DU;
-      return null !== (yU = (0, qU.e)(null !== (RU = null === (DU = UU.otherPlayer) || void 0 === DU ? void 0 : DU.secrets) && void 0 !== RU ? RU : {}, oU)) && void 0 !== yU ? yU : 0
-    }
-
-    function mU(UU) {
-      const oU = new Map;
-      for (const {
-          definition: qU
-        }
-        of UU) {
-        var yU;
-        if (qU.hint) oU.set(qU.hint, (null !== (yU = oU.get(qU.hint)) && void 0 !== yU ? yU : 0) + 1)
-      }
-      return [...oU]
-    }
-
-    function CU(UU, oU) {
-      const yU = (0, DU.k)(oU),
-        qU = yU && UU.shown.getAchievementSet(yU.scope);
-      return qU && Object.hasOwn(qU.achievements, yU.name) ? hU(UU, qU, yU.name) : null
-    }
-
-    function wU(UU, oU) {
-      return Object.keys(oU.achievements).map((yU => hU(UU, oU, yU))).filter((UU => !UU.definition.retired || null !== UU.unlockedAt))
-    }
-
-    function KU(UU, oU) {
-      let yU = 0,
-        qU = 0,
-        VU = 0;
-      const kU = (0, RU._)(oU);
-      for (const MU of kU) {
-        const kU = (0, RU.Z)(oU.achievements[MU]);
-        VU += kU;
-        const ZU = (0, DU.f)(oU.scope, MU);
-        Object.hasOwn(UU.unlocks, ZU) && (yU++, qU += Object.hasOwn(UU.claims, ZU) ? kU : 0)
-      }
-      return yU = Math.min(kU.length, yU + pU(UU, oU.scope)), {
-        scope: oU.scope,
-        unlocked: yU,
-        total: kU.length,
-        toClaim: UU.unclaimed.filter((UU => {
-          var yU;
-          return (null === (yU = (0, DU.k)(UU)) || void 0 === yU ? void 0 : yU.scope) === oU.scope
-        })).length,
-        earnedXp: qU,
-        totalXp: VU,
-        fraction: 0 === kU.length ? 0 : yU / kU.length,
-        mastered: kU.length > 0 && yU === kU.length
-      }
-    }
-
-    function FU(UU) {
-      return null === UU.progress ? 0 : UU.progress.value / UU.progress.target
-    }
-
-    function eU(UU) {
-      return null === UU.unlockedAt && !UU.hidden && !UU.definition.retired && null !== UU.progress && UU.progress.value > 0
-    }
-
-    function lU(UU, oU) {
-      return FU(oU) - FU(UU) || UU.xp - oU.xp
-    }
-    const sU = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function rU(UU) {
-      let oU = UU,
-        yU = "";
-      for (const [qU, RU] of sU)
-        for (; oU >= qU;) yU += RU, oU -= qU;
-      return yU
+    function dU(UU) {
+      const uU = [];
+      for (const FU of UU.pixels) uU.push(FU === aU ? null : UU.palette[parseInt(FU, 36)]);
+      return uU
     }
   },
-  39166: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => hU,
-      f: () => nU,
-      g: () => PU
+  54473: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      globalAchievementIcons: () => KU
     });
-    var qU = yU(68),
-      RU = yU(1989),
-      DU = yU.n(RU),
-      VU = yU(1860),
-      kU = yU(1369);
-    const MU = new(DU())({
-        ttl: 6e4,
-        max: 100
+    var tU = FU(39548);
+    const aU = {
+        light: "#eef1f4",
+        mid: "#b9c2cc",
+        dark: "#7a8594"
+      },
+      gU = {
+        light: "#c4f6ff",
+        mid: "#52d3ea",
+        dark: "#2b7fb5"
+      },
+      pU = {
+        light: "#fff3a6",
+        mid: "#f2c230",
+        dark: "#b47a16"
+      };
+    const nU = {
+      g: "#6b4a2a",
+      w: "#b07a45"
+    };
+
+    function NU(UU) {
+      return (0, tU.e)({
+        palette: {
+          L: UU.light,
+          M: UU.mid,
+          D: UU.dark,
+          b: "#3a3d41"
+        },
+        grid: ["LMLLML", "MDLLDM", "MDLLDM", ".DDDD.", "..DD..", ".bbbb."]
+      })
+    }
+
+    function dU(UU) {
+      return (0, tU.e)({
+        palette: {
+          L: UU.light,
+          M: UU.mid,
+          D: UU.dark,
+          ...nU
+        },
+        grid: ["....LM", "...LMD", "g.LMD.", ".gMD..", ".wg...", "w..g.."]
+      })
+    }
+
+    function AU(UU) {
+      return (0, tU.e)({
+        palette: {
+          L: UU.light,
+          M: UU.mid,
+          D: UU.dark
+        },
+        grid: ["..LM..", "LLLMMD", ".LLMD.", ".LMMD.", "LM..MD", "......"]
+      })
+    }
+
+    function oU(UU) {
+      return (0, tU.e)({
+        palette: {
+          L: UU.light,
+          M: UU.mid,
+          D: UU.dark
+        },
+        grid: [".DDDD.", "DLLMLD", "DLLMLD", "DLLMMD", "DLLLLD", ".DDDD."]
+      })
+    }
+
+    function WU(UU) {
+      return (0, tU.e)({
+        palette: {
+          L: UU.light,
+          M: UU.mid,
+          ...nU
+        },
+        grid: [".LLLL.", "....ML", "...g.M", "..w..M", ".g...M", "w....."]
+      })
+    }
+    const KU = {
+      welcome: (0, tU.e)({
+        palette: {
+          d: "#6b4a38",
+          Y: "#ffe27a",
+          D: "#a87a45",
+          g: "#6fa53c"
+        },
+        grid: [".dddd.", ".dYYDd", ".dYYDd", ".dYYDd", ".dYYDd", "gggggg"]
       }),
-      ZU = new Set;
-
-    function nU() {
-      MU.clear();
-      for (const UU of ZU) UU()
-    }
-
-    function TU(UU) {
-      var oU, yU, qU;
-      return `${null!==(oU=UU.playerUrlId)&&void 0!==oU?oU:""}|${null!==(yU=UU.playerLowerCaseName)&&void 0!==yU?yU:""}|${null!==(qU=UU.achScope)&&void 0!==qU?qU:""}|${!0===UU.achAll}`
-    }
-
-    function hU(UU) {
-      return UU.urlId ? {
-        playerUrlId: UU.urlId
-      } : {
-        playerLowerCaseName: UU.name.toLowerCase()
-      }
-    }
-
-    function PU(UU) {
-      const {
-        userContext: oU,
-        isUserContextUpdating: yU
-      } = (0, kU.c)(), RU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, DU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, nU = null === UU || void 0 === UU ? void 0 : UU.achScope, hU = null === UU || void 0 === UU ? void 0 : UU.achAll, PU = UU && TU(UU), [pU, mU] = (0, qU.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [CU, wU] = (0, qU.useState)(0);
-      return (0, qU.useEffect)((() => {
-        const UU = () => {
-          wU((UU => UU + 1))
-        };
-        return ZU.add(UU), () => {
-          ZU.delete(UU)
-        }
-      }), []), (0, qU.useEffect)((() => {
-        if (null === PU || yU) return;
-        let UU = !0;
-        return mU((UU => UU.key === PU && UU.userContext === oU && "loaded" === UU.state.status ? UU : {
-            key: PU,
-            userContext: oU,
-            state: {
-              status: "loading"
-            }
-          })),
-          function(UU, oU) {
-            const yU = TU(oU),
-              qU = MU.get(yU);
-            if ((null === qU || void 0 === qU ? void 0 : qU.userContext) === UU) return qU.response;
-            const RU = VU.b.makeSocialApiRequest("/social/get-player-achievements", UU, oU).then((UU => function(UU) {
-              var oU;
-              return null === UU.achView ? UU : {
-                ...UU,
-                achReleasedScopes: null !== (oU = UU.achReleasedScopes) && void 0 !== oU ? oU : []
-              }
-            }(UU)));
-            return MU.set(yU, {
-              userContext: UU,
-              response: RU
-            }), RU.catch((() => {
-              var UU;
-              (null === (UU = MU.get(yU)) || void 0 === UU ? void 0 : UU.response) === RU && MU.delete(yU)
-            })), RU
-          }(oU, {
-            playerUrlId: RU,
-            playerLowerCaseName: DU,
-            achScope: nU,
-            achAll: hU
-          }).then((yU => {
-            UU && mU({
-              key: PU,
-              userContext: oU,
-              state: {
-                status: "loaded",
-                response: yU
-              }
-            })
-          })).catch((yU => {
-            console.error("Failed to load player achievements", yU), UU && mU({
-              key: PU,
-              userContext: oU,
-              state: {
-                status: "failed"
-              }
-            })
-          })), () => {
-            UU = !1
-          }
-      }), [PU, yU, oU, CU]), pU.key === PU ? pU.state : {
-        status: "loading"
-      }
-    }
-  },
-  39711: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU,
-      h: () => qU,
-      j: () => kU
-    });
-    const qU = "Plugin|Achievements",
-      RU = 8,
-      DU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function VU(UU) {
-      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
-    }
-
-    function kU(UU) {
-      return VU(UU) && DU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  44379: () => {}
+      games_10: AU(aU),
+      games_100: AU(gU),
+      games_1000: AU(pU),
+      play_hour: oU(aU),
+      play_10_hours: oU(gU),
+      first_win: NU(aU),
+      wins_25: NU(gU),
+      wins_250: NU(pU),
+      try_again: (0, tU.e)({
+        palette: {
+          r: "#c9343a",
+          R: "#ff6b70",
+          p: "#f2d3a2",
+          P: "#d9a86c"
+        },
+        grid: [".rr.rr", "rRrrRr", "rppPpr", ".pPpp.", "..rr..", "......"]
+      }),
+      blocks_placed_100: (0, tU.e)({
+        palette: {
+          G: "#6fa53c",
+          g: "#4f7f2a",
+          d: "#85624d",
+          D: "#6b4a38"
+        },
+        grid: ["GgGGgG", "gGgGGg", "dgdgdg", "ddDddd", "dDdddD", "ddddDd"]
+      }),
+      blocks_placed_10000: (0, tU.e)({
+        palette: {
+          R: "#d0473a",
+          r: "#971e1e",
+          w: "#c9975d",
+          d: "#7c5a37"
+        },
+        grid: ["..Rr..", ".RRrr.", "RRRrrr", ".wwww.", ".wdww.", ".wdww."]
+      }),
+      blocks_broken_100: WU(aU),
+      blocks_broken_10000: WU(gU),
+      items_crafted_50: (0, tU.e)({
+        palette: {
+          W: "#c9975d",
+          w: "#a87a45",
+          d: "#6b4a2a",
+          s: "#8a8f94"
+        },
+        grid: ["WWWWWW", "WdWWdW", "wwwwww", "wswwsw", "wwwwww", "d....d"]
+      }),
+      first_player_kill: dU(aU),
+      player_kills_500: (xU = pU, (0, tU.e)({
+        palette: {
+          L: xU.light,
+          M: xU.mid,
+          ...nU
+        },
+        grid: ["L....M", ".L..M.", "..LM..", "..ML..", ".w..w.", "g....g"]
+      })),
+      mob_kills_100: dU(gU),
+      fish_10: (0, tU.e)({
+        palette: {
+          0: "#c4e6e5",
+          1: "#5b91ad",
+          2: "#6fa2b1",
+          3: "#1e3c4c"
+        },
+        grid: ["....00", "..1220", ".2221.", "23211.", "2221..", ".21..."]
+      }),
+      chests_100: (0, tU.e)({
+        palette: {
+          W: "#d39a45",
+          w: "#b77d2d",
+          d: "#7f5418",
+          y: "#ffd34c"
+        },
+        grid: ["WWWWWW", "wwwwww", "ddyydd", "wwyyww", "wwwwww", "dddddd"]
+      }),
+      jumps_1000: function(UU) {
+        return (0, tU.e)({
+          palette: {
+            L: UU.light,
+            M: UU.mid,
+            D: UU.dark
+          },
+          grid: ["..LM..", ".LLMM.", "LLLMMD", "..LM..", "..LM..", "..LD.."]
+        })
+      }({
+        light: "#a8f08a",
+        mid: "#4fc24a",
+        dark: "#2f8f3a"
+      }),
+      first_emote: (0, tU.e)({
+        palette: {
+          w: "#c9ced6",
+          W: "#f5f7fa",
+          k: "#3a3d41"
+        },
+        grid: [".wwww.", "wWWWWw", "WkWWkW", "WWkkWW", "wWWWWw", ".w...."]
+      }),
+      explorer: (0, tU.e)({
+        palette: {
+          b: "#7c5a37",
+          w: "#f5f7fa",
+          r: "#db3030",
+          g: "#8a8f94"
+        },
+        grid: [".bbbb.", "bwwrwb", "bwwrwb", "bwgwwb", "bwgwwb", ".bbbb."]
+      }),
+      globetrotter: (0, tU.e)({
+        palette: {
+          b: "#3d8fe0",
+          B: "#8cc8ff",
+          g: "#5d9e3a"
+        },
+        grid: [".bbbb.", "bBbbgb", "ggbggb", "bggbbb", "bbbggb", ".bbbb."]
+      }),
+      logged_in: (0, tU.e)({
+        palette: {
+          s: aU.mid,
+          Y: pU.mid,
+          y: pU.light,
+          d: pU.dark
+        },
+        grid: ["..ss..", ".s..s.", ".s....", "YYYYYY", "YyddyY", "YYYYYd"]
+      }),
+      mobile_app: (0, tU.e)({
+        palette: {
+          g: "#4a4f57",
+          B: gU.light,
+          b: gU.mid,
+          w: aU.light
+        },
+        grid: [".gggg.", ".gBbg.", ".gbbg.", ".gbBg.", ".gbbg.", ".gwwg."]
+      }),
+      own_world: (0, tU.e)({
+        palette: {
+          G: "#6fa53c",
+          g: "#4f7f2a",
+          d: "#85624d",
+          D: "#6b4a38"
+        },
+        grid: [".GGGG.", "GgGGgG", "dDddDd", "dddDdd", ".dDdd.", "..dd.."]
+      }),
+      party_game: (0, tU.e)({
+        palette: {
+          p: "#f2d3a2",
+          a: "#db3030",
+          A: "#971e1e",
+          b: "#3d8fe0",
+          B: "#2b5fa0"
+        },
+        grid: [".p..p.", "aaabbb", "aAabBb", "aAabBb", ".a..b.", ".a..b."]
+      }),
+      met_developer: (0, tU.e)({
+        palette: {
+          L: aU.light,
+          M: aU.mid,
+          D: aU.dark
+        },
+        grid: ["...L.L", "...LLL", "..LMD.", ".LMD..", "LMD...", "MD...."]
+      }),
+      defeat_founder: (0, tU.e)({
+        palette: {
+          L: pU.light,
+          M: pU.mid,
+          D: pU.dark,
+          r: "#db3030"
+        },
+        grid: ["L.LL.L", "M.MM.M", "MMMMMM", "MMMMMM", "DDrrDD", "......"]
+      }),
+      create_party: (0, tU.e)({
+        palette: {
+          r: "#db3030",
+          R: "#ff6b70",
+          b: "#3d8fe0",
+          B: "#8cc8ff",
+          w: aU.light
+        },
+        grid: [".rr.bb", "rRrbBb", "rrrbbb", ".r..b.", "..ww..", "..w..."]
+      }),
+      add_friend: (0, tU.e)({
+        palette: {
+          p: "#f2d3a2",
+          b: "#3d8fe0",
+          B: "#2b5fa0",
+          g: "#6fa53c"
+        },
+        grid: [".pp...", ".pp.g.", "bbbggg", "bBb.g.", "bBb...", "b.b..."]
+      }),
+      publish_game: (0, tU.e)({
+        palette: {
+          w: aU.light,
+          W: aU.mid,
+          b: gU.mid,
+          r: "#db3030",
+          o: "#efa30c"
+        },
+        grid: ["..ww..", ".wWWw.", ".wbbw.", ".wWWw.", "rwWWwr", "..oo.."]
+      }),
+      youtube_visit: (0, tU.e)({
+        palette: {
+          r: "#ff0033",
+          R: "#b30024",
+          w: "#f5f7fa"
+        },
+        grid: ["......", ".rrrr.", "rrwrrr", "rrwwrr", "rrwrrR", ".RRRR."]
+      }),
+      discord_visit: (0, tU.e)({
+        palette: {
+          b: "#5865f2",
+          B: "#3c45a5",
+          w: "#f5f7fa"
+        },
+        grid: ["......", ".bbbb.", "bbbbbb", "bwbbwb", "bbbbbB", ".B..B."]
+      })
+    };
+    var xU
+  }
 };
 Object.freeze(modules);
 for (const UU in modules) Object.freeze(modules[UU]);

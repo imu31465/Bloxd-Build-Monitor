@@ -1,44 +1,2842 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  36219: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      PRESET_SOURCES: () => qU
+  36482: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      getLatestPublishedUpdateLog: () => nU,
+      updateLogsData: () => pU
     });
-    const qU = {
-      low: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light, ice and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\n// Three random values in 0-1 per cell at integer coordinates: PCG3D, from\n// Jarzynski and Olano's \"Hash Functions for GPU Rendering\".\nfn hashCell(cell: vec3i) -> vec3f {\n    var v = bitcast<vec3u>(cell) * 1664525 + 1013904223;\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    v ^= v >> vec3u(16);\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    return vec3f(v >> vec3u(8)) / 16777216.0;\n}\n\n// 0-1 through a cycle that runs a whole number of times an hour, so the\n// timer's hourly wrap doesn't jump.\nfn hourCycle(cyclesPerHour: f32, offset: f32) -> f32 {\n    let hour = (bloxdSeconds() % 3600.0) / 3600.0;\n    return fract(hour * floor(cyclesPerHour) + offset);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n\n// How golden the sun is at this height: most just above the horizon\n// (Natural Pack's, as is sunColour).\nfn golden(height: f32) -> f32 {\n    let rising = smoothstep(-0.14, 0.02, height);\n    return rising * (1.0 - smoothstep(0.04, 0.45, height)) * 1.2;\n}\n\nfn sunColour(height: f32) -> vec3f {\n    return mix(SUN_TINT, SUNSET_TINT, golden(height));\n}\n",
-        "foam.wgsl": "// Shore foam: a band along the water's edge that laps in and out, with a\n// grain of bubbles, where water.wgsl finds a shore behind the water (with\n// SCENE_DEPTH).\n\n#ifdef SCENE_DEPTH\n// Foam on a top texel, by how far its centre is from the block side its eye\n// ray meets under water. Models never sit on whole blocks, so get none.\nfn shoreFoam(centre: vec3f, behind: vec3f, behindNormal: vec3f,\n    waveHeight: f32, texel: vec3i) -> f32 {\n    let view = normalize(centre - bloxdEyePosition());\n    if (view.y >= 0.0) {\n        return 0.0;\n    }\n\n    // What's behind is a side at a whole x or z, or the bank's top or floor\n    // at a whole y. Its facing is unreliable at edges, so it only breaks ties.\n    let below = centre.y - behind.y;\n    let off = abs(behind - round(behind));\n    let facing = abs(behindNormal);\n    let sideX = off.x < 0.05;\n    let sideZ = off.z < 0.05;\n    let level = off.y < 0.05;\n    let bank = level && below < 0.3;\n    let side = (sideX || sideZ) && (!level || max(facing.x, facing.z) > 0.9);\n    if (!bank && !side) {\n        return 0.0;\n    }\n\n    // The side's plane, or for the bank's top, the plane of its nearest edge.\n    let alongX = select(sideX && (!sideZ || facing.x >= facing.z),\n        off.x <= off.z, bank);\n    let reach = select(abs(centre.z - round(behind.z)),\n        abs(centre.x - round(behind.x)), alongX);\n    let across = max(select(abs(view.z), abs(view.x), alongX), 1e-4);\n    let along = select(abs(view.x), abs(view.z), alongX);\n    let gap = reach * max(along / across, 1.0);\n\n    // Fades by how deep the ray from the texel's far side meets the side,\n    // gone by SHORE_DEPTH, so no ray reaches under it to the floor.\n    let deepest = (reach + 0.5 / BLOCK_TEXELS) * -view.y / across;\n    let shown = saturate(1.0 - deepest / SHORE_DEPTH);\n\n    // The band laps in and out, a little later further along the shore, and\n    // each texel's reach has a fixed grain and bubbles on their own cycles.\n    let random = hashCell(texel + vec3i(0, 77, 0));\n    let world = (vec3f(texel) + 0.5) / BLOCK_TEXELS;\n    let lapCycle = hourCycle(3600.0 / FOAM_LAP_SECONDS, 0.0);\n    let lap = 1.0\n        + FOAM_LAP * sin(bloxdTau * lapCycle + (world.x + world.z) * 0.6);\n    let band = FOAM_WIDTH * lap;\n    let bubbleCycle = hourCycle(240.0 + random.y * 240.0, random.z);\n    let bubble = sin(bloxdTau * bubbleCycle);\n    let edge = gap + (random.x - 0.5) * FOAM_GRAIN + bubble * FOAM_BUBBLE\n        - waveHeight * 0.05;\n    return (1.0 - smoothstep(band * FOAM_SOLID, band, edge)) * shown;\n}\n#endif\n",
-        "ice.wgsl": "// Ice: a wide sheen from the sun and, with ICE_GLINTS, a few texels that\n// glint now and then. It's lit and graded like the rest of the pack, with its\n// own tint and face light. It's paler where it's brightest, by day and night.\n\n// The sheen, added before the grade, and how far the texel turns towards\n// ICE_GLINT_COLOUR, before it's lit (0 without ICE_GLINTS).\nstruct IceShine {\n    sheen: vec3f,\n    glint: f32,\n}\n\n// Both show by day under open sky, and with SHADOWS, out of shadow. A glint\n// is a whole texel switching fully on for a moment every 5 to 10 seconds,\n// whitened by an amount it picks at random. More texels glint within the\n// sun's highlight, but it doesn't change their colour.\nfn iceShine(light: BloxdLightIn, sunlit: f32) -> IceShine {\n    let sunDirection = bloxdSunDirection();\n    let eye = bloxdEyePosition();\n    let halfway = normalize(eye - light.position) + sunDirection;\n    let facing = saturate(dot(light.normal, halfway)\n        / max(length(halfway), 1e-4));\n    let shown = smoothstep(0.0, 0.2, sunDirection.y)\n        * smoothstep(0.45, 0.98, light.skyLight);\n#ifdef ICE_GLINTS\n    let texel = floor(light.position * BLOCK_TEXELS - light.normal * 0.5);\n    let worldTexel = vec3i(texel) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n    let random = hashCell(worldTexel);\n\n    // The highlight at the texel's centre, so it glints or doesn't as a whole.\n    let centre = (texel + 0.5 + light.normal * 0.5) / BLOCK_TEXELS;\n    let centreHalfway = normalize(eye - centre) + sunDirection;\n    let centreFacing = saturate(dot(light.normal, centreHalfway)\n        / max(length(centreHalfway), 1e-4));\n    let highlight = max(pow(centreFacing, ICE_GLINT_FOCUS),\n        centreFacing * ICE_GLINT_FLOOR);\n    let picked = random.z >= 1.0 - ICE_GLINT_SHARE * highlight;\n    let cycle = hourCycle(360.0 + random.x * 360.0, random.y);\n    let on = picked && cycle < ICE_GLINT_ON;\n    // A fourth random value, from the hash of a texel far above.\n    let whiteness = hashCell(worldTexel + vec3i(0, 1048576, 0)).x;\n#endif\n    let sheen = light.skyLightColour * shown * sunlit * ICE_SHEEN\n        * pow(facing, ICE_SHEEN_FOCUS);\n#ifdef ICE_GLINTS\n    return IceShine(sheen, select(0.0, shown * sunlit * whiteness, on));\n#else\n    return IceShine(sheen, 0.0);\n#endif\n}\n\nfn iceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let shine = iceShine(light, lit.sunlit);\n\n#ifdef ICE_GLINTS\n    // Glints dim with the face's light, as ice's shading does. Ice texels'\n    // brightest channel is 0.97-1 before ambient occlusion, so scaling the\n    // glint colour by it keeps the occlusion.\n    let faceLit = pow(saturate(light.directional / TOP_LIGHT), ICE_GLINT_CURVE);\n    var glinted = surface;\n    glinted.colour = mix(surface.colour * ICE_TINT,\n        ICE_GLINT_COLOUR * peak(surface.colour), shine.glint * faceLit);\n#else\n    var glinted = surface;\n    glinted.colour = surface.colour * ICE_TINT;\n#endif\n    var faces = light;\n    faces.directional = ICE_FACE_LIGHT\n        * pow(max(light.directional, 1e-6), ICE_FACE_CURVE);\n    faces.ambient = light.ambient * ICE_AMBIENT;\n    // That already keeps ice's top and sides apart, so it takes the game's\n    // face brightness rather than faceBase's even steps.\n    let base = gameFaceBase(faces, faces.directional);\n\n    // Paler where brightest, and in the sheen. Brightness is judged outdoors\n    // by day, so it's the same anywhere. Paling comes after the grade, which\n    // would undo some of it.\n    let lift = shine.sheen * ICE_SHEEN_LIFT;\n    var outdoors = faces;\n    outdoors.skyLight = 1.0;\n    let outdoorPeak = peak(glinted.colour * faceShade(outdoors, base, 1.0)\n        + lift);\n    let edge = smoothstep(ICE_PALE_FROM, ICE_PALE_TO, outdoorPeak) * ICE_PALE;\n    let litIce = litColour(glinted, faces, base, lit) + lift + surface.emission;\n    let graded = grade(litIce, lit.day);\n    let pale = saturate(edge + peak(shine.sheen) * ICE_SHEEN_PALE);\n    return mix(graded, vec3f(peak(graded)), pale);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which ice and water build on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(normalize(light.normal), toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    sunlit: f32,  // sunReaching(), 1 without SHADOWS\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n#ifdef SHADOWS\n    let sunlit = sunReaching(light);\n    let shade = (1.0 - sunlit) * SHADOW_STRENGTH;\n#else\n    let sunlit = 1.0;\n    let shade = shadeUnderCover(light);\n#endif\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, sunlit, block, shadowed);\n    }\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    let ambient = light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    let sky = mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, sunlit, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// The game's directional light on a face pointing this way.\nfn gameFaceLight(normal: vec3f) -> f32 {\n    return max(dot(normal, KEY_LIGHT), 0.0)\n        + FILL_STRENGTH * max(dot(normal, FILL_LIGHT), 0.0);\n}\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT))\n        * ((1.0 - BOTTOM_LIFT) / 5.0);\n}\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// Glowing faces, like torches, light themselves, so they aren't tinted.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    let outdoors = day * open * (1.0 - saturate(peak(light.emissive)));\n    let directLit = smoothstep(0.15, 0.85, light.directional);\n    let tint = mix(SHADE_TINT, LIT_TINT, directLit);\n    return shaded * mix(vec3f(1.0), tint, outdoors);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let shaded = overlaid * faceShade(light, base, lit.day);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(shaded, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let aroundLuma = vec3f(lifted) + (raised - vec3f(lifted)) * amount;\n    let bright = max(min(amount, BRIGHT_SATURATION), 1.0);\n    let aroundPeak = vec3f(top) - (vec3f(top) - raised) * bright;\n    let blend = smoothstep(0.6, 0.9, top);\n    let saturated = max(mix(aroundLuma, aroundPeak, blend), vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, luma(saturated));\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than ice and plants in the world, before\n// spillAndFog().\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n// Glowing liquids, lit as solid blocks.\nfn solidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n    out.colour = spillAndFog(solidColour(surface, light, lit), light, lit);\n    return out;\n}\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// The colour a terrain face pointing this way would have here.\nfn faceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting,\n    normal: vec3f) -> vec3f {\n    var face = light;\n    face.ambient = light.ambient / PLANT_AMBIENT;\n    face.diffuse = light.diffuse / PLANT_DIFFUSE;\n    face.directional = gameFaceLight(normal);\n    return litColour(surface, face, faceBase(face), lit);\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n    let toEye = -sign(view);\n    let backdrop =\n        share.x * faceColour(surface, light, lit, vec3f(toEye.x, 0.0, 0.0))\n        + share.y * faceColour(surface, light, lit, vec3f(0.0, toEye.y, 0.0))\n        + share.z * faceColour(surface, light, lit, vec3f(0.0, 0.0, toEye.z));\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = litColour(surface, light, faceBase(light), lit);\n    let colour = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(colour + surface.emission, lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "Low Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// Low: shade under cover, and water of even depth with plain glints. No\n// shore foam, rings, sparkles, ice glints or clouds.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n// #define SHADOWS                          // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n// #define SCENE_DEPTH                      // Water deepens over its floor,\n                                            // with shore foam.\n// #define SPARKLES                         // Glitter in water's glint, and\n                                            // texels that catch the light.\n// #define RINGS                            // Rings spreading on water.\n// #define ICE_GLINTS                       // Ice texels glint now and then.\n// #define CLOUDS                           // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour, golden near the horizon (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);    // High,\nconst SUNSET_TINT = vec3f(1.0, 0.5, 0.22);  // and low.\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Ice, tinted by ICE_TINT. Its glints turn towards ICE_GLINT_COLOUR.\nconst ICE_TINT = vec3f(0.808, 1.036, 0.944);\nconst ICE_GLINT_COLOUR = vec3f(0.92, 1.0, 1.0);\nconst ICE_FACE_LIGHT = 0.483;               // Scales directional light on ice,\nconst ICE_FACE_CURVE = 0.876;               // after raising it to this power.\nconst ICE_AMBIENT = 1.179;                  // Scales ambient light on ice.\nconst ICE_PALE_FROM = 0.928;                // Paler from this brightness,\nconst ICE_PALE_TO = 1.031;                  // fully by this,\nconst ICE_PALE = 0.346;                     // this far towards grey.\nconst ICE_SHEEN = 0.1377;                   // The sun's sheen,\nconst ICE_SHEEN_FOCUS = 4.0;                // higher is narrower,\nconst ICE_SHEEN_LIFT = 0.469;               // how much it brightens ice,\nconst ICE_SHEEN_PALE = 2.583;               // and how much paler it makes it.\nconst ICE_GLINT_SHARE = 0.34;               // Share glinting at the highlight,\nconst ICE_GLINT_FOCUS = 4.0;                // higher is narrower,\nconst ICE_GLINT_FLOOR = 0.4;                // but at least this times facing.\nconst ICE_GLINT_ON = 0.15;                  // Share of its 5-10 s cycle on.\nconst ICE_GLINT_CURVE = 0.735;              // Glints dim on dim faces: a power.\n\n// Water's colour and opacity.\nconst SHALLOW_TINT = vec3f(0.2, 0.7, 0.72); // Over a shallow floor,\nconst DEEP_TINT = vec3f(0.07, 0.2, 0.58);   // and deep water.\nconst DEEPENING = 0.2;                      // Per block: 18% deep at 1.\n#ifndef SCENE_DEPTH\nconst ASSUMED_DEPTH = 3.0;                  // Depth everywhere, in blocks.\n#endif\nconst SHALLOW_ALPHA = 0.45;                 // Opacity head-on, shallow,\nconst DEEP_ALPHA = 0.82;                    // and deep,\nconst ALPHA_FADE = 0.6;                     // one to the other per block.\nconst GRAZING_ALPHA = 0.5;                  // Grazing, this far to opaque.\nconst WATER_KNEE = 0.9;                     // Channels ease to 1 above this.\n\n// The sky water mirrors: SKY_ZENITH overhead, SKY_HORIZON at the horizon,\n// and NIGHT_SKY at night.\nconst REFLECTIVITY = 0.6;                   // Share mirrored, by fresnel.\nconst SKY_ZENITH = vec3f(0.24, 0.47, 0.88);\nconst SKY_HORIZON = vec3f(0.77, 0.81, 0.97);\nconst NIGHT_SKY = vec3f(0.12, 0.1, 0.2);\n\n// Water's glints. The moon's are MOON_GLINT times the sun's, in\n// MOON_GLINT_COLOUR.\nconst SUN_GLINT = 0.5;                      // On the rippled surface.\n#ifdef SPARKLES\nconst SPARKLE_STRENGTH = 0.6;               // Glitter close by.\nconst TEXEL_GLINT = 0.24;                   // A few fixed texels,\nconst TEXEL_GLINT_SHARE = 0.3;              // this share of them,\nconst TEXEL_GLINT_FOCUS = 450.0;            // lower is wider.\nconst TEXEL_GLINT_ALPHA = 0.6;              // Opacity they add.\n#endif\nconst SHEEN = 0.07;                         // A wide sheen.\nconst SHEEN_FOCUS = 28.0;\nconst GLINT_TINT = vec3f(1.0, 0.92, 1.0);   // Sheen and texel glint colour.\nconst GLINT_SUN_HEIGHT = 0.16;              // Sun tint, sheen and texel glints\n                                            // stop changing above this height.\nconst MOON_GLINT = 0.5;\nconst MOON_GLINT_COLOUR = vec3f(0.65, 0.78, 1.0);\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst WIND_STRENGTH = 0.66;                 // Scales rings and drift foam.\nconst FLOW_SPEED = 1.5;                     // Blocks a second swells stream,\nconst CHOP_FLOW = 0.5;                      // and chop, times that.\nconst WAVE_SPEED = 0.65;\nconst WAVE_TILT = 0.06;                     // How far waves tilt the water,\nconst DRIFT_TILT = 0.09;                    // the drift layer,\nconst CHOP_TILT = 0.018;                    // and the chop.\n#ifdef RINGS\nconst RING_STRENGTH = 0.35;                 // Spreading rings.\n#endif\nconst WHITECAP_STRENGTH = 0.08;\nconst CREST_GLOW_STRENGTH = 0.5;            // Sunlight through wave tops.\nconst DRIFT_FOAM_STRENGTH = 0.32;\n\n// Shore foam, with SCENE_DEPTH: a band along the water's edge that laps\n// in and out.\nconst FOAM_WIDTH = 0.7;                     // Blocks out from the shore,\nconst FOAM_SOLID = 0.45;                    // solid this share, then fading.\nconst FOAM_GRAIN = 0.3;                     // Each texel's reach varies by,\nconst FOAM_BUBBLE = 0.08;                   // and swings by, each 7.5-15 s.\nconst FOAM_LAP = 0.15;                      // Share of width it laps by,\nconst FOAM_LAP_SECONDS = 7.0;               // every this many seconds.\nconst FOAM_OPACITY = 0.9;\nconst FOAM_COLOUR = vec3f(0.93, 0.97, 1.0);\nconst SHORE_DEPTH = 0.8;                    // Bank depth where foam is gone.\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only the Ice texture is lit as ice, not ice bricks.\n    var colour: vec3f;\n    if (light.textureId == bloxdTextureIdIce) {\n        colour = iceColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n\n#ifdef SCENE_DEPTH\n    // The facing of what's behind the water, from its slope across the screen.\n    // This comes before any return, as derivatives read neighbouring pixels.\n    let behind = bloxdOpaqueBehind();\n    let across = cross(dpdx(behind.position), dpdy(behind.position));\n    let behindNormal = across / max(length(across), 1e-12);\n#endif\n    if (surface.flags.emissive) {\n        return out;\n    }\n#ifdef SCENE_DEPTH\n    water = waterSurface(surface, behind, behindNormal);\n#else\n    water = waterSurface(surface);\n#endif\n\n    // Deeper water is bluer. The game's colour divided by DEFAULT_WATER\n    // leaves its corner shading.\n    let deep = 1.0 - exp(-water.thickness * DEEPENING);\n    let corner = surface.colour / DEFAULT_WATER;\n    out.colour = mix(SHALLOW_TINT, DEEP_TINT, deep) * corner;\n\n    // More opaque when deeper, and evenly towards grazing (not by fresnel).\n    let grazing = 1.0 - saturate(abs(dot(water.rippled, water.toEye)));\n    let body = mix(SHALLOW_ALPHA, DEEP_ALPHA,\n        1.0 - exp(-water.thickness * ALPHA_FADE));\n#ifdef SPARKLES\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA)\n        + water.glint.x * TEXEL_GLINT * TEXEL_GLINT_ALPHA;\n#else\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA);\n#endif\n#ifdef SCENE_DEPTH\n    alpha = max(alpha, water.foam * FOAM_OPACITY);\n#endif\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    alpha = max(alpha, surface.alpha);\n#endif\n    out.alpha = clamp(alpha, 0.0, 1.0);\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    if (light.flags.emissive) {\n        return solidLight(surface, light);\n    }\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top. Only faces seen from outside the water go\n    // through waterShade().\n    let lit = lighting(light);\n    var colour = surface.colour * lit.world;\n    if (dot(normalize(light.normal), water.toEye) > 0.0) {\n        colour = waterShade(colour, light, lit.sunlit);\n    }\n#ifdef SCENE_DEPTH\n    colour = mix(colour, FOAM_COLOUR * lit.world, water.foam);\n#endif\n\n    // Light well past 1 (glints) turns white, not graded gold.\n    let brightest = peak(colour);\n    colour = mix(colour, vec3f(brightest), saturate(brightest - 1.0));\n    let graded = softClip(grade(colour, lit.day), WATER_KNEE);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: teal, deepening to blue, with shore foam (both with SCENE_DEPTH).\n// Its sky, glints, crest glow, whitecaps and drift foam are based on Natural\n// Pack's water (CubeShaders by NotCubeYT). We work out waves, glints and\n// foam at the centre of each texel, so their shapes keep to the texel grid.\n// Lava, the liquid that glows, is lit like glowing blocks.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// The centre of the texel a point on a face is in, on the face's plane.\nfn texelCentre(position: vec3f, normal: vec3f) -> vec3f {\n    let texel = floor(position * BLOCK_TEXELS - normal * 0.5);\n    let centre = (texel + 0.5) / BLOCK_TEXELS;\n    return centre - normal * dot(centre - position, normal);\n}\n\n// Schlick's: water mirrors more at grazing angles.\nfn fresnel(normal: vec3f, toEye: vec3f) -> f32 {\n    let cosTheta = clamp(abs(dot(normal, toEye)), 0.0, 1.0);\n    return 0.02 + 0.98 * pow(1.0 - cosTheta, 5.0);\n}\n\n// A sky of water's own to mirror, cheaper than the game's (bloxdSky).\nfn skyColour(direction: vec3f, sun: vec3f, day: f32) -> vec3f {\n    let zenith = mix(NIGHT_SKY, SKY_ZENITH, day);\n    var sunset = 0.0;\n    if (hasSun(sun)) {\n        sunset = golden(sun.y) * 0.6;\n    }\n    let horizon = mix(mix(NIGHT_SKY, SKY_HORIZON, day), SUNSET_TINT, sunset);\n    let up = pow(clamp(direction.y, 0.0, 1.0), 0.6);\n    var colour = mix(horizon, zenith, up);\n    if (hasSun(sun)) {\n        let toSun = max(dot(direction, sun), 0.0);\n        let glow = pow(toSun, 8.0) * 0.45 + pow(toSun, 64.0) * 0.6;\n        colour = colour + sunColour(sun.y) * (glow * day);\n    }\n    return colour;\n}\n\n#ifdef SPARKLES\n// Glints on a few fixed texels, so the sun's path sparkles rather than\n// turning into a patch of texels, and a wide sheen that ignores the ripples.\n// Both follow the sun, or at night the moon. x = glint, y = sheen.\nfn texelGlint(rippled: vec3f, normal: vec3f, toEye: vec3f, texel: vec3i)\n    -> vec2f {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return vec2f(0.0);\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let facing = saturate(dot(rippled, halfway) * invLength);\n    let random = hashCell(texel + vec3i(5, 0, 37)).x;\n    let sparse = step(1.0 - TEXEL_GLINT_SHARE, random);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    let glint = pow(facing, TEXEL_GLINT_FOCUS) * sparse;\n    let sheen = pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS);\n    return vec2f(glint, sheen) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it and glitter close by (`near`).\nfn glintsTowards(mirrored: vec3f, toLight: vec3f, world: vec2f, time: f32,\n    near: f32) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    var glint = sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n    if (along > 0.5 && near > 0.0) {\n        glint = glint + sparkle(world, time) * pow(along, 10.0)\n            * SPARKLE_STRENGTH * 3.0 * near;\n    }\n    return glint;\n}\n#else\n// A wide sheen that ignores the ripples. It follows the sun, or at night the\n// moon.\nfn sheenTowards(normal: vec3f, toEye: vec3f) -> f32 {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return 0.0;\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    return pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it.\nfn glintsTowards(mirrored: vec3f, toLight: vec3f) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    return sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n}\n#endif\n\n// What the surface hook leaves the light hook, which runs after it in the\n// same fragment. Sides leave the layers, foam, glints and sheen 0.\nstruct WaterSurface {\n    layers: WaterLayers,\n    centre: vec3f,    // of the fragment's texel\n    toEye: vec3f,     // from there\n    rippled: vec3f,   // the normal, tilted by the layers\n    thickness: f32,   // of the water the eye looks through\n    foam: f32,        // with SCENE_DEPTH, else 0\n#ifdef SPARKLES\n    glint: vec2f,     // texelGlint()\n#else\n    sheen: f32,       // sheenTowards()\n#endif\n}\nvar<private> water: WaterSurface;\n\n// The surface hook's work. With SCENE_DEPTH, `behind` is bloxdOpaqueBehind()\n// and `behindNormal` its facing.\n#ifdef SCENE_DEPTH\nfn waterSurface(surface: BloxdSurfaceIn, behind: BloxdOpaqueBehind,\n    behindNormal: vec3f) -> WaterSurface {\n#else\nfn waterSurface(surface: BloxdSurfaceIn) -> WaterSurface {\n#endif\n    let normal = normalize(surface.normal);\n    let top = normal.y >= 0.5;\n    let centre = texelCentre(surface.position, normal);\n\n#ifdef SPARKLES\n    // From just inside the face, as texelCentre is. On a texel boundary,\n    // rounding would flip pixels on the face between two texels' hashes.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var layers = WaterLayers(vec3f(0.0), 0.0, vec3f(0.0), vec3f(0.0));\n    if (top) {\n        let world = centre + vec3f(bloxdRenderOffset());\n        layers = waterLayers(world.xz, bloxdSeconds() % 3600.0);\n    }\n\n    // With SCENE_DEPTH, how much water the eye looks through. Below a top\n    // face, that's down to the floor. Through a side, it's to what's behind.\n    let eye = bloxdEyePosition();\n#ifdef SCENE_DEPTH\n    let through = behind.distance - length(eye - surface.position);\n    let depth = select(through, surface.position.y - behind.position.y, top);\n    let thickness = select(64.0, max(depth, 0.0), behind.hit);\n#ifndef SPARKLES\n    // The texel as above, for the foam alone.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var foam = 0.0;\n    if (top && behind.hit) {\n        foam = shoreFoam(centre, behind.position, behindNormal,\n            layers.waves.x, texel);\n    }\n#else\n    let thickness = ASSUMED_DEPTH;\n    let foam = 0.0;\n#endif\n    let toEye = normalize(eye - centre);\n    let rippled = rippleNormal(normal, layers);\n#ifdef SPARKLES\n    var glint = vec2f(0.0);\n    if (top) {\n        glint = texelGlint(rippled, normal, toEye, texel);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        glint);\n#else\n    var sheen = 0.0;\n    if (top) {\n        sheen = sheenTowards(normal, toEye);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        sheen);\n#endif\n}\n\n// The mirrored sky, glints, crest glow and foam over water's lit colour.\nfn waterShade(colour: vec3f, light: BloxdLightIn, sunlit: f32) -> vec3f {\n    let up = normalize(light.normal).y;\n    let top = up >= 0.5;\n#ifdef RINGS\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n    var normal = water.rippled;\n    if (up > 0.5) {\n        let ring = rings(world.xz, time);\n        normal = normalize(vec3f(normal.x + ring.x, normal.y,\n            normal.z + ring.y));\n    }\n#else\n#ifdef SPARKLES\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n#endif\n    let normal = water.rippled;\n#endif\n    let toEye = water.toEye;\n    let mirrored = reflect(-toEye, normal);\n    let sunDirection = bloxdSunDirection();\n    // Sky, glints, glow and foam here go by the sun, not daylight().\n    let day = dayBySun(sunDirection);\n    let skyLight = light.skyLight;\n    let sky = skyColour(mirrored, sunDirection, day)\n        * mix(0.2, 1.0, skyLight);\n    let share = clamp(fresnel(normal, toEye) * REFLECTIVITY, 0.0, 1.0);\n    var shaded = mix(colour, sky, share);\n\n    // The glint and, with SPARKLES, glitter close by. They come from the sun,\n    // or the moon opposite it, whichever the view mirrors towards. The sun's\n    // glint stops changing colour above GLINT_SUN_HEIGHT.\n    let reaching = skyLight * sunlit;\n    let moonward = dot(mirrored, sunDirection) < 0.0;\n    let strength = select(day, MOON_GLINT * (1.0 - day), moonward);\n    if (hasSun(sunDirection) && strength > 0.0 && reaching > 0.0) {\n#ifdef SPARKLES\n        var near = 0.0;\n        if (top) {\n            let far = length(bloxdEyePosition() - water.centre);\n            near = 1.0 - smoothstep(24.0, 70.0, far);\n        }\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight, world.xz, time, near);\n#else\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight);\n#endif\n        let sunTint = sunColour(min(sunDirection.y, GLINT_SUN_HEIGHT));\n        let byDay = sunTint * (glint * day * reaching);\n        let byNight = MOON_GLINT_COLOUR\n            * (glint * MOON_GLINT * (1.0 - day) * reaching);\n        shaded = shaded + select(byDay, byNight, moonward);\n    }\n    if (!top) {\n        return shaded;\n    }\n\n    // The sheen and, with SPARKLES, texel glints, tinted by the moon at night.\n    let open = smoothstep(0.45, 0.98, skyLight) * sunlit;\n    let moonlit = GLINT_TINT * MOON_GLINT_COLOUR;\n    let tint = select(GLINT_TINT, moonlit, sunDirection.y < 0.0);\n#ifdef SPARKLES\n    let glints = water.glint.x * TEXEL_GLINT + water.glint.y * SHEEN;\n    shaded = shaded + tint * glints * open;\n#else\n    shaded = shaded + tint * (water.sheen * SHEEN) * open;\n#endif\n\n    // Sunlight shining through the tops of the waves.\n    let swell = water.layers.waves.x;\n    let crest = smoothstep(0.15, 0.95, swell);\n    shaded = shaded + vec3f(0.04, 0.30, 0.32)\n        * (crest * CREST_GLOW_STRENGTH * 0.35 * day * skyLight);\n\n    // Whitecaps on tall crests, gathered where ripples are roughest, and\n    // bright splashes.\n    let chop = water.layers.chop.x;\n    let rough = water.layers.rough;\n    let gusts = 0.55 + 0.55 * rough;\n    let caps = smoothstep(0.72, 0.96,\n        swell * 0.62 + chop * 0.48 + rough * 0.22);\n    let splash = smoothstep(0.88, 0.99, swell * 0.5 + chop * 0.7) * gusts;\n    let foam = vec3f(0.60, 0.95, 1.0) * mix(0.40, 1.05, day);\n    shaded = mix(shaded, foam, caps * WHITECAP_STRENGTH * skyLight);\n    shaded = shaded + foam * (splash * 0.45 * WHITECAP_STRENGTH * skyLight);\n\n    // Drift foam: pale blotches from the drift layer, with the chop's grain.\n    let gathered = water.layers.drift.x * 0.5 + chop * 0.35 + abs(swell) * 0.4;\n    let drift = smoothstep(0.55, 0.9, gathered) * WIND_STRENGTH;\n    let pale = vec3f(0.62, 0.80, 1.0) * mix(0.5, 1.05, day);\n    return mix(shaded, pale, drift * DRIFT_FOAM_STRENGTH * skyLight * 0.7);\n}\n",
-        "waves.wgsl": "// Water's moving surface, based on Natural Pack's water (CubeShaders by\n// NotCubeYT). There are swells streaming with a fixed wind, a slow drift\n// layer, chop, spreading rings (RINGS) and glitter (SPARKLES).\n\n// A random value in 0-1 per point (Dave Hoskins' Hash without Sine).\nfn hash2(cell: vec2f) -> f32 {\n    var p3 = fract(cell.xyx * 0.1031);\n    p3 = p3 + dot(p3, p3.yzx + 33.33);\n    return fract((p3.x + p3.y) * p3.z);\n}\n\n#ifdef SPARKLES\n// Smooth noise in 0-1 between random values at integer coordinates.\nfn valueNoise(position: vec2f) -> f32 {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * (3.0 - 2.0 * f);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    return mix(mix(a, b, w.x), mix(c, d, w.x), w.y);\n}\n#endif\n\n// valueNoise, eased so its slope is smooth too, and that slope along x and\n// y, from the same 4 hashes: (value, d/dx, d/dy).\nfn valueNoiseSlope(position: vec2f) -> vec3f {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);\n    let dw = 30.0 * f * f * (f * (f - 2.0) + 1.0);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    let k = a - b - c + d;\n    let value = a + (b - a) * w.x + (c - a) * w.y + k * w.x * w.y;\n    return vec3f(value, dw * vec2f(b - a + k * w.y, c - a + k * w.x));\n}\n\n// One travelling sine wave: height, and slope along world x and z.\nfn wave(world: vec2f, time: f32, heading: vec2f, frequency: f32, speed: f32,\n    height: f32) -> vec3f {\n    let phase = dot(world, heading) * frequency + time * speed;\n    return vec3f(sin(phase) * height,\n        heading * (cos(phase) * height * frequency));\n}\n\n// Four swells around the wind's heading, streaming with it, and two fine\n// ripples, warped and bent by `bend` so no crest runs straight for long.\nfn waveSum(world: vec2f, time: f32, bend: vec2f, wind: vec2f) -> vec3f {\n    let t = time * WAVE_SPEED;\n    let swirl = valueNoiseSlope(world * 0.28 + vec2f(t * 0.035, t * 0.03)).yz;\n    let warp = vec2f(-swirl.y, swirl.x) * 0.84;\n    let bent = vec2f(-bend.y, bend.x) * 2.5;\n    let warped = world + warp * 1.1 + bent + wind * (t * 0.035);\n    let flowing = warped + wind * (FLOW_SPEED * time);\n    var w = wave(flowing, t, wind, 1.4, 1.35, 0.38)\n        + wave(flowing, t, normalize(wind + vec2f(0.32, -0.38)), 2.2, 1.7, 0.26)\n        + wave(flowing, t, normalize(wind + vec2f(-0.5, 0.22)), 3.5, 2.2, 0.16)\n        + wave(flowing, t, vec2f(-wind.y, wind.x), 0.85, 0.75, 0.10);\n    w = w + wave(warped, t, vec2f(0.1, 0.99), 17.5, 6.0, 0.02)\n        + wave(warped, t, vec2f(-0.34, 0.94), 24.0, 7.5, 0.012);\n    return w;\n}\n\n// Each vec3f as (value or height, slope along x, slope along z).\nstruct WaterLayers {\n    waves: vec3f,\n    rough: f32,   // big slow patches where ripples and whitecaps gather\n    drift: vec3f, // gathers drift foam, slower than the swells, another way\n    chop: vec3f,  // carried with the swells: foam's grain, fine ripples\n}\n\n// The layers at a world x and z, `time` seconds into the hour.\nfn waterLayers(world: vec2f, time: f32) -> WaterLayers {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    let rough = valueNoiseSlope(world * 0.07\n        + vec2f(time * 0.03, -time * 0.02));\n    let drift = valueNoiseSlope(world * 0.55\n        + vec2f(time * 0.15, -time * 0.11));\n    let carried = world + wind * (FLOW_SPEED * CHOP_FLOW * time);\n    let chop = valueNoiseSlope(carried * 2.4\n        + vec2f(time * 0.7, time * 0.45));\n    return WaterLayers(waveSum(world, time, rough.yz, wind), rough.x,\n        vec3f(drift.x, drift.yz * 0.55), vec3f(chop.x, chop.yz * 2.4));\n}\n\n// The surface's normal, tilted by the layers on top faces, rougher in the\n// rough patches.\nfn rippleNormal(normal: vec3f, layers: WaterLayers) -> vec3f {\n    if (normal.y < 0.5) {\n        return normal;\n    }\n    let gusts = 0.65 + 0.7 * layers.rough;\n    let tilt = (layers.waves.yz * WAVE_TILT + layers.chop.yz * CHOP_TILT)\n        * gusts + layers.drift.yz * DRIFT_TILT;\n    return normalize(vec3f(tilt.x, 1.0, tilt.y));\n}\n\n#ifdef RINGS\n// The slope of rings spreading from three sources, each set off from the\n// point by a noise's slope, so they wander. The settings' f32() casts, and\n// `away` by way of `source`, only set how the maths rounds.\nfn rings(world: vec2f, time: f32) -> vec2f {\n    let height = f32(RING_STRENGTH) * 0.04\n        * (0.6 + 0.4 * f32(WIND_STRENGTH));\n    var slope = vec2f(0.0);\n    for (var i = 0; i < 3; i++) {\n        let seed = f32(i) * 17.3;\n        let offset = vec2f(time * 0.02 + seed, seed * 0.3);\n        let lean = valueNoiseSlope(world * 0.08 + offset).yz;\n        let source = world + lean * 9.0;\n        let away = world - source;\n        let radius = length(away);\n        let ring = sin(radius * 3.5 - time * 4.2 + seed)\n            * exp(-radius * 0.35);\n        if (radius > 0.001) {\n            slope += normalize(away) * (ring * height * 3.5);\n        }\n    }\n    return slope;\n}\n#endif\n\n#ifdef SPARKLES\n// Glitter: two drifting noise layers whose rare highest peaks light up,\n// twinkling in place.\nfn sparkle(world: vec2f, time: f32) -> f32 {\n    let x = world.x;\n    let z = world.y;\n    let turned = vec2f(x * 0.8 - z * 0.6, x * 0.6 + z * 0.8);\n    let a = valueNoise(turned * 3.75 + vec2f(time * 1.6, -time * 1.0));\n    let b = valueNoise(world * 6.875 + vec2f(-time * 1.2, time * 1.8) + 31.0);\n    return smoothstep(0.70, 0.88, a * 0.55 + b * 0.45);\n}\n#endif\n"
-      },
-      high: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light, ice and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\n// Three random values in 0-1 per cell at integer coordinates: PCG3D, from\n// Jarzynski and Olano's \"Hash Functions for GPU Rendering\".\nfn hashCell(cell: vec3i) -> vec3f {\n    var v = bitcast<vec3u>(cell) * 1664525 + 1013904223;\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    v ^= v >> vec3u(16);\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    return vec3f(v >> vec3u(8)) / 16777216.0;\n}\n\n// 0-1 through a cycle that runs a whole number of times an hour, so the\n// timer's hourly wrap doesn't jump.\nfn hourCycle(cyclesPerHour: f32, offset: f32) -> f32 {\n    let hour = (bloxdSeconds() % 3600.0) / 3600.0;\n    return fract(hour * floor(cyclesPerHour) + offset);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n\n// How golden the sun is at this height: most just above the horizon\n// (Natural Pack's, as is sunColour).\nfn golden(height: f32) -> f32 {\n    let rising = smoothstep(-0.14, 0.02, height);\n    return rising * (1.0 - smoothstep(0.04, 0.45, height)) * 1.2;\n}\n\nfn sunColour(height: f32) -> vec3f {\n    return mix(SUN_TINT, SUNSET_TINT, golden(height));\n}\n",
-        "foam.wgsl": "// Shore foam: a band along the water's edge that laps in and out, with a\n// grain of bubbles, where water.wgsl finds a shore behind the water (with\n// SCENE_DEPTH).\n\n#ifdef SCENE_DEPTH\n// Foam on a top texel, by how far its centre is from the block side its eye\n// ray meets under water. Models never sit on whole blocks, so get none.\nfn shoreFoam(centre: vec3f, behind: vec3f, behindNormal: vec3f,\n    waveHeight: f32, texel: vec3i) -> f32 {\n    let view = normalize(centre - bloxdEyePosition());\n    if (view.y >= 0.0) {\n        return 0.0;\n    }\n\n    // What's behind is a side at a whole x or z, or the bank's top or floor\n    // at a whole y. Its facing is unreliable at edges, so it only breaks ties.\n    let below = centre.y - behind.y;\n    let off = abs(behind - round(behind));\n    let facing = abs(behindNormal);\n    let sideX = off.x < 0.05;\n    let sideZ = off.z < 0.05;\n    let level = off.y < 0.05;\n    let bank = level && below < 0.3;\n    let side = (sideX || sideZ) && (!level || max(facing.x, facing.z) > 0.9);\n    if (!bank && !side) {\n        return 0.0;\n    }\n\n    // The side's plane, or for the bank's top, the plane of its nearest edge.\n    let alongX = select(sideX && (!sideZ || facing.x >= facing.z),\n        off.x <= off.z, bank);\n    let reach = select(abs(centre.z - round(behind.z)),\n        abs(centre.x - round(behind.x)), alongX);\n    let across = max(select(abs(view.z), abs(view.x), alongX), 1e-4);\n    let along = select(abs(view.x), abs(view.z), alongX);\n    let gap = reach * max(along / across, 1.0);\n\n    // Fades by how deep the ray from the texel's far side meets the side,\n    // gone by SHORE_DEPTH, so no ray reaches under it to the floor.\n    let deepest = (reach + 0.5 / BLOCK_TEXELS) * -view.y / across;\n    let shown = saturate(1.0 - deepest / SHORE_DEPTH);\n\n    // The band laps in and out, a little later further along the shore, and\n    // each texel's reach has a fixed grain and bubbles on their own cycles.\n    let random = hashCell(texel + vec3i(0, 77, 0));\n    let world = (vec3f(texel) + 0.5) / BLOCK_TEXELS;\n    let lapCycle = hourCycle(3600.0 / FOAM_LAP_SECONDS, 0.0);\n    let lap = 1.0\n        + FOAM_LAP * sin(bloxdTau * lapCycle + (world.x + world.z) * 0.6);\n    let band = FOAM_WIDTH * lap;\n    let bubbleCycle = hourCycle(240.0 + random.y * 240.0, random.z);\n    let bubble = sin(bloxdTau * bubbleCycle);\n    let edge = gap + (random.x - 0.5) * FOAM_GRAIN + bubble * FOAM_BUBBLE\n        - waveHeight * 0.05;\n    return (1.0 - smoothstep(band * FOAM_SOLID, band, edge)) * shown;\n}\n#endif\n",
-        "ice.wgsl": "// Ice: a wide sheen from the sun and, with ICE_GLINTS, a few texels that\n// glint now and then. It's lit and graded like the rest of the pack, with its\n// own tint and face light. It's paler where it's brightest, by day and night.\n\n// The sheen, added before the grade, and how far the texel turns towards\n// ICE_GLINT_COLOUR, before it's lit (0 without ICE_GLINTS).\nstruct IceShine {\n    sheen: vec3f,\n    glint: f32,\n}\n\n// Both show by day under open sky, and with SHADOWS, out of shadow. A glint\n// is a whole texel switching fully on for a moment every 5 to 10 seconds,\n// whitened by an amount it picks at random. More texels glint within the\n// sun's highlight, but it doesn't change their colour.\nfn iceShine(light: BloxdLightIn, sunlit: f32) -> IceShine {\n    let sunDirection = bloxdSunDirection();\n    let eye = bloxdEyePosition();\n    let halfway = normalize(eye - light.position) + sunDirection;\n    let facing = saturate(dot(light.normal, halfway)\n        / max(length(halfway), 1e-4));\n    let shown = smoothstep(0.0, 0.2, sunDirection.y)\n        * smoothstep(0.45, 0.98, light.skyLight);\n#ifdef ICE_GLINTS\n    let texel = floor(light.position * BLOCK_TEXELS - light.normal * 0.5);\n    let worldTexel = vec3i(texel) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n    let random = hashCell(worldTexel);\n\n    // The highlight at the texel's centre, so it glints or doesn't as a whole.\n    let centre = (texel + 0.5 + light.normal * 0.5) / BLOCK_TEXELS;\n    let centreHalfway = normalize(eye - centre) + sunDirection;\n    let centreFacing = saturate(dot(light.normal, centreHalfway)\n        / max(length(centreHalfway), 1e-4));\n    let highlight = max(pow(centreFacing, ICE_GLINT_FOCUS),\n        centreFacing * ICE_GLINT_FLOOR);\n    let picked = random.z >= 1.0 - ICE_GLINT_SHARE * highlight;\n    let cycle = hourCycle(360.0 + random.x * 360.0, random.y);\n    let on = picked && cycle < ICE_GLINT_ON;\n    // A fourth random value, from the hash of a texel far above.\n    let whiteness = hashCell(worldTexel + vec3i(0, 1048576, 0)).x;\n#endif\n    let sheen = light.skyLightColour * shown * sunlit * ICE_SHEEN\n        * pow(facing, ICE_SHEEN_FOCUS);\n#ifdef ICE_GLINTS\n    return IceShine(sheen, select(0.0, shown * sunlit * whiteness, on));\n#else\n    return IceShine(sheen, 0.0);\n#endif\n}\n\nfn iceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let shine = iceShine(light, lit.sunlit);\n\n#ifdef ICE_GLINTS\n    // Glints dim with the face's light, as ice's shading does. Ice texels'\n    // brightest channel is 0.97-1 before ambient occlusion, so scaling the\n    // glint colour by it keeps the occlusion.\n    let faceLit = pow(saturate(light.directional / TOP_LIGHT), ICE_GLINT_CURVE);\n    var glinted = surface;\n    glinted.colour = mix(surface.colour * ICE_TINT,\n        ICE_GLINT_COLOUR * peak(surface.colour), shine.glint * faceLit);\n#else\n    var glinted = surface;\n    glinted.colour = surface.colour * ICE_TINT;\n#endif\n    var faces = light;\n    faces.directional = ICE_FACE_LIGHT\n        * pow(max(light.directional, 1e-6), ICE_FACE_CURVE);\n    faces.ambient = light.ambient * ICE_AMBIENT;\n    // That already keeps ice's top and sides apart, so it takes the game's\n    // face brightness rather than faceBase's even steps.\n    let base = gameFaceBase(faces, faces.directional);\n\n    // Paler where brightest, and in the sheen. Brightness is judged outdoors\n    // by day, so it's the same anywhere. Paling comes after the grade, which\n    // would undo some of it.\n    let lift = shine.sheen * ICE_SHEEN_LIFT;\n    var outdoors = faces;\n    outdoors.skyLight = 1.0;\n    let outdoorPeak = peak(glinted.colour * faceShade(outdoors, base, 1.0)\n        + lift);\n    let edge = smoothstep(ICE_PALE_FROM, ICE_PALE_TO, outdoorPeak) * ICE_PALE;\n    let litIce = litColour(glinted, faces, base, lit) + lift + surface.emission;\n    let graded = grade(litIce, lit.day);\n    let pale = saturate(edge + peak(shine.sheen) * ICE_SHEEN_PALE);\n    return mix(graded, vec3f(peak(graded)), pale);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which ice and water build on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(normalize(light.normal), toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    sunlit: f32,  // sunReaching(), 1 without SHADOWS\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n#ifdef SHADOWS\n    let sunlit = sunReaching(light);\n    let shade = (1.0 - sunlit) * SHADOW_STRENGTH;\n#else\n    let sunlit = 1.0;\n    let shade = shadeUnderCover(light);\n#endif\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, sunlit, block, shadowed);\n    }\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    let ambient = light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    let sky = mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, sunlit, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// The game's directional light on a face pointing this way.\nfn gameFaceLight(normal: vec3f) -> f32 {\n    return max(dot(normal, KEY_LIGHT), 0.0)\n        + FILL_STRENGTH * max(dot(normal, FILL_LIGHT), 0.0);\n}\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT))\n        * ((1.0 - BOTTOM_LIFT) / 5.0);\n}\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// Glowing faces, like torches, light themselves, so they aren't tinted.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    let outdoors = day * open * (1.0 - saturate(peak(light.emissive)));\n    let directLit = smoothstep(0.15, 0.85, light.directional);\n    let tint = mix(SHADE_TINT, LIT_TINT, directLit);\n    return shaded * mix(vec3f(1.0), tint, outdoors);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let shaded = overlaid * faceShade(light, base, lit.day);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(shaded, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let aroundLuma = vec3f(lifted) + (raised - vec3f(lifted)) * amount;\n    let bright = max(min(amount, BRIGHT_SATURATION), 1.0);\n    let aroundPeak = vec3f(top) - (vec3f(top) - raised) * bright;\n    let blend = smoothstep(0.6, 0.9, top);\n    let saturated = max(mix(aroundLuma, aroundPeak, blend), vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, luma(saturated));\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than ice and plants in the world, before\n// spillAndFog().\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n// Glowing liquids, lit as solid blocks.\nfn solidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n    out.colour = spillAndFog(solidColour(surface, light, lit), light, lit);\n    return out;\n}\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// The colour a terrain face pointing this way would have here.\nfn faceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting,\n    normal: vec3f) -> vec3f {\n    var face = light;\n    face.ambient = light.ambient / PLANT_AMBIENT;\n    face.diffuse = light.diffuse / PLANT_DIFFUSE;\n    face.directional = gameFaceLight(normal);\n    return litColour(surface, face, faceBase(face), lit);\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n    let toEye = -sign(view);\n    let backdrop =\n        share.x * faceColour(surface, light, lit, vec3f(toEye.x, 0.0, 0.0))\n        + share.y * faceColour(surface, light, lit, vec3f(0.0, toEye.y, 0.0))\n        + share.z * faceColour(surface, light, lit, vec3f(0.0, 0.0, toEye.z));\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = litColour(surface, light, faceBase(light), lit);\n    let colour = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(colour + surface.emission, lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "High Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// High: shade under cover, glinting water and ice, shore foam and 3D\n// clouds. No spreading rings on water.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n// #define SHADOWS                          // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n#define SCENE_DEPTH                         // Water deepens over its floor,\n                                            // with shore foam.\n#define SPARKLES                            // Glitter in water's glint, and\n                                            // texels that catch the light.\n// #define RINGS                            // Rings spreading on water.\n#define ICE_GLINTS                          // Ice texels glint now and then.\n#define CLOUDS                              // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour, golden near the horizon (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);    // High,\nconst SUNSET_TINT = vec3f(1.0, 0.5, 0.22);  // and low.\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Ice, tinted by ICE_TINT. Its glints turn towards ICE_GLINT_COLOUR.\nconst ICE_TINT = vec3f(0.808, 1.036, 0.944);\nconst ICE_GLINT_COLOUR = vec3f(0.92, 1.0, 1.0);\nconst ICE_FACE_LIGHT = 0.483;               // Scales directional light on ice,\nconst ICE_FACE_CURVE = 0.876;               // after raising it to this power.\nconst ICE_AMBIENT = 1.179;                  // Scales ambient light on ice.\nconst ICE_PALE_FROM = 0.928;                // Paler from this brightness,\nconst ICE_PALE_TO = 1.031;                  // fully by this,\nconst ICE_PALE = 0.346;                     // this far towards grey.\nconst ICE_SHEEN = 0.1377;                   // The sun's sheen,\nconst ICE_SHEEN_FOCUS = 4.0;                // higher is narrower,\nconst ICE_SHEEN_LIFT = 0.469;               // how much it brightens ice,\nconst ICE_SHEEN_PALE = 2.583;               // and how much paler it makes it.\nconst ICE_GLINT_SHARE = 0.34;               // Share glinting at the highlight,\nconst ICE_GLINT_FOCUS = 4.0;                // higher is narrower,\nconst ICE_GLINT_FLOOR = 0.4;                // but at least this times facing.\nconst ICE_GLINT_ON = 0.15;                  // Share of its 5-10 s cycle on.\nconst ICE_GLINT_CURVE = 0.735;              // Glints dim on dim faces: a power.\n\n// Water's colour and opacity.\nconst SHALLOW_TINT = vec3f(0.2, 0.7, 0.72); // Over a shallow floor,\nconst DEEP_TINT = vec3f(0.07, 0.2, 0.58);   // and deep water.\nconst DEEPENING = 0.2;                      // Per block: 18% deep at 1.\n#ifndef SCENE_DEPTH\nconst ASSUMED_DEPTH = 3.0;                  // Depth everywhere, in blocks.\n#endif\nconst SHALLOW_ALPHA = 0.45;                 // Opacity head-on, shallow,\nconst DEEP_ALPHA = 0.82;                    // and deep,\nconst ALPHA_FADE = 0.6;                     // one to the other per block.\nconst GRAZING_ALPHA = 0.5;                  // Grazing, this far to opaque.\nconst WATER_KNEE = 0.9;                     // Channels ease to 1 above this.\n\n// The sky water mirrors: SKY_ZENITH overhead, SKY_HORIZON at the horizon,\n// and NIGHT_SKY at night.\nconst REFLECTIVITY = 0.6;                   // Share mirrored, by fresnel.\nconst SKY_ZENITH = vec3f(0.24, 0.47, 0.88);\nconst SKY_HORIZON = vec3f(0.77, 0.81, 0.97);\nconst NIGHT_SKY = vec3f(0.12, 0.1, 0.2);\n\n// Water's glints. The moon's are MOON_GLINT times the sun's, in\n// MOON_GLINT_COLOUR.\nconst SUN_GLINT = 0.5;                      // On the rippled surface.\n#ifdef SPARKLES\nconst SPARKLE_STRENGTH = 0.6;               // Glitter close by.\nconst TEXEL_GLINT = 0.24;                   // A few fixed texels,\nconst TEXEL_GLINT_SHARE = 0.3;              // this share of them,\nconst TEXEL_GLINT_FOCUS = 450.0;            // lower is wider.\nconst TEXEL_GLINT_ALPHA = 0.6;              // Opacity they add.\n#endif\nconst SHEEN = 0.07;                         // A wide sheen.\nconst SHEEN_FOCUS = 28.0;\nconst GLINT_TINT = vec3f(1.0, 0.92, 1.0);   // Sheen and texel glint colour.\nconst GLINT_SUN_HEIGHT = 0.16;              // Sun tint, sheen and texel glints\n                                            // stop changing above this height.\nconst MOON_GLINT = 0.5;\nconst MOON_GLINT_COLOUR = vec3f(0.65, 0.78, 1.0);\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst WIND_STRENGTH = 0.66;                 // Scales rings and drift foam.\nconst FLOW_SPEED = 1.5;                     // Blocks a second swells stream,\nconst CHOP_FLOW = 0.5;                      // and chop, times that.\nconst WAVE_SPEED = 0.65;\nconst WAVE_TILT = 0.06;                     // How far waves tilt the water,\nconst DRIFT_TILT = 0.09;                    // the drift layer,\nconst CHOP_TILT = 0.018;                    // and the chop.\n#ifdef RINGS\nconst RING_STRENGTH = 0.35;                 // Spreading rings.\n#endif\nconst WHITECAP_STRENGTH = 0.08;\nconst CREST_GLOW_STRENGTH = 0.5;            // Sunlight through wave tops.\nconst DRIFT_FOAM_STRENGTH = 0.32;\n\n// Shore foam, with SCENE_DEPTH: a band along the water's edge that laps\n// in and out.\nconst FOAM_WIDTH = 0.7;                     // Blocks out from the shore,\nconst FOAM_SOLID = 0.45;                    // solid this share, then fading.\nconst FOAM_GRAIN = 0.3;                     // Each texel's reach varies by,\nconst FOAM_BUBBLE = 0.08;                   // and swings by, each 7.5-15 s.\nconst FOAM_LAP = 0.15;                      // Share of width it laps by,\nconst FOAM_LAP_SECONDS = 7.0;               // every this many seconds.\nconst FOAM_OPACITY = 0.9;\nconst FOAM_COLOUR = vec3f(0.93, 0.97, 1.0);\nconst SHORE_DEPTH = 0.8;                    // Bank depth where foam is gone.\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only the Ice texture is lit as ice, not ice bricks.\n    var colour: vec3f;\n    if (light.textureId == bloxdTextureIdIce) {\n        colour = iceColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n\n#ifdef SCENE_DEPTH\n    // The facing of what's behind the water, from its slope across the screen.\n    // This comes before any return, as derivatives read neighbouring pixels.\n    let behind = bloxdOpaqueBehind();\n    let across = cross(dpdx(behind.position), dpdy(behind.position));\n    let behindNormal = across / max(length(across), 1e-12);\n#endif\n    if (surface.flags.emissive) {\n        return out;\n    }\n#ifdef SCENE_DEPTH\n    water = waterSurface(surface, behind, behindNormal);\n#else\n    water = waterSurface(surface);\n#endif\n\n    // Deeper water is bluer. The game's colour divided by DEFAULT_WATER\n    // leaves its corner shading.\n    let deep = 1.0 - exp(-water.thickness * DEEPENING);\n    let corner = surface.colour / DEFAULT_WATER;\n    out.colour = mix(SHALLOW_TINT, DEEP_TINT, deep) * corner;\n\n    // More opaque when deeper, and evenly towards grazing (not by fresnel).\n    let grazing = 1.0 - saturate(abs(dot(water.rippled, water.toEye)));\n    let body = mix(SHALLOW_ALPHA, DEEP_ALPHA,\n        1.0 - exp(-water.thickness * ALPHA_FADE));\n#ifdef SPARKLES\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA)\n        + water.glint.x * TEXEL_GLINT * TEXEL_GLINT_ALPHA;\n#else\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA);\n#endif\n#ifdef SCENE_DEPTH\n    alpha = max(alpha, water.foam * FOAM_OPACITY);\n#endif\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    alpha = max(alpha, surface.alpha);\n#endif\n    out.alpha = clamp(alpha, 0.0, 1.0);\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    if (light.flags.emissive) {\n        return solidLight(surface, light);\n    }\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top. Only faces seen from outside the water go\n    // through waterShade().\n    let lit = lighting(light);\n    var colour = surface.colour * lit.world;\n    if (dot(normalize(light.normal), water.toEye) > 0.0) {\n        colour = waterShade(colour, light, lit.sunlit);\n    }\n#ifdef SCENE_DEPTH\n    colour = mix(colour, FOAM_COLOUR * lit.world, water.foam);\n#endif\n\n    // Light well past 1 (glints) turns white, not graded gold.\n    let brightest = peak(colour);\n    colour = mix(colour, vec3f(brightest), saturate(brightest - 1.0));\n    let graded = softClip(grade(colour, lit.day), WATER_KNEE);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: teal, deepening to blue, with shore foam (both with SCENE_DEPTH).\n// Its sky, glints, crest glow, whitecaps and drift foam are based on Natural\n// Pack's water (CubeShaders by NotCubeYT). We work out waves, glints and\n// foam at the centre of each texel, so their shapes keep to the texel grid.\n// Lava, the liquid that glows, is lit like glowing blocks.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// The centre of the texel a point on a face is in, on the face's plane.\nfn texelCentre(position: vec3f, normal: vec3f) -> vec3f {\n    let texel = floor(position * BLOCK_TEXELS - normal * 0.5);\n    let centre = (texel + 0.5) / BLOCK_TEXELS;\n    return centre - normal * dot(centre - position, normal);\n}\n\n// Schlick's: water mirrors more at grazing angles.\nfn fresnel(normal: vec3f, toEye: vec3f) -> f32 {\n    let cosTheta = clamp(abs(dot(normal, toEye)), 0.0, 1.0);\n    return 0.02 + 0.98 * pow(1.0 - cosTheta, 5.0);\n}\n\n// A sky of water's own to mirror, cheaper than the game's (bloxdSky).\nfn skyColour(direction: vec3f, sun: vec3f, day: f32) -> vec3f {\n    let zenith = mix(NIGHT_SKY, SKY_ZENITH, day);\n    var sunset = 0.0;\n    if (hasSun(sun)) {\n        sunset = golden(sun.y) * 0.6;\n    }\n    let horizon = mix(mix(NIGHT_SKY, SKY_HORIZON, day), SUNSET_TINT, sunset);\n    let up = pow(clamp(direction.y, 0.0, 1.0), 0.6);\n    var colour = mix(horizon, zenith, up);\n    if (hasSun(sun)) {\n        let toSun = max(dot(direction, sun), 0.0);\n        let glow = pow(toSun, 8.0) * 0.45 + pow(toSun, 64.0) * 0.6;\n        colour = colour + sunColour(sun.y) * (glow * day);\n    }\n    return colour;\n}\n\n#ifdef SPARKLES\n// Glints on a few fixed texels, so the sun's path sparkles rather than\n// turning into a patch of texels, and a wide sheen that ignores the ripples.\n// Both follow the sun, or at night the moon. x = glint, y = sheen.\nfn texelGlint(rippled: vec3f, normal: vec3f, toEye: vec3f, texel: vec3i)\n    -> vec2f {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return vec2f(0.0);\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let facing = saturate(dot(rippled, halfway) * invLength);\n    let random = hashCell(texel + vec3i(5, 0, 37)).x;\n    let sparse = step(1.0 - TEXEL_GLINT_SHARE, random);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    let glint = pow(facing, TEXEL_GLINT_FOCUS) * sparse;\n    let sheen = pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS);\n    return vec2f(glint, sheen) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it and glitter close by (`near`).\nfn glintsTowards(mirrored: vec3f, toLight: vec3f, world: vec2f, time: f32,\n    near: f32) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    var glint = sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n    if (along > 0.5 && near > 0.0) {\n        glint = glint + sparkle(world, time) * pow(along, 10.0)\n            * SPARKLE_STRENGTH * 3.0 * near;\n    }\n    return glint;\n}\n#else\n// A wide sheen that ignores the ripples. It follows the sun, or at night the\n// moon.\nfn sheenTowards(normal: vec3f, toEye: vec3f) -> f32 {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return 0.0;\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    return pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it.\nfn glintsTowards(mirrored: vec3f, toLight: vec3f) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    return sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n}\n#endif\n\n// What the surface hook leaves the light hook, which runs after it in the\n// same fragment. Sides leave the layers, foam, glints and sheen 0.\nstruct WaterSurface {\n    layers: WaterLayers,\n    centre: vec3f,    // of the fragment's texel\n    toEye: vec3f,     // from there\n    rippled: vec3f,   // the normal, tilted by the layers\n    thickness: f32,   // of the water the eye looks through\n    foam: f32,        // with SCENE_DEPTH, else 0\n#ifdef SPARKLES\n    glint: vec2f,     // texelGlint()\n#else\n    sheen: f32,       // sheenTowards()\n#endif\n}\nvar<private> water: WaterSurface;\n\n// The surface hook's work. With SCENE_DEPTH, `behind` is bloxdOpaqueBehind()\n// and `behindNormal` its facing.\n#ifdef SCENE_DEPTH\nfn waterSurface(surface: BloxdSurfaceIn, behind: BloxdOpaqueBehind,\n    behindNormal: vec3f) -> WaterSurface {\n#else\nfn waterSurface(surface: BloxdSurfaceIn) -> WaterSurface {\n#endif\n    let normal = normalize(surface.normal);\n    let top = normal.y >= 0.5;\n    let centre = texelCentre(surface.position, normal);\n\n#ifdef SPARKLES\n    // From just inside the face, as texelCentre is. On a texel boundary,\n    // rounding would flip pixels on the face between two texels' hashes.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var layers = WaterLayers(vec3f(0.0), 0.0, vec3f(0.0), vec3f(0.0));\n    if (top) {\n        let world = centre + vec3f(bloxdRenderOffset());\n        layers = waterLayers(world.xz, bloxdSeconds() % 3600.0);\n    }\n\n    // With SCENE_DEPTH, how much water the eye looks through. Below a top\n    // face, that's down to the floor. Through a side, it's to what's behind.\n    let eye = bloxdEyePosition();\n#ifdef SCENE_DEPTH\n    let through = behind.distance - length(eye - surface.position);\n    let depth = select(through, surface.position.y - behind.position.y, top);\n    let thickness = select(64.0, max(depth, 0.0), behind.hit);\n#ifndef SPARKLES\n    // The texel as above, for the foam alone.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var foam = 0.0;\n    if (top && behind.hit) {\n        foam = shoreFoam(centre, behind.position, behindNormal,\n            layers.waves.x, texel);\n    }\n#else\n    let thickness = ASSUMED_DEPTH;\n    let foam = 0.0;\n#endif\n    let toEye = normalize(eye - centre);\n    let rippled = rippleNormal(normal, layers);\n#ifdef SPARKLES\n    var glint = vec2f(0.0);\n    if (top) {\n        glint = texelGlint(rippled, normal, toEye, texel);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        glint);\n#else\n    var sheen = 0.0;\n    if (top) {\n        sheen = sheenTowards(normal, toEye);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        sheen);\n#endif\n}\n\n// The mirrored sky, glints, crest glow and foam over water's lit colour.\nfn waterShade(colour: vec3f, light: BloxdLightIn, sunlit: f32) -> vec3f {\n    let up = normalize(light.normal).y;\n    let top = up >= 0.5;\n#ifdef RINGS\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n    var normal = water.rippled;\n    if (up > 0.5) {\n        let ring = rings(world.xz, time);\n        normal = normalize(vec3f(normal.x + ring.x, normal.y,\n            normal.z + ring.y));\n    }\n#else\n#ifdef SPARKLES\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n#endif\n    let normal = water.rippled;\n#endif\n    let toEye = water.toEye;\n    let mirrored = reflect(-toEye, normal);\n    let sunDirection = bloxdSunDirection();\n    // Sky, glints, glow and foam here go by the sun, not daylight().\n    let day = dayBySun(sunDirection);\n    let skyLight = light.skyLight;\n    let sky = skyColour(mirrored, sunDirection, day)\n        * mix(0.2, 1.0, skyLight);\n    let share = clamp(fresnel(normal, toEye) * REFLECTIVITY, 0.0, 1.0);\n    var shaded = mix(colour, sky, share);\n\n    // The glint and, with SPARKLES, glitter close by. They come from the sun,\n    // or the moon opposite it, whichever the view mirrors towards. The sun's\n    // glint stops changing colour above GLINT_SUN_HEIGHT.\n    let reaching = skyLight * sunlit;\n    let moonward = dot(mirrored, sunDirection) < 0.0;\n    let strength = select(day, MOON_GLINT * (1.0 - day), moonward);\n    if (hasSun(sunDirection) && strength > 0.0 && reaching > 0.0) {\n#ifdef SPARKLES\n        var near = 0.0;\n        if (top) {\n            let far = length(bloxdEyePosition() - water.centre);\n            near = 1.0 - smoothstep(24.0, 70.0, far);\n        }\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight, world.xz, time, near);\n#else\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight);\n#endif\n        let sunTint = sunColour(min(sunDirection.y, GLINT_SUN_HEIGHT));\n        let byDay = sunTint * (glint * day * reaching);\n        let byNight = MOON_GLINT_COLOUR\n            * (glint * MOON_GLINT * (1.0 - day) * reaching);\n        shaded = shaded + select(byDay, byNight, moonward);\n    }\n    if (!top) {\n        return shaded;\n    }\n\n    // The sheen and, with SPARKLES, texel glints, tinted by the moon at night.\n    let open = smoothstep(0.45, 0.98, skyLight) * sunlit;\n    let moonlit = GLINT_TINT * MOON_GLINT_COLOUR;\n    let tint = select(GLINT_TINT, moonlit, sunDirection.y < 0.0);\n#ifdef SPARKLES\n    let glints = water.glint.x * TEXEL_GLINT + water.glint.y * SHEEN;\n    shaded = shaded + tint * glints * open;\n#else\n    shaded = shaded + tint * (water.sheen * SHEEN) * open;\n#endif\n\n    // Sunlight shining through the tops of the waves.\n    let swell = water.layers.waves.x;\n    let crest = smoothstep(0.15, 0.95, swell);\n    shaded = shaded + vec3f(0.04, 0.30, 0.32)\n        * (crest * CREST_GLOW_STRENGTH * 0.35 * day * skyLight);\n\n    // Whitecaps on tall crests, gathered where ripples are roughest, and\n    // bright splashes.\n    let chop = water.layers.chop.x;\n    let rough = water.layers.rough;\n    let gusts = 0.55 + 0.55 * rough;\n    let caps = smoothstep(0.72, 0.96,\n        swell * 0.62 + chop * 0.48 + rough * 0.22);\n    let splash = smoothstep(0.88, 0.99, swell * 0.5 + chop * 0.7) * gusts;\n    let foam = vec3f(0.60, 0.95, 1.0) * mix(0.40, 1.05, day);\n    shaded = mix(shaded, foam, caps * WHITECAP_STRENGTH * skyLight);\n    shaded = shaded + foam * (splash * 0.45 * WHITECAP_STRENGTH * skyLight);\n\n    // Drift foam: pale blotches from the drift layer, with the chop's grain.\n    let gathered = water.layers.drift.x * 0.5 + chop * 0.35 + abs(swell) * 0.4;\n    let drift = smoothstep(0.55, 0.9, gathered) * WIND_STRENGTH;\n    let pale = vec3f(0.62, 0.80, 1.0) * mix(0.5, 1.05, day);\n    return mix(shaded, pale, drift * DRIFT_FOAM_STRENGTH * skyLight * 0.7);\n}\n",
-        "waves.wgsl": "// Water's moving surface, based on Natural Pack's water (CubeShaders by\n// NotCubeYT). There are swells streaming with a fixed wind, a slow drift\n// layer, chop, spreading rings (RINGS) and glitter (SPARKLES).\n\n// A random value in 0-1 per point (Dave Hoskins' Hash without Sine).\nfn hash2(cell: vec2f) -> f32 {\n    var p3 = fract(cell.xyx * 0.1031);\n    p3 = p3 + dot(p3, p3.yzx + 33.33);\n    return fract((p3.x + p3.y) * p3.z);\n}\n\n#ifdef SPARKLES\n// Smooth noise in 0-1 between random values at integer coordinates.\nfn valueNoise(position: vec2f) -> f32 {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * (3.0 - 2.0 * f);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    return mix(mix(a, b, w.x), mix(c, d, w.x), w.y);\n}\n#endif\n\n// valueNoise, eased so its slope is smooth too, and that slope along x and\n// y, from the same 4 hashes: (value, d/dx, d/dy).\nfn valueNoiseSlope(position: vec2f) -> vec3f {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);\n    let dw = 30.0 * f * f * (f * (f - 2.0) + 1.0);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    let k = a - b - c + d;\n    let value = a + (b - a) * w.x + (c - a) * w.y + k * w.x * w.y;\n    return vec3f(value, dw * vec2f(b - a + k * w.y, c - a + k * w.x));\n}\n\n// One travelling sine wave: height, and slope along world x and z.\nfn wave(world: vec2f, time: f32, heading: vec2f, frequency: f32, speed: f32,\n    height: f32) -> vec3f {\n    let phase = dot(world, heading) * frequency + time * speed;\n    return vec3f(sin(phase) * height,\n        heading * (cos(phase) * height * frequency));\n}\n\n// Four swells around the wind's heading, streaming with it, and two fine\n// ripples, warped and bent by `bend` so no crest runs straight for long.\nfn waveSum(world: vec2f, time: f32, bend: vec2f, wind: vec2f) -> vec3f {\n    let t = time * WAVE_SPEED;\n    let swirl = valueNoiseSlope(world * 0.28 + vec2f(t * 0.035, t * 0.03)).yz;\n    let warp = vec2f(-swirl.y, swirl.x) * 0.84;\n    let bent = vec2f(-bend.y, bend.x) * 2.5;\n    let warped = world + warp * 1.1 + bent + wind * (t * 0.035);\n    let flowing = warped + wind * (FLOW_SPEED * time);\n    var w = wave(flowing, t, wind, 1.4, 1.35, 0.38)\n        + wave(flowing, t, normalize(wind + vec2f(0.32, -0.38)), 2.2, 1.7, 0.26)\n        + wave(flowing, t, normalize(wind + vec2f(-0.5, 0.22)), 3.5, 2.2, 0.16)\n        + wave(flowing, t, vec2f(-wind.y, wind.x), 0.85, 0.75, 0.10);\n    w = w + wave(warped, t, vec2f(0.1, 0.99), 17.5, 6.0, 0.02)\n        + wave(warped, t, vec2f(-0.34, 0.94), 24.0, 7.5, 0.012);\n    return w;\n}\n\n// Each vec3f as (value or height, slope along x, slope along z).\nstruct WaterLayers {\n    waves: vec3f,\n    rough: f32,   // big slow patches where ripples and whitecaps gather\n    drift: vec3f, // gathers drift foam, slower than the swells, another way\n    chop: vec3f,  // carried with the swells: foam's grain, fine ripples\n}\n\n// The layers at a world x and z, `time` seconds into the hour.\nfn waterLayers(world: vec2f, time: f32) -> WaterLayers {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    let rough = valueNoiseSlope(world * 0.07\n        + vec2f(time * 0.03, -time * 0.02));\n    let drift = valueNoiseSlope(world * 0.55\n        + vec2f(time * 0.15, -time * 0.11));\n    let carried = world + wind * (FLOW_SPEED * CHOP_FLOW * time);\n    let chop = valueNoiseSlope(carried * 2.4\n        + vec2f(time * 0.7, time * 0.45));\n    return WaterLayers(waveSum(world, time, rough.yz, wind), rough.x,\n        vec3f(drift.x, drift.yz * 0.55), vec3f(chop.x, chop.yz * 2.4));\n}\n\n// The surface's normal, tilted by the layers on top faces, rougher in the\n// rough patches.\nfn rippleNormal(normal: vec3f, layers: WaterLayers) -> vec3f {\n    if (normal.y < 0.5) {\n        return normal;\n    }\n    let gusts = 0.65 + 0.7 * layers.rough;\n    let tilt = (layers.waves.yz * WAVE_TILT + layers.chop.yz * CHOP_TILT)\n        * gusts + layers.drift.yz * DRIFT_TILT;\n    return normalize(vec3f(tilt.x, 1.0, tilt.y));\n}\n\n#ifdef RINGS\n// The slope of rings spreading from three sources, each set off from the\n// point by a noise's slope, so they wander. The settings' f32() casts, and\n// `away` by way of `source`, only set how the maths rounds.\nfn rings(world: vec2f, time: f32) -> vec2f {\n    let height = f32(RING_STRENGTH) * 0.04\n        * (0.6 + 0.4 * f32(WIND_STRENGTH));\n    var slope = vec2f(0.0);\n    for (var i = 0; i < 3; i++) {\n        let seed = f32(i) * 17.3;\n        let offset = vec2f(time * 0.02 + seed, seed * 0.3);\n        let lean = valueNoiseSlope(world * 0.08 + offset).yz;\n        let source = world + lean * 9.0;\n        let away = world - source;\n        let radius = length(away);\n        let ring = sin(radius * 3.5 - time * 4.2 + seed)\n            * exp(-radius * 0.35);\n        if (radius > 0.001) {\n            slope += normalize(away) * (ring * height * 3.5);\n        }\n    }\n    return slope;\n}\n#endif\n\n#ifdef SPARKLES\n// Glitter: two drifting noise layers whose rare highest peaks light up,\n// twinkling in place.\nfn sparkle(world: vec2f, time: f32) -> f32 {\n    let x = world.x;\n    let z = world.y;\n    let turned = vec2f(x * 0.8 - z * 0.6, x * 0.6 + z * 0.8);\n    let a = valueNoise(turned * 3.75 + vec2f(time * 1.6, -time * 1.0));\n    let b = valueNoise(world * 6.875 + vec2f(-time * 1.2, time * 1.8) + 31.0);\n    return smoothstep(0.70, 0.88, a * 0.55 + b * 0.45);\n}\n#endif\n"
-      },
-      ultra: {
-        "clouds.wgsl": "// Clouds: a layer of pixelated clouds as blocks, high above the camera,\n// drifting.\n\n#ifdef CLOUDS\n// Each cloud texel's density minus CLOUD_THRESHOLD, so cloud is above 0. The\n// engine bakes it once into a repeating tile, which bloxdCloudTexel reads.\n// The noise repeats with the tile, so there's no seam. It's simplex noise at\n// two sizes, scaled so the threshold leaves about a third of the sky covered.\n// Simplex features are small, so the noise runs 2.68x larger.\nfn bloxdCloudTexture(texel: vec2i) -> f32 {\n    let size = 2.6833 * CLOUD_SIZE;\n    let p = (vec2f(texel) + 0.5) / size;\n    let period = f32(bloxdCloudTextureSize) / size;\n    let coarse = bloxdGradientNoise2dPeriodic(p, period, vec2i(187, 209)).x;\n    let fine = bloxdGradientNoise2dPeriodic(\n        2.5 * p, 2.5 * period, vec2i(27, 231)).y;\n    let density = saturate(0.90913 * (coarse + 0.5 * fine) - 0.18585);\n    return density - CLOUD_THRESHOLD;\n}\n\n// How much sky colour shows where a view crosses the cloud layer, from\n// `bottom` to `top` in texels. That's SKY_IN_CLOUDS for a cloud's bottom,\n// SKY_IN_SIDES for its side, and 1 for no cloud. We walk texel to texel,\n// skipping texels bloxdCloudSignedDistanceAhead says are clear.\nfn blockShare(bottom: vec2f, top: vec2f) -> f32 {\n    let span = abs(floor(top) - floor(bottom));\n    let delta = top - bottom;\n    var texel = floor(bottom);\n    let ahead = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n    if (ahead > max(span.x, span.y) + 1.0) {\n        return 1.0;\n    }\n\n    // 0 means the engine couldn't work out the distance.\n    if (ahead == 0.0) {\n        return walkShare(bottom, top);\n    }\n    if (ahead < 0.0) {\n        return SKY_IN_CLOUDS;\n    }\n\n    // How much of the walk, 0-1, crosses one texel in x and z, and how much\n    // reaches the next texel edge in each.\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    let last = i32(span.x + span.y);\n    var readAt = i32(ahead);\n    for (var i = 1; i <= last; i++) {\n        // Step into the next texel across x or z, so we'd see its side.\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        if (i >= readAt) {\n            let r = bloxdCloudSignedDistanceAhead(vec2i(texel), delta);\n            if (r < 0.0) {\n                return SKY_IN_SIDES;\n            }\n            readAt = i + i32(r);\n        }\n    }\n    return 1.0;\n}\n\n// blockShare's walk, reading every texel's density.\nfn walkShare(bottom: vec2f, top: vec2f) -> f32 {\n    let delta = top - bottom;\n    let forward = delta > vec2f(0.0);\n    let texelStep = select(vec2f(-1.0), vec2f(1.0), forward);\n    let perTexel = 1.0 / max(abs(delta), vec2f(1e-6));\n    var next = select(fract(bottom), 1.0 - fract(bottom), forward) * perTexel;\n    var texel = floor(bottom);\n    let crossings = abs(floor(top) - texel);\n    let last = i32(crossings.x + crossings.y);\n    var share = SKY_IN_CLOUDS;\n    for (var i = 0; i <= last; i++) {\n        if (bloxdCloudTexel(vec2i(texel)) > 0.0) {\n            return share;\n        }\n        if (next.x < next.y) {\n            texel.x += texelStep.x;\n            next.x += perTexel.x;\n        } else {\n            texel.y += texelStep.y;\n            next.y += perTexel.y;\n        }\n        share = SKY_IN_SIDES;\n    }\n    return 1.0;\n}\n#endif\n",
-        "common.wgsl": "// Helpers the light, ice and water share.\n\nconst BLOCK_TEXELS = 8.0;        // Texels along a block's texture.\n\n// Relative luminance (apparent brightness).\nfn luma(colour: vec3f) -> f32 {\n    return dot(colour, vec3f(0.2126, 0.7152, 0.0722));\n}\n\n// The brightest channel.\nfn peak(colour: vec3f) -> f32 {\n    return max(colour.r, max(colour.g, colour.b));\n}\n\n// Scales a colour down as a whole once its brightest channel passes the\n// knee, easing it towards 1 so it keeps its hue (Natural Pack's softClip,\n// CubeShaders by NotCubeYT).\nfn softClip(colour: vec3f, knee: f32) -> vec3f {\n    let top = peak(colour);\n    if (top <= knee) {\n        return colour;\n    }\n    let room = 1.0 - knee;\n    let squeezed = knee + room * (1.0 - 1.0 / (1.0 + (top - knee) / room));\n    return colour * (squeezed / top);\n}\n\n// Three random values in 0-1 per cell at integer coordinates: PCG3D, from\n// Jarzynski and Olano's \"Hash Functions for GPU Rendering\".\nfn hashCell(cell: vec3i) -> vec3f {\n    var v = bitcast<vec3u>(cell) * 1664525 + 1013904223;\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    v ^= v >> vec3u(16);\n    v.x += v.y * v.z;\n    v.y += v.z * v.x;\n    v.z += v.x * v.y;\n    return vec3f(v >> vec3u(8)) / 16777216.0;\n}\n\n// 0-1 through a cycle that runs a whole number of times an hour, so the\n// timer's hourly wrap doesn't jump.\nfn hourCycle(cyclesPerHour: f32, offset: f32) -> f32 {\n    let hour = (bloxdSeconds() % 3600.0) / 3600.0;\n    return fract(hour * floor(cyclesPerHour) + offset);\n}\n\nfn hasSun(sun: vec3f) -> bool {\n    return dot(sun, sun) > 0.25;\n}\n\n// 1 in full daylight, 0 at night, by the sun's height. Worlds without a sun\n// count as day.\nfn dayBySun(sun: vec3f) -> f32 {\n    if (!hasSun(sun)) {\n        return 1.0;\n    }\n    return smoothstep(-0.08, 0.18, sun.y);\n}\n\n// How golden the sun is at this height: most just above the horizon\n// (Natural Pack's, as is sunColour).\nfn golden(height: f32) -> f32 {\n    let rising = smoothstep(-0.14, 0.02, height);\n    return rising * (1.0 - smoothstep(0.04, 0.45, height)) * 1.2;\n}\n\nfn sunColour(height: f32) -> vec3f {\n    return mix(SUN_TINT, SUNSET_TINT, golden(height));\n}\n",
-        "foam.wgsl": "// Shore foam: a band along the water's edge that laps in and out, with a\n// grain of bubbles, where water.wgsl finds a shore behind the water (with\n// SCENE_DEPTH).\n\n#ifdef SCENE_DEPTH\n// Foam on a top texel, by how far its centre is from the block side its eye\n// ray meets under water. Models never sit on whole blocks, so get none.\nfn shoreFoam(centre: vec3f, behind: vec3f, behindNormal: vec3f,\n    waveHeight: f32, texel: vec3i) -> f32 {\n    let view = normalize(centre - bloxdEyePosition());\n    if (view.y >= 0.0) {\n        return 0.0;\n    }\n\n    // What's behind is a side at a whole x or z, or the bank's top or floor\n    // at a whole y. Its facing is unreliable at edges, so it only breaks ties.\n    let below = centre.y - behind.y;\n    let off = abs(behind - round(behind));\n    let facing = abs(behindNormal);\n    let sideX = off.x < 0.05;\n    let sideZ = off.z < 0.05;\n    let level = off.y < 0.05;\n    let bank = level && below < 0.3;\n    let side = (sideX || sideZ) && (!level || max(facing.x, facing.z) > 0.9);\n    if (!bank && !side) {\n        return 0.0;\n    }\n\n    // The side's plane, or for the bank's top, the plane of its nearest edge.\n    let alongX = select(sideX && (!sideZ || facing.x >= facing.z),\n        off.x <= off.z, bank);\n    let reach = select(abs(centre.z - round(behind.z)),\n        abs(centre.x - round(behind.x)), alongX);\n    let across = max(select(abs(view.z), abs(view.x), alongX), 1e-4);\n    let along = select(abs(view.x), abs(view.z), alongX);\n    let gap = reach * max(along / across, 1.0);\n\n    // Fades by how deep the ray from the texel's far side meets the side,\n    // gone by SHORE_DEPTH, so no ray reaches under it to the floor.\n    let deepest = (reach + 0.5 / BLOCK_TEXELS) * -view.y / across;\n    let shown = saturate(1.0 - deepest / SHORE_DEPTH);\n\n    // The band laps in and out, a little later further along the shore, and\n    // each texel's reach has a fixed grain and bubbles on their own cycles.\n    let random = hashCell(texel + vec3i(0, 77, 0));\n    let world = (vec3f(texel) + 0.5) / BLOCK_TEXELS;\n    let lapCycle = hourCycle(3600.0 / FOAM_LAP_SECONDS, 0.0);\n    let lap = 1.0\n        + FOAM_LAP * sin(bloxdTau * lapCycle + (world.x + world.z) * 0.6);\n    let band = FOAM_WIDTH * lap;\n    let bubbleCycle = hourCycle(240.0 + random.y * 240.0, random.z);\n    let bubble = sin(bloxdTau * bubbleCycle);\n    let edge = gap + (random.x - 0.5) * FOAM_GRAIN + bubble * FOAM_BUBBLE\n        - waveHeight * 0.05;\n    return (1.0 - smoothstep(band * FOAM_SOLID, band, edge)) * shown;\n}\n#endif\n",
-        "ice.wgsl": "// Ice: a wide sheen from the sun and, with ICE_GLINTS, a few texels that\n// glint now and then. It's lit and graded like the rest of the pack, with its\n// own tint and face light. It's paler where it's brightest, by day and night.\n\n// The sheen, added before the grade, and how far the texel turns towards\n// ICE_GLINT_COLOUR, before it's lit (0 without ICE_GLINTS).\nstruct IceShine {\n    sheen: vec3f,\n    glint: f32,\n}\n\n// Both show by day under open sky, and with SHADOWS, out of shadow. A glint\n// is a whole texel switching fully on for a moment every 5 to 10 seconds,\n// whitened by an amount it picks at random. More texels glint within the\n// sun's highlight, but it doesn't change their colour.\nfn iceShine(light: BloxdLightIn, sunlit: f32) -> IceShine {\n    let sunDirection = bloxdSunDirection();\n    let eye = bloxdEyePosition();\n    let halfway = normalize(eye - light.position) + sunDirection;\n    let facing = saturate(dot(light.normal, halfway)\n        / max(length(halfway), 1e-4));\n    let shown = smoothstep(0.0, 0.2, sunDirection.y)\n        * smoothstep(0.45, 0.98, light.skyLight);\n#ifdef ICE_GLINTS\n    let texel = floor(light.position * BLOCK_TEXELS - light.normal * 0.5);\n    let worldTexel = vec3i(texel) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n    let random = hashCell(worldTexel);\n\n    // The highlight at the texel's centre, so it glints or doesn't as a whole.\n    let centre = (texel + 0.5 + light.normal * 0.5) / BLOCK_TEXELS;\n    let centreHalfway = normalize(eye - centre) + sunDirection;\n    let centreFacing = saturate(dot(light.normal, centreHalfway)\n        / max(length(centreHalfway), 1e-4));\n    let highlight = max(pow(centreFacing, ICE_GLINT_FOCUS),\n        centreFacing * ICE_GLINT_FLOOR);\n    let picked = random.z >= 1.0 - ICE_GLINT_SHARE * highlight;\n    let cycle = hourCycle(360.0 + random.x * 360.0, random.y);\n    let on = picked && cycle < ICE_GLINT_ON;\n    // A fourth random value, from the hash of a texel far above.\n    let whiteness = hashCell(worldTexel + vec3i(0, 1048576, 0)).x;\n#endif\n    let sheen = light.skyLightColour * shown * sunlit * ICE_SHEEN\n        * pow(facing, ICE_SHEEN_FOCUS);\n#ifdef ICE_GLINTS\n    return IceShine(sheen, select(0.0, shown * sunlit * whiteness, on));\n#else\n    return IceShine(sheen, 0.0);\n#endif\n}\n\nfn iceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let shine = iceShine(light, lit.sunlit);\n\n#ifdef ICE_GLINTS\n    // Glints dim with the face's light, as ice's shading does. Ice texels'\n    // brightest channel is 0.97-1 before ambient occlusion, so scaling the\n    // glint colour by it keeps the occlusion.\n    let faceLit = pow(saturate(light.directional / TOP_LIGHT), ICE_GLINT_CURVE);\n    var glinted = surface;\n    glinted.colour = mix(surface.colour * ICE_TINT,\n        ICE_GLINT_COLOUR * peak(surface.colour), shine.glint * faceLit);\n#else\n    var glinted = surface;\n    glinted.colour = surface.colour * ICE_TINT;\n#endif\n    var faces = light;\n    faces.directional = ICE_FACE_LIGHT\n        * pow(max(light.directional, 1e-6), ICE_FACE_CURVE);\n    faces.ambient = light.ambient * ICE_AMBIENT;\n    // That already keeps ice's top and sides apart, so it takes the game's\n    // face brightness rather than faceBase's even steps.\n    let base = gameFaceBase(faces, faces.directional);\n\n    // Paler where brightest, and in the sheen. Brightness is judged outdoors\n    // by day, so it's the same anywhere. Paling comes after the grade, which\n    // would undo some of it.\n    let lift = shine.sheen * ICE_SHEEN_LIFT;\n    var outdoors = faces;\n    outdoors.skyLight = 1.0;\n    let outdoorPeak = peak(glinted.colour * faceShade(outdoors, base, 1.0)\n        + lift);\n    let edge = smoothstep(ICE_PALE_FROM, ICE_PALE_TO, outdoorPeak) * ICE_PALE;\n    let litIce = litColour(glinted, faces, base, lit) + lift + surface.emission;\n    let graded = grade(litIce, lit.day);\n    let pale = saturate(edge + peak(shine.sheen) * ICE_SHEEN_PALE);\n    return mix(graded, vec3f(peak(graded)), pale);\n}\n",
-        "light.wgsl": "// Light and colour for terrain and models, which ice and water build on. We\n// re-weight and tint the game's light, add shadows, then grade the colour.\n\n// ---- Shadows\n\n#ifdef SHADOWS\n// How much of the sun or moon reaches the fragment past what's in its way.\n// bloxdShadow also fades faces turned away from the light, which the game's\n// shading already does, so we divide that back out. Where the light is too\n// low or the face turned too far to tell, it counts as lit.\nfn sunReaching(light: BloxdLightIn) -> f32 {\n    let toLight = -bloxdShadowDirection();\n    let towards = dot(normalize(light.normal), toLight);\n    let risen = smoothstep(0.0, 0.1, toLight.y);\n    let facing = risen * smoothstep(0.0, 0.5, towards);\n    let unshadowed = saturate(bloxdShadow() / max(facing, 1e-3));\n    return mix(1.0, unshadowed, smoothstep(0.0, 0.25, facing));\n}\n#else\n// The sky light level, 0-15, as Natural Pack decodes it. The game passes it\n// on through the curve 1 - (1 - x / (3 - 2x))^3, for x = level / 15.\nfn skyLevel(skyLight: f32) -> f32 {\n    let curved = max(1.0 - clamp(skyLight, 0.0, 1.0), 0.0);\n    let base = 1.0 - pow(curved, 1.0 / 3.0);\n    return 45.0 * base / max(1.0 + 2.0 * base, 0.0001);\n}\n\n// Without SHADOWS, we shade under anything overhead, fully from sky light\n// level 14 down, and not at 15. It only shows by day with lighting on, and\n// fades out below about level 5.\nfn shadeUnderCover(light: BloxdLightIn) -> f32 {\n    let sunDirection = bloxdSunDirection();\n    let sky = light.skyLight;\n    if (!hasSun(sunDirection) || sky >= 1.0) {\n        return 0.0;\n    }\n\n    // Sky light 0.99 is level 13.7, so only work out the level above it.\n    var covered = 1.0;\n    if (sky > 0.99) {\n        covered = 1.0 - smoothstep(14.0, 15.0, skyLevel(sky));\n    }\n    let shaded = covered * smoothstep(0.0, 0.35, sky);\n    return shaded * dayBySun(sunDirection) * FAKE_SHADOW_STRENGTH;\n}\n#endif\n\n// ---- Light\n\n// What the hooks work out once from the game's light.\nstruct Lighting {\n    day: f32,     // daylight()\n    sunlit: f32,  // sunReaching(), 1 without SHADOWS\n    block: vec3f, // block and held light, the brighter in each channel\n    world: vec3f, // all the light reaching the fragment, before face shading\n}\n\n// 1 by day or with lighting off, 0 at night. We go by the sky light's colour,\n// as some skies have no sun.\nfn daylight(light: BloxdLightIn) -> f32 {\n    return smoothstep(0.35, 0.85, luma(light.skyLightColour));\n}\n\n// Block or held light, carried further without passing 1 at its source.\n// Warm light is tinted by TORCH_TINT, scaled by `warmth`. Blue light turns\n// whiter and brighter, so it doesn't look weak. White light stays white.\nfn tintedBlockLight(raw: vec3f, warmth: f32) -> vec3f {\n    let strength = min(peak(raw), 1.0);\n    if (strength <= 0.0) {\n        return vec3f(0.0);\n    }\n    let invStrength = 1.0 / strength;\n    let blue = saturate((raw.b - max(raw.r, raw.g)) * invStrength * 3.0);\n    let warm = saturate((raw.r - raw.b) * invStrength * 4.0) * warmth;\n    let reached = (1.0 - pow(1.0 - strength, BLOCK_LIGHT_REACH)) * invStrength;\n    // f32() only sets how the maths rounds: COOL_GAIN to f32 first.\n    let gain = 1.0 + blue * (f32(COOL_GAIN) - 1.0);\n    let whitened = mix(raw, vec3f(strength), blue * COOL_WHITEN) * gain;\n    return whitened * mix(vec3f(1.0), TORCH_TINT, warm) * reached;\n}\n\n// The light reaching the fragment, as bloxdWorldLight but tinted, dimmed by\n// shadows, and with block light filling what sky light leaves dark, up to 1.\nfn lighting(light: BloxdLightIn) -> Lighting {\n    let day = daylight(light);\n#ifdef SHADOWS\n    let sunlit = sunReaching(light);\n    let shade = (1.0 - sunlit) * SHADOW_STRENGTH;\n#else\n    let sunlit = 1.0;\n    let shade = shadeUnderCover(light);\n#endif\n    let block = max(tintedBlockLight(light.blockLight, 1.0),\n        tintedBlockLight(light.heldLight, HELD_WARMTH));\n    let shadowed = mix(vec3f(1.0), SHADE_COLOUR, shade);\n    if (!bloxdLit()) {\n        return Lighting(day, sunlit, block, shadowed);\n    }\n    let cave = 1.0 - smoothstep(0.05, 0.5, light.skyLight);\n    let ambient = light.ambientLightColour\n        * mix(vec3f(1.0), CAVE_TINT * CAVE_LIFT, cave);\n    let night = mix(MOON_TINT * MOON_GAIN, vec3f(1.0), day);\n    let sky = mix(ambient, light.skyLightColour * night * shadowed,\n        light.skyLight);\n    let withBlock = ambient + block * max(vec3f(1.0) - ambient, vec3f(0.0));\n    let dark = (vec3f(1.0) - min(sky, vec3f(1.0)))\n        * (vec3f(1.0) - min(withBlock, vec3f(1.0)));\n    return Lighting(day, sunlit, block, vec3f(1.0) - dark);\n}\n\n// The game's two face lights, which the API doesn't give us: the direction\n// towards each light, and how strong the second is.\nconst KEY_LIGHT = vec3f(-2.0, 2.0, -1.0) / 3.0;\nconst FILL_LIGHT = vec3f(1.0, 2.0, 2.0) / 3.0;\nconst FILL_STRENGTH = 0.35;\n\n// Their light on each face of a block, dimmest first after the bottom's 0:\n// the two sides only the second light reaches, the key light's two, the top.\nconst POS_X_LIGHT = FILL_STRENGTH * FILL_LIGHT.x;\nconst POS_Z_LIGHT = FILL_STRENGTH * FILL_LIGHT.z;\nconst NEG_Z_LIGHT = -KEY_LIGHT.z;\nconst NEG_X_LIGHT = -KEY_LIGHT.x;\nconst TOP_LIGHT = KEY_LIGHT.y + FILL_STRENGTH * FILL_LIGHT.y;\n\n// The game's directional light on a face pointing this way.\nfn gameFaceLight(normal: vec3f) -> f32 {\n    return max(dot(normal, KEY_LIGHT), 0.0)\n        + FILL_STRENGTH * max(dot(normal, FILL_LIGHT), 0.0);\n}\n\n// 0 up to `low`, 1 from `high`, in a straight line between.\nfn rampBetween(x: f32, low: f32, high: f32) -> f32 {\n    return saturate((x - low) / (high - low));\n}\n\n// The game's face light in even steps, one a face: BOTTOM_LIFT on the bottom,\n// then even steps up to 1 on the top. Faces at an angle fall in between.\nfn faceStep(directional: f32) -> f32 {\n    return BOTTOM_LIFT + (rampBetween(directional, 0.0, POS_X_LIGHT)\n        + rampBetween(directional, POS_X_LIGHT, POS_Z_LIGHT)\n        + rampBetween(directional, POS_Z_LIGHT, NEG_Z_LIGHT)\n        + rampBetween(directional, NEG_Z_LIGHT, NEG_X_LIGHT)\n        + rampBetween(directional, NEG_X_LIGHT, TOP_LIGHT))\n        * ((1.0 - BOTTOM_LIFT) / 5.0);\n}\n\n// A face's brightness before its colour, as the game has it under\n// `directional` face light, with the ambient light kept.\nfn gameFaceBase(light: BloxdLightIn, directional: f32) -> vec3f {\n    return saturate(light.ambient * AMBIENT_SCALE + light.emissive\n        + directional * light.diffuse);\n}\n\n// A face's brightness before its colour: the game's on the top, then even\n// steps down to the bottom (faceStep). The game's own brightness reaches full\n// on the top and on the key light's brighter side alike, so blocks of one\n// colour lose the edge between them.\nfn faceBase(light: BloxdLightIn) -> vec3f {\n    return mix(gameFaceBase(light, 0.0), gameFaceBase(light, TOP_LIGHT),\n        faceStep(light.directional));\n}\n\n// Face shading from `base` with more contrast. Outdoors by day, faces the\n// game's light lands on take LIT_TINT, and faces turned away SHADE_TINT.\n// Glowing faces, like torches, light themselves, so they aren't tinted.\nfn faceShade(light: BloxdLightIn, base: vec3f, day: f32) -> vec3f {\n    let shaded = max(vec3f(1.0) - (vec3f(1.0) - base) * FACE_CONTRAST,\n        vec3f(0.0));\n    let open = smoothstep(0.5, 0.95, light.skyLight);\n    let outdoors = day * open * (1.0 - saturate(peak(light.emissive)));\n    let directLit = smoothstep(0.15, 0.85, light.directional);\n    let tint = mix(SHADE_TINT, LIT_TINT, directLit);\n    return shaded * mix(vec3f(1.0), tint, outdoors);\n}\n\n// As bloxdLitColour, with this pack's face shading from `base` and light.\nfn litColour(surface: BloxdSurface, light: BloxdLightIn, base: vec3f,\n    lit: Lighting) -> vec3f {\n    let overlay = surface.overlayColour;\n    let overlaid = mix(surface.colour, overlay.rgb, overlay.a);\n    let shaded = overlaid * faceShade(light, base, lit.day);\n    let enchant = surface.enchantColour;\n    let enchanted = mix(shaded, enchant.rgb, enchant.a);\n    return max(enchanted * lit.world, vec3f(0.0));\n}\n\n// ---- Grade\n\n// Lift mid-tones, then saturate, more for dull colours. Bright colours (sand,\n// snow, glowing blocks) take at most BRIGHT_SATURATION, around their\n// brightest channel, so none passes 1 or turns white beside the rest. Then\n// tint dark colours by DARK_TONE, and ease the brightest channel off from KNEE.\nfn grade(colour: vec3f, day: f32) -> vec3f {\n    let saturation = mix(NIGHT_SATURATION, SATURATION, day);\n    let luminance = max(luma(colour), 1e-4);\n    let x = min(luminance, 1.0);\n    let lifted = x + 4.0 * MID_LIFT * x * x * (1.0 - x) * (1.0 - x);\n    let raised = colour * (lifted / luminance);\n    let top = peak(raised);\n    let spread = top - min(raised.r, min(raised.g, raised.b));\n    let dull = 1.0 - saturate(spread * 2.5);\n    let amount = max(saturation + VIBRANCE * dull, 1.0);\n    let aroundLuma = vec3f(lifted) + (raised - vec3f(lifted)) * amount;\n    let bright = max(min(amount, BRIGHT_SATURATION), 1.0);\n    let aroundPeak = vec3f(top) - (vec3f(top) - raised) * bright;\n    let blend = smoothstep(0.6, 0.9, top);\n    let saturated = max(mix(aroundLuma, aroundPeak, blend), vec3f(0.0));\n    let brightness = smoothstep(0.05, 0.75, luma(saturated));\n    let tone = mix(DARK_TONE, vec3f(1.0), brightness);\n    return softClip(saturated * tone, KNEE);\n}\n\n// Full daylight leaves block light no room to brighten what it lights, so\n// colours near block light move towards its colour instead. They move SPILL\n// of the way at its source, and less further out. Fog is applied last.\nfn spillAndFog(colour: vec3f, light: BloxdLightIn, lit: Lighting) -> vec3f {\n    let raw = max(light.blockLight, light.heldLight);\n    let near = pow(min(peak(raw), 1.0), SPILL_FOCUS);\n    let spill = SPILL * near * light.skyLight * lit.day;\n    var spilled = colour;\n    if (spill > 0.0) {\n        let towards = lit.block / max(peak(lit.block), 1e-4);\n        spilled = mix(colour, towards, spill);\n    }\n    return bloxdApplyFog(spilled, light);\n}\n\n// Terrain and models other than ice and plants in the world, before\n// spillAndFog().\nfn solidColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let colour = litColour(surface, light, faceBase(light), lit);\n    return grade(colour + surface.emission, lit.day);\n}\n\n// Glowing liquids, lit as solid blocks.\nfn solidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n    out.colour = spillAndFog(solidColour(surface, light, lit), light, lit);\n    return out;\n}\n\n// ---- Plants\n\n// The game lights plants more evenly than terrain, which makes them look\n// brighter. So we light them like the terrain behind them instead.\n\n// Plants' material multiplies ambient and face light by these. Terrain's is 1.\nconst PLANT_AMBIENT = 1.6;\nconst PLANT_DIFFUSE = 0.3;\n\n// The colour a terrain face pointing this way would have here.\nfn faceColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting,\n    normal: vec3f) -> vec3f {\n    var face = light;\n    face.ambient = light.ambient / PLANT_AMBIENT;\n    face.diffuse = light.diffuse / PLANT_DIFFUSE;\n    face.directional = gameFaceLight(normal);\n    return litColour(surface, face, faceBase(face), lit);\n}\n\n// We can't see what's behind a plant, so we guess from the view direction:\n// looking along an axis, you mostly see faces across it. Looking equally\n// along all three axes, there's no telling, so the plant keeps its own light.\nfn plantColour(surface: BloxdSurface, light: BloxdLightIn, lit: Lighting)\n    -> vec3f {\n    let view = normalize(light.position - bloxdEyePosition());\n    let along = abs(view);\n    let share = along / (along.x + along.y + along.z);\n    let toEye = -sign(view);\n    let backdrop =\n        share.x * faceColour(surface, light, lit, vec3f(toEye.x, 0.0, 0.0))\n        + share.y * faceColour(surface, light, lit, vec3f(0.0, toEye.y, 0.0))\n        + share.z * faceColour(surface, light, lit, vec3f(0.0, 0.0, toEye.z));\n    let diagonal = inverseSqrt(3.0);\n    let straight = saturate((max(along.x, max(along.y, along.z)) - diagonal)\n        / (1.0 - diagonal));\n    let own = litColour(surface, light, faceBase(light), lit);\n    let colour = mix(own, backdrop, PLANT_BACKDROP * straight);\n    return grade(colour + surface.emission, lit.day);\n}\n",
-        "pack.json": '{ "apiVersion": 5, "name": "Ultra Preset", "author": "Bloxd" }\n',
-        "pack.wgsl": "// Ultra: real shadows, glinting water and ice, rings, shore foam and 3D clouds.\n\n// Switches: put // before one to turn it off, or remove it to turn it on.\n#define SHADOWS                             // Real shadows, not shade under\n                                            // cover. Costlier, and hides the\n                                            // game's circle shadows.\n#define SCENE_DEPTH                         // Water deepens over its floor,\n                                            // with shore foam.\n#define SPARKLES                            // Glitter in water's glint, and\n                                            // texels that catch the light.\n#define RINGS                               // Rings spreading on water.\n#define ICE_GLINTS                          // Ice texels glint now and then.\n#define CLOUDS                              // Clouds as blocks in the sky.\n\n// Faces: the game's shading in even steps, with less fill and more contrast.\nconst AMBIENT_SCALE = 0.95;                 // Share of ambient light kept.\nconst FACE_CONTRAST = 1.15;                 // Unlit faces this times as dark.\nconst BOTTOM_LIFT = 0.1;                    // Bottoms this far towards tops.\nconst LIT_TINT = vec3f(1.0, 1.0, 0.98);     // Outdoors by day, lit faces,\nconst SHADE_TINT = vec3f(0.92, 0.96, 1.12); // and faces turned away.\n\n// Plants: lit like the terrain behind them.\nconst PLANT_BACKDROP = 1.0;                 // 0 none, 1 full.\n\n// The sun's colour, golden near the horizon (Natural Pack's).\nconst SUN_TINT = vec3f(1.0, 0.88, 0.68);    // High,\nconst SUNSET_TINT = vec3f(1.0, 0.5, 0.22);  // and low.\n\n// Shadows only dim sky light, so block light still shows in them. They dim\n// it towards SHADE_COLOUR, Natural Pack's shade relative to its midday sun.\nconst SHADOW_STRENGTH = 0.5;                // With SHADOWS: 0 none, 1 full.\nconst FAKE_SHADOW_STRENGTH = 0.4;           // Without, shade under cover.\nconst SHADE_COLOUR = vec3f(0.56, 0.62, 0.78) / (SUN_TINT * 1.25);\n\n// Block and held light, night and caves (lighting on).\nconst BLOCK_LIGHT_REACH = 1.2;              // Above 1, light carries further.\nconst TORCH_TINT = vec3f(1.23, 1.03, 0.76); // Warm light (torches, lava).\nconst HELD_WARMTH = 0.6;                    // Share of that held light takes.\nconst COOL_WHITEN = 0.4;                    // Blue light turns this far white\nconst COOL_GAIN = 1.1;                      // and this much brighter.\nconst SPILL = 0.2;                          // By day, colours turn this far\nconst SPILL_FOCUS = 4.0;                    // to block light's, near it.\nconst MOON_TINT = vec3f(0.86, 0.96, 1.28);  // Sky light at night,\nconst MOON_GAIN = 1.15;\nconst CAVE_TINT = vec3f(0.98, 0.99, 1.05);  // and ambient light without it.\nconst CAVE_LIFT = 1.23;\n\n// Grade.\nconst SATURATION = 1.18;                    // By day,\nconst NIGHT_SATURATION = 1.28;              // and at night.\nconst VIBRANCE = 0.12;                      // More for dull colours.\nconst BRIGHT_SATURATION = 1.07;             // At most, for sand and snow.\nconst MID_LIFT = 0.16;                      // Brightens mid-tones.\nconst KNEE = 0.94;                          // Channels ease to 1 above this.\nconst DARK_TONE = vec3f(0.96, 0.99, 1.05);  // Dark colours times this.\n\n// Ice, tinted by ICE_TINT. Its glints turn towards ICE_GLINT_COLOUR.\nconst ICE_TINT = vec3f(0.808, 1.036, 0.944);\nconst ICE_GLINT_COLOUR = vec3f(0.92, 1.0, 1.0);\nconst ICE_FACE_LIGHT = 0.483;               // Scales directional light on ice,\nconst ICE_FACE_CURVE = 0.876;               // after raising it to this power.\nconst ICE_AMBIENT = 1.179;                  // Scales ambient light on ice.\nconst ICE_PALE_FROM = 0.928;                // Paler from this brightness,\nconst ICE_PALE_TO = 1.031;                  // fully by this,\nconst ICE_PALE = 0.346;                     // this far towards grey.\nconst ICE_SHEEN = 0.1377;                   // The sun's sheen,\nconst ICE_SHEEN_FOCUS = 4.0;                // higher is narrower,\nconst ICE_SHEEN_LIFT = 0.469;               // how much it brightens ice,\nconst ICE_SHEEN_PALE = 2.583;               // and how much paler it makes it.\nconst ICE_GLINT_SHARE = 0.34;               // Share glinting at the highlight,\nconst ICE_GLINT_FOCUS = 4.0;                // higher is narrower,\nconst ICE_GLINT_FLOOR = 0.4;                // but at least this times facing.\nconst ICE_GLINT_ON = 0.15;                  // Share of its 5-10 s cycle on.\nconst ICE_GLINT_CURVE = 0.735;              // Glints dim on dim faces: a power.\n\n// Water's colour and opacity.\nconst SHALLOW_TINT = vec3f(0.2, 0.7, 0.72); // Over a shallow floor,\nconst DEEP_TINT = vec3f(0.07, 0.2, 0.58);   // and deep water.\nconst DEEPENING = 0.2;                      // Per block: 18% deep at 1.\n#ifndef SCENE_DEPTH\nconst ASSUMED_DEPTH = 3.0;                  // Depth everywhere, in blocks.\n#endif\nconst SHALLOW_ALPHA = 0.45;                 // Opacity head-on, shallow,\nconst DEEP_ALPHA = 0.82;                    // and deep,\nconst ALPHA_FADE = 0.6;                     // one to the other per block.\nconst GRAZING_ALPHA = 0.5;                  // Grazing, this far to opaque.\nconst WATER_KNEE = 0.9;                     // Channels ease to 1 above this.\n\n// The sky water mirrors: SKY_ZENITH overhead, SKY_HORIZON at the horizon,\n// and NIGHT_SKY at night.\nconst REFLECTIVITY = 0.6;                   // Share mirrored, by fresnel.\nconst SKY_ZENITH = vec3f(0.24, 0.47, 0.88);\nconst SKY_HORIZON = vec3f(0.77, 0.81, 0.97);\nconst NIGHT_SKY = vec3f(0.12, 0.1, 0.2);\n\n// Water's glints. The moon's are MOON_GLINT times the sun's, in\n// MOON_GLINT_COLOUR.\nconst SUN_GLINT = 0.5;                      // On the rippled surface.\n#ifdef SPARKLES\nconst SPARKLE_STRENGTH = 0.6;               // Glitter close by.\nconst TEXEL_GLINT = 0.24;                   // A few fixed texels,\nconst TEXEL_GLINT_SHARE = 0.3;              // this share of them,\nconst TEXEL_GLINT_FOCUS = 450.0;            // lower is wider.\nconst TEXEL_GLINT_ALPHA = 0.6;              // Opacity they add.\n#endif\nconst SHEEN = 0.07;                         // A wide sheen.\nconst SHEEN_FOCUS = 28.0;\nconst GLINT_TINT = vec3f(1.0, 0.92, 1.0);   // Sheen and texel glint colour.\nconst GLINT_SUN_HEIGHT = 0.16;              // Sun tint, sheen and texel glints\n                                            // stop changing above this height.\nconst MOON_GLINT = 0.5;\nconst MOON_GLINT_COLOUR = vec3f(0.65, 0.78, 1.0);\n\n// Waves.\nconst WIND_ANGLE = 45.0;                    // Degrees from +x towards +z.\nconst WIND_STRENGTH = 0.66;                 // Scales rings and drift foam.\nconst FLOW_SPEED = 1.5;                     // Blocks a second swells stream,\nconst CHOP_FLOW = 0.5;                      // and chop, times that.\nconst WAVE_SPEED = 0.65;\nconst WAVE_TILT = 0.06;                     // How far waves tilt the water,\nconst DRIFT_TILT = 0.09;                    // the drift layer,\nconst CHOP_TILT = 0.018;                    // and the chop.\n#ifdef RINGS\nconst RING_STRENGTH = 0.35;                 // Spreading rings.\n#endif\nconst WHITECAP_STRENGTH = 0.08;\nconst CREST_GLOW_STRENGTH = 0.5;            // Sunlight through wave tops.\nconst DRIFT_FOAM_STRENGTH = 0.32;\n\n// Shore foam, with SCENE_DEPTH: a band along the water's edge that laps\n// in and out.\nconst FOAM_WIDTH = 0.7;                     // Blocks out from the shore,\nconst FOAM_SOLID = 0.45;                    // solid this share, then fading.\nconst FOAM_GRAIN = 0.3;                     // Each texel's reach varies by,\nconst FOAM_BUBBLE = 0.08;                   // and swings by, each 7.5-15 s.\nconst FOAM_LAP = 0.15;                      // Share of width it laps by,\nconst FOAM_LAP_SECONDS = 7.0;               // every this many seconds.\nconst FOAM_OPACITY = 0.9;\nconst FOAM_COLOUR = vec3f(0.93, 0.97, 1.0);\nconst SHORE_DEPTH = 0.8;                    // Bank depth where foam is gone.\n\n// Clouds.\nconst CLOUD_THRESHOLD = 0.57;               // Controls cloud cover: ~34%.\nconst CLOUD_HEIGHT = 300.0;                 // Blocks above the camera.\nconst CLOUD_DEPTH = 16.0;                   // Blocks from bottom to top.\nconst CLOUD_TEXEL = 16.0;                   // Blocks across a cloud texel.\nconst CLOUD_SIZE = vec2f(9.0, 13.0);        // Texels across a cloud, x and z.\nconst DOME = 0.125;                         // Curves into a dome. 0 = flat.\nconst CLOUD_DRIFT = vec2f(0.0, 2.5);        // Blocks a second along x and z.\nconst HORIZON_FADE = 0.2;                   // Fade out near the horizon.\nconst DAY_CLOUD = vec3f(1.0, 1.0, 1.0);     // Colour by day,\nconst NIGHT_CLOUD = vec3f(0.4, 0.3, 0.4);   // and by night.\nconst SKY_IN_CLOUDS = 0.5;                  // Sky colour bottoms take,\nconst SKY_IN_SIDES = 0.25;                  // and sides take.\n\nfn bloxdTerrainLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only the Ice texture is lit as ice, not ice bricks.\n    var colour: vec3f;\n    if (light.textureId == bloxdTextureIdIce) {\n        colour = iceColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdModelLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    var out = bloxdDefaultLight(surface, light);\n    let lit = lighting(light);\n\n    // Only plants in the world, not held or dropped ones.\n    var colour: vec3f;\n    if (light.flags.flat && light.flags.placed) {\n        colour = plantColour(surface, light, lit);\n    } else {\n        colour = solidColour(surface, light, lit);\n    }\n    out.colour = spillAndFog(colour, light, lit);\n    return out;\n}\n\nfn bloxdLiquidSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n\n#ifdef SCENE_DEPTH\n    // The facing of what's behind the water, from its slope across the screen.\n    // This comes before any return, as derivatives read neighbouring pixels.\n    let behind = bloxdOpaqueBehind();\n    let across = cross(dpdx(behind.position), dpdy(behind.position));\n    let behindNormal = across / max(length(across), 1e-12);\n#endif\n    if (surface.flags.emissive) {\n        return out;\n    }\n#ifdef SCENE_DEPTH\n    water = waterSurface(surface, behind, behindNormal);\n#else\n    water = waterSurface(surface);\n#endif\n\n    // Deeper water is bluer. The game's colour divided by DEFAULT_WATER\n    // leaves its corner shading.\n    let deep = 1.0 - exp(-water.thickness * DEEPENING);\n    let corner = surface.colour / DEFAULT_WATER;\n    out.colour = mix(SHALLOW_TINT, DEEP_TINT, deep) * corner;\n\n    // More opaque when deeper, and evenly towards grazing (not by fresnel).\n    let grazing = 1.0 - saturate(abs(dot(water.rippled, water.toEye)));\n    let body = mix(SHALLOW_ALPHA, DEEP_ALPHA,\n        1.0 - exp(-water.thickness * ALPHA_FADE));\n#ifdef SPARKLES\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA)\n        + water.glint.x * TEXEL_GLINT * TEXEL_GLINT_ALPHA;\n#else\n    var alpha = mix(body, 1.0, grazing * GRAZING_ALPHA);\n#endif\n#ifdef SCENE_DEPTH\n    alpha = max(alpha, water.foam * FOAM_OPACITY);\n#endif\n#ifdef BLOXD_STRICT\n    // Strict games: never easier to see through than the game's water.\n    alpha = max(alpha, surface.alpha);\n#endif\n    out.alpha = clamp(alpha, 0.0, 1.0);\n    return out;\n}\n\nfn bloxdLiquidLight(surface: BloxdSurface, light: BloxdLightIn) -> BloxdLight {\n    if (light.flags.emissive) {\n        return solidLight(surface, light);\n    }\n    var out = bloxdDefaultLight(surface, light);\n\n    // Almost fully fogged, the game's colour will do.\n    if (1.0 - light.fogAlpha < 0.02) {\n        return out;\n    }\n\n    // Lit like the land, without the game's face shading, so water's sides\n    // aren't darker than its top. Only faces seen from outside the water go\n    // through waterShade().\n    let lit = lighting(light);\n    var colour = surface.colour * lit.world;\n    if (dot(normalize(light.normal), water.toEye) > 0.0) {\n        colour = waterShade(colour, light, lit.sunlit);\n    }\n#ifdef SCENE_DEPTH\n    colour = mix(colour, FOAM_COLOUR * lit.world, water.foam);\n#endif\n\n    // Light well past 1 (glints) turns white, not graded gold.\n    let brightest = peak(colour);\n    colour = mix(colour, vec3f(brightest), saturate(brightest - 1.0));\n    let graded = softClip(grade(colour, lit.day), WATER_KNEE);\n    // Water's emission is 0, but we add it to show where emission goes.\n    out.colour = spillAndFog(graded + surface.emission, light, lit);\n    return out;\n}\n\n#ifdef CLOUDS\n// The game's sky, with clouds that hide the stars, sun and moon.\nfn bloxdSkyLight(sky: BloxdSkyIn) -> BloxdSky {\n    var out = bloxdDefaultSkyLight(sky);\n    let up = sky.direction.y;\n    if (up <= 0.0) {\n        return out;\n    }\n\n    // Where the view meets the cloud layer, in world coordinates, so the\n    // clouds stay put as the camera moves, and drift. Then in texels, so\n    // clouds look pixelated rather than filtered.\n    let eye = bloxdWorldPosition(bloxdEyePosition()).xz;\n    let drifted = eye - CLOUD_DRIFT * bloxdSeconds();\n    let slope = sky.direction.xz / (up + DOME);\n    let bottom = (drifted + slope * CLOUD_HEIGHT) / CLOUD_TEXEL;\n    let top = (drifted + slope * (CLOUD_HEIGHT + CLOUD_DEPTH)) / CLOUD_TEXEL;\n    let share = blockShare(bottom, top);\n\n    // Far clouds are small on screen, and would flicker, so fade them out.\n    let fade = smoothstep(0.0, HORIZON_FADE, up);\n\n    // Clouds are bright during the day and dark during the night, and take\n    // some of the sky's colour, such as at sunset or in a game that tints\n    // its sky.\n    let day = smoothstep(-0.1, 0.1, bloxdSunDirection().y);\n    let cloud = mix(NIGHT_CLOUD, DAY_CLOUD, day);\n    out.colour = mix(out.colour, cloud, (1.0 - share) * fade);\n    bloxdSetCloudCover(select(0.0, fade, share < 1.0));\n    return out;\n}\n#endif\n",
-        "water.wgsl": "// Water: teal, deepening to blue, with shore foam (both with SCENE_DEPTH).\n// Its sky, glints, crest glow, whitecaps and drift foam are based on Natural\n// Pack's water (CubeShaders by NotCubeYT). We work out waves, glints and\n// foam at the centre of each texel, so their shapes keep to the texel grid.\n// Lava, the liquid that glows, is lit like glowing blocks.\n\nconst DEFAULT_WATER = vec3f(0.5, 0.5, 0.8); // The game's water colour.\n\n// The centre of the texel a point on a face is in, on the face's plane.\nfn texelCentre(position: vec3f, normal: vec3f) -> vec3f {\n    let texel = floor(position * BLOCK_TEXELS - normal * 0.5);\n    let centre = (texel + 0.5) / BLOCK_TEXELS;\n    return centre - normal * dot(centre - position, normal);\n}\n\n// Schlick's: water mirrors more at grazing angles.\nfn fresnel(normal: vec3f, toEye: vec3f) -> f32 {\n    let cosTheta = clamp(abs(dot(normal, toEye)), 0.0, 1.0);\n    return 0.02 + 0.98 * pow(1.0 - cosTheta, 5.0);\n}\n\n// A sky of water's own to mirror, cheaper than the game's (bloxdSky).\nfn skyColour(direction: vec3f, sun: vec3f, day: f32) -> vec3f {\n    let zenith = mix(NIGHT_SKY, SKY_ZENITH, day);\n    var sunset = 0.0;\n    if (hasSun(sun)) {\n        sunset = golden(sun.y) * 0.6;\n    }\n    let horizon = mix(mix(NIGHT_SKY, SKY_HORIZON, day), SUNSET_TINT, sunset);\n    let up = pow(clamp(direction.y, 0.0, 1.0), 0.6);\n    var colour = mix(horizon, zenith, up);\n    if (hasSun(sun)) {\n        let toSun = max(dot(direction, sun), 0.0);\n        let glow = pow(toSun, 8.0) * 0.45 + pow(toSun, 64.0) * 0.6;\n        colour = colour + sunColour(sun.y) * (glow * day);\n    }\n    return colour;\n}\n\n#ifdef SPARKLES\n// Glints on a few fixed texels, so the sun's path sparkles rather than\n// turning into a patch of texels, and a wide sheen that ignores the ripples.\n// Both follow the sun, or at night the moon. x = glint, y = sheen.\nfn texelGlint(rippled: vec3f, normal: vec3f, toEye: vec3f, texel: vec3i)\n    -> vec2f {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return vec2f(0.0);\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let facing = saturate(dot(rippled, halfway) * invLength);\n    let random = hashCell(texel + vec3i(5, 0, 37)).x;\n    let sparse = step(1.0 - TEXEL_GLINT_SHARE, random);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    let glint = pow(facing, TEXEL_GLINT_FOCUS) * sparse;\n    let sheen = pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS);\n    return vec2f(glint, sheen) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it and glitter close by (`near`).\nfn glintsTowards(mirrored: vec3f, toLight: vec3f, world: vec2f, time: f32,\n    near: f32) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    var glint = sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n    if (along > 0.5 && near > 0.0) {\n        glint = glint + sparkle(world, time) * pow(along, 10.0)\n            * SPARKLE_STRENGTH * 3.0 * near;\n    }\n    return glint;\n}\n#else\n// A wide sheen that ignores the ripples. It follows the sun, or at night the\n// moon.\nfn sheenTowards(normal: vec3f, toEye: vec3f) -> f32 {\n    let sun = bloxdSunDirection();\n    if (!hasSun(sun)) {\n        return 0.0;\n    }\n    let moon = sun.y < 0.0;\n    let halfway = toEye + select(sun, -sun, moon);\n    let invLength = 1.0 / max(length(halfway), 1e-4);\n    let sunUp = smoothstep(0.0, 0.25, min(sun.y, GLINT_SUN_HEIGHT));\n    let up = select(sunUp, smoothstep(0.0, 0.25, -sun.y) * MOON_GLINT, moon);\n    return pow(saturate(dot(normal, halfway) * invLength), SHEEN_FOCUS) * up;\n}\n\n// The glint from a light the view mirrors towards. It's sharp on the rippled\n// surface, with a soft one around it.\nfn glintsTowards(mirrored: vec3f, toLight: vec3f) -> f32 {\n    let along = max(dot(mirrored, toLight), 0.0);\n    let sharp = pow(along, 400.0) * 8.0 * SUN_GLINT;\n    return sharp + pow(along, 48.0) * 0.2 * SUN_GLINT;\n}\n#endif\n\n// What the surface hook leaves the light hook, which runs after it in the\n// same fragment. Sides leave the layers, foam, glints and sheen 0.\nstruct WaterSurface {\n    layers: WaterLayers,\n    centre: vec3f,    // of the fragment's texel\n    toEye: vec3f,     // from there\n    rippled: vec3f,   // the normal, tilted by the layers\n    thickness: f32,   // of the water the eye looks through\n    foam: f32,        // with SCENE_DEPTH, else 0\n#ifdef SPARKLES\n    glint: vec2f,     // texelGlint()\n#else\n    sheen: f32,       // sheenTowards()\n#endif\n}\nvar<private> water: WaterSurface;\n\n// The surface hook's work. With SCENE_DEPTH, `behind` is bloxdOpaqueBehind()\n// and `behindNormal` its facing.\n#ifdef SCENE_DEPTH\nfn waterSurface(surface: BloxdSurfaceIn, behind: BloxdOpaqueBehind,\n    behindNormal: vec3f) -> WaterSurface {\n#else\nfn waterSurface(surface: BloxdSurfaceIn) -> WaterSurface {\n#endif\n    let normal = normalize(surface.normal);\n    let top = normal.y >= 0.5;\n    let centre = texelCentre(surface.position, normal);\n\n#ifdef SPARKLES\n    // From just inside the face, as texelCentre is. On a texel boundary,\n    // rounding would flip pixels on the face between two texels' hashes.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var layers = WaterLayers(vec3f(0.0), 0.0, vec3f(0.0), vec3f(0.0));\n    if (top) {\n        let world = centre + vec3f(bloxdRenderOffset());\n        layers = waterLayers(world.xz, bloxdSeconds() % 3600.0);\n    }\n\n    // With SCENE_DEPTH, how much water the eye looks through. Below a top\n    // face, that's down to the floor. Through a side, it's to what's behind.\n    let eye = bloxdEyePosition();\n#ifdef SCENE_DEPTH\n    let through = behind.distance - length(eye - surface.position);\n    let depth = select(through, surface.position.y - behind.position.y, top);\n    let thickness = select(64.0, max(depth, 0.0), behind.hit);\n#ifndef SPARKLES\n    // The texel as above, for the foam alone.\n    let inside = floor(surface.position * BLOCK_TEXELS - normal * 0.5);\n    let texel = vec3i(inside) + bloxdRenderOffset() * i32(BLOCK_TEXELS);\n#endif\n    var foam = 0.0;\n    if (top && behind.hit) {\n        foam = shoreFoam(centre, behind.position, behindNormal,\n            layers.waves.x, texel);\n    }\n#else\n    let thickness = ASSUMED_DEPTH;\n    let foam = 0.0;\n#endif\n    let toEye = normalize(eye - centre);\n    let rippled = rippleNormal(normal, layers);\n#ifdef SPARKLES\n    var glint = vec2f(0.0);\n    if (top) {\n        glint = texelGlint(rippled, normal, toEye, texel);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        glint);\n#else\n    var sheen = 0.0;\n    if (top) {\n        sheen = sheenTowards(normal, toEye);\n    }\n    return WaterSurface(layers, centre, toEye, rippled, thickness, foam,\n        sheen);\n#endif\n}\n\n// The mirrored sky, glints, crest glow and foam over water's lit colour.\nfn waterShade(colour: vec3f, light: BloxdLightIn, sunlit: f32) -> vec3f {\n    let up = normalize(light.normal).y;\n    let top = up >= 0.5;\n#ifdef RINGS\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n    var normal = water.rippled;\n    if (up > 0.5) {\n        let ring = rings(world.xz, time);\n        normal = normalize(vec3f(normal.x + ring.x, normal.y,\n            normal.z + ring.y));\n    }\n#else\n#ifdef SPARKLES\n    let time = bloxdSeconds() % 3600.0;\n    let world = water.centre + vec3f(bloxdRenderOffset());\n#endif\n    let normal = water.rippled;\n#endif\n    let toEye = water.toEye;\n    let mirrored = reflect(-toEye, normal);\n    let sunDirection = bloxdSunDirection();\n    // Sky, glints, glow and foam here go by the sun, not daylight().\n    let day = dayBySun(sunDirection);\n    let skyLight = light.skyLight;\n    let sky = skyColour(mirrored, sunDirection, day)\n        * mix(0.2, 1.0, skyLight);\n    let share = clamp(fresnel(normal, toEye) * REFLECTIVITY, 0.0, 1.0);\n    var shaded = mix(colour, sky, share);\n\n    // The glint and, with SPARKLES, glitter close by. They come from the sun,\n    // or the moon opposite it, whichever the view mirrors towards. The sun's\n    // glint stops changing colour above GLINT_SUN_HEIGHT.\n    let reaching = skyLight * sunlit;\n    let moonward = dot(mirrored, sunDirection) < 0.0;\n    let strength = select(day, MOON_GLINT * (1.0 - day), moonward);\n    if (hasSun(sunDirection) && strength > 0.0 && reaching > 0.0) {\n#ifdef SPARKLES\n        var near = 0.0;\n        if (top) {\n            let far = length(bloxdEyePosition() - water.centre);\n            near = 1.0 - smoothstep(24.0, 70.0, far);\n        }\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight, world.xz, time, near);\n#else\n        let toLight = select(sunDirection, -sunDirection, moonward);\n        let glint = glintsTowards(mirrored, toLight);\n#endif\n        let sunTint = sunColour(min(sunDirection.y, GLINT_SUN_HEIGHT));\n        let byDay = sunTint * (glint * day * reaching);\n        let byNight = MOON_GLINT_COLOUR\n            * (glint * MOON_GLINT * (1.0 - day) * reaching);\n        shaded = shaded + select(byDay, byNight, moonward);\n    }\n    if (!top) {\n        return shaded;\n    }\n\n    // The sheen and, with SPARKLES, texel glints, tinted by the moon at night.\n    let open = smoothstep(0.45, 0.98, skyLight) * sunlit;\n    let moonlit = GLINT_TINT * MOON_GLINT_COLOUR;\n    let tint = select(GLINT_TINT, moonlit, sunDirection.y < 0.0);\n#ifdef SPARKLES\n    let glints = water.glint.x * TEXEL_GLINT + water.glint.y * SHEEN;\n    shaded = shaded + tint * glints * open;\n#else\n    shaded = shaded + tint * (water.sheen * SHEEN) * open;\n#endif\n\n    // Sunlight shining through the tops of the waves.\n    let swell = water.layers.waves.x;\n    let crest = smoothstep(0.15, 0.95, swell);\n    shaded = shaded + vec3f(0.04, 0.30, 0.32)\n        * (crest * CREST_GLOW_STRENGTH * 0.35 * day * skyLight);\n\n    // Whitecaps on tall crests, gathered where ripples are roughest, and\n    // bright splashes.\n    let chop = water.layers.chop.x;\n    let rough = water.layers.rough;\n    let gusts = 0.55 + 0.55 * rough;\n    let caps = smoothstep(0.72, 0.96,\n        swell * 0.62 + chop * 0.48 + rough * 0.22);\n    let splash = smoothstep(0.88, 0.99, swell * 0.5 + chop * 0.7) * gusts;\n    let foam = vec3f(0.60, 0.95, 1.0) * mix(0.40, 1.05, day);\n    shaded = mix(shaded, foam, caps * WHITECAP_STRENGTH * skyLight);\n    shaded = shaded + foam * (splash * 0.45 * WHITECAP_STRENGTH * skyLight);\n\n    // Drift foam: pale blotches from the drift layer, with the chop's grain.\n    let gathered = water.layers.drift.x * 0.5 + chop * 0.35 + abs(swell) * 0.4;\n    let drift = smoothstep(0.55, 0.9, gathered) * WIND_STRENGTH;\n    let pale = vec3f(0.62, 0.80, 1.0) * mix(0.5, 1.05, day);\n    return mix(shaded, pale, drift * DRIFT_FOAM_STRENGTH * skyLight * 0.7);\n}\n",
-        "waves.wgsl": "// Water's moving surface, based on Natural Pack's water (CubeShaders by\n// NotCubeYT). There are swells streaming with a fixed wind, a slow drift\n// layer, chop, spreading rings (RINGS) and glitter (SPARKLES).\n\n// A random value in 0-1 per point (Dave Hoskins' Hash without Sine).\nfn hash2(cell: vec2f) -> f32 {\n    var p3 = fract(cell.xyx * 0.1031);\n    p3 = p3 + dot(p3, p3.yzx + 33.33);\n    return fract((p3.x + p3.y) * p3.z);\n}\n\n#ifdef SPARKLES\n// Smooth noise in 0-1 between random values at integer coordinates.\nfn valueNoise(position: vec2f) -> f32 {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * (3.0 - 2.0 * f);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    return mix(mix(a, b, w.x), mix(c, d, w.x), w.y);\n}\n#endif\n\n// valueNoise, eased so its slope is smooth too, and that slope along x and\n// y, from the same 4 hashes: (value, d/dx, d/dy).\nfn valueNoiseSlope(position: vec2f) -> vec3f {\n    let i = floor(position);\n    let f = fract(position);\n    let w = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);\n    let dw = 30.0 * f * f * (f * (f - 2.0) + 1.0);\n    let a = hash2(i);\n    let b = hash2(i + vec2f(1.0, 0.0));\n    let c = hash2(i + vec2f(0.0, 1.0));\n    let d = hash2(i + vec2f(1.0, 1.0));\n    let k = a - b - c + d;\n    let value = a + (b - a) * w.x + (c - a) * w.y + k * w.x * w.y;\n    return vec3f(value, dw * vec2f(b - a + k * w.y, c - a + k * w.x));\n}\n\n// One travelling sine wave: height, and slope along world x and z.\nfn wave(world: vec2f, time: f32, heading: vec2f, frequency: f32, speed: f32,\n    height: f32) -> vec3f {\n    let phase = dot(world, heading) * frequency + time * speed;\n    return vec3f(sin(phase) * height,\n        heading * (cos(phase) * height * frequency));\n}\n\n// Four swells around the wind's heading, streaming with it, and two fine\n// ripples, warped and bent by `bend` so no crest runs straight for long.\nfn waveSum(world: vec2f, time: f32, bend: vec2f, wind: vec2f) -> vec3f {\n    let t = time * WAVE_SPEED;\n    let swirl = valueNoiseSlope(world * 0.28 + vec2f(t * 0.035, t * 0.03)).yz;\n    let warp = vec2f(-swirl.y, swirl.x) * 0.84;\n    let bent = vec2f(-bend.y, bend.x) * 2.5;\n    let warped = world + warp * 1.1 + bent + wind * (t * 0.035);\n    let flowing = warped + wind * (FLOW_SPEED * time);\n    var w = wave(flowing, t, wind, 1.4, 1.35, 0.38)\n        + wave(flowing, t, normalize(wind + vec2f(0.32, -0.38)), 2.2, 1.7, 0.26)\n        + wave(flowing, t, normalize(wind + vec2f(-0.5, 0.22)), 3.5, 2.2, 0.16)\n        + wave(flowing, t, vec2f(-wind.y, wind.x), 0.85, 0.75, 0.10);\n    w = w + wave(warped, t, vec2f(0.1, 0.99), 17.5, 6.0, 0.02)\n        + wave(warped, t, vec2f(-0.34, 0.94), 24.0, 7.5, 0.012);\n    return w;\n}\n\n// Each vec3f as (value or height, slope along x, slope along z).\nstruct WaterLayers {\n    waves: vec3f,\n    rough: f32,   // big slow patches where ripples and whitecaps gather\n    drift: vec3f, // gathers drift foam, slower than the swells, another way\n    chop: vec3f,  // carried with the swells: foam's grain, fine ripples\n}\n\n// The layers at a world x and z, `time` seconds into the hour.\nfn waterLayers(world: vec2f, time: f32) -> WaterLayers {\n    let wind = vec2f(cos(radians(WIND_ANGLE)), sin(radians(WIND_ANGLE)));\n    let rough = valueNoiseSlope(world * 0.07\n        + vec2f(time * 0.03, -time * 0.02));\n    let drift = valueNoiseSlope(world * 0.55\n        + vec2f(time * 0.15, -time * 0.11));\n    let carried = world + wind * (FLOW_SPEED * CHOP_FLOW * time);\n    let chop = valueNoiseSlope(carried * 2.4\n        + vec2f(time * 0.7, time * 0.45));\n    return WaterLayers(waveSum(world, time, rough.yz, wind), rough.x,\n        vec3f(drift.x, drift.yz * 0.55), vec3f(chop.x, chop.yz * 2.4));\n}\n\n// The surface's normal, tilted by the layers on top faces, rougher in the\n// rough patches.\nfn rippleNormal(normal: vec3f, layers: WaterLayers) -> vec3f {\n    if (normal.y < 0.5) {\n        return normal;\n    }\n    let gusts = 0.65 + 0.7 * layers.rough;\n    let tilt = (layers.waves.yz * WAVE_TILT + layers.chop.yz * CHOP_TILT)\n        * gusts + layers.drift.yz * DRIFT_TILT;\n    return normalize(vec3f(tilt.x, 1.0, tilt.y));\n}\n\n#ifdef RINGS\n// The slope of rings spreading from three sources, each set off from the\n// point by a noise's slope, so they wander. The settings' f32() casts, and\n// `away` by way of `source`, only set how the maths rounds.\nfn rings(world: vec2f, time: f32) -> vec2f {\n    let height = f32(RING_STRENGTH) * 0.04\n        * (0.6 + 0.4 * f32(WIND_STRENGTH));\n    var slope = vec2f(0.0);\n    for (var i = 0; i < 3; i++) {\n        let seed = f32(i) * 17.3;\n        let offset = vec2f(time * 0.02 + seed, seed * 0.3);\n        let lean = valueNoiseSlope(world * 0.08 + offset).yz;\n        let source = world + lean * 9.0;\n        let away = world - source;\n        let radius = length(away);\n        let ring = sin(radius * 3.5 - time * 4.2 + seed)\n            * exp(-radius * 0.35);\n        if (radius > 0.001) {\n            slope += normalize(away) * (ring * height * 3.5);\n        }\n    }\n    return slope;\n}\n#endif\n\n#ifdef SPARKLES\n// Glitter: two drifting noise layers whose rare highest peaks light up,\n// twinkling in place.\nfn sparkle(world: vec2f, time: f32) -> f32 {\n    let x = world.x;\n    let z = world.y;\n    let turned = vec2f(x * 0.8 - z * 0.6, x * 0.6 + z * 0.8);\n    let a = valueNoise(turned * 3.75 + vec2f(time * 1.6, -time * 1.0));\n    let b = valueNoise(world * 6.875 + vec2f(-time * 1.2, time * 1.8) + 31.0);\n    return smoothstep(0.70, 0.88, a * 0.55 + b * 0.45);\n}\n#endif\n"
-      }
+    var tU = FU(1057),
+      aU = FU(371);
+    const gU = "\xa0\xa0\xa0\xa0",
+      pU = [{
+        author: "Slushie",
+        date: new Date("2026-12-02T15:00:00Z"),
+        title: "Achievements are here!\ud83c\udfc6",
+        description: "Earn achievements as you play games on Bloxd. Claim Block Pass XP for them depending on difficulty and display the cool icons on your profile! More achievements are coming soon, and there are secret achievements to unlock too. Can you get them all?",
+        image: "achievements.jpg"
+      }, {
+        author: ["pegasys", "AnxietreeDev", "Oliver"],
+        date: new Date("2026-12-02T14:00:00Z"),
+        title: "Win a Christmas Jumper \ud83c\udf84",
+        description: "Win 10 games of Secret Santa before 4pm (UK time) on 26 December to earn the Christmas Jumper!\n\n\ud83c\udf81 Find your giftee in the busy Christmas market and give them a present before your own Secret Santa finds you\n\ud83c\udfc6 Climb the event leaderboard on the Secret Santa page\n\nThe jumper is yours to keep once you've earned it.",
+        image: "christmas_jumper_event.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "secretSanta"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "secretSanta"
+          }
+        },
+        mobileNotification: {
+          title: "Win a Christmas Jumper \ud83c\udf84",
+          body: "Win 10 games of Secret Santa to earn the Christmas Jumper!"
+        }
+      }, {
+        author: ["Stan", "Oliver", "Harry", "Arthur", "AnxietreeDev", "Xander", "pegasys"],
+        date: new Date("2026-12-01T10:00:00Z"),
+        title: "HyperRank & Christmas\u2603\ufe0f",
+        description: "HyperRank unlocks more homes, protectors, plots, SMP Market listings and extra map vote power (+ many more perks!)\n\n\ud83c\udf84 Block Pass: Christmas - play any game to earn XP and unlock festive rewards. Build Jolly piece by piece on the free track, and with HyperRank unlock Chill Bill, Skis, the Aurora Borealis profile effect and a Reindeer pet!\n\n\ud83c\udf81 Secret Santa - a new limited-time game!",
+        image: "hyper_rank_christmas.jpg",
+        callToAction: {
+          color: "hyper",
+          label: "Get HyperRank",
+          action: {
+            type: "custom",
+            id: "superRankPitch"
+          }
+        }
+      }, {
+        author: ["ellie", "Harry"],
+        date: new Date("2026-11-27T16:00:00Z"),
+        title: "Greenville: The City Grows!",
+        description: "Greenville has been rebuilt from the ground up!\n\n\ud83d\uddfa\ufe0f Explore a completely new map with addresses and a minimap\n\u26cf\ufe0f Take jobs at the reworked Quarry, Farm, Lumber Mill, Market Street and Demolition Yard!\n\ud83d\ude97 Save up for your own car at Wheeler's Wheels\n\ud83d\udc40 Find new secrets and treasures, and meet lots of new characters!",
+        image: "greenville_v2.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "greenville"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "greenville"
+          }
+        }
+      }, {
+        author: ["Oliver", "Harry"],
+        date: new Date("2026-11-17T16:00:00Z"),
+        title: "\u2728Characters are back in the Store!\u2728",
+        description: "Every character from the Y2K, Spring and Astro packs is back, and you can now buy each one on its own!\n\n\ud83d\udcbf Y2K: Alice, Roy, Ela and Tilly\n\ud83c\udf37 Spring: Hazel, Gnorman, Poppy and Daisy\n\ud83d\ude80 Astro: Zara, Nova, Rex and Vex\n\nAlready own one of these packs? Its characters are already yours.",
+        image: "CosmeticPacks.jpg",
+        onClickImage: {
+          type: "openMenu",
+          menu: aU.q.COSMETIC_SHOP
+        },
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Store!",
+          action: {
+            type: "openMenu",
+            menu: aU.q.COSMETIC_SHOP
+          }
+        }
+      }, {
+        author: ["pegasys", "Harry"],
+        date: new Date("2026-11-12T14:00:00Z"),
+        title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
+        description: "Power your Core into the Atomic tiers and build a Nuclear Reactor!\n\n Keep it cool with Cryo from the Coolant Mixer, smash particles in the Collider, catch Isotope comets and suit up in Nova gear with a Jetpack. Then head down to the Wilds and test an Atomic Bomb!",
+        image: "build_a_factory_2_nuclear.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "buildAFactory2"
+        },
+        mobileNotification: {
+          title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
+          body: "Build a Nuclear Reactor, fly with a Jetpack and test an Atomic Bomb!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Go nuclear",
+          action: {
+            type: "playGame",
+            game: "buildAFactory2"
+          }
+        }
+      }, {
+        author: "Tom",
+        date: new Date("2026-11-11T10:00:00Z"),
+        title: "New Shader Packs Page! \ud83c\udfa8",
+        description: "Players using WebGPU can browse and share shaders!",
+        image: "shader_packs.jpg",
+        onClickImage: {
+          type: "navigate",
+          to: "/shader-packs"
+        },
+        callToAction: {
+          color: "blue",
+          label: "shaderPackListing:browse",
+          action: {
+            type: "navigate",
+            to: "/shader-packs"
+          }
+        }
+      }, {
+        author: ["pegasys", "AnxietreeDev"],
+        date: new Date("2026-11-04T12:00:00Z"),
+        title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
+        description: "Battle across frozen islands and icy towers in Snowdrift - play now in Lucky Bedwars!",
+        image: "lucky_bedwars_snowdrift.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "luckyBedwars"
+        },
+        mobileNotification: {
+          title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
+          body: "Play the new Lucky Bedwars map - Snowdrift!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "luckyBedwars"
+          }
+        }
+      }, {
+        author: "ellie",
+        date: tU.d,
+        title: "Skyblock: Wild Infernos! \ud83d\udd25",
+        description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
+        image: "skyblock_wild_infernos.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "skyblock"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Brave the Infernos",
+          action: {
+            type: "playGame",
+            game: "skyblock"
+          }
+        }
+      }, {
+        author: ["pegasys", "Oliver", "Xander"],
+        date: new Date("2026-10-28T12:00:00Z"),
+        title: "New Game: Trick or Treat \ud83c\udf83",
+        description: "Race around a haunted town grabbing glowing jack o'lanterns!\n\n Knock on doors for treats, throw tricks at your rivals, hunt down the Great Pumpkin and run from the crones. Whoever holds the most treats at midnight wins!\n\n The event has ended. Everyone who won 3 games or collected 2,000 treats keeps the Halloween profile effect!",
+        image: "trick_or_treat.jpg",
+        mobileNotification: {
+          title: "New Game: Trick or Treat \ud83c\udf83",
+          body: "Race a haunted town for treats and earn the new Halloween profile effect!"
+        }
+      }, {
+        author: ["januaryboy", "Oliver"],
+        date: new Date("2026-10-27T12:00:00Z"),
+        title: "New Texture Pack: January 16x16 \ud83c\udfa8",
+        description: "A brand new 16x16 texture pack by januaryboy, giving every block, crop and model a fresh, crisp look!\n\n Pick it in Settings > Texture Pack.",
+        image: "january_16x16_texture_pack.jpg",
+        onClickImage: {
+          type: "openSettings",
+          category: "texturePack"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "openSettings",
+            category: "texturePack"
+          }
+        }
+      }, {
+        author: "pegasys",
+        date: new Date("2026-10-22T12:00:00Z"),
+        title: "New Game: Build a Factory 2 \ud83c\udfed",
+        description: "Your own floating island, your own factory!\n\n Mine ore in the Wilds below, automate it with machines and conveyor belts, and power up your Core to unlock new tech.",
+        image: "build_a_factory_2.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "buildAFactory2"
+        },
+        mobileNotification: {
+          title: "New Game: Build a Factory 2 \ud83c\udfed",
+          body: "Build machines on your own floating island and watch them work!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Start building",
+          action: {
+            type: "playGame",
+            game: "buildAFactory2"
+          }
+        }
+      }, {
+        date: new Date("2026-10-21T13:00:00Z"),
+        title: "Skyblock Official Trailer",
+        description: "We have released the official trailer for Bloxd Skyblock!",
+        youtubeVideoId: "A2LktM6_YFM",
+        callToAction: {
+          color: "blue",
+          label: "Watch on YouTube",
+          action: {
+            type: "openUrl",
+            url: "https://www.youtube.com/watch?v=A2LktM6_YFM"
+          }
+        }
+      }, {
+        author: ["Dirty Flea Sack", "ellie", "Harry"],
+        date: tU.c,
+        title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
+        description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
+        image: "skyblock_cragrock_mines.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "skyblock"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Explore the mines",
+          action: {
+            type: "playGame",
+            game: "skyblock"
+          }
+        }
+      }, {
+        author: "Oliver",
+        date: new Date("2026-10-14T12:00:00Z"),
+        title: "Invite Your Friends! \ud83d\udce8",
+        description: "Invite a friend to your game or party from their profile, and they'll get a notification to join you.\n\n Missed one? Your invites wait in the Social menu until they expire.",
+        callToAction: {
+          color: "blue",
+          label: "Open Social",
+          action: {
+            type: "openMenu",
+            menu: aU.q.SOCIAL
+          }
+        },
+        showPopupOnLoad: !1
+      }, {
+        author: ["JBL", "AnxietreeDev"],
+        date: new Date("2026-10-13T13:45:00Z"),
+        title: "New Horror Hotel Rooms!",
+        description: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!",
+        image: "horror_hotel_more_rooms.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "horrorHotel"
+        },
+        mobileNotification: {
+          title: "New Horror Hotel Rooms!",
+          body: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "horrorHotel"
+          }
+        }
+      }, {
+        author: "pegasys",
+        date: new Date("2026-10-09T12:00:00Z"),
+        title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
+        description: "Open Super Armour and Super Weapon lucky blocks to loot powerful new gear sets, each with its own special ability:\n \u2022 Spectral Armour - stand still to turn invisible.\n \u2022 Astral Armour - jump higher.\n \u2022 Magmasteel Weapons - set the ground under your enemies on fire.\n \u2022 Sanguine Weapons - heal as you hit.\n\n Plus more to discover - wear more armour pieces for a stronger effect!",
+        image: "lucky_bedwars_gear_sets.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "luckyBedwars"
+        },
+        mobileNotification: {
+          title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
+          body: "Loot new armour and weapon sets with special abilities - turn invisible, set enemies on fire and more!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "luckyBedwars"
+          }
+        }
+      }, {
+        author: ["Dirty Flea Sack", "ellie", "Harry", "AnxietreeDev"],
+        date: new Date("2026-10-07T08:00:00Z"),
+        title: "New Game: Skyblock!",
+        description: "Your Skyblock adventure begins! Complete quests, explore new islands and conquer dungeons in our new questing RPG!",
+        image: "skyblock_thumbnail_large.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "skyblock"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Start your adventure",
+          action: {
+            type: "playGame",
+            game: "skyblock"
+          }
+        }
+      }, {
+        author: "AnxietreeDev",
+        date: new Date("2026-10-02T12:00:00Z"),
+        title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
+        description: "Turtles have come to the table to serve up chaos - play now in Lucky Bedwars!",
+        image: "lucky_bedwars_turtles.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "luckyBedwars"
+        },
+        mobileNotification: {
+          title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
+          body: "Play the new Lucky Bedwars map - Turtles!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "luckyBedwars"
+          }
+        }
+      }, {
+        author: "pegasys",
+        date: new Date("2026-09-30T12:00:00Z"),
+        title: "New Game: Lucky Bedwars \ud83c\udf40",
+        description: "Open lucky blocks, upgrade your gear and break enemy beds.\nLast team standing wins!",
+        image: "lucky_bedwars.jpg",
+        onClickImage: {
+          type: "playGame",
+          game: "luckyBedwars"
+        },
+        mobileNotification: {
+          title: "New Game: Lucky Bedwars \ud83c\udf40",
+          body: "Open lucky blocks, upgrade your gear and break enemy beds. Last team standing wins!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "luckyBedwars"
+          }
+        }
+      }, {
+        author: "Slushie",
+        date: new Date("2026-09-29T12:00:00Z"),
+        title: "Stairs!!!",
+        description: "At long last, stairs are finally here!\nThey have collision, just like stairs should do!\nDid you know, slabs also have half-block collision?\nUse them in your builds!",
+        image: "stairs.jpg"
+      }, {
+        author: ["JBL", "AnxietreeDev"],
+        date: new Date("2026-09-24T16:00:00Z"),
+        title: "New Game: Horror Hotel",
+        description: "An infinite series of rooms?\n Check out the new game, but beware... you might not be the only one checking in at the Horror Hotel",
+        image: "horror_hotel.jpg",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "horrorHotel"
+          }
+        }
+      }, {
+        date: new Date("2026-09-23T12:00:00Z"),
+        title: "Parkour Place!",
+        description: "Discover a hand-picked collection of parkour games in Parkour Place!",
+        image: "parkour_place.jpg",
+        onClickImage: {
+          type: "navigate",
+          to: "/place/parkourPlace"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Go to Parkour Place",
+          action: {
+            type: "navigate",
+            to: "/place/parkourPlace"
+          }
+        }
+      }, {
+        date: new Date("2026-09-22T12:00:00Z"),
+        title: "Oasis Biome",
+        image: "oasis_biome.jpg",
+        author: "Slushie",
+        description: "Discover a new oasis biome in Sandbox, with big palm trees, and lakes surrounded by lush grass!\n \u2022 Hop across lily pads that you can stand on!\n \u2022 Tame and saddle a camel, then bring a friend along for the ride! Two people can ride on a camel.\n \u2022 Build your camel friendship to unlock Dates, and the new camel painting.\n \u2022 Craft Date Pudding from Dates for a Healing Pulse that heals you and everyone nearby.\n \u2022 Go fishing! Craft a rod and cast into the water, and try out different rods for better or faster catches.\n \u2022 Fish in oasis waters for exclusive catches. Most fish are edible and heal you or give you status effects!",
+        callToAction: {
+          color: "blue",
+          label: "Explore Survival",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2026-09-18T12:00:00Z"),
+        title: "New Bedwars Map: Pine! \ud83c\udf32",
+        description: "Play now in Solos and Duos",
+        image: "bedwars_pine.jpg",
+        author: "Harry",
+        mobileNotification: {
+          title: "New Bedwars Map: Pine! \ud83c\udf32",
+          body: "Play the new Bedwars map - Pine!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_duo"
+          }
+        }
+      }, {
+        date: new Date("2026-09-10T12:00:00Z"),
+        title: "New Bedwars Map: Blossom! \ud83c\udf38",
+        description: "Redesigned, revamped and rebalanced! Back from its brief spotlight as a permanent addition - play now in Squads and Trios!",
+        image: "bedwars_blossom.jpg",
+        author: "AnxietreeDev",
+        mobileNotification: {
+          title: "New Bedwars Map: Blossom! \ud83c\udf38",
+          body: "Redesigned, revamped and rebalanced - play the new Bedwars map, Blossom!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-09-09T12:00:00Z"),
+        title: "Featured Game: The Dark!",
+        description: "We are featuring The Dark as a really cool custom game we like! Play it to see what all the hype is about!",
+        image: "the_dark.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "classic_playerSchematic|BJF_uwRKR8FMGAS5xRGy6"
+          }
+        }
+      }, {
+        date: new Date("2026-09-04T12:00:00Z"),
+        title: "Bedwars Arena Collapse! \ud83d\udd25",
+        description: "No more late game stalling - towards the end of the match the arena will now start collapsing from the edges inwards until only the void is left.\n \u2022 Beds, generators and shops caught by the collapse are destroyed\n \u2022 Watch the countdown and stay inside the glowing edge!",
+        image: "bedwars_arena_collapse.jpg",
+        author: "pegasys",
+        mobileNotification: {
+          title: "Bedwars Arena Collapse! \ud83d\udd25",
+          body: "Late game, the arena now collapses from the edges - no more stalling!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-08-27T12:00:00Z"),
+        title: "New Bedwars Map: Enchanted! \u2728",
+        description: "Play now in Squads and Trios",
+        image: "bedwars_enchanted.jpg",
+        author: "Harry",
+        mobileNotification: {
+          title: "New Bedwars Map: Enchanted! \u2728",
+          body: "Play the new Bedwars map - Enchanted!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-08-21T12:00:00Z"),
+        title: "Bedwars Mutations! \ud83e\uddec",
+        description: "Four new Bedwars mutations, picked on the map vote:\n \u2022 Treasure Guardians - Guardians protect the Diamond and Moonstone generators.\n \u2022 Weapon Roulette - every respawn rolls you a new random weapon.\n \u2022 Specialists - your chosen role grants real perks.\n \u2022 Miner\u2019s Delight - Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Vote for one and see how differently the match plays.",
+        image: "bedwars_mutations.jpg",
+        author: "pegasys",
+        mobileNotification: {
+          title: "Bedwars Mutations! \ud83e\uddec",
+          body: "Four new mutations - Guardians, random weapons, role perks and faster ores!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-08-14T12:00:00Z"),
+        title: "Miner's Delight! \u26cf\ufe0f \n Bedwars",
+        description: "A new Bedwars mutation!\n\n Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Look for it on the map vote.",
+        image: "bedwars_miners_delight.png",
+        author: "pegasys",
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-08-11T12:00:00Z"),
+        title: "Bloxd Mobile Trailer",
+        description: "We have released the mobile trailer for Bloxd!",
+        youtubeVideoId: "icITize2H3g",
+        callToAction: {
+          color: "blue",
+          label: "Watch on YouTube",
+          action: {
+            type: "openUrl",
+            url: "https://www.youtube.com/shorts/icITize2H3g"
+          }
+        }
+      }, {
+        date: new Date("2026-07-28T12:00:00Z"),
+        title: "Bloxd Official Trailer",
+        description: "We have released the official trailer for Bloxd!",
+        youtubeVideoId: "2N4m-PXYZqM",
+        callToAction: {
+          color: "blue",
+          label: "Watch on YouTube",
+          action: {
+            type: "openUrl",
+            url: "https://www.youtube.com/watch?v=2N4m-PXYZqM"
+          }
+        }
+      }, {
+        date: new Date("2026-07-21T13:00:00Z"),
+        title: "Frontline - Missile Silo! \ud83d\ude80",
+        image: "missile_silo_map.jpg",
+        description: "The front has a second battlefield - a hidden mountain missile facility!\n \u2022 Maps now rotate every round: Shipment and Missile Silo back to back\n \u2022 Play with your friends in parties or solo\n \u2022 Earn brand new kits, like the Demon Ripper and Warden",
+        author: ["Harry", "ellie"],
+        mobileNotification: {
+          title: "The new Missile Silo map for Frontline is here!",
+          body: "Fight it out on a brand new map!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Storm the frontline!",
+          action: {
+            type: "playGame",
+            game: "frontline"
+          }
+        }
+      }, {
+        date: new Date("2026-07-20T13:00:00Z"),
+        title: "Slimes and Night are in Survival! \ud83c\udf19",
+        image: "day_night_slime.jpg",
+        description: "Will tamed slimes help you survive the night?\n \u2022 Day & Night is now enabled by default in survival\n \u2022 New rare slime mobs with bright slime trails\n \u2022 New mob settings for custom game devs",
+        author: ["Harry", "Tom"],
+        mobileNotification: {
+          title: "Slimes and Day & Night in Survival!",
+          body: "Survival is bigger than ever!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2026-07-15T09:00:00Z"),
+        title: "Containment Breach - New Anomalies! \ud83e\uddea",
+        image: "containmentBreachBroodfather.jpg",
+        description: 'Two new anomalies just breached containment:\n \u2022 ANOM-0808 "Broodfather" \ud83e\udddf - spawns zombies faster than you can kill them, and the corpses explode. Don\'t stand near the bodies!\n \u2022 ANOM-1033 "Deadlock" \ud83d\udca3 - the room is rigged before the fight even starts. Keep moving or she\'ll find you\n\nAlso in this update:\n \u2022 Loadouts fully reworked - guns, throwables, armour and perks (old kits refunded!)\n \u2022 Bosses now drop parts you can spend on weapon upgrades \ud83d\udd29',
+        author: "ellie",
+        mobileNotification: {
+          title: "Containment Breach update \ud83e\uddea",
+          body: "Face the Broodfather & Deadlock, and build your perfect loadout!"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Fight the new anomalies!",
+          action: {
+            type: "playGame",
+            game: "containmentBreach"
+          }
+        }
+      }, {
+        date: new Date("2026-07-08T09:00:00Z"),
+        title: "Bedwars ranked 1v1 and new 4v4 map",
+        image: "4v4_interchange.jpg",
+        description: "New ranked Bedwars mode for 1v1! \u2694\ufe0f\nSmaller map and faster pace, no teammates to blame now.\n\nAnd try out the new 4v4 map, Interchange! \ud83d\ude97\n\nAlso includes quality of life changes:\n \u2022 Win streak system\n \u2022 MVP system\n \u2022 Fireworks and confetti for winners",
+        author: ["Harry", "jasninus", "pixelbaker"],
+        mobileNotification: {
+          title: "Play 1v1 Bedwars now!",
+          body: "Also try out new 4v4 Map: Interchange! \u2694\ufe0f"
+        },
+        callToAction: {
+          color: "blue",
+          label: "Play 1v1 now!",
+          action: {
+            type: "playGame",
+            game: "bedwars_1v1"
+          }
+        }
+      }, {
+        date: new Date("2026-07-06T09:00:00Z"),
+        title: "Frontline \u2694\ufe0f vs Containment Breach \ud83e\uddea",
+        image: "FrontlineVContainmentBreach.png",
+        description: "Two new games are here, with two completely different fights. Which one's your favorite?\nFrontline \u2694\ufe0f :\n \u2022 Classic all-out warfare on a massive scale\n \u2022 Grab a vehicle, capture points for your team, and earn new powerful kits!\nContainment Breach \ud83e\uddea :\n\u2022 An abandoned lab houses an unknown powerful anomaly\n\u2022 Grab a kit with your squad, brave the infested hallways, and contain the beast at its heart!",
+        author: ["ellie", "Harry"],
+        mobileNotification: {
+          title: "Two new squad shooters \u2694\ufe0f\ud83e\uddea",
+          body: "Frontline 12v12 war or co-op Containment Breach - pick your fight!"
+        }
+      }, {
+        date: new Date("2026-07-01T09:00:00Z"),
+        title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
+        description: "Play the new Pirates map - Dynasty Docks!",
+        image: "dynasty_docks.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Play Pirates!",
+          action: {
+            type: "playGame",
+            game: "pirates"
+          }
+        },
+        mobileNotification: {
+          title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
+          body: "Play the new Pirates map - Dynasty Docks!"
+        }
+      }, {
+        date: new Date("2026-06-23T12:00:00Z"),
+        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
+        description: "Backrooms just got deadlier - escaping isn't always as simple as finding the blue room.\n\u2022 Meet the Crone: a new hostile mob that charges at you and hits hard \ud83d\udc80\n\u2022 Floor exits can now be locked - search the level for keys before you can escape \ud83d\udd11\n\u2022 Find the keys, unlock the exit, and don't get caught on the way out!",
+        image: "backrooms_crone_keys.png",
+        author: "pegasys",
+        callToAction: {
+          color: "blue",
+          label: "Play Backrooms!",
+          action: {
+            type: "playGame",
+            game: "backrooms"
+          }
+        },
+        mobileNotification: {
+          title: "\ud83d\udfe8New Mob in the Backrooms!\ud83d\udfe8",
+          body: "the Crone now walks the endless halls, and some exits now have keys! \ud83d\udc80\ud83d\udd11"
+        }
+      }, {
+        date: new Date("2026-06-23T11:00:00Z"),
+        title: "One Block new skill and rotating trader!",
+        description: "Try out the Farming skill in One Block! \ud83c\udf3e\nWhile farming, you now sometimes get gold crops \ud83e\ude99\nActivate the skill to grow and harvest everything around you \ud83e\uddd1\u200d\ud83c\udf3e\nOther skills have also been reworked slightly.\n\nGo visit Wren the Travelling Trader in the hub.\nTheir stock rotates daily with rare items \ud83d\udd04\ufe0f\nThey will also buy one type of item every day.",
+        image: "one_block_skills_rework.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2026-06-22T13:00:00Z"),
+        title: "New Lighting Items! \ud83d\udd26",
+        description: "\n\u2022 Added Mining Helmet and Flashlight\n\u2022 Added Wood Clock and Gold Clock to Day & Night\n\u2022 Added an alternate (easier) torch recipe\n\u2022 Rare Draugr Warper mob spawns at night\n\u2022 Lots of lighting and material fixes\n\u2022 More Day & Night and lighting configuration for worlds and custom games \ud83d\udd27",
+        image: "flashlight_mining_helmet.jpg",
+        author: ["Harry", "Tom"],
+        callToAction: {
+          color: "blue",
+          label: "Try now in Day & Night!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalDayNight"
+          }
+        }
+      }, {
+        date: new Date("2026-06-22T12:00:00Z"),
+        title: "\u2694\ufe0f New Weapons in PvP Civilisation! \u2694\ufe0f",
+        description: "Pick your loadout at the Weaponmaster in the safe zone!\n\u2022 Sword: Balanced reach and speed - the all-rounder\n\u2022 Axe: Slow swing, heavy hits\n\u2022 Spear: Long reach plus a dash - difficult to master but rewarding\n\u2022 Dagger: Fast combos and backstabs, but short reach",
+        image: "pvp_civ_weapons.png",
+        author: "pegasys",
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "pvpCiv"
+          }
+        }
+      }, {
+        date: new Date("2026-06-12T14:00:00Z"),
+        title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
+        description: "You can now go to the moon in Build a Factory \ud83c\udfed\nFind the new Lunite ore on the moon and use it to build Tier 2 machines \u26cf\ufe0f\nTier 2 machines work faster and can produce duplicate items \u26a1",
+        image: "survival_factory_update_5.jpg",
+        author: ["jasninus", "Harry", "Dirty Flea Sack"],
+        callToAction: {
+          color: "blue",
+          label: "Lift off now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactoryPersistent"
+          }
+        },
+        mobileNotification: {
+          title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
+          body: "You can now go to the moon in Build a Factory \ud83c\udfed"
+        }
+      }, {
+        date: new Date("2026-06-11T14:00:00Z"),
+        title: "Chunklock Protectors!\ud83d\udd10",
+        description: "Chunklock now has Protectors! Place a Protector block to protect your chunk from attackers\ud83d\udee1\ufe0f\nBut you need to fuel your Protectors to keep them protected from attackers\ud83d\udd25\nAttackers can raid your Protectors if they are willing to double your fuel!\ud83d\udcb0",
+        image: "chunklock_thumbnail.jpg",
+        author: ["pixelbaker", "jasninus"]
+      }, {
+        date: new Date("2026-06-10T13:00:00Z"),
+        title: "Chunklock is here!\ud83d\udd13",
+        description: "In Chunklock, you have to unlock every chunk first!\nMine, gather, and pay to crack open each chunk and claim the next.",
+        image: "chunklock_thumbnail.jpg",
+        author: ["pixelbaker", "jasninus"],
+        mobileNotification: {
+          title: "New Game: Chunklock \ud83d\udd13",
+          body: "In Chunklock, you have to unlock every chunk first! Mine, gather, and pay to crack open each chunk and claim the next."
+        }
+      }, {
+        date: new Date("2026-06-10T12:00:00Z"),
+        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
+        description: "Three new floors with unique themes and layouts have been added to Backrooms!\n\u2022 The Poolrooms \ud83c\udfca\n\u2022 Hotel \ud83c\udfe8\n\u2022 Offices \ud83c\udfe2\nPlus some map generation improvements and bug fixes too",
+        image: "backrooms_new_floors.png",
+        author: "pegasys",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "backrooms"
+          }
+        }
+      }, {
+        date: new Date("2026-06-08T12:00:00Z"),
+        title: "Backrooms VS PvP Civilisation!",
+        description: "Two new limited time game modes are here for you to try:\n\n\ud83d\udfe8\ud83d\udfe8Backrooms\ud83d\udfe8\ud83d\udfe8:\n \u2022 Navigate endless yellow halls with your squad and find the blue room to escape \ud83d\udfe6\n \u2022 Watch out for the Stalker - stay quiet, loot chests, and don't get caught.\n\n\u2694\ufe0f\u2694\ufe0fPvP Civilisation\u2694\ufe0f\u2694\ufe0f:\n \u2022 Climb the tier ladder from Scrub to Pro by taking down other players \u2694\ufe0f\n \u2022 Mine ores, craft better gear, and challenge the PVP God when you reach the top \ud83d\udc51",
+        image: "backrooms_vs_pvp_civ.jpg",
+        author: ["pegasys", "Harry"]
+      }, {
+        date: new Date("2026-06-05T11:00:00Z"),
+        title: "Build a Factory classic mode cheaper recipes!",
+        description: "Made all factory recipes in the Build a Factory classic mode considerably cheaper \ud83d\udd27\ud83d\udcb8\nGo try it out if you want to build a factory even faster! \u26a1\ud83c\udfed",
+        image: "survival_factory_update_4.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Automate now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactory"
+          }
+        }
+      }, {
+        date: new Date("2026-06-05T10:59:00Z"),
+        title: "The Bloxd SMP - Season 2!",
+        description: "The Bloxd SMP has been updated with a new season!\n\u2022 Earn lottery tickets to redeem for rare uncraftable items\n\u2022 Sell enchanted items at the marketplace\n\u2022 Economy and worlds have been reset",
+        image: "bloxd_smp2_update.jpg",
+        author: ["Stan"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_smp2"
+          }
+        }
+      }, {
+        date: new Date("2026-06-04T12:00:00Z"),
+        title: "Eat to Grow vs Break Lucky Blocks for Aura !",
+        description: "Two brand new games just dropped - go check them out!\n\nEat to Grow:\n Eat the map and grow to crazy sizes! \ud83c\udfd9\ufe0f\n Can you become the biggest in the lobby?\n\nBreak Lucky Blocks for Aura:\nMine lucky blocks, roll auras, and increase your luck! \u2728\nCan you have the most aura of all your friends?",
+        image: "aura-vs-eat.jpg",
+        author: ["ellie"]
+      }, {
+        date: new Date("2026-06-03T13:00:00Z"),
+        title: "Day & Night Update! \ud83c\udf1e",
+        description: "Sleeping, sun damage, stats, and more!\n\u2022 You can skip the night when players are sleeping\n\u2022 Hostile mobs take damage from sunlight\n\u2022 Number of days survived is now tracked\n\u2022 Better sunset and difficulty balancing",
+        image: "day_night_sunlight.jpg",
+        author: ["Tom"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalDayNight"
+          }
+        }
+      }, {
+        date: new Date("2026-06-03T12:00:00Z"),
+        title: "Build a Factory Auto Harvester!",
+        description: "\u2022 The Auto Harvester will automatically harvest and replant crops around it \ud83c\udf3e\n\u2022 Did some FPS and server optimizations yesterday and today \ud83d\ude80\n\u2022 Also allowed special pipes to connect directly to other special pipes \ud83d\udd17\n\u2022 And got some cool new textures and item thumbnails to replace Solar Panel and Wire \ud83c\udfa8",
+        image: "survival_factory_update_3.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactoryPersistent"
+          }
+        }
+      }, {
+        date: new Date("2026-05-29T12:00:00Z"),
+        title: "Build a Factory persistent mode!",
+        description: "Tired of the world getting reset every 6 hours?\nYou can now build for as long as you'd like in the persistent mode! \ud83c\udfed\nLimitations on how many machines you can build per chunk do exist though.\nAlso added Merger Pipes",
+        image: "survival_factory_persistent.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactoryPersistent"
+          }
+        }
+      }, {
+        date: new Date("2026-05-28T12:00:00Z"),
+        title: "Solar panels and new pipes!",
+        description: "Try out the new blocks in Build a Factory! \ud83c\udfed\n\u2022 Connect an Auto Miner to a Solar Panel using Wire to power it for free! \u2600\ufe0f\n\u2022 Use Splitter Pipes to split items into multiple outputs! \u2b05\ufe0f\u27a1\ufe0f\n\u2022 Use Filter Pipes to control where specific items go and sort them! \ud83c\udfaf",
+        image: "survival_factory_update_1.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactory"
+          }
+        }
+      }, {
+        date: new Date("2026-05-26T13:00:00Z"),
+        title: "Day & Night Survival! \ud83c\udf19",
+        description: "Fight for survival with a day-night cycle. Make the most of the day by getting geared and storing your loot somewhere safe. Use torches to protect your base from the monsters that thrive at night!",
+        image: "day_night_survival.jpg",
+        author: ["Tom"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalDayNight"
+          }
+        }
+      }, {
+        date: new Date("2026-05-26T12:00:00Z"),
+        title: "Try out Build a Factory!",
+        description: "Automate mining and crafting in this new survival mode \ud83c\udfed\nBuild a rocket to win \ud83d\ude80 Who can do it the fastest? \ud83c\udfc6\n\nUse the new blocks: Auto Miner, Auto Crafter and Pipes!",
+        image: "survival_factory.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Automate now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalFactory"
+          }
+        }
+      }, {
+        date: new Date("2026-05-22T13:53:00Z"),
+        title: "\u2747\ufe0f New Cave Blocks! \u2747\ufe0f",
+        description: "New blocks can be found in caves! While lighting would normally make caves dark, these new light sources will glow, helping you discover underground treasures. \ud83c\udf44",
+        image: "cave_decorations.jpg",
+        author: ["Harry", "Tom"]
+      }, {
+        date: new Date("2026-05-20T12:50:00Z"),
+        title: "\ud83c\udfdc\ufe0f Core Defenders Desert Map! \ud83c\udfdc\ufe0f",
+        description: "Core Defenders gets a brand new map and a huge gear expansion!\n\n\ud83c\udfdc\ufe0f Explore the treacherous Desert Map with new terrain and bosses!\n\u2694\ufe0f Unleash devastating damage with all-new swords, bow, and arrow upgrades!\n\u2728 Upgrade your armour to Enchanted and Mythic tiers to withstand the toughest beasts!",
+        image: "core-defenders-desert.jpg",
+        author: ["Harry", "ellie"],
+        callToAction: {
+          color: "blue",
+          label: "Fight in the Sand!",
+          action: {
+            type: "playGame",
+            game: "coreDefenders"
+          }
+        }
+      }, {
+        date: new Date("2026-05-19T13:00:00Z"),
+        title: "\ud83d\udc1d33% off the Bee Pack for World Bee Day!\ud83d\udc1d",
+        description: "To celebrate World Bee Day, the Bee Pack is 33% off until end of day on May 20th!\n\nBees pollinate the food we eat and sustain the ecosystems we depend on, let's celebrate them this World Bee Day!",
+        image: "beePackSale.jpg",
+        author: "Oliver",
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Shop!",
+          action: {
+            type: "openMenu",
+            menu: aU.q.COSMETIC_SHOP
+          }
+        }
+      }, {
+        date: new Date("2026-05-14T13:00:00Z"),
+        title: "\u2728New Cosmetic Packs!\u2728",
+        description: "The Cosmetic Shop has been refreshed, check out our 3 brand new packs!\n\n\ud83c\udfa9 High Society: Suit up with top hats, monocles and aristocratic flair.\n\ud83d\udc1d Bee: Buzz around as a bee, with a bee keeper and a gardener.\n\u269c\ufe0f Medieval: Knight, king, queen and jester in our premium royal pack.",
+        image: "cosmetics2.jpg",
+        author: ["Harry", "Oliver"],
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Shop!",
+          action: {
+            type: "openMenu",
+            menu: aU.q.COSMETIC_SHOP
+          }
+        }
+      }, {
+        date: new Date("2026-05-13T14:30:00Z"),
+        title: "Core Defenders - Brave the Night",
+        description: "How far can you get in Core Defenders?!\nBrave infinite waves, giant boss mobs, and wild beasts.\nUpgrade your core for more health, buffs, and to unlock new tower slots!\nTry out the new bomb turrets, which target the highest-health enemies in their range.",
+        image: "core-defenders-brave-the-night.jpg",
+        author: ["ellie"],
+        callToAction: {
+          color: "blue",
+          label: "Brave the Night!",
+          action: {
+            type: "playGame",
+            game: "coreDefenders"
+          }
+        }
+      }, {
+        date: new Date("2026-05-13T12:00:00Z"),
+        title: "\ud83d\udd2b\ud83d\udc08 Pets pack heat in Survival with Guns!",
+        description: "Tame a mob and they'll fight by your side, armed with their own gun.\n\n Each pet type can have a range of different guns so try and get the strongest! \ud83d\udcaa",
+        image: "pets_with_guns.png",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalGuns"
+          }
+        }
+      }, {
+        date: new Date("2026-05-12T13:00:00Z"),
+        title: "Emotes are here! \ud83d\udc4b",
+        description: "Hold Z, middle mouse click, or press the Emote button to open the emote wheel.\n\nWave at a friend, cheer on a teammate, or sit down and admire your build!",
+        image: "emotes.jpg",
+        author: ["Oliver", "Harry"]
+      }, {
+        date: new Date("2026-05-11T12:00:00Z"),
+        title: "New game: Survival with Guns!",
+        description: "A brand new twist on Survival has arrived! \ud83d\udd2b\n\u2022 Craft a variety of guns from materials like wood, stone, iron, gold, diamond and moonstone\n\u2022 Watch out for armed mobs. Zombies, Skeletons, Golems and even Draugr Knights now pack heat!\n\u2022 All your favourite Survival features are still here - mining, building, taming and more... Except this time there's guns \ud83d\ude0e",
+        image: "survival_guns.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "classic_survivalGuns"
+          }
+        }
+      }, {
+        date: new Date("2026-05-08T13:00:00Z"),
+        title: "Sky Islands perks and diamond bounty",
+        description: "Sky Islands now has perks, buy them from the perks NPC in the lobby!\nThere are also added diamond bounties on the diamond spawner island \ud83d\udc8e\nThe diamond spawner on the spiky ice island will now spawn more diamonds, but staying too long puts a marker on you! \ud83c\udfaf\nAlso added lifetime stats for tracking total wins and top 3 finishes \ud83c\udfc6",
+        image: "sky_islands_perks.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "skyIslands"
+          }
+        }
+      }, {
+        date: new Date("2026-05-07T13:00:00Z"),
+        title: "\ud83d\udea8Cosmetic Shop Refresh!",
+        description: "The Cosmetic Shop is being refreshed on May 14th, and the current packs are leaving, this is your last chance to grab them!\n\nHere's a sneak peek of what's coming \ud83d\udc40\n\n\u203c\ufe0f The Y2K, Spring and Astro packs will disappear, so pick them up now before they're gone!",
+        image: "newCosmetics.jpg",
+        author: ["Harry", "Oliver"],
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Shop!",
+          action: {
+            type: "openMenu",
+            menu: aU.q.COSMETIC_SHOP
+          }
+        }
+      }, {
+        date: new Date("2026-05-07T12:00:00Z"),
+        title: "Heroes vs Brainrots & Core Defenders are here!",
+        description: "Two brand new games just dropped - go check them out!\n\nHeroes vs Brainrots:\nSuit up as a hero or unleash chaos as a brainrot in this all - out PvP showdown \ud83e\uddb8\nMaster your powers, rack up the kills, and prove who really runs this city \ud83d\udca5\n\nCore Defenders:\nTeam up to defend the glowing core from waves of monsters \ud83d\udee1\ufe0f\nMine ores and gear up by day, build powerful towers, then survive the night together \u26cf\ufe0f",
+        image: "heroes_vs_core.jpg",
+        author: ["ellie", "Harry"]
+      }, {
+        date: new Date("2026-05-05T12:00:00Z"),
+        title: "5 More New Guns in Cube Warfare!",
+        description: "5 brand new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All, or try them all out in Gun Game:\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 75 round magazine",
+        image: "new_guns_2.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try them out",
+          action: {
+            type: "playGame",
+            game: "shooting_tdm"
+          }
+        }
+      }, {
+        date: new Date("2026-05-01T12:00:00Z"),
+        title: "New Sky Islands islands and guns!",
+        description: "4 brand new islands have been added to Sky Islands!\n\u2022 Parkour: Are you up for the challenge? \ud83e\udd14\n\u2022 Golden Temple: Filled with gold \ud83e\ude99\n\u2022 Skyscraper: An overrun skyscraper \ud83c\udf07\n\u2022 Cabin: A cozy wooden cabin with a chest \ud83d\uddbc\ufe0f\nDMR, SKAR, Block-19, Mini Izu and GPMG have also been added \ud83d\udd2b",
+        image: "sky_islands_update_3.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skyIslands"
+          }
+        }
+      }, {
+        date: new Date("2026-04-30T12:00:00Z"),
+        title: "New Pet Lucky Block!",
+        description: "A brand new lucky block has been added to Lucky Block Battlegrounds!\n\u2022 Break a Pet Lucky Block to instantly tame a random pet \ud83d\udc3e\n\u2022 Pets also will no longer disappear when entering spawn areas\n\u2022 Already at your pet limit? One of your pets gets caught into an item so you keep them",
+        image: "lucky_battlegrounds_pet_luckyblock.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Play now!",
+          action: {
+            type: "playGame",
+            game: "luckyBattlegrounds"
+          }
+        }
+      }, {
+        date: new Date("2026-04-29T12:00:00Z"),
+        title: "5 More New Guns!",
+        description: "5 brand new guns have been added to Clutch! They are available to buy and upgrade from the armoury.\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 100 round magazine",
+        image: "new_guns_2.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try them out!",
+          action: {
+            type: "playGame",
+            game: "clutch"
+          }
+        }
+      }, {
+        date: new Date("2026-04-27T13:00:00Z"),
+        title: "Goal Rush rework!",
+        description: "We're trying something new with Goal Rush, to hopefully make it more fun.\n\u2022 The pitch has been made much smaller, which should make every kick more impactful\n\u2022 You can now take possession of the ball while it's on the ground, and it will follow you\n\u2022 Charged kicks have been removed, there is now instead a short cooldown on kicks\n\u2022 When a goal is scored, players won't get fully reset, just the ball, keeping the action going\n\u2022 Other quality of life: Lifetime stats, roles and crowd NPCs",
+        image: "goal_rush_rework.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Score now!",
+          action: {
+            type: "playGame",
+            game: "goalRush"
+          }
+        }
+      }, {
+        date: new Date("2026-04-24T09:00:00Z"),
+        title: "Sky Islands PvE mode",
+        description: "\n\u2022 PvE mode: Try out a more peaceful version of Sky Islands where players can't damage each other \u262e\ufe0f\n\u2022 Also added coal to islands, so you can actually smelt the iron and gold you find \ud83d\udd25",
+        image: "sky_islands_update_2.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skyIslands"
+          }
+        }
+      }, {
+        date: new Date("2026-04-23T12:00:00Z"),
+        title: "New Guns in Cube Warfare!",
+        description: "The 4 new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All:\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
+        image: "new_guns_1.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try them out",
+          action: {
+            type: "playGame",
+            game: "shooting_tdm"
+          }
+        }
+      }, {
+        date: new Date("2026-04-22T12:00:00Z"),
+        title: "New Clutch Map: Station!",
+        description: "\ud83d\ude89 The new Station map has been added to Clutch.\n\nOutplay your opponents in this brand new train station arena!",
+        image: "clutch_station_map.jpg",
+        author: ["pegasys", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "clutch"
+          }
+        }
+      }, {
+        date: new Date("2026-04-22T11:59:00Z"),
+        title: "Sky Islands update - Blitz mode and new islands",
+        description: "\n\u2022 Blitz mode: Fast-paced version of Sky Islands keeping you on your toes while you rush through the phases \u26a1\n\u2022 New islands: Snowy Mountain, Flowers and Pyramid \ud83d\uddfb\ud83c\udf38",
+        image: "skyislands_update_1.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skyIslands"
+          }
+        }
+      }, {
+        date: new Date("2026-04-21T13:00:00Z"),
+        title: "New games - Sky Islands and Goal Rush!",
+        description: "Go check out the new games!\nSky Islands: Explore and play around in a sandbox of islands.\nFind loot and secrets, power up and compete for kills and diamonds \u2694\ufe0f\n\nGoal Rush: Become the best soccer player!\nUse dashes and powerups to make every kick count \u26bd",
+        image: "skyislands_vs_goalrush.jpg",
+        author: ["jasninus", "Harry"]
+      }, {
+        date: new Date("2026-04-17T12:00:00Z"),
+        title: "New Guns!",
+        description: "4 brand new guns have been added to the game! They are available to buy and upgrade from the armoury in Clutch.\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
+        image: "new_guns_1.jpg",
+        author: ["pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Give them a try!",
+          action: {
+            type: "playGame",
+            game: "clutch"
+          }
+        }
+      }, {
+        date: new Date("2026-04-15T12:00:00Z"),
+        title: "Nuketown has been reworked",
+        description: "The Nuketown map has been completely remade from the ground up.\n\nTry it out now in Clutch and let us know what you think!",
+        image: "nuketown_rework.jpg",
+        author: ["Harry", "pegasys"],
+        callToAction: {
+          color: "blue",
+          label: "Try it out",
+          action: {
+            type: "playGame",
+            game: "clutch"
+          }
+        }
+      }, {
+        date: new Date("2026-04-10T15:02:00Z"),
+        title: "\u2728Cosmetic Shop!\u2728",
+        description: "The Cosmetic Shop has just opened! Three packs are available:\n\xa0\xa0\xa0\xa0Y2K: retro-futuristic streetwear vibes\n\xa0\xa0\xa0\xa0Spring: floral hats, animal suits and pastel looks\n\xa0\xa0\xa0\xa0Astro: spacesuits, alien skins and cosmic gear\n\n\u203c\ufe0fFor a limited time, get 30 days of \u26a1SuperRank\u26a1 with any cosmetic pack purchase!",
+        image: "CosmeticPacks.jpg",
+        author: ["Harry", "Oliver"],
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Shop!",
+          action: {
+            type: "openMenu",
+            menu: aU.q.COSMETIC_SHOP
+          }
+        }
+      }, {
+        date: new Date("2026-04-10T11:00:00Z"),
+        title: "The Frozen Wastes arrive in DimensionZ!",
+        description: "Check out the new Frozen Wastes Dimension!\nExplore new locations, from frigid lakes to an abandoned lab complex, fight new bosses for rare and legendary loot, and hunt down the Collector, a mysterious tradesman with special loot for sale!\n\nA new training grounds dimension has also arrived. Learn the ropes without fear of being attacked by other players, and earn loot to beat your opponents in other dimensions!",
+        image: "DimensionZ_FrozenWastes.jpg",
+        author: ["ellie"],
+        callToAction: {
+          color: "blue",
+          label: "Brave the cold!",
+          action: {
+            type: "playGame",
+            game: "extraction"
+          }
+        }
+      }, {
+        date: new Date("2026-04-07T13:00:00Z"),
+        title: "Lighting has been added to Graphics Settings!",
+        description: "This new graphics setting makes the world look more dynamic and realistic, and is now available for everyone! While we are still optimising it, it will make the world generate a little slower, so try it out and let us know what you think!\n\nWe've also added 17 invisible light source blocks for builders to use, like Invisible Sky Light, Invisible Purple Light, and more!",
+        image: "lighting_setting_cave.jpg",
+        author: ["Tom", "Arthur"]
+      }, {
+        date: new Date("2026-04-07T10:00:00Z"),
+        title: "One Block shops and quests!",
+        description: "Check out the guild shops in the newly opened town hall!\nThese shops can be upgraded to unlock even more items.\n\nThere are also new daily and weekly quests!\nExplore the Hub as well for hidden chests\nThese mostly contain coins, but also something else...\n\nAlso updated island permissions, so you can have visitors, miners and builders!\nThese will also stick around when logging off now\n\nCheck out the physical leaderboard in the bank as well, and Fred's found his pigs!\nLastly, mining your One Block on a slow connection should now be more responsive",
+        image: "one_block_guilds.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Start mining!",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2026-04-07T09:00:00Z"),
+        title: "Custom Games & Worlds - Code Editor and more!",
+        description: "A bunch of new updates have been added to creating Custom Games & Worlds!\n\u2022 Code Editor: A new and improved code editor with syntax highlighting and autocomplete\n\u2022 Mesh entities: You can now spawn custom Mesh Entities and Throwables\n\u2022 Lobby Code: Lobby Code character limit increased! You can now hide your lobby code from players!\n\nCheck out the Code API Github Page for more information!",
+        image: "code_editor.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2026-04-02T11:00:00Z"),
+        title: "The Bloxd SMP - Duels!",
+        description: "Lots of improvements to the Bloxd SMP!\n\u2022 1v1 Duels are now available from the spawn hub\n\u2022 You can now cancel your market listings at any time\n\u2022 Increased max number of listings (20 \u2192 50) per player",
+        image: "smp_update_duels.jpg",
+        author: "Stan"
+      }, {
+        date: new Date("2026-03-31T13:00:00Z"),
+        title: "Dress Up VS DimensionZ!",
+        description: "Two new game modes are here for you to try:\n\u2022 DRESS UP: Express yourself! Match the theme, strut the catwalk and get voted on by other players \ud83d\udc57\n\u2022 DIMENSIONZ: Deploy into intense PvPvE matches and loot valuable gear - but if you die, you lose it all! \ud83d\udc80",
+        image: "dressUpVdimensionZ.jpg",
+        author: "ellie"
+      }, {
+        date: new Date("2026-03-30T12:00:00Z"),
+        title: "New Pirates Map - Scorched Sails!",
+        description: "Play the new 2-ship Pirates map - Scorched Sails!",
+        image: "pirates_scorched_sails.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "pirates"
+          }
+        }
+      }, {
+        date: new Date("2026-03-26T12:00:00Z"),
+        title: "New Clutch Map: Construction!",
+        description: "\ud83c\udfd7\ufe0f The new Construction map has been added to Clutch.\n\nOutplay your opponents in on this multi level arena!",
+        image: "clutch_construction_map.jpg",
+        author: ["pegasys", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "clutch"
+          }
+        }
+      }, {
+        date: new Date("2026-03-24T11:00:00Z"),
+        title: "Tsunami Gauntlet!",
+        description: '\u26a0\ufe0fGet ready to test your skills in the Gauntlet!\u26a0\ufe0f\n\u2022 Complete courses with parkour and mobs while still avoiding the waves \ud83c\udf0a\n\u2022 Are you bold enough to try Nightmare difficulty? \ud83d\udc80\n\u2022 Earn diamonds for completing Gauntlets to buy special upgrades! \ud83d\udc8e\n\nAlso check out daily quests! Each will give you an extra Lucky Wheel spin! \ud83c\udf40\nAnd there\'s a new "Boss" in town \ud83d\udc40',
+        image: "tsunami_gauntlet.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "tsunami"
+          }
+        }
+      }, {
+        date: new Date("2026-03-23T12:00:00Z"),
+        title: "Knockout VS Clutch!",
+        description: "Two new game modes are here for you to try:\n\u2022 KNOCKOUT: Bonk your way to victory in this chaotic boat brawl \ud83d\udea3\n\u2022 CLUTCH: Pick your loadout, buy upgrades, and outplay your opponents in fast paced shooting combat \ud83d\udd2b",
+        image: "knockout_vs_clutch.jpg",
+        author: ["pegasys"]
+      }, {
+        date: new Date("2026-03-19T16:00:00Z"),
+        title: "Torch and Neon blocks!",
+        description: "New blocks have been added!\n\u2022 Normal torches are crafted using planks and coal\n\u2022 Colourful torches are crafted at artisan benches using torches and flowers\n\u2022 Colourful neon blocks are crafted at artisan benches using colourful torches and glass, or colourful glass and torches",
+        image: "torch_and_neon.jpg",
+        author: ["Tom", "Harry"]
+      }, {
+        date: new Date("2026-03-18T16:00:00Z"),
+        title: "Fishing: Fire & Ice!",
+        description: "Two new islands have arrived in Fishing!\n\u2022 Explore Embertide Island, a volcanic land with lava fishing and fiery new species \ud83c\udf0b\n\u2022 Brave the frozen waters of Frostfell Island for rare ice-dwelling fish \ud83e\uddca\n\u2022 46 new fish species to catch across both islands!\n\u2022 Brand new characters to find!",
+        image: "fishing-fire-ice-update.jpg",
+        author: ["ellie", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "fishing"
+          }
+        }
+      }, {
+        date: new Date("2026-03-18T11:00:00Z"),
+        title: "Alien Invasion in Tsunami!",
+        description: "Check out the new Alien Invasion event in Tsunami!\n\u2022 UFOs are abducting brainrots to ENHANCE them. Be careful not to get abducted yourself \ud83d\udef8\n\u2022 Use the vote menu to pick the next Ultimate Event \ud83d\uddf3\ufe0f\n\u2022 Also go check out the jump waves if you haven't yet \ud83e\udd98\n\u2022 And buy Wave Shields in the consumable shop \ud83d\udee1\ufe0f",
+        image: "tsunami_alien_invasion.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "tsunami"
+          }
+        }
+      }, {
+        date: new Date("2026-03-17T09:00:00Z"),
+        title: "Simon Says VS The Bloxd SMP",
+        description: "Check out the new Simon Says and The Bloxd SMP games!\n\u2022 Simon Says: Carefully follow Simon's bizarre instructions to complete a series of competitive tasks! \ud83e\udd14\n\u2022 The Bloxd SMP: Trade, Sell and Buy to become the wealthiest player in all of Bloxd! \ud83d\udcb0",
+        image: "update_simon_says_vs_the_bloxd_smp.jpg",
+        author: ["Stan"]
+      }, {
+        date: new Date("2026-03-11T09:00:00Z"),
+        title: "Base skins and more brainrots!",
+        description: "Lots of new stuff in Tsunami Steal Brainrots!\n\u2022 Show off your wealth and customize your base with new skins! \u2728\n\u2022 Look out for the new brainrots, who can get one of each first? \ud83d\udd0d\n\u2022 Spawn cannon upgrade which lets you skip some of those boring first sections! \ud83d\ude80\n\u2022 Several new rarities! Omega is more than 200x better than Glitch! \ud83d\udcb0\n\u2022 Now also has support for displaying up to novemdecillions (NoD)\n\u2022 Added a lucky wheel with rewards such as rarity upgrades, wave shields and more \ud83c\udf40",
+        image: "tsunami_update_3.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "tsunami"
+          }
+        }
+      }, {
+        date: new Date("2026-03-05T11:00:00Z"),
+        title: "Brainrot merging and Signal Hunt in Tsunami!",
+        description: "Check out the new stuff in Tsunami Steal Brainrots!\n\u2022 Got some bad brainrots? Merge them to get a better one! \ud83d\udd00\n\u2022 Look out for the new Signal Hunt ultimate event! Use radars to find hidden brainrots \ud83d\udce1\n\u2022 Gold Rush events will spawn gold coins all over the map, grab for instant gold! \ud83e\ude99\n\u2022 Ultra Lucky Blocks have been added to Lucky Spree! \u2618\ufe0f\n\u2022 And Secret is no longer the best rarity you can find normally...",
+        image: "tsunami_update_2.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "tsunami"
+          }
+        }
+      }, {
+        date: new Date("2026-03-03T11:00:00Z"),
+        title: "Tsunami Steal Brainrots update!",
+        description: "Check out the new additions to Tsunami Steal Brainrots!\n\u2022 Complete collections of brainrots to earn income bonuses! \ud83d\udcb0\n\u2022 Watch out for the Ultimate Events: Lucky Spree and Evolution! \ud83c\udf40\ud83e\udd5a\n\u2022 Upgrade your carry capacity and base capacity! \ud83d\udcaa\n\u2022 Be careful of new zig-zag waves! \ud83c\udf0a",
+        image: "tsunami_update_1.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "tsunami"
+          }
+        }
+      }, {
+        date: new Date("2026-02-24T12:00:00Z"),
+        title: "Work at a Restaurant VS Tsunami Steal Brainrots",
+        description: "Check out the Work at the Restaurant and Tsunami Steal Brainrots games!\n\u2022 Grab the best brainrots in Tsunami Steal Brainrots and become the richest! \ud83d\udcb0\ud83d\udcb0\ud83d\udcb0\n\u2022 Start cooking up dishes for customers in Work at a Restaurant! \ud83e\uddd1\u200d\ud83c\udf73\ud83c\udf73",
+        image: "tsunami_vs_cooking.jpg",
+        author: ["jasninus", "Harry"]
+      }, {
+        date: new Date("2026-02-09T08:00:00Z"),
+        title: "New Bedwars Squads Map!!",
+        description: "You can now play Bedwars on Camp!",
+        image: "bedwars_camp.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-02-04T12:00:00Z"),
+        title: "New Skywars Map!!",
+        description: "You can now play Skywars in Warehouse!",
+        image: "skywars_warehouse.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2026-02-04T11:00:00Z"),
+        title: "4v4 RANKED BEDWARS!",
+        description: "A new Bedwars mode is here! Play ranked 4v4 battles and compete for the highest rank!",
+        image: "ranked_bedwars.jpg",
+        author: ["Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4"
+          }
+        }
+      }, {
+        date: new Date("2026-02-03T13:00:00Z"),
+        title: "99 Nights - Frozen Forest!",
+        description: "A massive 99 Nights update has just dropped! Venture into the Frozen Forest to fight new boss mobs, open the portal to save the lost kids, and enter inferno mode for an ultra hardcore experience... \ud83d\udd25",
+        image: "99_nights_frozen_forest.jpg",
+        author: ["Dirty Flea Sack", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2026-02-03T12:00:00Z"),
+        title: "New Dive minigame!",
+        description: "Try out the new Dive minigame!\nLand in the pool to score points \ud83c\udfaf",
+        image: "dive_minigame_update.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "arcadeMode"
+          }
+        }
+      }, {
+        date: new Date("2026-02-02T14:00:00Z"),
+        title: "Bed Fight is here!",
+        description: "Another 1v1 Fight!!! This time with beds (but they're not for sleeping)\nDestroy your opponent's bed and eliminate them to win!",
+        image: "ranked_pvp.jpg",
+        author: ["Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "1v1 someone now!",
+          action: {
+            type: "playGame",
+            game: "duels_bed"
+          }
+        }
+      }, {
+        date: new Date("2026-01-29T13:00:00Z"),
+        title: "Bridge Battle more Prestige!",
+        description: "\u2022 You can now fully reset your rank to gain Prestige Upgrades! \ud83d\udc51\n\u2022 Upgrades include decreased RPG cooldown, longer block placement range and more \u26a1\n\u2022 Also added charges to RPGs and improved the aim accuracy \ud83c\udfaf\n\u2022 Towers have been added, so you can better shoot from the base roofs \ud83c\udfe0\n\u2022 Check out the leaderboard for even more stats! \ud83c\udfc6",
+        image: "bridge_battle_prestige_trophy.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "bridgeBattle"
+          }
+        }
+      }, {
+        date: new Date("2026-01-28T14:00:00Z"),
+        title: "1v1 Fights Update!",
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${gU}\u2022\tRANKS! What rank will you be?\n\t${gU}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${gU}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${gU}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${gU}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        image: "ranked_pvp.jpg",
+        author: ["Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Fight someone!",
+          action: {
+            type: "goToGamePage",
+            gamemode: "ranked"
+          }
+        }
+      }, {
+        date: new Date("2026-01-26T09:00:00Z"),
+        title: "Bridge Battle Prestige and 4-team battles!",
+        description: "\u2022 Show off who's the best bridger with the new Prestige Ranks! \ud83d\udc51\n\u2022 And try out the new 4-team battles for even more chaos \ud83d\udca5\n\u2022 Shop cooldowns, so you don't get blown up by Super RPGs *all* the time \u23f0\n\u2022 Background tunes to get you in the right bridging mood \ud83c\udfb6",
+        image: "bridge_battle_prestige.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now!",
+          action: {
+            type: "playGame",
+            game: "bridgeBattle"
+          }
+        }
+      }, {
+        date: new Date("2026-01-22T14:00:00Z"),
+        title: "Ranked PvP is here!",
+        description: `Ranked PvP is here!\n\t${gU}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${gU}\u2022\tPlay your placement games to get an MMR value!\n\t${gU}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        image: "ranked_pvp.jpg",
+        author: ["Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Grind now!",
+          action: {
+            type: "goToGamePage",
+            gamemode: "ranked"
+          }
+        }
+      }, {
+        date: new Date("2026-01-20T15:00:00Z"),
+        title: "Minigames VS Bridge Battle!",
+        description: "New gamemodes are here!\nMinigames: Rapid-fire games to test all your skills!\ud83c\udfc6\nBridge Battle: Build your team's bridge the fastest and shoot the other team with RPGs!\ud83d\udca5",
+        image: "bridge_vs_minigames.jpg",
+        author: ["jasninus"]
+      }, {
+        date: new Date("2026-01-20T14:00:00Z"),
+        title: "Show off your stats and get lucky in Fishing!",
+        description: "Flex your progress with new nametags and completion stats, get lucky with randomized events, and scour the oceans for every last fish! \ud83d\udc1f",
+        image: "fishingRanks.jpg",
+        author: ["ellie", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Show off all your fish!",
+          action: {
+            type: "playGame",
+            game: "fishing"
+          }
+        }
+      }, {
+        date: new Date("2026-01-09T14:00:00Z"),
+        title: "New secrets await in Fishing!",
+        description: "A whole host of new creatures have landed in Fishing, alongside a bunch of improvements!\n\nGrab your trusty fishing rod, cast out the line, and discover new leviathans, shiny fish and more!",
+        image: "fishing_content_drop_1.jpg",
+        author: ["ellie", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Catch them now!",
+          action: {
+            type: "playGame",
+            game: "fishing"
+          }
+        }
+      }, {
+        date: new Date("2025-12-19T14:00:00Z"),
+        title: "Mobs have come to One Block!",
+        description: "Mobs will now spawn when you mine your One Block!\nKill them immediately for loot or tame them to have a pet!\nYou can also enable hostile mobs in the shop for an extra challenge.\nVisit Farmer Fred in the hub to spend your coins on more mobs.",
+        image: "one_block_mobs.jpg",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2025-12-19T13:59:00Z"),
+        title: "Fishing vs Capture the Flag!",
+        description: "Check out our new Limited-Time Games! Play Capture the Flag for some high-intensity action, or relax and explore a mysterious string of islands in Fishing!.",
+        image: "ctf.png",
+        author: ["ellie", "Harry"]
+      }, {
+        date: new Date("2025-12-19T12:00:00Z"),
+        title: "Maverick has moved!",
+        description: "But where did he go?\nPlay now and jump through your portal to find Maverick\nExplore around, and who knows what you might find...",
+        image: "maverickq.png",
+        author: ["jasninus", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Teleport now",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2025-12-18T12:00:00Z"),
+        title: "99 Nights Radar! \ud83d\udce1",
+        description: "Use the new Radar Dish in 99 Nights to discover cabins, graveyards and even fortresses! Give it a go - it's pretty satisfying \ud83d\ude06",
+        image: "99_nights_radar.jpg",
+        author: ["Dirty Flea Sack", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2025-12-16T11:15:00Z"),
+        title: "One Block Cross-Lobby Islands & Portal Skins!",
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${gU}\u2022\tYou can now migrate your island to any lobby you want!\n\t${gU}\u2022\tYou can also freely switch between your different islands at any time.\n\t${gU}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${gU}\u2022\tYou can now change what your portal looks like.\n\t${gU}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        image: "ob_portal_skins.jpg",
+        author: ["Slushie", "jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2025-12-12T14:00:00Z"),
+        title: "The Warper has Risen",
+        description: "A new monster has risen in 99 Nights - the Warper! Feel safe around the campfire at night? Well, that won't last much longer...",
+        image: "99_nights_warper.jpg",
+        author: ["Dirty Flea Sack", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2025-12-10T14:00:00Z"),
+        title: "Lucky Block Battlegrounds Wins!",
+        description: "We've done a small rework to the map, as well as adding a bunch of fun new things for the lucky blocks to do!\n\nThere is a thread for feedback and suggestions on the discord.",
+        image: "lucky_battlegrounds_ltm_win.jpg",
+        author: ["pegasys", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Give it a try",
+          action: {
+            type: "playGame",
+            game: "luckyBattlegrounds"
+          }
+        }
+      }, {
+        date: new Date("2025-12-05T14:00:00Z"),
+        title: "99 Nights Quests and Landmarks!",
+        description: "The Travelling Trader has arrived in 99 Nights! He'll give you a compass to help you discover landmarks, and if you bring him what he wants, he'll be sure to reward you with epic loot...\nStay tuned for more advanced quests and improved base building next week!",
+        image: "99_nights_quests.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2025-12-04T13:00:00Z"),
+        title: "New blocks in One Block!",
+        description: "\nWe've redesigned the phases in One Block!\nThe chests have also been changed (you have to make your own slabs now :P)",
+        image: "ob_phases.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2025-12-01T14:00:00Z"),
+        title: "Lucky Block Battlegrounds vs Pet Simulator!",
+        description: "Check out our new Limited-Time Games! Play Lucky Block Battlegrounds for some chaos, or smash crates and get rich with some pets.",
+        image: "lucky_vs_pets.jpg",
+        author: ["pegasys", "Harry"]
+      }, {
+        date: new Date("2025-11-28T15:00:00Z"),
+        title: "99 Nights Random Map!",
+        description: "99 Nights now has a randomized map and new structures! Next week we'll add merchant trading, base upgrades and more! Let us know what you think in our Discord server.",
+        image: "99_nights_winner.jpg",
+        author: ["Dirty Flea Sack", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2025-11-25T10:00:00Z"),
+        title: "One Block update season!",
+        description: "A few of you have been asking for some One Block updates for a little while :P\nSo we are now kicking off a series of updates for One Block!\nToday's updates are mostly quality of life improvements:\n\t\u2022\tClose your portal if you don't want people to visit your island\n\t\u2022\tAdded nametags to hub portals and the One Block for more clarity\n\t\u2022\tNew \"vein\" system while mining to better reward switching tools",
+        image: "ob1.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "oneBlock"
+          }
+        }
+      }, {
+        date: new Date("2025-11-21T14:00:00Z"),
+        title: "99 Nights Revives and Map Expansion!",
+        description: "99 Nights is here to stay, and we've added a bunch of stuff to it!\n\t\u2022\tRevive your downed allies\n\t\u2022\tExplore a bigger map\n\t\u2022\tCraft guns and ammo with the new campfire level\n\nNext week we'll be working on a randomized map and adding merchant trading. Stay tuned!",
+        image: "99_week1.jpg",
+        author: ["Dirty Flea Sack", "Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "ninetyNineNights"
+          }
+        }
+      }, {
+        date: new Date("2025-11-14T12:00:00Z"),
+        title: "99 Nights vs SkyGrid!",
+        description: "Check out our new Limited-Time Games! Play SkyGrid for our classic sandbox experience with a novel twist, or survive 99 nights in a brutal haunted forest...",
+        image: "99_vs_skygrid.jpg",
+        author: ["Dirty Flea Sack", "Harry"]
+      }, {
+        date: new Date("2025-11-13T11:00:00Z"),
+        title: "Cube Warfare new mutations!",
+        description: "\t\u2022\tAdded map mutations for TDM and FFA\n\t\u2022\tCollect Diamonds!: Players drop all diamonds on death, hold enough to win\n\t\u2022\tExplosives: Players keep getting explosives! Kill to get more\n\t\u2022\tAlso added diamonds around all maps to shoot for extra points!",
+        image: "cw_mutations.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "shooting_tdm"
+          }
+        }
+      }, {
+        date: new Date("2025-11-11T09:00:00Z"),
+        title: "Cube Warfare new mode and map!",
+        description: "\t\u2022\tAdded a new queue for the Gungame mode in Cube Warfare!\n\t\u2022\tIn Gungame, you progress through weapons by getting kills, get kills with the sword to win!\n\t\u2022\tCheck out the new Cabins map! You can either go through the caves or build your way to the top\n\t\u2022\tAlso includes quality of life improvements to respawn invincibility, map voting and more",
+        image: "cw_cabins.jpg",
+        author: ["jasninus", "Harry"]
+      }, {
+        date: new Date("2025-11-10T09:00:00Z"),
+        title: "Pet Friendship and Feeding!",
+        description: "\t\u2022\tYou can now feed your pets regularly and build up a friendship with them!\n\t\u2022\tLevelling up your friendship with your pets will give bonuses for both you and your pets.\n\t\u2022\tThese can range from special foods with cool effects, stat boosts, paintings and more!\n\t\u2022\tYou can also tame Cows, Pigs, Sheep and Deer to add to your pet family!\n\t\u2022\tOh, and also pets can poop now. Do what you will with that information.",
+        image: "mob_feeding.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-10-29T11:00:00Z"),
+        title: "Spirit Mobs!",
+        description: "\t\u2022\tFind Spirit Mobs in ruin loot chests!\n\t\u2022\tThey only appear in legendary chests, so watch out for chests that glow gold.\n\t\u2022\tYou can also find Spirit Saddles in loot chests - use them to ride Spirit Bears, Stags and Gorillas!\n\t\u2022\tEnchanted gear will now appear in loot chests too.",
+        image: "spirit_mobs.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-10-24T13:00:00Z"),
+        title: "New Cube Warfare map!",
+        description: "\tTry out the new Sienna map!",
+        image: "sienna.jpg",
+        author: ["Harry"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "shooting_tdm"
+          }
+        }
+      }, {
+        date: new Date("2025-10-23T11:00:00Z"),
+        title: "Underground Ruins!",
+        description: "\t\u2022\tRuinous dungeons have appeared in caves!\n\t\u2022\tWatch out for Draugr Huntresses and Magma Golems guarding precious loot.\n\t\u2022\tIf you're quick, grab unique Draugr Banners on your way out!\n\t\u2022\tMore special and unique loot coming soon...",
+        image: "underground_ruins.jpg",
+        author: ["Dirty Flea Sack", "Harry"]
+      }, {
+        date: new Date("2025-10-21T12:00:00Z"),
+        title: "Skywars variations!",
+        description: "Try out the new Skywars variations! Includes:\t\n\u2022\tOverpowered: Chests start with refilled loot\t\n\u2022\tGolem Gauntlet: Loot golems spawn around the map\t\n\u2022\tExplosives Frenzy: Explosives in all chests!\nAnd more! As well as some quality of life improvements.",
+        image: "skywars_variations.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2025-10-20T13:00:00Z"),
+        title: "Banners!",
+        description: "Mark your territory with coloured banners! Place them on the floor for upright banners, or place them on walls and ceilings for hanging banners. More designs coming soon!!!",
+        image: "banners.jpg",
+        author: ["Dirty Flea Sack", "Harry"]
+      }, {
+        date: new Date("2025-10-15T10:00:00Z"),
+        title: "New Skywars map and updates!",
+        description: "\t\n\u2022\tNew Aqueduct map for Skywars. \t\n\u2022\tBalance changes. \t\n\u2022\tFixes, especially for spawn perks.",
+        image: "aqueduct.jpg",
+        author: ["Harry", "jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2025-10-07T10:00:00Z"),
+        title: "Skywars kits and perks update!",
+        description: "\t\n\u2022\tIntroducing a killstreak system for perks.\t\n\u2022\tSelect a perk for each of three killstreak tiers.\t\n\u2022\tReworked kits to be more balanced.\t\n\u2022\tQuality of life improvements.",
+        image: "skywars_update2.jpg",
+        author: ["jasninus"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2025-10-03T12:00:00Z"),
+        title: "Character Customization Improvements",
+        description: "\t\u2022\tMore eye styles and colors\t\n\u2022\tMore hair styles\t\n\u2022\tMore top styles and colors",
+        image: "personalisationUpdate.jpg",
+        author: ["Harry", "Oliver"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "openMenu",
+            menu: aU.q.CUSTOMISATION
+          }
+        }
+      }, {
+        date: new Date("2025-10-02T09:00:00Z"),
+        title: "Funky Foods!",
+        description: "\t\u2022\tCarrots give you X-RAY VISION!\t\n\u2022\tCook Raw Potatoes for a tasty Baked Potato.\t\n\u2022\tBeetroot gives you extra Mining Yield.\t\n\u2022\tYou already know what Rotten Brains give you...\t\n\u2022\tZombies drop Carrots, Raw Potatoes and Rotten Brains.\t\n\u2022\tFind Carrots, Raw Potatoes and Beetroot in Ruin loot.",
+        image: "funky_foods.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-10-01T09:00:00Z"),
+        title: "\u2728New Character Customization!\u2728",
+        description: "We\u2019ve revamped how you can personalize your character, giving you more ways than ever to stand out and express yourself!\n\t\n\u2022\tNew player model design\t\n\u2022\tNew hair, skin, and clothing cosmetics\t\n\u2022\tNew colours to choose from\t\n\u2022\tNew armour design",
+        image: "personalisation.jpg",
+        author: ["Harry", "Oliver"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "openMenu",
+            menu: aU.q.CUSTOMISATION
+          }
+        }
+      }, {
+        date: new Date("2025-09-24T12:00:00Z"),
+        title: "Skywars updates!",
+        description: "\t\tXP, updated maps and improved chest refill system!\t\n\u2022\tXP and enchanting tables have been added to Skywars! Watch out for loot that gives XP and enchant your gear\t\n\u2022\tMaps have been updated to be more balanced and consistent with smoother bridging\t\n\u2022\tThe chest refill system has been overhauled to be clearer\t\n\u2022\tSpawn chests will provide up to iron gear, middle up to gold and refilled middle chests up to diamond!\t\n\u2022\tOther minor improvements such as new items and chests glinting if they have new loot",
+        image: "skywars2_1.jpg",
+        author: "jasninus",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2025-09-18T09:00:00Z"),
+        title: "New Bedwars Trios/Squads map!",
+        description: "Play the new Bedwars map - Shard!",
+        image: "bw_shard.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2025-09-10T12:00:00Z"),
+        title: "Natural Disaster - Prison map and level 4 disasters!",
+        description: "\t\tNew level 4 disasters with disastrous new effects!\t\n\u2022\tPlague: New disaster which infects people and causes blindness at level 4!\t\n\u2022\tLava flood: Permanently melts blocks into burning-hot magma.\t\n\u2022\tTornado: Now spawns two tornadoes, making it more difficult to escape.\t\n\u2022\tZombie outbreak: Skeletons join the fray, now nowhere is truly safe.\t\n\u2022\tEarthquake: Permanently splits the map in half.\t\n\u2022\tMeteor shower: Cryometeors will now rain down and freeze you.",
+        image: "PrisonMap.jpg",
+        author: "jasninus",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "naturalDisaster"
+          }
+        }
+      }, {
+        date: new Date("2025-08-29T13:00:00Z"),
+        title: "New Pirates Map - Cannon Storm!",
+        description: "Play the new 2-ship Pirates map - Cannon Storm!",
+        image: "pirates_cannon_storm.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "pirates"
+          }
+        }
+      }, {
+        date: new Date("2025-08-28T14:00:00Z"),
+        title: "More Board Shops",
+        description: "You can now use boards to automatically equip armour, and buy or sell 'all' of an item from your inventory! Let us know in Discord what other special boards you'd like to see.",
+        image: "more_boards.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-08-28T08:00:00Z"),
+        title: "Pet Renaming!",
+        description: "You can now rename your pets using a Name Tag! This also works if you rename a pet you caught with a Mob Catcher.",
+        image: "rename_pets.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-08-21T15:00:00Z"),
+        title: "Mob Catchers!",
+        description: "Tired of having your annoying pets follow you around everywhere? Now you can catch them in a Mob Catcher! Use a Mob Catcher on your pet to store it in your inventory, and use it again to get your pet back.",
+        image: "mob_catcher.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-08-21T10:00:00Z"),
+        title: "New Bedwars Maps!",
+        description: "Play the new Solos/Duos map - Shire, or the new Squads/Trios map - Aztec!",
+        image: "bedwars_shire_aztec.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2025-08-20T13:00:00Z"),
+        title: "Iron Chests!",
+        description: "Ever wanted to lock your chests? Now you can! Set a passkey for your iron chests to keep your items safe from thieves.",
+        image: "iron_chests.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-08-20T12:00:00Z"),
+        title: "New WorldBuilder Commands!",
+        description: "Turn your world upside-down... literally! New WorldBuilder commands have been added! Use //help in chat to view all of them!",
+        image: "worldbuilder_update.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-08-18T13:30:00Z"),
+        title: "Natural Disaster and Battle Box",
+        description: "Two new gamemodes!!\n\t\n\tNatural Disaster\u2604\ufe0f\t\n\u2022\tSurvive through waves of disasters and be the last player standing.\t\n\u2022\tNow with tornadoes and zombie outbreaks!\n\t\n\tBattle Box\u2694\ufe0f\t\n\u2022\tTeam up and battle other teams in rounds to get as many wins as possible!\t\n\u2022\tPick your favourite kit and build the best team composition",
+        image: "BattleBoxVSNaturalDisaster.jpg",
+        author: "jasninus"
+      }, {
+        date: new Date("2025-08-14T15:00:00Z"),
+        title: "New Skywars Map!!",
+        description: "You can now play Skywars on Mushroom Land!",
+        image: "skywars_mushroomland.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "skywars"
+          }
+        }
+      }, {
+        date: new Date("2025-08-13T15:00:00Z"),
+        title: "Account Linking",
+        description: "You can link/unlink multiple authentication providers to your Bloxd account and login using any one of them.",
+        image: "account_linking.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2025-08-13T14:00:00Z"),
+        title: "Firecracker Pebbles and Autumn Aspen Trees",
+        description: "\u2022\tYou can now combine Firecrackers and Pebbles into the ultimate weapon of mass destruction - The Firecracker Pebble!\t\n\u2022\tAutumn Aspens and Autumn Ferns now spawn in Autumn forests.",
+        image: "firecracker_pebbles_and_autumn_aspens.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-08-08T14:00:00Z"),
+        title: "Firecrackers and Glider Boosting!",
+        description: "Firecrackers can turn the sky pretty colours, or they can boost your Glider!\t\n\u2022\tCraft them using Coal, Sand and Wood Planks.\t\n\u2022\tColour them using flowers in the Artisan Bench.\t\n\u2022\tRight click your Glider to use Firecrackers for a boost!",
+        image: "firecrackers.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "gold",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-08-04T14:00:00Z"),
+        title: "Horses!",
+        description: "You can now find Horses in Plains and Autumn Forest Biomes!\t\n\u2022\tTame them with Apples or Wheat.\t\n\u2022\tRide them with Saddles.\t\n\u2022\tCraft Saddles using Leather.\t\n\u2022\tGet Leather from Cows.",
+        image: "horses.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "gold",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-07-29T11:00:00Z"),
+        title: "Last Stand 2.0!",
+        description: "Last Stand 2.0 is out!\t\n\u2022\tPick one of 6 kits.\t\n\u2022\tBrand new set of randomized upgrades.\t\n\u2022\tSpeedy Draugr Huntress and the Fireball throwing Magma Golem!\t\n\u2022\t3 new maps - Castle, Garden and Roads.",
+        image: "LastStand2.jpg",
+        author: "jasninus",
+        callToAction: {
+          color: "gold",
+          label: "Play now",
+          action: {
+            type: "playGame",
+            game: "lastStand"
+          }
+        }
+      }, {
+        date: new Date("2025-07-29T10:00:00Z"),
+        title: "Fruity Leaves!",
+        description: "Fruity Trees now have Fruity Leaves! No more guessing which Maple leaf has an Apple, or which Palm leaf has a Coconut - you can just pluck the fruit you want! And they make for pretty cool building blocks, too.",
+        image: "fruity_leaves.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-07-24T14:00:00Z"),
+        title: "Custom Lobby Roles!",
+        description: "You can now promote (and demote) players in your custom lobbies! Co-Owners can use World Builder, edit Code Blocks and manage other world settings. Moderators can kick, ban and unban players. More custom-lobby upgrades coming soon!",
+        image: "world_roles.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-07-16T14:48:00Z"),
+        title: "Solos/Duos Bedwars Map!",
+        description: "Try the new Bedwars map: Siege!",
+        image: "bedwars_siege.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_duo"
+          }
+        }
+      }, {
+        date: new Date("2025-07-14T11:00:00Z"),
+        title: "Rocket Obby Map!",
+        description: "New rocket obby map! It's a bit harder than the original map, try it out now!",
+        image: "rocket_parkour_january.jpg",
+        author: "Tom",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "rocketParkour_january"
+          }
+        }
+      }, {
+        date: new Date("2025-07-14T10:00:00Z"),
+        title: "\ud83d\udcf2 iOS Mobile App",
+        description: "Bloxd.io has landed on the Apple App Store! Download it by clicking the button below or searching bloxd.io on the Apple App Store! Please leave us a review if you enjoy playing bloxd!",
+        image: "AppleAppQRCode.jpg",
+        onClickImage: {
+          type: "openUrl",
+          url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
+        },
+        author: "Oliver",
+        callToAction: {
+          color: "blue",
+          label: "Get in on the Apple App Store",
+          action: {
+            type: "openUrl",
+            url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
+          }
+        }
+      }, {
+        date: new Date("2025-07-03T13:00:00Z"),
+        title: "Jungle Update!",
+        description: "Jungle biomes can now be found in Bloxd! Explore the dense foliage to find jungle ruins, mango trees, wildcats and gorillas! You can tame wildcats with meat, and they'll get the zoomies if you feed them a very special plant... The gorillas may look friendly, but don't underestimate them! They're pretty strong, they'll throw mangoes your way if you get too close, and if defeated, they'll drop bananas. But what do bananas do? Well, you'll have to find out for yourself! (Hint: they give Gorillas a special power no other mobs have...)",
+        image: "jungle.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-06-20T12:00:00Z"),
+        title: "Sleeping \ud83d\udca4",
+        description: "You can now sleep on beds! Curl up on a Leaf Bed, Wool Bed, or Strong Bed to get some rest. When you wake pick a perk; the sturdier the bed, the longer that perk sticks around!",
+        image: "sleeping.jpg",
+        author: "Oliver",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-06-16T11:00:00Z"),
+        title: "New Bedwars Maps!",
+        description: "Two new Bedwars Trios/Squads maps - Rooftops and Tavern. Thanks to those who participated in the beta test, your feedback was super helpful! More Solos/Duos maps coming soon!",
+        image: "bedwars_tavern_rooftops.jpg",
+        author: "Harry",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2025-06-02T12:00:00Z"),
+        title: "Chalk Blocks!",
+        description: "An update for the builders out there. This update adds a decorative chalk block (find it at the bottom of rivers). Colour it for some juicy pastel colours, and craft it for some bricks! Complete with equivalent slabs.",
+        image: "ChalkAndColouredChalk-compressed.png",
+        author: "Arthur"
+      }, {
+        date: new Date("2025-06-02T11:59:00Z"),
+        title: "\ud83d\udcf2 Android App Update (v1.1)",
+        description: "Bloxd.io has been updated on the Play Store! Make sure to get the update if you have already downloaded the app!\n\n- Added Google sign-in\n- Fixed issue where navigation bar wouldn't disappear\n- Fixed issue where hotbar was appearing too far up the screen\n- Fixed issue affecting performance",
+        image: "AndroidAppQRCode.jpg",
+        onClickImage: {
+          type: "openUrl",
+          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+        },
+        author: "Oliver",
+        callToAction: {
+          color: "blue",
+          label: "Get in on Play Store",
+          action: {
+            type: "openUrl",
+            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+          }
+        }
+      }, {
+        date: new Date("2025-05-30T12:00:00Z"),
+        title: "Knight Sword, Golem Pickaxe and Fur Armour!",
+        description: "A bunch of new items have dropped in Bloxd! Draugr Knights now carry a new sword - it's more powerful than a Diamond Sword, and it has knockback too! Golems now drop Golem Eyes, which can be used to craft a Golem Pickaxe. This special pickaxe has a chance to drop Moonstone Fragments when mining ores. Fur can now be used to craft Spiked Boots that do stomp damage when falling on enemies, and a Fur Chestplate that reduces knockback. And there's more to come! What unique items would you like us to add next? Let us know!",
+        image: "unique_tools_and_armour.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-05-30T11:00:00Z"),
+        title: "Salvaging Table",
+        description: "Salvage your unwanted tools and armour to convert them back into resources. Salvage your minerals into Aura Fragments if you don't need them anymore.",
+        image: "salvaging_table.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-05-23T12:00:00Z"),
+        title: "Enchanting Update!",
+        description: "An Enchanting Update is here! You can now enchant tools, bows and... sticks?? Also, Aura XP Orbs and Potions have also been added to the game. Find orbs randomly when grinding for Aura and use them to craft these new potions! They can also be found in the creative menu.",
+        image: "enchanting_p2.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-05-16T13:00:00Z"),
+        title: "Wildlife Update!",
+        description: "Wolves, Bears, Deer and Stags have all appeared in the new and improved Pine Forests! You can tame Wolves using Bones, and they'll defend you loyally to the death. They'll also persist between play sessions, so no need to worry about losing your pets while you're offline. Bears and Stags may seem cute, but careful - they're pretty territorial! Pine trees also have a new look, and you can find new flora on the forest floor. We've also heard rumours of a mythical beast that roams these forests, but we haven't seen one yet... Maybe you can find them? Send us a screenshot if you do!",
+        image: "wildlife_update.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-05-15T13:00:00Z"),
+        title: "Enchanting is FINALLY here!",
+        description: 'Enchanting has finally arrived! You can collect "Aura XP" by mining and smelting ores, killing mobs and farming in order to enchant your items at the new Enchanting Tables! Upgrade your sword and armour to make them more powerful!',
+        image: "enchanting.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-05-15T12:00:00Z"),
+        title: "\ud83d\udcf2 Android Mobile App",
+        description: "Bloxd.io has landed on the Play Store! Download it by clicking the button below or searching bloxd.io on the Play Store! Please leave us a review if you enjoy playing bloxd!\n\nWe will be releasing on the Apple App Store soon!",
+        image: "AndroidAppQRCode.jpg",
+        onClickImage: {
+          type: "openUrl",
+          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+        },
+        author: "Oliver",
+        callToAction: {
+          color: "blue",
+          label: "Get in on Play Store",
+          action: {
+            type: "openUrl",
+            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
+          }
+        }
+      }, {
+        date: new Date("2025-05-02T12:00:00Z"),
+        title: "Frozen Badlands!",
+        description: "Hostile mobs have made their way to the surface... and they've brought a new biome with them - the Frozen Badlands! Explore this new biome to find a new tree type, new blocks, and new mobs. Pay special attention for the Draugr Knight, which will now spawn deep in caves too. Knights are the apex predator of Bloxd - they're fast, agile and carry a Diamond Sword. They're absolutely vicious, but if you manage to conquer them in combat, you'll get a Diamond Fragment for your troubles. Good luck! (You'll need it...)",
+        image: "frozen_badlands.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-05-01T12:00:00Z"),
+        title: "Publish Your Own Game!",
+        description: "We've added the ability for any player to publish their own games! You can explore games made by player by clicking the button bellow!",
+        image: "customGameList.jpg",
+        author: ["Slushie", "Oliver"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "navigate",
+            to: "/custom-games"
+          }
+        }
+      }, {
+        date: new Date("2025-04-24T12:00:00Z"),
+        title: "Spawner Blocks in Ruins!",
+        description: "Mob Spawners have been added to Ruins! They've been carefully placed to induce maximum rage, so prepare yourself to get shot off tall ledges by Draugr Skeletons at least 10 times... (Hopefully the loot will make it worthwhile!)",
+        image: "spawner_blocks_in_ruins.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-04-17T12:00:00Z"),
+        title: "Mob Spawner Blocks!",
+        description: "Fed up of using Code Blocks to spawn mobs? Now you can use Mob Spawner Blocks! These blocks will spawn mobs of your choice when placed. They haven't made their way into the Mysterious Ruins yet, but dont' worry, they'll be there soon!",
+        image: "mob_spawner_blocks.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_creative"
+          }
+        }
+      }, {
+        date: new Date("2025-04-11T12:00:00Z"),
+        title: "Draugr Skeletons!",
+        description: "Uh oh - Draugr Skeletons are here to cause more chaos in caves! They drop Bones, which can be used to craft Bone Meal - use this to grow your crops faster. Approach them with caution though, since they almost never miss! (If they accidentally hit a Cave Golem or Draugr Zombie, expect a crazy brawl to break out...)",
+        image: "draugr_skeletons.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-04-04T13:00:00Z"),
+        title: "Draugr Zombies!",
+        description: "Draugr Zombies have risen from the dead! They've joined forces with Cave Golems to patrol caves for trespassers, and drop Rotten Flesh, Iron Fragments and Gold Fragments on death. Luckily for you, they haven't found their way to the surface. (For now...)",
+        image: "draugr_zombies.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2025-04-03T11:00:00Z"),
+        title: "Game Competition Winners",
+        description: "We held a competition for which player could make the best game (on our discord server). The winners are out - Mines Simulator, Lava Shootout, Tower of Difficulty, and Mushroom Parkour.",
+        image: "lava_shootout.jpg",
+        author: ["Slushie", "Arthur"]
+      }, {
+        date: new Date("2025-03-25T11:00:00Z"),
+        title: "More Custom Maps!",
+        description: "You can now create custom maps for Cube Warfare, Bridge, Rocket Spleef and Rocket Obby! Use the Custom Lobby Block in the creative menu to create your own map. (So many gamemodes omg!)",
+        image: "custom_maps.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-03-21T14:00:00Z"),
+        title: "Custom Skywars Maps",
+        description: "You can now create your own Custom Skywars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (Already? Bedwars only came out yesterday! The devs always cook!)",
+        image: "custom_skywars_maps.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-03-20T14:00:00Z"),
+        title: "Custom Bedwars Maps!",
+        description: "You can now create your own Custom Bedwars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (You can now stop asking us for a new Duos map...)",
+        image: "custom_bedwars_maps.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-03-20T13:00:00Z"),
+        title: "Flat & One Block Wide Worlds!",
+        description: 'You can now create flat and one block wide worlds! Choose them in the "Map Type" dropdown when creating a world.',
+        image: "world_variations.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-03-18T13:00:00Z"),
+        title: "New Create Lobby UI",
+        description: "The Create Lobby UI has been redesigned! Easily set up your lobby right from the get-go however you want. Also, you can now create a World with a custom schematic to automatically build it for you!",
+        image: "create_lobby_ui.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2025-03-18T12:59:00Z"),
+        title: "WorldBuilder and Schematics are available in worlds!",
+        description: "World owners can now use WorldBuilder and Schematics in their worlds! Use //help in chat to see the available commands.",
+        image: "worldbuilder.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-03-07T13:00:00Z"),
+        title: "Cave Golems!",
+        description: "Hostile mobs are here! You can find Cave Golems underground, trying to protect their precious ores. They're pretty tough, but they drop Moonstone Fragments when defeated. Be warned, though, dark times are ahead...",
+        image: "cave_golems.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-02-25T10:00:00Z"),
+        title: "New Defusal Map: Luna Borough",
+        description: "A new map has been added to Defusal! Play in the streets of Luna Borough.",
+        image: "defusal_lunaborough.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-02-24T11:00:00Z"),
+        title: "Bedwars Update - The Lucky Rebalance!",
+        description: "Fall damage has been added to bedwars! Also, a bunch of rebalancing, quality of life updates and new lucky items have been added!",
+        image: "bedwars_2.jpg",
+        author: ["pixelbaker", "Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2025-02-24T10:59:00Z"),
+        title: "Code Blocks!",
+        description: "Code blocks, along with press to code boards, let world owners write code that makes things happen in-game. We've just added setBlock and more stuff is coming soon. Visit the code channels in discord for more information or to leave feedback and feature requests!",
+        image: "code_block.jpg",
+        author: "Tom",
+        callToAction: {
+          color: "blue",
+          label: "More Info",
+          action: {
+            type: "openUrl",
+            url: "https://github.com/Bloxdy/code-api"
+          }
+        }
+      }, {
+        date: new Date("2025-02-20T12:00:00Z"),
+        title: "Smarter Mobs \ud83e\udde0",
+        description: "The IQ of mobs has just gone up! Mobs have learnt to walk more gracefully, and will run away when you attack them. They'll also look in the direction they're about to move. Rumour has it that they're preparing for something scary that's about to arrive...",
+        image: "smarter_mobs.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-02-20T09:00:00Z"),
+        title: "Toggle fall damage in worlds!",
+        description: "Worlds owners can now enable fall damage for all players. Let us know in Discord if fall damage should be in other games.",
+        image: "fall_damage.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-02-13T11:00:00Z"),
+        title: "Chili Peppers!",
+        description: "Chili Pepper Plants are now in Desert biomes! Harvest them for Chili Peppers, which give you Heat Resistance when you eat them. Chili Peppers can also be brewed into Heat Resistance Potions. So, next time you feel like snorkeling in Lava on the hunt for Magma Blocks, make sure to pack a lunchbox filled with spicy Chili Peppers! (Just be careful not to run out during your sizzling-hot scuba dive...)",
+        image: "chili_peppers.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-02-10T09:55:00Z"),
+        title: "Bouncy mushrooms!",
+        description: "You can find these mushrooms as a rare spawn in forest biomes, or in the creative menu. Bounce away on them - and see what happens when you bunnyhop on one! This update also brings a particle effect for standard bunnyhops.",
+        image: "mushroom-compressed.jpg",
+        author: "Arthur"
+      }, {
+        date: new Date("2025-02-07T09:55:00Z"),
+        title: "Super Rank - Gifting and CrazyGames!",
+        description: "Super rank can now be gifted to any player, and can be purchased on crazygames or bloxd.io. Give your friends the ability to wear capes and fancy name tags!",
+        image: "gifting.jpg",
+        author: "Tom"
+      }, {
+        date: new Date("2025-02-06T17:00:00Z"),
+        title: "New Game Popup",
+        description: "The Game Popup has been redesigned! Also Custom Lobbies are now displayed in their respective Game Popups instead of being grouped in the Worlds Popup (which has been retired, rest in peace).",
+        image: "new_game_popup.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2025-01-31T15:00:00Z"),
+        title: "Lava!",
+        description: "Lava pits now spawn in all biomes! You can fill buckets with Lava and use it to create Magma, or pour Water on it to create Obsidian. Be careful though, Lava is pretty hot to touch! You'll need to craft an Obsidian Boat to withstand the heat...",
+        image: "lava.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2025-01-29T11:00:00Z"),
+        title: "Fog! \ud83c\udf2b\ufe0f",
+        description: "A mysterious fog has descended upon Bloxd, adding some atmosphere and taking the edge off chunks loading in the distance. It's disabled by default but you can enable it in 'Graphics' settings.",
+        image: "fog.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2025-01-22T10:00:00Z"),
+        title: "Bedwars Trios & Lucky Items Update!",
+        description: "Bedwars Trios is now available! Play with two friends to take down the enemy teams. Also, lucky items have been rotated!",
+        image: "bedwars_trios.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_trio"
+          }
+        }
+      }, {
+        date: new Date("2025-01-16T15:00:00Z"),
+        title: "New Limited-Time Game: Defusal",
+        description: "Defuse the spike before it explodes! Work with your team to plant the spike, or defend the spike sites from the attackers.",
+        image: "defusal.jpg",
+        author: "Slushie"
+      }, {
+        date: new Date("2025-01-14T15:00:00Z"),
+        title: "New Capes!\u26a1",
+        description: "Super Rank just leveled up! Flaunt your style with vibrant colored name tags and brand-new capes. Don\u2019t ask how we squashed mobs into cape form, some things are better left unseen...",
+        image: "new_capes.jpg",
+        author: "Oliver",
+        callToAction: {
+          color: "gold",
+          label: "Get Super Rank",
+          action: {
+            type: "custom",
+            id: "superRankPitch"
+          }
+        }
+      }, {
+        date: new Date("2025-01-03T15:00:00Z"),
+        title: "Moonstone Axe!",
+        description: "Ever wanted to chop down an entire forest in Bloxd? Now you can with a Moonstone Axe! This powerful tool can chop down entire trees in one swing. It works on anything wooden, so you can use it to utterly demolish your friend's wood shack in seconds. (With their permission, of course!)",
+        image: "moonstone_axe_update.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_survival"
+          }
+        }
+      }, {
+        date: new Date("2024-12-20T15:00:00Z"),
+        title: "Sheep!",
+        description: "Sheep have joined Cows and Pigs to complete the farmyard trio! They can be farmed for mutton, or sheared for wool. That's not the last you'll see of the mobs though... Next year we'll be working on improving mob AI, making them persist in the world, as well as introducing some enemies for you to fight. Stay tuned!",
+        image: "sheep.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-12-19T15:00:00Z"),
+        title: "Cow Variations!",
+        description: "A new breed of cows has arrived in Bloxd! They've come with news that some of their friends will be arriving soon... Is this good or baaa'd news? Let us know what you think!",
+        image: "mob_variations.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-12-18T15:00:00Z"),
+        title: "New Cube Warfare Map: Snowbase",
+        description: "A new map has been added to Cube Warfare! Battle it out in this wintery map.",
+        image: "cube_warfare_snowbase.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "shooting_ffa"
+          }
+        }
+      }, {
+        date: new Date("2024-12-12T14:00:00Z"),
+        title: "Mob Spawn Orbs!",
+        description: "Mob Spawn Orbs have been added to Creative and Plots! Throw them to summon mobs of your choice. Wanna make an awesome farm and fill it full of cows? Now you can! Wanna annoy your friends by swarming them with pigs? You can do that too!",
+        image: "mob_spawn_orbs.jpg",
+        author: "Dirty Flea Sack",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "classic_creative"
+          }
+        }
+      }, {
+        date: new Date("2024-12-11T15:00:00Z"),
+        title: "Bedwars Update: Map Variations, Sturdier Beds & New Lucky Items!",
+        description: "Variations have been added to Bedwars Maps, which will add unique twists to each game. Beds have become studier and Iron beds have been introduced. Lucky Items have also been rotated!",
+        image: "bedwars_variations.jpg",
+        author: ["pixelbaker", "Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2024-12-09T16:00:00Z"),
+        title: "World Customisation Update",
+        description: "More board shop options have been added to worlds! Items from Lucky Towers have also been added, which can be found in the creative menu. Also, a /worldborder command has been added, which can be used to restrict your world to a certain size.",
+        image: "boards_lucky_items.jpg",
+        author: ["Arthur", "Slushie"]
+      }, {
+        date: new Date("2024-12-03T18:00:00Z"),
+        title: "Cube Warfare New Teams Mode",
+        description: "Cube Warfare now has a new Teams mode! Join your friends to take down the enemy team. Guns have also been improved too! Most guns have a higher fire rate and easier recoil control.",
+        image: "cube_warfare_teams.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "shooting_tdm"
+          }
+        }
+      }, {
+        date: new Date("2024-12-02T16:30:00Z"),
+        title: "Paintball Kits",
+        description: "Paintball kits have been added! Choose from a variety of weapons and brand new explosives to suit your playstyle.",
+        image: "paintball_kits.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "paintball"
+          }
+        }
+      }, {
+        date: new Date("2024-11-29T13:00:00Z"),
+        title: "Cows!",
+        description: "Cows have come to Bloxd to keep the pigs company! Farm them for tasty steak, or milk them with an empty bottle for cleansing milk potions.",
+        image: "cows.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-11-27T10:00:00Z"),
+        title: "New Bedwars Map: Ahoy & Lucky Item Rotation",
+        description: "Arrr! A new map has been added to Bedwars Squads! Lucky Items have also been rotated!",
+        image: "bedwars_ahoy.jpg",
+        author: ["pixelbaker", "Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2024-11-21T11:00:00Z"),
+        title: "New Limited-Time Game: Paintball",
+        description: "Added a new limited time game: Paintball!",
+        image: "paintball.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "paintball"
+          }
+        }
+      }, {
+        date: new Date("2024-11-20T11:00:00Z"),
+        title: "Pigs!",
+        description: "Mobs are finally here! Be on the lookout for Pigs in grassy biomes. Maybe they'll be joined by Cows and Sheep soon? Or, perhaps there's something a little less friendly on the horizon... Let us know what you'd like to see!",
+        image: "pigs.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-11-13T15:00:00Z"),
+        title: "New Pre-Game Lobby",
+        description: "The pre-game lobby for multiple game modes has been improved for a faster, smoother experience.",
+        image: "pre_game_lobby.jpg",
+        author: ["pixelbaker", "Slushie"]
+      }, {
+        date: new Date("2024-11-13T14:00:00Z"),
+        title: "Lucky Items in Bedwars!",
+        description: "Lucky Items have been added to Bedwars! These limited-time items will rotate every few weeks!",
+        image: "lucky_items.jpg",
+        author: ["pixelbaker", "Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2024-10-29T11:00:00Z"),
+        title: "New Bedwars Map: Pagoda",
+        description: "A new map has been added to Bedwars Squads! Enjoy the beloved scenery of these beautiful buildings. This update also includes a series of performance improvements and quality of life changes across all Bedwars modes.",
+        image: "bedwars_pagoda.jpg",
+        author: ["pixelbaker", "Slushie"],
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2024-10-25T12:00:00Z"),
+        title: "Parties\ud83d\udd7a",
+        description: "Join a Party with friends to play together! Parties can be created in the Social Bar next to your friends list.",
+        image: "parties.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2024-10-25T11:00:00Z"),
+        title: "New Bedwars Update!",
+        description: "Tiered upgrades, optimised shop, and rebalanced resources for smoother, competitive gameplay.",
+        image: "bedwars_update.jpg",
+        author: "pixelbaker",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_4v4v4v4"
+          }
+        }
+      }, {
+        date: new Date("2024-10-23T12:00:00Z"),
+        title: "Corn!",
+        description: "Corn plants can now be found in meadow biomes! Eat corn to gain a shield buff, or brew corn using a potion table to get shield potions.",
+        image: "corn.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-10-21T15:00:00Z"),
+        title: "Lootable Ruins",
+        description: "More ruins have appeared, and now they have treasure! Find them in open-world games for a chance to get rare items.",
+        image: "lootable_ruins.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-10-21T12:00:00Z"),
+        title: "Spikes to trap your enemies!",
+        description: "Spikes have been added to the game! Tiers range from wood to diamond. Special kill spikes are available in worlds lobbies for instakill setups ;)",
+        image: "spikes-compressed.jpg",
+        author: "Arthur"
+      }, {
+        date: new Date("2024-10-18T08:00:00Z"),
+        title: "Bedwars Solos is back!",
+        description: "Bedwars Solos is back! A true test of your PvP skills - can you win without a team to back you up?",
+        image: "bedwars_solos.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bedwars_solo"
+          }
+        }
+      }, {
+        date: new Date("2024-10-16T14:00:00Z"),
+        title: "Lucky Towers Major Update",
+        description: "Lucky Towers has received a huge update! Lots of new maps, alongside brand new events and even more special items!",
+        image: "lucky_towers_update.jpg",
+        author: "Slushie",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "luckyTowers"
+          }
+        }
+      }, {
+        date: new Date("2024-10-11T14:00:00Z"),
+        title: "Bunny Hop Counter",
+        description: "A bunny hop counter has been added to track your bunny hops. Go parkour with greater certainty!",
+        image: "bhopimage.jpg",
+        author: "Arthur"
+      }, {
+        date: new Date("2024-10-04T14:00:00Z"),
+        title: "Mysterious Ruins",
+        description: "Small ruins have started appearing in plains and forest biomes. Who built them? What are they for? No one knows...",
+        image: "small_ruins.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-10-03T14:00:00Z"),
+        title: "Meadows",
+        description: "Seek out these rare biomes for the abundance of flowers, tall grass and great maple trees!",
+        image: "meadows.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-09-24T14:00:00Z"),
+        title: "Limited-Time Game: Rocket Obby",
+        description: "Use rocket jumps to beat a new category of challenging maps",
+        image: "rocket_parkour.jpg",
+        author: "Tom",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "rocketParkour"
+          }
+        }
+      }, {
+        date: new Date("2024-09-19T16:00:00Z"),
+        title: "Great Maples",
+        description: "Keep an eye out for the rare Great Maple Tree in plains and forest biomes!",
+        image: "great_maples.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-09-19T15:00:00Z"),
+        title: "Friends!",
+        description: "You can now become friends with your fellow Bloxd players! On the right of the Home Page you will see your list of requests and friends, and if a friend online you can quickly join their lobby!",
+        image: "friends.jpg",
+        author: "Oliver"
+      }, {
+        date: new Date("2024-09-18T15:00:00Z"),
+        title: "Doodle Cube Update and Duos Mode!",
+        description: "Doodle Cube has been updated with new features and a new duos mode!",
+        image: "doodleUpdate.jpg",
+        author: "stardue",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "doodle_solo"
+          }
+        }
+      }, {
+        date: new Date("2024-09-17T12:00:00Z"),
+        title: "Guns in Worlds",
+        description: "Guns are now available in worlds lobbies! Access them in the creative menu, or create board shops to give them out :)",
+        image: "GunsInWorlds.jpg",
+        author: "Arthur"
+      }, {
+        date: new Date("2024-09-16T12:00:00Z"),
+        title: "Cherry Blossom Forests",
+        description: "Cherry Blossom Forests can now be found in open-world games! Find these rare biomes for cherries, new wood types, and beautiful scenery.",
+        image: "cherry_blossom_biome.jpg",
+        author: "Dirty Flea Sack"
+      }, {
+        date: new Date("2024-09-04T12:00:00Z"),
+        title: "Limited-Time Game: Solo Bingo",
+        description: "Bingo is back! Play it solo and try to get a bingo before time runs out.",
+        image: "bingoSoloRelease.jpg",
+        author: "pixelbaker",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "bingo"
+          }
+        }
+      }, {
+        date: new Date("2024-08-30T15:00:00Z"),
+        title: "Rocket Spleef Major Update",
+        description: "Added more kits, more items, more TNT, and a new map!",
+        image: "rocket_spleef_burger.jpg",
+        author: "Tom",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "rocketSpleef"
+          }
+        }
+      }, {
+        date: new Date("2024-08-19T16:30:00Z"),
+        title: "New Limited-Time Game: Rush Racing",
+        description: "Added a new limited time game: Rush Racing!",
+        image: "rush_racing.jpg",
+        author: "stardue"
+      }, {
+        date: new Date("2024-08-19T16:29:00Z"),
+        title: "Rocket Spleef Returns",
+        description: "The limited time mode Rocket Spleef is back! Tell us in discord what features you want to add or change.",
+        image: "rocket_spleef.jpg",
+        author: "Tom",
+        callToAction: {
+          color: "blue",
+          label: "Try it now",
+          action: {
+            type: "playGame",
+            game: "rocketSpleef"
+          }
+        }
+      }, {
+        date: new Date("2024-08-14T17:07:00Z"),
+        title: "Colored Concrete Slabs",
+        description: "Colored concrete slabs have been added to the game! You can make them by crafting two colored concrete blocks together.",
+        image: "colored_concrete_slabs.jpg",
+        author: "stardue"
+      }, {
+        date: new Date("2024-08-14T17:00:00Z"),
+        title: "Started Update Log"
+      }];
+
+    function nU(UU) {
+      const uU = Date.now();
+      let FU = null;
+      for (const tU of pU) tU.date.getTime() > uU || UU && !UU(tU) || (!FU || tU.date.getTime() > FU.date.getTime()) && (FU = tU);
+      return FU
     }
   }
 };

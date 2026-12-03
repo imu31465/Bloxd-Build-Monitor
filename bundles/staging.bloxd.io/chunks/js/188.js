@@ -1,885 +1,813 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  36557: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => NU,
-      f: () => zU,
-      h: () => tU,
-      i: () => vU
+  42438: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      e: () => pU
     });
-    var qU = yU(68),
-      RU = yU(390),
-      DU = yU(3761),
-      VU = yU(1799),
-      kU = yU(1721),
-      MU = yU(1440),
-      ZU = yU(21),
-      nU = yU(2385),
-      TU = yU(5533),
-      hU = yU(36565),
-      PU = yU(36594);
-    const pU = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var tU = FU(25);
+    let aU = !1;
 
-    function mU(UU, oU) {
-      const yU = 0 === UU.kills ? null : oU(1 === UU.kills && UU.finalKill ? "postMatch:potgFinalKill" : pU[Math.min(UU.kills, pU.length - 1)]);
-      if (0 === UU.beds) return null !== yU && void 0 !== yU ? yU : "";
-      if (null === yU) return 1 === UU.beds ? oU("postMatch:potgBedBreak") : oU("postMatch:potgBedBreaks", {
-        count: String(UU.beds)
-      });
-      const qU = 1 === UU.beds ? oU("postMatch:potgBedBreakJoined") : oU("postMatch:potgBedBreaks", {
-        count: String(UU.beds)
-      });
-      return oU("postMatch:potgKillsAndBeds", {
-        kills: yU,
-        beds: qU
-      })
+    function gU() {
+      return aU
     }
-    var CU = yU(36603),
-      wU = yU(1793),
-      KU = yU(36608),
-      FU = yU(3884),
-      eU = yU(5566),
-      lU = yU(28);
-    const sU = "--below-hud",
-      rU = `.InGameUi .${KU.h}`,
-      aU = [`${rU} .UiRequests`, `${rU} .${eU.c}`, ".InGameUi .ChatInputWrapper"],
-      OU = [".InGameUi .Chat"],
-      JU = "data-hidden-under-hud";
 
-    function GU(UU, oU) {
-      (0, qU.useLayoutEffect)((() => {
-        const yU = UU.current;
-        if (!oU || null === yU) return;
-        const qU = new ResizeObserver((() => {
-          VU()
-        }));
-        let RU = [];
-
-        function DU(UU) {
-          return UU.map((UU => document.querySelector(UU))).filter((UU => null !== UU))
-        }
-
-        function VU() {
-          var UU;
-          const oU = function() {
-              const UU = DU(aU),
-                oU = [...UU, ...DU(OU)];
-              for (const yU of oU) RU.includes(yU) || qU.observe(yU);
-              for (const yU of RU) oU.includes(yU) || qU.unobserve(yU);
-              return RU = oU, UU
-            }(),
-            VU = yU.offsetParent;
-          if (yU.style.removeProperty(sU), yU.removeAttribute(JU), null === VU) return;
-          const kU = yU.getBoundingClientRect(),
-            MU = VU.getBoundingClientRect(),
-            ZU = function(UU, oU, yU) {
-              const qU = oU.filter((oU => oU.height > 0 && oU.left < UU.right && oU.right > UU.left));
-              let RU = UU.top,
-                DU = !1;
-              for (let VU = 0; VU <= qU.length; VU++) {
-                const oU = RU + UU.height,
-                  yU = qU.filter((UU => UU.top < oU && UU.bottom + KU.d > RU));
-                if (0 === yU.length) break;
-                RU = Math.max(...yU.map((UU => UU.bottom + KU.d))), DU = !0
-              }
-              return DU ? Math.ceil(RU - yU.top) : null
-            }(kU, oU.map((UU => UU.getBoundingClientRect())), MU);
-          if (null === ZU) return;
-          yU.style.setProperty(sU, `${ZU}px`);
-          const nU = null === (UU = document.querySelector(".InGameUi .JoystickBase")) || void 0 === UU ? void 0 : UU.getBoundingClientRect(),
-            TU = MU.top + ZU;
-          (void 0 !== nU && nU.height > 0 && nU.left < kU.right && nU.right > kU.left && nU.top < TU + kU.height && nU.bottom > TU || ZU + kU.height > .5 * MU.height + KU.d) && yU.setAttribute(JU, "")
-        }
-        qU.observe(yU);
-        const kU = document.querySelector(rU);
-        null !== kU && qU.observe(kU), VU();
-        const MU = setInterval(VU, 1e3);
-        window.addEventListener("resize", VU);
-        const ZU = (0, lU.o)(FU.h, VU);
-        return () => {
-          qU.disconnect(), clearInterval(MU), window.removeEventListener("resize", VU), ZU(), yU.style.removeProperty(sU), yU.removeAttribute(JU)
-        }
-      }), [UU, oU])
+    function pU(UU) {
+      aU !== UU && (aU = UU, tU.h.ao("replayViewer|videoExportChanged"))
     }
-    yU(2395);
-    var YU = yU(1548);
-    let QU = null;
-    const AU = new Set;
+  },
+  39620: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => AU,
+      d: () => nU,
+      e: () => dU,
+      g: () => NU,
+      k: () => CU
+    });
+    var tU = FU(726),
+      aU = FU(2170),
+      gU = FU(6434);
+    class pU {
+      constructor(UU, uU) {
+        this.width = UU, this.capacity = uU, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(UU * uU)
+      }
+      push(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const FU = this.data,
+          tU = this.next * this.width;
+        for (let aU = 0; aU < this.width; aU++) FU[tU + aU] = UU[uU + aU];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const FU = [],
+          tU = (this.next - this.size + this.capacity) % this.capacity;
+        for (let aU = 0; aU < this.size; aU++) {
+          const gU = (tU + aU) % this.capacity * this.width;
+          this.data[gU + UU] >= uU && FU.push(Array.from(this.data.subarray(gU, gU + this.width)))
+        }
+        return FU
+      }
+      lines() {
+        return this.rows().map((UU => UU.join(",")))
+      }
+    }
+    const nU = 16,
+      NU = {
+        idle: 0,
+        oo: 1,
+        Iw: 2,
+        Xw: 3,
+        fe: 4
+      },
+      dU = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      AU = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      oU = 12e3,
+      WU = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      KU = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      xU = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      LU = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      eU = ["nowMs", "change", "count"];
 
-    function HU(UU) {
-      QU = UU;
-      for (const oU of AU) oU()
+    function bU(UU) {
+      return "js" === UU ? AU.jsClient : AU.wasmClient
+    }
+    class qU {
+      constructor() {
+        this.steps = new pU(nU, oU), this.events = new pU(KU.length, oU), this.frames = new pU(xU.length, oU), this.cameraSets = new pU(gU.h, 256), this.changes = new pU(eU.length, 256)
+      }
+    }
+    const CU = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(KU.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(UU, uU) {
+        this.startedClient = UU, this.startedAtMs = performance.now(), null !== this.rings ? this.change(bU(UU)) : uU && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(AU.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new qU, null !== this.startedClient && this.changeAt(this.startedAtMs, bU(this.startedClient), 1))
+      }
+      step(UU, uU) {
+        var FU;
+        UU[uU + 6] !== NU.fe && (null === (FU = this.rings) || void 0 === FU || FU.steps.push(UU, uU))
+      }
+      cameraSet(UU, uU) {
+        var FU;
+        null === (FU = this.rings) || void 0 === FU || FU.cameraSets.push(UU, uU)
+      }
+      mouseMove(UU, uU) {
+        const FU = this.rings;
+        if (null === FU) return;
+        const tU = this.sample;
+        tU[0] = UU.timeStamp, tU[1] = performance.now(), tU[2] = UU.movementX, tU[3] = UU.movementY, tU[4] = uU ? 1 : 0, FU.events.push(tU)
+      }
+      frame(UU, uU, FU, tU) {
+        const aU = this.rings;
+        if (null === aU || tU === dU.none) return;
+        const gU = this.sample;
+        gU[0] = performance.now(), gU[1] = UU, gU[2] = uU, gU[3] = FU, gU[4] = tU, aU.frames.push(gU)
+      }
+      change(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), UU, uU)
+      }
+      changeAt(UU, uU, FU) {
+        const tU = this.rings;
+        if (null === tU) return;
+        const aU = this.sample;
+        aU[0] = UU, aU[1] = uU, aU[2] = FU, tU.changes.push(aU)
+      }
+      dumpText() {
+        var UU, uU;
+        const FU = this.rings;
+        return [`look records (${this.startedClient}): ${WU.join(",")}`, ...null !== (UU = null === FU || void 0 === FU ? void 0 : FU.steps.lines()) && void 0 !== UU ? UU : [], `mousemove events: ${KU.join(",")}`, ...null !== (uU = null === FU || void 0 === FU ? void 0 : FU.events.lines()) && void 0 !== uU ? uU : []].join("\n")
+      }
+      toJson(UU, uU) {
+        var FU;
+        const aU = UU - 6e4,
+          gU = this.rings,
+          pU = function(UU, uU) {
+            var FU;
+            let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const gU = null !== (FU = null === UU || void 0 === UU ? void 0 : UU.rows(tU, aU)) && void 0 !== FU ? FU : [];
+            return {
+              columns: uU,
+              fromMs: 0 === gU.length ? null : gU[0][tU],
+              rows: gU
+            }
+          };
+        return {
+          version: tU.c,
+          client: null !== (FU = this.startedClient) && void 0 !== FU ? FU : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: UU,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          ib: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...uU,
+          outcomes: NU,
+          frameKinds: dU,
+          changes: AU,
+          lookSteps: pU(null === gU || void 0 === gU ? void 0 : gU.steps, WU),
+          mouseMoves: pU(null === gU || void 0 === gU ? void 0 : gU.events, KU, 1),
+          frames: pU(null === gU || void 0 === gU ? void 0 : gU.frames, xU),
+          cameraSets: pU(null === gU || void 0 === gU ? void 0 : gU.cameraSets, LU),
+          pageChanges: pU(null === gU || void 0 === gU ? void 0 : gU.changes, eU)
+        }
+      }
+      save(UU) {
+        const uU = JSON.stringify(this.toJson(performance.now(), UU));
+        (0, aU.e)(new Blob([uU], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
+    }
+  },
+  39618: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      LOOK_DEBUG_HEADER: () => AU,
+      endLookDebugTake: () => bU,
+      noteLookDroppedCopy: () => qU,
+      saveLookCapture: () => CU,
+      startLookDebug: () => eU
+    });
+    var tU = FU(6434),
+      aU = FU(4437),
+      gU = FU(2358);
+    const pU = new Map(Object.entries(tU.p).map((UU => {
+      let [uU, FU] = UU;
+      return [FU, uU]
+    })));
+
+    function nU(UU) {
+      return (0, gU.E)(UU).toFixed(1)
+    }
+
+    function NU(UU, uU) {
+      return `camera set by ${pU.get(UU[uU+1])}: heading ${`${nU(UU[uU+2])} -> ${nU(UU[uU+4])}`} deg, pitch ${`${nU(UU[uU+3])} -> ${nU(UU[uU+5])}`} deg, at ${UU[uU].toFixed(1)} ms`
+    }
+    var dU = FU(39620);
+    const AU = 2;
+
+    function oU(UU) {
+      return Number.isFinite(UU) ? String(Math.round(10 * UU) / 10) : String(UU)
+    }
+
+    function WU(UU) {
+      return Number.isFinite(UU) ? UU.toFixed(1) : String(UU)
+    }
+    class KU {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.Iw = 0, this.pastLimit = 0, this.lockSkips = 0, this.fe = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.Iw > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.Iw > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+    }
+    class xU {
+      constructor() {
+        var UU = this;
+        this.topicOn = (0, aU.q)("look"), this.remote = (0, aU.s)(), this.tally = new KU, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(uU) {
+          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (dU.k.step(uU, FU), !UU.topicOn) return;
+          const tU = uU[FU],
+            aU = uU[FU + 1],
+            gU = uU[FU + 2],
+            pU = uU[FU + 3],
+            nU = uU[FU + 4],
+            NU = uU[FU + 5],
+            AU = uU[FU + 6],
+            KU = uU[FU + 7],
+            xU = uU[FU + 8],
+            LU = uU[FU + 9],
+            eU = UU.tally;
+          switch (eU.frames++, eU.menuFrames += uU[FU + 10], eU.frozenFrames += uU[FU + 11], eU.locklessFrames += uU[FU + 12], eU.unpointedDrops += uU[FU + 13], eU.menuDrops += uU[FU + 14], eU.frozenDrops += uU[FU + 15], AU) {
+            case dU.g.idle:
+              return void eU.idle++;
+            case dU.g.fe:
+              return void eU.fe++;
+            case dU.g.Xw:
+              return eU.lockSkips++, void(0 === gU && 0 === pU || UU.outlier(`lock skip dropped raw (${oU(gU)}, ${oU(pU)}) at ${WU(tU)} ms`))
+          }
+          eU.looked++, Number.isFinite(aU) && (eU.dtMin = Math.min(eU.dtMin, aU), eU.dtMax = Math.max(eU.dtMax, aU), eU.dtSum += aU, aU > 0 && (eU.peakRate = Math.max(eU.peakRate, Math.hypot(nU, NU) / aU))), eU.raw[0] += gU, eU.raw[1] += pU, 0 === gU && 0 === pU || eU.rawFrames++, eU.turned[0] += nU, eU.turned[1] += NU;
+          const bU = Math.abs(gU) > LU || Math.abs(pU) > LU,
+            qU = `raw (${oU(gU)}, ${oU(pU)}) over ${WU(aU)} ms, limit ${oU(LU)}, filter v (${KU.toFixed(3)}, ${xU.toFixed(3)}) px/ms, at ${WU(tU)} ms`;
+          AU === dU.g.Iw ? (eU.Iw++, UU.outlier(`spike put right: ${qU} -> turned (${oU(nU)}, ${oU(NU)})`)) : bU ? (eU.pastLimit++, UU.outlier(`kept past limit: ${qU}`)) : aU > 50 && (eU.longFrames++, UU.remote || UU.outlier(`long frame: ${qU}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = UU => {
+          this.pointerType = UU.pointerType, this.pointerMoved = "pointermove" === UU.type
+        }, this.onMouseMove = UU => {
+          var uU;
+          const FU = null !== document.pointerLockElement;
+          if (dU.k.mouseMove(UU, FU), !this.topicOn) return;
+          const tU = this.tally,
+            {
+              movementX: aU,
+              movementY: gU
+            } = UU;
+          tU.events++, tU.pointers.set(this.pointerType, (null !== (uU = tU.pointers.get(this.pointerType)) && void 0 !== uU ? uU : 0) + 1);
+          const pU = Math.max(Math.abs(aU), Math.abs(gU));
+          tU.eventMax = Math.max(tU.eventMax, pU), pU > 0 && ("touch" !== this.pointerType || this.pointerMoved) && tU.pointerMoves++, pU >= 200 && (tU.bigEvents++, this.eventOutlier(`big mousemove (${aU}, ${gU}) at ${WU(UU.timeStamp)} ms, lock ${FU?"ld":"free"}`))
+        }, this.onLockChange = () => {
+          const UU = document.pointerLockElement;
+          UU ? dU.k.lockGained() : dU.k.change(dU.c.lockLost), this.topicOn && (0, aU.l)("look", `pointer lock ${UU?`gained (${UU.tagName.toLowerCase()})`:"lost"} at ${WU(performance.now())} ms`)
+        }, this.onLockError = () => {
+          dU.k.change(dU.c.lockError), this.topicOn && (0, aU.l)("look", `pointer lock request failed at ${WU(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          dU.k.change("hidden" === document.visibilityState ? dU.c.hidden : dU.c.visible), this.topicOn && (0, aU.l)("look", `page ${document.visibilityState} at ${WU(performance.now())} ms`)
+        }, this.onFocus = () => {
+          dU.k.change(dU.c.focus)
+        }, this.onBlur = () => {
+          dU.k.change(dU.c.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const UU = this.tally;
+          if (this.tally = new KU, !UU.moved()) return;
+          if (this.remote && !UU.hasEvent()) {
+            const uU = performance.now();
+            if (!UU.unlooked() || uU - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = uU
+          }
+          const uU = UU.looked > 0 ? UU.dtSum / UU.looked : NaN,
+            FU = [`${UU.frames} frames (${UU.looked} looked, ${UU.idle} idle${"wasm"===dU.k.client?`, ${UU.fe} carried`:""})`, `dt avg ${WU(uU)} min ${WU(UU.dtMin)} max ${WU(UU.dtMax)}, ${UU.longFrames} long`, `${UU.events} mousemoves (max ${oU(UU.eventMax)} px, ${UU.bigEvents} big)`, `raw (${oU(UU.raw[0])}, ${oU(UU.raw[1])}) turned (${oU(UU.turned[0])}, ${oU(UU.turned[1])})`, `peak ${UU.peakRate.toFixed(2)} px/ms`, `put right ${UU.Iw}, past limit ${UU.pastLimit}, lock skips ${UU.lockSkips}`, "lock " + (document.pointerLockElement ? "ld" : "free")];
+          UU.dropped > 0 && FU.push(`${UU.dropped} doubled spike copies dropped`), UU.cameraSets > 0 && FU.push(`${UU.cameraSets} camera sets`), UU.cameraSetsLost > 0 && FU.push(`${UU.cameraSetsLost} camera set records lost`), UU.lost > 0 && FU.push(`${UU.lost} records lost`), UU.suppressed > 0 && FU.push(`${UU.suppressed} outlier lines not shown`), (0, aU.l)("look", `1s: ${FU.join("; ")}`);
+          const tU = [];
+          UU.events > 0 && tU.push(`moves by pointer: ${Array.from(UU.pointers,(UU=>{let[uU,FU]=UU;return`${uU} ${FU}`})).join(", ")}`), "wasm" === dU.k.client && tU.push(`menu ${UU.menuFrames}, frozen ${UU.frozenFrames}, lockless ${UU.locklessFrames} frames`, `moves dropped: unpointed ${UU.unpointedDrops}, menu ${UU.menuDrops}, frozen ${UU.frozenDrops}`), tU.length > 0 && (!this.remote || UU.inputWorthLogging()) && (0, aU.l)("look", `1s input: ${tU.join("; ")}`)
+        }
+      }
+      start(UU, uU) {
+        if (dU.k.start(UU, null !== document.pointerLockElement), this.takes = uU, this.topicOn) {
+          const {
+            screen: uU
+          } = window;
+          (0, aU.l)("look", `start: ${UU} client, dpr ${window.devicePixelRatio}, screen ${uU.width}x${uU.height}, pointer lock ${document.pointerLockElement?"ld":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+              capture: !0,
+              passive: !0
+            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const UU of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(UU, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, aU.k)("look", (() => dU.k.dumpText()))
+        }
+      }
+      outlier(UU) {
+        const uU = this.tally;
+        uU.outliers >= 20 ? uU.suppressed++ : (uU.outliers++, (0, aU.l)("look", UU))
+      }
+      eventOutlier(UU) {
+        const uU = this.tally;
+        uU.eventLines >= 10 ? uU.suppressed++ : (uU.eventLines++, (0, aU.l)("look", UU))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const UU = this.takes.look();
+        if (UU.length >= AU) {
+          this.counted(dU.c.stepsLost, UU[0]), this.counted(dU.c.droppedCopies, UU[1]);
+          for (let uU = AU; uU + dU.d <= UU.length; uU += dU.d) this.record(UU, uU)
+        }
+        const uU = this.takes.cameraSets();
+        if (uU.length >= tU.e) {
+          this.counted(dU.c.cameraSetsLost, uU[0]);
+          for (let UU = tU.e; UU + tU.h <= uU.length; UU += tU.h) dU.k.cameraSet(uU, UU), this.topicOn && (this.tally.cameraSets++, this.outlier(NU(uU, UU)))
+        }
+      }
+      droppedCopy() {
+        this.counted(dU.c.droppedCopies, 1)
+      }
+      counted(UU, uU) {
+        if (0 === uU) return;
+        if (dU.k.change(UU, uU), !this.topicOn) return;
+        const FU = this.tally;
+        UU === dU.c.droppedCopies ? FU.dropped += uU : UU === dU.c.stepsLost ? FU.lost += uU : FU.cameraSetsLost += uU
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
+      }
+    }
+    let LU = null;
+
+    function eU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return LU ??= new xU, LU.start(UU, uU), LU.record
     }
 
     function bU() {
-      const UU = vU(),
-        oU = function() {
-          const [UU, oU] = (0, qU.useState)(QU);
-          return (0, qU.useEffect)((() => {
-            const UU = () => {
-              oU(QU)
-            };
-            return AU.add(UU), UU(), () => {
-              AU.delete(UU)
-            }
-          }), []), UU
-        }(),
-        yU = (0, CU.h)(),
-        RU = (0, TU.l)(),
-        DU = null !== (0, nU.i)("replay"),
-        {
-          isUiHidden: VU
-        } = (0, ZU.q)(["isUiHidden"]);
-      return null === UU || oU === UU.key || yU || RU || DU || VU ? null : UU
+      var UU;
+      null === (UU = LU) || void 0 === UU || UU.endTake()
     }
 
-    function xU() {
-      const {
-        isTouchScreen: UU,
-        openEverythingMenuName: oU
-      } = (0, ZU.q)(["isTouchScreen", "openEverythingMenuName"]);
-      return !UU && null !== oU && oU !== RU.p.SHOP
-    }
-    const NU = (0, qU.memo)((function() {
-      const UU = bU(),
-        oU = xU(),
-        yU = null !== UU && !oU,
-        RU = (0, qU.useRef)(null);
-      return GU(RU, yU), yU ? (0, YU.jsx)("div", {
-        ref: RU,
-        className: "MatchReplayCardStandalone",
-        children: (0, YU.jsx)(tU, {
-          offer: UU,
-          escHint: !0,
-          close: () => {
-            HU(UU.key)
-          }
-        })
-      }) : null
-    }));
-
-    function zU() {
-      const UU = bU(),
-        oU = xU(),
-        {
-          crosshairGameView: yU
-        } = (0, ZU.q)(["crosshairGameView"]);
-      return null === UU || !oU || yU ? null : (0, YU.jsx)("div", {
-        className: "MatchReplayMenuRow",
-        children: (0, YU.jsx)(tU, {
-          offer: UU,
-          close: () => {
-            HU(UU.key)
-          }
-        })
-      })
-    }
-
-    function vU() {
-      const UU = (0, DU.g)("matchReplay");
-      return null !== UU && (0, hU.b)(UU.key) ? null : UU
-    }
-
-    function tU(UU) {
-      let {
-        offer: oU,
-        close: yU,
-        escHint: qU = !1
-      } = UU;
-      const {
-        t: RU
-      } = (0, MU.J)(), DU = (0, wU.l)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
-        isTouchScreen: nU
-      } = (0, ZU.q)(["isTouchScreen"]);
-      return (0, YU.jsxs)("div", {
-        className: "MatchReplayCard",
-        children: [null !== oU.play && (0, YU.jsxs)("div", {
-          className: "MatchReplayCardText",
-          children: [(0, YU.jsx)("div", {
-            className: "MatchReplayCardTitle SmallTextBold",
-            children: RU("postMatch:playOfTheGame", {
-              name: oU.play.name
-            })
-          }), (0, YU.jsx)("div", {
-            className: "MatchReplayCardPlay SmallTextLight",
-            children: mU(oU.play, RU)
-          })]
-        }), (0, YU.jsxs)(VU.g, {
-          className: "MatchReplayCardWatch",
-          onClick: () => {
-            (0, hU.e)(oU.key).catch(PU.g)
-          },
-          analyticsClick: {
-            id: "post_match.watch_replay"
-          },
-          touchPressOn: "pointerup",
-          children: [qU && DU && !nU && (0, YU.jsx)("div", {
-            className: "KeyboardButtonRepresentation MatchReplayCardKey",
-            children: "Esc"
-          }), (0, YU.jsx)(kU.c, {
-            name: "play"
-          }), " ", null !== oU.play ? RU("postMatch:watch") : RU("postMatch:watchMatch")]
-        }), void 0 !== yU && (0, YU.jsx)(VU.i, {
-          className: "MatchReplayCardClose",
-          onClick: yU,
-          touchPressOn: "pointerup"
-        })]
-      })
-    }
-  },
-  36603: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => pU,
-      e: () => mU,
-      h: () => MU,
-      k: () => nU,
-      m: () => PU
-    });
-    var qU = yU(68),
-      RU = yU(1567),
-      DU = yU(21);
-    let VU = !1;
-    const kU = new RU.c;
-
-    function MU() {
-      const [UU, oU] = (0, qU.useState)(VU);
-      return (0, qU.useEffect)((() => (oU(VU), kU.add(oU))), []), UU
-    }
-    const ZU = 800;
-
-    function nU(UU) {
-      return function(UU) {
-        const [oU, yU] = (0, qU.useState)((() => performance.now() >= UU));
-        return (0, qU.useEffect)((() => {
-          const oU = UU - performance.now();
-          if (oU <= 0) return void yU(!0);
-          const qU = window.setTimeout((() => {
-            yU(!0)
-          }), oU);
-          return () => {
-            window.clearTimeout(qU)
-          }
-        }), [UU]), oU
-      }(UU + ZU)
-    }
-    let TU = 0,
-      hU = 0;
-
-    function PU(UU) {
-      (0, qU.useEffect)((() => {
-        if (UU) return CU(TU + 1, hU), () => {
-          CU(TU - 1, hU)
-        }
-      }), [UU])
-    }
-
-    function pU(UU) {
-      (0, qU.useEffect)((() => {
-        if (UU) return DU.e.set({
-          isChatFoldedByPostMatch: !0
-        }), () => {
-          DU.e.set({
-            isChatFoldedByPostMatch: !1
-          })
-        }
-      }), [UU])
-    }
-
-    function mU(UU) {
-      (0, qU.useEffect)((() => {
-        if (UU) return CU(TU, hU + 1), () => {
-          CU(TU, hU - 1)
-        }
-      }), [UU])
-    }
-
-    function CU(UU, oU) {
-      TU = UU, hU = oU, DU.e.set({
-        isUiHiddenByPostMatch: UU > 0
-      });
-      const yU = UU + oU > 0;
-      yU !== VU && (VU = yU, kU.forEach((UU => {
-        UU(yU)
-      })))
-    }
-  },
-  36587: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU
-    });
-    var qU = yU(2335),
-      RU = yU(1687);
-    async function DU() {
-      if (null === qU.gameBridge.latest("connectedGame").websocketUrl) return !0;
-      return !0 === await RU.NotificationProvider.showPromptPopup({
-        title: "Leave current game and play recording?",
-        confirmText: "Yes",
-        cancelText: "No"
-      }).getResult()
-    }
-  },
-  36594: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU,
-      g: () => kU,
-      k: () => VU
-    });
-    var qU = yU(1687),
-      RU = yU(10724);
-    const DU = "Failed to load recording";
-
-    function VU(UU, oU, yU) {
-      var DU;
-      console.error(oU), qU.NotificationProvider.showAlertPopup({
-        title: UU,
-        subtitle: null !== (DU = (0, RU.l)(oU)) && void 0 !== DU ? DU : yU,
-        confirmText: "OK"
-      })
-    }
-
-    function kU(UU) {
-      VU(DU, UU, RU.d.cantOpen.text)
-    }
-  },
-  36573: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => hU,
-      e: () => TU,
-      g: () => PU
-    });
-    var qU = yU(68),
-      RU = yU(2335),
-      DU = yU(36580),
-      VU = yU(411);
-    const kU = "Someone";
-    class MU {
-      constructor(UU, oU) {
-        this.found = UU, this.scope = oU, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = UU.me, this.myTeam = null === UU.me ? void 0 : UU.teams.get(UU.me), this.subject = UU.ownRecording || "me" === oU ? UU.me : null
-      }
-      shows(UU) {
-        const {
-          me: oU,
-          myTeam: yU
-        } = this, qU = "me" === this.scope;
-        switch (UU.kind) {
-          case "kill":
-            return !qU || UU.killer === oU || UU.victim === oU;
-          case "death":
-            return !qU || UU.victim === oU;
-          case "bed":
-            return !qU || UU.breaker === oU || UU.team === yU;
-          case "feed":
-            return !qU || UU.actor === oU || UU.targetId === oU;
-          case "armour":
-            return !qU && !this.found.ownRecording || UU.player === oU;
-          case "upgrade":
-            return !qU && !this.found.ownRecording || UU.team === yU
-        }
-      }
-      marker(UU) {
-        const {
-          subject: oU
-        } = this, yU = null === oU ? void 0 : this.myTeam;
-        switch (UU.kind) {
-          case "kill": {
-            const yU = UU.streak > 0 ? ` \xb7 ${UU.streak} kill streak` : "",
-              qU = `${UU.finalKill?"Final kill: ":""}${this.name(UU.killer)} eliminated ${this.name(UU.victim,"you")}${yU}`;
-            if (UU.victim === oU) return {
-              NT: UU.NT,
-              icon: "skull",
-              tone: "bad",
-              label: qU
-            };
-            const RU = UU.finalKill ? "star" : UU.streak > 0 ? "fire" : "swords";
-            return {
-              NT: UU.NT,
-              icon: RU,
-              tone: UU.killer === oU ? "good" : "neutral",
-              label: qU
-            }
-          }
-          case "death":
-            return {
-              NT: UU.NT, icon: "skull", tone: UU.victim === oU ? "bad" : "neutral", label: `${this.name(UU.victim)} died`
-            };
-          case "bed": {
-            var qU;
-            const RU = null === UU.breaker ? null !== (qU = UU.breakerName) && void 0 !== qU ? qU : "Something" : this.name(UU.breaker),
-              DU = UU.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,VU.Z)(UU.team)} bed`,
-              kU = UU.team === yU ? "bad" : UU.breaker === oU && null !== oU ? "good" : "neutral";
-            return {
-              NT: UU.NT,
-              icon: "hammer",
-              tone: kU,
-              label: `${RU} broke ${DU}`
-            }
-          }
-          case "feed": {
-            const oU = null === UU.targetId ? UU.targetName : this.name(UU.targetId, "you"),
-              yU = null === oU ? "" : ` \u2192 ${oU}`,
-              qU = "" === UU.withItem ? "" : ` (${UU.withItem})`;
-            return {
-              NT: UU.NT,
-              icon: "flag",
-              tone: "neutral",
-              label: `${this.name(UU.actor)}${yU}${qU}`
-            }
-          }
-          case "armour":
-            return {
-              NT: UU.NT, icon: "shield", tone: UU.player === oU ? "good" : "neutral", label: `${this.name(UU.player)} got ${UU.material} armour`
-            };
-          case "upgrade": {
-            const oU = UU.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,VU.Z)(UU.team)} team`;
-            return {
-              NT: UU.NT,
-              icon: "angles-up",
-              tone: UU.team === yU ? "good" : "neutral",
-              label: `${oU} upgraded armour to ${UU.tier}`
-            }
-          }
-        }
-      }
-      name(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return UU === this.me && this.found.ownRecording ? oU : this.found.names.get(UU) || kU
-      }
-    }
-    var ZU = yU(1567);
-    const nU = new class {
-      constructor(UU, oU, yU) {
-        this.scan = UU, this.replayId = oU, this.playbackMark = yU, this.listeners = new ZU.c, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
-      }
-      async open(UU, oU) {
-        var yU, qU;
-        const RU = ++this.opens;
-        this.opening.add(RU), this.crop = null;
-        const DU = this.startScan(UU, RU);
-        try {
-          await oU()
-        } catch (ZU) {
-          var VU;
-          throw this.opening.delete(RU), null === (VU = this.scanning.get(RU)) || void 0 === VU || VU.abort(), this.showSettled(), ZU
-        }
-        this.opening.delete(RU);
-        const kU = this.replayId(),
-          MU = this.playbackMark();
-        null !== kU && RU > (null !== (yU = null === (qU = this.settled) || void 0 === qU ? void 0 : qU.open) && void 0 !== yU ? yU : this.shownOpen) && (this.settled = {
-          open: RU,
-          replayId: kU,
-          scan: DU,
-          openedMark: MU
-        }), this.showSettled()
-      }
-      noteCrop(UU, oU, yU) {
-        var qU;
-        const RU = (null === (qU = this.shown) || void 0 === qU ? void 0 : qU.replayId) === UU ? this.shown : null;
-        this.crop = RU && {
-          fromId: UU,
-          scan: RU.scan,
-          crops: [...RU.crops, {
-            start: oU,
-            end: yU
-          }]
-        }, this.noteReplayId(this.replayId())
-      }
-      noteReplayId(UU) {
-        const {
-          crop: oU
-        } = this;
-        null !== oU && null !== UU && UU !== oU.fromId && (this.crop = null, this.show(UU, oU.scan, oU.crops, null))
-      }
-      momentsFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.moments : null
-      }
-      scopeFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.scan.scope : null
-      }
-      openedMarkFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.openedMark : null
-      }
-      chooseScope(UU, oU) {
-        var yU;
-        (null === (yU = this.shown) || void 0 === yU ? void 0 : yU.replayId) === UU && (this.shown.scan.scope = oU, this.changed())
-      }
-      subscribe(UU) {
-        return this.listeners.add(UU)
-      }
-      startScan(UU, oU) {
-        const yU = {
-            found: null,
-            scope: null
-          },
-          qU = new AbortController;
-        return this.scanning.set(oU, qU), this.scan(UU, qU.signal).then((UU => {
-          var oU;
-          yU.found = UU, (null === (oU = this.shown) || void 0 === oU ? void 0 : oU.scan) === yU && this.show(this.shown.replayId, yU, this.shown.crops, this.shown.openedMark)
-        }), (UU => {
-          console.error(UU)
-        })).finally((() => {
-          this.scanning.delete(oU)
-        })), yU
-      }
-      showSettled() {
-        const {
-          settled: UU
-        } = this;
-        if (null !== UU && ![...this.opening].some((oU => oU > UU.open)) && (this.settled = null, this.replayId() === UU.replayId)) {
-          for (const [oU, yU] of this.scanning) oU < UU.open && yU.abort();
-          this.shownOpen = UU.open, this.show(UU.replayId, UU.scan, [], UU.openedMark)
-        }
-      }
-      show(UU, oU, yU, qU) {
-        const RU = oU.found && yU.reduce(((UU, oU) => function(UU, oU, yU) {
-          const qU = UU.moments.filter((UU => UU.NT >= oU && UU.NT <= yU)).map((UU => ({
-            ...UU,
-            NT: UU.NT - oU
-          })));
-          return {
-            ...UU,
-            moments: qU
-          }
-        }(UU, oU.start, oU.end)), oU.found);
-        this.shown = {
-          replayId: UU,
-          scan: oU,
-          crops: yU,
-          moments: RU,
-          openedMark: qU
-        }, this.changed()
-      }
-      changed() {
-        this.listeners.forEach((UU => {
-          UU()
-        }))
-      }
-    }((async function(UU, oU) {
-      var qU;
-      if (UU.byteLength > (null !== (qU = (0, DU.d)().maxBytes) && void 0 !== qU ? qU : 1 / 0)) return null;
-      const RU = UU.slice(),
-        VU = await yU.e(260).then((() => yU(44549)));
-      if (oU.aborted) return null;
-      const kU = new VU.default;
-      return new Promise(((UU, yU) => {
-        oU.addEventListener("abort", (() => {
-          kU.terminate(), UU(null)
-        })), kU.onmessage = oU => {
-          kU.terminate(), UU(oU.data)
-        }, kU.onerror = UU => {
-          kU.terminate(), yU(new Error(`Reading the replay's moments failed: ${UU.message}`))
-        }, kU.postMessage(RU, [RU.buffer])
-      }))
-    }), (() => {
-      var UU, oU;
-      return null !== (UU = null === (oU = RU.gameBridge.latest("replay")) || void 0 === oU ? void 0 : oU.id) && void 0 !== UU ? UU : null
-    }), (() => {
-      var UU, oU;
-      return null !== (UU = null === (oU = RU.gameBridge.latest("replayEdits")) || void 0 === oU ? void 0 : oU.playbackMark) && void 0 !== UU ? UU : null
-    }));
-
-    function TU(UU, oU) {
-      return nU.open(UU, (() => (0, DU.d)().open(UU, oU)))
-    }
-
-    function hU(UU, oU, yU) {
-      nU.noteCrop(UU, oU, yU)
-    }
-
-    function PU(UU) {
-      const [, oU] = (0, qU.useReducer)((UU => UU + 1), 0);
-      (0, qU.useEffect)((() => (oU(), nU.subscribe(oU))), []), (0, qU.useEffect)((() => {
-        nU.noteReplayId(UU)
-      }), [UU]);
-      const yU = nU.momentsFor(UU),
-        RU = nU.openedMarkFor(UU),
-        DU = nU.scopeFor(UU),
-        VU = null === yU || null === yU.me ? "all" : null !== DU && void 0 !== DU ? DU : yU.ownRecording ? "me" : "all",
-        ZU = (0, qU.useMemo)((() => null === yU ? [] : function(UU, oU) {
-          const yU = new MU(UU, null === UU.me ? "all" : oU);
-          return UU.moments.filter((UU => yU.shows(UU))).map((UU => yU.marker(UU)))
-        }(yU, VU)), [yU, VU]),
-        TU = (0, qU.useCallback)((oU => {
-          null !== UU && nU.chooseScope(UU, oU)
-        }), [UU]);
-      return (0, qU.useMemo)((() => {
-        if (null === yU || 0 === yU.moments.length) return null;
-        const UU = null === yU.me ? null : yU.ownRecording ? "Me" : yU.names.get(yU.me) || kU,
-          oU = yU.ownRecording ? null : RU;
-        return {
-          markers: ZU,
-          followed: UU,
-          scope: VU,
-          onScopeChange: TU,
-          gameMark: oU
-        }
-      }), [yU, ZU, TU, RU, VU])
-    }
-  },
-  36565: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => pU,
-      c: () => mU,
-      e: () => CU
-    });
-    var qU = yU(2335),
-      RU = yU(2367),
-      DU = yU(10718),
-      VU = yU(10724),
-      kU = yU(5533),
-      MU = yU(36573),
-      ZU = yU(36587),
-      nU = yU(36592),
-      TU = yU(1980);
-    let hU = !1;
-    const PU = new Set;
-
-    function pU(UU) {
-      return PU.has(UU)
-    }
-    async function mU(UU) {
-      await FU(await (0, DU.d)(UU))
+    function qU() {
+      var UU;
+      null === (UU = LU) || void 0 === UU || UU.droppedCopy()
     }
     async function CU(UU) {
-      if (!hU && wU(UU)) {
-        hU = !0;
-        try {
-          if (!await (0, ZU.c)() || !wU(UU)) return;
-          const yU = await (0, DU.d)(UU).catch((oU => {
-            var yU;
-            oU instanceof Error && oU.message === VU.d.matchNotKept.text && (PU.add(UU), (null === (yU = RU.d.values.matchReplay) || void 0 === yU ? void 0 : yU.key) === UU && RU.d.apply({
-              matchReplay: null
-            }));
-            throw oU
-          }));
-          if (!wU(UU)) return;
-          (0, TU.d)();
-          const {
-            pathname: qU,
-            search: kU
-          } = window.location;
-          qU.startsWith("/play/") && (0, nU.g)(qU + kU);
-          try {
-            await FU(yU)
-          } catch (oU) {
-            throw KU() && (0, nU.g)("/"), oU
+      var uU;
+      null === (uU = LU) || void 0 === uU || uU.takeRecords();
+      const {
+        clientHintsRead: tU,
+        debugDeviceLines: aU
+      } = await FU.e(38).then((() => FU(36495)));
+      await tU, dU.k.save({
+        ...UU,
+        device: aU()
+      })
+    }
+  },
+  42409: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU
+    });
+    var tU = FU(25),
+      aU = FU(1565),
+      gU = FU(2922);
+    const pU = "Reconnecting";
+    class nU {
+      constructor(UU) {
+        this.hooks = UU, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+          "visible" === document.visibilityState && this.controller.retryNow()
+        }, this.onPageHide = UU => {
+          UU.persisted || this.leave()
+        }, this.controller = new gU.k((uU => UU.reconnect(uU)), {
+          isSessionLive: () => !this.ended && UU.isLive(),
+          onPhaseChanged: UU => {
+            this.onPhaseChanged(UU)
+          },
+          onReconnected: uU => {
+            UU.onReconnected(uU)
+          },
+          onGaveUp: uU => {
+            !this.ended && UU.isLive() && UU.onGaveUp(this.sessionBased, uU)
           }
-        } finally {
-          hU = !1
-        }
+        })
+      }
+      onInitialInfo(UU, uU) {
+        this.graceMs = UU, this.sessionBased = uU
+      }
+      canHoldSeat() {
+        return this.graceMs > 0 && !this.ended
+      }
+      isResuming() {
+        return "connected" !== this.controller.phase
+      }
+      onConnectionLost(UU) {
+        this.ended || this.controller.onConnectionLost(UU, this.graceMs)
+      }
+      onResuming() {
+        this.ended || this.controller.onResuming()
+      }
+      onResumed() {
+        this.controller.stop()
+      }
+      leave() {
+        const UU = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          uU = this.controller.heldToken;
+        this.end(), UU && "" !== uU && this.hooks.releaseSeat(uU)
+      }
+      end() {
+        this.ended = !0, this.controller.stop()
+      }
+      onPhaseChanged(UU) {
+        const uU = (0, gU.v)(UU);
+        uU !== this.stopped && (this.stopped = uU, this.hooks.freeze(uU));
+        const FU = "frozen" === UU || "resuming" === UU && this.frozen;
+        FU && !this.frozen ? (0, aU.y)(pU, {
+          overridesPause: !0
+        }) : !FU && this.frozen && (0, aU.w)(pU), this.frozen = FU, this.setListening("connected" !== UU), tU.h.ao(gU.t, FU ? "frozen" : UU)
+      }
+      setListening(UU) {
+        UU !== this.listening && (this.listening = UU, UU ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
-
-    function wU(UU) {
-      var oU;
-      return (null === (oU = RU.d.values.matchReplay) || void 0 === oU ? void 0 : oU.key) === UU && KU() && !(0, kU.g)()
+  },
+  42413: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => aU
+    });
+    var tU = FU(41010);
+    class aU {
+      constructor(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = UU, this.now = uU, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var UU;
+          const uU = this.now(),
+            FU = uU - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = uU;
+          const aU = "visible" === document.visibilityState;
+          !aU || FU && this.wasVisible || (this.resumedAt = uU), this.wasVisible = aU, aU && null !== (UU = tU.c.serverSilenceExcused) && void 0 !== UU && UU.call(tU.c) ? this.lastHeardAt = uU : aU && uU - this.lastHeardAt > 12e3 && uU - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = uU(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+      }
+      heard() {
+        this.lastHeardAt = this.now()
+      }
+      dispose() {
+        clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
+      }
     }
-
-    function KU() {
+  },
+  42417: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => WU,
+      f: () => KU
+    });
+    var tU = FU(2123),
+      aU = FU(221),
+      gU = FU(2085),
+      pU = FU(2242),
+      nU = FU(1437),
+      NU = FU(147),
+      dU = FU(1345);
+    async function AU(UU, uU) {
       const {
-        websocketUrl: UU,
-        replay: oU
-      } = qU.gameBridge.latest("connectedGame");
-      return null !== UU && !oU
+        "3PSIDMCPP": FU
+      } = await (0, dU.postJsonWithMetricsCookiesAndJsonResponse)(`${nU.clientSideServerUrls.indexUrl}/index/app-attestation`, uU, {
+        retries: 0
+      }, UU.getMetricsCookies());
+      UU.setAppAttestedAuthJwt(FU)
     }
-    async function FU(UU) {
-      (0, kU.j)(!0), await (0, MU.e)(UU.bytes, UU.source), qU.gameBridge.send("setReplayPlaying", !0)
+    async function oU(UU) {
+      if ("mobileAndroid" === NU.siteUsed && await async function(UU) {
+          try {
+            return await AU(UU, {
+              trafficCode: await UU.getTrafficCode()
+            }), !0
+          } catch (uU) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", uU), !1
+          }
+        }(UU)) return !0;
+      try {
+        const {
+          token: uU
+        } = await (0, pU.c)();
+        return await AU(UU, {
+          appCheckToken: uU
+        }), !0
+      } catch (uU) {
+        return uU instanceof tU.e && "failed" === uU.code ? (console.warn("The app couldn't get an App Check token:", uU), UU.markAppAttestationTried()) : console.error("Failed to attest the app:", uU), !1
+      }
+    }
+    async function WU(UU, uU) {
+      return function(UU) {
+        return "object" === typeof UU && null !== UU && UU.code === aU.d.VpnIp.code
+      }(uU) && function(UU) {
+        return gU.appBridge.supports("appCheck") && UU.isLoggedIn() && !UU.hasTriedAppAttestation()
+      }(UU) && await oU(UU)
+    }
+    async function KU(UU, uU) {
+      try {
+        return await uU()
+      } catch (FU) {
+        if (!await WU(UU, FU)) throw FU
+      }
+      return uU()
     }
   },
-  36417: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU
+  42415: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => WU,
+      e: () => AU
     });
-    var qU = yU(5905),
-      RU = yU(5910);
+    var tU = FU(221),
+      aU = FU(2273),
+      gU = FU(1448),
+      pU = FU(10951);
+    const nU = [250, 500, 1e3, 2e3, 1250],
+      NU = 406;
 
-    function DU(UU) {
-      let {
-        children: oU,
-        showing: yU,
-        globallyUniqueKey: DU,
-        alwaysMountChildren: VU = !1,
-        doGameplayStartStopOnShow: kU = !0,
-        keepsMovement: MU = !1
-      } = UU;
-      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
+    function dU(UU) {
+      if ("object" !== typeof UU || null === UU) return !1;
+      const {
+        code: uU,
+        message: FU
+      } = UU, aU = tU.d.duplicateLobbyNameError;
+      return (uU === aU.code || uU === NU) && (FU === aU.text || FU === aU.text + tU.j)
+    }
+    async function AU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aU.e;
+      for (let aU = 0;; aU++) {
+        let pU;
+        (0, gU.r)(uU);
+        try {
+          return await UU()
+        } catch (tU) {
+          if (pU = nU[aU], void 0 === pU || !dU(tU)) throw tU
+        }
+        await FU(pU, uU)
+      }
+    }
+    const oU = new Set([tU.d.duplicateLobbyNameError.code, tU.d.lobbyCantBeCreated.code, tU.d.roomDisposedEarlyError.code, tU.d.roomDisposedLateError.code, tU.d.serverRoomLimitReached.code]);
+
+    function WU(UU) {
+      if (dU(UU)) return !0;
+      const uU = (0, pU.g)(UU);
+      return "number" === typeof uU && oU.has(uU)
     }
   },
-  36608: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => kU,
-      e: () => MU,
-      h: () => ZU,
-      l: () => nU,
-      n: () => pU
+  10942: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => dU,
+      i: () => NU
     });
-    var qU = yU(68),
-      RU = yU(4929),
-      DU = yU(3884),
-      VU = yU(28);
-    const kU = 8,
-      MU = "InGameHeaderContainer",
-      ZU = "TopRightElements";
+    var tU = FU(384);
+
+    function aU(UU) {
+      if (!UU.startsWith("{")) return UU;
+      let uU;
+      try {
+        uU = JSON.parse(UU)
+      } catch {
+        return UU
+      }
+      return function(UU) {
+        if (null === (0, tU.Le)(UU)) return !1;
+        const {
+          params: uU
+        } = UU;
+        return void 0 === uU || "object" === typeof uU && null !== uU && Object.values(uU).every((UU => "string" === typeof UU))
+      }(uU) ? uU : UU
+    }
+    var gU = FU(1424),
+      pU = FU(1498);
 
     function nU(UU) {
-      const [oU] = (0, RU.c)(), [yU, DU] = (0, qU.useState)(!1);
-      return (0, qU.useLayoutEffect)((() => {
-        if (!UU) return;
-        const oU = document.querySelector(`.${MU}`),
-          yU = document.querySelector(`.${ZU}`),
-          qU = () => {
-            const qU = UU.getBoundingClientRect(),
-              RU = oU ? oU.getBoundingClientRect().right : 0,
-              VU = yU ? yU.getBoundingClientRect().left : window.innerWidth,
-              MU = qU.left < RU + kU,
-              ZU = qU.right > VU - kU;
-            DU(MU || ZU)
-          };
-        qU();
-        const RU = new ResizeObserver(qU);
-        return RU.observe(UU), oU && RU.observe(oU), yU && RU.observe(yU), () => {
-          RU.disconnect()
-        }
-      }), [UU, oU]), yU
+      return (0, gU.x)(pU.h.get().getCurrentLanguageCode(), UU.translationKey, UU.params)
     }
-    const TU = `.InGameUi .${MU}`,
-      hU = [TU, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      PU = 1e3;
 
-    function pU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU,
-        yU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [RU, MU] = (0, qU.useState)(null);
-      return (0, qU.useLayoutEffect)((() => {
-        if (!UU) return;
-        const qU = new ResizeObserver((() => {
-          ZU()
-        }));
-        qU.observe(UU), oU && oU !== UU && qU.observe(oU);
-        let RU = [];
+    function NU(UU) {
+      const uU = aU(UU);
+      return "string" === typeof uU ? uU : nU(uU)
+    }
 
-        function ZU() {
-          var DU, VU, ZU;
-          const nU = UU.getBoundingClientRect(),
-            PU = function() {
-              const UU = hU.map((UU => document.querySelector(UU))).filter((UU => null !== UU));
-              for (const oU of UU) RU.includes(oU) || qU.observe(oU);
-              for (const oU of RU) UU.includes(oU) || qU.unobserve(oU);
-              return RU = UU, UU
-            }(),
-            pU = PU.filter((UU => {
-              const oU = UU.getBoundingClientRect();
-              return oU.width > 0 && oU.height > 0 && nU.left < oU.right + kU && nU.right > oU.left - kU
-            }));
-          if (0 === pU.length && !yU) return void MU(null);
-          const mU = PU.find((UU => UU.matches(TU))),
-            CU = Math.max(null !== (DU = null === mU || void 0 === mU ? void 0 : mU.getBoundingClientRect().bottom) && void 0 !== DU ? DU : 0, ...pU.map((UU => UU.getBoundingClientRect().bottom))),
-            wU = null !== (VU = null === oU || void 0 === oU || null === (ZU = oU.offsetParent) || void 0 === ZU ? void 0 : ZU.getBoundingClientRect().top) && void 0 !== VU ? VU : 0;
-          MU(Math.ceil(CU + kU / 2) - Math.round(wU))
+    function dU(UU) {
+      const uU = aU(UU);
+      return "string" === typeof uU ? uU : nU({
+        translationKey: "moderation:kicked",
+        params: {
+          reason: nU(uU)
         }
-        const nU = setInterval(ZU, PU);
-        ZU(), window.addEventListener("resize", ZU);
-        const pU = (0, VU.o)(DU.h, ZU);
-        return () => {
-          qU.disconnect(), clearInterval(nU), window.removeEventListener("resize", ZU), pU()
-        }
-      }), [UU, oU, yU]), RU
+      })
     }
   },
-  10718: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => mU,
-      g: () => pU,
-      i: () => PU,
-      l: () => hU
+  39794: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => WU,
+      g: () => AU,
+      k: () => KU,
+      o: () => oU
     });
-    const qU = {
-      reason: "matchNotKept"
-    };
-    const RU = "replays/m/",
-      DU = "A-Za-z0-9_",
-      VU = new RegExp(`^${RU.replace(/\//g,"\\/")}\\d{8}\\/[${DU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var kU = yU(183),
-      MU = yU(1860),
-      ZU = yU(116),
-      nU = yU(1377),
-      TU = yU(10724);
+    var tU = FU(384),
+      aU = FU(761),
+      gU = FU(768),
+      pU = FU(34);
+    const nU = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      NU = "playSessionGameNameWithVariation",
+      dU = "wasMatchmakePlayer";
 
-    function hU() {
-      const UU = ZU.currentUrl.getSearchParam(ZU.MATCH_REPLAY_PARAM);
-      return null === UU ? null : (ZU.currentUrl.removeSearchParam(ZU.MATCH_REPLAY_PARAM), function(UU) {
-        return "string" === typeof UU && VU.test(UU)
-      }(UU) ? UU : null)
+    function AU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.i;
+      (0, gU.g)(UU, nU)
     }
 
-    function PU() {
-      return ZU.currentUrl.getSearchParam(ZU.MATCH_REPLAY_PARAM)
+    function oU() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.i).setItem(dU, !0)
     }
 
-    function pU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PU();
-      if (null === oU) return UU;
-      const yU = new URL(UU, window.location.origin);
-      return yU.searchParams.set(ZU.MATCH_REPLAY_PARAM, oU), yU.pathname + yU.search + yU.hash
+    function WU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.i;
+      return (0, gU.d)(UU, nU)
     }
-    async function mU(UU) {
-      (0, TU.j)(TU.d.matchDownloading);
-      try {
-        return {
-          bytes: await MU.b.getMatchReplay(await nU.userContextManager.getCurrentUserContext(), UU),
-          source: {
-            fileName: UU.slice(UU.lastIndexOf("/") + 1)
+
+    function KU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU.i;
+      const FU = (0, gU.d)(uU, nU),
+        AU = function(UU) {
+          const uU = UU.getItem(NU);
+          return "string" !== typeof uU ? null : uU
+        }(uU),
+        oU = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.i).getItem(dU)
+        }(uU);
+      let WU;
+      return WU = null !== FU && null !== AU && (0, gU.f)(uU, nU) && function(UU, uU, FU) {
+          const aU = (0, tU.Yb)(UU),
+            gU = (0, tU.Yb)(uU),
+            pU = (0, tU.Ub)(UU),
+            nU = (0, tU.Ub)(uU);
+          return !(aU !== gU || !FU) || aU === gU && pU === nU
+        }(AU, UU, oU) ? FU : (0, aU.h)(), (0, gU.k)(uU, nU, WU), uU.setItem(NU, UU),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pU.i).removeItem(dU)
+        }(uU), WU
+    }
+  },
+  39786: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => sU,
+      c: () => GU
+    });
+    var tU = FU(1299),
+      aU = FU(229),
+      gU = FU(380),
+      pU = FU(726),
+      nU = FU(3409),
+      NU = FU(384),
+      dU = FU(1307),
+      AU = FU(755),
+      oU = FU(781),
+      WU = FU(6039),
+      KU = FU(101),
+      xU = FU(147),
+      LU = FU(2155),
+      eU = FU(121),
+      bU = FU(39794),
+      qU = FU(34),
+      CU = FU(763),
+      vU = FU(735),
+      iU = FU(39287);
+
+    function sU() {
+      var UU, uU;
+      return [...null !== (UU = navigator.languages) && void 0 !== UU ? UU : [null !== (uU = navigator.language) && void 0 !== uU ? uU : "none"], "en-gb"]
+    }
+
+    function GU(UU, uU, FU, GU, PU) {
+      const hU = (0, tU.g)(uU) ? (0, tU.o)(uU) : null,
+        EU = UU.isLoggedIn() && void 0 !== (0, aU.b)(gU.o, xU.siteUsed) ? (0, vU.e)() : null,
+        yU = {
+          cookies: (0, LU.getAllCookiesForGameNameWithVariation)(uU),
+          isMobile: (0, KU.isMobile)(),
+          isUsingCustomGameTexturePack: null !== hU && PU(hU),
+          generalCookies: {
+            joinDiscord: !!qU.g.getItem("DiscordPressed"),
+            newGo: WU.b,
+            ...UU.getMetricsCookies(),
+            trafficCode: GU,
+            compliance: KU.compliance
+          },
+          browserInfo: {
+            ua: window.navigator.userAgent,
+            name: (0, KU.getBrowserName)(),
+            version: (0, KU.getBrowserVersion)(),
+            platform: navigator.platform,
+            platformType: (0, KU.getPlatformType)(),
+            deviceType: (0, eU.d)()
+          },
+          isLoggedIn: UU.isLoggedIn(),
+          lobbyName: FU,
+          languages: sU(),
+          version: pU.c,
+          siteUsed: xU.siteUsed,
+          subsiteUsed: xU.subsiteUsed,
+          playSessionId: (0, bU.k)(uU),
+          visitSessionId: (0, CU.getVisitSessionId)(),
+          clientReason: AU.x.reason,
+          budgetBasis: (0, iU.f)(),
+          utcOffsetMinutes: (0, nU.k)(),
+          ...null !== oU.s && {
+            diagClaim: oU.s.claimId
+          },
+          ...null !== EU && {
+            webGpuLoss: EU
           }
-        }
-      } catch (yU) {
-        const UU = yU instanceof kU.b && 435 === yU.httpCode && ("object" === typeof(oU = yU.responseBody) && null !== oU && oU.reason === qU.reason) ? TU.d.matchNotKept : TU.d.matchDownloadFailed;
-        throw new Error(UU.text, {
-          cause: yU
-        })
-      } finally {
-        (0, TU.f)(TU.d.matchDownloading)
+        };
+      return null !== hU && (0, NU.Nc)(hU) ? (yU.lobbyName = (0, tU.f)(hU, (0, tU.k)(uU), FU), {
+        roomName: `classic_${dU.f}`,
+        joinOptions: yU
+      }) : {
+        roomName: uU,
+        joinOptions: yU
       }
-      var oU
     }
   },
-  36592: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => kU,
-      d: () => DU,
-      g: () => RU
+  42430: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => KU,
+      e: () => WU
     });
-    let qU = "/";
+    const tU = "ue:",
+      aU = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      gU = "[A-Za-z0-9]{1,24}",
+      pU = 15,
+      nU = new RegExp(`^${gU}$`);
+    new RegExp(`^${tU}(${[...aU,"other"].join("|")}):(?:n|k(${gU})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function RU(UU) {
-      qU = UU
+    function NU(UU, uU, FU, gU, NU) {
+      const dU = "string" === typeof UU && aU.includes(UU) ? UU : "other";
+      let AU = "n";
+      return "string" === typeof uU ? AU = nU.test(uU) ? `k${uU}` : "n" : "number" === typeof FU && Number.isInteger(FU) && FU >= 0 && FU <= pU && (AU = `b${FU}`), `${tU}${dU}:${AU}:${gU?1:0}${NU?1:0}`
     }
+    var dU = FU(2060),
+      AU = FU(2163);
+    let oU = null;
 
-    function DU() {
-      return qU
-    }
-    let VU = !1;
-    async function kU(UU, oU) {
-      if (!VU) {
-        VU = !0;
-        try {
-          const [{
-            reloadBloxd: qU
-          }, {
-            NotificationProvider: RU
-          }] = await Promise.all([Promise.resolve().then((() => yU(2105))), Promise.resolve().then((() => yU(1687)))]);
-          if (!UU || !0 === await RU.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void qU(oU)
-        } catch (qU) {
-          console.error("Leaving the replay failed", qU)
-        }
-        VU = !1
+    function WU(UU) {
+      const uU = UU instanceof Element && UU !== document.body && UU !== document.documentElement && !(0, dU.o)(UU) && !UU.closest("#root");
+      return {
+        editable: (0, AU.e)(UU),
+        outsideView: uU
       }
+    }
+
+    function KU(UU) {
+      return oU ??= function(UU) {
+        try {
+          const {
+            editable: uU,
+            outsideView: FU
+          } = WU(UU.target), tU = UU;
+          return NU(UU.type, tU.code, tU.button, uU, FU)
+        } catch {
+          return NU(null, null, null, !1, !1)
+        }
+      }(UU), oU
     }
   }
 };

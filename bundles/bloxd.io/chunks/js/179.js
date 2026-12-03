@@ -1,335 +1,335 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  10624: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => kU
+  10864: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU
     });
-    var qU = yU(21),
-      RU = yU(1440),
-      DU = yU(6486),
-      VU = yU(1548);
+    var tU = FU(22),
+      aU = FU(1424),
+      gU = FU(6617),
+      pU = FU(1548);
 
-    function kU(UU) {
+    function nU(UU) {
       let {
-        note: oU
+        note: uU
       } = UU;
       const {
-        t: yU
-      } = (0, RU.J)(), {
-        clientEscMenuOptions: kU
-      } = (0, qU.q)(["clientEscMenuOptions"]);
-      return (0, VU.jsx)(DU.d, {
-        label: yU("touchSettings:actionButtons"),
-        checked: kU.touchActionButtons,
+        t: FU
+      } = (0, aU.C)(), {
+        clientEscMenuOptions: nU
+      } = (0, tU.m)(["clientEscMenuOptions"]);
+      return (0, pU.jsx)(gU.c, {
+        label: FU("touchSettings:actionButtons"),
+        checked: nU.touchActionButtons,
         onClick: UU => {
-          qU.e.setClientEscMenuOptions({
+          tU.d.setClientEscMenuOptions({
             touchActionButtons: UU
           })
         },
-        circleInfoText: yU("touchSettings:actionButtonsInfo"),
-        note: oU
+        circleInfoText: FU("touchSettings:actionButtonsInfo"),
+        note: uU
       })
     }
   },
-  10612: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => jy,
-      e: () => By
+  10855: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => XF,
+      d: () => MF
     });
-    var qU = yU(1440),
-      RU = yU(68),
-      DU = yU(2399),
-      VU = yU(2411),
-      kU = yU(1350),
-      MU = yU.n(kU),
-      ZU = yU(1799),
-      nU = yU(21),
-      TU = yU(99),
-      hU = yU(123),
-      PU = yU(6486),
-      pU = yU(3761),
-      mU = yU(305),
-      CU = yU(2418),
-      wU = yU(2427),
-      KU = yU(10618),
-      FU = yU(10624),
-      eU = yU(390),
-      lU = yU(1548);
+    var tU = FU(1424),
+      aU = FU(55),
+      gU = FU(2371),
+      pU = FU(2383),
+      nU = FU(1331),
+      NU = FU.n(nU),
+      dU = FU(1796),
+      AU = FU(22),
+      oU = FU(101),
+      WU = FU(121),
+      KU = FU(6617),
+      xU = FU(3888),
+      LU = FU(301),
+      eU = FU(2385),
+      bU = FU(2389),
+      qU = FU(10859),
+      CU = FU(10864),
+      vU = FU(371),
+      iU = FU(1548);
     const sU = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
-    var rU = yU(1833),
-      aU = yU(10633),
-      OU = yU(3810),
-      JU = yU(3882);
-    var GU = yU(10639);
-    var YU = yU(1687),
-      QU = yU(10644),
-      AU = yU(1760),
-      HU = yU(1721),
-      bU = yU(10649);
+    var GU = FU(1833),
+      PU = FU(10871),
+      hU = FU(3934),
+      EU = FU(4001);
+    var yU = FU(10877);
+    var cU = FU(1667),
+      zU = FU(10882),
+      JU = FU(1740),
+      SU = FU(1712),
+      ZU = FU(10890);
 
-    function xU(UU) {
+    function jU(UU) {
       let {
-        className: oU,
-        keepPlace: yU
+        className: uU,
+        keepPlace: FU
       } = UU;
-      return yU ? (0, lU.jsx)("div", {
-        className: MU()(oU, "Placeholder")
+      return FU ? (0, iU.jsx)("div", {
+        className: NU()(uU, "Placeholder")
       }) : null
     }
 
-    function NU(UU) {
+    function QU(UU) {
       let {
-        id: oU,
-        elements: yU,
-        actionButtons: RU,
-        keyNames: DU,
-        className: VU,
-        keepPlace: kU,
-        onHidden: MU
+        id: uU,
+        elements: FU,
+        actionButtons: aU,
+        keyNames: gU,
+        className: pU,
+        keepPlace: nU,
+        onHidden: NU
       } = UU;
       const {
-        t: nU
-      } = (0, qU.J)();
-      if (!bU.i[oU].hide) return (0, lU.jsx)(xU, {
-        className: VU,
-        keepPlace: kU
+        t: AU
+      } = (0, tU.C)();
+      if (!ZU.i[uU].hide) return (0, iU.jsx)(jU, {
+        className: pU,
+        keepPlace: nU
       });
-      const TU = (0, OU.s)(yU, oU);
-      return (0, lU.jsx)(ZU.S, {
-        className: VU,
-        ariaLabel: nU(TU ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, bU.x)(oU, RU, nU, DU)
+      const oU = (0, hU.p)(FU, uU);
+      return (0, iU.jsx)(dU.bb, {
+        className: pU,
+        ariaLabel: AU(oU ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, ZU.z)(uU, aU, AU, gU)
         }),
-        pressed: !TU,
+        pressed: !oU,
         onClick: () => {
-          MU(oU, !TU)
+          NU(uU, !oU)
         },
-        children: (0, lU.jsx)(HU.c, {
-          name: TU ? "eye-slash" : "eye"
+        children: (0, iU.jsx)(SU.c, {
+          name: oU ? "eye-slash" : "eye"
         })
       })
     }
 
-    function zU(UU) {
+    function rU(UU) {
       let {
-        id: oU,
-        elements: yU,
-        actionButtons: RU,
-        keyNames: DU,
-        className: VU,
-        keepPlace: kU,
-        onlyWhenMoved: MU,
-        locked: nU,
-        onReset: TU
+        id: uU,
+        elements: FU,
+        actionButtons: aU,
+        keyNames: gU,
+        className: pU,
+        keepPlace: nU,
+        onlyWhenMoved: NU,
+        locked: AU,
+        onReset: oU
       } = UU;
       const {
-        t: hU
-      } = (0, qU.J)(), PU = bU.i[oU], pU = (0, OU.H)(yU[oU]);
-      return !PU.move && !PU.scale || MU && pU ? (0, lU.jsx)(xU, {
-        className: VU,
-        keepPlace: kU
-      }) : (0, lU.jsx)(ZU.S, {
-        className: VU,
-        disabled: pU || nU,
-        ariaLabel: hU("hudLayout:resetElement", {
-          name: (0, bU.x)(oU, RU, hU, DU)
+        t: WU
+      } = (0, tU.C)(), KU = ZU.i[uU], xU = (0, hU.E)(FU[uU]);
+      return !KU.move && !KU.scale || NU && xU ? (0, iU.jsx)(jU, {
+        className: pU,
+        keepPlace: nU
+      }) : (0, iU.jsx)(dU.bb, {
+        className: pU,
+        disabled: xU || AU,
+        ariaLabel: WU("hudLayout:resetElement", {
+          name: (0, ZU.z)(uU, aU, WU, gU)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: oU
+          value: uU
         },
         onClick: UU => {
-          MU && LU(UU.currentTarget), TU(oU)
+          NU && MU(UU.currentTarget), oU(uU)
         },
-        children: (0, lU.jsx)(HU.c, {
+        children: (0, iU.jsx)(SU.c, {
           name: "rotate-left"
         })
       })
     }
 
-    function vU(UU) {
+    function IU(UU) {
       let {
-        id: oU,
-        actionButtons: yU,
-        keyNames: RU,
-        className: DU,
-        keepPlace: VU,
-        locked: kU,
-        lockable: MU,
-        onLocked: nU
+        id: uU,
+        actionButtons: FU,
+        keyNames: aU,
+        className: gU,
+        keepPlace: pU,
+        locked: nU,
+        lockable: NU,
+        onLocked: AU
       } = UU;
       const {
-        t: TU
-      } = (0, qU.J)();
-      return MU || kU ? (0, lU.jsx)(ZU.S, {
-        className: DU,
-        ariaLabel: TU(kU ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, bU.x)(oU, yU, TU, RU)
+        t: oU
+      } = (0, tU.C)();
+      return NU || nU ? (0, iU.jsx)(dU.bb, {
+        className: gU,
+        ariaLabel: oU(nU ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, ZU.z)(uU, FU, oU, aU)
         }),
-        pressed: kU,
-        active: kU,
+        pressed: nU,
+        active: nU,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${kU?"unlock":"lock"}:${oU}`
+          value: `${nU?"unlock":"lock"}:${uU}`
         },
         onClick: () => {
-          nU(oU, !kU)
+          AU(uU, !nU)
         },
-        children: (0, lU.jsx)(HU.c, {
-          name: kU ? "lock" : "lock-open"
+        children: (0, iU.jsx)(SU.c, {
+          name: nU ? "lock" : "lock-open"
         })
-      }) : (0, lU.jsx)(xU, {
-        className: DU,
-        keepPlace: VU
+      }) : (0, iU.jsx)(jU, {
+        className: gU,
+        keepPlace: pU
       })
     }
 
-    function tU(UU) {
+    function kU(UU) {
       let {
-        className: oU,
-        open: yU,
-        name: RU,
-        onToggle: DU
+        className: uU,
+        open: FU,
+        name: aU,
+        onToggle: gU
       } = UU;
       const {
-        t: VU
-      } = (0, qU.J)();
-      return (0, lU.jsx)(ZU.S, {
-        className: oU,
-        ariaLabel: VU(yU ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: RU
+        t: pU
+      } = (0, tU.C)();
+      return (0, iU.jsx)(dU.bb, {
+        className: uU,
+        ariaLabel: pU(FU ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: aU
         }),
-        pressed: yU,
+        pressed: FU,
         analyticsClick: {
           id: "hud_layout.children",
-          value: yU ? "close" : "open"
+          value: FU ? "close" : "open"
         },
         onClick: () => {
-          DU(!yU)
+          gU(!FU)
         },
-        children: (0, lU.jsx)(HU.c, {
-          name: yU ? "angle-up" : "angle-down"
+        children: (0, iU.jsx)(SU.c, {
+          name: FU ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function gU(UU, oU) {
-      var yU;
-      UU.contains(document.activeElement) && oU.focus({
+    function BU(UU, uU) {
+      var FU;
+      UU.contains(document.activeElement) && uU.focus({
         preventScroll: !0
-      }), null === (yU = (0, AU.g)()) || void 0 === yU || yU.handOverPadFocus(UU, oU)
+      }), null === (FU = (0, JU.h)()) || void 0 === FU || FU.handOverPadFocus(UU, uU)
     }
 
-    function LU(UU) {
-      const oU = UU.closest("[data-hud-row]"),
-        yU = null === oU || void 0 === oU ? void 0 : oU.querySelector(".HudElementRowName");
-      return !(!oU || !yU) && (gU(oU, yU), !0)
+    function MU(UU) {
+      const uU = UU.closest("[data-hud-row]"),
+        FU = null === uU || void 0 === uU ? void 0 : uU.querySelector(".HudElementRowName");
+      return !(!uU || !FU) && (BU(uU, FU), !0)
     }
-    const IU = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const XU = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function BU(UU, oU) {
-      return "joystick" === UU && !oU
+    function RU(UU, uU) {
+      return "joystick" === UU && !uU
     }
 
-    function jU() {
+    function fU() {
       const {
         t: UU
-      } = (0, qU.J)();
-      return (0, lU.jsx)(ZU.S, {
+      } = (0, tU.C)();
+      return (0, iU.jsx)(dU.bb, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
         onClick: UU => {
-          const oU = UU.currentTarget;
-          if (!LU(oU)) {
+          const uU = UU.currentTarget;
+          if (!MU(uU)) {
             const UU = function(UU) {
-              var oU, yU;
-              const qU = [UU.previousElementSibling, UU.nextElementSibling].find((UU => UU instanceof HTMLElement && UU.matches(IU)));
-              return null !== (oU = null !== qU && void 0 !== qU ? qU : null === (yU = UU.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === yU ? void 0 : yU.querySelector(`:is(${IU}):not(.HudFixJoystickButton)`)) && void 0 !== oU ? oU : null
-            }(oU);
-            UU && gU(oU, UU)
+              var uU, FU;
+              const tU = [UU.previousElementSibling, UU.nextElementSibling].find((UU => UU instanceof HTMLElement && UU.matches(XU)));
+              return null !== (uU = null !== tU && void 0 !== tU ? tU : null === (FU = UU.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === FU ? void 0 : FU.querySelector(`:is(${XU}):not(.HudFixJoystickButton)`)) && void 0 !== uU ? uU : null
+            }(uU);
+            UU && BU(uU, UU)
           }
-          nU.e.setClientEscMenuOptions({
+          AU.d.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
         children: UU("hudLayout:fixJoystick")
       })
     }
-    var SU = yU(76),
-      dU = yU(1532),
-      uU = yU(4929),
-      XU = yU(4404),
-      EU = yU(10658),
-      WU = yU(10660),
-      cU = yU(3867),
-      iU = yU(3884),
-      fU = yU(5001),
-      Uo = yU(411),
-      oo = yU(10664);
-    const yo = UU => ({
-      [bU.g]: UU
+    var lU = FU(76),
+      OU = FU(1530),
+      TU = FU(5075),
+      HU = FU(4527),
+      mU = FU(10896),
+      wU = FU(10898),
+      YU = FU(3989),
+      VU = FU(4003),
+      DU = FU(5144),
+      Uu = FU(384),
+      uu = FU(10907);
+    const Fu = UU => ({
+      [ZU.f]: UU
     });
 
-    function qo(UU) {
+    function tu(UU) {
       let {
-        id: oU,
-        slot: yU,
-        icon: qU,
-        label: DU,
-        hidden: VU,
-        className: kU,
-        face: ZU
+        id: uU,
+        slot: FU,
+        icon: tU,
+        label: gU,
+        hidden: pU,
+        className: nU,
+        face: dU
       } = UU;
-      const nU = (0, RU.useRef)(null);
-      return (0, RU.useLayoutEffect)((() => {
-        ZU && nU.current && (0, oo.k)(nU.current, ZU)
-      }), [ZU]), (0, lU.jsxs)("div", {
-        className: MU()("TouchKeyHit", `TouchSlot${yU}`, kU, {
-          HudPreviewGhost: VU.has(oU)
+      const AU = (0, aU.useRef)(null);
+      return (0, aU.useLayoutEffect)((() => {
+        dU && AU.current && (0, uu.r)(AU.current, dU)
+      }), [dU]), (0, iU.jsxs)("div", {
+        className: NU()("TouchKeyHit", `TouchSlot${FU}`, nU, {
+          HudPreviewGhost: pU.has(uU)
         }),
-        ...yo(oU),
-        children: [ZU && (0, lU.jsx)("div", {
-          ref: nU,
-          className: MU()("TouchKey", {
-            Labelled: ZU.classList.contains("Labelled")
+        ...Fu(uU),
+        children: [dU && (0, iU.jsx)("div", {
+          ref: AU,
+          className: NU()("TouchKey", {
+            Labelled: dU.classList.contains("Labelled")
           })
-        }), !ZU && (0, lU.jsxs)("div", {
-          className: MU()("TouchKey", {
-            Labelled: void 0 !== DU
+        }), !dU && (0, iU.jsxs)("div", {
+          className: NU()("TouchKey", {
+            Labelled: void 0 !== gU
           }),
-          children: [qU && (0, lU.jsx)(HU.c, {
-            name: qU
-          }), void 0 !== DU && (0, lU.jsx)("span", {
+          children: [tU && (0, iU.jsx)(SU.c, {
+            name: tU
+          }), void 0 !== gU && (0, iU.jsx)("span", {
             className: "TouchKeyLabel",
-            children: DU
+            children: gU
           })]
         })]
       })
     }
 
-    function Ro(UU) {
+    function au(UU) {
       let {
-        item: oU,
-        selected: yU
+        item: uU,
+        selected: FU
       } = UU;
-      const qU = (0, RU.useRef)(null);
-      return (0, RU.useLayoutEffect)((() => {
-        qU.current && (0, oo.k)(qU.current, oU)
-      }), [oU]), (0, lU.jsx)("div", {
-        ref: qU,
-        className: MU()("InvenItem", {
-          Selected: yU
+      const tU = (0, aU.useRef)(null);
+      return (0, aU.useLayoutEffect)((() => {
+        tU.current && (0, uu.r)(tU.current, uU)
+      }), [uU]), (0, iU.jsx)("div", {
+        ref: tU,
+        className: NU()("InvenItem", {
+          Selected: FU
         })
       })
     }
-    const Do = {
+    const gu = {
         emotes: "face-smile",
         perspective: "video",
         scoreboard: "list",
@@ -338,173 +338,173 @@ export const modules = {
         invite: "user-plus",
         settings: "gear"
       },
-      Vo = UU => void 0 === UU ? {} : {
+      pu = UU => void 0 === UU ? {} : {
         style: {
           "--parked": UU
         }
       };
 
-    function ko(UU) {
+    function nu(UU) {
       let {
-        id: oU,
-        hidden: yU,
-        parked: qU,
-        unslotted: RU = !1
+        id: uU,
+        hidden: FU,
+        parked: tU,
+        unslotted: aU = !1
       } = UU;
-      return (0, lU.jsx)("div", {
-        className: MU()("TopRightIcon", iU.o[oU], {
-          HudPreviewGhost: yU.has(oU),
-          [cU.b]: void 0 !== qU,
-          [cU.c]: RU
+      return (0, iU.jsx)("div", {
+        className: NU()("TopRightIcon", VU.m[uU], {
+          HudPreviewGhost: FU.has(uU),
+          [YU.e]: void 0 !== tU,
+          [YU.f]: aU
         }),
-        ...Vo(qU),
-        children: (0, lU.jsx)("div", {
+        ...pu(tU),
+        children: (0, iU.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...yo(oU),
-          children: (0, lU.jsx)("div", {
+          ...Fu(uU),
+          children: (0, iU.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, lU.jsx)(HU.c, {
-              name: Do[oU]
+            children: (0, iU.jsx)(SU.c, {
+              name: gu[uU]
             })
           })
         })
       })
     }
 
-    function Mo(UU) {
+    function Nu(UU) {
       let {
-        portraitPhone: oU,
-        icons: yU,
-        pinnedIcons: qU,
-        hidden: DU,
-        moved: VU,
-        trayState: kU
+        portraitPhone: uU,
+        icons: FU,
+        pinnedIcons: tU,
+        hidden: gU,
+        moved: pU,
+        trayState: nU
       } = UU;
-      const ZU = oU ? (0, cU.I)(yU) : [],
-        nU = yU.filter((UU => "settings" === UU)),
-        TU = yU.filter((UU => "settings" !== UU && !ZU.includes(UU))).reverse(),
-        hU = ZU.length > 0 && "gone" === kU,
-        PU = [...nU, ...hU ? ["tray"] : [], ...TU].filter((UU => "tray" === UU || DU.has(UU) && !VU.has(UU))),
-        pU = UU => {
-          const oU = PU.indexOf(UU);
-          return oU < 0 ? void 0 : oU
+      const dU = uU ? (0, YU.E)(FU) : [],
+        AU = FU.filter((UU => "settings" === UU)),
+        oU = FU.filter((UU => "settings" !== UU && !dU.includes(UU))).reverse(),
+        WU = dU.length > 0 && "gone" === nU,
+        KU = [...AU, ...WU ? ["tray"] : [], ...oU].filter((UU => "tray" === UU || gU.has(UU) && !pU.has(UU))),
+        xU = UU => {
+          const uU = KU.indexOf(UU);
+          return uU < 0 ? void 0 : uU
         },
-        mU = (UU, oU) => (0, lU.jsx)(ko, {
+        LU = (UU, uU) => (0, iU.jsx)(nu, {
           id: UU,
-          hidden: DU,
-          parked: oU ? pU(UU) : void 0,
-          unslotted: oU && DU.has(UU) && VU.has(UU)
+          hidden: gU,
+          parked: uU ? xU(UU) : void 0,
+          unslotted: uU && gU.has(UU) && pU.has(UU)
         }, UU);
-      return (0, lU.jsxs)("div", {
-        className: MU()("TopRightIcons TouchInGame", {
-          Column: oU
+      return (0, iU.jsxs)("div", {
+        className: NU()("TopRightIcons TouchInGame", {
+          Column: uU
         }),
-        children: [nU.map((UU => mU(UU, !0))), ZU.length > 0 && (0, lU.jsxs)("div", {
-          className: MU()("TopRightIcon TopRightTrayToggle Open", {
-            [cU.b]: hU
+        children: [AU.map((UU => LU(UU, !0))), dU.length > 0 && (0, iU.jsxs)("div", {
+          className: NU()("TopRightIcon TopRightTrayToggle Open", {
+            [YU.e]: WU
           }),
-          ...Vo(pU("tray")),
-          children: [(0, lU.jsx)("div", {
-            className: MU()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== kU
+          ...pu(xU("tray")),
+          children: [(0, iU.jsx)("div", {
+            className: NU()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== nU
             }),
-            children: (0, lU.jsx)("div", {
+            children: (0, iU.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, lU.jsx)(HU.c, {
+              children: (0, iU.jsx)(SU.c, {
                 name: "ellipsis"
               })
             })
-          }), (0, lU.jsx)("div", {
+          }), (0, iU.jsx)("div", {
             className: "TopRightTray",
-            children: ZU.map((UU => mU(UU, !1)))
+            children: dU.map((UU => LU(UU, !1)))
           })]
-        }), TU.map((UU => (0, lU.jsxs)(RU.Fragment, {
-          children: ["perspective" === UU && null !== qU.rightOfCamera && (0, lU.jsx)(Zo, {
-            icon: qU.rightOfCamera
-          }), mU(UU, !0)]
-        }, UU))), null !== qU.leftEnd && (0, lU.jsx)(Zo, {
-          icon: qU.leftEnd
+        }), oU.map((UU => (0, iU.jsxs)(aU.Fragment, {
+          children: ["perspective" === UU && null !== tU.rightOfCamera && (0, iU.jsx)(du, {
+            icon: tU.rightOfCamera
+          }), LU(UU, !0)]
+        }, UU))), null !== tU.leftEnd && (0, iU.jsx)(du, {
+          icon: tU.leftEnd
         })]
       })
     }
 
-    function Zo(UU) {
+    function du(UU) {
       let {
-        icon: oU
+        icon: uU
       } = UU;
-      return (0, lU.jsx)("div", {
+      return (0, iU.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, lU.jsx)("div", {
+        children: (0, iU.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, lU.jsx)("div", {
+          children: (0, iU.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, lU.jsx)(HU.c, {
-              name: oU
+            children: (0, iU.jsx)(SU.c, {
+              name: uU
             })
           })
         })
       })
     }
 
-    function no(UU) {
+    function Au(UU) {
       let {
-        next: oU,
-        hidden: yU
+        next: uU,
+        hidden: FU
       } = UU;
-      return (0, lU.jsx)("div", {
-        className: MU()("HotBarArrow", oU ? "Next" : "Previous", {
-          HudPreviewGhost: yU
+      return (0, iU.jsx)("div", {
+        className: NU()("HotBarArrow", uU ? "Next" : "Previous", {
+          HudPreviewGhost: FU
         }),
-        ...yo("arrows"),
-        children: (0, lU.jsx)("div", {
+        ...Fu("arrows"),
+        children: (0, iU.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, lU.jsx)("div", {
+          children: (0, iU.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, lU.jsx)(HU.c, {
-              name: oU ? "caret-right" : "caret-left"
+            children: (0, iU.jsx)(SU.c, {
+              name: uU ? "caret-right" : "caret-left"
             })
           })
         })
       })
     }
 
-    function To() {
-      return (0, lU.jsx)("div", {
+    function ou() {
+      return (0, iU.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, lU.jsx)("div", {
+        children: (0, iU.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, lU.jsx)("div", {
+          children: (0, iU.jsx)("div", {
             className: "SocialBar",
-            children: (0, lU.jsx)("div", {
+            children: (0, iU.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, lU.jsx)("div", {
+              children: (0, iU.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, lU.jsxs)("div", {
+                children: (0, iU.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, lU.jsxs)("div", {
+                  children: [(0, iU.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, lU.jsx)("div", {
+                    children: [(0, iU.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, lU.jsx)("div", {
+                    }), (0, iU.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, lU.jsx)(HU.c, {
+                      children: (0, iU.jsx)(SU.c, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, lU.jsx)("div", {
+                  }), (0, iU.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, lU.jsx)("div", {
+                    children: (0, iU.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, lU.jsxs)("div", {
+                  }), (0, iU.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, lU.jsx)("div", {
+                    children: [(0, iU.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, lU.jsx)("div", {
+                    }), (0, iU.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, lU.jsx)(HU.c, {
+                      children: (0, iU.jsx)(SU.c, {
                         name: "user"
                       })
                     })]
@@ -516,7 +516,7 @@ export const modules = {
         })
       })
     }
-    const ho = [{
+    const Wu = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -533,59 +533,59 @@ export const modules = {
       leftMs: null
     }];
 
-    function Po(UU) {
+    function Ku(UU) {
       let {
-        ghost: oU
+        ghost: uU
       } = UU;
       const {
-        t: yU
-      } = (0, qU.J)();
-      return (0, lU.jsx)("div", {
-        className: MU()("EffectInfosWrapper", {
-          HudPreviewGhost: oU
+        t: FU
+      } = (0, tU.C)();
+      return (0, iU.jsx)("div", {
+        className: NU()("EffectInfosWrapper", {
+          HudPreviewGhost: uU
         }),
-        ...yo("effects"),
-        children: ho.map((UU => {
+        ...Fu("effects"),
+        children: Wu.map((UU => {
           let {
-            icon: oU,
-            labelKey: qU,
-            level: RU,
-            leftMs: DU
+            icon: uU,
+            labelKey: tU,
+            level: aU,
+            leftMs: gU
           } = UU;
-          return (0, lU.jsxs)("div", {
+          return (0, iU.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, lU.jsx)("span", {
+            children: [(0, iU.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, lU.jsx)(HU.c, {
-                name: oU
+              children: (0, iU.jsx)(SU.c, {
+                name: uU
               })
-            }), (0, lU.jsxs)("div", {
-              className: MU()("EffectInfoRightSide", {
-                Untimed: null === DU
+            }), (0, iU.jsxs)("div", {
+              className: NU()("EffectInfoRightSide", {
+                Untimed: null === gU
               }),
-              children: [(0, lU.jsxs)("div", {
+              children: [(0, iU.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, lU.jsx)("div", {
+                children: [(0, iU.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: yU(qU)
-                }), RU > 1 && (0, lU.jsx)("div", {
+                  children: FU(tU)
+                }), aU > 1 && (0, iU.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, Uo.ab)(RU)
+                  children: (0, Uu.P)(aU)
                 })]
-              }), null !== DU && (0, lU.jsx)("div", {
+              }), null !== gU && (0, iU.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, Uo.yb)(DU)
+                children: (0, Uu.db)(gU)
               })]
             })]
-          }, qU)
+          }, tU)
         }))
       })
     }
-    const po = {
+    const xu = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      mo = {
+      Lu = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -595,8 +595,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      Co = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      wo = {
+      eu = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      bu = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -604,83 +604,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function Ko(UU) {
+    function qu(UU) {
       let {
-        presence: oU,
-        portraitPhone: yU,
-        hidden: RU,
-        actionButtons: DU,
-        joystickFixed: VU,
-        keysAbove: kU,
-        auraBar: ZU,
-        trayState: nU,
-        moved: hU
+        presence: uU,
+        portraitPhone: FU,
+        hidden: aU,
+        actionButtons: gU,
+        joystickFixed: pU,
+        keysAbove: nU,
+        auraBar: dU,
+        trayState: AU,
+        moved: WU
       } = UU;
       const {
-        t: PU
-      } = (0, qU.J)(), {
-        faces: pU,
-        items: mU
-      } = oU, CU = UU => ({
-        HudPreviewGhost: (0, bU.H)(UU).some((UU => RU.has(UU)))
+        t: KU
+      } = (0, tU.C)(), {
+        faces: xU,
+        items: LU
+      } = uU, eU = UU => ({
+        HudPreviewGhost: (0, ZU.H)(UU).some((UU => aU.has(UU)))
       });
-      return (0, lU.jsxs)("div", {
+      return (0, iU.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, lU.jsx)("div", {
+        children: [(0, iU.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, lU.jsxs)("div", {
+          children: (0, iU.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, lU.jsx)("div", {
+            children: [(0, iU.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, lU.jsx)("div", {
+            }), (0, iU.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, lU.jsx)("div", {
+            }), (0, iU.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: PU("hudLayout:previewGameName")
+              children: KU("hudLayout:previewGameName")
             })]
           })
-        }), (0, lU.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, lU.jsx)("div", {
+          children: (0, iU.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, lU.jsxs)("div", {
+            children: (0, iU.jsxs)("div", {
               className: "Chat",
-              children: [(0, lU.jsx)("div", {
+              children: [(0, iU.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [PU("hudLayout:previewChatLine"), PU("hudLayout:previewChatJoined", {
+                children: [KU("hudLayout:previewChatLine"), KU("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), PU("hudLayout:previewChatJoined", {
+                }), KU("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((UU => (0, lU.jsx)("div", {
+                })].map((UU => (0, iU.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, lU.jsx)("div", {
+                  children: (0, iU.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, lU.jsx)("div", {
+                    children: (0, iU.jsx)("div", {
                       className: "IndividualText",
                       children: UU
                     })
                   })
                 }, UU)))
-              }), (0, lU.jsxs)("div", {
+              }), (0, iU.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, lU.jsx)("button", {
+                children: [(0, iU.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: MU()("ChatIconWrapper SmallTextLight", CU("chat")),
-                  ...yo("chat"),
-                  children: (0, lU.jsx)(HU.c, {
+                  className: NU()("ChatIconWrapper SmallTextLight", eU("chat")),
+                  ...Fu("chat"),
+                  children: (0, iU.jsx)(SU.c, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, lU.jsx)("div", {
+                }), (0, iU.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, lU.jsx)("button", {
+                  children: (0, iU.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: MU()("QuickChatIconWrapper SmallTextLight", CU("quickChat")),
-                    ...yo("quickChat"),
-                    children: (0, lU.jsx)(HU.c, {
+                    className: NU()("QuickChatIconWrapper SmallTextLight", eU("quickChat")),
+                    ...Fu("quickChat"),
+                    children: (0, iU.jsx)(SU.c, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -689,263 +689,263 @@ export const modules = {
               })]
             })
           })
-        }), (0, lU.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, lU.jsxs)("div", {
+          children: (0, iU.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, lU.jsx)("div", {
+            children: [(0, iU.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, lU.jsx)("div", {
+              children: (0, iU.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...yo("menu"),
-                children: (0, lU.jsx)(Mo, {
-                  portraitPhone: yU,
-                  icons: oU.rowIcons,
-                  pinnedIcons: oU.pinnedIcons,
-                  hidden: RU,
-                  trayState: nU,
-                  moved: hU
+                ...Fu("menu"),
+                children: (0, iU.jsx)(Nu, {
+                  portraitPhone: FU,
+                  icons: uU.rowIcons,
+                  pinnedIcons: uU.pinnedIcons,
+                  hidden: aU,
+                  trayState: AU,
+                  moved: WU
                 })
               })
-            }), TU.featureFlags.useSocialFeatures && (0, lU.jsx)("div", {
+            }), oU.featureFlags.useSocialFeatures && (0, iU.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, lU.jsx)(To, {})
+              children: (0, iU.jsx)(ou, {})
             })]
           })
-        }), (0, lU.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, lU.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, lU.jsxs)("div", {
+          children: (0, iU.jsxs)("div", {
             className: "TouchInteractKey",
-            ...yo("interact"),
-            children: [(0, lU.jsx)("div", {
+            ...Fu("interact"),
+            children: [(0, iU.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, lU.jsx)(HU.c, {
+              children: (0, iU.jsx)(SU.c, {
                 name: "hand-back-point-up"
               })
-            }), (0, lU.jsx)("div", {
-              children: PU("hudLayout:previewInteract")
+            }), (0, iU.jsx)("div", {
+              children: KU("hudLayout:previewInteract")
             })]
           })
-        }), (0, lU.jsx)("div", {
+        }), (0, iU.jsx)("div", {
           className: "BottomCentre",
-          children: (0, lU.jsxs)("div", {
+          children: (0, iU.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, lU.jsx)("div", {
+            children: [(0, iU.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, lU.jsx)(Po, {
-                ghost: RU.has("effects")
+              children: (0, iU.jsx)(Ku, {
+                ghost: aU.has("effects")
               })
-            }), (0, lU.jsxs)("div", {
+            }), (0, iU.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, lU.jsx)("div", {
+              children: [(0, iU.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...yo("hotbar"),
-                children: (0, lU.jsx)("div", {
+                ...Fu("hotbar"),
+                children: (0, iU.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, lU.jsxs)("div", {
+                  children: (0, iU.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, lU.jsx)("div", {
+                    children: [(0, iU.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, lU.jsxs)("div", {
+                    }), (0, iU.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, lU.jsx)(HU.c, {
+                      children: [(0, iU.jsx)(SU.c, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), ZU && (0, lU.jsxs)("div", {
+              }), dU && (0, iU.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, lU.jsxs)("div", {
+                children: [(0, iU.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, lU.jsx)("img", {
+                  children: [(0, iU.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, fU.e)("glint"),
+                    src: (0, DU.h)("glint"),
                     alt: ""
-                  }), (0, lU.jsx)("div", {
+                  }), (0, iU.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, lU.jsx)("div", {
+                }), (0, iU.jsx)("div", {
                   className: "AuraBar",
-                  children: (0, lU.jsx)("div", {
+                  children: (0, iU.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, lU.jsx)("div", {
+              }), (0, iU.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, lU.jsx)("div", {
-                  className: MU()("HotBarContainer Touch", {
-                    KeysAbove: kU
+                children: (0, iU.jsx)("div", {
+                  className: NU()("HotBarContainer Touch", {
+                    KeysAbove: nU
                   }),
-                  children: (0, lU.jsxs)("div", {
+                  children: (0, iU.jsxs)("div", {
                     className: "HotBar",
-                    ...yo("hotbar"),
-                    children: [(0, lU.jsxs)("div", {
-                      className: MU()("TouchInventoryKeys", {
-                        NoAuraBar: !ZU
+                    ...Fu("hotbar"),
+                    children: [(0, iU.jsxs)("div", {
+                      className: NU()("TouchInventoryKeys", {
+                        NoAuraBar: !dU
                       }),
-                      children: [(0, lU.jsx)("div", {
-                        className: MU()("TouchInventoryKey ShopKey", CU("shop"), {
-                          Hidden: !oU.shop
+                      children: [(0, iU.jsx)("div", {
+                        className: NU()("TouchInventoryKey ShopKey", eU("shop"), {
+                          Hidden: !uU.shop
                         }),
-                        ...yo("shop"),
-                        children: (0, lU.jsx)("div", {
+                        ...Fu("shop"),
+                        children: (0, iU.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, lU.jsx)("div", {
+                          children: (0, iU.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, lU.jsx)(HU.c, {
+                            children: (0, iU.jsx)(SU.c, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, lU.jsx)("div", {
-                        className: MU()("TouchInventoryKey BagKey", CU("bag"), {
-                          Hidden: !oU.bag
+                      }), (0, iU.jsx)("div", {
+                        className: NU()("TouchInventoryKey BagKey", eU("bag"), {
+                          Hidden: !uU.bag
                         }),
-                        ...yo("bag"),
-                        children: (0, lU.jsx)("div", {
+                        ...Fu("bag"),
+                        children: (0, iU.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, lU.jsx)("div", {
+                          children: (0, iU.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, lU.jsx)(HU.c, {
+                            children: (0, iU.jsx)(SU.c, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, lU.jsx)(no, {
+                    }), (0, iU.jsx)(Au, {
                       next: !1,
-                      hidden: RU.has("arrows")
-                    }), (0, lU.jsxs)("div", {
+                      hidden: aU.has("arrows")
+                    }), (0, iU.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== mU && mU.map(((UU, oU) => (0, lU.jsx)(Ro, {
+                      children: [null !== LU && LU.map(((UU, uU) => (0, iU.jsx)(au, {
                         item: UU,
                         selected: UU.classList.contains("Selected")
-                      }, oU))), null === mU && Co.map((UU => {
-                        const oU = wo[UU];
-                        return (0, lU.jsx)("div", {
-                          className: MU()("InvenItem", {
+                      }, uU))), null === LU && eu.map((UU => {
+                        const uU = bu[UU];
+                        return (0, iU.jsx)("div", {
+                          className: NU()("InvenItem", {
                             Selected: 0 === UU
                           }),
-                          children: oU && (0, lU.jsx)("div", {
+                          children: uU && (0, iU.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, lU.jsx)(HU.c, {
-                              name: oU
+                            children: (0, iU.jsx)(SU.c, {
+                              name: uU
                             })
                           })
                         }, UU)
                       }))]
-                    }), (0, lU.jsx)(no, {
+                    }), (0, iU.jsx)(Au, {
                       next: !0,
-                      hidden: RU.has("arrows")
+                      hidden: aU.has("arrows")
                     })]
                   })
                 })
               })]
-            }), (0, lU.jsx)("div", {
+            }), (0, iU.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, lU.jsxs)("div", {
+              children: (0, iU.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== pU && oo.h.map((UU => {
-                  const oU = pU[UU];
-                  return oU && (0, lU.jsx)(qo, {
-                    id: oo.g[UU],
+                children: [null !== xU && uu.j.map((UU => {
+                  const uU = xU[UU];
+                  return uU && (0, iU.jsx)(tu, {
+                    id: uu.h[UU],
                     slot: UU,
-                    face: oU,
-                    className: po[UU],
-                    hidden: RU
+                    face: uU,
+                    className: xu[UU],
+                    hidden: aU
                   }, UU)
-                })), (0, oo.r)(oU, DU).map((UU => (0, lU.jsx)(qo, {
-                  id: oo.g[UU],
+                })), (0, uu.z)(uU, gU).map((UU => (0, iU.jsx)(tu, {
+                  id: uu.h[UU],
                   slot: UU,
-                  icon: mo[UU].icon,
-                  label: PU(mo[UU].labelKey),
+                  icon: Lu[UU].icon,
+                  label: KU(Lu[UU].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: RU
-                }, UU))), null === pU && (0, lU.jsxs)(lU.Fragment, {
-                  children: [(0, lU.jsx)(qo, {
+                  hidden: aU
+                }, UU))), null === xU && (0, iU.jsxs)(iU.Fragment, {
+                  children: [(0, iU.jsx)(tu, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: RU
-                  }), (0, lU.jsx)(qo, {
+                    hidden: aU
+                  }), (0, iU.jsx)(tu, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: RU
-                  }), DU && (0, lU.jsxs)(lU.Fragment, {
-                    children: [(0, lU.jsx)(qo, {
+                    hidden: aU
+                  }), gU && (0, iU.jsxs)(iU.Fragment, {
+                    children: [(0, iU.jsx)(tu, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: RU
-                    }), (0, lU.jsx)(qo, {
+                      hidden: aU
+                    }), (0, iU.jsx)(tu, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: RU
+                      hidden: aU
                     })]
-                  }), (0, oo.j)(DU).map((UU => (0, lU.jsx)(qo, {
-                    id: oo.g[UU],
+                  }), (0, uu.n)(gU).map((UU => (0, iU.jsx)(tu, {
+                    id: uu.h[UU],
                     slot: UU,
-                    icon: mo[UU].icon,
-                    label: PU(mo[UU].labelKey),
-                    hidden: RU
-                  }, UU))), (0, lU.jsx)(qo, {
+                    icon: Lu[UU].icon,
+                    label: KU(Lu[UU].labelKey),
+                    hidden: aU
+                  }, UU))), (0, iU.jsx)(tu, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: RU
-                  }), (0, lU.jsx)(qo, {
+                    hidden: aU
+                  }), (0, iU.jsx)(tu, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: RU
-                  }), (0, lU.jsx)(qo, {
+                    hidden: aU
+                  }), (0, iU.jsx)(tu, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: RU
+                    hidden: aU
                   })]
                 })]
               })
             })]
           })
-        }), (0, lU.jsxs)("div", {
+        }), (0, iU.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, lU.jsxs)("div", {
-              className: MU()("Joystick Resting HudPreviewJoystick", {
-                Floating: !VU
+            children: (0, iU.jsxs)("div", {
+              className: NU()("Joystick Resting HudPreviewJoystick", {
+                Floating: !pU
               }),
-              ...yo("joystick"),
-              children: [(0, lU.jsx)("div", {
+              ...Fu("joystick"),
+              children: [(0, iU.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, lU.jsx)("div", {
+              }), (0, iU.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), oU.sprint && (0, lU.jsx)("div", {
-            className: MU()("TouchSprintHit", CU("sprint"), {
-              AtHome: !VU
+          }), uU.sprint && (0, iU.jsx)("div", {
+            className: NU()("TouchSprintHit", eU("sprint"), {
+              AtHome: !pU
             }),
-            ...yo("sprint"),
-            children: (0, lU.jsx)("div", {
+            ...Fu("sprint"),
+            children: (0, iU.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, lU.jsx)(HU.c, {
+              children: (0, iU.jsx)(SU.c, {
                 name: "person-running"
               })
             })
@@ -954,520 +954,520 @@ export const modules = {
       })
     }
 
-    function Fo() {
-      const [UU, oU] = (0, RU.useState)({}), yU = (0, RU.useCallback)((UU => {
-        oU((oU => [...new Set([...Object.keys(oU), ...Object.keys(UU)])].every((yU => oU[yU] === UU[yU])) ? oU : UU))
+    function Cu() {
+      const [UU, uU] = (0, aU.useState)({}), FU = (0, aU.useCallback)((UU => {
+        uU((uU => [...new Set([...Object.keys(uU), ...Object.keys(UU)])].every((FU => uU[FU] === UU[FU])) ? uU : UU))
       }), []);
-      return [UU, yU]
+      return [UU, FU]
     }
-    const eo = .05;
+    const vu = .05;
 
-    function so(UU) {
-      var oU;
+    function iu(UU) {
+      var uU;
       let {
-        selected: yU,
-        layout: RU,
-        actionButtons: DU,
-        keyNames: VU,
-        overlaps: kU,
-        scaleCaps: nU,
-        joystickFixed: TU,
-        onScale: hU,
-        onHidden: PU,
-        onReset: pU,
-        locked: mU,
-        lockable: CU,
-        onLocked: wU,
-        extra: KU
+        selected: FU,
+        layout: aU,
+        actionButtons: gU,
+        keyNames: pU,
+        overlaps: nU,
+        scaleCaps: AU,
+        joystickFixed: oU,
+        onScale: WU,
+        onHidden: KU,
+        onReset: xU,
+        locked: LU,
+        lockable: eU,
+        onLocked: bU,
+        extra: qU
       } = UU;
       const {
-        t: FU
-      } = (0, qU.J)(), eU = yU ? bU.i[yU] : null, sU = null !== yU && mU.has(yU), rU = yU ? (0, OU.z)(RU.hudElements, yU)[2] : 1, aU = null !== (oU = yU && nU[yU]) && void 0 !== oU ? oU : OU.f, JU = UU => {
-        yU && hU(yU, Math.min(aU, Math.round(100 * (rU + .1 * UU)) / 100))
+        t: CU
+      } = (0, tU.C)(), vU = FU ? ZU.i[FU] : null, sU = null !== FU && LU.has(FU), GU = FU ? (0, hU.y)(aU.hudElements, FU)[2] : 1, PU = null !== (uU = FU && AU[FU]) && void 0 !== uU ? uU : hU.f, EU = UU => {
+        FU && WU(FU, Math.min(PU, Math.round(100 * (GU + .1 * UU)) / 100))
       };
-      return (0, lU.jsxs)(lU.Fragment, {
-        children: [(0, lU.jsxs)("div", {
-          className: MU()("HudQuickName SmallTextBold", {
-            Overlap: kU.length > 0
+      return (0, iU.jsxs)(iU.Fragment, {
+        children: [(0, iU.jsxs)("div", {
+          className: NU()("HudQuickName SmallTextBold", {
+            Overlap: nU.length > 0
           }),
-          children: [kU.length > 0 && (0, lU.jsx)(HU.c, {
+          children: [nU.length > 0 && (0, iU.jsx)(SU.c, {
             name: "triangle-exclamation"
-          }), eU ? (0, bU.x)(eU.id, DU, FU, VU) : FU("hudLayout:fullScreenHint"), kU.length > 0 && (0, lU.jsx)("span", {
+          }), vU ? (0, ZU.z)(vU.id, gU, CU, pU) : CU("hudLayout:fullScreenHint"), nU.length > 0 && (0, iU.jsx)("span", {
             className: "HudQuickOverlap",
-            children: FU("hudLayout:overlapsShort", {
-              names: (0, bU.v)(kU, DU, FU, VU)
+            children: CU("hudLayout:overlapsShort", {
+              names: (0, ZU.y)(nU, gU, CU, pU)
             })
           })]
-        }), (null === eU || void 0 === eU ? void 0 : eU.scale) && (0, lU.jsxs)("div", {
+        }), (null === vU || void 0 === vU ? void 0 : vU.scale) && (0, iU.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, lU.jsx)(ZU.S, {
-            disabled: sU || rU <= OU.h,
-            ariaLabel: FU("hudLayout:smaller"),
+          children: [(0, iU.jsx)(dU.bb, {
+            disabled: sU || GU <= hU.h,
+            ariaLabel: CU("hudLayout:smaller"),
             onClick: () => {
-              JU(-1)
+              EU(-1)
             },
-            children: (0, lU.jsx)(HU.c, {
+            children: (0, iU.jsx)(SU.c, {
               name: "minus"
             })
-          }), (0, lU.jsx)("span", {
+          }), (0, iU.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*rU)}%`
-          }), (0, lU.jsx)(ZU.S, {
-            disabled: sU || rU >= aU,
-            ariaLabel: FU("hudLayout:larger"),
+            children: `${Math.round(100*GU)}%`
+          }), (0, iU.jsx)(dU.bb, {
+            disabled: sU || GU >= PU,
+            ariaLabel: CU("hudLayout:larger"),
             onClick: () => {
-              JU(1)
+              EU(1)
             },
-            children: (0, lU.jsx)(HU.c, {
+            children: (0, iU.jsx)(SU.c, {
               name: "plus"
             })
           })]
-        }), (eU || KU) && (0, lU.jsxs)("div", {
+        }), (vU || qU) && (0, iU.jsxs)("div", {
           className: "HudQuickActions",
-          children: [eU && (0, lU.jsxs)(lU.Fragment, {
-            children: [(0, lU.jsx)(vU, {
-              id: eU.id,
-              actionButtons: DU,
-              keyNames: VU,
+          children: [vU && (0, iU.jsxs)(iU.Fragment, {
+            children: [(0, iU.jsx)(IU, {
+              id: vU.id,
+              actionButtons: gU,
+              keyNames: pU,
               locked: sU,
-              lockable: CU(eU.id),
-              onLocked: wU
-            }), (0, lU.jsx)(NU, {
-              id: eU.id,
-              elements: RU.hudElements,
-              actionButtons: DU,
-              keyNames: VU,
-              onHidden: PU
-            }), (0, lU.jsx)(zU, {
-              id: eU.id,
-              elements: RU.hudElements,
-              actionButtons: DU,
-              keyNames: VU,
+              lockable: eU(vU.id),
+              onLocked: bU
+            }), (0, iU.jsx)(QU, {
+              id: vU.id,
+              elements: aU.hudElements,
+              actionButtons: gU,
+              keyNames: pU,
+              onHidden: KU
+            }), (0, iU.jsx)(rU, {
+              id: vU.id,
+              elements: aU.hudElements,
+              actionButtons: gU,
+              keyNames: pU,
               locked: sU,
-              onReset: pU
-            }), BU(eU.id, TU) && (0, lU.jsx)(jU, {})]
-          }), KU]
+              onReset: xU
+            }), RU(vU.id, oU) && (0, iU.jsx)(fU, {})]
+          }), qU]
         })]
       })
     }
-    var ro = yU(1361),
-      ao = yU(5767);
-    const Oo = "HudPreviewDoc",
-      Jo = {
+    var su = FU(1338),
+      Gu = FU(5927);
+    const Pu = "HudPreviewDoc",
+      hu = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      Go = new Set([Oo, ...Object.values(Jo)]),
-      Yo = new Set(OU.v.map(iU.w)),
-      Qo = new Set(iU.k),
-      Ao = 'style, link[rel="stylesheet"]';
+      Eu = new Set([Pu, ...Object.values(hu)]),
+      yu = new Set(hU.u.map(VU.y)),
+      cu = new Set(VU.h),
+      zu = 'style, link[rel="stylesheet"]';
 
-    function Ho(UU, oU, yU, qU) {
-      const RU = new Map,
-        DU = new Set,
-        VU = new URL(UU.baseURI).origin,
-        kU = oU => {
-          var yU;
-          if ("LINK" !== oU.nodeName) return !0;
-          const qU = null === (yU = oU.getAttribute("href")) || void 0 === yU ? void 0 : yU.trim();
-          if (!qU) return !1;
+    function Ju(UU, uU, FU, tU) {
+      const aU = new Map,
+        gU = new Set,
+        pU = new URL(UU.baseURI).origin,
+        nU = uU => {
+          var FU;
+          if ("LINK" !== uU.nodeName) return !0;
+          const tU = null === (FU = uU.getAttribute("href")) || void 0 === FU ? void 0 : FU.trim();
+          if (!tU) return !1;
           try {
-            return new URL(qU, UU.baseURI).origin === VU
+            return new URL(tU, UU.baseURI).origin === pU
           } catch {
             return !1
           }
         };
-      let MU = null;
-      const ZU = () => {
-          MU !== (0 === DU.size) && (MU = 0 === DU.size, null === qU || void 0 === qU || qU(MU))
+      let NU = null;
+      const dU = () => {
+          NU !== (0 === gU.size) && (NU = 0 === gU.size, null === tU || void 0 === tU || tU(NU))
         },
-        nU = UU => {
-          const oU = UU.cloneNode(!0);
-          if ("LINK" === oU.tagName) {
-            DU.add(oU);
+        AU = UU => {
+          const uU = UU.cloneNode(!0);
+          if ("LINK" === uU.tagName) {
+            gU.add(uU);
             const UU = () => {
-              DU.delete(oU), ZU()
+              gU.delete(uU), dU()
             };
-            oU.addEventListener("load", UU), oU.addEventListener("error", UU), yU && oU.addEventListener("load", yU)
+            uU.addEventListener("load", UU), uU.addEventListener("error", UU), FU && uU.addEventListener("load", FU)
           }
-          return oU
+          return uU
         },
-        TU = () => {
-          const qU = function(UU) {
-              const oU = [...UU.body.children].filter((UU => UU.matches(Ao)));
-              return [...UU.head.querySelectorAll(Ao), ...oU]
-            }(UU).filter(kU),
-            VU = new Set(qU);
-          for (const [UU, oU] of RU) VU.has(UU) || (oU.remove(), RU.delete(UU), DU.delete(oU));
-          let MU = null;
-          for (let UU = qU.length - 1; UU >= 0; UU--) {
-            const DU = qU[UU];
-            let VU = RU.get(DU);
-            VU ? "STYLE" === DU.tagName && VU.textContent !== DU.textContent && (VU.textContent = DU.textContent, null === yU || void 0 === yU || yU()) : (VU = nU(DU), RU.set(DU, VU), oU.head.insertBefore(VU, MU)), MU = VU
+        oU = () => {
+          const tU = function(UU) {
+              const uU = [...UU.body.children].filter((UU => UU.matches(zu)));
+              return [...UU.head.querySelectorAll(zu), ...uU]
+            }(UU).filter(nU),
+            pU = new Set(tU);
+          for (const [UU, uU] of aU) pU.has(UU) || (uU.remove(), aU.delete(UU), gU.delete(uU));
+          let NU = null;
+          for (let UU = tU.length - 1; UU >= 0; UU--) {
+            const gU = tU[UU];
+            let pU = aU.get(gU);
+            pU ? "STYLE" === gU.tagName && pU.textContent !== gU.textContent && (pU.textContent = gU.textContent, null === FU || void 0 === FU || FU()) : (pU = AU(gU), aU.set(gU, pU), uU.head.insertBefore(pU, NU)), NU = pU
           }
-          ZU()
+          dU()
         };
-      TU();
-      const hU = new MutationObserver(TU);
-      return hU.observe(UU.head, {
+      oU();
+      const WU = new MutationObserver(oU);
+      return WU.observe(UU.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), hU.observe(UU.body, {
+      }), WU.observe(UU.body, {
         childList: !0
       }), () => {
-        hU.disconnect()
+        WU.disconnect()
       }
     }
 
-    function bo(UU, oU, yU) {
+    function Su(UU, uU, FU) {
       let {
-        keysAbove: qU
-      } = yU;
-      const RU = [...UU.documentElement.classList].filter((UU => !Go.has(UU) && !Qo.has(UU))),
-        DU = [...oU.documentElement.classList].filter((UU => Qo.has(UU))),
-        VU = [Oo, Jo.hotbar, Jo.hasShop, Jo.hasBag];
-      qU && VU.push(Jo.keysAbove), oU.documentElement.className = [...RU, ...VU, ...DU].join(" ")
+        keysAbove: tU
+      } = FU;
+      const aU = [...UU.documentElement.classList].filter((UU => !Eu.has(UU) && !cu.has(UU))),
+        gU = [...uU.documentElement.classList].filter((UU => cu.has(UU))),
+        pU = [Pu, hu.hotbar, hu.hasShop, hu.hasBag];
+      tU && pU.push(hu.keysAbove), uU.documentElement.className = [...aU, ...pU, ...gU].join(" ")
     }
-    const xo = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+    const Zu = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
 
-    function No(UU, oU, yU, qU, RU) {
-      const DU = (0, OU.w)(yU, qU, "joystick"),
-        VU = (0, iU.y)((0, iU.J)(yU, qU, RU), qU),
-        kU = VU.classes.filter((UU => !Yo.has(UU))),
-        MU = oU.documentElement,
-        ZU = yU.hudLayouts[qU].hudSafe,
-        nU = (0, iU.E)(ZU, window.innerWidth, window.innerHeight, zo(), ZU ? (0, iU.L)(oU) : 0);
-      (0, iU.N)({
-        ...VU,
-        classes: kU
+    function ju(UU, uU, FU, tU, aU) {
+      const gU = (0, hU.w)(FU, tU, "joystick"),
+        pU = (0, VU.A)((0, VU.M)(FU, tU, aU), tU),
+        nU = pU.classes.filter((UU => !yu.has(UU))),
+        NU = uU.documentElement,
+        dU = FU.hudLayouts[tU].hudSafe,
+        AU = (0, VU.D)(dU, window.innerWidth, window.innerHeight, Qu(), dU ? (0, VU.N)(uU) : 0);
+      (0, VU.R)({
+        ...pU,
+        classes: nU
       }, {
-        vars: MU,
-        safe: MU,
-        classes: MU
-      }), MU.style.setProperty("--preview-joystick-shift-left", `${nU[3]}px`), MU.style.setProperty("--preview-joystick-shift-bottom", `${nU[2]}px`), MU.style.setProperty("--preview-joystick-scale", String(DU[2])), (0, ao.f)(MU, oU, yU, qU);
-      for (const TU of xo) MU.style.setProperty(TU, UU.documentElement.style.getPropertyValue(TU) || "0px")
+        vars: NU,
+        safe: NU,
+        classes: NU
+      }), NU.style.setProperty("--preview-joystick-shift-left", `${AU[3]}px`), NU.style.setProperty("--preview-joystick-shift-bottom", `${AU[2]}px`), NU.style.setProperty("--preview-joystick-scale", String(gU[2])), (0, Gu.f)(NU, uU, FU, tU);
+      for (const oU of Zu) NU.style.setProperty(oU, UU.documentElement.style.getPropertyValue(oU) || "0px")
     }
 
-    function zo() {
-      return (0, iU.I)(nU.e.get("notchSize"), window.innerWidth, window.innerHeight)
+    function Qu() {
+      return (0, VU.L)(AU.d.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function vo(UU) {
-      return (0, iU.s)(zo(), (0, iU.L)(UU))
+    function ru(UU) {
+      return (0, VU.u)(Qu(), (0, VU.N)(UU))
     }
 
-    function to(UU, oU, yU) {
-      const qU = UU.documentElement.style,
-        RU = (0, iU.H)(oU),
-        DU = qU.getPropertyValue(RU);
+    function Iu(UU, uU, FU) {
+      const tU = UU.documentElement.style,
+        aU = (0, VU.H)(uU),
+        gU = tU.getPropertyValue(aU);
       try {
-        return yU((UU => {
-          qU.setProperty(RU, String(UU))
+        return FU((UU => {
+          tU.setProperty(aU, String(UU))
         }))
       } finally {
-        "" === DU ? qU.removeProperty(RU) : qU.setProperty(RU, DU)
+        "" === gU ? tU.removeProperty(aU) : tU.setProperty(aU, gU)
       }
     }
 
-    function go(UU, oU) {
-      const [yU, qU] = to(UU, "hotbar", (oU => {
-        const yU = yU => {
-          var qU, RU;
-          return oU(yU), null !== (qU = null === (RU = UU.querySelector(".HotBarGameItemsContainer")) || void 0 === RU ? void 0 : RU.getBoundingClientRect().width) && void 0 !== qU ? qU : 0
+    function ku(UU, uU) {
+      const [FU, tU] = Iu(UU, "hotbar", (uU => {
+        const FU = FU => {
+          var tU, aU;
+          return uU(FU), null !== (tU = null === (aU = UU.querySelector(".HotBarGameItemsContainer")) || void 0 === aU ? void 0 : aU.getBoundingClientRect().width) && void 0 !== tU ? tU : 0
         };
-        return [yU(1), yU(OU.f)]
+        return [FU(1), FU(hU.f)]
       }));
-      return yU <= 0 ? OU.f : Math.min(OU.f, Math.max(1, Math.floor(qU / yU / oU + 1e-6) * oU))
+      return FU <= 0 ? hU.f : Math.min(hU.f, Math.max(1, Math.floor(tU / FU / uU + 1e-6) * uU))
     }
-    const Lo = 3,
-      Io = .5,
-      Bo = UU => UU.right - UU.left;
-    const jo = (UU, oU) => Math.abs((0, EU.c)(UU).x - (0, EU.c)(oU).x) + Math.abs((0, EU.c)(UU).y - (0, EU.c)(oU).y) + Math.abs(Bo(UU) - Bo(oU));
+    const Bu = 3,
+      Mu = .5,
+      Xu = UU => UU.right - UU.left;
+    const Ru = (UU, uU) => Math.abs((0, mU.d)(UU).x - (0, mU.d)(uU).x) + Math.abs((0, mU.d)(UU).y - (0, mU.d)(uU).y) + Math.abs(Xu(UU) - Xu(uU));
 
-    function So(UU, oU, yU, qU, RU) {
+    function fu(UU, uU, FU, tU, aU) {
       let {
-        canKeep: DU = () => !0,
-        passes: VU = Lo,
-        before: kU
+        canKeep: gU = () => !0,
+        passes: pU = Bu,
+        before: nU
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const MU = oU.hudLayouts[yU].hudLocked.filter(DU);
-      if (0 === MU.length) return oU;
-      const ZU = [...bU.c].filter((qU => !MU.includes(qU) && (0, OU.w)(UU, yU, qU).join() === (0, OU.w)(oU, yU, qU).join())),
-        nU = UU => {
-          const oU = (0, EU.K)(ZU.flatMap((oU => UU[oU] ? [UU[oU]] : [])));
+      const NU = uU.hudLayouts[FU].hudLocked.filter(gU);
+      if (0 === NU.length) return uU;
+      const dU = [...ZU.d].filter((tU => !NU.includes(tU) && (0, hU.w)(UU, FU, tU).join() === (0, hU.w)(uU, FU, tU).join())),
+        AU = UU => {
+          const uU = (0, mU.G)(dU.flatMap((uU => UU[uU] ? [UU[uU]] : [])));
           return {
             ...UU,
-            cluster: null !== oU && void 0 !== oU ? oU : void 0
+            cluster: null !== uU && void 0 !== uU ? uU : void 0
           }
         };
-      let TU = null;
-      const hU = UU => {
-          TU = UU;
-          const oU = RU(UU);
-          return oU && {
-            ...oU,
-            boxes: nU(oU.boxes)
+      let oU = null;
+      const WU = UU => {
+          oU = UU;
+          const uU = aU(UU);
+          return uU && {
+            ...uU,
+            boxes: AU(uU.boxes)
           }
         },
-        PU = kU ? {
-          ...kU,
-          boxes: nU(kU.boxes)
-        } : hU(UU),
-        pU = PU && hU(oU);
-      if (!PU || !pU) return oU;
-      const mU = PU.boxes;
-      let CU = pU.boxes;
-      const wU = PU.keysAbove !== pU.keysAbove,
-        KU = wU || Boolean(PU.shopAlone) !== Boolean(pU.shopAlone),
-        FU = new Set(MU.filter((UU => !(0, bU.A)(UU) || !("bag" === UU ? wU : KU))));
-      let eU = oU;
-      for (let rU = 0; rU < VU && FU.size > 0; rU++) {
-        var lU, sU;
+        KU = nU ? {
+          ...nU,
+          boxes: AU(nU.boxes)
+        } : WU(UU),
+        xU = KU && WU(uU);
+      if (!KU || !xU) return uU;
+      const LU = KU.boxes;
+      let eU = xU.boxes;
+      const bU = KU.keysAbove !== xU.keysAbove,
+        qU = bU || Boolean(KU.shopAlone) !== Boolean(xU.shopAlone),
+        CU = new Set(NU.filter((UU => !(0, ZU.A)(UU) || !("bag" === UU ? bU : qU))));
+      let vU = uU;
+      for (let GU = 0; GU < pU && CU.size > 0; GU++) {
+        var iU, sU;
         const UU = new Map;
-        for (const oU of FU) {
-          const RU = mU[oU],
-            DU = CU[oU],
-            VU = RU && DU ? uo(oU, (0, OU.w)(eU, yU, oU), RU, DU, qU) : null;
-          VU ? UU.set(oU, VU) : FU.delete(oU)
+        for (const uU of CU) {
+          const aU = LU[uU],
+            gU = eU[uU],
+            pU = aU && gU ? lu(uU, (0, hU.w)(vU, FU, uU), aU, gU, tU) : null;
+          pU ? UU.set(uU, pU) : CU.delete(uU)
         }
         if (0 === UU.size) break;
-        let RU = eU;
-        for (const [oU, qU] of UU) RU = (0, OU.bb)(RU, yU, oU, qU);
-        const DU = null === (lU = hU(RU)) || void 0 === lU ? void 0 : lU.boxes;
-        if (!DU) return oU;
-        let VU = eU;
-        for (const [oU, qU] of UU) {
-          const UU = DU[oU];
-          UU && jo(mU[oU], UU) < jo(mU[oU], CU[oU]) - Io ? VU = (0, OU.bb)(VU, yU, oU, qU) : FU.delete(oU)
+        let aU = vU;
+        for (const [uU, tU] of UU) aU = (0, hU.hb)(aU, FU, uU, tU);
+        const gU = null === (iU = WU(aU)) || void 0 === iU ? void 0 : iU.boxes;
+        if (!gU) return uU;
+        let pU = vU;
+        for (const [uU, tU] of UU) {
+          const UU = gU[uU];
+          UU && Ru(LU[uU], UU) < Ru(LU[uU], eU[uU]) - Mu ? pU = (0, hU.hb)(pU, FU, uU, tU) : CU.delete(uU)
         }
-        if (VU === eU) break;
-        const kU = [...UU.keys()].every((UU => FU.has(UU)));
-        eU = kU ? RU : VU;
-        const MU = kU ? DU : null === (sU = hU(eU)) || void 0 === sU ? void 0 : sU.boxes;
-        if (!MU) return oU;
-        CU = MU
+        if (pU === vU) break;
+        const nU = [...UU.keys()].every((UU => CU.has(UU)));
+        vU = nU ? aU : pU;
+        const NU = nU ? gU : null === (sU = WU(vU)) || void 0 === sU ? void 0 : sU.boxes;
+        if (!NU) return uU;
+        eU = NU
       }
-      return TU !== eU && RU(eU), eU
+      return oU !== vU && aU(vU), vU
     }
 
-    function uo(UU, oU, yU, qU, RU) {
-      let [DU, VU, kU] = oU;
-      const MU = OU.t[UU],
-        ZU = {};
-      MU.scale && Bo(qU) > 0 && Math.abs(Bo(yU) - Bo(qU)) > Io && (ZU.scale = Math.max(OU.h, Math.min(OU.f, kU * Bo(yU) / Bo(qU))));
-      const nU = (0, EU.c)(yU).x - (0, EU.c)(qU).x,
-        TU = (0, EU.c)(yU).y - (0, EU.c)(qU).y;
-      return MU.move && (Math.abs(nU) > Io || Math.abs(TU) > Io) && (ZU.dx = DU + nU / RU.width, ZU.dy = VU + TU / RU.height), void 0 === ZU.scale && void 0 === ZU.dx ? null : ZU
+    function lu(UU, uU, FU, tU, aU) {
+      let [gU, pU, nU] = uU;
+      const NU = hU.r[UU],
+        dU = {};
+      NU.scale && Xu(tU) > 0 && Math.abs(Xu(FU) - Xu(tU)) > Mu && (dU.scale = Math.max(hU.h, Math.min(hU.f, nU * Xu(FU) / Xu(tU))));
+      const AU = (0, mU.d)(FU).x - (0, mU.d)(tU).x,
+        oU = (0, mU.d)(FU).y - (0, mU.d)(tU).y;
+      return NU.move && (Math.abs(AU) > Mu || Math.abs(oU) > Mu) && (dU.dx = gU + AU / aU.width, dU.dy = pU + oU / aU.height), void 0 === dU.scale && void 0 === dU.dx ? null : dU
     }
-    let Xo = 0;
+    let Ou = 0;
 
-    function Eo() {
-      return Xo > 0
+    function Tu() {
+      return Ou > 0
     }
-    const Wo = UU => 0 === UU.dx && 0 === UU.dy,
-      co = .001,
-      io = UU => Math.abs(UU.dx) >= 5e-4 || Math.abs(UU.dy) >= 5e-4 ? UU : {
+    const Hu = UU => 0 === UU.dx && 0 === UU.dy,
+      mu = .001,
+      wu = UU => Math.abs(UU.dx) >= 5e-4 || Math.abs(UU.dy) >= 5e-4 ? UU : {
         dx: UU.dx,
-        dy: UU.dy < 0 ? -.001 : co
+        dy: UU.dy < 0 ? -.001 : mu
       };
 
-    function fo(UU) {
+    function Yu(UU) {
       let {
-        preview: oU,
-        stageRef: yU,
-        ringRef: qU,
-        centreLineRef: DU,
-        snapCentre: VU,
-        ready: kU,
-        measure: MU,
-        k: ZU,
-        viewport: nU,
-        boxes: TU,
-        pieces: hU,
-        selected: PU,
-        insets: pU,
-        layout: mU,
-        canMove: CU,
-        onSelect: wU,
-        onMove: KU
+        preview: uU,
+        stageRef: FU,
+        ringRef: tU,
+        centreLineRef: gU,
+        snapCentre: pU,
+        ready: nU,
+        measure: NU,
+        k: dU,
+        viewport: AU,
+        boxes: oU,
+        pieces: WU,
+        selected: KU,
+        insets: xU,
+        layout: LU,
+        canMove: eU,
+        onSelect: bU,
+        onMove: qU
       } = UU;
-      const FU = (0, RU.useRef)(null),
-        eU = (0, RU.useCallback)((() => null !== FU.current), []),
-        lU = (UU, oU) => {
-          if (!oU) return null;
-          const yU = (0, EU.c)(UU.origin),
-            qU = (0, EU.c)(oU),
-            RU = (UU.to.dx - UU.from.dx) * nU.width,
-            DU = (UU.to.dy - UU.from.dy) * nU.height,
-            VU = oU.right - oU.left,
-            kU = oU.bottom - oU.top;
+      const CU = (0, aU.useRef)(null),
+        vU = (0, aU.useCallback)((() => null !== CU.current), []),
+        iU = (UU, uU) => {
+          if (!uU) return null;
+          const FU = (0, mU.d)(UU.origin),
+            tU = (0, mU.d)(uU),
+            aU = (UU.to.dx - UU.from.dx) * AU.width,
+            gU = (UU.to.dy - UU.from.dy) * AU.height,
+            pU = uU.right - uU.left,
+            nU = uU.bottom - uU.top;
           return {
             skew: {
-              x: qU.x - yU.x - RU,
-              y: qU.y - yU.y - DU
+              x: tU.x - FU.x - aU,
+              y: tU.y - FU.y - gU
             },
             box: {
-              left: yU.x - VU / 2,
-              top: yU.y - kU / 2,
-              right: yU.x + VU / 2,
-              bottom: yU.y + kU / 2
+              left: FU.x - pU / 2,
+              top: FU.y - nU / 2,
+              right: FU.x + pU / 2,
+              bottom: FU.y + nU / 2
             }
           }
         },
-        sU = (UU, yU) => {
-          var RU;
-          const VU = FU.current;
-          if (!VU || VU.pointerId !== UU.pointerId) return;
-          FU.current = null, null === (RU = DU.current) || void 0 === RU || RU.classList.remove("Shown", "Snapped");
-          const kU = qU.current;
-          if (kU && null !== VU.ringStyle && kU.setAttribute("style", VU.ringStyle), yU && VU.moved) {
-            const UU = Wo(VU.to) ? null : MU(VU.id),
-              oU = UU ? (0, EU.H)(UU, (0, EU.D)(nU.width, nU.height, pU)) : {
+        sU = (UU, FU) => {
+          var aU;
+          const pU = CU.current;
+          if (!pU || pU.pointerId !== UU.pointerId) return;
+          CU.current = null, null === (aU = gU.current) || void 0 === aU || aU.classList.remove("Shown", "Snapped");
+          const nU = tU.current;
+          if (nU && null !== pU.ringStyle && nU.setAttribute("style", pU.ringStyle), FU && pU.moved) {
+            const UU = Hu(pU.to) ? null : NU(pU.id),
+              uU = UU ? (0, mU.F)(UU, (0, mU.E)(AU.width, AU.height, xU)) : {
                 x: 0,
                 y: 0
               },
-              yU = {
-                dx: VU.to.dx + oU.x / nU.width,
-                dy: VU.to.dy + oU.y / nU.height
+              FU = {
+                dx: pU.to.dx + uU.x / AU.width,
+                dy: pU.to.dy + uU.y / AU.height
               },
-              qU = Wo(VU.to) ? yU : io(yU);
-            KU(VU.id, qU.dx, qU.dy)
-          } else oU(VU.id, null), yU && VU.tapPick && wU(VU.tapPick)
+              tU = Hu(pU.to) ? FU : wu(FU);
+            qU(pU.id, tU.dx, tU.dy)
+          } else uU(pU.id, null), FU && pU.tapPick && bU(pU.tapPick)
         };
       return {
-        busy: eU,
+        busy: vU,
         handlers: {
           onPointerDown: UU => {
-            var oU;
-            if (!kU || FU.current || !UU.target.closest(".HudPreviewHandle")) return;
-            const qU = yU.current.getBoundingClientRect(),
-              RU = {
-                x: (UU.clientX - qU.left) / ZU,
-                y: (UU.clientY - qU.top) / ZU
+            var uU;
+            if (!nU || CU.current || !UU.target.closest(".HudPreviewHandle")) return;
+            const tU = FU.current.getBoundingClientRect(),
+              aU = {
+                x: (UU.clientX - tU.left) / dU,
+                y: (UU.clientY - tU.top) / dU
               },
-              DU = (0, EU.A)(RU, hU, 40 / ZU),
-              VU = null !== PU ? bU.r.get(PU) : void 0,
-              MU = void 0 !== VU && null !== (0, EU.A)(RU, hU.filter((UU => {
+              gU = (0, mU.x)(aU, WU, 40 / dU),
+              pU = null !== KU ? ZU.t.get(KU) : void 0,
+              NU = void 0 !== pU && null !== (0, mU.x)(aU, WU.filter((UU => {
                 let {
-                  id: oU
+                  id: uU
                 } = UU;
-                return VU.has(oU)
-              })), 40 / ZU),
-              nU = "menu" === PU && void 0 !== TU.menu && (0, EU.g)(TU.menu, RU) && ("menu" === DU || null !== DU && (0, cU.B)(DU, mU.hudElements[DU])),
-              pU = MU ? PU : nU ? "menu" : null,
-              KU = null !== pU,
-              eU = null !== pU && void 0 !== pU ? pU : DU;
-            if (!eU) return;
+                return pU.has(uU)
+              })), 40 / dU),
+              AU = "menu" === KU && void 0 !== oU.menu && (0, mU.f)(oU.menu, aU) && ("menu" === gU || null !== gU && (0, YU.B)(gU, LU.hudElements[gU])),
+              xU = NU ? KU : AU ? "menu" : null,
+              qU = null !== xU,
+              vU = null !== xU && void 0 !== xU ? xU : gU;
+            if (!vU) return;
             if (function(UU) {
-                Xo++;
-                const oU = yU => {
-                  yU.pointerId === UU && (Xo = Math.max(0, Xo - 1), window.removeEventListener("pointerup", oU, !0), window.removeEventListener("pointercancel", oU, !0))
+                Ou++;
+                const uU = FU => {
+                  FU.pointerId === UU && (Ou = Math.max(0, Ou - 1), window.removeEventListener("pointerup", uU, !0), window.removeEventListener("pointercancel", uU, !0))
                 };
-                window.addEventListener("pointerup", oU, !0), window.addEventListener("pointercancel", oU, !0)
-              }(UU.pointerId), !CU(eU)) return void wU(KU && DU ? DU : eU);
-            wU(eU);
-            const [lU, sU] = null !== (oU = mU.hudElements[eU]) && void 0 !== oU ? oU : [0, 0], rU = {
-              dx: lU,
+                window.addEventListener("pointerup", uU, !0), window.addEventListener("pointercancel", uU, !0)
+              }(UU.pointerId), !eU(vU)) return void bU(qU && gU ? gU : vU);
+            bU(vU);
+            const [iU, sU] = null !== (uU = LU.hudElements[vU]) && void 0 !== uU ? uU : [0, 0], GU = {
+              dx: iU,
               dy: sU
-            }, aU = {
+            }, PU = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: TU[eU]
+              box: oU[vU]
             };
-            FU.current = {
-              id: eU,
+            CU.current = {
+              id: vU,
               pointerId: UU.pointerId,
               startX: UU.clientX,
               startY: UU.clientY,
-              origin: TU[eU],
-              from: rU,
-              to: rU,
+              origin: oU[vU],
+              from: GU,
+              to: GU,
               moved: !1,
-              home: Wo(rU) ? {
-                centre: (0, EU.c)(TU[eU]),
-                anchor: aU
+              home: Hu(GU) ? {
+                centre: (0, mU.d)(oU[vU]),
+                anchor: PU
               } : null,
-              away: Wo(rU) ? null : aU,
-              anchor: aU,
+              away: Hu(GU) ? null : PU,
+              anchor: PU,
               ringStyle: null,
-              tapPick: KU ? DU : null
+              tapPick: qU ? gU : null
             }, UU.currentTarget.setPointerCapture(UU.pointerId)
           },
           onPointerMove: UU => {
-            const yU = FU.current;
-            if (!yU || yU.pointerId !== UU.pointerId) return;
-            const RU = UU.clientX - yU.startX,
-              kU = UU.clientY - yU.startY;
-            if (!yU.moved && Math.hypot(RU, kU) < 5) return;
-            const TU = !yU.moved;
-            var hU, PU;
-            (yU.moved = !0, TU) && (yU.ringStyle = null !== (hU = null === (PU = qU.current) || void 0 === PU ? void 0 : PU.getAttribute("style")) && void 0 !== hU ? hU : null);
-            const mU = (0, EU.D)(nU.width, nU.height, pU);
-            if (!yU.home) {
-              var CU;
-              yU.to = {
+            const FU = CU.current;
+            if (!FU || FU.pointerId !== UU.pointerId) return;
+            const aU = UU.clientX - FU.startX,
+              nU = UU.clientY - FU.startY;
+            if (!FU.moved && Math.hypot(aU, nU) < 5) return;
+            const oU = !FU.moved;
+            var WU, KU;
+            (FU.moved = !0, oU) && (FU.ringStyle = null !== (WU = null === (KU = tU.current) || void 0 === KU ? void 0 : KU.getAttribute("style")) && void 0 !== WU ? WU : null);
+            const LU = (0, mU.E)(AU.width, AU.height, xU);
+            if (!FU.home) {
+              var eU;
+              FU.to = {
                 dx: 0,
                 dy: 0
-              }, oU(yU.id, yU.to);
-              const UU = MU(yU.id),
-                qU = null !== (CU = lU(yU, UU)) && void 0 !== CU ? CU : {
+              }, uU(FU.id, FU.to);
+              const UU = NU(FU.id),
+                tU = null !== (eU = iU(FU, UU)) && void 0 !== eU ? eU : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: yU.origin
+                  box: FU.origin
                 },
-                RU = (0, EU.c)(yU.origin);
-              yU.home = {
-                centre: UU ? (0, EU.c)(UU) : {
-                  x: RU.x - yU.from.dx * nU.width,
-                  y: RU.y - yU.from.dy * nU.height
+                aU = (0, mU.d)(FU.origin);
+              FU.home = {
+                centre: UU ? (0, mU.d)(UU) : {
+                  x: aU.x - FU.from.dx * AU.width,
+                  y: aU.y - FU.from.dy * AU.height
                 },
-                anchor: qU
+                anchor: tU
               }
             }
-            const wU = yU.home;
-            let KU = !1;
-            const eU = UU => {
-                KU = !1;
-                let qU = (0, EU.p)(UU.box, RU / ZU, kU / ZU, mU);
-                const DU = nU.width / 2;
-                if (VU && Math.abs((0, EU.c)(yU.origin).x + qU.x - DU) <= 8 / ZU) {
-                  const oU = DU - (0, EU.c)(yU.origin).x,
-                    RU = (0, EU.p)(UU.box, oU, qU.y, mU);
-                  KU = Math.abs(RU.x - oU) < .01, KU && (qU = RU)
+            const bU = FU.home;
+            let qU = !1;
+            const vU = UU => {
+                qU = !1;
+                let tU = (0, mU.o)(UU.box, aU / dU, nU / dU, LU);
+                const gU = AU.width / 2;
+                if (pU && Math.abs((0, mU.d)(FU.origin).x + tU.x - gU) <= 8 / dU) {
+                  const uU = gU - (0, mU.d)(FU.origin).x,
+                    aU = (0, mU.o)(UU.box, uU, tU.y, LU);
+                  qU = Math.abs(aU.x - uU) < .01, qU && (tU = aU)
                 }
-                const MU = (0, EU.w)(yU.from, qU.x - UU.skew.x, qU.y - UU.skew.y, nU.width, nU.height);
-                yU.to = io(MU), yU.anchor = UU, oU(yU.id, yU.to)
+                const NU = (0, mU.v)(FU.from, tU.x - UU.skew.x, tU.y - UU.skew.y, AU.width, AU.height);
+                FU.to = wu(NU), FU.anchor = UU, uU(FU.id, FU.to)
               },
-              sU = (0, EU.p)(wU.anchor.box, RU / ZU, kU / ZU, mU),
-              rU = DU.current,
-              aU = (0, EU.c)(yU.origin),
-              JU = ((0, OU.J)(yU.id) ? 20 : 6) / ZU;
-            if (Math.abs(aU.x + sU.x - wU.centre.x) <= JU && Math.abs(aU.y + sU.y - wU.centre.y) <= JU) yU.to = {
+              sU = (0, mU.o)(bU.anchor.box, aU / dU, nU / dU, LU),
+              GU = gU.current,
+              PU = (0, mU.d)(FU.origin),
+              EU = ((0, hU.J)(FU.id) ? 20 : 6) / dU;
+            if (Math.abs(PU.x + sU.x - bU.centre.x) <= EU && Math.abs(PU.y + sU.y - bU.centre.y) <= EU) FU.to = {
               dx: 0,
               dy: 0
-            }, yU.anchor = wU.anchor, KU = VU && Math.abs(wU.centre.x - nU.width / 2) < 1, oU(yU.id, yU.to);
-            else if (yU.away) eU(yU.away);
+            }, FU.anchor = bU.anchor, qU = pU && Math.abs(bU.centre.x - AU.width / 2) < 1, uU(FU.id, FU.to);
+            else if (FU.away) vU(FU.away);
             else {
-              var GU;
-              eU(wU.anchor), yU.away = null !== (GU = lU(yU, MU(yU.id))) && void 0 !== GU ? GU : wU.anchor, eU(yU.away)
+              var yU;
+              vU(bU.anchor), FU.away = null !== (yU = iU(FU, NU(FU.id))) && void 0 !== yU ? yU : bU.anchor, vU(FU.away)
             }
-            null === rU || void 0 === rU || rU.classList.add("Shown"), null === rU || void 0 === rU || rU.classList.toggle("Snapped", KU), (UU => {
-              const oU = qU.current;
-              if (oU) {
+            null === GU || void 0 === GU || GU.classList.add("Shown"), null === GU || void 0 === GU || GU.classList.toggle("Snapped", qU), (UU => {
+              const uU = tU.current;
+              if (uU) {
                 const {
-                  skew: yU,
-                  box: qU
+                  skew: FU,
+                  box: tU
                 } = UU.anchor;
-                oU.style.left = qU.left * ZU + "px", oU.style.top = qU.top * ZU + "px", oU.style.width = (qU.right - qU.left) * ZU + "px", oU.style.height = (qU.bottom - qU.top) * ZU + "px", oU.style.translate = `${((UU.to.dx-UU.from.dx)*nU.width+yU.x)*ZU}px ${((UU.to.dy-UU.from.dy)*nU.height+yU.y)*ZU}px`
+                uU.style.left = tU.left * dU + "px", uU.style.top = tU.top * dU + "px", uU.style.width = (tU.right - tU.left) * dU + "px", uU.style.height = (tU.bottom - tU.top) * dU + "px", uU.style.translate = `${((UU.to.dx-UU.from.dx)*AU.width+FU.x)*dU}px ${((UU.to.dy-UU.from.dy)*AU.height+FU.y)*dU}px`
               }
-            })(yU)
+            })(FU)
           },
           onPointerUp: UU => {
             sU(UU, !0)
@@ -1478,657 +1478,657 @@ export const modules = {
         }
       }
     }
-    var Uy = yU(10672);
+    var Vu = FU(10912);
 
-    function oy(UU, oU) {
-      return Object.keys(UU).filter((UU => UU !== oU)).map((oU => UU[oU]))
+    function Du(UU, uU) {
+      return Object.keys(UU).filter((UU => UU !== uU)).map((uU => UU[uU]))
     }
 
-    function yy(UU) {
+    function UF(UU) {
       return UU.map((UU => {
         let {
-          id: oU,
-          box: yU
+          id: uU,
+          box: FU
         } = UU;
-        return `${oU}:${yU.left},${yU.top},${yU.right},${yU.bottom}`
+        return `${uU}:${FU.left},${FU.top},${FU.right},${FU.bottom}`
       })).join(";")
     }
 
-    function qy(UU) {
-      const oU = [],
-        yU = oU => (0, OU.J)(oU) && !UU.documentElement.classList.contains((0, iU.A)(oU));
-      for (const kU of UU.querySelectorAll(`[${bU.g}]`)) {
-        const UU = yU(kU.getAttribute(bU.g)) ? kU.querySelector(".ScaleOnHover") : null,
-          qU = (null !== UU && void 0 !== UU ? UU : kU).getBoundingClientRect();
-        (qU.width > 0 || qU.height > 0) && oU.push({
-          id: kU.getAttribute(bU.g),
-          box: (0, EU.j)(qU)
+    function uF(UU) {
+      const uU = [],
+        FU = uU => (0, hU.J)(uU) && !UU.documentElement.classList.contains((0, VU.C)(uU));
+      for (const nU of UU.querySelectorAll(`[${ZU.f}]`)) {
+        const UU = FU(nU.getAttribute(ZU.f)) ? nU.querySelector(".ScaleOnHover") : null,
+          tU = (null !== UU && void 0 !== UU ? UU : nU).getBoundingClientRect();
+        (tU.width > 0 || tU.height > 0) && uU.push({
+          id: nU.getAttribute(ZU.f),
+          box: (0, mU.i)(tU)
         })
       }
-      const qU = UU => (0, EU.K)(oU.filter((oU => {
+      const tU = UU => (0, mU.G)(uU.filter((uU => {
           let {
-            id: yU
-          } = oU;
-          return UU(yU)
+            id: FU
+          } = uU;
+          return UU(FU)
         })).map((UU => {
           let {
-            box: oU
+            box: uU
           } = UU;
-          return oU
+          return uU
         }))),
-        RU = {};
-      for (const kU of new Set(oU.map((UU => UU.id)))) RU[kU] = qU((UU => UU === kU));
-      for (const [kU, MU] of bU.r) {
-        const UU = qU((UU => MU.has(UU)));
-        UU && (RU[kU] = UU)
+        aU = {};
+      for (const nU of new Set(uU.map((UU => UU.id)))) aU[nU] = tU((UU => UU === nU));
+      for (const [nU, NU] of ZU.t) {
+        const UU = tU((UU => NU.has(UU)));
+        UU && (aU[nU] = UU)
       }
-      const DU = UU.querySelector(".TouchInventoryKeys"),
-        VU = DU ? (0, EU.j)(DU.getBoundingClientRect()) : null;
+      const gU = UU.querySelector(".TouchInventoryKeys"),
+        pU = gU ? (0, mU.i)(gU.getBoundingClientRect()) : null;
       return {
-        boxes: RU,
-        pieces: oU,
-        pairHome: VU
+        boxes: aU,
+        pieces: uU,
+        pairHome: pU
       }
     }
 
-    function Ry(UU, oU, yU) {
-      const qU = oU.right - oU.left,
-        RU = oU.bottom - oU.top;
-      return to(UU, "cluster", (oU => {
-        const DU = yU => {
-            oU(yU);
-            const qU = [...UU.querySelectorAll(`[${bU.g}]:not(.HudPreviewGhost)`)].filter((UU => bU.c.has(UU.getAttribute(bU.g)))).map((UU => (0, EU.j)(UU.getBoundingClientRect()))),
-              RU = (0, EU.K)(qU);
-            return RU ? {
-              w: RU.right - RU.left,
-              h: RU.bottom - RU.top
+    function FF(UU, uU, FU) {
+      const tU = uU.right - uU.left,
+        aU = uU.bottom - uU.top;
+      return Iu(UU, "cluster", (uU => {
+        const gU = FU => {
+            uU(FU);
+            const tU = [...UU.querySelectorAll(`[${ZU.f}]:not(.HudPreviewGhost)`)].filter((UU => ZU.d.has(UU.getAttribute(ZU.f)))).map((UU => (0, mU.i)(UU.getBoundingClientRect()))),
+              aU = (0, mU.G)(tU);
+            return aU ? {
+              w: aU.right - aU.left,
+              h: aU.bottom - aU.top
             } : null
           },
-          VU = UU => !UU || UU.w <= qU && UU.h <= RU,
-          kU = DU(1),
-          MU = DU(OU.f);
-        if (!kU || VU(MU)) return OU.f;
-        const ZU = (UU, oU, yU) => oU > UU ? 1 + (yU - UU) * (OU.f - 1) / (oU - UU) : OU.f;
-        let nU = Math.floor(Math.min(OU.f, ZU(kU.w, MU.w, qU), ZU(kU.h, MU.h, RU)) / yU + 1e-6) * yU;
-        for (; nU > 1 && !VU(DU(nU));) nU = Math.round(100 * (nU - yU)) / 100;
-        return Math.max(1, nU)
+          pU = UU => !UU || UU.w <= tU && UU.h <= aU,
+          nU = gU(1),
+          NU = gU(hU.f);
+        if (!nU || pU(NU)) return hU.f;
+        const dU = (UU, uU, FU) => uU > UU ? 1 + (FU - UU) * (hU.f - 1) / (uU - UU) : hU.f;
+        let AU = Math.floor(Math.min(hU.f, dU(nU.w, NU.w, tU), dU(nU.h, NU.h, aU)) / FU + 1e-6) * FU;
+        for (; AU > 1 && !pU(gU(AU));) AU = Math.round(100 * (AU - FU)) / 100;
+        return Math.max(1, AU)
       }))
     }
 
-    function Dy(UU) {
-      bo(document, UU, {
+    function tF(UU) {
+      Su(document, UU, {
         keysAbove: !1
       });
-      const oU = parseFloat(getComputedStyle(UU.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        yU = Number.isFinite(oU) && oU < 0;
-      return bo(document, UU, {
-        keysAbove: yU
-      }), (0, Uy.b)(UU), yU
+      const uU = parseFloat(getComputedStyle(UU.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        FU = Number.isFinite(uU) && uU < 0;
+      return Su(document, UU, {
+        keysAbove: FU
+      }), (0, Vu.d)(UU), FU
     }
 
-    function Vy(UU) {
-      const oU = UU.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== oU && "1" === getComputedStyle(oU).getPropertyValue("--touch-shop-above").trim()
+    function aF(UU) {
+      const uU = UU.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== uU && "1" === getComputedStyle(uU).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function ky(UU, oU) {
+    function gF(UU, uU) {
       let {
-        layout: yU,
-        orientation: qU,
-        viewport: DU,
-        replicaKey: VU,
-        joystickFixed: kU,
-        busy: MU
-      } = oU;
-      const [ZU, nU] = (0, RU.useState)(null), [TU, hU] = (0, RU.useState)({
+        layout: FU,
+        orientation: tU,
+        viewport: gU,
+        replicaKey: pU,
+        joystickFixed: nU,
+        busy: NU
+      } = uU;
+      const [dU, AU] = (0, aU.useState)(null), [oU, WU] = (0, aU.useState)({
         boxes: {},
         pieces: []
-      }), [PU, pU] = (0, RU.useState)({
+      }), [KU, xU] = (0, aU.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [mU, CU] = (0, RU.useState)(!1), [wU, KU] = (0, RU.useState)(!1), [FU, eU] = (0, RU.useState)(!1), lU = (0, RU.useCallback)((UU => {
-        KU(UU), UU && eU(!0)
-      }), []), sU = yU.hudLayouts[qU].hudSafe;
-      (0, RU.useLayoutEffect)((() => {
-        const oU = UU.current.contentDocument;
-        oU.open(), oU.write("<!DOCTYPE html><html><head></head><body></body></html>"), oU.close(), nU(oU)
+      }), [LU, eU] = (0, aU.useState)(!1), [bU, qU] = (0, aU.useState)(!1), [CU, vU] = (0, aU.useState)(!1), iU = (0, aU.useCallback)((UU => {
+        qU(UU), UU && vU(!0)
+      }), []), sU = FU.hudLayouts[tU].hudSafe;
+      (0, aU.useLayoutEffect)((() => {
+        const uU = UU.current.contentDocument;
+        uU.open(), uU.write("<!DOCTYPE html><html><head></head><body></body></html>"), uU.close(), AU(uU)
       }), [UU]);
-      const rU = (0, RU.useCallback)((() => {
-          ZU && ((0, cU.D)(ZU), hU(qy(ZU)), pU(function(UU, oU) {
-            const yU = vo(UU),
-              [qU, RU, DU, VU] = oU ? (0, iU.v)(oU, window.innerWidth, window.innerHeight, yU) : yU;
+      const GU = (0, aU.useCallback)((() => {
+          dU && ((0, YU.C)(dU), WU(uF(dU)), xU(function(UU, uU) {
+            const FU = ru(UU),
+              [tU, aU, gU, pU] = uU ? (0, VU.v)(uU, window.innerWidth, window.innerHeight, FU) : FU;
             return {
-              top: qU,
-              right: RU,
-              bottom: DU,
-              left: VU
+              top: tU,
+              right: aU,
+              bottom: gU,
+              left: pU
             }
-          }(ZU, sU)))
-        }), [ZU, sU]),
-        aU = (0, RU.useCallback)((() => {
-          ZU && CU(Dy(ZU))
-        }), [ZU]),
-        OU = (0, RU.useRef)((() => {}));
-      return OU.current = () => {
-        aU(), MU() || rU()
-      }, (0, RU.useLayoutEffect)((() => {
-        if (ZU) return Ho(document, ZU, (() => {
-          OU.current()
-        }), lU)
-      }), [ZU, lU]), (0, RU.useLayoutEffect)(aU, [aU, DU]), (0, RU.useLayoutEffect)((() => {
-        ZU && (bo(document, ZU, {
-          keysAbove: mU
-        }), No(document, ZU, yU, qU, kU), aU(), rU())
-      }), [ZU, yU, qU, mU, VU, kU, DU, rU, aU]), (0, RU.useEffect)((() => {
+          }(dU, sU)))
+        }), [dU, sU]),
+        PU = (0, aU.useCallback)((() => {
+          dU && eU(tF(dU))
+        }), [dU]),
+        hU = (0, aU.useRef)((() => {}));
+      return hU.current = () => {
+        PU(), NU() || GU()
+      }, (0, aU.useLayoutEffect)((() => {
+        if (dU) return Ju(document, dU, (() => {
+          hU.current()
+        }), iU)
+      }), [dU, iU]), (0, aU.useLayoutEffect)(PU, [PU, gU]), (0, aU.useLayoutEffect)((() => {
+        dU && (Su(document, dU, {
+          keysAbove: LU
+        }), ju(document, dU, FU, tU, nU), PU(), GU())
+      }), [dU, FU, tU, LU, pU, nU, gU, GU, PU]), (0, aU.useEffect)((() => {
         var UU;
-        if (!ZU) return;
-        const oU = new ResizeObserver((() => {
-          MU() || rU()
+        if (!dU) return;
+        const uU = new ResizeObserver((() => {
+          NU() || GU()
         }));
-        for (const yU of ZU.querySelectorAll(`[${bU.g}]`)) oU.observe(yU);
-        return null === (UU = ZU.fonts) || void 0 === UU || UU.ready.then(rU), () => {
-          oU.disconnect()
+        for (const FU of dU.querySelectorAll(`[${ZU.f}]`)) uU.observe(FU);
+        return null === (UU = dU.fonts) || void 0 === UU || UU.ready.then(GU), () => {
+          uU.disconnect()
         }
-      }), [ZU, rU, MU, VU]), {
-        doc: ZU,
-        boxes: TU.boxes,
-        pieces: TU.pieces,
-        insets: PU,
-        keysAbove: mU,
-        ready: wU,
-        settled: FU
+      }), [dU, GU, NU, pU]), {
+        doc: dU,
+        boxes: oU.boxes,
+        pieces: oU.pieces,
+        insets: KU,
+        keysAbove: LU,
+        ready: bU,
+        settled: CU
       }
     }
-    const My = ["Above", "Below", "Left", "Right"];
+    const pF = ["Above", "Below", "Left", "Right"];
 
-    function Zy(UU, oU, yU, qU, RU) {
-      const DU = yU[UU],
-        VU = (DU.left + DU.right) / 2,
-        kU = (DU.top + DU.bottom) / 2,
-        MU = (7.5 * oU.length + 14) / qU,
-        ZU = 18 / qU,
-        nU = {
+    function nF(UU, uU, FU, tU, aU) {
+      const gU = FU[UU],
+        pU = (gU.left + gU.right) / 2,
+        nU = (gU.top + gU.bottom) / 2,
+        NU = (7.5 * uU.length + 14) / tU,
+        dU = 18 / tU,
+        AU = {
           Above: {
-            left: VU - MU / 2,
-            top: DU.top - ZU,
-            right: VU + MU / 2,
-            bottom: DU.top
+            left: pU - NU / 2,
+            top: gU.top - dU,
+            right: pU + NU / 2,
+            bottom: gU.top
           },
           Below: {
-            left: VU - MU / 2,
-            top: DU.bottom,
-            right: VU + MU / 2,
-            bottom: DU.bottom + ZU
+            left: pU - NU / 2,
+            top: gU.bottom,
+            right: pU + NU / 2,
+            bottom: gU.bottom + dU
           },
           Left: {
-            left: DU.left - MU,
-            top: kU - ZU / 2,
-            right: DU.left,
-            bottom: kU + ZU / 2
+            left: gU.left - NU,
+            top: nU - dU / 2,
+            right: gU.left,
+            bottom: nU + dU / 2
           },
           Right: {
-            left: DU.right,
-            top: kU - ZU / 2,
-            right: DU.right + MU,
-            bottom: kU + ZU / 2
+            left: gU.right,
+            top: nU - dU / 2,
+            right: gU.right + NU,
+            bottom: nU + dU / 2
           }
         },
-        TU = oy(yU, UU),
-        hU = {
+        oU = Du(FU, UU),
+        WU = {
           left: 0,
           top: 0,
-          right: RU.width,
-          bottom: RU.height
+          right: aU.width,
+          bottom: aU.height
         };
-      return My[(0, EU.t)(My.map((UU => nU[UU])), TU, {
-        bounds: hU
+      return pF[(0, mU.r)(pF.map((UU => AU[UU])), oU, {
+        bounds: WU
       })]
     }
 
-    function ny() {
-      const [UU, oU] = (0, uU.c)();
-      return (0, RU.useMemo)((() => ({
+    function NF() {
+      const [UU, uU] = (0, TU.c)();
+      return (0, aU.useMemo)((() => ({
         width: UU,
-        height: oU
-      })), [UU, oU])
+        height: uU
+      })), [UU, uU])
     }
 
-    function Ty(UU) {
-      var oU;
+    function dF(UU) {
+      var uU;
       const {
-        layout: yU,
-        orientation: DU,
-        selected: VU,
-        onSelect: kU,
-        onMove: ZU,
-        canMove: nU,
-        actionButtons: TU,
-        joystickFixed: hU,
-        presence: PU,
-        keyNames: mU,
-        maxHeight: CU,
-        fill: wU = !1,
-        apiRef: KU
+        layout: FU,
+        orientation: gU,
+        selected: pU,
+        onSelect: nU,
+        onMove: dU,
+        canMove: AU,
+        actionButtons: oU,
+        joystickFixed: WU,
+        presence: KU,
+        keyNames: LU,
+        maxHeight: eU,
+        fill: bU = !1,
+        apiRef: qU
       } = UU, {
-        t: FU
-      } = (0, qU.J)(), eU = ny(), sU = (null !== (oU = (0, pU.g)("maxAuraLevel")) && void 0 !== oU ? oU : 0) > 0, rU = yU.hudLayouts[DU], aU = (0, RU.useRef)(null), JU = (0, RU.useRef)(null), GU = (0, RU.useRef)(null), YU = (0, RU.useRef)(null), QU = (0, RU.useRef)(null), AU = (0, RU.useRef)(null), xU = (0, XU.e)(aU).width, NU = wU ? 1 : xU > 0 ? (0, EU.B)(xU, eU.width, eU.height, CU) : 0, zU = (0, RU.useRef)((() => !1)), vU = (0, RU.useCallback)((() => zU.current()), []), tU = `${TU}:${hU}:${sU}`, {
-        doc: gU,
-        boxes: LU,
-        pieces: IU,
-        insets: BU,
-        keysAbove: jU,
-        ready: dU,
-        settled: uU
-      } = ky(GU, {
-        layout: yU,
-        orientation: DU,
-        viewport: eU,
-        replicaKey: tU,
-        joystickFixed: hU,
-        busy: vU
-      }), fU = (0, RU.useCallback)((UU => {
-        gU && No(document, gU, UU, DU, hU)
-      }), [gU, DU, hU]), Uo = (0, RU.useCallback)((UU => {
-        if (!gU || !uU) return null;
-        fU(UU);
-        const oU = Dy(gU),
-          yU = function(UU, oU) {
+        t: CU
+      } = (0, tU.C)(), vU = NF(), sU = (null !== (uU = (0, xU.i)("maxAuraLevel")) && void 0 !== uU ? uU : 0) > 0, GU = FU.hudLayouts[gU], PU = (0, aU.useRef)(null), EU = (0, aU.useRef)(null), yU = (0, aU.useRef)(null), cU = (0, aU.useRef)(null), zU = (0, aU.useRef)(null), JU = (0, aU.useRef)(null), jU = (0, HU.b)(PU).width, QU = bU ? 1 : jU > 0 ? (0, mU.B)(jU, vU.width, vU.height, eU) : 0, rU = (0, aU.useRef)((() => !1)), IU = (0, aU.useCallback)((() => rU.current()), []), kU = `${oU}:${WU}:${sU}`, {
+        doc: BU,
+        boxes: MU,
+        pieces: XU,
+        insets: RU,
+        keysAbove: fU,
+        ready: OU,
+        settled: TU
+      } = gF(yU, {
+        layout: FU,
+        orientation: gU,
+        viewport: vU,
+        replicaKey: kU,
+        joystickFixed: WU,
+        busy: IU
+      }), DU = (0, aU.useCallback)((UU => {
+        BU && ju(document, BU, UU, gU, WU)
+      }), [BU, gU, WU]), Uu = (0, aU.useCallback)((UU => {
+        if (!BU || !TU) return null;
+        DU(UU);
+        const uU = tF(BU),
+          FU = function(UU, uU) {
             let {
-              boxes: yU,
-              pieces: qU,
-              pairHome: RU
+              boxes: FU,
+              pieces: tU,
+              pairHome: aU
             } = UU;
-            const DU = qU.find((UU => bU.o.has(UU.id)));
-            if (!DU || !RU) return yU;
-            const VU = (0, EU.c)(RU),
-              kU = oU(DU.id),
-              MU = Bo(DU.box) / kU / 2,
-              ZU = (DU.box.bottom - DU.box.top) / kU / 2;
+            const gU = tU.find((UU => ZU.q.has(UU.id)));
+            if (!gU || !aU) return FU;
+            const pU = (0, mU.d)(aU),
+              nU = uU(gU.id),
+              NU = Xu(gU.box) / nU / 2,
+              dU = (gU.box.bottom - gU.box.top) / nU / 2;
             return {
-              ...yU,
+              ...FU,
               inventory: {
-                left: VU.x - MU,
-                top: VU.y - ZU,
-                right: VU.x + MU,
-                bottom: VU.y + ZU
+                left: pU.x - NU,
+                top: pU.y - dU,
+                right: pU.x + NU,
+                bottom: pU.y + dU
               }
             }
-          }(qy(gU), (oU => (0, OU.w)(UU, DU, oU)[2]));
+          }(uF(BU), (uU => (0, hU.w)(UU, gU, uU)[2]));
         return {
-          boxes: yU,
-          keysAbove: oU,
-          shopAlone: Vy(gU)
+          boxes: FU,
+          keysAbove: uU,
+          shopAlone: aF(BU)
         }
-      }), [gU, uU, fU, DU]), oo = (0, RU.useRef)(null), yo = (0, RU.useRef)(null), qo = (0, RU.useRef)(yU);
-      qo.current = yU;
-      const Ro = (0, RU.useCallback)((() => {
-        null !== oo.current && (cancelAnimationFrame(oo.current), oo.current = null)
+      }), [BU, TU, DU, gU]), uu = (0, aU.useRef)(null), Fu = (0, aU.useRef)(null), tu = (0, aU.useRef)(FU);
+      tu.current = FU;
+      const au = (0, aU.useCallback)((() => {
+        null !== uu.current && (cancelAnimationFrame(uu.current), uu.current = null)
       }), []);
-      (0, RU.useEffect)((() => Ro), [yU, Ro]);
-      const Do = (0, RU.useRef)(-1 / 0),
+      (0, aU.useEffect)((() => au), [FU, au]);
+      const gu = (0, aU.useRef)(-1 / 0),
         {
-          lockable: Vo
+          lockable: pu
         } = UU,
-        ko = (0, RU.useCallback)((UU => {
-          if (fU(UU), Do.current = performance.now(), !uU || 0 === yU.hudLayouts[DU].hudLocked.length) return;
-          const oU = yU;
-          Ro(), oo.current = requestAnimationFrame((() => {
-            var yU;
-            if (oo.current = null, qo.current !== oU) return;
-            const qU = (null === (yU = yo.current) || void 0 === yU ? void 0 : yU.from) === oU ? yo.current.measured : Uo(oU);
-            qU && (yo.current = {
-              from: oU,
-              measured: qU
-            }), fU(qU ? So(oU, UU, DU, eU, Uo, {
-              canKeep: Vo,
+        nu = (0, aU.useCallback)((UU => {
+          if (DU(UU), gu.current = performance.now(), !TU || 0 === FU.hudLayouts[gU].hudLocked.length) return;
+          const uU = FU;
+          au(), uu.current = requestAnimationFrame((() => {
+            var FU;
+            if (uu.current = null, tu.current !== uU) return;
+            const tU = (null === (FU = Fu.current) || void 0 === FU ? void 0 : FU.from) === uU ? Fu.current.measured : Uu(uU);
+            tU && (Fu.current = {
+              from: uU,
+              measured: tU
+            }), DU(tU ? fu(uU, UU, gU, vU, Uu, {
+              canKeep: pu,
               passes: 1,
-              before: qU
+              before: tU
             }) : UU)
           }))
-        }), [fU, uU, yU, DU, eU, Uo, Vo, Ro]),
-        Mo = fo({
-          preview: (UU, oU) => {
-            oU ? ko((0, OU.bb)(yU, DU, UU, oU)) : (Ro(), fU(yU))
+        }), [DU, TU, FU, gU, vU, Uu, pu, au]),
+        Nu = Yu({
+          preview: (UU, uU) => {
+            uU ? nu((0, hU.hb)(FU, gU, UU, uU)) : (au(), DU(FU))
           },
-          stageRef: JU,
-          ringRef: YU,
-          centreLineRef: QU,
-          snapCentre: yU.hudSnapCentre,
-          ready: uU,
+          stageRef: EU,
+          ringRef: cU,
+          centreLineRef: zU,
+          snapCentre: FU.hudSnapCentre,
+          ready: TU,
           measure: UU => {
-            const oU = gU && dU ? qy(gU).boxes[UU] : void 0;
-            return oU && (0, EU.k)(oU, eU.width, eU.height) ? oU : null
+            const uU = BU && OU ? uF(BU).boxes[UU] : void 0;
+            return uU && (0, mU.k)(uU, vU.width, vU.height) ? uU : null
           },
-          k: NU,
-          viewport: eU,
-          boxes: LU,
-          pieces: IU,
-          selected: VU,
-          insets: BU,
-          layout: rU,
-          canMove: nU,
-          onSelect: kU,
-          onMove: (UU, oU, yU) => {
-            Ro(), ZU(UU, oU, yU)
+          k: QU,
+          viewport: vU,
+          boxes: MU,
+          pieces: XU,
+          selected: pU,
+          insets: RU,
+          layout: GU,
+          canMove: AU,
+          onSelect: nU,
+          onMove: (UU, uU, FU) => {
+            au(), dU(UU, uU, FU)
           }
         });
-      (0, RU.useLayoutEffect)((() => {
-        zU.current = Mo.busy
-      }), [Mo.busy]);
-      const Zo = (0, RU.useRef)([]),
-        no = (0, RU.useRef)(rU.hudElements);
-      (0, RU.useEffect)((() => {
-        for (const RU of Object.keys(rU.hudElements)) {
-          var UU, oU, yU, qU;
-          (null !== (UU = null === (oU = rU.hudElements[RU]) || void 0 === oU ? void 0 : oU[2]) && void 0 !== UU ? UU : 1) > (null !== (yU = null === (qU = no.current[RU]) || void 0 === qU ? void 0 : qU[2]) && void 0 !== yU ? yU : 1) && nU(RU) && !(0, cU.B)(RU, rU.hudElements[RU]) && Zo.current.push(...(0, bU.G)(RU, jU, nU))
+      (0, aU.useLayoutEffect)((() => {
+        rU.current = Nu.busy
+      }), [Nu.busy]);
+      const du = (0, aU.useRef)([]),
+        Au = (0, aU.useRef)(GU.hudElements);
+      (0, aU.useEffect)((() => {
+        for (const aU of Object.keys(GU.hudElements)) {
+          var UU, uU, FU, tU;
+          (null !== (UU = null === (uU = GU.hudElements[aU]) || void 0 === uU ? void 0 : uU[2]) && void 0 !== UU ? UU : 1) > (null !== (FU = null === (tU = Au.current[aU]) || void 0 === tU ? void 0 : tU[2]) && void 0 !== FU ? FU : 1) && AU(aU) && !(0, YU.B)(aU, GU.hudElements[aU]) && du.current.push(...(0, ZU.D)(aU, fU, AU))
         }
-        no.current = rU.hudElements
-      }), [rU.hudElements, nU, jU]), (0, RU.useEffect)((() => {
-        if (!dU) return;
-        const UU = (0, EU.D)(eU.width, eU.height, BU);
-        for (const yU of (0, bU.D)(Zo.current.splice(0), LU, UU, nU)) {
-          const qU = LU[yU];
-          if (!qU || Mo.busy() || !(0, EU.k)(qU, eU.width, eU.height)) continue;
-          const RU = (0, EU.H)(qU, UU);
-          if (0 !== RU.x || 0 !== RU.y) {
-            var oU;
-            const [UU, qU] = null !== (oU = rU.hudElements[yU]) && void 0 !== oU ? oU : [0, 0];
-            ZU(yU, UU + RU.x / eU.width, qU + RU.y / eU.height)
+        Au.current = GU.hudElements
+      }), [GU.hudElements, AU, fU]), (0, aU.useEffect)((() => {
+        if (!OU) return;
+        const UU = (0, mU.E)(vU.width, vU.height, RU);
+        for (const FU of (0, ZU.C)(du.current.splice(0), MU, UU, AU)) {
+          const tU = MU[FU];
+          if (!tU || Nu.busy() || !(0, mU.k)(tU, vU.width, vU.height)) continue;
+          const aU = (0, mU.F)(tU, UU);
+          if (0 !== aU.x || 0 !== aU.y) {
+            var uU;
+            const [UU, tU] = null !== (uU = GU.hudElements[FU]) && void 0 !== uU ? uU : [0, 0];
+            dU(FU, UU + aU.x / vU.width, tU + aU.y / vU.height)
           }
         }
-      }), [LU, dU]), (0, RU.useImperativeHandle)(KU, (() => ({
-        setScale: (UU, oU) => {
-          ko((0, OU.bb)(yU, DU, UU, {
-            scale: oU
+      }), [MU, OU]), (0, aU.useImperativeHandle)(qU, (() => ({
+        setScale: (UU, uU) => {
+          nu((0, hU.hb)(FU, gU, UU, {
+            scale: uU
           }))
         },
         setKeyStyle: UU => {
-          fU({
-            ...yU,
+          DU({
+            ...FU,
             ...UU
           })
         },
-        keepLocks: (UU, oU) => (Ro(), So(UU, oU, DU, eU, Uo, {
-          canKeep: Vo
+        keepLocks: (UU, uU) => (au(), fu(UU, uU, gU, vU, Uu, {
+          canKeep: pu
         })),
         setSafe: UU => {
-          const oU = (0, iU.v)(UU, eU.width, eU.height, vo(null !== gU && void 0 !== gU ? gU : document));
-          ko((0, OU.jb)(yU, DU, UU)), AU.current && (AU.current.style.inset = oU.map((UU => UU * NU + "px")).join(" "))
+          const uU = (0, VU.v)(UU, vU.width, vU.height, ru(null !== BU && void 0 !== BU ? BU : document));
+          nu((0, hU.kb)(FU, gU, UU)), JU.current && (JU.current.style.inset = uU.map((UU => UU * QU + "px")).join(" "))
         }
-      })), [fU, ko, Uo, Ro, Vo, gU, yU, DU, eU, NU]);
-      const To = (0, OU.p)(rU.hudElements),
-        ho = VU ? LU[VU] : void 0,
-        Po = VU ? (0, bU.x)(VU, TU, FU, mU) : "",
-        po = (0, ro.d)(eU.width, eU.height),
-        mo = VU ? (0, WU.f)(VU, IU, rU, po) : [],
-        Co = new Set((0, cU.t)(rU.hudElements)),
-        wo = (0, cU.K)(rU, (0, cU.I)(PU.rowIcons)).state,
-        Fo = mo.join(),
-        so = (0, RU.useRef)(UU.onReady);
-      so.current = UU.onReady, (0, RU.useEffect)((() => {
+      })), [DU, nu, Uu, au, pu, BU, FU, gU, vU, QU]);
+      const ou = (0, hU.o)(GU.hudElements),
+        Wu = pU ? MU[pU] : void 0,
+        Ku = pU ? (0, ZU.z)(pU, oU, CU, LU) : "",
+        xu = (0, su.e)(vU.width, vU.height),
+        Lu = pU ? (0, wU.g)(pU, XU, GU, xu) : [],
+        eu = new Set((0, YU.x)(GU.hudElements)),
+        bu = (0, YU.F)(GU, (0, YU.E)(KU.rowIcons)).state,
+        Cu = Lu.join(),
+        iu = (0, aU.useRef)(UU.onReady);
+      iu.current = UU.onReady, (0, aU.useEffect)((() => {
         var UU;
-        null === (UU = so.current) || void 0 === UU || UU.call(so, uU)
-      }), [uU]);
-      const ao = (0, RU.useRef)(UU.onMeasured);
-      (0, RU.useLayoutEffect)((() => {
-        ao.current = UU.onMeasured
+        null === (UU = iu.current) || void 0 === UU || UU.call(iu, TU)
+      }), [TU]);
+      const Gu = (0, aU.useRef)(UU.onMeasured);
+      (0, aU.useLayoutEffect)((() => {
+        Gu.current = UU.onMeasured
       }));
-      const Oo = (0, RU.useRef)({
+      const Pu = (0, aU.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        Jo = [yy(IU), eU.width, eU.height, BU.top, BU.right, BU.bottom, BU.left, dU, tU].join("|");
-      (0, RU.useEffect)((() => {
-        const UU = Fo ? Fo.split(",") : [],
-          oU = () => {
-            var oU;
-            null === (oU = ao.current) || void 0 === oU || oU.call(ao, LU, UU, Oo.current.caps)
+        hu = [UF(XU), vU.width, vU.height, RU.top, RU.right, RU.bottom, RU.left, OU, kU].join("|");
+      (0, aU.useEffect)((() => {
+        const UU = Cu ? Cu.split(",") : [],
+          uU = () => {
+            var uU;
+            null === (uU = Gu.current) || void 0 === uU || uU.call(Gu, MU, UU, Pu.current.caps)
           };
-        let yU;
-        const qU = () => {
-          const UU = qo.current;
-          if (!gU || UU === Oo.current.layout && Jo === Oo.current.input) return !1;
-          const RU = Do.current + 250 - performance.now();
-          return UU === Oo.current.layout && (RU > 0 || vU()) ? (yU = setTimeout((() => {
-            qU() && oU()
-          }), Math.max(RU, 62.5)), !1) : (Oo.current = {
+        let FU;
+        const tU = () => {
+          const UU = tu.current;
+          if (!BU || UU === Pu.current.layout && hu === Pu.current.input) return !1;
+          const aU = gu.current + 250 - performance.now();
+          return UU === Pu.current.layout && (aU > 0 || IU()) ? (FU = setTimeout((() => {
+            tU() && uU()
+          }), Math.max(aU, 62.5)), !1) : (Pu.current = {
             layout: UU,
-            input: Jo,
+            input: hu,
             caps: {
-              hotbar: go(gU, eo),
-              cluster: Ry(gU, (0, EU.D)(eU.width, eU.height, BU), eo)
+              hotbar: ku(BU, vu),
+              cluster: FF(BU, (0, mU.E)(vU.width, vU.height, RU), vu)
             }
           }, !0)
         };
-        return qU(), oU(), () => {
-          clearTimeout(yU)
+        return tU(), uU(), () => {
+          clearTimeout(FU)
         }
-      }), [LU, Fo, gU, eU, BU, Jo, vU]);
-      const Go = UU => ({
-        left: UU.left * NU,
-        top: UU.top * NU,
-        width: (UU.right - UU.left) * NU,
-        height: (UU.bottom - UU.top) * NU
+      }), [MU, Cu, BU, vU, RU, hu, IU]);
+      const Eu = UU => ({
+        left: UU.left * QU,
+        top: UU.top * QU,
+        width: (UU.right - UU.left) * QU,
+        height: (UU.bottom - UU.top) * QU
       });
-      return (0, lU.jsx)("div", {
-        ref: aU,
-        className: MU()("HudPreviewBox", {
-          Fill: wU
+      return (0, iU.jsx)("div", {
+        ref: PU,
+        className: NU()("HudPreviewBox", {
+          Fill: bU
         }),
         style: {
-          height: eU.height * NU
+          height: vU.height * QU
         },
-        children: (0, lU.jsxs)("div", {
-          ref: JU,
+        children: (0, iU.jsxs)("div", {
+          ref: EU,
           className: "HudPreviewStage",
           style: {
-            width: eU.width * NU,
-            height: eU.height * NU
+            width: vU.width * QU,
+            height: vU.height * QU
           },
-          children: [(0, lU.jsx)("iframe", {
-            ref: GU,
+          children: [(0, iU.jsx)("iframe", {
+            ref: yU,
             className: "HudPreviewFrame",
-            title: FU("hudLayout:preview"),
+            title: CU("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: eU.width,
-              height: eU.height,
-              transform: `scale(${NU})`
+              width: vU.width,
+              height: vU.height,
+              transform: `scale(${QU})`
             }
-          }), gU && (0, SU.createPortal)((0, lU.jsx)(Ko, {
-            presence: PU,
-            portraitPhone: po,
-            hidden: To,
-            actionButtons: TU,
-            joystickFixed: hU,
-            keysAbove: jU,
+          }), BU && (0, lU.createPortal)((0, iU.jsx)(qu, {
+            presence: KU,
+            portraitPhone: xu,
+            hidden: ou,
+            actionButtons: oU,
+            joystickFixed: WU,
+            keysAbove: fU,
             auraBar: sU,
-            trayState: wo,
-            moved: Co
-          }), gU.body), (0, lU.jsxs)("div", {
+            trayState: bu,
+            moved: eu
+          }), BU.body), (0, iU.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...Mo.handlers,
-            children: [(0, lU.jsx)("div", {
-              ref: AU,
+            ...Nu.handlers,
+            children: [(0, iU.jsx)("div", {
+              ref: JU,
               className: "HudPreviewSafeZone",
               style: {
-                top: BU.top * NU,
-                right: BU.right * NU,
-                bottom: BU.bottom * NU,
-                left: BU.left * NU
+                top: RU.top * QU,
+                right: RU.right * QU,
+                bottom: RU.bottom * QU,
+                left: RU.left * QU
               }
-            }), IU.map(((UU, oU) => {
+            }), XU.map(((UU, uU) => {
               let {
-                id: yU,
-                box: qU
+                id: FU,
+                box: tU
               } = UU;
-              return (0, lU.jsx)("div", {
+              return (0, iU.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: Go((0, EU.q)(qU, 40 / NU))
-              }, `${yU}:${oU}`)
-            })), rU.hudLocked.map((UU => {
-              const oU = LU[UU];
-              return oU && (0, lU.jsx)("span", {
+                style: Eu((0, mU.p)(tU, 40 / QU))
+              }, `${FU}:${uU}`)
+            })), GU.hudLocked.map((UU => {
+              const uU = MU[UU];
+              return uU && (0, iU.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: oU.right * NU,
-                  top: oU.top * NU
+                  left: uU.right * QU,
+                  top: uU.top * QU
                 },
-                children: (0, lU.jsx)(HU.c, {
+                children: (0, iU.jsx)(SU.c, {
                   name: "lock"
                 })
               }, UU)
-            })), (0, lU.jsx)("div", {
-              ref: QU,
+            })), (0, iU.jsx)("div", {
+              ref: zU,
               className: "HudPreviewCentreLine",
               style: {
-                left: eU.width / 2 * NU
+                left: vU.width / 2 * QU
               }
-            }), VU && ho && (0, lU.jsx)("div", {
-              ref: YU,
-              className: MU()("HudPreviewRing", {
-                Fixed: !nU(VU),
-                Overlap: mo.length > 0
+            }), pU && Wu && (0, iU.jsx)("div", {
+              ref: cU,
+              className: NU()("HudPreviewRing", {
+                Fixed: !AU(pU),
+                Overlap: Lu.length > 0
               }),
-              style: Go(ho),
-              children: (0, lU.jsx)("span", {
-                className: MU()("HudPreviewRingLabel", Zy(VU, Po, LU, NU, eU)),
-                children: Po
+              style: Eu(Wu),
+              children: (0, iU.jsx)("span", {
+                className: NU()("HudPreviewRingLabel", nF(pU, Ku, MU, QU, vU)),
+                children: Ku
               })
             })]
           })]
         })
       })
     }
-    var hy = yU(10680);
-    const Py = "hudFullScreen";
+    var AF = FU(10926);
+    const oF = "hudFullScreen";
 
-    function py(UU) {
+    function WF(UU) {
       let {
-        onScale: oU,
-        onHidden: yU,
-        onReset: DU,
-        locked: VU,
-        lockable: kU,
-        onLocked: MU,
-        onClose: nU,
-        ...TU
+        onScale: uU,
+        onHidden: FU,
+        onReset: gU,
+        locked: pU,
+        lockable: nU,
+        onLocked: NU,
+        onClose: AU,
+        ...oU
       } = UU;
       const {
-        t: hU
-      } = (0, qU.J)(), PU = (0, RU.useRef)(null);
-      (0, dU.u)("popup", PU, nU),
+        t: WU
+      } = (0, tU.C)(), KU = (0, aU.useRef)(null);
+      (0, OU.v)("popup", KU, AU),
       function(UU) {
-        const oU = (0, RU.useRef)(UU);
-        oU.current = UU, (0, RU.useEffect)((() => {
+        const uU = (0, aU.useRef)(UU);
+        uU.current = UU, (0, aU.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [Py]: !0
+            [oF]: !0
           }, "");
           let UU = !1;
-          const yU = () => {
-            UU = !0, oU.current()
+          const FU = () => {
+            UU = !0, uU.current()
           };
-          return window.addEventListener("popstate", yU), () => {
-            var oU;
-            window.removeEventListener("popstate", yU), !UU && null !== (oU = window.history.state) && void 0 !== oU && oU[Py] && window.history.back()
+          return window.addEventListener("popstate", FU), () => {
+            var uU;
+            window.removeEventListener("popstate", FU), !UU && null !== (uU = window.history.state) && void 0 !== uU && uU[oF] && window.history.back()
           }
         }), [])
-      }(nU), (0, RU.useEffect)((() => {
+      }(AU), (0, aU.useEffect)((() => {
         function UU(UU) {
-          "Escape" === UU.key && (UU.stopPropagation(), nU())
+          "Escape" === UU.key && (UU.stopPropagation(), AU())
         }
         return window.addEventListener("keydown", UU, !0), () => {
           window.removeEventListener("keydown", UU, !0)
         }
-      }), [nU]);
+      }), [AU]);
       const {
-        selected: pU
-      } = TU, mU = (0, RU.useRef)(null), CU = (0, RU.useRef)(null), [wU, KU] = (0, RU.useState)(!1);
-      (0, hy.e)(CU, !wU);
-      const [FU, eU] = (0, RU.useState)(null), [sU, rU] = (0, RU.useState)([]), [aU, OU] = Fo(), JU = (0, RU.useRef)(TU.selected);
-      JU.current = TU.selected;
-      const GU = (0, RU.useRef)({}),
-        YU = (0, RU.useCallback)((() => {
-          const UU = mU.current;
-          UU && eU(function(UU, oU, yU) {
-            var qU;
+        selected: xU
+      } = oU, LU = (0, aU.useRef)(null), eU = (0, aU.useRef)(null), [bU, qU] = (0, aU.useState)(!1);
+      (0, AF.d)(eU, !bU);
+      const [CU, vU] = (0, aU.useState)(null), [sU, GU] = (0, aU.useState)([]), [PU, hU] = Cu(), EU = (0, aU.useRef)(oU.selected);
+      EU.current = oU.selected;
+      const yU = (0, aU.useRef)({}),
+        cU = (0, aU.useCallback)((() => {
+          const UU = LU.current;
+          UU && vU(function(UU, uU, FU) {
+            var tU;
             const {
-              innerWidth: RU,
-              innerHeight: DU
-            } = window, VU = UU.offsetWidth, kU = UU.offsetHeight, MU = Math.max(zo()[0], 6), ZU = [];
-            for (const hU of [MU, .2 * DU, .5 * DU - kU / 2, .33 * DU])
-              for (const UU of [.5, .3, .7]) ZU.push({
-                left: Math.max(0, Math.min(RU - VU - 6, Math.max(6, RU * UU - VU / 2))),
-                top: hU
+              innerWidth: aU,
+              innerHeight: gU
+            } = window, pU = UU.offsetWidth, nU = UU.offsetHeight, NU = Math.max(Qu()[0], 6), dU = [];
+            for (const WU of [NU, .2 * gU, .5 * gU - nU / 2, .33 * gU])
+              for (const UU of [.5, .3, .7]) dU.push({
+                left: Math.max(0, Math.min(aU - pU - 6, Math.max(6, aU * UU - pU / 2))),
+                top: WU
               });
-            const nU = ZU.map((UU => ({
+            const AU = dU.map((UU => ({
                 left: UU.left - 6,
                 top: UU.top - 6,
-                right: UU.left + VU + 6,
-                bottom: UU.top + kU + 6
+                right: UU.left + pU + 6,
+                bottom: UU.top + nU + 6
               }))),
-              TU = oy(oU, yU);
-            return ZU[(0, EU.t)(nU, TU, {
-              avoid: yU && null !== (qU = oU[yU]) && void 0 !== qU ? qU : null
+              oU = Du(uU, FU);
+            return dU[(0, mU.r)(AU, oU, {
+              avoid: FU && null !== (tU = uU[FU]) && void 0 !== tU ? tU : null
             })]
-          }(UU, GU.current, JU.current))
+          }(UU, yU.current, EU.current))
         }), []),
-        QU = (0, RU.useCallback)(((UU, oU, yU) => {
-          rU(oU), OU(yU), GU.current = UU, YU()
-        }), [YU, OU]);
-      return (0, RU.useLayoutEffect)(YU, [TU.selected, YU]), (0, SU.createPortal)((0, lU.jsxs)("div", {
-        ref: PU,
+        zU = (0, aU.useCallback)(((UU, uU, FU) => {
+          GU(uU), hU(FU), yU.current = UU, cU()
+        }), [cU, hU]);
+      return (0, aU.useLayoutEffect)(cU, [oU.selected, cU]), (0, lU.createPortal)((0, iU.jsxs)("div", {
+        ref: KU,
         className: "HudFullScreenEditor",
-        children: [(0, lU.jsx)(Ty, {
-          ...TU,
+        children: [(0, iU.jsx)(dF, {
+          ...oU,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: QU,
-          onReady: KU,
-          lockable: kU
-        }), (0, lU.jsxs)("div", {
-          ref: mU,
+          onMeasured: zU,
+          onReady: qU,
+          lockable: nU
+        }), (0, iU.jsxs)("div", {
+          ref: LU,
           className: "HudFullScreenToolbar",
-          style: null === FU ? void 0 : {
-            left: FU.left,
-            top: FU.top,
+          style: null === CU ? void 0 : {
+            left: CU.left,
+            top: CU.top,
             transform: "none"
           },
-          children: [(0, lU.jsx)("div", {
-            ref: CU,
+          children: [(0, iU.jsx)("div", {
+            ref: eU,
             className: "HudFullScreenControls",
-            children: (0, lU.jsx)(so, {
-              selected: pU,
-              layout: TU.layout.hudLayouts[TU.orientation],
-              actionButtons: TU.actionButtons,
-              keyNames: TU.keyNames,
+            children: (0, iU.jsx)(iu, {
+              selected: xU,
+              layout: oU.layout.hudLayouts[oU.orientation],
+              actionButtons: oU.actionButtons,
+              keyNames: oU.keyNames,
               overlaps: sU,
-              scaleCaps: aU,
-              onScale: oU,
-              onHidden: yU,
-              onReset: DU,
-              locked: VU,
-              lockable: kU,
-              onLocked: MU,
-              joystickFixed: TU.joystickFixed
+              scaleCaps: PU,
+              onScale: uU,
+              onHidden: FU,
+              onReset: gU,
+              locked: pU,
+              lockable: nU,
+              onLocked: NU,
+              joystickFixed: oU.joystickFixed
             })
-          }), (0, lU.jsx)(ZU.e, {
+          }), (0, iU.jsx)(dU.f, {
             className: "HudFullScreenDone",
-            onClick: nU,
+            onClick: AU,
             padDefaultFocus: !0,
-            children: hU("hudLayout:done")
+            children: WU("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var my = yU(10689);
-    const Cy = [{
-      colour: yU(3816).b,
+    var KF = FU(10931);
+    const xF = [{
+      colour: FU(3938).e,
       name: "default"
     }, {
       colour: "#e34f4f",
@@ -2153,339 +2153,339 @@ export const modules = {
       name: "black"
     }];
 
-    function wy(UU) {
+    function LF(UU) {
       let {
-        colour: oU,
-        previewApi: yU
+        colour: uU,
+        previewApi: FU
       } = UU;
       const {
-        t: DU
-      } = (0, qU.J)(), [VU, kU] = (0, RU.useState)(null), MU = (0, RU.useRef)(null), ZU = (0, RU.useRef)(), nU = (0, RU.useRef)(!1), TU = (0, RU.useCallback)((() => {
-        clearTimeout(ZU.current), null !== MU.current && ((0, OU.S)(MU.current), MU.current = null)
+        t: gU
+      } = (0, tU.C)(), [pU, nU] = (0, aU.useState)(null), NU = (0, aU.useRef)(null), dU = (0, aU.useRef)(), AU = (0, aU.useRef)(!1), oU = (0, aU.useCallback)((() => {
+        clearTimeout(dU.current), null !== NU.current && ((0, hU.Q)(NU.current), NU.current = null)
       }), []);
-      return (0, RU.useEffect)((() => TU), [TU]), (0, lU.jsx)(my.e, {
-        label: DU("hudLayout:keyColour"),
-        value: null !== VU && void 0 !== VU ? VU : oU,
-        swatches: Cy.map((UU => ({
+      return (0, aU.useEffect)((() => oU), [oU]), (0, iU.jsx)(KF.e, {
+        label: gU("hudLayout:keyColour"),
+        value: null !== pU && void 0 !== pU ? pU : uU,
+        swatches: xF.map((UU => ({
           colour: UU.colour,
-          label: DU(`hudLayout:keyColour_${UU.name}`)
+          label: gU(`hudLayout:keyColour_${UU.name}`)
         }))),
-        customLabel: DU("hudLayout:keyColourCustom"),
+        customLabel: gU("hudLayout:keyColourCustom"),
         onChange: UU => {
-          var oU;
-          MU.current = UU, kU(UU), null === (oU = yU.current) || void 0 === oU || oU.setKeyStyle({
+          var uU;
+          NU.current = UU, nU(UU), null === (uU = FU.current) || void 0 === uU || uU.setKeyStyle({
             hudKeyColour: UU
-          }), clearTimeout(ZU.current), ZU.current = setTimeout((() => {
-            TU(), kU(null)
-          }), 250), nU.current || (nU.current = !0, (0, rU.reportAnalyticsClick)({
+          }), clearTimeout(dU.current), dU.current = setTimeout((() => {
+            oU(), nU(null)
+          }), 250), AU.current || (AU.current = !0, (0, GU.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const Ky = UU => `${Math.round(100*UU)}%`;
+    const eF = UU => `${Math.round(100*UU)}%`;
 
-    function Fy(UU) {
+    function bF(UU) {
       let {
-        info: oU,
-        tuple: yU,
-        props: RU
+        info: uU,
+        tuple: FU,
+        props: aU
       } = UU;
       const {
-        t: DU
-      } = (0, qU.J)();
-      return (0, lU.jsx)(PU.g, {
-        name: DU("hudLayout:size"),
-        min: OU.h,
-        max: OU.f,
-        step: eo,
-        initValue: yU[2],
-        disabled: RU.locked.has(oU.id),
-        selectableMax: RU.scaleCaps[oU.id],
-        cappedNote: DU("hudLayout:sizeCapped"),
-        format: Ky,
+        t: gU
+      } = (0, tU.C)();
+      return (0, iU.jsx)(KU.g, {
+        name: gU("hudLayout:size"),
+        min: hU.h,
+        max: hU.f,
+        step: vu,
+        initValue: FU[2],
+        disabled: aU.locked.has(uU.id),
+        selectableMax: aU.scaleCaps[uU.id],
+        cappedNote: gU("hudLayout:sizeCapped"),
+        format: eF,
         onChange: UU => {
-          RU.onScalePreview(oU.id, UU)
+          aU.onScalePreview(uU.id, UU)
         },
         onChangeComplete: UU => {
-          RU.onScale(oU.id, UU)
+          aU.onScale(uU.id, UU)
         }
       })
     }
 
-    function ey(UU) {
+    function qF(UU) {
       const {
-        t: oU
-      } = (0, qU.J)(), {
-        present: yU,
-        elements: DU,
-        selected: VU,
-        onSelect: kU,
-        onHidden: ZU,
-        onReset: nU,
-        note: TU,
-        actionButtons: hU,
-        keyNames: PU,
-        sizeBesidePreview: pU,
-        locked: mU,
-        lockable: CU,
-        onLocked: wU
+        t: uU
+      } = (0, tU.C)(), {
+        present: FU,
+        elements: gU,
+        selected: pU,
+        onSelect: nU,
+        onHidden: dU,
+        onReset: AU,
+        note: oU,
+        actionButtons: WU,
+        keyNames: KU,
+        sizeBesidePreview: xU,
+        locked: LU,
+        lockable: eU,
+        onLocked: bU
       } = UU, {
-        rowIconsOpen: KU,
-        onRowIconsOpen: FU
-      } = UU, eU = (0, RU.useRef)(null), sU = null !== VU && (KU || !(0, OU.J)(VU));
-      return (0, RU.useEffect)((() => {
+        rowIconsOpen: qU,
+        onRowIconsOpen: CU
+      } = UU, vU = (0, aU.useRef)(null), sU = null !== pU && (qU || !(0, hU.J)(pU));
+      return (0, aU.useEffect)((() => {
         var UU;
-        const oU = VU ? null === (UU = eU.current) || void 0 === UU ? void 0 : UU.querySelector(`[data-hud-row="${VU}"]`) : null;
-        if (!oU) return;
-        const yU = oU.closest(".SettingsMenuRight"),
-          qU = performance.now();
-        let RU = null;
-        const DU = () => {
-            clearInterval(MU), null === yU || void 0 === yU || yU.removeEventListener("scroll", kU)
+        const uU = pU ? null === (UU = vU.current) || void 0 === UU ? void 0 : UU.querySelector(`[data-hud-row="${pU}"]`) : null;
+        if (!uU) return;
+        const FU = uU.closest(".SettingsMenuRight"),
+          tU = performance.now();
+        let aU = null;
+        const gU = () => {
+            clearInterval(NU), null === FU || void 0 === FU || FU.removeEventListener("scroll", nU)
           },
-          kU = () => {
-            Eo() || DU()
+          nU = () => {
+            Tu() || gU()
           },
-          MU = setInterval((() => {
+          NU = setInterval((() => {
             const UU = performance.now();
-            UU - qU > 1500 ? DU() : Eo() ? RU = null : null === RU ? RU = UU : UU - RU >= 150 && (DU(), function(UU) {
-              var oU;
-              const yU = UU.closest(".SettingsMenuRight"),
-                qU = null === (oU = UU.closest(".HudLayoutSettings")) || void 0 === oU ? void 0 : oU.querySelector(".HudLayoutPreviewBox");
-              if (!yU || !qU) return;
-              const RU = qU.getBoundingClientRect().bottom + 8,
-                DU = yU.getBoundingClientRect().bottom - 8,
-                VU = UU.getBoundingClientRect();
-              VU.top < RU ? yU.scrollBy({
-                top: VU.top - RU,
+            UU - tU > 1500 ? gU() : Tu() ? aU = null : null === aU ? aU = UU : UU - aU >= 150 && (gU(), function(UU) {
+              var uU;
+              const FU = UU.closest(".SettingsMenuRight"),
+                tU = null === (uU = UU.closest(".HudLayoutSettings")) || void 0 === uU ? void 0 : uU.querySelector(".HudLayoutPreviewBox");
+              if (!FU || !tU) return;
+              const aU = tU.getBoundingClientRect().bottom + 8,
+                gU = FU.getBoundingClientRect().bottom - 8,
+                pU = UU.getBoundingClientRect();
+              pU.top < aU ? FU.scrollBy({
+                top: pU.top - aU,
                 behavior: "smooth"
-              }) : VU.bottom > DU && yU.scrollBy({
-                top: Math.min(VU.bottom - DU, VU.top - RU),
+              }) : pU.bottom > gU && FU.scrollBy({
+                top: Math.min(pU.bottom - gU, pU.top - aU),
                 behavior: "smooth"
               })
-            }(oU))
+            }(uU))
           }), 50);
-        return null === yU || void 0 === yU || yU.addEventListener("scroll", kU, {
+        return null === FU || void 0 === FU || FU.addEventListener("scroll", nU, {
           passive: !0
-        }), DU
-      }), [VU, sU]), (0, lU.jsx)("div", {
-        ref: eU,
+        }), gU
+      }), [pU, sU]), (0, iU.jsx)("div", {
+        ref: vU,
         className: "SettingBoxGroup HudElementList",
-        children: bU.l.filter((UU => yU.has(UU.id) && (KU || !(0, OU.J)(UU.id)))).map((yU => {
-          const qU = (0, OU.z)(DU, yU.id),
-            RU = (0, OU.s)(DU, yU.id),
-            eU = yU.id === VU,
-            sU = yU.scale && !pU,
-            rU = TU(yU.id, eU);
-          return (0, lU.jsxs)("div", {
-            "data-hud-row": yU.id,
-            className: MU()("SettingBox HudElementRow", {
-              Open: eU,
-              Hidden: RU,
-              Child: void 0 !== yU.parent,
-              Grandchild: (0, bU.s)(yU.id).length > 1
+        children: ZU.m.filter((UU => FU.has(UU.id) && (qU || !(0, hU.J)(UU.id)))).map((FU => {
+          const tU = (0, hU.y)(gU, FU.id),
+            aU = (0, hU.p)(gU, FU.id),
+            vU = FU.id === pU,
+            sU = FU.scale && !xU,
+            GU = oU(FU.id, vU);
+          return (0, iU.jsxs)("div", {
+            "data-hud-row": FU.id,
+            className: NU()("SettingBox HudElementRow", {
+              Open: vU,
+              Hidden: aU,
+              Child: void 0 !== FU.parent,
+              Grandchild: (0, ZU.v)(FU.id).length > 1
             }),
-            children: [(0, lU.jsxs)("div", {
+            children: [(0, iU.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, lU.jsx)("button", {
+              children: [(0, iU.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": sU ? eU : void 0,
+                "aria-expanded": sU ? vU : void 0,
                 onClick: () => {
-                  kU(yU.id)
+                  nU(FU.id)
                 },
-                children: (0, lU.jsxs)("span", {
+                children: (0, iU.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, bU.x)(yU.id, hU, oU, PU), yU.scale && 1 !== qU[2] && !(eU && sU) && (0, lU.jsxs)(lU.Fragment, {
-                    children: [" ", (0, lU.jsx)("span", {
+                  children: [(0, ZU.z)(FU.id, WU, uU, KU), FU.scale && 1 !== tU[2] && !(vU && sU) && (0, iU.jsxs)(iU.Fragment, {
+                    children: [" ", (0, iU.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: Ky(qU[2])
+                      children: eF(tU[2])
                     })]
-                  }), sU && (0, lU.jsxs)(lU.Fragment, {
-                    children: [" ", (0, lU.jsx)("span", {
+                  }), sU && (0, iU.jsxs)(iU.Fragment, {
+                    children: [" ", (0, iU.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, lU.jsx)(vU, {
+              }), (0, iU.jsx)(IU, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: yU.id,
-                actionButtons: hU,
-                keyNames: PU,
-                locked: mU.has(yU.id),
-                lockable: CU(yU.id),
-                onLocked: wU
-              }), "menu" === yU.id && (0, lU.jsx)(tU, {
+                id: FU.id,
+                actionButtons: WU,
+                keyNames: KU,
+                locked: LU.has(FU.id),
+                lockable: eU(FU.id),
+                onLocked: bU
+              }), "menu" === FU.id && (0, iU.jsx)(kU, {
                 className: "HudElementRowIcon",
-                open: KU,
-                name: (0, bU.x)(yU.id, hU, oU, PU),
-                onToggle: FU
-              }), "menu" !== yU.id && (0, lU.jsx)(NU, {
+                open: qU,
+                name: (0, ZU.z)(FU.id, WU, uU, KU),
+                onToggle: CU
+              }), "menu" !== FU.id && (0, iU.jsx)(QU, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: yU.id,
-                elements: DU,
-                actionButtons: hU,
-                keyNames: PU,
-                onHidden: ZU
-              }), (0, lU.jsx)(zU, {
+                id: FU.id,
+                elements: gU,
+                actionButtons: WU,
+                keyNames: KU,
+                onHidden: dU
+              }), (0, iU.jsx)(rU, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: mU.has(yU.id),
-                id: yU.id,
-                elements: DU,
-                actionButtons: hU,
-                keyNames: PU,
-                onReset: nU
+                locked: LU.has(FU.id),
+                id: FU.id,
+                elements: gU,
+                actionButtons: WU,
+                keyNames: KU,
+                onReset: AU
               })]
-            }), eU && sU && (0, lU.jsx)(Fy, {
-              info: yU,
-              tuple: qU,
+            }), vU && sU && (0, iU.jsx)(bF, {
+              info: FU,
+              tuple: tU,
               props: UU
-            }), rU && (0, lU.jsx)("div", {
+            }), GU && (0, iU.jsx)("div", {
               className: "HudElementNote",
-              children: rU
+              children: GU
             })]
-          }, yU.id)
+          }, FU.id)
         }))
       })
     }
 
-    function ly(UU) {
+    function CF(UU) {
       let {
-        preview: oU,
-        quick: yU,
-        onFullScreen: DU,
-        resting: VU,
-        onSidePanel: kU
+        preview: uU,
+        quick: FU,
+        onFullScreen: gU,
+        resting: pU,
+        onSidePanel: nU
       } = UU;
       const {
-        t: MU
-      } = (0, qU.J)(), nU = ny(), TU = (0, RU.useRef)(null), {
-        width: hU
-      } = (0, XU.e)(TU), PU = Math.floor(nU.width * Math.min(1, oU.maxHeight / nU.height)), pU = hU - PU - 12, mU = pU >= 130, CU = hU > 0;
-      (0, RU.useEffect)((() => {
-        CU && kU(mU)
-      }), [CU, mU, kU]);
-      const wU = (0, EU.B)(mU ? PU : hU, nU.width, nU.height, oU.maxHeight),
-        KU = VU ? (0, lU.jsx)("div", {
+        t: NU
+      } = (0, tU.C)(), AU = NF(), oU = (0, aU.useRef)(null), {
+        width: WU
+      } = (0, HU.b)(oU), KU = Math.floor(AU.width * Math.min(1, uU.maxHeight / AU.height)), xU = WU - KU - 12, LU = xU >= 130, eU = WU > 0;
+      (0, aU.useEffect)((() => {
+        eU && nU(LU)
+      }), [eU, LU, nU]);
+      const bU = (0, mU.B)(LU ? KU : WU, AU.width, AU.height, uU.maxHeight),
+        qU = pU ? (0, iU.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: nU.height * wU
+            height: AU.height * bU
           }
-        }) : (0, lU.jsx)(Ty, {
-          ...oU
+        }) : (0, iU.jsx)(dF, {
+          ...uU
         }),
-        FU = UU => (0, lU.jsxs)(ZU.S, {
+        CU = UU => (0, iU.jsxs)(dU.bb, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: MU("hudLayout:fullScreen"),
+          ariaLabel: NU("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: DU,
-          children: [(0, lU.jsx)(HU.c, {
+          onClick: gU,
+          children: [(0, iU.jsx)(SU.c, {
             name: "expand"
-          }), UU && (0, lU.jsx)("span", {
-            children: MU("hudLayout:fullScreen")
+          }), UU && (0, iU.jsx)("span", {
+            children: NU("hudLayout:fullScreen")
           })]
         });
-      return (0, lU.jsxs)("div", {
-        ref: TU,
+      return (0, iU.jsxs)("div", {
+        ref: oU,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [hU > 0 && mU && (0, lU.jsxs)("div", {
+        children: [WU > 0 && LU && (0, iU.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             style: {
-              width: PU
+              width: KU
             },
-            children: KU
-          }), (0, lU.jsx)("div", {
+            children: qU
+          }), (0, iU.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, lU.jsx)(so, {
-              selected: oU.selected,
-              ...yU,
-              joystickFixed: oU.joystickFixed,
-              extra: FU(!oU.selected || pU >= 278)
+            children: (0, iU.jsx)(iu, {
+              selected: uU.selected,
+              ...FU,
+              joystickFixed: uU.joystickFixed,
+              extra: CU(!uU.selected || xU >= 278)
             })
           })]
-        }), hU > 0 && !mU && (0, lU.jsxs)(lU.Fragment, {
-          children: [KU, (0, lU.jsx)("div", {
+        }), WU > 0 && !LU && (0, iU.jsxs)(iU.Fragment, {
+          children: [qU, (0, iU.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: FU(!1)
+            children: CU(!1)
           })]
         })]
       })
     }
-    var sy = yU(5761),
-      ry = yU(3802),
-      ay = yU(3744);
-    const Oy = UU => {
-      const oU = iU.q * ("sides" === UU ? window.innerWidth : window.innerHeight);
-      return Math.min(64, 2 * Math.floor(oU / 2))
+    var vF = FU(5919),
+      iF = FU(3930),
+      sF = FU(3869);
+    const GF = UU => {
+      const uU = VU.p * ("sides" === UU ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(uU / 2))
     };
 
-    function Jy(UU, oU, yU) {
-      const [qU, RU, DU, VU] = UU;
-      return "sides" === oU ? [qU, yU, DU, yU] : [yU, RU, yU, VU]
+    function PF(UU, uU, FU) {
+      const [tU, aU, gU, pU] = UU;
+      return "sides" === uU ? [tU, FU, gU, FU] : [FU, aU, FU, pU]
     }
-    const Gy = [null, null, null, null],
-      Yy = UU => `${UU}px`;
+    const hF = [null, null, null, null],
+      EF = UU => `${UU}px`;
 
-    function Qy(UU) {
+    function yF(UU) {
       let {
-        safe: oU,
-        onPreview: yU,
-        onCommit: DU
+        safe: uU,
+        onPreview: FU,
+        onCommit: gU
       } = UU;
       const {
-        t: VU
-      } = (0, qU.J)(), kU = (0, iU.v)(null !== oU && void 0 !== oU ? oU : Gy, window.innerWidth, window.innerHeight, vo(document).map(Math.round)), MU = (0, RU.useRef)(null !== oU && void 0 !== oU ? oU : Gy);
-      MU.current = null !== oU && void 0 !== oU ? oU : Gy;
-      const nU = UU => {
-        const oU = Math.min(Oy(UU), "sides" === UU ? Math.max(kU[1], kU[3]) : Math.max(kU[0], kU[2]));
-        return (0, lU.jsx)(PU.g, {
-          name: VU("sides" === UU ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: pU
+      } = (0, tU.C)(), nU = (0, VU.v)(null !== uU && void 0 !== uU ? uU : hF, window.innerWidth, window.innerHeight, ru(document).map(Math.round)), NU = (0, aU.useRef)(null !== uU && void 0 !== uU ? uU : hF);
+      NU.current = null !== uU && void 0 !== uU ? uU : hF;
+      const AU = UU => {
+        const uU = Math.min(GF(UU), "sides" === UU ? Math.max(nU[1], nU[3]) : Math.max(nU[0], nU[2]));
+        return (0, iU.jsx)(KU.g, {
+          name: pU("sides" === UU ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: Oy(UU),
+          max: GF(UU),
           step: 2,
-          initValue: oU,
-          format: Yy,
-          onChange: oU => {
-            yU(Jy(MU.current, UU, oU))
+          initValue: uU,
+          format: EF,
+          onChange: uU => {
+            FU(PF(NU.current, UU, uU))
           },
-          onChangeComplete: qU => {
-            if (qU === oU) return void yU(MU.current);
-            const RU = Jy(MU.current, UU, qU);
-            MU.current = RU, DU(RU), (0, rU.reportAnalyticsClick)({
+          onChangeComplete: tU => {
+            if (tU === uU) return void FU(NU.current);
+            const aU = PF(NU.current, UU, tU);
+            NU.current = aU, gU(aU), (0, GU.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
               value: UU
             })
           }
         })
       };
-      return (0, lU.jsxs)("div", {
+      return (0, iU.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, lU.jsxs)("div", {
+        children: [(0, iU.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, lU.jsx)("div", {
-            children: VU("hudLayout:safeZone")
-          }), (0, lU.jsx)(ZU.S, {
-            active: null === oU,
-            pressed: null === oU,
+          children: [(0, iU.jsx)("div", {
+            children: pU("hudLayout:safeZone")
+          }), (0, iU.jsx)(dU.bb, {
+            active: null === uU,
+            pressed: null === uU,
             onClick: () => {
-              DU(null)
+              gU(null)
             },
-            children: VU("hudLayout:safeZoneAuto")
+            children: pU("hudLayout:safeZoneAuto")
           })]
-        }), nU("sides"), nU("ends")]
+        }), AU("sides"), AU("ends")]
       })
     }
-    const Ay = {
+    const cF = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2496,328 +2496,328 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function Hy() {
+    function zF() {
       const {
         t: UU
-      } = (0, qU.J)(), oU = (0, OU._)(), {
-        clientEscMenuOptions: yU
-      } = (0, nU.q)(["clientEscMenuOptions"]), DU = (0, JU.i)(), VU = oU.hudLayouts[DU], [kU, MU] = (0, RU.useState)(null), {
-        rowIconsOpen: TU,
-        onRowIconsOpen: hU,
-        select: pU
-      } = function(UU, oU) {
-        const [yU, qU] = (0, RU.useState)((() => OU.C.some((oU => void 0 !== UU.hudElements[oU] || UU.hudLocked.includes(oU))))), DU = (0, RU.useCallback)((UU => {
-          oU(UU), (0, OU.J)(UU) && qU(!0)
-        }), [oU]);
+      } = (0, tU.C)(), uU = (0, hU.db)(), {
+        clientEscMenuOptions: FU
+      } = (0, AU.m)(["clientEscMenuOptions"]), gU = (0, EU.h)(), pU = uU.hudLayouts[gU], [nU, NU] = (0, aU.useState)(null), {
+        rowIconsOpen: oU,
+        onRowIconsOpen: WU,
+        select: xU
+      } = function(UU, uU) {
+        const [FU, tU] = (0, aU.useState)((() => hU.B.some((uU => void 0 !== UU.hudElements[uU] || UU.hudLocked.includes(uU))))), gU = (0, aU.useCallback)((UU => {
+          uU(UU), (0, hU.J)(UU) && tU(!0)
+        }), [uU]);
         return {
-          rowIconsOpen: yU,
-          onRowIconsOpen: qU,
-          select: DU
+          rowIconsOpen: FU,
+          onRowIconsOpen: tU,
+          select: gU
         }
-      }(VU, MU), [mU, CU] = (0, RU.useState)([]), [wU, KU] = (0, RU.useState)(null), [FU, eU] = Fo(), sU = (0, RU.useCallback)(((UU, oU, yU) => {
-        CU(oU), eU(yU);
-        const qU = Object.keys(UU);
-        KU((UU => (null === UU || void 0 === UU ? void 0 : UU.size) === qU.length && qU.every((oU => UU.has(oU))) ? UU : new Set(qU)))
-      }), [eU]), {
-        gameState: aU
-      } = (0, nU.q)(["gameState"]), GU = (0, ry.i)(), QU = (0, ay.s)(), [AU] = (0, RU.useState)((() => {
-        var UU, oU, yU, qU;
-        return "inGame" === aU ? (0, oo.z)(document, GU, {
-          rightOfCamera: null !== (UU = null === (oU = QU.rightOfCamera) || void 0 === oU ? void 0 : oU.icon) && void 0 !== UU ? UU : null,
-          leftEnd: null !== (yU = null === (qU = QU.leftEnd) || void 0 === qU ? void 0 : qU.icon) && void 0 !== yU ? yU : null
-        }) : oo.e
-      })), HU = (0, RU.useRef)(null), xU = (0, RU.useRef)(null), NU = function(UU) {
-        const [oU, yU] = (0, RU.useState)((() => .4 * window.innerHeight));
-        return (0, RU.useLayoutEffect)((() => {
-          var oU;
-          const qU = null === (oU = UU.current) || void 0 === oU ? void 0 : oU.closest(".SettingsMenuRight");
-          if (!qU) return;
-          const RU = () => {
-            const UU = qU.clientHeight < by ? .4 : .5;
-            yU(Math.max(80, qU.clientHeight * UU - 24))
+      }(pU, NU), [LU, eU] = (0, aU.useState)([]), [bU, qU] = (0, aU.useState)(null), [CU, vU] = Cu(), sU = (0, aU.useCallback)(((UU, uU, FU) => {
+        eU(uU), vU(FU);
+        const tU = Object.keys(UU);
+        qU((UU => (null === UU || void 0 === UU ? void 0 : UU.size) === tU.length && tU.every((uU => UU.has(uU))) ? UU : new Set(tU)))
+      }), [vU]), {
+        gameState: PU
+      } = (0, AU.m)(["gameState"]), yU = (0, iF.i)(), zU = (0, sF.r)(), [JU] = (0, aU.useState)((() => {
+        var UU, uU, FU, tU;
+        return "inGame" === PU ? (0, uu.D)(document, yU, {
+          rightOfCamera: null !== (UU = null === (uU = zU.rightOfCamera) || void 0 === uU ? void 0 : uU.icon) && void 0 !== UU ? UU : null,
+          leftEnd: null !== (FU = null === (tU = zU.leftEnd) || void 0 === tU ? void 0 : tU.icon) && void 0 !== FU ? FU : null
+        }) : uu.d
+      })), SU = (0, aU.useRef)(null), jU = (0, aU.useRef)(null), QU = function(UU) {
+        const [uU, FU] = (0, aU.useState)((() => .4 * window.innerHeight));
+        return (0, aU.useLayoutEffect)((() => {
+          var uU;
+          const tU = null === (uU = UU.current) || void 0 === uU ? void 0 : uU.closest(".SettingsMenuRight");
+          if (!tU) return;
+          const aU = () => {
+            const UU = tU.clientHeight < JF ? .4 : .5;
+            FU(Math.max(80, tU.clientHeight * UU - 24))
           };
-          RU();
-          const DU = new ResizeObserver(RU);
-          return DU.observe(qU), () => {
-            DU.disconnect()
+          aU();
+          const gU = new ResizeObserver(aU);
+          return gU.observe(tU), () => {
+            gU.disconnect()
           }
-        }), [UU]), oU
-      }(xU), zU = (0, sy.s)(yU.joystickMode), vU = yU.touchActionButtons, tU = (0, RU.useMemo)((() => (0, oo.v)(AU, vU)), [AU, vU]), gU = (0, RU.useMemo)((() => new Set((0, oo.r)(AU, vU).map((UU => oo.g[UU])))), [AU, vU]);
-      (0, RU.useEffect)((() => {
-        (0, rU.reportAnalyticsClick)({
+        }), [UU]), uU
+      }(jU), rU = (0, vF.o)(FU.joystickMode), IU = FU.touchActionButtons, kU = (0, aU.useMemo)((() => (0, uu.A)(JU, IU)), [JU, IU]), BU = (0, aU.useMemo)((() => new Set((0, uu.z)(JU, IU).map((UU => uu.h[UU])))), [JU, IU]);
+      (0, aU.useEffect)((() => {
+        (0, GU.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [LU, IU] = (0, RU.useState)(!1), [SU, dU] = (0, RU.useState)(!1), uU = (0, RU.useRef)(null);
-      (0, hy.e)(uU, !SU);
-      const [XU, EU] = (0, RU.useState)(!1), WU = (0, RU.useCallback)((() => {
-        EU(!1)
-      }), []), iU = (0, RU.useMemo)((() => new Set(VU.hudLocked)), [VU.hudLocked]), fU = UU => {
-        var oU, yU;
-        const qU = (0, OU.m)(),
-          RU = UU(qU);
-        (0, OU.V)(null !== (oU = null === (yU = HU.current) || void 0 === yU ? void 0 : yU.keepLocks(qU, RU)) && void 0 !== oU ? oU : RU)
-      }, Uo = (UU, oU) => {
-        fU((yU => (0, OU.bb)(yU, DU, UU, oU)))
-      }, yo = (UU, oU, yU) => {
-        Uo(UU, {
-          dx: oU,
-          dy: yU
-        }), (0, rU.reportAnalyticsClick)({
+      const [MU, XU] = (0, aU.useState)(!1), [lU, OU] = (0, aU.useState)(!1), TU = (0, aU.useRef)(null);
+      (0, AF.d)(TU, !lU);
+      const [HU, mU] = (0, aU.useState)(!1), wU = (0, aU.useCallback)((() => {
+        mU(!1)
+      }), []), VU = (0, aU.useMemo)((() => new Set(pU.hudLocked)), [pU.hudLocked]), DU = UU => {
+        var uU, FU;
+        const tU = (0, hU.l)(),
+          aU = UU(tU);
+        (0, hU.Y)(null !== (uU = null === (FU = SU.current) || void 0 === FU ? void 0 : FU.keepLocks(tU, aU)) && void 0 !== uU ? uU : aU)
+      }, Uu = (UU, uU) => {
+        DU((FU => (0, hU.hb)(FU, gU, UU, uU)))
+      }, Fu = (UU, uU, FU) => {
+        Uu(UU, {
+          dx: uU,
+          dy: FU
+        }), (0, GU.reportAnalyticsClick)({
           id: "hud_layout.edit",
           value: `move:${UU}`
         })
-      }, qo = (UU, oU) => {
-        fU((yU => (0, OU.fb)(yU, DU, UU, oU)))
-      }, Ro = UU => {
-        const oU = bU.i[UU];
-        return (oU.move || oU.scale) && ("joystick" !== UU || zU) && !(0, cU.B)(UU, VU.hudElements[UU])
-      }, Do = UU => bU.i[UU].move && ("joystick" !== UU || zU) && !iU.has(UU), Vo = new Set(bU.l.map((UU => UU.id)).filter((UU => {
-        const oU = (0, OU.J)(UU) && !AU.rowIcons.includes(UU) || OU.t[UU].hiddenByDefault && !(0, oo.o)(AU, UU);
-        return null === wU || wU.has(UU) || (0, OU.s)(VU.hudElements, UU) && !oU
-      }))), ko = {
-        present: Vo,
-        actionButtons: vU,
-        keyNames: tU,
-        scaleCaps: FU,
-        sizeBesidePreview: LU,
-        elements: VU.hudElements,
-        selected: kU,
-        onSelect: pU,
-        rowIconsOpen: TU,
-        onRowIconsOpen: hU,
-        onScalePreview: (UU, oU) => {
-          var yU;
-          null === (yU = HU.current) || void 0 === yU || yU.setScale(UU, oU)
+      }, tu = (UU, uU) => {
+        DU((FU => (0, hU.jb)(FU, gU, UU, uU)))
+      }, au = UU => {
+        const uU = ZU.i[UU];
+        return (uU.move || uU.scale) && ("joystick" !== UU || rU) && !(0, YU.B)(UU, pU.hudElements[UU])
+      }, gu = UU => ZU.i[UU].move && ("joystick" !== UU || rU) && !VU.has(UU), pu = new Set(ZU.m.map((UU => UU.id)).filter((UU => {
+        const uU = (0, hU.J)(UU) && !JU.rowIcons.includes(UU) || hU.r[UU].hiddenByDefault && !(0, uu.v)(JU, UU);
+        return null === bU || bU.has(UU) || (0, hU.p)(pU.hudElements, UU) && !uU
+      }))), nu = {
+        present: pu,
+        actionButtons: IU,
+        keyNames: kU,
+        scaleCaps: CU,
+        sizeBesidePreview: MU,
+        elements: pU.hudElements,
+        selected: nU,
+        onSelect: xU,
+        rowIconsOpen: oU,
+        onRowIconsOpen: WU,
+        onScalePreview: (UU, uU) => {
+          var FU;
+          null === (FU = SU.current) || void 0 === FU || FU.setScale(UU, uU)
         },
-        onScale: (UU, oU) => {
-          Uo(UU, {
-            scale: oU
-          }), (0, rU.reportAnalyticsClick)({
+        onScale: (UU, uU) => {
+          Uu(UU, {
+            scale: uU
+          }), (0, GU.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: `size:${UU}`
           })
         },
-        onHidden: (UU, oU) => {
-          Uo(UU, {
-            hidden: oU
-          }), (0, rU.reportAnalyticsClick)({
+        onHidden: (UU, uU) => {
+          Uu(UU, {
+            hidden: uU
+          }), (0, GU.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${oU?"hide":"show"}:${UU}`
+            value: `${uU?"hide":"show"}:${UU}`
           })
         },
         onReset: UU => {
-          Uo(UU, OU.d)
+          Uu(UU, hU.b)
         },
-        locked: iU,
-        lockable: Ro,
-        onLocked: qo,
-        note: (oU, yU) => {
-          const qU = yU && mU.length > 0 ? UU("hudLayout:overlapsNote", {
-            names: (0, bU.v)(mU, vU, UU, tU)
+        locked: VU,
+        lockable: au,
+        onLocked: tu,
+        note: (uU, FU) => {
+          const tU = FU && LU.length > 0 ? UU("hudLayout:overlapsNote", {
+            names: (0, ZU.y)(LU, IU, UU, kU)
           }) : null;
-          if (yU && BU(oU, zU)) return (0, lU.jsxs)(lU.Fragment, {
-            children: [qU && (0, lU.jsx)("span", {
-              children: qU
-            }), (0, lU.jsx)("span", {
+          if (FU && RU(uU, rU)) return (0, iU.jsxs)(iU.Fragment, {
+            children: [tU && (0, iU.jsx)("span", {
+              children: tU
+            }), (0, iU.jsx)("span", {
               children: UU("hudLayout:floatingJoystickNote")
-            }), !LU && (0, lU.jsx)(jU, {})]
+            }), !MU && (0, iU.jsx)(fU, {})]
           });
-          if (qU) return qU;
-          const RU = yU && iU.has(oU) ? UU("hudLayout:lockedNote") : null,
-            DU = yU && gU.has(oU) ? UU("hudLayout:contextSlotNote") : null;
-          if (RU || DU) return (0, lU.jsxs)(lU.Fragment, {
-            children: [RU && (0, lU.jsx)("span", {
-              children: RU
-            }), DU && (0, lU.jsx)("span", {
-              children: DU
+          if (tU) return tU;
+          const aU = FU && VU.has(uU) ? UU("hudLayout:lockedNote") : null,
+            gU = FU && BU.has(uU) ? UU("hudLayout:contextSlotNote") : null;
+          if (aU || gU) return (0, iU.jsxs)(iU.Fragment, {
+            children: [aU && (0, iU.jsx)("span", {
+              children: aU
+            }), gU && (0, iU.jsx)("span", {
+              children: gU
             })]
           });
-          if (yU && (0, cU.B)(oU, VU.hudElements[oU]) && Do(oU)) return UU("hudLayout:rowIconNote");
-          const kU = Ay[oU];
-          return yU && kU ? UU(kU) : (0, bU.A)(oU) && (0, OU.s)(VU.hudElements, oU) ? UU("hudLayout:inventoryHiddenNote", {
-            name: (0, bU.x)(oU, vU, UU, tU)
+          if (FU && (0, YU.B)(uU, pU.hudElements[uU]) && gu(uU)) return UU("hudLayout:rowIconNote");
+          const nU = cF[uU];
+          return FU && nU ? UU(nU) : (0, ZU.A)(uU) && (0, hU.p)(pU.hudElements, uU) ? UU("hudLayout:inventoryHiddenNote", {
+            name: (0, ZU.z)(uU, IU, UU, kU)
           }) : null
         }
       };
-      return (0, lU.jsxs)("div", {
-        ref: xU,
+      return (0, iU.jsxs)("div", {
+        ref: jU,
         className: "HudLayoutSettings",
-        children: [(0, lU.jsxs)("div", {
-          ref: uU,
+        children: [(0, iU.jsxs)("div", {
+          ref: TU,
           className: "HudLayoutBody",
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: UU("landscape" === DU ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, lU.jsx)(ly, {
+            children: UU("landscape" === gU ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, iU.jsx)(CF, {
             preview: {
-              layout: oU,
-              orientation: DU,
-              selected: kU,
-              onSelect: pU,
-              onMove: yo,
-              canMove: Do,
-              actionButtons: vU,
-              joystickFixed: zU,
-              presence: AU,
-              keyNames: tU,
-              maxHeight: NU,
-              apiRef: HU,
+              layout: uU,
+              orientation: gU,
+              selected: nU,
+              onSelect: xU,
+              onMove: Fu,
+              canMove: gu,
+              actionButtons: IU,
+              joystickFixed: rU,
+              presence: JU,
+              keyNames: kU,
+              maxHeight: QU,
+              apiRef: SU,
               onMeasured: sU,
-              onReady: dU,
-              lockable: Ro
+              onReady: OU,
+              lockable: au
             },
             quick: {
-              layout: VU,
-              actionButtons: vU,
-              keyNames: tU,
-              scaleCaps: FU,
-              overlaps: mU,
-              onScale: ko.onScale,
-              onHidden: ko.onHidden,
-              onReset: ko.onReset,
-              locked: iU,
-              lockable: Ro,
-              onLocked: qo
+              layout: pU,
+              actionButtons: IU,
+              keyNames: kU,
+              scaleCaps: CU,
+              overlaps: LU,
+              onScale: nu.onScale,
+              onHidden: nu.onHidden,
+              onReset: nu.onReset,
+              locked: VU,
+              lockable: au,
+              onLocked: tu
             },
             onFullScreen: () => {
-              EU(!0)
+              mU(!0)
             },
-            resting: XU,
-            onSidePanel: IU
-          }), XU && (0, lU.jsx)(py, {
-            layout: oU,
-            orientation: DU,
-            selected: kU,
-            onSelect: pU,
-            onMove: yo,
-            canMove: Do,
-            actionButtons: vU,
-            joystickFixed: zU,
-            presence: AU,
-            keyNames: tU,
-            onScale: ko.onScale,
-            onHidden: ko.onHidden,
-            onReset: ko.onReset,
-            locked: iU,
-            lockable: Ro,
-            onLocked: qo,
-            apiRef: HU,
-            onClose: WU
-          }), (0, lU.jsx)(Qy, {
-            safe: VU.hudSafe,
+            resting: HU,
+            onSidePanel: XU
+          }), HU && (0, iU.jsx)(WF, {
+            layout: uU,
+            orientation: gU,
+            selected: nU,
+            onSelect: xU,
+            onMove: Fu,
+            canMove: gu,
+            actionButtons: IU,
+            joystickFixed: rU,
+            presence: JU,
+            keyNames: kU,
+            onScale: nu.onScale,
+            onHidden: nu.onHidden,
+            onReset: nu.onReset,
+            locked: VU,
+            lockable: au,
+            onLocked: tu,
+            apiRef: SU,
+            onClose: wU
+          }), (0, iU.jsx)(yF, {
+            safe: pU.hudSafe,
             onCommit: UU => {
-              fU((oU => (0, OU.jb)(oU, DU, UU)))
+              DU((uU => (0, hU.kb)(uU, gU, UU)))
             },
             onPreview: UU => {
-              var oU;
-              null === (oU = HU.current) || void 0 === oU || oU.setSafe(UU)
+              var uU;
+              null === (uU = SU.current) || void 0 === uU || uU.setSafe(UU)
             }
-          }), (0, lU.jsx)(PU.d, {
+          }), (0, iU.jsx)(KU.c, {
             label: UU("hudLayout:snapCentre"),
-            checked: oU.hudSnapCentre,
+            checked: uU.hudSnapCentre,
             onClick: UU => {
-              (0, OU.U)(UU)
+              (0, hU.W)(UU)
             },
             circleInfoText: UU("hudLayout:snapCentreInfo")
-          }), (0, lU.jsx)(ey, {
-            ...ko
-          }), (0, lU.jsx)(PU.e, {
+          }), (0, iU.jsx)(qF, {
+            ...nu
+          }), (0, iU.jsx)(KU.d, {
             label: UU("hudLayout:shape"),
-            options: OU.D.map((oU => ({
-              value: oU,
-              label: UU(`hudLayout:shape_${oU}`)
+            options: hU.D.map((uU => ({
+              value: uU,
+              label: UU(`hudLayout:shape_${uU}`)
             }))),
-            value: oU.hudShape,
+            value: uU.hudShape,
             onChange: UU => {
-              fU((oU => ({
-                ...oU,
+              DU((uU => ({
+                ...uU,
                 hudShape: UU
-              }))), (0, rU.reportAnalyticsClick)({
+              }))), (0, GU.reportAnalyticsClick)({
                 id: "hud_layout.shape",
                 value: UU
               })
             }
-          }), (0, lU.jsx)(PU.g, {
+          }), (0, iU.jsx)(KU.g, {
             name: UU("hudLayout:opacity"),
-            min: OU.e,
+            min: hU.c,
             max: 1,
             step: .05,
-            initValue: oU.hudKeyOpacity,
+            initValue: uU.hudKeyOpacity,
             format: UU => `${Math.round(100*UU)}%`,
             circleInfoText: UU("hudLayout:opacityInfo"),
             onChange: UU => {
-              var oU;
-              null === (oU = HU.current) || void 0 === oU || oU.setKeyStyle({
+              var uU;
+              null === (uU = SU.current) || void 0 === uU || uU.setKeyStyle({
                 hudKeyOpacity: UU
               })
             },
             onChangeComplete: UU => {
-              (0, OU.T)(UU), (0, rU.reportAnalyticsClick)({
+              (0, hU.S)(UU), (0, GU.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, lU.jsx)(wy, {
-            colour: oU.hudKeyColour,
-            previewApi: HU
+          }), (0, iU.jsx)(LF, {
+            colour: uU.hudKeyColour,
+            previewApi: SU
           })]
-        }), (0, lU.jsx)(ZU.L, {
+        }), (0, iU.jsx)(dU.W, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const UU = YU.NotificationProvider.showPromptPopup({
+              const UU = cU.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await UU.getResult() && (0, OU.N)()
+              !0 === await UU.getResult() && (0, hU.L)()
             }()
           },
           children: UU("hudLayout:resetAll")
         })]
       })
     }
-    const by = 350;
-    const xy = [function() {
+    const JF = 350;
+    const SF = [function() {
       const {
         t: UU
-      } = (0, qU.J)(), [oU, yU] = (0, RU.useState)(!1), DU = (0, RU.useRef)(null);
-      return (0, RU.useEffect)((() => {
+      } = (0, tU.C)(), [uU, FU] = (0, aU.useState)(!1), gU = (0, aU.useRef)(null);
+      return (0, aU.useEffect)((() => {
         var UU;
-        oU && (null === (UU = DU.current) || void 0 === UU || UU.scrollIntoView({
+        uU && (null === (UU = gU.current) || void 0 === UU || UU.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [oU]), (0, lU.jsxs)("div", {
+      }), [uU]), (0, iU.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, lU.jsx)(QU.d, {
-          ref: DU,
+        children: [(0, iU.jsx)(zU.b, {
+          ref: gU,
           icon: "arrows-up-down-left-right",
           title: UU("hudLayout:title"),
           sub: UU("hudLayout:entrySub"),
-          expanded: oU,
+          expanded: uU,
           onClick: () => {
-            yU(!oU)
+            FU(!uU)
           }
-        }), oU && (0, lU.jsx)(Hy, {})]
+        }), uU && (0, iU.jsx)(zF, {})]
       })
     }, function() {
       const {
         t: UU
-      } = (0, qU.J)(), {
-        gameState: oU
-      } = (0, nU.q)(["gameState"]), yU = (0, aU.m)((0, pU.g)("runningSpeed"), (0, pU.g)("walkingSpeed")), RU = !(0, OU.s)((0, JU.f)().hudElements, "sprint");
-      return "inGame" !== oU || yU ? (0, lU.jsx)(PU.d, {
+      } = (0, tU.C)(), {
+        gameState: uU
+      } = (0, AU.m)(["gameState"]), FU = (0, PU.l)((0, xU.i)("runningSpeed"), (0, xU.i)("walkingSpeed")), aU = !(0, hU.p)((0, EU.e)().hudElements, "sprint");
+      return "inGame" !== uU || FU ? (0, iU.jsx)(KU.c, {
         label: UU("touchSettings:sprintKey"),
-        checked: RU,
+        checked: aU,
         onClick: UU => {
-          (0, OU.Q)("sprint", !UU), (0, rU.reportAnalyticsClick)({
+          (0, hU.M)("sprint", !UU), (0, GU.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
             value: UU ? "show" : "hide"
           })
@@ -2827,59 +2827,59 @@ export const modules = {
     }, function() {
       const {
         t: UU
-      } = (0, qU.J)(), {
-        joystickMode: oU,
-        touchSpeedCurve: yU,
-        autorun: RU,
-        jumpLock: DU,
-        touchEdgeGuard: VU
-      } = (0, nU.q)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, lU.jsxs)(lU.Fragment, {
-        children: [(0, lU.jsx)(PU.e, {
+      } = (0, tU.C)(), {
+        joystickMode: uU,
+        touchSpeedCurve: FU,
+        autorun: aU,
+        jumpLock: gU,
+        touchEdgeGuard: pU
+      } = (0, AU.m)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, iU.jsxs)(iU.Fragment, {
+        children: [(0, iU.jsx)(KU.d, {
           label: UU("settingsMenu:joystick"),
-          options: eU.Hb.map((oU => ({
-            value: oU,
-            label: UU(sU[oU])
+          options: vU.Kb.map((uU => ({
+            value: uU,
+            label: UU(sU[uU])
           }))),
-          value: oU,
+          value: uU,
           onChange: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               joystickMode: UU
             })
           },
           circleInfoText: UU("settingsMenu:joystickInfo")
-        }), (0, lU.jsx)(PU.d, {
+        }), (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:preciseWalking"),
-          checked: yU,
+          checked: FU,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               touchSpeedCurve: UU
             })
           },
           circleInfoText: UU("settingsMenu:preciseWalkingInfo")
-        }), (0, lU.jsx)(PU.d, {
+        }), (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:autoRun"),
-          checked: RU,
+          checked: aU,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               autorun: UU
             })
           },
           circleInfoText: UU("settingsMenu:autoRunInfo")
-        }), (0, lU.jsx)(PU.d, {
+        }), (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:jumpLock"),
-          checked: DU,
+          checked: gU,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               jumpLock: UU
             })
           },
           circleInfoText: UU("settingsMenu:jumpLockInfo")
-        }), (0, lU.jsx)(PU.d, {
+        }), (0, iU.jsx)(KU.c, {
           label: UU("touchSettings:stopAtEdges"),
-          checked: VU,
+          checked: pU,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               touchEdgeGuard: UU
             })
           },
@@ -2887,18 +2887,18 @@ export const modules = {
         })]
       })
     }, function() {
-      return (0, lU.jsx)(FU.d, {})
+      return (0, iU.jsx)(CU.e, {})
     }, function() {
       const {
         t: UU
-      } = (0, qU.J)(), {
-        clientEscMenuOptions: oU
-      } = (0, nU.q)(["clientEscMenuOptions"]);
-      return (0, GU.b)() ? (0, lU.jsx)(PU.d, {
+      } = (0, tU.C)(), {
+        clientEscMenuOptions: uU
+      } = (0, AU.m)(["clientEscMenuOptions"]);
+      return (0, yU.d)() ? (0, iU.jsx)(KU.c, {
         label: UU("settingsMenu:vibration"),
-        checked: oU.vibration,
+        checked: uU.vibration,
         onClick: UU => {
-          nU.e.setClientEscMenuOptions({
+          AU.d.setClientEscMenuOptions({
             vibration: UU
           })
         },
@@ -2906,194 +2906,194 @@ export const modules = {
       }) : null
     }];
 
-    function Ny() {
-      return (0, lU.jsx)(lU.Fragment, {
-        children: xy.map(((UU, oU) => (0, lU.jsx)(UU, {}, oU)))
+    function ZF() {
+      return (0, iU.jsx)(iU.Fragment, {
+        children: SF.map(((UU, uU) => (0, iU.jsx)(UU, {}, uU)))
       })
     }
-    var zy = yU(10542),
-      vy = yU(10536),
-      ty = yU(2028);
+    var jF = FU(10792),
+      QF = FU(10785),
+      rF = FU(2075);
 
-    function gy() {
+    function IF() {
       const {
         t: UU
-      } = (0, qU.J)(), oU = (0, zy.o)(), yU = vy.f.filter((UU => void 0 !== oU[UU])).length;
-      return (0, lU.jsx)("div", {
+      } = (0, tU.C)(), uU = (0, jF.q)(), FU = QF.d.filter((UU => void 0 !== uU[UU])).length;
+      return (0, iU.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, lU.jsxs)(jy, {
+        children: (0, iU.jsxs)(XF, {
           title: UU("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [vy.f.map(((UU, yU) => (0, lU.jsx)(Ly, {
+          children: [QF.d.map(((UU, FU) => (0, iU.jsx)(kF, {
             phraseKey: UU,
-            number: yU + 1,
-            custom: oU[UU]
-          }, UU))), yU > 1 && (0, lU.jsx)(ZU.L, {
+            number: FU + 1,
+            custom: uU[UU]
+          }, UU))), FU > 1 && (0, iU.jsx)(dU.W, {
             className: "QuickChatPhrasesResetAll",
-            onClick: zy.h,
+            onClick: jF.h,
             children: UU("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function Ly(UU) {
+    function kF(UU) {
       let {
-        phraseKey: oU,
-        number: yU,
-        custom: DU
+        phraseKey: uU,
+        number: FU,
+        custom: gU
       } = UU;
       const {
-        t: VU
-      } = (0, qU.J)(), kU = VU(oU), MU = null !== DU && void 0 !== DU ? DU : kU, nU = (0, RU.useRef)(null);
-      return (0, RU.useEffect)((() => {
-        const UU = nU.current;
+        t: pU
+      } = (0, tU.C)(), nU = pU(uU), NU = null !== gU && void 0 !== gU ? gU : nU, AU = (0, aU.useRef)(null);
+      return (0, aU.useEffect)((() => {
+        const UU = AU.current;
         return () => {
-          var yU;
-          UU && (null !== (yU = (0, zy.d)()[oU]) && void 0 !== yU ? yU : kU) === MU && (0, zy.m)(oU, UU.value, kU)
+          var FU;
+          UU && (null !== (FU = (0, jF.d)()[uU]) && void 0 !== FU ? FU : nU) === NU && (0, jF.m)(uU, UU.value, nU)
         }
-      }), [oU, kU, MU]), (0, lU.jsxs)("div", {
+      }), [uU, nU, NU]), (0, iU.jsxs)("div", {
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, lU.jsx)(ty.d, {
-          domRef: nU,
+        children: [(0, iU.jsx)(rF.c, {
+          domRef: AU,
           className: "QuickChatPhraseInput",
-          defaultValue: MU,
-          maxLength: Uo.Fd,
-          ariaLabel: VU("quickChat:phraseNumber", {
-            number: yU
+          defaultValue: NU,
+          maxLength: Uu.id,
+          ariaLabel: pU("quickChat:phraseNumber", {
+            number: FU
           }),
           onEnter: () => {
             var UU;
-            null === (UU = nU.current) || void 0 === UU || UU.blur()
+            null === (UU = AU.current) || void 0 === UU || UU.blur()
           },
           onBlur: () => {
             var UU;
-            const yU = nU.current;
-            yU && ((0, zy.m)(oU, yU.value, kU), yU.value = null !== (UU = (0, zy.d)()[oU]) && void 0 !== UU ? UU : kU)
+            const FU = AU.current;
+            FU && ((0, jF.m)(uU, FU.value, nU), FU.value = null !== (UU = (0, jF.d)()[uU]) && void 0 !== UU ? UU : nU)
           }
-        }, MU), (0, lU.jsx)(ZU.S, {
+        }, NU), (0, iU.jsx)(dU.bb, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === DU,
-          ariaLabel: VU("quickChat:resetPhrase", {
-            number: yU
+          disabled: void 0 === gU,
+          ariaLabel: pU("quickChat:resetPhrase", {
+            number: FU
           }),
           onClick: () => {
-            (0, zy.k)(oU)
+            (0, jF.k)(uU)
           },
-          children: (0, lU.jsx)(HU.c, {
+          children: (0, iU.jsx)(SU.c, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var Iy = yU(5680);
+    var BF = FU(5843);
 
-    function By() {
+    function MF() {
       const {
         t: UU
-      } = (0, qU.J)(), {
-        isTouchScreen: oU,
-        clientEscMenuOptions: yU,
-        gameState: VU
-      } = (0, nU.q)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), kU = (0, pU.g)("ezBridging"), MU = (0, pU.g)("ezTowering"), CU = "inGame" !== VU || !0 === kU, wU = (0, mU.f)(), FU = null !== wU && ("inGame" !== VU || !0 === MU), [, eU] = (0, RU.useReducer)((UU => UU + 1), 0), sU = (0, KU.f)(), [rU, aU] = (0, RU.useState)(Iy.e);
-      return (0, lU.jsxs)("div", {
+      } = (0, tU.C)(), {
+        isTouchScreen: uU,
+        clientEscMenuOptions: FU,
+        gameState: pU
+      } = (0, AU.m)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), nU = (0, xU.i)("ezBridging"), NU = (0, xU.i)("ezTowering"), eU = "inGame" !== pU || !0 === nU, bU = (0, LU.h)(), CU = null !== bU && ("inGame" !== pU || !0 === NU), [, vU] = (0, aU.useReducer)((UU => UU + 1), 0), sU = (0, qU.f)(), [GU, PU] = (0, aU.useState)(BF.d);
+      return (0, iU.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [sU && (0, lU.jsxs)("div", {
+        children: [sU && (0, iU.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             children: UU("controller:settingsControlsNote")
-          }), (0, lU.jsx)(ZU.S, {
+          }), (0, iU.jsx)(dU.bb, {
             onClick: () => {
-              nU.e.set({
+              AU.d.set({
                 openSettingsCategory: "controller"
               })
             },
             children: UU("controller:settingsOpenController")
           })]
-        }), (0, TU.isTouchscreen)() && !(0, TU.isMobile)() ? (0, lU.jsx)(lU.Fragment, {
-          children: (0, lU.jsx)(PU.d, {
+        }), (0, oU.isTouchscreen)() && !(0, oU.isMobile)() ? (0, iU.jsx)(iU.Fragment, {
+          children: (0, iU.jsx)(KU.c, {
             label: UU("settingsMenu:useTouchControls"),
-            checked: rU,
+            checked: GU,
             onClick: UU => {
-              (0, Iy.b)(UU), aU(UU)
+              (0, BF.c)(UU), PU(UU)
             }
           })
-        }) : null, oU && (0, lU.jsx)(Ny, {}), (oU || sU) && (0, lU.jsx)(gy, {}), CU && (0, lU.jsx)(PU.d, {
+        }) : null, uU && (0, iU.jsx)(ZF, {}), (uU || sU) && (0, iU.jsx)(IF, {}), eU && (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:ezBridging"),
-          checked: yU.ezBridging,
+          checked: FU.ezBridging,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               ezBridging: UU
             })
           },
           circleInfoText: UU("settingsMenu:ezBridgingInfo")
-        }), FU && (0, lU.jsx)(PU.d, {
+        }), CU && (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:ezTowering"),
-          checked: yU.ezTowering,
+          checked: FU.ezTowering,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               ezTowering: UU
             })
           },
-          circleInfoText: UU("jump" === wU ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, lU.jsx)(PU.d, {
+          circleInfoText: UU("jump" === bU ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:crouchToggle"),
-          checked: yU.crouchIsToggle,
+          checked: FU.crouchIsToggle,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               crouchIsToggle: UU
             })
           },
           circleInfoText: UU("settingsMenu:crouchToggleInfo")
-        }), (0, lU.jsx)(PU.d, {
+        }), (0, iU.jsx)(KU.c, {
           label: UU("settingsMenu:hideUiToggle"),
-          checked: yU.hideUiIsToggle,
+          checked: FU.hideUiIsToggle,
           onClick: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               hideUiIsToggle: UU
             })
           },
           circleInfoText: UU("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, hU.d)() && (0, lU.jsx)(PU.g, {
+        }), "mouseOnly" !== (0, WU.d)() && (0, iU.jsx)(KU.g, {
           name: UU("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: yU.touchscreenSensitivity,
+          initValue: FU.touchscreenSensitivity,
           onChange: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               touchscreenSensitivity: UU
             })
           }
-        }), !(0, TU.isMobile)() && (0, lU.jsx)(PU.g, {
+        }), !(0, oU.isMobile)() && (0, iU.jsx)(KU.g, {
           name: UU("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: yU.mouseSensitivity,
+          initValue: FU.mouseSensitivity,
           onChange: UU => {
-            nU.e.setClientEscMenuOptions({
+            AU.d.setClientEscMenuOptions({
               mouseSensitivity: UU
             })
           }
-        }), !(0, TU.isMobile)() && (0, lU.jsxs)("div", {
+        }), !(0, oU.isMobile)() && (0, iU.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             className: "SliderText",
             children: UU("settingsMenu:keyBindings")
-          }), DU.d.map((oU => (0, lU.jsx)(jy, {
-            title: UU(oU.name.translationKey, oU.name.params),
-            defaultOpen: DU.g.has(oU.id),
-            children: oU.actions.map((UU => (0, lU.jsx)(Sy, {
+          }), gU.d.map((uU => (0, iU.jsx)(XF, {
+            title: UU(uU.name.translationKey, uU.name.params),
+            defaultOpen: gU.e.has(uU.id),
+            children: uU.actions.map((UU => (0, iU.jsx)(RF, {
               noaAction: UU,
-              forceUpdate: eU,
-              clashesWith: oU.clashesWith,
+              forceUpdate: vU,
+              clashesWith: uU.clashesWith,
               showPadGlyph: sU
             }, UU)))
-          }, oU.name.translationKey))), (0, lU.jsx)(ZU.L, {
+          }, uU.name.translationKey))), (0, iU.jsx)(dU.W, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, DU.B)(), eU()
+              (0, gU.A)(), vU()
             },
             children: UU("controls:resetBindings")
           })]
@@ -3101,259 +3101,259 @@ export const modules = {
       })
     }
 
-    function jy(UU) {
+    function XF(UU) {
       let {
-        title: oU,
-        defaultOpen: yU,
-        children: qU
+        title: uU,
+        defaultOpen: FU,
+        children: tU
       } = UU;
-      const [DU, VU] = (0, RU.useState)(yU);
-      return (0, lU.jsxs)("div", {
-        className: MU()("ControlsSection", {
-          Collapsed: !DU
+      const [gU, pU] = (0, aU.useState)(FU);
+      return (0, iU.jsxs)("div", {
+        className: NU()("ControlsSection", {
+          Collapsed: !gU
         }),
-        children: [(0, lU.jsxs)("div", {
+        children: [(0, iU.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            VU(!DU)
+            pU(!gU)
           },
-          children: [(0, lU.jsx)("div", {
+          children: [(0, iU.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: oU
-          }), (0, lU.jsx)("div", {
+            children: uU
+          }), (0, iU.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), DU && (0, lU.jsx)("div", {
+        }), gU && (0, iU.jsx)("div", {
           className: "ControlsSectionRows",
-          children: qU
+          children: tU
         })]
       })
     }
 
-    function Sy(UU) {
+    function RF(UU) {
       let {
-        noaAction: oU,
-        forceUpdate: yU,
-        clashesWith: kU,
-        showPadGlyph: nU
+        noaAction: uU,
+        forceUpdate: FU,
+        clashesWith: nU,
+        showPadGlyph: AU
       } = UU;
       const {
-        t: TU
-      } = (0, qU.J)(), hU = (0, wU.d)(oU), [PU, pU] = (0, RU.useState)(!1), [mU, KU] = (0, RU.useState)("controls:clickToEnterNewBinding"), [FU, eU] = (0, RU.useState)(null), [sU, rU] = (0, RU.useState)(null), aU = (0, RU.useRef)(null);
-      (0, RU.useEffect)((() => {
-        PU && aU.current && aU.current.focus()
-      }), [PU]);
-      const OU = DU.s[oU].filter((UU => VU.e[UU]));
-      let JU = null;
-      const GU = [],
-        YU = kU.flatMap((UU => {
-          var oU, yU;
-          return null !== (oU = null === (yU = DU.d.find((oU => oU.id === UU))) || void 0 === yU ? void 0 : yU.actions) && void 0 !== oU ? oU : []
+        t: oU
+      } = (0, tU.C)(), WU = (0, bU.e)(uU), [KU, xU] = (0, aU.useState)(!1), [LU, qU] = (0, aU.useState)("controls:clickToEnterNewBinding"), [CU, vU] = (0, aU.useState)(null), [sU, GU] = (0, aU.useState)(null), PU = (0, aU.useRef)(null);
+      (0, aU.useEffect)((() => {
+        KU && PU.current && PU.current.focus()
+      }), [KU]);
+      const hU = gU.s[uU].filter((UU => pU.j[UU]));
+      let EU = null;
+      const yU = [],
+        cU = nU.flatMap((UU => {
+          var uU, FU;
+          return null !== (uU = null === (FU = gU.d.find((uU => uU.id === UU))) || void 0 === FU ? void 0 : FU.actions) && void 0 !== uU ? uU : []
         }));
-      for (const qU of YU) {
-        if (qU === oU) continue;
-        const UU = DU.s[qU];
-        for (const oU of UU) OU.includes(oU) && GU.push(TU(DU.w[qU].translationKey, DU.w[qU].params))
+      for (const tU of cU) {
+        if (tU === uU) continue;
+        const UU = gU.s[tU];
+        for (const uU of UU) hU.includes(uU) && yU.push(oU(gU.u[tU].translationKey, gU.u[tU].params))
       }
-      GU.length > 0 && (JU = TU("controls:sharedBindingsWarning") + " ", JU += GU.join(", "));
-      const QU = () => {
-          pU(!1), eU(null), KU("controls:clickToEnterNewBinding"), rU(null)
+      yU.length > 0 && (EU = oU("controls:sharedBindingsWarning") + " ", EU += yU.join(", "));
+      const zU = () => {
+          xU(!1), vU(null), qU("controls:clickToEnterNewBinding"), GU(null)
         },
-        AU = () => "BindingInput_" + oU;
-      return (0, lU.jsxs)("div", {
-        className: MU()("ControlRow", {
-          WarningBorder: null !== JU
+        JU = () => "BindingInput_" + uU;
+      return (0, iU.jsxs)("div", {
+        className: NU()("ControlRow", {
+          WarningBorder: null !== EU
         }),
-        children: [(0, lU.jsxs)("div", {
+        children: [(0, iU.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, lU.jsxs)("div", {
+          children: [(0, iU.jsxs)("div", {
             className: "ControlName",
-            children: [TU(DU.w[oU].translationKey, DU.w[oU].params), nU && hU && (0, lU.jsx)(CU.c, {
-              glyph: hU,
+            children: [oU(gU.u[uU].translationKey, gU.u[uU].params), AU && WU && (0, iU.jsx)(eU.c, {
+              glyph: WU,
               className: "ControlPadGlyph"
             })]
-          }), (0, lU.jsxs)("div", {
+          }), (0, iU.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, lU.jsxs)("div", {
+            children: [(0, iU.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [OU.map((UU => (0, lU.jsxs)("div", {
+              children: [hU.map((UU => (0, iU.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, lU.jsx)("div", {
-                  children: (0, DU.l)(UU)
-                }), (0, lU.jsx)("div", {
+                children: [(0, iU.jsx)("div", {
+                  children: (0, gU.j)(UU)
+                }), (0, iU.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const qU = (0, DU.x)(oU, UU);
-                    qU.isError() ? rU(qU.asError().message) : rU(null), yU()
+                    const tU = (0, gU.x)(uU, UU);
+                    tU.isError() ? GU(tU.asError().message) : GU(null), FU()
                   },
                   children: "\xd7"
                 })]
-              }, UU))), !PU && (0, lU.jsx)("div", {
+              }, UU))), !KU && (0, iU.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  pU(!0), rU(null)
+                  xU(!0), GU(null)
                 },
-                children: (0, lU.jsx)("div", {
+                children: (0, iU.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), PU && (0, lU.jsxs)("div", {
+            }), KU && (0, iU.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, lU.jsxs)("div", {
+              children: [(0, iU.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, lU.jsx)("div", {
+                children: [(0, iU.jsx)("div", {
                   className: "InputOverlay",
-                  children: FU ? (0, DU.l)(FU) : (0, lU.jsx)("div", {
+                  children: CU ? (0, gU.j)(CU) : (0, iU.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: TU(mU)
+                    children: oU(LU)
                   })
-                }), (0, lU.jsx)("input", {
-                  ref: aU,
-                  id: AU(),
+                }), (0, iU.jsx)("input", {
+                  ref: PU,
+                  id: JU(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
                   onKeyDown: UU => {
-                    if ("Escape" === UU.code) return QU(), UU.preventDefault(), void UU.stopPropagation();
-                    const oU = UU.code;
-                    VU.c.includes(oU) ? (rU(null), eU(oU)) : (rU("controls:keyIsReserved"), eU(null)), UU.preventDefault(), UU.stopPropagation()
+                    if ("Escape" === UU.code) return zU(), UU.preventDefault(), void UU.stopPropagation();
+                    const uU = UU.code;
+                    pU.d.includes(uU) ? (GU(null), vU(uU)) : (GU("controls:keyIsReserved"), vU(null)), UU.preventDefault(), UU.stopPropagation()
                   },
                   onMouseDown: UU => {
-                    const oU = "Mouse" + (UU.button + 1);
-                    document.activeElement && document.activeElement.id === AU() ? VU.c.includes(oU) ? (rU(null), eU(oU)) : (rU("controls:keyIsReserved"), eU(null)) : KU("controls:enterNewBinding"), UU.stopPropagation()
+                    const uU = "Mouse" + (UU.button + 1);
+                    document.activeElement && document.activeElement.id === JU() ? pU.d.includes(uU) ? (GU(null), vU(uU)) : (GU("controls:keyIsReserved"), vU(null)) : qU("controls:enterNewBinding"), UU.stopPropagation()
                   },
                   onBlur: () => {
-                    KU("controls:clickToEnterNewBinding")
+                    qU("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, lU.jsx)(ZU.e, {
+              }), (0, iU.jsx)(dU.f, {
                 onPointerDown: UU => {
                   UU.preventDefault()
                 },
                 onClick: () => {
-                  (0, DU.b)(oU, FU), yU(), QU()
+                  (0, gU.c)(uU, CU), FU(), zU()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === FU,
-                children: TU("general:add")
-              }), (0, lU.jsx)("div", {
+                disabled: null === CU,
+                children: oU("general:add")
+              }), (0, iU.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  QU()
+                  zU()
                 },
                 children: "\xd7"
               })]
-            }), sU && (0, lU.jsx)("div", {
+            }), sU && (0, iU.jsx)("div", {
               className: "ControlBindingError",
-              children: TU(sU)
+              children: oU(sU)
             })]
           })]
-        }), JU && (0, lU.jsx)("div", {
+        }), EU && (0, iU.jsx)("div", {
           className: "ControlRowWarning",
-          children: JU
+          children: EU
         })]
       })
     }
   },
-  10644: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
+  10882: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => pU
     });
-    var qU = yU(68),
-      RU = yU(1721),
-      DU = yU(1548);
-    const VU = (0, qU.forwardRef)((function(UU, oU) {
+    var tU = FU(55),
+      aU = FU(1712),
+      gU = FU(1548);
+    const pU = (0, tU.forwardRef)((function(UU, uU) {
       let {
-        icon: yU,
-        title: qU,
-        sub: VU,
-        expanded: kU,
-        onClick: MU
+        icon: FU,
+        title: tU,
+        sub: pU,
+        expanded: nU,
+        onClick: NU
       } = UU;
-      return (0, DU.jsxs)("button", {
-        ref: oU,
+      return (0, gU.jsxs)("button", {
+        ref: uU,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": kU,
-        onClick: MU,
-        children: [(0, DU.jsx)(RU.c, {
-          name: yU,
+        "aria-expanded": nU,
+        onClick: NU,
+        children: [(0, gU.jsx)(aU.c, {
+          name: FU,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, DU.jsxs)("span", {
+        }), (0, gU.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, DU.jsx)("span", {
+          children: [(0, gU.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: qU
-          }), (0, DU.jsx)("span", {
+            children: tU
+          }), (0, gU.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: VU
+            children: pU
           })]
-        }), (0, DU.jsx)("span", {
+        }), (0, gU.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  10689: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
+  10931: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => pU
     });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1548);
+    var tU = FU(1331),
+      aU = FU.n(tU),
+      gU = FU(1548);
 
-    function VU(UU) {
+    function pU(UU) {
       let {
-        label: oU,
-        value: yU,
-        swatches: qU,
-        customLabel: VU,
-        onChange: kU
+        label: uU,
+        value: FU,
+        swatches: tU,
+        customLabel: pU,
+        onChange: nU
       } = UU;
-      const MU = !qU.some((UU => UU.colour === yU));
-      return (0, DU.jsxs)("div", {
+      const NU = !tU.some((UU => UU.colour === FU));
+      return (0, gU.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, DU.jsx)("div", {
+        children: [(0, gU.jsx)("div", {
           className: "SliderText",
-          children: oU
-        }), (0, DU.jsxs)("div", {
+          children: uU
+        }), (0, gU.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": oU,
-          children: [qU.map((UU => (0, DU.jsx)("button", {
+          "aria-label": uU,
+          children: [tU.map((UU => (0, gU.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": UU.colour === yU,
+            "aria-checked": UU.colour === FU,
             "aria-label": UU.label,
             "data-pad-focusable": !0,
-            className: RU()("SettingsSwatch", {
-              Selected: UU.colour === yU
+            className: aU()("SettingsSwatch", {
+              Selected: UU.colour === FU
             }),
             style: {
               background: UU.colour
             },
             onClick: () => {
-              kU(UU.colour)
+              nU(UU.colour)
             }
-          }, UU.colour))), (0, DU.jsx)("label", {
-            className: RU()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: MU
+          }, UU.colour))), (0, gU.jsx)("label", {
+            className: aU()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: NU
             }),
-            style: MU ? {
-              background: yU
+            style: NU ? {
+              background: FU
             } : void 0,
-            title: VU,
+            title: pU,
             "data-pad-focusable": !0,
-            children: (0, DU.jsx)("input", {
+            children: (0, gU.jsx)("input", {
               type: "color",
-              "aria-label": VU,
-              value: yU,
+              "aria-label": pU,
+              value: FU,
               onChange: UU => {
-                kU(UU.target.value)
+                nU(UU.target.value)
               }
             })
           })]
@@ -3361,206 +3361,206 @@ export const modules = {
       })
     }
   },
-  10680: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU
+  10926: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => aU
     });
-    var qU = yU(68);
+    var tU = FU(55);
 
-    function RU(UU, oU) {
-      (0, qU.useEffect)((() => {
-        var yU;
-        null === (yU = UU.current) || void 0 === yU || yU.toggleAttribute("inert", oU)
-      }), [UU, oU])
+    function aU(UU, uU) {
+      (0, tU.useEffect)((() => {
+        var FU;
+        null === (FU = UU.current) || void 0 === FU || FU.toggleAttribute("inert", uU)
+      }), [UU, uU])
     }
   },
-  10442: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => wU,
-      f: () => CU,
-      i: () => nU,
-      l: () => KU,
-      p: () => FU,
-      t: () => hU
+  10683: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => bU,
+      d: () => eU,
+      g: () => AU,
+      k: () => qU,
+      l: () => CU,
+      p: () => WU
     });
-    var qU = yU(2014),
-      RU = yU(2107);
-    const DU = UU => UU >= 56320 && UU <= 57343,
-      VU = UU => UU >= 55296 && UU <= 56319,
-      kU = (UU, oU) => oU >= 2 && DU(UU.charCodeAt(oU - 1)) && VU(UU.charCodeAt(oU - 2)) ? oU - 2 : Math.max(0, oU - 1),
-      MU = (UU, oU) => {
-        let yU;
-        var qU, RU;
-        return yU = UU.start !== UU.end ? oU < 0 ? UU.start : UU.end : oU < 0 ? kU(UU.value, UU.start) : (qU = UU.value, (RU = UU.start) + 1 < qU.length && VU(qU.charCodeAt(RU)) && DU(qU.charCodeAt(RU + 1)) ? RU + 2 : Math.min(qU.length, RU + 1)), {
+    var tU = FU(2060),
+      aU = FU(2163);
+    const gU = UU => UU >= 56320 && UU <= 57343,
+      pU = UU => UU >= 55296 && UU <= 56319,
+      nU = (UU, uU) => uU >= 2 && gU(UU.charCodeAt(uU - 1)) && pU(UU.charCodeAt(uU - 2)) ? uU - 2 : Math.max(0, uU - 1),
+      NU = (UU, uU) => {
+        let FU;
+        var tU, aU;
+        return FU = UU.start !== UU.end ? uU < 0 ? UU.start : UU.end : uU < 0 ? nU(UU.value, UU.start) : (tU = UU.value, (aU = UU.start) + 1 < tU.length && pU(tU.charCodeAt(aU)) && gU(tU.charCodeAt(aU + 1)) ? aU + 2 : Math.min(tU.length, aU + 1)), {
           value: UU.value,
-          start: yU,
-          end: yU
+          start: FU,
+          end: FU
         }
       },
-      ZU = ["text", "search", "url", "email", "tel", "password", "number"],
-      nU = UU => !(!(0, RU.b)(UU) || UU.isContentEditable || UU.hasAttribute("data-pad-no-osk")) && (UU instanceof HTMLTextAreaElement || UU instanceof HTMLInputElement && ZU.includes(UU.type)),
-      TU = UU => null !== UU.selectionStart,
-      hU = UU => {
-        var oU, yU;
+      dU = ["text", "search", "url", "email", "tel", "password", "number"],
+      AU = UU => !(!(0, aU.e)(UU) || UU.isContentEditable || UU.hasAttribute("data-pad-no-osk")) && (UU instanceof HTMLTextAreaElement || UU instanceof HTMLInputElement && dU.includes(UU.type)),
+      oU = UU => null !== UU.selectionStart,
+      WU = UU => {
+        var uU, FU;
         const {
-          value: qU
+          value: tU
         } = UU;
         return {
-          value: qU,
-          start: null !== (oU = UU.selectionStart) && void 0 !== oU ? oU : qU.length,
-          end: null !== (yU = UU.selectionEnd) && void 0 !== yU ? yU : qU.length
+          value: tU,
+          start: null !== (uU = UU.selectionStart) && void 0 !== uU ? uU : tU.length,
+          end: null !== (FU = UU.selectionEnd) && void 0 !== FU ? FU : tU.length
         }
       },
-      PU = (UU, oU, yU) => {
+      KU = (UU, uU, FU) => {
         if (UU.readOnly) return;
-        const RU = UU instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(RU, "value").set.call(UU, oU.value), TU(UU) && UU.setSelectionRange(oU.start, oU.end), (0, qU.h)(UU, new InputEvent("input", {
+        const aU = UU instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(aU, "value").set.call(UU, uU.value), oU(UU) && UU.setSelectionRange(uU.start, uU.end), (0, tU.f)(UU, new InputEvent("input", {
           bubbles: !0,
-          inputType: yU
+          inputType: FU
         }))
       };
-    let pU = !1;
-    const mU = (UU, oU) => !!document.execCommand(UU, !1, oU) || (pU || (pU = !0, console.warn(`execCommand("${UU}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      CU = (UU, oU) => {
-        mU("insertText", oU) || PU(UU, function(UU, oU) {
-          let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const qU = UU.value.slice(0, UU.start),
-            RU = UU.value.slice(UU.end);
-          let DU = yU < 0 ? oU.length : Math.max(0, yU - qU.length - RU.length);
-          DU > 0 && DU < oU.length && VU(oU.charCodeAt(DU - 1)) && DU--;
-          const kU = oU.slice(0, DU),
-            MU = qU.length + kU.length;
+    let xU = !1;
+    const LU = (UU, uU) => !!document.execCommand(UU, !1, uU) || (xU || (xU = !0, console.warn(`execCommand("${UU}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      eU = (UU, uU) => {
+        LU("insertText", uU) || KU(UU, function(UU, uU) {
+          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const tU = UU.value.slice(0, UU.start),
+            aU = UU.value.slice(UU.end);
+          let gU = FU < 0 ? uU.length : Math.max(0, FU - tU.length - aU.length);
+          gU > 0 && gU < uU.length && pU(uU.charCodeAt(gU - 1)) && gU--;
+          const nU = uU.slice(0, gU),
+            NU = tU.length + nU.length;
           return {
-            value: qU + kU + RU,
-            start: MU,
-            end: MU
+            value: tU + nU + aU,
+            start: NU,
+            end: NU
           }
-        }(hU(UU), oU, UU.maxLength), "insertText")
+        }(WU(UU), uU, UU.maxLength), "insertText")
       },
-      wU = UU => {
-        mU("delete") || PU(UU, (UU => {
-          const oU = UU.start === UU.end ? kU(UU.value, UU.start) : UU.start;
+      bU = UU => {
+        LU("delete") || KU(UU, (UU => {
+          const uU = UU.start === UU.end ? nU(UU.value, UU.start) : UU.start;
           return {
-            value: UU.value.slice(0, oU) + UU.value.slice(UU.end),
-            start: oU,
-            end: oU
+            value: UU.value.slice(0, uU) + UU.value.slice(UU.end),
+            start: uU,
+            end: uU
           }
-        })(hU(UU)), "deleteContentBackward")
+        })(WU(UU)), "deleteContentBackward")
       },
-      KU = (UU, oU) => {
-        if (!TU(UU)) return;
-        const yU = MU(hU(UU), oU);
-        UU.setSelectionRange(yU.start, yU.end)
+      qU = (UU, uU) => {
+        if (!oU(UU)) return;
+        const FU = NU(WU(UU), uU);
+        UU.setSelectionRange(FU.start, FU.end)
       },
-      FU = UU => {
-        TU(UU) && 0 === UU.selectionStart && 0 === UU.selectionEnd && UU.setSelectionRange(UU.value.length, UU.value.length)
+      CU = UU => {
+        oU(UU) && 0 === UU.selectionStart && 0 === UU.selectionEnd && UU.setSelectionRange(UU.value.length, UU.value.length)
       }
   },
-  10593: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => MU
+  10833: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => NU
     });
-    var qU = yU(21),
-      RU = yU(2705),
-      DU = yU(1687),
-      VU = yU(1744),
-      kU = yU(5582);
-    const MU = async () => {
-      if ((0, VU.n)()) {
-        if (!0 !== await DU.NotificationProvider.showPromptPopup({
+    var tU = FU(22),
+      aU = FU(2747),
+      gU = FU(1667),
+      pU = FU(1727),
+      nU = FU(5740);
+    const NU = async () => {
+      if ((0, pU.m)()) {
+        if (!0 !== await gU.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== qU.e.get("gameState")) return
+          }).getResult() || "inGame" !== tU.d.get("gameState")) return
       }
-      const UU = await (0, kU.c)();
-      "stay" !== UU && "inGame" === qU.e.get("gameState") && ("save" === UU && (0, kU.f)(), (0, RU.g)())
+      const UU = await (0, nU.e)();
+      "stay" !== UU && "inGame" === tU.d.get("gameState") && ("save" === UU && (0, nU.i)(), (0, aU.e)())
     }
   },
-  10595: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => MU,
-      f: () => DU,
-      i: () => VU,
-      l: () => RU,
-      n: () => kU
+  10837: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => NU,
+      e: () => gU,
+      f: () => pU,
+      i: () => aU,
+      m: () => nU
     });
-    var qU = yU(2376);
-    const RU = "controllerPadShopOpen",
-      DU = UU => qU.m.includes(UU),
-      VU = UU => Object.values(UU).some((UU => !1 !== UU.canBuy && !UU.isRewardedAd)),
-      kU = (UU, oU, yU) => {
-        var qU, RU, VU, kU;
-        const MU = UU.filter((UU => !DU(UU))),
-          ZU = null !== oU && UU.includes(oU) ? oU : null;
-        return null !== ZU && !DU(ZU) && yU(ZU) ? ZU : null !== (qU = null !== (RU = null !== (VU = null !== (kU = MU.find(yU)) && void 0 !== kU ? kU : MU[0]) && void 0 !== VU ? VU : ZU) && void 0 !== RU ? RU : UU[0]) && void 0 !== qU ? qU : null
+    var tU = FU(2436);
+    const aU = "controllerPadShopOpen",
+      gU = UU => tU.q.includes(UU),
+      pU = UU => Object.values(UU).some((UU => !1 !== UU.canBuy && !UU.isRewardedAd)),
+      nU = (UU, uU, FU) => {
+        var tU, aU, pU, nU;
+        const NU = UU.filter((UU => !gU(UU))),
+          dU = null !== uU && UU.includes(uU) ? uU : null;
+        return null !== dU && !gU(dU) && FU(dU) ? dU : null !== (tU = null !== (aU = null !== (pU = null !== (nU = NU.find(FU)) && void 0 !== nU ? nU : NU[0]) && void 0 !== pU ? pU : dU) && void 0 !== aU ? aU : UU[0]) && void 0 !== tU ? tU : null
       },
-      MU = UU => UU.userInput || UU.isRewardedAd || "boolean" === typeof UU.isSelected ? null : JSON.stringify([UU.image, UU.cost, UU.currency, UU.amount, UU.customTitle, UU.buyButtonText, UU.description, UU.canBuy])
+      NU = UU => UU.userInput || UU.isRewardedAd || "boolean" === typeof UU.isSelected ? null : JSON.stringify([UU.image, UU.cost, UU.currency, UU.amount, UU.customTitle, UU.buyButtonText, UU.description, UU.canBuy])
   },
-  10618: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => ZU,
-      f: () => nU
+  10859: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => dU,
+      f: () => AU
     });
-    var qU = yU(68),
-      RU = yU(1793),
-      DU = yU(2431),
-      VU = yU(1760),
-      kU = yU(1776),
-      MU = yU(1548);
-    const ZU = () => {
-        const UU = (0, VU.p)();
-        if ((0, qU.useEffect)((() => {
-            (0, VU.k)()
+    var tU = FU(55),
+      aU = FU(1789),
+      gU = FU(2393),
+      pU = FU(1740),
+      nU = FU(1767),
+      NU = FU(1548);
+    const dU = () => {
+        const UU = (0, pU.r)();
+        if ((0, tU.useEffect)((() => {
+            (0, pU.l)()
           }), []), !UU) return null;
         const {
-          ControllerCategory: oU
+          ControllerCategory: uU
         } = UU;
-        return (0, MU.jsx)(kU.d, {
-          children: (0, MU.jsx)(oU, {})
+        return (0, NU.jsx)(nU.d, {
+          children: (0, NU.jsx)(uU, {})
         })
       },
-      nU = () => {
+      AU = () => {
         var UU;
-        const oU = (0, VU.p)(),
-          [, yU] = (0, qU.useReducer)((UU => UU + 1), 0);
-        return (0, RU.i)(DU.e, yU), null !== (UU = null === oU || void 0 === oU ? void 0 : oU.hasActivePad()) && void 0 !== UU && UU
+        const uU = (0, pU.r)(),
+          [, FU] = (0, tU.useReducer)((UU => UU + 1), 0);
+        return (0, aU.d)(gU.c, FU), null !== (UU = null === uU || void 0 === uU ? void 0 : uU.hasActivePad()) && void 0 !== UU && UU
       }
   },
-  10430: (UU, oU, yU) => {
-    yU.d(oU, {
-      B: () => ZU,
-      D: () => JU,
+  10671: (UU, uU, FU) => {
+    FU.d(uU, {
+      B: () => PU,
+      D: () => dU,
+      F: () => EU,
       H: () => sU,
-      K: () => rU,
-      M: () => CU,
-      P: () => MU,
-      S: () => nU,
-      b: () => wU,
-      e: () => OU,
-      i: () => lU,
-      l: () => eU,
-      m: () => pU,
-      p: () => mU,
-      s: () => hU,
-      v: () => PU,
-      y: () => aU
+      L: () => GU,
+      M: () => eU,
+      O: () => NU,
+      R: () => AU,
+      e: () => bU,
+      h: () => hU,
+      i: () => iU,
+      m: () => vU,
+      p: () => xU,
+      s: () => LU,
+      t: () => WU,
+      x: () => KU
     });
-    var qU = yU(28),
-      RU = yU(2014),
-      DU = yU(10438),
-      VU = yU(10442),
-      kU = yU(3685);
-    const MU = UU => (0, VU.i)(UU),
-      ZU = UU => {
-        const oU = UU.getBoundingClientRect();
+    var tU = FU(25),
+      aU = FU(2060),
+      gU = FU(10678),
+      pU = FU(10683),
+      nU = FU(3786);
+    const NU = UU => (0, pU.g)(UU),
+      dU = UU => {
+        const uU = UU.getBoundingClientRect();
         return {
-          x: oU.left + oU.width / 2,
-          y: oU.top + oU.height / 2
+          x: uU.left + uU.width / 2,
+          y: uU.top + uU.height / 2
         }
       },
-      nU = (UU, oU, yU) => ({
+      AU = (UU, uU, FU) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
@@ -3569,107 +3569,107 @@ export const modules = {
         clientY: UU.y,
         screenX: UU.x,
         screenY: UU.y,
-        button: oU,
-        buttons: yU,
+        button: uU,
+        buttons: FU,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      TU = (UU, oU) => {
-        (0, RU.h)(UU, oU)
+      oU = (UU, uU) => {
+        (0, aU.f)(UU, uU)
       },
-      hU = function(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const qU = 0 === yU ? 1 : 2;
-        TU(UU, new PointerEvent("pointerdown", nU(oU, yU, qU))), TU(UU, new MouseEvent("mousedown", nU(oU, yU, qU)))
+      WU = function(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const tU = 0 === FU ? 1 : 2;
+        oU(UU, new PointerEvent("pointerdown", AU(uU, FU, tU))), oU(UU, new MouseEvent("mousedown", AU(uU, FU, tU)))
       },
-      PU = function(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        TU(UU, new PointerEvent("pointerup", nU(oU, yU, 0))), TU(UU, new MouseEvent("mouseup", nU(oU, yU, 0)))
+      KU = function(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        oU(UU, new PointerEvent("pointerup", AU(uU, FU, 0))), oU(UU, new MouseEvent("mouseup", AU(uU, FU, 0)))
       },
-      pU = function(UU, oU) {
-        let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        hU(UU, oU, yU), PU(UU, oU, yU), TU(UU, 0 === yU ? new MouseEvent("click", nU(oU, 0, 0)) : new MouseEvent("contextmenu", nU(oU, 2, 0)))
+      xU = function(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        WU(UU, uU, FU), KU(UU, uU, FU), oU(UU, 0 === FU ? new MouseEvent("click", AU(uU, 0, 0)) : new MouseEvent("contextmenu", AU(uU, 2, 0)))
       },
-      mU = function(UU, oU, yU) {
+      LU = function(UU, uU, FU) {
         let {
-          leaveBelow: qU = null,
-          enterBelow: RU = null
+          leaveBelow: tU = null,
+          enterBelow: aU = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (UU !== oU) {
+        if (UU !== uU) {
           if (null !== UU && void 0 !== UU && UU.isConnected) {
-            const RU = {
-              ...nU(yU, 0, 0),
-              relatedTarget: oU
+            const aU = {
+              ...AU(FU, 0, 0),
+              relatedTarget: uU
             };
-            TU(UU, new PointerEvent("pointerout", RU)), TU(UU, new MouseEvent("mouseout", RU));
-            const DU = UU => !!oU && UU.contains(oU) || !!qU && UU.contains(qU);
-            for (let oU = UU; oU && !DU(oU); oU = oU.parentElement) TU(oU, new PointerEvent("pointerleave", {
-              ...RU,
+            oU(UU, new PointerEvent("pointerout", aU)), oU(UU, new MouseEvent("mouseout", aU));
+            const gU = UU => !!uU && UU.contains(uU) || !!tU && UU.contains(tU);
+            for (let uU = UU; uU && !gU(uU); uU = uU.parentElement) oU(uU, new PointerEvent("pointerleave", {
+              ...aU,
               bubbles: !1
-            })), TU(oU, new MouseEvent("mouseleave", {
-              ...RU,
+            })), oU(uU, new MouseEvent("mouseleave", {
+              ...aU,
               bubbles: !1
             }))
           }
-          if (oU) {
-            const qU = {
-              ...nU(yU, 0, 0),
+          if (uU) {
+            const tU = {
+              ...AU(FU, 0, 0),
               relatedTarget: UU
             };
-            TU(oU, new PointerEvent("pointerover", qU)), TU(oU, new MouseEvent("mouseover", qU));
-            const DU = [],
-              VU = oU => !(null === UU || void 0 === UU || !UU.isConnected) && oU.contains(UU) || !!RU && oU.contains(RU);
-            for (let UU = oU; UU && !VU(UU); UU = UU.parentElement) DU.push(UU);
-            for (const UU of DU.reverse()) TU(UU, new PointerEvent("pointerenter", {
-              ...qU,
+            oU(uU, new PointerEvent("pointerover", tU)), oU(uU, new MouseEvent("mouseover", tU));
+            const gU = [],
+              pU = uU => !(null === UU || void 0 === UU || !UU.isConnected) && uU.contains(UU) || !!aU && uU.contains(aU);
+            for (let UU = uU; UU && !pU(UU); UU = UU.parentElement) gU.push(UU);
+            for (const UU of gU.reverse()) oU(UU, new PointerEvent("pointerenter", {
+              ...tU,
               bubbles: !1
-            })), TU(UU, new MouseEvent("mouseenter", {
-              ...qU,
+            })), oU(UU, new MouseEvent("mouseenter", {
+              ...tU,
               bubbles: !1
             }));
-            TU(oU, new PointerEvent("pointermove", nU(yU, 0, 0))), TU(oU, new MouseEvent("mousemove", nU(yU, 0, 0)))
+            oU(uU, new PointerEvent("pointermove", AU(FU, 0, 0))), oU(uU, new MouseEvent("mousemove", AU(FU, 0, 0)))
           }
-        } else oU && (TU(oU, new PointerEvent("pointermove", nU(yU, 0, 0))), TU(oU, new MouseEvent("mousemove", nU(yU, 0, 0))))
-      },
-      CU = UU => {
-        qU.m.MT(DU.f, UU)
-      },
-      wU = UU => {
-        if (MU(UU)) return void CU(UU);
-        const oU = UU.hasAttribute("data-pad-focusable") ? UU.querySelector("a[href]") : null,
-          yU = null !== oU && void 0 !== oU ? oU : UU;
-        pU(yU, ZU(yU))
-      },
-      KU = ".Dropdown-root.is-open",
-      FU = UU => {
-        const oU = UU.querySelector(".Dropdown-control");
-        return wU(oU), oU
+        } else uU && (oU(uU, new PointerEvent("pointermove", AU(FU, 0, 0))), oU(uU, new MouseEvent("mousemove", AU(FU, 0, 0))))
       },
       eU = UU => {
-        var oU;
-        const yU = null !== (oU = UU.closest(KU)) && void 0 !== oU ? oU : UU.querySelector(KU);
-        return yU ? FU(yU) : null
+        tU.h.ao(gU.h, UU)
       },
-      lU = UU => {
-        for (const oU of document.querySelectorAll(KU)) oU.contains(UU) || FU(oU)
+      bU = UU => {
+        if (NU(UU)) return void eU(UU);
+        const uU = UU.hasAttribute("data-pad-focusable") ? UU.querySelector("a[href]") : null,
+          FU = null !== uU && void 0 !== uU ? uU : UU;
+        xU(FU, dU(FU))
+      },
+      qU = ".Dropdown-root.is-open",
+      CU = UU => {
+        const uU = UU.querySelector(".Dropdown-control");
+        return bU(uU), uU
+      },
+      vU = UU => {
+        var uU;
+        const FU = null !== (uU = UU.closest(qU)) && void 0 !== uU ? uU : UU.querySelector(qU);
+        return FU ? CU(FU) : null
+      },
+      iU = UU => {
+        for (const uU of document.querySelectorAll(qU)) uU.contains(UU) || CU(uU)
       },
       sU = UU => null !== UU.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      rU = UU => {
-        const oU = UU ? document.elementFromPoint(UU.x, UU.y) : null;
-        return !(null === oU || void 0 === oU || !oU.closest("[data-pad-repeat]"))
+      GU = UU => {
+        const uU = UU ? document.elementFromPoint(UU.x, UU.y) : null;
+        return !(null === uU || void 0 === uU || !uU.closest("[data-pad-repeat]"))
       },
-      aU = UU => {
-        var oU;
-        return null !== (oU = [...UU.querySelectorAll("[data-pad-back]")].find(kU.n)) && void 0 !== oU ? oU : null
+      PU = UU => {
+        var uU;
+        return null !== (uU = [...UU.querySelectorAll("[data-pad-back]")].find(nU.n)) && void 0 !== uU ? uU : null
       },
-      OU = UU => {
-        const oU = aU(UU);
-        return !!oU && (wU(oU), !0)
+      hU = UU => {
+        const uU = PU(UU);
+        return !!uU && (bU(uU), !0)
       },
-      JU = UU => {
-        var oU, yU, qU, RU;
-        return null !== (oU = null !== (yU = null !== (qU = UU.getAttribute("data-pad-key")) && void 0 !== qU ? qU : UU.getAttribute("href")) && void 0 !== yU ? yU : null === (RU = UU.querySelector("a[href]")) || void 0 === RU ? void 0 : RU.getAttribute("href")) && void 0 !== oU ? oU : null
+      EU = UU => {
+        var uU, FU, tU, aU;
+        return null !== (uU = null !== (FU = null !== (tU = UU.getAttribute("data-pad-key")) && void 0 !== tU ? tU : UU.getAttribute("href")) && void 0 !== FU ? FU : null === (aU = UU.querySelector("a[href]")) || void 0 === aU ? void 0 : aU.getAttribute("href")) && void 0 !== uU ? uU : null
       }
   }
 };

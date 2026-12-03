@@ -1,1036 +1,623 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  43575: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => JU
+  44008: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => pU,
+      e: () => nU
     });
-    var qU = yU(43384),
-      RU = yU(43388),
-      DU = yU(39975),
-      VU = yU(43584),
-      kU = yU(43621),
-      MU = yU(43562),
-      ZU = yU(43483);
-    let nU = (() => {
-      var UU;
-      let oU, yU, VU, kU, nU, TU, hU, PU, pU, mU, CU, wU = [],
-        KU = [],
-        FU = [],
-        eU = [],
-        lU = [],
-        sU = [],
-        rU = [],
-        aU = [],
-        OU = [],
-        JU = [],
-        GU = [],
-        YU = [],
-        QU = [],
-        AU = [],
-        HU = [],
-        bU = [],
-        xU = [],
-        NU = [],
-        zU = [],
-        vU = [],
-        tU = [],
-        gU = [];
-      return UU = class {
-        constructor() {
-          this.keysUp = (0, qU.j)(this, wU, [38]), this.keysUpward = ((0, qU.j)(this, KU), (0, qU.j)(this, FU, [33])), this.keysDown = ((0, qU.j)(this, eU), (0, qU.j)(this, lU, [40])), this.keysDownward = ((0, qU.j)(this, sU), (0, qU.j)(this, rU, [34])), this.keysLeft = ((0, qU.j)(this, aU), (0, qU.j)(this, OU, [37])), this.keysRight = ((0, qU.j)(this, JU), (0, qU.j)(this, GU, [39])), this.rotationSpeed = ((0, qU.j)(this, YU), (0, qU.j)(this, QU, .5)), this.keysRotateLeft = ((0, qU.j)(this, AU), (0, qU.j)(this, HU, [])), this.keysRotateRight = ((0, qU.j)(this, bU), (0, qU.j)(this, xU, [])), this.keysRotateUp = ((0, qU.j)(this, NU), (0, qU.j)(this, zU, [])), this.keysRotateDown = ((0, qU.j)(this, vU), (0, qU.j)(this, tU, [])), this._keys = ((0, qU.j)(this, gU), new Array)
-        }
-        attachControl(UU) {
-          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.iW(), this._engine = this._scene.Ep(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
-            this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((oU => {
-            const yU = oU.event;
-            if (!yU.metaKey)
-              if (oU.type === MU.e.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysUpward.indexOf(yU.keyCode) || -1 !== this.keysDownward.indexOf(yU.keyCode) || -1 !== this.keysRotateLeft.indexOf(yU.keyCode) || -1 !== this.keysRotateRight.indexOf(yU.keyCode) || -1 !== this.keysRotateUp.indexOf(yU.keyCode) || -1 !== this.keysRotateDown.indexOf(yU.keyCode)) {
-                  -1 === this._keys.indexOf(yU.keyCode) && this._keys.push(yU.keyCode), UU || yU.preventDefault()
-                }
-              } else if (-1 !== this.keysUp.indexOf(yU.keyCode) || -1 !== this.keysDown.indexOf(yU.keyCode) || -1 !== this.keysLeft.indexOf(yU.keyCode) || -1 !== this.keysRight.indexOf(yU.keyCode) || -1 !== this.keysUpward.indexOf(yU.keyCode) || -1 !== this.keysDownward.indexOf(yU.keyCode) || -1 !== this.keysRotateLeft.indexOf(yU.keyCode) || -1 !== this.keysRotateRight.indexOf(yU.keyCode) || -1 !== this.keysRotateUp.indexOf(yU.keyCode) || -1 !== this.keysRotateDown.indexOf(yU.keyCode)) {
-              const oU = this._keys.indexOf(yU.keyCode);
-              oU >= 0 && this._keys.splice(oU, 1), UU || yU.preventDefault()
-            }
-          })))
-        }
-        detachControl() {
-          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
-        }
-        checkInputs() {
-          if (this._onKeyboardObserver) {
-            const UU = this.camera,
-              oU = UU.movement.input,
-              yU = oU.getEntry("keyboard", "translate"),
-              qU = oU.getEntry("keyboard", "rotate"),
-              RU = qU?.sensitivity ?? 1,
-              VU = UU._localDirection.KqU(0, 0, 0);
-            for (let DU = 0; DU < this._keys.length; DU++) {
-              const oU = this._keys[DU]; - 1 !== this.keysLeft.indexOf(oU) ? VU.x -= 1 : -1 !== this.keysUp.indexOf(oU) ? VU.z += 1 : -1 !== this.keysRight.indexOf(oU) ? VU.x += 1 : -1 !== this.keysDown.indexOf(oU) ? VU.z -= 1 : -1 !== this.keysUpward.indexOf(oU) ? VU.y += 1 : -1 !== this.keysDownward.indexOf(oU) ? VU.y -= 1 : -1 !== this.keysRotateLeft.indexOf(oU) ? qU && (UU.cameraRotation.y -= this._getLocalRotation() * RU) : -1 !== this.keysRotateRight.indexOf(oU) ? qU && (UU.cameraRotation.y += this._getLocalRotation() * RU) : -1 !== this.keysRotateUp.indexOf(oU) ? qU && (UU.cameraRotation.x -= this._getLocalRotation() * RU) : -1 !== this.keysRotateDown.indexOf(oU) && qU && (UU.cameraRotation.x += this._getLocalRotation() * RU)
-            }
-            if (yU && (0 !== VU.x || 0 !== VU.y || 0 !== VU.z)) {
-              const oU = UU._computeLocalCameraSpeed() * (yU.sensitivity ?? 1);
-              VU.normalize().scaleInPlace(oU), UU.iW().useRightHandedSystem && (VU.z *= -1), UU.getViewMatrix().invertToRef(UU._cameraTransformMatrix), DU.q.TransformNormalToRef(VU, UU._cameraTransformMatrix, UU._transformedDirection), UU.cameraDirection.addInPlace(UU._transformedDirection)
-            }
-          }
-        }
-        getClassName() {
-          return "FreeCameraKeyboardMoveInput"
-        }
-        _onLostFocus() {
-          this._keys.length = 0
-        }
-        getSimpleName() {
-          return "keyboard"
-        }
-        _getLocalRotation() {
-          const UU = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * UU
-        }
-      }, (() => {
-        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], VU = [(0, RU.L)()], kU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], PU = [(0, RU.L)()], pU = [(0, RU.L)()], mU = [(0, RU.L)()], CU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "keysUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysUp" in UU,
-            get: UU => UU.keysUp,
-            set: (UU, oU) => {
-              UU.keysUp = oU
-            }
-          },
-          metadata: DU
-        }, wU, KU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "keysUpward",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysUpward" in UU,
-            get: UU => UU.keysUpward,
-            set: (UU, oU) => {
-              UU.keysUpward = oU
-            }
-          },
-          metadata: DU
-        }, FU, eU), (0, qU.g)(null, null, VU, {
-          kind: "field",
-          name: "keysDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysDown" in UU,
-            get: UU => UU.keysDown,
-            set: (UU, oU) => {
-              UU.keysDown = oU
-            }
-          },
-          metadata: DU
-        }, lU, sU), (0, qU.g)(null, null, kU, {
-          kind: "field",
-          name: "keysDownward",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysDownward" in UU,
-            get: UU => UU.keysDownward,
-            set: (UU, oU) => {
-              UU.keysDownward = oU
-            }
-          },
-          metadata: DU
-        }, rU, aU), (0, qU.g)(null, null, nU, {
-          kind: "field",
-          name: "keysLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysLeft" in UU,
-            get: UU => UU.keysLeft,
-            set: (UU, oU) => {
-              UU.keysLeft = oU
-            }
-          },
-          metadata: DU
-        }, OU, JU), (0, qU.g)(null, null, TU, {
-          kind: "field",
-          name: "keysRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRight" in UU,
-            get: UU => UU.keysRight,
-            set: (UU, oU) => {
-              UU.keysRight = oU
-            }
-          },
-          metadata: DU
-        }, GU, YU), (0, qU.g)(null, null, hU, {
-          kind: "field",
-          name: "rotationSpeed",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "rotationSpeed" in UU,
-            get: UU => UU.rotationSpeed,
-            set: (UU, oU) => {
-              UU.rotationSpeed = oU
-            }
-          },
-          metadata: DU
-        }, QU, AU), (0, qU.g)(null, null, PU, {
-          kind: "field",
-          name: "keysRotateLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRotateLeft" in UU,
-            get: UU => UU.keysRotateLeft,
-            set: (UU, oU) => {
-              UU.keysRotateLeft = oU
-            }
-          },
-          metadata: DU
-        }, HU, bU), (0, qU.g)(null, null, pU, {
-          kind: "field",
-          name: "keysRotateRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRotateRight" in UU,
-            get: UU => UU.keysRotateRight,
-            set: (UU, oU) => {
-              UU.keysRotateRight = oU
-            }
-          },
-          metadata: DU
-        }, xU, NU), (0, qU.g)(null, null, mU, {
-          kind: "field",
-          name: "keysRotateUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRotateUp" in UU,
-            get: UU => UU.keysRotateUp,
-            set: (UU, oU) => {
-              UU.keysRotateUp = oU
-            }
-          },
-          metadata: DU
-        }, zU, vU), (0, qU.g)(null, null, CU, {
-          kind: "field",
-          name: "keysRotateDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "keysRotateDown" in UU,
-            get: UU => UU.keysRotateDown,
-            set: (UU, oU) => {
-              UU.keysRotateDown = oU
-            }
-          },
-          metadata: DU
-        }, tU, gU), DU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: DU
-        })
-      })(), UU
-    })();
-    kU.b.FreeCameraKeyboardMoveInput = nU;
-    var TU = yU(40003),
-      hU = yU(43555);
-    let PU = (() => {
-      var UU;
-      let oU, yU, DU = [],
-        VU = [],
-        kU = [],
-        MU = [];
-      return UU = class {
-        _applyPointerRotation(UU, oU) {
-          this._pointerConditions.button = this._currentActiveButton;
-          const yU = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!yU || "rotate" !== yU.interaction) return;
-          const qU = yU.dUU ?? yU.sensitivity ?? 1 / this.angularSensibility,
-            RU = yU.uUU ?? yU.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += UU * qU, this.camera.cameraRotation.x += oU * RU
-        }
-        constructor() {
-          let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = UU, this.buttons = (0, qU.j)(this, DU, [0, 1, 2]), this.angularSensibility = ((0, qU.j)(this, VU), (0, qU.j)(this, kU, 2e3)), this._pointerInput = (0, qU.j)(this, MU), this._previousPosition = null, this.onPointerMovedObservable = new TU.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
-        }
-        attachControl(UU) {
-          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments);
-          const oU = this.camera.Ep(),
-            yU = oU.getInputElement();
-          this._pointerInput || (this._pointerInput = qU => {
-            const RU = qU.event,
-              DU = "touch" === RU.pointerType;
-            if (!this.touchEnabled && DU) return;
-            if (qU.type !== hU.b.POINTERMOVE && -1 === this.buttons.indexOf(RU.button)) return;
-            const VU = RU.target;
-            if (qU.type === hU.b.POINTERDOWN) {
-              if (DU && -1 !== this._activePointerId || !DU && -1 !== this._currentActiveButton) return;
-              this._activePointerId = RU.pointerId;
-              try {
-                VU?.setPointerCapture(RU.pointerId)
-              } catch (kU) {} - 1 === this._currentActiveButton && (this._currentActiveButton = RU.button), this._previousPosition = {
-                x: RU.clientX,
-                y: RU.clientY
-              }, UU || (RU.preventDefault(), yU && yU.focus()), oU.isPointerLock && this._onMouseMove && this._onMouseMove(qU.event)
-            } else if (qU.type === hU.b.POINTERUP) {
-              if (DU && this._activePointerId !== RU.pointerId || !DU && this._currentActiveButton !== RU.button) return;
-              try {
-                VU?.releasePointerCapture(RU.pointerId)
-              } catch (kU) {}
-              this._currentActiveButton = -1, this._previousPosition = null, UU || RU.preventDefault(), this._activePointerId = -1
-            } else if (qU.type === hU.b.POINTERMOVE && (this._activePointerId === RU.pointerId || !DU))
-              if (oU.isPointerLock && this._onMouseMove) this._onMouseMove(qU.event);
-              else if (this._previousPosition) {
-              const oU = this.camera._calculateHandednessMultiplier(),
-                yU = (RU.clientX - this._previousPosition.x) * oU,
-                qU = (RU.clientY - this._previousPosition.y) * oU;
-              this._allowCameraRotation && this._applyPointerRotation(yU, qU), this.onPointerMovedObservable.notifyObservers({
-                offsetX: yU,
-                offsetY: qU
-              }), this._previousPosition = {
-                x: RU.clientX,
-                y: RU.clientY
-              }, UU || RU.preventDefault()
-            }
-          }), this._onMouseMove = yU => {
-            if (!oU.isPointerLock) return;
-            const qU = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(yU.movementX * qU, yU.movementY * qU), this._previousPosition = null, UU || yU.preventDefault()
-          }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._pointerInput, hU.b.POINTERDOWN | hU.b.POINTERUP | hU.b.POINTERMOVE), yU && (this._contextMenuBind = UU => this.onContextMenu(UU), yU.addEventListener("contextmenu", this._contextMenuBind, !1))
-        }
-        onContextMenu(UU) {
-          UU.preventDefault()
-        }
-        detachControl() {
-          if (this._observer) {
-            if (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const UU = this.camera.Ep().getInputElement();
-              UU && UU.removeEventListener("contextmenu", this._contextMenuBind)
-            }
-            this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
-          }
-          this._activePointerId = -1, this._currentActiveButton = -1
-        }
-        getClassName() {
-          return "FreeCameraMouseInput"
-        }
-        getSimpleName() {
-          return "mouse"
-        }
-      }, (() => {
-        const ZU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "buttons",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "buttons" in UU,
-            get: UU => UU.buttons,
-            set: (UU, oU) => {
-              UU.buttons = oU
-            }
-          },
-          metadata: ZU
-        }, DU, VU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "angularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "angularSensibility" in UU,
-            get: UU => UU.angularSensibility,
-            set: (UU, oU) => {
-              UU.angularSensibility = oU
-            }
-          },
-          metadata: ZU
-        }, kU, MU), ZU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: ZU
-        })
-      })(), UU
-    })();
-    kU.b.FreeCameraMouseInput = PU;
-    var pU = yU(43565);
-    let mU = (() => {
-      var UU;
-      let oU, yU, DU, VU = [],
-        kU = [],
-        MU = [],
-        nU = [],
-        PU = [],
-        mU = [];
-      return UU = class {
-        constructor() {
-          this.wheelPrecisionX = (0, qU.j)(this, VU, 3), this.wheelPrecisionY = ((0, qU.j)(this, kU), (0, qU.j)(this, MU, 3)), this.wheelPrecisionZ = ((0, qU.j)(this, nU), (0, qU.j)(this, PU, 3)), this.onChangedObservable = ((0, qU.j)(this, mU), new TU.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
-        }
-        attachControl(UU) {
-          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this._wheel = oU => {
-            if (oU.type !== hU.b.POINTERWHEEL) return;
-            const yU = oU.event,
-              qU = yU.deltaMode === pU.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * qU * yU.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * qU * yU.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * qU * yU.deltaZ / this._normalize, yU.preventDefault && (UU || yU.preventDefault())
-          }, this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._wheel, hU.b.POINTERWHEEL)
-        }
-        detachControl() {
-          this._observer && (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
-        }
-        checkInputs() {
-          this.onChangedObservable.notifyObservers({
-            wheelDeltaX: this._wheelDeltaX,
-            wheelDeltaY: this._wheelDeltaY,
-            wheelDeltaZ: this._wheelDeltaZ
-          }), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0
-        }
-        getClassName() {
-          return "BaseCameraMouseWheelInput"
-        }
-        getSimpleName() {
-          return "mousewheel"
-        }
-      }, (() => {
-        const ZU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], DU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "wheelPrecisionX",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelPrecisionX" in UU,
-            get: UU => UU.wheelPrecisionX,
-            set: (UU, oU) => {
-              UU.wheelPrecisionX = oU
-            }
-          },
-          metadata: ZU
-        }, VU, kU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "wheelPrecisionY",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelPrecisionY" in UU,
-            get: UU => UU.wheelPrecisionY,
-            set: (UU, oU) => {
-              UU.wheelPrecisionY = oU
-            }
-          },
-          metadata: ZU
-        }, MU, nU), (0, qU.g)(null, null, DU, {
-          kind: "field",
-          name: "wheelPrecisionZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelPrecisionZ" in UU,
-            get: UU => UU.wheelPrecisionZ,
-            set: (UU, oU) => {
-              UU.wheelPrecisionZ = oU
-            }
-          },
-          metadata: ZU
-        }, PU, mU), ZU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: ZU
-        })
-      })(), UU
-    })();
-    var CU;
-    ! function(UU) {
-      UU[UU.MoveRelative = 0] = "MoveRelative", UU[UU.RotateRelative = 1] = "RotateRelative", UU[UU.MoveScene = 2] = "MoveScene"
-    }(CU || (CU = {}));
-    let wU = (() => {
-      var UU;
-      let oU, yU, VU, kU, MU, ZU, nU, TU, hU, PU = mU,
-        pU = [];
-      return UU = class extends PU {
-        constructor() {
-          super(...arguments), this.camera = (0, qU.j)(this, pU), this._moveRelative = DU.q.Zero(), this._rotateRelative = DU.q.Zero(), this._moveScene = DU.q.Zero(), this._wheelXAction = CU.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = CU.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
-        }
-        getClassName() {
-          return "FreeCameraMouseWheelInput"
-        }
-        set wheelXMoveRelative(UU) {
-          null === UU && this._wheelXAction !== CU.MoveRelative || (this._wheelXAction = CU.MoveRelative, this._wheelXActionCoordinate = UU)
-        }
-        get wheelXMoveRelative() {
-          return this._wheelXAction !== CU.MoveRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveRelative(UU) {
-          null === UU && this._wheelYAction !== CU.MoveRelative || (this._wheelYAction = CU.MoveRelative, this._wheelYActionCoordinate = UU)
-        }
-        get wheelYMoveRelative() {
-          return this._wheelYAction !== CU.MoveRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveRelative(UU) {
-          null === UU && this._wheelZAction !== CU.MoveRelative || (this._wheelZAction = CU.MoveRelative, this._wheelZActionCoordinate = UU)
-        }
-        get wheelZMoveRelative() {
-          return this._wheelZAction !== CU.MoveRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXRotateRelative(UU) {
-          null === UU && this._wheelXAction !== CU.RotateRelative || (this._wheelXAction = CU.RotateRelative, this._wheelXActionCoordinate = UU)
-        }
-        get wheelXRotateRelative() {
-          return this._wheelXAction !== CU.RotateRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYRotateRelative(UU) {
-          null === UU && this._wheelYAction !== CU.RotateRelative || (this._wheelYAction = CU.RotateRelative, this._wheelYActionCoordinate = UU)
-        }
-        get wheelYRotateRelative() {
-          return this._wheelYAction !== CU.RotateRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZRotateRelative(UU) {
-          null === UU && this._wheelZAction !== CU.RotateRelative || (this._wheelZAction = CU.RotateRelative, this._wheelZActionCoordinate = UU)
-        }
-        get wheelZRotateRelative() {
-          return this._wheelZAction !== CU.RotateRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXMoveScene(UU) {
-          null === UU && this._wheelXAction !== CU.MoveScene || (this._wheelXAction = CU.MoveScene, this._wheelXActionCoordinate = UU)
-        }
-        get wheelXMoveScene() {
-          return this._wheelXAction !== CU.MoveScene ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveScene(UU) {
-          null === UU && this._wheelYAction !== CU.MoveScene || (this._wheelYAction = CU.MoveScene, this._wheelYActionCoordinate = UU)
-        }
-        get wheelYMoveScene() {
-          return this._wheelYAction !== CU.MoveScene ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveScene(UU) {
-          null === UU && this._wheelZAction !== CU.MoveScene || (this._wheelZAction = CU.MoveScene, this._wheelZActionCoordinate = UU)
-        }
-        get wheelZMoveScene() {
-          return this._wheelZAction !== CU.MoveScene ? null : this._wheelZActionCoordinate
-        }
-        checkInputs() {
-          if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.jyU(0), this._rotateRelative.jyU(0), this._moveScene.jyU(0), this._updateCamera(), this.camera.iW().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const UU = DU.e.Zero();
-          this.camera.getViewMatrix().invertToRef(UU);
-          const oU = DU.q.Zero();
-          DU.q.TransformNormalToRef(this._moveRelative, UU, oU), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(oU), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
-        }
-        _updateCamera() {
-          this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
-        }
-        _updateCameraProperty(UU, oU, yU) {
-          if (0 === UU) return;
-          if (null === oU || null === yU) return;
-          let qU = null;
-          switch (oU) {
-            case CU.MoveRelative:
-              qU = this._moveRelative;
-              break;
-            case CU.RotateRelative:
-              qU = this._rotateRelative;
-              break;
-            case CU.MoveScene:
-              qU = this._moveScene
-          }
-          switch (yU) {
-            case 0:
-              qU.set(UU, 0, 0);
-              break;
-            case 1:
-              qU.set(0, UU, 0);
-              break;
-            case 2:
-              qU.set(0, 0, UU)
-          }
-        }
-      }, (() => {
-        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(PU[Symbol.metadata] ?? null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], VU = [(0, RU.L)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], ZU = [(0, RU.L)()], nU = [(0, RU.L)()], TU = [(0, RU.L)()], hU = [(0, RU.L)()], (0, qU.g)(UU, null, oU, {
-          kind: "setter",
-          name: "wheelXMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelXMoveRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelXMoveRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, yU, {
-          kind: "setter",
-          name: "wheelYMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelYMoveRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelYMoveRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, VU, {
-          kind: "setter",
-          name: "wheelZMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelZMoveRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelZMoveRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, kU, {
-          kind: "setter",
-          name: "wheelXRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelXRotateRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelXRotateRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, MU, {
-          kind: "setter",
-          name: "wheelYRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelYRotateRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelYRotateRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, ZU, {
-          kind: "setter",
-          name: "wheelZRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelZRotateRelative" in UU,
-            set: (UU, oU) => {
-              UU.wheelZRotateRelative = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, nU, {
-          kind: "setter",
-          name: "wheelXMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelXMoveScene" in UU,
-            set: (UU, oU) => {
-              UU.wheelXMoveScene = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, TU, {
-          kind: "setter",
-          name: "wheelYMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelYMoveScene" in UU,
-            set: (UU, oU) => {
-              UU.wheelYMoveScene = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), (0, qU.g)(UU, null, hU, {
-          kind: "setter",
-          name: "wheelZMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "wheelZMoveScene" in UU,
-            set: (UU, oU) => {
-              UU.wheelZMoveScene = oU
-            }
-          },
-          metadata: DU
-        }, null, pU), DU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: DU
-        })
-      })(), UU
-    })();
-    kU.b.FreeCameraMouseWheelInput = wU;
-    let KU = (() => {
-      var UU;
-      let oU, yU, VU = [],
-        kU = [],
-        MU = [],
-        nU = [];
-      return UU = class {
-        constructor() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = UU, this.touchAngularSensibility = (0, qU.j)(this, VU, 2e5), this.touchMoveSensibility = ((0, qU.j)(this, kU), (0, qU.j)(this, MU, 250)), this.singleFingerRotate = ((0, qU.j)(this, nU), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = ZU.m.IsSafari()
-        }
-        attachControl(UU) {
-          UU = ZU.m.BackCompatCameraNoPreventDefault(arguments);
-          let oU = null;
-          if (void 0 === this._pointerInput && (this._onLostFocus = () => {
-              this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = yU => {
-              const qU = yU.event,
-                RU = "mouse" === qU.pointerType || this._isSafari && "undefined" === typeof qU.pointerType;
-              if (this.allowMouse || !RU)
-                if (yU.type === hU.b.POINTERDOWN) {
-                  if (UU || qU.preventDefault(), this._pointerPressed.push(qU.pointerId), 1 !== this._pointerPressed.length) return;
-                  oU = {
-                    x: qU.clientX,
-                    y: qU.clientY
-                  }
-                } else if (yU.type === hU.b.POINTERUP) {
-                UU || qU.preventDefault();
-                const yU = this._pointerPressed.indexOf(qU.pointerId);
-                if (-1 === yU) return;
-                if (this._pointerPressed.splice(yU, 1), 0 != yU) return;
-                oU = null, this._offsetX = null, this._offsetY = null
-              } else if (yU.type === hU.b.POINTERMOVE) {
-                if (UU || qU.preventDefault(), !oU) return;
-                if (0 != this._pointerPressed.indexOf(qU.pointerId)) return;
-                this._offsetX = qU.clientX - oU.x, this._offsetY = -(qU.clientY - oU.y)
-              }
-            }), this._observer = this.camera.iW()._inputManager._addCameraPointerObserver(this._pointerInput, hU.b.POINTERDOWN | hU.b.POINTERUP | hU.b.POINTERMOVE), this._onLostFocus) {
-            const UU = this.camera.Ep().getInputElement();
-            UU && UU.addEventListener("blur", this._onLostFocus)
-          }
-        }
-        detachControl() {
-          if (this._pointerInput) {
-            if (this._observer && (this.camera.iW()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const UU = this.camera.Ep().getInputElement();
-              UU && UU.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
-            }
-            this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
-          }
-        }
-        checkInputs() {
-          if (null === this._offsetX || null === this._offsetY) return;
-          if (0 === this._offsetX && 0 === this._offsetY) return;
-          const UU = this.camera,
-            oU = UU.movement.input,
-            yU = oU.getEntry("touch", "rotate"),
-            qU = oU.getEntry("touch", "translate"),
-            RU = UU._calculateHandednessMultiplier(),
-            VU = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (yU) {
-            const oU = yU.sensitivity ?? 1 / this.touchAngularSensibility;
-            UU.cameraRotation.y = this._offsetX * RU * oU, VU && (UU.cameraRotation.x = -this._offsetY * RU * oU)
-          }
-          if (!VU && qU) {
-            const oU = UU._computeLocalCameraSpeed(),
-              yU = qU.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              RU = DU.l.cp[0];
-            RU.KqU(0, 0, oU * this._offsetY * yU), DU.e.RotationYawPitchRollToRef(UU.rotation.y, UU.rotation.x, 0, UU._cameraRotationMatrix), DU.q.TransformCoordinatesToRef(RU, UU._cameraRotationMatrix, RU), UU.cameraDirection.addInPlace(RU)
-          }
-        }
-        getClassName() {
-          return "FreeCameraTouchInput"
-        }
-        getSimpleName() {
-          return "touch"
-        }
-      }, (() => {
-        const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        oU = [(0, RU.L)()], yU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-          kind: "field",
-          name: "touchAngularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "touchAngularSensibility" in UU,
-            get: UU => UU.touchAngularSensibility,
-            set: (UU, oU) => {
-              UU.touchAngularSensibility = oU
-            }
-          },
-          metadata: DU
-        }, VU, kU), (0, qU.g)(null, null, yU, {
-          kind: "field",
-          name: "touchMoveSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: UU => "touchMoveSensibility" in UU,
-            get: UU => UU.touchMoveSensibility,
-            set: (UU, oU) => {
-              UU.touchMoveSensibility = oU
-            }
-          },
-          metadata: DU
-        }, MU, nU), DU && Object.defineProperty(UU, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: DU
-        })
-      })(), UU
-    })();
-    kU.b.FreeCameraTouchInput = KU;
-    var FU, eU, lU, sU = yU(43262);
-    class rU extends kU.d {
+    var tU = FU(42047),
+      aU = FU(43795),
+      gU = FU(43972),
+      pU = {};
+    class nU {
       constructor(UU) {
-        super(UU), this._mouseInput = null, this._mouseWheelInput = null
+        this.attachedToElement = !1, this.attached = {}, this.camera = UU, this.checkInputs = () => {}
       }
-      addKeyboard() {
-        return this.add(new nU), this
+      add(UU) {
+        const uU = UU.getSimpleName();
+        this.attached[uU] ? tU.c.Warn("camera input of type " + uU + " already exists on camera") : (this.attached[uU] = UU, UU.camera = this.camera, UU.checkInputs && (this.checkInputs = this._addCheckInputs(UU.checkInputs.bind(UU))), this.attachedToElement && UU.attachControl(this.noPreventDefault))
       }
-      addMouse() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new PU(UU), this.add(this._mouseInput)), this
+      remove(UU) {
+        for (const uU in this.attached) {
+          const FU = this.attached[uU];
+          if (FU === UU) return FU.detachControl(), FU.camera = null, delete this.attached[uU], void this.rebuildInputCheck()
+        }
       }
-      removeMouse() {
-        return this._mouseInput && this.remove(this._mouseInput), this
+      removeByType(UU) {
+        for (const uU in this.attached) {
+          const FU = this.attached[uU];
+          FU.getClassName() === UU && (FU.detachControl(), FU.camera = null, delete this.attached[uU], this.rebuildInputCheck())
+        }
       }
-      addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new wU, this.add(this._mouseWheelInput)), this
+      _addCheckInputs(UU) {
+        const uU = this.checkInputs;
+        return () => {
+          uU(), UU()
+        }
       }
-      removeMouseWheel() {
-        return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
+      attachInput(UU) {
+        this.attachedToElement && UU.attachControl(this.noPreventDefault)
       }
-      addTouch() {
-        return this.add(new KU), this
+      attachElement() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!this.attachedToElement) {
+          UU = !gU.d.ForceAttachControlToAlwaysPreventDefault && UU, this.attachedToElement = !0, this.noPreventDefault = UU;
+          for (const uU in this.attached) this.attached[uU].attachControl(UU)
+        }
+      }
+      detachElement() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const uU in this.attached) this.attached[uU].detachControl(), UU && (this.attached[uU].camera = null);
+        this.attachedToElement = !1
+      }
+      rebuildInputCheck() {
+        this.checkInputs = () => {};
+        for (const UU in this.attached) {
+          const uU = this.attached[UU];
+          uU.checkInputs && (this.checkInputs = this._addCheckInputs(uU.checkInputs.bind(uU)))
+        }
       }
       clear() {
-        super.clear(), this._mouseInput = null
+        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-    }(FU = rU.prototype).addDeviceOrientation ?? (FU.addDeviceOrientation = (0, sU.h)("FreeCameraInputsManager", "addDeviceOrientation")), (eU = rU.prototype).addVirtualJoystick ?? (eU.addVirtualJoystick = (0, sU.h)("FreeCameraInputsManager", "addVirtualJoystick")), (lU = rU.prototype).addGamepad ?? (lU.addGamepad = (0, sU.h)("FreeCameraInputsManager", "addGamepad"));
-    var aU = yU(43281),
-      OU = yU(40021);
-    let JU = (() => {
+      serialize(UU) {
+        const uU = {};
+        for (const FU in this.attached) {
+          const UU = this.attached[FU],
+            tU = aU.b.Serialize(UU);
+          uU[UU.getClassName()] = tU
+        }
+        UU.inputsmgr = uU
+      }
+      parse(UU) {
+        const uU = UU.inputsmgr;
+        if (uU) {
+          this.clear();
+          for (const UU in uU) {
+            const FU = pU[UU];
+            if (FU) {
+              const tU = uU[UU],
+                gU = aU.b.Parse((() => new FU), tU, null);
+              this.add(gU)
+            }
+          }
+        } else
+          for (const FU in this.attached) {
+            const uU = pU[this.attached[FU].getClassName()];
+            if (uU) {
+              const tU = aU.b.Parse((() => new uU), UU, null);
+              this.remove(this.attached[FU]), this.add(tU)
+            }
+          }
+      }
+    }
+  },
+  44893: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => CU
+    });
+    var tU = FU(43768),
+      aU = FU(43775),
+      gU = FU(43664),
+      pU = FU(40401),
+      nU = FU(43761),
+      NU = FU(44262),
+      dU = FU(40440),
+      AU = FU(40427),
+      oU = FU(43795),
+      WU = FU(43616),
+      KU = FU(42047),
+      xU = FU(43811),
+      LU = FU(41232),
+      eU = FU(43843);
+    var bU = FU(43673);
+    let qU = !1;
+    let CU = (() => {
         var UU;
-        let oU, yU, kU, MU, nU = VU.f,
-          TU = [],
-          hU = [],
-          PU = [],
-          pU = [],
-          mU = [],
-          CU = [],
-          wU = [],
-          KU = [];
-        return UU = class extends nU {
-          get angularSensibility() {
-            const UU = this.inputs.attached.mouse;
-            return UU ? UU.angularSensibility : 0
+        let uU, FU, dU, CU, vU, iU, sU, GU, PU, hU = nU.e,
+          EU = [],
+          yU = [],
+          cU = [],
+          zU = [],
+          JU = [],
+          SU = [],
+          ZU = [],
+          jU = [],
+          QU = [],
+          rU = [],
+          IU = [],
+          kU = [],
+          BU = [],
+          MU = [],
+          XU = [];
+        return UU = class extends hU {
+          set boundingBoxSize(UU) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(UU)) return;
+            this._boundingBoxSize = UU;
+            const uU = this.vY();
+            uU && uU.markAllMaterialsAsDirty(1)
           }
-          set angularSensibility(UU) {
-            const oU = this.inputs.attached.mouse;
-            oU && (oU.angularSensibility = UU)
+          get boundingBoxSize() {
+            return this._boundingBoxSize
           }
-          get keysUp() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysUp : []
+          set rotationY(UU) {
+            this._rotationY = UU, this.setReflectionTextureMatrix(pU.e.RotationY(this._rotationY))
           }
-          set keysUp(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysUp = UU)
+          get rotationY() {
+            return this._rotationY
           }
-          get keysUpward() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysUpward : []
+          get noMipmap() {
+            return this._noMipmap
           }
-          set keysUpward(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysUpward = UU)
+          get forcedExtension() {
+            return this._forcedExtension
           }
-          get keysDown() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysDown : []
-          }
-          set keysDown(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysDown = UU)
-          }
-          get keysDownward() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysDownward : []
-          }
-          set keysDownward(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysDownward = UU)
-          }
-          get keysLeft() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysLeft : []
-          }
-          set keysLeft(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysLeft = UU)
-          }
-          get keysRight() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRight : []
-          }
-          set keysRight(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRight = UU)
-          }
-          get keysRotateLeft() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRotateLeft : []
-          }
-          set keysRotateLeft(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRotateLeft = UU)
-          }
-          get keysRotateRight() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRotateRight : []
-          }
-          set keysRotateRight(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRotateRight = UU)
-          }
-          get keysRotateUp() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRotateUp : []
-          }
-          set keysRotateUp(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRotateUp = UU)
-          }
-          get keysRotateDown() {
-            const UU = this.inputs.attached.keyboard;
-            return UU ? UU.keysRotateDown : []
-          }
-          set keysRotateDown(UU) {
-            const oU = this.inputs.attached.keyboard;
-            oU && (oU.keysRotateDown = UU)
-          }
-          constructor(UU, oU, yU) {
-            var RU;
-            super(UU, oU, yU, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), RU = this, this.ellipsoid = (0, qU.j)(this, TU, new DU.q(.5, 1, .5)), this.ellipsoidOffset = ((0, qU.j)(this, hU), (0, qU.j)(this, PU, new DU.q(0, 0, 0))), this.checkCollisions = ((0, qU.j)(this, pU), (0, qU.j)(this, mU, !1)), this.applyGravity = ((0, qU.j)(this, CU), (0, qU.j)(this, wU, !1)), this.inputs = (0, qU.j)(this, KU), this._needMoveForGravity = !1, this._oldPosition = DU.q.Zero(), this._diffPosition = DU.q.Zero(), this._newPosition = DU.q.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(UU, oU) {
-              let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              RU._newPosition.Av(oU), RU._newPosition.subtractToRef(RU._oldPosition, RU._diffPosition), RU._diffPosition.length() > aU.d.CollisionsEpsilon && (RU.position.addToRef(RU._diffPosition, RU._deferredPositionUpdate), RU._deferOnly ? RU._deferredUpdated = !0 : RU.position.Av(RU._deferredPositionUpdate), RU.dh && yU && RU.dh(yU))
-            }, this.inputs = new rU(this), this.inputs.addKeyboard().addMouse()
-          }
-          attachControl(UU, oU) {
-            oU = ZU.m.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(oU)
-          }
-          detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new DU.q(0, 0, 0), this.cameraRotation = new DU.p(0, 0)
-          }
-          get collisionMask() {
-            return this._collisionMask
-          }
-          set collisionMask(UU) {
-            this._collisionMask = isNaN(UU) ? -1 : UU
-          }
-          _collideWithWorld(UU) {
-            let oU;
-            oU = this.parent ? DU.q.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, oU.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const yU = this.iW().collisionCoordinator;
-            this._collider || (this._collider = yU.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let qU = UU;
-            this.applyGravity && (qU = UU.add(this.iW().gravity)), yU.getNewPosition(this._oldPosition, qU, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
-          }
-          _checkInputs() {
-            this._localDirection || (this._localDirection = DU.q.Zero(), this._transformedDirection = DU.q.Zero()), this.inputs.checkInputs(), super._checkInputs()
-          }
-          set needMoveForGravity(UU) {
-            this._needMoveForGravity = UU
-          }
-          get needMoveForGravity() {
-            return this._needMoveForGravity
-          }
-          _decideIfNeedsToMove() {
-            return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
-          }
-          _updatePosition() {
-            this.checkCollisions && this.iW().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
-          }
-          dispose() {
-            this.inputs.clear(), super.dispose()
+          constructor(UU, uU) {
+            let FU, aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              gU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              nU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              oU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              CU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              vU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              iU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              sU = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              GU = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              PU = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              hU = arguments.length > 13 ? arguments[13] : void 0,
+              RU = arguments.length > 14 ? arguments[14] : void 0;
+            super(uU), this._delayedOnLoad = (0, tU.l)(this, EU), this.onLoadObservable = new AU.c, this.url = (0, tU.l)(this, yU, void 0), this.boundingBoxPosition = ((0, tU.l)(this, cU), (0, tU.l)(this, zU, pU.p.Zero())), this._boundingBoxSize = (0, tU.l)(this, JU), this._rotationY = 0, this._files = (0, tU.l)(this, SU, null), this._forcedExtension = ((0, tU.l)(this, ZU), (0, tU.l)(this, jU, null)), this._extensions = ((0, tU.l)(this, QU), (0, tU.l)(this, rU, null)), this._textureMatrix = ((0, tU.l)(this, IU), (0, tU.l)(this, kU, void 0)), this._textureMatrixRefraction = ((0, tU.l)(this, BU), (0, tU.l)(this, MU, new pU.e)), this._format = (0, tU.l)(this, XU), this._buffer = null, qU || (qU = !0, bU.b.prototype._partialLoadFile = function(UU, uU, FU, tU) {
+              let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(UU, (UU => {
+                FU[uU] = UU, FU._internalCount++, 6 === FU._internalCount && tU(FU)
+              }), void 0, void 0, !0, ((UU, uU) => {
+                aU && UU && aU(UU.status + " " + UU.statusText, uU)
+              }))
+            }, bU.b.prototype._cascadeLoadFiles = function(UU, uU, FU) {
+              let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const aU = [];
+              aU._internalCount = 0;
+              for (let gU = 0; gU < 6; gU++) this._partialLoadFile(FU[gU], gU, aU, uU, tU)
+            }, bU.b.prototype._cascadeLoadImgs = function(UU, uU, FU, tU) {
+              let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                gU = arguments.length > 5 ? arguments[5] : void 0;
+              const pU = [];
+              pU._internalCount = 0;
+              for (let nU = 0; nU < 6; nU++) this._partialLoadImg(tU[nU], nU, pU, UU, uU, FU, aU, gU)
+            }, bU.b.prototype._partialLoadImg = function(UU, uU, FU, tU, aU, gU) {
+              let pU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                nU = arguments.length > 7 ? arguments[7] : void 0;
+              const NU = (0, LU.d)();
+              (0, xU.o)(UU, (UU => {
+                FU[uU] = UU, FU._internalCount++, tU && tU.removePendingData(NU), 6 === FU._internalCount && gU && gU(aU, FU)
+              }), ((UU, uU) => {
+                tU && tU.removePendingData(NU), pU && pU(UU, uU)
+              }), tU ? tU.offlineProvider : null, nU), tU && tU.addPendingData(NU)
+            }, bU.b.prototype.createCubeTextureBase = function(UU, uU, FU, tU) {
+              let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                pU = arguments.length > 6 ? arguments[6] : void 0,
+                nU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                NU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                dU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                AU = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                oU = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                xU = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                LU = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                bU = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                qU = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const CU = oU || new WU.b(this, 7);
+              CU.isCube = !0, CU.url = UU, CU.generateMipMaps = !tU, CU._lodGenerationScale = dU, CU._lodGenerationOffset = AU, CU._useSRGBBuffer = !!bU && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!tU), CU !== oU && (CU.label = UU.substring(0, 60)), this._doNotHandleContextLost || (CU._extension = nU, CU._files = FU, CU._buffer = qU);
+              const vU = UU;
+              this._transformTextureUrl && !oU && (UU = this._transformTextureUrl(UU));
+              const iU = nU ?? function(UU) {
+                  const uU = UU.split("?")[0],
+                    FU = uU.lastIndexOf(".");
+                  return FU > -1 ? uU.substring(FU).toLowerCase() : ""
+                }(UU),
+                sU = (0, eU.d)(iU),
+                GU = (UU, uU) => {
+                  CU.dispose(), gU ? gU(UU, uU) : UU && KU.c.Warn(UU)
+                },
+                PU = (gU, oU) => {
+                  UU === vU ? gU && GU(gU.status + " " + gU.statusText, oU) : (KU.c.Warn(`Failed to load ${UU}, falling back to the ${vU}`), this.createCubeTextureBase(vU, uU, FU, !!tU, aU, GU, pU, nU, NU, dU, AU, CU, xU, LU, bU, qU))
+                };
+              if (sU) sU.then((tU => {
+                const gU = UU => {
+                  xU && xU(CU, UU), tU.loadCubeData(UU, CU, NU, aU, ((UU, uU) => {
+                    GU(UU, uU)
+                  }))
+                };
+                qU ? gU(qU) : FU && 6 === FU.length ? tU.supportCascades ? this._cascadeLoadFiles(uU, (UU => gU(UU.map((UU => new Uint8Array(UU))))), FU, GU) : GU("Textures type does not support cascades.") : this._loadFile(UU, (UU => gU(new Uint8Array(UU))), void 0, uU ? uU.offlineProvider || null : void 0, !0, PU)
+              }));
+              else {
+                if (!FU || 0 === FU.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(uU, CU, ((UU, uU) => {
+                  LU && LU(UU, uU)
+                }), FU, GU)
+              }
+              return this._internalTexturesCache.push(CU), CU
+            }), this.name = UU, this.url = UU, this._noMipmap = gU, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = pU.e.Identity(), this.coordinatesMode = NU.h.CUBIC_MODE;
+            let fU = null;
+            null === aU || Array.isArray(aU) ? (this._noMipmap = gU, this._format = CU, this._createPolynomials = sU, FU = aU, this._loaderOptions = hU, this._useSRGBBuffer = RU, this._lodScale = GU, this._lodOffset = PU) : (FU = aU.extensions ?? null, this._noMipmap = aU.noMipmap ?? !1, nU = aU.files ?? null, fU = aU.buffer ?? null, this._format = aU.format ?? 5, vU = aU.prefiltered ?? !1, iU = aU.forcedExtension ?? null, this._createPolynomials = aU.createPolynomials ?? !1, this._lodScale = aU.lodScale ?? .8, this._lodOffset = aU.lodOffset ?? 0, this._loaderOptions = aU.loaderOptions, this._useSRGBBuffer = aU.useSRGBBuffer, this._sphericalPolynomialTargetSize = aU.sphericalPolynomialTargetSize ?? 0, dU = aU.onLoad ?? null, oU = aU.onError ?? null), (UU || nU) && this.updateURL(UU, iU, dU, vU, oU, FU, this.vY()?.useDelayedTextureLoading, nU, fU)
           }
           getClassName() {
-            return "FreeCamera"
+            return "CubeTexture"
+          }
+          updateURL(UU) {
+            let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              pU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              nU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              NU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = UU), this.url = UU, uU && (this._forcedExtension = uU);
+            const dU = UU.lastIndexOf("."),
+              AU = uU || (dU > -1 ? UU.substring(dU).toLowerCase() : ""),
+              oU = 0 === AU.indexOf(".dds"),
+              WU = 0 === AU.indexOf(".env"),
+              KU = 0 === AU.indexOf(".basis");
+            if (WU ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = tU, tU && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), nU) this._files = nU;
+            else if (KU || WU || oU || gU || (gU = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, gU) {
+              for (let uU = 0; uU < gU.length; uU++) this._files.push(UU + gU[uU]);
+              this._extensions = gU
+            }
+            this._buffer = NU, pU ? (this.delayLoadState = 4, this._delayedOnLoad = FU, this._delayedOnError = aU) : this._loadTexture(FU, aU)
+          }
+          delayLoad(UU) {
+            4 === this.delayLoadState && (UU && (this._forcedExtension = UU), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          }
+          getReflectionTextureMatrix() {
+            return this._textureMatrix
+          }
+          setReflectionTextureMatrix(UU) {
+            if (UU.updateFlag === this._textureMatrix.updateFlag) return;
+            if (UU.isIdentity() !== this._textureMatrix.isIdentity() && this.vY()?.markAllMaterialsAsDirty(1, (UU => -1 !== UU.getActiveTextures().indexOf(this))), this._textureMatrix = UU, !this.vY()?.useRightHandedSystem) return;
+            const uU = pU.m.tL[0],
+              FU = pU.m.Quaternion[0],
+              tU = pU.m.tL[1];
+            this._textureMatrix.decompose(uU, FU, tU), FU.z *= -1, FU.w *= -1, pU.e.ComposeToRef(uU, FU, tU, this._textureMatrixRefraction)
+          }
+          getRefractionTextureMatrix() {
+            return this.vY()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+          }
+          _loadTexture() {
+            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const FU = this.vY(),
+              tU = this._texture;
+            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
+            const aU = () => {
+                this.onLoadObservable.notifyObservers(this), tU && (tU.dispose(), this.vY()?.markAllMaterialsAsDirty(1)), UU && UU()
+              },
+              pU = (UU, FU) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: UU,
+                  exception: FU
+                }, uU && uU(UU, FU), NU.h.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            this._texture ? this._texture.isReady ? gU.b.SetImmediate((() => aU())) : this._texture.onLoadedObservable.add((() => aU())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, FU, this._lodScale, this._lodOffset, UU, pU, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, FU, this._files, this._noMipmap, UU, pU, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+          }
+          clone() {
+            let uU = 0;
+            const FU = this.irradianceTexture,
+              tU = oU.b.Clone((() => {
+                const FU = new UU(this.url, this.vY() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return uU = FU.uniqueId, FU
+              }), this);
+            return tU.uniqueId = uU, FU && !this.irradianceTexture && (this.irradianceTexture = FU), tU
           }
         }, (() => {
-          const DU = "function" === typeof Symbol && Symbol.metadata ? Object.create(nU[Symbol.metadata] ?? null) : void 0;
-          oU = [(0, RU.J)()], yU = [(0, RU.J)()], kU = [(0, RU.L)()], MU = [(0, RU.L)()], (0, qU.g)(null, null, oU, {
-            kind: "field",
-            name: "ellipsoid",
+          const gU = "function" === typeof Symbol && Symbol.metadata ? Object.create(hU[Symbol.metadata] ?? null) : void 0;
+          uU = [(0, aU.K)()], FU = [(0, aU.I)()], dU = [(0, aU.I)()], CU = [(0, aU.K)("rotationY")], vU = [(0, aU.K)("files")], iU = [(0, aU.K)("forcedExtension")], sU = [(0, aU.K)("extensions")], GU = [(0, aU.u)("textureMatrix")], PU = [(0, aU.u)("textureMatrixRefraction")], (0, tU.j)(UU, null, dU, {
+            kind: "getter",
+            name: "boundingBoxSize",
             static: !1,
             private: !1,
             access: {
-              has: UU => "ellipsoid" in UU,
-              get: UU => UU.ellipsoid,
-              set: (UU, oU) => {
-                UU.ellipsoid = oU
-              }
+              has: UU => "boundingBoxSize" in UU,
+              get: UU => UU.boundingBoxSize
             },
-            metadata: DU
-          }, TU, hU), (0, qU.g)(null, null, yU, {
-            kind: "field",
-            name: "ellipsoidOffset",
+            metadata: gU
+          }, null, EU), (0, tU.j)(UU, null, CU, {
+            kind: "setter",
+            name: "rotationY",
             static: !1,
             private: !1,
             access: {
-              has: UU => "ellipsoidOffset" in UU,
-              get: UU => UU.ellipsoidOffset,
-              set: (UU, oU) => {
-                UU.ellipsoidOffset = oU
+              has: UU => "rotationY" in UU,
+              set: (UU, uU) => {
+                UU.rotationY = uU
               }
             },
-            metadata: DU
-          }, PU, pU), (0, qU.g)(null, null, kU, {
+            metadata: gU
+          }, null, EU), (0, tU.j)(null, null, uU, {
             kind: "field",
-            name: "checkCollisions",
+            name: "url",
             static: !1,
             private: !1,
             access: {
-              has: UU => "checkCollisions" in UU,
-              get: UU => UU.checkCollisions,
-              set: (UU, oU) => {
-                UU.checkCollisions = oU
+              has: UU => "url" in UU,
+              get: UU => UU.url,
+              set: (UU, uU) => {
+                UU.url = uU
               }
             },
-            metadata: DU
-          }, mU, CU), (0, qU.g)(null, null, MU, {
+            metadata: gU
+          }, yU, cU), (0, tU.j)(null, null, FU, {
             kind: "field",
-            name: "applyGravity",
+            name: "boundingBoxPosition",
             static: !1,
             private: !1,
             access: {
-              has: UU => "applyGravity" in UU,
-              get: UU => UU.applyGravity,
-              set: (UU, oU) => {
-                UU.applyGravity = oU
+              has: UU => "boundingBoxPosition" in UU,
+              get: UU => UU.boundingBoxPosition,
+              set: (UU, uU) => {
+                UU.boundingBoxPosition = uU
               }
             },
-            metadata: DU
-          }, wU, KU), DU && Object.defineProperty(UU, Symbol.metadata, {
+            metadata: gU
+          }, zU, JU), (0, tU.j)(null, null, vU, {
+            kind: "field",
+            name: "_files",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "_files" in UU,
+              get: UU => UU._files,
+              set: (UU, uU) => {
+                UU._files = uU
+              }
+            },
+            metadata: gU
+          }, SU, ZU), (0, tU.j)(null, null, iU, {
+            kind: "field",
+            name: "_forcedExtension",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "_forcedExtension" in UU,
+              get: UU => UU._forcedExtension,
+              set: (UU, uU) => {
+                UU._forcedExtension = uU
+              }
+            },
+            metadata: gU
+          }, jU, QU), (0, tU.j)(null, null, sU, {
+            kind: "field",
+            name: "_extensions",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "_extensions" in UU,
+              get: UU => UU._extensions,
+              set: (UU, uU) => {
+                UU._extensions = uU
+              }
+            },
+            metadata: gU
+          }, rU, IU), (0, tU.j)(null, null, GU, {
+            kind: "field",
+            name: "_textureMatrix",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "_textureMatrix" in UU,
+              get: UU => UU._textureMatrix,
+              set: (UU, uU) => {
+                UU._textureMatrix = uU
+              }
+            },
+            metadata: gU
+          }, kU, BU), (0, tU.j)(null, null, PU, {
+            kind: "field",
+            name: "_textureMatrixRefraction",
+            static: !1,
+            private: !1,
+            access: {
+              has: UU => "_textureMatrixRefraction" in UU,
+              get: UU => UU._textureMatrixRefraction,
+              set: (UU, uU) => {
+                UU._textureMatrixRefraction = uU
+              }
+            },
+            metadata: gU
+          }, MU, XU), gU && Object.defineProperty(UU, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: DU
+            value: gU
           })
         })(), UU
       })(),
-      GU = !1;
-    GU || (GU = !0, (0, OU.e)("BABYLON.FreeCamera", JU))
+      vU = !1;
+
+    function iU(UU, uU, FU) {
+      let tU = "";
+      for (const aU of UU) tU += aU;
+      return new CU(tU, uU, null, FU, UU)
+    }
+
+    function sU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const aU = uU.useDelayedTextureLoading;
+      uU.useDelayedTextureLoading = !1;
+      const gU = new CU(UU, uU, null, !1, null, null, null, void 0, !0, FU, tU);
+      return uU.useDelayedTextureLoading = aU, gU
+    }
+
+    function GU(UU, uU, FU) {
+      const tU = oU.b.Parse((() => {
+        let tU = !1;
+        return UU.prefiltered && (tU = UU.prefiltered), new CU(FU + (UU.url ?? UU.name), uU, UU.extensions, !1, UU.files || null, null, null, void 0, tU, UU.forcedExtension)
+      }), UU, uU);
+      if (UU.boundingBoxPosition && (tU.boundingBoxPosition = pU.p.FromArray(UU.boundingBoxPosition)), UU.boundingBoxSize && (tU.boundingBoxSize = pU.p.FromArray(UU.boundingBoxSize)), UU.animations)
+        for (let aU = 0; aU < UU.animations.length; aU++) {
+          const uU = UU.animations[aU],
+            FU = (0, dU.c)("BABYLON.Animation");
+          FU && tU.animations.push(FU.Parse(uU))
+        }
+      return tU
+    }
+    vU || (vU = !0, CU.CreateFromImages = iU, CU.CreateFromPrefilteredData = sU, CU.Parse = GU, NU.h._CubeTextureParser = GU, (0, dU.f)("BABYLON.CubeTexture", CU))
+  },
+  44929: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => dU
+    });
+    var tU = FU(42047),
+      aU = FU(44262),
+      gU = FU(43705),
+      pU = FU(43626),
+      nU = FU(43616);
+    let NU = !1;
+    class dU extends aU.h {
+      constructor(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          dU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          AU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          oU = arguments.length > 6 ? arguments[6] : void 0;
+        const WU = !FU || FU._isScene;
+        super(null, WU ? FU : FU?.de, WU ? !tU : FU, oU, dU, void 0, void 0, void 0, void 0, AU), NU || (NU = !0, pU.ThinEngine.prototype.createDynamicTexture = function(UU, uU, FU, tU) {
+          const aU = new nU.b(this, 4);
+          return aU.baseWidth = UU, aU.baseHeight = uU, FU && (UU = this.needPOTTextures ? (0, gU.c)(UU, this._caps.maxTextureSize) : UU, uU = this.needPOTTextures ? (0, gU.c)(uU, this._caps.maxTextureSize) : uU), aU.width = UU, aU.height = uU, aU.isReady = !1, aU.generateMipMaps = FU, aU.samplingMode = tU, this.updateTextureSamplingMode(tU, aU), this._internalTexturesCache.push(aU), aU
+        }, pU.ThinEngine.prototype.updateDynamicTexture = function(UU, uU, FU) {
+          let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            aU = arguments.length > 4 ? arguments[4] : void 0,
+            gU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!UU) return;
+          const pU = this._gl,
+            nU = pU.TEXTURE_2D,
+            NU = this._bindTextureDirectly(nU, UU, !0, gU);
+          this._unpackFlipY(void 0 === FU ? UU.invertY : FU), tU && pU.pixelStorei(pU.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const dU = this._getWebGLTextureType(UU.type),
+            AU = this._getInternalFormat(aU || UU.format),
+            oU = this._getRGBABufferInternalSizedFormat(UU.type, AU);
+          pU.texImage2D(nU, 0, oU, AU, dU, uU), UU.generateMipMaps && pU.generateMipmap(nU), NU || this._bindTextureDirectly(nU, null), tU && pU.pixelStorei(pU.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), aU && (UU.format = aU), UU._dynamicTextureSource = uU, UU._premulAlpha = tU, UU.invertY = FU || !1, UU.isReady = !0
+        }), this.name = UU, this.wrapU = aU.h.CLAMP_ADDRESSMODE, this.wrapV = aU.h.CLAMP_ADDRESSMODE, this._generateMipMaps = tU;
+        const KU = this._getEngine();
+        if (!KU) return;
+        if (uU.getContext) this._canvas = uU, this._ownCanvas = !1, this._texture = KU.createDynamicTexture(this._canvas.width, this._canvas.height, tU, dU);
+        else {
+          this._canvas = KU.createCanvas(1, 1), this._ownCanvas = !0;
+          const UU = uU;
+          UU.width || 0 === UU.width ? this._texture = KU.createDynamicTexture(UU.width, UU.height, tU, dU) : this._texture = KU.createDynamicTexture(uU, uU, tU, dU)
+        }
+        const xU = this.getSize();
+        this._canvas.width !== xU.width && (this._canvas.width = xU.width), this._canvas.height !== xU.height && (this._canvas.height = xU.height), this._context = this._canvas.getContext("2d")
+      }
+      getClassName() {
+        return "DynamicTexture"
+      }
+      get canRescale() {
+        return !0
+      }
+      _recreate(UU) {
+        this._canvas.width = UU.width, this._canvas.height = UU.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(UU.width, UU.height, this._generateMipMaps, this.samplingMode)
+      }
+      scale(UU) {
+        const uU = this.getSize();
+        uU.width *= UU, uU.height *= UU, this._recreate(uU)
+      }
+      scaleTo(UU, uU) {
+        const FU = this.getSize();
+        FU.width = UU, FU.height = uU, this._recreate(FU)
+      }
+      getContext() {
+        return this._context
+      }
+      clear(UU) {
+        const uU = this.getSize();
+        UU && (this._context.fillStyle = UU), this._context.clearRect(0, 0, uU.width, uU.height)
+      }
+      update(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === UU || UU, uU, this._format || void 0, void 0, FU)
+      }
+      drawText(UU, uU, FU, tU, aU, gU, pU) {
+        let nU = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const NU = this.getSize();
+        if (gU && (this._context.fillStyle = gU, this._context.fillRect(0, 0, NU.width, NU.height)), this._context.font = tU, null === uU || void 0 === uU) {
+          const FU = this._context.measureText(UU);
+          uU = (NU.width - FU.width) / 2
+        }
+        if (null === FU || void 0 === FU) {
+          const UU = parseInt(tU.replace(/\D/g, ""));
+          FU = NU.height / 2 + UU / 3.65
+        }
+        this._context.fillStyle = aU || "", this._context.fillText(UU, uU, FU), nU && this.update(pU)
+      }
+      dispose() {
+        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
+      }
+      clone() {
+        const UU = this.vY();
+        if (!UU) return this;
+        const uU = this.getSize(),
+          FU = new dU(this.name, uU, UU, this._generateMipMaps);
+        return FU.hasAlpha = this.hasAlpha, FU.level = this.level, FU.wrapU = this.wrapU, FU.wrapV = this.wrapV, FU
+      }
+      serialize() {
+        const UU = this.vY();
+        UU && !UU.isReady() && tU.c.Warn("The scene must be ready before serializing the dynamic texture");
+        const uU = super.serialize();
+        return dU._IsCanvasElement(this._canvas) && (uU.base64String = this._canvas.toDataURL()), uU.invertY = this._invertY, uU.samplingMode = this.samplingMode, uU
+      }
+      static _IsCanvasElement(UU) {
+        return void 0 !== UU.toDataURL
+      }
+      _rebuild() {
+        this.update()
+      }
+    }
+  },
+  44903: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => aU
+    });
+    var tU = FU(44262);
+    class aU extends tU.h {
+      get depth() {
+        return this._depth
+      }
+      constructor(UU, uU, FU, aU, gU, pU) {
+        let nU = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          NU = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          dU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : tU.h.TRILINEAR_SAMPLINGMODE,
+          AU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          oU = arguments.length > 10 ? arguments[10] : void 0,
+          WU = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, pU, !nU, NU), this.format = gU, this._texture = pU.uL().createRawTexture2DArray(UU, uU, FU, aU, gU, nU, NU, dU, null, AU, oU ?? 0, WU), this._depth = aU, this.is2DArray = !0
+      }
+      update(UU) {
+        this.updateMipLevel(UU, 0)
+      }
+      updateMipLevel(UU, uU) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, UU, this._texture.format, this._texture.invertY, null, this._texture.type, uU)
+      }
+      static CreateRGBATexture(UU, uU, FU, tU, gU) {
+        return new aU(UU, uU, FU, tU, 5, gU, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      }
+    }
+  },
+  44897: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tU.e
+    });
+    var tU = FU(44129);
+    (0, tU.g)()
+  },
+  43845: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tU.g
+    });
+    var tU = FU(43850);
+    (0, tU.e)()
   }
 };
 Object.freeze(modules);

@@ -1,17 +1,17 @@
 export const id = 15;
 export const ids = [15];
 export const modules = {
-  42364: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU,
-      e: () => VU,
-      f: () => kU
+  42762: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      f: () => pU,
+      g: () => nU
     });
-    var qU = yU(42370),
-      RU = yU(28);
-    const DU = "smp2OnboardingView",
-      VU = 5e3;
-    class kU {
+    var tU = FU(42766),
+      aU = FU(25);
+    const gU = "smp2OnboardingView",
+      pU = 5e3;
+    class nU {
       constructor() {
         this.view = {
           path: null,
@@ -22,34 +22,34 @@ export const modules = {
         return this.view
       }
       receivePath(UU) {
-        let [oU, yU, RU] = UU;
-        const DU = qU.h[oU];
-        if (void 0 === DU) return;
+        let [uU, FU, aU] = UU;
+        const gU = tU.f[uU];
+        if (void 0 === gU) return;
         const {
-          title: VU,
-          steps: kU
-        } = qU.d[DU];
-        this.MT({
+          title: pU,
+          steps: nU
+        } = tU.c[gU];
+        this.ao({
           ...this.view,
-          path: yU < kU.length ? {
-            title: VU,
-            steps: kU,
-            step: yU,
-            progress: RU
+          path: FU < nU.length ? {
+            title: pU,
+            steps: nU,
+            step: FU,
+            progress: aU
           } : null
         })
       }
       receiveReward(UU) {
-        let [oU, yU] = UU;
-        const RU = qU.l[oU];
-        if (void 0 !== RU && !this.seenRewardIds.has(yU)) {
-          var DU;
-          if (this.seenRewardIds.add(yU), this.queued.push({
-              ...RU,
-              id: yU
-            }), null === this.view.reward) this.MT({
+        let [uU, FU] = UU;
+        const aU = tU.j[uU];
+        if (void 0 !== aU && !this.seenRewardIds.has(FU)) {
+          var gU;
+          if (this.seenRewardIds.add(FU), this.queued.push({
+              ...aU,
+              id: FU
+            }), null === this.view.reward) this.ao({
             ...this.view,
-            reward: null !== (DU = this.queued.shift()) && void 0 !== DU ? DU : null
+            reward: null !== (gU = this.queued.shift()) && void 0 !== gU ? gU : null
           });
           this.runTimers()
         }
@@ -63,79 +63,79 @@ export const modules = {
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
           var UU;
-          this.rewardTimer = null, this.MT({
+          this.rewardTimer = null, this.ao({
             ...this.view,
             reward: null !== (UU = this.queued.shift()) && void 0 !== UU ? UU : null
           }), this.runTimers()
-        }), VU)) : this.clearTimers()
+        }), pU)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      MT(UU) {
-        this.view = UU, RU.m.MT(DU, UU)
+      ao(UU) {
+        this.view = UU, aU.h.ao(gU, UU)
       }
     }
   },
-  42355: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      makeSmp2ClientGame: () => TU
+  42755: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      makeSmp2ClientGame: () => oU
     });
-    var qU = yU(68);
-    const RU = "smp2FirstSpawn",
-      DU = "smp2Path",
-      VU = "smp2Reward";
-    var kU = yU(2011),
-      MU = yU(4118),
-      ZU = yU(3796),
-      nU = yU(42364);
+    var tU = FU(55);
+    const aU = "smp2FirstSpawn",
+      gU = "smp2Path",
+      pU = "smp2Reward";
+    var nU = FU(2056),
+      NU = FU(4228),
+      dU = FU(3919),
+      AU = FU(42762);
 
-    function TU() {
+    function oU() {
       let UU = !1,
-        oU = !1,
-        TU = "loading",
-        hU = !1;
-      const PU = () => {
-          !UU || oU || hU || "loading" === TU || (oU = !0, (0, kU.e)({
+        uU = !1,
+        oU = "loading",
+        WU = !1;
+      const KU = () => {
+          !UU || uU || WU || "loading" === oU || (uU = !0, (0, nU.h)({
             id: "smp2.first_spawn",
-            value: TU
+            value: oU
           }))
         },
-        pU = new nU.f;
-      let mU = null;
+        xU = new AU.g;
+      let LU = null;
       return {
         onCreate: () => {
-          yU.e(182).then((() => yU(56197))).then((UU => {
+          FU.e(182).then((() => FU(56819))).then((UU => {
             let {
-              Smp2OnboardingUi: oU
+              Smp2OnboardingUi: uU
             } = UU;
-            hU || (mU = (0, ZU.T)((0, qU.createElement)(oU, {
-              store: pU
-            })), TU = "cards")
+            WU || (LU = (0, dU.O)((0, tU.createElement)(uU, {
+              store: xU
+            })), oU = "cards")
           })).catch((UU => {
-            hU || (TU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, MU.e)(UU) ? " (chunk load failed)" : ""), UU))
-          })).finally(PU)
+            WU || (oU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, NU.f)(UU) ? " (chunk load failed)" : ""), UU))
+          })).finally(KU)
         },
         onClose: () => {
           var UU;
-          "loading" === TU && (TU = "no_cards"), PU(), hU = !0, null === (UU = mU) || void 0 === UU || UU(), pU.dispose()
+          "loading" === oU && (oU = "no_cards"), KU(), WU = !0, null === (UU = LU) || void 0 === UU || UU(), xU.dispose()
         },
-        onReceivedMessageFromServer: (oU, yU) => {
-          oU === RU ? (UU = !0, PU()) : oU === DU ? pU.receivePath(yU) : oU === VU && pU.receiveReward(yU)
+        onReceivedMessageFromServer: (uU, FU) => {
+          uU === aU ? (UU = !0, KU()) : uU === gU ? xU.receivePath(FU) : uU === pU && xU.receiveReward(FU)
         }
       }
     }
   },
-  42370: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU,
-      h: () => qU,
-      l: () => kU,
-      p: () => VU
+  42766: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => gU,
+      f: () => tU,
+      j: () => nU,
+      n: () => pU
     });
-    const qU = ["starter_path", "portal_first"],
-      RU = "Iron Pickaxe",
-      DU = {
+    const tU = ["starter_path", "portal_first"],
+      aU = "Iron Pickaxe",
+      gU = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function VU(UU) {
+    function pU(UU) {
       return "logs" === UU.goal ? UU.amount : 1
     }
-    const kU = [{
+    const nU = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,18 +198,18 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${RU} is waiting for you`,
-      icon: RU
+      text: `A free ${aU} is waiting for you`,
+      icon: aU
     }, {
       title: "Welcome back!",
-      text: `Here's your ${RU}`,
-      icon: RU
+      text: `Here's your ${aU}`,
+      icon: aU
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    qU.flatMap((UU => [...DU[UU].steps.map((oU => `${UU}:${oU.key}`)), `${UU}:done`]))
+    tU.flatMap((UU => [...gU[UU].steps.map((uU => `${UU}:${uU.key}`)), `${UU}:done`]))
   }
 };
 Object.freeze(modules);

@@ -1,319 +1,319 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  39550: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU,
-      d: () => wU,
-      h: () => hU,
-      i: () => TU
+  39947: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => eU,
+      g: () => bU,
+      j: () => WU,
+      m: () => oU
     });
-    var qU = yU(36417),
-      RU = yU(3796),
-      DU = yU(3799),
-      VU = yU(10471),
-      kU = yU(1793),
-      MU = yU(68),
-      ZU = yU(76),
-      nU = yU(1548);
+    var tU = FU(36733),
+      aU = FU(3919),
+      gU = FU(3925),
+      pU = FU(10709),
+      nU = FU(1789),
+      NU = FU(55),
+      dU = FU(76),
+      AU = FU(1548);
 
-    function TU() {
+    function oU() {
       var UU;
-      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
-        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
+      return (0, nU.h)(aU.h, (0, aU.B)()), (0, AU.jsx)(AU.Fragment, {
+        children: null === (UU = (0, aU.B)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function hU(UU) {
-      var oU;
+    function WU(UU) {
+      var uU;
       let {
-        show: yU
+        show: FU
       } = UU;
-      (0, kU.l)(RU.f, (0, RU.D)());
-      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
-      return (0, MU.useEffect)((() => {
+      (0, nU.h)(aU.h, (0, aU.B)());
+      const dU = null === (uU = (0, aU.B)()) || void 0 === uU ? void 0 : uU.menu;
+      return (0, NU.useEffect)((() => {
         var UU;
-        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
-      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
-        showing: yU,
+        FU || (null === dU || void 0 === dU || null === (UU = dU.onClose) || void 0 === UU || UU.call(dU), (0, gU.n)())
+      }), [FU, dU]), (0, NU.useEffect)((() => FU ? (0, pU.h)(gU.t, gU.f) : void 0), [FU]), (0, AU.jsx)(tU.e, {
+        showing: FU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
+        children: null === dU || void 0 === dU ? void 0 : dU.content
       })
     }
-    const PU = new Map,
-      pU = new Set;
+    const KU = new Map,
+      xU = new Set;
 
-    function mU(UU, oU) {
-      oU ? PU.set(UU, oU) : PU.delete(UU);
-      for (const yU of pU) yU()
+    function LU(UU, uU) {
+      uU ? KU.set(UU, uU) : KU.delete(UU);
+      for (const FU of xU) FU()
     }
 
-    function CU(UU) {
+    function eU(UU) {
       let {
-        placement: oU = "bottom"
+        placement: uU = "bottom"
       } = UU;
-      const yU = (0, MU.useRef)(null);
-      return (0, MU.useLayoutEffect)((() => {
-        const UU = yU.current;
-        return mU(oU, UU), () => {
-          PU.get(oU) === UU && mU(oU, null)
+      const FU = (0, NU.useRef)(null);
+      return (0, NU.useLayoutEffect)((() => {
+        const UU = FU.current;
+        return LU(uU, UU), () => {
+          KU.get(uU) === UU && LU(uU, null)
         }
-      }), [oU]), (0, nU.jsx)("div", {
-        ref: yU,
-        id: `clientGameHud-${oU}`,
+      }), [uU]), (0, AU.jsx)("div", {
+        ref: FU,
+        id: `clientGameHud-${uU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wU(UU) {
+    function bU(UU) {
       let {
-        children: oU,
-        placement: yU = "bottom"
+        children: uU,
+        placement: FU = "bottom"
       } = UU;
-      const [qU, RU] = (0, MU.useState)((() => {
+      const [tU, aU] = (0, NU.useState)((() => {
         var UU;
-        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
+        return null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null
       }));
-      return (0, MU.useEffect)((() => {
+      return (0, NU.useEffect)((() => {
         const UU = () => {
           var UU;
-          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
+          aU(null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null)
         };
-        return pU.add(UU), UU(), () => {
-          pU.delete(UU)
+        return xU.add(UU), UU(), () => {
+          xU.delete(UU)
         }
-      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
+      }), [FU]), tU ? (0, dU.createPortal)(uU, tU) : null
     }
   },
-  10471: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU,
-      f: () => RU
+  10709: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      h: () => aU
     });
-    let qU = null;
-    const RU = function(UU) {
-        const oU = {
+    let tU = null;
+    const aU = function(UU) {
+        const uU = {
           cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return qU = oU, () => {
-          qU === oU && (qU = null)
+        return tU = uU, () => {
+          tU === uU && (tU = null)
         }
       },
-      DU = () => {
+      gU = () => {
         var UU;
-        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
+        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
       }
   },
-  41629: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
+  42007: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => pU
     });
-    var qU = yU(41624),
-      RU = yU(1548);
-    const DU = 1.5;
+    var tU = FU(42004),
+      aU = FU(1548);
+    const gU = 1.5;
 
-    function VU(UU) {
+    function pU(UU) {
       let {
-        zoom: oU,
-        zoomInLabel: yU,
-        zoomOutLabel: VU
+        zoom: uU,
+        zoomInLabel: FU,
+        zoomOutLabel: pU
       } = UU;
-      return (0, RU.jsxs)("div", {
+      return (0, aU.jsxs)("div", {
         className: "ClientGameMapZoomControls",
-        children: [(0, RU.jsx)("button", {
+        children: [(0, aU.jsx)("button", {
           type: "button",
-          "aria-label": yU,
-          disabled: oU.view.zoom >= qU.e,
+          "aria-label": FU,
+          disabled: uU.view.zoom >= tU.e,
           onClick: () => {
-            oU.zoomBy(DU)
+            uU.zoomBy(gU)
           },
           children: "+"
-        }), (0, RU.jsx)("button", {
+        }), (0, aU.jsx)("button", {
           type: "button",
-          "aria-label": VU,
-          disabled: oU.view.zoom <= 1,
+          "aria-label": pU,
+          disabled: uU.view.zoom <= 1,
           onClick: () => {
-            oU.zoomBy(1 / DU)
+            uU.zoomBy(1 / gU)
           },
           children: "\u2212"
         })]
       })
     }
   },
-  41480: (UU, oU, yU) => {
-    function qU(UU, oU, yU) {
-      var qU;
+  41887: (UU, uU, FU) => {
+    function tU(UU, uU, FU) {
+      var tU;
       const {
-        width: RU,
-        height: DU
-      } = yU, VU = null !== (qU = UU.text) && void 0 !== qU ? qU : UU, kU = (VU.x / 100 - .5) * RU, MU = (VU.y / 100 - .5) * DU, ZU = RU / 2 - oU.x;
-      if (null !== UU.text && Math.abs(kU) <= ZU && MU >= oU.top - DU / 2 && MU <= DU / 2 - oU.bottom) return {
-        x: VU.x,
-        y: VU.y
+        width: aU,
+        height: gU
+      } = FU, pU = null !== (tU = UU.text) && void 0 !== tU ? tU : UU, nU = (pU.x / 100 - .5) * aU, NU = (pU.y / 100 - .5) * gU, dU = aU / 2 - uU.x;
+      if (null !== UU.text && Math.abs(nU) <= dU && NU >= uU.top - gU / 2 && NU <= gU / 2 - uU.bottom) return {
+        x: pU.x,
+        y: pU.y
       };
-      const nU = Math.min(0 === kU ? 1 / 0 : ZU / Math.abs(kU), MU > 0 ? (DU / 2 - oU.bottom) / MU : MU < 0 ? (oU.top - DU / 2) / MU : 1 / 0);
-      return !Number.isFinite(nU) || nU < 0 ? {
+      const AU = Math.min(0 === nU ? 1 / 0 : dU / Math.abs(nU), NU > 0 ? (gU / 2 - uU.bottom) / NU : NU < 0 ? (uU.top - gU / 2) / NU : 1 / 0);
+      return !Number.isFinite(AU) || AU < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + kU * nU / RU * 100,
-        y: 50 + MU * nU / DU * 100
+        x: 50 + nU * AU / aU * 100,
+        y: 50 + NU * AU / gU * 100
       }
     }
-    yU.d(oU, {
-      e: () => qU
+    FU.d(uU, {
+      e: () => tU
     })
   },
-  41624: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      i: () => qU,
-      k: () => MU,
-      n: () => nU,
-      o: () => hU,
-      q: () => TU
+  42004: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU,
+      g: () => tU,
+      k: () => NU,
+      m: () => AU,
+      o: () => WU,
+      p: () => oU
     });
-    const qU = {
+    const tU = {
         zoom: 1,
         x: 0,
         y: 0
       },
-      RU = 12,
-      DU = {
+      aU = 12,
+      gU = {
         x0: 0,
         y0: 0,
         x1: 1,
         y1: 1
       },
-      VU = .45;
+      pU = .45;
 
-    function kU(UU, oU, yU) {
-      return Math.min(yU, Math.max(oU, UU))
+    function nU(UU, uU, FU) {
+      return Math.min(FU, Math.max(uU, UU))
     }
 
-    function MU(UU, oU, yU) {
-      const qU = Math.min(1, yU * oU / UU),
-        RU = Math.min(1, UU / (yU * oU));
+    function NU(UU, uU, FU) {
+      const tU = Math.min(1, FU * uU / UU),
+        aU = Math.min(1, UU / (FU * uU));
       return {
-        x0: (1 - qU) / 2,
-        y0: (1 - RU) / 2,
-        x1: (1 + qU) / 2,
-        y1: (1 + RU) / 2
+        x0: (1 - tU) / 2,
+        y0: (1 - aU) / 2,
+        x1: (1 + tU) / 2,
+        y1: (1 + aU) / 2
       }
     }
 
-    function ZU(UU, oU, yU, qU) {
-      const RU = oU * (qU - yU);
-      if (RU <= 1) return .5 - oU * (yU + qU) / 2;
-      const DU = VU * Math.min(1, RU - 1);
-      return kU(UU, 1 - oU * qU - DU, DU - oU * yU)
+    function dU(UU, uU, FU, tU) {
+      const aU = uU * (tU - FU);
+      if (aU <= 1) return .5 - uU * (FU + tU) / 2;
+      const gU = pU * Math.min(1, aU - 1);
+      return nU(UU, 1 - uU * tU - gU, gU - uU * FU)
     }
 
-    function nU(UU, oU) {
-      const yU = kU(UU.zoom, 1, RU);
+    function AU(UU, uU) {
+      const FU = nU(UU.zoom, 1, aU);
       return {
-        zoom: yU,
-        x: ZU(UU.x, yU, oU.x0, oU.x1),
-        y: ZU(UU.y, yU, oU.y0, oU.y1)
+        zoom: FU,
+        x: dU(UU.x, FU, uU.x0, uU.x1),
+        y: dU(UU.y, FU, uU.y0, uU.y1)
       }
     }
 
-    function TU(UU, oU, yU, qU) {
-      let VU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : DU;
-      const MU = kU(UU.zoom * oU, 1, RU),
-        ZU = MU / UU.zoom;
-      return nU({
-        zoom: MU,
-        x: yU - (yU - UU.x) * ZU,
-        y: qU - (qU - UU.y) * ZU
-      }, VU)
+    function oU(UU, uU, FU, tU) {
+      let pU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : gU;
+      const NU = nU(UU.zoom * uU, 1, aU),
+        dU = NU / UU.zoom;
+      return AU({
+        zoom: NU,
+        x: FU - (FU - UU.x) * dU,
+        y: tU - (tU - UU.y) * dU
+      }, pU)
     }
 
-    function hU(UU, oU, yU) {
-      let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DU;
-      return nU({
+    function WU(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : gU;
+      return AU({
         zoom: UU.zoom,
-        x: UU.x + oU,
-        y: UU.y + yU
-      }, qU)
+        x: UU.x + uU,
+        y: UU.y + FU
+      }, tU)
     }
   },
-  41517: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
+  41917: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => pU
     });
-    var qU = yU(68),
-      RU = yU(41483),
-      DU = yU(1548);
+    var tU = FU(55),
+      aU = FU(41893),
+      gU = FU(1548);
 
-    function VU(UU) {
+    function pU(UU) {
       let {
-        icon: oU
+        icon: uU
       } = UU;
-      const yU = (0, qU.useCallback)((UU => {
-        null === UU || void 0 === UU || UU.replaceChildren((0, RU.e)(oU))
-      }), [oU]);
-      return (0, DU.jsx)("span", {
+      const FU = (0, tU.useCallback)((UU => {
+        null === UU || void 0 === UU || UU.replaceChildren((0, aU.d)(uU))
+      }), [uU]);
+      return (0, gU.jsx)("span", {
         className: "SkyblockMapIconSlot",
-        ref: yU
+        ref: FU
       })
     }
   },
-  41483: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => rU,
-      g: () => sU
+  41893: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => GU,
+      h: () => sU
     });
-    const qU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      RU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      DU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var VU = yU(41491);
-    const kU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var MU = yU(41497);
-    var ZU = yU(41506);
-    var nU = yU(41511);
-    const TU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    yU(68);
-    const hU = yU.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const PU = yU.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      pU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var mU = yU(20527),
-      CU = yU(22618),
-      wU = yU(24917),
-      KU = yU(26603),
-      FU = yU(28283);
-    const eU = {
+    const tU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      aU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      gU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var pU = FU(41898);
+    const nU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var NU = FU(41900);
+    var dU = FU(41909);
+    var AU = FU(41915);
+    const oU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    FU(55);
+    const WU = FU.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const KU = FU.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      xU = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var LU = FU(20638),
+      eU = FU(22729),
+      bU = FU(25060),
+      qU = FU(26639),
+      CU = FU(28347);
+    const vU = {
       ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
       auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
       bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: mU,
+      carrot: LU,
       castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
       cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: CU,
-      cow: kU,
+      combat_1: eU,
+      cow: nU,
       craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
       dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
       emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
       enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: yU(28301),
+      farm: FU(28355),
       farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: qU,
-      fishing_1: qU,
+      fishing: tU,
+      fishing_1: tU,
       forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: RU,
-      guardian_iron: DU,
+      guardian_gold: aU,
+      guardian_iron: gU,
       hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
       island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: wU,
-      mines: KU,
-      mining_1: KU,
-      npc: VU,
+      melon: bU,
+      mines: qU,
+      mining_1: qU,
+      npc: pU,
       npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
       npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: kU,
+      npc_cow: nU,
       npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
       npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
       npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
@@ -330,13 +330,13 @@ export const modules = {
       npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
       npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
       npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: RU,
+      npc_gold_guardian: aU,
       npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
       npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
       npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
       npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
       npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: DU,
+      npc_iron_guardian: gU,
       npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
       npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
       npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
@@ -348,167 +348,167 @@ export const modules = {
       npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
       npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
       npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: MU,
+      npc_portal_mage: NU,
       npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
       npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
       npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
       npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: ZU,
+      npc_tentacle_guy: dU,
       npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
       npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: nU,
+      npc_wolf_security: AU,
       player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
       portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
       portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
       quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: hU,
-      quest_talk: PU,
+      quest_search: WU,
+      quest_talk: KU,
       scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
       scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
       shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
       smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
       talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
       tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: pU,
-      watermelon: FU
+      unknown: xU,
+      watermelon: CU
     };
 
-    function lU(UU, oU) {
-      const yU = document.createElement("img");
-      return yU.className = oU, yU.src = UU, yU.alt = "", yU.draggable = !1, yU
+    function iU(UU, uU) {
+      const FU = document.createElement("img");
+      return FU.className = uU, FU.src = UU, FU.alt = "", FU.draggable = !1, FU
     }
 
     function sU(UU) {
-      return Object.hasOwn(eU, UU) || UU.startsWith("npc_")
+      return Object.hasOwn(vU, UU) || UU.startsWith("npc_")
     }
 
-    function rU(UU) {
-      var oU;
-      const yU = null !== (oU = eU[UU]) && void 0 !== oU ? oU : UU.startsWith("npc_") ? VU : pU;
-      if ("portal" !== UU) return lU(yU, "SkyblockMapIcon");
-      const qU = document.createElement("span");
-      qU.className = "SkyblockMapIcon Portal";
-      const RU = document.createElement("span");
-      return RU.className = "SkyblockMapIconTint", RU.style.maskImage = RU.style.webkitMaskImage = `url("${TU}")`, qU.append(lU(yU, "SkyblockMapIconLayer"), RU, lU(TU, "SkyblockMapIconLayer SkyblockMapIconShade")), qU
+    function GU(UU) {
+      var uU;
+      const FU = null !== (uU = vU[UU]) && void 0 !== uU ? uU : UU.startsWith("npc_") ? pU : xU;
+      if ("portal" !== UU) return iU(FU, "SkyblockMapIcon");
+      const tU = document.createElement("span");
+      tU.className = "SkyblockMapIcon Portal";
+      const aU = document.createElement("span");
+      return aU.className = "SkyblockMapIconTint", aU.style.maskImage = aU.style.webkitMaskImage = `url("${oU}")`, tU.append(iU(FU, "SkyblockMapIconLayer"), aU, iU(oU, "SkyblockMapIconLayer SkyblockMapIconShade")), tU
     }
   },
-  41641: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU
+  42013: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => gU
     });
-    var qU = yU(4391),
-      RU = yU(1440);
+    var tU = FU(4517),
+      aU = FU(1424);
 
-    function DU(UU, oU, yU) {
+    function gU(UU, uU, FU) {
       const {
-        t: DU
-      } = (0, RU.J)();
-      (0, qU.d)(15e3, yU);
-      const VU = Math.ceil((oU - Date.now()) / 6e4);
-      return VU <= 0 ? DU(UU.rotatesSoon) : VU < 60 ? DU(UU.rotatesMinutes, {
-        minutes: String(VU)
-      }) : DU(UU.rotatesHours, {
-        hours: String(Math.floor(VU / 60)),
-        minutes: String(VU % 60)
+        t: gU
+      } = (0, aU.C)();
+      (0, tU.c)(15e3, FU);
+      const pU = Math.ceil((uU - Date.now()) / 6e4);
+      return pU <= 0 ? gU(UU.rotatesSoon) : pU < 60 ? gU(UU.rotatesMinutes, {
+        minutes: String(pU)
+      }) : gU(UU.rotatesHours, {
+        hours: String(Math.floor(pU / 60)),
+        minutes: String(pU % 60)
       })
     }
   },
-  41648: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU
+  42016: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU
     });
-    var qU = yU(39243);
+    var tU = FU(39651);
 
-    function RU(UU, oU) {
-      UU.playSound(oU, (0, qU.e)("rpgHandleSmallLeather"), 1, 1), UU.playSound(oU, "chestOpen", .6, 1)
+    function aU(UU, uU) {
+      UU.playSound(uU, (0, tU.f)("rpgHandleSmallLeather"), 1, 1), UU.playSound(uU, "chestOpen", .6, 1)
     }
   },
-  41620: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => kU
+  42002: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => nU
     });
-    var qU = yU(68),
-      RU = yU(41624);
-    const DU = 4,
-      VU = .0015;
+    var tU = FU(55),
+      aU = FU(42004);
+    const gU = 4,
+      pU = .0015;
 
-    function kU(UU, oU, yU, kU) {
-      const [MU, ZU] = (0, qU.useState)(RU.i);
-      (0, qU.useEffect)((() => {
-        ZU(RU.i)
-      }), [yU]), (0, qU.useEffect)((() => {
-        const yU = UU.current;
-        if (!oU || !yU) return;
-        const qU = () => (0, RU.k)(yU.clientWidth, yU.clientHeight, kU),
-          MU = UU => {
-            const oU = yU.getBoundingClientRect();
+    function nU(UU, uU, FU, nU) {
+      const [NU, dU] = (0, tU.useState)(aU.g);
+      (0, tU.useEffect)((() => {
+        dU(aU.g)
+      }), [FU]), (0, tU.useEffect)((() => {
+        const FU = UU.current;
+        if (!uU || !FU) return;
+        const tU = () => (0, aU.k)(FU.clientWidth, FU.clientHeight, nU),
+          NU = UU => {
+            const uU = FU.getBoundingClientRect();
             return {
-              x: (UU.clientX - oU.left) / oU.width,
-              y: (UU.clientY - oU.top) / oU.height
+              x: (UU.clientX - uU.left) / uU.width,
+              y: (UU.clientY - uU.top) / uU.height
             }
           },
-          nU = new Map;
-        let TU = {
+          AU = new Map;
+        let oU = {
             x: 0,
             y: 0
           },
-          hU = !1,
-          PU = 0;
-        const pU = UU => {
+          WU = !1,
+          KU = 0;
+        const xU = UU => {
             UU.preventDefault();
-            const oU = UU.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * UU.deltaY : UU.deltaY,
-              yU = MU(UU);
-            ZU((UU => (0, RU.q)(UU, Math.exp(-oU * VU), yU.x, yU.y, qU())))
+            const uU = UU.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * UU.deltaY : UU.deltaY,
+              FU = NU(UU);
+            dU((UU => (0, aU.p)(UU, Math.exp(-uU * pU), FU.x, FU.y, tU())))
           },
-          mU = UU => {
-            "mouse" === UU.pointerType && 0 !== UU.button || (nU.set(UU.pointerId, MU(UU)), 1 === nU.size && (TU = {
+          LU = UU => {
+            "mouse" === UU.pointerType && 0 !== UU.button || (AU.set(UU.pointerId, NU(UU)), 1 === AU.size && (oU = {
               x: UU.clientX,
               y: UU.clientY
-            }, hU = !1), PU = 0)
+            }, WU = !1), KU = 0)
           },
-          CU = UU => {
-            const oU = nU.get(UU.pointerId);
-            if (!oU) return;
-            const VU = MU(UU);
-            if (nU.set(UU.pointerId, VU), 2 === nU.size) {
-              const [UU, oU] = [...nU.values()], yU = Math.hypot(UU.x - oU.x, UU.y - oU.y);
-              if (PU > 0) {
-                const DU = yU / PU;
-                ZU((yU => (0, RU.q)(yU, DU, (UU.x + oU.x) / 2, (UU.y + oU.y) / 2, qU())))
+          eU = UU => {
+            const uU = AU.get(UU.pointerId);
+            if (!uU) return;
+            const pU = NU(UU);
+            if (AU.set(UU.pointerId, pU), 2 === AU.size) {
+              const [UU, uU] = [...AU.values()], FU = Math.hypot(UU.x - uU.x, UU.y - uU.y);
+              if (KU > 0) {
+                const gU = FU / KU;
+                dU((FU => (0, aU.p)(FU, gU, (UU.x + uU.x) / 2, (UU.y + uU.y) / 2, tU())))
               }
-              return PU = yU, void(hU = !0)
-            }!hU && Math.hypot(UU.clientX - TU.x, UU.clientY - TU.y) < DU || (hU || (hU = !0, yU.setPointerCapture(UU.pointerId)), ZU((UU => (0, RU.o)(UU, VU.x - oU.x, VU.y - oU.y, qU()))))
+              return KU = FU, void(WU = !0)
+            }!WU && Math.hypot(UU.clientX - oU.x, UU.clientY - oU.y) < gU || (WU || (WU = !0, FU.setPointerCapture(UU.pointerId)), dU((UU => (0, aU.o)(UU, pU.x - uU.x, pU.y - uU.y, tU()))))
           },
-          wU = UU => {
-            nU.delete(UU.pointerId), PU = 0
+          bU = UU => {
+            AU.delete(UU.pointerId), KU = 0
           },
-          KU = UU => {
-            hU && (UU.stopPropagation(), UU.preventDefault(), hU = !1)
+          qU = UU => {
+            WU && (UU.stopPropagation(), UU.preventDefault(), WU = !1)
           },
-          FU = new ResizeObserver((() => {
-            ZU((UU => (0, RU.n)(UU, qU())))
+          CU = new ResizeObserver((() => {
+            dU((UU => (0, aU.m)(UU, tU())))
           }));
-        return FU.observe(yU), yU.addEventListener("wheel", pU, {
+        return CU.observe(FU), FU.addEventListener("wheel", xU, {
           passive: !1
-        }), yU.addEventListener("pointerdown", mU), yU.addEventListener("pointermove", CU), yU.addEventListener("pointerup", wU), yU.addEventListener("pointercancel", wU), yU.addEventListener("click", KU, !0), () => {
-          FU.disconnect(), yU.removeEventListener("wheel", pU), yU.removeEventListener("pointerdown", mU), yU.removeEventListener("pointermove", CU), yU.removeEventListener("pointerup", wU), yU.removeEventListener("pointercancel", wU), yU.removeEventListener("click", KU, !0)
+        }), FU.addEventListener("pointerdown", LU), FU.addEventListener("pointermove", eU), FU.addEventListener("pointerup", bU), FU.addEventListener("pointercancel", bU), FU.addEventListener("click", qU, !0), () => {
+          CU.disconnect(), FU.removeEventListener("wheel", xU), FU.removeEventListener("pointerdown", LU), FU.removeEventListener("pointermove", eU), FU.removeEventListener("pointerup", bU), FU.removeEventListener("pointercancel", bU), FU.removeEventListener("click", qU, !0)
         }
-      }), [UU, oU, yU, kU]);
+      }), [UU, uU, FU, nU]);
       return {
-        view: MU,
-        zoomBy: oU => {
-          const yU = UU.current;
-          yU && ZU((UU => (0, RU.q)(UU, oU, .5, .5, (0, RU.k)(yU.clientWidth, yU.clientHeight, kU))))
+        view: NU,
+        zoomBy: uU => {
+          const FU = UU.current;
+          FU && dU((UU => (0, aU.p)(UU, uU, .5, .5, (0, aU.k)(FU.clientWidth, FU.clientHeight, nU))))
         }
       }
     }
   },
-  36495: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => RU,
-      g: () => VU
+  36794: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => aU,
+      g: () => pU
     });
-    const qU = [{
+    const tU = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -690,95 +690,95 @@ export const modules = {
       suffix: "K"
     }];
 
-    function RU(UU) {
-      let oU, yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+    function aU(UU) {
+      let uU, FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
       if ("number" === typeof UU) {
         if (!Number.isFinite(UU)) return "0";
         if (Math.abs(UU) < 100) {
-          const oU = UU < 0 ? "-" : "",
-            yU = Math.abs(UU);
-          return yU >= 10 ? `${oU}${yU.toFixed(1).replace(/\.0$/,"")}` : `${oU}${yU.toFixed(2).replace(/\.?0+$/,"")}`
+          const uU = UU < 0 ? "-" : "",
+            FU = Math.abs(UU);
+          return FU >= 10 ? `${uU}${FU.toFixed(1).replace(/\.0$/,"")}` : `${uU}${FU.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        oU = BigInt(Math.floor(UU))
-      } else oU = UU;
-      const RU = oU < 0n ? -oU : oU,
-        DU = oU < 0n ? "-" : "",
-        VU = RU.toString();
-      if (VU.length <= yU) return `${DU}${VU}`;
-      const kU = 3 * Math.floor((VU.length - 1) / 3);
-      if (kU < 3) return `${DU}${VU}`;
-      if (kU > 3 * qU.length) {
-        const UU = VU[0],
-          oU = VU.slice(1, 3).replace(/0+$/, "");
-        return `${DU}${oU?`${UU}.${oU}`:UU}e${VU.length-1}`
+        uU = BigInt(Math.floor(UU))
+      } else uU = UU;
+      const aU = uU < 0n ? -uU : uU,
+        gU = uU < 0n ? "-" : "",
+        pU = aU.toString();
+      if (pU.length <= FU) return `${gU}${pU}`;
+      const nU = 3 * Math.floor((pU.length - 1) / 3);
+      if (nU < 3) return `${gU}${pU}`;
+      if (nU > 3 * tU.length) {
+        const UU = pU[0],
+          uU = pU.slice(1, 3).replace(/0+$/, "");
+        return `${gU}${uU?`${UU}.${uU}`:UU}e${pU.length-1}`
       }
       const {
-        threshold: MU,
-        suffix: ZU
-      } = qU[qU.length - kU / 3], nU = RU / MU, TU = Number(1000n * (RU % MU) / MU), hU = Number(nU) + TU / 1e3;
-      let PU;
-      return PU = hU >= 100 ? Math.floor(hU).toString() : hU >= 10 ? hU.toFixed(1).replace(/\.0$/, "") : hU.toFixed(2).replace(/\.?0+$/, ""), `${DU}${PU}${ZU}`
+        threshold: NU,
+        suffix: dU
+      } = tU[tU.length - nU / 3], AU = aU / NU, oU = Number(1000n * (aU % NU) / NU), WU = Number(AU) + oU / 1e3;
+      let KU;
+      return KU = WU >= 100 ? Math.floor(WU).toString() : WU >= 10 ? WU.toFixed(1).replace(/\.0$/, "") : WU.toFixed(2).replace(/\.?0+$/, ""), `${gU}${KU}${dU}`
     }
-    const DU = qU.map((UU => {
+    const gU = tU.map((UU => {
       let {
-        threshold: oU,
-        suffix: yU
+        threshold: uU,
+        suffix: FU
       } = UU;
       return {
-        threshold: Number(oU),
-        suffix: yU
+        threshold: Number(uU),
+        suffix: FU
       }
     })).filter((UU => {
       let {
-        threshold: oU
+        threshold: uU
       } = UU;
-      return Number.isFinite(oU)
+      return Number.isFinite(uU)
     }));
 
-    function VU(UU) {
-      const oU = Math.abs(UU),
-        yU = UU < 0 ? "-" : "";
+    function pU(UU) {
+      const uU = Math.abs(UU),
+        FU = UU < 0 ? "-" : "";
       for (const {
-          threshold: qU,
-          suffix: RU
+          threshold: tU,
+          suffix: aU
         }
-        of DU)
-        if (oU >= qU) {
-          const UU = oU / qU;
-          if (UU >= 1e3) return `${yU}${oU.toExponential(2).replace("e+","e")}`;
-          let DU;
-          return DU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${yU}${DU}${RU}`
-        } return `${yU}${oU}`
+        of gU)
+        if (uU >= tU) {
+          const UU = uU / tU;
+          if (UU >= 1e3) return `${FU}${uU.toExponential(2).replace("e+","e")}`;
+          let gU;
+          return gU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${FU}${gU}${aU}`
+        } return `${FU}${uU}`
     }
   },
-  20527: UU => {
+  20638: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
   },
-  22618: UU => {
+  22729: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
   },
-  24917: UU => {
+  25060: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
   },
-  26603: UU => {
+  26639: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
   },
-  28283: UU => {
+  28347: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
   },
-  28301: UU => {
+  28355: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
   },
-  41491: UU => {
+  41898: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
   },
-  41497: UU => {
+  41900: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   },
-  41506: UU => {
+  41909: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   },
-  41511: UU => {
+  41915: UU => {
     UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };

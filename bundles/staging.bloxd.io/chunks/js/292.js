@@ -1,393 +1,804 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  40052: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => kU,
-      h: () => VU,
-      k: () => RU
+  40516: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => oU,
+      e: () => WU,
+      f: () => LU,
+      g: () => KU
     });
-    const qU = 1024,
-      RU = 16,
-      DU = 36e4;
-    class VU {
-      constructor(UU) {
-        this.boneCount = UU, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scale = new Float64Array(3 * UU).fill(1), this.touched = new Uint8Array(UU)
-      }
-      clampToLimits() {
-        for (let UU = 0; UU < this.boneCount; UU++)
-          if (0 !== this.touched[UU])
-            for (let oU = 3 * UU; oU < 3 * UU + 3; oU++) {
-              const UU = this.rotation[oU],
-                yU = this.position[oU],
-                VU = this.scale[oU];
-              UU >= -36e4 && UU <= DU || (this.rotation[oU] = MU(UU, DU)), yU >= -1024 && yU <= qU || (this.position[oU] = MU(yU, qU)), VU >= -RU && VU <= RU || (this.scale[oU] = MU(VU, RU, 1))
-            }
-      }
-      reset() {
-        for (let UU = 0; UU < this.boneCount; UU++)
-          if (0 !== this.touched[UU]) {
-            this.touched[UU] = 0;
-            for (let oU = 3 * UU; oU < 3 * UU + 3; oU++) this.rotation[oU] = 0, this.position[oU] = 0, this.scale[oU] = 1
-          }
-      }
-    }
-    class kU {
-      constructor(UU) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scaleDelta = new Float64Array(3 * UU), this.boneWeight = new Float64Array(UU), this.touched = new Uint8Array(UU), this.overrides = new Uint8Array(UU), this.touchedBones = new Int32Array(UU)
-      }
-      touch(UU, oU, yU) {
-        0 === this.touched[UU] && (this.touched[UU] = 1, this.touchedBones[this.touchedCount++] = UU), this.boneWeight[UU] += oU, yU && (this.overrides[UU] = 1)
-      }
-      applyTo(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let RU = 0; RU < this.touchedCount; RU++) {
-          const DU = this.touchedBones[RU],
-            VU = this.boneWeight[DU];
-          if (yU || 1 === this.overrides[DU]) {
-            const yU = oU * Math.min(1, VU);
-            for (let oU = 3 * DU; oU < 3 * DU + 3; oU++) UU.rotation[oU] += (this.rotation[oU] / VU - UU.rotation[oU]) * yU, UU.position[oU] += (this.position[oU] / VU - UU.position[oU]) * yU, UU.scale[oU] += (1 + this.scaleDelta[oU] / VU - UU.scale[oU]) * yU
-          } else {
-            const yU = qU && VU > 1 ? oU / VU : oU;
-            for (let oU = 3 * DU; oU < 3 * DU + 3; oU++) UU.rotation[oU] += this.rotation[oU] * yU, UU.position[oU] += this.position[oU] * yU, UU.scale[oU] *= 1 + this.scaleDelta[oU] * yU
-          }
-          UU.touched[DU] = 1
-        }
-      }
-      clear() {
-        for (let UU = 0; UU < this.touchedCount; UU++) {
-          const oU = this.touchedBones[UU];
-          this.touched[oU] = 0, this.overrides[oU] = 0, this.boneWeight[oU] = 0;
-          for (let UU = 3 * oU; UU < 3 * oU + 3; UU++) this.rotation[UU] = 0, this.position[UU] = 0, this.scaleDelta[UU] = 0
-        }
-        this.touchedCount = 0
-      }
+    var tU = FU(40417),
+      aU = FU(40409),
+      gU = FU(40429),
+      pU = FU(40440);
+
+    function nU(UU) {
+      return Math.pow(UU, aU.k)
     }
 
-    function MU(UU, oU) {
-      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(UU) ? yU : Math.min(oU, Math.max(-oU, UU))
+    function NU(UU) {
+      return UU <= .04045 ? .0773993808 * UU : Math.pow(.947867299 * (UU + .055), 2.4)
+    }
+
+    function dU(UU) {
+      return Math.pow(UU, aU.h)
+    }
+
+    function AU(UU) {
+      return UU <= .0031308 ? 12.92 * UU : 1.055 * Math.pow(UU, .41666) - .055
+    }
+    class oU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = UU, this.g = uU, this.b = FU
+      }
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
+      }
+      getClassName() {
+        return "Color3"
+      }
+      getHashCode() {
+        let UU = 255 * this.r | 0;
+        return UU = 397 * UU ^ 255 * this.g, UU = 397 * UU ^ 255 * this.b, UU
+      }
+      toArray(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return UU[uU] = this.r, UU[uU + 1] = this.g, UU[uU + 2] = this.b, this
+      }
+      Ao(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return oU.FromArrayToRef(UU, uU, this), this
+      }
+      toColor4() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new WU(this.r, this.g, this.b, UU)
+      }
+      opU() {
+        return [this.r, this.g, this.b]
+      }
+      toLuminance() {
+        return .3 * this.r + .59 * this.g + .11 * this.b
+      }
+      multiply(UU) {
+        return new oU(this.r * UU.r, this.g * UU.g, this.b * UU.b)
+      }
+      multiplyToRef(UU, uU) {
+        return uU.r = this.r * UU.r, uU.g = this.g * UU.g, uU.b = this.b * UU.b, uU
+      }
+      multiplyInPlace(UU) {
+        return this.r *= UU.r, this.g *= UU.g, this.b *= UU.b, this
+      }
+      multiplyByFloats(UU, uU, FU) {
+        return new oU(this.r * UU, this.g * uU, this.b * FU)
+      }
+      divide(UU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideToRef(UU, uU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideInPlace(UU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      minimizeInPlace(UU) {
+        return this.minimizeInPlaceFromFloats(UU.r, UU.g, UU.b)
+      }
+      maximizeInPlace(UU) {
+        return this.maximizeInPlaceFromFloats(UU.r, UU.g, UU.b)
+      }
+      minimizeInPlaceFromFloats(UU, uU, FU) {
+        return this.r = Math.min(UU, this.r), this.g = Math.min(uU, this.g), this.b = Math.min(FU, this.b), this
+      }
+      maximizeInPlaceFromFloats(UU, uU, FU) {
+        return this.r = Math.max(UU, this.r), this.g = Math.max(uU, this.g), this.b = Math.max(FU, this.b), this
+      }
+      floorToRef(UU) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(UU) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      equals(UU) {
+        return UU && this.r === UU.r && this.g === UU.g && this.b === UU.b
+      }
+      equalsFloats(UU, uU, FU) {
+        return this.XdU(UU, uU, FU)
+      }
+      XdU(UU, uU, FU) {
+        return this.r === UU && this.g === uU && this.b === FU
+      }
+      equalsWithEpsilon(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aU.d;
+        return (0, gU.WithinEpsilon)(this.r, UU.r, uU) && (0, gU.WithinEpsilon)(this.g, UU.g, uU) && (0, gU.WithinEpsilon)(this.b, UU.b, uU)
+      }
+      Pe() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(UU) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      scale(UU) {
+        return new oU(this.r * UU, this.g * UU, this.b * UU)
+      }
+      scaleInPlace(UU) {
+        return this.r *= UU, this.g *= UU, this.b *= UU, this
+      }
+      scaleToRef(UU, uU) {
+        return uU.r = this.r * UU, uU.g = this.g * UU, uU.b = this.b * UU, uU
+      }
+      scaleAndAddToRef(UU, uU) {
+        return uU.r += this.r * UU, uU.g += this.g * UU, uU.b += this.b * UU, uU
+      }
+      clampToRef() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        return FU.r = (0, gU.Clamp)(this.r, UU, uU), FU.g = (0, gU.Clamp)(this.g, UU, uU), FU.b = (0, gU.Clamp)(this.b, UU, uU), FU
+      }
+      add(UU) {
+        return new oU(this.r + UU.r, this.g + UU.g, this.b + UU.b)
+      }
+      addInPlace(UU) {
+        return this.r += UU.r, this.g += UU.g, this.b += UU.b, this
+      }
+      addInPlaceFromFloats(UU, uU, FU) {
+        return this.r += UU, this.g += uU, this.b += FU, this
+      }
+      addToRef(UU, uU) {
+        return uU.r = this.r + UU.r, uU.g = this.g + UU.g, uU.b = this.b + UU.b, uU
+      }
+      subtract(UU) {
+        return new oU(this.r - UU.r, this.g - UU.g, this.b - UU.b)
+      }
+      subtractToRef(UU, uU) {
+        return uU.r = this.r - UU.r, uU.g = this.g - UU.g, uU.b = this.b - UU.b, uU
+      }
+      ddU(UU) {
+        return this.r -= UU.r, this.g -= UU.g, this.b -= UU.b, this
+      }
+      subtractFromFloats(UU, uU, FU) {
+        return new oU(this.r - UU, this.g - uU, this.b - FU)
+      }
+      subtractFromFloatsToRef(UU, uU, FU, tU) {
+        return tU.r = this.r - UU, tU.g = this.g - uU, tU.b = this.b - FU, tU
+      }
+      clone() {
+        return new oU(this.r, this.g, this.b)
+      }
+      XM(UU) {
+        return this.r = UU.r, this.g = UU.g, this.b = UU.b, this
+      }
+      lFU(UU, uU, FU) {
+        return this.r = UU, this.g = uU, this.b = FU, this
+      }
+      set(UU, uU, FU) {
+        return this.lFU(UU, uU, FU)
+      }
+      xFU(UU) {
+        return this.r = this.g = this.b = UU, this
+      }
+      toHexString() {
+        const UU = Math.round(255 * this.r),
+          uU = Math.round(255 * this.g),
+          FU = Math.round(255 * this.b);
+        return "#" + (0, gU.ToHex)(UU) + (0, gU.ToHex)(uU) + (0, gU.ToHex)(FU)
+      }
+      fromHexString(UU) {
+        return "#" !== UU.substring(0, 1) || 7 !== UU.length || (this.r = parseInt(UU.substring(1, 3), 16) / 255, this.g = parseInt(UU.substring(3, 5), 16) / 255, this.b = parseInt(UU.substring(5, 7), 16) / 255), this
+      }
+      toHSV() {
+        return this.toHSVToRef(new oU)
+      }
+      toHSVToRef(UU) {
+        const uU = this.r,
+          FU = this.g,
+          tU = this.b,
+          aU = Math.max(uU, FU, tU),
+          gU = Math.min(uU, FU, tU);
+        let pU = 0,
+          nU = 0;
+        const NU = aU,
+          dU = aU - gU;
+        return 0 !== aU && (nU = dU / aU), aU != gU && (aU == uU ? (pU = (FU - tU) / dU, FU < tU && (pU += 6)) : aU == FU ? pU = (tU - uU) / dU + 2 : aU == tU && (pU = (uU - FU) / dU + 4), pU *= 60), UU.r = pU, UU.g = nU, UU.b = NU, UU
+      }
+      toLinearSpace() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = new oU;
+        return this.toLinearSpaceToRef(uU, UU), uU
+      }
+      toLinearSpaceToRef(UU) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (UU.r = NU(this.r), UU.g = NU(this.g), UU.b = NU(this.b)) : (UU.r = nU(this.r), UU.g = nU(this.g), UU.b = nU(this.b)), this
+      }
+      toGammaSpace() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = new oU;
+        return this.toGammaSpaceToRef(uU, UU), uU
+      }
+      toGammaSpaceToRef(UU) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (UU.r = AU(this.r), UU.g = AU(this.g), UU.b = AU(this.b)) : (UU.r = dU(this.r), UU.g = dU(this.g), UU.b = dU(this.b)), this
+      }
+      static HSVtoRGBToRef(UU, uU, FU, tU) {
+        const aU = FU * uU,
+          gU = UU / 60,
+          pU = aU * (1 - Math.abs(gU % 2 - 1));
+        let nU = 0,
+          NU = 0,
+          dU = 0;
+        gU >= 0 && gU <= 1 ? (nU = aU, NU = pU) : gU >= 1 && gU <= 2 ? (nU = pU, NU = aU) : gU >= 2 && gU <= 3 ? (NU = aU, dU = pU) : gU >= 3 && gU <= 4 ? (NU = pU, dU = aU) : gU >= 4 && gU <= 5 ? (nU = pU, dU = aU) : gU >= 5 && gU <= 6 && (nU = aU, dU = pU);
+        const AU = FU - aU;
+        return tU.r = nU + AU, tU.g = NU + AU, tU.b = dU + AU, tU
+      }
+      static FromHSV(UU, uU, FU) {
+        const tU = new oU(0, 0, 0);
+        return oU.HSVtoRGBToRef(UU, uU, FU, tU), tU
+      }
+      static FromHexString(UU) {
+        return new oU(0, 0, 0).fromHexString(UU)
+      }
+      static FromArray(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new oU(UU[uU], UU[uU + 1], UU[uU + 2])
+      }
+      static FromArrayToRef(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        FU.r = UU[uU], FU.g = UU[uU + 1], FU.b = UU[uU + 2]
+      }
+      static FromInts(UU, uU, FU) {
+        return new oU(UU / 255, uU / 255, FU / 255)
+      }
+      static Lerp(UU, uU, FU) {
+        const tU = new oU(0, 0, 0);
+        return oU.LerpToRef(UU, uU, FU, tU), tU
+      }
+      static LerpToRef(UU, uU, FU, tU) {
+        tU.r = UU.r + (uU.r - UU.r) * FU, tU.g = UU.g + (uU.g - UU.g) * FU, tU.b = UU.b + (uU.b - UU.b) * FU
+      }
+      static Hermite(UU, uU, FU, tU, aU) {
+        const gU = aU * aU,
+          pU = aU * gU,
+          nU = 2 * pU - 3 * gU + 1,
+          NU = -2 * pU + 3 * gU,
+          dU = pU - 2 * gU + aU,
+          AU = pU - gU,
+          WU = UU.r * nU + FU.r * NU + uU.r * dU + tU.r * AU,
+          KU = UU.g * nU + FU.g * NU + uU.g * dU + tU.g * AU,
+          xU = UU.b * nU + FU.b * NU + uU.b * dU + tU.b * AU;
+        return new oU(WU, KU, xU)
+      }
+      static Hermite1stDerivative(UU, uU, FU, tU, aU) {
+        const gU = oU.Black();
+        return this.Hermite1stDerivativeToRef(UU, uU, FU, tU, aU, gU), gU
+      }
+      static Hermite1stDerivativeToRef(UU, uU, FU, tU, aU, gU) {
+        const pU = aU * aU;
+        gU.r = 6 * (pU - aU) * UU.r + (3 * pU - 4 * aU + 1) * uU.r + 6 * (-pU + aU) * FU.r + (3 * pU - 2 * aU) * tU.r, gU.g = 6 * (pU - aU) * UU.g + (3 * pU - 4 * aU + 1) * uU.g + 6 * (-pU + aU) * FU.g + (3 * pU - 2 * aU) * tU.g, gU.b = 6 * (pU - aU) * UU.b + (3 * pU - 4 * aU + 1) * uU.b + 6 * (-pU + aU) * FU.b + (3 * pU - 2 * aU) * tU.b
+      }
+      static Red() {
+        return new oU(1, 0, 0)
+      }
+      static Green() {
+        return new oU(0, 1, 0)
+      }
+      static Blue() {
+        return new oU(0, 0, 1)
+      }
+      static Black() {
+        return new oU(0, 0, 0)
+      }
+      static get BlackReadOnly() {
+        return oU._BlackReadOnly
+      }
+      static White() {
+        return new oU(1, 1, 1)
+      }
+      static Purple() {
+        return new oU(.5, 0, .5)
+      }
+      static Magenta() {
+        return new oU(1, 0, 1)
+      }
+      static Yellow() {
+        return new oU(1, 1, 0)
+      }
+      static Gray() {
+        return new oU(.5, .5, .5)
+      }
+      static Teal() {
+        return new oU(0, 1, 1)
+      }
+      static Random() {
+        return new oU(Math.random(), Math.random(), Math.random())
+      }
+    }
+    oU._V8PerformanceHack = new oU(.5, .5, .5), oU._BlackReadOnly = oU.Black();
+    class WU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = UU, this.g = uU, this.b = FU, this.a = tU
+      }
+      opU() {
+        return [this.r, this.g, this.b, this.a]
+      }
+      toArray(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return UU[uU] = this.r, UU[uU + 1] = this.g, UU[uU + 2] = this.b, UU[uU + 3] = this.a, this
+      }
+      Ao(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = UU[uU], this.g = UU[uU + 1], this.b = UU[uU + 2], this.a = UU[uU + 3], this
+      }
+      equals(UU) {
+        return UU && this.r === UU.r && this.g === UU.g && this.b === UU.b && this.a === UU.a
+      }
+      add(UU) {
+        return new WU(this.r + UU.r, this.g + UU.g, this.b + UU.b, this.a + UU.a)
+      }
+      addToRef(UU, uU) {
+        return uU.r = this.r + UU.r, uU.g = this.g + UU.g, uU.b = this.b + UU.b, uU.a = this.a + UU.a, uU
+      }
+      addInPlace(UU) {
+        return this.r += UU.r, this.g += UU.g, this.b += UU.b, this.a += UU.a, this
+      }
+      addInPlaceFromFloats(UU, uU, FU, tU) {
+        return this.r += UU, this.g += uU, this.b += FU, this.a += tU, this
+      }
+      subtract(UU) {
+        return new WU(this.r - UU.r, this.g - UU.g, this.b - UU.b, this.a - UU.a)
+      }
+      subtractToRef(UU, uU) {
+        return uU.r = this.r - UU.r, uU.g = this.g - UU.g, uU.b = this.b - UU.b, uU.a = this.a - UU.a, uU
+      }
+      ddU(UU) {
+        return this.r -= UU.r, this.g -= UU.g, this.b -= UU.b, this.a -= UU.a, this
+      }
+      subtractFromFloats(UU, uU, FU, tU) {
+        return new WU(this.r - UU, this.g - uU, this.b - FU, this.a - tU)
+      }
+      subtractFromFloatsToRef(UU, uU, FU, tU, aU) {
+        return aU.r = this.r - UU, aU.g = this.g - uU, aU.b = this.b - FU, aU.a = this.a - tU, aU
+      }
+      scale(UU) {
+        return new WU(this.r * UU, this.g * UU, this.b * UU, this.a * UU)
+      }
+      scaleInPlace(UU) {
+        return this.r *= UU, this.g *= UU, this.b *= UU, this.a *= UU, this
+      }
+      scaleToRef(UU, uU) {
+        return uU.r = this.r * UU, uU.g = this.g * UU, uU.b = this.b * UU, uU.a = this.a * UU, uU
+      }
+      scaleAndAddToRef(UU, uU) {
+        return uU.r += this.r * UU, uU.g += this.g * UU, uU.b += this.b * UU, uU.a += this.a * UU, uU
+      }
+      clampToRef() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        return FU.r = (0, gU.Clamp)(this.r, UU, uU), FU.g = (0, gU.Clamp)(this.g, UU, uU), FU.b = (0, gU.Clamp)(this.b, UU, uU), FU.a = (0, gU.Clamp)(this.a, UU, uU), FU
+      }
+      multiply(UU) {
+        return new WU(this.r * UU.r, this.g * UU.g, this.b * UU.b, this.a * UU.a)
+      }
+      multiplyToRef(UU, uU) {
+        return uU.r = this.r * UU.r, uU.g = this.g * UU.g, uU.b = this.b * UU.b, uU.a = this.a * UU.a, uU
+      }
+      multiplyInPlace(UU) {
+        return this.r *= UU.r, this.g *= UU.g, this.b *= UU.b, this.a *= UU.a, this
+      }
+      multiplyByFloats(UU, uU, FU, tU) {
+        return new WU(this.r * UU, this.g * uU, this.b * FU, this.a * tU)
+      }
+      divide(UU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideToRef(UU, uU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideInPlace(UU) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      minimizeInPlace(UU) {
+        return this.r = Math.min(this.r, UU.r), this.g = Math.min(this.g, UU.g), this.b = Math.min(this.b, UU.b), this.a = Math.min(this.a, UU.a), this
+      }
+      maximizeInPlace(UU) {
+        return this.r = Math.max(this.r, UU.r), this.g = Math.max(this.g, UU.g), this.b = Math.max(this.b, UU.b), this.a = Math.max(this.a, UU.a), this
+      }
+      minimizeInPlaceFromFloats(UU, uU, FU, tU) {
+        return this.r = Math.min(UU, this.r), this.g = Math.min(uU, this.g), this.b = Math.min(FU, this.b), this.a = Math.min(tU, this.a), this
+      }
+      maximizeInPlaceFromFloats(UU, uU, FU, tU) {
+        return this.r = Math.max(UU, this.r), this.g = Math.max(uU, this.g), this.b = Math.max(FU, this.b), this.a = Math.max(tU, this.a), this
+      }
+      floorToRef(UU) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(UU) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      Pe() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(UU) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      equalsWithEpsilon(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aU.d;
+        return (0, gU.WithinEpsilon)(this.r, UU.r, uU) && (0, gU.WithinEpsilon)(this.g, UU.g, uU) && (0, gU.WithinEpsilon)(this.b, UU.b, uU) && (0, gU.WithinEpsilon)(this.a, UU.a, uU)
+      }
+      XdU(UU, uU, FU, tU) {
+        return this.r === UU && this.g === uU && this.b === FU && this.a === tU
+      }
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
+      }
+      getClassName() {
+        return "Color4"
+      }
+      getHashCode() {
+        let UU = 255 * this.r | 0;
+        return UU = 397 * UU ^ 255 * this.g, UU = 397 * UU ^ 255 * this.b, UU = 397 * UU ^ 255 * this.a, UU
+      }
+      clone() {
+        return (new WU).XM(this)
+      }
+      XM(UU) {
+        return this.r = UU.r, this.g = UU.g, this.b = UU.b, this.a = UU.a, this
+      }
+      lFU(UU, uU, FU, tU) {
+        return this.r = UU, this.g = uU, this.b = FU, this.a = tU, this
+      }
+      set(UU, uU, FU, tU) {
+        return this.lFU(UU, uU, FU, tU)
+      }
+      xFU(UU) {
+        return this.r = this.g = this.b = this.a = UU, this
+      }
+      toHexString() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = Math.round(255 * this.r),
+          FU = Math.round(255 * this.g),
+          tU = Math.round(255 * this.b);
+        if (UU) return "#" + (0, gU.ToHex)(uU) + (0, gU.ToHex)(FU) + (0, gU.ToHex)(tU);
+        const aU = Math.round(255 * this.a);
+        return "#" + (0, gU.ToHex)(uU) + (0, gU.ToHex)(FU) + (0, gU.ToHex)(tU) + (0, gU.ToHex)(aU)
+      }
+      fromHexString(UU) {
+        return "#" !== UU.substring(0, 1) || 9 !== UU.length && 7 !== UU.length || (this.r = parseInt(UU.substring(1, 3), 16) / 255, this.g = parseInt(UU.substring(3, 5), 16) / 255, this.b = parseInt(UU.substring(5, 7), 16) / 255, 9 === UU.length && (this.a = parseInt(UU.substring(7, 9), 16) / 255)), this
+      }
+      toLinearSpace() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = new WU;
+        return this.toLinearSpaceToRef(uU, UU), uU
+      }
+      toLinearSpaceToRef(UU) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (UU.r = NU(this.r), UU.g = NU(this.g), UU.b = NU(this.b)) : (UU.r = nU(this.r), UU.g = nU(this.g), UU.b = nU(this.b)), UU.a = this.a, this
+      }
+      toGammaSpace() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const uU = new WU;
+        return this.toGammaSpaceToRef(uU, UU), uU
+      }
+      toGammaSpaceToRef(UU) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (UU.r = AU(this.r), UU.g = AU(this.g), UU.b = AU(this.b)) : (UU.r = dU(this.r), UU.g = dU(this.g), UU.b = dU(this.b)), UU.a = this.a, this
+      }
+      static FromHexString(UU) {
+        return "#" !== UU.substring(0, 1) || 9 !== UU.length && 7 !== UU.length ? new WU(0, 0, 0, 0) : new WU(0, 0, 0, 1).fromHexString(UU)
+      }
+      static Lerp(UU, uU, FU) {
+        return WU.LerpToRef(UU, uU, FU, new WU)
+      }
+      static LerpToRef(UU, uU, FU, tU) {
+        return tU.r = UU.r + (uU.r - UU.r) * FU, tU.g = UU.g + (uU.g - UU.g) * FU, tU.b = UU.b + (uU.b - UU.b) * FU, tU.a = UU.a + (uU.a - UU.a) * FU, tU
+      }
+      static Hermite(UU, uU, FU, tU, aU) {
+        const gU = aU * aU,
+          pU = aU * gU,
+          nU = 2 * pU - 3 * gU + 1,
+          NU = -2 * pU + 3 * gU,
+          dU = pU - 2 * gU + aU,
+          AU = pU - gU,
+          oU = UU.r * nU + FU.r * NU + uU.r * dU + tU.r * AU,
+          KU = UU.g * nU + FU.g * NU + uU.g * dU + tU.g * AU,
+          xU = UU.b * nU + FU.b * NU + uU.b * dU + tU.b * AU,
+          LU = UU.a * nU + FU.a * NU + uU.a * dU + tU.a * AU;
+        return new WU(oU, KU, xU, LU)
+      }
+      static Hermite1stDerivative(UU, uU, FU, tU, aU) {
+        const gU = new WU;
+        return this.Hermite1stDerivativeToRef(UU, uU, FU, tU, aU, gU), gU
+      }
+      static Hermite1stDerivativeToRef(UU, uU, FU, tU, aU, gU) {
+        const pU = aU * aU;
+        gU.r = 6 * (pU - aU) * UU.r + (3 * pU - 4 * aU + 1) * uU.r + 6 * (-pU + aU) * FU.r + (3 * pU - 2 * aU) * tU.r, gU.g = 6 * (pU - aU) * UU.g + (3 * pU - 4 * aU + 1) * uU.g + 6 * (-pU + aU) * FU.g + (3 * pU - 2 * aU) * tU.g, gU.b = 6 * (pU - aU) * UU.b + (3 * pU - 4 * aU + 1) * uU.b + 6 * (-pU + aU) * FU.b + (3 * pU - 2 * aU) * tU.b, gU.a = 6 * (pU - aU) * UU.a + (3 * pU - 4 * aU + 1) * uU.a + 6 * (-pU + aU) * FU.a + (3 * pU - 2 * aU) * tU.a
+      }
+      static FromColor3(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new WU(UU.r, UU.g, UU.b, uU)
+      }
+      static FromArray(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new WU(UU[uU], UU[uU + 1], UU[uU + 2], UU[uU + 3])
+      }
+      static FromArrayToRef(UU) {
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          FU = arguments.length > 2 ? arguments[2] : void 0;
+        FU.r = UU[uU], FU.g = UU[uU + 1], FU.b = UU[uU + 2], FU.a = UU[uU + 3]
+      }
+      static FromInts(UU, uU, FU, tU) {
+        return new WU(UU / 255, uU / 255, FU / 255, tU / 255)
+      }
+      static CheckColors4(UU, uU) {
+        if (UU.length === 3 * uU) {
+          const uU = [];
+          for (let FU = 0; FU < UU.length; FU += 3) {
+            const tU = FU / 3 * 4;
+            uU[tU] = UU[FU], uU[tU + 1] = UU[FU + 1], uU[tU + 2] = UU[FU + 2], uU[tU + 3] = 1
+          }
+          return uU
+        }
+        return UU
+      }
+    }
+    WU._V8PerformanceHack = new WU(.5, .5, .5, .5);
+    class KU {}
+    KU.Color3 = (0, tU.d)(3, oU.Black), KU.Color4 = (0, tU.d)(3, (() => new WU(0, 0, 0, 0)));
+    let xU = !1;
+
+    function LU() {
+      xU || (xU = !0, Object.defineProperties(oU.prototype, {
+        dimension: {
+          value: [3]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(WU.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), (0, pU.f)("BABYLON.Color3", oU), (0, pU.f)("BABYLON.Color4", WU))
     }
   },
-  40044: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => MU,
-      h: () => kU
+  40409: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      h: () => tU,
+      k: () => aU
     });
-    var qU = yU(40036),
-      RU = yU(411),
-      DU = yU(2298),
-      VU = yU(40052);
-
-    function kU(UU) {
-      if ("fU" in UU) return OU.createAnimationScript(UU);
-      return new nU(UU).createAnimationScript()
+    const tU = 1 / 2.2,
+      aU = 2.2;
+    Math.sqrt(5);
+    let gU = .001
+  },
+  40429: (UU, uU, FU) => {
+    function tU(UU) {
+      return parseInt(UU.toString().replace(/\W/g, ""))
     }
 
-    function MU(UU, oU, yU, RU) {
-      const DU = UU.fU <= 0 ? 1 : oU + yU * Math.max(0, RU) / UU.fU;
-      return UU.Uo === qU.l.LoopOnLastFrame ? DU % 1 : UU.Uo === qU.l.NoLoop && DU >= 1 ? null : Math.min(1, DU)
-    }
-    class ZU {
-      createAnimationScript(UU) {
-        const {
-          fU: oU,
-          loop: yU,
-          oo: qU
-        } = UU;
-        return {
-          fU: Math.round(oU),
-          Uo: this.createLoopMode(null !== yU && void 0 !== yU && yU),
-          oo: this.createNodeSkeletonAnimationScript(null !== qU && void 0 !== qU ? qU : null)
-        }
-      }
-      createLoopMode(UU) {
-        switch (UU) {
-          case !1:
-            return qU.l.NoLoop;
-          case !0:
-            return qU.l.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return qU.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${UU}`)
-      }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const oU = {};
-        for (const yU in UU) {
-          const qU = UU[yU];
-          oU[yU] = this.createNodeAnimationScript(qU)
-        }
-        return oU
-      }
-      createNodeAnimationScript(UU) {
-        const {
-          timeline: oU
-        } = UU, yU = oU.filter((UU => Number.isFinite(UU.timeFraction)));
-        return yU.sort(((UU, oU) => UU.timeFraction - oU.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(yU, "rotation", PU),
-          position: this.createTimelineFromKeyframes(yU, "position", mU),
-          scale: this.createTimelineFromKeyframes(yU, "scale", mU, wU)
-        }
-      }
-      createTimelineFromKeyframes(UU, oU, yU) {
-        let qU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU;
-        const RU = [];
-        for (const ZU of UU) {
-          const UU = ZU[oU];
-          if (UU) {
-            const oU = this.createAnimationFrameWithoutPrecomputes(ZU.timeFraction, UU, qU);
-            TU(oU) && RU.push(oU)
-          }
-        }
-        const DU = [];
-        for (let ZU = 0; ZU < RU.length; ZU++) {
-          var VU, kU, MU;
-          const UU = RU[ZU],
-            oU = null !== (VU = RU[ZU - 1]) && void 0 !== VU ? VU : UU,
-            qU = null !== (kU = RU[ZU + 1]) && void 0 !== kU ? kU : UU,
-            nU = null !== (MU = RU[ZU + 2]) && void 0 !== MU ? MU : qU;
-          DU.push({
-            ...UU,
-            ...yU(oU.post, oU.timeFraction, UU.post, UU.timeFraction, qU.pre, qU.timeFraction, nU.pre, nU.timeFraction)
-          })
-        }
-        return DU
-      }
-      createAnimationFrameWithoutPrecomputes(UU, oU, yU) {
-        let qU, RU, DU = null;
-        var VU;
-        if ("object" === typeof oU && "point" in oU) DU = null !== (VU = oU.Ro) && void 0 !== VU ? VU : null, qU = oU.point, RU = oU.point;
-        else if ("object" === typeof oU && "pre" in oU) {
-          var kU;
-          DU = null !== (kU = oU.Ro) && void 0 !== kU ? kU : null, qU = oU.pre, RU = oU.post
-        } else qU = oU, RU = oU;
-        return {
-          timeFraction: UU,
-          Ro: this.createLerpMode(DU),
-          pre: yU(qU),
-          post: yU(RU)
-        }
-      }
-      createLerpMode(UU) {
-        return null === UU ? qU.h.Linear : ZU.LERP_MODE_SCHEMA_MAPPING[UU]
-      }
-    }
-    ZU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: qU.h.Linear,
-      "catmull-rom-spline": qU.h.CatmullRomSpline
-    };
-    class nU {
-      constructor(UU) {
-        this.animationSchema = UU
-      }
-      createAnimationScript() {
-        const {
-          animation_length: UU,
-          loop: oU,
-          bones: yU
-        } = this.animationSchema;
-        return {
-          fU: Math.round(1e3 * UU),
-          Uo: this.createLoopMode(null !== oU && void 0 !== oU && oU),
-          oo: this.createNodeSkeletonAnimationScript(null !== yU && void 0 !== yU ? yU : null)
-        }
-      }
-      createLoopMode(UU) {
-        switch (UU) {
-          case !1:
-            return qU.l.NoLoop;
-          case !0:
-            return qU.l.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return qU.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${UU}`)
-      }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const oU = {};
-        for (const yU in UU) {
-          const qU = UU[yU];
-          oU[yU] = this.createNodeAnimationScript(qU)
-        }
-        return oU
-      }
-      createNodeAnimationScript(UU) {
-        const {
-          rotation: oU,
-          position: yU,
-          scale: qU
-        } = UU;
-        return {
-          rotation: this.createAnimationTimeline(null !== oU && void 0 !== oU ? oU : null, FU, PU, !0),
-          position: this.createAnimationTimeline(null !== yU && void 0 !== yU ? yU : null, lU, mU, !1),
-          scale: this.createAnimationTimeline(null !== qU && void 0 !== qU ? qU : null, CU, mU, !1)
-        }
-      }
-      createAnimationTimeline(UU, oU, yU, qU) {
-        if (null === UU) return [];
-        (Array.isArray(UU) || "number" === typeof UU) && (UU = {
-          "0.0": UU
-        });
-        const RU = Object.entries(UU).map((UU => {
-          let [yU, qU] = UU;
-          const RU = Number(yU) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(RU, qU, oU)
-        })).filter(TU);
-        RU.sort(((UU, oU) => UU.timeFraction - oU.timeFraction)), qU && function(UU) {
-          for (let oU = 1; oU < UU.length; oU++) {
-            const yU = UU[oU - 1].post,
-              qU = UU[oU],
-              RU = sU(qU.pre),
-              DU = sU(qU.post),
-              VU = aU(yU, qU.pre);
-            aU(yU, RU) < VU && (UU[oU] = {
-              ...qU,
-              pre: RU,
-              post: DU
-            })
-          }
-        }(RU);
-        const DU = [];
-        for (let ZU = 0; ZU < RU.length; ZU++) {
-          var VU, kU, MU;
-          const UU = RU[ZU],
-            oU = null !== (VU = RU[ZU - 1]) && void 0 !== VU ? VU : UU,
-            qU = null !== (kU = RU[ZU + 1]) && void 0 !== kU ? kU : UU,
-            nU = null !== (MU = RU[ZU + 2]) && void 0 !== MU ? MU : qU;
-          DU.push({
-            ...UU,
-            ...yU(oU.post, oU.timeFraction, UU.post, UU.timeFraction, qU.pre, qU.timeFraction, nU.pre, nU.timeFraction)
-          })
-        }
-        return DU
-      }
-      createAnimationFrameWithoutPrecomputes(UU, oU, yU) {
-        let qU, RU, DU = null;
-        if ("object" === typeof oU && "post" in oU) {
-          var VU;
-          DU = null !== (VU = oU.lerp_mode) && void 0 !== VU ? VU : null, RU = yU(oU.post), qU = void 0 !== oU.pre ? yU(oU.pre) : RU
-        } else {
-          const UU = yU(oU);
-          RU = UU, qU = UU
-        }
-        return {
-          timeFraction: UU,
-          Ro: this.createLerpMode(DU),
-          pre: qU,
-          post: RU
-        }
-      }
-      createLerpMode(UU) {
-        return null === UU ? qU.h.Linear : nU.LERP_MODE_SCHEMA_MAPPING[UU]
-      }
+    function aU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(UU - uU) <= FU
     }
 
-    function TU(UU) {
-      return Number.isFinite(UU.timeFraction) && hU(UU.pre) && hU(UU.post)
+    function gU(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return UU < uU - tU || UU > FU + tU
     }
 
-    function hU(UU) {
-      return Number.isFinite(UU[0]) && Number.isFinite(UU[1]) && Number.isFinite(UU[2])
+    function pU(UU, uU) {
+      return UU === uU ? UU : Math.random() * (uU - UU) + UU
     }
 
-    function PU(UU, oU, yU, qU, RU, DU, VU, kU) {
-      const MU = DU - oU,
-        ZU = DU - qU,
-        nU = kU - qU,
-        TU = [null, null, null];
-      for (let hU = 0; hU < TU.length; hU++) TU[hU] = pU(UU[hU], yU[hU], RU[hU], VU[hU], MU, nU);
-      return {
-        Vo: ZU,
-        ko: TU
-      }
+    function nU(UU, uU, FU) {
+      return UU + (uU - UU) * FU
     }
 
-    function pU(UU, oU, yU, qU, DU, VU) {
-      return {
-        Zo: RU.d.computeShortestRotation(UU, yU) / DU,
-        ho: RU.d.computeShortestRotation(oU, qU) / VU,
-        delta: RU.d.computeShortestRotation(oU, yU)
-      }
+    function NU(UU, uU, FU) {
+      let tU = eU(uU - UU, 360);
+      return tU > 180 && (tU -= 360), UU + tU * WU(FU)
     }
 
-    function mU(UU, oU, yU, qU, RU, DU, VU, kU) {
-      const MU = DU - oU,
-        ZU = DU - qU,
-        nU = kU - qU,
-        TU = [null, null, null];
-      for (let hU = 0; hU < TU.length; hU++) TU[hU] = {
-        Zo: (RU[hU] - UU[hU]) / MU,
-        ho: (VU[hU] - yU[hU]) / nU,
-        delta: RU[hU] - yU[hU]
-      };
-      return {
-        Vo: ZU,
-        ko: TU
-      }
+    function dU(UU, uU, FU) {
+      let tU;
+      return tU = UU != uU ? WU((FU - UU) / (uU - UU)) : 0, tU
     }
 
-    function CU(UU) {
-      return wU("number" === typeof UU ? [UU, UU, UU] : UU)
+    function AU(UU, uU, FU, tU, aU) {
+      const gU = aU * aU,
+        pU = aU * gU;
+      return UU * (2 * pU - 3 * gU + 1) + FU * (-2 * pU + 3 * gU) + uU * (pU - 2 * gU + aU) + tU * (pU - gU)
     }
 
-    function wU(UU) {
-      return [KU(UU[0]), KU(UU[1]), KU(UU[2])]
+    function oU(UU, uU, FU, tU, aU) {
+      const gU = aU * aU;
+      return 6 * (gU - aU) * UU + (3 * gU - 4 * aU + 1) * uU + 6 * (-gU + aU) * FU + (3 * gU - 2 * aU) * tU
+    }
+
+    function WU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(FU, Math.max(uU, UU))
     }
 
     function KU(UU) {
-      return Number.isFinite(UU) ? Math.min(VU.k, Math.max(-VU.k, UU)) : UU
+      return UU -= 2 * Math.PI * Math.floor((UU + Math.PI) / (2 * Math.PI))
     }
 
-    function FU(UU) {
-      const [oU, yU, qU] = UU, VU = -(0, DU.m)(oU), kU = -(0, DU.m)(yU), MU = (0, DU.m)(qU), ZU = RU.d.quaternionFromEulerZYX(VU, kU, MU);
-      return RU.d.eulerYXZFromQuaternion(ZU)
-    }
-    nU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: qU.h.Linear,
-      catmullrom: qU.h.CatmullRomSpline
-    };
-    const eU = 1 / 16;
-
-    function lU(UU) {
-      return [-UU[0] * eU, UU[1] * eU, UU[2] * eU]
+    function xU(UU) {
+      const uU = UU.toString(16);
+      return UU <= 15 ? ("0" + uU).toUpperCase() : uU.toUpperCase()
     }
 
-    function sU(UU) {
-      const [oU, yU, qU] = UU;
-      return [oU >= 0 ? Math.PI - oU : -Math.PI - oU, rU(yU + Math.PI), rU(qU + Math.PI)]
+    function LU(UU) {
+      if (Math.log2) return Math.floor(Math.log2(UU));
+      if (UU < 0) return NaN;
+      if (0 === UU) return -1 / 0;
+      let uU = 0;
+      if (UU < 1) {
+        for (; UU < 1;) uU++, UU *= 2;
+        uU = -uU
+      } else if (UU > 1)
+        for (; UU > 1;) uU++, UU = Math.floor(UU / 2);
+      return uU
     }
 
-    function rU(UU) {
-      return RU.d.mod(UU + Math.PI, 2 * Math.PI) - Math.PI
+    function eU(UU, uU) {
+      return UU - Math.floor(UU / uU) * uU
     }
 
-    function aU(UU, oU) {
-      return Math.abs(RU.d.computeShortestRotation(UU[0], oU[0])) + Math.abs(RU.d.computeShortestRotation(UU[1], oU[1])) + Math.abs(RU.d.computeShortestRotation(UU[2], oU[2]))
+    function bU(UU, uU, FU) {
+      return (UU - uU) / (FU - uU)
     }
-    const OU = new ZU
+
+    function qU(UU, uU, FU) {
+      return UU * (FU - uU) + uU
+    }
+
+    function CU(UU, uU) {
+      let FU = eU(uU - UU, 360);
+      return FU > 180 && (FU -= 360), FU
+    }
+
+    function vU(UU, uU) {
+      const FU = eU(UU, 2 * uU);
+      return uU - Math.abs(FU - uU)
+    }
+
+    function iU(UU, uU, FU) {
+      let tU = WU(FU);
+      return tU = -2 * tU * tU * tU + 3 * tU * tU, uU * tU + UU * (1 - tU)
+    }
+
+    function sU(UU, uU, FU) {
+      let tU;
+      return tU = Math.abs(uU - UU) <= FU ? uU : UU + Math.sign(uU - UU) * FU, tU
+    }
+
+    function GU(UU, uU, FU) {
+      const tU = CU(UU, uU);
+      let aU;
+      return aU = -FU < tU && tU < FU ? uU : sU(UU, uU = UU + tU, FU), aU
+    }
+
+    function PU(UU, uU, FU) {
+      return (UU - uU) / (FU - uU)
+    }
+
+    function hU(UU, uU, FU) {
+      return (FU - uU) * UU + uU
+    }
+
+    function EU(UU, uU) {
+      const FU = UU % uU;
+      return 0 === FU ? uU : EU(uU, FU)
+    }
+    FU.r(uU), FU.d(uU, {
+      Clamp: () => WU,
+      DeltaAngle: () => CU,
+      Denormalize: () => qU,
+      ExtractAsInt: () => tU,
+      Hermite: () => AU,
+      Hermite1stDerivative: () => oU,
+      HighestCommonFactor: () => EU,
+      ILog2: () => LU,
+      InverseLerp: () => dU,
+      Lerp: () => nU,
+      LerpAngle: () => NU,
+      MoveTowards: () => sU,
+      MoveTowardsAngle: () => GU,
+      Normalize: () => bU,
+      NormalizeRadians: () => KU,
+      OutsideRange: () => gU,
+      PercentToRange: () => hU,
+      PingPong: () => vU,
+      RandomRange: () => pU,
+      RangeToPercent: () => PU,
+      Repeat: () => eU,
+      SmoothStep: () => iU,
+      ToHex: () => xU,
+      WithinEpsilon: () => aU
+    })
   },
-  40036: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU,
-      f: () => DU,
-      h: () => qU,
-      l: () => RU
+  40417: (UU, uU, FU) => {
+    function tU(UU, uU) {
+      const FU = [];
+      for (let tU = 0; tU < UU; ++tU) FU.push(uU());
+      return FU
+    }
+
+    function aU(UU, uU) {
+      return tU(UU, uU)
+    }
+    FU.d(uU, {
+      d: () => tU,
+      f: () => aU,
+      g: () => pU
     });
-    let qU = function(UU) {
-        return UU[UU.Linear = 0] = "Linear", UU[UU.CatmullRomSpline = 1] = "CatmullRomSpline", UU
-      }({}),
-      RU = function(UU) {
-        return UU[UU.NoLoop = 0] = "NoLoop", UU[UU.LoopOnLastFrame = 1] = "LoopOnLastFrame", UU[UU.HoldOnLastFrame = 2] = "HoldOnLastFrame", UU
-      }({}),
-      DU = function(UU) {
-        return UU[UU.Movement = 0] = "Movement", UU[UU.Action = 1] = "Action", UU[UU.Emote = 2] = "Emote", UU[UU.Custom = 3] = "Custom", UU
-      }({}),
-      VU = function(UU) {
-        return UU[UU.Start = 0] = "Start", UU[UU.Stop = 1] = "Stop", UU
-      }({})
+    const gU = ["push", "splice", "pop", "shift", "unshift"];
+
+    function pU(UU, uU) {
+      const FU = gU.map((FU => function(UU, uU, FU) {
+        const tU = UU[uU];
+        if ("function" !== typeof tU) return null;
+        const aU = function() {
+          const tU = UU.length,
+            gU = aU.previous.apply(UU, arguments);
+          return FU(uU, tU), gU
+        };
+        return tU.next = aU, aU.previous = tU, UU[uU] = aU, () => {
+          const FU = aU.previous;
+          if (!FU) return;
+          const tU = aU.next;
+          tU ? (FU.next = tU, tU.previous = FU) : (FU.next = void 0, UU[uU] = FU), aU.next = void 0, aU.previous = void 0
+        }
+      }(UU, FU, uU)));
+      return () => {
+        for (const UU of FU) UU?.()
+      }
+    }
+  },
+  40440: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => gU,
+      f: () => aU
+    });
+    const tU = {};
+
+    function aU(UU, uU) {
+      tU[UU] = uU
+    }
+
+    function gU(UU) {
+      return tU[UU]
+    }
   }
 };
 Object.freeze(modules);

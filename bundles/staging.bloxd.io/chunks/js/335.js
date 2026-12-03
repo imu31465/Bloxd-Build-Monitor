@@ -1,1432 +1,1124 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  44322: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => WU
+  44411: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => NU,
+      f: () => nU,
+      j: () => pU
     });
-    var qU = yU(68),
-      RU = yU(1350),
-      DU = yU.n(RU),
-      VU = yU(39156),
-      kU = yU(1440),
-      MU = yU(1721),
-      ZU = yU(5951),
-      nU = yU(44330),
-      TU = yU(39105),
-      hU = yU(39149),
-      PU = yU(1548);
+    var tU = FU(44420),
+      aU = FU(6432),
+      gU = FU(44429);
 
     function pU(UU) {
-      let {
-        badge: oU,
-        rarities: yU,
-        picked: qU,
-        onPick: RU,
-        dragProps: VU
-      } = UU;
-      const {
-        t: MU,
-        selectedLanguage: ZU
-      } = (0, kU.J)(), {
-        face: pU
-      } = oU, mU = oU.tiers.length > 1, CU = yU.get(pU.key), wU = (0, nU.i)(oU), KU = null !== wU, FU = [(0, hU.s)(MU, pU), ...CU ? [(0, hU.o)(MU, ZU.code, CU)] : [], ...KU ? [MU("achievements:toClaimTag")] : []].join(" \xb7 ");
-      return (0, PU.jsxs)("button", {
-        ...VU,
-        type: "button",
-        className: DU()("AchievementCabinetBadge", {
-          Picked: qU,
-          ToClaim: KU
-        }),
-        "aria-pressed": qU,
-        title: FU,
-        onClick: UU => {
-          RU(UU.currentTarget)
-        },
-        children: [(0, PU.jsx)(TU.b, {
-          scope: pU.scope,
-          id: pU.id,
-          locked: null === pU.unlockedAt,
-          hidden: pU.hidden,
-          silhouette: !0
-        }), wU && (0, PU.jsx)("span", {
-          className: DU()("AchievementCabinetBadgeClaim", {
-            Here: wU.here
-          })
-        }), mU && (0, PU.jsx)("span", {
-          className: "AchievementCabinetBadgeTiers",
-          children: oU.tiers.map((UU => (0, PU.jsx)("span", {
-            className: DU()("AchievementCabinetBadgeTier", {
-              Earned: null !== UU.unlockedAt,
-              ToClaim: UU.toClaim
-            })
-          }, UU.key)))
-        })]
-      })
-    }
-    var mU = yU(1799),
-      CU = yU(1695),
-      wU = yU(44344),
-      KU = yU(44350),
-      FU = yU(718),
-      eU = yU(236);
-    const lU = 5;
-    var sU = yU(4252),
-      rU = yU(4093);
-
-    function aU(UU) {
-      let {
-        friends: oU,
-        achievementKey: yU,
-        companion: qU
-      } = UU;
-      const {
-        t: RU,
-        selectedLanguage: DU
-      } = (0, kU.J)(), VU = function(UU, oU, yU) {
-        const qU = (0, eU.e)(UU.achHeld, oU);
-        if (!qU) return null;
-        const RU = qU.achNamed.map((oU => UU.achFriends[oU]));
-        null !== qU.achWith && (RU.push(UU.achFriends[qU.achWith]), RU.sort(((UU, oU) => UU.achName.localeCompare(oU.achName))));
-        const DU = UU => null !== yU && UU.achName.toLowerCase() === yU.toLowerCase(),
-          VU = RU.some(DU),
-          kU = VU ? qU.achCount - 1 : qU.achCount;
-        return 0 === kU ? null : {
-          count: kU,
-          named: RU.filter((UU => !DU(UU))).slice(0, lU),
-          others: VU
-        }
-      }(oU, yU, qU);
-      if (!VU) return null;
-      const ZU = VU.count - VU.named.length;
-      return (0, PU.jsxs)("div", {
-        className: "AchievementFriendsLine",
-        children: [(0, PU.jsxs)("span", {
-          className: "AchievementFriendsLineCount",
-          children: [(0, PU.jsx)(MU.c, {
-            name: "user-group"
-          }), OU(RU, VU.count.toLocaleString(DU.code), 1 === VU.count, VU.others)]
-        }), VU.named.length > 0 && (0, PU.jsxs)("span", {
-          className: "AchievementFriendsLineNames",
-          children: [VU.named.map((UU => (0, PU.jsx)(JU, {
-            friend: UU
-          }, UU.achName))), ZU > 0 && (0, PU.jsx)("span", {
-            children: RU("achievements:friendsMore", {
-              count: ZU.toLocaleString(DU.code)
-            })
-          })]
-        })]
-      })
+      return UU.payloadKind === aU.mc.Msgpack ? (0, tU.d)(UU.payload) : void 0
     }
 
-    function OU(UU, oU, yU, qU) {
-      return qU ? yU ? UU("achievements:otherFriendsHaveOne") : UU("achievements:otherFriendsHaveMany", {
-        count: oU
-      }) : yU ? UU("achievements:friendsHaveOne") : UU("achievements:friendsHaveMany", {
-        count: oU
-      })
-    }
-
-    function JU(UU) {
-      let {
-        friend: oU
-      } = UU;
-      const yU = (0, qU.useRef)(null);
-      return (0, qU.useEffect)((() => () => {
-        rU.d.release(yU)
-      }), []), (0, PU.jsx)("button", {
-        ref: yU,
-        type: "button",
-        className: "AchievementFriendName",
-        [rU.e]: !0,
-        onClick: () => {
-          const UU = (0, sU.b)(oU.achName);
-          rU.d.toggle(yU, {
-            playerSocialPreview: null !== UU && void 0 !== UU ? UU : GU(oU),
-            isFriend: !0,
-            showLocation: void 0 !== UU,
-            anchor: yU.current
-          })
-        },
-        children: oU.achName
-      })
-    }
-
-    function GU(UU) {
-      return {
-        isError: !1,
-        name: UU.achName,
-        urlId: UU.achUrlId,
-        ranks: [],
-        cosmetics: {},
-        nameColour: FU.b,
-        location: {
-          status: "offline"
-        }
-      }
-    }
-    var YU = yU(44357),
-      QU = yU(44363),
-      AU = yU(44367);
-
-    function HU(UU) {
-      let {
-        badge: oU,
-        snapshot: yU,
-        context: RU,
-        onClose: VU
-      } = UU;
-      const {
-        t: nU,
-        selectedLanguage: pU
-      } = (0, kU.J)(), {
-        face: CU,
-        next: FU
-      } = oU, eU = oU.tiers.length > 1, lU = eU && FU ? FU : CU, sU = (0, hU.h)(nU, lU), rU = RU.rarities.get(CU.key), OU = null === CU.unlockedAt || CU.toClaim ? (0, hU.G)(nU, pU.code, CU.xp) : null, JU = (0, qU.useRef)(null), {
-        after: GU
-      } = (0, ZU.g)(JU, "y");
-      return (0, PU.jsxs)("div", {
-        ref: JU,
-        className: DU()("AchievementCabinetDetail", (0, KU.e)(CU.difficulty), {
-          MoreBelow: GU
-        }),
-        children: [(0, PU.jsx)(mU.L, {
-          className: "AchievementCabinetDetailClose",
-          ariaLabel: nU("notifications:close"),
-          onClick: VU,
-          children: (0, PU.jsx)(MU.c, {
-            name: "xmark"
-          })
-        }), (0, PU.jsxs)("div", {
-          className: "AchievementCabinetDetailHead",
-          children: [(0, PU.jsx)(TU.b, {
-            className: "AchievementCabinetDetailIcon",
-            scope: CU.scope,
-            id: CU.id,
-            locked: null === CU.unlockedAt,
-            hidden: CU.hidden
-          }), (0, PU.jsxs)("div", {
-            className: "AchievementCabinetDetailHeading",
-            children: [(0, PU.jsx)("span", {
-              className: "AchievementCabinetDetailTitle",
-              children: (0, hU.s)(nU, CU)
-            }), (0, PU.jsxs)("span", {
-              className: "AchievementCabinetDetailSub",
-              children: [(0, PU.jsx)("span", {
-                children: (0, hU.q)(nU, CU.scope)
-              }), (0, PU.jsx)(KU.c, {
-                difficulty: CU.difficulty
-              }), !eU && null !== OU && (0, PU.jsx)("span", {
-                children: OU
-              })]
-            })]
-          })]
-        }), lU !== CU && (0, PU.jsxs)("span", {
-          className: "AchievementCabinetDetailNext",
-          children: [nU("achievements:nextTier", {
-            title: (0, hU.s)(nU, lU)
-          }), (0, PU.jsx)(KU.c, {
-            difficulty: lU.difficulty
-          })]
-        }), sU && (0, PU.jsx)("p", {
-          className: "AchievementCabinetDetailDescription",
-          children: sU
-        }), (0, PU.jsx)(bU, {
-          view: lU
-        }), rU && (0, PU.jsx)(AU.e, {
-          rarity: rU
-        }), null !== CU.companion && (0, PU.jsxs)("span", {
-          className: "AchievementCabinetDetailCompanion",
-          children: [(0, PU.jsx)(MU.c, {
-            name: "user-group"
-          }), nU("achievements:earnedWith", {
-            name: CU.companion
-          })]
-        }), RU.friends && (0, PU.jsx)(aU, {
-          friends: RU.friends,
-          achievementKey: CU.key,
-          companion: CU.companion
-        }), (RU.canChange || RU.saveShowcase) && (0, PU.jsxs)("div", {
-          className: "AchievementCabinetDetailActions",
-          children: [RU.canChange && (0, PU.jsx)(wU.c, {
-            badge: oU,
-            className: "AchievementCabinetDetailAction"
-          }), null !== CU.unlockedAt && RU.saveShowcase && (0, PU.jsx)(NU, {
-            badge: oU,
-            snapshot: yU,
-            save: RU.saveShowcase
-          })]
-        }), eU && (0, PU.jsx)("ol", {
-          className: "AchievementCabinetTiers",
-          children: oU.tiers.map((UU => (0, PU.jsx)(xU, {
-            view: UU,
-            current: UU === FU
-          }, UU.key)))
-        })]
-      })
-    }
-
-    function bU(UU) {
-      let {
-        view: oU
-      } = UU;
-      const {
-        t: yU,
-        selectedLanguage: qU
-      } = (0, kU.J)();
-      return null !== oU.unlockedAt ? (0, PU.jsx)("span", {
-        className: "AchievementCabinetDetailDate",
-        children: oU.undated ? yU("achievements:earned") : yU("achievements:unlockedOn", {
-          date: (0, hU.d)(qU.code, oU.unlockedAt)
-        })
-      }) : oU.hidden ? (0, PU.jsx)("span", {
-        className: "AchievementCabinetDetailSecret",
-        children: yU("achievements:secretProgress")
-      }) : oU.progress && (0, PU.jsx)(QU.e, {
-        value: oU.progress.value,
-        target: oU.progress.target
-      })
-    }
-
-    function xU(UU) {
-      let {
-        view: oU,
-        current: yU
-      } = UU;
-      const {
-        t: qU,
-        selectedLanguage: RU
-      } = (0, kU.J)(), VU = null === oU.unlockedAt, MU = VU ? (0, hU.G)(qU, RU.code, oU.xp) : oU.undated ? qU("achievements:earned") : (0, hU.d)(RU.code, oU.unlockedAt);
-      return (0, PU.jsxs)("li", {
-        className: DU()("AchievementCabinetTier", (0, KU.e)(oU.difficulty), {
-          Locked: VU,
-          Current: yU
-        }),
-        children: [(0, PU.jsx)(TU.b, {
-          scope: oU.scope,
-          id: oU.id,
-          locked: VU,
-          hidden: oU.hidden,
-          silhouette: !0
-        }), (0, PU.jsxs)("div", {
-          className: "AchievementCabinetTierBody",
-          children: [(0, PU.jsxs)("span", {
-            className: "AchievementCabinetTierTitle",
-            children: [(0, PU.jsx)("span", {
-              children: (0, hU.s)(qU, oU)
-            }), (0, PU.jsxs)("span", {
-              className: "AchievementCabinetTierMeta",
-              children: [(0, PU.jsx)(KU.c, {
-                difficulty: oU.difficulty
-              }), null !== MU && (0, PU.jsxs)("span", {
-                children: [MU, oU.toClaim && (0, PU.jsxs)(PU.Fragment, {
-                  children: [" \xb7 ", (0, PU.jsx)("span", {
-                    className: "AchievementCabinetTierClaim",
-                    children: qU("achievements:toClaimTag")
-                  })]
-                })]
-              })]
-            })]
-          }), (0, PU.jsx)("span", {
-            className: "AchievementCabinetTierDescription",
-            children: (0, hU.h)(qU, oU)
-          })]
-        })]
-      })
+    function nU(UU, uU) {
+      if (uU.payloadKind === aU.mc.Bytes || uU.payloadKind === aU.mc.MsgpackBin) return (0, gU.e)(UU, uU.payload)
     }
 
     function NU(UU) {
-      let {
-        badge: oU,
-        snapshot: yU,
-        save: RU
-      } = UU;
-      const {
-        t: DU
-      } = (0, kU.J)(), [ZU, TU] = (0, qU.useState)(!1), hU = (0, YU.f)(), [pU, wU] = (0, qU.useState)(null), KU = UU => (0, nU.d)(oU, UU), FU = yU.showcase.some(KU), eU = !FU && yU.showcase.length >= VU.e;
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [(0, PU.jsx)(CU.h, {
-          tooltipInner: DU("achievements:showcaseFull"),
-          hideTooltip: !eU,
-          children: (0, PU.jsxs)(mU.S, {
-            className: "AchievementCabinetDetailAction",
-            active: FU,
-            disabled: eU || ZU || hU,
-            onClick: () => {
-              const UU = oU.face.key;
-              TU(!0), wU(null), RU(FU ? yU.showcase.filter((UU => !KU(UU))) : [...yU.showcase, UU]).catch((oU => {
-                console.warn("Couldn't save the achievement showcase", oU), wU(UU)
-              })).finally((() => {
-                TU(!1)
-              }))
-            },
-            children: [(0, PU.jsx)(MU.c, {
-              name: "star"
-            }), DU(FU ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
-          })
-        }), pU === oU.face.key && (0, PU.jsx)("span", {
-          className: "AchievementCabinetDetailActionFailed",
-          children: DU("achievements:showcaseFailed")
-        })]
-      })
+      return null !== UU && "object" === typeof UU
     }
-    var zU = yU(44375),
-      vU = yU(44335),
-      tU = yU(44387);
+  },
+  44438: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => oU,
+      h: () => WU,
+      l: () => KU,
+      m: () => AU,
+      p: () => eU
+    });
+    var tU = FU(6432),
+      aU = FU(39343);
+    const gU = new Map,
+      pU = new Set,
+      nU = new Set;
+    let NU = 0,
+      dU = 0;
 
-    function gU(UU) {
-      let {
-        snapshot: oU,
-        sets: yU,
-        onPick: RU,
-        onCreatorGames: VU
-      } = UU;
-      const {
-        t: MU
-      } = (0, kU.J)(), nU = (0, tU.d)(oU), TU = (0, qU.useRef)(null), pU = `${yU.map((UU=>UU.scope)).join()}/${nU.length>0}`, {
-        before: mU,
-        after: CU
-      } = (0, ZU.g)(TU, "x", pU), wU = (UU, oU) => {
-        const yU = TU.current,
-          qU = UU * yU.clientWidth * .75,
-          RU = (0, ZU.c)(yU, "x", yU.scrollLeft + qU),
-          DU = UU < 0 ? yU.firstElementChild : yU.lastElementChild;
-        (UU < 0 ? !RU.before : !RU.after) && DU instanceof HTMLElement && document.activeElement === oU && oU.matches(":focus-visible") && DU.focus({
-          preventScroll: !0
-        }), yU.scrollBy({
-          left: qU,
-          behavior: "smooth"
-        })
-      };
-      return (0, PU.jsxs)("div", {
-        className: "AchievementSetPickerFrame",
-        children: [mU && (0, PU.jsx)(LU, {
-          direction: -1,
-          onClick: wU
-        }), (0, PU.jsxs)("div", {
-          ref: TU,
-          className: DU()("AchievementSetPicker", {
-            FadeBefore: mU,
-            FadeAfter: CU
-          }),
-          children: [yU.map((UU => {
-            const yU = (0, vU.t)(oU, UU);
-            return (0, PU.jsx)(IU, {
-              name: (0, hU.q)(MU, UU.scope),
-              count: MU("achievements:unlockedCount", {
-                unlocked: yU.unlocked,
-                total: yU.total
-              }),
-              toClaim: yU.toClaim,
-              mastered: yU.mastered,
-              onClick: () => {
-                RU(UU.scope)
-              }
-            }, UU.scope)
-          })), nU.length > 0 && (0, PU.jsx)(IU, {
-            name: MU("achievements:creatorGames"),
-            count: MU("achievements:creatorUnlockedCount", {
-              count: nU.reduce(((UU, oU) => UU + oU.unlocked), 0)
-            }),
-            mastered: !1,
-            onClick: VU
-          })]
-        }), CU && (0, PU.jsx)(LU, {
-          direction: 1,
-          onClick: wU
-        })]
-      })
-    }
-
-    function LU(UU) {
-      let {
-        direction: oU,
-        onClick: yU
-      } = UU;
-      const {
-        t: qU
-      } = (0, kU.J)();
-      return (0, PU.jsx)("button", {
-        type: "button",
-        className: DU()("AchievementSetPickerArrow", oU < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": qU(oU < 0 ? "achievements:setsBack" : "achievements:setsMore"),
-        "data-pad-ignore": !0,
-        onClick: UU => {
-          yU(oU, UU.currentTarget)
-        },
-        children: (0, PU.jsx)(MU.c, {
-          name: oU < 0 ? "caret-left" : "caret-right"
-        })
-      })
-    }
-
-    function IU(UU) {
-      let {
-        name: oU,
-        count: yU,
-        toClaim: qU = 0,
-        mastered: RU,
-        onClick: VU
-      } = UU;
-      const {
-        t: MU,
-        selectedLanguage: ZU
-      } = (0, kU.J)(), nU = MU("achievements:toClaim", {
-        count: qU.toLocaleString(ZU.code)
-      });
-      return (0, PU.jsxs)("div", {
-        ...(0, mU._)({
-          focusOnClick: !1
-        }),
-        className: DU()("AchievementSetPickerChip", {
-          Mastered: RU
-        }),
-        onClick: VU,
-        children: [(0, PU.jsx)("span", {
-          className: "AchievementSetPickerName",
-          children: oU
-        }), (0, PU.jsx)("span", {
-          className: "AchievementSetPickerCount",
-          children: yU
-        }), qU > 0 && (0, PU.jsx)("span", {
-          className: "AchievementSetPickerClaim",
-          title: nU,
-          "aria-label": nU,
-          children: qU.toLocaleString(ZU.code)
-        })]
-      })
-    }
-
-    function BU(UU, oU, yU) {
-      const qU = [...UU];
-      return yU < qU.length ? [qU[oU], qU[yU]] = [qU[yU], qU[oU]] : qU.push(...qU.splice(oU, 1)), qU
-    }
-
-    function jU(UU, oU, yU) {
-      let qU;
-      if ("shelf" === oU.from) {
-        if (null === oU.badge.face.unlockedAt || "off" === yU) return null;
-        qU = function(UU, oU, yU) {
-          const qU = UU.findIndex((UU => (0, nU.d)(oU, UU))),
-            RU = [...UU];
-          return -1 !== qU ? (RU[qU] = oU.face.key, BU(RU, qU, yU)) : (yU < RU.length ? RU[yU] = oU.face.key : RU.push(oU.face.key), RU)
-        }(UU, oU.badge, yU)
-      } else {
-        if (oU.index < 0 || oU.index >= UU.length) return null;
-        const {
-          index: RU
-        } = oU;
-        qU = "off" === yU ? UU.filter(((UU, oU) => oU !== RU)) : BU(UU, RU, yU)
-      }
-      return qU.length === UU.length && qU.every(((oU, yU) => oU === UU[yU])) || qU.length > VU.e ? null : qU
-    }
-
-    function SU(UU, oU) {
-      const [yU, RU] = (0, qU.useState)(null), [DU, VU] = (0, qU.useState)(null), [kU, MU] = (0, qU.useState)((() => window.matchMedia("(pointer: fine)").matches)), ZU = (0, qU.useRef)(void 0), nU = () => {
-        clearTimeout(ZU.current), RU(null), VU(null)
-      }, TU = UU.join("\n");
-      (0, qU.useEffect)((() => {
-        clearTimeout(ZU.current), RU(null), VU(null)
-      }), [TU]);
-      const hU = oU => null === yU ? null : jU(UU, yU, oU),
-        PU = UU => ({
-          onDragOver: oU => {
-            oU.stopPropagation(), null !== hU(UU) ? (oU.preventDefault(), oU.dataTransfer.dropEffect = "move", VU(UU)) : VU(null)
-          },
-          onDragLeave: oU => {
-            (function(UU) {
-              const {
-                relatedTarget: oU,
-                currentTarget: yU,
-                clientX: qU,
-                clientY: RU
-              } = UU;
-              if (oU instanceof Node) return !yU.contains(oU);
-              const DU = yU.getBoundingClientRect();
-              return qU < DU.left || qU >= DU.right || RU < DU.top || RU >= DU.bottom
-            })(oU) && VU((oU => oU === UU ? null : oU))
-          },
-          onDrop: yU => {
-            yU.preventDefault(), yU.stopPropagation();
-            const qU = hU(UU);
-            nU(), null !== qU && (null === oU || void 0 === oU || oU(qU))
-          }
-        }),
-        pU = UU => ({
-          draggable: kU,
-          onPointerDown: UU => {
-            MU("mouse" === UU.pointerType)
-          },
-          onDragStart: oU => {
-            ! function(UU) {
-              UU.dataTransfer.effectAllowed = "move", UU.dataTransfer.setData("text/plain", "")
-            }(oU), clearTimeout(ZU.current), ZU.current = setTimeout((() => {
-              RU(UU)
-            }))
-          },
-          onDragEnd: nU
-        });
-      return {
-        shelfBadge: UU => null !== oU && null !== UU.face.unlockedAt ? pU({
-          from: "shelf",
-          badge: UU
-        }) : void 0,
-        slot: (UU, qU) => ({
-          props: null === oU ? {} : {
-            ...qU ? pU({
-              from: "showcase",
-              index: UU
-            }) : {},
-            ...PU(UU)
-          },
-          dragged: "showcase" === (null === yU || void 0 === yU ? void 0 : yU.from) && yU.index === UU,
-          target: null !== hU(UU),
-          over: DU === UU
-        }),
-        row: () => null === oU ? {} : {
-          onDragOver: UU => {
-            UU.stopPropagation(), VU(null)
-          },
-          onDrop: UU => {
-            UU.stopPropagation()
-          }
-        },
-        off: () => null === oU ? {} : PU("off")
+    function AU(UU, uU) {
+      let FU = gU.get(UU);
+      return FU || (FU = new Set, gU.set(UU, FU)), FU.add(uU), () => {
+        FU.delete(uU)
       }
     }
-    const dU = "(max-width: 600px)",
-      uU = .6,
-      XU = 120;
 
-    function EU(UU, oU) {
-      return oU.offsetHeight + (parseFloat(getComputedStyle(UU).rowGap) || 0)
+    function oU() {
+      return 0 !== NU
     }
 
     function WU(UU) {
-      let {
-        snapshot: oU,
-        context: yU,
-        openOnKey: RU = null
-      } = UU;
-      const {
-        t: mU,
-        selectedLanguage: CU
-      } = (0, kU.J)(), [wU, KU] = (0, qU.useState)(null), FU = (0, qU.useRef)(new Map), eU = (0, qU.useRef)(null), lU = (0, qU.useRef)(null), sU = (0, qU.useRef)(null), rU = (0, qU.useRef)(null), aU = (0, qU.useRef)(null), OU = (0, qU.useMemo)((() => (0, nU.k)(oU)), [oU]), JU = OU.map((UU => UU.scope)).join(), GU = void 0 === oU.otherPlayer || null !== yU.saveShowcase, QU = function(UU, oU) {
-        const [yU, RU] = (0, qU.useState)(null), DU = oU && !1 !== yU, {
-          cabinet: VU,
-          column: kU,
-          showcase: MU,
-          shelves: ZU
-        } = UU;
-        (0, qU.useLayoutEffect)((() => {
-          const UU = VU.current,
-            oU = kU.current,
-            yU = MU.current;
-          if (null === UU || null === oU || null === yU) return;
-          const qU = () => {
-            const qU = window.matchMedia(dU).matches ? UU.clientHeight * uU : 0;
-            RU(oU.clientHeight - qU - EU(oU, yU) >= XU)
-          };
-          qU();
-          const DU = new ResizeObserver(qU);
-          return DU.observe(oU), DU.observe(yU), () => {
-            DU.disconnect()
-          }
-        }), [VU, kU, MU, DU]);
-        const nU = (0, qU.useRef)(null);
-        return (0, qU.useLayoutEffect)((() => {
-          if (null === yU) return;
-          const UU = nU.current;
-          if (nU.current = DU, !1 !== UU || !DU) return;
-          const oU = kU.current,
-            qU = MU.current,
-            RU = ZU.current,
-            VU = null === RU || void 0 === RU ? void 0 : RU.querySelector(".AchievementCabinetBadge.Picked");
-          if (oU && qU && RU && VU) {
-            const UU = VU.getBoundingClientRect(),
-              yU = RU.getBoundingClientRect().top - UU.top;
-            yU > 0 && yU < EU(oU, qU) + UU.height && (RU.scrollTop -= yU)
-          }
-        }), [kU, MU, ZU, DU, yU]), DU
-      }({
-        cabinet: aU,
-        column: sU,
-        showcase: rU,
-        shelves: lU
-      }, GU && oU.showcase.length > 0), {
-        after: AU
-      } = (0, ZU.g)(lU, "y", `${JU}|${QU}`), {
-        saveShowcase: bU
-      } = yU, xU = (0, YU.f)(), NU = SU(oU.showcase, bU && !xU ? UU => {
-        bU(UU).catch((UU => {
-          console.warn("Couldn't save the achievement showcase", UU)
-        }))
-      } : null), tU = (0, qU.useMemo)((() => OU.map((UU => ({
-        set: UU,
-        badges: (0, nU.r)(oU, UU),
-        mastered: (0, vU.t)(oU, UU).mastered
-      })))), [oU, OU]), LU = (0, qU.useMemo)((() => tU.flatMap((UU => UU.badges))), [tU]), [IU] = (0, qU.useState)((() => null !== RU && (0, nU.g)(LU, RU) ? RU : null)), [BU, jU] = (0, qU.useState)(null !== IU), [WU, cU] = (0, qU.useState)((() => ({
-        withRecord: oU.hasRecord,
-        key: null !== IU && void 0 !== IU ? IU : (0, nU.p)(oU, tU[0].badges)
-      })));
-      !WU.withRecord && oU.hasRecord && cU({
-        withRecord: !0,
-        key: null !== IU && void 0 !== IU ? IU : (0, nU.p)(oU, tU[0].badges)
-      }), (0, qU.useEffect)((() => {
-        if (null === IU) return;
-        const UU = requestAnimationFrame((() => {
-          var UU;
-          const oU = null === (UU = lU.current) || void 0 === UU ? void 0 : UU.querySelector(".AchievementCabinetBadge.Picked");
-          null === oU || void 0 === oU || oU.scrollIntoView({
-            block: window.matchMedia(dU).matches ? "start" : "nearest"
-          })
-        }));
-        return () => {
-          cancelAnimationFrame(UU)
-        }
-      }), []);
-      const iU = null !== wU && void 0 !== wU ? wU : WU.key,
-        fU = null === iU ? null : (0, nU.g)(LU, iU),
-        Uo = (UU, oU) => {
-          KU(UU), jU(!0), null !== oU && window.matchMedia(dU).matches && requestAnimationFrame((() => {
-            oU.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }))
-        },
-        oo = GU && (0, PU.jsxs)("div", {
-          ...NU.row(),
-          ref: rU,
-          className: "AchievementCabinetShowcase",
-          children: [Array.from({
-            length: VU.e
-          }, ((UU, yU) => {
-            const qU = yU < oU.showcase.length ? (0, vU.j)(oU, oU.showcase[yU]) : null,
-              RU = NU.slot(yU, null !== qU),
-              VU = {
-                ...RU.props,
-                className: DU()("AchievementCabinetShowcaseSlot", {
-                  Dragged: RU.dragged,
-                  DropTarget: RU.target,
-                  DropOver: RU.over
-                })
-              };
-            return qU ? (0, PU.jsx)("button", {
-              ...VU,
-              type: "button",
-              onClick: UU => {
-                Uo(qU.key, QU ? null : UU.currentTarget)
-              },
-              children: (0, PU.jsx)(TU.b, {
-                scope: qU.scope,
-                id: qU.id,
-                locked: !1
-              })
-            }, yU) : (0, PU.jsx)("span", {
-              ...VU
-            }, yU)
-          })), (0, PU.jsx)("span", {
-            className: "AchievementCabinetShowcaseLabel",
-            children: mU("achievements:showcaseLabel")
-          })]
-        });
-      return (0, PU.jsxs)("div", {
-        ref: aU,
-        className: DU()("AchievementCabinetView", {
-          SheetOpen: BU && null !== fU
-        }),
-        children: [(0, PU.jsx)(gU, {
-          snapshot: oU,
-          sets: OU,
-          onPick: UU => {
-            var oU, yU, qU;
-            const RU = tU.find((oU => oU.set.scope === UU)).badges,
-              DU = null !== (oU = (0, nU.l)(RU)) && void 0 !== oU ? oU : null === (yU = RU[0]) || void 0 === yU ? void 0 : yU.key;
-            DU && KU(DU), jU(!1), null === (qU = FU.current.get(UU)) || void 0 === qU || qU.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          },
-          onCreatorGames: () => {
-            var UU;
-            jU(!1), null === (UU = eU.current) || void 0 === UU || UU.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }
-        }), (0, PU.jsxs)("div", {
-          className: "AchievementCabinetPanes",
-          children: [(0, PU.jsxs)("div", {
-            ...NU.off(),
-            ref: sU,
-            className: "AchievementCabinetShelvesColumn",
-            children: [QU && oo, (0, PU.jsxs)("div", {
-              ref: lU,
-              className: DU()("AchievementCabinetShelves", {
-                MoreBelow: AU
-              }),
-              children: [!QU && oo, tU.map((UU => {
-                let {
-                  set: qU,
-                  badges: RU,
-                  mastered: DU
-                } = UU;
-                const VU = (0, vU.r)(oU, qU.scope);
-                return (0, PU.jsxs)("section", {
-                  ref: UU => {
-                    UU ? FU.current.set(qU.scope, UU) : FU.current.delete(qU.scope)
-                  },
-                  className: "AchievementCabinetShelf",
-                  children: [(0, PU.jsxs)("div", {
-                    className: "AchievementCabinetShelfLabel",
-                    children: [DU && (0, PU.jsx)(MU.c, {
-                      name: "crown"
-                    }), (0, PU.jsx)("span", {
-                      children: (0, hU.q)(mU, qU.scope)
-                    }), VU > 0 && (0, PU.jsx)("span", {
-                      className: "AchievementCabinetShelfSecrets",
-                      children: 1 === VU ? mU("achievements:secretsEarnedOne") : mU("achievements:secretsEarnedMany", {
-                        count: VU.toLocaleString(CU.code)
-                      })
-                    })]
-                  }), (0, PU.jsx)("div", {
-                    className: "AchievementCabinetShelfItems",
-                    children: RU.map((UU => (0, PU.jsx)(pU, {
-                      badge: UU,
-                      rarities: yU.rarities,
-                      picked: UU === fU,
-                      onPick: oU => {
-                        Uo(UU.key, oU)
-                      },
-                      dragProps: NU.shelfBadge(UU)
-                    }, UU.key)))
-                  })]
-                }, qU.scope)
-              })), (0, PU.jsx)("div", {
-                ref: eU,
-                children: (0, PU.jsx)(zU.e, {
-                  snapshot: oU
-                })
-              }), (0, PU.jsx)("div", {
-                className: "AchievementCabinetSheetSpace"
-              })]
-            })]
-          }), fU && (0, PU.jsx)(HU, {
-            badge: fU,
-            snapshot: oU,
-            context: yU,
-            onClose: () => {
-              jU(!1)
-            }
-          }, fU.key)]
-        })]
-      })
-    }
-  },
-  44344: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => nU,
-      c: () => ZU
-    });
-    var qU = yU(1440),
-      RU = yU(44273),
-      DU = yU(1799),
-      VU = yU(44330),
-      kU = yU(39149),
-      MU = yU(1548);
-
-    function ZU(UU) {
-      let {
-        badge: oU,
-        className: yU
-      } = UU;
-      const {
-        t: ZU,
-        selectedLanguage: nU
-      } = (0, qU.J)(), TU = (0, VU.i)(oU);
-      return TU ? TU.here ? (0, MU.jsx)(DU.l, {
-        className: yU,
-        onClick: () => {
-          RU.achievementClientState.claim(TU.keys)
-        },
-        children: [ZU("achievements:claim"), ...(0, kU.z)(ZU, nU.code, TU.xp, TU.rewards)].join(" \xb7 ")
-      }) : (0, MU.jsx)(DU.l, {
-        className: yU,
-        disabled: !0,
-        children: ZU("achievements:claimIn", {
-          game: (0, kU.q)(ZU, oU.face.scope)
-        })
-      }) : null
-    }
-
-    function nU(UU) {
-      let {
-        snapshot: oU,
-        className: yU
-      } = UU;
-      const {
-        t: VU,
-        selectedLanguage: kU
-      } = (0, qU.J)(), ZU = oU.claimable.length;
-      return 0 === ZU ? null : (0, MU.jsx)(DU.l, {
-        className: yU,
-        onClick: () => {
-          RU.achievementClientState.claimAll(null)
-        },
-        children: VU("achievements:claimAll", {
-          count: ZU.toLocaleString(kU.code)
-        })
-      })
-    }
-  },
-  44375: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => PU,
-      h: () => TU
-    });
-    yU(44379);
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(1440),
-      VU = yU(39105),
-      kU = yU(44363),
-      MU = yU(39149),
-      ZU = yU(44387),
-      nU = yU(1548);
-
-    function TU() {
-      const {
-        t: UU
-      } = (0, DU.J)();
-      return (0, nU.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: UU("achievements:unverifiedHint"),
-        children: UU("achievements:unverified")
-      })
-    }
-
-    function hU(UU) {
-      let {
-        snapshot: oU
-      } = UU;
-      const {
-        t: yU,
-        selectedLanguage: qU
-      } = (0, DU.J)(), VU = qU.code, kU = (0, ZU.d)(oU);
-      return (0, nU.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, nU.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === kU.length ? yU("achievements:creatorGamesEmpty") : yU("achievements:creatorGamesNotice")
-        }), kU.map((UU => (0, nU.jsxs)("section", {
-          className: RU()("AchievementCreatorGame", {
-            Current: UU.current
-          }),
-          children: [(0, nU.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, nU.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: UU.name
-            }), (0, nU.jsx)(TU, {}), (0, nU.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === UU.total ? yU("achievements:creatorUnlockedCount", {
-                count: UU.unlocked.toLocaleString(VU)
-              }) : yU("achievements:unlockedCount", {
-                unlocked: UU.unlocked.toLocaleString(VU),
-                total: UU.total.toLocaleString(VU)
-              })
-            })]
-          }), UU.achievements.map((UU => (0, nU.jsx)(pU, {
-            view: UU
-          }, UU.key)))]
-        }, UU.scope)))]
-      })
-    }
-
-    function PU(UU) {
-      let {
-        snapshot: oU
-      } = UU;
-      const {
-        t: yU
-      } = (0, DU.J)();
-      return 0 === (0, ZU.d)(oU).length ? null : (0, nU.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, nU.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: yU("achievements:creatorGames")
-        }), (0, nU.jsx)(hU, {
-          snapshot: oU
-        })]
-      })
-    }
-
-    function pU(UU) {
-      let {
-        view: oU
-      } = UU;
-      const {
-        t: yU,
-        selectedLanguage: qU
-      } = (0, DU.J)(), ZU = null === oU.unlockedAt;
-      return (0, nU.jsxs)("div", {
-        className: RU()("AchievementRow", {
-          Locked: ZU
-        }),
-        children: [(0, nU.jsx)(VU.b, {
-          className: "AchievementRowIcon",
-          scope: oU.scope,
-          id: oU.id,
-          locked: ZU
-        }), (0, nU.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, nU.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: oU.title
-          }), (0, nU.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: oU.description
-          }), (0, nU.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [oU.progress && (0, nU.jsx)(kU.e, {
-              value: oU.progress.value,
-              target: oU.progress.target
-            }), null !== oU.unlockedAt && (0, nU.jsx)("span", {
-              children: yU("achievements:unlockedOn", {
-                date: (0, MU.d)(qU.code, oU.unlockedAt)
-              })
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  44394: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => nU
-    });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(39184),
-      VU = yU(1440),
-      kU = yU(1721),
-      MU = yU(39149),
-      ZU = yU(1548);
-
-    function nU(UU) {
-      let {
-        level: oU,
-        totalXp: yU,
-        wide: qU = !1
-      } = UU;
-      const {
-        t: nU,
-        selectedLanguage: TU
-      } = (0, VU.J)();
-      if (!DU.e) return null;
-      const hU = TU.code,
-        PU = (0, MU.J)(nU, hU, oU);
-      let pU;
-      return qU ? pU = PU : void 0 !== yU && (pU = nU("achievements:xp", {
-        xp: yU.toLocaleString(hU)
-      })), (0, ZU.jsxs)("div", {
-        className: RU()("AchievementLevelChip", {
-          Wide: qU
-        }),
-        title: PU,
-        children: [(0, ZU.jsxs)("span", {
-          className: "AchievementLevelChipBadge",
-          style: {
-            color: (0, DU.g)(oU.level)
-          },
-          children: [(0, ZU.jsx)(kU.c, {
-            name: "trophy"
-          }), nU("achievements:accountLevel", {
-            level: oU.level.toLocaleString(hU)
-          })]
-        }), (qU || void 0 !== pU) && (0, ZU.jsxs)("span", {
-          className: "AchievementLevelChipBody",
-          children: [qU && (0, ZU.jsx)("span", {
-            className: "AchievementLevelChipBar",
-            children: (0, ZU.jsx)("span", {
-              className: "AchievementLevelChipFill",
-              style: {
-                width: 100 * oU.xpIntoLevel / oU.xpForNextLevel + "%"
-              }
-            })
-          }), void 0 !== pU && (0, ZU.jsx)("span", {
-            className: "AchievementLevelChipText",
-            children: pU
-          })]
-        })]
-      })
-    }
-  },
-  44400: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => hU,
-      g: () => pU
-    });
-    var qU = yU(68),
-      RU = yU(1440),
-      DU = yU(1687),
-      VU = yU(44314),
-      kU = yU(44322),
-      MU = yU(44394),
-      ZU = yU(44335),
-      nU = yU(39166),
-      TU = yU(1548);
-
-    function hU(UU, oU) {
-      DU.NotificationProvider.showCustomPopup({
-        body: (0, TU.jsx)(PU, {
-          player: UU,
-          saveShowcase: oU
-        }),
-        middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
-      })
-    }
-
-    function PU(UU) {
-      let {
-        player: oU,
-        saveShowcase: yU
-      } = UU;
-      const qU = (0, nU.g)({
-        ...(0, nU.c)(oU),
-        achAll: !0
-      });
-      return (0, TU.jsx)(mU, {
-        name: oU.name,
-        state: qU,
-        saveShowcase: yU
-      })
-    }
-
-    function pU(UU, oU) {
-      const [yU, RU] = (0, qU.useState)(null), DU = (0, qU.useRef)(UU);
-      (0, qU.useEffect)((() => {
-        DU.current = UU
-      }), [UU]);
-      return {
-        snapshot: (0, qU.useMemo)((() => {
-          const oU = null !== UU && void 0 !== UU && UU.achView && UU.achAll ? (0, ZU.c)(UU.achView, UU.achAll, UU.achReleasedScopes) : null;
-          if (!oU) return null;
-          const qU = null !== UU && void 0 !== UU && UU.achOwnClaimable ? function(UU, oU) {
-            const yU = {
-              ...UU.claims
-            };
-            for (const qU of oU) delete yU[qU];
-            return {
-              ...UU,
-              hasRecord: UU.xp > 0 || Object.keys(UU.unlocks).length > 0,
-              claims: yU,
-              unclaimed: oU
-            }
-          }(oU, UU.achOwnClaimable) : oU;
-          return (null === yU || void 0 === yU ? void 0 : yU.over) === UU ? {
-            ...qU,
-            showcase: yU.showcase
-          } : qU
-        }), [UU, yU]),
-        saveShowcase: oU && (async UU => {
-          const yU = await oU(UU);
-          DU.current && RU({
-            over: DU.current,
-            showcase: yU
-          })
-        })
+      return pU.add(UU), () => {
+        pU.delete(UU)
       }
     }
 
-    function mU(UU) {
-      let {
-        name: oU,
-        state: yU,
-        saveShowcase: qU = null
-      } = UU;
-      const {
-        t: DU
-      } = (0, RU.J)(), ZU = (0, VU.e)(), nU = "loaded" === yU.status ? yU.response : null, hU = pU(nU, qU), {
-        snapshot: PU
-      } = hU, mU = {
-        canChange: !1,
-        saveShowcase: hU.saveShowcase,
-        rarities: ZU,
-        friends: null
-      };
-      return (0, TU.jsxs)("div", {
-        className: "PlayerAchievementsCabinet",
-        children: [(0, TU.jsxs)("div", {
-          className: "PlayerAchievementsCabinetHeader",
-          children: [(0, TU.jsx)("span", {
-            className: "PlayerAchievementsCabinetTitle",
-            children: DU("achievements:playerAchievements", {
-              name: oU
-            })
-          }), PU && (0, TU.jsx)(MU.b, {
-            level: PU.level
-          })]
-        }), "loading" === yU.status && (0, TU.jsx)("div", {
-          className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === yU.status || nU && !PU) && (0, TU.jsx)("div", {
-          className: "PlayerAchievementsCabinetNote",
-          children: DU("achievements:loadFailed")
-        }), PU && (0, TU.jsx)(kU.c, {
-          snapshot: PU,
-          context: mU
-        })]
-      })
+    function KU(UU) {
+      return nU.add(UU), () => {
+        nU.delete(UU)
+      }
+    }
+    const xU = "A raw message listener threw";
+
+    function LU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU;
+      for (const tU of uU) try {
+        tU()
+      } catch (FU) {
+        UU ? (0, aU.m)(FU, xU) : console.error(xU, FU)
+      }
+    }
+    const eU = {
+      fire: function(UU) {
+        if ("connection" === UU.type) {
+          const uU = UU.phase === tU.F.Activated && UU.conn !== NU && UU.conn > dU,
+            FU = (UU.phase === tU.F.Left || UU.phase === tU.F.Closed) && UU.conn === NU;
+          return void(uU || FU ? (NU = uU ? UU.conn : 0, LU(!0)) : UU.phase === tU.F.Resumed && 0 !== NU && UU.conn > dU && (NU = UU.conn, LU(!0, nU)))
+        }
+        const uU = gU.get(UU.QN);
+        if (uU && UU.conn === NU && 0 !== NU)
+          for (const tU of uU) try {
+            tU(UU)
+          } catch (FU) {
+            (0, aU.m)(FU, xU)
+          }
+      },
+      close: function(UU) {
+        dU = Math.max(dU, UU, NU), 0 !== NU && (NU = 0, LU(!1))
+      }
     }
   },
-  44330: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => TU,
-      g: () => hU,
-      i: () => kU,
-      k: () => nU,
-      l: () => PU,
-      p: () => pU,
-      r: () => ZU
+  44420: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => aU,
+      g: () => AU
     });
-    var qU = yU(39110),
-      RU = yU(44281),
-      DU = yU(44335);
+    const tU = new TextDecoder;
 
-    function VU(UU) {
-      var oU, yU;
-      const qU = UU.filter((UU => null !== UU.unlockedAt)),
-        RU = null !== (oU = qU.at(-1)) && void 0 !== oU ? oU : UU[0],
-        DU = null !== (yU = UU.slice(null === RU.unlockedAt ? 0 : UU.indexOf(RU) + 1).find((UU => null === UU.unlockedAt))) && void 0 !== yU ? yU : null,
-        VU = qU.filter((UU => UU.toClaim));
+    function aU(UU) {
+      const uU = new gU(UU),
+        FU = uU.value();
+      if (uU.at !== UU.length) throw new Error(`msgpack: ${UU.length-uU.at} bytes after the value`);
+      return FU
+    }
+    class gU {
+      constructor(UU) {
+        this.bytes = UU, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(UU.buffer, UU.byteOffset, UU.byteLength)
+      }
+      value() {
+        const UU = this.u8();
+        if (UU <= 127) return UU;
+        if (UU >= 224) return UU - 256;
+        if (UU >= 128 && UU <= 143) return this.map(15 & UU);
+        if (UU >= 144 && UU <= 159) return this.array(15 & UU);
+        if (UU >= 160 && UU <= 191) return this.str(31 & UU);
+        switch (UU) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${UU.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(UU) {
+        const uU = this.at;
+        if (uU + UU > this.bytes.length) throw new Error(`msgpack: ${UU} bytes past the end at ${uU}`);
+        return this.at = uU + UU, uU
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(UU) {
+        const uU = this.take(8);
+        return UU ? this.view.getBigInt64(uU, !1) : this.view.getBigUint64(uU, !1)
+      }
+      str(UU) {
+        const uU = this.take(UU),
+          FU = this.bytes;
+        if (UU < 16) {
+          let aU = "";
+          for (let gU = uU; gU < uU + UU; gU++) {
+            const pU = FU[gU];
+            if (pU >= 128) return tU.decode(FU.subarray(uU, uU + UU));
+            aU += String.fromCharCode(pU)
+          }
+          return aU
+        }
+        return tU.decode(FU.subarray(uU, uU + UU))
+      }
+      bin(UU) {
+        const uU = this.take(UU);
+        return this.bytes.subarray(uU, uU + UU)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(UU) {
+        this.enter();
+        const uU = [];
+        for (let FU = 0; FU < UU; FU++) uU.push(this.value());
+        return this.depth--, uU
+      }
+      map(UU) {
+        this.enter();
+        const uU = {};
+        for (let FU = 0; FU < UU; FU++) {
+          const UU = this.value(),
+            FU = this.value();
+          uU["__proto__" === UU ? "__proto_" : String(UU)] = FU
+        }
+        return this.depth--, uU
+      }
+      ext(UU) {
+        const uU = this.view.getInt8(this.take(1)),
+          FU = this.take(UU);
+        if (0 !== uU) {
+          if (-1 === uU) {
+            if (1 === UU) return new Date(NaN);
+            if (4 === UU) return new Date(1e3 * this.view.getUint32(FU, !1));
+            if (8 === UU) {
+              const UU = this.view.getUint32(FU, !1),
+                uU = UU >>> 2,
+                tU = 4294967296 * (3 & UU) + this.view.getUint32(FU + 4, !1);
+              return new Date(1e3 * tU + uU / 1e6)
+            }
+            if (12 === UU) {
+              const UU = this.view.getUint32(FU, !1),
+                uU = 4294967296 * this.view.getInt32(FU + 4, !1) + this.view.getUint32(FU + 8, !1);
+              return new Date(1e3 * uU + UU / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${uU} of ${UU} bytes`)
+        }
+      }
+    }
+    const pU = new TextEncoder,
+      nU = -(2n ** 63n),
+      NU = 2n ** 63n - 1n,
+      dU = 2n ** 64n - 1n;
+
+    function AU(UU) {
+      const uU = new oU;
+      return uU.value(UU, 0), uU.bytes()
+    }
+    class oU {
+      constructor() {
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
+      }
+      bytes() {
+        return this.buf.subarray(0, this.at)
+      }
+      value(UU, uU) {
+        if (uU > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof UU) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(UU ? 195 : 194);
+          case "number":
+            return void this.number(UU);
+          case "bigint":
+            return void this.bigint(UU);
+          case "string":
+            return void this.string(UU);
+          case "object":
+            if (null === UU) this.u8(192);
+            else if (UU instanceof Uint8Array) this.head(UU.length, 196, -1, 197, 198), this.room(UU.length), this.buf.set(UU, this.at), this.at += UU.length;
+            else if (Array.isArray(UU)) {
+              this.head(UU.length, 220, 144, 220, 221);
+              for (const FU of UU) this.value(FU, uU + 1)
+            } else {
+              var FU, tU;
+              if (Object.getPrototypeOf(UU) !== Object.prototype && null !== Object.getPrototypeOf(UU)) throw new Error(`msgpack: can't encode a ${null!==(FU=null===(tU=UU.constructor)||void 0===tU?void 0:tU.name)&&void 0!==FU?FU:"object"}`);
+              {
+                const FU = Object.keys(UU);
+                this.head(FU.length, 222, 128, 222, 223);
+                for (const tU of FU) this.string(tU), this.value(UU[tU], uU + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof UU)
+        }
+      }
+      number(UU) {
+        Number.isInteger(UU) && UU >= -2147483648 && UU <= 4294967295 ? UU >= 0 ? UU < 128 ? this.u8(UU) : UU < 256 ? (this.u8(204), this.u8(UU)) : UU < 65536 ? (this.u8(205), this.u16(UU)) : (this.u8(206), this.u32(UU)) : UU >= -32 ? this.u8(UU + 256) : UU >= -128 ? (this.u8(208), this.u8(UU + 256)) : UU >= -32768 ? (this.u8(209), this.u16(UU + 65536)) : (this.u8(210), this.u32(UU >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, UU, !1), this.at += 8)
+      }
+      bigint(UU) {
+        const uU = UU >= nU && UU <= NU;
+        if (!uU && (UU < 0n || UU > dU)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(uU ? 211 : 207), this.room(8), uU ? this.view.setBigInt64(this.at, UU, !1) : this.view.setBigUint64(this.at, UU, !1), this.at += 8
+      }
+      string(UU) {
+        const uU = pU.encode(UU);
+        this.head(uU.length, 217, 160, 218, 219), this.room(uU.length), this.buf.set(uU, this.at), this.at += uU.length
+      }
+      head(UU, uU, FU, tU, aU) {
+        FU >= 0 && UU < (160 === FU ? 32 : 16) ? this.u8(FU | UU) : uU !== tU && UU < 256 ? (this.u8(uU), this.u8(UU)) : UU < 65536 ? (this.u8(tU), this.u16(UU)) : (this.u8(aU), this.u32(UU))
+      }
+      room(UU) {
+        if (this.at + UU <= this.buf.length) return;
+        let uU = 2 * this.buf.length;
+        for (; uU < this.at + UU;) uU *= 2;
+        const FU = new Uint8Array(uU);
+        FU.set(this.buf.subarray(0, this.at)), this.buf = FU, this.view = new DataView(FU.buffer)
+      }
+      u8(UU) {
+        this.room(1), this.buf[this.at++] = UU
+      }
+      u16(UU) {
+        this.room(2), this.view.setUint16(this.at, UU, !1), this.at += 2
+      }
+      u32(UU) {
+        this.room(4), this.view.setUint32(this.at, UU, !1), this.at += 4
+      }
+    }
+  },
+  44429: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => pU
+    });
+    var tU = FU(44406);
+    const aU = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class gU {
+      constructor(UU) {
+        this.buf = UU, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let UU = this.u8(),
+          uU = 127 & UU,
+          FU = 128;
+        for (; 128 & UU;) {
+          if (FU > 2 ** 63) throw new RangeError("avro: varint too long");
+          UU = this.u8(), uU += (127 & UU) * FU, FU *= 128
+        }
+        return uU % 2 === 1 ? -(uU + 1) / 2 : uU / 2
+      }
+      float() {
+        const UU = this.take(4);
+        return this.floats().getFloat32(UU, !0)
+      }
+      double() {
+        const UU = this.take(8);
+        return this.floats().getFloat64(UU, !0)
+      }
+      str() {
+        const UU = this.size(),
+          uU = this.take(UU),
+          FU = uU + UU;
+        if (UU <= 32) {
+          let UU = "";
+          for (let tU = uU; tU < FU; tU++) {
+            const gU = this.buf[tU];
+            if (gU >= 128) return aU.decode(this.buf.subarray(uU, FU));
+            UU += String.fromCharCode(gU)
+          }
+          return UU
+        }
+        return aU.decode(this.buf.subarray(uU, FU))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(UU) {
+        const uU = this.take(UU);
+        return this.buf.slice(uU, uU + UU)
+      }
+      index(UU) {
+        const uU = this.long();
+        if (!(uU >= 0 && uU < UU)) throw new RangeError(`avro: index ${uU} of ${UU}`);
+        return uU
+      }
+      xo(UU) {
+        const uU = [];
+        for (let FU = this.long(); 0 !== FU; FU = this.long()) {
+          FU = this.block(FU);
+          for (let tU = 0; tU < FU; tU++) uU.push(UU(this))
+        }
+        return uU
+      }
+      map(UU) {
+        const uU = {};
+        for (let FU = this.long(); 0 !== FU; FU = this.long()) {
+          FU = this.block(FU);
+          for (let tU = 0; tU < FU; tU++) {
+            uU[this.str()] = UU(this)
+          }
+        }
+        return uU
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(UU) {
+        let uU = UU;
+        if (uU < 0 && (uU = -uU, this.long()), uU > this.buf.length - this.at) throw new RangeError(`avro: block of ${uU} items in ${this.buf.length-this.at} bytes`);
+        return uU
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const UU = this.long();
+        if (UU < 0) throw new RangeError(`avro: length ${UU}`);
+        return UU
+      }
+      u8() {
+        const UU = this.buf[this.at];
+        if (void 0 === UU) throw new RangeError("avro: truncated");
+        return this.at++, UU
+      }
+      take(UU) {
+        const uU = this.at;
+        if (UU > this.buf.length - uU) throw new RangeError("avro: truncated");
+        return this.at = uU + UU, uU
+      }
+    }
+
+    function pU(UU, uU) {
+      const FU = new gU(uU),
+        aU = (0, tU.cb)(UU, FU);
+      return FU.end(), aU
+    }
+  },
+  44406: (UU, uU, FU) => {
+    FU.d(uU, {
+      A: () => aU,
+      B: () => nU,
+      F: () => KU,
+      G: () => hU,
+      K: () => PU,
+      M: () => sU,
+      P: () => AU,
+      Q: () => oU,
+      R: () => EU,
+      T: () => xU,
+      V: () => CU,
+      Y: () => LU,
+      _: () => NU,
+      cb: () => cU,
+      d: () => iU,
+      g: () => eU,
+      h: () => bU,
+      i: () => qU,
+      l: () => GU,
+      m: () => tU,
+      q: () => gU,
+      s: () => vU,
+      t: () => WU,
+      v: () => dU,
+      w: () => pU,
+      z: () => yU
+    });
+    const tU = 2,
+      aU = 12,
+      gU = 27,
+      pU = 40,
+      nU = 52,
+      NU = 59,
+      dU = 63,
+      AU = 83,
+      oU = 84,
+      WU = 89,
+      KU = 91,
+      xU = 93,
+      LU = 94,
+      eU = 95,
+      bU = 97,
+      qU = 101,
+      CU = 102,
+      vU = 73,
+      iU = 16,
+      sU = 86,
+      GU = 60,
+      PU = 17,
+      hU = 56,
+      EU = 100,
+      yU = 81;
+
+    function cU(UU, uU) {
+      switch (UU) {
+        case tU:
+          return function(UU) {
+            return {
+              ja: mU(UU),
+              Qa: UU.float(),
+              ra: UU.long()
+            }
+          }(uU);
+        case aU:
+          return function(UU) {
+            return {
+              Qu: jU(UU),
+              ru: jU(UU)
+            }
+          }(uU);
+        case gU:
+          return function(UU) {
+            return {
+              Pt: UU.bool(),
+              ht: jU(UU)
+            }
+          }(uU);
+        case pU:
+          return uU.str();
+        case nU:
+          return function(UU) {
+            return {
+              id: UU.long(),
+              Ot: pu(UU)
+            }
+          }(uU);
+        case NU:
+          return function(UU) {
+            return {
+              Su: jU(UU),
+              Zu: Nu(UU)
+            }
+          }(uU);
+        case dU:
+          return uU.str();
+        case AU:
+        case oU:
+          return uU.long();
+        case WU:
+          return function(UU) {
+            return {
+              Et: UU.long(),
+              yt: UU.bool(),
+              ct: UU.float()
+            }
+          }(uU);
+        case KU:
+          return uU.long();
+        case xU:
+          return function(UU) {
+            return {
+              Hu: UU.bool(),
+              uu: ou(UU)
+            }
+          }(uU);
+        case LU:
+          return function(UU) {
+            return {
+              id: UU.str(),
+              position: Au(UU),
+              Vg: Wu(UU),
+              style: MU(UU),
+              Up: UU.bool()
+            }
+          }(uU);
+        case eU:
+          return function(UU) {
+            return {
+              id: jU(UU)
+            }
+          }(uU);
+        case bU:
+          return function(UU) {
+            return {
+              ou: UU.long(),
+              Wu: UU.str(),
+              Ku: au(UU),
+              xu: au(UU),
+              Lu: jU(UU),
+              eu: jU(UU),
+              bu: jU(UU),
+              qu: jU(UU),
+              Cu: jU(UU),
+              vu: au(UU),
+              iu: au(UU),
+              su: jU(UU),
+              Gu: jU(UU),
+              Pu: jU(UU)
+            }
+          }(uU);
+        case qU:
+          return uU.str();
+        case CU:
+          return uU.long();
+        case vU:
+          return function(UU) {
+            return {
+              mu: UU.long(),
+              wu: UU.str(),
+              Yu: UU.float()
+            }
+          }(uU);
+        case iU:
+          return function(UU) {
+            return {
+              bg: UU.bool(),
+              qg: jU(UU),
+              Cg: UU.str(),
+              vg: xu(UU),
+              ig: xu(UU),
+              sg: UU.bool(),
+              Gg: UU.long(),
+              Pg: Lu(UU)
+            }
+          }(uU);
+        case sU:
+          return function(UU) {
+            return {
+              Au: jU(UU)
+            }
+          }(uU);
+        case GU:
+          return function(UU) {
+            return {
+              Xu: UU.str(),
+              Ru: UU.str(),
+              fu: eu(UU),
+              lu: UU.str(),
+              Ou: VU(UU),
+              Tu: UU.float()
+            }
+          }(uU);
+        case PU:
+          return function(UU) {
+            return {
+              Xu: UU.str(),
+              Ru: UU.str(),
+              fu: eu(UU)
+            }
+          }(uU);
+        case hU:
+          return function(UU) {
+            return UU.xo(bu)
+          }(uU);
+        case EU:
+          return function(UU) {
+            return {
+              Lt: Cu(UU),
+              st: fU(UU)
+            }
+          }(uU);
+        case yU:
+          return function(UU) {
+            return {
+              Vu: UU.bool(),
+              Du: jU(UU),
+              UF: iu(UU),
+              FF: Iu(UU)
+            }
+          }(uU);
+        default:
+          throw new Error(`no reader for to-client message ${UU}`)
+      }
+    }
+
+    function zU(UU) {
       return {
-        key: UU[0].key,
-        tiers: UU,
-        face: RU,
-        next: DU,
-        toClaim: VU
+        entityName: UU.str()
+      }
+    }
+
+    function JU(UU) {
+      const uU = UU.index(4);
+      return 0 === uU ? UU.str() : 1 === uU ? UU.long() : 2 === uU ? UU.bool() : zU(UU)
+    }
+
+    function SU(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return UU.map(JU)
+      }(UU)
+    }
+
+    function ZU(UU) {
+      return {
+        translationKey: UU.str(),
+        params: SU(UU)
+      }
+    }
+
+    function jU(UU) {
+      return 0 === UU.index(2) ? null : UU.str()
+    }
+
+    function QU(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          color: jU(UU),
+          colour: jU(UU),
+          fontSize: jU(UU)
+        }
+      }(UU)
+    }
+
+    function rU(UU) {
+      return {
+        icon: UU.str(),
+        style: QU(UU)
+      }
+    }
+
+    function IU(UU) {
+      const uU = UU.index(3);
+      return 0 === uU ? {
+        string: UU.str()
+      } : 1 === uU ? {
+        styledEntityName: zU(UU)
+      } : {
+        styledTranslatedText: ZU(UU)
       }
     }
 
     function kU(UU) {
-      if (0 === UU.toClaim.length) return null;
-      const oU = UU.toClaim.filter((UU => UU.claimableHere)),
-        yU = oU.length > 0 ? oU : UU.toClaim;
-      let qU = 0;
-      for (const RU of yU) qU += RU.xp;
-      return {
-        keys: oU.map((UU => UU.key)),
-        xp: qU,
-        rewards: (0, RU.e)(yU.map((UU => UU.reward))),
-        here: oU.length > 0
-      }
+      const uU = UU.index(3);
+      return 0 === uU ? null : 1 === uU ? UU.str() : UU.long()
+    }
+
+    function BU(UU) {
+      return 0 === UU.index(2) ? null : UU.float()
     }
 
     function MU(UU) {
-      let oU = null;
-      for (const yU of UU.toClaim) yU.claimableHere && (null === oU || yU.unlockedAt > oU) && (oU = yU.unlockedAt);
-      return oU
-    }
-
-    function ZU(UU, oU) {
-      const yU = (0, DU.n)(UU, oU),
-        RU = new Map(yU.map((UU => [UU.id, UU]))),
-        kU = new Map;
-      for (const DU of (0, qU.V)(oU)) {
-        const UU = DU.ids.flatMap((UU => {
-          var oU;
-          return null !== (oU = RU.get(UU)) && void 0 !== oU ? oU : []
-        }));
-        for (const oU of DU.ids) kU.set(oU, UU)
-      }
-      const MU = [];
-      for (const qU of yU) {
-        const UU = kU.get(qU.id);
-        UU ? UU[0] === qU && MU.push(VU(UU)) : MU.push(VU([qU]))
-      }
-      return MU
-    }
-
-    function nU(UU) {
-      const oU = UU.scopes.filter((UU => UU !== qU.cb)),
-        yU = UU => {
-          if (UU.scope === qU.cb) return oU.length;
-          const yU = oU.indexOf(UU.scope);
-          return -1 === yU ? oU.length + 1 : yU
-        };
-      return [...UU.shown.sets].sort(((UU, oU) => yU(UU) - yU(oU)))
-    }
-
-    function TU(UU, oU) {
-      return UU.tiers.some((UU => UU.key === oU))
-    }
-
-    function hU(UU, oU) {
-      var yU;
-      return null !== (yU = UU.find((UU => TU(UU, oU)))) && void 0 !== yU ? yU : null
-    }
-
-    function PU(UU) {
-      var oU, yU;
-      let qU = null;
-      for (const VU of UU) {
-        var RU;
-        const {
-          next: UU
-        } = VU;
-        if (!UU || !(0, DU.s)(UU)) continue;
-        const oU = null === (RU = qU) || void 0 === RU ? void 0 : RU.next;
-        (!oU || (0, DU.g)(UU, oU) < 0) && (qU = VU)
-      }
-      return null !== (oU = null === (yU = qU) || void 0 === yU ? void 0 : yU.key) && void 0 !== oU ? oU : null
-    }
-
-    function pU(UU, oU) {
-      var yU, qU, RU, VU, kU;
-      let ZU = null;
-      for (const DU of oU) {
-        const UU = MU(DU);
-        null !== UU && (null === ZU || UU > ZU.at) && (ZU = {
-          key: DU.key,
-          at: UU
-        })
-      }
-      if (ZU) return ZU.key;
-      const nU = null === (yU = oU[0]) || void 0 === yU ? void 0 : yU.face.scope,
-        TU = void 0 !== nU && UU.scopes.includes(nU) ? PU(oU) : null;
-      if (null !== TU) return TU;
-      const hU = null !== (qU = null !== (RU = null !== (VU = oU.find((UU => {
-        let {
-          next: oU
-        } = UU;
-        return null !== oU && (0, DU.s)(oU)
-      }))) && void 0 !== VU ? VU : oU.find((UU => {
-        let {
-          next: oU
-        } = UU;
-        return null !== oU && !oU.hidden
-      }))) && void 0 !== RU ? RU : oU.find((UU => {
-        let {
-          next: oU
-        } = UU;
-        return null !== oU
-      }))) && void 0 !== qU ? qU : oU[0];
-      return null !== (kU = null === hU || void 0 === hU ? void 0 : hU.key) && void 0 !== kU ? kU : null
-    }
-  },
-  44357: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => TU,
-      f: () => nU
-    });
-    var qU = yU(68),
-      RU = yU(1860),
-      DU = yU(1377),
-      VU = yU(39166);
-    let kU = 0;
-    const MU = new Set;
-
-    function ZU(UU) {
-      kU = UU;
-      for (const oU of MU) oU()
-    }
-
-    function nU() {
-      const [UU, oU] = (0, qU.useState)(kU > 0);
-      return (0, qU.useEffect)((() => {
-        const UU = () => {
-          oU(kU > 0)
-        };
-        return UU(), MU.add(UU), () => {
-          MU.delete(UU)
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          color: jU(UU),
+          colour: jU(UU),
+          fontWeight: kU(UU),
+          fontStyle: jU(UU),
+          fontSize: jU(UU),
+          opacity: BU(UU)
         }
-      }), []), UU
+      }(UU)
     }
-    async function TU(UU) {
-      ZU(kU + 1);
-      try {
-        const oU = {
-            achKeys: [...UU]
-          },
-          yU = await RU.b.makeSocialApiRequest("/social/set-achievement-showcase", await DU.userContextManager.getCurrentUserContext(), oU, {
-            retries: 0
-          });
-        return (0, VU.f)(), yU.achShowcase
-      } finally {
-        ZU(kU - 1)
-      }
-    }
-  },
-  44387: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU,
-      d: () => DU
-    });
-    var qU = yU(39140);
 
-    function RU(UU, oU) {
-      let yU = 0;
-      for (const DU in UU.unlocks) {
-        var RU;
-        (null === (RU = (0, qU.k)(DU)) || void 0 === RU ? void 0 : RU.scope) === oU && yU++
+    function XU(UU) {
+      return {
+        str: IU(UU),
+        style: MU(UU),
+        clickableUrl: jU(UU)
       }
-      return yU
+    }
+
+    function RU(UU) {
+      return UU.str()
+    }
+
+    function fU(UU) {
+      return UU.xo(RU)
+    }
+
+    function lU(UU) {
+      return 0 === UU.index(2) ? null : fU(UU)
+    }
+
+    function OU(UU) {
+      return {
+        type: UU.str(),
+        progress: UU.float(),
+        width: jU(UU),
+        height: jU(UU),
+        colours: lU(UU),
+        backgroundColour: jU(UU)
+      }
+    }
+
+    function TU(UU) {
+      return {
+        type: UU.str(),
+        action: UU.str(),
+        style: MU(UU)
+      }
+    }
+
+    function HU(UU) {
+      const uU = UU.index(7);
+      return 0 === uU ? {
+        string: UU.str()
+      } : 1 === uU ? {
+        entityName: zU(UU)
+      } : 2 === uU ? {
+        translatedText: ZU(UU)
+      } : 3 === uU ? {
+        styledIcon: rU(UU)
+      } : 4 === uU ? {
+        ua: XU(UU)
+      } : 5 === uU ? {
+        styledProgressBar: OU(UU)
+      } : {
+        styledKeyBinding: TU(UU)
+      }
+    }
+
+    function mU(UU) {
+      return UU.xo(HU)
+    }
+    const wU = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function YU(UU) {
+      return wU[UU.index(5)]
+    }
+
+    function VU(UU) {
+      return 0 === UU.index(2) ? null : UU.double()
     }
 
     function DU(UU) {
-      const {
-        creatorSet: oU
-      } = UU, yU = [];
-      if (oU) {
-        const {
-          scope: DU,
-          name: VU
-        } = oU.game, kU = oU.achievements.map((oU => {
-          const yU = (0, qU.f)(DU, oU.id),
-            RU = Object.hasOwn(UU.unlocks, yU) ? UU.unlocks[yU] : null,
-            VU = Object.hasOwn(UU.counters, yU) ? UU.counters[yU] : 0;
-          return {
-            key: yU,
-            scope: DU,
-            id: oU.id,
-            title: oU.title,
-            description: oU.description,
-            unlockedAt: RU,
-            progress: null === RU && void 0 !== oU.target ? {
-              value: Math.min(VU, oU.target),
-              target: oU.target
-            } : null
-          }
-        }));
-        yU.push({
-          scope: DU,
-          name: VU,
-          current: !0,
-          unlocked: RU(UU, DU),
-          total: kU.length,
-          achievements: [...kU.filter((UU => null !== UU.unlockedAt)), ...kU.filter((UU => null === UU.unlockedAt))]
-        })
-      }
-      for (const qU of UU.creatorGames) qU.scope !== (null === oU || void 0 === oU ? void 0 : oU.game.scope) && yU.push({
-        scope: qU.scope,
-        name: qU.name,
-        current: !1,
-        unlocked: RU(UU, qU.scope),
-        total: null,
-        achievements: []
-      });
-      return yU
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          Yt: VU(UU),
+          Vt: UU.double(),
+          Dt: UU.double(),
+          Ua: UU.bool(),
+          description: mU(UU),
+          ta: UU.str(),
+          scale: VU(UU),
+          rotation: VU(UU)
+        }
+      }(UU)
     }
 
-    function VU(UU, oU) {
-      const yU = (0, qU.k)(oU);
-      if (!yU || !(0, qU.g)(yU.scope)) return null;
-      const [RU] = DU(UU), VU = null !== RU && void 0 !== RU && RU.current && RU.scope === yU.scope ? RU.achievements.find((UU => UU.key === oU)) : void 0;
-      return VU ? {
-        ...VU,
-        gameName: RU.name
-      } : null
+    function Uu(UU) {
+      return 0 === UU.index(2) ? null : UU.bool()
+    }
+
+    function uu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          ga: UU.double(),
+          icon: UU.str(),
+          label: mU(UU),
+          pa: UU.bool(),
+          scale: VU(UU),
+          rotation: VU(UU),
+          na: Uu(UU)
+        }
+      }(UU)
+    }
+
+    function Fu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          Yt: VU(UU),
+          da: UU.double(),
+          Aa: UU.double(),
+          oa: UU.double(),
+          gravity: UU.double(),
+          Wa: UU.double(),
+          Ka: UU.double(),
+          xa: UU.double(),
+          Ua: UU.bool(),
+          description: mU(UU),
+          icon: jU(UU)
+        }
+      }(UU)
+    }
+
+    function tu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          speed: UU.double(),
+          ea: UU.double(),
+          label: mU(UU),
+          icon: jU(UU),
+          scale: VU(UU),
+          rotation: VU(UU)
+        }
+      }(UU)
+    }
+
+    function au(UU) {
+      return 0 === UU.index(2) ? null : UU.long()
+    }
+
+    function gu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          qa: UU.long(),
+          Ca: UU.double(),
+          va: UU.double(),
+          ia: au(UU),
+          label: mU(UU),
+          icon: jU(UU)
+        }
+      }(UU)
+    }
+
+    function pu(UU) {
+      return {
+        type: YU(UU),
+        progressBar: DU(UU),
+        timedClick: uu(UU),
+        gravityBar: Fu(UU),
+        precisionBar: tu(UU),
+        rhythmClick: gu(UU)
+      }
+    }
+    const nu = ["playerGone", "rateLimited"];
+
+    function Nu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return nu[UU.index(2)]
+      }(UU)
+    }
+
+    function du(UU) {
+      return UU.float()
+    }
+
+    function Au(UU) {
+      return UU.xo(du)
+    }
+
+    function ou(UU) {
+      return 0 === UU.index(2) ? null : Au(UU)
+    }
+
+    function Wu(UU) {
+      return 0 === UU.index(2) ? null : mU(UU)
+    }
+
+    function Ku(UU) {
+      return UU.long()
+    }
+
+    function xu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return UU.xo(Ku)
+      }(UU)
+    }
+
+    function Lu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          Eg: UU.str(),
+          yg: UU.long()
+        }
+      }(UU)
+    }
+
+    function eu(UU) {
+      const uU = UU.index(3);
+      return 0 === uU ? null : 1 === uU ? UU.str() : ZU(UU)
+    }
+
+    function bu(UU) {
+      return {
+        PU: UU.str(),
+        hU: UU.str(),
+        EU: UU.str()
+      }
+    }
+
+    function qu(UU) {
+      return {
+        et: UU.str(),
+        bt: jU(UU),
+        Ct: jU(UU),
+        vt: fU(UU)
+      }
+    }
+
+    function Cu(UU) {
+      return UU.xo(qu)
+    }
+
+    function vu(UU) {
+      return {
+        uF: UU.str(),
+        x: UU.long(),
+        y: UU.long(),
+        z: UU.long()
+      }
+    }
+
+    function iu(UU) {
+      return UU.xo(vu)
+    }
+
+    function su(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          sF: UU.float(),
+          GF: UU.long(),
+          PF: UU.long()
+        }
+      }(UU)
+    }
+
+    function Gu(UU) {
+      return {
+        blockName: UU.str(),
+        xF: UU.bool(),
+        LF: UU.bool(),
+        eF: UU.bool(),
+        bF: UU.float(),
+        qF: UU.float(),
+        CF: UU.long(),
+        vF: su(UU)
+      }
+    }
+
+    function Pu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return UU.xo(Gu)
+      }(UU)
+    }
+
+    function hu(UU) {
+      return {
+        oF: UU.str(),
+        WF: Pu(UU)
+      }
+    }
+
+    function Eu(UU) {
+      return {
+        blockName: UU.str(),
+        frequency: UU.float()
+      }
+    }
+
+    function yu(UU) {
+      return UU.xo(Eu)
+    }
+
+    function cu(UU) {
+      return {
+        yF: UU.str(),
+        cF: UU.str(),
+        frequency: UU.float(),
+        zF: yu(UU)
+      }
+    }
+
+    function zu(UU) {
+      return UU.xo(cu)
+    }
+
+    function Ju(UU) {
+      return {
+        blockName: UU.str(),
+        radius: UU.long(),
+        jF: UU.long(),
+        gF: UU.long(),
+        pF: UU.long(),
+        QF: UU.float()
+      }
+    }
+
+    function Su(UU) {
+      return UU.xo(Ju)
+    }
+
+    function Zu(UU) {
+      return {
+        gF: UU.long(),
+        pF: UU.long(),
+        nF: UU.long(),
+        NF: UU.bool(),
+        dF: hu(UU),
+        hF: zu(UU),
+        SF: Su(UU)
+      }
+    }
+
+    function ju(UU) {
+      return UU.xo(Zu)
+    }
+
+    function Qu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          name: UU.str(),
+          BF: jU(UU)
+        }
+      }(UU)
+    }
+
+    function ru(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          terrain: Qu(UU),
+          MF: Su(UU)
+        }
+      }(UU)
+    }
+
+    function Iu(UU) {
+      return 0 === UU.index(2) ? null : function(UU) {
+        return {
+          layers: ju(UU),
+          rF: ru(UU)
+        }
+      }(UU)
     }
   }
 };

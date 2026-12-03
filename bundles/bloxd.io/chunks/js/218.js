@@ -1,252 +1,35 @@
 export const id = 218;
-export const ids = [218, 219];
+export const ids = [218];
 export const modules = {
-  11082: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      openRankBenefitPopup: () => gU
+  11137: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      pageBody: () => tU
     });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(68),
-      VU = yU(3633),
-      kU = yU(4769),
-      MU = yU(703),
-      ZU = yU(1916),
-      nU = yU(1833),
-      TU = yU(2466),
-      hU = yU(4853),
-      PU = yU(1560),
-      pU = yU(1440),
-      mU = yU(1687),
-      CU = yU(4044),
-      wU = yU(1691),
-      KU = yU(4721),
-      FU = yU(3711),
-      eU = yU(1799),
-      lU = yU(1369),
-      sU = yU(11089),
-      rU = yU(2460),
-      aU = yU(2510),
-      OU = yU(3388),
-      JU = yU(4890),
-      GU = yU(4895),
-      YU = yU(11112),
-      QU = yU(2367),
-      AU = yU(4242);
-    let HU = null;
-    var bU = yU(1548);
-    let xU = null;
-    const NU = 4,
-      zU = "rankBenefitBuy";
-    let vU = !1;
-
-    function tU(UU) {
-      var oU, yU;
-      let {
-        popup: qU,
-        closePopup: YU
-      } = UU;
-      const {
-        t: QU
-      } = (0, pU.J)(), {
-        userContext: AU
-      } = (0, lU.c)(), HU = (0, rU.d)(), xU = AU.getPlayerRanks().includes(MU.g.rank), tU = (0, DU.useRef)(xU), [gU, LU] = (0, DU.useState)(TU.subscriptionsSold), IU = HU && (0, TU.subscriptionsSold)() && gU, BU = null !== (oU = qU.noteKey) && void 0 !== oU ? oU : HU ? function(UU) {
-        return "homes" !== UU.benefit ? null : "rankBenefit:homeLockedTitle" === UU.titleKey ? "rankBenefit:homeLockedHint" : UU.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(qU) : null, jU = HU && (0, ZU.j)(MU.g.id, Date.now()), SU = `rankBenefitPopup:${qU.benefit}`, dU = HU ? IU || !jU ? "cancel" : "content" : "confirm";
-      return (0, DU.useEffect)((() => {
-        xU && !tU.current && YU(), tU.current = xU
-      }), [xU, YU]), (0, bU.jsxs)(wU.g, {
-        className: "RankBenefitPopup",
-        title: qU.titleKey,
-        subtitle: HU ? qU.textKey : null !== (yU = qU.textKeyNoPurchase) && void 0 !== yU ? yU : qU.textKey,
-        textOpts: {
-          title: qU.params,
-          subtitle: qU.params
-        },
-        confirm: HU ? void 0 : {
-          text: "general:ok",
-          onClick: YU
-        },
-        padStartsOn: dU,
-        cancel: HU ? {
-          text: "rankBenefit:notNow",
-          onClick: YU
-        } : void 0,
-        footer: HU && (0, bU.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            YU(), (0, OU.y)(qU.benefit, "rankBenefitPopup")
-          },
-          children: QU("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, bU.jsx)(aU.c, {
-          className: "RankBenefitPopupLogo"
-        }), qU.details && (0, bU.jsx)("ul", {
-          className: RU()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: qU.details.length > NU
-          }),
-          children: qU.details.map((UU => (0, bU.jsx)("li", {
-            children: UU
-          }, UU)))
-        }), BU && (0, bU.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: QU(BU, qU.params)
-        }), HU && (0, bU.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, bU.jsx)(sU.c, {
-            onOfferedChange: LU,
-            labelKey: qU.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
-            gold: !0,
-            source: SU
-          }), jU && (0, bU.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, bU.jsxs)(eU.g, {
-              padDefaultFocus: "content" === dU,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: function() {
-                vU ? YU() : ((0, PU.r)(zU), YU(), async function(UU, oU) {
-                  vU = !0;
-                  try {
-                    const yU = VU.l.id,
-                      qU = await (0, KU.b)(yU, null, UU, oU);
-                    if (!qU) return;
-                    const RU = await CU.i.purchase(yU, null, qU, oU);
-                    if (null !== RU) return RU === kU.d.rankTierNotSold && (0, JU.b)(yU), void mU.NotificationProvider.showAlertPopup({
-                      title: RU,
-                      confirmText: "general:ok",
-                      unlockPointerKey: "rankBenefitBuyFailed"
-                    });
-                    (0, nU.reportAnalyticsClick)({
-                      id: "store.purchase_done",
-                      value: "self:superRank"
-                    }), (0, GU.e)(yU)
-                  } finally {
-                    vU = !1, (0, PU.o)(zU)
-                  }
-                }(((UU, oU) => {
-                  (0, OU.y)(qU.benefit, "rankBenefitPopup"), (0, hU.i)(UU, oU)
-                }), SU))
-              },
-              children: [(0, bU.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: QU("store:buyDays", {
-                  days: VU.l.product.days
-                })
-              }), (0, bU.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, bU.jsx)(FU.c, {
-                  amount: VU.l.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function gU(UU) {
-      const oU = function(UU, oU, yU) {
-        return null !== oU || UU.onlyWhereSold && !yU() ? void 0 !== UU.limitLine && oU !== UU.benefit ? {
-          kind: "line",
-          line: UU.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(UU, xU, rU.b);
-      if ("open" !== oU.kind) return void("line" === oU.kind && function(UU) {
-        var oU;
-        AU.b.addMessage({
-          content: [UU]
-        });
-        const yU = null !== (oU = QU.d.get("middleTextLower")) && void 0 !== oU ? oU : "";
-        let qU = yU;
-        null !== HU && (clearTimeout(HU.timer), yU === HU.line && (qU = HU.replaced)), QU.d.apply({
-          middleTextLower: UU
-        });
-        const RU = setTimeout((() => {
-          HU = null, QU.d.get("middleTextLower") === UU && QU.d.apply({
-            middleTextLower: qU
-          })
-        }), YU.e);
-        HU = {
-          line: UU,
-          replaced: qU,
-          timer: RU
-        }
-      }(oU.line));
-      xU = UU.benefit;
-      mU.NotificationProvider.showCustomPopup({
-        body: oU => (0, bU.jsx)(tU, {
-          popup: UU,
-          closePopup: oU
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        xU = null
-      }))
-    }
-  },
-  11112: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => MU,
-      e: () => VU,
-      g: () => qU
-    });
-    const qU = "Plugin|RankBenefits|Popup",
-      RU = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      DU = 32,
-      VU = 4e3,
-      kU = 200;
-
-    function MU(UU) {
-      if ("object" !== typeof UU || null === UU) return null;
-      const {
-        benefit: oU,
-        titleKey: yU,
-        textKey: qU,
-        params: VU,
-        lapsed: MU,
-        textKeyNoPurchase: ZU,
-        details: nU,
-        noteKey: TU,
-        onlyWhereSold: hU,
-        limitLine: PU
-      } = UU;
-      if (pU = oU, !RU.includes(pU) || "string" !== typeof yU || "string" !== typeof qU || "boolean" !== typeof MU) return null;
-      var pU;
-      const mU = {};
-      if ("object" === typeof VU && null !== VU)
-        for (const [RU, DU] of Object.entries(VU)) "string" !== typeof DU && "number" !== typeof DU || (mU[RU] = DU);
-      const CU = Array.isArray(nU) ? nU.filter((UU => "string" === typeof UU)).slice(0, DU) : [];
-      return {
-        benefit: oU,
-        titleKey: yU,
-        textKey: qU,
-        params: mU,
-        lapsed: MU,
-        ..."string" === typeof ZU ? {
-          textKeyNoPurchase: ZU
-        } : {},
-        ...CU.length > 0 ? {
-          details: CU
-        } : {},
-        ..."string" === typeof TU ? {
-          noteKey: TU
-        } : {},
-        ...!0 === hU ? {
-          onlyWhereSold: hU
-        } : {},
-        ..."string" === typeof PU && "" !== PU ? {
-          limitLine: PU.slice(0, kU)
-        } : {}
-      }
+    const tU = {
+      whatIs: ["You might not be the only one checking in. Bloxd Horror Hotel sends you down an infinite hallway of hotel rooms, collecting items so you can level up and decorate a room of your own. Anyone can play for free, straight from a browser tab. Just be careful what's waiting behind the doors..."],
+      howToPlay: ["Your stay starts in a tiny room, so first things first: go and complain to the manager. The first upgrade is free. After that, upgrades cost items, beginning with a red bed you'll have to \"borrow\" from someone else's room. Head down the corridor to find what you need. Some doors open into bedrooms with strange guests. Others lead to forests, mines, mazes and buried treasure.", "Got the items? Use the home button on the left to fast travel back. You can keep upgrading all the way to level 22, change your room colours and invite friends round. You also get to decide whether PvP, visitors and editors are allowed in your room. Play nicely, though. Take down too many players in a row and the Angry Hotel Manager steps in, and you won't like what happens next. Oh, and if you hear a sudden spooky sound, there might be a skinwalker close by."],
+      features: ["An Infinite Hallway of Hotel Rooms to Explore", "Forest, Mining, Maze and Buried Treasure Rooms", "Quirky Guests Who Need Your Help", "Upgrade Your Room All the Way to Level 22", "Pick from a Range of Room Colours", "Invite Friends and Control PvP, Visitors and Editors", "A Creepy Skinwalker and a Secret Room to Find"],
+      tips: ["Talk to the manager first and grab your free room upgrade", "Check what your next upgrade costs, then go looking for those items in other rooms", "Help guests with their requests, like the thirsty guest in the desert room", "Use the home button on the left to fast travel back to your room", "Friends need a high enough room level before you can invite them", "Don't go on a streak of attacking other players, or the Angry Hotel Manager will definately step in", "Keep exploring. There's always another room further down the hall"],
+      similarGames: ["ninetyNineNights", "containmentBreach", "backrooms", "murderMystery"],
+      faq: [{
+        question: "What is Bloxd Horror Hotel?",
+        answer: "A spooky exploration game. You wander an endless hotel, collect items from other rooms and use them to upgrade and decorate your own."
+      }, {
+        question: "Does Horror Hotel really have infinite rooms?",
+        answer: "It does. The hallway just keeps going, with bedrooms, forests, mines, mazes and buried treasure rooms to find. There's even a secret room hidden somewhere."
+      }, {
+        question: "How do I upgrade my room in Horror Hotel?",
+        answer: "Talk to the manager. The first upgrade's free, then each level costs items you find around the hotel, starting with a red bed."
+      }, {
+        question: "What is the max room level in Horror Hotel?",
+        answer: "Level 22. Once you hit it, your room is maxed out."
+      }, {
+        question: "Can friends visit my hotel room?",
+        answer: "Yes, as long as their room level is high enough. You can also choose whether to allow visitors, editors and PvP."
+      }, {
+        question: "Is Horror Hotel scary?",
+        answer: "A bit! It's spooky, with odd guests, eerie sounds and a skinwalker lurking about. It's creepy rather than gory, and you can explore at your own pace."
+      }]
     }
   }
 };

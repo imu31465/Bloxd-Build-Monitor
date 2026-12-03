@@ -1,182 +1,172 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  8150: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      forgetOwnShaderPack: () => eU,
-      forgetShaderPackActiveHint: () => NU,
-      isOtherApiVersion: () => AU,
-      isShaderPackActive: () => JU,
-      isShaderPackChangePending: () => QU,
-      loadOwnShaderPack: () => FU,
-      markShaderPackChangePending: () => YU,
-      pageShaderPackValidationVersion: () => HU,
-      reconcileStoredShaderPackHint: () => xU,
-      removeShaderPack: () => OU,
+  8323: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      forgetOwnShaderPack: () => vU,
+      forgetShaderPackActiveHint: () => ZU,
+      isOtherApiVersion: () => cU,
+      isShaderPackActive: () => EU,
+      loadOwnShaderPack: () => CU,
+      pageShaderPackValidationVersion: () => zU,
+      reconcileStoredShaderPackHint: () => SU,
+      removeShaderPack: () => hU,
       replaceShaderPack: () => sU,
-      restoreOwnShaderPack: () => KU,
-      saveShaderPack: () => CU,
-      saveShaderPackIfNone: () => lU,
-      shaderPackNeedsCheck: () => bU,
-      storedPackOutcome: () => GU,
-      storedShaderPackFiles: () => PU,
-      switchShaderPack: () => wU,
-      toStoredShaderPack: () => hU
+      restoreOwnShaderPack: () => qU,
+      saveShaderPack: () => eU,
+      saveShaderPackIfNone: () => iU,
+      shaderPackNeedsCheck: () => JU,
+      storedPackOutcome: () => yU,
+      storedShaderPackFiles: () => KU,
+      switchShaderPack: () => bU,
+      toStoredShaderPack: () => WU
     });
-    var qU = yU(4466),
-      RU = yU(4459),
-      DU = yU(38),
-      VU = yU(880),
-      kU = yU(4477),
-      MU = yU(4486);
-    const ZU = "shaderPackChangePending",
-      nU = "shaderPackOwn";
-    let TU = null;
+    var tU = FU(4605),
+      aU = FU(4600),
+      gU = FU(34),
+      pU = FU(858),
+      nU = FU(4621),
+      NU = FU(4616),
+      dU = FU(4628);
+    const AU = "shaderPackOwn";
+    let oU = null;
 
-    function hU(UU, oU, yU) {
+    function WU(UU, uU, FU) {
       return {
         manifest: UU.manifest,
-        files: (0, qU.A)(UU.files),
-        validation: oU,
-        ...yU && {
-          listing: yU
+        files: (0, tU.r)(UU.files),
+        validation: uU,
+        ...FU && {
+          listing: FU
         }
       }
     }
 
-    function PU(UU) {
-      return Object.keys(UU.files).map((oU => ({
-        path: oU,
-        source: UU.files[oU]
+    function KU(UU) {
+      return Object.keys(UU.files).map((uU => ({
+        path: uU,
+        source: UU.files[uU]
       })))
     }
-    let pU = Promise.resolve();
+    let xU = Promise.resolve();
 
-    function mU(UU) {
-      const oU = pU.then(UU);
-      return pU = oU.catch((() => {})), oU
+    function LU(UU) {
+      const uU = xU.then(UU);
+      return xU = uU.catch((() => {})), uU
     }
 
-    function CU(UU, oU) {
-      return mU((async () => {
-        const yU = await rU(UU, oU);
-        return yU && void 0 === UU.preset && await DU.h.removeItem(nU), yU
+    function eU(UU, uU) {
+      return LU((async () => {
+        const FU = await GU(UU, uU);
+        return FU && void 0 === UU.preset && await gU.e.removeItem(AU), FU
       }))
     }
 
-    function wU(UU, oU) {
-      return mU((async () => {
-        const yU = await (0, kU.c)(!0);
-        return !(null !== yU && void 0 === yU.preset && !await DU.h.setItem(nU, yU)) && (null === UU ? (await aU(), !0) : rU(UU, oU))
+    function bU(UU, uU) {
+      return LU((async () => {
+        const FU = await (0, NU.g)(!0);
+        return !(null !== FU && void 0 === FU.preset && !await gU.e.setItem(AU, FU)) && (null === UU ? (await PU(), !0) : GU(UU, uU))
       }))
     }
 
-    function KU(UU) {
-      return mU((async () => {
-        var oU;
-        const yU = null !== (oU = await DU.h.getItem(nU)) && void 0 !== oU ? oU : null;
-        return null !== yU && await rU(yU, UU) ? (await DU.h.removeItem(nU), yU) : null
+    function qU(UU) {
+      return LU((async () => {
+        var uU;
+        const FU = null !== (uU = await gU.e.getItem(AU)) && void 0 !== uU ? uU : null;
+        return null !== FU && await GU(FU, UU) ? (await gU.e.removeItem(AU), FU) : null
       }))
     }
-    async function FU() {
+    async function CU() {
       var UU;
-      return null !== (UU = await DU.h.getItem(nU)) && void 0 !== UU ? UU : null
+      return null !== (UU = await gU.e.getItem(AU)) && void 0 !== UU ? UU : null
     }
 
-    function eU() {
-      return mU((async () => {
-        await DU.h.removeItem(nU)
+    function vU() {
+      return LU((async () => {
+        await gU.e.removeItem(AU)
       }))
     }
 
-    function lU(UU, oU) {
-      return mU((async () => null === await (0, kU.c)(!0) && rU(UU, oU)))
+    function iU(UU, uU) {
+      return LU((async () => null === await (0, NU.g)(!0) && GU(UU, uU)))
     }
 
-    function sU(UU, oU, yU) {
-      return mU((async () => JSON.stringify(await (0, kU.c)()) === JSON.stringify(UU) && (null === oU ? (await aU(), !0) : rU(oU, yU))))
+    function sU(UU, uU, FU) {
+      return LU((async () => JSON.stringify(await (0, NU.g)()) === JSON.stringify(UU) && (null === uU ? (await PU(), !0) : GU(uU, FU))))
     }
-    async function rU(UU, oU) {
-      const yU = await DU.h.setItem(kU.b, UU);
-      return yU && zU(UU, oU), yU
+    async function GU(UU, uU) {
+      const FU = await gU.e.setItem(NU.d, UU);
+      return FU && jU(UU, uU), FU
     }
-    async function aU() {
-      await DU.h.removeItem(kU.b), DU.k.removeItem(VU.e)
-    }
-
-    function OU() {
-      return mU(aU)
+    async function PU() {
+      await gU.e.removeItem(NU.d), gU.g.removeItem(pU.b)
     }
 
-    function JU(UU, oU) {
-      return "active" === GU(UU, oU).kind
+    function hU() {
+      return LU(PU)
     }
 
-    function GU(UU, oU) {
-      var yU;
+    function EU(UU, uU) {
+      return "active" === yU(UU, uU).kind
+    }
+
+    function yU(UU, uU) {
+      var FU;
       if (null === UU) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (AU(UU)) return {
+      if (cU(UU)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck) return {
+      if (!1 === (null === (FU = UU.validation) || void 0 === FU ? void 0 : FU.ok) && (UU.validation.failedInGame || !UU.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === oU) return {
+      if (null === uU) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const qU = bU(UU, oU);
-      return !qU && UU.validation.ok ? {
+      const tU = JU(UU, uU);
+      return !tU && UU.validation.ok ? {
         kind: "active"
       } : void 0 !== UU.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: qU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: tU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function YU() {
-      DU.n.setItem(ZU, performance.timeOrigin)
+    function cU(UU) {
+      return !(0, aU.i)(UU.manifest.apiVersion)
     }
 
-    function QU() {
-      return DU.n.getItem(ZU) === performance.timeOrigin
+    function zU(UU) {
+      return oU ??= UU.Rm((0, dU.shaderPackTextures)()), oU
     }
 
-    function AU(UU) {
-      return !(0, RU.k)(UU.manifest.apiVersion)
+    function JU(UU, uU) {
+      var FU;
+      return (null === (FU = UU.validation) || void 0 === FU ? void 0 : FU.headerVersion) !== zU(uU)
     }
 
-    function HU(UU) {
-      return TU ??= UU.pE((0, MU.shaderPackTextures)()), TU
-    }
-
-    function bU(UU, oU) {
-      var yU;
-      return (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.headerVersion) !== HU(oU)
-    }
-
-    function xU(UU) {
-      return mU((async () => {
-        zU(await (0, kU.c)(!0), UU)
+    function SU(UU) {
+      return LU((async () => {
+        jU(await (0, NU.g)(!0), UU)
       }))
     }
 
-    function NU() {
-      return mU((async () => {
-        DU.k.removeItem(VU.e)
+    function ZU() {
+      return LU((async () => {
+        gU.g.removeItem(pU.b)
       }))
     }
 
-    function zU(UU, oU) {
-      JU(UU, oU) ? DU.k.setItem(VU.e, !0) : DU.k.removeItem(VU.e)
+    function jU(UU, uU) {
+      null !== UU && EU(UU, uU) && !(0, nU.shaderPackPresetTestStopsForcing)(UU) ? gU.g.setItem(pU.b, !0) : gU.g.removeItem(pU.b)
     }
   }
 };

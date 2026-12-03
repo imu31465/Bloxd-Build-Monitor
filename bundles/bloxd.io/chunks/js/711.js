@@ -1,77 +1,60 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  66890: (UU, oU, yU) => {
-    yU.d(oU, {
-      createShadowTask: () => DU
+  67417: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      applyLightFoOffset: () => pU,
+      getFloatingOriginOffset: () => aU,
+      lightFoVersion: () => gU,
+      wrapRenderableForFO: () => nU
     });
-    var qU = null;
+    var tU = FU(56811);
 
-    function RU(UU) {
-      return qU?.get(UU)
-    }
-
-    function DU(UU, oU) {
-      const yU = new Set;
-      0;
-      const qU = {
-        name: "vT",
-        engine: UU,
-        kC: oU,
-        _passes: [],
-        async _preload() {
-          const UU = [];
-          for (const yU of oU.lights) {
-            const oU = yU.shadowGenerator,
-              qU = oU ? RU(oU) : null;
-            oU?._preloadShadowTask && qU && UU.push(VU(oU, qU))
-          }
-          await Promise.all(UU)
-        },
-        record() {
-          qU._passes.length = 0;
-          for (const qU of oU.lights) {
-            const DU = qU.shadowGenerator,
-              VU = DU ? RU(DU) : null;
-            if (DU?._ensureShadowTaskState && VU && !DU._preloadPending) {
-              yU.add(DU);
-              const qU = DU._ensureShadowTaskState(UU, oU, VU),
-                RU = oU._renderableVersion;
-              qU._task.record(), qU._recordedVersion = RU
-            }
-          }
-        },
-        execute() {
-          let qU = 0;
-          for (const DU of oU.lights) {
-            const VU = DU.shadowGenerator,
-              kU = VU ? RU(VU) : null;
-            if (VU?._ensureShadowTaskState && VU._renderShadowMap && kU && !VU._preloadPending) {
-              yU.add(VU);
-              const RU = VU._shadowTaskState ?? null,
-                DU = VU._ensureShadowTaskState(UU, oU, kU);
-              if (DU !== RU || DU._recordedVersion !== oU._renderableVersion) {
-                const UU = oU._renderableVersion;
-                DU._task.record(), DU._recordedVersion = UU
-              }
-              qU += VU._renderShadowMap(UU, DU)
-            }
-          }
-          return qU
-        },
-        dispose() {
-          qU._passes.length = 0;
-          for (const UU of yU) {
-            const oU = UU._shadowTaskState;
-            oU && (oU._task.dispose(), UU._shadowTaskState = void 0)
-          }
-          yU.clear()
-        }
+    function aU(UU) {
+      const uU = UU.camera;
+      if (!uU) return {
+        x: 0,
+        y: 0,
+        z: 0
       };
-      return qU
+      const FU = uU.worldMatrix;
+      return {
+        x: FU[12],
+        y: FU[13],
+        z: FU[14]
+      }
     }
-    async function VU(UU, oU) {
-      UU._preloadPending = oU, await (UU._preloadShadowTask?.(oU)), UU._preloadPending === oU && (UU._preloadPending = void 0)
+
+    function gU(UU) {
+      return UU.camera ? UU.camera.worldMatrixVersion : 0
+    }
+
+    function pU(UU, uU) {
+      const FU = uU.camera?.worldMatrix;
+      if (!FU) return;
+      const aU = FU[12],
+        gU = FU[13],
+        pU = FU[14];
+      let nU = 0;
+      for (const NU of uU.lights) {
+        if (nU >= tU.b) break;
+        if (!NU._writeLightUbo) continue;
+        const uU = 4 + 16 * nU,
+          FU = UU[uU + 3];
+        if (0 === FU || 2 === FU) {
+          const FU = NU.worldMatrix;
+          UU[uU] = FU[12] - aU, UU[uU + 1] = FU[13] - gU, UU[uU + 2] = FU[14] - pU
+        }
+        nU++
+      }
+    }
+
+    function nU(UU, uU, FU) {
+      let tU = -1;
+      return () => {
+        const aU = uU.camera ? uU.camera.worldMatrixVersion : -1;
+        aU !== tU && (FU(), tU = aU), UU()
+      }
     }
   }
 };

@@ -1,1040 +1,4907 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  36401: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU,
-      g: () => VU,
-      h: () => MU,
-      j: () => ZU,
-      k: () => kU
-    });
-    var qU = yU(99),
-      RU = yU(2111);
-    const DU = ".bloxdreplay",
-      VU = "application/octet-stream";
-
-    function kU() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${DU}`
+  42462: (UU, uU, FU) => {
+    function tU(UU) {
+      return !(!UU.lobbyLeaderboardInfo && !UU.lobbyManage)
     }
-
-    function MU() {
-      return !(0, qU.isMobileApp)()
-    }
-
-    function ZU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kU();
-      return (0, RU.d)(new Blob([UU], {
-        type: VU
-      }), oU), oU
-    }
-  },
-  36580: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU,
-      e: () => DU
-    });
-    var qU = yU(10724);
-    let RU = {
-      open: async () => {
-        throw new Error(qU.d.viewerLoadFailed.text)
-      },
-      replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
-      encode: async () => null,
-      fileHandle: () => null,
-      markSaved: () => {}
-    };
-
-    function DU(UU) {
-      RU = UU
-    }
-
-    function VU() {
-      return RU
-    }
-  },
-  10724: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU,
-      f: () => ZU,
-      j: () => nU,
-      l: () => MU
-    });
-    var qU = yU(28);
-    const RU = 1500,
-      DU = 1e3,
-      VU = {
-        recordingStarted: {
-          text: "Started recording",
-          type: "Success"
-        },
-        recordingStopped: {
-          text: "Stopped recording",
-          type: "Success"
-        },
-        recordingSaved: {
-          text: "Recording saved",
-          type: "Success"
-        },
-        clipSaved: {
-          text: "Clip saved",
-          type: "Success"
-        },
-        limitReached: {
-          text: "Your recording reached its size limit, so it was saved.",
-          type: "Warning"
-        },
-        recordingDiscarded: {
-          text: "Your recording stopped and couldn't be saved.",
-          type: "Error"
-        },
-        recordingTurnedOff: {
-          text: "This game turned off recording, so your recording was discarded",
-          type: "Error",
-          timeoutMs: 3e3
-        },
-        recordingFailed: {
-          text: "Your recording couldn't be saved, so try again.",
-          type: "Error"
-        },
-        clipFailed: {
-          text: "Your clip couldn't be saved, so try again.",
-          type: "Error"
-        },
-        clipEmpty: {
-          text: "Clip buffer is empty",
-          type: "Error"
-        },
-        clippingNotOn: {
-          text: "Clipping is not enabled",
-          type: "Error"
-        },
-        disallowed: {
-          text: "Recording is turned off in this game",
-          type: "Error"
-        },
-        closeViewerFirst: {
-          text: "Close Replay Mode to start recording",
-          type: "Error"
-        },
-        appCantSave: {
-          text: "Saving replays and videos isn't in the app yet, so use bloxd.io in a browser.",
-          type: "Error",
-          timeoutMs: 3e3
-        },
-        saveBusy: {
-          text: "Wait for the last save to finish, then try again.",
-          type: "Error"
-        },
-        saveClosed: {
-          text: "The replay closed or changed before it was saved, so save it again.",
-          type: "Error"
-        },
-        cantOpen: {
-          text: "This replay can't be opened, so try a different file.",
-          type: "Error"
-        },
-        replayTooOld: {
-          text: "This replay was made with an older version of Bloxd and can't be opened.",
-          type: "Error"
-        },
-        replayNotKept: {
-          text: "Bloxd updated as your replay opened, so open it again.",
-          type: "Error"
-        },
-        matchDownloading: {
-          text: "Loading the match's replay",
-          type: "Success",
-          timeoutMs: 12e4
-        },
-        matchNotKept: {
-          text: "This match's replay is no longer kept.",
-          type: "Error"
-        },
-        matchDownloadFailed: {
-          text: "The match's replay didn't load, so try again shortly.",
-          type: "Error"
-        },
-        cropFailed: {
-          text: "The crop didn't work, so try again.",
-          type: "Error"
-        },
-        cropBusy: {
-          text: "Wait for the crop to finish, then try again.",
-          type: "Error"
-        },
-        viewerLoadFailed: {
-          text: "The replay viewer didn't load, so try again.",
-          type: "Error"
-        },
-        coreStopped: {
-          text: "Reload the page to watch another replay.",
-          type: "Error"
-        }
-      },
-      kU = new Set(Object.values(VU).filter((UU => "Error" === UU.type)).map((UU => UU.text)));
-
-    function MU(UU) {
-      return UU instanceof Error && kU.has(UU.message) ? UU.message : void 0
-    }
-
-    function ZU(UU) {
-      qU.m.MT("hideBottomMessage", UU.text)
-    }
-
-    function nU(UU) {
-      var oU;
-      const yU = null !== (oU = UU.timeoutMs) && void 0 !== oU ? oU : "Error" === UU.type ? RU : DU;
-      qU.m.MT("showBottomMessage", {
-        message: UU.text,
-        timeoutLength: yU,
-        type: UU.type
-      })
-    }
-  },
-  39415: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => RU,
-      d: () => DU
-    });
-    let qU = !1;
-
-    function RU() {
-      return qU
-    }
-
-    function DU(UU) {
-      return qU !== UU && (qU = UU, !0)
-    }
-  },
-  39671: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      h: () => qU
-    });
-    const qU = 3,
-      RU = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
-      }
-  },
-  39682: (UU, oU, yU) => {
-    yU.d(oU, {
-      C: () => aU,
-      D: () => rU,
-      F: () => OU,
-      c: () => ZU,
-      f: () => mU,
-      i: () => eU,
-      m: () => FU,
-      o: () => sU,
-      r: () => lU,
-      v: () => CU,
-      x: () => pU,
-      z: () => KU
-    });
-    var qU = yU(1747),
-      RU = yU(39684),
-      DU = yU(28);
-    const VU = "clientGameCraftableMarksChanged",
-      kU = "clientGameCraftableLocksChanged",
-      MU = "clientGameCraftableOrderChanged",
-      ZU = "selectCraftable";
-    let nU = new Set,
-      TU = new Map,
-      hU = new Map;
-
-    function PU() {
-      return nU
-    }
-
-    function pU(UU) {
-      const oU = new Set(UU);
-      (0, RU.d)(oU, nU) || (nU = oU, DU.m.MT(VU, nU))
-    }
-
-    function mU() {
-      return TU
-    }
-
-    function CU(UU) {
-      0 === UU.size && 0 === TU.size || (TU = new Map(UU), DU.m.MT(kU, TU))
-    }
-
-    function wU() {
-      return hU
-    }
-
-    function KU(UU) {
-      UU.length === hU.size && UU.every(((UU, oU) => hU.get(UU) === oU)) || (hU = new Map(UU.map(((UU, oU) => [UU, oU]))), DU.m.MT(MU, hU))
-    }
-
-    function FU(UU, oU, yU, qU) {
-      if (! function(UU, oU, yU) {
-          return UU.size > 0 || oU.size > 0 || yU.size > 0
-        }(oU, yU, qU)) return UU;
-      const RU = UU => {
-        const qU = yU.get(UU.name);
-        var RU;
-        return qU ? null !== (RU = qU.stepsAway) && void 0 !== RU ? RU : 1 : oU.has(UU.name) ? -1 : 0
-      };
-      return [...UU].sort(((UU, oU) => RU(UU) - RU(oU) || ((UU, oU) => {
-        const yU = qU.get(UU.name),
-          RU = qU.get(oU.name);
-        return void 0 === yU || void 0 === RU ? (void 0 === yU ? 1 : 0) - (void 0 === RU ? 1 : 0) : Number(oU.haveIngredients) - Number(UU.haveIngredients) || yU - RU
-      })(UU, oU)))
-    }
-
-    function eU(UU, oU, yU) {
-      const qU = [...oU.keys()].sort(((UU, yU) => oU.get(UU) - oU.get(yU)));
-      return UU.forEach(((RU, DU) => {
-        const VU = yU(RU);
-        oU.has(VU) || (qU.splice(0 === DU ? 0 : qU.indexOf(yU(UU[DU - 1])) + 1, 0, VU), oU.set(VU, -1))
-      })), qU.forEach(((UU, yU) => {
-        oU.set(UU, yU)
-      })), [...UU].sort(((UU, qU) => oU.get(yU(UU)) - oU.get(yU(qU))))
-    }
-
-    function lU(UU, oU) {
-      const yU = {
-        variation: UU,
-        itemName: oU
-      };
-      DU.m.MT(ZU, yU)
-    }
-
-    function sU() {
-      pU([]), CU(new Map), KU([])
-    }
-
-    function rU() {
-      return (0, qU.d)(VU, PU)
-    }
-
-    function aU() {
-      return (0, qU.d)(kU, mU)
-    }
-
-    function OU() {
-      return (0, qU.d)(MU, wU)
-    }
-  },
-  39675: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => DU,
-      f: () => RU
-    });
-    let qU = () => null;
-
-    function RU(UU) {
-      qU = UU
-    }
-
-    function DU(UU, oU) {
-      return qU(UU, oU)
-    }
-  },
-  39513: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU,
-      c: () => mU,
-      e: () => RU,
-      g: () => kU,
-      j: () => ZU,
-      l: () => hU
-    });
-    var qU = yU(39521);
-    const RU = "data-camera-fade",
-      DU = "data-catches-game-presses",
-      VU = "data-camera-fade-layer";
-
-    function kU(UU) {
-      return UU instanceof Element && UU.hasAttribute(DU)
-    }
-    let MU = null;
-
-    function ZU(UU) {
-      MU = UU
-    }
-
-    function nU() {
-      const UU = document.createElement("div"),
-        {
-          style: oU
-        } = UU;
-      return oU.position = "absolute", oU.left = "0", oU.right = "0", oU.pointerEvents = "none", UU
-    }
-
-    function TU(UU) {
-      const oU = nU();
-      return oU.style[UU] = "0", oU.style.height = 100 * qU.e + "%", oU.style.background = "#000000", oU.style.pointerEvents = "auto", hU(oU), oU
-    }
-
-    function hU(UU) {
-      UU.setAttribute(DU, "");
-      const oU = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      UU.addEventListener("mousedown", pU), UU.addEventListener("contextmenu", PU);
-      for (const yU of oU) UU.addEventListener(yU, PU);
-      return () => {
-        UU.removeAttribute(DU), UU.removeEventListener("mousedown", pU), UU.removeEventListener("contextmenu", PU);
-        for (const yU of oU) UU.removeEventListener(yU, PU)
-      }
-    }
-
-    function PU(UU) {
-      UU.preventDefault(), UU.stopPropagation()
-    }
-
-    function pU(UU) {
-      PU(UU);
-      const oU = document.activeElement;
-      oU instanceof HTMLElement && oU !== document.body && oU.blur()
-    }
-    class mU {
-      constructor(UU) {
-        this.getContainer = UU, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
-      }
-      setFade(UU, oU) {
-        var yU;
-        if (!this.elements && oU <= 0) return;
-        const {
-          fade: qU
-        } = this.getElements(), RU = null !== (yU = MU) && void 0 !== yU ? yU : this.getContainer();
-        qU.parentElement !== RU && RU.appendChild(qU);
-        const DU = this.markHost(oU > 0 ? MU : null, oU >= 1);
-        (UU !== this.colour || oU !== this.alpha || DU) && (UU !== this.colour && (qU.style.background = UU), qU.style.opacity = String(oU), qU.style.display = oU > 0 ? "" : "none", this.fadeKeeperHosts(oU), this.colour = UU, this.alpha = oU)
-      }
-      fadeKeeperHosts(UU) {
-        var oU;
-        const yU = null === (oU = this.markedHost) || void 0 === oU ? void 0 : oU.parentElement;
-        if (yU)
-          for (const qU of yU.querySelectorAll("[data-camera-keeper-host]")) qU.style.setProperty("--camera-fade-alpha", String(UU))
-      }
-      setLetterbox(UU, oU) {
-        if (UU === this.letterbox) return;
-        if (!this.elements && !UU) return;
-        const {
-          top: yU,
-          bottom: qU
-        } = this.getElements();
-        this.letterbox = UU;
-        const RU = !oU || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        yU.style.transition = RU, qU.style.transition = RU, yU.style.transform = UU ? "translateY(0)" : "translateY(-100%)", qU.style.transform = UU ? "translateY(0)" : "translateY(100%)"
-      }
-      clear() {
-        const {
-          elements: UU
-        } = this;
-        UU && (this.markHost(null, !1), UU.fade.remove(), UU.top.remove(), UU.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
-      }
-      markHost(UU, oU) {
-        var yU;
-        const qU = UU !== this.markedHost;
-        if (!qU && oU === this.markedCovered) return !1;
-        var DU, VU;
-        qU && (null === (DU = this.markedHost) || void 0 === DU || null === (VU = DU.parentElement) || void 0 === VU || VU.removeAttribute(RU));
-        return null === UU || void 0 === UU || null === (yU = UU.parentElement) || void 0 === yU || yU.setAttribute(RU, oU ? "covered" : ""), this.markedHost = UU, this.markedCovered = oU, qU
-      }
-      getElements() {
-        if (this.elements) return this.elements;
-        const UU = TU("top"),
-          oU = TU("bottom");
-        UU.style.transform = "translateY(-100%)", oU.style.transform = "translateY(100%)";
-        const yU = nU();
-        yU.style.top = "0", yU.style.bottom = "0", yU.style.display = "none", yU.setAttribute(VU, "");
-        const qU = this.getContainer();
-        return qU.appendChild(UU), qU.appendChild(oU), UU.getBoundingClientRect(), this.elements = {
-          fade: yU,
-          top: UU,
-          bottom: oU
-        }, this.elements
-      }
-    }
-  },
-  39600: (UU, oU, yU) => {
-    yU.d(oU, {
-      B: () => nU,
-      c: () => qU,
-      f: () => PU,
-      g: () => hU,
-      k: () => VU,
-      n: () => mU,
-      p: () => TU,
-      r: () => MU,
-      v: () => CU,
-      w: () => ZU,
-      x: () => kU
-    });
-    const qU = Math.PI / 2 - .001,
-      RU = 2 * Math.PI,
-      DU = 1e-9;
-
-    function VU(UU, oU) {
-      oU.heading = UU.heading, oU.pitch = UU.pitch
-    }
-
-    function kU(UU, oU) {
-      const yU = oU - UU;
-      return yU - RU * Math.floor((yU + Math.PI) / RU)
-    }
-
-    function MU(UU, oU, yU) {
-      return UU + kU(UU, oU) * yU
-    }
-
-    function ZU(UU) {
-      if (!Number.isFinite(UU)) return UU;
-      const oU = UU - RU * Math.floor(UU / RU);
-      return oU < RU ? oU : 0
-    }
-
-    function nU(UU, oU) {
-      return UU + kU(UU, oU)
-    }
-
-    function TU(UU) {
-      return UU < .5 ? 4 * UU * UU * UU : 1 - (-2 * UU + 2) ** 3 / 2
-    }
-
-    function hU(UU) {
-      return Math.max(-qU, Math.min(qU, UU))
-    }
-
-    function PU(UU, oU, yU) {
-      const qU = Math.cos(oU);
-      return yU[0] = qU * Math.sin(UU), yU[1] = -Math.sin(oU), yU[2] = qU * Math.cos(UU), yU
-    }
-
-    function pU(UU, oU, yU, qU) {
-      const RU = Math.sqrt(UU * UU + yU * yU);
-      return RU < DU && Math.abs(oU) < DU || (RU >= DU && (qU.heading = Math.atan2(UU, yU)), qU.pitch = hU(Math.atan2(-oU, RU) + 0)), qU
-    }
-
-    function mU(UU, oU) {
-      return pU(UU[0], UU[1], UU[2], oU)
-    }
-
-    function CU(UU, oU, yU) {
-      return pU(oU[0] - UU[0], oU[1] - UU[1], oU[2] - UU[2], yU)
-    }
-  },
-  39877: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU,
-      d: () => RU,
-      g: () => DU,
-      k: () => qU,
-      n: () => nU,
-      r: () => TU,
-      s: () => MU
-    });
-    const qU = [0, 0, 1, 1],
-      RU = [.42, 0, 1, 1],
-      DU = [0, 0, .58, 1],
-      VU = [.42, 0, .58, 1];
-
-    function kU(UU) {
-      return Math.min(1, Math.max(0, UU))
-    }
-
-    function MU(UU, oU, yU) {
-      const qU = 1 - yU,
-        RU = yU * yU;
-      return 3 * (qU * qU) * yU * UU + 3 * qU * RU * oU + RU * yU
-    }
-
-    function ZU(UU, oU, yU) {
-      const qU = 1 - yU;
-      return 3 * (qU * qU) * UU + 6 * qU * yU * (oU - UU) + 3 * (yU * yU) * (1 - oU)
-    }
-
-    function nU(UU, oU) {
-      const yU = kU(UU);
-      if (0 === yU || 1 === yU) return yU;
-      const qU = kU(oU[0]),
-        RU = oU[1],
-        DU = kU(oU[2]),
-        VU = oU[3];
-      if (qU === RU && DU === VU) return yU;
-      let nU = yU,
-        TU = !1;
-      for (let hU = 0; hU < 8; hU++) {
-        const UU = MU(qU, DU, nU) - yU;
-        if (Math.abs(UU) < 1e-6) {
-          TU = !0;
-          break
-        }
-        const oU = ZU(qU, DU, nU);
-        if (Math.abs(oU) < 1e-6) break;
-        nU = kU(nU - UU / oU)
-      }
-      if (!TU) {
-        let UU = 0,
-          oU = 1;
-        nU = yU;
-        for (let RU = 0; RU < 12; RU++) {
-          const RU = MU(qU, DU, nU);
-          if (Math.abs(RU - yU) < 1e-6) break;
-          yU > RU ? UU = nU : oU = nU, nU = (UU + oU) / 2
-        }
-      }
-      return MU(RU, VU, nU)
-    }
-
-    function TU(UU) {
-      switch (UU) {
-        case "linear":
-          return qU;
-        case "easeIn":
-          return RU;
-        case "easeOut":
-          return DU;
-        case "easeInOut":
-          return VU;
-        default:
-          return UU
-      }
-    }
-  },
-  39521: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      g: () => RU,
-      k: () => DU
-    });
-    const qU = .12,
-      RU = 1 - 2 * qU;
-
-    function DU(UU) {
-      return Math.abs(UU) > RU
-    }
-  },
-  36362: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => DU
-    });
-    var qU = yU(1573);
-
-    function RU() {
-      var UU, oU;
-      return null !== (UU = null === (oU = screen.orientation) || void 0 === oU ? void 0 : oU.type) && void 0 !== UU ? UU : innerWidth > innerHeight ? "landscape" : "portrait"
-    }
-    const DU = new class {
-      constructor() {
-        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
-          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
-        }
-      }
-      isHeld() {
-        return this.holding && RU() !== this.heldOrientation && (this.holding = !1), this.holding
-      }
-      hold() {
-        this.heldOrientation = RU(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, qU.jm)(new Error("Game view size held for 60 s"))
-        }), 6e4)
-      }
-      release() {
-        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
-          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
-          else {
-            this.holding = !1;
-            for (const UU of this.resizers) UU()
-          }
-        }), 1e3)
-      }
-      heldSizer(UU) {
-        let oU = !1;
-        return () => {
-          if (oU && this.isHeld()) return null;
-          const yU = UU();
-          return oU ||= null !== yU, yU
-        }
-      }
-      onRelease(UU) {
-        return this.resizers.add(UU), () => {
-          this.resizers.delete(UU)
-        }
-      }
-    }
-  },
-  39423: (UU, oU, yU) => {
-    const qU = JSON.parse('{"classicGame":{"loseItemsIfLogOutTip":"You will lose your items if you log out when less than 80hp and hit by a player within the last 8 seconds.","protectLandWithProtectorsTip":"Protect your land and chests with protectors - craft them from diamonds","findProtectorPositionTip":"Want to move a protector? Find its position by typing the \\"/protectors\\" command. Then break it","protectorWillDisappearTip":"Watch out! Your protectors will disappear if you\'re away for more than 30 days","buildOutsideSpawnResetAreaTip":"Buildings near spawn are reset every few hours. Build outside this area to keep yours: a message shows when you cross its edge.","obtainTallGrassTip":"Obtain Tall Grass by breaking it with shears","helpCommandTip":"There are commands you can use to do useful things. Type \\"/help\\" in chat to see them","logInToSaveProgressTip":"If your browser\'s cookies are wiped, you lose your progress. Browsers sometimes do this by themselves. Log in to permanently save your progress","obtainWaterFromCactusTip":"Obtain water from a Fat Cactus with a bucket","playerCombatLogged":"{{name}} combat logged and was killed.","exitingBlockResetArea":"Exiting area within which blocks are reset","enteringBlockResetArea":"Entering area within which blocks are reset","cannotBuildThisHigh":"You cannot build this high in {{gameName}}!","spawnAreaResetWarning":"Careful! Blocks near spawn are reset every few hours. Build outside this area: a message shows when you cross its edge.","saplingsAreLimited":"Saplings are limited. Wait to use more.","lostTeleportInvulnerabilityTip":"Lost teleport invulnerability","cantAttackCloseToSpawn":"Can\'t attack this close to spawn","playerSpawnedLessThan5sAgo":"Player spawned less than 5s ago","playerHasTeleportInvulnerabilityForTime":"Player has teleport invulnerability for {{time}}s","switchToPeaceful":"Would you like to switch to Peaceful?","switchToPeacefulAfterPvp":"Another player knocked you out. Play Peaceful instead? No player fights there.","newPlayerShield":"New Player Shield","newPlayerShieldStarted":"New Player Shield: other players can\'t hurt you for 5 minutes. Attacking anyone ends it.","newPlayerShieldWoreOff":"Your New Player Shield has worn off. Other players can hurt you now.","newPlayerShieldEndedByAttack":"You attacked a player or their pet, so your New Player Shield is off.","newPlayerShieldBlocksHit":"This player is new and shielded","starterGoalsTitle":"Starter goals","starterGoalLog":"Chop a log","starterGoalPlanks":"Craft planks","starterGoalWoodPickaxe":"Craft a wood pickaxe","starterGoalStone":"Mine stone","starterGoalWorkbench":"Craft a workbench","starterGoalStonePickaxe":"Craft a stone pickaxe","starterGoalCoal":"Mine coal","starterHintLog":"Hold down on a tree trunk to chop logs","starterHintPlanks":"Open your inventory and craft planks from your log","starterHintWoodPickaxe":"Craft a wood pickaxe from 4 planks in your inventory","starterHintStone":"Dig down with your pickaxe to reach stone","starterHintWorkbench":"Craft a workbench from planks in your inventory, then place it","starterHintStonePickaxe":"At your workbench, craft a stone pickaxe","starterHintCoal":"Coal is stone with black spots: mine it","starterGoalsDone":"Starter goals done! Iron is deeper down: dig on to find it.","spawnIsJustSpawn":"/spawn is just \\"/spawn\\"","blocksNearSpawnWillResetInTime":"Blocks near lobby spawn will be reset in {{time}}.","blocksNearSpawnDoNotResetInPrivate":"Blocks near spawn do not reset in private lobbies.","canOnlyUseCommandInWorlds":"Can only use this command in a worlds lobby","youAreNotLobbyOwner":"You are not the owner of this lobby","defaultGamemodeCommand":"This sets the gamemode of all players who haven\'t had their gamemode set with /gamemode [gamemode] [playerName?]","defautGamemodeValidGamemodes":"The only valid gamemodes are \\"survival\\" \\"creative\\" \\"peaceful\\" \\"survivaladventure\\" \\"peacefuladventure\\" \\"spectator\\". Format: /defaultgamemode [gamemode]","keepInventoryIsSetToValue":"Keep Inventory is now set to {{value}}","gamemodeValidGamemodes":"The only valid gamemodes are \\"survival\\" \\"creative\\" \\"peaceful\\" \\"survivaladventure\\" \\"peacefuladventure\\" \\"spectator\\". Format: /gamemode [gamemode] [playerName?]","cantFindPlayerWithName":"Can\'t find player with name {{name}} :(","setSpawnIsJustSetSpawn":"/setspawn is just \\"/setspawn\\"","setSpawnCommand":"Set spawn point to your current position","toggleCommand":"Usage: \'/toggle hardcore\' \'/toggle homes\'.","itemIsDisabledInCreative":"{{name}} is disabled in creative","teleportedToSpawn":"Teleported to lobby spawn","resettingBlocksNearSpawn":"Resetting blocks near lobby spawn.","freshJoinSpawnUpdated":"Fresh join spawn updated.","teleportToLobbySpawn":"Teleport To Lobby Spawn","utilities":"Utilities","lobbySpawn":"Lobby Spawn","freshLand":"Teleport To Fresh Land","freshLandDescription":"Teleport to a random location to build uninterrupted","defaultGamemodeIsNowGamemode":"Default gamemode is now {{name}}","yourGamemodeIsNowGamemode":"Your gamemode is now {{name}}","setGamemodeOfPlayerToGamemode":"Set the gamemode of {{player}} to {{gamemode}}","cannotActionIfActionWithinTime":"Cannot {{action1}} if {{action2}} within the last {{time1}} seconds. {{time2}} seconds remaining.","cannotActionWhileDead":"Cannot {{action}} while dead.","receivedTimeTeleportInvulnerability":"Received {{time}}s teleport invulnerability.","teleportedTimeAgoNoTeleportInvulnerability":"Teleported {{time}}s ago, no teleport invulnerability.","cantChangeHere":"Can\'t change here","cantChangeWhileInGamemode":"Can\'t change while in {{gamemode}} mode","teleportedToFreshLand":"Teleported to Fresh Land","factionsWorldBorderTip":"IMPORTANT: On the 1st of July 2024, the Factions world border will be set 10k blocks from spawn, and you won\'t be able to use your personal home anymore. Make sure to move your base inside the safe zone, and replace your personal home with a faction home before then!","playerJoinedLessThan15sAgo":"Player joined less than 15s ago","spawnIsDisabled":"Teleporting to lobby spawn has been disabled by the lobby owner.","cantAttackCloseToFactionsOutpost":"Can\'t attack this close to the {{factionsOutpostName}}","pvpDisabledInFactionsOutpost":"PvP is disabled in the {{factionsOutpostName}}","mustBeInDefaultFactionToTpToFactionsOutpost":"You must be in the {{defaultFactionName}} to teleport to the {{factionsOutpostName}}","sandMineResetReminder":"The sand mine will reset in {{minutes}} minutes!","woodMillResetReminder":"The wood mill will reset in {{minutes}} minutes!","timeUntilFactionsCampsReset":"{{defaultFactionName}} camps will reset in {{time}}","factionsCampsReset":"{{defaultFactionName}} camps have been reset. They will reset again in {{days}} days time.","cantOpenChestWhileInGamemode":"Can\'t open loot chest while in {{gamemode}} mode","chiliPeppersGrowFasterOnSand":"Chili Pepper plants grow faster on Sand and Red Sand","tryGrowingChiliPeppersNearLava":"Try growing Chili Peppers near Lava...","invulnerabilityRemaining":"{{invulnerabilitySecondsLeft}} seconds of {{invulnerabilityType}} invulnerability left.","invulnerabilityDoesNotApplyToSelfDamageWithItem":"{{invulnerabilityType}} invulnerability does not apply when you attack yourself with: {{item}}","cannotSpawnMobNearSpawn":"Cannot spawn mobs near spawn.","cannotAttackAfterTeleportForTime":"You cannot attack after teleporting for {{time}}s","wakeUp":"Wake Up","chooseARestedPerk":"Choose a rested perk","handCrafting":"Hand Crafting","firstBasePlacedGivenProtector":"You have been given a protector to protect your base from other players","useFirecrackersAsGliderFuel":"If you click or tap a Hang Glider with Firecrackers in your inventory, you\'ll gain a boost whilst gliding.","chunksResetOverTimeTip":"Chunks that haven\'t been seen for a while will be reset","watchAdToGetRestedPerk":"Watch Ad To Get Rested Perk","multiplayerNudge":"Play other Bloxd games for multiplayer!","welcomeToCustomGameStarterTemplate":"Welcome to your new custom game! Build and code to bring your vision to life, and publish and play using the \\"//export\\" command in chat.","dayNight":"Day & Night","dropInventorySetToValue":"Drop inventory set to: {{value}}","keptInventoryPveDeath":"You kept your inventory - only other players can make you drop it."},"item":{"conveyorBelt":"Conveyor Belt","conveyorBeltDescription":"Carries items the way its arrows point, to the machine, chest or Core at its end. Made at the Machine Bench.","splitter":"Splitter","splitterDescription":"Sends items left and right in turn, skipping a full side. Made at the Machine Bench.","generator":"Generator","generatorDescription":"Burns Coal or Charcoal to fill your island\'s power store. Made at the Machine Bench.","press":"Press","pressDescription":"Presses Iron Bars into Iron Plates, and Gold Bars into Gold Plates. Runs on power. Made at the Machine Bench.","wireMill":"Wire Mill","wireMillDescription":"Turns each Copper Bar into 3 Copper Wire. Runs on power. Made at the Machine Bench.","ironPlate":"Iron Plate","ironPlateDescription":"Pressed iron. Used in Motors and the Core.","copperWire":"Copper Wire","copperWireDescription":"Used in Motors and the Core.","motor":"Motor","motorDescription":"The Core\'s next tier needs these. Made at the Parts Bench.","machineParts":"Machine Parts","machinePartsDescription":"Salvage from ruin chests in the Wilds. A Recycler turns them into useful items, like Relay Coils and Deposit Seeds.","relayCoil":"Relay Coil","relayCoilDescription":"Your Core needs 2 to reach tier 3. Get them by putting Machine Parts in a Recycler. Until tier 3, at least every second Machine Part gives one.","depositSeedCopper":"Deposit Seed (Copper)","depositSeedCopperDescription":"Hold it on your island and tap open ground to grow a Copper Deposit that never runs out. Needs Core tier 2.","depositSeedGold":"Deposit Seed (Gold)","depositSeedGoldDescription":"Hold it on your island and tap open ground to grow a Gold Deposit that never runs out. Needs Core tier 3.","depositSeedVoltite":"Deposit Seed (Voltite)","depositSeedVoltiteDescription":"Hold it on your island and tap open ground to grow a Voltite Deposit that never runs out. Needs Core tier 4.","depositSeedCoal":"Deposit Seed (Coal)","depositSeedCoalDescription":"From a Coal Deposit you picked up, or a Coal Ore vein. Hold it on your island and tap open ground to plant it there.","depositSeedIron":"Deposit Seed (Iron)","depositSeedIronDescription":"From an Iron Deposit you picked up, or an Iron Ore vein. Hold it on your island and tap open ground to plant it there.","depositSeedStone":"Deposit Seed (Stone)","depositSeedStoneDescription":"A Stone Deposit you picked up. Hold it on your island and tap open ground to plant it there.","ironHammer":"Iron Hammer","ironHammerDescription":"Mines a 3\xd73 square of stone and ore at once. Made at the Tool Bench.","voltiteOre":"Voltite Ore","voltiteOreDescription":"Glows deep in the Wilds, between Y\xa0\u221255 and \u221275. Mine it with an Iron Pickaxe or a Vein Breaker.","alloyKiln":"Alloy Kiln","alloyKilnDescription":"Turns 2 Iron Grit into 1 Steel Bar. Burns only Coal or Charcoal. Made at the Machine Bench.","electricDrill":"Electric Drill","electricDrillDescription":"Place it on a Deposit. Digs twice as fast as a Burner Drill, and runs on power instead of fuel. Made at the Machine Bench.","autoBench":"Assembler","autoBenchDescription":"Makes parts and belts by itself. Tap it holding what it should make, then belt in the ingredients. Runs on power. Made at the Machine Bench.","treeCutter":"Tree Cutter","treeCutterDescription":"Cuts and replants the tree at its saw side. Logs come out the front. Runs on fuel. Made at the Machine Bench.","sortingGate":"Sorting Gate","sortingGateDescription":"Tap it with an item: that item turns left, everything else goes straight on. Made at the Machine Bench.","beltLoader":"Belt Loader","beltLoaderDescription":"Puts items from the chest, Silo or machine behind it onto the belt. Made at the Machine Bench.","beltLift":"Belt Lift","beltLiftDescription":"Carries items up a block: belt into its side, put a belt or machine on top. Stack them to go higher. Made at the Machine Bench.","beltDrop":"Belt Drop","beltDropDescription":"Carries items down a block: belt into its side, put a belt or machine under it. Stack them to go lower. Made at the Machine Bench.","beltTunnel":"Belt Tunnel","beltTunnelDescription":"Carries items under up to 4 blocks, so belt lines can cross. Place one where items go in. Place another up to 5 blocks ahead, facing the same way: items come out there. Made at the Machine Bench.","storageSilo":"Storage Silo","storageSiloDescription":"Holds up to 4,096 of one item. Belt items in or tap it with a stack to store it; tap it with an empty hand to take a stack. Made at the Machine Bench.","chargeVault":"Charge Vault","chargeVaultDescription":"Lets your island store 8000 more power. Made at the Machine Bench.","steelBar":"Steel Bar","steelBarDescription":"Made in an Alloy Kiln. Used in Machine Hulls and the Core.","goldPlate":"Gold Plate","goldPlateDescription":"Pressed gold. Used in Logic Boards.","logicBoard":"Logic Board","logicBoardDescription":"Used in tier 3 machines and the Core. Made at the Parts Bench.","machineHull":"Machine Hull","machineHullDescription":"The frame of most machines, the Starframe and the Forge Hopper. Made at the Parts Bench.","rawVoltite":"Raw Voltite","rawVoltiteDescription":"Mined from Voltite Ore or a Voltite Deposit. Crush it into Voltite Dust. The Core\'s tier 4 needs these.","powerCoupler":"Power Coupler","powerCouplerDescription":"Tap a Crusher, Smelter or Alloy Kiln with it. That machine then runs twice as fast, on power instead of fuel. Made at the Parts Bench.","oreLens":"Ore Lens","oreLensDescription":"Tap with it in the Wilds to point to the nearest rare ore. Made at the Tool Bench.","homingBeacon":"Homing Beacon","homingBeaconDescription":"Use it in the Wilds to go home, then again within a minute to go back. Made at the Tool Bench.","pullCharm":"Pull Charm","pullCharmDescription":"Keep it in your hotbar to pull nearby drops to you. Made at the Tool Bench.","veinBreaker":"Vein Breaker","veinBreakerDescription":"Mines a whole vein of Wilds ore at once. Made at the Tool Bench.","voltiteDeposit":"Voltite Deposit","voltiteDepositDescription":"Never runs out. Mine it for Raw Voltite, or put a drill on top.","voltEngine":"Volt Engine","voltEngineDescription":"Burns Voltite Cells to make 100 power a second. Made at the Machine Bench.","deepDrill":"Deep Drill","deepDrillDescription":"Place it on a Deposit. Digs once a second, 4 times as fast as a Burner Drill. Runs on power. Made at the Machine Bench.","shatterMill":"Shatter Mill","shatterMillDescription":"Crushes each Raw ore into 3 Grit, once a second. Runs on power. Made at the Machine Bench.","skyTap":"Sky Tap","skyTapDescription":"Brings up Raw Voltite, Raw Gold and the odd Diamond from the Wilds. From Core tier 5 it can bring rarer items too. Needs open air under it. Runs on power. Made at the Machine Bench.","fastBelt":"Fast Belt","fastBeltDescription":"Carries items twice as fast as a Conveyor Belt. Made at the Machine Bench.","fastBeltUpgradeDescription":"Carries items twice as fast as a Conveyor Belt. Tap a Conveyor Belt with it to upgrade it. Made at the Machine Bench.","chargingPad":"Charging Pad","chargingPadDescription":"Tap it while holding your Sky Pack to charge the pack from island power. Made at the Machine Bench.","voltiteDust":"Voltite Dust","voltiteDustDescription":"Crushed Voltite. Made into Voltite Cells at the Parts Bench.","voltiteCell":"Voltite Cell","voltiteCellDescription":"Burn it in a Volt Engine, or carry it to refill your Sky Pack. Made at the Parts Bench.","skyPack":"Sky Pack","skyPackDescription":"Tap to boost up. 20 charges; Charging Pad or Voltite Cells refill it. Made at the Tool Bench.","duskMoss":"Dusk Moss","duskMossDescription":"A rare moss that grows on old ruin walls.","crystalVat":"Crystal Vat","crystalVatDescription":"Turns 24 Coal into a Diamond, or 12 Voltite Dust into a Moonstone. Uses lots of power: one Volt Engine per Vat. Made at the Machine Bench.","recycler":"Recycler","recyclerDescription":"Turns Machine Parts into random items, better ones later. Runs on power. Made at the Machine Bench.","cropHarvester":"Crop Harvester","cropHarvesterDescription":"Harvests the 3\xd73 wheat field behind it. Fertiliser doubles growth. Runs on power. Made at the Machine Bench.","starframe":"Starframe","starframeDescription":"Star-metal frames the Forge Hopper is built from. Made at the Parts Bench.","forgeHopper":"Forge Hopper","forgeHopperDescription":"Takes the Star Forge\'s orders, one at a time. Belt in the items each order asks for. Tap it to see what this order needs. Made at the Machine Bench.","cometOre":"Comet Ore","cometOreDescription":"Fell with a comet. Mine it for Comet Shards.","cometHeart":"Comet Heart","cometHeartDescription":"Break it with an Iron Pickaxe or better for a Comet Core: everyone within 24 blocks gets one.","starAlloy":"Star Alloy","starAlloyDescription":"The Starwright part. Made at the Parts Bench.","moonstoneDust":"Moonstone Dust","moonstoneDustDescription":"Crushed Moonstone. Goes into Star Alloy at the Parts Bench.","cometShard":"Comet Shard","cometShardDescription":"8 make a Comet Core at the Parts Bench.","cometCore":"Comet Core","cometCoreDescription":"The heart of a fallen comet. Each Starwright stage asks for some. Made at the Parts Bench.","starboreDrill":"Starbore Drill","starboreDrillDescription":"Breaks 3\xd73 in the Wilds, and whole ore veins. A vein of 8 or more may hold a Deposit Seed. Made at the Tool Bench.","coalDeposit":"Coal Deposit","coalDepositDescription":"Never runs out. Mine it for Coal, or put a Burner Drill on top.","ironDeposit":"Iron Deposit","ironDepositDescription":"Never runs out. Mine it for Raw Iron, or put a Burner Drill on top.","stoneDeposit":"Stone Deposit","stoneDepositDescription":"Never runs out. Mine it for Messy Stone, or put a Burner Drill on top.","copperDeposit":"Copper Deposit","copperDepositDescription":"Never runs out. Mine it for Raw Copper, or put a Burner Drill on top.","goldDeposit":"Gold Deposit","goldDepositDescription":"Never runs out. Mine it for Raw Gold, or put a Burner Drill on top.","homesteadCore":"Homestead Core","homesteadCoreDescription":"The heart of your island. Bring it what it needs to grow your island.","dropPad":"Drop Pad","dropPadDescription":"Step on it to drop down to the Wilds.","copperOre":"Copper Ore","copperOreDescription":"Found in the Wilds, in outcrops on the ground and underground.","burnerDrill":"Burner Drill","burnerDrillDescription":"Place it on a Deposit. On Coal it fuels itself; anywhere else, give it fuel. What it digs comes out of its front. Made at the Machine Bench.","crusher":"Crusher","crusherDescription":"Crushes each Raw ore into 2 Grit, for twice the bars. Also turns Messy Stone or Gravel into Sand. Needs fuel. Made at the Machine Bench.","smelter":"Smelter","smelterDescription":"Smelts each Raw ore or Grit into a bar, and Sand into Glass. Needs fuel. Made at the Machine Bench.","rawCopper":"Raw Copper","rawCopperDescription":"Smelt or crush me.","copperBar":"Copper Bar","copperBarDescription":"Used in wiring and machines.","ironGrit":"Iron Grit","ironGritDescription":"Crushed iron. Smelts into 1 Iron Bar.","goldGrit":"Gold Grit","goldGritDescription":"Crushed gold. Smelts into 1 Gold Bar.","copperGrit":"Copper Grit","copperGritDescription":"Crushed copper. Smelts into 1 Copper Bar.","charcoal":"Charcoal","charcoalDescription":"Fuel made by smelting logs.","recallBeacon":"Recall Beacon","recallBeaconDescription":"Use it to go home to your island. Made at the Tool Bench.","machineBench":"Machine Bench","machineBenchDescription":"Makes everything you place in your factory: machines, belts and more. Made at the Workbench.","partsBench":"Parts Bench","partsBenchDescription":"Makes parts that go into other things, like Motors. The Assembler can make these by itself. Made at the Workbench.","toolBench":"Tool Bench","toolBenchDescription":"Makes things you carry. Most cost 400 island power to make. Made at the Workbench.","coreTier2":"Core Tier 2","coreTier2Description":"Reach Core tier 2 to make this.","coreTier3":"Core Tier 3","coreTier3Description":"Reach Core tier 3 to make this.","coreTier4":"Core Tier 4","coreTier4Description":"Reach Core tier 4 to make this.","coreTier5":"Core Tier 5","coreTier5Description":"Reach Core tier 5 to make this.","coreTier6":"Starwright Stage 1","coreTier6Description":"Reach Starwright stage 1 to make this.","coreTier7":"Starwright Stage 2","coreTier7Description":"Reach Starwright stage 2 to make this.","coreTier8":"Starwright Stage 3","coreTier8Description":"Reach Starwright stage 3 to make this.","coreTier9":"Starwright Stage 4","coreTier9Description":"Reach Starwright stage 4 to make this.","coreTier10":"Starwright Stage 5","coreTier10Description":"Reach Starwright stage 5 to make this.","arcCaster":"Arc Caster","arcCasterDescription":"Tap to fire an arc at a creature up to 20 blocks away. Each shot uses 25 of your island\'s power. Made at the Tool Bench.","voltplateHelmet":"Voltplate Helmet","voltplateHelmetDescription":"Armour. In the Wilds: see in the dark. Made at the Tool Bench.","voltplateChestplate":"Voltplate Chestplate","voltplateChestplateDescription":"Armour. In the Wilds: a Barrier that soaks up hits and refills from your island\'s power. Made at the Tool Bench.","voltplateGauntlets":"Voltplate Gauntlets","voltplateGauntletsDescription":"Armour. Your Arc Caster fires faster. Made at the Tool Bench.","voltplateLeggings":"Voltplate Leggings","voltplateLeggingsDescription":"Armour. In the Wilds: move faster. Made at the Tool Bench.","voltplateBoots":"Voltplate Boots","voltplateBootsDescription":"Armour. In the Wilds: jump higher. Made at the Tool Bench.","uraniumOre":"Uranium Ore","uraniumOreDescription":"Deep Wilds ore (Y -78 to -98). Mine with an Iron Pickaxe or better.","pureUraniumOre":"Pure Uranium Ore","pureUraniumOreDescription":"A rich vein of uranium: nine times the Raw Uranium. Mine with an Iron Pickaxe or better.","uraniumBlock":"Uranium Block","uraniumBlockDescription":"Nine Uranium Pellets packed into a glowing block. Made at the Workbench.","copperBlock":"Copper Block","copperBlockDescription":"Nine Copper Bars packed into a block. Made at the Workbench.","voltiteBlock":"Voltite Block","voltiteBlockDescription":"Nine Voltite Dust packed into a glowing block. Made at the Workbench.","uraniumDeposit":"Uranium Deposit","uraniumDepositDescription":"Dense ore: 15 Raw Uranium a minute under any drill. Never runs out.","skySpring":"Sky Spring","skySpringDescription":"An old spring. Nothing draws from it now.","atomicBench":"Atomic Bench","atomicBenchDescription":"Makes the blocks reactors and Batteries are built from; you build your first Battery at Atomic 2. Made at the Workbench.","pump":"Pump","pumpDescription":"Retired: break it for a Condenser.","condenser":"Condenser","condenserDescription":"Turns power into water, out of its front only: pipe it to the machines, Tanks and Water Ports that need it. On a reactor\'s water line it runs without power. A Coupler in its socket speeds it up.","fluidPipe":"Fluid Pipe","fluidPipeDescription":"Carries water from a Condenser, or Cryo Coolant from a Coolant Mixer\'s front, to what it touches. Made at the Machine Bench.","waterPipe":"Water Pipe","coolantPipe":"Coolant Pipe","centrifuge":"Centrifuge","centrifugeDescription":"Spins Uranium Grit into Uranium Pellets, and Spent Pellets into Plutonium Pellets, with piped water. Pellets come out the front. Made at the Machine Bench.","synthesizer":"Synthesizer","synthesizerDescription":"Grows plants from Biomass and piped water. Made at the Machine Bench.","mobFarm":"Mob Farm","mobFarmDescription":"Farms the drops of the caged mob or Spawner Block in it, on power. Made at the Machine Bench.","fluidTank":"Fluid Tank","fluidTankDescription":"Stores water for the pipes it joins. Optional: Condensers hold a little themselves. Made at the Machine Bench.","reactorController":"Reactor Controller","reactorControllerDescription":"No longer used: a reactor starts from a Reactor Frame.","reactorFrame":"Reactor Frame","reactorFrameDescription":"The edges of a reactor\'s shell. Place one on open ground to start a reactor, then build what its ghost shows; the Frame along its bottom shows its status lights. Made at the Atomic Bench.","reactorCasing":"Reactor Casing","reactorCasingDescription":"No longer used: a reactor\'s walls are Reactor Glass.","reactorGlass":"Reactor Glass","reactorGlassDescription":"A window in a reactor wall. Made at the Atomic Bench.","reactorPort":"Reactor Port","reactorPortDescription":"Fuel in, water in or waste out: place it in a reactor\'s wall, roof or floor and it takes the job the reactor lacks. The Wrench switches it. Made at the Atomic Bench.","fuelRod":"Fuel Rod","fuelRodDescription":"Inside a reactor, burns Pellets for heat: each Fuel Rod or Graphite Block beside it makes it hotter. Made at the Atomic Bench.","graphiteBlock":"Graphite Block","graphiteBlockDescription":"Inside a reactor, makes the Fuel Rods next to it burn hotter. Made at the Atomic Bench.","coolantChannel":"Coolant Channel","coolantChannelDescription":"Inside a reactor, cools the Fuel Rods it touches. Needs water. Made at the Atomic Bench.","reactorSlag":"Reactor Debris","reactorSlagDescription":"A Reactor Frame or Reactor Glass block a meltdown wrecked. Mine it, then put the block back.","atomicBomb":"Atomic Bomb","atomicBombDescription":"Place it in the Wilds and run: 30 s later it clears land 64 blocks around. Ores survive. Made at the Atomic Bench.","novaBomb":"Nova Bomb","novaBombDescription":"The Atomic Bomb, twice as wide: 30 s after you place it in the Wilds, it clears land 128 blocks around. Made at the Atomic Bench.","batteryController":"Battery Controller","batteryControllerDescription":"No longer used: a Battery is Battery Cells alone.","batteryCasing":"Battery Casing","batteryCasingDescription":"No longer used: a Battery is Battery Cells alone.","batteryCell":"Battery Cell","batteryCellDescription":"Fill a box 2 to 12 a side with them to build a Battery that stores your island\'s spare power; bigger boxes store more per cell. Made at the Atomic Bench.","collider":"Collider","colliderDescription":"Lasers aimed at it turn Star Alloy and Glow Dust into Nova Matter, which comes out of its base\'s front. Made at the Machine Bench.","laser":"Laser","laserDescription":"Place up to 4 round a Collider, level with its top and with a 2-block gap. Each one makes Nova Matter faster. Uses 5,000 power a second while firing. Made at the Machine Bench.","wirelessTerminal":"Wireless Terminal","wirelessTerminalDescription":"See everything in your island\'s Silos and take it out in one place. Made at the Machine Bench.","denseSilo":"Dense Silo","denseSiloDescription":"Holds 131,072 of one item. Tap a Storage Silo with it to upgrade it, keeping what it holds. Made at the Machine Bench.","expressBelt":"Express Belt","expressBeltDescription":"12 items a second, 3\xd7 a Conveyor Belt. Tap a belt with it to upgrade it. Made at the Machine Bench.","fastLoader":"Fast Loader","fastLoaderDescription":"A Belt Loader that keeps up with Express Belts: 12 a second. Made at the Machine Bench.","uraniumGlass":"Uranium Glass","uraniumGlassDescription":"Glass that glows green. Made at the Machine Bench.","glowLamp":"Glow Lamp","glowLampDescription":"A bright lamp. Made at the Machine Bench.","scaffolding":"Scaffolding","scaffoldingDescription":"A light iron frame you can walk into. Hold jump inside it to climb, crouch to hold on.","novaTrophy":"Nova Trophy","novaTrophyDescription":"For reaching the end of the Atomic Age. Place it where visitors can see it.","atomicSpire":"Atomic Spire","atomicSpireDescription":"Your Core\'s spire, grown at an Atomic tier.","isotopeCometOre":"Isotope Comet Ore","isotopeCometOreDescription":"Green comet rock: mine it for Comet Shards. Raw Uranium comes from its Heart.","isotopeCometHeart":"Isotope Comet Heart","isotopeCometHeartDescription":"Break it with an Iron Pickaxe or better for a Comet Core, Raw Uranium and, from your own comet, a Deposit Seed (Uranium).","rawUranium":"Raw Uranium","rawUraniumDescription":"Crush it into Uranium Grit.","uraniumGrit":"Uranium Grit","uraniumGritDescription":"Spin it into Uranium Pellets in a Centrifuge.","uraniumPellet":"Uranium Pellet","uraniumPelletDescription":"Reactor fuel. Made in a Centrifuge.","plutoniumPellet":"Plutonium Pellet","plutoniumPelletDescription":"Spun from Spent Pellets in a Centrifuge.","spentPellet":"Spent Pellet","spentPelletDescription":"What a reactor leaves of its fuel. Spin it into Plutonium or crush it into Glow Dust.","glowDust":"Glow Dust","glowDustDescription":"Crushed from Spent Pellets.","biomass":"Biomass","biomassDescription":"Crushed from plants or mob drops. A Smelter makes Fertiliser of it, a Synthesizer plants, a Coolant Mixer Cryo Coolant.","graphite":"Graphite","graphiteDescription":"Pressed from Coal. Made into Graphite Blocks.","containmentPlate":"Containment Plate","containmentPlateDescription":"The plate reactor and Battery parts are made from. Made at the Parts Bench or by an Assembler.","heatExchanger":"Heat Exchanger","heatExchangerDescription":"A part for Condensers and Coolant Channels. Made at the Parts Bench or by an Assembler.","focusLens":"Focus Lens","focusLensDescription":"A part for Lasers and the Collider. Made at the Parts Bench or by an Assembler.","novaMatter":"Nova Matter","novaMatterDescription":"Made in a Collider. Used for Nova gear.","depositSeedUranium":"Deposit Seed (Uranium)","depositSeedUraniumDescription":"Plant it on your island to grow a Uranium Deposit.","reactorBlueprint":"Reactor Blueprint","reactorBlueprintDescription":"Tap a built reactor to copy its layout, then an unbuilt one to show it. Made at the Atomic Bench.","wrench":"Wrench","wrenchDescription":"Right-click or tap a belt or machine to turn it, or a Reactor Port to switch it. Crouch as you do to pick it up with what\'s inside. Made at the Tool Bench.","advancedCoupler":"Advanced Coupler","advancedCouplerDescription":"Tap a Smelter, Alloy Kiln or Condenser with it: 4\xd7 speed on power, no fuel. Made at the Parts Bench or by an Assembler.","novaCoupler":"Nova Coupler","novaCouplerDescription":"Tap a Smelter, Alloy Kiln or Condenser with it: 8\xd7 speed. Made at the Parts Bench or by an Assembler.","mobCage":"Mob Cage","mobCageDescription":"Tap a Pig, Cow, Sheep, Deer or Stag in the Wilds to cage it for a Mob Farm. Made at the Tool Bench.","cagedPig":"Caged Pig","cagedCow":"Caged Cow","cagedSheep":"Caged Sheep","cagedDeer":"Caged Deer","cagedStag":"Caged Stag","cagedMobDescription":"Put it in a Mob Farm to farm its drops.","coreTier11":"Atomic 1","coreTier11Description":"Reach Atomic 1 to make this.","coreTier12":"Atomic 2","coreTier12Description":"Reach Atomic 2 to make this.","coreTier13":"Atomic 3","coreTier13Description":"Reach Atomic 3 to make this.","coreTier14":"Atomic 4","coreTier14Description":"Reach Atomic 4 to make this.","coreTier15":"Atomic 5","coreTier15Description":"Reach Atomic 5 to make this.","jetChestplate":"Jetpack","jetChestplateDescription":"Wear it, then hold jump to fly for up to 90 s. No armour. Charges from your island\'s power. Made at the Tool Bench.","novaJetChestplate":"Nova Jetpack","novaJetChestplateDescription":"A Jetpack with a Nova Chestplate\'s armour and Barrier: hold jump to fly for up to 90 s. Charges from your island\'s power. Made at the Tool Bench.","novaHelmet":"Nova Helmet","novaHelmetDescription":"Armour 15. In the Wilds: night vision, and the Ore Lens recharges in 5 s. Made at the Tool Bench.","novaChestplate":"Nova Chestplate","novaChestplateDescription":"Armour 27. In the Wilds: a Barrier of 150 or more that refills from your island\'s power. Made at the Tool Bench.","novaGauntlets":"Nova Gauntlets","novaGauntletsDescription":"Armour 13. Your Arc Caster and Nova Blade fire faster. Made at the Tool Bench.","novaLeggings":"Nova Leggings","novaLeggingsDescription":"Armour 21. In the Wilds: move much faster. Made at the Tool Bench.","novaBoots":"Nova Boots","novaBootsDescription":"Armour 12. In the Wilds: jump much higher. Made at the Tool Bench.","novaBlade":"Nova Blade","novaBladeDescription":"Swing to sweep the creatures in front of you. Sweeps that hit use island power. Made at the Tool Bench.","novaMultitool":"Nova Multitool","novaMultitoolDescription":"Mines stone, wood and dirt faster than any pickaxe. In the Wilds it also breaks 3\xd73 and whole ore veins. Made at the Tool Bench.","pocketTerminal":"Pocket Terminal","pocketTerminalDescription":"Tap it anywhere to take from your island\'s Silos. Made at the Tool Bench.","coolantMixer":"Coolant Mixer","coolantMixerDescription":"Mixes water and Biomass into Cryo Coolant: pipe water into its sides, belt Biomass in or tap it holding some, and Cryo comes out its front. Made at the Machine Bench.","cometBeacon":"Comet Beacon","cometBeaconDescription":"Tap it in the Wilds to call down an Isotope Comet guarded by Irradiated Draugr. Keep it on you: it\'s used when the comet lands.","novaWrench":"Nova Wrench","novaWrenchDescription":"Does all a Wrench does. Crouch and right-click or tap a belt to pick up its whole run. Made at the Tool Bench.","woodBlade":"Wood Blade","woodGuard":"Wood Guard","woodHandle":"Wood Handle","stoneBlade":"Stone Blade","stoneGuard":"Stone Guard","stoneHandle":"Stone Handle","ironBlade":"Iron Blade","ironGuard":"Iron Guard","ironHandle":"Iron Handle","goldBlade":"Gold Blade","goldGuard":"Gold Guard","goldHandle":"Gold Handle","diamondBlade":"Diamond Blade","diamondGuard":"Diamond Guard","diamondHandle":"Diamond Handle","moonstoneBlade":"Moonstone Blade","moonstoneGuard":"Moonstone Guard","moonstoneHandle":"Moonstone Handle","magmasteelBlade":"Magmasteel Blade","magmasteelGuard":"Magmasteel Guard","magmasteelHandle":"Magmasteel Handle","sanguineBlade":"Sanguine Blade","sanguineGuard":"Sanguine Guard","sanguineHandle":"Sanguine Handle","astralBlade":"Astral Blade","astralGuard":"Astral Guard","astralHandle":"Astral Handle","swordBladeDescription":"A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword.","swordGuardDescription":"A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword.","swordHandleDescription":"A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword.","forgeFragmentDescription":"Dropped by Lord Vulcan. Crafted into sword parts at a Workbench.","moonstoneSword":"Moonstone Sword","magmawardFuel":"Magmaward Fuel","magmawardFuelDescription":"Keeps Magmaward armour burning. A full set worn burns one to keep each lick of lava off you.","woodPickaxe":"Wood Pickaxe","stonePickaxe":"Stone Pickaxe","ironPickaxe":"Iron Pickaxe","goldPickaxe":"Gold Pickaxe","diamondPickaxe":"Diamond Pickaxe","moonstonePickaxe":"Moonstone Pickaxe","woodAxe":"Wood Axe","stoneAxe":"Stone Axe","ironAxe":"Iron Axe","goldAxe":"Gold Axe","diamondAxe":"Diamond Axe","moonstoneAxe":"Moonstone Axe","woodSpade":"Wood Spade","stoneSpade":"Stone Spade","ironSpade":"Iron Spade","goldSpade":"Gold Spade","diamondSpade":"Diamond Spade","woodSword":"Wood Sword","stoneSword":"Stone Sword","ironSword":"Iron Sword","goldSword":"Gold Sword","diamondSword":"Diamond Sword","woodHoe":"Wood Hoe","stoneHoe":"Stone Hoe","ironHoe":"Iron Hoe","goldHoe":"Gold Hoe","diamondHoe":"Diamond Hoe","woodHelmet":"Wood Helmet","ironHelmet":"Iron Helmet","goldHelmet":"Gold Helmet","diamondHelmet":"Diamond Helmet","woodChestplate":"Wood Chestplate","ironChestplate":"Iron Chestplate","goldChestplate":"Gold Chestplate","diamondChestplate":"Diamond Chestplate","woodLeggings":"Wood Leggings","ironLeggings":"Iron Leggings","goldLeggings":"Gold Leggings","diamondLeggings":"Diamond Leggings","woodBoots":"Wood Boots","ironBoots":"Iron Boots","goldBoots":"Gold Boots","diamondBoots":"Diamond Boots","woodGauntlets":"Wood Gauntlets","ironGauntlets":"Iron Gauntlets","goldGauntlets":"Gold Gauntlets","diamondGauntlets":"Diamond Gauntlets","whiteWoodHelmet":"White Wood Helmet","orangeWoodHelmet":"Orange Wood Helmet","magentaWoodHelmet":"Magenta Wood Helmet","lightBlueWoodHelmet":"Light Blue Wood Helmet","yellowWoodHelmet":"Yellow Wood Helmet","limeWoodHelmet":"Lime Wood Helmet","pinkWoodHelmet":"Pink Wood Helmet","grayWoodHelmet":"Gray Wood Helmet","lightGrayWoodHelmet":"Light Gray Wood Helmet","cyanWoodHelmet":"Cyan Wood Helmet","purpleWoodHelmet":"Purple Wood Helmet","blueWoodHelmet":"Blue Wood Helmet","brownWoodHelmet":"Brown Wood Helmet","greenWoodHelmet":"Green Wood Helmet","redWoodHelmet":"Red Wood Helmet","blackWoodHelmet":"Black Wood Helmet","whiteWoodChestplate":"White Wood Chestplate","orangeWoodChestplate":"Orange Wood Chestplate","magentaWoodChestplate":"Magenta Wood Chestplate","lightBlueWoodChestplate":"Light Blue Wood Chestplate","yellowWoodChestplate":"Yellow Wood Chestplate","limeWoodChestplate":"Lime Wood Chestplate","pinkWoodChestplate":"Pink Wood Chestplate","grayWoodChestplate":"Gray Wood Chestplate","lightGrayWoodChestplate":"Light Gray Wood Chestplate","cyanWoodChestplate":"Cyan Wood Chestplate","purpleWoodChestplate":"Purple Wood Chestplate","blueWoodChestplate":"Blue Wood Chestplate","brownWoodChestplate":"Brown Wood Chestplate","greenWoodChestplate":"Green Wood Chestplate","redWoodChestplate":"Red Wood Chestplate","blackWoodChestplate":"Black Wood Chestplate","whiteWoodLeggings":"White Wood Leggings","orangeWoodLeggings":"Orange Wood Leggings","magentaWoodLeggings":"Magenta Wood Leggings","lightBlueWoodLeggings":"Light Blue Wood Leggings","yellowWoodLeggings":"Yellow Wood Leggings","limeWoodLeggings":"Lime Wood Leggings","pinkWoodLeggings":"Pink Wood Leggings","grayWoodLeggings":"Gray Wood Leggings","lightGrayWoodLeggings":"Light Gray Wood Leggings","cyanWoodLeggings":"Cyan Wood Leggings","purpleWoodLeggings":"Purple Wood Leggings","blueWoodLeggings":"Blue Wood Leggings","brownWoodLeggings":"Brown Wood Leggings","greenWoodLeggings":"Green Wood Leggings","redWoodLeggings":"Red Wood Leggings","blackWoodLeggings":"Black Wood Leggings","whiteWoodBoots":"White Wood Boots","orangeWoodBoots":"Orange Wood Boots","magentaWoodBoots":"Magenta Wood Boots","lightBlueWoodBoots":"Light Blue Wood Boots","yellowWoodBoots":"Yellow Wood Boots","limeWoodBoots":"Lime Wood Boots","pinkWoodBoots":"Pink Wood Boots","grayWoodBoots":"Gray Wood Boots","lightGrayWoodBoots":"Light Gray Wood Boots","cyanWoodBoots":"Cyan Wood Boots","purpleWoodBoots":"Purple Wood Boots","blueWoodBoots":"Blue Wood Boots","brownWoodBoots":"Brown Wood Boots","greenWoodBoots":"Green Wood Boots","redWoodBoots":"Red Wood Boots","blackWoodBoots":"Black Wood Boots","whiteWoodGauntlets":"White Wood Gauntlets","orangeWoodGauntlets":"Orange Wood Gauntlets","magentaWoodGauntlets":"Magenta Wood Gauntlets","lightBlueWoodGauntlets":"Light Blue Wood Gauntlets","yellowWoodGauntlets":"Yellow Wood Gauntlets","limeWoodGauntlets":"Lime Wood Gauntlets","pinkWoodGauntlets":"Pink Wood Gauntlets","grayWoodGauntlets":"Gray Wood Gauntlets","lightGrayWoodGauntlets":"Light Gray Wood Gauntlets","cyanWoodGauntlets":"Cyan Wood Gauntlets","purpleWoodGauntlets":"Purple Wood Gauntlets","blueWoodGauntlets":"Blue Wood Gauntlets","brownWoodGauntlets":"Brown Wood Gauntlets","greenWoodGauntlets":"Green Wood Gauntlets","redWoodGauntlets":"Red Wood Gauntlets","blackWoodGauntlets":"Black Wood Gauntlets","shears":"Shears","stick":"Stick","coal":"Coal","ironBar":"Iron Bar","goldBar":"Gold Bar","diamond":"Diamond","moonstone":"Moonstone","bowl":"Bowl","bowlOfCranberries":"Bowl Of Cranberries","mushroomSoup":"Mushroom Soup","cotton":"Cotton","bucket":"Bucket","waterBucket":"Water Bucket","stillWaterBucket":"Still Water Bucket","stillWaterBucketDescription":"Water that never flows, for builds.","placedWater":"Flowing Water","boat":"Boat","snowball":"Snowball","pebble":"Pebble","reinforcedPebble":"Reinforced Pebble","ball":"Ball","reinforcedBall":"Reinforced Ball","moonstoneOrb":"Moonstone Orb","fireball":"Fireball","iceball":"Iceball","woodBow":"Wood Bow","stoneBow":"Stone Bow","ironBow":"Iron Bow","goldBow":"Gold Bow","diamondBow":"Diamond Bow","woodCrossbow":"Wood Crossbow","stoneCrossbow":"Stone Crossbow","ironCrossbow":"Iron Crossbow","goldCrossbow":"Gold Crossbow","diamondCrossbow":"Diamond Crossbow","woodCrossbowCharged":"Wood Crossbow Charged","stoneCrossbowCharged":"Stone Crossbow Charged","ironCrossbowCharged":"Iron Crossbow Charged","goldCrossbowCharged":"Gold Crossbow Charged","diamondCrossbowCharged":"Diamond Crossbow Charged","arrow":"Arrow","compass":"Compass","bread":"Bread","bowlOfRice":"Bowl of Rice","apple":"Apple","plum":"Plum","coconut":"Coconut","crackedCoconut":"Cracked Coconut","pear":"Pear","watermelonSlice":"Watermelon Slice","goldWatermelonSlice":"Gold Watermelon Slice","melonSlice":"Melon Slice","goldMelonSlice":"Gold Melon Slice","pumpkinPie":"Pumpkin Pie","nameTag":"Name Tag","book":"Book","emptyBottle":"Empty Bottle","waterBottle":"Water Bottle","slownessPotion":"Slowness Potion","slownessPotionII":"Slowness Potion II","splashSlownessPotion":"Splash Slowness Potion","splashSlownessPotionII":"Splash Slowness Potion II","arrowOfSlowness":"Arrow of Slowness","poisonPotion":"Poison Potion","poisonPotionII":"Poison Potion II","splashPoisonPotion":"Splash Poison Potion","splashPoisonPotionII":"Splash Poison Potion II","arrowOfPoison":"Arrow of Poison","weaknessPotion":"Weakness Potion","weaknessPotionII":"Weakness Potion II","splashWeaknessPotion":"Splash Weakness Potion","splashWeaknessPotionII":"Splash Weakness Potion II","arrowOfWeakness":"Arrow of Weakness","instantDamagePotion":"Instant Damage Potion","instantDamagePotionII":"Instant Damage Potion II","splashInstantDamagePotion":"Splash Instant Damage Potion","splashInstantDamagePotionII":"Splash Instant Damage Potion II","arrowOfInstantDamage":"Arrow of Instant Damage","milkPotion":"Milk Potion","arrowOfMilk":"Arrow of Milk","speedPotion":"Speed Potion","speedPotionII":"Speed Potion II","splashSpeedPotion":"Splash Speed Potion","splashSpeedPotionII":"Splash Speed Potion II","arrowOfSpeed":"Arrow of Speed","defensePotion":"Defense Potion","defensePotionII":"Defense Potion II","splashDefensePotion":"Splash Defense Potion","splashDefensePotionII":"Splash Defense Potion II","arrowOfDefense":"Arrow of Defense","strengthPotion":"Strength Potion","strengthPotionII":"Strength Potion II","splashStrengthPotion":"Splash Strength Potion","splashStrengthPotionII":"Splash Strength Potion II","arrowOfStrength":"Arrow of Strength","invisibilityPotion":"Invisibility Potion","splashInvisibilityPotion":"Splash Invisibility Potion","arrowOfInvisibility":"Arrow of Invisibility","jumpPotion":"Jump Potion","jumpPotionII":"Jump Potion II","splashJumpPotion":"Splash Jump Potion","splashJumpPotionII":"Splash Jump Potion II","arrowOfJumping":"Arrow of Jumping","knockbackPotion":"Knockback Potion","splashKnockbackPotion":"Splash Knockback Potion","splashKnockbackPotionII":"Splash Knockback Potion II","arrowOfKnockback":"Arrow of Knockback","regenerationPotion":"Regeneration Potion","regenerationPotionII":"Regeneration Potion II","splashRegenerationPotion":"Splash Regeneration Potion","splashRegenerationPotionII":"Splash Regeneration Potion II","arrowOfRegeneration":"Arrow of Regeneration","instantHealingPotion":"Instant Healing Potion","instantHealingPotionII":"Instant Healing Potion II","splashInstantHealingPotion":"Splash Instant Healing Potion","splashInstantHealingPotionII":"Splash Instant Healing Potion II","arrowOfInstantHealing":"Arrow of Instant Healing","hastePotion":"Haste Potion","hastePotionII":"Haste Potion II","splashHastePotion":"Splash Haste Potion","splashHastePotionII":"Splash Haste Potion II","arrowOfHaste":"Arrow of Haste","dirt":"Dirt","messyDirt":"Messy Dirt","grassBlock":"Grass Block","sand":"Sand","clay":"Clay","gravel":"Gravel","snow":"Snow","mapleLog":"Maple Log","pineLog":"Pine Log","plumLog":"Plum Log","cedarLog":"Cedar Log","aspenLog":"Aspen Log","elmLog":"Elm Log","mapleWoodPlanks":"Maple Wood Planks","aspenWoodPlanks":"Aspen Wood Planks","plumWoodPlanks":"Plum Wood Planks","elmWoodPlanks":"Elm Wood Planks","pineWoodPlanks":"Pine Wood Planks","cedarWoodPlanks":"Cedar Wood Planks","barklessMapleLog":"Barkless Maple Log","barklessAspenLog":"Barkless Aspen Log","barklessPlumLog":"Barkless Plum Log","barklessElmLog":"Barkless Elm Log","barklessPineLog":"Barkless Pine Log","barklessCedarLog":"Barkless Cedar Log","stone":"Stone","messyStone":"Messy Stone","smoothStone":"Smooth Stone","diorite":"Diorite","smoothDiorite":"Smooth Diorite","andesite":"Andesite","smoothAndesite":"Smooth Andesite","granite":"Granite","smoothGranite":"Smooth Granite","sandstone":"Sandstone","yellowstone":"Yellowstone","coalOre":"Coal Ore","ironOre":"Iron Ore","goldOre":"Gold Ore","lapisLazuliOre":"Lapis Lazuli Ore","emeraldOre":"Emerald Ore","diamondOre":"Diamond Ore","blockOfCoal":"Block of Coal","blockOfIron":"Block of Iron","blockOfGold":"Block of Gold","blockOfLapisLazuli":"Block of Lapis Lazuli","blockOfEmerald":"Block of Emerald","whiteWool":"White Wool","orangeWool":"Orange Wool","magentaWool":"Magenta Wool","lightBlueWool":"Light Blue Wool","yellowWool":"Yellow Wool","limeWool":"Lime Wool","pinkWool":"Pink Wool","grayWool":"Gray Wool","lightGrayWool":"Light Gray Wool","cyanWool":"Cyan Wool","purpleWool":"Purple Wool","blueWool":"Blue Wool","brownWool":"Brown Wool","greenWool":"Green Wool","redWool":"Red Wool","blackWool":"Black Wool","bakedClay":"Baked Clay","whiteBakedClay":"White Baked Clay","orangeBakedClay":"Orange Baked Clay","magentaBakedClay":"Magenta Baked Clay","lightBlueBakedClay":"Light Blue Baked Clay","yellowBakedClay":"Yellow Baked Clay","limeBakedClay":"Lime Baked Clay","pinkBakedClay":"Pink Baked Clay","grayBakedClay":"Gray Baked Clay","lightGrayBakedClay":"Light Gray Baked Clay","cyanBakedClay":"Cyan Baked Clay","purpleBakedClay":"Purple Baked Clay","blueBakedClay":"Blue Baked Clay","brownBakedClay":"Brown Baked Clay","greenBakedClay":"Green Baked Clay","redBakedClay":"Red Baked Clay","blackBakedClay":"Black Baked Clay","grayConcrete":"Gray Concrete","lightGrayConcrete":"Light Gray Concrete","blackConcrete":"Black Concrete","blueConcrete":"Blue Concrete","brownConcrete":"Brown Concrete","cyanConcrete":"Cyan Concrete","lightBlueConcrete":"Light Blue Concrete","limeConcrete":"Lime Concrete","magentaConcrete":"Magenta Concrete","orangeConcrete":"Orange Concrete","pinkConcrete":"Pink Concrete","purpleConcrete":"Purple Concrete","redConcrete":"Red Concrete","whiteConcrete":"White Concrete","greenConcrete":"Green Concrete","yellowConcrete":"Yellow Concrete","pineLeaves":"Pine Leaves","aspenLeaves":"Aspen Leaves","mapleLeaves":"Maple Leaves","elmLeaves":"Elm Leaves","watermelon":"Watermelon","glass":"Glass","blackGlass":"Black Glass","blueGlass":"Blue Glass","brownGlass":"Brown Glass","cyanGlass":"Cyan Glass","grayGlass":"Gray Glass","lightGrayGlass":"Light Gray Glass","greenGlass":"Green Glass","lightBlueGlass":"Light Blue Glass","limeGlass":"Lime Glass","magentaGlass":"Magenta Glass","orangeGlass":"Orange Glass","pinkGlass":"Pink Glass","purpleGlass":"Purple Glass","redGlass":"Red Glass","whiteGlass":"White Glass","yellowGlass":"Yellow Glass","water":"Water","bricks":"Bricks","stoneBricks":"Stone Bricks","darkRedBrick":"Dark Red Brick","darkRedStone":"Dark Red Stone","blockOfQuartz":"Block of Quartz","chiseledBlockOfQuartz":"Chiseled Block of Quartz","engravedStone":"Engraved Stone","mossyStoneBricks":"Mossy Stone Bricks","crackedStoneBricks":"Cracked Stone Bricks","smoothSandstone":"Smooth Sandstone","engravedSandstone":"Engraved Sandstone","ice":"Ice","obsidian":"Obsidian","hayBale":"Hay Bale","sponge":"Sponge","beacon":"Beacon","goldenDecoration":"Golden Decoration","moonstoneExplosive":"Moonstone Explosive","bedrock":"Bedrock","smoothDoubleStoneSlab":"Smooth Double Stone Slab","cactus":"Cactus","grass":"Grass","dandelion":"Dandelion","poppy":"Poppy","redTulip":"Red Tulip","pinkTulip":"Pink Tulip","whiteTulip":"White Tulip","orangeTulip":"Orange Tulip","daisy":"Daisy","bluebell":"Bluebell","forget-Me-Not":"Forget-me-not","allium":"Allium","azureBluet":"Azure Bluet","lilyOfTheValley":"Lily of the Valley","witherRose":"Wither Rose","furnace":"Furnace","workbench":"Workbench","blockOfDiamond":"Block of Diamond","mapleDoor":"Maple Door","mapleTrapdoor":"Maple Trapdoor","aspenSapling":"Aspen Sapling","mapleSapling":"Maple Sapling","elmSapling":"Elm Sapling","plumSapling":"Plum Sapling","pineSapling":"Pine Sapling","cedarSapling":"Cedar Sapling","chest":"Chest","protector":"Protector","fatCactus":"Fat Cactus","dryFatCactus":"Dry Fat Cactus","ladder":"Maple Ladder","vines":"Vines","ironLadder":"Iron Ladder","whitePlanks":"White Planks","orangePlanks":"Orange Planks","magentaPlanks":"Magenta Planks","lightBluePlanks":"Light Blue Planks","yellowPlanks":"Yellow Planks","limePlanks":"Lime Planks","pinkPlanks":"Pink Planks","grayPlanks":"Gray Planks","lightGrayPlanks":"Light Gray Planks","cyanPlanks":"Cyan Planks","purplePlanks":"Purple Planks","bluePlanks":"Blue Planks","brownPlanks":"Brown Planks","greenPlanks":"Green Planks","redPlanks":"Red Planks","blackPlanks":"Black Planks","artisanBench":"Artisan Bench","whiteCeramic":"White Ceramic","orangeCeramic":"Orange Ceramic","magentaCeramic":"Magenta Ceramic","lightBlueCeramic":"Light Blue Ceramic","yellowCeramic":"Yellow Ceramic","limeCeramic":"Lime Ceramic","pinkCeramic":"Pink Ceramic","grayCeramic":"Gray Ceramic","lightGrayCeramic":"Light Gray Ceramic","cyanCeramic":"Cyan Ceramic","purpleCeramic":"Purple Ceramic","blueCeramic":"Blue Ceramic","brownCeramic":"Brown Ceramic","greenCeramic":"Green Ceramic","redCeramic":"Red Ceramic","blackCeramic":"Black Ceramic","wheatSeeds":"Wheat Seeds","wheat":"Wheat","tilledSoil":"Tilled Soil","breadBlock":"Bread Block","mossyMessyStone":"Mossy Messy Stone","whiteBed":"White Bed","orangeBed":"Orange Bed","magentaBed":"Magenta Bed","lightBlueBed":"Light Blue Bed","yellowBed":"Yellow Bed","limeBed":"Lime Bed","pinkBed":"Pink Bed","grayBed":"Gray Bed","lightGrayBed":"Light Gray Bed","cyanBed":"Cyan Bed","purpleBed":"Purple Bed","blueBed":"Blue Bed","brownBed":"Brown Bed","greenBed":"Green Bed","redBed":"Red Bed","blackBed":"Black Bed","appleBlock":"Apple Block","moonstoneOre":"Moonstone Ore","moonstoneChest":"Moonstone Chest","blockOfMoonstone":"Block of Moonstone","magma":"Magma","uselessSoil":"Useless Soil","markedSandstone":"Marked Sandstone","redSandstone":"Red Sandstone","smoothRedSandstone":"Smooth Red Sandstone","engravedRedSandstone":"Engraved Red Sandstone","markedRedSandstone":"Marked Red Sandstone","greenStone":"Green Stone","greenBricks":"Green Bricks","darkGreenBricks":"Dark Green Bricks","sandstoneBricks":"Sandstone Bricks","engravedDiorite":"Engraved Diorite","dioriteBricks":"Diorite Bricks","engravedAndesite":"Engraved Andesite","andesiteBricks":"Andesite Bricks","engravedGranite":"Engraved Granite","graniteBricks":"Granite Bricks","iceBricks":"Ice Bricks","plumLeaves":"Plum Leaves","cedarLeaves":"Cedar Leaves","palmLeaves":"Palm Leaves","palmLog":"Palm Log","palmWoodPlanks":"Palm Wood Planks","palmSapling":"Palm Sapling","pineDoor":"Pine Door","plumDoor":"Plum Door","cedarDoor":"Cedar Door","aspenDoor":"Aspen Door","elmDoor":"Elm Door","palmDoor":"Palm Door","pineTrapdoor":"Pine Trapdoor","plumTrapdoor":"Plum Trapdoor","cedarTrapdoor":"Cedar Trapdoor","aspenTrapdoor":"Aspen Trapdoor","elmTrapdoor":"Elm Trapdoor","palmTrapdoor":"Palm Trapdoor","redSand":"Red Sand","redSandstoneBricks":"Red Sandstone Bricks","rockyDirt":"Rocky Dirt","autumnMapleLeaves":"Autumn Maple Leaves","fallenMapleLeaves":"Fallen Maple Leaves","mapleSlab":"Maple Slab","pineSlab":"Pine Slab","plumSlab":"Plum Slab","cedarSlab":"Cedar Slab","aspenSlab":"Aspen Slab","elmSlab":"Elm Slab","palmSlab":"Palm Slab","dirtSlab":"Dirt Slab","grassSlab":"Grass Slab","messyStoneSlab":"Messy Stone Slab","stoneSlab":"Stone Slab","smoothStoneSlab":"Smooth Stone Slab","engravedStoneSlab":"Engraved Stone Slab","stoneBricksSlab":"Stone Bricks Slab","mossyStoneSlab":"Mossy Stone Slab","mossyStoneBricksSlab":"Mossy Stone Bricks Slab","andesiteSlab":"Andesite Slab","smoothAndesiteSlab":"Smooth Andesite Slab","engravedAndesiteSlab":"Engraved Andesite Slab","andesiteBricksSlab":"Andesite Bricks Slab","dioriteSlab":"Diorite Slab","smoothDioriteSlab":"Smooth Diorite Slab","engravedDioriteSlab":"Engraved Diorite Slab","dioriteBricksSlab":"Diorite Bricks Slab","graniteSlab":"Granite Slab","smoothGraniteSlab":"Smooth Granite Slab","engravedGraniteSlab":"Engraved Granite Slab","graniteBricksSlab":"Granite Bricks Slab","sandstoneSlab":"Sandstone Slab","smoothSandstoneSlab":"Smooth Sandstone Slab","engravedSandstoneSlab":"Engraved Sandstone Slab","markedSandstoneSlab":"Marked Sandstone Slab","sandstoneBricksSlab":"Sandstone Bricks Slab","redSandstoneSlab":"Red Sandstone Slab","smoothRedSandstoneSlab":"Smooth Red Sandstone Slab","engravedRedSandstoneSlab":"Engraved Red Sandstone Slab","markedRedSandstoneSlab":"Marked Red Sandstone Slab","redSandstoneBricksSlab":"Red Sandstone Bricks Slab","bricksSlab":"Bricks Slab","iceBricksSlab":"Ice Bricks Slab","plumBlock":"Plum Block","coconutBlock":"Coconut Block","pearLog":"Pear Log","pearWoodPlanks":"Pear Wood Planks","pearLeaves":"Pear Leaves","pearDoor":"Pear Door","pearTrapdoor":"Pear Trapdoor","pearSapling":"Pear Sapling","pearSlab":"Pear Slab","pearBlock":"Pear Block","compressedMessyStone":"Compressed Messy Stone","extraCompressedMessyStone":"Extra Compressed Messy Stone","superCompressedMessyStone":"Super Compressed Messy Stone","hyperCompressedMessyStone":"Hyper Compressed Messy Stone","ultraCompressedMessyStone":"Ultra Compressed Messy Stone","megaCompressedMessyStone":"Mega Compressed Messy Stone","board":"Board","net":"Net","cobweb":"Cobweb","brownMushroomBlock":"Brown Mushroom Block","redMushroomBlock":"Red Mushroom Block","mushroomStem":"Mushroom Stem","fireballBlock":"Fireball Block","iceballBlock":"Iceball Block","watermelonSeeds":"Watermelon Seeds","pumpkinSeeds":"Pumpkin Seeds","pumpkin":"Pumpkin","carvedPumpkin":"Carved Pumpkin","jackO\'Lantern":"Jack o\'Lantern","melonSeeds":"Melon Seeds","melon":"Melon","ironWatermelon":"Iron Watermelon","patternedBlackGlass":"Patterned Black Glass","patternedBlueGlass":"Patterned Blue Glass","patternedBrownGlass":"Patterned Brown Glass","patternedCyanGlass":"Patterned Cyan Glass","patternedGrayGlass":"Patterned Gray Glass","patternedLightGrayGlass":"Patterned Light Gray Glass","patternedGreenGlass":"Patterned Green Glass","patternedLightBlueGlass":"Patterned Light Blue Glass","patternedLimeGlass":"Patterned Lime Glass","patternedMagentaGlass":"Patterned Magenta Glass","patternedOrangeGlass":"Patterned Orange Glass","patternedPinkGlass":"Patterned Pink Glass","patternedPurpleGlass":"Patterned Purple Glass","patternedRedGlass":"Patterned Red Glass","patternedWhiteGlass":"Patterned White Glass","patternedYellowGlass":"Patterned Yellow Glass","potionTable":"Cauldron","pineLadder":"Pine Ladder","plumLadder":"Plum Ladder","cedarLadder":"Cedar Ladder","aspenLadder":"Aspen Ladder","elmLadder":"Elm Ladder","palmLadder":"Palm Ladder","pearLadder":"Pear Ladder","blackCarpet":"Black Carpet","blueCarpet":"Blue Carpet","brownCarpet":"Brown Carpet","cyanCarpet":"Cyan Carpet","grayCarpet":"Gray Carpet","lightGrayCarpet":"Light Gray Carpet","greenCarpet":"Green Carpet","lightBlueCarpet":"Light Blue Carpet","limeCarpet":"Lime Carpet","magentaCarpet":"Magenta Carpet","orangeCarpet":"Orange Carpet","pinkCarpet":"Pink Carpet","purpleCarpet":"Purple Carpet","redCarpet":"Red Carpet","whiteCarpet":"White Carpet","yellowCarpet":"Yellow Carpet","bookshelf":"Bookshelf","mailbox":"Mailbox","rice":"Rice","cranberries":"Cranberries","redMushroom":"Red Mushroom","brownMushroom":"Brown Mushroom","cottonSeeds":"Cotton Seeds","tribeProtector":"Tribe Protector","tallGrass":"Tall Grass","attachedWatermelonStem":"Attached Watermelon Stem","attachedPumpkinStem":"Attached Pumpking Stem","attachedMelonStem":"Attached Melon Stem","pickaxeDescription":"Mines stone","moonstonePickaxeDescription":"Stones drop their exact block","axeDescription":"Chops wood","spadeDescription":"Digs dirt","swordDescription":"Does damage","hoeDescription":"Cuts leaves and tills soil","stickDescription":"Deals increased knockback","bowlOfCranberriesDescription":"Eat to restore health","throwableItemDescription":"Throw at players to do damage","ballDescription":"A bouncy ball.\\nDoes wood actually bounce this much? idk","reinforcedBallDescription":"Flies further than a normal ball","moonstoneOrbDescription":"Throw to teleport to the landing location","fireballDescription":"Launch fireball for BOOM","iceballDescription":"Freezes players on explosion","bowDescription":"Shoots arrows","compassDescription":"Points to (0, 0, 0)","foodDescription":"Eat to restore health","plumDescription":"Temporarily gain increased damage","coconutDescription":"Throw on the ground to break into a cracked coconut","crackedCoconutDescription":"Temporarily gain increased speed","pearDescription":"Temporarily receive reduced damage","watermelonSliceDescription":"Eat to get a jump boost","melonSliceDescription":"Eat to become invisible","pumpkinPieDescription":"Temporarily gain increased damage","nameTagDescription":"Rename items","bookDescription":"Write down your thoughts...","emptyBottleDescription":"This has potential...","waterBottleDescription":"Mmm room temp water","slownessPotionDescription":"Slows you down","splashSlownessPotionDescription":"Slow other players down","poisonPotionDescription":"Drink me...","splashPoisonPotionDescription":"Poison anyone who stands in your way!","weaknessPotionDescription":"Makes you take more damage when attacked","splashWeaknessPotionDescription":"Make others take more damage when attacked","instantDamagePotionDescription":"Instantly damage yourself","splashInstantDamagePotionDescription":"Deal instant damage to other players","milkPotionDescription":"Removes all potion effects","speedPotionDescription":"Gotta go fast","splashSpeedPotionDescription":"Launch speed buffs at your friends (or enemies?)","defensePotionDescription":"Temporarily receive reduced damage","splashDefensePotionDescription":"Launch defense buffs at your friends (or enemies?)","strengthPotionDescription":"Temporarily gain increased damage","splashStrengthPotionDescription":"Launch attack buffs at your friends (or enemies?)","invisibilityPotionDescription":"Temporarily become invisible","splashInvisibilityPotionDescription":"Launch invisibility buffs at your friends (or enemies?)","jumpPotionDescription":"Temporarily jump higher","splashJumpPotionDescription":"Launch jump boosts at your friends (or enemies?)","knockbackPotionDescription":"Applies force","splashKnockbackPotionDescription":"Force people to leave you alone!","regenerationPotionDescription":"Temporarily increases health regeneration","splashRegenerationPotionDescription":"Increase health regen of your friends (or enemies?)","instantHealingPotionDescription":"Temporarily increases health regeneration","splashInstantHealingPotionDescription":"Increase health regen of your friends (or enemies?)","hastePotionDescription":"Temporarily increases mining speed","splashHastePotionDescription":"Increase mining speed of your friends (or enemies?)","coalOreDescription":"Decorative. Obtained using Moonstone Pickaxe","diamondOreDescription":"Decorative. Obtained using Moonstone Pickaxe","moonstoneExplosiveDescription":"Goes boom!","furnaceDescription":"Turn ores into crafting items","workbenchDescription":"Create advanced items","protectorDescription":"Prevents other players from changing blocks and opening chests in the placed chunk","artisanBenchDescription":"Create decorative blocks","wheatSeedsDescription":"Plant to grow wheat","moonstoneOreDescription":"Decorative. Obtained using Moonstone Pickaxe","moonstoneChestDescription":"Access the same items from any moonstone chest","netDescription":"Slows players inside","cobwebDescription":"Slows players inside","watermelonSeedsDescription":"Plant a stem that grows watermelons","pumpkinSeedsDescription":"Plant a stem that grows pumpkins","melonSeedsDescription":"Plant a stem that grows melons","potionTableDescription":"Make tasty potions!","mailboxDescription":"Let other players leave you notes","riceDescription":"Plant to grow rice","cranberriesDescription":"Plant to grow a cranberry bush","cottonSeedsDescription":"Plant to grow a cotton plant","tribeProtectorDescription":"Prevents other tribes from changing blocks and opening chests in the placed chunk","emptyBookshelfDescription":"Empty bookshelf","splashMilkPotion":"Splash Milk Potion","woodHangGlider":"Wood Hang Glider","ironHangGlider":"Iron Hang Glider","goldHangGlider":"Gold Hang Glider","diamondHangGlider":"Diamond Hang Glider","goldCoin":"Gold Coin","barklessPalmLog":"Barkless Palm Log","barklessPearLog":"Barkless Pear Log","rpg":"RPG","superRpg":"Super RPG","rpgDescription":"Fire rocket for BOOM","superRpgDescription":"Fire rocket for massive BOOM","whiteConcreteSlab":"White Concrete Slab","orangeConcreteSlab":"Orange Concrete Slab","magentaConcreteSlab":"Magenta Concrete Slab","lightBlueConcreteSlab":"Light Blue Concrete Slab","yellowConcreteSlab":"Yellow Concrete Slab","limeConcreteSlab":"Lime Concrete Slab","pinkConcreteSlab":"Pink Concrete Slab","grayConcreteSlab":"Gray Concrete Slab","lightGrayConcreteSlab":"Light Gray Concrete Slab","cyanConcreteSlab":"Cyan Concrete Slab","purpleConcreteSlab":"Purple Concrete Slab","blueConcreteSlab":"Blue Concrete Slab","brownConcreteSlab":"Brown Concrete Slab","greenConcreteSlab":"Green Concrete Slab","redConcreteSlab":"Red Concrete Slab","blackConcreteSlab":"Black Concrete Slab","grenadeLauncher":"Grenade Launcher","grenadeLauncherDescription":"Use bouncing grenades to cause explosions","barklessCherryLog":"Barkless Cherry Log","cherryWoodPlanks":"Cherry Wood Planks","cherryLog":"Cherry Log","cherryLeaves":"Cherry Leaves","fallenCherryLeaves":"Fallen Cherry Leaves","cherryDoor":"Cherry Door","cherryTrapdoor":"Cherry Trapdoor","cherrySapling":"Cherry Sapling","cherrySlab":"Cherry Slab","cherryLadder":"Cherry Ladder","cherryBlock":"Cherry Block","cherry":"Cherry","cherryDescription":"Temporarily increases health regeneration","bouncyBomb":"Bouncy Bomb","bouncyBombDescription":"BOUNCE \'n\' BOOM","updraft":"Updraft","updraftDescription":"Dash upwards!","snowdash":"Snowdash","snowdashDescription":"Dash forwards!","floorCreator":"Floor Creator","floorCreatorDescription":"Create a floor of gold underneath you!","chaosPotion":"Chaos Potion","chaosPotionDescription":"Gives one random positive and negative effect.","moonstoneRemoteExplosive":"Moonstone Remote Explosive","moonstoneRemoteExplosiveDescription":"Throw an explosive and detonate it from afar!","moonstoneRemote":"Moonstone Remote","moonstoneRemoteDescription":"Detonate your bomb from afar!","spikesDescription":"Walk over these to receive damage. Trap your enemies with ease!","woodSpikes":"Wood Spikes","stoneSpikes":"Stone Spikes","ironSpikes":"Iron Spikes","goldSpikes":"Gold Spikes","diamondSpikes":"Diamond Spikes","killSpikes":"Kill Spikes","killSpikesDescription":"Megaspikes. Players who touch these will instantly die!","corn":"Corn","cornBlock":"Corn Block","cornDescription":"Eat to gain a shield","cornSeeds":"Corn Seeds","cornSeedsDescription":"Plant to grow corn","shieldPotion":"Shield Potion","shieldPotionII":"Shield Potion II","shieldPotionDescription":"Gives you a shield","splashShieldPotion":"Splash Shield Potion","splashShieldPotionII":"Splash Shield Potion II","splashShieldPotionDescription":"Gives other players a shield","arrowOfShield":"Arrow of Shield","iceBridge":"Ice Bridge","iceBridgeDescription":"Create a bridge of melting ice","redBalloon":"Red Balloon","yellowBalloon":"Yellow Balloon","whiteBalloon":"White Balloon","purpleBalloon":"Purple Balloon","pinkBalloon":"Pink Balloon","orangeBalloon":"Orange Balloon","magentaBalloon":"Magenta Balloon","limeBalloon":"Lime Balloon","lightGrayBalloon":"Light Gray Balloon","lightBlueBalloon":"Light Blue Balloon","greenBalloon":"Green Balloon","cyanBalloon":"Cyan Balloon","brownBalloon":"Brown Balloon","blueBalloon":"Blue Balloon","blackBalloon":"Black Balloon","cornbread":"Cornbread","cornbreadDescription":"Eat to regain health and gain shield","balloonDescription":"Go up high and fall down slowly","redPopupTower":"Red Popup Tower","yellowPopupTower":"Yellow Popup Tower","whitePopupTower":"White Popup Tower","purplePopupTower":"Purple Popup Tower","pinkPopupTower":"Pink Popup Tower","orangePopupTower":"Orange Popup Tower","magentaPopupTower":"Magenta Popup Tower","limePopupTower":"Lime Popup Tower","lightGrayPopupTower":"Light Gray Popup Tower","lightBluePopupTower":"Light Blue Popup Tower","greenPopupTower":"Green Popup Tower","grayPopupTower":"Gray Popup Tower","cyanPopupTower":"Cyan Popup Tower","brownPopupTower":"Brown Popup Tower","bluePopupTower":"Blue Popup Tower","blackPopupTower":"Black Popup Tower","popupTowerDescription":"Pop up a tower to defend yourself","rawPorkchop":"Raw Porkchop","cookedPorkchop":"Cooked Porkchop","rawFoodDescription":"Cook and eat to gain health (or eat RAW for a nasty surprise...)","yellowPaintballGun":"Yellow Paintball Gun","whitePaintballGun":"White Paintball Gun","redPaintballGun":"Red Paintball Gun","purplePaintballGun":"Purple Paintball Gun","pinkPaintballGun":"Pink Paintball Gun","orangePaintballGun":"Orange Paintball Gun","magentaPaintballGun":"Magenta Paintball Gun","limePaintballGun":"Lime Paintball Gun","lightGrayPaintballGun":"Light Gray Paintball Gun","lightBluePaintballGun":"Light Blue Paintball Gun","greenPaintballGun":"Green Paintball Gun","grayPaintballGun":"Gray Paintball Gun","cyanPaintballGun":"Cyan Paintball Gun","brownPaintballGun":"Brown Paintball Gun","bluePaintballGun":"Blue Paintball Gun","blackPaintballGun":"Black Paintball Gun","rawBeef":"Raw Beef","steak":"Steak","yellowPaintBow":"Yellow Paint Bow","whitePaintBow":"White Paint Bow","redPaintBow":"Red Paint Bow","purplePaintBow":"Purple Paint Bow","pinkPaintBow":"Pink Paint Bow","orangePaintBow":"Orange Paint Bow","magentaPaintBow":"Magenta Paint Bow","limePaintBow":"Lime Paint Bow","lightGrayPaintBow":"Light Gray Paint Bow","lightBluePaintBow":"Light Blue Paint Bow","greenPaintBow":"Green Paint Bow","grayPaintBow":"Gray Paint Bow","cyanPaintBow":"Cyan Paint Bow","brownPaintBow":"Brown Paint Bow","bluePaintBow":"Blue Paint Bow","blackPaintBow":"Black Paint Bow","yellowHeavyPaintballGun":"Yellow Heavy Paintball Gun","whiteHeavyPaintballGun":"White Heavy Paintball Gun","redHeavyPaintballGun":"Red Heavy Paintball Gun","purpleHeavyPaintballGun":"Purple Heavy Paintball Gun","pinkHeavyPaintballGun":"Pink Heavy Paintball Gun","orangeHeavyPaintballGun":"Orange Heavy Paintball Gun","magentaHeavyPaintballGun":"Magenta Heavy Paintball Gun","limeHeavyPaintballGun":"Lime Heavy Paintball Gun","lightGrayHeavyPaintballGun":"Light Gray Heavy Paintball Gun","lightBlueHeavyPaintballGun":"Light Blue Heavy Paintball Gun","greenHeavyPaintballGun":"Green Heavy Paintball Gun","grayHeavyPaintballGun":"Gray Heavy Paintball Gun","cyanHeavyPaintballGun":"Cyan Heavy Paintball Gun","brownHeavyPaintballGun":"Brown Heavy Paintball Gun","blueHeavyPaintballGun":"Blue Heavy Paintball Gun","blackHeavyPaintballGun":"Black Heavy Paintball Gun","yellowPaintballExplosive":"Yellow Paintball Explosive","whitePaintballExplosive":"White Paintball Explosive","redPaintballExplosive":"Red Paintball Explosive","purplePaintballExplosive":"Purple Paintball Explosive","pinkPaintballExplosive":"Pink Paintball Explosive","orangePaintballExplosive":"Orange Paintball Explosive","magentaPaintballExplosive":"Magenta Paintball Explosive","limePaintballExplosive":"Lime Paintball Explosive","lightGrayPaintballExplosive":"Light Gray Paintball Explosive","lightBluePaintballExplosive":"Light Blue Paintball Explosive","greenPaintballExplosive":"Green Paintball Explosive","grayPaintballExplosive":"Gray Paintball Explosive","cyanPaintballExplosive":"Cyan Paintball Explosive","brownPaintballExplosive":"Brown Paintball Explosive","bluePaintballExplosive":"Blue Paintball Explosive","blackPaintballExplosive":"Black Paintball Explosive","yellowSeekingPaintballExplosive":"Yellow Seeking Paintball Explosive","whiteSeekingPaintballExplosive":"White Seeking Paintball Explosive","redSeekingPaintballExplosive":"Red Seeking Paintball Explosive","purpleSeekingPaintballExplosive":"Purple Seeking Paintball Explosive","pinkSeekingPaintballExplosive":"Pink Seeking Paintball Explosive","orangeSeekingPaintballExplosive":"Orange Seeking Paintball Explosive","magentaSeekingPaintballExplosive":"Magenta Seeking Paintball Explosive","limeSeekingPaintballExplosive":"Lime Seeking Paintball Explosive","lightGraySeekingPaintballExplosive":"Light Gray Seeking Paintball Explosive","lightBlueSeekingPaintballExplosive":"Light Blue Seeking Paintball Explosive","greenSeekingPaintballExplosive":"Green Seeking Paintball Explosive","graySeekingPaintballExplosive":"Gray Seeking Paintball Explosive","cyanSeekingPaintballExplosive":"Cyan Seeking Paintball Explosive","brownSeekingPaintballExplosive":"Brown Seeking Paintball Explosive","blueSeekingPaintballExplosive":"Blue Seeking Paintball Explosive","blackSeekingPaintballExplosive":"Black Seeking Paintball Explosive","yellowQuickPaintballExplosive":"Yellow Quick Paintball Explosive","whiteQuickPaintballExplosive":"White Quick Paintball Explosive","redQuickPaintballExplosive":"Red Quick Paintball Explosive","purpleQuickPaintballExplosive":"Purple Quick Paintball Explosive","pinkQuickPaintballExplosive":"Pink Quick Paintball Explosive","orangeQuickPaintballExplosive":"Orange Quick Paintball Explosive","magentaQuickPaintballExplosive":"Magenta Quick Paintball Explosive","limeQuickPaintballExplosive":"Lime Quick Paintball Explosive","lightGrayQuickPaintballExplosive":"Light Gray Quick Paintball Explosive","lightBlueQuickPaintballExplosive":"Light Blue Quick Paintball Explosive","greenQuickPaintballExplosive":"Green Quick Paintball Explosive","grayQuickPaintballExplosive":"Gray Quick Paintball Explosive","cyanQuickPaintballExplosive":"Cyan Quick Paintball Explosive","brownQuickPaintballExplosive":"Brown Quick Paintball Explosive","blueQuickPaintballExplosive":"Blue Quick Paintball Explosive","blackQuickPaintballExplosive":"Black Quick Paintball Explosive","yellowStickPaintballExplosive":"Yellow Stick Paintball Explosive","whiteStickPaintballExplosive":"White Stick Paintball Explosive","redStickPaintballExplosive":"Red Stick Paintball Explosive","purpleStickPaintballExplosive":"Purple Stick Paintball Explosive","pinkStickPaintballExplosive":"Pink Stick Paintball Explosive","orangeStickPaintballExplosive":"Orange Stick Paintball Explosive","magentaStickPaintballExplosive":"Magenta Stick Paintball Explosive","limeStickPaintballExplosive":"Lime Stick Paintball Explosive","lightGrayStickPaintballExplosive":"Light Gray Stick Paintball Explosive","lightBlueStickPaintballExplosive":"Light Blue Stick Paintball Explosive","greenStickPaintballExplosive":"Green Stick Paintball Explosive","grayStickPaintballExplosive":"Gray Stick Paintball Explosive","cyanStickPaintballExplosive":"Cyan Stick Paintball Explosive","brownStickPaintballExplosive":"Brown Stick Paintball Explosive","blueStickPaintballExplosive":"Blue Stick Paintball Explosive","blackStickPaintballExplosive":"Black Stick Paintball Explosive","pigSpawnOrb":"Pig Spawn Orb","cowSpawnOrb":"Cow Spawn Orb","pigSpawnOrbDescription":"Throw to spawn a Pig at the landing location","cowSpawnOrbDescription":"Throw to spawn a Cow at the landing location","rawMutton":"Raw Mutton","cookedMutton":"Cooked Mutton","sheepSpawnOrb":"Sheep Spawn Orb","sheepSpawnOrbDescription":"Throw to spawn a Sheep at the landing location","moonstoneAxeDescription":"Cuts down entire tree trunks","timedSpikeBomb":"Timed Spike Bomb","timedSpikeBombDescription":"Plant the Spike on the given sites.","lava":"Lava","lavaBucket":"Lava Bucket","stillLavaBucket":"Still Lava Bucket","stillLavaBucketDescription":"Lava that never flows, for builds.","placedLava":"Flowing Lava","obsidianBoat":"Obsidian Boat","obsidianBoatDescription":"Use me to sail in Lava!","fatBrownMushroom":"Fat Brown Mushroom","fatRedMushroom":"Fat Red Mushroom","fatMushroomDescription":"A bouncy block.\\nDo mushrooms actually bounce this much? idk","chiliPepperBlock":"Chili Pepper Block","chiliPepperSeeds":"Chili Pepper Seeds","chiliPepperSeedsDescription":"Plant to grow chili peppers","chiliPepper":"Chili Pepper","chiliPepperDescription":"Eat to gain heat resistance","heatResistancePotion":"Heat Resistance Potion","heatResistancePotionDescription":"Gives you heat resistance","splashHeatResistancePotion":"Splash Heat Resistance Potion","splashHeatResistancePotionDescription":"Gives other players heat resistance","arrowOfHeatResistance":"Arrow of Heat Resistance","codeBlock":"Code Block","toxinBall":"Toxin Ball","toxinBallDescription":"Shoot at players to poison them!","moonstoneFragment":"Moonstone Fragment","moonstoneFragmentDescription":"Combine using a workbench to get moonstone","caveGolemSpawnOrb":"Cave Golem Spawn Orb","caveGolemSpawnOrbDescription":"Throw to spawn a Cave Golem at the landing location","yellowSpawnBlock":"Spawn Block (Yellow)","whiteSpawnBlock":"Spawn Block (White)","redSpawnBlock":"Spawn Block (Red)","purpleSpawnBlock":"Spawn Block (Purple)","pinkSpawnBlock":"Spawn Block (Pink)","orangeSpawnBlock":"Spawn Block (Orange)","magentaSpawnBlock":"Spawn Block (Magenta)","limeSpawnBlock":"Spawn Block (Lime)","lightGraySpawnBlock":"Spawn Block (Light Gray)","lightBlueSpawnBlock":"Spawn Block (Light Blue)","greenSpawnBlock":"Spawn Block (Green)","graySpawnBlock":"Spawn Block (Gray)","cyanSpawnBlock":"Spawn Block (Cyan)","brownSpawnBlock":"Spawn Block (Brown)","blueSpawnBlock":"Spawn Block (Blue)","blackSpawnBlock":"Spawn Block (Black)","spawnBlockDescription":"Sets spawn point when exporting map for custom lobby.","checkpointBlock":"Checkpoint Block","checkpointBlockDescription":"Stand on to set as respawn point or use when exporting custom maps.","wizardShopSpawnBlock":"Wizard Shop Spawn Block","wizardShopSpawnBlockDescription":"Sets wizard shop when exporting map for custom lobby. Sets location for Item Shop in Bedwars maps.","traderShopSpawnBlock":"Trader Shop Spawn Block","traderShopSpawnBlockDescription":"Sets trader shop when exporting map for custom lobby. Sets location for Upgrades Shop in Bedwars maps.","redGeneratorSpawnBlock":"Red Generator Spawn Block","blueGeneratorSpawnBlock":"Blue Generator Spawn Block","limeGeneratorSpawnBlock":"Lime Generator Spawn Block","yellowGeneratorSpawnBlock":"Yellow Generator Spawn Block","cyanGeneratorSpawnBlock":"Cyan Generator Spawn Block","whiteGeneratorSpawnBlock":"White Generator Spawn Block","pinkGeneratorSpawnBlock":"Pink Generator Spawn Block","grayGeneratorSpawnBlock":"Gray Generator Spawn Block","teamGeneratorSpawnBlockDescription":"Spawn Block for Coal and Iron Bars when exporting for custom Bedwars maps.","diamondGeneratorSpawnBlock":"Diamond Generator Spawn Block","moonstoneGeneratorSpawnBlock":"Moonstone Generator Spawn Block","oreGeneratorSpawnBlock":"Ore Generator Spawn Block","diamondGeneratorSpawnBlockDescription":"Spawn Block for Diamond Generator when exporting for custom Bedwars maps.","moonstoneGeneratorSpawnBlockDescription":"Spawn Block for Moonstone Generator when exporting for custom Bedwars maps.","oreGeneratorSpawnBlockDescription":"Spawn Block for Ore Generator when exporting for custom Bedwars maps.","customLobbyBlock":"Custom Lobby Block","customLobbyBlockDescription":"Set special blocks for exporting map for custom lobbies","redGoalBlock":"Goal Block (Red)","blueGoalBlock":"Goal Block (Blue)","goalBlockDescription":"Goal Blocks when exporting for custom Bridge maps.","finishBlock":"Finish Block","finishBlockDescription":"The end goal when exporting for custom Rocket Obby maps","dropLocationBlock":"Drop Location Block","dropLocationBlockDescription":"The location for loot drops when exporting for custom Rocket Spleef maps","obbyDeathBlock":"Obby Death Block","obbyDeathBlockDescription":"For marking death zones when exporting for custom Rocket Obby maps","obbyAbsorbBlock":"Obby Absorb Block","obbyAbsorbBlockDescription":"For marking areas where rockets are absorbed when exporting for custom Rocket Obby maps","obbyAbsorbDeathBlock":"Obby Absorb Death Block","obbyAbsorbDeathBlockDescription":"For marking areas where rockets are absorbed and are death zones when exporting for custom Rocket Obby maps","ironFragment":"Iron Fragment","ironFragmentDescription":"Combine using a workbench to get iron","goldFragment":"Gold Fragment","goldFragmentDescription":"Combine using a workbench to get gold","rottenFlesh":"Rotten Flesh","rottenFleshDescription":"Eat for a nasty surprise...","draugrZombieSpawnOrb":"Draugr Zombie Spawn Orb","draugrZombieSpawnOrbDescription":"Throw to spawn a Draugr Zombie at the landing location","draugrSkeletonSpawnOrb":"Draugr Skeleton Spawn Orb","draugrSkeletonSpawnOrbDescription":"Throw to spawn a Draugr Skeleton at the landing location","bone":"Bone","boneMeal":"Bone Meal","boneMealDescription":"Use on tree saplings and crops to instantly grow them","boneBlock":"Bone Block","pigMobSpawnerBlock":"Pig Spawner Block","cowMobSpawnerBlock":"Cow Spawner Block","sheepMobSpawnerBlock":"Sheep Spawner Block","caveGolemMobSpawnerBlock":"Cave Golem Spawner Block","draugrZombieMobSpawnerBlock":"Draugr Zombie Spawner Block","draugrSkeletonMobSpawnerBlock":"Draugr Skeleton Spawner Block","pigMobSpawnerBlockDescription":"Place to automatically spawn Pigs","cowMobSpawnerBlockDescription":"Place to automatically spawn Cows","sheepMobSpawnerBlockDescription":"Place to automatically spawn Sheep","caveGolemMobSpawnerBlockDescription":"Place to automatically spawn Cave Golems","draugrZombieMobSpawnerBlockDescription":"Place to automatically spawn Draugr Zombies","draugrSkeletonMobSpawnerBlockDescription":"Place to automatically spawn Draugr Skeletons","shadowRose":"Shadow Rose","frostGolemSpawnOrb":"Frost Golem Spawn Orb","frostZombieSpawnOrb":"Frost Zombie Spawn Orb","frostSkeletonSpawnOrb":"Frost Skeleton Spawn Orb","draugrKnightSpawnOrb":"Draugr Knight Spawn Orb","frostGolemSpawnOrbDescription":"Throw to spawn a Frost Golem at the landing location","frostZombieSpawnOrbDescription":"Throw to spawn a Frost Zombie at the landing location","frostSkeletonSpawnOrbDescription":"Throw to spawn a Frost Skeleton at the landing location","draugrKnightSpawnOrbDescription":"Throw to spawn a Draugr Knight at the landing location","frostGolemMobSpawnerBlock":"Frost Golem Spawner Block","frostZombieMobSpawnerBlock":"Frost Zombie Spawner Block","frostSkeletonMobSpawnerBlock":"Frost Skeleton Spawner Block","draugrKnightMobSpawnerBlock":"Draugr Knight Spawner Block","frostGolemMobSpawnerBlockDescription":"Place to automatically spawn Frost Golems","frostZombieMobSpawnerBlockDescription":"Place to automatically spawn Frost Zombies","frostSkeletonMobSpawnerBlockDescription":"Place to automatically spawn Frost Skeletons","draugrKnightMobSpawnerBlockDescription":"Place to automatically spawn Draugr Knights","diamondFragment":"Diamond Fragment","diamondFragmentDescription":"Combine using a workbench to get diamond","snowyMessyStone":"Snowy Messy Stone","snowyStoneSlab":"Snowy Stone Slab","packedSnow":"Packed Snow","carvedMessyStone":"Carved Messy Stone","spectralGrass":"Spectral Grass","barklessSpectralLog":"Barkless Spectral Log","spectralWoodPlanks":"Spectral Wood Planks","spectralLeaves":"Spectral Leaves","spectralDoor":"Spectral Door","spectralTrapdoor":"Spectral Trapdoor","spectralSapling":"Spectral Sapling","spectralSlab":"Spectral Slab","spectralLadder":"Spectral Ladder","spectralLog":"Spectral Log","woodEnchantingTable":"Wood Enchanting Table","stoneEnchantingTable":"Stone Enchanting Table","ironEnchantingTable":"Iron Enchanting Table","goldEnchantingTable":"Gold Enchanting Table","diamondEnchantingTable":"Diamond Enchanting Table","enchantingTableDescription":"Power up your items with enchantments using this table!","wolfSpawnOrb":"Wolf Spawn Orb","bearSpawnOrb":"Bear Spawn Orb","deerSpawnOrb":"Deer Spawn Orb","stagSpawnOrb":"Stag Spawn Orb","goldWatermelonStagSpawnOrb":"Gold Watermelon Stag Spawn Orb","wolfMobSpawnerBlock":"Wolf Spawner Block","deerMobSpawnerBlock":"Deer Spawner Block","stagMobSpawnerBlock":"Stag Spawner Block","bearMobSpawnerBlock":"Bear Spawner Block","goldWatermelonStagMobSpawnerBlock":"Gold Watermelon Stag Spawner Block","pineGrassBlock":"Pine Grass Block","pineGrass":"Pine Grass","pineFern":"Pine Fern","fallenPineCone":"Fallen Pine Cone","pineConeBlock":"Pine Cone Block","boneAntlers":"Bone Antlers","antlersDescription":"Use to decorate your home and remind you of your conquest over nature...","goldAntlers":"Gold Antlers","fur":"Fur","furDescription":"Use me to craft special armour","rawVenison":"Raw Venison","cookedVenison":"Cooked Venison","wolfMobSpawnerBlockDescription":"Place to automatically spawn Wolves","bearMobSpawnerBlockDescription":"Place to automatically spawn Bears","deerMobSpawnerBlockDescription":"Place to automatically spawn Deer","stagMobSpawnerBlockDescription":"Place to automatically spawn Stags","goldWatermelonStagMobSpawnerBlockDescription":"Place to automatically spawn Gold Watermelon Stags","wolfSpawnOrbDescription":"Throw to spawn a Wolf at the landing location","bearSpawnOrbDescription":"Throw to spawn a Bear at the landing location","deerSpawnOrbDescription":"Throw to spawn a Deer at the landing location","stagSpawnOrbDescription":"Throw to spawn a Stag at the landing location","goldWatermelonStagSpawnOrbDescription":"Throw to spawn a Gold Watermelon Stag at the landing location","pineGrassSlab":"Pine Grass Slab","auraXpOrb":"Aura XP Orb","auraXpOrbDescription":"Consume to gain Aura Levels","auraXpPotion":"Aura XP Potion","auraXpPotionDescription":"Gives Aura XP to gain levels","auraXpPotionII":"Aura XP Potion II","splashAuraXpPotion":"Splash Aura XP Potion","splashAuraXpPotionDescription":"Give Aura XP to your friends (or enemies?)","splashAuraXpPotionII":"Splash Aura XP Potion II","arrowOfAuraXp":"Arrow of Aura XP","chalk":"Chalk","chalkDescription":"A decorative block found on riverbeds","colouredChalk":"{{colour}} Chalk","colouredChalkDescription":"A pastel {{colour}} decorative block","colouredChalkBricks":"{{colour}} Chalk Bricks","colouredChalkBricksDescription":"A pastel {{colour}} decorative block","colouredChalkSlab":"{{colour}} Chalk Slab","colouredChalkSlabDescription":"A pastel {{colour}} decorative block","colouredChalkBricksSlab":"{{colour}} Chalk Bricks Slab","colouredChalkBricksSlabDescription":"A pastel {{colour}} decorative block","golemPickaxe":"Golem Pickaxe","golemPickaxeDescription":"Sometimes drops special rewards when mining ores...","knightSword":"Knight Sword","knightSwordDescription":"Deals increased knockback","furChestplate":"Fur Chestplate","furChestplateDescription":"Reduces knockback when hit","spikedBoots":"Spiked Boots","spikedBootsDescription":"Deals stomp damage when falling on enemies and increases speed on snowy blocks","golemEye":"Golem Eye","golemEyeDescription":"Use me to craft special tools","knightHeart":"Knight Heart","knightHeartDescription":"Use me to craft special weapons and armour","salvagingTable":"Salvaging Table","salvagingTableDescription":"Get resources from tools+armour and turn raw resources into Aura","auraXpFragment":"Aura XP Fragment","auraXpFragmentDescription":"Consume to gain one Aura Level","rawIron":"Raw Iron","rawIronDescription":"Smelt me to get an Iron Bar","rawGold":"Raw Gold","rawGoldDescription":"Smelt me to get a Gold Bar","leafBed":"Leaf Bed","whiteStrongbed":"White Strongbed","orangeStrongbed":"Orange Strongbed","magentaStrongbed":"Magenta Strongbed","lightBlueStrongbed":"Light Blue Strongbed","yellowStrongbed":"Yellow Strongbed","limeStrongbed":"Lime Strongbed","pinkStrongbed":"Pink Strongbed","grayStrongbed":"Gray Strongbed","lightGrayStrongbed":"Light Gray Strongbed","cyanStrongbed":"Cyan Strongbed","purpleStrongbed":"Purple Strongbed","blueStrongbed":"Blue Strongbed","brownStrongbed":"Brown Strongbed","greenStrongbed":"Green Strongbed","redStrongbed":"Red Strongbed","blackStrongbed":"Black Strongbed","jungleLog":"Jungle Log","jungleWoodPlanks":"Jungle Wood Planks","barklessJungleLog":"Barkless Jungle Log","jungleLeaves":"Jungle Leaves","jungleSapling":"Jungle Sapling","jungleDoor":"Jungle Door","jungleTrapdoor":"Jungle Trapdoor","jungleSlab":"Jungle Slab","jungleLadder":"Jungle Ladder","jungleGrassBlock":"Jungle Grass Block","jungleGrassSlab":"Jungle Grass Slab","jungleTallGrass":"Jungle Tall Grass","catnip":"Catnip","mangoLog":"Mango Log","barklessMangoLog":"Barkless Mango Log","mangoWoodPlanks":"Mango Wood Planks","mangoLeaves":"Mango Leaves","mangoDoor":"Mango Door","mangoTrapdoor":"Mango Trapdoor","mangoSapling":"Mango Sapling","mangoSlab":"Mango Slab","mangoLadder":"Mango Ladder","mangoBlock":"Mango Block","bananaBlock":"Banana Block","bananaSeeds":"Banana Seeds","bananaSeedsDescription":"Plant to grow bananas","attachedBananaStem":"Attached Banana Stem","danglingRope":"Dangling Rope","ceilingClimbableDescription":"Climb me without needing a wall!","danglingVine":"Dangling Vine","banana":"Banana","bananaDescription":"Eat to get a second jump","mango":"Mango","mangoDescription":"Throw me to knock stuff back!","doubleJumpPotion":"Double Jump Potion","doubleJumpPotionDescription":"Gives you a second jump","splashDoubleJumpPotion":"Splash Double Jump Potion","splashDoubleJumpPotionDescription":"Launch attack buffs at your friends (or enemies?)","arrowOfDoubleJump":"Arrow of Double Jump","wildcatSpawnOrb":"Wildcat Spawn Orb","gorillaSpawnOrb":"Gorilla Spawn Orb","wildcatMobSpawnerBlock":"Wildcat Spawner Block","wildcatMobSpawnerBlockDescription":"Place to automatically spawn Wildcats","gorillaMobSpawnerBlock":"Gorilla Spawner Block","gorillaMobSpawnerBlockDescription":"Place to automatically spawn Gorillas","wildcatSpawnOrbDescription":"Throw to spawn a Wildcat at the landing location","gorillaSpawnOrbDescription":"Throw to spawn a Gorilla at the landing location","fruityMapleLeaves":"Fruity Maple Leaves","pineConeLeaves":"Pine Cone Leaves","fruityPlumLeaves":"Fruity Plum Leaves","fruityPalmLeaves":"Fruity Palm Leaves","fruityPearLeaves":"Fruity Pear Leaves","fruityCherryLeaves":"Fruity Cherry Leaves","fruityMangoLeaves":"Fruity Mango Leaves","blackPortal":"Black Portal","draugrHuntressSpawnOrb":"Draugr Huntress Spawn Orb","magmaGolemSpawnOrb":"Magma Golem Spawn Orb","draugrHuntressMobSpawnerBlock":"Draugr Huntress Spawner Block","magmaGolemMobSpawnerBlock":"Magma Golem Spawner Block","draugrHuntressMobSpawnerBlockDescription":"Place to automatically spawn Draugr Huntresses","magmaGolemMobSpawnerBlockDescription":"Place to automatically spawn Magma Golems","draugrHuntressSpawnOrbDescription":"Throw to spawn a Draugr Huntress at the landing location","magmaGolemSpawnOrbDescription":"Throw to spawn a Magma Golem at the landing location","bluePortal":"Blue Portal","brownPortal":"Brown Portal","cyanPortal":"Cyan Portal","grayPortal":"Gray Portal","greenPortal":"Green Portal","greyPortal":"Grey Portal","lightbluePortal":"Light Blue Portal","lightgrayPortal":"Light Gray Portal","limePortal":"Lime Portal","magentaPortal":"Magenta Portal","orangePortal":"Orange Portal","pinkPortal":"Pink Portal","purplePortal":"Purple Portal","redPortal":"Red Portal","whitePortal":"White Portal","yellowPortal":"Yellow Portal","horseSpawnOrb":"Horse Spawn Orb","horseSpawnOrbDescription":"Throw to spawn a Horse at the landing location","horseMobSpawnerBlock":"Horse Spawner Block","horseMobSpawnerBlockDescription":"Place to automatically spawn Horses","leather":"Leather","saddle":"Saddle","leatherBlock":"Leather Block","firecracker":"Firecracker","rainbowFirecracker":"Rainbow Firecracker","firecrackerDescription":"Click or tap your Hang Glider with me in your inventory, and I\'ll give you a boost!","yellowFirecracker":"Yellow Firecracker","whiteFirecracker":"White Firecracker","redFirecracker":"Red Firecracker","purpleFirecracker":"Purple Firecracker","pinkFirecracker":"Pink Firecracker","orangeFirecracker":"Orange Firecracker","magentaFirecracker":"Magenta Firecracker","limeFirecracker":"Lime Firecracker","lightGrayFirecracker":"Light Gray Firecracker","lightBlueFirecracker":"Light Blue Firecracker","greenFirecracker":"Green Firecracker","grayFirecracker":"Gray Firecracker","cyanFirecracker":"Cyan Firecracker","brownFirecracker":"Brown Firecracker","blueFirecracker":"Blue Firecracker","blackFirecracker":"Black Firecracker","tomato":"Tomato","carrot":"Carrot","potato":"Potato","strawberries":"Strawberries","sugarCane":"Sugar Cane","lettuce":"Lettuce","coffeeBean":"Coffee Bean","cauliflower":"Cauliflower","parsnip":"Parsnip","blueberries":"Blueberries","redCabbage":"Red Cabbage","beetroot":"Beetroot","autumnAspenLeaves":"Autumn Aspen Leaves","autumnFern":"Autumn Fern","firecrackerPebbleDescription":"Throw at players to do damage (and annoy them with a colorful explosion)","firecrackerPebble":"Firecracker Pebble","rainbowFirecrackerPebble":"Rainbow Firecracker Pebble","whiteFirecrackerPebble":"White Firecracker Pebble","orangeFirecrackerPebble":"Orange Firecracker Pebble","magentaFirecrackerPebble":"Magenta Firecracker Pebble","lightBlueFirecrackerPebble":"Light Blue Firecracker Pebble","yellowFirecrackerPebble":"Yellow Firecracker Pebble","limeFirecrackerPebble":"Lime Firecracker Pebble","pinkFirecrackerPebble":"Pink Firecracker Pebble","grayFirecrackerPebble":"Gray Firecracker Pebble","lightGrayFirecrackerPebble":"Light Gray Firecracker Pebble","cyanFirecrackerPebble":"Cyan Firecracker Pebble","purpleFirecrackerPebble":"Purple Firecracker Pebble","blueFirecrackerPebble":"Blue Firecracker Pebble","brownFirecrackerPebble":"Brown Firecracker Pebble","greenFirecrackerPebble":"Green Firecracker Pebble","redFirecrackerPebble":"Red Firecracker Pebble","blackFirecrackerPebble":"Black Firecracker Pebble","ironChest":"Iron Chest","ironChestDescription":"Lock using a passkey","worldBuilderWand":"WorldBuilder Wand","worldBuilderWandDescription":"Use this to quickly set pos1 and pos2 in WorldBuilder","mobCatcher":"Pet Catcher","mobCatcherDescription":"Use this to catch and store mobs in your inventory","crate":"Crate","carrotSeeds":"Carrot Seeds","carrotSeedsDescription":"Plant to grow carrots","potatoSeeds":"Potato Seeds","potatoSeedsDescription":"Plant to grow to potatoes","beetrootSeeds":"Beetroot Seeds","beetrootSeedsDescription":"Plant to grow beetroot","carrotBlock":"Carrot Block","potatoBlock":"Potato Block","beetrootBlock":"Beetroot Block","rawPotato":"Raw Potato","bakedPotato":"Baked Potato","bakedPotatoDescription":"Eat to gain health and temporarily increased health regeneration","rottenBrain":"Rotten Brain","rottenBrainDescription":"Eat to rot your brain","xRayVisionPotion":"X-Ray Vision Potion","xRayVisionPotionDescription":"Allows you to see lifeforms through walls","splashXRayVisionPotionDescription":"Allows other players to see lifeforms through walls","arrowOfXRayVision":"Arrow of X-Ray Vision","splashXRayVisionPotion":"Splash X-Ray Vision Potion","miningYieldPotion":"Mining Yield Potion","miningYieldPotionDescription":"Increases the amount of materials you get when mining ores","miningYieldPotionII":"Mining Yield Potion II","splashMiningYieldPotion":"Splash Mining Yield Potion","splashMiningYieldPotionDescription":"Increases the amount of materials other players get when mining ores","splashMiningYieldPotionII":"Splash Mining Yield Potion II","arrowOfMiningYield":"Arrow of Mining Yield","brainRotPotion":"Brain Rot Potion","brainRotPotionDescription":"Rots your brain","splashBrainRotPotion":"Splash Brain Rot Potion","arrowOfBrainRot":"Arrow of Brain Rot","splashBrainRotPotionDescription":"Rots many brains","carrotDescription":"Allows you to see lifeforms through walls","beetrootDescription":"Increases the amount of materials you get when mining ores","whiteBanner":"White Banner","orangeBanner":"Orange Banner","magentaBanner":"Magenta Banner","lightBlueBanner":"Light Blue Banner","yellowBanner":"Yellow Banner","limeBanner":"Lime Banner","pinkBanner":"Pink Banner","grayBanner":"Gray Banner","lightGrayBanner":"Light Gray Banner","cyanBanner":"Cyan Banner","purpleBanner":"Purple Banner","blueBanner":"Blue Banner","brownBanner":"Brown Banner","greenBanner":"Green Banner","redBanner":"Red Banner","blackBanner":"Black Banner","draugrBanner":"Draugr Banner","spiritSaddle":"Spirit Saddle","spiritSaddleDescription":"Use to ride Spirit Bears, Spirit Stags and Spirit Gorillas","spiritBearSpawnOrb":"Spirit Bear Spawn Orb","spiritWolfSpawnOrb":"Spirit Wolf Spawn Orb","spiritStagSpawnOrb":"Spirit Stag Spawn Orb","spiritGorillaSpawnOrb":"Spirit Gorilla Spawn Orb","spiritGolemSpawnOrb":"Spirit Golem Spawn Orb","spiritBearSpawnOrbDescription":"Throw to spawn a Spirit Bear at the landing location","spiritWolfSpawnOrbDescription":"Throw to spawn a Spirit Wolf at the landing location","spiritStagSpawnOrbDescription":"Throw to spawn a Spirit Stag at the landing location","spiritGorillaSpawnOrbDescription":"Throw to spawn a Spirit Gorilla at the landing location","spiritGolemSpawnOrbDescription":"Throw to spawn a Spirit Golem at the landing location","spiritBearMobSpawnerBlock":"Spirit Bear Spawner Block","spiritWolfMobSpawnerBlock":"Spirit Wolf Spawner Block","spiritStagMobSpawnerBlock":"Spirit Stag Spawner Block","spiritGorillaMobSpawnerBlock":"Spirit Gorilla Spawner Block","spiritGolemMobSpawnerBlock":"Spirit Golem Spawner Block","spiritBearMobSpawnerBlockDescription":"Place to automatically spawn Spirit Bears","spiritWolfMobSpawnerBlockDescription":"Place to automatically spawn Spirit Wolves","spiritStagMobSpawnerBlockDescription":"Place to automatically spawn Spirit Stags","spiritGorillaMobSpawnerBlockDescription":"Place to automatically spawn Spirit Gorillas","spiritGolemMobSpawnerBlockDescription":"Place to automatically spawn Spirit Golems","rootFlounder":"Root Flounder Fish","boomerangFish":"Boomerang Fish","bombfish":"Bombfish","moonfish":"Moonfish","wheatfish":"Wheatfish","oarfish":"Oarfish","moonStrongfish":"Moon Strongfish","redStrongfish":"Red Strongfish","greenStrongfish":"Green Strongfish","acorn":"Acorn","acornDescription":"Combine to make Acorn Jelly to give you mining haste.","acornJelly":"Acorn Jelly","acornJellyDescription":"Eat for mining haste.","cowsMilk":"Cow\'s Milk","cowsMilkDescription":"Combine to make Cheese to give you Air Walking.","cheese":"Cheese","cheeseDescription":"Eat to be able to walk on air.","caughtFish":"Caught Fish","caughtFishDescription":"Combine to make Fish Fillet to give you Pickpocketing.","fishFillet":"Fish Fillet","fishFilletDescription":"Eat to steal from players on hit.","meatyBone":"Meaty Bone","meatyBoneDescription":"Combine to make Blinding Pebbles to give opponents blindness.","blindingPebble":"Blinding Pebble","blindingPebbleDescription":"Throw to temporarily blind players.","sheepsMilk":"Sheep\'s Milk","sheepsMilkDescription":"Combine to make a Yoghurt Pot to give you Lifesteal.","yoghurtPot":"Yoghurt Pot","yoghurtPotDescription":"Eat to steal health from players on hit.","truffle":"Truffle","truffleDescription":"Combine to make Truffle Oil to give you Bounciness","truffleOil":"Truffle Oil","truffleOilDescription":"Eat to bounce on every block.","oats":"Oats","oatsDescription":"Combine to make Porridge to give you Wall Climbing","porridge":"Porridge","porridgeDescription":"Eat to be able to climb any wall.","poop":"Poop","poopDescription":"Craft either into Fertiliser to speed up plant growth or into Coal for fuel","fertiliser":"Fertiliser","fertiliserDescription":"Place me on Tilled Soil to make vegetation grow faster.","fertilisedSoil":"Fertilised Soil","mysteryBlock":"Mystery Block","ammo":"Ammo","hollowCrate":"Hollow Crate","draugrWarperSpawnOrb":"Draugr Warper Spawn Orb","draugrWarperSpawnOrbDescription":"Throw to spawn a Draugr Warper at the landing location","draugrWarperMobSpawnerBlock":"Draugr Warper Spawner Block","draugrWarperMobSpawnerBlockDescription":"Place to automatically spawn Draugr Warpers","radar":"Radar","inactiveRadar":"Inactive Radar","activeRadar":"Active Radar","luckyBlock":"Lucky Block","ultraLuckyBlock":"Ultra Lucky Block","goldTrophy":"Gold Trophy","frostWraithSpawnOrb":"Frost Wraith Spawn Orb","frostWraithSpawnOrbDescription":"Throw to spawn a Frost Wraith at the landing location","frostWraithMobSpawnerBlock":"Frost Wraith Spawner Block","frostWraithMobSpawnerBlockDescription":"Place to automatically spawn Frost Wraiths","draugrReaverSpawnOrb":"Draugr Reaver Spawn Orb","draugrReaverSpawnOrbDescription":"Throw to spawn a Draugr Reaver at the landing location","draugrReaverMobSpawnerBlock":"Draugr Reaver Spawner Block","draugrReaverMobSpawnerBlockDescription":"Place to automatically spawn Draugr Reavers","woodSpear":"Wood Spear","stoneSpear":"Stone Spear","ironSpear":"Iron Spear","goldSpear":"Gold Spear","diamondSpear":"Diamond Spear","moonstoneSpear":"Moonstone Spear","woodDagger":"Wood Dagger","stoneDagger":"Stone Dagger","ironDagger":"Iron Dagger","goldDagger":"Gold Dagger","diamondDagger":"Diamond Dagger","moonstoneDagger":"Moonstone Dagger","woodClub":"Wood Club","stoneClub":"Stone Club","ironClub":"Iron Club","goldClub":"Gold Club","diamondClub":"Diamond Club","moonstoneClub":"Moonstone Club","woodMace":"Wood Mace","stoneMace":"Stone Mace","ironMace":"Iron Mace","goldMace":"Gold Mace","diamondMace":"Diamond Mace","moonstoneMace":"Moonstone Mace","spearDescription":"Does damage and lunges forwards","daggerDescription":"Does increasing damage each hit, and can backstab","clubDescription":"Does damage with increased knockback","maceDescription":"Does more damage the faster you move","smallWhitePod":"Small White Pod","smallOrangePod":"Small Orange Pod","smallMagentaPod":"Small Magenta Pod","smallLightBluePod":"Small Light Blue Pod","smallYellowPod":"Small Yellow Pod","smallPinkPod":"Small Pink Pod","smallGrayPod":"Small Gray Pod","smallLightGrayPod":"Small Light Gray Pod","smallCyanPod":"Small Cyan Pod","smallPurplePod":"Small Purple Pod","smallBluePod":"Small Blue Pod","smallBrownPod":"Small Brown Pod","smallGreenPod":"Small Green Pod","smallRedPod":"Small Red Pod","smallBlackPod":"Small Black Pod","smallLimePod":"Small Lime Pod","skullBanner":"Skull Banner","rainbowBanner":"Rainbow Banner","woodWhip":"Wood Whip","stoneWhip":"Stone Whip","ironWhip":"Iron Whip","goldWhip":"Gold Whip","diamondWhip":"Diamond Whip","moonstoneWhip":"Moonstone Whip","whipDescription":"Pulls enemies in from long range","weaponLuckyBlock":"Weapon Lucky Block","woodBoomerang":"Wood Boomerang","stoneBoomerang":"Stone Boomerang","ironBoomerang":"Iron Boomerang","goldBoomerang":"Gold Boomerang","diamondBoomerang":"Diamond Boomerang","moonstoneBoomerang":"Moonstone Boomerang","boomerangDescription":"Throw to do damage, returns automatically","beefStew":"Beef Stew","beefStewDescription":"A hearty stew with tender beef and vegetables","chicken":"Chicken","chickenDescription":"A fresh chicken","coleslaw":"Coleslaw","coleslawDescription":"A fresh and tangy coleslaw","egg":"Egg","eggDescription":"A fresh egg","fishNChips":"Fish N Chips","fishNChipsDescription":"Classic battered fish and chips","friedRice":"Fried Rice","friedRiceDescription":"A flavourful bowl of fried rice","lettuceDescription":"A crisp head of lettuce","omelette":"Omelette","omeletteDescription":"A fluffy golden omelette","onion":"Onion","onionDescription":"A fresh onion","redCabbageDescription":"A head of red cabbage","roastDinner":"Roast Dinner","roastDinnerDescription":"A hearty roast dinner with all the trimmings","salad":"Salad","saladDescription":"A healthy fresh salad","stuffedPepper":"Stuffed Pepper","stuffedPepperDescription":"A pepper stuffed with a savoury filling","sushi":"Sushi","sushiDescription":"Freshly rolled sushi","tomatoDescription":"A ripe tomato","vegetableSoup":"Vegetable Soup","vegetableSoupDescription":"A warm bowl of vegetable soup","woodTrophy":"Wood Trophy","stoneTrophy":"Stone Trophy","ironTrophy":"Iron Trophy","diamondTrophy":"Diamond Trophy","moonstoneTrophy":"Moonstone Trophy","directionalArrow":"{{colour}} Directional Arrow","landingPad":"Landing Pad","landingPadDescription":"Negates fall damage when landed on","weakJumpPad":"Weak Jump Pad","jumpPad":"Jump Pad","strongJumpPad":"Strong Jump Pad","superJumpPad":"Super Jump Pad","jumpPadDescription":"Launches the player upwards","gunLuckyBlock":"Gun Lucky Block","petLuckyBlock":"Pet Lucky Block","overgrownGrassBlock":"Overgrown Grass Block","overgrownPineGrassBlock":"Overgrown Pine Grass Block","overgrownJungleGrassBlock":"Overgrown Jungle Grass Block","fragGrenade":"Frag Grenade","fragGrenadeDescription":"Throw to deal explosive damage.","miningGrenade":"Mining Grenade","miningGrenadeDescription":"Throw to blast a hole through terrain.","smokeGrenade":"Smoke Grenade","smokeGrenadeDescription":"Throw to create a smokescreen.","Pipe":"Pipe","PipeDescription":"Carries items between machines and chests. Use Extractor Pipes to pull from chests.","autoMiner":"Auto Miner","autoMinerDescription":"Burns coal to mine ores from bedrock below. Right-click to deposit coal. Ores output through a pipe connected to the top of the miner.","cannon":"Cannon","autoCrafter":"Auto Crafter","autoCrafterDescription":"Crafts one item per second from deposited ingredients. Right-click to deposit, or pipe ingredients in from any side. Crafted items prefer a pipe on top so they don\'t loop back into an input pipe; otherwise any connected pipe is used.","rocketShip":"Stage 1 Rocket Ship","rocketShipS2":"Stage 2 Rocket Ship (Engine)","rocketShipS3":"Stage 3 Rocket Ship (Hull)","rocketShipS4":"Stage 4 Rocket Ship (Cockpit)","rocketShipS5":"Stage 5 (Complete) Rocket Ship (Nose Cone)","rocketShipDescription":"Use it to go to the moon! A towering rocket ship built in stages. Place it and right-click to upgrade.","pipe":"Pipe","pipeDescription":"Carries items between machines and chests. Use Extractor Pipes to pull from chests.","extractorPipe":"Extractor Pipe","extractorPipeDescription":"Place next to a chest to pull items into connected pipes.","splitterPipe":"Splitter Pipe","splitterPipeDescription":"Hub that splits incoming items evenly across all other connected pipes or chests.","filterPipe":"Filter Pipe","filterPipeDescription":"Hub with one input arm and five colour-coded output arms. Right-click to set which item leaves each output.","solarPanel":"Solar Panel","solarPanelDescription":"A 2x2 photovoltaic array. Connect wires to its sides to power machines.","wire":"Wire","wireDescription":"Connects Solar Panels to Auto Miners to carry power.","mergerPipe":"Merger Pipe","mergerPipeDescription":"Hub that funnels items from any arm out a single output arm. Right-click to set the output direction.","autoHarvester":"Auto Harvester","autoHarvesterDescription":"Automatically harvests grown crops within a 2-block radius and replants them. Burns coal, or connect a Solar Panel with wire to run for free. Right-click to deposit coal. Crops output through a connected pipe.","lunite":"Lunite","luniteOre":"Lunite Ore","blockOfLunite":"Block of Lunite","luniteOreDescription":"Found on the moon. Launch a rocket to go to the moon.","luniteAutoMiner":"Lunite Auto Miner","luniteAutoMinerDescription":"An upgraded Auto Miner that produces ores faster. Burns coal or runs on solar power. Right-click to configure fuel and ore output.","luniteAutoCrafter":"Lunite Auto Crafter","luniteAutoCrafterDescription":"An upgraded Auto Crafter that crafts faster and has a 20% chance to produce a bonus copy of each craft (except block compression recipes).","luniteAutoHarvester":"Lunite Auto Harvester","luniteAutoHarvesterDescription":"An upgraded Auto Harvester with a 25% chance to duplicate each crop drop it harvests. Burns coal or runs on solar power.","luniteDescription":"Found on the moon. Launch a rocket to go to the moon.","blockOfLuniteDescription":"Decorative. Obtained using Moonstone Pickaxe.","bowlingAlleyFloor":"Bowling Alley Floor","redKart":"Red Kart","stalkerSpawnOrb":"Stalker Spawn Orb","stalkerSpawnOrbDescription":"Throw to spawn a Stalker at the landing location","stalkerMobSpawnerBlock":"Stalker Spawner Block","stalkerMobSpawnerBlockDescription":"Place to automatically spawn Stalkers","hovercraft":"Hovercraft","woodClock":"Wood Clock","goldClock":"Gold Clock","clockDescription":"Shows the time of day.","flashlight":"Flashlight","flashlightDescription":"Shines a bright beam where you\'re looking. Long range.","miningHelmet":"Mining Helmet","miningHelmetDescription":"Lights up the way you\'re looking. Medium range.","goldCrop":"Gold Crop","goldCropDescription":"A shimmering, valuable crop. Sell it to Gill at the Farmer\'s Guild.","croneSpawnOrb":"Crone Spawn Orb","croneSpawnOrbDescription":"Throw to spawn a Crone at the landing location","croneMobSpawnerBlock":"Crone Spawner Block","croneMobSpawnerBlockDescription":"Place to automatically spawn Crones","offRoader":"Off Roader","goldMiningDrill":"Gold Mining Drill","ironMiningDrill":"Iron Mining Drill","diamondMiningDrill":"Diamond Mining Drill","moonstoneMiningDrill":"Moonstone Mining Drill","armoredCar":"Armored Car","speedboat":"Speedboat","militaryHelmet":"Military Helmet","militaryChestplate":"Military Chestplate","militaryGauntlets":"Military Gauntlets","militaryLeggings":"Military Leggings","militaryBoots":"Military Boots","medkit":"Medkit","slimeSpawnOrb":"Slime Spawn Orb","slimeSpawnOrbDescription":"Throw to spawn a Slime at the landing location","slimeMobSpawnerBlock":"Slime Spawner Block","slimeMobSpawnerBlockDescription":"Place to automatically spawn Slimes","lightBlueCar":"Light Blue Car","cityMini":"City Mini","muscleCar":"Muscle Car","policeCar":"Police Car","f1Racer":"F1 Racer","truck":"Truck","monsterTruck":"Monster Truck","amphibiousBuggy":"Amphibious Buggy","motorcycle":"Motorcycle","yellowKart":"Yellow Kart","whiteKart":"White Kart","purpleKart":"Purple Kart","pinkKart":"Pink Kart","orangeKart":"Orange Kart","magentaKart":"Magenta Kart","limeKart":"Lime Kart","lightGrayKart":"Light Gray Kart","lightBlueKart":"Light Blue Kart","greenKart":"Green Kart","grayKart":"Gray Kart","cyanKart":"Cyan Kart","brownKart":"Brown Kart","blueKart":"Blue Kart","blackKart":"Black Kart","glowingSoup":"Glowing Soup","glowingSoupDescription":"Makes you glow, lighting your surroundings","nightVisionSoup":"Night Vision Soup","nightVisionSoupDescription":"See in the dark, making night and caves appear bright","ironGuardianSpawnOrb":"Iron Guardian Spawn Orb","ironGuardianSpawnOrbDescription":"Throw to spawn a Iron Guardian at the landing location","ironGuardianMobSpawnerBlock":"Iron Guardian Spawner Block","ironGuardianMobSpawnerBlockDescription":"Place to automatically spawn Iron Guardians","goldGuardianSpawnOrb":"Gold Guardian Spawn Orb","goldGuardianSpawnOrbDescription":"Throw to spawn a Gold Guardian at the landing location","goldGuardianMobSpawnerBlock":"Gold Guardian Spawner Block","goldGuardianMobSpawnerBlockDescription":"Place to automatically spawn Gold Guardians","diamondGuardianSpawnOrb":"Diamond Guardian Spawn Orb","diamondGuardianSpawnOrbDescription":"Throw to spawn a Diamond Guardian at the landing location","diamondGuardianMobSpawnerBlock":"Diamond Guardian Spawner Block","diamondGuardianMobSpawnerBlockDescription":"Place to automatically spawn Diamond Guardians","moonstoneGuardianSpawnOrb":"Moonstone Guardian Spawn Orb","moonstoneGuardianSpawnOrbDescription":"Throw to spawn a Moonstone Guardian at the landing location","moonstoneGuardianMobSpawnerBlock":"Moonstone Guardian Spawner Block","moonstoneGuardianMobSpawnerBlockDescription":"Place to automatically spawn Moonstone Guardians","ironGoofyGolemSpawnOrb":"Iron Goofy Golem Spawn Orb","ironGoofyGolemSpawnOrbDescription":"Throw to spawn a Iron Goofy Golem at the landing location","ironGoofyGolemMobSpawnerBlock":"Iron Goofy Golem Spawner Block","ironGoofyGolemMobSpawnerBlockDescription":"Place to automatically spawn Iron Goofy Golems","goldGoofyGolemSpawnOrb":"Gold Goofy Golem Spawn Orb","goldGoofyGolemSpawnOrbDescription":"Throw to spawn a Gold Goofy Golem at the landing location","goldGoofyGolemMobSpawnerBlock":"Gold Goofy Golem Spawner Block","goldGoofyGolemMobSpawnerBlockDescription":"Place to automatically spawn Gold Goofy Golems","diamondGoofyGolemSpawnOrb":"Diamond Goofy Golem Spawn Orb","diamondGoofyGolemSpawnOrbDescription":"Throw to spawn a Diamond Goofy Golem at the landing location","diamondGoofyGolemMobSpawnerBlock":"Diamond Goofy Golem Spawner Block","diamondGoofyGolemMobSpawnerBlockDescription":"Place to automatically spawn Diamond Goofy Golems","moonstoneGoofyGolemSpawnOrb":"Moonstone Goofy Golem Spawn Orb","moonstoneGoofyGolemSpawnOrbDescription":"Throw to spawn a Moonstone Goofy Golem at the landing location","moonstoneGoofyGolemMobSpawnerBlock":"Moonstone Goofy Golem Spawner Block","moonstoneGoofyGolemMobSpawnerBlockDescription":"Place to automatically spawn Moonstone Goofy Golems","tikiTerrorSpawnOrb":"Tiki Terror Spawn Orb","tikiTerrorSpawnOrbDescription":"Throw to spawn a Tiki Terror at the landing location","tikiTerrorMobSpawnerBlock":"Tiki Terror Spawner Block","tikiTerrorMobSpawnerBlockDescription":"Place to automatically spawn Tiki Terrors","deadBush":"Dead Bush","dryGrassBlock":"Dry Grass Block","overgrownDryGrassBlock":"Overgrown Dry Grass Block","dryGrassSlab":"Dry Grass Slab","maplePlanksBridge":"Maple Planks Bridge","maplePlanksBridgeDescription":"Create a bridge of maple wood planks","messyStoneBridge":"Messy Stone Bridge","messyStoneBridgeDescription":"Create a bridge of messy stone","abyssCarp":"Abyss Carp","boulderBass":"Boulder Bass","barnacleJaw":"Barnaclejaw","crystalizedWheatfish":"Crystalized Wheatfish","darter":"Darter","shadowDarter":"Shadow Darter","electricEel":"Electric Eel","grassSnapper":"Grass Snapper","jungleSpinefish":"Jungle Spinefish","manglerCatfish":"Mangler Catfish","mossbackArapaima":"Mossback Arapaima","sandbellyPiranha":"Sandbelly Piranha","shadebackRay":"Shadeback Ray","mudbellyTilapia":"Mudbelly Tilapia","mirebackCarp":"Mireback Carp","rotslabEel":"Rotslab Eel","aetherMinnow":"Aether Minnow","murkborneRay":"Murkborne Ray","eldertideLeviathan":"Eldertide Leviathan","alphaMoonStrongfish":"Alpha Moon Strongfish","bambooCatfish":"Bamboo Catfish","blackwaterBream":"Blackwater Bream","blackwaterLeviathan":"Blackwater Leviathan","bonedSturgeon":"Boned Sturgeon","bullShark":"Bull Shark","channelSawfish":"Channel Sawfish","coastalMullet":"Coastal Mullet","coelacanth":"Coelacanth","driftwoodCatfish":"Driftwood Catfish","eagleRay":"Eagle Ray","giantGrouper":"Giant Grouper","giantMoray":"Giant Moray","giantStingray":"Giant Stingray","goldenMahseer":"Golden Mahseer","greenfinLoach":"Greenfin Loach","mangroveHerring":"Mangrove Herring","moonlitBoomerangFish":"Moonlit Boomerang Fish","moonstonePupfish":"Moonstone Pupfish","mudlinePerch":"Mudline Perch","murkStingray":"Murk Stingray","needlefish":"Needlefish","nomaiMoray":"Nomai Moray","pearlescentMoonfish":"Pearlescent Moonfish","rainbowGuppy":"Rainbow Guppy","redSnapper":"Red Snapper","reedglassMinnow":"Reedglass Minnow","reefSardine":"Reef Sardine","rootPerch":"Root Perch","rustScad":"Rust Scad","seahorse":"Seahorse","snakehead":"Snakehead","spinedStickleback":"Spined Stickleback","stoneGrouper":"Stone Grouper","sumpbackCarp":"Sumpback Carp","sunsetMinnow":"Sunset Minnow","tarpon":"Tarpon","threadfinBream":"Threadfin Bream","triPointedNeedlefish":"Tri-Pointed Needlefish","gameDevFish":"Game Dev Fish","armouredSearobin":"Armoured Searobin","ashLionfish":"Ash Lionfish","barefrostToothfish":"Barefrost Toothfish","blackfinIcefish":"Blackfin Icefish","basaltPipefish":"Basalt Pipefish","brimstoneSpikefish":"Brimstone Spikefish","cinderLeviathan":"Cinder Leviathan","crownedFlameAngelfish":"Crowned Flame Angelfish","deepwaterLanternfish":"Deepwater Lanternfish","drifticeCapelin":"Driftice Capelin","emberChub":"Ember Chub","embermarkWrasse":"Embermark Wrasse","eviotaVader":"Eviota Vader","frostHerring":"Frost Herring","frostWolfEel":"Frost Wolf Eel","frostpaintNotie":"Frostpaint Notie","frozenGrenadier":"Frozen Grenadier","giantTrevally":"Giant Trevally","glacialLanternfish":"Glacial Lanternfish","glacialSilverfish":"Glacial Silverfish","heatwarpFlounder":"Heatwarp Flounder","hatchetfish":"Hatchetfish","iceSpinedNotothenia":"Ice Spined Notothenia","iceshelfSkate":"Iceshelf Skate","icySculpin":"Icy Sculpin","lavaflowTrout":"Lavaflow Trout","lavawakeSlopefish":"Lavawake Slopefish","magmaSardinella":"Magma Sardinella","magmaTrout":"Magma Trout","marbledMorayCod":"Marbled Moray Cod","moltenLotellaCod":"Molten Lotella Cod","northernWolffish":"Northern Wolffish","paleiceRockcod":"Paleice Rockcod","permafrostHalibut":"Permafrost Halibut","pithead":"Pithead","polarflashElectron":"Polarflash Electron","pyroclastEel":"Pyroclast Eel","pyroscaleGrouper":"Pyroscale Grouper","redPyreside":"Red Pyreside","rimesnoutedLancetfish":"Rimesnouted Lancetfish","scorchedSunfish":"Scorched Sunfish","scoredDace":"Scored Dace","silverDragonfish":"Silver Dragonfish","snowHaddock":"Snow Haddock","volcanicCatfish":"Volcanic Catfish","volcanicSemperi":"Volcanic Semperi","rustyRod":"Rusty Rod","luckyRod":"Lucky Rod","sturdyRod":"Sturdy Rod","jungleRod":"Jungle Rod","draugrRod":"Draugr Rod","cursedRod":"Cursed Rod","tangleResistantRod":"Tangle Resistant Rod","speedRod":"Speed Rod","carbonRod":"Carbon Rod","deepSeaRod":"Deep Sea Rod","masterRod":"Master Rod","obsidianRod":"Obsidian Rod","moltenMagmaRod":"Molten Magma Rod","frostRod":"Frost Rod","blackIceRod":"Black Ice Rod","mythicRod":"Mythic Rod","teleportationPotion":"Teleportation Potion","teleportationPotionDescription":"Teleports you","lantern":"Lantern","cursemetalHelmet":"Cursemetal Helmet","cursemetalChestplate":"Cursemetal Chestplate","cursemetalGauntlets":"Cursemetal Gauntlets","cursemetalLeggings":"Cursemetal Leggings","cursemetalBoots":"Cursemetal Boots","kinglyAmethiteHelmet":"Kingly Amethite Helmet","kinglyAmethiteChestplate":"Kingly Amethite Chestplate","kinglyAmethiteGauntlets":"Kingly Amethite Gauntlets","kinglyAmethiteLeggings":"Kingly Amethite Leggings","kinglyAmethiteBoots":"Kingly Amethite Boots","kinglyDiamondHelmet":"Kingly Diamond Helmet","kinglyDiamondChestplate":"Kingly Diamond Chestplate","kinglyDiamondGauntlets":"Kingly Diamond Gauntlets","kinglyDiamondLeggings":"Kingly Diamond Leggings","kinglyDiamondBoots":"Kingly Diamond Boots","woodenKey":"Wooden Key","stoneKey":"Stone Key","ironKey":"Iron Key","goldKey":"Gold Key","diamondKey":"Diamond Key","sanguineShard":"Sanguine Shard","sanguineSword":"Sanguine Sword","sanguineBow":"Sanguine Bow","sanguineCrossbow":"Sanguine Crossbow","sanguineCrossbowCharged":"Sanguine Crossbow Charged","sanguineSpear":"Sanguine Spear","sanguineDagger":"Sanguine Dagger","sanguineClub":"Sanguine Club","sanguineMace":"Sanguine Mace","sanguineWhip":"Sanguine Whip","sanguineStaff":"Sanguine Staff","sanguineHelmet":"Sanguine Helmet","sanguineChestplate":"Sanguine Chestplate","sanguineGauntlets":"Sanguine Gauntlets","sanguineLeggings":"Sanguine Leggings","sanguineBoots":"Sanguine Boots","spectralShard":"Spectral Shard","spectralSword":"Spectral Sword","spectralBow":"Spectral Bow","spectralCrossbow":"Spectral Crossbow","spectralCrossbowCharged":"Spectral Crossbow Charged","spectralSpear":"Spectral Spear","spectralDagger":"Spectral Dagger","spectralClub":"Spectral Club","spectralMace":"Spectral Mace","spectralWhip":"Spectral Whip","spectralStaff":"Spectral Staff","spectralHelmet":"Spectral Helmet","spectralChestplate":"Spectral Chestplate","spectralGauntlets":"Spectral Gauntlets","spectralLeggings":"Spectral Leggings","spectralBoots":"Spectral Boots","geoShard":"Geo Shard","geoSword":"Geo Sword","geoBow":"Geo Bow","geoCrossbow":"Geo Crossbow","geoCrossbowCharged":"Geo Crossbow Charged","geoSpear":"Geo Spear","geoDagger":"Geo Dagger","geoClub":"Geo Club","geoMace":"Geo Mace","geoWhip":"Geo Whip","geoStaff":"Geo Staff","geoHelmet":"Geo Helmet","geoChestplate":"Geo Chestplate","geoGauntlets":"Geo Gauntlets","geoLeggings":"Geo Leggings","geoBoots":"Geo Boots","astralShard":"Astral Shard","astralSword":"Astral Sword","astralBow":"Astral Bow","astralCrossbow":"Astral Crossbow","astralCrossbowCharged":"Astral Crossbow Charged","astralSpear":"Astral Spear","astralDagger":"Astral Dagger","astralClub":"Astral Club","astralMace":"Astral Mace","astralWhip":"Astral Whip","astralStaff":"Astral Staff","astralHelmet":"Astral Helmet","astralChestplate":"Astral Chestplate","astralGauntlets":"Astral Gauntlets","astralLeggings":"Astral Leggings","astralBoots":"Astral Boots","elementalShardDescription":"Not used in any recipe","lilyPad":"Lily Pad","camelSpawnOrb":"Camel Spawn Orb","camelSpawnOrbDescription":"Throw to spawn a Camel at the landing location","camelMobSpawnerBlock":"Camel Spawner Block","camelMobSpawnerBlockDescription":"Place to automatically spawn Camels","wheatfishDescription":"Eat to restore 15 HP.","darterDescription":"Eat to restore 10 HP and gain Speed for 8 seconds.","sandbellyPiranhaDescription":"Eat to restore 10 HP and gain Damage Up for 8 seconds. Found only in oasis waters in Survival.","mudbellyTilapiaDescription":"Eat to restore 30 HP. Found only in oasis waters in Survival.","goldenMahseerDescription":"An inedible trophy fish. Found in oasis waters in Survival.","moonstonePupfishDescription":"Eat to restore 10 HP and gain Jump Boost for 30 seconds. Found only in oasis waters in Survival.","rustyRodDescription":"Cast into water, then click or tap when a fish bites.","luckyRodDescription":"In Survival, improves your chance of special catches and attracts fish as quickly as a Sturdy Rod.","sturdyRodDescription":"Attracts fish faster than a Rusty Rod.","speedRodDescription":"Attracts fish faster than a Sturdy Rod.","dates":"Dates","datesDescription":"Combine two Dates at a Workbench to make Date Pudding for Healing Pulse.","datePudding":"Date Pudding","datePuddingDescription":"Heal yourself and all players and mobs within 5 blocks by 4 health each second for 15 seconds. Other players\' Healing Pulses stack with yours.","goldCarrot":"Gold Carrot","goldheartEngine":"Goldheart Engine","goldheartEngineDescription":"A drill engine with a heart of solid gold. Gabbro swears it purrs.","deepbiteDrillTip":"Deepbite Drill Tip","deepbiteDrillTipDescription":"A hardened iron drill tip, fluted to bite deep into stone.","emptyFuelCell":"Empty Fuel Cell","emptyFuelCellDescription":"A fuel cell waiting to be packed with coal. Only Old Smudge knows how.","blackfireFuelCell":"Blackfire Fuel Cell","blackfireFuelCellDescription":"Packed tight with coal and humming with heat. Handle with care.","doomRivet":"Doom Rivet","doomRivetDescription":"Prised from the armour of the Doom Warlord\'s retinue.","doomCrest":"Doom Crest","doomCrestDescription":"A crest from the Doom Warlord\'s armour collection, still warm. Rare.","goldCarrotDescription":"Eat to gain X-Ray Vision and Night Vision for 45 seconds.","ancientMapleLog":"Ancient Maple Log","ancientMapleLogDescription":"Heartwood from a sparkling maple in Timbertooth Woods.","mapleStairs":"Maple Stairs","pineStairs":"Pine Stairs","plumStairs":"Plum Stairs","cedarStairs":"Cedar Stairs","aspenStairs":"Aspen Stairs","jungleStairs":"Jungle Stairs","palmStairs":"Palm Stairs","pearStairs":"Pear Stairs","cherryStairs":"Cherry Stairs","spectralStairs":"Spectral Stairs","mangoStairs":"Mango Stairs","mapleFence":"Maple Fence","pineFence":"Pine Fence","plumFence":"Plum Fence","cedarFence":"Cedar Fence","aspenFence":"Aspen Fence","jungleFence":"Jungle Fence","palmFence":"Palm Fence","pearFence":"Pear Fence","cherryFence":"Cherry Fence","spectralFence":"Spectral Fence","mangoFence":"Mango Fence","mapleFenceGate":"Maple Fence Gate","pineFenceGate":"Pine Fence Gate","plumFenceGate":"Plum Fence Gate","cedarFenceGate":"Cedar Fence Gate","aspenFenceGate":"Aspen Fence Gate","jungleFenceGate":"Jungle Fence Gate","palmFenceGate":"Palm Fence Gate","pearFenceGate":"Pear Fence Gate","cherryFenceGate":"Cherry Fence Gate","spectralFenceGate":"Spectral Fence Gate","mangoFenceGate":"Mango Fence Gate","messyStoneStairs":"Messy Stone Stairs","stoneStairs":"Stone Stairs","smoothStoneStairs":"Smooth Stone Stairs","engravedStoneStairs":"Engraved Stone Stairs","stoneBricksStairs":"Stone Bricks Stairs","mossyStoneStairs":"Mossy Stone Stairs","mossyStoneBricksStairs":"Mossy Stone Bricks Stairs","andesiteStairs":"Andesite Stairs","smoothAndesiteStairs":"Smooth Andesite Stairs","engravedAndesiteStairs":"Engraved Andesite Stairs","andesiteBricksStairs":"Andesite Bricks Stairs","dioriteStairs":"Diorite Stairs","smoothDioriteStairs":"Smooth Diorite Stairs","engravedDioriteStairs":"Engraved Diorite Stairs","dioriteBricksStairs":"Diorite Bricks Stairs","graniteStairs":"Granite Stairs","smoothGraniteStairs":"Smooth Granite Stairs","engravedGraniteStairs":"Engraved Granite Stairs","graniteBricksStairs":"Granite Bricks Stairs","sandstoneStairs":"Sandstone Stairs","smoothSandstoneStairs":"Smooth Sandstone Stairs","engravedSandstoneStairs":"Engraved Sandstone Stairs","markedSandstoneStairs":"Marked Sandstone Stairs","sandstoneBricksStairs":"Sandstone Bricks Stairs","redSandstoneStairs":"Red Sandstone Stairs","smoothRedSandstoneStairs":"Smooth Red Sandstone Stairs","engravedRedSandstoneStairs":"Engraved Red Sandstone Stairs","markedRedSandstoneStairs":"Marked Red Sandstone Stairs","redSandstoneBricksStairs":"Red Sandstone Bricks Stairs","bricksStairs":"Bricks Stairs","iceBricksStairs":"Ice Bricks Stairs","whiteConcreteStairs":"White Concrete Stairs","orangeConcreteStairs":"Orange Concrete Stairs","magentaConcreteStairs":"Magenta Concrete Stairs","lightBlueConcreteStairs":"Light Blue Concrete Stairs","yellowConcreteStairs":"Yellow Concrete Stairs","limeConcreteStairs":"Lime Concrete Stairs","pinkConcreteStairs":"Pink Concrete Stairs","grayConcreteStairs":"Gray Concrete Stairs","lightGrayConcreteStairs":"Light Gray Concrete Stairs","cyanConcreteStairs":"Cyan Concrete Stairs","purpleConcreteStairs":"Purple Concrete Stairs","blueConcreteStairs":"Blue Concrete Stairs","brownConcreteStairs":"Brown Concrete Stairs","greenConcreteStairs":"Green Concrete Stairs","redConcreteStairs":"Red Concrete Stairs","blackConcreteStairs":"Black Concrete Stairs","colouredChalkStairs":"{{colour}} Chalk Stairs","colouredChalkStairsDescription":"A pastel {{colour}} decorative block","colouredChalkBricksStairs":"{{colour}} Chalk Bricks Stairs","colouredChalkBricksStairsDescription":"A pastel {{colour}} decorative block","noticeboardStanding":"Noticeboard Standing","noticeboardStandingTop":"Noticeboard Standing Top","noticeboardStandingBottom":"Noticeboard Standing Bottom","noticeboardStandingLeft":"Noticeboard Standing Left","noticeboardStandingRight":"Noticeboard Standing Right","noticeboardStandingTopLeft":"Noticeboard Standing Top Left","noticeboardStandingTopRight":"Noticeboard Standing Top Right","noticeboardStandingBottomLeft":"Noticeboard Standing Bottom Left","noticeboardStandingBottomRight":"Noticeboard Standing Bottom Right","noticeboardStandingLeg":"Noticeboard Standing Leg","noticeboardWall":"Noticeboard Wall","noticeboardWallTop":"Noticeboard Wall Top","noticeboardWallBottom":"Noticeboard Wall Bottom","noticeboardWallLeft":"Noticeboard Wall Left","noticeboardWallRight":"Noticeboard Wall Right","noticeboardWallTopLeft":"Noticeboard Wall Top Left","noticeboardWallTopRight":"Noticeboard Wall Top Right","noticeboardWallBottomLeft":"Noticeboard Wall Bottom Left","noticeboardWallBottomRight":"Noticeboard Wall Bottom Right","noticeboard":"Noticeboard","toxicWaste":"Toxic Waste","toxicWasteBarrel":"Toxic Waste Barrel","evilLuckyBlock":"Evil Lucky Block","evilLuckyBlockDescription":"Whoever opens it gets something bad.","pureCoalOre":"Pure Coal Ore","pureIronOre":"Pure Iron Ore","pureGoldOre":"Pure Gold Ore","pureDiamondOre":"Pure Diamond Ore","pureMoonstoneOre":"Pure Moonstone Ore","pureCopperOre":"Pure Copper Ore","pureVoltiteOre":"Pure Voltite Ore","crystalBlock":"Crystal Block","ropeBlock":"Rope Block","ash":"Ash","darkstone":"Darkstone","darkstoneBricks":"Darkstone Bricks","crackedDarkstoneBricks":"Cracked Darkstone Bricks","moltenDarkstoneBricks":"Molten Darkstone Bricks","engravedDarkstone":"Engraved Darkstone","smoothDarkstone":"Smooth Darkstone","scorpionEggsBlock":"Scorpion Eggs Block","tradingTerminal":"Trading Terminal","tradingTerminalDescription":"Opens the Bank and the Market from your island.","stoneGenerator":"Stone Generator","stoneGeneratorDescription":"Grows a fresh Stone on top of it.","wheatHelper":"Wheat Helper","wheatHelperDescription":"Makes Wheat for you while you\'re on your island. Complete Spencer\'s quests to earn its tune-up.","carrotHelper":"Carrot Helper","carrotHelperDescription":"Makes Carrots for you while you\'re on your island. Complete Spencer\'s quests to earn its tune-up.","melonHelper":"Melon Helper","melonHelperDescription":"Makes Melon Slices for you while you\'re on your island.","showcase":"Maple Item Pedestal","pineItemPedestal":"Pine Item Pedestal","plumItemPedestal":"Plum Item Pedestal","cedarItemPedestal":"Cedar Item Pedestal","aspenItemPedestal":"Aspen Item Pedestal","jungleItemPedestal":"Jungle Item Pedestal","palmItemPedestal":"Palm Item Pedestal","pearItemPedestal":"Pear Item Pedestal","cherryItemPedestal":"Cherry Item Pedestal","spectralItemPedestal":"Spectral Item Pedestal","mangoItemPedestal":"Mango Item Pedestal","redPresent":"Red Present","greenPresent":"Green Present","bluePresent":"Blue Present","yellowPresent":"Yellow Present"},"skywarsGame":{"archer":"Archer","builder":"Builder","disco":"Disco","energix":"Energix","healer":"Healer","lumberjack":"Lumberjack","miner":"Miner","scout":"Scout","tank":"Tank","warrior":"Warrior","baseballer":"Baseballer","engineer":"Engineer","farmer":"Farmer","frog":"Frog","ghost":"Ghost","knight":"Knight","pharaoh":"Pharaoh","poisoner":"Poisoner","sniper":"Sniper","snowman":"Snowman","catapult":"Catapult","model":"Model","salmon":"Salmon","slug":"Slug","troll":"Troll","bomber":"Bomber","guardian":"Guardian","wraith":"Wraith","defaultDescription":"Star with basic equipment!","archerDescription":"Start with a bow and arrows!","builderDescription":"Start with wood and stone blocks!","discoDescription":"Build with colourful glass!","energixDescription":"Super strength potions!","healerDescription":"Health and safety first <3","lumberjackDescription":"Start with logs and an axe!","minerDescription":"Start with a golden pickaxe!","scoutDescription":"Start with speedy coconuts!","tankDescription":"Start with wooden armour!","warriorDescription":"Start with a sword!","baseballerDescription":"Hit enemies around and outrun them!","engineerDescription":"Get tools for trapping and exploding your enemies!","farmerDescription":"Bake bread and throw things at your enemies!","frogDescription":"Get ready to bounce with potions!","ghostDescription":"Become invisible and scare your enemies!","knightDescription":"Slay your enemies and protect yourself!","pharaohDescription":"Rule the world with emerald blocks!","poisonerDescription":"Start with splash poison potions!","sniperDescription":"Get a one-shot crossbow!","snowmanDescription":"Everything you need for a snowball fight!","catapultDescription":"Knock your enemies off the map!","modelDescription":"Shuffle up your wardrobe!","salmonDescription":"Become a fish and get water!","slugDescription":"Slow your enemies down!","trollDescription":"Trolls!? In my Skywars!? It\'s more likely than you think...","bomberDescription":"Make your enemies go BOOM!","guardianDescription":"Enhance your defense and build a fortress!","wraithDescription":"Weaken your foes!","selectKitFailureMessage":"You cannot select kits whilst in a game!","maniac":"Maniac","bridger":"Bridger","arrowhead":"Arrowhead","leech":"Leech","resistance":"Resistance","rusher":"Rusher","luckyPick":"Lucky Pick","baker":"Baker","robbery":"Robbery","frost":"Frost","inferno":"Inferno","greenThumb":"Green Thumb","greenThumbDescription":"Quickly grow seeds and saplings","maniacDescription":"Gain {{number}} second(s) of increased damage after kills","bridgerDescription":"{{number}}% chance to recover placed blocks","arrowheadDescription":"{{number}}% chance to immediately recover fired arrows","leechDescription":"Gain {{healAmount}} health after each kill and {{maxHealth}} max health after each kill","resistanceDescription":"Gain {{number}} seconds of damage reduction when the game starts","rusherDescription":"Gain {{number}} seconds of speed when the game starts","luckyPickDescription":"{{number}}% chance of getting an extra drop when mining","bakerDescription":"{{number}}% chance of getting bread after each kill","robberyDescription":"{{number}}% chance of making a player drop their held item when you hit them with your fist","frostDescription":"Slows a player down for {{number}} seconds when you hit them with an arrow","infernoDescription":"{{number}}% chance of getting a fireball after each kill","winMessage":"YOU WON!!! +20 GOLD!!","otherPlayerWinMessage":"{{name}} WON!!!","compassReceivedMessage":"Compass received. Use it to track down remaining players","compassMessage":"Compass given to all alive players.","selectPerkMessage":"You have selected the {{name}} perk!","cantSelectPerkMessage":"You cannot change perks whilst in a game!","goldForKill":"+{{number}} gold for killing {{name}}","killedText":"You were killed by {{name}} :(","chestsReplenished":"Chests replenished.","compassDisplayName":"Nearest Alive Player","compassDescription":"Points to nearest alive player","upgrade":"Upgrade","purchase":"Purchase","upgradeSelectedKillstreak":"Upgrade selected killstreak","purchaseSelectedKillstreak":"Purchase selected killstreak","killstreakMaxed":"Killstreak maxed","selectDifferentKillstreak":"Select a different killstreak to upgrade it","perkSelected":"Selected","perkUpgraded":"Upgraded","perkPurchased":"Purchased","clickedActiveKillstreak":"Cannot change active killstreaks","digger":"Digger","diggerDescription":"Gives level {{number}} mining haste","venom":"Venom","venomDescription":"Rain venom down upon your enemies!","cantUseItemsInCage":"Can\'t use items while in glass cage!"},"sessionBasedGame":{"needMoreThanOneTeam":"Need more than one team to start the game.","playersRemaining":"{{number}} players remaining.","killNotification":"{{name}} was killed by {{name2}}.","playerDied":"{{name}} died.","stayInLobby":"Stay in lobby","startingIn":"Starting in:","spectator":"Spectator","chooseTeam":"Choose Team","joinTeam":"Join {{name}} Team","teamFull":"Team is full.","lobbyOverfull":"Lobby Overfull","lobbyOverfullDescription":"Lobby is overfull. You will be able to play once players leave.","gameStartInSeconds":"Game starting in {{number}} seconds.","startingGame":"Starting game.","lobbyFullStartInSeconds":"Lobby full, starting game in {{number}} seconds.","mapChanged":"Map changed to {{name}}.","startingNewGameInSeconds":"Starting new game in {{number}} seconds.","spectate":"Spectate","cantChangeBlocksWhileSpectating":"Can\'t change blocks while spectating","spectatingPlayerWithHint":"Watching {{name}} \xb7 Click for the next player \xb7 Right click to fly free","spectatingPlayerWithTapHint":"Watching {{name}} \xb7 Tap for the next player","spectatorFreeCameraHint":"Click to watch a player","spectatorFreeCameraTapHint":"Tap to watch a player","spectatorNextPlayerItem":"Next Player","spectatorFreeCameraItem":"Fly Freely","spectatorWatchPlayersItem":"Watch Players","spectatingTitle":"Spectating","spectatorNextPlayer":"Next player","spectatorSwapView":"First or third person","spectatorFreecam":"Freecam","spectatorWatchPlayers":"Watch players","spectatorPlayAgain":"Play again","goldOnGgMessage":"+{{gold}} gold for saying gg!","chooseColour":"Choose Colour","joinColour":"Select {{name}} Colour","colourFull":"Colour is full.","mapVoted":"{{map}} won the vote, selected by {{player}}.","votedForMap":"Successfully voted for {{map}}."},"plotsGame":{"addPlayerToPlot":"Add Player to Plot {{number}}","addPlayerToPlotDescription":"Grant a player access to your plot","playerCanNowAccessPlot":"{{name}} can now access your plot","visitorInviteTitle":"Add {{name}} to your plot?","addedToPlotBy":"{{name}} added you to their plot: you can build on it now","removePlayerFromPlot":"Remove Player from Plot {{number}}","removePlayerFromPlotDescription":"Revoke a player\'s access to your plot","playerCanNoLongerAccessPlot":"{{name}} can no longer access your plot","goToOwnedPlot":"Go To Owned Plot","goToOwnedPlotDescription":"Go to a plot you own","teleportedToYourPlotNum":"Teleported to your plot #{{number}}","getNewPlot":"Get New Plot ({{number}}/{{maxPlotNum}})","getNewPlotDescription":"Get a new plot to build on","maxPlotsDescription":"You have the most plots","hyperRankPlotLimitDescription":"Up to {{hyperMaxPlotNum}} plots","plotsFull":"All {{number}} plots used","hyperRankPlotsText":"Get HyperRank to own up to {{hyperMaxPlotNum}} plots.","boughtNewPlot":"You have a new plot (#{{number}})","goToSharedPlot":"Go To Shared Plot","goToSharedPlotDescription":"Go to a plot you have been granted access to","teleportedToOtherPlayerPlot":"Teleported to {{name}}\'s plot (#{{number}})","tpToPlot":"Tp To Plot","tpToPlotDescription":"Tp to any plot in the world using the plot coords","plotBannerYours":"Your Plot","plotBannerOwner":"{{name}}\'s Plot","plotBannerCoords":"Plot {{x}}, {{z}}","plotBannerShared":"Co-owner","cannotSpawnMobInPlotOwnedByOtherPlayer":"Cannot spawn mob in plot owned by other player.","maverickTalk":"Talk","maverickFirstMeeting":"Ta-da! Maverick, at your service. A fresh plot and endless possibilities? Let\'s get building!","maverickBlueprintOffer":"I\'ve got blueprints just begging for a builder like you. Here, have a look in my Builder\'s Journal!","maverickBlueprintPlaced":"Ooh, good pick! Fill in the ghost blocks and watch it grow.","maverickVisitor":"Hello there! I\'m on building duty for this plot. Have a good look around!","maverickBlueprintDone1":"Stand back... ta-da! Finished, and not a block out of place. Brilliant!","maverickBlueprintDone2":"I blinked and you\'d built it! Fresh blueprints are waiting in my Journal.","maverickBlueprintDone3":"Now that\'s what I call craftsmanship! What are we building next?","guideIntro":"Hey, I\'m Maverick! This plot\'s all yours. Let\'s build something awesome.","guideHalfway":"Halfway there. Looking good!","guideDone":"You built that! Awesome work.","guideOpenJournal":"Open your Builder\'s Journal.","guideOpenJournalKeys":"Press {{key}} to open your Builder\'s Journal.","guidePickTitle":"Pick your first build","guidePickNote":"Pick one, then find it a spot on your plot.","guideEffortQuick":"Quick build","guideEffortMedium":"Medium build","guideEffortBigger":"Bigger build","guidePlaceSpotTouch":"Drag to move it to a good spot.","guidePlaceSpotMouse":"Move your mouse to find it a good spot.","guidePlaceBuildTouch":"Looks good! Tap Build to put it there.","guidePlaceBuildMouse":"Looks good! Click on it to build it.","guideBuildTouch":"Tap the glowing blocks to build!","guideBuildRightClick":"Right-click the glowing blocks. Hold to keep going!","guideBuildKeys":"Press {{key}} on the glowing blocks. Hold to keep going!","guideMoreBuilds":"More builds in your Journal","maverickName":"Maverick","blueprintFinished":"Blueprint finished!","blueprintsUnlocked":"New blueprints in your Journal","blueprintLocked":"Finish another blueprint to unlock this one","blueprintCantPlace":"Place blueprints on your own plot, close to you","blueprintPutAway":"Your blueprint no longer fits your plot, so it\'s back in your Journal","blueprintRetired":"Your old blueprint is gone, but new ones are waiting in your Journal","blueprintAlreadyBuilt":"That\'s already built here, so pick another spot","blueprintFarmHut":"Farm Hut","blueprintFarmHouse":"Farmhouse","blueprintFarmBarn":"Barn","blueprintRusticHomeTent":"Tent","blueprintRusticHomeCabin":"Cabin","blueprintRusticHomeHouse":"Rustic House","blueprintMarketStand":"Market Stand","blueprintMarketStall":"Market Stall","blueprintMarketShop":"Shop","blueprintCastleWall":"Castle Wall","blueprintCastleGate":"Castle Gate","blueprintCastleTower":"Castle Tower","placementHint":"Move the mouse to place it, then click to build","placementHintTouch":"Drag to move it, then tap to build","placementClear":"Clear the red blocks as you build","placementOffPlot":"Move it onto your plot to build it","placementRotate":"Rotate","placementBuild":"Build","journalTitle":"Builder\'s Journal","journalButton":"Journal","journalTierSmall":"Small","journalTierMedium":"Medium","journalTierLarge":"Large","journalBlocks":"{{blocks}} blocks","journalBuilt":"Built","journalBuilding":"Building now","journalPutAway":"Put away","journalLocked":"Build the {{name}} to unlock","journalPreviousPage":"Previous page","journalNextPage":"Next page","journalNoteFarmHut":"Start here! Every farm begins with a humble hut.","journalNoteRusticHomeTent":"Quick to build, and nobody can tell you it\'s wonky.","journalNoteCastleTower":"Climb to the top and give me a wave!","journalNoteFarmHouse":"Room for the whole family, and the chickens too.","journalNoteFarmBarn":"My favourite! Don\'t tell the others."},"infectionGame":{"nextSectionUnlocked":"Next section unlocked!","humansHaveUnlockedNextSection":"The humans have unlocked the next section!","human":"Human","zombie":"Zombie","humanDescription":"Follow the arrows and get through the obstacles before the zombies infect you!","zombieDescription":"Kill all the humans before they escape! Happy hunting!","youAreTheLastHuman":"You are the last human!","tapScreenToPay":"Tap screen to pay","pressFToPay":"Press f to pay","tapScreenToBuyGun":"Tap screen to buy {{gun}}","pressFToBuyGun":"Press f to buy {{gun}}","humansWin":"Humans win!","zombiesWin":"Zombies win!","humanTeamWinAward":"You escaped the Zombies!","zombieTeamWinAward":"You stopped the Humans from escaping!","firstKillAward":"First kill","finalKillAward":"Final kill","finalHumanAward":"You were the last Human alive","finalThreeHumanAward":"You were one of the last three Humans alive","firstZombieAward":"You were one of the first Zombies"},"oneblockGame":{"welcomeMessage":"Welcome!","skillNotReadyYet":"Skill is not ready yet!","minSkillLvlNotification":"You need to be level {{minSkillLevel}} to use this skill!","skillExpGain":"+{{skill}} Level exp","skillLevelGain":"+{{skill}} Level {{level}}","event":"EVENT","place":"place","theFastest":"the fastest","unscramble":"unscramble","type":"Type","typed":"typed","unscrambled":"unscrambled","placed":"placed","theFastestIn":"the fastest in\\n","phase":"Phase","nextPhase":"Next Phase","blocks":"Blocks mined","newPhase":"New Phase","lucky":"Lucky","skill":"Skill","active":"Active","ready":"Ready","mining":"Mining","digging":"Digging","chopping":"Chopping","phaseForest":"Forest","phasePlains":"Plains","phaseJungle":"Jungle","phaseUnderground":"Underground","phaseWinter":"Winter","phaseRainbow":"Rainbow","phaseOcean":"Ocean","phaseSwamp":"Swamp","phaseDungeon":"Dungeon","phaseDesert":"Desert","phaseVolcano":"Volcano","phasePlenty":"Plenty","phaseDesolation":"Desolation","phaseMoon":"Moon","phaseCanyon":"Canyon","phaseAbyss":"Abyss","cannotChangePhase":"Cannot change phase until unlocking all phases","changedPhase":"Changed Phase!","locked":"Locked","islandPhases":"Island Phases","skills":"Skills","islandConfig":"Island Config","playerIslands":"Player Islands","minSkill":"Reach level {{minSkillLevel}} to unlock Skill","miningSkillName":"Super Mining","miningSkillDescription":"Mine everything fast, with extra drops and a chance to strike ore!","duration":"Duration","rightClickToActivate":"Right click to activate","tapSkillButtonToActivate":"Tap the star button to activate","diggingSkillName":"Super Digging","diggingSkillDescription":"Dig at lightning speed, blocks drop themselves (silk touch)!","choppingSkillName":"Mega Chop","choppingSkillDescription":"Chop fast and find way more chests!","renameIsland":"Rename Island","renameIslandDescription":"Change your island name.","change":"Change","nameTooLong":"Name is too long!","setIslandNameMsg":"Set island name to {{islandName}}","nameTooShort":"Name is too short!","allowEdit":"Allow Edit","allowEditDescription":"Allow edit access to your island","allowEditWarning":"WARNING: This will allow anyone to take your blocks. Use at your own risk.","allowEditClickMsg":"Allow edit toggled!","prohibitEdit":"Prohibit Edit","prohibitEditDescription":"Remove edit access to your island","teleported":"Teleported!","reachPortalBeforeTeleport":"Reach your portal before using teleport!","island":"Island","totalBlocksMined":"Total blocks mined","doubleDropChance":"Double drop chance","playerIsland":"{{player}}\'s Island","oneblockNametagWelcome":"I\'m your One Block, break me!","shop_portalStatusTitle":"Portal status","shop_portalStatusDescription":"Set the status of your portal","shop_portalStatusChangedMessage":"Portal status changed!","portalConfig":"Portal Config","phaseHills":"Hills","phaseVillage":"Village","phaseBlossom":"Blossom","phaseCaves":"Caves","phaseRuins":"Ruins","phaseFrozen":"Frozen","phaseMountains":"Mountains","blocksToUnlock":"Blocks to unlock","portalSkinDefault":"Default","shop_portalSkinChangedMessage":"Portal Skin Changed!","islandClosed":"Closed","islandNotFound":"Cannot find the island. Report to discord if you see this often.","alreadyLoadedIsland":"This island is already loaded.","islandManager":"Island Manager","islandAccess":"Island Access","loadIsland":"Load Island","loadIslandDescription":"Switch to another island save.","newIsland":"Create New Island","newIslandDescription":"Create a brand new One Block island.","importIsland":"Import Island","importIslandDescription":"To import your island from another lobby, please visit that lobby and it will be imported automatically.","deleteIsland":"Delete Island","deleteIslandDescription":"Delete your current island. This action is IRREVERSIBLE. Type your island name \\"{{islandName}}\\" to confirm.","islandLoaded":"Successfully loaded island.","otherIslandSaved":"Your island \\"{{islandName}}\\" is saved. Play it from Shop > {{islandManager}} > {{loadIsland}}.","islandPartNotLoaded":"Part of your island didn\'t load. Rejoin to load it; until then it can\'t be edited.","islandPartNotLoadedGuest":"Part of this island didn\'t load, so it can\'t be edited until its owner rejoins.","islandNameMismatch":"Island name does not match. Deletion cancelled.","cannotDeleteLastIsland":"You cannot delete your only island. Create a new island first.","islandDeleted":"Successfully deleted island.","maxIslandsReached":"You have reached the maximum number of islands. Please delete one before creating another.","portalSkin":"Portal Skin","load":"Load","loadingIslandsTooQuickly":"You are switching islands too quickly! Please try again in 15 seconds.","shop_depositTitle":"Deposit all coins","shop_depositButton":"Deposit","shop_depositDescription":"Coins in bank: {{currentInBank}}. Unlock portal skins with more coins in the bank!","shop_depositMessage":"All coins deposited!","shop_withdrawTitle":"Withdraw coins","shop_withdrawButton":"Withdraw","shop_withdrawDescription":"Withdraw given number of coins from bank","shop_withdrawMessage":"Coins withdrawn!","shop_withdrawSomeMessage":"Withdrew {{coinsWithdrawn}} coins. Inventory full!","shop_withdrawNotEnoughCoins":"Can\'t withdraw that many coins","shop_withdrawNegative":"Need to withdraw more than 0 coins","shop_withdrawNotNumber":"Input a number to withdraw","portal_gold_0_description":"Unlock portal skin with 1000 coins in the bank","portal_gold_1_description":"Unlock portal skin with 50000 coins in the bank","portal_gold_2_description":"Unlock portal skin with 1000000 coins in the bank","portal_gold_0":"Wealthy","portal_gold_1":"Loaded","portal_gold_2":"Filthy Rich","maverickDialogue1_1_1":"Glad you could join us!","maverickDialogue1_1_2":"It was too quiet","maverickDialogue1_2_1":"Welcome to One Village!","maverickDialogue1_2_2to3":"I can remember when I learned my first spell right on that bridge","maverickDialogue1_3_1to2":"I hope I don\'t get lost again, I like this village","bankerDialogue1_1_1":"Hello! I\'m Bling Bling the banker!","bankerDialogue1_1_2":"The best banker in this dimension","bankerDialogue2_1_1to2":"You can deposit gold coins here, no need to spend them now","bankerDialogue2_2_1":"Just let me keep them safe...","bankerDialogue3_1_1to2":"I\'m good at keeping gold safe, I have been in this business forever","bankerDialogue4_1_1":"GIVE ME ALL YOUR GOLD","bankerDialogue4_1_2":"Whoops, haha, that came out wrong","bankerDialogue4_2_1":"I mean, may I please have your gold?","bankerDialogue4_2_2":"As a banker, I know how to handle it best","homePortal":"Teleport home","shop_hostileMobsTitle":"Hostile mobs","shop_hostileMobsDescription":"Enable/Disable hostile mobs spawning when breaking One Block","shop_hostileMobsChangedMessage":"Hostile mobs status changed!","farmerDialogue1_1_1":"Glad you could join us!","farmerDialogue1_1_2to3":"I\'m Fred the farmer, an old friend of Maverick\'s","farmerDialogue1_2_1":"Feel free to have a look at my wares","farmerDialogue1_2_2":"All our prices are udderly ridiculous","farmerDialogue2_1_1":"Quit horsing around!","farmerDialogue2_1_2":"I\'m feeling a bit sheepish","farmerDialogue3_1_1to2":"Great season for growing crops don\'t you think?","farmerDialogue4_1_1":"Check out our selection of mobs!","farmerDialogue4_1_2":"We\'ve got all kinds of stuff here","farmerDialogue4_2_1":"You can get yourself a new friend here.","farmerDialogue4_2_2to3":"Or something bit more dangerous if you\'re looking for a challenge","inventoryFullPurchase":"Inventory full, cannot purchase! Coins refunded","newPhaseHostileMobs":"This phase contains hostile mobs, enable them in the shop!","islandSettings":"Island Settings","role_visitor":"Visitor","role_miner":"Miner","role_builder":"Builder","addVisitor":"Add Visitor","addVisitorDescription":"Allow a player to visit your island even when the portal is closed.","addMiner":"Add Miner","addMinerDescription":"Allow a player to visit your island and mine the One Block, but not interact with anything else.","addBuilder":"Add Builder","addBuilderDescription":"Allow a player to visit and fully edit your island. WARNING: Builders can take your blocks and chests.","removeRole":"Remove Role","removeRoleDescription":"Remove a player\'s role on your island.","roleGranted":"Set {{player}}\'s role to","roleReceived":"{{player}} set your role to","roleRemoved":"Removed {{player}}\'s role from your island.","roleRemovedTarget":"Your role on {{player}}\'s island has been removed.","shop_rewardedAdTitle":"Watch Ad for Coins","shop_rewardedAdDescription":"Watch an ad to receive {{coins}} coins!","shop_rewardedAdCooldown":"Available again in {{minutes}} min","ftueMineFirstBlock":"Mine your One Block!","ftueMineMoreBlocks":"Mine 5 more blocks","ftueCollectItems":"Pick up your blocks","ftuePlaceBlocks":"Place 5 blocks to expand your island","ftueMineEvenMore":"Mine 10 more blocks","ftueTaskComplete":"Task Complete!","ftueStageComplete":"Great start! You\'ve got the basics!","ftueStageHeading":"TUTORIAL","ftueHintSwapTools":"Swap tools when needed","ftueHintMineMore":"Mine more if needed","ftueHintDontFall":"Try not to fall off!","ftuePlaceThreeBlocks":"Place 3 blocks to expand your island","ftueHintFallingIsSafe":"Fall off? You\'ll land back on your block","voidRescued":"Back on your block!","ftueVillageReached":"You\'ve reached the Village!","ftueStage2Heading":"PROGRESSION","ftueReachPlains":"Mine blocks to reach the Plains phase","ftueCollectCoins":"Collect 3 Gold Coins from chests","ftueLevelUpSkills":"Keep mining to level up your skills","ftueActivateSkill":"Hold a Pickaxe and right-click to activate","ftueActivateSkillTouch":"Hold a Pickaxe and tap the star button to activate","ftueHintNewPhases":"New phases unlock new blocks and mobs","ftueHintSaveCoins":"Save these for later","ftueHintSkillsUnlock":"Skills unlock at level 5","ftueHintSkillCooldown":"Skills make you mine faster!","ftueStage2Complete":"New phase unlocked!","ftueStage3Heading":"SKILLS","ftueStage3Complete":"Skills unlocked! You\'re making great progress!","ftueStage4Heading":"THE HUB","ftueVisitHub":"Walk into your portal to visit the Hub","ftueVisitOtherIsland":"Visit another player\'s island","ftueHintVisitOtherIsland":"Use the shop menu or a portal in the Hub","ftueReturnHome":"Return to your island","ftueOpenPortal":"Type /open in chat to open your portal","ftueHintPortalNearby":"Bridge over to the portal island close by","ftueHintHomePortal":"Use the portals or type /home in the chat","ftueHintLetOthersVisit":"Other players can visit your island!","ftueStage4Complete":"You\'ve discovered the Hub!","ftueStage5Heading":"RESOURCES","ftueReachHills":"Mine blocks to reach the Hills phase","ftueCollectOre":"Keep mining to collect Raw Iron","ftueExpandIsland":"Expand your island","ftueCraftIronPickaxe":"Craft an Iron Pickaxe","ftueHintCraftFromOre":"Use Iron Ore and Sticks at a crafting table","ftueHintRarerBlocks":"Higher phases have rarer blocks","ftueCraftStonePickaxe":"Craft a Stone Pickaxe","ftueHintCraftFromStone":"Use stone and planks at a crafting table","ftueHintOreFromPhases":"Ores appear in higher phases","ftueCollectCoal":"Collect Coal","ftueHintCoalFromOre":"Mine Coal Ore from the One Block","ftueSmeltIron":"Smelt Raw Iron into Iron Bars","ftueHintBuildFurnace":"Craft a Furnace to smelt ore","ftueHintBuildBig":"Build up and out!","ftueStage5Complete":"You\'re upgrading your gear!","ftueStage6Heading":"MOBS","ftueTameMob":"Tame a mob by feeding it an Apple","ftueHintTameMob":"Feed an animal to tame it","ftueKillMobs":"Defeat 3 mobs.\\nKeep mining to spawn more","ftueKeepMining":"Keep mining to discover new phases","ftueHintMobDrops":"Mobs drop useful items","ftueHintNewPhasesMobs":"New phases bring new mobs","ftueStage6Complete":"You\'ve conquered the island wildlife!","ftueStage7Heading":"SHOP AND BANK","ftueDepositCoins":"Visit the Banker in the Hub\\nto deposit coins","ftueKeepExploring":"Keep exploring!","ftueBuyFromShop":"Buy something from a shop","ftueHintBuyFromShop":"Shops are found in the Hub","ftueHintBankSafe":"Your bank balance is safe forever","ftueStage7Complete":"Tutorial complete! Enjoy One Block!","quests":"Quests","quest_dailyTitle":"Daily Quest","quest_weeklyTitle":"Weekly Quest","quest_noQuestYet":"Complete the tutorial to unlock quests!","quest_progress":"Progress","quest_reward":"Reward","quest_claim":"Claim Reward","quest_claimed":"Claimed!","quest_depositCoins":"Deposit {{target}} coins in the bank","quest_mineBlocks":"Mine {{target}} blocks","quest_mineBlocksInPhases":"Mine {{target}} blocks in 3 different phases","quest_winMinigame":"Win a minigame event","quest_breakChests":"Break {{target}} One Block chests","quest_chopWood":"Chop {{target}} wood blocks","quest_defeatMobType":"Defeat a {{mobType}}","quest_placeBlocks":"Place {{target}} blocks on your island","quest_visitIslands":"Visit {{target}} other players\' islands","quest_useEachSkill":"Use each active skill once","quest_mineDiamonds":"Mine {{target}} diamond ore","quest_findHubChests":"Find {{target}} chests in the Hub","guildPainter":"Painter\'s Guild","guildMonsterHunter":"Monster Hunter\'s Guild","guildFarmer":"Farmer\'s Guild","guildUpgrade":"Upgrade Guild","guildUpgradeButton":"Upgrade","guildUnlocks":"Unlocks:","guildUpgradeCostLabel":"Cost:","guildUpgradeSuccess":"Guild upgraded!","guildUpgradeMissingItems":"You don\'t have the required items!","guildTier":"Current tier","guildMaxTier":"Max Tier","guildMaxTierButton":"Maxed","quest_spendGold":"Spend gold in the Hub","quest_defeatHostileMobs":"Kill hostile mobs","quest_winMinigames":"Win minigames","quest_gainSkillLevels":"Gain skill levels","spencerDialogue1_1_1":"Welcome to the Painter\'s Guild!","spencerDialogue1_1_2":"Every block is a canvas if you squint hard enough","spencerDialogue5_1_1":"Need something painted? I\'m your man.","spencerDialogue5_1_2":"Just don\'t ask about the ceiling incident.","spencerDialogue2_1_1":"Did I ever tell you I painted Maverick\'s house?","spencerDialogue2_1_2":"He wanted \'Ocean Sunrise\'.","spencerDialogue2_1_3":"It came out more like \'Swamp at Dusk\'.","spencerDialogue3_1_1":"I see colours everywhere.","spencerDialogue3_1_2to3":"It\'s a gift. Also a problem when trying to sleep.","spencerDialogue4_1_1":"My art teacher said I had \'unique vision\'.","spencerDialogue4_1_2to3":"Pretty sure that was code for \'please stop eating the paints\'.","lorenzoDialogue1_1_1":"The name\'s Lorenzo.","lorenzoDialogue1_1_2":"Monster hunter by trade.","lorenzoDialogue1_1_3":"Mob drop seller... also by trade.","lorenzoDialogue2_1_1to3":"Back in my adventuring days, Maverick once teleported us into a chicken coop by accident.","lorenzoDialogue2_1_4":"We don\'t talk about it.","lorenzoDialogue3_1_1":"You want monsters dealt with?","lorenzoDialogue3_1_2":"I\'m your guy.","lorenzoDialogue3_1_3":"Reasonable rates. Unreasonable bravery.","lorenzoDialogue4_1_1to2":"People ask how I stay so calm around dangerous creatures.","lorenzoDialogue4_2_1":"The secret? I\'m not calm at all.","lorenzoDialogue4_2_2":"I\'m just very good at pretending.","gillDialogue1_1_1":"Hey there! I\'m Gill.","gillDialogue1_1_2":"Fred\'s partner in crime.","gillDialogue1_1_3":"Well, partner in farming, anyway.","gillDialogue1_2_1to2":"He handles the animals, I handle the crops.","gillDialogue1_2_3":"We try not to swap.","gillDialogue2_1_1":"Fred thinks he\'s the better farmer.","gillDialogue2_1_2":"I let him believe that.","gillDialogue2_1_3":"Keeps him motivated.","gillDialogue3_1_1":"Come check out our finest produce!","gillDialogue3_1_2to3":"Freshly grown, hand-picked, and only slightly talked to.","gillDialogue4_1_1to2":"Fred and I have been farming since before Maverick showed up.","gillDialogue4_2_1":"He brought all these magical portals.","gillDialogue4_2_2to3":"I just wanted a quiet life and some turnips.","lorenzoDialogue5_1_1":"Maverick and I used to adventure together.","lorenzoDialogue5_1_2":"He\'s the one who told me to set up here.","lorenzoDialogue5_2_1to2":"Good thing too, this village could use someone with my expertise.","nameAlreadyExists":"You already have an island with that name!","quest_unlockPhase":"Unlock a new phase","quest_defeatMobsWithoutDying":"Defeat {{target}} mobs without dying","mine":"Mine","mined":"mined","blocksWord":"blocks","guessTheWord":"Guess the word","guessed":"guessed","backwards":"backwards","trivia":"Trivia","answered":"answered","correctlyIn":"correctly in\\n","triviaPhaseCount":"How many phases are there in One Block?","triviaPortalMage":"What is the name of the Portal Mage?","triviaMostCompressedMessyStone":"What is the most compressed Messy Stone?","triviaLongestBlockName":"What is the longest block name in a One Block phase?","farming":"Farming","farmingSkillName":"Harvest Frenzy","farmingSkillDescription":"Auto-harvest nearby crops, instantly ripen immature crops, with bonus produce and gold crops!","goldCropChance":"Gold crop chance","goldCropShort":"Gold","sellGoldCrops":"Sell Gold Crops","sellGoldCropsDescription":"Sell all {{count}} of your Gold Crops for {{price}} coins each.","soldGoldCrops":"Sold {{amount}} Gold Crops for {{coins}} coins!","noGoldCrops":"You have no Gold Crops to sell.","rotatingTraderCategoryDescription":"Stock rotates daily (UTC). Rare finds don\'t stay long!","rotatingTraderResetHours":"{{hours}} hours left","rotatingTraderResetMinutes":"{{minutes}} minutes left","rotatingTraderResetSeconds":"{{seconds}} seconds left","rotatingTraderBuyDescription":"{{unitPrice}} coins each.","rotatingTraderSellDescription":"Sell all {{count}} for {{price}} coins each.","rotatingTraderSellTitle":"Sell {{itemName}}","rotatingTraderPurchasesRemaining":"Purchases left today: {{remaining}}/{{max}}","rotatingTraderSoldOut":"Sold out","rotatingTraderNoItemsToSell":"You have none of today\'s wanted item.","rotatingTraderSoldItems":"Sold {{amount}} items for {{coins}} coins!","rotatingTraderOfferExpired":"That offer has expired. Stock has rotated!","wrenDialogue1_1_1":"Fresh stock, new prices \u2014 every day.","wrenDialogue1_1_2":"Grab it before midnight UTC.","wrenDialogue2_1_1":"I travel between lobbies with the same cart.","wrenDialogue2_1_2":"Everyone sees the same deals. Fair\'s fair.","wrenDialogue3_1_1":"Sometimes I buy, sometimes I sell.","wrenDialogue3_1_2":"Check back tomorrow if you miss out.","buyHoeDescription":"A hoe lets you activate the Farming skill.","closedPortalBlocked":"Portal closed","closedPortalClosedLabel":"Portal closed","closedPortalEditorAccess":" \u2014 you and your builders can still enter","guildUpgradeMissingSkill":"You don\'t have the required skill level!","guildUpgradeSkillRequirementLabel":"Requires:","inventoryFullSellGoldCrops":"Inventory is too full to hold the coins from selling Gold Crops.","soldGoldCropsInventoryFull":"Sold {{amount}} Gold Crops for {{coins}} coins. Inventory too full to sell the remaining.","soldGoldCropsSomeToBank":"Sold {{amount}} Gold Crops for {{coins}} coins! Your inventory was full, so {{overflow}} went to your bank.","rotatingTraderSoldItemsSomeToBank":"Sold {{amount}} items for {{coins}} coins! Your inventory was full, so {{overflow}} went to your bank.","obPlaceHint":"Right-click the side of your block to place","obPlaceHintTouch":"Tap your block\'s side to place","obMineFirst":"Mine {{count}} more first","obPickABlock":"Pick a block (key {{key}}) to place it","obMineForBlocks":"Mine your block to get blocks to place","obCardMineFirst":"Hold left click on your block","obCardMineFirstTouch":"Press and hold your block","obCardMine":"Keep mining your block","obCardCollect":"Pick up your blocks","obCardPlains":"Mine to unlock Plains","obCardCoins":"Open chests for Gold Coins","obCardPlainsIn":"Plains in {{count}}","obPartyUnlocked":"{{phase}} unlocked!","obPartyNewBlocks":"New:","obPartyGift":"A gift chest is by your block!"},"greenvilleGame":{"welcomeMessage":"Welcome!","teleportedHome":"Teleported home!","recentActionText":"You can\'t do that right now!","backpackFull":"Backpack full!","backpackReturnSurface":"Return to the surface","backpackReturnSurfaceTouch":"Tap Return to head back up","farmOrderReady":"Ready! Deliver it to Tillie at the farm","marketPanelOrder":"Order","marketPanelCrate":"Crates","marketPanelDeliveries":"Deliveries","marketPanelTip":"Tip: {{seconds}}s","marketPanelReturn":"All picked! Take it back to Chip","marketPanelBackToBay":"Back to Greenville Grocers to finish your shift","marketPanelParcels":"Parcels left","marketPanelDelivered":"Delivered","marketPanelEarned":"Earned","marketDistance":"{{distance}} m","marketCountdownAdded":"+{{seconds}}s","placeGreenville":"Greenville","placeSewers":"Sewers","placeSpleef":"Spleef","placeYourHouse":"Your house","levelShort":"Lv {{level}}","levelMax":"MAX","jobLevel":"{{job}} level {{level}}","levelUpHeading":"Level up!","levelUpUnlockHeading":"Unlocked at {{job}} level {{level}}","tutGo":"Go","tutKnowThis":"I know this","tutSkip":"Skip","tutJobsTitle":"Pick a job to earn your first gold","tutPickerTitle":"Choose your home","tutPickerMoveIn":"Move in","tutCelebrateMovedIn":"Welcome home!","tutCelebrateFirstGold":"+{{gold}} gold \u2014 your first pay!","tutCelebrateFirstCar":"Your first car!","tutCelebrateLessonDone":"Nice work!","nextUnlock":"Next unlock","unlockAtLevel":"at Lv {{level}}","demolitionBayObject":"{{material}} {{object}}","farmGoldenChance":"Golden {{percent}}%","houseChipPvp":"PvP on","houseChipParkour":"Parkour on","houseChipVisitorsOff":"Visitors off","parkourBestTimes":"Best times","parkourTime":"{{seconds}}s","moodEnergyLabel":"Energy {{energy}}%","moodRestedGlyph":"Zz","farmWelcome":"Welcome to Greenville Farm! Harvest crops, then see Tillie by the barn to sell them or take her orders.","farmCropTooAdvanced":"This crop needs Farming level {{level}}.","farmInventoryFull":"Inventory full! Sell your produce to Tillie.","farmGoldenHarvest":"{{item}}! A golden harvest","farmGoldenWheat":"Golden Wheat","farmGoldenCarrot":"Golden Carrot","farmGoldenRawPotato":"Golden Potato","farmGoldenBeetroot":"Golden Beetroot","farmGoldenRice":"Golden Rice","farmGoldenLettucePlant":"Golden Lettuce","farmGoldenParsnipPlant":"Golden Parsnip","farmGoldenStrawberryBush":"Golden Strawberries","farmGoldenBlueberryBush":"Golden Blueberries","farmGoldenCauliflowerPlant":"Golden Cauliflower","farmGoldenRedCabbagePlant":"Golden Red Cabbage","farmGoldenTomatoPlant":"Golden Tomato","farmGoldenCranberries":"Golden Cranberries","farmGoldenSugarCanePlant":"Golden Sugar Cane","farmGoldenCoffeePlant":"Golden Coffee","farmGoldenCotton":"Golden Cotton","farmGoldenCorn":"Golden Corn","farmGoldenPumpkin":"Golden Pumpkin","farmGoldenChiliPepper":"Golden Chili Pepper","farmGoldenMelonSlice":"Golden Melon Slice","farmGoldenWatermelonSlice":"Golden Watermelon Slice","farmGoldenBanana":"Golden Banana","tillieTalk":"Orders and selling","farmOrderAccept":"Accept","farmOrderTrack":"Track","farmOrderTracking":"Tracking","farmOrderDeliver":"Deliver","farmOrderDelivered":"Order delivered! +{{gold}} gold","farmOrderDeliveredWithExp":"Order delivered! +{{gold}} gold, +{{exp}} exp","farmOrderSoupKitchen":"Diner Soup","farmOrderRootBox":"Root Veg Box","farmOrderBorscht":"Beetroot Borscht","farmOrderStableFeed":"Stable Feed","farmOrderRiceBowl":"Rice Bowls","farmOrderGardenSalad":"Garden Salad","farmOrderBerryPunnets":"Berry Punnets","farmOrderSundayRoast":"Sunday Roast","farmOrderSaladBar":"Salad Bar","farmOrderCauliflowerCheese":"Cauliflower Cheese","farmOrderCranberrySauce":"Cranberry Sauce","farmOrderBerryJam":"Berry Jam","farmOrderPickles":"Pickle Jars","farmOrderCoffeeMorning":"Coffee Morning","farmOrderTailor":"Tailor\'s Cotton","farmOrderPumpkinPie":"Pumpkin Pie","farmOrderCornRoast":"Corn Roast","farmOrderHarvestFestival":"Harvest Festival","farmOrderHotSauce":"Hot Sauce","farmOrderFruitStall":"Fruit Stall","farmOrderSmoothies":"Smoothie Bar","farmOrderCornFiesta":"Corn Fiesta","farmOrderMayorsBanquet":"Mayor\'s Banquet","farmStallSellSurplus":"Sell spare produce","farmStallSellAll":"Sell all produce","farmStallNothing":"No produce to sell","farmStallSold":"Sold for {{gold}} gold!","farmBoardTitle":"Tillie\'s Farm Stall","farmTillieName":"Tillie","farmBoardLevel":"Farming level {{level}}","farmBoardOrdersTab":"Orders","farmBoardStallTab":"Stall","farmBoardNew":"New","farmBoardAccepted":"Accepted","farmBoardReady":"Ready","farmBoardReadyCount":"{{count}} ready","farmBoardGolden":"Golden","farmBoardReward":"Reward","farmBoardMissing":"{{count}} missing","farmBoardPrices":"Today\'s prices","farmBoardGoldenCrops":"Golden crops","farmBoardGoldenBlurb":"Rare golden crop, worth far more than the plain kind.","farmBoardKept":"Kept for orders","farmBoardSpare":"Spare","farmBoardPriceEach":"Price each","farmBoardSell":"Sell {{count}}","farmBoardAllKept":"Your orders need all of these","tillieGreet":"Fresh from the fields? Fill my orders or sell me your produce!","tillieDelivered":"Just what I needed for the {{order}}! Here\'s {{gold}} gold.","tillieSold":"{{count}} produce for {{gold}} gold. Lovely, thank you!","groveProfessorPrompt":"Visit the Isle of Grove","groveProfessorGreet1":"Hee hee! The pigeons said you\'d come. They lie, mostly. Not today!","groveProfessorGreet2":"Shh! Don\'t tell the beaver. He thinks HE invented trees. Hee hee hee!","groveProfessorGreet3":"They built a whole city over my island! Well, near it. Somewhere. I lost it. Want to see it?","groveProfessorGreet4":"I\'ve sat on this humming box for ninety years. Or nine minutes. The maples remember!","groveProfessorGreet5":"Wheat that whispers! Aspens that gossip! The Grove misses you, I can tell. It told me!","groveProfessorWhisk":"Hold on to your hat! Hee hee!","groveProfessorKeepsake":"For you! Something to remember me by. Ask again when you want to go home. Hee hee!","groveKeepsakeInventoryFull":"Make room in your inventory for the Professor\'s keepsake","groveKeepsakeFound":"Keepsake {{found}}/{{total}} found!","groveKeepsakeTrade":"The Professor\'s Keepsakes","groveKeepsakeTradeButton":"Trade","groveKeepsakeTradeDescription":"Trade all {{total}} of the Professor\'s keepsakes for {{amount}} Blocks of Emerald, found nowhere else in Greenville. You have {{held}}/{{total}}: find him around the Isle of Grove for the rest.","groveKeepsakeMissing":"You need all {{total}} of the Professor\'s keepsakes","groveKeepsakeTraded":"You got {{amount}} Blocks of Emerald!","groveProfessorReturnPrompt":"Back to Greenville","groveProfessorTalkPrompt":"Talk","groveProfessorTowerBoardwalk1":"Rise and shine! Hee hee. Don\'t bother looking for the stairs. I already did.","groveProfessorTowerBoardwalk2":"Someone built that tower all the way up and forgot the way in. Very tidy of them.","groveProfessorShipDeck1":"Land ho! There\'s always land. That\'s the trouble with islands.","groveProfessorShipDeck2":"This ship hasn\'t sailed in years. Neither have I. We\'re both waiting for the right moment.","groveProfessorVillagePlaza1":"They sank this village to keep it a secret, then forgot the secret. I didn\'t. Hee hee!","groveProfessorVillagePlaza2":"See the green glow in the walls? Pick it all you like. It always grows back.","groveProfessorAspenCabin1":"The aspens whisper about you. Only nice things. Mostly.","groveProfessorAspenCabin2":"Knock knock! Don\'t answer. Nobody lives here. Except me, sometimes.","groveProfessorBarnLoft1":"Wheat that whispers! I told you so. Listen closer.","groveProfessorBarnLoft2":"I count the hay bales every night. There\'s always one more than yesterday.","groveProfessorWindmill1":"The windmill only turns when nobody\'s watching. Hee hee!","groveProfessorWindmill2":"Ah, you again. Or you for the first time. Hard to tell in this light.","groveProfessorLonelyHut1":"The maples remember everyone who chops them. They\'re very forgiving.","groveProfessorLonelyHut2":"End of the island! Or the start. It depends which way you\'re facing.","groveNoHouse":"Your house is in Greenville: type /house to go back.","jobs":"Jobs","map":"Map","mapZoomIn":"Zoom in","mapZoomOut":"Zoom out","market":"Market","demolition":"Demolition","mining":"Mining","woodcutting":"Woodcutting","farming":"Farming","isleOfGrove":"Isle of Grove","redWoolDescription":"Used to eliminate players in Parkour Mode","spikesDescription":"Hurts players who touch it in houses with PvP or Parkour Mode on","killSpikesDescription":"Eliminates players who touch it in houses with PvP or Parkour Mode on","yellowWoolDescription":"Used to set checkpoints in Parkour Mode","lightBlueWoolDescription":"Used to set start block in Parkour Mode","orangeWoolDescription":"Used to set end block in Parkour Mode","flowerPackDescription":"Gives two random sets of three flowers","woolPackDescription":"Gives two random sets of five wool blocks","arenaWelcomeMesage":"Welcome to the Arena! Battle other players here","arenaRewardMessage":"Eliminated {{opponent}}! You have {{eliminationCount}} eliminations. Rewarded {{goldReward}} gold.","demolitionWelcomeMessage":"Welcome to demolition! Help destroy blocks and earn money. You have been equipped with a booster to jump more, try it!","demolitionPowerBoost":"POWER BOOST!","rewardMessage":"Great job, earned {{goldEarned}} gold!","rewardMessageWithExp":"Great job, earned {{goldEarned}} gold and {{expEarned}} exp!","demolitionAdvice":"Break more blocks! Remember you can multi-jump!","demolitionBigRewardMessage":"Demolished building, earned {{goldEarned}} gold","demolitionBigRewardMessageWithExp":"Demolished building, earned {{goldEarned}} gold and {{expEarned}} exp","demolitionPower":"Power","demolitionPoints":"Points","marketWelcomeMessage":"Welcome to the market! Help customers and earn gold. Find some {{block}}!","marketNewBlock":"Now find some {{block}}!","marketEarningPower":"Earning Power","marketMoneyBoost":"MONEY BOOST!","miningWelcomeMessage":"Welcome to Mining! Mine blocks and return them to the camp to earn riches!","miningInsideMineMessage":"You must be inside the mine!","miningMineralTooAdvanced":"The mineral is too advanced to mine, level up first!","miningBackpackFull":"Backpack full, get to the surface to sell!","miningStuckKeyboard":"Stuck? Press F to teleport up!","miningStuckMobile":"Stuck? Press the \'Up\' button to teleport up!","miningDepth":"Depth","miningValue":"Value","miningBackpack":"Backpack","miningMineCollapsed":"The mine collapsed! New treasure awaits","quarryWelcome":"Welcome to the Quarry! Step onto a green Drill Bay to take a drill into the caves, or walk down and mine ore with a pickaxe. Nugget buys your ore up here!","quarryDrillHelp":"Drive into ore to chip off shards: every {{shards}} make one ore. Look down to reach low ore and up for high ore. Crouch to climb out.","quarryOreTooAdvanced":"This ore needs Mining level {{level}}.","quarryNeedPickaxe":"Mine this ore with a better pickaxe!","quarryOreUnloaded":"Your ore is in your inventory: sell it to Nugget for gold!","quarryOreBroughtUp":"+{{exp}} Mining exp for the ore you brought up! Sell it to Nugget for gold.","quarryReturn":"Return","quarryTierCoal":"Coal Level","quarryTierIron":"Iron Level","quarryTierGold":"Gold Level","quarryTierDiamond":"Diamond Level","quarryTierMoonstone":"Moonstone Level","oreBuyerPrompt":"Sell ore","oreBuyerGreet":"Bring your ore up from the caves and I\'ll buy the lot!","oreBuyerTitle":"Nugget\'s Ore Exchange","oreBuyerName":"Nugget","oreBuyerLevel":"Mining level {{level}}","oreBuyerLocked":"Needs Mining level {{level}}","oreBuyerPriceEach":"Price each","oreBuyerRare":"Rare","oreBuyerHeld":"{{count}} held","oreBuyerSell":"Sell {{count}}","oreBuyerSellNone":"None to sell","oreBuyerSellAll":"Sell all ore","oreBuyerLegendary":"Rare! Worth far more than the ore around it.","oreBuyerTip":"Deeper caves open as your Mining level rises, with faster drills and richer ore.","marketStreetWelcome":"Welcome to Market Street! In Greenville Grocers, ask Chip at the tills for an order, Bruno in the storeroom for crates to stock or Dash out back for a delivery shift.","marketClerkPrompt":"Take an order","marketClerkGreet":"Hey hey! Fresh order, hot off the till. Grab it and get picking!","marketForemanPrompt":"Take crates","marketForemanGreet":"Shelves won\'t stock themselves! Grab some crates and carry them to their shelf.","marketDispatcherPrompt":"Start a delivery shift","marketDispatcherGreet":"Parcels are waiting! Hop in a van and beat the clock.","marketOrderStill":"Still to pick: {{items}}","marketNotOnOrder":"That\'s not on your order.","marketNeedOrder":"Ask Chip at the tills for an order.","marketShelvesBare":"The shelves are bare! Try again in a moment.","marketCrateNew":"Carry your crates close to the {{good}} shelf to stock it!","marketNeedCrate":"Take crates from Bruno in the storeroom to stock the shelves.","marketSlotEmpty":"That slot is empty: pick from a stocked one.","marketCrateUnfinished":"Stock the rest of your crates first: {{count}} left.","marketShelvesFull":"The shelves are full! Come back in a moment.","marketLocked":"{{job}} opens at Market level {{level}}.","marketStocking":"Stocking","marketAisleProduce":"Produce aisle","marketAisleThreads":"Threads aisle","marketAisleGarden":"Garden aisle","marketAisleHome":"Home & Hearth aisle","marketPacked":"Order packed!","marketStocked":"Shelf stocked!","marketDelivered":"Delivered to {{neighbourhood}}!","marketGrade_speedy":"Speedy!","marketGrade_onTime":"On time!","marketLucky":"Golden x3!","marketShiftDone":"All delivered! {{count}} parcels for {{gold}} gold. Ask Dash for another shift.","marketShiftOver":"Time\'s up! {{count}} parcels delivered for {{gold}} gold.","marketShiftLeftVan":"You left your van, so your shift is over. {{count}} parcels delivered for {{gold}} gold.","marketShiftEnded":"Your shift is over. {{count}} parcels delivered for {{gold}} gold.","marketDeliveries":"Deliveries","boardYouHave":"You have","boardLevelBadge":"Level {{level}}","boardExpGain":"+{{exp}} exp","demolitionYardWelcome":"Welcome to the Demolition Yard! Fire your launcher into the pits to blast the buildings apart. Talk to Grubnik to switch explosive.","demolitionYardTooTough":"Too tough! Breaking {{material}} needs Demolition level {{level}}.","demolitionTimber":"Timber","demolitionBrick":"Brick","demolitionConcrete":"Concrete","demolitionGrubnikName":"Grubnik","demolitionGrubnikPrompt":"Choose explosive","demolitionGrubnikGreet":"Step right up, pal! Pick one of my beauties and blast that junk into gold!","demolitionGrubnikPicked":"Fine choice, pal! Go make some noise.","demolitionGrubnikUnlocked":"Well, well, pal! You\'ve earned my {{explosive}}. Come and grab one of my finest beauties!","demolitionYardInventoryFull":"Make room in your inventory for your launcher.","demolitionYardTooNearStreet":"Step back from the street to fire.","demolitionYardDemolished":"Demolished! +{{gold}} gold bonus","demolitionYardIncoming":"Rebuilding...","demolitionDepotTitle":"Grubnik\'s Explosives","demolitionDepotIntro":"Pick one of my beauties, pal. One at a time!","demolitionDepotLevel":"Demolition level {{level}}","demolitionDepotLocked":"Needs Demolition level {{level}}","demolitionDepotMaxLive":"Up to {{count}} out at once","demolitionDepotLoad":"Load it","demolitionDepotPicked":"Loaded","lumberBoardTitle":"Timbertooth\'s Lumber Board","lumberBoardIntro":"Fill my orders or sell me your wood. Every log counts!","lumberBoardLevel":"Woodcutting level {{level}}","lumberBoardOrders":"Orders","lumberBoardReward":"Reward","lumberBoardStateNew":"New","lumberBoardStateAccepted":"Accepted","lumberBoardStateReady":"Ready","lumberBoardReadyCount":"{{count}} ready","lumberBoardAccept":"Accept","lumberBoardTrack":"Track","lumberBoardTracking":"Tracking","lumberBoardDeliver":"Deliver","lumberBoardDeliverMissing":"{{count}} missing","lumberBoardSellHeading":"Sell wood","lumberBoardSellAll":"Sell all spare wood","lumberBoardSell":"Sell {{count}}","lumberBoardSellKeptAll":"Kept for your orders","lumberBoardSellNone":"None to sell","lumberBoardSellHeld":"{{count}} spare","lumberBoardSellEach":"Price each","lumberBoardSellKept":"Kept for orders","lumberBoardSellSpare":"Spare","lumberTrackerReady":"Bring it to Timbertooth","dealershipGarageTitle":"Del\'s Garage","dealershipGarageIntro":"Which one are you driving today, friend?","dealershipGarageTip":"Your car waits for you at the pick-up bay.","dealershipGarageEmpty":"You don\'t own a car yet. Buy one in the showroom.","dealershipGarageTakeOut":"Take it out","dealershipGarageBringBack":"Bring it back to the bay","dealershipGarageOut":"Out","dealershipWelcome":"Welcome to Wheeler\'s Wheels! Interact with a car in the showroom to buy it. Del Wheeler in the sales office brings out any car you own.","dealershipDelPrompt":"Choose your car","dealershipDelName":"Del","dealershipDelGreet":"Step right in, friend! Every one of these beauties runs like a dream.","dealershipOwned":"Owned","dealershipBuyQuestion":"Buy the {{car}} for {{price}} gold?","dealershipNeedGold":"You need {{gold}} more gold for the {{car}}.","dealershipAlreadyOwned":"The {{car}} is yours! Ask Del in the sales office to bring it out.","dealershipBought":"The {{car}} is yours!","dealershipNotYourCar":"That\'s {{name}}\'s car.","dealershipCarFull":"{{name}}\'s car is full.","dealershipGetOutFirst":"Get out of your vehicle first.","dealershipRecallCooldown":"Wait a moment before calling your car again.","dealershipSpawnFailed":"Your car couldn\'t be brought out. Try again in a moment.","dealershipNoRoom":"There\'s no room for your car here. Find some open ground.","dealershipNoCarsHere":"Your car can\'t come in here. Call it from the street.","dealershipVehicleItemRefused":"This vehicle can\'t be placed here.","dealershipDrivePrompt":"Drive","dealershipRidePrompt":"Ride along","demolitionStickyBomb":"Sticky Bomb","demolitionStickyBombBlurb":"Sticks where it lands and goes off by itself.","demolitionImpactGrenade":"Impact Grenade","demolitionImpactGrenadeBlurb":"Bursts on the first thing it hits.","demolitionStickyCharge":"Sticky Charge","demolitionStickyChargeBlurb":"Sticks where it lands. Set them all off with Attack.","demolitionClusterBomb":"Cluster Bomb","demolitionClusterBombBlurb":"Splits into five bomblets.","demolitionRocket":"Rocket","demolitionRocketBlurb":"Flies straight and bursts on impact.","demolitionCottage":"Cottage","demolitionHouse":"House","demolitionApartments":"Apartment Block","lumberMillWelcome":"Welcome to the Lumber Mill! Chop any tree for Woodcutting exp: it grows back in seconds. Timbertooth in the mill buys your wood and gives out orders.","tutHome":"This is your home!","tutGoFarm":"Head to the Farm to earn your first gold!","tutCarSave":"Save up {{goal}} gold for your first car!","tutFarmHarvest":"Hold left click on ripe crops to harvest them!","tutFarmHarvestTouch":"Hold on ripe crops to harvest them!","tutFarmSell":"Sell your crops to Tillie by the barn!","tutMillChop":"Hold left click on a tree to chop it!","tutMillChopTouch":"Hold on a tree to chop it!","tutMillSell":"Sell your wood to Timbertooth in the mill!","tutQuarryOre":"Step on a green Drill Bay to drill for ore!","tutQuarryUnload":"Fill your backpack, then press F to come back up!","tutQuarryUnloadTouch":"Fill your backpack, then tap Return to come back up!","tutQuarrySell":"Sell your ore to Nugget!","tutMarketOrder":"Ask Chip at the tills for an order!","tutMarketPick":"Hold left click on the goods on your list to pick them!","tutMarketPickTouch":"Hold on the goods on your list to pick them!","tutMarketHandIn":"Bring the order back to Chip!","tutDemolitionFire":"Right click a pit to fire your launcher!","tutDemolitionFireTouch":"Tap a pit to fire your launcher!","tutDemolitionPaid":"Keep blasting the building to get paid!","tutCarGo":"Go to Wheeler\'s Wheels to get your first car!","tutCarBuy":"Walk up to the {{target}} and buy it!","tutCarGetIn":"Hop into your new car!","tutCarHome":"Drive your car home!","tutCarRecall":"Press J to call your car anytime!","tutCarRecallTouch":"Tap the car button to call your car anytime!","tutMarkHome":"Your home","tutMarkCrops":"Crops","tutMarkWoods":"Trees","tutMarkDrillBay":"Drill Bay","tutMarkHopper":"Hopper","tutMarkChip":"Chip","tutMarkPit":"Pit","tutMarkDel":"Del Wheeler","tutMarkYourCar":"Your car","lumberTimbertoothName":"Timbertooth","lumberTimbertoothPrompt":"Orders and wood prices","lumberTimbertoothGreet":"Wood in, gold out. Orders are on the board.","lumberTimbertoothDelivered":"Good, solid wood. Fair pay. Next order\'s up.","lumberTimbertoothThanks":"{{order}}, all there! I\'ve pinned up a fresh ticket for you.","lumberTimbertoothBought":"That\'s {{count}} more for the stack. Pleasure doing business!","smuglynPrompt":"Browse contraband","smuglynSubtitle":"Sells what the Authorities left out","smuglynApproach1":"Psst. Keep it down. As far as the Authorities know, these blocks were never added to Greenville. Let\'s keep it that way.","smuglynApproach2":"Built this whole cistern myself. The Authorities never put it on any plan, so it doesn\'t exist. Neither do I.","smuglynApproach3":"Everything in my pack is perfectly harmless. Perfectly illegal, mind you, but harmless.","smuglynApproach4":"The Authorities are always watching. Well, reading the logs. Same thing. Have a look before the next update patches me out.","smuglynApproach5":"If anyone with a fancy name tag asks, you never saw me, and you definitely didn\'t buy a statue down here.","smugglerTitle":"Smuglyn\'s Pack","smugglerName":"Smuglyn","smugglerPrice":"Price","smugglerIntro":"Blocks the Authorities never let into Greenville, smuggled in from other worlds. Strictly gold, no receipts.","smugglerRotatesHours":"Next shipment in {{hours}}h {{minutes}}m","smugglerRotatesMinutes":"Next shipment in {{minutes}}m","smugglerRotatesSoon":"Next shipment any moment now","smugglerBuy":"Buy","smugglerJustBought":"Bought!","smugglerSoldOut":"Sold out","smugglerAmount":"\xd7{{amount}}","smugglerBought":"Pleasure doing business. You didn\'t get that from me.","smugglerRefusedTooFar":"Come closer. I\'m not shouting prices across a sewer.","smugglerRefusedUnknown":"Never heard of it, and I\'ve heard of everything.","smugglerRefusedStockChanged":"A fresh shipment just came in. Have another look.","smugglerRefusedSoldOut":"One per customer per day, or the Authorities start asking questions.","smugglerRefusedMissingGold":"You need more gold for that. Smuggling isn\'t cheap.","smugglerRefusedInventoryFull":"Your inventory\'s full. Make some room first.","lumberSold":"Sold for {{gold}} gold","lumberOrderDelivered":"Order delivered! +{{gold}} gold, +{{exp}} exp","lumberOrderFirewood":"Firewood Bundle","lumberOrderAspenPosts":"Aspen Posts","lumberOrderKindling":"Kindling","lumberOrderPlankStack":"Plank Stack","lumberOrderOrchardLadders":"Orchard Ladders","lumberOrderPicnicBench":"Picnic Bench","lumberOrderFenceRepairs":"Fence Repairs","lumberOrderWorkshop":"Workshop Kit","lumberOrderCabinDoors":"Cabin Doors","lumberOrderFruitCrates":"Fruit Crates","lumberOrderHayLoft":"Hay Loft","lumberOrderRowingBoat":"Rowing Boat","lumberOrderOrchardGate":"Orchard Gate","lumberOrderSoupBowls":"Soup Bowls","lumberOrderCherryArch":"Cherry Blossom Arch","lumberOrderBeachHut":"Beach Hut","lumberOrderShipMast":"Ship Mast","lumberOrderJungleTreehouse":"Jungle Treehouse","lumberOrderMangoStall":"Mango Stall","lumberOrderSpectralShrine":"Spectral Shrine","lumberOrderGrandHall":"Grand Hall","spleefWelcome":"Welcome to Spleef! Make all other players fall to win. 2 players needed for game to start","spleefPlayerWonGame":"{{player}} won the game!","spleefYouWon":"You won! Earned {{goldEarned}} gold","spleefEliminatedPlayer":"You eliminated {{player}}! Earned {{goldEarned}} gold","spleefEliminations":"Eliminations","spleefWins":"Wins","spleefGameStartCounter":"Game starting in {{seconds}}","townSquare":"Town Square","arena":"Arena","fastTravelDescription":"Travel to {{location}}","fastTravelBoughtMessage":"Traveled to {{location}}!","plotWoodenHouse":"Wooden House","plotMedievalHouse":"Medieval House","plotHobbitHole":"Hobbit Hole","plotEmptyPlot":"Empty Plot","plotStarterParkourPlot":"Starter Parkour Plot","plotModernHouse":"Modern House","plotModernHouse2":"Modern House 2","plotPvPArena":"PvP Arena","plotJapaneseHouse":"Japanese House","plotModernHouse3":"Modern House 3","plotGatedWoodenHouse":"Gated Wooden House","plotCountryHouse":"Country House","plotGreenMushroomHouse":"Green Mushroom House","plotRedMushroom":"Red Mushroom","plotCastle":"Castle","plotTreehouse":"Treehouse","plotParkourBase":"Parkour Base","plotEmptyPlot2":"Empty Plot 2","plotEmptyPlot3":"Empty Plot 3","unlockHouse":"Unlock {{houseName}}.","onHouseBought":"{{houseName}} unlocked.","houseChangeDescription":"Change your home to {{houseName}}","houseOnChange":"House Changed to {{houseName}}","houseStillLoading":"Your house is still loading. Try again in a moment.","houseLoadFailed":"Your house couldn\'t load. Rejoin to get it back.","locked":"Locked","travel":"Travel","onBuyMessage":"{{name}} bought!","unlockedFastTravel":"Unlocked fast travel for {{location}}!","bedDescription":"Bed level {{level}}\\nResting increases earnings\\nBetter bed level = more earnings","homeHostParty":"Host PARTY!","homeHostPartyBuyText":"Host!","homeHostPartyDescription":"Invite everyone to your house","homeHostPartyClickMessage":"Invited everyone to your house!","homeRenameHouse":"Rename House","homeRenameHouseDescription":"Change your house name","homeRenameHouseClickMessage":"Change","homeAllowEntry":"Allow Entry","homeAllowEntryDescription":"Toggle access to your home","homePvP":"Player Fighting","homePvPDescription":"Enable player vs player combat in your home","homeParkour":"Parkour","homeParkourDescription":"Enable parkour blocks in your home","homeCannotPlaceBed":"Cannot place a bed in plot border","homeAvoidRedWool":"Avoid the red wool!","homeParkourStuck":"Stuck? Type {{command}} to leave the house","homePlayerCompletedParkour":"{{player}} completed parkour in {{time}} seconds!","homeParkourModeOn":"Parkour mode is on! Red wool eliminates you and yellow wool activates checkpoints","homeNotAllowedEntry":"You are not allowed to enter {{player}}\'s house","nameTooLong":"Name too long!","homeNameChange":"Set house name to {{houseName}}","homeInvitePlayersTimer":"You can invite players in {{time}} seconds!","homePartyJoinRequest":"{{player}} is hosting a party! Join?","homeMustUnlockSetting":"Must unlock {{settingName}} from shop first!","homeNotInAHouse":"You are not in a house","homeTeleportedOut":"Teleported out!","homePlayerNotRecognised":"Player name not recognised","homePlayersHouse":"{{player}}\'s House","homeParkourCheckpointSaved":"Checkpoint saved","prohibitEdit":"Prohibit Edit","prohibitEditDescription":"Remove edit access to your house","prohibitEditOnBought":"Allow edit toggled!","prohibitEditRemove":"Removed {{player}} from your plot editors list.","prohibitEditYouWereRemoved":"You have been removed from {{player}}\'s plot editors list.","enteringZone":"Entering {{zoneName}} zone","home":"Home","luck":"Luck","fastTravel":"Fast Travel","houses":"Houses","houseConfig":"House Config","packs":"Packs","rewards":"Rewards","watchAd":"Watch Ad","noThanks":"No Thanks","thanksForWatching":"Thanks for watching!","jobIncomeBoost":"{{percent}}% Job Income","jobIncomeBoostDescription":"Watch an ad for {{percent}}% more job income for {{minutes}} minutes.","jobIncomeBoostPrompt":"Watch an ad for {{percent}}% more job income for {{minutes}} minutes!","jobIncomeBoostActiveDescription":"{{percent}}% job income boost active!\\nTime remaining: {{time}}","jobIncomeBoostActiveButton":"Active ({{time}})","jobIncomeBoostActivated":"{{percent}}% job income boost activated for {{minutes}} minutes!","jobIncomeBoostAlreadyActive":"Your job income boost is already active!","freeCoins":"Free Coins","freeCoinsDescription":"Watch an ad for {{amount}} coins.","freeCoinsPrompt":"Watch an ad for {{amount}} coins!","freeCoinsCooldownDescription":"Cooldown: {{time}}","freeCoinsCooldownButton":"Cooldown ({{time}})","freeCoinsReceived":"You received {{amount}} coins!","freeCoinsOnCooldown":"Free coins are on cooldown for another {{time}}."},"piratesGame":{"default":"Default","engineer":"Engineer","juggernaut":"Juggernaut","keeper":"Keeper","leaper":"Leaper","navigator":"Navigator","plunderer":"Plunderer","swashbuckler":"Swashbuckler","bomber":"Bomber","boxer":"Boxer","cannoneer":"Cannoneer","medic":"Medic","pegleg":"Pegleg","rafter":"Rafter","scout":"Scout","captain":"Captain","drunkard":"Drunkard","firebreather":"Firebreather","ghost":"Ghost","hawk":"Hawk","hitman":"Hitman","admiral":"Admiral","portalmaster":"Portalmaster","raven":"Raven","scoundrel":"Scoundrel","maniac":"Maniac","maniacDescription":"Gain {{number}} second(s) of increased damage after kills","bridger":"Bridger","bridgerDescription":"{{number}}% chance to recover placed blocks","arrowhead":"Arrowhead","arrowheadDescription":"{{number}}% chance to immediately recover fired arrows","leech":"Leech","leechDescription":"Gain {{number}} health after each kill","resistance":"Resistance","resistanceDescription":"Gain {{number}} seconds of damage reduction when the game starts","rusher":"Rusher","rusherDescription":"Gain {{number}} seconds of speed when the game starts","baker":"Baker","bakerDescription":"{{number}}% chance of getting bread after each kill","frost":"Frost","frostDescription":"{{number}}% chance of slowing a player down when you hit them with an arrow","inferno":"Inferno","infernoDescription":"{{number}}% chance of getting a fireball after each kill","selectKitFailureMessage":"You cannot select kits whilst in a game!","defaultDescription":"Just a dirty scrub...","engineerDescription":"Get a pick, an axe and Granite Bricks!","juggernautDescription":"Be an absolute UNIT","keeperDescription":"Keep your inventory on death!","leaperDescription":"Get a Jump Potion!","navigatorDescription":"Find enemy spawns!","plundererDescription":"Place a chest and it\'ll fill with loot!","sniperDescription":"No-scope fools with a Diamond Bow and extra arrows!","sniper":"Sniper","swashbucklerDescription":"Place Cobwebs and Ladders!","bomberDescription":"Fire in the hole!","boxerDescription":"Slow and deal more damage with your fists!","cannoneerDescription":"Fire 2 cannon balls at once when using cannons!","medicDescription":"Heal your wounded hearties!","peglegDescription":"Knock foes back with a hefty peg leg!","rafterDescription":"Use boats to ride the waves!","scoutDescription":"Double jump!","captainDescription":"Rally your comrades! Nearby allies will get some Damage Reduction...","drunkardDescription":"Swig rum and toss Rakija cocktails!","firebreatherDescription":"Get a bunch more fireballs!","ghostDescription":"Teleport! But only for a limited time...","hawkDescription":"Soar through the air and hunt your prey!","hitmanDescription":"Get an Iron Crossbow and Poison Arrows!","admiralDescription":"Request an artillery strike!","portalmasterDescription":"Open portals for your allies!","ravenDescription":"Triple jump and bomb your enemies with splash potions!","scoundrelDescription":"Turn invisible and backstab your enemies!","gamesPlayed":"Games Played:","wins":"Wins:","startMessage":"Ahoy! Destroy the enemy\'s spawn blocks to win!","cannonMessage":"Click {{team}} Glass to fire cannons!","lootMessage":"LOOT has been refilled!!!","artilleryBeacon":"Artillery Beacon","artilleryBeaconDescription":"Place to request an artillery strike!","winMessage":"{{team}} TEAM WINS!","goldOnWinMessage":"You get {{gold}} gold!!!","goldOnFinalKillMessage":"+{{gold}} gold for killing {{playerName}}","cowardsCurseMessage":"Return to the fight or perish, coward...","raftersSeaSicknessMessage":"Get to land or drown!","spawnsLeft":"{{spawnCount}} Spawns Left","playersLeft":"{{playerCount}} Players Left","playerLeft":"{{playerCount}} Player Left","cowardCannotHealMessage":"A coward cannot heal...","compassDisplayNameNearestPlayer":"Nearest Player - {{targetName}} ({{targetTeam}})","compassDisplayNameNearestSpawn":"Nearest Spawn ({{targetTeam}})","defeat":"Defeat!","victory":"Victory!","compassDisplayNameTeamEliminated":"The {{team}} team has been eliminated!","compassDisplayNameTeamsEliminated":"The {{firstTeams}} and {{lastTeam}} team has been eliminated!","cantFireEnemyCannonMessage":"You can\'t fire an enemy cannon!","cannonReloadingMessage":"Cannon reloading!","cantDestroyFriendlyCannonMessage":"You can\'t destroy a friendly cannon!","cantDestroyFriendlySpawnBlockMessage":"You can\'t destroy a friendly spawn block!","cantDestroySpawnBlockWhilstInvisibleMessage":"You can\'t destroy spawn blocks whilst invisible!","enemyCannonBrokenMessage":"Enemy cannon broken! It will reload soon...","cantDestroyReloadingCannonMessage":"You can\'t destroy a reloading cannon!","cantBuildOnTopOfSpawnBlockMessage":"You cannot build on top of a spawn block!","tooCloseToPortalKeystoneMessage":"Too close to existing Portal Keystone!","tooCloseToSpawnBlockMessage":"Too close to spawn block!","portalOpenedMessage":"{{playerName}} has opened a portal!","portalDestroyedMessage":"Your Portal Keystone has been destroyed!","cantCraft":"Pirates can\'t craft a:","plunderersChestMessage":"This is a plunderer\'s chest!","cantDestroyFriendlyArtilleryBeaconMessage":"You can\'t destroy a friendly artillery beacon!","artilleryBeaconOnCooldownMessage":"Artillery beacon is on cooldown!","requestingArtilleryMessage":"{{playerName}} is requesting artillery!","artilleryBeaconDestroyedMessage":"{{playerName}}\'s artillery beacon has been destroyed!","artilleryStrikeIncomingMessage":"{{playerName}}\'s artillery strike is INCOMING!","boxingGloves":"Boxing Gloves","boxingGlovesDescription":"Use me to deal bonus damage and slow your enemies!","lootChest":"Loot Chest","lootChestDescription":"Place me and I\'ll fill with loot!","pegLeg":"Peg Leg","rum":"Rum","rumDescription":"Gives Strength and Slowness","rakija":"Rakija Cocktail","rakijaDescription":"Deals damage and knocks back","hauntingOrb":"Haunting Orb","hauntingOrbDescription":"Teleport to the landing location! But only for a limited time...","hawksGlider":"Hawk\'s Glider","portalKeystone":"Portal Keystone","portalKeystoneDescription":"Place two to create a portal!","scoundrelPotionDescription":"Backstabs while invisible deal bonus damage!","goldOnSpawnBlockBreakMessage":"+{{gold}} gold for breaking a spawn!","noSpawnBlocksLeftMessage":"The {{team}} team has no spawn blocks left!","yourTeamHasNoSpawnBlocksLeftMessage":"YOUR TEAM has no spawn blocks left!","noSpawnBlocksLeftWithCompassMessage":"Use your Compass to hunt them down...","teamEliminatedMessage":"The {{team}} team has been ELIMINATED!","boxersDaze":"Boxer\'s Daze","lootChestCooldown":"Loot Chest Cooldown","raftersSeaSickness":"Rafter\'s Sea Sickness","raftersSeaSicknessImmunity":"Rafter\'s Sea Sickness Immunity","scoutsWeakness":"Scout\'s Weakness","captainsDefense":"Captain\'s Defense","captainsSpeed":"Captain\'s Speed","firebreathersRegeneration":"Firebreather\'s Regeneration","ghostsInvisibility":"Ghost\'s Invisibility","ghostsRegeneration":"Ghost\'s Regeneration","hitmansPoison":"Hitman\'s Poison","artilleryCooldown":"Artillery Cooldown","portalCooldown":"Portal Cooldown","ravensWeakness":"Raven\'s Weakness","cowardsCurse":"Coward\'s Curse","ghostHaunting":"Haunting...","spawnPointBrokenMessage":"{{team}} team spawn broken by:"},"mmGame":{"survivalReward":"Survival Reward: +{{goldEarned}} gold","pickupMoonstone":"Picked up a moonstone! +{{goldEarned}} gold","survivedGame":"Survived the game! +{{goldEarned}} gold","winAsMurderer":"Won as murderer! +{{goldEarned}} gold","killMurderer":"Killed the Murderer! +{{goldEarned}} gold","killInnocentAsMurderer":"Killed an Innocent! +{{goldEarned}} gold","killDetectiveAsMurderer":"Killed the detective! +{{goldEarned}} gold","saidGG":"Said gg! +{{goldEarned}} gold","murdererGettingWeapon":"The murderer gets their weapon in","youNeedMoonstone":"You need {{amount}} {{moonstone}} to do that!","dailyQuestComplete":"You completed the Daily Quest \\"{{questName}}\\"!","weeklyQuestComplete":"You completed the Weekly Quest \\"{{questName}}\\"!","givingGun":"Giving gun in {{seconds}} seconds!","givingSword":"Giving sword in {{seconds}} seconds!","killedAPlayer":"Killed a player!","youDied":"YOU DIED!","murdererStabbedYou":"The murderer stabbed you!","murdererShotYou":"The murderer shot you!","murdererKilledYou":"The murderer killed you!","innocentShotYou":"Another innocent player shot you!","detectiveShotYou":"The detective shot you!","youWin":"YOU WIN","murdererWin":"You killed all innocents!","youLose":"YOU LOSE","murdererKilledAllInnocents":"The murderer killed all innocents!","revealMurderer":"{{playerName}} was the murderer!","murdererStopped":"The Murderer has been stopped!","detective":"Detective","murderer":"Murderer","winner":"Winner","dead":"(dead)","kills":"({{killCount}} kills)","youAreTheDetective":"YOU ARE THE DETECTIVE","goal":"GOAL","detectiveGoal":"Find and kill the murderer!","youAreInnocent":"YOU ARE INNOCENT","innocentGoal":"Stay alive as long as possible!","youAreTheMurderer":"YOU ARE THE MURDERER","murdererGoal":"Kill all players!","detectiveKilled":"The detective has been killed!","gunDropped":"The gun has been dropped! ({{location}})","role":"Role","innocentsLeft":"Innocents Left","timeLeft":"Time Left","innocent":"Innocent","players":"Players","totalKills":"Total Kills","totalWins":"Total Wins","winsAsDetective":"Wins as Detective","winsAsMurderer":"Wins as Murderer","needMoreThanOnePlayer":"Need more than one player to start the game","startingGame":"Starting game","killedMurdererText":"{{murdererName}} was the murderer! ({{murdererKills}} kills)\\n{{murdererKiller}} killed the murderer!","gunHasBeenPickedUp":"The gun has been picked up!","weaponGivenToMurderer":"Weapon given! Kill all players!","weaponGivenToDetective":"Gun Given! It has a 5 second cooldown. Shoot the murderer to win, but die if you kill an innocent.","gameStartingInNSeconds":"Game starting in {{seconds}} seconds","gun":"Gun","dropped":"Dropped","alive":"Alive","mapChanged":"Map Changed to {{mapName}}","pickUpToObtainGun":"Pick up {{matAmount}} {{mat}} to obtain a gun!","playersCaps":"PLAYERS","murdererCaps":"MURDERER","poisonedWater":"The water is poisoned! You take damage","enteredRing":"Entered ring! +{{amount}} {{matName}}","dinoReveal":"The dino is pleased and reveals the detective: {{playerName}}","dinoRevealDead":"The dino is pleased and reveals the detective is dead!","dinoRevealMurderer":"The dino is pleased and reveals the murderer: {{playerName}}","dinoRevealMurdererDead":"The dino is pleased and reveals the murderer is dead!","dinoGrantGun":"You have been granted a gun!","dinoGrantThreeGuns":"The dino is pleased and grants you guns to punish your enemies","dinoGrantSevenGuns":"The dino is very pleased and grants you his arsenal","dinoCurseSlow":"The dino is displeased and curses you with slowness","dinoGrantSpam":"THE DINO HAS CURSED YOU WITH SPAM","dinoCurseJump":"The dino is displeased and curses you with no jumping","ringInformation":"Jump into gold and diamond rings to earn {{matName}}!","redTulipKN":"The intense red color could signify anger or revenge, marking a vendetta that the killer is fulfilling through their crimes.","dandelionKN":"Symbolizing resilience, the dandelion could represent the killer\'s ability to thrive in adversity, or their belief in a new beginning after every killing.","pinkTulipKN":"This might symbolize an innocent love or affection, perhaps pointing to the killer\'s twisted perception of their relationship with the victim.","whiteTulipKN":"The color white often symbolizes forgiveness or redemption. The killer might leave this flower to show remorse or to seek forgiveness for their actions, however misguided that sentiment might be.","aspenSaplingKN":"The aspen tree is known for trembling leaves, which might symbolize fear or trepidation. The killer may see themselves as instilling fear in others or be driven by their own deep-seated fears.","elmSaplingKN":"Elm trees are often associated with wisdom and communication. The killer could see their actions as delivering a profound message or a wisdom that others fail to comprehend.","mossyMessyStoneKN":"The overgrown and disorderly aspect of this stone might hint at something neglected or a crime long-planned.","diamondOreKN":"Symbolic of the victim being valuable or precious, or that they had something the killer wanted. Could hint at a motive of greed or envy.","iceBricksKN":"Ice can symbolize coldness, both in terms of a cold-blooded killer and in terms of the victim being \'frozen out\' or isolated.","coalKN":"An item usually associated with punishment or judgment, perhaps left behind to symbolize the killer\'s perceived justice.","vinesKN":"Possibly symbolizing the killer\'s reach, spreading like vines and impossible to escape.","blackBedKN":"This could represent the eternal sleep that the killer has sentenced the victim to.","redSandstoneKN":"This could symbolize the blood spilled and the desert-like emptiness left behind.","glassKN":"Perhaps symbolizing the fragility of life, or a hint that the killer sees through people.","engravedStoneKN":"This could include cryptic symbols or messages, leading investigators on a chase to decode the killer\'s next move.","hyperCompressedMessyStoneKN":"The intense pressure used to create this stone could symbolize the stress or force that drives the killer.","cactusKN":"The prickly and unforgiving nature of a cactus could symbolize the killer\'s personality or approach to their victims.","protectorKN":"A very ironic item to leave at a murder scene, this could suggest a warped sense of justice on the part of the killer, or perhaps a desire to taunt law enforcement or other \'protectors\'","magmaKN":"This hot and dangerous substance could represent the killer\'s anger or intensity.","cobwebKN":"A cobweb might signify the killer\'s ability to ensnare victims, possibly relating to a theme of manipulation or deceit.","common":"Common","uncommon":"Uncommon","rare":"Rare","epic":"Epic","legendary":"Legendary","openCrateForCosmetic":"Open a crate for a random cosmetic!","killNoteChanged":"Kill Note Changed to {{name}}!","lastWordsDescription":"In case the murderer gets you, drop a message with your last words for everyone to read!","lastWordChanged":"Last Word changed to {{name}}!","inProgress":"In progress","claim":"Claim","claimed":"Claimed","questClaimed":"Quest Claimed!","open":"Open","unlockedCosmetic":"Unlocked {{category}}: {{name}}!","alreadyOwnCosmetic":"Already owned, received {{moneyToGive}} gold instead.","onCosmeticBought":"{{name}} bought!","cheapSword":"Cheap Sword","stake":"Stake","scythe":"Scythe","openCrate":"Open Crate","slayerQuest":"Slayer","moonstoneHunterQuest":"Moonstone Hunter","victoryQuest":"Victory","masterSlayerQuest":"Master Slayer","extremeVictoryQuest":"Extreme Victory","quests":"Quests","weapons":"Weapons","killNotes":"Kill Notes","lastWords":"Last Words","cosmeticCrates":"Cosmetic Crates","noneLW":"None","angryLW":"ANGRY","dontCareLW":"Don\'t Care","frustratedLW":"Frustrated","adviceGuruLW":"Advice Guru","sportsmanshipLW":"Sportsmanship","encouragementLW":"Encouragement","condescendingLW":"Condescending","protipsLW":"Protips","sarcasticLW":"Sarcastic","gravesLW":"Graves","dramaticLW":"Dramatic","meowLW":"Meow","crybabyLW":"cRyBAbY","vengefulLW":"Vengeful","flamboyantLW":"Flamboyant","bizarreLW":"Bizarre","emojiTrajedyLW":"Emoji Tragedy","gamerLingoLW":"Gamer Lingo","humorousLW":"Humorous","existentialLW":"Existential","progress":"Progress","reward":"Reward","notDropped":"Not Dropped","default":"Default","startingIn":"Starting in","spectating":"Spectating","jungleSaplingKN":"Jungle trees are often associated with wisdom and communication. The killer could see their actions as delivering a profound message or a wisdom that others fail to comprehend."},"shootingGame":{"shopTip":" You can swap weapons in the shop! ","gunSwapped":"Gun swapped!","swapNextRespawn":"Gun will change after respawning"},"ninetyNineNightsGame":{"rawMorsel":"Raw Morsel","cookedMorsel":"Cooked Morsel","rawSteak":"Raw Steak","cookedSteak":"Cooked Steak","reviveSplashPotion":"Revive Splash Potion","reviveSplashPotionDescription":"Revives downed allies","drinkToTryAgain":"Drink to Try Again","drinkToSpectate":"Drink to Spectate","callForHelp":"Call for Help","callForHelpDescription":"Requests help from allies with a Revive Splash Potion","decoy":"Decoy","decoyDescription":"Throw to distract enemies","decoyHit":"Decoy hit!","landmarkFinder":"Landmark Finder","landmarkFinderDescription":"Hold me to find nearby landmarks...","radarDescription":"Place to discover distant landmarks","invisibilityPotionDescription":"Throw to hide from enemies","invulnerability":"Invulnerability","tooFarFromFire":"Too far from {{emoji}}","tooCloseToFire":"Too close to {{emoji}}","mustPlaceOnGround":"Must place on ground","mustPlantOnFertileSoil":"Must plant on grass or dirt","cantBreakPortalBlock":"Can\'t break portal block","monsterHeart":"Monster Heart","monsterHeartDescription":"Use to unlock {{emoji}} level {{level}}","immune":"Immune","invulnerable":"Invulnerable","radarHeldItemCrosshairText":"Place near {{emoji}} to discover new landmarks","throwIntoFire":"Throw into fire {{emoji}}","throwToReviveAlly":"Throw to revive ally","traderReward1a":"I have a gift for you!","traderReward1b":"Use it to find nearby landmarks","traderHint2a":"Get from Pigs:","traderHint2b":"Then cook them on the fire","traderReward2a":"Thanks!","traderReward2b":"There\'s more where that came from","traderHint3":"Get them from Cows","traderHint4":"Get them from Wolves and Bears","traderHint5":"Get them from Skeletons","jumpToClimb":"Jump to climb!","clickToCraft":"Click to craft {{emoji}}","fuelDescription":"{{emoji}} {{amount}} Fuel","clickToSearch":"Click to search {{emoji}}","traderHintFinal":"Get them from mines","reviveYourself":"Revive yourself!","reviveYourselfSuccess":"You have revived yourself!","noThanks":"No Thanks","watchAd":"Watch Ad","playerRevivedYou":"{{playerName}} revived you","playerRevivedPlayer":"{{reviverPlayerName}} revived {{downedPlayerName}}","down":"DOWN","highScore":"High score:","nameTagNightsSurvivedSingular":"{{emoji}}{{highScore}} Night Survived","survive99Nights":"Survive 99 Nights","notEnoughSpaceInInventory":"Not enough space in inventory","gotReviveSplashPotion":"Got a Revive Splash Potion!","quest":"QUEST:","gainedAuraXP":"+ {{aura}} Aura XP","youDied":"You died","gameOver":"Game over!","youSurvivedNights":"You survived {{numNightsSurvived}} nights","newHighScore":"{{emoji}}New high score!{{emoji}}","previousHighScore":"Previous High Score:","playerIsDown":"{{playerName}} is down","playerIsDownAndRequestingHelp":"{{playerName}} is down and requesting help","throwYourRevivePotion":"Throw your revive potion on them!","playerDied":"{{playerName}} died","playerDiedButBeingRespawned":"{{playerName}} died, but is being revived by the Respawn Pod!","youAreDown":"You are down","anAllyCanReviveYou":"An ally can revive you","fireplaceLevel":"Level {{level}}","crafting":"{{emoji}}Crafting","fuel":"Fuel","nameTagNightsSurvivedPlural":"{{emoji}}{{highScore}} Nights Survived","findTheLostKids":"Find the lost kids","questComplete":"Quest Complete!","newRecipes":"{{emoji}}NEW RECIPES{{emoji}}","final":"(Final)","fireplace":"{{emoji}}Fireplace","newCraftingRecipes":"{{emoji}}New Crafting Recipes","unlockedFireplace":"{{emoji}}Unlocked Fireplace","fuelFor":"Fuel for","pickUpReward":"Pick up reward:","takeToFireplace":"Take to {{emoji}}","youSurvivedTheNight":"You survived the night","youSurvived99Nights":"{{emoji}} You survived 99 nights... {{emoji}}","howMuchLongerCanYouSurvive":"But how much longer can you survive?","playerBeatPreviousHighScore":"{{playerName}} just beat their previous high score!","hordeWillAttackTonight":"{{emoji}} The Horde will attack tonight {{emoji}}","monsterHasWokenUp":"The Monster has woken up","itWillAttackTonight":"It will attack tonight","warperHasRisen":"The Warper has risen","nightApproaches":"{{emoji}} Night Approaches {{emoji}}","surviveTheNight":"Survive the night","youAreBeingHunted":"You are being hunted","surviveTheHordeAttack":"Survive the horde attack","found":"Found","lost":"Lost","saved":"Saved","daysWillIncrease":"Days will increase by {{dayIncrement}}","kidHasBeenFound":"{{kidName}} has been found!","kidHasBeenSentHome":"{{kidName}} has been sent home!","kidFound":"{{kidName}} found!","kidFoundReward":"As your reward, days will increase by {{dayIncrement}}","kidHasBeenFoundAlongWithOtherKid":"{{kidName}} has been found, along with {{numOtherKidsFound}} other kid","kidHasBeenFoundAlongWithOtherKids":"{{kidName}} has been found, along with {{numOtherKidsFound}} other kids","kidIsOutOfBounds":"{{kidName}} out of bounds!","levelUpFireplaceToFindKid":"Level up the fireplace to find {{emoji}}","levelUpFireplace":"Level up {{emoji}}","day":"Day {{day}}","infernoMode":"{{emoji}} INFERNO MODE","infernoDayMultiplier":"{{dayIncrement}}x DAY MULTIPLIER","infernoStartsIn":"STARTS IN {{time}}","traverArrives":"TRADER ARRIVES","waitForArrival":"Wait for arrival:","trader":"TRADER","quests":"QUESTS","playerCollectedKeystone":"{{playerName}} collected the {{keystoneColour}} portal keystone!","infernoModeStartingSoon":"{{emoji}}Inferno mode will start soon...","playerEnteredPortal":"{{playerName}} entered the portal and sent the kids home!","infernoModeStarted":"{{emoji}}Inferno mode has started!","youNowHaveDayMultiplier":"You now have a {{dayIncrement}}x day multiplier","theyHaveGift":"{{emoji}} They have a gift for you","travellingTraderArrived":"{{emoji}} The Travelling Trader has arrived {{emoji}}","playerCompletedQuest":"{{playerName}} completed a quest!","claimRewardFromTrader":"{{emoji}}Claim your reward from the Travelling Trader","playerDiscovered":"{{playerName}} discovered:","discovered":"Discovered:","radarDiscovered":"{{emoji}} Radar discovered:","useToFind":"Use to find:","wizardAppeared":"{{emoji}} Maverick the wizard has appeared! {{emoji}}","heHasQuest":"He has a quest for you","portalHasBeenConjured":"The portal has been conjured!","collectTheKeystones":"Collect the keystones","scaredOfFire":"scared of {{emoji}}","enterPortalToSendKidsHome":"Enter the portal to send the kids home","portalOpened":"{{emoji}} The portal has been opened! {{emoji}}","discoveredByRadar":"DISCOVERED BY RADAR","cleared":"CLEARED","lootAvailable":"LOOT AVAILABLE","enemiesRemaining":"ENEMIES REMAINING","portalKeystoneCollected":"PORTAL KEYSTONE COLLECTED","portalKeystonesAvailable":"PORTAL KEYSTONES AVAILABLE","portalKeystoneAvailable":"PORTAL KEYSTONE AVAILABLE","itemsDespawned":"ITEMS DESPAWNED","itemsDespawnIn":"ITEMS DESPAWN IN {{time}}","portalKeystone":"{{colour}} Portal Keystone","cantBreakRadarOnCooldown":"Can\'t break {{emoji}} on cooldown","radarSearching":"Searching!","radarOnCooldown":"On cooldown!","radarNoLandmarksLeft":"No landmarks left!","needsFireplaceLevelUp":"Needs {{emoji}} level up!","allLandmarksDiscovered":"ALL LANDMARKS DISCOVERED","noLandmarksInBounds":"NO LANDMARKS IN BOUNDS {{upgradeEmoji}} LEVEL UP {{fireplaceEmoji}}","radarReady":"READY {{emoji}} CLICK TO USE","radarSearchingTime":"SEARCHING {{time}}","radarCooldownTime":"COOLDOWN {{time}}","wizardDialogue1a":"Greetings, friend.","wizardDialogue1b":"You will need stronger fuel than wood","wizardDialogue1c":"to reach the frozen forest.","wizardDialogue1d":"If you don\'t have one already,","wizardDialogue1e":"collect one of these from the Shrine:","wizardDialogue1f":"Then, throw it into the fire.","wizardDialogue1g":"I have marked the location for you.","wizardDialogue2a":"To open the portal and escape,","wizardDialogue2b":"you will need to find the keystones.","wizardDialogue2c":"Again, I have marked their locations for you,","wizardDialogue2d":"but be careful. Make sure to bring some armour,","wizardDialogue2e":"ideally enchanted. Good luck!","wizardDialogue3a":"Quick!","wizardDialogue3b":"Enter the portal to send the kids home...","wizardDialogue4":"We\'re in the endgame now...","respawnPodBroken":"The Respawn Pod has broken!","repairItWith":"Repair it with {{amount}}","needsMore":"Needs {{amount}} more","repaired":"Repaired! +{{num}}","respawnPod":"Respawn Pod","brokenRespawnPod":"Broken Respawn Pod","needsToRepair":"Needed to repair:","cabinTile":"Cabin","campTile":"Camp","fortressTile":"Fortress","graveyardTile":"Graveyard","hutTile":"Hut","longhouseTile":"Longhouse","shrineTile":"Shrine","tallhouseTile":"Tallhouse","largeMineTile":"Large Mine","smallMineTile":"Small Mine","shackTile":"Shack","watchtowerTile":"Watchtower","hovelTile":"Hovel","lodgeTile":"Lodge","ruinedHovelTile":"Ruined Hovel","ruinedLodgeTile":"Ruined Lodge","mountDoomrockTile":"Mount Doomrock","frozenLagoonTile":"Frozen Lagoon","moltenGorgeTile":"Molten Gorge","wraithLairTile":"Wraith Lair","collectThePortalKeystones":"Collect the portal keystones","using":"using","chopAndCollect":"Chop and collect","surviveNights":"Survive {{numNightsToSurvive}} nights","craft":"Craft","rewardClaimed":"Reward claimed:","inventoryFull":"Inventory Full","chooseReward":"Choose Reward","chooseQuestReward":"Choose Quest Reward","bringMe":"Bring me {{amount}}","travellingTrader":"Travelling Trader","claimReward":"CLAIM REWARD!","claimRewards":"CLAIM {{numUnclaimedRewards}} REWARDS!","bringTo":"Bring to","needs":"Needs"},"luckyBattlegroundsGame":{"ultraLuckyCollected":"{{name}} has collected the Ultra Lucky Block","ultraLuckyAppeared":"The Ultra Lucky Block has appeared!","refreshed":"Refreshed","arenaReset":"Arena has been reset.","winsRoundWithKills":"{{name}} wins the round with {{killCount}} kills!","arenaResetsInSeconds":"Arena resets in {{seconds}} seconds!","arenaResettingInSeconds":"Arena resetting in {{seconds}}...","welcomeMessage":"Welcome to Lucky Battlegrounds, {{name}}!","inventoryClearHint":"If your inventory is getting cluttered, press F to clear (leaves armour and hotbar).","cannotEnterOtherSpawns":"You cannot enter other player\'s spawns","inventoryCleared":"Inventory cleared","personalLuckyAvailableInSpawn":"Your {{minutes}} minute lucky block is available in your spawn.","personalLuckyBlockLabel":"{{minutes}} Minute Lucky Block","playerBaseLabel":"{{name}}\'s base"},"smpShop":{"waiting":"Waiting for the server\u2026","slowConnection":"Still waiting for the server: your connection looks slow","noAnswer":"No answer yet. Check whether it went through before trying again","ready":"Ready","recentMessages":"{{count}} recent","close":"Close","searchPlaceholder":"Search items\u2026","sell":"Sell","recentlyListed":"Recent listings","recentOrders":"Recent orders","browseItems":"Browse items","listView":"List","gridView":"Grid","layout":"Layout","show":"Show","listingSummaryOne":"1 listing \xb7 from {{price}} each","listingSummary":"{{count}} listings \xb7 from {{price}} each","orderSummaryOne":"1 order \xb7 paying {{price}} each","orderSummary":"{{count}} orders \xb7 paying up to {{price}} each","noOneSelling":"No one is currently selling {{item}}","noItemsFound":"No items found for \\"{{query}}\\"","tryShorterName":"Try a shorter name","otherItems":"Other","showAll":"Show all {{count}}","columnItem":"Item","columnPriceEach":"Price each","columnTotal":"Total","each":"each","you":"(You)","yours":"Yours","timeLeft":"{{time}} left","sellOnMarket":"Sell on market","createOrder":"Create order","nothingToList":"Collect some items to list them","orderSearchPlaceholder":"Item to order\u2026","listSearchPlaceholder":"Or search for an item you have\u2026","quantity":"Quantity","youHave":"You have {{count}}","pricePerItem":"Price per item","all":"All {{count}}","max":"Max {{count}}","undercut":"Undercut {{price}}","lowest":"Lowest {{price}}","average":"Average {{price}}","youGet":"You get","listingFee":"Listing fee {{fee}}, paid now \xb7 lasts 48h","listingRules":"No listing fee \xb7 lasts 48h","listButton":"List {{count}}x {{item}}","orderButton":"Order {{count}}x {{item}}","enchantedListing":"Set a price to list this enchanted item","list":"List","nothingToSell":"No items to sell","tapToSell":"Choose an item to sell it","sellEach":"You have {{count}}","sellButton":"Sell","readyToCollect":"Ready to collect","collect":"Collect","collectCount":"Collect {{count}}","nothingToCollect":"Nothing to collect","nothingToCollectHint":"Gold from sales and items from expired listings show up here","activeListingsOfLimit":"Active listings ({{count}}/{{limit}})","hyperRankUpTo":"HyperRank: up to {{count}} listings","listingsOverLimit":"Active listings ({{count}}): the limit is {{limit}}","lapseReturnedTitle":"Your HyperRank ended","lapseListingReturned":"Your newest listing came off the Market. Its items are in Collect.","lapseListingsReturned":"Your newest {{listings}} listings came off the Market. Their items are in Collect.","lapseOrderReturned":"Your newest buy order was cancelled and its coins returned.","lapseOrdersReturned":"Your newest {{orders}} buy orders were cancelled and their coins returned.","lapseBothReturned":"Your newest {{listings}} listings came off the Market. Their items are in Collect. Your newest {{orders}} buy orders were cancelled and their coins returned.","hyperRankUpToOrders":"HyperRank: up to {{count}} buy orders","hyperRankAlsoOrders":"And up to {{otherCount}} buy orders.","hyperRankAlsoListings":"And up to {{otherCount}} Market listings.","listingsFullTitle":"All {{limit}} listings used","listingsLimitTitle":"Your limit is {{limit}} listings","ordersFullTitle":"All {{limit}} buy orders used","ordersLimitTitle":"Your limit is {{limit}} buy orders","hyperRankListingsAndOrders":"HyperRank: {{count}} listings, {{otherCount}} buy orders.","hyperRankOrdersAndListings":"HyperRank: {{count}} buy orders, {{otherCount}} listings.","cancel":"Cancel","noActiveListings":"No active listings","noActiveListingsHint":"List items from the Market","deliver":"Deliver","yourOrder":"Your order","readyCount":"{{count}} ready to collect","noOrders":"No orders","noOrdersHint":"Create an order from Orders"},"smpGame":{"marketErrorFulfillmentLocked":"Please wait, another order is being processed.","marketErrorListingExpired":"This listing has expired.","marketErrorListingNoLongerAvailable":"This listing is no longer available.","marketErrorItemNotTraded":"This item can\'t be bought on the Market.","marketErrorDatabaseError":"An error occurred while checking the database.","marketSuccessfullyBought":"Successfully bought ","marketCategoryTitle":"Market","marketCategoryDescription1":"Buy items using ","marketCategoryDescription2":" from other players or list your own for sale","marketErrorListingMinQuantity":"Please enter a valid quantity of at least 1","marketErrorListingMaxQuantity1":"Can\'t sell ","marketErrorListingMaxQuantity2":". In your inventory you only have ","marketSuccessfullyListed1":"Listed ","marketSuccessfullyListed2":" for ","marketListingFeePaid":". Listing fee: ","marketListingFeeInfo":"Listing fee: {{rate}} of the total, paid now","marketListingFeeAboveInfo":"Listing fee: {{rate}} of the total above {{allowance}}, paid now","marketErrorListingFee1":"You need ","marketErrorListingFee2":" for the listing fee","sellCategoryTitle":"Instant Sell","sellCategoryDescription":"Sell items from your inventory to earn ","sellSuccessfullySold":"Successfully sold ","rtpPortalTitle":"Random Teleport (RTP)","rtpPortalSubtitle":"Teleport to a random part of the world","ordersCategoryTitle":"Orders","ordersCategoryDescription":"Deliver items to fulfill player orders and receive ","ordersMyOrdersCategoryTitle":"My Orders","ordersMyOrdersCategoryDescription":"Collect delivered items or cancel your active orders","ordersErrorMinQuantity":"Please enter a valid quantity of at least 1","ordersErrorMaxQuantity":"Maximum order quantity is ","ordersErrorInvalidPrice":"Price per item must be at least ","ordersErrorPriceRange1":"Price per item must be between ","ordersErrorPriceRange2":" and ","ordersErrorInsufficientFunds1":"You need ","ordersErrorInsufficientFunds2":" gold but only have ","ordersErrorMaxOrders":"You can only have ","listingsOverLimitLine":"You have {{count}} listings. Without HyperRank the limit is {{limit}}.","ordersOverLimitLine":"You have {{count}} orders. Without HyperRank the limit is {{limit}}.","ordersErrorMaxOrdersForItem":"This item already has too many orders","ordersSuccessfullyCreated1":"Created order for ","ordersSuccessfullyCreated2":" at ","ordersErrorFulfillmentLocked":"Please wait, another order is being processed","ordersErrorOrderNoLongerAvailable":"This order is no longer available","ordersErrorItemNotTraded":"This item can\'t be delivered to orders","ordersErrorDeliveryFailed":"Delivery failed. Someone else delivered to the order or it was cancelled.","ordersErrorDatabaseError":"An error occurred while checking the database","ordersErrorDeliverMinQuantity":"Please enter a valid delivery quantity of at least 1","ordersErrorDeliverInsufficientItems1":"You only have ","ordersErrorDeliverInsufficientItems2":" in your inventory","ordersSuccessfullyDelivered":"Delivered ","ordersActionLocked":"Please wait, another action is being processed","ordersSuccessfullyCollected":"Collected ","ordersSuccessfullyCancelled1":"Order cancelled. Refunded ","ordersSuccessfullyCancelled2":" gold","ordersErrorCancel":"Could not cancel. Someone else could be delivering to it or it was already cancelled.","collectCategoryTitle":"My Market Listings","collectCategoryDescription":"Cancel your listings or collect gold from items you\'ve sold or have expired."},"skyblockGame":{"skills":"Skills","quests":"Quests","collections":"Collections","collectionsIntro":"Gather resources to reach tiers and earn rewards.","collectionTiersUnlocked":"Tiers reached: {{count}}.","collectionTier":"Tier {{tier}}","collectionNoTier":"No tier yet","collectionCount":"{{count}} gathered","collectionProgress":"{{current}} / {{target}}","collectionLocked":"Gather one to start this collection.","collectionNextReward":"Next reward","collectionReward":"+{{coins}} [[Gold Coin]], +{{xp}} {{skill}} XP","collectionsNotReady":"Your collections are still loading. Try again in a moment.","collectionTierUnlocked":"{{tier}} unlocked! +{{coins}} [[Gold Coin]], +{{xp}} {{skill}} XP","skillsIntro":"Grow your skills as you explore Skyblock.","questsIntro":"Your next steps and the journey so far.","earnXp":"Earn XP","foraging":"Foraging","combat":"Combat","mobZombie":"Zombie","mobHardenedZombie":"Hardened Zombie","mobHuntress":"Huntress","mining":"Mining","farming":"Farming","fishing":"Fishing","foragingDescription":"Gather wood and flowers to grow your Foraging skill.","combatDescription":"Defeat creatures to grow your Combat skill.","combatBonus":"+{{bonus}}% damage against mobs. Gain +{{perLevel}}% per Combat level.","miningDescription":"Break ores to grow your Mining skill.","farmingDescription":"Harvest mature crops to grow your Farming skill.","fishingDescription":"Catch fish to grow your Fishing skill.","logSource":"Logs: {{xp}} XP per block. Stripping a log with an axe pays the same.","creatureKillSource":"Defeat creatures for XP; tougher and higher-level ones give more.","noEnvironmentalXp":"Spikes and lava kills do not earn XP.","cropSource":"Freshly grown crops: {{xp}} XP per harvested block.","noYoungCropXp":"Young crops do not earn XP.","itemXpSource":"{{item}}: {{xp}} XP.","level":"Level {{level}}","lobbyLeaderboardLevel":"Level","max":"MAX","xpProgress":"{{current}} / {{target}} XP","xpGain":"+{{xp}} XP","progress":"{{current}} / {{target}}","stepsProgress":"{{current}} / {{target}} steps","completed":"Completed","trackingQuest":"Tracking this quest","updating":"Updating\u2026","trackQuest":"Track quest","tracking":"Tracking","trackedQuest":"TRACKED QUEST","viewQuest":"View quest \u203a","current":"Current","noActiveQuests":"No active quests. More adventures await!","noCompletedQuests":"Completed quests will appear here.","completedQuest":"COMPLETED QUEST","currentQuest":"CURRENT QUEST","questsHeading":"Quests","questAvailable":"! New quest","questCompletedPrefix":"Quest complete: ","questBridgeToHubName":"Bridge to the Hub","questBridgeToHubDescription":"Craft a Maple Planks Bridge [[Maple Planks Bridge]].\\nChop maple logs, then craft planks.","questCrossToHubName":"Visit the Hub","questCrossToHubDescription":"Gather logs, craft a bridge and cross to the portal. Step through to visit the Hub.","questChopLogsName":"Collect 3 Maple Log [[Maple Log]]","questChopLogsDescription":"Chop the maple tree until you are holding 3 Maple Log [[Maple Log]].","questCraftBridgeName":"Craft a Bridge","questCraftBridgeDescription":"Use the workbench to craft Maple Planks, then a Maple Planks Bridge [[Maple Planks Bridge]].","questVisitHubName":"Enter the Hub portal","questVisitHubDescription":"Place the planks across the gap, then step through the portal.","questMeetMastersName":"Meet the Masters","questMeetMastersDescription":"Ready to meet the locals? Start with Tillie at Tillie\'s Patch, then find Timbertooth, Lorenzo and Mini, Ruby and Blubberbeard. Take each master\'s task, then come back to me!","questMeetTimbertooth":"Meet Timbertooth","questMeetLorenzoAndMini":"Meet Lorenzo and Mini","questMeetRuby":"Meet Ruby","questMeetTillie":"Meet Tillie","questMeetBlubberbeard":"Meet Blubberbeard","questMeetTimbertoothDescription":"Find Timbertooth in Timbertooth Woods in the Hub and take his first foraging task.","questMeetLorenzoAndMiniDescription":"Find Lorenzo and Mini at the Badlands in the Hub, then take Lorenzo\'s first monster-hunting task.","questMeetRubyDescription":"Find Ruby at Ruby\'s Rockpile in the Hub and take her first mining task.","questMeetTillieDescription":"Find Tillie at Tillie\'s Patch in the Hub and take her first farming task.","questMeetBlubberbeardDescription":"Find Blubberbeard at Blubberbeard\'s Shack in the Hub and take his first fishing task.","questCragrockMinesMailName":"News from Cragrock Mines","questCragrockMinesMailDescription":"There you are! I\'ve been watching for you. A huge meteor has just hit Cragrock Mines, and the dwarves there need help right now. Ruby\'s mum lives down there, so Ruby knows the way. Hurry to her!","questAskRubyAboutMines":"Ask Ruby about Cragrock Mines","questAskRubyAboutMinesDescription":"Find Ruby at Ruby\'s Rockpile in the Hub and take on her task to reach Cragrock Mines.","questWildInfernosMailName":"News of the Wild Infernos","questWildInfernosMailDescription":"There you are! The portal to the Wild Infernos can finally be opened. One of my guild\'s mages went there to study its fire, and I haven\'t heard from them since. Lorenzo knows that desert better than anyone. Go and find him!","questAskLorenzoAboutInfernos":"Ask Lorenzo about the Wild Infernos","questAskLorenzoAboutInfernosDescription":"Find Lorenzo at the Badlands in the Hub and take on his task to reach the Wild Infernos.","questWatchDogName":"Speak to Watch Dog","questWatchDogDescription":"Quite the welcoming party, eh? Find Watch Dog beside the orange portal. He\'ll tell you what we\'re keeping an eye on.","questFindWatchDogDescription":"Speak to Watch Dog beside the orange portal in the Hub to learn what lies beyond it.","maverickNothingToDo":"Adventure won\'t wait all day! Go on, explore. I\'ve got your back.","maverickSeeSpencer":"Spencer\'s got big plans to brighten up your island, and he could use a hand. Go and see him!","spencerNothingToDo":"Lovely work, neighbour! This island gets brighter every day.","spencerQuestGreeting":"Hello, neighbour! Pop over here a moment!","spencerInventoryFull":"Your pockets are packed! Make a little room and come back.","spencerIronTrophyShelf":"That Iron Trophy [[Iron Trophy]] of yours still makes me smile, neighbour. You earned every bit of it!","spencerGoldTrophyShelf":"Gold suits you, neighbour! Your Gold Trophy [[Gold Trophy]] makes the whole island feel grand.","spencerDiamondTrophyShelf":"I still can\'t get over your Diamond Trophy [[Diamond Trophy]], neighbour. My finest work yet, and all thanks to you!","spencerMoonstoneTrophyShelf":"Every night I peek at your Moonstone Trophy [[Moonstone Trophy]], neighbour. It\'s like a little moon on your island!","spencerMoonstoneTrophyShelfDay":"I can\'t wait for dark, neighbour. That\'s when your Moonstone Trophy [[Moonstone Trophy]] shines its brightest!","spencerWheatHelperFullRemark":"Your Wheat Helper [[Wheat Helper]] is full to the brim, neighbour! Empty it and it\'ll get right back to work.","spencerCarrotHelperFullRemark":"Your Carrot Helper [[Carrot Helper]] can\'t squeeze in another Carrot [[Carrot]], neighbour! Empty it and it\'ll get right back to work.","spencerMelonHelperFullRemark":"Your Melon Helper [[Melon Helper]] is piled high with Melon Slices [[Melon Slice]], neighbour! Empty it and it\'ll get right back to work.","spencerCoalSeamRemark":"Every speckle of Coal Ore [[Coal Ore]] in your Stone Generators [[Stone Generator]] brightens my day, neighbour!","spencerIronSeamRemark":"I\'d love to bottle the colour of those warm little flecks of Iron Ore [[Iron Ore]] in your Stone Generators [[Stone Generator]], neighbour!","spencerGoldSeamRemark":"Whenever Gold Ore [[Gold Ore]] glints in your Stone Generators [[Stone Generator]], I stop and stare, neighbour. No paint of mine shines like that!","islandPainterMovedIn":"Spencer has moved onto your island! Go and say hello.","islandPainterNewIdea":"Spencer has a new idea for your island! Visit him at home.","islandPainterNewIdeaHere":"Spencer has a new idea for your island! Go and see him.","islandBuildCosyCabin":"Cosy Cabin needs:","islandBuildLighthouse":"Lighthouse needs:","islandBuildWindows":"Glass [[Glass]] {{have}}/{{need}}","islandBuildLights":"Torches [[Torch]] {{have}}/{{need}}","islandBuildWalls":"Walls {{have}}/{{need}}","islandBuildRoof":"Roof {{have}}/{{need}}","islandBuildTower":"Tower {{have}}/{{need}}","islandBuildFlowerBed":"Flower Bed needs:","islandBuildPond":"Pond needs:","islandBuildFlowers":"Flowers {{have}}/{{need}}","islandBuildFlowerKinds":"Kinds of flower {{have}}/{{need}}","islandBuildWater":"Pond water side by side {{have}}/{{need}}","islandCropSquareWheat":"Square of Wheat [[Wheat]]:","islandCropSquareCarrot":"Patch of Carrots [[Carrot]]:","islandCropSquarePlanted":"Planted {{have}}/{{need}}","islandCropSquareGrown":"Grown {{have}}/{{need}}","miniNothingToDo":"Lorenzo has a task for you. I\'ll spare you the speech about his cape. We both know who won the last bout.","watchDogOverview":"The orange portal leads to a dangerous, twisted realm. Its dungeons must be kept contained so the Hub stays safe. Stay alert in there.","questForagingLevelOneName":"Woodland Ways","questForagingLevelOneDescription":"Ah, glad you\'re here. I found this axe at the back of my cupboard. It\'s yours to keep. Bring me 10 Maple Log [[Maple Log]], and we\'ll get you started.","questForagingFirstDescription":"Chop 10 Maple Log [[Maple Log]] in my woods and bring them back to me. Take care of the woods.","questForagingFirstReminder":"Back again. You need {{remaining}} more Maple Log [[Maple Log]] for this delivery. Keep your cuts careful.","questForagingSecondReminder":"Still need {{remaining}} more Maple Log [[Maple Log]]. The Wooden Mapletwin is waiting.","questForagingFirstDelivery":"Bring Timbertooth 10 Maple Log [[Maple Log]]","questForagingFirstTurnIn":"Thank you. Clean work. Bring me 20 more Maple Log [[Maple Log]]. I\'ve a Wooden Mapletwin for you.","questForagingSecondDescription":"Chop 20 more Maple Log [[Maple Log]] in my woods. I will trade you a special axe of mine that you may find useful. Keep your cuts careful.","questForagingSecondDelivery":"Bring Timbertooth 20 more Maple Log [[Maple Log]]","questForagingCompleted":"Good work. Take this Wooden Mapletwin. It cuts Maple Log [[Maple Log]] faster, two at a time when they\'re touching. Make use of it, but mind the woods.","questCombatLevelOneName":"A Duellist\'s First Steps","questCombatLevelOneDescription":"Take my Practice Sword and face the Zombies in the Badlands! It adds a little bite to every blow. Bring me 4 Rotten Flesh [[Rotten Flesh]] as proof of your escapades.","questCombatFirstDescription":"Face the Zombies roaming the Badlands and bring me 4 Rotten Flesh [[Rotten Flesh]] as proof of your courage!","questCombatFirstReminder":"Back for an encore? Gather {{remaining}} more Rotten Flesh [[Rotten Flesh]] for this delivery. Chin up, duellist!","questCombatSecondReminder":"Your next challenge needs {{remaining}} more Rotten Flesh [[Rotten Flesh]]. A finer blade awaits your flourish!","questCombatFirstDelivery":"Bring Lorenzo 4 Rotten Flesh [[Rotten Flesh]]","questCombatFirstTurnIn":"Splendid! Thank you, brave duellist. Bring me 8 more Rotten Flesh [[Rotten Flesh]]. Keep that courage, and I\'ll find you a finer blade!","questCombatSecondDescription":"Bring me 8 more Rotten Flesh [[Rotten Flesh]] from the Badlands Zombies. A finer blade awaits your return!","questCombatSecondDelivery":"Bring Lorenzo 8 more Rotten Flesh [[Rotten Flesh]]","questCombatCompleted":"Bravo! Thank you for thinning their ranks. Take this Iron Sword [[Iron Sword]]. Now that\'s a blade worthy of your flourish!","questMiningLevelOneName":"Learning the Lode","questMiningLevelOneDescription":"Take my Coal Pickaxe and bring me 10 Coal [[Coal]]. It\'ll cut through coal a little quicker. Stubborn rock? Be more stubborn!","questMiningFirstDescription":"Mine 10 Coal Ore [[Coal Ore]] here in Ruby\'s Rockpile and bring me the Coal [[Coal]]. Show that stubborn rock who\'s boss!","questMiningFirstReminder":"Good to see you back! You need {{remaining}} more Coal [[Coal]] for this haul. Don\'t let the rocks win!","questMiningSecondReminder":"Another {{remaining}} Coal [[Coal]] and this haul\'s done, friend. That better pickaxe is waiting!","questMiningFirstDelivery":"Bring Ruby 10 Coal [[Coal]]","questMiningFirstTurnIn":"Lovely haul, thank you! Bring me 20 more Coal [[Coal]]. I\'ve got a better pickaxe for arms that won\'t quit.","questMiningSecondDescription":"Mine 20 more Coal Ore [[Coal Ore]] in Ruby\'s Rockpile and bring me the Coal [[Coal]], friend. There\'s a better pickaxe waiting for you!","questMiningSecondDelivery":"Bring Ruby 20 more Coal [[Coal]]","questMiningCompleted":"Thank you! That\'s a proper haul. This Cracked Rubellite Pickaxe [[Cracked Rubellite Pickaxe]] is yours. It swings like iron, even with that crack!","questFarmingLevelOneName":"Seeds of Success","questFarmingLevelOneDescription":"Take my hoe, dear. It harvests Wheat [[Wheat]] and Raw Potato [[Raw Potato]] a little faster. Bring me 12 Wheat [[Wheat]] when you\'re ready.","questFarmingFirstDescription":"Harvest 12 Wheat [[Wheat]] in my patch here in the hub, then bring it back to me when you\'re ready, dear.","questFarmingFirstReminder":"Welcome back, dear. Gather {{remaining}} more Wheat [[Wheat]] for this harvest. There\'s no hurry.","questFarmingSecondReminder":"Your next harvest needs {{remaining}} more Raw Potato [[Raw Potato]], dear. Your new hoe will be waiting.","questFarmingFirstDelivery":"Bring Tillie 12 Wheat [[Wheat]]","questFarmingFirstTurnIn":"Thank you, dear. A fine first harvest. Bring me 24 Raw Potato [[Raw Potato]] when you\'re ready, and I\'ll give you a hoe that harvests three crops at once, just right for your growing garden.","questFarmingSecondDescription":"Harvest 24 Raw Potato [[Raw Potato]] in my patch here in the hub, dear, then bring them to me. Take your time. A hoe that harvests three crops at once will be waiting for you.","questFarmingSecondDelivery":"Bring Tillie 24 Raw Potato [[Raw Potato]]","questFarmingCompleted":"Thank you, dear. You\'ve tended that well. Take my Field Hoe to harvest three ripe crops in a row. May your garden keep growing.","questFishingLevelOneName":"Learning the Lines","questFishingLevelOneDescription":"Take my Old Rod and cast into water. The fish will bite a little sooner. Bring me 4 fish, matey.","questFishingFirstDescription":"Cast into the water by my shack and catch 4 fish, matey, then bring them back to me. Any fish will do!","questFishingFirstReminder":"Back aboard, matey? Catch {{remaining}} more fish for this delivery.","questFishingSecondReminder":"Another {{remaining}} fish and this delivery\'s done, matey. Then that sturdier rod is yours.","questFishingFirstDelivery":"Bring Blubberbeard 4 fish","questFishingFirstTurnIn":"A fine catch. Thank you, matey. Bring me 8 more fish. There\'s a sturdier rod waiting for patient hands.","questFishingSecondDescription":"Catch 8 more fish by my shack and bring them to me, matey. Any fish will do. A sturdier rod awaits.","questFishingSecondDelivery":"Bring Blubberbeard 8 more fish","questFishingCompleted":"Thank you, matey. Fine fishing. My Quick Rod is yours. Fish bite on it quicker than on my Old Rod.","subquestReady":"Return to {{npc}}","subquestLocked":"Complete the previous step","subquestSkipped":"Skipped","subquestCompletedPrefix":"Step complete: ","questReadyToTurnIn":"\u2713 Ready to hand in","waypointDistance":"{{distance}} m","waypointSearchHint":"Look around here!","woodyNothingToDo":"Good work takes time. Mind the woods while you\'re out there.","catnissNothingToDo":"Keep your blade sharp and your chin up. I\'ll handle the dramatic cape work.","digoryNothingToDo":"Rest those arms, friend. The rocks won\'t get any softer waiting.","gillNothingToDo":"Give yourself time to grow, dear. Even the finest harvest starts small.","blubberbeardNothingToDo":"Easy, matey. No rushing a good catch. Even an old pirate knows when to wait.","grimbaldNothingToDo":"My ward knows you, friend. Mind the supports, mind my dwarves, and keep an eye on the sky.","talkPrompt":"Talk","bankPrompt":"Open Bank","bankerSubtitle":"Deposit & withdraw [[Gold Coin]]","bankerApproach":"[[Gold Coin]] weighing you down? Deposit them with me, withdraw when you need them. Sensible business.","auctioneerPrompt":"Open Market","auctioneerSubtitle":"Buy & sell items","auctioneerApproach":"What\'s up dog! Buy what you need, sell what you don\'t. Let\'s get those items moving!","auctionHouseHubOnly":"Visit Up Dog in the hub to trade items.","instantBuyCategory":"Instant Buy","instantBuyDescription":"Decorative blocks for your island. Choose a quantity and buy with [[Gold Coin]] from your purse.","instantBuyPerBlock":"{{coins}} per block","instantBuySearch":"Block Search","instantBuySearchDescription":"Search by name or colour. Leave blank to show all blocks.","instantBuySearchPlaceholder":"Block name or colour...","instantBuyReset":"Reset","instantBuyResetDescription":"Clear the search and show all blocks.","instantBuyNoResults":"Try another name or colour, or search with an empty field to show all blocks.","instantBuyInventoryFull":"Inventory full. [[Gold Coin]] refunded.","instantBuyPurchased":"Bought {{amount}} blocks for {{coins}} [[Gold Coin]].","instantBuyPartial":"Inventory full. [[Gold Coin]] for the remaining blocks were refunded.","terminalShopCategory":"Market at Home","terminalShopDescription":"Place a Trading Terminal [[Trading Terminal]] on your island to use the Market and Bank there.","terminalShopItemDescription":"Stand beside it on your island to open the Market and Bank.","terminalShopPurchased":"Bought a Trading Terminal [[Trading Terminal]] for {{coins}} [[Gold Coin]].","terminalTooFar":"Step closer to your Trading Terminal [[Trading Terminal]] to trade.","zoneIsland":"Your Island","zoneHub":"The Hub","zoneDungeons":"Dungeons","mobSkeleton":"Skeleton","mobFrostZombie":"Frost Zombie","mobFrostSkeleton":"Frost Skeleton","dungeons":"Dungeons","dungeonsIntro":"Clear each dungeon at four difficulties, against the clock.","dungeonCrumblingCryptName":"Crumbling Crypt","dungeonFrozenHollowName":"Frozen Hollow","difficultyEasy":"Easy","difficultyMedium":"Medium","difficultyHard":"Hard","difficultyInsane":"Insane","dungeonEnterPrompt":"Enter dungeon: ","dungeonStartedPrefix":"Entering: ","dungeonRoomCleared":"Room cleared!","dungeonBossPrefix":"Boss: ","dungeonBossDefeated":"Boss defeated!","bossGravewarden":"Gravewarden","bossIronGravewarden":"Iron Gravewarden","bossCorruptedGravewarden":"Corrupted Gravewarden","bossMoltenGravewarden":"Molten Gravewarden","bossFrostboundKnight":"Frostbound Knight","bossFrostboundHuntress":"Frostbound Huntress","bossFrostboundReaver":"Frostbound Reaver","bossFrostboundWarper":"Frostbound Warper","dungeonCompletedPrefix":"Dungeon complete: ","dungeonIn":"in {{time}}","dungeonNewBest":"New best time!","dungeonFailed":"Dungeon failed: ","dungeonTimedOut":"Out of time: ","dungeonTimeLeft":"{{time}} left to beat ","dungeonCompletedBy":" completed ","dungeonOn":" on ","dungeonRooms":"Room {{current}} / {{total}}","dungeonBestTime":"Best: {{time}}","dungeonNotCompleted":"Not yet completed","dungeonCompletions":"Completed {{completions}}\xd7","dungeonNoSpace":"Every dungeon is in use right now. Try again in a moment.","dungeonStartFailed":"The dungeon could not be prepared. Try again.","dungeonsUsage":"Usage: /dungeons","travellingTo":"Travelling to ","portalTransitHeading":"Travelling to","noCurrentQuest":"No active quest","crafting":"{{emoji}}Crafting","clickToCraft":"{{emoji}}Click to craft","islandDuplicateSession":"You are already playing on another device. ","islandCloseAndRejoin":"Close it and rejoin.","islandLoadFailed":"Your island could not be loaded. ","islandPleaseRejoin":"Please rejoin.","islandLoadedOlderSave":"Part of your island may have loaded from an earlier save, so check it for anything missing.","visitNotFound":"No one called {{name}} is playing here. Join their game to visit them.","visitLoading":"{{name}}\'s island is still loading. Try again in a moment.","visitClosed":"{{name}}\'s island is closed to visitors.","visitNoLanding":"There\'s nowhere safe to land on {{name}}\'s island right now.","visitCantTravel":"You can\'t travel right now.","visitOwnIslandLoading":"Wait for your island to finish loading first.","visitArrived":"Welcome to {{name}}\'s island! Type /home to go back.","visitorArrived":"{{name}} is visiting your island.","visitOwnerLeft":"{{name}} left, so you\'re back on your island.","visitNoLongerAllowed":"{{name}} ended your visit, so you\'re back on your island.","visitorsOpened":"Anyone can now /visit your island.","visitorsClosed":"Your island is closed. Only players you /visitors allow can visit.","visitorsSelf":"You can always visit your own island.","visitorsAllowed":"{{name}} can visit your island even when it\'s closed.","visitorsAlreadyAllowed":"{{name}} can already visit your island.","visitorsFull":"Your visitor list is full. Use /visitors remove to make room.","visitorsRemoved":"{{name}} can no longer visit your island while it\'s closed.","visitorsNotOnList":"{{name}} isn\'t on your visitor list.","visitorsNotFound":"No one called {{name}} is playing here.","visitNameAmbiguous":"More than one player here is called {{name}}. Use /islands to pick one.","visitNameAmbiguousNoMenu":"More than one player here is called {{name}}.","visitorsNameAmbiguous":"More than one player on your visitor list is called {{name}}. Use /islands to pick one.","visitorsListOpen":"Your island is open to everyone.","visitorsListClosed":"Your island is closed to visitors.","visitorsListEmpty":"No one is on your visitor list.","visitorsListLabel":"Allowed while closed:","visitUnavailable":"{{name}}\'s island can\'t be visited right now.","visitFailed":"Your visit to {{name}}\'s island didn\'t start. Try again in a moment.","visitLoadFailed":"{{name}}\'s island didn\'t load. Try again in a moment.","visitRoomBusy":"Too many islands are being visited here right now. Try again in a moment.","visitAsLastSaved":"You\'re seeing {{name}}\'s island as last saved.","autographNotFound":"No one called {{name}} is playing here.","autographNameAmbiguous":"More than one player here is called {{name}}, so no one was asked.","autographNotHere":"They need to be here to sign your autograph book.","autographSelf":"You can\'t sign your own autograph book.","autographWaiting":"Wait for an answer to your last autograph request first.","autographBookLoading":"Your autograph book is still loading. Try again in a moment.","autographBookUnreadable":"Your autograph book can\'t be opened or signed right now. Try again later.","autographAlreadySigned":"{{name}} has already signed your autograph book.","autographBookFull":"Your autograph book is full.","autographTryLater":"{{name}} can\'t take autograph requests right now. Try again later.","autographAsked":"Asked {{name}} to sign your autograph book.","autographPrompt":"{{name}} wants your autograph","autographSign":"Sign","autographDecline":"Decline","autographDeclined":"{{name}} declined to sign your autograph book.","autographExpired":"{{name}} didn\'t answer your autograph request.","autographSignerLeft":"{{name}} left before signing your autograph book.","autographSigned":"{{name}} signed your autograph book!","autographYouSigned":"You signed {{name}}\'s autograph book.","autographWriteFailed":"{{name}}\'s signature couldn\'t be added to your autograph book. Try again later.","autographNotWritten":"Your signature couldn\'t be added to {{name}}\'s autograph book. Try again later.","autographBook":"Autograph Book","autographs":"Autographs","autographBookIntro":"Ask a player here to sign it with /autograph and their name.","autographBookEmpty":"No one has signed your book yet.","autographTotal":"Signatures","autographRankTotal":"From creators and developers","islandsCategory":"Islands","islandsCategoryDescription":"Visit other players\' islands in this lobby.","islandsHome":"Your Island","islandsHomeDescription":"Go back to your own island.","islandsHomeButton":"Go Home","islandsNone":"No Islands to Visit","islandsNoneDescription":"No one else in this lobby has an island open to you right now.","islandsOwner":"{{name}}\'s island","islandsAllowedYou":"Lets you visit when closed","islandVisitorsCategory":"Island Visitors","islandVisitorsCategoryDescription":"Choose who can visit your island. Visitors can look around but can\'t change anything.","islandVisitorsOpen":"Open to Everyone","islandVisitorsOpenDescription":"Anyone in this lobby can visit your island.","islandVisitorsClosed":"Closed to Visitors","islandVisitorsClosedDescription":"Only players you allow can visit your island.","islandVisitorsCloseButton":"Close Island","islandVisitorsOpenButton":"Open Island","islandVisitorsAllow":"Allow a Player","islandVisitorsAllowDescription":"Let a player visit your island even while it\'s closed.","islandVisitorsAllowButton":"Allow","islandVisitorsAllowedDescription":"Can visit your island while it\'s closed.","islandVisitorsRemoveButton":"Remove","profilesCategory":"Profiles","profilesCategoryDescription":"Play up to 3 profiles, each with its own island and progress.","profileTypePersonal":"Personal profile","profileTypeCoop":"Co-op profile","profileActive":"You\'re playing this profile.","profilePlayingButton":"Playing","profileSwitchButton":"Switch","profileNew":"New Profile","profileNewDescription":"Start again on a fresh island. You can have up to {{max}} profiles.","profileNewButton":"Create","profileRename":"Rename Profile","profileRenameDescription":"Give the profile you\'re playing a new name.","profileRenameButton":"Rename","profileRenameCooldown":"You can rename again in {{seconds}}s.","profileDelete":"Delete {{name}}","profileDeleteDescription":"Type {{name}} to delete this profile\'s island and progress for good.","profileDeleteButton":"Delete","profileDeleteNameMismatch":"Type {{name}} exactly to delete it.","profileDeleteNewerFormat":"This profile was saved by a newer version of Skyblock. Try again later.","profileDeleteMailWaiting":"{{name}} has mail waiting. Switch to it to collect its mail, then delete it.","profileDeleteMailUnread":"Couldn\'t check {{name}}\'s mail. Try again.","profilesNotInDungeon":"Finish your dungeon run before changing profile.","profilesNoIsland":"Visit your island before changing profile.","profilesCooldown":"You can change profile again in {{seconds}}s.","profileNowPlaying":"You\'re now playing {{name}}.","profileChangeFailed":"Your profile couldn\'t be changed. Try again.","profileRequestDropped":"Your profile change didn\'t go through, so you\'re still on the same profile.","profileRequestWaiting":"Your progress is still saving. Choose the profile again in a moment to switch.","profileTooLarge":"Your profiles hold too many items to switch. Clear out your inventory or Moonstone Chest [[Moonstone Chest]], then try again.","netWorthTotal":"Net worth: {{coins}} [[Gold Coin]]","netWorthPurse":"Purse: {{coins}}","netWorthBank":"Bank: {{coins}}","netWorthInventory":"Inventory: {{coins}}","netWorthHeldLoot":"Loot waiting for room: {{coins}}","netWorthMoonstoneChest":"Moonstone Chest [[Moonstone Chest]]: {{coins}}","netWorthChests":"Island chests: {{coins}}","netWorthShowcases":"Showcases [[Showcase]]: {{coins}}","mailboxTitle":"You\'ve got mail!","mailboxMore":"+{{count}} more","mailReasonDevGift":"Sent by {{name}}.","mailVendSale":"Earnings from your vending machine.","mailVendEarnings":"Uncollected earnings from your vending machine slot.","mailVendReturn":"Your stock from a vending machine that was removed.","mailVendPurchase":"Your vending machine purchase.","mailVendRefund":"A refund for a vending machine purchase.","vendCategory":"Vending","vendCategoryDescription":"Buy what other players are selling.","vendEmptySlot":"Empty slot","vendEmptySlotDescription":"Hold an item and stock it here to sell it.","vendForSale":"{{price}} [[Gold Coin]] each \xb7 {{stock}} left","vendUnpriced":"{{stock}} in stock, not for sale until it has a price","vendBuy":"Buy","vendStock":"Stock slot {{slot}}","vendStockDescription":"Puts the stack in your hand into this slot.","vendStockButton":"Stock","vendWithdraw":"Take back slot {{slot}}","vendWithdrawDescription":"Takes your {{stock}} items back, and collects your earnings.","vendWithdrawButton":"Take back","vendSetPrice":"Price slot {{slot}}","vendSetPriceDescription":"Type the price for one item. Every sale pays a {{rate}} fee, taken from your earnings.","vendSetPriceDescriptionNet":"Type the price for one item. Every sale pays a {{rate}} fee, taken from your earnings: at {{price}} [[Gold Coin]] each, you get {{net}} [[Gold Coin]] per item.","vendSetPriceButton":"Set price","vendBought":"Bought! Thanks for shopping.","vendSoldOut":"That sold out or its price changed. You\'ve been refunded.","vendTryAgain":"That didn\'t go through. Try again.","vendEarningsFull":"This slot\'s stocker must collect their earnings before it sells again. You\'ve been refunded.","vendNoRoom":"Make room in your inventory first. You\'ve been refunded.","vendNotForSale":"That item can\'t be bought. You\'ve been refunded.","vendBusy":"Wait a moment for that slot to finish updating.","vendHoldItem":"Hold the item you want to sell.","vendNotSellable":"That item can\'t be sold.","vendSlotTaken":"Someone else is selling from that slot.","vendSlotFull":"That slot is full.","vendStocked":"Stocked.","vendNothingToWithdraw":"You have nothing in that slot to take back.","vendWithdrawn":"Taken back.","vendCollect":"Collect earnings (slot {{slot}})","vendCollectDescription":"{{coins}} [[Gold Coin]] from sales, after fees.","vendCollectButton":"Collect","vendCollected":"Earnings collected.","vendNothingToCollect":"There are no earnings to collect.","vendBadPrice":"Type a whole price from 1 to {{max}} [[Gold Coin]].","vendNothingToPrice":"Stock that slot before pricing it.","vendPriced":"Price set.","vendLoading":"Vending machines are still loading. Try again in a moment.","vendClosed":"This vending machine is closed.","vendNotYours":"You can\'t do that on this island.","vendTooMany":"You can place up to {{max}} vending machines on an island.","showcaseBy":"Showcased by {{name}}","showcaseHoldItem":"Hold an item to showcase it.","showcaseNotYours":"Only {{name}} can take this out.","showcaseNotYourIsland":"Only this island\'s owner can showcase items here.","showcaseIslandFull":"This island already has {{max}} showcased items.","showcaseInventoryFull":"Make room in your inventory first.","showcaseUnavailable":"This showcase can\'t be used right now.","coins":"Coins","bank":"Bank","bankSubtext":"Bank: {{amount}}","bankPurseLabel":"Purse: ","bankBalanceLabel":"Bank: ","bankDeposit":"Deposit","bankWithdraw":"Withdraw","bankDepositAmount":"\u2193 {{amount}}","bankWithdrawAmount":"\u2191 {{amount}}","bankPursePreview":"Purse: {{before}} \u2192 {{after}}","bankBalancePreview":"Bank: {{before}} \u2192 {{after}}","bankTransferMaximum":"Up to {{amount}} [[Gold Coin]]","bankTransferLimited":"Limited by remaining bank space","bankDeposited":"Deposited {{amount}} [[Gold Coin]].","bankWithdrew":"Withdrew {{amount}} [[Gold Coin]].","bankNotAnAmount":"Enter a whole number of [[Gold Coin]].","bankPurseEmpty":"Your purse is empty.","bankEmpty":"Your bank is empty.","bankFull":"Your bank is full.","bankItem_depositAll":"Deposit everything","bankItemDesc_depositAll":"Move every [[Gold Coin]] in your purse into the bank.","bankItem_depositHalf":"Deposit half","bankItemDesc_depositHalf":"Move half your purse into the bank.","bankItem_depositCustom":"Deposit an amount","bankItemDesc_depositCustom":"Move a chosen number of [[Gold Coin]] into the bank.","bankItem_withdrawAll":"Withdraw everything","bankItemDesc_withdrawAll":"Take every [[Gold Coin]] out of the bank.","bankItem_withdrawHalf":"Withdraw half","bankItemDesc_withdrawHalf":"Take half your bank balance out.","bankItem_withdrawCustom":"Withdraw an amount","bankItemDesc_withdrawCustom":"Take a chosen number of [[Gold Coin]] out of the bank.","skillLevelUp":"LEVEL {{to}}!","skillsUsage":"Usage: /skills","inventoryFull":"Your inventory is full!","uniqueItemUndroppable":"You can\'t drop this. Keep it safe!","exploration":"Exploration","explorationDescription":"Discover zones and landmarks to grow your exploration skill.","explorationZoneSource":"New zone: {{xp}} XP","explorationLandmarkSource":"New landmark: {{xp}} XP","landmarkDiscovered":"LANDMARK DISCOVERED","map":"Map","mapLocal":"Local","mapWorld":"World","mapVisitFirst":"Visit here first to fast travel.","mapAlreadyHere":"You\'re already here.","mapLandmarkTravelDisabled":"Fast travel to this landmark isn\'t available yet.","mapDungeonTravelDisabled":"Finish or leave your dungeon first.","mapBusyTravelDisabled":"Leave the drill or land before fast travelling.","mapCombatTravelDisabled":"Wait 10 seconds after combat to fast travel.","mapVulcanTravelDisabled":"Defeat Lord Vulcan to leave his ring.","mapWarlordTravelDisabled":"Defeat the Doom Warlord to leave the roof.","mapLoadingTravelDisabled":"Wait until your island has loaded.","mapDeadTravelDisabled":"Respawn before fast travelling.","mapTravelPending":"You\'re already preparing to travel.","mapTravelUnsafe":"There\'s no safe place to arrive here.","mapInvalidDestination":"Choose a destination on your map.","mapWrongZone":"Visit this zone before travelling to its landmarks.","mapUsage":"Use /map to choose where to explore.","mapTravelling":"Preparing to travel\u2026","mapTravelTimeout":"Travel didn\'t start. Try again.","mapUnknown":"???","mapDiscovered":"{{current}} / {{total}} discovered","mapNoLandmarks":"No landmarks here yet.","mapSchematic":"Zone map","mapYouAreHere":"You are here","mapTravelHint":"Select a discovered place to travel there.","mapZoomIn":"Zoom in","mapZoomOut":"Zoom out","mapHubReference":"The Hub","mapIslandReference":"Starter island reference","mapDungeonsReference":"Dungeon plaza","compassEnemy":"Enemy","compassNpc":"NPC","compassUnknown":"Undiscovered landmark","landmarkBank":"Bling Bank","landmarkAuction":"Up Dog\'s Auction","mapLandmarkAuction":"Up Dog\'s\\nAuction","lootInventoryFull":"Inventory full!","lootHeldForRoom":"Inventory full! Make room and your loot will come to you.","landmarkForest":"Timbertooth Woods","landmarkCastle":"The Badlands","landmarkMines":"Ruby\'s Rockpile","landmarkFarm":"Tillie\'s Patch","landmarkFishing":"Blubberbeard\'s Shack","questMeetMaverickOnIslandName":"Meet Maverick at Your Island","questMeetMaverickOnIslandDescription":"Your island could use a little adventure too! Meet me back there when you\'re ready.","questMeetMaverickOnIslandSpencerDescription":"Your island\'s got a new neighbour! Meet me back there.","maverickIntroduceSpencer":"Spencer\'s moved in to brighten your island up, and it\'s looking lovelier already!","questReturnToIslandDescription":"Return to your island and speak to me beside the portal.","questMapleGroveName":"Maple Grove","questMapleGroveDescription":"Your island could use a little shade! Grow 5 Maple trees.","questSpencerMapleGroveDescription":"Hi, I\'m Spencer, your new neighbour! A painter needs a pretty view, so let\'s start with some shade. Grow 5 Maple trees!","questCraftMapleSaplingName":"Craft a Maple Sapling [[Maple Sapling]]","questCraftMapleSaplingDescription":"At the Workbench [[Workbench]] on your island, combine 1 Maple Log [[Maple Log]] and 1 Maple Leaves [[Maple Leaves]] to make a Maple Sapling [[Maple Sapling]]. Break the leaves on a Maple tree to collect Maple Leaves [[Maple Leaves]].","questSpencerCraftMapleSaplingDescription":"Every grove starts with one! Break the leaves on a Maple tree to collect Maple Leaves [[Maple Leaves]], then combine 1 Maple Log [[Maple Log]] and 1 Maple Leaves [[Maple Leaves]] at the Workbench [[Workbench]] on your island to make a Maple Sapling [[Maple Sapling]].","questGrowMapleTreesName":"Grow 5 Maple Trees","questGrowMapleTreesDescription":"Plant new Maple Sapling [[Maple Sapling]] on your island and stay there while 5 of them grow into trees.","questSpencerGrowMapleTreesDescription":"Plant Maple Saplings [[Maple Sapling]] on your island and stay there while 5 of them grow into trees. I can\'t wait to paint them!","questCropCirclesName":"Crop Circles","questCropCirclesDescription":"Try a little garden magic! Plant 9 Wheat Seeds [[Wheat Seeds]] in a 3 by 3 square on flat ground on your island, and stick around while they all grow. Need seeds? Harvest Wheat [[Wheat]] at Tillie\'s Patch in the Hub!","questSpencerCropCirclesDescription":"A splash of gold would brighten this place right up! Plant 9 Wheat Seeds [[Wheat Seeds]] in a 3 by 3 square on flat ground on your island, and stick around while they all grow. Need seeds? Harvest Wheat [[Wheat]] at Tillie\'s Patch in the Hub!","questGrowWheatSquareDescription":"Plant 9 Wheat Seeds [[Wheat Seeds]] in a 3 by 3 square on flat ground on your island, then stay on your island until all 9 are fully grown. Harvesting Wheat [[Wheat]] at Tillie\'s Patch in the Hub gives you seeds.","questSpencerGrowWheatSquareDescription":"Plant 9 Wheat Seeds [[Wheat Seeds]] in a 3 by 3 square on flat ground on your island, then stay on your island until all 9 are fully grown. Harvest Wheat [[Wheat]] at Tillie\'s Patch in the Hub for seeds.","questRemoteTradingName":"Trading from Home","questSpencerRemoteTradingDescription":"I\'m forever dashing to the Hub to buy paint! Up Dog sells a Trading Terminal [[Trading Terminal]] at his Market there. Get one, and we can trade right here at home!","questBuyTradingTerminalName":"Buy a Trading Terminal [[Trading Terminal]] from Up Dog","questSpencerBuyTradingTerminalDescription":"Buy a Trading Terminal [[Trading Terminal]] from Up Dog at the Market in the Hub for 100 [[Gold Coin]].","questPlaceTradingTerminalName":"Place Your Trading Terminal [[Trading Terminal]] on Your Island","questSpencerPlaceTradingTerminalDescription":"Place your Trading Terminal [[Trading Terminal]] anywhere on your island. Somewhere with a nice view, please!","questTerminalTradeName":"Sell Something at Your Trading Terminal [[Trading Terminal]]","questSpencerTerminalTradeDescription":"Stand by your Trading Terminal [[Trading Terminal]] and open the Market. Sell something you\'ve gathered with Instant Sell, or list it on the Market for other players to buy!","questTerminalPurchaseName":"Buy or Order Something at Your Trading Terminal [[Trading Terminal]]","questSpencerTerminalPurchaseDescription":"Buy something from the Market at your Trading Terminal [[Trading Terminal]], or place an order for something in its Orders tab. Treat yourself!","questStoneSpringName":"A Spring of Stone","questSpencerStoneSpringDescription":"I\'m painting a stone path, but stone\'s so heavy to haul from the Hub! Bring me 32 Messy Stone [[Messy Stone]], and I\'ll swap you something that grows its own.","questStoneSpringGatherName":"Gather 32 Messy Stone [[Messy Stone]] or Stone [[Stone]]","questSpencerStoneSpringGatherDescription":"Mine Stone [[Stone]] at Ruby\'s Rockpile in the Hub until you have 32 Messy Stone [[Messy Stone]] or Stone [[Stone]].","questStoneSpringHandInName":"Bring 32 Messy Stone [[Messy Stone]] or Stone [[Stone]] to Spencer","questSpencerStoneSpringHandInDescription":"Bring the 32 Messy Stone [[Messy Stone]] or Stone [[Stone]] back to me on your island.","questSpencerStoneSpringHandedIn":"Wonderful, thank you! Here\'s a Stone Generator [[Stone Generator]]. Fresh Stone [[Stone]] grows right on top of it!","questSpencerStoneSpringReminder":"Just {{remaining}} more Messy Stone [[Messy Stone]] or Stone [[Stone]] to go! Mine Stone [[Stone]] at Ruby\'s Rockpile in the Hub.","questPlaceStoneGeneratorName":"Place the Stone Generator [[Stone Generator]] on Your Island","questSpencerPlaceStoneGeneratorDescription":"Place your Stone Generator [[Stone Generator]] on your island, with open air above it. Lost it? I\'ve got another for you.","questMineGeneratedStoneName":"Mine 10 Stone [[Stone]] Grown by Your Stone Generator [[Stone Generator]]","questSpencerMineGeneratedStoneDescription":"Stay on your island and mine 10 Stone [[Stone]] as it grows on top of your Stone Generator [[Stone Generator]]. Lost the generator? I\'ve got another for you.","questCosyCabinName":"Four Walls and a Window","questSpencerCosyCabinDescription":"Neighbour, this island needs a cosy cabin, and I\'m itching to paint one! Every cabin starts with a front door, so craft a Maple Door [[Maple Door]] at the Workbench [[Workbench]] on your island.","questCraftCabinDoorName":"Craft 1 Maple Door [[Maple Door]] at the Workbench [[Workbench]] on Your Island","questSpencerCraftCabinDoorDescription":"Craft a Maple Door [[Maple Door]] at the Workbench [[Workbench]] on your island. Every cabin starts with a front door!","questSmeltCabinGlassName":"Smelt 4 Glass [[Glass]] at a Furnace [[Furnace]]","questSpencerSmeltCabinGlassDescription":"A cabin needs windows for the view! Dig Sand [[Sand]] on the beach by Blubberbeard\'s Shack in the Hub, then smelt 4 Glass [[Glass]] with a Coal [[Coal]] at a Furnace [[Furnace]].","questBuildCosyCabinName":"Build a Cabin Around Your Maple Door [[Maple Door]] on Your Island","questSpencerBuildCosyCabinDescription":"Place your Maple Door [[Maple Door]] on your island and build a cabin around it, no more than 4 blocks from the door: 20 blocks of wood or stone wall, as tall as the door, 4 Glass [[Glass]] windows, 2 Torches [[Torch]] to light it and a wood or stone roof over 9 blocks of floor.","questLighthouseName":"Light the Way","questSpencerLighthouseDescription":"Your cabin looks wonderful, neighbour! Now I\'d love a lighthouse to paint, shining out over the sky. First, set down that Artisan Bench [[Artisan Bench]] and craft a Lantern [[Lantern]] at it.","questCraftLighthouseLanternName":"Craft 1 Lantern [[Lantern]] at an Artisan Bench [[Artisan Bench]] on Your Island","questSpencerCraftLighthouseLanternDescription":"Place your Artisan Bench [[Artisan Bench]] on your island and craft a Lantern [[Lantern]] at it. Its Iron Bar [[Iron Bar]] comes from Iron Ore [[Iron Ore]]: mine it at Ruby\'s Rockpile in the Hub with a Stone Pickaxe [[Stone Pickaxe]] or better.","questBuildLighthouseName":"Build a Tower 10 Blocks Tall With Your Lantern [[Lantern]] on Top","questSpencerBuildLighthouseDescription":"Build a wood or stone tower at least 10 blocks tall on your island and set your Lantern [[Lantern]] right on top. Somewhere everyone can see it, please!","questCarrotPatchName":"The Carrot Patch","questSpencerCarrotPatchDescription":"Your Wheat [[Wheat]] square was lovely, neighbour, but I\'m dreaming of a bigger splash of orange! Gather 16 Carrot Seeds [[Carrot Seeds]] at Goldenroot Burrow in Manor Farm.","questGatherCarrotSeedsName":"Gather 16 Carrot Seeds [[Carrot Seeds]] at Manor Farm","questSpencerGatherCarrotSeedsDescription":"Harvest ripe Carrots [[Carrot]] at Goldenroot Burrow in Manor Farm until you have 16 Carrot Seeds [[Carrot Seeds]].","questGrowCarrotSquareName":"Grow 16 Carrots [[Carrot]] in a 4 by 4 Square on Your Island","questSpencerGrowCarrotSquareDescription":"Plant 16 Carrot Seeds [[Carrot Seeds]] in a 4 by 4 square on flat ground on your island, then stay on your island until all 16 are fully grown. Harvest Carrots [[Carrot]] at Goldenroot Burrow in Manor Farm for more seeds.","questFlowerBedsName":"Bloom and Grow","questSpencerFlowerBedsDescription":"Those Carrots [[Carrot]] are a picture, neighbour! Now I\'m longing for some colour. Gather 4 of each of these flowers at Goldenroot Burrow in Manor Farm: Red Tulip [[Red Tulip]], Pink Tulip [[Pink Tulip]] and Daisy [[Daisy]].","questGatherRedTulipsName":"Gather 4 Red Tulips [[Red Tulip]] at Manor Farm","questSpencerGatherRedTulipsDescription":"Pick 4 Red Tulips [[Red Tulip]] in Manor Farm. They grow all over, and Goldenroot Burrow has plenty.","questGatherPinkTulipsName":"Gather 4 Pink Tulips [[Pink Tulip]] at Manor Farm","questSpencerGatherPinkTulipsDescription":"Pick 4 Pink Tulips [[Pink Tulip]] in Manor Farm. They grow all over, and Goldenroot Burrow has plenty.","questGatherDaisiesName":"Gather 4 Daisy [[Daisy]] at Manor Farm","questSpencerGatherDaisiesDescription":"Pick 4 Daisy [[Daisy]] in Manor Farm. They grow all over, and Goldenroot Burrow has plenty.","questBuildFlowerBedName":"Plant a Flower Bed of 12 Flowers, 3 Kinds or More, on Your Island","questSpencerBuildFlowerBedDescription":"Plant 12 flowers close together on your island, at least 3 different kinds, all within 3 blocks of one flower in the middle. A splash of colour for my next painting!","questFishPondName":"A Splash of Blue","questSpencerFishPondDescription":"A garden needs water, neighbour, and I\'d love a pond to paint! Here are 3 more Buckets [[Bucket]]. With the one I gave you, fill 4 Water Buckets [[Water Bucket]] at the water by Blubberbeard\'s Shack in the Hub.","questFillWaterBucketsName":"Fill 4 Water Buckets [[Water Bucket]] in the Hub","questSpencerFillWaterBucketsDescription":"Use your Buckets [[Bucket]] on the water by Blubberbeard\'s Shack in the Hub until you hold 4 Water Buckets [[Water Bucket]]. Your island has no water of its own!","questBuildPondName":"Pour 4 Water Buckets [[Water Bucket]] Side by Side for a Pond on Your Island","questSpencerBuildPondDescription":"Pour your 4 Water Buckets [[Water Bucket]] side by side on your island, all at the same height with ground under each. A hole 2 blocks wide, 2 long and 1 deep is perfect. My very own pond!","questCatchPondFishName":"Catch 1 Fish in Your Pond on Your Island","questSpencerCatchPondFishDescription":"Cast your fishing rod into your new pond on your island and catch a fish. I\'ve never painted a fish before!","questOrchardName":"The Orchard","questSpencerOrchardDescription":"A pond looks its best with fruit trees round it, neighbour! First, find a Palm Sapling [[Palm Sapling]] on the palm trees along the Hub\'s beach.","questGatherPalmSaplingName":"Gather 1 Palm Sapling [[Palm Sapling]] on the Hub\'s Beach","questSpencerGatherPalmSaplingDescription":"Break the leaves on the palm trees on the beach east of Blubberbeard\'s Shack in the Hub until a Palm Sapling [[Palm Sapling]] drops. Not every leaf has one, so keep at it!","questGatherPearSaplingsName":"Gather 2 Pear Saplings [[Pear Sapling]] at Manor Farm","questSpencerGatherPearSaplingsDescription":"Break the leaves on the pear trees at Stagstep Gardens in Manor Farm until you have 2 Pear Saplings [[Pear Sapling]]. Not every leaf has one, so keep at it!","questGrowPalmTreeName":"Grow 1 Palm Sapling [[Palm Sapling]] into a Tree on Your Island","questSpencerGrowPalmTreeDescription":"Plant your Palm Sapling [[Palm Sapling]] on your island and stay there while it grows into a tree.","questGrowPearTreesName":"Grow 2 Pear Saplings [[Pear Sapling]] into Trees on Your Island","questSpencerGrowPearTreesDescription":"Plant your 2 Pear Saplings [[Pear Sapling]] on your island and stay there while they grow into trees. Blossom, here we come!","questTwinSpringsName":"Twin Springs","questSpencerTwinSpringsDescription":"That Stone Generator [[Stone Generator]] is my favourite thing on this island, neighbour, and two would be twice as nice! Bring me 64 Messy Stone [[Messy Stone]] and 16 Coal [[Coal]], and I\'ll find you another.","questTwinSpringsStoneGatherName":"Gather 64 Messy Stone [[Messy Stone]] or Stone [[Stone]]","questSpencerTwinSpringsStoneGatherDescription":"Mine Stone [[Stone]] at Ruby\'s Rockpile in the Hub, or on your Stone Generator [[Stone Generator]], until you have 64 Messy Stone [[Messy Stone]] or Stone [[Stone]].","questTwinSpringsStoneHandInName":"Bring 64 Messy Stone [[Messy Stone]] or Stone [[Stone]] to Spencer","questSpencerTwinSpringsStoneHandInDescription":"Bring the 64 Messy Stone [[Messy Stone]] or Stone [[Stone]] back to me on your island.","questSpencerTwinSpringsStoneHandedIn":"What a pile of stone! Thank you, neighbour.","questSpencerTwinSpringsStoneReminder":"Just {{remaining}} more Messy Stone [[Messy Stone]] or Stone [[Stone]] to go! Mine Stone [[Stone]] at Ruby\'s Rockpile in the Hub, or on your Stone Generator [[Stone Generator]].","questTwinSpringsCoalGatherName":"Gather 16 Coal [[Coal]]","questSpencerTwinSpringsCoalGatherDescription":"Mine Coal Ore [[Coal Ore]] at Ruby\'s Rockpile in the Hub until you have 16 Coal [[Coal]].","questTwinSpringsCoalHandInName":"Bring 16 Coal [[Coal]] to Spencer","questSpencerTwinSpringsCoalHandInDescription":"Bring the 16 Coal [[Coal]] back to me on your island.","questSpencerTwinSpringsCoalHandedIn":"Perfect! Here\'s your second Stone Generator [[Stone Generator]]. Two springs of stone, side by side!","questSpencerTwinSpringsCoalReminder":"Just {{remaining}} more Coal [[Coal]] to go! Mine Coal Ore [[Coal Ore]] at Ruby\'s Rockpile in the Hub.","questPlaceSecondGeneratorName":"Place a Second Stone Generator [[Stone Generator]] on Your Island","questSpencerPlaceSecondGeneratorDescription":"Place your new Stone Generator [[Stone Generator]] on your island so two stand there, each with open air above it. Lost it? I\'ve got another for you.","questMineTwinStoneName":"Mine 32 Stone [[Stone]] Grown by Your Stone Generators [[Stone Generator]]","questSpencerMineTwinStoneDescription":"Stay on your island and mine 32 Stone [[Stone]] as it grows on your Stone Generators [[Stone Generator]]. Lost a generator? I\'ve got another for you.","questSpencerCosyCabinCompleted":"A real cabin, with glowing windows and all! I\'m painting it this very minute.","questSpencerLighthouseCompleted":"Look at it shine! Nobody will ever get lost out here now.","questSpencerCarrotPatchCompleted":"Sixteen Carrots [[Carrot]] in one bright orange square! Just what I was dreaming of.","questSpencerFlowerBedsCompleted":"Twelve flowers, all in one bed! The bees are going to love it.","questSpencerFishPondCompleted":"A pond with a real fish in it! I\'ll paint it this very afternoon.","questSpencerOrchardCompleted":"A palm and two pears, all grown! This island is starting to look like a picture book.","questSpencerTwinSpringsCompleted":"Listen to those two springs go, neighbour! That\'s plenty of Stone [[Stone]] for building.","questHelpingHandName":"A Helping Hand","questSpencerHelpingHandDescription":"All that Wheat [[Wheat]] keeps you so busy, neighbour, you hardly have time to enjoy the view! Here, take this Wheat Helper [[Wheat Helper]]. Set it down on your island and it makes Wheat [[Wheat]] for you while you\'re home.","questHelpingHandWheatGatherName":"Harvest 32 Wheat [[Wheat]]","questSpencerHelpingHandWheatGatherDescription":"While your helper works, harvest the ripe Wheat [[Wheat]] on your island until you have 32. I\'m weaving myself a sun hat for painting!","questHelpingHandWheatHandInName":"Bring 32 Wheat [[Wheat]] to Spencer","questSpencerHelpingHandWheatHandInDescription":"Bring the 32 Wheat [[Wheat]] back to me on your island.","questSpencerHelpingHandWheatHandedIn":"Perfect, that\'s plenty for my sun hat! No more squinting at my paints.","questSpencerHelpingHandWheatReminder":"Just {{remaining}} more Wheat [[Wheat]] to go! It grows right here on your island.","questPlaceWheatHelperName":"Place the Wheat Helper [[Wheat Helper]] on Your Island","questSpencerPlaceWheatHelperDescription":"Place your Wheat Helper [[Wheat Helper]] anywhere on your island. Lost it? I\'ve got another for you.","questCollectHelperWheatName":"Collect 2 Wheat [[Wheat]] from Your Wheat Helper [[Wheat Helper]]","questSpencerCollectHelperWheatDescription":"Stay on your island while your Wheat Helper [[Wheat Helper]] works, then use it to collect 2 Wheat [[Wheat]]. Lost it? I\'ve got another for you.","questSpencerHelpingHandCompleted":"Look at that little helper go! Empty it now and then, neighbour, and it\'ll keep the Wheat [[Wheat]] coming.","questSpencerWheatHelperAgain":"Lost your Wheat Helper [[Wheat Helper]]? Here\'s another. Set it down on your island and it\'ll get back to work.","questSpencerWheatHelperWaitingForRoom":"I\'ve got a spare Wheat Helper [[Wheat Helper]] for you once you\'ve made some room.","questCarrotHelperName":"Carrots on Tap","questSpencerCarrotHelperDescription":"Your Wheat Helper [[Wheat Helper]] could use a friend, neighbour! I\'m building a Carrot Helper [[Carrot Helper]]. Bring me 4 Iron Bars [[Iron Bar]] for its gears, and 32 Carrots [[Carrot]] so it learns what a good carrot looks like.","questCarrotHelperCarrotsGatherName":"Harvest 32 Carrots [[Carrot]]","questSpencerCarrotHelperCarrotsGatherDescription":"Harvest the Carrots [[Carrot]] in the carrot patch on your island until you have 32. They grow while you\'re home!","questCarrotHelperCarrotsHandInName":"Bring 32 Carrots [[Carrot]] to Spencer","questSpencerCarrotHelperCarrotsHandInDescription":"Bring the 32 Carrots [[Carrot]] back to me on your island.","questSpencerCarrotHelperCarrotsReminder":"Just {{remaining}} more Carrots [[Carrot]] to go! They grow in the carrot patch on your island.","questCarrotHelperIronGatherName":"Smelt 4 Iron Bars [[Iron Bar]]","questSpencerCarrotHelperIronGatherDescription":"Mine Iron Ore [[Iron Ore]] at Ruby\'s Rockpile in the Hub, and smelt it into 4 Iron Bars [[Iron Bar]] with 4 Coal [[Coal]]. They\'ll make perfect little gears!","questCarrotHelperIronHandInName":"Bring 4 Iron Bars [[Iron Bar]] to Spencer","questSpencerCarrotHelperIronHandInDescription":"Bring the 4 Iron Bars [[Iron Bar]] back to me on your island.","questBuildCarrotHelperName":"Get Your Carrot Helper [[Carrot Helper]] from Spencer","questSpencerBuildCarrotHelperDescription":"Come and see me on your island, and I\'ll hand over your Carrot Helper [[Carrot Helper]].","questSpencerCarrotHelperBuilt":"Gears in, lid on... ta-da! Here\'s your Carrot Helper [[Carrot Helper]]. It makes a Carrot [[Carrot]] every 45 seconds while you\'re home.","questSpencerCarrotHelperIronReminder":"Just {{remaining}} more Iron Bars [[Iron Bar]] to go! Mine Iron Ore [[Iron Ore]] at Ruby\'s Rockpile in the Hub.","questPlaceCarrotHelperName":"Place the Carrot Helper [[Carrot Helper]] on Your Island","questSpencerPlaceCarrotHelperDescription":"Set your Carrot Helper [[Carrot Helper]] down anywhere on your island, next to its friend if you like. Lost it? I\'ve got another for you.","questCollectHelperCarrotsName":"Collect 2 Carrots [[Carrot]] from Your Carrot Helper [[Carrot Helper]]","questSpencerCollectHelperCarrotsDescription":"Keep your Carrot Helper [[Carrot Helper]] company on your island while it works, then use it to collect 2 Carrots [[Carrot]]. Lost it? I\'ve got another for you.","questSpencerCarrotHelperCompleted":"Two helpers hard at work! Empty them now and then, neighbour, and they\'ll keep your island busy.","questSpencerCarrotHelperAgain":"Lost your Carrot Helper [[Carrot Helper]]? Here\'s another. Set it down on your island and it\'ll get back to work.","questSpencerCarrotHelperWaitingForRoom":"I\'ve got a spare Carrot Helper [[Carrot Helper]] for you once you\'ve made some room.","questGoldenGearsName":"Golden Gears","questSpencerGoldenGearsDescription":"Your Wheat Helper [[Wheat Helper]] works so hard, neighbour, but I know how to make it even faster! Bring me 4 Gold Bars [[Gold Bar]] for shiny golden gears, and 64 Wheat [[Wheat]] to stuff a scarecrow to keep it company.","questSpencerGoldenGearsWaitingOn":"I\'ve an idea for golden gears, neighbour, but the best gold is in the Gilded Gallery, past Elder Crag\'s mine door in Cragrock Mines. Prove yourself to him and he\'ll let you through. Ruby at Ruby\'s Rockpile in the Hub can show you the way there!","questSpencerGoldenGearsCompleted":"Listen to those golden gears hum! Your Wheat Helper [[Wheat Helper]] will keep the Wheat [[Wheat]] coming faster than ever, neighbour.","questGoldenGearsGoldGatherName":"Smelt 4 Gold Bars [[Gold Bar]]","questSpencerGoldenGearsGoldGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines, and smelt it into 4 Gold Bars [[Gold Bar]] with 4 Coal [[Coal]]. Gold gears never rust!","questGoldenGearsGoldHandInName":"Bring 4 Gold Bars [[Gold Bar]] to Spencer","questSpencerGoldenGearsGoldHandInDescription":"Bring the 4 Gold Bars [[Gold Bar]] back to me on your island.","questSpencerGoldenGearsGoldReminder":"Just {{remaining}} more Gold Bars [[Gold Bar]] to go! Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines.","questGoldenGearsWheatGatherName":"Gather 64 Wheat [[Wheat]]","questSpencerGoldenGearsWheatGatherDescription":"Harvest Wheat [[Wheat]] on your island, or collect it from your Wheat Helper [[Wheat Helper]], until you have 64.","questGoldenGearsWheatHandInName":"Bring 64 Wheat [[Wheat]] to Spencer","questSpencerGoldenGearsWheatHandInDescription":"Bring the 64 Wheat [[Wheat]] back to me on your island.","questSpencerGoldenGearsWheatReminder":"Just {{remaining}} more Wheat [[Wheat]] to go! It grows right here on your island, and your Wheat Helper [[Wheat Helper]] makes it too.","questTuneWheatHelperName":"Get Your Wheat Helper [[Wheat Helper]] Tuned Up by Spencer","questSpencerTuneWheatHelperDescription":"Come and see me on your island, and I\'ll tune up your Wheat Helper [[Wheat Helper]].","questSpencerWheatHelperTuned":"Golden gears in, a little polish... done! Your Wheat Helper [[Wheat Helper]] now makes a Wheat [[Wheat]] every 40 seconds, and holds 90.","questCollectTunedWheatName":"Collect 2 Wheat [[Wheat]] from Your Tuned Wheat Helper [[Wheat Helper]]","questSpencerCollectTunedWheatDescription":"Go and try out your tuned Wheat Helper [[Wheat Helper]] on your island, and collect 2 Wheat [[Wheat]] from it. Lost it? I\'ve got another for you.","questCarrotGoldName":"Twenty-Four Carrot Gold","questSpencerCarrotGoldDescription":"Now your Carrot Helper [[Carrot Helper]] wants golden gears too, neighbour! Bring me 8 Gold Bars [[Gold Bar]] for its gears, and 24 Gold Carrots [[Gold Carrot]] so it knows what the very best carrot looks like.","questSpencerCarrotGoldCompleted":"Twenty-four carrot gold, and two helpers humming along! Your island has never been so busy, neighbour.","questCarrotGoldGoldGatherName":"Smelt 8 Gold Bars [[Gold Bar]]","questSpencerCarrotGoldGoldGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines, and smelt it into 8 Gold Bars [[Gold Bar]] with 8 Coal [[Coal]]. Twice the gold for twice the shine!","questCarrotGoldGoldHandInName":"Bring 8 Gold Bars [[Gold Bar]] to Spencer","questSpencerCarrotGoldGoldHandInDescription":"Bring the 8 Gold Bars [[Gold Bar]] back to me on your island.","questSpencerCarrotGoldGoldReminder":"Just {{remaining}} more Gold Bars [[Gold Bar]] to go! Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines.","questCarrotGoldCarrotsGatherName":"Trade Lady Proudfeet for 24 Gold Carrots [[Gold Carrot]]","questSpencerCarrotGoldCarrotsGatherDescription":"Lady Proudfeet trades Gold Carrots [[Gold Carrot]] at Manor Farm. Eat a Carrot [[Carrot]] in Goldenroot Burrow to spot her through the walls, knock on her door, then go in and trade her 24 Carrots [[Carrot]] for 24 Gold Carrots [[Gold Carrot]].","questCarrotGoldCarrotsHandInName":"Bring 24 Gold Carrots [[Gold Carrot]] to Spencer","questSpencerCarrotGoldCarrotsHandInDescription":"Bring the 24 Gold Carrots [[Gold Carrot]] back to me on your island.","questSpencerCarrotGoldCarrotsReminder":"Just {{remaining}} more Gold Carrots [[Gold Carrot]] to go! Lady Proudfeet trades them in Goldenroot Burrow at Manor Farm.","questTuneCarrotHelperName":"Get Your Carrot Helper [[Carrot Helper]] Tuned Up by Spencer","questSpencerTuneCarrotHelperDescription":"Come and see me on your island, and I\'ll tune up your Carrot Helper [[Carrot Helper]].","questSpencerCarrotHelperTuned":"Golden gears in, a little shine... done! Your Carrot Helper [[Carrot Helper]] now makes a Carrot [[Carrot]] every 30 seconds, and holds 120.","questMelonHelperName":"One in a Melon","questSpencerMelonHelperDescription":"Two helpers hard at work, neighbour, so let\'s build a third! A Melon Helper [[Melon Helper]] needs 32 Melon Slices [[Melon Slice]] from Manor Farm so it knows a good melon, and 8 Gold Bars [[Gold Bar]] for golden gears from day one.","questSpencerMelonHelperCompleted":"Three helpers on one island! Wheat [[Wheat]], Carrots [[Carrot]] and Melon Slices [[Melon Slice]], all made at home. You\'re one in a melon, neighbour!","questMelonHelperSlicesGatherName":"Harvest 32 Melon Slices [[Melon Slice]]","questSpencerMelonHelperSlicesGatherDescription":"Harvest the ripe Melons [[Melon]] at Meloncloak Grove in Manor Farm until you have 32 Melon Slices [[Melon Slice]]. Not Watermelon Slices [[Watermelon Slice]] this time, neighbour: those come from Stagstep Gardens, and a Melon Helper [[Melon Helper]] only knows Melons [[Melon]]!","questMelonHelperSlicesHandInName":"Bring 32 Melon Slices [[Melon Slice]] to Spencer","questSpencerMelonHelperSlicesHandInDescription":"Bring the 32 Melon Slices [[Melon Slice]] back to me on your island.","questSpencerMelonHelperSlicesReminder":"Just {{remaining}} more Melon Slices [[Melon Slice]] to go! Ripe Melons [[Melon]] grow at Meloncloak Grove in Manor Farm. Watermelon Slices [[Watermelon Slice]] won\'t do for this one.","questMelonHelperGoldGatherName":"Smelt 8 Gold Bars [[Gold Bar]]","questSpencerMelonHelperGoldGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines, and smelt it into 8 Gold Bars [[Gold Bar]] with 8 Coal [[Coal]]. Golden gears from the very start!","questMelonHelperGoldHandInName":"Bring 8 Gold Bars [[Gold Bar]] to Spencer","questSpencerMelonHelperGoldHandInDescription":"Bring the 8 Gold Bars [[Gold Bar]] back to me on your island.","questSpencerMelonHelperGoldReminder":"Just {{remaining}} more Gold Bars [[Gold Bar]] to go! Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines.","questBuildMelonHelperName":"Get Your Melon Helper [[Melon Helper]] from Spencer","questSpencerBuildMelonHelperDescription":"Come and see me on your island, and I\'ll hand over your Melon Helper [[Melon Helper]].","questSpencerMelonHelperBuilt":"Golden gears in, a melon on top... ta-da! Here\'s your Melon Helper [[Melon Helper]]. It makes a Melon Slice [[Melon Slice]] every 30 seconds while you\'re home.","questPlaceMelonHelperName":"Place the Melon Helper [[Melon Helper]] on Your Island","questSpencerPlaceMelonHelperDescription":"Set your Melon Helper [[Melon Helper]] down anywhere on your island, next to the other two if you like. Lost it? I\'ve got another for you.","questCollectHelperMelonsName":"Collect 2 Melon Slices [[Melon Slice]] from Your Melon Helper [[Melon Helper]]","questSpencerCollectHelperMelonsDescription":"Keep your Melon Helper [[Melon Helper]] company on your island while it works, then use it to collect 2 Melon Slices [[Melon Slice]]. Lost it? I\'ve got another for you.","questSpencerMelonHelperAgain":"Lost your Melon Helper [[Melon Helper]]? Here\'s another. Set it down on your island and it\'ll get back to work.","questSpencerMelonHelperWaitingForRoom":"I\'ve got a spare Melon Helper [[Melon Helper]] for you once you\'ve made some room.","questMilkPaintName":"Milk Paint","questSpencerMilkPaintDescription":"Did you know you can make paint from milk, neighbour? It\'s an old painter\'s trick! Bring me 32 Cow\'s Milk [[Cow\'s Milk]] from the cows at Manor Farm, and I\'ll mix up the brightest white you ever saw.","questSpencerMilkPaintCompleted":"Told you it\'d be the brightest white, neighbour! Here\'s some White Neon [[White Neon]], so your island can glow with it too.","questMilkPaintMilkGatherName":"Collect 32 Cow\'s Milk [[Cow\'s Milk]]","questSpencerMilkPaintMilkGatherDescription":"Feed the Cows in Snoutmeadow at Manor Farm 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]] until you have 32. Your Wheat Helper [[Wheat Helper]] and Melon Helper [[Melon Helper]] make both at home!","questMilkPaintMilkHandInName":"Bring 32 Cow\'s Milk [[Cow\'s Milk]] to Spencer","questSpencerMilkPaintMilkHandInDescription":"Bring the 32 Cow\'s Milk [[Cow\'s Milk]] back to me on your island.","questSpencerMilkPaintMilkReminder":"Just {{remaining}} more Cow\'s Milk [[Cow\'s Milk]] to go! Feed the Cows in Snoutmeadow at Manor Farm a Wheat [[Wheat]] and a Melon Slice [[Melon Slice]] each.","questCollectTunedCarrotsName":"Collect 4 Carrots [[Carrot]] from Your Tuned Carrot Helper [[Carrot Helper]]","questSpencerCollectTunedCarrotsDescription":"Go and try out your tuned Carrot Helper [[Carrot Helper]] on your island, and collect 4 Carrots [[Carrot]] from it. Lost it? I\'ve got another for you.","questSpencerIronTrophyDescription":"Every home needs something to be proud of, neighbour, and yours has earned it! I\'ll make you an Iron Trophy [[Iron Trophy]]. Bring me 8 Iron Bars [[Iron Bar]] for the cup, and 16 Maple Logs [[Maple Log]] for its stand.","questSpencerIronTrophyCompleted":"Now that\'s a view! Your Iron Trophy [[Iron Trophy]] looks right at home, neighbour.","questIronTrophyName":"Pride of Place","questIronTrophyIronBarsGatherName":"Smelt 8 Iron Bars [[Iron Bar]]","questSpencerIronTrophyIronBarsGatherDescription":"Mine Iron Ore [[Iron Ore]] at Ruby\'s Rockpile in the Hub, and smelt it into 8 Iron Bars [[Iron Bar]] with 8 Coal [[Coal]]. Iron makes a sturdy cup!","questIronTrophyIronBarsHandInName":"Bring 8 Iron Bars [[Iron Bar]] to Spencer","questSpencerIronTrophyIronBarsHandInDescription":"Bring the 8 Iron Bars [[Iron Bar]] back to me on your island.","questSpencerIronTrophyIronBarsReminder":"Just {{remaining}} more Iron Bars [[Iron Bar]] to go! Mine Iron Ore [[Iron Ore]] at Ruby\'s Rockpile in the Hub.","questIronTrophyMapleLogsGatherName":"Chop 16 Maple Logs [[Maple Log]]","questSpencerIronTrophyMapleLogsGatherDescription":"Chop the Maple trees on your island until you have 16 Maple Logs [[Maple Log]]. Each tree grows back from a sapling while you stay there.","questIronTrophyMapleLogsHandInName":"Bring 16 Maple Logs [[Maple Log]] to Spencer","questSpencerIronTrophyMapleLogsHandInDescription":"Bring the 16 Maple Logs [[Maple Log]] back to me on your island.","questSpencerIronTrophyMapleLogsReminder":"Just {{remaining}} more Maple Logs [[Maple Log]] to go! The Maple trees on your island have plenty.","questMakeIronTrophyName":"Get Your Iron Trophy [[Iron Trophy]] from Spencer","questSpencerMakeIronTrophyDescription":"Come and see me on your island, and I\'ll hand over your Iron Trophy [[Iron Trophy]].","questSpencerIronTrophyMade":"Hammered, polished and gleaming! Here\'s your Iron Trophy [[Iron Trophy]], neighbour. Find it a spot where everyone can see it!","questPlaceIronTrophyName":"Place the Iron Trophy [[Iron Trophy]] on Your Island","questSpencerPlaceIronTrophyDescription":"Set your Iron Trophy [[Iron Trophy]] down somewhere proud on your island. Lost it? I\'ve got another for you.","questSpencerGoldTrophyDescription":"Your Iron Trophy [[Iron Trophy]] could use a golden friend, neighbour! Bring me 16 Gold Bars [[Gold Bar]] for a Gold Trophy [[Gold Trophy]], and 64 Messy Stone [[Messy Stone]] for a grand plinth to stand it on.","questSpencerGoldTrophyWaitingOn":"I\'m dreaming of a Gold Trophy [[Gold Trophy]], neighbour, but the best gold is in the Gilded Gallery, past Elder Crag\'s mine door in Cragrock Mines. Prove yourself to him and he\'ll let you through. Ruby at Ruby\'s Rockpile in the Hub can show you the way there!","questSpencerGoldTrophyCompleted":"What a gleam! Your island is really shining now, neighbour.","questGoldTrophyName":"Good as Gold","questGoldTrophyGoldBarsGatherName":"Smelt 16 Gold Bars [[Gold Bar]]","questSpencerGoldTrophyGoldBarsGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines, and smelt it into 16 Gold Bars [[Gold Bar]] with 16 Coal [[Coal]].","questGoldTrophyGoldBarsHandInName":"Bring 16 Gold Bars [[Gold Bar]] to Spencer","questSpencerGoldTrophyGoldBarsHandInDescription":"Bring the 16 Gold Bars [[Gold Bar]] back to me on your island.","questSpencerGoldTrophyGoldBarsReminder":"Just {{remaining}} more Gold Bars [[Gold Bar]] to go! Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines.","questGoldTrophyStoneGatherName":"Gather 64 Messy Stone [[Messy Stone]] or Stone [[Stone]]","questSpencerGoldTrophyStoneGatherDescription":"Mine the Stone [[Stone]] that grows on your Stone Generators [[Stone Generator]] until you have 64 Messy Stone [[Messy Stone]] or Stone [[Stone]]. Either makes a fine plinth!","questGoldTrophyStoneHandInName":"Bring 64 Messy Stone [[Messy Stone]] or Stone [[Stone]] to Spencer","questSpencerGoldTrophyStoneHandInDescription":"Bring the 64 Messy Stone [[Messy Stone]] or Stone [[Stone]] back to me on your island.","questSpencerGoldTrophyStoneReminder":"Just {{remaining}} more Messy Stone [[Messy Stone]] or Stone [[Stone]] to go! Your Stone Generators [[Stone Generator]] keep making more.","questMakeGoldTrophyName":"Get Your Gold Trophy [[Gold Trophy]] from Spencer","questSpencerMakeGoldTrophyDescription":"Come and see me on your island, and I\'ll hand over your Gold Trophy [[Gold Trophy]].","questSpencerGoldTrophyMade":"Solid gold on a stone plinth, fit for a champion! Your Gold Trophy [[Gold Trophy]] is ready, neighbour. Set it down where it can catch the light!","questPlaceGoldTrophyName":"Place the Gold Trophy [[Gold Trophy]] on Your Island","questSpencerPlaceGoldTrophyDescription":"Set your Gold Trophy [[Gold Trophy]] down on your island, next to your Iron Trophy [[Iron Trophy]] if you like. Lost it? I\'ve got another for you.","questSpencerDiamondTrophyDescription":"Iron, gold... and now diamond, neighbour! For a Diamond Trophy [[Diamond Trophy]] I need 6 Diamonds [[Diamond]] from Shale\'s Goofy Golems, and 8 Fireballs [[Fireball]] to set a flame dancing inside it.","questSpencerDiamondTrophyWaitingOn":"I\'ve a sparkling idea for a Diamond Trophy [[Diamond Trophy]], neighbour! It needs Diamonds [[Diamond]] from Shale\'s Goofy Golems in Cragrock Mines, and Fireballs [[Fireball]] from the Wild Infernos. Help Shale with his herd, and Lorenzo at the Badlands in the Hub can show you the way to the Wild Infernos!","questSpencerDiamondTrophyCompleted":"Three trophies to your name, neighbour! That\'s a sight to be proud of.","questDiamondTrophyName":"Diamond Bright","questDiamondTrophyDiamondsGatherName":"Shear 6 Diamonds [[Diamond]] from the Goofy Golems","questSpencerDiamondTrophyDiamondsGatherDescription":"Shear Shale\'s Goofy Golems in Glimmerdeep Hollow, in Cragrock Mines, until you have 6 Diamonds [[Diamond]]. Set a Moonstone Explosive [[Moonstone Explosive]] down beside them and stand well back, or swing a Moonstone Pickaxe [[Moonstone Pickaxe]]. Shale trades more explosives for Moonstone [[Moonstone]].","questDiamondTrophyDiamondsHandInName":"Bring 6 Diamonds [[Diamond]] to Spencer","questSpencerDiamondTrophyDiamondsHandInDescription":"Bring the 6 Diamonds [[Diamond]] back to me on your island.","questSpencerDiamondTrophyDiamondsReminder":"Just {{remaining}} more Diamonds [[Diamond]] to go! Shale\'s Goofy Golems in Glimmerdeep Hollow have plenty.","questDiamondTrophyFireballsGatherName":"Gather 8 Fireballs [[Fireball]] from Magma Golems","questSpencerDiamondTrophyFireballsGatherDescription":"Knock the Magma Golems off the skeleton\'s ribs at the Shooting Gallery in the Wild Infernos until you have 8 Fireballs [[Fireball]]. Flint can show you how!","questDiamondTrophyFireballsHandInName":"Bring 8 Fireballs [[Fireball]] to Spencer","questSpencerDiamondTrophyFireballsHandInDescription":"Bring the 8 Fireballs [[Fireball]] back to me on your island.","questSpencerDiamondTrophyFireballsReminder":"Just {{remaining}} more Fireballs [[Fireball]] to go! The Magma Golems at the Shooting Gallery drop them when they fall.","questMakeDiamondTrophyName":"Get Your Diamond Trophy [[Diamond Trophy]] from Spencer","questSpencerMakeDiamondTrophyDescription":"Come and see me on your island, and I\'ll hand over your Diamond Trophy [[Diamond Trophy]].","questSpencerDiamondTrophyMade":"Sparkling bright, with a flame dancing inside! Give your Diamond Trophy [[Diamond Trophy]] the best spot on your island, neighbour.","questPlaceDiamondTrophyName":"Place the Diamond Trophy [[Diamond Trophy]] on Your Island","questSpencerPlaceDiamondTrophyDescription":"Set your Diamond Trophy [[Diamond Trophy]] down anywhere on your island. It\'ll look best beside your other trophies! Lost it? I\'ve got another for you.","questMoonstoneTrophyName":"Over the Moon","questSpencerMoonstoneTrophyDescription":"Iron, gold, diamond... and now moonstone, neighbour! For a Moonstone Trophy [[Moonstone Trophy]] I need 16 Moonstone [[Moonstone]] from across the broken bridge in Cragrock Mines, and 8 Lanterns [[Lantern]] to make it glow like the moon.","questSpencerMoonstoneTrophyWaitingOn":"I\'ve a shining idea for a Moonstone Trophy [[Moonstone Trophy]], neighbour! Its Moonstone [[Moonstone]] grows past the broken bridge in Cragrock Mines, and only Grubnik\'s cannons can fire you over. Pay Grubnik his fee and he\'ll send you flying!","questSpencerMoonstoneTrophyCompleted":"Four trophies, shining like the night sky! Your shelf is the talk of the islands, neighbour.","questMoonstoneTrophyMoonstoneGatherName":"Mine 16 Moonstone [[Moonstone]] Across the Broken Bridge","questSpencerMoonstoneTrophyMoonstoneGatherDescription":"Ride Grubnik\'s cannon over the broken bridge in Cragrock Mines, and mine the Moonstone Ore [[Moonstone Ore]] on the far wall until you have 16 Moonstone [[Moonstone]]. A Pure Moonstone Ore [[Pure Moonstone Ore]] is slower to mine but gives 9 Moonstone [[Moonstone]] at once. Your Cracked Rubellite Pickaxe [[Cracked Rubellite Pickaxe]] mines Moonstone [[Moonstone]] from both, as does an Iron Pickaxe [[Iron Pickaxe]] or better, but a Moonstone Pickaxe [[Moonstone Pickaxe]] gives you the ore itself instead.","questMoonstoneTrophyMoonstoneHandInName":"Bring 16 Moonstone [[Moonstone]] to Spencer","questSpencerMoonstoneTrophyMoonstoneHandInDescription":"Bring the 16 Moonstone [[Moonstone]] back to me on your island.","questSpencerMoonstoneTrophyMoonstoneReminder":"Just {{remaining}} more Moonstone [[Moonstone]] to go! Grubnik\'s cannon fires you over the broken bridge in Cragrock Mines to the Moonstone Ore [[Moonstone Ore]].","questMoonstoneTrophyLanternsGatherName":"Craft 8 Lanterns [[Lantern]] at Your Artisan Bench [[Artisan Bench]]","questSpencerMoonstoneTrophyLanternsGatherDescription":"Craft 8 Lanterns [[Lantern]] at the Artisan Bench [[Artisan Bench]] on your island. A little light makes moonstone shine!","questMoonstoneTrophyLanternsHandInName":"Bring 8 Lanterns [[Lantern]] to Spencer","questSpencerMoonstoneTrophyLanternsHandInDescription":"Bring the 8 Lanterns [[Lantern]] back to me on your island.","questSpencerMoonstoneTrophyLanternsReminder":"Just {{remaining}} more Lanterns [[Lantern]] to go! Craft them at the Artisan Bench [[Artisan Bench]] on your island.","questMakeMoonstoneTrophyName":"Get Your Moonstone Trophy [[Moonstone Trophy]] from Spencer","questSpencerMakeMoonstoneTrophyDescription":"Come and see me on your island, and I\'ll hand over your Moonstone Trophy [[Moonstone Trophy]].","questSpencerMoonstoneTrophyMade":"Pale as a full moon! Here\'s your Moonstone Trophy [[Moonstone Trophy]], neighbour. It\'ll catch the moonlight all night long.","questPlaceMoonstoneTrophyName":"Place the Moonstone Trophy [[Moonstone Trophy]] on Your Island","questSpencerPlaceMoonstoneTrophyDescription":"Set your Moonstone Trophy [[Moonstone Trophy]] down on your island, beside your other trophies. Lost it? I\'ve got another for you.","questForgeBannerName":"Banner of the Forge","questSpencerForgeBannerDescription":"My trophies show off what you gather, neighbour, but a real hero needs banners for the bosses they beat! Bring down the Forge Warden in Skullforge, or tell me if you already have, and I\'ll paint you a Skull Banner [[Skull Banner]] to prove it.","questBeatForgeBossName":"Beat the Forge Warden in Skullforge","questSpencerBeatForgeBossDescription":"Go through the dungeon portal in the Hub, use Skullforge\'s statue in the dungeon hall, and beat the Forge Warden at the end of the dungeon. Any difficulty counts!","questFetchForgeBannerName":"Get Your Skull Banner [[Skull Banner]] from Spencer","questSpencerFetchForgeBannerDescription":"Come and see me on your island, and I\'ll paint your Skull Banner [[Skull Banner]].","questSpencerForgeBannerPainted":"You beat the Forge Warden! Here\'s your Skull Banner [[Skull Banner]], neighbour. Careful, the paint\'s still wet!","questPlaceForgeBannerName":"Put Up the Skull Banner [[Skull Banner]] on Your Island","questSpencerPlaceForgeBannerDescription":"Hang your Skull Banner [[Skull Banner]] on a wall or stand it on the ground, anywhere on your island. Lost it? I\'ve got another for you.","questSpencerForgeBannerCompleted":"Your first banner, flying high! Everyone who visits will know you beat the Forge Warden, neighbour.","questFrostBannerName":"Banner of the Frost","questSpencerFrostBannerDescription":"Your Skull Banner [[Skull Banner]] needs some company, neighbour! Beat the Frost Wraith in Frozen Hollow, or tell me if you already have, and I\'ll paint you a Draugr Banner [[Draugr Banner]] to go with it. Fair warning: it\'s tougher than the Forge Warden!","questBeatFrostBossName":"Beat the Frost Wraith in Frozen Hollow","questSpencerBeatFrostBossDescription":"Go through the dungeon portal in the Hub, use Frozen Hollow\'s statue in the dungeon hall, and beat the Frost Wraith at the end of the dungeon. Any difficulty counts!","questFetchFrostBannerName":"Get Your Draugr Banner [[Draugr Banner]] from Spencer","questSpencerFetchFrostBannerDescription":"Come and see me on your island, and I\'ll paint your Draugr Banner [[Draugr Banner]].","questSpencerFrostBannerPainted":"You beat the Frost Wraith! Here\'s your Draugr Banner [[Draugr Banner]], neighbour. I painted it so frosty, I needed mittens!","questPlaceFrostBannerName":"Put Up the Draugr Banner [[Draugr Banner]] on Your Island","questSpencerPlaceFrostBannerDescription":"Hang your Draugr Banner [[Draugr Banner]] on a wall or stand it on the ground, anywhere on your island. It\'ll look best beside your Skull Banner [[Skull Banner]]! Lost it? I\'ve got another for you.","questSpencerFrostBannerCompleted":"Two banners flying! The Forge Warden and the Frost Wraith, both beaten. What a hero you are, neighbour!","questWildBannerName":"Banner of the Wilds","questSpencerWildBannerDescription":"Two banners up, neighbour, and the wilds are calling! The Tiki Terror in Wildwood Grove is the toughest boss yet! Beat it, or tell me if you already have, and I\'ll paint you a Green Banner [[Green Banner]] as leafy as the grove itself.","questBeatWildBossName":"Beat the Tiki Terror in Wildwood Grove","questSpencerBeatWildBossDescription":"Go through the dungeon portal in the Hub, use Wildwood Grove\'s statue in the dungeon hall, and beat the Tiki Terror at the end of the dungeon. Any difficulty counts!","questFetchWildBannerName":"Get Your Green Banner [[Green Banner]] from Spencer","questSpencerFetchWildBannerDescription":"Come and see me on your island, and I\'ll paint your Green Banner [[Green Banner]].","questSpencerWildBannerPainted":"You beat the Tiki Terror! Here\'s your Green Banner [[Green Banner]], neighbour, as green as a fresh spring leaf.","questPlaceWildBannerName":"Put Up the Green Banner [[Green Banner]] on Your Island","questSpencerPlaceWildBannerDescription":"Hang your Green Banner [[Green Banner]] on a wall or stand it on the ground, anywhere on your island, beside your other banners. Lost it? I\'ve got another for you.","questSpencerWildBannerCompleted":"Three banners for three bosses! Your island looks like a real hall of heroes now, neighbour.","questCoalSeamName":"A Seam of Coal","questSpencerCoalSeamDescription":"Neighbour, what if your Stone Generators [[Stone Generator]] grew Coal Ore [[Coal Ore]] as well as Stone [[Stone]]? Old Smudge works the coal quarry in Cragrock Mines, and nobody knows coal like he does. Go and ask him how it gets into rock!","questSpencerCoalSeamWaitingOn":"I\'ve a bright idea for your Stone Generators [[Stone Generator]], neighbour, but it needs coal from Cragrock Mines. Ruby at Ruby\'s Rockpile in the Hub can show you the way there!","questSpencerCoalSeamCompleted":"Coal Ore [[Coal Ore]] growing right here at home, neighbour! Your Stone Generators [[Stone Generator]] are full of surprises now.","questCoalSeamMeetSmudgeName":"Ask Old Smudge in Cragrock Mines About Coal [[Coal]]","questSpencerCoalSeamMeetSmudgeDescription":"Find Old Smudge at the top of the coal quarry in Cragrock Mines\' entrance yard, and ask him how coal gets into rock.","questSpencerCoalSeamMeetSmudgeNext":"That\'s the coal sorted, neighbour! Now pop over to Old Smudge in Cragrock Mines and ask him how it gets into rock.","questCoalSeamCoalGatherName":"Gather 32 Coal [[Coal]]","questSpencerCoalSeamCoalGatherDescription":"Mine the Pure Coal Ore [[Pure Coal Ore]] in Old Smudge\'s coal quarry in Cragrock Mines until you have 32 Coal [[Coal]].","questCoalSeamCoalHandInName":"Bring 32 Coal [[Coal]] to Spencer","questSpencerCoalSeamCoalHandInDescription":"Bring the 32 Coal [[Coal]] back to me on your island.","questSpencerCoalSeamCoalReminder":"Just {{remaining}} more Coal [[Coal]] to go! Old Smudge\'s coal quarry in Cragrock Mines is full of it.","questCoalSeamUpgradeName":"Have Spencer Seed Your Stone Generators [[Stone Generator]] with Coal [[Coal]]","questSpencerCoalSeamUpgradeDescription":"Come and see me on your island, and I\'ll seed your Stone Generators [[Stone Generator]] with the Coal [[Coal]].","questSpencerCoalSeamUpgraded":"A sprinkle of Coal [[Coal]] in each, a good stir... done! Get mining, neighbour, and watch for the first dark speckles of Coal Ore [[Coal Ore]].","questCoalSeamMineName":"Mine 4 Coal Ore [[Coal Ore]] Grown by Your Stone Generators [[Stone Generator]]","questSpencerCoalSeamMineDescription":"Stay on your island and mine 4 Coal Ore [[Coal Ore]] as your Stone Generators [[Stone Generator]] grow it. About one block in five they grow is coal now! Lost your generators? I\'ve got another for you.","questIronSeamName":"Iron in the Stone","questSpencerIronSeamDescription":"That coal was only the start, neighbour! Let\'s teach your Stone Generators [[Stone Generator]] to grow iron too. Bring me 16 Iron Bars [[Iron Bar]] to seed them with, and 16 Coal [[Coal]] to keep them warm.","questSpencerIronSeamCompleted":"Iron and coal from your very own island! What a clever pair of generators you have, neighbour.","questIronSeamIronBarsGatherName":"Smelt 16 Iron Bars [[Iron Bar]]","questSpencerIronSeamIronBarsGatherDescription":"Mine Iron Ore [[Iron Ore]] in Cragrock Mines, where a Pure Iron Ore [[Pure Iron Ore]] gives plenty, and smelt the Raw Iron [[Raw Iron]] into 16 Iron Bars [[Iron Bar]] with 16 more Coal [[Coal]].","questIronSeamIronBarsHandInName":"Bring 16 Iron Bars [[Iron Bar]] to Spencer","questSpencerIronSeamIronBarsHandInDescription":"Bring the 16 Iron Bars [[Iron Bar]] back to me on your island.","questSpencerIronSeamIronBarsReminder":"Just {{remaining}} more Iron Bars [[Iron Bar]] to go! Cragrock Mines has Pure Iron Ore [[Pure Iron Ore]] to spare.","questIronSeamCoalGatherName":"Gather 16 Coal [[Coal]]","questSpencerIronSeamCoalGatherDescription":"Mine the Coal Ore [[Coal Ore]] your Stone Generators [[Stone Generator]] grow until you have 16 Coal [[Coal]]. Coal [[Coal]] from the mines will do just as well!","questIronSeamCoalHandInName":"Bring 16 Coal [[Coal]] to Spencer","questSpencerIronSeamCoalHandInDescription":"Bring the 16 Coal [[Coal]] back to me on your island.","questSpencerIronSeamCoalReminder":"Just {{remaining}} more Coal [[Coal]] to go! Your Stone Generators [[Stone Generator]] keep growing it, and Cragrock Mines has plenty too.","questIronSeamUpgradeName":"Have Spencer Seed Your Stone Generators [[Stone Generator]] with Iron Bars [[Iron Bar]]","questSpencerIronSeamUpgradeDescription":"Come and see me on your island, and I\'ll seed your Stone Generators [[Stone Generator]] with the Iron Bars [[Iron Bar]].","questSpencerIronSeamUpgraded":"In go the Iron Bars [[Iron Bar]], a good shake... there! Iron Ore [[Iron Ore]] takes its time to show, so keep mining those generators, neighbour.","questIronSeamMineName":"Mine 4 Iron Ore [[Iron Ore]] Grown by Your Stone Generators [[Stone Generator]]","questSpencerIronSeamMineDescription":"Stay on your island and mine 4 Iron Ore [[Iron Ore]] as your Stone Generators [[Stone Generator]] grow it. Iron is twice as rare as coal, about one block in ten, so keep at it! Lost your generators? I\'ve got another for you.","questGoldSeamName":"A Glint of Gold","questSpencerGoldSeamDescription":"First coal, then iron... now picture your Stone Generators [[Stone Generator]] glinting with gold! Bring me 12 Gold Bars [[Gold Bar]] and 32 Coal [[Coal]], and I\'ll stir a little gold into the stone.","questSpencerGoldSeamWaitingOn":"I\'m dreaming of gold in your Stone Generators [[Stone Generator]], neighbour, but the best gold is in the Gilded Gallery, past Elder Crag\'s mine door in Cragrock Mines. Prove yourself to him and he\'ll let you through!","questSpencerGoldSeamCompleted":"Your Stone Generators [[Stone Generator]] grow coal, iron and now gold! Not one island I\'ve painted has generators as fine as these, neighbour.","questGoldSeamGoldBarsGatherName":"Smelt 12 Gold Bars [[Gold Bar]]","questSpencerGoldSeamGoldBarsGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines, and smelt the Raw Gold [[Raw Gold]] into 12 Gold Bars [[Gold Bar]] with 12 more Coal [[Coal]].","questGoldSeamGoldBarsHandInName":"Bring 12 Gold Bars [[Gold Bar]] to Spencer","questSpencerGoldSeamGoldBarsHandInDescription":"Bring the 12 Gold Bars [[Gold Bar]] back to me on your island.","questSpencerGoldSeamGoldBarsReminder":"Just {{remaining}} more Gold Bars [[Gold Bar]] to go! Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines.","questGoldSeamCoalGatherName":"Gather 32 Coal [[Coal]]","questSpencerGoldSeamCoalGatherDescription":"Mine the Coal Ore [[Coal Ore]] your Stone Generators [[Stone Generator]] grow until you have 32 Coal [[Coal]]. Coal [[Coal]] from the mines will do just as well!","questGoldSeamCoalHandInName":"Bring 32 Coal [[Coal]] to Spencer","questSpencerGoldSeamCoalHandInDescription":"Bring the 32 Coal [[Coal]] back to me on your island.","questSpencerGoldSeamCoalReminder":"Just {{remaining}} more Coal [[Coal]] to go! Mine it at home or in Cragrock Mines, whichever\'s handier.","questGoldSeamUpgradeName":"Have Spencer Seed Your Stone Generators [[Stone Generator]] with Gold Bars [[Gold Bar]]","questSpencerGoldSeamUpgradeDescription":"Come and see me on your island, and I\'ll seed your Stone Generators [[Stone Generator]] with the Gold Bars [[Gold Bar]].","questSpencerGoldSeamUpgraded":"A pinch of gold in each... and they\'re glinting already! Gold Ore [[Gold Ore]] is shy, so mine away and catch it when it peeks out.","questGoldSeamMineName":"Mine 2 Gold Ore [[Gold Ore]] Grown by Your Stone Generators [[Stone Generator]]","questSpencerGoldSeamMineDescription":"Stay on your island and mine 2 Gold Ore [[Gold Ore]] as your Stone Generators [[Stone Generator]] grow it. Gold is the rarest yet, about one block in twenty, so watch for the glint! Lost your generators? I\'ve got another for you.","questSmudgeCoalSeamMeeting":"Spencer\'s idea, is it? Rock grows coal by sitting still a few thousand years. He hasn\'t got that long. Seed his stone with 32 Coal [[Coal]] from my quarry instead.","questSpencerStoneSpringWaitingOn":"I\'ve got a plan for a spring of stone, neighbour, but you\'ll need to learn mining first. Help Ruby at Ruby\'s Rockpile in the Hub!","questSpencerCarrotPatchWaitingOn":"I\'m dreaming of a carrot patch, neighbour, but Carrot Seeds [[Carrot Seeds]] only come from Manor Farm. Help Tillie in the Hub, and she\'ll show you the way there!","questSpencerFishPondWaitingOn":"I\'d love a pond with fish in it, neighbour! Learn to fish with Blubberbeard at Blubberbeard\'s Shack in the Hub first.","questSpencerPaintBoxDescription":"Neighbour, I\'ve painted this island so often that my paint box is empty! I mix my own paints, so let\'s start with yellow and red. The pear trees and the Watermelon [[Watermelon]] at Stagstep Gardens in Manor Farm have just the colours I need.","questSpencerPaintBoxCompleted":"Red and yellow, back in my paint box! Here\'s some Red Concrete [[Red Concrete]] and Yellow Concrete [[Yellow Concrete]] to build something bright, and Watermelon Seeds [[Watermelon Seeds]] so you can grow your own red.","questSpencerPaintBoxPearGatherDescription":"Break the Pear Blocks [[Pear Block]] off the low branches of the pear tree at Stagstep Gardens in Manor Farm until you have 3. They grow back quickly!","questSpencerPaintBoxPearHandInDescription":"Bring the 3 Pear Blocks [[Pear Block]] back to me on your island.","questSpencerPaintBoxPearHandedIn":"The perfect pear yellow! It\'s like sunshine in a paint pot.","questSpencerPaintBoxPearReminder":"Just {{remaining}} more Pear Blocks [[Pear Block]] to go! They grow back on the low branches of the pear tree at Stagstep Gardens in Manor Farm.","questSpencerPaintBoxWatermelonGatherDescription":"Harvest Watermelon [[Watermelon]] at Stagstep Gardens in Manor Farm until you have 32 Watermelon Slices [[Watermelon Slice]]. They\'ll make a lovely red!","questSpencerPaintBoxWatermelonHandInDescription":"Bring the 32 Watermelon Slices [[Watermelon Slice]] back to me on your island.","questSpencerPaintBoxWatermelonHandedIn":"What a juicy red! Just right for my sunsets.","questSpencerPaintBoxWatermelonReminder":"Just {{remaining}} more Watermelon Slices [[Watermelon Slice]] to go! Harvest Watermelon [[Watermelon]] at Stagstep Gardens in Manor Farm.","questSpencerDeepPurpleDescription":"Neighbour, I\'m painting a royal portrait, and royals wear purple and gold! Nothing beats Beetroot [[Beetroot]] juice for a deep purple, and Gold Fragments [[Gold Fragment]] make the finest gold leaf for the frame. Both start out in Cragrock Mines.","questSpencerDeepPurpleWaitingOn":"I\'m dreaming of a royal purple, neighbour, but Beetroot [[Beetroot]] only grows in Hearthdeep Village. Prove yourself to Elder Crag at his mine door in Cragrock Mines and he\'ll let you through. Ruby at Ruby\'s Rockpile in the Hub can show you the way there!","questSpencerDeepPurpleCompleted":"Purple and gold, fit for a king! Here\'s some Patterned Purple Glass [[Patterned Purple Glass]] for your windows, and Purple Torches [[Purple Torch]] to light them up at night.","questSpencerDeepPurpleBeetrootGatherDescription":"Pick 16 Beetroot [[Beetroot]] from the beetroot bed behind Sapphire\'s house in Hearthdeep Village, in Cragrock Mines.","questSpencerDeepPurpleBeetrootHandInDescription":"Bring the 16 Beetroot [[Beetroot]] back to me on your island.","questSpencerDeepPurpleBeetrootHandedIn":"Ooh, look at that colour! My fingers are purple already.","questSpencerDeepPurpleBeetrootReminder":"Just {{remaining}} more Beetroot [[Beetroot]] to go! Sapphire\'s bed in Hearthdeep Village has plenty.","questSpencerDeepPurpleRawGoldGatherDescription":"Mine Gold Ore [[Gold Ore]] in the Gilded Gallery of Cragrock Mines until you have 4 Raw Gold [[Raw Gold]].","questSpencerDeepPurpleGoldCraftDescription":"Craft your Raw Gold [[Raw Gold]] into 8 Gold Fragments [[Gold Fragment]] at a Workbench [[Workbench]].","questSpencerDeepPurpleGoldHandInDescription":"Bring the 8 Gold Fragments [[Gold Fragment]] to me on your island.","questSpencerDeepPurpleGoldHandedIn":"Gold leaf! My frame is going to look so grand.","questSpencerDeepPurpleGoldReminder":"Just {{remaining}} more Gold Fragments [[Gold Fragment]] to go! Craft them from Raw Gold [[Raw Gold]] at a Workbench [[Workbench]].","questSpencerBoneWhiteDescription":"Every painting starts on a canvas, neighbour, and the best canvases are primed with bone white! The skeletons on the Scorched Flats in the Wild Infernos have the whitest Bones [[Bone]] around, and a Golem Eye [[Golem Eye]] ground up fine gives the white a pearly shine.","questSpencerBoneWhiteWaitingOn":"I need bone white for my canvases, neighbour, and the best Bones [[Bone]] are in the Wild Infernos. Lorenzo at the Badlands in the Hub can show you the way there!","questSpencerBoneWhiteCompleted":"A proper bone white with a pearly shine! My paint box is looking wonderful, neighbour, thanks to you. Plant these Cherry Saplings [[Cherry Sapling]] on your island, and just wait till you see the blossom!","questSpencerBoneWhiteBonesGatherDescription":"Defeat the skeletons on the Scorched Flats, just outside the gate of Emberwatch Outpost in the Wild Infernos, until you have 20 Bones [[Bone]].","questSpencerBoneWhiteBonesHandInDescription":"Bring the 20 Bones [[Bone]] back to me on your island.","questSpencerBoneWhiteBonesHandedIn":"Now that\'s a proper bone white, the perfect start for any painting!","questSpencerBoneWhiteBonesReminder":"Just {{remaining}} more Bones [[Bone]] to go! The skeletons on the Scorched Flats in the Wild Infernos have plenty.","questSpencerBoneWhiteGolemEyesGatherDescription":"Knock the Magma Golems off the skeleton\'s ribs at the Shooting Gallery in the Wild Infernos until you have 4 Golem Eyes [[Golem Eye]]. Flint in her booth there can show you how!","questSpencerBoneWhiteGolemEyesHandInDescription":"Bring the 4 Golem Eyes [[Golem Eye]] back to me on your island.","questSpencerBoneWhiteGolemEyesHandedIn":"Look at that shine! Ground up fine, these will make my whites sparkle.","questSpencerBoneWhiteGolemEyesReminder":"Just {{remaining}} more Golem Eyes [[Golem Eye]] to go! The Magma Golems at the Shooting Gallery in the Wild Infernos drop one as they fall.","questPaintBoxName":"Spencer\'s Paint Box","questPaintBoxPearGatherName":"Break 3 Pear Blocks [[Pear Block]] off the pear tree","questPaintBoxPearHandInName":"Bring 3 Pear Blocks [[Pear Block]] to Spencer","questPaintBoxWatermelonGatherName":"Harvest 32 Watermelon Slices [[Watermelon Slice]]","questPaintBoxWatermelonHandInName":"Bring 32 Watermelon Slices [[Watermelon Slice]] to Spencer","questDeepPurpleName":"Deep Purple","questDeepPurpleBeetrootGatherName":"Pick 16 Beetroot [[Beetroot]]","questDeepPurpleBeetrootHandInName":"Bring 16 Beetroot [[Beetroot]] to Spencer","questDeepPurpleRawGoldGatherName":"Mine 4 Raw Gold [[Raw Gold]]","questDeepPurpleGoldCraftName":"Craft 8 Gold Fragments [[Gold Fragment]] at a Workbench [[Workbench]]","questDeepPurpleGoldHandInName":"Bring 8 Gold Fragments [[Gold Fragment]] to Spencer","questBoneWhiteName":"Bone White","questBoneWhiteBonesGatherName":"Defeat skeletons for 20 Bones [[Bone]]","questBoneWhiteBonesHandInName":"Bring 20 Bones [[Bone]] to Spencer","questBoneWhiteGolemEyesGatherName":"Knock Magma Golems off for 4 Golem Eyes [[Golem Eye]]","questBoneWhiteGolemEyesHandInName":"Bring 4 Golem Eyes [[Golem Eye]] to Spencer","questSpencerDailyName":"Island Order","questSpencerDailyWheat":"I\'m painting a harvest festival, neighbour, and I need a big golden pile of Wheat [[Wheat]] to copy! Could you bring me 32 from your island?","questSpencerDailyWheatErrand":"Harvest the ripe Wheat [[Wheat]] on your island until you have 32. It grows back while you stay there.","questSpencerDailyWheatCollect":"Harvest 32 Wheat [[Wheat]]","questSpencerDailyWheatDelivery":"Bring 32 Wheat [[Wheat]] to Spencer","questSpencerDailyCarrots":"My orange paint\'s all gone, so I\'m mixing my own from Carrots [[Carrot]]! Could you bring me 32 from your island?","questSpencerDailyCarrotsErrand":"Harvest the ripe Carrots [[Carrot]] on your island until you have 32. They grow back while you stay there.","questSpencerDailyCarrotsCollect":"Harvest 32 Carrots [[Carrot]]","questSpencerDailyCarrotsDelivery":"Bring 32 Carrots [[Carrot]] to Spencer","questSpencerDailyMessyStone":"My paint pots keep tipping over in the grass, so I\'m building a stone shelf for them! Could you bring me 32 Messy Stone [[Messy Stone]]?","questSpencerDailyMessyStoneErrand":"Mine the Stone [[Stone]] that grows on your Stone Generators [[Stone Generator]] until you have 32 Messy Stone [[Messy Stone]] or Stone [[Stone]]. It keeps growing while you stay on your island.","questSpencerDailyMessyStoneCollect":"Gather 32 Messy Stone [[Messy Stone]] or Stone [[Stone]]","questSpencerDailyMessyStoneDelivery":"Bring 32 Messy Stone [[Messy Stone]] or Stone [[Stone]] to Spencer","questSpencerDailyMapleLogs":"My easel\'s gone all wobbly, neighbour! Bring me 16 Maple Logs [[Maple Log]] from your island and I\'ll build a sturdier one.","questSpencerDailyMapleLogsErrand":"Chop the Maple trees on your island until you have 16 Maple Logs [[Maple Log]]. Each tree grows back from a sapling while you stay there.","questSpencerDailyMapleLogsCollect":"Chop 16 Maple Logs [[Maple Log]]","questSpencerDailyMapleLogsDelivery":"Bring 16 Maple Logs [[Maple Log]] to Spencer","questSpencerDailyHandIn":"Bring today\'s order back to me on your island.","questSpencerDailyReminder":"Just {{remaining}} more to go, neighbour! It all grows right here on your island.","questSpencerDailyCompleted":"Thank you, neighbour! That\'s just what I needed.","questSpencerDailyDone":"Your island\'s looking brighter already, neighbour! Pop back tomorrow and I\'ll have a new order.","questSpeakToLorenzoName":"Speak to Lorenzo","questSpeakToLorenzoDescription":"Lorenzo says you\'ve mastered his challenges. Go ask him about a sparring partner for your island!","questFindLorenzoDescription":"Find Lorenzo in the Hub and ask him about a sparring partner.","questSparringPartnerName":"Bring Lorenzo 4 Rotten Brains","questSparringPartnerDescription":"A duellist needs a worthy target! Bring me 4 Rotten Brains [[Rotten Brain]], and I\'ll reward you with a Combat Dummy.","questSparringPartnerDelivery":"Bring Lorenzo 4 Rotten Brains [[Rotten Brain]]","questSparringPartnerDeliveryDescription":"Gather 4 Rotten Brains [[Rotten Brain]] and bring them to me in the Hub to claim your Combat Dummy.","questSparringPartnerReminder":"Still waiting on {{remaining}} Rotten Brains [[Rotten Brain]]. Then the Combat Dummy is yours!","questSparringPartnerCompleted":"Splendid! Take this Combat Dummy. Maverick has an eye for training grounds - meet him on your island.","questPunchingBagName":"Sparring Partner","questPunchingBagDescription":"Meet me on your island. I know the perfect place for that Combat Dummy!","questPlaceCombatDummyName":"Place the Combat Dummy","questPlaceCombatDummyDescription":"Now that is a sparring partner! Place the Combat Dummy anywhere on your island.","maverickRescue":"Got you! Even adventurers need a lift. Through the portal\u2014the Hub awaits!","maverickNeedPlanks":"Whoa, not so fast! Craft 12 Maple Wood Planks [[Maple Wood Planks]] from your logs first, then bridge the gap to me.","maverickNeedLogsForBridge":"Whoa, not so fast! Chop 3 Maple Log [[Maple Log]] from the tree and bring them to me, and I\'ll bridge the gap for you.","maverickHandMeLogs":"Whoa, not so fast! Hand me those Maple Log [[Maple Log]] and I\'ll bridge the gap for you.","maverickBridgeReminder":"Bring me {{remaining}} Maple Log [[Maple Log]] and I\'ll bridge that gap in a flash!","maverickBridgeBuilt":"Stand back... ta-da! One bridge, built to last. The Hub portal is just across!","miniWantsWoodHelmet":"We start at the top, and that helmet is wrong. Put on a Wood Helmet [[Wood Helmet]] and come back to me.","miniWantsIronHelmet":"We start at the top, and that helmet is wrong. Put on an Iron Helmet [[Iron Helmet]] and come back to me.","miniWantsWoodChestplate":"Helmet\'s right. The chestplate isn\'t. Swap it for a Wood Chestplate [[Wood Chestplate]].","miniWantsIronChestplate":"Helmet\'s right. The chestplate isn\'t. Swap it for an Iron Chestplate [[Iron Chestplate]].","miniWantsWoodGauntlets":"Head and chest are sorted. Your hands aren\'t. Wear Wood Gauntlets [[Wood Gauntlets]].","miniWantsIronGauntlets":"Head and chest are sorted. Your hands aren\'t. Wear Iron Gauntlets [[Iron Gauntlets]].","miniWantsWoodLeggings":"Good so far. The leggings are the problem. Wear Wood Leggings [[Wood Leggings]].","miniWantsIronLeggings":"Good so far. The leggings are the problem. Wear Iron Leggings [[Iron Leggings]].","miniWantsWoodBoots":"Everything but the boots. Wear Wood Boots [[Wood Boots]] and we\'re finished.","miniWantsIronBoots":"Everything but the boots. Wear Iron Boots [[Iron Boots]] and we\'re finished.","miniArmourApproved":"Every piece as I\'d have it. Here\'s a chestplate with enough flourish to make Lorenzo jealous.","questNightWatchName":"The Night Watch","questNightWatchDescription":"Night patrol needs eyes that work in the dark. Take this Frost Shard [[Frost Shard]], recovered on duty, and make me a Night Vision Soup [[Night Vision Soup]].","questNightWatchCarrotsName":"Pick 2 Carrots","questNightWatchCarrots":"Pick 2 Carrots [[Carrot]] at Tillie\'s Patch, the farm in the hub. Good eyes start with good food.","questNightWatchBowlName":"Craft a Bowl [[Bowl]]","questNightWatchBowl":"Craft a Bowl [[Bowl]] from 3 Maple Wood Planks [[Maple Wood Planks]].","questNightWatchCraftName":"Craft Night Vision Soup [[Night Vision Soup]]","questNightWatchCraft":"Combine 2 Raw Potato [[Raw Potato]], the Frost Shard [[Frost Shard]] and the Bowl [[Bowl]] to make the Night Vision Soup [[Night Vision Soup]]. Lost the shard? Report to me at the dungeon portal in the hub and I\'ll issue another.","questNightWatchDelivery":"Bring Watch Dog 1 Night Vision Soup [[Night Vision Soup]]","questNightWatchDeliver":"Bring the Night Vision Soup [[Night Vision Soup]] to me at the dungeon portal in the hub. If it\'s eaten or gone, report to me for a new Frost Shard [[Frost Shard]].","questNightWatchReminder":"{{remaining}} more Night Vision Soup [[Night Vision Soup]] and the patrol is equipped. Do it properly.","questNightWatchCompleted":"Patrol-ready. Wear this chestplate \u2014 it has kept three heads safe for years, and it will keep you standing longer.","questNightWatchUnavailableHint":"Not now. Come back after dark, when the work is real. Bring 2 Raw Potato [[Raw Potato]] from Tillie\'s Patch.","questNightWatchPreparingHint":"Give me a moment. I\'m preparing the patrol.","questNightWatchNudge":"Watch Dog is on duty at the dungeon portal. Go and see him.","questFurRunName":"Spare Lining","questFurRunDescription":"Tillie needs fur. My patrol coat has spare lining, and I keep the trimmings. Bring me 12 Carrots [[Carrot]] for the three of us and it\'s yours.","questFurRunDelivery":"Bring Watch Dog 12 Raw Potato [[Raw Potato]]","questFurRunErrandDescription":"Pull 12 Carrots [[Carrot]] at Tillie\'s Patch, the farm in the hub. Bring them to me at the dungeon portal and the fur is yours.","questFurRunReminder":"Not yet. {{remaining}} more Raw Potato [[Raw Potato]], then we trade.","questFurRunCompleted":"Fair trade. Take the fur to Tillie, and stay warm out there.","questAncientWoodlandName":"The Ancient Woodland","questAncientWoodlandDescription":"Some of these maples still hold ancient wood. Look for logs that sparkle, low on the trunk. Bring me 16 Ancient Maple Log [[Ancient Maple Log]].","questAncientWoodlandNotYet":"Not yet. Let the grove settle.","questAncientWoodlandNudge":"Timbertooth has work in the grove. Go and see him.","questAncientWoodlandErrandDescription":"Chop sparkling logs in Timbertooth Woods, behind me. Only you can see the sparkles. None near you? Try other trees.","questAncientWoodlandReminder":"{{remaining}} more Ancient Maple Log [[Ancient Maple Log]]. Look low on the trunks for sparkles.","questAncientWoodlandCompleted":"Good. Old wood, well cut. These leggings are made from it. Light on the feet.","questAncientWoodlandDelivery":"Bring Timbertooth 16 Ancient Maple Log [[Ancient Maple Log]]","questAllGearedUpName":"All Geared Up","questAllGearedUpDescription":"Mini has strong opinions about armour. Put on a full set and let him look you over.","questAllGearedUpInspection":"Wear 5 armour pieces that pass Mini\'s inspection","questAllGearedUpErrand":"Dress for the duel! Wear a helmet, chestplate, gauntlets, leggings and boots, then show Mini. ","questAllGearedUpUnavailableHint":"A moment, my friend \u2014 Mini is still polishing his horns. Return shortly.","questAllGearedUpNudge":"Lorenzo says Mini is ready to inspect your armour, over at The Badlands.","questHardenedEvidenceName":"A Hardened Hunch","questHardenedEvidenceDescription":"I\'ve had troubling reports from the far end of The Badlands. Travellers say the Zombies there have skin like rock and fists that pound the ground hard enough to throw a person off their feet. Worse, they\'ve made a camp. Zombies wander; they don\'t settle. A wise hunter learns his quarry before he draws his blade. Bring me proof, duellist!","questHardenedEvidenceErrand":"Find the Hardened Zombies camped at the far end of The Badlands and take 3 Hardened Hearts from them. Step out of the ring when they pound the ground!","questHardenedEvidenceCollect":"Defeat Hardened Zombies for 3 Hardened Hearts","questHardenedEvidenceDelivery":"Bring Lorenzo 3 Hardened Hearts","questHardenedEvidenceHandInDescription":"Bring those Hardened Hearts back to me, duellist. I must see them with my own eyes!","questHardenedEvidenceReminder":"{{remaining}} more of those Hardened Hearts, duellist. If the travellers are right, I\'d rather know sooner than later.","questHardenedEvidenceCompleted":"Hard as rock, and still beating... The travellers were right. No ordinary Zombie grows a heart like this. Something out there is changing them, and I mean to find out what. Mini won\'t believe a word of it. You\'ve done the Hub a real service, duellist.","questHardenedResearchName":"Know Your Quarry","questHardenedResearchDescription":"Those Hardened Hearts have kept me up all night, duellist. Skin like rock, fists like hammers... Whatever hardens those Zombies, I mean to understand it, and perhaps to borrow it. That calls for research! Bring me samples from the Hardened Zombies, and from ordinary Zombies to compare. Do this, and I\'ll forge you something special.","questHardenedResearchIronFragmentCollect":"Defeat Hardened Zombies for 6 Iron Fragments [[Iron Fragment]]","questHardenedResearchIronFragmentDelivery":"Bring Lorenzo 6 Iron Fragments [[Iron Fragment]]","questHardenedResearchIronFragmentGather":"Defeat Hardened Zombies at the far end of The Badlands for 6 Iron Fragments [[Iron Fragment]]. They flake off that rock-hard skin, and no other Zombie carries them.","questHardenedResearchIronFragmentDeliver":"Bring the 6 Iron Fragments [[Iron Fragment]] back to me for study.","questHardenedResearchIronFragmentReminder":"I still need {{remaining}} more Iron Fragment [[Iron Fragment]]. Only the Hardened Zombies drop them, duellist.","questHardenedResearchIronFragmentCompleted":"Iron, flaked straight off their skin! But iron alone doesn\'t walk about. Something more is at work here.","questHardenedResearchRottenBrainCollect":"Collect 3 Rotten Brains [[Rotten Brain]]","questHardenedResearchRottenBrainDelivery":"Bring Lorenzo 3 Rotten Brains [[Rotten Brain]]","questHardenedResearchRottenBrainGather":"Defeat Zombies in The Badlands for 3 Rotten Brains [[Rotten Brain]]. Any Zombie will do, though Hardened Zombies drop them more often.","questHardenedResearchRottenBrainDeliver":"Bring the 3 Rotten Brains [[Rotten Brain]] back to me. Whatever you do, don\'t eat them!","questHardenedResearchRottenBrainReminder":"I still need {{remaining}} more Rotten Brain [[Rotten Brain]]. Any Zombie will do.","questHardenedResearchRottenBrainCompleted":"Brains! Let\'s see what they\'ve been thinking.","questHardenedResearchRottenFleshCollect":"Collect 16 Rotten Flesh [[Rotten Flesh]]","questHardenedResearchRottenFleshDelivery":"Bring Lorenzo 16 Rotten Flesh [[Rotten Flesh]]","questHardenedResearchRottenFleshGather":"Defeat Zombies in The Badlands for 16 Rotten Flesh [[Rotten Flesh]], hardened or not. I need plenty to compare.","questHardenedResearchRottenFleshDeliver":"Bring the 16 Rotten Flesh [[Rotten Flesh]] back to me. Hold your nose!","questHardenedResearchRottenFleshReminder":"I still need {{remaining}} more Rotten Flesh [[Rotten Flesh]], duellist. Hardened or not, any Zombie will do.","questHardenedResearchRottenFleshCompleted":"Every sample accounted for! Between these and those Hardened Hearts, I\'ve learned the magic that hardens them, and worked it into good iron. Behold, the Hardened Sword! Land ten good strikes, and the next hits three times as hard.","lorenzoTripleStrikeReady":"Triple strike ready!","lorenzoSwordTripleStrike":"Triple strike!","questCompressionObsessionName":"Compression Obsession","questCompressionObsessionDescription":"I\'ve a daft idea: squash stone until it squeaks. Bring me 4 Compressed Messy Stone [[Compressed Messy Stone]] and we\'ll see if it works.","questCompressionFirstDescription":"Squash 9 Messy Stone [[Messy Stone]] into 1 Compressed Messy Stone [[Compressed Messy Stone]] at a Workbench [[Workbench]] on your island. Bring 4 of them back to me at Ruby\'s Rockpile, by the mines.","questCompressionFirstReminder":"{{remaining}} more Compressed Messy Stone [[Compressed Messy Stone]] and we\'re away. The rock is losing, friend!","questCompressionFirstDelivery":"Bring Ruby 4 Compressed Messy Stone [[Compressed Messy Stone]]","questCompressionFirstTurnIn":"Ha, heavier than it looks! Now squash those together: 2 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]], please.","questCompressionSecondDescription":"Nine Compressed make one Extra Compressed at your island Workbench [[Workbench]]. Carry 2 down to me at Ruby\'s Rockpile, and mind your back.","questCompressionSecondReminder":"Another {{remaining}} Extra Compressed Messy Stone [[Extra Compressed Messy Stone]] to go. Stubborn rock? Be more stubborn!","questCompressionSecondDelivery":"Bring Ruby 2 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]]","questCompressionSecondTurnIn":"Grand! One more squeeze, then. A single Super Compressed Messy Stone [[Super Compressed Messy Stone]] is all I ask.","questCompressionThirdDescription":"Nine Extra Compressed make one Super Compressed at your island Workbench [[Workbench]]. Just the one, brought down to me at Ruby\'s Rockpile, and I\'ll be happy.","questCompressionThirdReminder":"Still {{remaining}} Super Compressed Messy Stone [[Super Compressed Messy Stone]] short. The stone isn\'t going anywhere.","questCompressionThirdDelivery":"Bring Ruby 1 Super Compressed Messy Stone [[Super Compressed Messy Stone]]","questCompressionCompleted":"Would you look at that! Take this fool\'s gold pickaxe \u2014 worth nothing, smashes stone like nothing else, and now and then it digs up a better ore than the one you hit.","questCompressionUnavailableHint":"Give me a moment to clear my workbench, friend. Come back shortly.","questCompressionAvailableNudge":"Ruby has a daft idea about squashing stone. Go and see her at Ruby\'s Rockpile, by the mines.","questFlashFreezeName":"Flash Freeze","questFlashFreezeDescription":"A cold snap is coming, dear, and my old bones feel it. Perhaps you can help me save my crops. Speak to Watch Dog. He may be willing to part with some of his fur, so I can stitch you something warm.","questFlashFreezeNotYet":"Rest a while first, dear. I\'ll have something for you shortly.","questFlashFreezeNudge":"Tillie has something for you, dear. Come and see her when you have a moment.","questFlashFreezeFur":"Bring Tillie 3 Fur [[Fur]]","questFlashFreezeFurDescription":"Watch Dog keeps spare fur, dear, and he stands guard at the dungeon portal in the hub. Ask him nicely and bring me 3.","questFlashFreezeFurReminder":"I still need {{remaining}} more Fur [[Fur]], dear. Come and see me if you lose it; Watch Dog left me a little spare.","questFlashFreezeFurTurnIn":"Lovely and soft, dear. Now bring me 3 Iron Bar [[Iron Bar]] and I\'ll stitch you a Worn Fur Chestplate.","questFlashFreezeIron":"Bring Tillie 3 Iron Bar [[Iron Bar]]","questFlashFreezeIronDescription":"Bring me 3 Iron Bars [[Iron Bar]], dear. Mine Iron Ore [[Iron Ore]] at Ruby\'s Rockpile with a Stone Pickaxe [[Stone Pickaxe]] or better, then smelt the Raw Iron [[Raw Iron]] with 3 Coal [[Coal]] in a Furnace [[Furnace]].","questFlashFreezeIronReminder":"Just {{remaining}} more Iron Bar [[Iron Bar]], dear, and your Worn Fur Chestplate is ready.","questFlashFreezeIronTurnIn":"Here you are, dear: a Worn Fur Chestplate. Put it on, then harvest the frosty Wheat [[Wheat]] in my patch.","questFlashFreezeHarvest":"Harvest 9 frosty Wheat [[Wheat]] while wearing the Worn Fur Chestplate","questFlashFreezeHarvestDescription":"Frost is settling on the Wheat [[Wheat]] by the west fence of my patch, here in the hub. Wear the Worn Fur Chestplate and harvest 9 frosty Wheat [[Wheat]]. If you lose the chestplate, come back and I\'ll stitch you another.","questFlashFreezeDelivery":"Bring Tillie 9 Wheat [[Wheat]]","questFlashFreezeDeliverDescription":"Bring those 9 Wheat [[Wheat]] back to me at Tillie\'s Patch, dear, and we\'ll see what the frost spared.","questFlashFreezeReminder":"Take your time, dear. I still need {{remaining}} more Wheat [[Wheat]] from that frosted patch.","questFlashFreezeCompleted":"Thank you, dear. Saved from the frost, every one. That Worn Fur Chestplate is yours to keep. One more harvest, dear, and we\'ll be ready for Manor Farm.","subquestReadyNoNpc":"Return to the quest giver","farmingResourceUnavailable":"Unavailable","farmingRabbitUnavailable":"No carrots to spare just now. Let me have a little quiet, please.","farmingStag1Unavailable":"No golden slices are available right now.","farmingStag2Unavailable":"No golden slices are available right now.","farmingTraderTradeReady":"Trade 4 Cow\'s Milk [[Cow\'s Milk]] for 1 Truffle [[Truffle]]","zoneFarming1":"Manor Farm","mapFarming1Reference":"Manor Farm","zoneMining1":"Cragrock Mines","mapMining1Reference":"Cragrock Mines","zoneCombat1":"Wild Infernos","zoneFishing1":"Lantern Reach","mapCombat1Reference":"Wild Infernos","mapFishing1Reference":"Lantern Reach","landmarkEmberwatch":"Emberwatch Outpost","landmarkScorchedFlats":"The Scorched Flats","landmarkCinderfall":"Mount Cinderfall","landmarkAshenFort":"The Ashen Fort","landmarkMoltenHollow":"The Shooting Gallery","landmarkRustspireMesa":"The Scorp Pit","landmarkSunkenSpire":"The Tower of Doom","landmarkLastCrumb":"Hog\'s Gut Inn","landmarkSunstepGardens":"Stagstep Gardens","landmarkRootveilPatch":"Goldenroot Burrow","landmarkHushgrove":"Meloncloak Grove","landmarkSnoutmeadow":"Snoutmeadow","landmarkGildedGallery":"Gilded Gallery","landmarkGlimmerdeep":"Glimmerdeep Hollow","farmingCowFeed":"Feed: 1 Wheat [[Wheat]] + 1 Melon Slice [[Melon Slice]]","farmingFeedEating":"Eating... {{seconds}}s","farmingStagFeed":"Feed: 4 Watermelon Slice [[Watermelon Slice]]","farmingRabbitFeed":"Trade: 1 Carrot [[Carrot]]","farmingCowHungry":"Feed a Cow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for Cow\'s Milk [[Cow\'s Milk]].","farmingCowInventoryFull":"Make room in your inventory for the milk.","farmingChefIdle":"A quiet kitchen. Best enjoy it while it lasts.","farmingChefGreeting":"Oh, good! Another pair of hands.","farmingChefInventoryFull":"Your bags are full! Make room and I\'ll hand this over.","farmingChefIntroduction":"Tillie sent you? Thank goodness. The Gravy Court eats everything I cook, and if the plates run dry they\'ll wreck the inn. First things first: the pantry.","guardianHit":"Guardian hit! Keep back!","goofyGolemNeedsMoonstone":"Only a Moonstone Pickaxe [[Moonstone Pickaxe]] or the blast of an explosive can loosen its diamonds.","goofyGolemDormant":"This one\'s bare. Give it a moment to regrow.","goofyGolemName":"Goofy Golem","golemFarmerIdle":"Mind how you go round the herd. They spook easy, but there\'s not a mean bone in them.","golemFarmerNotYet":"Easy now, the herd doesn\'t know you yet. Has Elder Crag sent you down? Go and see him at the mine door first.","golemFarmerQuestGreeting":"There you are! How\'s the herd treating you?","golemFarmerInventoryFull":"Your bags are full. Make some room and I\'ll hand you the gear.","golemFarmerTraded":"Moonstone Explosives [[Moonstone Explosive]] and Mining Grenades [[Mining Grenade]], fresh off the shelf. Set an explosive down by the herd, and throw a grenade at any ore you want out of the rock. Stand well back!","golemFarmerNeedsMoonstone":"Bring me 3 Moonstone [[Moonstone]] and I\'ll swap you 2 Moonstone Explosives [[Moonstone Explosive]] and 2 Mining Grenades [[Mining Grenade]]. I can make up to 10 swaps per click, spending up to 30 Moonstone [[Moonstone]]. Moonstone Ore [[Moonstone Ore]] grows in the cavern across the broken bridge. Once Grubnik\'s had his fee, his cannons will fire you over, and an Iron Pickaxe [[Iron Pickaxe]] digs it out.","golemFarmerTradePrompt":"Trade 3 Moonstone [[Moonstone]] for 2 Moonstone Explosives [[Moonstone Explosive]] + 2 Mining Grenades [[Mining Grenade]], up to 10 times per click (up to 30 Moonstone [[Moonstone]])","golemFarmerTradeFull":"Make room for your Moonstone Explosives [[Moonstone Explosive]] and Mining Grenades [[Mining Grenade]] before we trade.","golemFarmerShearingOffer":"Meet my Goofy Golems! Their skin grows diamond, and they shed it like old scales. Take these Moonstone Explosives [[Moonstone Explosive]]: set one down by the herd, stand well back, and the blast shakes the loose diamond off without a scratch. Shear me 3 Diamonds [[Diamond]] worth and you can keep every one.","golemFarmerShearingStepName":"Shear 3 Diamonds [[Diamond]] from the Goofy Golems","golemFarmerShearingStep":"Shear the herd in Glimmerdeep Hollow: set a Moonstone Explosive [[Moonstone Explosive]] down beside them and stand well back, throw a Mining Grenade [[Mining Grenade]] at them, or swing a Moonstone Pickaxe [[Moonstone Pickaxe]]. Every 9 flakes make 1 Diamond [[Diamond]]. Run out of explosives? I\'ll trade you 2 for every 3 Moonstone [[Moonstone]].","golemFarmerShearingReminder":"The herd\'s still carrying plenty. Shear {{remaining}} more Diamond [[Diamond]] off them. Short on explosives? 3 Moonstone [[Moonstone]] buys 2.","golemFarmerShearingReportName":"Return to Shale","golemFarmerShearingReport":"That\'s 3 Diamonds [[Diamond]]! Come back to the cave door and tell me how the herd took it.","golemFarmerShearingCompleted":"Not a scratch on them, and look, the shine\'s coming back already. You\'re a born golem shearer! Keep those Diamonds [[Diamond]], and take a couple of explosives for next season.","questGolemShearingName":"Shearing Season","golemFarmerPickaxeOffer":"Explosives are all very well, but a proper rancher shears by hand. A Moonstone Pickaxe [[Moonstone Pickaxe]] lifts the diamond off one clean flake at a time, and the herd hardly feels it. Get yourself one and I\'ll teach you the knack.","golemFarmerPickaxeCraftName":"Craft a Moonstone Pickaxe [[Moonstone Pickaxe]]","golemFarmerPickaxeCraft":"Craft a Moonstone Pickaxe [[Moonstone Pickaxe]] at a Workbench [[Workbench]]. Moonstone [[Moonstone]] grows in the cavern across the broken bridge, where Grubnik\'s cannons can fire you.","golemFarmerPickaxeShearsName":"Shear the Goofy Golems 15 times with a Moonstone Pickaxe [[Moonstone Pickaxe]]","golemFarmerPickaxeShears":"Now for the fun part! Find the herd in Glimmerdeep Hollow and give them gentle taps with your Moonstone Pickaxe [[Moonstone Pickaxe]]. Every tap that knocks diamond loose counts. A golem gone all stone has nothing left to give, so move on to the next.","golemFarmerPickaxeReminder":"Gentle taps, mind! Shear them {{remaining}} more times with your Moonstone Pickaxe [[Moonstone Pickaxe]] and you\'ll have the knack.","golemFarmerPickaxeReportName":"Return to Shale","golemFarmerPickaxeReport":"That\'s 15 clean shears! Come back to the cave door and tell me how the herd took it.","golemFarmerPickaxeCompleted":"Fifteen shears and not one scratch. You\'ve got a rancher\'s hands! Take these Mining Grenades [[Mining Grenade]] for the rock face, and come shear the herd whenever their shine grows back.","questGolemPickaxeName":"Shearing by Hand","miningForemanIdle":"Hearthdeep\'s still standing, more or less. Mind the rubble as you go.","miningForemanNotYet":"Hearthdeep\'s in no state for visitors yet, friend. If Elder Crag sends you, that\'s different. Go and see him at the mine door.","miningForemanNeighbours":"Bram, Gilda and Sapphire still need a hand, friend. Look in on them at their houses, and come back to me once all three are sorted.","miningForemanQuestGreeting":"Good, you\'re back. How are my neighbours getting on?","miningForemanInventoryFull":"Your bags are full. Make some room and I\'ll settle up.","questMiningVillageAftermathName":"Hearthdeep in Ruins","miningForemanAftermath":"That big meteor shook our cavern to bits, and half of Hearthdeep came down with it. Mending walls is my job, but three of my neighbours need help I can\'t give them. Will you go and see Bram, Gilda and Sapphire?","miningForemanMeetFatherName":"Talk to Bram in his house","miningForemanMeetFather":"Bram\'s house is the pink one past the golden pickaxe statue. He\'s in a terrible state, so go and hear him out.","miningForemanMeetFundraiserName":"Talk to Gilda in her house","miningForemanMeetFundraiser":"Gilda is raising gold for the rebuild from her house by the cavern wall. Go and see what she needs.","miningForemanMeetBeetFarmerName":"Talk to Sapphire at her beetroot bed","miningForemanMeetBeetFarmer":"Sapphire grows her beetroot out back, past her house. She\'s Ruby\'s mother, and just as tough. She\'s got work for a strong pair of arms.","questMiningVillageRebuiltName":"Hearthdeep Stands","miningForemanRebuilt":"Bram has his Pip back, Gilda\'s gold is in and Sapphire\'s stacking stone. Come and find me by the statue, would you?","miningForemanRebuiltReportName":"Return to Dorrik","miningForemanRebuiltReport":"Meet Dorrik by the golden pickaxe statue and tell him how the village is doing.","miningForemanRebuiltCompleted":"Look at this place! Pip\'s home, the gold\'s in, and Sapphire\'s Andesite [[Andesite]] walls will stand up to the next big one. Hearthdeep owes you, friend. Take this, with all our thanks.","miningFatherIdle":"Pip\'s not leaving my sight again. Well, not until supper.","miningFatherWorried":"Have you seen my Pip? She ran off when the meteor hit, friend. Foreman Dorrik is getting help together by the statue.","miningFatherQuestGreeting":"You\'re back! Any news?","miningFatherInventoryFull":"Your bags are full, friend. Clear some space first.","questMiningLostDaughterName":"Lost in the Rubble","miningFatherLostDaughter":"My little Pip ran off when the meteor hit, and she hasn\'t come home. She\'ll be scared stiff, hiding somewhere in the village. Please, will you find her?","miningFatherFindDaughterName":"Find Pip in the village","miningFatherFindDaughter":"Search Hearthdeep for Pip. She loves to climb, so look up high.","miningFatherReturnName":"Return to Bram","miningFatherReturn":"Pip has run home. Go back to Bram\'s house and make sure she got there.","miningFatherReunited":"Pip! Oh, thank goodness. She ran straight in and hasn\'t let go of my beard since. You\'ve given me my whole world back. It\'s not much, but please take this.","miningDaughterHiding":"Shh! I\'m hiding. Another meteor might hit!","miningDaughterHome":"I\'m staying right next to Dad from now on.","miningDaughterQuestGreeting":"Who are you? Did Dad send you?","miningDaughterInventoryFull":"Your pockets are stuffed! Make some room.","miningDaughterFound":"Dad sent you? He\'s not cross? I\'m running home right now!","miningFundraiserIdle":"Not now, I\'ve a ruined village to count up. Foreman Dorrik by the statue will tell you what happened.","miningFundraiserQuestGreeting":"Back again? Hearthdeep thanks you!","miningFundraiserInventoryFull":"Your bags are full. Make some room first.","questMiningGoldDriveName":"Gold for Hearthdeep","miningFundraiserGoldDrive":"The meteor cost us nearly everything, and gold buys timber, tools and food. I\'m collecting 100 Gold Bars [[Gold Bar]] for the rebuild. For every bar you give, I\'ll bless you with a minute of Miner\'s Goodwill, and stone will break faster for you.","miningFundraiserDonateName":"Give Gilda 100 Gold Bars [[Gold Bar]]","miningFundraiserDonate":"Bring Gold Bars [[Gold Bar]] to Gilda and talk to her to give them. Mine Gold Ore [[Gold Ore]] in the Gilded Gallery and smelt its Raw Gold [[Raw Gold]] in a Furnace [[Furnace]], with a Coal [[Coal]] for each bar.","miningFundraiserDonateReminder":"{{remaining}} more Gold Bars [[Gold Bar]] and Hearthdeep can rebuild. Every one counts!","miningFundraiserThanks":"{{amount}} Gold Bars [[Gold Bar]] for the rebuild! That\'s {{total}} from you so far. May your pickaxe swing true.","miningFundraiserNeedsGold":"Bring me Gold Bars [[Gold Bar]] for the rebuild. Each one earns you a minute of Miner\'s Goodwill.","miningFundraiserGoldSpokenFor":"Hold on, you might need those Gold Bars [[Gold Bar]] for the job you\'re on. Bring me whatever\'s left once it\'s done.","miningFundraiserGoldDriveCompleted":"That\'s the 100 we needed! With this much gold we can buy timber, tools and food enough for everyone. You\'ve a heart of gold yourself. I\'ll still take any bars you can spare, mind.","miningGoodwillEffect":"Miner\'s Goodwill","elderCragMarkEffect":"Elder Crag\'s Mark","miningBeetFarmerIdle":"The beets came through the big one just fine. Tougher than they look, like us.","miningBeetFarmerQuestGreeting":"Back to help? Good.","miningBeetFarmerInventoryFull":"Your bags are full. Make room, then come back.","questMiningBeetrootName":"Food and Stone","miningBeetFarmerBeetroot":"Half my stores went under the rubble, and folk need feeding. Pick 10 Beetroot [[Beetroot]] from my bed out back.","miningBeetFarmerGatherName":"Pick 10 Beetroot [[Beetroot]]","miningBeetFarmerGather":"Pick 10 Beetroot [[Beetroot]] from the beetroot bed behind Sapphire\'s house.","miningBeetFarmerDeliverName":"Give Sapphire 10 Beetroot [[Beetroot]]","miningBeetFarmerDeliver":"Take the 10 Beetroot [[Beetroot]] to Sapphire.","miningBeetFarmerBeetrootReminder":"{{remaining}} more Beetroot [[Beetroot]]. The bed\'s right outside.","miningBeetFarmerBeetrootTurnIn":"Good, firm roots. The next job is heavy work, so eat 3 Beetroot [[Beetroot]] first. Tired arms build crooked walls.","miningBeetFarmerEatName":"Eat 3 Beetroot [[Beetroot]]","miningBeetFarmerEat":"Pick more Beetroot [[Beetroot]] from Sapphire\'s bed and eat 3 of them.","miningBeetFarmerEatReminder":"Eat {{remaining}} more Beetroot [[Beetroot]] first. You can\'t swing a pickaxe on an empty belly.","miningBeetFarmerAndesiteName":"Mine 100 Andesite [[Andesite]]","miningBeetFarmerAndesite":"Mine 100 Andesite [[Andesite]] from the cavern\'s north wall. Sapphire will rebuild the houses with it, stronger than before.","miningBeetFarmerAndesiteDeliverName":"Give Sapphire 100 Andesite [[Andesite]]","miningBeetFarmerAndesiteDeliver":"Take the 100 Andesite [[Andesite]] to Sapphire.","miningBeetFarmerAndesiteReminder":"{{remaining}} more Andesite [[Andesite]] and we can start building. The cavern\'s north wall is full of it.","miningBeetFarmerCompleted":"Andesite [[Andesite]] walls, thick as a dwarf\'s skull! When the next big one hits, these houses won\'t budge. I taught Ruby her swing, and I can see she\'s taught you yours. You\'ve earned this.","landmarkMiningVillage":"Hearthdeep Village","farmingPortalGuardianBlocked":"Halt. Passage requires Tillie\'s approval and a paid toll. Speak to me beside the portal.","farmingPortalGuardianFreeBlocked":"Halt. Passage requires Tillie\'s approval.","portalGuardianIdle":"I report to Watch Dog. Passage rules apply equally to everyone.","portalGuardianGreeting":"State your business.","portalGuardianInventoryFull":"Make room in your inventory before proceeding.","questPortalTollPayment":"Pay the toll to the Manor Farm Portal Guardian","questPortalTollPaymentDescription":"Speak to Portal Guardian beside the grey portal at Tillie\'s Patch to pay {{toll}} [[Gold Coin]] from your purse. Withdraw banked [[Gold Coin]] from Bling Bling, or sell spare resources at the hub\'s Market to earn more.","questPortalTollReminder":"The toll is {{toll}} [[Gold Coin]]. Your purse needs {{remaining}} more [[Gold Coin]]. Withdraw any you have banked from Bling Bling, or sell spare resources at the Market, then return.","questPortalTollPaid":"Payment recorded. Go through the yellow portal to Manor Farm.","miningPortalGuardianBlocked":"Halt. Passage requires Ruby\'s approval and a paid toll. Speak to me beside the portal.","miningPortalGuardianFreeBlocked":"Halt. Passage requires Ruby\'s approval.","miningPortalGuardianIdle":"I report to Watch Dog. Passage rules apply equally to everyone.","miningPortalGuardianGreeting":"State your business.","miningPortalGuardianInventoryFull":"Make room in your inventory before proceeding.","questMiningPortalTollPayment":"Pay the toll to the Cragrock Mines Portal Guardian","questMiningPortalTollPaymentDescription":"Speak to Portal Guardian beside the grey portal at the back of Ruby\'s Rockpile to pay {{toll}} [[Gold Coin]] from your purse. Withdraw banked [[Gold Coin]] from Bling Bling, or sell spare resources at the hub\'s Market to earn more.","questMiningPortalTollReminder":"The toll is {{toll}} [[Gold Coin]]. Your purse needs {{remaining}} more [[Gold Coin]]. Withdraw any you have banked from Bling Bling, or sell spare resources at the Market, then return.","questMiningPortalTollPaid":"Payment recorded. Go through the cyan portal to Cragrock Mines.","combatPortalGuardianBlocked":"Halt. Passage requires Lorenzo\'s approval and a paid toll. Speak to me beside the portal.","combatPortalGuardianFreeBlocked":"Halt. Passage requires Lorenzo\'s approval.","combatPortalGuardianIdle":"I report to Watch Dog. Passage rules apply equally to everyone.","combatPortalGuardianGreeting":"State your business.","combatPortalGuardianInventoryFull":"Make room in your inventory before proceeding.","questCombatPortalTollPayment":"Pay the toll to the Wild Infernos Portal Guardian","questCombatPortalTollPaymentDescription":"Speak to the Portal Guardian beside the grey portal at the far end of The Badlands to pay {{toll}} [[Gold Coin]] from your purse. Withdraw banked [[Gold Coin]] from Bling Bling, or sell spare resources at the hub\'s Market to earn more.","questCombatPortalTollReminder":"The toll is {{toll}} [[Gold Coin]]. Your purse needs {{remaining}} more [[Gold Coin]]. Withdraw any you have banked from Bling Bling, or sell spare resources at the Market, then return.","questCombatPortalTollPaid":"Payment recorded. Go through the red portal to the Wild Infernos.","fishingPortalGuardianBlocked":"Halt. Passage requires Blubberbeard\'s approval and a paid toll. Speak to me beside the portal.","fishingPortalGuardianFreeBlocked":"Halt. Passage requires Blubberbeard\'s approval.","fishingPortalGuardianIdle":"I report to Watch Dog. Passage rules apply equally to everyone.","fishingPortalGuardianGreeting":"State your business.","fishingPortalGuardianInventoryFull":"Make room in your inventory before proceeding.","questFishingPortalTollPayment":"Pay the toll to the Lantern Reach Portal Guardian","questFishingPortalTollPaymentDescription":"Speak to the Portal Guardian beside the grey portal at the west end of Blubberbeard\'s path to pay {{toll}} [[Gold Coin]] from your purse. Withdraw banked [[Gold Coin]] from Bling Bling, or sell spare resources at the hub\'s Market to earn more.","questFishingPortalTollReminder":"The toll is {{toll}} [[Gold Coin]]. Your purse needs {{remaining}} more [[Gold Coin]]. Withdraw any you have banked from Bling Bling, or sell spare resources at the Market, then return.","questFishingPortalTollPaid":"Payment recorded. Go through the blue portal to the Lantern Reach.","farmingBaronIdle":"The table is ready. Why is my next course not? Such fine plates. It would be a shame if they broke.","farmingTraderIdle":"Fresh milk for fresh truffles. A fair bargain.","farmingTraderTrade":"Four Cow\'s Milk [[Cow\'s Milk]] for one Truffle [[Truffle]]. Bling Bling\'s family; that greedy Gravy Court isn\'t.","farmingTraderMissingMilk":"Bring 4 Cow\'s Milk [[Cow\'s Milk]] for 1 Truffle [[Truffle]].","farmingTraderFeedCow":"No milk? Feed a cow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] and it pays you a Cow\'s Milk [[Cow\'s Milk]]. That\'s a fairer bargain than the Gravy Court offers.","farmingTraderInventoryFull":"Make room for your Truffle [[Truffle]] before we trade.","farmingTraderQuestTrade":"One Truffle [[Truffle]], as promised. Take it to Clatter before the Gravy Court starts grumbling.","questFinalHarvestName":"One Final Harvest","questFinalHarvestDescription":"One final harvest from this patch before we head to Manor Farm, dear. Bring me a full stack of Wheat [[Wheat]] and a full stack of Raw Potato [[Raw Potato]]: 999 of each.","questFinalHarvestWheatCollect":"Collect 999 Wheat [[Wheat]]","questFinalHarvestWheatDelivery":"Bring Tillie 999 Wheat [[Wheat]]","questFinalHarvestWheatGather":"Harvest 999 Wheat [[Wheat]] at Tillie\'s Patch in the hub.","questFinalHarvestWheatDeliver":"Bring 999 Wheat [[Wheat]] to Tillie beside her patch in the hub.","questFinalHarvestWheatReminder":"I still need {{remaining}} Wheat [[Wheat]], dear.","questFinalHarvestWheatCompleted":"Lovely Wheat [[Wheat]], dear. That will keep the store well stocked.","questFinalHarvestPotatoesCollect":"Collect 999 Raw Potato [[Raw Potato]]","questFinalHarvestPotatoesDelivery":"Bring Tillie 999 Raw Potato [[Raw Potato]]","questFinalHarvestPotatoesGather":"Harvest 999 Raw Potato [[Raw Potato]] at Tillie\'s Patch in the hub.","questFinalHarvestPotatoesDeliver":"Bring 999 Raw Potato [[Raw Potato]] to Tillie beside her patch in the hub.","questFinalHarvestPotatoesReminder":"I still need {{remaining}} Raw Potato [[Raw Potato]], dear.","questFinalHarvestPotatoesCompleted":"A fine crop, dear. Here\'s some gold towards the journey. Manor Farm\'s portal has a toll, so come and talk to me about it.","questFinalHarvestPotatoesFreeCompleted":"A fine crop, dear. Here\'s some gold for the journey. The Portal Guardian will let you through to Manor Farm.","questFarmingTableName":"A Table in Trouble","questFarmingTableDescription":"Manor Farm has a {{toll}} [[Gold Coin]] portal toll, dear. Visit Up Dog at the hub\'s Market first; he can help you sell your spare harvest.","questFarmingTableMarket":"Visit Up Dog at the Market in the hub","questFarmingTableMarketDescription":"Visit Up Dog at the hub\'s Market. He\'ll show you how to sell spare resources for [[Gold Coin]] towards the portal toll.","questFarmingTableLearnedDescription":"Manor Farm has a {{toll}} [[Gold Coin]] portal toll, dear. I can smell Up Dog on your coat, so you already know your way round the Market. Sell what you can spare there and pay the Portal Guardian.","questFarmingTableFreeDescription":"You\'ve earned your way to Manor Farm, dear. The Portal Guardian will let you through the yellow portal beside my patch.","questFarmingTableMarketLearned":"There\'s a whiff of Up Dog on your coat, dear, so you know the Market already. Sell what you can spare there, then pay the Portal Guardian his {{toll}} [[Gold Coin]].","questFarmingTableMarketIntroduction":"Welcome to the Market! Use Instant Sell to turn spare resources into [[Gold Coin]], or trade with other players. Talk to me again to open the Market and earn your {{toll}} [[Gold Coin]] toll.","questFarmingTablePortal":"Use the yellow portal to Manor Farm","questFarmingTablePortalDescription":"Go through the yellow portal beside Tillie\'s Patch, dear. It leads to Manor Farm.","questFarmingTableChef":"Speak to Clatter at Hog\'s Gut Inn","questFarmingTableChefDescription":"Find Clatter in the kitchen of Hog\'s Gut Inn in Manor Farm, dear. Tell him Tillie sent you.","questFarmingPigsMilk":"Collect 4 Cow\'s Milk [[Cow\'s Milk]]","questFarmingPigsMilkDescription":"Feed the Cows in Snoutmeadow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]]. Collect 4. Wheat [[Wheat]] grows in the hub\'s fields.","questFarmingPigsTrade":"Trade 4 Cow\'s Milk [[Cow\'s Milk]] for 1 Truffle [[Truffle]]","questFarmingPigsTradeDescription":"Take 4 Cow\'s Milk [[Cow\'s Milk]] to Truff in Snoutmeadow. Interact to exchange the milk for 1 Truffle [[Truffle]], then bring it to me.","questFarmingPantryName":"Stock the Pantry","questFarmingPantryDescription":"The Gravy Court ate my pantry bare! Fill it before they get restless: 100 Watermelon Slice [[Watermelon Slice]], 100 Carrot [[Carrot]], 50 Cow\'s Milk [[Cow\'s Milk]] and 100 Melon Slice [[Melon Slice]].","questFarmingPantryWatermelonCollect":"Collect 100 Watermelon Slice [[Watermelon Slice]]","questFarmingPantryWatermelonDelivery":"Bring Clatter 100 Watermelon Slice [[Watermelon Slice]]","questFarmingPantryWatermelonGather":"Harvest ripe Watermelon [[Watermelon]] at Stagstep Gardens until you have 100 Watermelon Slice [[Watermelon Slice]].","questFarmingPantryWatermelonDeliver":"Bring 100 Watermelon Slice [[Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingPantryWatermelonReminder":"I still need {{remaining}} more Watermelon Slice [[Watermelon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingPantryWatermelonCompleted":"Watermelon [[Watermelon]]\'s in! The whole pantry smells like summer.","questFarmingPantryCarrotCollect":"Collect 100 Carrot [[Carrot]]","questFarmingPantryCarrotDelivery":"Bring Clatter 100 Carrot [[Carrot]]","questFarmingPantryCarrotGather":"Harvest fully grown Carrot [[Carrot]] at Goldenroot Burrow until you have 100 Carrot [[Carrot]].","questFarmingPantryCarrotDeliver":"Bring 100 Carrot [[Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingPantryCarrotReminder":"I still need {{remaining}} more Carrot [[Carrot]]. Bring them to me at Hog\'s Gut Inn.","questFarmingPantryCarrotCompleted":"Lovely crunchy carrots. Straight onto the shelf they go.","questFarmingPantryMelonCollect":"Collect 100 Melon Slice [[Melon Slice]]","questFarmingPantryMelonDelivery":"Bring Clatter 100 Melon Slice [[Melon Slice]]","questFarmingPantryMelonGather":"Harvest ripe Melon [[Melon]] at Meloncloak Grove until you have 100 Melon Slice [[Melon Slice]].","questFarmingPantryMelonDeliver":"Bring 100 Melon Slice [[Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingPantryMelonReminder":"I still need {{remaining}} more Melon Slice [[Melon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingPantryMelonCompleted":"Melon [[Melon]], at last! The cold store is filling up nicely.","questFarmingPantryMilkCollect":"Collect 50 Cow\'s Milk [[Cow\'s Milk]]","questFarmingPantryMilkDelivery":"Bring Clatter 50 Cow\'s Milk [[Cow\'s Milk]]","questFarmingPantryMilkGather":"Feed the Cows in Snoutmeadow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]] until you have 50. Wheat [[Wheat]] grows in the hub\'s fields.","questFarmingPantryMilkDeliver":"Bring 50 Cow\'s Milk [[Cow\'s Milk]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingPantryMilkReminder":"I still need {{remaining}} more Cow\'s Milk [[Cow\'s Milk]]. Bring it to me at Hog\'s Gut Inn.","questFarmingPantryMilkCompleted":"Fresh milk for the custards. Thank you, truly!","questFarmingHigherName":"A Higher Standard","questFarmingHigherDescription":"Napoleon wants fruit from the highest branch. Bring me 1 Gold Watermelon Slice [[Gold Watermelon Slice]].","questFarmingHigherCollect":"Collect 1 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingHigherDelivery":"Bring Clatter 1 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingHigherGather":"Harvest Watermelon [[Watermelon]] at Stagstep Gardens. Eat a Watermelon Slice [[Watermelon Slice]] for Jump Boost, then jump up to a Gold Watermelon Stag and feed it 4 Watermelon Slice [[Watermelon Slice]] for 1 Gold Watermelon Slice [[Gold Watermelon Slice]].","questFarmingHigherDeliver":"Bring 1 Gold Watermelon Slice [[Gold Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingHigherReminder":"I still need {{remaining}} more Gold Watermelon Slice [[Gold Watermelon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingHigherCompleted":"A golden first course! Take these Watermelon Seeds [[Watermelon Seeds]] and grow your own jumping snacks.","questFarmingRootsName":"Below the Roots","questFarmingRootsDescription":"Now they want carrots with a golden shine. Bring me 1 Gold Carrot [[Gold Carrot]].","questFarmingRootsCollect":"Collect 1 Gold Carrot [[Gold Carrot]]","questFarmingRootsDelivery":"Bring Clatter 1 Gold Carrot [[Gold Carrot]]","questFarmingRootsGather":"Eat a Carrot [[Carrot]] in Goldenroot Burrow for X-Ray Vision and look for Lady Proudfeet through the burrow walls. Knock on her door, then go in and trade her 1 Carrot [[Carrot]] for 1 Gold Carrot [[Gold Carrot]].","questFarmingRootsDeliver":"Bring 1 Gold Carrot [[Gold Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingRootsReminder":"I still need {{remaining}} more Gold Carrot [[Gold Carrot]]. Bring them to me at Hog\'s Gut Inn.","questFarmingRootsCompleted":"A carrot fit for that fussy table. These Carrot Seeds [[Carrot Seeds]] will help you find things at home, too.","questFarmingQuietName":"Quiet Picking","questFarmingQuietDescription":"The next course is guarded, naturally. Bring me 2 Gold Melon Slice [[Gold Melon Slice]].","questFarmingQuietCollect":"Collect 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingQuietDelivery":"Bring Clatter 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingQuietGather":"Eat a Melon Slice [[Melon Slice]] at Meloncloak Grove to turn invisible. Slip past the guards and pick up 2 Gold Melon Slice [[Gold Melon Slice]].","questFarmingQuietDeliver":"Bring 2 Gold Melon Slice [[Gold Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingQuietReminder":"I still need {{remaining}} more Gold Melon Slice [[Gold Melon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingQuietCompleted":"Two golden slices, and barely a peep! Take these Melon Seeds [[Melon Seeds]] for your own garden.","questFarmingPigsName":"The Pig\'s Price","questFarmingPigsDescription":"Napoleon wants a Truffle [[Truffle]] on his plate. Truff will swap one for 4 Cow\'s Milk [[Cow\'s Milk]]. Start with the cows in Snoutmeadow.","questFarmingPigsCollect":"Collect 1 Truffle [[Truffle]]","questFarmingPigsDelivery":"Bring Clatter 1 Truffle [[Truffle]]","questFarmingPigsGather":"Collect 1 Truffle [[Truffle]] from Truff in Snoutmeadow. Each trade costs 4 Cow\'s Milk [[Cow\'s Milk]]; feed the nearby Cows for more milk if needed.","questFarmingPigsDeliver":"Bring 1 Truffle [[Truffle]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingPigsReminder":"I still need {{remaining}} more Truffle [[Truffle]]. Bring them to me at Hog\'s Gut Inn.","questFarmingPigsCompleted":"A fine Truffle [[Truffle]]! Keep this Truffle Oil [[Truffle Oil]]. A taste puts a bounce in your step.","questFarmingHelpingName":"Another Helping","questFarmingHelpingDescription":"It\'s not the feast yet, just a plate of everything to stop them smashing the crockery. Bring me 1 Gold Watermelon Slice [[Gold Watermelon Slice]], 1 Gold Carrot [[Gold Carrot]], 2 Gold Melon Slice [[Gold Melon Slice]] and 1 Truffle [[Truffle]].","questFarmingHelpingCollect":"Collect 1 Truffle [[Truffle]]","questFarmingHelpingDelivery":"Bring Clatter 1 Truffle [[Truffle]]","questFarmingHelpingGather":"Get 1 Truffle [[Truffle]] from Truff in Snoutmeadow. Trade him 4 Cow\'s Milk [[Cow\'s Milk]] from feeding the nearby Cows.","questFarmingHelpingDeliver":"Bring 1 Truffle [[Truffle]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingHelpingReminder":"I still need {{remaining}} more Truffle [[Truffle]]. Bring them to me at Hog\'s Gut Inn.","questFarmingHelpingCompleted":"That should keep them chewing. Take these seeds, and listen: Napoleon is already calling for more. Talk to me again when you\'re ready.","questFarmingHelpingWatermelonCollect":"Collect 1 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingHelpingWatermelonDelivery":"Bring Clatter 1 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingHelpingWatermelonGather":"Cut 5 Watermelon Slice [[Watermelon Slice]] at Stagstep Gardens. Eat one to jump up to a Gold Watermelon Stag, then feed it the other 4 for 1 Gold Watermelon Slice [[Gold Watermelon Slice]].","questFarmingHelpingWatermelonDeliver":"Bring 1 Gold Watermelon Slice [[Gold Watermelon Slice]] to Clatter at Hog\'s Gut Inn.","questFarmingHelpingWatermelonReminder":"Bring me {{remaining}} more Gold Watermelon Slice [[Gold Watermelon Slice]] at Hog\'s Gut Inn.","questFarmingHelpingWatermelonCompleted":"The golden fruit is in. I\'ll keep it safe in the kitchen.","questFarmingHelpingCarrotCollect":"Collect 1 Gold Carrot [[Gold Carrot]]","questFarmingHelpingCarrotDelivery":"Bring Clatter 1 Gold Carrot [[Gold Carrot]]","questFarmingHelpingCarrotGather":"Lady Proudfeet has moved burrows. Eat a Carrot [[Carrot]] in Goldenroot Burrow to spot her through the walls, knock on her door, then go in and trade her 1 Carrot [[Carrot]] for 1 Gold Carrot [[Gold Carrot]].","questFarmingHelpingCarrotDeliver":"Bring 1 Gold Carrot [[Gold Carrot]] to Clatter at Hog\'s Gut Inn.","questFarmingHelpingCarrotReminder":"Bring me {{remaining}} more Gold Carrot [[Gold Carrot]] at Hog\'s Gut Inn.","questFarmingHelpingCarrotCompleted":"That\'s the golden carrot. This course is coming together.","questFarmingHelpingMelonCollect":"Collect 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingHelpingMelonDelivery":"Bring Clatter 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingHelpingMelonGather":"Eat a Melon Slice [[Melon Slice]] and slip past the guards at Meloncloak Grove. Pick up 2 Gold Melon Slice [[Gold Melon Slice]] for the table.","questFarmingHelpingMelonDeliver":"Bring 2 Gold Melon Slice [[Gold Melon Slice]] to Clatter at Hog\'s Gut Inn.","questFarmingHelpingMelonReminder":"Bring me {{remaining}} more Gold Melon Slice [[Gold Melon Slice]] at Hog\'s Gut Inn.","questFarmingHelpingMelonCompleted":"Two golden melon slices. Into the bowl they go.","farmingGuest1Idle":"Surely there is a larger plate.","farmingGuest2Idle":"Gold garnish. On everything.","farmingGuest3Idle":"I ordered the finest. Twice.","farmingGuest4Idle":"Napoleon has more than me.","farmingGuest5Idle":"Snuffle. Oink.","farmingGuest6Idle":"A feast should never end.","farmingStag1Fed":"The stag munches the slices and shares a Gold Watermelon Slice [[Gold Watermelon Slice]].","farmingStag1Eating":"The stag is still munching.","farmingStag1Hungry":"The stag sniffs your hands. It shares a Gold Watermelon Slice [[Gold Watermelon Slice]] for 4 Watermelon Slice [[Watermelon Slice]].","farmingStag1InventoryFull":"Make some room in your inventory first.","farmingStag2Fed":"The stag munches the slices and shares a Gold Watermelon Slice [[Gold Watermelon Slice]].","farmingStag2Eating":"The stag is still munching.","farmingStag2Hungry":"The stag sniffs your hands. It shares a Gold Watermelon Slice [[Gold Watermelon Slice]] for 4 Watermelon Slice [[Watermelon Slice]].","farmingStag2InventoryFull":"Make some room in your inventory first.","farmingRabbitFed":"A Carrot [[Carrot]] for me? How thoughtful, dear. Here, a Gold Carrot [[Gold Carrot]] for your trouble.","farmingRabbitEating":"Manners, dear. Let me finish this one first.","farmingRabbitHungry":"Hmph. A Gold Carrot [[Gold Carrot]] costs one Carrot [[Carrot]], dear. Bring one and we\'ll trade.","farmingRabbitInventoryFull":"Those bags are full, dear. Make room; I\'ll keep your carrot safe.","farmingTillieRabbitHintBurrows":"Looking for Lady Proudfeet, dear? She lives in the burrows around this carrot patch, behind their little doors.","farmingTillieRabbitHintCarrot":"You won\'t spot her with your eyes alone. Eat a Carrot [[Carrot]], and you\'ll see right through the earth for a little while.","farmingTillieRabbitHintKnock":"Once you can see her through the walls, knock on her door. She only opens it to someone who can see her.","farmingTillieRabbitHintTrade":"Take a spare Carrot [[Carrot]] with you. She\'ll trade you a Gold Carrot [[Gold Carrot]] for it, so long as you mind your manners.","farmingTillieRabbitHintMoves":"She moves between her burrows, mind. If she\'s not where you found her last time, look through the others.","farmingRabbitKnockWelcome":"Oh! Peering through my walls, are you? Well, don\'t stand there letting the draught in. Come in, and quietly, please.","farmingRabbitKnockWelcomeBack":"Found me again, have you, dear? So much for my peace and quiet. Oh, come in. It\'s nice to see a familiar face.","farmingRabbitKnockPrompt":"Knock","farmingRabbitKnockNoAnswer":"Knock Knock - No answer...","farmingRabbitKnockEmpty":"Nobody\'s home. Look for Lady Proudfeet through the walls.","questFarmingGrandSweetName":"The Sweet Course","questFarmingGrandSweetDescription":"They\'re hungry again, and this time they want a proper feast. Sweets first: bring me 400 Watermelon Slice [[Watermelon Slice]] from Stagstep Gardens.","questFarmingGrandSweetGoldWatermelonCollect":"Collect 4 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingGrandSweetGoldWatermelonDelivery":"Bring Clatter 4 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingGrandSweetGoldWatermelonGather":"Eat a Watermelon Slice [[Watermelon Slice]], then jump up to a Gold Watermelon Stag at Stagstep Gardens and feed it 4 Watermelon Slice [[Watermelon Slice]] for each Gold Watermelon Slice [[Gold Watermelon Slice]], until you have 4. Then cut more Watermelon [[Watermelon]] to get back to 400 slices.","questFarmingGrandSweetGoldWatermelonDeliver":"Bring 4 Gold Watermelon Slice [[Gold Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandSweetGoldWatermelonReminder":"I still need {{remaining}} more Gold Watermelon Slice [[Gold Watermelon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandSweetGoldWatermelonCompleted":"Golden slices for the top of the pudding. Lovely.","questFarmingGrandSweetWatermelonCollect":"Collect 400 Watermelon Slice [[Watermelon Slice]]","questFarmingGrandSweetWatermelonDelivery":"Bring Clatter 400 Watermelon Slice [[Watermelon Slice]]","questFarmingGrandSweetWatermelonGather":"Harvest ripe Watermelon [[Watermelon]] at Stagstep Gardens until you have 400 Watermelon Slice [[Watermelon Slice]]. Each one gives 4 Watermelon Slice [[Watermelon Slice]].","questFarmingGrandSweetWatermelonDeliver":"Bring 400 Watermelon Slice [[Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandSweetWatermelonReminder":"I still need {{remaining}} more Watermelon Slice [[Watermelon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandSweetWatermelonCompleted":"That\'s a lot of watermelon. Into the cold store it goes.","questFarmingGrandSweetGoldMelonCollect":"Collect 6 Gold Melon Slice [[Gold Melon Slice]]","questFarmingGrandSweetGoldMelonDelivery":"Bring Clatter 6 Gold Melon Slice [[Gold Melon Slice]]","questFarmingGrandSweetGoldMelonGather":"Eat a Melon Slice [[Melon Slice]] at Meloncloak Grove to turn invisible, then slip past the guards and pick up 6 Gold Melon Slice [[Gold Melon Slice]]. Each one is back 5 seconds after you take it. Cut another Melon [[Melon]] to replace the slice you ate and keep your 400 slices.","questFarmingGrandSweetGoldMelonDeliver":"Bring 6 Gold Melon Slice [[Gold Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandSweetGoldMelonReminder":"I still need {{remaining}} more Gold Melon Slice [[Gold Melon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandSweetGoldMelonCompleted":"Six golden slices, and not a guard the wiser! That\'s the sweets done. They\'ll be licking their plates.","questFarmingGrandSweetMelonCollect":"Collect 400 Melon Slice [[Melon Slice]]","questFarmingGrandSweetMelonDelivery":"Bring Clatter 400 Melon Slice [[Melon Slice]]","questFarmingGrandSweetMelonGather":"Harvest ripe Melon [[Melon]] at Meloncloak Grove until you have 400 Melon Slice [[Melon Slice]]. Each one gives 4 Melon Slice [[Melon Slice]].","questFarmingGrandSweetMelonDeliver":"Bring 400 Melon Slice [[Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandSweetMelonReminder":"I still need {{remaining}} more Melon Slice [[Melon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandSweetMelonCompleted":"Four hundred melon slices! The cold store is filling up nicely.","questFarmingGrandFieldsName":"Bread and Chips","questFarmingGrandFieldsDescription":"Next, bread and chips. Tillie\'s fields in the hub grow the best Wheat [[Wheat]] and Raw Potato [[Raw Potato]]. Bring me 200 Wheat [[Wheat]] to start.","questFarmingGrandFieldsWheatCollect":"Collect 200 Wheat [[Wheat]]","questFarmingGrandFieldsWheatDelivery":"Bring Clatter 200 Wheat [[Wheat]]","questFarmingGrandFieldsWheatGather":"Go back to the hub and harvest 200 Wheat [[Wheat]] in Tillie\'s fields.","questFarmingGrandFieldsWheatDeliver":"Bring 200 Wheat [[Wheat]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandFieldsWheatReminder":"I still need {{remaining}} more Wheat [[Wheat]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandFieldsWheatCompleted":"Good flour, that. The bread\'s in the oven.","questFarmingGrandFieldsPotatoCollect":"Collect 100 Raw Potato [[Raw Potato]]","questFarmingGrandFieldsPotatoDelivery":"Bring Clatter 100 Raw Potato [[Raw Potato]]","questFarmingGrandFieldsPotatoGather":"Go back to the hub and harvest 100 Raw Potato [[Raw Potato]] in Tillie\'s fields.","questFarmingGrandFieldsPotatoDeliver":"Bring 100 Raw Potato [[Raw Potato]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandFieldsPotatoReminder":"I still need {{remaining}} more Raw Potato [[Raw Potato]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandFieldsPotatoCompleted":"Bread [[Bread]] rising, chips frying. That smell will keep them quiet for a minute.","questFarmingGrandRootsName":"Roots and Dairy","questFarmingGrandRootsDescription":"Now roots and dairy. First, 3 Gold Carrot [[Gold Carrot]] from Lady Proudfeet. Mind her door; she likes her peace.","questFarmingGrandRootsGoldCarrotCollect":"Collect 3 Gold Carrot [[Gold Carrot]]","questFarmingGrandRootsGoldCarrotDelivery":"Bring Clatter 3 Gold Carrot [[Gold Carrot]]","questFarmingGrandRootsGoldCarrotGather":"Eat a Carrot [[Carrot]] in Goldenroot Burrow to spot Lady Proudfeet through the burrow walls. Knock on her door, go in and trade her 1 Carrot [[Carrot]] for each Gold Carrot [[Gold Carrot]], until you have 3.","questFarmingGrandRootsGoldCarrotDeliver":"Bring 3 Gold Carrot [[Gold Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandRootsGoldCarrotReminder":"I still need {{remaining}} more Gold Carrot [[Gold Carrot]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandRootsGoldCarrotCompleted":"Three golden carrots. Lady Proudfeet is too kind.","questFarmingGrandRootsCarrotCollect":"Collect 300 Carrot [[Carrot]]","questFarmingGrandRootsCarrotDelivery":"Bring Clatter 300 Carrot [[Carrot]]","questFarmingGrandRootsCarrotGather":"Harvest fully grown Carrot [[Carrot]] at Goldenroot Burrow until you have 300 Carrot [[Carrot]].","questFarmingGrandRootsCarrotDeliver":"Bring 300 Carrot [[Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandRootsCarrotReminder":"I still need {{remaining}} more Carrot [[Carrot]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandRootsCarrotCompleted":"Carrot [[Carrot]] for the stew. Chop, chop!","questFarmingGrandRootsTruffleCollect":"Collect 3 Truffle [[Truffle]]","questFarmingGrandRootsTruffleDelivery":"Bring Clatter 3 Truffle [[Truffle]]","questFarmingGrandRootsTruffleGather":"Feed the Cows in Snoutmeadow for milk, then trade 4 Cow\'s Milk [[Cow\'s Milk]] with Truff for each Truffle [[Truffle]] until you have 3 Truffle [[Truffle]].","questFarmingGrandRootsTruffleDeliver":"Bring 3 Truffle [[Truffle]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandRootsTruffleReminder":"I still need {{remaining}} more Truffle [[Truffle]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandRootsTruffleCompleted":"Truffle [[Truffle]]! Napoleon will be pleased. Probably.","questFarmingGrandRootsMilkCollect":"Collect 150 Cow\'s Milk [[Cow\'s Milk]]","questFarmingGrandRootsMilkDelivery":"Bring Clatter 150 Cow\'s Milk [[Cow\'s Milk]]","questFarmingGrandRootsMilkGather":"Feed the Cows in Snoutmeadow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]] until you have 150. Keep it for me; trading with Truff would use it up. Wheat [[Wheat]] grows in the hub\'s fields.","questFarmingGrandRootsMilkDeliver":"Bring 150 Cow\'s Milk [[Cow\'s Milk]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingGrandRootsMilkReminder":"I still need {{remaining}} more Cow\'s Milk [[Cow\'s Milk]]. Bring them to me at Hog\'s Gut Inn.","questFarmingGrandRootsMilkCompleted":"Everything\'s in! I\'ll start cooking. While it simmers, Napoleon and his guests at the banquet table will want things from you. Keep them sweet.","questFarmingFeastName":"The Gilded Feast","questFarmingFeastDescription":"The feast is nearly done! It needs a golden touch from every corner of the farm, and the Gravy Court is getting restless. Bring me 2 Gold Watermelon Slice [[Gold Watermelon Slice]], 2 Gold Carrot [[Gold Carrot]], 2 Gold Melon Slice [[Gold Melon Slice]] and 1 Truffle [[Truffle]].","questFarmingFeastGoldWatermelonCollect":"Collect 2 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingFeastGoldWatermelonDelivery":"Bring Clatter 2 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingFeastGoldWatermelonGather":"Eat a Watermelon Slice [[Watermelon Slice]], then jump up to a Gold Watermelon Stag at Stagstep Gardens and feed it 4 Watermelon Slice [[Watermelon Slice]] for each Gold Watermelon Slice [[Gold Watermelon Slice]], until you have 2.","questFarmingFeastGoldWatermelonDeliver":"Bring 2 Gold Watermelon Slice [[Gold Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFeastGoldWatermelonReminder":"I still need {{remaining}} more Gold Watermelon Slice [[Gold Watermelon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingFeastGoldWatermelonCompleted":"Golden watermelon for the centrepiece. Beautiful.","questFarmingFeastGoldCarrotCollect":"Collect 2 Gold Carrot [[Gold Carrot]]","questFarmingFeastGoldCarrotDelivery":"Bring Clatter 2 Gold Carrot [[Gold Carrot]]","questFarmingFeastGoldCarrotGather":"Eat a Carrot [[Carrot]] in Goldenroot Burrow to spot Lady Proudfeet through the burrow walls. Knock on her door, go in and trade her 1 Carrot [[Carrot]] for each Gold Carrot [[Gold Carrot]], until you have 2.","questFarmingFeastGoldCarrotDeliver":"Bring 2 Gold Carrot [[Gold Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFeastGoldCarrotReminder":"I still need {{remaining}} more Gold Carrot [[Gold Carrot]]. Bring them to me at Hog\'s Gut Inn.","questFarmingFeastGoldCarrotCompleted":"Golden carrots, glazed and gleaming.","questFarmingFeastGoldMelonCollect":"Collect 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingFeastGoldMelonDelivery":"Bring Clatter 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingFeastGoldMelonGather":"Eat a Melon Slice [[Melon Slice]] at Meloncloak Grove to turn invisible, then slip past the guards and pick up 2 Gold Melon Slice [[Gold Melon Slice]]. Each one is back 5 seconds after you take it.","questFarmingFeastGoldMelonDeliver":"Bring 2 Gold Melon Slice [[Gold Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFeastGoldMelonReminder":"I still need {{remaining}} more Gold Melon Slice [[Gold Melon Slice]]. Bring them to me at Hog\'s Gut Inn.","questFarmingFeastGoldMelonCompleted":"Golden melon, sliced thin. Nearly there!","questFarmingFeastTruffleCollect":"Collect 1 Truffle [[Truffle]]","questFarmingFeastTruffleDelivery":"Bring Clatter 1 Truffle [[Truffle]]","questFarmingFeastTruffleGather":"Feed the Cows in Snoutmeadow for milk, then trade 4 Cow\'s Milk [[Cow\'s Milk]] with Truff for each Truffle [[Truffle]] until you have 1 Truffle [[Truffle]].","questFarmingFeastTruffleDeliver":"Bring 1 Truffle [[Truffle]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFeastTruffleReminder":"I still need {{remaining}} more Truffle [[Truffle]]. Bring them to me at Hog\'s Gut Inn.","questFarmingFeastTruffleCompleted":"That\'s everything. It\'s plated! Go and tell Napoleon his feast is served.","questFarmingFeastServe":"Tell Napoleon the feast is served","questFarmingFeastServeDescription":"Go to Napoleon at the head of the banquet table in Hog\'s Gut Inn and tell him his feast is served.","questFarmingFeastHint":"Still cooking! Napoleon and his guests at the banquet table have requests for you: {{remaining}} more to go.","questFarmingFeastNudge":"Clatter has the feast nearly ready. Go and see him in the kitchen at Hog\'s Gut Inn.","questFarmingFillWatermelonOneName":"Fill Up My Pantry: Watermelon","questFarmingFillWatermelonOneDescription":"Napoleon loved the feast, and now the Court wants one every day. Fill my pantry with 2,500 Watermelon Slice [[Watermelon Slice]] and there\'s a cleaver in it for you.","questFarmingFillWatermelonOneCollect":"Collect 2,500 Watermelon Slice [[Watermelon Slice]]","questFarmingFillWatermelonOneDelivery":"Bring Clatter 2,500 Watermelon Slice [[Watermelon Slice]]","questFarmingFillWatermelonOneGather":"Harvest ripe Watermelon [[Watermelon]] at Stagstep Gardens until you have 2,500 Watermelon Slice [[Watermelon Slice]]. Each one gives 4 Watermelon Slice [[Watermelon Slice]].","questFarmingFillWatermelonOneDeliver":"Bring 2,500 Watermelon Slice [[Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillWatermelonOneReminder":"{{remaining}} more Watermelon Slice [[Watermelon Slice]] to go. Stagstep Gardens is waiting!","questFarmingFillWatermelonOneCompleted":"What a haul! Take this Pantry Cleaver. Every swing takes another ripe watermelon nearby. The Court is already asking what\'s next.","questFarmingFillWatermelonTwoName":"Fill Up My Pantry: More Watermelon","questFarmingFillWatermelonTwoDescription":"They ate the lot and now they\'re grumbling at the empty shelf. Double it: 5,000 Watermelon Slice [[Watermelon Slice]], and there\'s a banquet-sized cleaver in it.","questFarmingFillWatermelonTwoCollect":"Collect 5,000 Watermelon Slice [[Watermelon Slice]]","questFarmingFillWatermelonTwoDelivery":"Bring Clatter 5,000 Watermelon Slice [[Watermelon Slice]]","questFarmingFillWatermelonTwoGather":"Harvest ripe Watermelon [[Watermelon]] at Stagstep Gardens until you have 5,000 Watermelon Slice [[Watermelon Slice]]. Each one gives 4 Watermelon Slice [[Watermelon Slice]].","questFarmingFillWatermelonTwoDeliver":"Bring 5,000 Watermelon Slice [[Watermelon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillWatermelonTwoReminder":"{{remaining}} more Watermelon Slice [[Watermelon Slice]] to go. Stagstep Gardens is waiting!","questFarmingFillWatermelonTwoCompleted":"Five thousand! Here\'s the Banquet Cleaver. Every swing takes two more ripe watermelons nearby. The pantry\'s full, for about a minute.","questFarmingFillCarrotOneName":"Fill Up My Pantry: Carrots","questFarmingFillCarrotOneDescription":"The Court says carrots are beneath them, yet they ate three platefuls. Fill my pantry with 1,000 Carrot [[Carrot]] and there\'s a sharp new hoe in it for you.","questFarmingFillCarrotOneCollect":"Collect 1,000 Carrot [[Carrot]]","questFarmingFillCarrotOneDelivery":"Bring Clatter 1,000 Carrot [[Carrot]]","questFarmingFillCarrotOneGather":"Harvest fully grown Carrot [[Carrot]] at Goldenroot Burrow until you have 1,000 Carrot [[Carrot]].","questFarmingFillCarrotOneDeliver":"Bring 1,000 Carrot [[Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillCarrotOneReminder":"{{remaining}} more Carrot [[Carrot]] to go. Goldenroot Burrow is waiting!","questFarmingFillCarrotOneCompleted":"A mountain of carrots! Take this Pantry Cutter. It clears up to 5 more carrots around the one you pick.","questFarmingFillCarrotTwoName":"Fill Up My Pantry: More Carrots","questFarmingFillCarrotTwoDescription":"Gone already! 2,000 Carrot [[Carrot]] this time, and there\'s a golden hoe in it for you.","questFarmingFillCarrotTwoCollect":"Collect 2,000 Carrot [[Carrot]]","questFarmingFillCarrotTwoDelivery":"Bring Clatter 2,000 Carrot [[Carrot]]","questFarmingFillCarrotTwoGather":"Harvest fully grown Carrot [[Carrot]] at Goldenroot Burrow until you have 2,000 Carrot [[Carrot]].","questFarmingFillCarrotTwoDeliver":"Bring 2,000 Carrot [[Carrot]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillCarrotTwoReminder":"{{remaining}} more Carrot [[Carrot]] to go. Goldenroot Burrow is waiting!","questFarmingFillCarrotTwoCompleted":"Two thousand carrots! The Banquet Cutter is yours. It clears every carrot around the one you pick.","questFarmingFillMelonOneName":"Fill Up My Pantry: Melon","questFarmingFillMelonOneDescription":"The Court mutters that Melon Slice [[Melon Slice]] are too fiddly, then asks for more. Fill my pantry with 2,500 Melon Slice [[Melon Slice]] and there\'s a fine new blade in it.","questFarmingFillMelonOneCollect":"Collect 2,500 Melon Slice [[Melon Slice]]","questFarmingFillMelonOneDelivery":"Bring Clatter 2,500 Melon Slice [[Melon Slice]]","questFarmingFillMelonOneGather":"Harvest ripe Melon [[Melon]] at Meloncloak Grove until you have 2,500 Melon Slice [[Melon Slice]]. Each one gives 4 Melon Slice [[Melon Slice]].","questFarmingFillMelonOneDeliver":"Bring 2,500 Melon Slice [[Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillMelonOneReminder":"{{remaining}} more Melon Slice [[Melon Slice]] to go. Meloncloak Grove is waiting!","questFarmingFillMelonOneCompleted":"Lovely! Take this Pantry Carver. Every Melon [[Melon]] gives you 2 extra slices with it.","questFarmingFillMelonTwoName":"Fill Up My Pantry: More Melon","questFarmingFillMelonTwoDescription":"More melons! 5,000 Melon Slice [[Melon Slice]] this time, and there\'s a banquet blade in it for you.","questFarmingFillMelonTwoCollect":"Collect 5,000 Melon Slice [[Melon Slice]]","questFarmingFillMelonTwoDelivery":"Bring Clatter 5,000 Melon Slice [[Melon Slice]]","questFarmingFillMelonTwoGather":"Harvest ripe Melon [[Melon]] at Meloncloak Grove until you have 5,000 Melon Slice [[Melon Slice]]. Each one gives 4 Melon Slice [[Melon Slice]].","questFarmingFillMelonTwoDeliver":"Bring 5,000 Melon Slice [[Melon Slice]] to Clatter in the kitchen at Hog\'s Gut Inn.","questFarmingFillMelonTwoReminder":"{{remaining}} more Melon Slice [[Melon Slice]] to go. Meloncloak Grove is waiting!","questFarmingFillMelonTwoCompleted":"Five thousand slices! Here\'s the Banquet Carver: 4 extra slices from every Melon [[Melon]]. Napoleon told me, \'A full pantry is a quiet Court, cook.\' I mean to keep it that way.","farmingBaronQuestGreeting":"Ah. You have come about my dinner, I hope.","farmingBaronInventoryFull":"Your pockets are full. Empty them; I do not hand gifts into clutter.","farmingBaronIdleFed":"A splendid feast. For now, I am content.","farmingBaronServeFeast":"At last. The finest meal I have ever eaten. How pleasant it is when things do as they are told. There will be another course, naturally.","farmingGuest1QuestGreeting":"Ah, you. Have you brought my plate?","farmingGuest1InventoryFull":"Your pockets are stuffed! Make room first, would you?","farmingGuest1IdleFed":"Finally, a plate of proper size.","farmingGuest1Cheer":"Bravo! Now that is a feast!","farmingGuest2QuestGreeting":"Darling! Is that for me?","farmingGuest2InventoryFull":"Darling, your bags are bursting. Make some room.","farmingGuest2IdleFed":"Gold on everything. Perfect.","farmingGuest2Cheer":"Divine, darling! Simply divine!","farmingGuest3QuestGreeting":"You again. Is it the finest?","farmingGuest3InventoryFull":"Your inventory is full. Do tidy it first.","farmingGuest3IdleFed":"The finest. I shall order it twice more.","farmingGuest3Cheer":"Acceptable. Very acceptable indeed.","farmingGuest4QuestGreeting":"Is that for me? Napoleon can wait.","farmingGuest4InventoryFull":"Your bags are full. Make room, and be quick about it.","farmingGuest4IdleFed":"I had more than Napoleon. I counted.","farmingGuest4Cheer":"Hooray! I had the biggest helping!","farmingGuest5QuestGreeting":"Oink? Conspicuous Pig noses his empty plate.","farmingGuest5InventoryFull":"Conspicuous Pig snuffles at your bulging pockets. Make room for your reward.","farmingGuest5IdleFed":"Conspicuous Pig lets out a contented snuffle.","farmingGuest5Cheer":"Oink! Oink!","farmingGuest6QuestGreeting":"Food? Is that food?","farmingGuest6InventoryFull":"No room in your bags? Make some, then. Quickly!","farmingGuest6IdleFed":"Is there pudding? There must be pudding.","farmingGuest6Cheer":"More! More! Hooray!","questFarmingCourtCarrotsName":"A Bigger Plate of Carrots","questFarmingCourtCarrotsDescription":"These carrot portions are an insult. Sixty, if you please. Sixty!","questFarmingCourtCarrotsCollect":"Collect 60 Carrot [[Carrot]]","questFarmingCourtCarrotsDelivery":"Bring Lord Snufflesworth 60 Carrot [[Carrot]]","questFarmingCourtCarrotsGather":"Harvest fully grown Carrot [[Carrot]] at Goldenroot Burrow until you have 60 Carrot [[Carrot]].","questFarmingCourtCarrotsDeliver":"Bring 60 Carrot [[Carrot]] to Lord Snufflesworth at the banquet table in Hog\'s Gut Inn.","questFarmingCourtCarrotsReminder":"Only {{remaining}} more Carrot [[Carrot]]? My plate is still embarrassingly empty.","questFarmingCourtCarrotsCompleted":"Sixty carrots. Hmph. A respectable start.","questFarmingCourtWatermelonName":"The Finest Watermelon, Twice","questFarmingCourtWatermelonDescription":"I ordered the finest watermelon. Twice. Bring me 120 Watermelon Slice [[Watermelon Slice]].","questFarmingCourtWatermelonCollect":"Collect 120 Watermelon Slice [[Watermelon Slice]]","questFarmingCourtWatermelonDelivery":"Bring Count Crackling 120 Watermelon Slice [[Watermelon Slice]]","questFarmingCourtWatermelonGather":"Harvest ripe Watermelon [[Watermelon]] at Stagstep Gardens until you have 120 Watermelon Slice [[Watermelon Slice]]. Each one gives 4 Watermelon Slice [[Watermelon Slice]].","questFarmingCourtWatermelonDeliver":"Bring 120 Watermelon Slice [[Watermelon Slice]] to Count Crackling at the banquet table in Hog\'s Gut Inn.","questFarmingCourtWatermelonReminder":"{{remaining}} more Watermelon Slice [[Watermelon Slice]]. I did say twice.","questFarmingCourtWatermelonCompleted":"Adequate. I shall order it again.","questFarmingCourtGoldMelonName":"Golden Garnish","questFarmingCourtGoldMelonDescription":"My plate is dreadfully plain. Fetch me 2 Gold Melon Slice [[Gold Melon Slice]] for garnish, darling.","questFarmingCourtGoldMelonCollect":"Collect 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingCourtGoldMelonDelivery":"Bring Duchess Porcella 2 Gold Melon Slice [[Gold Melon Slice]]","questFarmingCourtGoldMelonGather":"Eat a Melon Slice [[Melon Slice]] at Meloncloak Grove to turn invisible, then slip past the guards and pick up 2 Gold Melon Slice [[Gold Melon Slice]]. Each one is back 5 seconds after you take it.","questFarmingCourtGoldMelonDeliver":"Bring 2 Gold Melon Slice [[Gold Melon Slice]] to Duchess Porcella at the banquet table in Hog\'s Gut Inn.","questFarmingCourtGoldMelonReminder":"{{remaining}} more Gold Melon Slice [[Gold Melon Slice]], darling. Gold goes with everything.","questFarmingCourtGoldMelonCompleted":"Gold! Now it looks like dinner.","questFarmingCourtGoldWatermelonName":"Napoleon\'s Golden Slices","questFarmingCourtGoldWatermelonDescription":"Two Gold Watermelon Slice [[Gold Watermelon Slice]], if you please. The stags keep them for me; they simply don\'t know it yet.","questFarmingCourtGoldWatermelonCollect":"Collect 2 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingCourtGoldWatermelonDelivery":"Bring Napoleon 2 Gold Watermelon Slice [[Gold Watermelon Slice]]","questFarmingCourtGoldWatermelonGather":"Eat a Watermelon Slice [[Watermelon Slice]], then jump up to a Gold Watermelon Stag at Stagstep Gardens and feed it 4 Watermelon Slice [[Watermelon Slice]] for each Gold Watermelon Slice [[Gold Watermelon Slice]], until you have 2.","questFarmingCourtGoldWatermelonDeliver":"Bring 2 Gold Watermelon Slice [[Gold Watermelon Slice]] to Napoleon at the head of the banquet table in Hog\'s Gut Inn.","questFarmingCourtGoldWatermelonReminder":"{{remaining}} more Gold Watermelon Slice [[Gold Watermelon Slice]]. I do not like waiting for what is already mine.","questFarmingCourtGoldWatermelonCompleted":"You are useful. I do remember useful.","questFarmingCourtTrufflesName":"More Truffles Than Napoleon","questFarmingCourtTrufflesDescription":"Napoleon had a Truffle [[Truffle]]. I want two. Truff in Snoutmeadow has them.","questFarmingCourtTrufflesCollect":"Collect 2 Truffle [[Truffle]]","questFarmingCourtTrufflesDelivery":"Bring Prince Porkington 2 Truffle [[Truffle]]","questFarmingCourtTrufflesGather":"Feed the Cows in Snoutmeadow for milk, then trade 4 Cow\'s Milk [[Cow\'s Milk]] with Truff for each Truffle [[Truffle]] until you have 2 Truffle [[Truffle]].","questFarmingCourtTrufflesDeliver":"Bring 2 Truffle [[Truffle]] to Prince Porkington at the banquet table in Hog\'s Gut Inn.","questFarmingCourtTrufflesReminder":"{{remaining}} more Truffle [[Truffle]]. Napoleon must not have more than me.","questFarmingCourtTrufflesCompleted":"Two truffles! Ha! Don\'t tell Napoleon.","questFarmingCourtMilkName":"Milk for Conspicuous Pig","questFarmingCourtMilkDescription":"Conspicuous Pig snuffles at his empty cup. Bring him 40 Cow\'s Milk [[Cow\'s Milk]].","questFarmingCourtMilkCollect":"Collect 40 Cow\'s Milk [[Cow\'s Milk]]","questFarmingCourtMilkDelivery":"Bring Conspicuous Pig 40 Cow\'s Milk [[Cow\'s Milk]]","questFarmingCourtMilkGather":"Feed the Cows in Snoutmeadow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]] until you have 40. Wheat [[Wheat]] grows in the hub\'s fields.","questFarmingCourtMilkDeliver":"Bring 40 Cow\'s Milk [[Cow\'s Milk]] to Conspicuous Pig at the banquet table in Hog\'s Gut Inn.","questFarmingCourtMilkReminder":"Conspicuous Pig noses his cup. He still wants {{remaining}} Cow\'s Milk [[Cow\'s Milk]].","questFarmingCourtMilkCompleted":"Conspicuous Pig drains his cup with a happy snuffle.","questFarmingCourtGoldCarrotsName":"Golden Carrots for the Duke","questFarmingCourtGoldCarrotsDescription":"More! Two Gold Carrot [[Gold Carrot]] from Lady Proudfeet, and quickly.","questFarmingCourtGoldCarrotsCollect":"Collect 2 Gold Carrot [[Gold Carrot]]","questFarmingCourtGoldCarrotsDelivery":"Bring Duke Swillbury 2 Gold Carrot [[Gold Carrot]]","questFarmingCourtGoldCarrotsGather":"Eat a Carrot [[Carrot]] in Goldenroot Burrow to spot Lady Proudfeet through the burrow walls. Knock on her door, go in and trade her 1 Carrot [[Carrot]] for each Gold Carrot [[Gold Carrot]], until you have 2.","questFarmingCourtGoldCarrotsDeliver":"Bring 2 Gold Carrot [[Gold Carrot]] to Duke Swillbury at the banquet table in Hog\'s Gut Inn.","questFarmingCourtGoldCarrotsReminder":"{{remaining}} more Gold Carrot [[Gold Carrot]]. A feast should never end.","questFarmingCourtGoldCarrotsCompleted":"Delicious. Now, what\'s next?","questFarmingCourtToothpicksName":"Toothpicks for His Lordship","questFarmingCourtToothpicksDescription":"A gentleman needs a toothpick after his carrots. Bring me 4 Stick [[Stick]].","questFarmingCourtToothpicksCollect":"Collect 4 Stick [[Stick]]","questFarmingCourtToothpicksDelivery":"Bring Lord Snufflesworth 4 Stick [[Stick]]","questFarmingCourtToothpicksGather":"Chop Maple Log [[Maple Log]] in the hub forest and craft 4 Stick [[Stick]] from planks, or bring 4 Stick [[Stick]] you already have.","questFarmingCourtToothpicksDeliver":"Bring 4 Stick [[Stick]] to Lord Snufflesworth at the banquet table in Hog\'s Gut Inn.","questFarmingCourtToothpicksReminder":"{{remaining}} more Stick [[Stick]], please. Something is stuck in my teeth.","questFarmingCourtToothpicksCompleted":"Splendid. I shall pick my teeth in style.","questFarmingCourtChairPlanksName":"A Chair Fit for a Count","questFarmingCourtChairPlanksDescription":"My chair wobbles. Bring me 8 Maple Wood Planks [[Maple Wood Planks]] to fix it.","questFarmingCourtChairPlanksCollect":"Collect 8 Maple Wood Planks [[Maple Wood Planks]]","questFarmingCourtChairPlanksDelivery":"Bring Count Crackling 8 Maple Wood Planks [[Maple Wood Planks]]","questFarmingCourtChairPlanksGather":"Chop Maple Log [[Maple Log]] in the hub forest and craft 8 Maple Wood Planks [[Maple Wood Planks]], or bring 8 planks you already have.","questFarmingCourtChairPlanksDeliver":"Bring 8 Maple Wood Planks [[Maple Wood Planks]] to Count Crackling at the banquet table in Hog\'s Gut Inn.","questFarmingCourtChairPlanksReminder":"{{remaining}} more Maple Wood Planks [[Maple Wood Planks]]. The wobbling continues.","questFarmingCourtChairPlanksCompleted":"Steady at last. One may now dine with dignity.","questFarmingCourtBowlsName":"Bigger Bowls","questFarmingCourtBowlsDescription":"These bowls are far too small. Bring me 4 Bowl [[Bowl]] so I can eat from four at once.","questFarmingCourtBowlsCollect":"Collect 4 Bowl [[Bowl]]","questFarmingCourtBowlsDelivery":"Bring Duke Swillbury 4 Bowl [[Bowl]]","questFarmingCourtBowlsGather":"Chop Maple Log [[Maple Log]] in the hub forest and craft 4 Bowl [[Bowl]] from planks, or bring 4 Bowl [[Bowl]] you already have.","questFarmingCourtBowlsDeliver":"Bring 4 Bowl [[Bowl]] to Duke Swillbury at the banquet table in Hog\'s Gut Inn.","questFarmingCourtBowlsReminder":"{{remaining}} more Bowl [[Bowl]]. One bowl is never enough.","questFarmingCourtBowlsCompleted":"Four bowls! Now we\'re feasting.","questFarmingCourtWheatName":"A Loaf Bigger Than Napoleon\'s","questFarmingCourtWheatDescription":"I want a loaf bigger than Napoleon\'s. Bring me 30 Wheat [[Wheat]] from Tillie\'s fields in the hub.","questFarmingCourtWheatCollect":"Collect 30 Wheat [[Wheat]]","questFarmingCourtWheatDelivery":"Bring Prince Porkington 30 Wheat [[Wheat]]","questFarmingCourtWheatGather":"Go back to the hub and harvest 30 Wheat [[Wheat]] in Tillie\'s fields.","questFarmingCourtWheatDeliver":"Bring 30 Wheat [[Wheat]] to Prince Porkington at the banquet table in Hog\'s Gut Inn.","questFarmingCourtWheatReminder":"{{remaining}} more Wheat [[Wheat]]. His loaf is still bigger.","questFarmingCourtWheatCompleted":"Now my loaf is the biggest. As it should be.","questFarmingCourtPotatoesName":"Potatoes for Conspicuous Pig","questFarmingCourtPotatoesDescription":"Conspicuous Pig snuffles at his empty plate. Bring him 20 Raw Potato [[Raw Potato]] from Tillie\'s fields in the hub.","questFarmingCourtPotatoesCollect":"Collect 20 Raw Potato [[Raw Potato]]","questFarmingCourtPotatoesDelivery":"Bring Conspicuous Pig 20 Raw Potato [[Raw Potato]]","questFarmingCourtPotatoesGather":"Go back to the hub and harvest 20 Raw Potato [[Raw Potato]] in Tillie\'s fields.","questFarmingCourtPotatoesDeliver":"Bring 20 Raw Potato [[Raw Potato]] to Conspicuous Pig at the banquet table in Hog\'s Gut Inn.","questFarmingCourtPotatoesReminder":"Conspicuous Pig noses his plate. He still wants {{remaining}} Raw Potato [[Raw Potato]].","questFarmingCourtPotatoesCompleted":"Conspicuous Pig munches happily. Oink!","questFarmingCourtFishName":"A Fish for the Duchess","questFarmingCourtFishDescription":"I simply must have a fish, fresh from the water. Catch me one, darling.","questFarmingCourtFishCollect":"Collect 1 fish","questFarmingCourtFishDelivery":"Bring Duchess Porcella 1 fish","questFarmingCourtFishGather":"Catch any fish in the hub\'s water with your rod, or bring a fish you already have. Duchess Porcella takes your commonest fish first.","questFarmingCourtFishDeliver":"Bring 1 fish to Duchess Porcella at the banquet table in Hog\'s Gut Inn.","questFarmingCourtFishReminder":"I\'m still waiting for {{remaining}} fish, darling.","questFarmingCourtFishCompleted":"Fresh fish! I shall have it with gold on top.","glowtideCast":"The glowtide takes your cast!","glowtideFlareRisen":"Your own glowtide bloom rises!","glowtideFlareFaded":"Your glowtide bloom has faded.","glowtideFlareNoWater":"Aim the flare at open water nearby.","glowtideFlareAsleep":"This water is still asleep. Relight its lens first.","glowtideFlareStillGlowing":"Your last bloom is still glowing.","glowtideFlareNotHere":"Glowtide Flares only work in the Lantern Reach.","glowtideFlareNoEmitters":"The water is too busy to glow right now. Try again soon.","glowtideChipInRange":"Glowtide!","glowtideChipLabel":"Glowtide bloom","glowtideBloomLabel":"Glowtide","glowMeterFull":"Your Glow meter is full: your next bite is a rare!","glowMeterReady":"Glow ready!","glowMeterLabel":"Glow meter: {{fill}}/{{capacity}}","returningTideBloomRisen":"The Lamp kept this bloom for you!","fishBiteClick":"A fish is biting! Click to catch it!","fishBiteTap":"A fish is biting! Tap to catch it!","fishReelClick":"A fish is biting! Click repeatedly to reel it in!","fishReelTap":"A fish is biting! Tap repeatedly to reel it in!","fishBiteRareClick":"Something rare is biting! Click to catch it!","fishBiteRareTap":"Something rare is biting! Tap to catch it!","fishReelRareClick":"Something rare is biting! Click repeatedly to reel it in!","fishReelRareTap":"Something rare is biting! Tap repeatedly to reel it in!","fishBiteSpecialClick":"Something special is biting! Click to catch it!","fishBiteSpecialTap":"Something special is biting! Tap to catch it!","fishReelSpecialClick":"Something special is biting! Click repeatedly to reel it in!","fishReelSpecialTap":"Something special is biting! Tap repeatedly to reel it in!","fishBiteHugeClick":"Something huge is biting! Click to catch it!","fishBiteHugeTap":"Something huge is biting! Tap to catch it!","fishReelHugeClick":"Something huge is biting! Click repeatedly to reel it in!","fishReelHugeTap":"Something huge is biting! Tap repeatedly to reel it in!","fishGotAway":"It got away! Cast by the ripples to try again.","wakeFillsGlowMeter":"Fish along a wake to fill your Glow meter faster!","wakeFishedByOther":"Another angler fished along your wake.","splashJarPrompt":"Check your splash jar","splashJarFull":"Your splash jar holds a fish! Put your rod away and tip it before you leave.","splashJarStill":"Relight this island\'s lens to fill this jar.","splashJarLow":"Your jar is nearly empty. Stay nearby to fill it for a fish; other anglers\' catches nearby fill it faster.","splashJarQuarter":"Your jar is about a quarter full.","splashJarHalf":"Your jar is about half full.","splashJarAlmost":"Your jar is nearly full.","splashJarsStopped":"Tip your full jar at {{island}} to fill this one.","splashJarRodHeld":"Put your rod away to tip your full jar.","compassUnvisitedZone":"Unvisited zone","lootCoins":"Coins","maverickInventoryFull":"Whoa, your pack\'s full! Make some room and come back for this.","timbertoothInventoryFull":"Pack\'s full. Clear a space, then I\'ll hand it over.","lorenzoInventoryFull":"A fine prize deserves room in your pack. Return when you\'ve made some.","rubyInventoryFull":"That pack\'s tighter than bedrock! Clear a slot and I\'ll hand this over.","tillieInventoryFull":"Your basket is full, dear. Make a little room and come back.","blubberbeardInventoryFull":"Your pack\'s full, matey. Clear a berth and come back.","watchDogInventoryFull":"Your pack is full. Clear space before I hand over the reward.","miniInventoryFull":"No room in that pack. Clear some, then try me again.","npcRewardPickedUp":"Received: ","currentBenefit":"Current benefit","foragingBenefit":"+{{bonus}}% wood breaking speed.","foragingBenefitChange":"{{before}}% \u2192 {{after}}% wood breaking speed.","combatBenefit":"+{{bonus}}% damage against mobs.","combatBenefitChange":"{{before}}% \u2192 {{after}}% damage against mobs.","miningBenefit":"+{{bonus}}% rock breaking speed.","miningBenefitChange":"{{before}}% \u2192 {{after}}% rock breaking speed.","farmingBenefit":"+{{bonus}}% extra crops.","farmingBenefitChange":"{{before}}% \u2192 {{after}}% extra crops.","fishingBenefit":"{{bonus}}% shorter bite wait.","fishingBenefitChange":"{{before}}% \u2192 {{after}}% shorter bite wait.","explorationBenefit":"+{{bonus}}% movement speed.","explorationBenefitChange":"{{before}}% \u2192 {{after}}% movement speed.","terrainFarmingSource":"Dirt [[Dirt]], Grass Block [[Grass Block]], Sand [[Sand]] and Gravel [[Gravel]]: {{xp}} XP per harvested block.","questCompletedTitle":"Quest complete","questStartedTitle":"New quest","dailyRewardTitle":"Daily Reward","dailyRewardDay":"Day {{day}}","dailyRewardComeBack":"Come back tomorrow for","subquestCompletedTitle":"Step complete","questNextStepTitle":"Next step","questNextQuestTitle":"Next quest: {{quest}}","questExploreTitle":"What\'s next?","questExploreName":"Explore the world","questExploreDescription":"Talk to people you meet to discover new quests.","questCoinRewardSuffix":" (+{{amount}} [[Gold Coin]])","questCrossToHubPlanksDescription":"Gather logs, craft planks, bridge the gap and enter the Hub portal.","questCraftPlanksName":"Craft 12 Maple Wood Planks [[Maple Wood Planks]]","questCraftPlanksDescription":"Craft 12 Maple Wood Planks [[Maple Wood Planks]] from your 3 logs, at the Workbench [[Workbench]] or from your inventory.","questGiveLogsName":"Give Maverick 3 Maple Log [[Maple Log]]","questGiveLogsDescription":"Hand Maverick 3 Maple Log [[Maple Log]] at the edge of your island, and he\'ll bridge the gap for you.","questCrossToHubMaverickDescription":"Chop logs, give them to Maverick to bridge the gap and enter the Hub portal.","questVisitHubMaverickDescription":"Cross Maverick\'s bridge, then step through the portal.","questMeetMastersAlreadyDone":"Met them all already? Now that\'s an adventurer! Here\'s a little something for the trouble.","questGrowWheatSquareName":"Grow 9 Wheat [[Wheat]] in a 3 by 3 Square on Your Island","maverickQuestGreeting":"There you are, adventurer! Come and talk to me.","miniQuestGreeting":"You again. Come on, then. Let\'s talk.","watchDogHallOverview":"You\'re in the dungeon hall. Choose your boss at a dungeon\'s statue, clear its creatures, and defeat the boss. Stay alert\u2014we keep this danger from reaching the Hub.","watchDogQuestGreeting":"Resident. If you have business with me, step up and report.","questNightWatchPotatoesName":"Dig up 2 Raw Potato [[Raw Potato]]","questNightWatchPotatoes":"Dig up 2 Raw Potato [[Raw Potato]] at Tillie\'s Patch, the farm in the hub. Good eyes start with good food.","questFurRunHandInDescription":"Bring the 12 Raw Potato [[Raw Potato]] to Watch Dog at the dungeon portal, and his spare fur is yours in trade.","questDungeonClearanceName":"Cleared for Duty","questDungeonClearanceDescription":"Halt, resident. These dungeons are no place for the untested, and nobody fights in them without my clearance.","questDungeonClearanceDescriptionArmed":"Halt, resident. These dungeons are no place to wander in unarmed, and nobody should fight in them without my clearance.","questDungeonClearanceReportName":"Report to Watch Dog","questDungeonClearanceReport":"Report to me between the hall\'s first two boss statues.","questDungeonClearanceBriefing":"Each statue in this hall seals a dungeon, with a boss waiting at its heart. Skullforge\'s is the Forge Warden, a stone golem that would flatten a new recruit. Once you can hold your own against the Zombies in the Hub\'s Badlands, I\'ll clear you to face it.","questDungeonClearanceBriefingArmed":"Each statue in this hall seals a dungeon, with a boss waiting at its heart. Skullforge\'s is the Forge Warden, a stone golem that flattens careless recruits. You\'re cleared to face it, but not empty-handed. Take my old patrol club. It hits harder than it looks.","questDungeonClearanceTrainName":"Train to Combat Level 3","questDungeonClearanceTrain":"Fight the Zombies in the Hub\'s Badlands until you can hold your own. Skullforge\'s statue opens to you once you can.","questDungeonClearanceBossName":"Defeat the Forge Warden in Skullforge","questDungeonClearanceBoss":"You\'re cleared. Use Skullforge\'s statue in the dungeon hall, fight through to its heart and bring down the Forge Warden.","questDungeonClearanceBossArmed":"You\'re cleared. Take my club to Skullforge\'s statue in the dungeon hall, fight through to its heart and bring down the Forge Warden. Lost the club? I keep a spare.","questDungeonClearanceClubAgain":"Nobody goes into those dungeons empty-handed. Here, take my spare club.","questForagingFirstHandInDescription":"Bring the logs back to me in the Hub. I\'ll check the cuts.","questForagingFirstCollect":"Chop 10 Maple Log [[Maple Log]]","questForagingSecondHandInDescription":"Bring the 20 logs to me in the woods. The Wooden Mapletwin is ready for you.","questForagingSecondCollect":"Chop 20 more Maple Log [[Maple Log]]","questForagingDailyName":"Daily Chop","questForagingDailyErrand":"Everything I need today comes from the maples in my woods. Bring it to me when you\'re done.","questForagingDailyHandIn":"Bring today\'s wood back to me. I\'ll check the cuts.","questForagingDailyReminder":"Still {{remaining}} to go for today\'s work. Keep your cuts careful.","questForagingDailyCompleted":"Clean work, thank you. That\'s today\'s job sorted.","questForagingDailyDone":"That\'s today\'s work done. Come back tomorrow.","questForagingDailyLogs":"Back again? Good. I need 12 Maple Logs [[Maple Log]] for today\'s work. Careful cuts.","questForagingDailyLogsCollect":"Chop 12 Maple Logs [[Maple Log]]","questForagingDailyLogsDelivery":"Bring Timbertooth 12 Maple Logs [[Maple Log]]","questForagingDailyLogPile":"The woodpile\'s low today. Bring me 20 Maple Logs [[Maple Log]], if your arms are up to it.","questForagingDailyLogPileCollect":"Chop 20 Maple Logs [[Maple Log]]","questForagingDailyLogPileDelivery":"Bring Timbertooth 20 Maple Logs [[Maple Log]]","questForagingDailyPlanks":"I\'m mending the shed today. Bring me 32 Maple Wood Planks [[Maple Wood Planks]].","questForagingDailyPlanksCollect":"Make 32 Maple Wood Planks [[Maple Wood Planks]]","questForagingDailyPlanksDelivery":"Bring Timbertooth 32 Maple Wood Planks [[Maple Wood Planks]]","questAncientWoodlandHandInDescription":"Bring the ancient wood to me. Handle it with care.","questAncientWoodlandCollect":"Chop sparkling maples for 16 Ancient Maple Log [[Ancient Maple Log]]","questCombatFirstHandInDescription":"Return and present your spoils to me, duellist. Every hero deserves an audience!","questCombatFirstCollect":"Collect 4 Rotten Flesh [[Rotten Flesh]]","questCombatSecondHandInDescription":"Bring your trophies back to me, and claim the finer blade you\'ve earned!","questCombatSecondCollect":"Collect 8 more Rotten Flesh [[Rotten Flesh]]","questCombatDailyName":"Daily Hunt","questCombatDailyErrand":"Face the Zombies roaming the Badlands and bring me your spoils, duellist!","questCombatDailyHandIn":"Return and present today\'s spoils to me, duellist!","questCombatDailyReminder":"Today\'s hunt needs {{remaining}} more. Chin up, duellist!","questCombatDailyCompleted":"Splendid work, duellist! Here\'s your purse for today\'s hunt.","questCombatDailyDone":"Today\'s hunt is done, brave duellist! Return tomorrow for another.","questCombatDailyHunt":"A new day, a new hunt! Bring me 6 Rotten Flesh [[Rotten Flesh]] from the Badlands Zombies.","questCombatDailyHuntCollect":"Collect 6 Rotten Flesh [[Rotten Flesh]]","questCombatDailyHuntDelivery":"Bring Lorenzo 6 Rotten Flesh [[Rotten Flesh]]","questCombatDailyGrandHunt":"A grand hunt today, duellist! Bring me 10 Rotten Flesh [[Rotten Flesh]] from the Badlands Zombies.","questCombatDailyGrandHuntCollect":"Collect 10 Rotten Flesh [[Rotten Flesh]]","questCombatDailyGrandHuntDelivery":"Bring Lorenzo 10 Rotten Flesh [[Rotten Flesh]]","questCombatDoubleStrikeCompleted":"Bravo! Thank you for thinning their ranks. Take my Duelling Sword. Land ten good strikes, then the next hits twice as hard!","lorenzoDoubleStrikeReady":"Double strike ready!","lorenzoSwordDoubleStrike":"Double strike!","questMiningFirstHandInDescription":"Haul that Coal [[Coal]] back to me, friend. Let\'s see what the rock gave up!","questMiningFirstCollect":"Mine 10 Coal [[Coal]]","questMiningSecondHandInDescription":"Bring the whole haul back to me, and that better pickaxe is yours!","questMiningSecondCollect":"Mine 20 more Coal [[Coal]]","questMiningDailyName":"Daily Haul","questMiningDailyErrand":"Mine it here in Ruby\'s Rockpile and haul it back to me, friend!","questMiningDailyHandIn":"Haul today\'s ore back to me, friend!","questMiningDailyReminder":"Another {{remaining}} and today\'s haul is done, friend. Don\'t let the rocks win!","questMiningDailyCompleted":"Lovely haul, thank you! Here\'s your share for today.","questMiningDailyDone":"That\'s today\'s haul in, friend! The rocks will keep till tomorrow.","questMiningDailyCoal":"Morning, friend! The forge is hungry. Bring me 10 Coal [[Coal]].","questMiningDailyCoalCollect":"Mine 10 Coal [[Coal]]","questMiningDailyCoalDelivery":"Bring Ruby 10 Coal [[Coal]]","questMiningDailyIron":"I\'ve a hankering for iron today. Bring me 4 Raw Iron [[Raw Iron]] from the Iron Ore [[Iron Ore]] here, friend!","questMiningDailyIronCollect":"Mine 4 Raw Iron [[Raw Iron]] from Iron Ore [[Iron Ore]]","questMiningDailyIronDelivery":"Bring Ruby 4 Raw Iron [[Raw Iron]]","questMiningDailyOre":"Bring me 8 Coal [[Coal]] or Raw Iron [[Raw Iron]] today, friend. Any mix you like!","questMiningDailyOreCollect":"Mine 8 Coal [[Coal]] or Raw Iron [[Raw Iron]]","questMiningDailyOreDelivery":"Bring Ruby 8 Coal [[Coal]] or Raw Iron [[Raw Iron]]","questCompressionCompressedName":"Squeezing Rocks","questCompressionCompressedDescription":"I\'ve a daft idea: squash stone until it squeaks. Bring me 1 Compressed Messy Stone [[Compressed Messy Stone]] and we\'ll see if it works.","questCompressionCompressedGatherName":"Collect 9 Messy Stone [[Messy Stone]]","questCompressionCompressedGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 9 Messy Stone [[Messy Stone]].","questCompressionCompressedCraftName":"Craft 1 Compressed Messy Stone [[Compressed Messy Stone]]","questCompressionCompressedCraft":"Squash 9 Messy Stone [[Messy Stone]] into 1 Compressed Messy Stone [[Compressed Messy Stone]]. You can do it right from your inventory!","questCompressionCompressedDeliver":"Bring your Compressed Messy Stone [[Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionCompressedReminder":"{{remaining}} Compressed Messy Stone [[Compressed Messy Stone]] and we\'re away. The rock is losing, friend!","questCompressionCompressedDelivery":"Bring Ruby 1 Compressed Messy Stone [[Compressed Messy Stone]]","questCompressionCompressedCompleted":"Ha, heavier than it looks! It works, friend. Take these Iron Bar [[Iron Bar]]. Now, don\'t run off: I\'ve had worrying news from home.","questCompressionExtraName":"Double The Squeeze","questCompressionExtraDescription":"When the mine can spare you, let\'s squeeze harder: bring me 1 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]].","questCompressionExtraGatherName":"Collect 81 Messy Stone [[Messy Stone]]","questCompressionExtraGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 81 Messy Stone [[Messy Stone]]. Squashed stone counts too, so squash as you go!","questCompressionExtraCraftName":"Craft 1 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]]","questCompressionExtraCraft":"Squash 9 Messy Stone [[Messy Stone]] into each Compressed Messy Stone [[Compressed Messy Stone]], then squash 9 of those into 1 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]]. You can do it right from your inventory!","questCompressionExtraDeliver":"Bring your Extra Compressed Messy Stone [[Extra Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionExtraReminder":"Still {{remaining}} Extra Compressed Messy Stone [[Extra Compressed Messy Stone]] to go. Stubborn rock? Be more stubborn!","questCompressionExtraDelivery":"Bring Ruby 1 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]]","questCompressionExtraCompleted":"Grand! That\'s a whole heap of stone in one little block. Have these Iron Bar [[Iron Bar]]. I\'ve something shiny in mind for the next squeeze.","questCompressionSuperName":"Compression Obsession","questCompressionSuperDescription":"Let\'s squeeze harder still. Bring me 1 Super Compressed Messy Stone [[Super Compressed Messy Stone]]. That\'s 729 Messy Stone [[Messy Stone]] squashed small, a proper dig this time, but there\'s a special pickaxe in it for you. Show that rock who\'s stubborn!","questCompressionSuperGatherName":"Collect 729 Messy Stone [[Messy Stone]]","questCompressionSuperGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 729 Messy Stone [[Messy Stone]]. Squashed stone counts too, so squash as you go!","questCompressionSuperCraftName":"Craft 1 Super Compressed Messy Stone [[Super Compressed Messy Stone]]","questCompressionSuperCraft":"Squash 9 Extra Compressed Messy Stone [[Extra Compressed Messy Stone]] into 1 Super Compressed Messy Stone [[Super Compressed Messy Stone]].","questCompressionSuperDeliver":"Bring your Super Compressed Messy Stone [[Super Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionSuperReminder":"Still {{remaining}} Super Compressed Messy Stone [[Super Compressed Messy Stone]] short. The stone isn\'t going anywhere.","questCompressionSuperDelivery":"Bring Ruby 1 Super Compressed Messy Stone [[Super Compressed Messy Stone]]","questCompressionSuperCompleted":"Would you look at that! Thanks, friend. Take this Fool\'s Gold Pickaxe: the gold\'s fake, but it smashes stone quick, and now and then an ore coughs up a bonus. Squeeze harder next time and I\'ve a pickaxe that chases whole veins.","questCompressionHyperName":"Under Pressure","questCompressionHyperDescription":"Now we\'re getting serious. Bring me 1 Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]]. That\'s a mountain of stone, so keep that Fool\'s Gold Pickaxe swinging!","questCompressionHyperGatherName":"Collect 6,561 Messy Stone [[Messy Stone]]","questCompressionHyperGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 6,561 Messy Stone [[Messy Stone]]. Squashed stone counts too, so squash as you go!","questCompressionHyperCraftName":"Craft 1 Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]]","questCompressionHyperCraft":"Squash 9 Super Compressed Messy Stone [[Super Compressed Messy Stone]] into 1 Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]].","questCompressionHyperDeliver":"Bring your Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionHyperReminder":"{{remaining}} Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]] still to bring me. Keep at it, friend. That rock is starting to sweat!","questCompressionHyperDelivery":"Bring Ruby 1 Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]]","questCompressionHyperCompleted":"Ha! Heavy as a hill and twice as stubborn, and you beat it anyway. Take this Vein Chaser Pickaxe, friend. Break one stone here in the hub and the stone touching it comes tumbling out too, and so do matching ores!","questCompressionUltraName":"Ultra Crush","questCompressionUltraDescription":"You\'ve got arms like a dwarf now! Bring me 1 Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]]. It\'s a huge pile of stone, so let that Vein Chaser Pickaxe tear through it. I know you can do it.","questCompressionUltraGatherName":"Collect 59,049 Messy Stone [[Messy Stone]]","questCompressionUltraGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 59,049 Messy Stone [[Messy Stone]]. Squashed stone counts too, so squash as you go!","questCompressionUltraCraftName":"Craft 1 Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]]","questCompressionUltraCraft":"Squash 9 Hyper Compressed Messy Stone [[Hyper Compressed Messy Stone]] into 1 Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]].","questCompressionUltraDeliver":"Bring your Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionUltraReminder":"Still {{remaining}} Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]] to bring me. Carry it carefully, friend. It\'s heavier than a hill!","questCompressionUltraDelivery":"Bring Ruby 1 Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]]","questCompressionUltraCompleted":"Well, I never! I\'ve mined for years and never held one of these. Take this Compactor Pickaxe, friend. Stone [[Stone]] you dig here in the hub comes out already squashed, and now and then twice over!","questCompressionMegaName":"Mega Squash","questCompressionMegaDescription":"Right, the big one: 1 Mega Compressed Messy Stone [[Mega Compressed Messy Stone]]. Only the most stubborn miner could make it. Lucky for me, that\'s you! Keep that Compactor Pickaxe swinging.","questCompressionMegaGatherName":"Collect 531,441 Messy Stone [[Messy Stone]]","questCompressionMegaGather":"Mine Stone [[Stone]] at Ruby\'s Rockpile until you have 531,441 Messy Stone [[Messy Stone]]. Squashed stone counts too, so squash as you go!","questCompressionMegaCraftName":"Craft 1 Mega Compressed Messy Stone [[Mega Compressed Messy Stone]]","questCompressionMegaCraft":"Squash 9 Ultra Compressed Messy Stone [[Ultra Compressed Messy Stone]] into 1 Mega Compressed Messy Stone [[Mega Compressed Messy Stone]].","questCompressionMegaDeliver":"Bring your Mega Compressed Messy Stone [[Mega Compressed Messy Stone]] to Ruby at Ruby\'s Rockpile.","questCompressionMegaReminder":"{{remaining}} Mega Compressed Messy Stone [[Mega Compressed Messy Stone]] and you\'ve done it. Don\'t let the rock win now!","questCompressionMegaDelivery":"Bring Ruby 1 Mega Compressed Messy Stone [[Mega Compressed Messy Stone]]","questCompressionMegaCompleted":"You did it! I\'ve never held stone squashed this tight, and you made it. Stubborn rock? You were more stubborn! You\'ve earned my own prized pickaxe, friend. It breaks whole chunks of stone and ore at once, and some of that stone comes out squashed. Look after it for me!","questFarmingFirstHandInDescription":"Bring the Wheat [[Wheat]] back to me when you\'re ready, dear. There\'s no rush.","questFarmingFirstCollect":"Harvest 12 Wheat [[Wheat]]","questFarmingSecondHandInDescription":"Bring the Raw Potato [[Raw Potato]] to me, dear. Your field hoe is waiting.","questFarmingSecondCollect":"Harvest 24 Raw Potato [[Raw Potato]]","questFarmingDailyName":"Daily Harvest","questFarmingDailyErrand":"Harvest them in my patch here in the hub, then bring them to me when you\'re ready, dear.","questFarmingDailyHandIn":"Bring today\'s harvest to me when you\'re ready, dear.","questFarmingDailyReminder":"Just {{remaining}} more for today\'s harvest, dear. There\'s no hurry.","questFarmingDailyCompleted":"Thank you, dear. A lovely harvest. Here\'s a little something for your help.","questFarmingDailyDone":"That\'s today\'s harvest in, dear. Come and see me again tomorrow.","questFarmingDailyWheat":"Good to see you, dear. Could you bring me 16 Wheat [[Wheat]] today?","questFarmingDailyWheatCollect":"Harvest 16 Wheat [[Wheat]]","questFarmingDailyWheatDelivery":"Bring Tillie 16 Wheat [[Wheat]]","questFarmingDailyPotatoes":"I\'m making a stew today, dear. Could you bring me 12 Raw Potatoes [[Raw Potato]]?","questFarmingDailyPotatoesCollect":"Harvest 12 Raw Potatoes [[Raw Potato]]","questFarmingDailyPotatoesDelivery":"Bring Tillie 12 Raw Potatoes [[Raw Potato]]","questFarmingDailyCrops":"Bring me 16 Wheat [[Wheat]] or Raw Potatoes [[Raw Potato]] today, dear. A mix is fine.","questFarmingDailyCropsCollect":"Harvest 16 Wheat [[Wheat]] or Raw Potatoes [[Raw Potato]]","questFarmingDailyCropsDelivery":"Bring Tillie 16 Wheat [[Wheat]] or Raw Potatoes [[Raw Potato]]","questGroundworkName":"Groundwork","questGroundworkDescription":"I\'d like to mend the edges of my patch, dear. Take this Stone Spade [[Stone Spade]] and gather 10 Grass Block [[Grass Block]] from the ground around my crops.","questGroundworkGrassCollect":"Gather 10 Grass Block [[Grass Block]]","questGroundworkGrassDescription":"Dig up 10 Grass Block [[Grass Block]] around Tillie\'s Patch here in the hub, dear. The bare soil they leave will grow back into grass in a few moments.","questGroundworkGrassDelivery":"Bring Tillie 10 Grass Block [[Grass Block]]","questGroundworkGrassHandIn":"Bring your 10 Grass Block [[Grass Block]] back to me at Tillie\'s Patch, dear.","questGroundworkGrassReminder":"Just {{remaining}} more Grass Block [[Grass Block]] from around my patch, dear.","questGroundworkGrassTurnIn":"Those will make a lovely green edge. Now gather 20 Dirt [[Dirt]] from the bare ground beside me, dear, so I can fill the low spots.","questGroundworkDirtCollect":"Gather 20 Dirt [[Dirt]]","questGroundworkDirtDescription":"Dig up 20 Dirt [[Dirt]] from the bare ground beside me at Tillie\'s Patch in the hub. Leave the rough ground to settle, dear; fresh Dirt [[Dirt]] will return in a few moments.","questGroundworkDirtDelivery":"Bring Tillie 20 Dirt [[Dirt]]","questGroundworkDirtHandIn":"Bring your 20 Dirt [[Dirt]] back to me at Tillie\'s Patch, dear.","questGroundworkDirtReminder":"I still need {{remaining}} more Dirt [[Dirt]] from the bare ground beside me, dear.","questGroundworkCompleted":"Thank you, dear. That will give my patch a little room to grow. Keep the spade for your own garden.","miningGoblinGreeting":"Oi, pal! Come to gawp at my beauties? Gawping\'s free. Riding ain\'t.","miningGoblinIdle":"A deal\'s a deal, pal. My beauties are yours to ride, as often as you like.","miningGoblinNotYet":"Oi, pal! Old Crag says who works in his mine, and he hasn\'t said you. Get his say-so at the mine door, then come and talk business.","miningGoblinInventoryFull":"Your pockets are stuffed, pal! Make some room before I pay you.","questMiningCannonsName":"Over the Gap","questMiningCannonsDescription":"When that meteor hit, this bridge dropped right into the lava, pal. Now all that lovely Moonstone Ore [[Moonstone Ore]] is stuck on the far side. Lucky for you, I\'ve set up two cannons, one on each side of the gap! My beauties need powder, though. Fetch me 20 Coal [[Coal]].","questMiningCannonsCoalCollect":"Gather 20 Coal [[Coal]]","questMiningCannonsCoal":"Mine 20 Coal [[Coal]] for me at Ruby\'s Rockpile in the hub, or by the entrance to this mine, pal.","questMiningCannonsCoalDelivery":"Bring Grubnik 20 Coal [[Coal]]","questMiningCannonsCoalHandIn":"Bring your 20 Coal [[Coal]] to me by the broken bridge, pal.","questMiningCannonsCoalReminder":"{{remaining}} more Coal [[Coal]], pal. No powder, no boom!","questMiningCannonsCoalTurnIn":"That\'s my powder sorted! Now for my fee. Cannons don\'t fire for free, pal, and I only take gold. Go and mine me 50 Raw Gold [[Raw Gold]] in the Gilded Gallery.","questMiningCannonsGoldName":"Mine 50 Raw Gold [[Raw Gold]]","questMiningCannonsGold":"Break Gold Ore [[Gold Ore]] in the Gilded Gallery, high up in this mine, until you\'ve got 50 Raw Gold [[Raw Gold]], pal. Any Gold Bars [[Gold Bar]] you already have count too.","questMiningCannonsGoldReminder":"{{remaining}} more Raw Gold [[Raw Gold]], pal. I can almost smell it!","questMiningCannonsSmeltName":"Smelt 50 Gold Bars [[Gold Bar]]","questMiningCannonsSmelt":"Smelt your Raw Gold [[Raw Gold]] into 50 Gold Bars [[Gold Bar]] with 50 Coal [[Coal]] in a Furnace [[Furnace]]. There are a few about this mine. I only take my gold shiny, pal!","questMiningCannonsBarsDelivery":"Bring Grubnik 50 Gold Bars [[Gold Bar]]","questMiningCannonsBarsHandIn":"Bring the 50 Gold Bars [[Gold Bar]] to me by the broken bridge, pal. No spending them on the way!","questMiningCannonsBarsReminder":"{{remaining}} more Gold Bars [[Gold Bar]], pal. A deal\'s a deal!","questMiningCannonsCompleted":"Ooh, look at them gleam! Paid in full, pal, and a deal\'s a deal. My beauties are yours. Climb into either cannon and it\'ll fling you clean over the lava, there and back, as often as you like.","miningCannonName":"Grubnik\'s Cannon","miningCannonPrompt":"Climb in","miningCannonLocked":"Pay Grubnik his fee to ride his cannons.","miningCannonNotYet":"Talk to Elder Crag at the mine door, then ask Grubnik about his cannons.","questFlashFreezePotatoes":"Dig up 12 Raw Potato [[Raw Potato]]","questFlashFreezePotatoesDescription":"Dig up 12 Raw Potato [[Raw Potato]] in my patch, dear, and take them to Watch Dog at the dungeon portal. He\'ll trade his spare Fur [[Fur]] for them.","questFlashFreezePotatoesReminder":"Just {{remaining}} more Raw Potato [[Raw Potato]], dear, then take them to Watch Dog.","questFlashFreezeFurHandInDescription":"Bring the Fur [[Fur]] back to me, dear, and I\'ll start stitching. If you lose it, come and see me; Watch Dog left me a little spare.","questFlashFreezeIronCollect":"Smelt 3 Iron Bar [[Iron Bar]]","questFlashFreezeIronHandInDescription":"Bring me the Iron Bar [[Iron Bar]], dear, and I\'ll finish your chestplate.","questFlashFreezeWearCoat":"Put the Worn Fur Chestplate on first, dear. Frosty Wheat [[Wheat]] only counts while you wear it.","questFishingFirstHandInDescription":"Bring your catch back to me, matey.","questFishingFirstCollect":"Catch 4 fish","questFishingSecondHandInDescription":"Bring your catch to me, matey, and the sturdier rod is yours.","questFishingSecondCollect":"Catch 8 more fish","questFishingDailyName":"Daily Catch","questFishingDailyErrand":"Cast into the water by my shack, then bring the catch back to me.","questFishingDailyHandIn":"Bring today\'s catch back to me, matey.","questFishingDailyReminder":"Just {{remaining}} more for today\'s catch, matey.","questFishingDailyCompleted":"That\'s a fine catch, matey. Here\'s a little something for your trouble.","questFishingDailyDone":"That\'s today\'s catch landed, matey. The fish\'ll be biting again tomorrow.","questFishingDailyAny":"Back for more, matey? Bring me 4 fish today. Any kind will do.","questFishingDailyAnyCollect":"Catch 4 fish","questFishingDailyAnyDelivery":"Bring Blubberbeard 4 fish","questFishingDailyWheatfish":"I\'ve a craving for Wheatfish [[Wheatfish]] today, matey. Catch me one?","questFishingDailyWheatfishCollect":"Catch a Wheatfish [[Wheatfish]]","questFishingDailyWheatfishDelivery":"Bring Blubberbeard a Wheatfish [[Wheatfish]]","questFishingDailyDarter":"Today I\'m after a Darter [[Darter]], matey. Quick little thing. Catch me one?","questFishingDailyDarterCollect":"Catch a Darter [[Darter]]","questFishingDailyDarterDelivery":"Bring Blubberbeard a Darter [[Darter]]","questFishingDailySunsetMinnow":"I fancy a Sunset Minnow [[Sunset Minnow]] for supper. Catch me one, matey?","questFishingDailySunsetMinnowCollect":"Catch a Sunset Minnow [[Sunset Minnow]]","questFishingDailySunsetMinnowDelivery":"Bring Blubberbeard a Sunset Minnow [[Sunset Minnow]]","questFishingDailyNoWheatfish":"Bring me 3 fish today, matey. Anything but Wheatfish [[Wheatfish]]. I\'ve had my fill of those.","questFishingDailyNoWheatfishCollect":"Catch 3 fish other than Wheatfish [[Wheatfish]]","questFishingDailyNoWheatfishDelivery":"Bring Blubberbeard 3 fish other than Wheatfish [[Wheatfish]]","questFishingDailyNoDarter":"Bring me 3 fish today, matey. No Darters [[Darter]], mind. Too bony by half.","questFishingDailyNoDarterCollect":"Catch 3 fish other than Darters [[Darter]]","questFishingDailyNoDarterDelivery":"Bring Blubberbeard 3 fish other than Darters [[Darter]]","questFirstKnotName":"The First Knot","questFirstKnotDescription":"Every angler learns their first fish by heart. Catch a Wheatfish [[Wheatfish]], a Sunset Minnow [[Sunset Minnow]], a Red Strongfish [[Red Strongfish]] and a Boomerang Fish [[Boomerang Fish]] in any water here in the hub, matey.","questKnotHandIn":"Thank you, matey! Straight into my bucket.","questFirstKnotWheatfishDescription":"Catch or bring a Wheatfish [[Wheatfish]]. The commonest bite in these waters, and the first worth knowing.","questFirstKnotSunsetMinnowDescription":"Catch or bring a Sunset Minnow [[Sunset Minnow]]. Small and quick, and coloured like the evening sky.","questFirstKnotRedStrongfishDescription":"Catch or bring a Red Strongfish [[Red Strongfish]]. It pulls hard, so hold your line firm.","questFirstKnotBoomerangFishDescription":"Catch or bring a Boomerang Fish [[Boomerang Fish]]. Odd-shaped thing, and the shyest of these four, so keep casting, matey.","questFirstKnotReportDescription":"Got all four? Come back and see old Blubberbeard.","questFirstKnotCompleted":"All four fish, and your first knot tied. Thank you, matey. Take this Knotted Rod. Now and then it brings up two fish at once.","questFirstKnotWheatfish":"Catch or bring a Wheatfish [[Wheatfish]]","questFirstKnotSunsetMinnow":"Catch or bring a Sunset Minnow [[Sunset Minnow]]","questFirstKnotRedStrongfish":"Catch or bring a Red Strongfish [[Red Strongfish]]","questFirstKnotBoomerangFish":"Catch or bring a Boomerang Fish [[Boomerang Fish]]","questKnotReport":"Report back to Blubberbeard","questBowlineName":"The Bowline","questBowlineDescription":"You have the feel of the line now, matey. Next: a Darter [[Darter]], a Root Flounder [[Root Flounder]], a Greenfin Loach [[Greenfin Loach]], a Green Strongfish [[Green Strongfish]] and a shy Seahorse [[Seahorse]]. Cast in any water here in the hub.","questBowlineDarterDescription":"Catch or bring a Darter [[Darter]]. Quick as an arrow, but it bites often.","questBowlineRootFlounderDescription":"Catch or bring a Root Flounder [[Root Flounder]]. Flat as a plank and brown as an old root.","questBowlineGreenfinLoachDescription":"Catch or bring a Greenfin Loach [[Greenfin Loach]]. Slippery, so reel it in quickly.","questBowlineGreenStrongfishDescription":"Catch or bring a Green Strongfish [[Green Strongfish]]. Cousin to the Red, and it puts up a real fight.","questBowlineSeahorseDescription":"Catch or bring a Seahorse [[Seahorse]]. The shyest bite yet, so be patient, matey.","questBowlineReportDescription":"Got all five? Come back and see old Blubberbeard.","questBowlineCompleted":"Five more fish, and a fine Bowline tied. Thank you, matey. Take this Bowline Rod. Fish bite on it sooner, and it brings up two at once more often.","questBowlineDarter":"Catch or bring a Darter [[Darter]]","questBowlineRootFlounder":"Catch or bring a Root Flounder [[Root Flounder]]","questBowlineGreenfinLoach":"Catch or bring a Greenfin Loach [[Greenfin Loach]]","questBowlineGreenStrongfish":"Catch or bring a Green Strongfish [[Green Strongfish]]","questBowlineSeahorse":"Catch or bring a Seahorse [[Seahorse]]","questAnchorBendName":"The Anchor Bend","questAnchorBendDescription":"Now for some stronger fish, matey, and shyer ones too, so settle in for a longer wait: a Spined Stickleback [[Spined Stickleback]], a Moon Strongfish [[Moon Strongfish]], a Boulder Bass [[Boulder Bass]] and a Grass Snapper [[Grass Snapper]]. Cast in any water here in the hub.","questAnchorBendSpinedSticklebackDescription":"Catch or bring a Spined Stickleback [[Spined Stickleback]]. Prickly little thing, so hold on tight.","questAnchorBendMoonStrongfishDescription":"Catch or bring a Moon Strongfish [[Moon Strongfish]]. Pale as the moon, and strong as its cousins.","questAnchorBendBoulderBassDescription":"Catch or bring a Boulder Bass [[Boulder Bass]]. Heavy as a rock, so pull with all you have.","questAnchorBendGrassSnapperDescription":"Catch or bring a Grass Snapper [[Grass Snapper]]. It snaps quickly, so be ready.","questAnchorBendReportDescription":"Got all four? Come back and see old Blubberbeard.","questAnchorBendCompleted":"Four strong fish, and the Anchor Bend tied. Thank you, matey. Take this Anchor Rod. Fish bite on it a touch sooner, and rare fish bite on it far more often.","questAnchorBendSpinedStickleback":"Catch or bring a Spined Stickleback [[Spined Stickleback]]","questAnchorBendMoonStrongfish":"Catch or bring a Moon Strongfish [[Moon Strongfish]]","questAnchorBendBoulderBass":"Catch or bring a Boulder Bass [[Boulder Bass]]","questAnchorBendGrassSnapper":"Catch or bring a Grass Snapper [[Grass Snapper]]","questFishermansKnotName":"The Fisherman\'s Knot","questFishermansKnotDescription":"In all my years I\'ve seen a Crystalized Wheatfish [[Crystalized Wheatfish]] and a Moonstone Pupfish [[Moonstone Pupfish]] only a handful of times. Catch me one of each, matey.","questFishermansKnotCrystalizedWheatfishDescription":"Catch or bring a Crystalized Wheatfish [[Crystalized Wheatfish]]. It can slip off the hook, so hold on tight.","questFishermansKnotMoonstonePupfishDescription":"Catch or bring a Moonstone Pupfish [[Moonstone Pupfish]], the rarest fish in these waters. Be quick when it bites.","questFishermansKnotReportDescription":"Got them both? Come back and see old Blubberbeard.","questFishermansKnotCompleted":"Both of them! Few anglers ever see those, matey. Thank you. Take this Fisherman\'s Rod. Fish bite on it quicker than on any rod I\'ve given you, one catch in four brings up a second fish, and rare fish bite on it just as often as on your Anchor Rod.","questFishermansKnotCrystalizedWheatfish":"Catch or bring a Crystalized Wheatfish [[Crystalized Wheatfish]]","questFishermansKnotMoonstonePupfish":"Catch or bring a Moonstone Pupfish [[Moonstone Pupfish]]","woodyQuestGreeting":"You\'re back. Come and talk when you\'re ready.","catnissQuestGreeting":"Ah, my favourite challenger returns! Come, let us talk.","digoryQuestGreeting":"There you are, friend! Come and have a word.","gillQuestGreeting":"Hello again, dear. Come and have a chat when you\'re ready.","blubberbeardQuestGreeting":"Ahoy, matey! Come and have a word with old Blubberbeard.","grimbaldQuestGreeting":"You. Human. Over here.","grimbaldInventoryFull":"Your pack\'s full. Make room, then talk to me.","questTroubleBelowName":"Trouble Below","questTroubleBelowDescription":"Meteors fall on Cragrock Mines all the time, but a big one has just struck. My mum Sapphire lives there, and they need every pair of hands. The old portal at the back of my Rockpile has a Portal Guardian charging {{toll}} [[Gold Coin]] a head. Go and see Up Dog at the hub\'s Market first; he\'ll help you sell your way there.","questTroubleBelowLearnedDescription":"Meteors fall on Cragrock Mines all the time, but a big one has just struck. My mum Sapphire lives there, and they need every pair of hands. The old portal at the back of my Rockpile has a Portal Guardian charging {{toll}} [[Gold Coin]] a head. I can smell Up Dog on you from here, so you know the Market. Sell what you can spare and pay him!","questTroubleBelowFreeDescription":"Meteors fall on Cragrock Mines all the time, but a big one has just struck. My mum Sapphire lives there, and they need every pair of hands. The Portal Guardian at the back of my Rockpile will let you through the old portal. Go on, they\'re waiting!","questTroubleBelowMarket":"Visit Up Dog at the Market in the hub","questTroubleBelowMarketDescription":"Visit Up Dog at the hub\'s Market. He\'ll show you how to sell spare ore for [[Gold Coin]] towards the portal toll.","questTroubleBelowMarketLearned":"You smell like Up Dog, friend, so you\'ve found the Market already. Sell what you can spare there, then pay the Portal Guardian his {{toll}} [[Gold Coin]].","questTroubleBelowPortal":"Use the cyan portal to Cragrock Mines","questTroubleBelowPortalDescription":"Toll paid! Step through the cyan portal at the back of my Rockpile to reach Cragrock Mines.","questTroubleBelowFreePortalDescription":"Step through the cyan portal at the back of my Rockpile to reach Cragrock Mines.","questTroubleBelowGrimbald":"Speak to Elder Crag at the mine entrance","questTroubleBelowGrimbaldDescription":"Find Elder Crag by the mine entrance and tell him I sent you. Don\'t take his grumbling to heart!","questTroubleBelowMeeting":"Ruby sent me a human? Hmph. I asked for help, not sightseers. That big meteor took half our tunnels and most of our nerve, so you\'ll have to do.","questIntoTheInfernosName":"Into the Wild Infernos","questIntoTheInfernosDescription":"You\'ve earned this, duellist. Past the old frame at the far end of The Badlands lie the Wild Infernos, the desert where Mini and I grew up. Its Portal Guardian charges {{toll}} [[Gold Coin]] a head, so see Up Dog at the hub\'s Market first. He\'ll help you sell your way there.","questIntoTheInfernosLearnedDescription":"You\'ve earned this, duellist. Past the old frame at the far end of The Badlands lie the Wild Infernos, the desert where Mini and I grew up. Its Portal Guardian charges {{toll}} [[Gold Coin]] a head, and you know the Market already. Sell your spoils and pay him!","questIntoTheInfernosFreeDescription":"You\'ve earned this, duellist. Past the old frame at the far end of The Badlands lie the Wild Infernos, the desert where Mini and I grew up. Its Portal Guardian will let you through. Go on, the desert awaits!","questIntoTheInfernosMarket":"Visit Up Dog at the Market in the hub","questIntoTheInfernosMarketDescription":"Visit Up Dog at the hub\'s Market. He\'ll show you how to sell your spoils for [[Gold Coin]] towards the portal toll.","questIntoTheInfernosMarketLearned":"You\'ve met Up Dog already, so you know the Market. Sell what you can spare there, then pay the Portal Guardian his {{toll}} [[Gold Coin]].","questIntoTheInfernosPortal":"Use the red portal to the Wild Infernos","questIntoTheInfernosPortalDescription":"Toll paid! Step through the red portal at the far end of The Badlands to reach the Wild Infernos.","questIntoTheInfernosFreePortalDescription":"Step through the red portal at the far end of The Badlands to reach the Wild Infernos.","questIntoTheInfernosAshhorn":"Speak to Elder Ashborn in the outpost","questIntoTheInfernosAshhornDescription":"Find Elder Ashborn in Emberwatch Outpost, beside the portal, and tell him I sent you. He taught Mini and me everything we know, so mind your manners!","questIntoTheInfernosMeeting":"Lorenzo\'s student? Then you are welcome here, traveller. Humans and minotaurs share this outpost, the only safe ground for miles. The desert beyond our walls is cruel, but its fire is sacred. Walk it with respect.","questIntoTheReachName":"Into the Lantern Reach","questIntoTheReachDescription":"You\'ve a real angler\'s hands now, matey. Past the grey portal at the end of my path lies the Lantern Reach, where I grew up. Its great lighthouse went dark years ago, and I\'ve never been back. Its Portal Guardian charges {{toll}} [[Gold Coin]] a head, so see Up Dog at the hub\'s Market first. He\'ll help you sell your way there.","questIntoTheReachLearnedDescription":"You\'ve a real angler\'s hands now, matey. Past the grey portal at the end of my path lies the Lantern Reach, where I grew up. Its great lighthouse went dark years ago, and I\'ve never been back. Its Portal Guardian charges {{toll}} [[Gold Coin]] a head, and you know the Market already. Sell what you can spare and pay him!","questIntoTheReachFreeDescription":"You\'ve a real angler\'s hands now, matey. Past the grey portal at the end of my path lies the Lantern Reach, where I grew up. Its great lighthouse went dark years ago, and I\'ve never been back. The Portal Guardian will let you through. Go and see it for me.","questIntoTheReachMarket":"Visit Up Dog at the Market in the hub","questIntoTheReachMarketDescription":"Visit Up Dog at the hub\'s Market. He\'ll show you how to sell spare resources for [[Gold Coin]] towards the portal toll.","questIntoTheReachMarketLearned":"You\'ve met Up Dog already, so you know the Market. Sell what you can spare there, then pay the Portal Guardian his {{toll}} [[Gold Coin]].","questIntoTheReachPortal":"Use the blue portal to the Lantern Reach","questIntoTheReachPortalDescription":"Toll paid! Step through the blue portal at the west end of my path to reach the Lantern Reach.","questIntoTheReachFreePortalDescription":"Step through the blue portal at the west end of my path to reach the Lantern Reach.","questIntoTheReachKeeper":"Speak to Stinky at the lighthouse","questIntoTheReachKeeperDescription":"Follow the jetty from the harbour to the lighthouse on its rock. You\'ll smell old Stinky before you see him! Tell him Blubberbeard sent you, and that I\'m sorry.","questIntoTheReachMeeting":"Blubberbeard sent you? My old apprentice... Tell him there\'s nothing to forgive. Welcome to the Lantern Reach, friend. Everyone here calls me Stinky, and you\'ll soon smell why! The Lamp has been dark a long while, and the fish sleep deep without its light. But a good angler might just wake them.","keeperWickNothingToDo":"Sit a while and watch the water, friend. Upwind of me, if you like. Every ripple has a story.","keeperWickQuestGreeting":"Ah, a visitor! Come into the light, such as it is. Don\'t mind the flies, they\'re old friends.","keeperWickInventoryFull":"Your pack is full to the brim, friend. Make some room and come back.","lanternReachHush":"This water is still. Only small fry bite here until Stinky\'s lens shines on it.","questKeeperWickLensHandIn":"Ah, look at it glow! Thank you, friend.","questKeeperWickLensReport":"Report back to Stinky","questKelpwoodLensName":"The Kelpwood Lens","questKelpwoodLensDescription":"The lagoon fish still carry a little of the old light. Catch me a Hatchetfish [[Hatchetfish]], a Polarflash Electron [[Polarflash Electron]], an Aether Minnow [[Aether Minnow]] and a Stone Grouper [[Stone Grouper]] here in the lagoon, and their glow will relight the lens that faces Kelpwood.","questKelpwoodLensReportDescription":"Got all four? Bring their light back to Stinky at the lighthouse.","questNothingToForgiveName":"Nothing to Forgive","questNothingToForgiveDescription":"The Lamp is waking at last, and its light reaches further every day. Would you carry a message for an old Keeper, friend? My apprentice never heard my answer. Tell Blubberbeard there\'s nothing to forgive, and that the Lamp burns again.","questNothingToForgiveTell":"Tell Blubberbeard in the Hub","questNothingToForgiveTellDescription":"Find Blubberbeard by his shack in the Hub and give him Stinky\'s answer.","questNothingToForgiveCompleted":"He said that? Nothing to forgive... I\'ve carried that guilt since I was a lad, matey. And the Lamp burns again! Here, take these two Glowtide Flares I\'ve kept since I left. Light one over Reach water and think of an old Keeper.","questKelpwoodLensCompleted":"Look, friend! The west lens is burning again, and its beam has reached Kelpwood. The fish there are waking already. Take my old Tidelight Rod. Its line still holds a little of the Lamp\'s light, so fish bite on it quicker and two at a time more often.","questAmethystLensName":"The Amethyst Lens","questAmethystLensDescription":"Kelpwood is waking, and its big fish glow brighter than anything in the lagoon. Catch me a Mossback Arapaima [[Mossback Arapaima]], a Murk Stingray [[Murk Stingray]], a Channel Sawfish [[Channel Sawfish]], a Boned Sturgeon [[Boned Sturgeon]] and an Oarfish [[Oarfish]] in Kelpwood\'s water, west across the bridge, and we\'ll light the lens that faces the Amethyst shoals.","questAmethystLensReportDescription":"Got all five? Bring their light back to Stinky at the lighthouse.","questAmethystLensCompleted":"Two lenses lit! The east beam has reached the Amethyst shoals, and the crystals are humming. This Glowglass Rod has a chip of the Kelpwood lens for a float, and fish come to it sooner.","questMoonwellLensName":"The Moonwell Lens","questMoonwellLensDescription":"Now the lens that faces the Moonwell, where the oldest fish sleep. It needs the brightest catches in the Reach. Catch me an Electric Eel [[Electric Eel]], a Shadow Darter [[Shadow Darter]], a Nomai Moray [[Nomai Moray]], a Silver Dragonfish [[Silver Dragonfish]] and a Giant Moray [[Giant Moray]] in the Amethyst shoals, east across the bridge.","questMoonwellLensReportDescription":"Got all five? Bring their light back to Stinky at the lighthouse.","questMoonwellLensCompleted":"Three beams across the water, friend! The Moonwell is stirring at last. Take the Moonwell Rod. It\'s cut from amethyst and cooled in that very pool, and the deepest fish rise to it.","questKelpwoodLensHatchetfish":"Catch or bring a Hatchetfish [[Hatchetfish]]","questKelpwoodLensHatchetfishDescription":"Catch or bring a Hatchetfish [[Hatchetfish]]. A thin silver thing that glints when it turns. The lagoon is full of them.","questKelpwoodLensPolarflash":"Catch or bring a Polarflash Electron [[Polarflash Electron]]","questKelpwoodLensPolarflashDescription":"Catch or bring a Polarflash Electron [[Polarflash Electron]]. It still sparks a little in the lagoon\'s dark water. Quick on the hook!","questKelpwoodLensAetherMinnow":"Catch or bring an Aether Minnow [[Aether Minnow]]","questKelpwoodLensAetherMinnowDescription":"Catch or bring an Aether Minnow [[Aether Minnow]]. Pale as mist, and the gentlest bite in the lagoon.","questKelpwoodLensStoneGrouper":"Catch or bring a Stone Grouper [[Stone Grouper]]","questKelpwoodLensStoneGrouperDescription":"Catch or bring a Stone Grouper [[Stone Grouper]]. It hides on the lagoon floor and rarely bites, so be patient.","questAmethystLensArapaima":"Catch or bring a Mossback Arapaima [[Mossback Arapaima]]","questAmethystLensArapaimaDescription":"Catch or bring a Mossback Arapaima [[Mossback Arapaima]]. Big and slow, with a back as green as the kelp it hides in.","questAmethystLensStingray":"Catch or bring a Murk Stingray [[Murk Stingray]]","questAmethystLensStingrayDescription":"Catch or bring a Murk Stingray [[Murk Stingray]]. It glides low through the mangrove roots. Reel it in steadily.","questAmethystLensSawfish":"Catch or bring a Channel Sawfish [[Channel Sawfish]]","questAmethystLensSawfishDescription":"Catch or bring a Channel Sawfish [[Channel Sawfish]]. Mind its nose! It fights hard all the way in from Kelpwood\'s channels.","questAmethystLensSturgeon":"Catch or bring a Boned Sturgeon [[Boned Sturgeon]]","questAmethystLensOarfish":"Catch or bring an Oarfish [[Oarfish]]","questAmethystLensSturgeonDescription":"Catch or bring a Boned Sturgeon [[Boned Sturgeon]]. The oldest fish in Kelpwood, and a shy one.","questAmethystLensOarfishDescription":"Catch or bring an Oarfish [[Oarfish]]. Long as a jetty and rarely seen. Keep casting in Kelpwood\'s water, and it will come.","questMoonwellLensEel":"Catch or bring an Electric Eel [[Electric Eel]]","questMoonwellLensEelDescription":"Catch or bring an Electric Eel [[Electric Eel]]. It crackles with light of its own down in the shoals. Just the thing for a lens!","questMoonwellLensDarter":"Catch or bring a Shadow Darter [[Shadow Darter]]","questMoonwellLensDarterDescription":"Catch or bring a Shadow Darter [[Shadow Darter]]. Quick as a shadow between the crystals. Watch your float closely.","questMoonwellLensMoray":"Catch or bring a Nomai Moray [[Nomai Moray]]","questMoonwellLensMorayDescription":"Catch or bring a Nomai Moray [[Nomai Moray]]. It hides in the crystal cracks and bites hard when it does.","questMoonwellLensDragonfish":"Catch or bring a Silver Dragonfish [[Silver Dragonfish]]","questMoonwellLensGiantMoray":"Catch or bring a Giant Moray [[Giant Moray]]","questMoonwellLensDragonfishDescription":"Catch or bring a Silver Dragonfish [[Silver Dragonfish]]. It shines like moonlight on the Amethyst shoals.","questMoonwellLensGiantMorayDescription":"Catch or bring a Giant Moray [[Giant Moray]]. The biggest hunter in the shoals, and the rarest bite of all. Patience, friend.","questTheHushName":"The Hush","questTheHushDescription":"Three lenses lit, and still the Lamp won\'t wake fully. That\'s the Hush, friend. It\'s no curse, only a great old fish that fell asleep in the Moonwell when the light went out, and the whole Reach went quiet with it. Will you call it up for me? Gently, now. It only needs waking.","questTheHushCall":"Wait for the Hush in the Moonwell without reeling in","questTheHushCallDescription":"Cast into the Moonwell, north across the bridge from the Lamp, and keep still while you wait: a tap or click reels the line in. When the Hush rises, tap to bring it up and it will swim home.","questTheHushReturn":"Return to Stinky","questTheHushReturnDescription":"The Hush is home in the deep again. Go and tell Stinky at the lighthouse.","questTheHushCompleted":"There! Do you see it? The whole Lamp is shining, friend, brighter than I\'ve seen it since I was young. The Hush was never our enemy. It only needed someone patient enough to call it up and let it be. Take these five Glowtide Flares, and fish the Moonwell whenever you like. That old fish may come up to say hello.","questLanternReachMailName":"News of the Lantern Reach","questLanternReachMailDescription":"There you are! The portal to the Lantern Reach can finally be opened. Blubberbeard grew up out there, and he\'s been staring at that portal all week. Go and ask him about it!","questAskBlubberbeardAboutReach":"Ask Blubberbeard about the Lantern Reach","questAskBlubberbeardAboutReachDescription":"Find Blubberbeard by his shack in the Hub and take on his task to reach the Lantern Reach.","kelpwoodResidentQuestGreeting":"There you are, dear. I was hoping you\'d drift by.","kelpwoodResidentInventoryFull":"Your pockets are full, dear. Make a little room, and I\'ll give you what I owe you.","questLostPoolName":"The Lost Pool","questLostPoolDescription":"When I was young, dear, there was a pool hidden among these roots, where the kelp meets the cliff. The wisps still whisper of it. Would you find it and catch 3 fish there? I\'d so like to know it\'s still alive.","questLostPoolCatch":"Catch 3 fish in Kelpwood\'s hidden pool","questLostPoolCatchDescription":"Search Kelpwood\'s west rim, behind the trees on the far side from its bridge, for a crack of hidden water. Cast into it and land 3 fish.","questLostPoolReturn":"Return to Auntie Glenda","questLostPoolReturnDescription":"The old pool is still full of fish. Go and tell Auntie Glenda among Kelpwood\'s roots.","questLostPoolCompleted":"Still full of fish, after all these years... Thank you, dear. I feel a little lighter, as if the mist has thinned. Take these Glowtide Flares, and the [[Gold Coin]] that washed into my roots.","kelpwoodResidentLampFestivalInvited":"A festival at the Lamp? Oh, dear, I haven\'t been to one in a hundred years. I\'ll drift across the water as soon as the lanterns are lit.","amethystResidentQuestGreeting":"You came back! I\'ve got a really important job for you.","amethystResidentInventoryFull":"Your bag\'s too full! Make some room, then come back. I\'ve got something for you!","questPerfectPitchName":"Perfect Pitch","questPerfectPitchDescription":"When the Lamp\'s beam shines on my crystals, the fish swim up to listen! I want to hear them sing. Catch 3 fish where the beam touches the Amethyst water, and I\'ll tune to their song.","questPerfectPitchCatch":"Catch 3 fish where the Lamp\'s beam touches the Amethyst water","questPerfectPitchCatchDescription":"Find the column of light where the Lamp\'s beam touches the Amethyst water. It drifts across the water and rests now and then, so cast into it and keep your float in its light until the bite. Land 3 fish bitten there.","questPerfectPitchReturn":"Return to Urchin","questPerfectPitchReturnDescription":"The shoal sang in the beam\'s light. Go and tell Urchin by his dock hut.","questPerfectPitchCompleted":"Listen... every crystal is singing the same song! You did it! Take these Glowtide Flares and these [[Gold Coin]]. And tell Stinky he still hums flat. Don\'t say it was me!","amethystResidentLampFestivalInvited":"A festival? With music?! I\'ll tune every crystal on the shoals. Can I stay up for the lanterns?","moonwellResidentQuestGreeting":"Softly... oh, it\'s you. Come and sit by the well.","moonwellResidentInventoryFull":"Your pack is full... make a little room, and I\'ll give you what I promised.","questGlowtideLullabyName":"Glowtide Lullaby","questGlowtideLullabyDescription":"When the glowtide drifts over the Moonwell, the sleeping fish rise to dream in its glow. Would you catch 40 of them there for me? Then I\'ll know what they\'re dreaming, and what to sing.","questGlowtideLullabyCatch":"Catch 40 fish in a glowtide bloom on the Moonwell","questGlowtideLullabyCatchDescription":"Find a glowing glowtide bloom on the Moonwell\'s water, cast into it and land 40 fish while your float is in its glow. A Glowtide Flare calls up a bloom of your own.","questGlowtideLullabyReturn":"Return to Hesper","questGlowtideLullabyReturnDescription":"The Moonwell\'s fish rose to the glow. Go and tell Hesper at the Moonwell.","questGlowtideLullabyCompleted":"They dream of the light... every one of them. I\'ll sing them something new tonight. Take these Glowtide Flares and these [[Gold Coin]], and keep the Moonwell glowing.","moonwellResidentLampFestivalInvited":"A festival at the Lamp... I\'ll bring my lantern, and sing the fish to sleep after. Wake me if I doze off.","pimLampFestivalInvited":"A festival?! At the Lamp?! I\'ll hang the bunting! I\'ll bake! Oh, I\'ve waited my whole life for this!","questLampFestivalInvitedBlubberbeard":"A festival at the Lamp, and old Stinky asked for me? ...Tell him I\'ll be there, matey. It\'s high time I went home.","questLampFestivalName":"The Lamp Festival","questLampFestivalDescription":"The whole Lamp is shining, friend, and every island is awake again. Time we had a Lamp Festival, like the ones I knew as a boy! Will you invite everyone for me? Start with Auntie Glenda, over on Kelpwood.","questLampFestivalRose":"Invite Rose to the Lamp Festival","questLampFestivalRoseDescription":"Back to the harbour now. Find Rose by her Tide Ledger and invite her to the Lamp Festival. She\'ll want to bake.","questLampFestivalGlenda":"Invite Auntie Glenda to the Lamp Festival","questLampFestivalGlendaDescription":"Find Auntie Glenda among Kelpwood\'s roots, west across the bridge, and invite her to the Lamp Festival.","questLampFestivalChime":"Invite Urchin to the Lamp Festival","questLampFestivalChimeDescription":"Find Urchin by his dock hut on the Amethyst shoals, east across the bridge, and invite him to the Lamp Festival.","questLampFestivalHesper":"Invite Hesper to the Lamp Festival","questLampFestivalHesperDescription":"Find Hesper at the Moonwell, north across the bridge, and invite her to the Lamp Festival.","questLampFestivalBlubberbeard":"Invite Blubberbeard to the Lamp Festival","questLampFestivalBlubberbeardDescription":"Everyone in the Reach is coming. Go back through the portal to the Hub, find Blubberbeard by his shack, and invite him home to the Lamp Festival.","questLampFestivalReturn":"Return to Stinky","questLampFestivalReturnDescription":"Blubberbeard is coming home! Go and tell Stinky at the lighthouse.","questLampFestivalCompleted":"Blubberbeard\'s coming home? Oh, friend... I never stopped keeping a light on for him. Look at the Reach tonight: every island lit, and all of us together again. You did this. Take these Glowtide Flares and these [[Gold Coin]], and come to every festival we ever have.","keeperWickHushWaitShh":"Shh... Keep still and let the line rest, friend.","keeperWickHushWaitStill":"Still now. Something old is stirring...","keeperWickHushWaitNearly":"Nearly... It\'s rising to you.","keeperWickHushWaitAbandoned":"Shh... it\'s still close. Cast again and keep still.","keeperWickHushReelLost":"Oh! It slipped back down, friend. Cast again, it\'s still close.","keeperWickHushWaitInterrupted":"The Hush is still close, friend. Cast again when you\'re ready.","keeperWickKeepersChairLocked":"Not yet, friend. The Keeper\'s Chair waits until the whole Lamp is awake.","keeperWickKeepersChairWelcome":"Sit a while, friend. Turn the Lamp toward any water you\'ve lit, and it will shine a little kinder there, just for you.","keepersChairTitle":"Keeper\'s Chair","keepersChairClose":"Close the Keeper\'s Chair","keepersChairPrompt":"Sit in the Keeper\'s Chair","keepersChairRopeUp":"Climb to the lantern room","keepersChairRopeDown":"Climb down","keepersChairKelpwood":"Kelpwood","keepersChairAmethyst":"Amethyst Shoals","keepersChairMoonwell":"Moonwell","keepersChairAim":"Aim the Lamp","keepersChairAimLabel":"Aim the Lamp at {{island}}","keepersChairAimed":"Lamp aimed","keepersChairRest":"Rest the Lamp","keepersChairDark":"Lens still dark","keepersChairTideNotice":"Today\'s Tide Notice","keepersChairFavour":"Aimed water: blooms hold more rares and last longer, and the Tide Notice fish bites more often.","keepersChairAimedStatus":"The Lamp shines on {{island}}.","keepersChairRestedStatus":"The Lamp rests, shining on every island alike.","keepersChairTooFar":"Climb to the lantern room to aim the Lamp.","keepersChairNotRelit":"Relight that island\'s lens first.","keeperWickReachLogWelcome":"My old logbook, friend. It smells of bait, like me! Land the biggest of each fish and I\'ll ink it in, bright as a beam.","keeperWickReachLogPageGold":"A whole page in gold! Not even the Lamp shines that bright. Take these three Glowtide Flares, friend.","keeperWickLampLightWelcome":"Every fish you let go leaves a little light behind, friend. The Lamp keeps it safe for you.","keeperWickHiddenWaterGlimpseKelpwood":"A Kelpwood fish, hiding out in quiet water! Relight Kelpwood\'s lens and they\'ll swim home.","keeperWickHiddenWaterGlimpseAmethyst":"An Amethyst Shoals fish, hiding out in quiet water! Relight their lens and they\'ll swim home.","keeperWickHiddenWaterGlimpseMoonwell":"A Moonwell fish, hiding out in quiet water! Relight the Moonwell\'s lens and they\'ll swim home.","keeperWickHiddenWatersAllFound":"Every hidden water in the Reach! Even I\'d forgotten one or two. Take this Glowtide Flare [[Radiant Spark]], friend.","lampLightTab":"Lamp Light","lampLightChairTab":"The Lamp","lampLightBalance":"{{light}} Light","lampLightGained":"+{{light}} Light","lampLightRelease":"Release catches","lampLightReleaseHint":"Fish you land go back to the water and pay Light instead of filling your bag.","lampLightReleasing":"Releasing","lampLightKeepCatches":"Keep catches","lampLightReleaseOn":"Release on: your catches go back for Light","lampLightReleaseOff":"Release off: you keep your catches again","lampLightLoading":"Reading your Light\u2026","lampLightUnreadable":"Your Light can\'t be read right now. Rejoin to try again.","lampLightTooFar":"Climb to the lantern room to use your Light.","lampLightNotEnough":"Not enough Light yet. Release more catches to earn it.","lampLightHoldRod":"Hold one of Stinky\'s rods to socket a charm.","lampLightNotOwned":"Buy it first.","lampLightCharms":"Rod charms","lampLightTints":"Beam tints","lampLightCost":"{{light}} Light","lampLightSocket":"Socket","lampLightSocketed":"Socketed","lampLightRemove":"Remove","lampLightWear":"Wear","lampLightWearing":"Wearing","lampLightIslandColours":"Island colours","lampLightBuyLabel":"Buy {{item}} for {{cost}}","lampLightSocketLabel":"Socket {{charm}} into your rod","lampLightRemoveLabel":"Remove {{charm}} from your rod","lampLightWearLabel":"Wear {{tint}} on your beams","lampLightOddsFor":"Your {{rod}} on {{island}}","lampLightOpenWater":"Open water","lampLightInBloom":"In a bloom","lampLightBite":"Bite in {{seconds}}s","lampLightRare":"{{percent}}% rare each cast","lampLightMeter":"Glow meter full in {{catches}} catches","lampLightBloomLasts":"Your flare bloom lasts {{catches}} catches","lampLightNotice":"{{percent}}% Tide Notice fish","lampLightCharmQuickLine":"Quick Line","lampLightCharmQuickLineEffect":"Faster bites, but fewer rares on each.","lampLightCharmSteadfast":"Steadfast","lampLightCharmSteadfastEffect":"Bloom catches fill the Glow meter faster, but fewer rares bite on their own.","lampLightCharmTideReader":"Tide Reader","lampLightCharmTideReaderEffect":"Today\'s Tide Notice fish bites far more often on every lens island.","lampLightCharmStillWater":"Stillwater","lampLightCharmStillWaterEffect":"Away from blooms, slower bites with more rares; in a bloom, fewer rares.","lampLightCharmSoftWake":"Soft Wake","lampLightCharmSoftWakeEffect":"Your flare blooms last longer, but blooms hold fewer rares.","lampLightTintEmberGold":"Ember Gold","lampLightTintRoseTide":"Rose Tide","lampLightTintSeaGlass":"Seafoam","lampLightTintStarlight":"Starlight","lampLightTintRegularFlicker":"Flicker Blue","lampLightTintRegularBarnaby":"Captain\'s Brass","lampLightTintRegularMossy":"Mossy Green","lampLightTintRegularGleam":"Gleam Violet","lampLightTintRegularFizz":"Fizz Spark","lampLightTintRegularPith":"Professor\'s Ink","lampLightTintRegularSnowdrop":"Snowdrop White","lampLightTintRegularSterling":"Sterling Shine","lampLightTintRegularBertha":"Bertha\'s Deep","lampLightCharmKelpwoodKnot":"Kelpwood Knot","lampLightCharmKelpwoodKnotEffect":"A gift from Kelpwood\'s Regulars. Faster bites, but fewer rares on each.","lampLightCharmAmethystFacet":"Amethyst Facet","lampLightCharmAmethystFacetEffect":"A gift from the Amethyst Shoals\' Regulars. In a bloom, faster bites but fewer rares.","lampLightCharmMoonwellPearl":"Moonwell Pearl","lampLightCharmMoonwellPearlEffect":"A gift from the Moonwell\'s Regulars. Away from blooms, slower bites with a few more rares; in a bloom, fewer rares.","reachLogTitle":"Reach Log","reachLogOpen":"Open the Reach Log","reachLogOpenNews":"Open the Reach Log ({{count}} new)","reachLogHarbour":"The Shallows","reachLogLamp":"Lantern Lagoon","reachLogKelpwood":"Kelpwood","reachLogAmethyst":"Amethyst Shoals","reachLogMoonwell":"Moonwell","reachLogAsleep":"This water sleeps. Relight its lens to fill this page.","reachLogUnknownFish":"???","reachLogChance":"1 in {{count}} bites","reachLogBest":"Best {{kg}} kg","reachLogNoSize":"Size not logged","reachLogNotCaught":"Not caught yet","reachLogMarks":"Marks: catch a bigger one for Bronze, Silver and Gold.","reachLogCaughtCount":"{{caught}}/{{total}} caught","reachLogPageReward":"Gold on every fish: +3 Glowtide Flares","reachLogBronze":"Bronze","reachLogSilver":"Silver","reachLogGold":"Gold","reachLogSilverMark":"Silver mark! +{{coins}} [[Gold Coin]]","reachLogGoldMark":"Gold mark! +{{coins}} [[Gold Coin]]","reachLogPageComplete":"Page complete! +{{flares}} Glowtide Flares","reachLogUnavailable":"The Reach Log can\'t be opened right now. Try again soon!","reachLogVisitor":"Visiting","reachLogBloomRibbon":"Bloom ribbon! +{{coins}} [[Gold Coin]]","reachLogChartRibbon":"Chart ribbon! +{{coins}} [[Gold Coin]]","reachLogLetGoRibbon":"Let go ribbon! +{{coins}} [[Gold Coin]]","reachLogAllRibbons":"All three ribbons! +1 Glowtide Flare","reachLogGlimmerCoins":"\u2605 Glimmer! +{{coins}} [[Gold Coin]]","reachLogGlimmerLight":"\u2605 Glimmer! +{{light}} Light","reachLogLegendMarks":"Bigger catches","reachLogLegendBloom":"In a bloom","reachLogLegendChart":"On chart ink","reachLogLegendLetGo":"Let go","reachLogLegendGlimmer":"Glimmer","reachLogRibbonBloomTitle":"Bloom ribbon: land one cast into a glowing bloom","reachLogRibbonChartTitle":"Chart ribbon: land one cast on this week\'s Tide Chart ink","reachLogRibbonLetGoTitle":"Let go ribbon: land one with Release on","reachLogGlimmerTitle":"Glimmer: about 1 in 50 catches sparkle","hiddenWaterFound":"Hidden water found! {{found}} of {{total}} +{{coins}} [[Gold Coin]]","hiddenWatersAllFoundFlare":"Every hidden water found! +{{flares}} Glowtide Flare [[Radiant Spark]]","hiddenWaterGlimpse":"from {{island}} peeked out, then slipped away!","hiddenWaterBusy":"That find couldn\'t be saved. Land another catch here to try again.","hiddenWatersTitle":"Hidden waters","hiddenWatersCount":"{{found}} of {{total}} found","hiddenWatersGlimpsed":"Glimpsed in hidden water","reachLogBeamTouched":"Beam-touched! The Lamp\'s light found your line.","reachLogLegendHalo":"Beam-touched","reachLogHaloTitle":"Beam-touched: land one where a lens\'s light touches the water","passageTitle":"Stinky\'s Almanac","passageChipLabel":"Stinky\'s Almanac: {{phase}}","passageButton":"Almanac","passagePhaseNew":"New Moon","passagePhaseWaxing":"Waxing Moon","passagePhaseFull":"Full Moon","passagePhaseWaning":"Waning Moon","passageIntro":"Some fish travel each week. Catch them where they visit!","passageVisiting":"Visiting this week","passageResting":"Biting less this week","passageInWater":"in {{water}}","passageNextDays":"Next: {{phase}} in {{days}} days","passageNextSoon":"Next: {{phase}}, within a day","passageVisitorCaught":"A passing {{fish}}!","passageWaterShallows":"the Shallows and sleeping waters","passageWaterLagoon":"the Lamp\'s lagoon","passageWaterKelpwood":"Kelpwood","passageWaterAmethyst":"the Amethyst Shoals","passageWaterMoonwell":"the Moonwell","hushLetGo":"You let the Hush go. It sinks home, glowing softly.","hushVisit":"The Hush rose to say hello, then sank home again.","pimNothingToDo":"No orders on the Ledger right now. The tide will turn soon!","pimQuestGreeting":"Ooh, an angler! Have you come about the Tide Ledger?","pimInventoryFull":"Your bag\'s bursting! Clear some space, then come back for this.","pimReturningTideTitle":"A note from Rose","pimNoteTitle":"A note from Rose","pimReturningTideFuller":"You\'re back! Stinky says the Lamp kept some glow for you while you were away. Your Glow meter\'s fuller already!","pimReturningTideFull":"You\'re back at last! The Lamp saved its glow for you, so your Glow meter\'s full. Your next bite on lit water past the harbour is a rare!","pimReturningTideBloom":"Where\'ve you been? The Lamp kept all its glow for you! Your meter\'s full, and a bloom rises at your first cast on lit water past the harbour. Tell me what it looks like!","pimTideChartComplete":"You filled in a whole Tide Chart! I\'m pinning it up by the Ledger for the whole harbour to see. Here\'s a Glowtide Flare: use it on awake water to call up a bloom of your own.","tideChartComplete":"Tide Chart complete: the {{picture}}! +{{coins}} [[Gold Coin]] and a Glowtide Flare","tideChartsTitle":"Tide Charts","tideChartsChipLabel":"{{island}} Tide Chart: {{lit}} of {{ink}} lit","tideChartsIntro":"Catch a fish in each patch of water to reveal this week\'s hidden picture.","tideChartsIslands":"Islands","tideChartsLit":"{{lit}} of {{ink}} lit","tideChartsPictureHidden":"Picture still hidden","tideChartsPictureRevealed":"The {{picture}}!","tideChartsLegendLit":"Lit","tideChartsLegendClear":"Clear water","tideChartsLegendHere":"You","tideChartsHereCell":"You are in row {{row}}, column {{column}}.","tideChartsClose":"Close Tide Charts","tideChartsTurnDays":"New charts in {{days}} days","tideChartsTurnHours":"New charts in {{hours}} hours","tideChartsTurnSoon":"New charts within the hour","tideChartsBook":"Pictures collected: {{count}}","tideChartPictureShell":"Shell","tideChartPictureStar":"Star","tideChartPictureFish":"Fish","tideChartPictureAnchor":"Anchor","tideChartPictureMoon":"Moon","tideChartPictureHeart":"Heart","tideChartPictureBoat":"Boat","tideChartPictureLighthouse":"Lighthouse","tideChartPictureCrab":"Crab","tideChartPictureWave":"Wave","tideChartPictureJellyfish":"Jellyfish","tideChartPictureTurtle":"Turtle","tideChartPictureOctopus":"Octopus","tideChartPictureWhale":"Whale","tideChartPictureStarfish":"Starfish","tideChartPictureSeahorse":"Seahorse","tideChartPicturePearl":"Pearl","tideChartPictureLantern":"Lantern","tideChartPictureSun":"Sun","tideChartPictureCloud":"Cloud","tideChartPictureTree":"Tree","tideChartPictureMushroom":"Mushroom","tideChartPictureFlower":"Flower","tideChartPictureKey":"Key","tideChartPictureCrown":"Crown","tideChartPictureGem":"Gem","tideChartPictureSnail":"Snail","tideChartPictureBird":"Bird","tideChartPictureBell":"Bell","tideChartPictureKite":"Kite","kelpwoodResidentHome":"Feel that, dear? The moment that beam touched the kelp, the mist lifted, and I\'m warm right through for the first time in years.","kelpwoodResidentGreeting":"Oh! Don\'t be frightened, dear. I\'m only tall.","kelpwoodResidentAsleepGreeting":"Oh! Don\'t be frightened, dear. I\'m only tall, and a touch misty while the water sleeps.","kelpwoodResidentAsleepTalk":"The kelp water has slept since the Lamp went dark, and the roots have grown so cold. Stinky at the Lamp knows how to relight Kelpwood\'s lens.","kelpwoodResidentWork":"I\'ve drifted through these roots for centuries. Some nights I can almost see the way on... then the mist closes again.","kelpwoodResidentFavouriteFish":"Ever landed a Mossback Arapaima [[Mossback Arapaima]]? Its green is the kelp of the first morning I remember, centuries ago.","amethystResidentHome":"Listen! The crystals are ringing again! I knew they would. Ding!","amethystResidentGreeting":"Oh! Hello! Tiptoe, please. The crystals are tuning.","amethystResidentAsleepGreeting":"Oh! Hello! Shh... the crystals haven\'t rung once since the light went out.","amethystResidentAsleepTalk":"My crystals won\'t ring without the Lamp\'s beam, and the fish won\'t come up to listen. It\'s sooo quiet! Ask Stinky how to relight the Amethyst lens. Please?","amethystResidentWork":"I tune all the crystals. All by myself! Hmm... that one\'s a teeny bit flat.","amethystResidentFavouriteFish":"An Electric Eel [[Electric Eel]] hums the perfect note! I tune my crystals to it. Bzzzz!","moonwellResidentHome":"Softly now... I stayed by the well through all the dark. Now the light\'s back, I can sing in it again.","moonwellResidentGreeting":"Softly now... the old fish are dreaming.","moonwellResidentAsleepGreeting":"Softly now... the whole Moonwell is asleep while the Lamp is dark.","moonwellResidentAsleepTalk":"I sing to the Moonwell every night, but its fish won\'t wake without the light. Perhaps Stinky could help you relight its lens...","moonwellResidentWork":"Lullay, little fins... The oldest fish sleep deep down there. I hum to them each night so they dream of the light.","moonwellResidentFavouriteFish":"A Glacial Lanternfish [[Glacial Lanternfish]] glows just like a little lamp. On dark nights, I wish I had one to sing by.","kelpwoodResidentLoanAsk":"Lend me your next Mossback Arapaima [[Mossback Arapaima]] from Kelpwood? I\'ll keep it a day for its warmth, then let it go.","kelpwoodResidentLoanAskPopup":"Lend Auntie Glenda your next Mossback Arapaima? It comes back with a gift once the day turns over.","kelpwoodResidentLoanAccepted":"Thank you, dear. Land one on Kelpwood and it will find its way to me.","kelpwoodResidentLoanWaiting":"Still hoping for that Mossback Arapaima [[Mossback Arapaima]]. From Kelpwood water, mind.","kelpwoodResidentLoanWithMe":"Your fish is circling my roots, not a bit afraid of me. Come and see me once the day\'s turned over.","kelpwoodResidentLoanBusy":"Oh, I\'ve gone a little misty. Ask me again in a moment.","kelpwoodResidentLoanSpokenFor":"Spoken for: Auntie Glenda will love this one.","kelpwoodResidentLoanThanksSmall":"A little one, {{kg}} kg, but so warm and lively! It\'s back among the reeds. This is yours.","kelpwoodResidentLoanThanksFine":"A fine {{kg}} kg! It kept me company all night, and now it\'s swimming free. Take this, with my thanks.","kelpwoodResidentLoanThanksBig":"{{kg}} kg! I haven\'t felt so much life in a century. It swam off proud. For you.","kelpwoodResidentSplashJarTipped":"A full jar, dear! I watched over it while it filled. Straight into your net.","amethystResidentLoanAsk":"Can I borrow your next Electric Eel [[Electric Eel]] from the shoals? Its hum will fix my flat crystal, then it can swim home.","amethystResidentLoanAskPopup":"Lend Urchin your next Electric Eel? It comes back with a gift once the day turns over.","amethystResidentLoanAccepted":"Yay! Land one in Amethyst water and it comes to me. I\'ll get my tuning fork!","amethystResidentLoanWaiting":"No Electric Eel [[Electric Eel]] yet? It has to be from the shoals! My crystal is still all wonky.","amethystResidentLoanWithMe":"Your eel is humming lovely and I\'m still tuning. Come back when the day has turned over, okay?","amethystResidentLoanBusy":"Shh, I\'m holding a note! Ask me again in a bit.","amethystResidentLoanSpokenFor":"Spoken for: Urchin will love this one.","amethystResidentLoanThanksSmall":"A tiny eel, {{kg}} kg, but what a big voice! My crystal rings true, and the eel is back in the shoals. Yours!","amethystResidentLoanThanksFine":"{{kg}} kg of perfect humming! I tuned three crystals with it, then let it go. Here, take this!","amethystResidentLoanThanksBig":"A {{kg}} kg eel! It hummed like a harbour bell, and my whole shelf rang along! It swam home singing. This is yours!","amethystResidentSplashJarTipped":"Did you hear that? Splish, splash, plop! That\'s three notes!","moonwellResidentLoanAsk":"Could I borrow your next Glacial Lanternfish [[Glacial Lanternfish]] from the Moonwell? One lullaby, then it swims free.","moonwellResidentLoanAskPopup":"Lend Hesper your next Glacial Lanternfish? It comes back with a gift once the day turns over.","moonwellResidentLoanAccepted":"Thank you... Land one in the Moonwell, and it will find its way to me.","moonwellResidentLoanWaiting":"I\'m still listening for a Glacial Lanternfish [[Glacial Lanternfish]] from the Moonwell.","moonwellResidentLoanWithMe":"Shh... your lanternfish is dozing by my lantern. Visit me once the day has turned over.","moonwellResidentLoanBusy":"Hush a moment... the verse isn\'t done. Ask me again soon.","moonwellResidentLoanSpokenFor":"Spoken for: Hesper will love this one.","moonwellResidentLoanThanksSmall":"Your little lanternfish, {{kg}} kg, dozed off by the second verse. It drifted down to the deep. Something for you.","moonwellResidentLoanThanksFine":"I sang to your {{kg}} kg lanternfish all night; it glowed with every note. It glides in the dark water now. Here.","moonwellResidentLoanThanksBig":"Such a big one, {{kg}} kg... its glow lit the whole well while I sang. It sank away slowly, still shining. Thank you.","moonwellResidentSplashJarTipped":"Softly now... that one was dozing in the jar. Off you go, little fins.","pimResidentLoanKelpwood":"Auntie Glenda\'s glowing over at Kelpwood! Sounds like she has something for you.","pimResidentLoanAmethyst":"Urchin\'s waving from the Amethyst shoals! Something about a crystal, and something for you.","pimResidentLoanMoonwell":"Hesper\'s lantern is swinging over at the Moonwell. She has something for you!","pimResidentLoanSeveral":"Your friends on the isles are waving! Some of them have something for you.","regularFlickerName":"Flicker","regularFlickerLine":"Darts through the kelp roots faster than you can blink.","regularBarnabyName":"Captain Barnaby","regularBarnabyLine":"Grumbles along the bottom, whiskers first.","regularMossyName":"Mossy","regularMossyLine":"Shy, and never far from the same tangle of roots.","regularGleamName":"Gleam","regularGleamLine":"Shows off in the violet light whenever anyone\'s watching.","regularFizzName":"Fizz","regularFizzLine":"Can\'t keep still, and crackles when it\'s happy.","regularPithName":"Professor Pith","regularPithLine":"Ponders every bait for a very, very long time.","regularSnowdropName":"Snowdrop","regularSnowdropLine":"Small, brave and always first to the line.","regularSterlingName":"Sterling","regularSterlingLine":"Terribly proud of its own reflection.","regularBerthaName":"Big Bertha","regularBerthaLine":"Heavy as an anchor and twice as stubborn.","returnerNameOldSnaggle":"Old Snaggle","returnerNameGrandpaGillsworth":"Grandpa Gillsworth","returnerNameLadyRipple":"Lady Ripple","returnerNameCaptainSplash":"Captain Splash","returnerNameOldGloomfin":"Old Gloomfin","returnerNameNibblesTheGreat":"Nibbles the Great","returnerNameSirWobbles":"Sir Wobbles","returnerNameMidnightMabel":"Midnight Mabel","returnerFormed":"It got away again! The Reach will remember this one: {{name}}.","returnerBack":"{{name}} is back! Cast near where it got away.","returnerCameBack":"{{name}} came back!","returnerNotThisTime":"{{name}} slipped back into the water! Try again near where it got away.","returnerLogAwayFar":"{{name}}, wearing {{trinket}}, got away. It\'s far off for now.","returnerLogAwayStirring":"{{name}}, wearing {{trinket}}, is stirring somewhere out there.","returnerLogAwayClose":"{{name}}, wearing {{trinket}}, is nearly back.","returnerLogBack":"{{name}} is back, wearing {{trinket}}! Cast near where it got away.","kelpwoodResidentReturnerNoteTitle":"From Auntie Glenda","kelpwoodResidentReturnerTrinketA":"Auntie Glenda\'s lost locket","kelpwoodResidentReturnerTrinketB":"Auntie Glenda\'s lost hair comb","kelpwoodResidentReturnerThanksA":"My locket, dear! Caught on {{name}}\'s fin all these years? I lost it before the Lamp was built. Here\'s {{coins}} [[Gold Coin]], with my thanks.","kelpwoodResidentReturnerThanksB":"Is that my old comb? On {{name}}, of all fish! You clever thing. {{coins}} [[Gold Coin]] for you, dear, and not a word of argument.","kelpwoodResidentFeatPageGold":"Stinky says every Kelpwood fish in your Reach Log has a Gold mark now. I\'ve not seen the like in three hundred years, dear!","kelpwoodResidentFeatReturner":"The roots are still whispering about that giant {{fish}} you hooked!","kelpwoodResidentFeatHaloA":"Your {{fish}} came up in the beam\'s light, didn\'t it? It shone right through me!","kelpwoodResidentFeatHaloB":"A {{fish}} touched by the Lamp\'s beam! That light felt almost warm.","kelpwoodResidentFeatHiddenWater":"You found the crack through the west rim? Clever dear. I drift through there on quiet nights.","kelpwoodResidentFeatGoldFishA":"A Gold mark for your {{fish}}! I\'ve watched anglers for centuries, and that\'s among the finest.","kelpwoodResidentFeatGoldFishB":"Word drifted to my roots about your Gold {{fish}}. Well done, dear. Now sit a while with an old ghost.","amethystResidentReturnerNoteTitle":"From Urchin","amethystResidentReturnerTrinketA":"Urchin\'s lost bell","amethystResidentReturnerTrinketB":"Urchin\'s spare tuning fork","amethystResidentReturnerThanksA":"My bell! I\'d know that ding anywhere. {{name}} was ringing it under the water all this time! {{coins}} [[Gold Coin]] for you!","amethystResidentReturnerThanksB":"My spare tuning fork! It\'s back from the deep and still perfectly in tune! {{name}} looked after it. Here\'s {{coins}} [[Gold Coin]]!","amethystResidentFeatPageGold":"Gold on every Amethyst fish in your Reach Log! The crystals rang a whole chord when I told them.","amethystResidentFeatReturner":"That giant {{fish}} you landed! The crystals are still humming about it.","amethystResidentFeatHaloA":"A {{fish}} caught in the beam\'s light! I bet it rang like a bell!","amethystResidentFeatHaloB":"Your beam-touched {{fish}}! I heard it from here. Ding!","amethystResidentFeatHiddenWater":"You found the crack past my spires? That\'s my secret echo spot! Hellooo!","amethystResidentFeatGoldFishA":"A Gold {{fish}}? Wow! That needs a fanfare. Ta-da-daaa!","amethystResidentFeatGoldFishB":"I heard about your Gold {{fish}}. That\'s pitch perfect, that is!","moonwellResidentReturnerNoteTitle":"From Hesper","moonwellResidentReturnerTrinketA":"Hesper\'s lost moon locket","moonwellResidentReturnerTrinketB":"Hesper\'s lost star hairpin","moonwellResidentReturnerThanksA":"My moon locket... {{name}} kept it safe in the dark. Thank you, softly. Here are {{coins}} [[Gold Coin]].","moonwellResidentReturnerThanksB":"My star hairpin, home at last. I\'ll sing {{name}} a lullaby tonight. These {{coins}} [[Gold Coin]] are for you.","moonwellResidentFeatPageGold":"Softly now... every Moonwell fish in your Reach Log has a Gold mark. They\'re dreaming of you.","moonwellResidentFeatReturner":"That great {{fish}} you hooked... the old fish whisper about it in their sleep.","moonwellResidentFeatHaloA":"Your {{fish}} rose in the beam\'s light... like the moon on the water.","moonwellResidentFeatHaloB":"A {{fish}} with a halo of light... I\'ll sing it a verse tonight.","moonwellResidentFeatHiddenWater":"You found the little cloud pond... I sing to it on clear nights. Shh, it\'s our secret.","moonwellResidentFeatGoldFishA":"A Gold {{fish}}... the well glowed a little brighter when you caught it.","moonwellResidentFeatGoldFishB":"Softly... I heard about your Gold {{fish}}. The sleeping fish are proud of you.","pimRegularTagged":"That\'s a Regular! I\'ve tagged it in my ledger: meet {{name}}, {{kg}} kg. Fish its water on another day and it might come back to say hello!","pimRegularMet":"Back to say hello, and {{kg}} kg now! That\'s meeting {{count}}. You let it go again: +{{light}} Light.","pimRegularMetFlare":"Meeting {{count}}, and {{kg}} kg now! You let it go again: +{{light}} Light, and it left a Glowtide Flare in your net.","pimRegularMetNoLight":"Back to say hello, and {{kg}} kg now! That\'s meeting {{count}}. You let it go again.","pimRegularMetFlareNoLight":"Meeting {{count}}, and {{kg}} kg now! You let it go again, and it left a Glowtide Flare in your net.","pimRegularMetTint":"Meeting {{count}}, {{kg}} kg! +{{light}} Light, and I\'ve named a beam tint after it: {{tint}}. Wear it from the Lamp Light tab.","pimRegularMetCharm":"Meeting {{count}}, {{kg}} kg! +{{light}} Light, the {{tint}} tint, and all three of this island\'s Regulars know you now. They brought you a charm: {{charm}}!","pimRegularBusy":"That Regular slipped away before it could be written down. It\'ll be back another day!","pimRegularsLedgerWelcome":"Every island has its Regulars: old fish who know the water better than anyone. I keep a page for each one you meet!","regularsTitle":"Rose\'s Regulars","regularsOpen":"Open Rose\'s Regulars","regularsHow":"Let a Silver-sized one go on its island and Rose tags it. After that, each cast there has the odds shown to bring it back, once a day. It grows a little every time.","regularsChance":"About 1 in {{count}} casts","regularsNotTagged":"Release a Silver-sized one here to tag it","regularsSize":"{{kg}} kg","regularsMeetings":"Met {{count}} times","regularsMeetingsOne":"Met once","regularsNotMet":"Tagged, not met yet","regularsResting":"Seen today, back tomorrow","regularsGiftFlare":"Meeting 3: a Glowtide Flare","regularsGiftTint":"Meeting 5: {{tint}} tint","regularsGiftTintOwed":"Meeting 5: {{tint}} tint, coming with your next meeting","regularsCharmGoal":"All three met 5 times: {{charm}}","regularsCharmGiven":"{{charm}} given","regularsCharmOwed":"{{charm}} is coming with your next meeting","regularsToday":"Today, {{kg}} kg","regularsDaysAgo":"{{days}}d ago, {{kg}} kg","questLedgerHarbourName":"Harbour Order","questLedgerKelpwoodName":"Kelpwood Order","questLedgerAmethystName":"Amethyst Order","questLedgerMoonwellName":"Moonwell Order","questLedgerPerchMulletDescription":"My first order of the day! The harbour cooks want 10 Mudline Perch [[Mudline Perch]] or Coastal Mullet [[Coastal Mullet]]. Any mix will do!","questLedgerPerchMulletCollect":"Catch 10 Mudline Perch [[Mudline Perch]] or Coastal Mullet [[Coastal Mullet]]","questLedgerPerchMulletDelivery":"Bring Rose 10 Mudline Perch [[Mudline Perch]] or Coastal Mullet [[Coastal Mullet]]","questLedgerCarpBreamDescription":"Ooh, a big one for the Ledger! The smokehouse wants 8 Mireback Carp [[Mireback Carp]], Blackwater Bream [[Blackwater Bream]] or Stone Grouper [[Stone Grouper]].","questLedgerCarpBreamCollect":"Catch 8 Mireback Carp [[Mireback Carp]], Blackwater Bream [[Blackwater Bream]] or Stone Grouper [[Stone Grouper]]","questLedgerCarpBreamDelivery":"Bring Rose 8 Mireback Carp [[Mireback Carp]], Blackwater Bream [[Blackwater Bream]] or Stone Grouper [[Stone Grouper]]","questLedgerPolarflashHatchetfishDescription":"Someone ordered 8 sparkly fish! Polarflash Electrons [[Polarflash Electron]] or Hatchetfish [[Hatchetfish]], please. Do they glow like the blooms, do you think?","questLedgerPolarflashHatchetfishCollect":"Catch 8 Polarflash Electrons [[Polarflash Electron]] or Hatchetfish [[Hatchetfish]]","questLedgerPolarflashHatchetfishDelivery":"Bring Rose 8 Polarflash Electrons [[Polarflash Electron]] or Hatchetfish [[Hatchetfish]]","questLedgerCatfishDescription":"Kelpwood\'s awake, and the orders are rolling in! I need 12 Bamboo Catfish [[Bamboo Catfish]] or Driftwood Catfish [[Driftwood Catfish]].","questLedgerCatfishCollect":"Catch 12 Bamboo Catfish [[Bamboo Catfish]] or Driftwood Catfish [[Driftwood Catfish]]","questLedgerCatfishDelivery":"Bring Rose 12 Bamboo Catfish [[Bamboo Catfish]] or Driftwood Catfish [[Driftwood Catfish]]","questLedgerStingraySawfishSturgeonDescription":"A tricky one! 8 of Kelpwood\'s big fish: Murk Stingrays [[Murk Stingray]], Channel Sawfish [[Channel Sawfish]] or Boned Sturgeon [[Boned Sturgeon]].","questLedgerStingraySawfishSturgeonCollect":"Catch 8 Murk Stingrays [[Murk Stingray]], Channel Sawfish [[Channel Sawfish]] or Boned Sturgeon [[Boned Sturgeon]]","questLedgerStingraySawfishSturgeonDelivery":"Bring Rose 8 Murk Stingrays [[Murk Stingray]], Channel Sawfish [[Channel Sawfish]] or Boned Sturgeon [[Boned Sturgeon]]","questLedgerArapaimaNeedlefishDescription":"The Ledger says 10 Mossback Arapaima [[Mossback Arapaima]] or Tri-Pointed Needlefish [[Tri-Pointed Needlefish]]. Mind the pointy ends!","questLedgerArapaimaNeedlefishCollect":"Catch 10 Mossback Arapaima [[Mossback Arapaima]] or Tri-Pointed Needlefish [[Tri-Pointed Needlefish]]","questLedgerArapaimaNeedlefishDelivery":"Bring Rose 10 Mossback Arapaima [[Mossback Arapaima]] or Tri-Pointed Needlefish [[Tri-Pointed Needlefish]]","questLedgerPitheadCarpDescription":"The Amethyst shoals have orders of their own now! I need 12 Pithead [[Pithead]] or Abyss Carp [[Abyss Carp]].","questLedgerPitheadCarpCollect":"Catch 12 Pithead [[Pithead]] or Abyss Carp [[Abyss Carp]]","questLedgerPitheadCarpDelivery":"Bring Rose 12 Pithead [[Pithead]] or Abyss Carp [[Abyss Carp]]","questLedgerEelDarterDescription":"12 Electric Eels [[Electric Eel]] or Shadow Darters [[Shadow Darter]], please! Do eels really fizz when you catch them?","questLedgerEelDarterCollect":"Catch 12 Electric Eels [[Electric Eel]] or Shadow Darters [[Shadow Darter]]","questLedgerEelDarterDelivery":"Bring Rose 12 Electric Eels [[Electric Eel]] or Shadow Darters [[Shadow Darter]]","questLedgerRaysDescription":"It\'s ray day! The Ledger wants 10 Shadeback Rays [[Shadeback Ray]] or Murkborne Rays [[Murkborne Ray]].","questLedgerRaysCollect":"Catch 10 Shadeback Rays [[Shadeback Ray]] or Murkborne Rays [[Murkborne Ray]]","questLedgerRaysDelivery":"Bring Rose 10 Shadeback Rays [[Shadeback Ray]] or Murkborne Rays [[Murkborne Ray]]","questLedgerHerringHalibutDescription":"The Moonwell\'s orders are in! 15 Frost Herring [[Frost Herring]] or Permafrost Halibut [[Permafrost Halibut]], please. Wrap up warm!","questLedgerHerringHalibutCollect":"Catch 15 Frost Herring [[Frost Herring]] or Permafrost Halibut [[Permafrost Halibut]]","questLedgerHerringHalibutDelivery":"Bring Rose 15 Frost Herring [[Frost Herring]] or Permafrost Halibut [[Permafrost Halibut]]","questLedgerLanternfishGrenadierDescription":"12 Glacial Lanternfish [[Glacial Lanternfish]] or Frozen Grenadiers [[Frozen Grenadier]] for the Ledger! I bet the lanternfish shine like the blooms.","questLedgerLanternfishGrenadierCollect":"Catch 12 Glacial Lanternfish [[Glacial Lanternfish]] or Frozen Grenadiers [[Frozen Grenadier]]","questLedgerLanternfishGrenadierDelivery":"Bring Rose 12 Glacial Lanternfish [[Glacial Lanternfish]] or Frozen Grenadiers [[Frozen Grenadier]]","questLedgerIcefishMoonfishDescription":"My trickiest order yet! 8 Blackfin Icefish [[Blackfin Icefish]], Moonfish [[Moonfish]] or Alpha Moon Strongfish [[Alpha Moon Strongfish]]. They\'re shy, so be patient.","questLedgerIcefishMoonfishCollect":"Catch 8 Blackfin Icefish [[Blackfin Icefish]], Moonfish [[Moonfish]] or Alpha Moon Strongfish [[Alpha Moon Strongfish]]","questLedgerIcefishMoonfishDelivery":"Bring Rose 8 Blackfin Icefish [[Blackfin Icefish]], Moonfish [[Moonfish]] or Alpha Moon Strongfish [[Alpha Moon Strongfish]]","questLedgerErrandShallows":"Cast off the harbour jetty into the Shallows. Any mix of the fish on the order counts!","questLedgerErrandLagoon":"Fish the lagoon around the Lamp. Any mix of the fish on the order counts!","questLedgerErrandKelpwood":"Fish the water at Kelpwood. Any mix of the fish on the order counts!","questLedgerErrandAmethyst":"Fish the Amethyst shoals. Any mix of the fish on the order counts!","questLedgerErrandMoonwell":"Fish the Moonwell\'s icy water. Any mix of the fish on the order counts!","questLedgerHandIn":"Bring the catch back to me at the harbour for the Ledger!","questLedgerReminder":"{{remaining}} more to go for the Ledger! Good luck out there!","questLedgerHarbourCompleted":"Order filled! Here\'s your pay, and a Glowtide Flare. Hold it up over the water and a bloom of your very own will rise. I\'ve never seen one up close, so tell me everything!","questLedgerKelpwoodCompleted":"Another order filled! Two Glowtide Flares for you. Is a bloom warm when you fish in it? I\'ve always wondered.","questLedgerAmethystCompleted":"The Amethyst orders are my favourite! Two Glowtide Flares for you. I wonder what colour a bloom is out there.","questLedgerMoonwellCompleted":"The Moonwell order, filled! Three Glowtide Flares, since it\'s so cold out there. Light one for me!","questLedgerDone":"Every order\'s filled for today! The Ledger turns a fresh page tomorrow.","ashhornNothingToDo":"I keep a fire lit at the gate for our missing mage. May it bring them home.","ashhornQuestGreeting":"Welcome, traveller. Rest a while in the shade.","ashhornInventoryFull":"Your pack is full, traveller. Make room first.","questMissingMageName":"What Ward Saw","questMissingMageDescription":"A mage from Maverick\'s guild came to us to study the desert\'s sacred fire, and has not come back. Ward keeps watch at our gate. Go and ask her what she saw.","questMissingMageWarden":"Speak to Ward at the outpost gate","questMissingMageWardenDescription":"Walk north up the street to the outpost gate and ask Ward what she saw.","sableNothingToDo":"The mage? Went north, towards the volcano, and never came back. Quiet out there since. I don\'t trust it.","sableQuestGreeting":"Keep your voice down. Sound carries on the plains.","sableInventoryFull":"Your pack\'s full. Clear some room and come back.","questEldersBonesName":"Bones for the Elder","questEldersBonesDescription":"The fire mage walked out through this gate towards the volcano and never came back. No ordinary armour survives that heat, but the old Magmaward does. The skeletons on the plains carry bones baked hard by the desert fire. Bring Elder Ashborn 40 Bones [[Bone]] and he will forge you its helmet.","questEldersBonesErrand":"Defeat the skeletons on the plains outside the outpost gate and gather 40 Bones [[Bone]] for Elder Ashborn at the outpost.","questEldersBonesCollect":"Gather 40 Bones [[Bone]] from the plains\' skeletons","questEldersBonesDelivery":"Bring Elder Ashborn 40 Bones [[Bone]]","questEldersBonesHandIn":"Bring the 40 Bones [[Bone]] to Elder Ashborn at the outpost. His forge will be hot when you arrive.","questEldersBonesCollectReminder":"{{remaining}} more Bones [[Bone]]. The skeletons are out on the plains, past the guards. Watch their arrows.","questEldersBonesReminder":"{{remaining}} more Bones [[Bone]], traveller. The skeletons on the plains have plenty to spare.","questEldersBonesCompleted":"Hold still... There. A Magmaward Helmet, forged the old way, the first piece of its set. The others went out beyond the plains long ago, each to a keeper who makes you earn it.","kadeNothingToDo":"The tower\'s quiet. That\'s never good.","kadeQuestGreeting":"Climbing, or just looking?","kadeInventoryFull":"Your pack\'s full. Empty it before you climb.","grizzlefuseNothingToDo":"Hear that? That\'s the sound of nothing exploding. Tragic!","grizzlefuseQuestGreeting":"A visitor! Mind the powder, spotter!","grizzlefuseInventoryFull":"Your pack\'s stuffed, spotter! Make room, then come back!","flintNothingToDo":"Wind\'s dropped. Perfect shooting weather.","flintQuestGreeting":"Steady hands? Good. Come in.","flintInventoryFull":"Your pack\'s full. Clear some space first.","mobDoomWarlord":"Doom Warlord","doomWarlordTauntLaugh":"Ha! Ha! Ha!","doomWarlordTauntTimeUp":"Your time is up!","doomWarlordTauntAllYouGot":"Is that all you\'ve got?","doomWarlordTauntKneel":"Kneel before the Warlord!","doomWarlordTauntGlass":"Hold still. You\'ll look lovely behind glass!","doomWarlordTauntCollection":"Another piece for my collection!","doomWarlordTauntHeat":"Feel the heat!","doomWarlordTauntBurn":"Ha! Ha! Ha! Burn!","doomWarlordTauntDance":"Dance for me!","doomWarlordTauntWard":"Enough! Your time is up!","doomWarlordTauntUnwarded":"Ha! Ha! Ha! Now we fight!","questMagmawardDescription":"The rest of the Magmaward is out beyond the plains. Kade keeps watch at the Tower of Doom, Grizzlefuse holds the fort above the Scorp Pit, Flint runs the Shooting Gallery in the lava basin, and Mortimus keeps the Shuffling Crypt by the Ashen Fort. Each keeps a piece. Win any you are missing, then come back to me.","questMagmawardPlateDescription":"Cross the bridge east of the plains to the Tower of Doom. Kade waits at its door.","questMagmawardReportDescription":"You hold every piece the lands could give. Bring them back to Elder Ashborn at the outpost.","questMagmawardCompleted":"Every piece, earned. Wear all five and the armour burns Magmaward Fuel [[Magmaward Fuel]] to keep the lava off you, one flask at a time. Ward, Kade, Grizzlefuse, Flint and Mortimus each have a flask for you now. Then hear me out about that volcano.","questMagmawardName":"The Magmaward","questMagmawardPlate":"Win the Magmaward Chestplate at Kade\'s Tower of Doom","questMagmawardReport":"Return to Elder Ashborn","questTowerOfDoomDescription":"See that roof? The Doom Warlord took my tower, and it wears the Magmaward Chestplate. Every floor is held by its retinue: squires, brutes and curators, and their seals keep the way to the roof shut. Beat one of each on your way up.","questTowerOfDoomSquireDescription":"Cinder Squires hold the Tower of Doom\'s ground hall. When one lifts its burning hammer, step out of the ring before it comes down, and keep out of the fire it leaves.","questTowerOfDoomBruteDescription":"A Gauntlet Brute waits on the mezzanine above the Tower of Doom\'s hall. When it claps, jump the shockwave as it rolls across the floor.","questTowerOfDoomCuratorDescription":"Glass Curators keep the Tower of Doom\'s library, further up. If one shuts you in a glass case, hit the glass to break out.","questTowerOfDoomClimbDescription":"The seals are broken. Climb the rest of the stairs to Holt in the wizard room, beside the grey portal to the roof.","questTowerOfDoomRoofDescription":"Take the red portal beside Holt up to the roof and defeat the Doom Warlord.","questTowerOfDoomReportDescription":"The Warlord is down! Go back to Holt in the Tower of Doom\'s wizard room. The roof\'s portal takes you straight to him.","questTowerOfDoomCompleted":"Back in one piece, and with the Warlord\'s own Chestplate. Not many walk off that roof. The Warlord\'ll be back up there by tomorrow, mind. It always is.","questDailyTowerDescription":"The Doom Warlord\'s back on my roof. It always comes back. Climb up and knock it down again.","questDailyTowerClimbDescription":"Climb the Tower of Doom, or Holt\'s rope if it\'s yours, and take the red portal beside Holt up to the roof. Defeat the Doom Warlord.","questDailyTowerReportDescription":"Down it goes again! Take the roof\'s portal back down and tell Kade at the tower door.","questDailyTowerCompleted":"Good. That holds it for a day. Same again tomorrow?","questDailyTowerDone":"You\'ve done your climb for today. The Warlord\'s still licking its wounds.","questTowerOfDoomName":"The Tower of Doom","questTowerOfDoomClimb":"Defeat the Doom Warlord on the Tower of Doom\'s roof","questTowerOfDoomSquire":"Defeat a Cinder Squire","questTowerOfDoomBrute":"Defeat a Gauntlet Brute","questTowerOfDoomCurator":"Defeat a Glass Curator","questTowerOfDoomMeetHolt":"Climb the Tower of Doom to Holt in the wizard room","questTowerOfDoomReport":"Return to Kade at the Tower of Doom","questTowerOfDoomReportHolt":"Return to Holt in the wizard room","questDailyTowerName":"Back on the Roof","mobScorpion":"Scorpion","mobMummy":"Mummy","mobCinderSquire":"Cinder Squire","mobGauntletBrute":"Gauntlet Brute","mobGlassCurator":"Glass Curator","towerPortalSealed":"The portal is sealed! Still to defeat:","towerPortalMeetHolt":"Talk to Holt before you go up.","towerExitShut":"Defeat the Doom Warlord to open the portal.","warlordFallen":"The Doom Warlord has fallen!","warlordPlateWon":"The Magmaward Chestplate is yours!","warlordRewardCommon":"Common spoils!","warlordRewardUncommon":"Uncommon spoils!","warlordRewardRare":"Rare spoils!","warlordRewardLegendary":"Legendary spoils!","towerRopePrompt":"Climb Up to Holt","towerRopeDownPrompt":"Climb Down to Kade","holtNothingToDo":"Roof\'s through that portal. I\'ll mind the stairs.","holtQuestGreeting":"Over here. A word, if you\'ve a moment.","holtSealsFirst":"Not so fast. You\'ve left some of the Warlord\'s guards standing below. Beat them first, then come back up.","holtInventoryFull":"Your pack\'s full. Clear some room first.","holtTowerCheckpoint":"There you are. The seals are broken, so this portal behind me takes you to the roof. The Doom Warlord\'s waiting up there.","questHoltsRopeName":"Holt\'s Rope","questHoltsRopeDescription":"Those stairs are a long walk. I gave up on them, and nobody should have to do them twice. I\'ll pin a rope from up here to Kade\'s door, but rope needs rivets. The Warlord\'s guards on the stairs are full of Doom Rivets [[Doom Rivet]]. Bring me 20.","questHoltsRopeRivetsCollect":"Collect 20 Doom Rivets [[Doom Rivet]]","questHoltsRopeRivetsErrand":"Defeat the Warlord\'s guards on the Tower of Doom\'s stairs for Doom Rivets [[Doom Rivet]]. Collect 20.","questHoltsRopeRivetsDelivery":"Bring Holt 20 Doom Rivets [[Doom Rivet]]","questHoltsRopeRivetsHandIn":"Bring Holt the 20 Doom Rivets [[Doom Rivet]] in the Tower of Doom\'s wizard room.","questHoltsRopeRivetsReminder":"{{remaining}} more Doom Rivets [[Doom Rivet]] and the rope holds.","questHoltsRopeRivetsTurnIn":"That\'ll pin it. Now, my fee: one Doom Crest [[Doom Crest]]. The Warlord dropped you one, didn\'t it?","questHoltsRopeCrestCollect":"Get a Doom Crest [[Doom Crest]]","questHoltsRopeCrestErrand":"Get a Doom Crest [[Doom Crest]] for Holt. Spent the one the Doom Warlord dropped? Defeat it again; its spoils can hold another.","questHoltsRopeCrestDelivery":"Bring Holt a Doom Crest [[Doom Crest]]","questHoltsRopeCrestHandIn":"Bring Holt the Doom Crest [[Doom Crest]] in the Tower of Doom\'s wizard room.","questHoltsRopeCrestReminder":"Still {{remaining}} Doom Crest [[Doom Crest]] short. Fair\'s fair.","questHoltsRopeCompleted":"Pleasure doing business. The rope\'s hung beside Kade\'s door. Give it a tug and up you come, straight to me, no stairs.","questWordOfATraderName":"Word of a Trader","questWordOfATraderDescription":"Rope\'s yours, so here\'s something for nothing. Climbers talk of a trader out at the edge of the world who sells things you won\'t find anywhere else. Word is, one of this tower\'s windows lets out that way. Have a look on your way down.","questWordOfATraderWindow":"Find the window out of the Tower of Doom","questWordOfATraderWindowDescription":"One of the Tower of Doom\'s windows, a few floors up, has a way out. Look around for it.","questWordOfATraderSmuglyn":"Find Smuglyn, the trader at the edge of the world","questWordOfATraderSmuglynDescription":"The way out leads to the edge of the world. Find Smuglyn and see what he sells.","questWordOfATraderCompleted":"Ah, someone who knows the back way in. Here, 5 Doom Rivets [[Doom Rivet]] on the house, to start you off. My wares change every day. Do take a look.","mobCryptDread":"Crypt Dread","cryptShifting":"The crypt is shifting!","cryptEscaped":"You escaped the crypt in {{time}}!","mortarStrike":"Mortar Strike","mortarOutOfRange":"The mortar can\'t reach down here.","interdimensionalStrike":"Interdimensional Mortar Strike","interdimensionalStrikeBusy":"Your last rift\'s still open!","interdimensionalStrikeNotHere":"Rifts only open on your own island!","interdimensionalStrikeNoRoom":"No room for a rift here!","questMagmawardGauntletsDescription":"Cross the bridge east of the plains to the Scorp Pit. Grizzlefuse holds the fort on its south lip.","questMagmawardGauntlets":"Win the Magmaward Gauntlets from Grizzlefuse at the Scorp Pit","questScorpPitDescription":"Spotter! After the MAGMAWARD GAUNTLETS? They\'re mine to give! Earn \'em! The pit\'s crawling with scorpions. Take these Mortar Strikes [[Red Firecracker Pebble]]: chuck one in and my mortar does the rest. BOOM! Thin out 50 for me!","questScorpPitHuntDescription":"Throw a Mortar Strike [[Red Firecracker Pebble]] into the Scorp Pit to bring Grizzlefuse\'s mortar down on it, or fight with your own weapon. Defeat 50 scorpions.","questScorpPitReportDescription":"That\'s 50! Step on the grey portal in the pit\'s floor to get back up to the fort, and tell Grizzlefuse.","questScorpPitCompleted":"KA-BOOM! Did you see \'em fly? Beautiful! Here, spotter: the Magmaward Gauntlets. Dug \'em out of the pit after a big one. Still warm! And take these Interdimensional Mortar Strikes [[Purple Firecracker Pebble]]. Throw one anywhere, ANYWHERE, and my shells come raining down through a rift right over it!","questDailyScorpDescription":"They\'ve bred back, spotter! Fresh Mortar Strikes [[Red Firecracker Pebble]], same job. You mark \'em, I shell \'em!","questDailyScorpHuntDescription":"Defeat 10 scorpions in the Scorp Pit, with Mortar Strikes [[Red Firecracker Pebble]] or your own weapon.","questDailyScorpReportDescription":"Pit\'s thinned! Take the grey portal in the pit\'s floor back up and tell Grizzlefuse.","questDailyScorpCompleted":"Ha ha! Lovely shooting, spotter. Here, more Interdimensional Mortar Strikes [[Purple Firecracker Pebble]]. Same again?","questScorpPitName":"The Scorp Pit","questScorpPitHunt":"Defeat 50 scorpions in the Scorp Pit","questDailyScorpHunt":"Defeat 10 scorpions in the Scorp Pit","questGrizzlefuseFuelName":"The Pit\'s Flask","questGrizzlefuseFuelDescription":"Spotter! Those thieving scorpions nicked my Splash Poison Potions [[Splash Poison Potion]] and buried \'em in their egg piles! Find me 5 and my spare Magmaward Fuel [[Magmaward Fuel]] is yours. Deal? DEAL!","questGrizzlefuseFuelFind":"Find 5 Splash Poison Potions [[Splash Poison Potion]] in the Scorp Pit\'s egg piles","questGrizzlefuseFuelFindDescription":"Jump down into the Scorp Pit and dig a whole stack of eggs out of its big egg piles. Green bubbles rise off each pile that still hides a Splash Poison Potion [[Splash Poison Potion]] at its bottom. Find 5.","questGrizzlefuseFuelReportDescription":"That\'s 5! Take the grey portal in the pit\'s floor back up to the fort, and tell Grizzlefuse.","questGrizzlefuseFuelCompleted":"All 5 found? Ha ha! Those scorpions\'ll be fuming! Here, spotter: one Magmaward Fuel [[Magmaward Fuel]]. Wear the whole set and it burns up the second lava touches you. FWOOSH!","questScorpPitReport":"Return to Grizzlefuse at his fort","questDailyScorpName":"Fresh Scorpions","mobGalleryMagmaGolem":"Magma Golem","mobLordVulcan":"Lord Vulcan","mobMagmaToad":"Magma Toad","mobVulcanite":"Vulcanite","mobEvilTome":"Evil Tome","questWardFuelName":"Ward\'s Spare Flask","questWardFuelDescription":"The Magmaward burns Magmaward Fuel [[Magmaward Fuel]], one flask for every lick of lava it keeps off you. I keep a spare at the gate. Bring me 30 Bones [[Bone]] off the plains\' skeletons and it\'s yours.","questWardFuelErrand":"Defeat the skeletons on the plains outside the outpost gate and gather 30 Bones [[Bone]] for Ward.","questWardFuelCollect":"Gather 30 Bones [[Bone]] from the plains\' skeletons","questWardFuelDelivery":"Bring Ward 30 Bones [[Bone]]","questWardFuelHandIn":"Bring the 30 Bones [[Bone]] back to Ward at the outpost gate.","questWardFuelCollectReminder":"{{remaining}} more Bones [[Bone]]. Out past the guards, and mind their arrows.","questWardFuelReminder":"{{remaining}} more Bones [[Bone]], then the flask is yours.","questWardFuelCompleted":"Good haul. Here\'s the flask: one Magmaward Fuel [[Magmaward Fuel]]. Wear the whole set and it burns the moment lava touches you. Don\'t waste it on a swim.","questKadeFuelName":"Kade\'s Flask","questKadeFuelDescription":"You\'ll want Magmaward Fuel [[Magmaward Fuel]] for that armour. I have one flask. Earn it. The Warlord\'s retinue keeps crawling back into my tower. Put down 15 of them.","questKadeFuelHunt":"Defeat 15 of the Warlord\'s retinue in the Tower of Doom","questKadeFuelHuntDescription":"Climb the Tower of Doom and defeat 15 of the Doom Warlord\'s retinue: Cinder Squires, Gauntlet Brutes or Glass Curators.","questKadeFuelReport":"Return to Kade","questKadeFuelReportDescription":"Head back down to Kade at the Tower of Doom\'s door.","questKadeFuelCompleted":"Fifteen. Good. Here. One Magmaward Fuel [[Magmaward Fuel]]. Burn it well.","questMortimusFuelName":"The Keeper\'s Flask","questMortimusFuelDescription":"The crypt\'s Mummies wake restless, and the crypt grows uneasy with them. Lay 10 of them back to rest, and I shall part with a flask of Magmaward Fuel [[Magmaward Fuel]] I have kept for longer than you would believe.","questMortimusFuelHunt":"Defeat 10 Mummies in the Shuffling Crypt","questMortimusFuelHuntDescription":"Speak to Mortimus to go down into the Shuffling Crypt, and defeat 10 Mummies as they climb out of its floors.","questMortimusFuelReport":"Return to Mortimus","questMortimusFuelReportDescription":"Return to Mortimus in the crypt\'s hall.","questMortimusFuelCompleted":"The crypt sleeps easier. As promised: one Magmaward Fuel [[Magmaward Fuel]]. It burned in these halls before your outpost had a gate.","magmawardFuelBurned":"Burn blocked! {{fuel}} fuel left","magmawardFuelLast":"Burn blocked! That was your last fuel!","magmawardFuelEmpty":"Out of Magmaward Fuel [[Magmaward Fuel]]! The lava burns!","magmawardHudFullSet":"Wear all 5 pieces to block lava ({{worn}}/5)","magmawardHudNoFuel":"No fuel: lava will burn you","volcanoTooHot":"The heat throws you back out! Wear the full Magmaward to survive Cinderfall\'s crater.","questIntoCinderfallDescription":"Our mage was headed for Cinderfall, the volcano north of the plains. Put on every piece of the Magmaward and jump into its crater. Its fire cannot burn you then, but the lava below will once your Magmaward Fuel [[Magmaward Fuel]] runs out. Go, traveller. Find our mage.","questIntoCinderfallJumpDescription":"Climb Cinderfall, north of the plains, to the lookout on its crater\'s rim. Wear all five Magmaward pieces, then jump in.","questIntoCinderfallMageDescription":"Find Ember, the fire mage from Maverick\'s guild, in the Molten Rift below Cinderfall\'s crater.","questIntoCinderfallName":"Into Cinderfall","questIntoCinderfallJump":"Jump into Cinderfall\'s crater wearing the full Magmaward","questIntoCinderfallMage":"Find Ember in the Molten Rift","ignusNothingToDo":"The crack is quiet. I\'ll keep an eye on it.","ignusQuestGreeting":"Mind the edge. That isn\'t water down there.","ignusInventoryFull":"Your pack\'s full. Make some room, then come back to me.","outpostGuardNothingToDo":"Eyes on the plains. The Warden\'s orders.","outpostGuardQuestGreeting":"Traveller. Mind the road out there.","mortimusNothingToDo":"The crypt is stirring, and will not take you yet. Ask me again in a moment, traveller.","mortimusQuestGreeting":"Another traveller. The crypt has been expecting you.","mortimusInventoryFull":"Your pack is full, traveller. Make some room, then come back to me.","mortimusIncantation":"Vesh nakhu, oru semet... Khaba telluret, an sheru dav!","questShufflingCryptName":"The Shuffling Crypt","questShufflingCryptDescription":"Beneath us lies the Shuffling Crypt. In the vault at its far end rest the Magmaward Boots, and they are yours if you can reach them. Speak to me when you are ready, and I will send you down.","questShufflingCryptEscape":"Claim the Magmaward Boots from the Shuffling Crypt\'s vault","questShufflingCryptEscapeDescription":"Speak to me, and I will send you down. The rooms will shift to lose you, so follow my ghostly fennec to the vault at the far end. The Boots wait there.","questDailyCryptName":"The Crypt Stirs","questDailyCryptDescription":"The crypt has shifted in the night, and its vault holds fresh spoils. Speak to me when you are ready, traveller, and I will send you down to claim them.","questDailyCryptEscape":"Claim the spoils from the Shuffling Crypt\'s vault","questDailyCryptEscapeDescription":"Speak to me, and I will send you down. Follow my ghostly fennec through the shifting rooms to the vault, and claim what waits there.","questDailyCryptReport":"Return to Mortimus","questDailyCryptReportDescription":"The crypt has let you go. Return to Mortimus in its hall.","questDailyCryptCompleted":"You walked out of the dark once more. By tomorrow, the crypt will have shifted again.","questDailyCryptDone":"You have done what I asked of you today, traveller. The crypt is stirring, but ask me again in a moment and I will send you down once more.","questSlayVulcanDescription":"You came through the fire? I\'m Ember. I felt a crack open in the world and followed it down. It\'s Lord Vulcan\'s doing, a wizard gone bad. He\'s been tearing it open from his tower at the bottom of the rift, and my fire only feeds him. His spells come in time, like a drum. Learn the beat and you can beat him. Bring friends if you can.","questSlayVulcanFightDescription":"Defeat Lord Vulcan in the ring at the bottom of the Molten Rift. His big spells come in time: step with the beat, or get out of the ring until they pass. Anyone fighting him beside you shares the win.","questSlayVulcanReportDescription":"Lord Vulcan is beaten! Tell Ember at the rift\'s southern edge.","questSlayVulcanCompleted":"You did it! Lord Vulcan is beaten, and the crack has gone quiet. But it isn\'t the only one. More are opening all over the land, and he wasn\'t working alone. When the next one opens, I\'ll need you again.","questSlayVulcanName":"Lord Vulcan","questSlayVulcanFight":"Defeat Lord Vulcan in the Molten Rift","questSlayVulcanReport":"Return to Ember","lordVulcanTauntKneel":"Kneel, and I may let you watch the world burn.","lordVulcanTauntTower":"You stand in my tower now.","lordVulcanTauntPatience":"Patience. The fire always comes.","lordVulcanTauntPitiful":"Pitiful.","lordVulcanTauntAscend":"Enough! Behold my true power!","lordVulcanTauntEnough":"You think you\'ve hurt me? I\'ve only begun!","lordVulcanTauntDance":"Keep time, little one!","lordVulcanTauntRhythm":"In, out, in, out!","lordVulcanTauntSunder":"Let the world split open!","lordVulcanTauntKeepUp":"Keep up, or burn!","lordVulcanTauntEclipse":"Find the light, if you can!","lordVulcanTauntStars":"The stars themselves obey me!","lordVulcanTauntNowhere":"Nowhere to hide!","lordVulcanTauntBehind":"Looking for me?","mobMagmaLordVulcan":"Magma Lord Vulcan","mobBewitchedLordVulcan":"Bewitched Lord Vulcan","lordVulcanRevealStandard":"Lord Vulcan rises!","lordVulcanRevealMagma":"Magma Lord Vulcan rises, burning hot!","lordVulcanRevealBewitched":"Bewitched Lord Vulcan rises from the stars!","lordVulcanFallen":"Lord Vulcan has fallen!","lordVulcanRingHeld":"Defeat Lord Vulcan to leave his ring!","vulcanSpoilsCommon":"Common spoils","vulcanSpoilsUncommon":"Uncommon spoils!","vulcanSpoilsRare":"Rare spoils!","vulcanSpoilsLegendary":"Legendary spoils!","vulcanSpoilsFinishedPart":"You won a finished sword part!","vulcanSpoilsPity":"Your luck was bound to turn.","lordVulcanTauntMolten":"The floor is mine!","lordVulcanTauntRise":"Burn where you stand!","forgeMotherApproach":"Bring me a blade, a guard and a handle, and I\'ll forge you a sword.","forgeMotherSubtitle":"Forges sword parts into swords","forgeTitle":"The Forge","forgeIntro":"Pick a blade, a guard and a handle to forge into one sword.","forgeSlotBlade":"Blade","forgeSlotGuard":"Guard","forgeSlotHandle":"Handle","forgePickParts":"Craft sword parts at a Workbench, then pick one of each here.","forgeSecret":"Secret sword","forgePickToPreview":"Pick one of each part to see your sword.","forgeCoalOwned":"You have {{owned}} Coal","forgeButton":"Forge","forgeForged":"You forged {{sword}}!","forgeSecretForged":"{{player}} forged a secret sword: {{sword}}!","forgeStatPower":"Power","forgeStatDamage":"Damage","forgeStatSpeed":"Attack speed","forgeStatKnockback":"Knockback","forgeStatReach":"Reach","forgeStatDefence":"Defence","forgeRefusedTooFar":"Stand by the Forge Mother to forge.","forgeRefusedUnknown":"Those parts don\'t make a sword.","forgeRefusedMissingParts":"You don\'t have those parts any more.","forgeRefusedMissingCoal":"You need more Coal for that sword.","forgeRefusedInventoryFull":"Make room in your inventory first.","smuglynApproach":"Rare goods, fair prices and no questions. I take Doom Rivets [[Doom Rivet]] and Doom Crests [[Doom Crest]], if you please.","smuglynSubtitle":"Trades rare goods for Doom Rivets [[Doom Rivet]]","smuglynInventoryFull":"Your pack\'s full, friend. Make a little room and I\'ll see you right.","glassBroNothingToDo":"Shh, bro! Keep it down. Something down there might hear you.","glassBroQuestGreeting":"Bro! Did anything follow you up here? No? Sick.","glassBroInventoryFull":"Bro, your pack\'s maxed out. Clear some room and I\'ll square you up.","smugglerTitle":"Smuglyn\'s Pack","smugglerIntro":"Don\'t ask where these came from, and I won\'t ask where you found your Rivets.","smugglerRotatesHours":"New stock in {{hours}}h {{minutes}}m","smugglerRotatesMinutes":"New stock in {{minutes}}m","smugglerRotatesSoon":"New stock any moment now","smugglerBuy":"Buy","smugglerJustBought":"Bought!","smugglerSoldOut":"Sold out","smugglerAmount":"\xd7{{amount}}","smugglerBought":"You bought {{item}} \xd7{{amount}}!","smugglerRefusedTooFar":"Stand by Smuglyn to trade.","smugglerRefusedUnknown":"Smuglyn doesn\'t have that deal.","smugglerRefusedStockChanged":"Smuglyn\'s stock has changed. Have another look.","smugglerRefusedSoldOut":"You\'ve already bought that one. Come back when Smuglyn\'s stock changes.","smugglerRefusedMissingCurrency":"You need more Doom Rivets or Doom Crests for that.","smugglerRefusedInventoryFull":"Make room in your inventory first.","smugglerRefusedAlreadyCarried":"You\'re already carrying one of those. Greedy, aren\'t we?","questMagmawardGreavesDescription":"Follow the skull\'s tunnel west of the plains to the Shooting Gallery in the lava basin. Flint keeps the booth there.","questMagmawardGreaves":"Win the Magmaward Leggings from Flint at the Shooting Gallery","questMagmawardTreadsDescription":"Head north-west of the plains to the Ashen Fort. Mortimus keeps the Shuffling Crypt there.","questMagmawardTreads":"Win the Magmaward Boots from Mortimus at the Shuffling Crypt","questShootingGalleryDescription":"I keep the Magmaward Leggings, old armour made for wading through lava. Earn them the way I did, starting small. Magma Golems climb those ribs out there. Take these 25 Pebbles [[Pebble]] and knock 3 of them into the lava.","questShootingGalleryPebblesDescription":"Throw Pebbles [[Pebble]] at the Magma Golems standing on the ends of the skeleton\'s ribs in the lava basin. Knock 3 of them off. Run out? Flint has more.","questShootingGalleryShootDescription":"Flint\'s Gallery Bow and Arrows [[Arrow]] are yours now. Shoot the Magma Golems on the skeleton\'s ribs and knock 6 of them off. Lost the bow? Flint has another.","questShootingGalleryPunchDescription":"Throw a Fireball [[Fireball]] at your feet to blast yourself up onto one of the skeleton\'s ribs, then knock 3 Magma Golems off up close, with your fists or a sword. Every golem that falls drops Fireballs [[Fireball]].","questShootingGalleryReportDescription":"Three rounds, three ways. Head back to Flint in her booth at the end of the skull\'s tunnel.","questShootingGalleryCompleted":"Up on the ribs, toe to toe with them. Bold. The Magmaward Leggings are yours. They\'ve waded through that lava more times than I can count.","questDailyGalleryDescription":"The golems are back on the ribs. Fresh Arrows [[Arrow]], same targets. Let\'s see if you\'ve gone rusty.","questDailyGalleryShootDescription":"Knock 6 Magma Golems off the skeleton\'s ribs in the lava basin, by shot, throw or punch. Lost Flint\'s Gallery Bow? She has another.","questDailyGalleryReportDescription":"That\'s six. Tell Flint in her booth.","questDailyGalleryCompleted":"Not bad at all. Same time tomorrow.","questDailyGalleryDone":"That\'s your practice done for today. Rest your arm.","questShootingGalleryName":"The Shooting Gallery","questShootingGalleryShoot":"Knock 6 Magma Golems off the skeleton\'s ribs","questShootingGalleryPebbles":"Knock 3 Magma Golems off with Pebbles [[Pebble]]","questShootingGalleryArrows":"Knock 6 Magma Golems off with Arrows [[Arrow]]","questShootingGalleryPunch":"Blast up onto a rib and knock 3 Magma Golems off up close","questShootingGalleryReport":"Return to Flint at the Shooting Gallery","questDailyGalleryName":"Target Practice","questGalleryFuelName":"Fireballs for Fuel","questGalleryFuelDescription":"Those golems drop Fireballs [[Fireball]] when they fall. Bring me 50 and I\'ll trade you a flask of Magmaward Fuel [[Magmaward Fuel]]. I\'ve one to spare each day.","questGalleryFuelErrand":"Knock Magma Golems off the skeleton\'s ribs in the lava basin and gather 50 Fireballs [[Fireball]] from them for Flint.","questGalleryFuelCollect":"Gather 50 Fireballs [[Fireball]]","questGalleryFuelDelivery":"Bring Flint 50 Fireballs [[Fireball]]","questGalleryFuelHandIn":"Bring the 50 Fireballs [[Fireball]] back to Flint in her booth at the end of the skull\'s tunnel.","questGalleryFuelCollectReminder":"{{remaining}} more Fireballs [[Fireball]]. The golems carry them, so knock a few more off.","questGalleryFuelReminder":"{{remaining}} more Fireballs [[Fireball]], then the flask\'s yours.","questGalleryFuelCompleted":"Fifty, and not one gone off in your pack. Here\'s your flask: one Magmaward Fuel [[Magmaward Fuel]].","questGalleryFuelDone":"That\'s today\'s flask gone. Bring more Fireballs [[Fireball]] tomorrow.","questGlassBroProteinName":"Hit the Protein","questGlassBroProteinDescription":"Bro, I haven\'t hit my protein in days. I\'d go get some, but everything out there wants to eat me. Bring me 100 Cow\'s Milk [[Cow\'s Milk]]? I\'ll make it worth it, bro.","questGlassBroProteinErrand":"Feed the Cows in Snoutmeadow 1 Wheat [[Wheat]] and 1 Melon Slice [[Melon Slice]] for each Cow\'s Milk [[Cow\'s Milk]] until you have 100. Wheat [[Wheat]] grows in the hub\'s fields, and Melons [[Melon]] at Meloncloak Grove.","questGlassBroProteinCollect":"Collect 100 Cow\'s Milk [[Cow\'s Milk]]","questGlassBroProteinDelivery":"Bring Glass Bro 100 Cow\'s Milk [[Cow\'s Milk]]","questGlassBroProteinHandIn":"Bring the 100 Cow\'s Milk [[Cow\'s Milk]] up to Glass Bro, hiding in the notch on Cinderfall\'s north face.","questGlassBroProteinCollectReminder":"{{remaining}} more Cow\'s Milk [[Cow\'s Milk]], bro. My gains are wasting away up here.","questGlassBroProteinReminder":"{{remaining}} more Cow\'s Milk [[Cow\'s Milk]], bro. So close to hitting my protein.","questGlassBroProteinCompleted":"A hundred? Bro. That\'s a whole day of protein. You\'re a legend, and you didn\'t even get eaten.","questGlassBroProteinDone":"Protein\'s hit for today, bro. Same again tomorrow? Watch out for the scorpions.","questProveYourselfName":"Prove Yourself","questProveYourselfDescription":"Nobody gets past my ward without my mark. Show me you can handle a pickaxe and you\'ll earn it. Bring me 50 Iron Bars [[Iron Bar]], from iron mined out here.","questProveYourselfIronCollect":"Smelt 50 Iron Bars [[Iron Bar]]","questProveYourselfIronDelivery":"Bring Elder Crag 50 Iron Bars [[Iron Bar]]","questProveYourselfIronGather":"Smelt that Raw Iron [[Raw Iron]] into 50 Iron Bars [[Iron Bar]] with 50 Coal [[Coal]] in the Furnace [[Furnace]] by my door.","questProveYourselfIronHandIn":"Let\'s see those Iron Bars [[Iron Bar]], then.","questProveYourselfIronReminder":"{{remaining}} more Iron Bars [[Iron Bar]]. I can count, human.","questProveYourselfIronMineName":"Mine 50 Raw Iron [[Raw Iron]]","questProveYourselfIronMine":"Break Iron Ore [[Iron Ore]] in the cavern west of my door until you\'ve got 50 Raw Iron [[Raw Iron]]. Iron Bars [[Iron Bar]] you already have count too.","questProveYourselfIronMineReminder":"{{remaining}} more Raw Iron [[Raw Iron]]. Keep digging, human.","questProveYourselfIronCompleted":"Hm. Not bad. Now 50 Raw Gold [[Raw Gold]]. Gold Ore [[Gold Ore]] is harder to find and harder to break.","questProveYourselfGoldCollect":"Mine 50 Raw Gold [[Raw Gold]]","questProveYourselfGoldDelivery":"Bring Elder Crag 50 Raw Gold [[Raw Gold]]","questProveYourselfGoldGather":"Mine 50 Gold Ore [[Gold Ore]] outside the mine and bring me the Raw Gold [[Raw Gold]].","questProveYourselfGoldHandIn":"Hand over the Raw Gold [[Raw Gold]].","questProveYourselfGoldReminder":"{{remaining}} more Raw Gold [[Raw Gold]]. Keep at it.","questProveYourselfCompleted":"Fine. You\'ve a miner\'s arms, if not a miner\'s beard. Hold still. There: my mark. The ward will let you through now. Don\'t make me regret it.","drillboNothingToDo":"Hear her purr? Best drill in the deep, on the finest gold vein in the mountain!","drillboNotYet":"Ho there, friend! Has Elder Crag sent you? He likes to know who\'s poking about his mine. Go and see him at the door first!","drillboQuestGreeting":"Ho there, friend! Come and see my gold vein!","drillboInventoryFull":"Your pockets are fuller than my vein! Make some room, then come back.","questHeartOfGoldName":"Heart of Gold","questHeartOfGoldDescription":"Oh, a helping hand! The meteor cracked my drill\'s engine clean through, and I can\'t leave my lovely gold vein to fetch parts. Gather 16 Gold Bars [[Gold Bar]] and 8 Iron Bars [[Iron Bar]] and we\'ll build her a new heart. Only the finest gold for my girl!","questHeartOfGoldGoldCollect":"Gather 16 Gold Bars [[Gold Bar]]","questHeartOfGoldGold":"Gather 16 Gold Bars [[Gold Bar]] for the engine\'s golden heart.","questHeartOfGoldIronCollect":"Gather 8 Iron Bars [[Iron Bar]]","questHeartOfGoldIron":"Gather 8 Iron Bars [[Iron Bar]] for the engine\'s casing.","questHeartOfGoldCraftName":"Craft a Goldheart Engine [[Goldheart Engine]] at a Workbench","questHeartOfGoldCraft":"Craft a Goldheart Engine [[Goldheart Engine]] at a Workbench [[Workbench]] from your Gold Bars [[Gold Bar]] and Iron Bars [[Iron Bar]].","questHeartOfGoldDelivery":"Bring the Goldheart Engine [[Goldheart Engine]] to Gabbro","questHeartOfGoldDeliver":"Bring the Goldheart Engine [[Goldheart Engine]] to Gabbro at his gold vein.","questHeartOfGoldReminder":"Still waiting on {{remaining}} Goldheart Engine [[Goldheart Engine]]! My poor drill\'s pining for her heart.","questHeartOfGoldCompleted":"Would you look at that! Gold right through her heart, just like my vein. She\'ll purr now, but she still can\'t bite.","questBiteOfTheDeepName":"A Bite of the Deep","questBiteOfTheDeepDescription":"An engine\'s no use without teeth! The meteor knocked my old drill tip as blunt as a spoon. Gather 24 Iron Bars [[Iron Bar]] and 8 Coal [[Coal]] and we\'ll give her a bite again.","questBiteOfTheDeepIronCollect":"Gather 24 Iron Bars [[Iron Bar]]","questBiteOfTheDeepIron":"Gather 24 Iron Bars [[Iron Bar]] for the drill tip.","questBiteOfTheDeepCoalCollect":"Gather 8 Coal [[Coal]]","questBiteOfTheDeepCoal":"Gather 8 Coal [[Coal]] to harden the drill tip\'s point.","questBiteOfTheDeepCraftName":"Craft a Deepbite Drill Tip [[Deepbite Drill Tip]] at a Workbench","questBiteOfTheDeepCraft":"Craft a Deepbite Drill Tip [[Deepbite Drill Tip]] at a Workbench [[Workbench]] from your Iron Bars [[Iron Bar]] and Coal [[Coal]].","questBiteOfTheDeepDelivery":"Bring the Deepbite Drill Tip [[Deepbite Drill Tip]] to Gabbro","questBiteOfTheDeepDeliver":"Bring the Deepbite Drill Tip [[Deepbite Drill Tip]] to Gabbro at his gold vein.","questBiteOfTheDeepReminder":"Still waiting on {{remaining}} Deepbite Drill Tip [[Deepbite Drill Tip]]! She can\'t chew rock with her gums.","questBiteOfTheDeepCompleted":"Sharp as a dragon\'s tooth! Now all she needs is something to eat.","questFuelForTheFireName":"Fuel for the Fire","questFuelForTheFireDescription":"One more thing! She runs on a fuel cell, and hers cracked when the meteor hit. Gather 12 Iron Bars [[Iron Bar]] and 4 Gold Bars [[Gold Bar]] for a new one. Gold seals it tight, you see!","questFuelForTheFireIronCollect":"Gather 12 Iron Bars [[Iron Bar]]","questFuelForTheFireIron":"Gather 12 Iron Bars [[Iron Bar]] for the fuel cell\'s casing.","questFuelForTheFireGoldCollect":"Gather 4 Gold Bars [[Gold Bar]]","questFuelForTheFireGold":"Gather 4 Gold Bars [[Gold Bar]] to seal the fuel cell.","questFuelForTheFireCraftName":"Craft an Empty Fuel Cell [[Empty Fuel Cell]] at a Workbench","questFuelForTheFireCraft":"Craft an Empty Fuel Cell [[Empty Fuel Cell]] at a Workbench [[Workbench]] from your Iron Bars [[Iron Bar]] and Gold Bars [[Gold Bar]].","questFuelForTheFireCoalCollect":"Gather 25 Coal [[Coal]]","questFuelForTheFireCoal":"Only Old Smudge can pack a fuel cell without it going bang. Gather 25 Coal [[Coal]] for him to pack it with. He works the top of the coal quarry in the entrance yard.","questFuelForTheFireCoalGatherReminder":"Old Smudge won\'t budge without coal! Gather {{remaining}} more Coal [[Coal]] for him.","questFuelForTheFireCoalDelivery":"Give Old Smudge 25 Coal [[Coal]]","questFuelForTheFireCoalHandIn":"Give Old Smudge 25 Coal [[Coal]] at the top of the coal quarry.","questFuelForTheFireCoalTurnIn":"Good coal. That\'ll do.","questFuelForTheFireCoalReminder":"{{remaining}} more Coal [[Coal]]. Then we talk.","questFuelForTheFireCellDelivery":"Give Old Smudge the Empty Fuel Cell [[Empty Fuel Cell]]","questFuelForTheFireCellHandIn":"Give Old Smudge your Empty Fuel Cell [[Empty Fuel Cell]] at the top of the coal quarry.","questFuelForTheFireCellTurnIn":"Decent casing. Gabbro\'s gold, I\'d wager.","questFuelForTheFireCellReminder":"{{remaining}} Empty Fuel Cell [[Empty Fuel Cell]]. Can\'t fill what isn\'t there.","questFuelForTheFireFillName":"Have Old Smudge fill the fuel cell","questFuelForTheFireFill":"Talk to Old Smudge so he can pack the fuel cell with coal.","questFuelForTheFireFilled":"Packed in. Lid on. There. Don\'t drop it, and don\'t sneeze on it.","questFuelForTheFireDelivery":"Bring the Blackfire Fuel Cell [[Blackfire Fuel Cell]] to Gabbro","questFuelForTheFireDeliver":"Bring the Blackfire Fuel Cell [[Blackfire Fuel Cell]] to Gabbro at his gold vein. Lost it? Old Smudge left Gabbro a spare.","questFuelForTheFireReminder":"Just {{remaining}} Blackfire Fuel Cell [[Blackfire Fuel Cell]] and she\'ll roar again! Careful, now, it\'s hot.","questFuelForTheFireCompleted":"Listen to her! Purring like a cat on a pile of gold! You\'ve a miner\'s heart, friend, and you\'ve earned every bit of your pay.","questGoldRushName":"Gold Rush","questGoldRushDescription":"She\'s running again, and she\'s itching to bite! Climb in and she\'ll take you past the boards into the gallery behind me, chewing a Gold Fragment [[Gold Fragment]] out of every bit of Gold Ore [[Gold Ore]] she passes, and two out of Pure Gold Ore [[Pure Gold Ore]]. Dig up 200 before her fuel runs low, and every 4 after that make a Gold Bar [[Gold Bar]] for you.","questGoldRushDriveName":"Dig up 200 Gold Fragments [[Gold Fragment]] with Gabbro\'s drill in 45 seconds","questGoldRushDrive":"Climb into the mended drill and she\'ll take you past the boards into the gallery. Each Gold Ore [[Gold Ore]] she mines gives a Gold Fragment [[Gold Fragment]], and each Pure Gold Ore [[Pure Gold Ore]] two. Dig up 200 before the 45 seconds run out. Short of it? Climb in again for another go.","questGoldRushReportName":"Keep drilling until the time runs out","questGoldRushReport":"That\'s the 200! Keep her going until the clock stops: every 4 Gold Fragments [[Gold Fragment]] past 200 make a Gold Bar [[Gold Bar]] for you. Climbed out? Climb in again.","questGoldRushCompleted":"Two hundred Gold Fragments [[Gold Fragment]] in one go! Did you hear her sing? That\'s the finest run this vein has seen since the meteor. Here\'s your pay, friend!","questGabbroDailyName":"Gabbro\'s Gold Order","questGabbroDailyGold100":"Ho, friend! A buyer up top wants gold today. Take my drill into the gallery and dig me 100 Gold Fragments [[Gold Fragment]] in one run. Every 4 past that make a Gold Bar [[Gold Bar]] for you!","questGabbroDailyGold100Drive":"Dig up 100 Gold Fragments [[Gold Fragment]] with Gabbro\'s drill in 45 seconds","questGabbroDailyGold150":"Busy day, friend! The smiths want 150 Gold Fragments [[Gold Fragment]] from my vein. Dig them up in one run of my drill, and every 4 past that make a Gold Bar [[Gold Bar]] for you!","questGabbroDailyGold150Drive":"Dig up 150 Gold Fragments [[Gold Fragment]] with Gabbro\'s drill in 45 seconds","questGabbroDailyGold200":"Big order today, friend! The jewellers want 200 Gold Fragments [[Gold Fragment]], all in one run of my drill. Every 4 past that make a Gold Bar [[Gold Bar]] for you!","questGabbroDailyGold200Drive":"Dig up 200 Gold Fragments [[Gold Fragment]] with Gabbro\'s drill in 45 seconds","questGabbroDailyDrive":"Climb into my drill and she\'ll take you into the gallery. Each Gold Ore [[Gold Ore]] she mines gives a Gold Fragment [[Gold Fragment]], and each Pure Gold Ore [[Pure Gold Ore]] two. Dig up today\'s order before the 45 seconds run out. Short of it? Climb in again for another go.","questGabbroDailyReportName":"Drill until the clock stops","questGabbroDailyReport":"That\'s today\'s order! Keep her going until the clock stops: every 4 Gold Fragments [[Gold Fragment]] past the order make a Gold Bar [[Gold Bar]] for you. Climbed out? Climb in again.","questGabbroDailyCompleted":"Order filled, and she ran like a dream! Here\'s your pay, friend.","questGabbroDailyDone":"That\'s today\'s order filled, friend! Come back tomorrow for the next one. Can\'t wait that long? Take my drill for a run anyway! The first 160 Gold Fragments [[Gold Fragment]] she digs up are my fee, and the rest are yours.","goldRushTalkFirst":"Talk to Gabbro about his drill.","drillRunGo":"Go! Gabbro\'s fee is the first {{fee}} Gold Fragments [[Gold Fragment]] you dig up. Every 4 after that make a Gold Bar [[Gold Bar]] for you!","drillRunFeeLine":"Gabbro\'s fee: {{fragments}}/{{fee}}","drillRunBarsLine":"Your Gold Bars [[Gold Bar]]: {{bars}}","drillRunFeeMet":"That\'s Gabbro\'s fee of {{fee}}! Every 4 Gold Fragments [[Gold Fragment]] from now on make a Gold Bar [[Gold Bar]] for you!","drillRunTimeUp":"Time\'s up!","drillRunOver":"Run over!","drillRunLeftGallery":"The drill can\'t go that way!","drillRunPaid":"The drill dug up {{fragments}} Gold Fragments [[Gold Fragment]]. Past Gabbro\'s fee of {{fee}}, every 4 make a Gold Bar [[Gold Bar]] for you, and any spare count towards your next run.","drillRunFeeOnly":"The drill dug up {{fragments}} Gold Fragments [[Gold Fragment]], just enough for Gabbro\'s fee.","drillRunShort":"The drill dug up {{fragments}} Gold Fragments [[Gold Fragment]], short of Gabbro\'s fee of {{fee}}, so there\'s nothing for you this time.","drillRunName":"Gabbro\'s Drill","drillRunDescription":"Dig up all the Gold Fragments [[Gold Fragment]] you can before time runs out. The first {{fee}} are Gabbro\'s fee, and every 4 after that make a Gold Bar [[Gold Bar]] for you.","drillRunMine":"Dig up Gabbro\'s fee of {{fee}} Gold Fragments [[Gold Fragment]]","drillRunMineDescription":"Drive into the gold. Each Gold Ore [[Gold Ore]] gives a Gold Fragment [[Gold Fragment]] and each Pure Gold Ore [[Pure Gold Ore]] two, and past Gabbro\'s fee every 4 make a Gold Bar [[Gold Bar]] for you when the run ends.","questSaveTheMinesName":"Save the Mines","questSaveTheMinesDescription":"Swinging a pick doesn\'t make you one of us, human. I\'ve a broken mine to hold up and no time to mind you. Gabbro, Grubnik, Shale and Dorrik all need a pair of hands. Go and make yourself useful to them.","questSaveTheMinesMeetGabbroName":"Talk to Gabbro in the Gilded Gallery","questSaveTheMinesMeetGabbro":"Gabbro works the gold vein in the Gilded Gallery. The meteor broke his drill, and he won\'t stop talking about it. Go and listen.","questSaveTheMinesMeetGrubnikName":"Talk to Grubnik by the broken bridge","questSaveTheMinesMeetGrubnik":"A goblin called Grubnik has set up by the broken moonstone bridge. I don\'t trust him, but he wants something doing. Find out what.","questSaveTheMinesMeetShaleName":"Talk to Shale at Glimmerdeep Hollow","questSaveTheMinesMeetShale":"Shale keeps the golems in Glimmerdeep Hollow, at the very bottom of the mine. See what Shale needs.","questSaveTheMinesMeetDorrikName":"Talk to Dorrik in Hearthdeep Village","questSaveTheMinesMeetDorrik":"Dorrik is mending Hearthdeep Village by the golden pickaxe statue. The meteor brought half of it down. Go and help him.","questSaveTheMinesHelpGabbroName":"Finish Gold Rush for Gabbro","questSaveTheMinesHelpGabbro":"Do whatever Gabbro asks until his drill is back at work on his gold. Then I can stop hearing about it.","questSaveTheMinesHelpGrubnikName":"Finish Over the Gap for Grubnik","questSaveTheMinesHelpGrubnik":"Do Grubnik\'s job and get his cannons firing. If it gets him out of my hair, so much the better.","questSaveTheMinesHelpShaleName":"Finish Shearing by Hand for Shale","questSaveTheMinesHelpShale":"Help Shale with the golems until you can shear them by hand. Mind the herd. Shale fusses over them.","questSaveTheMinesHelpDorrikName":"Finish Hearthdeep Stands for Dorrik","questSaveTheMinesHelpDorrik":"Help Bram, Gilda and Sapphire, then Dorrik, until Hearthdeep stands again. Those are my dwarves down there.","questSaveTheMinesReportName":"Return to Elder Crag","questSaveTheMinesReport":"Go back to Elder Crag at the mine door.","questSaveTheMinesCompleted":"Gabbro\'s drill is running, Grubnik\'s cannons are firing, Shale\'s herd is sheared and Hearthdeep stands again. You did what I hadn\'t the hands for, and everyone down there speaks well of you. I was wrong about you. Thank you, friend.","smudgeNothingToDo":"Nothing doing. Mind the dust.","smudgeQuestGreeting":"Mm. Someone sent you. I can always tell.","smudgeInventoryFull":"Hands full. Make room, then take it.","mobStalker":"Stalker","mobCrone":"Crone","dungeonSkullforgeName":"Skullforge","dungeonWildwoodGroveName":"Wildwood Grove","dungeonOpenChest":" to open loot chest","dungeonUpgradeHealthRegen":"Regen","dungeonUpgradeInstantHealth":"HP","dungeonUpgradeDamage":"Damage","dungeonUpgradeLifesteal":"Lifesteal","dungeonUpgradeDamageReduction":"Resistance","dungeonUpgradeThorns":"Thorns","dungeonUpgradeSpeed":"Speed","dungeonUpgradeJumpBoost":"Jump","dungeonUpgradeDoubleJump":"Air jump","dungeonRunFindBoss":"Find the Boss","dungeonRunFindBossDescription":"Somewhere deep in {{dungeon}} ({{difficulty}}), a boss waits. Clear each room to open the way onwards until you find it.","dungeonRunClearNextRoom":"Clear the Next Room","dungeonRunClearRoomDescription":"Defeat every monster here to open the door onwards.","dungeonRunRoomCleared":"Room {{room}} Cleared \u2013 {{time}}","dungeonRunRoomClearedDescription":"The door opened at {{time}} on the run clock.","dungeonRunReachBoss":"Go Through the Open Door","dungeonRunReachBossDescription":"The way ahead is open. Step through to face whatever waits beyond.","dungeonRunDefeatBossQuest":"Defeat the Boss","dungeonRunDefeatBossQuestDescription":"The door has sealed behind you. Defeat the {{boss}} to conquer {{dungeon}}.","dungeonRunDefeatBoss":"Slay the {{boss}}","dungeonRunDefeatBossDescription":"The door stays shut until the {{boss}} falls.","bossForgeWarden":"Forge Warden","bossIronForgeWarden":"Iron Forge Warden","bossCorruptedForgeWarden":"Corrupted Forge Warden","bossMoltenForgeWarden":"Molten Forge Warden","bossFrostWraith":"Frost Wraith","bossTatteredWraith":"Tattered Wraith","bossFrostKing":"Frost King","bossAccursedWraith":"Accursed Wraith","bossTikiTerror":"Tiki Terror","bossTikiTormentor":"Tiki Tormentor","bossTikiTitan":"Tiki Titan","bossTikiTyrant":"Tiki Tyrant","dungeonStatuePrompt":"Choose a boss","dungeonFight":"Fight","dungeonBossLocked":"Beat this dungeon\'s {{difficulty}} boss ({{boss}}) to unlock this boss","dungeonBossLockedUnseen":"Beat this dungeon\'s {{difficulty}} boss to unlock this boss","dungeonBossLockedUnseenElsewhere":"Beat {{dungeon}}\'s {{difficulty}} boss to unlock this boss","dungeonBossLockedElsewhere":"Beat {{boss}} in {{dungeon}} to unlock this boss","dungeonBossLockedCombat":"Reach {{skill}} to unlock this boss","dungeonBossLockedCombatLevel":"Combat Level {{level}}","dungeonTooFar":"Return to the statue to enter the dungeon.","dungeonWardSkullforge":"Talk to Watch Dog to enter Skullforge","dungeonWardFrozenHollow":"Beat Skullforge on Easy to open Frozen Hollow","dungeonWardWildwoodGrove":"Beat Frozen Hollow on Easy to open Wildwood Grove","dungeonWardTalkToWatchDog":"Talk to Watch Dog to enter ","dungeonWardBeat":"Beat ","dungeonWardToOpen":" to open ","skullforgeNeedsCombatLevel":"Skullforge needs Combat Level {{level}}. Train on the Zombies in the Hub\'s Badlands first!","dungeonNeedsCombatLevel":"This dungeon needs Combat Level {{level}}. Train on the Zombies in the Hub\'s Badlands first!","toCraft":" to craft","tutorialHoldToChop":" Hold to chop the tree\'s Maple Logs [[Maple Log]]","tutorialBridgeHint":" Place Maple Wood Planks [[Maple Wood Planks]] along the sparkles to cross the gap","tutorialWorkbenchPlanksHint":"Use the Workbench [[Workbench]] to craft Maple Wood Planks [[Maple Wood Planks]] from your logs","toUseFurnace":" to use furnace","toUseShowcase":" to use showcase","toOpenChest":" to open chest","toOpenMarket":" to open Market","toCollectFromHelper":" to collect","deathCoinsLost":"Lost {{amount}} [[Gold Coin]] on death","stoneGeneratorLimit":"Your island has room for {{max}} Stone Generators [[Stone Generator]]. Break one to make room for another.","stoneGeneratorGrowsCoalOre":"About 1 in every {{oneIn}} blocks your Stone Generators [[Stone Generator]] grow will now be Coal Ore [[Coal Ore]].","stoneGeneratorGrowsIronOre":"About 1 in every {{oneIn}} blocks your Stone Generators [[Stone Generator]] grow will now be Iron Ore [[Iron Ore]].","stoneGeneratorGrowsGoldOre":"About 1 in every {{oneIn}} blocks your Stone Generators [[Stone Generator]] grow will now be Gold Ore [[Gold Ore]].","islandHelperLimit":"Your island already has a Wheat Helper [[Wheat Helper]].","islandHelperNotEmpty":"Collect the Wheat [[Wheat]] in your Wheat Helper [[Wheat Helper]] before moving it.","islandHelperWorking":"Next Wheat [[Wheat]] in {{seconds}}s. Your Wheat Helper [[Wheat Helper]] works while you\'re on your island.","islandHelperCollected":"Wheat [[Wheat]] collected: +{{amount}}","islandHelperCollectedFull":"Wheat [[Wheat]] collected: +{{amount}}. Your Wheat Helper [[Wheat Helper]] was full! Empty it more often to keep it working.","islandHelperHolding":"Your inventory is full! Your Wheat Helper [[Wheat Helper]] still holds {{amount}}.","islandHelperNotYours":"Only the island\'s owner can collect from its Wheat Helper [[Wheat Helper]].","islandHelperFull":"Your Wheat Helper [[Wheat Helper]] is full and has stopped making Wheat [[Wheat]]. Empty it to get it working again.","islandHelperTuned":"Your Wheat Helper [[Wheat Helper]] now makes 1 Wheat [[Wheat]] every {{seconds}} seconds and holds up to {{capacity}}.","carrotHelperLimit":"Your island already has a Carrot Helper [[Carrot Helper]].","carrotHelperNotEmpty":"Collect the Carrots [[Carrot]] in your Carrot Helper [[Carrot Helper]] before moving it.","carrotHelperWorking":"Next Carrot [[Carrot]] in {{seconds}}s. Your Carrot Helper [[Carrot Helper]] works while you\'re on your island.","carrotHelperCollected":"Carrots [[Carrot]] collected: +{{amount}}","carrotHelperCollectedFull":"Carrots [[Carrot]] collected: +{{amount}}. Your Carrot Helper [[Carrot Helper]] was full! Empty it more often to keep it working.","carrotHelperHolding":"Your inventory is full! Your Carrot Helper [[Carrot Helper]] still holds {{amount}}.","carrotHelperNotYours":"Only the island\'s owner can collect from its Carrot Helper [[Carrot Helper]].","carrotHelperFull":"Your Carrot Helper [[Carrot Helper]] is full and has stopped making Carrots [[Carrot]]. Empty it to get it working again.","carrotHelperTuned":"Your Carrot Helper [[Carrot Helper]] now makes 1 Carrot [[Carrot]] every {{seconds}} seconds and holds up to {{capacity}}.","melonHelperLimit":"Your island already has a Melon Helper [[Melon Helper]].","melonHelperNotEmpty":"Collect the Melon Slices [[Melon Slice]] in your Melon Helper [[Melon Helper]] before moving it.","melonHelperWorking":"Next Melon Slice [[Melon Slice]] in {{seconds}}s. Your Melon Helper [[Melon Helper]] works while you\'re on your island.","melonHelperCollected":"Melon Slices [[Melon Slice]] collected: +{{amount}}","melonHelperCollectedFull":"Melon Slices [[Melon Slice]] collected: +{{amount}}. Your Melon Helper [[Melon Helper]] was full! Empty it more often to keep it working.","melonHelperHolding":"Your inventory is full! Your Melon Helper [[Melon Helper]] still holds {{amount}}.","melonHelperNotYours":"Only the island\'s owner can collect from its Melon Helper [[Melon Helper]].","melonHelperFull":"Your Melon Helper [[Melon Helper]] is full and has stopped making Melon Slices [[Melon Slice]]. Empty it to get it working again.","melonHelperTuned":"Your Melon Helper [[Melon Helper]] now makes 1 Melon Slice [[Melon Slice]] every {{seconds}} seconds and holds up to {{capacity}}."},"buildAFactory2Game":{"beltLimit":"Your island can hold {{amount}} belts","storageLimit":"Your island can hold {{amount}} storage blocks. Upgrade the Core for more.","seedDropIslandOnly":"Seeds can only be dropped or stored on your own island.","seedDropKept":"Deposit Seeds stay on islands: tap open ground on your island to plant this one.","machineHomesteadOnly":"Machines and belts only run on your Homestead","coreDepositBlocked":"Clear the block at {{x}}, {{y}}, {{z}} to make room for your island\'s new deposit, then tap the Core again.","coreDepositMove":"Your {{item}} at {{x}}, {{y}}, {{z}} is where your island\'s new deposit goes. Crouch and mine it to move it, then tap the Core again.","machineStatus_noPower":"No power: fuel a Generator","machineStatus_noPowerShort":"Not enough power: add Generators","machineStatus_noPowerWait":"Waiting for power","fuelSlotHandedBack":"{{item}} isn\'t fuel for this machine, so it\'s back in your inventory.","fuelSlotDropped":"{{item}} isn\'t fuel for this machine, and your inventory is full, so it\'s on the ground by the machine.","farmInputHandedBack":"A Mob Farm takes caged mobs and Spawner Blocks, so {{item}} is back in your inventory.","farmInputDropped":"A Mob Farm takes caged mobs and Spawner Blocks, and your inventory is full, so {{item}} is on the ground by the farm.","socketHandedBack":"Only a Coupler fits this socket, so {{item}} is back in your inventory.","socketDropped":"Only a Coupler fits this socket, so {{item}} is on the ground by the machine.","machineStatus_powerFull":"Power store full","machineStatus_noFuelCoal":"Needs fuel: Coal or Charcoal","coreRewardUnlocks":"New recipes:","stepPlaceGenerator":"Place the Generator beside your coal belt: a Splitter feeds it later","stepPlacePress":"Place the Press beside your iron line: a Splitter feeds it later","stepPlaceGeneratorAt":"Place the Generator at the arrow\\nA Splitter will feed it from your coal belt in a later quest","stepPlacePressAt":"Place the Press at the arrow\\nA Splitter will feed it from your iron line in a later quest","stepFuelGenerator":"Give your Generator Coal or Charcoal","stepMakeWire":"Put Copper Bars in your Wire Mill","stepMakePlates":"Put Iron Bars in your Press","arrowPlaceDrill":"Place a drill here","arrowReplaceDrill":"Replace this drill","arrowFaceDrill":"Face the drill here","arrowFuelDrill":"Fuel this drill","arrowFuelGenerator":"Fuel the Generator","arrowFuelEngine":"Fuel this engine","arrowFuelMachine":"Fuel this machine","arrowPowerDrill":"Power this drill","arrowFeedMachine":"Feed this machine","arrowPutMotorParts":"Put Motor parts in here","arrowKeepRunning":"Keep this running","arrowPopBelt":"Pop off, empty-handed","arrowSmeltHere":"Smelt it here","arrowRecycleParts":"Recycle parts here","arrowTapCoupler":"Tap with a Coupler","arrowTeachBench":"Teach this Assembler","arrowPickUp":"Pick this up","arrowPickUpChest":"Pick up this Chest","arrowBreakChest":"Break this Chest","arrowTurnMachine":"Turn this machine","arrowTurnBelt":"Turn belt into the Core","arrowTurnLoader":"Turn this Loader round","arrowSplitLines":"Split items onto own belts","arrowClearBlock":"Clear this block","arrowCollect":"Collect from here","arrowTakeCoal":"Take Coal here","arrowTakeRawIron":"Take Raw Iron here","arrowMineCoal":"Mine Coal here","arrowDigToCoal":"Dig here to reach Coal","arrowMineIron":"Mine iron here","arrowMineStone":"Mine stone here","arrowMineDepositStone":"Mine this deposit for stone","arrowTakeStone":"Take stone here","arrowMineCopper":"Mine Copper here","arrowChopTree":"Chop this tree","arrowPlaceChest":"Place a Chest here","arrowPlaceBelt":"Place a belt here","arrowPlaceFastBelt":"Place a Fast Belt","arrowSwapChest":"Swap in a belt","arrowBeltToCore":"Belt into the Core","arrowBeltToDrill":"Belt into this drill","arrowBeltCellsIn":"Belt Cells in here","arrowBeltSplitterSides":"Belt out both sides","arrowBeltLoaderToCore":"Belt it to the Core","arrowBeltLoaderOut":"Belt it to a machine","arrowAddLoader":"Add a Belt Loader","arrowAddPower":"Add more power","arrowWaitCoal":"Wait for the Coal","arrowPlaceSplitter":"Place a Splitter here","arrowSwapSplitter":"Swap in a Splitter","arrowSwapGenerator":"Swap in a Generator","arrowSwapPress":"Swap in a Press","arrowTurnSplitter":"Turn this Splitter","arrowPlaceSkyTap":"Place the Sky Tap","arrowPlaceAgainstTree":"Place against this trunk","arrowPlaceItHere":"Place it here","arrowPutBlockHere":"Put any block here first","arrowPlaceLaserOnTop":"Place a Laser on top","arrowPlaceReactorFrame":"Place a Reactor Frame here","arrowPlaceReactorGlass":"Place a Reactor Glass here","arrowPlaceBatteryCell":"Place a Battery Cell here","arrowPlaceFuelRod":"Place a Fuel Rod here","arrowPlaceCoolantChannel":"Place a Coolant Channel here","arrowPlaceGraphiteBlock":"Place a Graphite Block here","arrowPlaceGlassOrPort":"Place Reactor Glass or Port","arrowPlacePort":"Place the Reactor Port here","arrowSwapForCentrifuge":"Swap in a Centrifuge","arrowLayPipe":"Lay a pipe here","arrowPlaceCondenserFacing":"Place from the Centrifuge side","arrowPipeWaterIn":"Pipe water in here","arrowPipeCryoIn":"Pipe Cryo Coolant in here","arrowPlaceSmelter":"Place a Smelter here","arrowPlaceCrusher":"Place a Crusher here","arrowPlacePress":"Place a Press here","arrowPlaceShatterMill":"Place a Shatter Mill","arrowChargePack":"Charge your pack here","arrowFillSilo":"Fill this Silo","arrowUpgradeSilo":"Upgrade with the Dense Silo","arrowTapTerminal":"Tap the Terminal","arrowTillBehind":"Till behind it","arrowPlantBehind":"Plant seeds behind it","arrowFeedHopper":"Feed the Hopper","arrowTapHolding":"Tap holding {{item}}","arrowOpenCore":"Open the Core","arrowFeedCore":"Feed the Core","arrowBeltCharge":"Belt in the charge","arrowRestartCharge":"Restart the Charge","arrowPauseCharge":"Pause the Charge","arrowGrowIsland":"Grow your island","arrowGrowLater":"Grow once charged","arrowDropToWilds":"Drop to the Wilds","arrowDropToRuin":"Drop to a ruin","arrowDropToComet":"Drop to the comet","arrowHeadToComet":"Head for the comet","arrowBreakIsotopeHeart":"Break the Isotope Comet Heart","arrowOpenWorkbench":"Open the Workbench","arrowOpenMachineBench":"Open the Machine Bench","arrowOpenPartsBench":"Open the Parts Bench","arrowOpenToolBench":"Open the Tool Bench","arrowOpenAtomicBench":"Open the Atomic Bench","arrowPickPlant":"Pick a plant to grow","arrowBeltFuelPort":"Belt Uranium Pellets in","arrowPutFuelProp":"Put a block here first","arrowPlaceFuelLoader":"Place a Belt Loader here","arrowPlaceFuelChest":"Place a Chest here","arrowPutFuelPellets":"Put Uranium Pellets in here","arrowTurnFuelLoader":"Turn this Belt Loader","arrowPutFuelDrop":"Put a Belt Drop above","arrowPutFuelLift":"Put a Belt Lift below","arrowWaterPort":"Water it from a Condenser","arrowWrenchPort":"Wrench this Port","arrowBeltWastePort":"Belt Spent Pellets out","arrowOpenReactor":"Open the Reactor panel","arrowTurnOffHold":"Turn off Hold","arrowBreakWall":"Break here to add parts","arrowBreakForPort":"Break this, place the Port","arrowBreakRed":"Break this red block","arrowEmptySilo":"Empty this Silo first","arrowStartBattery":"Start your Battery here","arrowBreakStray":"Break this stray cell","stepClearForSmelter":"Clear the block in front of the Crusher: the Smelter goes there","stepMakeRoomForCrusher":"Break the Smelter and pick it up: the Crusher goes there first","stepSmelterAfterCrusher":"Place the Smelter in front of the Crusher","stepMineCopper":"Mine Copper Ore: low mounds of orange-flecked rock","coreTierUp":"Your Core reached tier {{tier}}! Your island grew.","coreTierUpLobby":"{{name}}\'s Core reached tier {{tier}}!","tierBurner":"Burner","tierCurrent":"Current","tierPrecision":"Precision","tierVoltaic":"Voltaic","tierStarforge":"Starwright","coreTitle":"Homestead Core","coreTierName":"Tier {{tier}}: {{name}}","coreStageName":"Starwright stage {{stage}}: {{name}}","coreRewards":"You get:","coreRewardDeposit":"A new deposit:","coreRewardDeposits":"New deposits:","coreMaxTier":"Your Core is at its highest tier.","coreTierReached":"Reached: Tier {{tier}} \\"{{name}}\\"","coreTierNext":"Next: Tier {{tier}} \\"{{name}}\\"","coreTierLocked":"Locked: Tier {{tier}} \\"{{name}}\\"","coreTierStart":"Your island started at this tier.","coreGave":"It gave you:","coreLockedRewards":"You will get:","coreLockedHint":"Reach tier {{tier}} first.","coreLockedStageHint":"Reach stage {{stage}} first.","coreBankedFor":"{{amount}}/{{total}} banked","coreTake":"Take","coreBankStop":"Stop banking","coreBankResume":"Bank again","coreBankPausedTag":"not banking","coreBankNote":"Belts bank what later tiers need. Take it back any time; belts will bank more unless you stop banking it.","coreTakeFull":"Your inventory is full: took {{amount}}.","stepFuelDrill":"{{Use}} the drill and put Coal in its fuel slot","stepPlaceSmelter":"Place the Smelter in front of the iron drill\\nItems leave by the yellow-framed front, which faces you","stepPlaceCrusher":"Place the Crusher in front of the iron drill\\nItems leave by the yellow-framed front, which faces you","stepMoveMachine":"Break the {{item}} at the arrow and place it where it belongs","machineLimit":"Your Core can run {{amount}} machines. Upgrade it to build more.","inventoryFull":"Your inventory is full.","nameTagTier":"Tier {{tier}} factory","nameTagLoading":"Loading island\u2026","scoreFactory":"Factory","scoreTier":"Tier {{tier}}","scoreStage":"Stage {{stage}}","toolNeeded":"{{block}} needs a better pickaxe: ","toolNeededAny":"Mine this with a pickaxe, or it drops nothing.","lookDeposit":"Mine it for {{item}}, or put a drill on it. Crouch and mine to move it","lookPickaxe":"Mine with: {{item}} or better","lookAnyPickaxe":"Mine with any pickaxe","lookOreAfloat":"Left by an Atomic Bomb\'s blast: mine it","lookToolTooWeak":"Your {{held}} can\'t mine this: use a {{item}} or better","lookToolTooWeakAn":"Your {{held}} can\'t mine this: use an {{item}} or better","lookNeedPickaxe":"Hold a {{item}} or better to mine this","lookNeedPickaxeAn":"Hold an {{item}} or better to mine this","lookNeedAnyPickaxe":"Hold a pickaxe to mine this","lookRuinChestName":"Ruin chest","lookRuinChest":"Open it for Machine Parts and the loot inside","lookSplitMode_leftRight":"Splits left and right","lookSplitMode_leftFront":"Splits left and ahead","lookSplitMode_frontRight":"Splits ahead and right","lookGateMode_gateLeft":"Sorts its item left","lookGateMode_gateRight":"Sorts its item right","lookWrenchNext":"Wrench: next {{state}}","lookWrenchTurn":"Wrench: {{use}} to turn it","lookWrenchPickUp":"Wrench: {{use}} to pick it up","lookNovaWrenchRun":"Nova Wrench: {{use}} to pick up this whole belt run","lookUse_mouse":"right-click","lookUse_touch":"tap","lookUseStart_mouse":"Right-click","lookUseStart_touch":"Tap","lookSplitDetail_leftFront":"Sends items left and ahead in turn, skipping a full side.","lookSplitDetail_frontRight":"Sends items ahead and right in turn, skipping a full side.","lookGateDetail_gateRight":"Tap it with an item: that item turns right, everything else goes straight on.","lookWrenchState_leftRight":"left and right","lookWrenchState_leftFront":"left and ahead","lookWrenchState_frontRight":"ahead and right","lookWrenchState_gateLeft":"sorts left","lookWrenchState_gateRight":"sorts right","itemPlural_ironBar":"Iron Bars","itemPlural_copperBar":"Copper Bars","itemPlural_goldBar":"Gold Bars","itemPlural_steelBar":"Steel Bars","itemPlural_ironPlate":"Iron Plates","itemPlural_motor":"Motors","itemPlural_logicBoard":"Logic Boards","itemPlural_relayCoil":"Relay Coils","itemPlural_machineHull":"Machine Hulls","itemPlural_voltiteCell":"Voltite Cells","itemPlural_diamond":"Diamonds","itemPlural_cometCore":"Comet Cores","itemPlural_fluidTank":"Fluid Tanks","itemPlural_uraniumPellet":"Uranium Pellets","itemPlural_spentPellet":"Spent Pellets","itemPlural_plutoniumPellet":"Plutonium Pellets","itemPlural_heatExchanger":"Heat Exchangers","itemPlural_batteryCell":"Battery Cells","itemPlural_containmentPlate":"Containment Plates","itemPlural_focusLens":"Focus Lenses","itemPlural_fuelRod":"Fuel Rods","lookWorkbench":"Makes tools, planks and the benches. Machines are made at the Machine Bench","lookPipeCondenserSide":"Pipes join a Condenser at its front","lookPipeMixerSide":"Pipes join a Coolant Mixer at its front","lookFurnace":"Smelts ore into bars by hand. Generators and Alloy Kilns are built from one","lookChest":"A machine puts what it makes into a Chest in front of it","lookAtomicRecipes":"Also takes {{list}}","lookLog":"Chop it for wood, or place a Tree Cutter with its back to the trunk","lookSapling":"Grows into a tree. A Tree Cutter replants it after each cut","lookStone":"Most machines take 8 stone of any kind","lookMessyStone":"A Crusher makes it into Sand, a Smelter back into Stone","lookGravel":"A Crusher makes it into Sand","lookSand":"A Smelter makes it into Glass","machineInput":"Input","machineInputFertiliser":"Fertiliser","machineInputBiomass":"Biomass","machineFuel":"Fuel","machineFuelFed":"Fuel comes from the machine behind it","machineFuelFeeds":"Spare fuel goes on to the machine in front","machineFuelKeepDig":"Keeps up to {{amount}} of what it digs as fuel, then pushes out the rest","machineFuelKeepCut":"Keeps up to {{amount}} logs as fuel, then pushes out the rest","machineBarMining":"Mining","machineBarCutting":"Cutting","machineBarPower":"Making power","machineBarMaking":"Making","machineBarFuel":"Fuel burning","machineStatus_noFuelLine":"Needs fuel: fill the first machine in the line","machineStatus_outputFullCore":"Output full: the Core needs no more of this. Belt it to a chest","machineOutput":"Output","machineStatus_running":"Working","machineStatus_noFuel":"Needs fuel: Coal, Charcoal, logs or planks","machineStatus_noInput":"Waiting for items","machineStatus_noInputShort":"Needs {{amount}} {{item}} (has {{have}})","machineStatus_outputFull":"Output full: put a chest or belt in front","machineStatus_outputFullSkyTap":"No room for the next item: empty a slot, or put a chest or belt in front","machineStatus_noDeposit":"Place it on top of a Deposit","machineStatus_badInput":"Can\'t use that item","wildsFirstArrival":"You keep your items if you die down here, and the home button (R) takes you back.","wildsRegion_dustFlats":"Dust Flats","wildsRegionNote_dustFlats":"Copper Ore pokes out of the open ground here, and dead trees give wood.","wildsRegionNote_dustFlatsCoring":"Break a whole copper outcrop here with the Starbore Drill: it may hold a Copper Deposit Seed.","wildsRegion_scorchedMesa":"Scorched Mesa","wildsRegionNote_scorchedMesa":"Gold Ore glints in the clay bands of the cliffs: mine it with an Iron Pickaxe.","wildsRegionNote_scorchedMesaGoldBars":"Gold Ore in these cliffs smelts into the Gold Bars your Core needs: mine it with an Iron Pickaxe.","wildsRegion_shatteredHighlands":"Shattered Highlands","wildsRegionNote_shatteredHighlands":"Coal and Iron Ore run in seams along the high peaks.","wildsRegionNote_shatteredHighlandsCoring":"Break a whole Coal or Iron seam here with the Starbore Drill: it may hold that ore\'s Deposit Seed.","wildsRegion_ruinFields":"Ruin Fields","wildsRegionNote_ruinFields":"Ruins on every side: open their chests for Salvage.","wildsRegion_saltFlats":"Salt Flats","wildsRegionNote_saltFlats":"Chalk, Sand and Clay, and nothing growing.","wildsRegion_survivorGrove":"Survivor Grove","wildsRegionNote_survivorGrove":"The one green place left: seeds, saplings and animals.","wildsRegionNote_survivorGroveSeeds":"Break the grass here for Wheat Seeds to plant on your island.","areaWilds":"The Wilds","areaHome":"Your Homestead","areaWildsReset":"Resets in {{time}}. Nothing you build here is kept.","wildsRenewSoon":"The Wilds reset in {{minutes}} min. After that, your next drop lands on fresh ground.","wildsRenewed":"The Wilds have reset: your next drop lands on fresh ground.","wildsNotKept":"The Wilds reset every hour: place chests and benches on your island.","bombWildsOnly":"Bombs only work in the Wilds.","bombBusy":"Another bomb is about to go off: wait for it.","bombSettling":"The Wilds are still settling: try again in {{amount}} s.","bombArmed":"Atomic Bomb armed: 30 s! It clears land {{radius}} blocks around: run far.","novaBombArmed":"Nova Bomb armed: 30 s! It clears land {{radius}} blocks around: run far.","bombBigger":"Want a bigger blast? A Nova Bomb clears {{radius}} blocks around: make one at the Atomic Bench.","bombCountdown":"Blast in {{amount}} s: get {{radius}} blocks clear!","wildsRenewedAround":"The Wilds have reset. The ground near you stays until you leave.","recalling":"Going home in {{secs}}...","recallInterrupted":"Recall interrupted!","homesteadLoadFailed":"Your island couldn\'t load.","homesteadPleaseRejoin":"Please rejoin to try again.","homesteadDuplicateSession":"Your island is open in another tab.","homesteadCloseAndRejoin":"Close the other tab and rejoin.","notYourIsland":"This is someone else\'s island: you can only build on and use your own.","visitList":"Islands to visit: {{names}}. Type /visit and a name.","visitNobody":"Nobody else has an island here right now.","visitNotFound":"Nobody here is called {{name}}. Type /visit to see who is.","visitSelf":"That\'s you! Type /home to go back to your island.","visitNotReady":"{{name}}\'s island is still loading. Try again in a moment.","visitWait":"Wait for your island to load first.","visitFromWilds":"Go home first: visits start from your island.","visitArrived":"Visiting {{name}}\'s island. Look around, then press the home button or type /home to go back.","visitOwnerTold":"{{name}} is visiting your island.","visitOwnerToldInvite":"{{name}} is visiting. Invite them from Islands to build together.","visitOwnerLeft":"{{name}} left, so you\'re back on your island.","visitTooSoon":"You can visit again in {{seconds}} s.","tpFromWilds":"Teleports can\'t start in the Wilds. Go home first.","tpToWilds":"Teleports can\'t reach the Wilds. Use the Drop Pad.","tpToLoading":"That island is still loading. Try again in a moment.","tpNoIsland":"You can\'t teleport there right now.","tpOtherInWilds":"{{name}} is in the Wilds, so they can\'t teleport.","tpOtherLoading":"{{name}}\'s island is still loading, so they can\'t teleport yet.","shopTravel":"Travel","shopGoHome":"Go Home","shopGoHomeButton":"Go","shopGoHomeDescription":"Go back to your island. From the Wilds, it takes 3 seconds.","shopIslands":"Your Islands","shopIslandsDescription":"Switch islands, start a new one, or invite friends to build with you.","shopIslandsButton":"Open","visitOwnerMoved":"{{name}} moved to another island, so you\'re back on yours.","islandTravelling":"Travelling to {{name}}\u2026","areaYourIsland":"Your island","areaCoopIsland":"Co-op island","islandMoveWait":"You can change islands again in {{seconds}} s.","islandsFull":"You have {{max}} islands, the most you can keep. Delete one to start a new island.","islandsTooFull":"Your islands hold too much to move. Collect any waiting items, or delete an island you don\'t need.","islandsBlockedDegraded":"This island didn\'t load. Switch to another one, or rejoin to try again.","islandsBlockedLoading":"Your island is still loading.","islandsBlockedNotHome":"Go back to your island to change islands.","islandsBlockedWilds":"Use your Recall Beacon to go home, then change islands.","islandsBlockedVisiting":"Go home to your own island to change islands.","islandsBlockedTravelling":"Step off the Drop Pad, or wait until you\'ve landed, to change islands.","islandsBlockedComet":"Break your comet\'s Heart, or wait for it to fade, to change islands.","islandsBlockedStuck":"This island didn\'t load. Rejoin to try again.","islandsRenameEmpty":"Give your island a name.","islandsRenameWait":"Wait a moment before renaming again.","islandsNameReserved":"Choose a different name for your island.","islandUnreadable":"Come back after the next update to open this island. It\'s safe.","islandCorrupt":"This island can\'t be opened right now.","islandDeleteNewer":"You can delete this island after the next update.","islandGone":"That island no longer exists.","islandOnIt":"You\'re on that island now.","islandMoveFailed":"Something went wrong moving islands, so you\'re still on this one.","islandCloseFailed":"Something went wrong moving islands. Rejoin to fix it.","islandStashKept":"Come back after the next update to change islands. Your items are safe.","islandItemsWaiting":"Make room in your inventory to get {{count}} items back.","islandItemsWaitingOne":"Make room in your inventory to get 1 item back.","islandsReplayHint":"Start a new island to play again from Tier 1. Open your Core, then Islands.","islandsNewsHint":"You can now start new islands, up to {{max}}. Open your Core, then Islands.","islandsItemsLeft":"Your items and level are waiting on {{name}}.","islandsJoinedLower":"You\'re on {{name}}. Open your Core, then Islands, to go back to your other islands.","islandArrivalFailed":"Something went wrong setting up this island. Rejoin to fix it.","islandsBlockedCoopMoving":"Taking you to {{island}}\u2026","islandsBlockedCoopUnreachable":"Couldn\'t open {{island}}. Try again, or switch to one of your islands.","coopFull":"{{island}} already has {{max}} players, the most it can have.","coopTooManyIslands":"You have {{max}} islands, the most you can keep. Delete one to join {{island}}.","coopInviteGone":"That invite has ended. Ask for a new one.","coopInviteNotHere":"{{player}} isn\'t in this game any more.","coopInviteMember":"{{player}} already plays on {{island}}.","coopInviteTheirFull":"{{player}} has {{max}} islands, so they can\'t join another.","coopInviteTooMany":"Wait for an answer before inviting more players.","coopInviteNotOn":"Go back to {{island}} to invite players.","coopManageThere":"Switch to {{island}} to rename it or manage its players.","coopOwnerOnly":"Only {{owner}} can do that on {{island}}.","coopOwnerLeave":"You own {{island}}. Remove everyone else, then stop sharing or delete it instead.","coopDeleteMembers":"Remove everyone else from {{island}} before deleting it.","coopKeepOwn":"Keep one island of your own while you play on shared ones.","coopOpenElsewhere":"{{island}} is busy right now. Try again in a minute.","coopNotReady":"{{island}} isn\'t ready yet. Try again soon.","coopIslandGone":"{{island}} can\'t be found right now. Try again later.","coopRemovedCard":"You\'re no longer a player on {{island}}. Dismiss it to clear it from your islands.","coopClaimThere":"Go to {{island}} to claim items left on it.","coopUnshareMembers":"Remove everyone else from {{island}} before you stop sharing it.","coopDeletedCard":"{{owner}} deleted {{island}}. Dismiss it to get your items from it back.","coopInvited":"{{owner}} invited you to {{island}}. Open Islands to join.","coopInviteRequest":"{{owner}} invited you to {{island}}","coopInviteNotNow":"Not now","coopInviteSent":"Invited {{player}}.","coopInviteDeclined":"{{player}} declined your invite.","coopInviteExpired":"{{player}} didn\'t answer your invite.","coopInviteExpiredHeld":"{{player}}\'s invite ran out before they could join. Invite them again from Islands.","coopJoinOwnerAway":"{{owner}} needs to be on {{island}} first. Try again soon.","coopOwnerAway":"{{player}} wants to join. Go back to {{island}} so they can.","coopJoinOwnerBusy":"{{owner}} can\'t share {{island}} just now. Try again soon.","coopOwnerBusy":"{{player}} wants to join {{island}}. Ask them to try again once you can change islands.","coopJoined":"{{player}} joined {{island}}.","coopWelcome":"You\'re building {{owner}}\'s {{island}} together. Your own islands are in Islands.","coopArrived":"{{player}} is on {{island}}.","coopLeft":"{{player}} left {{island}}. Their items are kept for the owner to claim.","coopLeftYou":"You left {{island}}. Your items there are kept for its owner.","coopRemovedOther":"{{player}} was removed from {{island}}. Their items are kept for the owner to claim.","coopRemovedYou":"{{owner}} removed you from {{island}}. Your items there are kept for them.","coopRemovedLater":"{{owner}} removed you from {{island}} while you were away.","coopDeletedLater":"{{owner}} deleted {{island}}. Your items from it are back with you.","coopSharingOwner":"{{player}} joined! Setting up {{island}} for you both\u2026","coopSharingMember":"Joining {{owner}}\'s {{island}}\u2026","coopVisitorsSent":"{{owner}} shared this island, so you\'re back on yours.","coopClaimed":"You took {{player}}\'s items.","coopClaimFull":"Your inventory is full. The rest of {{player}}\'s items are still kept for you.","coopClaimNewer":"Some of {{player}}\'s items need a game update. They\'re still kept for you.","coopLeftItemsBack":"Items players left on {{island}} are yours now.","coopUnshared":"{{island}} is yours alone again.","coopOpening":"Opening {{island}}. This can take up to a minute.","coopAloneShared":"You\'re the only player left on {{island}}. Stop sharing it from its card in Islands to play it in any game.","beltStepBack":"Step back to place a belt here","fellOffIsland":"The Wilds aren\'t open yet, so you\'re back on your island.","dropPadLocked":"The Drop Pad opens once your quests need the Wilds.","wildsNeedBeacon":"Craft a Recall Beacon at the Tool Bench before you go down.","dropPadNotYours":"This is someone else\'s Drop Pad: drop from your own.","dropMapTitle":"Drop Pad","dropMapSubtitle":"Where do you want to land?","dropBelow":"Below my island","dropBelowDescription":"Land on the ground under your island.","dropBelowLook":"Land under your island, in the {{look}}.","dropDig":"Back where I was","dropDigDescription":"Land where you last were: {{distance}} blocks away, at Y\xa0{{y}}.","dropDigFromAbove":"Your spot has been built over, so you\'re dropping from the sky above it.","dropRuin":"Nearest ruin","dropRuinSurface":"{{distance}} blocks away, on the surface.","dropRuinUnderground":"{{distance}} blocks away, in a cave: you land beside it.","dropRuinOldWorks":"{{distance}} blocks away, in an Old Works vault: you land beside it.","dropRuinOpen":"Open its chest for Salvage.","dropRuinDigDown":"The ruin is below you: follow the arrow and dig down to it.","dropRuinNone":"No ruins found yet. Ruins you pass in the Wilds show up here.","dropRuinMissing":"No ruin found, so you landed below your island.","dropOldWorks":"Old Works","dropOldWorksDescription":"{{distance}} blocks away: a fallen factory with a guarded vault below.","dropOldWorksMissing":"No Old Works in reach, so you landed below your island.","dropOldWorksLanded":"The vault is under this hall: find the ladder down and mind the Draugr.","dropGrove":"Survivor Grove","dropGroveDescription":"{{distance}} blocks away. The one green place left: break its grass for Wheat Seeds.","dropGroveMiddle":"Its middle, {{distance}} blocks away: break its grass for Wheat Seeds.","dropGroveMissing":"No Survivor Grove in reach, so you landed below your island.","dropOwedToLive":"A comet is already down, so you\'re dropping beside it.","dropOwedMissing":"Your comet can\'t fall right now, so you landed below your island.","dropStandOnPad":"Stand on your own Drop Pad to drop down.","dropRenew":"The Wilds reset in {{time}}. Nothing you build there is kept.","dropSalvageWhat":"What\'s Salvage?","dropSalvageIntro":"Ruin chests in the Wilds hold Salvage for you: 1 to 3 glinting Machine Parts each, once per chest. Cave chests hold more.","dropSalvageParts":"put them in a Recycler at home (Core tier 2) to turn them into random useful items.","dropSalvageCoil":"needed for your tier 3 Core, and until you reach it every {{amount}} Machine Parts you recycle give at least one.","dropSalvageSeedName":"Deposit Seed","dropSalvageSeed":"a rare item from the Recycler: plant it on your island to grow a new deposit that never runs out.","ruinArrow":"Ruin chest","ruinArrowOldWorks":"Old Works","ruinTrail":"{{count}} more ruin chests close by: follow the arrow to the nearest.","ruinTrailOne":"1 more ruin chest close by: follow the arrow.","ruinTrailNone":"No more ruin chests close by: pick Nearest ruin on your Drop Pad for more.","ruinTrailFar":"The next ruin chest is {{distance}} blocks away: follow the arrow, or pick Nearest ruin on your Drop Pad.","dropRuinCluster":"Open its chest for Salvage; {{count}} more chests are close by.","salvageGot":"Salvage! +{{amount}} ","salvageInChest":"Salvage! {{amount}} Machine Parts in this chest.","salvageIntro":"Salvage glows in ruin chests. Take it home and put it in a Recycler. Each chest pays you once.","salvageIntroLater":"Salvage glows in ruin chests. Keep it: at Core tier {{tier}} you can build a Recycler that turns it into useful items. Each chest pays you once.","salvageAlreadyArrow":"You\'ve had this chest\'s Salvage: follow the arrow to the next one.","salvageAlreadyNoted":"You\'ve had this chest\'s Salvage.","seedHold":"Tap open ground on your island to plant this Seed.","seedArrow":"Free ground","seedNoSpot":"No free ground for this Seed. Clear a spot away from your deposits.","seedPlanted":"A new deposit! Put a Burner Drill on it.","seedPlantedAnyDrill":"A new deposit! Put a drill on it.","seed_notYet":"This Seed can\'t be planted yet. Keep it for later.","seed_tierTooLow":"Upgrade your Core to tier {{tier}} to plant this Seed.","seed_noSlots":"Your island has room for {{amount}} planted deposits. Upgrade your Core for more.","seed_notGround":"Plant it on the ground of your island.","seed_notClear":"Clear the block above this spot first.","seed_tooClose":"Too close to another deposit. Try a few blocks further away.","seed_edge":"Too close to the edge. Try nearer the middle of your island.","depositMoveHint":"Crouch and mine to pick up this deposit and move it.","depositPickedUp":"Deposit picked up as its Seed. Tap open ground on your island to plant it there.","depositHasDrill":"Break the drill on this deposit first, then crouch and mine it to move it.","waterSpilled":"Spilled {{amount}} water","atomicRecipesHint":"Crushers now turn Wheat and Wheat Seeds into Biomass, not Fertiliser: smelt the Biomass to get Fertiliser.","rxFormedPorts":"Reactor built ({{w}}\xd7{{h}}\xd7{{d}}): add Reactor Ports for its fuel, water and Spent Pellets.","rxFormed":"Reactor built ({{w}}\xd7{{h}}\xd7{{d}}): belt Uranium Pellets into its Fuel Port and pipe it water.","rxFormedReady":"Reactor online ({{w}}\xd7{{h}}\xd7{{d}})!","rxFormedStart":"Reactor built ({{w}}\xd7{{h}}\xd7{{d}}): open it and press Start.","rxFormedNoWater":"Reactor built ({{w}}\xd7{{h}}\xd7{{d}}): pipe it water.","rxFormedNoFuel":"Reactor built ({{w}}\xd7{{h}}\xd7{{d}}): belt Uranium Pellets into its Fuel Port.","rxPaused":"Reactor paused: put back its missing block.","rxMelted":"Reactor meltdown! Break the Reactor Debris and put its blocks back.","falloutHere":"Radiation here for {{secs}} s more.","rxPowerSurge":"Power surge! Your first reactor is making power.","batteryFormed":"Battery built: your island stores {{cap}} more power.","batteryApart":"Battery down: your island holds {{cap}} less power.","batteryApartLost":"Battery down: your island holds {{cap}} less power, and {{lost}} stored power was lost.","rxLimit":"Your island has room for {{amount}} reactors.","rxStartNoRoom":"No room for a reactor here: start it on open ground.","batLimit":"Your island has room for {{amount}} Batteries.","batGrew":"That cell made your Battery {{w}}\xd7{{h}}\xd7{{d}} ({{count}} cells): break it to keep the {{w0}}\xd7{{h0}}\xd7{{d0}}.","batBoxLimit":"Your island has room for {{amount}} Batteries: take one apart to build this one.","rxNotYours":"Only this island\'s players can run its reactor.","rxSizeRange":"That size won\'t fit this reactor.","rxResizeTakesSilo":"That size would take in a Storage Silo with items in it: empty the Silo or pick another size.","rxSizeNotTaken":"The size didn\'t change from {{w}}\xd7{{h}}\xd7{{d}}: pick it again.","rxResizeFormed":"Take the Battery apart before changing its size.","rxResizeHot":"Shut the reactor down and let it cool to change its size.","rxResizeCooling":"Let it cool below {{pct}}% heat to change its size.","rxChangeSize":"Change size","rxOverdriveTier":"Overdrive opens at Atomic {{amount}}.","rxFillFirst":"Build your first reactor by hand to unlock Fill Shell.","rxTipFill":"Fill Shell is unlocked: it places a plan\'s shell from your inventory.","rxTipPortModes":"Right-click or tap a Port with the Wrench to switch it between fuel, water and waste.","rxTipSpent":"Spent Pellets: spin 4 into Plutonium in a Centrifuge, or crush them into Glow Dust.","rxTipOverdrive":"Overdrive is on your Reactor panel: +50% power, more heat.","rxTipCryo":"On Cryo your Coolant Channels cool twice as well: you need about half as many.","rxFillNothing":"The shell has nothing left to fill.","rxFillShort":"Fill Shell stopped. It needs {{amount}} more: ","rxApartScram":"Shut the reactor down and let it cool before taking it apart.","rxApartCooling":"Let it cool below {{pct}}% heat before taking it apart.","rxApartFull":"Your inventory is full. Make room to take the rest apart.","rxTitle":"Reactor","batTitle":"Battery","rxSubRun":"{{w}}\xd7{{h}}\xd7{{d}} \xb7 {{state}}","rxWide":"wide","rxTall":"tall","rxDeep":"deep","rxSmaller":"Smaller","rxBigger":"Bigger","rxSizeLine":"{{blocks}} blocks \xb7 up to {{water}} water/s","batSizeLine":"{{blocks}} blocks","rxLimitNoRods":"Add Fuel Rods inside to make power.","rxLimit_fuel":"Too few Fuel Rods: shut it down, break a wall block and add Fuel Rods or Graphite Blocks inside.","rxLimit_cooling":"Too little cooling: shut it down, break a wall block and add Coolant Channels beside the Fuel Rods.","rxLimitNoCooling":"Too little cooling: break a wall block and add Coolant Channels beside the Fuel Rods.","rxLimit_size":"Too small: make the reactor bigger.","rxLimitSizeRods":"Size holds it to about {{rods}} of its {{have}} Fuel Rods: make the reactor bigger.","rxLimitSizeRodsMax":"Size holds it to about {{rods}} of its {{have}} Fuel Rods at its biggest: build another reactor for more power.","rxLimit_sizeMax":"This is the biggest a reactor gets: build another one for more power.","rxIdleChannels":"{{count}} Coolant Channels touch no Fuel Rod: they cool nothing.","rxIdleChannelOne":"1 Coolant Channel touches no Fuel Rod: it cools nothing.","rxGrow_fuel":"Fuel Rods limit it to {{amount}} power/s: shut it down, break a wall block and add rods inside.","rxGrow_cooling":"Cooling limits it to {{amount}} power/s: shut it down, break a wall block and add Coolant Channels.","rxGrow_size":"Size limits it to {{amount}} power/s: shut it down, then tap its size above to build it bigger.","rxGrow_fuelOff":"Fuel Rods limit it to {{amount}} power/s: break a wall block and add rods inside.","rxGrow_coolingOff":"Cooling limits it to {{amount}} power/s: break a wall block and add Coolant Channels.","rxGrow_sizeOff":"Size limits it to {{amount}} power/s: tap its size above to build it bigger.","rxGrow_full":"No room inside for more at {{amount}} power/s: shut it down, then tap its size above to build it bigger.","rxGrow_fullOff":"No room inside for more at {{amount}} power/s: tap its size above to build it bigger.","rxBarCooling":"Cooling","rxBarSize":"Size","rxShellDone":"Every shell block is in place.","rxShopCarried":"{{count}} carried","rxShopShort":"{{count}} short","rxGuide":"Guide","rxShellHint":"Put 3 Reactor Ports anywhere on the walls, roof or floor: each takes the job the reactor still needs.","rxBad":"{{count}} blocks are in the wrong place: break the red ones.","rxBadOne":"1 block is in the wrong place: break the red one.","rxFill":"Fill Shell","rxFillLayout":"Fill","rxLayoutHide":"Hide layout","rxLayoutLine":"Blueprint layout: up to {{amount}} power/s","rxBpSaved":"Blueprint saved: {{w}}\xd7{{h}}\xd7{{d}}, up to {{max}} power/s.","rxBpCopiedYours":"{{player}} copied your reactor\'s Blueprint.","rxBpBlank":"Tap a built reactor first to copy its layout.","platesAssemblerTip":"Teach an Assembler Containment Plates to make them for you.","rxBpApplyNotYours":"Show a Blueprint on your own island\'s reactor.","rxBpShown":"Layout shown: Fill places it from your inventory.","rxBpShownNoFill":"Layout shown: place what the ghosts show.","rxApart":"Take apart","rxUpTo":"Up to \u26a1 {{amount}}/s","rxHeat":"Heat","rxBand_cold":"cool","rxBand_warm":"warm","rxBand_hot":"hot","rxBand_red":"overheating","rxFuel":"Fuel","rxWater":"Water","rxWaste":"Waste","rxFuelPellets":"pellets","rxFuelPellet":"pellet","rxFuelLeft":"{{time}} left","rxWaterOk":"enough","rxWaterNeeds":"needs {{rate}}/s","rxWaterAddCondenser":"add 1 Condenser","rxWaterAddCondensers":"add {{count}} Condensers","rxWaterRunsOut":"out in {{time}}","rxWasteSpent":"Spent Pellets","rxWasteFull":"full","rxWasteFullIn":"full in {{time}}","rxShopGhost":"Its ghosts in the plan are this colour.","rxThrottleWaterOut":"Water runs out in {{time}} at this power.","rxThrottleWaterDry":"Water can\'t keep up at this power: lower it.","rxWarnWater":"Your reactor is running out of water: add Condensers or lower its Power.","rxWarnCryo":"Your reactor is running out of Cryo: add Coolant Mixers or lower its Power.","rxWarnWaste":"Your reactor\'s Waste Port is nearly full: belt its Spent Pellets out or it will stop.","rxWasteTaken":"You took {{count}} Spent Pellets.","rxWasteTakenOne":"You took 1 Spent Pellet.","rxWasteTakenDropped":"You took {{count}} Spent Pellets; {{dropped}} dropped at your feet, as your inventory is full.","rxWasteTakenDroppedOne":"Your inventory is full: your Spent Pellet dropped at your feet.","rxFuelLoaded":"You loaded {{count}} Uranium Pellets.","rxFuelLoadedOne":"You loaded 1 Uranium Pellet.","rxFuelLoadedPu":"You loaded {{count}} Plutonium Pellets.","rxFuelLoadedPuOne":"You loaded 1 Plutonium Pellet.","rxFuelLoadedFull":"The Fuel Port is full.","rxPerPellet":"\u26a1 {{amount}} per Pellet","rxWhy_perPellet":"Each Pellet makes more power when its Fuel Rods touch other Fuel Rods or Graphite Blocks.","rxScram":"Shut down","rxStart":"Start","rxOverdrive":"Overdrive","rxThrottle":"Power","rxDamage":"Damage","rxDamage_healing":"healing","rxDamage_holding":"holding","rxDamage_rising":"rising: cool it","rxOdConfirmTitle":"Turn on Overdrive?","rxOdConfirmBody":"+50% power and much more heat for 10 minutes: if cooling runs short, it can melt down.","rxOdConfirm":"Turn it on","rxCancel":"Cancel","rxApartConfirmTitle":"Take the reactor apart?","rxApartConfirmBody":"Its blocks and fuel go back to your inventory.","rxResizeConfirmTitle":"Change the reactor\'s size?","rxResizeConfirmBody":"It stops making power until the new shell is built.","batApartConfirmTitle":"Take the Battery apart?","batApartConfirmBody":"Its blocks go back to your inventory, and your island holds {{cap}} less power: anything stored above that is lost.","batApartConfirmBodyPlan":"Its blocks go back to your inventory.","rxMeltedBody":"Break the Reactor Debris, put back the blocks its ghost shows, and water it before you start it.","rxAlarmSiren":"Reactor overheating, {{amount}}% damaged: a meltdown blasts the land around it!","rxAlarmDamaged":"Reactor {{amount}}% damaged: it heals while it runs cool.","rxAlarmCountdown":"Meltdown in {{amount}}","rxState_unformed":"Not built","rxState_noRoom":"No room","rxState_running":"Running","rxState_idle":"Idle","rxState_noFuel":"No fuel","rxState_noWater":"No water","rxState_wasteFull":"Waste Port full","rxState_paused":"Paused","rxState_scram":"Shut down","rxState_melted":"Melted","rxState_noFuelPort":"No Fuel Port","rxState_noWaterPort":"No Water Port","rxState_noWastePort":"No Waste Port","rxState_tooHot":"Too hot","rxFix_unformed":"Place the blocks the ghosts show.","rxFix_noRoom":"Start it again on open ground on your island, clear of other reactors and Batteries.","rxFix_idle":"Raise Power to start.","rxFix_noFuel":"Belt Uranium Pellets into the Fuel Port, or tap it holding some.","stepFuelFromCentrifuge":"Collect Uranium Pellets from your Centrifuge for the Fuel Port.","stepFuelLoader":"Feed the Fuel Port from a Chest through a Belt Loader.","stepFuelChest":"Put Uranium Pellets in the Chest behind the Belt Loader.","stepFuelTurnLoader":"Turn the Belt Loader to face the Fuel Port.\\nWrench it, or place it again from behind.","stepFuelRoofDrop":"Belt Uranium Pellets down a Belt Drop on top of the Fuel Port.","stepFuelFloorLift":"Belt Uranium Pellets up a Belt Lift under the Fuel Port.","rxFix_noWater":"Pipe a Condenser\'s front to the Water Port.","rxFix_wasteFull":"Empty the Waste Port: tap it, or put a belt or chest on it.","rxFix_paused":"A block is missing: put it back to restart.","rxFix_scram":"Cooling. Press Start when it\'s cool.","rxFix_scramCool":"Press Start.","rxFix_melted":"Break the Reactor Debris, then put back what the ghosts show.","rxFix_noFuelPort":"No Fuel Port: add a Reactor Port, or Wrench a spare one.","rxFix_noWaterPort":"No Water Port: add a Reactor Port, or Wrench a spare one.","rxFix_noWastePort":"No Waste Port: add a Reactor Port, or Wrench a spare one.","rxFix_tooHot":"Too hot: lower Power or add Coolant Channels.","batBreakNote":"Breaking any block of it takes {{cap}} off your island\'s store.","rxBarRods":"Rods","rxMost":"Most it can make: \u26a1 {{amount}}/s","rxHeatPct":"Heat {{pct}}%","rxHeatSettles":"\u2192 {{pct}}% in {{time}}","rxPlanHeat":"At full power: heat {{pct}}%","rxLayer":"Layer {{n}} of {{of}}","rxLayerShort":"L{{n}}/{{of}}","rxLayerUp":"Layer up","rxLayerDown":"Layer down","rxPowerOut":"Power","rxStoreLine":"store {{pct}}% \xb7 full in {{time}}","rxStoreDraining":"store {{pct}}% \xb7 draining","rxStorePct":"store {{pct}}%","rxStoreFull":"store full: lower Power to save fuel","rxStoreFullOnly":"store full","rxFix_cryoCut":"The Coolant run no longer reaches a Water Port: add a Port where it meets the shell.","rxWaterOkStored":"enough \xb7 {{amount}} stored","rxWaterNoSupply":"no supply","rxFuelEmpty":"load Uranium Pellets","rxDamageLine":"Damage {{pct}}%","rxOdLeft":"Overdrive {{time}}","rxChain":"At {{pct}}%: \u26a1 {{out}}/s \xb7 heat {{heat}}% \xb7 {{coolant}}","rxChainPellets":"{{amount}} pellets/min","rxRateWater":"{{rate}} water/s","rxRateCryo":"{{rate}} Cryo/s","rxTapHint":"Tap any part of this panel to see what it does.","rxKeepSize":"Keep this size","rxStarter":"Starter","rxBlocks":"{{blocks}} blocks","rxBlocksOne":"1 block","rxSubPlanShort":"plan","rxPlanAtFull":"at full power","rxPlanPerMin":"{{amount}}/min","rxPlanPellets":"pellets at full power","rxPlanOrCryo":"at full power, or {{rate}} Cryo/s","rxPlanLeft":"{{count}} blocks left: place what the ghosts show, or press Fill Shell.","rxPlanLeftNoFill":"{{count}} blocks left: place what the ghosts show.","rxPlanLeftOne":"1 block left: place what the ghost shows, or press Fill Shell.","rxPlanLeftNoFillOne":"1 block left: place what the ghost shows.","rxWhy_rodOne":"Fuel Rod: 1 Fuel Rod or Graphite Block beside it boosts it to {{heat}} power/s.","rxStoreUsesMore":"store {{pct}}% \xb7 island uses more","rxPlanReady":"Every block is in place.","rxDamagedHeals":"Damaged {{pct}}%: it heals while heat stays under 90%.","rxWaterShortLine":"Water covers {{pct}}% of the heat: add {{count}} Condensers.","rxWaterShortPipe":"Water covers {{pct}}% of the heat: pipe more to the Water Port.","rxCryoShortLine":"Cryo covers {{pct}}% of the heat: add {{count}} Coolant Mixers.","rxCryoShortPipe":"Cryo covers {{pct}}% of the heat: pipe more Cryo to the Water Port.","rxFix_cryoLow":"Cryo is running low: feed the Coolant Mixer Biomass.","rxOdShortWater":"Overdrive needs {{rate}} more water/s to make more power.","rxOdShortCryo":"Overdrive needs {{rate}} more Cryo/s to make more power.","rxHotLine":"Hot: it can\'t heal damage above 90% heat.","rxWillOverheat":"At {{pct}}% it overheats in about {{time}}: lower Power below {{safe}}%.","rxSettling":"Running at {{pct}}%: heat settles at {{heat}}% in about {{time}}.","rxSteady":"Running steady at {{pct}}%.","rxCryo":"Cryo Coolant","rxCryoAddMixers":"add {{count}} Coolant Mixers","rxCryoPlusWater":"+ {{rate}} water/s","rxStarting":"Starting\u2026","rxWhy_rodAlone":"Fuel Rod: alone it makes {{heat}} power/s; each Fuel Rod or Graphite Block beside it boosts it.","rxCryoAddMixer":"add 1 Coolant Mixer","rxWaterAddCondenserOrCryo":"add 1 Condenser, or use Cryo","rxWaterAddCondensersOrCryo":"add {{count}} Condensers, or use Cryo","rxWaterShortLineOne":"Water covers {{pct}}% of the heat: add 1 Condenser.","rxWaterShortLineOrCryo":"Water covers {{pct}}% of the heat: add {{count}} Condensers, or cool it with Cryo.","rxWaterShortLineOneOrCryo":"Water covers {{pct}}% of the heat: add 1 Condenser, or cool it with Cryo.","rxCryoShortLineOne":"Cryo covers {{pct}}% of the heat: add 1 Coolant Mixer.","rxFix_cryoLowWater":"Cryo is running low: pipe water to the Coolant Mixer.","rxFix_noCryo":"No Cryo: feed the Coolant Mixer Biomass and pipe it water.","rxThrottleCryoOut":"Cryo runs out in {{time}} at this power.","rxThrottleCryoDry":"Cryo can\'t keep up at this power: lower it.","rxGrow_coolingCryo":"Cooling limits it to {{amount}} power/s: add Coolant Channels through a wall, or cool it with Cryo.","rxWhy_fuel":"Fuel Rods burn Uranium Pellets from the Fuel Port; more Power burns them faster.","rxWhy_water":"Water carries heat out through the Coolant Channels; more Power needs more water.","rxWhy_cryo":"Cryo Coolant carries more heat than water: you need a fifth as much, and each Coolant Channel cools twice as well.","rxWhy_heat":"Heat follows Power. Over 100% the reactor takes damage, and at 100% damage it melts down.","rxWhy_core":"Fuel Rods make more heat for each Fuel Rod or Graphite Block beside them; a Coolant Channel cools only when it touches one.","rxWhy_rod":"Fuel Rod: {{count}} Fuel Rods or Graphite Blocks beside it boost it to {{heat}} power/s.","rxWhy_channel":"Coolant Channel: it touches a Fuel Rod, so it cools {{amount}} power/s.","rxWhy_deadChannel":"This Coolant Channel touches no Fuel Rod, so it cools nothing: move it next to one.","rxWhy_graphite":"A Graphite Block boosts every Fuel Rod it touches.","rxWhy_bars":"It makes no more than its lowest bar: shut it down and break a wall block to add Fuel Rods or Coolant Channels, or build it bigger.","rxWhy_power":"Power goes to your island\'s store; what a full store can\'t take is lost.","rxWhy_waste":"Each Uranium Pellet leaves a Spent Pellet: start a belt on the Waste Port, or tap the Port.","rxWhy_overdrive":"+50% power and heat for 10 minutes. Watch the heat.","rxWhy_startFirst":"Press Start, then set Power.","batState_charging":"Charging","batState_draining":"Draining","labelSiloCount":"{{count}} in Silo","stallTag_noFuel":"Needs fuel","stallTag_outputFull":"Output full","stallTag_noDeposit":"No deposit","stallTag_badInput":"Wrong item","stallTag_noPower":"Needs power","stallTag_notTaught":"Teach it","stallTag_noTree":"No tree","stallTag_noSky":"Sky blocked","stallTag_noCrops":"No crops","stallTag_noWater":"Needs water","stallTag_noOutlet":"No outlet","batState_full":"Full","batState_steady":"Steady","batMade":"Made","batMadeNote":"into your island\'s store","batUsed":"Used","batUsedNote":"by your machines","batStoredOf":"{{amount}} of {{cap}}","batWillHold":"Holds {{cap}} once built","batAdds":"This Battery adds {{cap}}.","batLine_charging":"Charging: full in {{time}}.","batLine_draining":"Draining: empty in {{time}}. Make more power or turn some machines off.","batLine_full":"Full: build another Battery to store more.","batLine_steady":"Holding steady.","batLine_empty":"Empty: make more power or turn some machines off.","batWhy_made":"Power your reactors, Generators and Solar Panels make goes into the store.","batWhy_used":"Power your machines use comes out of the store.","batWhy_store":"Every Battery and Charge Vault adds to your island\'s one store.","batPartsDone":"Every part is in place.","batPower":"power","lookPortMode_fuel":"Fuel Port: takes Uranium and Plutonium Pellets","lookPortMode_water":"Water Port: takes water","lookPortMode_waste":"Waste Port: gives out Spent Pellets","lookPortState_fuel":"Fuel Port","lookPortState_water":"Water Port","lookPortState_waste":"Waste Port","lookPortWrench":"With the Wrench, {{use}} it to make it a {{state}}","lookPlanFormed":"{{kind}} {{w}}\xd7{{h}}\xd7{{d}}","lookPlanToBuild":"{{kind}} {{w}}\xd7{{h}}\xd7{{d}} \xb7 {{count}} to build","lookPlanTakeOut":"{{kind}} {{w}}\xd7{{h}}\xd7{{d}} \xb7 {{count}} to take out","lookPlanNoRods":"{{kind}} {{w}}\xd7{{h}}\xd7{{d}} \xb7 add a Fuel Rod inside","lookPlanDone":"{{kind}} {{w}}\xd7{{h}}\xd7{{d}} \xb7 every block is in place","lookPlanCtrl":"Tap it to open its panel.","lookWhy_reactor_edge":"Edges take only Reactor Frames: break this, and put Ports in a wall, the roof or the floor.","lookWhy_reactor_cap":"The roof and floor take Reactor Glass or a Port: break this.","lookWhy_reactor_wall":"Walls take Reactor Glass or a Port: break this.","lookWhy_reactor_inside":"Inside takes Fuel Rods, Graphite Blocks and Coolant Channels: break this.","lookWhy_ctrl":"Only a Reactor Frame goes here: break this.","lookWhy_blocked":"This block is in the way: break it.","depositHold":"Place it on open ground on your island.","depositNoSpot":"No free ground for this deposit. Clear a spot away from your other deposits.","depositNotGround":"Place it on open ground on your island.","depositOwnIsland":"Deposits can only go on your own island.","depositPlaced":"Deposit moved!","depositRestored":"Your island had no {{item}} for Core tier {{tier}}: one is on your island now.","depositRestoredHeld":"Your island had no {{item}} for Core tier {{tier}}: its Seed is in your inventory. Tap open ground on your island to plant it.","depositMissing":"{{item}}: your island was missing {{missing}} of {{total}}. Back on your island now.","depositMissingSeed":"{{item}}: your island was missing {{missing}} of {{total}}. Its Seed is in your inventory: tap open ground on your island to plant it.","depositMissingSeeds":"{{item}}: your island was missing {{missing}} of {{total}}. Their Seeds are in your inventory: tap open ground on your island to plant them.","depositMissingMixed":"{{item}}: your island was missing {{missing}} of {{total}}. Some are back on your island, the rest are Seeds in your inventory: tap open ground on your island to plant them.","depositStillMissing":"{{item}}: {{left}} more will come back once there\'s room on your island or in your inventory.","coreHandOver":"Add what the Core needs","coreNothingHeld":"Belt these into the Core, or carry them here.","coreKeepRest":"The Core takes no more {{item}} for now: keep the rest to craft belts.","coreDeposit":"Add {{amount}}","tunnelNoExit":"No exit yet: place another Belt Tunnel up to 5 blocks ahead, facing the same way.","tunnelExitAhead":"Items come out of the Belt Tunnel {{cells}} blocks ahead.","tunnelEntranceBehind":"Tunnel exit: items from the Belt Tunnel {{cells}} blocks back come out here.","tunnelNoEntrance":"This tunnel exit has no entrance. Place the entrance first, then the exit ahead of it.","coreBankedLater":"Banked for later tiers:","coreGrow":"Grow island","coreBring":"Bring:","coreItTook":"It took:","coreItNeeds":"It will need:","coreStatIsland":"Island","coreStatMachines":"Machines","coreStatBelts":"Belts","coreStatStorage":"Storage","coreRecipeTap":"Tap one to see what it is.","coreReady":"Your Core has everything it needs. Tap it to grow your island!","coreMachineCount":"Machines: {{amount}}/{{total}}","coreBeltCount":"Belts: {{amount}}/{{total}}","coreStorageCount":"Storage: {{amount}}/{{total}}","coreRewardItem":"A reward:","machineDigging":"Digging:","machineCutting":"Cutting:","machineDigsFixed":"Dense ore: {{perMin}} a minute under any drill or coupler. More deposits dig more.","machineStatus_noTree":"Place it with its back against a tree trunk","machineStatus_treeGrowing":"Waiting for the tree to grow","recipesCuts":"Cuts the tree behind it, then replants it \xb7 {{seconds}} s a cut","recipeAnyTree":"Any tree\'s logs","currentQuest":"Current quest","questChapter":"Tier {{tier}}: {{name}}","questCore":"Core {{percent}}%","questCoreLabel":"Next tier, cost and charge: {{have}}/{{need}}","questStepsDone":"{{amount}} done","questStepsToggle":"Steps {{done}}/{{total}}","questDepth":"Y\xa0{{y}} \u2192 {{target}}","questDepthReached":"Y\xa0{{y}} \u2713","questAlsoDownHere":"Also down here:","questAlsoItem":"{{item}}: {{have}} of {{need}}","questAlsoDepth":"Y\xa0{{y}}","questReward":"Reward:","questDone":"Quest complete!","questDoneNamed":"Quest complete: {{name}}","questLineFinale":"You\'ve reached the end of the Atomic Age! Place your Nova Trophy, and Star and Matter orders go on at the Forge Hopper.","questLineFinaleLobby":"{{name}} reached the end of the Atomic Age!","novaTrophyPlaced":"Your Nova Trophy stands: the Atomic Age is yours!","questLineComplete":"Atomic Age complete","quest_drills":"Drills on Coal and Iron","quest_smelter":"Your First Line","quest_crusher":"Double Your Bars","quest_copper":"Copper from the Wilds","quest_recallBeacon":"A Way Home","quest_upgradeCore":"Upgrade the Core to Tier {{tier}}","quest_generator":"Power Up","quest_wireAndPlates":"Wire and Plates","quest_routing":"Route Your Belts","quest_growDeposit":"Grow a Deposit","quest_treeCutter":"Wood on Tap","quest_beltLift":"Up a Level","goal_beltLift":"Belt Lifts and Belt Drops carry items up and down a level, so lines can stack and save room.","stepBeltUp":"Run a machine\'s belt up a Belt Lift into a chest or machine on top","stepBeltDown":"Run a belt down a Belt Drop into a chest or machine below","quest_beltTunnel":"Crossing","goal_beltTunnel":"A Belt Tunnel takes a line under up to 4 blocks, so two lines can cross.","stepBeltTunnel":"Run a line under another through a Belt Tunnel into a chest or machine","stepPlaceTreeCutter":"Place the Tree Cutter with its saw-toothed back against a tree trunk","stepCutterLogs":"Fuel the Tree Cutter with a log or Coal","stepIronOffCore":"Add a chest to your iron line\'s end: the Core wants no more Iron Bars","stepGlassOffCore":"Add a chest to your glass line\'s end: the Core wants no more Glass","stepSplitIronLine":"End your iron line in a Splitter: Press one side, a chest the other","stepSplitCoalBelt":"Swap a coal belt for a Splitter between the Generator and iron drill","stepSplitCoalBeltDry":"Your Generator ran out of Coal: split your coal belt to feed it","stepSwapChestForSplitter":"Swap the Chest at the arrow for a Splitter","stepSwapBeltForMachine":"Swap the belt at the arrow for your {{item}}","stepTurnSplitter":"Turn the Splitter at the arrow to carry the way the belt runs\\nA belt runs away from you when you place it","stepTurnFromSplitter":"Turn the {{item}} so its front faces away from the Splitter","stepBeltSplitterToIron":"Belt the Splitter\'s other side into the iron drill","stepChestBesideSplitter":"Place a Chest at the arrow for the rest of the bars","stepCoalToGenerator":"Belt Coal into both the Generator and the iron drill","stepBarsToPress":"Belt Iron Bars into both the Press and a chest","stepCarryGoldBars":"Carry Gold Bars to the Core: from your iron line\'s chest or Recycler","stepSplitForKiln":"Put a Splitter after your iron Crusher: Smelter and Kiln either side","stepPickUpForSplitter":"Pick up the {{item}} at the arrow: a Splitter goes there","stepPlantSeed":"Hold the {{item}} and {{use}} open ground\\nOn your island","stepDrillOnSeed":"Put a drill on your new deposit: it never runs out","stepCraft":"Craft a {{item}} at the Workbench","stepGatherChopTree":"Chop a tree for logs","stepGatherMineStone":"Mine Stone","stepGatherMineDepositStone":"Mine the Stone Deposit for Stone","stepGatherMineCoal":"Mine Coal","stepGatherTakeCoal":"Take Coal","stepCraftAn":"Craft an {{item}} at the Workbench","stepCraftMachineBench":"Craft a {{item}} at the Machine Bench","stepCraftMachineBenchAn":"Craft an {{item}} at the Machine Bench","stepCraftPartsBench":"Craft a {{item}} at the Parts Bench","stepCraftPartsBenchAn":"Craft an {{item}} at the Parts Bench","stepCraftToolBench":"Craft a {{item}} at the Tool Bench","stepCraftToolBenchAn":"Craft an {{item}} at the Tool Bench","stepCraftAtomicBench":"Craft a {{item}} at the Atomic Bench","stepCraftAtomicBenchAn":"Craft an {{item}} at the Atomic Bench","stepCraftAnotherCoupler":"Craft another Power Coupler at the Parts Bench","stepCraftHammerForDrill":"Craft an Iron Hammer at the Tool Bench\\nThe Starbore Drill is built from it","questRowFor":"for the {{items}}","stepPlaceStation":"Place your {{item}} on your island","madeAtWorkbench":"The {{item}} is made at the Workbench: follow the arrow.","madeAtMachineBench":"The {{item}} is made at the Machine Bench: follow the arrow.","madeAtPartsBench":"The {{item}} is made at the Parts Bench: follow the arrow.","madeAtToolBench":"The {{item}} is made at the Tool Bench: follow the arrow.","madeAtAtomicBench":"The {{item}} is made at the Atomic Bench: follow the arrow.","craftHere":"Craft the {{item}} here: pick it in the recipe list.","toolBenchNoPower":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: your machines use all the power you make. Build another Generator.","toolBenchNoPowerFuel":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: fuel your Generator.","toolBenchNoPowerFuelEngine":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: fuel your Volt Engine.","toolBenchNoPowerBuild":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: build a Generator.","toolBenchNoPowerFilling":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: it is filling up, so try again soon.","toolBenchNoPowerAtomic":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: your machines use all the power you make. Raise your reactor\'s Power or add a Generator.","toolBenchNoPowerBuildAtomic":"The Tool Bench needs {{power}} stored power and your island has {{stored}}: run a reactor or build a Generator.","toolBenchUsedPower":"Used {{power}} island power ({{left}} left).","stationsHandedOver":"New: workstations! Machines are made at the Machine Bench, parts at the Parts Bench and tools at the Tool Bench.","stepPlaceDrillOnCoal":"Place the drill on the Coal Deposit","stepPlaceDrillOnCoalFacing":"Place the drill on the Coal Deposit from the iron side\\nIts front faces you, and Coal comes out there","stepPlaceDrillOnIron":"Place the drill on the Iron Deposit","stepCoalDrillFuelled":"A Burner Drill on the Coal Deposit","stepIronDrillFuelled":"A fuelled Burner Drill on the Iron Deposit","stepBeltCoalToIron":"Lay belts from your coal drill\'s front into your iron drill","stepBeltCoalRoute":"Belt your coal drill into your iron drill: follow the yellow arrows","stepBeltCoalRouteFirst":"Belt your coal drill into your iron drill along the yellow arrows\\nA belt runs away from you as you place it","stepTurnCoalDrill":"Turn your coal drill to face the iron drill: place it again\\nA machine faces you when you place it","stepTurnCoalDrillArrow":"Turn your coal drill to face the arrow: break and place it again\\nIt faces you as you place it","stepPlaceCoalDrillFacing":"Place the drill back on the Coal Deposit from the iron drill\'s side","beltFacingHint":"A belt runs away from you when you place it.","stepCoalReachesLine":"Let the Coal ride in: the iron drill passes it down the line","stepLineRunsAway":"Your iron line runs on belted Coal: no fuelling by hand","stepChestInFront":"Place a Chest in front of it: items come out there","stepPlaceFurnace":"Place your Furnace: Raw Iron is smelted in it","stepSmeltIron":"Smelt Raw Iron into Iron Bars in your Furnace: 2 and a Coal each","stepUseDropPad":"Step on the Drop Pad to reach the Wilds below","stepGoHomeFirst":"Back to your island: press the home button (R)","stepGetDiamond":"Find Diamonds deep in the Wilds","stepHandOver":"{{Use}} the Core and hand over what you carry","stepGrowIsland":"{{Use}} the Core and press Grow island","stepHandOverItem":"{{Use}} the Core and hand over your {{item}}","stepBeltItem":"Belt {{item}} into the Core","stepBeltCount":"Belt {{amount}} {{item}} into the Core","stepBeltCountCarried":"Belt {{amount}} {{item}} into the Core\\nOr {{use}} the Core to hand over any you carry","stepBeltItemCarried":"Belt {{item}} into the Core\\nOr {{use}} the Core to hand over any you carry","stepPopCoreBelt":"Pop the {{item}} off the Core\'s belt\\nThe Core takes no more: {{use}} the belt with an empty hand","stepCoreRefusedReroute":"Belt {{item}} into this machine, not the Core\\nThe Core takes no more: then {{use}} its belt with an empty hand to clear it","stepBeltPelletsShared":"Belt {{item}} into the Core\\nYour reactor burns Pellets too: your new Uranium Deposit helps","stepBeltPelletsSharedCarried":"Belt {{item}} into the Core\\nYour reactor burns Pellets too: your new Uranium Deposit helps\\nOr {{use}} the Core to hand over any you carry","stepCraftMotors":"Craft Motors at the Parts Bench","stepSalvageRelayCoils":"Recycle Machine Parts into Relay Coils\\nYou get one at least every {{amount}} Machine Parts","stepEmptyRecycler":"Take the items out of the Recycler so it keeps recycling","stepTakeRelayCoils":"Take your Relay Coils out of the Recycler","stepTakeRelayCoilsChest":"Take your Relay Coils from the chest at the arrow","stepPlaceDrillOnStone":"Place the drill on the Stone Deposit","stepPlaceDrillOnCopper":"Place the drill on the Copper Deposit","stepPlaceInLine":"Place a {{item}} at the arrow","stepPlaceInLineAn":"Place an {{item}} at the arrow","stepClearForMachine":"Clear the block at the arrow: the {{item}} goes there","stepCoreInWay":"The Core is in the way: break this {{item}} and place it turned","stepFuelLine":"Fuel only the line\'s drill: it passes Coal on to each machine in front","fuelPassedHint":"Coal passed down your line: fuel its first machine and it feeds the rest.","stepCraftBelts":"Craft Conveyor Belts at the Machine Bench: 2 Iron Bars make 4","stepBeltFromMachine":"Place a belt at the arrow","stepSwapChestForBelt":"Swap the Chest at the arrow for a belt","stepBeltToCore":"Lay belts all the way into the Core","stepSplitterSides":"Give both Splitter sides somewhere to go: a belt, machine or chest","stepDropToRuin":"Step on the Drop Pad and pick Nearest ruin","stepDropToOldWorks":"Step on the Drop Pad and pick Old Works","stepOldWorksNone":"No Old Works nearby: try again after the Wilds reset","stepOldWorksLooking":"Looking for an Old Works near you: check the Drop Pad again soon","stepOpenOldWorksVault":"Get down to the vault under the hall and open its chest","stepOpenRuinChest":"Open a ruin chest for its Machine Parts","stepOpenRuinChests":"Open ruin chests for Machine Parts","quest_core":"Feed the Core","quest_coalBelt":"Never Runs Out","quest_glass":"Glass for the Core","quest_copperLine":"A Copper Line","quest_ruins":"Ruins in the Wilds","stepPlacePowered":"Place the {{item}} on your island: your Generator powers it","machineStatus_notTaught":"Tap it holding what it should make","machineCoupled":"Power Coupler fitted: twice as fast, on power","machineCoupledAdvanced":"Advanced Coupler: 4\xd7 speed on 32 power/s","machineCoupledNova":"Nova Coupler: 8\xd7 speed on 128 power/s","couplerCrusherHint":"Best on a Smelter or Alloy Kiln. On a Crusher, a Shatter Mill does more.","benchMakes":"Makes","benchTeachHint":"Tap the Assembler with anything from the Parts Bench, or a belt piece","benchOneBeltEach":"Give each ingredient its own belt, so one can\'t block another.","benchTaught":"Your Assembler now makes: ","benchTierTooLow":"Upgrade your Core to tier {{tier}} to make that here.","couplerFitted":"Power Coupler fitted: it now runs twice as fast on power.","couplerFittedAdvanced":"Advanced Coupler fitted: it now runs 4 times as fast on power.","couplerFittedNova":"Nova Coupler fitted: it now runs 8 times as fast on power.","crouchPlaceHint":"Crouch to place a block against a machine.","gateTaught":"This gate now turns left: ","gateTaughtRight":"This gate now turns right: ","gateCleared":"This gate now sends everything straight on.","siloHolds":"Silo: {{amount}}/{{cap}} ","siloEmpty":"This Silo is empty. Belt items in, or tap it with a stack.","siloFull":"This Silo is full.","siloHoldsOther":"This Silo only takes ","siloCantStore":"Silos can\'t store this item.","siloEmptyFirst":"Empty the Silo before you break it.","siloUpgraded":"Upgraded to a Dense Silo: it holds {{cap}} and kept everything.","siloUpgradedDropped":"Upgraded to a Dense Silo. Inventory full: your Storage Silo was dropped.","handBackDropped":"Inventory full, so this was dropped: ","wrenchNoTurn":"The Wrench doesn\'t turn this. Crouch and try again to pick it up.","wrenchNoPickUp":"The Wrench can\'t pick this up.","wrenchDeposit":"Deposits don\'t move with the Wrench. Crouch and mine one to take it.","wrenchFormed":"Take it apart from its panel first.","wrenchPickedUp":"Picked up, with everything inside.","wrenchPickedUpTank":"Picked up the Fluid Tank.","novaWrenchPickedUpRun":"Belts picked up: {{belts}}, with everything on them.","novaWrenchPickedUpBelts":"Belts picked up: {{belts}}.","wrenchIntro":"New: the Wrench (3 Iron Bars, Tool Bench) turns belts and machines in place: right-click or tap one. Crouch as you do to pick it up with what\'s inside.","beltLoaderFacesChest":"This Belt Loader faces the chest: it takes from the block behind it, so turn it round with the Wrench.","solarPanelDescription":"Adds 4 power a second to your island\'s store by day, 2 at night. Made at the Machine Bench.","powerTitle":"Island power","powerSubtitle":"What makes, stores and uses your island\'s power","powerStored":"{{stored}} / {{cap}}","powerStoredLabelled":"Island power {{stored}} / {{cap}}","powerPerSecond":"{{rate}}/s","powerFullIn":"full in {{time}}","powerEmptyIn":"empty in {{time}}","powerFull":"full","powerSteady":"steady","powerMaking":"Making","powerStorage":"Storage","powerReactors":"Reactor","powerBatteries":"Battery","powerUsing":"Using","powerRunning":"{{amount}} running","powerGeneratorFuel":"{{amount}} Coal or Charcoal waiting","powerGeneratorFuelTime":"{{amount}} Coal or Charcoal waiting, about {{time}}","powerSunNote":"{{rate}}/s each by day, {{night}}/s at night","powerSunNoteNight":"Night: {{night}}/s each until day ({{rate}}/s)","powerCoupledName":"{{name}} (Coupler)","powerCoupledNameAdvanced":"{{name}} (Advanced Coupler)","powerCoupledNameNova":"{{name}} (Nova Coupler)","powerIdle":"idle","powerNoUsers":"Nothing uses power yet.","powerStarved":"Machines waiting for power: {{amount}}","powerDetails":"Details","powerHideDetails":"Hide details","powerNoMakers":"Nothing makes power yet.","durationSeconds":"{{seconds}} s","durationMinutes":"{{minutes}} min","durationHours":"{{hours}} h {{minutes}} min","durationWholeHours":"{{hours}} h","islandsTitle":"Your Islands","islandsSubtitle":"{{count}} of {{max}} islands","islandsOpenButton":"Islands","islandsOnThis":"On this island","islandsQuestsDone":"{{count}} quests done","islandsQuestsDoneOne":"1 quest done","islandsMachines":"{{count}} machines","islandsMachinesOne":"1 machine","islandsItems":"{{count}} items here","islandsItemsOne":"1 item here","islandsItemsNone":"No items here","islandsWaiting":"{{count}} waiting for room","islandsWaitingOne":"1 waiting for room","islandsPlayedJustNow":"Played just now","islandsPlayedMinutes":"Played {{minutes}} min ago","islandsPlayedHours":"Played {{hours}} h ago","islandsPlayedDay":"Played 1 day ago","islandsPlayedDays":"Played {{days}} days ago","islandsSwitch":"Switch","islandsTryAgain":"Try again","islandsSwitchIn":"Switch in {{time}}","islandsRename":"Rename","islandsRenameLabel":"New name","islandsRenameSave":"Save","islandsCancel":"Cancel","islandsDelete":"Delete","islandsDeleteConfirm":"Type \u201c{{name}}\u201d to delete this island, its items and everything on it for good.","islandsDeleteLeftBack":"Items kept from players who left come to you.","islandsDeleteForGood":"Delete island","islandsDeleteIn":"Delete in {{time}}","islandsNewTitle":"New island","islandsNewNote":"Start a new island from Tier 1. The island you\'re on stays as it is.","islandsNew":"Start","islandsNewIn":"Start in {{time}}","islandsNewConfirm":"A new island starts at Tier 1. {{name}} keeps your items and level, and pauses until you switch back.","islandsClose":"Close","islandsNewNameLabel":"Name","islandsNewConfirmButton":"Start new island","islandsUnreadable":"Come back after the next update to open this island. It\'s safe.","islandsDamaged":"This island can\'t be opened right now.","islandsDamagedFull":"Delete it if you need the space.","islandsKeepOwn":"Each island keeps its own items, level and quests. Invite friends from your island\'s card.","islandsKeepOwnMember":"Each island keeps its own items, level and quests. Only {{owner}} can invite friends to {{island}}.","islandsKeepOwnSolo":"Each island keeps its own items, level and quests.","islandsShared":"Co-op","islandsSharedBy":"{{owner}}\'s island","islandsPlayers":"{{count}} players:","islandsPlayersOne":"1 player:","islandsPlayersCount":"{{count}} players","islandsPlayersCountOne":"1 player","islandsPlayerHere":"In this game","islandsPlayerOwner":"Owner","islandsPlayersButton":"Players","islandsInviteButton":"Invite","islandsPlayersTitle":"Players ({{count}} of {{max}})","islandsRemove":"Remove","islandsRemoveConfirm":"Remove {{player}}? Their items for this island are kept for you to claim.","islandsRemoveYes":"Remove","islandsInviteTitle":"Invite a friend","islandsInvite":"Invite","islandsInvited":"Invited","islandsInviteTheirFull":"Has {{max}} islands","islandsInviteNobody":"Your friend needs to be in this game. Invite them from Social, then here.","islandsInviteNobodyGuest":"Your friend needs to be in this game first. Then you can invite them here.","islandsInviteShareNote":"When a friend joins, you both move to a game just for this island.","islandsInviteGoThere":"Go back to this island to invite players.","islandsInviteBusy":"You can invite players once you can change islands again.","islandsInviteNotLoaded":"This island didn\'t load, so players can\'t be invited to it.","islandsLeftTitle":"Items kept from players who left","islandsLeftItems":"{{count}} items","islandsLeftItemsOne":"1 item","islandsClaim":"Claim","islandsClaimGoThere":"Go to this island to claim them.","islandsDone":"Done","islandsLeave":"Leave","islandsLeaveIn":"Leave in {{time}}","islandsLeaveConfirm":"Leave {{island}}? Your items for it are kept for {{owner}}, who would need to invite you again.","islandsLeaveYes":"Leave island","islandsStopSharing":"Stop sharing","islandsStopSharingConfirm":"Make {{island}} a solo island again? You\'ll be able to play it in any game.","islandsDismiss":"Dismiss","islandsCoopRemoved":"{{owner}} removed you from this island.","islandsCoopDeleted":"{{owner}} deleted this island. Dismiss it to get your items back.","islandsCoopNotReady":"This island isn\'t ready to play. Dismiss it, then ask {{owner}} to invite you again.","islandsCoopGone":"This island can\'t be found right now. Dismiss it to get your items back.","islandsCoopOwnLost":"This island can\'t be played anymore. Delete it to free up its slot.","islandsCoopManageThere":"Switch to this island to rename it or manage its players.","islandsCoopManageThereClaim":"Switch to this island to rename it, manage its players or claim items kept for you.","islandsCoopDeleteMembers":"Remove everyone else to delete this island.","islandsCoopKeepOwn":"Keep one island of your own while you play on shared ones.","islandsCoopFull":"This island has {{max}} players, the most it can have.","islandsInvitesTitle":"Invites","islandsInvitedBy":"From {{owner}}","islandsJoin":"Join","islandsJoinIn":"Join in {{time}}","islandsJoinConfirm":"You\'ll start on {{island}} with an empty inventory. Your own items stay on your islands.","islandsJoinYes":"Join island","islandsDecline":"Decline","islandsJoinTooMany":"You have {{max}} islands. Delete one to join.","islandsJoinFull":"This island is full.","islandsTransfer":"Taking you to {{owner}}\'s {{island}}\u2026","islandsTransferOwn":"Taking you to {{island}}\u2026","islandsTransferIn":"Leaving in {{time}}","islandsTransferNow":"On your way\u2026","islandsTransferNote":"Or stay here and play one of your own islands.","islandsTransferStay":"Stay here","tierTag":"Tier {{tier}}","upgradeTitle":"Upgrade","upgradeLocked":"Power Coupler: twice as fast, on power","upgradeEmpty":"Tap this machine holding a Power Coupler: twice as fast, on power","upgradeEmptyAdvanced":"Tap this machine holding an Advanced Coupler: 4\xd7 as fast, on power","upgradeEmptyNova":"Tap this machine holding a Nova Coupler: 8\xd7 as fast, on power","upgradeFuelNotNeeded":"Not needed: runs on power","upgradeAdvancedLocked":"Advanced Coupler","lookKeepsUpExpress":"Keeps up with Express Belts.","lookFarmEmpty":"Put a caged mob or a Spawner Block in to farm its drops","lookFarmRunning":"Farming a {{mob}}","lookFarmWaiting":"{{mob}}: stopped. Tap it to see why","lookDenseSilo":"Holds up to 131,072 of one item. Tap it with an empty hand to take a stack","lookForgeHopperNuclear":"Belt in what the current Star or Matter order needs. Tap to see it","lookGlowLamp":"A bright lamp","upgradeAdvancedNext":"Fit an Advanced Coupler for 4\xd7 speed","upgradeNovaLocked":"Nova Coupler","upgradeNovaNext":"Fit a Nova Coupler for 8\xd7 speed","recipesToggle":"{{title}} ({{count}})","recipesEach":"Recipes \xb7 {{seconds}} s each","recipesDigs":"Digs the deposit under it \xb7 {{seconds}} s each","recipesDigsFixed":"{{perMin}}/min under any drill","recipePower":"{{power}} power \xb7 {{seconds}} s","recipeCondenser":"{{power}} power/s \u2192 {{water}} water/s","recipeMixer":"Water + Biomass \u2192 {{cryo}} Cryo/s","recipeMore":"+{{count}} more","recipeBonus":"+{{percent}}%","benchCanMake":"Can make","oreLensNone":"No rare ore nearby. You are at Y\xa0{{y}}: Voltite lies between Y\xa0{{top}} and {{bottom}}, Diamond at Y\xa0\u221285 and below, and Moonstone on Y\xa0\u221285.","oreLensCooldown":"The Ore Lens is recharging: {{seconds}} s","oreLensWildsOnly":"The Ore Lens only works in the Wilds.","oreLensLeadDown":"{{ore}} lies about {{distance}} blocks that way, {{depth}} down.","oreLensLeadUp":"{{ore}} lies about {{distance}} blocks that way, {{depth}} up.","oreLensLeadLevel":"{{ore}} lies about {{distance}} blocks that way.","homingRecall":"Going home. Use the Homing Beacon within a minute to come back here.","homingReturn":"Back where you were.","homingNoSite":"Use it in the Wilds first: it takes you home, then back.","homingBusy":"You\'re already on your way home.","homingFromAbove":"There\'s no footing at your spot, so you\'re dropping in above it.","quest_steel":"Steel","quest_logicBoard":"A Gold Line and Logic Boards","quest_electricDrill":"An Electric Drill","quest_coupler":"Power Upgrades","quest_autoBench":"Automatic Crafting","quest_silo":"Bulk Storage","quest_deepWilds":"The Deep Wilds","quest_homingBeacon":"There and Back","quest_pullCharm":"Pull Charm","quest_arcCaster":"Armed for the Deep","quest_voltplate":"Suit Up","quest_jetpack":"Lift Off","quest_novaMultitool":"One Tool","quest_novaGear":"Nova Gear","quest_matterForge":"First Matter Order","quest_forgeOngoing":"The Endless Forge","quest_fullPlate":"Full Plate","quest_oldWorks":"The Old Works","questSide":"Side quest","sideQuestShown":"Side quest: {{name}}","questBookTitle":"Quests","tutorialButtonOn":"Quest guides on: select to keep just the quest panel","tutorialButtonHud":"Quest panel only: select to hide it too","tutorialButtonOff":"Quest guides off: select to turn them back on","tutorialPickedOn":"Quest guides on: arrows and hints show where to go.","tutorialPickedHud":"Arrows and hints hidden; your quest panel stays.","tutorialPickedOff":"Quest guides hidden; open Quests to check your progress.","questBookChapters":"Chapters","questBookChapterProgress":"{{done}} of {{total}} quests done","questBookSidesDone":"Side quests done","questBookAllDone":"All quests done.","questPlace":"Quest {{n}}/{{total}}","questPlaceLabel":"Quest {{n}} of {{total}} in this chapter","questStepsProgress":"{{done}} of {{total}} steps done","recipeLockedTier":"Locked \xb7 reach tier {{tier}}","recipeLockedStage":"Locked \xb7 reach stage {{stage}}","craftLockTier":"Tier {{tier}}","craftLockTierShort":"T{{tier}}","craftLockStage":"S{{stage}}","recipeForQuest":"Your quest needs this","stepKilnAfterCrusher":"Put the Alloy Kiln after a Crusher of Raw Iron: Iron Grit makes Steel","stepMakeSteel":"Make Steel Bars in the Alloy Kiln","stepPlaceDrillOnGold":"Place a drill on the Gold Deposit","stepPressGold":"Put Gold Bars in your Press for Gold Plates","stepReplaceDrill":"Break the drill on the Iron Deposit and place the Electric Drill there","stepPickUpDrillForElectric":"Pick up the Iron Deposit\'s Burner Drill: the Electric Drill takes it","stepPowerDrill":"Power the Electric Drill with your Generator","stepInsertCoupler":"{{Use}} your iron line\'s {{item}} with a Power Coupler","stepCoupleOnLine":"Run a machine on a line on power: {{use}} it with a Power Coupler","stepCoupledRuns":"Run your coupled {{item}}: feed it on a line","stepCoupleStarved":"Couple the {{item}} too: a coupled machine passes no fuel on","stepCoupleAfterSplit":"Couple the {{item}} or belt Coal in: no fuel passes a Splitter","stepSplitLineFed":"The Smelter and Kiln after the Splitter coupled, or belted Coal","stepCoupleAfterDrill":"Couple the {{item}} or belt Coal in: Electric Drills pass none","stepDrillLineRuns":"The Electric Drill and its line running","stepCoupleIronLine":"Your iron line\'s Smelter and Crusher coupled","stepTeachBench":"{{Use}} the Assembler with a {{item}} to teach it","stepTeachBenchAn":"{{Use}} the Assembler with an {{item}} to teach it","stepPlaceBenchToTeach":"Place your Assembler and {{use}} it with a {{item}}","stepPlaceBenchToTeachAn":"Place your Assembler and {{use}} it with an {{item}}","stepMakeRoomToTeach":"Your Core is at its machine limit: break one to place an Assembler","stepBenchMake":"Make {{total}} Motors in your Assembler\\nPut the parts below in it, by hand or by belt","stepBenchNoPower":"Fuel your {{item}}: your Assembler needs power","stepPlaceSilo":"Place the Silo in front of a machine, or at the end of a belt","stepFillSilo":"Let your line fill the Silo","stepLoaderBehindSilo":"Put a Belt Loader against the Silo, facing away from it","stepLoaderToMachine":"Belt the Belt Loader into a machine that uses what the Silo holds","stepLoaderFromSilo":"A Belt Loader feeding a machine from the Silo","stepReachDeep":"Dig down to Y\xa0{{y}} in the Wilds\\nAn Iron Hammer from the Tool Bench digs 3\xd73","stepMineVoltite":"Mine glowing Voltite Ore: the Vein Breaker takes a whole vein","stepUseHomingBeacon":"Use the Homing Beacon in the Wilds, then again at home","stepCarryPullCharm":"Keep the Pull Charm in your hotbar","stepHitWithArc":"Hit a creature with the Arc Caster: Wilds caves and ruins have them","stepWearChestplate":"Wear a Voltplate Chestplate","stepFlyJetpack":"Wear a Jetpack and hold jump to fly for 10 seconds","stepMineMultitool":"Mine anything with the Nova Multitool","stepWearNovaChestplate":"Wear a Nova Chestplate","stepWearNovaJetpack":"Wear your Nova Jetpack","stepSwingNovaBlade":"Swing the Nova Blade to sweep","stepWearVoltplate":"Wear all five Voltplate pieces","stepPlaceSunPanel":"Place the Solar Panel on your island","stepSecondGenerator":"Run a second Generator","stepCraftSecondGenerator":"Craft a second Generator at the Machine Bench\\nYour machines use all the power one makes","stepPlaceSecondGenerator":"Place your second Generator beside a coal belt\\nYour machines use all the power one makes","stepCoalForGenerator":"Get Coal at the arrow for your Generator","stepFuelGenerators":"Fuel the Generator at the arrow: a coal belt keeps it running","stepStorePower":"Store {{power}} power for the Tool Bench: build another Generator","stepStorePowerBuild":"Store {{power}} power for the Tool Bench: build a Generator","stepStorePowerFuel":"Store {{power}} power for the Tool Bench: fuel your {{item}}","stepStorePowerFilling":"Store {{power}} power for the Tool Bench: it is filling up","stepStorePowerAtomic":"Store {{power}} power for the Tool Bench\\nRaise your reactor\'s Power or add a Generator","stepStorePowerBuildAtomic":"Store {{power}} power for the Tool Bench\\nRun a reactor or build a Generator","stepPlaceVault":"Place the Charge Vault on your island","machineStatus_noSky":"Needs open air below it","machineStatus_noFuelCell":"Needs a Voltite Cell","skyTapNoSky":"A Sky Tap needs open air below it: 8 empty blocks straight down. Try the edge of your island.","skyTapLimit":"Your island can hold {{amount}} Sky Taps","recipesBringsUp":"Brings up \xb7 {{seconds}} s each","recipesRecycles":"1 Machine Parts \u2192 one of these \xb7 {{seconds}} s each","recyclerFound":"Recycler found {{amount}} ","recyclerSeedLoaded":"Seed loaded: the Recycler turns it into ore and frees its Seed slot","machineInputLoaded":"Loaded {{count}} ","recyclerSeedOwnDeposit":"That Seed is one of your island\'s own deposits: plant it back instead","recyclerSeedInputBusy":"Empty the Recycler\'s input to load a Seed","recyclerSeedNoRoom":"Make room in your inventory for the Seeds in this Recycler first","recipesRecyclesSeeds":"Tap it holding a Deposit Seed to load one \xb7 {{seconds}} s each","recipesRecyclerPity":"Until Core tier 3, at least 1 in every {{amount}} is a Relay Coil.","recipesRecyclerNoSeeds":"No Deposit Seeds for now. Your Seed slots are full, counting Seeds you haven\'t planted.","machineStatus_noCrops":"Plant wheat in the 3\xd73 behind it","machineStatus_cropsGrowing":"Waiting for the wheat to ripen","machineField":"Field: {{planted}} planted, {{ripe}} ripe","recipesHarvests":"Harvests the 3\xd73 behind it when ripe","recipeField":"Each ripe wheat: Wheat and a seed","recipeFieldFertiliser":"With Fertiliser, harvested crops grow back twice as fast","wellFedHint":"Well fed: you mine faster for 3 minutes.","lookTilledSoil":"Plant Wheat Seeds here. Fertiliser makes them grow twice as fast","lookFertilisedSoil":"Crops here grow twice as fast, for one harvest","lookWheatGrowing":"Growing wheat. A Crop Harvester behind the field takes it when ripe","lookWheatRipe":"Ripe: break it for Wheat and seeds. Bread from Wheat makes you mine faster","quest_harvest":"A Small Harvest","goal_harvest":"Grow wheat, let a Crop Harvester bring it in, and eat Bread to mine faster.","stepPlaceCropHarvester":"Till soil with a hoe and place the Crop Harvester with its back to it","stepPlantField":"Plant Wheat Seeds in the 3\xd73 behind the Crop Harvester","stepEatBread":"Bake Bread from Wheat (Furnace or Smelter) and eat it","recipeChance":"{{percent}}%","powerEngineCells":"{{amount}} Voltite Cells waiting","powerEngineCellsTime":"{{amount}} Voltite Cells waiting, about {{time}}","powerPads":"Charging Pads","powerPadRate":"{{amount}} a charge","skyPackBoost":"Sky Pack {{charge}}/{{max}}","skyPackEmpty":"Your Sky Pack is empty. Charge it on a Charging Pad, or carry Voltite Cells.","skyPackCellUsed":"Used a Voltite Cell: Sky Pack {{charge}}/{{max}}","arcNoPower":"Your island is out of power: fuel a Generator","barrierNoPower":"Barrier can\'t refill: your island is out of power","bladeNoPower":"Your island is out of power: get your reactor or Generators running","gearJetCharging":"Charging from island power","gearJetEmpty":"Out of charge: hold jump to glide. It refills on your island.","gearJetIslandOut":"Out of charge, and your island has no power: hold jump to glide.","gearJetCeiling":"You can\'t fly any higher in the Wilds. Press the home button to go back to your island.","gearJetOffPlot":"The Jetpack only lifts you over the island you took off from.","gearJetNoPower":"No island power","gearJetOffPlotLine":"Over the edge: no lift","gearJetCeilingLine":"At the ceiling: no higher","gearSkyPack":"{{charge}}/{{max}} boosts","gearIslandDraw":"{{power}} island power \xb7 {{cost}} a use","gearBarrier":"Barrier {{shield}}/{{max}} \xb7 {{power}} island power","gearRankUp":"Forge rank {{rank}}: Arc Caster {{damage}} damage, Barrier {{barrier}}","forgeRankNext":"At order {{order}}: your Arc Caster and Barrier get stronger","gearRankUpNova":"Forge rank {{rank}}: Nova Blade {{blade}}, Nova shield {{shield}}","forgeRankNextAtomic":"Forge rank {{rank}} in {{left}} more orders, Star or Matter","forgeRankNextAtomicOne":"Forge rank {{rank}} on your next order, Star or Matter","gearPerkStage1":"Barrier holds 60","gearPerkStage2":"Arc Caster hits two creatures in a line","gearPerkStage3":"Arc Caster does 45 damage","gearPerkStage4":"Barrier holds 80 and refills twice as fast","gearPerkStage5":"Arc Caster jumps to a second creature","gearPerkLine":"Gear: {{perk}}","chargingPadCharged":"Sky Pack charged: {{charge}}/{{max}}","chargingPadNoPower":"Not enough island power: each charge takes {{power}}.","chargingPadFull":"Your Sky Pack is already full.","chargingPadVisitor":"Only the island\'s owner can use this Charging Pad.","veinSeedFound":"The vein held a Seed: ","veinSeedLeft":" ({{amount}} more today)","veinSeedNoRoom":"Veins hold no Seeds: {{planted}} planted and {{waiting}} waiting fill your {{slots}} Seed slots.","veinSeedNoRoomStorable":"Veins hold no Seeds: your planted deposits fill all {{slots}} Seed slots, with {{waiting}} more Seeds waiting.","veinSeedAllPlanted":"Veins hold no Seeds: your planted deposits fill all {{slots}} Seed slots.","veinSeedRecycle":" Recycle a Seed you won\'t plant to free its slot.","veinSeedMoreSlots":" Grow your Core for {{amount}} more slots.","veinSeedFull":"This vein held a Deposit Seed, but your inventory is full. Make room: the next whole vein you core holds one.","veinSeedCapped":"You found {{amount}} Seeds in veins today. Veins hold more in {{hours}} h.","veinSeedHint":"Break a whole vein of 8 or more Copper, Gold, Voltite, Iron or Coal Ore with the Starbore Drill: about one in four holds that ore\'s Deposit Seed.","quest_voltite":"Voltite","quest_voltEngine":"The Volt Engine","quest_skyTap":"A Sky Tap","quest_deepLine":"The Deep Line","quest_moonstone":"Moonstone","quest_voltiteSeed":"Grow Voltite","stepPlaceOnVoltite":"Place a drill on the Voltite Deposit","stepMakeVoltiteDust":"Crush Raw Voltite into Voltite Dust","stepEngineFuel":"Put a Voltite Cell in your Volt Engine","stepEnginesFed":"Keep {{amount}} Volt Engines fed with Voltite Cells","stepEngineFed":"Keep your Volt Engine fed with Voltite Cells","stepPowerNet":"Make at least the power your island uses: more engines or Cells","stepPowerCovered":"Your engine makes all the power your island uses","stepEnginesCover":"{{amount}} Volt Engines making all the power your island uses","stepPlaceSkyTap":"Place the Sky Tap on the edge, with nothing under it","stepSkyTapRunning":"Power the Sky Tap until it brings something up","stepDeepDrill":"Place a Deep Drill on an Iron Deposit","stepShatterMill":"Feed Raw Iron into a Shatter Mill","stepFastBelts":"Lay a Fast Belt out of your deep line","stepCoreSteel":"Belt Steel Bars into the Core","stepChargePack":"Place a Charging Pad and {{use}} it holding your Sky Pack","stepSkyPackCharged":"Boost with your Sky Pack, then charge it at a Charging Pad","stepBoost":"{{Use}} holding the Sky Pack to boost up cliffs and ledges","stepReachMoon":"Dig down to Y\xa0{{y}} in the Wilds","stepMineMoonstone":"Mine Moonstone Ore around Y\xa0\u221285 with your Vein Breaker","stepMineMoonstoneSpare":"Mine Moonstone Ore around Y\xa0\u221285 with your Vein Breaker\\nOne more than the Core needs: it crushes into the Dust for your Starbore Drill","stepMineMoonstoneForDust":"Mine Moonstone Ore around Y\xa0\u221285, then crush it into Moonstone Dust","stepMineDiamond":"Mine Diamonds deep in the Wilds, or let a Sky Tap bring them up","tierStage1":"First Light","tierStage2":"Crystal","tierStage3":"Gilded","tierStage4":"Charged","tierStage5":"Star Core","nameTagStage":"Starwright stage {{stage}}","coreStagesLabel":"Starwright stages","coreTiersLabel":"Tiers","coreStagesNote":"After tier 5, your Core keeps growing in 5 Starwright stages. Each one costs more, then needs a Charge.","coreStageReached":"Reached: Stage {{stage}} \\"{{name}}\\"","coreStageNext":"Next: Stage {{stage}} \\"{{name}}\\"","coreStageLocked":"Locked: Stage {{stage}} \\"{{name}}\\"","coreStageUp":"Your Core reached Starwright stage {{stage}}: {{name}}! Your island grew.","coreStageUpLobby":"{{name}}\'s Core reached Starwright stage {{stage}}!","coreStarCoreLobby":"{{name}} built a Star Core: their Core reached the last Starwright stage!","tierIsotope":"Isotope","tierFission":"Fission","tierCritical":"Critical","tierCollider":"Collider","tierNovaCore":"Nova Core","coreAtomicName":"Atomic {{atomic}}: {{name}}","coreAtomicLabel":"Atomic","coreAtomicNote":"After the Star Core, your Core grows through 5 Atomic tiers. Each one opens with a quest.","coreAtomicUp":"Your Core reached Atomic {{atomic}}: {{name}}! Your island grew.","coreAtomicUpLobby":"{{name}}\'s Core reached Atomic {{atomic}}: {{tierName}}!","coreNovaCoreLobby":"{{name}} built a Nova Core: their Core reached the last Atomic tier!","coreOpensAgain":"The Core now takes {{items}}","coreAtomicReached":"Reached: Atomic {{atomic}} \\"{{name}}\\"","coreAtomicNext":"Next: Atomic {{atomic}} \\"{{name}}\\"","coreAtomicLocked":"Locked: Atomic {{atomic}} \\"{{name}}\\"","coreLockedAtomicHint":"Reach Atomic {{atomic}} first.","coreAtomicHidden":"Locked Atomic tier","coreGateClosed":"Finish your quests to open the next tier.","coreGateQuest":"Finish {{quest}} to open the next tier.","nameTagAtomic":"Atomic {{atomic}}","scoreAtomic":"Atomic {{atomic}}","questChapterAtomic":"Atomic {{atomic}}: {{name}}","quest_upgradeAtomic":"Reach Atomic {{atomic}}","craftLockAtomic":"A{{atomic}}","recipeLockedAtomic":"Locked \xb7 reach Atomic {{atomic}}","craftLockAtomicTeaser":"Atomic","craftLockAtomicTeaserShort":"A","recipeLockedAtomicTeaser":"Atomic \xb7 reach the Star Core","gearPerkAtomic1":"Arc Caster does 50 damage","gearPerkAtomic2":"Barrier holds 90","gearPerkAtomic3":"Arc Caster does 55 damage","gearPerkAtomic4":"Barrier holds 100","gearPerkAtomic5":"Barrier refills faster","cometKindIsotope":"It glows green: its Heart holds Uranium.","isotopeCometLanded":"Something radioactive landed in the Wilds.","isotopeCometFaded":"The Isotope Comet faded. Pick your comet on the Drop Pad to call another.","quest_isotopeComet":"The Isotope Comet","goal_isotopeComet":"Break the Isotope Comet Heart for Raw Uranium and a Deposit Seed (Uranium).","quest_uraniumLine":"A Uranium Line","goal_uraniumLine":"Plant your Deposit Seed (Uranium), drill its deposit and crush Raw Uranium into Uranium Grit for Atomic 1.","stepIsotopeReady":"Step on the Drop Pad and pick your comet","stepIsotopeDrop":"Step on the Drop Pad and drop: the Isotope Comet falls near you","stepIsotopeComesBack":"Your comet comes back in {{minutes}} min: fill a Star order meanwhile","stepIsotopeAgain":"It faded: step on the Drop Pad and pick your comet again","stepIsotopeAgainHome":"It faded: go home (R) and pick your comet on the Drop Pad","stepIsotopeFalling":"The Isotope Comet is falling: follow its arrow","stepIsotopeWait":"Wait in the Wilds for the Isotope Comet to fall","stepIsotopeAfterComet":"Another comet fell first: break its Heart to bring the Isotope Comet","stepBreakIsotopeHeart":"Break the Isotope Comet Heart","stepFindUraniumSeed":"Get a Deposit Seed (Uranium) from the Isotope Comet Heart","stepUraniumSeedWaiting":"Make room in your inventory for your Deposit Seed (Uranium)","stepPlantUraniumSeed":"Hold the Deposit Seed (Uranium) and {{use}} open ground\\nOn your island","stepDrillUranium":"Place a drill on the Uranium Deposit","stepMoreUraniumLines":"Build more Uranium lines: your reactor burns {{burn}} Pellets a minute","stepUraniumLinesOrPower":"Plant more Uranium Deposits, or turn the reactor\'s Power down\\nIt burns {{burn}} Pellets a minute, more than your Uranium lines make","stepCraftDrillOnUranium":"Get a {{item}} from storage or craft one to drill the Uranium","stepCraftDrillOnUraniumAn":"Get an {{item}} from storage or craft one to drill the Uranium","stepCrushUraniumGrit":"Crush Raw Uranium into Uranium Grit","quest_centrifuge":"The Pellet Line","goal_centrifuge":"Spin Uranium Grit into Uranium Pellets: reactor fuel and Atomic 2\'s cost.","stepPlaceCentrifugeInLine":"Place a Centrifuge where your Uranium Grit comes out","stepSwapBeltForCentrifuge":"Swap the belt where your Uranium Grit comes out for a Centrifuge","stepCraftHxForCondenser":"Craft {{item}} at the Parts Bench for your Condenser","stepPipeCondenserToCentrifuge":"Pipe water from a Condenser\'s front to the Centrifuge","stepPlaceCondenserFacing":"Stand between the Centrifuge and the arrow to place it: it faces you","stepMakePellets":"Feed Uranium Grit into the Centrifuge to make Uranium Pellets","stepWaterPowerFuel":"Fuel your {{item}}: your Condenser needs power","stepWaterPowerBuild":"Build a Generator: your Condenser needs power","stepWaterPowerPlace":"Place a Generator and give it Coal: your Condenser needs power","stepWaterPowerAdd":"Add more power: your Condenser needs it","stepCentrifugePowerFuel":"Fuel your {{item}}: the Centrifuge needs power","stepCentrifugePowerBuild":"Build a Generator: the Centrifuge needs power","stepCentrifugePowerPlace":"Place a Generator and give it Coal: the Centrifuge needs power","stepCentrifugePowerAdd":"Add more power: the Centrifuge needs it","quest_synthesizer":"The Synthesizer","goal_synthesizer":"Grow any plant or flower from Biomass and water.","stepPlaceSynthPiped":"Place a Synthesizer and pipe it water","stepPickSynth":"Open the Synthesizer and pick a plant to grow","stepGrowSynth":"Feed it Biomass: crush Wheat, Wheat Seeds or Bones to make some","quest_collider":"The Collider","goal_collider":"Fire Lasers into a Collider to make Nova Matter, which Atomic 5 asks for.","stepPlaceCollider":"Place a Collider with a free block above, away from spawn and Core","stepPlaceLaser":"Put any block under a marked spot, then place a Laser on it","stepPlaceLaserOnTop":"Place a Laser on top of the block at the arrow","stepClearBeam":"Clear the block between the Laser and the Collider","stepMakeNova":"Belt 16 Star Alloy and 4 Glow Dust into its base\'s back or a side","quest_moreLasers":"More Lasers","goal_moreLasers":"Each Laser you add makes Nova Matter faster: with all 4, one comes every minute.","stepAddLaser":"Fire a second Laser into the Collider","quest_buildReactor":"Build a Reactor","goal_buildReactor":"Build a reactor block by block: it turns Uranium Pellets and water into power.","stepFormReactor":"Place a Reactor Frame on open ground, then build what its ghost shows","stepBuildReactorShell":"Finish the reactor: place what its ghost shows","stepAddFuelRod":"Break a wall block and put a Fuel Rod inside to finish the reactor","stepFillReactor":"Fill the reactor\'s inside with Fuel Rods and Coolant Channels","stepAddInside":"Put the {{item}} inside, then close the wall to restart","stepAddReactorPort":"Add a Reactor Port to the reactor\'s wall, roof or floor","quest_reactorOnline":"Reactor Online","goal_reactorOnline":"Fuel, water and start your reactor, then take its first Spent Pellet.","stepStartReactor":"Fuel, water and start your reactor","stepRunReactor":"Open your reactor and press Start","stepRaisePower":"Raise your reactor\'s Power to make power","stepTakeWaste":"Get a Spent Pellet out of the Waste Port","stepRebuildMelted":"Your reactor melted down: open its panel to rebuild it","quest_biggerReactor":"A Bigger Reactor","goal_biggerReactor":"Grow your reactor so it can make 12,000 power a second, enough for Atomic 4\'s Charge.","stepBigReactor":"Grow your reactor until it can make 12,000 power a second","stepBigReactorSize":"Build your reactor bigger: tap \u270e by its size on its panel","stepBatteryStray":"Break the stray Battery Cell, or fill the bigger box","stepBigReactorShell":"Finish your reactor\'s new shell: press Fill Shell or place the ghosts","stepBigReactorWrong":"Break the red blocks in your reactor\'s new shell","stepBigReactorSilo":"Empty the Storage Silo in your reactor\'s new shell, then break it","stepBigReactorRods":"Shut your reactor down and add Fuel Rods to raise its power/s","stepBigReactorRodsOff":"Add Fuel Rods inside to raise its power/s","stepBigReactorCooling":"Add Coolant Channels or Cryo Coolant to raise its power/s","quest_cryoCoolant":"Cryo Coolant","goal_cryoCoolant":"Mix water and Biomass into Cryo Coolant: your reactor drinks a fifth as much, and its Coolant Channels cool twice as well.","stepCraftMixerAndPipes":"Craft a Coolant Mixer and 8 Fluid Pipes","stepPlaceMixer":"Place the Coolant Mixer near your reactor","stepPipeMixerWater":"Pipe water into the Coolant Mixer\'s side","stepFeedMixerBiomass":"Feed the Coolant Mixer Biomass","stepPipeCryoIn":"Pipe the Coolant Mixer\'s front to a Water Port","stepCryoRun":"Cool your reactor with Cryo Coolant","quest_energyStore":"Energy Store","goal_energyStore":"Build a Battery to store the power your reactor will make.","stepFormBattery":"Build a Battery: fill a box 2 or more a side with Battery Cells","quest_overdrive":"Overdrive","goal_overdrive":"Push a reactor past its limits for a minute: more power, more heat.","stepOverdriveRun":"Turn on Overdrive in your reactor\'s panel for a minute","quest_denseSilo":"Dense Storage","goal_denseSilo":"A Dense Silo holds 131,072 of one item: upgrade a Storage Silo with it, keeping what it holds.","stepUpgradeSilo":"Holding a Dense Silo, {{use}} a Storage Silo","quest_expressBelt":"Express Lines","goal_expressBelt":"Express Belts carry 12 items a second, 3\xd7 a Conveyor Belt.","stepExpressLine":"Upgrade 16 belts: {{use}} each with an Express Belt","quest_novaCoupler":"Nova Speed","goal_novaCoupler":"A Nova Coupler runs a Smelter or Alloy Kiln 8 times as fast on 128 power a second.","stepFitNovaCoupler":"Fit a Nova Coupler in a Smelter or Alloy Kiln","stepNovaRuns":"Feed it and let it run at Nova speed","quest_mobFarm":"Mob Farming","goal_mobFarm":"Cage a Wilds mob and farm its drops on your island\'s power.","stepCaptureMob":"{{Use}} a Wilds animal with a Mob Cage","stepFarmRuns":"Put the caged mob in a Mob Farm and power it","mobCaged":"Caged! Put it in a Mob Farm to farm its drops.","mobCagePassiveOnly":"Mob Cages hold Pigs, Cows, Sheep, Deer and Stags.","mobCagePet":"Pets can\'t be caged.","mobCageWildsOnly":"Mobs can only be caged in the Wilds.","spawnerIslandRefused":"Spawners only work in a Mob Farm: put it in the farm\'s slot.","machineStatus_noInputMobFarm":"Put a caged mob or a Spawner Block in","machineStatus_badInputMobFarm":"It takes caged mobs and Spawner Blocks only","machineStatus_allVoided":"Stopped: every drop is voided","machineStatus_couplerOff":"Take out the {{item}}: it does nothing for now","farmDropsTitle":"Drops \xb7 every {{seconds}} s","farmDropsPower":"Uses {{power}} power/s","powerFarmName":"{{name}} ({{mob}})","farmDropsEmpty":"Put a caged mob or a Spawner Block in to see its drops.","farmDropRate":"\u2248 {{amount}}/min","farmDropRateLow":"< 0.1/min","farmDropsAllVoided":"This farm makes nothing until you keep a drop.","farmDropKeep":"Kept","farmDropVoid":"Voided","quest_terminal":"Wireless Storage","goal_terminal":"A Wireless Terminal shows everything in your island\'s Silos and takes it out for you.","stepPlaceTerminal":"Place a Wireless Terminal on your island","stepTerminalTake":"Take something out of your Wireless Terminal","quest_cometBeacon":"Call a Comet","goal_cometBeacon":"A Comet Beacon calls a guarded Isotope Comet down near you in the Wilds, whenever you like.","stepBeaconHeart":"Call a comet with a Comet Beacon and break its Heart","quest_pocketTerminal":"Silos to Go","goal_pocketTerminal":"A Pocket Terminal takes from your island\'s Silos wherever you are.","stepPocketTook":"Take something from your Silos with the Pocket Terminal","terminalSubtitle":"Everything in your island\'s Silos ({{count}}). Chests aren\'t included.","terminalCategories":"Back to categories","terminalLetters":"A\u2013Z","terminalChip_all":"All","terminalChip_recent":"Recent","terminalChip_ores":"Ores","terminalChip_bars":"Bars","terminalChip_parts":"Parts","terminalChip_nuclear":"Nuclear","terminalChip_farm":"Farm","terminalChip_other":"Other","terminalSearch":"Search","terminalResort":"Sort by amount","terminalEmpty":"Nothing here in your Silos.","terminalEmptyLetter":"Nothing starting with {{letter}} in your Silos.","terminalEmptySearch":"Nothing called \\"{{query}}\\" in your Silos.","terminalPick":"Pick an item, then Take","terminalTileKind":"{{kind}} {{base}}","terminalStored":"{{amount}} stored","terminalVisiting":"Visiting","terminalVisitorNote":"Only island members can take or store items.","terminalTakeOne":"Take 1","terminalTakeStack":"Take {{amount}}","terminalFill":"Fill","terminalInventoryFull":"Inventory full. Make room to take more.","terminalModeTake":"Take","terminalModeStore":"Store","terminalModes":"Take or store","terminalStoreSubtitle":"What you carry that your Silos already hold.","terminalStorePick":"Pick an item","terminalStoreEmpty":"You carry nothing your Silos already hold.","terminalStoreOne":"Store 1","terminalStoreStack":"Store {{amount}}","terminalStoreAll":"Store all","terminalStoreEverything":"Store everything","terminalSilosFull":"Your Silos are full. The rest stays in your inventory.","quest_handsOff":"Hands Off","goal_handsOff":"Let belts carry your reactor\'s Spent Pellets away, so you never tap them out by hand.","stepBeltWasteOut":"Belt Spent Pellets out of the Waste Port","arrowBeltWasteOut":"Belt Spent Pellets out here","stepFuelUraniumLine":"Put Coal or a Power Coupler in the {{item}}\'s fuel slot","stepCorePlutonium":"Feed Spent Pellets into a Centrifuge with piped water","stepCollectSpentMade":"Bring the {{item}} at the arrow to the Core","stepCoreGlowDust":"Crush Spent Pellets into Glow Dust","goal_coreTier11":"Atomic 1, Isotope: the Atomic Bench, Batteries, two Uranium Deposits and a bigger island.","goal_coreTier12":"Atomic 2, Fission: the reactor, the Jetpack, Mob Farms, another Uranium Deposit and a bigger island.","goal_coreTier13":"Atomic 3, Critical: Overdrive, Express Belts, the Dense Silo, the Advanced Coupler, another Uranium Deposit and a bigger island.","goal_coreTier14":"Atomic 4, Collider: the Collider and its Lasers, the Wireless Terminal, another Uranium Deposit and a bigger island.","goal_coreTier15":"Atomic 5, the Nova Core: Nova gear, the Nova Coupler, a Deposit Seed (Uranium) and the top of the Atomic Spire.","coreRewardGiven_IronTrophy":"Reward: an Iron Trophy for your island!","coreRewardGiven_GoldTrophy":"Reward: a Gold Trophy for your island!","coreRewardGiven_DiamondTrophy":"Reward: a Diamond Trophy for your island!","coreRewardGiven_MoonstoneTrophy":"Reward: a Moonstone Trophy for your island!","coreRewardGiven_DepositSeed(Uranium)":"Reward: a Deposit Seed (Uranium)! Plant it on your island for one more Uranium Deposit.","coreRewardGiven_copperLineKit":"Reward: a Burner Drill, a Crusher and a Smelter for your copper line!","coreChargeTitle":"Charge","coreChargeItem":"{{now}} / {{need}} a minute","coreChargePowerRow":"Power \xb7 {{power}}/s","coreChargeProgress":"{{done}} / {{need}}","coreChargeWaiting":"Bring everything above first, then belt the charge in.","coreChargeRunning":"Charging: keep the belts running.","coreChargeShort":"Not enough {{item}}: belt more in.","coreChargePower":"Not enough island power to charge.","coreChargeDone":"Charged! Your island is ready to grow.","coreChargeStart":"The stage cost is in! Now charge your Core: belt in what its panel asks, at the rate it shows.","coreChargeStartStopped":"The stage cost is in! Charging is stopped: start it again from the Core panel.","coreChargeStartAtomic":"The tier cost is in! Now charge your Core: belt in what its panel asks, at the rate it shows.","coreChargeStartStoppedAtomic":"The tier cost is in! Charging is stopped: start it again from the Core panel.","coreChargeSpecItem":"{{need}} a minute","coreChargeSpecTime":"Hold the rate for {{time}}","coreChargeStop":"Stop charging","coreChargeRestart":"Start charging","coreChargeStopped":"Charging stopped: no items are used up for it until you start it again.","powerCharge":"Core charge","forgeHopperLimit":"Your island has room for one Forge Hopper.","forgeHandedOver":"Handed over {{amount}}","forgeOrderNeeds":"Order {{order}} needs","forgeMatterOrderNeeds":"Matter order {{order}} needs","forgeOrderPowerPart":"{{power}} power","forgeStoreSmall":"Your store holds only {{cap}}: build a Charge Vault.","forgeMatterStoreSmall":"Your store holds only {{cap}}: build a Battery.","forgeRelicByHand":"Tap the Hopper holding {{item}} to hand it in.","forgeOrderDone":"Star Forge order {{order}} filled!","forgeMatterOrderDone":"Matter order {{order}} filled!","forgeOrderLobby":"{{name}}\'s Star Forge filled order {{order}}!","forgePowerShort":"This order needs {{power}} island power to finish.","forgePowerOverCap":"This order needs {{power}} power at once, but your store holds {{cap}}: build a Charge Vault (+{{vault}} each).","forgeReward":"Forge reward:","forgeMatterRewardNext":"Next reward at Matter order {{order}}:","forgeMatterCount":"Matter orders filled: {{count}}","forgeMatterOrderLobby":"{{name}}\'s Star Forge filled Matter order {{order}}!","forgeMatterPowerOverCap":"This order draws {{power}} power at once; your store holds {{cap}}. Build a Battery: a 3\xd73\xd73 adds {{battery}}.","forgeBeltPartIn":"Belt {{item}} in: run a belt into any side of the Hopper.","cometWarning":"A comet is falling in the Wilds and lands in {{seconds}} s: step on your Drop Pad and pick Comet site.","cometWarningWilds":"A comet is falling {{distance}} blocks away and lands in {{seconds}} s: follow the arrow.","cometLanded":"A comet landed in the Wilds: pick Comet site on your Drop Pad, then break its Heart for a Comet Core.","cometLandedWilds":"A comet landed {{distance}} blocks away: follow the arrow and break its Heart for a Comet Core.","cometNearby":"That boom was a comet landing {{distance}} blocks away. Comets matter from Core tier 5.","cometCoreGiven":"You got a Comet Core!","cometCoreGivenOre":"You got a Comet Core! Mine the Comet Ore left before it fades: every 8 Comet Shards make a Comet Core at the Parts Bench.","isotopeHeartGiven":"You got a Comet Core and {{uranium}} Raw Uranium!","isotopeHeartGivenOre":"You got a Comet Core and {{uranium}} Raw Uranium! Mine the Isotope Comet Ore left before it fades: every 8 Comet Shards make a Comet Core at the Parts Bench.","isotopeHeartGivenSeed":"You got {{cores}} Comet Cores, {{uranium}} Raw Uranium and a Deposit Seed (Uranium)!","isotopeHeartGivenSeedOre":"You got {{cores}} Comet Cores, {{uranium}} Raw Uranium and a Deposit Seed (Uranium)! Mine the Isotope Comet Ore left before it fades: every 8 Comet Shards make a Comet Core at the Parts Bench.","isotopeSeedRegiven":"Your Deposit Seed (Uranium) from the Isotope Comet went missing, so here\'s a new one. Plant it on your island to start your Uranium line.","cometCoreDroppedFeet":"Your inventory is full: pick it up from the ground at your feet.","cometCoreDroppedShaft":"Your inventory is full: pick it up from the ground at the top of the shaft.","cometShardsGiven":"+{{amount}} Comet Shards","cometGone":"The comet has faded.","cometOwedDeep":"Your comet falls once you\'re back near the surface.","cometKindShower":"It\'s a shower: strikes of Comet Ore lead to its Heart.","cometKindBuried":"It buried itself: take the steps down to its Heart.","cometKindGuarded":"Draugr guard it: break its Heart quickly.","cometKindGreat":"A great comet with more Comet Ore, and Draugr guard it: break its Heart quickly.","cometKindGreatBare":"A great comet: more Comet Ore.","cometKindIrradiated":"Irradiated Draugr guard it: break its Heart once they\'re down, or be quick.","beaconHome":"Use it in the Wilds: the comet lands near you.","beaconBusy":"A comet is already here: break its Heart first.","beaconCooldown":"You can call another comet in {{minutes}} min.","beaconEnding":"You can call another comet in {{seconds}} s.","beaconDeep":"Go nearer the surface: comets land on open ground.","beaconCalledOff":"Your comet was called off. Your Beacon wasn\'t used.","beaconNotCarried":"Your comet was called off: keep the Beacon on you until it lands.","irradiatedDraugr":"Irradiated Draugr","irradiatedGolem":"Irradiated Golem","dropComet":"Comet site","dropCometDistance":"{{distance}} blocks away. Break its Heart for a Comet Core.","dropCometOre":"{{distance}} blocks away, with Comet Ore left to mine.","dropCometIsotope":"The Isotope Comet, {{distance}} blocks away. Break its Heart for a Comet Core and Raw Uranium.","dropCometIsotopeSeed":"The Isotope Comet, {{distance}} blocks away. Break its Heart for a Comet Core, Raw Uranium and your Deposit Seed (Uranium).","dropOwedComet":"Your comet","dropOwedCometDescription":"Land beside your comet as it falls: break its Heart for a Comet Core.","dropOwedCometWait":"Comes back in {{minutes}} min","dropOwedIsotopeDescription":"Drop with the Isotope Comet falling nearby, then break its Heart for Uranium.","cometArrow":"Comet Heart","cometArrowIsotope":"Isotope Comet Heart","cometArrowStrike":"Comet strike","quest_upgradeStage":"Reach Starwright Stage {{stage}}","stepCharge":"Charge the Core: belt in {{rate}} {{item}} a minute","stepChargeLater":"Then charge the Core by belt (its panel shows the rates)","quest_starbore":"Dive with the Starbore","quest_starAlloy":"Star Alloy","quest_crystalVat":"The Crystal Vat","quest_comet":"Catch a Comet","quest_vatDiamonds":"Vat Diamonds","quest_balancedSplit":"Three Presses","quest_goldTwo":"A Second Gold Line","quest_benchRow":"A Row of Benches","quest_morePower":"Engines on Cells","quest_cellBuffer":"A Cell Buffer","quest_threeLines":"Three Lines In","quest_powerBudget":"One Power Budget","quest_starForge":"The Star Forge","quest_cometShards":"Comet Shards","stepMakeMoonDust":"Crush Moonstone into Moonstone Dust in a spare Crusher or Shatter Mill","stepCoreAlloy":"Belt Star Alloy from your Assembler into the Core, or hand it over","stepCollectFromAssembler":"Collect {{item}} from your Assembler","stepVatRunning":"Feed the Crystal Vat Voltite Dust and run it on island power","stepMakeVatMoonstone":"Make Moonstone in the Crystal Vat from Voltite Dust","stepCometSite":"Go to the comet: follow the Comet Heart arrow","stepCometCore":"Break a Comet Heart: all within 24 blocks get a Comet Core\\nMine its Comet Ore too: 8 Shards make a Core","stepVatDiamonds":"Belt Coal into a Crystal Vat for Diamonds","stepVatDiamondsSecond":"Belt Coal into a second Crystal Vat: the first grows Moonstone","stepSplitPresses":"Split one belt of Iron Bars into {{amount}} Presses with Splitters","stepCouplePressSmelter":"Couple this Smelter: uncoupled, it makes half the bars 3 Presses need","stepSplitPressesPlain":"{{amount}} Presses on one belt of Iron Bars","stepPlateLine":"Run a Press line into the Core","stepWireLine":"Run a Wire Mill line into the Core","stepGoldTwoDrill":"Place a drill on your second Gold Deposit","stepGoldTwoPress":"Press Gold Plate on both gold lines","stepBenchRow":"Run both Logic Board benches","stepSplitBenches":"Split one belt of Gold Plate, Copper Wire and Glass into both benches","stepSplitBenchesPlain":"Both benches fed from one mixed belt by a Splitter","stepEngines":"Place {{amount}} Volt Engines","stepEngineFeed":"Belt Voltite Cells from an Assembler into a Volt Engine","stepCellSilo":"Bank Voltite Cells in a Storage Silo: belt a Cell bench into it","stepLoaderCellsToCore":"Put a Belt Loader against the Silo of Cells and belt it into the Core","stepLoaderToCore":"Belt the Belt Loader into the Core","stepForgeOrders":"Fill {{total}} Star Forge orders at the Forge Hopper","stepMatterAfterStar":"Fill Star Forge order {{order}}: a Matter order comes next","stepMatterFirst":"Belt your first Matter order\'s parts into any side of the Forge Hopper","stepForgeNextStar":"Fill Star Forge order {{order}} at the Forge Hopper\\nStar and Matter orders take turns: Matter order {{reward}} pays Nova Matter","stepForgeNextMatter":"Fill Matter order {{order}} at the Forge Hopper\\nStar and Matter orders take turns: Matter order {{reward}} pays Nova Matter","stepForgeNextStarRank":"Fill Star Forge order {{order}} at the Forge Hopper\\nEvery order counts toward your Forge rank: {{rank}} of {{max}}","stepForgeNextMatterRank":"Fill Matter order {{order}} at the Forge Hopper\\nEvery order counts toward your Forge rank: {{rank}} of {{max}}","questChapterStage":"Stage {{stage}}: {{name}}","stepChargePower":"Charge the Core: {{rate}} {{item}} a minute, {{power}} power a second","stepChargeLines":"Charge the Core: {{item}} and {{more}} more, each on its own line","stepChargeLinesPower":"Charge the Core: {{item}}, {{more}} more on separate lines, and power","stepChargeAlso":"Charge the Core: belt in {{itemList}}\\nBelt each item in on its own line.","stepChargeAlsoPower":"Charge the Core: {{item}}, {{also}} and power\\nBelt each item in on its own line.","listAnd":"{{rest}} and {{last}}","listComma":", ","stepGrowAfterCharge":"Once charged, {{use}} the Core and press Grow island","stepGetCometCore":"Break comet Hearts and mine Comet Ore: 8 Shards make a Core","stepVatDiamond":"Grow Diamonds in a Crystal Vat from Coal, or find them in the Wilds","stepVatMoonstone":"Grow Moonstone in a Crystal Vat from Voltite Dust, or mine it","stepMineMoonstoneStarbore":"Mine Moonstone Ore: the Starbore Drill takes a whole vein","stepPlaceVat":"Place the Crystal Vat on your island: it runs on 100 power a second","stepCometWait":"Wait for a comet: one falls every 18 to 25 minutes, after a warning","stepTakeFromStorage":"Take {{amount}} {{item}} from storage","stepCometDrop":"Step on the Drop Pad and pick Comet site","stepCometOwedDrop":"Step on the Drop Pad: your comet falls near you in the Wilds","stepCometOwedReady":"Step on the Drop Pad and pick your comet","stepCometThenDig":"Step on the Drop Pad and pick your comet: catch it, then dig down","stepCometFalling":"A comet is falling: follow its arrow to where it lands","stepCometOwedFalling":"Catch your comet first: follow its arrow and break its Heart","stepDropFor":"Step on the Drop Pad: {{item}} comes from the Wilds","stepDropToDig":"Step on the Drop Pad and pick Back where I was","stepGatherShards":"Collect {{total}} Comet Shards from Comet Ore","stepVatDiamondCount":"Get Diamonds out of the Vat","stepTeachBenches":"{{Use}} Assemblers with a Logic Board to teach two of them","stepLineInto":"Run a {{item}} line into the Core","stepLineIntoAn":"Run an {{item}} line into the Core","stepChargeVaults":"Charge Vaults so your store holds the Charge\'s {{amount}} power","stepLinesOnBudget":"Run all three lines at once on the power you make","stepLinesOnBudgetPlain":"All three lines running on the power you make","stepPlaceHopper":"Place the Forge Hopper anywhere on your island: belts feed it","stepForgeFeed":"Belt this order\'s parts into the Hopper\\n{{Use}} it to see the order","stepForgeHandRelic":"{{Use}} the Hopper holding {{item}} to hand it in.","stepForgeStorePower":"Store {{power}} power to finish this order","stepForgeStorePowerVault":"Store {{power}} power to finish this order: build a Charge Vault","stepForgeStorePowerBattery":"Store {{power}} power to finish this order: build a Battery","stepMeetCore":"{{Use}} the Core to see what it wants","stepChestInWay":"Pick up the Chest at the arrow: the {{item}} goes in its place","stepChestInWayAxe":"Break the Chest at the arrow with an axe to make room","stepChestInWayWrench":"Crouch and {{use}} the Chest at the arrow with your Wrench\\nThat lifts it","stepCraftPlaceInLine":"Craft a {{item}} and place it at the arrow","stepCraftPlaceInLineAn":"Craft an {{item}} and place it at the arrow","stepCraftDrillOnCoal":"Craft a {{item}} and place it on the Coal Deposit","stepCraftDrillOnCoalAn":"Craft an {{item}} and place it on the Coal Deposit","stepCraftDrillOnIron":"Craft a {{item}} and place it on the Iron Deposit","stepCraftDrillOnIronAn":"Craft an {{item}} and place it on the Iron Deposit","stepCraftDrillOnStone":"Craft a {{item}} and place it on the Stone Deposit","stepCraftDrillOnStoneAn":"Craft an {{item}} and place it on the Stone Deposit","stepCraftDrillOnCopper":"Craft a {{item}} and place it on the Copper Deposit","stepCraftDrillOnCopperAn":"Craft an {{item}} and place it on the Copper Deposit","stepCraftDrillOnGold":"Craft a {{item}} and place it on the Gold Deposit","stepCraftDrillOnGoldAn":"Craft an {{item}} and place it on the Gold Deposit","stepCraftDrillOnVoltite":"Craft a {{item}} and place it on the Voltite Deposit","stepCraftDrillOnVoltiteAn":"Craft an {{item}} and place it on the Voltite Deposit","stepCraftGoldTwoDrill":"Craft a {{item}} and place it on your second Gold Deposit","stepCraftGoldTwoDrillAn":"Craft an {{item}} and place it on your second Gold Deposit","stepLineCrusherSmelter":"Put a Crusher in front of the drill, then a Smelter after it","stepLineSmelter":"Put a Smelter in front of the drill, then a chest after it","stepItemInCore":"Get {{item}} into the Core","stepItemForCore":"Gather {{item}} for the Core: carried or in it","stepAddToCore":"{{Use}} the Core, then Add on {{item}}\\nThat hands over your {{amount}}","stepAddToCoreSome":"{{Use}} the Core and press Add on {{item}}\\nIt takes {{amount}}","stepTakeBars":"Take {{item}} out of your iron line\'s chest","stepGetCoalFirst":"Get Coal at the arrow, then put it in the drill\'s fuel slot","stepDigToCoal":"Dig beside the Coal Deposit and mine Coal from its side for the drill","stepCraftHoeAgain":"Craft another Wood Hoe at the Workbench to till the harvester\'s field","stepTillBehind":"Till the 3\xd73 behind the Crop Harvester (its back side) with your hoe","stepChargePaused":"{{Use}} the Core to start charging again","stepChargeStoreDry":"Stop charging until your power store refills","stepChargeBigReactor":"Charging needs {{power}} power a second: grow your reactor to {{w}}\xd7{{h}}\xd7{{d}}","stepChargeReactorRods":"Charging needs {{power}} power a second: add Fuel Rods to your reactor","stepChargeReactorCooling":"Charging needs {{power}} power a second: add Coolant Channels beside rods","stepChargeReactorCoolingCryo":"Charging needs {{power}} power a second: add Coolant Channels or Cryo","stepChargeReactorStart":"Charging needs {{power}} power a second: start your reactor","stepChargeReactorPower":"Charging needs {{power}} power a second: raise your reactor\'s Power","stepChargeSharedLine":"Give your {{item}} its own belt into the Core","stepChargeFuel":"Your {{item}} ran out of fuel: add Coal or a Power Coupler","stepChargeBesideCore":"Your {{item}} belt misses the Core: turn its end into the Core","stepGetPart":"Get {{item}} from storage or craft more at its bench","stepPickUpDropped":"Pick up your {{item}} from the ground","stepChargeLoaderBackwards":"Turn your Belt Loader with the Wrench so its back is to the chest","stepChargeNoLine":"Belt {{item}} into the Core","stepSmeltOreFurnace":"Smelt your {{item}} in the Furnace: two and a Coal make a bar","stepSmeltOreCoal":"Get Coal at the arrow to smelt your {{item}}","stepSmeltOrePlaceFurnace":"Place your Furnace to smelt your {{item}}: two and a Coal make a bar","stepSmeltOreCraftFurnace":"Craft a Furnace to smelt your {{item}}: two and a Coal make a bar","stepSmeltOreSmelter":"Smelt your {{item}} in the Smelter with a Coal: one bar from each","stepMineOre":"Mine more {{item}} in the Wilds","stepCollectBars":"Collect your bars at the arrow","stepWaitSmelter":"Wait while the Smelter smelts your ore","stepCraftPlanks":"Craft {{item}} from your logs at the Workbench","stepBenchItem":"Belt {{item}} from your Assembler into the Core, or hand it over","goal_smelter":"A Smelter turns Raw Iron into bars by itself, faster than your Furnace.","goal_drills":"Craft a Machine Bench to build machines on, then set drills on Coal and Iron.","goal_crusher":"A Crusher splits each ore in two before the Smelter, so you get twice the bars.","goal_core":"The Core grows your island and opens new machines when you bring it what it asks for.","goal_coalBelt":"Belt Coal into your iron line and it fuels itself: no more fuelling by hand.","goal_glass":"The Core wants Glass: crush Messy Stone into Sand, then smelt the Sand.","goal_copper":"The Core wants Copper Bars, and for now copper only comes from the Wilds below.","goal_recallBeacon":"A Recall Beacon takes you home from the Wilds: make one before your first trip down.","goal_copperLine":"Tier 2 gave you a Copper Deposit: a copper line keeps copper coming.","goal_generator":"Wire Mills, Presses and Recyclers run on power: a Generator burns Coal to make it.","goal_wireAndPlates":"Tier 3 wants Copper Wire and Iron Plates from a Wire Mill and a Press, and Motors from the Parts Bench.","goal_ruins":"Tier 3 also wants Relay Coils: a Recycler gets them from the Machine Parts in ruin chests in the Wilds.","goal_routing":"A Splitter shares one belt between two places: Coal for the Generator, Iron Bars for the Press.","goal_steel":"Tier 4 wants a lot of Steel: a coupled Alloy Kiln beside your iron line\'s Smelter makes it from Iron Grit.","goal_logicBoard":"Logic Boards need Gold Plates: build a gold line and press its bars.","goal_electricDrill":"An Electric Drill digs twice as fast on power, and a Solar Panel makes power for free.","goal_coupler":"A Power Coupler runs a burner on power, twice as fast, but passes no fuel on: couple your iron line\'s Smelter, then its Crusher.","goal_autoBench":"An Assembler crafts by itself: teach it Motors and stop making them by hand.","goal_deepWilds":"Tier 4 wants Voltite from deep in the Wilds: a Vein Breaker mines it fast.","goal_voltite":"Voltite Cells pack a lot of power, and they start as Voltite from your new deposit.","goal_voltEngine":"A Volt Engine burns Voltite Cells for far more power than a Generator; a Charge Vault stores more of it.","goal_skyTap":"A Sky Tap brings up Raw Voltite, Raw Gold and Diamonds from the Wilds without a trip down.","goal_deepLine":"Tier 5 wants a lot of Steel: a deep line digs and crushes iron much faster, and a Fast Belt keeps up with it.","goal_moonstone":"Tier 5 wants Moonstone and Diamonds from the bottom of the Wilds: tunnel along Y\xa0\u221285 with your Ore Lens to find Moonstone.","goal_starbore":"The Starbore Drill takes whole veins in one swing: build it from Star Alloy, then dive for more Moonstone.","goal_starAlloy":"Every Starwright stage wants Star Alloy: teach an Assembler to make it.","goal_crystalVat":"A Crystal Vat grows Moonstone and Diamonds at home, so you can stop diving for them.","goal_comet":"Every stage wants Comet Cores, and they only come from comets that fall in the Wilds.","goal_vatDiamonds":"Stage 2 wants Diamonds: belt Coal into a second Crystal Vat, so your first keeps growing Moonstone.","goal_balancedSplit":"Stage 2\'s Charge needs 60 Iron Plate a minute: split one belt of bars across 3 Presses, with a wire line beside it.","goal_goldTwo":"Stage 3 wants many Logic Boards, so double your Gold Plate.","goal_benchRow":"Stage 3\'s Charge needs 20 Logic Boards a minute: two benches sharing one mixed belt make that.","goal_morePower":"Stage 4\'s Charge draws power every second: engines fed Cells by an Assembler cover it.","goal_cellBuffer":"Stage 4\'s Charge wants Cells at a steady 20 a minute: bank them in a Silo and let a Belt Loader feed the Core.","goal_threeLines":"Stage 5\'s Charge needs three items belted in at once, plus power.","goal_powerBudget":"Three lines and a Charge share one power store: make it big enough, and make what the lines use.","goal_starForge":"The Star Core lights the Star Forge: fill its orders, each bigger than the last, for rewards.","goal_cometShards":"8 Comet Shards make a Comet Core, so you don\'t need to catch a whole comet.","goal_voltiteSeed":"A Voltite Seed grows a deposit on your island that never runs out.","goal_homingBeacon":"The Homing Beacon takes you home, then back to the same spot in the Wilds.","goal_pullCharm":"The Pull Charm pulls nearby drops to you while it\'s in your hotbar.","goal_arcCaster":"The Arc Caster hits creatures up to 20 blocks away, using your island\'s power.","goal_voltplate":"Armour that runs on your island\'s power: the Chestplate\'s Barrier soaks up hits in the Wilds.","goal_jetpack":"Hold jump to fly; it recharges while you stand on your island.","goal_matterForge":"Belt a Matter order\'s parts, like Plutonium Pellets and Glow Dust, into the Forge Hopper: the first also takes a Nova Matter by tap, and pays the Nova Trophy and 2 Nova Matter.","goal_forgeOngoing":"Star orders raise your Forge rank, and every fifth Matter order pays Nova Matter and a Comet Core.","goal_novaMultitool":"One tool for stone, wood and dirt: keep it in hand.","goal_novaGear":"Craft Nova gear, the strongest there is, and try it out: your first Matter order at the Forge Hopper takes 1 Nova Matter and pays 2.","goal_fullPlate":"Each Voltplate piece adds a perk: see in the dark, move faster, jump higher, fire the Arc Caster faster.","goal_oldWorks":"Draugr guard the chest in an Old Works vault: open it for 6 Machine Parts and a Deposit Seed.","goal_silo":"A Storage Silo holds up to 4096 of one item, far more than a chest; a Belt Loader feeds a machine from it.","goal_growDeposit":"Deposit Seeds from the Wilds grow new deposits on your island that never run out.","goal_treeCutter":"A Tree Cutter chops and replants a tree for you: wood without the axe.","goal_coreTier2":"Tier 2: a bigger island, a Copper Deposit, power, wire and plate machines, the Parts Bench and the Iron Hammer, which digs 3\xd73.","goal_coreTier3":"Tier 3: a bigger island, a Gold Deposit, Steel, Electric Drills, the Assembler and Logic Boards.","goal_coreTier4":"Tier 4: a bigger island, Voltite, the Volt Engine, Sky Taps, the deep line and the Sky Pack.","goal_coreTier5":"Tier 5: a bigger island, the Crystal Vat, Star Alloy, comets and the Starbore Drill.","goal_coreTier6":"Starwright stage 1: a bigger island, the Belt Tunnel, and a ring on the Core\'s spire.","goal_coreTier7":"Stage 2: a bigger island, a second Gold Deposit, an Iron Trophy and another ring on the spire.","goal_coreTier8":"Stage 3: a bigger island with room for more machines, a Gold Trophy and another ring on the spire.","goal_coreTier9":"Stage 4: a bigger island with room for more machines, a Diamond Trophy and another ring on the spire.","goal_coreTier10":"Stage 5, the Star Core: the last ring on the spire, a Moonstone Trophy and the Star Forge.","waterTitle":"Water","waterDetails":"Details","waterTank":"1 Tank","waterTanks":"{{count}} Tanks","waterPipe":"1 Pipe","waterPipes":"{{count}} Pipes","waterCondenser":"1 Condenser","waterCondensers":"{{count}} Condensers","waterRates":"+{{made}} \u2212{{used}} water/s","waterPerS":"{{rate}} water/s","cryoPerS":"{{rate}} Cryo/s","cryoRates":"+{{made}} \u2212{{used}} Cryo/s","waterNoFlow":"No water flowing","cryoNoFlow":"No Cryo flowing","waterEmpty":"empty","waterNoStorage":"no storage","waterThisTank":"This Tank stores up to {{tank}} of the network\'s {{cap}}.","waterThisCondenser":"This Condenser makes +{{rate}}/s for {{power}} power/s.","waterThisCondenserDriven":"This Condenser makes +{{rate}}/s.","waterThisCondenserFull":"This Condenser is waiting: the water is full.","waterThisCondenserNoPower":"This Condenser has no power: fuel your Generators or add more power.","waterThisCondenserNoOutlet":"Pipe this Condenser\'s front to a machine or Tank.","waterThisPipe":"Pipes join a Condenser\'s front to the machines, Tanks and Water Ports they touch.","waterThisUser":"Everything piped together shares this water.","waterDriven":"Piped to your reactor: these Condensers need no island power.","machineReactorPowered":"Powered by your reactor","waterPortFirst":"Reactor drinks first","waterNextOne":"Add 1 Condenser to keep up.","waterNextCondensers":"Add {{condensers}} Condensers to keep up.","waterMakes":"Makes","waterUses":"Uses","waterNoMakers":"Nothing makes water yet.","waterNoUsers":"Nothing uses water yet.","waterMakerPower":"{{running}} \xb7 {{power}} power/s","waterMakerShort":"Short of power: running part time","waterMakerNoPower":"Stopped: no power","colLasersNow":"{{lasers}} of 4 Lasers: Nova Matter every {{time}}","colLasersNowSpots":"Lasers firing: {{lasers}} of {{spots}} usable \xb7 Nova Matter every {{time}}","colNovaMade":"Nova Matter made: take it from the Collider","colNovaSent":"Nova Matter made: sent to the {{target}} in front","colLaserNoCollider":"Place this Laser by a Collider: level with its top, with a 2-block gap.","colInventoryFull":"Inventory full: make room to take the Nova Matter.","colBeltInto":"Turn this belt around so it runs away from the Collider.","colHolds":"The Collider still holds items, so it stays.","colMostPerIsland":"An island holds at most {{amount}} Colliders.","colNeedsRoom":"A Collider needs a clear block above it on your island.","colPartPlace":"Place the Collider itself: it builds its own top.","colTooClose":"Too close to your other Collider\'s Laser spots.","colNoSpots":"Needs room for at least 2 Lasers: move it away from the spawn or Core.","colFewSpots":"Only {{amount}} of 4 Laser spots work here: move it away from the spawn and Core to use all 4.","colLaserSlot":"Lasers go level with a Collider\'s top, with a 2-block gap: place it on a marked spot.","colLaserBlocked":"Clear the block between this spot and the Collider first.","colLaserBlockedBoth":"Clear the 2 blocks between this spot and the Collider first.","colLaserSupport":"Put any block under the marked spot, like Dirt, then place the Laser on it.","colLaserOnTop":"Place the Laser on the block\'s top, not its side.","colLaserSpawn":"This spot\'s beam would cross the spawn or the Core: use another side.","colBeamBurns":"Stand clear of the Laser beams: they burn!","colSub":"{{lasers}} of 4 Lasers \xb7 makes Nova Matter","colSubSpots":"Lasers: {{lasers}} \xb7 {{spots}} of 4 spots usable here","colSubSome":"Beams blocked: {{blocked}} of {{lasers}} \xb7 clear the marked block","colFocusPerS":"focus/s","colDrawOf":"{{draw}} of {{want}} power/s","colPowerPerS":"{{rate}} power/s","colMaking":"Making Nova Matter","colStalled":"Nova Matter paused","colNext":"Next Nova Matter","colNovaIn":"Nova Matter in {{time}}","colFocusOf":"{{focus}} / {{need}} focus","colOutOf":"{{amount}}/{{cap}} ready","colIntakeHeld":"{{amount}}/{{cap}} stored","colBeltItIn":"{{item}} goes in by belt: run one into the base\'s back or a side.","colNovaHeld":"{{amount}}/{{cap}} stored","colNovaSentTo":"Sent to the {{target}} in front ({{amount}})","colNovaSentToMachine":"Sent to the {{target}} in front","colTake":"Take","colHold":"Hold","colHoldNote":"Pauses new Nova Matter so the Core Charge gets the power","colNorth":"North","colEast":"East","colSouth":"South","colWest":"West","colSlotFiring":"{{dir}}: firing","colSlotReady":"{{dir}}: ready","colSlotEmpty":"{{dir}}: no Laser","colSlotClosed":"{{dir}}: too near the spawn or Core","colSlotAdd":"Add a Laser here: Nova Matter every {{time}}","colSlotBlocked":"{{dir}}: beam blocked","colSlotGap":"{{dir}}: clear the gap first","colSlotClear":"Clear the marked block","colLadder":"Lasers charge the focus. Nova Matter every","colFocusTip":"Focus is the charge the Lasers beam into the Collider: {{need}} makes one Nova Matter. Each Laser firing adds more a second, so more Lasers make Nova sooner.","colLadderChip":"{{lasers}} \xb7 {{time}}","colState_running":"Running","colState_slowed":"Slowed: not enough spare power","colState_noPower":"Waiting for spare power","colState_noPowerReactor":"Waiting for power: your reactor has stopped ({{state}})","colState_noPowerIdle":"Waiting for power: raise your reactor\'s Power","colState_noInput":"Waiting for {{sa}} Star Alloy and {{gd}} Glow Dust","colState_noStarAlloy":"Waiting for {{sa}} Star Alloy","colState_noGlowDust":"Waiting for {{gd}} Glow Dust","colState_outputFull":"Full: take the Nova Matter or belt it out the front","colState_noLasers":"Place a Laser level with the top, with a 2-block gap","colState_blocked":"Beam blocked: clear the marked block","colState_hold":"On hold: no new Nova Matter starts","lookColLasers":"{{live}} of 4 Lasers firing \xb7 Nova Matter every {{time}}","lookColLasersSpots":"Lasers firing: {{live}} of {{spots}} usable \xb7 Nova Matter every {{time}}","lookColLasersSome":"Lasers firing: {{live}} of {{lasers}} \xb7 clear the blocked beam","lookColOff_noPower":"Beams off: not enough power","lookColOff_noInput":"Beams off: add Star Alloy and Glow Dust","lookColOff_outputFull":"Beams off: take the Nova Matter","lookColOff_blocked":"Beams off: clear the marked block","lookColOff_hold":"Beams off: on hold","lookColNoLasers":"Place Lasers level with its top, with a 2-block gap","lookLaserFiring":"Firing into the Collider","lookLaserReady":"Aimed at the Collider","lookLaserBlocked":"Beam blocked: clear the marked block","lookLaserClosed":"Its beam would cross the spawn or Core: move it to another side","lookLaserNoCollider":"Not on a Collider\'s spot: break it and place it on one","waterIn":"Water in","cryoOut":"Cryo out","cryoTitle":"Cryo Coolant","cryoMixer":"1 Coolant Mixer","cryoMixers":"{{count}} Coolant Mixers","cryoThisPipe":"Fluid Pipes from a Coolant Mixer\'s front carry its Cryo Coolant to a reactor\'s Water Port. A Water Port takes Cryo first and water for the rest.","cryoThisUser":"Everything piped together shares this Cryo.","cryoThisMixer":"This Coolant Mixer makes +{{rate}}/s for {{power}} power/s.","cryoThisMixerDriven":"This Coolant Mixer makes +{{rate}}/s.","cryoThisMixerFull":"This Coolant Mixer is waiting: the Cryo is full.","cryoThisMixerNoPower":"This Coolant Mixer has no power: fuel your Generators or add more power.","cryoThisMixerNoOutlet":"Pipe this Coolant Mixer\'s front to a reactor\'s Water Port.","cryoThisMixerNoInput":"This Coolant Mixer needs Biomass: put some in it.","cryoThisMixerBadInput":"This Coolant Mixer can\'t use that item: swap it for Biomass.","cryoThisMixerNoWater":"This Coolant Mixer needs water: pipe a Condenser to its side.","cryoDriven":"Piped to your reactor: these Coolant Mixers need no island power.","cryoNextOne":"Add 1 Coolant Mixer to keep up.","cryoNextMixers":"Add {{mixers}} Coolant Mixers to keep up.","cryoNoMakers":"Nothing makes Cryo yet.","cryoNoUsers":"Pipe it to a reactor\'s Water Port.","synthPick":"Pick a plant to grow","synthGrows":"Grows: {{name}} \xb7 1 {{input}} + {{water}} water each","machineStatus_fluidFull":"Water full: pipe it to a machine or Tank","machineStatus_noWater":"Needs water: pipe a Condenser to it","machineStatus_noWaterPower":"Needs water: its Condenser has no power","machineStatus_noOutlet":"Pipe its front to a machine or Tank","machineStatus_noInputMixer":"Needs Biomass: crush Wheat, meat or Bones","machineStatus_noOutletMixer":"Pipe its front to a reactor\'s Water Port","machineStatus_fluidFullMixer":"Cryo full","machineStatus_notTaughtSynth":"Pick a plant to grow"}}');
-    (0, yU(1440).b)(qU)
-  },
-  39702: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => PU,
-      e: () => hU,
-      f: () => nU,
-      j: () => TU
-    });
-    const qU = "Plugin|SeasonPass|RewardsCredited",
-      RU = 40;
-    var DU = yU(11112),
-      VU = yU(39711),
-      kU = yU(3924),
-      MU = yU(28);
-    let ZU = null;
-
-    function nU(UU) {
-      ZU = UU
-    }
-
-    function TU() {
-      const UU = ZU;
-      return ZU = null, UU
-    }
-
-    function hU(UU) {
-      return "refetchCode" === UU || "devDownloadJson" === UU || UU.startsWith("Plugin")
-    }
-
-    function PU(UU, oU) {
-      if ("refetchCode" !== UU)
-        if ("Plugin|WorldBuilder|WorldLinked" !== UU)
-          if ("Plugin|MobAiPlugin|ShowPetUi" !== UU)
-            if (UU !== VU.h)
-              if (UU !== qU)
-                if (UU !== DU.g) Promise.all([yU.e(128), yU.e(129), yU.e(125), yU.e(126), yU.e(272)]).then((() => yU(55942))).then((yU => {
-                  let {
-                    runClientGameMessage: qU
-                  } = yU;
-                  qU(UU, oU)
-                })).catch((oU => {
-                  console.error(`Game message ${UU} failed`, oU)
-                }));
-                else {
-                  const qU = (0, DU.b)(oU);
-                  if (null === qU) return;
-                  Promise.all([yU.e(220), yU.e(219)]).then((() => yU(11082))).then((UU => {
-                    let {
-                      openRankBenefitPopup: oU
-                    } = UU;
-                    oU(qU)
-                  })).catch((oU => {
-                    console.error(`Game message ${UU} failed`, oU)
-                  }))
-                }
-      else {
-        const qU = function(UU) {
-          if (!Array.isArray(UU)) return null;
-          const oU = UU.filter((UU => "string" === typeof(null === UU || void 0 === UU ? void 0 : UU.name) && "number" === typeof(null === UU || void 0 === UU ? void 0 : UU.amount))).slice(0, RU).map((UU => {
-            let {
-              name: oU,
-              amount: yU
-            } = UU;
-            return {
-              name: oU,
-              amount: yU
-            }
-          }));
-          return oU.length > 0 ? oU : null
-        }(oU);
-        if (null === qU) return;
-        yU.e(652).then((() => yU(55936))).then((UU => {
-          let {
-            openSeasonPassRewardsCreditedPopup: oU
-          } = UU;
-          oU(qU)
-        })).catch((oU => {
-          console.error(`Game message ${UU} failed`, oU)
-        }))
-      } else(0, kU.b)() && Promise.all([yU.e(276), yU.e(334), yU.e(247)]).then((() => yU(44273))).then((UU => {
-        let {
-          achievementClientState: yU
-        } = UU;
-        yU.applyServerMessage(oU)
-      })).catch((UU => {
-        console.error("Achievements message failed", UU)
-      }));
-      else MU.m.MT("showPetUi", oU);
-      else MU.m.MT("WorldLinkedSchematic", oU);
-      else MU.m.MT("refetchCode")
-    }
-  },
-  39684: (UU, oU, yU) => {
-    function qU(UU, oU) {
-      return UU.size === oU.size && [...UU].every((UU => oU.has(UU)))
-    }
-    yU.d(oU, {
-      d: () => qU
+    FU.d(uU, {
+      d: () => tU
     })
   },
-  39711: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => RU,
-      h: () => qU,
-      j: () => kU
+  42397: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => gU
     });
-    const qU = "Plugin|Achievements",
-      RU = 8,
-      DU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    var tU = FU(25),
+      aU = FU(2430);
 
-    function VU(UU) {
-      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
-    }
-
-    function kU(UU) {
-      return VU(UU) && DU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  36434: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => nU,
-      i: () => hU,
-      l: () => TU,
-      m: () => VU,
-      q: () => ZU,
-      s: () => MU
-    });
-    var qU = yU(411);
-    const RU = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      DU = {
-        Damage: {
-          translationKey: "enchantments:damageDescription"
-        },
-        "Attack Speed": {
-          translationKey: "enchantments:attackSpeedDescription"
-        },
-        "Critical Damage": {
-          translationKey: "enchantments:criticalDamageDescription"
-        },
-        Protection: {
-          translationKey: "enchantments:protectionDescription"
-        },
-        Health: {
-          translationKey: "enchantments:healthDescription"
-        },
-        "Health Regen": {
-          translationKey: "enchantments:healthRegenDescription"
-        },
-        "Stomp Damage": {
-          translationKey: "enchantments:stompDamageDescription"
-        },
-        "Knockback Resist": {
-          translationKey: "enchantments:knockbackResistDescription"
-        },
-        "Arrow Speed": {
-          translationKey: "enchantments:arrowSpeedDescription"
-        },
-        "Arrow Damage": {
-          translationKey: "enchantments:arrowDamageDescription"
-        },
-        "Quick Charge": {
-          translationKey: "enchantments:quickChargeDescription"
-        },
-        "Break Speed": {
-          translationKey: "enchantments:breakSpeedDescription"
-        },
-        Momentum: {
-          translationKey: "enchantments:momentumDescription"
-        },
-        "Mining Yield": {
-          translationKey: "enchantments:miningYieldDescription"
-        },
-        "Farming Yield": {
-          translationKey: "enchantments:farmingYieldDescription"
-        },
-        "Mining Aura": {
-          translationKey: "enchantments:miningAuraDescription"
-        },
-        "Digging Aura": {
-          translationKey: "enchantments:diggingAuraDescription"
-        },
-        "Lumber Aura": {
-          translationKey: "enchantments:lumberAuraDescription"
-        },
-        "Farming Aura": {
-          translationKey: "enchantments:farmingAuraDescription"
-        },
-        "Horizontal Knockback": {
-          translationKey: "enchantments:horizontalKnockbackDescription"
-        },
-        "Vertical Knockback": {
-          translationKey: "enchantments:verticalKnockbackDescription"
-        },
-        "Firecracker Cooldown": {
-          translationKey: "enchantments:firecrackerCooldownDescription"
-        },
-        "Firecracker Boost": {
-          translationKey: "enchantments:firecrackerBoostDescription"
-        },
-        "Gliding Speed": {
-          translationKey: "enchantments:glidingSpeedDescription"
+    function gU(UU) {
+      let {
+        taskId: uU,
+        progress: FU
+      } = UU;
+      const tU = aU.d.get("_tasks");
+      null !== tU && void 0 !== tU && tU[uU] && aU.d.apply({
+        _tasks: {
+          ...tU,
+          [uU]: {
+            ...tU[uU],
+            progress: FU
+          }
         }
-      };
-
-    function VU(UU) {
-      var oU;
-      return null !== (oU = DU[UU]) && void 0 !== oU ? oU : {
-        translationKey: ""
+      })
+    }
+    tU.h.subscribe("clientTaskProgress", (UU => {
+      gU(UU)
+    }))
+  },
+  42342: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tF,
+      c: () => uF,
+      d: () => FF
+    });
+    var tU = FU(2823),
+      aU = FU(177),
+      gU = FU(221),
+      pU = FU(726),
+      nU = FU(34),
+      NU = FU(2841),
+      dU = FU(2944),
+      AU = FU(2899),
+      oU = FU(1471);
+    const WU = new WeakMap;
+    class KU {
+      constructor(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+          sWU: !0
+        };
+        this.callbacks = uU, this.options = FU, this.bgU = void 0, this.sessionId = void 0, this.mG = [], this.GWU = !1, this.Rx = !1, this.PWU = void 0, this.rG = 0, this.qNU = 0, this.hWU = (UU, uU) => {
+          if (this.Rx) return;
+          const FU = Number(UU);
+          this.GWU ? this.EWU(FU, uU) : this.mG.push({
+            id: FU,
+            payload: uU
+          })
+        }, this.dispose = () => {
+          this.Rx || (this.Rx = !0, WU.delete(this), this.mG.length = 0, this.PWU())
+        }, this.bgU = UU, this.sessionId = UU.sessionId, WU.set(this, []), this.PWU = this.yWU()
+      }
+      cWU(UU) {
+        this.PWU(), this.bgU = UU, this.sessionId = UU.sessionId, this.rG = 0, this.qNU = 0, this.PWU = this.yWU()
+      }
+      get JG() {
+        return this.qNU
+      }
+      yWU() {
+        const UU = this.bgU.ub("*", this.hWU);
+        return this.options.sWU && this.bgU.pG(this.dispose), UU
+      }
+      EWU(UU, uU) {
+        try {
+          (0, dU.vc)(UU) && (uU = (0, dU.c)(UU, AU.po.from(uU)));
+          const FU = WU.get(this)[UU];
+          if ("function" !== typeof FU) {
+            if (this.callbacks.zWU) return void this.callbacks.zWU(UU, uU);
+            throw new Error(`No onMessage handler registered for message id ${UU}`)
+          }
+          FU(uU)
+        } catch (FU) {
+          this.callbacks.JWU(`Error in onMessage ${UU} with payload ${JSON.stringify(uU)}`, FU)
+        } finally {
+          this.rG++
+        }
+      }
+      SWU() {
+        for (const {
+            id: UU,
+            payload: uU
+          }
+          of this.mG) {
+          if (this.Rx) break;
+          this.EWU(UU, uU)
+        }
+        this.mG.length = 0
+      }
+      uZ() {
+        return this.Rx
+      }
+      ZWU() {
+        if (this.GWU || this.Rx) throw new Error("Trying to getOnMessageRegistrationHandler after registration finished");
+        return {
+          ub: (UU, uU) => {
+            if (this.GWU || this.Rx) throw new Error("Trying to call onMessage after registration finished");
+            this.ub(UU, uU)
+          },
+          finishRegistration: () => {
+            if (this.Rx) throw new Error("Cannot finish message registration after disposal");
+            this.GWU = !0, this.SWU()
+          }
+        }
+      }
+      ub(UU, uU) {
+        var FU, tU;
+        null === (FU = (tU = this.callbacks).jWU) || void 0 === FU || FU.call(tU);
+        const aU = WU.get(this);
+        for (; UU > aU.length;) aU[aU.length] = null;
+        aU[UU] = uU
+      }
+      send(UU, uU) {
+        this.QWU(), (0, oU.x)(uU) ? this.bgU.qE(UU, uU) : this.bgU.send(UU, uU)
+      }
+      QWU() {
+        var UU, uU;
+        (this.qNU++, 5 === xU++) && (!1 !== (null === (UU = (uU = this.callbacks).jWU) || void 0 === UU ? void 0 : UU.call(uU)) && (xU = 0))
+      }
+      Fb() {
+        this.dispose(), this.bgU.Fb()
+      }
+      leave() {
+        this.dispose(), this.bgU.leave()
       }
     }
-    const kU = {
-      "Wood Enchanting Table": [{
-        min: 1,
-        max: 2
-      }, {
-        min: 3,
-        max: 4
-      }, {
-        min: 5,
-        max: 6
-      }],
-      "Stone Enchanting Table": [{
-        min: 2,
-        max: 4
-      }, {
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 15
-      }],
-      "Iron Enchanting Table": [{
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 20
-      }, {
-        min: 21,
-        max: 30
-      }],
-      "Gold Enchanting Table": [{
-        min: 20,
-        max: 30
-      }, {
-        min: 31,
-        max: 40
-      }, {
-        min: 41,
-        max: 50
-      }],
-      "Diamond Enchanting Table": [{
-        min: 40,
-        max: 50
-      }, {
-        min: 50,
-        max: 70
-      }, {
-        min: 71,
-        max: 80
-      }]
+    let xU = 0;
+    var LU = FU(2849);
+    class eU extends KU {
+      constructor(UU) {
+        super(UU, {
+          jWU: () => ((0, nU.n)(!0) && (0, tU.vG)(), !nU.k),
+          JWU: (UU, uU) => {
+            var FU;
+            null === (FU = (0, NU.i)()) || void 0 === FU || FU.lL(UU, uU)
+          }
+        }, {
+          sWU: !1
+        }), (0, LU.f)(UU)
+      }
+      YG(UU, uU) {
+        return !!(0, LU.k)((0, LU.b)(), this.bgU, UU, uU) && (this.QWU(), !0)
+      }
+      cWU(UU) {
+        this.rWU(), super.cWU(UU), (0, LU.f)(UU)
+      }
+      Fb() {
+        super.Fb(), this.rWU()
+      }
+      rWU() {
+        this.bgU.uC.qo.YH = void 0
+      }
+    }
+    var bU = FU(25),
+      qU = FU(2430),
+      CU = FU(2155),
+      vU = FU(39786),
+      iU = FU(42348),
+      sU = FU(41379),
+      GU = FU(41137),
+      PU = FU(721),
+      hU = FU(41725);
+
+    function EU(UU, uU, FU) {
+      const tU = function(UU) {
+          const uU = new Int32Array(UU.length * hU.h);
+          return UU.forEach(((UU, FU) => {
+            const tU = FU * hU.h;
+            if (4 === UU.length) {
+              const [FU, aU, gU, pU] = UU;
+              uU.set([FU, aU, gU, FU, aU, gU, pU], tU)
+            } else {
+              const [FU, aU, gU, pU, nU, NU, dU] = UU;
+              uU.set([FU, gU, nU, aU, pU, NU, dU], tU)
+            }
+          })), uU
+        }(FU),
+        aU = (uU, FU, tU, aU) => {
+          UU.setBlockNoMulti(uU, FU, tU, aU, !0)
+        };
+      UU.client.gameRecorder.isCapturing() ? (0, hU.eb)(tU, (0, hU.ab)(tU), aU) : UU.XW.fo.mI(tU, {
+        i4: aU,
+        isHookId: uU => UU.blockChangeHasHooks(uU),
+        watched: () => function(UU, uU, FU) {
+          const tU = [],
+            aU = (UU, uU, FU) => {
+              tU.push(UU, uU, FU)
+            },
+            gU = new Set;
+          for (let pU = 0; pU < FU.length; pU += hU.h)
+            for (let uU = (0, PU.Z)(FU[pU]); uU <= (0, PU.Z)(FU[pU + 3]); uU++)
+              for (let tU = (0, PU.Z)(FU[pU + 1]); tU <= (0, PU.Z)(FU[pU + 4]); tU++)
+                for (let nU = (0, PU.Z)(FU[pU + 2]); nU <= (0, PU.Z)(FU[pU + 5]); nU++) {
+                  const FU = `${uU}|${tU}|${nU}`;
+                  gU.has(FU) || (gU.add(FU), UU.blockDataOwner.forEachDataCell(uU, tU, nU, aU))
+                }
+          return uU.forEachCell(aU), Int32Array.from(tU)
+        }(UU, uU, tU)
+      }), UU.XW.vtU()
+    }
+
+    function yU(UU) {
+      UU.ngU = new Set, UU.AgU = new Set, UU.NgU = new Set, UU.ogU = new Set, UU.dgU = [], UU.WgU = [], UU.E1 = new Set, UU.Wg = [], UU.N7 = []
+    }
+    class cU {
+      constructor(UU) {
+        this.XW = UU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.V, (UU => {
+          uU.fo.ngU.add(UU), uU.fo.AgU.delete(UU)
+        })), UU.ub(dU.db, (UU => {
+          uU.fo.AgU.add(UU), uU.fo.ngU.delete(UU)
+        })), UU.ub(dU.we, (UU => {
+          uU.fo.AgU.delete(UU), uU.fo.ngU.delete(UU)
+        })), UU.ub(dU.$, (UU => {
+          uU.fo.NgU.add(UU), uU.fo.ogU.delete(UU)
+        })), UU.ub(dU.hb, (UU => {
+          uU.fo.ogU.add(UU), uU.fo.NgU.delete(UU)
+        })), UU.ub(dU.Ae, (UU => {
+          uU.fo.ogU.delete(UU), uU.fo.NgU.delete(UU)
+        })), UU.ub(dU.Y, (UU => {
+          (0, oU.jb)(UU, uU.fo.WgU), (0, oU.jb)(UU, uU.fo.dgU), uU.fo.dgU.push(UU)
+        })), UU.ub(dU.gb, (UU => {
+          (0, oU.jb)(UU, uU.fo.dgU), (0, oU.jb)(UU, uU.fo.WgU), uU.fo.WgU.push(UU)
+        })), UU.ub(dU.ze, (UU => {
+          (0, oU.jb)(UU, uU.fo.dgU), (0, oU.jb)(UU, uU.fo.WgU)
+        })), UU.ub(dU.Vf, (UU => {
+          let {
+            fF: FU,
+            lF: tU
+          } = UU;
+          tU ? uU.fo.E1.delete(FU) : uU.fo.E1.add(FU)
+        })), UU.ub(dU.Rf, (UU => {
+          let {
+            Wg: tU,
+            Kg: aU
+          } = UU;
+          FU.updateWalkThroughRect(uU.pY, tU, aU)
+        })), (0, tU.onGameResetOnce)((() => {
+          yU(uU.fo)
+        })), UU.ub(dU.qc, (UU => {
+          sU.d.applyServerUpdate(UU)
+        })), UU.ub(dU.kb, (UU => {
+          FU.applyServerBlocks((() => {
+            ! function(UU, uU) {
+              for (const {
+                  nt: FU,
+                  Nt: tU
+                }
+                of uU) {
+                const uU = GU.e[tU];
+                if (uU) {
+                  const {
+                    compX: tU,
+                    compY: aU,
+                    compZ: gU,
+                    mainMultiblock: pU
+                  } = uU;
+                  UU.gb(FU[0] - tU, FU[1] - aU, FU[2] - gU, pU)
+                }
+              }
+              for (const {
+                  nt: FU,
+                  Nt: tU,
+                  dt: aU
+                }
+                of uU) UU.setBlockNoMulti(FU[0], FU[1], FU[2], tU, !0), UU.blockDataOwner.setBlockData(FU[0], FU[1], FU[2], null === aU ? void 0 : JSON.parse(aU)), UU.blockAdded(FU[0], FU[1], FU[2], tU)
+            }(FU, UU)
+          })), bU.h.ao("changeBlockFail", UU), bU.h.ao("blockChangeRefused"), FU.client.triggerGameCallback("onChangeBlockFail", UU), bU.h.ao("EditBoard", {
+            pos: null
+          }), bU.h.ao("EditCodeBlock", {
+            pos: null,
+            canChangePos: null
+          })
+        }));
+        const aU = UU => {
+          FU.applyServerBlocks((() => {
+            EU(FU, sU.d, UU)
+          }))
+        };
+        UU.ub(dU.Eb, aU), UU.ub(dU.cc, aU), UU.ub(dU.Jf, (UU => {
+          let {
+            zu: uU,
+            Ju: tU
+          } = UU;
+          if (FU.nUU(uU[0], uU[1], uU[2])) {
+            const UU = (0, NU.e)().ZC(uU[0], uU[1], uU[2]);
+            (0, NU.e)().updateMailboxContents(uU[0], uU[1], uU[2], UU, tU)
+          }
+        })), UU.ub(dU.Ve, (UU => {
+          let {
+            pos: uU,
+            data: tU
+          } = UU;
+          FU.blockDataOwner.setBlockData(uU[0], uU[1], uU[2], tU), FU.blockAdded(uU[0], uU[1], uU[2], FU.ZC(uU[0], uU[1], uU[2]))
+        }))
+      }
+    }
+    var zU = FU(40461),
+      JU = FU(39668),
+      SU = FU(41410),
+      ZU = FU(41245),
+      jU = FU(41431);
+    class QU {
+      constructor(UU, uU) {
+        this.XW = UU, this.setUpQueuedEntity = uU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.U, (UU => {
+          let {
+            xg: uU,
+            Lg: FU
+          } = UU;
+          this.setUpQueuedEntity(uU), uU = (0, JU.d)(uU), (0, NU.e)().client.gameRecorder.recordBulletShot(uU, FU), bU.h.ao(`bulletShot|${uU}`, {
+            bulletDirections: FU
+          })
+        })), UU.ub(dU.tc, (UU => {
+          let {
+            wu: uU,
+            Yu: FU
+          } = UU;
+          bU.h.ao("damagedByOtherPlayer", {
+            wu: uU,
+            direction: FU
+          }, !0)
+        })), UU.ub(dU.Zd, (UU => {
+          bU.h.ao("playerKilled", UU, !0), (0, JU.i)(UU.killerEId) && !(0, JU.i)(UU.deadEId) && bU.h.ao("sessionReplayPlayerKill", {
+            killstreak: UU.killstreak
+          }), (0, NU.e)().client.gameRecorder.recordPlayerKilled(UU.deadEId, UU.killerEId, UU.withItem, UU.killstreak)
+        })), UU.ub(dU.Ob, (UU => {
+          bU.h.ao("customKillfeed", UU, !0), (0, NU.e)().client.gameRecorder.recordCustomKillfeed(UU.killer, UU.victim, UU.withItem)
+        })), UU.ub(dU.fe, (UU => {
+          let {
+            nu: FU,
+            du: tU
+          } = UU;
+          this.setUpQueuedEntity(FU);
+          const aU = uU.Gy.kaU(FU);
+          null !== aU && void 0 !== aU && aU.isGun() && aU.reload(Date.now(), tU)
+        })), UU.ub(dU.Re, (UU => {
+          let {
+            Hu: FU,
+            uu: tU
+          } = UU;
+          const aU = tU ? (0, jU.d)(uU, tU) : void 0;
+          bU.h.ao("sendHitmarker", {
+            Hu: FU,
+            screenPos: aU
+          }, !0)
+        })), UU.ub(dU.bd, (UU => {
+          let {
+            VU: tU,
+            DU: aU,
+            Fu: gU,
+            tu: pU,
+            au: nU,
+            gu: NU,
+            pu: dU
+          } = UU;
+          this.setUpQueuedEntity(tU), tU = (0, JU.d)(tU);
+          const AU = uU.Gy.JaU(tU);
+          if (AU && (AU.lastHurtTime = performance.now()), (0, SU.playRigHurt)(uU, tU, NU), bU.h.ao("lifeformHurt", {
+              eId: tU,
+              pu: dU
+            }), aU) {
+            const UU = (0, jU.d)(uU, aU.uu);
+            bU.h.ao("yourAttackHit", {
+              Hu: pU,
+              screenPos: UU,
+              hitSelf: tU === uU.pY
+            })
+          }
+          tU === uU.pY && (FU.shakePlayerCamera(tU, nU / 40, 200), bU.h.ao("closeShopOnDamaged", null), bU.h.ao("damagedByOtherPlayer", {
+            wu: null,
+            direction: NU,
+            au: nU
+          }, !0));
+          const oU = uU.Gy.mC(tU);
+          if (oU && (gU || pU)) {
+            const UU = [oU[0], oU[1] + 1, oU[2]];
+            gU && (0, ZU.n)(uU, ZU.E, UU, 15), pU && (0, ZU.n)(uU, ZU.s, UU, 10)
+          }
+        })), UU.ub(dU.ad, (UU => {
+          let {
+            dg: FU,
+            Ag: tU,
+            og: aU
+          } = UU;
+          (0, zU.d)(uU).setHealthFrac((0, JU.d)(FU), aU), bU.h.ao("lifeformHealthChanged", {
+            eId: (0, JU.d)(FU),
+            Ag: tU,
+            og: aU
+          })
+        })), UU.ub(dU.O, (UU => {
+          let {
+            wU: FU,
+            YU: tU
+          } = UU;
+          (0, NU.e)().playerAttacked(uU.pY, FU, tU)
+        })), UU.ub(dU.pb, (() => {
+          const UU = uU.Gy.kaU(uU.pY);
+          null !== UU && void 0 !== UU && UU.isChargeable() && UU.finishCharging(!1, Date.now())
+        })), UU.ub(dU.Wb, (UU => {
+          let {
+            Xu: uU,
+            Ru: FU,
+            fu: tU,
+            lu: aU,
+            Ou: gU,
+            Tu: pU
+          } = UU;
+          uU = (0, JU.d)(uU), (0, NU.e)().client.updateEffect(uU, FU, {
+            displayName: tU,
+            icon: aU,
+            duration: gU,
+            level: pU
+          })
+        })), UU.ub(dU.he, (UU => {
+          let {
+            Xu: uU,
+            Ru: FU
+          } = UU;
+          uU = (0, JU.d)(uU), (0, NU.e)().client.removeEffect(uU, FU)
+        })), UU.ub(dU.Ef, (UU => {
+          bU.h.ao("ttbEffectMultiplier", UU)
+        }))
+      }
+    }
+    var rU = FU(42363),
+      IU = FU(40453),
+      kU = FU(3412),
+      BU = FU(41442),
+      MU = FU(39648),
+      XU = FU(39651),
+      RU = FU(40377),
+      fU = FU(40488),
+      lU = FU(41445),
+      OU = FU(42365);
+    class TU {
+      constructor(UU, uU) {
+        this.XW = UU, this.setUpQueuedEntity = uU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.pd, (UU => {
+          let {
+            eId: FU,
+            settings: tU
+          } = UU;
+          (0, fU.h)(FU);
+          for (const uU in tU)(0, fU.e)(FU, uU, tU[uU]);
+          if ("canSee" in tU && uU.Gy.ZtU(FU, "hidingMeshManager")) {
+            const UU = uU.Gy.getState(FU, "hidingMeshManager");
+            UU.canSee = (0, lU.b)("canSee", tU.canSee), UU._forceUpdate = !0
+          }
+        })), UU.ub(dU.G, (UU => {
+          let {
+            yU: FU,
+            cU: tU,
+            animationScript: aU,
+            zU: gU,
+            JU: pU,
+            SU: nU,
+            ZU: dU
+          } = UU;
+          FU = (0, JU.d)(FU);
+          const AU = null === aU && null !== nU ? (0, rU.e)(nU, dU) : aU;
+          (0, NU.e)().client.gameRecorder.recordAnimateEntity(FU, tU, AU, gU, pU), (0, zU.d)(uU).animations.animateEntity(FU, tU, aU, gU, pU, nU, dU), null !== aU || FU === uU.pY && tU === IU.d.Emote && (0, NU.e)().client.cameraController.endTemporaryThirdPerson()
+        })), UU.ub(dU.Ne, (UU => {
+          (0, OU.d)(UU)
+        })), UU.ub(dU.Xd, (UU => {
+          for (const uU of UU)(0, BU.F)(uU);
+          bU.h.ao("playerCosmeticsUpdated", UU, !0)
+        })), UU.ub(dU.K, (UU => {
+          for (const FU of UU)(0, RU.c)(uU, FU)
+        })), UU.ub(dU.td, (UU => {
+          (0, ZU.r)(uU, (0, oU.p)(UU))
+        })), UU.ub(dU.ud, (UU => {
+          kU.i[UU.Gt] ? (0, ZU.r)(uU, {
+            ...kU.i[UU.Gt],
+            pos1: UU.pos1,
+            pos2: UU.pos2
+          }) : console.error(`Unknown preset id: ${UU.Gt}`)
+        })), UU.ub(dU.Td, (UU => {
+          var uU, FU;
+          let {
+            Mg: tU,
+            Xg: aU,
+            Rg: gU,
+            fg: pU
+          } = UU, {
+            Og: nU,
+            Tg: dU
+          } = null !== pU && void 0 !== pU ? pU : {};
+          const {
+            lg: AU
+          } = null !== pU && void 0 !== pU ? pU : {};
+          nU = null !== (uU = nU) && void 0 !== uU ? uU : void 0, dU = null !== (FU = dU) && void 0 !== FU ? FU : void 0, "string" === typeof AU && this.setUpQueuedEntity(AU), (0, NU.e)().client.gameRecorder.recordPlaySound(tU, aU, gU, pU), MU.d.play((0, XU.f)(tU), aU, AU, nU, dU).rate(gU)
+        })), UU.ub(dU.Nf, (UU => {
+          for (const uU in UU) {
+            const tU = UU[uU];
+            for (const UU in tU) FU.client.meshCreator.handleParticleSystemUpdate(uU, UU, tU[UU])
+          }
+        }))
+      }
+    }
+    var HU = FU(41111),
+      mU = FU(41068);
+    class wU {
+      constructor(UU) {
+        this.XW = UU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+
+        function tU() {
+          return uU.Gy.baU(uU.pY)
+        }
+        UU.ub(dU.Kc, (UU => {
+          let {
+            wF: FU,
+            YF: tU,
+            VF: aU,
+            DF: gU,
+            Ut: pU,
+            ut: nU,
+            Ft: NU,
+            tt: dU,
+            gt: AU
+          } = UU;
+          if (!uU.Gy.ZtU(FU, "itemState")) return void(0, HU.i)(uU, FU, [pU, nU, NU], tU, {
+            amount: aU,
+            attributes: JSON.parse(gU),
+            tt: dU,
+            size: AU
+          });
+          const oU = uU.Gy.getState(FU, "itemState");
+          oU.amount = aU, oU.tt = dU, oU.creationTime = Date.now(), (0, mU.setServerPosition)(uU.Gy.getState(FU, "smoothToServerPos"), pU, nU, NU)
+        })), UU.ub(dU.jb, (UU => {
+          (0, zU.d)(uU).setCantPickUp(UU, !0), uU.Gy.ZtU(UU, "itemState") && (uU.Gy.getState(UU, "itemState").tt = !0)
+        })), UU.ub(dU.ue, (UU => {
+          (0, zU.d)(uU).setCantPickUp(UU, !1), uU.Gy.ZtU(UU, "itemState") && (uU.Gy.getState(UU, "itemState").tt = !1)
+        })), UU.ub(dU.Md, (UU => {
+          let {
+            pickUpItems: uU,
+            pickUpAckSeq: FU
+          } = UU;
+          for (const {
+              name: aU,
+              amount: gU,
+              attributes: pU
+            }
+            of uU) tU().pickUpItem({
+            name: aU,
+            amount: gU,
+            typeObj: HU.u[aU],
+            attributes: pU
+          });
+          (0, NU.e)().client.inventoryPrediction.serverChangeApplied(FU)
+        })), UU.ub(dU.gf, (UU => {
+          let {
+            index: FU,
+            name: tU,
+            amount: aU,
+            attributes: gU,
+            setSlotAckSeq: pU
+          } = UU;
+          const nU = uU.Gy.qaU(uU.pY);
+          (FU < nU.playerInventory.numSlots || nU.zg || nU.inCreative) && nU.setItemSlot(FU, tU, aU, gU), (0, NU.e)().client.inventoryPrediction.serverChangeApplied(pU)
+        })), UU.ub(dU.Gc, (UU => {
+          (0, NU.e)().client.inventoryPrediction.acknowledge(UU)
+        })), UU.ub(dU.C, (UU => {
+          let {
+            hu: uU,
+            Eu: FU,
+            yu: tU,
+            cu: aU
+          } = UU;
+          (0, NU.e)().client.itemDropPrediction.onActionItemDrops(uU, FU, tU, aU)
+        })), UU.ub(dU.Ab, (UU => {
+          tU().clearInventory(), (0, NU.e)().client.inventoryPrediction.serverChangeApplied(UU)
+        })), UU.ub(dU.if, (UU => {
+          bU.h.ao("setSelectedInventorySlotI", UU, !0)
+        })), UU.ub(dU.tb, (UU => {
+          let {
+            bg: FU,
+            qg: tU,
+            Cg: aU,
+            vg: gU,
+            ig: pU,
+            sg: nU,
+            Gg: dU,
+            Pg: AU
+          } = UU;
+          const oU = uU.Gy.qaU(uU.pY);
+          if (nU) {
+            const {
+              Eg: UU,
+              yg: uU
+            } = AU;
+            return (0, NU.e)().client.inventoryPrediction.fFU(uU, (() => {
+              oU.chestRefreshed(tU, aU, gU, dU, UU)
+            })) && bU.h.ao("chestToggleFromServer", !1, !0), void bU.h.ao("chestRefreshedFromServer")
+          }(FU || oU.zg) && (FU ? (oU.chestOpened(tU, aU, gU, pU, dU), null !== pU && (0, NU.e)().client.ironChestPasskeyCache.onChestOpened(gU, pU)) : oU.chestClosed(), bU.h.ao("chestToggleFromServer", FU, !0))
+        })), UU.ub(dU.Sb, (UU => {
+          let {
+            craftingRecipeItemName: tU,
+            recipesForItem: aU
+          } = UU;
+          tU ? FU.craftingManager.editRecipesForPlayer(uU.pY, tU, aU) : FU.craftingManager.resetAllPlayerRecipes(uU.pY), bU.h.ao("craftingRecipesEdited", {
+            itemName: tU,
+            recipesForItem: aU
+          })
+        })), UU.ub(dU.me, (UU => {
+          let {
+            TF: uU,
+            HF: FU,
+            mF: aU
+          } = UU;
+          tU().removeItemName(uU, FU), (0, NU.e)().client.inventoryPrediction.serverChangeApplied(aU)
+        })), UU.ub(dU.le, (UU => {
+          let {
+            Au: tU
+          } = UU;
+          FU.craftingManager.removeRecipes(uU.pY, tU), bU.h.ao("craftingRecipesEdited", {
+            itemName: tU,
+            recipesForItem: []
+          })
+        }))
+      }
+    }
+    var YU = FU(8141),
+      VU = FU(40937),
+      DU = FU(402),
+      Uu = FU.n(DU),
+      uu = FU(6039),
+      Fu = FU(41008),
+      tu = FU(41584),
+      au = FU(40931);
+    class gu {
+      constructor(UU, uU) {
+        this.XW = UU, this.setUpQueuedEntity = uU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.xf, (UU => {
+          let {
+            LU: FU,
+            eU: aU,
+            bU: gU,
+            qU: pU
+          } = UU;
+          const nU = [aU, gU, pU];
+          uU.Gy.setPosition(uU.pY, nU), (0, tU.sendColyMessage)(dU.fh, {
+            zN: FU,
+            JN: uu.c
+          }), bU.h.ao("localPlayerTeleported", {
+            pos: nU,
+            isCorrection: !1
+          })
+        })), UU.ub(dU.Gd, (UU => {
+          let {
+            ot: uU,
+            Wt: FU,
+            Kt: tU,
+            xt: aU
+          } = UU;
+          this.setUpQueuedEntity(uU);
+          const gU = [FU, tU, aU];
+          bU.h.ao(`otherPlayerTeleported|${uU}`, {
+            pos: gU
+          })
+        })), UU.ub(dU._d, (UU => {
+          let {
+            zt: FU,
+            Jt: aU,
+            St: gU,
+            Zt: pU,
+            jt: nU,
+            Qt: NU,
+            rt: AU,
+            Bt: oU,
+            kt: WU,
+            Rt: KU
+          } = UU;
+          const xU = [aU, gU, pU];
+          uU.Gy.setPosition(uU.pY, xU);
+          const LU = uU.Gy.mtU(uU.pY),
+            eU = uU.Gy.I6(uU.pY);
+          Uu().set(eU.l_, 0, 0, 0), Uu().set(eU.T_, 0, 0, 0), Uu().set(eU.Re, nU, NU, AU), eU.m_(), LU._flying = null !== KU, KU ? (LU.flyAccel.ft = KU.ft, LU.flyAccel.lt = KU.lt) : LU.flyAccel.reset(), oU && LU.movementType === YU.l.GLIDING && (LU.Mt = oU.Mt, Uu().copy(LU.Xt, oU.Xt)), (0, tU.sendColyMessage)(dU.fh, {
+            zN: FU,
+            JN: uu.c
+          }), bU.h.ao("localPlayerTeleported", {
+            pos: xU,
+            isCorrection: !0
+          })
+        })), UU.ub(dU.lf, (UU => {
+          let {
+            vehicleEId: uU,
+            overrides: FU
+          } = UU;
+          (0, NU.e)().applyRiddenVehicleSettingOverrides(uU, FU)
+        })), UU.ub(dU.Qf, (UU => {
+          let {
+            TU: FU,
+            HU: tU,
+            mU: aU
+          } = UU;
+          const gU = uU.Gy.mtU(uU.pY).physicsState.type === YU.o.SLEEPING && FU === YU.o.DEFAULT;
+          (0, NU.e)().updatePositionAndPhysics(uU.pY, {
+            type: FU,
+            tier: tU
+          }, !0, aU), gU && (0, NU.e)().updateHeldVehicleStatus()
+        })), UU.ub(dU.mb, (UU => {
+          let {
+            Ia: FU,
+            ka: tU
+          } = UU;
+          uU.Gy.LaU(uU.pY).setPose(FU, tU)
+        })), UU.ub(dU.Xe, (UU => {
+          const {
+            Ko: FU,
+            maU: tU
+          } = (0, VU.e)([UU[0], UU[1], UU[2]]);
+          au.d.setLookDirection(uU, FU, tU), (0, Fu.t)(FU, tU);
+          const aU = uU.Gy.LaU(uU.pY);
+          aU && (aU.heading = FU)
+        })), UU.ub(dU.Ze, (UU => {
+          FU.client.cameraController.setCameraZoom(UU)
+        })), UU.ub(dU.qf, (UU => {
+          let {
+            Ja: tU,
+            Sa: aU
+          } = UU;
+          FU.shakePlayerCamera(uU.pY, tU, aU)
+        })), UU.ub(dU.Qc, (UU => {
+          uU.Gy.LaU(uU.pY).jumpMultiplier.setMultiplierType("jumpEffectAmount", UU)
+        })), (0, tU.onGameResetOnce)((() => {
+          uU.Gy.LaU(uU.pY).jumpMultiplier.setMultiplierType("jumpEffectAmount", 1)
+        })), UU.ub(dU.I, (UU => {
+          uU.Gy.I6(uU.pY).applyImpulse(UU)
+        })), UU.ub(dU.pf, (UU => {
+          const FU = uU.Gy.I6(uU.pY);
+          Uu().set(FU.l_, 0, 0, 0), Uu().set(FU.T_, 0, 0, 0), Uu().copy(FU.Re, UU), FU.m_()
+        })), (0, tU.onGameResetOnce)((() => {
+          (0, tu.setFloatingYValue)(uU.Gy.getState(uU.pY, "physics"), uU.Gy.sUU(uU.pY), null)
+        })), UU.ub(dU._b, (UU => {
+          let {
+            Hg: FU,
+            mg: tU,
+            Yg: aU
+          } = UU;
+          const gU = (0, JU.d)(FU);
+          if (gU === uU.pY) {
+            const UU = uU.Gy.sUU(uU.pY).position;
+            aU ??= Math.floor(UU[1]) - 1, (0, tu.setFloatingYValue)(uU.Gy.getState(uU.pY, "physics"), uU.Gy.sUU(uU.pY), tU ? aU : null)
+          }(0, zU.d)(uU).setFloating(gU, tU, aU);
+          const pU = uU.Gy.getState(gU, "floating");
+          pU && (pU.isFloating = tU, pU.Yg = tU ? aU : null)
+        }))
+      }
+    }
+
+    function pu(UU, uU, FU, tU, aU) {
+      let gU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      if (!UU.Gy.eaU(UU.pY)) return console.log("Got resync inven but don't have inven component"), void uU.acknowledge(tU);
+      gU && console.error("Had to sync inven"), uU.fFU(tU, aU) && FU.ao("chestToggleFromServer", !1, !0), FU.ao("syncedInvenFromServer")
+    }
+    var nu = FU(42378),
+      Nu = FU(10942),
+      du = FU(42386),
+      Au = FU(2436);
+    var ou = FU(6016);
+
+    function Wu(UU) {
+      const uU = UU.fo;
+      let FU = 0,
+        aU = -1,
+        pU = -1 / 0,
+        nU = null,
+        NU = !0;
+      const AU = () => {
+        if (++FU % 10 !== 0) return;
+        const AU = (0, tU.getLastReceivedPacketId)();
+        if (AU <= aU) return;
+        const [oU, WU, KU] = UU.Gy.mC(UU.pY), xU = ! function(UU) {
+          var uU;
+          let FU = null === (uU = UU.Gy.DaU(UU.pY)) || void 0 === uU ? void 0 : uU.Qx;
+          if (void 0 === FU) return !1;
+          const tU = new Set;
+          for (; void 0 !== FU && !tU.has(FU);) {
+            var aU;
+            tU.add(FU);
+            const uU = UU.Gy.getState(FU, "smoothToServerPos"),
+              gU = Array.isArray(uU) ? null : null === uU || void 0 === uU ? void 0 : uU.serverPosition;
+            if (gU) {
+              const uU = UU.Gy.mC(FU);
+              if (Math.abs(uU[0] - gU[0]) > 10 || Math.abs(uU[1] - gU[1]) > 10 || Math.abs(uU[2] - gU[2]) > 10) return !0
+            }
+            FU = null === (aU = UU.Gy.DaU(FU)) || void 0 === aU ? void 0 : aU.Qx
+          }
+          return !1
+        }(UU) && function(UU, uU, FU, tU) {
+          const aU = gU.e.Eo;
+          for (let gU = 0; gU < UU.length; gU++) {
+            const pU = UU[gU];
+            if (!(0, ou.h)(uU, FU, tU, pU[0] * aU, pU[1] * aU, pU[2] * aU)) return !1
+          }
+          return !0
+        }(uU.ie.xo, oU, WU, KU), LU = null === nU || Math.abs(oU - nU[0]) > 8 || Math.abs(WU - nU[1]) > 8 || Math.abs(KU - nU[2]) > 8, eU = !NU || LU || performance.now() - pU >= 1e4;
+        NU = xU, xU && eU && (aU = AU, pU = performance.now(), nU = [oU, WU, KU], (0, tU.sendColyMessage)(dU.Qg, {
+          xd: AU
+        }))
+      };
+      return UU.on("Bo", AU), () => {
+        UU.off("Bo", AU)
+      }
+    }
+    var Ku = FU(42395),
+      xu = FU(1862),
+      Lu = FU(4542),
+      eu = FU(2255),
+      bu = FU(4753),
+      qu = FU(6415);
+    class Cu {
+      constructor(UU, uU, FU) {
+        this.XW = UU, this.gameNameWithVariation = uU, this.connectionResume = FU, this.stopChunkReports = () => {}, this.replayResume = null
+      }
+      clearUiRequestsAndQTEs() {
+        qu.b.reset(), (0, nu.c)()
+      }
+      startChunkReports() {
+        const UU = function(UU) {
+            let uU = null,
+              FU = -1 / 0,
+              aU = null;
+            const gU = () => {
+                aU = null;
+                const gU = Math.ceil(UU.oR[0]),
+                  pU = Math.ceil(UU.oR[1]);
+                uU && uU[0] === gU && uU[1] === pU || (uU = [gU, pU], FU = performance.now(), (0, tU.sendColyMessage)(dU.Mg, {
+                  Gd: gU,
+                  Pd: pU
+                }))
+              },
+              pU = () => {
+                null === aU && (aU = setTimeout(gU, Math.max(0, FU + 250 - performance.now())))
+              };
+            return gU(), UU.on("addRemoveDistanceChanged", pU), () => {
+              UU.off("addRemoveDistanceChanged", pU), null !== aU && (clearTimeout(aU), aU = null)
+            }
+          }(this.XW.fo),
+          uU = Wu(this.XW);
+        this.stopChunkReports = () => {
+          UU(), uU()
+        }
+      }
+      restartChunkStreaming() {
+        (0, Fu.k)(this.XW, (0, NU.e)().recentChunkEdits.chunksEditedSince(this.connectionResume.getDroppedAt() - Ku.b)), this.startChunkReports()
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.ld, (UU => {
+          qU.d.applyNewClientOptions(UU)
+        })), UU.ub(dU.Pd, (UU => {
+          Lu.b.onReceiveColyseusPing(UU)
+        })), UU.ub(dU.$e, (UU => {
+          let {
+            key: uU,
+            value: FU
+          } = UU;
+          (0, CU.setCookie)(this.gameNameWithVariation, uU, FU)
+        })), UU.ub(dU.ef, (UU => {
+          bU.h.ao("setDiscordReportKey", UU)
+        })), (0, tU.onGameResetOnce)((() => {
+          this.stopChunkReports()
+        })), UU.ub(dU.zc, (aU => {
+          const {
+            UU: gU,
+            uU: pU
+          } = aU;
+          if ((0, tU.setAdjustment)(pU), this.connectionResume.onInitialInfo(aU.FU, aU.tU), tU.offlineInputReplay.QG(aU.aU), this.connectionResume.isResuming()) {
+            console.log("Resumed the connection as eId", gU);
+            try {
+              null === aU.gU && (0, NU.e)().client.inventoryPrediction.dropPending(), this.stopChunkReports(), yU(uU.fo), qU.d.apply({
+                shopInfo: null,
+                _shopVersion: Au.e
+              });
+              const FU = uU.Gy.qaU(uU.pY);
+              FU.zg && (FU.chestClosed(), bU.h.ao("chestToggleFromServer", !1, !0)), this.clearUiRequestsAndQTEs(), bU.h.ao("initInfoReceived", UU)
+            } finally {
+              const UU = null === aU.gU ? null : {
+                sync: null,
+                endSeq: null
+              };
+              this.replayResume = UU, this.connectionResume.onResumeInitialInfo(aU.gU, (() => {
+                UU.endSeq = (0, NU.e)().client.inventoryPrediction.lastActionSeq
+              })), null === UU && this.restartChunkStreaming()
+            }
+          } else console.log("Local client is eId", gU), bU.h.ao("sessionReplayJoinTicket", aU.dU), eu.b.markAdmitted(), (0, Fu.m)(uU), bU.h.ao("loadingScreenState", "loadingPage:loadingWorld"), uU.FY = gU, uU.Gy.ZtU(uU.pY, uU.Gy.names.entityName) && uU.Gy.JV(uU.pY, uU.Gy.names.entityName), (0, NU.e)().setEntityName(uU.FY, (0, NU.e)().getRawEntityName(uU.pY)), uU.tb[uU.FY] = {}, uU.Gy.cV(uU.pY, uU.Gy.names.entityName), bU.h.ao("initInfoReceived", UU), this.startChunkReports(), FU.client.onServerConnectionFinalised()
+        })), UU.ub(dU.Me, (() => {
+          this.connectionResume.isResuming() ? this.connectionResume.onResumed((() => {
+            const UU = this.replayResume;
+            if (this.replayResume = null, !UU) return;
+            this.restartChunkStreaming();
+            const {
+              inventoryPrediction: FU
+            } = (0, NU.e)().client, {
+              sync: aU
+            } = UU, gU = new Set(tU.offlineInputReplay.takeDroppedActions());
+            if (aU) {
+              var pU;
+              const tU = null !== (pU = UU.endSeq) && void 0 !== pU ? pU : FU.lastActionSeq;
+              FU.forget((UU => UU > aU.yg && UU <= tU || gU.has(UU))), pu(uU, FU, bU.h, aU.yg, aU.load)
+            } else FU.dropPending(), FU.askForSnapshot()
+          })) : console.warn("ResumeComplete arrived without a resume")
+        })), UU.ub(dU.sf, (UU => {
+          let {
+            cg: FU,
+            jg: tU,
+            yg: aU
+          } = UU;
+          const {
+            inventoryPrediction: gU
+          } = (0, NU.e)().client, pU = () => {
+            uU.Gy.qaU(uU.pY).loadFromString(FU)
+          };
+          this.replayResume && (this.replayResume.sync = {
+            yg: aU,
+            load: pU
+          }), pu(uU, gU, bU.h, aU, pU, tU)
+        })), UU.ub(dU.de, (UU => {
+          let {
+            type: uU,
+            location1: FU,
+            location2: tU,
+            location3: aU,
+            score: gU
+          } = UU;
+          (0, bu.logProgressionEvent)({
+            type: uU,
+            location1: FU,
+            location2: tU,
+            location3: aU,
+            score: gU
+          })
+        })), UU.ub(dU.Ie, (UU => {
+          let {
+            type: uU,
+            resourceType: FU,
+            amount: tU,
+            category: aU,
+            itemName: gU
+          } = UU;
+          (0, bu.logResourceEvent)({
+            type: uU,
+            resourceType: FU,
+            amount: tU,
+            category: aU,
+            itemName: gU
+          })
+        })), UU.ub(dU.Zc, (UU => {
+          let {
+            leaveEventType: uU,
+            category: FU,
+            subCategory: tU,
+            value: aU
+          } = UU;
+          (0, bu.updateLeaveValue)({
+            leaveEventType: uU,
+            category: FU,
+            subCategory: tU,
+            value: aU
+          })
+        })), UU.ub(dU.Mb, (UU => {
+          let {
+            cat1: uU,
+            cat2: FU,
+            cat3: tU,
+            value: aU
+          } = UU;
+          (0, bu.logCustomAnalyticsEvent)({
+            cat1: uU,
+            cat2: FU,
+            cat3: tU,
+            value: aU
+          })
+        })), UU.ub(dU.Sc, (UU => {
+          (0, NU.e)().client.leaveGameUnwanted({
+            reason: (0, Nu.e)(UU),
+            requiresRefresh: !1,
+            canReconnect: !1,
+            automaticallyReconnect: !1
+          }), (0, xu.navigatePreserveSearch)("/")
+        })), UU.ub(dU.Te, (UU => {
+          bU.h.ao("serverUpdating", Date.now() + UU, !0)
+        })), UU.ub(dU.jd, du.d), UU.ub(dU.ed, (UU => {
+          console.error(`[logErrorToConsole]: ${UU}`)
+        }))
+      }
+    }
+    var vu = FU(42397),
+      iu = FU(42403),
+      su = FU(1299),
+      Gu = FU(40131),
+      Pu = FU(3875),
+      hu = FU(5655);
+    class Eu {
+      constructor(UU, uU) {
+        this.XW = UU, this.clientApi = uU
+      }
+      register(UU) {
+        const uU = this.XW,
+          FU = (0, NU.e)();
+        UU.ub(dU.sb, (UU => {
+          let {
+            chatMsgId: uU,
+            worldCodeLineId: FU,
+            content: tU,
+            chatterEId: aU,
+            chatterObjectsToReplay: gU
+          } = UU;
+          bU.h.ao("chat", {
+            serverChatMsgId: uU,
+            worldCodeLineId: FU,
+            content: tU,
+            chatterEId: aU,
+            chatterObjectsToReplay: gU
+          }, !0)
+        })), UU.ub(dU.qb, (UU => {
+          let {
+            chatMsgId: uU
+          } = UU;
+          bU.h.ao("chatRemoved", uU, !0)
+        })), UU.ub(dU.Af, (UU => {
+          bU.h.ao("TopRightHelper", UU, !0)
+        })), UU.ub(dU.vf, (UU => {
+          (0, vu.c)(UU)
+        })), UU.ub(dU.Wc, (UU => {
+          let {
+            category: uU,
+            timeframe: FU,
+            data: tU
+          } = UU;
+          bU.h.ao("leaderboardResponse", {
+            category: uU,
+            timeframe: FU,
+            data: tU
+          })
+        })), UU.ub(dU.rf, (() => {
+          bU.h.ao("showShopTutorial", null, !0)
+        })), UU.ub(dU.be, (UU => {
+          bU.h.ao("progressBarUpdate", UU, !0)
+        })), UU.ub(dU.Cc, (UU => {
+          bU.h.ao("middleScreenBarInitiate", {
+            duration: UU.Et,
+            yt: UU.yt,
+            horizBarRemOffset: UU.ct
+          }, !0)
+        })), UU.ub(dU.oe, (() => {
+          bU.h.ao("middleScreenBarRemove", !0)
+        })), UU.ub(dU.cf, (UU => {
+          let {
+            id: uU,
+            position: FU,
+            style: tU,
+            Vg: aU,
+            Up: gU
+          } = UU;
+          bU.h.ao("setDirectionArrow", {
+            id: uU,
+            position: FU,
+            style: tU,
+            text: (0, dU.q)(aU),
+            Up: gU
+          }, !0)
+        })), UU.ub(dU.yb, (UU => {
+          let {
+            id: uU
+          } = UU;
+          bU.h.ao("clearDirectionArrow", {
+            id: uU
+          }, !0)
+        })), UU.ub(dU.Ib, (UU => {
+          (0, hu.onCosmeticPackGranted)(UU)
+        })), UU.ub(dU.yd, (UU => {
+          let {
+            id: uU,
+            Ot: FU
+          } = UU;
+          const {
+            type: aU,
+            params: gU
+          } = (0, iu.f)(FU), pU = {
+            ...gU
+          };
+          for (const tU of iu.e) tU in pU && pU[tU] && (pU[tU] = (0, dU.q)(pU[tU]));
+          qu.b.queueQTE(uU, aU, pU).getResult().then((UU => {
+            "boolean" === typeof UU && (0, tU.sendColyMessage)(dU.Oi, {
+              qteId: uU,
+              qteResponse: UU
+            })
+          }))
+        })), UU.ub(dU.qe, (UU => {
+          qu.b.cancelQTE(UU)
+        })), (0, tU.onGameResetOnce)((() => {
+          qu.b.reset()
+        })), UU.ub(dU.Cd, (UU => {
+          let {
+            id: uU,
+            clientParameters: FU
+          } = UU;
+          (0, nu.e)(uU, FU)
+        })), UU.ub(dU.te, (UU => {
+          (0, nu.g)(UU)
+        })), UU.ub(dU.Hf, (UU => {
+          let {
+            text: uU,
+            id: FU,
+            destructive: aU
+          } = UU;
+          (0, nu.h)(FU, uU, aU, (UU => {
+            (0, tU.sendColyMessage)(dU.jk, {
+              rA: FU,
+              IA: UU,
+              kA: 5
+            })
+          }))
+        })), UU.ub(dU.Kd, (UU => {
+          let {
+            info: uU
+          } = UU;
+          bU.h.ao("overShopInfo", uU, !0)
+        })), UU.ub(dU.jc, (UU => {
+          let {
+            Pt: FU,
+            ht: tU
+          } = UU;
+          this.clientApi.openShop(uU.pY, FU, tU)
+        })), UU.ub(dU.fc, (UU => {
+          let {
+            ja: uU,
+            Qa: FU,
+            ra: tU
+          } = UU;
+          bU.h.ao("flyingMiddleMessage", {
+            content: (0, dU.q)(uU),
+            Qa: FU,
+            ra: tU
+          }, !0)
+        })), UU.ub(dU.Wf, (UU => {
+          const uU = UU === su.c ? null : {
+            message: `Currently loaded as variation: ${UU}`,
+            type: "Warning"
+          };
+          bU.h.ao("showPermanentBottomMessage", uU, !0)
+        })), UU.ub(dU.mc, (UU => {
+          let {
+            messageType: uU,
+            data: tU
+          } = UU;
+          (0, Gu.d)(uU) ? (0, Gu.b)(uU, tU) : ("freeCamPerms" === uU && FU.client.freeCameraController.setPerms(tU.key, tU.value), FU.client.triggerGameCallback("onReceivedMessageFromServer", uU, tU))
+        })), UU.ub(dU.Db, Pu.m)
+      }
+    }
+    class yu {
+      constructor(UU, uU, FU, tU) {
+        this.gameNameWithVariation = UU, this.XW = FU, this.connectionResume = tU, this.stateReplicationHandler = void 0, this.stateReplicationHandler = new iU.e(uU, this.XW)
+      }
+      setupStateReplicationHandlers() {
+        this.stateReplicationHandler.setup(), (0, tU.onGameResetOnce)((() => {
+          this.stateReplicationHandler.dispose()
+        }))
+      }
+      cWU(UU) {
+        this.stateReplicationHandler.dispose(), this.stateReplicationHandler = new iU.e(UU, this.XW), this.stateReplicationHandler.setup()
+      }
+      setupOnMessageListeners(UU, uU) {
+        const FU = this.XW,
+          tU = UU => {
+            this.stateReplicationHandler.setUpIfQueued(UU)
+          };
+        new Cu(FU, this.gameNameWithVariation, this.connectionResume).register(UU), new cU(FU).register(UU), new wU(FU).register(UU), new QU(FU, tU).register(UU), new TU(FU, tU).register(UU), new Eu(FU, uU).register(UU), new gu(FU, tU).register(UU)
+      }
+    }
+    window.addEventListener("beforeunload", (() => {}));
+    var cu = FU(42409),
+      zu = FU(42413),
+      Ju = FU(763),
+      Su = FU(2204);
+    class Zu {
+      constructor(UU, uU, FU, tU) {
+        this.msgHandler = FU, this.listener = tU, this.session = void 0, this.attachedRoom = null, this.detachRoomListeners = null, this.suspended = !1, this.droppedAt = 0, this.session = new cu.e({
+          reconnect: UU,
+          isLive: () => tU.isLive(),
+          onReconnected: UU => {
+            this.resumeOnRoom(UU)
+          },
+          onGaveUp: (UU, uU) => {
+            tU.onGaveUp(UU, uU)
+          },
+          freeze: uU,
+          releaseSeat: uU => {
+            UU(uU).then((UU => {
+              UU.leave(!0)
+            }), (UU => {
+              console.warn("Couldn't release the held seat of a game left while reconnecting", UU)
+            }))
+          }
+        })
+      }
+      onInitialInfo(UU, uU) {
+        this.session.onInitialInfo(UU, uU)
+      }
+      isResuming() {
+        return this.session.isResuming()
+      }
+      getDroppedAt() {
+        return this.droppedAt
+      }
+      onResumeInitialInfo(UU, uU) {
+        if (this.session.onResuming(), null === UU) {
+          try {
+            (0, NU.e)().client.itemDropPrediction.reset()
+          } catch (FU) {
+            console.error("Error dropping the item drop predictions on resuming", FU)
+          }
+          return tU.offlineInputReplay.discard(), void this.setSuspended(!1)
+        }(0, NU.e)().client.itemDropPrediction.onResumeReplayOffered(), tU.offlineInputReplay.replayFrom(UU.nU, uU)
+      }
+      onResumed(UU) {
+        this.setSuspended(!1), (0, tU.resendBeacons)();
+        try {
+          UU()
+        } catch (uU) {
+          console.error("Error completing the resume", uU)
+        } finally {
+          this.session.onResumed()
+        }
+      }
+      attachRoom(UU) {
+        const uU = (0, Ju.onVisitSessionGameServerConnected)((() => UU.connection.isOpen));
+        UU.pG(uU);
+        const FU = new zu.b((() => {
+          this.session.canHoldSeat() && this.listener.isLive() && (console.warn("The game server went silent, reconnecting"), this.onConnectionDropped(UU, "silent"), UU.leave(!1))
+        }));
+        UU.onStateChange((() => {
+          FU.heard()
+        }));
+        const tU = uU => {
+          uU.persisted || UU.leave(!0)
+        };
+        window.addEventListener("pagehide", tU), UU.pG(((uU, FU) => {
+          if (UU === this.attachedRoom && this.listener.isLive()) return (0, gU.g)(uU) && this.session.canHoldSeat() ? (console.warn(`Connection to the game server dropped with code ${uU}, reconnecting`), this.listener.onDropped(uU, FU), void this.onConnectionDropped(UU, String(uU))) : void this.listener.onRoomLeft(uU, FU)
+        })), this.attachedRoom = UU, this.detachRoomListeners = () => {
+          uU(), FU.dispose(), window.removeEventListener("pagehide", tU)
+        }
+      }
+      dispose() {
+        this.detachRoom(), this.session.leave(), this.setSuspended(!1)
+      }
+      setSuspended(UU) {
+        UU !== this.suspended && (this.suspended = UU, (0, tU.setConnectionSuspended)(UU), (0, NU.e)().client.itemDropPrediction.setSuspended(UU))
+      }
+      detachRoom() {
+        var UU;
+        null === (UU = this.detachRoomListeners) || void 0 === UU || UU.call(this), this.detachRoomListeners = null, this.attachedRoom = null
+      }
+      onConnectionDropped(UU, uU) {
+        (0, Su.reportClientError)("disconnect", "Left room", uU), this.isResuming() || (this.droppedAt = Date.now()), this.detachRoom(), tU.offlineInputReplay.onConnectionLost(), this.setSuspended(!0), this.session.onConnectionLost(UU.reconnectionToken)
+      }
+      resumeOnRoom(UU) {
+        if (!this.listener.isLive()) return console.warn("Left the game while reconnecting, leaving the resumed room"), UU.leave(!0), void this.dispose();
+        console.log("Reconnected to the game server, waiting for the game to resume"), (0, OU.m)(), tU.offlineInputReplay.onConnectionReplaced(), this.msgHandler.cWU(UU), this.listener.onReconnected(UU), this.attachRoom(UU)
+      }
+    }
+    var ju = FU(2922),
+      Qu = FU(2930),
+      ru = FU(1646),
+      Iu = FU(1576),
+      ku = FU(6259),
+      Bu = FU(5144),
+      Mu = FU(1583),
+      Xu = FU(41037),
+      Ru = FU(42415),
+      fu = FU(10951),
+      lu = FU(42417),
+      Ou = FU(1448),
+      Tu = FU(8166),
+      Hu = FU(39391),
+      mu = FU(2129),
+      wu = FU(4544),
+      Yu = FU(1648),
+      Vu = FU(1849);
+
+    function Du(UU) {
+      var uU, FU;
+      if ("object" !== typeof UU || null === UU) return {
+        errType: typeof UU
+      };
+      const tU = UU;
+      return {
+        errType: null !== (uU = null === (FU = UU.constructor) || void 0 === FU ? void 0 : FU.name) && void 0 !== uU ? uU : "",
+        errName: "string" === typeof tU.name ? tU.name : "",
+        eventType: "string" === typeof tU.type ? tU.type : "",
+        errStack: "string" === typeof tU.stack ? tU.stack.split("\n").slice(1).join(" | ") : ""
+      }
+    }
+
+    function UF(UU) {
+      if ("undefined" !== typeof ProgressEvent && UU instanceof ProgressEvent) return !0;
+      if (!(UU instanceof Error)) return !1;
+      const uU = UU.code;
+      return "ServerError" === UU.name && void 0 === uU || "AbortError" === UU.name || "seat reservation expired." === UU.message || "early_leave" === UU.message
+    }(0, LU.m)((UU => {
+      (0, Su.reportClientError)("wasm_net", UU)
+    }));
+    let uF = !0;
+
+    function FF() {
+      uF = !1
+    }
+    class tF {
+      constructor(UU) {
+        this.gameNameWithVariation = void 0, this.lobbyName = void 0, this.colyClient = void 0, this.userContext = void 0, this.joinedAt = null, this.joinAdHold = !1, this.checkSendPath = () => {}, this.XW = void 0, this.connectionResume = void 0, this.incomingMsgInitialisor = void 0, this.gameNameWithVariation = UU.gameNameWithVariation, this.lobbyName = UU.lobbyName, this.colyClient = UU.colyClient, this.userContext = UU.userContext
+      }
+      async connectToServer(UU, uU, FU) {
+        qU.d.reset(), UU.tb = {
+          [UU.pY]: {}
+        }, UU.FY = void 0, (0, OU.m)(), (0, NU.e)().removeAllEntityNames(), (0, NU.e)().setEntityName(UU.pY, this.userContext.getPlayerName()), (0, ru.n)({
+          lobbyName: this.lobbyName
+        }), console.log("Waiting for clientConnection passed promise to resolve"), this.joinAdHold = (0, mu.e)(), console.log("joining server with game", this.gameNameWithVariation, "lobbyName", this.lobbyName);
+        const pU = performance.now();
+        FU.aborted || (0, Iu.x)("wasm_core_ready", pU);
+        const nU = (0, lu.f)(this.userContext, (() => {
+          const {
+            roomName: tU,
+            joinOptions: aU
+          } = (0, vU.c)(this.userContext, this.gameNameWithVariation, this.lobbyName, uU, (UU => Bu.e.isUsingCustomGameTexturePack(UU)));
+          return aU.joinAdHold = this.joinAdHold, aU.renderBackend = (0, wu.b)(UU.Io), (0, Yu.j)((() => (0, wu.b)(UU.Io))), (0, Ru.e)((() => this.colyClient.joinOrCreateUntil(FU, tU, aU)), FU)
+        }));
+        return bU.h.ao("loadingScreenState", "loadingPage:joiningLobby"), await nU.then((uU => {
+          if (this.joinedAt = performance.now(), (0, Iu.x)("wasm_joined", this.joinedAt), this.XW = UU, this.joinAdHold) {
+            const UU = (0, mu.n)((() => {
+              uU.send(aU.d), (0, Iu.t)(), eu.b.markJoinAdEnded()
+            }));
+            uU.pG(UU), (0, tU.onGameResetOnce)(UU)
+          }
+          const FU = new eU(uU);
+          this.connectionResume = new Zu((UU => this.colyClient.reconnect(UU)), (uU => {
+            UU.pR(uU)
+          }), FU, {
+            isLive: () => (0, NU.e)().client.getMsgHandler() === FU,
+            onDropped: (UU, uU) => {
+              (0, Qu.i)(UU) || this.logUnrecognisedConnectionLoss(UU, void 0, {
+                site: "drop",
+                closeReason: null !== uU && void 0 !== uU ? uU : "",
+                sinceJoined: this.sinceJoined()
+              })
+            },
+            onRoomLeft: (UU, uU) => {
+              this.onRoomLeft(UU, uU)
+            },
+            onReconnected: UU => {
+              this.incomingMsgInitialisor.cWU(UU), this.checkSendPath = (0, Xu.g)(FU, UU, LU.o)
+            },
+            onGaveUp: (UU, uU) => {
+              this.onResumeGaveUp(UU, uU)
+            }
+          }), this.connectionResume.attachRoom(uU), (0, tU.onGameResetOnce)((() => {
+            this.connectionResume.dispose()
+          }));
+          const gU = FU.send,
+            pU = FU.ub,
+            nU = FU.bgU.send,
+            dU = FU.bgU.ub,
+            AU = FU.EWU;
+          this.checkSendPath = (0, Xu.g)(FU, uU, LU.o);
+          const oU = setInterval((() => {
+            gU === FU.send && pU === FU.ub && nU === FU.bgU.send && dU === FU.bgU.ub && AU === FU.EWU || FF(), this.checkSendPath()
+          }), 1e4);
+          return (0, tU.onGameResetOnce)((() => {
+            clearInterval(oU)
+          })), {
+            success: !0,
+            successDetails: FU
+          }
+        })).catch((uU => {
+          if (FU.aborted && uU === (0, Ou.g)(FU)) return {
+            success: !1,
+            failDetails: {
+              reason: "Left the game while it loaded",
+              requiresRefresh: !1,
+              canReconnect: !1
+            }
+          };
+          if (uU instanceof Tu.h) return console.warn("Seat request timed out", this.lobbyName, this.gameNameWithVariation), {
+            success: !1,
+            failDetails: {
+              reason: uU.message,
+              requiresRefresh: !1,
+              canReconnect: !1,
+              gameServerUnreachable: "timedOut",
+              joinFailure: (0, Hu.d)(uU, uU.leg)
+            }
+          };
+          UU.lL(`Failed to connect to bloxd room, check your internet connection. lobbyName: ${this.lobbyName}, gameNameWithVariation: ${this.gameNameWithVariation} code: ${uU.code}\n`, uU);
+          const tU = uU.code;
+          return tU === gU.d.serverUpdating.code ? (this.goToUpdateWaiting(), {
+            success: !1,
+            failDetails: {
+              reason: gU.d.serverUpdating.text,
+              requiresRefresh: !1,
+              canReconnect: !0,
+              goesToUpdateWaiting: !0
+            }
+          }) : {
+            success: !1,
+            failDetails: {
+              ...this.onConnectionToServerLost(tU, uU.message, {
+                site: "join",
+                sinceJoinStart: (0, Qu.d)(performance.now() - pU),
+                ...Du(uU)
+              }, UF(uU)),
+              rematch: (0, Ru.b)(uU),
+              gameRefused: (0, fu.c)(uU),
+              joinFailure: (0, Hu.d)(uU, this.colyClient.legReached())
+            }
+          }
+        }))
+      }
+      setupServerListeners(UU, uU, FU) {
+        bU.h.ao("loadingScreenState", "loadingPage:loadingPlayerInfo"), this.incomingMsgInitialisor = new yu(this.gameNameWithVariation, uU.bgU, UU, this.connectionResume), this.incomingMsgInitialisor.setupStateReplicationHandlers();
+        const aU = uU.ZWU();
+        this.incomingMsgInitialisor.setupOnMessageListeners(aU, FU), (0, tU.onConnectionToServerReady)(aU, uU), this.joinAdHold && eu.b.markAdmissionAwaited(), aU.finishRegistration()
+      }
+      dispose() {
+        this.connectionResume.dispose()
+      }
+      onResumeGaveUp(UU, uU) {
+        (0, Mu.OL)(new Error("Reconnect failed"), {
+          ...(0, ju.s)(uU),
+          game: this.gameNameWithVariation
+        }), (0, Su.reportClientError)("disconnect", "Reconnect failed", uU.reason), (0, NU.e)().client.leaveGameUnwanted({
+          reason: {
+            translationKey: "general:lostConnection"
+          },
+          canReconnect: !UU,
+          canPlayAgain: UU,
+          requiresRefresh: !1,
+          automaticallyReconnect: !1
+        }), (0, xu.navigatePreserveSearch)("/")
+      }
+      sinceJoined() {
+        return null === this.joinedAt ? "" : (0, Qu.d)(performance.now() - this.joinedAt)
+      }
+      onRoomLeft(UU, uU) {
+        var FU;
+        if (UU === gU.d.gameOrPluginKick.code) return;
+        if (console.log(`Left room with code ${UU}`), UU === gU.d.serverUpdating.code) return (0, Su.reportClientError)("disconnect", "Left room", "serverUpdating"), (0, NU.e)().client.leaveGame(this.getUpdateWaitingUrl()), void this.goToUpdateWaiting();
+        this.XW.lL(`Kicked from server with code ${UU}`, new Error);
+        const tU = Object.keys(gU.d).find((uU => gU.d[uU].code === UU));
+        (0, Su.reportClientError)("disconnect", "Left room", null !== tU && void 0 !== tU ? tU : String(UU)), Vu.e.leftGame(this.gameNameWithVariation, UU);
+        const aU = this.onConnectionToServerLost(UU, void 0, {
+          site: "leave",
+          closeReason: null !== uU && void 0 !== uU ? uU : "",
+          sinceJoined: this.sinceJoined()
+        });
+        (0, NU.e)().client.leaveGameUnwanted({
+          reason: `You have disconnected from the server.\n${aU.reason}`,
+          canReconnect: aU.canReconnect,
+          requiresRefresh: aU.requiresRefresh,
+          automaticallyReconnect: null !== (FU = aU.automaticallyReconnect) && void 0 !== FU && FU
+        }), (0, xu.navigatePreserveSearch)("/")
+      }
+      getUpdateWaitingUrl() {
+        return (0, ku.K)(this.gameNameWithVariation, this.lobbyName)
+      }
+      goToUpdateWaiting() {
+        (0, xu.navigatePreserveSearch)(this.getUpdateWaitingUrl())
+      }
+      onConnectionToServerLost(UU, uU, FU) {
+        var tU;
+        let aU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null !== (tU = uU) && void 0 !== tU && tU.endsWith(gU.j) && (this.userContext.invalidateTrafficCode(), uU = uU.replace(gU.j, "")), UU === gU.d.outdatedVersion.code) return console.error("Outdated client with version ", pU.c, ", refreshing page"), (0, CU.reloadBloxd)(), {
+          reason: "Outdated client",
+          requiresRefresh: !0,
+          canReconnect: !1
+        };
+        if (UU === gU.d.loadRecaptchaError.code) return console.error("Load recaptcha error, refreshing page"), (0, CU.reloadBloxd)(), {
+          reason: "Failed to load recaptcha",
+          requiresRefresh: !0,
+          canReconnect: !1
+        };
+        for (const pU in gU.d) {
+          const {
+            code: FU,
+            text: tU,
+            canReconnect: aU
+          } = gU.d[pU];
+          if (FU === UU) {
+            console.log("matched known error", UU, "leaving game");
+            return {
+              reason: "" !== tU ? tU : uU || `Code: ${UU}`,
+              requiresRefresh: !1,
+              canReconnect: aU,
+              automaticallyReconnect: FU === gU.d.customGameUpdated.code || FU === gU.d.duplicateLobbyNameError.code
+            }
+          }
+        }
+        return console.log("Didn't match known error, leaving game"), (0, Qu.f)(UU) || aU ? console.warn("Connection lost", UU, uU) : this.logUnrecognisedConnectionLoss(UU, uU, FU), {
+          reason: `Either your internet isn't working or this is a bug.\nCode: ${UU}`,
+          requiresRefresh: !1,
+          canReconnect: !1,
+          gameServerUnreachable: aU ? "failed" : void 0
+        }
+      }
+      logUnrecognisedConnectionLoss(UU, uU, FU) {
+        (0, Mu.OL)(new Error("Unrecognised connection loss"), {
+          code: String(UU),
+          cause: null !== uU && void 0 !== uU ? uU : "",
+          ...FU,
+          game: this.gameNameWithVariation,
+          ...(0, Qu.k)()
+        })
+      }
+    }
+  },
+  42348: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => TF,
+      h: () => DF
+    });
+    var tU, aU, gU, pU, nU, NU, dU, AU, oU, WU, KU, xU, LU, eU, bU, qU, CU, vU, iU, sU, GU, PU, hU, EU, yU, cU, zU, JU, SU, ZU, jU, QU, rU, IU, kU, BU, MU, XU, RU, fU, lU, OU, TU, HU, mU, wU, YU, VU, DU, Uu, uu, Fu, tu, au, gu, pu, nu, Nu, du, Au, ou, Wu, Ku, xu, Lu, eu, bu, qu, Cu, vu, iu, su, Gu, Pu, hu, Eu, yu, cu, zu, Ju, Su, Zu, ju, Qu, ru, Iu, ku, Bu, Mu, Xu, Ru, fu, lu, Ou, Tu, Hu, mu, wu, Yu, Vu = FU(25),
+      Du = FU(40461),
+      UF = FU(42353),
+      uF = FU(42361),
+      FF = FU(11179),
+      tF = FU(717),
+      aF = FU(708),
+      gF = FU(39715);
+    let pF = (tU = (0, FF.type)("number"), aU = (0, FF.type)("number"), gU = (0, FF.type)("number"), pU = (0, FF.type)("number"), nU = (0, FF.type)("number"), NU = (0, FF.type)("number"), dU = (0, FF.type)("string"), AU = class extends FF.Schema {
+        constructor() {
+          super(...arguments), (0, UF.d)(this, "id", oU, this), (0, UF.d)(this, "amount", WU, this), (0, UF.d)(this, "x", KU, this), (0, UF.d)(this, "y", xU, this), (0, UF.d)(this, "z", LU, this), (0, UF.d)(this, "size", eU, this), (0, UF.d)(this, "attributes", bU, this)
+        }
+      }, oU = (0, uF.b)(AU.prototype, "id", [tU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), WU = (0, uF.b)(AU.prototype, "amount", [aU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), KU = (0, uF.b)(AU.prototype, "x", [gU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), xU = (0, uF.b)(AU.prototype, "y", [pU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), LU = (0, uF.b)(AU.prototype, "z", [nU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), eU = (0, uF.b)(AU.prototype, "size", [NU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 1
+        }
+      }), bU = (0, uF.b)(AU.prototype, "attributes", [dU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return "{}"
+        }
+      }), AU),
+      nF = (qU = (0, FF.type)("string"), CU = (0, FF.type)("string"), vU = class extends FF.Schema {
+        constructor() {
+          super(...arguments), (0, UF.d)(this, "itemName", iU, this), (0, UF.d)(this, "enchantmentTier", sU, this)
+        }
+      }, iU = (0, uF.b)(vU.prototype, "itemName", [qU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), sU = (0, uF.b)(vU.prototype, "enchantmentTier", [CU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), vU),
+      NF = (GU = (0, FF.type)("string"), PU = (0, FF.type)("string"), hU = (0, FF.type)("number"), EU = (0, FF.type)("number"), yU = (0, FF.type)("number"), cU = (0, FF.type)("float32"), zU = (0, FF.type)("float32"), JU = (0, FF.type)("float32"), SU = (0, FF.type)("string"), ZU = (0, FF.type)(["number"]), jU = (0, FF.type)("boolean"), QU = class extends FF.Schema {
+        constructor() {
+          super(...arguments), (0, UF.d)(this, "type", rU, this), (0, UF.d)(this, "name", IU, this), (0, UF.d)(this, "x", kU, this), (0, UF.d)(this, "y", BU, this), (0, UF.d)(this, "z", MU, this), (0, UF.d)(this, "xRotation", XU, this), (0, UF.d)(this, "yRotation", RU, this), (0, UF.d)(this, "zRotation", fU, this), (0, UF.d)(this, "followingEId", lU, this), (0, UF.d)(this, "followingOffset", OU, this), (0, UF.d)(this, "shouldMatchFollowingEntityRotation", TU, this)
+        }
+      }, rU = (0, uF.b)(QU.prototype, "type", [GU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), IU = (0, uF.b)(QU.prototype, "name", [PU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return ""
+        }
+      }), kU = (0, uF.b)(QU.prototype, "x", [hU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), BU = (0, uF.b)(QU.prototype, "y", [EU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), MU = (0, uF.b)(QU.prototype, "z", [yU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), XU = (0, uF.b)(QU.prototype, "xRotation", [cU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), RU = (0, uF.b)(QU.prototype, "yRotation", [zU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), fU = (0, uF.b)(QU.prototype, "zRotation", [JU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), lU = (0, uF.b)(QU.prototype, "followingEId", [SU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), OU = (0, uF.b)(QU.prototype, "followingOffset", [ZU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return new FF.ArraySchema(0, 0, 0)
+        }
+      }), TU = (0, uF.b)(QU.prototype, "shouldMatchFollowingEntityRotation", [jU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return !0
+        }
+      }), QU),
+      dF = (HU = (0, FF.type)("float32"), mU = (0, FF.type)("float32"), wU = (0, FF.type)("boolean"), YU = (0, FF.type)("boolean"), VU = (0, FF.type)("float32"), DU = (0, FF.type)("boolean"), Uu = (0, FF.type)("string"), uu = (0, FF.type)("string"), Fu = (0, FF.type)("string"), tu = (0, FF.type)("string"), au = (0, FF.type)(["number"]), gu = (0, FF.type)("number"), pu = (0, FF.type)({
+        map: nF
+      }), nu = class extends NF {
+        constructor() {
+          super(...arguments), (0, UF.d)(this, "scale", Nu, this), (0, UF.d)(this, "speed", du, this), (0, UF.d)(this, "jumping", Au, this), (0, UF.d)(this, "crouching", ou, this), (0, UF.d)(this, "cameraPitch", Wu, this), (0, UF.d)(this, "armSwinging", Ku, this), (0, UF.d)(this, "heldItemName", xu, this), (0, UF.d)(this, "heldItemEnchantmentTier", Lu, this), (0, UF.d)(this, "pose", eu, this), (0, UF.d)(this, "ridingVehicleEId", bu, this), (0, UF.d)(this, "meshOffset", qu, this), (0, UF.d)(this, "baseRenderHeading", Cu, this), (0, UF.d)(this, "armour", vu, this)
+        }
+      }, Nu = (0, uF.b)(nu.prototype, "scale", [HU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 1
+        }
+      }), du = (0, uF.b)(nu.prototype, "speed", [mU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), Au = (0, uF.b)(nu.prototype, "jumping", [wU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return !1
+        }
+      }), ou = (0, uF.b)(nu.prototype, "crouching", [YU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return !1
+        }
+      }), Wu = (0, uF.b)(nu.prototype, "cameraPitch", [VU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), Ku = (0, uF.b)(nu.prototype, "armSwinging", [DU], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return !1
+        }
+      }), xu = (0, uF.b)(nu.prototype, "heldItemName", [Uu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), Lu = (0, uF.b)(nu.prototype, "heldItemEnchantmentTier", [uu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: null
+      }), eu = (0, uF.b)(nu.prototype, "pose", [Fu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return "standing"
+        }
+      }), bu = (0, uF.b)(nu.prototype, "ridingVehicleEId", [tu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return null
+        }
+      }), qu = (0, uF.b)(nu.prototype, "meshOffset", [au], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return new FF.ArraySchema(0, 0, 0)
+        }
+      }), Cu = (0, uF.b)(nu.prototype, "baseRenderHeading", [gu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), vu = (0, uF.b)(nu.prototype, "armour", [pu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return new FF.MapSchema
+        }
+      }), nu),
+      AF = (iu = (0, FF.type)("string"), su = (0, FF.type)("string"), Gu = (0, FF.type)("string"), Pu = (0, FF.type)("uint8"), hu = class extends dF {
+        constructor() {
+          super(...arguments), (0, UF.d)(this, "variation", Eu, this), (0, UF.d)(this, "ownerDbId", yu, this), (0, UF.d)(this, "metaInfo", cu, this), (0, UF.d)(this, "aiState", zu, this)
+        }
+      }, Eu = (0, uF.b)(hu.prototype, "variation", [iu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return "default"
+        }
+      }), yu = (0, uF.b)(hu.prototype, "ownerDbId", [su], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return null
+        }
+      }), cu = (0, uF.b)(hu.prototype, "metaInfo", [Gu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return ""
+        }
+      }), zu = (0, uF.b)(hu.prototype, "aiState", [Pu], {
+        configurable: !0,
+        enumerable: !0,
+        writable: !0,
+        initializer: function() {
+          return 0
+        }
+      }), hu);
+    Ju = (0, FF.type)("string"), Su = (0, FF.type)("string"), Zu = (0, FF.type)("string"), ju = (0, FF.type)("string"), Qu = class extends NF {
+      constructor() {
+        super(...arguments), (0, UF.d)(this, "meshKind", ru, this), (0, UF.d)(this, "meshOpts", Iu, this), (0, UF.d)(this, "pose", ku, this), (0, UF.d)(this, "leaderboardTop", Bu, this)
+      }
+    }, ru = (0, uF.b)(Qu.prototype, "meshKind", [Ju], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: null
+    }), Iu = (0, uF.b)(Qu.prototype, "meshOpts", [Su], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: null
+    }), ku = (0, uF.b)(Qu.prototype, "pose", [Zu], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: null
+    }), Bu = (0, uF.b)(Qu.prototype, "leaderboardTop", [ju], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: null
+    });
+
+    function oF(UU) {
+      return Object.keys(FF.Metadata.getFields(UU))
+    }
+    const WF = oF(AF);
+    for (const Ut of tF.t)
+      if (!WF.includes(Ut)) throw new Error(`Mob Schema is missing a networked property: "${Ut}"`);
+    const KF = oF((Mu = (0, FF.type)("string"), Xu = (0, FF.type)("float32"), Ru = (0, FF.type)("float32"), fu = (0, FF.type)("float32"), lu = (0, FF.type)("float32"), Ou = class extends NF {
+      constructor() {
+        super(...arguments), (0, UF.d)(this, "soundName", Tu, this), (0, UF.d)(this, "volume", Hu, this), (0, UF.d)(this, "refDistance", mu, this), (0, UF.d)(this, "maxHearDist", wu, this), (0, UF.d)(this, "rate", Yu, this)
+      }
+    }, Tu = (0, uF.b)(Ou.prototype, "soundName", [Mu], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: function() {
+        return ""
+      }
+    }), Hu = (0, uF.b)(Ou.prototype, "volume", [Xu], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: function() {
+        return 1
+      }
+    }), mu = (0, uF.b)(Ou.prototype, "refDistance", [Ru], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: function() {
+        return gF.g
+      }
+    }), wu = (0, uF.b)(Ou.prototype, "maxHearDist", [fu], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: function() {
+        return gF.c
+      }
+    }), Yu = (0, uF.b)(Ou.prototype, "rate", [lu], {
+      configurable: !0,
+      enumerable: !0,
+      writable: !0,
+      initializer: function() {
+        return 1
+      }
+    }), Ou));
+    for (const Ut of aF.j)
+      if (!KF.includes(Ut)) throw new Error(`AudioEntity Schema is missing a replicated property: "${Ut}"`);
+    var xF = FU(41756),
+      LF = FU(1487),
+      eF = FU(721),
+      bF = FU(41553),
+      qF = FU(3436),
+      CF = FU(384),
+      vF = FU(40512),
+      iF = FU(41442),
+      sF = FU(3516),
+      GF = FU(40488),
+      PF = FU(41780),
+      hF = FU(40920),
+      EF = FU(402),
+      yF = FU.n(EF),
+      cF = FU(41267),
+      zF = FU(40379),
+      JF = FU(41419),
+      SF = FU(41460);
+    class ZF {
+      constructor(UU, uU) {
+        this.bloxd = UU, this.eId = uU, this.XW = void 0, this.colyseusEntity = void 0, this.canSeeSub = void 0, this.canAttackSub = void 0, this.interactableSub = void 0, this.overlayColourSub = void 0, this.opacitySub = void 0, this.zIndexSub = void 0, this.multilineTextBoxSub = void 0, this.previousHidingMeshManagerState = void 0, this.meshKind = void 0, this.meshOpts = void 0, this.leaderboardTop = void 0, this.meshRebuildQueued = !1, this.Rx = !1, this.XW = UU.XW
+      }
+      initClient(UU) {
+        var uU, FU, tU;
+        this.colyseusEntity = UU, this.meshKind = UU.meshKind, this.meshOpts = UU.meshOpts, this.leaderboardTop = UU.leaderboardTop, this.XW.Gy.add([UU.x, UU.y, UU.z], 1, 1, null, null, !1, !1, this.eId), this.XW.Gy.cV(this.eId, "smoothToServerPos");
+        const aU = "Person" === this.meshKind;
+        this.XW.Gy.cV(this.eId, "meshRotation", {
+          isServerControlled: !0,
+          ...aU ? {
+            defaultRotationsPerSecond: .5
+          } : {},
+          childrenNodeParams: aU ? [{
+            nodeName: "HeadMesh",
+            softTolerance: PF.g,
+            hardTolerance: null
+          }] : []
+        }), this.updateHidingMeshMgr(), this.canSeeSub = Vu.h.subscribe(`otherEntitySettings|${this.eId}|canSee`, (UU => {
+          this.updateHidingMeshMgr()
+        }));
+        const gU = () => {
+          const UU = this.XW.Gy.daU(this.eId);
+          if (!UU) return;
+          const uU = (0, hF.f)(this.eId);
+          if ("number" === typeof UU.rY) {
+            var FU, tU, aU, gU;
+            const pU = null === (FU = (0, sF.i)("head", null === (aU = this.getSpec()) || void 0 === aU || null === (gU = aU.opts.textures) || void 0 === gU ? void 0 : gU.head)) || void 0 === FU || null === (tU = FU.personModel) || void 0 === tU ? void 0 : tU.fullBody;
+            return this.XW.Io.ZY.setPickable(UU.rY, uU && !pU), void(0, zF.updatePersonAttachmentPickability)(this.XW, this.eId, uU)
+          }
+          const pU = UU.mesh;
+          if (pU)
+            for (const nU of [pU, ...pU.getChildMeshes(!1)]) "oe" in nU && !nU.name.startsWith("Cape|") && (nU.oe = uU)
+        };
+        this.canAttackSub = Vu.h.subscribe(`otherEntitySettings|${this.eId}|canAttack`, gU), this.interactableSub = Vu.h.subscribe(`otherEntitySettings|${this.eId}|interactable`, gU), this.overlayColourSub = Vu.h.subscribe(`otherEntitySettingsClientifiedEId|${this.eId}|overlayColour`, (UU => {
+          this.updateOverlayColour(UU)
+        })), this.opacitySub = Vu.h.subscribe(`otherEntitySettingsClientifiedEId|${this.eId}|opacity`, (UU => {
+          this.updateOpacity(UU)
+        })), this.zIndexSub = Vu.h.subscribe(`otherEntitySettingsClientifiedEId|${this.eId}|zIndex`, (UU => {
+          this.updateZIndex(UU)
+        }));
+        const pU = this.XW.tb[this.XW.pY][this.eId];
+        this.updateOverlayColour(null !== (uU = null === pU || void 0 === pU ? void 0 : pU.overlayColour) && void 0 !== uU ? uU : null), this.updateOpacity(null !== (FU = null === pU || void 0 === pU ? void 0 : pU.opacity) && void 0 !== FU ? FU : 1), this.updateZIndex(null !== (tU = null === pU || void 0 === pU ? void 0 : pU.zIndex) && void 0 !== tU ? tU : 0), this.multilineTextBoxSub = (0, GF.u)(this.XW, this.eId)
+      }
+      onChangeClient(UU, uU) {
+        if ("xRotation" === UU || "yRotation" === UU || "zRotation" === UU)(0, GF.v)(this.XW, this.eId, UU, uU);
+        else if ("pose" === UU) {
+          const UU = this.XW.Gy.LaU(this.eId);
+          UU && (UU.pose = uU || "standing")
+        } else "meshKind" === UU || "meshOpts" === UU ? (this[UU] = uU, this.queueMeshRebuild()) : "name" === UU && "" !== uU ? this.updateHidingMeshMgr() : "leaderboardTop" === UU && (this.leaderboardTop = uU, Vu.h.ao(`leaderboardTop|${this.eId}`, uU))
+      }
+      disposeClient() {
+        this.Rx = !0, this.XW.Gy.deleteEntity(this.eId), Vu.h.unsubscribe(this.canSeeSub), Vu.h.unsubscribe(this.canAttackSub), Vu.h.unsubscribe(this.interactableSub), Vu.h.unsubscribe(this.overlayColourSub), Vu.h.unsubscribe(this.opacitySub), Vu.h.unsubscribe(this.zIndexSub), Vu.h.unsubscribe(this.multilineTextBoxSub)
+      }
+      getCurrentHidingMeshMgrState() {
+        var UU, uU;
+        return {
+          canSee: null !== (UU = null === (uU = this.XW.tb[this.XW.pY][this.eId]) || void 0 === uU ? void 0 : uU.canSee) && void 0 !== UU && UU,
+          name: this.colyseusEntity.name,
+          meshKind: this.meshKind,
+          meshOpts: this.meshOpts
+        }
+      }
+      updateHidingMeshMgr() {
+        var UU, uU, FU;
+        const {
+          XW: tU
+        } = this, {
+          Gy: aU
+        } = tU, gU = this.getCurrentHidingMeshMgrState();
+        if ((0, CF.oe)(this.previousHidingMeshManagerState, gU)) return;
+        if (this.previousHidingMeshManagerState = gU, aU.JV(this.eId, "hidingMeshManager"), null === (UU = tU.tb[tU.pY][this.eId]) || void 0 === UU || !UU.canSee) return;
+        const pU = this.getSpec();
+        if (!pU) return;
+        const {
+          type: nU,
+          opts: NU
+        } = pU;
+        "Person" === nU && (NU.textures = (0, sF.p)(NU.textures)), NU.eId = this.eId, aU.cV(this.eId, "hidingMeshManager", {
+          addMeshComponent: () => {
+            var UU, uU, FU;
+            "Leaderboard" === nU && (NU.leaderboardTop = this.leaderboardTop);
+            const gU = this.bloxd.client.meshCreator.getEntityMesh(nU, NU, (UU => {
+              var uU, FU;
+              if ("number" === typeof UU) {
+                var aU, gU, pU;
+                const uU = tU.Io.ZY;
+                uU.setEntityId(UU, this.eId);
+                const FU = "Person" === nU && (null === (aU = (0, sF.i)("head", null === (pU = NU.textures) || void 0 === pU ? void 0 : pU.head)) || void 0 === aU || null === (gU = aU.personModel) || void 0 === gU ? void 0 : gU.fullBody);
+                return void uU.setPickable(UU, (0, hF.f)(this.eId) && !FU)
+              }
+              const dU = UU;
+              for (const nU of [dU, ...dU.getChildMeshes(!1)]) void 0 === nU.oe || nU.name.startsWith("Cape|") || (nU.oe = (0, hF.f)(this.eId), nU.metadata ??= new tU.Io.Ke, nU.metadata.eId = this.eId);
+              this.updateOpacity(null !== (uU = null === (FU = tU.tb[tU.pY][this.eId]) || void 0 === FU ? void 0 : FU.opacity) && void 0 !== uU ? uU : 1)
+            }));
+            if (!gU) return;
+            const {
+              rY: pU,
+              mesh: dU,
+              meshOffset: AU,
+              nameYOffset: oU,
+              modelLoaded: WU
+            } = gU;
+            null === WU || void 0 === WU || WU.then((() => {
+              var UU;
+              (null === (UU = aU.daU(this.eId)) || void 0 === UU ? void 0 : UU.mesh) === dU && (this.previousHidingMeshManagerState = null, this.updateHidingMeshMgr())
+            }));
+            const KU = null === pU ? null : tU.Io.ZY.rgU(pU, 0);
+            if (aU.cV(this.eId, aU.names.mesh, {
+                rY: pU,
+                sgU: KU,
+                mesh: dU,
+                tAU: !1,
+                aAU: "Leaderboard" !== nU,
+                offset: AU.slice(),
+                FAU: "ParticleEmitter" === nU && NU.followTargetMeshOffset ? UU => {
+                  var uU;
+                  yF().copy(UU, AU);
+                  const FU = null === (uU = aU.DaU(this.eId)) || void 0 === uU ? void 0 : uU.Qx,
+                    tU = void 0 === FU ? null : aU.LaU(FU);
+                  if (tU) {
+                    var gU, pU;
+                    const uU = this.bloxd.getEntityHeading(null !== (gU = tU.ridingVehicleEId) && void 0 !== gU ? gU : FU, !0),
+                      aU = Math.sin(uU),
+                      nU = Math.cos(uU);
+                    UU[0] += tU.meshOffset[0] * nU + tU.meshOffset[2] * aU, UU[1] += tU.meshOffset[1], UU[2] += tU.meshOffset[2] * nU - tU.meshOffset[0] * aU;
+                    const NU = null !== (pU = tU.ridingVehicleEId) && void 0 !== pU ? pU : null;
+                    null !== NU && (0, SF.d)(this.XW, NU, UU)
+                  }
+                } : null
+              }), "Person" === nU) {
+              var xU, LU, eU, bU;
+              aU.cV(this.eId, aU.names.meshAttachments, {
+                personFullBody: null !== (xU = null === (LU = (0, sF.i)("head", null === (bU = NU.textures) || void 0 === bU ? void 0 : bU.head)) || void 0 === LU || null === (eU = LU.personModel) || void 0 === eU ? void 0 : eU.fullBody) && void 0 !== xU && xU
+              });
+              for (const UU of LF.r) {
+                var qU, CU, vU;
+                const uU = null === (qU = NU.textures) || void 0 === qU ? void 0 : qU[UU];
+                uU && null !== (CU = (0, sF.i)(UU, uU)) && void 0 !== CU && null !== (vU = CU.attachments) && void 0 !== vU && vU.length && iF.e.Player.meshApi.updatePlayerCosmetic(this.eId, pU, UU, uU)
+              }
+              aU.cV(this.eId, aU.names.moveState), aU.cV(this.eId, "updateWalkingState", {
+                rY: pU,
+                sgU: KU,
+                walkingLegSwingDuration: PF.n
+              }), aU.cV(this.eId, "humanoidMesh", {
+                rY: pU,
+                sgU: KU,
+                heldItemPositionParams: {},
+                maxWalkingAngleOverride: null
+              }), aU.cV(this.eId, "animator", {
+                rY: pU,
+                sgU: KU,
+                modelLifeformType: "Player"
+              }), JF.g.hasAnimation("Person") && aU.cV(this.eId, "rigAnimation", {
+                target: "Person",
+                rY: pU
+              }), aU.LaU(this.eId).pose = this.colyseusEntity.pose || "standing"
+            } else if ("BloxdBlock" === nU && null !== pU) {
+              aU.cV(this.eId, "animator", {
+                rY: pU,
+                sgU: KU,
+                modelLifeformType: null
+              });
+              const UU = (0, bF.r)(NU.blockName);
+              null !== UU && aU.cV(this.eId, "rigAnimation", {
+                target: UU,
+                rY: pU
+              })
+            }
+            aU.hAU(this.eId, "entityName", {
+              name: this.colyseusEntity.name,
+              nameYOffset: oU
+            }), this.bloxd.setEntityName(this.eId, this.colyseusEntity.name), !0 === NU.autoRotate && (aU.JV(this.eId, "meshRotation"), aU.cV(this.eId, "autoRotate"));
+            const {
+              lineToEId: iU
+            } = NU;
+            (0, eF.Q)(iU) || aU.cV(this.eId, "lineToEntity", {
+              lineToEId: iU
+            });
+            const sU = tU.tb[tU.pY][this.eId];
+            this.updateOverlayColour(null !== (UU = null === sU || void 0 === sU ? void 0 : sU.overlayColour) && void 0 !== UU ? UU : null), this.updateOpacity(null !== (uU = null === sU || void 0 === sU ? void 0 : sU.opacity) && void 0 !== uU ? uU : 1), this.updateZIndex(null !== (FU = null === sU || void 0 === sU ? void 0 : sU.zIndex) && void 0 !== FU ? FU : 0)
+          },
+          removeMeshComponent: () => {
+            "Person" !== nU && "BloxdBlock" !== nU || aU.JV(this.eId, "rigAnimation"), aU.JV(this.eId, aU.names.mesh), aU.ZtU(this.eId, aU.names.meshAttachments) && aU.JV(this.eId, aU.names.meshAttachments), aU.JV(this.eId, "entityName"), aU.JV(this.eId, "autoRotate"), aU.JV(this.eId, "lineToEntity"), "Person" === nU ? (aU.JV(this.eId, aU.names.moveState), aU.JV(this.eId, "updateWalkingState"), aU.JV(this.eId, "humanoidMesh"), aU.JV(this.eId, "animator")) : "BloxdBlock" === nU && aU.JV(this.eId, "animator")
+          },
+          hideDist: null !== (uU = NU.hideDist) && void 0 !== uU ? uU : 80,
+          movingHideDist: null !== (FU = NU.hideDist) && void 0 !== FU ? FU : 120,
+          displayOutsideLoadedChunk: NU.hideDist > 100,
+          immediatelyUpdate: !0,
+          GA: "BloxdBlock" === nU ? NU.blockName : nU
+        })
+      }
+      queueMeshRebuild() {
+        this.meshRebuildQueued || (this.meshRebuildQueued = !0, queueMicrotask((() => {
+          this.meshRebuildQueued = !1, this.Rx || this.updateHidingMeshMgr()
+        })))
+      }
+      getSpec() {
+        return (0, qF.j)({
+          meshKind: this.meshKind,
+          meshOpts: this.meshOpts
+        })
+      }
+      updateOverlayColour(UU) {
+        var uU, FU;
+        if ("Person" !== this.meshKind) return;
+        let tU = new vF.d(0, 0, 0, 0);
+        if (null !== UU) {
+          const uU = (0, CF.T)(UU);
+          tU = new vF.d(uU[0] / 255, uU[1] / 255, uU[2] / 255, .5)
+        }
+        const aU = null !== (uU = null === (FU = this.XW.Gy.daU(this.eId)) || void 0 === FU ? void 0 : FU.rY) && void 0 !== uU ? uU : null;
+        null !== aU && iF.e.Player.meshApi.updateMeshOverlayColour(aU, tU)
+      }
+      updateZIndex(UU) {
+        var uU;
+        if ("Person" !== this.meshKind) return;
+        const FU = null === (uU = this.XW.Gy.daU(this.eId)) || void 0 === uU ? void 0 : uU.rY;
+        "number" === typeof FU && this.XW.Io.ZY.setRenderingGroupId(FU, UU)
+      }
+      updateOpacity(UU) {
+        const uU = this.XW.Gy.daU(this.eId);
+        uU && ("number" !== typeof uU.rY ? uU.mesh && "ParticleEmitter" !== this.meshKind && (0, cF.h)(uU.mesh, UU) : iF.e.Player.meshApi.updateMeshOpacity(uU.rY, UU))
+      }
+    }
+    var jF = FU(42350);
+    class QF {
+      constructor(UU, uU) {
+        this.eId = uU, this.XW = void 0, this.schema = void 0, this.XW = UU.XW
+      }
+      initClient(UU) {
+        this.schema = UU, this.XW.Gy.add([UU.x, UU.y, UU.z], .1, .1, null, null, !1, !1, this.eId), this.XW.Gy.cV(this.eId, "smoothToServerPos"), jF.b.add(this.eId, this.copyOpts())
+      }
+      onChangeClient(UU) {
+        aF.j.includes(UU) && jF.b.update(this.eId, this.copyOpts())
+      }
+      disposeClient() {
+        jF.b.remove(this.eId), this.XW.Gy.deleteEntity(this.eId)
+      }
+      copyOpts() {
+        const {
+          soundName: UU,
+          volume: uU,
+          refDistance: FU,
+          maxHearDist: tU,
+          rate: aU
+        } = this.schema;
+        return {
+          soundName: UU,
+          volume: uU,
+          refDistance: FU,
+          maxHearDist: tU,
+          rate: aU
+        }
+      }
+    }
+    var rF = FU(2823),
+      IF = FU(39668),
+      kF = FU(8141),
+      BF = FU(41111),
+      MF = FU(2841),
+      XF = FU(41491),
+      RF = FU(11139),
+      fF = FU(41786),
+      lF = FU(41068),
+      OF = FU(2204);
+    class TF {
+      constructor(UU, uU) {
+        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 4,
+          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now();
+        this.bgU = UU, this.XW = uU, this.setupBudgetMs = FU, this.now = tU, this.createStateCallbacks = void 0, this.roomStateCallbacks = void 0, this.allItems = {}, this.detachers = new Map, this.deferredSetups = new Map, this.queuedSetups = new Map, this.promotedSetups = new Set, this.setupBudgetLeftMs = void 0, this.lastRefillMs = void 0, this.roomState = void 0, this.Rx = !1, this.onFrame = () => {
+          this.setUpQueuedEntities(!0)
+        }, this.rC = () => {
+          this.setUpQueuedEntities(this.now() - this.lastRefillMs > 100)
+        }, this.setUpPromoted = () => {
+          for (const UU of this.promotedSetups) {
+            this.promotedSetups.delete(UU);
+            const uU = this.queuedSetups.get(UU);
+            uU && (this.queuedSetups.delete(UU), this.timedSetup(uU, UU))
+          }
+        }, this.createStateCallbacks = (0, RF.getStateCallbacks)(UU), this.roomStateCallbacks = this.createStateCallbacks(UU.state), this.roomState = UU.state, this.setupBudgetLeftMs = FU, this.lastRefillMs = tU()
+      }
+      setup() {
+        this.setupEntityHandlers(), this.setupItemHandlers(), this.bgU.onStateChange(this.setUpPromoted), this.XW.on("beforeInputs", this.onFrame), this.XW.on("Bo", this.rC)
+      }
+      setUpQueuedEntities(UU) {
+        var uU;
+        if ((null === (uU = (0, MF.e)().client.getMsgHandler()) || void 0 === uU ? void 0 : uU.bgU) !== this.bgU) return this.XW.off("beforeInputs", this.onFrame), this.XW.off("Bo", this.rC), this.queuedSetups.clear(), void this.promotedSetups.clear();
+        if (UU && (this.setupBudgetLeftMs = this.setupBudgetMs, this.lastRefillMs = this.now()), this.setUpPromoted(), 0 !== this.queuedSetups.size)
+          for (yF().copy(HF, this.XW.Gy.mC(this.XW.pY)); this.setupBudgetLeftMs > 0;) {
+            const UU = this.nearestQueued(HF);
+            if (null === UU) return;
+            this.setUpIfQueued(UU), this.setUpPromoted()
+          }
+      }
+      nearestQueued(UU) {
+        let uU = null,
+          FU = 1 / 0;
+        return this.queuedSetups.forEach(((tU, aU) => {
+          const gU = function(UU, uU) {
+            return (uU.x - UU[0]) ** 2 + (uU.y - UU[1]) ** 2 + (uU.z - UU[2]) ** 2
+          }(UU, tU);
+          (null === uU || gU < FU) && (uU = aU, FU = gU)
+        })), uU
+      }
+      setUpOrQueue(UU, uU) {
+        0 === this.queuedSetups.size && this.setupBudgetLeftMs > 0 || this.mustSetUpNow(UU, uU) ? this.timedSetup(UU, uU) : this.queuedSetups.set(uU, UU)
+      }
+      mustSetUpNow(UU, uU) {
+        const FU = this.XW.FY;
+        if (uU === FU) return !0;
+        const tU = this.roomState.entities.get(FU);
+        return !(!tU || tU.ridingVehicleEId !== uU && tU.followingEId !== uU) || (mF(UU.type) === xF.c || (0, MF.e)().getFollowingEntities(uU).length > 0)
+      }
+      setUpIfQueued(UU) {
+        const uU = this.queuedSetups.get(UU);
+        uU && (this.queuedSetups.delete(UU), this.timedSetup(uU, UU))
+      }
+      promoteIfQueued(UU) {
+        null !== UU && this.queuedSetups.has(UU) && this.promotedSetups.add(UU)
+      }
+      timedSetup(UU, uU) {
+        const FU = this.now();
+        this.setupEntity(UU, uU), this.setupBudgetLeftMs -= this.now() - FU
+      }
+      setupEntityHandlers() {
+        this.roomStateCallbacks.entities.vy(((UU, uU) => {
+          this.XW.FY ? this.setUpOrQueue(UU, uU) : this.deferEntitySetupUntilInitInfo(UU, uU)
+        })), this.roomStateCallbacks.entities.qT(((UU, uU) => {
+          const FU = this.deferredSetups.get(uU);
+          FU && (Vu.h.unsubscribe(FU), this.deferredSetups.delete(uU)), this.queuedSetups.delete(uU), this.detach(uU), (0, MF.e)().client.disposeEntity(uU)
+        }))
+      }
+      deferEntitySetupUntilInitInfo(UU, uU) {
+        const FU = Vu.h.Mq("initInfoReceived", (() => {
+          this.deferredSetups.delete(uU), this.setUpOrQueue(UU, uU)
+        }));
+        this.deferredSetups.set(uU, FU), (0, rF.onGameResetOnce)((() => {
+          this.deferredSetups.get(uU) === FU && (Vu.h.unsubscribe(FU), this.deferredSetups.delete(uU)), (0, MF.e)().updatePositionAndPhysics(this.XW.pY, {
+            type: kF.o.DEFAULT,
+            tier: null
+          }, !0), (0, MF.e)().takeHeldPlayerBodySize(this.XW.pY);
+          const UU = this.XW.Gy.mtU(this.XW.pY);
+          UU && (UU.movementType = kF.l.NORMAL)
+        }))
+      }
+      setupEntity(UU, uU) {
+        const FU = uU === this.XW.FY;
+        if (FU)(0, MF.e)().client.iUU(this.XW.pY, null, null);
+        else {
+          const {
+            type: FU
+          } = UU, tU = mF(FU);
+          if (void 0 === tU) return void
+          function(UU, uU) {
+            const FU = String(UU);
+            if (wF.has(FU)) return;
+            wF.add(FU);
+            const tU = FU.length > 80 ? `${FU.slice(0,80)}...` : FU,
+              aU = `No client handler for entity type ${JSON.stringify(tU)}, so entity ${uU} is not set up`;
+            console.warn(aU), (0, OF.reportClientError)("uncaught", aU, "unknown_entity_type")
+          }(FU, uU);
+          (0, MF.e)().client.iUU(uU, UU, new tU((0, MF.e)(), uU, FU))
+        }
+        const tU = this.createStateCallbacks(UU);
+        if (FU) return this.setupMapSchemaCallbacks(uU, UU, tU, "armour"), this.setupScalarField(uU, UU, tU, "scale"), this.setupScalarField(uU, UU, tU, "ridingVehicleEId"), this.setupScalarField(uU, UU, tU, "followingEId"), this.setupScalarField(uU, UU, tU, "followingOffset"), void this.setupScalarField(uU, UU, tU, "shouldMatchFollowingEntityRotation");
+        for (const aU of oF(UU.constructor)) UU[aU] instanceof FF.MapSchema ? this.setupMapSchemaCallbacks(uU, UU, tU, aU) : this.setupScalarField(uU, UU, tU, aU)
+      }
+      setupMapSchemaCallbacks(UU, uU, FU, tU) {
+        const aU = FU[tU],
+          gU = new Map;
+        aU.vy(((FU, aU) => {
+          if (this.onEntityFieldChange(UU, uU, tU, {
+              key: aU,
+              value: FU
+            }), !(FU instanceof FF.Schema)) return;
+          const pU = this.createStateCallbacks(FU),
+            nU = [];
+          for (const gU of oF(FU.constructor)) nU.push(this.listenForFutureChanges(pU, gU, (() => {
+            this.onEntityFieldChange(UU, uU, tU, {
+              key: aU,
+              value: FU
+            })
+          })));
+          gU.set(aU, (() => {
+            for (const UU of nU) UU()
+          }))
+        })), aU.qT(((FU, aU) => {
+          var pU;
+          null === (pU = gU.get(aU)) || void 0 === pU || pU(), gU.delete(aU), this.onEntityFieldChange(UU, uU, tU, {
+            key: aU,
+            value: null
+          })
+        })), this.addDetacher(UU, (() => {
+          for (const UU of gU.values()) UU();
+          gU.clear()
+        }))
+      }
+      setupScalarField(UU, uU, FU, tU) {
+        this.onEntityFieldChange(UU, uU, tU, uU[tU]);
+        const aU = this.listenForFutureChanges(FU, tU, (FU => {
+          this.onEntityFieldChange(UU, uU, tU, FU)
+        }));
+        this.addDetacher(UU, aU)
+      }
+      addDetacher(UU, uU) {
+        let FU = this.detachers.get(UU);
+        FU || (FU = [], this.detachers.set(UU, FU)), FU.push(uU)
+      }
+      detach(UU) {
+        for (const FU of null !== (uU = this.detachers.get(UU)) && void 0 !== uU ? uU : []) {
+          var uU;
+          FU()
+        }
+        this.detachers.delete(UU)
+      }
+      listenForFutureChanges(UU, uU, FU) {
+        return UU.listen(uU, FU, !1)
+      }
+      onEntityFieldChange(UU, uU, FU, tU) {
+        switch (FU) {
+          case "ridingVehicleEId": {
+            this.promoteIfQueued(tU);
+            const uU = this.XW.Gy.LaU((0, IF.d)(UU));
+            uU && (uU.ridingVehicleEId = tU);
+            break
+          }
+          case "armour":
+            this.handleArmourChange(UU, tU);
+            break;
+          case "followingEId":
+            this.promoteIfQueued(tU), this.handleFollowingEIdChange(UU, uU, tU);
+            break;
+          case "xRotation":
+          case "yRotation":
+          case "zRotation":
+            this.handleRotationChange(UU, FU, tU);
+            break;
+          case "scale":
+            this.handleScaleChange(UU, tU);
+            break;
+          case "baseRenderHeading":
+            this.handleBaseRenderHeadingChange(UU, tU);
+            break;
+          case "followingOffset":
+            this.handleFollowingOffsetChange(UU, tU);
+            break;
+          case "shouldMatchFollowingEntityRotation":
+            this.handleShouldMatchFollowingEntityRotationChange(UU, tU);
+            break;
+          case "x":
+          case "y":
+          case "z":
+            return void this.handlePositionChange(UU, FU, tU)
+        }(0, MF.e)().client.updateEntityField(UU, FU, tU)
+      }
+      handleArmourChange(UU, uU) {
+        var FU, tU;
+        const {
+          key: aU,
+          value: gU
+        } = uU;
+        (0, iF.B)(UU, aU, null !== (FU = null === gU || void 0 === gU ? void 0 : gU.itemName) && void 0 !== FU ? FU : null, null !== (tU = null === gU || void 0 === gU ? void 0 : gU.enchantmentTier) && void 0 !== tU ? tU : null)
+      }
+      handleFollowingEIdChange(UU, uU, FU) {
+        const tU = (0, IF.d)(UU),
+          aU = tU === this.XW.pY;
+        if (this.XW.Gy.JV(tU, this.XW.Gy.names.Wy), FU) this.XW.Gy.JV(tU, "smoothToServerPos"), this.XW.Gy.cV(tU, this.XW.Gy.names.Wy, {
+          Qx: (0, IF.d)(FU),
+          offset: Array.from(uU.followingOffset),
+          UgU: uU.shouldMatchFollowingEntityRotation,
+          agU: !0,
+          ggU: (UU, tU) => {
+            if (yF().copy(UU, uU.followingOffset), uU.ridingVehicleEId === FU) {
+              const uU = (0, IF.d)(FU),
+                aU = (0, MF.e)().getEntityHeading(uU, tU);
+              yF().ye(UU, UU, yF().ZERO, aU)
+            }
+          }
+        });
+        else if (!aU) {
+          this.XW.Gy.ZtU(tU, "smoothToServerPos") || this.XW.Gy.cV(tU, "smoothToServerPos");
+          const UU = this.XW.Gy.getState(tU, "smoothToServerPos"),
+            uU = this.XW.Gy.sUU(tU).position;
+          (0, lF.setServerPosition)(UU, uU[0], uU[1], uU[2])
+        }
+      }
+      handleRotationChange(UU, uU, FU) {
+        const tU = "xRotation" === uU ? 0 : "yRotation" === uU ? 1 : 2;
+        for (const aU of (0, MF.e)().getFollowingEntities(UU)) {
+          const UU = this.XW.Gy.getState(aU, "meshRotation"),
+            uU = this.XW.Gy.DaU(aU);
+          UU && uU.UgU && (UU.serverSetRotation[tU] = FU)
+        }
+      }
+      handleScaleChange(UU, uU) {
+        const FU = (0, IF.d)(UU);
+        if (Vu.h.ao(`entityScale|${FU}`, uU), FU === this.XW.pY) {
+          var tU;
+          (0, MF.e)().removeFromEyeHeightCache(FU);
+          const UU = this.XW.Gy.mtU(this.XW.pY),
+            uU = null !== (tU = null === UU || void 0 === UU ? void 0 : UU.physicsState) && void 0 !== tU ? tU : {
+              type: kF.o.DEFAULT,
+              tier: null
+            };
+          return void(0, MF.e)().updatePositionAndPhysics(this.XW.pY, uU, !1)
+        }
+        const aU = (0, MF.e)().getLifeformType(FU);
+        if (null === aU) return;
+        const {
+          physicsBodyWidth: gU,
+          physicsBodyHeight: pU
+        } = (0, fF.g)(uU, aU);
+        this.XW.Gy.YaU(FU, gU, pU, gU)
+      }
+      handleBaseRenderHeadingChange(UU, uU) {
+        const FU = this.XW.Gy.getState(UU, "meshRotation");
+        FU && (FU.baseRenderRotation[1] = uU);
+        for (const tU of (0, MF.e)().getFollowingEntities(UU)) {
+          const UU = this.XW.Gy.getState(tU, "meshRotation"),
+            FU = this.XW.Gy.DaU(tU);
+          UU && FU.UgU && (UU.baseRenderRotation[1] = uU)
+        }
+      }
+      handleFollowingOffsetChange(UU, uU) {
+        const FU = this.XW.Gy.DaU((0, IF.d)(UU));
+        if (FU && FU.offset) {
+          const UU = uU ? Array.from(uU) : yF().ZERO;
+          FU.offset[0] = UU[0], FU.offset[1] = UU[1], FU.offset[2] = UU[2]
+        }
+      }
+      handleShouldMatchFollowingEntityRotationChange(UU, uU) {
+        const FU = this.XW.Gy.DaU((0, IF.d)(UU));
+        FU && (FU.UgU = null === uU || void 0 === uU || uU)
+      }
+      handlePositionChange(UU, uU, FU) {
+        if (this.XW.Gy.ZtU(UU, "smoothToServerPos")) {
+          const tU = this.XW.Gy.getState(UU, "smoothToServerPos");
+          (0, lF.setServerPositionAxis)(tU, YF[uU], FU)
+        }
+      }
+      setupItemHandlers() {
+        this.roomStateCallbacks.items.vy(((UU, uU) => {
+          this.allItems[uU] = UU, (0, BF.i)(this.XW, uU, [UU.x, UU.y, UU.z], UU.id, {
+            amount: UU.amount,
+            attributes: JSON.parse(UU.attributes),
+            tt: (0, Du.d)(this.XW).cantPickUpItem(uU),
+            size: UU.size,
+            predictedAt: (0, MF.e)().client.itemDropPrediction.onServerItemAdded(uU)
+          });
+          const FU = this.createStateCallbacks(UU);
+          for (const tU of oF(pF)) this.onItemFieldChange(uU, tU, UU[tU]), this.addDetacher(uU, this.listenForFutureChanges(FU, tU, (UU => {
+            this.onItemFieldChange(uU, tU, UU)
+          })))
+        })), this.roomStateCallbacks.items.qT(((UU, uU) => {
+          delete this.allItems[uU], this.detach(uU), (0, MF.e)().client.itemDropPrediction.onServerItemRemoved(uU), this.XW.Gy.ZtU(uU, this.XW.Gy.names.itemState) && this.XW.Gy.deleteEntity(uU), (0, Du.d)(this.XW).disposeEntity(uU)
+        }))
+      }
+      onItemFieldChange(UU, uU, FU) {
+        if (uU in YF) {
+          if (this.XW.Gy.ZtU(UU, "itemState")) {
+            const tU = this.XW.Gy.getState(UU, "smoothToServerPos");
+            (0, lF.setServerPositionAxis)(tU, YF[uU], FU), (0, MF.e)().client.itemDropPrediction.onServerItemMoved(UU)
+          }
+          return
+        }
+        if (!this.XW.Gy.ZtU(UU, "itemState")) return;
+        const tU = this.XW.Gy.getState(UU, "itemState");
+        "amount" === uU && FU !== tU.amount && (tU.creationTime = Date.now()), tU[uU] = "attributes" === uU ? JSON.parse(FU) : FU
+      }
+      dispose() {
+        if (!this.Rx) {
+          this.Rx = !0, this.XW.off("beforeInputs", this.onFrame), this.XW.off("Bo", this.rC), this.queuedSetups.clear(), this.promotedSetups.clear();
+          for (const UU of this.deferredSetups.values()) Vu.h.unsubscribe(UU);
+          this.deferredSetups.clear(), this.XW.Gy.JV(this.XW.pY, this.XW.Gy.names.Wy);
+          for (const UU in this.allItems) this.XW.Gy.deleteEntity(UU), delete this.allItems[UU];
+          for (const UU of [...this.detachers.keys()]) this.detach(UU);
+          (0, Du.d)(this.XW).clear();
+          for (const UU of (0, MF.e)().client.iterateEntityIds())(0, MF.e)().client.disposeEntity(UU)
+        }
+      }
+    }
+    const HF = [0, 0, 0];
+
+    function mF(UU) {
+      if ("string" !== typeof UU) return;
+      const uU = UU.indexOf("|"),
+        FU = -1 === uU ? UU : UU.slice(0, uU),
+        tU = DF();
+      return Object.hasOwn(tU, FU) ? tU[FU] : void 0
+    }
+    const wF = new Set;
+    const YF = {
+      x: 0,
+      y: 1,
+      z: 2
+    };
+    let VF = null;
+
+    function DF() {
+      return null !== VF || (VF = {
+        ...Object.fromEntries(aF.n.map((UU => {
+          const {
+            GA: uU
+          } = (0, XF.b)(UU);
+          return [UU, uU]
+        }))),
+        Pebble: xF.c,
+        Snowball: xF.c,
+        "Snowball Launcher": xF.c,
+        "Reinforced Pebble": xF.c,
+        Bullet: xF.c,
+        "Reinforced Ball": xF.c,
+        Ball: xF.c,
+        Mango: xF.c,
+        "Moonstone Orb": xF.c,
+        ...Object.fromEntries(tF.v.map((UU => [(0, CF.ic)(UU), xF.c]))),
+        Arrow: xF.c,
+        "Arrow of Speed": xF.c,
+        "Arrow of Poison": xF.c,
+        "Arrow of Slowness": xF.c,
+        "Arrow of Weakness": xF.c,
+        "Arrow of Knockback": xF.c,
+        "Arrow of Strength": xF.c,
+        "Arrow of Invisibility": xF.c,
+        "Arrow of Jumping": xF.c,
+        "Arrow of Defense": xF.c,
+        "Arrow of Instant Healing": xF.c,
+        "Arrow of Instant Damage": xF.c,
+        "Arrow of Regeneration": xF.c,
+        "Arrow of Haste": xF.c,
+        "Arrow of Shield": xF.c,
+        "Arrow of Double Jump": xF.c,
+        "Arrow of Heat Resistance": xF.c,
+        "Arrow of X-Ray Vision": xF.c,
+        "Arrow of Mining Yield": xF.c,
+        "Arrow of Brain Rot": xF.c,
+        "Arrow of Milk": xF.c,
+        Fireball: xF.c,
+        "Bouncy Bomb": xF.c,
+        RPG: xF.c,
+        "Obby RPG": xF.c,
+        "Super RPG": xF.c,
+        "Grenade Launcher": xF.c,
+        Iceball: xF.c,
+        Coconut: xF.c,
+        "Splash Speed Potion": xF.c,
+        "Splash Defense Potion": xF.c,
+        "Splash Strength Potion": xF.c,
+        "Splash Invisibility Potion": xF.c,
+        "Splash Jump Potion": xF.c,
+        "Splash Knockback Potion": xF.c,
+        "Splash Poison Potion": xF.c,
+        "Splash Speed Potion II": xF.c,
+        "Splash Defense Potion II": xF.c,
+        "Splash Strength Potion II": xF.c,
+        "Splash Jump Potion II": xF.c,
+        "Splash Knockback Potion II": xF.c,
+        "Splash Poison Potion II": xF.c,
+        "Splash Slowness Potion": xF.c,
+        "Splash Slowness Potion II": xF.c,
+        "Splash Weakness Potion": xF.c,
+        "Splash Weakness Potion II": xF.c,
+        "Splash Milk Potion": xF.c,
+        "Splash Instant Damage Potion": xF.c,
+        "Splash Instant Damage Potion II": xF.c,
+        "Splash Instant Healing Potion": xF.c,
+        "Splash Instant Healing Potion II": xF.c,
+        "Splash Regeneration Potion": xF.c,
+        "Splash Regeneration Potion II": xF.c,
+        "Splash Haste Potion": xF.c,
+        "Splash Haste Potion II": xF.c,
+        "Splash Shield Potion": xF.c,
+        "Splash Shield Potion II": xF.c,
+        "Splash Double Jump Potion": xF.c,
+        "Splash Heat Resistance Potion": xF.c,
+        "Splash X-Ray Vision Potion": xF.c,
+        "Splash Mining Yield Potion": xF.c,
+        "Splash Mining Yield Potion II": xF.c,
+        "Splash Brain Rot Potion": xF.c,
+        "Yellow Paintball Gun": xF.c,
+        "White Paintball Gun": xF.c,
+        "Red Paintball Gun": xF.c,
+        "Purple Paintball Gun": xF.c,
+        "Pink Paintball Gun": xF.c,
+        "Orange Paintball Gun": xF.c,
+        "Magenta Paintball Gun": xF.c,
+        "Lime Paintball Gun": xF.c,
+        "Light Gray Paintball Gun": xF.c,
+        "Light Blue Paintball Gun": xF.c,
+        "Green Paintball Gun": xF.c,
+        "Gray Paintball Gun": xF.c,
+        "Cyan Paintball Gun": xF.c,
+        "Brown Paintball Gun": xF.c,
+        "Blue Paintball Gun": xF.c,
+        "Black Paintball Gun": xF.c,
+        "Yellow Heavy Paintball Gun": xF.c,
+        "White Heavy Paintball Gun": xF.c,
+        "Red Heavy Paintball Gun": xF.c,
+        "Purple Heavy Paintball Gun": xF.c,
+        "Pink Heavy Paintball Gun": xF.c,
+        "Orange Heavy Paintball Gun": xF.c,
+        "Magenta Heavy Paintball Gun": xF.c,
+        "Lime Heavy Paintball Gun": xF.c,
+        "Light Gray Heavy Paintball Gun": xF.c,
+        "Light Blue Heavy Paintball Gun": xF.c,
+        "Green Heavy Paintball Gun": xF.c,
+        "Gray Heavy Paintball Gun": xF.c,
+        "Cyan Heavy Paintball Gun": xF.c,
+        "Brown Heavy Paintball Gun": xF.c,
+        "Blue Heavy Paintball Gun": xF.c,
+        "Black Heavy Paintball Gun": xF.c,
+        "Toxin Ball": xF.c,
+        "Splash Aura XP Potion": xF.c,
+        "Splash Aura XP Potion II": xF.c,
+        "Arrow of Aura XP": xF.c,
+        Firecracker: xF.c,
+        "Rainbow Firecracker": xF.c,
+        "White Firecracker": xF.c,
+        "Orange Firecracker": xF.c,
+        "Magenta Firecracker": xF.c,
+        "Light Blue Firecracker": xF.c,
+        "Yellow Firecracker": xF.c,
+        "Lime Firecracker": xF.c,
+        "Pink Firecracker": xF.c,
+        "Gray Firecracker": xF.c,
+        "Light Gray Firecracker": xF.c,
+        "Cyan Firecracker": xF.c,
+        "Purple Firecracker": xF.c,
+        "Blue Firecracker": xF.c,
+        "Brown Firecracker": xF.c,
+        "Green Firecracker": xF.c,
+        "Red Firecracker": xF.c,
+        "Black Firecracker": xF.c,
+        "Firecracker Pebble": xF.c,
+        "Rainbow Firecracker Pebble": xF.c,
+        "White Firecracker Pebble": xF.c,
+        "Orange Firecracker Pebble": xF.c,
+        "Magenta Firecracker Pebble": xF.c,
+        "Light Blue Firecracker Pebble": xF.c,
+        "Yellow Firecracker Pebble": xF.c,
+        "Lime Firecracker Pebble": xF.c,
+        "Pink Firecracker Pebble": xF.c,
+        "Gray Firecracker Pebble": xF.c,
+        "Light Gray Firecracker Pebble": xF.c,
+        "Cyan Firecracker Pebble": xF.c,
+        "Purple Firecracker Pebble": xF.c,
+        "Blue Firecracker Pebble": xF.c,
+        "Brown Firecracker Pebble": xF.c,
+        "Green Firecracker Pebble": xF.c,
+        "Red Firecracker Pebble": xF.c,
+        "Black Firecracker Pebble": xF.c,
+        "Blinding Pebble": xF.c,
+        Poop: xF.c,
+        "Wood Boomerang": xF.c,
+        "Stone Boomerang": xF.c,
+        "Iron Boomerang": xF.c,
+        "Gold Boomerang": xF.c,
+        "Diamond Boomerang": xF.c,
+        "Amethite Boomerang": xF.c,
+        "Magmasteel Boomerang": xF.c,
+        "Rubellite Boomerang": xF.c,
+        "Serpentite Boomerang": xF.c,
+        "Moonstone Boomerang": xF.c,
+        "67 Base Projectile": xF.c,
+        "67 Boosted Projectile": xF.c,
+        "Capitano Grenade": xF.c,
+        "Scatter Pellet": xF.c,
+        "Lucky Bomb": xF.c,
+        "Unlucky Bomb": xF.c,
+        "Swap Orb": xF.c,
+        Mesh: ZF,
+        AudioEntity: QF
+      }), VF
+    }
+  },
+  42395: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      c: () => pU
+    });
+    var tU = FU(721),
+      aU = FU(41039);
+    const gU = 4e4;
+    class pU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now;
+        this.now = UU, this.editedAt = new Map, this.lastChunkX = NaN, this.lastChunkY = NaN, this.lastChunkZ = NaN, this.lastChunkId = ""
+      }
+      noteEdit(UU, uU, FU) {
+        const gU = (0, tU.Z)(UU),
+          pU = (0, tU.Z)(uU),
+          nU = (0, tU.Z)(FU),
+          NU = this.now();
+        if (gU !== this.lastChunkX || pU !== this.lastChunkY || nU !== this.lastChunkZ) {
+          this.lastChunkX = gU, this.lastChunkY = pU, this.lastChunkZ = nU, this.lastChunkId = (0, aU.e)(gU, pU, nU), this.editedAt.delete(this.lastChunkId), this.editedAt.set(this.lastChunkId, NU);
+          for (const [UU, uU] of this.editedAt) {
+            if (uU >= NU - 3e5) break;
+            this.editedAt.delete(UU)
+          }
+        } else this.editedAt.set(this.lastChunkId, NU)
+      }
+      chunksEditedSince(UU) {
+        const uU = [];
+        for (const [FU, tU] of this.editedAt) tU >= UU && uU.push(FU);
+        return uU
+      }
+    }
+  },
+  42422: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => xu,
+      e: () => fu,
+      h: () => ju,
+      i: () => lu
+    });
+    var tU = FU(2823),
+      aU = FU(10777),
+      gU = FU(40011),
+      pU = FU(40018),
+      nU = FU(1772),
+      NU = FU(39648),
+      dU = FU(42350),
+      AU = FU(42342),
+      oU = FU(2944),
+      WU = FU(41196),
+      KU = FU(42430),
+      xU = FU(1487),
+      LU = FU(371),
+      eU = FU(25),
+      bU = FU(2430),
+      qU = FU(101),
+      CU = FU(34),
+      vU = FU(2371),
+      iU = FU(2358),
+      sU = FU(4847);
+    class GU {
+      constructor(UU) {
+        this.storeForMs = UU, this.clicks = new sU.d
+      }
+      click() {
+        this.clicks.enqueue(Date.now());
+        const UU = Date.now() - this.storeForMs;
+        for (; this.clicks.size > 0 && this.clicks.peek() < UU;) this.clicks.dequeue()
+      }
+      getNumClicksInMs(UU) {
+        let uU = 0;
+        return this.clicks.forEach((FU => {
+          FU > Date.now() - UU && uU++
+        })), uU
+      }
+      getMaxClickSeparationInMs(UU) {
+        if (0 === this.clicks.size) return this.storeForMs;
+        let uU = 0,
+          FU = Date.now() - UU;
+        this.clicks.forEach((tU => {
+          tU < Date.now() - UU || (uU = Math.max(uU, Math.abs(tU - FU)), FU = tU)
+        }));
+        const tU = Math.abs(Date.now() - FU);
+        return Math.max(uU, tU)
+      }
+    }
+    class PU {
+      constructor(UU) {
+        this.storeForMs = UU, this.clickDownDurations = new sU.d
+      }
+      registerClickDownDuration(UU) {
+        this.clickDownDurations.enqueue({
+          dur: UU,
+          atTime: Date.now()
+        });
+        const uU = Date.now() - this.storeForMs;
+        for (; this.clickDownDurations.size > 0 && this.clickDownDurations.peek().atTime < uU;) this.clickDownDurations.dequeue()
+      }
+      clickDownDurationsCheck(UU) {
+        if (UU > this.storeForMs) return console.error("overDuration is greater than storeForMs"), "0:0";
+        let uU = 0,
+          FU = 0;
+        return this.clickDownDurations.forEach((tU => {
+          tU.atTime > Date.now() - UU && (uU++, FU = Math.max(FU, tU.dur))
+        })), `${uU}:${FU}`
+      }
+    }
+    var hU = FU(39814),
+      EU = FU(42438),
+      yU = FU(22),
+      cU = FU(2841),
+      zU = FU(1646),
+      JU = FU(3875),
+      SU = FU(5964),
+      ZU = FU(147),
+      jU = FU(41497),
+      QU = FU(41697),
+      rU = FU(721),
+      IU = FU(39807),
+      kU = FU(10),
+      BU = FU(11314),
+      MU = FU(1471),
+      XU = FU(221),
+      RU = FU(42447),
+      fU = FU(42451),
+      lU = FU(42453),
+      OU = FU(41530),
+      TU = FU(42465),
+      HU = FU(41431),
+      mU = FU(5403),
+      wU = FU(1999),
+      YU = FU(3919),
+      VU = FU(4437),
+      DU = FU(39618),
+      Uu = FU(39620),
+      uu = FU(42462),
+      Fu = FU(41275);
+    const tu = {
+      forward: "freeCamForward",
+      backward: "freeCamBackward",
+      left: "freeCamLeft",
+      right: "freeCamRight",
+      jump: "freeCamUp",
+      crouch: "freeCamDown"
     };
 
-    function MU(UU) {
-      return RU.includes(UU)
+    function au() {
+      var UU, uU;
+      return !(null === (UU = (0, cU.e)().client) || void 0 === UU || null === (uU = UU.freeCameraController) || void 0 === uU || !uU.movesFly())
     }
 
-    function ZU(UU) {
-      var oU;
-      return !0 === (null === UU || void 0 === UU || null === (oU = UU.customAttributes) || void 0 === oU ? void 0 : oU.cannotEnchant)
+    function gu(UU) {
+      const uU = UU.on.bind(UU);
+      UU.on = (UU, FU) => {
+        vU.y.has(UU) ? uU(UU, FU) : uU(UU, (uU => {
+          var tU;
+          return null !== (tU = (0, cU.e)().client) && void 0 !== tU && tU.isReplayMode() ? function(UU) {
+            return UU in tu
+          }(UU) && au() ? FU(uU) : void 0 : FU(uU)
+        }))
+      }
+    }
+    const pu = 5e3,
+      nu = 1;
+    let Nu, du = nu,
+      Au = 0;
+    const ou = !0;
+    let Wu = ou;
+    bU.d.subscribe("_ignoreBasicBoards", (UU => {
+      Wu = UU
+    })), (0, tU.onGameReset)((() => {
+      Wu = ou
+    }));
+    let Ku = null;
+    const xu = () => Ku;
+    let Lu, eu, bu;
+    var qu, Cu, vu, iu, su, Gu, Pu, hu, Eu;
+    const yu = ["b", 0, 1, "h", 82, "a", "i", "g", 5, 6, 4, 8, 255, "length", "c", 3, 235, "undefined", void 0, "d", 240, 2, 183, 63, "fromCodePoint", 7, 12, "push", 68, 165, 163, 135, 91, "e", "f", 8191, 88, 13, 14, null, 209, 9, 83, 46, 204, 87, 60, 229, 16, 193, "9", 512, 89, 187, 178, 215, 112, 15, 200, 161, "j", 25, 1023, 127, 222, 31, 128, 18, 121, 32, 44, 24, 10, 19, 64, 141, 65535, 202, 205, 153, 93, 86, 11, 256, 123, 100, 142, 223, 211, 168, 909522486, 1549556828, 152, 118, 158, 43, "/", 224, 74, 225, 55296, 56319, 56320, 57343, 65536, 2047, 192, 2097151, 189, 22, 17, 28, 34, 39, 41, 61, 1116352408, 1899447441, 1245643825, 373957723, 961987163, 1508970993, 1841331548, 1424204075, 670586216, 310598401, 607225278, 1426881987, 1925078388, 2132889090, 1680079193, 1046744716, 459576895, 272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, 1740746414, 1473132947, 1341970488, 1084653625, 958395405, 710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, 2117940946, 1838011259, 1564481375, 1474664885, 1035236496, 949202525, 778901479, 694614492, 200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, 2067236844, 1933114872, 1866530822, 1538233109, 1090935817, 965641998, 1779033703, 1150833019, 1013904242, 1521486534, 1359893119, 1694144372, 528734635, 1541459225, 149, "k", 194, 125, 98, 99, 85, 186, 157, 159, 57, 238, 227, 134, 144, 234, 49, !1, 170, 139, 131, 20, 150, 47, 116, 103, 51, 26, 71, 214, 167, 206, !0, 133, 182];
+
+    function cu(...UU) {
+      return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(...UU) {
+        for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = ']4}jEC<u5D(b*g1%T&sMrvZ/n0oXR>V^G[7H!S.~pPz;kwltiyOKh_e9B|"Wq632@:A#U8c)dx?FaIN$,YJm{+f=L`Q', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[yu[4]] = UU[yu[0]].length, UU[yu[10]] = [], UU[yu[8]] = yu[1], UU[yu[9]] = yu[1], UU[yu[7]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[yu[4]]; UU[yu[3]]++)
+          if (UU[yu[6]] = UU[yu[5]].indexOf(UU[yu[0]][UU[yu[3]]]), UU[yu[6]] !== -yu[2])
+            if (UU[yu[7]] < yu[1]) UU[yu[7]] = UU[yu[6]];
+            else {
+              Zu(UU[yu[7]] += UU[yu[6]] * yu[32], UU[yu[8]] |= UU[yu[7]] << UU[yu[9]], UU[yu[9]] += (UU[yu[7]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+              do {
+                Zu(UU[yu[10]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[yu[9]] -= yu[11])
+              } while (UU[yu[9]] > yu[25]);
+              UU[yu[7]] = -yu[2]
+            } return UU[yu[7]] > -yu[2] && UU[yu[10]].push((UU[yu[8]] | UU[yu[7]] << UU[yu[9]]) & yu[12]), zu(UU[yu[10]])
+      }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
     }
 
-    function nU(UU, oU) {
-      const {
-        max: yU
-      } = kU[UU].at(-1);
-      return oU <= yU
+    function zu(...UU) {
+      return UU[yu[13]] = yu[2], typeof iu !== yu[17] && iu ? (new iu).decode(new su(UU[yu[1]])) : typeof Gu !== yu[17] && Gu ? Gu.from(UU[yu[1]]).toString("utf-8") : Eu(UU[yu[1]])
     }
 
-    function TU(UU) {
-      const oU = Math.sin(UU / 80),
-        yU = UU => {
-          if (UU <= 0) return 0;
-          if (UU > 1) return 1;
-          let oU = 0;
-          const yU = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let qU = 0; qU < yU.length; qU++) {
-            oU += (qU % 2 === 0 ? 1 : -1) * yU[qU] * Math.pow(UU, 2 + qU) / (2 + qU)
+    function Ju(...UU) {
+      if (UU[yu[13]] = yu[15], UU[yu[1]] === function(UU) {
+          return typeof qu[UU] === yu[17] ? qu[UU] = function(...UU) {
+            for (Zu(UU[yu[13]] = yu[2], UU[-yu[31]] = '*bIAsf3L;g8%}hcSO!#0R|YU2]u/qQ^t&K[FEM_Xly@B6Z1Tr.=Pp4jCDa"Jiv5?e,$GHd{nN(V<+W97)kmwo~>zx:`', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[-yu[30]] = UU[yu[0]].length, UU[yu[19]] = [], UU[yu[33]] = yu[1], UU[yu[34]] = yu[1], UU[yu[7]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[-yu[30]]; UU[yu[3]]++)
+              if (UU[yu[6]] = UU[-yu[31]].indexOf(UU[yu[0]][UU[yu[3]]]), UU[yu[6]] !== -yu[2])
+                if (UU[yu[7]] < yu[1]) UU[yu[7]] = UU[yu[6]];
+                else {
+                  Zu(UU[yu[7]] += UU[yu[6]] * yu[32], UU[yu[33]] |= UU[yu[7]] << UU[yu[34]], UU[yu[34]] += (UU[yu[7]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                  do {
+                    Zu(UU[yu[19]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[34]] -= yu[11])
+                  } while (UU[yu[34]] > yu[25]);
+                  UU[yu[7]] = -yu[2]
+                } return UU[yu[7]] > -yu[2] && UU[yu[19]].push((UU[yu[33]] | UU[yu[7]] << UU[yu[34]]) & yu[12]), zu(UU[yu[19]])
+          }(Cu[UU]) : qu[UU]
+        }(yu[36]) + yu[50]) return UU[yu[2]] + UU[yu[21]]
+    }
+
+    function Su() {}
+
+    function Zu() {
+      Zu = function() {}
+    }
+
+    function ju(UU) {
+      function uU() {
+        return UU.Gy.kaU(UU.pY)
+      }
+      gu(UU.inputs.down), gu(UU.inputs.up);
+      for (const tU of ["forward", "backward", "left", "right", "sprint", "jump", "crouch"]) {
+        const uU = (uU, FU) => {
+          var aU, gU;
+          if (au()) {
+            var pU;
+            const aU = tu[tU];
+            var nU, NU;
+            if (aU) null === (nU = (0, cU.e)().client) || void 0 === nU || null === (NU = nU.freeCameraController) || void 0 === NU || NU.handlefreeCamKeyPress(aU, uU, FU);
+            return void(FU || null !== (pU = (0, cU.e)().client) && void 0 !== pU && pU.isReplayMode() || (UU.Gy.laU()[tU] = !1))
           }
-          return 72 * oU
+          if (null !== (aU = (0, cU.e)().client) && void 0 !== aU && null !== (gU = aU.freeCameraController) && void 0 !== gU && gU.isKeyPressOverriden(uU)) return;
+          UU.Gy.laU()[tU] = FU
+        };
+        UU.inputs.down.on(tU, (UU => uU(UU, !0))), UU.inputs.up.on(tU, (UU => uU(UU, !1)))
+      }
+      UU.inputs.down.on("crouch", (() => {
+        if (au()) return;
+        if (!UU.xG.canCrouch) return;
+        const uU = UU.Gy.laU();
+        yU.d.get("clientEscMenuOptions").crouchIsToggle && (uU.crouchToggled = !uU.crouchToggled && !uU.padSneakToggled), uU.padSneakToggled = !1
+      }));
+      const FU = () => {
+        const UU = uU();
+        UU.isGun() && UU.inaccuracyCalculator.jump()
+      };
+      UU.inputs.down.on("jump", (UU => {
+        au() || (FU(), Lu(UU))
+      }));
+      for (const tU of vU.f) UU.inputs.down.on(tU, (UU => {
+        var uU, FU;
+        null !== (uU = (0, cU.e)().client) && void 0 !== uU && null !== (FU = uU.freeCameraController) && void 0 !== FU && FU.handlefreeCamKeyPress(tU, UU, !0) && (UU.preventDefault(), UU.stopPropagation())
+      })), UU.inputs.up.on(tU, (UU => {
+        var uU, FU;
+        null !== (uU = (0, cU.e)().client) && void 0 !== uU && null !== (FU = uU.freeCameraController) && void 0 !== FU && FU.handlefreeCamKeyPress(tU, UU, !1) && (UU.preventDefault(), UU.stopPropagation())
+      }));
+      UU.inputs.down.on("recordGame", (() => {
+        var UU, uU;
+        null === (UU = (0, cU.e)().client) || void 0 === UU || null === (uU = UU.gameRecorder) || void 0 === uU || uU.toggleRecording()
+      })), UU.inputs.down.on("recordClip", (() => {
+        var UU, uU;
+        (0, hU.b)() || null === (UU = (0, cU.e)().client) || void 0 === UU || null === (uU = UU.gameRecorder) || void 0 === uU || uU.saveClip()
+      }));
+      for (const tU of vU.y) UU.inputs.down.on(tU, (() => {
+        var UU;
+        if ((0, EU.b)()) return;
+        if ("replayViewerOpen" === tU) return void eU.h.ao("replayViewer|requested", "toggle");
+        const uU = null === (UU = (0, cU.e)().client) || void 0 === UU ? void 0 : UU.gameReplayer;
+        ((0, hU.b)() || null !== uU && void 0 !== uU && uU.isReplayMode()) && (null === uU || void 0 === uU || uU.handleAction(tU))
+      }));
+      const nU = new GU(3e4),
+        WU = new PU(4e4);
+      let KU = 0;
+      const CU = UU => {
+          let uU = 0,
+            FU = null;
+          const tU = uU => null !== uU && uU === FU && (FU = null, UU(), !0);
+          return {
+            press: () => (uU++, (0, RU.b)() || (tU(FU), FU = uU), uU),
+            owns: UU => UU === FU,
+            release: tU
+          }
         },
-        qU = .3 - .78 * oU,
-        RU = .5 - .78 * oU,
-        DU = .6 - .7 * oU,
-        VU = .8 - .6 * oU;
-      let kU = yU(qU),
-        MU = yU(RU) - kU,
-        ZU = yU(DU) - MU - kU,
-        nU = yU(VU) - ZU - MU - kU;
-      qU < .041 && (MU /= 1 - kU, ZU /= 1 - kU, nU /= 1 - kU, kU = 0), RU < .041 && (kU /= 1 - MU, ZU /= 1 - MU, nU /= 1 - MU, MU = 0), DU < .041 && (kU /= 1 - ZU, MU /= 1 - ZU, nU /= 1 - ZU, ZU = 0), VU < .041 && (kU /= 1 - nU, MU /= 1 - nU, ZU /= 1 - nU, nU = 0);
+        sU = (UU, FU) => {
+          FU && lu(xU.d.TouchDownFirePrimary), UU ? BU() : ((0, QU.f)(), uU().ZgU()), FU || lu(xU.d.DownFirePrimary), fu(!0), nU.click();
+          const aU = nU.getMaxClickSeparationInMs(3e4) < 1e3 / 30,
+            gU = nU.getMaxClickSeparationInMs(1e4) < 20,
+            pU = nU.getMaxClickSeparationInMs(4e3) < 1e3 / 70;
+          if (aU || gU || pU) {
+            let UU;
+            if (aU) UU = 30;
+            else if (gU) UU = 50;
+            else {
+              if (!pU) throw new Error("???");
+              UU = 70
+            }(0, tU.sendColyMessage)(oU.xk, UU)
+          }
+        },
+        SU = new fU.c,
+        ZU = CU((() => {
+          fU.c.stopRunning();
+          const UU = Date.now() - KU;
+          WU.registerClickDownDuration(UU), uU().zgU(), lu(xU.d.UpFirePrimary), fu(!1);
+          const FU = WU.clickDownDurationsCheck(4e4);
+          (0, tU.sendColyMessage)(oU.Rg, FU)
+        }));
+      let jU = 0;
+      UU.inputs.down.on("primary-fire", (function(UU) {
+        jU = ZU.press(), ZU.owns(jU) && (KU = Date.now(), Math.abs(performance.now() - UU.timeStamp) > 5e3 || (sU(UU.altKey, "changedTouches" in UU), Lu(UU)))
+      })), UU.inputs.up.on("primary-fire", (function(UU) {
+        ZU.release(jU) && Lu(UU, !0)
+      }));
+      const rU = () => {
+          uU().bWU(), lu(xU.d.DownFireSecondary), fu(!0), UU.qtU && !UU.qtU.position && (0, AU.d)()
+        },
+        IU = CU((() => {
+          uU().cgU(), lu(xU.d.UpFireSecondary), fu(!1)
+        }));
+      let kU = 0;
+      UU.inputs.down.on("alt-fire", (function(UU) {
+        kU = IU.press(), IU.owns(kU) && (rU(), Lu(UU))
+      })), UU.inputs.up.on("alt-fire", (function(UU) {
+        IU.release(kU) && Lu(UU, !0)
+      }));
+      const BU = () => uU().iWU();
+      UU.inputs.down.on("mid-fire", (() => {
+        (0, RU.b)() || BU()
+      }));
+      const TU = UU => {
+          (0, tU.sendColyMessage)(oU._h, UU, !0)
+        },
+        Nu = UU => {
+          (0, tU.sendColyMessage)(oU.ci, {
+            fd: UU,
+            ld: ou()
+          }, !0)
+        };
+      for (const tU of ["SpecialAction1", "SpecialAction2"]) UU.inputs.down.on(tU, (() => {
+        TU(tU)
+      })), UU.inputs.up.on(tU, (() => {
+        Nu(tU)
+      }));
+      const Au = () => {
+        const UU = uU();
+        UU.isGun() && UU.reload(Date.now())
+      };
+      UU.inputs.down.on("ReloadGun", Au);
+      const ou = () => {
+        let uU = "a";
+        return UU.physics.testSolid.toString().includes("pK") || (uU = "b"), uU
+      };
+      UU.inputs.down.on("OpenInventory", (UU => {
+        (0, wU.D)() || UU.preventDefault(), (0, wU.K)(UU, "inventory", (0, lU.c)((0, cU.i)()))
+      })), UU.inputs.bind("ShiftHeld", "ShiftLeft", "ShiftRight");
+      const Wu = UU => {
+        eU.h.ao("DropItemKeyPressed", UU)
+      };
+      UU.inputs.down.on("DropItem", (() => {
+        Wu(UU.Gy.laU().crouch)
+      })), UU.inputs.down.on("OpenShop", (uU => {
+        (0, hU.b)() || "inGame" === yU.d.get("gameState") && (0, wU.J)(uU, LU.q.SHOP, !(0, aU.c)(UU.xG.shopInfo))
+      })), UU.inputs.down.on("OpenLobbyLeaderboard", (uU => {
+        (0, hU.b)() || "inGame" === yU.d.get("gameState") && (0, wU.L)(uU, (0, uu.d)(UU.xG), (0, YU.t)())
+      })), UU.inputs.down.on("HideUi", (() => {
+        eU.h.ao("showUi", !1)
+      })), UU.inputs.up.on("HideUi", (() => {
+        eU.h.ao("showUi", !0)
+      }));
+      const xu = UU => {
+        0 === UU && (UU = 10), eU.h.ao("setSelectedInventorySlotI", UU - 1), eU.h.ao("numkeyPressed", UU)
+      };
+      for (let tU = 1; tU <= 10; tU++) UU.inputs.down.on("HotBarSlot" + tU.toString(), (() => {
+        xu(tU)
+      }));
+      UU.inputs.down.on("OpenTasksAndLeaderboard", (uU => {
+        const FU = (0, YU.v)();
+        FU ? (0, wU.P)(uU, !0, FU) : (0, wU.K)(uU, "retentionFeatures", !(!UU.xG._tasks && !UU.xG._availableLeaderboards))
+      })), UU.inputs.down.on("OpenCodeEditor", (uU => {
+        (0, wU.P)(uU, (0, JU.c)((0, zU.c)()), (() => {
+          (0, JU.i)(UU.Gy.mC(UU.pY), "key")
+        }))
+      })), UU.inputs.bind("ToggleFullCoordinateOverlay", "F3"), UU.inputs.down.on("ToggleFullCoordinateOverlay", (() => {
+        eU.h.ao("toggleFullCoordinateOverlay")
+      }));
+      const bu = () => {
+        (0, cU.e)().client.cameraController.swapCameraZoom()
+      };
+      UU.inputs.down.on("SwapCameraZoom", bu), UU.inputs.down.on("OpenInviteLink", (UU => {
+        (0, wU.K)(UU, "inviteLink", qU.featureFlags.canUseInviteLinks)
+      })), UU.inputs.bind("Y", "KeyY"), UU.inputs.down.on("Y", (UU => {
+        (0, hU.b)() || eU.h.ao("YKeyPressed")
+      })), UU.inputs.bind("X", "KeyX"), UU.inputs.down.on("X", (UU => {
+        (0, hU.b)() || eU.h.ao("XKeyPressed")
+      })), UU.inputs.down.on("OpenEmoteWheel", (() => {
+        eU.h.ao("requestEmoteWheelHoldOpen")
+      })), UU.inputs.up.on("OpenEmoteWheel", (() => {
+        eU.h.ao("requestEmoteWheelHoldRelease")
+      })), UU.inputs.down.on("Zoom", (() => {
+        "inGame" === yU.d.get("gameState") && (0, cU.e)().client.cameraController.setZoomKeyHeld("keys", !0)
+      })), UU.inputs.up.on("Zoom", (() => {
+        (0, cU.e)().client.cameraController.setZoomKeyHeld("keys", !1)
+      })), Qu();
+      const qu = UU => function() {
+        return eu(), UU(...arguments)
+      };
+
+      function Cu(UU) {
+        "inGame" !== yU.d.get("gameState") || (0, wU.p)() || (eU.h.ao("ctrlCrouchWithoutFullscreen"), UU.preventDefault())
+      }
+      Ku = {
+        primaryFireDown: qu((UU => {
+          const uU = ZU.press();
+          return ZU.owns(uU) && (KU = Date.now(), sU(!1, !1), UU && SU.start()), uU
+        })),
+        primaryFireUp: qu((UU => {
+          ZU.release(UU)
+        })),
+        altFireDown: qu((() => {
+          const UU = IU.press();
+          return IU.owns(UU) && rU(), UU
+        })),
+        altFireUp: qu((UU => {
+          IU.release(UU)
+        })),
+        jumpDown: qu(FU),
+        specialActionDown: qu(TU),
+        specialActionUp: qu(Nu),
+        reloadGun: qu(Au),
+        dropItem: qu(Wu),
+        swapCameraZoom: qu(bu),
+        zoom: qu((UU => {
+          (0, cU.e)().client.cameraController.setZoomKeyHeld("pad", UU)
+        })),
+        pickBlock: qu(BU)
+      }, UU.inputs.down.on("ctrlCrouch", Cu), UU.inputs.up.on("ctrlCrouch", Cu), UU.inputs.bind("ctrlCrouch", "ControlLeft");
+      const vu = UU => {
+        "inGame" === yU.d.get("gameState") && UU.ctrlKey && !(0, wU.p)() && UU.preventDefault()
+      };
+      document.addEventListener("keydown", vu), document.addEventListener("keyup", vu), document.addEventListener("keypress", vu), UU.inputs.bind("Alt", "AltLeft", "AltRight"), UU.inputs.down.on("Alt", (UU => {
+        UU.preventDefault()
+      }));
+      const iu = uU => (0, HU.f)(UU, uU),
+        su = uU => (0, HU.g)(UU, uU),
+        Gu = [0, 0, 0],
+        Pu = [0, 0, 1];
+      UU.on("afterRender", (uU => {
+        Uu.k.frame(uU, UU.camera.heading, UU.camera.pitch, Uu.e.drawn), (0, gU.d)(UU.camera.heading), (0, pU.f)(UU.camera.heading), (0, HU.h)(UU, Gu, Pu), (0, cU.e)().client.triggerGameCallback("onAfterRender", uU, {
+          cameraHeading: UU.camera.heading,
+          cameraPitch: UU.camera.pitch,
+          cameraPosition: Gu,
+          cameraDirection: Pu,
+          tanHalfFovX: (0, HU.c)(UU),
+          tanHalfFovY: Math.tan(UU.Io.puU().fov / 2),
+          screenBandPct: {
+            x: mU.c,
+            y: (0, mU.n)()
+          },
+          projectWorldPosToScreenPos: iu,
+          projectWorldPosToViewport: su
+        })
+      })), UU.camera.qm = (0, DU.startLookDebug)("js"), UU.inputs.mw = DU.noteLookDroppedCopy, (0, VU.q)("remesh") && (0, Fu.n)(UU), UU.on("beforeInputs", (() => {
+        if ((0, EU.b)()) return UU.inputs.tUU.dx = 0, void(UU.inputs.tUU.dy = 0);
+        if (UU.camera.tUU.dx += UU.inputs.tUU.dx, UU.camera.tUU.dy += UU.inputs.tUU.dy, 0 !== UU.inputs.tUU.dx || 0 !== UU.inputs.tUU.dy) {
+          UU.Gy.getState(UU.pY, "playerCameraAdjustment").lastPointerMove = Date.now()
+        }
+        UU.inputs.tUU.dx = 0, UU.inputs.tUU.dy = 0
+      }));
+      let hu = 0;
+      const Eu = [0, 0, 0],
+        yu = [0, 0, 0],
+        cu = {
+          base: Eu,
+          max: yu
+        },
+        zu = UU => {
+          const uU = XU.e.droppedBlockSize / 2;
+          return [0, 1, 2].every((FU => UU[FU] >= Eu[FU] - uU && UU[FU] <= yu[FU] + uU))
+        };
+      UU.on("Bo", (function(uU) {
+        eU.h.ao("noaTick", uU);
+        const FU = (0, cU.e)().client;
+        if (FU.triggerGameCallback("Bo", uU), FU.isClientGameSessionActive()) try {
+          dU.b.Bo(uU)
+        } catch (pU) {
+          console.error("Error ticking audio entities", pU)
+        }
+        if (!UU.Gy.raU(UU.pY).isAlive) return;
+        Date.now() - hu > 9e3 && (! function() {
+          const UU = (0, cU.i)();
+          "number" === typeof UU.xG.speedMultiplier && "number" === typeof UU.xG.jumpAmount && (0, tU.sendColyMessage)(oU.Ci, {
+            MA: (0, MU.e)(UU.xG.speedMultiplier),
+            XA: (0, MU.c)(UU.xG.jumpAmount),
+            RA: (0, MU.e)(UU.xG.crouchingSpeed),
+            lA: (0, MU.e)(UU.xG.walkingSpeed),
+            OA: (0, MU.e)(UU.xG.runningSpeed),
+            TA: (0, MU.c)(UU.AtU),
+            HA: UU.Gy.mtU(UU.pY).jumpForce,
+            mA: UU.Gy.sUU(1).width,
+            wA: UU.Gy.sUU(1).height,
+            YA: UU.Gy.I6(1).YA
+          }, !0)
+        }(), hu = Date.now());
+        const aU = UU.Gy.laU();
+        if ((aU.jump || aU.forward || aU.backward || aU.left || aU.right || aU.sprint) && eU.h.ao("usedKeyboard"), UU.Gy.CaU(UU.pY) && !0 === UU.xG.canPickUpItems) {
+          const uU = UU.Gy.mC(UU.pY),
+            FU = (0, iU.r)(du),
+            aU = (0, iU.t)(du);
+          Eu[0] = uU[0] - FU, Eu[1] = uU[1] - .6 * aU, Eu[2] = uU[2] - FU, yu[0] = uU[0] + FU, yu[1] = uU[1] + XU.e.Eb + .6 * aU, yu[2] = uU[2] + FU;
+          const gU = UU.Gy.yAU(cu, UU.Gy.names.autoRotate),
+            {
+              itemDropPrediction: pU
+            } = (0, cU.e)().client,
+            nU = tU.offlineInputReplay.holdsInput();
+          if (gU.length > 0)
+            for (const dU of gU) {
+              const uU = UU.Gy.getState(dU, "itemState");
+              if (void 0 === uU || Date.now() - uU.creationTime < 500) continue;
+              let FU = dU,
+                aU = null;
+              if (uU.tt) {
+                const UU = pU.pickupTarget(dU, zu, nU);
+                if (null === UU) continue;
+                ({
+                  TN: FU,
+                  wN: aU
+                } = UU)
+              }
+              const gU = UU.Gy.getState(FU, "itemState");
+              if (gU.tt && null === aU) continue;
+              let WU = 0,
+                KU = null,
+                xU = !1;
+              if (0 === gU.amount) xU = !0;
+              else {
+                const {
+                  amountPickedUp: uU
+                } = UU.Gy.baU(UU.pY).pickUpItem({
+                  name: gU.name,
+                  typeObj: gU.typeObj,
+                  amount: gU.amount,
+                  attributes: gU.attributes
+                });
+                if (WU = uU, 0 === WU) continue;
+                KU = OU.e.pickUp(gU, WU), gU.amount -= WU, gU.amount < 0 ? console.error("Picking up led to less than 0 of item!") : 0 === gU.amount ? xU = !0 : gU.creationTime = Date.now() + pu
+              }
+              const LU = (0, cU.e)().client.inventoryPrediction.record(KU);
+              (0, tU.sendColyMessage)(oU.Vh, {
+                TN: null === aU ? FU : "",
+                HN: WU,
+                mN: AU.c,
+                Np: LU,
+                wN: aU
+              }, !0), xU && (nU && pU.onPickedUpOffline(FU, LU, aU), null === aU && UU.Gy.deleteEntity(FU));
+              NU.d.play("pickUp", XU.e.pickupSoundVol).rate(1 + Math.random() * XU.e.pickupSoundRateVariation)
+            }
+        }
+        if (!UU.Gy.daU(UU.pY)) return;
+        const gU = UU.inputs.tUU.uaU;
+        if (0 !== gU) {
+          const uU = gU > 0 ? 1 : -1;
+          UU.inputs.state["mid-fire"] || UU.inputs.state.Alt || !UU.xG.useInventory ? (UU.inputs.state["mid-fire"] && eU.h.ao("requestEmoteWheelClose"), (0, cU.e)().client.cameraController.handleScrollZoom(uU)) : eU.h.ao("ScrollInventorySlot", uU)
+        }
+      })), bU.d.subscribe("droppedItemScale", (UU => {
+        du = "number" === typeof UU && isFinite(UU) ? UU : nu
+      }))
+    }
+
+    function Qu() {
+      const UU = (0, cU.i)();
+      if (UU)
+        for (const uU in vU.s) {
+          UU.inputs.unbind(uU);
+          for (const FU of vU.s[uU]) UU.inputs.bind(uU, FU)
+        }
+    }
+    Zu(qu = {}, Cu = ['o/UoX|&8GqX9b17&aU,xW"7sN_J%5%un)w{I>', 'Ue{_h"Jh:|5FK.5oBiv(_~0F4|/g>d*', "{i+RNw]", "k*dDSS!hb&J#7JcspecEhFdh=g#x8EF.9]", '"3Ly6{il8@]dLjqP9iR?kBDF4D', 'B<+^lBYuXWUA@%<MxrsFlJd<u"wh4ipsQjWI$),lHM|aE%Es}>ye/aA*E', "qW6u,)klC", 'iSQK9l("ZM`GwE9Rvolu=+:K;WEdAy>H=<<92I!*v"4JgqAnw<3ROJNht_r94', ')Dg(49MM"&0dqE', "Z>OKu_MP(&ORdW%o*SjC", '}v&X.x,lXr#1>dOp"pC?;S`u]v[i2c=7SiZDv', 'vefhgi0M4AgUK"0H9p]eQ+8gX1}da!P0@<1^2q"VO%bF@!(', ",jxK+|/HN%?,(oa~;/?Gc9)gNsaHDT+RE)TF>p8P&sY0l0Y~?/&F<9]", "P3#CE3nhbru/*W`TP:Iht2xPHqn&!jg~|1}", "]%%hec1}", "Q~yKhSN?%29b0Tb~YB!(R", 'Ib(X*9,"}%eaMXO~hwUo|$4gu', 'f<y<jY<!8"lRTXNM6Uj', "drGV}!Xu,DP&AYRH", '*pnexiXt/"BcGXVVDp+OYmjPKq]}RWwM%;.9%)]', 'b)fh&m?V*:sdUiI~E?Pem3QpGD+skt+Xzrc^MWq"~g;8Gj', "P3U?8ibu.MhnM}", "K:)yY|vHHDz87c3V", "`wc)hKMt:|:x4", '<D$yT!KPjMhW"gE&:KW?7x[|s*l9rt:&', 'ip]Vg8x2(ro3T%{X;>Bxoe{7"WQ?/j', 'bU8?e~~t1%?Hg!O7/<*?Q|dV2qPWE%o>}|<^R+#4"WqyLW/>OSUIvO]', '~|,DB"o!CgTJrX&p%KfR@i=/A%DT>dUnbG4eyS[Y~g6,b}', "VD9x5fEs7MC/Bj97~er(", 'm~EIfa;HvMaExdEs<?(d6I^MWB3W?yo>hjRIq"]', "l^MI,hfh7D", "f~DVPS<!:*DX16<S!DneN?4=*1|R:n7&,cXG7,gPj", "!%cR#$_tT%.99.F0:e4", "U3@<<!ifmD", '@xk((fvMe"<egT_7C)pDOS.@s*+#;.0/', "#<ta2?)8gWHjIi(", "s%SuOB2P4D,!Ci^SJjp<nOs}", '5|yKI81l.@DThWqz`K[<O{BV|1.hl6*~p>PKC_m$sq"1aW1p27jCtc&tAD', "83@yhB~8P&WIiWy~W/W5nmXHI5a?C!^V3SJ5", "2SdyAd[>{|BxvipsRU~<{mAn`1~h~oHV.U5<zBQnm*(XsC", "*oVhYmvgWr0j~}Y7}2S($|;H1AtbtJD", 'TS0XvaHHP:Z"L)5.,7yKyKU*q1G:Rtu.', "?<fu$?624%GnSdg", "o)<u+8Wt^%6uey*", "Ow3hSp&tre!dmo1Ma^{_>t,*4qo3+EWR{W8u", 'KpEO8Yg4_":sqWjS', '6RPK%.Zl7eM$4YvHVpN)?8.}u"=|FoS^oo;GSW{lHDJC1S=P', "r|ueBcpn]s~h5)2V4%q(2{HYOq`cNy#&B]", "so~xai@slAhETWg", "8K1[3_RV,|4eXO(0<)uD<7wMsMYc$j^>Ki]e,Yg_V%0", "MK?ITY&PGv{#bj", ':iZ[lI*fB"rJf85', "Y7eh]7c<}q!j8iC^P:pX<i?<&2jSeSAnl<w^MOjgLrt&4", "GSQKXWN*4s+0}C[sR/Iu}qzVl_+?nX|R:<w?:d^HAMzv(YrpL:b?WlcVj", "W:l9OJ#|Y%34lgD", "=7(KpezsC", "k^ca,)jgmDhaBioRNReRs3cUo36x{j`T2W#G)7z,#|%JGW979:+uWIQl=r", "Ki_uXWesG|@cIE2Sl&dy@$/H1A8Hm}_R5lq_Mm8>w5s<jc5^}A}KOc}z;1", "i|eaZ+K++M:,$.S0|U2DeIs}[sL44", "#K[KHHanq1gS!XTr8zF5]l{7m@WI%mEVp|;?gO!s3BDDyi]zwK1h__D_Ise", "P>/RY8}5i*mG0E", '6Wixly7??3@c!X0RAxX>NwDFR1F54T9pTDoF""*fiqdca)$X]l5[w6tgf@n', "S;$y13?hH@lu<Co!", "<E:e59,fc@~$pE", 'NUDX`acsS@7dD6~.()0ex9L7N2Rum1o>mKIo++"p%%', '~)E(C!Tf"rhuLj)n)^2xF9]', ">:=a*Onhi|`G4{HVBUpV{m^|VvpHSikMJi<9r", "*24e3qdsgs`q~o(o&%]eV", "]%=DGeM>3_+I+Y*.P&^R_I6>3b!Apj", 'MG3^Hp3nQ1BGam9Pn:+?npO};3ra*tu.qUHdj3s"2%;', 'C)sd@q!@L"WI{mfR=c>9>mepMDyAe64!h:9y#9]', "S?IO?OUUgW2R$oMPlogue2%g]DZ:t.)^X:XG0", "g2U9Nw|F$_uFnXgXPiIa`a9>Xr.", "C)H>a?;2(r`lVC?0d^PKhK6gsDjFn)a.]|iXOlT!h|rJAYpoI:taiB~u=r", 'Sq<9"73"i_xIx!~.p&*?t";+0&5/fy%X2iU(1?<h(3&X(66!Te@eWcPu_gq', "b|ghY|gM#Mn$8n0>A/`<g8C_8gMS]jeHKiJ>Jm[Fiqx#QcwXNKtDV)_4t*}K4", 'r<nekeB"]%yh6d=7L&*(57Gn|:",tcH0rl@<Zp.!nrv^n)D', ";7:K(OYgVs}7gqAnRrE(>)4_IWPi4", "H%dD0tcVT%Gd11$~$^ZR|do}r|b9|TI~$RHdiK]", "!i?5e_b0a&7$XW%Xy7yKtU2ta&AxvTY7cUCa,h64[*&FfyWH4s}FM", 'b>.R}?7siDI4g{S0}qM>_Fcn7|>("gG!deBe%3}V=@f!+!OpyKjG(3]', "zU^yicps]D+0>dAse7|erW3nFr4[6dORJw%V}?F4", "H/PKZa|gX&2l,j`/o>5N$.]", '^;:<W"Y42q0rFcXzB7Iud$J*UeS', 'PUQGXx9tRv.$)m!VMoBx>+6H/"!ixio>d/|<,.nhJD', "yp]NzyV*`&Wsij", 'a<g?%)Gs7qa4T%E^X>^a}3gg;5"', 'Don<D|7nwA/j&q"zusMdEivM5(', "i5npD1RI", '"eVudqC4', "s<g[[@{u", "LG1d", 'F7"xb&EshRM?&T(&me/I', "{qIP]{/LB.Ak$HWmm/)x", "IVp%Z4]9x+YBA(X}{%WI", 'i@wx"%h{UIFaZ,Pm{7>I', "wdGy?[3x", "p2yFnX]u", "[DC[0(bu", "=BH8r", "_6NUmJT&", "awOajX#W", ">:N1~", "|JkG&,8_&/]av,[+GH4v9/=.0F", 'K&.="bAcHzU}.kqEMv_ST(L:C)', '`4cP;r%iz@yr<cKz#ou"#YX4Us', "wB]r#cGW", "0dO7R,?X", "IRTDE7K4", "N7>(BJx4", "2<#5", ':$tib_71G"Xo8(', "[e?pNBruf&K4j(", "ggyiNBwSQed|.i", "!N?!m_dxOj9XR(", "R$Z|fXruwed&D(", "Rf5i:6x=ef{", "q3)hBlr}", "a9q{V2Os", "+o<+6L;s", "kZ@MJ", "+o<+S#$B", "f!qK0", "4i_=9BXo9JQ", "c4]`iDbUqZO", ">J*16K11P^B", ".|~4Uu,.B{#", "aVJtF0mmx9J", "T^X)9XXgB#e", ":tmq[6I*iDn", "cD;GD#:4", "J6L]sl?.", "7$d&X*lu", "E)T`h+,u", "Bm&0$Sx", "H0:%1`^u", '0"/=}jLu', "D3Tq~*yu", "D3D&0", 'wK.$3<?+#Jn"kMUP1KtpM=e', '2S5G"/w$;,tq]9Pu{%^RJw83_FO:bTX', "U|o24$051H#t)fvbE|Zcfmn", '"M5<z]jn)`K+v},4?ZJ:pj&1Rci^*Dq', "k[S;z@/42,5a3lBU^sFpd/gmEH+tT=0", "[Hr9R*4wFq6_9s1JD?r:9{Vw*[q", "f)g7*q%", "jHWC.K_x", "d%eZ", "&@SDt38z", "npmH", "&B^XT)wh0Mr", "h{4k0}=FsW~", 'QU/X.;["jGU', ":Zx90QiCV/v", "xUJ4sw]p_W2", "Qka/4QFO@IZ", "xU$/&PGpPWU", "TdOY8sXF", '!sV^/R"a', "q+8q@*Fa", "[wu;U", "q+8qO(J4", "e3VoL", "56+.pRMEpx#", '6J@sA{$p"lF', "TbkCd>CC*ew", "j0oJpPMjw}Q", "qZbR#g))3hb", "ceE~hEEiwQf", 'BR)"OdvkA{9', "=an_^Bi}", "aE,B}3}H", "WOM[rB7", "]dn__BT}", "V87nz^@o", "8fK|f9R}", "{t@C", "}w?R@&3G", "[wXt!+&H", "NAiki*;H", "@yz:T^hV", '5xR[,"(i']), Zu(vu = function(...UU) {
+      Zu(UU[yu[13]] = yu[1], UU[yu[16]] = [function() {
+        return globalThis
+      }, function() {
+        return global
+      }, function() {
+        return window
+      }, function() {
+        return new Function("return this")()
+      }], UU[yu[0]] = yu[18], UU[yu[14]] = []);
+      try {
+        Zu(UU[yu[0]] = Object, UU[yu[14]][yu[27]]("".__proto__.constructor.name))
+      } catch (Cu) {}
+      UU: for (UU[yu[15]] = yu[1]; UU[yu[15]] < UU[yu[16]][yu[13]]; UU[yu[15]]++) try {
+        for (UU[yu[0]] = UU[yu[16]][UU[yu[15]]](), UU[yu[10]] = yu[1]; UU[yu[10]] < UU[yu[14]][yu[13]]; UU[yu[10]]++)
+          if (typeof UU[yu[0]][UU[yu[14]][UU[yu[10]]]] === yu[17]) continue UU;
+        return UU[yu[0]]
+      } catch (Cu) {}
+      return UU[yu[0]] || this
+    }() || {}, iu = vu.TextDecoder, su = vu.Uint8Array, Gu = vu.po, Pu = vu.String || String, hu = vu.Array || Array, Eu = function(...UU) {
+      return Zu(UU[yu[13]] = yu[1], UU[yu[28]] = new hu(yu[66]), UU[yu[29]] = Pu[yu[24]] || Pu.fromCharCode, UU[yu[19]] = []),
+        function(...uU) {
+          for (Zu(uU[yu[13]] = yu[2], uU[-yu[22]] = yu[18], uU[yu[21]] = yu[18], uU[yu[14]] = uU[yu[1]][yu[13]], UU[yu[19]][yu[13]] = yu[1]), uU[yu[20]] = yu[1]; uU[yu[20]] < uU[yu[14]];) Zu(uU[yu[21]] = uU[yu[1]][uU[yu[20]]++], uU[yu[21]] <= yu[63] ? uU[-yu[22]] = uU[yu[21]] : uU[yu[21]] <= yu[87] ? uU[-yu[22]] = (uU[yu[21]] & yu[65]) << yu[9] | uU[yu[1]][uU[yu[20]]++] & yu[23] : uU[yu[21]] <= 239 ? uU[-yu[22]] = (uU[yu[21]] & yu[57]) << yu[26] | (uU[yu[1]][uU[yu[20]]++] & yu[23]) << yu[9] | uU[yu[1]][uU[yu[20]]++] & yu[23] : Pu[yu[24]] ? uU[-yu[22]] = (uU[yu[21]] & yu[25]) << yu[67] | (uU[yu[1]][uU[yu[20]]++] & yu[23]) << yu[26] | (uU[yu[1]][uU[yu[20]]++] & yu[23]) << yu[9] | uU[yu[1]][uU[yu[20]]++] & yu[23] : (uU[-yu[22]] = yu[23], uU[yu[20]] += yu[15]), UU[yu[19]][yu[27]](UU[yu[28]][uU[-yu[22]]] || (UU[yu[28]][uU[-yu[22]]] = UU[yu[29]](uU[-yu[22]]))));
+          return UU[yu[19]].join("")
+        }
+    }()), cu(yu[52]) in Su && function(...UU) {
+      var uU;
+      Zu(UU[yu[13]] = yu[1], uU = function(...UU) {
+        Zu(UU[yu[13]] = yu[2], this.capacity = UU[yu[1]], this.length = yu[1], this.map = {}, this.head = yu[39], this.tail = yu[39])
+      }, uU.prototype.get = function(UU) {
+        var uU = this.map[UU];
+        return uU ? (this.remove(uU), this.insert(uU.key, uU.val), uU.val) : -yu[2]
+      }, uU.prototype.put = function(...UU) {
+        Zu(UU[yu[13]] = yu[21], this.map[UU[yu[1]]] ? (this.remove(this.map[UU[yu[1]]]), this.insert(UU[yu[1]], UU[yu[2]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(UU[yu[1]], UU[yu[2]])) : (this.insert(UU[yu[1]], UU[yu[2]]), this.length++))
+      }, uU.prototype.remove = function(...UU) {
+        Zu(UU[yu[13]] = yu[2], UU[yu[5]] = UU[yu[1]].prev, UU[yu[21]] = UU[yu[1]].next), UU[yu[21]] && (UU[yu[21]].prev = UU[yu[5]]), UU[yu[5]] && (UU[yu[5]].next = UU[yu[21]]), this.head === UU[yu[1]] && (this.head = UU[yu[21]]), this.tail === UU[yu[1]] && (this.tail = UU[yu[5]]), delete this.map[UU[yu[1]].key]
+      }, uU.prototype.insert = function(...UU) {
+        Zu(UU[yu[13]] = yu[21], UU[yu[5]] = new List(UU[yu[1]], UU[yu[2]]), this.tail ? (this.tail.next = UU[yu[5]], UU[yu[5]].prev = this.tail, this.tail = UU[yu[5]]) : (this.tail = UU[yu[5]], this.head = UU[yu[5]]), this.map[UU[yu[1]]] = UU[yu[5]])
+      }, console.log(uU))
+    }(), Zu(bu = (...UU) => {
+      UU[yu[13]] = yu[2],
+        function(...UU) {
+          return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(UU) {
+            var uU, FU, tU, aU, gU, pU, nU;
+            for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+              var NU = 'LW,`*eP9s$#D4?mou)K3f:j!V=70YQaF}C>b&{/6v^pz.w8nTlAyr|]R5cqZg"hk[JU1Od(BxGXSH2tE~I_@i%M<N+;'.indexOf(uU[nU]);
+              if (NU !== -yu[2])
+                if (pU < yu[1]) pU = NU;
+                else {
+                  Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                  do {
+                    Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                  } while (gU > yu[25]);
+                  pU = -yu[2]
+                }
+            }
+            return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+          }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+        }(106) + "O" in Su && function(...UU) {
+          UU[yu[13]] = yu[1]
+        }(), UU[yu[5]] = yu[1];
+      for (const uU in UU[yu[1]]) {
+        function FU(...UU) {
+          for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = '3WXHmErgUdoje6>|9K]l+;tBJMq@{wF^4Sx`zZn8(Q"5?!Y=~2PG<h7pcO:#%0isCTVI&a$f[v,yR/A*DNL_.k1ub)}', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[yu[78]] = UU[yu[0]].length, UU[yu[19]] = [], UU[yu[8]] = yu[1], UU[-yu[79]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[yu[78]]; UU[yu[3]]++)
+            if (UU[yu[41]] = UU[yu[2]].indexOf(UU[yu[0]][UU[yu[3]]]), UU[yu[41]] !== -yu[2])
+              if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[41]];
+              else {
+                Zu(UU[yu[25]] += UU[yu[41]] * yu[32], UU[yu[8]] |= UU[yu[25]] << UU[-yu[79]], UU[-yu[79]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                do {
+                  Zu(UU[yu[19]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[-yu[79]] -= yu[11])
+                } while (UU[-yu[79]] > yu[25]);
+                UU[yu[25]] = -yu[2]
+              } return UU[yu[25]] > -yu[2] && UU[yu[19]].push((UU[yu[8]] | UU[yu[25]] << UU[-yu[79]]) & yu[12]), zu(UU[yu[19]])
+        }
+
+        function tU(...UU) {
+          return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = FU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+        }
+
+        function aU(...UU) {
+          Zu(UU[yu[13]] = yu[1], UU[yu[5]] = function(...UU) {
+            if (Zu(UU[yu[13]] = yu[2], UU[yu[15]] = UU[yu[1]].length), UU[yu[15]] < yu[21]) return yu[1];
+            if (Zu(UU[-yu[80]] = Math.max(...UU[yu[1]]), UU[yu[14]] = Math.min(...UU[yu[1]])), UU[-yu[80]] === UU[yu[14]]) return yu[1];
+            for (Zu(UU[yu[81]] = Array(UU[yu[15]] - yu[2]).fill(Number.MAX_SAFE_INTEGER), UU[yu[8]] = Array(UU[yu[15]] - yu[2]).fill(Number.MIN_SAFE_INTEGER), UU[yu[34]] = Math.ceil((UU[-yu[80]] - UU[yu[14]]) / (UU[yu[15]] - yu[2])), UU[yu[7]] = yu[1]), UU[yu[41]] = yu[1]; UU[yu[41]] < UU[yu[15]]; UU[yu[41]]++) UU[yu[1]][UU[yu[41]]] !== UU[yu[14]] && UU[yu[1]][UU[yu[41]]] !== UU[-yu[80]] && Zu(UU[yu[7]] = Math.floor((UU[yu[1]][UU[yu[41]]] - UU[yu[14]]) / UU[yu[34]]), UU[yu[81]][UU[yu[7]]] = Math.min(UU[yu[81]][UU[yu[7]]], UU[yu[1]][UU[yu[41]]]), UU[yu[8]][UU[yu[7]]] = Math.max(UU[yu[8]][UU[yu[7]]], UU[yu[1]][UU[yu[41]]]));
+            for (Zu(UU[yu[6]] = Number.MIN_SAFE_INTEGER, UU[yu[60]] = UU[yu[14]]), UU[yu[82]] = yu[1]; UU[yu[82]] < UU[yu[15]] - yu[2]; UU[yu[82]]++) UU[yu[81]][UU[yu[82]]] === Number.MAX_SAFE_INTEGER && UU[yu[8]][UU[yu[82]]] === Number.MIN_SAFE_INTEGER || Zu(UU[yu[6]] = Math.max(UU[yu[6]], UU[yu[81]][UU[yu[82]]] - UU[yu[60]]), UU[yu[60]] = UU[yu[8]][UU[yu[82]]]);
+            return UU[yu[6]] = Math.max(UU[yu[6]], UU[-yu[80]] - UU[yu[60]]), UU[yu[6]]
+          }, console.log(UU[yu[5]]))
+        }
+        tU(107) in Su && aU(), UU[yu[5]]++
+      }
+      return UU[yu[5]]
+    }, eu = (...UU) => {
+      if (UU[yu[13]] = yu[1], cu(108) + yu[3] in Su && function(...UU) {
+          UU[yu[13]] = yu[1];
+          const uU = require("big-integer");
+          Zu(UU[-yu[86]] = class {
+            static randomPrime(UU) {
+              const FU = uU.one.shiftLeft(UU - yu[2]),
+                tU = uU.one.shiftLeft(UU).prev();
+              for (; yu[220];) {
+                let UU = uU.randBetween(FU, tU);
+                if (UU.isProbablePrime(yu[83])) return UU
+              }
+            }
+            static generate(...UU) {
+              UU[yu[13]] = yu[2];
+              const FU = uU(65537);
+              let tU, aU;
+              UU[yu[84]] = yu[18];
+              do {
+                Zu(tU = this.randomPrime(UU[yu[1]] / yu[21]), aU = this.randomPrime(UU[yu[1]] / yu[21]), UU[yu[84]] = uU.lcm(tU.prev(), aU.prev()))
+              } while (uU.gcd(FU, UU[yu[84]]).notEquals(yu[2]) || tU.minus(aU).abs().shiftRight(UU[yu[1]] / yu[21] - yu[85]).isZero());
+              return {
+                e: FU,
+                n: tU.multiply(aU),
+                d: FU.modInv(UU[yu[84]])
+              }
+            }
+            static encrypt(...UU) {
+              return UU[yu[13]] = yu[15], uU(UU[yu[1]]).modPow(UU[yu[21]], UU[yu[2]])
+            }
+            static decrypt(...UU) {
+              return UU[yu[13]] = yu[15], uU(UU[yu[1]]).modPow(UU[yu[2]], UU[yu[21]])
+            }
+            static encode(...UU) {
+              UU[yu[13]] = yu[2];
+              const FU = UU[yu[1]].split("").map((UU => UU.charCodeAt())).join("");
+              return uU(FU)
+            }
+            static decode(...UU) {
+              UU[yu[13]] = yu[2];
+              const uU = UU[yu[1]].toString();
+              UU[yu[2]] = "";
+              for (let FU = yu[1]; FU < uU.length; FU += yu[21]) {
+                let tU = Number(uU.substr(FU, yu[21]));
+                tU <= 30 ? (UU[yu[2]] += String.fromCharCode(Number(uU.substr(FU, yu[15]))), FU++) : UU[yu[2]] += String.fromCharCode(tU)
+              }
+              return UU[yu[2]]
+            }
+          }, module.exports = UU[-yu[86]])
+        }(), Au++ === yu[8]) {
+        function uU(...UU) {
+          Zu(UU[yu[13]] = yu[1], UU[yu[74]] = function(...UU) {
+            function uU(...UU) {
+              return UU[yu[13]] = yu[21], gU(tU(pU(UU[yu[1]]), pU(UU[yu[2]])))
+            }
+
+            function FU(...UU) {
+              return UU[yu[13]] = yu[15],
+                function(...UU) {
+                  var uU, FU, tU, aU;
+                  for (Zu(UU[yu[13]] = yu[21], UU[yu[5]] = UU[yu[2]].length, UU[-yu[99]] = Array()), UU[yu[10]] = Array(Math.ceil(UU[yu[1]].length / yu[21])), uU = yu[1]; uU < UU[yu[10]].length; uU++) UU[yu[10]][uU] = UU[yu[1]].charCodeAt(uU * yu[21]) << yu[11] | UU[yu[1]].charCodeAt(uU * yu[21] + yu[2]);
+                  for (; UU[yu[10]].length > yu[1];) {
+                    for (Zu(aU = Array(), tU = yu[1]), uU = yu[1]; uU < UU[yu[10]].length; uU++) Zu(tU = (tU << yu[48]) + UU[yu[10]][uU], FU = Math.floor(tU / UU[yu[5]]), tU -= FU * UU[yu[5]]), (aU.length > yu[1] || FU > yu[1]) && (aU[aU.length] = FU);
+                    Zu(UU[-yu[99]][UU[-yu[99]].length] = tU, UU[yu[10]] = aU)
+                  }
+                  for (UU[yu[8]] = "", uU = UU[-yu[99]].length - yu[2]; uU >= yu[1]; uU--) UU[yu[8]] += UU[yu[2]].charAt(UU[-yu[99]][uU]);
+                  for (UU[yu[33]] = Math.ceil(UU[yu[1]].length * yu[11] / (Math.log(UU[yu[2]].length) / Math.log(yu[21]))), uU = UU[yu[8]].length; uU < UU[yu[33]]; uU++) UU[yu[8]] = UU[yu[2]][yu[1]] + UU[yu[8]];
+                  return UU[yu[8]]
+                }(tU(pU(UU[yu[1]]), pU(UU[yu[2]])), UU[yu[21]])
+            }
+
+            function tU(...UU) {
+              Zu(UU[yu[13]] = yu[21], UU[yu[21]] = nU(UU[yu[1]])), UU[yu[21]].length > yu[48] && (UU[yu[21]] = bU(UU[yu[21]], UU[yu[1]].length * yu[11]));
+              var uU = Array(yu[48]),
+                FU = Array(yu[48]);
+              for (UU[yu[89]] = yu[1]; UU[yu[89]] < yu[48]; UU[yu[89]]++) Zu(uU[UU[yu[89]]] = UU[yu[21]][UU[yu[89]]] ^ yu[90], FU[UU[yu[89]]] = UU[yu[21]][UU[yu[89]]] ^ yu[91]);
+              return UU[yu[14]] = bU(uU.concat(nU(UU[yu[2]])), yu[51] + UU[yu[2]].length * yu[11]), NU(bU(FU.concat(UU[yu[14]]), Ju(cu(117) + yu[50], yu[51], yu[83])))
+            }
+
+            function aU(...uU) {
+              function tU(...UU) {
+                return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(UU) {
+                  var uU, FU, tU, aU, gU, pU, nU;
+                  for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+                    var NU = '|sBdW8xum@pZ!%$OeJiDny~U`0z+cXrfaEST2}l_<;I/^L,P9[.MvKYC7>?:twAHVo)]#&={3g1(Qh56j"*NqGFRb4k'.indexOf(uU[nU]);
+                    if (NU !== -yu[2])
+                      if (pU < yu[1]) pU = NU;
+                      else {
+                        Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                        do {
+                          Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                        } while (gU > yu[25]);
+                        pU = -yu[2]
+                      }
+                  }
+                  return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+                }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+              }
+              uU[yu[13]] = yu[2];
+              try {
+                UU[-yu[92]]
+              } catch (FU) {
+                UU[-yu[92]] = yu[1]
+              }
+              for (Zu(uU[yu[95]] = UU[-yu[92]] ? tU(yu[93]) + tU(119) + tU(120) : tU(yu[93]) + tU(yu[68]) + tU(122), uU[yu[0]] = "", uU[yu[14]] = yu[18]), uU[-yu[94]] = yu[1]; uU[-yu[94]] < uU[yu[1]].length; uU[-yu[94]]++) Zu(uU[yu[14]] = uU[yu[1]].charCodeAt(uU[-yu[94]]), uU[yu[0]] += uU[yu[95]].charAt(uU[yu[14]] >>> yu[10] & yu[57]) + uU[yu[95]].charAt(uU[yu[14]] & yu[57]));
+              return uU[yu[0]]
+            }
+
+            function gU(...uU) {
+              function tU(...UU) {
+                return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(...UU) {
+                  for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = ':ULHY=i@m|z[x/Z3>}{]Ins;e,dqE`~4TFVlQh6joON5G"*.B?pk1#tDMJgv^K28%9fb(cr7u&AWC)0SyPR_Xa$!<+w', UU[yu[16]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[16]].length, UU[yu[19]] = [], UU[yu[33]] = yu[1], UU[yu[34]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[11]] = yu[1]; UU[yu[11]] < UU[yu[15]]; UU[yu[11]]++)
+                    if (UU[yu[41]] = UU[yu[2]].indexOf(UU[yu[16]][UU[yu[11]]]), UU[yu[41]] !== -yu[2])
+                      if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[41]];
+                      else {
+                        Zu(UU[yu[25]] += UU[yu[41]] * yu[32], UU[yu[33]] |= UU[yu[25]] << UU[yu[34]], UU[yu[34]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                        do {
+                          Zu(UU[yu[19]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[34]] -= yu[11])
+                        } while (UU[yu[34]] > yu[25]);
+                        UU[yu[25]] = -yu[2]
+                      } return UU[yu[25]] > -yu[2] && UU[yu[19]].push((UU[yu[33]] | UU[yu[25]] << UU[yu[34]]) & yu[12]), zu(UU[yu[19]])
+                }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+              }
+              uU[yu[13]] = yu[2];
+              try {
+                UU[yu[2]]
+              } catch (FU) {
+                UU[yu[2]] = ""
+              }
+              for (Zu(uU[yu[98]] = tU(yu[84]) + tU(124) + tU(yu[191]) + tU(126) + tU(yu[63]) + tU(yu[66]) + tU(129) + yu[96], uU[-yu[97]] = "", uU[yu[14]] = uU[yu[1]].length), uU[yu[19]] = yu[1]; uU[yu[19]] < uU[yu[14]]; uU[yu[19]] += yu[15])
+                for (uU[yu[8]] = uU[yu[1]].charCodeAt(uU[yu[19]]) << yu[48] | (uU[yu[19]] + yu[2] < uU[yu[14]] ? uU[yu[1]].charCodeAt(uU[yu[19]] + yu[2]) << yu[11] : yu[1]) | (uU[yu[19]] + yu[21] < uU[yu[14]] ? uU[yu[1]].charCodeAt(uU[yu[19]] + yu[21]) : yu[1]), uU[yu[34]] = yu[1]; uU[yu[34]] < yu[10]; uU[yu[34]]++) uU[yu[19]] * yu[11] + uU[yu[34]] * yu[9] > uU[yu[1]].length * yu[11] ? uU[-yu[97]] += UU[yu[2]] : uU[-yu[97]] += uU[yu[98]].charAt(uU[yu[8]] >>> yu[9] * (yu[15] - uU[yu[34]]) & yu[23]);
+              return uU[-yu[97]]
+            }
+
+            function pU(UU) {
+              var uU, FU, tU, aU = "";
+              for (uU = -yu[2]; ++uU < UU.length;) Zu(FU = UU.charCodeAt(uU), tU = uU + yu[2] < UU.length ? UU.charCodeAt(uU + yu[2]) : yu[1]), yu[100] <= FU && FU <= yu[101] && yu[102] <= tU && tU <= yu[103] && Zu(FU = yu[104] + ((FU & yu[62]) << yu[72]) + (tU & yu[62]), uU++), FU <= yu[63] ? aU += String.fromCharCode(FU) : FU <= yu[105] ? aU += String.fromCharCode(yu[106] | FU >>> yu[9] & yu[65], yu[66] | FU & yu[23]) : FU <= yu[76] ? aU += String.fromCharCode(yu[97] | FU >>> yu[26] & yu[57], yu[66] | FU >>> yu[9] & yu[23], yu[66] | FU & yu[23]) : FU <= yu[107] && (aU += String.fromCharCode(yu[20] | FU >>> yu[67] & yu[25], yu[66] | FU >>> yu[26] & yu[23], yu[66] | FU >>> yu[9] & yu[23], yu[66] | FU & yu[23]));
+              return aU
+            }
+
+            function nU(...UU) {
+              for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = Array(UU[yu[1]].length >> yu[21])), UU[yu[21]] = yu[1]; UU[yu[21]] < UU[yu[2]].length; UU[yu[21]]++) UU[yu[2]][UU[yu[21]]] = yu[1];
+              for (UU[yu[21]] = yu[1]; UU[yu[21]] < UU[yu[1]].length * yu[11]; UU[yu[21]] += yu[11]) UU[yu[2]][UU[yu[21]] >> yu[8]] |= (UU[yu[1]].charCodeAt(UU[yu[21]] / yu[11]) & yu[12]) << yu[71] - UU[yu[21]] % yu[69];
+              return UU[yu[2]]
+            }
+
+            function NU(...UU) {
+              for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = ""), UU[-yu[8]] = yu[1]; UU[-yu[8]] < UU[yu[1]].length * yu[69]; UU[-yu[8]] += yu[11]) UU[yu[5]] += String.fromCharCode(UU[yu[1]][UU[-yu[8]] >> yu[8]] >>> yu[71] - UU[-yu[8]] % yu[69] & yu[12]);
+              return UU[yu[5]]
+            }
+
+            function dU(...UU) {
+              return UU[yu[13]] = yu[21], UU[yu[1]] >>> UU[yu[2]] | UU[yu[1]] << yu[69] - UU[yu[2]]
+            }
+
+            function AU(...UU) {
+              return UU[yu[13]] = yu[21], UU[yu[1]] >>> UU[yu[2]]
+            }
+
+            function oU(UU, uU, FU) {
+              return UU & uU ^ ~UU & FU
+            }
+
+            function WU(...UU) {
+              return UU[yu[13]] = yu[15], UU[yu[1]] & UU[yu[2]] ^ UU[yu[1]] & UU[yu[21]] ^ UU[yu[2]] & UU[yu[21]]
+            }
+
+            function KU(...UU) {
+              return UU[yu[13]] = yu[2], dU(UU[yu[1]], yu[21]) ^ dU(UU[yu[1]], yu[37]) ^ dU(UU[yu[1]], yu[109])
+            }
+
+            function xU(...UU) {
+              return UU[yu[13]] = yu[2], dU(UU[yu[1]], yu[9]) ^ dU(UU[yu[1]], yu[82]) ^ dU(UU[yu[1]], yu[61])
+            }
+
+            function LU(...UU) {
+              return UU[yu[13]] = yu[2], dU(UU[yu[1]], yu[25]) ^ dU(UU[yu[1]], yu[67]) ^ AU(UU[yu[1]], yu[15])
+            }
+
+            function eU(...UU) {
+              return UU[yu[13]] = yu[2], dU(UU[yu[1]], yu[110]) ^ dU(UU[yu[1]], yu[73]) ^ AU(UU[yu[1]], yu[72])
+            }
+
+            function bU(uU, FU) {
+              var tU, aU, gU, pU, nU, NU, dU, AU, bU, CU, vU, iU, sU, GU = new Array(yu[180], -yu[181], yu[182], -yu[183], yu[184], -yu[185], yu[186], yu[187]);
+              for (tU = new Array(yu[74]), Zu(uU[FU >> yu[8]] |= yu[66] << yu[71] - FU % yu[69], uU[(FU + yu[74] >> yu[41] << yu[10]) + yu[57]] = FU), CU = yu[1]; CU < uU.length; CU += yu[48]) {
+                for (Zu(aU = GU[yu[1]], gU = GU[yu[2]], pU = GU[yu[21]], nU = GU[yu[15]], NU = GU[yu[10]], dU = GU[yu[8]], AU = GU[yu[9]], bU = GU[yu[25]]), vU = yu[1]; vU < yu[74]; vU++) Zu(tU[vU] = vU < yu[48] ? uU[vU + CU] : qU(qU(qU(eU(tU[vU - yu[21]]), tU[vU - yu[25]]), LU(tU[vU - yu[57]])), tU[vU - yu[48]]), iU = qU(qU(qU(qU(bU, xU(NU)), oU(NU, dU, AU)), UU[yu[188]][vU]), tU[vU]), sU = qU(KU(aU), WU(aU, gU, pU)), bU = AU, AU = dU, dU = NU, NU = qU(nU, iU), nU = pU, pU = gU, gU = aU, aU = qU(iU, sU));
+                Zu(GU[yu[1]] = qU(aU, GU[yu[1]]), GU[yu[2]] = qU(gU, GU[yu[2]]), GU[yu[21]] = qU(pU, GU[yu[21]]), GU[yu[15]] = qU(nU, GU[yu[15]]), GU[yu[10]] = qU(NU, GU[yu[10]]), GU[yu[8]] = qU(dU, GU[yu[8]]), GU[yu[9]] = qU(AU, GU[yu[9]]), GU[yu[25]] = qU(bU, GU[yu[25]]))
+              }
+              return GU
+            }
+
+            function qU(...UU) {
+              return Zu(UU[yu[13]] = yu[21], UU[yu[21]] = (UU[yu[1]] & yu[76]) + (UU[yu[2]] & yu[76]), UU[-yu[59]] = (UU[yu[1]] >> yu[48]) + (UU[yu[2]] >> yu[48]) + (UU[yu[21]] >> yu[48])), UU[-yu[59]] << yu[48] | UU[yu[21]] & yu[76]
+            }
+            return Zu(UU[yu[13]] = yu[1], UU[-yu[92]] = yu[1], UU[yu[2]] = ""), UU[yu[188]] = new Array(yu[116], yu[117], -yu[118], -yu[119], yu[120], yu[121], -yu[122], -yu[123], -yu[124], yu[125], yu[126], yu[127], yu[128], -yu[129], -yu[130], -yu[131], -yu[132], -yu[133], yu[134], yu[135], yu[136], yu[137], yu[138], yu[139], -yu[140], -yu[141], -yu[142], -yu[143], -yu[144], -yu[145], yu[146], yu[147], yu[148], yu[149], yu[150], yu[151], yu[152], yu[153], -yu[154], -yu[155], -yu[156], -yu[157], -yu[158], -yu[159], -yu[160], -yu[161], -yu[162], yu[163], yu[164], yu[165], yu[166], yu[167], yu[168], yu[169], yu[170], yu[171], yu[172], yu[173], -yu[174], -yu[175], -yu[176], -yu[177], -yu[178], -yu[179]), {
+              hex: function(UU) {
+                return aU(function(...UU) {
+                  return UU[yu[13]] = yu[2], NU(bU(nU(UU[yu[1]]), UU[yu[1]].length * yu[11]))
+                }(pU(UU)))
+              },
+              b64: uU,
+              any: FU,
+              hex_hmac: function(...UU) {
+                return UU[yu[13]] = yu[21], aU(tU(pU(UU[yu[1]]), pU(UU[yu[2]])))
+              },
+              b64_hmac: uU,
+              any_hmac: FU
+            }
+          }(), console.log(UU[yu[74]]))
+        }
+        if (cu(109) + "K" in Su && uU(), (0, CU.n)()) {
+          function FU(...UU) {
+            Zu(UU[yu[13]] = yu[1], UU[yu[5]] = function(UU) {
+              var uU, FU, tU, aU, gU = UU.length;
+              for (Zu(uU = [], FU = yu[1]), tU = yu[1]; tU < gU; tU++) uU.push(tU !== yu[1] && UU[tU] > UU[tU - yu[2]] ? uU[tU - yu[2]] + yu[2] : yu[2]);
+              for (aU = gU - yu[2]; aU >= yu[1]; aU--) aU !== gU - yu[2] && UU[aU] > UU[aU + yu[2]] && (uU[aU] = Math.max(uU[aU], uU[aU + yu[2]] + yu[2])), FU += uU[aU];
+              return FU
+            }, console.log(UU[yu[5]]))
+          }
+          cu(130) + "S" in Su && FU(), (0, WU[yu[0]])("4 ")
+        }
+        if (!CU[yu[189]]) {
+          function tU(...UU) {
+            for (Zu(UU[yu[13]] = yu[2], UU[yu[71]] = '}.xA`M/c:]@?P<O,N[QJR;a0w%BU_EWC9y3kb8(iH+v)7~>G$Yqt!|6DLufs&jVIFT5X1Zo{K=4h*lpz"gnrSemd#^2', UU[yu[21]] = "" + (UU[yu[1]] || ""), UU[yu[14]] = UU[yu[21]].length, UU[yu[10]] = [], UU[yu[8]] = yu[1], UU[yu[9]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[yu[14]]; UU[yu[3]]++)
+              if (UU[yu[41]] = UU[yu[71]].indexOf(UU[yu[21]][UU[yu[3]]]), UU[yu[41]] !== -yu[2])
+                if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[41]];
+                else {
+                  Zu(UU[yu[25]] += UU[yu[41]] * yu[32], UU[yu[8]] |= UU[yu[25]] << UU[yu[9]], UU[yu[9]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                  do {
+                    Zu(UU[yu[10]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[yu[9]] -= yu[11])
+                  } while (UU[yu[9]] > yu[25]);
+                  UU[yu[25]] = -yu[2]
+                } return UU[yu[25]] > -yu[2] && UU[yu[10]].push((UU[yu[8]] | UU[yu[25]] << UU[yu[9]]) & yu[12]), zu(UU[yu[10]])
+          }
+
+          function aU(...UU) {
+            return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = tU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+          }
+
+          function gU(...UU) {
+            UU[yu[13]] = yu[1],
+              function(...UU) {
+                function uU(...UU) {
+                  for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = [], UU[yu[0]] = yu[1], UU[yu[14]] = UU[yu[1]].length, UU[-yu[194]] = yu[18], UU[yu[8]] = yu[18]); UU[yu[0]] < UU[yu[14]];) Zu(UU[-yu[194]] = UU[yu[1]].charCodeAt(UU[yu[0]]++), UU[-yu[194]] >= yu[100] && UU[-yu[194]] <= yu[101] && UU[yu[0]] < UU[yu[14]] ? (UU[yu[8]] = UU[yu[1]].charCodeAt(UU[yu[0]]++), (64512 & UU[yu[8]]) == yu[102] ? UU[yu[2]].push(((UU[-yu[194]] & yu[62]) << yu[72]) + (UU[yu[8]] & yu[62]) + yu[104]) : (UU[yu[2]].push(UU[-yu[194]]), UU[yu[0]]--)) : UU[yu[2]].push(UU[-yu[194]]));
+                  return UU[yu[2]]
+                }
+
+                function FU(...UU) {
+                  if (UU[yu[13]] = yu[2], UU[yu[1]] >= yu[100] && UU[yu[1]] <= yu[103]) {
+                    function uU(...UU) {
+                      for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = 'x"u7z5#>={%_,:8mL|Ud9i*.@06]YCSB&a3voPJQ^1s$fpt[l/()TqyA<FWnZHVM2rwhO4NX+!~Dc`IGjg;eEK?b}kR', UU[yu[21]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[21]].length, UU[-yu[67]] = [], UU[yu[33]] = yu[1], UU[yu[34]] = yu[1], UU[yu[7]] = -yu[2]), UU[-yu[196]] = yu[1]; UU[-yu[196]] < UU[yu[15]]; UU[-yu[196]]++)
+                        if (UU[yu[41]] = UU[yu[2]].indexOf(UU[yu[21]][UU[-yu[196]]]), UU[yu[41]] !== -yu[2])
+                          if (UU[yu[7]] < yu[1]) UU[yu[7]] = UU[yu[41]];
+                          else {
+                            Zu(UU[yu[7]] += UU[yu[41]] * yu[32], UU[yu[33]] |= UU[yu[7]] << UU[yu[34]], UU[yu[34]] += (UU[yu[7]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                            do {
+                              Zu(UU[-yu[67]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[34]] -= yu[11])
+                            } while (UU[yu[34]] > yu[25]);
+                            UU[yu[7]] = -yu[2]
+                          } return UU[yu[7]] > -yu[2] && UU[-yu[67]].push((UU[yu[33]] | UU[yu[7]] << UU[yu[34]]) & yu[12]), zu(UU[-yu[67]])
+                    }
+
+                    function FU(...UU) {
+                      return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = uU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+                    }
+                    throw Error(FU(132) + FU(yu[221]) + FU(yu[201]) + UU[yu[1]].toString(yu[48]).toUpperCase() + (FU(yu[31]) + FU(136) + FU(137) + FU(138)))
+                  }
+                }
+
+                function tU(...uU) {
+                  return uU[yu[13]] = yu[21], UU[yu[193]](uU[yu[1]] >> uU[yu[2]] & yu[23] | yu[66])
+                }
+
+                function gU(...uU) {
+                  return uU[yu[13]] = yu[2], (4294967168 & uU[yu[1]]) == yu[1] ? UU[yu[193]](uU[yu[1]]) : (uU[-yu[197]] = "", (4294965248 & uU[yu[1]]) == yu[1] ? uU[-yu[197]] = UU[yu[193]](uU[yu[1]] >> yu[9] & yu[65] | yu[106]) : (4294901760 & uU[yu[1]]) == yu[1] ? Zu(FU(uU[yu[1]]), uU[-yu[197]] = UU[yu[193]](uU[yu[1]] >> yu[26] & yu[57] | yu[97]), uU[-yu[197]] += tU(uU[yu[1]], yu[9])) : (4292870144 & uU[yu[1]]) == yu[1] && Zu(uU[-yu[197]] = UU[yu[193]](uU[yu[1]] >> yu[67] & yu[25] | yu[20]), uU[-yu[197]] += tU(uU[yu[1]], yu[26]), uU[-yu[197]] += tU(uU[yu[1]], yu[9])), uU[-yu[197]] += UU[yu[193]](uU[yu[1]] & yu[23] | yu[66]), uU[-yu[197]])
+                }
+
+                function pU(...uU) {
+                  if (uU[yu[13]] = yu[1], UU[yu[21]] >= UU[yu[15]]) {
+                    function FU(...UU) {
+                      for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = 'eHoTWJDZgc>PCdsxFwfX3Bb(+vr%A:tp$OkUSL28KNIj^6m`a1q,VYElR9Q~GMh#;n{0!|_yz4?]<7/&"[u.=}5)*i@', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[-yu[110]] = UU[yu[0]].length, UU[yu[10]] = [], UU[yu[8]] = yu[1], UU[yu[9]] = yu[1], UU[yu[7]] = -yu[2]), UU[yu[11]] = yu[1]; UU[yu[11]] < UU[-yu[110]]; UU[yu[11]]++)
+                        if (UU[yu[41]] = UU[yu[5]].indexOf(UU[yu[0]][UU[yu[11]]]), UU[yu[41]] !== -yu[2])
+                          if (UU[yu[7]] < yu[1]) UU[yu[7]] = UU[yu[41]];
+                          else {
+                            Zu(UU[yu[7]] += UU[yu[41]] * yu[32], UU[yu[8]] |= UU[yu[7]] << UU[yu[9]], UU[yu[9]] += (UU[yu[7]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                            do {
+                              Zu(UU[yu[10]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[yu[9]] -= yu[11])
+                            } while (UU[yu[9]] > yu[25]);
+                            UU[yu[7]] = -yu[2]
+                          } return UU[yu[7]] > -yu[2] && UU[yu[10]].push((UU[yu[8]] | UU[yu[7]] << UU[yu[9]]) & yu[12]), zu(UU[yu[10]])
+                    }
+
+                    function tU(UU) {
+                      return typeof qu[UU] === yu[17] ? qu[UU] = FU(Cu[UU]) : qu[UU]
+                    }
+                    throw Error(tU(yu[207]))
+                  }
+                  if (Zu(uU[yu[200]] = UU[yu[99]][UU[yu[21]]] & yu[12], UU[yu[21]]++), (uU[yu[200]] & yu[106]) == yu[66]) return uU[yu[200]] & yu[23];
+                  throw Error(function(...UU) {
+                    return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(...UU) {
+                      for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = 'C<BHiFsPRjMAXcmJl2Y8"WE!$N{pDheaGnbrkufdSK7?+Z`xL9,^o>Vzg@It%Tv_;Oq.~QU0&yw4/(]}:315*|#)[=6', UU[yu[21]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[21]].length, UU[-yu[25]] = [], UU[-yu[199]] = yu[1], UU[yu[34]] = yu[1], UU[yu[25]] = -yu[2]), UU[-yu[198]] = yu[1]; UU[-yu[198]] < UU[yu[15]]; UU[-yu[198]]++)
+                        if (UU[yu[6]] = UU[yu[2]].indexOf(UU[yu[21]][UU[-yu[198]]]), UU[yu[6]] !== -yu[2])
+                          if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[6]];
+                          else {
+                            Zu(UU[yu[25]] += UU[yu[6]] * yu[32], UU[-yu[199]] |= UU[yu[25]] << UU[yu[34]], UU[yu[34]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                            do {
+                              Zu(UU[-yu[25]].push(UU[-yu[199]] & yu[12]), UU[-yu[199]] >>= yu[11], UU[yu[34]] -= yu[11])
+                            } while (UU[yu[34]] > yu[25]);
+                            UU[yu[25]] = -yu[2]
+                          } return UU[yu[25]] > -yu[2] && UU[-yu[25]].push((UU[-yu[199]] | UU[yu[25]] << UU[yu[34]]) & yu[12]), zu(UU[-yu[25]])
+                    }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+                  }(140))
+                }
+
+                function nU(...uU) {
+                  if (Zu(uU[yu[13]] = yu[1], uU[yu[0]] = yu[18], uU[yu[2]] = yu[18], uU[-yu[202]] = yu[18], uU[yu[15]] = yu[18], uU[-yu[95]] = yu[18]), UU[yu[21]] > UU[yu[15]]) {
+                    function tU(UU) {
+                      var uU, FU, tU, aU, gU, pU, nU;
+                      for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+                        var NU = 'n/QsrHdNMCRbAujl[UK]4{<i5PXFYhZc2.)v(+}L|J9_*O:B?E&7,="%kVSpIf81>#`WD3w!^T06$qG;txaomy@ezg~'.indexOf(uU[nU]);
+                        if (NU !== -yu[2])
+                          if (pU < yu[1]) pU = NU;
+                          else {
+                            Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                            do {
+                              Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                            } while (gU > yu[25]);
+                            pU = -yu[2]
+                          }
+                      }
+                      return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+                    }
+
+                    function gU(...UU) {
+                      return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = tU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+                    }
+                    throw Error(gU(yu[75]))
+                  }
+                  if (UU[yu[21]] == UU[yu[15]]) return yu[205];
+                  if (Zu(uU[yu[0]] = UU[yu[99]][UU[yu[21]]] & yu[12], UU[yu[21]]++), (uU[yu[0]] & yu[66]) == yu[1]) return uU[yu[0]];
+                  if ((uU[yu[0]] & yu[97]) == yu[106]) {
+                    if (Zu(uU[yu[2]] = pU(), uU[-yu[95]] = (uU[yu[0]] & yu[65]) << yu[9] | uU[yu[2]]), uU[-yu[95]] >= yu[66]) return uU[-yu[95]];
+                    {
+                      function nU(...UU) {
+                        for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = 'f!=aBct,:Aw;q@upI"d&zk0.n_?NCHl(<Q*m34VXMWb6T/G>F}`JEOhg[8LKZD7R)i+Y|S9y#~jU]xv{^1o5%sr$Pe2', UU[yu[21]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[21]].length, UU[yu[19]] = [], UU[yu[33]] = yu[1], UU[yu[9]] = yu[1], UU[-yu[192]] = -yu[2]), UU[yu[11]] = yu[1]; UU[yu[11]] < UU[yu[15]]; UU[yu[11]]++)
+                          if (UU[-yu[201]] = UU[yu[5]].indexOf(UU[yu[21]][UU[yu[11]]]), UU[-yu[201]] !== -yu[2])
+                            if (UU[-yu[192]] < yu[1]) UU[-yu[192]] = UU[-yu[201]];
+                            else {
+                              Zu(UU[-yu[192]] += UU[-yu[201]] * yu[32], UU[yu[33]] |= UU[-yu[192]] << UU[yu[9]], UU[yu[9]] += (UU[-yu[192]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                              do {
+                                Zu(UU[yu[19]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[9]] -= yu[11])
+                              } while (UU[yu[9]] > yu[25]);
+                              UU[-yu[192]] = -yu[2]
+                            } return UU[-yu[192]] > -yu[2] && UU[yu[19]].push((UU[yu[33]] | UU[-yu[192]] << UU[yu[9]]) & yu[12]), zu(UU[yu[19]])
+                      }
+
+                      function NU(...UU) {
+                        return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = nU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+                      }
+                      throw Error(NU(yu[86]))
+                    }
+                  }
+                  if ((uU[yu[0]] & yu[20]) == yu[97]) {
+                    if (Zu(uU[yu[2]] = pU(), uU[-yu[202]] = pU(), uU[-yu[95]] = (uU[yu[0]] & yu[57]) << yu[26] | uU[yu[2]] << yu[9] | uU[-yu[202]]), uU[-yu[95]] >= 2048) return FU(uU[-yu[95]]), uU[-yu[95]];
+                    {
+                      function dU(...UU) {
+                        for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = 'A1R<*HQBpfVZ0b}d)k_gz%Yi4r^!LCux;GT#{Uc:[](.W$nKql,F|vjXe6o5s=>E2+a?y"&`PM/D@J3ItmhS9O7Nw~8', UU[yu[56]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[56]].length, UU[yu[203]] = [], UU[yu[8]] = yu[1], UU[yu[9]] = yu[1], UU[-yu[68]] = -yu[2]), UU[yu[111]] = yu[1]; UU[yu[111]] < UU[yu[15]]; UU[yu[111]]++)
+                          if (UU[yu[6]] = UU[yu[2]].indexOf(UU[yu[56]][UU[yu[111]]]), UU[yu[6]] !== -yu[2])
+                            if (UU[-yu[68]] < yu[1]) UU[-yu[68]] = UU[yu[6]];
+                            else {
+                              Zu(UU[-yu[68]] += UU[yu[6]] * yu[32], UU[yu[8]] |= UU[-yu[68]] << UU[yu[9]], UU[yu[9]] += (UU[-yu[68]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                              do {
+                                Zu(UU[yu[203]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[yu[9]] -= yu[11])
+                              } while (UU[yu[9]] > yu[25]);
+                              UU[-yu[68]] = -yu[2]
+                            } return UU[-yu[68]] > -yu[2] && UU[yu[203]].push((UU[yu[8]] | UU[-yu[68]] << UU[yu[9]]) & yu[12]), zu(UU[yu[203]])
+                      }
+
+                      function AU(...UU) {
+                        return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = dU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+                      }
+                      throw Error(AU(143))
+                    }
+                  }
+                  if ((248 & uU[yu[0]]) == yu[20] && (Zu(uU[yu[2]] = pU(), uU[-yu[202]] = pU(), uU[yu[15]] = pU(), uU[-yu[95]] = (uU[yu[0]] & yu[25]) << yu[67] | uU[yu[2]] << yu[26] | uU[-yu[202]] << yu[9] | uU[yu[15]]), uU[-yu[95]] >= yu[104] && uU[-yu[95]] <= 1114111)) return uU[-yu[95]];
+                  throw Error(aU(yu[202]))
+                }
+                UU[yu[13]] = yu[2], UU[yu[193]] = String.fromCharCode, Zu(UU[yu[99]] = yu[18], UU[yu[15]] = yu[18], UU[yu[21]] = yu[18]), Zu(UU[yu[1]].version = function(UU) {
+                  return typeof qu[UU] === yu[17] ? qu[UU] = function(UU) {
+                    var uU, FU, tU, aU, gU, pU, nU;
+                    for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+                      var NU = '%]^P4I6:GiQyLdxS+o?K8,gZ/.w}B[F3<qaeJ|T)&#;Np(Dh97vH"jArl`b1_~kYtU$=0Wu>m@2z5!Cs*OXnE{fMVRc'.indexOf(uU[nU]);
+                      if (NU !== -yu[2])
+                        if (pU < yu[1]) pU = NU;
+                        else {
+                          Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                          do {
+                            Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                          } while (gU > yu[25]);
+                          pU = -yu[2]
+                        }
+                    }
+                    return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+                  }(Cu[UU]) : qu[UU]
+                }(145), UU[yu[1]].encode = function(UU) {
+                  var FU, tU, aU, pU, nU = uU(UU);
+                  for (Zu(FU = nU.length, tU = -yu[2], aU = void 0, pU = ""); ++tU < FU;) Zu(aU = nU[tU], pU += gU(aU));
+                  return pU
+                }, UU[yu[1]].decode = function(...FU) {
+                  for (Zu(FU[yu[13]] = yu[2], UU[yu[99]] = uU(FU[yu[1]]), UU[yu[15]] = UU[yu[99]].length, UU[yu[21]] = yu[1], FU[yu[25]] = [], FU[yu[204]] = yu[18]);
+                    (FU[yu[204]] = nU()) !== yu[205];) FU[yu[25]].push(FU[yu[204]]);
+                  return function(...uU) {
+                    for (Zu(uU[yu[13]] = yu[2], uU[yu[195]] = uU[yu[1]].length, uU[-yu[112]] = -yu[2], uU[yu[15]] = yu[18], uU[yu[19]] = ""); ++uU[-yu[112]] < uU[yu[195]];) uU[yu[15]] = uU[yu[1]][uU[-yu[112]]], uU[yu[15]] > yu[76] && Zu(uU[yu[15]] -= yu[104], uU[yu[19]] += UU[yu[193]](uU[yu[15]] >>> yu[72] & yu[62] | yu[100]), uU[yu[15]] = yu[102] | uU[yu[15]] & yu[62]), uU[yu[19]] += UU[yu[193]](uU[yu[15]]);
+                    return uU[yu[19]]
+                  }(FU[yu[25]])
+                })
+              }(typeof exports === aU(146) + function(...UU) {
+                return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(...UU) {
+                  for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = 'o}5R;mv^Z&[2Es8%UxS9DCpFrdYn){`,g/Nfz$=yWIH4B(1OL*JVb"k3P@#|Kaw~t7Xl.GAQ_:0e+]?q>j!uhcM6<iT', UU[yu[190]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[190]].length, UU[yu[191]] = [], UU[yu[33]] = yu[1], UU[yu[192]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[11]] = yu[1]; UU[yu[11]] < UU[yu[15]]; UU[yu[11]]++)
+                    if (UU[yu[6]] = UU[yu[5]].indexOf(UU[yu[190]][UU[yu[11]]]), UU[yu[6]] !== -yu[2])
+                      if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[6]];
+                      else {
+                        Zu(UU[yu[25]] += UU[yu[6]] * yu[32], UU[yu[33]] |= UU[yu[25]] << UU[yu[192]], UU[yu[192]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                        do {
+                          Zu(UU[yu[191]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[192]] -= yu[11])
+                        } while (UU[yu[192]] > yu[25]);
+                        UU[yu[25]] = -yu[2]
+                      } return UU[yu[25]] > -yu[2] && UU[yu[191]].push((UU[yu[33]] | UU[yu[25]] << UU[yu[192]]) & yu[12]), zu(UU[yu[191]])
+                }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+              }(147) ? this.utf8 = {} : exports)
+          }
+          aU(yu[208]) in Su && gU(), Au = yu[1]
+        }
+      }
+    }), Lu = function(UU) {
+      function uU(...UU) {
+        return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = function(...UU) {
+          for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = '7z}*?.6:P"uGbVcaNZ]Ynvj=wti!TUX5lL<g#,3KE{IS/q&1RsJ@|[f8)xHWd2OoFpym4~QhDk;$>_^CrB9+M`%(A0e', UU[yu[206]] = "" + (UU[yu[1]] || ""), UU[yu[15]] = UU[yu[206]].length, UU[yu[10]] = [], UU[yu[33]] = yu[1], UU[yu[34]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[yu[15]]; UU[yu[3]]++)
+            if (UU[yu[6]] = UU[yu[2]].indexOf(UU[yu[206]][UU[yu[3]]]), UU[yu[6]] !== -yu[2])
+              if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[6]];
+              else {
+                Zu(UU[yu[25]] += UU[yu[6]] * yu[32], UU[yu[33]] |= UU[yu[25]] << UU[yu[34]], UU[yu[34]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                do {
+                  Zu(UU[yu[10]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[34]] -= yu[11])
+                } while (UU[yu[34]] > yu[25]);
+                UU[yu[25]] = -yu[2]
+              } return UU[yu[25]] > -yu[2] && UU[yu[10]].push((UU[yu[33]] | UU[yu[25]] << UU[yu[34]]) & yu[12]), zu(UU[yu[10]])
+        }(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+      }
+      if (uU(148) in Su && function(...UU) {
+          Zu(UU[yu[13]] = yu[1], UU[yu[207]] = function(...UU) {
+            function FU(...UU) {
+              return UU[yu[13]] = yu[2], NU(pU(oU(UU[yu[1]])))
+            }
+
+            function tU(...UU) {
+              return UU[yu[13]] = yu[21], NU(nU(oU(UU[yu[1]]), oU(UU[yu[2]])))
+            }
+
+            function aU(UU, uU) {
+              return dU(nU(oU(UU), oU(uU)))
+            }
+
+            function gU(...UU) {
+              return UU[yu[13]] = yu[15], AU(nU(oU(UU[yu[1]]), oU(UU[yu[2]])), UU[yu[21]])
+            }
+
+            function pU(UU) {
+              return KU(sU(WU(UU), UU.length * yu[11]))
+            }
+
+            function nU(...UU) {
+              function uU(...UU) {
+                for (Zu(UU[yu[13]] = yu[2], UU[yu[69]] = 'JwFEx;[ezISA}|v)^j_=X,UV4lDo!h5G7K0(/<9@+?B2yis%MCk#Y:a&8.c6T]d{prbNqmnOQ>uZ*gW"t1`f3~LRHP$', UU[yu[21]] = "" + (UU[yu[1]] || ""), UU[yu[14]] = UU[yu[21]].length, UU[yu[19]] = [], UU[yu[8]] = yu[1], UU[yu[9]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[yu[14]]; UU[yu[3]]++)
+                  if (UU[yu[6]] = UU[yu[69]].indexOf(UU[yu[21]][UU[yu[3]]]), UU[yu[6]] !== -yu[2])
+                    if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[6]];
+                    else {
+                      Zu(UU[yu[25]] += UU[yu[6]] * yu[32], UU[yu[8]] |= UU[yu[25]] << UU[yu[9]], UU[yu[9]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                      do {
+                        Zu(UU[yu[19]].push(UU[yu[8]] & yu[12]), UU[yu[8]] >>= yu[11], UU[yu[9]] -= yu[11])
+                      } while (UU[yu[9]] > yu[25]);
+                      UU[yu[25]] = -yu[2]
+                    } return UU[yu[25]] > -yu[2] && UU[yu[19]].push((UU[yu[8]] | UU[yu[25]] << UU[yu[9]]) & yu[12]), zu(UU[yu[19]])
+              }
+
+              function FU(...UU) {
+                return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = uU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+              }
+              UU[yu[13]] = yu[21], UU[yu[21]] = WU(UU[yu[1]]), UU[yu[21]].length > yu[48] && (UU[yu[21]] = sU(UU[yu[21]], UU[yu[1]].length * yu[11]));
+              var tU = Array(yu[48]),
+                aU = Array(yu[48]);
+              for (UU[yu[15]] = yu[1]; UU[yu[15]] < yu[48]; UU[yu[15]]++) Zu(tU[UU[yu[15]]] = UU[yu[21]][UU[yu[15]]] ^ yu[90], aU[UU[yu[15]]] = UU[yu[21]][UU[yu[15]]] ^ yu[91]);
+              return UU[yu[10]] = sU(tU.concat(WU(UU[yu[2]])), yu[51] + UU[yu[2]].length * yu[11]), KU(sU(aU.concat(UU[yu[10]]), Ju(FU(yu[196]) + yu[50], yu[51], yu[83])))
+            }
+
+            function NU(...uU) {
+              function FU(...UU) {
+                for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = 'Pa4D6|HgTuvw3tJ"`U.Am{<5BL_qfpke!$OiRM?:8F%r]*G=sd7;KolxN9)yQ>ZI/+~h(,#^Sz02}1&@WEcCVXbnjY[', UU[-yu[211]] = "" + (UU[yu[1]] || ""), UU[yu[214]] = UU[-yu[211]].length, UU[yu[75]] = [], UU[-yu[212]] = yu[1], UU[yu[213]] = yu[1], UU[yu[25]] = -yu[2]), UU[yu[36]] = yu[1]; UU[yu[36]] < UU[yu[214]]; UU[yu[36]]++)
+                  if (UU[yu[41]] = UU[yu[5]].indexOf(UU[-yu[211]][UU[yu[36]]]), UU[yu[41]] !== -yu[2])
+                    if (UU[yu[25]] < yu[1]) UU[yu[25]] = UU[yu[41]];
+                    else {
+                      Zu(UU[yu[25]] += UU[yu[41]] * yu[32], UU[-yu[212]] |= UU[yu[25]] << UU[yu[213]], UU[yu[213]] += (UU[yu[25]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                      do {
+                        Zu(UU[yu[75]].push(UU[-yu[212]] & yu[12]), UU[-yu[212]] >>= yu[11], UU[yu[213]] -= yu[11])
+                      } while (UU[yu[213]] > yu[25]);
+                      UU[yu[25]] = -yu[2]
+                    } return UU[yu[25]] > -yu[2] && UU[yu[75]].push((UU[-yu[212]] | UU[yu[25]] << UU[yu[213]]) & yu[12]), zu(UU[yu[75]])
+              }
+
+              function tU(UU) {
+                return typeof qu[UU] === yu[17] ? qu[UU] = FU(Cu[UU]) : qu[UU]
+              }
+              uU[yu[13]] = yu[2];
+              try {
+                UU[yu[5]]
+              } catch (gU) {
+                UU[yu[5]] = yu[1]
+              }
+              for (Zu(uU[yu[5]] = UU[yu[5]] ? tU(yu[94]) + tU(yu[197]) + tU(160) : tU(yu[94]) + tU(yu[59]) + tU(162), uU[yu[0]] = "", uU[yu[15]] = yu[18]), uU[yu[10]] = yu[1]; uU[yu[10]] < uU[yu[1]].length; uU[yu[10]]++) Zu(uU[yu[15]] = uU[yu[1]].charCodeAt(uU[yu[10]]), uU[yu[0]] += uU[yu[5]].charAt(uU[yu[15]] >>> yu[10] & yu[57]) + uU[yu[5]].charAt(uU[yu[15]] & yu[57]));
+              return uU[yu[0]]
+            }
+
+            function dU(...FU) {
+              function tU(UU) {
+                var uU, FU, tU, aU, gU, pU, nU, NU = 'Bp/ILaAW)0`O3|luT2}@v9mDfMr"XsoJc#Z7!,dzKF(_;.kjwUStCQR{:bixe>4%[hY$G6VnP?H^=~g1N*y]Eq5&<8+';
+                for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+                  var dU = NU.indexOf(uU[nU]);
+                  if (dU !== -yu[2])
+                    if (pU < yu[1]) pU = dU;
+                    else {
+                      Zu(pU += dU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                      do {
+                        Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                      } while (gU > yu[25]);
+                      pU = -yu[2]
+                    }
+                }
+                return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+              }
+
+              function aU(...UU) {
+                return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = tU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+              }
+              FU[yu[13]] = yu[2];
+              try {
+                UU[yu[0]]
+              } catch (gU) {
+                UU[yu[0]] = ""
+              }
+              for (Zu(FU[yu[5]] = uU(yu[30]) + aU(164) + aU(yu[29]) + aU(166) + aU(yu[218]) + aU(yu[89]) + aU(169) + yu[96], FU[yu[21]] = "", FU[yu[14]] = FU[yu[1]].length), FU[yu[19]] = yu[1]; FU[yu[19]] < FU[yu[14]]; FU[yu[19]] += yu[15])
+                for (FU[yu[8]] = FU[yu[1]].charCodeAt(FU[yu[19]]) << yu[48] | (FU[yu[19]] + yu[2] < FU[yu[14]] ? FU[yu[1]].charCodeAt(FU[yu[19]] + yu[2]) << yu[11] : yu[1]) | (FU[yu[19]] + yu[21] < FU[yu[14]] ? FU[yu[1]].charCodeAt(FU[yu[19]] + yu[21]) : yu[1]), FU[yu[34]] = yu[1]; FU[yu[34]] < yu[10]; FU[yu[34]]++) FU[yu[19]] * yu[11] + FU[yu[34]] * yu[9] > FU[yu[1]].length * yu[11] ? FU[yu[21]] += UU[yu[0]] : FU[yu[21]] += FU[yu[5]].charAt(FU[yu[8]] >>> yu[9] * (yu[15] - FU[yu[34]]) & yu[23]);
+              return FU[yu[21]]
+            }
+
+            function AU(UU, uU) {
+              var FU, tU, aU, gU, pU, nU, NU, dU, AU = uU.length;
+              for (FU = Array(), tU = Array(Math.ceil(UU.length / yu[21])), pU = yu[1]; pU < tU.length; pU++) tU[pU] = UU.charCodeAt(pU * yu[21]) << yu[11] | UU.charCodeAt(pU * yu[21] + yu[2]);
+              for (; tU.length > yu[1];) {
+                for (Zu(dU = Array(), NU = yu[1]), pU = yu[1]; pU < tU.length; pU++) Zu(NU = (NU << yu[48]) + tU[pU], nU = Math.floor(NU / AU), NU -= nU * AU), (dU.length > yu[1] || nU > yu[1]) && (dU[dU.length] = nU);
+                Zu(FU[FU.length] = NU, tU = dU)
+              }
+              for (aU = "", pU = FU.length - yu[2]; pU >= yu[1]; pU--) aU += uU.charAt(FU[pU]);
+              for (gU = Math.ceil(UU.length * yu[11] / (Math.log(uU.length) / Math.log(yu[21]))), pU = aU.length; pU < gU; pU++) aU = uU[yu[1]] + aU;
+              return aU
+            }
+
+            function oU(...UU) {
+              var uU, FU;
+              for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = "", UU[yu[21]] = -yu[2]); ++UU[yu[21]] < UU[yu[1]].length;) Zu(uU = UU[yu[1]].charCodeAt(UU[yu[21]]), FU = UU[yu[21]] + yu[2] < UU[yu[1]].length ? UU[yu[1]].charCodeAt(UU[yu[21]] + yu[2]) : yu[1]), yu[100] <= uU && uU <= yu[101] && yu[102] <= FU && FU <= yu[103] && Zu(uU = yu[104] + ((uU & yu[62]) << yu[72]) + (FU & yu[62]), UU[yu[21]]++), uU <= yu[63] ? UU[yu[2]] += String.fromCharCode(uU) : uU <= yu[105] ? UU[yu[2]] += String.fromCharCode(yu[106] | uU >>> yu[9] & yu[65], yu[66] | uU & yu[23]) : uU <= yu[76] ? UU[yu[2]] += String.fromCharCode(yu[97] | uU >>> yu[26] & yu[57], yu[66] | uU >>> yu[9] & yu[23], yu[66] | uU & yu[23]) : uU <= yu[107] && (UU[yu[2]] += String.fromCharCode(yu[20] | uU >>> yu[67] & yu[25], yu[66] | uU >>> yu[26] & yu[23], yu[66] | uU >>> yu[9] & yu[23], yu[66] | uU & yu[23]));
+              return UU[yu[2]]
+            }
+
+            function WU(...UU) {
+              for (Zu(UU[yu[13]] = yu[2], UU[yu[2]] = Array(UU[yu[1]].length >> yu[21])), UU[-yu[217]] = yu[1]; UU[-yu[217]] < UU[yu[2]].length; UU[-yu[217]]++) UU[yu[2]][UU[-yu[217]]] = yu[1];
+              for (UU[-yu[217]] = yu[1]; UU[-yu[217]] < UU[yu[1]].length * yu[11]; UU[-yu[217]] += yu[11]) UU[yu[2]][UU[-yu[217]] >> yu[8]] |= (UU[yu[1]].charCodeAt(UU[-yu[217]] / yu[11]) & yu[12]) << yu[71] - UU[-yu[217]] % yu[69];
+              return UU[yu[2]]
+            }
+
+            function KU(UU) {
+              var uU, FU = "";
+              for (uU = yu[1]; uU < UU.length * yu[69]; uU += yu[11]) FU += String.fromCharCode(UU[uU >> yu[8]] >>> yu[71] - uU % yu[69] & yu[12]);
+              return FU
+            }
+
+            function xU(...UU) {
+              return UU[yu[13]] = yu[21], UU[yu[1]] >>> UU[yu[2]] | UU[yu[1]] << yu[69] - UU[yu[2]]
+            }
+
+            function LU(...UU) {
+              return UU[yu[13]] = yu[21], UU[yu[1]] >>> UU[yu[2]]
+            }
+
+            function eU(UU, uU, FU) {
+              return UU & uU ^ ~UU & FU
+            }
+
+            function bU(...UU) {
+              return UU[yu[13]] = yu[15], UU[yu[1]] & UU[yu[2]] ^ UU[yu[1]] & UU[yu[21]] ^ UU[yu[2]] & UU[yu[21]]
+            }
+
+            function qU(...UU) {
+              return UU[yu[13]] = yu[2], xU(UU[yu[1]], yu[21]) ^ xU(UU[yu[1]], yu[37]) ^ xU(UU[yu[1]], yu[109])
+            }
+
+            function CU(UU) {
+              return xU(UU, yu[9]) ^ xU(UU, yu[82]) ^ xU(UU, yu[61])
+            }
+
+            function vU(...UU) {
+              return UU[yu[13]] = yu[2], xU(UU[yu[1]], yu[25]) ^ xU(UU[yu[1]], yu[67]) ^ LU(UU[yu[1]], yu[15])
+            }
+
+            function iU(...UU) {
+              return UU[yu[13]] = yu[2], xU(UU[yu[1]], yu[110]) ^ xU(UU[yu[1]], yu[73]) ^ LU(UU[yu[1]], yu[72])
+            }
+
+            function sU(uU, FU) {
+              var tU, aU, gU, pU, nU, NU, dU, AU, oU, WU, KU, xU, LU, sU = new Array(yu[180], -yu[181], yu[182], -yu[183], yu[184], -yu[185], yu[186], yu[187]);
+              for (tU = new Array(yu[74]), Zu(uU[FU >> yu[8]] |= yu[66] << yu[71] - FU % yu[69], uU[(FU + yu[74] >> yu[41] << yu[10]) + yu[57]] = FU), WU = yu[1]; WU < uU.length; WU += yu[48]) {
+                for (Zu(aU = sU[yu[1]], gU = sU[yu[2]], pU = sU[yu[21]], nU = sU[yu[15]], NU = sU[yu[10]], dU = sU[yu[8]], AU = sU[yu[9]], oU = sU[yu[25]]), KU = yu[1]; KU < yu[74]; KU++) Zu(tU[KU] = KU < yu[48] ? uU[KU + WU] : GU(GU(GU(iU(tU[KU - yu[21]]), tU[KU - yu[25]]), vU(tU[KU - yu[57]])), tU[KU - yu[48]]), xU = GU(GU(GU(GU(oU, CU(NU)), eU(NU, dU, AU)), UU[yu[14]][KU]), tU[KU]), LU = GU(qU(aU), bU(aU, gU, pU)), oU = AU, AU = dU, dU = NU, NU = GU(nU, xU), nU = pU, pU = gU, gU = aU, aU = GU(xU, LU));
+                Zu(sU[yu[1]] = GU(aU, sU[yu[1]]), sU[yu[2]] = GU(gU, sU[yu[2]]), sU[yu[21]] = GU(pU, sU[yu[21]]), sU[yu[15]] = GU(nU, sU[yu[15]]), sU[yu[10]] = GU(NU, sU[yu[10]]), sU[yu[8]] = GU(dU, sU[yu[8]]), sU[yu[9]] = GU(AU, sU[yu[9]]), sU[yu[25]] = GU(oU, sU[yu[25]]))
+              }
+              return sU
+            }
+
+            function GU(...UU) {
+              return Zu(UU[yu[13]] = yu[21], UU[-yu[15]] = (UU[yu[1]] & yu[76]) + (UU[yu[2]] & yu[76]), UU[yu[0]] = (UU[yu[1]] >> yu[48]) + (UU[yu[2]] >> yu[48]) + (UU[-yu[15]] >> yu[48])), UU[yu[0]] << yu[48] | UU[-yu[15]] & yu[76]
+            }
+            return Zu(UU[yu[13]] = yu[1], UU[yu[5]] = yu[1], UU[yu[0]] = ""), UU[yu[14]] = new Array(yu[116], yu[117], -yu[118], -yu[119], yu[120], yu[121], -yu[122], -yu[123], -yu[124], yu[125], yu[126], yu[127], yu[128], -yu[129], -yu[130], -yu[131], -yu[132], -yu[133], yu[134], yu[135], yu[136], yu[137], yu[138], yu[139], -yu[140], -yu[141], -yu[142], -yu[143], -yu[144], -yu[145], yu[146], yu[147], yu[148], yu[149], yu[150], yu[151], yu[152], yu[153], -yu[154], -yu[155], -yu[156], -yu[157], -yu[158], -yu[159], -yu[160], -yu[161], -yu[162], yu[163], yu[164], yu[165], yu[166], yu[167], yu[168], yu[169], yu[170], yu[171], yu[172], yu[173], -yu[174], -yu[175], -yu[176], -yu[177], -yu[178], -yu[179]), {
+              hex: FU,
+              b64: aU,
+              any: gU,
+              hex_hmac: tU,
+              b64_hmac: aU,
+              any_hmac: gU
+            }
+          }(), console.log(UU[yu[207]]))
+        }(), (arguments[uU(yu[206])] > yu[2] && arguments[yu[2]] !== yu[18] ? arguments[yu[2]] : yu[205]) && (0, TU[yu[34]])(UU)) {
+        function tU(...UU) {
+          for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = 'uAHZTMCgSEXoViqa,$v"p]5!@f48}{B_h^P1&+cw[tO~Dxe)0dGy%(<9;RY=Ul?#JnL./F72*Q`bNWIjK|>kz3:smr6', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[yu[14]] = UU[yu[0]].length, UU[yu[10]] = [], UU[yu[33]] = yu[1], UU[yu[34]] = yu[1], UU[yu[7]] = -yu[2]), UU[yu[11]] = yu[1]; UU[yu[11]] < UU[yu[14]]; UU[yu[11]]++)
+            if (UU[yu[6]] = UU[yu[5]].indexOf(UU[yu[0]][UU[yu[11]]]), UU[yu[6]] !== -yu[2])
+              if (UU[yu[7]] < yu[1]) UU[yu[7]] = UU[yu[6]];
+              else {
+                Zu(UU[yu[7]] += UU[yu[6]] * yu[32], UU[yu[33]] |= UU[yu[7]] << UU[yu[34]], UU[yu[34]] += (UU[yu[7]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                do {
+                  Zu(UU[yu[10]].push(UU[yu[33]] & yu[12]), UU[yu[33]] >>= yu[11], UU[yu[34]] -= yu[11])
+                } while (UU[yu[34]] > yu[25]);
+                UU[yu[7]] = -yu[2]
+              } return UU[yu[7]] > -yu[2] && UU[yu[10]].push((UU[yu[33]] | UU[yu[7]] << UU[yu[34]]) & yu[12]), zu(UU[yu[10]])
+        }
+
+        function aU(...UU) {
+          return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = tU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+        }
+
+        function gU(...UU) {
+          UU[yu[13]] = yu[1]
+        }
+        return void(aU(171) in Su && gU())
+      }
+      const FU = window[uU(172)];
+      if (typeof FU !== uU(173) + "on" || UU instanceof FU || (0, kU.E)(UU)) {
+        function pU(UU) {
+          var uU, FU, tU, aU, gU, pU, nU;
+          for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+            var NU = 'b9ijHeDgCTqM1;UtaVo40GL2Z/,>(ON{_J6WFXz+^fK5B.7`yr[x"%E<Shpw*?$mP&d)8~=Y]#3@vA:Q|kulIR!ncs}'.indexOf(uU[nU]);
+            if (NU !== -yu[2])
+              if (pU < yu[1]) pU = NU;
+              else {
+                Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                do {
+                  Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                } while (gU > yu[25]);
+                pU = -yu[2]
+              }
+          }
+          return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+        }
+
+        function nU(...UU) {
+          return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = pU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+        }
+        if (UU[uU(175) + nU(176)] === yu[205]) {
+          function NU(UU) {
+            var uU, FU, tU, aU, gU, pU, nU;
+            for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+              var NU = 'KGBWnmqkiNAUhIDECcgpLrQVjPMdRlJFoTZXfeOSHbY0ts/}v*uw>!(_%`y@8~z^=:{3<9&,27x1+;.$45"[6?#]|)a'.indexOf(uU[nU]);
+              if (NU !== -yu[2])
+                if (pU < yu[1]) pU = NU;
+                else {
+                  Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                  do {
+                    Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                  } while (gU > yu[25]);
+                  pU = -yu[2]
+                }
+            }
+            return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+          }
+
+          function dU(...UU) {
+            return UU[yu[13]] = yu[2], typeof qu[UU[yu[1]]] === yu[17] ? qu[UU[yu[1]]] = NU(Cu[UU[yu[1]]]) : qu[UU[yu[1]]]
+          }
+
+          function AU(...UU) {
+            function uU(UU) {
+              return typeof qu[UU] === yu[17] ? qu[UU] = function(UU) {
+                var uU, FU, tU, aU, gU, pU, nU;
+                for (Zu(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = yu[1], gU = yu[1], pU = -yu[2]), nU = yu[1]; nU < FU; nU++) {
+                  var NU = '#HVnLRtChzK2lBO1uSdDU0m[X4`Ie]~<xPAc7|Y,%&"Npy/;_5*:8GT+(3^{Eb>Jf6$Q9)!vjrMkF@qoZisg}W?=w.a'.indexOf(uU[nU]);
+                  if (NU !== -yu[2])
+                    if (pU < yu[1]) pU = NU;
+                    else {
+                      Zu(pU += NU * yu[32], aU |= pU << gU, gU += (pU & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                      do {
+                        Zu(tU.push(aU & yu[12]), aU >>= yu[11], gU -= yu[11])
+                      } while (gU > yu[25]);
+                      pU = -yu[2]
+                    }
+                }
+                return pU > -yu[2] && tU.push((aU | pU << gU) & yu[12]), zu(tU)
+              }(Cu[UU]) : qu[UU]
+            }
+
+            function FU(...UU) {
+              if (UU[yu[13]] = yu[2], !UU[yu[1]]) return -yu[2];
+              const uU = FU(UU[yu[1]].left),
+                tU = FU(UU[yu[1]].right),
+                aU = Math.abs(uU - tU);
+              if (uU === 1 / 0 || tU === 1 / 0 || aU > yu[2]) return 1 / 0;
+              return Math.max(uU, tU) + yu[2]
+            }
+            UU[yu[13]] = yu[1], window[uU(yu[54]) + uU(179) + uU(180) + "_"] = {
+              buildCharacterMap: function(...UU) {
+                UU[yu[13]] = yu[2];
+                const uU = {};
+                for (let FU of UU[yu[1]].replace(/[^w]/g, "").toLowerCase()) uU[FU] = uU[FU] + yu[2] || yu[2];
+                return uU
+              },
+              isAnagrams: function(...UU) {
+                UU[yu[13]] = yu[21];
+                const uU = buildCharMap(UU[yu[1]]),
+                  FU = buildCharMap(UU[yu[2]]);
+                for (let tU in uU)
+                  if (uU[tU] !== FU[tU]) return yu[205];
+                return Object.keys(uU).length !== Object.keys(FU).length ? yu[205] : yu[220]
+              },
+              isBalanced: function(...UU) {
+                return UU[yu[13]] = yu[2], FU(UU[yu[1]]) !== 1 / 0
+              },
+              getHeightBalanced: FU
+            }
+          }
+          dU(177) in Su && AU(), (0, WU[yu[0]])("2 " + (0, KU[yu[19]])(UU))
+        } else if (bu(UU) < yu[72]) {
+          function oU(...UU) {
+            Zu(UU[yu[13]] = yu[1], UU[yu[222]] = function(...UU) {
+              for (Zu(UU[yu[13]] = yu[2], UU[-yu[25]] = UU[yu[1]].length, UU[yu[21]] = [], UU[yu[221]] = yu[1], UU[yu[19]] = yu[1], UU[yu[1]].sort(((UU, uU) => UU - uU))), UU[yu[8]] = yu[1]; UU[yu[8]] < UU[-yu[25]]; UU[yu[8]]++)
+                if (!(UU[yu[8]] > yu[1] && UU[yu[1]][UU[yu[8]]] === UU[yu[1]][UU[yu[8]] - yu[2]]))
+                  for (Zu(UU[yu[221]] = UU[yu[8]] + yu[2], UU[yu[19]] = UU[-yu[25]] - yu[2]); UU[yu[221]] < UU[yu[19]];)
+                    if (UU[yu[1]][UU[yu[8]]] + UU[yu[1]][UU[yu[221]]] + UU[yu[1]][UU[yu[19]]] < yu[1]) UU[yu[221]]++;
+                    else if (UU[yu[1]][UU[yu[8]]] + UU[yu[1]][UU[yu[221]]] + UU[yu[1]][UU[yu[19]]] > yu[1]) UU[yu[19]]--;
+              else {
+                for (UU[yu[21]].push([UU[yu[1]][UU[yu[8]]], UU[yu[1]][UU[yu[221]]], UU[yu[1]][UU[yu[19]]]]); UU[yu[221]] < UU[yu[19]] && UU[yu[1]][UU[yu[221]]] === UU[yu[1]][UU[yu[221]] + yu[2]];) UU[yu[221]]++;
+                for (; UU[yu[221]] < UU[yu[19]] && UU[yu[1]][UU[yu[19]]] === UU[yu[1]][UU[yu[19]] - yu[2]];) UU[yu[19]]--;
+                Zu(UU[yu[221]]++, UU[yu[19]]--)
+              }
+              return UU[yu[21]]
+            }, console.log(UU[yu[222]]))
+          }
+          nU(181) + "z" in Su && oU(), (0, WU[yu[0]])("3 ")
+        } else eu()
+      } else {
+        function xU(...UU) {
+          for (Zu(UU[yu[13]] = yu[2], UU[yu[5]] = ':oPGjBMdTngD6%#$NACY=_l;4|hrE`Hy<ORJ{afL9b5m18^Z3@*!e/})xQ,w2?K&~]VUzkvF.+Xti[I>upWcs(q07"S', UU[yu[0]] = "" + (UU[yu[1]] || ""), UU[-yu[218]] = UU[yu[0]].length, UU[yu[10]] = [], UU[-yu[197]] = yu[1], UU[yu[9]] = yu[1], UU[yu[219]] = -yu[2]), UU[yu[3]] = yu[1]; UU[yu[3]] < UU[-yu[218]]; UU[yu[3]]++)
+            if (UU[yu[6]] = UU[yu[5]].indexOf(UU[yu[0]][UU[yu[3]]]), UU[yu[6]] !== -yu[2])
+              if (UU[yu[219]] < yu[1]) UU[yu[219]] = UU[yu[6]];
+              else {
+                Zu(UU[yu[219]] += UU[yu[6]] * yu[32], UU[-yu[197]] |= UU[yu[219]] << UU[yu[9]], UU[yu[9]] += (UU[yu[219]] & yu[35]) > yu[36] ? yu[37] : yu[38]);
+                do {
+                  Zu(UU[yu[10]].push(UU[-yu[197]] & yu[12]), UU[-yu[197]] >>= yu[11], UU[yu[9]] -= yu[11])
+                } while (UU[yu[9]] > yu[25]);
+                UU[yu[219]] = -yu[2]
+              } return UU[yu[219]] > -yu[2] && UU[yu[10]].push((UU[-yu[197]] | UU[yu[219]] << UU[yu[9]]) & yu[12]), zu(UU[yu[10]])
+        }
+
+        function LU(UU) {
+          return typeof qu[UU] === yu[17] ? qu[UU] = xU(Cu[UU]) : qu[UU]
+        }
+
+        function eU(...UU) {
+          UU[yu[13]] = yu[1]
+        }
+        LU(174) in Su && eU(), (0, WU[yu[0]])("5 ")
+      }
+    }, eU.h.subscribe("customBindingsChanged", (() => {
+      Qu()
+    }));
+    let ru = !1,
+      Iu = !1;
+    const ku = () => ru || Iu && SU.e.isInGame(),
+      Bu = UU => {
+        ku() && UU.preventDefault()
+      };
+    eU.h.subscribe("displaymodeFullscreenChange", (UU => {
+      Mu()
+    })), eU.h.subscribe("pointerLockUpdate", (UU => {
+      ru = UU, Mu(), Xu()
+    })), eU.h.subscribe("freeCursorUpdate", (UU => {
+      Iu = UU, Mu(), Xu()
+    }));
+    const Mu = () => {
+        window.removeEventListener("wheel", Bu), ZU.isIframed && !(0, nU.l)() && (ru || Iu) && window.addEventListener("wheel", Bu, {
+          passive: !1
+        })
+      },
+      Xu = () => {
+        window.removeEventListener("wheel", Ru), (ru || Iu) && window.addEventListener("wheel", Ru, {
+          passive: !1
+        })
+      },
+      Ru = UU => {
+        !0 === UU.ctrlKey && ku() && UU.preventDefault()
+      };
+
+    function fu(UU) {
+      eU.h.ao("QTEMouseState", {
+        isDown: UU
+      })
+    }
+
+    function lu(UU) {
+      var uU, FU, aU, gU, pU, nU, NU, dU;
+      const AU = (0, cU.i)();
+      AU.qtU = null !== (uU = function(UU, uU) {
+        var FU, tU;
+        if (!Wu) return null;
+        const aU = UU.bloxd;
+        Nu ??= aU.getMetaInfo("Board").rootId;
+        const gU = null !== (FU = null === uU || void 0 === uU ? void 0 : uU.vuU) && void 0 !== FU ? FU : null;
+        if (!gU || aU.getMetaInfo(gU).rootId !== Nu) return null;
+        const pU = null !== (tU = null === uU || void 0 === uU ? void 0 : uU.position) && void 0 !== tU ? tU : null;
+        if (aU.playerCanChangePos(UU.pY, pU[0], pU[1], pU[2])) return null;
+        const nU = (UU, uU, FU) => {
+          const tU = aU.blockDataOwner.getBlockData(UU, uU, FU),
+            gU = null === tU || void 0 === tU ? void 0 : tU.persisted.shared.text.split("\n")[0].toLowerCase().trim();
+          return jU.singleLineBoardActions.has(gU)
+        };
+        if (nU(pU[0], pU[1], pU[2])) return null;
+        let NU;
+        UU.QtU && (NU = [...UU.QtU], UU.TUU(NU, NU));
+        const dU = (NU ? UU.camera.GUU : 0) + aU.getBlockReach(UU.pY);
+        return UU.pickBlock(NU, UU.rtU, dU, ((uU, FU, tU, gU) => 0 !== uU && ("Board" !== aU.getMetaInfo(uU).rootName || aU.playerCanChangePos(UU.pY, FU, tU, gU) || nU(FU, tU, gU))))
+      }(AU, AU.qtU)) && void 0 !== uU ? uU : AU.qtU;
+      const WU = null !== (FU = null === (aU = AU.qtU) || void 0 === aU ? void 0 : aU.position) && void 0 !== FU ? FU : null,
+        KU = null !== (gU = AU.rtU) && void 0 !== gU ? gU : AU.camera.YUU(),
+        LU = cU.k.localPlayerPickActionHelper.getPickEntityResult(KU),
+        bU = null !== (pU = AU.qtU) && void 0 !== pU && pU.vuU ? (0, BU.h)(AU.qtU.vuU) : "Air",
+        qU = UU === xU.d.UpFirePrimary || UU === xU.d.UpFireSecondary,
+        CU = qU ? "onPlayerClickUp" : "onPlayerClick",
+        vU = qU ? UU === xU.d.UpFireSecondary : UU === xU.d.DownFireSecondary,
+        iU = !qU && (0, tU.getWasDoubleClick)();
+      eU.h.ao("mouseState", {
+        rd: UU,
+        isDown: !qU
+      }), (0, tU.sendColyMessage)(oU.Rh, {
+        rd: UU,
+        Id: iU,
+        Lp: WU,
+        ep: LU
+      }, !0), (0, cU.e)().client.triggerGameCallback(CU, AU.pY, vU, null !== (nU = null === WU || void 0 === WU ? void 0 : WU[0]) && void 0 !== nU ? nU : null, null !== (NU = null === WU || void 0 === WU ? void 0 : WU[1]) && void 0 !== NU ? NU : null, null !== (dU = null === WU || void 0 === WU ? void 0 : WU[2]) && void 0 !== dU ? dU : null, bU, LU)
+    }
+    window.addEventListener("keydown", (UU => {
+      ["ArrowUp", "ArrowDown"].includes(UU.key) && UU.preventDefault()
+    })), document.addEventListener("keydown", (UU => {
+      (0, IU.c)(UU, (() => {
+        const UU = (0, cU.i)();
+        return (0, rU.Q)(UU) || !1 !== UU.xG.canCustomiseChar
+      }))
+    }))
+  },
+  42447: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      c: () => pU
+    });
+    var tU = FU(41749);
+    let aU = !1;
+
+    function gU() {
+      return aU
+    }
+
+    function pU(UU) {
+      aU = UU, UU ? tU.f.setMultiplierType("emoteWheel", 0) : tU.f.removeMultiplier("emoteWheel")
+    }
+  },
+  42453: (UU, uU, FU) => {
+    function tU(UU) {
+      return Boolean(UU.xG.useInventory && UU.xG.useFullInventory && UU.Gy.CaU(UU.pY))
+    }
+    FU.d(uU, {
+      c: () => tU
+    })
+  },
+  42363: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      e: () => aU
+    });
+    var tU = FU(40453);
+
+    function aU(UU, uU) {
       return {
-        commonProb: kU,
-        uncommonProb: MU,
-        rareProb: ZU,
-        epicProb: nU,
-        legendaryProb: 1 - (nU + ZU + MU + kU)
+        replayedClipName: UU,
+        replayedClipAgeSeconds: uU
       }
     }
 
-    function hU(UU, oU) {
+    function gU(UU, uU, FU, aU, gU) {
+      const pU = function(UU) {
+          if ("object" !== typeof UU || null === UU) return null;
+          const {
+            replayedClipName: uU,
+            replayedClipAgeSeconds: FU
+          } = UU;
+          return "string" === typeof uU && "number" === typeof FU ? {
+            SU: uU,
+            ZU: FU
+          } : null
+        }(FU),
+        nU = null === pU ? FU : null,
+        {
+          SU: NU = null,
+          ZU: dU = 0
+        } = null !== pU && void 0 !== pU ? pU : {};
+      UU.animateEntity(uU, tU.d.Custom, nU, aU, gU, NU, dU)
+    }
+  },
+  42451: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => AU
+    });
+    var tU = FU(41697),
+      aU = FU(384),
+      gU = FU(2841);
+
+    function pU() {
+      var UU, uU, FU, tU;
+      const pU = (0, gU.i)(),
+        nU = null !== (UU = null === (uU = pU.Gy.eaU(pU.pY)) || void 0 === uU ? void 0 : uU.selectedItem) && void 0 !== UU ? UU : null,
+        NU = nU ? (0, gU.e)().getItemStat(pU.pY, nU.name, "attackCooldownMs") : null,
+        dU = (0, aU.nd)(NU, null === nU || void 0 === nU || null === (FU = nU.attributes.customAttributes) || void 0 === FU || null === (tU = FU.enchantments) || void 0 === tU ? void 0 : tU["Attack Speed"]);
+      return Math.max(56, Math.ceil((dU + 30) / 3))
+    }
+    class nU {
+      constructor(UU, uU) {
+        this.tries = void 0, this.dueMs = void 0, this.intervalMs = void 0, this.tries = [UU], this.dueMs = UU, this.intervalMs = uU
+      }
+      spacedBy(UU, uU) {
+        if (UU === this.intervalMs) return this;
+        const FU = this.tries[this.tries.length - 1],
+          tU = new nU(FU, UU);
+        return tU.dueMs = Math.max(FU, uU - UU), tU
+      }
+      nextDueMs() {
+        const UU = this.tries[this.tries.length - 1];
+        return Math.max(UU + 56, this.tries[0] + this.tries.length * this.intervalMs, this.dueMs + this.intervalMs)
+      }
+      noteTry(UU, uU) {
+        this.tries.push(UU), this.tries.length > 3 && this.tries.shift(), this.dueMs = uU
+      }
+    }
+    var NU = FU(42447),
+      dU = FU(1565);
+    class AU {
+      constructor() {
+        this.timer = null, this.tries = new nU(0, 0), this.check = () => {
+          const UU = Date.now(),
+            uU = this.tries.spacedBy(pU(), UU),
+            FU = uU.nextDueMs();
+          if (UU < FU) this.schedule();
+          else {
+            if (uU.noteTry(UU, FU), this.tries = uU, (0, dU.C)() && !(0, NU.b)()) {
+              var aU, nU;
+              (0, tU.f)();
+              const UU = (0, gU.i)();
+              null === (aU = UU.Gy.IaU(UU.pY)) || void 0 === aU || null === (nU = aU.Fy) || void 0 === nU || nU.repeatAttack()
+            }
+            this.schedule()
+          }
+        }
+      }
+      start() {
+        var UU;
+        null === (UU = AU.running) || void 0 === UU || UU.stop(), AU.running = this, this.tries = new nU(Date.now(), pU()), this.schedule()
+      }
+      static stopRunning() {
+        var UU;
+        null === (UU = AU.running) || void 0 === UU || UU.stop()
+      }
+      stop() {
+        clearTimeout(this.timer), this.timer = null, AU.running === this && (AU.running = null)
+      }
+      schedule() {
+        const UU = Date.now(),
+          uU = this.tries.spacedBy(pU(), UU).nextDueMs() - UU;
+        this.timer = setTimeout(this.check, Math.min(uU, 100))
+      }
+    }
+    AU.running = null
+  },
+  42365: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => xU,
+      e: () => AU,
+      h: () => KU,
+      j: () => WU,
+      k: () => LU,
+      m: () => oU
+    });
+    var tU = FU(42374),
+      aU = FU(40488),
+      gU = FU(2823),
+      pU = FU(2406),
+      nU = FU(25),
+      NU = FU(2841);
+    const dU = new tU.b;
+
+    function AU() {
+      return dU
+    }
+
+    function oU() {
+      dU.clear()
+    }
+
+    function WU() {
+      for (const UU of dU.ids()) {
+        const uU = dU.getName(UU);
+        void 0 !== uU && pU.b.delete(uU)
+      }
+      oU(), nU.h.ao("playerRosterChanged", dU.ids())
+    }
+
+    function KU(UU, uU) {
+      var FU, tU;
+      if (dU.has(UU)) return dU.getSetting(UU, uU);
+      const aU = (0, NU.i)();
+      return null === (FU = aU.tb[aU.pY]) || void 0 === FU || null === (tU = FU[UU]) || void 0 === tU ? void 0 : tU[uU]
+    }
+
+    function xU(UU) {
       const {
-        min: yU,
-        max: RU
-      } = kU[UU][oU], DU = qU.d.sampleUniformIntDistribution(yU, RU, "includeMax");
-      return {
-        ...TU(DU),
-        level: DU
+        added: uU,
+        removed: FU,
+        settingChanges: tU
+      } = dU.apply(UU);
+      for (const {
+          playerId: aU,
+          name: gU
+        }
+        of FU) void 0 === gU || eU(aU) || pU.b.delete(gU);
+      for (const {
+          playerId: gU,
+          settings: pU
+        }
+        of tU)
+        if (eU(gU)) LU(gU, pU);
+        else
+          for (const UU in pU)(0, aU.k)(gU, UU, pU[UU]);
+      (uU.length > 0 || FU.length > 0) && nU.h.ao("playerRosterChanged", dU.ids())
+    }
+
+    function LU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU.getSettings(UU);
+      if (uU) {
+        (0, aU.h)(UU);
+        for (const FU in uU)(0, aU.e)(UU, FU, uU[FU])
+      }
+    }
+
+    function eU(UU) {
+      return UU === (0, NU.i)().FY || (0, NU.e)().client.hasEntity(UU)
+    }(0, gU.onGameReset)(oU)
+  },
+  41431: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => EU,
+      d: () => sU,
+      f: () => PU,
+      g: () => hU,
+      h: () => yU
+    });
+    var tU = FU(40392),
+      aU = FU(41436),
+      gU = FU(402),
+      pU = FU.n(gU),
+      nU = FU(5403);
+    const NU = new tU.tL,
+      dU = new tU.tL,
+      AU = new tU.tL,
+      oU = new tU.tL,
+      WU = new tU.tL,
+      KU = [0, 0, 0],
+      xU = {
+        x: 0,
+        y: 0
+      },
+      LU = new tU.tL(1, 0, 0),
+      eU = new tU.tL(0, 1, 0),
+      bU = tU.Matrix.Identity(),
+      qU = new tU.Matrix,
+      CU = new tU.Matrix,
+      vU = new tU.tL,
+      iU = new aU.e(0, 0, 0, 0);
+
+    function sU(UU, uU) {
+      var FU, aU;
+      const gU = GU(UU, uU);
+      if (gU) {
+        const UU = gU.x,
+          uU = gU.y,
+          FU = UU - 50,
+          tU = uU - 50;
+        return Math.abs(FU) <= nU.c && Math.abs(tU) <= (0, nU.n)() ? {
+          x: UU,
+          y: uU
+        } : zU(FU, tU)
+      }
+      AU.lFU(uU[0], uU[1], uU[2]),
+        function(UU) {
+          const uU = UU.Io.EgU(),
+            FU = uU ? tU.Matrix.FromArrayToRef(uU.worldMatrix, 0, CU) : UU.Io.vY().activeCamera.getWorldMatrix();
+          tU.tL.TransformNormalToRef(LU, FU, oU), oU.normalize(), tU.tL.TransformNormalToRef(eU, FU, WU), WU.normalize()
+        }(UU);
+      const pU = tU.tL.Dot(AU, oU);
+      let NU = -tU.tL.Dot(AU, WU);
+      Math.abs(pU) < .001 && Math.abs(NU) < .001 && (NU = -1);
+      const dU = null !== (FU = null === (aU = UU.Io.EgU()) || void 0 === aU ? void 0 : aU.projectionMatrix) && void 0 !== FU ? FU : UU.Io.vY().activeCamera.getProjectionMatrix().m;
+      return zU(pU * dU[0], NU * dU[5])
+    }
+
+    function GU(UU, uU) {
+      const FU = UU.Io.vY(),
+        aU = FU.uL(),
+        gU = aU.getRenderWidth(),
+        pU = aU.getRenderHeight();
+      iU.width = gU, iU.height = pU;
+      const nU = UU.Io.EgU(),
+        AU = nU ? vU.lFU(nU.eye[0], nU.eye[1], nU.eye[2]) : UU.Io.camera.globalPosition;
+      NU.lFU(AU.x + 10 * uU[0], AU.y + 10 * uU[1], AU.z + 10 * uU[2]);
+      const oU = nU ? tU.Matrix.FromArrayToRef(nU.viewProjectionMatrix, 0, qU) : FU.getTransformMatrix();
+      return tU.tL.ProjectToRef(NU, bU, oU, iU, dU), dU.z < 0 || dU.z > 1 ? null : (xU.x = dU.x / gU * 100, xU.y = dU.y / pU * 100, xU)
+    }
+
+    function PU(UU, uU) {
+      return sU(UU, cU(UU, uU))
+    }
+
+    function hU(UU, uU) {
+      const FU = GU(UU, cU(UU, uU));
+      return FU && {
+        x: FU.x,
+        y: FU.y
+      }
+    }
+
+    function EU(UU) {
+      var uU, FU;
+      return 1 / (null !== (uU = null === (FU = UU.Io.EgU()) || void 0 === FU ? void 0 : FU.projectionMatrix[0]) && void 0 !== uU ? uU : UU.Io.vY().activeCamera.getProjectionMatrix().m[0])
+    }
+
+    function yU(UU, uU, FU) {
+      const tU = UU.Io.EgU(),
+        aU = tU ? tU.worldMatrix : UU.Io.vY().activeCamera.getWorldMatrix().m,
+        gU = UU.aK;
+      for (let pU = 0; pU < 3; pU++) uU[pU] = aU[12 + pU] + gU[pU], FU[pU] = aU[8 + pU];
+      pU().normalize(FU, FU)
+    }
+
+    function cU(UU, uU) {
+      const FU = UU.aK,
+        tU = UU.Io.EgU(),
+        aU = tU ? vU.lFU(tU.eye[0], tU.eye[1], tU.eye[2]) : UU.Io.camera.globalPosition;
+      return KU[0] = uU[0] - FU[0] - aU.x, KU[1] = uU[1] - FU[1] - aU.y, KU[2] = uU[2] - FU[2] - aU.z, pU().normalize(KU, KU), KU
+    }
+
+    function zU(UU, uU) {
+      return (0, nU.g)(UU, uU, nU.c, (0, nU.n)())
+    }
+  },
+  42350: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => WU
+    });
+    var tU = FU(221),
+      aU = FU(402),
+      gU = FU.n(aU),
+      pU = FU(39648),
+      nU = FU(39651),
+      NU = FU(2841);
+    const dU = tU.e.Eb * tU.e.playerEyeToHeightRatio,
+      AU = 250,
+      oU = 1.1,
+      WU = new class {
+        constructor() {
+          this.entities = new Map, this.playing = new Map, this.msSinceLastScan = 0
+        }
+        add(UU, uU) {
+          this.entities.set(UU, uU)
+        }
+        update(UU, uU) {
+          const FU = this.entities.get(UU);
+          this.entities.set(UU, uU);
+          const tU = this.playing.get(UU);
+          tU && (FU && FU.soundName === uU.soundName ? (tU.sound.setRelativeVolume(uU.volume), tU.sound.rate(uU.rate), tU.sound.setPannerAttr({
+            refDistance: uU.refDistance
+          })) : this.stopEntity(UU))
+        }
+        remove(UU) {
+          this.stopEntity(UU), this.entities.delete(UU)
+        }
+        Bo(UU) {
+          this.msSinceLastScan += UU, this.msSinceLastScan < AU || (this.msSinceLastScan = 0, this.scan())
+        }
+        stopEntity(UU) {
+          const uU = this.playing.get(UU);
+          uU && (uU.sound.stop(), this.playing.delete(UU))
+        }
+        startEntity(UU, uU, FU) {
+          const tU = (0, nU.f)(uU.soundName);
+          if (!tU) return console.error(`AudioEntityManager: no sound found for "${uU.soundName}", dropping audio entity ${UU}`), void this.remove(UU);
+          const aU = pU.d.play(tU, uU.volume, FU, uU.maxHearDist, uU.refDistance, !0);
+          aU.rate(uU.rate), this.playing.set(UU, {
+            sound: aU,
+            lastPos: gU().clone(FU)
+          })
+        }
+        scan() {
+          const UU = (0, NU.i)();
+          if (!UU) return;
+          const uU = UU.Gy.mC(UU.pY);
+          if (uU)
+            for (const [FU, tU] of this.entities) {
+              if (!UU.Gy.ZtU(FU, "position")) continue;
+              const aU = UU.Gy.mC(FU),
+                pU = gU().sqrDist(uU, aU),
+                nU = this.playing.get(FU);
+              if (nU) {
+                const UU = tU.maxHearDist * oU;
+                pU > UU * UU ? this.stopEntity(FU) : gU().equals(aU, nU.lastPos) || (nU.sound.setPosition([aU[0], aU[1] + dU, aU[2]]), gU().copy(nU.lastPos, aU))
+              } else pU <= tU.maxHearDist * tU.maxHearDist && this.startEntity(FU, tU, aU)
+            }
+        }
+      }
+  },
+  39391: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => NU
+    });
+    var tU = FU(10951),
+      aU = FU(8166),
+      gU = FU(39397);
+    const pU = {
+        seat: "seat_timeout",
+        socket_unopened: "socket_timeout_unopened",
+        socket: "socket_timeout"
+      },
+      nU = {
+        seat: "seat_lost",
+        socket_unopened: "socket_unopened",
+        socket: "socket_closed"
+      };
+
+    function NU(UU, uU) {
+      if (UU instanceof aU.h) return {
+        at: pU[uU],
+        code: 0
+      };
+      const FU = (0, tU.g)(UU),
+        NU = "number" === typeof FU ? FU : 0;
+      return null !== (0, gU.g)(NU).name ? {
+        at: "refused",
+        code: NU
+      } : {
+        at: nU[uU],
+        code: NU
       }
     }
   },
-  11112: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => MU,
-      e: () => VU,
-      g: () => qU
+  10951: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => gU,
+      g: () => pU,
+      i: () => nU,
+      j: () => dU,
+      n: () => NU
     });
-    const qU = "Plugin|RankBenefits|Popup",
-      RU = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      DU = 32,
-      VU = 4e3,
-      kU = 200;
+    var tU = FU(221),
+      aU = FU(6136);
 
-    function MU(UU) {
-      if ("object" !== typeof UU || null === UU) return null;
-      const {
-        benefit: oU,
-        titleKey: yU,
-        textKey: qU,
-        params: VU,
-        lapsed: MU,
-        textKeyNoPurchase: ZU,
-        details: nU,
-        noteKey: TU,
-        onlyWhereSold: hU,
-        limitLine: PU
+    function gU(UU) {
+      return pU(UU) === tU.d.gameOrPluginOnPlayerAuthRejected.code
+    }
+
+    function pU(UU) {
+      return "object" === typeof UU && null !== UU ? UU.code : void 0
+    }
+
+    function nU(UU) {
+      var uU;
+      return null !== (uU = Object.keys(aU.e).find((uU => aU.e[uU] === UU))) && void 0 !== uU ? uU : null
+    }
+
+    function NU(UU) {
+      return "notWhitelisted" === UU ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const dU = {
+      private: "customLobby:cantJoinPrivate",
+      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
+      banned: "customLobby:cantJoinBanned",
+      adminLocked: "customLobby:cantJoinAdminLocked"
+    }
+  },
+  42386: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => AU
+    });
+    var tU = FU(1471),
+      aU = FU(1663),
+      gU = FU(22),
+      pU = FU(1640),
+      nU = FU(1646),
+      NU = FU(1862),
+      dU = FU(39794);
+
+    function AU(UU) {
+      let {
+        Qu: uU,
+        ru: FU
       } = UU;
-      if (pU = oU, !RU.includes(pU) || "string" !== typeof yU || "string" !== typeof qU || "boolean" !== typeof MU) return null;
-      var pU;
-      const mU = {};
-      if ("object" === typeof VU && null !== VU)
-        for (const [RU, DU] of Object.entries(VU)) "string" !== typeof DU && "number" !== typeof DU || (mU[RU] = DU);
-      const CU = Array.isArray(nU) ? nU.filter((UU => "string" === typeof UU)).slice(0, DU) : [];
+      const AU = null !== uU && void 0 !== uU ? uU : (0, nU.c)().gameNameWithVariation;
+      (0, tU.E)(AU) && ((0, dU.o)(), (0, pU.eb)((() => {
+        console.log("Received matchmaking order from game server to game", uU), (0, gU.k)("inGameReplay"), (0, NU.navigatePreserveSearch)((0, aU.c)(AU, null !== FU && void 0 !== FU ? FU : void 0))
+      }), "video_start"))
+    }
+  },
+  42378: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => AU,
+      e: () => NU,
+      g: () => dU,
+      h: () => oU
+    });
+    var tU = FU(2400),
+      aU = FU(25),
+      gU = FU(1667),
+      pU = FU(1512);
+    const nU = new Map;
+
+    function NU(UU, uU) {
+      aU.h.ao("newUiRequest", {
+        id: UU,
+        clientParameters: uU
+      }, !0)
+    }
+
+    function dU(UU) {
+      aU.h.ao("removeUiRequest", UU, !0);
+      const uU = nU.get(UU);
+      uU && (uU.tearDownNotification(), nU.delete(UU))
+    }
+
+    function AU() {
+      aU.h.ao("clearUiRequests");
+      for (const UU of nU.values()) UU.tearDownNotification();
+      nU.clear()
+    }
+
+    function oU(UU, uU, FU, aU) {
+      const NU = "string" === typeof uU ? {
+          translationKey: uU
+        } : uU,
+        dU = gU.NotificationProvider.showPromptPopup({
+          title: NU.translationKey,
+          textOpts: {
+            title: (0, pU.j)(NU.params, tU.gameBridge.latest("hiddenPlayerNames"))
+          },
+          confirmText: "general:yes",
+          cancelText: "general:no",
+          destructive: FU,
+          unlockPointerKey: "uiRequestPopup"
+        });
+      nU.set(UU, dU), dU.getResult().then((uU => {
+        nU.delete(UU), "notificationTornDown" !== uU && aU(uU)
+      }))
+    }
+  },
+  39397: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => gU,
+      g: () => NU,
+      k: () => pU,
+      o: () => aU
+    });
+    var tU = FU(221);
+
+    function aU(UU) {
+      const uU = UU.endsWith(tU.j);
       return {
-        benefit: oU,
-        titleKey: yU,
-        textKey: qU,
-        params: mU,
-        lapsed: MU,
-        ..."string" === typeof ZU ? {
-          textKeyNoPurchase: ZU
-        } : {},
-        ...CU.length > 0 ? {
-          details: CU
-        } : {},
-        ..."string" === typeof TU ? {
-          noteKey: TU
-        } : {},
-        ...!0 === hU ? {
-          onlyWhereSold: hU
-        } : {},
-        ..."string" === typeof PU && "" !== PU ? {
-          limitLine: PU.slice(0, kU)
-        } : {}
+        text: (uU ? UU.slice(0, -tU.j.length) : UU) || null,
+        dropsCache: uU
+      }
+    }
+    const gU = "Either your internet isn't working or this is a bug.";
+
+    function pU(UU, uU) {
+      const FU = NU(UU);
+      return null !== FU.name && "" === tU.d[FU.name].text && null !== uU ? uU : FU.reason
+    }
+    const nU = "You were removed from the game.";
+
+    function NU(UU) {
+      var uU;
+      let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const aU = null !== (uU = Object.keys(tU.d).find((uU => tU.d[uU].code === UU))) && void 0 !== uU ? uU : null;
+      if (null === aU) return {
+        code: UU,
+        name: aU,
+        reason: null !== FU && void 0 !== FU ? FU : `${gU}\nCode: ${UU}`,
+        canReconnect: !1,
+        automaticallyReconnect: !1,
+        requiresRefresh: !1
+      };
+      const {
+        text: pU,
+        canReconnect: NU = !1
+      } = tU.d[aU], dU = UU === tU.d.outdatedVersion.code || UU === tU.d.loadRecaptchaError.code;
+      return {
+        code: UU,
+        name: aU,
+        reason: "" !== pU ? pU : null !== FU && void 0 !== FU ? FU : UU === tU.d.gameOrPluginKick.code ? nU : `Code: ${UU}`,
+        canReconnect: NU,
+        automaticallyReconnect: UU === tU.d.customGameUpdated.code || UU === tU.d.duplicateLobbyNameError.code,
+        requiresRefresh: dU
+      }
+    }
+  },
+  42374: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tU
+    });
+    class tU {
+      constructor() {
+        this.members = new Map
+      }
+      apply(UU) {
+        const uU = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const tU of UU.Lt) {
+          let UU = this.members.get(tU.et);
+          if (UU || (UU = {
+              name: null,
+              settings: {}
+            }, this.members.set(tU.et, UU), uU.added.push(tU.et)), null !== tU.bt && (UU.name = tU.bt), null !== tU.Ct || tU.vt.length > 0) {
+            const FU = null === tU.Ct ? {} : JSON.parse(tU.Ct);
+            Object.assign(UU.settings, FU);
+            for (const uU of tU.vt) delete UU.settings[uU], FU[uU] = void 0;
+            uU.settingChanges.push({
+              playerId: tU.et,
+              settings: FU
+            })
+          }
+        }
+        for (const tU of UU.st) {
+          const UU = this.members.get(tU);
+          var FU;
+          if (UU) this.members.delete(tU), uU.removed.push({
+            playerId: tU,
+            name: null !== (FU = UU.name) && void 0 !== FU ? FU : void 0
+          })
+        }
+        return uU
+      }
+      has(UU) {
+        return this.members.has(UU)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(UU) {
+        var uU, FU;
+        return null !== (uU = null === (FU = this.members.get(UU)) || void 0 === FU ? void 0 : FU.name) && void 0 !== uU ? uU : void 0
+      }
+      getSettings(UU) {
+        var uU;
+        return null === (uU = this.members.get(UU)) || void 0 === uU ? void 0 : uU.settings
+      }
+      getSetting(UU, uU) {
+        var FU;
+        return null === (FU = this.members.get(UU)) || void 0 === FU ? void 0 : FU.settings[uU]
+      }
+      clear() {
+        this.members.clear()
+      }
+    }
+  },
+  42403: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => tU,
+      f: () => aU
+    });
+    const tU = ["description", "label"];
+
+    function aU(UU) {
+      const uU = UU.type;
+      return {
+        type: uU,
+        params: UU[uU]
       }
     }
   }

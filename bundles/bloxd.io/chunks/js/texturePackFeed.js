@@ -1,28 +1,28 @@
-export const id = 72;
-export const ids = [72];
+export const id = 74;
+export const ids = [74];
 export const modules = {
-  57058: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      startPageTexturePackFeed: () => VU
+  57698: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      startPageTexturePackFeed: () => pU
     });
-    var qU = yU(1449),
-      RU = yU(38),
-      DU = yU(57052);
+    var tU = FU(1437),
+      aU = FU(34),
+      gU = FU(57689);
 
-    function VU(UU, oU) {
-      const yU = new DU.e({
-        store: RU.h,
+    function pU(UU, uU) {
+      const FU = new gU.b({
+        store: aU.e,
         warn: UU,
-        oneShot: oU,
+        oneShot: uU,
         fetchLatest: async UU => {
-          const oU = await fetch(`${qU.clientSideServerUrls.texturePackUrl}/${UU}.json`, {
+          const uU = await fetch(`${tU.clientSideServerUrls.texturePackUrl}/${UU}.json`, {
             cache: "reload"
           });
-          if (!oU.ok) throw new Error(`fetching texture pack ${UU} answered HTTP ${oU.status}`);
-          return await oU.json()
+          if (!uU.ok) throw new Error(`fetching texture pack ${UU} answered HTTP ${uU.status}`);
+          return await uU.json()
         }
       });
-      return (0, DU.g)(yU), yU
+      return (0, gU.e)(FU), FU
     }
   }
 };

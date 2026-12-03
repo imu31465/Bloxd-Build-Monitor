@@ -1,31 +1,31 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8192: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      BloxdDiscordActivitySdk: () => FU
+  8365: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      BloxdDiscordActivitySdk: () => CU
     });
-    var qU = yU(8200),
-      RU = yU(1479),
-      DU = yU(1440),
-      VU = yU(734),
-      kU = yU(1510),
-      MU = yU(2105),
-      ZU = yU(1667),
-      nU = yU(996),
-      TU = yU(21),
-      hU = yU(1456),
-      PU = yU(3667),
-      pU = function(UU) {
+    var tU = FU(8374),
+      aU = FU(1474),
+      gU = FU(1424),
+      pU = FU(721),
+      nU = FU(1498),
+      NU = FU(2155),
+      dU = FU(1646),
+      AU = FU(990),
+      oU = FU(22),
+      WU = FU(1444),
+      KU = FU(3755),
+      xU = function(UU) {
         return UU.APPLICATION_COMMANDS = "applications.commands", UU.IDENTIFY = "identify", UU.EMAIL = "email", UU.GUILDS = "guilds", UU.READ_DM_CHANNELS = "dm_channels.read", UU.WRITE_ACTIVITIES = "rpc.activities.write", UU
-      }(pU || {}),
-      mU = function(UU) {
+      }(xU || {}),
+      LU = function(UU) {
         return UU[UU.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", UU[UU.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", UU[UU.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", UU[UU.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", UU[UU.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", UU[UU.RATELIMITED = 4002] = "RATELIMITED", UU[UU.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", UU[UU.INVALID_VERSION = 4004] = "INVALID_VERSION", UU[UU.INVALID_ENCODING = 4005] = "INVALID_ENCODING", UU
-      }(mU || {}),
-      CU = function(UU) {
+      }(LU || {}),
+      eU = function(UU) {
         return UU[UU.PLAYING = 0] = "PLAYING", UU[UU.STREAMING = 1] = "STREAMING", UU[UU.LISTENING = 2] = "LISTENING", UU[UU.WATCHING = 3] = "WATCHING", UU[UU.CUSTOM = 4] = "CUSTOM", UU[UU.COMPETING = 5] = "COMPETING", UU
-      }(CU || {});
-    const wU = {
+      }(eU || {});
+    const bU = {
         Minigames: "Playing",
         Puzzle: "Solving",
         Escape: "Escaping",
@@ -57,116 +57,116 @@ export const modules = {
         Adventure: "Adventuring",
         Other: "Being mischievous"
       },
-      KU = {
+      qU = {
         goalRush: "Playing",
         heroesvbrainrots: "Battling",
         hideseek: "Playing",
         bingo: "Playing"
       };
-    class FU {
+    class CU {
       constructor(UU) {
         this.discordSdk = UU, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
       }
       static async setup() {
-        console.log("Setting up Discord SDK with client id", hU.b.discordClientID);
-        const UU = new qU.b(hU.b.discordClientID);
-        let oU = !1;
+        console.log("Setting up Discord SDK with client id", WU.c.discordClientID);
+        const UU = new tU.e(WU.c.discordClientID);
+        let uU = !1;
         setTimeout((() => {
-          oU || (console.warn("Discord SDK took too long to initialize"), (0, MU.reloadBloxd)())
-        }), 15e3), await UU.ready(), oU = !0;
+          uU || (console.warn("Discord SDK took too long to initialize"), (0, NU.reloadBloxd)())
+        }), 15e3), await UU.ready(), uU = !0;
         try {
           const {
-            enabled: oU
+            enabled: uU
           } = await UU.commands.encourageHardwareAcceleration();
-          oU || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (RU) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", RU)
+          uU || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (aU) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", aU)
         }
-        const yU = new FU(UU);
-        return yU.isMobilePlatform() && (yU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          yU.applyDiscordSafeAreaNotch()
-        }))), yU
+        const FU = new CU(UU);
+        return FU.isMobilePlatform() && (FU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          FU.applyDiscordSafeAreaNotch()
+        }))), FU
       }
       async updateActivityDescription(UU) {
-        const oU = ++this.activityUpdateId;
-        let yU, qU;
+        const uU = ++this.activityUpdateId;
+        let FU, tU;
         switch (UU) {
           case "homePage":
-            yU = "Chilling in the Main Menu";
+            FU = "Chilling in the Main Menu";
             break;
           case "inGame": {
             const UU = await this.getInGameDescriptions();
-            yU = UU.primary, qU = UU.secondary;
+            FU = UU.primary, tU = UU.secondary;
             break
           }
         }
-        oU === this.activityUpdateId && await this.discordSdk.commands.setActivity({
+        uU === this.activityUpdateId && await this.discordSdk.commands.setActivity({
           activity: {
-            type: CU.PLAYING,
-            details: yU,
-            state: qU,
+            type: eU.PLAYING,
+            details: FU,
+            state: tU,
             assets: {
               large_image: "icon",
-              large_text: yU
+              large_text: FU
             },
             timestamps: {
               start: this.startTime
             }
           }
         }).catch((UU => {
-          console.error(`Failed to update Discord activity rich presence with description="${yU}":`, UU)
+          console.error(`Failed to update Discord activity rich presence with description="${FU}":`, UU)
         }))
       }
       async getInGameDescriptions() {
-        const UU = (0, ZU.d)(),
+        const UU = (0, dU.c)(),
           {
-            verb: oU,
-            title: yU
+            verb: uU,
+            title: FU
           } = await this.getGameVerbAndTitle(UU.requestedGameNameWithVariation);
-        if ((0, ZU.g)(UU)) return {
-          primary: `${oU} in a Discord World`
+        if ((0, dU.i)(UU)) return {
+          primary: `${uU} in a Discord World`
         };
-        const qU = `${oU} in ${yU}`;
-        return (0, VU.P)(UU.lobbyName) ? {
-          primary: qU
+        const tU = `${uU} in ${FU}`;
+        return (0, pU.Q)(UU.lobbyName) ? {
+          primary: tU
         } : {
-          primary: qU,
+          primary: tU,
           secondary: `Lobby ${UU.lobbyName}`
         }
       }
       async getGameVerbAndTitle(UU) {
-        var oU;
-        const yU = "Playing";
-        if ((0, VU.P)(UU)) return {
-          verb: yU,
+        var uU;
+        const FU = "Playing";
+        if ((0, pU.Q)(UU)) return {
+          verb: FU,
           title: "Bloxd"
         };
-        const qU = (0, nU.j)(UU);
-        var RU;
-        if (null !== qU) return {
-          verb: null !== (RU = KU[UU]) && void 0 !== RU ? RU : wU[qU.type],
-          title: await (0, DU.F)(kU.d.ENGLISH, qU.title)
+        const tU = (0, AU.k)(UU);
+        var aU;
+        if (null !== tU) return {
+          verb: null !== (aU = qU[UU]) && void 0 !== aU ? aU : bU[tU.type],
+          title: await (0, gU.y)(nU.d.ENGLISH, tU.title)
         };
-        const MU = await (0, PU.e)(UU);
+        const NU = await (0, KU.d)(UU);
         return {
-          verb: null !== (oU = MU && wU[MU.gameCategory]) && void 0 !== oU ? oU : yU,
-          title: (null === MU || void 0 === MU ? void 0 : MU.name) || "a Custom World"
+          verb: null !== (uU = NU && bU[NU.gameCategory]) && void 0 !== uU ? uU : FU,
+          title: (null === NU || void 0 === NU ? void 0 : NU.name) || "a Custom World"
         }
       }
       getCurrentChannelType() {
         const {
           channelId: UU,
-          guildId: oU
+          guildId: uU
         } = this.getCurrentChannelAndGuild();
-        return null !== oU ? RU.e.GUILD : null !== UU ? RU.e.DM : null
+        return null !== uU ? aU.b.GUILD : null !== UU ? aU.b.DM : null
       }
       getRequiredScopeForCurrentChannel() {
         const UU = this.getCurrentChannelType(),
-          oU = [pU.APPLICATION_COMMANDS, pU.IDENTIFY, pU.EMAIL, pU.GUILDS, pU.WRITE_ACTIVITIES];
+          uU = [xU.APPLICATION_COMMANDS, xU.IDENTIFY, xU.EMAIL, xU.GUILDS, xU.WRITE_ACTIVITIES];
         switch (UU) {
-          case RU.e.DM:
-          case RU.e.GUILD:
-            return [...oU];
+          case aU.b.DM:
+          case aU.b.GUILD:
+            return [...uU];
           default:
             throw new Error(`Unknown Discord channel type: ${UU}`)
         }
@@ -174,11 +174,11 @@ export const modules = {
       getCurrentChannelAndGuild() {
         const {
           channelId: UU,
-          guildId: oU
+          guildId: uU
         } = this.discordSdk;
         return {
           channelId: null !== UU && void 0 !== UU ? UU : null,
-          guildId: null !== oU && void 0 !== oU ? oU : null
+          guildId: null !== uU && void 0 !== uU ? uU : null
         }
       }
       getInstanceId() {
@@ -187,15 +187,15 @@ export const modules = {
       async askDiscordUserForAuthorization() {
         const UU = this.getRequiredScopeForCurrentChannel(),
           {
-            code: oU
+            code: uU
           } = await this.discordSdk.commands.authorize({
-            client_id: hU.b.discordClientID,
+            client_id: WU.c.discordClientID,
             response_type: "code",
             state: "",
             prompt: "none",
             scope: UU
           });
-        return oU
+        return uU
       }
       getCachedAccessToken() {
         return this.cachedAccessToken
@@ -203,8 +203,8 @@ export const modules = {
       setCachedAccessToken(UU) {
         this.cachedAccessToken = UU
       }
-      registerGuild(UU, oU) {
-        this.guildNameCache[UU] = oU
+      registerGuild(UU, uU) {
+        this.guildNameCache[UU] = uU
       }
       async authenticate(UU) {
         return this.discordSdk.commands.authenticate({
@@ -227,46 +227,46 @@ export const modules = {
         }).then((UU => UU.name)).catch((UU => "Your Current Discord Chat"))
       }
       async getDiscordContextFromChannelId(UU) {
-        const oU = await this.getChannelName(UU);
-        return RU.g.from({
-          type: RU.e.DM,
+        const uU = await this.getChannelName(UU);
+        return aU.j.from({
+          type: aU.b.DM,
           channelId: UU,
-          channelName: oU
+          channelName: uU
         })
       }
       getDiscordContextFromGuildId(UU) {
-        const oU = this.guildNameCache[UU];
-        return (0, VU.P)(oU) ? null : RU.f.from({
-          type: RU.e.GUILD,
+        const uU = this.guildNameCache[UU];
+        return (0, pU.Q)(uU) ? null : aU.f.from({
+          type: aU.b.GUILD,
           guildId: UU,
-          guildName: oU
+          guildName: uU
         })
       }
       async getCurrentDiscordContext() {
         const {
           channelId: UU,
-          guildId: oU
+          guildId: uU
         } = this.getCurrentChannelAndGuild();
-        return null !== oU ? this.getDiscordContextFromGuildId(oU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
+        return null !== uU ? this.getDiscordContextFromGuildId(uU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
       }
       exit(UU) {
-        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(mU.CLOSE_NORMAL, UU)
+        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(LU.CLOSE_NORMAL, UU)
       }
       isMobilePlatform() {
-        return this.discordSdk.platform === qU.f.MOBILE
+        return this.discordSdk.platform === tU.g.MOBILE
       }
       applyDiscordSafeAreaNotch() {
         const UU = getComputedStyle(document.documentElement),
-          oU = (oU, yU) => {
-            const qU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${oU}`));
-            return isNaN(qU) || 0 === yU ? 0 : qU / yU * 100
+          uU = (uU, FU) => {
+            const tU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${uU}`));
+            return isNaN(tU) || 0 === FU ? 0 : tU / FU * 100
           };
-        TU.e.set({
+        oU.d.set({
           notchSize: {
-            top: oU("top", window.innerHeight),
-            right: Math.max(oU("right", window.innerWidth), 7),
+            top: uU("top", window.innerHeight),
+            right: Math.max(uU("right", window.innerWidth), 7),
             bottom: 0,
-            left: oU("left", window.innerWidth)
+            left: uU("left", window.innerWidth)
           }
         })
       }

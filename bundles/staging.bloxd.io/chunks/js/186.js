@@ -1,813 +1,1116 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  42063: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU,
-      e: () => VU
+  44880: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => KU,
+      f: () => dU,
+      i: () => oU,
+      l: () => AU,
+      o: () => WU
     });
-    var qU = yU(28);
-    let RU = !1;
-
-    function DU() {
-      return RU
+    var tU = FU(1471),
+      aU = FU(3516),
+      gU = FU(40484),
+      pU = FU(40844);
+    class nU {
+      constructor(UU, uU) {
+        this.pose = UU, this.nodes = void 0, this.nodes = UU.boneNames.map((UU => uU.get(UU)))
+      }
+      write(UU) {
+        this.pose.pose(UU), (0, pU.q)(this.pose, this.nodes)
+      }
     }
 
-    function VU(UU) {
-      RU !== UU && (RU = UU, qU.m.MT("replayViewer|videoExportChanged"))
+    function NU(UU) {
+      UU.unfreezeWorldMatrix();
+      for (const uU of UU.getChildren()) NU(uU)
     }
-  },
-  39205: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => nU,
-      g: () => kU,
-      k: () => ZU,
-      o: () => MU,
-      p: () => FU
-    });
-    var qU = yU(741),
-      RU = yU(2111),
-      DU = yU(6298);
-    class VU {
-      constructor(UU, oU) {
-        this.width = UU, this.capacity = oU, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(UU * oU)
-      }
-      push(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const yU = this.data,
-          qU = this.next * this.width;
-        for (let RU = 0; RU < this.width; RU++) yU[qU + RU] = UU[oU + RU];
-        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
-      }
-      rows() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const yU = [],
-          qU = (this.next - this.size + this.capacity) % this.capacity;
-        for (let RU = 0; RU < this.size; RU++) {
-          const DU = (qU + RU) % this.capacity * this.width;
-          this.data[DU + UU] >= oU && yU.push(Array.from(this.data.subarray(DU, DU + this.width)))
+    async function dU(UU, uU, FU, tU) {
+      let {
+        keepTransforms: aU,
+        backFaceCulling: pU
+      } = tU;
+      const nU = await (0, gU.k)(uU, UU),
+        dU = (0, gU.f)(null !== FU && void 0 !== FU ? FU : uU, UU, void 0, pU);
+      (0, gU.l)(nU, dU, {
+        keepTransforms: aU,
+        backFaceCulling: pU,
+        onProcessedMesh: uU => {
+          UU.npU(uU, !1), uU.isVisible = !1
         }
-        return yU
-      }
-      lines() {
-        return this.rows().map((UU => UU.join(",")))
-      }
+      });
+      for (const gU of nU.rootNodes) NU(gU);
+      return nU
     }
-    const kU = 16,
-      MU = {
-        idle: 0,
-        TT: 1,
-        UW: 2,
-        DW: 3,
-        bC: 4
-      },
-      ZU = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
-      },
-      nU = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
-      },
-      TU = 12e3,
-      hU = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      PU = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      pU = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      mU = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      CU = ["nowMs", "change", "count"];
 
-    function wU(UU) {
-      return "js" === UU ? nU.jsClient : nU.wasmClient
+    function AU(UU, uU) {
+      for (const FU of [UU, ...UU.getChildMeshes()]) "isVisible" in FU && (FU.isVisible = uU)
+    }
+
+    function oU(UU) {
+      const uU = new Map;
+      for (const FU of UU.getNodes()) uU.set(FU.name, FU);
+      return uU
+    }
+
+    function WU(UU, uU, FU, tU) {
+      AU(UU, !0), (0, gU.p)(UU, uU.overlayColour), FU.attachTransformNode(UU, tU, FU.getNamedNode(tU, uU.destNode))
     }
     class KU {
-      constructor() {
-        this.steps = new VU(kU, TU), this.events = new VU(PU.length, TU), this.frames = new VU(pU.length, TU), this.cameraSets = new VU(DU.f, 256), this.changes = new VU(CU.length, 256)
+      constructor(UU, uU, FU) {
+        this.de = UU, this.thinInstMgr = uU, this.rY = FU, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-    }
-    const FU = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(PU.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(UU, oU) {
-        this.startedClient = UU, this.startedAtMs = performance.now(), null !== this.rings ? this.change(wU(UU)) : oU && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(nU.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new KU, null !== this.startedClient && this.changeAt(this.startedAtMs, wU(this.startedClient), 1))
-      }
-      step(UU, oU) {
-        var yU;
-        UU[oU + 6] !== MU.bC && (null === (yU = this.rings) || void 0 === yU || yU.steps.push(UU, oU))
-      }
-      cameraSet(UU, oU) {
-        var yU;
-        null === (yU = this.rings) || void 0 === yU || yU.cameraSets.push(UU, oU)
-      }
-      mouseMove(UU, oU) {
-        const yU = this.rings;
-        if (null === yU) return;
-        const qU = this.sample;
-        qU[0] = UU.timeStamp, qU[1] = performance.now(), qU[2] = UU.movementX, qU[3] = UU.movementY, qU[4] = oU ? 1 : 0, yU.events.push(qU)
-      }
-      frame(UU, oU, yU, qU) {
-        const RU = this.rings;
-        if (null === RU || qU === ZU.none) return;
-        const DU = this.sample;
-        DU[0] = performance.now(), DU[1] = UU, DU[2] = oU, DU[3] = yU, DU[4] = qU, RU.frames.push(DU)
-      }
-      change(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), UU, oU)
-      }
-      changeAt(UU, oU, yU) {
-        const qU = this.rings;
-        if (null === qU) return;
-        const RU = this.sample;
-        RU[0] = UU, RU[1] = oU, RU[2] = yU, qU.changes.push(RU)
-      }
-      dumpText() {
-        var UU, oU;
-        const yU = this.rings;
-        return [`look records (${this.startedClient}): ${hU.join(",")}`, ...null !== (UU = null === yU || void 0 === yU ? void 0 : yU.steps.lines()) && void 0 !== UU ? UU : [], `mousemove events: ${PU.join(",")}`, ...null !== (oU = null === yU || void 0 === yU ? void 0 : yU.events.lines()) && void 0 !== oU ? oU : []].join("\n")
-      }
-      toJson(UU, oU) {
-        var yU;
-        const RU = UU - 6e4,
-          DU = this.rings,
-          VU = function(UU, oU) {
-            var yU;
-            let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const DU = null !== (yU = null === UU || void 0 === UU ? void 0 : UU.rows(qU, RU)) && void 0 !== yU ? yU : [];
-            return {
-              columns: oU,
-              fromMs: 0 === DU.length ? null : DU[0][qU],
-              rows: DU
-            }
-          };
-        return {
-          version: qU.d,
-          client: null !== (yU = this.startedClient) && void 0 !== yU ? yU : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: UU,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
-          },
-          Cw: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...oU,
-          outcomes: MU,
-          frameKinds: ZU,
-          changes: nU,
-          lookSteps: VU(null === DU || void 0 === DU ? void 0 : DU.steps, hU),
-          mouseMoves: VU(null === DU || void 0 === DU ? void 0 : DU.events, PU, 1),
-          frames: VU(null === DU || void 0 === DU ? void 0 : DU.frames, pU),
-          cameraSets: VU(null === DU || void 0 === DU ? void 0 : DU.cameraSets, mU),
-          pageChanges: VU(null === DU || void 0 === DU ? void 0 : DU.changes, CU)
-        }
-      }
-      save(UU) {
-        const oU = JSON.stringify(this.toJson(performance.now(), UU));
-        (0, RU.d)(new Blob([oU], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
-      }
-    }
-  },
-  39198: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      LOOK_DEBUG_HEADER: () => nU,
-      endLookDebugTake: () => wU,
-      noteLookDroppedCopy: () => KU,
-      saveLookCapture: () => FU,
-      startLookDebug: () => CU
-    });
-    var qU = yU(6298),
-      RU = yU(4308),
-      DU = yU(2298);
-    const VU = new Map(Object.entries(qU.k).map((UU => {
-      let [oU, yU] = UU;
-      return [yU, oU]
-    })));
-
-    function kU(UU) {
-      return (0, DU.D)(UU).toFixed(1)
-    }
-
-    function MU(UU, oU) {
-      return `camera set by ${VU.get(UU[oU+1])}: heading ${`${kU(UU[oU+2])} -> ${kU(UU[oU+4])}`} deg, pitch ${`${kU(UU[oU+3])} -> ${kU(UU[oU+5])}`} deg, at ${UU[oU].toFixed(1)} ms`
-    }
-    var ZU = yU(39205);
-    const nU = 2;
-
-    function TU(UU) {
-      return Number.isFinite(UU) ? String(Math.round(10 * UU) / 10) : String(UU)
-    }
-
-    function hU(UU) {
-      return Number.isFinite(UU) ? UU.toFixed(1) : String(UU)
-    }
-    class PU {
-      constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.UW = 0, this.pastLimit = 0, this.lockSkips = 0, this.bC = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
-      }
-      moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.UW > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-      unlooked() {
-        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
-      }
-      inputWorthLogging() {
-        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
-      }
-      hasEvent() {
-        return this.UW > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-    }
-    class pU {
-      constructor() {
-        var UU = this;
-        this.topicOn = (0, RU.n)("look"), this.remote = (0, RU.q)(), this.tally = new PU, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(oU) {
-          let yU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (ZU.p.step(oU, yU), !UU.topicOn) return;
-          const qU = oU[yU],
-            RU = oU[yU + 1],
-            DU = oU[yU + 2],
-            VU = oU[yU + 3],
-            kU = oU[yU + 4],
-            MU = oU[yU + 5],
-            nU = oU[yU + 6],
-            PU = oU[yU + 7],
-            pU = oU[yU + 8],
-            mU = oU[yU + 9],
-            CU = UU.tally;
-          switch (CU.frames++, CU.menuFrames += oU[yU + 10], CU.frozenFrames += oU[yU + 11], CU.locklessFrames += oU[yU + 12], CU.unpointedDrops += oU[yU + 13], CU.menuDrops += oU[yU + 14], CU.frozenDrops += oU[yU + 15], nU) {
-            case ZU.o.idle:
-              return void CU.idle++;
-            case ZU.o.bC:
-              return void CU.bC++;
-            case ZU.o.DW:
-              return CU.lockSkips++, void(0 === DU && 0 === VU || UU.outlier(`lock skip dropped raw (${TU(DU)}, ${TU(VU)}) at ${hU(qU)} ms`))
-          }
-          CU.looked++, Number.isFinite(RU) && (CU.dtMin = Math.min(CU.dtMin, RU), CU.dtMax = Math.max(CU.dtMax, RU), CU.dtSum += RU, RU > 0 && (CU.peakRate = Math.max(CU.peakRate, Math.hypot(kU, MU) / RU))), CU.raw[0] += DU, CU.raw[1] += VU, 0 === DU && 0 === VU || CU.rawFrames++, CU.turned[0] += kU, CU.turned[1] += MU;
-          const wU = Math.abs(DU) > mU || Math.abs(VU) > mU,
-            KU = `raw (${TU(DU)}, ${TU(VU)}) over ${hU(RU)} ms, limit ${TU(mU)}, filter v (${PU.toFixed(3)}, ${pU.toFixed(3)}) px/ms, at ${hU(qU)} ms`;
-          nU === ZU.o.UW ? (CU.UW++, UU.outlier(`spike put right: ${KU} -> turned (${TU(kU)}, ${TU(MU)})`)) : wU ? (CU.pastLimit++, UU.outlier(`kept past limit: ${KU}`)) : RU > 50 && (CU.longFrames++, UU.remote || UU.outlier(`long frame: ${KU}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = UU => {
-          this.pointerType = UU.pointerType, this.pointerMoved = "pointermove" === UU.type
-        }, this.onMouseMove = UU => {
-          var oU;
-          const yU = null !== document.pointerLockElement;
-          if (ZU.p.mouseMove(UU, yU), !this.topicOn) return;
-          const qU = this.tally,
-            {
-              movementX: RU,
-              movementY: DU
-            } = UU;
-          qU.events++, qU.pointers.set(this.pointerType, (null !== (oU = qU.pointers.get(this.pointerType)) && void 0 !== oU ? oU : 0) + 1);
-          const VU = Math.max(Math.abs(RU), Math.abs(DU));
-          qU.eventMax = Math.max(qU.eventMax, VU), VU > 0 && ("touch" !== this.pointerType || this.pointerMoved) && qU.pointerMoves++, VU >= 200 && (qU.bigEvents++, this.eventOutlier(`big mousemove (${RU}, ${DU}) at ${hU(UU.timeStamp)} ms, lock ${yU?"AZ":"free"}`))
-        }, this.onLockChange = () => {
-          const UU = document.pointerLockElement;
-          UU ? ZU.p.lockGained() : ZU.p.change(ZU.c.lockLost), this.topicOn && (0, RU.j)("look", `pointer lock ${UU?`gained (${UU.tagName.toLowerCase()})`:"lost"} at ${hU(performance.now())} ms`)
-        }, this.onLockError = () => {
-          ZU.p.change(ZU.c.lockError), this.topicOn && (0, RU.j)("look", `pointer lock request failed at ${hU(performance.now())} ms`)
-        }, this.onVisibility = () => {
-          ZU.p.change("hidden" === document.visibilityState ? ZU.c.hidden : ZU.c.visible), this.topicOn && (0, RU.j)("look", `page ${document.visibilityState} at ${hU(performance.now())} ms`)
-        }, this.onFocus = () => {
-          ZU.p.change(ZU.c.focus)
-        }, this.onBlur = () => {
-          ZU.p.change(ZU.c.blur)
-        }, this.flush = () => {
-          if (this.takeRecords(), !this.topicOn) return;
-          const UU = this.tally;
-          if (this.tally = new PU, !UU.moved()) return;
-          if (this.remote && !UU.hasEvent()) {
-            const oU = performance.now();
-            if (!UU.unlooked() || oU - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = oU
-          }
-          const oU = UU.looked > 0 ? UU.dtSum / UU.looked : NaN,
-            yU = [`${UU.frames} frames (${UU.looked} looked, ${UU.idle} idle${"wasm"===ZU.p.client?`, ${UU.bC} carried`:""})`, `dt avg ${hU(oU)} min ${hU(UU.dtMin)} max ${hU(UU.dtMax)}, ${UU.longFrames} long`, `${UU.events} mousemoves (max ${TU(UU.eventMax)} px, ${UU.bigEvents} big)`, `raw (${TU(UU.raw[0])}, ${TU(UU.raw[1])}) turned (${TU(UU.turned[0])}, ${TU(UU.turned[1])})`, `peak ${UU.peakRate.toFixed(2)} px/ms`, `put right ${UU.UW}, past limit ${UU.pastLimit}, lock skips ${UU.lockSkips}`, "lock " + (document.pointerLockElement ? "AZ" : "free")];
-          UU.dropped > 0 && yU.push(`${UU.dropped} doubled spike copies dropped`), UU.cameraSets > 0 && yU.push(`${UU.cameraSets} camera sets`), UU.cameraSetsLost > 0 && yU.push(`${UU.cameraSetsLost} camera set records lost`), UU.lost > 0 && yU.push(`${UU.lost} records lost`), UU.suppressed > 0 && yU.push(`${UU.suppressed} outlier lines not shown`), (0, RU.j)("look", `1s: ${yU.join("; ")}`);
-          const qU = [];
-          UU.events > 0 && qU.push(`moves by pointer: ${Array.from(UU.pointers,(UU=>{let[oU,yU]=UU;return`${oU} ${yU}`})).join(", ")}`), "wasm" === ZU.p.client && qU.push(`menu ${UU.menuFrames}, frozen ${UU.frozenFrames}, lockless ${UU.locklessFrames} frames`, `moves dropped: unpointed ${UU.unpointedDrops}, menu ${UU.menuDrops}, frozen ${UU.frozenDrops}`), qU.length > 0 && (!this.remote || UU.inputWorthLogging()) && (0, RU.j)("look", `1s input: ${qU.join("; ")}`)
-        }
-      }
-      start(UU, oU) {
-        if (ZU.p.start(UU, null !== document.pointerLockElement), this.takes = oU, this.topicOn) {
-          const {
-            screen: oU
-          } = window;
-          (0, RU.j)("look", `start: ${UU} client, dpr ${window.devicePixelRatio}, screen ${oU.width}x${oU.height}, pointer lock ${document.pointerLockElement?"AZ":"free"}`)
-        }
-        if (!this.started) {
-          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
-              capture: !0,
-              passive: !0
-            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const UU of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(UU, this.onPointer, {
-              capture: !0,
-              passive: !0
-            });
-          this.topicOn && !this.remote && (0, RU.i)("look", (() => ZU.p.dumpText()))
-        }
-      }
-      outlier(UU) {
-        const oU = this.tally;
-        oU.outliers >= 20 ? oU.suppressed++ : (oU.outliers++, (0, RU.j)("look", UU))
-      }
-      eventOutlier(UU) {
-        const oU = this.tally;
-        oU.eventLines >= 10 ? oU.suppressed++ : (oU.eventLines++, (0, RU.j)("look", UU))
-      }
-      takeRecords() {
-        if (null === this.takes) return;
-        const UU = this.takes.look();
-        if (UU.length >= nU) {
-          this.counted(ZU.c.stepsLost, UU[0]), this.counted(ZU.c.droppedCopies, UU[1]);
-          for (let oU = nU; oU + ZU.g <= UU.length; oU += ZU.g) this.record(UU, oU)
-        }
-        const oU = this.takes.cameraSets();
-        if (oU.length >= qU.e) {
-          this.counted(ZU.c.cameraSetsLost, oU[0]);
-          for (let UU = qU.e; UU + qU.f <= oU.length; UU += qU.f) ZU.p.cameraSet(oU, UU), this.topicOn && (this.tally.cameraSets++, this.outlier(MU(oU, UU)))
-        }
-      }
-      droppedCopy() {
-        this.counted(ZU.c.droppedCopies, 1)
-      }
-      counted(UU, oU) {
-        if (0 === oU) return;
-        if (ZU.p.change(UU, oU), !this.topicOn) return;
-        const yU = this.tally;
-        UU === ZU.c.droppedCopies ? yU.dropped += oU : UU === ZU.c.stepsLost ? yU.lost += oU : yU.cameraSetsLost += oU
-      }
-      endTake() {
-        this.takeRecords(), this.takes = null
-      }
-    }
-    let mU = null;
-
-    function CU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return mU ??= new pU, mU.start(UU, oU), mU.record
-    }
-
-    function wU() {
-      var UU;
-      null === (UU = mU) || void 0 === UU || UU.endTake()
-    }
-
-    function KU() {
-      var UU;
-      null === (UU = mU) || void 0 === UU || UU.droppedCopy()
-    }
-    async function FU(UU) {
-      var oU;
-      null === (oU = mU) || void 0 === oU || oU.takeRecords();
-      const {
-        clientHintsRead: qU,
-        debugDeviceLines: RU
-      } = await yU.e(38).then((() => yU(36204)));
-      await qU, ZU.p.save({
-        ...UU,
-        device: RU()
-      })
-    }
-  },
-  42031: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => kU
-    });
-    var qU = yU(28),
-      RU = yU(1560),
-      DU = yU(2880);
-    const VU = "Reconnecting";
-    class kU {
-      constructor(UU) {
-        this.hooks = UU, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
-          "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = UU => {
-          UU.persisted || this.leave()
-        }, this.controller = new DU.h((oU => UU.reconnect(oU)), {
-          isSessionLive: () => !this.ended && UU.isLive(),
-          onPhaseChanged: UU => {
-            this.onPhaseChanged(UU)
-          },
-          onReconnected: oU => {
-            UU.onReconnected(oU)
-          },
-          onGaveUp: oU => {
-            !this.ended && UU.isLive() && UU.onGaveUp(this.sessionBased, oU)
-          }
-        })
-      }
-      onInitialInfo(UU, oU) {
-        this.graceMs = UU, this.sessionBased = oU
-      }
-      canHoldSeat() {
-        return this.graceMs > 0 && !this.ended
-      }
-      isResuming() {
-        return "connected" !== this.controller.phase
-      }
-      onConnectionLost(UU) {
-        this.ended || this.controller.onConnectionLost(UU, this.graceMs)
-      }
-      onResuming() {
-        this.ended || this.controller.onResuming()
-      }
-      onResumed() {
-        this.controller.stop()
-      }
-      leave() {
-        const UU = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          oU = this.controller.heldToken;
-        this.end(), UU && "" !== oU && this.hooks.releaseSeat(oU)
-      }
-      end() {
-        this.ended = !0, this.controller.stop()
-      }
-      onPhaseChanged(UU) {
-        const oU = (0, DU.w)(UU);
-        oU !== this.stopped && (this.stopped = oU, this.hooks.freeze(oU));
-        const yU = "frozen" === UU || "resuming" === UU && this.frozen;
-        yU && !this.frozen ? (0, RU.r)(VU, {
-          overridesPause: !0
-        }) : !yU && this.frozen && (0, RU.o)(VU), this.frozen = yU, this.setListening("connected" !== UU), qU.m.MT(DU.s, yU ? "frozen" : UU)
-      }
-      setListening(UU) {
-        UU !== this.listening && (this.listening = UU, UU ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
-      }
-    }
-  },
-  42035: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => RU
-    });
-    var qU = yU(40595);
-    class RU {
-      constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = UU, this.now = oU, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var UU;
-          const oU = this.now(),
-            yU = oU - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = oU;
-          const RU = "visible" === document.visibilityState;
-          !RU || yU && this.wasVisible || (this.resumedAt = oU), this.wasVisible = RU, RU && null !== (UU = qU.c.serverSilenceExcused) && void 0 !== UU && UU.call(qU.c) ? this.lastHeardAt = oU : RU && oU - this.lastHeardAt > 12e3 && oU - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = oU(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
-      }
-      heard() {
-        this.lastHeardAt = this.now()
-      }
-      dispose() {
-        clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
-      }
-    }
-  },
-  42049: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => hU,
-      i: () => PU
-    });
-    var qU = yU(2078),
-      RU = yU(224),
-      DU = yU(2046),
-      VU = yU(2198),
-      kU = yU(1449),
-      MU = yU(142),
-      ZU = yU(1377);
-    async function nU(UU, oU) {
-      const {
-        "3PSIDMCPP": yU
-      } = await (0, ZU.postJsonWithMetricsCookiesAndJsonResponse)(`${kU.clientSideServerUrls.indexUrl}/index/app-attestation`, oU, {
-        retries: 0
-      }, UU.getMetricsCookies());
-      UU.setAppAttestedAuthJwt(yU)
-    }
-    async function TU(UU) {
-      if ("mobileAndroid" === MU.siteUsed && await async function(UU) {
+      loadModel(UU, uU, FU) {
+        const tU = (0, gU.g)(UU, uU);
+        return tU in this.modelCache || (this.modelCache[tU] = (async () => {
           try {
-            return await nU(UU, {
-              trafficCode: await UU.getTrafficCode()
-            }), !0
-          } catch (oU) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", oU), !1
+            const tU = oU(await dU(this.de, UU, uU, {
+                keepTransforms: void 0 !== FU,
+                backFaceCulling: !1
+              })),
+              aU = void 0 === FU ? null : (0, pU.l)(FU, (UU => {
+                const uU = tU.get(UU);
+                return uU ? (0, pU.h)(uU) : null
+              }));
+            return {
+              nodesByName: tU,
+              bones: null === aU ? null : new nU(aU, tU)
+            }
+          } catch (aU) {
+            throw delete this.modelCache[tU], console.error(`Failed to load preview attachment ${tU}:`, aU), aU
           }
-        }(UU)) return !0;
-      try {
+        })()), this.modelCache[tU]
+      }
+      async update(UU, uU) {
+        var FU;
         const {
-          token: oU
-        } = await (0, VU.b)();
-        return await nU(UU, {
-          appCheckToken: oU
-        }), !0
-      } catch (oU) {
-        return oU instanceof qU.b && "failed" === oU.code ? (console.warn("The app couldn't get an App Check token:", oU), UU.markAppAttestationTried()) : console.error("Failed to attest the app:", oU), !1
+          thinInstMgr: gU,
+          rY: pU
+        } = this;
+        this.cosmeticNames[UU] = uU;
+        const nU = this.attachmentsByType[UU];
+        if (nU)
+          for (const {
+              mesh: aU,
+              destNode: dU,
+              bones: oU
+            }
+            of nU) {
+            null !== oU && (0, tU.pb)(this.shownBones, oU), AU(aU, !1);
+            const UU = gU.getNamedNode(pU, dU);
+            gU.detachTransformNodeIfFound(aU, pU, UU)
+          }
+        this.attachmentsByType[UU] = [];
+        const NU = (0, aU.i)(UU, uU);
+        if (null !== NU && void 0 !== NU && null !== (FU = NU.attachments) && void 0 !== FU && FU.length)
+          for (const tU of NU.attachments) {
+            let FU;
+            try {
+              FU = await this.loadModel(tU.modelGlb, tU.texture, tU.animation)
+            } catch {
+              continue
+            }
+            if (this.cosmeticNames[UU] !== uU) return;
+            const aU = FU.nodesByName.get(tU.modelNode);
+            aU ? (WU(aU, tU, gU, pU), this.attachmentsByType[UU].push({
+              mesh: aU,
+              destNode: tU.destNode,
+              bones: FU.bones
+            }), null !== FU.bones && this.shownBones.push(FU.bones)) : console.error(`Preview attachment node ${tU.modelNode} not found in ${tU.modelGlb}`)
+          }
       }
-    }
-    async function hU(UU, oU) {
-      return function(UU) {
-        return "object" === typeof UU && null !== UU && UU.code === RU.d.VpnIp.code
-      }(oU) && function(UU) {
-        return DU.appBridge.supports("appCheck") && UU.isLoggedIn() && !UU.hasTriedAppAttestation()
-      }(UU) && await TU(UU)
-    }
-    async function PU(UU, oU) {
-      try {
-        return await oU()
-      } catch (yU) {
-        if (!await hU(UU, yU)) throw yU
+      writePoses(UU) {
+        for (const uU of this.shownBones) uU.write(UU)
       }
-      return oU()
     }
   },
-  42042: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => hU,
-      f: () => nU
+  44853: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      openMobLineupPreview: () => TU,
+      openMobPreview: () => OU,
+      openPetPreview: () => HU
     });
-    var qU = yU(224),
-      RU = yU(2222),
-      DU = yU(1460),
-      VU = yU(10710);
-    const kU = [250, 500, 1e3, 2e3, 1250],
-      MU = 406;
+    var tU = FU(43605),
+      aU = FU(43845),
+      gU = FU(44862),
+      pU = FU(40512),
+      nU = FU(40392),
+      NU = FU(44014),
+      dU = FU(44877),
+      AU = FU(41784),
+      oU = FU(40475),
+      WU = FU(40453),
+      KU = FU(40387),
+      xU = FU(41695),
+      LU = FU(41691),
+      eU = FU(41442),
+      bU = FU(40484),
+      qU = FU(2841),
+      CU = FU(44880),
+      vU = FU(3516);
+    const iU = new Map;
 
-    function ZU(UU) {
-      if ("object" !== typeof UU || null === UU) return !1;
-      const {
-        code: oU,
-        message: yU
-      } = UU, RU = qU.d.duplicateLobbyNameError;
-      return (oU === RU.code || oU === MU) && (yU === RU.text || yU === RU.text + qU.k)
+    function sU(UU, uU) {
+      const FU = function(UU) {
+        return UU.flatMap((UU => {
+          var uU;
+          let [FU, tU] = UU;
+          const aU = void 0 === tU || null === (uU = (0, vU.i)(FU, tU)) || void 0 === uU ? void 0 : uU.attachments;
+          return null !== aU && void 0 !== aU ? aU : []
+        }))
+      }(uU).map((uU => function(UU, uU) {
+        let {
+          modelGlb: FU,
+          texture: tU,
+          animation: aU
+        } = uU;
+        const gU = void 0 !== aU,
+          pU = `${(0,bU.g)(FU,tU)}|${gU}`;
+        let nU = iU.get(pU);
+        return nU || (nU = (0, CU.f)(UU, FU, tU, {
+          keepTransforms: gU,
+          backFaceCulling: !1
+        }).then(CU.i, (UU => {
+          throw iU.delete(pU), UU
+        })), iU.set(pU, nU)), nU
+      }(UU, uU).then((UU => ({
+        attachment: uU,
+        nodes: UU
+      })), (UU => (console.error(`Mob preview: could not load ${uU.modelGlb}`, UU), null)))));
+      return Promise.all(FU).then((UU => UU.filter((UU => null !== UU))))
     }
-    async function nU(UU, oU) {
-      let yU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RU.b;
-      for (let RU = 0;; RU++) {
-        let VU;
-        (0, DU.x)(oU);
-        try {
-          return await UU()
-        } catch (qU) {
-          if (VU = kU[RU], void 0 === VU || !ZU(qU)) throw qU
-        }
-        await yU(VU, oU)
-      }
-    }
-    const TU = new Set([qU.d.duplicateLobbyNameError.code, qU.d.lobbyCantBeCreated.code, qU.d.roomDisposedEarlyError.code, qU.d.roomDisposedLateError.code, qU.d.serverRoomLimitReached.code]);
+    var GU = FU(41491),
+      PU = FU(41462),
+      hU = FU(41111),
+      EU = FU(40940);
+    FU(44883), FU(44266), FU(44887);
+    const yU = 22,
+      cU = 13,
+      zU = Math.PI - Math.PI / 16,
+      JU = 6,
+      SU = Math.PI / 4;
+    let ZU = null;
+    const jU = {},
+      QU = new Map;
 
-    function hU(UU) {
-      if (ZU(UU)) return !0;
-      const oU = (0, VU.e)(UU);
-      return "number" === typeof oU && TU.has(oU)
+    function rU() {
+      if (null !== ZU) return ZU;
+      const UU = document.createElement("canvas");
+      UU.classList.add("MobPreviewCanvas");
+      const uU = new tU.d(UU, !0, {
+        preserveDrawingBuffer: !0
+      });
+      uU.NpU = (0, qU.i)().Io.engine.NpU;
+      const FU = new aU.b(uU);
+      FU.clearColor = new pU.d(0, 0, 0, 0), FU.ambientColor = new pU.Color3(1, 1, 1);
+      const dU = new gU.c("Cb", Math.PI / 2, Math.PI / 2, yU, nU.tL.Zero(), FU),
+        AU = new NU.b("light", new nU.tL(-.1, 1, -.3), FU);
+      return AU.diffuse = new pU.Color3(1, 1, 1), AU.specular = new pU.Color3(1, 1, 1), AU.groundColor = new pU.Color3(.5, .5, .5), ZU = {
+        engine: uU,
+        de: FU,
+        canvas: UU,
+        camera: dU
+      }, ZU
     }
-  },
-  10700: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => ZU,
-      h: () => MU
-    });
-    var qU = yU(411);
 
-    function RU(UU) {
-      if (!UU.startsWith("{")) return UU;
-      let oU;
-      try {
-        oU = JSON.parse(UU)
-      } catch {
-        return UU
-      }
-      return function(UU) {
-        if (null === (0, qU.Xe)(UU)) return !1;
-        const {
-          params: oU
-        } = UU;
-        return void 0 === oU || "object" === typeof oU && null !== oU && Object.values(oU).every((UU => "string" === typeof UU))
-      }(oU) ? oU : UU
+    function IU(UU) {
+      return jU[UU] ??= (0, eU.x)(UU, rU().de, !0).catch((uU => {
+        throw delete jU[UU], uU
+      })), jU[UU]
     }
-    var DU = yU(1440),
-      VU = yU(1510);
 
     function kU(UU) {
-      return (0, DU.B)(VU.e.get().getCurrentLanguageCode(), UU.translationKey, UU.params)
+      let uU = QU.get(UU);
+      return uU || (uU = hU.u[UU].loadModel(rU().de, !1).then((UU => (UU.QG(!1), UU)), (uU => {
+        throw QU.delete(UU), uU
+      })), QU.set(UU, uU)), uU
+    }
+
+    function BU() {
+      return 2 * yU * Math.tan(rU().camera.fov / 2)
     }
 
     function MU(UU) {
-      const oU = RU(UU);
-      return "string" === typeof oU ? oU : kU(oU)
+      var uU, FU, tU;
+      let {
+        mobType: aU,
+        variation: gU,
+        animation: pU
+      } = UU, NU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, vU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const iU = null !== (uU = null === NU || void 0 === NU ? void 0 : NU.size) && void 0 !== uU ? uU : 1,
+        yU = null !== (FU = null === NU || void 0 === NU ? void 0 : NU.cosmetics) && void 0 !== FU ? FU : [],
+        JU = null !== (tU = null === NU || void 0 === NU ? void 0 : NU.Fy) && void 0 !== tU ? tU : null;
+      let SU = !1,
+        ZU = null,
+        jU = null;
+      const {
+        engine: QU,
+        de: MU
+      } = rU(), XU = MU.onBeforeRenderObservable.add((() => {
+        var UU;
+        null === (UU = jU) || void 0 === UU || UU.render(QU.getDeltaTime())
+      })), RU = null === JU ? null : kU(JU).catch((UU => (console.error(`Mob preview: could not load ${JU}`, UU), null)));
+      return Promise.all([IU(aU), RU, sU(rU().de, yU)]).then((UU => {
+        var uU, FU, tU, sU;
+        let [QU, IU, kU] = UU;
+        if (SU) return;
+        const MU = (0, qU.i)().Io.ZY,
+          {
+            hitBoxDimensions: XU
+          } = (0, AU.d)(aU),
+          RU = cU / Math.max(XU.height, XU.width);
+        if (ZU = (0, eU.j)(aU, RU * iU, !0, !0), MU.setPosition(ZU, vU, -XU.height * RU / 2 + (null !== (uU = null === NU || void 0 === NU ? void 0 : NU.lift) && void 0 !== uU ? uU : 0) * BU(), 0), MU.setRotationEulerY(ZU, zU), QU.meshApi instanceof PU.d && yU.length > 0) {
+          for (const [UU, uU] of yU) QU.meshApi.updatePlayerCosmetic(null, ZU, UU, uU, !0);
+          ! function(UU, uU) {
+            const FU = (0, qU.i)().Io.ZY;
+            for (const {
+                attachment: gU,
+                nodes: pU
+              }
+              of UU) {
+              const UU = pU.get(gU.modelNode);
+              if (!UU) {
+                console.error(`Mob preview: attachment node ${gU.modelNode} not found in ${gU.modelGlb}`);
+                continue
+              }
+              let nU = null;
+              try {
+                nU = (0, bU.c)(UU, `${UU.name}Worn`), (0, CU.o)(nU, gU, FU, uU)
+              } catch (aU) {
+                var tU;
+                console.error(`Mob preview: could not wear ${gU.modelNode} of ${gU.modelGlb}`, aU), null === (tU = nU) || void 0 === tU || tU.dispose()
+              }
+            }
+          }(kU, ZU)
+        } else QU.meshApi.updateVariation(ZU, aU, null !== gU && void 0 !== gU ? gU : "default");
+        null !== JU && null !== IU && function(UU, uU, FU, tU) {
+          var aU;
+          const gU = hU.u[UU],
+            pU = (0, xU.l)();
+          (0, xU.h)(gU, null === (aU = (0, GU.b)(FU).meshMetadata.heldItemPositionParams) || void 0 === aU ? void 0 : aU.itemOffset, pU);
+          const NU = EU.b * pU.Qo.y,
+            AU = pU.usesQuaternion ? pU.quaternion : nU.Quaternion.FromEulerVector(pU.rotation),
+            oU = new dU.c(`${uU.name}Hand`, rU().de);
+          oU.position.XM((0, LU.c)(pU.position, AU, NU, gU.heldModelOffsetY())), oU.rotationQuaternion = AU, oU.Qo.set(pU.Qo.x, NU, pU.Qo.z), uU.clone(`${uU.name}Held`, oU).QG(!0);
+          const WU = (0, qU.i)().Io.ZY;
+          WU.attachTransformNode(oU, tU, WU.getNamedNode(tU, "ArmRightMesh"))
+        }(JU, IU, aU, ZU), MU.set(ZU, "aOpacity", 1);
+        const fU = null !== (FU = (0, GU.b)(aU).meshMetadata.lifeformTypeForModelOverride) && void 0 !== FU ? FU : aU;
+        jU = new KU.AnimatorState, jU.thinInstMgr = MU, jU.rY = ZU, jU.sgU = MU.rgU(ZU, 0), jU.modelLifeformType = fU, jU.nodeNameAliases = null !== (tU = null === (sU = (0, oU.e)(fU)) || void 0 === sU ? void 0 : sU.nodeNameAliases) && void 0 !== tU ? tU : null, jU.startAnimation(pU, WU.d.Movement)
+      })).catch((UU => {
+        console.error(`Mob preview: could not load ${aU}`, UU)
+      })), () => {
+        SU = !0, MU.onBeforeRenderObservable.remove(XU), null !== ZU && (0, qU.i)().Io.ZY.delete(ZU)
+      }
     }
 
-    function ZU(UU) {
-      const oU = RU(UU);
-      return "string" === typeof oU ? oU : kU({
-        translationKey: "moderation:kicked",
-        params: {
-          reason: kU(oU)
+    function XU(UU, uU) {
+      return MU({
+        mobType: "NPC",
+        variation: null,
+        animation: UU.animation
+      }, UU, uU)
+    }
+
+    function RU(UU) {
+      let {
+        mobType: uU,
+        variation: FU,
+        metaInfo: tU,
+        tamed: aU
+      } = UU, gU = !1, pU = null, nU = 0;
+      const NU = (0, qU.i)(),
+        dU = NU.Io.ZY,
+        AU = UU => {
+          nU += SU * (UU / 1e3) % (2 * Math.PI), dU.setRotationEulerY(pU, nU)
+        };
+      return IU(uU).then((UU => {
+        if (gU) return;
+        pU = (0, eU.j)(uU, JU, !0, !0), dU.setPosition(pU, 0, -JU, 0), UU.meshApi.updateVariation(pU, uU, FU);
+        const nU = {
+          wool: "Sheared" !== tU,
+          saddle: "Saddled" === tU,
+          antlers: "Antlers" === tU,
+          collar: aU
+        };
+        for (const [uU, FU] of Object.entries(nU)) dU.hasGroup(pU, uU) && UU.meshApi.setMeshGroupVisibility(pU, uU, FU);
+        dU.set(pU, "aOpacity", 1), NU.on("renderTickBegin", AU)
+      })).catch((UU => {
+        console.error(`Pet preview: could not load ${uU}`, UU)
+      })), () => {
+        gU = !0, NU.off("renderTickBegin", AU), null !== pU && dU.delete(pU)
+      }
+    }
+    class fU {
+      constructor(UU, uU) {
+        this.place = uU, this.remove = null;
+        const {
+          engine: FU,
+          de: tU,
+          canvas: aU
+        } = rU();
+        UU.appendChild(aU), FU.resize(), FU.runRenderLoop((() => {
+          tU.render()
+        }))
+      }
+      show(UU) {
+        var uU;
+        null === (uU = this.remove) || void 0 === uU || uU.call(this), this.remove = this.place(UU)
+      }
+      resize(UU, uU) {
+        const {
+          engine: FU,
+          canvas: tU
+        } = rU();
+        tU.width = UU, tU.height = uU, FU.resize()
+      }
+      close() {
+        var UU;
+        rU().engine.stopRenderLoop(), null === (UU = this.remove) || void 0 === UU || UU.call(this), this.remove = null
+      }
+    }
+    class lU {
+      constructor(UU) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.preview = new fU(UU, (() => () => {}))
+      }
+      show(UU) {
+        UU.figures !== this.view.figures && this.preload(UU.figures), this.view = UU, this.place()
+      }
+      resize(UU, uU) {
+        this.preview.resize(UU, uU), this.aspect = UU / uU, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const UU of this.placed) null === UU || void 0 === UU || UU.remove();
+        this.placed = []
+      }
+      preload(UU) {
+        const uU = () => {};
+        IU("NPC").catch(uU);
+        for (const {
+            Fy: FU,
+            cosmetics: tU
+          }
+          of UU) null !== FU && kU(FU).catch(uU), sU(rU().de, tU).catch(uU)
+      }
+      place() {
+        const {
+          figures: UU,
+          shown: uU
+        } = this.view, FU = UU.map(((FU, tU) => {
+          var aU;
+          const gU = null !== (aU = this.placed[tU]) && void 0 !== aU ? aU : null;
+          if (!uU[tU]) return null === gU || void 0 === gU || gU.remove(), null;
+          const pU = (nU = (tU + .5) / UU.length, NU = this.aspect, (.5 - nU) * BU() * NU);
+          var nU, NU;
+          return null !== gU && gU.figure === FU && gU.x === pU ? gU : (null === gU || void 0 === gU || gU.remove(), {
+            figure: FU,
+            x: pU,
+            remove: XU(FU, pU)
+          })
+        }));
+        for (const tU of this.placed.slice(UU.length)) null === tU || void 0 === tU || tU.remove();
+        this.placed = FU
+      }
+    }
+
+    function OU(UU) {
+      return new fU(UU, MU)
+    }
+
+    function TU(UU) {
+      return new lU(UU)
+    }
+
+    function HU(UU) {
+      return new fU(UU, RU)
+    }
+  },
+  42171: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => WU
+    });
+    var tU = FU(40523),
+      aU = FU(40642),
+      gU = FU(40632),
+      pU = FU(40546),
+      nU = FU(40530);
+
+    function NU(UU) {
+      return `\n\t\t\t\t${(0,nU.w)(UU,"mat2","rotate",[{name:"ang",type:"float"}],`\
+      n\ t\ t\ t\ t\ t$ {
+        (0, nU.A)(UU, "float", "s", "sin(ang)")
+      }\
+      n\ t\ t\ t\ t\ t$ {
+        (0, nU.A)(UU, "float", "c", "cos(ang)")
+      }\
+      n\ t\ t\ t\ t\ treturn $ {
+        (0, nU.o)(UU, "mat2", "c", "s", "-s", "c")
+      };\
+      n\ t\ t\ t\ t`)}\n\t\t\t`
+    }
+
+    function dU(UU, uU) {
+      let FU = (0, nU.zb)(UU, "skele" + (uU - 1));
+      for (let aU = uU - 2; aU >= 0; aU--) FU = (0, nU.rb)(UU, `boneIdx == ${aU}`, (0, nU.zb)(UU, `skele${aU}`), FU);
+      const tU = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,nU.A)(UU,"int","boneIdx",(0,nU.ub)(UU,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,nU.A)(UU,"vec3","bone",FU)}\n\t\t\t\t${(0,nU.A)(UU,"vec2","pivot",(0,nU.o)(UU,"vec2","0.0",`${(0,nU.Fb)(UU,"position")}.z`))}\n\t\t\t\t${(0,nU.$)(UU)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${tU}));`:`positionUpdated.yz += ${tU};`}\n\t\t`
+    }
+
+    function AU(UU) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,nU.o)(UU,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    }
+    const oU = {
+        x: 0,
+        y: 0,
+        z: 0,
+        Ao(UU, uU) {
+          return this.x = UU[uU], this.y = UU[uU + 1], this.z = UU[uU + 2], this
         }
+      },
+      WU = {
+        name: "Cape",
+        className: "CapeMaterialPlugin",
+        priority: 200,
+        defines: (UU, uU) => ({
+          ...(0, tU.c)("CAPE"),
+          BLOXD_CAPE_BONES: `${UU}`,
+          BLOXD_CAPE_MAX_Y: (0, aU.ub)(uU)
+        }),
+        getUniforms(UU) {
+          return (0, gU.c)(function(UU) {
+            const uU = [];
+            for (let FU = 0; FU < UU; FU++) uU.push({
+              name: `skele${FU}`,
+              type: "highp vec3"
+            });
+            return uU
+          }(this.skeleLen), "vertex", UU)
+        },
+        bind(UU) {
+          for (let uU = 0; uU < this.skeleLen; uU++) UU.updateVector3(`skele${uU}`, oU.Ao(this.skele, 3 * uU))
+        },
+        uniformsVersion() {
+          return this.bonesVersion
+        },
+        getCustomCode(UU, uU) {
+          return "vertex" !== UU ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: NU(uU),
+            CUSTOM_VERTEX_UPDATE_POSITION: dU(uU, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: AU(uU)
+          }
+        }
+      };
+    (0, pU.k)(WU)
+  },
+  42059: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => AU,
+      i: () => oU
+    });
+    var tU = FU(40523),
+      aU = FU(40632),
+      gU = FU(40530),
+      pU = FU(40546);
+    const nU = "bloxdTextLodBias",
+      NU = [{
+        name: nU,
+        type: "float"
+      }],
+      dU = "bloxdTextSample",
+      AU = {
+        planes: -.5,
+        boards: -.5
+      },
+      oU = {
+        name: "TextSampler",
+        className: "TextSamplerMaterialPlugin",
+        priority: 60,
+        defines: () => (0, tU.c)("TEXT_SAMPLER"),
+        getUniforms: UU => (0, aU.c)(NU, "fragment", UU),
+        bind(UU) {
+          UU.updateFloat(nU, this.lodBias)
+        },
+        uniformsVersion: () => 0,
+        getCustomCode(UU, uU) {
+          if ("fragment" !== UU) return null;
+          const FU = (0, gU.F)(uU, `vec4 ${dU}(sampler2D s, vec2 uv, float bias)`, `fn ${dU}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            tU = (0, gU.F)(uU, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            aU = `${(0,gU.T)(uU,"vDiffuseUV")} + uvOffset`,
+            pU = (0, gU.F)(uU, `${dU}(diffuseSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`, `${dU}(diffuseSampler, diffuseSamplerSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`);
+          return {
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${FU} {\n\t\t\t\t\t${(0,gU.A)(uU,"vec4","texel",tU)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,gU.o)(uU,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,gU.o)(uU,"vec3","0.0")}, ${(0,gU.o)(uU,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, gU.B)(uU)]: `baseColor = ${pU};`
+          }
+        }
+      };
+    (0, pU.k)(oU)
+  },
+  44887: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      CapeMaterialPlugin: () => vU,
+      HueTintMaterialPlugin: () => iU,
+      LifeformMaterialPlugin: () => sU,
+      OverlayMaterialPlugin: () => GU
+    });
+    var tU = FU(44891),
+      aU = FU(41355);
+    class gU extends((0, tU.e)(aU.e)) {}(0, tU.g)(aU.e, gU);
+    var pU = FU(40637);
+    class nU extends((0, tU.e)(pU.g)) {}(0, tU.g)(pU.g, nU);
+    var NU = FU(41168);
+    class dU extends((0, tU.e)(NU.d)) {}(0, tU.g)(NU.d, dU);
+    var AU = FU(40655),
+      oU = FU(44034),
+      WU = FU(40652);
+    class KU extends((0, tU.e)(WU.g)) {
+      constructor(UU, uU, FU) {
+        super(UU, uU, FU), (0, AU.f)(UU)
+      }
+      dispose(UU) {
+        (0, AU.i)(this._material), super.dispose(UU)
+      }
+    }(0, tU.g)(WU.g, KU), (0, WU.k)({
+      disableUnusedSpecularTerm: tU.d,
+      isLightingDisabled: UU => UU instanceof oU.StandardMaterial && UU.disableLighting
+    });
+    var xU = FU(42059);
+    class LU extends((0, tU.e)(xU.i)) {}(0, tU.g)(xU.i, LU);
+    var eU = FU(42171),
+      bU = FU(40520),
+      qU = FU(41471),
+      CU = FU(40646);
+    class vU extends((0, tU.e)(eU.e)) {}(0, tU.g)(eU.e, vU);
+    class iU extends((0, tU.e)(bU.c)) {}(0, tU.g)(bU.c, iU);
+    class sU extends((0, tU.e)(qU.i)) {}(0, tU.g)(qU.i, sU);
+    class GU extends((0, tU.e)(CU.b)) {}(0, tU.g)(CU.b, GU)
+  },
+  10871: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU,
+      h: () => pU,
+      k: () => nU,
+      l: () => NU
+    });
+    var tU = FU(25);
+    const aU = "touchSprintChanged";
+    let gU = !0;
+
+    function pU() {
+      return gU
+    }
+
+    function nU(UU) {
+      UU !== gU && (gU = UU, tU.h.ao(aU, UU))
+    }
+
+    function NU(UU, uU) {
+      return null !== UU && null !== uU && UU > uU
+    }
+  },
+  44891: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => RU,
+      e: () => CU,
+      g: () => wU
+    });
+    var tU = FU(44034),
+      aU = FU(44893),
+      gU = FU(44929),
+      pU = FU(44895),
+      nU = FU(41143),
+      NU = FU(41146),
+      dU = FU(41151),
+      AU = FU(41154),
+      oU = FU(40618),
+      WU = FU(40574),
+      KU = FU(40577),
+      xU = FU(44897),
+      LU = FU(40546),
+      eU = FU(40563),
+      bU = FU(40530);
+
+    function qU(UU, uU) {
+      return Object.assign((function(UU, FU, tU, aU) {
+        return uU(this.featureState, UU, FU, tU, aU)
+      }), {
+        eo: UU
       })
     }
-  },
-  39394: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => hU,
-      h: () => nU,
-      i: () => PU,
-      m: () => TU
-    });
-    var qU = yU(411),
-      RU = yU(785),
-      DU = yU(799),
-      VU = yU(38);
-    const kU = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      MU = "playSessionGameNameWithVariation",
-      ZU = "wasMatchmakePlayer";
 
-    function nU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n;
-      (0, DU.k)(UU, kU)
-    }
-
-    function TU() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).setItem(ZU, !0)
-    }
-
-    function hU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n;
-      return (0, DU.d)(UU, kU)
-    }
-
-    function PU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VU.n;
-      const yU = (0, DU.d)(oU, kU),
-        nU = function(UU) {
-          const oU = UU.getItem(MU);
-          return "string" !== typeof oU ? null : oU
-        }(oU),
-        TU = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).getItem(ZU)
-        }(oU);
-      let hU;
-      return hU = null !== yU && null !== nU && (0, DU.h)(oU, kU) && function(UU, oU, yU) {
-          const RU = (0, qU.uc)(UU),
-            DU = (0, qU.uc)(oU),
-            VU = (0, qU.pc)(UU),
-            kU = (0, qU.pc)(oU);
-          return !(RU !== DU || !yU) || RU === DU && VU === kU
-        }(nU, UU, TU) ? yU : (0, RU.e)(), (0, DU.l)(oU, kU, hU), oU.setItem(MU, UU),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU.n).removeItem(ZU)
-        }(oU), hU
-    }
-  },
-  39385: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => sU,
-      g: () => rU
-    });
-    var qU = yU(1320),
-      RU = yU(236),
-      DU = yU(406),
-      VU = yU(741),
-      kU = yU(3343),
-      MU = yU(411),
-      ZU = yU(1327),
-      nU = yU(770),
-      TU = yU(811),
-      hU = yU(5887),
-      PU = yU(99),
-      pU = yU(142),
-      mU = yU(2105),
-      CU = yU(123),
-      wU = yU(39394),
-      KU = yU(38),
-      FU = yU(794),
-      eU = yU(748),
-      lU = yU(38850);
-
-    function sU() {
-      var UU, oU;
-      return [...null !== (UU = navigator.languages) && void 0 !== UU ? UU : [null !== (oU = navigator.language) && void 0 !== oU ? oU : "none"], "en-Gb"]
-    }
-
-    function rU(UU, oU, yU, rU, aU) {
-      const OU = (0, qU.m)(oU) ? (0, qU.q)(oU) : null,
-        JU = UU.isLoggedIn() && void 0 !== (0, RU.e)(DU.q, pU.siteUsed) ? (0, eU.i)() : null,
-        GU = {
-          cookies: (0, mU.getAllCookiesForGameNameWithVariation)(oU),
-          isMobile: (0, PU.isMobile)(),
-          isUsingCustomGameTexturePack: null !== OU && aU(OU),
-          generalCookies: {
-            joinDiscord: !!KU.k.getItem("DiscordPressed"),
-            newGo: hU.c,
-            ...UU.getMetricsCookies(),
-            trafficCode: rU,
-            compliance: PU.compliance
-          },
-          browserInfo: {
-            ua: window.navigator.userAgent,
-            name: (0, PU.getBrowserName)(),
-            version: (0, PU.getBrowserVersion)(),
-            platform: navigator.platform,
-            platformType: (0, PU.getPlatformType)(),
-            deviceType: (0, CU.d)()
-          },
-          isLoggedIn: UU.isLoggedIn(),
-          lobbyName: yU,
-          languages: sU(),
-          version: VU.d,
-          siteUsed: pU.siteUsed,
-          subsiteUsed: pU.subsiteUsed,
-          playSessionId: (0, wU.i)(oU),
-          visitSessionId: (0, FU.getVisitSessionId)(),
-          clientReason: nU.B.reason,
-          budgetBasis: (0, lU.h)(),
-          utcOffsetMinutes: (0, kU.j)(),
-          ...null !== TU.n && {
-            diagClaim: TU.n.claimId
-          },
-          ...null !== JU && {
-            webGpuLoss: JU
+    function CU(UU) {
+      const uU = class extends xU.b {
+          constructor(uU, FU) {
+            const tU = (0, eU.jb)(uU),
+              aU = tU && (0, eU.y)(tU, UU.name);
+            for (var gU = arguments.length, pU = new Array(gU > 2 ? gU - 2 : 0), nU = 2; nU < gU; nU++) pU[nU - 2] = arguments[nU];
+            super(uU, UU.name, UU.priority, aU ? aU.defines : UU.defines(...pU), !1), this.featureState = void 0, this.featureState = FU, this._pluginManager._addPlugin(this), this._enable(!0), (0, eU.B)(this._material, UU, this.featureState, this._pluginDefineNames)
           }
-        };
-      return null !== OU && (0, MU.od)(OU) ? (GU.lobbyName = (0, qU.j)(OU, (0, qU.p)(oU), yU), {
-        roomName: `classic_${ZU.f}`,
-        joinOptions: GU
-      }) : {
-        roomName: oU,
-        joinOptions: GU
+          getClassName() {
+            return UU.className
+          }
+          isCompatible(UU) {
+            return UU === bU.c.GLSL || UU === bU.c.WGSL
+          }
+        },
+        FU = (0, LU.f)(UU);
+      for (const [tU, aU] of Object.entries(LU.b)) {
+        const gU = UU[tU];
+        if (gU) {
+          const UU = FU[tU];
+          Object.defineProperty(uU.prototype, aU, {
+            value: qU(gU, UU),
+            writable: !0,
+            configurable: !0
+          })
+        }
       }
+      return uU
+    }
+    class vU extends(CU(nU.c)) {}
+    var iU = FU(43605),
+      sU = FU(44903),
+      GU = FU(44905);
+
+    function PU(UU, uU, FU) {
+      return (0, GU.d)(FU, uU.urls, (() => async function(UU, uU, FU) {
+        const {
+          width: tU
+        } = UU[0].getSize(), aU = UU.map(((UU, FU) => {
+          var aU;
+          const gU = Math.round(UU.getSize().height / tU),
+            pU = null === uU || void 0 === uU ? void 0 : uU[FU];
+          return {
+            pixels: pU && pU.byteLength === tU * tU * gU * 4 ? pU : null !== (aU = hU.get(UU.getInternalTexture())) && void 0 !== aU ? aU : UU._readPixelsSync(),
+            layers: gU
+          }
+        })), gU = Math.min(FU.uL().getCaps().texture2DArrayMaxLayerCount, 256), nU = (0, GU.c)(aU, tU, gU).map((UU => {
+          let {
+            pixels: uU,
+            layers: aU
+          } = UU;
+          return {
+            atlas: new sU.b(uU, tU, tU, aU, iU.d.TEXTUREFORMAT_RGBA, FU, !0, !1, pU.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: aU
+          }
+        }));
+        return UU.forEach(((UU, uU) => {
+          const tU = UU.getInternalTexture();
+          hU.has(tU) || (! function(UU, uU) {
+            const FU = uU.createRawTexture(new Uint8Array(4), 1, 1, iU.d.TEXTUREFORMAT_RGBA, !1, !1, pU.b.NEAREST_SAMPLINGMODE);
+            UU._hardwareTexture.release(), uU.unbindAllTextures(), FU._swapAndDie(UU, !1)
+          }(tU, FU.uL()), hU.set(tU, aU[uU].pixels))
+        })), nU
+      }(UU, uU.pixels, FU)))
+    }
+    const hU = new WeakMap;
+    var EU = FU(41163);
+    class yU extends(CU(NU.j)) {
+      constructor(UU, uU) {
+        super(UU, uU), this.loaded = new Set, this.mirrors = void 0, this.mirrors = uU.textures.map((UU => UU.mirror)), uU.useWebGL2 && !uU.imagesPerAtlas.length && uU.textureAtlases.splice(0, uU.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((UU, uU) => {
+          UU.onLoadObservable.add((UU => {
+            this.setTextureArrayData(UU, uU).catch((UU => {
+              console.error(`Failed to build the texture arrays, at atlas ${uU}`, UU)
+            }))
+          }))
+        })), (0, EU.n)(uU, UU.shaderLanguage)
+      }
+      async setTextureArrayData(UU, uU) {
+        const FU = this.featureState,
+          {
+            width: tU,
+            height: aU
+          } = UU.getSize(),
+          gU = this._material.shaderLanguage;
+        if (!FU.useWebGL2) return void(0, EU.i)(this._material, FU, uU, tU, Math.round(aU / tU), gU);
+        if (this.loaded.add(uU), this.loaded.size < this.mirrors.length) return;
+        const pU = await PU(this.mirrors, FU.sources, this._material.vY());
+        (0, EU.e)(this._material, FU, pU, tU, gU)
+      }
+    }
+    var cU = FU(44914),
+      zU = FU(44078),
+      JU = FU(40392),
+      SU = FU(44921),
+      ZU = FU(44188),
+      jU = FU(44068),
+      QU = FU(44877),
+      rU = FU(40824),
+      IU = FU(44923);
+    class kU extends cU.e {
+      getData() {
+        return null
+      }
+      _rebuild() {}
+      restore() {
+        super._rebuild()
+      }
+    }
+    const BU = {
+      Mesh: SU.b,
+      TransformNode: QU.c,
+      po: cU.e,
+      VertexBuffer: cU.h,
+      BoundingInfo: zU.e,
+      tL: JU.tL,
+      ArenaBuffer: kU,
+      SubMesh: jU.e,
+      VertexData: ZU.e,
+      MirroredGeometry: IU.e,
+      meshFromArrays: IU.f,
+      plainMeshFromArrays: IU.i
+    };
+    (0, rU.f)(BU);
+    var MU = FU(40655);
+    class XU extends(CU(AU.f)) {
+      constructor(UU, uU) {
+        if (super(UU, uU), UU instanceof tU.StandardMaterial && uU.dirLightCount > 0) {
+          const uU = UU,
+            FU = uU._blockDirtyMechanism;
+          uU._blockDirtyMechanism = !0, UU.disableLighting = !0, uU._blockDirtyMechanism = FU;
+          const tU = (0, eU.jb)(UU);
+          tU && (tU.disableLighting = !0, (0, eU.hb)(tU))
+        }(0, MU.f)(UU)
+      }
+      dispose(UU) {
+        (0, MU.i)(this._material), super.dispose(UU)
+      }
+    }
+
+    function RU(UU, uU) {
+      if (!(uU instanceof tU.StandardMaterial) || uU.specularTexture) return;
+      const {
+        r: FU,
+        g: aU,
+        b: gU
+      } = uU.specularColor;
+      0 === FU && 0 === aU && 0 === gU && (UU.SPECULARTERM = !1)
+    }(0, AU.e)({
+      disableUnusedSpecularTerm: RU
+    });
+    var fU = FU(40584),
+      lU = FU(40830);
+    const OU = new RegExp(`^#define ${dU.c}\\s*$`, "m");
+    class TU extends(CU(dU.h)) {
+      constructor(UU, uU) {
+        super(UU, uU), this.Rx = !1, uU.ditherOnlyWhileFading && (lU.g.add(UU), this.prewarmDitherTwins(UU))
+      }
+      prewarmDitherTwins(UU) {
+        const uU = new WeakSet;
+        UU.onEffectCreatedObservable.add((FU => {
+          let {
+            effect: tU,
+            subMesh: aU
+          } = FU;
+          if (this.featureState.prewarmingDither || uU.has(tU)) return;
+          uU.add(tU);
+          const gU = null === aU || void 0 === aU ? void 0 : aU.getMesh();
+          gU && !OU.test(tU.defines) && UU.vY().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(gU) || uU.delete(tU)
+          }))
+        }))
+      }
+      prewarmDither(UU) {
+        if (this.Rx || UU.uZ()) return !1;
+        const uU = new jU.e(0, 0, 0, 0, 0, UU, void 0, !1, !1);
+        this.featureState.prewarmingDither = !0;
+        try {
+          this._material.isReadyForSubMesh(UU, uU)
+        } finally {
+          this.featureState.prewarmingDither = !1
+        }
+        return null !== uU.effect
+      }
+      dispose(UU) {
+        this.Rx = !0, super.dispose(UU)
+      }
+    }
+    class HU extends(CU(oU.c)) {}
+    const mU = new Map;
+
+    function wU(UU, uU) {
+      mU.set(UU, uU)
+    }
+    wU(nU.c, vU), wU(NU.j, yU), wU(dU.h, TU), wU(AU.f, XU), wU(oU.c, HU), (0, WU.b)({
+      create: (UU, uU) => {
+        const FU = new tU.StandardMaterial(UU.name, uU);
+        return (0, fU.n)(UU, FU), FU.detailMap._pluginDefineNames
+      },
+      write: (UU, uU, FU) => {
+        (0, fU.O)(UU.mirror, uU, FU)
+      },
+      addFeature: (UU, uU, FU) => {
+        const tU = mU.get(uU.feature);
+        if (!tU) throw new Error(`${uU.feature.name} has no plugin class (registerPluginClass)`);
+        new tU(UU.mirror, uU.state, ...FU)
+      },
+      texture: (UU, uU, FU) => {
+        let {
+          url: tU,
+          noMipmap: aU,
+          invertY: gU,
+          samplingMode: nU,
+          data: NU,
+          sets: dU
+        } = FU;
+        if (!NU) {
+          const FU = new pU.b(tU, uU, aU, gU, nU);
+          return Object.assign(FU, dU), void(0, KU.N)(UU, FU)
+        }
+        const AU = {},
+          oU = new Promise(((UU, uU) => {
+            AU.onLoad = UU, AU.onError = (UU, FU) => {
+              uU(new Error(`${NU.context}: ${(null===FU||void 0===FU?void 0:FU.message)||UU||"Failed to load texture"}`))
+            }
+          })),
+          {
+            mimeType: WU,
+            bytes: xU,
+            label: LU
+          } = NU,
+          eU = {
+            noMipmap: aU,
+            invertY: !1,
+            samplingMode: nU,
+            ...AU,
+            mimeType: WU,
+            loaderOptions: void 0,
+            useSRGBBuffer: !1
+          },
+          bU = new pU.b(null, uU, eU);
+        fU.o.set(bU, oU), Object.assign(bU, dU), bU.updateURL(tU, xU);
+        const qU = bU.getInternalTexture();
+        qU && (qU.label = LU), UU.uvSet = bU.coordinatesIndex, UU.matrix.set((0, fU.L)(bU)), (0, KU.N)(UU, bU)
+      },
+      cube: (UU, uU, FU) => {
+        let {
+          rootUrl: tU,
+          files: gU,
+          noMipmap: nU,
+          luminance: NU
+        } = FU;
+        const {
+          samplingMode: dU
+        } = UU.sampler, AU = dU === (0, KU.D)(nU) ? null : () => {
+          (0, fU.I)(oU, dU)
+        }, oU = new aU.b(tU, uU, null, nU, gU, AU, null, (0, KU.B)(NU));
+        oU.coordinatesMode = pU.b.SKYBOX_MODE, (0, KU.N)(UU, oU)
+      },
+      canvas: (UU, uU, FU) => {
+        let {
+          width: tU,
+          height: aU,
+          mipmaps: nU,
+          samplingMode: NU,
+          hasAlpha: dU = !1,
+          wrap: AU = pU.b.CLAMP_ADDRESSMODE
+        } = FU;
+        const oU = new gU.d(uU, {
+          width: tU,
+          height: aU
+        }, UU, nU, NU);
+        oU.hasAlpha = dU, oU.wrapU = AU, oU.wrapV = AU;
+        const WU = (0, fU.v)(oU);
+        return (0, fU.z)(WU, oU), WU
+      }
+    })
+  },
+  44923: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => AU,
+      f: () => oU,
+      i: () => WU
+    });
+    var tU = FU(44914),
+      aU = FU(43825),
+      gU = FU(44078),
+      pU = FU(44194),
+      nU = FU(44921),
+      NU = FU(44188),
+      dU = FU(40704);
+    class AU extends pU.b {
+      constructor() {
+        super(...arguments), this.model = null, this.onGeometryUpdated = (UU, uU) => {
+          this.releaseUnlessInstanced(uU)
+        }, this.onLinked = null
+      }
+      link(UU) {
+        var uU;
+        (0, dU.m)(UU), this.model = UU, null === (uU = this.onLinked) || void 0 === uU || uU.call(this, UU)
+      }
+      relink() {
+        this.release();
+        const UU = [];
+        for (const aU of Object.values(this._vertexBuffers))
+          if (!aU.getIsInstanced()) {
+            const {
+              byteOffset: uU,
+              byteStride: FU,
+              type: tU,
+              normalized: gU
+            } = aU;
+            UU.push({
+              kind: aU.getKind(),
+              data: aU.getData(),
+              offset: uU,
+              stride: FU,
+              components: aU.getSize(),
+              glType: tU,
+              isNormalized: gU
+            })
+          } const uU = this._indices.length ? this._indices : null,
+          {
+            minimum: FU,
+            maximum: tU
+          } = this.extend;
+        this.link(new dU.f(UU, uU, this.getTotalVertices(), new Float64Array(FU.opU()), new Float64Array(tU.opU())))
+      }
+      copy(UU) {
+        if (!this.model) return super.copy(UU);
+        const uU = new AU(UU, this.vY()),
+          FU = this.WpU(void 0, !0);
+        FU && uU.setIndices(FU);
+        let pU = !1;
+        for (const gU in this._vertexBuffers) {
+          const UU = this._vertexBuffers[gU],
+            FU = UU.getData();
+          if (!FU) continue;
+          const nU = UU.getSize(),
+            {
+              type: NU,
+              byteOffset: dU,
+              byteStride: AU,
+              normalized: oU
+            } = UU;
+          pU ||= UU.isUpdatable();
+          const WU = UU.getIsInstanced() ? (FU instanceof Array ? 4 * FU.length : FU.byteLength) / AU : this.getTotalVertices(),
+            KU = (0, aU.x)(FU, nU, NU, dU, AU, WU, !0),
+            xU = {
+              updatable: UU.isUpdatable(),
+              stride: nU,
+              type: NU,
+              normalized: oU,
+              takeBufferOwnership: !0,
+              instanced: UU.getIsInstanced()
+            };
+          uU.setVerticesBuffer(new tU.h(this.uL(), KU, gU, xU), WU)
+        }
+        return uU._updatable = pU, uU._boundingInfo = new gU.e(this.extend.minimum, this.extend.maximum), uU.relink(), uU
+      }
+      static mergeMeshes(UU, uU, FU, tU, aU, gU) {
+        const NU = UU[0].vY(),
+          dU = new nU.b(UU[0].name + "_merged", NU),
+          oU = new AU(pU.b.RandomId(), NU, void 0, !1, dU);
+        try {
+          if (!nU.b.MergeMeshes(UU, uU, FU, dU, aU, gU)) return dU.dispose(), null
+        } catch (WU) {
+          throw dU.dispose(), WU
+        }
+        return oU.relink(), dU
+      }
+      removeVerticesData(UU) {
+        this.releaseUnlessInstanced(UU), super.removeVerticesData(UU)
+      }
+      dispose() {
+        this.release(), super.dispose()
+      }
+      releaseUnlessInstanced(UU) {
+        var uU;
+        UU && null !== (uU = this.getVertexBuffer(UU)) && void 0 !== uU && uU.getIsInstanced() || this.release()
+      }
+      release() {
+        this.model && ((0, dU.v)(this.model), this.model = null)
+      }
+    }
+
+    function oU(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new nU.b(UU, FU);
+      const aU = (0, dU.l)(uU),
+        {
+          positions: gU,
+          normals: oU,
+          uvs: WU,
+          indices: KU,
+          named: xU = {}
+        } = uU,
+        LU = new NU.e;
+      LU.positions = gU, LU.normals = null !== oU && void 0 !== oU ? oU : null, LU.uvs = null !== WU && void 0 !== WU ? WU : null, LU.indices = KU;
+      const eU = new AU(pU.b.RandomId(), FU, LU, !1, tU);
+      for (const {
+          kind: pU,
+          components: nU
+        }
+        of aU.vertexAttributes) pU in xU && tU.setVerticesData(pU, xU[pU], !1, nU);
+      return eU.link(aU), tU
+    }
+
+    function WU(UU, uU, FU) {
+      let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const aU = new nU.b(UU, FU),
+        {
+          positions: gU,
+          normals: pU,
+          uvs: dU,
+          indices: AU
+        } = uU;
+      return Object.assign(new NU.e, {
+        positions: gU,
+        normals: pU,
+        uvs: dU,
+        indices: AU
+      }).applyToMesh(aU, tU), aU
     }
   },
-  42060: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => PU,
-      f: () => hU
-    });
-    const qU = "ue:",
-      RU = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      DU = "[A-Za-z0-9]{1,24}",
-      VU = 15,
-      kU = new RegExp(`^${DU}$`);
-    new RegExp(`^${qU}(${[...RU,"other"].join("|")}):(?:n|k(${DU})|b(0|[1-9][0-9]?)):([01])([01])$`);
-
-    function MU(UU, oU, yU, DU, MU) {
-      const ZU = "string" === typeof UU && RU.includes(UU) ? UU : "other";
-      let nU = "n";
-      return "string" === typeof oU ? nU = kU.test(oU) ? `k${oU}` : "n" : "number" === typeof yU && Number.isInteger(yU) && yU >= 0 && yU <= VU && (nU = `b${yU}`), `${qU}${ZU}:${nU}:${DU?1:0}${MU?1:0}`
-    }
-    var ZU = yU(2014),
-      nU = yU(2107);
-    let TU = null;
-
-    function hU(UU) {
-      const oU = UU instanceof Element && UU !== document.body && UU !== document.documentElement && !(0, ZU.s)(UU) && !UU.closest("#root");
-      return {
-        editable: (0, nU.b)(UU),
-        outsideView: oU
+  44905: (UU, uU, FU) => {
+    function tU(UU, uU, FU) {
+      const tU = uU * uU * 4,
+        aU = UU[0].layers,
+        gU = aU * (UU.length - 1) + UU[UU.length - 1].layers,
+        pU = new Uint8Array(gU * tU);
+      UU.forEach(((uU, FU) => {
+        const gU = FU + 1 < UU.length ? Math.min(uU.layers, aU) : uU.layers;
+        pU.set(new Uint8Array(uU.pixels.buffer, uU.pixels.byteOffset, gU * tU), FU * aU * tU)
+      }));
+      const nU = Math.max(1, Math.min(gU, FU || gU));
+      if (nU === gU) return [{
+        pixels: pU,
+        layers: gU
+      }];
+      const NU = [];
+      for (let dU = 0; dU < gU; dU += nU) {
+        const UU = Math.min(gU, dU + nU);
+        NU.push({
+          pixels: pU.slice(dU * tU, UU * tU),
+          layers: UU - dU
+        })
       }
+      return NU
     }
+    FU.d(uU, {
+      c: () => tU,
+      d: () => gU
+    });
+    const aU = new WeakMap;
 
-    function PU(UU) {
-      return TU ??= function(UU) {
-        try {
-          const {
-            editable: oU,
-            outsideView: yU
-          } = hU(UU.target), qU = UU;
-          return MU(UU.type, qU.code, qU.button, oU, yU)
-        } catch {
-          return MU(null, null, null, !1, !1)
-        }
-      }(UU), TU
+    function gU(UU, uU, FU) {
+      var tU, gU;
+      const pU = null !== (tU = aU.get(UU)) && void 0 !== tU ? tU : new Map;
+      aU.set(UU, pU);
+      const nU = null !== (gU = pU.get(uU[0])) && void 0 !== gU ? gU : [];
+      pU.set(uU[0], nU);
+      const NU = nU.find((UU => UU.urls.length === uU.length && UU.urls.every(((UU, FU) => UU === uU[FU]))));
+      if (NU) return NU.built;
+      const dU = {
+        urls: [...uU],
+        built: FU()
+      };
+      return nU.push(dU), dU.built.catch((() => {
+        nU.splice(nU.indexOf(dU), 1)
+      })), dU.built
     }
   }
 };
