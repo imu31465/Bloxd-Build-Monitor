@@ -1,267 +1,267 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  39627: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      isMoreOptionsInFooter: () => OU,
-      showOnboardingPopup: () => TU
+  39428: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      isMoreOptionsInFooter: () => GI,
+      showOnboardingPopup: () => uI
     });
-    var tU = FU(55),
-      aU = FU(1424),
-      gU = FU(1667),
-      pU = FU(2673),
-      nU = FU(1796),
-      NU = FU(904),
-      dU = FU(5778),
-      AU = FU(1906),
-      oU = FU(384),
-      WU = FU(1900),
-      KU = FU(3516),
-      xU = FU(1331),
-      LU = FU.n(xU),
-      eU = FU(1345),
-      bU = FU(36846),
-      qU = FU(3763),
-      CU = FU(2734),
-      vU = FU(1342),
-      iU = FU(1712),
-      sU = FU(1548);
-    const GU = "OnboardingMorePanel";
+    var WI = sI(73),
+      QI = sI(1468),
+      TI = sI(1703),
+      eI = sI(2707),
+      gI = sI(1829),
+      MI = sI(944),
+      OI = sI(5718),
+      lI = sI(1976),
+      AI = sI(421),
+      cI = sI(1969),
+      zI = sI(3506),
+      JI = sI(1368),
+      qI = sI.n(JI),
+      XI = sI(1394),
+      wI = sI(36710),
+      EI = sI(3742),
+      kI = sI(2763),
+      bI = sI(1388),
+      xI = sI(1747),
+      SI = sI(1575);
+    const HI = "OnboardingMorePanel";
 
-    function PU(UU) {
+    function pI(II) {
       let {
-        open: uU,
-        onToggle: FU
-      } = UU;
+        open: RI,
+        onToggle: sI
+      } = II;
       const {
-        t: tU
-      } = (0, aU.C)();
-      return (0, sU.jsxs)("button", {
+        t: WI
+      } = (0, QI.H)();
+      return (0, SI.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": uU,
-        "aria-controls": uU ? GU : void 0,
+        "aria-expanded": RI,
+        "aria-controls": RI ? HI : void 0,
         onClick: () => {
-          uU || (0, dU.n)("more"), FU()
+          RI || (0, OI.j)("more"), sI()
         },
-        children: [tU("homePage:onboardingMoreOptions"), (0, sU.jsx)(iU.c, {
-          name: uU ? "caret-up" : "caret-down"
+        children: [WI("homePage:onboardingMoreOptions"), (0, SI.jsx)(xI.b, {
+          name: RI ? "caret-up" : "caret-down"
         })]
       })
     }
-    const hU = Object.entries(AU.e).filter((UU => {
-      let [, uU] = UU;
-      return "default" === uU.cosmeticPack
+    const vI = Object.entries(lI.d).filter((II => {
+      let [, RI] = II;
+      return "default" === RI.cosmeticPack
     }));
 
-    function EU(UU) {
-      return WU.e.default.colourGroups[UU].colours.map(((UU, uU) => {
+    function KI(II) {
+      return cI.e.default.colourGroups[II].colours.map(((II, RI) => {
         let {
-          rbg: FU,
-          order: tU
-        } = UU;
+          rbg: sI,
+          order: WI
+        } = II;
         return {
-          rbg: FU,
-          order: tU,
-          index: uU
+          rbg: sI,
+          order: WI,
+          index: RI
         }
-      })).sort(((UU, uU) => UU.order - uU.order))
+      })).sort(((II, RI) => II.order - RI.order))
     }
-    const yU = EU("eyes"),
-      cU = EU("skin");
+    const rI = KI("eyes"),
+      dI = KI("skin");
 
-    function zU(UU, uU) {
-      var FU;
-      if (void 0 === uU || "default" !== (null === (FU = (0, KU.i)(UU, uU)) || void 0 === FU ? void 0 : FU.cosmeticPack)) return null;
-      const tU = (0, KU.h)(uU);
-      return tU && [tU[0], Number(tU[1])]
-    }
-
-    function JU(UU, uU, FU) {
-      return `${UU}_${uU}_${FU}`
+    function jI(II, RI) {
+      var sI;
+      if (void 0 === RI || "default" !== (null === (sI = (0, zI.m)(II, RI)) || void 0 === sI ? void 0 : sI.cosmeticPack)) return null;
+      const WI = (0, zI.i)(RI);
+      return WI && [WI[0], Number(WI[1])]
     }
 
-    function SU(UU) {
+    function nI(II, RI, sI) {
+      return `${II}_${RI}_${sI}`
+    }
+
+    function ZI(II) {
       let {
-        label: uU,
-        colours: FU,
-        picked: tU,
-        onPick: gU
-      } = UU;
+        label: RI,
+        colours: sI,
+        picked: WI,
+        onPick: TI
+      } = II;
       const {
-        t: pU
-      } = (0, aU.C)();
-      return (0, sU.jsxs)("div", {
+        t: eI
+      } = (0, QI.H)();
+      return (0, SI.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, sU.jsx)("div", {
+        children: [(0, SI.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: uU
-        }), (0, sU.jsx)("div", {
+          children: RI
+        }), (0, SI.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": uU,
-          children: FU.map(((UU, uU) => {
+          "aria-label": RI,
+          children: sI.map(((II, RI) => {
             let {
-              rbg: FU,
-              index: aU
-            } = UU;
-            return (0, sU.jsx)("button", {
+              rbg: sI,
+              index: QI
+            } = II;
+            return (0, SI.jsx)("button", {
               type: "button",
-              className: LU()("OnboardingSwatch", {
-                OnboardingSwatchSelected: aU === tU
+              className: qI()("OnboardingSwatch", {
+                OnboardingSwatchSelected: QI === WI
               }),
               style: {
-                backgroundColor: `rgb(${FU.join(",")})`
+                backgroundColor: `rgb(${sI.join(",")})`
               },
               role: "radio",
-              "aria-checked": aU === tU,
-              "aria-label": pU("homePage:onboardingColour", {
-                number: uU + 1
+              "aria-checked": QI === WI,
+              "aria-label": eI("homePage:onboardingColour", {
+                number: RI + 1
               }),
               onClick: () => {
-                gU(aU)
+                TI(QI)
               }
-            }, aU)
+            }, QI)
           }))
         })]
       })
     }
 
-    function ZU(UU) {
+    function LI(II) {
       let {
-        moreOptions: uU,
-        onToggleMoreOptions: FU,
-        moreOptionsBelowPresets: gU
-      } = UU;
+        moreOptions: RI,
+        onToggleMoreOptions: sI,
+        moreOptionsBelowPresets: TI
+      } = II;
       const {
-        t: pU
-      } = (0, aU.C)(), {
-        userContext: nU,
-        isUserContextUpdating: NU
-      } = (0, vU.b)(), [, AU] = (0, tU.useReducer)((UU => UU + 1), 0), WU = (0, tU.useRef)({}), KU = (0, tU.useRef)(null), xU = (0, tU.useRef)({}), iU = (0, CU.c)(), EU = {
-        ...nU.getPlayerCosmetics(),
-        ...KU.current
-      }, ZU = (0, tU.useRef)(null);
-      (0, tU.useEffect)((() => {
-        var UU;
-        uU && (null === (UU = ZU.current) || void 0 === UU || UU.scrollIntoView({
+        t: eI
+      } = (0, QI.H)(), {
+        userContext: gI,
+        isUserContextUpdating: MI
+      } = (0, bI.b)(), [, lI] = (0, WI.useReducer)((II => II + 1), 0), cI = (0, WI.useRef)({}), zI = (0, WI.useRef)(null), JI = (0, WI.useRef)({}), xI = (0, kI.b)(), KI = {
+        ...gI.getPlayerCosmetics(),
+        ...zI.current
+      }, LI = (0, WI.useRef)(null);
+      (0, WI.useEffect)((() => {
+        var II;
+        RI && (null === (II = LI.current) || void 0 === II || II.scrollIntoView({
           block: "nearest"
         }))
-      }), [uU]);
-      const jU = (UU, uU) => {
-          (0, bU.e)(UU, Object.entries(uU)), iU.current ? AU() : UU.publishUpdateIfCurrent()
+      }), [RI]);
+      const CI = (II, RI) => {
+          (0, wI.b)(II, Object.entries(RI)), xI.current ? lI() : II.publishUpdateIfCurrent()
         },
-        QU = function(UU) {
+        FI = function(II) {
           let {
-            isDefault: uU = !1
+            isDefault: RI = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const FU = {
-            ...!NU && nU.isLoggedIn() ? xU.current : KU.current,
-            ...UU
+          const sI = {
+            ...!MI && gI.isLoggedIn() ? JI.current : zI.current,
+            ...II
           };
-          if (!NU) return KU.current = null, xU.current = {}, void jU(nU, FU);
-          KU.current = FU, uU || (xU.current = {
-            ...xU.current,
-            ...UU
-          }), AU(), eU.userContextManager.getCurrentUserContext().then((UU => {
-            if (KU.current !== FU) return;
-            KU.current = null;
-            const uU = xU.current;
-            xU.current = {};
-            const tU = UU.isLoggedIn() ? uU : FU;
-            0 !== Object.keys(tU).length ? jU(UU, tU) : iU.current && AU()
-          })).catch((UU => {
-            console.warn("Couldn't put on the onboarding look held for the account", UU), KU.current === FU && (KU.current = null, xU.current = {}, iU.current && AU())
+          if (!MI) return zI.current = null, JI.current = {}, void CI(gI, sI);
+          zI.current = sI, RI || (JI.current = {
+            ...JI.current,
+            ...II
+          }), lI(), XI.userContextManager.getCurrentUserContext().then((II => {
+            if (zI.current !== sI) return;
+            zI.current = null;
+            const RI = JI.current;
+            JI.current = {};
+            const WI = II.isLoggedIn() ? RI : sI;
+            0 !== Object.keys(WI).length ? CI(II, WI) : xI.current && lI()
+          })).catch((II => {
+            console.warn("Couldn't put on the onboarding look held for the account", II), zI.current === sI && (zI.current = null, JI.current = {}, xI.current && lI())
           }))
         },
-        rU = (0, tU.useRef)(!1);
-      (0, tU.useEffect)((() => {
-        rU.current || (rU.current = !0, !NU && nU.isLoggedIn() || QU((0, oU.nc)(hU)[1].cosmetics, {
+        iI = (0, WI.useRef)(!1);
+      (0, WI.useEffect)((() => {
+        iI.current || (iI.current = !0, !MI && gI.isLoggedIn() || FI((0, AI.tc)(vI)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, tU.useEffect)((() => () => {
-        nU.publishUpdateIfCurrent()
-      }), [nU]);
-      const IU = zU("eyes", EU.eyes),
-        kU = zU("skin", EU.skin);
-      return (0, sU.jsxs)(sU.Fragment, {
-        children: [(0, sU.jsx)("div", {
+      }), []), (0, WI.useEffect)((() => () => {
+        gI.publishUpdateIfCurrent()
+      }), [gI]);
+      const mI = jI("eyes", KI.eyes),
+        VI = jI("skin", KI.skin);
+      return (0, SI.jsxs)(SI.Fragment, {
+        children: [(0, SI.jsx)("div", {
           className: "OnboardingPresets",
-          children: hU.map(((UU, uU) => {
-            let [FU, {
-              cosmetics: tU
-            }] = UU;
-            const aU = function(UU, uU) {
-              return Object.entries(uU).every((uU => {
-                let [FU, tU] = uU;
-                return "skin" === FU || ("eyes" === FU ? (null === (aU = zU("eyes", UU.eyes)) || void 0 === aU ? void 0 : aU[0]) === (null === (gU = zU("eyes", tU)) || void 0 === gU ? void 0 : gU[0]) : UU[FU] === tU);
-                var aU, gU
+          children: vI.map(((II, RI) => {
+            let [sI, {
+              cosmetics: WI
+            }] = II;
+            const QI = function(II, RI) {
+              return Object.entries(RI).every((RI => {
+                let [sI, WI] = RI;
+                return "skin" === sI || ("eyes" === sI ? (null === (QI = jI("eyes", II.eyes)) || void 0 === QI ? void 0 : QI[0]) === (null === (TI = jI("eyes", WI)) || void 0 === TI ? void 0 : TI[0]) : II[sI] === WI);
+                var QI, TI
               }))
-            }(EU, tU);
-            return (0, sU.jsx)("button", {
+            }(KI, WI);
+            return (0, SI.jsx)("button", {
               type: "button",
-              className: LU()("OnboardingPreset", {
-                OnboardingPresetSelected: aU
+              className: qI()("OnboardingPreset", {
+                OnboardingPresetSelected: QI
               }),
-              "aria-label": pU("homePage:onboardingPreset", {
-                number: uU + 1
+              "aria-label": eI("homePage:onboardingPreset", {
+                number: RI + 1
               }),
-              "aria-pressed": aU,
+              "aria-pressed": QI,
               onClick: () => {
-                (0, dU.n)(`preset.${FU}`);
+                (0, OI.j)(`preset.${sI}`);
                 const {
-                  eyes: UU,
-                  skin: uU
-                } = WU.current;
-                QU({
-                  ...tU,
-                  ...void 0 !== UU && {
-                    eyes: JU("eyes", zU("eyes", tU.eyes)[0], UU)
+                  eyes: II,
+                  skin: RI
+                } = cI.current;
+                FI({
+                  ...WI,
+                  ...void 0 !== II && {
+                    eyes: nI("eyes", jI("eyes", WI.eyes)[0], II)
                   },
-                  ...void 0 !== uU && {
-                    skin: JU("skin", "0", uU)
+                  ...void 0 !== RI && {
+                    skin: nI("skin", "0", RI)
                   }
                 })
               },
-              children: (0, sU.jsx)("div", {
+              children: (0, SI.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${FU}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${sI}_preview.png)`
                 }
               })
-            }, FU)
+            }, sI)
           }))
-        }), gU && (0, sU.jsx)(PU, {
-          open: uU,
-          onToggle: FU
-        }), uU && (0, sU.jsxs)("div", {
-          ref: ZU,
-          id: GU,
+        }), TI && (0, SI.jsx)(pI, {
+          open: RI,
+          onToggle: sI
+        }), RI && (0, SI.jsxs)("div", {
+          ref: LI,
+          id: HI,
           className: "OnboardingMore",
-          children: [(0, sU.jsx)("div", {
+          children: [(0, SI.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, sU.jsx)(qU.d, {
-              cosmetics: EU
+            children: (0, SI.jsx)(EI.d, {
+              cosmetics: KI
             })
-          }), (0, sU.jsxs)("div", {
+          }), (0, SI.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, sU.jsx)(SU, {
-              label: pU("homePage:onboardingEyeColour"),
-              colours: yU,
-              picked: null === IU || void 0 === IU ? void 0 : IU[1],
-              onPick: UU => {
-                var uU;
-                (0, dU.n)("eyes"), WU.current.eyes = UU, QU({
-                  eyes: JU("eyes", null !== (uU = null === IU || void 0 === IU ? void 0 : IU[0]) && void 0 !== uU ? uU : "0", UU)
+            children: [(0, SI.jsx)(ZI, {
+              label: eI("homePage:onboardingEyeColour"),
+              colours: rI,
+              picked: null === mI || void 0 === mI ? void 0 : mI[1],
+              onPick: II => {
+                var RI;
+                (0, OI.j)("eyes"), cI.current.eyes = II, FI({
+                  eyes: nI("eyes", null !== (RI = null === mI || void 0 === mI ? void 0 : mI[0]) && void 0 !== RI ? RI : "0", II)
                 })
               }
-            }), (0, sU.jsx)(SU, {
-              label: pU("homePage:onboardingSkinColour"),
-              colours: cU,
-              picked: null === kU || void 0 === kU ? void 0 : kU[1],
-              onPick: UU => {
-                (0, dU.n)("skin"), WU.current.skin = UU, QU({
-                  skin: JU("skin", "0", UU)
+            }), (0, SI.jsx)(ZI, {
+              label: eI("homePage:onboardingSkinColour"),
+              colours: dI,
+              picked: null === VI || void 0 === VI ? void 0 : VI[1],
+              onPick: II => {
+                (0, OI.j)("skin"), cI.current.skin = II, FI({
+                  skin: nI("skin", "0", II)
                 })
               }
             })]
@@ -269,468 +269,468 @@ export const modules = {
         })]
       })
     }
-    var jU = FU(301),
-      QU = FU(101),
-      rU = FU(2657);
+    var CI = sI(329),
+      FI = sI(117),
+      iI = sI(2699);
 
-    function IU(UU) {
+    function mI(II) {
       let {
-        disabled: uU,
-        loading: FU,
-        onPress: tU,
-        withIcon: gU
-      } = UU;
+        disabled: RI,
+        loading: sI,
+        onPress: WI,
+        withIcon: TI
+      } = II;
       const {
-        t: pU
-      } = (0, aU.C)();
-      return (0, sU.jsxs)(nU.f, {
+        t: eI
+      } = (0, QI.H)();
+      return (0, SI.jsxs)(gI.g, {
         className: "OnboardingSignInButton",
-        disabled: uU,
-        loading: FU,
-        onClick: tU,
-        children: [gU && (0, sU.jsx)(iU.c, {
+        disabled: RI,
+        loading: sI,
+        onClick: WI,
+        children: [TI && (0, SI.jsx)(xI.b, {
           name: "user"
-        }), pU("appPrompts:signInAction")]
+        }), eI("appPrompts:signInAction")]
       })
     }
 
-    function kU(UU) {
+    function VI(II) {
       const {
-        t: uU
-      } = (0, aU.C)();
-      return (0, sU.jsxs)("div", {
+        t: RI
+      } = (0, QI.H)();
+      return (0, SI.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, sU.jsx)(iU.c, {
+        children: [(0, SI.jsx)(xI.b, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, sU.jsxs)("div", {
+        }), (0, SI.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, sU.jsx)("span", {
-            children: uU("appPrompts:signInTitle")
-          }), (0, sU.jsx)("span", {
+          children: [(0, SI.jsx)("span", {
+            children: RI("appPrompts:signInTitle")
+          }), (0, SI.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: uU("appPrompts:optional")
+            children: RI("appPrompts:optional")
           })]
-        }), (0, sU.jsx)(IU, {
-          ...UU,
+        }), (0, SI.jsx)(mI, {
+          ...II,
           withIcon: !1
         })]
       })
     }
-    var BU = FU(1518),
-      MU = FU(22),
-      XU = FU(36608),
-      RU = FU(1811),
-      fU = FU(2075);
+    var DI = sI(1541),
+      BI = sI(30),
+      tI = sI(36463),
+      fI = sI(1845),
+      YI = sI(2129);
 
-    function lU(UU) {
+    function UI(II) {
       const {
-        t: uU
-      } = (0, aU.C)(), {
-        userContext: FU,
-        isUserContextUpdating: gU
-      } = (0, vU.b)(), pU = gU ? null : FU.getPlayerName(), NU = (0, tU.useRef)(null), [AU, oU] = (0, tU.useState)((() => null === pU ? (0, BU.c)() : null)), [WU, KU] = (0, tU.useState)(null), [xU, LU] = (0, tU.useState)(!1), eU = (0, tU.useRef)("oo"), bU = (0, CU.c)(), qU = (0, tU.useRef)(null !== AU), GU = (0, tU.useRef)(!1), PU = (0, tU.useRef)(null), hU = null !== AU && void 0 !== AU ? AU : pU, EU = (0, tU.useRef)(null), yU = UU => {
-        NU.current && (NU.current.value = UU), oU(UU)
-      }, cU = (0, tU.useRef)(!1);
-      (0, tU.useEffect)((() => {
-        var UU, uU;
-        !xU && cU.current && (cU.current = !1, null === (UU = NU.current) || void 0 === UU || UU.focus(), null === (uU = NU.current) || void 0 === uU || uU.select())
-      }), [xU]);
-      const zU = (0, tU.useRef)(null);
-      (0, tU.useEffect)((() => {
-        var UU;
-        null !== WU && (null === (UU = zU.current) || void 0 === UU || UU.scrollIntoView({
+        t: RI
+      } = (0, QI.H)(), {
+        userContext: sI,
+        isUserContextUpdating: TI
+      } = (0, bI.b)(), eI = TI ? null : sI.getPlayerName(), MI = (0, WI.useRef)(null), [lI, AI] = (0, WI.useState)((() => null === eI ? (0, DI.f)() : null)), [cI, zI] = (0, WI.useState)(null), [JI, qI] = (0, WI.useState)(!1), XI = (0, WI.useRef)("gA"), wI = (0, kI.b)(), EI = (0, WI.useRef)(null !== lI), HI = (0, WI.useRef)(!1), pI = (0, WI.useRef)(null), vI = null !== lI && void 0 !== lI ? lI : eI, KI = (0, WI.useRef)(null), rI = II => {
+        MI.current && (MI.current.value = II), AI(II)
+      }, dI = (0, WI.useRef)(!1);
+      (0, WI.useEffect)((() => {
+        var II, RI;
+        !JI && dI.current && (dI.current = !1, null === (II = MI.current) || void 0 === II || II.focus(), null === (RI = MI.current) || void 0 === RI || RI.select())
+      }), [JI]);
+      const jI = (0, WI.useRef)(null);
+      (0, WI.useEffect)((() => {
+        var II;
+        null !== cI && (null === (II = jI.current) || void 0 === II || II.scrollIntoView({
           block: "nearest"
         }))
-      }), [WU]);
-      const JU = (UU, uU) => {
-        const FU = document.activeElement === NU.current || cU.current;
-        LU(!0), KU(null), UU.then((UU => {
-          bU.current && (LU(!1), cU.current = FU, uU(UU))
+      }), [cI]);
+      const nI = (II, RI) => {
+        const sI = document.activeElement === MI.current || dI.current;
+        qI(!0), zI(null), II.then((II => {
+          wI.current && (qI(!1), dI.current = sI, RI(II))
         }))
       };
-      (0, tU.useEffect)((() => {
-        var UU, uU;
-        MU.d.get("isTouchScreen") || (null === (UU = NU.current) || void 0 === UU || UU.focus(), null === (uU = NU.current) || void 0 === uU || uU.select())
+      (0, WI.useEffect)((() => {
+        var II, RI;
+        BI.b.get("isTouchScreen") || (null === (II = MI.current) || void 0 === II || II.focus(), null === (RI = MI.current) || void 0 === RI || RI.select())
       }), []);
-      const SU = () => {
-          (0, dU.p)(eU.current), UU()
+      const ZI = () => {
+          (0, OI.n)(XI.current), II()
         },
-        ZU = (UU, uU) => {
-          var FU, tU;
-          if (PU.current === UU) return eU.current = null !== (FU = null === (tU = EU.current) || void 0 === tU ? void 0 : tU.outcome) && void 0 !== FU ? FU : "oo", void SU();
-          PU.current = UU, KU(uU)
+        LI = (II, RI) => {
+          var sI, WI;
+          if (pI.current === II) return XI.current = null !== (sI = null === (WI = KI.current) || void 0 === WI ? void 0 : WI.outcome) && void 0 !== sI ? sI : "gA", void ZI();
+          pI.current = II, zI(RI)
         },
-        jU = UU => "refused" === UU.outcome ? UU.message : uU((0, XU.f)(UU.failure)),
-        QU = UU => !(UU.length >= BU.k) && (KU({
+        CI = II => "refused" === II.outcome ? II.message : RI((0, tI.i)(II.failure)),
+        FI = II => !(II.length >= DI.i) && (zI({
           kind: "error",
-          message: uU("homePage:changeNameMinLengthError", {
-            length: BU.k
+          message: RI("homePage:changeNameMinLengthError", {
+            length: DI.i
           })
         }), !0),
-        rU = UU => {
-          var tU, aU, gU;
-          UU.toLowerCase() !== (null === (tU = null !== (aU = null === (gU = EU.current) || void 0 === gU ? void 0 : gU.name) && void 0 !== aU ? aU : pU) || void 0 === tU ? void 0 : tU.toLowerCase()) ? QU(UU) || JU((0, XU.e)(FU, UU), (FU => {
-            "taken" !== FU.outcome ? "refused" !== FU.outcome && "failed" !== FU.outcome ? FU.name !== UU ? (eU.current = "suffixed", EU.current = {
-              name: FU.name,
-              outcome: eU.current
-            }, yU(FU.name), KU({
+        iI = II => {
+          var WI, QI, TI;
+          II.toLowerCase() !== (null === (WI = null !== (QI = null === (TI = KI.current) || void 0 === TI ? void 0 : TI.name) && void 0 !== QI ? QI : eI) || void 0 === WI ? void 0 : WI.toLowerCase()) ? FI(II) || nI((0, tI.e)(sI, II), (sI => {
+            "taken" !== sI.outcome ? "refused" !== sI.outcome && "failed" !== sI.outcome ? sI.name !== II ? (XI.current = "suffixed", KI.current = {
+              name: sI.name,
+              outcome: XI.current
+            }, rI(sI.name), zI({
               kind: "suffixed",
-              taken: UU,
-              name: FU.name
-            })) : SU() : ZU(UU, {
+              taken: II,
+              name: sI.name
+            })) : ZI() : LI(II, {
               kind: "error",
-              message: jU(FU)
-            }) : ZU(UU, {
+              message: CI(sI)
+            }) : LI(II, {
               kind: "error",
-              message: uU("homePage:onboardingNameAllTaken")
+              message: RI("homePage:onboardingNameAllTaken")
             })
-          })) : SU()
+          })) : ZI()
         };
-      (0, tU.useEffect)((() => {
-        if (!xU || null !== pU || !GU.current) return;
-        const UU = setTimeout((() => {
-          GU.current = !1, LU(!1), ZU(hU, {
+      (0, WI.useEffect)((() => {
+        if (!JI || null !== eI || !HI.current) return;
+        const II = setTimeout((() => {
+          HI.current = !1, qI(!1), LI(vI, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(II)
         }
-      }), [xU, pU]), (0, tU.useEffect)((() => {
-        if (null === pU) return;
-        const UU = qU.current && "oo" === eU.current && FU.isLoggedIn();
-        qU.current = !1, PU.current = null, "noAccount" === (null === WU || void 0 === WU ? void 0 : WU.kind) && KU(null), UU && yU(pU), GU.current && (GU.current = !1, LU(!1), rU(UU ? pU : hU))
-      }), [pU]);
-      const IU = "error" === (null === WU || void 0 === WU ? void 0 : WU.kind) ? WU.message : "noAccount" === (null === WU || void 0 === WU ? void 0 : WU.kind) ? uU("homePage:onboardingNameNoAccount") : null;
+      }), [JI, eI]), (0, WI.useEffect)((() => {
+        if (null === eI) return;
+        const II = EI.current && "gA" === XI.current && sI.isLoggedIn();
+        EI.current = !1, pI.current = null, "noAccount" === (null === cI || void 0 === cI ? void 0 : cI.kind) && zI(null), II && rI(eI), HI.current && (HI.current = !1, qI(!1), iI(II ? eI : vI))
+      }), [eI]);
+      const mI = "error" === (null === cI || void 0 === cI ? void 0 : cI.kind) ? cI.message : "noAccount" === (null === cI || void 0 === cI ? void 0 : cI.kind) ? RI("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, sU.jsxs)("div", {
+        field: (0, SI.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: zU,
-          children: [(0, sU.jsx)("div", {
+          ref: jI,
+          children: [(0, SI.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: uU("general:name")
-          }), null === hU && (0, sU.jsx)(RU.d, {}), null !== hU && (0, sU.jsxs)("div", {
+            children: RI("general:name")
+          }), null === vI && (0, SI.jsx)(fI.b, {}), null !== vI && (0, SI.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, sU.jsx)(fU.c, {
+            children: [(0, SI.jsx)(YI.d, {
               className: "OnboardingNameInput",
-              ariaLabel: uU("general:name"),
-              maxLength: BU.g,
-              defaultValue: hU,
-              domRef: NU,
-              forcedText: xU ? hU : null,
+              ariaLabel: RI("general:name"),
+              maxLength: DI.h,
+              defaultValue: vI,
+              domRef: MI,
+              forcedText: JI ? vI : null,
               onEnter: () => {
-                var UU;
-                null === (UU = NU.current) || void 0 === UU || UU.blur()
+                var II;
+                null === (II = MI.current) || void 0 === II || II.blur()
               },
-              onValueChange: UU => {
-                const FU = (0, BU.q)(UU);
-                FU !== UU && NU.current && (NU.current.value = FU), KU(FU !== UU ? {
+              onValueChange: II => {
+                const sI = (0, DI.n)(II);
+                sI !== II && MI.current && (MI.current.value = sI), zI(sI !== II ? {
                   kind: "error",
-                  message: uU("homePage:nameCharacters")
-                } : null), FU !== hU && (eU.current = "changed"), oU(FU)
+                  message: RI("homePage:nameCharacters")
+                } : null), sI !== vI && (XI.current = "changed"), AI(sI)
               }
-            }), (0, sU.jsx)(nU.f, {
+            }), (0, SI.jsx)(gI.g, {
               className: "OnboardingRandomName",
-              ariaLabel: uU("homePage:onboardingRandomName"),
-              disabled: xU,
+              ariaLabel: RI("homePage:onboardingRandomName"),
+              disabled: JI,
               onClick: () => {
                 (() => {
-                  if (KU(null), null === pU || FU.isLoggedIn()) return yU((0, BU.c)()), void(eU.current = "rolled");
-                  JU((0, XU.j)(FU), (UU => {
-                    var uU, tU;
-                    if ("refused" === UU.outcome || "failed" === UU.outcome) return yU(FU.getPlayerName()), eU.current = null !== (uU = null === (tU = EU.current) || void 0 === tU ? void 0 : tU.outcome) && void 0 !== uU ? uU : "oo", void KU({
+                  if (zI(null), null === eI || sI.isLoggedIn()) return rI((0, DI.f)()), void(XI.current = "rolled");
+                  nI((0, tI.n)(sI), (II => {
+                    var RI, WI;
+                    if ("refused" === II.outcome || "failed" === II.outcome) return rI(sI.getPlayerName()), XI.current = null !== (RI = null === (WI = KI.current) || void 0 === WI ? void 0 : WI.outcome) && void 0 !== RI ? RI : "gA", void zI({
                       kind: "error",
-                      message: jU(UU)
+                      message: CI(II)
                     });
-                    eU.current = "rolled", EU.current = {
-                      name: UU.name,
+                    XI.current = "rolled", KI.current = {
+                      name: II.name,
                       outcome: "rolled"
-                    }, yU(UU.name)
+                    }, rI(II.name)
                   }))
                 })()
               },
-              children: (0, sU.jsx)(iU.c, {
+              children: (0, SI.jsx)(xI.b, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === WU || void 0 === WU ? void 0 : WU.kind) && (0, sU.jsx)("div", {
+          }), "suffixed" === (null === cI || void 0 === cI ? void 0 : cI.kind) && (0, SI.jsx)("div", {
             className: "OnboardingNameNote",
-            children: uU("homePage:onboardingNameSuffixed", {
-              taken: WU.taken,
-              name: WU.name
+            children: RI("homePage:onboardingNameSuffixed", {
+              taken: cI.taken,
+              name: cI.name
             })
-          }), null !== IU && (0, sU.jsx)("div", {
+          }), null !== mI && (0, SI.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: IU
+            children: mI
           })]
         }),
         submit: () => {
-          if (!xU && null !== hU) {
-            if (null === pU) {
-              if (QU(hU)) return;
-              return cU.current = document.activeElement === NU.current, GU.current = !0, LU(!0), void KU(null)
+          if (!JI && null !== vI) {
+            if (null === eI) {
+              if (FI(vI)) return;
+              return dI.current = document.activeElement === MI.current, HI.current = !0, qI(!0), void zI(null)
             }
-            rU(hU)
+            iI(vI)
           }
         },
-        busy: xU,
-        ready: null !== hU
+        busy: JI,
+        ready: null !== vI
       }
     }
 
-    function OU(UU) {
-      return UU < 500
+    function GI(II) {
+      return II < 500
     }
 
-    function TU() {
-      const UU = {
+    function uI() {
+      const II = {
           finished: !1,
           signIn: !1
         },
-        uU = {
+        RI = {
           press: null
         };
-      return gU.NotificationProvider.showCustomPopup({
-        body: FU => (0, sU.jsx)(HU, {
-          onFinish: uU => {
-            UU.finished || ((0, dU.j)(), uU && (0, dU.y)(), UU.finished = !0, UU.signIn = uU, FU())
+      return TI.NotificationProvider.showCustomPopup({
+        body: sI => (0, SI.jsx)(NI, {
+          onFinish: RI => {
+            II.finished || ((0, OI.i)(), RI && (0, OI.v)(), II.finished = !0, II.signIn = RI, sI())
           },
-          doneRef: uU
+          doneRef: RI
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         dismiss: () => {
-          var UU;
-          null === (UU = uU.press) || void 0 === UU || UU.call(uU)
+          var II;
+          null === (II = RI.press) || void 0 === II || II.call(RI)
         },
         onClose: () => {
-          UU.finished || (0, dU.g)(), UU.signIn && (0, pU.b)()
+          II.finished || (0, OI.f)(), II.signIn && (0, eI.d)()
         }
       })
     }
 
-    function HU(UU) {
+    function NI(II) {
       let {
-        onFinish: uU,
-        doneRef: FU
-      } = UU;
+        onFinish: RI,
+        doneRef: sI
+      } = II;
       const {
-        t: gU
-      } = (0, aU.C)(), [pU, AU] = (0, tU.useState)(!1), oU = (0, tU.useRef)(!1), WU = lU((() => {
-        uU(oU.current)
-      })), KU = UU => {
-        oU.current = UU, AU(UU), WU.submit()
+        t: TI
+      } = (0, QI.H)(), [eI, lI] = (0, WI.useState)(!1), AI = (0, WI.useRef)(!1), cI = UI((() => {
+        RI(AI.current)
+      })), zI = II => {
+        AI.current = II, lI(II), cI.submit()
       };
-      (0, tU.useEffect)((() => {
-        !WU.busy && pU && AU(!1)
-      }), [WU.busy, pU]);
-      const xU = WU.busy ? pU ? "signIn" : "done" : null,
-        LU = UU => ({
-          loading: xU === UU,
-          disabled: !WU.ready || null !== xU && xU !== UU
+      (0, WI.useEffect)((() => {
+        !cI.busy && eI && lI(!1)
+      }), [cI.busy, eI]);
+      const JI = cI.busy ? eI ? "signIn" : "done" : null,
+        qI = II => ({
+          loading: JI === II,
+          disabled: !cI.ready || null !== JI && JI !== II
         }),
-        eU = WU.ready && !WU.busy ? () => {
-          KU(!1)
+        XI = cI.ready && !cI.busy ? () => {
+          zI(!1)
         } : null,
-        bU = function() {
-          const UU = "one_screen_signin" === jU.d.onboarding_popup_v1 && (0, QU.isMobileApp)(),
-            [uU, FU] = (0, tU.useState)(!1),
-            aU = (0, CU.c)();
-          (0, tU.useEffect)((() => {
-            UU && (0, rU.g)().then((UU => {
-              aU.current && FU(UU)
+        wI = function() {
+          const II = "one_screen_signin" === CI.b.onboarding_popup_v1 && (0, FI.isMobileApp)(),
+            [RI, sI] = (0, WI.useState)(!1),
+            QI = (0, kI.b)();
+          (0, WI.useEffect)((() => {
+            II && (0, iI.f)().then((II => {
+              QI.current && sI(II)
             }))
-          }), [UU, aU]);
+          }), [II, QI]);
           const {
-            userContext: gU,
-            isUserContextUpdating: pU
-          } = (0, vU.b)(), [nU, NU] = (0, tU.useState)(!pU);
-          (0, tU.useEffect)((() => {
-            pU || NU(!0)
-          }), [pU]);
-          const AU = UU && uU && nU && !gU.isLoggedIn(),
-            oU = (0, tU.useRef)(!1);
-          return (0, tU.useEffect)((() => {
-            AU && !oU.current && (oU.current = !0, (0, dU.u)())
-          }), [AU]), AU
+            userContext: TI,
+            isUserContextUpdating: eI
+          } = (0, bI.b)(), [gI, MI] = (0, WI.useState)(!eI);
+          (0, WI.useEffect)((() => {
+            eI || MI(!0)
+          }), [eI]);
+          const lI = II && RI && gI && !TI.isLoggedIn(),
+            AI = (0, WI.useRef)(!1);
+          return (0, WI.useEffect)((() => {
+            lI && !AI.current && (AI.current = !0, (0, OI.t)())
+          }), [lI]), lI
         }(),
-        qU = () => {
-          KU(!0)
+        EI = () => {
+          zI(!0)
         };
-      (0, tU.useEffect)((() => (FU.press = eU, () => {
-        FU.press = null
+      (0, WI.useEffect)((() => (sI.press = XI, () => {
+        sI.press = null
       })));
-      const [iU, GU] = (0, tU.useState)(!1), hU = (0, NU.m)(((UU, uU) => OU(uU))), EU = () => {
-        GU(!iU)
+      const [xI, HI] = (0, WI.useState)(!1), vI = (0, MI.m)(((II, RI) => GI(RI))), KI = () => {
+        HI(!xI)
       };
-      return (0, tU.useEffect)((() => {
-        (0, dU.t)()
-      }), []), (0, sU.jsxs)("div", {
+      return (0, WI.useEffect)((() => {
+        (0, OI.r)()
+      }), []), (0, SI.jsxs)("div", {
         className: "Onboarding",
-        children: [(0, sU.jsx)("div", {
+        children: [(0, SI.jsx)("div", {
           className: "OnboardingTitle",
-          children: gU("homePage:onboardingTitle")
-        }), (0, sU.jsxs)("div", {
+          children: TI("homePage:onboardingTitle")
+        }), (0, SI.jsxs)("div", {
           className: "OnboardingBody",
-          children: [WU.field, (0, sU.jsx)(ZU, {
-            moreOptions: iU,
-            onToggleMoreOptions: EU,
-            moreOptionsBelowPresets: !hU
+          children: [cI.field, (0, SI.jsx)(LI, {
+            moreOptions: xI,
+            onToggleMoreOptions: KI,
+            moreOptionsBelowPresets: !vI
           })]
-        }), bU && !hU && (0, sU.jsx)(kU, {
-          ...LU("signIn"),
-          onPress: qU
-        }), (0, sU.jsxs)("div", {
+        }), wI && !vI && (0, SI.jsx)(VI, {
+          ...qI("signIn"),
+          onPress: EI
+        }), (0, SI.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [hU && (0, sU.jsx)(PU, {
-            open: iU,
-            onToggle: EU
-          }), bU && hU && (0, sU.jsx)(IU, {
-            ...LU("signIn"),
-            onPress: qU,
+          children: [vI && (0, SI.jsx)(pI, {
+            open: xI,
+            onToggle: KI
+          }), wI && vI && (0, SI.jsx)(mI, {
+            ...qI("signIn"),
+            onPress: EI,
             withIcon: !0
-          }), (0, sU.jsx)(nU.r, {
+          }), (0, SI.jsx)(gI.s, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...LU("done"),
+            ...qI("done"),
             onClick: () => {
-              KU(!1)
+              zI(!1)
             },
-            children: gU("homePage:onboardingDone")
+            children: TI("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  36846: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU
+  36710: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => eI
     });
-    var tU = FU(2400),
-      aU = FU(1849);
-    const gU = new class {
+    var WI = sI(2452),
+      QI = sI(1895);
+    const TI = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(UU, uU) {
-        UU !== this.userContext && this.sendHeld(), this.userContext = UU;
-        for (const [tU, aU] of uU) this.pending.set(tU, aU);
+      save(II, RI) {
+        II !== this.userContext && this.sendHeld(), this.userContext = II;
+        for (const [WI, QI] of RI) this.pending.set(WI, QI);
         if (null !== this.timer) return;
-        const FU = this.lastSentAt + 1100 - Date.now();
-        FU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
+        const sI = this.lastSentAt + 1100 - Date.now();
+        sI <= 0 ? this.send(II) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), FU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), sI), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(UU) {
-        const uU = Array.from(this.pending, (UU => {
-          let [uU, FU] = UU;
+      send(II) {
+        const RI = Array.from(this.pending, (II => {
+          let [RI, sI] = II;
           return {
-            hU: uU,
-            EU: FU
+            vI: RI,
+            KI: sI
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), aU.e.updateCosmetics(UU, uU).catch((UU => {
-          console.error("Failed to update cosmetics", UU)
+        this.pending.clear(), this.lastSentAt = Date.now(), QI.c.updateCosmetics(II, RI).catch((II => {
+          console.error("Failed to update cosmetics", II)
         }))
       }
     };
 
-    function pU(UU, uU) {
-      for (const [FU, tU] of uU) UU.setPlayerCosmetics(FU, tU);
-      if (null === tU.gameBridge.latest("connectedGame").websocketUrl) gU.save(UU, uU);
+    function eI(II, RI) {
+      for (const [sI, WI] of RI) II.setPlayerCosmetics(sI, WI);
+      if (null === WI.gameBridge.latest("connectedGame").websocketUrl) TI.save(II, RI);
       else
-        for (const [FU, aU] of uU) tU.gameBridge.send("updateMyCosmetic", {
-          hU: FU,
-          EU: aU
+        for (const [sI, QI] of RI) WI.gameBridge.send("updateMyCosmetic", {
+          vI: sI,
+          KI: QI
         })
     }
   },
-  36608: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => qU,
-      f: () => dU,
-      h: () => LU,
-      j: () => xU
+  36463: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => EI,
+      i: () => OI,
+      m: () => qI,
+      n: () => JI
     });
-    var tU = FU(177),
-      aU = FU(1518),
-      gU = FU(1437),
-      pU = FU(1345),
-      nU = FU(2150);
-    const NU = {
+    var WI = sI(197),
+      QI = sI(1541),
+      TI = sI(1475),
+      eI = sI(1394),
+      gI = sI(2192);
+    const MI = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function dU(UU) {
-      return NU[UU]
+    function OI(II) {
+      return MI[II]
     }
 
-    function AU(UU) {
-      return (0, nU.e)(UU) ? "outdated" : UU instanceof tU.c ? 429 === UU.httpCode ? "busy" : "server" : "offline"
+    function lI(II) {
+      return (0, gI.b)(II) ? "outdated" : II instanceof WI.c ? 429 === II.httpCode ? "busy" : "server" : "offline"
     }
 
-    function oU(UU, uU, FU) {
-      return (0, pU.postJsonWithMetricsCookiesAndJsonResponse)(`${gU.clientSideServerUrls.indexUrl}${uU}`, FU, {
+    function AI(II, RI, sI) {
+      return (0, eI.postJsonWithMetricsCookiesAndJsonResponse)(`${TI.clientSideServerUrls.indexUrl}${RI}`, sI, {
         retries: 3
-      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", uU, UU), {
+      }, II.getMetricsCookies()).catch((II => (console.error("Bad response from the server when trying to change name:", RI, II), {
         outcome: "failed",
-        failure: AU(UU)
+        failure: lI(II)
       })))
     }
 
-    function WU(UU) {
-      return "outcome" in UU && "failed" === UU.outcome
+    function cI(II) {
+      return "outcome" in II && "failed" === II.outcome
     }
 
-    function KU(UU) {
-      return console.error("Error when trying to get with new name from DB", UU), {
+    function zI(II) {
+      return console.error("Error when trying to get with new name from DB", II), {
         outcome: "refused",
-        message: UU
+        message: II
       }
     }
-    async function xU(UU) {
-      const uU = await oU(UU, "/index/name/random", {});
-      return WU(uU) ? uU : "err" in uU ? KU(uU.err) : (UU.setPlayerName(uU.name), {
+    async function JI(II) {
+      const RI = await AI(II, "/index/name/random", {});
+      return cI(RI) ? RI : "err" in RI ? zI(RI.err) : (II.setPlayerName(RI.name), {
         outcome: "changed",
-        name: uU.name
+        name: RI.name
       })
     }
-    async function LU(UU, uU) {
-      const FU = await oU(UU, "/index/name/update", {
-        name: uU
+    async function qI(II, RI) {
+      const sI = await AI(II, "/index/name/update", {
+        name: RI
       });
-      return WU(FU) ? FU : "err" in FU ? KU(FU.err) : FU.nameExists ? {
+      return cI(sI) ? sI : "err" in sI ? zI(sI.err) : sI.nameExists ? {
         outcome: "taken"
-      } : (UU.setPlayerName(uU), {
+      } : (II.setPlayerName(RI), {
         outcome: "changed",
-        name: uU
+        name: RI
       })
     }
 
-    function eU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const tU = 1 === uU ? 1 : 10 ** (uU - 1),
-        gU = String(tU + Math.floor(FU() * (10 ** uU - tU)));
-      return `${UU.slice(0,aU.g-uU)}${gU}`
+    function XI(II, RI) {
+      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const WI = 1 === RI ? 1 : 10 ** (RI - 1),
+        TI = String(WI + Math.floor(sI() * (10 ** RI - WI)));
+      return `${II.slice(0,QI.h-RI)}${TI}`
     }
-    const bU = [1, 2, 3, 4];
-    async function qU(UU, uU) {
-      const FU = await LU(UU, uU);
-      if ("taken" !== FU.outcome) return FU;
-      for (const tU of bU) {
-        const FU = eU(uU, tU),
-          aU = await LU(UU, FU);
-        if ("taken" !== aU.outcome) return aU
+    const wI = [1, 2, 3, 4];
+    async function EI(II, RI) {
+      const sI = await qI(II, RI);
+      if ("taken" !== sI.outcome) return sI;
+      for (const WI of wI) {
+        const sI = XI(RI, WI),
+          QI = await qI(II, sI);
+        if ("taken" !== QI.outcome) return QI
       }
       return {
         outcome: "taken"
@@ -739,4 +739,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,197 +1,197 @@
 export const id = 746;
 export const ids = [746];
 export const modules = {
-  67938: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      rebuildScenePbrPipelines: () => nU,
-      rebuildSceneRenderables: () => NU
+  67765: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      rebuildScenePbrPipelines: () => gI,
+      rebuildSceneRenderables: () => MI
     });
-    var tU = FU(56798),
-      aU = (UU, uU) => UU.order - uU.order,
-      gU = 8,
-      pU = UU => NU(UU);
-    async function nU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await dU(UU, "pbr", uU)
+    var WI = sI(56615),
+      QI = (II, RI) => II.order - RI.order,
+      TI = 8,
+      eI = II => MI(II);
+    async function gI(II) {
+      let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await OI(II, "pbr", RI)
     }
-    async function NU(UU) {
-      await dU(UU, void 0, !1)
+    async function MI(II) {
+      await OI(II, void 0, !1)
     }
-    async function dU(UU, uU, nU) {
-      const NU = UU;
-      if (!NU._built && !nU) return;
-      const dU = NU._lightListVersion ?? 0,
-        AU = NU.surface.engine,
-        oU = UU => {
-          NU._z ? UU.forEach((UU => UU())) : (0, tU.e)(AU, (() => UU.forEach((UU => UU()))))
+    async function OI(II, RI, gI) {
+      const MI = II;
+      if (!MI._built && !gI) return;
+      const OI = MI._lightListVersion ?? 0,
+        lI = MI.surface.engine,
+        AI = II => {
+          MI._z ? II.forEach((II => II())) : (0, WI.h)(lI, (() => II.forEach((II => II()))))
         };
-      let WU = !1,
-        KU = !1,
-        xU = !1,
-        LU = !1;
+      let cI = !1,
+        zI = !1,
+        JI = !1,
+        qI = !1;
       try {
-        for (let UU = 1;; UU++) {
-          if (void 0 !== uU) {
-            await eU();
+        for (let II = 1;; II++) {
+          if (void 0 !== RI) {
+            await XI();
             break
           }
-          if (qU(NU), await eU(), !bU(NU)) break;
-          if (UU >= gU) {
-            NU._rebuildHook = pU, LU = !0, KU = !0;
+          if (EI(MI), await XI(), !wI(MI)) break;
+          if (II >= TI) {
+            MI._rebuildHook = eI, qI = !0, zI = !0;
             break
           }
         }
-        xU = !0
+        JI = !0
       } finally {
-        if (WU && (NU._renderables.sort(aU), NU._renderableVersion++, NU._materialEpoch++, NU._built && NU._frameGraph.build()), void 0 === uU && xU && !KU && (NU._lightListVersion ?? 0) === dU) {
-          const UU = NU._pendingTopologyRetirements?.splice(0);
-          UU?.length && oU(UU), LU || (NU._rebuildHook = void 0)
+        if (cI && (MI._renderables.sort(QI), MI._renderableVersion++, MI._materialEpoch++, MI._built && MI._frameGraph.build()), void 0 === RI && JI && !zI && (MI._lightListVersion ?? 0) === OI) {
+          const II = MI._pendingTopologyRetirements?.splice(0);
+          II?.length && AI(II), qI || (MI._rebuildHook = void 0)
         }
       }
-      async function eU() {
-        for (const [UU, tU] of NU._groups) {
-          if (void 0 !== uU && UU._materialFamily !== uU) continue;
-          if (0 === tU.length) {
-            (tU.o || tU.r) && (CU(UU, tU), WU = !0);
+      async function XI() {
+        for (const [II, WI] of MI._groups) {
+          if (void 0 !== RI && II._materialFamily !== RI) continue;
+          if (0 === WI.length) {
+            (WI.o || WI.r) && (kI(II, WI), cI = !0);
             continue
           }
-          const aU = NU._runtimeBuilds;
-          await (aU?.wait(tU));
-          let gU = !1;
-          const nU = async () => {
-            const uU = NU._runtimeBuilds,
-              FU = [...tU].filter((uU => NU.meshes.includes(uU) && uU.material?._buildGroup === UU));
-            if (0 === FU.length) return void CU(UU, tU);
-            const pU = !!tU.r,
-              nU = NU._disposables.length,
-              dU = new Map,
-              AU = new Map(FU.map((UU => [UU, UU.material])));
-            for (const UU of FU) {
-              const FU = NU._meshDisposables.get(UU);
-              FU && (dU.set(UU, FU), NU._meshDisposables.delete(UU), uU?.holdPendingDisposers(UU, FU))
+          const QI = MI._runtimeBuilds;
+          await (QI?.wait(WI));
+          let TI = !1;
+          const gI = async () => {
+            const RI = MI._runtimeBuilds,
+              sI = [...WI].filter((RI => MI.meshes.includes(RI) && RI.material?._buildGroup === II));
+            if (0 === sI.length) return void kI(II, WI);
+            const eI = !!WI.r,
+              gI = MI._disposables.length,
+              OI = new Map,
+              lI = new Map(sI.map((II => [II, II.material])));
+            for (const II of sI) {
+              const sI = MI._meshDisposables.get(II);
+              sI && (OI.set(II, sI), MI._meshDisposables.delete(II), RI?.holdPendingDisposers(II, sI))
             }
-            let WU, KU;
-            NU._p = UU => (KU = UU, !0);
+            let cI, zI;
+            MI._p = II => (zI = II, !0);
             try {
-              WU = await UU(NU, FU)
-            } catch (sU) {
-              KU?.[1]();
-              for (const aU of FU) {
-                const FU = dU.get(aU),
-                  gU = NU._meshDisposables.get(aU);
-                if (gU && gU !== FU)
-                  for (const UU of gU) UU();
-                const pU = NU.meshes.includes(aU) && aU.material === AU.get(aU) && aU.material?._buildGroup === UU && tU.includes(aU);
-                FU && pU ? NU._meshDisposables.set(aU, FU) : (NU._meshDisposables.delete(aU), FU && oU(FU)), FU && uU?.releasePendingDisposers(aU, FU)
+              cI = await II(MI, sI)
+            } catch (SI) {
+              zI?.[1]();
+              for (const QI of sI) {
+                const sI = OI.get(QI),
+                  TI = MI._meshDisposables.get(QI);
+                if (TI && TI !== sI)
+                  for (const II of TI) II();
+                const eI = MI.meshes.includes(QI) && QI.material === lI.get(QI) && QI.material?._buildGroup === II && WI.includes(QI);
+                sI && eI ? MI._meshDisposables.set(QI, sI) : (MI._meshDisposables.delete(QI), sI && AI(sI)), sI && RI?.releasePendingDisposers(QI, sI)
               }
-              throw sU
+              throw SI
             } finally {
-              delete NU._p
+              delete MI._p
             }
-            if (NU._z || aU?._d()) {
-              KU?.[1]();
-              for (const uU of FU) {
-                const UU = NU._meshDisposables.get(uU),
-                  FU = dU.get(uU);
-                if (UU && UU !== FU)
-                  for (const uU of UU) uU();
-                NU._meshDisposables.delete(uU)
+            if (MI._z || QI?._d()) {
+              zI?.[1]();
+              for (const RI of sI) {
+                const II = MI._meshDisposables.get(RI),
+                  sI = OI.get(RI);
+                if (II && II !== sI)
+                  for (const RI of II) RI();
+                MI._meshDisposables.delete(RI)
               }
-              for (const uU of NU._disposables.splice(0)) uU();
-              const UU = [...dU.values()].flat();
-              oU(UU);
-              for (const [FU, tU] of dU) uU?.releasePendingDisposers(FU, tU);
+              for (const RI of MI._disposables.splice(0)) RI();
+              const II = [...OI.values()].flat();
+              AI(II);
+              for (const [sI, WI] of OI) RI?.releasePendingDisposers(sI, WI);
               return
             }
-            KU?.[0](), UU._rebuildSingle = WU.rebuildSingle, tU.r = NU._runtimeBuilds?.base(UU, WU.rebuildSingle) ?? WU.rebuildSingle, "pbr" === UU._materialFamily && WU._G && (tU._w = null), pU && vU(NU, nU);
-            const xU = new Set(FU.filter((uU => NU.meshes.includes(uU) && uU.material === AU.get(uU) && uU.material?._buildGroup === UU && tU.includes(uU))));
-            if (xU.size !== FU.length && WU.renderables.some((UU => !UU.mesh))) {
-              for (const UU of FU) {
-                const FU = NU._meshDisposables.get(UU),
-                  tU = dU.get(UU);
-                if (FU && FU !== tU)
-                  for (const UU of FU) UU();
-                tU && NU.meshes.includes(UU) ? NU._meshDisposables.set(UU, tU) : (NU._meshDisposables.delete(UU), tU && oU(tU)), tU && uU?.releasePendingDisposers(UU, tU)
+            zI?.[0](), II._rebuildSingle = cI.rebuildSingle, WI.r = MI._runtimeBuilds?.base(II, cI.rebuildSingle) ?? cI.rebuildSingle, "pbr" === II._materialFamily && cI._G && (WI._w = null), eI && bI(MI, gI);
+            const JI = new Set(sI.filter((RI => MI.meshes.includes(RI) && RI.material === lI.get(RI) && RI.material?._buildGroup === II && WI.includes(RI))));
+            if (JI.size !== sI.length && cI.renderables.some((II => !II.mesh))) {
+              for (const II of sI) {
+                const sI = MI._meshDisposables.get(II),
+                  WI = OI.get(II);
+                if (sI && sI !== WI)
+                  for (const II of sI) II();
+                WI && MI.meshes.includes(II) ? MI._meshDisposables.set(II, WI) : (MI._meshDisposables.delete(II), WI && AI(WI)), WI && RI?.releasePendingDisposers(II, WI)
               }
-              return void(gU = !0)
+              return void(TI = !0)
             }
-            const LU = new Set;
-            for (const UU of FU)
-              if (xU.has(UU)) LU.add(UU.material), NU._runtimeBuilds?.reset(UU);
+            const qI = new Set;
+            for (const II of sI)
+              if (JI.has(II)) qI.add(II.material), MI._runtimeBuilds?.reset(II);
               else {
-                const FU = dU.get(UU),
-                  tU = NU._meshDisposables.get(UU);
-                if (tU && tU !== FU)
-                  for (const UU of tU) UU();
-                FU && NU.meshes.includes(UU) ? (NU._meshDisposables.set(UU, FU), dU.delete(UU), uU?.releasePendingDisposers(UU, FU)) : NU._meshDisposables.delete(UU)
-              } for (const UU of LU) UU._csmGen = (UU._csmGen ?? 0) + 1;
-            const eU = tU.o,
-              bU = eU?.length ? new Set(eU) : null;
-            for (let UU = NU._renderables.length - 1; UU >= 0; UU--) {
-              const uU = NU._renderables[UU];
-              (xU.has(uU.mesh) || bU?.has(uU)) && NU._renderables.splice(UU, 1)
+                const sI = OI.get(II),
+                  WI = MI._meshDisposables.get(II);
+                if (WI && WI !== sI)
+                  for (const II of WI) II();
+                sI && MI.meshes.includes(II) ? (MI._meshDisposables.set(II, sI), OI.delete(II), RI?.releasePendingDisposers(II, sI)) : MI._meshDisposables.delete(II)
+              } for (const II of qI) II._csmGen = (II._csmGen ?? 0) + 1;
+            const XI = WI.o,
+              wI = XI?.length ? new Set(XI) : null;
+            for (let II = MI._renderables.length - 1; II >= 0; II--) {
+              const RI = MI._renderables[II];
+              (JI.has(RI.mesh) || wI?.has(RI)) && MI._renderables.splice(II, 1)
             }
-            const qU = WU.renderables.filter((UU => !UU.mesh || xU.has(UU.mesh)));
-            NU._renderables.push(...qU), tU.o = qU;
-            const iU = [...dU.values()].flat();
-            oU(iU);
-            for (const [UU, tU] of dU) uU?.releasePendingDisposers(UU, tU)
+            const EI = cI.renderables.filter((II => !II.mesh || JI.has(II.mesh)));
+            MI._renderables.push(...EI), WI.o = EI;
+            const xI = [...OI.values()].flat();
+            AI(xI);
+            for (const [II, WI] of OI) RI?.releasePendingDisposers(II, WI)
           }, {
-            X: dU
-          } = await Promise.resolve().then((() => FU(67449))), AU = 3;
-          for (let uU = 1;; uU++) {
-            if (gU = !1, await dU(NU, UU, nU), NU._z || aU?._d()) return void(KU = !0);
-            if (!gU) break;
-            if (uU >= AU) {
-              CU(UU, tU), NU._rebuildHook = pU, LU = !0, KU = !0;
+            X: OI
+          } = await Promise.resolve().then((() => sI(67209))), lI = 3;
+          for (let RI = 1;; RI++) {
+            if (TI = !1, await OI(MI, II, gI), MI._z || QI?._d()) return void(zI = !0);
+            if (!TI) break;
+            if (RI >= lI) {
+              kI(II, WI), MI._rebuildHook = eI, qI = !0, zI = !0;
               break
             }
           }
-          gU ? WU = !0 : WU = !0
+          TI ? cI = !0 : cI = !0
         }
       }
 
-      function bU(UU) {
-        for (const uU of UU.meshes) {
-          const FU = uU.material?._buildGroup;
-          if (FU && !UU._groups.get(FU)?.includes(uU)) return !0
+      function wI(II) {
+        for (const RI of II.meshes) {
+          const sI = RI.material?._buildGroup;
+          if (sI && !II._groups.get(sI)?.includes(RI)) return !0
         }
         return !1
       }
 
-      function qU(UU) {
-        const uU = new Map;
-        for (const FU of UU.meshes) {
-          const UU = FU.material?._buildGroup;
-          if (!UU) continue;
-          const tU = uU.get(UU);
-          tU ? tU.push(FU) : uU.set(UU, [FU])
+      function EI(II) {
+        const RI = new Map;
+        for (const sI of II.meshes) {
+          const II = sI.material?._buildGroup;
+          if (!II) continue;
+          const WI = RI.get(II);
+          WI ? WI.push(sI) : RI.set(II, [sI])
         }
-        for (const [FU, tU] of UU._groups) {
-          const UU = uU.get(FU) ?? [];
-          (tU.length !== UU.length || UU.some(((UU, uU) => tU[uU] !== UU))) && (tU.length = 0, tU.push(...UU)), uU.delete(FU)
+        for (const [sI, WI] of II._groups) {
+          const II = RI.get(sI) ?? [];
+          (WI.length !== II.length || II.some(((II, RI) => WI[RI] !== II))) && (WI.length = 0, WI.push(...II)), RI.delete(sI)
         }
-        for (const [FU, tU] of uU) {
-          const uU = tU;
-          UU._groups.set(FU, uU)
+        for (const [sI, WI] of RI) {
+          const RI = WI;
+          II._groups.set(sI, RI)
         }
       }
 
-      function CU(UU, uU) {
-        const FU = uU.o;
-        if (FU?.length) {
-          const UU = new Set(FU);
-          for (let uU = NU._renderables.length - 1; uU >= 0; uU--) UU.has(NU._renderables[uU]) && NU._renderables.splice(uU, 1)
+      function kI(II, RI) {
+        const sI = RI.o;
+        if (sI?.length) {
+          const II = new Set(sI);
+          for (let RI = MI._renderables.length - 1; RI >= 0; RI--) II.has(MI._renderables[RI]) && MI._renderables.splice(RI, 1)
         }
-        uU.o = void 0, uU.r = void 0, NU._runtimeBuilds?.dropBase(UU), NU._rebuildHook = pU, LU = !0
+        RI.o = void 0, RI.r = void 0, MI._runtimeBuilds?.dropBase(II), MI._rebuildHook = eI, qI = !0
       }
 
-      function vU(UU, uU) {
-        const FU = new Set(UU._disposables.slice(0, uU));
-        for (let tU = UU._disposables.length - 1; tU >= uU; tU--) FU.has(UU._disposables[tU]) && UU._disposables.splice(tU, 1)
+      function bI(II, RI) {
+        const sI = new Set(II._disposables.slice(0, RI));
+        for (let WI = II._disposables.length - 1; WI >= RI; WI--) sI.has(II._disposables[WI]) && II._disposables.splice(WI, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

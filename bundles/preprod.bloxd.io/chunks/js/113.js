@@ -1,53 +1,53 @@
 export const id = 113;
 export const ids = [113];
 export const modules = {
-  6415: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => vU,
-      d: () => bU
+  6423: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => bI,
+      g: () => wI
     });
-    var tU = FU(1636),
-      aU = FU(25);
-    var gU = FU(384);
-    var pU = FU(721);
-    var nU = FU(3850),
-      NU = FU(6420),
-      dU = FU(6443),
-      AU = FU(6451);
-    class oU {
-      constructor(UU, uU, FU, tU, aU, gU) {
-        this.id = UU, this.type = uU, this.parameters = FU, this.tearDownNotification = tU, this.onDonePromise = aU, this.resolveRequest = gU
+    var WI = sI(1667),
+      QI = sI(35);
+    var TI = sI(421);
+    var eI = sI(744);
+    var gI = sI(3823),
+      MI = sI(6431),
+      OI = sI(6455),
+      lI = sI(6466);
+    class AI {
+      constructor(II, RI, sI, WI, QI, TI) {
+        this.id = II, this.type = RI, this.parameters = sI, this.tearDownNotification = WI, this.onDonePromise = QI, this.resolveRequest = TI
       }
     }
-    const WU = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class KU {
-      constructor(UU, uU, FU, tU, aU, gU) {
-        this.id = UU, this.type = uU, this.parameters = FU, this.resolveRequest = tU, this.onDonePromise = aU, this.tearDownNotification = gU, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const pU = bU[uU];
-        if (!pU) throw console.error(`No QTE implementation registered for type: ${uU}`), new Error(`No QTE implementation registered for type: ${uU}`);
-        this.implementation = new pU(FU, (UU => {
-          this.isCompleted = !0, this.resolveRequest(UU)
+    const cI = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class zI {
+      constructor(II, RI, sI, WI, QI, TI) {
+        this.id = II, this.type = RI, this.parameters = sI, this.resolveRequest = WI, this.onDonePromise = QI, this.tearDownNotification = TI, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const eI = wI[RI];
+        if (!eI) throw console.error(`No QTE implementation registered for type: ${RI}`), new Error(`No QTE implementation registered for type: ${RI}`);
+        this.implementation = new eI(sI, (II => {
+          this.isCompleted = !0, this.resolveRequest(II)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = aU.h.subscribe("QTEMouseState", (UU => {
+        this.mouseSub = QI.m.subscribe("QTEMouseState", (II => {
           let {
-            isDown: uU
-          } = UU;
-          this.isCompleted || this.implementation.handleMouseInput(uU)
-        })), this.stopInputActions = (0, dU.j)((UU => {
-          this.isCompleted || !WU.has(UU.action) && !(0, dU.f)(UU) || this.implementation.handleMouseInput(UU.down)
-        })), this.tickSub = aU.h.subscribe("noaTick", (UU => {
+            isDown: RI
+          } = II;
+          this.isCompleted || this.implementation.handleMouseInput(RI)
+        })), this.stopInputActions = (0, OI.i)((II => {
+          this.isCompleted || !cI.has(II.action) && !(0, OI.e)(II) || this.implementation.handleMouseInput(II.down)
+        })), this.tickSub = QI.m.subscribe("noaTick", (II => {
           if (this.isCompleted) return;
-          const uU = UU / 1e3;
-          this.implementation.handleTick(uU)
-        })), this.stopShellTicks = (0, NU.x)((() => {
-          this.isCompleted || this.implementation.handleTick(nU.w / 1e3)
+          const RI = II / 1e3;
+          this.implementation.handleTick(RI)
+        })), this.stopShellTicks = (0, MI.v)((() => {
+          this.isCompleted || this.implementation.handleTick(gI.t / 1e3)
         }))
       }
       cleanup() {
-        var UU, uU;
-        this.mouseSub && (aU.h.unsubscribe(this.mouseSub), this.mouseSub = null), null === (UU = this.stopInputActions) || void 0 === UU || UU.call(this), this.stopInputActions = null, null === (uU = this.stopShellTicks) || void 0 === uU || uU.call(this), this.stopShellTicks = null, this.tickSub && (aU.h.unsubscribe(this.tickSub), this.tickSub = null)
+        var II, RI;
+        this.mouseSub && (QI.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (II = this.stopInputActions) || void 0 === II || II.call(this), this.stopInputActions = null, null === (RI = this.stopShellTicks) || void 0 === RI || RI.call(this), this.stopShellTicks = null, this.tickSub && (QI.m.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -59,28 +59,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const xU = new tU.b,
-      LU = new Map;
-    let eU = null;
-    const bU = {
+    const JI = new WI.e,
+      qI = new Map;
+    let XI = null;
+    const wI = {
       progressBar: class {
-        constructor(UU, uU, FU) {
-          var tU, aU, gU, pU;
-          this.resolveRequest = uU, this.tearDownNotification = FU, this.progress = 0, this.Vt = void 0, this.Dt = void 0, this.Ua = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const nU = UU;
-          this.Vt = null !== (tU = nU.Vt) && void 0 !== tU ? tU : .075, this.Dt = null !== (aU = nU.Dt) && void 0 !== aU ? aU : 1, this.progress = null !== (gU = nU.Yt) && void 0 !== gU ? gU : 30, this.Ua = null !== (pU = nU.Ua) && void 0 !== pU && pU, this.parameters = nU
+        constructor(II, RI, sI) {
+          var WI, QI, TI, eI;
+          this.resolveRequest = RI, this.tearDownNotification = sI, this.progress = 0, this.QQ = void 0, this.TQ = void 0, this.eQ = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const gI = II;
+          this.QQ = null !== (WI = gI.QQ) && void 0 !== WI ? WI : .075, this.TQ = null !== (QI = gI.TQ) && void 0 !== QI ? QI : 1, this.progress = null !== (TI = gI.WQ) && void 0 !== TI ? TI : 30, this.eQ = null !== (eI = gI.eQ) && void 0 !== eI && eI, this.parameters = gI
         }
-        handleMouseInput(UU) {
-          UU && !this.isCompleted && (this.clickCount++, this.progress += this.Dt, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(II) {
+          II && !this.isCompleted && (this.clickCount++, this.progress += this.TQ, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.Vt, this.Ua && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.QQ, this.eQ && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(II) {
+          this.isCompleted = !0, this.resolveRequest(II)
         }
         getState() {
           return {
@@ -98,30 +98,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(UU, uU, FU) {
-          var tU;
-          this.resolveRequest = uU, this.tearDownNotification = FU, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = UU, this.timeWindowMs = null !== (tU = this.parameters.ga) && void 0 !== tU ? tU : 3e3, this.startTime = Date.now()
+        constructor(II, RI, sI) {
+          var WI;
+          this.resolveRequest = RI, this.tearDownNotification = sI, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = II, this.timeWindowMs = null !== (WI = this.parameters.AQ) && void 0 !== WI ? WI : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (!UU || this.isCompleted) return;
+        handleMouseInput(II) {
+          if (!II || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(II) {
+          this.isCompleted = !0, this.resolveRequest(II)
         }
         getState() {
-          const UU = Date.now() - this.startTime,
-            uU = Math.max(0, this.timeWindowMs - UU);
+          const II = Date.now() - this.startTime,
+            RI = Math.max(0, this.timeWindowMs - II);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: uU,
-              ga: this.timeWindowMs
+              timeRemaining: RI,
+              AQ: this.timeWindowMs
             },
             isActive: !0
           }
@@ -131,49 +131,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(UU, uU, FU) {
-          var tU;
-          this.resolveRequest = uU, this.tearDownNotification = FU, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const aU = UU;
+        constructor(II, RI, sI) {
+          var WI;
+          this.resolveRequest = RI, this.tearDownNotification = sI, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const QI = II;
           this.parameters = {
-            ...aU,
-            da: gU.c.clamp(aU.da, .05, 1)
-          }, this.progress = null !== (tU = aU.Yt) && void 0 !== tU ? tU : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...QI,
+            qQ: TI.b.clamp(QI.qQ, .05, 1)
+          }, this.progress = null !== (WI = QI.WQ) && void 0 !== WI ? WI : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(UU) {
-          this.isMouseDown = UU
+        handleMouseInput(II) {
+          this.isMouseDown = II
         }
-        handleTick(UU) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(UU))
+        handleTick(II) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(II))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const UU = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += UU * this.parameters.Aa * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const II = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += II * this.parameters.wQ * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const UU = gU.c.clamp(1 - .7 * this.parameters.oa, 0, 1.4);
-          return Math.floor(60 * UU + 40 * Math.random())
+          const II = TI.b.clamp(1 - .7 * this.parameters.EQ, 0, 1.4);
+          return Math.floor(60 * II + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Wa : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = gU.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const UU = this.parameters.da / 2,
-            uU = UU,
-            FU = 1 - UU;
-          this.catchZonePosition <= uU ? (this.catchZonePosition = uU, this.catchZoneVelocity = 0) : this.catchZonePosition >= FU && (this.catchZonePosition = FU, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.kQ : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = TI.b.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const II = this.parameters.qQ / 2,
+            RI = II,
+            sI = 1 - II;
+          this.catchZonePosition <= RI ? (this.catchZonePosition = RI, this.catchZoneVelocity = 0) : this.catchZonePosition >= sI && (this.catchZonePosition = sI, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const UU = this.parameters.da / 2;
-          return this.moverPosition >= this.catchZonePosition - UU && this.moverPosition <= this.catchZonePosition + UU
+          const II = this.parameters.qQ / 2;
+          return this.moverPosition >= this.catchZonePosition - II && this.moverPosition <= this.catchZonePosition + II
         }
-        updateProgress(UU) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.Ka * UU : this.progress -= this.parameters.xa * UU, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Ua && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(II) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.bQ * II : this.progress -= this.parameters.xQ * II, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.eQ && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(II) {
+          this.isCompleted = !0, this.resolveRequest(II)
         }
         getState() {
           return {
@@ -181,7 +181,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              da: this.parameters.da,
+              qQ: this.parameters.qQ,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -194,38 +194,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(UU, uU, FU) {
-          var tU, aU, pU, nU, NU;
-          this.resolveRequest = uU, this.tearDownNotification = FU, this.startTime = void 0, this.speed = void 0, this.ea = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const dU = UU;
+        constructor(II, RI, sI) {
+          var WI, QI, eI, gI, MI;
+          this.resolveRequest = RI, this.tearDownNotification = sI, this.startTime = void 0, this.speed = void 0, this.pQ = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const OI = II;
           this.parameters = {
-            ...dU,
-            speed: null !== (tU = dU.speed) && void 0 !== tU ? tU : .5,
-            ea: gU.c.clamp(dU.ea, .05, 1),
-            label: null !== (aU = dU.label) && void 0 !== aU ? aU : [{
+            ...OI,
+            speed: null !== (WI = OI.speed) && void 0 !== WI ? WI : .5,
+            pQ: TI.b.clamp(OI.pQ, .05, 1),
+            label: null !== (QI = OI.label) && void 0 !== QI ? QI : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (pU = dU.icon) && void 0 !== pU ? pU : null,
-            scale: null !== (nU = dU.scale) && void 0 !== nU ? nU : 1,
-            rotation: null !== (NU = dU.rotation) && void 0 !== NU ? NU : 0
-          }, this.speed = this.parameters.speed, this.ea = this.parameters.ea, this.startTime = Date.now()
+            icon: null !== (eI = OI.icon) && void 0 !== eI ? eI : null,
+            scale: null !== (gI = OI.scale) && void 0 !== gI ? gI : 1,
+            rotation: null !== (MI = OI.rotation) && void 0 !== MI ? MI : 0
+          }, this.speed = this.parameters.speed, this.pQ = this.parameters.pQ, this.startTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (UU) {
+        handleMouseInput(II) {
+          if (II) {
             this.updateMarkerPosition();
-            const UU = Math.abs(this.markerPosition - .5) <= this.ea / 2;
-            this.complete(UU)
+            const II = Math.abs(this.markerPosition - .5) <= this.pQ / 2;
+            this.complete(II)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const UU = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = UU <= .5 ? 2 * UU : 2 - 2 * UU
+          const II = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = II <= .5 ? 2 * II : 2 - 2 * II
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(II) {
+          this.isCompleted = !0, this.resolveRequest(II)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -242,29 +242,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(UU, uU, FU) {
-          this.resolveRequest = uU, this.tearDownNotification = FU, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = UU, this.shrinkStartTime = Date.now()
+        constructor(II, RI, sI) {
+          this.resolveRequest = RI, this.tearDownNotification = sI, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = II, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(UU) {
-          if (!UU || this.isCompleted) return;
-          const uU = this.getOuterCircleProgress();
-          if (uU <= this.parameters.va && uU >= -this.parameters.va) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.qa) return void this.complete(!0)
+        handleMouseInput(II) {
+          if (!II || this.isCompleted) return;
+          const RI = this.getOuterCircleProgress();
+          if (RI <= this.parameters.dQ && RI >= -this.parameters.dQ) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.KQ) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, pU.Q)(this.parameters.ia) && this.misses > this.parameters.ia ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, eI.L)(this.parameters.jQ) && this.misses > this.parameters.jQ ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.va && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.dQ && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Ca
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.rQ
         }
-        complete(UU) {
-          this.isCompleted = !0, this.resolveRequest(UU)
+        complete(II) {
+          this.isCompleted = !0, this.resolveRequest(II)
         }
         getState() {
           return {
@@ -273,7 +273,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              qa: this.parameters.qa,
+              KQ: this.parameters.KQ,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -286,61 +286,61 @@ export const modules = {
       }
     };
 
-    function qU() {
-      (0, AU.h)(nU.D.Qte, eU ? nU.D.Qte : 0), eU ? aU.h.ao("qteStateUpdated", eU.getState()) : aU.h.ao("qteStateUpdated", {
+    function EI() {
+      (0, lI.h)(gI.x.Qte, XI ? gI.x.Qte : 0), XI ? QI.m.QA("qteStateUpdated", XI.getState()) : QI.m.QA("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class CU {
-      constructor(UU, uU) {
-        this.resultPromise = UU, this.tearDownQTE = uU
+    class kI {
+      constructor(II, RI) {
+        this.resultPromise = II, this.tearDownQTE = RI
       }
-      static create(UU, uU, FU) {
-        const tU = Promise.race([UU, uU]);
-        return new CU(tU, FU)
+      static create(II, RI, sI) {
+        const WI = Promise.race([II, RI]);
+        return new kI(WI, sI)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class vU {
-      static queueQTE(UU, uU, FU) {
-        let tU, aU;
-        const gU = new Promise((UU => {
-            tU = UU
+    class bI {
+      static queueQTE(II, RI, sI) {
+        let WI, QI;
+        const TI = new Promise((II => {
+            WI = II
           })),
-          pU = new Promise((UU => {
-            aU = () => {
-              UU("qteTornDown")
+          eI = new Promise((II => {
+            QI = () => {
+              II("qteTornDown")
             }
           })),
-          nU = Promise.race([gU, pU]).then((() => {})),
-          NU = new oU(UU, uU, FU, aU, nU, tU);
-        return LU.set(UU, NU), xU.enqueue(NU), eU || this.processNextQTE(), CU.create(gU, pU, aU)
+          gI = Promise.race([TI, eI]).then((() => {})),
+          MI = new AI(II, RI, sI, QI, gI, WI);
+        return qI.set(II, MI), JI.enqueue(MI), XI || this.processNextQTE(), kI.create(TI, eI, QI)
       }
       static async processNextQTE() {
-        if (eU || xU.zo()) return void(xU.zo() && eU && (eU = null, qU()));
-        const UU = await xU.dequeue();
-        if (!LU.has(UU.id)) return void await this.processNextQTE();
-        LU.delete(UU.id);
-        const uU = new KU(UU.id, UU.type, UU.parameters, UU.resolveRequest, UU.onDonePromise, UU.tearDownNotification);
-        eU = uU, qU();
+        if (XI || JI.SA()) return void(JI.SA() && XI && (XI = null, EI()));
+        const II = await JI.dequeue();
+        if (!qI.has(II.id)) return void await this.processNextQTE();
+        qI.delete(II.id);
+        const RI = new zI(II.id, II.type, II.parameters, II.resolveRequest, II.onDonePromise, II.tearDownNotification);
+        XI = RI, EI();
         try {
-          await uU.waitUntilDone()
-        } catch (FU) {
-          console.error("Error while waiting for QTE to resolve:", FU.stack)
+          await RI.waitUntilDone()
+        } catch (sI) {
+          console.error("Error while waiting for QTE to resolve:", sI.stack)
         }
-        eU === uU && (eU.cleanup(), eU = null, qU()), await this.processNextQTE()
+        XI === RI && (XI.cleanup(), XI = null, EI()), await this.processNextQTE()
       }
-      static cancelQTE(UU) {
-        if (eU && eU.id === UU) return eU.tearDown(), eU = null, qU(), void this.processNextQTE();
-        const uU = LU.get(UU);
-        uU && (LU.delete(UU), uU.tearDownNotification())
+      static cancelQTE(II) {
+        if (XI && XI.id === II) return XI.tearDown(), XI = null, EI(), void this.processNextQTE();
+        const RI = qI.get(II);
+        RI && (qI.delete(II), RI.tearDownNotification())
       }
       static getCurrentState() {
-        return eU ? eU.getState() : {
+        return XI ? XI.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -348,209 +348,209 @@ export const modules = {
         }
       }
       static reset() {
-        eU && (eU.tearDown(), eU = null), LU.forEach(((UU, uU) => {
-          this.cancelQTE(uU)
-        })), xU.emptyQueue(), LU.clear(), qU()
+        XI && (XI.tearDown(), XI = null), qI.forEach(((II, RI) => {
+          this.cancelQTE(RI)
+        })), JI.emptyQueue(), qI.clear(), EI()
       }
     }
   },
-  6420: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => cU,
-      C: () => qU,
-      E: () => pU,
-      G: () => nU,
-      J: () => hU,
-      c: () => PU,
-      e: () => vU,
-      f: () => JU,
-      i: () => zU,
-      l: () => bU,
-      n: () => sU,
-      r: () => CU,
-      v: () => iU,
-      x: () => EU,
-      y: () => yU
+  6431: (II, RI, sI) => {
+    sI.d(RI, {
+      D: () => dI,
+      F: () => EI,
+      J: () => eI,
+      K: () => gI,
+      O: () => vI,
+      b: () => pI,
+      e: () => bI,
+      g: () => nI,
+      i: () => jI,
+      j: () => wI,
+      k: () => SI,
+      n: () => kI,
+      r: () => xI,
+      v: () => KI,
+      z: () => rI
     });
-    var tU = FU(6425);
-    const aU = {
+    var WI = sI(6439);
+    const QI = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let gU = aU;
+    let TI = QI;
 
-    function pU(UU) {
-      gU = null !== UU && void 0 !== UU ? UU : aU
+    function eI(II) {
+      TI = null !== II && void 0 !== II ? II : QI
     }
 
-    function nU() {
-      return gU
+    function gI() {
+      return TI
     }
-    const NU = new Set,
-      dU = new Set;
-    let AU = -1;
-    const oU = new Set,
-      WU = new Set;
-    let KU = 0,
-      xU = 0;
-    const LU = new Set,
-      eU = new Set;
+    const MI = new Set,
+      OI = new Set;
+    let lI = -1;
+    const AI = new Set,
+      cI = new Set;
+    let zI = 0,
+      JI = 0;
+    const qI = new Set,
+      XI = new Set;
 
-    function bU(UU) {
-      return NU.add(UU), () => {
-        NU.delete(UU)
+    function wI(II) {
+      return MI.add(II), () => {
+        MI.delete(II)
       }
     }
 
-    function qU(UU, uU) {
-      for (const tU of NU) try {
-        tU(UU)
-      } catch (FU) {
-        uU(FU)
+    function EI(II, RI) {
+      for (const WI of MI) try {
+        WI(II)
+      } catch (sI) {
+        RI(sI)
       }
     }
 
-    function CU(UU) {
-      return dU.add(UU), () => {
-        dU.delete(UU)
+    function kI(II) {
+      return OI.add(II), () => {
+        OI.delete(II)
       }
     }
 
-    function vU(UU, uU) {
-      const FU = AU < 0 ? 0 : UU - AU;
-      AU = UU;
-      for (const aU of dU) try {
-        aU(FU)
-      } catch (tU) {
-        uU(tU)
+    function bI(II, RI) {
+      const sI = lI < 0 ? 0 : II - lI;
+      lI = II;
+      for (const QI of OI) try {
+        QI(sI)
+      } catch (WI) {
+        RI(WI)
       }
     }
 
-    function iU(UU) {
-      return oU.add(UU), () => {
-        oU.delete(UU)
+    function xI(II) {
+      return AI.add(II), () => {
+        AI.delete(II)
       }
     }
 
-    function sU(UU) {
-      return WU.add(UU), () => {
-        WU.delete(UU)
+    function SI(II) {
+      return cI.add(II), () => {
+        cI.delete(II)
       }
     }
-    let GU = 0;
+    let HI = 0;
 
-    function PU(UU) {
-      GU += UU
+    function pI(II) {
+      HI += II
     }
 
-    function hU() {
-      const UU = GU;
-      return GU = 0, UU
+    function vI() {
+      const II = HI;
+      return HI = 0, II
     }
 
-    function EU(UU) {
-      return LU.add(UU), () => {
-        LU.delete(UU)
-      }
-    }
-
-    function yU(UU) {
-      return eU.add(UU), () => {
-        eU.delete(UU)
+    function KI(II) {
+      return qI.add(II), () => {
+        qI.delete(II)
       }
     }
 
-    function cU() {
-      KU = 0, xU = 0, AU = -1
+    function rI(II) {
+      return XI.add(II), () => {
+        XI.delete(II)
+      }
     }
 
-    function zU(UU, uU) {
-      if ("paced" === UU) return xU += uU, null;
-      if ("drawn" !== UU && "skipped" !== UU) return null;
-      const FU = uU + xU;
-      return xU = 0, FU
+    function dI() {
+      zI = 0, JI = 0, lI = -1
     }
 
-    function JU(UU, uU, FU, aU) {
-      const gU = (0, tU.f)(uU),
-        pU = UU > 0 ? performance.now() : 0;
-      for (let tU = 0; tU < UU; tU++)
-        for (const UU of LU) try {
-          UU()
-        } catch (nU) {
-          aU(nU)
+    function jI(II, RI) {
+      if ("paced" === II) return JI += RI, null;
+      if ("drawn" !== II && "skipped" !== II) return null;
+      const sI = RI + JI;
+      return JI = 0, sI
+    }
+
+    function nI(II, RI, sI, QI) {
+      const TI = (0, WI.j)(RI),
+        eI = II > 0 ? performance.now() : 0;
+      for (let WI = 0; WI < II; WI++)
+        for (const II of qI) try {
+          II()
+        } catch (gI) {
+          QI(gI)
         }
-      if (UU > 0 && PU(performance.now() - pU), null !== FU) {
-        for (const UU of oU) try {
-          UU(FU)
-        } catch (nU) {
-          aU(nU)
+      if (II > 0 && pI(performance.now() - eI), null !== sI) {
+        for (const II of AI) try {
+          II(sI)
+        } catch (gI) {
+          QI(gI)
         }
-        KU += FU
+        zI += sI
       }
-      if ("drawn" === uU) {
-        const UU = KU;
-        KU = 0;
-        for (const uU of WU) try {
-          uU(UU)
-        } catch (nU) {
-          aU(nU)
+      if ("drawn" === RI) {
+        const II = zI;
+        zI = 0;
+        for (const RI of cI) try {
+          RI(II)
+        } catch (gI) {
+          QI(gI)
         }
       }
-      for (const tU of eU) try {
-        tU(UU, gU)
-      } catch (nU) {
-        aU(nU)
+      for (const WI of XI) try {
+        WI(II, TI)
+      } catch (gI) {
+        QI(gI)
       }
     }
   },
-  6443: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => NU,
-      f: () => gU,
-      j: () => nU
+  6455: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => MI,
+      e: () => TI,
+      i: () => gI
     });
-    var tU = FU(3850),
-      aU = FU(6448);
+    var WI = sI(3823),
+      QI = sI(6461);
 
-    function gU(UU) {
+    function TI(II) {
       let {
-        action: uU,
-        flags: FU
-      } = UU;
-      return "mid-fire" === uU && 0 !== (FU & tU.c.AltLeftClick)
+        action: RI,
+        flags: sI
+      } = II;
+      return "mid-fire" === RI && 0 !== (sI & WI.d.AltLeftClick)
     }
-    const pU = new Set;
+    const eI = new Set;
 
-    function nU(UU) {
-      return pU.add(UU), () => {
-        pU.delete(UU)
+    function gI(II) {
+      return eI.add(II), () => {
+        eI.delete(II)
       }
     }
 
-    function NU(UU) {
-      const uU = aU.d[255 & UU];
-      if (void 0 === uU) return;
-      const FU = UU >>> 8 & 255,
-        gU = {
-          action: uU,
-          down: 0 !== (FU & tU.c.Down),
-          flags: FU,
-          press: UU >>> 16
+    function MI(II) {
+      const RI = QI.d[255 & II];
+      if (void 0 === RI) return;
+      const sI = II >>> 8 & 255,
+        TI = {
+          action: RI,
+          down: 0 !== (sI & WI.d.Down),
+          flags: sI,
+          press: II >>> 16
         };
-      for (const tU of pU) tU(gU)
+      for (const WI of eI) WI(TI)
     }
   },
-  6448: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU,
-      f: () => gU,
-      g: () => pU,
-      h: () => tU,
-      i: () => nU
+  6461: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      g: () => TI,
+      k: () => eI,
+      o: () => WI,
+      s: () => gI
     });
-    const tU = {
+    const WI = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -748,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      aU = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      gU = {
+      QI = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      TI = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -812,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      pU = {
+      eI = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -820,56 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      nU = [16]
+      gI = [16]
   },
-  6451: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      f: () => pU,
-      h: () => dU
+  6466: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => gI,
+      e: () => eI,
+      h: () => OI
     });
-    var tU = FU(3850),
-      aU = FU(3855);
-    const gU = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var WI = sI(3823),
+      QI = sI(3826);
+    const TI = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function pU(UU) {
-      return UU instanceof HTMLElement && (!!(UU.isContentEditable || UU instanceof HTMLTextAreaElement || UU instanceof HTMLSelectElement) || UU instanceof HTMLInputElement && !gU.has(UU.type))
+    function eI(II) {
+      return II instanceof HTMLElement && (!!(II.isContentEditable || II instanceof HTMLTextAreaElement || II instanceof HTMLSelectElement) || II instanceof HTMLInputElement && !TI.has(II.type))
     }
 
-    function nU(UU) {
-      let uU = null;
-      const FU = FU => {
-          const aU = pU(FU);
-          aU !== uU && (uU = aU, UU(tU.j.UiCapture, tU.D.Keyboard, 0, 0, aU ? tU.D.Keyboard : 0))
+    function gI(II) {
+      let RI = null;
+      const sI = sI => {
+          const QI = eI(sI);
+          QI !== RI && (RI = QI, II(WI.i.UiCapture, WI.x.Keyboard, 0, 0, QI ? WI.x.Keyboard : 0))
         },
-        aU = UU => {
-          FU(UU.target)
+        QI = II => {
+          sI(II.target)
         },
-        gU = UU => {
-          FU(UU.relatedTarget)
+        TI = II => {
+          sI(II.relatedTarget)
         },
-        nU = () => {
-          FU(document.activeElement)
+        gI = () => {
+          sI(document.activeElement)
         },
-        NU = {
+        MI = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", aU, NU), document.addEventListener("focusout", gU, NU), document.addEventListener("keydown", nU, NU), FU(document.activeElement), () => {
-        document.removeEventListener("focusin", aU, NU), document.removeEventListener("focusout", gU, NU), document.removeEventListener("keydown", nU, NU)
+      return document.addEventListener("focusin", QI, MI), document.addEventListener("focusout", TI, MI), document.addEventListener("keydown", gI, MI), sI(document.activeElement), () => {
+        document.removeEventListener("focusin", QI, MI), document.removeEventListener("focusout", TI, MI), document.removeEventListener("keydown", gI, MI)
       }
     }
-    const NU = new Map;
+    const MI = new Map;
 
-    function dU(UU, uU) {
-      var FU;
-      let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      NU.set(tU, (null !== (FU = NU.get(tU)) && void 0 !== FU ? FU : 0) & ~UU | uU & UU);
-      let gU = 0;
-      for (const aU of NU.values()) gU |= aU;
-      return (0, aU.H)(UU, gU & UU)
+    function OI(II, RI) {
+      var sI;
+      let WI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      MI.set(WI, (null !== (sI = MI.get(WI)) && void 0 !== sI ? sI : 0) & ~II | RI & II);
+      let TI = 0;
+      for (const QI of MI.values()) TI |= QI;
+      return (0, QI.L)(II, TI & II)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

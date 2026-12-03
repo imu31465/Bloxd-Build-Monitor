@@ -1,167 +1,167 @@
 export const id = 50;
 export const ids = [50];
 export const modules = {
-  6302: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      LEAVE_POINTER_MARGIN_PX: () => pU,
-      RECHECK_MS: () => gU,
-      iframeHost: () => AU,
-      isNear: () => LU,
-      leaveCoverLine: () => WU,
-      overlaps: () => xU,
-      resetLeaveCoverDebugForTest: () => qU,
-      startLeaveCoverDebug: () => vU,
-      startLeaveCoverProbe: () => CU,
-      whereIs: () => oU
+  6304: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      LEAVE_POINTER_MARGIN_PX: () => eI,
+      RECHECK_MS: () => TI,
+      iframeHost: () => lI,
+      isNear: () => qI,
+      leaveCoverLine: () => cI,
+      overlaps: () => JI,
+      resetLeaveCoverDebugForTest: () => EI,
+      startLeaveCoverDebug: () => bI,
+      startLeaveCoverProbe: () => kI,
+      whereIs: () => AI
     });
-    var tU = FU(6311),
-      aU = FU(4437);
-    const gU = 2e3,
-      pU = 32,
-      nU = 80,
-      NU = ".EverythingMenuBannerDiv";
+    var WI = sI(6307),
+      QI = sI(4371);
+    const TI = 2e3,
+      eI = 32,
+      gI = 80,
+      MI = ".EverythingMenuBannerDiv";
 
-    function dU(UU) {
-      const uU = UU.trim().replace(/[\s=]+/g, ".").slice(0, nU);
-      return "" === uU ? "-" : uU
+    function OI(II) {
+      const RI = II.trim().replace(/[\s=]+/g, ".").slice(0, gI);
+      return "" === RI ? "-" : RI
     }
 
-    function AU(UU, uU) {
-      const FU = UU.getAttribute("src");
-      if (null === FU || "" === FU.trim()) return "none";
+    function lI(II, RI) {
+      const sI = II.getAttribute("src");
+      if (null === sI || "" === sI.trim()) return "none";
       try {
-        const UU = new URL(FU, uU);
-        return "http:" === UU.protocol || "https:" === UU.protocol ? UU.hostname : UU.protocol.replace(":", "")
+        const II = new URL(sI, RI);
+        return "http:" === II.protocol || "https:" === II.protocol ? II.hostname : II.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function oU(UU, uU) {
-      return null !== UU.closest(NU) ? "banner" : null !== uU && uU.contains(UU) ? "app" : "body"
+    function AI(II, RI) {
+      return null !== II.closest(MI) ? "banner" : null !== RI && RI.contains(II) ? "app" : "body"
     }
 
-    function WU(UU, uU, FU, tU) {
-      var aU, gU, pU, nU;
-      if (null === UU || UU === uU || uU.contains(UU)) return null;
-      const NU = null === (aU = UU.ownerDocument.defaultView) || void 0 === aU ? void 0 : aU.getComputedStyle(UU),
-        WU = UU.getBoundingClientRect();
-      return `leave covered ${[["trigger",tU],["where",oU(UU,FU)],["tag",UU.tagName.toLowerCase()],["id",dU(UU.id)],["class",dU(null!==(gU=UU.getAttribute("class"))&&void 0!==gU?gU:"")],["z",dU(null!==(pU=null===NU||void 0===NU?void 0:NU.zIndex)&&void 0!==pU?pU:"")],["position",dU(null!==(nU=null===NU||void 0===NU?void 0:NU.position)&&void 0!==nU?nU:"")],["size",`${Math.round(WU.width)}x${Math.round(WU.height)}`],["iframe","IFRAME"===UU.tagName?dU(AU(UU,UU.ownerDocument.baseURI)):"-"]].map((UU=>{let[uU,FU]=UU;return`${uU}=${FU}`})).join(" ")}`
+    function cI(II, RI, sI, WI) {
+      var QI, TI, eI, gI;
+      if (null === II || II === RI || RI.contains(II)) return null;
+      const MI = null === (QI = II.ownerDocument.defaultView) || void 0 === QI ? void 0 : QI.getComputedStyle(II),
+        cI = II.getBoundingClientRect();
+      return `leave covered ${[["trigger",WI],["where",AI(II,sI)],["tag",II.tagName.toLowerCase()],["id",OI(II.id)],["class",OI(null!==(TI=II.getAttribute("class"))&&void 0!==TI?TI:"")],["z",OI(null!==(eI=null===MI||void 0===MI?void 0:MI.zIndex)&&void 0!==eI?eI:"")],["position",OI(null!==(gI=null===MI||void 0===MI?void 0:MI.position)&&void 0!==gI?gI:"")],["size",`${Math.round(cI.width)}x${Math.round(cI.height)}`],["iframe","IFRAME"===II.tagName?OI(lI(II,II.ownerDocument.baseURI)):"-"]].map((II=>{let[RI,sI]=II;return`${RI}=${sI}`})).join(" ")}`
     }
 
-    function KU(UU) {
-      const uU = UU.getBoundingClientRect();
-      return 0 === uU.width || 0 === uU.height ? null : {
-        x: uU.left + uU.width / 2,
-        y: uU.top + uU.height / 2
+    function zI(II) {
+      const RI = II.getBoundingClientRect();
+      return 0 === RI.width || 0 === RI.height ? null : {
+        x: RI.left + RI.width / 2,
+        y: RI.top + RI.height / 2
       }
     }
 
-    function xU(UU, uU) {
-      const FU = UU.getBoundingClientRect(),
-        tU = uU.getBoundingClientRect();
-      return Math.max(FU.left, tU.left) < Math.min(FU.right, tU.right) && Math.max(FU.top, tU.top) < Math.min(FU.bottom, tU.bottom)
+    function JI(II, RI) {
+      const sI = II.getBoundingClientRect(),
+        WI = RI.getBoundingClientRect();
+      return Math.max(sI.left, WI.left) < Math.min(sI.right, WI.right) && Math.max(sI.top, WI.top) < Math.min(sI.bottom, WI.bottom)
     }
 
-    function LU(UU, uU, FU, tU) {
-      const aU = UU.getBoundingClientRect();
-      return uU >= aU.left - tU && uU <= aU.right + tU && FU >= aU.top - tU && FU <= aU.bottom + tU
+    function qI(II, RI, sI, WI) {
+      const QI = II.getBoundingClientRect();
+      return RI >= QI.left - WI && RI <= QI.right + WI && sI >= QI.top - WI && sI <= QI.bottom + WI
     }
 
-    function eU(UU) {
-      (0, aU.l)("leavecover", UU)
+    function XI(II) {
+      (0, QI.o)("leavecover", II)
     }
-    const bU = new Set;
+    const wI = new Set;
 
-    function qU() {
-      bU.clear()
+    function EI() {
+      wI.clear()
     }
 
-    function CU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eU;
-      const FU = UU.ownerDocument,
-        tU = FU.defaultView;
-      if (null === tU) return () => {};
-      const aU = (UU, FU) => {
-          null === UU || bU.has(FU) || (bU.add(FU), uU(UU))
+    function kI(II) {
+      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XI;
+      const sI = II.ownerDocument,
+        WI = sI.defaultView;
+      if (null === WI) return () => {};
+      const QI = (II, sI) => {
+          null === II || wI.has(sI) || (wI.add(sI), RI(II))
         },
-        nU = uU => {
-          const tU = UU.isConnected ? KU(UU) : null;
-          if (null === tU) return;
-          const gU = FU.elementFromPoint(tU.x, tU.y);
-          if (null !== gU) {
-            const tU = FU.getElementById("root");
-            aU(WU(gU, UU, tU, uU), oU(gU, tU))
+        gI = RI => {
+          const WI = II.isConnected ? zI(II) : null;
+          if (null === WI) return;
+          const TI = sI.elementFromPoint(WI.x, WI.y);
+          if (null !== TI) {
+            const WI = sI.getElementById("root");
+            QI(cI(TI, II, WI, RI), AI(TI, WI))
           }
         };
-      let NU = null;
-      const dU = UU => {
-        NU = {
-          x: UU.clientX,
-          y: UU.clientY
+      let MI = null;
+      const OI = II => {
+        MI = {
+          x: II.clientX,
+          y: II.clientY
         }
       };
-      let AU = null;
-      const qU = () => {
-          AU = setTimeout((() => {
-            AU = null;
-            const uU = FU.activeElement;
-            if ("IFRAME" !== (null === uU || void 0 === uU ? void 0 : uU.tagName) || !UU.isConnected) return;
-            const tU = KU(UU),
-              gU = null !== tU && LU(uU, tU.x, tU.y, 0),
-              nU = NU,
-              dU = null !== nU && LU(UU, nU.x, nU.y, pU);
-            if (xU(uU, UU) && (gU || dU)) {
-              const tU = FU.getElementById("root");
-              aU(WU(uU, UU, tU, "blurIframe"), oU(uU, tU))
+      let lI = null;
+      const EI = () => {
+          lI = setTimeout((() => {
+            lI = null;
+            const RI = sI.activeElement;
+            if ("IFRAME" !== (null === RI || void 0 === RI ? void 0 : RI.tagName) || !II.isConnected) return;
+            const WI = zI(II),
+              TI = null !== WI && qI(RI, WI.x, WI.y, 0),
+              gI = MI,
+              OI = null !== gI && qI(II, gI.x, gI.y, eI);
+            if (JI(RI, II) && (TI || OI)) {
+              const WI = sI.getElementById("root");
+              QI(cI(RI, II, WI, "blurIframe"), AI(RI, WI))
             }
           }), 0)
         },
-        CU = tU.requestAnimationFrame((() => {
-          nU("open")
+        kI = WI.requestAnimationFrame((() => {
+          gI("open")
         })),
-        vU = setTimeout((() => {
-          nU("recheck")
-        }), gU);
-      return tU.addEventListener("pointermove", dU, {
+        bI = setTimeout((() => {
+          gI("recheck")
+        }), TI);
+      return WI.addEventListener("pointermove", OI, {
         capture: !0,
         passive: !0
-      }), tU.addEventListener("pointerdown", dU, {
+      }), WI.addEventListener("pointerdown", OI, {
         capture: !0,
         passive: !0
-      }), tU.addEventListener("blur", qU), () => {
-        tU.cancelAnimationFrame(CU), clearTimeout(vU), null !== AU && clearTimeout(AU), tU.removeEventListener("pointermove", dU, {
+      }), WI.addEventListener("blur", EI), () => {
+        WI.cancelAnimationFrame(kI), clearTimeout(bI), null !== lI && clearTimeout(lI), WI.removeEventListener("pointermove", OI, {
           capture: !0
-        }), tU.removeEventListener("pointerdown", dU, {
+        }), WI.removeEventListener("pointerdown", OI, {
           capture: !0
-        }), tU.removeEventListener("blur", qU)
+        }), WI.removeEventListener("blur", EI)
       }
     }
 
-    function vU() {
-      (0, tU.f)(CU)
+    function bI() {
+      (0, WI.h)(kI)
     }
   },
-  6311: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => pU,
-      e: () => gU,
-      f: () => aU
+  6307: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => eI,
+      e: () => TI,
+      h: () => QI
     });
-    let tU = null;
+    let WI = null;
 
-    function aU(UU) {
-      tU = UU
+    function QI(II) {
+      WI = II
     }
 
-    function gU() {
-      return tU
+    function TI() {
+      return WI
     }
 
-    function pU(UU) {
-      return "bloxd" === UU.site && !UU.isMobileApp && !UU.isTouchScreen
+    function eI(II) {
+      return "bloxd" === II.site && !II.isMobileApp && !II.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

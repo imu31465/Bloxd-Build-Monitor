@@ -1,167 +1,167 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  36915: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      i: () => gU,
-      m: () => aU
+  36768: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => gI,
+      c: () => TI,
+      e: () => QI
     });
-    let tU = "/";
+    let WI = "/";
 
-    function aU(UU) {
-      tU = UU
+    function QI(II) {
+      WI = II
     }
 
-    function gU() {
-      return tU
+    function TI() {
+      return WI
     }
-    let pU = !1;
-    async function nU(UU, uU) {
-      if (!pU) {
-        pU = !0;
+    let eI = !1;
+    async function gI(II, RI) {
+      if (!eI) {
+        eI = !0;
         try {
           const [{
-            reloadBloxd: tU
+            reloadBloxd: WI
           }, {
-            NotificationProvider: aU
-          }] = await Promise.all([Promise.resolve().then((() => FU(2155))), Promise.resolve().then((() => FU(1667)))]);
-          if (!UU || !0 === await aU.showPromptPopup({
+            NotificationProvider: QI
+          }] = await Promise.all([Promise.resolve().then((() => sI(2200))), Promise.resolve().then((() => sI(1703)))]);
+          if (!II || !0 === await QI.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void tU(uU)
-        } catch (tU) {
-          console.error("Leaving the replay failed", tU)
+            }).getResult()) return void WI(RI)
+        } catch (WI) {
+          console.error("Leaving the replay failed", WI)
         }
-        pU = !1
+        eI = !1
       }
     }
   },
-  44574: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => AU,
-      g: () => pU,
-      j: () => NU,
-      n: () => gU,
-      o: () => nU,
-      q: () => dU
+  44364: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => lI,
+      f: () => eI,
+      j: () => MI,
+      m: () => TI,
+      n: () => gI,
+      o: () => OI
     });
-    let tU = null,
-      aU = null;
+    let WI = null,
+      QI = null;
 
-    function gU(UU, uU) {
-      return tU = UU, aU = null, nU(uU), () => {
-        tU === UU && (tU = null, aU = null)
+    function TI(II, RI) {
+      return WI = II, QI = null, gI(RI), () => {
+        WI === II && (WI = null, QI = null)
       }
     }
 
-    function pU() {
-      return null === aU ? null : {
-        ...aU
+    function eI() {
+      return null === QI ? null : {
+        ...QI
       }
     }
 
-    function nU(UU) {
-      var uU;
-      null !== (uU = tU) && void 0 !== uU && uU(UU) && (aU = {
-        ...UU
+    function gI(II) {
+      var RI;
+      null !== (RI = WI) && void 0 !== RI && RI(II) && (QI = {
+        ...II
       })
     }
 
-    function NU() {
-      return "undefined" === typeof location ? null : function(UU) {
-        const uU = new URLSearchParams(UU).get("renderDistanceMax");
-        if (null === uU || !/^\d{1,2}$/.test(uU)) return null;
-        const FU = Number(uU);
-        return FU >= 1 && FU <= 64 ? FU : null
+    function MI() {
+      return "undefined" === typeof location ? null : function(II) {
+        const RI = new URLSearchParams(II).get("renderDistanceMax");
+        if (null === RI || !/^\d{1,2}$/.test(RI)) return null;
+        const sI = Number(RI);
+        return sI >= 1 && sI <= 64 ? sI : null
       }(location.search)
     }
 
-    function dU(UU, uU) {
-      return null === uU ? UU : {
-        horizontal: Math.min(UU.horizontal, uU),
-        vertical: UU.vertical
+    function OI(II, RI) {
+      return null === RI ? II : {
+        horizontal: Math.min(II.horizontal, RI),
+        vertical: II.vertical
       }
     }
 
-    function AU(UU, uU) {
-      return null === uU ? UU : dU(null !== UU && void 0 !== UU ? UU : {
+    function lI(II, RI) {
+      return null === RI ? II : OI(null !== II && void 0 !== II ? II : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, uU)
+      }, RI)
     }
   },
-  44585: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      d: () => gU
+  44382: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      e: () => TI
     });
-    let tU = null;
+    let WI = null;
 
-    function aU(UU, uU) {
-      tU = {
-        conn: UU,
-        reason: uU
+    function QI(II, RI) {
+      WI = {
+        conn: II,
+        reason: RI
       }
     }
 
-    function gU(UU) {
-      var uU;
-      const FU = (null === (uU = tU) || void 0 === uU ? void 0 : uU.conn) === UU ? tU.reason : null;
-      return tU = null, FU
+    function TI(II) {
+      var RI;
+      const sI = (null === (RI = WI) || void 0 === RI ? void 0 : RI.conn) === II ? WI.reason : null;
+      return WI = null, sI
     }
   },
-  39209: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => AU,
-      e: () => NU,
-      i: () => nU,
-      l: () => dU
+  39083: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => lI,
+      f: () => MI,
+      i: () => gI,
+      m: () => OI
     });
-    var tU = FU(2408);
-    let aU = null,
-      gU = 0;
-    const pU = new Set;
+    var WI = sI(2461);
+    let QI = null,
+      TI = 0;
+    const eI = new Set;
 
-    function nU() {
-      return aU
+    function gI() {
+      return QI
     }
 
-    function NU() {
-      return gU
+    function MI() {
+      return TI
     }
 
-    function dU(UU) {
-      aU = UU, gU++, (0, tU.e)();
-      for (const uU of pU) uU()
+    function OI(II) {
+      QI = II, TI++, (0, WI.e)();
+      for (const RI of eI) RI()
     }
 
-    function AU(UU) {
-      pU.add(UU)
+    function lI(II) {
+      eI.add(II)
     }
   },
-  44637: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU,
-      e: () => aU
+  44433: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => TI,
+      i: () => QI
     });
-    let tU = {
+    let WI = {
       fire: () => {},
       close: () => {}
     };
 
-    function aU(UU) {
-      tU = UU
+    function QI(II) {
+      WI = II
     }
 
-    function gU() {
-      return tU
+    function TI() {
+      return WI
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

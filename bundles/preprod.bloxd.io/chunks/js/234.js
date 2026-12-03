@@ -1,31 +1,31 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  36515: (UU, uU, FU) => {
-    FU.d(uU, {
-      parseShaderPack: () => tU
+  36373: (II, RI, sI) => {
+    sI.d(RI, {
+      parseShaderPack: () => WI
     });
 
-    function tU(UU) {
-      var uU, FU;
-      const tU = UU.get("shaderPackUrl"),
-        aU = null !== (uU = UU.get("shaderPackMode")) && void 0 !== uU ? uU : "strict";
-      if (null === tU) {
-        if (UU.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function WI(II) {
+      var RI, sI;
+      const WI = II.get("shaderPackUrl"),
+        QI = null !== (RI = II.get("shaderPackMode")) && void 0 !== RI ? RI : "strict";
+      if (null === WI) {
+        if (II.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== UU.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(UU) {
-          return "strict" === UU || "allow" === UU
-        }(aU)) throw new Error(`Unknown shaderPackMode "${aU}" - use strict or allow`);
-      const gU = (null !== (FU = UU.get("variants")) && void 0 !== FU ? FU : "").split(",").find((UU => UU.trim().startsWith("liteShaderPack")));
-      if (void 0 !== gU) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${gU.trim()}`);
+      if ("lite" !== II.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(II) {
+          return "strict" === II || "allow" === II
+        }(QI)) throw new Error(`Unknown shaderPackMode "${QI}" - use strict or allow`);
+      const TI = (null !== (sI = II.get("variants")) && void 0 !== sI ? sI : "").split(",").find((II => II.trim().startsWith("liteShaderPack")));
+      if (void 0 !== TI) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${TI.trim()}`);
       return {
-        url: tU,
-        mode: aU
+        url: WI,
+        mode: QI
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

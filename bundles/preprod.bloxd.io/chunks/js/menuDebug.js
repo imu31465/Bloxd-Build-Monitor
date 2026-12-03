@@ -1,145 +1,145 @@
 export const id = 53;
 export const ids = [53];
 export const modules = {
-  6320: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      startMenuDebug: () => qU
+  6314: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      startMenuDebug: () => EI
     });
-    var tU = FU(25),
-      aU = FU(22),
-      gU = FU(2400),
-      pU = FU(4437),
-      nU = FU(371),
-      NU = FU(2163);
-    const dU = 300,
-      AU = 2e3,
-      oU = 500,
-      WU = 40;
+    var WI = sI(35),
+      QI = sI(30),
+      TI = sI(2452),
+      eI = sI(4371),
+      gI = sI(406),
+      MI = sI(2202);
+    const OI = 300,
+      lI = 2e3,
+      AI = 500,
+      cI = 40;
 
-    function KU(UU) {
-      var uU;
-      return null === UU ? null : "number" === typeof UU ? null !== (uU = nU.q[UU]) && void 0 !== uU ? uU : String(UU) : UU
+    function zI(II) {
+      var RI;
+      return null === II ? null : "number" === typeof II ? null !== (RI = gI.p[II]) && void 0 !== RI ? RI : String(II) : II
     }
 
-    function xU(UU) {
-      const uU = (null !== UU && void 0 !== UU ? UU : "").trim().replace(/[\s=,:]+/g, ".").slice(0, WU);
-      return "" === uU ? "-" : uU
+    function JI(II) {
+      const RI = (null !== II && void 0 !== II ? II : "").trim().replace(/[\s=,:]+/g, ".").slice(0, cI);
+      return "" === RI ? "-" : RI
     }
 
-    function LU(UU) {
-      return UU ? "1" : "0"
+    function qI(II) {
+      return II ? "1" : "0"
     }
 
-    function eU(UU) {
-      const uU = new Map;
-      let FU = 0,
-        tU = UU.everythingMenu(),
-        aU = UU.inGameMenu(),
-        gU = "inventory" === aU && UU.chestOpen(),
-        pU = null,
-        nU = !1;
-      const NU = tU => {
-        UU.defer((() => {
-          (uU => {
-            if (!nU) {
-              if (FU === dU) return nU = !0, void UU.log(`menu line cap reached: ${dU} lines logged this page load`);
-              FU++, UU.log(uU)
+    function XI(II) {
+      const RI = new Map;
+      let sI = 0,
+        WI = II.everythingMenu(),
+        QI = II.inGameMenu(),
+        TI = "inventory" === QI && II.chestOpen(),
+        eI = null,
+        gI = !1;
+      const MI = WI => {
+        II.defer((() => {
+          (RI => {
+            if (!gI) {
+              if (sI === OI) return gI = !0, void II.log(`menu line cap reached: ${OI} lines logged this page load`);
+              sI++, II.log(RI)
             }
-          })(`${tU} ${function(UU,uU){const FU=[...UU].filter((UU=>{let[,FU]=UU;return uU-FU<=AU})).sort(((UU,uU)=>uU[1]-UU[1])).map((UU=>{let[FU,tU]=UU;return`
+          })(`${WI} ${function(II,RI){const sI=[...II].filter((II=>{let[,sI]=II;return RI-sI<=lI})).sort(((II,RI)=>RI[1]-II[1])).map((II=>{let[sI,WI]=II;return`
             $ {
-              FU
+              sI
             }: $ {
-              Math.max(0, Math.round(uU - tU))
+              Math.max(0, Math.round(RI - WI))
             }
-            `}));return FU.length>0?`
+            `}));return sI.length>0?`
             recent = $ {
-              FU.join(",")
+              sI.join(",")
             }
-            `:"via=programmatic"}(uU,UU.now())} ${(()=>{const uU=UU.page();return`locked=${LU(uU.locked)} hidden=${LU(uU.hidden)} focus=${LU(uU.focused)}`})()}`)
+            `:"via=programmatic"}(RI,II.now())} ${(()=>{const RI=II.page();return`locked=${qI(RI.locked)} hidden=${qI(RI.hidden)} focus=${qI(RI.focused)}`})()}`)
         }))
       };
       return {
-        signal: FU => {
-          uU.set(FU, UU.now())
+        signal: sI => {
+          RI.set(sI, II.now())
         },
-        everythingMenuChanged: UU => {
-          const uU = tU;
-          tU = UU, null === uU && null !== UU ? NU(`menu open name=${xU(UU)}`) : null !== uU && null === UU && NU(`menu close name=${xU(uU)}`)
+        everythingMenuChanged: II => {
+          const RI = WI;
+          WI = II, null === RI && null !== II ? MI(`menu open name=${JI(II)}`) : null !== RI && null === II && MI(`menu close name=${JI(RI)}`)
         },
-        inGameMenuChanged: uU => {
-          const FU = aU;
-          if (aU = uU, "inventory" === uU) return void(gU = UU.chestOpen() || null !== pU && UU.now() - pU <= oU);
-          const tU = "inventory" === FU && (gU || UU.chestOpen());
-          gU = !1, tU && NU(`chest close to=${xU(uU)} menu=${xU(UU.everythingMenu())} alive=${LU(UU.alive())}`)
+        inGameMenuChanged: RI => {
+          const sI = QI;
+          if (QI = RI, "inventory" === RI) return void(TI = II.chestOpen() || null !== eI && II.now() - eI <= AI);
+          const WI = "inventory" === sI && (TI || II.chestOpen());
+          TI = !1, WI && MI(`chest close to=${JI(RI)} menu=${JI(II.everythingMenu())} alive=${qI(II.alive())}`)
         },
-        chestToggled: FU => {
-          if (!FU) return void uU.set("serverClose", UU.now());
-          pU = UU.now();
-          NU(`chest open again=${LU("inventory"===aU)}`)
+        chestToggled: sI => {
+          if (!sI) return void RI.set("serverClose", II.now());
+          eI = II.now();
+          MI(`chest open again=${qI("inventory"===QI)}`)
         }
       }
     }
 
-    function bU(UU, uU) {
+    function wI(II, RI) {
       try {
-        return UU()
+        return II()
       } catch {
-        return uU
+        return RI
       }
     }
 
-    function qU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const uU = UU.document,
-        FU = eU({
-          log: UU => {
-            (0, pU.l)("menu", UU)
+    function EI() {
+      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const RI = II.document,
+        sI = XI({
+          log: II => {
+            (0, eI.o)("menu", II)
           },
-          now: () => UU.performance.now(),
+          now: () => II.performance.now(),
           page: () => ({
-            locked: null !== uU.pointerLockElement,
-            hidden: "hidden" === uU.visibilityState,
-            focused: uU.hasFocus()
+            locked: null !== RI.pointerLockElement,
+            hidden: "hidden" === RI.visibilityState,
+            focused: RI.hasFocus()
           }),
-          chestOpen: () => bU((() => null !== gU.gameBridge.latest("inventory").chest), !1),
-          alive: () => bU((() => gU.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => KU(aU.d.get("openEverythingMenuName")),
-          inGameMenu: () => aU.d.get("openInGameMenuName"),
-          defer: UU => {
-            queueMicrotask(UU)
+          chestOpen: () => wI((() => null !== TI.gameBridge.latest("inventory").chest), !1),
+          alive: () => wI((() => TI.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => zI(QI.b.get("openEverythingMenuName")),
+          inGameMenu: () => QI.b.get("openInGameMenuName"),
+          defer: II => {
+            queueMicrotask(II)
           }
         });
-      return UU.addEventListener("keydown", (UU => {
-        const uU = UU.repeat ? null : "Escape" === (tU = UU).key ? "escape" : (0, NU.e)(tU.target) ? null : "Tab" === tU.key ? "tab" : "key";
-        var tU;
-        null !== uU && FU.signal(uU)
+      return II.addEventListener("keydown", (II => {
+        const RI = II.repeat ? null : "Escape" === (WI = II).key ? "escape" : (0, MI.e)(WI.target) ? null : "Tab" === WI.key ? "tab" : "key";
+        var WI;
+        null !== RI && sI.signal(RI)
       }), {
         capture: !0,
         passive: !0
-      }), UU.addEventListener("pointerdown", (() => {
-        FU.signal(null === uU.pointerLockElement ? "click" : "playClick")
+      }), II.addEventListener("pointerdown", (() => {
+        sI.signal(null === RI.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), UU.addEventListener("blur", (() => {
-        FU.signal("blur")
-      })), uU.addEventListener("pointerlockchange", (() => {
-        null === uU.pointerLockElement && FU.signal("lockLost")
-      })), uU.addEventListener("fullscreenchange", (() => {
-        null === uU.fullscreenElement && FU.signal("fullscreenExit")
-      })), uU.addEventListener("visibilitychange", (() => {
-        "hidden" === uU.visibilityState && FU.signal("hidden")
-      })), tU.h.subscribe("appManagerUpdated|openEverythingMenuName", (UU => {
-        FU.everythingMenuChanged(KU(UU))
-      })), tU.h.subscribe("appManagerUpdated|openInGameMenuName", (UU => {
-        FU.inGameMenuChanged(UU)
-      })), gU.gameBridge.subscribe("chestToggled", (UU => {
-        FU.chestToggled(UU)
-      })), gU.gameBridge.subscribe("localPlayerAliveSet", (UU => {
-        UU || FU.signal("death")
-      })), FU
+      }), II.addEventListener("blur", (() => {
+        sI.signal("blur")
+      })), RI.addEventListener("pointerlockchange", (() => {
+        null === RI.pointerLockElement && sI.signal("lockLost")
+      })), RI.addEventListener("fullscreenchange", (() => {
+        null === RI.fullscreenElement && sI.signal("fullscreenExit")
+      })), RI.addEventListener("visibilitychange", (() => {
+        "hidden" === RI.visibilityState && sI.signal("hidden")
+      })), WI.m.subscribe("appManagerUpdated|openEverythingMenuName", (II => {
+        sI.everythingMenuChanged(zI(II))
+      })), WI.m.subscribe("appManagerUpdated|openInGameMenuName", (II => {
+        sI.inGameMenuChanged(II)
+      })), TI.gameBridge.subscribe("chestToggled", (II => {
+        sI.chestToggled(II)
+      })), TI.gameBridge.subscribe("localPlayerAliveSet", (II => {
+        II || sI.signal("death")
+      })), sI
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

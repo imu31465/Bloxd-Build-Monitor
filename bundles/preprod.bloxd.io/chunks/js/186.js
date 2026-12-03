@@ -1,747 +1,747 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  44880: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => KU,
-      f: () => dU,
-      i: () => oU,
-      l: () => AU,
-      o: () => WU
+  44720: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => zI,
+      f: () => OI,
+      g: () => AI,
+      h: () => lI,
+      j: () => cI
     });
-    var tU = FU(1471),
-      aU = FU(3516),
-      gU = FU(40484),
-      pU = FU(40844);
-    class nU {
-      constructor(UU, uU) {
-        this.pose = UU, this.nodes = void 0, this.nodes = UU.boneNames.map((UU => uU.get(UU)))
+    var WI = sI(1498),
+      QI = sI(3506),
+      TI = sI(40314),
+      eI = sI(40685);
+    class gI {
+      constructor(II, RI) {
+        this.pose = II, this.nodes = void 0, this.nodes = II.boneNames.map((II => RI.get(II)))
       }
-      write(UU) {
-        this.pose.pose(UU), (0, pU.q)(this.pose, this.nodes)
+      write(II) {
+        this.pose.pose(II), (0, eI.q)(this.pose, this.nodes)
       }
     }
 
-    function NU(UU) {
-      UU.unfreezeWorldMatrix();
-      for (const uU of UU.getChildren()) NU(uU)
+    function MI(II) {
+      II.unfreezeWorldMatrix();
+      for (const RI of II.getChildren()) MI(RI)
     }
-    async function dU(UU, uU, FU, tU) {
+    async function OI(II, RI, sI, WI) {
       let {
-        keepTransforms: aU,
-        backFaceCulling: pU
-      } = tU;
-      const nU = await (0, gU.k)(uU, UU),
-        dU = (0, gU.f)(null !== FU && void 0 !== FU ? FU : uU, UU, void 0, pU);
-      (0, gU.l)(nU, dU, {
-        keepTransforms: aU,
-        backFaceCulling: pU,
-        onProcessedMesh: uU => {
-          UU.npU(uU, !1), uU.isVisible = !1
+        keepTransforms: QI,
+        backFaceCulling: eI
+      } = WI;
+      const gI = await (0, TI.h)(RI, II),
+        OI = (0, TI.e)(null !== sI && void 0 !== sI ? sI : RI, II, void 0, eI);
+      (0, TI.i)(gI, OI, {
+        keepTransforms: QI,
+        backFaceCulling: eI,
+        onProcessedMesh: RI => {
+          II.MeI(RI, !1), RI.isVisible = !1
         }
       });
-      for (const gU of nU.rootNodes) NU(gU);
-      return nU
+      for (const TI of gI.rootNodes) MI(TI);
+      return gI
     }
 
-    function AU(UU, uU) {
-      for (const FU of [UU, ...UU.getChildMeshes()]) "isVisible" in FU && (FU.isVisible = uU)
+    function lI(II, RI) {
+      for (const sI of [II, ...II.getChildMeshes()]) "isVisible" in sI && (sI.isVisible = RI)
     }
 
-    function oU(UU) {
-      const uU = new Map;
-      for (const FU of UU.getNodes()) uU.set(FU.name, FU);
-      return uU
+    function AI(II) {
+      const RI = new Map;
+      for (const sI of II.getNodes()) RI.set(sI.name, sI);
+      return RI
     }
 
-    function WU(UU, uU, FU, tU) {
-      AU(UU, !0), (0, gU.p)(UU, uU.overlayColour), FU.attachTransformNode(UU, tU, FU.getNamedNode(tU, uU.destNode))
+    function cI(II, RI, sI, WI) {
+      lI(II, !0), (0, TI.o)(II, RI.overlayColour), sI.attachTransformNode(II, WI, sI.getNamedNode(WI, RI.destNode))
     }
-    class KU {
-      constructor(UU, uU, FU) {
-        this.de = UU, this.thinInstMgr = uU, this.rY = FU, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class zI {
+      constructor(II, RI, sI) {
+        this.Uq = II, this.thinInstMgr = RI, this.sG = sI, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(UU, uU, FU) {
-        const tU = (0, gU.g)(UU, uU);
-        return tU in this.modelCache || (this.modelCache[tU] = (async () => {
+      loadModel(II, RI, sI) {
+        const WI = (0, TI.f)(II, RI);
+        return WI in this.modelCache || (this.modelCache[WI] = (async () => {
           try {
-            const tU = oU(await dU(this.de, UU, uU, {
-                keepTransforms: void 0 !== FU,
+            const WI = AI(await OI(this.Uq, II, RI, {
+                keepTransforms: void 0 !== sI,
                 backFaceCulling: !1
               })),
-              aU = void 0 === FU ? null : (0, pU.l)(FU, (UU => {
-                const uU = tU.get(UU);
-                return uU ? (0, pU.h)(uU) : null
+              QI = void 0 === sI ? null : (0, eI.k)(sI, (II => {
+                const RI = WI.get(II);
+                return RI ? (0, eI.i)(RI) : null
               }));
             return {
-              nodesByName: tU,
-              bones: null === aU ? null : new nU(aU, tU)
+              nodesByName: WI,
+              bones: null === QI ? null : new gI(QI, WI)
             }
-          } catch (aU) {
-            throw delete this.modelCache[tU], console.error(`Failed to load preview attachment ${tU}:`, aU), aU
+          } catch (QI) {
+            throw delete this.modelCache[WI], console.error(`Failed to load preview attachment ${WI}:`, QI), QI
           }
-        })()), this.modelCache[tU]
+        })()), this.modelCache[WI]
       }
-      async update(UU, uU) {
-        var FU;
+      async update(II, RI) {
+        var sI;
         const {
-          thinInstMgr: gU,
-          rY: pU
+          thinInstMgr: TI,
+          sG: eI
         } = this;
-        this.cosmeticNames[UU] = uU;
-        const nU = this.attachmentsByType[UU];
-        if (nU)
+        this.cosmeticNames[II] = RI;
+        const gI = this.attachmentsByType[II];
+        if (gI)
           for (const {
-              mesh: aU,
-              destNode: dU,
-              bones: oU
+              mesh: QI,
+              destNode: OI,
+              bones: AI
             }
-            of nU) {
-            null !== oU && (0, tU.pb)(this.shownBones, oU), AU(aU, !1);
-            const UU = gU.getNamedNode(pU, dU);
-            gU.detachTransformNodeIfFound(aU, pU, UU)
+            of gI) {
+            null !== AI && (0, WI.jb)(this.shownBones, AI), lI(QI, !1);
+            const II = TI.getNamedNode(eI, OI);
+            TI.detachTransformNodeIfFound(QI, eI, II)
           }
-        this.attachmentsByType[UU] = [];
-        const NU = (0, aU.i)(UU, uU);
-        if (null !== NU && void 0 !== NU && null !== (FU = NU.attachments) && void 0 !== FU && FU.length)
-          for (const tU of NU.attachments) {
-            let FU;
+        this.attachmentsByType[II] = [];
+        const MI = (0, QI.m)(II, RI);
+        if (null !== MI && void 0 !== MI && null !== (sI = MI.attachments) && void 0 !== sI && sI.length)
+          for (const WI of MI.attachments) {
+            let sI;
             try {
-              FU = await this.loadModel(tU.modelGlb, tU.texture, tU.animation)
+              sI = await this.loadModel(WI.modelGlb, WI.texture, WI.animation)
             } catch {
               continue
             }
-            if (this.cosmeticNames[UU] !== uU) return;
-            const aU = FU.nodesByName.get(tU.modelNode);
-            aU ? (WU(aU, tU, gU, pU), this.attachmentsByType[UU].push({
-              mesh: aU,
-              destNode: tU.destNode,
-              bones: FU.bones
-            }), null !== FU.bones && this.shownBones.push(FU.bones)) : console.error(`Preview attachment node ${tU.modelNode} not found in ${tU.modelGlb}`)
+            if (this.cosmeticNames[II] !== RI) return;
+            const QI = sI.nodesByName.get(WI.modelNode);
+            QI ? (cI(QI, WI, TI, eI), this.attachmentsByType[II].push({
+              mesh: QI,
+              destNode: WI.destNode,
+              bones: sI.bones
+            }), null !== sI.bones && this.shownBones.push(sI.bones)) : console.error(`Preview attachment node ${WI.modelNode} not found in ${WI.modelGlb}`)
           }
       }
-      writePoses(UU) {
-        for (const uU of this.shownBones) uU.write(UU)
+      writePoses(II) {
+        for (const RI of this.shownBones) RI.write(II)
       }
     }
   },
-  44853: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      openMobLineupPreview: () => TU,
-      openMobPreview: () => OU,
-      openPetPreview: () => HU
+  44679: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      openMobLineupPreview: () => uI,
+      openMobPreview: () => GI,
+      openPetPreview: () => NI
     });
-    var tU = FU(43605),
-      aU = FU(43845),
-      gU = FU(44862),
-      pU = FU(40512),
-      nU = FU(40392),
-      NU = FU(44014),
-      dU = FU(44877),
-      AU = FU(41784),
-      oU = FU(40475),
-      WU = FU(40453),
-      KU = FU(40387),
-      xU = FU(41695),
-      LU = FU(41691),
-      eU = FU(41442),
-      bU = FU(40484),
-      qU = FU(2841),
-      CU = FU(44880),
-      vU = FU(3516);
-    const iU = new Map;
+    var WI = sI(43448),
+      QI = sI(43707),
+      TI = sI(44688),
+      eI = sI(40346),
+      gI = sI(40238),
+      MI = sI(43887),
+      OI = sI(44713),
+      lI = sI(41656),
+      AI = sI(40311),
+      cI = sI(40288),
+      zI = sI(40235),
+      JI = sI(41548),
+      qI = sI(41541),
+      XI = sI(41276),
+      wI = sI(40314),
+      EI = sI(2854),
+      kI = sI(44720),
+      bI = sI(3506);
+    const xI = new Map;
 
-    function sU(UU, uU) {
-      const FU = function(UU) {
-        return UU.flatMap((UU => {
-          var uU;
-          let [FU, tU] = UU;
-          const aU = void 0 === tU || null === (uU = (0, vU.i)(FU, tU)) || void 0 === uU ? void 0 : uU.attachments;
-          return null !== aU && void 0 !== aU ? aU : []
+    function SI(II, RI) {
+      const sI = function(II) {
+        return II.flatMap((II => {
+          var RI;
+          let [sI, WI] = II;
+          const QI = void 0 === WI || null === (RI = (0, bI.m)(sI, WI)) || void 0 === RI ? void 0 : RI.attachments;
+          return null !== QI && void 0 !== QI ? QI : []
         }))
-      }(uU).map((uU => function(UU, uU) {
+      }(RI).map((RI => function(II, RI) {
         let {
-          modelGlb: FU,
-          texture: tU,
-          animation: aU
-        } = uU;
-        const gU = void 0 !== aU,
-          pU = `${(0,bU.g)(FU,tU)}|${gU}`;
-        let nU = iU.get(pU);
-        return nU || (nU = (0, CU.f)(UU, FU, tU, {
-          keepTransforms: gU,
+          modelGlb: sI,
+          texture: WI,
+          animation: QI
+        } = RI;
+        const TI = void 0 !== QI,
+          eI = `${(0,wI.f)(sI,WI)}|${TI}`;
+        let gI = xI.get(eI);
+        return gI || (gI = (0, kI.f)(II, sI, WI, {
+          keepTransforms: TI,
           backFaceCulling: !1
-        }).then(CU.i, (UU => {
-          throw iU.delete(pU), UU
-        })), iU.set(pU, nU)), nU
-      }(UU, uU).then((UU => ({
-        attachment: uU,
-        nodes: UU
-      })), (UU => (console.error(`Mob preview: could not load ${uU.modelGlb}`, UU), null)))));
-      return Promise.all(FU).then((UU => UU.filter((UU => null !== UU))))
+        }).then(kI.g, (II => {
+          throw xI.delete(eI), II
+        })), xI.set(eI, gI)), gI
+      }(II, RI).then((II => ({
+        attachment: RI,
+        nodes: II
+      })), (II => (console.error(`Mob preview: could not load ${RI.modelGlb}`, II), null)))));
+      return Promise.all(sI).then((II => II.filter((II => null !== II))))
     }
-    var GU = FU(41491),
-      PU = FU(41462),
-      hU = FU(41111),
-      EU = FU(40940);
-    FU(44883), FU(44266), FU(44887);
-    const yU = 22,
-      cU = 13,
-      zU = Math.PI - Math.PI / 16,
-      JU = 6,
-      SU = Math.PI / 4;
-    let ZU = null;
-    const jU = {},
-      QU = new Map;
+    var HI = sI(41324),
+      pI = sI(41299),
+      vI = sI(40955),
+      KI = sI(40779);
+    sI(44729), sI(44127), sI(44734);
+    const rI = 22,
+      dI = 13,
+      jI = Math.PI - Math.PI / 16,
+      nI = 6,
+      ZI = Math.PI / 4;
+    let LI = null;
+    const CI = {},
+      FI = new Map;
 
-    function rU() {
-      if (null !== ZU) return ZU;
-      const UU = document.createElement("canvas");
-      UU.classList.add("MobPreviewCanvas");
-      const uU = new tU.d(UU, !0, {
+    function iI() {
+      if (null !== LI) return LI;
+      const II = document.createElement("canvas");
+      II.classList.add("MobPreviewCanvas");
+      const RI = new WI.b(II, !0, {
         preserveDrawingBuffer: !0
       });
-      uU.NpU = (0, qU.i)().Io.engine.NpU;
-      const FU = new aU.b(uU);
-      FU.clearColor = new pU.d(0, 0, 0, 0), FU.ambientColor = new pU.Color3(1, 1, 1);
-      const dU = new gU.c("Cb", Math.PI / 2, Math.PI / 2, yU, nU.tL.Zero(), FU),
-        AU = new NU.b("light", new nU.tL(-.1, 1, -.3), FU);
-      return AU.diffuse = new pU.Color3(1, 1, 1), AU.specular = new pU.Color3(1, 1, 1), AU.groundColor = new pU.Color3(.5, .5, .5), ZU = {
-        engine: uU,
-        de: FU,
-        canvas: UU,
-        camera: dU
-      }, ZU
+      RI.OeI = (0, EI.h)().dA.engine.OeI;
+      const sI = new QI.c(RI);
+      sI.clearColor = new eI.e(0, 0, 0, 0), sI.ambientColor = new eI.Color3(1, 1, 1);
+      const OI = new TI.b("Rw", Math.PI / 2, Math.PI / 2, rI, gI.VJ.Zero(), sI),
+        lI = new MI.b("light", new gI.VJ(-.1, 1, -.3), sI);
+      return lI.diffuse = new eI.Color3(1, 1, 1), lI.specular = new eI.Color3(1, 1, 1), lI.groundColor = new eI.Color3(.5, .5, .5), LI = {
+        engine: RI,
+        Uq: sI,
+        canvas: II,
+        camera: OI
+      }, LI
     }
 
-    function IU(UU) {
-      return jU[UU] ??= (0, eU.x)(UU, rU().de, !0).catch((uU => {
-        throw delete jU[UU], uU
-      })), jU[UU]
+    function mI(II) {
+      return CI[II] ??= (0, XI.y)(II, iI().Uq, !0).catch((RI => {
+        throw delete CI[II], RI
+      })), CI[II]
     }
 
-    function kU(UU) {
-      let uU = QU.get(UU);
-      return uU || (uU = hU.u[UU].loadModel(rU().de, !1).then((UU => (UU.QG(!1), UU)), (uU => {
-        throw QU.delete(UU), uU
-      })), QU.set(UU, uU)), uU
+    function VI(II) {
+      let RI = FI.get(II);
+      return RI || (RI = vI.x[II].loadModel(iI().Uq, !1).then((II => (II.lH(!1), II)), (RI => {
+        throw FI.delete(II), RI
+      })), FI.set(II, RI)), RI
     }
 
-    function BU() {
-      return 2 * yU * Math.tan(rU().camera.fov / 2)
+    function DI() {
+      return 2 * rI * Math.tan(iI().camera.fov / 2)
     }
 
-    function MU(UU) {
-      var uU, FU, tU;
+    function BI(II) {
+      var RI, sI, WI;
       let {
-        mobType: aU,
-        variation: gU,
-        animation: pU
-      } = UU, NU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, vU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const iU = null !== (uU = null === NU || void 0 === NU ? void 0 : NU.size) && void 0 !== uU ? uU : 1,
-        yU = null !== (FU = null === NU || void 0 === NU ? void 0 : NU.cosmetics) && void 0 !== FU ? FU : [],
-        JU = null !== (tU = null === NU || void 0 === NU ? void 0 : NU.Fy) && void 0 !== tU ? tU : null;
-      let SU = !1,
-        ZU = null,
-        jU = null;
+        mobType: QI,
+        variation: TI,
+        animation: eI
+      } = II, MI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, bI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const xI = null !== (RI = null === MI || void 0 === MI ? void 0 : MI.size) && void 0 !== RI ? RI : 1,
+        rI = null !== (sI = null === MI || void 0 === MI ? void 0 : MI.cosmetics) && void 0 !== sI ? sI : [],
+        nI = null !== (WI = null === MI || void 0 === MI ? void 0 : MI.Av) && void 0 !== WI ? WI : null;
+      let ZI = !1,
+        LI = null,
+        CI = null;
       const {
-        engine: QU,
-        de: MU
-      } = rU(), XU = MU.onBeforeRenderObservable.add((() => {
-        var UU;
-        null === (UU = jU) || void 0 === UU || UU.render(QU.getDeltaTime())
-      })), RU = null === JU ? null : kU(JU).catch((UU => (console.error(`Mob preview: could not load ${JU}`, UU), null)));
-      return Promise.all([IU(aU), RU, sU(rU().de, yU)]).then((UU => {
-        var uU, FU, tU, sU;
-        let [QU, IU, kU] = UU;
-        if (SU) return;
-        const MU = (0, qU.i)().Io.ZY,
+        engine: FI,
+        Uq: BI
+      } = iI(), tI = BI.onBeforeRenderObservable.add((() => {
+        var II;
+        null === (II = CI) || void 0 === II || II.render(FI.getDeltaTime())
+      })), fI = null === nI ? null : VI(nI).catch((II => (console.error(`Mob preview: could not load ${nI}`, II), null)));
+      return Promise.all([mI(QI), fI, SI(iI().Uq, rI)]).then((II => {
+        var RI, sI, WI, SI;
+        let [FI, mI, VI] = II;
+        if (ZI) return;
+        const BI = (0, EI.h)().dA.hU,
           {
-            hitBoxDimensions: XU
-          } = (0, AU.d)(aU),
-          RU = cU / Math.max(XU.height, XU.width);
-        if (ZU = (0, eU.j)(aU, RU * iU, !0, !0), MU.setPosition(ZU, vU, -XU.height * RU / 2 + (null !== (uU = null === NU || void 0 === NU ? void 0 : NU.lift) && void 0 !== uU ? uU : 0) * BU(), 0), MU.setRotationEulerY(ZU, zU), QU.meshApi instanceof PU.d && yU.length > 0) {
-          for (const [UU, uU] of yU) QU.meshApi.updatePlayerCosmetic(null, ZU, UU, uU, !0);
-          ! function(UU, uU) {
-            const FU = (0, qU.i)().Io.ZY;
+            hitBoxDimensions: tI
+          } = (0, lI.c)(QI),
+          fI = dI / Math.max(tI.height, tI.width);
+        if (LI = (0, XI.m)(QI, fI * xI, !0, !0), BI.setPosition(LI, bI, -tI.height * fI / 2 + (null !== (RI = null === MI || void 0 === MI ? void 0 : MI.lift) && void 0 !== RI ? RI : 0) * DI(), 0), BI.setRotationEulerY(LI, jI), FI.meshApi instanceof pI.c && rI.length > 0) {
+          for (const [II, RI] of rI) FI.meshApi.updatePlayerCosmetic(null, LI, II, RI, !0);
+          ! function(II, RI) {
+            const sI = (0, EI.h)().dA.hU;
             for (const {
-                attachment: gU,
-                nodes: pU
+                attachment: TI,
+                nodes: eI
               }
-              of UU) {
-              const UU = pU.get(gU.modelNode);
-              if (!UU) {
-                console.error(`Mob preview: attachment node ${gU.modelNode} not found in ${gU.modelGlb}`);
+              of II) {
+              const II = eI.get(TI.modelNode);
+              if (!II) {
+                console.error(`Mob preview: attachment node ${TI.modelNode} not found in ${TI.modelGlb}`);
                 continue
               }
-              let nU = null;
+              let gI = null;
               try {
-                nU = (0, bU.c)(UU, `${UU.name}Worn`), (0, CU.o)(nU, gU, FU, uU)
-              } catch (aU) {
-                var tU;
-                console.error(`Mob preview: could not wear ${gU.modelNode} of ${gU.modelGlb}`, aU), null === (tU = nU) || void 0 === tU || tU.dispose()
+                gI = (0, wI.c)(II, `${II.name}Worn`), (0, kI.j)(gI, TI, sI, RI)
+              } catch (QI) {
+                var WI;
+                console.error(`Mob preview: could not wear ${TI.modelNode} of ${TI.modelGlb}`, QI), null === (WI = gI) || void 0 === WI || WI.dispose()
               }
             }
-          }(kU, ZU)
-        } else QU.meshApi.updateVariation(ZU, aU, null !== gU && void 0 !== gU ? gU : "default");
-        null !== JU && null !== IU && function(UU, uU, FU, tU) {
-          var aU;
-          const gU = hU.u[UU],
-            pU = (0, xU.l)();
-          (0, xU.h)(gU, null === (aU = (0, GU.b)(FU).meshMetadata.heldItemPositionParams) || void 0 === aU ? void 0 : aU.itemOffset, pU);
-          const NU = EU.b * pU.Qo.y,
-            AU = pU.usesQuaternion ? pU.quaternion : nU.Quaternion.FromEulerVector(pU.rotation),
-            oU = new dU.c(`${uU.name}Hand`, rU().de);
-          oU.position.XM((0, LU.c)(pU.position, AU, NU, gU.heldModelOffsetY())), oU.rotationQuaternion = AU, oU.Qo.set(pU.Qo.x, NU, pU.Qo.z), uU.clone(`${uU.name}Held`, oU).QG(!0);
-          const WU = (0, qU.i)().Io.ZY;
-          WU.attachTransformNode(oU, tU, WU.getNamedNode(tU, "ArmRightMesh"))
-        }(JU, IU, aU, ZU), MU.set(ZU, "aOpacity", 1);
-        const fU = null !== (FU = (0, GU.b)(aU).meshMetadata.lifeformTypeForModelOverride) && void 0 !== FU ? FU : aU;
-        jU = new KU.AnimatorState, jU.thinInstMgr = MU, jU.rY = ZU, jU.sgU = MU.rgU(ZU, 0), jU.modelLifeformType = fU, jU.nodeNameAliases = null !== (tU = null === (sU = (0, oU.e)(fU)) || void 0 === sU ? void 0 : sU.nodeNameAliases) && void 0 !== tU ? tU : null, jU.startAnimation(pU, WU.d.Movement)
-      })).catch((UU => {
-        console.error(`Mob preview: could not load ${aU}`, UU)
+          }(VI, LI)
+        } else FI.meshApi.updateVariation(LI, QI, null !== TI && void 0 !== TI ? TI : "default");
+        null !== nI && null !== mI && function(II, RI, sI, WI) {
+          var QI;
+          const TI = vI.x[II],
+            eI = (0, JI.i)();
+          (0, JI.f)(TI, null === (QI = (0, HI.e)(sI).meshMetadata.heldItemPositionParams) || void 0 === QI ? void 0 : QI.itemOffset, eI);
+          const MI = KI.d * eI.KA.y,
+            lI = eI.usesQuaternion ? eI.quaternion : gI.Quaternion.FromEulerVector(eI.rotation),
+            AI = new OI.c(`${RI.name}Hand`, iI().Uq);
+          AI.position.VV((0, qI.e)(eI.position, lI, MI, TI.heldModelOffsetY())), AI.rotationQuaternion = lI, AI.KA.set(eI.KA.x, MI, eI.KA.z), RI.clone(`${RI.name}Held`, AI).lH(!0);
+          const cI = (0, EI.h)().dA.hU;
+          cI.attachTransformNode(AI, WI, cI.getNamedNode(WI, "ArmRightMesh"))
+        }(nI, mI, QI, LI), BI.set(LI, "aOpacity", 1);
+        const YI = null !== (sI = (0, HI.e)(QI).meshMetadata.lifeformTypeForModelOverride) && void 0 !== sI ? sI : QI;
+        CI = new zI.AnimatorState, CI.thinInstMgr = BI, CI.sG = LI, CI.STI = BI.mTI(LI, 0), CI.modelLifeformType = YI, CI.nodeNameAliases = null !== (WI = null === (SI = (0, AI.b)(YI)) || void 0 === SI ? void 0 : SI.nodeNameAliases) && void 0 !== WI ? WI : null, CI.startAnimation(eI, cI.e.Movement)
+      })).catch((II => {
+        console.error(`Mob preview: could not load ${QI}`, II)
       })), () => {
-        SU = !0, MU.onBeforeRenderObservable.remove(XU), null !== ZU && (0, qU.i)().Io.ZY.delete(ZU)
+        ZI = !0, BI.onBeforeRenderObservable.remove(tI), null !== LI && (0, EI.h)().dA.hU.delete(LI)
       }
     }
 
-    function XU(UU, uU) {
-      return MU({
+    function tI(II, RI) {
+      return BI({
         mobType: "NPC",
         variation: null,
-        animation: UU.animation
-      }, UU, uU)
+        animation: II.animation
+      }, II, RI)
     }
 
-    function RU(UU) {
+    function fI(II) {
       let {
-        mobType: uU,
-        variation: FU,
-        metaInfo: tU,
-        tamed: aU
-      } = UU, gU = !1, pU = null, nU = 0;
-      const NU = (0, qU.i)(),
-        dU = NU.Io.ZY,
-        AU = UU => {
-          nU += SU * (UU / 1e3) % (2 * Math.PI), dU.setRotationEulerY(pU, nU)
+        mobType: RI,
+        variation: sI,
+        metaInfo: WI,
+        tamed: QI
+      } = II, TI = !1, eI = null, gI = 0;
+      const MI = (0, EI.h)(),
+        OI = MI.dA.hU,
+        lI = II => {
+          gI += ZI * (II / 1e3) % (2 * Math.PI), OI.setRotationEulerY(eI, gI)
         };
-      return IU(uU).then((UU => {
-        if (gU) return;
-        pU = (0, eU.j)(uU, JU, !0, !0), dU.setPosition(pU, 0, -JU, 0), UU.meshApi.updateVariation(pU, uU, FU);
-        const nU = {
-          wool: "Sheared" !== tU,
-          saddle: "Saddled" === tU,
-          antlers: "Antlers" === tU,
-          collar: aU
+      return mI(RI).then((II => {
+        if (TI) return;
+        eI = (0, XI.m)(RI, nI, !0, !0), OI.setPosition(eI, 0, -nI, 0), II.meshApi.updateVariation(eI, RI, sI);
+        const gI = {
+          wool: "Sheared" !== WI,
+          saddle: "Saddled" === WI,
+          antlers: "Antlers" === WI,
+          collar: QI
         };
-        for (const [uU, FU] of Object.entries(nU)) dU.hasGroup(pU, uU) && UU.meshApi.setMeshGroupVisibility(pU, uU, FU);
-        dU.set(pU, "aOpacity", 1), NU.on("renderTickBegin", AU)
-      })).catch((UU => {
-        console.error(`Pet preview: could not load ${uU}`, UU)
+        for (const [RI, sI] of Object.entries(gI)) OI.hasGroup(eI, RI) && II.meshApi.setMeshGroupVisibility(eI, RI, sI);
+        OI.set(eI, "aOpacity", 1), MI.on("renderTickBegin", lI)
+      })).catch((II => {
+        console.error(`Pet preview: could not load ${RI}`, II)
       })), () => {
-        gU = !0, NU.off("renderTickBegin", AU), null !== pU && dU.delete(pU)
+        TI = !0, MI.off("renderTickBegin", lI), null !== eI && OI.delete(eI)
       }
     }
-    class fU {
-      constructor(UU, uU) {
-        this.place = uU, this.remove = null;
+    class YI {
+      constructor(II, RI) {
+        this.place = RI, this.remove = null;
         const {
-          engine: FU,
-          de: tU,
-          canvas: aU
-        } = rU();
-        UU.appendChild(aU), FU.resize(), FU.runRenderLoop((() => {
-          tU.render()
+          engine: sI,
+          Uq: WI,
+          canvas: QI
+        } = iI();
+        II.appendChild(QI), sI.resize(), sI.runRenderLoop((() => {
+          WI.render()
         }))
       }
-      show(UU) {
-        var uU;
-        null === (uU = this.remove) || void 0 === uU || uU.call(this), this.remove = this.place(UU)
+      show(II) {
+        var RI;
+        null === (RI = this.remove) || void 0 === RI || RI.call(this), this.remove = this.place(II)
       }
-      resize(UU, uU) {
+      resize(II, RI) {
         const {
-          engine: FU,
-          canvas: tU
-        } = rU();
-        tU.width = UU, tU.height = uU, FU.resize()
+          engine: sI,
+          canvas: WI
+        } = iI();
+        WI.width = II, WI.height = RI, sI.resize()
       }
       close() {
-        var UU;
-        rU().engine.stopRenderLoop(), null === (UU = this.remove) || void 0 === UU || UU.call(this), this.remove = null
+        var II;
+        iI().engine.stopRenderLoop(), null === (II = this.remove) || void 0 === II || II.call(this), this.remove = null
       }
     }
-    class lU {
-      constructor(UU) {
+    class UI {
+      constructor(II) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.preview = new fU(UU, (() => () => {}))
+        }, this.aspect = 1, this.placed = [], this.preview = new YI(II, (() => () => {}))
       }
-      show(UU) {
-        UU.figures !== this.view.figures && this.preload(UU.figures), this.view = UU, this.place()
+      show(II) {
+        II.figures !== this.view.figures && this.preload(II.figures), this.view = II, this.place()
       }
-      resize(UU, uU) {
-        this.preview.resize(UU, uU), this.aspect = UU / uU, this.place()
+      resize(II, RI) {
+        this.preview.resize(II, RI), this.aspect = II / RI, this.place()
       }
       close() {
         this.preview.close();
-        for (const UU of this.placed) null === UU || void 0 === UU || UU.remove();
+        for (const II of this.placed) null === II || void 0 === II || II.remove();
         this.placed = []
       }
-      preload(UU) {
-        const uU = () => {};
-        IU("NPC").catch(uU);
+      preload(II) {
+        const RI = () => {};
+        mI("NPC").catch(RI);
         for (const {
-            Fy: FU,
-            cosmetics: tU
+            Av: sI,
+            cosmetics: WI
           }
-          of UU) null !== FU && kU(FU).catch(uU), sU(rU().de, tU).catch(uU)
+          of II) null !== sI && VI(sI).catch(RI), SI(iI().Uq, WI).catch(RI)
       }
       place() {
         const {
-          figures: UU,
-          shown: uU
-        } = this.view, FU = UU.map(((FU, tU) => {
-          var aU;
-          const gU = null !== (aU = this.placed[tU]) && void 0 !== aU ? aU : null;
-          if (!uU[tU]) return null === gU || void 0 === gU || gU.remove(), null;
-          const pU = (nU = (tU + .5) / UU.length, NU = this.aspect, (.5 - nU) * BU() * NU);
-          var nU, NU;
-          return null !== gU && gU.figure === FU && gU.x === pU ? gU : (null === gU || void 0 === gU || gU.remove(), {
-            figure: FU,
-            x: pU,
-            remove: XU(FU, pU)
+          figures: II,
+          shown: RI
+        } = this.view, sI = II.map(((sI, WI) => {
+          var QI;
+          const TI = null !== (QI = this.placed[WI]) && void 0 !== QI ? QI : null;
+          if (!RI[WI]) return null === TI || void 0 === TI || TI.remove(), null;
+          const eI = (gI = (WI + .5) / II.length, MI = this.aspect, (.5 - gI) * DI() * MI);
+          var gI, MI;
+          return null !== TI && TI.figure === sI && TI.x === eI ? TI : (null === TI || void 0 === TI || TI.remove(), {
+            figure: sI,
+            x: eI,
+            remove: tI(sI, eI)
           })
         }));
-        for (const tU of this.placed.slice(UU.length)) null === tU || void 0 === tU || tU.remove();
-        this.placed = FU
+        for (const WI of this.placed.slice(II.length)) null === WI || void 0 === WI || WI.remove();
+        this.placed = sI
       }
     }
 
-    function OU(UU) {
-      return new fU(UU, MU)
+    function GI(II) {
+      return new YI(II, BI)
     }
 
-    function TU(UU) {
-      return new lU(UU)
+    function uI(II) {
+      return new UI(II)
     }
 
-    function HU(UU) {
-      return new fU(UU, RU)
+    function NI(II) {
+      return new YI(II, fI)
     }
   },
-  42171: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => WU
+  42014: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => cI
     });
-    var tU = FU(40523),
-      aU = FU(40642),
-      gU = FU(40632),
-      pU = FU(40546),
-      nU = FU(40530);
+    var WI = sI(40371),
+      QI = sI(40483),
+      TI = sI(40465),
+      eI = sI(40394),
+      gI = sI(40378);
 
-    function NU(UU) {
-      return `\n\t\t\t\t${(0,nU.w)(UU,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function MI(II) {
+      return `\n\t\t\t\t${(0,gI.x)(II,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, nU.A)(UU, "float", "s", "sin(ang)")
+        (0, gI.E)(II, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, nU.A)(UU, "float", "c", "cos(ang)")
+        (0, gI.E)(II, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, nU.o)(UU, "mat2", "c", "s", "-s", "c")
+        (0, gI.l)(II, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function dU(UU, uU) {
-      let FU = (0, nU.zb)(UU, "skele" + (uU - 1));
-      for (let aU = uU - 2; aU >= 0; aU--) FU = (0, nU.rb)(UU, `boneIdx == ${aU}`, (0, nU.zb)(UU, `skele${aU}`), FU);
-      const tU = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,nU.A)(UU,"int","boneIdx",(0,nU.ub)(UU,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,nU.A)(UU,"vec3","bone",FU)}\n\t\t\t\t${(0,nU.A)(UU,"vec2","pivot",(0,nU.o)(UU,"vec2","0.0",`${(0,nU.Fb)(UU,"position")}.z`))}\n\t\t\t\t${(0,nU.$)(UU)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${tU}));`:`positionUpdated.yz += ${tU};`}\n\t\t`
+    function OI(II, RI) {
+      let sI = (0, gI.Fb)(II, "skele" + (RI - 1));
+      for (let QI = RI - 2; QI >= 0; QI--) sI = (0, gI.sb)(II, `boneIdx == ${QI}`, (0, gI.Fb)(II, `skele${QI}`), sI);
+      const WI = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,gI.E)(II,"int","boneIdx",(0,gI.zb)(II,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,gI.E)(II,"vec3","bone",sI)}\n\t\t\t\t${(0,gI.E)(II,"vec2","pivot",(0,gI.l)(II,"vec2","0.0",`${(0,gI.Lb)(II,"position")}.z`))}\n\t\t\t\t${(0,gI.bb)(II)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${WI}));`:`positionUpdated.yz += ${WI};`}\n\t\t`
     }
 
-    function AU(UU) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,nU.o)(UU,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function lI(II) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,gI.l)(II,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const oU = {
+    const AI = {
         x: 0,
         y: 0,
         z: 0,
-        Ao(UU, uU) {
-          return this.x = UU[uU], this.y = UU[uU + 1], this.z = UU[uU + 2], this
+        eA(II, RI) {
+          return this.x = II[RI], this.y = II[RI + 1], this.z = II[RI + 2], this
         }
       },
-      WU = {
+      cI = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (UU, uU) => ({
-          ...(0, tU.c)("CAPE"),
-          BLOXD_CAPE_BONES: `${UU}`,
-          BLOXD_CAPE_MAX_Y: (0, aU.ub)(uU)
+        defines: (II, RI) => ({
+          ...(0, WI.e)("CAPE"),
+          BLOXD_CAPE_BONES: `${II}`,
+          BLOXD_CAPE_MAX_Y: (0, QI.vb)(RI)
         }),
-        getUniforms(UU) {
-          return (0, gU.c)(function(UU) {
-            const uU = [];
-            for (let FU = 0; FU < UU; FU++) uU.push({
-              name: `skele${FU}`,
+        getUniforms(II) {
+          return (0, TI.d)(function(II) {
+            const RI = [];
+            for (let sI = 0; sI < II; sI++) RI.push({
+              name: `skele${sI}`,
               type: "highp vec3"
             });
-            return uU
-          }(this.skeleLen), "vertex", UU)
+            return RI
+          }(this.skeleLen), "vertex", II)
         },
-        bind(UU) {
-          for (let uU = 0; uU < this.skeleLen; uU++) UU.updateVector3(`skele${uU}`, oU.Ao(this.skele, 3 * uU))
+        bind(II) {
+          for (let RI = 0; RI < this.skeleLen; RI++) II.updateVector3(`skele${RI}`, AI.eA(this.skele, 3 * RI))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(UU, uU) {
-          return "vertex" !== UU ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: NU(uU),
-            CUSTOM_VERTEX_UPDATE_POSITION: dU(uU, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: AU(uU)
+        getCustomCode(II, RI) {
+          return "vertex" !== II ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: MI(RI),
+            CUSTOM_VERTEX_UPDATE_POSITION: OI(RI, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: lI(RI)
           }
         }
       };
-    (0, pU.k)(WU)
+    (0, eI.l)(cI)
   },
-  42059: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => AU,
-      i: () => oU
+  41921: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => lI,
+      i: () => AI
     });
-    var tU = FU(40523),
-      aU = FU(40632),
-      gU = FU(40530),
-      pU = FU(40546);
-    const nU = "bloxdTextLodBias",
-      NU = [{
-        name: nU,
+    var WI = sI(40371),
+      QI = sI(40465),
+      TI = sI(40378),
+      eI = sI(40394);
+    const gI = "bloxdTextLodBias",
+      MI = [{
+        name: gI,
         type: "float"
       }],
-      dU = "bloxdTextSample",
-      AU = {
+      OI = "bloxdTextSample",
+      lI = {
         planes: -.5,
         boards: -.5
       },
-      oU = {
+      AI = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, tU.c)("TEXT_SAMPLER"),
-        getUniforms: UU => (0, aU.c)(NU, "fragment", UU),
-        bind(UU) {
-          UU.updateFloat(nU, this.lodBias)
+        defines: () => (0, WI.e)("TEXT_SAMPLER"),
+        getUniforms: II => (0, QI.d)(MI, "fragment", II),
+        bind(II) {
+          II.updateFloat(gI, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(UU, uU) {
-          if ("fragment" !== UU) return null;
-          const FU = (0, gU.F)(uU, `vec4 ${dU}(sampler2D s, vec2 uv, float bias)`, `fn ${dU}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            tU = (0, gU.F)(uU, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            aU = `${(0,gU.T)(uU,"vDiffuseUV")} + uvOffset`,
-            pU = (0, gU.F)(uU, `${dU}(diffuseSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`, `${dU}(diffuseSampler, diffuseSamplerSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`);
+        getCustomCode(II, RI) {
+          if ("fragment" !== II) return null;
+          const sI = (0, TI.L)(RI, `vec4 ${OI}(sampler2D s, vec2 uv, float bias)`, `fn ${OI}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            WI = (0, TI.L)(RI, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            QI = `${(0,TI.W)(RI,"vDiffuseUV")} + uvOffset`,
+            eI = (0, TI.L)(RI, `${OI}(diffuseSampler, ${QI}, ${(0,TI.Fb)(RI,gI)})`, `${OI}(diffuseSampler, diffuseSamplerSampler, ${QI}, ${(0,TI.Fb)(RI,gI)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${FU} {\n\t\t\t\t\t${(0,gU.A)(uU,"vec4","texel",tU)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,gU.o)(uU,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,gU.o)(uU,"vec3","0.0")}, ${(0,gU.o)(uU,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, gU.B)(uU)]: `baseColor = ${pU};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${sI} {\n\t\t\t\t\t${(0,TI.E)(RI,"vec4","texel",WI)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,TI.l)(RI,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,TI.l)(RI,"vec3","0.0")}, ${(0,TI.l)(RI,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, TI.G)(RI)]: `baseColor = ${eI};`
           }
         }
       };
-    (0, pU.k)(oU)
+    (0, eI.l)(AI)
   },
-  44887: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      CapeMaterialPlugin: () => vU,
-      HueTintMaterialPlugin: () => iU,
-      LifeformMaterialPlugin: () => sU,
-      OverlayMaterialPlugin: () => GU
+  44734: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      CapeMaterialPlugin: () => bI,
+      HueTintMaterialPlugin: () => xI,
+      LifeformMaterialPlugin: () => SI,
+      OverlayMaterialPlugin: () => HI
     });
-    var tU = FU(44891),
-      aU = FU(41355);
-    class gU extends((0, tU.e)(aU.e)) {}(0, tU.g)(aU.e, gU);
-    var pU = FU(40637);
-    class nU extends((0, tU.e)(pU.g)) {}(0, tU.g)(pU.g, nU);
-    var NU = FU(41168);
-    class dU extends((0, tU.e)(NU.d)) {}(0, tU.g)(NU.d, dU);
-    var AU = FU(40655),
-      oU = FU(44034),
-      WU = FU(40652);
-    class KU extends((0, tU.e)(WU.g)) {
-      constructor(UU, uU, FU) {
-        super(UU, uU, FU), (0, AU.f)(UU)
+    var WI = sI(44741),
+      QI = sI(41184);
+    class TI extends((0, WI.c)(QI.d)) {}(0, WI.d)(QI.d, TI);
+    var eI = sI(40474);
+    class gI extends((0, WI.c)(eI.h)) {}(0, WI.d)(eI.h, gI);
+    var MI = sI(41020);
+    class OI extends((0, WI.c)(MI.i)) {}(0, WI.d)(MI.i, OI);
+    var lI = sI(40496),
+      AI = sI(43904),
+      cI = sI(40494);
+    class zI extends((0, WI.c)(cI.e)) {
+      constructor(II, RI, sI) {
+        super(II, RI, sI), (0, lI.f)(II)
       }
-      dispose(UU) {
-        (0, AU.i)(this._material), super.dispose(UU)
+      dispose(II) {
+        (0, lI.i)(this._material), super.dispose(II)
       }
-    }(0, tU.g)(WU.g, KU), (0, WU.k)({
-      disableUnusedSpecularTerm: tU.d,
-      isLightingDisabled: UU => UU instanceof oU.StandardMaterial && UU.disableLighting
+    }(0, WI.d)(cI.e, zI), (0, cI.h)({
+      disableUnusedSpecularTerm: WI.b,
+      isLightingDisabled: II => II instanceof AI.StandardMaterial && II.disableLighting
     });
-    var xU = FU(42059);
-    class LU extends((0, tU.e)(xU.i)) {}(0, tU.g)(xU.i, LU);
-    var eU = FU(42171),
-      bU = FU(40520),
-      qU = FU(41471),
-      CU = FU(40646);
-    class vU extends((0, tU.e)(eU.e)) {}(0, tU.g)(eU.e, vU);
-    class iU extends((0, tU.e)(bU.c)) {}(0, tU.g)(bU.c, iU);
-    class sU extends((0, tU.e)(qU.i)) {}(0, tU.g)(qU.i, sU);
-    class GU extends((0, tU.e)(CU.b)) {}(0, tU.g)(CU.b, GU)
+    var JI = sI(41921);
+    class qI extends((0, WI.c)(JI.i)) {}(0, WI.d)(JI.i, qI);
+    var XI = sI(42014),
+      wI = sI(40363),
+      EI = sI(41311),
+      kI = sI(40490);
+    class bI extends((0, WI.c)(XI.e)) {}(0, WI.d)(XI.e, bI);
+    class xI extends((0, WI.c)(wI.d)) {}(0, WI.d)(wI.d, xI);
+    class SI extends((0, WI.c)(EI.l)) {}(0, WI.d)(EI.l, SI);
+    class HI extends((0, WI.c)(kI.d)) {}(0, WI.d)(kI.d, HI)
   },
-  10871: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU,
-      h: () => pU,
-      k: () => nU,
-      l: () => NU
+  10878: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      f: () => eI,
+      j: () => gI,
+      k: () => MI
     });
-    var tU = FU(25);
-    const aU = "touchSprintChanged";
-    let gU = !0;
+    var WI = sI(35);
+    const QI = "touchSprintChanged";
+    let TI = !0;
 
-    function pU() {
-      return gU
+    function eI() {
+      return TI
     }
 
-    function nU(UU) {
-      UU !== gU && (gU = UU, tU.h.ao(aU, UU))
+    function gI(II) {
+      II !== TI && (TI = II, WI.m.QA(QI, II))
     }
 
-    function NU(UU, uU) {
-      return null !== UU && null !== uU && UU > uU
+    function MI(II, RI) {
+      return null !== II && null !== RI && II > RI
     }
   },
-  44891: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => RU,
-      e: () => CU,
-      g: () => wU
+  44741: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => fI,
+      c: () => kI,
+      d: () => oI
     });
-    var tU = FU(44034),
-      aU = FU(44893),
-      gU = FU(44929),
-      pU = FU(44895),
-      nU = FU(41143),
-      NU = FU(41146),
-      dU = FU(41151),
-      AU = FU(41154),
-      oU = FU(40618),
-      WU = FU(40574),
-      KU = FU(40577),
-      xU = FU(44897),
-      LU = FU(40546),
-      eU = FU(40563),
-      bU = FU(40530);
+    var WI = sI(43904),
+      QI = sI(44746),
+      TI = sI(44792),
+      eI = sI(44751),
+      gI = sI(40989),
+      MI = sI(40998),
+      OI = sI(41005),
+      lI = sI(41008),
+      AI = sI(40459),
+      cI = sI(40422),
+      zI = sI(40430),
+      JI = sI(44759),
+      qI = sI(40394),
+      XI = sI(40412),
+      wI = sI(40378);
 
-    function qU(UU, uU) {
-      return Object.assign((function(UU, FU, tU, aU) {
-        return uU(this.featureState, UU, FU, tU, aU)
+    function EI(II, RI) {
+      return Object.assign((function(II, sI, WI, QI) {
+        return RI(this.featureState, II, sI, WI, QI)
       }), {
-        eo: UU
+        AA: II
       })
     }
 
-    function CU(UU) {
-      const uU = class extends xU.b {
-          constructor(uU, FU) {
-            const tU = (0, eU.jb)(uU),
-              aU = tU && (0, eU.y)(tU, UU.name);
-            for (var gU = arguments.length, pU = new Array(gU > 2 ? gU - 2 : 0), nU = 2; nU < gU; nU++) pU[nU - 2] = arguments[nU];
-            super(uU, UU.name, UU.priority, aU ? aU.defines : UU.defines(...pU), !1), this.featureState = void 0, this.featureState = FU, this._pluginManager._addPlugin(this), this._enable(!0), (0, eU.B)(this._material, UU, this.featureState, this._pluginDefineNames)
+    function kI(II) {
+      const RI = class extends JI.b {
+          constructor(RI, sI) {
+            const WI = (0, XI.Y)(RI),
+              QI = WI && (0, XI.r)(WI, II.name);
+            for (var TI = arguments.length, eI = new Array(TI > 2 ? TI - 2 : 0), gI = 2; gI < TI; gI++) eI[gI - 2] = arguments[gI];
+            super(RI, II.name, II.priority, QI ? QI.defines : II.defines(...eI), !1), this.featureState = void 0, this.featureState = sI, this._pluginManager._addPlugin(this), this._enable(!0), (0, XI.s)(this._material, II, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return UU.className
+            return II.className
           }
-          isCompatible(UU) {
-            return UU === bU.c.GLSL || UU === bU.c.WGSL
+          isCompatible(II) {
+            return II === wI.d.GLSL || II === wI.d.WGSL
           }
         },
-        FU = (0, LU.f)(UU);
-      for (const [tU, aU] of Object.entries(LU.b)) {
-        const gU = UU[tU];
-        if (gU) {
-          const UU = FU[tU];
-          Object.defineProperty(uU.prototype, aU, {
-            value: qU(gU, UU),
+        sI = (0, qI.f)(II);
+      for (const [WI, QI] of Object.entries(qI.c)) {
+        const TI = II[WI];
+        if (TI) {
+          const II = sI[WI];
+          Object.defineProperty(RI.prototype, QI, {
+            value: EI(TI, II),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return uU
+      return RI
     }
-    class vU extends(CU(nU.c)) {}
-    var iU = FU(43605),
-      sU = FU(44903),
-      GU = FU(44905);
+    class bI extends(kI(gI.d)) {}
+    var xI = sI(43448),
+      SI = sI(44766),
+      HI = sI(44775);
 
-    function PU(UU, uU, FU) {
-      return (0, GU.d)(FU, uU.urls, (() => async function(UU, uU, FU) {
+    function pI(II, RI, sI) {
+      return (0, HI.h)(sI, RI.urls, (() => async function(II, RI, sI) {
         const {
-          width: tU
-        } = UU[0].getSize(), aU = UU.map(((UU, FU) => {
-          var aU;
-          const gU = Math.round(UU.getSize().height / tU),
-            pU = null === uU || void 0 === uU ? void 0 : uU[FU];
+          width: WI
+        } = II[0].getSize(), QI = II.map(((II, sI) => {
+          var QI;
+          const TI = Math.round(II.getSize().height / WI),
+            eI = null === RI || void 0 === RI ? void 0 : RI[sI];
           return {
-            pixels: pU && pU.byteLength === tU * tU * gU * 4 ? pU : null !== (aU = hU.get(UU.getInternalTexture())) && void 0 !== aU ? aU : UU._readPixelsSync(),
-            layers: gU
+            pixels: eI && eI.byteLength === WI * WI * TI * 4 ? eI : null !== (QI = vI.get(II.getInternalTexture())) && void 0 !== QI ? QI : II._readPixelsSync(),
+            layers: TI
           }
-        })), gU = Math.min(FU.uL().getCaps().texture2DArrayMaxLayerCount, 256), nU = (0, GU.c)(aU, tU, gU).map((UU => {
+        })), TI = Math.min(sI.iJ().getCaps().texture2DArrayMaxLayerCount, 256), gI = (0, HI.d)(QI, WI, TI).map((II => {
           let {
-            pixels: uU,
-            layers: aU
-          } = UU;
+            pixels: RI,
+            layers: QI
+          } = II;
           return {
-            atlas: new sU.b(uU, tU, tU, aU, iU.d.TEXTUREFORMAT_RGBA, FU, !0, !1, pU.b.NEAREST_NEAREST_MIPLINEAR),
-            layers: aU
+            atlas: new SI.e(RI, WI, WI, QI, xI.b.TEXTUREFORMAT_RGBA, sI, !0, !1, eI.c.NEAREST_NEAREST_MIPLINEAR),
+            layers: QI
           }
         }));
-        return UU.forEach(((UU, uU) => {
-          const tU = UU.getInternalTexture();
-          hU.has(tU) || (! function(UU, uU) {
-            const FU = uU.createRawTexture(new Uint8Array(4), 1, 1, iU.d.TEXTUREFORMAT_RGBA, !1, !1, pU.b.NEAREST_SAMPLINGMODE);
-            UU._hardwareTexture.release(), uU.unbindAllTextures(), FU._swapAndDie(UU, !1)
-          }(tU, FU.uL()), hU.set(tU, aU[uU].pixels))
-        })), nU
-      }(UU, uU.pixels, FU)))
+        return II.forEach(((II, RI) => {
+          const WI = II.getInternalTexture();
+          vI.has(WI) || (! function(II, RI) {
+            const sI = RI.createRawTexture(new Uint8Array(4), 1, 1, xI.b.TEXTUREFORMAT_RGBA, !1, !1, eI.c.NEAREST_SAMPLINGMODE);
+            II._hardwareTexture.release(), RI.unbindAllTextures(), sI._swapAndDie(II, !1)
+          }(WI, sI.iJ()), vI.set(WI, QI[RI].pixels))
+        })), gI
+      }(II, RI.pixels, sI)))
     }
-    const hU = new WeakMap;
-    var EU = FU(41163);
-    class yU extends(CU(NU.j)) {
-      constructor(UU, uU) {
-        super(UU, uU), this.loaded = new Set, this.mirrors = void 0, this.mirrors = uU.textures.map((UU => UU.mirror)), uU.useWebGL2 && !uU.imagesPerAtlas.length && uU.textureAtlases.splice(0, uU.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((UU, uU) => {
-          UU.onLoadObservable.add((UU => {
-            this.setTextureArrayData(UU, uU).catch((UU => {
-              console.error(`Failed to build the texture arrays, at atlas ${uU}`, UU)
+    const vI = new WeakMap;
+    var KI = sI(41011);
+    class rI extends(kI(MI.k)) {
+      constructor(II, RI) {
+        super(II, RI), this.loaded = new Set, this.mirrors = void 0, this.mirrors = RI.textures.map((II => II.mirror)), RI.useWebGL2 && !RI.imagesPerAtlas.length && RI.textureAtlases.splice(0, RI.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((II, RI) => {
+          II.onLoadObservable.add((II => {
+            this.setTextureArrayData(II, RI).catch((II => {
+              console.error(`Failed to build the texture arrays, at atlas ${RI}`, II)
             }))
           }))
-        })), (0, EU.n)(uU, UU.shaderLanguage)
+        })), (0, KI.n)(RI, II.shaderLanguage)
       }
-      async setTextureArrayData(UU, uU) {
-        const FU = this.featureState,
+      async setTextureArrayData(II, RI) {
+        const sI = this.featureState,
           {
-            width: tU,
-            height: aU
-          } = UU.getSize(),
-          gU = this._material.shaderLanguage;
-        if (!FU.useWebGL2) return void(0, EU.i)(this._material, FU, uU, tU, Math.round(aU / tU), gU);
-        if (this.loaded.add(uU), this.loaded.size < this.mirrors.length) return;
-        const pU = await PU(this.mirrors, FU.sources, this._material.vY());
-        (0, EU.e)(this._material, FU, pU, tU, gU)
+            width: WI,
+            height: QI
+          } = II.getSize(),
+          TI = this._material.shaderLanguage;
+        if (!sI.useWebGL2) return void(0, KI.g)(this._material, sI, RI, WI, Math.round(QI / WI), TI);
+        if (this.loaded.add(RI), this.loaded.size < this.mirrors.length) return;
+        const eI = await pI(this.mirrors, sI.sources, this._material.rU());
+        (0, KI.e)(this._material, sI, eI, WI, TI)
       }
     }
-    var cU = FU(44914),
-      zU = FU(44078),
-      JU = FU(40392),
-      SU = FU(44921),
-      ZU = FU(44188),
-      jU = FU(44068),
-      QU = FU(44877),
-      rU = FU(40824),
-      IU = FU(44923);
-    class kU extends cU.e {
+    var dI = sI(44778),
+      jI = sI(43951),
+      nI = sI(40238),
+      ZI = sI(44786),
+      LI = sI(44057),
+      CI = sI(43939),
+      FI = sI(44713),
+      iI = sI(40654),
+      mI = sI(44789);
+    class VI extends dI.c {
       getData() {
         return null
       }
@@ -750,369 +750,369 @@ export const modules = {
         super._rebuild()
       }
     }
-    const BU = {
-      Mesh: SU.b,
-      TransformNode: QU.c,
-      po: cU.e,
-      VertexBuffer: cU.h,
-      BoundingInfo: zU.e,
-      tL: JU.tL,
-      ArenaBuffer: kU,
-      SubMesh: jU.e,
-      VertexData: ZU.e,
-      MirroredGeometry: IU.e,
-      meshFromArrays: IU.f,
-      plainMeshFromArrays: IU.i
+    const DI = {
+      Mesh: ZI.c,
+      TransformNode: FI.c,
+      TA: dI.c,
+      VertexBuffer: dI.g,
+      BoundingInfo: jI.e,
+      VJ: nI.VJ,
+      ArenaBuffer: VI,
+      SubMesh: CI.b,
+      VertexData: LI.e,
+      MirroredGeometry: mI.e,
+      meshFromArrays: mI.i,
+      plainMeshFromArrays: mI.m
     };
-    (0, rU.f)(BU);
-    var MU = FU(40655);
-    class XU extends(CU(AU.f)) {
-      constructor(UU, uU) {
-        if (super(UU, uU), UU instanceof tU.StandardMaterial && uU.dirLightCount > 0) {
-          const uU = UU,
-            FU = uU._blockDirtyMechanism;
-          uU._blockDirtyMechanism = !0, UU.disableLighting = !0, uU._blockDirtyMechanism = FU;
-          const tU = (0, eU.jb)(UU);
-          tU && (tU.disableLighting = !0, (0, eU.hb)(tU))
-        }(0, MU.f)(UU)
+    (0, iI.e)(DI);
+    var BI = sI(40496);
+    class tI extends(kI(lI.f)) {
+      constructor(II, RI) {
+        if (super(II, RI), II instanceof WI.StandardMaterial && RI.dirLightCount > 0) {
+          const RI = II,
+            sI = RI._blockDirtyMechanism;
+          RI._blockDirtyMechanism = !0, II.disableLighting = !0, RI._blockDirtyMechanism = sI;
+          const WI = (0, XI.Y)(II);
+          WI && (WI.disableLighting = !0, (0, XI.W)(WI))
+        }(0, BI.f)(II)
       }
-      dispose(UU) {
-        (0, MU.i)(this._material), super.dispose(UU)
+      dispose(II) {
+        (0, BI.i)(this._material), super.dispose(II)
       }
     }
 
-    function RU(UU, uU) {
-      if (!(uU instanceof tU.StandardMaterial) || uU.specularTexture) return;
+    function fI(II, RI) {
+      if (!(RI instanceof WI.StandardMaterial) || RI.specularTexture) return;
       const {
-        r: FU,
-        g: aU,
-        b: gU
-      } = uU.specularColor;
-      0 === FU && 0 === aU && 0 === gU && (UU.SPECULARTERM = !1)
-    }(0, AU.e)({
-      disableUnusedSpecularTerm: RU
+        r: sI,
+        g: QI,
+        b: TI
+      } = RI.specularColor;
+      0 === sI && 0 === QI && 0 === TI && (II.SPECULARTERM = !1)
+    }(0, lI.e)({
+      disableUnusedSpecularTerm: fI
     });
-    var fU = FU(40584),
-      lU = FU(40830);
-    const OU = new RegExp(`^#define ${dU.c}\\s*$`, "m");
-    class TU extends(CU(dU.h)) {
-      constructor(UU, uU) {
-        super(UU, uU), this.Rx = !1, uU.ditherOnlyWhileFading && (lU.g.add(UU), this.prewarmDitherTwins(UU))
+    var YI = sI(40432),
+      UI = sI(40663);
+    const GI = new RegExp(`^#define ${OI.e}\\s*$`, "m");
+    class uI extends(kI(OI.i)) {
+      constructor(II, RI) {
+        super(II, RI), this.pJ = !1, RI.ditherOnlyWhileFading && (UI.h.add(II), this.prewarmDitherTwins(II))
       }
-      prewarmDitherTwins(UU) {
-        const uU = new WeakSet;
-        UU.onEffectCreatedObservable.add((FU => {
+      prewarmDitherTwins(II) {
+        const RI = new WeakSet;
+        II.onEffectCreatedObservable.add((sI => {
           let {
-            effect: tU,
-            subMesh: aU
-          } = FU;
-          if (this.featureState.prewarmingDither || uU.has(tU)) return;
-          uU.add(tU);
-          const gU = null === aU || void 0 === aU ? void 0 : aU.getMesh();
-          gU && !OU.test(tU.defines) && UU.vY().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(gU) || uU.delete(tU)
+            effect: WI,
+            subMesh: QI
+          } = sI;
+          if (this.featureState.prewarmingDither || RI.has(WI)) return;
+          RI.add(WI);
+          const TI = null === QI || void 0 === QI ? void 0 : QI.getMesh();
+          TI && !GI.test(WI.defines) && II.rU().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(TI) || RI.delete(WI)
           }))
         }))
       }
-      prewarmDither(UU) {
-        if (this.Rx || UU.uZ()) return !1;
-        const uU = new jU.e(0, 0, 0, 0, 0, UU, void 0, !1, !1);
+      prewarmDither(II) {
+        if (this.pJ || II.rC()) return !1;
+        const RI = new CI.b(0, 0, 0, 0, 0, II, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(UU, uU)
+          this._material.isReadyForSubMesh(II, RI)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== uU.effect
+        return null !== RI.effect
       }
-      dispose(UU) {
-        this.Rx = !0, super.dispose(UU)
+      dispose(II) {
+        this.pJ = !0, super.dispose(II)
       }
     }
-    class HU extends(CU(oU.c)) {}
-    const mU = new Map;
+    class NI extends(kI(AI.e)) {}
+    const aI = new Map;
 
-    function wU(UU, uU) {
-      mU.set(UU, uU)
+    function oI(II, RI) {
+      aI.set(II, RI)
     }
-    wU(nU.c, vU), wU(NU.j, yU), wU(dU.h, TU), wU(AU.f, XU), wU(oU.c, HU), (0, WU.b)({
-      create: (UU, uU) => {
-        const FU = new tU.StandardMaterial(UU.name, uU);
-        return (0, fU.n)(UU, FU), FU.detailMap._pluginDefineNames
+    oI(gI.d, bI), oI(MI.k, rI), oI(OI.i, uI), oI(lI.f, tI), oI(AI.e, NI), (0, cI.b)({
+      create: (II, RI) => {
+        const sI = new WI.StandardMaterial(II.name, RI);
+        return (0, YI.k)(II, sI), sI.detailMap._pluginDefineNames
       },
-      write: (UU, uU, FU) => {
-        (0, fU.O)(UU.mirror, uU, FU)
+      write: (II, RI, sI) => {
+        (0, YI.N)(II.mirror, RI, sI)
       },
-      addFeature: (UU, uU, FU) => {
-        const tU = mU.get(uU.feature);
-        if (!tU) throw new Error(`${uU.feature.name} has no plugin class (registerPluginClass)`);
-        new tU(UU.mirror, uU.state, ...FU)
+      addFeature: (II, RI, sI) => {
+        const WI = aI.get(RI.feature);
+        if (!WI) throw new Error(`${RI.feature.name} has no plugin class (registerPluginClass)`);
+        new WI(II.mirror, RI.state, ...sI)
       },
-      texture: (UU, uU, FU) => {
+      texture: (II, RI, sI) => {
         let {
-          url: tU,
-          noMipmap: aU,
-          invertY: gU,
-          samplingMode: nU,
-          data: NU,
-          sets: dU
-        } = FU;
-        if (!NU) {
-          const FU = new pU.b(tU, uU, aU, gU, nU);
-          return Object.assign(FU, dU), void(0, KU.N)(UU, FU)
+          url: WI,
+          noMipmap: QI,
+          invertY: TI,
+          samplingMode: gI,
+          data: MI,
+          sets: OI
+        } = sI;
+        if (!MI) {
+          const sI = new eI.c(WI, RI, QI, TI, gI);
+          return Object.assign(sI, OI), void(0, zI.N)(II, sI)
         }
-        const AU = {},
-          oU = new Promise(((UU, uU) => {
-            AU.onLoad = UU, AU.onError = (UU, FU) => {
-              uU(new Error(`${NU.context}: ${(null===FU||void 0===FU?void 0:FU.message)||UU||"Failed to load texture"}`))
+        const lI = {},
+          AI = new Promise(((II, RI) => {
+            lI.onLoad = II, lI.onError = (II, sI) => {
+              RI(new Error(`${MI.context}: ${(null===sI||void 0===sI?void 0:sI.message)||II||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: WU,
-            bytes: xU,
-            label: LU
-          } = NU,
-          eU = {
-            noMipmap: aU,
+            mimeType: cI,
+            bytes: JI,
+            label: qI
+          } = MI,
+          XI = {
+            noMipmap: QI,
             invertY: !1,
-            samplingMode: nU,
-            ...AU,
-            mimeType: WU,
+            samplingMode: gI,
+            ...lI,
+            mimeType: cI,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          bU = new pU.b(null, uU, eU);
-        fU.o.set(bU, oU), Object.assign(bU, dU), bU.updateURL(tU, xU);
-        const qU = bU.getInternalTexture();
-        qU && (qU.label = LU), UU.uvSet = bU.coordinatesIndex, UU.matrix.set((0, fU.L)(bU)), (0, KU.N)(UU, bU)
+          wI = new eI.c(null, RI, XI);
+        YI.m.set(wI, AI), Object.assign(wI, OI), wI.updateURL(WI, JI);
+        const EI = wI.getInternalTexture();
+        EI && (EI.label = qI), II.uvSet = wI.coordinatesIndex, II.matrix.set((0, YI.G)(wI)), (0, zI.N)(II, wI)
       },
-      cube: (UU, uU, FU) => {
+      cube: (II, RI, sI) => {
         let {
-          rootUrl: tU,
-          files: gU,
-          noMipmap: nU,
-          luminance: NU
-        } = FU;
+          rootUrl: WI,
+          files: TI,
+          noMipmap: gI,
+          luminance: MI
+        } = sI;
         const {
-          samplingMode: dU
-        } = UU.sampler, AU = dU === (0, KU.D)(nU) ? null : () => {
-          (0, fU.I)(oU, dU)
-        }, oU = new aU.b(tU, uU, null, nU, gU, AU, null, (0, KU.B)(NU));
-        oU.coordinatesMode = pU.b.SKYBOX_MODE, (0, KU.N)(UU, oU)
+          samplingMode: OI
+        } = II.sampler, lI = OI === (0, zI.z)(gI) ? null : () => {
+          (0, YI.C)(AI, OI)
+        }, AI = new QI.d(WI, RI, null, gI, TI, lI, null, (0, zI.y)(MI));
+        AI.coordinatesMode = eI.c.SKYBOX_MODE, (0, zI.N)(II, AI)
       },
-      canvas: (UU, uU, FU) => {
+      canvas: (II, RI, sI) => {
         let {
-          width: tU,
-          height: aU,
-          mipmaps: nU,
-          samplingMode: NU,
-          hasAlpha: dU = !1,
-          wrap: AU = pU.b.CLAMP_ADDRESSMODE
-        } = FU;
-        const oU = new gU.d(uU, {
-          width: tU,
-          height: aU
-        }, UU, nU, NU);
-        oU.hasAlpha = dU, oU.wrapU = AU, oU.wrapV = AU;
-        const WU = (0, fU.v)(oU);
-        return (0, fU.z)(WU, oU), WU
+          width: WI,
+          height: QI,
+          mipmaps: gI,
+          samplingMode: MI,
+          hasAlpha: OI = !1,
+          wrap: lI = eI.c.CLAMP_ADDRESSMODE
+        } = sI;
+        const AI = new TI.d(RI, {
+          width: WI,
+          height: QI
+        }, II, gI, MI);
+        AI.hasAlpha = OI, AI.wrapU = lI, AI.wrapV = lI;
+        const cI = (0, YI.r)(AI);
+        return (0, YI.v)(cI, AI), cI
       }
     })
   },
-  44923: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => AU,
-      f: () => oU,
-      i: () => WU
+  44789: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => lI,
+      i: () => AI,
+      m: () => cI
     });
-    var tU = FU(44914),
-      aU = FU(43825),
-      gU = FU(44078),
-      pU = FU(44194),
-      nU = FU(44921),
-      NU = FU(44188),
-      dU = FU(40704);
-    class AU extends pU.b {
+    var WI = sI(44778),
+      QI = sI(43690),
+      TI = sI(43951),
+      eI = sI(44061),
+      gI = sI(44786),
+      MI = sI(44057),
+      OI = sI(40550);
+    class lI extends eI.d {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (UU, uU) => {
-          this.releaseUnlessInstanced(uU)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (II, RI) => {
+          this.releaseUnlessInstanced(RI)
         }, this.onLinked = null
       }
-      link(UU) {
-        var uU;
-        (0, dU.m)(UU), this.model = UU, null === (uU = this.onLinked) || void 0 === uU || uU.call(this, UU)
+      link(II) {
+        var RI;
+        (0, OI.i)(II), this.model = II, null === (RI = this.onLinked) || void 0 === RI || RI.call(this, II)
       }
       relink() {
         this.release();
-        const UU = [];
-        for (const aU of Object.values(this._vertexBuffers))
-          if (!aU.getIsInstanced()) {
+        const II = [];
+        for (const QI of Object.values(this._vertexBuffers))
+          if (!QI.getIsInstanced()) {
             const {
-              byteOffset: uU,
-              byteStride: FU,
-              type: tU,
-              normalized: gU
-            } = aU;
-            UU.push({
-              kind: aU.getKind(),
-              data: aU.getData(),
-              offset: uU,
-              stride: FU,
-              components: aU.getSize(),
-              glType: tU,
-              isNormalized: gU
+              byteOffset: RI,
+              byteStride: sI,
+              type: WI,
+              normalized: TI
+            } = QI;
+            II.push({
+              kind: QI.getKind(),
+              data: QI.getData(),
+              offset: RI,
+              stride: sI,
+              components: QI.getSize(),
+              glType: WI,
+              isNormalized: TI
             })
-          } const uU = this._indices.length ? this._indices : null,
+          } const RI = this._indices.length ? this._indices : null,
           {
-            minimum: FU,
-            maximum: tU
+            minimum: sI,
+            maximum: WI
           } = this.extend;
-        this.link(new dU.f(UU, uU, this.getTotalVertices(), new Float64Array(FU.opU()), new Float64Array(tU.opU())))
+        this.link(new OI.f(II, RI, this.getTotalVertices(), new Float64Array(sI.AeI()), new Float64Array(WI.AeI())))
       }
-      copy(UU) {
-        if (!this.model) return super.copy(UU);
-        const uU = new AU(UU, this.vY()),
-          FU = this.WpU(void 0, !0);
-        FU && uU.setIndices(FU);
-        let pU = !1;
-        for (const gU in this._vertexBuffers) {
-          const UU = this._vertexBuffers[gU],
-            FU = UU.getData();
-          if (!FU) continue;
-          const nU = UU.getSize(),
+      copy(II) {
+        if (!this.model) return super.copy(II);
+        const RI = new lI(II, this.rU()),
+          sI = this.ceI(void 0, !0);
+        sI && RI.setIndices(sI);
+        let eI = !1;
+        for (const TI in this._vertexBuffers) {
+          const II = this._vertexBuffers[TI],
+            sI = II.getData();
+          if (!sI) continue;
+          const gI = II.getSize(),
             {
-              type: NU,
-              byteOffset: dU,
-              byteStride: AU,
-              normalized: oU
-            } = UU;
-          pU ||= UU.isUpdatable();
-          const WU = UU.getIsInstanced() ? (FU instanceof Array ? 4 * FU.length : FU.byteLength) / AU : this.getTotalVertices(),
-            KU = (0, aU.x)(FU, nU, NU, dU, AU, WU, !0),
-            xU = {
-              updatable: UU.isUpdatable(),
-              stride: nU,
-              type: NU,
-              normalized: oU,
+              type: MI,
+              byteOffset: OI,
+              byteStride: lI,
+              normalized: AI
+            } = II;
+          eI ||= II.isUpdatable();
+          const cI = II.getIsInstanced() ? (sI instanceof Array ? 4 * sI.length : sI.byteLength) / lI : this.getTotalVertices(),
+            zI = (0, QI.p)(sI, gI, MI, OI, lI, cI, !0),
+            JI = {
+              updatable: II.isUpdatable(),
+              stride: gI,
+              type: MI,
+              normalized: AI,
               takeBufferOwnership: !0,
-              instanced: UU.getIsInstanced()
+              instanced: II.getIsInstanced()
             };
-          uU.setVerticesBuffer(new tU.h(this.uL(), KU, gU, xU), WU)
+          RI.setVerticesBuffer(new WI.g(this.iJ(), zI, TI, JI), cI)
         }
-        return uU._updatable = pU, uU._boundingInfo = new gU.e(this.extend.minimum, this.extend.maximum), uU.relink(), uU
+        return RI._updatable = eI, RI._boundingInfo = new TI.e(this.extend.minimum, this.extend.maximum), RI.relink(), RI
       }
-      static mergeMeshes(UU, uU, FU, tU, aU, gU) {
-        const NU = UU[0].vY(),
-          dU = new nU.b(UU[0].name + "_merged", NU),
-          oU = new AU(pU.b.RandomId(), NU, void 0, !1, dU);
+      static mergeMeshes(II, RI, sI, WI, QI, TI) {
+        const MI = II[0].rU(),
+          OI = new gI.c(II[0].name + "_merged", MI),
+          AI = new lI(eI.d.RandomId(), MI, void 0, !1, OI);
         try {
-          if (!nU.b.MergeMeshes(UU, uU, FU, dU, aU, gU)) return dU.dispose(), null
-        } catch (WU) {
-          throw dU.dispose(), WU
+          if (!gI.c.MergeMeshes(II, RI, sI, OI, QI, TI)) return OI.dispose(), null
+        } catch (cI) {
+          throw OI.dispose(), cI
         }
-        return oU.relink(), dU
+        return AI.relink(), OI
       }
-      removeVerticesData(UU) {
-        this.releaseUnlessInstanced(UU), super.removeVerticesData(UU)
+      removeVerticesData(II) {
+        this.releaseUnlessInstanced(II), super.removeVerticesData(II)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(UU) {
-        var uU;
-        UU && null !== (uU = this.getVertexBuffer(UU)) && void 0 !== uU && uU.getIsInstanced() || this.release()
+      releaseUnlessInstanced(II) {
+        var RI;
+        II && null !== (RI = this.getVertexBuffer(II)) && void 0 !== RI && RI.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, dU.v)(this.model), this.model = null)
+        this.model && ((0, OI.o)(this.model), this.model = null)
       }
     }
 
-    function oU(UU, uU, FU) {
-      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new nU.b(UU, FU);
-      const aU = (0, dU.l)(uU),
+    function AI(II, RI, sI) {
+      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new gI.c(II, sI);
+      const QI = (0, OI.h)(RI),
         {
-          positions: gU,
-          normals: oU,
-          uvs: WU,
-          indices: KU,
-          named: xU = {}
-        } = uU,
-        LU = new NU.e;
-      LU.positions = gU, LU.normals = null !== oU && void 0 !== oU ? oU : null, LU.uvs = null !== WU && void 0 !== WU ? WU : null, LU.indices = KU;
-      const eU = new AU(pU.b.RandomId(), FU, LU, !1, tU);
+          positions: TI,
+          normals: AI,
+          uvs: cI,
+          indices: zI,
+          named: JI = {}
+        } = RI,
+        qI = new MI.e;
+      qI.positions = TI, qI.normals = null !== AI && void 0 !== AI ? AI : null, qI.uvs = null !== cI && void 0 !== cI ? cI : null, qI.indices = zI;
+      const XI = new lI(eI.d.RandomId(), sI, qI, !1, WI);
       for (const {
-          kind: pU,
-          components: nU
+          kind: eI,
+          components: gI
         }
-        of aU.vertexAttributes) pU in xU && tU.setVerticesData(pU, xU[pU], !1, nU);
-      return eU.link(aU), tU
+        of QI.vertexAttributes) eI in JI && WI.setVerticesData(eI, JI[eI], !1, gI);
+      return XI.link(QI), WI
     }
 
-    function WU(UU, uU, FU) {
-      let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const aU = new nU.b(UU, FU),
+    function cI(II, RI, sI) {
+      let WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const QI = new gI.c(II, sI),
         {
-          positions: gU,
-          normals: pU,
-          uvs: dU,
-          indices: AU
-        } = uU;
-      return Object.assign(new NU.e, {
-        positions: gU,
-        normals: pU,
-        uvs: dU,
-        indices: AU
-      }).applyToMesh(aU, tU), aU
+          positions: TI,
+          normals: eI,
+          uvs: OI,
+          indices: lI
+        } = RI;
+      return Object.assign(new MI.e, {
+        positions: TI,
+        normals: eI,
+        uvs: OI,
+        indices: lI
+      }).applyToMesh(QI, WI), QI
     }
   },
-  44905: (UU, uU, FU) => {
-    function tU(UU, uU, FU) {
-      const tU = uU * uU * 4,
-        aU = UU[0].layers,
-        gU = aU * (UU.length - 1) + UU[UU.length - 1].layers,
-        pU = new Uint8Array(gU * tU);
-      UU.forEach(((uU, FU) => {
-        const gU = FU + 1 < UU.length ? Math.min(uU.layers, aU) : uU.layers;
-        pU.set(new Uint8Array(uU.pixels.buffer, uU.pixels.byteOffset, gU * tU), FU * aU * tU)
+  44775: (II, RI, sI) => {
+    function WI(II, RI, sI) {
+      const WI = RI * RI * 4,
+        QI = II[0].layers,
+        TI = QI * (II.length - 1) + II[II.length - 1].layers,
+        eI = new Uint8Array(TI * WI);
+      II.forEach(((RI, sI) => {
+        const TI = sI + 1 < II.length ? Math.min(RI.layers, QI) : RI.layers;
+        eI.set(new Uint8Array(RI.pixels.buffer, RI.pixels.byteOffset, TI * WI), sI * QI * WI)
       }));
-      const nU = Math.max(1, Math.min(gU, FU || gU));
-      if (nU === gU) return [{
-        pixels: pU,
-        layers: gU
+      const gI = Math.max(1, Math.min(TI, sI || TI));
+      if (gI === TI) return [{
+        pixels: eI,
+        layers: TI
       }];
-      const NU = [];
-      for (let dU = 0; dU < gU; dU += nU) {
-        const UU = Math.min(gU, dU + nU);
-        NU.push({
-          pixels: pU.slice(dU * tU, UU * tU),
-          layers: UU - dU
+      const MI = [];
+      for (let OI = 0; OI < TI; OI += gI) {
+        const II = Math.min(TI, OI + gI);
+        MI.push({
+          pixels: eI.slice(OI * WI, II * WI),
+          layers: II - OI
         })
       }
-      return NU
+      return MI
     }
-    FU.d(uU, {
-      c: () => tU,
-      d: () => gU
+    sI.d(RI, {
+      d: () => WI,
+      h: () => TI
     });
-    const aU = new WeakMap;
+    const QI = new WeakMap;
 
-    function gU(UU, uU, FU) {
-      var tU, gU;
-      const pU = null !== (tU = aU.get(UU)) && void 0 !== tU ? tU : new Map;
-      aU.set(UU, pU);
-      const nU = null !== (gU = pU.get(uU[0])) && void 0 !== gU ? gU : [];
-      pU.set(uU[0], nU);
-      const NU = nU.find((UU => UU.urls.length === uU.length && UU.urls.every(((UU, FU) => UU === uU[FU]))));
-      if (NU) return NU.built;
-      const dU = {
-        urls: [...uU],
-        built: FU()
+    function TI(II, RI, sI) {
+      var WI, TI;
+      const eI = null !== (WI = QI.get(II)) && void 0 !== WI ? WI : new Map;
+      QI.set(II, eI);
+      const gI = null !== (TI = eI.get(RI[0])) && void 0 !== TI ? TI : [];
+      eI.set(RI[0], gI);
+      const MI = gI.find((II => II.urls.length === RI.length && II.urls.every(((II, sI) => II === RI[sI]))));
+      if (MI) return MI.built;
+      const OI = {
+        urls: [...RI],
+        built: sI()
       };
-      return nU.push(dU), dU.built.catch((() => {
-        nU.splice(nU.indexOf(dU), 1)
-      })), dU.built
+      return gI.push(OI), OI.built.catch((() => {
+        gI.splice(gI.indexOf(OI), 1)
+      })), OI.built
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

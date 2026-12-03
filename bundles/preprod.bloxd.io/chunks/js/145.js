@@ -1,1015 +1,1015 @@
 export const id = 145;
 export const ids = [145, 146];
 export const modules = {
-  8224: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  8295: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI
     });
-    var tU = FU(1548);
+    var WI = sI(1575);
 
-    function aU(UU) {
+    function QI(II) {
       let {
-        href: uU,
-        children: FU
-      } = UU;
-      return (0, tU.jsxs)("a", {
+        href: RI,
+        children: sI
+      } = II;
+      return (0, WI.jsxs)("a", {
         className: "WorldCodeAiExternalLink",
-        href: uU,
+        href: RI,
         target: "_blank",
         rel: "noreferrer noopener",
-        children: [FU, " ", (0, tU.jsx)("span", {
+        children: [sI, " ", (0, WI.jsx)("span", {
           "aria-hidden": "true",
           children: "\u2197"
         })]
       })
     }
   },
-  8215: (UU, uU, FU) => {
-    FU.d(uU, {
-      WorldCodeAiChatGptNotice: () => KU,
-      WorldCodeAiDeepSeekNotice: () => WU,
-      WorldCodeAiMistralNotice: () => oU,
-      d: () => pU,
-      f: () => AU,
-      h: () => dU,
-      k: () => NU,
-      m: () => nU
+  8292: (II, RI, sI) => {
+    sI.d(RI, {
+      WorldCodeAiChatGptNotice: () => zI,
+      WorldCodeAiDeepSeekNotice: () => cI,
+      WorldCodeAiMistralNotice: () => AI,
+      e: () => eI,
+      f: () => lI,
+      i: () => OI,
+      j: () => MI,
+      k: () => gI
     });
-    var tU = FU(1424),
-      aU = FU(8224),
-      gU = FU(1548);
-    const pU = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      nU = "https://openai.com/policies/terms-of-use/",
-      NU = "https://openai.com/policies/privacy-policy/",
-      dU = "https://openai.com/enterprise-privacy/",
-      AU = "https://legal.mistral.ai/terms/privacy-policy";
+    var WI = sI(1468),
+      QI = sI(8295),
+      TI = sI(1575);
+    const eI = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      gI = "https://openai.com/policies/terms-of-use/",
+      MI = "https://openai.com/policies/privacy-policy/",
+      OI = "https://openai.com/enterprise-privacy/",
+      lI = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function oU() {
+    function AI() {
       const {
-        t: UU
-      } = (0, tU.C)();
-      return (0, gU.jsxs)(gU.Fragment, {
-        children: [UU("aiHelperSafetyCheck:notice"), " ", (0, gU.jsx)(aU.b, {
-          href: dU,
-          children: UU("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, gU.jsx)(aU.b, {
-          href: AU,
-          children: UU("aiHelperSafetyCheck:privacyPolicy")
+        t: II
+      } = (0, WI.H)();
+      return (0, TI.jsxs)(TI.Fragment, {
+        children: [II("aiHelperSafetyCheck:notice"), " ", (0, TI.jsx)(QI.d, {
+          href: OI,
+          children: II("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, TI.jsx)(QI.d, {
+          href: lI,
+          children: II("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function WU() {
+    function cI() {
       const {
-        t: UU
-      } = (0, tU.C)();
-      return (0, gU.jsxs)(gU.Fragment, {
-        children: [UU("superBotXd:deepSeekNotice"), " ", (0, gU.jsx)(aU.b, {
-          href: pU,
-          children: UU("superBotXd:deepSeekPrivacyPolicy")
+        t: II
+      } = (0, WI.H)();
+      return (0, TI.jsxs)(TI.Fragment, {
+        children: [II("superBotXd:deepSeekNotice"), " ", (0, TI.jsx)(QI.d, {
+          href: eI,
+          children: II("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function KU() {
+    function zI() {
       const {
-        t: UU
-      } = (0, tU.C)();
-      return (0, gU.jsxs)(gU.Fragment, {
-        children: [UU("aiHelperChatGpt:notice"), " ", (0, gU.jsx)(aU.b, {
-          href: nU,
-          children: UU("aiHelperChatGpt:terms")
-        }), " ", (0, gU.jsx)(aU.b, {
-          href: NU,
-          children: UU("aiHelperChatGpt:privacyPolicy")
+        t: II
+      } = (0, WI.H)();
+      return (0, TI.jsxs)(TI.Fragment, {
+        children: [II("aiHelperChatGpt:notice"), " ", (0, TI.jsx)(QI.d, {
+          href: gI,
+          children: II("aiHelperChatGpt:terms")
+        }), " ", (0, TI.jsx)(QI.d, {
+          href: MI,
+          children: II("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   },
-  8206: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => ZU
+  8287: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      default: () => LI
     });
-    const tU = 36;
-    var aU = FU(55),
-      gU = FU(1424),
-      pU = FU(147),
-      nU = FU(259),
-      NU = FU(1796),
-      dU = FU(1640),
-      AU = FU(22),
-      oU = FU(2085),
-      WU = FU(4503),
-      KU = FU(4505),
-      xU = FU(5092),
-      LU = FU(1548);
+    const WI = 36;
+    var QI = sI(73),
+      TI = sI(1468),
+      eI = sI(157),
+      gI = sI(279),
+      MI = sI(1829),
+      OI = sI(1672),
+      lI = sI(30),
+      AI = sI(2134),
+      cI = sI(4442),
+      zI = sI(4451),
+      JI = sI(5054),
+      qI = sI(1575);
 
-    function eU(UU) {
+    function XI(II) {
       let {
-        allowsPersonalizedAds: uU
-      } = UU;
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h2", {
+        allowsPersonalizedAds: RI
+      } = II;
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h2", {
           children: "4. Cookies and Tracking Technologies"
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "4.1 What Are Cookies?"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "4.2 Types of Cookies We Use"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Type of Cookie"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Purpose"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Example"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Functional Cookies"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Ensure the website works properly by enabling basic functions like navigation and settings."
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Remembering your game settings, progress or language preferences."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Analytical Cookies"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Tracking the number of visitors or identifying popular game features."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Ad Cookies"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", uU ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", RI ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", uU ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", RI ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Notice Acceptance Cookies"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Storing your acceptance of our cookie banner or other notifications."
               })
             })]
-          }), KU.c && (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), zI.e && (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Session Recording Storage (only until a recording is sent)"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Session recordings (section 2.5)."
               })
             })]
           })]
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "4.3 Managing Cookies"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
           })]
         })]
       })
     }
 
-    function bU(UU) {
+    function wI(II) {
       let {
-        allowsPersonalizedAds: uU
-      } = UU;
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h2", {
+        allowsPersonalizedAds: RI
+      } = II;
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h2", {
           children: "2. Information We Collect, Why We Collect It, and How It Is Used"
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "2.1 Visitors"
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "2.1.1 Data Collection and Usage"
-        }), (0, LU.jsxs)("p", {
-          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", KU.c && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("p", {
+          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", zI.e && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Type of Information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What We Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Why We Collect It"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Technical Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "IP address, browser type, device type, screen resolution, language selection"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To ensure the website functions correctly and displays in your preferred language."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Pages visited, time spent on pages, clicks, and interactions"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To analyze how the website is used and to improve player experience."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Cookie Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Cookies that store settings, advert frequency, fraud prevention", uU ? ", and with your consent, enable personalized advertising" : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Cookies that store settings, advert frequency, fraud prevention", RI ? ", and with your consent, enable personalized advertising" : ""]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", uU ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", RI ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Moderation Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Anonymized IP address, Chat logs, username, reports"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To maintain a safe environment in chat rooms and enforce community guidelines."
               })
             })]
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Visitors can also buy from the store without logging in; section 2.3.3 describes what is collected when they do."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "On our mobile apps, your phone keeps your guest login in its own backup (the iPhone Keychain, or Google's Block Store on Android, end-to-end encrypted where your phone supports it), so reinstalling or moving to a new phone usually keeps your account. Deleting your account in the app removes it from that phone's backup."
-        }), (0, LU.jsxs)("p", {
-          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", tU, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", WI, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
+        }), (0, qI.jsx)("h3", {
           children: "2.2 Chat Rooms"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
           })]
-        }), KU.c && (0, LU.jsxs)(LU.Fragment, {
-          children: [(0, LU.jsx)("p", {
+        }), zI.e && (0, qI.jsxs)(qI.Fragment, {
+          children: [(0, qI.jsx)("p", {
             children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
-          }), (0, LU.jsx)("p", {
+          }), (0, qI.jsx)("p", {
             children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "2.3 Registered Players and Store Purchases"
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "2.3.1 Age Requirements and Parental Consent"
-        }), (0, LU.jsxs)("p", {
-          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, qI.jsx)("a", {
             href: "https://families.google.com/familylink/privacy/child-policy",
             children: "Google\u2019s Child Privacy Policy"
           }), "."]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "2.3.2 Data Collection for Registered Players"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Type of Information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What We Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Why We Collect It"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Account Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Username, email address"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To create and manage user accounts."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Profile Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Optional profile details (e.g., avatar)"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To personalize the user experience."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Technical Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "IP address, device type, browser type"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To secure accounts and ensure the website functions correctly."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Pages visited, site interactions"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To improve the user experience and offer tailored features."
               })
             })]
           })]
-        }), (0, LU.jsxs)("p", {
-          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", tU, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", WI, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
+        }), (0, qI.jsx)("h4", {
           children: "2.3.3 Data Collection for Store Purchases"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "When making a store purchase, whether or not you are logged in, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to your purchase:"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Type of Information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What We Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Why We Collect It"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Account Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "User ID, email address"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To attach any purchase made to your account."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Technical Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Transaction ID, IP address, device type, browser type"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Combat fraud and reporting."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Pages visited, site interactions, purchase history"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: KU.c ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: zI.e ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Pages visited, site interactions"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To improve the user experience and offer tailored features after purchase."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Payment Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Payment Information, Billing address "
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To complete and validate your purchase"
               })
             })]
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "When you buy without logging in, we keep a protected, one-way form of one detail, so we can help you get back into your account and its purchases if you lose access to it: on our website, the email address your receipt went to, and in our iOS app, your Apple Account's ID for our app. In our Android app we keep nothing extra, as your phone's backup of your guest login (section 2.1) can bring your account back. We delete it when you delete your account. When you ask for a sign-in code, we use the email you type only to find your account and send the code, keeping a one-way form of it briefly to limit how many codes are sent and tried."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "2.4 When You Contact Us"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "When you reach out to us, we collect information to help us respond to you effectively:"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Type of Information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What We Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Why We Collect It"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Contact Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Your email address or phone number"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To get back to you about your questions or concerns."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Message Content"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What you say in your message"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "To understand and address your issue or feedback."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Technical Info"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Date, time, and details of how you contacted us"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "For security and to ensure we respond appropriately."
               })
             })]
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
         })]
       })
     }
 
-    function qU(UU) {
+    function EI(II) {
       let {
-        allowsPersonalizedAds: uU
-      } = UU;
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h3", {
+        allowsPersonalizedAds: RI
+      } = II;
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h3", {
           children: "3.3 Service Providers"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Hosting and Data Storage"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "AWS Cloud"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Data storage and processing"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Hosts our servers and stores backup, data securely."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Digital Ocean"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Data storage and processing"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Hosts our servers and stores data securely."
               })
             })]
-          }), KU.c && (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), zI.e && (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Hetzner"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Session recordings and analytics data (sections 2.5 and 2.6)"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Google Firebase"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Email, User data, app usage data, device information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Provides backend services including database for registered users"
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Website Security and Performance"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://www.cloudflare.com/en-gb/privacypolicy/",
                   children: "Cloudflare"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "IP addresses, browser types, device information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://policies.google.com/privacy",
                   children: "Google reCAPTCHA"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "IP addresses, browser types, device information"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Protection against malicious attacks."
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Advertising Management"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://adinplay.com/privacy-policy",
                   children: "Adinplay"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", uU ? ", personalized with your consent" : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", RI ? ", personalized with your consent" : ""]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Manages and delivers in-game advertisements on our website."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://aditude.com/privacy",
                   children: "Aditude"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", uU ? ", personalized with your consent" : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", RI ? ", personalized with your consent" : ""]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Manages and delivers in-game advertisements on our website."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://policies.google.com/privacy",
                   children: "Google Ads Manager"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", uU ? ", personalized with your consent" : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", RI ? ", personalized with your consent" : ""]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Manages and optimizes the display of advertisements on our website."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://policies.google.com/privacy",
                   children: "Google AdMob"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, app usage and ad interaction data", uU ? ", personalized with your consent" : ""]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["Device advertising identifier, IP address, app usage and ad interaction data", RI ? ", personalized with your consent" : ""]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Analytics"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://policies.google.com/technologies/partner-sites",
                   children: "Google Analytics"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage data, pages visited, interactions on the site"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Analyzes website usage to help us understand how the site is used and improve user experience."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
                   children: "ByteBrew"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Usage data, device data, interactions on the site"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Analyzes website usage to help us understand how the site is used and improve user experience."
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Content Moderation"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://www.lassomoderation.com/privacy-policy/",
                   children: "Lasso Moderation"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://www.purgomalum.com/",
                   children: "PurgoMalum"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Chat logs"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Provides profanity filtering for moderating chat messages."
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Payment Providers"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://xsolla.com/privacypolicy",
                   children: "Xsolla"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://www.apple.com/legal/privacy/",
                   children: "Apple"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Apple Account, payment information, purchase history"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Processes payments, refunds and payment support for purchases made in our iOS app."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "https://policies.google.com/privacy",
                   children: "Google"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Google Account, payment information, purchase history"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Processes payments, refunds and payment support for purchases made in our Android app."
               })
             })]
           })]
-        }), (0, LU.jsx)("h4", {
+        }), (0, qI.jsx)("h4", {
           children: "Platform Integrations"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Information Processed"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
                   href: "http://www.google.com/policies/privacy",
                   children: "YouTube API Services"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Public YouTube channel identifiers submitted by creators"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Retrieves and displays publicly available YouTube content."
               })
             })]
@@ -1017,7 +1017,7 @@ export const modules = {
         })]
       })
     }
-    const CU = {
+    const kI = {
         CA: {
           name: "Canada",
           status: "bySubdivision"
@@ -1195,7 +1195,7 @@ export const modules = {
           status: "off"
         }
       },
-      vU = {
+      bI = {
         "CA-QC": {
           name: "Quebec",
           status: "linked"
@@ -1455,90 +1455,90 @@ export const modules = {
       };
     new Set;
 
-    function iU(UU, uU) {
-      return UU.replace(/^the /, "").localeCompare(uU.replace(/^the /, ""))
+    function xI(II, RI) {
+      return II.replace(/^the /, "").localeCompare(RI.replace(/^the /, ""))
     }
-    const sU = new Intl.ListFormat("en-GB", {
+    const SI = new Intl.ListFormat("en-GB", {
       type: "conjunction"
     });
 
-    function GU() {
+    function HI() {
       const {
-        countries: UU,
-        subdivisions: uU
-      } = function(UU) {
-        const uU = [],
-          FU = [];
-        for (const [tU, aU] of Object.entries(CU))
-          if ("bySubdivision" === aU.status) {
-            const uU = Object.entries(vU).filter((uU => {
-              let [FU, aU] = uU;
-              return FU.startsWith(`${tU}-`) && UU(aU)
-            })).map((UU => {
-              let [, uU] = UU;
-              return uU.name
+        countries: II,
+        subdivisions: RI
+      } = function(II) {
+        const RI = [],
+          sI = [];
+        for (const [WI, QI] of Object.entries(kI))
+          if ("bySubdivision" === QI.status) {
+            const RI = Object.entries(bI).filter((RI => {
+              let [sI, QI] = RI;
+              return sI.startsWith(`${WI}-`) && II(QI)
+            })).map((II => {
+              let [, RI] = II;
+              return RI.name
             }));
-            uU.length > 0 && FU.push({
-              country: aU.name,
-              names: uU.sort(iU)
+            RI.length > 0 && sI.push({
+              country: QI.name,
+              names: RI.sort(xI)
             })
-          } else UU({
-            ...aU,
-            status: aU.status
-          }) && uU.push(aU.name);
+          } else II({
+            ...QI,
+            status: QI.status
+          }) && RI.push(QI.name);
         return {
-          countries: uU.sort(iU),
-          subdivisions: FU.sort(((UU, uU) => iU(UU.country, uU.country)))
+          countries: RI.sort(xI),
+          subdivisions: sI.sort(((II, RI) => xI(II.country, RI.country)))
         }
-      }((UU => {
+      }((II => {
         let {
-          status: uU
-        } = UU;
-        return "off" === uU
+          status: RI
+        } = II;
+        return "off" === RI
       }));
-      return (0, LU.jsxs)("ul", {
-        children: [(0, LU.jsxs)("li", {
-          children: ["Countries and territories: ", sU.format(UU), "."]
-        }), uU.map((UU => {
+      return (0, qI.jsxs)("ul", {
+        children: [(0, qI.jsxs)("li", {
+          children: ["Countries and territories: ", SI.format(II), "."]
+        }), RI.map((II => {
           let {
-            country: uU,
-            names: FU
-          } = UU;
-          return (0, LU.jsxs)("li", {
-            children: ["In ", uU, ": ", sU.format(FU), "."]
-          }, uU)
+            country: RI,
+            names: sI
+          } = II;
+          return (0, qI.jsxs)("li", {
+            children: ["In ", RI, ": ", SI.format(sI), "."]
+          }, RI)
         }))]
       })
     }
 
-    function PU() {
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h3", {
+    function pI() {
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h3", {
           id: "session-recordings",
           children: "2.5 Session Recordings"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text typed into input fields, such as the chat box, is hidden, as is chat you are still typing on a controller\u2019s on-screen keyboard. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
-        }), (0, LU.jsx)(GU, {}), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)(HI, {}), (0, qI.jsx)("p", {
           children: "Shared networks: so our staff can tell which recordings may come from a network that many people use at the same times, such as one a group or large organisation provides, we note details of the internet connection of every visit to Bloxd, on any website or app, that the IP address and time zone checks above place where we record, whether or not the visit is recorded. We keep them with the visit\u2019s other details (section 2.1): a scrambled code made from your IP address, another made from the group of nearby addresses it belongs to (never the addresses themselves), the number of the company that runs your network (your network operator), and whether that company is one we list as providing networks to groups. From these we work out, for each group of addresses, how many devices use it at once, what kinds of device and at what times of day, and tag recordings made from it with how likely it is to be a group\u2019s network. We never use this to choose who is recorded, to find out who you are or to show you adverts. Why: to understand recordings and fix problems in the game, which is in our legitimate interest. How long: we delete these details 90 days after each visit, and work out the figures for each group of addresses again every night from the last 28 days."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
-        }), (0, LU.jsxs)("p", {
-          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, qI.jsx)("a", {
             href: "mailto:privacy@bloxd.io",
             children: "privacy@bloxd.io"
           }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
-        }), (0, LU.jsxs)("p", {
-          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, qI.jsx)("a", {
             href: "mailto:privacy@bloxd.io",
             children: "privacy@bloxd.io"
           }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
@@ -1546,229 +1546,229 @@ export const modules = {
       })
     }
 
-    function hU() {
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h3", {
+    function vI() {
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h3", {
           children: "2.6 Our Staff Analytics Tool"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Only Bloxd staff can use it. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
         })]
       })
     }
 
-    function EU() {
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h2", {
+    function KI() {
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h2", {
           children: "8. Your Rights"
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "8.1 Your Choices and Control"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "As a user of Bloxd.io, you have the right to:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Access Your Data: Request a copy of the personal information we hold about you."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Limit Data Collection: Request that we limit the collection or use of your data."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
-          }), (0, LU.jsxs)("li", {
-            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", KU.c ? " 2.7" : " 2.5", "."]
-          }), KU.c && (0, LU.jsx)("li", {
+          }), (0, qI.jsxs)("li", {
+            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", zI.e ? " 2.7" : " 2.5", "."]
+          }), zI.e && (0, qI.jsx)("li", {
             children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
           })]
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "8.2 Parental Choices and Control "
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
           })]
-        }), KU.c && (0, LU.jsx)("p", {
+        }), zI.e && (0, qI.jsx)("p", {
           children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play (section 2.5)."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "8.3 How to Exercise Your Rights"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "8.4 Your California Privacy Rights"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Commercial information, such as your purchase history."
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Under the CCPA, you have the right to:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Delete: Request the deletion of personal information we have collected from you."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Correct: Ask us to correct inaccurate personal information we hold about you."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
           })]
-        }), (0, LU.jsxs)("p", {
-          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, qI.jsx)("a", {
             href: "mailto:privacy@bloxd.io",
             children: "privacy@bloxd.io"
           }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
         })]
       })
     }
-    var yU = FU(8215);
+    var rI = sI(8292);
 
-    function cU(UU) {
+    function dI(II) {
       let {
-        section: uU
-      } = UU;
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsxs)("h3", {
-          children: [uU, " The AI Helper in the Code Editor"]
-        }), (0, LU.jsx)("p", {
+        section: RI
+      } = II;
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsxs)("h3", {
+          children: [RI, " The AI Helper in the Code Editor"]
+        }), (0, qI.jsx)("p", {
           children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsxs)("li", {
-            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, LU.jsx)("a", {
-              href: yU.h,
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsxs)("li", {
+            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, qI.jsx)("a", {
+              href: rI.i,
               children: "business privacy terms"
             }), " say."]
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
-          }), (0, LU.jsxs)("li", {
-            children: ["ChatGPT: when Bot.xd isn\u2019t working on our website, or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, LU.jsx)("a", {
-              href: yU.m,
+          }), (0, qI.jsxs)("li", {
+            children: ["ChatGPT: when Bot.xd isn\u2019t working on our website, or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, qI.jsx)("a", {
+              href: rI.k,
               children: "terms"
-            }), " and", " ", (0, LU.jsx)("a", {
-              href: yU.k,
+            }), " and", " ", (0, qI.jsx)("a", {
+              href: rI.j,
               children: "privacy policy"
             }), " apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
           })]
-        }), (0, LU.jsxs)("p", {
-          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, LU.jsx)("a", {
-            href: yU.f,
+        }), (0, qI.jsxs)("p", {
+          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, qI.jsx)("a", {
+            href: rI.f,
             children: "privacy policy"
           }), " says. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use."]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. You can change this in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT; to Mistral AI, turn off the AI Helper safety check in More options."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Studio\u2019s AI overview: to write a game\u2019s overview, our game servers send OpenAI the game\u2019s analytics data, name, description, a summary of its World Code and its custom event names, with the same code made from your account ID, under the same terms as Bot.xd."
         })]
       })
     }
 
-    function zU(UU) {
+    function jI(II) {
       let {
-        section: uU
-      } = UU;
-      return (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, LU.jsx)("h4", {
+        section: RI
+      } = II;
+      return (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, qI.jsx)("h4", {
           children: "AI Helper"
-        }), (0, LU.jsxs)("table", {
-          children: [(0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+        }), (0, qI.jsxs)("table", {
+          children: [(0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Service Provider"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Collect"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "What They Do"
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "OVHcloud"
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", uU, " describes"]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["AI Helper questions, game code and chats, as section ", RI, " describes"]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Runs the AI models that answer some Super Bot.xd questions."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
-                  href: yU.h,
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
+                  href: rI.i,
                   children: "OpenAI"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", uU, " describes"]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["AI Helper questions, game code and chats, as section ", RI, " describes"]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Runs the AI model that answers Bot.xd and writes Studio\u2019s AI overviews."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
-                  href: yU.f,
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
+                  href: rI.f,
                   children: "Mistral AI"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["AI Helper questions, game code and answers, as section ", uU, " describes"]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["AI Helper questions, game code and answers, as section ", RI, " describes"]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Runs the safety check, with your consent."
               })
             })]
-          }), (0, LU.jsxs)("tr", {
-            children: [(0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
-                children: (0, LU.jsx)("a", {
-                  href: yU.d,
+          }), (0, qI.jsxs)("tr", {
+            children: [(0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
+                children: (0, qI.jsx)("a", {
+                  href: rI.e,
                   children: "DeepSeek"
                 })
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", uU, " describes"]
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsxs)("p", {
+                children: ["AI Helper questions, game code and chats, as section ", RI, " describes"]
               })
-            }), (0, LU.jsx)("td", {
-              children: (0, LU.jsx)("p", {
+            }), (0, qI.jsx)("td", {
+              children: (0, qI.jsx)("p", {
                 children: "Runs the AI model that answers Super Bot.xd questions."
               })
             })]
@@ -1777,181 +1777,181 @@ export const modules = {
       })
     }
 
-    function JU() {
+    function nI() {
       const {
-        t: UU
-      } = (0, gU.C)(), uU = !(0, nU.shouldUseUkPrivacyPolicy)(), FU = KU.c ? "2.7" : "2.5";
-      return (0, LU.jsxs)("div", {
+        t: II
+      } = (0, TI.H)(), RI = !(0, gI.shouldUseUkPrivacyPolicy)(), sI = zI.e ? "2.7" : "2.5";
+      return (0, qI.jsxs)("div", {
         className: "LegalText",
-        children: [(0, LU.jsx)("div", {
+        children: [(0, qI.jsx)("div", {
           className: "BloxdInformationHeader FullyFancyText",
-          children: UU("homePage:privacyPolicy")
-        }), (0, LU.jsx)("p", {
-          children: (0, LU.jsxs)("em", {
-            children: ["Last updated: ", WU.i.toLocaleDateString()]
+          children: II("homePage:privacyPolicy")
+        }), (0, qI.jsx)("p", {
+          children: (0, qI.jsxs)("em", {
+            children: ["Last updated: ", cI.k.toLocaleDateString()]
           })
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)("h2", {
           children: "1. Who We Are"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
-        }), (0, LU.jsx)(bU, {
-          allowsPersonalizedAds: uU
-        }), KU.c && (0, LU.jsxs)(LU.Fragment, {
-          children: [(0, LU.jsx)(PU, {}), (0, LU.jsx)(hU, {})]
-        }), (0, LU.jsx)(cU, {
-          section: FU
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)(wI, {
+          allowsPersonalizedAds: RI
+        }), zI.e && (0, qI.jsxs)(qI.Fragment, {
+          children: [(0, qI.jsx)(pI, {}), (0, qI.jsx)(vI, {})]
+        }), (0, qI.jsx)(dI, {
+          section: sI
+        }), (0, qI.jsx)("h2", {
           children: "3. Third-Party Data Use"
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "3.1 Scope of This Privacy Policy"
-        }), (0, LU.jsxs)("p", {
+        }), (0, qI.jsxs)("p", {
           children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "3.2 Advertisers"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob."
-        }), uU && (0, LU.jsx)("p", {
+        }), RI && (0, qI.jsx)("p", {
           children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
-        }), !uU && (0, LU.jsx)("p", {
+        }), !RI && (0, qI.jsx)("p", {
           children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through the consent settings link shown in the footer of our home page and at the top of this Privacy Policy, or by contacting us. Withdrawing consent does not affect processing carried out before you withdrew it."
-        }), (0, LU.jsx)(qU, {
-          allowsPersonalizedAds: uU
-        }), (0, LU.jsx)(zU, {
-          section: FU
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)(EI, {
+          allowsPersonalizedAds: RI
+        }), (0, qI.jsx)(jI, {
+          section: sI
+        }), (0, qI.jsx)("h3", {
           children: "3.4 YouTube API Services"
-        }), (0, LU.jsxs)("p", {
-          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, qI.jsx)("a", {
             href: "https://www.youtube.com/t/terms",
             children: "YouTube Terms of Service"
           }), "."]
-        }), (0, LU.jsxs)("p", {
-          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("p", {
+          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, qI.jsx)("a", {
             href: "http://www.google.com/policies/privacy",
             children: "http://www.google.com/policies/privacy"
           }), "."]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
-        }), (0, LU.jsx)(eU, {
-          allowsPersonalizedAds: uU
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)(XI, {
+          allowsPersonalizedAds: RI
+        }), (0, qI.jsx)("h2", {
           children: "5. Security Measures"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "5.1 Technologies and Procedures"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
           })]
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "5.2 Staff Training and Compliance"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
           })]
-        }), (0, LU.jsx)("h3", {
+        }), (0, qI.jsx)("h3", {
           children: "5.3 Data Breach Notification"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "In the unlikely event of a data breach that affects your personal information:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "We will promptly notify\xa0affected users, as required by law."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "The notification will include:"
           })]
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsx)("li", {
             children: "What data was compromised."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "The steps we are taking to resolve the issue and protect your data."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)("h2", {
           children: "6. International Data Transfers"
-        }), (0, LU.jsxs)("p", {
-          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", KU.c && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States.", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT and Studio\u2019s AI overview to the United States, as section", " ", FU, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsxs)("p", {
+          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", zI.e && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States.", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT and Studio\u2019s AI overview to the United States, as section", " ", sI, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
+        }), (0, qI.jsx)("h2", {
           children: "7. Data Retention"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsxs)("li", {
-            children: ["Technical and Usage Data:\xa0Retained for ", tU, " months after your last visit to the site or until you request removal and the removal is verified."]
-          }), (0, LU.jsx)("li", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsxs)("li", {
+            children: ["Technical and Usage Data:\xa0Retained for ", WI, " months after your last visit to the site or until you request removal and the removal is verified."]
+          }), (0, qI.jsx)("li", {
             children: "Personal Data for Registered players and players who buy without logging in:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
-          }), KU.c && (0, LU.jsxs)(LU.Fragment, {
-            children: [(0, LU.jsx)("li", {
+          }), zI.e && (0, qI.jsxs)(qI.Fragment, {
+            children: [(0, qI.jsx)("li", {
               children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
-            }), (0, LU.jsx)("li", {
+            }), (0, qI.jsx)("li", {
               children: "Shared Network Details:\xa0Retained for 90 days after each visit (section 2.5)."
-            }), (0, LU.jsx)("li", {
+            }), (0, qI.jsx)("li", {
               children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
             })]
-          }), (0, LU.jsxs)("li", {
-            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", KU.c && " (section 2.7)", "."]
+          }), (0, qI.jsxs)("li", {
+            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", zI.e && " (section 2.7)", "."]
           })]
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
-        }), (0, LU.jsx)(EU, {}), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)(KI, {}), (0, qI.jsx)("h2", {
           children: "9. Contact Us"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
-        }), (0, LU.jsxs)("ul", {
-          children: [(0, LU.jsxs)("li", {
-            children: ["Email: ", (0, LU.jsx)("a", {
+        }), (0, qI.jsxs)("ul", {
+          children: [(0, qI.jsxs)("li", {
+            children: ["Email: ", (0, qI.jsx)("a", {
               href: "mailto:privacy@bloxd.io",
               children: "privacy@bloxd.io"
             })]
-          }), (0, LU.jsx)("li", {
+          }), (0, qI.jsx)("li", {
             children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
           })]
-        }), (0, LU.jsx)("h2", {
+        }), (0, qI.jsx)("h2", {
           children: "10. Updates to This Policy"
-        }), (0, LU.jsx)("p", {
+        }), (0, qI.jsx)("p", {
           children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
         })]
       })
     }
 
-    function SU() {
+    function ZI() {
       const {
-        adMobPrivacyOptionsRequired: UU
-      } = (0, AU.m)(["adMobPrivacyOptionsRequired"]);
-      if (!UU) return null;
-      return (0, LU.jsx)(NU.f, {
+        adMobPrivacyOptionsRequired: II
+      } = (0, lI.n)(["adMobPrivacyOptionsRequired"]);
+      if (!II) return null;
+      return (0, qI.jsx)(MI.g, {
         className: "PrivacyChoicesButton",
         onClick: () => {
           (async () => {
             try {
-              await oU.appBridge.request("ads.showPrivacyOptions", {})
-            } catch (UU) {
-              console.error("Failed to open AdMob privacy options:", UU)
+              await AI.appBridge.request("ads.showPrivacyOptions", {})
+            } catch (II) {
+              console.error("Failed to open AdMob privacy options:", II)
             }
           })()
         },
@@ -1959,26 +1959,26 @@ export const modules = {
       })
     }
 
-    function ZU() {
-      return (0, aU.useEffect)((() => {
-        const UU = window.location.hash.slice(1);
-        var uU;
-        "" !== UU && (null === (uU = document.getElementById(UU)) || void 0 === uU || uU.scrollIntoView())
-      }), []), (0, LU.jsxs)(LU.Fragment, {
-        children: [(0, pU.isDiscordClient)() && (0, LU.jsx)(LU.Fragment, {
-          children: (0, LU.jsx)(NU.f, {
+    function LI() {
+      return (0, QI.useEffect)((() => {
+        const II = window.location.hash.slice(1);
+        var RI;
+        "" !== II && (null === (RI = document.getElementById(II)) || void 0 === RI || RI.scrollIntoView())
+      }), []), (0, qI.jsxs)(qI.Fragment, {
+        children: [(0, eI.isDiscordClient)() && (0, qI.jsx)(qI.Fragment, {
+          children: (0, qI.jsx)(MI.g, {
             className: "PrivacyChoicesButton",
             onClick: () => {
-              (0, dU.r)()
+              (0, OI.p)()
             },
             children: "Adjust Discord Privacy Choices"
           })
-        }), (0, LU.jsx)(SU, {}), (0, LU.jsx)(xU.d, {
+        }), (0, qI.jsx)(ZI, {}), (0, qI.jsx)(JI.d, {
           className: "PrivacyPolicyLinks"
-        }), (0, LU.jsx)(JU, {})]
+        }), (0, qI.jsx)(nI, {})]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

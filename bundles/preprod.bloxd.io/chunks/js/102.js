@@ -1,22 +1,22 @@
 export const id = 102;
 export const ids = [102];
 export const modules = {
-  39193: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => nU
+  39063: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => gI
     });
-    var tU = FU(1471);
+    var WI = sI(1498);
 
-    function aU(UU) {
-      const uU = /(\d*\.?\d+)px/.exec(UU);
-      return uU ? Number(uU[1]) : null
+    function QI(II) {
+      const RI = /(\d*\.?\d+)px/.exec(II);
+      return RI ? Number(RI[1]) : null
     }
 
-    function gU(UU) {
-      return UU.split(/[\s,]+/).pop()
+    function TI(II) {
+      return II.split(/[\s,]+/).pop()
     }
-    let pU = !1;
-    const nU = {
+    let eI = !1;
+    const gI = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,344 +27,344 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(UU, uU, tU, nU, NU, dU) {
-        if (NU <= 0 || dU <= 0 || this.fontSize <= 0) return {
+      drawText: function(II, RI, WI, gI, MI, OI) {
+        if (MI <= 0 || OI <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: AU,
-          fontVariant: oU,
-          fontWeight: WU,
-          fontSize: KU,
-          font: xU
-        } = this, LU = [AU, oU, WU, `${KU}px`, xU].filter(Boolean).join(" "), eU = [
-          [WU, `${KU}px`, gU(xU)].filter(Boolean).join(" "), `${KU}px sans-serif`
-        ], bU = UU.font, qU = function(UU, uU, FU) {
-          for (const tU of uU) {
-            UU.font = tU;
-            const uU = aU(UU.font),
-              pU = gU(tU);
-            if (null !== uU && Math.abs(uU - FU) <= .5 && UU.font.toLowerCase().includes(pU.toLowerCase())) return tU
+          fontStyle: lI,
+          fontVariant: AI,
+          fontWeight: cI,
+          fontSize: zI,
+          font: JI
+        } = this, qI = [lI, AI, cI, `${zI}px`, JI].filter(Boolean).join(" "), XI = [
+          [cI, `${zI}px`, TI(JI)].filter(Boolean).join(" "), `${zI}px sans-serif`
+        ], wI = II.font, EI = function(II, RI, sI) {
+          for (const WI of RI) {
+            II.font = WI;
+            const RI = QI(II.font),
+              eI = TI(WI);
+            if (null !== RI && Math.abs(RI - sI) <= .5 && II.font.toLowerCase().includes(eI.toLowerCase())) return WI
           }
           return null
-        }(UU, [LU, ...eU], KU);
-        qU !== LU && function(UU, uU, tU) {
-          pU || (pU = !0, Promise.resolve().then((() => FU(1583))).then((FU => {
+        }(II, [qI, ...XI], zI);
+        EI !== qI && function(II, RI, WI) {
+          eI || (eI = !0, Promise.resolve().then((() => sI(1611))).then((sI => {
             let {
-              OL: aU
-            } = FU;
-            aU(new Error("A canvas didn't take canvasTxt's font"), {
-              font: UU,
-              oo: uU,
-              drawnWith: null !== tU && void 0 !== tU ? tU : "the kept font, scaled"
+              rq: QI
+            } = sI;
+            QI(new Error("A canvas didn't take canvasTxt's font"), {
+              font: II,
+              gA: RI,
+              drawnWith: null !== WI && void 0 !== WI ? WI : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(LU, bU, qU);
-        const CU = aU(UU.font);
-        if (null === qU && null !== CU && CU > 0) {
-          const FU = KU / CU;
-          UU.save();
+        }(qI, wI, EI);
+        const kI = QI(II.font);
+        if (null === EI && null !== kI && kI > 0) {
+          const sI = zI / kI;
+          II.save();
           try {
-            return UU.scale(FU, FU), {
-              height: this.drawLines(UU, uU, tU / FU, nU / FU, NU / FU, dU / FU, CU).height * FU
+            return II.scale(sI, sI), {
+              height: this.drawLines(II, RI, WI / sI, gI / sI, MI / sI, OI / sI, kI).height * sI
             }
           } finally {
-            UU.restore()
+            II.restore()
           }
         }
-        return this.drawLines(UU, uU, tU, nU, NU, dU, KU)
+        return this.drawLines(II, RI, WI, gI, MI, OI, zI)
       },
-      drawLines: function(UU, uU, FU, aU, gU, pU, nU) {
-        const NU = FU + gU,
-          dU = aU + pU;
-        let AU, oU = aU + pU / 2 + nU / 2;
-        "right" === this.align ? (AU = NU, UU.textAlign = "right") : "left" === this.align ? (AU = FU, UU.textAlign = "left") : (AU = FU + gU / 2, UU.textAlign = "center");
-        for (const tU of uU) {
-          UU.measureText(tU).width >= gU && (uU = uU.replace(tU, ""))
+      drawLines: function(II, RI, sI, QI, TI, eI, gI) {
+        const MI = sI + TI,
+          OI = QI + eI;
+        let lI, AI = QI + eI / 2 + gI / 2;
+        "right" === this.align ? (lI = MI, II.textAlign = "right") : "left" === this.align ? (lI = sI, II.textAlign = "left") : (lI = sI + TI / 2, II.textAlign = "center");
+        for (const WI of RI) {
+          II.measureText(WI).width >= TI && (RI = RI.replace(WI, ""))
         }
-        uU = (0, tU.R)(uU);
-        const WU = [],
-          KU = uU.split("\n"),
-          xU = this.justify ? UU.measureText("\u200a").width : 0;
-        KU.forEach((uU => {
-          let FU = UU.measureText(uU).width;
-          if (FU <= gU) WU.push(uU);
+        RI = (0, WI.U)(RI);
+        const cI = [],
+          zI = RI.split("\n"),
+          JI = this.justify ? II.measureText("\u200a").width : 0;
+        zI.forEach((RI => {
+          let sI = II.measureText(RI).width;
+          if (sI <= TI) cI.push(RI);
           else {
-            let tU = uU;
-            const aU = gU;
-            let pU, nU, NU;
-            for (FU = UU.measureText(tU).width; FU > aU;) {
-              for (pU = 0, nU = 0, NU = ""; nU < aU;) pU++, NU = tU.substr(0, pU), nU = UU.measureText(NU).width;
-              pU--, NU = NU.substr(0, pU);
-              const uU = pU;
-              if (" " !== tU.substr(pU, 1)) {
+            let WI = RI;
+            const QI = TI;
+            let eI, gI, MI;
+            for (sI = II.measureText(WI).width; sI > QI;) {
+              for (eI = 0, gI = 0, MI = ""; gI < QI;) eI++, MI = WI.substr(0, eI), gI = II.measureText(MI).width;
+              eI--, MI = MI.substr(0, eI);
+              const RI = eI;
+              if (" " !== WI.substr(eI, 1)) {
                 for (;
-                  " " !== tU.substr(pU, 1) && 0 !== pU;) pU--;
-                0 === pU && (pU = uU), NU = tU.substr(0, pU)
+                  " " !== WI.substr(eI, 1) && 0 !== eI;) eI--;
+                0 === eI && (eI = RI), MI = WI.substr(0, eI)
               }
-              NU = this.justify ? this.justifyLine(UU, NU, xU, "\u200a", gU) : NU, tU = tU.substr(pU), FU = UU.measureText(tU).width, WU.push(NU)
+              MI = this.justify ? this.justifyLine(II, MI, JI, "\u200a", TI) : MI, WI = WI.substr(eI), sI = II.measureText(WI).width, cI.push(MI)
             }
-            FU > 0 && WU.push(tU)
+            sI > 0 && cI.push(WI)
           }
         }));
-        const LU = this.lineHeight ? this.lineHeight : this.getTextHeight(UU, uU),
-          eU = LU * (WU.length - 1),
-          bU = eU / 2;
-        let qU = aU;
-        "top" === this.vAlign ? oU = aU + nU : "bottom" === this.vAlign ? (oU = dU - eU, qU = dU) : (qU = aU + pU / 2, oU -= bU), WU.forEach((uU => {
-          uU = uU.trim(), UU.fillText(uU, AU, oU), oU += LU
-        })), this.debug && (UU.lineWidth = 3, UU.strokeStyle = "#00909e", UU.strokeRect(FU, aU, gU, pU), UU.lineWidth = 2, UU.strokeStyle = "#f6d743", UU.beginPath(), UU.moveTo(AU, aU), UU.lineTo(AU, dU), UU.stroke(), UU.strokeStyle = "#ff6363", UU.beginPath(), UU.moveTo(FU, qU), UU.lineTo(NU, qU), UU.stroke());
+        const qI = this.lineHeight ? this.lineHeight : this.getTextHeight(II, RI),
+          XI = qI * (cI.length - 1),
+          wI = XI / 2;
+        let EI = QI;
+        "top" === this.vAlign ? AI = QI + gI : "bottom" === this.vAlign ? (AI = OI - XI, EI = OI) : (EI = QI + eI / 2, AI -= wI), cI.forEach((RI => {
+          RI = RI.trim(), II.fillText(RI, lI, AI), AI += qI
+        })), this.debug && (II.lineWidth = 3, II.strokeStyle = "#00909e", II.strokeRect(sI, QI, TI, eI), II.lineWidth = 2, II.strokeStyle = "#f6d743", II.beginPath(), II.moveTo(lI, QI), II.lineTo(lI, OI), II.stroke(), II.strokeStyle = "#ff6363", II.beginPath(), II.moveTo(sI, EI), II.lineTo(MI, EI), II.stroke());
         return {
-          height: eU + LU
+          height: XI + qI
         }
       },
-      getTextHeight: function(UU, uU) {
-        const FU = UU.textBaseline;
-        UU.textBaseline = "bottom";
+      getTextHeight: function(II, RI) {
+        const sI = II.textBaseline;
+        II.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: tU
-        } = UU.measureText(uU);
-        return UU.textBaseline = FU, tU
+          actualBoundingBoxAscent: WI
+        } = II.measureText(RI);
+        return II.textBaseline = sI, WI
       },
-      justifyLine: function(UU, uU, FU, tU, aU) {
-        const gU = uU.trim(),
-          pU = UU.measureText(gU).width,
-          nU = gU.split(/\s+/).length - 1,
-          NU = Math.floor((aU - pU) / FU);
-        if (nU <= 0 || NU <= 0) return gU;
-        const dU = Math.floor(NU / nU);
-        let AU = NU - nU * dU,
-          oU = [];
-        for (let WU = 0; WU < dU; WU++) oU.push(tU);
-        oU = oU.join("");
-        return gU.replace(/\s+/g, (UU => {
-          const uU = AU > 0 ? oU + tU : oU;
-          return AU--, UU + uU
+      justifyLine: function(II, RI, sI, WI, QI) {
+        const TI = RI.trim(),
+          eI = II.measureText(TI).width,
+          gI = TI.split(/\s+/).length - 1,
+          MI = Math.floor((QI - eI) / sI);
+        if (gI <= 0 || MI <= 0) return TI;
+        const OI = Math.floor(MI / gI);
+        let lI = MI - gI * OI,
+          AI = [];
+        for (let cI = 0; cI < OI; cI++) AI.push(WI);
+        AI = AI.join("");
+        return TI.replace(/\s+/g, (II => {
+          const RI = lI > 0 ? AI + WI : AI;
+          return lI--, II + RI
         }))
       }
     }
   },
-  6330: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => LU,
-      d: () => xU,
-      e: () => WU,
-      f: () => AU,
-      i: () => oU
+  6326: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => qI,
+      f: () => JI,
+      j: () => cI,
+      l: () => lI,
+      m: () => AI
     });
-    var tU = FU(3436),
-      aU = FU(384);
-    const gU = 1024,
-      pU = 1536,
-      nU = 2 * tU.k + 1,
-      NU = new Intl.NumberFormat("en", {
+    var WI = sI(3432),
+      QI = sI(421);
+    const TI = 1024,
+      eI = 1536,
+      gI = 2 * WI.m + 1,
+      MI = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      dU = 1.5;
+      OI = 1.5;
 
-    function AU(UU, uU, FU) {
-      if ("string" !== typeof UU) return uU;
+    function lI(II, RI, sI) {
+      if ("string" !== typeof II) return RI;
       try {
-        const FU = JSON.parse(UU);
-        return FU && "object" === typeof FU ? FU : uU
-      } catch (tU) {
-        return void 0 !== FU && console.error(`Couldn't parse ${FU}`, tU), uU
+        const sI = JSON.parse(II);
+        return sI && "object" === typeof sI ? sI : RI
+      } catch (WI) {
+        return void 0 !== sI && console.error(`Couldn't parse ${sI}`, WI), RI
       }
     }
 
-    function oU(UU) {
-      return AU(UU, null, "a leaderboard's rows")
+    function AI(II) {
+      return lI(II, null, "a leaderboard's rows")
     }
 
-    function WU(UU, uU) {
-      var FU, tU;
-      return null !== uU && void 0 !== uU ? uU : {
-        status: null !== (FU = UU.status) && void 0 !== FU ? FU : "loading",
-        entries: null !== (tU = UU.entries) && void 0 !== tU ? tU : []
+    function cI(II, RI) {
+      var sI, WI;
+      return null !== RI && void 0 !== RI ? RI : {
+        status: null !== (sI = II.status) && void 0 !== sI ? sI : "loading",
+        entries: null !== (WI = II.entries) && void 0 !== WI ? WI : []
       }
     }
 
-    function KU(UU, uU) {
-      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? UU : uU
+    function zI(II, RI) {
+      return "number" === typeof II && Number.isFinite(II) && II > 0 ? II : RI
     }
 
-    function xU(UU, uU) {
-      const FU = KU(UU.size, 1);
-      let tU = KU(UU.width, KU(2.5 * FU, 2.5)),
-        aU = KU(UU.height, KU(3.75 * FU, 3.75));
-      Number.isFinite(gU * aU / tU) && Number.isFinite(pU * tU / aU) || (tU = 2.5, aU = 3.75);
-      const nU = aU / tU,
-        NU = Math.max(1, Math.min(gU, uU / nU));
+    function JI(II, RI) {
+      const sI = zI(II.size, 1);
+      let WI = zI(II.width, zI(2.5 * sI, 2.5)),
+        QI = zI(II.height, zI(3.75 * sI, 3.75));
+      Number.isFinite(TI * QI / WI) && Number.isFinite(eI * WI / QI) || (WI = 2.5, QI = 3.75);
+      const gI = QI / WI,
+        MI = Math.max(1, Math.min(TI, RI / gI));
       return {
-        width: tU,
-        height: aU,
-        layoutWidth: Math.max(gU, pU / nU),
-        layoutHeight: Math.max(pU, gU * nU),
-        pixelWidth: Math.round(NU),
-        pixelHeight: Math.round(Math.max(1, Math.min(uU, NU * nU)))
+        width: WI,
+        height: QI,
+        layoutWidth: Math.max(TI, eI / gI),
+        layoutHeight: Math.max(eI, TI * gI),
+        pixelWidth: Math.round(MI),
+        pixelHeight: Math.round(Math.max(1, Math.min(RI, MI * gI)))
       }
     }
 
-    function LU(UU, uU, FU, pU, AU, oU) {
-      UU.setTransform(1, 0, 0, 1, 0, 0), UU.fillStyle = aU.I.defaultNameTagBackground, UU.fillRect(0, 0, uU, FU), UU.scale(uU / pU.layoutWidth, FU / pU.layoutHeight), UU.translate((pU.layoutWidth - gU) / 2, 0),
-        function(UU, uU, FU, gU) {
-          var pU, AU, oU, WU;
+    function qI(II, RI, sI, eI, lI, AI) {
+      II.setTransform(1, 0, 0, 1, 0, 0), II.fillStyle = QI.L.defaultNameTagBackground, II.fillRect(0, 0, RI, sI), II.scale(RI / eI.layoutWidth, sI / eI.layoutHeight), II.translate((eI.layoutWidth - TI) / 2, 0),
+        function(II, RI, sI, TI) {
+          var eI, lI, AI, cI;
           const {
-            top: KU,
-            around: xU,
-            showPlayerText: LU,
-            localPlayerDbId: qU
-          } = FU, {
-            whiteUiText: CU,
-            grayUiText: vU,
-            yellowUiText: iU
-          } = aU.I;
-          UU.textBaseline = "middle";
-          const sU = function(uU, FU, tU, aU, gU, pU) {
-              let nU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              UU.font = `bold ${aU}px 'Jetbrains Mono', monospace`, UU.fillStyle = gU, UU.textAlign = nU;
-              let NU = uU.replace(/[\r\n\t]/g, " ");
-              if (UU.measureText(NU).width > pU) {
-                for (; NU.length > 0 && UU.measureText(`${NU}\u2026`).width > pU;) NU = NU.slice(0, -1);
-                NU += "\u2026"
+            top: zI,
+            around: JI,
+            showPlayerText: qI,
+            localPlayerDbId: EI
+          } = sI, {
+            whiteUiText: kI,
+            grayUiText: bI,
+            yellowUiText: xI
+          } = QI.L;
+          II.textBaseline = "middle";
+          const SI = function(RI, sI, WI, QI, TI, eI) {
+              let gI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              II.font = `bold ${QI}px 'Jetbrains Mono', monospace`, II.fillStyle = TI, II.textAlign = gI;
+              let MI = RI.replace(/[\r\n\t]/g, " ");
+              if (II.measureText(MI).width > eI) {
+                for (; MI.length > 0 && II.measureText(`${MI}\u2026`).width > eI;) MI = MI.slice(0, -1);
+                MI += "\u2026"
               }
-              UU.fillText(NU, FU, tU)
+              II.fillText(MI, sI, WI)
             },
-            GU = uU => {
-              UU.fillStyle = CU, UU.globalAlpha = .15, UU.fillRect(24, uU, 976, 2), UU.globalAlpha = 1
+            HI = RI => {
+              II.fillStyle = kI, II.globalAlpha = .15, II.fillRect(24, RI, 976, 2), II.globalAlpha = 1
             },
-            PU = null === qU ? null : (0, aU.yc)(qU),
-            hU = UU => null !== PU && UU.playerHash === PU,
-            EU = eU(KU.entries, tU.m),
-            yU = "ready" === KU.status && EU.length > 0,
-            cU = null === xU ? [] : eU(xU.entries, nU),
-            zU = EU.some(hU),
-            JU = null === xU ? null : function(UU) {
-              const uU = UU;
-              if (!uU || !Number.isFinite(uU.rank) || !Number.isFinite(uU.tied) || !Number.isFinite(uU.total)) return null;
-              return uU
-            }(xU.standing),
-            SU = cU.find(hU),
-            ZU = EU.find(hU),
-            jU = null === JU || void 0 === SU ? null : {
-              value: SU.value,
-              rank: JU.rank
+            pI = null === EI ? null : (0, QI.Kc)(EI),
+            vI = II => null !== pI && II.playerHash === pI,
+            KI = XI(zI.entries, WI.q),
+            rI = "ready" === zI.status && KI.length > 0,
+            dI = null === JI ? [] : XI(JI.entries, gI),
+            jI = KI.some(vI),
+            nI = null === JI ? null : function(II) {
+              const RI = II;
+              if (!RI || !Number.isFinite(RI.rank) || !Number.isFinite(RI.tied) || !Number.isFinite(RI.total)) return null;
+              return RI
+            }(JI.standing),
+            ZI = dI.find(vI),
+            LI = KI.find(vI),
+            CI = null === nI || void 0 === ZI ? null : {
+              value: ZI.value,
+              rank: nI.rank
             },
-            QU = bU(EU, void 0 === ZU || ZU.value === (null === jU || void 0 === jU ? void 0 : jU.value) ? jU : null),
-            rU = bU(cU, jU),
-            IU = (UU, uU) => {
-              const FU = UU.findIndex(hU);
-              return FU >= 0 ? uU[FU] : null
+            FI = wI(KI, void 0 === LI || LI.value === (null === CI || void 0 === CI ? void 0 : CI.value) ? CI : null),
+            iI = wI(dI, CI),
+            mI = (II, RI) => {
+              const sI = II.findIndex(vI);
+              return sI >= 0 ? RI[sI] : null
             },
-            kU = null !== (pU = null !== (AU = null === JU || void 0 === JU ? void 0 : JU.rank) && void 0 !== AU ? AU : IU(cU, rU)) && void 0 !== pU ? pU : IU(EU, QU);
-          UU.font = "bold 34px 'Jetbrains Mono', monospace";
-          const BU = [...yU ? QU : [], ...zU ? [] : rU],
-            MU = Math.min(280, Math.max(0, ...BU.map((uU => UU.measureText(NU.format(uU)).width)))),
-            XU = MU <= 80,
-            RU = XU ? 80 : 32 + MU,
-            fU = XU ? 148 : RU + 28,
-            lU = 660 - fU;
-          sU(`TOP ${tU.m}  /  ALL TIME`, 24, 52, 28, vU, 976), sU(LU ? String(null !== (oU = uU.title) && void 0 !== oU ? oU : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, CU, 976), sU("RANK", 32, 174, 28, vU, fU - 40), sU("PLAYER", fU, 174, 28, vU, lU), sU(LU ? String(null !== (WU = uU.scoreLabel) && void 0 !== WU ? WU : "Score").slice(0, 24) : "Score", 992, 174, 28, vU, 304, "right"), GU(202);
-          const OU = (gU - 232) / (tU.m + dU + nU),
-            TU = 208 + tU.m * OU,
-            HU = TU + dU * OU,
-            mU = (uU, FU, tU, aU) => {
-              const gU = hU(uU);
-              UU.fillStyle = gU ? iU : CU, UU.globalAlpha = gU ? .15 : aU ? .035 : 0, UU.fillRect(24, tU - OU / 2 + 1, 976, OU - 2), UU.globalAlpha = 1;
-              const pU = gU ? iU : CU;
-              sU(NU.format(FU), RU, tU, 34, pU, XU ? 80 : MU, XU ? "center" : "right"), sU(LU ? String(uU.name).slice(0, 64) : "Player", fU, tU, 34, pU, lU);
-              const nU = NU.format(uU.value);
-              sU(UU.measureText(nU).width > 304 ? uU.value.toExponential(6) : nU, 992, tU, 34, pU, 304, "right")
+            VI = null !== (eI = null !== (lI = null === nI || void 0 === nI ? void 0 : nI.rank) && void 0 !== lI ? lI : mI(dI, iI)) && void 0 !== eI ? eI : mI(KI, FI);
+          II.font = "bold 34px 'Jetbrains Mono', monospace";
+          const DI = [...rI ? FI : [], ...jI ? [] : iI],
+            BI = Math.min(280, Math.max(0, ...DI.map((RI => II.measureText(MI.format(RI)).width)))),
+            tI = BI <= 80,
+            fI = tI ? 80 : 32 + BI,
+            YI = tI ? 148 : fI + 28,
+            UI = 660 - YI;
+          SI(`TOP ${WI.q}  /  ALL TIME`, 24, 52, 28, bI, 976), SI(qI ? String(null !== (AI = RI.title) && void 0 !== AI ? AI : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, kI, 976), SI("RANK", 32, 174, 28, bI, YI - 40), SI("PLAYER", YI, 174, 28, bI, UI), SI(qI ? String(null !== (cI = RI.scoreLabel) && void 0 !== cI ? cI : "Score").slice(0, 24) : "Score", 992, 174, 28, bI, 304, "right"), HI(202);
+          const GI = (TI - 232) / (WI.q + OI + gI),
+            uI = 208 + WI.q * GI,
+            NI = uI + OI * GI,
+            aI = (RI, sI, WI, QI) => {
+              const TI = vI(RI);
+              II.fillStyle = TI ? xI : kI, II.globalAlpha = TI ? .15 : QI ? .035 : 0, II.fillRect(24, WI - GI / 2 + 1, 976, GI - 2), II.globalAlpha = 1;
+              const eI = TI ? xI : kI;
+              SI(MI.format(sI), fI, WI, 34, eI, tI ? 80 : BI, tI ? "center" : "right"), SI(qI ? String(RI.name).slice(0, 64) : "Player", YI, WI, 34, eI, UI);
+              const gI = MI.format(RI.value);
+              SI(II.measureText(gI).width > 304 ? RI.value.toExponential(6) : gI, 992, WI, 34, eI, 304, "right")
             };
-          if (yU)
-            for (const [tU, aU] of EU.entries()) mU(aU, QU[tU], 208 + (tU + .5) * OU, tU % 2 === 0);
+          if (rI)
+            for (const [WI, QI] of KI.entries()) aI(QI, FI[WI], 208 + (WI + .5) * GI, WI % 2 === 0);
           else {
-            const UU = "error" === KU.status,
-              uU = UU ? "Couldn't load leaderboard" : "ready" === KU.status ? "No scores yet" : "Loading leaderboard\u2026",
-              FU = UU ? "Trying again shortly" : "ready" === KU.status ? "Be the first on the board!" : "Fetching the top players",
-              tU = (208 + TU) / 2;
-            sU(uU, 512, tU - 28, 40, UU ? aU.I.redUiText : CU, 960, "center"), sU(FU, 512, tU + 27, 30, vU, 960, "center")
+            const II = "error" === zI.status,
+              RI = II ? "Couldn't load leaderboard" : "ready" === zI.status ? "No scores yet" : "Loading leaderboard\u2026",
+              sI = II ? "Trying again shortly" : "ready" === zI.status ? "Be the first on the board!" : "Fetching the top players",
+              WI = (208 + uI) / 2;
+            SI(RI, 512, WI - 28, 40, II ? QI.L.redUiText : kI, 960, "center"), SI(sI, 512, WI + 27, 30, bI, 960, "center")
           }
-          const wU = TU + dU * OU / 2;
-          if (null === kU) GU(wU);
+          const oI = uI + OI * GI / 2;
+          if (null === VI) HI(oI);
           else {
-            const uU = null === JU ? 0 : JU.tied - 1,
-              FU = `YOUR RANK #${NU.format(kU)}${null===JU?"":` of ${NU.format(JU.total)}`}`;
-            UU.font = "bold 36px 'Jetbrains Mono', monospace";
-            const tU = Math.max(20, Math.min(36, Math.floor(34560 / UU.measureText(FU).width)));
-            sU(FU, 512, wU - (uU > 0 ? 15 : 0), tU, iU, 960, "center"), uU > 0 && sU(`Tied with ${NU.format(uU)} other${1===uU?"":"s"}`, 512, wU + 24, 24, vU, 960, "center")
+            const RI = null === nI ? 0 : nI.tied - 1,
+              sI = `YOUR RANK #${MI.format(VI)}${null===nI?"":` of ${MI.format(nI.total)}`}`;
+            II.font = "bold 36px 'Jetbrains Mono', monospace";
+            const WI = Math.max(20, Math.min(36, Math.floor(34560 / II.measureText(sI).width)));
+            SI(sI, 512, oI - (RI > 0 ? 15 : 0), WI, xI, 960, "center"), RI > 0 && SI(`Tied with ${MI.format(RI)} other${1===RI?"":"s"}`, 512, oI + 24, 24, bI, 960, "center")
           }
-          if (null === xU) return;
-          const YU = HU + nU * OU / 2;
-          if (zU) sU(`You're in the top ${tU.m}!`, 512, YU, 40, iU, 960, "center");
-          else if (0 === cU.length) sU("You're not on this board yet", 512, YU, 34, vU, 960, "center");
+          if (null === JI) return;
+          const PI = NI + gI * GI / 2;
+          if (jI) SI(`You're in the top ${WI.q}!`, 512, PI, 40, xI, 960, "center");
+          else if (0 === dI.length) SI("You're not on this board yet", 512, PI, 34, bI, 960, "center");
           else
-            for (const [tU, aU] of cU.entries()) mU(aU, rU[tU], HU + (tU + .5) * OU, tU % 2 === 0)
-        }(UU, AU, oU, pU.layoutHeight)
+            for (const [WI, QI] of dI.entries()) aI(QI, iI[WI], NI + (WI + .5) * GI, WI % 2 === 0)
+        }(II, lI, AI, eI.layoutHeight)
     }
 
-    function eU(UU, uU) {
-      return Array.isArray(UU) ? UU.slice(0, uU).filter((UU => UU && Number.isFinite(UU.rank) && Number.isFinite(UU.value))) : []
+    function XI(II, RI) {
+      return Array.isArray(II) ? II.slice(0, RI).filter((II => II && Number.isFinite(II.rank) && Number.isFinite(II.value))) : []
     }
 
-    function bU(UU, uU) {
-      const FU = [];
-      let tU = !1;
-      return UU.forEach(((aU, gU) => {
-        if (null !== uU && aU.value === uU.value) return void FU.push(uU.rank);
-        const pU = gU > 0 && aU.value === UU[gU - 1].value;
-        pU || (tU = 0 === gU && 1 !== aU.rank), FU.push(pU && !tU ? FU[gU - 1] : aU.rank)
-      })), FU
+    function wI(II, RI) {
+      const sI = [];
+      let WI = !1;
+      return II.forEach(((QI, TI) => {
+        if (null !== RI && QI.value === RI.value) return void sI.push(RI.rank);
+        const eI = TI > 0 && QI.value === II[TI - 1].value;
+        eI || (WI = 0 === TI && 1 !== QI.rank), sI.push(eI && !WI ? sI[TI - 1] : QI.rank)
+      })), sI
     }
   },
-  39120: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU,
-      g: () => gU
+  38991: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      e: () => TI
     });
-    const tU = 32;
+    const WI = 32;
 
-    function aU(UU) {
-      return Array.from(UU).length
+    function QI(II) {
+      return Array.from(II).length
     }
 
-    function gU(UU) {
-      const uU = [""];
-      let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        aU = "";
-      const gU = () => {
-        uU.push(""), FU = 0, aU = ""
+    function TI(II) {
+      const RI = [""];
+      let sI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        QI = "";
+      const TI = () => {
+        RI.push(""), sI = 0, QI = ""
       };
-      for (const pU of UU.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(pU)) gU();
-        else if (/^\s+$/.test(pU)) aU += pU;
-      else if (pU.length > 0) {
-        const UU = Array.from(pU);
-        FU > 0 && FU + aU.length + UU.length > tU && gU(), uU[uU.length - 1] += aU, FU += aU.length, aU = "";
-        for (const aU of UU) FU >= tU && gU(), uU[uU.length - 1] += aU, FU++
+      for (const eI of II.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(eI)) TI();
+        else if (/^\s+$/.test(eI)) QI += eI;
+      else if (eI.length > 0) {
+        const II = Array.from(eI);
+        sI > 0 && sI + QI.length + II.length > WI && TI(), RI[RI.length - 1] += QI, sI += QI.length, QI = "";
+        for (const QI of II) sI >= WI && TI(), RI[RI.length - 1] += QI, sI++
       }
-      return uU[uU.length - 1] += aU, uU
+      return RI[RI.length - 1] += QI, RI
     }
   },
-  39198: (UU, uU, FU) => {
-    FU.d(uU, {
-      B: () => eU,
-      D: () => bU,
-      H: () => CU,
-      e: () => aU,
-      i: () => KU,
-      j: () => pU,
-      l: () => xU,
-      o: () => qU,
-      p: () => WU,
-      t: () => vU,
-      v: () => gU,
-      w: () => AU,
-      x: () => oU,
-      z: () => LU
+  39070: (II, RI, sI) => {
+    sI.d(RI, {
+      B: () => qI,
+      E: () => XI,
+      I: () => wI,
+      K: () => kI,
+      e: () => QI,
+      i: () => zI,
+      k: () => eI,
+      m: () => JI,
+      n: () => EI,
+      q: () => cI,
+      t: () => bI,
+      v: () => TI,
+      w: () => lI,
+      y: () => AI
     });
-    var tU = FU(2358);
-    const aU = [{
+    var WI = sI(2399);
+    const QI = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -381,68 +381,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function gU(UU) {
-      return (0, tU.u)(UU.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function TI(II) {
+      return (0, WI.s)(II.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function pU(UU, uU) {
+    function eI(II, RI) {
       const {
-        numLines: FU,
-        charsPerLine: tU
-      } = aU[uU];
-      return iU(UU, FU, tU, !1)
+        numLines: sI,
+        charsPerLine: WI
+      } = QI[RI];
+      return xI(II, sI, WI, !1)
     }
-    const nU = 7 / 8,
-      NU = .25,
-      dU = 8;
+    const gI = 7 / 8,
+      MI = .25,
+      OI = 8;
 
-    function AU(UU, uU) {
+    function lI(II, RI) {
       return {
-        width: Math.min(UU, dU) - 2 * NU,
-        height: Math.min(uU, dU) - 2 * NU
+        width: Math.min(II, OI) - 2 * MI,
+        height: Math.min(RI, OI) - 2 * MI
       }
     }
 
-    function oU(UU, uU, FU) {
-      const tU = AU(UU, uU),
+    function AI(II, RI, sI) {
+      const WI = lI(II, RI),
         {
-          numLines: gU,
-          charsPerLine: pU
-        } = aU[FU];
+          numLines: TI,
+          charsPerLine: eI
+        } = QI[sI];
       return {
-        numLines: Math.max(1, Math.floor(gU / nU * tU.height)),
-        charsPerLine: Math.max(1, Math.floor(pU * tU.width))
+        numLines: Math.max(1, Math.floor(TI / gI * WI.height)),
+        charsPerLine: Math.max(1, Math.floor(eI * WI.width))
       }
     }
 
-    function WU(UU, uU, FU, tU) {
+    function cI(II, RI, sI, WI) {
       const {
-        numLines: aU,
-        charsPerLine: gU
-      } = oU(FU, tU, uU);
-      return iU(UU, aU, gU, !1)
+        numLines: QI,
+        charsPerLine: TI
+      } = AI(sI, WI, RI);
+      return xI(II, QI, TI, !1)
     }
-    const KU = 32e3;
+    const zI = 32e3;
 
-    function xU(UU) {
-      return UU.slice(0, KU)
+    function JI(II) {
+      return II.slice(0, zI)
     }
-    const LU = 512e3,
-      eU = 64,
-      bU = LU;
+    const qI = 512e3,
+      XI = 64,
+      wI = qI;
 
-    function qU(UU, uU) {
-      const FU = Math.max(0, bU - uU),
-        tU = Math.min(LU, FU);
-      return UU.slice(0, tU)
+    function EI(II, RI) {
+      const sI = Math.max(0, wI - RI),
+        WI = Math.min(qI, sI);
+      return II.slice(0, WI)
     }
-    const CU = {
+    const kI = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      vd: {
+      HO: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -454,25 +454,25 @@ export const modules = {
       }
     };
 
-    function vU(UU, uU) {
+    function bI(II, RI) {
       const {
-        numLines: FU,
-        charsPerLine: tU
-      } = CU[uU];
-      return iU(UU, FU, tU, !1)
+        numLines: sI,
+        charsPerLine: WI
+      } = kI[RI];
+      return xI(II, sI, WI, !1)
     }
 
-    function iU(UU, uU, FU, tU, aU) {
-      (aU || tU) && (UU = UU.slice(0, null !== aU && void 0 !== aU ? aU : uU * FU));
-      const gU = UU.split("\n");
-      if (gU.length > uU && gU.splice(uU, gU.length - uU), !tU)
-        for (let pU = 0; pU < gU.length; pU++) {
-          const UU = gU[pU];
-          UU.length > FU && (gU[pU] = UU.substring(0, FU), gU.length < uU && gU.splice(pU + 1, 0, UU.substring(FU)))
+    function xI(II, RI, sI, WI, QI) {
+      (QI || WI) && (II = II.slice(0, null !== QI && void 0 !== QI ? QI : RI * sI));
+      const TI = II.split("\n");
+      if (TI.length > RI && TI.splice(RI, TI.length - RI), !WI)
+        for (let eI = 0; eI < TI.length; eI++) {
+          const II = TI[eI];
+          II.length > sI && (TI[eI] = II.substring(0, sI), TI.length < RI && TI.splice(eI + 1, 0, II.substring(sI)))
         }
-      return gU.join("\n")
+      return TI.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

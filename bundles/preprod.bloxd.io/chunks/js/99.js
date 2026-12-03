@@ -1,509 +1,509 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  6279: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => Xu,
-      f: () => oF,
-      j: () => Yu,
-      k: () => uF,
-      n: () => Hu,
-      p: () => Vu,
-      q: () => Iu,
-      r: () => lu,
-      v: () => cu,
-      x: () => AF,
-      A: () => dF,
-      E: () => Ou,
-      F: () => ru
+  6280: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => tR,
+      g: () => As,
+      i: () => PR,
+      l: () => Rs,
+      p: () => NR,
+      q: () => yR,
+      t: () => mR,
+      x: () => UR,
+      A: () => dR,
+      B: () => ls,
+      E: () => Os,
+      I: () => GR,
+      J: () => iR
     });
-    var tU = FU(2863);
-    const aU = Function.prototype.toString,
-      gU = RegExp.prototype.exec,
-      pU = Reflect.apply,
-      nU = Function.prototype.call,
-      NU = Function.prototype.apply,
-      dU = Function.prototype.bind,
-      AU = Object.defineProperty,
-      oU = Uint8Array;
-    let WU, KU;
+    var WI = sI(2868);
+    const QI = Function.prototype.toString,
+      TI = RegExp.prototype.exec,
+      eI = Reflect.apply,
+      gI = Function.prototype.call,
+      MI = Function.prototype.apply,
+      OI = Function.prototype.bind,
+      lI = Object.defineProperty,
+      AI = Uint8Array;
+    let cI, zI;
     try {
-      WU = globalThis.crypto, KU = void 0 === WU || null === WU ? void 0 : WU.getRandomValues
+      cI = globalThis.crypto, zI = void 0 === cI || null === cI ? void 0 : cI.getRandomValues
     } catch {}
-    const xU = "bloxdBindApply";
-    let LU;
+    const JI = "bloxdBindApply";
+    let qI;
     try {
-      const UU = nU;
-      AU(UU, xU, {
+      const II = gI;
+      lI(II, JI, {
         __proto__: null,
-        value: dU,
+        value: OI,
         configurable: !0
       });
       try {
-        LU = UU[xU](NU)
+        qI = II[JI](MI)
       } finally {
-        delete UU[xU]
+        delete II[JI]
       }
     } catch {}
-    const eU = 16,
-      bU = 256,
-      qU = 0,
-      CU = 1,
-      vU = 2,
-      iU = 3;
-    let sU, GU = qU,
-      PU = pU,
-      hU = 0;
+    const XI = 16,
+      wI = 256,
+      EI = 0,
+      kI = 1,
+      bI = 2,
+      xI = 3;
+    let SI, HI = EI,
+      pI = eI,
+      vI = 0;
 
-    function EU(UU, uU) {
-      return UU === `function ${uU}() { [native code] }` || UU === `function ${uU}() {\n    [native code]\n}`
+    function KI(II, RI) {
+      return II === `function ${RI}() { [native code] }` || II === `function ${RI}() {\n    [native code]\n}`
     }
-    const yU = 0,
-      cU = 1,
-      zU = 2;
-    let JU = yU;
+    const rI = 0,
+      dI = 1,
+      jI = 2;
+    let nI = rI;
 
-    function SU(UU, uU, FU) {
-      if (JU === zU && GU === CU && ! function() {
-          const UU = sU;
-          return hU >= bU && (PU(KU, WU, [UU]), hU = 0), UU[hU++] < 256 / eU
-        }()) return function(UU, uU, FU) {
-        return PU(UU, uU, FU ?? 0)
+    function ZI(II, RI, sI) {
+      if (nI === jI && HI === kI && ! function() {
+          const II = SI;
+          return vI >= wI && (pI(zI, cI, [II]), vI = 0), II[vI++] < 256 / XI
+        }()) return function(II, RI, sI) {
+        return pI(II, RI, sI ?? 0)
       }(...arguments);
-      if (JU === yU || GU === vU) return pU(UU, uU, FU);
-      let tU;
-      JU = yU;
+      if (nI === rI || HI === bI) return eI(II, RI, sI);
+      let WI;
+      nI = rI;
       try {
-        GU === qU && (GU = iU, GU = function() {
-          const UU = pU(aU, pU, []);
-          if (EU(UU, "apply")) return vU;
-          if (null === pU(gU, /\(\.\.\.arguments\)/, [UU]) && null === pU(gU, /^function\s*\(\.\.\.[\w$]+\)/, [UU])) return vU;
-          if ("function" !== typeof LU || "function" !== typeof nU || "function" !== typeof NU || "function" !== typeof dU || "function" !== typeof AU || "function" !== typeof KU || "function" !== typeof oU || !EU(pU(aU, nU, []), "call") || !EU(pU(aU, NU, []), "apply") || !EU(pU(aU, dU, []), "bind") || !EU(pU(aU, AU, []), "defineProperty") || !EU(pU(aU, KU, []), "getRandomValues") || !EU(pU(aU, oU, []), "Uint8Array")) return vU;
-          const uU = LU,
-            FU = {},
-            tU = function(UU) {
-              return this === FU && UU === FU
+        HI === EI && (HI = xI, HI = function() {
+          const II = eI(QI, eI, []);
+          if (KI(II, "apply")) return bI;
+          if (null === eI(TI, /\(\.\.\.arguments\)/, [II]) && null === eI(TI, /^function\s*\(\.\.\.[\w$]+\)/, [II])) return bI;
+          if ("function" !== typeof qI || "function" !== typeof gI || "function" !== typeof MI || "function" !== typeof OI || "function" !== typeof lI || "function" !== typeof zI || "function" !== typeof AI || !KI(eI(QI, gI, []), "call") || !KI(eI(QI, MI, []), "apply") || !KI(eI(QI, OI, []), "bind") || !KI(eI(QI, lI, []), "defineProperty") || !KI(eI(QI, zI, []), "getRandomValues") || !KI(eI(QI, AI, []), "Uint8Array")) return bI;
+          const RI = qI,
+            sI = {},
+            WI = function(II) {
+              return this === sI && II === sI
             };
           try {
-            if (!0 !== uU(tU, FU, [FU])) return vU;
-            const UU = new oU(bU);
-            uU(KU, WU, [UU]), sU = UU
+            if (!0 !== RI(WI, sI, [sI])) return bI;
+            const II = new AI(wI);
+            RI(zI, cI, [II]), SI = II
           } catch {
-            return vU
+            return bI
           }
-          return PU = uU, CU
-        }()), tU = pU(UU, uU, FU)
-      } catch (xU) {
-        throw GU = vU, xU
+          return pI = RI, kI
+        }()), WI = eI(II, RI, sI)
+      } catch (JI) {
+        throw HI = bI, JI
       }
-      return JU = zU, tU
+      return nI = jI, WI
     }
-    let ZU = pU;
+    let LI = eI;
 
-    function jU() {
-      return (ZU === pU ? 0 : 3) + JU
-    }
-
-    function QU() {
-      const UU = jU();
-      return ZU = pU, UU
+    function CI() {
+      return (LI === eI ? 0 : 3) + nI
     }
 
-    function rU(UU) {
-      ZU = UU >= 3 ? SU : pU, JU = UU % 3
-    }
-    const IU = Function.prototype.toString,
-      kU = Object.getOwnPropertyDescriptor,
-      BU = Object.prototype.hasOwnProperty,
-      MU = RegExp.prototype.exec,
-      XU = TextEncoder.prototype.encodeInto,
-      RU = String.prototype.startsWith,
-      fU = Number.prototype.toString,
-      lU = WeakMap.prototype.get,
-      OU = WeakMap.prototype.set,
-      TU = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      HU = new TextEncoder,
-      mU = new Uint8Array(1024),
-      wU = 9999999,
-      YU = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      VU = new WeakMap;
-
-    function DU(UU) {
-      if ("function" !== typeof UU) return "#a0.0";
-      const uU = ZU(lU, VU, [UU]);
-      if (void 0 !== uU) return uU;
-      const FU = ZU(IU, UU, []),
-        tU = FU.length > wU ? wU : FU.length,
-        aU = `#${function(UU,uU){const FU=ZU(MU,TU,[uU]);if(null===FU)return"s";const tU=FU[1];if("ProxyObject"===tU)return"p";if(""!==tU)return ZU(RU,tU,["bound "])?"b":"n";try{const uU=kU(UU,"name"),FU=void 0!==uU&&ZU(BU,uU,["value"])?uU.value:void 0;return"string"===typeof FU&&ZU(RU,FU,["bound "])?"b":"p"}catch{return"p"}}(UU,FU)}${tU}.${function(UU){const{written:uU}=ZU(XU,HU,[UU,mU]);let FU=2166136261;for(let tU=0;tU<uU;tU++)FU=(FU^mU[tU])>>>0,FU=FU+(FU<<1)+(FU<<4)+(FU<<7)+(FU<<8)+(FU<<24)>>>0;return ZU(fU,FU,[36])}(FU)}`;
-      return ZU(OU, VU, [UU, aU]), aU
+    function FI() {
+      const II = CI();
+      return LI = eI, II
     }
 
-    function Uu(UU) {
-      const uU = ZU(MU, YU, [UU]);
-      return null === uU ? UU : uU[1]
+    function iI(II) {
+      LI = II >= 3 ? ZI : eI, nI = II % 3
     }
-    var uu = FU(2873);
-    const Fu = Function.prototype.toString,
-      tu = Object.getOwnPropertyDescriptor,
-      au = RegExp.prototype.exec,
-      gu = Object.prototype.hasOwnProperty,
-      pu = Set.prototype.has,
-      nu = WeakMap.prototype.get,
-      Nu = WeakMap.prototype.set,
-      du = Reflect.get,
-      Au = Object.getPrototypeOf,
-      ou = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const mI = Function.prototype.toString,
+      VI = Object.getOwnPropertyDescriptor,
+      DI = Object.prototype.hasOwnProperty,
+      BI = RegExp.prototype.exec,
+      tI = TextEncoder.prototype.encodeInto,
+      fI = String.prototype.startsWith,
+      YI = Number.prototype.toString,
+      UI = WeakMap.prototype.get,
+      GI = WeakMap.prototype.set,
+      uI = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      NI = new TextEncoder,
+      aI = new Uint8Array(1024),
+      oI = 9999999,
+      PI = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      yI = new WeakMap;
 
-    function Wu(UU, uU, FU) {
+    function hI(II) {
+      if ("function" !== typeof II) return "#a0.0";
+      const RI = LI(UI, yI, [II]);
+      if (void 0 !== RI) return RI;
+      const sI = LI(mI, II, []),
+        WI = sI.length > oI ? oI : sI.length,
+        QI = `#${function(II,RI){const sI=LI(BI,uI,[RI]);if(null===sI)return"s";const WI=sI[1];if("ProxyObject"===WI)return"p";if(""!==WI)return LI(fI,WI,["bound "])?"b":"n";try{const RI=VI(II,"name"),sI=void 0!==RI&&LI(DI,RI,["value"])?RI.value:void 0;return"string"===typeof sI&&LI(fI,sI,["bound "])?"b":"p"}catch{return"p"}}(II,sI)}${WI}.${function(II){const{written:RI}=LI(tI,NI,[II,aI]);let sI=2166136261;for(let WI=0;WI<RI;WI++)sI=(sI^aI[WI])>>>0,sI=sI+(sI<<1)+(sI<<4)+(sI<<7)+(sI<<8)+(sI<<24)>>>0;return LI(YI,sI,[36])}(sI)}`;
+      return LI(GI, yI, [II, QI]), QI
+    }
+
+    function IR(II) {
+      const RI = LI(BI, PI, [II]);
+      return null === RI ? II : RI[1]
+    }
+    var RR = sI(2882);
+    const sR = Function.prototype.toString,
+      WR = Object.getOwnPropertyDescriptor,
+      QR = RegExp.prototype.exec,
+      TR = Object.prototype.hasOwnProperty,
+      eR = Set.prototype.has,
+      gR = WeakMap.prototype.get,
+      MR = WeakMap.prototype.set,
+      OR = Reflect.get,
+      lR = Object.getPrototypeOf,
+      AR = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function cR(II, RI, sI) {
       return {
-        code: UU,
-        holder: uU,
-        key: FU,
+        code: II,
+        holder: RI,
+        key: sI,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${FU}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${sI}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function Ku() {
-      return ou
+    function zR() {
+      return AR
     }
-    const xu = ou?.Instance.prototype,
-      Lu = ou?.Memory.prototype;
+    const JR = AR?.Instance.prototype,
+      qR = AR?.Memory.prototype;
 
-    function eu() {
-      return Lu
+    function XR() {
+      return qR
     }
-    let bu, qu;
+    let wR, ER;
     try {
-      const UU = globalThis.crypto,
-        uU = UU?.subtle;
-      bu = UU ? Au(UU) : void 0, qu = uU ? Au(uU) : void 0
+      const II = globalThis.crypto,
+        RI = II?.subtle;
+      wR = II ? lR(II) : void 0, ER = RI ? lR(RI) : void 0
     } catch {}
 
-    function Cu(UU, uU) {
-      for (let FU = UU; void 0 !== FU && null !== FU; FU = Au(FU)) {
-        const UU = tu(FU, uU);
-        if (UU) return UU
+    function kR(II, RI) {
+      for (let sI = II; void 0 !== sI && null !== sI; sI = lR(sI)) {
+        const II = WR(sI, RI);
+        if (II) return II
       }
     }
-    const vu = [Wu("in", Ku, "instantiate", {
+    const bR = [cR("in", zR, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), Wu("is", Ku, "instantiateStreaming", {
+    }), cR("is", zR, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Wu("co", Ku, "compile", {
+    }), cR("co", zR, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), Wu("cs", Ku, "compileStreaming", {
+    }), cR("cs", zR, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Wu("mo", Ku, "Module", {
+    }), cR("mo", zR, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Wu("it", Ku, "Instance", {
+    }), cR("it", zR, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Wu("me", Ku, "Memory", {
+    }), cR("me", zR, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Wu("ex", (function() {
-      return xu
+    }), cR("ex", (function() {
+      return JR
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), Wu("bu", eu, "buffer", {
+    }), cR("bu", XR, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), Wu("gr", eu, "grow", {
+    }), cR("gr", XR, "grow", {
       tier: "punished"
-    }), Wu("rc", (function() {
+    }), cR("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), Wu("cr", (function() {
+    }), "clone"), cR("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Wu("su", (function() {
-      return bu
+    }), cR("su", (function() {
+      return wR
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Wu("dg", (function() {
-      return qu
+    }), cR("dg", (function() {
+      return ER
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function iu(UU) {
-      let uU;
+    function xR(II) {
+      let RI;
       try {
-        const FU = du(globalThis, UU);
-        uU = "function" === typeof FU ? FU.prototype : void 0
+        const sI = OR(globalThis, II);
+        RI = "function" === typeof sI ? sI.prototype : void 0
       } catch {}
-      return () => uU
+      return () => RI
     }
 
-    function su(UU, uU, FU) {
-      return FU.map((FU => Wu(UU, uU, FU)))
+    function SR(II, RI, sI) {
+      return sI.map((sI => cR(II, RI, sI)))
     }
-    const Gu = Wu("rx", iu("HTMLCanvasElement"), "getContext"),
-      Pu = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      hu = {
-        webgpu: [...su("gd", iu("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...su("gq", iu("GPUQueue"), ["submit", "writeBuffer"]), ...su("ge", iu("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...su("gp", iu("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), Gu],
-        webgl: [...su("g2", iu("WebGL2RenderingContext"), [...Pu, "drawArraysInstanced", "drawElementsInstanced"]), Gu],
-        webgl1: [...su("g1", iu("WebGLRenderingContext"), Pu), Gu]
+    const HR = cR("rx", xR("HTMLCanvasElement"), "getContext"),
+      pR = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      vR = {
+        webgpu: [...SR("gd", xR("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...SR("gq", xR("GPUQueue"), ["submit", "writeBuffer"]), ...SR("ge", xR("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...SR("gp", xR("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), HR],
+        webgl: [...SR("g2", xR("WebGL2RenderingContext"), [...pR, "drawArraysInstanced", "drawElementsInstanced"]), HR],
+        webgl1: [...SR("g1", xR("WebGLRenderingContext"), pR), HR]
       };
-    let Eu = [];
-    const yu = new WeakMap;
+    let KR = [];
+    const rR = new WeakMap;
 
-    function cu(UU, uU) {
-      const FU = QU();
+    function dR(II, RI) {
+      const sI = FI();
       try {
-        ZU(Nu, yu, [UU, uU])
+        LI(MR, rR, [II, RI])
       } finally {
-        rU(FU)
+        iI(sI)
       }
     }
 
-    function zu(UU) {
+    function jR(II) {
       try {
-        const uU = nF(UU),
-          FU = ZU(nu, yu, [uU]);
-        return UF(FU, UU) ? Ju(UU, !0) : `${Ju(UU,!1)}${DU(FU??uU)}`
+        const RI = gs(II),
+          sI = LI(gR, rR, [RI]);
+        return Is(sI, II) ? nR(II, !0) : `${nR(II,!1)}${hI(sI??RI)}`
       } catch {
-        return `${Ju(UU,!1)}${DU(void 0)}`
+        return `${nR(II,!1)}${hI(void 0)}`
       }
     }
 
-    function Ju(UU, uU) {
+    function nR(II, RI) {
       let {
-        code: FU,
-        key: tU
-      } = UU;
-      return `wh:${FU}${uU?"-dbg":""}:${tU}`
+        code: sI,
+        key: WI
+      } = II;
+      return `wh:${sI}${RI?"-dbg":""}:${WI}`
     }
 
-    function Su(UU) {
-      return Object.values(hu).flatMap((uU => uU.map((uU => Ju(uU, UU)))))
+    function ZR(II) {
+      return Object.values(vR).flatMap((RI => RI.map((RI => nR(RI, II)))))
     }
-    const Zu = new Set(Su(!0)),
-      ju = new Set([...Su(!1), ...Zu]),
-      Qu = Ju(Gu, !1);
+    const LR = new Set(ZR(!0)),
+      CR = new Set([...ZR(!1), ...LR]),
+      FR = nR(HR, !1);
 
-    function ru(UU) {
-      Eu = hu[UU]
+    function iR(II) {
+      KR = vR[II]
     }
 
-    function Iu(UU) {
-      const uU = QU();
+    function mR(II) {
+      const RI = FI();
       try {
-        return ku(UU) || ku(Uu(UU))
+        return VR(II) || VR(IR(II))
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function ku(UU) {
-      return ZU(pu, ju, [UU])
+    function VR(II) {
+      return LI(eR, CR, [II])
     }
 
-    function Bu(UU) {
-      return new Set(vu.filter((uU => uU.tier === UU)).map((UU => `wh:${UU.code}`)))
+    function DR(II) {
+      return new Set(bR.filter((RI => RI.tier === II)).map((II => `wh:${II.code}`)))
     }
-    const Mu = Bu("punished"),
-      Xu = !1,
-      Ru = new Set(uu.e),
-      fu = Bu("weighted");
+    const BR = DR("punished"),
+      tR = !1,
+      fR = new Set(RR.d),
+      YR = DR("weighted");
 
-    function lu(UU) {
-      const uU = QU();
+    function UR(II) {
+      const RI = FI();
       try {
-        return Tu(Uu(UU))
+        return uR(IR(II))
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function Ou(UU) {
-      const uU = QU();
+    function GR(II) {
+      const RI = FI();
       try {
-        return Uu(UU)
+        return IR(II)
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function Tu(UU) {
-      return ZU(pu, fu, [UU])
+    function uR(II) {
+      return LI(eR, YR, [II])
     }
 
-    function Hu(UU) {
-      const uU = QU();
+    function NR(II) {
+      const RI = FI();
       try {
-        return mu(UU)
+        return aR(II)
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function mu(UU) {
-      return ZU(pu, Ru, [UU])
+    function aR(II) {
+      return LI(eR, fR, [II])
     }
 
-    function wu(UU) {
-      return "wb" === UU || ZU(pu, Mu, [UU])
+    function oR(II) {
+      return "wb" === II || LI(eR, BR, [II])
     }
 
-    function Yu(UU) {
-      const uU = QU();
+    function PR(II) {
+      const RI = FI();
       try {
-        return wu(UU) || mu(UU)
+        return oR(II) || aR(II)
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function Vu(UU) {
-      const uU = QU();
+    function yR(II) {
+      const RI = FI();
       try {
-        return "wb" === UU || Xu && wu(UU)
+        return "wb" === II || tR && oR(II)
       } finally {
-        rU(uU)
+        iI(RI)
       }
     }
 
-    function Du(UU, uU) {
+    function hR(II, RI) {
       let {
-        isGetter: FU
-      } = uU;
-      const tU = tu(UU, FU ? "get" : "value");
-      return void 0 === tU ? void 0 : tU.value
+        isGetter: sI
+      } = RI;
+      const WI = WR(II, sI ? "get" : "value");
+      return void 0 === WI ? void 0 : WI.value
     }
 
-    function UF(UU, uU) {
+    function Is(II, RI) {
       let {
-        isConstructor: FU,
-        native: tU
-      } = uU;
-      return "function" === typeof UU && (!(!FU && ZU(gu, UU, ["prototype"])) && null !== ZU(au, tU, [ZU(Fu, UU, [])]))
+        isConstructor: sI,
+        native: WI
+      } = RI;
+      return "function" === typeof II && (!(!sI && LI(TR, II, ["prototype"])) && null !== LI(QR, WI, [LI(sR, II, [])]))
     }
 
-    function uF(UU, uU) {
-      return UF(UU, Wu("", (() => {}), uU, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function Rs(II, RI) {
+      return Is(II, cR("", (() => {}), RI, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let FF = null,
-      tF = !1;
+    let ss = null,
+      Ws = !1;
 
-    function aF() {
+    function Qs() {
       try {
-        return globalThis.WebAssembly === ou
+        return globalThis.WebAssembly === AR
       } catch {
         return !1
       }
     }
 
-    function gF(UU) {
+    function Ts(II) {
       try {
-        return function(UU) {
+        return function(II) {
           const {
-            holder: uU,
-            key: FU,
-            onNamespace: tU,
-            inSecureContext: aU
-          } = UU, gU = uU(), pU = Cu(gU, FU);
-          if (!pU) return !(aU && !0 === globalThis.isSecureContext);
-          const nU = Du(pU, UU);
-          if (!UF(nU, UU)) return !1;
-          if (tU) {
-            const uU = globalThis.WebAssembly;
-            if (uU !== gU && null !== uU && ("object" === typeof uU || "function" === typeof uU)) {
-              const tU = du(uU, FU);
-              return tU === nU || void 0 === tU || UF(tU, UU)
+            holder: RI,
+            key: sI,
+            onNamespace: WI,
+            inSecureContext: QI
+          } = II, TI = RI(), eI = kR(TI, sI);
+          if (!eI) return !(QI && !0 === globalThis.isSecureContext);
+          const gI = hR(eI, II);
+          if (!Is(gI, II)) return !1;
+          if (WI) {
+            const RI = globalThis.WebAssembly;
+            if (RI !== TI && null !== RI && ("object" === typeof RI || "function" === typeof RI)) {
+              const WI = OR(RI, sI);
+              return WI === gI || void 0 === WI || Is(WI, II)
             }
           }
           return !0
-        }(UU)
+        }(II)
       } catch {
         return !1
       }
     }
 
-    function pF(UU) {
-      const uU = `wh:${UU.code}`;
-      if ("punished" === UU.tier) return uU;
+    function es(II) {
+      const RI = `wh:${II.code}`;
+      if ("punished" === II.tier) return RI;
       try {
-        return `${uU}${DU(nF(UU))}`
+        return `${RI}${hI(gs(II))}`
       } catch {
-        return `${uU}${DU(void 0)}`
+        return `${RI}${hI(void 0)}`
       }
     }
 
-    function nF(UU) {
-      const uU = Cu(UU.holder(), UU.key),
-        FU = void 0 === uU ? void 0 : Du(uU, UU);
-      return UU.onNamespace && !aF() && UF(FU, UU) ? du(globalThis.WebAssembly, UU.key) : FU
+    function gs(II) {
+      const RI = kR(II.holder(), II.key),
+        sI = void 0 === RI ? void 0 : hR(RI, II);
+      return II.onNamespace && !Qs() && Is(sI, II) ? OR(globalThis.WebAssembly, II.key) : sI
     }
 
-    function NF(UU) {
-      if (wu(UU)) return 5;
-      const uU = Uu(UU);
-      return Tu(uU) ? 4 : mu(UU) ? 3 : ku(uU) ? function(UU) {
-        return ZU(pu, Zu, [UU])
-      }(uU) ? -1 : uU === Qu ? 0 : 1 : 2
+    function Ms(II) {
+      if (oR(II)) return 5;
+      const RI = IR(II);
+      return uR(RI) ? 4 : aR(II) ? 3 : VR(RI) ? function(II) {
+        return LI(eR, LR, [II])
+      }(RI) ? -1 : RI === FR ? 0 : 1 : 2
     }
 
-    function dF() {
-      const UU = function() {
-        const UU = jU();
-        return GU === qU || GU === CU ? (ZU = SU, JU = cU) : ZU = pU, UU
+    function Os() {
+      const II = function() {
+        const II = CI();
+        return HI === EI || HI === kI ? (LI = ZI, nI = dI) : LI = eI, II
       }();
       try {
-        if (null === FF || !wu(FF)) {
-          const UU = function() {
-            if (void 0 === ou) return null;
-            let UU = aF() ? null : "wh:wa";
-            const uU = uU => {
-              null !== uU && (null === UU || NF(uU) > NF(UU)) && (UU = uU)
+        if (null === ss || !oR(ss)) {
+          const II = function() {
+            if (void 0 === AR) return null;
+            let II = Qs() ? null : "wh:wa";
+            const RI = RI => {
+              null !== RI && (null === II || Ms(RI) > Ms(II)) && (II = RI)
             };
-            for (let FU = 0; FU < vu.length; FU++) {
-              const UU = vu[FU];
-              void 0 === UU || gF(UU) || uU(pF(UU))
+            for (let sI = 0; sI < bR.length; sI++) {
+              const II = bR[sI];
+              void 0 === II || Ts(II) || RI(es(II))
             }
-            uU((0, uu.k)());
-            for (let FU = 0; FU < Eu.length; FU++) {
-              const UU = Eu[FU];
-              void 0 === UU || gF(UU) || uU(zu(UU))
+            RI((0, RR.p)());
+            for (let sI = 0; sI < KR.length; sI++) {
+              const II = KR[sI];
+              void 0 === II || Ts(II) || RI(jR(II))
             }
-            return UU
+            return II
           }();
-          (null === FF || null !== UU && NF(UU) > NF(FF)) && (FF = UU)
+          (null === ss || null !== II && Ms(II) > Ms(ss)) && (ss = II)
         }
       } finally {
-        rU(UU)
+        iI(II)
       }
     }
 
-    function AF() {
-      tF = !0
+    function ls() {
+      Ws = !0
     }
 
-    function oF() {
-      if (tF) return "wb";
-      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && dF(), null !== FF) return FF;
-      if (void 0 === ou) return "wn:unsupported";
-      const UU = (0, tU.q)();
-      return null === UU ? null : `wn:${UU}`
+    function As() {
+      if (Ws) return "wb";
+      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && Os(), null !== ss) return ss;
+      if (void 0 === AR) return "wn:unsupported";
+      const II = (0, WI.m)();
+      return null === II ? null : `wn:${II}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

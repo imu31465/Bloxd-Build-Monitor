@@ -1,252 +1,252 @@
 export const id = 134;
 export const ids = [134, 135];
 export const modules = {
-  6609: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      f: () => gU
+  6645: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => eI,
+      g: () => TI
     });
-    var tU = FU(1437),
-      aU = FU(1849);
-    async function gU(UU, uU) {
+    var WI = sI(1475),
+      QI = sI(1895);
+    async function TI(II, RI) {
       try {
-        return await aU.e.getGame(UU, uU, !0)
-      } catch (FU) {
-        if ((0, aU.g)(FU)) throw FU;
-        return console.error("Failed to get game, asking again", FU), await aU.e.getGame(UU, uU, !0)
+        return await QI.c.getGame(II, RI, !0)
+      } catch (sI) {
+        if ((0, QI.d)(sI)) throw sI;
+        return console.error("Failed to get game, asking again", sI), await QI.c.getGame(II, RI, !0)
       }
     }
-    async function pU(UU) {
-      const uU = await fetch(`${tU.clientSideServerUrls.s3Url}/${UU}`, {
+    async function eI(II) {
+      const RI = await fetch(`${WI.clientSideServerUrls.s3Url}/${II}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === uU.status || 403 === uU.status) return null;
-      if (!uU.ok) throw new Error(`Failed to download the texture pack (${uU.status})`);
-      return await uU.json()
+      if (404 === RI.status || 403 === RI.status) return null;
+      if (!RI.ok) throw new Error(`Failed to download the texture pack (${RI.status})`);
+      return await RI.json()
     }
   },
-  11002: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU,
-      d: () => NU,
-      e: () => dU,
-      h: () => oU,
-      j: () => KU
+  10991: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => cI,
+      d: () => MI,
+      f: () => OI,
+      j: () => AI,
+      k: () => zI
     });
-    var tU = FU(177),
-      aU = FU(1492),
-      gU = FU(2201);
-    const pU = 5e3;
+    var WI = sI(197),
+      QI = sI(1517),
+      TI = sI(2246);
+    const eI = 5e3;
 
-    function nU(UU) {
-      return UU.code !== tU.i.REQUEST_TO_MATCHMAKING || !0 === UU.debugResult.oU ? null : void 0 !== UU.debugResult.error ? (0, gU.b)(UU.debugResult.error) ? "unreachable" : null : UU.message === tU.j ? "noServer" : null
+    function gI(II) {
+      return II.code !== WI.k.REQUEST_TO_MATCHMAKING || !0 === II.debugResult.AI ? null : void 0 !== II.debugResult.error ? (0, TI.e)(II.debugResult.error) ? "unreachable" : null : II.message === WI.n ? "noServer" : null
     }
 
-    function NU(UU, uU) {
-      return aU.e.errorWithCode(UU, tU.i.REQUEST_TO_MATCHMAKING, {
+    function MI(II, RI) {
+      return QI.b.errorWithCode(II, WI.k.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== uU && Number.isFinite(uU) ? {
-          retryAfterMs: uU
+        ...void 0 !== RI && Number.isFinite(RI) ? {
+          retryAfterMs: RI
         } : {}
       })
     }
 
-    function dU(UU) {
-      return aU.e.errorWithCode(String(UU), tU.i.REQUEST_TO_MATCHMAKING, {
-        error: UU,
+    function OI(II) {
+      return QI.b.errorWithCode(String(II), WI.k.REQUEST_TO_MATCHMAKING, {
+        error: II,
         severity: "medium"
       })
     }
-    const AU = new WeakSet;
+    const lI = new WeakSet;
 
-    function oU(UU) {
-      AU.add(UU)
+    function AI(II) {
+      lI.add(II)
     }
-    class WU {
-      constructor(UU, uU) {
-        this.joinSignal = UU, this.onWaiting = uU, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, AU.has(UU) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class cI {
+      constructor(II, RI) {
+        this.joinSignal = II, this.onWaiting = RI, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, lI.has(II) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const FU = function(UU, uU) {
-            let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const tU = Math.min(Math.max(UU * 2 ** uU, 2e3), 15e3);
-            return Math.round(tU * (.75 + .5 * FU()))
-          }(UU, null === uU ? this.restartWaits : this.transientWaits),
-          tU = performance.now();
-        let aU;
-        return null === uU ? (this.deadline ??= tU + 18e4, aU = this.deadline) : (this.transientDeadline ??= uU + 6e4, aU = this.transientDeadline), tU + FU > aU ? "over" : (null === uU ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(UU, uU) {
-            if (uU.aborted) return Promise.resolve(!1);
-            return new Promise((FU => {
-              const tU = () => {
-                  clearTimeout(aU), FU(!1)
+        const sI = function(II, RI) {
+            let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const WI = Math.min(Math.max(II * 2 ** RI, 2e3), 15e3);
+            return Math.round(WI * (.75 + .5 * sI()))
+          }(II, null === RI ? this.restartWaits : this.transientWaits),
+          WI = performance.now();
+        let QI;
+        return null === RI ? (this.deadline ??= WI + 18e4, QI = this.deadline) : (this.transientDeadline ??= RI + 6e4, QI = this.transientDeadline), WI + sI > QI ? "over" : (null === RI ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(II, RI) {
+            if (RI.aborted) return Promise.resolve(!1);
+            return new Promise((sI => {
+              const WI = () => {
+                  clearTimeout(QI), sI(!1)
                 },
-                aU = setTimeout((() => {
-                  uU.removeEventListener("abort", tU), FU(!0)
-                }), UU);
-              uU.addEventListener("abort", tU, {
+                QI = setTimeout((() => {
+                  RI.removeEventListener("abort", WI), sI(!0)
+                }), II);
+              RI.addEventListener("abort", WI, {
                 once: !0
               })
             }))
-          }(FU, this.joinSignal) ? "again" : "left")
+          }(sI, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function KU(UU, uU, FU) {
-      let tU = UU,
-        gU = !1;
+    async function zI(II, RI, sI) {
+      let WI = II,
+        TI = !1;
       for (;;) {
-        var NU;
-        if (!tU.result.isError()) return FU.placed(), tU;
-        const UU = tU.result.asError(),
+        var MI;
+        if (!WI.result.isError()) return sI.placed(), WI;
+        const II = WI.result.asError(),
           {
-            retryAfterMs: dU,
-            ...AU
-          } = UU.debugResult,
-          oU = void 0 === dU ? nU(UU) : null;
-        if (void 0 === dU && null === oU) return tU;
-        const WU = await FU.waitToAskAgain(null !== dU && void 0 !== dU ? dU : pU, null === oU ? null : null !== (NU = tU.askedAt) && void 0 !== NU ? NU : tU.at);
-        if ("left" === WU) return null;
-        if ("over" === WU) {
-          if (null !== oU && !gU) return tU;
+            retryAfterMs: OI,
+            ...lI
+          } = II.debugResult,
+          AI = void 0 === OI ? gI(II) : null;
+        if (void 0 === OI && null === AI) return WI;
+        const cI = await sI.waitToAskAgain(null !== OI && void 0 !== OI ? OI : eI, null === AI ? null : null !== (MI = WI.askedAt) && void 0 !== MI ? MI : WI.at);
+        if ("left" === cI) return null;
+        if ("over" === cI) {
+          if (null !== AI && !TI) return WI;
           return {
-            result: aU.e.errorWithCode(UU.message, UU.code, {
-              ...AU,
+            result: QI.b.errorWithCode(II.message, II.code, {
+              ...lI,
               serverWaitEnded: !0
             }),
-            at: tU.at,
-            askedAt: tU.askedAt
+            at: WI.at,
+            askedAt: WI.askedAt
           }
         }
-        gU ||= null !== oU, tU = await uU("unreachable" === oU)
+        TI ||= null !== AI, WI = await RI("unreachable" === AI)
       }
     }
   },
-  44686: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      gamePackSource: () => aU
+  44492: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      gamePackSource: () => QI
     });
-    var tU = FU(6609);
+    var WI = sI(6645);
 
-    function aU(UU) {
+    function QI(II) {
       return {
-        packKey: async uU => (await (0, tU.f)(UU, uU)).customTexturePackKey,
-        fetchPack: tU.c
+        packKey: async RI => (await (0, WI.g)(II, RI)).customTexturePackKey,
+        fetchPack: WI.d
       }
     }
   },
-  57649: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      fetchGuestContext: () => xU,
-      guestJoinTarget: () => iU,
-      guestJoinWithPack: () => eU,
-      guestPackForGame: () => LU,
-      invalidateGuestTrafficCode: () => vU
+  57461: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      fetchGuestContext: () => JI,
+      guestJoinTarget: () => xI,
+      guestJoinWithPack: () => XI,
+      guestPackForGame: () => qI,
+      invalidateGuestTrafficCode: () => bI
     });
-    var tU = FU(1492),
-      aU = FU(1437),
-      gU = FU(1849),
-      pU = FU(101),
-      nU = FU(39786),
-      NU = FU(11002),
-      dU = FU(1345),
-      AU = FU(39312),
-      oU = FU(44686),
-      WU = FU(44522);
+    var WI = sI(1517),
+      QI = sI(1475),
+      TI = sI(1895),
+      eI = sI(117),
+      gI = sI(39593),
+      MI = sI(10991),
+      OI = sI(1394),
+      lI = sI(39186),
+      AI = sI(44492),
+      cI = sI(44321);
 
-    function KU() {
-      if (pU.featureFlags.useTurnstile) throw new AU.TurnstilePageError
+    function zI() {
+      if (eI.featureFlags.useTurnstile) throw new lI.TurnstilePageError
     }
 
-    function xU() {
-      return (0, dU.fetchAnonymousUserContext)(!0, {
+    function JI() {
+      return (0, OI.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
-      }).catch((UU => (console.warn("the guest context didn't load", UU), null)))
+      }).catch((II => (console.warn("the guest context didn't load", II), null)))
     }
-    async function LU(UU, uU, FU, tU) {
+    async function qI(II, RI, sI, WI) {
       try {
-        const aU = await FU;
-        if (null === aU) return void console.warn(`the texture pack step for ${UU} has no guest context: the pack in play stays`);
-        await uU.packForGame(UU, (0, oU.gamePackSource)(aU), tU)
-      } catch (aU) {
-        console.warn(`the texture pack step for ${UU} failed: the pack in play stays`, aU)
+        const QI = await sI;
+        if (null === QI) return void console.warn(`the texture pack step for ${II} has no guest context: the pack in play stays`);
+        await RI.packForGame(II, (0, AI.gamePackSource)(QI), WI)
+      } catch (QI) {
+        console.warn(`the texture pack step for ${II} failed: the pack in play stays`, QI)
       }
     }
-    async function eU(UU, uU, FU, tU) {
-      KU();
-      const aU = xU();
-      return await FU(((uU, FU) => LU(UU, uU, aU, FU))), iU(UU, uU, tU(), await aU)
+    async function XI(II, RI, sI, WI) {
+      zI();
+      const QI = JI();
+      return await sI(((RI, sI) => qI(II, RI, QI, sI))), xI(II, RI, WI(), await QI)
     }
-    let bU = null,
-      qU = null;
-    async function CU() {
-      if ((null === bU || bU.hasExpired()) && (qU ??= (0, dU.fetchAnonymousUserContext)(!0, {
+    let wI = null,
+      EI = null;
+    async function kI() {
+      if ((null === wI || wI.hasExpired()) && (EI ??= (0, OI.fetchAnonymousUserContext)(!0, {
           canPrompt: !1
-        }).then((UU => {
-          bU = UU
+        }).then((II => {
+          wI = II
         })).finally((() => {
-          qU = null
-        })), await qU), null === bU) throw new Error("no guest context to post as");
-      return bU.getMetricsCookies()
+          EI = null
+        })), await EI), null === wI) throw new Error("no guest context to post as");
+      return wI.getMetricsCookies()
     }
-    async function vU() {
-      var UU;
-      await (null === (UU = bU) || void 0 === UU ? void 0 : UU.invalidateTrafficCode())
+    async function bI() {
+      var II;
+      await (null === (II = wI) || void 0 === II ? void 0 : II.invalidateTrafficCode())
     }
-    async function iU(UU, uU, FU) {
-      let pU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      KU();
-      const AU = null !== pU && void 0 !== pU ? pU : await (0, dU.fetchAnonymousUserContext)(!0, {
+    async function xI(II, RI, sI) {
+      let eI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      zI();
+      const lI = null !== eI && void 0 !== eI ? eI : await (0, OI.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
       });
-      if (bU = AU, AU.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const oU = await async function(UU, uU, FU) {
-        const aU = async aU => {
-          const pU = performance.now();
-          let dU;
+      if (wI = lI, lI.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const AI = await async function(II, RI, sI) {
+        const QI = async QI => {
+          const eI = performance.now();
+          let OI;
           try {
-            const pU = await gU.e.matchmakePlayer(UU, uU, FU, (0, nU.b)(), aU);
-            dU = "gameServerHost" in pU ? tU.e.value(pU) : (0, NU.d)(pU.failReason)
-          } catch (oU) {
-            dU = (0, NU.e)(oU)
+            const eI = await TI.c.matchmakePlayer(II, RI, sI, (0, gI.e)(), QI);
+            OI = "gameServerHost" in eI ? WI.b.value(eI) : (0, MI.d)(eI.failReason)
+          } catch (AI) {
+            OI = (0, MI.f)(AI)
           }
           return {
-            result: dU,
+            result: OI,
             at: performance.now(),
-            askedAt: pU
+            askedAt: eI
           }
-        }, pU = new NU.b((new AbortController).signal, (() => {})), dU = await (0, NU.j)(await aU(!1), aU, pU);
-        if (!dU.result.isError()) return dU.result.getValue();
-        const AU = dU.result.asError(),
+        }, eI = new MI.c((new AbortController).signal, (() => {})), OI = await (0, MI.k)(await QI(!1), QI, eI);
+        if (!OI.result.isError()) return OI.result.getValue();
+        const lI = OI.result.asError(),
           {
-            error: oU
-          } = AU.debugResult;
-        if (oU instanceof Error) throw oU;
-        if (void 0 !== oU) throw new Error(AU.message);
-        throw new Error(`matchmaking refused: ${AU.message}`)
-      }(AU, uU, UU), xU = performance.now(), LU = aU.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(oU.gameServerHost);
-      if (LU.isError()) throw new Error(`no socket URL for ${oU.gameServerHost}: ${LU.asError().message}`);
-      const eU = {
-        endpoint: LU.getValue(),
-        gameNameWithVariation: oU.gameNameWithVariation,
-        lobbyName: oU.lobbyName
+            error: AI
+          } = lI.debugResult;
+        if (AI instanceof Error) throw AI;
+        if (void 0 !== AI) throw new Error(lI.message);
+        throw new Error(`matchmaking refused: ${lI.message}`)
+      }(lI, RI, II), JI = performance.now(), qI = QI.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(AI.gameServerHost);
+      if (qI.isError()) throw new Error(`no socket URL for ${AI.gameServerHost}: ${qI.asError().message}`);
+      const XI = {
+        endpoint: qI.getValue(),
+        gameNameWithVariation: AI.gameNameWithVariation,
+        lobbyName: AI.lobbyName
       };
       return {
         target: {
-          ...await (0, WU.f)(AU, eU, FU, !1),
-          postCookies: CU
+          ...await (0, cI.h)(lI, XI, sI, !1),
+          postCookies: kI
         },
-        matchedAt: xU,
-        freshMs: WU.b
+        matchedAt: JI,
+        freshMs: cI.d
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

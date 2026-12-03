@@ -1,27 +1,27 @@
 export const id = 712;
 export const ids = [712];
 export const modules = {
-  67424: (UU, uU, FU) => {
-    function tU(UU, uU, FU, tU, aU, gU, pU) {
-      const nU = uU,
-        NU = tU,
-        dU = FU;
-      UU[dU + 0] = nU[NU + 0], UU[dU + 1] = nU[NU + 1], UU[dU + 2] = nU[NU + 2], UU[dU + 3] = nU[NU + 3], UU[dU + 4] = nU[NU + 4], UU[dU + 5] = nU[NU + 5], UU[dU + 6] = nU[NU + 6], UU[dU + 7] = nU[NU + 7], UU[dU + 8] = nU[NU + 8], UU[dU + 9] = nU[NU + 9], UU[dU + 10] = nU[NU + 10], UU[dU + 11] = nU[NU + 11], UU[dU + 12] = nU[NU + 12] - aU, UU[dU + 13] = nU[NU + 13] - gU, UU[dU + 14] = nU[NU + 14] - pU, UU[dU + 15] = nU[NU + 15]
+  67182: (II, RI, sI) => {
+    function WI(II, RI, sI, WI, QI, TI, eI) {
+      const gI = RI,
+        MI = WI,
+        OI = sI;
+      II[OI + 0] = gI[MI + 0], II[OI + 1] = gI[MI + 1], II[OI + 2] = gI[MI + 2], II[OI + 3] = gI[MI + 3], II[OI + 4] = gI[MI + 4], II[OI + 5] = gI[MI + 5], II[OI + 6] = gI[MI + 6], II[OI + 7] = gI[MI + 7], II[OI + 8] = gI[MI + 8], II[OI + 9] = gI[MI + 9], II[OI + 10] = gI[MI + 10], II[OI + 11] = gI[MI + 11], II[OI + 12] = gI[MI + 12] - QI, II[OI + 13] = gI[MI + 13] - TI, II[OI + 14] = gI[MI + 14] - eI, II[OI + 15] = gI[MI + 15]
     }
 
-    function aU(UU) {
-      return (uU, FU, aU, gU) => {
-        const pU = UU.camera;
-        if (!pU) return void tU(uU, FU, aU, gU, 0, 0, 0);
-        const nU = pU.worldMatrix;
-        tU(uU, FU, aU, gU, nU[12], nU[13], nU[14])
+    function QI(II) {
+      return (RI, sI, QI, TI) => {
+        const eI = II.camera;
+        if (!eI) return void WI(RI, sI, QI, TI, 0, 0, 0);
+        const gI = eI.worldMatrix;
+        WI(RI, sI, QI, TI, gI[12], gI[13], gI[14])
       }
     }
-    FU.r(uU), FU.d(uU, {
-      makePackMeshWorld: () => aU,
-      packMat4IntoF32WithOffset: () => tU
+    sI.r(RI), sI.d(RI, {
+      makePackMeshWorld: () => QI,
+      packMat4IntoF32WithOffset: () => WI
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

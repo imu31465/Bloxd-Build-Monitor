@@ -1,45 +1,45 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  6609: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      f: () => gU
+  6645: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => eI,
+      g: () => TI
     });
-    var tU = FU(1437),
-      aU = FU(1849);
-    async function gU(UU, uU) {
+    var WI = sI(1475),
+      QI = sI(1895);
+    async function TI(II, RI) {
       try {
-        return await aU.e.getGame(UU, uU, !0)
-      } catch (FU) {
-        if ((0, aU.g)(FU)) throw FU;
-        return console.error("Failed to get game, asking again", FU), await aU.e.getGame(UU, uU, !0)
+        return await QI.c.getGame(II, RI, !0)
+      } catch (sI) {
+        if ((0, QI.d)(sI)) throw sI;
+        return console.error("Failed to get game, asking again", sI), await QI.c.getGame(II, RI, !0)
       }
     }
-    async function pU(UU) {
-      const uU = await fetch(`${tU.clientSideServerUrls.s3Url}/${UU}`, {
+    async function eI(II) {
+      const RI = await fetch(`${WI.clientSideServerUrls.s3Url}/${II}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === uU.status || 403 === uU.status) return null;
-      if (!uU.ok) throw new Error(`Failed to download the texture pack (${uU.status})`);
-      return await uU.json()
+      if (404 === RI.status || 403 === RI.status) return null;
+      if (!RI.ok) throw new Error(`Failed to download the texture pack (${RI.status})`);
+      return await RI.json()
     }
   },
-  44686: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      gamePackSource: () => aU
+  44492: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      gamePackSource: () => QI
     });
-    var tU = FU(6609);
+    var WI = sI(6645);
 
-    function aU(UU) {
+    function QI(II) {
       return {
-        packKey: async uU => (await (0, tU.f)(UU, uU)).customTexturePackKey,
-        fetchPack: tU.c
+        packKey: async RI => (await (0, WI.g)(II, RI)).customTexturePackKey,
+        fetchPack: WI.d
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

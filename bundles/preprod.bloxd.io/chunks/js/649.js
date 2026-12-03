@@ -1,29 +1,29 @@
 export const id = 649;
 export const ids = [649];
 export const modules = {
-  56333: UU => {
-    function uU(UU) {
-      var uU = new Error("Cannot find module '" + UU + "'");
-      throw uU.code = "MODULE_NOT_FOUND", uU
+  56137: II => {
+    function RI(II) {
+      var RI = new Error("Cannot find module '" + II + "'");
+      throw RI.code = "MODULE_NOT_FOUND", RI
     }
-    uU.keys = () => [], uU.resolve = uU, uU.id = 56333, UU.exports = uU
+    RI.keys = () => [], RI.resolve = RI, RI.id = 56137, II.exports = RI
   },
-  56393: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU,
-      g: () => aU
+  56198: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI,
+      g: () => QI
     });
-    const tU = "Sends one question to the AI",
-      aU = {
-        title: tU,
+    const WI = "Sends one question to the AI",
+      QI = {
+        title: WI,
         "data-asks-ai": !0
       }
   },
-  56307: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  56119: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI
     });
-    const tU = String.raw`
+    const WI = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -1827,7 +1827,7 @@ despawnVehicle(vehicleId: EntityId): void
  */
 addFollowingEntityToPlayer(playerId: EntityId, eId: EntityId, offset?: number[], followsPlayerRotation?: boolean): void
 /**
- * Remove following entity from an entity
+ * Remove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item
  * @param playerId
  * @param entityEId
  */
@@ -4311,21 +4311,21 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  56376: UU => {
-    function uU(UU) {
-      var uU = new Error("Cannot find module '" + UU + "'");
-      throw uU.code = "MODULE_NOT_FOUND", uU
+  56179: II => {
+    function RI(II) {
+      var RI = new Error("Cannot find module '" + II + "'");
+      throw RI.code = "MODULE_NOT_FOUND", RI
     }
-    uU.keys = () => [], uU.resolve = uU, uU.id = 56376, UU.exports = uU
+    RI.keys = () => [], RI.resolve = RI, RI.id = 56179, II.exports = RI
   },
-  56325: () => {},
-  56365: () => {},
-  56351: () => {},
-  56381: () => {},
-  56363: () => {},
-  56358: () => {},
-  56346: () => {},
-  56368: () => {}
+  56132: () => {},
+  56170: () => {},
+  56155: () => {},
+  56187: () => {},
+  56163: () => {},
+  56161: () => {},
+  56149: () => {},
+  56175: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

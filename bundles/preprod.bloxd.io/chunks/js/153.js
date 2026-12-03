@@ -1,115 +1,115 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  36523: (UU, uU, FU) => {
-    FU.d(uU, {
-      startHarnessShaderPack: () => oU
+  36376: (II, RI, sI) => {
+    sI.d(RI, {
+      startHarnessShaderPack: () => AI
     });
-    var tU = FU(8242),
-      aU = FU(4605),
-      gU = FU(8310),
-      pU = FU(8287),
-      nU = FU(4600),
-      NU = FU(4578),
-      dU = FU(4628),
-      AU = FU(8314);
-    async function oU(UU, uU) {
+    var WI = sI(8325),
+      QI = sI(4532),
+      TI = sI(8410),
+      eI = sI(8387),
+      gI = sI(4527),
+      MI = sI(4503),
+      OI = sI(4561),
+      lI = sI(8413);
+    async function AI(II, RI) {
       const {
-        stored: FU,
-        info: oU
-      } = await async function(UU, uU) {
-        const FU = await async function(UU) {
-          const uU = await fetch(UU);
-          if (!uU.ok) throw new Error(`Couldn't fetch the shader pack at ${UU}: HTTP ${uU.status}`);
-          const FU = await uU.json();
-          if (!(0, tU.l)(FU)) throw new Error(`The shader pack at ${UU} isn't a shader pack listing source`);
-          return FU
-        }(UU);
-        if (!(0, nU.i)(FU.apiVersion)) throw new Error(`The pack is for shader pack API version ${FU.apiVersion}; this build runs version ${nU.d}`);
-        const NU = {
+        stored: sI,
+        info: AI
+      } = await async function(II, RI) {
+        const sI = await async function(II) {
+          const RI = await fetch(II);
+          if (!RI.ok) throw new Error(`Couldn't fetch the shader pack at ${II}: HTTP ${RI.status}`);
+          const sI = await RI.json();
+          if (!(0, WI.m)(sI)) throw new Error(`The shader pack at ${II} isn't a shader pack listing source`);
+          return sI
+        }(II);
+        if (!(0, gI.g)(sI.apiVersion)) throw new Error(`The pack is for shader pack API version ${sI.apiVersion}; this build runs version ${gI.b}`);
+        const MI = {
             manifest: {
-              apiVersion: FU.apiVersion,
-              name: FU.name,
-              author: FU.author,
+              apiVersion: sI.apiVersion,
+              name: sI.name,
+              author: sI.author,
               description: null,
-              keepCircleShadows: !0 === FU.keepCircleShadows
+              keepCircleShadows: !0 === sI.keepCircleShadows
             },
-            files: FU.files,
+            files: sI.files,
             validation: null
           },
-          oU = {
-            url: UU,
-            name: FU.name,
+          AI = {
+            url: II,
+            name: sI.name,
             features: [],
             errors: [],
             runsInMode: !1
           },
-          WU = (0, aU.p)(FU.files);
-        if ("string" === typeof WU) return oU.errors = [{
+          cI = (0, QI.u)(sI.files);
+        if ("string" === typeof cI) return AI.errors = [{
           file: null,
           line: 0,
-          message: WU
+          message: cI
         }], {
-          stored: NU,
-          info: oU
+          stored: MI,
+          info: AI
         };
-        const KU = await (0, pU.loadPageShaderPackCompiler)();
-        if (!KU) throw new Error("The shader pack compiler couldn't load");
-        const xU = await (0, AU.g)(KU, WU, !1);
-        if (!xU) throw new Error("No WebGPU device could validate the shader pack");
-        if (oU.errors = [...xU.errors], xU.ok) {
-          const UU = KU.Jm(WU, (0, dU.shaderPackTextures)());
-          oU.features = (0, aU.n)(UU), oU.runsInMode = (0, gU.q)(UU.variants, uU)
+        const zI = await (0, eI.loadPageShaderPackCompiler)();
+        if (!zI) throw new Error("The shader pack compiler couldn't load");
+        const JI = await (0, lI.i)(zI, cI, !1);
+        if (!JI) throw new Error("No WebGPU device could validate the shader pack");
+        if (AI.errors = [...JI.errors], JI.ok) {
+          const II = zI.bY(cI, (0, OI.shaderPackTextures)());
+          AI.features = (0, QI.r)(II), AI.runsInMode = (0, TI.q)(II.variants, RI)
         }
         return {
           stored: {
-            ...NU,
-            validation: xU
+            ...MI,
+            validation: JI
           },
-          info: oU
+          info: AI
         }
-      }(UU, uU), [WU] = oU.errors;
-      if (WU) {
-        const UU = null === WU.file ? "" : `${WU.file}:${WU.line}: `,
-          uU = oU.errors.length > 1 ? ` (${oU.errors.length-1} more)` : "";
+      }(II, RI), [cI] = AI.errors;
+      if (cI) {
+        const II = null === cI.file ? "" : `${cI.file}:${cI.line}: `,
+          RI = AI.errors.length > 1 ? ` (${AI.errors.length-1} more)` : "";
         return {
-          info: oU,
-          problem: `The shader pack doesn't compile: ${UU}${WU.message}${uU}`
+          info: AI,
+          problem: `The shader pack doesn't compile: ${II}${cI.message}${RI}`
         }
       }
-      return oU.runsInMode ? ((0, NU.setHarnessUrlShaderPack)(FU, uU), {
-        info: oU,
+      return AI.runsInMode ? ((0, MI.setHarnessUrlShaderPack)(sI, RI), {
+        info: AI,
         problem: null
       }) : {
-        info: oU,
-        problem: `The shader pack runs nothing in ${uU} mode`
+        info: AI,
+        problem: `The shader pack runs nothing in ${RI} mode`
       }
     }
   },
-  8242: (UU, uU, FU) => {
-    FU.d(uU, {
-      C: () => gU,
-      D: () => nU,
-      E: () => pU,
-      F: () => tU,
-      J: () => WU,
-      L: () => AU,
-      O: () => iU,
-      R: () => oU,
-      S: () => dU,
-      e: () => LU,
-      h: () => bU,
-      k: () => eU,
-      l: () => KU,
-      o: () => vU,
-      q: () => xU,
-      s: () => GU,
-      v: () => NU,
-      y: () => aU,
-      z: () => sU
+  8325: (II, RI, sI) => {
+    sI.d(RI, {
+      A: () => SI,
+      C: () => TI,
+      D: () => gI,
+      G: () => eI,
+      J: () => WI,
+      L: () => cI,
+      O: () => lI,
+      Q: () => xI,
+      S: () => AI,
+      W: () => OI,
+      c: () => qI,
+      g: () => wI,
+      i: () => XI,
+      m: () => zI,
+      o: () => bI,
+      r: () => JI,
+      v: () => HI,
+      x: () => MI,
+      y: () => QI
     });
-    const tU = ["forest", "desert", "water", "night", "cave"];
-    const aU = {
+    const WI = ["forest", "desert", "water", "night", "cave"];
+    const QI = {
         full: {
           width: 3840,
           height: 2160
@@ -123,59 +123,59 @@ export const modules = {
           height: 360
         }
       },
-      gU = ["popular", "updated", "newest"],
-      pU = 3,
-      nU = 32,
-      NU = 300;
+      TI = ["popular", "updated", "newest"],
+      eI = 3,
+      gI = 32,
+      MI = 300;
 
-    function dU(UU, uU) {
-      return UU.slice(0, uU).replace(/[\uD800-\uDBFF]$/, "")
+    function OI(II, RI) {
+      return II.slice(0, RI).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const AU = 64,
-      oU = 512,
-      WU = 18e5;
+    const lI = 64,
+      AI = 512,
+      cI = 18e5;
 
-    function KU(UU) {
-      const uU = UU,
-        FU = null === uU || void 0 === uU ? void 0 : uU.files;
-      return "number" === typeof(null === uU || void 0 === uU ? void 0 : uU.apiVersion) && "string" === typeof uU.name && (null === uU.author || "string" === typeof uU.author) && (void 0 === uU.keepCircleShadows || "boolean" === typeof uU.keepCircleShadows) && "object" === typeof FU && null !== FU && Object.values(FU).every((UU => "string" === typeof UU))
+    function zI(II) {
+      const RI = II,
+        sI = null === RI || void 0 === RI ? void 0 : RI.files;
+      return "number" === typeof(null === RI || void 0 === RI ? void 0 : RI.apiVersion) && "string" === typeof RI.name && (null === RI.author || "string" === typeof RI.author) && (void 0 === RI.keepCircleShadows || "boolean" === typeof RI.keepCircleShadows) && "object" === typeof sI && null !== sI && Object.values(sI).every((II => "string" === typeof II))
     }
 
-    function xU(UU, uU) {
+    function JI(II, RI) {
       return {
-        apiVersion: uU.apiVersion,
-        name: UU.name,
-        author: UU.ownerName,
-        description: UU.description || null,
-        keepCircleShadows: !0 === uU.keepCircleShadows
+        apiVersion: RI.apiVersion,
+        name: II.name,
+        author: II.ownerName,
+        description: II.description || null,
+        keepCircleShadows: !0 === RI.keepCircleShadows
       }
     }
-    const LU = "Bloxdhub",
-      eU = "https://bloxdhub.com/shaders";
+    const qI = "Bloxdhub",
+      XI = "https://bloxdhub.com/shaders";
 
-    function bU(UU) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    function wI(II) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(II)}`
     }
-    const qU = "Screenshot generation failed.",
-      CU = "Its screenshots couldn't be generated:";
+    const EI = "Screenshot generation failed.",
+      kI = "Its screenshots couldn't be generated:";
 
-    function vU(UU) {
-      var uU;
-      return UU === qU || null !== (uU = null === UU || void 0 === UU ? void 0 : UU.startsWith(CU)) && void 0 !== uU && uU
-    }
-
-    function iU(UU, uU) {
-      return `shaderPacks/${UU}/${uU}.json`
+    function bI(II) {
+      var RI;
+      return II === EI || null !== (RI = null === II || void 0 === II ? void 0 : II.startsWith(kI)) && void 0 !== RI && RI
     }
 
-    function sU(UU, uU, FU, tU) {
-      return null === uU.renderId ? GU(UU, uU.baselineVersion, FU, tU) : `${UU}/${function(UU,uU,FU,tU){return`shaderPacks/${UU}/${uU}/${FU}-${tU}.webp`}(uU.packId,uU.renderId,FU,tU)}`
+    function xI(II, RI) {
+      return `shaderPacks/${II}/${RI}.json`
     }
 
-    function GU(UU, uU, FU, tU) {
-      return `${UU}/${function(UU,uU,FU){return`shaderPacks/baseline/${UU}/${uU}-${FU}.webp`}(uU,FU,tU)}`
+    function SI(II, RI, sI, WI) {
+      return null === RI.renderId ? HI(II, RI.baselineVersion, sI, WI) : `${II}/${function(II,RI,sI,WI){return`shaderPacks/${II}/${RI}/${sI}-${WI}.webp`}(RI.packId,RI.renderId,sI,WI)}`
+    }
+
+    function HI(II, RI, sI, WI) {
+      return `${II}/${function(II,RI,sI){return`shaderPacks/baseline/${II}/${RI}-${sI}.webp`}(RI,sI,WI)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,25 +1,25 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  6327: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      f: () => NU,
-      i: () => WU,
-      k: () => pU,
-      n: () => KU,
-      o: () => xU
+  6324: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => gI,
+      f: () => MI,
+      j: () => cI,
+      l: () => eI,
+      p: () => zI,
+      r: () => JI
     });
-    var tU = FU(1646),
-      aU = FU(6330);
-    const gU = "skyblock_hub";
+    var WI = sI(1686),
+      QI = sI(6326);
+    const TI = "skyblock_hub";
 
-    function pU() {
-      var UU;
-      const uU = (0, tU.c)();
-      return uU.gameNameWithVariation !== gU || null === uU.websocketUrl ? null : `${uU.websocketUrl} ${null!==(UU=uU.lobbyName)&&void 0!==UU?UU:""}`
+    function eI() {
+      var II;
+      const RI = (0, WI.b)();
+      return RI.gameNameWithVariation !== TI || null === RI.websocketUrl ? null : `${RI.websocketUrl} ${null!==(II=RI.lobbyName)&&void 0!==II?II:""}`
     }
-    const nU = new Map([
+    const gI = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      NU = "other",
-      dU = new Map;
-    let AU = null,
-      oU = new Map;
+      MI = "other",
+      OI = new Map;
+    let lI = null,
+      AI = new Map;
 
-    function WU() {
-      dU.clear(), AU = null
+    function cI() {
+      OI.clear(), lI = null
     }
 
-    function KU(UU, uU, FU, tU) {
-      var gU, WU;
-      const KU = pU();
-      if (null === KU) return;
-      KU !== AU && (dU.clear(), AU = KU);
-      const xU = (0, aU.f)(UU, {}),
-        LU = "string" === typeof xU.opts ? xU.opts : null,
-        eU = "string" === typeof xU.top ? xU.top : null,
-        bU = JSON.stringify(null !== (gU = xU.around) && void 0 !== gU ? gU : null),
-        qU = function(UU) {
-          var uU;
-          const FU = null === (uU = (0, aU.f)(UU, null)) || void 0 === uU ? void 0 : uU.leaderboard;
-          return "string" === typeof FU ? FU : ""
-        }(LU),
-        CU = null !== (WU = nU.get(qU)) && void 0 !== WU ? WU : NU;
-      let vU = oU.get(CU);
-      void 0 === vU && (vU = {
+    function zI(II, RI, sI, WI) {
+      var TI, cI;
+      const zI = eI();
+      if (null === zI) return;
+      zI !== lI && (OI.clear(), lI = zI);
+      const JI = (0, QI.l)(II, {}),
+        qI = "string" === typeof JI.opts ? JI.opts : null,
+        XI = "string" === typeof JI.top ? JI.top : null,
+        wI = JSON.stringify(null !== (TI = JI.around) && void 0 !== TI ? TI : null),
+        EI = function(II) {
+          var RI;
+          const sI = null === (RI = (0, QI.l)(II, null)) || void 0 === RI ? void 0 : RI.leaderboard;
+          return "string" === typeof sI ? sI : ""
+        }(qI),
+        kI = null !== (cI = gI.get(EI)) && void 0 !== cI ? cI : MI;
+      let bI = AI.get(kI);
+      void 0 === bI && (bI = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,58 +61,58 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, oU.set(CU, vU)), vU.rasters++, vU.pixels += uU * FU, vU.ms += tU;
-      const iU = dU.get(qU);
-      void 0 === iU ? vU.first++ : iU.text === UU ? vU.same++ : iU.top !== eU ? vU.top++ : iU.around !== bU ? vU.around++ : vU.opts++, dU.set(qU, {
-        text: UU,
-        top: eU,
-        around: bU
+      }, AI.set(kI, bI)), bI.rasters++, bI.pixels += RI * sI, bI.ms += WI;
+      const xI = OI.get(EI);
+      void 0 === xI ? bI.first++ : xI.text === II ? bI.same++ : xI.top !== XI ? bI.top++ : xI.around !== wI ? bI.around++ : bI.opts++, OI.set(EI, {
+        text: II,
+        top: XI,
+        around: wI
       })
     }
 
-    function xU() {
-      const UU = oU;
-      return oU = new Map, UU
+    function JI() {
+      const II = AI;
+      return AI = new Map, II
     }
   },
-  39105: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  38970: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => WI
     });
-    const tU = {
+    const WI = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  39114: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => fU,
-      f: () => SU,
-      i: () => QU
+  38975: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => YI,
+      d: () => ZI,
+      g: () => FI
     });
-    var tU = FU(39198),
-      aU = FU(6327),
-      gU = FU(4437),
-      pU = FU(39118),
-      nU = FU(39120),
-      NU = FU(39129);
+    var WI = sI(39070),
+      QI = sI(6324),
+      TI = sI(4371),
+      eI = sI(38984),
+      gI = sI(38991),
+      MI = sI(38997);
 
-    function dU(UU, uU, FU) {
-      const tU = "object" === typeof UU && null !== UU ? UU : {},
-        aU = function(UU, uU, FU) {
-          if (!Array.isArray(UU) || 0 === UU.length) return [];
-          const tU = [{
+    function OI(II, RI, sI) {
+      const WI = "object" === typeof II && null !== II ? II : {},
+        QI = function(II, RI, sI) {
+          if (!Array.isArray(II) || 0 === II.length) return [];
+          const WI = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const gU of (0, NU.h)(UU, NU.b.DEFAULT_FONT_SIZE, FU)) {
-            if ("text" !== gU.kind) {
-              tU[tU.length - 1].items.push({
-                content: gU,
+          for (const TI of (0, MI.i)(II, MI.c.DEFAULT_FONT_SIZE, sI)) {
+            if ("text" !== TI.kind) {
+              WI[WI.length - 1].items.push({
+                content: TI,
                 chars: 1,
                 size: {
                   x: 0,
@@ -121,20 +121,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === gU.text.length) continue;
-            const UU = tU[tU.length - 1].items.reduce(((UU, uU) => UU + ("text" === uU.content.kind ? (0, nU.d)(uU.content.text) : uU.chars)), 0);
-            (0, nU.g)(gU.text, UU).forEach(((UU, uU) => {
-              uU > 0 && tU.push({
+            if (0 === TI.text.length) continue;
+            const II = WI[WI.length - 1].items.reduce(((II, RI) => II + ("text" === RI.content.kind ? (0, gI.d)(RI.content.text) : RI.chars)), 0);
+            (0, gI.e)(TI.text, II).forEach(((II, RI) => {
+              RI > 0 && WI.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), UU.length > 0 && tU[tU.length - 1].items.push({
+              }), II.length > 0 && WI[WI.length - 1].items.push({
                 content: {
-                  ...gU,
-                  text: UU
+                  ...TI,
+                  text: II
                 },
-                chars: UU.length,
+                chars: II.length,
                 size: {
                   x: 0,
                   width: 0
@@ -142,274 +142,274 @@ export const modules = {
               })
             }))
           }
-          let aU = NU.b.VERTICAL_PADDING / 2;
-          for (const gU of tU) {
-            if (0 === gU.items.length) continue;
+          let QI = MI.c.VERTICAL_PADDING / 2;
+          for (const TI of WI) {
+            if (0 === TI.items.length) continue;
             const {
-              width: UU,
-              height: tU,
-              sizes: pU
-            } = (0, NU.e)(gU.items.map((UU => UU.content)), uU, FU);
-            gU.items.forEach(((UU, uU) => {
-              UU.size = pU[uU]
-            })), gU.width = UU, gU.height = tU, gU.y = aU, aU += tU + NU.b.LINE_SPACING
+              width: II,
+              height: WI,
+              sizes: eI
+            } = (0, MI.f)(TI.items.map((II => II.content)), RI, sI);
+            TI.items.forEach(((II, RI) => {
+              II.size = eI[RI]
+            })), TI.width = II, TI.height = WI, TI.y = QI, QI += WI + MI.c.LINE_SPACING
           }
-          return tU
-        }(tU.content, uU, FU);
-      let gU = 0,
-        pU = NU.b.VERTICAL_PADDING,
-        dU = 0;
-      for (const nU of aU) {
-        gU = Math.max(gU, nU.width + 2 * NU.b.HORIZONTAL_PADDING), pU += nU.height + NU.b.LINE_SPACING;
-        for (const UU of nU.items) dU += UU.chars
+          return WI
+        }(WI.content, RI, sI);
+      let TI = 0,
+        eI = MI.c.VERTICAL_PADDING,
+        OI = 0;
+      for (const gI of QI) {
+        TI = Math.max(TI, gI.width + 2 * MI.c.HORIZONTAL_PADDING), eI += gI.height + MI.c.LINE_SPACING;
+        for (const II of gI.items) OI += II.chars
       }
-      const AU = "string" === typeof tU.backgroundColor ? tU.backgroundColor : "#22283b";
+      const lI = "string" === typeof WI.backgroundColor ? WI.backgroundColor : "#22283b";
       return {
-        width: gU,
-        height: pU,
-        chars: dU,
-        draw: (UU, uU) => {
-          const tU = [];
-          if (UU.fillStyle = AU, UU.fillRect(0, 0, gU, pU), null === uU)
-            for (const gU of aU) gU.items.length > 0 && (0, NU.p)(gU.items.map((UU => UU.content)), 0, gU.y, gU.height, UU, FU, tU);
+        width: TI,
+        height: eI,
+        chars: OI,
+        draw: (II, RI) => {
+          const WI = [];
+          if (II.fillStyle = lI, II.fillRect(0, 0, TI, eI), null === RI)
+            for (const TI of QI) TI.items.length > 0 && (0, MI.n)(TI.items.map((II => II.content)), 0, TI.y, TI.height, II, sI, WI);
           else {
-            let gU = 0;
-            for (const pU of aU)
-              for (const aU of pU.items) {
-                if (gU >= uU) break;
-                const nU = "text" === aU.content.kind ? {
-                  ...aU.content,
-                  text: aU.content.text.substring(0, uU - gU)
-                } : aU.content;
-                (0, NU.l)(nU, aU.size.x, pU.y, pU.height, UU, FU, tU, aU.size.width), gU += aU.chars
+            let TI = 0;
+            for (const eI of QI)
+              for (const QI of eI.items) {
+                if (TI >= RI) break;
+                const gI = "text" === QI.content.kind ? {
+                  ...QI.content,
+                  text: QI.content.text.substring(0, RI - TI)
+                } : QI.content;
+                (0, MI.k)(gI, QI.size.x, eI.y, eI.height, II, sI, WI, QI.size.width), TI += QI.chars
               }
-          }(0, NU.j)(tU, UU)
+          }(0, MI.j)(WI, II)
         }
       }
     }
-    var AU = FU(39137),
-      oU = FU(39193);
-    const WU = 256,
-      KU = 1024,
-      xU = {
+    var lI = sI(39001),
+      AI = sI(39063);
+    const cI = 256,
+      zI = 1024,
+      JI = {
         width: 1,
         height: 7 / 8
       };
-    var LU = FU(6330);
-    const eU = {
+    var qI = sI(6326);
+    const XI = {
       leaderboard: ""
     };
-    var bU = FU(39200),
-      qU = FU(39105);
-    const CU = 2048,
-      vU = 256,
-      iU = 10,
-      sU = 4,
-      GU = 65536,
-      PU = new TextDecoder;
-    let hU = bU.p,
-      EU = -1;
-    const yU = new Map,
-      cU = new Map;
-    let zU = 0;
-    const JU = new TextEncoder;
+    var wI = sI(39074),
+      EI = sI(38970);
+    const kI = 2048,
+      bI = 256,
+      xI = 10,
+      SI = 4,
+      HI = 65536,
+      pI = new TextDecoder;
+    let vI = wI.s,
+      KI = -1;
+    const rI = new Map,
+      dI = new Map;
+    let jI = 0;
+    const nI = new TextEncoder;
 
-    function SU(UU, uU) {
-      const FU = JU.encode(JSON.stringify(uU)),
-        tU = new Uint8Array(FU.length + 1);
-      return tU[0] = UU, tU.set(FU, 1), tU
+    function ZI(II, RI) {
+      const sI = nI.encode(JSON.stringify(RI)),
+        WI = new Uint8Array(sI.length + 1);
+      return WI[0] = II, WI.set(sI, 1), WI
     }
-    const ZU = {
+    const LI = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        Zp: null,
+        Ge: null,
         hideNameSeed: null
       },
-      jU = [SU(qU.e.Nametag, ZU), SU(qU.e.Nametag, {
-        ...ZU,
+      CI = [ZI(EI.e.Nametag, LI), ZI(EI.e.Nametag, {
+        ...LI,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), SU(qU.e.MultilineText, {
+      }), ZI(EI.e.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...tU.e.map(((UU, uU) => SU(qU.e.Board, {
+      }), ...WI.e.map(((II, RI) => ZI(EI.e.Board, {
         shared: {
           text: "Ag",
-          textSize: uU
+          textSize: RI
         },
         w: 0,
         h: 0
       })))];
 
-    function QU(UU) {
-      bU.j.load().then((() => {
-        if (UU()) return;
-        const uU = (0, pU.d)(1, 1, {
+    function FI(II) {
+      wI.k.load().then((() => {
+        if (II()) return;
+        const RI = (0, eI.f)(1, 1, {
           willReadFrequently: !0
         });
-        var FU;
-        uU && (FU = uU.canvas, jU.map((UU => fU(UU, FU))))
+        var sI;
+        RI && (sI = RI.canvas, CI.map((II => YI(II, sI))))
       }))
     }
-    let rU = bU.x;
+    let iI = wI.u;
 
-    function IU() {
-      yU.clear(), cU.clear()
+    function mI() {
+      rI.clear(), dI.clear()
     }
 
-    function kU(UU, uU) {
-      const FU = UU.get(uU);
-      return void 0 !== FU && (UU.delete(uU), UU.set(uU, FU)), FU
+    function VI(II, RI) {
+      const sI = II.get(RI);
+      return void 0 !== sI && (II.delete(RI), II.set(RI, sI)), sI
     }
 
-    function BU(UU, uU, FU) {
-      UU.set(uU, FU), UU.size > vU && UU.delete(UU.keys().next().value)
+    function DI(II, RI, sI) {
+      II.set(RI, sI), II.size > bI && II.delete(II.keys().next().value)
     }
 
-    function MU(UU, uU, FU) {
-      if (UU === qU.e.Nametag) {
-        let UU = kU(yU, uU);
-        return void 0 === UU && (UU = (0, AU.e)(JSON.parse(uU), FU, hU), BU(yU, uU, UU)), UU
+    function BI(II, RI, sI) {
+      if (II === EI.e.Nametag) {
+        let II = VI(rI, RI);
+        return void 0 === II && (II = (0, lI.b)(JSON.parse(RI), sI, vI), DI(rI, RI, II)), II
       }
-      if (UU === qU.e.MultilineText) {
-        var aU;
-        const UU = JSON.parse(uU),
-          tU = JSON.stringify(null !== (aU = UU.box) && void 0 !== aU ? aU : null),
-          gU = "number" === typeof UU.shown ? UU.shown : null;
-        let pU = kU(cU, tU);
-        void 0 === pU && (pU = dU(UU.box, FU, hU), BU(cU, tU, pU));
-        const nU = null === gU ? null : Math.min(Math.max(0, Math.floor(gU)), pU.chars),
-          NU = pU;
+      if (II === EI.e.MultilineText) {
+        var QI;
+        const II = JSON.parse(RI),
+          WI = JSON.stringify(null !== (QI = II.box) && void 0 !== QI ? QI : null),
+          TI = "number" === typeof II.shown ? II.shown : null;
+        let eI = VI(dI, WI);
+        void 0 === eI && (eI = OI(II.box, sI, vI), DI(dI, WI, eI));
+        const gI = null === TI ? null : Math.min(Math.max(0, Math.floor(TI)), eI.chars),
+          MI = eI;
         return {
-          width: NU.width,
-          height: NU.height,
-          draw: UU => {
-            NU.draw(UU, nU)
+          width: MI.width,
+          height: MI.height,
+          draw: II => {
+            MI.draw(II, gI)
           }
         }
       }
-      if (UU === qU.e.Board) return function(UU, uU) {
-        var FU;
-        if (!uU.canSeePlayerWrittenText) return null;
+      if (II === EI.e.Board) return function(II, RI) {
+        var sI;
+        if (!RI.canSeePlayerWrittenText) return null;
         const {
-          shared: aU,
-          w: gU = 0,
-          h: pU = 0
-        } = UU, nU = !gU;
-        let NU;
-        if (nU) {
-          var dU, AU;
-          NU = null !== (dU = null === aU || void 0 === aU || null === (AU = aU.text) || void 0 === AU ? void 0 : AU.toString()) && void 0 !== dU ? dU : ""
+          shared: QI,
+          w: TI = 0,
+          h: eI = 0
+        } = II, gI = !TI;
+        let MI;
+        if (gI) {
+          var OI, lI;
+          MI = null !== (OI = null === QI || void 0 === QI || null === (lI = QI.text) || void 0 === lI ? void 0 : lI.toString()) && void 0 !== OI ? OI : ""
         } else {
-          if ("string" !== typeof(null === aU || void 0 === aU ? void 0 : aU.text)) return null;
-          NU = aU.text
+          if ("string" !== typeof(null === QI || void 0 === QI ? void 0 : QI.text)) return null;
+          MI = QI.text
         }
-        if ("" === NU.trim()) return null;
-        const LU = null !== (FU = null === aU || void 0 === aU ? void 0 : aU.textSize) && void 0 !== FU ? FU : 0,
-          eU = tU.e[LU].ingameFontSize;
-        let bU = xU,
-          qU = WU;
-        nU || (NU = (0, tU.p)(NU, LU, gU, pU), bU = (0, tU.w)(gU, pU), qU = Math.min(WU, KU / Math.max(bU.width, bU.height)));
-        const CU = Math.round(qU * bU.width),
-          vU = Math.round(qU * bU.height),
-          iU = qU / WU;
+        if ("" === MI.trim()) return null;
+        const qI = null !== (sI = null === QI || void 0 === QI ? void 0 : QI.textSize) && void 0 !== sI ? sI : 0,
+          XI = WI.e[qI].ingameFontSize;
+        let wI = JI,
+          EI = cI;
+        gI || (MI = (0, WI.q)(MI, qI, TI, eI), wI = (0, WI.w)(TI, eI), EI = Math.min(cI, zI / Math.max(wI.width, wI.height)));
+        const kI = Math.round(EI * wI.width),
+          bI = Math.round(EI * wI.height),
+          xI = EI / cI;
         return {
-          width: CU,
-          height: vU,
-          draw: UU => {
-            oU.c.fontSize = eU * iU, oU.c.fontWeight = "bold", oU.c.font = "'Jetbrains Mono', monospace", oU.c.drawText(UU, NU, 0, (-10 - 7 * LU) * iU, CU, vU)
+          width: kI,
+          height: bI,
+          draw: II => {
+            AI.d.fontSize = XI * xI, AI.d.fontWeight = "bold", AI.d.font = "'Jetbrains Mono', monospace", AI.d.drawText(II, MI, 0, (-10 - 7 * qI) * xI, kI, bI)
           }
         }
-      }(JSON.parse(uU), hU);
-      if (UU === qU.e.Leaderboard) return function(UU, uU, FU) {
-        var tU;
-        const aU = (0, LU.f)(UU.opts, eU),
-          gU = (0, LU.d)(aU, FU),
-          pU = {
-            top: (0, LU.e)(aU, (0, LU.i)(UU.top)),
-            around: null !== (tU = UU.around) && void 0 !== tU ? tU : null,
-            showPlayerText: uU.canSeePlayerWrittenText,
-            localPlayerDbId: uU.localPlayerDbId
+      }(JSON.parse(RI), vI);
+      if (II === EI.e.Leaderboard) return function(II, RI, sI) {
+        var WI;
+        const QI = (0, qI.l)(II.opts, XI),
+          TI = (0, qI.f)(QI, sI),
+          eI = {
+            top: (0, qI.j)(QI, (0, qI.m)(II.top)),
+            around: null !== (WI = II.around) && void 0 !== WI ? WI : null,
+            showPlayerText: RI.canSeePlayerWrittenText,
+            localPlayerDbId: RI.localPlayerDbId
           };
         return {
-          width: gU.pixelWidth,
-          height: gU.pixelHeight,
-          draw: UU => {
+          width: TI.pixelWidth,
+          height: TI.pixelHeight,
+          draw: II => {
             const {
-              a: uU,
-              d: FU
-            } = UU.getTransform();
-            (0, LU.c)(UU, Math.round(gU.pixelWidth * uU), Math.round(gU.pixelHeight * FU), gU, aU, pU)
+              a: RI,
+              d: sI
+            } = II.getTransform();
+            (0, qI.b)(II, Math.round(TI.pixelWidth * RI), Math.round(TI.pixelHeight * sI), TI, QI, eI)
           }
         }
-      }(JSON.parse(uU), hU, CU);
-      throw new Error(`unknown text plane kind ${UU}`)
+      }(JSON.parse(RI), vI, kI);
+      throw new Error(`unknown text plane kind ${II}`)
     }
 
-    function XU(UU, uU) {
-      zU < iU && (zU++, console.warn(`[bloxd-wasm-client] ${UU}`, uU))
+    function tI(II, RI) {
+      jI < xI && (jI++, console.warn(`[bloxd-wasm-client] ${II}`, RI))
     }
-    const RU = 2 ** Math.floor(Math.log2(CU));
+    const fI = 2 ** Math.floor(Math.log2(kI));
 
-    function fU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function YI(II, RI) {
+      let sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (UU.length < 2) return [0, 0];
-        const NU = (0, pU.b)(uU);
-        if (!NU) return [0, 0];
-        const dU = rU();
-        dU !== EU && (EU = dU, IU());
-        const [AU] = UU, oU = PU.decode(UU.subarray(1));
-        AU !== qU.e.Board && AU !== qU.e.Leaderboard || (hU.boardDrawn(oU, AU === qU.e.Leaderboard), hU.canSeePlayerWrittenText && hU.glyphsShown(oU));
-        const WU = AU === qU.e.Leaderboard && (0, gU.q)("boards") ? performance.now() : null;
-        let KU;
-        NU.save();
+        if (II.length < 2) return [0, 0];
+        const MI = (0, eI.d)(RI);
+        if (!MI) return [0, 0];
+        const OI = iI();
+        OI !== KI && (KI = OI, mI());
+        const [lI] = II, AI = pI.decode(II.subarray(1));
+        lI !== EI.e.Board && lI !== EI.e.Leaderboard || (vI.boardDrawn(AI, lI === EI.e.Leaderboard), vI.canSeePlayerWrittenText && vI.glyphsShown(AI));
+        const cI = lI === EI.e.Leaderboard && (0, TI.w)("boards") ? performance.now() : null;
+        let zI;
+        MI.save();
         try {
-          KU = MU(AU, oU, NU)
+          zI = BI(lI, AI, MI)
         } finally {
-          NU.restore()
+          MI.restore()
         }
-        if (null === KU || !(KU.width > 0 && KU.height > 0)) return [0, 0];
-        const xU = Math.min(1, CU / KU.width, CU / KU.height),
-          LU = UU => tU ? function(UU) {
-            const uU = 2 ** Math.ceil(Math.log2(UU));
-            return Math.min(RU, uU - UU > UU - uU / 2 ? uU / 2 : uU)
-          }(UU) : Math.min(CU, Math.ceil(UU * xU)),
-          [eU, bU] = [LU(KU.width), LU(KU.height)];
-        ! function(UU, uU, FU, tU, aU) {
-          const gU = Math.max(UU.width, FU),
-            pU = Math.max(UU.height, tU),
-            nU = aU || gU * pU > Math.max(sU * FU * tU, GU),
-            [NU, dU] = nU ? [FU, tU] : [gU, pU];
-          NU === UU.width && dU === UU.height ? uU.clearRect(0, 0, NU, dU) : (UU.width = NU, UU.height = dU)
-        }(uU, NU, eU, bU, FU), NU.save();
+        if (null === zI || !(zI.width > 0 && zI.height > 0)) return [0, 0];
+        const JI = Math.min(1, kI / zI.width, kI / zI.height),
+          qI = II => WI ? function(II) {
+            const RI = 2 ** Math.ceil(Math.log2(II));
+            return Math.min(fI, RI - II > II - RI / 2 ? RI / 2 : RI)
+          }(II) : Math.min(kI, Math.ceil(II * JI)),
+          [XI, wI] = [qI(zI.width), qI(zI.height)];
+        ! function(II, RI, sI, WI, QI) {
+          const TI = Math.max(II.width, sI),
+            eI = Math.max(II.height, WI),
+            gI = QI || TI * eI > Math.max(SI * sI * WI, HI),
+            [MI, OI] = gI ? [sI, WI] : [TI, eI];
+          MI === II.width && OI === II.height ? RI.clearRect(0, 0, MI, OI) : (II.width = MI, II.height = OI)
+        }(RI, MI, XI, wI, sI), MI.save();
         try {
-          const [UU, uU] = tU ? [eU / KU.width, bU / KU.height] : [xU, xU];
-          1 === UU && 1 === uU || NU.scale(UU, uU), KU.draw(NU)
+          const [II, RI] = WI ? [XI / zI.width, wI / zI.height] : [JI, JI];
+          1 === II && 1 === RI || MI.scale(II, RI), zI.draw(MI)
         } finally {
-          NU.restore()
+          MI.restore()
         }
-        if (null !== WU) try {
-          (0, aU.n)(oU, eU, bU, performance.now() - WU)
-        } catch (nU) {
-          XU("could not count a leaderboard raster", nU)
+        if (null !== cI) try {
+          (0, QI.p)(AI, XI, wI, performance.now() - cI)
+        } catch (gI) {
+          tI("could not count a leaderboard raster", gI)
         }
-        return [eU, bU]
-      } catch (nU) {
-        XU("could not raster a text plane", nU);
+        return [XI, wI]
+      } catch (gI) {
+        tI("could not raster a text plane", gI);
         try {
-          uU.width = 1
+          RI.width = 1
         } catch {}
         return [0, 0]
       }
@@ -417,4 +417,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

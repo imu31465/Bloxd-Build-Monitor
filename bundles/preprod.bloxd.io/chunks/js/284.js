@@ -1,380 +1,380 @@
 export const id = 284;
 export const ids = [284];
 export const modules = {
-  44846: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      LobbyManageView: () => Cu
+  44670: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      LobbyManageView: () => kR
     });
-    var tU = FU(55),
-      aU = FU(1833),
-      gU = FU(40311),
-      pU = FU(3905),
-      nU = FU(3913),
-      NU = FU(3888),
-      dU = FU(39904);
+    var WI = sI(73),
+      QI = sI(1872),
+      TI = sI(40149),
+      eI = sI(3869),
+      gI = sI(3874),
+      MI = sI(3850),
+      OI = sI(39715);
 
-    function AU() {
-      const [UU, uU] = (0, tU.useState)(new Map);
+    function lI() {
+      const [II, RI] = (0, WI.useState)(new Map);
       return {
-        get: uU => UU.get(uU),
-        hold: (0, tU.useCallback)(((UU, FU, tU) => {
-          uU((uU => new Map(uU).set(UU, FU))), tU.then((() => {
-            uU((uU => {
-              const FU = new Map(uU);
-              return FU.delete(UU), FU
+        get: RI => II.get(RI),
+        hold: (0, WI.useCallback)(((II, sI, WI) => {
+          RI((RI => new Map(RI).set(II, sI))), WI.then((() => {
+            RI((RI => {
+              const sI = new Map(RI);
+              return sI.delete(II), sI
             }))
           }))
         }), [])
       }
     }
-    var oU = FU(1331),
-      WU = FU.n(oU),
-      KU = FU(1424),
-      xU = FU(1712),
-      LU = FU(1811),
-      eU = FU(4277),
-      bU = FU(4961),
-      qU = FU(5441);
-    var CU = FU(2453),
-      vU = FU(1796),
-      iU = FU(39908),
-      sU = FU(4261),
-      GU = FU(4378),
-      PU = FU(40075),
-      hU = FU(5100),
-      EU = FU(384);
+    var AI = sI(1368),
+      cI = sI.n(AI),
+      zI = sI(1468),
+      JI = sI(1747),
+      qI = sI(1845),
+      XI = sI(4223),
+      wI = sI(4885),
+      EI = sI(5379);
+    var kI = sI(2488),
+      bI = sI(1829),
+      xI = sI(39720),
+      SI = sI(4209),
+      HI = sI(4316),
+      pI = sI(39888),
+      vI = sI(5064),
+      KI = sI(421);
 
-    function yU(UU, uU, FU) {
-      return uU.map((uU => {
-        if ("string" === typeof uU) return uU;
-        const tU = "str" in uU ? uU.str : uU;
-        return "string" === typeof tU ? tU : "entityName" in tU ? tU.entityName : "translationKey" in tU ? UU(tU.translationKey, (0, KU.r)(tU.params, FU)) : ""
+    function rI(II, RI, sI) {
+      return RI.map((RI => {
+        if ("string" === typeof RI) return RI;
+        const WI = "str" in RI ? RI.str : RI;
+        return "string" === typeof WI ? WI : "entityName" in WI ? WI.entityName : "translationKey" in WI ? II(WI.translationKey, (0, zI.t)(WI.params, sI)) : ""
       })).join("")
     }
 
-    function cU(UU, uU, FU, tU, aU) {
-      return aU - tU < 6e4 ? UU(`${FU}JustNow`) : UU(FU, {
-        time: (0, EU.cb)((0, KU.o)(uU, FU), tU, aU)
+    function dI(II, RI, sI, WI, QI) {
+      return QI - WI < 6e4 ? II(`${sI}JustNow`) : II(sI, {
+        time: (0, KI.kb)((0, zI.q)(RI, sI), WI, QI)
       })
     }
-    var zU = FU(2363),
-      JU = FU(2075),
-      SU = FU(1548);
+    var jI = sI(2405),
+      nI = sI(2129),
+      ZI = sI(1575);
 
-    function ZU(UU) {
+    function LI(II) {
       let {
-        status: uU
-      } = UU;
-      return (0, SU.jsx)("span", {
-        className: WU()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !uU.ok
+        status: RI
+      } = II;
+      return (0, ZI.jsx)("span", {
+        className: cI()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !RI.ok
         }),
-        children: (0, SU.jsx)(zU.c, {
-          text: uU.text
+        children: (0, ZI.jsx)(jI.c, {
+          text: RI.text
         })
       })
     }
 
-    function jU(UU) {
+    function CI(II) {
       let {
-        names: uU,
-        cap: FU,
-        filterFrom: aU,
-        moreLabel: gU,
-        reveal: pU = null,
-        renderRow: nU
-      } = UU;
+        names: RI,
+        cap: sI,
+        filterFrom: QI,
+        moreLabel: TI,
+        reveal: eI = null,
+        renderRow: gI
+      } = II;
       const {
-        t: NU
-      } = (0, KU.C)(), [dU, AU] = (0, tU.useState)(!1), [oU, WU] = (0, tU.useState)(""), LU = dU || null !== pU && uU.indexOf(pU) >= FU, bU = (LU || uU.length <= FU) && null !== aU && uU.length > aU, qU = oU.trim().toLowerCase();
-      let CU = LU ? uU : uU.slice(0, FU);
-      return bU && "" !== qU && (CU = CU.filter((UU => UU.toLowerCase().includes(qU)))), (0, SU.jsxs)(SU.Fragment, {
-        children: [bU && (0, SU.jsx)(JU.c, {
+        t: MI
+      } = (0, zI.H)(), [OI, lI] = (0, WI.useState)(!1), [AI, cI] = (0, WI.useState)(""), qI = OI || null !== eI && RI.indexOf(eI) >= sI, wI = (qI || RI.length <= sI) && null !== QI && RI.length > QI, EI = AI.trim().toLowerCase();
+      let kI = qI ? RI : RI.slice(0, sI);
+      return wI && "" !== EI && (kI = kI.filter((II => II.toLowerCase().includes(EI)))), (0, ZI.jsxs)(ZI.Fragment, {
+        children: [wI && (0, ZI.jsx)(nI.d, {
           className: "LobbyManageFilter",
-          placeholderText: NU("lobbyManage:findName"),
-          ariaLabel: NU("lobbyManage:findName"),
-          onValueChange: UU => {
-            WU(UU)
+          placeholderText: MI("lobbyManage:findName"),
+          ariaLabel: MI("lobbyManage:findName"),
+          onValueChange: II => {
+            cI(II)
           }
-        }), CU.length > 0 && (0, SU.jsx)("div", {
+        }), kI.length > 0 && (0, ZI.jsx)("div", {
           className: "PlayerRows",
-          children: CU.map(((UU, uU) => nU(UU, CU.length - uU)))
-        }), !LU && uU.length > FU && (0, SU.jsx)("div", {
+          children: kI.map(((II, RI) => gI(II, kI.length - RI)))
+        }), !qI && RI.length > sI && (0, ZI.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, SU.jsx)(eU.c, {
-            label: (0, SU.jsxs)(SU.Fragment, {
-              children: [gU, " ", (0, SU.jsx)(xU.c, {
+          children: (0, ZI.jsx)(XI.e, {
+            label: (0, ZI.jsxs)(ZI.Fragment, {
+              children: [TI, " ", (0, ZI.jsx)(JI.b, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              AU(!0)
+              lI(!0)
             }
           })
         })]
       })
     }
 
-    function QU(UU) {
+    function FI(II) {
       let {
-        value: uU,
-        placeholder: FU,
-        ariaLabel: aU,
-        maxLength: gU,
-        wide: pU = !1,
-        onSave: nU
-      } = UU;
-      const NU = (0, tU.useRef)(null),
-        [dU, AU] = (0, tU.useState)(0),
-        oU = (0, tU.useRef)(!0),
-        KU = (0, tU.useRef)(null),
-        xU = (0, tU.useRef)({
-          value: uU,
-          onSave: nU
+        value: RI,
+        placeholder: sI,
+        ariaLabel: QI,
+        maxLength: TI,
+        wide: eI = !1,
+        onSave: gI
+      } = II;
+      const MI = (0, WI.useRef)(null),
+        [OI, lI] = (0, WI.useState)(0),
+        AI = (0, WI.useRef)(!0),
+        zI = (0, WI.useRef)(null),
+        JI = (0, WI.useRef)({
+          value: RI,
+          onSave: gI
         });
-      xU.current = {
-        value: uU,
-        onSave: nU
+      JI.current = {
+        value: RI,
+        onSave: gI
       };
-      const LU = () => {
-        const UU = KU.current;
-        KU.current = null, null !== UU && UU !== xU.current.value && xU.current.onSave(UU).then((() => {
-          oU.current && AU((UU => UU + 1))
+      const qI = () => {
+        const II = zI.current;
+        zI.current = null, null !== II && II !== JI.current.value && JI.current.onSave(II).then((() => {
+          AI.current && lI((II => II + 1))
         }))
       };
-      return (0, tU.useEffect)((() => {
-        null === KU.current && NU.current && (NU.current.value = uU)
-      }), [uU, dU]), (0, tU.useEffect)((() => () => {
-        oU.current = !1, LU()
-      }), []), (0, SU.jsx)("div", {
-        className: WU()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: pU
+      return (0, WI.useEffect)((() => {
+        null === zI.current && MI.current && (MI.current.value = RI)
+      }), [RI, OI]), (0, WI.useEffect)((() => () => {
+        AI.current = !1, qI()
+      }), []), (0, ZI.jsx)("div", {
+        className: cI()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: eI
         }),
-        onBlur: LU,
-        children: (0, SU.jsx)(JU.c, {
-          domRef: NU,
-          defaultValue: uU,
-          placeholderText: FU,
-          ariaLabel: aU,
-          maxLength: gU,
-          onValueChange: UU => {
-            KU.current = UU
+        onBlur: qI,
+        children: (0, ZI.jsx)(nI.d, {
+          domRef: MI,
+          defaultValue: RI,
+          placeholderText: sI,
+          ariaLabel: QI,
+          maxLength: TI,
+          onValueChange: II => {
+            zI.current = II
           },
-          onEnter: LU
+          onEnter: qI
         })
       })
     }
-    const rU = ["mod", "coOwner"],
-      IU = {
+    const iI = ["mod", "coOwner"],
+      mI = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function kU(UU) {
-      var uU, FU, gU;
+    function VI(II) {
+      var RI, sI, TI;
       let {
-        name: pU,
-        place: nU,
-        openedIn: NU,
-        isYou: dU,
-        manage: oU,
-        hiddenNames: WU,
-        zIndex: LU
-      } = UU;
+        name: eI,
+        place: gI,
+        openedIn: MI,
+        isYou: OI,
+        manage: AI,
+        hiddenNames: cI,
+        zIndex: qI
+      } = II;
       const {
-        t: eU,
-        selectedLanguage: bU
-      } = (0, KU.C)(), [qU, CU] = (0, tU.useState)(null), {
-        state: EU
-      } = oU, zU = `player:${pU}`, JU = (0, iU.h)(nU, null !== EU.gamemodes), jU = oU.statusOf(zU), QU = oU.isPending(zU), kU = AU(), BU = Date.now(), MU = UU => {
-        var uU, FU;
-        return null !== (uU = null === (FU = (UU => EU.roles.find((uU => uU.role === UU)))(UU)) || void 0 === FU ? void 0 : FU.label) && void 0 !== uU ? uU : UU
-      }, XU = UU => {
-        const uU = IU[UU];
-        return void 0 === uU ? void 0 : eU(uU)
-      }, RU = "here" === nU.section || "away" === nU.section ? nU.player : null, fU = null !== (uU = kU.get("role")) && void 0 !== uU ? uU : null === RU || void 0 === RU ? void 0 : RU.role, lU = "here" === nU.section ? nU.player.id : null, {
-        playerSocialPreview: OU,
-        isFriend: TU
-      } = null === lU ? {
-        playerSocialPreview: (0, PU.h)(pU, null),
+        t: XI,
+        selectedLanguage: wI
+      } = (0, zI.H)(), [EI, kI] = (0, WI.useState)(null), {
+        state: KI
+      } = AI, jI = `player:${eI}`, nI = (0, xI.f)(gI, null !== KI.gamemodes), CI = AI.statusOf(jI), FI = AI.isPending(jI), VI = lI(), DI = Date.now(), BI = II => {
+        var RI, sI;
+        return null !== (RI = null === (sI = (II => KI.roles.find((RI => RI.role === II)))(II)) || void 0 === sI ? void 0 : sI.label) && void 0 !== RI ? RI : II
+      }, tI = II => {
+        const RI = mI[II];
+        return void 0 === RI ? void 0 : XI(RI)
+      }, fI = "here" === gI.section || "away" === gI.section ? gI.player : null, YI = null !== (RI = VI.get("role")) && void 0 !== RI ? RI : null === fI || void 0 === fI ? void 0 : fI.role, UI = "here" === gI.section ? gI.player.id : null, {
+        playerSocialPreview: GI,
+        isFriend: uI
+      } = null === UI ? {
+        playerSocialPreview: (0, pI.h)(eI, null),
         isFriend: !1
-      } : (0, GU.g)(lU, pU), HU = function() {
-        oU.send(...arguments)
-      }, mU = (UU, uU) => {
-        kU.hold("role", UU, oU.send({
+      } : (0, HI.h)(UI, eI), NI = function() {
+        AI.send(...arguments)
+      }, aI = (II, RI) => {
+        VI.hold("role", II, AI.send({
           type: "setRole",
-          name: pU,
-          role: UU
-        }, zU, uU))
+          name: eI,
+          role: II
+        }, jI, RI))
       };
-      let wU = null;
-      if ("ban" === (null === qU || void 0 === qU ? void 0 : qU.kind)) wU = eU("lobbyManageEntry:banConfirm", {
-        playerName: pU
+      let oI = null;
+      if ("ban" === (null === EI || void 0 === EI ? void 0 : EI.kind)) oI = XI("lobbyManageEntry:banConfirm", {
+        playerName: eI
       });
-      else if ("role" === (null === qU || void 0 === qU ? void 0 : qU.kind)) {
-        var YU;
-        wU = `${eU("lobbyManage:roleConfirm",{playerName:pU,role:MU(qU.role)})} ${null!==(YU=XU(qU.role))&&void 0!==YU?YU:""}`
-      } else if (jU) wU = (0, SU.jsx)(ZU, {
-        status: jU
+      else if ("role" === (null === EI || void 0 === EI ? void 0 : EI.kind)) {
+        var PI;
+        oI = `${XI("lobbyManage:roleConfirm",{playerName:eI,role:BI(EI.role)})} ${null!==(PI=tI(EI.role))&&void 0!==PI?PI:""}`
+      } else if (CI) oI = (0, ZI.jsx)(LI, {
+        status: CI
       });
-      else if (dU) wU = eU("lobbyManage:you");
-      else if ("here" === nU.section) "none" === nU.player.role && BU - nU.player.at < 6e5 && (wU = cU(eU, bU.code, "lobbyManage:joinedAgo", nU.player.at, BU));
-      else if ("away" === nU.section) {
-        if (nU.player.at > 0) {
-          const UU = "kicked" === nU.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          wU = cU(eU, bU.code, UU, nU.player.at, BU)
+      else if (OI) oI = XI("lobbyManage:you");
+      else if ("here" === gI.section) "none" === gI.player.role && DI - gI.player.at < 6e5 && (oI = dI(XI, wI.code, "lobbyManage:joinedAgo", gI.player.at, DI));
+      else if ("away" === gI.section) {
+        if (gI.player.at > 0) {
+          const II = "kicked" === gI.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          oI = dI(XI, wI.code, II, gI.player.at, DI)
         }
-      } else "banned" === nU.section ? null !== nU.bannedAt && (wU = cU(eU, bU.code, "lobbyManage:bannedAgo", nU.bannedAt, BU)) : "banned" === NU && (wU = eU("lobbyManageEntry:unbanned"));
-      return (0, SU.jsx)("div", {
+      } else "banned" === gI.section ? null !== gI.bannedAt && (oI = dI(XI, wI.code, "lobbyManage:bannedAgo", gI.bannedAt, DI)) : "banned" === MI && (oI = XI("lobbyManageEntry:unbanned"));
+      return (0, ZI.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": pU,
-        children: (0, SU.jsxs)(sU.g, {
-          playerSocialPreview: OU,
-          isFriend: TU,
-          status: wU,
-          opensProfileCard: !dU && (0, GU.i)(!0, pU, WU),
-          zIndex: LU,
-          children: [null !== qU && (0, SU.jsxs)("div", {
+        "data-lobby-manage-row": eI,
+        children: (0, ZI.jsxs)(SI.f, {
+          playerSocialPreview: GI,
+          isFriend: uI,
+          status: oI,
+          opensProfileCard: !OI && (0, HI.l)(!0, eI, cI),
+          zIndex: qI,
+          children: [null !== EI && (0, ZI.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === qU.kind && (0, SU.jsxs)(vU.W, {
+            children: ["ban" === EI.kind && (0, ZI.jsxs)(bI.R, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                CU(null), HU({
+                kI(null), NI({
                   type: "ban",
-                  name: pU
-                }, zU)
+                  name: eI
+                }, jI)
               },
-              children: [(0, SU.jsx)(xU.c, {
+              children: [(0, ZI.jsx)(JI.b, {
                 name: "gavel"
-              }), (0, SU.jsx)("span", {
+              }), (0, ZI.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: eU("lobbyManageEntry:ban")
+                children: XI("lobbyManageEntry:ban")
               })]
-            }), "role" === qU.kind && (0, SU.jsx)(vU.f, {
+            }), "role" === EI.kind && (0, ZI.jsx)(bI.g, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: qU.role
+                value: EI.role
               },
               onClick: () => {
-                CU(null), mU(qU.role)
+                kI(null), aI(EI.role)
               },
-              children: eU("lobbyManage:makeRole", {
-                role: MU(qU.role)
+              children: XI("lobbyManage:makeRole", {
+                role: BI(EI.role)
               })
-            }), (0, SU.jsx)(vU.j, {
+            }), (0, ZI.jsx)(bI.k, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                CU(null)
+                kI(null)
               },
-              children: eU("general:cancel")
+              children: XI("general:cancel")
             })]
-          }), null === qU && (0, SU.jsxs)(SU.Fragment, {
-            children: [(0, SU.jsxs)("div", {
+          }), null === EI && (0, ZI.jsxs)(ZI.Fragment, {
+            children: [(0, ZI.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [JU.gamemode && null !== RU && (0, SU.jsx)(hU.c, {
-                options: (null !== (FU = EU.gamemodes) && void 0 !== FU ? FU : []).map((UU => ({
-                  value: UU.value,
-                  label: yU(eU, UU.label, WU)
+              children: [nI.gamemode && null !== fI && (0, ZI.jsx)(vI.b, {
+                options: (null !== (sI = KI.gamemodes) && void 0 !== sI ? sI : []).map((II => ({
+                  value: II.value,
+                  label: rI(XI, II.label, cI)
                 }))),
-                value: null !== (gU = kU.get("gamemode")) && void 0 !== gU ? gU : RU.gamemode,
-                disabled: QU,
+                value: null !== (TI = VI.get("gamemode")) && void 0 !== TI ? TI : fI.gamemode,
+                disabled: FI,
                 revealOnOpen: !0,
-                onChange: UU => {
-                  (0, aU.reportAnalyticsClick)({
+                onChange: II => {
+                  (0, QI.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: UU.value
-                  }), kU.hold("gamemode", UU.value, oU.send({
+                    value: II.value
+                  }), VI.hold("gamemode", II.value, AI.send({
                     type: "setGamemode",
-                    name: pU,
-                    gamemode: UU.value
-                  }, zU))
+                    name: eI,
+                    gamemode: II.value
+                  }, jI))
                 }
-              }), JU.roles.length > 0 && null !== RU && (0, SU.jsx)(hU.c, {
-                options: [...EU.roles].reverse().filter((UU => JU.roles.includes(UU.role))).map((UU => ({
-                  value: UU.role,
-                  label: UU.label
+              }), nI.roles.length > 0 && null !== fI && (0, ZI.jsx)(vI.b, {
+                options: [...KI.roles].reverse().filter((II => nI.roles.includes(II.role))).map((II => ({
+                  value: II.role,
+                  label: II.label
                 }))),
-                value: "none" === fU ? void 0 : fU,
-                placeholder: eU("lobbyManageEntry:giveRole"),
-                disabled: QU,
+                value: "none" === YI ? void 0 : YI,
+                placeholder: XI("lobbyManageEntry:giveRole"),
+                disabled: FI,
                 revealOnOpen: !0,
-                onChange: UU => {
-                  var uU;
-                  (uU = UU.value) !== (null === RU || void 0 === RU ? void 0 : RU.role) && (rU.includes(uU) ? CU({
+                onChange: II => {
+                  var RI;
+                  (RI = II.value) !== (null === fI || void 0 === fI ? void 0 : fI.role) && (iI.includes(RI) ? kI({
                     kind: "role",
-                    role: uU
-                  }) : ((0, aU.reportAnalyticsClick)({
+                    role: RI
+                  }) : ((0, QI.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: uU
-                  }), mU(uU, XU(uU))))
+                    value: RI
+                  }), aI(RI, tI(RI))))
                 }
-              }), null !== JU.fixedRole && (0, SU.jsx)("div", {
+              }), null !== nI.fixedRole && (0, ZI.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: MU(JU.fixedRole)
+                children: BI(nI.fixedRole)
               })]
-            }), (0, SU.jsxs)("div", {
+            }), (0, ZI.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [JU.kick && (0, SU.jsxs)(vU.j, {
+              children: [nI.kick && (0, ZI.jsxs)(bI.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${eU("lobbyManageEntry:kick")} ${pU}`,
-                disabled: QU,
+                ariaLabel: `${XI("lobbyManageEntry:kick")} ${eI}`,
+                disabled: FI,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  HU({
+                  NI({
                     type: "kick",
-                    name: pU
-                  }, zU)
+                    name: eI
+                  }, jI)
                 },
-                children: [(0, SU.jsx)(xU.c, {
+                children: [(0, ZI.jsx)(JI.b, {
                   name: "person-falling-burst"
-                }), (0, SU.jsx)("span", {
+                }), (0, ZI.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: eU("lobbyManageEntry:kick")
+                  children: XI("lobbyManageEntry:kick")
                 })]
-              }), JU.ban && (0, SU.jsxs)(vU.Y, {
+              }), nI.ban && (0, ZI.jsxs)(bI.S, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${eU("lobbyManageEntry:ban")} ${pU}`,
-                disabled: QU,
+                ariaLabel: `${XI("lobbyManageEntry:ban")} ${eI}`,
+                disabled: FI,
                 padDestructive: !0,
                 onClick: () => {
-                  CU({
+                  kI({
                     kind: "ban"
                   })
                 },
-                children: [(0, SU.jsx)(xU.c, {
+                children: [(0, ZI.jsx)(JI.b, {
                   name: "gavel"
-                }), (0, SU.jsx)("span", {
+                }), (0, ZI.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: eU("lobbyManageEntry:ban")
+                  children: XI("lobbyManageEntry:ban")
                 })]
-              }), JU.unban && (0, SU.jsxs)(vU.j, {
+              }), nI.unban && (0, ZI.jsxs)(bI.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${eU("lobbyManageEntry:unban")} ${pU}`,
-                disabled: QU,
+                ariaLabel: `${XI("lobbyManageEntry:unban")} ${eI}`,
+                disabled: FI,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  HU({
+                  NI({
                     type: "unban",
-                    name: pU
-                  }, zU)
+                    name: eI
+                  }, jI)
                 },
-                children: [(0, SU.jsx)(xU.c, {
+                children: [(0, ZI.jsx)(JI.b, {
                   name: "user-unlock"
-                }), (0, SU.jsx)("span", {
+                }), (0, ZI.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: eU("lobbyManageEntry:unban")
+                  children: XI("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -383,770 +383,770 @@ export const modules = {
       })
     }
 
-    function BU(UU) {
-      var uU, FU, aU, gU;
+    function DI(II) {
+      var RI, sI, QI, TI;
       let {
-        manage: pU,
-        focusRequest: nU,
-        onFocused: NU
-      } = UU;
+        manage: eI,
+        focusRequest: gI,
+        onFocused: MI
+      } = II;
       const {
-        t: dU
-      } = (0, KU.C)(), AU = (0, CU.h)("players"), oU = (0, CU.h)("hiddenPlayerNames"), WU = (0, tU.useRef)(null), {
-        state: LU
-      } = pU, bU = null === AU.localId ? null : null !== (uU = null === (FU = AU.byId[AU.localId]) || void 0 === FU ? void 0 : FU.name) && void 0 !== uU ? uU : null, [qU] = (0, tU.useState)((() => (0, iU.p)(LU, bU))), sU = (0, iU.l)(qU, LU, bU), [GU, PU] = (0, tU.useState)(!1), hU = (0, iU.e)(LU, bU), EU = pU.statusOf("kickAll");
-      (0, tU.useEffect)((() => {
-        var UU, uU;
-        if (null === nU) return;
-        const FU = null === (UU = WU.current) || void 0 === UU ? void 0 : UU.querySelector(`[data-lobby-manage-row="${CSS.escape(nU.name)}"]`);
-        null === FU || void 0 === FU || FU.scrollIntoView({
+        t: OI
+      } = (0, zI.H)(), lI = (0, kI.g)("players"), AI = (0, kI.g)("hiddenPlayerNames"), cI = (0, WI.useRef)(null), {
+        state: qI
+      } = eI, wI = null === lI.localId ? null : null !== (RI = null === (sI = lI.byId[lI.localId]) || void 0 === sI ? void 0 : sI.name) && void 0 !== RI ? RI : null, [EI] = (0, WI.useState)((() => (0, xI.q)(qI, wI))), SI = (0, xI.k)(EI, qI, wI), [HI, pI] = (0, WI.useState)(!1), vI = (0, xI.e)(qI, wI), KI = eI.statusOf("kickAll");
+      (0, WI.useEffect)((() => {
+        var II, RI;
+        if (null === gI) return;
+        const sI = null === (II = cI.current) || void 0 === II ? void 0 : II.querySelector(`[data-lobby-manage-row="${CSS.escape(gI.name)}"]`);
+        null === sI || void 0 === sI || sI.scrollIntoView({
           block: "center"
-        }), null === FU || void 0 === FU || null === (uU = FU.querySelector(".ProfilePreview")) || void 0 === uU || uU.focus({
+        }), null === sI || void 0 === sI || null === (RI = sI.querySelector(".ProfilePreview")) || void 0 === RI || RI.focus({
           preventScroll: !0
-        }), NU(nU.seq)
-      }), [null === nU || void 0 === nU ? void 0 : nU.seq]);
-      const yU = UU => (uU, FU) => (0, SU.jsx)(kU, {
-        name: uU,
-        place: (0, iU.b)(LU, uU),
-        openedIn: UU,
-        isYou: uU === bU,
-        manage: pU,
-        hiddenNames: oU,
-        zIndex: FU
-      }, uU);
-      return (0, SU.jsxs)("div", {
-        ref: WU,
+        }), MI(gI.seq)
+      }), [null === gI || void 0 === gI ? void 0 : gI.seq]);
+      const rI = II => (RI, sI) => (0, ZI.jsx)(VI, {
+        name: RI,
+        place: (0, xI.d)(qI, RI),
+        openedIn: II,
+        isYou: RI === wI,
+        manage: eI,
+        hiddenNames: AI,
+        zIndex: sI
+      }, RI);
+      return (0, ZI.jsxs)("div", {
+        ref: cI,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [sU.here.length > 0 && (0, SU.jsxs)("div", {
+        children: [SI.here.length > 0 && (0, ZI.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, SU.jsxs)("div", {
+          children: [(0, ZI.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, SU.jsx)(eU.c, {
-              label: dU("lobbyManage:here"),
-              meta: LU.here.length
-            }), hU >= iU.n && !GU && (0, SU.jsxs)(vU.Y, {
+            children: [(0, ZI.jsx)(XI.e, {
+              label: OI("lobbyManage:here"),
+              meta: qI.here.length
+            }), vI >= xI.m && !HI && (0, ZI.jsxs)(bI.S, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: pU.isPending("kickAll"),
+              disabled: eI.isPending("kickAll"),
               onClick: () => {
-                PU(!0)
+                pI(!0)
               },
-              children: [(0, SU.jsx)(xU.c, {
+              children: [(0, ZI.jsx)(JI.b, {
                 name: "person-falling-burst"
-              }), " ", dU("lobbyManage:kickAll")]
+              }), " ", OI("lobbyManage:kickAll")]
             })]
-          }), GU && hU >= iU.n && (0, SU.jsxs)("div", {
+          }), HI && vI >= xI.m && (0, ZI.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, SU.jsx)("span", {
+            children: [(0, ZI.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: dU("lobbyManage:kickAllConfirm", {
-                count: hU
+              children: OI("lobbyManage:kickAllConfirm", {
+                count: vI
               })
-            }), (0, SU.jsxs)("div", {
+            }), (0, ZI.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, SU.jsx)(vU.W, {
+              children: [(0, ZI.jsx)(bI.R, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  PU(!1), pU.send({
+                  pI(!1), eI.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: dU("lobbyManage:kickAll")
-              }), (0, SU.jsx)(vU.j, {
+                children: OI("lobbyManage:kickAll")
+              }), (0, ZI.jsx)(bI.k, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  PU(!1)
+                  pI(!1)
                 },
-                children: dU("general:cancel")
+                children: OI("general:cancel")
               })]
             })]
-          }), EU && (0, SU.jsx)("div", {
+          }), KI && (0, ZI.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, SU.jsx)(ZU, {
-              status: EU
+            children: (0, ZI.jsx)(LI, {
+              status: KI
             })
-          }), (0, SU.jsx)(jU, {
-            names: sU.here,
-            cap: sU.here.length,
+          }), (0, ZI.jsx)(CI, {
+            names: SI.here,
+            cap: SI.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: yU("here")
+            renderRow: rI("here")
           })]
-        }), sU.away.length > 0 && (0, SU.jsxs)("div", {
+        }), SI.away.length > 0 && (0, ZI.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, SU.jsx)(eU.c, {
-            label: dU("lobbyManage:notHere"),
-            meta: sU.away.length
-          }), (0, SU.jsx)(jU, {
-            names: sU.away,
+          children: [(0, ZI.jsx)(XI.e, {
+            label: OI("lobbyManage:notHere"),
+            meta: SI.away.length
+          }), (0, ZI.jsx)(CI, {
+            names: SI.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: dU("lobbyManage:allCount", {
-              count: sU.away.length
+            moreLabel: OI("lobbyManage:allCount", {
+              count: SI.away.length
             }),
-            reveal: null !== (aU = null === nU || void 0 === nU ? void 0 : nU.name) && void 0 !== aU ? aU : null,
-            renderRow: yU("away")
+            reveal: null !== (QI = null === gI || void 0 === gI ? void 0 : gI.name) && void 0 !== QI ? QI : null,
+            renderRow: rI("away")
           })]
-        }), sU.banned.length > 0 && (0, SU.jsxs)("div", {
+        }), SI.banned.length > 0 && (0, ZI.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, SU.jsx)(eU.c, {
-            label: dU("lobbyManage:banned"),
-            meta: sU.banned.length
-          }), (0, SU.jsx)(jU, {
-            names: sU.banned,
+          children: [(0, ZI.jsx)(XI.e, {
+            label: OI("lobbyManage:banned"),
+            meta: SI.banned.length
+          }), (0, ZI.jsx)(CI, {
+            names: SI.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: dU("lobbyManage:allCount", {
-              count: sU.banned.length
+            moreLabel: OI("lobbyManage:allCount", {
+              count: SI.banned.length
             }),
-            reveal: null !== (gU = null === nU || void 0 === nU ? void 0 : nU.name) && void 0 !== gU ? gU : null,
-            renderRow: yU("banned")
+            reveal: null !== (TI = null === gI || void 0 === gI ? void 0 : gI.name) && void 0 !== TI ? TI : null,
+            renderRow: rI("banned")
           })]
         })]
       })
     }
-    var MU = FU(6136),
-      XU = FU(2004),
-      RU = FU(40052),
-      fU = FU(40068),
-      lU = FU(40066),
-      OU = FU(40057),
-      TU = FU(40096),
-      HU = FU(40084),
-      mU = FU(40093);
+    var BI = sI(6128),
+      tI = sI(2073),
+      fI = sI(39865),
+      YI = sI(39879),
+      UI = sI(39877),
+      GI = sI(39872),
+      uI = sI(39909),
+      NI = sI(39896),
+      aI = sI(39901);
 
-    function wU(UU) {
-      const uU = new Set;
-      for (const FU of UU) uU.add(FU.toLowerCase());
-      return uU
+    function oI(II) {
+      const RI = new Set;
+      for (const sI of II) RI.add(sI.toLowerCase());
+      return RI
     }
 
-    function YU(UU) {
-      var uU, FU;
+    function PI(II) {
+      var RI, sI;
       let {
-        state: aU,
-        lobbyName: gU,
-        listed: pU,
-        isListed: nU,
-        rC: NU,
-        vy: dU,
-        statusOf: AU
-      } = UU;
+        state: QI,
+        lobbyName: TI,
+        listed: eI,
+        isListed: gI,
+        zk: MI,
+        WK: OI,
+        statusOf: lI
+      } = II;
       const {
-        t: oU,
-        selectedLanguage: WU
-      } = (0, KU.C)(), xU = (0, XU.k)(), LU = (0, CU.h)("players"), bU = null === LU.localId ? null : null !== (uU = null === (FU = LU.byId[LU.localId]) || void 0 === FU ? void 0 : FU.name) && void 0 !== uU ? uU : null, qU = (0, tU.useMemo)((() => (0, OU.f)(xU.friends, gU, aU.here.map((UU => UU.name)))), [xU.friends, gU, aU.here]), vU = new Map(qU.map((UU => [UU.friend.name.toLowerCase(), UU]))), iU = function(UU) {
+        t: AI,
+        selectedLanguage: cI
+      } = (0, zI.H)(), JI = (0, tI.i)(), qI = (0, kI.g)("players"), wI = null === qI.localId ? null : null !== (RI = null === (sI = qI.byId[qI.localId]) || void 0 === sI ? void 0 : sI.name) && void 0 !== RI ? RI : null, EI = (0, WI.useMemo)((() => (0, GI.l)(JI.friends, TI, QI.here.map((II => II.name)))), [JI.friends, TI, QI.here]), bI = new Map(EI.map((II => [II.friend.name.toLowerCase(), II]))), xI = function(II) {
         let {
-          refused: uU,
-          listed: FU,
-          here: tU,
-          friends: aU,
-          excluded: gU
-        } = UU;
-        const pU = wU(gU),
-          nU = UU => UU.filter((UU => {
-            const uU = UU.toLowerCase();
-            return !pU.has(uU) && (pU.add(uU), !0)
+          refused: RI,
+          listed: sI,
+          here: WI,
+          friends: QI,
+          excluded: TI
+        } = II;
+        const eI = oI(TI),
+          gI = II => II.filter((II => {
+            const RI = II.toLowerCase();
+            return !eI.has(RI) && (eI.add(RI), !0)
           }));
         return {
           added: [],
-          refused: nU(uU),
-          listed: nU(FU),
-          suggested: nU([...tU, ...aU])
+          refused: gI(RI),
+          listed: gI(sI),
+          suggested: gI([...WI, ...QI])
         }
       }({
-        refused: aU.refused.map((UU => UU.name)),
-        listed: pU,
-        here: aU.here.map((UU => UU.name)),
-        friends: qU.flatMap((UU => "here" === UU.place ? [] : [UU.friend.name])),
-        excluded: [...null === bU ? [] : [bU], ...[...aU.here, ...aU.away].flatMap((UU => "none" === UU.role || (0, OU.i)(pU, UU.name) ? [] : [UU.name]))]
-      }), [sU] = (0, tU.useState)(iU), [hU, EU] = (0, tU.useState)([]), yU = function(UU, uU, FU) {
-        const tU = wU(FU),
-          aU = wU([...FU, ...UU.refused, ...UU.listed, ...UU.suggested]),
-          gU = FU => [...UU[FU].filter((UU => !tU.has(UU.toLowerCase()))), ...uU[FU].filter((UU => {
-            const uU = UU.toLowerCase();
-            return !aU.has(uU) && (aU.add(uU), !0)
+        refused: QI.refused.map((II => II.name)),
+        listed: eI,
+        here: QI.here.map((II => II.name)),
+        friends: EI.flatMap((II => "here" === II.place ? [] : [II.friend.name])),
+        excluded: [...null === wI ? [] : [wI], ...[...QI.here, ...QI.away].flatMap((II => "none" === II.role || (0, GI.n)(eI, II.name) ? [] : [II.name]))]
+      }), [SI] = (0, WI.useState)(xI), [vI, KI] = (0, WI.useState)([]), rI = function(II, RI, sI) {
+        const WI = oI(sI),
+          QI = oI([...sI, ...II.refused, ...II.listed, ...II.suggested]),
+          TI = sI => [...II[sI].filter((II => !WI.has(II.toLowerCase()))), ...RI[sI].filter((II => {
+            const RI = II.toLowerCase();
+            return !QI.has(RI) && (QI.add(RI), !0)
           }))];
         return {
-          added: [...FU],
-          refused: gU("refused"),
-          listed: gU("listed"),
-          suggested: gU("suggested")
+          added: [...sI],
+          refused: TI("refused"),
+          listed: TI("listed"),
+          suggested: TI("suggested")
         }
-      }(sU, iU, hU), zU = (UU, uU) => {
-        var FU, tU;
-        const gU = UU.toLowerCase(),
-          pU = vU.get(gU),
-          dU = aU.here.find((UU => UU.name.toLowerCase() === gU)),
-          KU = aU.refused.find((UU => UU.name.toLowerCase() === gU)),
-          xU = null !== (FU = null === AU || void 0 === AU ? void 0 : AU(UU)) && void 0 !== FU ? FU : null;
-        let LU = null;
-        xU ? LU = (0, SU.jsx)(ZU, {
-          status: xU
-        }) : KU ? LU = cU(oU, WU.code, "lobbyManage:triedToJoinAgo", KU.at, Date.now()) : pU && dU ? LU = oU("lobbyManage:friendHere") : pU ? LU = "online" === pU.place ? oU("lobbyManage:friendOnline") : oU("lobbyManage:friend") : dU && (LU = oU("lobbyManage:hereStatus"));
-        let eU = null !== (tU = null === pU || void 0 === pU ? void 0 : pU.friend) && void 0 !== tU ? tU : (0, PU.h)(UU, null);
-        return !pU && null !== dU && void 0 !== dU && dU.id && (eU = (0, GU.g)(dU.id, dU.name).playerSocialPreview), (0, SU.jsx)(HU.d, {
-          playerSocialPreview: eU,
-          isFriend: void 0 !== pU,
+      }(SI, xI, vI), jI = (II, RI) => {
+        var sI, WI;
+        const TI = II.toLowerCase(),
+          eI = bI.get(TI),
+          OI = QI.here.find((II => II.name.toLowerCase() === TI)),
+          zI = QI.refused.find((II => II.name.toLowerCase() === TI)),
+          JI = null !== (sI = null === lI || void 0 === lI ? void 0 : lI(II)) && void 0 !== sI ? sI : null;
+        let qI = null;
+        JI ? qI = (0, ZI.jsx)(LI, {
+          status: JI
+        }) : zI ? qI = dI(AI, cI.code, "lobbyManage:triedToJoinAgo", zI.at, Date.now()) : eI && OI ? qI = AI("lobbyManage:friendHere") : eI ? qI = "online" === eI.place ? AI("lobbyManage:friendOnline") : AI("lobbyManage:friend") : OI && (qI = AI("lobbyManage:hereStatus"));
+        let XI = null !== (WI = null === eI || void 0 === eI ? void 0 : eI.friend) && void 0 !== WI ? WI : (0, pI.h)(II, null);
+        return !eI && null !== OI && void 0 !== OI && OI.id && (XI = (0, HI.h)(OI.id, OI.name).playerSocialPreview), (0, ZI.jsx)(NI.e, {
+          playerSocialPreview: XI,
+          isFriend: void 0 !== eI,
           hideFriendBadge: !0,
-          status: LU,
-          zIndex: uU,
-          Bo: {
-            on: nU(UU),
-            onChange: uU => {
-              NU(UU, uU)
+          status: qI,
+          zIndex: RI,
+          nA: {
+            on: gI(II),
+            onChange: RI => {
+              MI(II, RI)
             }
           }
-        }, gU)
-      }, JU = [...yU.added, ...yU.refused];
-      return (0, SU.jsxs)("div", {
+        }, TI)
+      }, nI = [...rI.added, ...rI.refused];
+      return (0, ZI.jsxs)("div", {
         className: "LobbyManageBox",
-        children: [(0, SU.jsx)(eU.c, {
-          label: oU("worldSocial:whitelist"),
-          meta: pU.length
-        }), (0, SU.jsx)(mU.c, {
-          label: oU("lobbyManage:add"),
+        children: [(0, ZI.jsx)(XI.e, {
+          label: AI("worldSocial:whitelist"),
+          meta: eI.length
+        }), (0, ZI.jsx)(aI.e, {
+          label: AI("lobbyManage:add"),
           icon: "user-check",
-          placeholder: oU("socialBar:enterPlayerName"),
-          onSubmit: async UU => {
-            const uU = await dU(UU);
-            return uU.ok && EU((uU => [UU, ...uU])), uU
+          placeholder: AI("socialBar:enterPlayerName"),
+          onSubmit: async II => {
+            const RI = await OI(II);
+            return RI.ok && KI((RI => [II, ...RI])), RI
           }
-        }), JU.length > 0 && (0, SU.jsx)("div", {
+        }), nI.length > 0 && (0, ZI.jsx)("div", {
           className: "PlayerRows",
-          children: JU.map(((UU, uU) => zU(UU, JU.length - uU)))
-        }), (0, SU.jsx)(jU, {
-          names: yU.listed,
+          children: nI.map(((II, RI) => jI(II, nI.length - RI)))
+        }), (0, ZI.jsx)(CI, {
+          names: rI.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: oU("lobbyManage:allOnWhitelist", {
-            count: yU.listed.length
+          moreLabel: AI("lobbyManage:allOnWhitelist", {
+            count: rI.listed.length
           }),
-          renderRow: zU
-        }), (0, SU.jsx)(jU, {
-          names: yU.suggested,
+          renderRow: jI
+        }), (0, ZI.jsx)(CI, {
+          names: rI.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: oU("lobbyManage:allCount", {
-            count: yU.suggested.length
+          moreLabel: AI("lobbyManage:allCount", {
+            count: rI.suggested.length
           }),
-          renderRow: zU
+          renderRow: jI
         })]
       })
     }
 
-    function VU(UU) {
+    function yI(II) {
       let {
-        manage: uU,
-        listing: FU
-      } = UU;
+        manage: RI,
+        listing: sI
+      } = II;
       const {
-        t: tU
-      } = (0, KU.C)(), gU = (UU, FU) => ((0, aU.reportAnalyticsClick)({
+        t: WI
+      } = (0, zI.H)(), TI = (II, sI) => ((0, QI.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: UU
-      }), uU.send({
+        value: II
+      }), RI.send({
         type: "setListing",
-        field: UU,
-        value: FU
-      }, `listing:${UU}`)), pU = UU => {
-        const FU = uU.statusOf(`listing:${UU}`);
-        return FU && !FU.ok && (0, SU.jsx)("div", {
+        field: II,
+        value: sI
+      }, `listing:${II}`)), eI = II => {
+        const sI = RI.statusOf(`listing:${II}`);
+        return sI && !sI.ok && (0, ZI.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, SU.jsx)(ZU, {
-            status: FU
+          children: (0, ZI.jsx)(LI, {
+            status: sI
           })
         })
       };
-      return (0, SU.jsxs)("div", {
+      return (0, ZI.jsxs)("div", {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, SU.jsx)(eU.c, {
-          label: tU("lobbyManage:inWorldsList")
-        }), (0, SU.jsxs)("div", {
+        children: [(0, ZI.jsx)(XI.e, {
+          label: WI("lobbyManage:inWorldsList")
+        }), (0, ZI.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, SU.jsx)("div", {
+          children: [(0, ZI.jsx)("div", {
             className: "SliderText",
-            children: tU("lobbyManage:description")
-          }), (0, SU.jsx)(QU, {
-            value: FU.description,
-            ariaLabel: tU("lobbyManage:description"),
+            children: WI("lobbyManage:description")
+          }), (0, ZI.jsx)(FI, {
+            value: sI.description,
+            ariaLabel: WI("lobbyManage:description"),
             wide: !0,
-            onSave: UU => gU("description", UU)
+            onSave: II => TI("description", II)
           })]
-        }), pU("description"), (0, SU.jsxs)("div", {
+        }), eI("description"), (0, ZI.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, SU.jsx)("div", {
+          children: [(0, ZI.jsx)("div", {
             className: "SliderText",
-            children: tU("lobbyManage:emojis")
-          }), (0, SU.jsx)(QU, {
-            value: FU.emojis,
-            ariaLabel: tU("lobbyManage:emojis"),
-            onSave: UU => gU("emojis", UU)
+            children: WI("lobbyManage:emojis")
+          }), (0, ZI.jsx)(FI, {
+            value: sI.emojis,
+            ariaLabel: WI("lobbyManage:emojis"),
+            onSave: II => TI("emojis", II)
           })]
-        }), pU("emojis"), (0, SU.jsxs)("div", {
+        }), eI("emojis"), (0, ZI.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, SU.jsx)("div", {
+          children: [(0, ZI.jsx)("div", {
             className: "SliderText",
-            children: tU("lobbyManage:colour")
-          }), (0, SU.jsx)(DU, {
-            value: FU.colour,
-            ariaLabel: tU("lobbyManage:colour"),
-            onSave: UU => {
-              gU("colour", UU)
+            children: WI("lobbyManage:colour")
+          }), (0, ZI.jsx)(hI, {
+            value: sI.colour,
+            ariaLabel: WI("lobbyManage:colour"),
+            onSave: II => {
+              TI("colour", II)
             }
           })]
-        }), pU("colour")]
+        }), eI("colour")]
       })
     }
 
-    function DU(UU) {
+    function hI(II) {
       let {
-        value: uU,
-        ariaLabel: FU,
-        onSave: aU
-      } = UU;
-      const gU = (0, tU.useRef)(null),
-        pU = (0, tU.useRef)({
-          value: uU,
-          onSave: aU
+        value: RI,
+        ariaLabel: sI,
+        onSave: QI
+      } = II;
+      const TI = (0, WI.useRef)(null),
+        eI = (0, WI.useRef)({
+          value: RI,
+          onSave: QI
         });
-      pU.current = {
-        value: uU,
-        onSave: aU
+      eI.current = {
+        value: RI,
+        onSave: QI
       };
-      const nU = (0, tU.useRef)(null),
-        NU = (0, tU.useRef)(!1),
-        dU = UU => {
-          NU.current && UU.value !== pU.current.value && UU.value !== nU.current && (nU.current = UU.value, pU.current.onSave(UU.value))
+      const gI = (0, WI.useRef)(null),
+        MI = (0, WI.useRef)(!1),
+        OI = II => {
+          MI.current && II.value !== eI.current.value && II.value !== gI.current && (gI.current = II.value, eI.current.onSave(II.value))
         };
-      return (0, tU.useEffect)((() => {
-        gU.current && document.activeElement !== gU.current && (gU.current.value = uU)
-      }), [uU]), (0, tU.useEffect)((() => {
-        const UU = gU.current,
-          uU = () => {
-            dU(UU)
+      return (0, WI.useEffect)((() => {
+        TI.current && document.activeElement !== TI.current && (TI.current.value = RI)
+      }), [RI]), (0, WI.useEffect)((() => {
+        const II = TI.current,
+          RI = () => {
+            OI(II)
           };
-        return UU.addEventListener("change", uU), () => {
-          UU.removeEventListener("change", uU), dU(UU)
+        return II.addEventListener("change", RI), () => {
+          II.removeEventListener("change", RI), OI(II)
         }
-      }), []), (0, SU.jsx)("input", {
-        ref: gU,
+      }), []), (0, ZI.jsx)("input", {
+        ref: TI,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: uU,
-        "aria-label": FU,
+        defaultValue: RI,
+        "aria-label": sI,
         onInput: () => {
-          NU.current = !0
+          MI.current = !0
         },
-        onBlur: UU => {
-          dU(UU.currentTarget)
+        onBlur: II => {
+          OI(II.currentTarget)
         }
       })
     }
 
-    function Uu(UU) {
+    function IR(II) {
       let {
-        manage: uU
-      } = UU;
+        manage: RI
+      } = II;
       const {
-        lobbyName: FU,
-        shownLobbyName: tU
-      } = (0, CU.h)("connectedGame");
-      return uU.state.you.canSetVisibility && null !== FU ? (0, SU.jsx)(Fu, {
-        manage: uU,
-        lobbyName: FU,
-        worldCode: null !== tU && void 0 !== tU ? tU : FU
-      }, FU) : (0, SU.jsx)(tu, {
-        manage: uU,
-        lobbyName: null !== FU && void 0 !== FU ? FU : ""
+        lobbyName: sI,
+        shownLobbyName: WI
+      } = (0, kI.g)("connectedGame");
+      return RI.state.you.canSetVisibility && null !== sI ? (0, ZI.jsx)(sR, {
+        manage: RI,
+        lobbyName: sI,
+        worldCode: null !== WI && void 0 !== WI ? WI : sI
+      }, sI) : (0, ZI.jsx)(WR, {
+        manage: RI,
+        lobbyName: null !== sI && void 0 !== sI ? sI : ""
       })
     }
 
-    function uu(UU) {
-      return UU.map((UU => UU.toLowerCase())).sort().join(",")
+    function RR(II) {
+      return II.map((II => II.toLowerCase())).sort().join(",")
     }
 
-    function Fu(UU) {
-      var uU;
+    function sR(II) {
+      var RI;
       let {
-        manage: FU,
-        lobbyName: gU,
-        worldCode: pU
-      } = UU;
+        manage: sI,
+        lobbyName: TI,
+        worldCode: eI
+      } = II;
       const {
-        t: nU
-      } = (0, KU.C)(), {
-        settings: NU,
-        loading: dU,
-        change: AU,
-        retry: oU,
-        refresh: WU
-      } = (0, RU.l)(gU), xU = (0, XU.k)(), {
-        state: bU
-      } = FU, qU = (0, tU.useRef)(NU);
-      qU.current = NU;
-      const CU = uu(null !== (uU = bU.whitelist) && void 0 !== uU ? uU : []),
-        iU = null !== bU.whitelist;
-      (0, tU.useEffect)((() => {
-        const UU = qU.current;
-        null !== UU && (UU.visibility !== bU.visibility || iU && uu(UU.whitelist) !== CU) && WU()
-      }), [bU.visibility, CU, iU, WU]);
-      const sU = async (UU, uU) => {
-        let FU = null;
-        return await AU(UU, uU, {
+        t: gI
+      } = (0, zI.H)(), {
+        settings: MI,
+        loading: OI,
+        change: lI,
+        retry: AI,
+        refresh: cI
+      } = (0, fI.j)(TI), JI = (0, tI.i)(), {
+        state: wI
+      } = sI, EI = (0, WI.useRef)(MI);
+      EI.current = MI;
+      const kI = RR(null !== (RI = wI.whitelist) && void 0 !== RI ? RI : []),
+        xI = null !== wI.whitelist;
+      (0, WI.useEffect)((() => {
+        const II = EI.current;
+        null !== II && (II.visibility !== wI.visibility || xI && RR(II.whitelist) !== kI) && cI()
+      }), [wI.visibility, kI, xI, cI]);
+      const SI = async (II, RI) => {
+        let sI = null;
+        return await lI(II, RI, {
           quiet: !0,
-          onAnswer: UU => {
-            FU = UU
+          onAnswer: II => {
+            sI = II
           }
-        }), FU
-      }, GU = (UU, uU) => {
-        null !== uU && "error" in uU && FU.showStatus(UU, {
+        }), sI
+      }, HI = (II, RI) => {
+        null !== RI && "error" in RI && sI.showStatus(II, {
           ok: !1,
-          text: [nU(uU.error)]
+          text: [gI(RI.error)]
         })
-      }, PU = async UU => {
-        if (null === NU || UU === NU.visibility) return;
-        (0, aU.reportAnalyticsClick)({
+      }, pI = async II => {
+        if (null === MI || II === MI.visibility) return;
+        (0, QI.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: UU
+          value: II
         });
-        const uU = "whitelist" === UU ? (0, OU.d)((0, OU.f)(xU.friends, gU, bU.here.map((UU => UU.name))), (0, TU.d)(gU), NU.whitelist) : [],
-          FU = await sU({
-            setVisibility: UU
-          }, (uU => ({
-            ...uU,
-            visibility: UU
+        const RI = "whitelist" === II ? (0, GI.h)((0, GI.l)(JI.friends, TI, wI.here.map((II => II.name))), (0, uI.d)(TI), MI.whitelist) : [],
+          sI = await SI({
+            setVisibility: II
+          }, (RI => ({
+            ...RI,
+            visibility: II
           })));
-        GU("mode", FU), null === FU || "error" in FU || await (async UU => {
-          for (const uU of (0, OU.k)(UU, MU.F))
-            if (!await AU({
-                whitelistAdd: uU
-              }, (UU => (0, OU.r)(UU, uU, !0)))) return !1;
+        HI("mode", sI), null === sI || "error" in sI || await (async II => {
+          for (const RI of (0, GI.r)(II, BI.D))
+            if (!await lI({
+                whitelistAdd: RI
+              }, (II => (0, GI.y)(II, RI, !0)))) return !1;
           return !0
-        })(uU)
-      }, hU = (0, tU.useMemo)((() => {
-        var UU;
-        if (null === NU) return [];
-        const uU = null !== (UU = bU.whitelist) && void 0 !== UU ? UU : [];
-        return [...uU.filter((UU => (0, OU.i)(NU.whitelist, UU))), ...NU.whitelist.filter((UU => !(0, OU.i)(uU, UU)))]
-      }), [NU, bU.whitelist]), EU = FU.statusOf("mode");
-      return (0, SU.jsxs)("div", {
+        })(RI)
+      }, vI = (0, WI.useMemo)((() => {
+        var II;
+        if (null === MI) return [];
+        const RI = null !== (II = wI.whitelist) && void 0 !== II ? II : [];
+        return [...RI.filter((II => (0, GI.n)(MI.whitelist, II))), ...MI.whitelist.filter((II => !(0, GI.n)(RI, II)))]
+      }), [MI, wI.whitelist]), KI = sI.statusOf("mode");
+      return (0, ZI.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, SU.jsxs)("div", {
+        children: [(0, ZI.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, SU.jsx)(eU.c, {
-            label: nU("worldSocial:whoCanJoin")
-          }), null === NU && dU && (0, SU.jsx)("div", {
+          children: [(0, ZI.jsx)(XI.e, {
+            label: gI("worldSocial:whoCanJoin")
+          }), null === MI && OI && (0, ZI.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, SU.jsx)(LU.d, {})
-          }), null === NU && !dU && (0, SU.jsx)(vU.j, {
+            children: (0, ZI.jsx)(qI.b, {})
+          }), null === MI && !OI && (0, ZI.jsx)(bI.k, {
             className: "SmallTextLight",
-            onClick: oU,
-            children: nU("worldSocial:loadFailed")
-          }), null !== NU && (0, SU.jsx)(fU.e, {
-            visibility: NU.visibility,
-            onPick: UU => {
-              PU(UU)
+            onClick: AI,
+            children: gI("worldSocial:loadFailed")
+          }), null !== MI && (0, ZI.jsx)(YI.d, {
+            visibility: MI.visibility,
+            onPick: II => {
+              pI(II)
             }
-          }), EU && (0, SU.jsx)("div", {
+          }), KI && (0, ZI.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, SU.jsx)(ZU, {
-              status: EU
+            children: (0, ZI.jsx)(LI, {
+              status: KI
             })
-          }), null !== NU && "private" !== NU.visibility && (0, SU.jsx)(lU.b, {
-            worldCode: pU,
+          }), null !== MI && "private" !== MI.visibility && (0, ZI.jsx)(UI.c, {
+            worldCode: eI,
             message: null
           })]
-        }), "whitelist" === (null === NU || void 0 === NU ? void 0 : NU.visibility) && (0, SU.jsx)(YU, {
-          state: bU,
-          lobbyName: gU,
-          listed: hU,
-          isListed: UU => (0, OU.i)(NU.whitelist, UU),
-          rC: (UU, uU) => {
-            (0, aU.reportAnalyticsClick)(uU ? {
+        }), "whitelist" === (null === MI || void 0 === MI ? void 0 : MI.visibility) && (0, ZI.jsx)(PI, {
+          state: wI,
+          lobbyName: TI,
+          listed: vI,
+          isListed: II => (0, GI.n)(MI.whitelist, II),
+          zk: (II, RI) => {
+            (0, QI.reportAnalyticsClick)(RI ? {
               id: "lobby_manage.whitelist_add",
-              value: "Bo"
+              value: "nA"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), sU(uU ? {
-              whitelistAdd: [UU]
+            }), SI(RI ? {
+              whitelistAdd: [II]
             } : {
-              whitelistRemove: UU
-            }, (FU => (0, OU.r)(FU, [UU], uU))).then((uU => {
-              GU(`whitelist:${UU.toLowerCase()}`, uU)
+              whitelistRemove: II
+            }, (sI => (0, GI.y)(sI, [II], RI))).then((RI => {
+              HI(`whitelist:${II.toLowerCase()}`, RI)
             }))
           },
-          vy: async UU => {
-            (0, aU.reportAnalyticsClick)({
+          WK: async II => {
+            (0, QI.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const uU = await sU({
-              whitelistAdd: [UU]
-            }, (uU => (0, OU.r)(uU, [UU], !0)));
-            return null === uU ? {
+            const RI = await SI({
+              whitelistAdd: [II]
+            }, (RI => (0, GI.y)(RI, [II], !0)));
+            return null === RI ? {
               ok: !1,
-              error: nU("worldSocial:changeFailed")
-            } : "error" in uU ? {
+              error: gI("worldSocial:changeFailed")
+            } : "error" in RI ? {
               ok: !1,
-              error: nU(uU.error)
-            } : (0, OU.i)(uU.notFound, UU) ? {
+              error: gI(RI.error)
+            } : (0, GI.n)(RI.notFound, II) ? {
               ok: !1,
-              error: nU("lobbyManage:noPlayerCalled", {
-                playerName: UU
+              error: gI("lobbyManage:noPlayerCalled", {
+                playerName: II
               })
             } : {
               ok: !0
             }
           },
-          statusOf: UU => FU.statusOf(`whitelist:${UU.toLowerCase()}`)
-        }), "public" === (null === NU || void 0 === NU ? void 0 : NU.visibility) && null !== bU.listing && (0, SU.jsx)(VU, {
-          manage: FU,
-          listing: bU.listing
+          statusOf: II => sI.statusOf(`whitelist:${II.toLowerCase()}`)
+        }), "public" === (null === MI || void 0 === MI ? void 0 : MI.visibility) && null !== wI.listing && (0, ZI.jsx)(yI, {
+          manage: sI,
+          listing: wI.listing
         })]
       })
     }
 
-    function tu(UU) {
-      var uU;
+    function WR(II) {
+      var RI;
       let {
-        manage: FU,
-        lobbyName: tU
-      } = UU;
+        manage: sI,
+        lobbyName: WI
+      } = II;
       const {
-        t: gU
-      } = (0, KU.C)(), {
-        state: pU
-      } = FU, nU = AU(), NU = null !== (uU = pU.whitelist) && void 0 !== uU ? uU : [];
-      return (0, SU.jsxs)("div", {
+        t: TI
+      } = (0, zI.H)(), {
+        state: eI
+      } = sI, gI = lI(), MI = null !== (RI = eI.whitelist) && void 0 !== RI ? RI : [];
+      return (0, ZI.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, SU.jsxs)("div", {
+        children: [(0, ZI.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, SU.jsx)(eU.c, {
-            label: gU("worldSocial:whoCanJoin")
-          }), (0, SU.jsx)("div", {
+          children: [(0, ZI.jsx)(XI.e, {
+            label: TI("worldSocial:whoCanJoin")
+          }), (0, ZI.jsx)("div", {
             className: "LobbyManageModeText",
-            children: gU(`worldSocial:${pU.visibility}`)
+            children: TI(`worldSocial:${eI.visibility}`)
           })]
-        }), "whitelist" === pU.visibility && pU.you.canEditWhitelist && (0, SU.jsx)(YU, {
-          state: pU,
-          lobbyName: tU,
-          listed: NU,
-          isListed: UU => {
-            var uU;
-            return null !== (uU = nU.get(UU.toLowerCase())) && void 0 !== uU ? uU : (0, OU.i)(NU, UU)
+        }), "whitelist" === eI.visibility && eI.you.canEditWhitelist && (0, ZI.jsx)(PI, {
+          state: eI,
+          lobbyName: WI,
+          listed: MI,
+          isListed: II => {
+            var RI;
+            return null !== (RI = gI.get(II.toLowerCase())) && void 0 !== RI ? RI : (0, GI.n)(MI, II)
           },
-          rC: (UU, uU) => {
-            (0, aU.reportAnalyticsClick)(uU ? {
+          zk: (II, RI) => {
+            (0, QI.reportAnalyticsClick)(RI ? {
               id: "lobby_manage.whitelist_add",
-              value: "Bo"
+              value: "nA"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const tU = UU.toLowerCase();
-            nU.hold(tU, uU, FU.send(uU ? {
+            const WI = II.toLowerCase();
+            gI.hold(WI, RI, sI.send(RI ? {
               type: "whitelistAdd",
-              names: [UU]
+              names: [II]
             } : {
               type: "whitelistRemove",
-              name: UU
-            }, `whitelist:${tU}`))
+              name: II
+            }, `whitelist:${WI}`))
           },
-          vy: async UU => {
-            (0, aU.reportAnalyticsClick)({
+          WK: async II => {
+            (0, QI.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const uU = await FU.send({
+            const RI = await sI.send({
               type: "whitelistAdd",
-              names: [UU]
+              names: [II]
             }, "whitelist-field");
-            return uU.ok ? {
+            return RI.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, SU.jsx)(zU.c, {
-                text: uU.message
+              error: (0, ZI.jsx)(jI.c, {
+                text: RI.message
               })
             }
           },
-          statusOf: UU => FU.statusOf(`whitelist:${UU.toLowerCase()}`)
-        }), "public" === pU.visibility && null !== pU.listing && (0, SU.jsx)(VU, {
-          manage: FU,
-          listing: pU.listing
+          statusOf: II => sI.statusOf(`whitelist:${II.toLowerCase()}`)
+        }), "public" === eI.visibility && null !== eI.listing && (0, ZI.jsx)(yI, {
+          manage: sI,
+          listing: eI.listing
         })]
       })
     }
-    var au = FU(6617),
-      gu = FU(1679);
-    const pu = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const nu = (0, tU.memo)((function(UU) {
-      var uU;
+    var QR = sI(6658),
+      TR = sI(1714);
+    const eR = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const gR = (0, WI.memo)((function(II) {
+      var RI;
       let {
-        rule: FU,
-        value: tU,
-        status: aU,
-        pending: gU,
-        hiddenNames: pU,
-        zk: nU,
-        onAction: NU
-      } = UU;
+        rule: sI,
+        value: WI,
+        status: QI,
+        pending: TI,
+        hiddenNames: eI,
+        mF: gI,
+        onAction: MI
+      } = II;
       const {
-        t: dU
-      } = (0, KU.C)(), AU = UU => nU(FU, UU), oU = (UU, uU) => {
-        NU(FU, UU, uU)
-      }, WU = yU(dU, FU.label, pU), xU = FU.info ? yU(dU, FU.info, pU) : void 0, LU = FU.placeholder ? yU(dU, FU.placeholder, pU) : void 0, eU = (null !== (uU = FU.options) && void 0 !== uU ? uU : []).map((UU => ({
-        value: UU.value,
-        label: yU(dU, UU.label, pU)
-      }))), bU = Math.max(0, ...eU.map((UU => function(UU) {
-        let uU = 0;
-        for (const FU of UU) uU += pu.test(FU) ? 2 : 1;
-        return uU
-      }(UU.label)))), qU = aU && (0, SU.jsx)("div", {
+        t: OI
+      } = (0, zI.H)(), lI = II => gI(sI, II), AI = (II, RI) => {
+        MI(sI, II, RI)
+      }, cI = rI(OI, sI.label, eI), JI = sI.info ? rI(OI, sI.info, eI) : void 0, qI = sI.placeholder ? rI(OI, sI.placeholder, eI) : void 0, XI = (null !== (RI = sI.options) && void 0 !== RI ? RI : []).map((II => ({
+        value: II.value,
+        label: rI(OI, II.label, eI)
+      }))), wI = Math.max(0, ...XI.map((II => function(II) {
+        let RI = 0;
+        for (const sI of II) RI += eR.test(sI) ? 2 : 1;
+        return RI
+      }(II.label)))), EI = QI && (0, ZI.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, SU.jsx)(ZU, {
-          status: aU
+        children: (0, ZI.jsx)(LI, {
+          status: QI
         })
-      }), CU = (0, SU.jsxs)("div", {
+      }), kI = (0, ZI.jsxs)("div", {
         className: "SliderText",
-        children: [WU, void 0 !== xU && (0, SU.jsx)(gu.b, {
+        children: [cI, void 0 !== JI && (0, ZI.jsx)(TR.d, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: xU
+          hoverInfo: JI
         })]
       });
-      return "toggle" === FU.kind ? (0, SU.jsxs)(SU.Fragment, {
-        children: [(0, SU.jsx)(au.c, {
-          label: WU,
-          checked: !0 === tU,
-          circleInfoText: xU,
-          disabled: gU,
-          onClick: AU
-        }), qU]
-      }) : "choice" === FU.kind && eU.length <= 3 ? (0, SU.jsxs)(SU.Fragment, {
-        children: [(0, SU.jsx)(au.d, {
-          label: WU,
-          options: eU,
-          value: String(tU),
-          circleInfoText: xU,
-          onChange: AU
-        }), qU]
-      }) : (0, SU.jsxs)("div", {
+      return "toggle" === sI.kind ? (0, ZI.jsxs)(ZI.Fragment, {
+        children: [(0, ZI.jsx)(QR.e, {
+          label: cI,
+          checked: !0 === WI,
+          circleInfoText: JI,
+          disabled: TI,
+          onClick: lI
+        }), EI]
+      }) : "choice" === sI.kind && XI.length <= 3 ? (0, ZI.jsxs)(ZI.Fragment, {
+        children: [(0, ZI.jsx)(QR.g, {
+          label: cI,
+          options: XI,
+          value: String(WI),
+          circleInfoText: JI,
+          onChange: lI
+        }), EI]
+      }) : (0, ZI.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [CU, "choice" === FU.kind && (0, SU.jsx)("span", {
+        children: [kI, "choice" === sI.kind && (0, ZI.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": bU
+            "--lobby-choice-chars": wI
           },
-          children: (0, SU.jsx)(hU.c, {
-            options: eU,
-            value: String(tU),
-            disabled: gU,
+          children: (0, ZI.jsx)(vI.b, {
+            options: XI,
+            value: String(WI),
+            disabled: TI,
             revealOnOpen: !0,
-            onChange: UU => {
-              AU(UU.value)
+            onChange: II => {
+              lI(II.value)
             }
           })
-        }), ("number" === FU.kind || "text" === FU.kind) && (0, SU.jsx)(QU, {
-          value: null === tU ? "" : String(tU),
-          placeholder: LU,
-          ariaLabel: WU,
-          onSave: UU => {
-            const uU = UU.trim(),
-              tU = Number(uU);
-            return AU("number" === FU.kind && "" !== uU && Number.isFinite(tU) ? tU : uU)
+        }), ("number" === sI.kind || "text" === sI.kind) && (0, ZI.jsx)(FI, {
+          value: null === WI ? "" : String(WI),
+          placeholder: qI,
+          ariaLabel: cI,
+          onSave: II => {
+            const RI = II.trim(),
+              WI = Number(RI);
+            return lI("number" === sI.kind && "" !== RI && Number.isFinite(WI) ? WI : RI)
           }
-        }), "action" === FU.kind && (0, SU.jsxs)("div", {
+        }), "action" === sI.kind && (0, ZI.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [eU.length > 3 && (0, SU.jsx)(hU.c, {
-            options: eU,
+          children: [XI.length > 3 && (0, ZI.jsx)(vI.b, {
+            options: XI,
             value: {
               value: "",
-              label: null !== LU && void 0 !== LU ? LU : WU
+              label: null !== qI && void 0 !== qI ? qI : cI
             },
-            disabled: gU,
+            disabled: TI,
             revealOnOpen: !0,
-            onChange: UU => {
-              oU(UU.value)
+            onChange: II => {
+              AI(II.value)
             }
-          }), eU.length > 0 && eU.length <= 3 && eU.map((UU => (0, SU.jsx)(vU.j, {
+          }), XI.length > 0 && XI.length <= 3 && XI.map((II => (0, ZI.jsx)(bI.k, {
             className: "SmallTextLight",
-            disabled: gU,
+            disabled: TI,
             onClick: () => {
-              oU(UU.value)
+              AI(II.value)
             },
-            children: UU.label
-          }, UU.value))), 0 === eU.length && (0, SU.jsx)(vU.j, {
+            children: II.label
+          }, II.value))), 0 === XI.length && (0, ZI.jsx)(bI.k, {
             className: "SmallTextLight",
-            disabled: gU,
+            disabled: TI,
             onClick: () => {
-              oU()
+              AI()
             },
-            children: null !== LU && void 0 !== LU ? LU : WU
+            children: null !== qI && void 0 !== qI ? qI : cI
           })]
-        }), "names" === FU.kind && (0, SU.jsx)(Nu, {
-          names: Array.isArray(tU) ? tU : [],
-          pending: gU,
-          onAction: oU
-        }), qU]
+        }), "names" === sI.kind && (0, ZI.jsx)(MR, {
+          names: Array.isArray(WI) ? WI : [],
+          pending: TI,
+          onAction: AI
+        }), EI]
       })
     }));
 
-    function Nu(UU) {
+    function MR(II) {
       let {
-        names: uU,
-        pending: FU,
-        onAction: aU
-      } = UU;
+        names: RI,
+        pending: sI,
+        onAction: QI
+      } = II;
       const {
-        t: gU
-      } = (0, KU.C)(), pU = (0, tU.useRef)(null), [nU, NU] = (0, tU.useState)(""), dU = () => {
-        const UU = nU.trim();
-        "" !== UU && (aU(UU, "add"), pU.current && (pU.current.value = ""), NU(""))
+        t: TI
+      } = (0, zI.H)(), eI = (0, WI.useRef)(null), [gI, MI] = (0, WI.useState)(""), OI = () => {
+        const II = gI.trim();
+        "" !== II && (QI(II, "add"), eI.current && (eI.current.value = ""), MI(""))
       };
-      return (0, SU.jsxs)("div", {
+      return (0, ZI.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [uU.map((UU => (0, SU.jsxs)("div", {
+        children: [RI.map((II => (0, ZI.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, SU.jsx)("span", {
+          children: [(0, ZI.jsx)("span", {
             className: "LobbyManageNameText",
-            children: UU
-          }), (0, SU.jsx)(vU.j, {
+            children: II
+          }), (0, ZI.jsx)(bI.k, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: gU("lobbyManage:removeName", {
-              name: UU
+            ariaLabel: TI("lobbyManage:removeName", {
+              name: II
             }),
-            disabled: FU,
+            disabled: sI,
             onClick: () => {
-              aU(UU, "remove")
+              QI(II, "remove")
             },
-            children: (0, SU.jsx)(xU.c, {
+            children: (0, ZI.jsx)(JI.b, {
               name: "xmark"
             })
           })]
-        }, UU))), (0, SU.jsxs)("div", {
+        }, II))), (0, ZI.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, SU.jsx)(JU.c, {
-            domRef: pU,
-            placeholderText: gU("lobbyManage:namePlaceholder"),
-            ariaLabel: gU("lobbyManage:namePlaceholder"),
+          children: [(0, ZI.jsx)(nI.d, {
+            domRef: eI,
+            placeholderText: TI("lobbyManage:namePlaceholder"),
+            ariaLabel: TI("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: UU => {
-              NU(UU)
+            onValueChange: II => {
+              MI(II)
             },
-            onEnter: dU
-          }), (0, SU.jsx)(vU.j, {
+            onEnter: OI
+          }), (0, ZI.jsx)(bI.k, {
             className: "SmallTextLight",
-            disabled: FU || "" === nU.trim(),
-            onClick: dU,
-            children: gU("lobbyManage:addHere")
+            disabled: sI || "" === gI.trim(),
+            onClick: OI,
+            children: TI("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const du = [{
+    const OR = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1154,125 +1154,125 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function Au(UU, uU) {
-      return du.map((FU => {
+    function lR(II, RI) {
+      return OR.map((sI => {
         let {
-          group: tU,
-          title: aU
-        } = FU;
-        const gU = UU.filter((UU => UU.group === tU && void 0 === UU.parent)).map((FU => {
-          const tU = !0 === uU(FU) ? UU.filter((UU => UU.parent === FU.key)) : [];
+          group: WI,
+          title: QI
+        } = sI;
+        const TI = II.filter((II => II.group === WI && void 0 === II.parent)).map((sI => {
+          const WI = !0 === RI(sI) ? II.filter((II => II.parent === sI.key)) : [];
           return {
-            rule: FU,
-            children: tU
+            rule: sI,
+            children: WI
           }
         }));
         return {
-          group: tU,
-          title: aU,
-          items: gU
+          group: WI,
+          title: QI,
+          items: TI
         }
       }))
     }
 
-    function ou(UU) {
-      return UU.flatMap((UU => {
+    function AR(II) {
+      return II.flatMap((II => {
         let {
-          items: uU
-        } = UU;
-        return uU.flatMap((UU => {
+          items: RI
+        } = II;
+        return RI.flatMap((II => {
           let {
-            rule: uU,
-            children: FU
-          } = UU;
-          return [uU, ...FU]
+            rule: RI,
+            children: sI
+          } = II;
+          return [RI, ...sI]
         }))
       }))
     }
 
-    function Wu(UU) {
+    function cR(II) {
       let {
-        manage: uU,
-        rowsShown: FU
-      } = UU;
+        manage: RI,
+        rowsShown: sI
+      } = II;
       const {
-        t: gU
-      } = (0, KU.C)(), pU = (0, CU.h)("hiddenPlayerNames"), {
-        rules: nU
-      } = uU.state, NU = AU(), dU = UU => {
-        const uU = NU.get(UU.key);
-        return void 0 === uU ? UU.value : uU
-      }, oU = Au(nU, dU), [WU] = (0, tU.useState)((() => ou(oU).map((UU => UU.key)))), xU = FU === 1 / 0 ? null : new Set(WU.slice(0, FU)), LU = UU => null === xU || xU.has(UU.key), {
-        hold: bU
-      } = NU, qU = (0, tU.useCallback)(((UU, FU) => {
-        (0, aU.reportAnalyticsClick)({
+        t: TI
+      } = (0, zI.H)(), eI = (0, kI.g)("hiddenPlayerNames"), {
+        rules: gI
+      } = RI.state, MI = lI(), OI = II => {
+        const RI = MI.get(II.key);
+        return void 0 === RI ? II.value : RI
+      }, AI = lR(gI, OI), [cI] = (0, WI.useState)((() => AR(AI).map((II => II.key)))), JI = sI === 1 / 0 ? null : new Set(cI.slice(0, sI)), qI = II => null === JI || JI.has(II.key), {
+        hold: wI
+      } = MI, EI = (0, WI.useCallback)(((II, sI) => {
+        (0, QI.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: UU.key
+          value: II.key
         });
-        const tU = uU.send({
+        const WI = RI.send({
           type: "setRule",
-          key: UU.key,
-          value: FU
-        }, `rule:${UU.key}`);
-        return bU(UU.key, FU, tU), tU
-      }), [uU, bU]), vU = (0, tU.useCallback)(((UU, FU, tU) => {
-        (0, aU.reportAnalyticsClick)({
+          key: II.key,
+          value: sI
+        }, `rule:${II.key}`);
+        return wI(II.key, sI, WI), WI
+      }), [RI, wI]), bI = (0, WI.useCallback)(((II, sI, WI) => {
+        (0, QI.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: UU.key
-        }), uU.send({
+          value: II.key
+        }), RI.send({
           type: "ruleAction",
-          key: UU.key,
-          ...void 0 === FU ? {} : {
-            arg: FU
+          key: II.key,
+          ...void 0 === sI ? {} : {
+            arg: sI
           },
-          ...void 0 === tU ? {} : {
-            op: tU
+          ...void 0 === WI ? {} : {
+            op: WI
           }
-        }, `rule:${UU.key}`, void 0 === tU ? gU("lobbyManage:setJustNow") : void 0)
-      }), [uU, gU]), iU = UU => {
-        const FU = `rule:${UU.key}`;
-        return (0, SU.jsx)(nu, {
-          rule: UU,
-          value: dU(UU),
-          status: uU.statusOf(FU),
-          pending: uU.isPending(FU),
-          hiddenNames: pU,
-          zk: qU,
-          onAction: vU
-        }, UU.key)
+        }, `rule:${II.key}`, void 0 === WI ? TI("lobbyManage:setJustNow") : void 0)
+      }), [RI, TI]), xI = II => {
+        const sI = `rule:${II.key}`;
+        return (0, ZI.jsx)(gR, {
+          rule: II,
+          value: OI(II),
+          status: RI.statusOf(sI),
+          pending: RI.isPending(sI),
+          hiddenNames: eI,
+          mF: EI,
+          onAction: bI
+        }, II.key)
       };
-      return (0, SU.jsx)("div", {
+      return (0, ZI.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: oU.map((UU => {
+        children: AI.map((II => {
           let {
-            group: uU,
-            title: FU,
-            items: aU
-          } = UU;
-          const pU = aU.filter((UU => {
+            group: RI,
+            title: sI,
+            items: QI
+          } = II;
+          const eI = QI.filter((II => {
             let {
-              rule: uU
-            } = UU;
-            return LU(uU)
+              rule: RI
+            } = II;
+            return qI(RI)
           }));
-          return 0 === pU.length ? null : (0, SU.jsxs)(tU.Fragment, {
-            children: [(0, SU.jsx)(eU.c, {
-              label: gU(FU)
-            }), pU.map((UU => {
+          return 0 === eI.length ? null : (0, ZI.jsxs)(WI.Fragment, {
+            children: [(0, ZI.jsx)(XI.e, {
+              label: TI(sI)
+            }), eI.map((II => {
               let {
-                rule: uU,
-                children: FU
-              } = UU;
-              return 0 === FU.length ? iU(uU) : (0, SU.jsxs)("div", {
+                rule: RI,
+                children: sI
+              } = II;
+              return 0 === sI.length ? xI(RI) : (0, ZI.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [iU(uU), FU.filter(LU).map(iU)]
-              }, uU.key)
+                children: [xI(RI), sI.filter(qI).map(xI)]
+              }, RI.key)
             }))]
-          }, uU)
+          }, RI)
         }))
       })
     }
-    const Ku = {
+    const zR = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1290,427 +1290,427 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      xu = 5,
-      Lu = (0, tU.memo)((function(UU) {
+      JR = 5,
+      qR = (0, WI.memo)((function(II) {
         let {
-          page: uU,
-          manage: FU,
-          leaderboard: aU,
-          focusRequest: gU,
-          onFocused: pU,
-          ruleRowsShown: nU
-        } = UU;
-        return "leaderboard" === uU ? (0, SU.jsx)(tU.Suspense, {
-          fallback: (0, SU.jsx)("div", {
+          page: RI,
+          manage: sI,
+          leaderboard: QI,
+          focusRequest: TI,
+          onFocused: eI,
+          ruleRowsShown: gI
+        } = II;
+        return "leaderboard" === RI ? (0, ZI.jsx)(WI.Suspense, {
+          fallback: (0, ZI.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, SU.jsx)(LU.d, {})
+            children: (0, ZI.jsx)(qI.b, {})
           }),
-          children: aU
-        }) : "joining" === uU ? (0, SU.jsx)(Uu, {
-          manage: FU
-        }) : "rules" === uU ? (0, SU.jsx)(Wu, {
-          manage: FU,
-          rowsShown: nU
-        }) : (0, SU.jsx)(BU, {
-          manage: FU,
-          focusRequest: gU,
-          onFocused: pU
+          children: QI
+        }) : "joining" === RI ? (0, ZI.jsx)(IR, {
+          manage: sI
+        }) : "rules" === RI ? (0, ZI.jsx)(cR, {
+          manage: sI,
+          rowsShown: gI
+        }) : (0, ZI.jsx)(DI, {
+          manage: sI,
+          focusRequest: TI,
+          onFocused: eI
         })
       }));
 
-    function eu(UU) {
+    function XR(II) {
       let {
-        page: uU
-      } = UU;
+        page: RI
+      } = II;
       const {
-        t: FU
-      } = (0, KU.C)(), tU = Ku[uU];
-      return (0, SU.jsxs)(SU.Fragment, {
-        children: [(0, SU.jsx)(xU.c, {
-          name: tU.icon
-        }), " ", (0, SU.jsx)("span", {
+        t: sI
+      } = (0, zI.H)(), WI = zR[RI];
+      return (0, ZI.jsxs)(ZI.Fragment, {
+        children: [(0, ZI.jsx)(JI.b, {
+          name: WI.icon
+        }), " ", (0, ZI.jsx)("span", {
           className: "LobbyManagePageTitle",
-          children: FU(tU.title)
+          children: sI(WI.title)
         })]
       })
     }
 
-    function bu(UU) {
-      var uU;
+    function wR(II) {
+      var RI;
       const {
-        t: FU
-      } = (0, KU.C)(), {
-        pages: gU,
-        landing: pU
-      } = UU, NU = (0, tU.useRef)(null), dU = (0, tU.useRef)(null), AU = (0, tU.useRef)(null), oU = (0, tU.useRef)(new Map), [xU, LU] = (0, tU.useState)(null), CU = (0, tU.useRef)(xU), vU = (0, tU.useRef)(0), [iU, sU] = (0, tU.useState)(gU[0]), GU = null !== xU && void 0 !== xU ? xU : gU.includes(iU) ? iU : gU[0], [PU] = (0, tU.useState)(null !== (uU = null === pU || void 0 === pU ? void 0 : pU.page) && void 0 !== uU ? uU : null), hU = null !== PU && gU.includes(PU) ? [PU, ...gU.filter((UU => UU !== PU))] : gU, [EU] = (0, tU.useState)((() => {
-        const uU = ou(Au(UU.manage.state.rules, (UU => UU.value)));
-        return Math.max(1, Math.ceil(uU.length / xu))
-      })), yU = hU.flatMap((UU => "rules" === UU ? Array(EU).fill(UU) : [UU])), cU = function(UU, uU) {
-        const [FU, aU] = (0, tU.useState)(UU), gU = FU >= uU;
-        return gU && FU !== 1 / 0 && aU(1 / 0), (0, tU.useLayoutEffect)((() => {
-          if (gU) return;
-          let UU = !0;
-          return (0, qU.d)().then((() => {
-            UU && aU((UU => UU + 1))
+        t: sI
+      } = (0, zI.H)(), {
+        pages: TI,
+        landing: eI
+      } = II, MI = (0, WI.useRef)(null), OI = (0, WI.useRef)(null), lI = (0, WI.useRef)(null), AI = (0, WI.useRef)(new Map), [JI, qI] = (0, WI.useState)(null), kI = (0, WI.useRef)(JI), bI = (0, WI.useRef)(0), [xI, SI] = (0, WI.useState)(TI[0]), HI = null !== JI && void 0 !== JI ? JI : TI.includes(xI) ? xI : TI[0], [pI] = (0, WI.useState)(null !== (RI = null === eI || void 0 === eI ? void 0 : eI.page) && void 0 !== RI ? RI : null), vI = null !== pI && TI.includes(pI) ? [pI, ...TI.filter((II => II !== pI))] : TI, [KI] = (0, WI.useState)((() => {
+        const RI = AR(lR(II.manage.state.rules, (II => II.value)));
+        return Math.max(1, Math.ceil(RI.length / JR))
+      })), rI = vI.flatMap((II => "rules" === II ? Array(KI).fill(II) : [II])), dI = function(II, RI) {
+        const [sI, QI] = (0, WI.useState)(II), TI = sI >= RI;
+        return TI && sI !== 1 / 0 && QI(1 / 0), (0, WI.useLayoutEffect)((() => {
+          if (TI) return;
+          let II = !0;
+          return (0, EI.d)().then((() => {
+            II && QI((II => II + 1))
           })), () => {
-            UU = !1
+            II = !1
           }
-        }), [FU, gU]), gU ? 1 / 0 : FU
-      }(1, yU.length), zU = yU.slice(0, cU), JU = new Set(zU), ZU = cU < yU.length, jU = ZU ? zU.filter((UU => "rules" === UU)).length * xu : 1 / 0, QU = (0, tU.useRef)(UU.focusRequest);
-      QU.current = UU.focusRequest;
-      const rU = UU => {
-          CU.current = UU, LU(UU)
+        }), [sI, TI]), TI ? 1 / 0 : sI
+      }(1, rI.length), jI = rI.slice(0, dI), nI = new Set(jI), LI = dI < rI.length, CI = LI ? jI.filter((II => "rules" === II)).length * JR : 1 / 0, FI = (0, WI.useRef)(II.focusRequest);
+      FI.current = II.focusRequest;
+      const iI = II => {
+          kI.current = II, qI(II)
         },
-        IU = () => {
-          var UU, uU;
-          NU.current.style.scrollPaddingTop = `${null!==(UU=null===(uU=AU.current)||void 0===uU?void 0:uU.offsetHeight)&&void 0!==UU?UU:0}px`
+        mI = () => {
+          var II, RI;
+          MI.current.style.scrollPaddingTop = `${null!==(II=null===(RI=lI.current)||void 0===RI?void 0:RI.offsetHeight)&&void 0!==II?II:0}px`
         },
-        kU = UU => {
-          const uU = NU.current,
-            FU = oU.current.get(UU);
-          if (void 0 === FU) return;
-          const tU = document.activeElement,
-            aU = QU.current,
-            gU = null === aU ? null : FU.querySelector(`[data-lobby-manage-row="${CSS.escape(aU.name)}"]`);
-          IU(), tU instanceof HTMLElement && null !== gU && void 0 !== gU && gU.contains(tU) ? tU.scrollIntoView({
+        VI = II => {
+          const RI = MI.current,
+            sI = AI.current.get(II);
+          if (void 0 === sI) return;
+          const WI = document.activeElement,
+            QI = FI.current,
+            TI = null === QI ? null : sI.querySelector(`[data-lobby-manage-row="${CSS.escape(QI.name)}"]`);
+          mI(), WI instanceof HTMLElement && null !== TI && void 0 !== TI && TI.contains(WI) ? WI.scrollIntoView({
             block: "center"
-          }) : null === FU.previousElementSibling ? uU.scrollTop = 0 : FU.scrollIntoView({
+          }) : null === sI.previousElementSibling ? RI.scrollTop = 0 : sI.scrollIntoView({
             block: "start"
-          }), vU.current = uU.scrollTop
+          }), bI.current = RI.scrollTop
         },
-        BU = UU => {
-          (0, aU.reportAnalyticsClick)({
+        DI = II => {
+          (0, QI.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: UU
-          }), rU(UU), kU(UU)
+            value: II
+          }), iI(II), VI(II)
         },
-        MU = () => {
-          var UU, uU;
-          const FU = NU.current,
-            tU = FU.getBoundingClientRect().top + (null !== (UU = null === (uU = AU.current) || void 0 === uU ? void 0 : uU.offsetHeight) && void 0 !== UU ? UU : 0),
-            aU = gU.map((UU => {
-              var uU, FU;
-              return (null !== (uU = null === (FU = oU.current.get(UU)) || void 0 === FU ? void 0 : FU.getBoundingClientRect().top) && void 0 !== uU ? uU : 1 / 0) - tU
+        BI = () => {
+          var II, RI;
+          const sI = MI.current,
+            WI = sI.getBoundingClientRect().top + (null !== (II = null === (RI = lI.current) || void 0 === RI ? void 0 : RI.offsetHeight) && void 0 !== II ? II : 0),
+            QI = TI.map((II => {
+              var RI, sI;
+              return (null !== (RI = null === (sI = AI.current.get(II)) || void 0 === sI ? void 0 : sI.getBoundingClientRect().top) && void 0 !== RI ? RI : 1 / 0) - WI
             })),
-            pU = !ZU && FU.scrollTop + FU.clientHeight >= FU.scrollHeight - 1;
-          sU(gU[(0, nU.i)(aU, pU)])
+            eI = !LI && sI.scrollTop + sI.clientHeight >= sI.scrollHeight - 1;
+          SI(TI[(0, gI.f)(QI, eI)])
         },
-        XU = () => {
-          null !== CU.current && (rU(null), MU())
+        tI = () => {
+          null !== kI.current && (iI(null), BI())
         };
-      (0, tU.useLayoutEffect)((() => {
-        null !== pU && gU.includes(pU.page) && BU(pU.page)
-      }), [null === pU || void 0 === pU ? void 0 : pU.seq]), (0, tU.useLayoutEffect)((() => {
-        null === CU.current || gU.includes(CU.current) || XU()
+      (0, WI.useLayoutEffect)((() => {
+        null !== eI && TI.includes(eI.page) && DI(eI.page)
+      }), [null === eI || void 0 === eI ? void 0 : eI.seq]), (0, WI.useLayoutEffect)((() => {
+        null === kI.current || TI.includes(kI.current) || tI()
       }));
       const {
-        onFocused: RU
-      } = UU, fU = (0, tU.useCallback)((UU => {
-        null !== CU.current && kU(CU.current), RU(UU)
-      }), [RU]);
-      (0, tU.useLayoutEffect)((() => {
-        const UU = CU.current;
-        null !== UU && (!ZU || gU.indexOf(yU[cU - 1]) < gU.indexOf(UU)) && kU(UU)
-      }), [cU]), (0, tU.useEffect)((() => {
-        const UU = new ResizeObserver((() => {
-          null !== CU.current ? kU(CU.current) : IU()
+        onFocused: fI
+      } = II, YI = (0, WI.useCallback)((II => {
+        null !== kI.current && VI(kI.current), fI(II)
+      }), [fI]);
+      (0, WI.useLayoutEffect)((() => {
+        const II = kI.current;
+        null !== II && (!LI || TI.indexOf(rI[dI - 1]) < TI.indexOf(II)) && VI(II)
+      }), [dI]), (0, WI.useEffect)((() => {
+        const II = new ResizeObserver((() => {
+          null !== kI.current ? VI(kI.current) : mI()
         }));
-        return UU.observe(NU.current), UU.observe(dU.current), () => {
-          UU.disconnect()
+        return II.observe(MI.current), II.observe(OI.current), () => {
+          II.disconnect()
         }
-      }), []), (0, tU.useLayoutEffect)((() => {
-        const UU = AU.current,
-          uU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".SegmentedToggleOptionSelected");
-        uU && (UU.scrollLeft = Math.min(uU.offsetLeft, Math.max(UU.scrollLeft, uU.offsetLeft + uU.offsetWidth - UU.clientWidth)))
-      }), [GU]);
-      return (0, SU.jsxs)("div", {
-        ref: NU,
+      }), []), (0, WI.useLayoutEffect)((() => {
+        const II = lI.current,
+          RI = null === II || void 0 === II ? void 0 : II.querySelector(".SegmentedToggleOptionSelected");
+        RI && (II.scrollLeft = Math.min(RI.offsetLeft, Math.max(II.scrollLeft, RI.offsetLeft + RI.offsetWidth - II.clientWidth)))
+      }), [HI]);
+      return (0, ZI.jsxs)("div", {
+        ref: MI,
         className: "MenuBody LobbyManageBody",
         onScroll: () => {
-          null === CU.current ? MU() : Math.abs(NU.current.scrollTop - vU.current) > 1 && XU()
+          null === kI.current ? BI() : Math.abs(MI.current.scrollTop - bI.current) > 1 && tI()
         },
-        onClick: UU => {
-          var uU;
-          null !== (uU = AU.current) && void 0 !== uU && uU.contains(UU.target) || XU()
+        onClick: II => {
+          var RI;
+          null !== (RI = lI.current) && void 0 !== RI && RI.contains(II.target) || tI()
         },
-        onFocus: UU => {
-          var uU;
-          const FU = null === CU.current ? null : oU.current.get(CU.current);
-          !FU || FU.contains(UU.target) || null !== (uU = AU.current) && void 0 !== uU && uU.contains(UU.target) || XU()
+        onFocus: II => {
+          var RI;
+          const sI = null === kI.current ? null : AI.current.get(kI.current);
+          !sI || sI.contains(II.target) || null !== (RI = lI.current) && void 0 !== RI && RI.contains(II.target) || tI()
         },
-        children: [gU.length > 1 && (0, SU.jsx)("div", {
-          ref: AU,
+        children: [TI.length > 1 && (0, ZI.jsx)("div", {
+          ref: lI,
           className: "LobbyManageChips",
-          children: (0, SU.jsx)(bU.b, {
-            options: gU.map((UU => ({
-              value: UU,
-              label: (0, SU.jsx)(eu, {
-                page: UU
+          children: (0, ZI.jsx)(wI.c, {
+            options: TI.map((II => ({
+              value: II,
+              label: (0, ZI.jsx)(XR, {
+                page: II
               }),
-              ariaLabel: FU(Ku[UU].title)
+              ariaLabel: sI(zR[II].title)
             }))),
-            value: GU,
+            value: HI,
             padTabs: "2",
-            ariaLabel: FU("lobbyManageEntry:manageLobby"),
+            ariaLabel: sI("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: BU
+            onChange: DI
           })
-        }), (0, SU.jsx)("div", {
-          ref: dU,
-          className: WU()("LobbyManageInner", {
-            Staging: ZU
+        }), (0, ZI.jsx)("div", {
+          ref: OI,
+          className: cI()("LobbyManageInner", {
+            Staging: LI
           }),
-          children: gU.filter((UU => JU.has(UU))).map((uU => {
-            const FU = uU === xU;
-            return (0, SU.jsxs)("section", {
-              ref: UU => {
-                UU ? oU.current.set(uU, UU) : oU.current.delete(uU)
+          children: TI.filter((II => nI.has(II))).map((RI => {
+            const sI = RI === JI;
+            return (0, ZI.jsxs)("section", {
+              ref: II => {
+                II ? AI.current.set(RI, II) : AI.current.delete(RI)
               },
               className: "LobbyManageSection",
-              "data-pad-initial-area": FU || void 0,
-              children: [gU.length > 1 && (0, SU.jsx)("div", {
+              "data-pad-initial-area": sI || void 0,
+              children: [TI.length > 1 && (0, ZI.jsx)("div", {
                 className: "LobbyManageSectionHeading",
-                "data-pad-focusable": FU || void 0,
-                "data-pad-unavailable": FU || void 0,
-                children: (0, SU.jsx)(eU.c, {
-                  label: (0, SU.jsx)(eu, {
-                    page: uU
+                "data-pad-focusable": sI || void 0,
+                "data-pad-unavailable": sI || void 0,
+                children: (0, ZI.jsx)(XI.e, {
+                  label: (0, ZI.jsx)(XR, {
+                    page: RI
                   })
                 })
-              }), (0, SU.jsx)(Lu, {
-                page: uU,
-                manage: UU.manage,
-                leaderboard: UU.leaderboard,
-                focusRequest: UU.focusRequest,
-                onFocused: fU,
-                ruleRowsShown: "rules" === uU ? jU : 1 / 0
+              }), (0, ZI.jsx)(qR, {
+                page: RI,
+                manage: II.manage,
+                leaderboard: II.leaderboard,
+                focusRequest: II.focusRequest,
+                onFocused: YI,
+                ruleRowsShown: "rules" === RI ? CI : 1 / 0
               })]
-            }, uU)
+            }, RI)
           }))
         })]
       })
     }
 
-    function qu(UU) {
-      return void 0 === (null === UU || void 0 === UU ? void 0 : UU.page) ? null : {
-        page: UU.page,
-        seq: UU.seq
+    function ER(II) {
+      return void 0 === (null === II || void 0 === II ? void 0 : II.page) ? null : {
+        page: II.page,
+        seq: II.seq
       }
     }
 
-    function Cu(UU) {
+    function kR(II) {
       let {
-        leaderboard: uU
-      } = UU;
-      const FU = function() {
-          const UU = (0, NU.i)("lobbyManage"),
-            [uU, FU] = (0, tU.useReducer)((UU => UU + 1), 0),
-            [aU] = (0, tU.useState)((() => new dU.e(FU)));
-          return (0, tU.useEffect)((() => {
-            const UU = aU.nextDeadline();
-            if (null === UU) return;
-            const uU = setTimeout((() => {
-              aU.expire(Date.now()), FU()
-            }), Math.max(0, UU - Date.now()));
+        leaderboard: RI
+      } = II;
+      const sI = function() {
+          const II = (0, MI.f)("lobbyManage"),
+            [RI, sI] = (0, WI.useReducer)((II => II + 1), 0),
+            [QI] = (0, WI.useState)((() => new OI.b(sI)));
+          return (0, WI.useEffect)((() => {
+            const II = QI.nextDeadline();
+            if (null === II) return;
+            const RI = setTimeout((() => {
+              QI.expire(Date.now()), sI()
+            }), Math.max(0, II - Date.now()));
             return () => {
-              clearTimeout(uU)
+              clearTimeout(RI)
             }
-          })), (0, tU.useMemo)((() => null === UU ? null : {
-            state: UU,
-            send: (UU, uU, tU) => {
-              const gU = aU.send(UU, uU, null !== tU && void 0 !== tU ? tU : null);
-              return FU(), gU
+          })), (0, WI.useMemo)((() => null === II ? null : {
+            state: II,
+            send: (II, RI, WI) => {
+              const TI = QI.send(II, RI, null !== WI && void 0 !== WI ? WI : null);
+              return sI(), TI
             },
-            statusOf: UU => aU.statusOf(UU, Date.now()),
-            showStatus: (UU, uU) => {
-              aU.show(UU, uU)
+            statusOf: II => QI.statusOf(II, Date.now()),
+            showStatus: (II, RI) => {
+              QI.show(II, RI)
             },
-            isPending: UU => aU.isPending(UU)
-          }), [UU, uU, aU])
+            isPending: II => QI.isPending(II)
+          }), [II, RI, QI])
         }(),
-        AU = (0, nU.l)((0, gU.c)()),
-        oU = (0, pU.l)(),
-        [WU, KU] = (0, tU.useState)((() => qu(oU))),
-        [xU, LU] = (0, tU.useState)(null);
-      return (0, tU.useEffect)((() => {
-        null === oU && (0, aU.reportAnalyticsClick)({
+        lI = (0, gI.i)((0, TI.d)()),
+        AI = (0, eI.g)(),
+        [cI, zI] = (0, WI.useState)((() => ER(AI))),
+        [JI, qI] = (0, WI.useState)(null);
+      return (0, WI.useEffect)((() => {
+        null === AI && (0, QI.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, tU.useEffect)((() => {
-        null !== oU && (KU((UU => (null === UU || void 0 === UU ? void 0 : UU.seq) === oU.seq ? UU : qu(oU))), void 0 !== oU.focusName && "players" === oU.page ? LU({
-          name: oU.focusName,
-          seq: oU.seq
-        }) : (0, pU.j)(oU.seq))
-      }), [null === oU || void 0 === oU ? void 0 : oU.seq]), null === FU ? null : (0, SU.jsx)("div", {
+      }), []), (0, WI.useEffect)((() => {
+        null !== AI && (zI((II => (null === II || void 0 === II ? void 0 : II.seq) === AI.seq ? II : ER(AI))), void 0 !== AI.focusName && "players" === AI.page ? qI({
+          name: AI.focusName,
+          seq: AI.seq
+        }) : (0, eI.e)(AI.seq))
+      }), [null === AI || void 0 === AI ? void 0 : AI.seq]), null === sI ? null : (0, ZI.jsx)("div", {
         className: "LobbyManage Menu",
-        children: (0, SU.jsx)(bu, {
-          pages: (0, nU.f)(FU.state, AU),
-          manage: FU,
-          leaderboard: uU,
-          focusRequest: xU,
-          onFocused: pU.j,
-          landing: WU
+        children: (0, ZI.jsx)(wR, {
+          pages: (0, gI.e)(sI.state, lI),
+          manage: sI,
+          leaderboard: RI,
+          focusRequest: JI,
+          onFocused: eI.e,
+          landing: cI
         })
       })
     }
   },
-  39904: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => AU,
-      i: () => NU
+  39715: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => lI,
+      e: () => MI
     });
-    var tU = FU(1833),
-      aU = FU(2430),
-      gU = FU(2400);
-    const pU = 1e4;
-    let nU = 0;
+    var WI = sI(1872),
+      QI = sI(2473),
+      TI = sI(2452);
+    const eI = 1e4;
+    let gI = 0;
 
-    function NU(UU) {
-      const uU = ++nU;
-      return new Promise((FU => {
-        const nU = uU => {
-            NU(), clearTimeout(dU), !1 === (null === uU || void 0 === uU ? void 0 : uU.ok) && (0, tU.reportAnalyticsClick)({
+    function MI(II) {
+      const RI = ++gI;
+      return new Promise((sI => {
+        const gI = RI => {
+            MI(), clearTimeout(OI), !1 === (null === RI || void 0 === RI ? void 0 : RI.ok) && (0, WI.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: UU.type
-            }), FU(uU)
+              value: II.type
+            }), sI(RI)
           },
-          NU = aU.d.subscribe("lobbyManage", (UU => {
-            const FU = function(UU, uU) {
-              var FU;
-              return null !== (FU = null === UU || void 0 === UU ? void 0 : UU.results.find((UU => UU.requestId === uU))) && void 0 !== FU ? FU : null
-            }(UU, uU);
-            null !== FU && nU(FU)
+          MI = QI.c.subscribe("lobbyManage", (II => {
+            const sI = function(II, RI) {
+              var sI;
+              return null !== (sI = null === II || void 0 === II ? void 0 : II.results.find((II => II.requestId === RI))) && void 0 !== sI ? sI : null
+            }(II, RI);
+            null !== sI && gI(sI)
           })),
-          dU = setTimeout((() => {
-            nU(null)
-          }), pU);
-        gU.gameBridge.send("lobbyManage", {
-          ...UU,
-          requestId: uU
+          OI = setTimeout((() => {
+            gI(null)
+          }), eI);
+        TI.gameBridge.send("lobbyManage", {
+          ...II,
+          requestId: RI
         })
       }))
     }
-    const dU = [{
+    const OI = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class AU {
-      constructor(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NU;
-        this.onChange = UU, this.sendAction = uU, this.pending = new Map, this.statuses = new Map
+    class lI {
+      constructor(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MI;
+        this.onChange = II, this.sendAction = RI, this.pending = new Map, this.statuses = new Map
       }
-      send(UU, uU, FU) {
-        var tU;
-        return this.statuses.delete(uU), this.pending.set(uU, (null !== (tU = this.pending.get(uU)) && void 0 !== tU ? tU : 0) + 1), this.sendAction(UU).then((UU => {
-          var tU;
-          const aU = null !== UU && void 0 !== UU ? UU : {
+      send(II, RI, sI) {
+        var WI;
+        return this.statuses.delete(RI), this.pending.set(RI, (null !== (WI = this.pending.get(RI)) && void 0 !== WI ? WI : 0) + 1), this.sendAction(II).then((II => {
+          var WI;
+          const QI = null !== II && void 0 !== II ? II : {
               requestId: -1,
               ok: !1,
-              message: dU
+              message: OI
             },
-            gU = (null !== (tU = this.pending.get(uU)) && void 0 !== tU ? tU : 1) - 1;
-          gU > 0 ? this.pending.set(uU, gU) : this.pending.delete(uU);
-          const pU = !aU.ok || aU.message.length > 0 ? aU.message : null === FU ? null : [FU];
-          return null !== pU && this.statuses.set(uU, {
-            ok: aU.ok,
-            text: pU,
+            TI = (null !== (WI = this.pending.get(RI)) && void 0 !== WI ? WI : 1) - 1;
+          TI > 0 ? this.pending.set(RI, TI) : this.pending.delete(RI);
+          const eI = !QI.ok || QI.message.length > 0 ? QI.message : null === sI ? null : [sI];
+          return null !== eI && this.statuses.set(RI, {
+            ok: QI.ok,
+            text: eI,
             until: Date.now() + 4e3
-          }), this.onChange(), aU
+          }), this.onChange(), QI
         }))
       }
-      show(UU, uU) {
-        this.statuses.set(UU, {
-          ...uU,
+      show(II, RI) {
+        this.statuses.set(II, {
+          ...RI,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(UU) {
-        for (const [uU, FU] of this.statuses) FU.until <= UU && this.statuses.delete(uU)
+      expire(II) {
+        for (const [RI, sI] of this.statuses) sI.until <= II && this.statuses.delete(RI)
       }
       nextDeadline() {
-        let UU = null;
-        for (const FU of this.statuses.values()) {
-          var uU;
-          UU = Math.min(null !== (uU = UU) && void 0 !== uU ? uU : 1 / 0, FU.until)
+        let II = null;
+        for (const sI of this.statuses.values()) {
+          var RI;
+          II = Math.min(null !== (RI = II) && void 0 !== RI ? RI : 1 / 0, sI.until)
         }
-        return UU
+        return II
       }
-      statusOf(UU, uU) {
-        const FU = this.statuses.get(UU);
-        return !FU || FU.until <= uU ? null : {
-          ok: FU.ok,
-          text: FU.text
+      statusOf(II, RI) {
+        const sI = this.statuses.get(II);
+        return !sI || sI.until <= RI ? null : {
+          ok: sI.ok,
+          text: sI.text
         }
       }
-      isPending(UU) {
-        return this.pending.has(UU)
+      isPending(II) {
+        return this.pending.has(II)
       }
     }
   },
-  39908: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      e: () => oU,
-      h: () => AU,
-      k: () => dU,
-      l: () => pU,
-      n: () => tU,
-      p: () => gU
+  39720: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => gI,
+      e: () => AI,
+      f: () => lI,
+      i: () => OI,
+      k: () => eI,
+      m: () => WI,
+      q: () => TI
     });
-    const tU = 2;
+    const WI = 2;
 
-    function aU(UU, uU, FU) {
-      const tU = UU.filter((UU => UU.name !== uU)),
-        aU = tU.filter((UU => "none" === UU.role)).sort(((UU, uU) => uU.at - UU.at)),
-        gU = tU.filter((UU => "none" !== UU.role)).sort(((UU, uU) => FU.indexOf(UU.role) - FU.indexOf(uU.role) || uU.at - UU.at));
-      return [...UU.some((UU => UU.name === uU)) && null !== uU ? [uU] : [], ...[...aU, ...gU].map((UU => UU.name))]
+    function QI(II, RI, sI) {
+      const WI = II.filter((II => II.name !== RI)),
+        QI = WI.filter((II => "none" === II.role)).sort(((II, RI) => RI.at - II.at)),
+        TI = WI.filter((II => "none" !== II.role)).sort(((II, RI) => sI.indexOf(II.role) - sI.indexOf(RI.role) || RI.at - II.at));
+      return [...II.some((II => II.name === RI)) && null !== RI ? [RI] : [], ...[...QI, ...TI].map((II => II.name))]
     }
 
-    function gU(UU, uU) {
-      const FU = UU.banned.map((UU => UU.name)),
-        tU = new Set(FU);
+    function TI(II, RI) {
+      const sI = II.banned.map((II => II.name)),
+        WI = new Set(sI);
       return {
-        here: aU(UU.here, uU, UU.roles.map((UU => UU.role))),
-        away: UU.away.filter((UU => !tU.has(UU.name))).map((UU => UU.name)),
-        banned: FU
+        here: QI(II.here, RI, II.roles.map((II => II.role))),
+        away: II.away.filter((II => !WI.has(II.name))).map((II => II.name)),
+        banned: sI
       }
     }
 
-    function pU(UU, uU, FU) {
-      const tU = new Set([...UU.here, ...UU.away, ...UU.banned]),
-        aU = gU(uU, FU),
-        pU = uU => {
-          const FU = aU[uU].filter((UU => !tU.has(UU)));
-          for (const UU of FU) tU.add(UU);
-          return [...UU[uU], ...FU]
+    function eI(II, RI, sI) {
+      const WI = new Set([...II.here, ...II.away, ...II.banned]),
+        QI = TI(RI, sI),
+        eI = RI => {
+          const sI = QI[RI].filter((II => !WI.has(II)));
+          for (const II of sI) WI.add(II);
+          return [...II[RI], ...sI]
         };
       return {
-        here: pU("here"),
-        away: pU("away"),
-        banned: pU("banned")
+        here: eI("here"),
+        away: eI("away"),
+        banned: eI("banned")
       }
     }
 
-    function nU(UU, uU) {
-      const FU = UU.here.find((UU => UU.name === uU));
-      if (FU) return {
+    function gI(II, RI) {
+      const sI = II.here.find((II => II.name === RI));
+      if (sI) return {
         section: "here",
-        player: FU
+        player: sI
       };
-      const tU = UU.banned.find((UU => UU.name === uU));
-      if (tU) return {
+      const WI = II.banned.find((II => II.name === RI));
+      if (WI) return {
         section: "banned",
-        bannedAt: tU.at
+        bannedAt: WI.at
       };
-      const aU = UU.away.find((UU => UU.name === uU));
-      return aU ? {
+      const QI = II.away.find((II => II.name === RI));
+      return QI ? {
         section: "away",
-        player: aU
+        player: QI
       } : {
         section: "gone"
       }
     }
-    const NU = {
+    const MI = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1719,221 +1719,221 @@ export const modules = {
       unban: !1
     };
 
-    function dU(UU) {
-      const uU = UU.can.roles.filter((uU => "none" !== uU || "none" !== UU.role));
-      return uU.some((uU => uU !== UU.role)) ? uU : []
+    function OI(II) {
+      const RI = II.can.roles.filter((RI => "none" !== RI || "none" !== II.role));
+      return RI.some((RI => RI !== II.role)) ? RI : []
     }
 
-    function AU(UU, uU) {
-      if ("banned" === UU.section) return {
-        ...NU,
+    function lI(II, RI) {
+      if ("banned" === II.section) return {
+        ...MI,
         unban: !0
       };
-      if ("gone" === UU.section) return NU;
+      if ("gone" === II.section) return MI;
       const {
-        player: FU
-      } = UU, tU = "here" === UU.section, aU = dU(FU), gU = tU && uU && null !== FU.gamemode && FU.can.gamemode;
+        player: sI
+      } = II, WI = "here" === II.section, QI = OI(sI), TI = WI && RI && null !== sI.gamemode && sI.can.gamemode;
       return {
-        gamemode: gU,
-        roles: aU,
-        fixedRole: 0 !== aU.length || "none" === FU.role && !gU ? null : FU.role,
-        kick: tU && FU.can.kick,
-        ban: FU.can.ban,
+        gamemode: TI,
+        roles: QI,
+        fixedRole: 0 !== QI.length || "none" === sI.role && !TI ? null : sI.role,
+        kick: WI && sI.can.kick,
+        ban: sI.can.ban,
         unban: !1
       }
     }
 
-    function oU(UU, uU) {
-      return UU.here.filter((UU => UU.name !== uU && "none" === UU.role && UU.can.kick)).length
+    function AI(II, RI) {
+      return II.here.filter((II => II.name !== RI && "none" === II.role && II.can.kick)).length
     }
   },
-  40093: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => oU
+  39901: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => AI
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(2075),
-      nU = FU(1796),
-      NU = FU(1811),
-      dU = FU(1712),
-      AU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(2129),
+      gI = sI(1829),
+      MI = sI(1845),
+      OI = sI(1747),
+      lI = sI(1575);
 
-    function oU(UU) {
+    function AI(II) {
       let {
-        label: uU,
-        icon: FU,
-        placeholder: aU,
-        onSubmit: oU
-      } = UU;
-      const WU = (0, tU.useRef)(null),
-        [KU, xU] = (0, tU.useState)(""),
-        [LU, eU] = (0, tU.useState)("Enter"),
-        [bU, qU] = (0, tU.useState)(null);
-      (0, tU.useEffect)((() => {
-        if ("Success" !== LU && "Error" !== LU) return;
-        const UU = setTimeout((() => {
-          "Success" === LU && WU.current && (WU.current.value = "", xU("")), eU("Enter")
-        }), "Success" === LU ? 1e3 : 4e3);
+        label: RI,
+        icon: sI,
+        placeholder: QI,
+        onSubmit: AI
+      } = II;
+      const cI = (0, WI.useRef)(null),
+        [zI, JI] = (0, WI.useState)(""),
+        [qI, XI] = (0, WI.useState)("Enter"),
+        [wI, EI] = (0, WI.useState)(null);
+      (0, WI.useEffect)((() => {
+        if ("Success" !== qI && "Error" !== qI) return;
+        const II = setTimeout((() => {
+          "Success" === qI && cI.current && (cI.current.value = "", JI("")), XI("Enter")
+        }), "Success" === qI ? 1e3 : 4e3);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(II)
         }
-      }), [LU]);
-      const CU = () => {
-        const UU = KU.trim();
-        "" !== UU && "Enter" === LU && (eU("Loading"), oU(UU).then((UU => {
-          WU.current && ("error" in UU ? null === UU.error ? eU("Enter") : (qU(UU.error), eU("Error")) : eU("Success"))
+      }), [qI]);
+      const kI = () => {
+        const II = zI.trim();
+        "" !== II && "Enter" === qI && (XI("Loading"), AI(II).then((II => {
+          cI.current && ("error" in II ? null === II.error ? XI("Enter") : (EI(II.error), XI("Error")) : XI("Success"))
         })))
       };
-      return (0, AU.jsxs)("div", {
+      return (0, lI.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: UU => {
-          UU.target === WU.current && "Escape" !== UU.key && UU.stopPropagation()
+        onKeyDown: II => {
+          II.target === cI.current && "Escape" !== II.key && II.stopPropagation()
         },
-        children: [(0, AU.jsxs)("div", {
-          className: gU()("AddFriendBodyOverlay", `AddFriendBodyOverlay${LU}`),
-          children: ["Loading" === LU && (0, AU.jsx)(NU.d, {}), "Success" === LU && (0, AU.jsx)(dU.c, {
+        children: [(0, lI.jsxs)("div", {
+          className: TI()("AddFriendBodyOverlay", `AddFriendBodyOverlay${qI}`),
+          children: ["Loading" === qI && (0, lI.jsx)(MI.b, {}), "Success" === qI && (0, lI.jsx)(OI.b, {
             name: "check"
-          }), "Error" === LU && bU]
-        }), (0, AU.jsxs)("div", {
+          }), "Error" === qI && wI]
+        }), (0, lI.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, AU.jsx)(pU.c, {
+          children: [(0, lI.jsx)(eI.d, {
             className: "PlayerSearchInput",
-            domRef: WU,
+            domRef: cI,
             maxLength: 32,
-            placeholderText: aU,
-            ariaLabel: aU,
+            placeholderText: QI,
+            ariaLabel: QI,
             stopPropagation: !1,
-            onValueChange: UU => {
-              xU(UU)
+            onValueChange: II => {
+              JI(II)
             },
-            onEnter: CU
-          }), (0, AU.jsxs)(nU.f, {
+            onEnter: kI
+          }), (0, lI.jsxs)(gI.g, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== LU || "" === KU.trim(),
-            onClick: CU,
-            children: [(0, AU.jsx)(dU.c, {
-              name: FU
-            }), " ", uU]
+            disabled: "Enter" !== qI || "" === zI.trim(),
+            onClick: kI,
+            children: [(0, lI.jsx)(OI.b, {
+              name: sI
+            }), " ", RI]
           })]
         })]
       })
     }
   },
-  40068: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => oU
+  39879: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => AI
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(1424),
-      nU = FU(1712),
-      NU = FU(1548);
-    const dU = {
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(1468),
+      gI = sI(1747),
+      MI = sI(1575);
+    const OI = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      AU = ["unlisted", "public", "whitelist", "private"];
+      lI = ["unlisted", "public", "whitelist", "private"];
 
-    function oU(UU) {
+    function AI(II) {
       let {
-        visibility: uU,
-        onPick: FU
-      } = UU;
+        visibility: RI,
+        onPick: sI
+      } = II;
       const {
-        t: aU
-      } = (0, pU.C)(), oU = (0, tU.useRef)([]);
-      return (0, NU.jsx)("div", {
+        t: QI
+      } = (0, eI.H)(), AI = (0, WI.useRef)([]);
+      return (0, MI.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": aU("worldSocial:whoCanJoin"),
-        children: AU.map(((UU, tU) => {
-          const pU = UU === uU;
-          return (0, NU.jsxs)("button", {
-            ref: UU => {
-              oU.current[tU] = UU
+        "aria-label": QI("worldSocial:whoCanJoin"),
+        children: lI.map(((II, WI) => {
+          const eI = II === RI;
+          return (0, MI.jsxs)("button", {
+            ref: II => {
+              AI.current[WI] = II
             },
             type: "button",
-            className: gU()("WorldSocialTile", {
-              WorldSocialTileSelected: pU
+            className: TI()("WorldSocialTile", {
+              WorldSocialTileSelected: eI
             }),
-            "aria-pressed": pU,
-            tabIndex: pU ? 0 : -1,
-            onKeyDown: UU => {
-              ((UU, uU) => {
-                const FU = "ArrowRight" === UU.key || "ArrowDown" === UU.key ? 1 : "ArrowLeft" === UU.key || "ArrowUp" === UU.key ? -1 : 0;
-                var tU;
-                0 !== FU && (UU.preventDefault(), null === (tU = oU.current[(uU + FU + AU.length) % AU.length]) || void 0 === tU || tU.focus())
-              })(UU, tU)
+            "aria-pressed": eI,
+            tabIndex: eI ? 0 : -1,
+            onKeyDown: II => {
+              ((II, RI) => {
+                const sI = "ArrowRight" === II.key || "ArrowDown" === II.key ? 1 : "ArrowLeft" === II.key || "ArrowUp" === II.key ? -1 : 0;
+                var WI;
+                0 !== sI && (II.preventDefault(), null === (WI = AI.current[(RI + sI + lI.length) % lI.length]) || void 0 === WI || WI.focus())
+              })(II, WI)
             },
             onClick: () => {
-              FU(UU)
+              sI(II)
             },
-            children: [(0, NU.jsx)("span", {
+            children: [(0, MI.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, NU.jsx)(nU.c, {
-                name: dU[UU]
+              children: (0, MI.jsx)(gI.b, {
+                name: OI[II]
               })
-            }), (0, NU.jsxs)("span", {
+            }), (0, MI.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, NU.jsx)("span", {
+              children: [(0, MI.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: aU(`worldSocial:${UU}`)
-              }), (0, NU.jsx)("span", {
+                children: QI(`worldSocial:${II}`)
+              }), (0, MI.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: aU(`worldSocial:${UU}Description`)
+                children: QI(`worldSocial:${II}Description`)
               })]
             })]
-          }, UU)
+          }, II)
         }))
       })
     }
   },
-  40084: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU
+  39896: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => gI
     });
-    var tU = FU(1424),
-      aU = FU(4261),
-      gU = FU(5834),
-      pU = FU(1548);
+    var WI = sI(1468),
+      QI = sI(4209),
+      TI = sI(5778),
+      eI = sI(1575);
 
-    function nU(UU) {
+    function gI(II) {
       let {
-        Bo: uU,
-        children: FU,
-        ...nU
-      } = UU;
+        nA: RI,
+        children: sI,
+        ...gI
+      } = II;
       const {
-        t: NU
-      } = (0, tU.C)();
-      return (0, pU.jsx)("div", {
+        t: MI
+      } = (0, WI.H)();
+      return (0, eI.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          uU.onChange(!uU.on)
+          RI.onChange(!RI.on)
         },
-        children: (0, pU.jsx)(aU.g, {
-          ...nU,
+        children: (0, eI.jsx)(QI.f, {
+          ...gI,
           opensProfileCard: !1,
-          children: (0, pU.jsxs)("div", {
+          children: (0, eI.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: UU => {
-              UU.stopPropagation()
+            onClick: II => {
+              II.stopPropagation()
             },
-            children: [FU, (0, pU.jsx)("label", {
+            children: [sI, (0, eI.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, pU.jsx)(gU.d, {
-                checked: uU.on,
+              children: (0, eI.jsx)(TI.b, {
+                checked: RI.on,
                 disabled: !1,
-                ariaLabel: NU("worldSocial:letJoin", {
-                  playerName: nU.playerSocialPreview.name
+                ariaLabel: MI("worldSocial:letJoin", {
+                  playerName: gI.playerSocialPreview.name
                 }),
-                onChange: UU => {
-                  uU.onChange(UU.target.checked)
+                onChange: II => {
+                  RI.onChange(II.target.checked)
                 }
               })
             })]
@@ -1942,395 +1942,395 @@ export const modules = {
       })
     }
   },
-  40066: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => xU
+  39877: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => JI
     });
-    var tU = FU(55),
-      aU = FU(1424),
-      gU = FU(2305),
-      pU = FU(101),
-      nU = FU(22),
-      NU = FU(1833),
-      dU = FU(4308),
-      AU = FU(36621),
-      oU = FU(1796),
-      WU = FU(1712),
-      KU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1468),
+      TI = sI(2362),
+      eI = sI(117),
+      gI = sI(30),
+      MI = sI(1872),
+      OI = sI(4252),
+      lI = sI(36472),
+      AI = sI(1829),
+      cI = sI(1747),
+      zI = sI(1575);
 
-    function xU(UU) {
+    function JI(II) {
       let {
-        worldCode: uU,
-        message: FU
-      } = UU;
+        worldCode: RI,
+        message: sI
+      } = II;
       const {
-        t: xU
-      } = (0, aU.C)(), {
-        isTouchScreen: LU
-      } = (0, nU.m)(["isTouchScreen"]), eU = pU.featureFlags.canUseInviteLinks, bU = (0, AU.k)(eU && null === FU), [qU, CU] = (0, dU.h)(), vU = (0, tU.useRef)(null);
-      if (null !== FU) return (0, KU.jsxs)("div", {
+        t: JI
+      } = (0, QI.H)(), {
+        isTouchScreen: qI
+      } = (0, gI.n)(["isTouchScreen"]), XI = eI.featureFlags.canUseInviteLinks, wI = (0, lI.i)(XI && null === sI), [EI, kI] = (0, OI.i)(), bI = (0, WI.useRef)(null);
+      if (null !== sI) return (0, zI.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, KU.jsx)(WU.c, {
+        children: [(0, zI.jsx)(cI.b, {
           name: "lock"
-        }), (0, KU.jsx)("span", {
-          children: FU
+        }), (0, zI.jsx)("span", {
+          children: sI
         })]
       });
-      const iU = eU ? bU : uU,
-        sU = LU && eU && (0, dU.d)();
-      return (0, KU.jsxs)("div", {
+      const xI = XI ? wI : RI,
+        SI = qI && XI && (0, OI.b)();
+      return (0, zI.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!eU && (0, KU.jsx)("span", {
+        children: [!XI && (0, zI.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: xU("worldSocial:worldCode")
-        }), (0, KU.jsx)("input", {
-          ref: vU,
+          children: JI("worldSocial:worldCode")
+        }), (0, zI.jsx)("input", {
+          ref: bI,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== iU && void 0 !== iU ? iU : "",
-          "aria-label": xU(eU ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: UU => {
-            UU.currentTarget.select()
+          value: null !== xI && void 0 !== xI ? xI : "",
+          "aria-label": JI(XI ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: II => {
+            II.currentTarget.select()
           }
-        }), (0, KU.jsxs)(oU.f, {
+        }), (0, zI.jsxs)(AI.g, {
           className: "WorldSocialCopy",
-          disabled: null === iU,
+          disabled: null === xI,
           onClick: () => {
-            null !== iU && (0, dU.e)(iU, {
-              useShareSheet: sU,
-              onOutcome: UU => {
-                if ((0, NU.reportAnalyticsClick)({
+            null !== xI && (0, OI.e)(xI, {
+              useShareSheet: SI,
+              onOutcome: II => {
+                if ((0, MI.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== UU || eU ? UU : "code"
-                  }), "copied" === UU) CU();
-                else if ("failed" === UU) {
-                  var uU;
-                  null === (uU = vU.current) || void 0 === uU || uU.focus(), gU.i.showMessage({
+                    value: "copied" !== II || XI ? II : "code"
+                  }), "copied" === II) kI();
+                else if ("failed" === II) {
+                  var RI;
+                  null === (RI = bI.current) || void 0 === RI || RI.focus(), TI.d.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, KU.jsx)(WU.c, {
-            name: qU ? "check" : sU ? "up-from-bracket" : "copy"
-          }), " ", xU(qU ? "general:copied" : sU ? "worldSocial:share" : "general:copy")]
+          children: [(0, zI.jsx)(cI.b, {
+            name: EI ? "check" : SI ? "up-from-bracket" : "copy"
+          }), " ", JI(EI ? "general:copied" : SI ? "worldSocial:share" : "general:copy")]
         })]
       })
     }
   },
-  40075: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => KU,
-      e: () => WU,
-      h: () => oU
+  39888: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => zI,
+      g: () => cI,
+      h: () => AI
     });
-    var tU = FU(703),
-      aU = FU(1424),
-      gU = FU(2004),
-      pU = FU(4261),
-      nU = FU(4206),
-      NU = FU(1796),
-      dU = FU(40084),
-      AU = FU(1548);
+    var WI = sI(724),
+      QI = sI(1468),
+      TI = sI(2073),
+      eI = sI(4209),
+      gI = sI(4161),
+      MI = sI(1829),
+      OI = sI(39896),
+      lI = sI(1575);
 
-    function oU(UU, uU) {
-      var FU;
+    function AI(II, RI) {
+      var sI;
       return {
         isError: !1,
-        name: UU,
+        name: II,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== uU && void 0 !== uU ? uU : {},
-        nameColour: null !== (FU = null === uU || void 0 === uU ? void 0 : uU.nameColour) && void 0 !== FU ? FU : tU.b,
+        cosmetics: null !== RI && void 0 !== RI ? RI : {},
+        nameColour: null !== (sI = null === RI || void 0 === RI ? void 0 : RI.nameColour) && void 0 !== sI ? sI : WI.c,
         location: {
           status: "offline"
         }
       }
     }
 
-    function WU(UU) {
+    function cI(II) {
       let {
-        player: uU,
-        isFriend: FU = !1,
-        status: tU,
-        showLocation: NU = void 0 === tU,
-        Bo: oU,
-        onSendFriendRequest: WU,
-        actions: KU,
-        zIndex: xU
-      } = UU;
+        player: RI,
+        isFriend: sI = !1,
+        status: WI,
+        showLocation: MI = void 0 === WI,
+        nA: AI,
+        onSendFriendRequest: cI,
+        actions: zI,
+        zIndex: JI
+      } = II;
       const {
-        t: LU
-      } = (0, aU.C)();
-      let eU = tU;
-      null !== oU && void 0 !== oU && oU.on && (eU = (0, AU.jsxs)(AU.Fragment, {
-        children: [null !== tU && void 0 !== tU ? tU : (0, AU.jsx)(nU.b, {
-          socialPreview: uU
-        }), (0, AU.jsxs)("span", {
+        t: qI
+      } = (0, QI.H)();
+      let XI = WI;
+      null !== AI && void 0 !== AI && AI.on && (XI = (0, lI.jsxs)(lI.Fragment, {
+        children: [null !== WI && void 0 !== WI ? WI : (0, lI.jsx)(gI.b, {
+          socialPreview: RI
+        }), (0, lI.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", LU("worldSocial:canJoin")]
+          children: [" \xb7 ", qI("worldSocial:canJoin")]
         })]
       }));
-      const bU = {
-        playerSocialPreview: uU,
-        isFriend: FU,
+      const wI = {
+        playerSocialPreview: RI,
+        isFriend: sI,
         hideFriendBadge: !0,
-        onFriendRemoved: FU ? UU => {
-          gU.c.removeFriendFromState(UU)
+        onFriendRemoved: sI ? II => {
+          TI.c.removeFriendFromState(II)
         } : void 0,
-        status: eU,
-        showLocation: NU,
-        onSendFriendRequest: WU,
-        zIndex: xU
+        status: XI,
+        showLocation: MI,
+        onSendFriendRequest: cI,
+        zIndex: JI
       };
-      return oU ? (0, AU.jsx)(dU.d, {
-        ...bU,
-        Bo: oU,
-        children: KU
-      }) : (0, AU.jsx)(pU.g, {
-        ...bU,
+      return AI ? (0, lI.jsx)(OI.e, {
+        ...wI,
+        nA: AI,
+        children: zI
+      }) : (0, lI.jsx)(eI.f, {
+        ...wI,
         opensProfileCard: !1,
-        children: KU || void 0
+        children: zI || void 0
       })
     }
 
-    function KU(UU) {
+    function zI(II) {
       let {
-        row: uU,
-        Bo: FU,
-        canInvite: tU,
-        invited: gU,
-        onInvite: pU,
-        zIndex: nU
-      } = UU;
+        row: RI,
+        nA: sI,
+        canInvite: WI,
+        invited: TI,
+        onInvite: eI,
+        zIndex: gI
+      } = II;
       const {
-        t: dU
-      } = (0, aU.C)(), oU = "online" === uU.place ? NU.f : NU.j;
-      return (0, AU.jsx)(WU, {
-        player: uU.friend,
+        t: OI
+      } = (0, QI.H)(), AI = "online" === RI.place ? MI.g : MI.k;
+      return (0, lI.jsx)(cI, {
+        player: RI.friend,
         isFriend: !0,
-        status: "here" === uU.place ? dU("worldSocial:inThisWorld") : void 0,
+        status: "here" === RI.place ? OI("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        Bo: FU,
-        zIndex: nU,
-        actions: tU && (0, AU.jsx)(oU, {
+        nA: sI,
+        zIndex: gI,
+        actions: WI && (0, lI.jsx)(AI, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: gU,
-          onClick: pU,
-          ariaLabel: `${dU("worldSocial:invite")} ${uU.friend.name}`,
-          children: dU(gU ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: TI,
+          onClick: eI,
+          ariaLabel: `${OI("worldSocial:invite")} ${RI.friend.name}`,
+          children: OI(TI ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  40052: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => NU,
-      h: () => pU,
-      l: () => dU
+  39865: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => MI,
+      f: () => eI,
+      j: () => OI
     });
-    var tU = FU(55),
-      aU = FU(6102),
-      gU = FU(2305);
+    var WI = sI(73),
+      QI = sI(6078),
+      TI = sI(2362);
 
-    function pU(UU) {
-      const uU = {
-        lobbyName: UU,
+    function eI(II) {
+      const RI = {
+        lobbyName: II,
         answer: null,
-        response: aU.d.getSocialSettings(UU)
+        response: QI.c.getSocialSettings(II)
       };
-      return uU.response.then((UU => {
-        uU.answer = UU
-      })), uU
+      return RI.response.then((II => {
+        RI.answer = II
+      })), RI
     }
-    const nU = new Map;
+    const gI = new Map;
 
-    function NU(UU) {
-      nU.set(UU.lobbyName, UU)
+    function MI(II) {
+      gI.set(II.lobbyName, II)
     }
 
-    function dU(UU) {
-      const [uU] = (0, tU.useState)((() => function(UU) {
-        var uU;
-        const FU = null !== (uU = nU.get(UU)) && void 0 !== uU ? uU : null;
-        return null !== FU && void 0 !== FU && FU.answer && "error" in FU.answer ? null : FU
-      }(UU))), [FU, pU] = (0, tU.useState)((() => null !== uU && void 0 !== uU && uU.answer && "settings" in uU.answer ? uU.answer.settings : null)), [NU, dU] = (0, tU.useState)(!0), [AU, oU] = (0, tU.useState)(null !== FU), WU = (0, tU.useRef)(FU);
-      WU.current = FU;
-      const KU = (0, tU.useRef)(0),
-        xU = (0, tU.useRef)(0),
-        LU = (0, tU.useRef)(!1),
-        eU = (0, tU.useRef)(!0),
-        bU = (0, tU.useCallback)((async uU => {
-          const FU = ++KU.current,
-            tU = await (null !== uU && void 0 !== uU ? uU : aU.d.getSocialSettings(UU));
-          eU.current && FU === KU.current && (oU(!0), dU(!1), "error" in tU || pU(tU.settings))
-        }), [UU]),
-        qU = (0, tU.useCallback)((() => {
-          dU(!0), bU()
-        }), [bU]),
-        CU = (0, tU.useCallback)((() => {
-          xU.current > 0 ? LU.current = !0 : bU()
-        }), [bU]);
-      (0, tU.useEffect)((() => (eU.current = !0, nU.delete(UU), dU(!0), bU(null === uU || void 0 === uU ? void 0 : uU.response), () => {
-        eU.current = !1
-      })), [bU, UU, uU]);
-      const vU = UU => {
-        KU.current++, dU(!1), WU.current = UU, pU(UU)
+    function OI(II) {
+      const [RI] = (0, WI.useState)((() => function(II) {
+        var RI;
+        const sI = null !== (RI = gI.get(II)) && void 0 !== RI ? RI : null;
+        return null !== sI && void 0 !== sI && sI.answer && "error" in sI.answer ? null : sI
+      }(II))), [sI, eI] = (0, WI.useState)((() => null !== RI && void 0 !== RI && RI.answer && "settings" in RI.answer ? RI.answer.settings : null)), [MI, OI] = (0, WI.useState)(!0), [lI, AI] = (0, WI.useState)(null !== sI), cI = (0, WI.useRef)(sI);
+      cI.current = sI;
+      const zI = (0, WI.useRef)(0),
+        JI = (0, WI.useRef)(0),
+        qI = (0, WI.useRef)(!1),
+        XI = (0, WI.useRef)(!0),
+        wI = (0, WI.useCallback)((async RI => {
+          const sI = ++zI.current,
+            WI = await (null !== RI && void 0 !== RI ? RI : QI.c.getSocialSettings(II));
+          XI.current && sI === zI.current && (AI(!0), OI(!1), "error" in WI || eI(WI.settings))
+        }), [II]),
+        EI = (0, WI.useCallback)((() => {
+          OI(!0), wI()
+        }), [wI]),
+        kI = (0, WI.useCallback)((() => {
+          JI.current > 0 ? qI.current = !0 : wI()
+        }), [wI]);
+      (0, WI.useEffect)((() => (XI.current = !0, gI.delete(II), OI(!0), wI(null === RI || void 0 === RI ? void 0 : RI.response), () => {
+        XI.current = !1
+      })), [wI, II, RI]);
+      const bI = II => {
+        zI.current++, OI(!1), cI.current = II, eI(II)
       };
       return {
-        settings: FU,
-        loading: NU,
-        answered: AU,
-        retry: qU,
-        refresh: CU,
-        change: async function(uU, FU) {
+        settings: sI,
+        loading: MI,
+        answered: lI,
+        retry: EI,
+        refresh: kI,
+        change: async function(RI, sI) {
           let {
-            quiet: tU = !1,
-            onAnswer: pU
+            quiet: WI = !1,
+            onAnswer: eI
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const nU = WU.current;
-          if (null === nU) return !1;
-          vU(FU(nU)), xU.current > 0 && (LU.current = !0), xU.current++;
-          const NU = await aU.d.setSocialSettings(UU, uU);
-          xU.current--;
-          const dU = !("error" in NU);
-          if (!eU.current) return dU;
-          if (null === pU || void 0 === pU || pU(NU), tU);
-          else if ("error" in NU) gU.i.showMessage({
-            translationKey: NU.error
+          const gI = cI.current;
+          if (null === gI) return !1;
+          bI(sI(gI)), JI.current > 0 && (qI.current = !0), JI.current++;
+          const MI = await QI.c.setSocialSettings(II, RI);
+          JI.current--;
+          const OI = !("error" in MI);
+          if (!XI.current) return OI;
+          if (null === eI || void 0 === eI || eI(MI), WI);
+          else if ("error" in MI) TI.d.showMessage({
+            translationKey: MI.error
           });
           else
-            for (const UU of NU.notFound) gU.i.showMessage({
+            for (const II of MI.notFound) TI.d.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: UU
+                playerName: II
               }
             });
-          if (xU.current > 0) return dU;
-          const AU = LU.current;
-          return LU.current = !1, !AU && "settings" in NU ? vU(NU.settings) : (AU || vU(nU), bU()), dU
+          if (JI.current > 0) return OI;
+          const lI = qI.current;
+          return qI.current = !1, !lI && "settings" in MI ? bI(MI.settings) : (lI || bI(gI), wI()), OI
         }
       }
     }
   },
-  40096: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      e: () => gU
+  39909: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => eI,
+      h: () => TI
     });
-    var tU = FU(177);
-    const aU = new Map;
+    var WI = sI(197);
+    const QI = new Map;
 
-    function gU(UU, uU) {
-      var FU;
-      const tU = null !== (FU = aU.get(UU)) && void 0 !== FU ? FU : new Map;
-      tU.set(uU, Date.now()), aU.set(UU, tU)
+    function TI(II, RI) {
+      var sI;
+      const WI = null !== (sI = QI.get(II)) && void 0 !== sI ? sI : new Map;
+      WI.set(RI, Date.now()), QI.set(II, WI)
     }
 
-    function pU(UU) {
-      const uU = aU.get(UU);
-      if (!uU) return [];
-      const FU = Date.now();
-      for (const [aU, gU] of uU) FU - gU >= tU.m && uU.delete(aU);
-      return [...uU.keys()]
+    function eI(II) {
+      const RI = QI.get(II);
+      if (!RI) return [];
+      const sI = Date.now();
+      for (const [QI, TI] of RI) sI - TI >= WI.s && RI.delete(QI);
+      return [...RI.keys()]
     }
   },
-  40057: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      const FU = uU.toLowerCase();
-      for (const tU of UU)
-        if (tU.toLowerCase() === FU) return !0;
+  39872: (II, RI, sI) => {
+    function WI(II, RI) {
+      const sI = RI.toLowerCase();
+      for (const WI of II)
+        if (WI.toLowerCase() === sI) return !0;
       return !1
     }
 
-    function aU(UU, uU, FU) {
-      const aU = [],
-        gU = [],
-        pU = [];
-      for (const nU of UU) !nU.isError && nU.name && ("inGame" === nU.location.status && nU.location.inLobbyName === uU || tU(FU, nU.name) ? gU.push({
-        friend: nU,
+    function QI(II, RI, sI) {
+      const QI = [],
+        TI = [],
+        eI = [];
+      for (const gI of II) !gI.isError && gI.name && ("inGame" === gI.location.status && gI.location.inLobbyName === RI || WI(sI, gI.name) ? TI.push({
+        friend: gI,
         place: "here"
-      }) : "offline" === nU.location.status ? pU.push({
-        friend: nU,
+      }) : "offline" === gI.location.status ? eI.push({
+        friend: gI,
         place: "offline"
-      }) : aU.push({
-        friend: nU,
+      }) : QI.push({
+        friend: gI,
         place: "online"
       }));
-      return [...aU, ...gU, ...pU]
+      return [...QI, ...TI, ...eI]
     }
 
-    function gU(UU, uU, FU) {
-      const aU = [],
-        gU = UU.flatMap((UU => "here" === UU.place ? [UU.friend.name] : []));
-      for (const pU of [...gU, ...uU]) tU(aU, pU) || tU(FU, pU) || aU.push(pU);
-      return aU
+    function TI(II, RI, sI) {
+      const QI = [],
+        TI = II.flatMap((II => "here" === II.place ? [II.friend.name] : []));
+      for (const eI of [...TI, ...RI]) WI(QI, eI) || WI(sI, eI) || QI.push(eI);
+      return QI
     }
 
-    function pU(UU, uU) {
-      return null === UU || void 0 === UU || !UU.canManage || tU(UU.whitelist, uU) ? "none" : "whitelist" === UU.visibility ? "required" : "quiet"
+    function eI(II, RI) {
+      return null === II || void 0 === II || !II.canManage || WI(II.whitelist, RI) ? "none" : "whitelist" === II.visibility ? "required" : "quiet"
     }
 
-    function nU(UU) {
-      if (null === UU) return !0;
+    function gI(II) {
+      if (null === II) return !0;
       const {
-        visibility: uU
-      } = UU;
-      return "public" === uU || "unlisted" === uU || "whitelist" === uU && UU.canManage
+        visibility: RI
+      } = II;
+      return "public" === RI || "unlisted" === RI || "whitelist" === RI && II.canManage
     }
 
-    function NU(UU, uU, FU) {
-      if (FU) {
-        const FU = uU.filter((uU => !tU(UU.whitelist, uU)));
+    function MI(II, RI, sI) {
+      if (sI) {
+        const sI = RI.filter((RI => !WI(II.whitelist, RI)));
         return {
-          ...UU,
-          whitelist: [...UU.whitelist, ...FU]
+          ...II,
+          whitelist: [...II.whitelist, ...sI]
         }
       }
       return {
-        ...UU,
-        whitelist: UU.whitelist.filter((UU => !tU(uU, UU)))
+        ...II,
+        whitelist: II.whitelist.filter((II => !WI(RI, II)))
       }
     }
 
-    function dU(UU, uU) {
-      const FU = [];
-      for (let tU = 0; tU < UU.length; tU += uU) FU.push(UU.slice(tU, tU + uU));
-      return FU
+    function OI(II, RI) {
+      const sI = [];
+      for (let WI = 0; WI < II.length; WI += RI) sI.push(II.slice(WI, WI + RI));
+      return sI
     }
-    FU.d(uU, {
-      c: () => nU,
-      d: () => gU,
-      f: () => aU,
-      i: () => tU,
-      k: () => dU,
-      n: () => pU,
-      r: () => NU
+    sI.d(RI, {
+      e: () => gI,
+      h: () => TI,
+      l: () => QI,
+      n: () => WI,
+      r: () => OI,
+      v: () => eI,
+      y: () => MI
     })
   },
-  40311: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU
+  40149: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => TI
     });
-    var tU = FU(55),
-      aU = FU(3888);
+    var WI = sI(73),
+      QI = sI(3850);
 
-    function gU() {
-      const UU = (0, aU.i)("lobbyLeaderboardInfo");
-      return (0, tU.useMemo)((() => function(UU) {
-        if (null === UU) return null;
-        const uU = Object.entries(UU),
-          FU = uU.filter((UU => {
-            let [, uU] = UU;
-            return void 0 !== uU
+    function TI() {
+      const II = (0, QI.f)("lobbyLeaderboardInfo");
+      return (0, WI.useMemo)((() => function(II) {
+        if (null === II) return null;
+        const RI = Object.entries(II),
+          sI = RI.filter((II => {
+            let [, RI] = II;
+            return void 0 !== RI
           }));
-        if (FU.length === uU.length) return UU;
-        const tU = Object.fromEntries(FU),
-          aU = Object.keys(UU).filter((UU => !Object.hasOwn(tU, UU)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${aU.join(", ")}`), tU
-      }(UU)), [UU])
+        if (sI.length === RI.length) return II;
+        const WI = Object.fromEntries(sI),
+          QI = Object.keys(II).filter((II => !Object.hasOwn(WI, II)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${QI.join(", ")}`), WI
+      }(II)), [II])
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

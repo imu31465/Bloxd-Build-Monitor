@@ -1,175 +1,175 @@
 export const id = 302;
 export const ids = [302];
 export const modules = {
-  56223: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      PostMatchWinners: () => xU
+  56045: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      PostMatchWinners: () => JI
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(36805),
-      nU = FU(56226),
-      NU = FU(56230),
-      dU = FU(2453),
-      AU = FU(39968),
-      oU = FU(39970),
-      WU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(36667),
+      gI = sI(56049),
+      MI = sI(56054),
+      OI = sI(2488),
+      lI = sI(39782),
+      AI = sI(39790),
+      cI = sI(1575);
 
-    function KU(UU) {
-      return pU.i.openMobLineup(UU)
+    function zI(II) {
+      return eI.i.openMobLineup(II)
     }
-    const xU = (0, tU.memo)((function(UU) {
-      var uU, FU;
+    const JI = (0, WI.memo)((function(II) {
+      var RI, sI;
       let {
-        view: aU
-      } = UU;
-      const pU = (0, dU.h)("players"),
-        xU = (0, tU.useRef)(null),
-        LU = aU.winners.slice(0, (0, AU.p)(aU)),
-        eU = aU.winners.length - LU.length,
-        bU = (0, tU.useMemo)((() => LU.map((UU => ({
-          cosmetics: (0, AU.b)(UU, pU.byId),
+        view: QI
+      } = II;
+      const eI = (0, OI.g)("players"),
+        JI = (0, WI.useRef)(null),
+        qI = QI.winners.slice(0, (0, lI.t)(QI)),
+        XI = QI.winners.length - qI.length,
+        wI = (0, WI.useMemo)((() => qI.map((II => ({
+          cosmetics: (0, lI.c)(II, eI.byId),
           size: 1.15,
-          Fy: null,
-          animation: nU.j
-        })))), [aU.bo]),
-        qU = (0, tU.useMemo)((() => ({
-          figures: bU,
-          shown: bU.map((() => !0))
-        })), [bU]);
-      return (0, NU.d)(xU, KU, qU), (0, WU.jsxs)("div", {
+          Av: null,
+          animation: gI.j
+        })))), [QI.cA]),
+        EI = (0, WI.useMemo)((() => ({
+          figures: wI,
+          shown: wI.map((() => !0))
+        })), [wI]);
+      return (0, MI.e)(JI, zI, EI), (0, cI.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": LU.length,
-          "--teamColour": null !== (uU = null === (FU = LU[0]) || void 0 === FU ? void 0 : FU.colour) && void 0 !== uU ? uU : void 0
+          "--figures": qI.length,
+          "--teamColour": null !== (RI = null === (sI = qI[0]) || void 0 === sI ? void 0 : sI.colour) && void 0 !== RI ? RI : void 0
         },
-        children: [(0, WU.jsx)("div", {
+        children: [(0, cI.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, WU.jsx)("div", {
+          children: (0, cI.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: xU
+            ref: JI
           })
-        }), (0, WU.jsx)("div", {
+        }), (0, cI.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: LU.map((UU => (0, WU.jsxs)("div", {
-            className: gU()("PostMatchWinnersName", {
-              IsLocal: UU.isLocal
+          children: qI.map((II => (0, cI.jsxs)("div", {
+            className: TI()("PostMatchWinnersName", {
+              IsLocal: II.isLocal
             }),
-            children: [(0, WU.jsx)("span", {
+            children: [(0, cI.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: UU.name
-            }), (0, WU.jsx)(oU.b, {
-              row: UU
+              children: II.name
+            }), (0, cI.jsx)(AI.d, {
+              row: II
             })]
-          }, UU.index)))
-        }), eU > 0 && (0, WU.jsxs)("div", {
+          }, II.index)))
+        }), XI > 0 && (0, cI.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", eU]
+          children: ["+", XI]
         })]
       })
     }))
   },
-  56230: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU
+  56054: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => TI
     });
-    var tU = FU(55),
-      aU = FU(4527);
+    var WI = sI(73),
+      QI = sI(4472);
 
-    function gU(UU, uU, FU) {
-      const gU = (0, tU.useRef)(null),
+    function TI(II, RI, sI) {
+      const TI = (0, WI.useRef)(null),
         {
-          width: pU,
-          height: nU
-        } = (0, aU.b)(UU);
-      (0, tU.useEffect)((() => {
-        const FU = uU(UU.current);
-        return gU.current = FU, () => {
-          FU.close(), gU.current = null
+          width: eI,
+          height: gI
+        } = (0, QI.b)(II);
+      (0, WI.useEffect)((() => {
+        const sI = RI(II.current);
+        return TI.current = sI, () => {
+          sI.close(), TI.current = null
         }
-      }), [UU, uU]), (0, tU.useEffect)((() => {
-        pU <= 0 || nU <= 0 || gU.current.resize(pU, nU)
-      }), [pU, nU]), (0, tU.useEffect)((() => {
-        gU.current.show(FU)
-      }), [FU])
+      }), [II, RI]), (0, WI.useEffect)((() => {
+        eI <= 0 || gI <= 0 || TI.current.resize(eI, gI)
+      }), [eI, gI]), (0, WI.useEffect)((() => {
+        TI.current.show(sI)
+      }), [sI])
     }
   },
-  56226: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => WU,
-      f: () => oU,
-      j: () => NU
+  56049: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => cI,
+      h: () => AI,
+      j: () => MI
     });
-    var tU = FU(40463),
-      aU = FU(42011);
+    var WI = sI(40299),
+      QI = sI(41869);
 
-    function gU(UU, uU) {
-      let [FU, tU, aU] = UU;
-      return [0, .5, 1].map((UU => ({
-        timeFraction: UU,
+    function TI(II, RI) {
+      let [sI, WI, QI] = II;
+      return [0, .5, 1].map((II => ({
+        timeFraction: II,
         rotation: {
-          MU: "catmull-rom-spline",
-          point: [FU, tU, aU + (.5 === UU ? uU : 0)]
+          BI: "catmull-rom-spline",
+          point: [sI, WI, QI + (.5 === II ? RI : 0)]
         }
       })))
     }
 
-    function pU(UU, uU, FU) {
+    function eI(II, RI, sI) {
       return {
-        QU: 3200,
+        FI: 3200,
         loop: !0,
-        IU: {
+        mI: {
           Root: {
-            timeline: [0, .5, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .5, 1].map((II => ({
+              timeFraction: II,
               position: {
-                MU: "catmull-rom-spline",
-                point: [0, .5 === UU ? .18 : 0, 0]
+                BI: "catmull-rom-spline",
+                point: [0, .5 === II ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .25, .75, 1].map((II => ({
+              timeFraction: II,
               rotation: {
-                MU: "catmull-rom-spline",
-                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+                BI: "catmull-rom-spline",
+                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: gU(UU, FU)
+            timeline: TI(II, sI)
           },
           ArmRightMesh: {
-            timeline: gU(uU, -FU)
+            timeline: TI(RI, -sI)
           }
         }
       }
     }
-    const nU = pU([0, 0, 0], [0, 0, 0], .07),
-      NU = (0, aU.c)((0, tU.g)(nU), "mobIdle"),
-      dU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      AU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      oU = (0, aU.c)((0, tU.g)(dU), "gunReady"),
-      WU = (0, aU.c)((0, tU.g)(AU), "gunAimed")
+    const gI = eI([0, 0, 0], [0, 0, 0], .07),
+      MI = (0, QI.c)((0, WI.d)(gI), "mobIdle"),
+      OI = eI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      lI = eI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      AI = (0, QI.c)((0, WI.d)(OI), "gunReady"),
+      cI = (0, QI.c)((0, WI.d)(lI), "gunAimed")
   },
-  42011: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => aU,
-      f: () => gU
+  41869: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => QI,
+      f: () => TI
     });
-    const tU = new WeakMap;
+    const WI = new WeakMap;
 
-    function aU(UU, uU) {
-      return tU.set(UU, uU), UU
+    function QI(II, RI) {
+      return WI.set(II, RI), II
     }
 
-    function gU(UU) {
-      var uU;
-      return null !== (uU = tU.get(UU)) && void 0 !== uU ? uU : null
+    function TI(II) {
+      var RI;
+      return null !== (RI = WI.get(II)) && void 0 !== RI ? RI : null
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

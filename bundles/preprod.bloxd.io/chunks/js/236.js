@@ -1,39 +1,39 @@
 export const id = 236;
 export const ids = [236];
 export const modules = {
-  36544: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      CAPPED_COUNTS_VISIT_CAP: () => gU,
-      reportCappedWasmFailure: () => NU,
-      reportUncappedWasmFailure: () => nU,
-      reportWasmCrash: () => aU,
-      reportWasmFailure: () => pU
+  36396: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      CAPPED_COUNTS_VISIT_CAP: () => TI,
+      reportCappedWasmFailure: () => MI,
+      reportUncappedWasmFailure: () => gI,
+      reportWasmCrash: () => QI,
+      reportWasmFailure: () => eI
     });
-    var tU = FU(2204);
+    var WI = sI(2254);
 
-    function aU(UU) {
-      (0, tU.reportClientError)("wasm_load", UU.message, UU.code)
+    function QI(II) {
+      (0, WI.reportClientError)("wasm_load", II.message, II.code)
     }
-    const gU = tU.MAX_ERRORS_PER_VISIT - 4;
+    const TI = WI.MAX_ERRORS_PER_VISIT - 4;
 
-    function pU(UU, uU, FU, aU) {
-      (0, tU.reportClientError)(UU, uU, FU, !1, tU.MAX_ERRORS_PER_VISIT, {
-        context: aU
+    function eI(II, RI, sI, QI) {
+      (0, WI.reportClientError)(II, RI, sI, !1, WI.MAX_ERRORS_PER_VISIT, {
+        context: QI
       })
     }
 
-    function nU(UU, uU, FU, aU) {
-      (0, tU.reportClientError)(UU, uU, FU, !1, 1 / 0, {
-        context: aU
+    function gI(II, RI, sI, QI) {
+      (0, WI.reportClientError)(II, RI, sI, !1, 1 / 0, {
+        context: QI
       })
     }
 
-    function NU(UU, uU, FU, aU) {
-      (0, tU.reportClientError)(UU, uU, FU, !1, gU, {
-        context: aU
+    function MI(II, RI, sI, QI) {
+      (0, WI.reportClientError)(II, RI, sI, !1, TI, {
+        context: QI
       })
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

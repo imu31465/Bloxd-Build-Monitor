@@ -1,15 +1,15 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  36482: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      getLatestPublishedUpdateLog: () => nU,
-      updateLogsData: () => pU
+  36345: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      getLatestPublishedUpdateLog: () => gI,
+      updateLogsData: () => eI
     });
-    var tU = FU(1057),
-      aU = FU(371);
-    const gU = "\xa0\xa0\xa0\xa0",
-      pU = [{
+    var WI = sI(1077),
+      QI = sI(406);
+    const TI = "\xa0\xa0\xa0\xa0",
+      eI = [{
         author: "Slushie",
         date: new Date("2026-12-02T15:00:00Z"),
         title: "Achievements are here!\ud83c\udfc6",
@@ -77,14 +77,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: aU.q.COSMETIC_SHOP
+          menu: QI.p.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: aU.q.COSMETIC_SHOP
+            menu: QI.p.COSMETIC_SHOP
           }
         }
       }, {
@@ -151,7 +151,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: tU.d,
+        date: WI.f,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -232,7 +232,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: tU.c,
+        date: WI.c,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -258,7 +258,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: aU.q.SOCIAL
+            menu: QI.p.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -926,7 +926,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: aU.q.COSMETIC_SHOP
+            menu: QI.p.COSMETIC_SHOP
           }
         }
       }, {
@@ -940,7 +940,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: aU.q.COSMETIC_SHOP
+            menu: QI.p.COSMETIC_SHOP
           }
         }
       }, {
@@ -1016,7 +1016,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: aU.q.COSMETIC_SHOP
+            menu: QI.p.COSMETIC_SHOP
           }
         }
       }, {
@@ -1196,7 +1196,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: aU.q.COSMETIC_SHOP
+            menu: QI.p.COSMETIC_SHOP
           }
         }
       }, {
@@ -1488,7 +1488,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${gU}\u2022\tRANKS! What rank will you be?\n\t${gU}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${gU}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${gU}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${gU}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${TI}\u2022\tRANKS! What rank will you be?\n\t${TI}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${TI}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${TI}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${TI}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1516,7 +1516,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${gU}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${gU}\u2022\tPlay your placement games to get an MMR value!\n\t${gU}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${TI}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${TI}\u2022\tPlay your placement games to get an MMR value!\n\t${TI}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1612,7 +1612,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${gU}\u2022\tYou can now migrate your island to any lobby you want!\n\t${gU}\u2022\tYou can also freely switch between your different islands at any time.\n\t${gU}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${gU}\u2022\tYou can now change what your portal looks like.\n\t${gU}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${TI}\u2022\tYou can now migrate your island to any lobby you want!\n\t${TI}\u2022\tYou can also freely switch between your different islands at any time.\n\t${TI}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${TI}\u2022\tYou can now change what your portal looks like.\n\t${TI}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1844,7 +1844,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: aU.q.CUSTOMISATION
+            menu: QI.p.CUSTOMISATION
           }
         }
       }, {
@@ -1864,7 +1864,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: aU.q.CUSTOMISATION
+            menu: QI.p.CUSTOMISATION
           }
         }
       }, {
@@ -2832,13 +2832,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function nU(UU) {
-      const uU = Date.now();
-      let FU = null;
-      for (const tU of pU) tU.date.getTime() > uU || UU && !UU(tU) || (!FU || tU.date.getTime() > FU.date.getTime()) && (FU = tU);
-      return FU
+    function gI(II) {
+      const RI = Date.now();
+      let sI = null;
+      for (const WI of eI) WI.date.getTime() > RI || II && !II(WI) || (!sI || WI.date.getTime() > sI.date.getTime()) && (sI = WI);
+      return sI
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

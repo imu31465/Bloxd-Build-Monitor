@@ -1,170 +1,170 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  42465: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      f: () => gU
+  42321: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => gI,
+      f: () => TI
     });
-    var tU = FU(3281);
-    let aU = null;
+    var WI = sI(3260);
+    let QI = null;
 
-    function gU(UU) {
-      return null !== aU && UU === aU
+    function TI(II) {
+      return null !== QI && II === QI
     }
 
-    function pU() {
-      this.uUU = !1, this.stopPropagation = !1, this.FUU = !1, this.disabled = !1
+    function eI() {
+      this.B3 = !1, this.stopPropagation = !1, this.E1 = !1, this.disabled = !1
     }
-    class nU {
-      constructor(UU, uU) {
+    class gI {
+      constructor(II, RI) {
         this.version = "0.7.0";
-        var FU = Object.assign({}, new pU, uU || {});
-        this.element = UU || document, this.uUU = !!FU.uUU, this.stopPropagation = !!FU.stopPropagation, this.FUU = !!FU.FUU, this.disabled = !!FU.disabled, this.filterEvents = (UU, uU) => !0, this.ignoreEvent = UU => !1, this.down = new tU.EventEmitter, this.up = new tU.EventEmitter, this.state = {}, this.tUU = {
+        var sI = Object.assign({}, new eI, RI || {});
+        this.element = II || document, this.B3 = !!sI.B3, this.stopPropagation = !!sI.stopPropagation, this.E1 = !!sI.E1, this.disabled = !!sI.disabled, this.filterEvents = (II, RI) => !0, this.ignoreEvent = II => !1, this.down = new WI.EventEmitter, this.up = new WI.EventEmitter, this.state = {}, this.Y1 = {
           dx: 0,
           dy: 0,
-          UaU: 0,
-          uaU: 0,
-          FaU: 0
+          hWI: 0,
+          IQI: 0,
+          RQI: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? dU(this) : document.addEventListener("DOMContentLoaded", (UU => {
-          dU(this)
+        }, "loading" !== document.readyState ? OI(this) : document.addEventListener("DOMContentLoaded", (II => {
+          OI(this)
         }), {
           once: !0
         })
       }
-      bind(UU) {
-        for (var uU = arguments.length, FU = new Array(uU > 1 ? uU - 1 : 0), tU = 1; tU < uU; tU++) FU[tU - 1] = arguments[tU];
-        FU.forEach((uU => {
-          var FU = this._keyBindmap[uU] || [];
-          FU.includes(UU) || (FU.push(UU), this._keyBindmap[uU] = FU)
-        })), this.state[UU] = !!this.state[UU], this.pressCount[UU] = this.pressCount[UU] || 0, this.releaseCount[UU] = this.releaseCount[UU] || 0
+      bind(II) {
+        for (var RI = arguments.length, sI = new Array(RI > 1 ? RI - 1 : 0), WI = 1; WI < RI; WI++) sI[WI - 1] = arguments[WI];
+        sI.forEach((RI => {
+          var sI = this._keyBindmap[RI] || [];
+          sI.includes(II) || (sI.push(II), this._keyBindmap[RI] = sI)
+        })), this.state[II] = !!this.state[II], this.pressCount[II] = this.pressCount[II] || 0, this.releaseCount[II] = this.releaseCount[II] || 0
       }
-      unbind(UU) {
-        for (var uU in this._keyBindmap) {
-          var FU = this._keyBindmap[uU],
-            tU = FU.indexOf(UU);
-          tU > -1 && FU.splice(tU, 1)
+      unbind(II) {
+        for (var RI in this._keyBindmap) {
+          var sI = this._keyBindmap[RI],
+            WI = sI.indexOf(II);
+          WI > -1 && sI.splice(WI, 1)
         }
       }
       getBindings() {
-        var UU = {};
-        for (var uU in this._keyBindmap) {
-          this._keyBindmap[uU].forEach((FU => {
-            UU[FU] = UU[FU] || [], UU[FU].push(uU)
+        var II = {};
+        for (var RI in this._keyBindmap) {
+          this._keyBindmap[RI].forEach((sI => {
+            II[sI] = II[sI] || [], II[sI].push(RI)
           }))
         }
-        return UU
+        return II
       }
-      Bo() {
-        NU(this.tUU), NU(this.pressCount), NU(this.releaseCount)
+      nA() {
+        MI(this.Y1), MI(this.pressCount), MI(this.releaseCount)
       }
     }
 
-    function NU(UU) {
-      for (var uU in UU) UU[uU] = 0
+    function MI(II) {
+      for (var RI in II) II[RI] = 0
     }
 
-    function dU(UU) {
-      window.addEventListener("keydown", eU.bind(null, UU, !0), !1), window.addEventListener("keyup", eU.bind(null, UU, !1), !1);
-      var uU = {
+    function OI(II) {
+      window.addEventListener("keydown", XI.bind(null, II, !0), !1), window.addEventListener("keyup", XI.bind(null, II, !1), !1);
+      var RI = {
         passive: !0
       };
-      UU.element.addEventListener("touchstart", KU.bind(void 0, UU), {
+      II.element.addEventListener("touchstart", zI.bind(void 0, II), {
         passive: !1
-      }), UU.element.addEventListener("touchend", LU.bind(void 0, UU), uU), UU.element.addEventListener("mousedown", bU.bind(null, UU, !0), uU), window.document.addEventListener("mouseup", bU.bind(null, UU, !1), uU), UU.element.addEventListener("touchmove", qU.bind(null, UU), uU), UU.element.addEventListener("mousemove", qU.bind(null, UU), uU), window.PointerEvent, UU.element.addEventListener("wheel", CU.bind(null, UU), uU), UU.element.addEventListener("contextmenu", vU.bind(null, UU), !1), window.addEventListener("blur", GU.bind(null, UU), !1)
+      }), II.element.addEventListener("touchend", qI.bind(void 0, II), RI), II.element.addEventListener("mousedown", wI.bind(null, II, !0), RI), window.document.addEventListener("mouseup", wI.bind(null, II, !1), RI), II.element.addEventListener("touchmove", EI.bind(null, II), RI), II.element.addEventListener("mousemove", EI.bind(null, II), RI), window.PointerEvent, II.element.addEventListener("wheel", kI.bind(null, II), RI), II.element.addEventListener("contextmenu", bI.bind(null, II), !1), window.addEventListener("blur", HI.bind(null, II), !1)
     }
-    var AU = 0,
-      oU = 0,
-      WU = null;
+    var lI = 0,
+      AI = 0,
+      cI = null;
 
-    function KU(UU, uU) {
-      uU.preventDefault(), xU(uU)
+    function zI(II, RI) {
+      RI.preventDefault(), JI(RI)
     }
 
-    function xU(UU) {
-      let uU = !1;
-      for (let FU = 0; FU < UU.touches.length; ++FU)
-        if (UU.touches[FU].identifier === WU) {
-          uU = !0;
+    function JI(II) {
+      let RI = !1;
+      for (let sI = 0; sI < II.touches.length; ++sI)
+        if (II.touches[sI].identifier === cI) {
+          RI = !0;
           break
-        } if (!uU) {
-        const uU = UU.changedTouches[0];
-        AU = uU.clientX, oU = uU.clientY, WU = uU.identifier
+        } if (!RI) {
+        const RI = II.changedTouches[0];
+        lI = RI.clientX, AI = RI.clientY, cI = RI.identifier
       }
     }
 
-    function LU(UU, uU) {
-      for (var FU = uU.changedTouches, tU = 0; tU < FU.length; ++tU) FU[tU].identifier === WU && (WU = null)
+    function qI(II, RI) {
+      for (var sI = RI.changedTouches, WI = 0; WI < sI.length; ++WI) sI[WI].identifier === cI && (cI = null)
     }
 
-    function eU(UU, uU, FU) {
-      if (!UU.ignoreEvent(FU)) try {
-        PU(UU, FU), uU && FU.isTrusted && !FU.repeat && UU._keyStates[FU.code] && hU(UU, FU.code)
+    function XI(II, RI, sI) {
+      if (!II.ignoreEvent(sI)) try {
+        pI(II, sI), RI && sI.isTrusted && !sI.repeat && II._keyStates[sI.code] && vI(II, sI.code)
       } finally {
-        EU(FU.code, uU, UU, FU)
+        KI(sI.code, RI, II, sI)
       }
     }
 
-    function bU(UU, uU, FU) {
-      if (!UU.ignoreEvent(FU)) try {
-        PU(UU, FU)
+    function wI(II, RI, sI) {
+      if (!II.ignoreEvent(sI)) try {
+        pI(II, sI)
       } finally {
-        ! function(UU, uU, FU) {
-          if ("pointerId" in FU)
-            if (uU) {
-              if (null !== UU._touches.currID) return;
-              UU._touches.currID = FU.pointerId
+        ! function(II, RI, sI) {
+          if ("pointerId" in sI)
+            if (RI) {
+              if (null !== II._touches.currID) return;
+              II._touches.currID = sI.pointerId
             } else {
-              if (UU._touches.currID !== FU.pointerId) return;
-              UU._touches.currID = null
-            } var tU = "button" in FU ? FU.button + 1 : 1;
-          EU("Mouse" + tU, uU, UU, FU)
-        }(UU, uU, FU)
+              if (II._touches.currID !== sI.pointerId) return;
+              II._touches.currID = null
+            } var WI = "button" in sI ? sI.button + 1 : 1;
+          KI("Mouse" + WI, RI, II, sI)
+        }(II, RI, sI)
       }
     }
 
-    function qU(UU, uU) {
-      var FU = uU.movementX || uU.mozMovementX || 0,
-        tU = uU.movementY || uU.mozMovementY || 0;
-      if (uU.touches && 0 === (FU | tU)) {
-        var aU = function(UU) {
-          xU(UU);
-          for (let uU = 0; uU < UU.changedTouches.length; ++uU)
-            if (UU.changedTouches[uU].identifier == WU) {
-              const FU = UU.changedTouches[uU],
-                tU = [FU.clientX - AU, FU.clientY - oU];
-              return AU = FU.clientX, oU = FU.clientY, tU
-            } return console.error(`Did not find touch id ${WU}`), [0, 0]
-        }(uU);
-        FU = aU[0], tU = aU[1]
+    function EI(II, RI) {
+      var sI = RI.movementX || RI.mozMovementX || 0,
+        WI = RI.movementY || RI.mozMovementY || 0;
+      if (RI.touches && 0 === (sI | WI)) {
+        var QI = function(II) {
+          JI(II);
+          for (let RI = 0; RI < II.changedTouches.length; ++RI)
+            if (II.changedTouches[RI].identifier == cI) {
+              const sI = II.changedTouches[RI],
+                WI = [sI.clientX - lI, sI.clientY - AI];
+              return lI = sI.clientX, AI = sI.clientY, WI
+            } return console.error(`Did not find touch id ${cI}`), [0, 0]
+        }(RI);
+        sI = QI[0], WI = QI[1]
       }
-      UU.tUU.dx += FU, UU.tUU.dy += tU
+      II.Y1.dx += sI, II.Y1.dy += WI
     }
 
-    function CU(UU, uU) {
-      PU(UU, uU);
-      var FU = 1;
-      switch (uU.deltaMode) {
+    function kI(II, RI) {
+      pI(II, RI);
+      var sI = 1;
+      switch (RI.deltaMode) {
         case 0:
-          FU = 1;
+          sI = 1;
           break;
         case 1:
-          FU = 12;
+          sI = 12;
           break;
         case 2:
-          FU = UU.element.clientHeight || window.innerHeight
+          sI = II.element.clientHeight || window.innerHeight
       }
-      UU.tUU.UaU += (uU.deltaX || 0) * FU, UU.tUU.uaU += (uU.deltaY || 0) * FU, UU.tUU.FaU += (uU.deltaZ || 0) * FU
+      II.Y1.hWI += (RI.deltaX || 0) * sI, II.Y1.IQI += (RI.deltaY || 0) * sI, II.Y1.RQI += (RI.deltaZ || 0) * sI
     }
 
-    function vU(UU, uU) {
-      if (!UU.FUU) return uU.preventDefault(), !1
+    function bI(II, RI) {
+      if (!II.E1) return RI.preventDefault(), !1
     }
-    var iU = {
+    var xI = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -175,228 +175,228 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function sU(UU, uU) {
-      return !!UU[iU[uU]] || ("AltRight" === uU || "ControlLeft" === uU) && "function" === typeof UU.getModifierState && !0 === UU.getModifierState("AltGraph")
+    function SI(II, RI) {
+      return !!II[xI[RI]] || ("AltRight" === RI || "ControlLeft" === RI) && "function" === typeof II.getModifierState && !0 === II.getModifierState("AltGraph")
     }
 
-    function GU(UU, uU) {
-      for (var FU in UU._modifiersHeldThroughBlur = {}, iU) UU._keyStates[FU] && (UU._modifiersHeldThroughBlur[FU] = !0);
-      uU && uU.isTrusted && function() {
+    function HI(II, RI) {
+      for (var sI in II._modifiersHeldThroughBlur = {}, xI) II._keyStates[sI] && (II._modifiersHeldThroughBlur[sI] = !0);
+      RI && RI.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (UU) {
+        } catch (II) {
           return !0
         }
-      }() && (clearTimeout(UU._blurRelease), UU._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(II._blurRelease), II._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var uU in UU._modifiersHeldThroughBlur = {}, UU._keyStates) UU._keyStates[uU] && !/^Mouse\d/.test(uU) && hU(UU, uU)
+          for (var RI in II._modifiersHeldThroughBlur = {}, II._keyStates) II._keyStates[RI] && !/^Mouse\d/.test(RI) && vI(II, RI)
       }), 0))
     }
 
-    function PU(UU, uU) {
-      var FU = UU._modifiersHeldThroughBlur;
-      if (FU && uU.isTrusted && document.hasFocus())
-        for (var tU in FU) delete FU[tU], UU._keyStates[tU] && tU !== uU.code && (sU(uU, tU) || hU(UU, tU))
+    function pI(II, RI) {
+      var sI = II._modifiersHeldThroughBlur;
+      if (sI && RI.isTrusted && document.hasFocus())
+        for (var WI in sI) delete sI[WI], II._keyStates[WI] && WI !== RI.code && (SI(RI, WI) || vI(II, WI))
     }
 
-    function hU(UU, uU) {
-      const FU = {
-          code: uU,
+    function vI(II, RI) {
+      const sI = {
+          code: RI,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        tU = aU;
-      aU = FU;
+        WI = QI;
+      QI = sI;
       try {
-        EU(uU, !1, UU, FU)
+        KI(RI, !1, II, sI)
       } finally {
-        aU = tU
+        QI = WI
       }
     }
 
-    function EU(UU, uU, FU, tU) {
-      var aU = FU._keyBindmap[UU];
-      aU && (yU(FU._keyStates[UU], uU) && (FU._keyStates[UU] = uU, aU.forEach((UU => {
-        (!FU.filterEvents || FU.filterEvents(tU, UU)) && function(UU, uU, FU, tU) {
-          var aU = uU ? FU.pressCount : FU.releaseCount;
-          aU[UU] = (aU[UU] || 0) + 1;
-          var gU = FU._bindPressCount[UU] || 0;
-          (gU += uU ? 1 : -1) < 0 && (gU = 0);
-          FU._bindPressCount[UU] = gU;
-          var pU = FU.state[UU];
-          if (yU(pU, gU)) {
-            FU.state[UU] = gU > 0;
-            var nU = uU ? FU.down : FU.up;
-            FU.disabled || nU.emit(UU, tU)
+    function KI(II, RI, sI, WI) {
+      var QI = sI._keyBindmap[II];
+      QI && (rI(sI._keyStates[II], RI) && (sI._keyStates[II] = RI, QI.forEach((II => {
+        (!sI.filterEvents || sI.filterEvents(WI, II)) && function(II, RI, sI, WI) {
+          var QI = RI ? sI.pressCount : sI.releaseCount;
+          QI[II] = (QI[II] || 0) + 1;
+          var TI = sI._bindPressCount[II] || 0;
+          (TI += RI ? 1 : -1) < 0 && (TI = 0);
+          sI._bindPressCount[II] = TI;
+          var eI = sI.state[II];
+          if (rI(eI, TI)) {
+            sI.state[II] = TI > 0;
+            var gI = RI ? sI.down : sI.up;
+            sI.disabled || gI.emit(II, WI)
           }
-        }(UU, uU, FU, tU)
-      }))), "button" in tU || (FU.uUU && !tU.defaultPrevented && tU.preventDefault(), FU.stopPropagation && tU.stopPropagation()))
+        }(II, RI, sI, WI)
+      }))), "button" in WI || (sI.B3 && !WI.defaultPrevented && WI.preventDefault(), sI.stopPropagation && WI.stopPropagation()))
     }
 
-    function yU(UU, uU) {
-      return UU ? !uU : uU
+    function rI(II, RI) {
+      return II ? !RI : RI
     }
   },
-  40011: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => LU,
-      d: () => eU
+  39822: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => qI,
+      c: () => XI
     });
-    var tU = FU(55),
-      aU = FU(1789),
-      gU = FU(2453),
-      pU = FU(40004),
-      nU = FU(721),
-      NU = FU(1331),
-      dU = FU.n(NU),
-      AU = FU(1548);
-    const oU = [WU()];
+    var WI = sI(73),
+      QI = sI(1825),
+      TI = sI(2488),
+      eI = sI(39818),
+      gI = sI(744),
+      MI = sI(1368),
+      OI = sI.n(MI),
+      lI = sI(1575);
+    const AI = [cI()];
 
-    function WU() {
+    function cI() {
       return {
         source: null,
         direction: null,
-        P_: null,
+        E_: null,
         timeout: void 0,
         writtenAngle: null
       }
     }
 
-    function KU(UU) {
-      return oU.find((uU => null !== uU.source && uU.source === UU))
+    function zI(II) {
+      return AI.find((RI => null !== RI.source && RI.source === II))
     }
 
-    function xU(UU) {
-      clearTimeout(UU.timeout), UU.source = null, UU.direction = null, UU.writtenAngle = null, UU.P_ && (UU.P_.style.rotate = "")
+    function JI(II) {
+      clearTimeout(II.timeout), II.source = null, II.direction = null, II.writtenAngle = null, II.E_ && (II.E_.style.rotate = "")
     }
-    const LU = (0, tU.memo)((function() {
-      const [, UU] = (0, tU.useReducer)((UU => UU + 1), 0);
-      return (0, aU.d)("damagedByOtherPlayer", (uU => {
+    const qI = (0, WI.memo)((function() {
+      const [, II] = (0, WI.useReducer)((II => II + 1), 0);
+      return (0, QI.g)("damagedByOtherPlayer", (RI => {
         let {
-          wu: FU,
-          direction: tU
-        } = uU;
-        const aU = FU || "nonDirectional",
-          gU = function(UU) {
-            var uU;
-            const FU = null !== (uU = KU(UU)) && void 0 !== uU ? uU : oU.find((UU => null === UU.source));
-            if (FU) return FU;
-            const tU = {
+          hR: sI,
+          direction: WI
+        } = RI;
+        const QI = sI || "nonDirectional",
+          TI = function(II) {
+            var RI;
+            const sI = null !== (RI = zI(II)) && void 0 !== RI ? RI : AI.find((II => null === II.source));
+            if (sI) return sI;
+            const WI = {
               source: null,
               direction: null,
-              P_: null,
+              E_: null,
               timeout: void 0,
               writtenAngle: null
             };
-            return oU.push(tU), tU
-          }(aU);
-        clearTimeout(gU.timeout), gU.source = aU, gU.direction = tU, gU.timeout = setTimeout((() => {
-          xU(gU), UU()
-        }), 800), UU()
-      })), (0, gU.c)("kill", (uU => {
+            return AI.push(WI), WI
+          }(QI);
+        clearTimeout(TI.timeout), TI.source = QI, TI.direction = WI, TI.timeout = setTimeout((() => {
+          JI(TI), II()
+        }), 800), II()
+      })), (0, TI.b)("kill", (RI => {
         let {
-          killer: FU,
-          victim: tU
-        } = uU;
-        const aU = FU.local && KU(tU.id);
-        aU && (xU(aU), UU())
-      })), (0, tU.useEffect)((() => {
-        const UU = (0, pU.d)("turnDamageIndicators", eU);
+          killer: sI,
+          victim: WI
+        } = RI;
+        const QI = sI.local && zI(WI.id);
+        QI && (JI(QI), II())
+      })), (0, WI.useEffect)((() => {
+        const II = (0, eI.g)("turnDamageIndicators", XI);
         return () => {
-          UU(), oU.forEach(xU)
+          II(), AI.forEach(JI)
         }
-      }), []), (0, AU.jsx)("div", {
+      }), []), (0, lI.jsx)("div", {
         className: "DirectionalDamage",
-        children: oU.map(((UU, uU) => (0, AU.jsx)("div", {
-          ref: uU => {
-            UU.P_ = uU
+        children: AI.map(((II, RI) => (0, lI.jsx)("div", {
+          ref: RI => {
+            II.E_ = RI
           },
-          className: dU()("DamageIndicator", {
-            DamageIndicatorFullCircle: (0, nU.Q)(UU.direction),
-            DamageIndicatorIdle: null === UU.source
+          className: OI()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, gI.L)(II.direction),
+            DamageIndicatorIdle: null === II.source
           })
-        }, uU)))
+        }, RI)))
       })
     }));
 
-    function eU(UU) {
-      for (const uU of oU) {
-        if (null === uU.source || (0, nU.Q)(uU.direction)) continue;
-        const FU = uU.direction - UU;
-        FU !== uU.writtenAngle && (uU.writtenAngle = FU, uU.P_.style.rotate = `${FU}rad`)
+    function XI(II) {
+      for (const RI of AI) {
+        if (null === RI.source || (0, gI.L)(RI.direction)) continue;
+        const sI = RI.direction - II;
+        sI !== RI.writtenAngle && (RI.writtenAngle = sI, RI.E_.style.rotate = `${sI}rad`)
       }
     }
   },
-  40018: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => yU,
-      f: () => hU
+  39828: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => rI,
+      f: () => vI
     });
-    var tU = FU(55),
-      aU = FU(22),
-      gU = FU(40004),
-      pU = FU(40027),
-      nU = FU(39706),
-      NU = FU(39837),
-      dU = FU(2400),
-      AU = FU(2453),
-      oU = FU(1548);
-    const WU = 20 * Math.PI / 180,
-      KU = new Map,
-      xU = 25 * Math.PI / 180,
-      LU = Array.from({
+    var WI = sI(73),
+      QI = sI(30),
+      TI = sI(39818),
+      eI = sI(39836),
+      gI = sI(39494),
+      MI = sI(39647),
+      OI = sI(2452),
+      lI = sI(2488),
+      AI = sI(1575);
+    const cI = 20 * Math.PI / 180,
+      zI = new Map,
+      JI = 25 * Math.PI / 180,
+      qI = Array.from({
         length: 6
       }, (() => ({
         kind: null,
         direction: 0,
         shownAt: 0,
-        P_: null,
+        E_: null,
         fade: null,
         timeout: void 0,
         writtenAngle: null,
         away: !1
       })));
-    let eU = null,
-      bU = null,
-      qU = [];
-    const CU = 2;
+    let XI = null,
+      wI = null,
+      EI = [];
+    const kI = 2;
 
-    function vU(UU) {
-      const uU = "combat" === UU.kind || "explosion" === UU.kind,
-        FU = null !== bU && null !== UU.writtenAngle && function(UU, uU, FU, tU) {
-          const aU = uU.width / 3.8,
-            gU = (tU ? .7 : .35) * aU + 1,
-            pU = (tU ? .175 : .1) * aU + 1,
-            nU = uU.width / 2 - pU,
-            NU = Math.sin(UU),
-            dU = Math.cos(UU),
-            AU = uU.left + uU.width / 2 + NU * nU,
-            oU = uU.top + uU.height / 2 - dU * nU,
-            WU = Math.abs(dU) * gU + Math.abs(NU) * pU,
-            KU = Math.abs(NU) * gU + Math.abs(dU) * pU;
-          return FU.some((UU => AU + WU > UU.left - CU && AU - WU < UU.right + CU && oU + KU > UU.top - CU && oU - KU < UU.bottom + CU))
-        }(UU.writtenAngle, bU, qU, uU);
-      FU !== UU.away && UU.P_ && (UU.away = FU, UU.P_.classList.toggle("SoundCueAway", FU))
+    function bI(II) {
+      const RI = "combat" === II.kind || "explosion" === II.kind,
+        sI = null !== wI && null !== II.writtenAngle && function(II, RI, sI, WI) {
+          const QI = RI.width / 3.8,
+            TI = (WI ? .7 : .35) * QI + 1,
+            eI = (WI ? .175 : .1) * QI + 1,
+            gI = RI.width / 2 - eI,
+            MI = Math.sin(II),
+            OI = Math.cos(II),
+            lI = RI.left + RI.width / 2 + MI * gI,
+            AI = RI.top + RI.height / 2 - OI * gI,
+            cI = Math.abs(OI) * TI + Math.abs(MI) * eI,
+            zI = Math.abs(MI) * TI + Math.abs(OI) * eI;
+          return sI.some((II => lI + cI > II.left - kI && lI - cI < II.right + kI && AI + zI > II.top - kI && AI - zI < II.bottom + kI))
+        }(II.writtenAngle, wI, EI, RI);
+      sI !== II.away && II.E_ && (II.away = sI, II.E_.classList.toggle("SoundCueAway", sI))
     }
-    let iU = 0;
+    let xI = 0;
 
-    function sU(UU) {
-      var uU;
-      clearTimeout(UU.timeout), null === (uU = UU.fade) || void 0 === uU || uU.cancel(), UU.fade = null, UU.kind = null, UU.writtenAngle = null, UU.away = !1, UU.P_ && (UU.P_.className = "SoundCue SoundCueIdle", UU.P_.style.rotate = "")
+    function SI(II) {
+      var RI;
+      clearTimeout(II.timeout), null === (RI = II.fade) || void 0 === RI || RI.cancel(), II.fade = null, II.kind = null, II.writtenAngle = null, II.away = !1, II.E_ && (II.E_.className = "SoundCue SoundCueIdle", II.E_.style.rotate = "")
     }
 
-    function GU(UU, uU) {
-      var FU, tU, aU;
-      const gU = performance.now();
-      if (Math.abs((0, pU.u)(iU, uU)) < WU || gU - (null !== (FU = KU.get(UU)) && void 0 !== FU ? FU : -1 / 0) < 250) return;
-      KU.set(UU, gU), null === (tU = eU) || void 0 === tU || tU();
-      const nU = function(UU, uU) {
-          const FU = LU.find((FU => FU.kind === UU && Math.abs((0, pU.u)(FU.direction, uU)) < xU));
-          if (FU) return FU;
-          return LU.find((UU => null === UU.kind)) || LU.reduce(((UU, uU) => uU.shownAt < UU.shownAt ? uU : UU))
-        }(UU, uU),
-        NU = nU.P_;
-      NU && (clearTimeout(nU.timeout), null === (aU = nU.fade) || void 0 === aU || aU.cancel(), nU.kind = UU, nU.direction = uU, nU.shownAt = gU, NU.className = `SoundCue SoundCue-${UU}`, nU.away = !1, PU(nU, iU), vU(nU), nU.fade = NU.animate([{
+    function HI(II, RI) {
+      var sI, WI, QI;
+      const TI = performance.now();
+      if (Math.abs((0, eI.u)(xI, RI)) < cI || TI - (null !== (sI = zI.get(II)) && void 0 !== sI ? sI : -1 / 0) < 250) return;
+      zI.set(II, TI), null === (WI = XI) || void 0 === WI || WI();
+      const gI = function(II, RI) {
+          const sI = qI.find((sI => sI.kind === II && Math.abs((0, eI.u)(sI.direction, RI)) < JI));
+          if (sI) return sI;
+          return qI.find((II => null === II.kind)) || qI.reduce(((II, RI) => RI.shownAt < II.shownAt ? RI : II))
+        }(II, RI),
+        MI = gI.E_;
+      MI && (clearTimeout(gI.timeout), null === (QI = gI.fade) || void 0 === QI || QI.cancel(), gI.kind = II, gI.direction = RI, gI.shownAt = TI, MI.className = `SoundCue SoundCue-${II}`, gI.away = !1, pI(gI, xI), bI(gI), gI.fade = MI.animate([{
         opacity: 1
       }, {
         opacity: 1,
@@ -406,219 +406,219 @@ export const modules = {
       }], {
         duration: 1200,
         fill: "forwards"
-      }), nU.timeout = setTimeout((() => {
-        sU(nU)
+      }), gI.timeout = setTimeout((() => {
+        SI(gI)
       }), 1200))
     }
 
-    function PU(UU, uU) {
-      const FU = UU.direction - uU;
-      FU !== UU.writtenAngle && UU.P_ && (UU.writtenAngle = FU, UU.P_.style.rotate = `${FU}rad`, vU(UU))
+    function pI(II, RI) {
+      const sI = II.direction - RI;
+      sI !== II.writtenAngle && II.E_ && (II.writtenAngle = sI, II.E_.style.rotate = `${sI}rad`, bI(II))
     }
 
-    function hU(UU) {
-      iU = UU;
-      for (const uU of LU) null !== uU.kind && PU(uU, UU)
+    function vI(II) {
+      xI = II;
+      for (const RI of qI) null !== RI.kind && pI(RI, II)
     }
-    const EU = (0, tU.memo)((function() {
-        const UU = (0, tU.useRef)(null);
-        return (0, tU.useEffect)((() => {
-          const uU = UU.current,
-            FU = () => {
+    const KI = (0, WI.memo)((function() {
+        const II = (0, WI.useRef)(null);
+        return (0, WI.useEffect)((() => {
+          const RI = II.current,
+            sI = () => {
               const {
-                anywhere: UU,
-                boxes: FU
-              } = (0, NU.c)();
-              uU.classList.toggle("SoundDirectionsHidden", UU), bU = uU.getBoundingClientRect(), qU = FU;
-              for (const uU of LU) vU(uU)
+                anywhere: II,
+                boxes: sI
+              } = (0, MI.b)();
+              RI.classList.toggle("SoundDirectionsHidden", II), wI = RI.getBoundingClientRect(), EI = sI;
+              for (const RI of qI) bI(RI)
             };
-          let tU = 0;
-          const aU = () => {
-            cancelAnimationFrame(tU), tU = requestAnimationFrame((() => {
-              tU = requestAnimationFrame(FU)
+          let WI = 0;
+          const QI = () => {
+            cancelAnimationFrame(WI), WI = requestAnimationFrame((() => {
+              WI = requestAnimationFrame(sI)
             }))
           };
-          FU(), eU = FU, window.addEventListener("resize", aU);
-          const gU = (0, NU.e)(FU),
-            pU = new ResizeObserver(FU);
-          return pU.observe(uU), () => {
-            pU.disconnect(), gU(), window.removeEventListener("resize", aU), cancelAnimationFrame(tU), eU = null, bU = null, qU = []
+          sI(), XI = sI, window.addEventListener("resize", QI);
+          const TI = (0, MI.i)(sI),
+            eI = new ResizeObserver(sI);
+          return eI.observe(RI), () => {
+            eI.disconnect(), TI(), window.removeEventListener("resize", QI), cancelAnimationFrame(WI), XI = null, wI = null, EI = []
           }
-        }), []), (0, tU.useEffect)((() => {
-          const UU = (0, gU.d)("turnSoundCues", hU),
-            uU = (0, nU.e)(GU);
+        }), []), (0, WI.useEffect)((() => {
+          const II = (0, TI.g)("turnSoundCues", vI),
+            RI = (0, gI.e)(HI);
           return () => {
-            uU(), UU(), LU.forEach(sU), KU.clear()
+            RI(), II(), qI.forEach(SI), zI.clear()
           }
-        }), []), (0, oU.jsx)("div", {
-          ref: UU,
+        }), []), (0, AI.jsx)("div", {
+          ref: II,
           className: "SoundDirections",
-          children: LU.map(((UU, uU) => (0, oU.jsx)("div", {
-            ref: uU => {
-              UU.P_ = uU
+          children: qI.map(((II, RI) => (0, AI.jsx)("div", {
+            ref: RI => {
+              II.E_ = RI
             },
             className: "SoundCue SoundCueIdle"
-          }, uU)))
+          }, RI)))
         })
       })),
-      yU = (0, tU.memo)((function() {
+      rI = (0, WI.memo)((function() {
         const {
-          clientEscMenuOptions: UU
-        } = (0, aU.m)(["clientEscMenuOptions"]);
-        return UU.showSoundDirections ? (0, oU.jsxs)(oU.Fragment, {
-          children: [(0, oU.jsx)(EU, {}), (0, oU.jsx)(cU, {})]
+          clientEscMenuOptions: II
+        } = (0, QI.n)(["clientEscMenuOptions"]);
+        return II.showSoundDirections ? (0, AI.jsxs)(AI.Fragment, {
+          children: [(0, AI.jsx)(KI, {}), (0, AI.jsx)(dI, {})]
         }) : null
       })),
-      cU = (0, tU.memo)((function() {
-        const [UU, uU] = (0, tU.useState)((() => {
-          var UU;
-          return null === (UU = dU.gameBridge.latest("localPlayerAlive")) || void 0 === UU || UU
+      dI = (0, WI.memo)((function() {
+        const [II, RI] = (0, WI.useState)((() => {
+          var II;
+          return null === (II = OI.gameBridge.latest("localPlayerAlive")) || void 0 === II || II
         }));
-        return (0, AU.c)("localPlayerAliveSet", uU), (0, NU.d)(!UU), null
+        return (0, lI.b)("localPlayerAliveSet", RI), (0, MI.f)(!II), null
       }))
   },
-  39837: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU,
-      d: () => nU,
-      e: () => dU
+  39647: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => MI,
+      f: () => gI,
+      i: () => OI
     });
-    var tU = FU(55);
-    const aU = new Set,
-      gU = new Set;
+    var WI = sI(73);
+    const QI = new Set,
+      TI = new Set;
 
-    function pU() {
-      for (const UU of gU) UU()
+    function eI() {
+      for (const II of TI) II()
     }
 
-    function nU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, tU.useEffect)((() => UU ? function() {
-        const UU = {
+    function gI(II) {
+      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, WI.useEffect)((() => II ? function() {
+        const II = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return aU.add(UU), pU(), () => {
-          aU.delete(UU) && pU()
+        return QI.add(II), eI(), () => {
+          QI.delete(II) && eI()
         }
-      }(uU) : void 0), [UU, uU]), (0, tU.useEffect)((() => {
-        UU && pU()
-      }), [UU, FU])
+      }(RI) : void 0), [II, RI]), (0, WI.useEffect)((() => {
+        II && eI()
+      }), [II, sI])
     }
 
-    function NU() {
-      const UU = [];
+    function MI() {
+      const II = [];
       for (const {
-          element: FU
+          element: sI
         }
-        of aU) {
-        var uU;
-        if (null === FU) return {
+        of QI) {
+        var RI;
+        if (null === sI) return {
           anywhere: !0,
           boxes: []
         };
-        const tU = null === (uU = FU.current) || void 0 === uU ? void 0 : uU.getBoundingClientRect();
-        tU && tU.width > 0 && UU.push(tU)
+        const WI = null === (RI = sI.current) || void 0 === RI ? void 0 : RI.getBoundingClientRect();
+        WI && WI.width > 0 && II.push(WI)
       }
       return {
         anywhere: !1,
-        boxes: UU
+        boxes: II
       }
     }
 
-    function dU(UU) {
-      return gU.add(UU), () => {
-        gU.delete(UU)
+    function OI(II) {
+      return TI.add(II), () => {
+        TI.delete(II)
       }
     }
   },
-  39814: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      e: () => gU
+  39618: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      f: () => TI
     });
-    let tU = !1;
+    let WI = !1;
 
-    function aU() {
-      return tU
+    function QI() {
+      return WI
     }
 
-    function gU(UU) {
-      return tU !== UU && (tU = UU, !0)
+    function TI(II) {
+      return WI !== II && (WI = II, !0)
     }
   },
-  44474: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      startPadGameplay: () => iU
+  44277: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      startPadGameplay: () => xI
     });
-    FU(44341);
-    var tU = FU(44344),
-      aU = FU(2944),
-      gU = FU(22),
-      pU = FU(42422),
-      nU = FU(2823),
-      NU = FU(42453),
-      dU = FU(25),
-      AU = FU(2841),
-      oU = FU(41749),
-      WU = FU(10843),
-      KU = FU(44350);
-    const xU = {
+    sI(44177);
+    var WI = sI(44181),
+      QI = sI(2944),
+      TI = sI(30),
+      eI = sI(42282),
+      gI = sI(2835),
+      MI = sI(42310),
+      OI = sI(35),
+      lI = sI(2854),
+      AI = sI(41615),
+      cI = sI(10856),
+      zI = sI(44187);
+    const JI = {
       yawRadPerSec: 0,
       pitchRadPerSec: 0
     };
-    var LU = FU(44369),
-      eU = FU(10828),
-      bU = FU(42462);
-    const qU = UU => UU.padSneakToggled || !!gU.d.get("clientEscMenuOptions").crouchIsToggle && UU.crouchToggled,
-      CU = () => {
-        const UU = (() => {
-          const UU = (0, WU.d)();
-          let uU = xU;
-          const FU = new KU.b;
-          let tU = !1,
-            aU = 0;
-          const gU = () => {
-            const FU = performance.now(),
-              gU = 0 === aU ? 0 : FU - aU;
-            if (aU = FU, !tU) return UU.discardPending(), null;
-            const pU = (0, KU.j)(uU, gU),
-              nU = UU.drainLookDelta(),
-              NU = (0, oU.i)();
+    var qI = sI(44194),
+      XI = sI(10838),
+      wI = sI(42313);
+    const EI = II => II.padSneakToggled || !!TI.b.get("clientEscMenuOptions").crouchIsToggle && II.crouchToggled,
+      kI = () => {
+        const II = (() => {
+          const II = (0, cI.d)();
+          let RI = JI;
+          const sI = new zI.c;
+          let WI = !1,
+            QI = 0;
+          const TI = () => {
+            const sI = performance.now(),
+              TI = 0 === QI ? 0 : sI - QI;
+            if (QI = sI, !WI) return II.discardPending(), null;
+            const eI = (0, zI.k)(RI, TI),
+              gI = II.drainLookDelta(),
+              MI = (0, AI.i)();
             return {
-              uH: (pU.uH + nU.uH) * NU,
-              nH: (pU.nH + nU.nH) * NU
+              jB: (eI.jB + gI.jB) * MI,
+              YB: (eI.YB + gI.YB) * MI
             }
           };
           return {
-            update: (UU, aU, pU, nU) => {
-              UU.camera.BUU !== gU && (UU.camera.BUU = gU), tU = !0, uU = (0, KU.n)(FU, aU, pU, nU, performance.now())
+            update: (II, QI, eI, gI) => {
+              II.camera.mII !== TI && (II.camera.mII = TI), WI = !0, RI = (0, zI.n)(sI, QI, eI, gI, performance.now())
             },
             release: () => {
-              tU = !1, uU = xU, FU.reset()
+              WI = !1, RI = JI, sI.reset()
             },
-            uninstall: UU => {
-              UU.camera.BUU === gU && (UU.camera.BUU = null)
+            uninstall: II => {
+              II.camera.mII === TI && (II.camera.mII = null)
             }
           }
         })();
         return {
-          update: (uU, FU, tU) => {
-            UU.update((0, AU.i)(), uU, FU, tU)
+          update: (RI, sI, WI) => {
+            II.update((0, lI.h)(), RI, sI, WI)
           },
-          release: UU.release,
+          release: II.release,
           uninstall: () => {
-            const uU = (0, AU.i)();
-            uU && UU.uninstall(uU)
+            const RI = (0, lI.h)();
+            RI && II.uninstall(RI)
           }
         }
       };
-    var vU = FU(44361);
-    FU(41008), FU(10730);
-    FU(10754).d;
-    const iU = () => {
-      const UU = (0, vU.d)((() => {
-          const UU = {
+    var bI = sI(44192);
+    sI(40862), sI(10735);
+    sI(10761).e;
+    const xI = () => {
+      const II = (0, bI.e)((() => {
+          const II = {
             x: 0,
             y: 0,
             magnitude: 0,
@@ -630,25 +630,25 @@ export const modules = {
             sprintHeld: !1
           };
           return {
-            bodies: () => (0, pU.b)(),
-            look: CU(),
-            move: (uU, FU) => {
-              const tU = (0, AU.i)(),
-                aU = tU.Gy.laU();
-              if (UU.x = uU.x, UU.y = uU.y, UU.magnitude = uU.magnitude, UU.headingOffset = uU.headingOffset, UU.jumpHeld = uU.jumpHeld, uU.jumpPressed && (UU.jumpPressedSinceTick = !0), UU.running = uU.running, UU.sprintHeld = uU.sprintHeld, FU) {
-                const uU = (0, LU.e)({
-                  ...FU,
-                  descending: tU.Gy.mtU(tU.pY).shouldIgnoreCrouchingSpeedReduction(),
-                  canCrouch: !!tU.xG.canCrouch,
-                  toggled: qU(aU)
+            bodies: () => (0, eI.b)(),
+            look: kI(),
+            move: (RI, sI) => {
+              const WI = (0, lI.h)(),
+                QI = WI.zK.YQI();
+              if (II.x = RI.x, II.y = RI.y, II.magnitude = RI.magnitude, II.headingOffset = RI.headingOffset, II.jumpHeld = RI.jumpHeld, RI.jumpPressed && (II.jumpPressedSinceTick = !0), II.running = RI.running, II.sprintHeld = RI.sprintHeld, sI) {
+                const RI = (0, qI.g)({
+                  ...sI,
+                  descending: WI.zK.aWI(WI.pU).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!WI.vx.canCrouch,
+                  toggled: EI(QI)
                 });
-                UU.crouchHeld = uU.crouchHeld, aU.padSneakToggled = uU.toggled, aU.crouchToggled = !1, (0, eU.i)(uU.toggled)
+                II.crouchHeld = RI.crouchHeld, QI.padSneakToggled = RI.toggled, QI.crouchToggled = !1, (0, XI.e)(RI.toggled)
               }
-              aU.gamepad = UU
+              QI.gamepad = II
             },
             stopMoving: () => {
-              var uU;
-              Object.assign(UU, {
+              var RI;
+              Object.assign(II, {
                 x: 0,
                 y: 0,
                 magnitude: 0,
@@ -659,347 +659,347 @@ export const modules = {
                 running: !1,
                 sprintHeld: !1
               });
-              const FU = null === (uU = (0, AU.i)()) || void 0 === uU ? void 0 : uU.Gy.laU();
-              (null === FU || void 0 === FU ? void 0 : FU.gamepad) === UU && (FU.gamepad = null)
+              const sI = null === (RI = (0, lI.h)()) || void 0 === RI ? void 0 : RI.zK.YQI();
+              (null === sI || void 0 === sI ? void 0 : sI.gamepad) === II && (sI.gamepad = null)
             },
             uninstall: () => {},
-            deviceChanged: UU => {
-              const uU = (0, AU.i)(),
-                FU = null === uU || void 0 === uU ? void 0 : uU.Gy.laU();
-              "touch" === UU ? ((0, eU.i)(!1), null !== FU && void 0 !== FU && FU.padSneakToggled && (FU.padSneakToggled = !1, FU.isTouchscreen && !FU.gamepad && uU.Gy.LaU(uU.pY).setCrouching(!!uU.xG.canCrouch && FU.touchCrouch))) : "gamepad" === UU && FU && (0, eU.i)(qU(FU))
+            deviceChanged: II => {
+              const RI = (0, lI.h)(),
+                sI = null === RI || void 0 === RI ? void 0 : RI.zK.YQI();
+              "touch" === II ? ((0, XI.e)(!1), null !== sI && void 0 !== sI && sI.padSneakToggled && (sI.padSneakToggled = !1, sI.isTouchscreen && !sI.gamepad && RI.zK.JQI(RI.pU).setCrouching(!!RI.vx.canCrouch && sI.touchCrouch))) : "gamepad" === II && sI && (0, XI.e)(EI(sI))
             },
             hasPlayer: () => {
-              var UU;
-              return !(null === (UU = (0, AU.i)()) || void 0 === UU || !UU.pY)
+              var II;
+              return !(null === (II = (0, lI.h)()) || void 0 === II || !II.pU)
             },
             isPlayerDead: () => {
-              var UU;
-              const uU = (0, AU.i)();
-              return !1 === (null === (UU = uU.Gy.raU(uU.pY)) || void 0 === UU ? void 0 : UU.isAlive)
+              var II;
+              const RI = (0, lI.h)();
+              return !1 === (null === (II = RI.zK.iQI(RI.pU)) || void 0 === II ? void 0 : II.isAlive)
             },
             isReplayMode: () => {
-              var UU, uU;
-              return !(null === (UU = (0, AU.e)()) || void 0 === UU || null === (uU = UU.client) || void 0 === uU || !uU.isReplayMode())
+              var II, RI;
+              return !(null === (II = (0, lI.d)()) || void 0 === II || null === (RI = II.client) || void 0 === RI || !RI.isReplayMode())
             },
             isFreeCameraOn: () => {
-              var UU, uU, FU;
-              return !(null === (UU = (0, AU.e)()) || void 0 === UU || null === (uU = UU.client) || void 0 === uU || null === (FU = uU.freeCameraController) || void 0 === FU || !FU.isEnabled())
+              var II, RI, sI;
+              return !(null === (II = (0, lI.d)()) || void 0 === II || null === (RI = II.client) || void 0 === RI || null === (sI = RI.freeCameraController) || void 0 === sI || !sI.isEnabled())
             },
-            targetsBlock: () => !!(0, AU.i)().qtU,
+            targetsBlock: () => !!(0, lI.h)().EWI,
             selectedSlotEmpty: () => {
-              var UU;
-              const uU = (0, AU.i)();
-              return !(null !== (UU = uU.Gy.baU(uU.pY)) && void 0 !== UU && UU.getItemAtSelectedSlot())
+              var II;
+              const RI = (0, lI.h)();
+              return !(null !== (II = RI.zK.XQI(RI.pU)) && void 0 !== II && II.getItemAtSelectedSlot())
             },
             pickBlockAllowed: () => {
-              const UU = (0, AU.i)().xG;
-              return !!UU.creative && !!UU.canPickBlocks
+              const II = (0, lI.h)().vx;
+              return !!II.creative && !!II.canPickBlocks
             },
-            zoomAllowed: () => !!(0, AU.i)().xG.canUseZoomKey,
-            scrollHotbar: UU => {
-              dU.h.ao("ScrollInventorySlot", UU)
+            zoomAllowed: () => !!(0, lI.h)().vx.canUseZoomKey,
+            scrollHotbar: II => {
+              OI.m.QA("ScrollInventorySlot", II)
             },
-            hasFullInventory: () => (0, NU.c)((0, AU.i)()),
-            hasLobbyTab: () => (0, bU.d)((0, AU.i)().xG),
+            hasFullInventory: () => (0, MI.b)((0, lI.h)()),
+            hasLobbyTab: () => (0, wI.e)((0, lI.h)().vx),
             contextActionInputs: () => {
-              var UU, uU, FU, tU;
-              const aU = (0, AU.i)();
+              var II, RI, sI, WI;
+              const QI = (0, lI.h)();
               return {
-                holdingGun: !(null === (UU = aU.Gy.IaU(aU.pY)) || void 0 === UU || null === (uU = UU.Fy) || void 0 === uU || !uU.isGun()),
-                customButtons: null !== (FU = aU.xG.customButtons) && void 0 !== FU ? FU : null,
-                touchscreenActionButton: null !== (tU = aU.xG.touchscreenActionButton) && void 0 !== tU ? tU : null
+                holdingGun: !(null === (II = QI.zK.mQI(QI.pU)) || void 0 === II || null === (RI = II.Av) || void 0 === RI || !RI.isGun()),
+                customButtons: null !== (sI = QI.vx.customButtons) && void 0 !== sI ? sI : null,
+                touchscreenActionButton: null !== (WI = QI.vx.touchscreenActionButton) && void 0 !== WI ? WI : null
               }
             },
-            pressTouchButton: UU => {
-              (0, nU.sendColyMessage)(aU.dk, UU)
+            pressTouchButton: II => {
+              (0, gI.sendColyMessage)(QI.Nj, II)
             }
           }
         })()),
-        uU = (0, tU.b)(),
-        FU = null,
-        gU = null;
+        RI = (0, WI.b)(),
+        sI = null,
+        TI = null;
       return () => {
-        UU(), uU(), null === FU || void 0 === FU || FU(), null === gU || void 0 === gU || gU()
+        II(), RI(), null === sI || void 0 === sI || sI(), null === TI || void 0 === TI || TI()
       }
     }
   },
-  40027: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU,
-      g: () => KU,
-      j: () => WU,
-      k: () => pU,
-      l: () => LU,
-      o: () => oU,
-      q: () => NU,
-      r: () => eU,
-      t: () => dU,
-      u: () => nU,
-      x: () => AU
+  39836: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI,
+      f: () => zI,
+      g: () => cI,
+      h: () => eI,
+      j: () => qI,
+      n: () => AI,
+      o: () => MI,
+      r: () => XI,
+      t: () => OI,
+      u: () => gI,
+      x: () => lI
     });
-    const tU = Math.PI / 2 - .001,
-      aU = 2 * Math.PI,
-      gU = 1e-9;
+    const WI = Math.PI / 2 - .001,
+      QI = 2 * Math.PI,
+      TI = 1e-9;
 
-    function pU(UU, uU) {
-      uU.heading = UU.heading, uU.pitch = UU.pitch
+    function eI(II, RI) {
+      RI.heading = II.heading, RI.pitch = II.pitch
     }
 
-    function nU(UU, uU) {
-      const FU = uU - UU;
-      return FU - aU * Math.floor((FU + Math.PI) / aU)
+    function gI(II, RI) {
+      const sI = RI - II;
+      return sI - QI * Math.floor((sI + Math.PI) / QI)
     }
 
-    function NU(UU, uU, FU) {
-      return UU + nU(UU, uU) * FU
+    function MI(II, RI, sI) {
+      return II + gI(II, RI) * sI
     }
 
-    function dU(UU) {
-      if (!Number.isFinite(UU)) return UU;
-      const uU = UU - aU * Math.floor(UU / aU);
-      return uU < aU ? uU : 0
+    function OI(II) {
+      if (!Number.isFinite(II)) return II;
+      const RI = II - QI * Math.floor(II / QI);
+      return RI < QI ? RI : 0
     }
 
-    function AU(UU, uU) {
-      return UU + nU(UU, uU)
+    function lI(II, RI) {
+      return II + gI(II, RI)
     }
 
-    function oU(UU) {
-      return UU < .5 ? 4 * UU * UU * UU : 1 - (-2 * UU + 2) ** 3 / 2
+    function AI(II) {
+      return II < .5 ? 4 * II * II * II : 1 - (-2 * II + 2) ** 3 / 2
     }
 
-    function WU(UU) {
-      return Math.max(-tU, Math.min(tU, UU))
+    function cI(II) {
+      return Math.max(-WI, Math.min(WI, II))
     }
 
-    function KU(UU, uU, FU) {
-      const tU = Math.cos(uU);
-      return FU[0] = tU * Math.sin(UU), FU[1] = -Math.sin(uU), FU[2] = tU * Math.cos(UU), FU
+    function zI(II, RI, sI) {
+      const WI = Math.cos(RI);
+      return sI[0] = WI * Math.sin(II), sI[1] = -Math.sin(RI), sI[2] = WI * Math.cos(II), sI
     }
 
-    function xU(UU, uU, FU, tU) {
-      const aU = Math.sqrt(UU * UU + FU * FU);
-      return aU < gU && Math.abs(uU) < gU || (aU >= gU && (tU.heading = Math.atan2(UU, FU)), tU.pitch = WU(Math.atan2(-uU, aU) + 0)), tU
+    function JI(II, RI, sI, WI) {
+      const QI = Math.sqrt(II * II + sI * sI);
+      return QI < TI && Math.abs(RI) < TI || (QI >= TI && (WI.heading = Math.atan2(II, sI)), WI.pitch = cI(Math.atan2(-RI, QI) + 0)), WI
     }
 
-    function LU(UU, uU) {
-      return xU(UU[0], UU[1], UU[2], uU)
+    function qI(II, RI) {
+      return JI(II[0], II[1], II[2], RI)
     }
 
-    function eU(UU, uU, FU) {
-      return xU(uU[0] - UU[0], uU[1] - UU[1], uU[2] - UU[2], FU)
+    function XI(II, RI, sI) {
+      return JI(RI[0] - II[0], RI[1] - II[1], RI[2] - II[2], sI)
     }
   },
-  39807: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU
+  39613: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => MI
     });
-    var tU = FU(371),
-      aU = FU(22),
-      gU = FU(39814),
-      pU = FU(1999),
-      nU = FU(2371);
+    var WI = sI(406),
+      QI = sI(30),
+      TI = sI(39618),
+      eI = sI(2068),
+      gI = sI(2421);
 
-    function NU(UU, uU) {
-      var FU, NU, dU;
-      if (!aU.d.get("isKeydownEnabled") || UU.repeat) return;
-      const AU = UU.code;
-      "Escape" === UU.key ? (0, pU.f)(UU) : null !== (FU = nU.s.OpenSettings) && void 0 !== FU && FU.includes(AU) ? (0, pU.J)(UU, tU.q.SETTINGS) : null !== (NU = nU.s.OpenCharacterCustomization) && void 0 !== NU && NU.includes(AU) ? (0, gU.b)() || (0, pU.J)(UU, tU.q.CUSTOMISATION, uU()) : null !== (dU = nU.s.ShowDebugOverlay) && void 0 !== dU && dU.includes(AU) && aU.d.set({
-        showDebugOverlay: !aU.d.get("showDebugOverlay")
+    function MI(II, RI) {
+      var sI, MI, OI;
+      if (!QI.b.get("isKeydownEnabled") || II.repeat) return;
+      const lI = II.code;
+      "Escape" === II.key ? (0, eI.d)(II) : null !== (sI = gI.w.OpenSettings) && void 0 !== sI && sI.includes(lI) ? (0, eI.D)(II, WI.p.SETTINGS) : null !== (MI = gI.w.OpenCharacterCustomization) && void 0 !== MI && MI.includes(lI) ? (0, TI.d)() || (0, eI.D)(II, WI.p.CUSTOMISATION, RI()) : null !== (OI = gI.w.ShowDebugOverlay) && void 0 !== OI && OI.includes(lI) && QI.b.set({
+        showDebugOverlay: !QI.b.get("showDebugOverlay")
       })
     }
   },
-  40131: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => KU,
-      d: () => WU,
-      f: () => AU,
-      i: () => oU
+  39962: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => zI,
+      g: () => cI,
+      h: () => lI,
+      k: () => AI
     });
-    const tU = "Plugin|SeasonPass|RewardsCredited",
-      aU = 40;
-    var gU = FU(11301),
-      pU = FU(40134),
-      nU = FU(4036),
-      NU = FU(25);
-    let dU = null;
+    const WI = "Plugin|SeasonPass|RewardsCredited",
+      QI = 40;
+    var TI = sI(11300),
+      eI = sI(39967),
+      gI = sI(3999),
+      MI = sI(35);
+    let OI = null;
 
-    function AU(UU) {
-      dU = UU
+    function lI(II) {
+      OI = II
     }
 
-    function oU() {
-      const UU = dU;
-      return dU = null, UU
+    function AI() {
+      const II = OI;
+      return OI = null, II
     }
 
-    function WU(UU) {
-      return "refetchCode" === UU || "devDownloadJson" === UU || UU.startsWith("Plugin")
+    function cI(II) {
+      return "refetchCode" === II || "devDownloadJson" === II || II.startsWith("Plugin")
     }
 
-    function KU(UU, uU) {
-      if ("refetchCode" !== UU)
-        if ("Plugin|WorldBuilder|WorldLinked" !== UU)
-          if ("Plugin|MobAiPlugin|ShowPetUi" !== UU)
-            if (UU !== pU.g)
-              if (UU !== tU)
-                if (UU !== gU.k) Promise.all([FU.e(130), FU.e(131), FU.e(127), FU.e(128), FU.e(273)]).then((() => FU(56586))).then((FU => {
+    function zI(II, RI) {
+      if ("refetchCode" !== II)
+        if ("Plugin|WorldBuilder|WorldLinked" !== II)
+          if ("Plugin|MobAiPlugin|ShowPetUi" !== II)
+            if (II !== eI.f)
+              if (II !== WI)
+                if (II !== TI.e) Promise.all([sI.e(130), sI.e(131), sI.e(127), sI.e(128), sI.e(273)]).then((() => sI(56401))).then((sI => {
                   let {
-                    runClientGameMessage: tU
-                  } = FU;
-                  tU(UU, uU)
-                })).catch((uU => {
-                  console.error(`Game message ${UU} failed`, uU)
+                    runClientGameMessage: WI
+                  } = sI;
+                  WI(II, RI)
+                })).catch((RI => {
+                  console.error(`Game message ${II} failed`, RI)
                 }));
                 else {
-                  const tU = (0, gU.c)(uU);
-                  if (null === tU) return;
-                  Promise.all([FU.e(222), FU.e(221)]).then((() => FU(11268))).then((UU => {
+                  const WI = (0, TI.b)(RI);
+                  if (null === WI) return;
+                  Promise.all([sI.e(222), sI.e(221)]).then((() => sI(11269))).then((II => {
                     let {
-                      openRankBenefitPopup: uU
-                    } = UU;
-                    uU(tU)
-                  })).catch((uU => {
-                    console.error(`Game message ${UU} failed`, uU)
+                      openRankBenefitPopup: RI
+                    } = II;
+                    RI(WI)
+                  })).catch((RI => {
+                    console.error(`Game message ${II} failed`, RI)
                   }))
                 }
       else {
-        const tU = function(UU) {
-          if (!Array.isArray(UU)) return null;
-          const uU = UU.filter((UU => "string" === typeof(null === UU || void 0 === UU ? void 0 : UU.name) && "number" === typeof(null === UU || void 0 === UU ? void 0 : UU.amount))).slice(0, aU).map((UU => {
+        const WI = function(II) {
+          if (!Array.isArray(II)) return null;
+          const RI = II.filter((II => "string" === typeof(null === II || void 0 === II ? void 0 : II.name) && "number" === typeof(null === II || void 0 === II ? void 0 : II.amount))).slice(0, QI).map((II => {
             let {
-              name: uU,
-              amount: FU
-            } = UU;
+              name: RI,
+              amount: sI
+            } = II;
             return {
-              name: uU,
-              amount: FU
+              name: RI,
+              amount: sI
             }
           }));
-          return uU.length > 0 ? uU : null
-        }(uU);
-        if (null === tU) return;
-        FU.e(655).then((() => FU(56577))).then((UU => {
+          return RI.length > 0 ? RI : null
+        }(RI);
+        if (null === WI) return;
+        sI.e(655).then((() => sI(56394))).then((II => {
           let {
-            openSeasonPassRewardsCreditedPopup: uU
-          } = UU;
-          uU(tU)
-        })).catch((uU => {
-          console.error(`Game message ${UU} failed`, uU)
+            openSeasonPassRewardsCreditedPopup: RI
+          } = II;
+          RI(WI)
+        })).catch((RI => {
+          console.error(`Game message ${II} failed`, RI)
         }))
-      } else(0, nU.d)() && Promise.all([FU.e(277), FU.e(337), FU.e(250)]).then((() => FU(44698))).then((UU => {
+      } else(0, gI.d)() && Promise.all([sI.e(277), sI.e(337), sI.e(250)]).then((() => sI(44506))).then((II => {
         let {
-          achievementClientState: FU
-        } = UU;
-        FU.applyServerMessage(uU)
-      })).catch((UU => {
-        console.error("Achievements message failed", UU)
+          achievementClientState: sI
+        } = II;
+        sI.applyServerMessage(RI)
+      })).catch((II => {
+        console.error("Achievements message failed", II)
       }));
-      else NU.h.ao("showPetUi", uU);
-      else NU.h.ao("WorldLinkedSchematic", uU);
-      else NU.h.ao("refetchCode")
+      else MI.m.QA("showPetUi", RI);
+      else MI.m.QA("WorldLinkedSchematic", RI);
+      else MI.m.QA("refetchCode")
     }
   },
-  40134: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU,
-      g: () => tU,
-      h: () => nU
+  39967: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => QI,
+      f: () => WI,
+      j: () => gI
     });
-    const tU = "Plugin|Achievements",
-      aU = 8,
-      gU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const WI = "Plugin|Achievements",
+      QI = 8,
+      TI = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function pU(UU) {
-      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
+    function eI(II) {
+      return "object" === typeof II && null !== II && !Array.isArray(II)
     }
 
-    function nU(UU) {
-      return pU(UU) && gU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
+    function gI(II) {
+      return eI(II) && TI.includes(II.achKind) ? II : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  11301: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU,
-      g: () => pU,
-      k: () => tU
+  11300: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => MI,
+      c: () => eI,
+      e: () => WI
     });
-    const tU = "Plugin|RankBenefits|Popup",
-      aU = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      gU = 32,
-      pU = 4e3,
-      nU = 200;
+    const WI = "Plugin|RankBenefits|Popup",
+      QI = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      TI = 32,
+      eI = 4e3,
+      gI = 200;
 
-    function NU(UU) {
-      if ("object" !== typeof UU || null === UU) return null;
+    function MI(II) {
+      if ("object" !== typeof II || null === II) return null;
       const {
-        benefit: uU,
-        titleKey: FU,
-        textKey: tU,
-        params: pU,
-        lapsed: NU,
-        textKeyNoPurchase: dU,
-        details: AU,
-        noteKey: oU,
-        onlyWhereSold: WU,
-        limitLine: KU
-      } = UU;
-      if (xU = uU, !aU.includes(xU) || "string" !== typeof FU || "string" !== typeof tU || "boolean" !== typeof NU) return null;
-      var xU;
-      const LU = {};
-      if ("object" === typeof pU && null !== pU)
-        for (const [aU, gU] of Object.entries(pU)) "string" !== typeof gU && "number" !== typeof gU || (LU[aU] = gU);
-      const eU = Array.isArray(AU) ? AU.filter((UU => "string" === typeof UU)).slice(0, gU) : [];
+        benefit: RI,
+        titleKey: sI,
+        textKey: WI,
+        params: eI,
+        lapsed: MI,
+        textKeyNoPurchase: OI,
+        details: lI,
+        noteKey: AI,
+        onlyWhereSold: cI,
+        limitLine: zI
+      } = II;
+      if (JI = RI, !QI.includes(JI) || "string" !== typeof sI || "string" !== typeof WI || "boolean" !== typeof MI) return null;
+      var JI;
+      const qI = {};
+      if ("object" === typeof eI && null !== eI)
+        for (const [QI, TI] of Object.entries(eI)) "string" !== typeof TI && "number" !== typeof TI || (qI[QI] = TI);
+      const XI = Array.isArray(lI) ? lI.filter((II => "string" === typeof II)).slice(0, TI) : [];
       return {
-        benefit: uU,
-        titleKey: FU,
-        textKey: tU,
-        params: LU,
-        lapsed: NU,
-        ..."string" === typeof dU ? {
-          textKeyNoPurchase: dU
+        benefit: RI,
+        titleKey: sI,
+        textKey: WI,
+        params: qI,
+        lapsed: MI,
+        ..."string" === typeof OI ? {
+          textKeyNoPurchase: OI
         } : {},
-        ...eU.length > 0 ? {
-          details: eU
+        ...XI.length > 0 ? {
+          details: XI
         } : {},
-        ..."string" === typeof oU ? {
-          noteKey: oU
+        ..."string" === typeof AI ? {
+          noteKey: AI
         } : {},
-        ...!0 === WU ? {
-          onlyWhereSold: WU
+        ...!0 === cI ? {
+          onlyWhereSold: cI
         } : {},
-        ..."string" === typeof KU && "" !== KU ? {
-          limitLine: KU.slice(0, nU)
+        ..."string" === typeof zI && "" !== zI ? {
+          limitLine: zI.slice(0, gI)
         } : {}
       }
     }
   },
-  42361: (UU, uU, FU) => {
-    function tU(UU, uU, FU, tU, aU) {
-      var gU = {};
-      return Object.keys(tU).forEach((function(UU) {
-        gU[UU] = tU[UU]
-      })), gU.enumerable = !!gU.enumerable, gU.configurable = !!gU.configurable, ("value" in gU || gU.initializer) && (gU.writable = !0), gU = FU.slice().reverse().reduce((function(FU, tU) {
-        return tU(UU, uU, FU) || FU
-      }), gU), aU && void 0 !== gU.initializer && (gU.value = gU.initializer ? gU.initializer.call(aU) : void 0, gU.initializer = void 0), void 0 === gU.initializer && (Object.defineProperty(UU, uU, gU), gU = null), gU
+  42213: (II, RI, sI) => {
+    function WI(II, RI, sI, WI, QI) {
+      var TI = {};
+      return Object.keys(WI).forEach((function(II) {
+        TI[II] = WI[II]
+      })), TI.enumerable = !!TI.enumerable, TI.configurable = !!TI.configurable, ("value" in TI || TI.initializer) && (TI.writable = !0), TI = sI.slice().reverse().reduce((function(sI, WI) {
+        return WI(II, RI, sI) || sI
+      }), TI), QI && void 0 !== TI.initializer && (TI.value = TI.initializer ? TI.initializer.call(QI) : void 0, TI.initializer = void 0), void 0 === TI.initializer && (Object.defineProperty(II, RI, TI), TI = null), TI
     }
-    FU.d(uU, {
-      b: () => tU
+    sI.d(RI, {
+      b: () => WI
     })
   },
-  42353: (UU, uU, FU) => {
-    function tU(UU, uU, FU, tU) {
-      FU && Object.defineProperty(UU, uU, {
-        enumerable: FU.enumerable,
-        configurable: FU.configurable,
-        writable: FU.writable,
-        value: FU.initializer ? FU.initializer.call(tU) : void 0
+  42209: (II, RI, sI) => {
+    function WI(II, RI, sI, WI) {
+      sI && Object.defineProperty(II, RI, {
+        enumerable: sI.enumerable,
+        configurable: sI.configurable,
+        writable: sI.writable,
+        value: sI.initializer ? sI.initializer.call(WI) : void 0
       })
     }
-    FU.d(uU, {
-      d: () => tU
+    sI.d(RI, {
+      b: () => WI
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

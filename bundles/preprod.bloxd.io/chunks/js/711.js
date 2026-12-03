@@ -1,62 +1,62 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  67417: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      applyLightFoOffset: () => pU,
-      getFloatingOriginOffset: () => aU,
-      lightFoVersion: () => gU,
-      wrapRenderableForFO: () => nU
+  67174: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      applyLightFoOffset: () => eI,
+      getFloatingOriginOffset: () => QI,
+      lightFoVersion: () => TI,
+      wrapRenderableForFO: () => gI
     });
-    var tU = FU(56811);
+    var WI = sI(56635);
 
-    function aU(UU) {
-      const uU = UU.camera;
-      if (!uU) return {
+    function QI(II) {
+      const RI = II.camera;
+      if (!RI) return {
         x: 0,
         y: 0,
         z: 0
       };
-      const FU = uU.worldMatrix;
+      const sI = RI.worldMatrix;
       return {
-        x: FU[12],
-        y: FU[13],
-        z: FU[14]
+        x: sI[12],
+        y: sI[13],
+        z: sI[14]
       }
     }
 
-    function gU(UU) {
-      return UU.camera ? UU.camera.worldMatrixVersion : 0
+    function TI(II) {
+      return II.camera ? II.camera.worldMatrixVersion : 0
     }
 
-    function pU(UU, uU) {
-      const FU = uU.camera?.worldMatrix;
-      if (!FU) return;
-      const aU = FU[12],
-        gU = FU[13],
-        pU = FU[14];
-      let nU = 0;
-      for (const NU of uU.lights) {
-        if (nU >= tU.b) break;
-        if (!NU._writeLightUbo) continue;
-        const uU = 4 + 16 * nU,
-          FU = UU[uU + 3];
-        if (0 === FU || 2 === FU) {
-          const FU = NU.worldMatrix;
-          UU[uU] = FU[12] - aU, UU[uU + 1] = FU[13] - gU, UU[uU + 2] = FU[14] - pU
+    function eI(II, RI) {
+      const sI = RI.camera?.worldMatrix;
+      if (!sI) return;
+      const QI = sI[12],
+        TI = sI[13],
+        eI = sI[14];
+      let gI = 0;
+      for (const MI of RI.lights) {
+        if (gI >= WI.b) break;
+        if (!MI._writeLightUbo) continue;
+        const RI = 4 + 16 * gI,
+          sI = II[RI + 3];
+        if (0 === sI || 2 === sI) {
+          const sI = MI.worldMatrix;
+          II[RI] = sI[12] - QI, II[RI + 1] = sI[13] - TI, II[RI + 2] = sI[14] - eI
         }
-        nU++
+        gI++
       }
     }
 
-    function nU(UU, uU, FU) {
-      let tU = -1;
+    function gI(II, RI, sI) {
+      let WI = -1;
       return () => {
-        const aU = uU.camera ? uU.camera.worldMatrixVersion : -1;
-        aU !== tU && (FU(), tU = aU), UU()
+        const QI = RI.camera ? RI.camera.worldMatrixVersion : -1;
+        QI !== WI && (sI(), WI = QI), II()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

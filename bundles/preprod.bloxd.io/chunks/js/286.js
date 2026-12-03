@@ -1,82 +1,82 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  43584: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      getBlockFaces: () => WU,
-      getIngameIconUrl: () => LU,
-      getItemIconUrl: () => xU,
-      getItemTextureUrl: () => KU,
-      getParticleTextureUrl: () => eU
+  43426: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      getBlockFaces: () => cI,
+      getIngameIconUrl: () => qI,
+      getItemIconUrl: () => JI,
+      getItemTextureUrl: () => zI,
+      getParticleTextureUrl: () => XI
     });
-    var tU = FU(5978),
-      aU = FU(40334),
-      gU = FU(11308),
-      pU = FU(5147);
-    const nU = new Set,
-      NU = new Set;
-    let dU = null;
+    var WI = sI(5964),
+      QI = sI(40176),
+      TI = sI(11306),
+      eI = sI(5114);
+    const gI = new Set,
+      MI = new Set;
+    let OI = null;
 
-    function AU(UU) {
-      nU.has(UU) || (nU.add(UU), NU.add(UU), dU ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${NU.size} names`, [...NU]), NU.clear(), dU = null
+    function lI(II) {
+      gI.has(II) || (gI.add(II), MI.add(II), OI ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${MI.size} names`, [...MI]), MI.clear(), OI = null
       }), 1e3))
     }
 
-    function oU(UU, uU) {
+    function AI(II, RI) {
       try {
-        return (0, gU.getDefaultTexture)(UU, uU).url
+        return (0, TI.getDefaultTexture)(II, RI).url
       } catch {
-        return AU(UU), null
+        return lI(II), null
       }
     }
 
-    function WU(UU) {
-      var uU, FU;
-      const gU = aU.o[UU];
-      if (!gU || gU.itemTexture || !gU.textureInfo) return null;
+    function cI(II) {
+      var RI, sI;
+      const TI = QI.r[II];
+      if (!TI || TI.itemTexture || !TI.textureInfo) return null;
       const {
-        textureInfo: nU,
-        texturePerSide: NU
-      } = gU, dU = UU => {
-        return "string" === typeof(uU = NU && Array.isArray(nU) ? nU[NU[UU]] : nU) ? oU(uU, pU.j.BLOCK) : uU && "object" === typeof uU && "animTextures" in uU ? oU((0, tU.h)(uU), pU.j.BLOCK) : null;
-        var uU
-      }, AU = dU(2);
-      return AU ? {
-        top: AU,
-        left: null !== (uU = dU(4)) && void 0 !== uU ? uU : AU,
-        right: null !== (FU = dU(0)) && void 0 !== FU ? FU : AU
+        textureInfo: gI,
+        texturePerSide: MI
+      } = TI, OI = II => {
+        return "string" === typeof(RI = MI && Array.isArray(gI) ? gI[MI[II]] : gI) ? AI(RI, eI.i.BLOCK) : RI && "object" === typeof RI && "animTextures" in RI ? AI((0, WI.k)(RI), eI.i.BLOCK) : null;
+        var RI
+      }, lI = OI(2);
+      return lI ? {
+        top: lI,
+        left: null !== (RI = OI(4)) && void 0 !== RI ? RI : lI,
+        right: null !== (sI = OI(0)) && void 0 !== sI ? sI : lI
       } : null
     }
 
-    function KU(UU) {
-      var uU;
-      const FU = aU.o[UU];
-      return oU(null !== (uU = null === FU || void 0 === FU ? void 0 : FU.itemTexture) && void 0 !== uU ? uU : "string" === typeof(null === FU || void 0 === FU ? void 0 : FU.textureInfo) ? FU.textureInfo : UU, pU.j.ITEM)
+    function zI(II) {
+      var RI;
+      const sI = QI.r[II];
+      return AI(null !== (RI = null === sI || void 0 === sI ? void 0 : sI.itemTexture) && void 0 !== RI ? RI : "string" === typeof(null === sI || void 0 === sI ? void 0 : sI.textureInfo) ? sI.textureInfo : II, eI.i.ITEM)
     }
 
-    function xU(UU) {
-      var uU, FU;
-      return aU.o[UU] ? null !== (uU = null === (FU = WU(UU)) || void 0 === FU ? void 0 : FU.top) && void 0 !== uU ? uU : KU(UU) : null
+    function JI(II) {
+      var RI, sI;
+      return QI.r[II] ? null !== (RI = null === (sI = cI(II)) || void 0 === sI ? void 0 : sI.top) && void 0 !== RI ? RI : zI(II) : null
     }
 
-    function LU(UU) {
-      return oU(UU, pU.j.ICON)
+    function qI(II) {
+      return AI(II, eI.i.ICON)
     }
 
-    function eU(UU) {
+    function XI(II) {
       try {
-        return FU(5317)(`./${UU}.png`)
+        return sI(5254)(`./${II}.png`)
       } catch {
-        return AU(UU), null
+        return lI(II), null
       }
     }
   },
-  40361: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU
+  40211: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI
     });
-    const tU = {
+    const WI = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

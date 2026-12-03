@@ -1,608 +1,608 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  44826: (UU, uU, FU) => {
-    FU.d(uU, {
-      noaDevTools: () => oU
+  44655: (II, RI, sI) => {
+    sI.d(RI, {
+      noaDevTools: () => AI
     });
-    var tU = FU(40775),
-      aU = FU(40764),
-      gU = FU(2841),
-      pU = FU(2155),
-      nU = FU(44628);
+    var WI = sI(40616),
+      QI = sI(40602),
+      TI = sI(2854),
+      eI = sI(2200),
+      gI = sI(44430);
 
-    function NU(UU) {
+    function MI(II) {
       const {
-        Io: uU
-      } = UU, FU = uU.engine, tU = {
-        width: FU.getRenderWidth(),
-        height: FU.getRenderHeight()
+        dA: RI
+      } = II, sI = RI.engine, WI = {
+        width: sI.getRenderWidth(),
+        height: sI.getRenderHeight()
       };
       return {
-        canvas: FU.getRenderingCanvas(),
-        maxTextureSize: FU.getCaps().maxTextureSize,
-        Zo: () => !UU.ko,
-        resize: (UU, uU) => {
-          FU.setSize(UU, uU)
+        canvas: sI.getRenderingCanvas(),
+        maxTextureSize: sI.getCaps().maxTextureSize,
+        pA: () => !II.jA,
+        resize: (II, RI) => {
+          sI.setSize(II, RI)
         },
         restoreSize: () => {
-          FU.setSize(tU.width, tU.height), uU.resize()
+          sI.setSize(WI.width, WI.height), RI.resize()
         },
-        onFrameDrawn: FU => {
-          const tU = () => {
-            uU.KJ && FU()
+        onFrameDrawn: sI => {
+          const WI = () => {
+            RI.sZ && sI()
           };
-          return UU.on("afterRender", tU), () => {
-            UU.off("afterRender", tU)
+          return II.on("afterRender", WI), () => {
+            II.off("afterRender", WI)
           }
         }
       }
     }
-    var dU = FU(36597);
+    var OI = sI(36452);
 
-    function AU(UU, uU) {
+    function lI(II, RI) {
       let {
-        width: dU,
-        height: AU,
-        colouring: oU
-      } = uU;
-      const WU = "normals" === oU,
-        KU = "depth" === oU;
-      return new Promise((uU => {
+        width: OI,
+        height: lI,
+        colouring: AI
+      } = RI;
+      const cI = "normals" === AI,
+        zI = "depth" === AI;
+      return new Promise((RI => {
         try {
-          const xU = (0, gU.i)();
-          if (xU.Io.iL) return "screenshot" !== UU || null !== oU ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void uU()) : void(0, nU.f)(NU(xU), dU, AU).finally(uU);
-          const LU = xU.Io.engine,
-            eU = xU.Io.vY(),
-            bU = dU,
-            qU = AU;
-          Promise.all([Promise.all([FU.e(316), FU.e(317), FU.e(293)]).then((() => FU(67270))), Promise.all([FU.e(292), FU.e(291), FU.e(316), FU.e(317), FU.e(314), FU.e(318), FU.e(321), FU.e(664), FU.e(298)]).then((() => FU(67273))), Promise.all([FU.e(292), FU.e(291), FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(326), FU.e(300)]).then((() => FU(67281))), FU.e(705).then((() => FU(67290))), Promise.all([FU.e(291), FU.e(287)]).then((() => FU(40392))), FU.e(315).then((() => FU(67296))), FU.e(296).then((() => FU(67304)))]).then((gU => {
+          const JI = (0, TI.h)();
+          if (JI.dA.Qq) return "screenshot" !== II || null !== AI ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void RI()) : void(0, gI.f)(MI(JI), OI, lI).finally(RI);
+          const qI = JI.dA.engine,
+            XI = JI.dA.rU(),
+            wI = OI,
+            EI = lI;
+          Promise.all([Promise.all([sI.e(316), sI.e(317), sI.e(293)]).then((() => sI(67044))), Promise.all([sI.e(292), sI.e(291), sI.e(316), sI.e(317), sI.e(314), sI.e(318), sI.e(321), sI.e(664), sI.e(298)]).then((() => sI(67046))), Promise.all([sI.e(292), sI.e(291), sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(326), sI.e(300)]).then((() => sI(67049))), sI.e(705).then((() => sI(67056))), Promise.all([sI.e(291), sI.e(287)]).then((() => sI(40238))), sI.e(315).then((() => sI(67065))), sI.e(296).then((() => sI(67074)))]).then((TI => {
             const {
-              CreateScreenshotUsingRenderTarget: nU
-            } = gU[1], {
-              ShaderMaterial: NU
-            } = gU[2], {
-              ShaderLanguage: dU
-            } = gU[3], {
-              tL: AU
-            } = gU[4], {
-              registerDevtoolsShader: oU
-            } = gU[6], xU = dU.GLSL, CU = new Map, vU = eU.meshes.filter((UU => UU.material));
-            let iU = !1,
-              sU = null;
+              CreateScreenshotUsingRenderTarget: gI
+            } = TI[1], {
+              ShaderMaterial: MI
+            } = TI[2], {
+              ShaderLanguage: OI
+            } = TI[3], {
+              VJ: lI
+            } = TI[4], {
+              registerDevtoolsShader: AI
+            } = TI[6], JI = OI.GLSL, kI = new Map, bI = XI.meshes.filter((II => II.material));
+            let xI = !1,
+              SI = null;
 
-            function GU() {
-              var UU;
-              iU && (iU = !1, (0, tU.h)(eU.meshes, !1)), null === (UU = sU) || void 0 === UU || UU(), sU = null, vU.forEach((UU => {
-                const uU = CU.get(UU);
-                uU && (UU.material = uU)
+            function HI() {
+              var II;
+              xI && (xI = !1, (0, WI.f)(XI.meshes, !1)), null === (II = SI) || void 0 === II || II(), SI = null, bI.forEach((II => {
+                const RI = kI.get(II);
+                RI && (II.material = RI)
               }))
             }
-            if (WU) {
-              const UU = [],
-                uU = [];
-              vU.forEach((FU => {
-                const tU = FU.name.toLowerCase(),
-                  aU = FU.nD().boundingBox.center,
-                  gU = eU.activeCamera.position.subtract(aU).length();
-                tU.includes("sky") || tU.includes("background") || tU.includes("environment") || gU > 1e3 ? uU.push(FU) : UU.push(FU)
-              })), oU("devtoolsNormal", xU);
-              const FU = new NU("normalMaterial", eU, "devtoolsNormal", {
+            if (cI) {
+              const II = [],
+                RI = [];
+              bI.forEach((sI => {
+                const WI = sI.name.toLowerCase(),
+                  QI = sI.kN().boundingBox.center,
+                  TI = XI.activeCamera.position.subtract(QI).length();
+                WI.includes("sky") || WI.includes("background") || WI.includes("environment") || TI > 1e3 ? RI.push(sI) : II.push(sI)
+              })), AI("devtoolsNormal", JI);
+              const sI = new MI("normalMaterial", XI, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: xU
+                shaderLanguage: JI
               });
-              oU("devtoolsWhite", xU);
-              const tU = new NU("whiteMaterial", eU, "devtoolsWhite", {
+              AI("devtoolsWhite", JI);
+              const WI = new MI("whiteMaterial", XI, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: xU
+                shaderLanguage: JI
               });
-              UU.forEach((UU => {
-                CU.set(UU, UU.material), UU.material = FU
-              })), uU.forEach((UU => {
-                CU.set(UU, UU.material), UU.material = tU
+              II.forEach((II => {
+                kI.set(II, II.material), II.material = sI
+              })), RI.forEach((II => {
+                kI.set(II, II.material), II.material = WI
               }))
-            } else if (KU) {
-              oU("devtoolsDepth", xU);
-              const UU = eU.activeCamera.position;
-              let uU = 0,
-                FU = 1 / 0;
-              vU.forEach((tU => {
-                const aU = tU.name.toLowerCase();
-                if (aU.includes("sky") || aU.includes("background") || aU.includes("environment")) return;
-                const gU = tU.nD().boundingBox.center,
-                  pU = AU.TransformCoordinates(gU, tU.getWorldMatrix()),
-                  nU = UU.subtract(pU).length();
-                nU > 1e3 || (uU = Math.max(uU, nU), FU = Math.min(FU, nU))
+            } else if (zI) {
+              AI("devtoolsDepth", JI);
+              const II = XI.activeCamera.position;
+              let RI = 0,
+                sI = 1 / 0;
+              bI.forEach((WI => {
+                const QI = WI.name.toLowerCase();
+                if (QI.includes("sky") || QI.includes("background") || QI.includes("environment")) return;
+                const TI = WI.kN().boundingBox.center,
+                  eI = lI.TransformCoordinates(TI, WI.getWorldMatrix()),
+                  gI = II.subtract(eI).length();
+                gI > 1e3 || (RI = Math.max(RI, gI), sI = Math.min(sI, gI))
               }));
-              const tU = uU - FU;
-              uU += .1 * tU, FU = Math.max(0, FU - .1 * tU), console.log(`Depth range: min=${FU.toFixed(2)}, max=${uU.toFixed(2)}, range=${tU.toFixed(2)}`), tU < 1 && (uU = FU + 10);
-              const aU = new NU("depthMaterial", eU, "devtoolsDepth", {
+              const WI = RI - sI;
+              RI += .1 * WI, sI = Math.max(0, sI - .1 * WI), console.log(`Depth range: min=${sI.toFixed(2)}, max=${RI.toFixed(2)}, range=${WI.toFixed(2)}`), WI < 1 && (RI = sI + 10);
+              const QI = new MI("depthMaterial", XI, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: xU
+                shaderLanguage: JI
               });
-              aU.setVector3("cameraPosition", UU), aU.setFloat("maxDepth", uU), aU.setFloat("minDepth", FU), vU.forEach((UU => {
-                CU.set(UU, UU.material), UU.material = aU
+              QI.setVector3("cameraPosition", II), QI.setFloat("maxDepth", RI), QI.setFloat("minDepth", sI), bI.forEach((II => {
+                kI.set(II, II.material), II.material = QI
               }))
             }
-            if ((0, tU.h)(eU.meshes, !0), iU = !0, "glb" === UU && (sU = (0, aU.c)(eU.meshes)), "screenshot" === UU) {
-              let UU = `bloxd-screenshot-${bU}x${qU}-${Date.now()}.png`;
-              WU ? UU = `bloxd-screenshot-normals-${bU}x${qU}-${Date.now()}.png` : KU && (UU = `bloxd-screenshot-depth-${bU}x${qU}-${Date.now()}.png`), nU(LU, eU.activeCamera, {
-                width: bU,
-                height: qU
-              }, (function(FU) {
-                GU(), fetch(FU).then((function(UU) {
-                  return UU.blob()
-                })).then((function(FU) {
-                  (0, pU.downloadBlob)(FU, UU), uU()
-                })).catch((function(UU) {
-                  console.error("Error processing screenshot:", UU), uU()
+            if ((0, WI.f)(XI.meshes, !0), xI = !0, "glb" === II && (SI = (0, QI.b)(XI.meshes)), "screenshot" === II) {
+              let II = `bloxd-screenshot-${wI}x${EI}-${Date.now()}.png`;
+              cI ? II = `bloxd-screenshot-normals-${wI}x${EI}-${Date.now()}.png` : zI && (II = `bloxd-screenshot-depth-${wI}x${EI}-${Date.now()}.png`), gI(qI, XI.activeCamera, {
+                width: wI,
+                height: EI
+              }, (function(sI) {
+                HI(), fetch(sI).then((function(II) {
+                  return II.blob()
+                })).then((function(sI) {
+                  (0, eI.downloadBlob)(sI, II), RI()
+                })).catch((function(II) {
+                  console.error("Error processing screenshot:", II), RI()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), GU(), uU()
+                console.error("Screenshot timed out"), HI(), RI()
               }))
             } else {
-              let UU = "de";
-              WU ? UU = "scene-normals" : KU && (UU = "scene-depth"), WU || KU ? setTimeout((() => {
+              let II = "Uq";
+              cI ? II = "scene-normals" : zI && (II = "scene-depth"), cI || zI ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: UU
-                  } = await Promise.all([FU.e(292), FU.e(291), FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(323), FU.e(299)]).then((() => FU(44034))), {
-                    Color3: uU
-                  } = await Promise.all([FU.e(292), FU.e(295)]).then((() => FU(40512))), tU = [], aU = [];
-                  if (vU.forEach((UU => {
-                      const uU = UU.name.toLowerCase(),
-                        FU = UU.nD().boundingBox.center,
-                        gU = eU.activeCamera.position.subtract(FU).length();
-                      uU.includes("sky") || uU.includes("background") || uU.includes("environment") || gU > 1e3 ? aU.push(UU) : tU.push(UU)
-                    })), WU) tU.forEach(((FU, tU) => {
-                    const aU = FU.getVerticesData("normal");
-                    if (aU) {
-                      const gU = [];
-                      for (let UU = 0; UU < aU.length; UU += 3) {
-                        const uU = Math.abs(aU[UU]),
-                          FU = Math.abs(aU[UU + 1]),
-                          tU = Math.abs(aU[UU + 2]);
-                        gU.push(uU, FU, tU, 1)
+                    StandardMaterial: II
+                  } = await Promise.all([sI.e(292), sI.e(291), sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(323), sI.e(299)]).then((() => sI(43904))), {
+                    Color3: RI
+                  } = await Promise.all([sI.e(292), sI.e(295)]).then((() => sI(40346))), WI = [], QI = [];
+                  if (bI.forEach((II => {
+                      const RI = II.name.toLowerCase(),
+                        sI = II.kN().boundingBox.center,
+                        TI = XI.activeCamera.position.subtract(sI).length();
+                      RI.includes("sky") || RI.includes("background") || RI.includes("environment") || TI > 1e3 ? QI.push(II) : WI.push(II)
+                    })), cI) WI.forEach(((sI, WI) => {
+                    const QI = sI.getVerticesData("normal");
+                    if (QI) {
+                      const TI = [];
+                      for (let II = 0; II < QI.length; II += 3) {
+                        const RI = Math.abs(QI[II]),
+                          sI = Math.abs(QI[II + 1]),
+                          WI = Math.abs(QI[II + 2]);
+                        TI.push(RI, sI, WI, 1)
                       }
-                      FU.setVerticesData("color", gU);
-                      const pU = new UU(`vertexColorMat_${tU}`, eU);
-                      pU.disableLighting = !0, pU.emissiveColor = new uU(1, 1, 1), pU.specularColor = new uU(0, 0, 0), FU.material = pU
+                      sI.setVerticesData("color", TI);
+                      const eI = new II(`vertexColorMat_${WI}`, XI);
+                      eI.disableLighting = !0, eI.emissiveColor = new RI(1, 1, 1), eI.specularColor = new RI(0, 0, 0), sI.material = eI
                     }
-                  })), aU.forEach(((FU, tU) => {
-                    const aU = FU.getVerticesData("position");
-                    if (aU) {
-                      const gU = [],
-                        pU = aU.length / 3;
-                      for (let UU = 0; UU < pU; UU++) gU.push(1, 1, 1, 1);
-                      FU.setVerticesData("color", gU);
-                      const nU = new UU(`whiteMat_${tU}`, eU);
-                      nU.disableLighting = !0, nU.emissiveColor = new uU(1, 1, 1), nU.specularColor = new uU(0, 0, 0), FU.material = nU
+                  })), QI.forEach(((sI, WI) => {
+                    const QI = sI.getVerticesData("position");
+                    if (QI) {
+                      const TI = [],
+                        eI = QI.length / 3;
+                      for (let II = 0; II < eI; II++) TI.push(1, 1, 1, 1);
+                      sI.setVerticesData("color", TI);
+                      const gI = new II(`whiteMat_${WI}`, XI);
+                      gI.disableLighting = !0, gI.emissiveColor = new RI(1, 1, 1), gI.specularColor = new RI(0, 0, 0), sI.material = gI
                     }
                   }));
-                  else if (KU) {
-                    const FU = eU.activeCamera.position;
-                    let aU = 0,
-                      gU = 1 / 0;
-                    tU.forEach((UU => {
-                      const uU = UU.nD().boundingBox.center,
-                        tU = AU.TransformCoordinates(uU, UU.getWorldMatrix()),
-                        pU = FU.subtract(tU).length();
-                      aU = Math.max(aU, pU), gU = Math.min(gU, pU)
+                  else if (zI) {
+                    const sI = XI.activeCamera.position;
+                    let QI = 0,
+                      TI = 1 / 0;
+                    WI.forEach((II => {
+                      const RI = II.kN().boundingBox.center,
+                        WI = lI.TransformCoordinates(RI, II.getWorldMatrix()),
+                        eI = sI.subtract(WI).length();
+                      QI = Math.max(QI, eI), TI = Math.min(TI, eI)
                     }));
-                    const pU = aU - gU;
-                    aU += .1 * pU, gU = Math.max(0, gU - .1 * pU), pU < 1 && (aU = gU + 10), vU.forEach(((tU, pU) => {
-                      const nU = tU.name.toLowerCase(),
-                        NU = tU.nD().boundingBox.center,
-                        dU = AU.TransformCoordinates(NU, tU.getWorldMatrix()),
-                        oU = FU.subtract(dU).length();
-                      if (!(nU.includes("sky") || nU.includes("background") || nU.includes("environment") || oU > 1e3)) {
-                        const FU = 1 - Math.min(Math.max((oU - gU) / (aU - gU), 0), 1),
-                          nU = new UU(`depthMat_${pU}`, eU);
-                        nU.diffuseColor = new uU(FU, FU, FU), nU.specularColor = new uU(0, 0, 0), tU.material = nU
+                    const eI = QI - TI;
+                    QI += .1 * eI, TI = Math.max(0, TI - .1 * eI), eI < 1 && (QI = TI + 10), bI.forEach(((WI, eI) => {
+                      const gI = WI.name.toLowerCase(),
+                        MI = WI.kN().boundingBox.center,
+                        OI = lI.TransformCoordinates(MI, WI.getWorldMatrix()),
+                        AI = sI.subtract(OI).length();
+                      if (!(gI.includes("sky") || gI.includes("background") || gI.includes("environment") || AI > 1e3)) {
+                        const sI = 1 - Math.min(Math.max((AI - TI) / (QI - TI), 0), 1),
+                          gI = new II(`depthMat_${eI}`, XI);
+                        gI.diffuseColor = new RI(sI, sI, sI), gI.specularColor = new RI(0, 0, 0), WI.material = gI
                       }
                     }))
                   }
-                })().then((() => Promise.all([FU.e(292), FU.e(291), FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(326), FU.e(341), FU.e(664), FU.e(304), FU.e(325), FU.e(290)]).then((() => FU(67306))))).then((uU => uU.GLTF2Export.GLBAsync(eU, UU))).then((UU => {
-                  GU(), UU.downloadFiles(), uU()
-                })).catch((UU => {
-                  console.error("Error exporting GLB:", UU), GU(), uU()
+                })().then((() => Promise.all([sI.e(292), sI.e(291), sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(326), sI.e(341), sI.e(664), sI.e(304), sI.e(325), sI.e(290)]).then((() => sI(67082))))).then((RI => RI.GLTF2Export.GLBAsync(XI, II))).then((II => {
+                  HI(), II.downloadFiles(), RI()
+                })).catch((II => {
+                  console.error("Error exporting GLB:", II), HI(), RI()
                 }))
-              }), 100) : Promise.all([FU.e(292), FU.e(291), FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(326), FU.e(341), FU.e(664), FU.e(304), FU.e(325), FU.e(290)]).then((() => FU(67306))).then((FU => {
-                FU.GLTF2Export.GLBAsync(eU, UU).then((UU => {
-                  GU(), UU.downloadFiles(), uU()
-                })).catch((UU => {
-                  console.error("Error exporting GLB:", UU), GU(), uU()
+              }), 100) : Promise.all([sI.e(292), sI.e(291), sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(326), sI.e(341), sI.e(664), sI.e(304), sI.e(325), sI.e(290)]).then((() => sI(67082))).then((sI => {
+                sI.GLTF2Export.GLBAsync(XI, II).then((II => {
+                  HI(), II.downloadFiles(), RI()
+                })).catch((II => {
+                  console.error("Error exporting GLB:", II), HI(), RI()
                 }))
-              })).catch((UU => {
-                console.error("Error importing serializers:", UU), GU(), uU()
+              })).catch((II => {
+                console.error("Error importing serializers:", II), HI(), RI()
               }))
             }
-          })).catch((UU => {
-            console.error("Error downloading the scene:", UU), uU()
+          })).catch((II => {
+            console.error("Error downloading the scene:", II), RI()
           }))
-        } catch (xU) {
-          console.error("Error taking screenshot:", xU), uU()
+        } catch (JI) {
+          console.error("Error taking screenshot:", JI), RI()
         }
       }))
     }
-    const oU = new class {
+    const AI = new class {
       constructor() {
-        this.tools = dU.ALL_DEV_TOOLS
+        this.tools = OI.ALL_DEV_TOOLS
       }
-      downloadScene(UU, uU) {
-        return AU(UU, uU)
+      downloadScene(II, RI) {
+        return lI(II, RI)
       }
-      async setAmbientLightIntensity(UU) {
+      async setAmbientLightIntensity(II) {
         const {
-          Color3: uU
-        } = await Promise.all([FU.e(292), FU.e(295)]).then((() => FU(40512)));
-        (0, gU.i)().Io.vY().ambientColor = uU.FromArray([UU, UU, UU])
+          Color3: RI
+        } = await Promise.all([sI.e(292), sI.e(295)]).then((() => sI(40346)));
+        (0, TI.h)().dA.rU().ambientColor = RI.FromArray([II, II, II])
       }
-      capturePhoto(UU, uU, FU) {
-        return function(UU, uU, FU, tU) {
-          return (0, nU.d)(NU(UU), uU, FU, tU)
-        }((0, gU.i)(), UU, uU, FU)
+      capturePhoto(II, RI, sI) {
+        return function(II, RI, sI, WI) {
+          return (0, gI.c)(MI(II), RI, sI, WI)
+        }((0, TI.h)(), II, RI, sI)
       }
       snapshotNextFrame() {
-        return (0, nU.j)(NU((0, gU.i)()))
+        return (0, gI.i)(MI((0, TI.h)()))
       }
     }
   },
-  44628: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      f: () => dU,
-      j: () => NU
+  44430: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => gI,
+      f: () => OI,
+      i: () => MI
     });
-    var tU = FU(2170);
-    const aU = 33177600,
-      gU = 3e4;
-    let pU = !1;
+    var WI = sI(2212);
+    const QI = 33177600,
+      TI = 3e4;
+    let eI = !1;
 
-    function nU(UU, uU, FU) {
-      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function gI(II, RI, sI) {
+      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: nU = 1,
-        type: NU = "image/png",
-        quality: dU
-      } = tU;
-      return UU.Zo() ? pU ? Promise.reject(new Error("A screenshot is already being taken")) : (pU = !0, new Promise(((tU, AU) => {
-        let oU, WU = 2,
-          KU = null;
-        const xU = () => {
-          var uU;
-          pU = !1, null === (uU = KU) || void 0 === uU || uU(), clearTimeout(oU);
+        scale: gI = 1,
+        type: MI = "image/png",
+        quality: OI
+      } = WI;
+      return II.pA() ? eI ? Promise.reject(new Error("A screenshot is already being taken")) : (eI = !0, new Promise(((WI, lI) => {
+        let AI, cI = 2,
+          zI = null;
+        const JI = () => {
+          var RI;
+          eI = !1, null === (RI = zI) || void 0 === RI || RI(), clearTimeout(AI);
           try {
-            UU.restoreSize()
-          } catch (FU) {
-            console.error("A screenshot couldn't size the canvas back", FU)
+            II.restoreSize()
+          } catch (sI) {
+            console.error("A screenshot couldn't size the canvas back", sI)
           }
         };
-        oU = setTimeout((() => {
-          xU(), AU(new Error("No frame was drawn to capture"))
-        }), gU);
+        AI = setTimeout((() => {
+          JI(), lI(new Error("No frame was drawn to capture"))
+        }), TI);
         try {
-          const tU = function(UU, uU, FU) {
-            const tU = Math.max(1, UU),
-              gU = Math.max(1, uU),
-              pU = Math.min(1, FU / Math.max(tU, gU), Math.sqrt(aU / (tU * gU)));
+          const WI = function(II, RI, sI) {
+            const WI = Math.max(1, II),
+              TI = Math.max(1, RI),
+              eI = Math.min(1, sI / Math.max(WI, TI), Math.sqrt(QI / (WI * TI)));
             return {
-              width: Math.max(1, Math.floor(tU * pU)),
-              height: Math.max(1, Math.floor(gU * pU))
+              width: Math.max(1, Math.floor(WI * eI)),
+              height: Math.max(1, Math.floor(TI * eI))
             }
-          }(uU, FU, UU.maxTextureSize);
-          UU.resize(tU.width, tU.height, nU * tU.width / Math.max(1, uU))
-        } catch (LU) {
-          return xU(), void AU(LU)
+          }(RI, sI, II.maxTextureSize);
+          II.resize(WI.width, WI.height, gI * WI.width / Math.max(1, RI))
+        } catch (qI) {
+          return JI(), void lI(qI)
         }
-        KU = UU.onFrameDrawn((() => {
-          if (WU--, WU > 0) return;
+        zI = II.onFrameDrawn((() => {
+          if (cI--, cI > 0) return;
           const {
-            canvas: uU
-          } = UU, FU = {
-            width: uU.width,
-            height: uU.height
+            canvas: RI
+          } = II, sI = {
+            width: RI.width,
+            height: RI.height
           };
           try {
-            "toBlob" in uU ? uU.toBlob((UU => {
-              UU ? tU({
-                blob: UU,
-                ...FU
-              }) : AU(new Error("The canvas gave no image"))
-            }), NU, dU) : uU.convertToBlob({
-              type: NU,
-              quality: dU
-            }).then((UU => {
-              tU({
-                blob: UU,
-                ...FU
+            "toBlob" in RI ? RI.toBlob((II => {
+              II ? WI({
+                blob: II,
+                ...sI
+              }) : lI(new Error("The canvas gave no image"))
+            }), MI, OI) : RI.convertToBlob({
+              type: MI,
+              quality: OI
+            }).then((II => {
+              WI({
+                blob: II,
+                ...sI
               })
-            }), AU)
-          } catch (LU) {
-            AU(LU)
+            }), lI)
+          } catch (qI) {
+            lI(qI)
           } finally {
-            xU()
+            JI()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function NU(UU) {
-      return UU.Zo() ? new Promise(((uU, FU) => {
-        let tU;
-        const aU = UU.onFrameDrawn((() => {
-          aU(), clearTimeout(tU), createImageBitmap(UU.canvas).then(uU, FU)
+    function MI(II) {
+      return II.pA() ? new Promise(((RI, sI) => {
+        let WI;
+        const QI = II.onFrameDrawn((() => {
+          QI(), clearTimeout(WI), createImageBitmap(II.canvas).then(RI, sI)
         }));
-        tU = setTimeout((() => {
-          aU(), FU(new Error("No frame was drawn to take"))
-        }), gU)
+        WI = setTimeout((() => {
+          QI(), sI(new Error("No frame was drawn to take"))
+        }), TI)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function dU(UU, uU, FU) {
+    async function OI(II, RI, sI) {
       try {
-        const aU = await nU(UU, uU, FU);
-        (0, tU.e)(aU.blob, `bloxd-screenshot-${aU.width}x${aU.height}-${Date.now()}.png`)
-      } catch (aU) {
-        console.error("Error taking screenshot:", aU)
+        const QI = await gI(II, RI, sI);
+        (0, WI.d)(QI.blob, `bloxd-screenshot-${QI.width}x${QI.height}-${Date.now()}.png`)
+      } catch (QI) {
+        console.error("Error taking screenshot:", QI)
       }
     }
   },
-  40775: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => dU,
-      h: () => nU,
-      k: () => pU
+  40616: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => OI,
+      f: () => gI,
+      h: () => eI
     });
-    var tU = FU(40769),
-      aU = FU(40783);
-    let gU = 0;
+    var WI = sI(40614),
+      QI = sI(40621);
+    let TI = 0;
 
-    function pU(UU, uU) {
-      const FU = UU;
-      FU._noaFaceGroups = null !== uU && void 0 !== uU ? uU : null, FU._noaFaceEpoch = -1, FU._noaFaceMask = -1, FU._noaFaceCount = -1, FU._noaFaceMaterial = null;
-      const tU = UU.LJ;
-      tU && 1 === tU.length && (tU[0].indexStart = 0, tU[0].indexCount = UU.getTotalIndices())
+    function eI(II, RI) {
+      const sI = II;
+      sI._noaFaceGroups = null !== RI && void 0 !== RI ? RI : null, sI._noaFaceEpoch = -1, sI._noaFaceMask = -1, sI._noaFaceCount = -1, sI._noaFaceMaterial = null;
+      const WI = II.HZ;
+      WI && 1 === WI.length && (WI[0].indexStart = 0, WI[0].indexCount = II.getTotalIndices())
     }
 
-    function nU(UU, uU) {
-      if (uU) {
-        gU++;
-        for (const uU of UU) {
-          const UU = uU._noaFaceGroups;
-          UU && pU(uU, UU)
+    function gI(II, RI) {
+      if (RI) {
+        TI++;
+        for (const RI of II) {
+          const II = RI._noaFaceGroups;
+          II && eI(RI, II)
         }
-      } else gU = Math.max(0, gU - 1)
+      } else TI = Math.max(0, TI - 1)
     }
 
-    function NU(UU, uU, FU) {
-      let aU = -1,
-        gU = 0;
-      for (let pU = 0; pU < tU.e; pU++) {
-        const FU = UU[pU],
-          nU = UU[pU + 1];
-        nU > FU && uU & 1 << tU.d[pU] && (aU < 0 && (aU = FU), gU = nU)
+    function MI(II, RI, sI) {
+      let QI = -1,
+        TI = 0;
+      for (let eI = 0; eI < WI.e; eI++) {
+        const sI = II[eI],
+          gI = II[eI + 1];
+        gI > sI && RI & 1 << WI.b[eI] && (QI < 0 && (QI = sI), TI = gI)
       }
-      return aU < 0 ? (FU[0] = 0, FU[1] = 0, 0) : (FU[0] = aU, FU[1] = gU - aU, gU - aU)
+      return QI < 0 ? (sI[0] = 0, sI[1] = 0, 0) : (sI[0] = QI, sI[1] = TI - QI, TI - QI)
     }
-    class dU {
-      constructor(UU, uU) {
-        this.Eo = UU, this.engine = uU, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class OI {
+      constructor(II, RI) {
+        this.kA = II, this.engine = RI, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(UU, uU) {
-        if (!uU) return;
-        const FU = uU.getProjectionMatrix().m,
-          pU = 0 === gU && 0 === FU[15],
-          nU = uU.globalPosition,
+      apply(II, RI) {
+        if (!RI) return;
+        const sI = RI.getProjectionMatrix().m,
+          eI = 0 === TI && 0 === sI[15],
+          gI = RI.globalPosition,
           {
-            engine: dU
+            engine: OI
           } = this,
-          AU = pU ? (0, aU.e)(FU, dU.getRenderWidth(), dU.getRenderHeight()) : 0;
-        nU.x === this.eyeX && nU.y === this.eyeY && nU.z === this.eyeZ && AU === this.focalPx && pU === this.culling || (this.epoch++, this.eyeX = nU.x, this.eyeY = nU.y, this.eyeZ = nU.z, this.focalPx = AU, this.culling = pU);
+          lI = eI ? (0, QI.b)(sI, OI.getRenderWidth(), OI.getRenderHeight()) : 0;
+        gI.x === this.eyeX && gI.y === this.eyeY && gI.z === this.eyeZ && lI === this.focalPx && eI === this.culling || (this.epoch++, this.eyeX = gI.x, this.eyeY = gI.y, this.eyeZ = gI.z, this.focalPx = lI, this.culling = eI);
         const {
-          epoch: oU,
-          range: WU
-        } = this, KU = this.Eo / 2, xU = KU * Math.sqrt(3), LU = UU.data, eU = UU.length;
-        let bU = 0;
-        for (let gU = 0; gU < eU; gU++) {
-          const UU = LU[gU],
-            uU = UU._noaFaceGroups;
-          if (uU && (UU._noaFaceEpoch !== oU || UU._noaFaceMaterial !== UU.material)) {
-            UU._noaFaceEpoch = oU, UU._noaFaceMaterial = UU.material;
-            const FU = UU.LJ,
-              gU = FU && 1 === FU.length ? FU[0] : null;
-            let dU = -1;
-            if (pU && gU && (0, tU.t)(UU.material)) {
-              const FU = UU.position,
-                tU = nU.x - FU.x,
-                gU = nU.y - FU.y,
-                pU = nU.z - FU.z,
-                NU = tU - KU,
-                oU = gU - KU,
-                WU = pU - KU,
-                LU = Math.sqrt(NU * NU + oU * oU + WU * WU) + xU;
-              dU = (0, aU.l)(uU, tU, gU, pU, (0, aU.g)(LU, AU))
+          epoch: AI,
+          range: cI
+        } = this, zI = this.kA / 2, JI = zI * Math.sqrt(3), qI = II.data, XI = II.length;
+        let wI = 0;
+        for (let TI = 0; TI < XI; TI++) {
+          const II = qI[TI],
+            RI = II._noaFaceGroups;
+          if (RI && (II._noaFaceEpoch !== AI || II._noaFaceMaterial !== II.material)) {
+            II._noaFaceEpoch = AI, II._noaFaceMaterial = II.material;
+            const sI = II.HZ,
+              TI = sI && 1 === sI.length ? sI[0] : null;
+            let OI = -1;
+            if (eI && TI && (0, WI.s)(II.material)) {
+              const sI = II.position,
+                WI = gI.x - sI.x,
+                TI = gI.y - sI.y,
+                eI = gI.z - sI.z,
+                MI = WI - zI,
+                AI = TI - zI,
+                cI = eI - zI,
+                qI = Math.sqrt(MI * MI + AI * AI + cI * cI) + JI;
+              OI = (0, QI.i)(RI, WI, TI, eI, (0, QI.d)(qI, lI))
             }
-            if (gU && dU !== UU._noaFaceMask) {
-              UU._noaFaceMask = dU;
-              let FU = 0,
-                aU = uU[tU.e]; - 1 !== dU && (aU = NU(uU, dU, WU), FU = WU[0]), UU._noaFaceCount = aU, gU.indexStart = 6 * FU, gU.indexCount = 6 * aU, gU.setBoundingInfo(UU.nD())
+            if (TI && OI !== II._noaFaceMask) {
+              II._noaFaceMask = OI;
+              let sI = 0,
+                QI = RI[WI.e]; - 1 !== OI && (QI = MI(RI, OI, cI), sI = cI[0]), II._noaFaceCount = QI, TI.indexStart = 6 * sI, TI.indexCount = 6 * QI, TI.setBoundingInfo(II.kN())
             }
           }
-          uU && 0 === UU._noaFaceCount || (LU[bU++] = UU)
+          RI && 0 === II._noaFaceCount || (qI[wI++] = II)
         }
-        UU.length = bU
+        II.length = wI
       }
     }
   },
-  40764: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU,
-      d: () => nU
+  40602: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => MI,
+      c: () => gI
     });
-    const tU = new WeakSet;
-    let aU = 0;
-    const gU = new Set;
+    const WI = new WeakSet;
+    let QI = 0;
+    const TI = new Set;
 
-    function pU(UU, uU) {
-      UU._data = uU
+    function eI(II, RI) {
+      II._data = RI
     }
 
-    function nU(UU) {
-      var uU, FU;
-      (null !== (uU = null === (FU = UU.getBuffer()) || void 0 === FU ? void 0 : FU.capacity) && void 0 !== uU ? uU : 0) > 0 && (tU.add(UU), 0 === aU ? pU(UU, null) : gU.add(UU))
+    function gI(II) {
+      var RI, sI;
+      (null !== (RI = null === (sI = II.getBuffer()) || void 0 === sI ? void 0 : sI.capacity) && void 0 !== RI ? RI : 0) > 0 && (WI.add(II), 0 === QI ? eI(II, null) : TI.add(II))
     }
 
-    function NU(UU) {
-      aU++;
-      for (const FU of function(UU) {
-          const uU = new Set;
-          for (const aU of UU) {
-            const UU = aU.geometry;
-            for (const aU of Object.values(null !== (FU = null === UU || void 0 === UU ? void 0 : UU.getVertexBuffers()) && void 0 !== FU ? FU : {})) {
-              var FU;
-              const UU = aU.getWrapperBuffer();
-              tU.has(UU) && uU.add(UU)
+    function MI(II) {
+      QI++;
+      for (const sI of function(II) {
+          const RI = new Set;
+          for (const QI of II) {
+            const II = QI.geometry;
+            for (const QI of Object.values(null !== (sI = null === II || void 0 === II ? void 0 : II.getVertexBuffers()) && void 0 !== sI ? sI : {})) {
+              var sI;
+              const II = QI.getWrapperBuffer();
+              WI.has(II) && RI.add(II)
             }
           }
-          return uU
-        }(UU)) FU.getData() || dU(FU), gU.add(FU);
-      let uU = !0;
+          return RI
+        }(II)) sI.getData() || OI(sI), TI.add(sI);
+      let RI = !0;
       return () => {
-        if (uU && (uU = !1, aU--, 0 === aU)) {
-          for (const UU of gU) pU(UU, null);
-          gU.clear()
+        if (RI && (RI = !1, QI--, 0 === QI)) {
+          for (const II of TI) eI(II, null);
+          TI.clear()
         }
       }
     }
 
-    function dU(UU) {
-      const uU = UU.getBuffer();
-      if (!uU || !(uU.capacity > 0)) return;
-      const FU = UU._engine,
-        tU = new Uint8Array(uU.capacity);
-      FU.bindArrayBuffer(uU), FU._gl.getBufferSubData(FU._gl.ARRAY_BUFFER, 0, tU), FU._resetVertexBufferBinding(), pU(UU, tU)
+    function OI(II) {
+      const RI = II.getBuffer();
+      if (!RI || !(RI.capacity > 0)) return;
+      const sI = II._engine,
+        WI = new Uint8Array(RI.capacity);
+      sI.bindArrayBuffer(RI), sI._gl.getBufferSubData(sI._gl.ARRAY_BUFFER, 0, WI), sI._resetVertexBufferBinding(), eI(II, WI)
     }
   },
-  40769: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      e: () => gU,
-      i: () => NU,
-      j: () => tU,
-      m: () => nU,
-      p: () => aU,
-      t: () => dU
+  40614: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => eI,
+      e: () => TI,
+      f: () => MI,
+      j: () => WI,
+      n: () => gI,
+      r: () => QI,
+      s: () => OI
     });
-    const tU = 6,
-      aU = [0, 2, 4, 1, 3, 5, 0, 2],
-      gU = 6,
-      pU = [1, 0, 3, 2, 5, 4];
-    for (let AU = gU; AU < aU.length; AU++)
-      if (aU[AU] !== aU[AU - gU]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const nU = aU.length + 1,
-      NU = (() => {
-        const UU = [];
-        for (let uU = 0; uU < gU; uU++) UU[aU[uU]] = uU;
-        return UU
+    const WI = 6,
+      QI = [0, 2, 4, 1, 3, 5, 0, 2],
+      TI = 6,
+      eI = [1, 0, 3, 2, 5, 4];
+    for (let lI = TI; lI < QI.length; lI++)
+      if (QI[lI] !== QI[lI - TI]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const gI = QI.length + 1,
+      MI = (() => {
+        const II = [];
+        for (let RI = 0; RI < TI; RI++) II[QI[RI]] = RI;
+        return II
       })();
 
-    function dU(UU) {
-      return !!UU && UU.backFaceCulling && (0 === UU.transparencyMode || 1 === UU.transparencyMode)
+    function OI(II) {
+      return !!II && II.backFaceCulling && (0 === II.transparencyMode || 1 === II.transparencyMode)
     }
   },
-  40783: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      g: () => NU,
-      k: () => AU,
-      l: () => dU,
-      m: () => xU
+  40621: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => gI,
+      d: () => MI,
+      g: () => lI,
+      i: () => OI,
+      m: () => JI
     });
-    var tU = FU(40769);
-    const aU = 1 / 16,
-      gU = 1 / 64,
-      pU = 2048;
-    tU.j;
+    var WI = sI(40614);
+    const QI = 1 / 16,
+      TI = 1 / 64,
+      eI = 2048;
+    WI.j;
 
-    function nU(UU, uU, FU) {
-      return Math.min(Math.abs(UU[0] * uU), Math.abs(UU[5] * FU)) / 2
+    function gI(II, RI, sI) {
+      return Math.min(Math.abs(II[0] * RI), Math.abs(II[5] * sI)) / 2
     }
 
-    function NU(UU, uU) {
-      return aU + gU * UU * UU / uU
+    function MI(II, RI) {
+      return QI + TI * II * II / RI
     }
 
-    function dU(UU, uU, FU, aU, gU) {
-      const pU = tU.m;
-      return AU(UU[pU], UU[pU + 1], UU[pU + 2], UU[pU + 3], UU[pU + 4], UU[pU + 5], uU, FU, aU, gU)
+    function OI(II, RI, sI, QI, TI) {
+      const eI = WI.n;
+      return lI(II[eI], II[eI + 1], II[eI + 2], II[eI + 3], II[eI + 4], II[eI + 5], RI, sI, QI, TI)
     }
 
-    function AU(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU) {
-      return (pU <= UU - dU ? 0 : 1) | (pU >= uU + dU ? 0 : 2) | (nU <= FU - dU ? 0 : 4) | (nU >= tU + dU ? 0 : 8) | (NU <= aU - dU ? 0 : 16) | (NU >= gU + dU ? 0 : 32)
+    function lI(II, RI, sI, WI, QI, TI, eI, gI, MI, OI) {
+      return (eI <= II - OI ? 0 : 1) | (eI >= RI + OI ? 0 : 2) | (gI <= sI - OI ? 0 : 4) | (gI >= WI + OI ? 0 : 8) | (MI <= QI - OI ? 0 : 16) | (MI >= TI + OI ? 0 : 32)
     }
-    const oU = (() => {
-        const UU = [];
-        for (let uU = 0; uU < tU.p.length; uU++) {
-          let FU = 0;
-          for (let aU = uU + 1; aU <= tU.p.length; aU++) {
-            const gU = 1 << tU.p[aU - 1];
-            if (FU & gU) break;
-            FU |= gU, UU.push({
-              start: uU,
-              end: aU,
-              Lg: FU
+    const AI = (() => {
+        const II = [];
+        for (let RI = 0; RI < WI.r.length; RI++) {
+          let sI = 0;
+          for (let QI = RI + 1; QI <= WI.r.length; QI++) {
+            const TI = 1 << WI.r[QI - 1];
+            if (sI & TI) break;
+            sI |= TI, II.push({
+              start: RI,
+              end: QI,
+              HT: sI
             })
           }
         }
-        return UU
+        return II
       })(),
-      WU = [];
+      cI = [];
 
-    function KU(UU, uU) {
-      const FU = tU.i[uU];
-      return UU[FU + 1] - UU[FU]
+    function zI(II, RI) {
+      const sI = WI.f[RI];
+      return II[sI + 1] - II[sI]
     }
 
-    function xU(UU, uU, FU) {
-      let aU = 0;
-      for (let pU = 0; pU < tU.j; pU++) KU(UU, pU) > 0 && (aU |= 1 << pU);
-      if (0 === (uU &= aU)) return 0;
-      if (uU === aU) return FU[0] = 0, FU[1] = UU[tU.e], 1;
-      let gU = null,
-        nU = 1 / 0;
-      for (const dU of function(UU) {
-          let uU = WU[UU];
-          if (uU) return uU;
-          const FU = new Map,
-            tU = (UU, uU) => {
-              const tU = 4 * UU + uU.length / 2;
-              FU.has(tU) || FU.set(tU, {
-                Lg: UU,
-                windows: uU
+    function JI(II, RI, sI) {
+      let QI = 0;
+      for (let eI = 0; eI < WI.j; eI++) zI(II, eI) > 0 && (QI |= 1 << eI);
+      if (0 === (RI &= QI)) return 0;
+      if (RI === QI) return sI[0] = 0, sI[1] = II[WI.e], 1;
+      let TI = null,
+        gI = 1 / 0;
+      for (const OI of function(II) {
+          let RI = cI[II];
+          if (RI) return RI;
+          const sI = new Map,
+            WI = (II, RI) => {
+              const WI = 4 * II + RI.length / 2;
+              sI.has(WI) || sI.set(WI, {
+                HT: II,
+                windows: RI
               })
             };
-          for (const gU of oU)
-            if ((gU.Lg & UU) === UU && tU(gU.Lg, [gU.start, gU.end]), 0 !== (gU.Lg & UU))
-              for (const uU of oU) uU.start < gU.end || 0 !== (gU.Lg & uU.Lg) || 0 === (uU.Lg & UU) || ((gU.Lg | uU.Lg) & UU) !== UU || tU(gU.Lg | uU.Lg, [gU.start, gU.end, uU.start, uU.end]);
-          const aU = [...FU.values()];
-          return uU = aU.filter((UU => !aU.some((uU => uU !== UU && (uU.Lg & UU.Lg) === uU.Lg && uU.windows.length <= UU.windows.length)))), WU[UU] = uU, uU
-        }(uU)) {
-        let FU = (dU.windows.length / 2 - 1) * pU;
-        const NU = dU.Lg & ~uU & aU;
-        for (let uU = 0; uU < tU.j; uU++) NU & 1 << uU && (FU += KU(UU, uU));
-        FU < nU && (gU = dU, nU = FU)
+          for (const TI of AI)
+            if ((TI.HT & II) === II && WI(TI.HT, [TI.start, TI.end]), 0 !== (TI.HT & II))
+              for (const RI of AI) RI.start < TI.end || 0 !== (TI.HT & RI.HT) || 0 === (RI.HT & II) || ((TI.HT | RI.HT) & II) !== II || WI(TI.HT | RI.HT, [TI.start, TI.end, RI.start, RI.end]);
+          const QI = [...sI.values()];
+          return RI = QI.filter((II => !QI.some((RI => RI !== II && (RI.HT & II.HT) === RI.HT && RI.windows.length <= II.windows.length)))), cI[II] = RI, RI
+        }(RI)) {
+        let sI = (OI.windows.length / 2 - 1) * eI;
+        const MI = OI.HT & ~RI & QI;
+        for (let RI = 0; RI < WI.j; RI++) MI & 1 << RI && (sI += zI(II, RI));
+        sI < gI && (TI = OI, gI = sI)
       }
-      const NU = gU.windows;
-      for (let tU = 0; tU < NU.length; tU += 2) {
-        const uU = UU[NU[tU]];
-        FU[tU] = uU, FU[tU + 1] = UU[NU[tU + 1]] - uU
+      const MI = TI.windows;
+      for (let WI = 0; WI < MI.length; WI += 2) {
+        const RI = II[MI[WI]];
+        sI[WI] = RI, sI[WI + 1] = II[MI[WI + 1]] - RI
       }
-      return NU.length / 2
+      return MI.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

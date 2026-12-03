@@ -1,68 +1,68 @@
 export const id = 704;
 export const ids = [704];
 export const modules = {
-  57627: (UU, uU, FU) => {
-    function tU(UU) {
-      return Math.floor(UU / 8)
+  57430: (II, RI, sI) => {
+    function WI(II) {
+      return Math.floor(II / 8)
     }
 
-    function aU(UU) {
-      return 1 << UU % 8
+    function QI(II) {
+      return 1 << II % 8
     }
-    FU.d(uU, {
-      OptimizeIndices: () => pU
+    sI.d(RI, {
+      OptimizeIndices: () => eI
     });
-    class gU {
-      constructor(UU) {
-        this.size = UU, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class TI {
+      constructor(II) {
+        this.size = II, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(UU) {
-        if (UU >= this.size) throw new RangeError("Bit index out of range");
-        const uU = tU(UU),
-          FU = aU(UU);
-        return 0 !== (this._byteArray[uU] & FU)
+      get(II) {
+        if (II >= this.size) throw new RangeError("Bit index out of range");
+        const RI = WI(II),
+          sI = QI(II);
+        return 0 !== (this._byteArray[RI] & sI)
       }
-      set(UU, uU) {
-        if (UU >= this.size) throw new RangeError("Bit index out of range");
-        const FU = tU(UU),
-          gU = aU(UU);
-        uU ? this._byteArray[FU] |= gU : this._byteArray[FU] &= ~gU
+      set(II, RI) {
+        if (II >= this.size) throw new RangeError("Bit index out of range");
+        const sI = WI(II),
+          TI = QI(II);
+        RI ? this._byteArray[sI] |= TI : this._byteArray[sI] &= ~TI
       }
     }
 
-    function pU(UU) {
-      const uU = [],
-        FU = UU.length / 3;
-      for (let gU = 0; gU < FU; gU++) uU.push([UU[3 * gU], UU[3 * gU + 1], UU[3 * gU + 2]]);
-      const tU = new Map;
-      for (let gU = 0; gU < uU.length; gU++) {
-        const UU = uU[gU];
-        for (const uU of UU) {
-          let UU = tU.get(uU);
-          UU || tU.set(uU, UU = []), UU.push(gU)
+    function eI(II) {
+      const RI = [],
+        sI = II.length / 3;
+      for (let TI = 0; TI < sI; TI++) RI.push([II[3 * TI], II[3 * TI + 1], II[3 * TI + 2]]);
+      const WI = new Map;
+      for (let TI = 0; TI < RI.length; TI++) {
+        const II = RI[TI];
+        for (const RI of II) {
+          let II = WI.get(RI);
+          II || WI.set(RI, II = []), II.push(TI)
         }
       }
-      const aU = new gU(FU),
-        pU = [],
-        nU = UU => {
-          const FU = [UU];
-          for (; FU.length > 0;) {
-            const UU = FU.pop();
-            if (!aU.get(UU)) {
-              aU.set(UU, !0), pU.push(uU[UU]);
-              for (const gU of uU[UU]) {
-                const UU = tU.get(gU);
-                if (!UU) return;
-                for (const uU of UU) aU.get(uU) || FU.push(uU)
+      const QI = new TI(sI),
+        eI = [],
+        gI = II => {
+          const sI = [II];
+          for (; sI.length > 0;) {
+            const II = sI.pop();
+            if (!QI.get(II)) {
+              QI.set(II, !0), eI.push(RI[II]);
+              for (const TI of RI[II]) {
+                const II = WI.get(TI);
+                if (!II) return;
+                for (const RI of II) QI.get(RI) || sI.push(RI)
               }
             }
           }
         };
-      for (let gU = 0; gU < FU; gU++) aU.get(gU) || nU(gU);
-      let NU = 0;
-      for (const gU of pU) UU[NU++] = gU[0], UU[NU++] = gU[1], UU[NU++] = gU[2]
+      for (let TI = 0; TI < sI; TI++) QI.get(TI) || gI(TI);
+      let MI = 0;
+      for (const TI of eI) II[MI++] = TI[0], II[MI++] = TI[1], II[MI++] = TI[2]
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

@@ -1,80 +1,80 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  6337: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      startMemoryDebug: () => KU
+  6335: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      startMemoryDebug: () => zI
     });
-    var tU = FU(2863),
-      aU = FU(4437);
-    const gU = 6e4,
-      pU = 5,
-      nU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const NU = 900,
-      dU = 30;
-    var AU = FU(757);
-    const oU = [];
-    let WU = 0;
+    var WI = sI(2868),
+      QI = sI(4371);
+    const TI = 6e4,
+      eI = 5,
+      gI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const MI = 900,
+      OI = 30;
+    var lI = sI(781);
+    const AI = [];
+    let cI = 0;
 
-    function KU() {
-      (0, aU.s)() && (0, aU.C)(LU), xU(), setInterval(xU, gU)
+    function zI() {
+      (0, QI.z)() && (0, QI.J)(qI), JI(), setInterval(JI, TI)
     }
 
-    function xU() {
-      var UU;
+    function JI() {
+      var II;
       const {
-        client: uU,
-        playedS: FU,
-        snapshot: gU
-      } = (0, AU.r)(), KU = null !== (UU = gU.wasmMainMiB) && void 0 !== UU ? UU : function() {
+        client: RI,
+        playedS: sI,
+        snapshot: TI
+      } = (0, lI.k)(), zI = null !== (II = TI.wasmMainMiB) && void 0 !== II ? II : function() {
         try {
-          return (0, AU.W)((0, tU.v)().buffer.byteLength)
+          return (0, lI.R)((0, WI.p)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), xU = {
-        client: uU,
-        playedS: FU,
+      }(), JI = {
+        client: RI,
+        playedS: sI,
         hidden: document.hidden,
         snapshot: {
-          ...gU,
-          wasmMainMiB: KU
+          ...TI,
+          wasmMainMiB: zI
         }
-      }, eU = function(UU) {
+      }, XI = function(II) {
         let {
-          client: uU,
-          playedS: FU,
-          hidden: tU,
-          snapshot: aU
-        } = UU;
-        const gU = [`client=${null!==uU&&void 0!==uU?uU:"none"}`];
-        null !== FU && gU.push(`playedS=${FU}`);
-        const pU = aU.pageAgeS;
-        "number" === typeof pU && gU.push(`pageAgeS=${pU}`), gU.push("hidden=" + (tU ? 1 : 0));
-        for (const NU of nU) {
-          const UU = aU[NU];
-          "number" === typeof UU && Number.isFinite(UU) && gU.push(`${NU}=${UU}`)
+          client: RI,
+          playedS: sI,
+          hidden: WI,
+          snapshot: QI
+        } = II;
+        const TI = [`client=${null!==RI&&void 0!==RI?RI:"none"}`];
+        null !== sI && TI.push(`playedS=${sI}`);
+        const eI = QI.pageAgeS;
+        "number" === typeof eI && TI.push(`pageAgeS=${eI}`), TI.push("hidden=" + (WI ? 1 : 0));
+        for (const MI of gI) {
+          const II = QI[MI];
+          "number" === typeof II && Number.isFinite(II) && TI.push(`${MI}=${II}`)
         }
-        return gU.join(" ")
-      }(xU);
-      if (!(0, aU.s)()) return void(0, aU.l)("memory", eU);
-      oU.push(eU);
-      const bU = WU < dU && function(UU) {
+        return TI.join(" ")
+      }(JI);
+      if (!(0, QI.z)()) return void(0, QI.o)("memory", XI);
+      AI.push(XI);
+      const wI = cI < OI && function(II) {
         let {
-          client: uU,
-          playedS: FU,
-          hidden: tU,
-          snapshot: aU
-        } = UU;
-        return "home" === uU && !0 === aU.afterJoin && !tU && null !== FU && FU < NU
-      }(xU);
-      bU && WU++, (bU || oU.length >= pU) && LU()
+          client: RI,
+          playedS: sI,
+          hidden: WI,
+          snapshot: QI
+        } = II;
+        return "home" === RI && !0 === QI.afterJoin && !WI && null !== sI && sI < MI
+      }(JI);
+      wI && cI++, (wI || AI.length >= eI) && qI()
     }
 
-    function LU() {
-      for (const UU of oU.splice(0))(0, aU.l)("memory", UU)
+    function qI() {
+      for (const II of AI.splice(0))(0, QI.o)("memory", II)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

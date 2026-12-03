@@ -1,11 +1,11 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  6402: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => tU
+  6401: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      default: () => WI
     });
-    const tU = String.raw`export interface GameApi {
+    const WI = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -1792,7 +1792,7 @@ despawnVehicle(vehicleId: EntityId): void
  */
 addFollowingEntityToPlayer(playerId: EntityId, eId: EntityId, offset?: number[], followsPlayerRotation?: boolean): void
 /**
- * Remove following entity from an entity
+ * Remove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item
  * @param playerId
  * @param entityEId
  */
@@ -4554,4 +4554,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

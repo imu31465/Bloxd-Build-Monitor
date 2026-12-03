@@ -1,121 +1,121 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  44411: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => NU,
-      f: () => nU,
-      j: () => pU
+  44239: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => MI,
+      d: () => gI,
+      f: () => eI
     });
-    var tU = FU(44420),
-      aU = FU(6432),
-      gU = FU(44429);
+    var WI = sI(44241),
+      QI = sI(6446),
+      TI = sI(44250);
 
-    function pU(UU) {
-      return UU.payloadKind === aU.mc.Msgpack ? (0, tU.d)(UU.payload) : void 0
+    function eI(II) {
+      return II.payloadKind === QI.Ac.Msgpack ? (0, WI.d)(II.payload) : void 0
     }
 
-    function nU(UU, uU) {
-      if (uU.payloadKind === aU.mc.Bytes || uU.payloadKind === aU.mc.MsgpackBin) return (0, gU.e)(UU, uU.payload)
+    function gI(II, RI) {
+      if (RI.payloadKind === QI.Ac.Bytes || RI.payloadKind === QI.Ac.MsgpackBin) return (0, TI.e)(II, RI.payload)
     }
 
-    function NU(UU) {
-      return null !== UU && "object" === typeof UU
+    function MI(II) {
+      return null !== II && "object" === typeof II
     }
   },
-  44438: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => oU,
-      h: () => WU,
-      l: () => KU,
-      m: () => AU,
-      p: () => eU
+  44254: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => AI,
+      f: () => cI,
+      h: () => zI,
+      j: () => lI,
+      l: () => XI
     });
-    var tU = FU(6432),
-      aU = FU(39343);
-    const gU = new Map,
-      pU = new Set,
-      nU = new Set;
-    let NU = 0,
-      dU = 0;
+    var WI = sI(6446),
+      QI = sI(39222);
+    const TI = new Map,
+      eI = new Set,
+      gI = new Set;
+    let MI = 0,
+      OI = 0;
 
-    function AU(UU, uU) {
-      let FU = gU.get(UU);
-      return FU || (FU = new Set, gU.set(UU, FU)), FU.add(uU), () => {
-        FU.delete(uU)
+    function lI(II, RI) {
+      let sI = TI.get(II);
+      return sI || (sI = new Set, TI.set(II, sI)), sI.add(RI), () => {
+        sI.delete(RI)
       }
     }
 
-    function oU() {
-      return 0 !== NU
+    function AI() {
+      return 0 !== MI
     }
 
-    function WU(UU) {
-      return pU.add(UU), () => {
-        pU.delete(UU)
+    function cI(II) {
+      return eI.add(II), () => {
+        eI.delete(II)
       }
     }
 
-    function KU(UU) {
-      return nU.add(UU), () => {
-        nU.delete(UU)
+    function zI(II) {
+      return gI.add(II), () => {
+        gI.delete(II)
       }
     }
-    const xU = "A raw message listener threw";
+    const JI = "A raw message listener threw";
 
-    function LU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU;
-      for (const tU of uU) try {
-        tU()
-      } catch (FU) {
-        UU ? (0, aU.m)(FU, xU) : console.error(xU, FU)
+    function qI(II) {
+      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eI;
+      for (const WI of RI) try {
+        WI()
+      } catch (sI) {
+        II ? (0, QI.q)(sI, JI) : console.error(JI, sI)
       }
     }
-    const eU = {
-      fire: function(UU) {
-        if ("connection" === UU.type) {
-          const uU = UU.phase === tU.F.Activated && UU.conn !== NU && UU.conn > dU,
-            FU = (UU.phase === tU.F.Left || UU.phase === tU.F.Closed) && UU.conn === NU;
-          return void(uU || FU ? (NU = uU ? UU.conn : 0, LU(!0)) : UU.phase === tU.F.Resumed && 0 !== NU && UU.conn > dU && (NU = UU.conn, LU(!0, nU)))
+    const XI = {
+      fire: function(II) {
+        if ("connection" === II.type) {
+          const RI = II.phase === WI.E.Activated && II.conn !== MI && II.conn > OI,
+            sI = (II.phase === WI.E.Left || II.phase === WI.E.Closed) && II.conn === MI;
+          return void(RI || sI ? (MI = RI ? II.conn : 0, qI(!0)) : II.phase === WI.E.Resumed && 0 !== MI && II.conn > OI && (MI = II.conn, qI(!0, gI)))
         }
-        const uU = gU.get(UU.QN);
-        if (uU && UU.conn === NU && 0 !== NU)
-          for (const tU of uU) try {
-            tU(UU)
-          } catch (FU) {
-            (0, aU.m)(FU, xU)
+        const RI = TI.get(II.BM);
+        if (RI && II.conn === MI && 0 !== MI)
+          for (const WI of RI) try {
+            WI(II)
+          } catch (sI) {
+            (0, QI.q)(sI, JI)
           }
       },
-      close: function(UU) {
-        dU = Math.max(dU, UU, NU), 0 !== NU && (NU = 0, LU(!1))
+      close: function(II) {
+        OI = Math.max(OI, II, MI), 0 !== MI && (MI = 0, qI(!1))
       }
     }
   },
-  44420: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU,
-      g: () => AU
+  44241: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      h: () => lI
     });
-    const tU = new TextDecoder;
+    const WI = new TextDecoder;
 
-    function aU(UU) {
-      const uU = new gU(UU),
-        FU = uU.value();
-      if (uU.at !== UU.length) throw new Error(`msgpack: ${UU.length-uU.at} bytes after the value`);
-      return FU
+    function QI(II) {
+      const RI = new TI(II),
+        sI = RI.value();
+      if (RI.at !== II.length) throw new Error(`msgpack: ${II.length-RI.at} bytes after the value`);
+      return sI
     }
-    class gU {
-      constructor(UU) {
-        this.bytes = UU, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(UU.buffer, UU.byteOffset, UU.byteLength)
+    class TI {
+      constructor(II) {
+        this.bytes = II, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(II.buffer, II.byteOffset, II.byteLength)
       }
       value() {
-        const UU = this.u8();
-        if (UU <= 127) return UU;
-        if (UU >= 224) return UU - 256;
-        if (UU >= 128 && UU <= 143) return this.map(15 & UU);
-        if (UU >= 144 && UU <= 159) return this.array(15 & UU);
-        if (UU >= 160 && UU <= 191) return this.str(31 & UU);
-        switch (UU) {
+        const II = this.u8();
+        if (II <= 127) return II;
+        if (II >= 224) return II - 256;
+        if (II >= 128 && II <= 143) return this.map(15 & II);
+        if (II >= 144 && II <= 159) return this.array(15 & II);
+        if (II >= 160 && II <= 191) return this.str(31 & II);
+        switch (II) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${UU.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${II.toString(16)} at ${this.at-1}`)
         }
       }
-      take(UU) {
-        const uU = this.at;
-        if (uU + UU > this.bytes.length) throw new Error(`msgpack: ${UU} bytes past the end at ${uU}`);
-        return this.at = uU + UU, uU
+      take(II) {
+        const RI = this.at;
+        if (RI + II > this.bytes.length) throw new Error(`msgpack: ${II} bytes past the end at ${RI}`);
+        return this.at = RI + II, RI
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(UU) {
-        const uU = this.take(8);
-        return UU ? this.view.getBigInt64(uU, !1) : this.view.getBigUint64(uU, !1)
+      int64(II) {
+        const RI = this.take(8);
+        return II ? this.view.getBigInt64(RI, !1) : this.view.getBigUint64(RI, !1)
       }
-      str(UU) {
-        const uU = this.take(UU),
-          FU = this.bytes;
-        if (UU < 16) {
-          let aU = "";
-          for (let gU = uU; gU < uU + UU; gU++) {
-            const pU = FU[gU];
-            if (pU >= 128) return tU.decode(FU.subarray(uU, uU + UU));
-            aU += String.fromCharCode(pU)
+      str(II) {
+        const RI = this.take(II),
+          sI = this.bytes;
+        if (II < 16) {
+          let QI = "";
+          for (let TI = RI; TI < RI + II; TI++) {
+            const eI = sI[TI];
+            if (eI >= 128) return WI.decode(sI.subarray(RI, RI + II));
+            QI += String.fromCharCode(eI)
           }
-          return aU
+          return QI
         }
-        return tU.decode(FU.subarray(uU, uU + UU))
+        return WI.decode(sI.subarray(RI, RI + II))
       }
-      bin(UU) {
-        const uU = this.take(UU);
-        return this.bytes.subarray(uU, uU + UU)
+      bin(II) {
+        const RI = this.take(II);
+        return this.bytes.subarray(RI, RI + II)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(UU) {
+      array(II) {
         this.enter();
-        const uU = [];
-        for (let FU = 0; FU < UU; FU++) uU.push(this.value());
-        return this.depth--, uU
+        const RI = [];
+        for (let sI = 0; sI < II; sI++) RI.push(this.value());
+        return this.depth--, RI
       }
-      map(UU) {
+      map(II) {
         this.enter();
-        const uU = {};
-        for (let FU = 0; FU < UU; FU++) {
-          const UU = this.value(),
-            FU = this.value();
-          uU["__proto__" === UU ? "__proto_" : String(UU)] = FU
+        const RI = {};
+        for (let sI = 0; sI < II; sI++) {
+          const II = this.value(),
+            sI = this.value();
+          RI["__proto__" === II ? "__proto_" : String(II)] = sI
         }
-        return this.depth--, uU
+        return this.depth--, RI
       }
-      ext(UU) {
-        const uU = this.view.getInt8(this.take(1)),
-          FU = this.take(UU);
-        if (0 !== uU) {
-          if (-1 === uU) {
-            if (1 === UU) return new Date(NaN);
-            if (4 === UU) return new Date(1e3 * this.view.getUint32(FU, !1));
-            if (8 === UU) {
-              const UU = this.view.getUint32(FU, !1),
-                uU = UU >>> 2,
-                tU = 4294967296 * (3 & UU) + this.view.getUint32(FU + 4, !1);
-              return new Date(1e3 * tU + uU / 1e6)
+      ext(II) {
+        const RI = this.view.getInt8(this.take(1)),
+          sI = this.take(II);
+        if (0 !== RI) {
+          if (-1 === RI) {
+            if (1 === II) return new Date(NaN);
+            if (4 === II) return new Date(1e3 * this.view.getUint32(sI, !1));
+            if (8 === II) {
+              const II = this.view.getUint32(sI, !1),
+                RI = II >>> 2,
+                WI = 4294967296 * (3 & II) + this.view.getUint32(sI + 4, !1);
+              return new Date(1e3 * WI + RI / 1e6)
             }
-            if (12 === UU) {
-              const UU = this.view.getUint32(FU, !1),
-                uU = 4294967296 * this.view.getInt32(FU + 4, !1) + this.view.getUint32(FU + 8, !1);
-              return new Date(1e3 * uU + UU / 1e6)
+            if (12 === II) {
+              const II = this.view.getUint32(sI, !1),
+                RI = 4294967296 * this.view.getInt32(sI + 4, !1) + this.view.getUint32(sI + 8, !1);
+              return new Date(1e3 * RI + II / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${uU} of ${UU} bytes`)
+          throw new Error(`msgpack: ext type ${RI} of ${II} bytes`)
         }
       }
     }
-    const pU = new TextEncoder,
-      nU = -(2n ** 63n),
-      NU = 2n ** 63n - 1n,
-      dU = 2n ** 64n - 1n;
+    const eI = new TextEncoder,
+      gI = -(2n ** 63n),
+      MI = 2n ** 63n - 1n,
+      OI = 2n ** 64n - 1n;
 
-    function AU(UU) {
-      const uU = new oU;
-      return uU.value(UU, 0), uU.bytes()
+    function lI(II) {
+      const RI = new AI;
+      return RI.value(II, 0), RI.bytes()
     }
-    class oU {
+    class AI {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(UU, uU) {
-        if (uU > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof UU) {
+      value(II, RI) {
+        if (RI > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof II) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(UU ? 195 : 194);
+            return void this.u8(II ? 195 : 194);
           case "number":
-            return void this.number(UU);
+            return void this.number(II);
           case "bigint":
-            return void this.bigint(UU);
+            return void this.bigint(II);
           case "string":
-            return void this.string(UU);
+            return void this.string(II);
           case "object":
-            if (null === UU) this.u8(192);
-            else if (UU instanceof Uint8Array) this.head(UU.length, 196, -1, 197, 198), this.room(UU.length), this.buf.set(UU, this.at), this.at += UU.length;
-            else if (Array.isArray(UU)) {
-              this.head(UU.length, 220, 144, 220, 221);
-              for (const FU of UU) this.value(FU, uU + 1)
+            if (null === II) this.u8(192);
+            else if (II instanceof Uint8Array) this.head(II.length, 196, -1, 197, 198), this.room(II.length), this.buf.set(II, this.at), this.at += II.length;
+            else if (Array.isArray(II)) {
+              this.head(II.length, 220, 144, 220, 221);
+              for (const sI of II) this.value(sI, RI + 1)
             } else {
-              var FU, tU;
-              if (Object.getPrototypeOf(UU) !== Object.prototype && null !== Object.getPrototypeOf(UU)) throw new Error(`msgpack: can't encode a ${null!==(FU=null===(tU=UU.constructor)||void 0===tU?void 0:tU.name)&&void 0!==FU?FU:"object"}`);
+              var sI, WI;
+              if (Object.getPrototypeOf(II) !== Object.prototype && null !== Object.getPrototypeOf(II)) throw new Error(`msgpack: can't encode a ${null!==(sI=null===(WI=II.constructor)||void 0===WI?void 0:WI.name)&&void 0!==sI?sI:"object"}`);
               {
-                const FU = Object.keys(UU);
-                this.head(FU.length, 222, 128, 222, 223);
-                for (const tU of FU) this.string(tU), this.value(UU[tU], uU + 1)
+                const sI = Object.keys(II);
+                this.head(sI.length, 222, 128, 222, 223);
+                for (const WI of sI) this.string(WI), this.value(II[WI], RI + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof UU)
+            throw new Error("msgpack: can't encode a " + typeof II)
         }
       }
-      number(UU) {
-        Number.isInteger(UU) && UU >= -2147483648 && UU <= 4294967295 ? UU >= 0 ? UU < 128 ? this.u8(UU) : UU < 256 ? (this.u8(204), this.u8(UU)) : UU < 65536 ? (this.u8(205), this.u16(UU)) : (this.u8(206), this.u32(UU)) : UU >= -32 ? this.u8(UU + 256) : UU >= -128 ? (this.u8(208), this.u8(UU + 256)) : UU >= -32768 ? (this.u8(209), this.u16(UU + 65536)) : (this.u8(210), this.u32(UU >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, UU, !1), this.at += 8)
+      number(II) {
+        Number.isInteger(II) && II >= -2147483648 && II <= 4294967295 ? II >= 0 ? II < 128 ? this.u8(II) : II < 256 ? (this.u8(204), this.u8(II)) : II < 65536 ? (this.u8(205), this.u16(II)) : (this.u8(206), this.u32(II)) : II >= -32 ? this.u8(II + 256) : II >= -128 ? (this.u8(208), this.u8(II + 256)) : II >= -32768 ? (this.u8(209), this.u16(II + 65536)) : (this.u8(210), this.u32(II >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, II, !1), this.at += 8)
       }
-      bigint(UU) {
-        const uU = UU >= nU && UU <= NU;
-        if (!uU && (UU < 0n || UU > dU)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(uU ? 211 : 207), this.room(8), uU ? this.view.setBigInt64(this.at, UU, !1) : this.view.setBigUint64(this.at, UU, !1), this.at += 8
+      bigint(II) {
+        const RI = II >= gI && II <= MI;
+        if (!RI && (II < 0n || II > OI)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(RI ? 211 : 207), this.room(8), RI ? this.view.setBigInt64(this.at, II, !1) : this.view.setBigUint64(this.at, II, !1), this.at += 8
       }
-      string(UU) {
-        const uU = pU.encode(UU);
-        this.head(uU.length, 217, 160, 218, 219), this.room(uU.length), this.buf.set(uU, this.at), this.at += uU.length
+      string(II) {
+        const RI = eI.encode(II);
+        this.head(RI.length, 217, 160, 218, 219), this.room(RI.length), this.buf.set(RI, this.at), this.at += RI.length
       }
-      head(UU, uU, FU, tU, aU) {
-        FU >= 0 && UU < (160 === FU ? 32 : 16) ? this.u8(FU | UU) : uU !== tU && UU < 256 ? (this.u8(uU), this.u8(UU)) : UU < 65536 ? (this.u8(tU), this.u16(UU)) : (this.u8(aU), this.u32(UU))
+      head(II, RI, sI, WI, QI) {
+        sI >= 0 && II < (160 === sI ? 32 : 16) ? this.u8(sI | II) : RI !== WI && II < 256 ? (this.u8(RI), this.u8(II)) : II < 65536 ? (this.u8(WI), this.u16(II)) : (this.u8(QI), this.u32(II))
       }
-      room(UU) {
-        if (this.at + UU <= this.buf.length) return;
-        let uU = 2 * this.buf.length;
-        for (; uU < this.at + UU;) uU *= 2;
-        const FU = new Uint8Array(uU);
-        FU.set(this.buf.subarray(0, this.at)), this.buf = FU, this.view = new DataView(FU.buffer)
+      room(II) {
+        if (this.at + II <= this.buf.length) return;
+        let RI = 2 * this.buf.length;
+        for (; RI < this.at + II;) RI *= 2;
+        const sI = new Uint8Array(RI);
+        sI.set(this.buf.subarray(0, this.at)), this.buf = sI, this.view = new DataView(sI.buffer)
       }
-      u8(UU) {
-        this.room(1), this.buf[this.at++] = UU
+      u8(II) {
+        this.room(1), this.buf[this.at++] = II
       }
-      u16(UU) {
-        this.room(2), this.view.setUint16(this.at, UU, !1), this.at += 2
+      u16(II) {
+        this.room(2), this.view.setUint16(this.at, II, !1), this.at += 2
       }
-      u32(UU) {
-        this.room(4), this.view.setUint32(this.at, UU, !1), this.at += 4
+      u32(II) {
+        this.room(4), this.view.setUint32(this.at, II, !1), this.at += 4
       }
     }
   },
-  44429: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU
+  44250: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => eI
     });
-    var tU = FU(44406);
-    const aU = new TextDecoder("utf-8", {
+    var WI = sI(44234);
+    const QI = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class gU {
-      constructor(UU) {
-        this.buf = UU, this.at = 0, this.view = null
+    class TI {
+      constructor(II) {
+        this.buf = II, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let UU = this.u8(),
-          uU = 127 & UU,
-          FU = 128;
-        for (; 128 & UU;) {
-          if (FU > 2 ** 63) throw new RangeError("avro: varint too long");
-          UU = this.u8(), uU += (127 & UU) * FU, FU *= 128
+        let II = this.u8(),
+          RI = 127 & II,
+          sI = 128;
+        for (; 128 & II;) {
+          if (sI > 2 ** 63) throw new RangeError("avro: varint too long");
+          II = this.u8(), RI += (127 & II) * sI, sI *= 128
         }
-        return uU % 2 === 1 ? -(uU + 1) / 2 : uU / 2
+        return RI % 2 === 1 ? -(RI + 1) / 2 : RI / 2
       }
       float() {
-        const UU = this.take(4);
-        return this.floats().getFloat32(UU, !0)
+        const II = this.take(4);
+        return this.floats().getFloat32(II, !0)
       }
       double() {
-        const UU = this.take(8);
-        return this.floats().getFloat64(UU, !0)
+        const II = this.take(8);
+        return this.floats().getFloat64(II, !0)
       }
       str() {
-        const UU = this.size(),
-          uU = this.take(UU),
-          FU = uU + UU;
-        if (UU <= 32) {
-          let UU = "";
-          for (let tU = uU; tU < FU; tU++) {
-            const gU = this.buf[tU];
-            if (gU >= 128) return aU.decode(this.buf.subarray(uU, FU));
-            UU += String.fromCharCode(gU)
+        const II = this.size(),
+          RI = this.take(II),
+          sI = RI + II;
+        if (II <= 32) {
+          let II = "";
+          for (let WI = RI; WI < sI; WI++) {
+            const TI = this.buf[WI];
+            if (TI >= 128) return QI.decode(this.buf.subarray(RI, sI));
+            II += String.fromCharCode(TI)
           }
-          return UU
+          return II
         }
-        return aU.decode(this.buf.subarray(uU, FU))
+        return QI.decode(this.buf.subarray(RI, sI))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(UU) {
-        const uU = this.take(UU);
-        return this.buf.slice(uU, uU + UU)
+      fixed(II) {
+        const RI = this.take(II);
+        return this.buf.slice(RI, RI + II)
       }
-      index(UU) {
-        const uU = this.long();
-        if (!(uU >= 0 && uU < UU)) throw new RangeError(`avro: index ${uU} of ${UU}`);
-        return uU
+      index(II) {
+        const RI = this.long();
+        if (!(RI >= 0 && RI < II)) throw new RangeError(`avro: index ${RI} of ${II}`);
+        return RI
       }
-      xo(UU) {
-        const uU = [];
-        for (let FU = this.long(); 0 !== FU; FU = this.long()) {
-          FU = this.block(FU);
-          for (let tU = 0; tU < FU; tU++) uU.push(UU(this))
+      lA(II) {
+        const RI = [];
+        for (let sI = this.long(); 0 !== sI; sI = this.long()) {
+          sI = this.block(sI);
+          for (let WI = 0; WI < sI; WI++) RI.push(II(this))
         }
-        return uU
+        return RI
       }
-      map(UU) {
-        const uU = {};
-        for (let FU = this.long(); 0 !== FU; FU = this.long()) {
-          FU = this.block(FU);
-          for (let tU = 0; tU < FU; tU++) {
-            uU[this.str()] = UU(this)
+      map(II) {
+        const RI = {};
+        for (let sI = this.long(); 0 !== sI; sI = this.long()) {
+          sI = this.block(sI);
+          for (let WI = 0; WI < sI; WI++) {
+            RI[this.str()] = II(this)
           }
         }
-        return uU
+        return RI
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(UU) {
-        let uU = UU;
-        if (uU < 0 && (uU = -uU, this.long()), uU > this.buf.length - this.at) throw new RangeError(`avro: block of ${uU} items in ${this.buf.length-this.at} bytes`);
-        return uU
+      block(II) {
+        let RI = II;
+        if (RI < 0 && (RI = -RI, this.long()), RI > this.buf.length - this.at) throw new RangeError(`avro: block of ${RI} items in ${this.buf.length-this.at} bytes`);
+        return RI
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const UU = this.long();
-        if (UU < 0) throw new RangeError(`avro: length ${UU}`);
-        return UU
+        const II = this.long();
+        if (II < 0) throw new RangeError(`avro: length ${II}`);
+        return II
       }
       u8() {
-        const UU = this.buf[this.at];
-        if (void 0 === UU) throw new RangeError("avro: truncated");
-        return this.at++, UU
+        const II = this.buf[this.at];
+        if (void 0 === II) throw new RangeError("avro: truncated");
+        return this.at++, II
       }
-      take(UU) {
-        const uU = this.at;
-        if (UU > this.buf.length - uU) throw new RangeError("avro: truncated");
-        return this.at = uU + UU, uU
+      take(II) {
+        const RI = this.at;
+        if (II > this.buf.length - RI) throw new RangeError("avro: truncated");
+        return this.at = RI + II, RI
       }
     }
 
-    function pU(UU, uU) {
-      const FU = new gU(uU),
-        aU = (0, tU.cb)(UU, FU);
-      return FU.end(), aU
+    function eI(II, RI) {
+      const sI = new TI(RI),
+        QI = (0, WI.mb)(II, sI);
+      return sI.end(), QI
     }
   },
-  44406: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => aU,
-      B: () => nU,
-      F: () => KU,
-      G: () => hU,
-      K: () => PU,
-      M: () => sU,
-      P: () => AU,
-      Q: () => oU,
-      R: () => EU,
-      T: () => xU,
-      V: () => CU,
-      Y: () => LU,
-      _: () => NU,
-      cb: () => cU,
-      d: () => iU,
-      g: () => eU,
-      h: () => bU,
-      i: () => qU,
-      l: () => GU,
-      m: () => tU,
-      q: () => gU,
-      s: () => vU,
-      t: () => WU,
-      v: () => dU,
-      w: () => pU,
-      z: () => yU
+  44234: (II, RI, sI) => {
+    sI.d(RI, {
+      $: () => AI,
+      A: () => eI,
+      D: () => rI,
+      G: () => QI,
+      K: () => gI,
+      N: () => zI,
+      P: () => vI,
+      R: () => pI,
+      V: () => SI,
+      Z: () => lI,
+      b: () => xI,
+      cb: () => KI,
+      e: () => XI,
+      fb: () => JI,
+      gb: () => kI,
+      i: () => wI,
+      ib: () => qI,
+      kb: () => MI,
+      l: () => EI,
+      m: () => HI,
+      mb: () => dI,
+      q: () => WI,
+      r: () => TI,
+      v: () => bI,
+      x: () => cI,
+      z: () => OI
     });
-    const tU = 2,
-      aU = 12,
-      gU = 27,
-      pU = 40,
-      nU = 52,
-      NU = 59,
-      dU = 63,
-      AU = 83,
-      oU = 84,
-      WU = 89,
-      KU = 91,
-      xU = 93,
-      LU = 94,
-      eU = 95,
-      bU = 97,
-      qU = 101,
-      CU = 102,
-      vU = 73,
-      iU = 16,
-      sU = 86,
-      GU = 60,
-      PU = 17,
-      hU = 56,
-      EU = 100,
-      yU = 81;
+    const WI = 2,
+      QI = 12,
+      TI = 27,
+      eI = 40,
+      gI = 52,
+      MI = 59,
+      OI = 63,
+      lI = 83,
+      AI = 84,
+      cI = 89,
+      zI = 91,
+      JI = 93,
+      qI = 94,
+      XI = 95,
+      wI = 97,
+      EI = 101,
+      kI = 102,
+      bI = 73,
+      xI = 16,
+      SI = 86,
+      HI = 60,
+      pI = 17,
+      vI = 56,
+      KI = 100,
+      rI = 81;
 
-    function cU(UU, uU) {
-      switch (UU) {
-        case tU:
-          return function(UU) {
+    function dI(II, RI) {
+      switch (II) {
+        case WI:
+          return function(II) {
             return {
-              ja: mU(UU),
-              Qa: UU.float(),
-              ra: UU.long()
+              tQ: aI(II),
+              fQ: II.float(),
+              YQ: II.long()
             }
-          }(uU);
-        case aU:
-          return function(UU) {
+          }(RI);
+        case QI:
+          return function(II) {
             return {
-              Qu: jU(UU),
-              ru: jU(UU)
+              VR: CI(II),
+              DR: CI(II)
             }
-          }(uU);
-        case gU:
-          return function(UU) {
+          }(RI);
+        case TI:
+          return function(II) {
             return {
-              Pt: UU.bool(),
-              ht: jU(UU)
+              ZW: II.bool(),
+              LW: CI(II)
             }
-          }(uU);
-        case pU:
-          return uU.str();
-        case nU:
-          return function(UU) {
+          }(RI);
+        case eI:
+          return RI.str();
+        case gI:
+          return function(II) {
             return {
-              id: UU.long(),
-              Ot: pu(UU)
+              id: II.long(),
+              hW: eR(II)
             }
-          }(uU);
-        case NU:
-          return function(UU) {
+          }(RI);
+        case MI:
+          return function(II) {
             return {
-              Su: jU(UU),
-              Zu: Nu(UU)
+              FR: CI(II),
+              iR: MR(II)
             }
-          }(uU);
-        case dU:
-          return uU.str();
-        case AU:
-        case oU:
-          return uU.long();
-        case WU:
-          return function(UU) {
+          }(RI);
+        case OI:
+          return RI.str();
+        case lI:
+        case AI:
+          return RI.long();
+        case cI:
+          return function(II) {
             return {
-              Et: UU.long(),
-              yt: UU.bool(),
-              ct: UU.float()
+              FW: II.long(),
+              iW: II.bool(),
+              mW: II.float()
             }
-          }(uU);
-        case KU:
-          return uU.long();
-        case xU:
-          return function(UU) {
+          }(RI);
+        case zI:
+          return RI.long();
+        case JI:
+          return function(II) {
             return {
-              Hu: UU.bool(),
-              uu: ou(UU)
+              PR: II.bool(),
+              sR: AR(II)
             }
-          }(uU);
-        case LU:
-          return function(UU) {
+          }(RI);
+        case qI:
+          return function(II) {
             return {
-              id: UU.str(),
-              position: Au(UU),
-              Vg: Wu(UU),
-              style: MU(UU),
-              Up: UU.bool()
+              id: II.str(),
+              position: lR(II),
+              ge: cR(II),
+              style: BI(II),
+              Oe: II.bool()
             }
-          }(uU);
-        case eU:
-          return function(UU) {
+          }(RI);
+        case XI:
+          return function(II) {
             return {
-              id: jU(UU)
+              id: CI(II)
             }
-          }(uU);
-        case bU:
-          return function(UU) {
+          }(RI);
+        case wI:
+          return function(II) {
             return {
-              ou: UU.long(),
-              Wu: UU.str(),
-              Ku: au(UU),
-              xu: au(UU),
-              Lu: jU(UU),
-              eu: jU(UU),
-              bu: jU(UU),
-              qu: jU(UU),
-              Cu: jU(UU),
-              vu: au(UU),
-              iu: au(UU),
-              su: jU(UU),
-              Gu: jU(UU),
-              Pu: jU(UU)
+              zR: II.long(),
+              JR: II.str(),
+              qR: QR(II),
+              XR: QR(II),
+              wR: CI(II),
+              ER: CI(II),
+              kR: CI(II),
+              bR: CI(II),
+              xR: CI(II),
+              HR: QR(II),
+              pR: QR(II),
+              vR: CI(II),
+              KR: CI(II),
+              rR: CI(II)
             }
-          }(uU);
-        case qU:
-          return uU.str();
-        case CU:
-          return uU.long();
-        case vU:
-          return function(UU) {
+          }(RI);
+        case EI:
+          return RI.str();
+        case kI:
+          return RI.long();
+        case bI:
+          return function(II) {
             return {
-              mu: UU.long(),
-              wu: UU.str(),
-              Yu: UU.float()
+              yR: II.long(),
+              hR: II.str(),
+              Is: II.float()
             }
-          }(uU);
-        case iU:
-          return function(UU) {
+          }(RI);
+        case xI:
+          return function(II) {
             return {
-              bg: UU.bool(),
-              qg: jU(UU),
-              Cg: UU.str(),
-              vg: xu(UU),
-              ig: xu(UU),
-              sg: UU.bool(),
-              Gg: UU.long(),
-              Pg: Lu(UU)
+              pT: II.bool(),
+              vT: CI(II),
+              KT: II.str(),
+              rT: JR(II),
+              dT: JR(II),
+              jT: II.bool(),
+              nT: II.long(),
+              ZT: qR(II)
             }
-          }(uU);
-        case sU:
-          return function(UU) {
+          }(RI);
+        case SI:
+          return function(II) {
             return {
-              Au: jU(UU)
+              cR: CI(II)
             }
-          }(uU);
-        case GU:
-          return function(UU) {
+          }(RI);
+        case HI:
+          return function(II) {
             return {
-              Xu: UU.str(),
-              Ru: UU.str(),
-              fu: eu(UU),
-              lu: UU.str(),
-              Ou: VU(UU),
-              Tu: UU.float()
+              UR: II.str(),
+              GR: II.str(),
+              uR: XR(II),
+              NR: II.str(),
+              aR: yI(II),
+              oR: II.float()
             }
-          }(uU);
-        case PU:
-          return function(UU) {
+          }(RI);
+        case pI:
+          return function(II) {
             return {
-              Xu: UU.str(),
-              Ru: UU.str(),
-              fu: eu(UU)
+              UR: II.str(),
+              GR: II.str(),
+              uR: XR(II)
             }
-          }(uU);
-        case hU:
-          return function(UU) {
-            return UU.xo(bu)
-          }(uU);
-        case EU:
-          return function(UU) {
+          }(RI);
+        case vI:
+          return function(II) {
+            return II.lA(wR)
+          }(RI);
+        case KI:
+          return function(II) {
             return {
-              Lt: Cu(UU),
-              st: fU(UU)
+              pW: kR(II),
+              jW: YI(II)
             }
-          }(uU);
-        case yU:
-          return function(UU) {
+          }(RI);
+        case rI:
+          return function(II) {
             return {
-              Vu: UU.bool(),
-              Du: jU(UU),
-              UF: iu(UU),
-              FF: Iu(UU)
+              Rs: II.bool(),
+              ss: CI(II),
+              Ws: xR(II),
+              Ts: mR(II)
             }
-          }(uU);
+          }(RI);
         default:
-          throw new Error(`no reader for to-client message ${UU}`)
+          throw new Error(`no reader for to-client message ${II}`)
       }
     }
 
-    function zU(UU) {
+    function jI(II) {
       return {
-        entityName: UU.str()
+        entityName: II.str()
       }
     }
 
-    function JU(UU) {
-      const uU = UU.index(4);
-      return 0 === uU ? UU.str() : 1 === uU ? UU.long() : 2 === uU ? UU.bool() : zU(UU)
+    function nI(II) {
+      const RI = II.index(4);
+      return 0 === RI ? II.str() : 1 === RI ? II.long() : 2 === RI ? II.bool() : jI(II)
     }
 
-    function SU(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
-        return UU.map(JU)
-      }(UU)
+    function ZI(II) {
+      return 0 === II.index(2) ? null : function(II) {
+        return II.map(nI)
+      }(II)
     }
 
-    function ZU(UU) {
+    function LI(II) {
       return {
-        translationKey: UU.str(),
-        params: SU(UU)
+        translationKey: II.str(),
+        params: ZI(II)
       }
     }
 
-    function jU(UU) {
-      return 0 === UU.index(2) ? null : UU.str()
+    function CI(II) {
+      return 0 === II.index(2) ? null : II.str()
     }
 
-    function QU(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function FI(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          color: jU(UU),
-          colour: jU(UU),
-          fontSize: jU(UU)
+          color: CI(II),
+          colour: CI(II),
+          fontSize: CI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function rU(UU) {
+    function iI(II) {
       return {
-        icon: UU.str(),
-        style: QU(UU)
+        icon: II.str(),
+        style: FI(II)
       }
     }
 
-    function IU(UU) {
-      const uU = UU.index(3);
-      return 0 === uU ? {
-        string: UU.str()
-      } : 1 === uU ? {
-        styledEntityName: zU(UU)
+    function mI(II) {
+      const RI = II.index(3);
+      return 0 === RI ? {
+        string: II.str()
+      } : 1 === RI ? {
+        styledEntityName: jI(II)
       } : {
-        styledTranslatedText: ZU(UU)
+        styledTranslatedText: LI(II)
       }
     }
 
-    function kU(UU) {
-      const uU = UU.index(3);
-      return 0 === uU ? null : 1 === uU ? UU.str() : UU.long()
+    function VI(II) {
+      const RI = II.index(3);
+      return 0 === RI ? null : 1 === RI ? II.str() : II.long()
     }
 
-    function BU(UU) {
-      return 0 === UU.index(2) ? null : UU.float()
+    function DI(II) {
+      return 0 === II.index(2) ? null : II.float()
     }
 
-    function MU(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function BI(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          color: jU(UU),
-          colour: jU(UU),
-          fontWeight: kU(UU),
-          fontStyle: jU(UU),
-          fontSize: jU(UU),
-          opacity: BU(UU)
+          color: CI(II),
+          colour: CI(II),
+          fontWeight: VI(II),
+          fontStyle: CI(II),
+          fontSize: CI(II),
+          opacity: DI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function XU(UU) {
+    function tI(II) {
       return {
-        str: IU(UU),
-        style: MU(UU),
-        clickableUrl: jU(UU)
+        str: mI(II),
+        style: BI(II),
+        clickableUrl: CI(II)
       }
     }
 
-    function RU(UU) {
-      return UU.str()
+    function fI(II) {
+      return II.str()
     }
 
-    function fU(UU) {
-      return UU.xo(RU)
+    function YI(II) {
+      return II.lA(fI)
     }
 
-    function lU(UU) {
-      return 0 === UU.index(2) ? null : fU(UU)
+    function UI(II) {
+      return 0 === II.index(2) ? null : YI(II)
     }
 
-    function OU(UU) {
+    function GI(II) {
       return {
-        type: UU.str(),
-        progress: UU.float(),
-        width: jU(UU),
-        height: jU(UU),
-        colours: lU(UU),
-        backgroundColour: jU(UU)
+        type: II.str(),
+        progress: II.float(),
+        width: CI(II),
+        height: CI(II),
+        colours: UI(II),
+        backgroundColour: CI(II)
       }
     }
 
-    function TU(UU) {
+    function uI(II) {
       return {
-        type: UU.str(),
-        action: UU.str(),
-        style: MU(UU)
+        type: II.str(),
+        action: II.str(),
+        style: BI(II)
       }
     }
 
-    function HU(UU) {
-      const uU = UU.index(7);
-      return 0 === uU ? {
-        string: UU.str()
-      } : 1 === uU ? {
-        entityName: zU(UU)
-      } : 2 === uU ? {
-        translatedText: ZU(UU)
-      } : 3 === uU ? {
-        styledIcon: rU(UU)
-      } : 4 === uU ? {
-        ua: XU(UU)
-      } : 5 === uU ? {
-        styledProgressBar: OU(UU)
+    function NI(II) {
+      const RI = II.index(7);
+      return 0 === RI ? {
+        string: II.str()
+      } : 1 === RI ? {
+        entityName: jI(II)
+      } : 2 === RI ? {
+        translatedText: LI(II)
+      } : 3 === RI ? {
+        styledIcon: iI(II)
+      } : 4 === RI ? {
+        gQ: tI(II)
+      } : 5 === RI ? {
+        styledProgressBar: GI(II)
       } : {
-        styledKeyBinding: TU(UU)
+        styledKeyBinding: uI(II)
       }
     }
 
-    function mU(UU) {
-      return UU.xo(HU)
+    function aI(II) {
+      return II.lA(NI)
     }
-    const wU = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const oI = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function YU(UU) {
-      return wU[UU.index(5)]
-    }
-
-    function VU(UU) {
-      return 0 === UU.index(2) ? null : UU.double()
+    function PI(II) {
+      return oI[II.index(5)]
     }
 
-    function DU(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function yI(II) {
+      return 0 === II.index(2) ? null : II.double()
+    }
+
+    function hI(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          Yt: VU(UU),
-          Vt: UU.double(),
-          Dt: UU.double(),
-          Ua: UU.bool(),
-          description: mU(UU),
-          ta: UU.str(),
-          scale: VU(UU),
-          rotation: VU(UU)
+          WQ: yI(II),
+          QQ: II.double(),
+          TQ: II.double(),
+          eQ: II.bool(),
+          description: aI(II),
+          OQ: II.str(),
+          scale: yI(II),
+          rotation: yI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function Uu(UU) {
-      return 0 === UU.index(2) ? null : UU.bool()
+    function IR(II) {
+      return 0 === II.index(2) ? null : II.bool()
     }
 
-    function uu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function RR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          ga: UU.double(),
-          icon: UU.str(),
-          label: mU(UU),
-          pa: UU.bool(),
-          scale: VU(UU),
-          rotation: VU(UU),
-          na: Uu(UU)
+          AQ: II.double(),
+          icon: II.str(),
+          label: aI(II),
+          cQ: II.bool(),
+          scale: yI(II),
+          rotation: yI(II),
+          zQ: IR(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function Fu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function sR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          Yt: VU(UU),
-          da: UU.double(),
-          Aa: UU.double(),
-          oa: UU.double(),
-          gravity: UU.double(),
-          Wa: UU.double(),
-          Ka: UU.double(),
-          xa: UU.double(),
-          Ua: UU.bool(),
-          description: mU(UU),
-          icon: jU(UU)
+          WQ: yI(II),
+          qQ: II.double(),
+          wQ: II.double(),
+          EQ: II.double(),
+          gravity: II.double(),
+          kQ: II.double(),
+          bQ: II.double(),
+          xQ: II.double(),
+          eQ: II.bool(),
+          description: aI(II),
+          icon: CI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function tu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function WR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          speed: UU.double(),
-          ea: UU.double(),
-          label: mU(UU),
-          icon: jU(UU),
-          scale: VU(UU),
-          rotation: VU(UU)
+          speed: II.double(),
+          pQ: II.double(),
+          label: aI(II),
+          icon: CI(II),
+          scale: yI(II),
+          rotation: yI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function au(UU) {
-      return 0 === UU.index(2) ? null : UU.long()
+    function QR(II) {
+      return 0 === II.index(2) ? null : II.long()
     }
 
-    function gu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function TR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          qa: UU.long(),
-          Ca: UU.double(),
-          va: UU.double(),
-          ia: au(UU),
-          label: mU(UU),
-          icon: jU(UU)
+          KQ: II.long(),
+          rQ: II.double(),
+          dQ: II.double(),
+          jQ: QR(II),
+          label: aI(II),
+          icon: CI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function pu(UU) {
+    function eR(II) {
       return {
-        type: YU(UU),
-        progressBar: DU(UU),
-        timedClick: uu(UU),
-        gravityBar: Fu(UU),
-        precisionBar: tu(UU),
-        rhythmClick: gu(UU)
+        type: PI(II),
+        progressBar: hI(II),
+        timedClick: RR(II),
+        gravityBar: sR(II),
+        precisionBar: WR(II),
+        rhythmClick: TR(II)
       }
     }
-    const nu = ["playerGone", "rateLimited"];
+    const gR = ["playerGone", "rateLimited"];
 
-    function Nu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
-        return nu[UU.index(2)]
-      }(UU)
+    function MR(II) {
+      return 0 === II.index(2) ? null : function(II) {
+        return gR[II.index(2)]
+      }(II)
     }
 
-    function du(UU) {
-      return UU.float()
+    function OR(II) {
+      return II.float()
     }
 
-    function Au(UU) {
-      return UU.xo(du)
+    function lR(II) {
+      return II.lA(OR)
     }
 
-    function ou(UU) {
-      return 0 === UU.index(2) ? null : Au(UU)
+    function AR(II) {
+      return 0 === II.index(2) ? null : lR(II)
     }
 
-    function Wu(UU) {
-      return 0 === UU.index(2) ? null : mU(UU)
+    function cR(II) {
+      return 0 === II.index(2) ? null : aI(II)
     }
 
-    function Ku(UU) {
-      return UU.long()
+    function zR(II) {
+      return II.long()
     }
 
-    function xu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
-        return UU.xo(Ku)
-      }(UU)
+    function JR(II) {
+      return 0 === II.index(2) ? null : function(II) {
+        return II.lA(zR)
+      }(II)
     }
 
-    function Lu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function qR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          Eg: UU.str(),
-          yg: UU.long()
+          FT: II.str(),
+          iT: II.long()
         }
-      }(UU)
+      }(II)
     }
 
-    function eu(UU) {
-      const uU = UU.index(3);
-      return 0 === uU ? null : 1 === uU ? UU.str() : ZU(UU)
+    function XR(II) {
+      const RI = II.index(3);
+      return 0 === RI ? null : 1 === RI ? II.str() : LI(II)
     }
 
-    function bu(UU) {
+    function wR(II) {
       return {
-        PU: UU.str(),
-        hU: UU.str(),
-        EU: UU.str()
+        pI: II.str(),
+        vI: II.str(),
+        KI: II.str()
       }
     }
 
-    function qu(UU) {
+    function ER(II) {
       return {
-        et: UU.str(),
-        bt: jU(UU),
-        Ct: jU(UU),
-        vt: fU(UU)
+        vW: II.str(),
+        KW: CI(II),
+        rW: CI(II),
+        dW: YI(II)
       }
     }
 
-    function Cu(UU) {
-      return UU.xo(qu)
+    function kR(II) {
+      return II.lA(ER)
     }
 
-    function vu(UU) {
+    function bR(II) {
       return {
-        uF: UU.str(),
-        x: UU.long(),
-        y: UU.long(),
-        z: UU.long()
+        Qs: II.str(),
+        x: II.long(),
+        y: II.long(),
+        z: II.long()
       }
     }
 
-    function iu(UU) {
-      return UU.xo(vu)
+    function xR(II) {
+      return II.lA(bR)
     }
 
-    function su(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function SR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          sF: UU.float(),
-          GF: UU.long(),
-          PF: UU.long()
+          rs: II.float(),
+          ds: II.long(),
+          Zs: II.long()
         }
-      }(UU)
+      }(II)
     }
 
-    function Gu(UU) {
+    function HR(II) {
       return {
-        blockName: UU.str(),
-        xF: UU.bool(),
-        LF: UU.bool(),
-        eF: UU.bool(),
-        bF: UU.float(),
-        qF: UU.float(),
-        CF: UU.long(),
-        vF: su(UU)
+        blockName: II.str(),
+        ks: II.bool(),
+        bs: II.bool(),
+        xs: II.bool(),
+        Ss: II.float(),
+        Hs: II.float(),
+        ps: II.long(),
+        vs: SR(II)
       }
     }
 
-    function Pu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
-        return UU.xo(Gu)
-      }(UU)
+    function pR(II) {
+      return 0 === II.index(2) ? null : function(II) {
+        return II.lA(HR)
+      }(II)
     }
 
-    function hu(UU) {
+    function vR(II) {
       return {
-        oF: UU.str(),
-        WF: Pu(UU)
+        Xs: II.str(),
+        ws: pR(II)
       }
     }
 
-    function Eu(UU) {
+    function KR(II) {
       return {
-        blockName: UU.str(),
-        frequency: UU.float()
+        blockName: II.str(),
+        frequency: II.float()
       }
     }
 
-    function yu(UU) {
-      return UU.xo(Eu)
+    function rR(II) {
+      return II.lA(KR)
     }
 
-    function cu(UU) {
+    function dR(II) {
       return {
-        yF: UU.str(),
-        cF: UU.str(),
-        frequency: UU.float(),
-        zF: yu(UU)
+        Fs: II.str(),
+        Vs: II.str(),
+        frequency: II.float(),
+        Ds: rR(II)
       }
     }
 
-    function zu(UU) {
-      return UU.xo(cu)
+    function jR(II) {
+      return II.lA(dR)
     }
 
-    function Ju(UU) {
+    function nR(II) {
       return {
-        blockName: UU.str(),
-        radius: UU.long(),
-        jF: UU.long(),
-        gF: UU.long(),
-        pF: UU.long(),
-        QF: UU.float()
+        blockName: II.str(),
+        radius: II.long(),
+        Gs: II.long(),
+        Ms: II.long(),
+        Os: II.long(),
+        Ns: II.float()
       }
     }
 
-    function Su(UU) {
-      return UU.xo(Ju)
+    function ZR(II) {
+      return II.lA(nR)
     }
 
-    function Zu(UU) {
+    function LR(II) {
       return {
-        gF: UU.long(),
-        pF: UU.long(),
-        nF: UU.long(),
-        NF: UU.bool(),
-        dF: hu(UU),
-        hF: zu(UU),
-        SF: Su(UU)
+        Ms: II.long(),
+        Os: II.long(),
+        ls: II.long(),
+        cs: II.bool(),
+        zs: vR(II),
+        Ls: jR(II),
+        Ys: ZR(II)
       }
     }
 
-    function ju(UU) {
-      return UU.xo(Zu)
+    function CR(II) {
+      return II.lA(LR)
     }
 
-    function Qu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function FR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          name: UU.str(),
-          BF: jU(UU)
+          name: II.str(),
+          hs: CI(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function ru(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function iR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          terrain: Qu(UU),
-          MF: Su(UU)
+          terrain: FR(II),
+          IW: ZR(II)
         }
-      }(UU)
+      }(II)
     }
 
-    function Iu(UU) {
-      return 0 === UU.index(2) ? null : function(UU) {
+    function mR(II) {
+      return 0 === II.index(2) ? null : function(II) {
         return {
-          layers: ju(UU),
-          rF: ru(UU)
+          layers: CR(II),
+          os: iR(II)
         }
-      }(UU)
+      }(II)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

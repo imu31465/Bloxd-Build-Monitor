@@ -1,134 +1,134 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  10745: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      f: () => gU
+  10752: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => eI,
+      g: () => TI
     });
-    var tU = FU(2383);
-    const aU = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      gU = UU => "string" === typeof UU.icon && "" !== UU.icon && "string" === typeof UU.keycode && aU.test(UU.keycode),
-      pU = UU => "Space" === UU ? "_" : tU.j[UU]
+    var WI = sI(2432);
+    const QI = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      TI = II => "string" === typeof II.icon && "" !== II.icon && "string" === typeof II.keycode && QI.test(II.keycode),
+      eI = II => "Space" === II ? "_" : WI.i[II]
   },
-  39814: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      e: () => gU
+  39618: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => QI,
+      f: () => TI
     });
-    let tU = !1;
+    let WI = !1;
 
-    function aU() {
-      return tU
+    function QI() {
+      return WI
     }
 
-    function gU(UU) {
-      return tU !== UU && (tU = UU, !0)
+    function TI(II) {
+      return WI !== II && (WI = II, !0)
     }
   },
-  43320: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => tU
+  43161: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI
     });
-    class tU {
-      constructor(UU) {
-        this.events = UU, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class WI {
+      constructor(II) {
+        this.events = II, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(UU, uU) {
-        if (null === UU) return this.recent.length = 0, void this.endEpisode(uU);
-        if (this.sampleSum += UU, this.sampleCount++, this.recent.push(UU), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, UU), this.episode.sum += UU, this.episode.count++), this.recent.length < 5) return;
-        const FU = function(UU) {
-          let uU = 0;
-          for (const FU of UU) uU += FU;
-          return uU / UU.length
+      addSample(II, RI) {
+        if (null === II) return this.recent.length = 0, void this.endEpisode(RI);
+        if (this.sampleSum += II, this.sampleCount++, this.recent.push(II), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, II), this.episode.sum += II, this.episode.count++), this.recent.length < 5) return;
+        const sI = function(II) {
+          let RI = 0;
+          for (const sI of II) RI += sI;
+          return RI / II.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? FU : Math.min(this.minWindowAvg, FU), null === this.episode && FU < 20 ? (this.episode = {
-          startedAtMs: uU - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? sI : Math.min(this.minWindowAvg, sI), null === this.episode && sI < 20 ? (this.episode = {
+          startedAtMs: RI - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * FU,
+          sum: 5 * sI,
           count: 5
-        }, this.events.onEpisodeStarted(FU)) : null !== this.episode && FU >= 25 && this.endEpisode(uU)
+        }, this.events.onEpisodeStarted(sI)) : null !== this.episode && sI >= 25 && this.endEpisode(RI)
       }
-      endEpisode(UU) {
+      endEpisode(II) {
         if (null === this.episode) return;
         const {
-          startedAtMs: uU,
-          minFps: FU,
-          sum: tU,
-          count: aU
+          startedAtMs: RI,
+          minFps: sI,
+          sum: WI,
+          count: QI
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: uU,
-          durationMs: UU - uU,
-          minFps: gU(FU),
-          avgFps: gU(tU / aU)
+          startedAtMs: RI,
+          durationMs: II - RI,
+          minFps: TI(sI),
+          avgFps: TI(WI / QI)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: aU(this.minWindowAvg),
-          fps_avg_bucket: aU(this.sampleSum / this.sampleCount)
+          fps_min_bucket: QI(this.minWindowAvg),
+          fps_avg_bucket: QI(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function aU(UU) {
-      return UU < 15 ? "<15" : UU < 30 ? "15-30" : UU < 50 ? "30-50" : "50+"
+    function QI(II) {
+      return II < 15 ? "<15" : II < 30 ? "15-30" : II < 50 ? "30-50" : "50+"
     }
 
-    function gU(UU) {
-      return Math.round(10 * UU) / 10
+    function TI(II) {
+      return Math.round(10 * II) / 10
     }
   },
-  43309: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU
+  43146: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => QI
     });
-    var tU = FU(1589);
+    var WI = sI(1619);
 
-    function aU(UU) {
-      if ("error" === UU.type) {
+    function QI(II) {
+      if ("error" === II.type) {
         const {
-          error: uU,
-          filename: FU
-        } = UU;
-        return uU instanceof Error && (FU.startsWith(window.location.origin) || FU.startsWith("wasm://"))
+          error: RI,
+          filename: sI
+        } = II;
+        return RI instanceof Error && (sI.startsWith(window.location.origin) || sI.startsWith("wasm://"))
       }
-      const uU = UU.reason;
-      if (uU instanceof Error) {
-        var FU;
-        const UU = `${uU.name}: ${uU.message}`;
-        return !(0, tU.m)(null !== (FU = uU.stack) && void 0 !== FU ? FU : "") && !(0, tU.i)(UU) && !(0, tU.k)(UU)
+      const RI = II.reason;
+      if (RI instanceof Error) {
+        var sI;
+        const II = `${RI.name}: ${RI.message}`;
+        return !(0, WI.l)(null !== (sI = RI.stack) && void 0 !== sI ? sI : "") && !(0, WI.h)(II) && !(0, WI.i)(II)
       }
-      return "string" === typeof uU && !(0, tU.i)(uU)
+      return "string" === typeof RI && !(0, WI.h)(RI)
     }
   },
-  43312: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => EU
+  43153: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => KI
     });
-    var tU = FU(22),
-      aU = FU(2430),
-      gU = FU(39814),
-      pU = FU(25),
-      nU = FU(1999),
-      NU = FU(43042),
-      dU = FU(10745),
-      AU = FU(2155),
-      oU = FU(2371),
-      WU = FU(34),
-      KU = FU(43258),
-      xU = FU(2376),
-      LU = FU(8195);
-    const eU = [...Object.values(xU.l).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      bU = [
+    var WI = sI(30),
+      QI = sI(2473),
+      TI = sI(39618),
+      eI = sI(35),
+      gI = sI(2068),
+      MI = sI(42879),
+      OI = sI(10752),
+      lI = sI(2200),
+      AI = sI(2421),
+      cI = sI(43),
+      zI = sI(43102),
+      JI = sI(2423),
+      qI = sI(8278);
+    const XI = [...Object.values(JI.k).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      wI = [
         [1, "Mouse1"],
         [4, "Mouse2"],
         [2, "Mouse3"],
         [8, "Mouse4"],
         [16, "Mouse5"]
       ],
-      qU = {
+      EI = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -140,25 +140,25 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    class CU {
-      constructor(UU) {
-        this.source = UU, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.ld = new Uint8Array(LU.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, UU.onBindingsChanged((() => {
+    class kI {
+      constructor(II) {
+        this.source = II, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.GO = new Uint8Array(qI.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, II.onBindingsChanged((() => {
           this.keyTable = null
         }))
       }
-      onKey(UU) {
-        return iU(this.keyListeners, UU)
+      onKey(II) {
+        return xI(this.keyListeners, II)
       }
-      onUnboundKey(UU) {
-        return this.onKey(((uU, FU, tU, aU, gU, pU) => {
-          FU && aU && !tU && UU(uU, pU)
+      onUnboundKey(II) {
+        return this.onKey(((RI, sI, WI, QI, TI, eI) => {
+          sI && QI && !WI && II(RI, eI)
         }))
       }
-      onActions(UU) {
-        return iU(this.actionsListeners, UU)
+      onActions(II) {
+        return xI(this.actionsListeners, II)
       }
-      onPointerLock(UU) {
-        return iU(this.pointerLockListeners, UU)
+      onPointerLock(II) {
+        return xI(this.pointerLockListeners, II)
       }
       getActionBits() {
         return this.actionBits
@@ -166,231 +166,231 @@ export const modules = {
       isPointerLocked() {
         return this.pointerLocked
       }
-      listen(UU, uU) {
-        this.typing = this.source.isTyping(uU.activeElement), this.pointerLocked = null !== uU.pointerLockElement;
-        const FU = {
+      listen(II, RI) {
+        this.typing = this.source.isTyping(RI.activeElement), this.pointerLocked = null !== RI.pointerLockElement;
+        const sI = {
           capture: !0,
           passive: !0
         };
-        UU.addEventListener("keydown", (UU => {
-          this.setTyping(this.source.isTyping(vU(UU))), UU.isComposing || this.typing || this.keyDown(UU.code, UU.altKey || UU.ctrlKey || UU.metaKey)
-        }), FU), UU.addEventListener("keyup", (UU => {
-          this.typing || ("MetaLeft" === UU.code || "MetaRight" === UU.code ? this.releaseAll() : this.keyUp((0, LU.g)(UU.code)))
-        }), FU);
-        const tU = UU => {
-          "mouse" === UU.pointerType && UU.isTrusted && this.setMouseButtons(UU.buttons, UU.altKey || UU.ctrlKey || UU.metaKey)
+        II.addEventListener("keydown", (II => {
+          this.setTyping(this.source.isTyping(bI(II))), II.isComposing || this.typing || this.keyDown(II.code, II.altKey || II.ctrlKey || II.metaKey)
+        }), sI), II.addEventListener("keyup", (II => {
+          this.typing || ("MetaLeft" === II.code || "MetaRight" === II.code ? this.releaseAll() : this.keyUp((0, qI.g)(II.code)))
+        }), sI);
+        const WI = II => {
+          "mouse" === II.pointerType && II.isTrusted && this.setMouseButtons(II.buttons, II.altKey || II.ctrlKey || II.metaKey)
         };
-        UU.addEventListener("pointerdown", tU, FU), UU.addEventListener("pointermove", tU, FU), UU.addEventListener("pointerup", tU, FU), UU.addEventListener("focusin", (UU => {
-          this.setTyping(this.source.isTyping(vU(UU)))
-        }), FU), UU.addEventListener("focusout", (UU => {
-          this.setTyping(this.source.isTyping(UU.relatedTarget))
-        }), FU), UU.addEventListener("blur", (uU => {
-          uU.target === UU && this.releaseAll()
-        }), FU), uU.addEventListener("visibilitychange", (() => {
-          uU.hidden && this.releaseAll()
-        })), uU.addEventListener("pointerlockchange", (() => {
-          const UU = null !== uU.pointerLockElement;
-          if (UU !== this.pointerLocked) {
-            this.pointerLocked = UU;
-            const uU = this.source.now();
-            for (const FU of this.pointerLockListeners) FU(UU, uU)
+        II.addEventListener("pointerdown", WI, sI), II.addEventListener("pointermove", WI, sI), II.addEventListener("pointerup", WI, sI), II.addEventListener("focusin", (II => {
+          this.setTyping(this.source.isTyping(bI(II)))
+        }), sI), II.addEventListener("focusout", (II => {
+          this.setTyping(this.source.isTyping(II.relatedTarget))
+        }), sI), II.addEventListener("blur", (RI => {
+          RI.target === II && this.releaseAll()
+        }), sI), RI.addEventListener("visibilitychange", (() => {
+          RI.hidden && this.releaseAll()
+        })), RI.addEventListener("pointerlockchange", (() => {
+          const II = null !== RI.pointerLockElement;
+          if (II !== this.pointerLocked) {
+            this.pointerLocked = II;
+            const RI = this.source.now();
+            for (const sI of this.pointerLockListeners) sI(II, RI)
           }
         }))
       }
-      keyDown(UU, uU) {
-        const FU = (0, LU.g)(UU);
-        if (0 !== this.ld[FU]) return;
-        const tU = this.source.isInPlay(),
-          aU = tU ? this.getKeyTable() : null,
-          gU = null === aU || uU || 1 === aU.bound[FU],
-          pU = null !== aU && 0 !== aU.actionBits[FU];
-        this.ld[FU] = 1 + (gU ? 1 : 0) + (tU ? 2 : 0) + (pU ? 4 : 0), this.heldCount++, this.emit(FU, !0, gU, tU, pU), pU && this.updateActionBits()
+      keyDown(II, RI) {
+        const sI = (0, qI.g)(II);
+        if (0 !== this.GO[sI]) return;
+        const WI = this.source.isInPlay(),
+          QI = WI ? this.getKeyTable() : null,
+          TI = null === QI || RI || 1 === QI.bound[sI],
+          eI = null !== QI && 0 !== QI.actionBits[sI];
+        this.GO[sI] = 1 + (TI ? 1 : 0) + (WI ? 2 : 0) + (eI ? 4 : 0), this.heldCount++, this.emit(sI, !0, TI, WI, eI), eI && this.updateActionBits()
       }
-      keyUp(UU) {
-        this.release(UU) && this.updateActionBits()
+      keyUp(II) {
+        this.release(II) && this.updateActionBits()
       }
-      setMouseButtons(UU, uU) {
-        const FU = UU ^ this.mouseButtons;
-        if (0 !== FU) {
-          this.mouseButtons = UU;
-          for (const [tU, aU] of bU) 0 !== (FU & tU) && (0 === (UU & tU) ? this.keyUp((0, LU.g)(aU)) : !this.typing && this.source.isInPlay() && this.keyDown(aU, uU))
+      setMouseButtons(II, RI) {
+        const sI = II ^ this.mouseButtons;
+        if (0 !== sI) {
+          this.mouseButtons = II;
+          for (const [WI, QI] of wI) 0 !== (sI & WI) && (0 === (II & WI) ? this.keyUp((0, qI.g)(QI)) : !this.typing && this.source.isInPlay() && this.keyDown(QI, RI))
         }
       }
       releaseAll() {
-        let UU = !1;
-        for (let uU = 0; this.heldCount > 0 && uU < this.ld.length; uU++) UU = this.release(uU) || UU;
-        this.mouseButtons = 0, UU && this.updateActionBits()
+        let II = !1;
+        for (let RI = 0; this.heldCount > 0 && RI < this.GO.length; RI++) II = this.release(RI) || II;
+        this.mouseButtons = 0, II && this.updateActionBits()
       }
-      release(UU) {
-        const uU = this.ld[UU];
-        if (0 === uU) return !1;
-        this.ld[UU] = 0, this.heldCount--;
-        const FU = 0 !== (uU - 1 & 2);
-        return this.emit(UU, !1, 0 !== (uU - 1 & 1), FU, 0 !== (uU - 1 & 4)), FU
+      release(II) {
+        const RI = this.GO[II];
+        if (0 === RI) return !1;
+        this.GO[II] = 0, this.heldCount--;
+        const sI = 0 !== (RI - 1 & 2);
+        return this.emit(II, !1, 0 !== (RI - 1 & 1), sI, 0 !== (RI - 1 & 4)), sI
       }
       updateActionBits() {
-        let UU = 0;
+        let II = 0;
         if (this.heldCount > 0) {
-          const uU = this.getKeyTable().actionBits;
-          for (let FU = 0; FU < this.ld.length; FU++) {
-            const tU = this.ld[FU];
-            0 !== tU && 0 !== (tU - 1 & 2) && (UU |= uU[FU])
+          const RI = this.getKeyTable().actionBits;
+          for (let sI = 0; sI < this.GO.length; sI++) {
+            const WI = this.GO[sI];
+            0 !== WI && 0 !== (WI - 1 & 2) && (II |= RI[sI])
           }
         }
-        if (UU === this.actionBits) return;
-        this.actionBits = UU;
-        const uU = this.source.now();
-        for (const FU of this.actionsListeners) FU(UU, uU)
+        if (II === this.actionBits) return;
+        this.actionBits = II;
+        const RI = this.source.now();
+        for (const sI of this.actionsListeners) sI(II, RI)
       }
       getKeyTable() {
-        return this.keyTable ??= function(UU, uU) {
-          const FU = new Uint8Array(LU.d.length),
-            tU = new Uint16Array(LU.d.length);
-          FU[0] = 1;
-          for (const aU of eU) FU[(0, LU.g)(aU)] = 1;
-          for (const [aU, gU] of Object.entries(UU)) {
-            if (uU.has(aU)) continue;
-            const UU = qU[aU],
-              pU = void 0 === UU ? 0 : (0, LU.m)(UU);
-            for (const uU of gU) {
-              const UU = (0, LU.g)(uU);
-              FU[UU] = 1, 0 !== UU && (tU[UU] |= pU)
+        return this.keyTable ??= function(II, RI) {
+          const sI = new Uint8Array(qI.c.length),
+            WI = new Uint16Array(qI.c.length);
+          sI[0] = 1;
+          for (const QI of XI) sI[(0, qI.g)(QI)] = 1;
+          for (const [QI, TI] of Object.entries(II)) {
+            if (RI.has(QI)) continue;
+            const II = EI[QI],
+              eI = void 0 === II ? 0 : (0, qI.n)(II);
+            for (const RI of TI) {
+              const II = (0, qI.g)(RI);
+              sI[II] = 1, 0 !== II && (WI[II] |= eI)
             }
           }
           return {
-            bound: FU,
-            actionBits: tU
+            bound: sI,
+            actionBits: WI
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      setTyping(UU) {
-        UU && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = UU
+      setTyping(II) {
+        II && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = II
       }
-      emit(UU, uU, FU, tU, aU) {
-        const gU = LU.d[UU],
-          pU = this.source.now();
-        for (const nU of this.keyListeners) nU(gU, uU, FU, tU, aU, pU)
-      }
-    }
-
-    function vU(UU) {
-      var uU;
-      return null !== (uU = UU.composedPath()[0]) && void 0 !== uU ? uU : UU.target
-    }
-
-    function iU(UU, uU) {
-      return UU.push(uU), () => {
-        const FU = UU.indexOf(uU); - 1 !== FU && UU.splice(FU, 1)
+      emit(II, RI, sI, WI, QI) {
+        const TI = qI.c[II],
+          eI = this.source.now();
+        for (const gI of this.keyListeners) gI(TI, RI, sI, WI, QI, eI)
       }
     }
-    const sU = "replayInput",
-      GU = new Set([...oU.y, ...oU.f].filter((UU => "replayViewerOpen" !== UU && "toggleFreeCam" !== UU)));
-    let PU = null;
 
-    function hU() {
-      var UU;
-      return (null !== (UU = aU.d.get("customButtons")) && void 0 !== UU ? UU : []).filter(dU.f).map((UU => UU.keycode))
+    function bI(II) {
+      var RI;
+      return null !== (RI = II.composedPath()[0]) && void 0 !== RI ? RI : II.target
     }
 
-    function EU() {
-      return null === PU && "0" !== String(WU.g.getItem(sU)) && (PU = new CU({
-        isInPlay: () => "inGame" === tU.d.get("gameState") && !(0, nU.n)() && !(0, gU.b)(),
-        isTyping: AU.isTextEntry,
+    function xI(II, RI) {
+      return II.push(RI), () => {
+        const sI = II.indexOf(RI); - 1 !== sI && II.splice(sI, 1)
+      }
+    }
+    const SI = "replayInput",
+      HI = new Set([...AI.G, ...AI.l].filter((II => "replayViewerOpen" !== II && "toggleFreeCam" !== II)));
+    let pI = null;
+
+    function vI() {
+      var II;
+      return (null !== (II = QI.c.get("customButtons")) && void 0 !== II ? II : []).filter(OI.g).map((II => II.keycode))
+    }
+
+    function KI() {
+      return null === pI && "0" !== String(cI.j.getItem(SI)) && (pI = new kI({
+        isInPlay: () => "inGame" === WI.b.get("gameState") && !(0, gI.k)() && !(0, TI.d)(),
+        isTyping: lI.isTextEntry,
         getBindings: () => ({
-          ...oU.s,
-          customButtons: hU(),
-          pageKeys: (0, NU.g)()
+          ...AI.w,
+          customButtons: vI(),
+          pageKeys: (0, MI.g)()
         }),
-        ignoredActions: GU,
-        onBindingsChanged: UU => {
-          pU.h.subscribe("customBindingsChanged", UU), aU.d.subscribe("customButtons", UU), aU.d.subscribeReset(UU), (0, NU.i)(UU)
+        ignoredActions: HI,
+        onBindingsChanged: II => {
+          eI.m.subscribe("customBindingsChanged", II), QI.c.subscribe("customButtons", II), QI.c.subscribeReset(II), (0, MI.j)(II)
         },
-        now: KU.d
-      }), PU.listen(window, document)), PU
+        now: zI.d
+      }), pI.listen(window, document)), pI
     }
   },
-  43042: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      g: () => nU,
-      i: () => NU
+  42879: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => eI,
+      g: () => gI,
+      j: () => MI
     });
-    const tU = new Map,
-      aU = [];
+    const WI = new Map,
+      QI = [];
 
-    function gU() {
-      for (const UU of aU) UU()
+    function TI() {
+      for (const II of QI) II()
     }
 
-    function pU(UU) {
-      var uU;
-      return tU.set(UU, (null !== (uU = tU.get(UU)) && void 0 !== uU ? uU : 0) + 1), gU(), () => {
-        const uU = tU.get(UU) - 1;
-        0 === uU ? tU.delete(UU) : tU.set(UU, uU), gU()
+    function eI(II) {
+      var RI;
+      return WI.set(II, (null !== (RI = WI.get(II)) && void 0 !== RI ? RI : 0) + 1), TI(), () => {
+        const RI = WI.get(II) - 1;
+        0 === RI ? WI.delete(II) : WI.set(II, RI), TI()
       }
     }
 
-    function nU() {
-      return [...tU.keys()]
+    function gI() {
+      return [...WI.keys()]
     }
 
-    function NU(UU) {
-      aU.push(UU)
+    function MI(II) {
+      QI.push(II)
     }
   },
-  8186: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU,
-      f: () => gU,
-      h: () => aU,
-      i: () => pU,
-      j: () => NU,
-      l: () => nU
+  8260: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => WI,
+      d: () => TI,
+      h: () => QI,
+      i: () => eI,
+      m: () => MI,
+      q: () => gI
     });
-    const tU = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      aU = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      gU = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      pU = 3;
+    const WI = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      QI = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      TI = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      eI = 3;
 
-    function nU(UU) {
-      return void 0 === UU ? -1 : aU.indexOf(UU)
+    function gI(II) {
+      return void 0 === II ? -1 : QI.indexOf(II)
     }
 
-    function NU(UU, uU) {
-      return nU(uU) > nU(UU) ? uU : UU
+    function MI(II, RI) {
+      return gI(RI) > gI(II) ? RI : II
     }
   },
-  8195: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => tU,
-      g: () => gU,
-      j: () => nU,
-      m: () => dU
+  8278: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI,
+      g: () => TI,
+      j: () => gI,
+      n: () => OI
     });
-    const tU = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((UU => `Key${UU}`)), ...Array.from({
+    const WI = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((II => `Key${II}`)), ...Array.from({
         length: 10
-      }, ((UU, uU) => `Digit${uU}`)), ...Array.from({
+      }, ((II, RI) => `Digit${RI}`)), ...Array.from({
         length: 12
-      }, ((UU, uU) => `F${uU+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((II, RI) => `F${RI+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((UU, uU) => `Numpad${uU}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      aU = new Map(tU.map(((UU, uU) => [UU, uU])));
+      }, ((II, RI) => `Numpad${RI}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      QI = new Map(WI.map(((II, RI) => [II, RI])));
 
-    function gU(UU) {
-      var uU;
-      return null !== (uU = aU.get(UU)) && void 0 !== uU ? uU : 0
+    function TI(II) {
+      var RI;
+      return null !== (RI = QI.get(II)) && void 0 !== RI ? RI : 0
     }
-    const pU = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const eI = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function nU(UU) {
-      return /^Key[A-Z]$/.test(UU) ? "letter" : /^(Digit|Numpad)\d$/.test(UU) ? "digit" : pU.has(UU) ? "symbol" : null
+    function gI(II) {
+      return /^Key[A-Z]$/.test(II) ? "letter" : /^(Digit|Numpad)\d$/.test(II) ? "digit" : eI.has(II) ? "symbol" : null
     }
-    const NU = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const MI = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function dU(UU) {
-      return 1 << NU.indexOf(UU)
+    function OI(II) {
+      return 1 << MI.indexOf(II)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

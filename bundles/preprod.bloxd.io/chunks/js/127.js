@@ -1,506 +1,506 @@
 export const id = 127;
 export const ids = [127];
 export const modules = {
-  6513: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU
+  6546: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => cI
     });
-    var tU = FU(1331),
-      aU = FU.n(tU),
-      gU = FU(1712),
-      pU = FU(1811),
-      nU = FU(5548),
-      NU = FU(147),
-      dU = FU(4473),
-      AU = FU(5575),
-      oU = FU(1548);
+    var WI = sI(1368),
+      QI = sI.n(WI),
+      TI = sI(1747),
+      eI = sI(1845),
+      gI = sI(5471),
+      MI = sI(157),
+      OI = sI(4409),
+      lI = sI(5499),
+      AI = sI(1575);
 
-    function WU(UU) {
+    function cI(II) {
       let {
-        game: uU
-      } = UU;
-      const FU = (0, NU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        tU = (0, dU.f)(uU, FU),
-        WU = (0, nU.g)(tU),
-        KU = void 0 !== WU.blurhash;
-      return (0, oU.jsxs)("div", {
+        game: RI
+      } = II;
+      const sI = (0, MI.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        WI = (0, OI.h)(RI, sI),
+        cI = (0, gI.f)(WI),
+        zI = void 0 !== cI.blurhash;
+      return (0, AI.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [WU.isLoading && !KU && (0, oU.jsx)(pU.d, {
+        children: [cI.isLoading && !zI && (0, AI.jsx)(eI.b, {
           loaderType: "Secondary"
-        }), !WU.failed && (null !== WU.src || KU) && (0, oU.jsx)("div", {
-          className: aU()("SchematicImage", AU.f, {
-            SchematicImageFadeIn: WU.fadeIn && !KU
+        }), !cI.failed && (null !== cI.src || zI) && (0, AI.jsx)("div", {
+          className: QI()("SchematicImage", lI.f, {
+            SchematicImageFadeIn: cI.fadeIn && !zI
           }),
-          style: (0, AU.d)(WU),
-          children: (0, oU.jsx)(AU.c, {
-            image: WU
+          style: (0, lI.e)(cI),
+          children: (0, AI.jsx)(lI.d, {
+            image: cI
           })
-        }), WU.failed && (0, oU.jsx)("div", {
+        }), cI.failed && (0, AI.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, oU.jsx)(gU.c, {
+          children: (0, AI.jsx)(TI.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6650: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => eU
+  6687: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => XI
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(6583),
-      nU = FU(1811),
-      NU = FU(1424),
-      dU = FU(5147),
-      AU = FU(5307),
-      oU = FU(1712),
-      WU = FU(5154),
-      KU = FU(6653),
-      xU = FU(6655),
-      LU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(6615),
+      gI = sI(1845),
+      MI = sI(1468),
+      OI = sI(5114),
+      lI = sI(5229),
+      AI = sI(1747),
+      cI = sI(5116),
+      zI = sI(6691),
+      JI = sI(6698),
+      qI = sI(1575);
 
-    function eU(UU) {
+    function XI(II) {
       let {
-        folderName: uU,
-        onTexturePackUpdated: aU,
-        disabled: eU = !1,
-        maxFileSizeMb: bU,
-        packOwner: qU
-      } = UU;
+        folderName: RI,
+        onTexturePackUpdated: QI,
+        disabled: XI = !1,
+        maxFileSizeMb: wI,
+        packOwner: EI
+      } = II;
       const {
-        t: CU
-      } = (0, NU.C)(), [vU, iU] = (0, tU.useState)(!1), [sU, GU] = (0, tU.useState)(null), [PU, hU] = (0, tU.useState)(null), EU = (0, tU.useRef)(null);
-      async function yU(UU) {
-        iU(!0);
+        t: kI
+      } = (0, MI.H)(), [bI, xI] = (0, WI.useState)(!1), [SI, HI] = (0, WI.useState)(null), [pI, vI] = (0, WI.useState)(null), KI = (0, WI.useRef)(null);
+      async function rI(II) {
+        xI(!0);
         try {
-          const uU = await (0, dU.p)(UU);
-          if ("customGame" === qU && (0, AU.j)(uU)) return void GU(CU(AU.d));
-          if (void 0 !== bU) {
-            const UU = JSON.stringify(uU).length / 1048576;
-            if (UU > bU) return void GU(CU("customTexturePack:packTooBig", {
-              size: UU.toFixed(1),
-              max: bU
+          const RI = await (0, OI.n)(II);
+          if ("customGame" === EI && (0, lI.l)(RI)) return void HI(kI(lI.d));
+          if (void 0 !== wI) {
+            const II = JSON.stringify(RI).length / 1048576;
+            if (II > wI) return void HI(kI("customTexturePack:packTooBig", {
+              size: II.toFixed(1),
+              max: wI
             }))
           }
-          GU(null), hU(null), aU(uU), EU.current = uU,
-            function(UU, uU) {
-              const tU = UU.modelOverrides;
-              tU && Promise.all([FU.e(258), FU.e(257)]).then((() => FU(36964))).then((FU => {
+          HI(null), vI(null), QI(RI), KI.current = RI,
+            function(II, RI) {
+              const WI = II.modelOverrides;
+              WI && Promise.all([sI.e(258), sI.e(257)]).then((() => sI(36809))).then((sI => {
                 let {
-                  packDisplayName: aU,
-                  refusedPackModels: gU,
-                  packModelSummary: pU
-                } = FU;
-                const nU = aU(UU.metaData);
-                uU(pU(nU, gU(nU, tU, !1)))
-              })).catch((UU => {
-                console.error("Checking the texture pack's models failed:", UU)
+                  packDisplayName: QI,
+                  refusedPackModels: TI,
+                  packModelSummary: eI
+                } = sI;
+                const gI = QI(II.metaData);
+                RI(eI(gI, TI(gI, WI, !1)))
+              })).catch((II => {
+                console.error("Checking the texture pack's models failed:", II)
               }))
-            }(uU, (UU => {
-              EU.current === uU && hU(UU)
+            }(RI, (II => {
+              KI.current === RI && vI(II)
             }))
-        } catch (uU) {
-          if (uU instanceof WU.d) {
-            const UU = "customTexturePack:invalidPack" !== uU.translationKey || (0, xU.g)() ? uU.translationKey : "customTexturePack:invalidPackZip";
-            GU((0, KU.j)(CU, UU, uU.params))
-          } else console.error("Couldn't read the texture pack", uU), GU(CU("customTexturePack:errorTitle"))
+        } catch (RI) {
+          if (RI instanceof cI.e) {
+            const II = "customTexturePack:invalidPack" !== RI.translationKey || (0, JI.i)() ? RI.translationKey : "customTexturePack:invalidPackZip";
+            HI((0, zI.l)(kI, II, RI.params))
+          } else console.error("Couldn't read the texture pack", RI), HI(kI("customTexturePack:errorTitle"))
         } finally {
-          iU(!1)
+          xI(!1)
         }
       }
       const {
-        getRootProps: cU,
-        getInputProps: zU,
-        isDragActive: JU,
-        open: SU
-      } = (0, pU.e)({
-        onDrop: yU,
+        getRootProps: dI,
+        getInputProps: jI,
+        isDragActive: nI,
+        open: ZI
+      } = (0, eI.d)({
+        onDrop: rI,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: eU
+        disabled: XI
       });
-      return (0, LU.jsxs)("div", {
+      return (0, qI.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, LU.jsxs)("div", {
+        children: [(0, qI.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [CU("settingsMenu:customTextureWarning"), ".", (0, LU.jsx)("br", {}), CU("settingsMenu:viewDocumentation"), ":", " ", (0, LU.jsx)("a", {
+          children: [kI("settingsMenu:customTextureWarning"), ".", (0, qI.jsx)("br", {}), kI("settingsMenu:viewDocumentation"), ":", " ", (0, qI.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), sU && (0, LU.jsxs)("div", {
+        }), SI && (0, qI.jsxs)("div", {
           className: "CustomTextureError",
-          children: [CU("general:error"), ": ", sU]
-        }), PU && (0, LU.jsx)("div", {
+          children: [kI("general:error"), ": ", SI]
+        }), pI && (0, qI.jsx)("div", {
           className: "CustomTextureError",
-          children: PU
-        }), (0, LU.jsxs)("div", {
-          ...cU({
-            className: gU()("CustomTextureFolderUpload", {
-              ActiveDrag: JU,
-              Disabled: eU
+          children: pI
+        }), (0, qI.jsxs)("div", {
+          ...dI({
+            className: TI()("CustomTextureFolderUpload", {
+              ActiveDrag: nI,
+              Disabled: XI
             })
           }),
-          children: [(0, LU.jsx)("input", {
-            ...zU({
+          children: [(0, qI.jsx)("input", {
+            ...jI({
               webkitdirectory: "true"
             })
-          }), vU && (0, LU.jsx)("div", {
+          }), bI && (0, qI.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, LU.jsx)(nU.d, {})
-          }), !vU && !JU && uU && (0, LU.jsxs)(LU.Fragment, {
-            children: [(0, LU.jsx)("div", {
+            children: (0, qI.jsx)(gI.b, {})
+          }), !bI && !nI && RI && (0, qI.jsxs)(qI.Fragment, {
+            children: [(0, qI.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, LU.jsx)(oU.c, {
+              children: (0, qI.jsx)(AI.b, {
                 name: "folder-image"
               })
-            }), (0, LU.jsx)("div", {
+            }), (0, qI.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: uU
+              children: RI
             })]
-          }), !vU && (JU || !uU) && (0, LU.jsxs)(LU.Fragment, {
-            children: [(0, LU.jsx)("div", {
+          }), !bI && (nI || !RI) && (0, qI.jsxs)(qI.Fragment, {
+            children: [(0, qI.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, LU.jsx)(oU.c, {
+              children: (0, qI.jsx)(AI.b, {
                 name: "up-from-bracket"
               })
-            }), (0, LU.jsx)("div", {
+            }), (0, qI.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: CU((0, xU.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: kI((0, JI.i)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !vU && (0, LU.jsx)(xU.e, {
-            disabled: eU,
-            openFolderPicker: SU,
-            onFiles: UU => {
-              yU(UU)
+          }), !bI && (0, qI.jsx)(JI.e, {
+            disabled: XI,
+            openFolderPicker: ZI,
+            onFiles: II => {
+              rI(II)
             }
           })]
         })]
       })
     }
   },
-  6655: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => AU,
-      g: () => dU
+  6698: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => lI,
+      i: () => OI
     });
-    var tU = FU(55),
-      aU = FU(1796),
-      gU = FU(1424),
-      pU = FU(101),
-      nU = FU(5112),
-      NU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1829),
+      TI = sI(1468),
+      eI = sI(117),
+      gI = sI(5075),
+      MI = sI(1575);
 
-    function dU() {
-      return !(0, pU.isMobile)()
+    function OI() {
+      return !(0, eI.isMobile)()
     }
 
-    function AU(UU) {
+    function lI(II) {
       let {
-        disabled: uU,
-        openFolderPicker: FU,
-        onFiles: pU
-      } = UU;
+        disabled: RI,
+        openFolderPicker: sI,
+        onFiles: eI
+      } = II;
       const {
-        t: AU
-      } = (0, gU.C)(), oU = (0, tU.useRef)(null);
-      return (0, NU.jsxs)("div", {
+        t: lI
+      } = (0, TI.H)(), AI = (0, WI.useRef)(null);
+      return (0, MI.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, NU.jsx)("input", {
-          ref: oU,
+        children: [(0, MI.jsx)("input", {
+          ref: AI,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(UU) {
-            const uU = Array.from(UU.target.files);
-            UU.target.value = "", pU(uU)
+          onChange: function(II) {
+            const RI = Array.from(II.target.files);
+            II.target.value = "", eI(RI)
           }
-        }), dU() && (0, NU.jsx)(aU.f, {
-          disabled: uU,
-          onClick: FU,
-          children: AU("general:chooseFolder")
-        }), (0, NU.jsx)(aU.f, {
-          disabled: uU,
+        }), OI() && (0, MI.jsx)(QI.g, {
+          disabled: RI,
+          onClick: sI,
+          children: lI("general:chooseFolder")
+        }), (0, MI.jsx)(QI.g, {
+          disabled: RI,
           onClick: () => {
-            (0, nU.d)(oU.current)
+            (0, gI.g)(AI.current)
           },
-          children: AU("general:chooseZip")
+          children: lI("general:chooseZip")
         })]
       })
     }
   },
-  6617: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => xU,
-      d: () => vU,
-      g: () => LU,
-      k: () => CU
+  6658: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => JI,
+      g: () => bI,
+      j: () => qI,
+      m: () => kI
     });
-    var tU = FU(55),
-      aU = FU(6621),
-      gU = FU(5834),
-      pU = FU(1679),
-      nU = FU(4961),
-      NU = FU(1331),
-      dU = FU.n(NU),
-      AU = FU(1667),
-      oU = FU(2155),
-      WU = FU(6641),
-      KU = FU(1548);
+    var WI = sI(73),
+      QI = sI(6661),
+      TI = sI(5778),
+      eI = sI(1714),
+      gI = sI(4885),
+      MI = sI(1368),
+      OI = sI.n(MI),
+      lI = sI(1703),
+      AI = sI(2200),
+      cI = sI(6678),
+      zI = sI(1575);
 
-    function xU(UU) {
+    function JI(II) {
       let {
-        label: uU,
-        onClick: FU,
-        checked: tU,
-        circleInfoText: aU,
-        className: nU,
-        disabled: NU,
-        note: AU
-      } = UU;
-      return (0, KU.jsxs)("div", {
-        "aria-disabled": NU || void 0,
+        label: RI,
+        onClick: sI,
+        checked: WI,
+        circleInfoText: QI,
+        className: gI,
+        disabled: MI,
+        note: lI
+      } = II;
+      return (0, zI.jsxs)("div", {
+        "aria-disabled": MI || void 0,
         "data-pad-focusable": !0,
-        className: dU()("SettingBox CheckboxContainer", {
-          [nU]: nU,
-          SettingBoxDisabled: NU
+        className: OI()("SettingBox CheckboxContainer", {
+          [gI]: gI,
+          SettingBoxDisabled: MI
         }),
         onClick: () => {
-          NU || FU(!tU)
+          MI || sI(!WI)
         },
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, zI.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, KU.jsx)("label", {
+          children: [(0, zI.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, KU.jsx)(gU.d, {
+            children: (0, zI.jsx)(TI.b, {
               className: "SettingsCheckbox",
-              checked: tU,
-              disabled: NU,
+              checked: WI,
+              disabled: MI,
               onChange: () => {}
             })
-          }), (0, KU.jsxs)("div", {
+          }), (0, zI.jsxs)("div", {
             className: "CheckboxText",
-            children: [uU, aU && (0, KU.jsx)("span", {
-              onClick: UU => UU.stopPropagation(),
-              children: (0, KU.jsx)(pU.b, {
+            children: [RI, QI && (0, zI.jsx)("span", {
+              onClick: II => II.stopPropagation(),
+              children: (0, zI.jsx)(eI.d, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: aU
+                hoverInfo: QI
               })
             })]
           })]
-        }), AU && (0, KU.jsx)("div", {
+        }), lI && (0, zI.jsx)("div", {
           className: "SettingNote",
-          children: AU
+          children: lI
         })]
       })
     }
 
-    function LU(UU) {
+    function qI(II) {
       let {
-        name: uU,
-        onChange: FU,
-        min: aU,
-        max: gU,
-        step: nU,
-        initValue: NU,
-        circleInfoText: AU,
-        format: oU,
-        className: WU,
-        padStep: xU,
-        disabled: LU = !1,
-        selectableMax: eU,
-        cappedNote: bU,
-        note: CU,
-        onChangeComplete: vU,
-        labelAction: iU
-      } = UU;
-      const [sU, GU] = (0, tU.useState)(NU), PU = (0, tU.useRef)(NU);
-      (0, tU.useEffect)((() => {
-        PU.current = NU, GU(NU)
-      }), [NU]);
-      const hU = void 0 !== eU && eU < gU,
-        EU = hU ? {
-          "--slider-selectable": (eU - aU) / (gU - aU)
+        name: RI,
+        onChange: sI,
+        min: QI,
+        max: TI,
+        step: gI,
+        initValue: MI,
+        circleInfoText: lI,
+        format: AI,
+        className: cI,
+        padStep: JI,
+        disabled: qI = !1,
+        selectableMax: XI,
+        cappedNote: wI,
+        note: kI,
+        onChangeComplete: bI,
+        labelAction: xI
+      } = II;
+      const [SI, HI] = (0, WI.useState)(MI), pI = (0, WI.useRef)(MI);
+      (0, WI.useEffect)((() => {
+        pI.current = MI, HI(MI)
+      }), [MI]);
+      const vI = void 0 !== XI && XI < TI,
+        KI = vI ? {
+          "--slider-selectable": (XI - QI) / (TI - QI)
         } : void 0,
-        yU = hU && bU ? bU : CU,
-        cU = (0, KU.jsxs)("div", {
+        rI = vI && wI ? wI : kI,
+        dI = (0, zI.jsxs)("div", {
           className: "SliderText",
-          children: [`${uU}: ${oU?oU(sU):sU}`, AU && (0, KU.jsx)(pU.b, {
+          children: [`${RI}: ${AI?AI(SI):SI}`, lI && (0, zI.jsx)(eI.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: AU
+            hoverInfo: lI
           })]
         });
-      return (0, KU.jsxs)("div", {
-        className: dU()("SettingBox SettingsSliderDiv", {
-          [WU]: WU,
-          SettingBoxDisabled: LU,
-          SliderCapped: hU
+      return (0, zI.jsxs)("div", {
+        className: OI()("SettingBox SettingsSliderDiv", {
+          [cI]: cI,
+          SettingBoxDisabled: qI,
+          SliderCapped: vI
         }),
-        style: EU,
-        children: [void 0 === iU && cU, void 0 !== iU && (0, KU.jsxs)("div", {
+        style: KI,
+        children: [void 0 === xI && dI, void 0 !== xI && (0, zI.jsxs)("div", {
           className: "SliderHeader",
-          children: [cU, iU]
-        }), (0, KU.jsx)("div", {
+          children: [dI, xI]
+        }), (0, zI.jsx)("div", {
           className: "SliderDiv",
-          children: (0, KU.jsx)(qU, {
-            value: sU,
-            min: aU,
-            max: gU,
-            step: nU,
-            onChange: UU => {
-              if (hU && UU >= eU && sU === eU) return;
-              const uU = hU ? Math.min(UU, eU) : UU;
-              PU.current = uU, GU(uU), FU(uU)
+          children: (0, zI.jsx)(EI, {
+            value: SI,
+            min: QI,
+            max: TI,
+            step: gI,
+            onChange: II => {
+              if (vI && II >= XI && SI === XI) return;
+              const RI = vI ? Math.min(II, XI) : II;
+              pI.current = RI, HI(RI), sI(RI)
             },
-            onChangeComplete: vU && (() => {
-              vU(PU.current)
+            onChangeComplete: bI && (() => {
+              bI(pI.current)
             }),
-            format: oU,
-            padStep: xU,
-            disabled: LU
+            format: AI,
+            padStep: JI,
+            disabled: qI
           })
-        }), yU && (0, KU.jsx)("div", {
+        }), rI && (0, zI.jsx)("div", {
           className: "SettingNote",
-          children: yU
+          children: rI
         })]
       })
     }
-    const eU = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const XI = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function bU(UU) {
-      var uU;
-      return (null !== (uU = String(UU).split(".")[1]) && void 0 !== uU ? uU : "").length
+    function wI(II) {
+      var RI;
+      return (null !== (RI = String(II).split(".")[1]) && void 0 !== RI ? RI : "").length
     }
 
-    function qU(UU) {
+    function EI(II) {
       let {
-        value: uU,
-        min: FU,
-        max: gU,
-        step: pU,
-        onChange: nU,
-        orientation: NU,
-        reverse: dU,
-        setIsChanging: AU,
-        tooltip: oU,
-        labels: xU,
-        handleLabel: LU,
-        format: qU,
-        onChangeStart: CU,
-        onChangeComplete: vU,
-        padStep: iU,
-        disabled: sU = !1
-      } = UU;
-      const GU = (0, tU.useRef)(null),
-        PU = (0, tU.useRef)(null);
-      (0, tU.useLayoutEffect)((() => {
-        var UU, uU, FU;
-        const tU = null !== (UU = null === (uU = GU.current) || void 0 === uU ? void 0 : uU.querySelector(".rangeslider")) && void 0 !== UU ? UU : null;
-        null === tU || void 0 === tU || tU.setAttribute("data-pad-slider", ""), null === tU || void 0 === tU || tU.setAttribute("data-pad-focusable", ""), null === tU || void 0 === tU || null === (FU = tU.querySelector(".rangeslider__handle")) || void 0 === FU || FU.setAttribute("data-pad-slider-handle", ""), PU.current = tU
-      }), []), (0, tU.useLayoutEffect)((() => {
-        var UU, uU;
-        sU ? null === (UU = PU.current) || void 0 === UU || UU.setAttribute("aria-disabled", "true") : null === (uU = PU.current) || void 0 === uU || uU.removeAttribute("aria-disabled")
-      }), [sU]);
-      const hU = Math.max(bU(pU), bU(FU)),
-        EU = UU => {
-          if (UU >= gU) return gU;
-          if (UU <= FU) return FU;
-          const uU = Number((Math.round((UU - FU) / pU) * pU + FU).toFixed(hU));
-          return Math.min(gU, Math.max(FU, uU))
+        value: RI,
+        min: sI,
+        max: TI,
+        step: eI,
+        onChange: gI,
+        orientation: MI,
+        reverse: OI,
+        setIsChanging: lI,
+        tooltip: AI,
+        labels: JI,
+        handleLabel: qI,
+        format: EI,
+        onChangeStart: kI,
+        onChangeComplete: bI,
+        padStep: xI,
+        disabled: SI = !1
+      } = II;
+      const HI = (0, WI.useRef)(null),
+        pI = (0, WI.useRef)(null);
+      (0, WI.useLayoutEffect)((() => {
+        var II, RI, sI;
+        const WI = null !== (II = null === (RI = HI.current) || void 0 === RI ? void 0 : RI.querySelector(".rangeslider")) && void 0 !== II ? II : null;
+        null === WI || void 0 === WI || WI.setAttribute("data-pad-slider", ""), null === WI || void 0 === WI || WI.setAttribute("data-pad-focusable", ""), null === WI || void 0 === WI || null === (sI = WI.querySelector(".rangeslider__handle")) || void 0 === sI || sI.setAttribute("data-pad-slider-handle", ""), pI.current = WI
+      }), []), (0, WI.useLayoutEffect)((() => {
+        var II, RI;
+        SI ? null === (II = pI.current) || void 0 === II || II.setAttribute("aria-disabled", "true") : null === (RI = pI.current) || void 0 === RI || RI.removeAttribute("aria-disabled")
+      }), [SI]);
+      const vI = Math.max(wI(eI), wI(sI)),
+        KI = II => {
+          if (II >= TI) return TI;
+          if (II <= sI) return sI;
+          const RI = Number((Math.round((II - sI) / eI) * eI + sI).toFixed(vI));
+          return Math.min(TI, Math.max(sI, RI))
         },
-        yU = (0, tU.useRef)(vU);
-      yU.current = vU, (0, tU.useEffect)((() => {
-        const UU = GU.current;
-        if (!UU) return;
-        const uU = UU => {
-          var uU;
-          eU.has(UU.key) && (null === (uU = yU.current) || void 0 === uU || uU.call(yU))
+        rI = (0, WI.useRef)(bI);
+      rI.current = bI, (0, WI.useEffect)((() => {
+        const II = HI.current;
+        if (!II) return;
+        const RI = II => {
+          var RI;
+          XI.has(II.key) && (null === (RI = rI.current) || void 0 === RI || RI.call(rI))
         };
-        return UU.addEventListener("keyup", uU), () => {
-          UU.removeEventListener("keyup", uU)
+        return II.addEventListener("keyup", RI), () => {
+          II.removeEventListener("keyup", RI)
         }
       }), []);
-      const cU = (0, tU.useRef)(null),
-        zU = (0, tU.useRef)((() => {}));
-      zU.current = () => {
-        null === AU || void 0 === AU || AU(!1), null === vU || void 0 === vU || vU()
-      }, (0, tU.useLayoutEffect)((() => {
-        const UU = cU.current,
-          uU = GU.current;
-        let FU = !1;
-        const tU = () => {
-            UU.state.active && UU.handleEnd()
+      const dI = (0, WI.useRef)(null),
+        jI = (0, WI.useRef)((() => {}));
+      jI.current = () => {
+        null === lI || void 0 === lI || lI(!1), null === bI || void 0 === bI || bI()
+      }, (0, WI.useLayoutEffect)((() => {
+        const II = dI.current,
+          RI = HI.current;
+        let sI = !1;
+        const WI = () => {
+            II.state.active && II.handleEnd()
           },
-          aU = UU => {
-            FU = Array.from(UU.touches).some((UU => UU.target instanceof Node && uU.contains(UU.target))), "touchcancel" !== UU.type || FU || tU()
+          QI = II => {
+            sI = Array.from(II.touches).some((II => II.target instanceof Node && RI.contains(II.target))), "touchcancel" !== II.type || sI || WI()
           },
-          gU = () => {
-            FU || document.hasFocus() || tU()
+          TI = () => {
+            sI || document.hasFocus() || WI()
           },
-          pU = UU => {
-            FU || UU.buttons !== 1 << [0, 2, 1][UU.button] || tU()
+          eI = II => {
+            sI || II.buttons !== 1 << [0, 2, 1][II.button] || WI()
           };
-        return uU.addEventListener("touchstart", aU, !0), uU.addEventListener("touchend", aU, !0), uU.addEventListener("touchcancel", aU, !0), window.addEventListener("blur", gU), document.addEventListener("mousedown", pU, !0), () => {
-          uU.removeEventListener("touchstart", aU, !0), uU.removeEventListener("touchend", aU, !0), uU.removeEventListener("touchcancel", aU, !0), window.removeEventListener("blur", gU), document.removeEventListener("mousedown", pU, !0), document.removeEventListener("mousemove", UU.handleDrag), document.removeEventListener("mouseup", UU.handleEnd), UU.state.active && zU.current()
+        return RI.addEventListener("touchstart", QI, !0), RI.addEventListener("touchend", QI, !0), RI.addEventListener("touchcancel", QI, !0), window.addEventListener("blur", TI), document.addEventListener("mousedown", eI, !0), () => {
+          RI.removeEventListener("touchstart", QI, !0), RI.removeEventListener("touchend", QI, !0), RI.removeEventListener("touchcancel", QI, !0), window.removeEventListener("blur", TI), document.removeEventListener("mousedown", eI, !0), document.removeEventListener("mousemove", II.handleDrag), document.removeEventListener("mouseup", II.handleEnd), II.state.active && jI.current()
         }
       }), []);
-      const JU = (0, tU.useRef)(!1);
-      return (0, WU.f)(PU, {
-        adjust: UU => {
-          if (sU) return;
-          const tU = null !== iU && void 0 !== iU ? iU : Math.max(pU, Math.round((gU - FU) / 20 / pU) * pU),
-            aU = EU(uU + UU * tU * (dU ? -1 : 1));
-          aU !== uU && (null === CU || void 0 === CU || CU(), nU(aU), null === vU || void 0 === vU || vU())
+      const nI = (0, WI.useRef)(!1);
+      return (0, cI.e)(pI, {
+        adjust: II => {
+          if (SI) return;
+          const WI = null !== xI && void 0 !== xI ? xI : Math.max(eI, Math.round((TI - sI) / 20 / eI) * eI),
+            QI = KI(RI + II * WI * (OI ? -1 : 1));
+          QI !== RI && (null === kI || void 0 === kI || kI(), gI(QI), null === bI || void 0 === bI || bI())
         },
-        setFraction: UU => {
-          if (sU) return;
-          const tU = EU(FU + (dU ? 1 - UU : UU) * (gU - FU));
-          tU !== uU && (JU.current || (JU.current = !0, null === CU || void 0 === CU || CU()), nU(tU))
+        setFraction: II => {
+          if (SI) return;
+          const WI = KI(sI + (OI ? 1 - II : II) * (TI - sI));
+          WI !== RI && (nI.current || (nI.current = !0, null === kI || void 0 === kI || kI()), gI(WI))
         },
         endDrag: () => {
-          JU.current && (JU.current = !1, null === vU || void 0 === vU || vU())
+          nI.current && (nI.current = !1, null === bI || void 0 === bI || bI())
         }
-      }), (0, KU.jsx)("div", {
-        ref: GU,
+      }), (0, zI.jsx)("div", {
+        ref: HI,
         style: {
           display: "contents"
         },
-        children: (0, KU.jsx)(aU.e, {
-          ref: cU,
-          value: uU,
-          min: FU,
-          max: gU,
-          step: pU,
-          onChange: (UU, uU) => {
-            if ("keydown" !== uU.type) {
-              if ("mousemove" === uU.type && 0 === uU.buttons) return void cU.current.handleEnd();
-              if (cU.current.state.limit <= 0) return
+        children: (0, zI.jsx)(QI.c, {
+          ref: dI,
+          value: RI,
+          min: sI,
+          max: TI,
+          step: eI,
+          onChange: (II, RI) => {
+            if ("keydown" !== RI.type) {
+              if ("mousemove" === RI.type && 0 === RI.buttons) return void dI.current.handleEnd();
+              if (dI.current.state.limit <= 0) return
             }
-            nU(EU(UU))
+            gI(KI(II))
           },
-          orientation: NU,
-          reverse: dU,
-          tooltip: oU,
-          labels: xU,
-          handleLabel: LU,
-          format: qU,
+          orientation: MI,
+          reverse: OI,
+          tooltip: AI,
+          labels: JI,
+          handleLabel: qI,
+          format: EI,
           onChangeStart: () => {
-            null === CU || void 0 === CU || CU(), null === AU || void 0 === AU || AU(!0)
+            null === kI || void 0 === kI || kI(), null === lI || void 0 === lI || lI(!0)
           },
           onChangeComplete: () => {
-            zU.current()
+            jI.current()
           }
         })
       })
     }
-    async function CU() {
-      const UU = AU.NotificationProvider.showPromptPopup({
+    async function kI() {
+      const II = lI.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -508,75 +508,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await UU.getResult() && (0, oU.reloadBloxd)()
+      !0 === await II.getResult() && (0, AI.reloadBloxd)()
     }
 
-    function vU(UU) {
+    function bI(II) {
       let {
-        label: uU,
-        options: FU,
-        value: tU,
-        onChange: aU,
-        circleInfoText: gU
-      } = UU;
-      return (0, KU.jsxs)("div", {
+        label: RI,
+        options: sI,
+        value: WI,
+        onChange: QI,
+        circleInfoText: TI
+      } = II;
+      return (0, zI.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, zI.jsxs)("div", {
           className: "SliderText",
-          children: [uU, gU && (0, KU.jsx)(pU.b, {
+          children: [RI, TI && (0, zI.jsx)(eI.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: gU
+            hoverInfo: TI
           })]
-        }), (0, KU.jsx)(nU.b, {
-          ariaLabel: uU,
-          options: FU,
-          value: tU,
-          onChange: aU
+        }), (0, zI.jsx)(gI.c, {
+          ariaLabel: RI,
+          options: sI,
+          value: WI,
+          onChange: QI
         })]
       })
     }
   },
-  6615: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => eU,
-      g: () => bU
+  6649: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => XI,
+      g: () => wI
     });
-    var tU = FU(5147),
-      aU = FU(2769),
-      gU = FU(55),
-      pU = FU(1331),
-      nU = FU.n(pU),
-      NU = FU(1811),
-      dU = FU(5144),
-      AU = FU(1667),
-      oU = FU(6617),
-      WU = FU(6650),
-      KU = FU(755),
-      xU = FU(6661),
-      LU = FU(1548);
+    var WI = sI(5114),
+      QI = sI(2784),
+      TI = sI(73),
+      eI = sI(1368),
+      gI = sI.n(eI),
+      MI = sI(1845),
+      OI = sI(5109),
+      lI = sI(1703),
+      AI = sI(6658),
+      cI = sI(6687),
+      zI = sI(777),
+      JI = sI(6706),
+      qI = sI(1575);
 
-    function eU(UU) {
-      var uU;
+    function XI(II) {
+      var RI;
       let {
-        setApplySettingsCallback: FU
-      } = UU;
-      const [, pU] = (0, gU.useReducer)((UU => UU + 1), 0), nU = (0, gU.useRef)(!1), NU = (0, gU.useRef)(null);
+        setApplySettingsCallback: sI
+      } = II;
+      const [, eI] = (0, TI.useReducer)((II => II + 1), 0), gI = (0, TI.useRef)(!1), MI = (0, TI.useRef)(null);
 
-      function eU(UU, uU) {
-        dU.e.setFromJson(UU, "player");
-        const tU = dU.e.saveTexturePack();
-        if (KU.H) {
-          const UU = dU.e.toJson();
-          tU.then((uU => {
-            uU && (0, xU.e)(UU)
+      function XI(II, RI) {
+        OI.c.setFromJson(II, "player");
+        const WI = OI.c.saveTexturePack();
+        if (zI.H) {
+          const II = OI.c.toJson();
+          WI.then((RI => {
+            RI && (0, JI.d)(II)
           }))
-        } else nU.current ||= uU, NU.current !== dU.e.getId() || dU.e.getId() === aU.o.CUSTOM && nU.current ? FU((() => oU.k)) : FU(null);
-        pU()
+        } else gI.current ||= RI, MI.current !== OI.c.getId() || OI.c.getId() === QI.n.CUSTOM && gI.current ? sI((() => AI.m)) : sI(null);
+        eI()
       }
-      async function qU(UU) {
-        if (dU.e.getId() !== UU.metaData.id) {
-          if (dU.e.getId() === aU.o.CUSTOM && dU.e.getFromFolderName()) {
-            const UU = AU.NotificationProvider.showPromptPopup({
+      async function EI(II) {
+        if (OI.c.getId() !== II.metaData.id) {
+          if (OI.c.getId() === QI.n.CUSTOM && OI.c.getFromFolderName()) {
+            const II = lI.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -585,29 +585,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await UU.getResult()) return
+            if (!0 !== await II.getResult()) return
           }
-          eU(UU, !1)
+          XI(II, !1)
         }
-      }(0, gU.useEffect)((() => {
-        NU.current = dU.e.getId()
+      }(0, TI.useEffect)((() => {
+        MI.current = OI.c.getId()
       }), []);
-      const CU = tU.c,
-        vU = [CU, ...Object.values(aU.o).filter((UU => UU !== CU))];
-      return (0, LU.jsx)(LU.Fragment, {
-        children: (0, LU.jsxs)("div", {
+      const kI = WI.c,
+        bI = [kI, ...Object.values(QI.n).filter((II => II !== kI))];
+      return (0, qI.jsx)(qI.Fragment, {
+        children: (0, qI.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, LU.jsx)("div", {
+          children: [(0, qI.jsx)("div", {
             className: "TexturePackList",
-            children: vU.map((UU => (0, LU.jsx)(bU, {
-              id: UU,
-              isSelected: UU === dU.e.getId(),
-              setSelected: qU
-            }, UU)))
-          }), dU.e.getId() === aU.o.CUSTOM && (0, LU.jsx)(WU.b, {
-            folderName: null !== (uU = dU.e.getFromFolderName()) && void 0 !== uU ? uU : null,
-            onTexturePackUpdated: function(UU) {
-              eU(UU, !0)
+            children: bI.map((II => (0, qI.jsx)(wI, {
+              id: II,
+              isSelected: II === OI.c.getId(),
+              setSelected: EI
+            }, II)))
+          }), OI.c.getId() === QI.n.CUSTOM && (0, qI.jsx)(cI.e, {
+            folderName: null !== (RI = OI.c.getFromFolderName()) && void 0 !== RI ? RI : null,
+            onTexturePackUpdated: function(II) {
+              XI(II, !0)
             },
             packOwner: "player"
           })]
@@ -615,192 +615,192 @@ export const modules = {
       })
     }
 
-    function bU(UU) {
+    function wI(II) {
       let {
-        id: uU,
-        isSelected: FU,
-        setSelected: pU,
-        disabled: dU = !1
-      } = UU;
-      const [AU, oU] = (0, gU.useState)(!0), [WU, KU] = (0, gU.useState)(""), [xU, eU] = (0, gU.useState)(""), [bU, qU] = (0, gU.useState)(""), CU = (0, gU.useRef)({});
-      return (0, gU.useEffect)((() => {
-        (0, tU.n)(uU).then((UU => {
-          var uU;
-          UU && (CU.current = UU, oU(!1), KU(CU.current.metaData.name), eU(CU.current.metaData.author), qU(null !== (uU = CU.current.metaData.previewImage) && void 0 !== uU ? uU : ""))
-        })).catch((UU => {
-          console.warn(`Failed to fetch texture pack ${uU}`, UU)
+        id: RI,
+        isSelected: sI,
+        setSelected: eI,
+        disabled: OI = !1
+      } = II;
+      const [lI, AI] = (0, TI.useState)(!0), [cI, zI] = (0, TI.useState)(""), [JI, XI] = (0, TI.useState)(""), [wI, EI] = (0, TI.useState)(""), kI = (0, TI.useRef)({});
+      return (0, TI.useEffect)((() => {
+        (0, WI.m)(RI).then((II => {
+          var RI;
+          II && (kI.current = II, AI(!1), zI(kI.current.metaData.name), XI(kI.current.metaData.author), EI(null !== (RI = kI.current.metaData.previewImage) && void 0 !== RI ? RI : ""))
+        })).catch((II => {
+          console.warn(`Failed to fetch texture pack ${RI}`, II)
         }))
-      }), [uU]), (0, LU.jsxs)("div", {
+      }), [RI]), (0, qI.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": dU || void 0,
-        className: nU()("TexturePack", {
-          Selected: FU,
-          Custom: uU === aU.o.CUSTOM,
-          Disabled: dU
+        "aria-disabled": OI || void 0,
+        className: gI()("TexturePack", {
+          Selected: sI,
+          Custom: RI === QI.n.CUSTOM,
+          Disabled: OI
         }),
         onClick: () => {
-          AU || dU || pU(CU.current)
+          lI || OI || eI(kI.current)
         },
-        children: [(0, LU.jsx)("div", {
+        children: [(0, qI.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: bU ? `url(${bU})` : void 0
+            backgroundImage: wI ? `url(${wI})` : void 0
           }
-        }), AU && (0, LU.jsx)("div", {
+        }), lI && (0, qI.jsx)("div", {
           className: "TexturePackName",
-          children: (0, LU.jsx)(NU.d, {})
-        }), !AU && WU && (0, LU.jsx)("div", {
+          children: (0, qI.jsx)(MI.b, {})
+        }), !lI && cI && (0, qI.jsx)("div", {
           className: "TexturePackName",
-          children: WU
-        }), !AU && xU && (0, LU.jsx)("div", {
+          children: cI
+        }), !lI && JI && (0, qI.jsx)("div", {
           className: "TexturePackAuthor",
-          children: xU
+          children: JI
         })]
       })
     }
   },
-  6653: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      h: () => pU,
-      j: () => gU
+  6691: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => gI,
+      i: () => eI,
+      l: () => TI
     });
-    var tU = FU(4600);
-    const aU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+    var WI = sI(4527);
+    const QI = [II => II.strict ? "strict" : "nonStrict", II => II.program];
 
-    function gU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const tU = {};
-      for (const aU in FU) tU[aU] = `\0${aU}\0`;
-      return UU(uU, tU).replace(/\0(\w+)\0/g, ((UU, uU) => FU[uU]))
+    function TI(II, RI) {
+      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const WI = {};
+      for (const QI in sI) WI[QI] = `\0${QI}\0`;
+      return II(RI, WI).replace(/\0(\w+)\0/g, ((II, RI) => sI[RI]))
     }
 
-    function pU(UU) {
-      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    function eI(II) {
+      return null === II.file ? null : II.line > 0 ? `${II.file}:${II.line}` : II.file
     }
 
-    function nU(UU) {
-      const uU = new Map(UU.map((UU => [NU(UU).join("."), UU])));
-      if (0 === uU.size) return [];
-      const FU = AU([...uU.values()]);
-      return 0 === FU[0].length ? [] : FU
+    function gI(II) {
+      const RI = new Map(II.map((II => [MI(II).join("."), II])));
+      if (0 === RI.size) return [];
+      const sI = lI([...RI.values()]);
+      return 0 === sI[0].length ? [] : sI
     }
 
-    function NU(UU) {
-      return aU.map((uU => uU(UU)))
+    function MI(II) {
+      return QI.map((RI => RI(II)))
     }
-    const dU = aU.map((UU => new Set(tU.f.map(UU)).size));
+    const OI = QI.map((II => new Set(WI.f.map(II)).size));
 
-    function AU(UU) {
-      const uU = aU.map((uU => new Set(UU.map(uU)))),
-        FU = uU.reduce(((UU, uU) => UU * uU.size), 1),
-        tU = uU.every(((UU, uU) => 1 === UU.size || UU.size === dU[uU]));
-      if (FU === UU.length && tU) return [aU.filter(((UU, FU) => 1 === uU[FU].size)).map((uU => uU(UU[0])))];
-      let gU = null;
-      for (let pU = 0; pU < aU.length; pU++) {
-        if (1 === uU[pU].size) continue;
-        const FU = oU(UU, aU[pU]).flatMap(AU);
-        (null === gU || FU.length < gU.length) && (gU = FU)
+    function lI(II) {
+      const RI = QI.map((RI => new Set(II.map(RI)))),
+        sI = RI.reduce(((II, RI) => II * RI.size), 1),
+        WI = RI.every(((II, RI) => 1 === II.size || II.size === OI[RI]));
+      if (sI === II.length && WI) return [QI.filter(((II, sI) => 1 === RI[sI].size)).map((RI => RI(II[0])))];
+      let TI = null;
+      for (let eI = 0; eI < QI.length; eI++) {
+        if (1 === RI[eI].size) continue;
+        const sI = AI(II, QI[eI]).flatMap(lI);
+        (null === TI || sI.length < TI.length) && (TI = sI)
       }
-      return gU
+      return TI
     }
 
-    function oU(UU, uU) {
-      const FU = new Map;
-      for (const aU of UU) {
-        var tU;
-        const UU = uU(aU);
-        FU.set(UU, [...null !== (tU = FU.get(UU)) && void 0 !== tU ? tU : [], aU])
+    function AI(II, RI) {
+      const sI = new Map;
+      for (const QI of II) {
+        var WI;
+        const II = RI(QI);
+        sI.set(II, [...null !== (WI = sI.get(II)) && void 0 !== WI ? WI : [], QI])
       }
-      return [...FU.values()]
+      return [...sI.values()]
     }
   },
-  6641: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      f: () => pU
+  6678: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => TI,
+      e: () => eI
     });
-    var tU = FU(55);
-    const aU = new WeakMap,
-      gU = UU => {
-        var uU;
-        const FU = UU.closest("[data-pad-slider]");
-        return FU && null !== (uU = aU.get(FU)) && void 0 !== uU ? uU : null
+    var WI = sI(73);
+    const QI = new WeakMap,
+      TI = II => {
+        var RI;
+        const sI = II.closest("[data-pad-slider]");
+        return sI && null !== (RI = QI.get(sI)) && void 0 !== RI ? RI : null
       },
-      pU = (UU, uU) => {
-        const FU = (0, tU.useRef)(uU);
-        FU.current = uU, (0, tU.useEffect)((() => {
-          if (UU.current) return ((UU, uU) => (aU.set(UU, uU), () => {
-            aU.get(UU) === uU && aU.delete(UU)
-          }))(UU.current, {
-            adjust: UU => {
-              FU.current.adjust(UU)
+      eI = (II, RI) => {
+        const sI = (0, WI.useRef)(RI);
+        sI.current = RI, (0, WI.useEffect)((() => {
+          if (II.current) return ((II, RI) => (QI.set(II, RI), () => {
+            QI.get(II) === RI && QI.delete(II)
+          }))(II.current, {
+            adjust: II => {
+              sI.current.adjust(II)
             },
-            setFraction: UU => {
-              FU.current.setFraction(UU)
+            setFraction: II => {
+              sI.current.setFraction(II)
             },
             endDrag: () => {
-              FU.current.endDrag()
+              sI.current.endDrag()
             }
           })
-        }), [UU])
+        }), [II])
       }
   },
-  6665: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      return pU(UU, uU)
+  6715: (II, RI, sI) => {
+    function WI(II, RI) {
+      return eI(II, RI)
     }
 
-    function aU(UU, uU) {
-      return pU(gU(UU), gU(uU))
+    function QI(II, RI) {
+      return eI(TI(II), TI(RI))
     }
 
-    function gU(UU) {
-      var uU, FU, tU, aU, gU;
+    function TI(II) {
+      var RI, sI, WI, QI, TI;
       return {
-        textureOverrides: null !== (uU = UU.textureOverrides) && void 0 !== uU ? uU : {},
-        modelOverrides: null !== (FU = UU.modelOverrides) && void 0 !== FU ? FU : {},
-        skyBoxes: null !== (tU = UU.skyBoxes) && void 0 !== tU ? tU : {},
-        customCss: null !== (aU = UU.customCss) && void 0 !== aU ? aU : {
+        textureOverrides: null !== (RI = II.textureOverrides) && void 0 !== RI ? RI : {},
+        modelOverrides: null !== (sI = II.modelOverrides) && void 0 !== sI ? sI : {},
+        skyBoxes: null !== (WI = II.skyBoxes) && void 0 !== WI ? WI : {},
+        customCss: null !== (QI = II.customCss) && void 0 !== QI ? QI : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (gU = UU.animations) && void 0 !== gU ? gU : {}
+        animations: null !== (TI = II.animations) && void 0 !== TI ? TI : {}
       }
     }
 
-    function pU(UU, uU) {
-      if (UU === uU) return !0;
-      if ("object" !== typeof UU || "object" !== typeof uU || null === UU || null === uU || Array.isArray(UU) !== Array.isArray(uU)) return !1;
-      const FU = UU,
-        tU = uU,
-        aU = Object.keys(FU);
-      return aU.length === Object.keys(tU).length && aU.every((UU => Object.prototype.hasOwnProperty.call(tU, UU) && pU(FU[UU], tU[UU])))
+    function eI(II, RI) {
+      if (II === RI) return !0;
+      if ("object" !== typeof II || "object" !== typeof RI || null === II || null === RI || Array.isArray(II) !== Array.isArray(RI)) return !1;
+      const sI = II,
+        WI = RI,
+        QI = Object.keys(sI);
+      return QI.length === Object.keys(WI).length && QI.every((II => Object.prototype.hasOwnProperty.call(WI, II) && eI(sI[II], WI[II])))
     }
-    FU.d(uU, {
-      d: () => aU,
-      e: () => tU
+    sI.d(RI, {
+      d: () => QI,
+      f: () => WI
     })
   },
-  6661: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU,
-      f: () => nU
+  6706: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => eI,
+      g: () => gI
     });
-    var tU = FU(2769),
-      aU = FU(6665);
-    let gU = null;
+    var WI = sI(2784),
+      QI = sI(6715);
+    let TI = null;
 
-    function pU(UU) {
-      gU = {
-        pack: UU.metaData.id === tU.c ? null : UU
+    function eI(II) {
+      TI = {
+        pack: II.metaData.id === WI.c ? null : II
       }
     }
 
-    function nU(UU) {
-      return !(null === gU || !(0, aU.e)(gU.pack, UU)) && (gU = null, !0)
+    function gI(II) {
+      return !(null === TI || !(0, QI.f)(TI.pack, II)) && (TI = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

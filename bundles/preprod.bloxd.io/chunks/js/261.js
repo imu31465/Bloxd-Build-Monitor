@@ -1,585 +1,585 @@
-/*! For license information please see gn1nl.261.d7ac76e7.chunk.js.LICENSE.txt */
+/*! For license information please see 0vgmun.261.5d26c138.chunk.js.LICENSE.txt */
 export const id = 261;
 export const ids = [261];
 export const modules = {
-  43237: (UU, uU, FU) => {
-    function tU() {
+  43077: (II, RI, sI) => {
+    function WI() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function aU(UU) {
-      return UU instanceof Uint8Array && (!tU() || !Buffer.isBuffer(UU))
+    function QI(II) {
+      return II instanceof Uint8Array && (!WI() || !Buffer.isBuffer(II))
     }
 
-    function gU(UU) {
-      return UU instanceof ArrayBuffer
+    function TI(II) {
+      return II instanceof ArrayBuffer
     }
 
-    function pU(UU) {
-      return !!tU() && Buffer.isBuffer(UU)
+    function eI(II) {
+      return !!WI() && Buffer.isBuffer(II)
     }
-    var nU = FU(43239).c,
-      NU = FU(43247).b,
-      dU = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    uU.e = function(UU) {
-      if (!aU(UU) && !gU(UU) && !pU(UU)) throw new TypeError(dU);
-      var uU = !1,
-        FU = !1;
-      aU(UU) ? uU = !0 : gU(UU) && (FU = !0, UU = new Uint8Array(UU));
-      var tU, nU, AU, oU = new NU(UU),
-        WU = oU.maxCompressedLength();
-      if (uU ? (tU = new Uint8Array(WU), AU = oU.compressToBuffer(tU)) : FU ? (tU = new ArrayBuffer(WU), nU = new Uint8Array(tU), AU = oU.compressToBuffer(nU)) : (tU = Buffer.alloc(WU), AU = oU.compressToBuffer(tU)), !tU.slice) {
-        var KU = new Uint8Array(Array.prototype.slice.call(tU, 0, AU));
-        if (uU) return KU;
-        if (FU) return KU.buffer;
+    var gI = sI(43085).c,
+      MI = sI(43093).c,
+      OI = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    RI.d = function(II) {
+      if (!QI(II) && !TI(II) && !eI(II)) throw new TypeError(OI);
+      var RI = !1,
+        sI = !1;
+      QI(II) ? RI = !0 : TI(II) && (sI = !0, II = new Uint8Array(II));
+      var WI, gI, lI, AI = new MI(II),
+        cI = AI.maxCompressedLength();
+      if (RI ? (WI = new Uint8Array(cI), lI = AI.compressToBuffer(WI)) : sI ? (WI = new ArrayBuffer(cI), gI = new Uint8Array(WI), lI = AI.compressToBuffer(gI)) : (WI = Buffer.alloc(cI), lI = AI.compressToBuffer(WI)), !WI.slice) {
+        var zI = new Uint8Array(Array.prototype.slice.call(WI, 0, lI));
+        if (RI) return zI;
+        if (sI) return zI.buffer;
         throw new Error("Not implemented")
       }
-      return tU.slice(0, AU)
+      return WI.slice(0, lI)
     }
   },
-  43247: (UU, uU) => {
-    var FU = new Array(15);
+  43093: (II, RI) => {
+    var sI = new Array(15);
 
-    function tU(UU, uU) {
-      return 506832829 * UU >>> uU
+    function WI(II, RI) {
+      return 506832829 * II >>> RI
     }
 
-    function aU(UU, uU) {
-      return UU[uU] + (UU[uU + 1] << 8) + (UU[uU + 2] << 16) + (UU[uU + 3] << 24)
+    function QI(II, RI) {
+      return II[RI] + (II[RI + 1] << 8) + (II[RI + 2] << 16) + (II[RI + 3] << 24)
     }
 
-    function gU(UU, uU, FU) {
-      return UU[uU] === UU[FU] && UU[uU + 1] === UU[FU + 1] && UU[uU + 2] === UU[FU + 2] && UU[uU + 3] === UU[FU + 3]
+    function TI(II, RI, sI) {
+      return II[RI] === II[sI] && II[RI + 1] === II[sI + 1] && II[RI + 2] === II[sI + 2] && II[RI + 3] === II[sI + 3]
     }
 
-    function pU(UU, uU, FU, tU, aU) {
-      return FU <= 60 ? (tU[aU] = FU - 1 << 2, aU += 1) : FU < 256 ? (tU[aU] = 240, tU[aU + 1] = FU - 1, aU += 2) : (tU[aU] = 244, tU[aU + 1] = FU - 1 & 255, tU[aU + 2] = FU - 1 >>> 8, aU += 3),
-        function(UU, uU, FU, tU, aU) {
-          var gU;
-          for (gU = 0; gU < aU; gU++) FU[tU + gU] = UU[uU + gU]
-        }(UU, uU, tU, aU, FU), aU + FU
+    function eI(II, RI, sI, WI, QI) {
+      return sI <= 60 ? (WI[QI] = sI - 1 << 2, QI += 1) : sI < 256 ? (WI[QI] = 240, WI[QI + 1] = sI - 1, QI += 2) : (WI[QI] = 244, WI[QI + 1] = sI - 1 & 255, WI[QI + 2] = sI - 1 >>> 8, QI += 3),
+        function(II, RI, sI, WI, QI) {
+          var TI;
+          for (TI = 0; TI < QI; TI++) sI[WI + TI] = II[RI + TI]
+        }(II, RI, WI, QI, sI), QI + sI
     }
 
-    function nU(UU, uU, FU, tU) {
-      return tU < 12 && FU < 2048 ? (UU[uU] = 1 + (tU - 4 << 2) + (FU >>> 8 << 5), UU[uU + 1] = 255 & FU, uU + 2) : (UU[uU] = 2 + (tU - 1 << 2), UU[uU + 1] = 255 & FU, UU[uU + 2] = FU >>> 8, uU + 3)
+    function gI(II, RI, sI, WI) {
+      return WI < 12 && sI < 2048 ? (II[RI] = 1 + (WI - 4 << 2) + (sI >>> 8 << 5), II[RI + 1] = 255 & sI, RI + 2) : (II[RI] = 2 + (WI - 1 << 2), II[RI + 1] = 255 & sI, II[RI + 2] = sI >>> 8, RI + 3)
     }
 
-    function NU(UU, uU, FU, tU) {
-      for (; tU >= 68;) uU = nU(UU, uU, FU, 64), tU -= 64;
-      return tU > 64 && (uU = nU(UU, uU, FU, 60), tU -= 60), nU(UU, uU, FU, tU)
+    function MI(II, RI, sI, WI) {
+      for (; WI >= 68;) RI = gI(II, RI, sI, 64), WI -= 64;
+      return WI > 64 && (RI = gI(II, RI, sI, 60), WI -= 60), gI(II, RI, sI, WI)
     }
 
-    function dU(UU, uU, nU, dU, AU) {
-      for (var oU = 1; 1 << oU <= nU && oU <= 14;) oU += 1;
-      var WU = 32 - (oU -= 1);
-      "undefined" === typeof FU[oU] && (FU[oU] = new Uint16Array(1 << oU));
-      var KU, xU = FU[oU];
-      for (KU = 0; KU < xU.length; KU++) xU[KU] = 0;
-      var LU, eU, bU, qU, CU, vU, iU, sU, GU, PU, hU = uU + nU,
-        EU = uU,
-        yU = uU,
-        cU = !0;
-      if (nU >= 15)
-        for (LU = hU - 15, bU = tU(aU(UU, uU += 1), WU); cU;) {
-          vU = 32, qU = uU;
+    function OI(II, RI, gI, OI, lI) {
+      for (var AI = 1; 1 << AI <= gI && AI <= 14;) AI += 1;
+      var cI = 32 - (AI -= 1);
+      "undefined" === typeof sI[AI] && (sI[AI] = new Uint16Array(1 << AI));
+      var zI, JI = sI[AI];
+      for (zI = 0; zI < JI.length; zI++) JI[zI] = 0;
+      var qI, XI, wI, EI, kI, bI, xI, SI, HI, pI, vI = RI + gI,
+        KI = RI,
+        rI = RI,
+        dI = !0;
+      if (gI >= 15)
+        for (qI = vI - 15, wI = WI(QI(II, RI += 1), cI); dI;) {
+          bI = 32, EI = RI;
           do {
-            if (eU = bU, iU = vU >>> 5, vU += 1, qU = (uU = qU) + iU, uU > LU) {
-              cU = !1;
+            if (XI = wI, xI = bI >>> 5, bI += 1, EI = (RI = EI) + xI, RI > qI) {
+              dI = !1;
               break
             }
-            bU = tU(aU(UU, qU), WU), CU = EU + xU[eU], xU[eU] = uU - EU
-          } while (!gU(UU, uU, CU));
-          if (!cU) break;
-          AU = pU(UU, yU, uU - yU, dU, AU);
+            wI = WI(QI(II, EI), cI), kI = KI + JI[XI], JI[XI] = RI - KI
+          } while (!TI(II, RI, kI));
+          if (!dI) break;
+          lI = eI(II, rI, RI - rI, OI, lI);
           do {
-            for (sU = uU, GU = 4; uU + GU < hU && UU[uU + GU] === UU[CU + GU];) GU += 1;
-            if (uU += GU, AU = NU(dU, AU, sU - CU, GU), yU = uU, uU >= LU) {
-              cU = !1;
+            for (SI = RI, HI = 4; RI + HI < vI && II[RI + HI] === II[kI + HI];) HI += 1;
+            if (RI += HI, lI = MI(OI, lI, SI - kI, HI), rI = RI, RI >= qI) {
+              dI = !1;
               break
             }
-            xU[tU(aU(UU, uU - 1), WU)] = uU - 1 - EU, CU = EU + xU[PU = tU(aU(UU, uU), WU)], xU[PU] = uU - EU
-          } while (gU(UU, uU, CU));
-          if (!cU) break;
-          bU = tU(aU(UU, uU += 1), WU)
+            JI[WI(QI(II, RI - 1), cI)] = RI - 1 - KI, kI = KI + JI[pI = WI(QI(II, RI), cI)], JI[pI] = RI - KI
+          } while (TI(II, RI, kI));
+          if (!dI) break;
+          wI = WI(QI(II, RI += 1), cI)
         }
-      return yU < hU && (AU = pU(UU, yU, hU - yU, dU, AU)), AU
+      return rI < vI && (lI = eI(II, rI, vI - rI, OI, lI)), lI
     }
 
-    function AU(UU) {
-      this.array = UU
+    function lI(II) {
+      this.array = II
     }
-    AU.prototype.maxCompressedLength = function() {
-      var UU = this.array.length;
-      return 32 + UU + Math.floor(UU / 6)
-    }, AU.prototype.compressToBuffer = function(UU) {
-      var uU, FU = this.array,
-        tU = FU.length,
-        aU = 0,
-        gU = 0;
-      for (gU = function(UU, uU, FU) {
+    lI.prototype.maxCompressedLength = function() {
+      var II = this.array.length;
+      return 32 + II + Math.floor(II / 6)
+    }, lI.prototype.compressToBuffer = function(II) {
+      var RI, sI = this.array,
+        WI = sI.length,
+        QI = 0,
+        TI = 0;
+      for (TI = function(II, RI, sI) {
           do {
-            uU[FU] = 127 & UU, (UU >>>= 7) > 0 && (uU[FU] += 128), FU += 1
-          } while (UU > 0);
-          return FU
-        }(tU, UU, gU); aU < tU;) gU = dU(FU, aU, uU = Math.min(tU - aU, 65536), UU, gU), aU += uU;
-      return gU
-    }, uU.b = AU
+            RI[sI] = 127 & II, (II >>>= 7) > 0 && (RI[sI] += 128), sI += 1
+          } while (II > 0);
+          return sI
+        }(WI, II, TI); QI < WI;) TI = OI(sI, QI, RI = Math.min(WI - QI, 65536), II, TI), QI += RI;
+      return TI
+    }, RI.c = lI
   },
-  43239: (UU, uU) => {
-    var FU = [0, 255, 65535, 16777215, 4294967295];
+  43085: (II, RI) => {
+    var sI = [0, 255, 65535, 16777215, 4294967295];
 
-    function tU(UU, uU, FU, tU, aU) {
-      var gU;
-      for (gU = 0; gU < aU; gU++) FU[tU + gU] = UU[uU + gU]
+    function WI(II, RI, sI, WI, QI) {
+      var TI;
+      for (TI = 0; TI < QI; TI++) sI[WI + TI] = II[RI + TI]
     }
 
-    function aU(UU, uU, FU, tU) {
-      var aU;
-      for (aU = 0; aU < tU; aU++) UU[uU + aU] = UU[uU - FU + aU]
+    function QI(II, RI, sI, WI) {
+      var QI;
+      for (QI = 0; QI < WI; QI++) II[RI + QI] = II[RI - sI + QI]
     }
 
-    function gU(UU) {
-      this.array = UU, this.pos = 0
+    function TI(II) {
+      this.array = II, this.pos = 0
     }
-    gU.prototype.readUncompressedLength = function() {
-      for (var UU, uU, FU = 0, tU = 0; tU < 32 && this.pos < this.array.length;) {
-        if (UU = this.array[this.pos], this.pos += 1, (uU = 127 & UU) << tU >>> tU !== uU) return -1;
-        if (FU |= uU << tU, UU < 128) return FU;
-        tU += 7
+    TI.prototype.readUncompressedLength = function() {
+      for (var II, RI, sI = 0, WI = 0; WI < 32 && this.pos < this.array.length;) {
+        if (II = this.array[this.pos], this.pos += 1, (RI = 127 & II) << WI >>> WI !== RI) return -1;
+        if (sI |= RI << WI, II < 128) return sI;
+        WI += 7
       }
       return -1
-    }, gU.prototype.uncompressToBuffer = function(UU) {
-      for (var uU, gU, pU, nU, NU = this.array, dU = NU.length, AU = this.pos, oU = 0; AU < NU.length;)
-        if (uU = NU[AU], AU += 1, 0 === (3 & uU)) {
-          if ((gU = 1 + (uU >>> 2)) > 60) {
-            if (AU + 3 >= dU) return !1;
-            pU = gU - 60, gU = 1 + ((gU = NU[AU] + (NU[AU + 1] << 8) + (NU[AU + 2] << 16) + (NU[AU + 3] << 24)) & FU[pU]), AU += pU
+    }, TI.prototype.uncompressToBuffer = function(II) {
+      for (var RI, TI, eI, gI, MI = this.array, OI = MI.length, lI = this.pos, AI = 0; lI < MI.length;)
+        if (RI = MI[lI], lI += 1, 0 === (3 & RI)) {
+          if ((TI = 1 + (RI >>> 2)) > 60) {
+            if (lI + 3 >= OI) return !1;
+            eI = TI - 60, TI = 1 + ((TI = MI[lI] + (MI[lI + 1] << 8) + (MI[lI + 2] << 16) + (MI[lI + 3] << 24)) & sI[eI]), lI += eI
           }
-          if (AU + gU > dU) return !1;
-          tU(NU, AU, UU, oU, gU), AU += gU, oU += gU
+          if (lI + TI > OI) return !1;
+          WI(MI, lI, II, AI, TI), lI += TI, AI += TI
         } else {
-          switch (3 & uU) {
+          switch (3 & RI) {
             case 1:
-              gU = 4 + (uU >>> 2 & 7), nU = NU[AU] + (uU >>> 5 << 8), AU += 1;
+              TI = 4 + (RI >>> 2 & 7), gI = MI[lI] + (RI >>> 5 << 8), lI += 1;
               break;
             case 2:
-              if (AU + 1 >= dU) return !1;
-              gU = 1 + (uU >>> 2), nU = NU[AU] + (NU[AU + 1] << 8), AU += 2;
+              if (lI + 1 >= OI) return !1;
+              TI = 1 + (RI >>> 2), gI = MI[lI] + (MI[lI + 1] << 8), lI += 2;
               break;
             case 3:
-              if (AU + 3 >= dU) return !1;
-              gU = 1 + (uU >>> 2), nU = NU[AU] + (NU[AU + 1] << 8) + (NU[AU + 2] << 16) + (NU[AU + 3] << 24), AU += 4
+              if (lI + 3 >= OI) return !1;
+              TI = 1 + (RI >>> 2), gI = MI[lI] + (MI[lI + 1] << 8) + (MI[lI + 2] << 16) + (MI[lI + 3] << 24), lI += 4
           }
-          if (0 === nU || nU > oU) return !1;
-          aU(UU, oU, nU, gU), oU += gU
+          if (0 === gI || gI > AI) return !1;
+          QI(II, AI, gI, TI), AI += TI
         } return !0
-    }, uU.c = gU
+    }, RI.c = TI
   },
-  39003: UU => {
-    UU.exports = function(UU, uU, FU, tU) {
-      var aU = self || window;
+  38866: II => {
+    II.exports = function(II, RI, sI, WI) {
+      var QI = self || window;
       try {
         try {
-          var gU;
+          var TI;
           try {
-            gU = new aU.Blob([UU])
-          } catch (dU) {
-            (gU = new(aU.BlobBuilder || aU.WebKitBlobBuilder || aU.MozBlobBuilder || aU.MSBlobBuilder)).append(UU), gU = gU.getBlob()
+            TI = new QI.Blob([II])
+          } catch (OI) {
+            (TI = new(QI.BlobBuilder || QI.WebKitBlobBuilder || QI.MozBlobBuilder || QI.MSBlobBuilder)).append(II), TI = TI.getBlob()
           }
-          var pU = aU.URL || aU.webkitURL,
-            nU = pU.createObjectURL(gU),
-            NU = new aU[uU](nU, FU);
-          return pU.revokeObjectURL(nU), NU
-        } catch (dU) {
-          return new aU[uU]("data:application/javascript,".concat(encodeURIComponent(UU)), FU)
+          var eI = QI.URL || QI.webkitURL,
+            gI = eI.createObjectURL(TI),
+            MI = new QI[RI](gI, sI);
+          return eI.revokeObjectURL(gI), MI
+        } catch (OI) {
+          return new QI[RI]("data:application/javascript,".concat(encodeURIComponent(II)), sI)
         }
-      } catch (dU) {
-        if (!tU) throw Error("Inline worker is not supported");
-        return new aU[uU](tU, FU)
+      } catch (OI) {
+        if (!WI) throw Error("Inline worker is not supported");
+        return new QI[RI](WI, sI)
       }
     }
   },
-  43372: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      e: () => aU,
-      h: () => dU,
-      l: () => KU,
-      m: () => pU,
-      p: () => xU
+  43208: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => TI,
+      c: () => QI,
+      d: () => OI,
+      e: () => zI,
+      f: () => eI,
+      j: () => JI
     });
-    var tU = FU(43380);
-    const aU = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
-      gU = [-1, 1, 2, 3, 4, 5, 6, 8],
-      pU = UU => {
-        if (!UU || UU.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
-        const uU = new tU.e(UU),
-          FU = nU(uU),
+    var WI = sI(43213);
+    const QI = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      TI = [-1, 1, 2, 3, 4, 5, 6, 8],
+      eI = II => {
+        if (!II || II.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const RI = new WI.e(II),
+          sI = gI(RI),
           {
-            frequencyIndex: aU,
-            sampleRate: pU
-          } = NU(uU),
-          dU = uU.readBits(4);
-        let AU = null;
-        dU >= 1 && dU <= 7 && (AU = gU[dU]);
-        let oU = FU,
-          WU = !1,
-          KU = pU;
-        if (5 === FU || 29 === FU) WU = 29 === FU, KU = NU(uU).sampleRate, oU = nU(uU), 22 === oU && uU.skipBits(4);
+            frequencyIndex: QI,
+            sampleRate: eI
+          } = MI(RI),
+          OI = RI.readBits(4);
+        let lI = null;
+        OI >= 1 && OI <= 7 && (lI = TI[OI]);
+        let AI = sI,
+          cI = !1,
+          zI = eI;
+        if (5 === sI || 29 === sI) cI = 29 === sI, zI = MI(RI).sampleRate, AI = gI(RI), 22 === AI && RI.skipBits(4);
         else
-          for (; uU.getBitsLeft() > 15;) {
-            const UU = uU.pos;
-            if (695 === uU.readBits(11)) {
-              5 === nU(uU) && uU.readBits(1) && (KU = NU(uU).sampleRate, uU.getBitsLeft() > 11 && 1352 === uU.readBits(11) && (WU = !!uU.readBits(1)));
+          for (; RI.getBitsLeft() > 15;) {
+            const II = RI.pos;
+            if (695 === RI.readBits(11)) {
+              5 === gI(RI) && RI.readBits(1) && (zI = MI(RI).sampleRate, RI.getBitsLeft() > 11 && 1352 === RI.readBits(11) && (cI = !!RI.readBits(1)));
               break
             }
-            uU.pos = UU + 1
+            RI.pos = II + 1
           }
-        return null !== AU && AU > 1 && (WU = !1), {
-          objectType: FU,
-          coreObjectType: oU,
-          frequencyIndex: aU,
-          channelConfiguration: dU,
-          outputSampleRate: KU,
-          outputNumberOfChannels: WU && 1 === AU ? 2 : AU
+        return null !== lI && lI > 1 && (cI = !1), {
+          objectType: sI,
+          coreObjectType: AI,
+          frequencyIndex: QI,
+          channelConfiguration: OI,
+          outputSampleRate: zI,
+          outputNumberOfChannels: cI && 1 === lI ? 2 : lI
         }
       },
-      nU = UU => {
-        const uU = UU.readBits(5);
-        return 31 === uU ? 32 + UU.readBits(6) : uU
+      gI = II => {
+        const RI = II.readBits(5);
+        return 31 === RI ? 32 + II.readBits(6) : RI
       },
-      NU = UU => {
-        const uU = UU.readBits(4);
-        return 15 === uU ? {
-          frequencyIndex: uU,
-          sampleRate: UU.readBits(24)
+      MI = II => {
+        const RI = II.readBits(4);
+        return 15 === RI ? {
+          frequencyIndex: RI,
+          sampleRate: II.readBits(24)
         } : {
-          frequencyIndex: uU,
-          sampleRate: uU < aU.length ? aU[uU] : null
+          frequencyIndex: RI,
+          sampleRate: RI < QI.length ? QI[RI] : null
         }
       },
-      dU = UU => {
-        const uU = 5 === UU.objectType || 29 === UU.objectType,
-          FU = 29 === UU.objectType,
-          aU = uU ? UU.outputSampleRate / 2 : UU.outputSampleRate,
-          pU = FU ? 1 : UU.outputNumberOfChannels,
-          nU = gU.indexOf(pU);
-        if (-1 === nU) throw new TypeError(`Unsupported number of channels: ${UU.outputNumberOfChannels}`);
-        let NU = 16;
-        UU.objectType >= 32 && (NU += 6), 15 === WU(aU) && (NU += 24), uU && (NU += 9, 15 === WU(UU.outputSampleRate) && (NU += 24));
-        const dU = Math.ceil(NU / 8),
-          KU = new Uint8Array(dU),
-          xU = new tU.e(KU);
-        return AU(xU, UU.objectType), oU(xU, aU), xU.writeBits(4, nU), uU && (oU(xU, UU.outputSampleRate), AU(xU, 2)), xU.writeBits(3, 0), KU
+      OI = II => {
+        const RI = 5 === II.objectType || 29 === II.objectType,
+          sI = 29 === II.objectType,
+          QI = RI ? II.outputSampleRate / 2 : II.outputSampleRate,
+          eI = sI ? 1 : II.outputNumberOfChannels,
+          gI = TI.indexOf(eI);
+        if (-1 === gI) throw new TypeError(`Unsupported number of channels: ${II.outputNumberOfChannels}`);
+        let MI = 16;
+        II.objectType >= 32 && (MI += 6), 15 === cI(QI) && (MI += 24), RI && (MI += 9, 15 === cI(II.outputSampleRate) && (MI += 24));
+        const OI = Math.ceil(MI / 8),
+          zI = new Uint8Array(OI),
+          JI = new WI.e(zI);
+        return lI(JI, II.objectType), AI(JI, QI), JI.writeBits(4, gI), RI && (AI(JI, II.outputSampleRate), lI(JI, 2)), JI.writeBits(3, 0), zI
       },
-      AU = (UU, uU) => {
-        uU < 32 ? UU.writeBits(5, uU) : (UU.writeBits(5, 31), UU.writeBits(6, uU - 32))
+      lI = (II, RI) => {
+        RI < 32 ? II.writeBits(5, RI) : (II.writeBits(5, 31), II.writeBits(6, RI - 32))
       },
-      oU = (UU, uU) => {
-        const FU = WU(uU);
-        UU.writeBits(4, FU), 15 === FU && UU.writeBits(24, uU)
+      AI = (II, RI) => {
+        const sI = cI(RI);
+        II.writeBits(4, sI), 15 === sI && II.writeBits(24, RI)
       },
-      WU = UU => {
-        const uU = aU.indexOf(UU);
-        return -1 === uU ? 15 : uU
+      cI = II => {
+        const RI = QI.indexOf(II);
+        return -1 === RI ? 15 : RI
       },
-      KU = UU => {
-        const uU = new Uint8Array(7),
-          FU = new tU.e(uU),
+      zI = II => {
+        const RI = new Uint8Array(7),
+          sI = new WI.e(RI),
           {
-            coreObjectType: aU,
-            frequencyIndex: gU,
-            channelConfiguration: pU
-          } = UU,
-          nU = aU - 1;
-        return FU.writeBits(12, 4095), FU.writeBits(1, 0), FU.writeBits(2, 0), FU.writeBits(1, 1), FU.writeBits(2, nU), FU.writeBits(4, gU), FU.writeBits(1, 0), FU.writeBits(3, pU), FU.writeBits(1, 0), FU.writeBits(1, 0), FU.writeBits(1, 0), FU.writeBits(1, 0), FU.skipBits(13), FU.writeBits(11, 2047), FU.writeBits(2, 0), {
-          header: uU,
-          bitstream: FU
+            coreObjectType: QI,
+            frequencyIndex: TI,
+            channelConfiguration: eI
+          } = II,
+          gI = QI - 1;
+        return sI.writeBits(12, 4095), sI.writeBits(1, 0), sI.writeBits(2, 0), sI.writeBits(1, 1), sI.writeBits(2, gI), sI.writeBits(4, TI), sI.writeBits(1, 0), sI.writeBits(3, eI), sI.writeBits(1, 0), sI.writeBits(1, 0), sI.writeBits(1, 0), sI.writeBits(1, 0), sI.skipBits(13), sI.writeBits(11, 2047), sI.writeBits(2, 0), {
+          header: RI,
+          bitstream: sI
         }
       },
-      xU = (UU, uU) => {
-        UU.pos = 30, UU.writeBits(13, uU)
+      JI = (II, RI) => {
+        II.pos = 30, II.writeBits(13, RI)
       }
   },
-  43380: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  43213: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => WI
     });
-    class tU {
-      constructor(UU) {
-        this.bytes = UU, this.pos = 0
+    class WI {
+      constructor(II) {
+        this.bytes = II, this.pos = 0
       }
-      seekToByte(UU) {
-        this.pos = 8 * UU
+      seekToByte(II) {
+        this.pos = 8 * II
       }
       readBit() {
-        const UU = Math.floor(this.pos / 8),
-          uU = this.bytes[UU] ?? 0,
-          FU = 7 - (7 & this.pos),
-          tU = (uU & 1 << FU) >> FU;
-        return this.pos++, tU
+        const II = Math.floor(this.pos / 8),
+          RI = this.bytes[II] ?? 0,
+          sI = 7 - (7 & this.pos),
+          WI = (RI & 1 << sI) >> sI;
+        return this.pos++, WI
       }
-      readBits(UU) {
-        if (1 === UU) return this.readBit();
-        let uU = 0;
-        for (let FU = 0; FU < UU; FU++) uU <<= 1, uU |= this.readBit();
-        return uU
+      readBits(II) {
+        if (1 === II) return this.readBit();
+        let RI = 0;
+        for (let sI = 0; sI < II; sI++) RI <<= 1, RI |= this.readBit();
+        return RI
       }
-      writeBits(UU, uU) {
-        const FU = this.pos + UU;
-        for (let tU = this.pos; tU < FU; tU++) {
-          const UU = Math.floor(tU / 8);
-          let aU = this.bytes[UU];
-          const gU = 7 - (7 & tU);
-          aU &= ~(1 << gU), aU |= (uU & 1 << FU - tU - 1) >> FU - tU - 1 << gU, this.bytes[UU] = aU
+      writeBits(II, RI) {
+        const sI = this.pos + II;
+        for (let WI = this.pos; WI < sI; WI++) {
+          const II = Math.floor(WI / 8);
+          let QI = this.bytes[II];
+          const TI = 7 - (7 & WI);
+          QI &= ~(1 << TI), QI |= (RI & 1 << sI - WI - 1) >> sI - WI - 1 << TI, this.bytes[II] = QI
         }
-        this.pos = FU
+        this.pos = sI
       }
-      copyBits(UU, uU) {
-        let FU = 0;
-        for (; FU < UU - 7; FU += 8) this.writeBits(8, uU.readBits(8));
-        const tU = UU - FU;
-        tU > 0 && this.writeBits(tU, uU.readBits(tU))
+      copyBits(II, RI) {
+        let sI = 0;
+        for (; sI < II - 7; sI += 8) this.writeBits(8, RI.readBits(8));
+        const WI = II - sI;
+        WI > 0 && this.writeBits(WI, RI.readBits(WI))
       }
       readAlignedByte() {
         if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
-        const UU = this.pos / 8,
-          uU = this.bytes[UU] ?? 0;
-        return this.pos += 8, uU
+        const II = this.pos / 8,
+          RI = this.bytes[II] ?? 0;
+        return this.pos += 8, RI
       }
-      skipBits(UU) {
-        this.pos += UU
+      skipBits(II) {
+        this.pos += II
       }
       getBitsLeft() {
         return 8 * this.bytes.length - this.pos
       }
       clone() {
-        const UU = new tU(this.bytes);
-        return UU.pos = this.pos, UU
+        const II = new WI(this.bytes);
+        return II.pos = this.pos, II
       }
     }
   },
-  43387: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => DU,
-      f: () => NU,
-      i: () => Uu,
-      m: () => wU,
-      o: () => dU,
-      r: () => fU,
-      s: () => xu,
-      v: () => bU,
-      w: () => qU,
-      y: () => YU,
-      A: () => iU,
-      D: () => IU,
-      E: () => mU,
-      K: () => RU,
-      G: () => CU,
-      N: () => yU,
-      O: () => xU,
-      P: () => EU,
-      Q: () => MU,
-      T: () => WU,
-      V: () => KU,
-      Y: () => VU,
-      ab: () => ou,
-      cb: () => Fu,
-      db: () => HU,
-      gb: () => lU,
-      ib: () => TU,
-      kb: () => vU,
-      lb: () => rU
+  43219: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => hI,
+      c: () => MI,
+      f: () => IR,
+      h: () => oI,
+      j: () => OI,
+      k: () => YI,
+      l: () => JR,
+      p: () => wI,
+      r: () => EI,
+      u: () => PI,
+      y: () => xI,
+      C: () => mI,
+      G: () => aI,
+      L: () => fI,
+      K: () => kI,
+      N: () => rI,
+      P: () => JI,
+      T: () => KI,
+      W: () => BI,
+      _: () => cI,
+      $: () => zI,
+      bb: () => yI,
+      cb: () => AR,
+      db: () => sR,
+      gb: () => NI,
+      hb: () => UI,
+      lb: () => uI,
+      ob: () => bI,
+      sb: () => iI
     });
-    var tU = FU(43382),
-      aU = FU(43354),
-      gU = FU(43392);
-    const pU = [48e3, 44100, 32e3],
-      nU = [24e3, 22050, 16e3];
-    var NU, dU, AU = FU(43380),
-      oU = FU(43394);
-    ! function(UU) {
-      UU[UU.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", UU[UU.SLICE_DPA = 2] = "SLICE_DPA", UU[UU.SLICE_DPB = 3] = "SLICE_DPB", UU[UU.SLICE_DPC = 4] = "SLICE_DPC", UU[UU.IDR = 5] = "IDR", UU[UU.SEI = 6] = "SEI", UU[UU.SPS = 7] = "SPS", UU[UU.PPS = 8] = "PPS", UU[UU.AUD = 9] = "AUD", UU[UU.SPS_EXT = 13] = "SPS_EXT"
-    }(NU || (NU = {})),
-    function(UU) {
-      UU[UU.RASL_N = 8] = "RASL_N", UU[UU.RASL_R = 9] = "RASL_R", UU[UU.BLA_W_LP = 16] = "BLA_W_LP", UU[UU.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", UU[UU.VPS_NUT = 32] = "VPS_NUT", UU[UU.SPS_NUT = 33] = "SPS_NUT", UU[UU.PPS_NUT = 34] = "PPS_NUT", UU[UU.AUD_NUT = 35] = "AUD_NUT", UU[UU.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", UU[UU.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
-    }(dU || (dU = {}));
-    const WU = function*(UU) {
-        let uU = 0,
-          FU = -1;
-        for (; uU < UU.length - 2;) {
-          const tU = UU.indexOf(0, uU);
-          if (-1 === tU || tU >= UU.length - 2) break;
-          uU = tU;
-          let aU = 0;
-          uU + 3 < UU.length && 0 === UU[uU + 1] && 0 === UU[uU + 2] && 1 === UU[uU + 3] ? aU = 4 : 0 === UU[uU + 1] && 1 === UU[uU + 2] && (aU = 3), 0 !== aU ? (-1 !== FU && uU > FU && (yield {
-            offset: FU,
-            length: uU - FU
-          }), FU = uU + aU, uU = FU) : uU++
-        } - 1 !== FU && FU < UU.length && (yield {
-          offset: FU,
-          length: UU.length - FU
+    var WI = sI(43215),
+      QI = sI(43200),
+      TI = sI(43227);
+    const eI = [48e3, 44100, 32e3],
+      gI = [24e3, 22050, 16e3];
+    var MI, OI, lI = sI(43213),
+      AI = sI(43232);
+    ! function(II) {
+      II[II.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", II[II.SLICE_DPA = 2] = "SLICE_DPA", II[II.SLICE_DPB = 3] = "SLICE_DPB", II[II.SLICE_DPC = 4] = "SLICE_DPC", II[II.IDR = 5] = "IDR", II[II.SEI = 6] = "SEI", II[II.SPS = 7] = "SPS", II[II.PPS = 8] = "PPS", II[II.AUD = 9] = "AUD", II[II.SPS_EXT = 13] = "SPS_EXT"
+    }(MI || (MI = {})),
+    function(II) {
+      II[II.RASL_N = 8] = "RASL_N", II[II.RASL_R = 9] = "RASL_R", II[II.BLA_W_LP = 16] = "BLA_W_LP", II[II.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", II[II.VPS_NUT = 32] = "VPS_NUT", II[II.SPS_NUT = 33] = "SPS_NUT", II[II.PPS_NUT = 34] = "PPS_NUT", II[II.AUD_NUT = 35] = "AUD_NUT", II[II.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", II[II.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(OI || (OI = {}));
+    const cI = function*(II) {
+        let RI = 0,
+          sI = -1;
+        for (; RI < II.length - 2;) {
+          const WI = II.indexOf(0, RI);
+          if (-1 === WI || WI >= II.length - 2) break;
+          RI = WI;
+          let QI = 0;
+          RI + 3 < II.length && 0 === II[RI + 1] && 0 === II[RI + 2] && 1 === II[RI + 3] ? QI = 4 : 0 === II[RI + 1] && 1 === II[RI + 2] && (QI = 3), 0 !== QI ? (-1 !== sI && RI > sI && (yield {
+            offset: sI,
+            length: RI - sI
+          }), sI = RI + QI, RI = sI) : RI++
+        } - 1 !== sI && sI < II.length && (yield {
+          offset: sI,
+          length: II.length - sI
         })
       },
-      KU = function*(UU, uU) {
-        let FU = 0;
-        const tU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
-        for (; FU + uU <= UU.length;) {
-          let UU;
-          1 === uU ? UU = tU.getUint8(FU) : 2 === uU ? UU = tU.getUint16(FU, !1) : 3 === uU ? UU = (0, aU.wb)(tU, FU, !1) : ((0, aU.P)(4 === uU), UU = tU.getUint32(FU, !1)), FU += uU, yield {
-            offset: FU,
-            length: UU
-          }, FU += UU
+      zI = function*(II, RI) {
+        let sI = 0;
+        const WI = new DataView(II.buffer, II.byteOffset, II.byteLength);
+        for (; sI + RI <= II.length;) {
+          let II;
+          1 === RI ? II = WI.getUint8(sI) : 2 === RI ? II = WI.getUint16(sI, !1) : 3 === RI ? II = (0, QI.vb)(WI, sI, !1) : ((0, QI.M)(4 === RI), II = WI.getUint32(sI, !1)), sI += RI, yield {
+            offset: sI,
+            length: II
+          }, sI += II
         }
       },
-      xU = UU => 31 & UU,
-      LU = UU => {
-        const uU = [],
-          FU = UU.length;
-        for (let tU = 0; tU < FU; tU++) tU + 2 < FU && 0 === UU[tU] && 0 === UU[tU + 1] && 3 === UU[tU + 2] ? (uU.push(0, 0), tU += 2) : uU.push(UU[tU]);
-        return new Uint8Array(uU)
+      JI = II => 31 & II,
+      qI = II => {
+        const RI = [],
+          sI = II.length;
+        for (let WI = 0; WI < sI; WI++) WI + 2 < sI && 0 === II[WI] && 0 === II[WI + 1] && 3 === II[WI + 2] ? (RI.push(0, 0), WI += 2) : RI.push(II[WI]);
+        return new Uint8Array(RI)
       },
-      eU = new Uint8Array([0, 0, 0, 1]),
-      bU = UU => {
-        const uU = UU.reduce(((UU, uU) => UU + eU.byteLength + uU.byteLength), 0),
-          FU = new Uint8Array(uU);
-        let tU = 0;
-        for (const aU of UU) FU.set(eU, tU), tU += eU.byteLength, FU.set(aU, tU), tU += aU.byteLength;
-        return FU
+      XI = new Uint8Array([0, 0, 0, 1]),
+      wI = II => {
+        const RI = II.reduce(((II, RI) => II + XI.byteLength + RI.byteLength), 0),
+          sI = new Uint8Array(RI);
+        let WI = 0;
+        for (const QI of II) sI.set(XI, WI), WI += XI.byteLength, sI.set(QI, WI), WI += QI.byteLength;
+        return sI
       },
-      qU = (UU, uU) => {
-        const FU = UU.reduce(((UU, FU) => UU + uU + FU.byteLength), 0),
-          tU = new Uint8Array(FU);
-        let gU = 0;
-        for (const pU of UU) {
-          const UU = new DataView(tU.buffer, tU.byteOffset, tU.byteLength);
-          switch (uU) {
+      EI = (II, RI) => {
+        const sI = II.reduce(((II, sI) => II + RI + sI.byteLength), 0),
+          WI = new Uint8Array(sI);
+        let TI = 0;
+        for (const eI of II) {
+          const II = new DataView(WI.buffer, WI.byteOffset, WI.byteLength);
+          switch (RI) {
             case 1:
-              UU.setUint8(gU, pU.byteLength);
+              II.setUint8(TI, eI.byteLength);
               break;
             case 2:
-              UU.setUint16(gU, pU.byteLength, !1);
+              II.setUint16(TI, eI.byteLength, !1);
               break;
             case 3:
-              (0, aU.fd)(UU, gU, pU.byteLength, !1);
+              (0, QI.ed)(II, TI, eI.byteLength, !1);
               break;
             case 4:
-              UU.setUint32(gU, pU.byteLength, !1)
+              II.setUint32(TI, eI.byteLength, !1)
           }
-          gU += uU, tU.set(pU, gU), gU += pU.byteLength
+          TI += RI, WI.set(eI, TI), TI += eI.byteLength
         }
-        return tU
+        return WI
       },
-      CU = UU => {
+      kI = II => {
         try {
-          const uU = [],
-            FU = [],
-            tU = [];
-          for (const aU of WU(UU)) {
-            const gU = UU.subarray(aU.offset, aU.offset + aU.length),
-              pU = xU(gU[0]);
-            pU === NU.SPS ? uU.push(gU) : pU === NU.PPS ? FU.push(gU) : pU === NU.SPS_EXT && tU.push(gU)
+          const RI = [],
+            sI = [],
+            WI = [];
+          for (const QI of cI(II)) {
+            const TI = II.subarray(QI.offset, QI.offset + QI.length),
+              eI = JI(TI[0]);
+            eI === MI.SPS ? RI.push(TI) : eI === MI.PPS ? sI.push(TI) : eI === MI.SPS_EXT && WI.push(TI)
           }
-          if (0 === uU.length) return null;
-          if (0 === FU.length) return null;
-          const gU = uU[0],
-            pU = GU(gU);
-          (0, aU.P)(null !== pU);
-          const nU = 100 === pU.profileIdc || 110 === pU.profileIdc || 122 === pU.profileIdc || 144 === pU.profileIdc;
+          if (0 === RI.length) return null;
+          if (0 === sI.length) return null;
+          const TI = RI[0],
+            eI = HI(TI);
+          (0, QI.M)(null !== eI);
+          const gI = 100 === eI.profileIdc || 110 === eI.profileIdc || 122 === eI.profileIdc || 144 === eI.profileIdc;
           return {
             configurationVersion: 1,
-            avcProfileIndication: pU.profileIdc,
-            profileCompatibility: pU.constraintFlags,
-            avcLevelIndication: pU.levelIdc,
+            avcProfileIndication: eI.profileIdc,
+            profileCompatibility: eI.constraintFlags,
+            avcLevelIndication: eI.levelIdc,
             lengthSizeMinusOne: 3,
-            sequenceParameterSets: uU,
-            pictureParameterSets: FU,
-            chromaFormat: nU ? pU.chromaFormatIdc : null,
-            bitDepthLumaMinus8: nU ? pU.bitDepthLumaMinus8 : null,
-            bitDepthChromaMinus8: nU ? pU.bitDepthChromaMinus8 : null,
-            sequenceParameterSetExt: nU ? tU : null
+            sequenceParameterSets: RI,
+            pictureParameterSets: sI,
+            chromaFormat: gI ? eI.chromaFormatIdc : null,
+            bitDepthLumaMinus8: gI ? eI.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: gI ? eI.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: gI ? WI : null
           }
-        } catch (uU) {
-          return gU.b._error("Error building AVC Decoder Configuration Record:", uU), null
+        } catch (RI) {
+          return TI.e._error("Error building AVC Decoder Configuration Record:", RI), null
         }
       },
-      vU = UU => {
-        const uU = [];
-        uU.push(UU.configurationVersion), uU.push(UU.avcProfileIndication), uU.push(UU.profileCompatibility), uU.push(UU.avcLevelIndication), uU.push(252 | 3 & UU.lengthSizeMinusOne), uU.push(224 | 31 & UU.sequenceParameterSets.length);
-        for (const FU of UU.sequenceParameterSets) {
-          const UU = FU.byteLength;
-          uU.push(UU >> 8), uU.push(255 & UU);
-          for (let tU = 0; tU < UU; tU++) uU.push(FU[tU])
+      bI = II => {
+        const RI = [];
+        RI.push(II.configurationVersion), RI.push(II.avcProfileIndication), RI.push(II.profileCompatibility), RI.push(II.avcLevelIndication), RI.push(252 | 3 & II.lengthSizeMinusOne), RI.push(224 | 31 & II.sequenceParameterSets.length);
+        for (const sI of II.sequenceParameterSets) {
+          const II = sI.byteLength;
+          RI.push(II >> 8), RI.push(255 & II);
+          for (let WI = 0; WI < II; WI++) RI.push(sI[WI])
         }
-        uU.push(UU.pictureParameterSets.length);
-        for (const FU of UU.pictureParameterSets) {
-          const UU = FU.byteLength;
-          uU.push(UU >> 8), uU.push(255 & UU);
-          for (let tU = 0; tU < UU; tU++) uU.push(FU[tU])
+        RI.push(II.pictureParameterSets.length);
+        for (const sI of II.pictureParameterSets) {
+          const II = sI.byteLength;
+          RI.push(II >> 8), RI.push(255 & II);
+          for (let WI = 0; WI < II; WI++) RI.push(sI[WI])
         }
-        if ((100 === UU.avcProfileIndication || 110 === UU.avcProfileIndication || 122 === UU.avcProfileIndication || 144 === UU.avcProfileIndication) && null !== UU.chromaFormat) {
-          (0, aU.P)(null !== UU.bitDepthLumaMinus8), (0, aU.P)(null !== UU.bitDepthChromaMinus8), (0, aU.P)(null !== UU.sequenceParameterSetExt), uU.push(252 | 3 & UU.chromaFormat), uU.push(248 | 7 & UU.bitDepthLumaMinus8), uU.push(248 | 7 & UU.bitDepthChromaMinus8), uU.push(UU.sequenceParameterSetExt.length);
-          for (const FU of UU.sequenceParameterSetExt) {
-            const UU = FU.byteLength;
-            uU.push(UU >> 8), uU.push(255 & UU);
-            for (let tU = 0; tU < UU; tU++) uU.push(FU[tU])
+        if ((100 === II.avcProfileIndication || 110 === II.avcProfileIndication || 122 === II.avcProfileIndication || 144 === II.avcProfileIndication) && null !== II.chromaFormat) {
+          (0, QI.M)(null !== II.bitDepthLumaMinus8), (0, QI.M)(null !== II.bitDepthChromaMinus8), (0, QI.M)(null !== II.sequenceParameterSetExt), RI.push(252 | 3 & II.chromaFormat), RI.push(248 | 7 & II.bitDepthLumaMinus8), RI.push(248 | 7 & II.bitDepthChromaMinus8), RI.push(II.sequenceParameterSetExt.length);
+          for (const sI of II.sequenceParameterSetExt) {
+            const II = sI.byteLength;
+            RI.push(II >> 8), RI.push(255 & II);
+            for (let WI = 0; WI < II; WI++) RI.push(sI[WI])
           }
         }
-        return new Uint8Array(uU)
+        return new Uint8Array(RI)
       },
-      iU = UU => {
+      xI = II => {
         try {
-          const uU = (0, aU.qd)(UU);
-          let FU = 0;
-          const tU = uU.getUint8(FU++),
-            gU = uU.getUint8(FU++),
-            pU = uU.getUint8(FU++),
-            nU = uU.getUint8(FU++),
-            NU = 3 & uU.getUint8(FU++),
-            dU = 31 & uU.getUint8(FU++),
-            AU = [];
-          for (let aU = 0; aU < dU; aU++) {
-            const tU = uU.getUint16(FU, !1);
-            FU += 2, AU.push(UU.subarray(FU, FU + tU)), FU += tU
+          const RI = (0, QI.qd)(II);
+          let sI = 0;
+          const WI = RI.getUint8(sI++),
+            TI = RI.getUint8(sI++),
+            eI = RI.getUint8(sI++),
+            gI = RI.getUint8(sI++),
+            MI = 3 & RI.getUint8(sI++),
+            OI = 31 & RI.getUint8(sI++),
+            lI = [];
+          for (let QI = 0; QI < OI; QI++) {
+            const WI = RI.getUint16(sI, !1);
+            sI += 2, lI.push(II.subarray(sI, sI + WI)), sI += WI
           }
-          const oU = uU.getUint8(FU++),
-            WU = [];
-          for (let aU = 0; aU < oU; aU++) {
-            const tU = uU.getUint16(FU, !1);
-            FU += 2, WU.push(UU.subarray(FU, FU + tU)), FU += tU
+          const AI = RI.getUint8(sI++),
+            cI = [];
+          for (let QI = 0; QI < AI; QI++) {
+            const WI = RI.getUint16(sI, !1);
+            sI += 2, cI.push(II.subarray(sI, sI + WI)), sI += WI
           }
-          const KU = {
-            configurationVersion: tU,
-            avcProfileIndication: gU,
-            profileCompatibility: pU,
-            avcLevelIndication: nU,
-            lengthSizeMinusOne: NU,
-            sequenceParameterSets: AU,
-            pictureParameterSets: WU,
+          const zI = {
+            configurationVersion: WI,
+            avcProfileIndication: TI,
+            profileCompatibility: eI,
+            avcLevelIndication: gI,
+            lengthSizeMinusOne: MI,
+            sequenceParameterSets: lI,
+            pictureParameterSets: cI,
             chromaFormat: null,
             bitDepthLumaMinus8: null,
             bitDepthChromaMinus8: null,
             sequenceParameterSetExt: null
           };
-          if ((100 === gU || 110 === gU || 122 === gU || 144 === gU) && FU + 4 <= UU.length) {
-            const tU = 3 & uU.getUint8(FU++),
-              aU = 7 & uU.getUint8(FU++),
-              gU = 7 & uU.getUint8(FU++),
-              pU = uU.getUint8(FU++);
-            KU.chromaFormat = tU, KU.bitDepthLumaMinus8 = aU, KU.bitDepthChromaMinus8 = gU;
-            const nU = [];
-            for (let NU = 0; NU < pU; NU++) {
-              const tU = uU.getUint16(FU, !1);
-              FU += 2, nU.push(UU.subarray(FU, FU + tU)), FU += tU
+          if ((100 === TI || 110 === TI || 122 === TI || 144 === TI) && sI + 4 <= II.length) {
+            const WI = 3 & RI.getUint8(sI++),
+              QI = 7 & RI.getUint8(sI++),
+              TI = 7 & RI.getUint8(sI++),
+              eI = RI.getUint8(sI++);
+            zI.chromaFormat = WI, zI.bitDepthLumaMinus8 = QI, zI.bitDepthChromaMinus8 = TI;
+            const gI = [];
+            for (let MI = 0; MI < eI; MI++) {
+              const WI = RI.getUint16(sI, !1);
+              sI += 2, gI.push(II.subarray(sI, sI + WI)), sI += WI
             }
-            KU.sequenceParameterSetExt = nU
+            zI.sequenceParameterSetExt = gI
           }
-          return KU
-        } catch (uU) {
-          return gU.b._error("Error deserializing AVC Decoder Configuration Record:", uU), null
+          return zI
+        } catch (RI) {
+          return TI.e._error("Error deserializing AVC Decoder Configuration Record:", RI), null
         }
       },
-      sU = {
+      SI = {
         1: {
           num: 1,
           den: 1
@@ -645,497 +645,497 @@ export const modules = {
           den: 1
         }
       },
-      GU = UU => {
+      HI = II => {
         try {
-          const uU = LU(UU),
-            FU = new AU.e(uU);
-          FU.skipBits(1), FU.skipBits(2);
-          if (7 !== FU.readBits(5)) return null;
-          const gU = FU.readAlignedByte(),
-            pU = FU.readAlignedByte(),
-            nU = FU.readAlignedByte();
-          (0, aU.Dc)(FU);
-          let NU = 1,
-            dU = 0,
-            oU = 0,
-            WU = 0;
-          if (100 === gU || 110 === gU || 122 === gU || 244 === gU || 44 === gU || 83 === gU || 86 === gU || 118 === gU || 128 === gU) {
-            NU = (0, aU.Dc)(FU), 3 === NU && (WU = FU.readBits(1)), dU = (0, aU.Dc)(FU), oU = (0, aU.Dc)(FU), FU.skipBits(1);
-            if (FU.readBits(1))
-              for (let UU = 0; UU < (3 !== NU ? 8 : 12); UU++) {
-                if (FU.readBits(1)) {
-                  const uU = UU < 6 ? 16 : 64;
-                  let tU = 8,
-                    gU = 8;
-                  for (let UU = 0; UU < uU; UU++) {
-                    if (0 !== gU) {
-                      gU = (tU + (0, aU.Fc)(FU) + 256) % 256
+          const RI = qI(II),
+            sI = new lI.e(RI);
+          sI.skipBits(1), sI.skipBits(2);
+          if (7 !== sI.readBits(5)) return null;
+          const TI = sI.readAlignedByte(),
+            eI = sI.readAlignedByte(),
+            gI = sI.readAlignedByte();
+          (0, QI.Jc)(sI);
+          let MI = 1,
+            OI = 0,
+            AI = 0,
+            cI = 0;
+          if (100 === TI || 110 === TI || 122 === TI || 244 === TI || 44 === TI || 83 === TI || 86 === TI || 118 === TI || 128 === TI) {
+            MI = (0, QI.Jc)(sI), 3 === MI && (cI = sI.readBits(1)), OI = (0, QI.Jc)(sI), AI = (0, QI.Jc)(sI), sI.skipBits(1);
+            if (sI.readBits(1))
+              for (let II = 0; II < (3 !== MI ? 8 : 12); II++) {
+                if (sI.readBits(1)) {
+                  const RI = II < 6 ? 16 : 64;
+                  let WI = 8,
+                    TI = 8;
+                  for (let II = 0; II < RI; II++) {
+                    if (0 !== TI) {
+                      TI = (WI + (0, QI.Mc)(sI) + 256) % 256
                     }
-                    tU = 0 === gU ? tU : gU
+                    WI = 0 === TI ? WI : TI
                   }
                 }
               }
-          }(0, aU.Dc)(FU);
-          const KU = (0, aU.Dc)(FU);
-          if (0 === KU)(0, aU.Dc)(FU);
-          else if (1 === KU) {
-            FU.skipBits(1), (0, aU.Fc)(FU), (0, aU.Fc)(FU);
-            const UU = (0, aU.Dc)(FU);
-            for (let uU = 0; uU < UU; uU++)(0, aU.Fc)(FU)
-          }(0, aU.Dc)(FU), FU.skipBits(1);
-          const xU = (0, aU.Dc)(FU),
-            eU = (0, aU.Dc)(FU),
-            bU = 16 * (xU + 1),
-            qU = 16 * (eU + 1);
-          let CU = bU,
-            vU = qU;
-          const iU = FU.readBits(1);
-          iU || FU.skipBits(1), FU.skipBits(1);
-          if (FU.readBits(1)) {
-            const UU = (0, aU.Dc)(FU),
-              uU = (0, aU.Dc)(FU),
-              tU = (0, aU.Dc)(FU),
-              gU = (0, aU.Dc)(FU);
-            let pU, nU;
-            if (0 === (0 === WU ? NU : 0)) pU = 1, nU = 2 - iU;
+          }(0, QI.Jc)(sI);
+          const zI = (0, QI.Jc)(sI);
+          if (0 === zI)(0, QI.Jc)(sI);
+          else if (1 === zI) {
+            sI.skipBits(1), (0, QI.Mc)(sI), (0, QI.Mc)(sI);
+            const II = (0, QI.Jc)(sI);
+            for (let RI = 0; RI < II; RI++)(0, QI.Mc)(sI)
+          }(0, QI.Jc)(sI), sI.skipBits(1);
+          const JI = (0, QI.Jc)(sI),
+            XI = (0, QI.Jc)(sI),
+            wI = 16 * (JI + 1),
+            EI = 16 * (XI + 1);
+          let kI = wI,
+            bI = EI;
+          const xI = sI.readBits(1);
+          xI || sI.skipBits(1), sI.skipBits(1);
+          if (sI.readBits(1)) {
+            const II = (0, QI.Jc)(sI),
+              RI = (0, QI.Jc)(sI),
+              WI = (0, QI.Jc)(sI),
+              TI = (0, QI.Jc)(sI);
+            let eI, gI;
+            if (0 === (0 === cI ? MI : 0)) eI = 1, gI = 2 - xI;
             else {
-              pU = 3 === NU ? 1 : 2, nU = (1 === NU ? 2 : 1) * (2 - iU)
+              eI = 3 === MI ? 1 : 2, gI = (1 === MI ? 2 : 1) * (2 - xI)
             }
-            CU -= pU * (UU + uU), vU -= nU * (tU + gU)
+            kI -= eI * (II + RI), bI -= gI * (WI + TI)
           }
-          let GU = 2,
-            hU = 2,
-            EU = 2,
-            yU = 0,
-            cU = {
+          let HI = 2,
+            vI = 2,
+            KI = 2,
+            rI = 0,
+            dI = {
               num: 1,
               den: 1
             },
-            zU = null,
-            JU = null,
-            SU = null,
-            ZU = null;
-          const jU = FU.pos;
-          if (FU.readBits(1)) {
-            if (FU.readBits(1)) {
-              const UU = FU.readBits(8);
-              if (255 === UU) cU = {
-                num: FU.readBits(16),
-                den: FU.readBits(16)
+            jI = null,
+            nI = null,
+            ZI = null,
+            LI = null;
+          const CI = sI.pos;
+          if (sI.readBits(1)) {
+            if (sI.readBits(1)) {
+              const II = sI.readBits(8);
+              if (255 === II) dI = {
+                num: sI.readBits(16),
+                den: sI.readBits(16)
               };
               else {
-                const uU = sU[UU];
-                uU && (cU = uU)
+                const RI = SI[II];
+                RI && (dI = RI)
               }
             }
-            FU.readBits(1) && FU.skipBits(1);
-            if (FU.readBits(1)) {
-              FU.skipBits(3), yU = FU.readBits(1);
-              FU.readBits(1) && (GU = FU.readBits(8), hU = FU.readBits(8), EU = FU.readBits(8))
+            sI.readBits(1) && sI.skipBits(1);
+            if (sI.readBits(1)) {
+              sI.skipBits(3), rI = sI.readBits(1);
+              sI.readBits(1) && (HI = sI.readBits(8), vI = sI.readBits(8), KI = sI.readBits(8))
             }
-            FU.readBits(1) && ((0, aU.Dc)(FU), (0, aU.Dc)(FU));
-            FU.readBits(1) && (FU.skipBits(32), FU.skipBits(32), FU.skipBits(1));
-            const UU = FU.readBits(1);
-            UU && PU(FU);
-            const uU = FU.readBits(1);
-            uU && PU(FU), (UU || uU) && FU.skipBits(1), FU.skipBits(1), SU = FU.pos, ZU = FU.readBits(1), ZU && (FU.skipBits(1), (0, aU.Dc)(FU), (0, aU.Dc)(FU), (0, aU.Dc)(FU), (0, aU.Dc)(FU), zU = (0, aU.Dc)(FU), JU = (0, aU.Dc)(FU))
+            sI.readBits(1) && ((0, QI.Jc)(sI), (0, QI.Jc)(sI));
+            sI.readBits(1) && (sI.skipBits(32), sI.skipBits(32), sI.skipBits(1));
+            const II = sI.readBits(1);
+            II && pI(sI);
+            const RI = sI.readBits(1);
+            RI && pI(sI), (II || RI) && sI.skipBits(1), sI.skipBits(1), ZI = sI.pos, LI = sI.readBits(1), LI && (sI.skipBits(1), (0, QI.Jc)(sI), (0, QI.Jc)(sI), (0, QI.Jc)(sI), (0, QI.Jc)(sI), jI = (0, QI.Jc)(sI), nI = (0, QI.Jc)(sI))
           }
-          if (null === zU) {
-            (0, aU.P)(null === JU);
-            if (44 !== gU && 86 !== gU && 100 !== gU && 110 !== gU && 122 !== gU && 244 !== gU || !(16 & pU)) {
-              const UU = xU + 1,
-                uU = (2 - iU) * (eU + 1),
-                FU = tU.f.find((UU => UU.level >= nU)) ?? (0, aU.ic)(tU.f),
-                gU = Math.min(Math.floor(FU.maxDpbMbs / (UU * uU)), 16);
-              zU = gU, JU = gU
-            } else zU = 0, JU = 0
+          if (null === jI) {
+            (0, QI.M)(null === nI);
+            if (44 !== TI && 86 !== TI && 100 !== TI && 110 !== TI && 122 !== TI && 244 !== TI || !(16 & eI)) {
+              const II = JI + 1,
+                RI = (2 - xI) * (XI + 1),
+                sI = WI.i.find((II => II.level >= gI)) ?? (0, QI.pc)(WI.i),
+                TI = Math.min(Math.floor(sI.maxDpbMbs / (II * RI)), 16);
+              jI = TI, nI = TI
+            } else jI = 0, nI = 0
           }
-          return (0, aU.P)(null !== JU), {
-            emulationUnpreventedBytes: uU,
-            profileIdc: gU,
-            constraintFlags: pU,
-            levelIdc: nU,
-            frameMbsOnlyFlag: iU,
-            chromaFormatIdc: NU,
-            bitDepthLumaMinus8: dU,
-            bitDepthChromaMinus8: oU,
-            codedWidth: bU,
-            codedHeight: qU,
-            displayWidth: CU,
-            displayHeight: vU,
-            pixelAspectRatio: cU,
-            colourPrimaries: GU,
-            matrixCoefficients: EU,
-            transferCharacteristics: hU,
-            fullRangeFlag: yU,
-            numReorderFrames: zU,
-            maxDecFrameBuffering: JU,
-            vuiParametersFlagBitOffset: jU,
-            bitstreamRestrictionFlagBitOffset: SU,
-            bitstreamRestrictionFlag: ZU
+          return (0, QI.M)(null !== nI), {
+            emulationUnpreventedBytes: RI,
+            profileIdc: TI,
+            constraintFlags: eI,
+            levelIdc: gI,
+            frameMbsOnlyFlag: xI,
+            chromaFormatIdc: MI,
+            bitDepthLumaMinus8: OI,
+            bitDepthChromaMinus8: AI,
+            codedWidth: wI,
+            codedHeight: EI,
+            displayWidth: kI,
+            displayHeight: bI,
+            pixelAspectRatio: dI,
+            colourPrimaries: HI,
+            matrixCoefficients: KI,
+            transferCharacteristics: vI,
+            fullRangeFlag: rI,
+            numReorderFrames: jI,
+            maxDecFrameBuffering: nI,
+            vuiParametersFlagBitOffset: CI,
+            bitstreamRestrictionFlagBitOffset: ZI,
+            bitstreamRestrictionFlag: LI
           }
-        } catch (uU) {
-          return gU.b._error("Error parsing AVC SPS:", uU), null
+        } catch (RI) {
+          return TI.e._error("Error parsing AVC SPS:", RI), null
         }
       },
-      PU = UU => {
-        const uU = (0, aU.Dc)(UU);
-        UU.skipBits(4), UU.skipBits(4);
-        for (let FU = 0; FU <= uU; FU++)(0, aU.Dc)(UU), (0, aU.Dc)(UU), UU.skipBits(1);
-        UU.skipBits(5), UU.skipBits(5), UU.skipBits(5), UU.skipBits(5)
+      pI = II => {
+        const RI = (0, QI.Jc)(II);
+        II.skipBits(4), II.skipBits(4);
+        for (let sI = 0; sI <= RI; sI++)(0, QI.Jc)(II), (0, QI.Jc)(II), II.skipBits(1);
+        II.skipBits(5), II.skipBits(5), II.skipBits(5), II.skipBits(5)
       },
-      hU = (UU, uU) => {
-        if (uU.description) {
-          const FU = 3 & (0, aU.td)(uU.description)[21];
-          return KU(UU, FU + 1)
+      vI = (II, RI) => {
+        if (RI.description) {
+          const sI = 3 & (0, QI.td)(RI.description)[21];
+          return zI(II, sI + 1)
         }
-        return WU(UU)
+        return cI(II)
       },
-      EU = UU => UU >> 1 & 63,
-      yU = UU => {
+      KI = II => II >> 1 & 63,
+      rI = II => {
         try {
-          const uU = [],
-            FU = [],
-            tU = [],
-            pU = [];
-          for (const aU of WU(UU)) {
-            const gU = UU.subarray(aU.offset, aU.offset + aU.length),
-              nU = EU(gU[0]);
-            nU === dU.VPS_NUT ? uU.push(gU) : nU === dU.SPS_NUT ? FU.push(gU) : nU === dU.PPS_NUT ? tU.push(gU) : nU !== dU.PREFIX_SEI_NUT && nU !== dU.SUFFIX_SEI_NUT || pU.push(gU)
+          const RI = [],
+            sI = [],
+            WI = [],
+            eI = [];
+          for (const QI of cI(II)) {
+            const TI = II.subarray(QI.offset, QI.offset + QI.length),
+              gI = KI(TI[0]);
+            gI === OI.VPS_NUT ? RI.push(TI) : gI === OI.SPS_NUT ? sI.push(TI) : gI === OI.PPS_NUT ? WI.push(TI) : gI !== OI.PREFIX_SEI_NUT && gI !== OI.SUFFIX_SEI_NUT || eI.push(TI)
           }
-          if (0 === FU.length || 0 === tU.length) return null;
-          const nU = (UU => {
+          if (0 === sI.length || 0 === WI.length) return null;
+          const gI = (II => {
             try {
-              const uU = new AU.e(LU(UU));
-              uU.skipBits(16), uU.readBits(4);
-              const FU = uU.readBits(3),
-                tU = uU.readBits(1),
+              const RI = new lI.e(qI(II));
+              RI.skipBits(16), RI.readBits(4);
+              const sI = RI.readBits(3),
+                WI = RI.readBits(1),
                 {
-                  general_profile_space: gU,
-                  general_tier_flag: pU,
-                  general_profile_idc: nU,
-                  general_profile_compatibility_flags: NU,
-                  general_constraint_indicator_flags: dU,
-                  general_level_idc: oU
-                } = cU(uU, FU);
-              (0, aU.Dc)(uU);
-              const WU = (0, aU.Dc)(uU);
-              let KU = 0;
-              3 === WU && (KU = uU.readBits(1));
-              const xU = (0, aU.Dc)(uU),
-                eU = (0, aU.Dc)(uU);
-              let bU = xU,
-                qU = eU;
-              if (uU.readBits(1)) {
-                const UU = (0, aU.Dc)(uU),
-                  FU = (0, aU.Dc)(uU),
-                  tU = (0, aU.Dc)(uU),
-                  gU = (0, aU.Dc)(uU);
-                let pU = 1,
-                  nU = 1;
-                const NU = 0 === KU ? WU : 0;
-                1 === NU ? (pU = 2, nU = 2) : 2 === NU && (pU = 2, nU = 1), bU -= (UU + FU) * pU, qU -= (tU + gU) * nU
+                  general_profile_space: TI,
+                  general_tier_flag: eI,
+                  general_profile_idc: gI,
+                  general_profile_compatibility_flags: MI,
+                  general_constraint_indicator_flags: OI,
+                  general_level_idc: AI
+                } = dI(RI, sI);
+              (0, QI.Jc)(RI);
+              const cI = (0, QI.Jc)(RI);
+              let zI = 0;
+              3 === cI && (zI = RI.readBits(1));
+              const JI = (0, QI.Jc)(RI),
+                XI = (0, QI.Jc)(RI);
+              let wI = JI,
+                EI = XI;
+              if (RI.readBits(1)) {
+                const II = (0, QI.Jc)(RI),
+                  sI = (0, QI.Jc)(RI),
+                  WI = (0, QI.Jc)(RI),
+                  TI = (0, QI.Jc)(RI);
+                let eI = 1,
+                  gI = 1;
+                const MI = 0 === zI ? cI : 0;
+                1 === MI ? (eI = 2, gI = 2) : 2 === MI && (eI = 2, gI = 1), wI -= (II + sI) * eI, EI -= (WI + TI) * gI
               }
-              const CU = (0, aU.Dc)(uU),
-                vU = (0, aU.Dc)(uU);
-              (0, aU.Dc)(uU);
-              const iU = uU.readBits(1);
-              let sU = 0;
-              for (let UU = iU ? 0 : FU; UU <= FU; UU++)(0, aU.Dc)(uU), sU = (0, aU.Dc)(uU), (0, aU.Dc)(uU);
-              (0, aU.Dc)(uU), (0, aU.Dc)(uU), (0, aU.Dc)(uU), (0, aU.Dc)(uU), (0, aU.Dc)(uU), (0, aU.Dc)(uU), uU.readBits(1) && uU.readBits(1) && zU(uU), uU.skipBits(1), uU.skipBits(1), uU.readBits(1) && (uU.skipBits(4), uU.skipBits(4), (0, aU.Dc)(uU), (0, aU.Dc)(uU), uU.skipBits(1));
-              const GU = (0, aU.Dc)(uU);
-              if (JU(uU, GU), uU.readBits(1)) {
-                const UU = (0, aU.Dc)(uU);
-                for (let FU = 0; FU < UU; FU++)(0, aU.Dc)(uU), uU.skipBits(1)
+              const kI = (0, QI.Jc)(RI),
+                bI = (0, QI.Jc)(RI);
+              (0, QI.Jc)(RI);
+              const xI = RI.readBits(1);
+              let SI = 0;
+              for (let II = xI ? 0 : sI; II <= sI; II++)(0, QI.Jc)(RI), SI = (0, QI.Jc)(RI), (0, QI.Jc)(RI);
+              (0, QI.Jc)(RI), (0, QI.Jc)(RI), (0, QI.Jc)(RI), (0, QI.Jc)(RI), (0, QI.Jc)(RI), (0, QI.Jc)(RI), RI.readBits(1) && RI.readBits(1) && jI(RI), RI.skipBits(1), RI.skipBits(1), RI.readBits(1) && (RI.skipBits(4), RI.skipBits(4), (0, QI.Jc)(RI), (0, QI.Jc)(RI), RI.skipBits(1));
+              const HI = (0, QI.Jc)(RI);
+              if (nI(RI, HI), RI.readBits(1)) {
+                const II = (0, QI.Jc)(RI);
+                for (let sI = 0; sI < II; sI++)(0, QI.Jc)(RI), RI.skipBits(1)
               }
-              uU.skipBits(1), uU.skipBits(1);
-              let PU = 2,
-                hU = 2,
-                EU = 2,
-                yU = 0,
-                SU = 0,
-                jU = {
+              RI.skipBits(1), RI.skipBits(1);
+              let pI = 2,
+                vI = 2,
+                KI = 2,
+                rI = 0,
+                ZI = 0,
+                CI = {
                   num: 1,
                   den: 1
                 };
-              if (uU.readBits(1)) {
-                const UU = ZU(uU, FU);
-                jU = UU.pixelAspectRatio, PU = UU.colourPrimaries, hU = UU.transferCharacteristics, EU = UU.matrixCoefficients, yU = UU.fullRangeFlag, SU = UU.minSpatialSegmentationIdc
+              if (RI.readBits(1)) {
+                const II = LI(RI, sI);
+                CI = II.pixelAspectRatio, pI = II.colourPrimaries, vI = II.transferCharacteristics, KI = II.matrixCoefficients, rI = II.fullRangeFlag, ZI = II.minSpatialSegmentationIdc
               }
               return {
-                displayWidth: bU,
-                displayHeight: qU,
-                pixelAspectRatio: jU,
-                colourPrimaries: PU,
-                transferCharacteristics: hU,
-                matrixCoefficients: EU,
-                fullRangeFlag: yU,
-                maxDecFrameBuffering: sU + 1,
-                spsMaxSubLayersMinus1: FU,
-                spsTemporalIdNestingFlag: tU,
-                generalProfileSpace: gU,
-                generalTierFlag: pU,
-                generalProfileIdc: nU,
-                generalProfileCompatibilityFlags: NU,
-                generalConstraintIndicatorFlags: dU,
-                generalLevelIdc: oU,
-                chromaFormatIdc: WU,
-                bitDepthLumaMinus8: CU,
-                bitDepthChromaMinus8: vU,
-                minSpatialSegmentationIdc: SU
+                displayWidth: wI,
+                displayHeight: EI,
+                pixelAspectRatio: CI,
+                colourPrimaries: pI,
+                transferCharacteristics: vI,
+                matrixCoefficients: KI,
+                fullRangeFlag: rI,
+                maxDecFrameBuffering: SI + 1,
+                spsMaxSubLayersMinus1: sI,
+                spsTemporalIdNestingFlag: WI,
+                generalProfileSpace: TI,
+                generalTierFlag: eI,
+                generalProfileIdc: gI,
+                generalProfileCompatibilityFlags: MI,
+                generalConstraintIndicatorFlags: OI,
+                generalLevelIdc: AI,
+                chromaFormatIdc: cI,
+                bitDepthLumaMinus8: kI,
+                bitDepthChromaMinus8: bI,
+                minSpatialSegmentationIdc: ZI
               }
-            } catch (uU) {
-              return gU.b._error("Error parsing HEVC SPS:", uU), null
+            } catch (RI) {
+              return TI.e._error("Error parsing HEVC SPS:", RI), null
             }
-          })(FU[0]);
-          if (!nU) return null;
-          let NU = 0;
-          if (tU.length > 0) {
-            const UU = tU[0],
-              uU = new AU.e(LU(UU));
-            uU.skipBits(16), (0, aU.Dc)(uU), (0, aU.Dc)(uU), uU.skipBits(1), uU.skipBits(1), uU.skipBits(3), uU.skipBits(1), uU.skipBits(1), (0, aU.Dc)(uU), (0, aU.Dc)(uU), (0, aU.Fc)(uU), uU.skipBits(1), uU.skipBits(1), uU.readBits(1) && (0, aU.Dc)(uU), (0, aU.Fc)(uU), (0, aU.Fc)(uU), uU.skipBits(1), uU.skipBits(1), uU.skipBits(1), uU.skipBits(1);
-            const FU = uU.readBits(1),
-              gU = uU.readBits(1);
-            NU = FU || gU ? FU && !gU ? 2 : !FU && gU ? 3 : 0 : 0
+          })(sI[0]);
+          if (!gI) return null;
+          let MI = 0;
+          if (WI.length > 0) {
+            const II = WI[0],
+              RI = new lI.e(qI(II));
+            RI.skipBits(16), (0, QI.Jc)(RI), (0, QI.Jc)(RI), RI.skipBits(1), RI.skipBits(1), RI.skipBits(3), RI.skipBits(1), RI.skipBits(1), (0, QI.Jc)(RI), (0, QI.Jc)(RI), (0, QI.Mc)(RI), RI.skipBits(1), RI.skipBits(1), RI.readBits(1) && (0, QI.Jc)(RI), (0, QI.Mc)(RI), (0, QI.Mc)(RI), RI.skipBits(1), RI.skipBits(1), RI.skipBits(1), RI.skipBits(1);
+            const sI = RI.readBits(1),
+              TI = RI.readBits(1);
+            MI = sI || TI ? sI && !TI ? 2 : !sI && TI ? 3 : 0 : 0
           }
-          const oU = [...uU.length ? [{
+          const AI = [...RI.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: dU.VPS_NUT,
-            nalUnits: uU
-          }] : [], ...FU.length ? [{
+            nalUnitType: OI.VPS_NUT,
+            nalUnits: RI
+          }] : [], ...sI.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: dU.SPS_NUT,
-            nalUnits: FU
-          }] : [], ...tU.length ? [{
+            nalUnitType: OI.SPS_NUT,
+            nalUnits: sI
+          }] : [], ...WI.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: dU.PPS_NUT,
-            nalUnits: tU
-          }] : [], ...pU.length ? [{
+            nalUnitType: OI.PPS_NUT,
+            nalUnits: WI
+          }] : [], ...eI.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: EU(pU[0][0]),
-            nalUnits: pU
+            nalUnitType: KI(eI[0][0]),
+            nalUnits: eI
           }] : []];
           return {
             configurationVersion: 1,
-            generalProfileSpace: nU.generalProfileSpace,
-            generalTierFlag: nU.generalTierFlag,
-            generalProfileIdc: nU.generalProfileIdc,
-            generalProfileCompatibilityFlags: nU.generalProfileCompatibilityFlags,
-            generalConstraintIndicatorFlags: nU.generalConstraintIndicatorFlags,
-            generalLevelIdc: nU.generalLevelIdc,
-            minSpatialSegmentationIdc: nU.minSpatialSegmentationIdc,
-            parallelismType: NU,
-            chromaFormatIdc: nU.chromaFormatIdc,
-            bitDepthLumaMinus8: nU.bitDepthLumaMinus8,
-            bitDepthChromaMinus8: nU.bitDepthChromaMinus8,
+            generalProfileSpace: gI.generalProfileSpace,
+            generalTierFlag: gI.generalTierFlag,
+            generalProfileIdc: gI.generalProfileIdc,
+            generalProfileCompatibilityFlags: gI.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: gI.generalConstraintIndicatorFlags,
+            generalLevelIdc: gI.generalLevelIdc,
+            minSpatialSegmentationIdc: gI.minSpatialSegmentationIdc,
+            parallelismType: MI,
+            chromaFormatIdc: gI.chromaFormatIdc,
+            bitDepthLumaMinus8: gI.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: gI.bitDepthChromaMinus8,
             avgFrameRate: 0,
             constantFrameRate: 0,
-            numTemporalLayers: nU.spsMaxSubLayersMinus1 + 1,
-            temporalIdNested: nU.spsTemporalIdNestingFlag,
+            numTemporalLayers: gI.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: gI.spsTemporalIdNestingFlag,
             lengthSizeMinusOne: 3,
-            arrays: oU
+            arrays: AI
           }
-        } catch (uU) {
-          return gU.b._error("Error building HEVC Decoder Configuration Record:", uU), null
+        } catch (RI) {
+          return TI.e._error("Error building HEVC Decoder Configuration Record:", RI), null
         }
       },
-      cU = (UU, uU) => {
-        const FU = UU.readBits(2),
-          tU = UU.readBits(1),
-          aU = UU.readBits(5);
-        let gU = 0;
-        for (let AU = 0; AU < 32; AU++) gU = gU << 1 | UU.readBits(1);
-        const pU = new Uint8Array(6);
-        for (let AU = 0; AU < 6; AU++) pU[AU] = UU.readBits(8);
-        const nU = UU.readBits(8),
-          NU = [],
-          dU = [];
-        for (let AU = 0; AU < uU; AU++) NU.push(UU.readBits(1)), dU.push(UU.readBits(1));
-        if (uU > 0)
-          for (let AU = uU; AU < 8; AU++) UU.skipBits(2);
-        for (let AU = 0; AU < uU; AU++) NU[AU] && UU.skipBits(88), dU[AU] && UU.skipBits(8);
+      dI = (II, RI) => {
+        const sI = II.readBits(2),
+          WI = II.readBits(1),
+          QI = II.readBits(5);
+        let TI = 0;
+        for (let lI = 0; lI < 32; lI++) TI = TI << 1 | II.readBits(1);
+        const eI = new Uint8Array(6);
+        for (let lI = 0; lI < 6; lI++) eI[lI] = II.readBits(8);
+        const gI = II.readBits(8),
+          MI = [],
+          OI = [];
+        for (let lI = 0; lI < RI; lI++) MI.push(II.readBits(1)), OI.push(II.readBits(1));
+        if (RI > 0)
+          for (let lI = RI; lI < 8; lI++) II.skipBits(2);
+        for (let lI = 0; lI < RI; lI++) MI[lI] && II.skipBits(88), OI[lI] && II.skipBits(8);
         return {
-          general_profile_space: FU,
-          general_tier_flag: tU,
-          general_profile_idc: aU,
-          general_profile_compatibility_flags: gU,
-          general_constraint_indicator_flags: pU,
-          general_level_idc: nU
+          general_profile_space: sI,
+          general_tier_flag: WI,
+          general_profile_idc: QI,
+          general_profile_compatibility_flags: TI,
+          general_constraint_indicator_flags: eI,
+          general_level_idc: gI
         }
       },
-      zU = UU => {
-        for (let uU = 0; uU < 4; uU++)
-          for (let FU = 0; FU < (3 === uU ? 2 : 6); FU++) {
-            if (UU.readBits(1)) {
-              const FU = Math.min(64, 1 << 4 + (uU << 1));
-              uU > 1 && (0, aU.Fc)(UU);
-              for (let uU = 0; uU < FU; uU++)(0, aU.Fc)(UU)
-            } else(0, aU.Dc)(UU)
+      jI = II => {
+        for (let RI = 0; RI < 4; RI++)
+          for (let sI = 0; sI < (3 === RI ? 2 : 6); sI++) {
+            if (II.readBits(1)) {
+              const sI = Math.min(64, 1 << 4 + (RI << 1));
+              RI > 1 && (0, QI.Mc)(II);
+              for (let RI = 0; RI < sI; RI++)(0, QI.Mc)(II)
+            } else(0, QI.Jc)(II)
           }
       },
-      JU = (UU, uU) => {
-        const FU = [];
-        for (let tU = 0; tU < uU; tU++) FU[tU] = SU(UU, tU, uU, FU)
+      nI = (II, RI) => {
+        const sI = [];
+        for (let WI = 0; WI < RI; WI++) sI[WI] = ZI(II, WI, RI, sI)
       },
-      SU = (UU, uU, FU, tU) => {
-        let gU = 0,
-          pU = 0,
-          nU = 0;
-        if (0 !== uU && (pU = UU.readBits(1)), pU) {
-          if (uU === FU) {
-            nU = uU - ((0, aU.Dc)(UU) + 1)
-          } else nU = uU - 1;
-          UU.readBits(1), (0, aU.Dc)(UU);
-          const pU = tU[nU] ?? 0;
-          for (let uU = 0; uU <= pU; uU++) {
-            UU.readBits(1) || UU.readBits(1)
+      ZI = (II, RI, sI, WI) => {
+        let TI = 0,
+          eI = 0,
+          gI = 0;
+        if (0 !== RI && (eI = II.readBits(1)), eI) {
+          if (RI === sI) {
+            gI = RI - ((0, QI.Jc)(II) + 1)
+          } else gI = RI - 1;
+          II.readBits(1), (0, QI.Jc)(II);
+          const eI = WI[gI] ?? 0;
+          for (let RI = 0; RI <= eI; RI++) {
+            II.readBits(1) || II.readBits(1)
           }
-          gU = tU[nU]
+          TI = WI[gI]
         } else {
-          const uU = (0, aU.Dc)(UU),
-            FU = (0, aU.Dc)(UU);
-          for (let tU = 0; tU < uU; tU++)(0, aU.Dc)(UU), UU.readBits(1);
-          for (let tU = 0; tU < FU; tU++)(0, aU.Dc)(UU), UU.readBits(1);
-          gU = uU + FU
+          const RI = (0, QI.Jc)(II),
+            sI = (0, QI.Jc)(II);
+          for (let WI = 0; WI < RI; WI++)(0, QI.Jc)(II), II.readBits(1);
+          for (let WI = 0; WI < sI; WI++)(0, QI.Jc)(II), II.readBits(1);
+          TI = RI + sI
         }
-        return gU
+        return TI
       },
-      ZU = (UU, uU) => {
-        let FU = 2,
-          tU = 2,
-          gU = 2,
-          pU = 0,
-          nU = 0,
-          NU = {
+      LI = (II, RI) => {
+        let sI = 2,
+          WI = 2,
+          TI = 2,
+          eI = 0,
+          gI = 0,
+          MI = {
             num: 1,
             den: 1
           };
-        if (UU.readBits(1)) {
-          const uU = UU.readBits(8);
-          if (255 === uU) NU = {
-            num: UU.readBits(16),
-            den: UU.readBits(16)
+        if (II.readBits(1)) {
+          const RI = II.readBits(8);
+          if (255 === RI) MI = {
+            num: II.readBits(16),
+            den: II.readBits(16)
           };
           else {
-            const UU = sU[uU];
-            UU && (NU = UU)
+            const II = SI[RI];
+            II && (MI = II)
           }
         }
-        return UU.readBits(1) && UU.readBits(1), UU.readBits(1) && (UU.readBits(3), pU = UU.readBits(1), UU.readBits(1) && (FU = UU.readBits(8), tU = UU.readBits(8), gU = UU.readBits(8))), UU.readBits(1) && ((0, aU.Dc)(UU), (0, aU.Dc)(UU)), UU.readBits(1), UU.readBits(1), UU.readBits(1), UU.readBits(1) && ((0, aU.Dc)(UU), (0, aU.Dc)(UU), (0, aU.Dc)(UU), (0, aU.Dc)(UU)), UU.readBits(1) && (UU.readBits(32), UU.readBits(32), UU.readBits(1) && (0, aU.Dc)(UU), UU.readBits(1) && jU(UU, !0, uU)), UU.readBits(1) && (UU.readBits(1), UU.readBits(1), UU.readBits(1), nU = (0, aU.Dc)(UU), (0, aU.Dc)(UU), (0, aU.Dc)(UU), (0, aU.Dc)(UU), (0, aU.Dc)(UU)), {
-          pixelAspectRatio: NU,
-          colourPrimaries: FU,
-          transferCharacteristics: tU,
-          matrixCoefficients: gU,
-          fullRangeFlag: pU,
-          minSpatialSegmentationIdc: nU
+        return II.readBits(1) && II.readBits(1), II.readBits(1) && (II.readBits(3), eI = II.readBits(1), II.readBits(1) && (sI = II.readBits(8), WI = II.readBits(8), TI = II.readBits(8))), II.readBits(1) && ((0, QI.Jc)(II), (0, QI.Jc)(II)), II.readBits(1), II.readBits(1), II.readBits(1), II.readBits(1) && ((0, QI.Jc)(II), (0, QI.Jc)(II), (0, QI.Jc)(II), (0, QI.Jc)(II)), II.readBits(1) && (II.readBits(32), II.readBits(32), II.readBits(1) && (0, QI.Jc)(II), II.readBits(1) && CI(II, !0, RI)), II.readBits(1) && (II.readBits(1), II.readBits(1), II.readBits(1), gI = (0, QI.Jc)(II), (0, QI.Jc)(II), (0, QI.Jc)(II), (0, QI.Jc)(II), (0, QI.Jc)(II)), {
+          pixelAspectRatio: MI,
+          colourPrimaries: sI,
+          transferCharacteristics: WI,
+          matrixCoefficients: TI,
+          fullRangeFlag: eI,
+          minSpatialSegmentationIdc: gI
         }
       },
-      jU = (UU, uU, FU) => {
-        let tU = !1,
-          gU = !1,
-          pU = !1;
-        uU && (tU = 1 === UU.readBits(1), gU = 1 === UU.readBits(1), (tU || gU) && (pU = 1 === UU.readBits(1), pU && (UU.readBits(8), UU.readBits(5), UU.readBits(1), UU.readBits(5)), UU.readBits(4), UU.readBits(4), pU && UU.readBits(4), UU.readBits(5), UU.readBits(5), UU.readBits(5)));
-        for (let nU = 0; nU <= FU; nU++) {
-          let uU = !0;
-          1 === UU.readBits(1) || (uU = 1 === UU.readBits(1));
-          let FU = !1;
-          uU ? (0, aU.Dc)(UU) : FU = 1 === UU.readBits(1);
-          let nU = 1;
-          if (!FU) {
-            nU = (0, aU.Dc)(UU) + 1
+      CI = (II, RI, sI) => {
+        let WI = !1,
+          TI = !1,
+          eI = !1;
+        RI && (WI = 1 === II.readBits(1), TI = 1 === II.readBits(1), (WI || TI) && (eI = 1 === II.readBits(1), eI && (II.readBits(8), II.readBits(5), II.readBits(1), II.readBits(5)), II.readBits(4), II.readBits(4), eI && II.readBits(4), II.readBits(5), II.readBits(5), II.readBits(5)));
+        for (let gI = 0; gI <= sI; gI++) {
+          let RI = !0;
+          1 === II.readBits(1) || (RI = 1 === II.readBits(1));
+          let sI = !1;
+          RI ? (0, QI.Jc)(II) : sI = 1 === II.readBits(1);
+          let gI = 1;
+          if (!sI) {
+            gI = (0, QI.Jc)(II) + 1
           }
-          tU && QU(UU, nU, pU), gU && QU(UU, nU, pU)
+          WI && FI(II, gI, eI), TI && FI(II, gI, eI)
         }
       },
-      QU = (UU, uU, FU) => {
-        for (let tU = 0; tU < uU; tU++)(0, aU.Dc)(UU), (0, aU.Dc)(UU), FU && ((0, aU.Dc)(UU), (0, aU.Dc)(UU)), UU.readBits(1)
+      FI = (II, RI, sI) => {
+        for (let WI = 0; WI < RI; WI++)(0, QI.Jc)(II), (0, QI.Jc)(II), sI && ((0, QI.Jc)(II), (0, QI.Jc)(II)), II.readBits(1)
       },
-      rU = UU => {
-        const uU = [];
-        uU.push(UU.configurationVersion), uU.push((3 & UU.generalProfileSpace) << 6 | (1 & UU.generalTierFlag) << 5 | 31 & UU.generalProfileIdc), uU.push(UU.generalProfileCompatibilityFlags >>> 24 & 255), uU.push(UU.generalProfileCompatibilityFlags >>> 16 & 255), uU.push(UU.generalProfileCompatibilityFlags >>> 8 & 255), uU.push(255 & UU.generalProfileCompatibilityFlags), uU.push(...UU.generalConstraintIndicatorFlags), uU.push(255 & UU.generalLevelIdc), uU.push(240 | UU.minSpatialSegmentationIdc >> 8 & 15), uU.push(255 & UU.minSpatialSegmentationIdc), uU.push(252 | 3 & UU.parallelismType), uU.push(252 | 3 & UU.chromaFormatIdc), uU.push(248 | 7 & UU.bitDepthLumaMinus8), uU.push(248 | 7 & UU.bitDepthChromaMinus8), uU.push(UU.avgFrameRate >> 8 & 255), uU.push(255 & UU.avgFrameRate), uU.push((3 & UU.constantFrameRate) << 6 | (7 & UU.numTemporalLayers) << 3 | (1 & UU.temporalIdNested) << 2 | 3 & UU.lengthSizeMinusOne), uU.push(255 & UU.arrays.length);
-        for (const FU of UU.arrays) {
-          uU.push((1 & FU.arrayCompleteness) << 7 | 63 & FU.nalUnitType), uU.push(FU.nalUnits.length >> 8 & 255), uU.push(255 & FU.nalUnits.length);
-          for (const UU of FU.nalUnits) {
-            uU.push(UU.length >> 8 & 255), uU.push(255 & UU.length);
-            for (let FU = 0; FU < UU.length; FU++) uU.push(UU[FU])
+      iI = II => {
+        const RI = [];
+        RI.push(II.configurationVersion), RI.push((3 & II.generalProfileSpace) << 6 | (1 & II.generalTierFlag) << 5 | 31 & II.generalProfileIdc), RI.push(II.generalProfileCompatibilityFlags >>> 24 & 255), RI.push(II.generalProfileCompatibilityFlags >>> 16 & 255), RI.push(II.generalProfileCompatibilityFlags >>> 8 & 255), RI.push(255 & II.generalProfileCompatibilityFlags), RI.push(...II.generalConstraintIndicatorFlags), RI.push(255 & II.generalLevelIdc), RI.push(240 | II.minSpatialSegmentationIdc >> 8 & 15), RI.push(255 & II.minSpatialSegmentationIdc), RI.push(252 | 3 & II.parallelismType), RI.push(252 | 3 & II.chromaFormatIdc), RI.push(248 | 7 & II.bitDepthLumaMinus8), RI.push(248 | 7 & II.bitDepthChromaMinus8), RI.push(II.avgFrameRate >> 8 & 255), RI.push(255 & II.avgFrameRate), RI.push((3 & II.constantFrameRate) << 6 | (7 & II.numTemporalLayers) << 3 | (1 & II.temporalIdNested) << 2 | 3 & II.lengthSizeMinusOne), RI.push(255 & II.arrays.length);
+        for (const sI of II.arrays) {
+          RI.push((1 & sI.arrayCompleteness) << 7 | 63 & sI.nalUnitType), RI.push(sI.nalUnits.length >> 8 & 255), RI.push(255 & sI.nalUnits.length);
+          for (const II of sI.nalUnits) {
+            RI.push(II.length >> 8 & 255), RI.push(255 & II.length);
+            for (let sI = 0; sI < II.length; sI++) RI.push(II[sI])
           }
         }
-        return new Uint8Array(uU)
+        return new Uint8Array(RI)
       },
-      IU = UU => {
+      mI = II => {
         try {
-          const uU = (0, aU.qd)(UU);
-          let FU = 0;
-          const tU = uU.getUint8(FU++),
-            gU = uU.getUint8(FU++),
-            pU = gU >> 6 & 3,
-            nU = gU >> 5 & 1,
-            NU = 31 & gU,
-            dU = uU.getUint32(FU, !1);
-          FU += 4;
-          const AU = UU.subarray(FU, FU + 6);
-          FU += 6;
-          const oU = uU.getUint8(FU++),
-            WU = (15 & uU.getUint8(FU++)) << 8 | uU.getUint8(FU++),
-            KU = 3 & uU.getUint8(FU++),
-            xU = 3 & uU.getUint8(FU++),
-            LU = 7 & uU.getUint8(FU++),
-            eU = 7 & uU.getUint8(FU++),
-            bU = uU.getUint16(FU, !1);
-          FU += 2;
-          const qU = uU.getUint8(FU++),
-            CU = qU >> 6 & 3,
-            vU = qU >> 3 & 7,
-            iU = qU >> 2 & 1,
-            sU = 3 & qU,
-            GU = uU.getUint8(FU++),
-            PU = [];
-          for (let aU = 0; aU < GU; aU++) {
-            const tU = uU.getUint8(FU++),
-              aU = tU >> 7 & 1,
-              gU = 63 & tU,
-              pU = uU.getUint16(FU, !1);
-            FU += 2;
-            const nU = [];
-            for (let NU = 0; NU < pU; NU++) {
-              const tU = uU.getUint16(FU, !1);
-              FU += 2, nU.push(UU.subarray(FU, FU + tU)), FU += tU
+          const RI = (0, QI.qd)(II);
+          let sI = 0;
+          const WI = RI.getUint8(sI++),
+            TI = RI.getUint8(sI++),
+            eI = TI >> 6 & 3,
+            gI = TI >> 5 & 1,
+            MI = 31 & TI,
+            OI = RI.getUint32(sI, !1);
+          sI += 4;
+          const lI = II.subarray(sI, sI + 6);
+          sI += 6;
+          const AI = RI.getUint8(sI++),
+            cI = (15 & RI.getUint8(sI++)) << 8 | RI.getUint8(sI++),
+            zI = 3 & RI.getUint8(sI++),
+            JI = 3 & RI.getUint8(sI++),
+            qI = 7 & RI.getUint8(sI++),
+            XI = 7 & RI.getUint8(sI++),
+            wI = RI.getUint16(sI, !1);
+          sI += 2;
+          const EI = RI.getUint8(sI++),
+            kI = EI >> 6 & 3,
+            bI = EI >> 3 & 7,
+            xI = EI >> 2 & 1,
+            SI = 3 & EI,
+            HI = RI.getUint8(sI++),
+            pI = [];
+          for (let QI = 0; QI < HI; QI++) {
+            const WI = RI.getUint8(sI++),
+              QI = WI >> 7 & 1,
+              TI = 63 & WI,
+              eI = RI.getUint16(sI, !1);
+            sI += 2;
+            const gI = [];
+            for (let MI = 0; MI < eI; MI++) {
+              const WI = RI.getUint16(sI, !1);
+              sI += 2, gI.push(II.subarray(sI, sI + WI)), sI += WI
             }
-            PU.push({
-              arrayCompleteness: aU,
-              nalUnitType: gU,
-              nalUnits: nU
+            pI.push({
+              arrayCompleteness: QI,
+              nalUnitType: TI,
+              nalUnits: gI
             })
           }
           return {
-            configurationVersion: tU,
-            generalProfileSpace: pU,
-            generalTierFlag: nU,
-            generalProfileIdc: NU,
-            generalProfileCompatibilityFlags: dU,
-            generalConstraintIndicatorFlags: AU,
-            generalLevelIdc: oU,
-            minSpatialSegmentationIdc: WU,
-            parallelismType: KU,
-            chromaFormatIdc: xU,
-            bitDepthLumaMinus8: LU,
-            bitDepthChromaMinus8: eU,
-            avgFrameRate: bU,
-            constantFrameRate: CU,
-            numTemporalLayers: vU,
-            temporalIdNested: iU,
-            lengthSizeMinusOne: sU,
-            arrays: PU
+            configurationVersion: WI,
+            generalProfileSpace: eI,
+            generalTierFlag: gI,
+            generalProfileIdc: MI,
+            generalProfileCompatibilityFlags: OI,
+            generalConstraintIndicatorFlags: lI,
+            generalLevelIdc: AI,
+            minSpatialSegmentationIdc: cI,
+            parallelismType: zI,
+            chromaFormatIdc: JI,
+            bitDepthLumaMinus8: qI,
+            bitDepthChromaMinus8: XI,
+            avgFrameRate: wI,
+            constantFrameRate: kI,
+            numTemporalLayers: bI,
+            temporalIdNested: xI,
+            lengthSizeMinusOne: SI,
+            arrays: pI
           }
-        } catch (uU) {
-          return gU.b._error("Error deserializing HEVC Decoder Configuration Record:", uU), null
+        } catch (RI) {
+          return TI.e._error("Error deserializing HEVC Decoder Configuration Record:", RI), null
         }
       };
-    var kU;
-    ! function(UU) {
-      UU[UU.audAllowed = 0] = "audAllowed", UU[UU.beforeFirstVcl = 1] = "beforeFirstVcl", UU[UU.afterFirstVcl = 2] = "afterFirstVcl", UU[UU.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", UU[UU.noMoreDataAllowed = 4] = "noMoreDataAllowed"
-    }(kU || (kU = {}));
-    const BU = {
+    var VI;
+    ! function(II) {
+      II[II.audAllowed = 0] = "audAllowed", II[II.beforeFirstVcl = 1] = "beforeFirstVcl", II[II.afterFirstVcl = 2] = "afterFirstVcl", II[II.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", II[II.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(VI || (VI = {}));
+    const DI = {
         1: {
           colourPrimaries: 5,
           transferCharacteristics: 6,
@@ -1167,648 +1167,648 @@ export const modules = {
           matrixCoefficients: 0
         }
       },
-      MU = UU => {
-        const uU = new AU.e(UU);
-        if (2 !== uU.readBits(2)) return null;
-        const FU = uU.readBits(1),
-          gU = (uU.readBits(1) << 1) + FU;
-        3 === gU && uU.skipBits(1);
-        if (1 === uU.readBits(1)) return null;
-        if (0 !== uU.readBits(1)) return null;
-        uU.skipBits(2);
-        if (4817730 !== uU.readBits(24)) return null;
-        let pU = 8;
-        if (gU >= 2) {
-          pU = uU.readBits(1) ? 12 : 10
+      BI = II => {
+        const RI = new lI.e(II);
+        if (2 !== RI.readBits(2)) return null;
+        const sI = RI.readBits(1),
+          TI = (RI.readBits(1) << 1) + sI;
+        3 === TI && RI.skipBits(1);
+        if (1 === RI.readBits(1)) return null;
+        if (0 !== RI.readBits(1)) return null;
+        RI.skipBits(2);
+        if (4817730 !== RI.readBits(24)) return null;
+        let eI = 8;
+        if (TI >= 2) {
+          eI = RI.readBits(1) ? 12 : 10
         }
-        const nU = uU.readBits(3);
-        let NU = 0,
-          dU = 0;
-        if (7 !== nU) {
-          if (dU = uU.readBits(1), 1 === gU || 3 === gU) {
-            const UU = uU.readBits(1),
-              FU = uU.readBits(1);
-            NU = UU || FU ? UU && !FU ? 2 : 1 : 3, uU.skipBits(1)
-          } else NU = 1
-        } else NU = 3, dU = 1;
-        const oU = (uU.readBits(16) + 1) * (uU.readBits(16) + 1);
-        let WU = (0, aU.ic)(tU.w).level;
-        for (const aU of tU.w)
-          if (oU <= aU.maxPictureSize) {
-            WU = aU.level;
+        const gI = RI.readBits(3);
+        let MI = 0,
+          OI = 0;
+        if (7 !== gI) {
+          if (OI = RI.readBits(1), 1 === TI || 3 === TI) {
+            const II = RI.readBits(1),
+              sI = RI.readBits(1);
+            MI = II || sI ? II && !sI ? 2 : 1 : 3, RI.skipBits(1)
+          } else MI = 1
+        } else MI = 3, OI = 1;
+        const AI = (RI.readBits(16) + 1) * (RI.readBits(16) + 1);
+        let cI = (0, QI.pc)(WI.z).level;
+        for (const QI of WI.z)
+          if (AI <= QI.maxPictureSize) {
+            cI = QI.level;
             break
-          } const KU = BU[nU];
+          } const zI = DI[gI];
         return {
-          profile: gU,
-          level: WU,
-          bitDepth: pU,
-          chromaSubsampling: NU,
-          videoFullRangeFlag: dU,
-          colourPrimaries: KU?.colourPrimaries ?? 2,
-          transferCharacteristics: KU?.transferCharacteristics ?? 2,
-          matrixCoefficients: KU?.matrixCoefficients ?? 2
+          profile: TI,
+          level: cI,
+          bitDepth: eI,
+          chromaSubsampling: MI,
+          videoFullRangeFlag: OI,
+          colourPrimaries: zI?.colourPrimaries ?? 2,
+          transferCharacteristics: zI?.transferCharacteristics ?? 2,
+          matrixCoefficients: zI?.matrixCoefficients ?? 2
         }
       },
-      XU = function*(UU) {
-        const uU = new AU.e(UU),
-          FU = () => {
-            let UU = 0;
-            for (let FU = 0; FU < 8; FU++) {
-              const tU = uU.readAlignedByte();
-              if (UU += (127 & tU) * 2 ** (7 * FU), !(128 & tU)) break;
-              if (7 === FU && 128 & tU) return null
+      tI = function*(II) {
+        const RI = new lI.e(II),
+          sI = () => {
+            let II = 0;
+            for (let sI = 0; sI < 8; sI++) {
+              const WI = RI.readAlignedByte();
+              if (II += (127 & WI) * 2 ** (7 * sI), !(128 & WI)) break;
+              if (7 === sI && 128 & WI) return null
             }
-            return UU > 2 ** 32 - 1 ? null : UU
+            return II > 2 ** 32 - 1 ? null : II
           };
-        for (; uU.getBitsLeft() >= 8;) {
-          uU.skipBits(1);
-          const tU = uU.readBits(4),
-            gU = uU.readBits(1),
-            pU = uU.readBits(1);
-          let nU;
-          if (uU.skipBits(1), gU && uU.skipBits(8), pU) {
-            const UU = FU();
-            if (null === UU) return;
-            nU = UU
-          } else nU = Math.floor(uU.getBitsLeft() / 8);
-          (0, aU.P)(uU.pos % 8 === 0), yield {
-            type: tU,
-            data: UU.subarray(uU.pos / 8, uU.pos / 8 + nU)
-          }, uU.skipBits(8 * nU)
+        for (; RI.getBitsLeft() >= 8;) {
+          RI.skipBits(1);
+          const WI = RI.readBits(4),
+            TI = RI.readBits(1),
+            eI = RI.readBits(1);
+          let gI;
+          if (RI.skipBits(1), TI && RI.skipBits(8), eI) {
+            const II = sI();
+            if (null === II) return;
+            gI = II
+          } else gI = Math.floor(RI.getBitsLeft() / 8);
+          (0, QI.M)(RI.pos % 8 === 0), yield {
+            type: WI,
+            data: II.subarray(RI.pos / 8, RI.pos / 8 + gI)
+          }, RI.skipBits(8 * gI)
         }
       },
-      RU = UU => {
+      fI = II => {
         for (const {
-            type: uU,
-            data: FU
+            type: RI,
+            data: sI
           }
-          of XU(UU)) {
-          if (1 !== uU) continue;
-          const UU = new AU.e(FU),
-            tU = UU.readBits(3),
-            aU = (UU.readBits(1), UU.readBits(1));
-          let gU = 0,
-            pU = 0,
-            nU = 0;
-          if (aU) gU = UU.readBits(5);
+          of tI(II)) {
+          if (1 !== RI) continue;
+          const II = new lI.e(sI),
+            WI = II.readBits(3),
+            QI = (II.readBits(1), II.readBits(1));
+          let TI = 0,
+            eI = 0,
+            gI = 0;
+          if (QI) TI = II.readBits(5);
           else {
-            let uU = 0;
-            if (UU.readBits(1)) {
-              UU.skipBits(32), UU.skipBits(32);
-              if (UU.readBits(1)) {
-                let uU = 0;
-                for (; uU < 32 && !UU.readBits(1);) uU++;
-                uU < 32 && UU.skipBits(uU)
+            let RI = 0;
+            if (II.readBits(1)) {
+              II.skipBits(32), II.skipBits(32);
+              if (II.readBits(1)) {
+                let RI = 0;
+                for (; RI < 32 && !II.readBits(1);) RI++;
+                RI < 32 && II.skipBits(RI)
               }
-              uU = UU.readBits(1), uU && (nU = UU.readBits(5), UU.skipBits(32), UU.skipBits(5), UU.skipBits(5))
+              RI = II.readBits(1), RI && (gI = II.readBits(5), II.skipBits(32), II.skipBits(5), II.skipBits(5))
             }
-            const FU = UU.readBits(1),
-              tU = UU.readBits(5);
-            for (let aU = 0; aU <= tU; aU++) {
-              UU.skipBits(12);
-              const tU = UU.readBits(5);
-              if (0 === aU && (gU = tU), tU > 7) {
-                const uU = UU.readBits(1);
-                0 === aU && (pU = uU)
+            const sI = II.readBits(1),
+              WI = II.readBits(5);
+            for (let QI = 0; QI <= WI; QI++) {
+              II.skipBits(12);
+              const WI = II.readBits(5);
+              if (0 === QI && (TI = WI), WI > 7) {
+                const RI = II.readBits(1);
+                0 === QI && (eI = RI)
               }
-              if (uU) {
-                if (UU.readBits(1)) {
-                  const uU = nU + 1;
-                  UU.skipBits(uU), UU.skipBits(uU), UU.skipBits(1)
+              if (RI) {
+                if (II.readBits(1)) {
+                  const RI = gI + 1;
+                  II.skipBits(RI), II.skipBits(RI), II.skipBits(1)
                 }
               }
-              if (FU) {
-                UU.readBits(1) && UU.skipBits(4)
+              if (sI) {
+                II.readBits(1) && II.skipBits(4)
               }
             }
           }
-          const NU = UU.readBits(4),
-            dU = UU.readBits(4),
-            oU = NU + 1;
-          UU.skipBits(oU);
-          const WU = dU + 1;
-          UU.skipBits(WU);
-          let KU = 0;
-          if (KU = aU ? 0 : UU.readBits(1), KU && (UU.skipBits(4), UU.skipBits(3)), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), !aU) {
-            UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
-            const uU = UU.readBits(1);
-            uU && (UU.skipBits(1), UU.skipBits(1));
-            let FU = 0;
-            if (FU = UU.readBits(1) ? 2 : UU.readBits(1), FU > 0) {
-              UU.readBits(1) || UU.skipBits(1)
+          const MI = II.readBits(4),
+            OI = II.readBits(4),
+            AI = MI + 1;
+          II.skipBits(AI);
+          const cI = OI + 1;
+          II.skipBits(cI);
+          let zI = 0;
+          if (zI = QI ? 0 : II.readBits(1), zI && (II.skipBits(4), II.skipBits(3)), II.skipBits(1), II.skipBits(1), II.skipBits(1), !QI) {
+            II.skipBits(1), II.skipBits(1), II.skipBits(1), II.skipBits(1);
+            const RI = II.readBits(1);
+            RI && (II.skipBits(1), II.skipBits(1));
+            let sI = 0;
+            if (sI = II.readBits(1) ? 2 : II.readBits(1), sI > 0) {
+              II.readBits(1) || II.skipBits(1)
             }
-            uU && UU.skipBits(3)
+            RI && II.skipBits(3)
           }
-          UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
-          const xU = UU.readBits(1);
-          let LU = 8;
-          if (2 === tU && xU) {
-            LU = UU.readBits(1) ? 12 : 10
-          } else tU <= 2 && (LU = xU ? 10 : 8);
-          let eU = 0;
-          1 !== tU && (eU = UU.readBits(1));
-          let bU = 2,
-            qU = 2,
-            CU = 2;
-          UU.readBits(1) && (bU = UU.readBits(8), qU = UU.readBits(8), CU = UU.readBits(8));
-          let vU = 0,
-            iU = 1,
-            sU = 1,
-            GU = 0;
-          return eU ? vU = UU.readBits(1) : 1 === bU && 13 === qU && 0 === CU ? (vU = 1, iU = 0, sU = 0) : (vU = UU.readBits(1), 0 === tU ? (iU = 1, sU = 1) : 1 === tU ? (iU = 0, sU = 0) : 12 === LU ? (iU = UU.readBits(1), sU = iU ? UU.readBits(1) : 0) : (iU = 1, sU = 0), iU && sU && (GU = UU.readBits(2))), {
-            profile: tU,
-            level: gU,
-            tier: pU,
-            bitDepth: LU,
-            monochrome: eU,
-            chromaSubsamplingX: iU,
-            chromaSubsamplingY: sU,
-            chromaSamplePosition: GU,
-            videoFullRangeFlag: vU,
-            colourPrimaries: bU,
-            transferCharacteristics: qU,
-            matrixCoefficients: CU
+          II.skipBits(1), II.skipBits(1), II.skipBits(1);
+          const JI = II.readBits(1);
+          let qI = 8;
+          if (2 === WI && JI) {
+            qI = II.readBits(1) ? 12 : 10
+          } else WI <= 2 && (qI = JI ? 10 : 8);
+          let XI = 0;
+          1 !== WI && (XI = II.readBits(1));
+          let wI = 2,
+            EI = 2,
+            kI = 2;
+          II.readBits(1) && (wI = II.readBits(8), EI = II.readBits(8), kI = II.readBits(8));
+          let bI = 0,
+            xI = 1,
+            SI = 1,
+            HI = 0;
+          return XI ? bI = II.readBits(1) : 1 === wI && 13 === EI && 0 === kI ? (bI = 1, xI = 0, SI = 0) : (bI = II.readBits(1), 0 === WI ? (xI = 1, SI = 1) : 1 === WI ? (xI = 0, SI = 0) : 12 === qI ? (xI = II.readBits(1), SI = xI ? II.readBits(1) : 0) : (xI = 1, SI = 0), xI && SI && (HI = II.readBits(2))), {
+            profile: WI,
+            level: TI,
+            tier: eI,
+            bitDepth: qI,
+            monochrome: XI,
+            chromaSubsamplingX: xI,
+            chromaSubsamplingY: SI,
+            chromaSamplePosition: HI,
+            videoFullRangeFlag: bI,
+            colourPrimaries: wI,
+            transferCharacteristics: EI,
+            matrixCoefficients: kI
           }
         }
         return null
       },
-      fU = UU => 2 !== UU.colourPrimaries || 2 !== UU.transferCharacteristics || 2 !== UU.matrixCoefficients,
-      lU = UU => {
-        const uU = (0, aU.qd)(UU),
-          FU = uU.getUint8(9),
-          tU = uU.getUint16(10, !0),
-          gU = uU.getUint32(12, !0),
-          pU = uU.getInt16(16, !0),
-          nU = uU.getUint8(18);
-        let NU = null;
-        return nU && (NU = UU.subarray(19, 21 + FU)), {
-          outputChannelCount: FU,
-          preSkip: tU,
-          inputSampleRate: gU,
-          outputGain: pU,
-          channelMappingFamily: nU,
-          channelMappingTable: NU
+      YI = II => 2 !== II.colourPrimaries || 2 !== II.transferCharacteristics || 2 !== II.matrixCoefficients,
+      UI = II => {
+        const RI = (0, QI.qd)(II),
+          sI = RI.getUint8(9),
+          WI = RI.getUint16(10, !0),
+          TI = RI.getUint32(12, !0),
+          eI = RI.getInt16(16, !0),
+          gI = RI.getUint8(18);
+        let MI = null;
+        return gI && (MI = II.subarray(19, 21 + sI)), {
+          outputChannelCount: sI,
+          preSkip: WI,
+          inputSampleRate: TI,
+          outputGain: eI,
+          channelMappingFamily: gI,
+          channelMappingTable: MI
         }
       },
-      OU = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
-      TU = UU => {
-        const uU = UU[0] >> 3,
-          FU = 3 & UU[0];
-        let tU;
-        return tU = 0 === FU ? 1 : 1 === FU || 2 === FU ? 2 : 63 & UU[1], {
-          durationInSamples: OU[uU] * tU
+      GI = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      uI = II => {
+        const RI = II[0] >> 3,
+          sI = 3 & II[0];
+        let WI;
+        return WI = 0 === sI ? 1 : 1 === sI || 2 === sI ? 2 : 63 & II[1], {
+          durationInSamples: GI[RI] * WI
         }
       },
-      HU = UU => {
-        if (UU.length < 7) throw new Error("Setup header is too short.");
-        if (5 !== UU[0]) throw new Error("Wrong packet type in Setup header.");
-        if ("vorbis" !== String.fromCharCode(...UU.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
-        const uU = UU.length,
-          FU = new Uint8Array(uU);
-        for (let AU = 0; AU < uU; AU++) FU[AU] = UU[uU - 1 - AU];
-        const tU = new AU.e(FU);
-        let aU = 0;
-        for (; tU.getBitsLeft() > 97;)
-          if (1 === tU.readBits(1)) {
-            aU = tU.pos;
+      NI = II => {
+        if (II.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== II[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...II.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const RI = II.length,
+          sI = new Uint8Array(RI);
+        for (let lI = 0; lI < RI; lI++) sI[lI] = II[RI - 1 - lI];
+        const WI = new lI.e(sI);
+        let QI = 0;
+        for (; WI.getBitsLeft() > 97;)
+          if (1 === WI.readBits(1)) {
+            QI = WI.pos;
             break
-          } if (0 === aU) throw new Error("Invalid Setup header: framing bit not found.");
-        let gU = 0,
-          pU = !1,
-          nU = 0;
-        for (; tU.getBitsLeft() >= 97;) {
-          const UU = tU.pos,
-            uU = tU.readBits(8),
-            FU = tU.readBits(16),
-            aU = tU.readBits(16);
-          if (uU > 63 || 0 !== FU || 0 !== aU) {
-            tU.pos = UU;
+          } if (0 === QI) throw new Error("Invalid Setup header: framing bit not found.");
+        let TI = 0,
+          eI = !1,
+          gI = 0;
+        for (; WI.getBitsLeft() >= 97;) {
+          const II = WI.pos,
+            RI = WI.readBits(8),
+            sI = WI.readBits(16),
+            QI = WI.readBits(16);
+          if (RI > 63 || 0 !== sI || 0 !== QI) {
+            WI.pos = II;
             break
           }
-          if (tU.skipBits(1), gU++, gU > 64) break;
-          tU.clone().readBits(6) + 1 === gU && (pU = !0, nU = gU)
+          if (WI.skipBits(1), TI++, TI > 64) break;
+          WI.clone().readBits(6) + 1 === TI && (eI = !0, gI = TI)
         }
-        if (!pU) throw new Error("Invalid Setup header: mode header not found.");
-        if (nU > 63) throw new Error(`Unsupported mode count: ${nU}.`);
-        const NU = nU;
-        tU.pos = 0, tU.skipBits(aU);
-        const dU = Array(NU).fill(0);
-        for (let AU = NU - 1; AU >= 0; AU--) tU.skipBits(40), dU[AU] = tU.readBits(1);
+        if (!eI) throw new Error("Invalid Setup header: mode header not found.");
+        if (gI > 63) throw new Error(`Unsupported mode count: ${gI}.`);
+        const MI = gI;
+        WI.pos = 0, WI.skipBits(QI);
+        const OI = Array(MI).fill(0);
+        for (let lI = MI - 1; lI >= 0; lI--) WI.skipBits(40), OI[lI] = WI.readBits(1);
         return {
-          modeBlockflags: dU
+          modeBlockflags: OI
         }
       },
-      mU = (UU, uU, FU) => {
-        switch (UU) {
+      aI = (II, RI, sI) => {
+        switch (II) {
           case "avc":
-            for (const UU of ((UU, uU) => {
-                if (uU.description) {
-                  const FU = 3 & (0, aU.td)(uU.description)[4];
-                  return KU(UU, FU + 1)
+            for (const II of ((II, RI) => {
+                if (RI.description) {
+                  const sI = 3 & (0, QI.td)(RI.description)[4];
+                  return zI(II, sI + 1)
                 }
-                return WU(UU)
-              })(FU, uU)) {
-              const uU = FU[UU.offset],
-                tU = xU(uU);
-              if (tU >= NU.NON_IDR_SLICE && tU <= NU.SLICE_DPC) return "delta";
-              if (tU === NU.IDR) return "key";
-              if (tU === NU.SEI && !(0, aU.Fb)()) {
-                const uU = FU.subarray(UU.offset, UU.offset + UU.length),
-                  tU = LU(uU);
-                let gU = 1;
+                return cI(II)
+              })(sI, RI)) {
+              const RI = sI[II.offset],
+                WI = JI(RI);
+              if (WI >= MI.NON_IDR_SLICE && WI <= MI.SLICE_DPC) return "delta";
+              if (WI === MI.IDR) return "key";
+              if (WI === MI.SEI && !(0, QI.Gb)()) {
+                const RI = sI.subarray(II.offset, II.offset + II.length),
+                  WI = qI(RI);
+                let TI = 1;
                 do {
-                  let UU = 0;
+                  let II = 0;
                   for (;;) {
-                    const uU = tU[gU++];
-                    if (void 0 === uU) break;
-                    if (UU += uU, uU < 255) break
+                    const RI = WI[TI++];
+                    if (void 0 === RI) break;
+                    if (II += RI, RI < 255) break
                   }
-                  let uU = 0;
+                  let RI = 0;
                   for (;;) {
-                    const UU = tU[gU++];
-                    if (void 0 === UU) break;
-                    if (uU += UU, UU < 255) break
+                    const II = WI[TI++];
+                    if (void 0 === II) break;
+                    if (RI += II, II < 255) break
                   }
-                  if (UU === 6) {
-                    const UU = new AU.e(tU);
-                    UU.pos = 8 * gU;
-                    const uU = (0, aU.Dc)(UU),
-                      FU = UU.readBits(1);
-                    if (0 === uU && 1 === FU) return "key"
+                  if (II === 6) {
+                    const II = new lI.e(WI);
+                    II.pos = 8 * TI;
+                    const RI = (0, QI.Jc)(II),
+                      sI = II.readBits(1);
+                    if (0 === RI && 1 === sI) return "key"
                   }
-                  gU += uU
-                } while (gU < tU.length - 1)
+                  TI += RI
+                } while (TI < WI.length - 1)
               }
             }
             return "delta";
           case "hevc":
-            for (const UU of hU(FU, uU)) {
-              const uU = EU(FU[UU.offset]);
-              if (uU < dU.BLA_W_LP) return "delta";
-              if (uU <= dU.RSV_IRAP_VCL23) return "key"
+            for (const II of vI(sI, RI)) {
+              const RI = KI(sI[II.offset]);
+              if (RI < OI.BLA_W_LP) return "delta";
+              if (RI <= OI.RSV_IRAP_VCL23) return "key"
             }
             return "delta";
           case "vp8":
-            return 0 === (1 & FU[0]) ? "key" : "delta";
+            return 0 === (1 & sI[0]) ? "key" : "delta";
           case "vp9": {
-            const UU = new AU.e(FU);
-            if (2 !== UU.readBits(2)) return null;
-            const uU = UU.readBits(1);
-            3 === (UU.readBits(1) << 1) + uU && UU.skipBits(1);
-            if (UU.readBits(1)) return null;
-            return 0 === UU.readBits(1) ? "key" : "delta"
+            const II = new lI.e(sI);
+            if (2 !== II.readBits(2)) return null;
+            const RI = II.readBits(1);
+            3 === (II.readBits(1) << 1) + RI && II.skipBits(1);
+            if (II.readBits(1)) return null;
+            return 0 === II.readBits(1) ? "key" : "delta"
           }
           case "av1": {
-            let UU = !1;
+            let II = !1;
             for (const {
-                type: uU,
-                data: tU
+                type: RI,
+                data: WI
               }
-              of XU(FU))
-              if (1 === uU) {
-                const uU = new AU.e(tU);
-                uU.skipBits(4), UU = !!uU.readBits(1)
-              } else if (3 === uU || 6 === uU || 7 === uU) {
-              if (UU) return "key";
-              const uU = new AU.e(tU);
-              if (uU.readBits(1)) return null;
-              return 0 === uU.readBits(2) ? "key" : "delta"
+              of tI(sI))
+              if (1 === RI) {
+                const RI = new lI.e(WI);
+                RI.skipBits(4), II = !!RI.readBits(1)
+              } else if (3 === RI || 6 === RI || 7 === RI) {
+              if (II) return "key";
+              const RI = new lI.e(WI);
+              if (RI.readBits(1)) return null;
+              return 0 === RI.readBits(2) ? "key" : "delta"
             }
             return null
           }
           case "prores":
             return "key";
           default:
-            (0, aU.N)(UU), (0, aU.P)(!1)
+            (0, QI.I)(II), (0, QI.M)(!1)
         }
       };
-    var wU;
-    ! function(UU) {
-      UU[UU.STREAMINFO = 0] = "STREAMINFO", UU[UU.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", UU[UU.PICTURE = 6] = "PICTURE"
-    }(wU || (wU = {}));
-    const YU = (UU, uU, FU) => {
-        const tU = [UU],
-          gU = aU.ld.encode(oU.b);
-        let pU = new Uint8Array(4 + gU.length),
-          nU = new DataView(pU.buffer);
-        nU.setUint32(0, gU.length, !0), pU.set(gU, 4), tU.push(pU);
-        const NU = [],
-          dU = (UU, uU) => {
-            const FU = `${UU}=${uU}`,
-              gU = aU.ld.encode(FU);
-            pU = new Uint8Array(4 + gU.length), nU = new DataView(pU.buffer), nU.setUint32(0, gU.length, !0), pU.set(gU, 4), tU.push(pU), NU.push(UU)
+    var oI;
+    ! function(II) {
+      II[II.STREAMINFO = 0] = "STREAMINFO", II[II.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", II[II.PICTURE = 6] = "PICTURE"
+    }(oI || (oI = {}));
+    const PI = (II, RI, sI) => {
+        const WI = [II],
+          TI = QI.od.encode(AI.b);
+        let eI = new Uint8Array(4 + TI.length),
+          gI = new DataView(eI.buffer);
+        gI.setUint32(0, TI.length, !0), eI.set(TI, 4), WI.push(eI);
+        const MI = [],
+          OI = (II, RI) => {
+            const sI = `${II}=${RI}`,
+              TI = QI.od.encode(sI);
+            eI = new Uint8Array(4 + TI.length), gI = new DataView(eI.buffer), gI.setUint32(0, TI.length, !0), eI.set(TI, 4), WI.push(eI), MI.push(II)
           };
         for (const {
-            key: oU,
-            value: LU
+            key: AI,
+            value: qI
           }
-          of(0, aU.fc)(uU)) switch (oU) {
+          of(0, QI.lc)(RI)) switch (AI) {
           case "title":
-            dU("TITLE", LU);
+            OI("TITLE", qI);
             break;
           case "description":
-            dU("DESCRIPTION", LU);
+            OI("DESCRIPTION", qI);
             break;
           case "artist":
-            dU("ARTIST", LU);
+            OI("ARTIST", qI);
             break;
           case "album":
-            dU("ALBUM", LU);
+            OI("ALBUM", qI);
             break;
           case "albumArtist":
-            dU("ALBUMARTIST", LU);
+            OI("ALBUMARTIST", qI);
             break;
           case "genre":
-            dU("GENRE", LU);
+            OI("GENRE", qI);
             break;
           case "date":
-            dU("DATE", LU.toISOString().slice(0, 10));
+            OI("DATE", qI.toISOString().slice(0, 10));
             break;
           case "comment":
-            dU("COMMENT", LU);
+            OI("COMMENT", qI);
             break;
           case "lyrics":
-            dU("LYRICS", LU);
+            OI("LYRICS", qI);
             break;
           case "trackNumber":
-            dU("TRACKNUMBER", LU.toString());
+            OI("TRACKNUMBER", qI.toString());
             break;
           case "tracksTotal":
-            dU("TRACKTOTAL", LU.toString());
+            OI("TRACKTOTAL", qI.toString());
             break;
           case "discNumber":
-            dU("DISCNUMBER", LU.toString());
+            OI("DISCNUMBER", qI.toString());
             break;
           case "discsTotal":
-            dU("DISCTOTAL", LU.toString());
+            OI("DISCTOTAL", qI.toString());
             break;
           case "beatsPerMinute":
-            dU("BPM", LU.toString());
+            OI("BPM", qI.toString());
             break;
           case "images":
-            if (!FU) break;
-            for (const UU of LU) {
-              const uU = "coverFront" === UU.kind ? 3 : "coverBack" === UU.kind ? 4 : 0,
-                FU = new Uint8Array(UU.mimeType.length);
-              for (let aU = 0; aU < UU.mimeType.length; aU++) FU[aU] = UU.mimeType.charCodeAt(aU);
-              const tU = aU.ld.encode(UU.description ?? ""),
-                gU = new Uint8Array(8 + FU.length + 4 + tU.length + 16 + 4 + UU.data.length),
-                pU = (0, aU.qd)(gU);
-              pU.setUint32(0, uU, !1), pU.setUint32(4, FU.length, !1), gU.set(FU, 8), pU.setUint32(8 + FU.length, tU.length, !1), gU.set(tU, 12 + FU.length), pU.setUint32(28 + FU.length + tU.length, UU.data.length, !1), gU.set(UU.data, 32 + FU.length + tU.length);
-              dU("METADATA_BLOCK_PICTURE", (0, aU.U)(gU))
+            if (!sI) break;
+            for (const II of qI) {
+              const RI = "coverFront" === II.kind ? 3 : "coverBack" === II.kind ? 4 : 0,
+                sI = new Uint8Array(II.mimeType.length);
+              for (let QI = 0; QI < II.mimeType.length; QI++) sI[QI] = II.mimeType.charCodeAt(QI);
+              const WI = QI.od.encode(II.description ?? ""),
+                TI = new Uint8Array(8 + sI.length + 4 + WI.length + 16 + 4 + II.data.length),
+                eI = (0, QI.qd)(TI);
+              eI.setUint32(0, RI, !1), eI.setUint32(4, sI.length, !1), TI.set(sI, 8), eI.setUint32(8 + sI.length, WI.length, !1), TI.set(WI, 12 + sI.length), eI.setUint32(28 + sI.length + WI.length, II.data.length, !1), TI.set(II.data, 32 + sI.length + WI.length);
+              OI("METADATA_BLOCK_PICTURE", (0, QI.Q)(TI))
             }
             break;
           case "raw":
             break;
           default:
-            (0, aU.N)(oU)
+            (0, QI.I)(AI)
         }
-        if (uU.raw)
-          for (const aU in uU.raw) {
-            const UU = uU.raw[aU] ?? uU.raw[aU.toLowerCase()];
-            if ("vendor" !== aU && null != UU && !NU.includes(aU))
-              if ("string" === typeof UU) dU(aU, UU);
-              else if (Array.isArray(UU)) {
-              if (UU.every((UU => "string" === typeof UU)))
-                for (const uU of UU) dU(aU, uU)
+        if (RI.raw)
+          for (const QI in RI.raw) {
+            const II = RI.raw[QI] ?? RI.raw[QI.toLowerCase()];
+            if ("vendor" !== QI && null != II && !MI.includes(QI))
+              if ("string" === typeof II) OI(QI, II);
+              else if (Array.isArray(II)) {
+              if (II.every((II => "string" === typeof II)))
+                for (const RI of II) OI(QI, RI)
             }
           }
-        const AU = new Uint8Array(4);
-        (0, aU.qd)(AU).setUint32(0, NU.length, !0), tU.splice(2, 0, AU);
-        const WU = tU.reduce(((UU, uU) => UU + uU.length), 0),
-          KU = new Uint8Array(WU);
-        let xU = 0;
-        for (const aU of tU) KU.set(aU, xU), xU += aU.length;
-        return KU
+        const lI = new Uint8Array(4);
+        (0, QI.qd)(lI).setUint32(0, MI.length, !0), WI.splice(2, 0, lI);
+        const cI = WI.reduce(((II, RI) => II + RI.length), 0),
+          zI = new Uint8Array(cI);
+        let JI = 0;
+        for (const QI of WI) zI.set(QI, JI), JI += QI.length;
+        return zI
       },
-      VU = UU => {
-        if (UU.length < 7) return null;
-        if (11 !== UU[0] || 119 !== UU[1]) return null;
-        const uU = new AU.e(UU);
-        uU.skipBits(16), uU.skipBits(16);
-        const FU = uU.readBits(2);
-        if (3 === FU) return null;
-        const tU = uU.readBits(6),
-          aU = uU.readBits(5);
-        if (aU > 8) return null;
-        const gU = uU.readBits(3),
-          pU = uU.readBits(3);
-        0 !== (1 & pU) && 1 !== pU && uU.skipBits(2), 0 !== (4 & pU) && uU.skipBits(2), 2 === pU && uU.skipBits(2);
+      yI = II => {
+        if (II.length < 7) return null;
+        if (11 !== II[0] || 119 !== II[1]) return null;
+        const RI = new lI.e(II);
+        RI.skipBits(16), RI.skipBits(16);
+        const sI = RI.readBits(2);
+        if (3 === sI) return null;
+        const WI = RI.readBits(6),
+          QI = RI.readBits(5);
+        if (QI > 8) return null;
+        const TI = RI.readBits(3),
+          eI = RI.readBits(3);
+        0 !== (1 & eI) && 1 !== eI && RI.skipBits(2), 0 !== (4 & eI) && RI.skipBits(2), 2 === eI && RI.skipBits(2);
         return {
-          fscod: FU,
-          bsid: aU,
-          bsmod: gU,
-          acmod: pU,
-          lfeon: uU.readBits(1),
-          bitRateCode: Math.floor(tU / 2)
+          fscod: sI,
+          bsid: QI,
+          bsmod: TI,
+          acmod: eI,
+          lfeon: RI.readBits(1),
+          bitRateCode: Math.floor(WI / 2)
         }
       },
-      DU = new Uint8Array([5, 4, 65, 67, 45, 51]),
-      Uu = new Uint8Array([5, 4, 69, 65, 67, 51]),
-      uu = [1, 2, 3, 6],
-      Fu = UU => {
-        if (UU.length < 6) return null;
-        if (11 !== UU[0] || 119 !== UU[1]) return null;
-        const uU = new AU.e(UU);
-        uU.skipBits(16);
-        const FU = uU.readBits(2);
-        if (uU.skipBits(3), 0 !== FU && 2 !== FU) return null;
-        const tU = uU.readBits(11),
-          aU = uU.readBits(2);
-        let gU, NU = 0;
-        3 === aU ? (NU = uU.readBits(2), gU = 3) : gU = uU.readBits(2);
-        const dU = uU.readBits(3),
-          oU = uU.readBits(1),
-          WU = uU.readBits(5);
-        if (WU < 11 || WU > 16) return null;
-        const KU = uu[gU];
-        let xU;
-        xU = aU < 3 ? pU[aU] / 1e3 : nU[NU] / 1e3;
+      hI = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      IR = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      RR = [1, 2, 3, 6],
+      sR = II => {
+        if (II.length < 6) return null;
+        if (11 !== II[0] || 119 !== II[1]) return null;
+        const RI = new lI.e(II);
+        RI.skipBits(16);
+        const sI = RI.readBits(2);
+        if (RI.skipBits(3), 0 !== sI && 2 !== sI) return null;
+        const WI = RI.readBits(11),
+          QI = RI.readBits(2);
+        let TI, MI = 0;
+        3 === QI ? (MI = RI.readBits(2), TI = 3) : TI = RI.readBits(2);
+        const OI = RI.readBits(3),
+          AI = RI.readBits(1),
+          cI = RI.readBits(5);
+        if (cI < 11 || cI > 16) return null;
+        const zI = RR[TI];
+        let JI;
+        JI = QI < 3 ? eI[QI] / 1e3 : gI[MI] / 1e3;
         return {
-          dataRate: Math.round((tU + 1) * xU / (16 * KU)),
+          dataRate: Math.round((WI + 1) * JI / (16 * zI)),
           substreams: [{
-            fscod: aU,
-            fscod2: NU,
-            bsid: WU,
+            fscod: QI,
+            fscod2: MI,
+            bsid: cI,
             bsmod: 0,
-            acmod: dU,
-            lfeon: oU,
+            acmod: OI,
+            lfeon: AI,
             numDepSub: 0,
             chanLoc: 0
           }]
         }
       },
-      tu = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
-      au = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
-      gu = [16, 16, 20, 20, 0, 24, 24, 0],
-      pu = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
-      nu = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
-      Nu = [32e3, 44100, 48e3, 0],
-      du = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
-      Au = [512, 1024, 2048, 4096],
-      ou = UU => {
-        const uU = Wu(UU),
-          FU = (0, aU.qd)(UU);
-        let tU = uU ? 4 * Math.ceil(uU.frameSize / 4) : 0,
-          gU = null;
-        for (; tU + 4 <= UU.length && 1683496997 === FU.getUint32(tU);) {
-          const uU = Ku(UU.subarray(tU));
-          if (!uU) break;
-          gU ??= uU, tU += uU.frameSize
+      WR = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      QR = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      TR = [16, 16, 20, 20, 0, 24, 24, 0],
+      eR = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      gR = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      MR = [32e3, 44100, 48e3, 0],
+      OR = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      lR = [512, 1024, 2048, 4096],
+      AR = II => {
+        const RI = cR(II),
+          sI = (0, QI.qd)(II);
+        let WI = RI ? 4 * Math.ceil(RI.frameSize / 4) : 0,
+          TI = null;
+        for (; WI + 4 <= II.length && 1683496997 === sI.getUint32(WI);) {
+          const RI = zR(II.subarray(WI));
+          if (!RI) break;
+          TI ??= RI, WI += RI.frameSize
         }
-        if (uU) return {
-          frameSize: gU ? tU : uU.frameSize,
-          sampleRate: uU.sampleRate,
-          numberOfChannels: uU.numberOfChannels,
-          sampleCount: uU.sampleCount,
-          channelLayout: uU.channelLayout,
-          pcmResolution: uU.pcmResolution,
-          bitRate: uU.bitRate,
-          core: uU,
-          hasExtensions: null !== gU
+        if (RI) return {
+          frameSize: TI ? WI : RI.frameSize,
+          sampleRate: RI.sampleRate,
+          numberOfChannels: RI.numberOfChannels,
+          sampleCount: RI.sampleCount,
+          channelLayout: RI.channelLayout,
+          pcmResolution: RI.pcmResolution,
+          bitRate: RI.bitRate,
+          core: RI,
+          hasExtensions: null !== TI
         };
-        if (!gU?.asset) return null;
+        if (!TI?.asset) return null;
         const {
-          asset: pU
-        } = gU;
+          asset: eI
+        } = TI;
         return {
-          frameSize: tU,
-          sampleRate: pU.sampleRate,
-          numberOfChannels: pU.numberOfChannels,
-          sampleCount: pU.sampleCount,
-          channelLayout: pU.channelLayout,
-          pcmResolution: pU.pcmResolution,
+          frameSize: WI,
+          sampleRate: eI.sampleRate,
+          numberOfChannels: eI.numberOfChannels,
+          sampleCount: eI.sampleCount,
+          channelLayout: eI.channelLayout,
+          pcmResolution: eI.pcmResolution,
           bitRate: 0,
           core: null,
           hasExtensions: !0
         }
       },
-      Wu = UU => {
-        if (UU.length < 18) return null;
-        if (127 !== UU[0] || 254 !== UU[1] || 128 !== UU[2] || 1 !== UU[3]) return null;
-        const uU = new AU.e(UU);
-        if (uU.skipBits(32), uU.skipBits(1), 31 !== uU.readBits(5)) return null;
-        const FU = uU.readBits(1),
-          tU = uU.readBits(7) + 1;
-        if (tU % 8 !== 0) return null;
-        const aU = uU.readBits(14) + 1;
-        if (aU < 96) return null;
-        const gU = uU.readBits(6);
-        if (gU >= pu.length) return null;
-        const pU = tu[uU.readBits(4)];
-        if (0 === pU) return null;
-        const nU = au[uU.readBits(5)];
-        if (0 !== uU.readBits(1)) return null;
-        uU.skipBits(4), uU.skipBits(5);
-        const NU = uU.readBits(2);
-        if (3 === NU) return null;
-        uU.skipBits(1), FU && uU.skipBits(16), uU.skipBits(7);
-        const dU = gu[uU.readBits(3)];
-        if (0 === dU) return null;
-        const oU = 0 !== NU;
+      cR = II => {
+        if (II.length < 18) return null;
+        if (127 !== II[0] || 254 !== II[1] || 128 !== II[2] || 1 !== II[3]) return null;
+        const RI = new lI.e(II);
+        if (RI.skipBits(32), RI.skipBits(1), 31 !== RI.readBits(5)) return null;
+        const sI = RI.readBits(1),
+          WI = RI.readBits(7) + 1;
+        if (WI % 8 !== 0) return null;
+        const QI = RI.readBits(14) + 1;
+        if (QI < 96) return null;
+        const TI = RI.readBits(6);
+        if (TI >= eR.length) return null;
+        const eI = WR[RI.readBits(4)];
+        if (0 === eI) return null;
+        const gI = QR[RI.readBits(5)];
+        if (0 !== RI.readBits(1)) return null;
+        RI.skipBits(4), RI.skipBits(5);
+        const MI = RI.readBits(2);
+        if (3 === MI) return null;
+        RI.skipBits(1), sI && RI.skipBits(16), RI.skipBits(7);
+        const OI = TR[RI.readBits(3)];
+        if (0 === OI) return null;
+        const AI = 0 !== MI;
         return {
-          frameSize: aU,
-          sampleRate: pU,
-          numberOfChannels: pu[gU] + (oU ? 1 : 0),
-          sampleCount: 32 * tU,
-          channelLayout: nu[gU] | (oU ? 8 : 0),
-          amode: gU,
-          lfePresent: oU,
-          bitRate: nU,
-          pcmResolution: dU
+          frameSize: QI,
+          sampleRate: eI,
+          numberOfChannels: eR[TI] + (AI ? 1 : 0),
+          sampleCount: 32 * WI,
+          channelLayout: gR[TI] | (AI ? 8 : 0),
+          amode: TI,
+          lfePresent: AI,
+          bitRate: gI,
+          pcmResolution: OI
         }
       },
-      Ku = UU => {
-        if (UU.length < 10) return null;
-        if (100 !== UU[0] || 88 !== UU[1] || 32 !== UU[2] || 37 !== UU[3]) return null;
-        const uU = new AU.e(UU);
-        uU.skipBits(32), uU.skipBits(8);
-        const FU = uU.readBits(2),
-          tU = uU.readBits(1),
-          gU = 8 + 4 * tU,
-          pU = 16 + 4 * tU;
-        uU.skipBits(gU);
-        const nU = uU.readBits(pU) + 1,
-          NU = {
-            frameSize: nU,
+      zR = II => {
+        if (II.length < 10) return null;
+        if (100 !== II[0] || 88 !== II[1] || 32 !== II[2] || 37 !== II[3]) return null;
+        const RI = new lI.e(II);
+        RI.skipBits(32), RI.skipBits(8);
+        const sI = RI.readBits(2),
+          WI = RI.readBits(1),
+          TI = 8 + 4 * WI,
+          eI = 16 + 4 * WI;
+        RI.skipBits(TI);
+        const gI = RI.readBits(eI) + 1,
+          MI = {
+            frameSize: gI,
             asset: null
           };
-        if (!uU.readBits(1)) return NU;
-        const dU = Nu[uU.readBits(2)],
-          oU = 512 * (uU.readBits(3) + 1);
-        uU.readBits(1) && uU.skipBits(36);
-        const WU = uU.readBits(3) + 1,
-          KU = uU.readBits(3) + 1,
-          xU = [];
-        for (let aU = 0; aU < WU; aU++) xU.push(uU.readBits(FU + 1));
-        for (const AU of xU) uU.skipBits(8 * (0, aU.zc)(AU));
-        if (uU.readBits(1)) {
-          uU.skipBits(2);
-          const UU = uU.readBits(2) + 1 << 2,
-            FU = uU.readBits(2) + 1;
-          uU.skipBits(FU * UU)
+        if (!RI.readBits(1)) return MI;
+        const OI = MR[RI.readBits(2)],
+          AI = 512 * (RI.readBits(3) + 1);
+        RI.readBits(1) && RI.skipBits(36);
+        const cI = RI.readBits(3) + 1,
+          zI = RI.readBits(3) + 1,
+          JI = [];
+        for (let QI = 0; QI < cI; QI++) JI.push(RI.readBits(sI + 1));
+        for (const lI of JI) RI.skipBits(8 * (0, QI.Fc)(lI));
+        if (RI.readBits(1)) {
+          RI.skipBits(2);
+          const II = RI.readBits(2) + 1 << 2,
+            sI = RI.readBits(2) + 1;
+          RI.skipBits(sI * II)
         }
-        for (let aU = 0; aU < KU; aU++) uU.skipBits(pU);
-        uU.skipBits(9), uU.skipBits(3), uU.readBits(1) && uU.skipBits(4), uU.readBits(1) && uU.skipBits(24), uU.readBits(1) && uU.skipBits(8 * (uU.readBits(10) + 1));
-        const LU = uU.readBits(5) + 1,
-          eU = du[uU.readBits(4)],
-          bU = uU.readBits(8) + 1;
-        let qU = 0;
-        if (uU.readBits(1) && (bU > 2 && uU.skipBits(1), bU > 6 && uU.skipBits(1), uU.readBits(1))) {
-          const UU = uU.readBits(2) + 1 << 2;
-          qU = uU.readBits(UU)
+        for (let QI = 0; QI < zI; QI++) RI.skipBits(eI);
+        RI.skipBits(9), RI.skipBits(3), RI.readBits(1) && RI.skipBits(4), RI.readBits(1) && RI.skipBits(24), RI.readBits(1) && RI.skipBits(8 * (RI.readBits(10) + 1));
+        const qI = RI.readBits(5) + 1,
+          XI = OR[RI.readBits(4)],
+          wI = RI.readBits(8) + 1;
+        let EI = 0;
+        if (RI.readBits(1) && (wI > 2 && RI.skipBits(1), wI > 6 && RI.skipBits(1), RI.readBits(1))) {
+          const II = RI.readBits(2) + 1 << 2;
+          EI = RI.readBits(II)
         }
-        return 0 === dU || uU.getBitsLeft() < 0 ? NU : {
-          frameSize: nU,
+        return 0 === OI || RI.getBitsLeft() < 0 ? MI : {
+          frameSize: gI,
           asset: {
-            sampleRate: eU,
-            numberOfChannels: bU,
-            sampleCount: Math.round(oU * eU / dU),
-            channelLayout: qU,
-            pcmResolution: LU
+            sampleRate: XI,
+            numberOfChannels: wI,
+            sampleCount: Math.round(AI * XI / OI),
+            channelLayout: EI,
+            pcmResolution: qI
           }
         }
       },
-      xu = UU => {
-        const uU = new Uint8Array(20),
-          FU = (0, aU.qd)(uU);
-        FU.setUint32(0, UU.sampleRate), FU.setUint32(4, UU.bitRate), FU.setUint32(8, UU.bitRate), uU[12] = UU.pcmResolution;
-        const tU = UU.core && !UU.hasExtensions ? 1 : 0,
-          gU = new AU.e(uU);
-        return gU.seekToByte(13), gU.writeBits(2, Math.max(Au.indexOf(UU.sampleCount), 0)), gU.writeBits(5, tU), gU.writeBits(1, UU.core?.lfePresent ? 1 : 0), gU.writeBits(6, UU.core?.amode ?? 0), gU.writeBits(14, UU.core ? UU.core.frameSize - 1 : 0), gU.writeBits(1, 0), gU.writeBits(3, 0), gU.writeBits(16, UU.channelLayout), gU.writeBits(1, 0), gU.writeBits(1, 0), gU.writeBits(1, 0), gU.writeBits(5, 0), uU
+      JR = II => {
+        const RI = new Uint8Array(20),
+          sI = (0, QI.qd)(RI);
+        sI.setUint32(0, II.sampleRate), sI.setUint32(4, II.bitRate), sI.setUint32(8, II.bitRate), RI[12] = II.pcmResolution;
+        const WI = II.core && !II.hasExtensions ? 1 : 0,
+          TI = new lI.e(RI);
+        return TI.seekToByte(13), TI.writeBits(2, Math.max(lR.indexOf(II.sampleCount), 0)), TI.writeBits(5, WI), TI.writeBits(1, II.core?.lfePresent ? 1 : 0), TI.writeBits(6, II.core?.amode ?? 0), TI.writeBits(14, II.core ? II.core.frameSize - 1 : 0), TI.writeBits(1, 0), TI.writeBits(3, 0), TI.writeBits(16, II.channelLayout), TI.writeBits(1, 0), TI.writeBits(1, 0), TI.writeBits(1, 0), TI.writeBits(5, 0), RI
       }
   },
-  43382: (UU, uU, FU) => {
-    FU.d(uU, {
-      C: () => CU,
-      E: () => sU,
-      F: () => iU,
-      I: () => vU,
-      M: () => zU,
-      N: () => cU,
-      O: () => yU,
-      S: () => EU,
-      T: () => kU,
-      W: () => BU,
-      _: () => rU,
-      d: () => NU,
-      f: () => AU,
-      j: () => nU,
-      m: () => PU,
-      n: () => pU,
-      r: () => dU,
-      v: () => gU,
-      w: () => WU,
-      y: () => GU
+  43215: (II, RI, sI) => {
+    sI.d(RI, {
+      B: () => HI,
+      D: () => kI,
+      G: () => SI,
+      I: () => xI,
+      K: () => bI,
+      M: () => jI,
+      P: () => dI,
+      R: () => rI,
+      V: () => KI,
+      Z: () => VI,
+      ab: () => DI,
+      cb: () => iI,
+      e: () => MI,
+      i: () => lI,
+      m: () => gI,
+      q: () => pI,
+      t: () => eI,
+      u: () => OI,
+      w: () => TI,
+      z: () => cI
     });
-    var tU = FU(43387),
-      aU = FU(43354);
-    const gU = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
-      pU = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
-      nU = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
-      NU = [...nU, ...pU],
-      dU = ["webvtt"],
-      AU = [{
+    var WI = sI(43219),
+      QI = sI(43200);
+    const TI = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      eI = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      gI = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      MI = [...gI, ...eI],
+      OI = ["webvtt"],
+      lI = [{
         maxMacroblocks: 99,
         maxBitrate: 64e3,
         maxDpbMbs: 396,
@@ -1904,7 +1904,7 @@ export const modules = {
         maxDpbMbs: 696320,
         level: 62
       }],
-      oU = [{
+      AI = [{
         maxPictureSize: 36864,
         maxBitrate: 128e3,
         tier: "L",
@@ -2010,7 +2010,7 @@ export const modules = {
         tier: "H",
         level: 186
       }],
-      WU = [{
+      cI = [{
         maxPictureSize: 36864,
         maxBitrate: 2e5,
         level: 10
@@ -2067,7 +2067,7 @@ export const modules = {
         maxBitrate: 48e7,
         level: 62
       }],
-      KU = [{
+      zI = [{
         maxPictureSize: 147456,
         maxBitrate: 15e5,
         tier: "M",
@@ -2188,11 +2188,11 @@ export const modules = {
         tier: "H",
         level: 19
       }],
-      xU = ".01.01.01.01.00",
-      LU = ".0.110.01.01.01.0",
-      eU = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
-      bU = ["dtsc", "dtsh", "dtsl", "dtse"],
-      qU = [{
+      JI = ".01.01.01.01.00",
+      qI = ".0.110.01.01.01.0",
+      XI = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      wI = ["dtsc", "dtsh", "dtsl", "dtse"],
+      EI = [{
         fourCc: "apco",
         bitrate: 45e6,
         alpha: !1
@@ -2217,451 +2217,451 @@ export const modules = {
         bitrate: 5e8,
         alpha: !0
       }],
-      CU = (UU, uU, FU, tU, gU) => {
-        if ("avc" === UU) {
-          const UU = 100,
-            gU = Math.ceil(uU / 16) * Math.ceil(FU / 16),
-            pU = AU.find((UU => gU <= UU.maxMacroblocks && tU <= UU.maxBitrate)) ?? (0, aU.ic)(AU),
-            nU = pU ? pU.level : 0;
-          return `avc1.${UU.toString(16).padStart(2,"0")}${"00"}${nU.toString(16).padStart(2,"0")}`
+      kI = (II, RI, sI, WI, TI) => {
+        if ("avc" === II) {
+          const II = 100,
+            TI = Math.ceil(RI / 16) * Math.ceil(sI / 16),
+            eI = lI.find((II => TI <= II.maxMacroblocks && WI <= II.maxBitrate)) ?? (0, QI.pc)(lI),
+            gI = eI ? eI.level : 0;
+          return `avc1.${II.toString(16).padStart(2,"0")}${"00"}${gI.toString(16).padStart(2,"0")}`
         }
-        if ("hevc" === UU) {
-          const UU = "",
-            gU = 1,
-            pU = "6",
-            nU = uU * FU,
-            NU = oU.find((UU => nU <= UU.maxPictureSize && tU <= UU.maxBitrate)) ?? (0, aU.ic)(oU),
-            dU = "B0";
-          return `hev1.${UU}${gU}.${pU}.${NU.tier}${NU.level}.${dU}`
+        if ("hevc" === II) {
+          const II = "",
+            TI = 1,
+            eI = "6",
+            gI = RI * sI,
+            MI = AI.find((II => gI <= II.maxPictureSize && WI <= II.maxBitrate)) ?? (0, QI.pc)(AI),
+            OI = "B0";
+          return `hev1.${II}${TI}.${eI}.${MI.tier}${MI.level}.${OI}`
         }
-        if ("vp8" === UU) return "vp8";
-        if ("vp9" === UU) {
-          const UU = uU * FU,
-            gU = "08";
-          return `vp09.${"00"}.${(WU.find((uU=>UU<=uU.maxPictureSize&&tU<=uU.maxBitrate))??(0,aU.ic)(WU)).level.toString().padStart(2,"0")}.${gU}`
+        if ("vp8" === II) return "vp8";
+        if ("vp9" === II) {
+          const II = RI * sI,
+            TI = "08";
+          return `vp09.${"00"}.${(cI.find((RI=>II<=RI.maxPictureSize&&WI<=RI.maxBitrate))??(0,QI.pc)(cI)).level.toString().padStart(2,"0")}.${TI}`
         }
-        if ("av1" === UU) {
-          const UU = 0,
-            gU = uU * FU,
-            pU = KU.find((UU => gU <= UU.maxPictureSize && tU <= UU.maxBitrate)) ?? (0, aU.ic)(KU),
-            nU = "08";
-          return `av01.${UU}.${pU.level.toString().padStart(2,"0")}${pU.tier}.${nU}`
+        if ("av1" === II) {
+          const II = 0,
+            TI = RI * sI,
+            eI = zI.find((II => TI <= II.maxPictureSize && WI <= II.maxBitrate)) ?? (0, QI.pc)(zI),
+            gI = "08";
+          return `av01.${II}.${eI.level.toString().padStart(2,"0")}${eI.tier}.${gI}`
         }
-        if ("prores" === UU) {
-          const UU = 2073600,
-            aU = Math.pow(uU * FU / UU, .95),
-            pU = qU.filter((UU => UU.alpha === gU));
-          let nU = pU[0].fourCc,
-            NU = 1 / 0;
+        if ("prores" === II) {
+          const II = 2073600,
+            QI = Math.pow(RI * sI / II, .95),
+            eI = EI.filter((II => II.alpha === TI));
+          let gI = eI[0].fourCc,
+            MI = 1 / 0;
           for (const {
-              fourCc: uU,
-              bitrate: FU
+              fourCc: RI,
+              bitrate: sI
             }
-            of pU) {
-            const UU = Math.abs(FU * aU - tU);
-            UU < NU && (NU = UU, nU = uU)
+            of eI) {
+            const II = Math.abs(sI * QI - WI);
+            II < MI && (MI = II, gI = RI)
           }
-          return nU
+          return gI
         }
-        throw (0, aU.N)(UU), new TypeError(`Unhandled codec '${String(UU)}'.`)
+        throw (0, QI.I)(II), new TypeError(`Unhandled codec '${String(II)}'.`)
       },
-      vU = UU => {
-        const uU = UU.split(".");
-        return [1, 1, Number(uU[1]), 2, 1, Number(uU[2]), 3, 1, Number(uU[3]), 4, 1, uU[4] ? Number(uU[4]) : 1]
+      bI = II => {
+        const RI = II.split(".");
+        return [1, 1, Number(RI[1]), 2, 1, Number(RI[2]), 3, 1, Number(RI[3]), 4, 1, RI[4] ? Number(RI[4]) : 1]
       },
-      iU = UU => {
-        const uU = UU.split("."),
-          FU = Number(uU[1]),
-          tU = uU[2],
-          aU = (FU << 5) + Number(tU.slice(0, -1)),
-          gU = "H" === tU.slice(-1) ? 1 : 0,
-          pU = Number(uU[3]);
-        return [129, aU, (gU << 7) + ((8 === pU ? 0 : 1) << 6) + ((12 === pU ? 1 : 0) << 5) + ((uU[4] ? Number(uU[4]) : 0) << 4) + ((uU[5] ? Number(uU[5][0]) : 1) << 3) + ((uU[5] ? Number(uU[5][1]) : 1) << 2) + (uU[5] ? Number(uU[5][2]) : 0), 0]
+      xI = II => {
+        const RI = II.split("."),
+          sI = Number(RI[1]),
+          WI = RI[2],
+          QI = (sI << 5) + Number(WI.slice(0, -1)),
+          TI = "H" === WI.slice(-1) ? 1 : 0,
+          eI = Number(RI[3]);
+        return [129, QI, (TI << 7) + ((8 === eI ? 0 : 1) << 6) + ((12 === eI ? 1 : 0) << 5) + ((RI[4] ? Number(RI[4]) : 0) << 4) + ((RI[5] ? Number(RI[5][0]) : 1) << 3) + ((RI[5] ? Number(RI[5][1]) : 1) << 2) + (RI[5] ? Number(RI[5][2]) : 0), 0]
       },
-      sU = UU => {
+      SI = II => {
         const {
-          codec: uU,
-          codecDescription: FU,
-          colorSpace: gU,
-          avcCodecInfo: pU,
-          hevcCodecInfo: nU,
-          vp9CodecInfo: NU,
-          av1CodecInfo: dU,
-          proresFormat: AU
-        } = UU;
-        if ("avc" === uU) {
-          if ((0, aU.P)(null !== UU.avcType), pU) {
-            const uU = new Uint8Array([pU.avcProfileIndication, pU.profileCompatibility, pU.avcLevelIndication]);
-            return `avc${UU.avcType}.${(0,aU.Y)(uU)}`
+          codec: RI,
+          codecDescription: sI,
+          colorSpace: TI,
+          avcCodecInfo: eI,
+          hevcCodecInfo: gI,
+          vp9CodecInfo: MI,
+          av1CodecInfo: OI,
+          proresFormat: lI
+        } = II;
+        if ("avc" === RI) {
+          if ((0, QI.M)(null !== II.avcType), eI) {
+            const RI = new Uint8Array([eI.avcProfileIndication, eI.profileCompatibility, eI.avcLevelIndication]);
+            return `avc${II.avcType}.${(0,QI.U)(RI)}`
           }
-          if (!FU || FU.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
-          return `avc${UU.avcType}.${(0,aU.Y)(FU.subarray(1,4))}`
+          if (!sI || sI.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${II.avcType}.${(0,QI.U)(sI.subarray(1,4))}`
         }
-        if ("hevc" === uU) {
-          let UU, uU, tU, gU, pU, NU;
-          if (nU) UU = nU.generalProfileSpace, uU = nU.generalProfileIdc, tU = (0, aU.Jc)(nU.generalProfileCompatibilityFlags), gU = nU.generalTierFlag, pU = nU.generalLevelIdc, NU = [...nU.generalConstraintIndicatorFlags];
+        if ("hevc" === RI) {
+          let II, RI, WI, TI, eI, MI;
+          if (gI) II = gI.generalProfileSpace, RI = gI.generalProfileIdc, WI = (0, QI.Nc)(gI.generalProfileCompatibilityFlags), TI = gI.generalTierFlag, eI = gI.generalLevelIdc, MI = [...gI.generalConstraintIndicatorFlags];
           else {
-            if (!FU || FU.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
-            const nU = (0, aU.qd)(FU),
-              dU = nU.getUint8(1);
-            UU = dU >> 6 & 3, uU = 31 & dU, tU = (0, aU.Jc)(nU.getUint32(2)), gU = dU >> 5 & 1, pU = nU.getUint8(12), NU = [];
-            for (let UU = 0; UU < 6; UU++) NU.push(nU.getUint8(6 + UU))
+            if (!sI || sI.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const gI = (0, QI.qd)(sI),
+              OI = gI.getUint8(1);
+            II = OI >> 6 & 3, RI = 31 & OI, WI = (0, QI.Nc)(gI.getUint32(2)), TI = OI >> 5 & 1, eI = gI.getUint8(12), MI = [];
+            for (let II = 0; II < 6; II++) MI.push(gI.getUint8(6 + II))
           }
-          let dU = "hev1.";
-          for (dU += ["", "A", "B", "C"][UU] + uU, dU += ".", dU += tU.toString(16).toUpperCase(), dU += ".", dU += 0 === gU ? "L" : "H", dU += pU; NU.length > 0 && 0 === NU[NU.length - 1];) NU.pop();
-          return NU.length > 0 && (dU += ".", dU += NU.map((UU => UU.toString(16).toUpperCase())).join(".")), dU
+          let OI = "hev1.";
+          for (OI += ["", "A", "B", "C"][II] + RI, OI += ".", OI += WI.toString(16).toUpperCase(), OI += ".", OI += 0 === TI ? "L" : "H", OI += eI; MI.length > 0 && 0 === MI[MI.length - 1];) MI.pop();
+          return MI.length > 0 && (OI += ".", OI += MI.map((II => II.toString(16).toUpperCase())).join(".")), OI
         }
-        if ("vp8" === uU) return "vp8";
-        if ("vp9" === uU) {
-          if (!NU) {
-            const uU = UU.width * UU.height;
-            let FU = (0, aU.ic)(WU).level;
-            for (const UU of WU)
-              if (uU <= UU.maxPictureSize) {
-                FU = UU.level;
+        if ("vp8" === RI) return "vp8";
+        if ("vp9" === RI) {
+          if (!MI) {
+            const RI = II.width * II.height;
+            let sI = (0, QI.pc)(cI).level;
+            for (const II of cI)
+              if (RI <= II.maxPictureSize) {
+                sI = II.level;
                 break
-              } return `vp09.00.${FU.toString().padStart(2,"0")}.08`
+              } return `vp09.00.${sI.toString().padStart(2,"0")}.08`
           }
-          let uU = `vp09.${NU.profile.toString().padStart(2,"0")}.${NU.level.toString().padStart(2,"0")}.${NU.bitDepth.toString().padStart(2,"0")}.${NU.chromaSubsampling.toString().padStart(2,"0")}`;
-          return uU += `.${NU.colourPrimaries.toString().padStart(2,"0")}.${NU.transferCharacteristics.toString().padStart(2,"0")}.${NU.matrixCoefficients.toString().padStart(2,"0")}.${NU.videoFullRangeFlag.toString().padStart(2,"0")}`, uU.endsWith(xU) && (uU = uU.slice(0, -15)), uU
+          let RI = `vp09.${MI.profile.toString().padStart(2,"0")}.${MI.level.toString().padStart(2,"0")}.${MI.bitDepth.toString().padStart(2,"0")}.${MI.chromaSubsampling.toString().padStart(2,"0")}`;
+          return RI += `.${MI.colourPrimaries.toString().padStart(2,"0")}.${MI.transferCharacteristics.toString().padStart(2,"0")}.${MI.matrixCoefficients.toString().padStart(2,"0")}.${MI.videoFullRangeFlag.toString().padStart(2,"0")}`, RI.endsWith(JI) && (RI = RI.slice(0, -15)), RI
         }
-        if ("av1" === uU) {
-          if (!dU) {
-            const uU = UU.width * UU.height;
-            let FU = (0, aU.ic)(WU).level;
-            for (const UU of WU)
-              if (uU <= UU.maxPictureSize) {
-                FU = UU.level;
+        if ("av1" === RI) {
+          if (!OI) {
+            const RI = II.width * II.height;
+            let sI = (0, QI.pc)(cI).level;
+            for (const II of cI)
+              if (RI <= II.maxPictureSize) {
+                sI = II.level;
                 break
-              } return `av01.0.${FU.toString().padStart(2,"0")}M.08`
+              } return `av01.0.${sI.toString().padStart(2,"0")}M.08`
           }
-          const uU = dU.profile,
-            FU = dU.level.toString().padStart(2, "0"),
-            pU = dU.tier ? "H" : "M",
-            nU = dU.bitDepth.toString().padStart(2, "0"),
-            NU = dU.monochrome ? "1" : "0",
-            AU = 100 * dU.chromaSubsamplingX + 10 * dU.chromaSubsamplingY + 1 * (dU.chromaSubsamplingX && dU.chromaSubsamplingY ? dU.chromaSamplePosition : 0);
-          let oU, KU, xU, eU;
-          (0, tU.r)(dU) ? (oU = dU.colourPrimaries, KU = dU.transferCharacteristics, xU = dU.matrixCoefficients, eU = dU.videoFullRangeFlag) : (oU = gU?.primaries ? aU.h[gU.primaries] : 1, KU = gU?.transfer ? aU.y[gU.transfer] : 1, xU = gU?.matrix ? aU.r[gU.matrix] : 1, eU = gU?.fullRange ? 1 : 0);
-          let bU = `av01.${uU}.${FU}${pU}.${nU}`;
-          return bU += `.${NU}.${AU.toString().padStart(3,"0")}`, bU += `.${oU.toString().padStart(2,"0")}`, bU += `.${KU.toString().padStart(2,"0")}`, bU += `.${xU.toString().padStart(2,"0")}`, bU += `.${eU}`, bU.endsWith(LU) && (bU = bU.slice(0, -17)), bU
+          const RI = OI.profile,
+            sI = OI.level.toString().padStart(2, "0"),
+            eI = OI.tier ? "H" : "M",
+            gI = OI.bitDepth.toString().padStart(2, "0"),
+            MI = OI.monochrome ? "1" : "0",
+            lI = 100 * OI.chromaSubsamplingX + 10 * OI.chromaSubsamplingY + 1 * (OI.chromaSubsamplingX && OI.chromaSubsamplingY ? OI.chromaSamplePosition : 0);
+          let AI, zI, JI, XI;
+          (0, WI.k)(OI) ? (AI = OI.colourPrimaries, zI = OI.transferCharacteristics, JI = OI.matrixCoefficients, XI = OI.videoFullRangeFlag) : (AI = TI?.primaries ? QI.f[TI.primaries] : 1, zI = TI?.transfer ? QI.x[TI.transfer] : 1, JI = TI?.matrix ? QI.s[TI.matrix] : 1, XI = TI?.fullRange ? 1 : 0);
+          let wI = `av01.${RI}.${sI}${eI}.${gI}`;
+          return wI += `.${MI}.${lI.toString().padStart(3,"0")}`, wI += `.${AI.toString().padStart(2,"0")}`, wI += `.${zI.toString().padStart(2,"0")}`, wI += `.${JI.toString().padStart(2,"0")}`, wI += `.${XI}`, wI.endsWith(qI) && (wI = wI.slice(0, -17)), wI
         }
-        if ("prores" === uU) return AU ?? "apch";
-        throw null !== uU && (0, aU.N)(uU), new TypeError(`Unhandled codec '${uU}'.`)
+        if ("prores" === RI) return lI ?? "apch";
+        throw null !== RI && (0, QI.I)(RI), new TypeError(`Unhandled codec '${RI}'.`)
       },
-      GU = (UU, uU, FU) => {
-        if ("aac" === UU) return uU >= 2 && FU <= 24e3 ? "mp4a.40.29" : FU <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
-        if ("mp3" === UU) return "mp3";
-        if ("opus" === UU) return "opus";
-        if ("vorbis" === UU) return "vorbis";
-        if ("flac" === UU) return "flac";
-        if ("ac3" === UU) return "ac-3";
-        if ("eac3" === UU) return "ec-3";
-        if ("dts" === UU) return "dtsc";
-        if (pU.includes(UU)) return UU;
-        throw new TypeError(`Unhandled codec '${UU}'.`)
+      HI = (II, RI, sI) => {
+        if ("aac" === II) return RI >= 2 && sI <= 24e3 ? "mp4a.40.29" : sI <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === II) return "mp3";
+        if ("opus" === II) return "opus";
+        if ("vorbis" === II) return "vorbis";
+        if ("flac" === II) return "flac";
+        if ("ac3" === II) return "ac-3";
+        if ("eac3" === II) return "ec-3";
+        if ("dts" === II) return "dtsc";
+        if (eI.includes(II)) return II;
+        throw new TypeError(`Unhandled codec '${II}'.`)
       },
-      PU = 48e3,
-      hU = /^pcm-([usf])(\d+)(be)?$/,
-      EU = UU => {
-        if ((0, aU.P)(pU.includes(UU)), "ulaw" === UU) return {
+      pI = 48e3,
+      vI = /^pcm-([usf])(\d+)(be)?$/,
+      KI = II => {
+        if ((0, QI.M)(eI.includes(II)), "ulaw" === II) return {
           dataType: "ulaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 255
         };
-        if ("alaw" === UU) return {
+        if ("alaw" === II) return {
           dataType: "alaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 213
         };
-        const uU = hU.exec(UU);
-        let FU;
-        (0, aU.P)(uU), FU = "u" === uU[1] ? "unsigned" : "s" === uU[1] ? "signed" : "float";
+        const RI = vI.exec(II);
+        let sI;
+        (0, QI.M)(RI), sI = "u" === RI[1] ? "unsigned" : "s" === RI[1] ? "signed" : "float";
         return {
-          dataType: FU,
-          sampleSize: Number(uU[2]) / 8,
-          littleEndian: "be" !== uU[3],
-          silentValue: "pcm-u8" === UU ? 128 : 0
+          dataType: sI,
+          sampleSize: Number(RI[2]) / 8,
+          littleEndian: "be" !== RI[3],
+          silentValue: "pcm-u8" === II ? 128 : 0
         }
       },
-      yU = UU => UU.startsWith("avc1") || UU.startsWith("avc3") ? "avc" : UU.startsWith("hev1") || UU.startsWith("hvc1") ? "hevc" : "vp8" === UU ? "vp8" : UU.startsWith("vp09") ? "vp9" : UU.startsWith("av01") ? "av1" : eU.includes(UU) ? "prores" : "mp3" === UU || "mp4a.69" === UU || "mp4a.6B" === UU || "mp4a.6b" === UU || "mp4a.40.34" === UU ? "mp3" : UU.startsWith("mp4a.40.") || "mp4a.67" === UU ? "aac" : "opus" === UU || "Opus" === UU ? "opus" : "vorbis" === UU ? "vorbis" : "flac" === UU ? "flac" : "ac-3" === UU || "ac3" === UU ? "ac3" : "ec-3" === UU || "eac3" === UU ? "eac3" : bU.includes(UU) ? "dts" : "ulaw" === UU ? "ulaw" : "alaw" === UU ? "alaw" : hU.test(UU) ? UU : "webvtt" === UU ? "webvtt" : null,
-      cU = UU => "avc" === UU ? {
+      rI = II => II.startsWith("avc1") || II.startsWith("avc3") ? "avc" : II.startsWith("hev1") || II.startsWith("hvc1") ? "hevc" : "vp8" === II ? "vp8" : II.startsWith("vp09") ? "vp9" : II.startsWith("av01") ? "av1" : XI.includes(II) ? "prores" : "mp3" === II || "mp4a.69" === II || "mp4a.6B" === II || "mp4a.6b" === II || "mp4a.40.34" === II ? "mp3" : II.startsWith("mp4a.40.") || "mp4a.67" === II ? "aac" : "opus" === II || "Opus" === II ? "opus" : "vorbis" === II ? "vorbis" : "flac" === II ? "flac" : "ac-3" === II || "ac3" === II ? "ac3" : "ec-3" === II || "eac3" === II ? "eac3" : wI.includes(II) ? "dts" : "ulaw" === II ? "ulaw" : "alaw" === II ? "alaw" : vI.test(II) ? II : "webvtt" === II ? "webvtt" : null,
+      dI = II => "avc" === II ? {
         avc: {
           format: "avc"
         }
-      } : "hevc" === UU ? {
+      } : "hevc" === II ? {
         hevc: {
           format: "hevc"
         }
       } : {},
-      zU = UU => "aac" === UU ? {
+      jI = II => "aac" === II ? {
         aac: {
           format: "aac"
         }
-      } : "opus" === UU ? {
+      } : "opus" === II ? {
         opus: {
           format: "opus"
         }
       } : {},
-      JU = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...eU],
-      SU = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
-      ZU = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
-      jU = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
-      QU = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
-      rU = (UU, uU) => {
-        if (!UU) throw new TypeError("Video chunk metadata must be provided.");
-        if ("object" !== typeof UU) throw new TypeError("Video chunk metadata must be an object.");
-        if (!UU.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
-        if (!JU.some((uU => UU.decoderConfig.codec.startsWith(uU)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(UU.decoderConfig.codedWidth) || UU.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
-        if (!Number.isInteger(UU.decoderConfig.codedHeight) || UU.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
-        if (void 0 !== UU.decoderConfig.displayAspectWidth && (!Number.isInteger(UU.decoderConfig.displayAspectWidth) || UU.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
-        if (void 0 !== UU.decoderConfig.displayAspectHeight && (!Number.isInteger(UU.decoderConfig.displayAspectHeight) || UU.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
-        if (void 0 !== UU.decoderConfig.displayAspectWidth !== (void 0 !== UU.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
-        if (void 0 !== UU.decoderConfig.description && !(0, aU.Eb)(UU.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (void 0 !== UU.decoderConfig.colorSpace) {
+      nI = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...XI],
+      ZI = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      LI = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      CI = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      FI = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      iI = (II, RI) => {
+        if (!II) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof II) throw new TypeError("Video chunk metadata must be an object.");
+        if (!II.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof II.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof II.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!nI.some((RI => II.decoderConfig.codec.startsWith(RI)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(II.decoderConfig.codedWidth) || II.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(II.decoderConfig.codedHeight) || II.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== II.decoderConfig.displayAspectWidth && (!Number.isInteger(II.decoderConfig.displayAspectWidth) || II.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== II.decoderConfig.displayAspectHeight && (!Number.isInteger(II.decoderConfig.displayAspectHeight) || II.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== II.decoderConfig.displayAspectWidth !== (void 0 !== II.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== II.decoderConfig.description && !(0, QI.Eb)(II.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== II.decoderConfig.colorSpace) {
           const {
-            colorSpace: uU
-          } = UU.decoderConfig;
-          if ("object" !== typeof uU) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
-          const FU = Object.keys(aU.h);
-          if (null != uU.primaries && !FU.includes(uU.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${FU.join(", ")}.`);
-          const tU = Object.keys(aU.y);
-          if (null != uU.transfer && !tU.includes(uU.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${tU.join(", ")}.`);
-          const gU = Object.keys(aU.r);
-          if (null != uU.matrix && !gU.includes(uU.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${gU.join(", ")}.`);
-          if (null != uU.fullRange && "boolean" !== typeof uU.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+            colorSpace: RI
+          } = II.decoderConfig;
+          if ("object" !== typeof RI) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const sI = Object.keys(QI.f);
+          if (null != RI.primaries && !sI.includes(RI.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${sI.join(", ")}.`);
+          const WI = Object.keys(QI.x);
+          if (null != RI.transfer && !WI.includes(RI.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${WI.join(", ")}.`);
+          const TI = Object.keys(QI.s);
+          if (null != RI.matrix && !TI.includes(RI.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${TI.join(", ")}.`);
+          if (null != RI.fullRange && "boolean" !== typeof RI.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
         }
-        if (UU.decoderConfig.codec.startsWith("avc1") || UU.decoderConfig.codec.startsWith("avc3")) {
-          if (!SU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
-        } else if (UU.decoderConfig.codec.startsWith("hev1") || UU.decoderConfig.codec.startsWith("hvc1")) {
-          if (!ZU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
-        } else if (UU.decoderConfig.codec.startsWith("vp8")) {
-          if ("vp8" !== UU.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
-        } else if (UU.decoderConfig.codec.startsWith("vp09")) {
-          if (!jU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
-        } else if (UU.decoderConfig.codec.startsWith("av01")) {
-          if (!QU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
-        } else if (eU.some((uU => UU.decoderConfig.codec.startsWith(uU))) && !eU.some((uU => UU.decoderConfig.codec === uU))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${eU.join(", ")}.`);
-        if (null !== uU && yU(UU.decoderConfig.codec) !== uU) throw new TypeError(`Video chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${uU}'.`)
+        if (II.decoderConfig.codec.startsWith("avc1") || II.decoderConfig.codec.startsWith("avc3")) {
+          if (!ZI.test(II.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (II.decoderConfig.codec.startsWith("hev1") || II.decoderConfig.codec.startsWith("hvc1")) {
+          if (!LI.test(II.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (II.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== II.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (II.decoderConfig.codec.startsWith("vp09")) {
+          if (!CI.test(II.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (II.decoderConfig.codec.startsWith("av01")) {
+          if (!FI.test(II.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (XI.some((RI => II.decoderConfig.codec.startsWith(RI))) && !XI.some((RI => II.decoderConfig.codec === RI))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${XI.join(", ")}.`);
+        if (null !== RI && rI(II.decoderConfig.codec) !== RI) throw new TypeError(`Video chunk metadata decoder configuration codec string '${II.decoderConfig.codec}' does not fit to the track codec '${RI}'.`)
       },
-      IU = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
-      kU = (UU, uU) => {
-        if (!UU) throw new TypeError("Audio chunk metadata must be provided.");
-        if ("object" !== typeof UU) throw new TypeError("Audio chunk metadata must be an object.");
-        if (!UU.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
-        if (!IU.some((uU => UU.decoderConfig.codec.startsWith(uU)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(UU.decoderConfig.sampleRate) || UU.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
-        if (!Number.isInteger(UU.decoderConfig.numberOfChannels) || UU.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
-        if (void 0 !== UU.decoderConfig.description && !(0, aU.Eb)(UU.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (UU.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) {
-          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(UU.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
-        } else if (UU.decoderConfig.codec.startsWith("mp3") || UU.decoderConfig.codec.startsWith("mp4a")) {
-          if ("mp3" !== UU.decoderConfig.codec && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
-        } else if (UU.decoderConfig.codec.startsWith("opus")) {
-          if ("opus" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
-          if (UU.decoderConfig.description && UU.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
-        } else if (UU.decoderConfig.codec.startsWith("vorbis")) {
-          if ("vorbis" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
-          if (!UU.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
-        } else if (UU.decoderConfig.codec.startsWith("flac")) {
-          if ("flac" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
-          const uU = 42;
-          if (!UU.decoderConfig.description || UU.decoderConfig.description.byteLength < uU) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
-        } else if (UU.decoderConfig.codec.startsWith("ac-3") || UU.decoderConfig.codec.startsWith("ac3")) {
-          if ("ac-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
-        } else if (UU.decoderConfig.codec.startsWith("ec-3") || UU.decoderConfig.codec.startsWith("eac3")) {
-          if ("ec-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
-        } else if (UU.decoderConfig.codec.startsWith("dts")) {
-          if (!bU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${bU.join(", ")}.`)
-        } else if ((UU.decoderConfig.codec.startsWith("pcm") || UU.decoderConfig.codec.startsWith("ulaw") || UU.decoderConfig.codec.startsWith("alaw")) && !pU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${pU.join(", ")}).`);
-        if (null !== uU && yU(UU.decoderConfig.codec) !== uU) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${uU}'.`)
+      mI = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      VI = (II, RI) => {
+        if (!II) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof II) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!II.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof II.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof II.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!mI.some((RI => II.decoderConfig.codec.startsWith(RI)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(II.decoderConfig.sampleRate) || II.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(II.decoderConfig.numberOfChannels) || II.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== II.decoderConfig.description && !(0, QI.Eb)(II.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (II.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== II.decoderConfig.codec && "mp4a.6B" !== II.decoderConfig.codec && "mp4a.6b" !== II.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(II.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (II.decoderConfig.codec.startsWith("mp3") || II.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== II.decoderConfig.codec && "mp4a.69" !== II.decoderConfig.codec && "mp4a.6B" !== II.decoderConfig.codec && "mp4a.6b" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (II.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (II.decoderConfig.description && II.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (II.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!II.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (II.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const RI = 42;
+          if (!II.decoderConfig.description || II.decoderConfig.description.byteLength < RI) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (II.decoderConfig.codec.startsWith("ac-3") || II.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (II.decoderConfig.codec.startsWith("ec-3") || II.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== II.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (II.decoderConfig.codec.startsWith("dts")) {
+          if (!wI.includes(II.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${wI.join(", ")}.`)
+        } else if ((II.decoderConfig.codec.startsWith("pcm") || II.decoderConfig.codec.startsWith("ulaw") || II.decoderConfig.codec.startsWith("alaw")) && !eI.includes(II.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${eI.join(", ")}).`);
+        if (null !== RI && rI(II.decoderConfig.codec) !== RI) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${II.decoderConfig.codec}' does not fit to the track codec '${RI}'.`)
       },
-      BU = UU => {
-        if (!UU) throw new TypeError("Subtitle metadata must be provided.");
-        if ("object" !== typeof UU) throw new TypeError("Subtitle metadata must be an object.");
-        if (!UU.config) throw new TypeError("Subtitle metadata must include a config object.");
-        if ("object" !== typeof UU.config) throw new TypeError("Subtitle metadata config must be an object.");
-        if ("string" !== typeof UU.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      DI = II => {
+        if (!II) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof II) throw new TypeError("Subtitle metadata must be an object.");
+        if (!II.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof II.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof II.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
       }
   },
-  43429: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => WU,
-      g: () => oU,
-      j: () => bU,
-      l: () => NU,
-      m: () => qU,
-      p: () => dU,
-      t: () => pU
+  43268: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => cI,
+      h: () => AI,
+      i: () => wI,
+      j: () => MI,
+      n: () => EI,
+      o: () => OI,
+      p: () => eI
     });
-    var tU = FU(43382),
-      aU = FU(43354),
-      gU = FU(43432);
+    var WI = sI(43215),
+      QI = sI(43200),
+      TI = sI(43270);
     new Map, new Map;
-    const pU = UU => {
-        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
-        if (!tU.v.includes(UU.codec)) throw new TypeError(`Invalid video codec '${UU.codec}'. Must be one of: ${tU.v.join(", ")}.`);
-        const uU = UU.bitrate;
-        if (void 0 === UU.quality && void 0 === uU) throw new TypeError("config.quality must be provided.");
-        if (void 0 !== UU.quality && void 0 !== uU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== UU.quality && !(UU.quality instanceof WU)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== uU && !(uU instanceof WU) && (!Number.isInteger(uU) || uU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== UU.keyFrameInterval && (!Number.isFinite(UU.keyFrameInterval) || UU.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
-        if (void 0 !== UU.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
-        if (void 0 !== UU.transform) {
-          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== UU.transform.width && (!Number.isInteger(UU.transform.width) || UU.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
-          if (void 0 !== UU.transform.height && (!Number.isInteger(UU.transform.height) || UU.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
-          if (void 0 !== UU.transform.fit && !["fill", "contain", "cover"].includes(UU.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
-          if (void 0 !== UU.transform.width && void 0 !== UU.transform.height && void 0 === UU.transform.fit && !["fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
-          if (void 0 !== UU.transform.fit && ["fill", "contain", "cover"].includes(UU.sizeChangeBehavior) && UU.transform.fit !== UU.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
-          if (void 0 !== UU.transform.rotate && ![0, 90, 180, 270].includes(UU.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
-          if (void 0 !== UU.transform.flip && "boolean" !== typeof UU.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
-          if (void 0 !== UU.transform.crop && (0, gU.n)(UU.transform.crop, "config.transform."), void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
-          if (void 0 !== UU.transform.frameRate && (!Number.isFinite(UU.transform.frameRate) || UU.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
-          if (void 0 !== UU.transform.force && "boolean" !== typeof UU.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+    const eI = II => {
+        if (!II || "object" !== typeof II) throw new TypeError("Encoding config must be an object.");
+        if (!WI.w.includes(II.codec)) throw new TypeError(`Invalid video codec '${II.codec}'. Must be one of: ${WI.w.join(", ")}.`);
+        const RI = II.bitrate;
+        if (void 0 === II.quality && void 0 === RI) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== II.quality && void 0 !== RI) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== II.quality && !(II.quality instanceof cI)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== RI && !(RI instanceof cI) && (!Number.isInteger(RI) || RI <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== II.keyFrameInterval && (!Number.isFinite(II.keyFrameInterval) || II.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== II.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(II.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== II.transform) {
+          if ("object" !== typeof II.transform || !II.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== II.transform.width && (!Number.isInteger(II.transform.width) || II.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== II.transform.height && (!Number.isInteger(II.transform.height) || II.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== II.transform.fit && !["fill", "contain", "cover"].includes(II.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== II.transform.width && void 0 !== II.transform.height && void 0 === II.transform.fit && !["fill", "contain", "cover"].includes(II.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== II.transform.fit && ["fill", "contain", "cover"].includes(II.sizeChangeBehavior) && II.transform.fit !== II.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== II.transform.rotate && ![0, 90, 180, 270].includes(II.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== II.transform.flip && "boolean" !== typeof II.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== II.transform.crop && (0, TI.s)(II.transform.crop, "config.transform."), void 0 !== II.transform.process && "function" !== typeof II.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== II.transform.frameRate && (!Number.isFinite(II.transform.frameRate) || II.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== II.transform.force && "boolean" !== typeof II.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
         }
-        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        nU(UU.codec, UU)
+        if (void 0 !== II.onEncodedPacket && "function" !== typeof II.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== II.onEncoderConfig && "function" !== typeof II.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== II.onEncodedSample && "function" !== typeof II.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        gI(II.codec, II)
       },
-      nU = (UU, uU) => {
-        if (!uU || "object" !== typeof uU) throw new TypeError("Encoding options must be an object.");
-        if (void 0 !== uU.alpha && !["discard", "keep"].includes(uU.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
-        const FU = uU.bitrateMode;
-        if (void 0 !== FU && !["constant", "variable"].includes(FU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== uU.latencyMode && !["quality", "realtime"].includes(uU.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
-        if (void 0 !== uU.fullCodecString && "string" !== typeof uU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== uU.fullCodecString && (0, tU.O)(uU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`);
-        if (void 0 !== uU.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(uU.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
-        if (void 0 !== uU.scalabilityMode && "string" !== typeof uU.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
-        if (void 0 !== uU.contentHint && "string" !== typeof uU.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      gI = (II, RI) => {
+        if (!RI || "object" !== typeof RI) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== RI.alpha && !["discard", "keep"].includes(RI.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const sI = RI.bitrateMode;
+        if (void 0 !== sI && !["constant", "variable"].includes(sI)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== RI.latencyMode && !["quality", "realtime"].includes(RI.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== RI.fullCodecString && "string" !== typeof RI.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== RI.fullCodecString && (0, WI.R)(RI.fullCodecString) !== II) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${II}).`);
+        if (void 0 !== RI.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(RI.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== RI.scalabilityMode && "string" !== typeof RI.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== RI.contentHint && "string" !== typeof RI.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
       },
-      NU = UU => {
-        const uU = UU.bitrateMode,
-          FU = UU.quality._toVideoRateControl(UU.codec, UU.width, UU.height, uU),
-          gU = (uU, FU, aU) => ({
-            codec: UU.fullCodecString ?? (0, tU.C)(UU.codec, UU.width, UU.height, aU, "keep" === UU.alpha),
-            width: UU.width,
-            height: UU.height,
-            displayWidth: UU.squarePixelWidth,
-            displayHeight: UU.squarePixelHeight,
-            bitrate: uU,
-            bitrateMode: FU,
-            alpha: UU.alpha ?? "discard",
-            framerate: UU.framerate,
-            latencyMode: UU.latencyMode,
-            hardwareAcceleration: UU.hardwareAcceleration,
-            scalabilityMode: UU.scalabilityMode,
-            contentHint: UU.contentHint,
-            ...(0, tU.N)(UU.codec)
+      MI = II => {
+        const RI = II.bitrateMode,
+          sI = II.quality._toVideoRateControl(II.codec, II.width, II.height, RI),
+          TI = (RI, sI, QI) => ({
+            codec: II.fullCodecString ?? (0, WI.D)(II.codec, II.width, II.height, QI, "keep" === II.alpha),
+            width: II.width,
+            height: II.height,
+            displayWidth: II.squarePixelWidth,
+            displayHeight: II.squarePixelHeight,
+            bitrate: RI,
+            bitrateMode: sI,
+            alpha: II.alpha ?? "discard",
+            framerate: II.framerate,
+            latencyMode: II.latencyMode,
+            hardwareAcceleration: II.hardwareAcceleration,
+            scalabilityMode: II.scalabilityMode,
+            contentHint: II.contentHint,
+            ...(0, WI.P)(II.codec)
           }),
-          pU = [];
-        return null !== FU.quantizer && pU.push({
-          config: gU(void 0, "quantizer", FU.bitrate),
-          quantizer: FU.quantizer
-        }), "quantizer" !== FU.bitrateMode && pU.push({
-          config: gU(FU.bitrate, FU.bitrateMode, FU.bitrate),
+          eI = [];
+        return null !== sI.quantizer && eI.push({
+          config: TI(void 0, "quantizer", sI.bitrate),
+          quantizer: sI.quantizer
+        }), "quantizer" !== sI.bitrateMode && eI.push({
+          config: TI(sI.bitrate, sI.bitrateMode, sI.bitrate),
           quantizer: null
-        }), (0, aU.P)(pU.length > 0), pU
+        }), (0, QI.M)(eI.length > 0), eI
       },
-      dU = UU => {
-        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
-        if (!tU.d.includes(UU.codec)) throw new TypeError(`Invalid audio codec '${UU.codec}'. Must be one of: ${tU.d.join(", ")}.`);
-        const uU = UU.bitrate;
-        if (void 0 === UU.quality && void 0 === uU && !tU.n.includes(UU.codec) && "flac" !== UU.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
-        if (void 0 !== UU.quality && void 0 !== uU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== UU.quality && !(UU.quality instanceof WU)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== uU && !(uU instanceof WU) && (!Number.isInteger(uU) || uU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== UU.transform) {
-          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== UU.transform.numberOfChannels && (!Number.isInteger(UU.transform.numberOfChannels) || UU.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
-          if (void 0 !== UU.transform.sampleRate && (!Number.isInteger(UU.transform.sampleRate) || UU.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
-          if (void 0 !== UU.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(UU.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
-          if (void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+      OI = II => {
+        if (!II || "object" !== typeof II) throw new TypeError("Encoding config must be an object.");
+        if (!WI.e.includes(II.codec)) throw new TypeError(`Invalid audio codec '${II.codec}'. Must be one of: ${WI.e.join(", ")}.`);
+        const RI = II.bitrate;
+        if (void 0 === II.quality && void 0 === RI && !WI.t.includes(II.codec) && "flac" !== II.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== II.quality && void 0 !== RI) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== II.quality && !(II.quality instanceof cI)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== RI && !(RI instanceof cI) && (!Number.isInteger(RI) || RI <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== II.transform) {
+          if ("object" !== typeof II.transform || !II.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== II.transform.numberOfChannels && (!Number.isInteger(II.transform.numberOfChannels) || II.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== II.transform.sampleRate && (!Number.isInteger(II.transform.sampleRate) || II.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== II.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(II.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== II.transform.process && "function" !== typeof II.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
         }
-        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        AU(UU.codec, UU)
+        if (void 0 !== II.onEncodedPacket && "function" !== typeof II.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== II.onEncoderConfig && "function" !== typeof II.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== II.onEncodedSample && "function" !== typeof II.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        lI(II.codec, II)
       },
-      AU = (UU, uU) => {
-        if (!uU || "object" !== typeof uU) throw new TypeError("Encoding options must be an object.");
-        const FU = uU.bitrateMode;
-        if (void 0 !== FU && !["constant", "variable"].includes(FU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== uU.fullCodecString && "string" !== typeof uU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== uU.fullCodecString && (0, tU.O)(uU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`)
+      lI = (II, RI) => {
+        if (!RI || "object" !== typeof RI) throw new TypeError("Encoding options must be an object.");
+        const sI = RI.bitrateMode;
+        if (void 0 !== sI && !["constant", "variable"].includes(sI)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== RI.fullCodecString && "string" !== typeof RI.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== RI.fullCodecString && (0, WI.R)(RI.fullCodecString) !== II) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${II}).`)
       },
-      oU = UU => {
-        const uU = UU.bitrateMode;
+      AI = II => {
+        const RI = II.bitrateMode;
         return {
-          codec: UU.fullCodecString ?? (0, tU.y)(UU.codec, UU.numberOfChannels, UU.sampleRate),
-          numberOfChannels: UU.numberOfChannels,
-          sampleRate: UU.sampleRate,
-          bitrate: UU.quality?._toAudioBitrate(UU.codec),
-          bitrateMode: UU.quality?._bitrateMode ?? uU,
-          ...(0, tU.M)(UU.codec)
+          codec: II.fullCodecString ?? (0, WI.B)(II.codec, II.numberOfChannels, II.sampleRate),
+          numberOfChannels: II.numberOfChannels,
+          sampleRate: II.sampleRate,
+          bitrate: II.quality?._toAudioBitrate(II.codec),
+          bitrateMode: II.quality?._bitrateMode ?? RI,
+          ...(0, WI.M)(II.codec)
         }
       };
-    class WU {
-      constructor(UU) {
-        if ("number" !== typeof UU && "string" !== typeof UU || (UU = {
-            quality: UU
-          }), !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (void 0 !== UU.bitrateMode && !["constant", "variable"].includes(UU.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if ("quality" in UU) {
-          if ("string" === typeof UU.quality ? !(UU.quality in KU) : "number" !== typeof UU.quality || Number.isNaN(UU.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
-          if (void 0 !== UU.preferBitrate && "boolean" !== typeof UU.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
-          if ("bitrate" in UU || "quantizer" in UU) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
-          this._quality = "string" === typeof UU.quality ? KU[UU.quality] : UU.quality, this._preferBitrate = UU.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+    class cI {
+      constructor(II) {
+        if ("number" !== typeof II && "string" !== typeof II || (II = {
+            quality: II
+          }), !II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (void 0 !== II.bitrateMode && !["constant", "variable"].includes(II.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in II) {
+          if ("string" === typeof II.quality ? !(II.quality in zI) : "number" !== typeof II.quality || Number.isNaN(II.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== II.preferBitrate && "boolean" !== typeof II.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in II || "quantizer" in II) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof II.quality ? zI[II.quality] : II.quality, this._preferBitrate = II.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
         } else {
-          if (void 0 !== UU.bitrate && (!Number.isInteger(UU.bitrate) || UU.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
-          if (void 0 !== UU.quantizer && (!Number.isInteger(UU.quantizer) || UU.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
-          if (void 0 === UU.bitrate && void 0 === UU.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
-          if ("preferBitrate" in UU) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
-          this._quality = void 0, this._preferBitrate = !1, this._bitrate = UU.bitrate, this._quantizer = UU.quantizer
+          if (void 0 !== II.bitrate && (!Number.isInteger(II.bitrate) || II.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== II.quantizer && (!Number.isInteger(II.quantizer) || II.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === II.bitrate && void 0 === II.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in II) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = II.bitrate, this._quantizer = II.quantizer
         }
-        this._bitrateMode = UU.bitrateMode
+        this._bitrateMode = II.bitrateMode
       }
-      _toVideoRateControl(UU, uU, FU, tU) {
-        const gU = xU[UU];
-        let pU, nU = null,
-          NU = this._bitrateMode ?? tU ?? "variable";
+      _toVideoRateControl(II, RI, sI, WI) {
+        const TI = JI[II];
+        let eI, gI = null,
+          MI = this._bitrateMode ?? WI ?? "variable";
         if (void 0 !== this._quantizer) {
-          if (gU)
-            if (this._quantizer < gU.min || this._quantizer > gU.max) {
-              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${UU}'; must be between ${gU.min} and ${gU.max}.`)
-            } else nU = this._quantizer, void 0 === this._bitrate && (NU = "quantizer");
-          else if (void 0 === this._bitrate) throw new Error(`Codec '${UU}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
-        } else void 0 === this._bitrate && gU && !this._preferBitrate && ((0, aU.P)(void 0 !== this._quality), nU = (0, aU.cb)(Math.round((0, aU.mc)(gU.worst, gU.best, this._quality)), gU.min, gU.max));
-        if (void 0 !== this._bitrate) pU = this._bitrate;
+          if (TI)
+            if (this._quantizer < TI.min || this._quantizer > TI.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${II}'; must be between ${TI.min} and ${TI.max}.`)
+            } else gI = this._quantizer, void 0 === this._bitrate && (MI = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${II}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && TI && !this._preferBitrate && ((0, QI.M)(void 0 !== this._quality), gI = (0, QI.ab)(Math.round((0, QI.rc)(TI.worst, TI.best, this._quality)), TI.min, TI.max));
+        if (void 0 !== this._bitrate) eI = this._bitrate;
         else {
-          let tU = this._quality;
-          void 0 === tU && ((0, aU.P)(null !== nU && gU), tU = (0, aU.cb)((nU - gU.worst) / (gU.best - gU.worst), 0, 1)), pU = eU(UU, uU, FU, LU(tU))
+          let WI = this._quality;
+          void 0 === WI && ((0, QI.M)(null !== gI && TI), WI = (0, QI.ab)((gI - TI.worst) / (TI.best - TI.worst), 0, 1)), eI = XI(II, RI, sI, qI(WI))
         }
         return {
-          quantizer: nU,
-          bitrate: pU,
-          bitrateMode: NU
+          quantizer: gI,
+          bitrate: eI,
+          bitrateMode: MI
         }
       }
-      _toVideoBitrate(UU, uU, FU) {
-        return void 0 !== this._bitrate ? this._bitrate : ((0, aU.P)(void 0 !== this._quality), eU(UU, uU, FU, LU(this._quality)))
+      _toVideoBitrate(II, RI, sI) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, QI.M)(void 0 !== this._quality), XI(II, RI, sI, qI(this._quality)))
       }
-      _toAudioBitrate(UU) {
-        if (tU.n.includes(UU) || "flac" === UU) return;
+      _toAudioBitrate(II) {
+        if (WI.t.includes(II) || "flac" === II) return;
         if (void 0 !== this._bitrate) return this._bitrate;
         if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
-        const uU = LU(this._quality),
-          FU = {
+        const RI = qI(this._quality),
+          sI = {
             aac: 128e3,
             opus: 64e3,
             mp3: 16e4,
@@ -2669,26 +2669,26 @@ export const modules = {
             ac3: 384e3,
             eac3: 192e3,
             dts: 768e3
-          } [UU];
-        if (!FU) throw new Error(`Unhandled codec: ${UU}`);
-        let aU = FU * uU;
-        if ("aac" === UU) {
-          aU = [96e3, 128e3, 16e4, 192e3].reduce(((UU, uU) => Math.abs(uU - aU) < Math.abs(UU - aU) ? uU : UU))
-        } else if ("opus" === UU || "vorbis" === UU) aU = Math.max(6e3, aU);
-        else if ("mp3" === UU) {
-          aU = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((UU, uU) => Math.abs(uU - aU) < Math.abs(UU - aU) ? uU : UU))
+          } [II];
+        if (!sI) throw new Error(`Unhandled codec: ${II}`);
+        let QI = sI * RI;
+        if ("aac" === II) {
+          QI = [96e3, 128e3, 16e4, 192e3].reduce(((II, RI) => Math.abs(RI - QI) < Math.abs(II - QI) ? RI : II))
+        } else if ("opus" === II || "vorbis" === II) QI = Math.max(6e3, QI);
+        else if ("mp3" === II) {
+          QI = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((II, RI) => Math.abs(RI - QI) < Math.abs(II - QI) ? RI : II))
         }
-        return 1e3 * Math.round(aU / 1e3)
+        return 1e3 * Math.round(QI / 1e3)
       }
     }
-    const KU = {
+    const zI = {
         "very-low": 0,
         low: .25,
         medium: .5,
         high: .75,
         "very-high": 1
       },
-      xU = {
+      JI = {
         avc: {
           min: 0,
           max: 51,
@@ -2714,94 +2714,94 @@ export const modules = {
           best: 80
         }
       },
-      LU = UU => .3 * Math.exp(2.5538 * UU),
-      eU = (UU, uU, FU, tU) => {
-        const aU = uU * FU,
-          gU = 3e6,
-          pU = gU * Math.pow(aU / 2073600, .95) * {
+      qI = II => .3 * Math.exp(2.5538 * II),
+      XI = (II, RI, sI, WI) => {
+        const QI = RI * sI,
+          TI = 3e6,
+          eI = TI * Math.pow(QI / 2073600, .95) * {
             avc: 1,
             hevc: .6,
             vp9: .6,
             av1: .4,
             vp8: 1.2,
             prores: 73.33333333333333
-          } [UU] * tU;
-        return 1e3 * Math.ceil(pU / 1e3)
+          } [II] * WI;
+        return 1e3 * Math.ceil(eI / 1e3)
       },
-      bU = (UU, uU) => "avc" === UU ? {
+      wI = (II, RI) => "avc" === II ? {
         avc: {
-          quantizer: uU
+          quantizer: RI
         }
-      } : "hevc" === UU ? {
+      } : "hevc" === II ? {
         hevc: {
-          quantizer: uU
+          quantizer: RI
         }
-      } : "vp9" === UU ? {
+      } : "vp9" === II ? {
         vp9: {
-          quantizer: uU
+          quantizer: RI
         }
-      } : "av1" === UU ? {
+      } : "av1" === II ? {
         av1: {
-          quantizer: uU
+          quantizer: RI
         }
-      } : void(0, aU.P)(!1),
-      qU = (UU, uU) => void 0 !== UU ? UU : void 0 !== uU ? uU instanceof WU ? uU : new WU({
-        bitrate: uU
+      } : void(0, QI.M)(!1),
+      EI = (II, RI) => void 0 !== II ? II : void 0 !== RI ? RI instanceof cI ? RI : new cI({
+        bitrate: RI
       }) : void 0
   },
-  43392: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU
+  43227: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => TI
     });
-    var tU, aU = FU(43354);
-    ! function(UU) {
-      UU[UU.Silent = 0] = "Silent", UU[UU.Errors = 1] = "Errors", UU[UU.Warnings = 2] = "Warnings", UU[UU.Info = 3] = "Info"
-    }(tU || (tU = {}));
-    class gU {
+    var WI, QI = sI(43200);
+    ! function(II) {
+      II[II.Silent = 0] = "Silent", II[II.Errors = 1] = "Errors", II[II.Warnings = 2] = "Warnings", II[II.Info = 3] = "Info"
+    }(WI || (WI = {}));
+    class TI {
       constructor() {}
       static get level() {
-        return gU._level
+        return TI._level
       }
-      static set level(UU) {
-        if (UU !== tU.Silent && UU !== tU.Errors && UU !== tU.Warnings && UU !== tU.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
-        gU._level = UU
+      static set level(II) {
+        if (II !== WI.Silent && II !== WI.Errors && II !== WI.Warnings && II !== WI.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        TI._level = II
       }
       static get _emitter() {
-        return gU._emitterInstance ??= new aU.m
+        return TI._emitterInstance ??= new QI.m
       }
-      static on(UU, uU, FU) {
-        return gU._emitter.on(UU, uU, FU)
+      static on(II, RI, sI) {
+        return TI._emitter.on(II, RI, sI)
       }
       static _error() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        gU._emitter._emit("error", uU), gU._level >= tU.Errors && console.error(...uU)
+        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
+        TI._emitter._emit("error", RI), TI._level >= WI.Errors && console.error(...RI)
       }
       static _warn() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        gU._emitter._emit("warn", uU), gU._level >= tU.Warnings && console.warn(...uU)
+        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
+        TI._emitter._emit("warn", RI), TI._level >= WI.Warnings && console.warn(...RI)
       }
       static _info() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        gU._emitter._emit("info", uU), gU._level >= tU.Info && console.info(...uU)
+        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
+        TI._emitter._emit("info", RI), TI._level >= WI.Info && console.info(...RI)
       }
     }
-    gU._level = tU.Info, gU._emitterInstance = null
+    TI._level = WI.Info, TI._emitterInstance = null
   },
-  43438: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => dU,
-      g: () => AU,
-      j: () => NU,
-      m: () => oU,
-      q: () => pU
+  43274: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => OI,
+      e: () => lI,
+      g: () => MI,
+      k: () => AI,
+      l: () => eI
     });
-    FU(43372);
-    var tU = FU(43382);
-    FU(43354), FU(43401);
-    var aU = FU(43425);
-    FU(43432), FU(43429);
-    FU(43387), FU(43392), "function" === typeof SuppressedError && SuppressedError;
-    class gU {
+    sI(43208);
+    var WI = sI(43215);
+    sI(43200), sI(43240);
+    var QI = sI(43261);
+    sI(43270), sI(43268);
+    sI(43219), sI(43227), "function" === typeof SuppressedError && SuppressedError;
+    class TI {
       constructor() {
         this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
       }
@@ -2813,123 +2813,123 @@ export const modules = {
         if (this._closed) throw new Error("Source is closed.")
       }
       async _start() {}
-      async _flushAndClose(UU) {}
+      async _flushAndClose(II) {}
       close() {
         if (this._closingPromise) return;
-        const UU = this._connectedTrack;
-        if (!UU) throw new Error("Cannot call close without connecting the source to an output track.");
-        if ("pending" === UU.output.state) throw new Error("Cannot call close before output has been started.");
+        const II = this._connectedTrack;
+        if (!II) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === II.output.state) throw new Error("Cannot call close before output has been started.");
         this._closingPromise = (async () => {
-          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== UU.output.state && "finalized" !== UU.output.state && UU.output._muxer.onTrackClose(UU)
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== II.output.state && "finalized" !== II.output.state && II.output._muxer.onTrackClose(II)
         })()
       }
-      async _flushOrWaitForOngoingClose(UU) {
+      async _flushOrWaitForOngoingClose(II) {
         return this._closingPromise ??= (async () => {
-          await this._flushAndClose(UU), this._closed = !0
+          await this._flushAndClose(II), this._closed = !0
         })()
       }
     }
-    class pU extends gU {
-      constructor(UU) {
-        if (super(), !tU.v.includes(UU)) throw new TypeError(`Invalid video codec '${UU}'. Must be one of: ${tU.v.join(", ")}.`);
-        this._codec = UU
+    class eI extends TI {
+      constructor(II) {
+        if (super(), !WI.w.includes(II)) throw new TypeError(`Invalid video codec '${II}'. Must be one of: ${WI.w.join(", ")}.`);
+        this._codec = II
       }
     }
-    const nU = (UU, uU) => {
-      if (UU.metadata.hasOnlyKeyPackets && "key" !== uU.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    const gI = (II, RI) => {
+      if (II.metadata.hasOnlyKeyPackets && "key" !== RI.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
     };
-    class NU extends pU {
-      constructor(UU) {
-        super(UU)
+    class MI extends eI {
+      constructor(II) {
+        super(II)
       }
-      add(UU, uU) {
-        if (!(UU instanceof aU.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== uU && (!uU || "object" !== typeof uU)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), nU(this._connectedTrack, UU), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, UU, uU)
-      }
-    }
-    class dU extends gU {
-      constructor(UU) {
-        if (super(), !tU.d.includes(UU)) throw new TypeError(`Invalid audio codec '${UU}'. Must be one of: ${tU.d.join(", ")}.`);
-        this._codec = UU
+      add(II, RI) {
+        if (!(II instanceof QI.d)) throw new TypeError("packet must be an EncodedPacket.");
+        if (II.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== RI && (!RI || "object" !== typeof RI)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), gI(this._connectedTrack, II), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, II, RI)
       }
     }
-    class AU extends dU {
-      constructor(UU) {
-        super(UU)
-      }
-      add(UU, uU) {
-        if (!(UU instanceof aU.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== uU && (!uU || "object" !== typeof uU)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, UU, uU)
+    class OI extends TI {
+      constructor(II) {
+        if (super(), !WI.e.includes(II)) throw new TypeError(`Invalid audio codec '${II}'. Must be one of: ${WI.e.join(", ")}.`);
+        this._codec = II
       }
     }
-    class oU extends gU {
-      constructor(UU) {
-        if (super(), !tU.r.includes(UU)) throw new TypeError(`Invalid subtitle codec '${UU}'. Must be one of: ${tU.r.join(", ")}.`);
-        this._codec = UU
+    class lI extends OI {
+      constructor(II) {
+        super(II)
+      }
+      add(II, RI) {
+        if (!(II instanceof QI.d)) throw new TypeError("packet must be an EncodedPacket.");
+        if (II.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== RI && (!RI || "object" !== typeof RI)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, II, RI)
+      }
+    }
+    class AI extends TI {
+      constructor(II) {
+        if (super(), !WI.u.includes(II)) throw new TypeError(`Invalid subtitle codec '${II}'. Must be one of: ${WI.u.join(", ")}.`);
+        this._codec = II
       }
     }
   },
-  43361: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      h: () => NU,
-      j: () => aU,
-      k: () => nU,
-      n: () => pU,
-      q: () => dU
+  43204: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => TI,
+      f: () => MI,
+      h: () => QI,
+      j: () => gI,
+      k: () => eI,
+      l: () => OI
     });
-    var tU = FU(43354);
-    class aU {
-      constructor(UU, uU) {
-        if (this.data = UU, this.mimeType = uU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("string" !== typeof uU) throw new TypeError("mimeType must be a string.")
+    var WI = sI(43200);
+    class QI {
+      constructor(II, RI) {
+        if (this.data = II, this.mimeType = RI, !(II instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof RI) throw new TypeError("mimeType must be a string.")
       }
     }
-    class gU {
-      constructor(UU, uU, FU, tU) {
-        if (this.data = UU, this.mimeType = uU, this.name = FU, this.description = tU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if (void 0 !== uU && "string" !== typeof uU) throw new TypeError("mimeType, when provided, must be a string.");
-        if (void 0 !== FU && "string" !== typeof FU) throw new TypeError("name, when provided, must be a string.");
-        if (void 0 !== tU && "string" !== typeof tU) throw new TypeError("description, when provided, must be a string.")
+    class TI {
+      constructor(II, RI, sI, WI) {
+        if (this.data = II, this.mimeType = RI, this.name = sI, this.description = WI, !(II instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== RI && "string" !== typeof RI) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== sI && "string" !== typeof sI) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== WI && "string" !== typeof WI) throw new TypeError("description, when provided, must be a string.")
       }
     }
-    const pU = UU => {
-        if (!UU || "object" !== typeof UU) throw new TypeError("tags must be an object.");
-        if (void 0 !== UU.title && "string" !== typeof UU.title) throw new TypeError("tags.title, when provided, must be a string.");
-        if (void 0 !== UU.description && "string" !== typeof UU.description) throw new TypeError("tags.description, when provided, must be a string.");
-        if (void 0 !== UU.artist && "string" !== typeof UU.artist) throw new TypeError("tags.artist, when provided, must be a string.");
-        if (void 0 !== UU.album && "string" !== typeof UU.album) throw new TypeError("tags.album, when provided, must be a string.");
-        if (void 0 !== UU.albumArtist && "string" !== typeof UU.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
-        if (void 0 !== UU.trackNumber && (!Number.isInteger(UU.trackNumber) || UU.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
-        if (void 0 !== UU.tracksTotal && (!Number.isInteger(UU.tracksTotal) || UU.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
-        if (void 0 !== UU.discNumber && (!Number.isInteger(UU.discNumber) || UU.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
-        if (void 0 !== UU.discsTotal && (!Number.isInteger(UU.discsTotal) || UU.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
-        if (void 0 !== UU.genre && "string" !== typeof UU.genre) throw new TypeError("tags.genre, when provided, must be a string.");
-        if (void 0 !== UU.date && (!(UU.date instanceof Date) || Number.isNaN(UU.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
-        if (void 0 !== UU.beatsPerMinute && (!Number.isInteger(UU.beatsPerMinute) || UU.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
-        if (void 0 !== UU.lyrics && "string" !== typeof UU.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
-        if (void 0 !== UU.images) {
-          if (!Array.isArray(UU.images)) throw new TypeError("tags.images, when provided, must be an array.");
-          for (const uU of UU.images) {
-            if (!uU || "object" !== typeof uU) throw new TypeError("Each image in tags.images must be an object.");
-            if (!(uU.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
-            if ("string" !== typeof uU.mimeType) throw new TypeError("Each image.mimeType must be a string.");
-            if (!["coverFront", "coverBack", "unknown"].includes(uU.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+    const eI = II => {
+        if (!II || "object" !== typeof II) throw new TypeError("tags must be an object.");
+        if (void 0 !== II.title && "string" !== typeof II.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== II.description && "string" !== typeof II.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== II.artist && "string" !== typeof II.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== II.album && "string" !== typeof II.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== II.albumArtist && "string" !== typeof II.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== II.trackNumber && (!Number.isInteger(II.trackNumber) || II.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== II.tracksTotal && (!Number.isInteger(II.tracksTotal) || II.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== II.discNumber && (!Number.isInteger(II.discNumber) || II.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== II.discsTotal && (!Number.isInteger(II.discsTotal) || II.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== II.genre && "string" !== typeof II.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== II.date && (!(II.date instanceof Date) || Number.isNaN(II.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== II.beatsPerMinute && (!Number.isInteger(II.beatsPerMinute) || II.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== II.lyrics && "string" !== typeof II.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== II.images) {
+          if (!Array.isArray(II.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const RI of II.images) {
+            if (!RI || "object" !== typeof RI) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(RI.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof RI.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(RI.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
           }
         }
-        if (void 0 !== UU.comment && "string" !== typeof UU.comment) throw new TypeError("tags.comment, when provided, must be a string.");
-        if (void 0 !== UU.raw) {
-          if (!UU.raw || "object" !== typeof UU.raw) throw new TypeError("tags.raw, when provided, must be an object.");
-          for (const uU of Object.values(UU.raw))
-            if (null !== uU && "string" !== typeof uU && (!Array.isArray(uU) || !uU.every((UU => "string" === typeof UU))) && !(uU instanceof Uint8Array) && !(uU instanceof aU) && !(uU instanceof gU) && !(0, tU.Xb)(uU)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        if (void 0 !== II.comment && "string" !== typeof II.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== II.raw) {
+          if (!II.raw || "object" !== typeof II.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const RI of Object.values(II.raw))
+            if (null !== RI && "string" !== typeof RI && (!Array.isArray(RI) || !RI.every((II => "string" === typeof II))) && !(RI instanceof Uint8Array) && !(RI instanceof QI) && !(RI instanceof TI) && !(0, WI.Wb)(RI)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
         }
       },
-      nU = UU => void 0 === UU.title && void 0 === UU.description && void 0 === UU.artist && void 0 === UU.album && void 0 === UU.albumArtist && void 0 === UU.trackNumber && void 0 === UU.tracksTotal && void 0 === UU.discNumber && void 0 === UU.discsTotal && void 0 === UU.genre && void 0 === UU.beatsPerMinute && void 0 === UU.date && void 0 === UU.lyrics && (!UU.images || 0 === UU.images.length) && void 0 === UU.comment && (void 0 === UU.raw || 0 === Object.keys(UU.raw).length),
-      NU = {
+      gI = II => void 0 === II.title && void 0 === II.description && void 0 === II.artist && void 0 === II.album && void 0 === II.albumArtist && void 0 === II.trackNumber && void 0 === II.tracksTotal && void 0 === II.discNumber && void 0 === II.discsTotal && void 0 === II.genre && void 0 === II.beatsPerMinute && void 0 === II.date && void 0 === II.lyrics && (!II.images || 0 === II.images.length) && void 0 === II.comment && (void 0 === II.raw || 0 === Object.keys(II.raw).length),
+      MI = {
         default: !0,
         primary: !0,
         forced: !1,
@@ -2938,257 +2938,257 @@ export const modules = {
         hearingImpaired: !1,
         visuallyImpaired: !1
       },
-      dU = UU => {
-        if (!UU || "object" !== typeof UU) throw new TypeError("disposition must be an object.");
-        if (void 0 !== UU.default && "boolean" !== typeof UU.default) throw new TypeError("disposition.default must be a boolean.");
-        if (void 0 !== UU.primary && "boolean" !== typeof UU.primary) throw new TypeError("disposition.primary must be a boolean.");
-        if (void 0 !== UU.forced && "boolean" !== typeof UU.forced) throw new TypeError("disposition.forced must be a boolean.");
-        if (void 0 !== UU.original && "boolean" !== typeof UU.original) throw new TypeError("disposition.original must be a boolean.");
-        if (void 0 !== UU.commentary && "boolean" !== typeof UU.commentary) throw new TypeError("disposition.commentary must be a boolean.");
-        if (void 0 !== UU.hearingImpaired && "boolean" !== typeof UU.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
-        if (void 0 !== UU.visuallyImpaired && "boolean" !== typeof UU.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      OI = II => {
+        if (!II || "object" !== typeof II) throw new TypeError("disposition must be an object.");
+        if (void 0 !== II.default && "boolean" !== typeof II.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== II.primary && "boolean" !== typeof II.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== II.forced && "boolean" !== typeof II.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== II.original && "boolean" !== typeof II.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== II.commentary && "boolean" !== typeof II.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== II.hearingImpaired && "boolean" !== typeof II.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== II.visuallyImpaired && "boolean" !== typeof II.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
       }
   },
-  43354: (UU, uU, FU) => {
-    function tU(UU) {
-      if (!UU) throw new Error("Assertion failed.")
+  43200: (II, RI, sI) => {
+    function WI(II) {
+      if (!II) throw new Error("Assertion failed.")
     }
-    FU.d(uU, {
-      Ab: () => Cu,
-      B: () => hU,
-      Cc: () => BU,
-      Dc: () => CU,
-      Eb: () => jU,
-      F: () => wU,
-      Fb: () => Wu,
-      Fc: () => vU,
-      Ib: () => xu,
-      J: () => Eu,
-      Jb: () => Au,
-      Jc: () => IU,
-      K: () => hu,
-      Mb: () => tu,
-      N: () => XU,
-      Nc: () => oU,
-      Oc: () => VU,
-      P: () => tU,
-      Qb: () => cU,
-      S: () => kU,
-      Sb: () => qU,
-      Sc: () => YU,
-      Tb: () => Gu,
-      U: () => vu,
-      Wc: () => KU,
-      Xb: () => Ru,
-      Y: () => rU,
-      _b: () => eu,
-      _c: () => Iu,
-      ab: () => NU,
-      bc: () => bU,
-      bd: () => lU,
-      cb: () => TU,
-      cc: () => Nu,
-      d: () => QU,
-      dd: () => OU,
-      eb: () => ku,
-      ec: () => Pu,
-      fc: () => qu,
-      fd: () => fU,
-      gd: () => yu,
-      h: () => zU,
-      ib: () => bu,
-      ic: () => eU,
-      j: () => pu,
-      kb: () => ZU,
-      kd: () => EU,
-      ld: () => yU,
-      m: () => Xu,
-      mc: () => HU,
-      md: () => Mu,
-      nb: () => LU,
-      pb: () => gu,
-      pc: () => Ku,
-      q: () => nU,
-      qb: () => dU,
-      qd: () => GU,
-      r: () => SU,
-      rb: () => MU,
-      s: () => gU,
-      sc: () => mU,
-      tc: () => xU,
-      td: () => sU,
-      ub: () => DU,
-      ud: () => iu,
-      v: () => au,
-      wb: () => RU,
-      wc: () => pU,
-      wd: () => cu,
-      xd: () => Bu,
-      y: () => JU,
-      yb: () => Uu,
-      yc: () => su,
-      yd: () => iU,
-      zc: () => uu
+    sI.d(RI, {
+      Ac: () => eI,
+      B: () => oI,
+      Cb: () => kR,
+      Cd: () => DR,
+      Dc: () => SR,
+      Dd: () => xI,
+      E: () => KR,
+      Eb: () => CI,
+      Fc: () => RR,
+      G: () => vR,
+      Gb: () => cR,
+      Hb: () => JR,
+      Hc: () => DI,
+      I: () => tI,
+      Ib: () => lR,
+      Jc: () => kI,
+      Lb: () => WR,
+      M: () => WI,
+      Mc: () => bI,
+      N: () => VI,
+      Nc: () => mI,
+      Oc: () => AI,
+      Pb: () => dI,
+      Pc: () => yI,
+      Q: () => bR,
+      Rb: () => EI,
+      Sb: () => HR,
+      Sc: () => PI,
+      U: () => iI,
+      Wb: () => fR,
+      Wc: () => zI,
+      Y: () => MI,
+      _b: () => XR,
+      _c: () => mR,
+      ab: () => uI,
+      bc: () => wI,
+      c: () => FI,
+      cb: () => VR,
+      cd: () => UI,
+      dc: () => MR,
+      dd: () => GI,
+      eb: () => wR,
+      ed: () => YI,
+      f: () => jI,
+      hb: () => LI,
+      hc: () => pR,
+      hd: () => rR,
+      j: () => eR,
+      kd: () => KI,
+      lb: () => qI,
+      lc: () => ER,
+      m: () => tR,
+      ob: () => TR,
+      od: () => rI,
+      p: () => gI,
+      pc: () => XI,
+      pd: () => BR,
+      qb: () => OI,
+      qd: () => HI,
+      rc: () => NI,
+      s: () => ZI,
+      sb: () => BI,
+      sc: () => zR,
+      tb: () => hI,
+      tc: () => aI,
+      td: () => SI,
+      ud: () => xR,
+      v: () => TI,
+      vb: () => fI,
+      w: () => QR,
+      wc: () => JI,
+      x: () => nI,
+      yd: () => dR,
+      z: () => vI,
+      zb: () => IR
     });
-    const aU = Math.PI / 180,
-      gU = 180 / Math.PI,
-      pU = UU => {
-        const uU = (UU % 360 + 360) % 360;
-        if (0 === uU || 90 === uU || 180 === uU || 270 === uU) return uU;
-        throw new Error(`Invalid rotation ${UU}.`)
+    const QI = Math.PI / 180,
+      TI = 180 / Math.PI,
+      eI = II => {
+        const RI = (II % 360 + 360) % 360;
+        if (0 === RI || 90 === RI || 180 === RI || 270 === RI) return RI;
+        throw new Error(`Invalid rotation ${II}.`)
       },
-      nU = [1, 0, 0, 0, 1, 0, 0, 0, 1],
-      NU = (UU, uU, FU) => {
-        const [tU, aU, , gU, pU] = UU, nU = Math.abs(tU) * uU + Math.abs(gU) * FU, NU = Math.abs(aU) * uU + Math.abs(pU) * FU;
-        return xU(xU(WU(-uU / 2, -FU / 2), UU), WU(nU / 2, NU / 2))
+      gI = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      MI = (II, RI, sI) => {
+        const [WI, QI, , TI, eI] = II, gI = Math.abs(WI) * RI + Math.abs(TI) * sI, MI = Math.abs(QI) * RI + Math.abs(eI) * sI;
+        return JI(JI(cI(-RI / 2, -sI / 2), II), cI(gI / 2, MI / 2))
       },
-      dU = UU => {
-        const [uU, FU] = UU, tU = Math.atan2(FU, AU(UU) ? -uU : uU);
-        return pU(YU(tU * gU, 90))
+      OI = II => {
+        const [RI, sI] = II, WI = Math.atan2(sI, lI(II) ? -RI : RI);
+        return eI(PI(WI * TI, 90))
       },
-      AU = UU => {
-        const [uU, FU, , tU, aU] = UU;
-        return uU * aU - FU * tU < 0
+      lI = II => {
+        const [RI, sI, , WI, QI] = II;
+        return RI * QI - sI * WI < 0
       },
-      oU = UU => {
-        const uU = UU * aU,
-          FU = Math.round(Math.cos(uU)),
-          tU = Math.round(Math.sin(uU));
-        return [FU, tU, 0, -tU, FU, 0, 0, 0, 1]
+      AI = II => {
+        const RI = II * QI,
+          sI = Math.round(Math.cos(RI)),
+          WI = Math.round(Math.sin(RI));
+        return [sI, WI, 0, -WI, sI, 0, 0, 0, 1]
       },
-      WU = (UU, uU) => [1, 0, 0, 0, 1, 0, UU, uU, 1],
-      KU = (UU, uU) => [UU, 0, 0, 0, uU, 0, 0, 0, 1],
-      xU = (UU, uU) => {
-        const FU = new Array(9);
-        for (let tU = 0; tU < 3; tU++)
-          for (let aU = 0; aU < 3; aU++) FU[3 * tU + aU] = UU[3 * tU] * uU[aU] + UU[3 * tU + 1] * uU[3 + aU] + UU[3 * tU + 2] * uU[6 + aU];
-        return FU
+      cI = (II, RI) => [1, 0, 0, 0, 1, 0, II, RI, 1],
+      zI = (II, RI) => [II, 0, 0, 0, RI, 0, 0, 0, 1],
+      JI = (II, RI) => {
+        const sI = new Array(9);
+        for (let WI = 0; WI < 3; WI++)
+          for (let QI = 0; QI < 3; QI++) sI[3 * WI + QI] = II[3 * WI] * RI[QI] + II[3 * WI + 1] * RI[3 + QI] + II[3 * WI + 2] * RI[6 + QI];
+        return sI
       },
-      LU = (UU, uU, FU, tU) => ({
-        rotation: pU(UU + (uU ? -FU : FU)),
-        flip: uU !== tU
+      qI = (II, RI, sI, WI) => ({
+        rotation: eI(II + (RI ? -sI : sI)),
+        flip: RI !== WI
       }),
-      eU = UU => UU && UU[UU.length - 1],
-      bU = UU => UU >= 0 && UU < 2 ** 32,
-      qU = UU => UU >= -(2 ** 31) && UU < 2 ** 31,
-      CU = UU => {
-        let uU = 0;
-        for (; 0 === UU.readBits(1) && uU < 32;) uU++;
-        if (uU >= 32) throw new Error("Invalid exponential-Golomb code.");
-        return (1 << uU) - 1 + UU.readBits(uU)
+      XI = II => II && II[II.length - 1],
+      wI = II => II >= 0 && II < 2 ** 32,
+      EI = II => II >= -(2 ** 31) && II < 2 ** 31,
+      kI = II => {
+        let RI = 0;
+        for (; 0 === II.readBits(1) && RI < 32;) RI++;
+        if (RI >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << RI) - 1 + II.readBits(RI)
       },
-      vU = UU => {
-        const uU = CU(UU);
-        return 0 === (1 & uU) ? -(uU >> 1) : uU + 1 >> 1
+      bI = II => {
+        const RI = kI(II);
+        return 0 === (1 & RI) ? -(RI >> 1) : RI + 1 >> 1
       },
-      iU = (UU, uU, FU, tU) => {
-        for (let aU = uU; aU < FU; aU++) {
-          const uU = Math.floor(aU / 8);
-          let gU = UU[uU];
-          const pU = 7 - (7 & aU);
-          gU &= ~(1 << pU), gU |= (tU & 1 << FU - aU - 1) >> FU - aU - 1 << pU, UU[uU] = gU
+      xI = (II, RI, sI, WI) => {
+        for (let QI = RI; QI < sI; QI++) {
+          const RI = Math.floor(QI / 8);
+          let TI = II[RI];
+          const eI = 7 - (7 & QI);
+          TI &= ~(1 << eI), TI |= (WI & 1 << sI - QI - 1) >> sI - QI - 1 << eI, II[RI] = TI
         }
       },
-      sU = UU => UU.constructor === Uint8Array ? UU : ArrayBuffer.isView(UU) ? new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength) : new Uint8Array(UU),
-      GU = UU => UU.constructor === DataView ? UU : ArrayBuffer.isView(UU) ? new DataView(UU.buffer, UU.byteOffset, UU.byteLength) : new DataView(UU),
-      PU = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+      SI = II => II.constructor === Uint8Array ? II : ArrayBuffer.isView(II) ? new Uint8Array(II.buffer, II.byteOffset, II.byteLength) : new Uint8Array(II),
+      HI = II => II.constructor === DataView ? II : ArrayBuffer.isView(II) ? new DataView(II.buffer, II.byteOffset, II.byteLength) : new DataView(II),
+      pI = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
         constructor() {
           this.encoding = "utf-8"
         }
         encode() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const uU = new Uint8Array(3 * UU.length);
-          let FU = 0;
-          for (let tU = 0; tU < UU.length; tU++) {
-            let aU = UU.charCodeAt(tU);
-            if (aU < 128) uU[FU++] = aU;
-            else if (aU < 2048) uU[FU++] = 192 | aU >> 6, uU[FU++] = 128 | 63 & aU;
-            else if (aU < 55296 || aU > 57343) uU[FU++] = 224 | aU >> 12, uU[FU++] = 128 | aU >> 6 & 63, uU[FU++] = 128 | 63 & aU;
+          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const RI = new Uint8Array(3 * II.length);
+          let sI = 0;
+          for (let WI = 0; WI < II.length; WI++) {
+            let QI = II.charCodeAt(WI);
+            if (QI < 128) RI[sI++] = QI;
+            else if (QI < 2048) RI[sI++] = 192 | QI >> 6, RI[sI++] = 128 | 63 & QI;
+            else if (QI < 55296 || QI > 57343) RI[sI++] = 224 | QI >> 12, RI[sI++] = 128 | QI >> 6 & 63, RI[sI++] = 128 | 63 & QI;
             else {
-              const gU = tU + 1 < UU.length ? UU.charCodeAt(tU + 1) : 0;
-              aU < 56320 && gU >= 56320 && gU <= 57343 ? (aU = 65536 + (aU - 55296 << 10) + (gU - 56320), tU++, uU[FU++] = 240 | aU >> 18, uU[FU++] = 128 | aU >> 12 & 63, uU[FU++] = 128 | aU >> 6 & 63, uU[FU++] = 128 | 63 & aU) : (uU[FU++] = 239, uU[FU++] = 191, uU[FU++] = 189)
+              const TI = WI + 1 < II.length ? II.charCodeAt(WI + 1) : 0;
+              QI < 56320 && TI >= 56320 && TI <= 57343 ? (QI = 65536 + (QI - 55296 << 10) + (TI - 56320), WI++, RI[sI++] = 240 | QI >> 18, RI[sI++] = 128 | QI >> 12 & 63, RI[sI++] = 128 | QI >> 6 & 63, RI[sI++] = 128 | 63 & QI) : (RI[sI++] = 239, RI[sI++] = 191, RI[sI++] = 189)
             }
           }
-          return uU.slice(0, FU)
+          return RI.slice(0, sI)
         }
       },
-      hU = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+      vI = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
         constructor() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
-          const uU = UU.trim().toLowerCase();
-          if ("utf-8" === uU || "utf8" === uU || "unicode-1-1-utf-8" === uU) this.encoding = "utf-8";
-          else if ("utf-16le" === uU || "utf-16" === uU) this.encoding = "utf-16le";
+          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const RI = II.trim().toLowerCase();
+          if ("utf-8" === RI || "utf8" === RI || "unicode-1-1-utf-8" === RI) this.encoding = "utf-8";
+          else if ("utf-16le" === RI || "utf-16" === RI) this.encoding = "utf-16le";
           else {
-            if ("utf-16be" !== uU) throw new RangeError(`The encoding label provided ('${UU}') is invalid.`);
+            if ("utf-16be" !== RI) throw new RangeError(`The encoding label provided ('${II}') is invalid.`);
             this.encoding = "utf-16be"
           }
         }
-        decode(UU) {
-          const uU = UU ? sU(UU) : new Uint8Array(0),
-            FU = [];
+        decode(II) {
+          const RI = II ? SI(II) : new Uint8Array(0),
+            sI = [];
           if ("utf-8" === this.encoding) {
-            let UU = uU.length >= 3 && 239 === uU[0] && 187 === uU[1] && 191 === uU[2] ? 3 : 0;
-            for (; UU < uU.length;) {
-              const tU = uU[UU];
-              if (tU < 128) {
-                FU.push(tU), UU++;
+            let II = RI.length >= 3 && 239 === RI[0] && 187 === RI[1] && 191 === RI[2] ? 3 : 0;
+            for (; II < RI.length;) {
+              const WI = RI[II];
+              if (WI < 128) {
+                sI.push(WI), II++;
                 continue
               }
-              let aU, gU;
-              if (tU >= 194 && tU < 224) aU = 1, gU = 31 & tU;
-              else if (tU >= 224 && tU < 240) aU = 2, gU = 15 & tU;
+              let QI, TI;
+              if (WI >= 194 && WI < 224) QI = 1, TI = 31 & WI;
+              else if (WI >= 224 && WI < 240) QI = 2, TI = 15 & WI;
               else {
-                if (!(tU >= 240 && tU < 245)) {
-                  FU.push(65533), UU++;
+                if (!(WI >= 240 && WI < 245)) {
+                  sI.push(65533), II++;
                   continue
                 }
-                aU = 3, gU = 7 & tU
+                QI = 3, TI = 7 & WI
               }
-              let pU = 224 === tU ? 160 : 240 === tU ? 144 : 128,
-                nU = 237 === tU ? 159 : 244 === tU ? 143 : 191,
-                NU = 1;
-              for (; NU <= aU; NU++) {
-                const FU = UU + NU < uU.length ? uU[UU + NU] : 0;
-                if (FU < pU || FU > nU) break;
-                gU = gU << 6 | 63 & FU, pU = 128, nU = 191
+              let eI = 224 === WI ? 160 : 240 === WI ? 144 : 128,
+                gI = 237 === WI ? 159 : 244 === WI ? 143 : 191,
+                MI = 1;
+              for (; MI <= QI; MI++) {
+                const sI = II + MI < RI.length ? RI[II + MI] : 0;
+                if (sI < eI || sI > gI) break;
+                TI = TI << 6 | 63 & sI, eI = 128, gI = 191
               }
-              UU += NU, NU <= aU ? FU.push(65533) : gU >= 65536 ? (gU -= 65536, FU.push(55296 | gU >> 10, 56320 | 1023 & gU)) : FU.push(gU)
+              II += MI, MI <= QI ? sI.push(65533) : TI >= 65536 ? (TI -= 65536, sI.push(55296 | TI >> 10, 56320 | 1023 & TI)) : sI.push(TI)
             }
           } else {
-            const UU = "utf-16le" === this.encoding,
-              tU = UU ? 255 : 254,
-              aU = UU ? 254 : 255;
-            let gU = uU.length >= 2 && uU[0] === tU && uU[1] === aU ? 2 : 0;
-            for (; gU + 1 < uU.length;) {
-              const tU = UU ? uU[gU] | uU[gU + 1] << 8 : uU[gU] << 8 | uU[gU + 1];
-              if (gU += 2, tU >= 55296 && tU <= 56319) {
-                const aU = gU + 1 < uU.length ? UU ? uU[gU] | uU[gU + 1] << 8 : uU[gU] << 8 | uU[gU + 1] : -1;
-                aU >= 56320 && aU <= 57343 ? (FU.push(tU, aU), gU += 2) : FU.push(65533)
-              } else tU >= 56320 && tU <= 57343 ? FU.push(65533) : FU.push(tU)
+            const II = "utf-16le" === this.encoding,
+              WI = II ? 255 : 254,
+              QI = II ? 254 : 255;
+            let TI = RI.length >= 2 && RI[0] === WI && RI[1] === QI ? 2 : 0;
+            for (; TI + 1 < RI.length;) {
+              const WI = II ? RI[TI] | RI[TI + 1] << 8 : RI[TI] << 8 | RI[TI + 1];
+              if (TI += 2, WI >= 55296 && WI <= 56319) {
+                const QI = TI + 1 < RI.length ? II ? RI[TI] | RI[TI + 1] << 8 : RI[TI] << 8 | RI[TI + 1] : -1;
+                QI >= 56320 && QI <= 57343 ? (sI.push(WI, QI), TI += 2) : sI.push(65533)
+              } else WI >= 56320 && WI <= 57343 ? sI.push(65533) : sI.push(WI)
             }
-            gU < uU.length && FU.push(65533)
+            TI < RI.length && sI.push(65533)
           }
-          let tU = "";
-          for (let aU = 0; aU < FU.length; aU += 8192) tU += String.fromCharCode(...FU.slice(aU, aU + 8192));
-          return tU
+          let WI = "";
+          for (let QI = 0; QI < sI.length; QI += 8192) WI += String.fromCharCode(...sI.slice(QI, QI + 8192));
+          return WI
         }
       },
-      EU = new hU,
-      yU = new PU,
-      cU = UU => {
-        for (let uU = 0; uU < UU.length; uU++) {
-          if (UU.charCodeAt(uU) > 255) return !1
+      KI = new vI,
+      rI = new pI,
+      dI = II => {
+        for (let RI = 0; RI < II.length; RI++) {
+          if (II.charCodeAt(RI) > 255) return !1
         }
         return !0
       },
-      zU = {
+      jI = {
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         bt2020: 9,
         smpte432: 12
       },
-      JU = {
+      nI = {
         bt709: 1,
         smpte170m: 6,
         linear: 8,
@@ -3196,148 +3196,148 @@ export const modules = {
         pq: 16,
         hlg: 18
       },
-      SU = {
+      ZI = {
         rgb: 0,
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         "bt2020-ncl": 9
       },
-      ZU = UU => !UU || null == UU.primaries && null == UU.transfer && null == UU.matrix && null == UU.fullRange,
-      jU = UU => UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU);
-    class QU {
+      LI = II => !II || null == II.primaries && null == II.transfer && null == II.matrix && null == II.fullRange,
+      CI = II => II instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && II instanceof SharedArrayBuffer || ArrayBuffer.isView(II);
+    class FI {
       constructor() {
         this.currentPromise = Promise.resolve(), this.pending = 0
       }
       async acquire() {
-        let UU;
-        const uU = new Promise((uU => {
-            let FU = !1;
-            UU = () => {
-              FU || (uU(), this.pending--, FU = !0)
+        let II;
+        const RI = new Promise((RI => {
+            let sI = !1;
+            II = () => {
+              sI || (RI(), this.pending--, sI = !0)
             }
           })),
-          FU = this.currentPromise;
-        return this.currentPromise = uU, this.pending++, await FU, UU
+          sI = this.currentPromise;
+        return this.currentPromise = RI, this.pending++, await sI, II
       }
     }
-    const rU = UU => [...UU].map((UU => UU.toString(16).padStart(2, "0"))).join(""),
-      IU = UU => (UU = (UU = (UU = (UU = (UU = UU >> 1 & 1431655765 | (1431655765 & UU) << 1) >> 2 & 858993459 | (858993459 & UU) << 2) >> 4 & 252645135 | (252645135 & UU) << 4) >> 8 & 16711935 | (16711935 & UU) << 8) >> 16 & 65535 | (65535 & UU) << 16) >>> 0,
-      kU = (UU, uU, FU) => {
-        let tU = 0,
-          aU = UU.length - 1,
-          gU = -1;
-        for (; tU <= aU;) {
-          const pU = tU + (aU - tU + 1) / 2 | 0;
-          FU(UU[pU]) <= uU ? (gU = pU, tU = pU + 1) : aU = pU - 1
+    const iI = II => [...II].map((II => II.toString(16).padStart(2, "0"))).join(""),
+      mI = II => (II = (II = (II = (II = (II = II >> 1 & 1431655765 | (1431655765 & II) << 1) >> 2 & 858993459 | (858993459 & II) << 2) >> 4 & 252645135 | (252645135 & II) << 4) >> 8 & 16711935 | (16711935 & II) << 8) >> 16 & 65535 | (65535 & II) << 16) >>> 0,
+      VI = (II, RI, sI) => {
+        let WI = 0,
+          QI = II.length - 1,
+          TI = -1;
+        for (; WI <= QI;) {
+          const eI = WI + (QI - WI + 1) / 2 | 0;
+          sI(II[eI]) <= RI ? (TI = eI, WI = eI + 1) : QI = eI - 1
         }
-        return gU
+        return TI
       },
-      BU = () => {
-        let UU, uU;
+      DI = () => {
+        let II, RI;
         return {
-          promise: new Promise(((FU, tU) => {
-            UU = FU, uU = tU
+          promise: new Promise(((sI, WI) => {
+            II = sI, RI = WI
           })),
-          resolve: UU,
-          reject: uU
+          resolve: II,
+          reject: RI
         }
       },
-      MU = (UU, uU) => {
-        for (let FU = UU.length - 1; FU >= 0; FU--)
-          if (uU(UU[FU])) return FU;
+      BI = (II, RI) => {
+        for (let sI = II.length - 1; sI >= 0; sI--)
+          if (RI(II[sI])) return sI;
         return -1
       },
-      XU = UU => {
-        throw new Error(`Unexpected value: ${UU}`)
+      tI = II => {
+        throw new Error(`Unexpected value: ${II}`)
       },
-      RU = (UU, uU, FU) => {
-        const tU = UU.getUint8(uU),
-          aU = UU.getUint8(uU + 1),
-          gU = UU.getUint8(uU + 2);
-        return FU ? tU | aU << 8 | gU << 16 : tU << 16 | aU << 8 | gU
+      fI = (II, RI, sI) => {
+        const WI = II.getUint8(RI),
+          QI = II.getUint8(RI + 1),
+          TI = II.getUint8(RI + 2);
+        return sI ? WI | QI << 8 | TI << 16 : WI << 16 | QI << 8 | TI
       },
-      fU = (UU, uU, FU, tU) => {
-        FU >>>= 0, FU &= 16777215, tU ? (UU.setUint8(uU, 255 & FU), UU.setUint8(uU + 1, FU >>> 8 & 255), UU.setUint8(uU + 2, FU >>> 16 & 255)) : (UU.setUint8(uU, FU >>> 16 & 255), UU.setUint8(uU + 1, FU >>> 8 & 255), UU.setUint8(uU + 2, 255 & FU))
+      YI = (II, RI, sI, WI) => {
+        sI >>>= 0, sI &= 16777215, WI ? (II.setUint8(RI, 255 & sI), II.setUint8(RI + 1, sI >>> 8 & 255), II.setUint8(RI + 2, sI >>> 16 & 255)) : (II.setUint8(RI, sI >>> 16 & 255), II.setUint8(RI + 1, sI >>> 8 & 255), II.setUint8(RI + 2, 255 & sI))
       },
-      lU = (UU, uU, FU, tU) => {
-        (FU = TU(FU, -8388608, 8388607)) < 0 && (FU = FU + 16777216 & 16777215), fU(UU, uU, FU, tU)
+      UI = (II, RI, sI, WI) => {
+        (sI = uI(sI, -8388608, 8388607)) < 0 && (sI = sI + 16777216 & 16777215), YI(II, RI, sI, WI)
       },
-      OU = (UU, uU, FU, tU) => {
-        tU ? (UU.setUint32(uU + 0, FU, !0), UU.setInt32(uU + 4, Math.floor(FU / 2 ** 32), !0)) : (UU.setInt32(uU + 0, Math.floor(FU / 2 ** 32), !0), UU.setUint32(uU + 4, FU, !0))
+      GI = (II, RI, sI, WI) => {
+        WI ? (II.setUint32(RI + 0, sI, !0), II.setInt32(RI + 4, Math.floor(sI / 2 ** 32), !0)) : (II.setInt32(RI + 0, Math.floor(sI / 2 ** 32), !0), II.setUint32(RI + 4, sI, !0))
       },
-      TU = (UU, uU, FU) => Math.max(uU, Math.min(FU, UU)),
-      HU = (UU, uU, FU) => UU + (uU - UU) * FU,
-      mU = (UU, uU) => UU - Math.floor(UU / uU) * uU,
-      wU = "und",
-      YU = (UU, uU) => Math.round(UU / uU) * uU,
-      VU = (UU, uU) => Math.round(UU * uU) / uU,
-      DU = (UU, uU) => Math.floor(UU * uU) / uU,
-      Uu = UU => {
-        let uU = 0;
-        for (; UU;) uU++, UU >>= 1;
-        return uU
+      uI = (II, RI, sI) => Math.max(RI, Math.min(sI, II)),
+      NI = (II, RI, sI) => II + (RI - II) * sI,
+      aI = (II, RI) => II - Math.floor(II / RI) * RI,
+      oI = "und",
+      PI = (II, RI) => Math.round(II / RI) * RI,
+      yI = (II, RI) => Math.round(II * RI) / RI,
+      hI = (II, RI) => Math.floor(II * RI) / RI,
+      IR = II => {
+        let RI = 0;
+        for (; II;) RI++, II >>= 1;
+        return RI
       },
-      uu = UU => {
-        let uU = 0;
-        for (; 0 !== UU;) UU &= UU - 1, uU++;
-        return uU
+      RR = II => {
+        let RI = 0;
+        for (; 0 !== II;) II &= II - 1, RI++;
+        return RI
       },
-      Fu = /^[a-z]{3}$/,
-      tu = UU => Fu.test(UU),
-      au = 1e6 * (1 + Number.EPSILON),
-      gu = (UU, uU) => {
-        const FU = UU < 0 ? -1 : 1;
-        let tU = 0,
-          aU = 1,
-          gU = 1,
-          pU = 0,
-          nU = UU = Math.abs(UU);
+      sR = /^[a-z]{3}$/,
+      WR = II => sR.test(II),
+      QR = 1e6 * (1 + Number.EPSILON),
+      TR = (II, RI) => {
+        const sI = II < 0 ? -1 : 1;
+        let WI = 0,
+          QI = 1,
+          TI = 1,
+          eI = 0,
+          gI = II = Math.abs(II);
         for (;;) {
-          const UU = Math.floor(nU),
-            NU = UU * gU + tU,
-            dU = UU * pU + aU;
-          if (dU > uU) return {
-            num: FU * gU,
-            den: pU
+          const II = Math.floor(gI),
+            MI = II * TI + WI,
+            OI = II * eI + QI;
+          if (OI > RI) return {
+            num: sI * TI,
+            den: eI
           };
-          if (tU = gU, aU = pU, gU = NU, pU = dU, nU = 1 / (nU - UU), !isFinite(nU)) break
+          if (WI = TI, QI = eI, TI = MI, eI = OI, gI = 1 / (gI - II), !isFinite(gI)) break
         }
         return {
-          num: FU * gU,
-          den: pU
+          num: sI * TI,
+          den: eI
         }
       };
-    class pu {
+    class eR {
       constructor() {
         this.currentPromise = Promise.resolve()
       }
-      call(UU) {
-        return this.currentPromise = this.currentPromise.then(UU)
+      call(II) {
+        return this.currentPromise = this.currentPromise.then(II)
       }
     }
-    let nu = null;
-    const Nu = () => null !== nu ? nu : nu = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
-    let du = null;
-    const Au = () => null !== du ? du : du = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
-    let ou = null;
-    const Wu = () => null !== ou ? ou : ou = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
-    const Ku = UU => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${UU} is not available in this environment.` : `${UU} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
-      xu = UU => UU instanceof DOMException && "QuotaExceededError" === UU.name && /reclaimed/i.test(UU.message),
-      Lu = (async () => {})().constructor,
-      eu = UU => UU instanceof Lu || UU instanceof Promise || "function" === typeof UU?.then,
-      bu = (UU, uU) => -1 !== UU ? UU : uU,
-      qu = function*(UU) {
-        for (const uU in UU) {
-          const FU = UU[uU];
-          void 0 !== FU && (yield {
-            key: uU,
-            value: FU
+    let gR = null;
+    const MR = () => null !== gR ? gR : gR = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let OR = null;
+    const lR = () => null !== OR ? OR : OR = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let AR = null;
+    const cR = () => null !== AR ? AR : AR = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const zR = II => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${II} is not available in this environment.` : `${II} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      JR = II => II instanceof DOMException && "QuotaExceededError" === II.name && /reclaimed/i.test(II.message),
+      qR = (async () => {})().constructor,
+      XR = II => II instanceof qR || II instanceof Promise || "function" === typeof II?.then,
+      wR = (II, RI) => -1 !== II ? II : RI,
+      ER = function*(II) {
+        for (const RI in II) {
+          const sI = II[RI];
+          void 0 !== sI && (yield {
+            key: RI,
+            value: sI
           })
         }
       },
-      Cu = UU => {
-        switch (UU.toLowerCase()) {
+      kR = II => {
+        switch (II.toLowerCase()) {
           case "image/jpeg":
           case "image/jpg":
             return ".jpg";
@@ -3362,218 +3362,218 @@ export const modules = {
             return null
         }
       },
-      vu = UU => {
-        let uU = "";
-        for (let FU = 0; FU < UU.length; FU++) uU += String.fromCharCode(UU[FU]);
-        return btoa(uU)
+      bR = II => {
+        let RI = "";
+        for (let sI = 0; sI < II.length; sI++) RI += String.fromCharCode(II[sI]);
+        return btoa(RI)
       },
-      iu = (UU, uU) => {
-        if (UU.length !== uU.length) return !1;
-        for (let FU = 0; FU < UU.length; FU++)
-          if (UU[FU] !== uU[FU]) return !1;
+      xR = (II, RI) => {
+        if (II.length !== RI.length) return !1;
+        for (let sI = 0; sI < II.length; sI++)
+          if (II[sI] !== RI[sI]) return !1;
         return !0
       },
-      su = () => {
+      SR = () => {
         Symbol.dispose ??= Symbol("Symbol.dispose")
       },
-      Gu = UU => "number" === typeof UU && !Number.isNaN(UU),
-      Pu = (UU, uU) => {
-        if (uU.includes("://")) return uU;
-        if (UU.includes("://")) {
-          const uU = UU.indexOf("?"); - 1 !== uU && (UU = UU.slice(0, uU))
+      HR = II => "number" === typeof II && !Number.isNaN(II),
+      pR = (II, RI) => {
+        if (RI.includes("://")) return RI;
+        if (II.includes("://")) {
+          const RI = II.indexOf("?"); - 1 !== RI && (II = II.slice(0, RI))
         }
-        let FU;
-        if (uU.startsWith("/")) {
-          const tU = UU.indexOf("://");
-          if (-1 === tU) FU = uU;
+        let sI;
+        if (RI.startsWith("/")) {
+          const WI = II.indexOf("://");
+          if (-1 === WI) sI = RI;
           else {
-            const aU = UU.indexOf("/", tU + 3);
-            FU = -1 === aU ? UU + uU : UU.slice(0, aU) + uU
+            const QI = II.indexOf("/", WI + 3);
+            sI = -1 === QI ? II + RI : II.slice(0, QI) + RI
           }
         } else {
-          const tU = UU.lastIndexOf("/");
-          FU = -1 === tU ? uU : UU.slice(0, tU + 1) + uU
+          const WI = II.lastIndexOf("/");
+          sI = -1 === WI ? RI : II.slice(0, WI + 1) + RI
         }
-        let tU = "";
-        const aU = FU.indexOf("://");
-        if (-1 !== aU) {
-          const UU = FU.indexOf("/", aU + 3); - 1 !== UU && (tU = FU.slice(0, UU), FU = FU.slice(UU))
+        let WI = "";
+        const QI = sI.indexOf("://");
+        if (-1 !== QI) {
+          const II = sI.indexOf("/", QI + 3); - 1 !== II && (WI = sI.slice(0, II), sI = sI.slice(II))
         }
-        const gU = FU.split("/"),
-          pU = [];
-        for (const nU of gU) ".." === nU ? pU.pop() : "." !== nU && pU.push(nU);
-        return tU + pU.join("/")
+        const TI = sI.split("/"),
+          eI = [];
+        for (const gI of TI) ".." === gI ? eI.pop() : "." !== gI && eI.push(gI);
+        return WI + eI.join("/")
       },
-      hu = (UU, uU) => {
-        let FU = -1,
-          tU = 1 / 0;
-        for (let aU = 0; aU < UU.length; aU++) {
-          const gU = uU(UU[aU]);
-          gU < tU && (tU = gU, FU = aU)
+      vR = (II, RI) => {
+        let sI = -1,
+          WI = 1 / 0;
+        for (let QI = 0; QI < II.length; QI++) {
+          const TI = RI(II[QI]);
+          TI < WI && (WI = TI, sI = QI)
         }
-        return FU
+        return sI
       },
-      Eu = (UU, uU) => {
-        let FU = -1,
-          tU = -1 / 0;
-        for (let aU = 0; aU < UU.length; aU++) {
-          const gU = uU(UU[aU]);
-          gU > tU && (tU = gU, FU = aU)
+      KR = (II, RI) => {
+        let sI = -1,
+          WI = -1 / 0;
+        for (let QI = 0; QI < II.length; QI++) {
+          const TI = RI(II[QI]);
+          TI > WI && (WI = TI, sI = QI)
         }
-        return FU
+        return sI
       },
-      yu = UU => {
-        tU(Number.isInteger(UU.num)), tU(Number.isInteger(UU.den)), tU(0 !== UU.den);
-        let uU = Math.abs(UU.num),
-          FU = Math.abs(UU.den);
-        for (; 0 !== FU;) {
-          const UU = uU % FU;
-          uU = FU, FU = UU
+      rR = II => {
+        WI(Number.isInteger(II.num)), WI(Number.isInteger(II.den)), WI(0 !== II.den);
+        let RI = Math.abs(II.num),
+          sI = Math.abs(II.den);
+        for (; 0 !== sI;) {
+          const II = RI % sI;
+          RI = sI, sI = II
         }
-        const aU = uU || 1;
+        const QI = RI || 1;
         return {
-          num: UU.num / aU,
-          den: UU.den / aU
+          num: II.num / QI,
+          den: II.den / QI
         }
       },
-      cu = (UU, uU) => {
-        if ("object" !== typeof UU || !UU) throw new TypeError(`${uU} must be an object.`);
-        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(`${uU}.left must be a non-negative integer.`);
-        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(`${uU}.top must be a non-negative integer.`);
-        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(`${uU}.width must be a non-negative integer.`);
-        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(`${uU}.height must be a non-negative integer.`)
+      dR = (II, RI) => {
+        if ("object" !== typeof II || !II) throw new TypeError(`${RI} must be an object.`);
+        if (!Number.isInteger(II.left) || II.left < 0) throw new TypeError(`${RI}.left must be a non-negative integer.`);
+        if (!Number.isInteger(II.top) || II.top < 0) throw new TypeError(`${RI}.top must be a non-negative integer.`);
+        if (!Number.isInteger(II.width) || II.width < 0) throw new TypeError(`${RI}.width must be a non-negative integer.`);
+        if (!Number.isInteger(II.height) || II.height < 0) throw new TypeError(`${RI}.height must be a non-negative integer.`)
       };
-    let zu, Ju = 1;
-    const Su = new Map,
-      Zu = new Map,
-      ju = () => "undefined" === typeof window,
-      Qu = () => {
-        const UU = new Map,
-          uU = new Map;
-        self.onmessage = FU => {
-          const tU = FU.data;
-          switch (tU.type) {
+    let jR, nR = 1;
+    const ZR = new Map,
+      LR = new Map,
+      CR = () => "undefined" === typeof window,
+      FR = () => {
+        const II = new Map,
+          RI = new Map;
+        self.onmessage = sI => {
+          const WI = sI.data;
+          switch (WI.type) {
             case "set-timeout": {
-              const uU = setTimeout((() => {
-                UU.delete(tU.timerId), self.postMessage({
+              const RI = setTimeout((() => {
+                II.delete(WI.timerId), self.postMessage({
                   type: "fire",
-                  timerId: tU.timerId
+                  timerId: WI.timerId
                 })
-              }), tU.delay);
-              UU.set(tU.timerId, uU)
+              }), WI.delay);
+              II.set(WI.timerId, RI)
             }
             break;
             case "set-interval": {
-              const UU = setInterval((() => {
+              const II = setInterval((() => {
                 self.postMessage({
                   type: "fire",
-                  timerId: tU.timerId
+                  timerId: WI.timerId
                 })
-              }), tU.delay);
-              uU.set(tU.timerId, UU)
+              }), WI.delay);
+              RI.set(WI.timerId, II)
             }
             break;
             case "clear-timeout": {
-              const uU = UU.get(tU.timerId);
-              void 0 !== uU && (clearTimeout(uU), UU.delete(tU.timerId))
+              const RI = II.get(WI.timerId);
+              void 0 !== RI && (clearTimeout(RI), II.delete(WI.timerId))
             }
             break;
             case "clear-interval": {
-              const UU = uU.get(tU.timerId);
-              void 0 !== UU && (clearInterval(UU), uU.delete(tU.timerId))
+              const II = RI.get(WI.timerId);
+              void 0 !== II && (clearInterval(II), RI.delete(WI.timerId))
             }
           }
         }
       },
-      ru = () => {
-        if (zu) return zu;
-        const UU = `(${Qu.toString()})();`,
-          uU = URL.createObjectURL(new Blob([UU], {
+      iR = () => {
+        if (jR) return jR;
+        const II = `(${FR.toString()})();`,
+          RI = URL.createObjectURL(new Blob([II], {
             type: "text/javascript"
           }));
-        return zu = new Worker(uU), URL.revokeObjectURL(uU), zu.onmessage = UU => {
-          const uU = UU.data,
-            FU = Su.get(uU.timerId);
-          if (FU) return Su.delete(uU.timerId), void FU();
-          const tU = Zu.get(uU.timerId);
-          tU && tU()
-        }, zu
+        return jR = new Worker(RI), URL.revokeObjectURL(RI), jR.onmessage = II => {
+          const RI = II.data,
+            sI = ZR.get(RI.timerId);
+          if (sI) return ZR.delete(RI.timerId), void sI();
+          const WI = LR.get(RI.timerId);
+          WI && WI()
+        }, jR
       },
-      Iu = (UU, uU) => {
-        if (ju()) return {
-          id: setInterval(UU, uU)
+      mR = (II, RI) => {
+        if (CR()) return {
+          id: setInterval(II, RI)
         };
-        const FU = Ju++;
-        return Zu.set(FU, (() => {
-          UU()
-        })), ru().postMessage({
+        const sI = nR++;
+        return LR.set(sI, (() => {
+          II()
+        })), iR().postMessage({
           type: "set-interval",
-          timerId: FU,
-          delay: uU
+          timerId: sI,
+          delay: RI
         }), {
-          id: FU
+          id: sI
         }
       },
-      ku = UU => {
-        ju() ? clearInterval(UU.id) : (tU("number" === typeof UU.id), Zu.delete(UU.id), ru().postMessage({
+      VR = II => {
+        CR() ? clearInterval(II.id) : (WI("number" === typeof II.id), LR.delete(II.id), iR().postMessage({
           type: "clear-interval",
-          timerId: UU.id
+          timerId: II.id
         }))
       },
-      Bu = UU => new Promise((uU => setTimeout(uU, UU))),
-      Mu = UU => Array.isArray(UU) ? UU : [UU];
-    class Xu {
+      DR = II => new Promise((RI => setTimeout(RI, II))),
+      BR = II => Array.isArray(II) ? II : [II];
+    class tR {
       constructor() {
         this._listeners = new Map
       }
-      on(UU, uU, FU) {
-        this._listeners.has(UU) || this._listeners.set(UU, new Set);
-        const tU = {
-          eo: uU,
-          once: FU?.once ?? !1
+      on(II, RI, sI) {
+        this._listeners.has(II) || this._listeners.set(II, new Set);
+        const WI = {
+          AA: RI,
+          once: sI?.once ?? !1
         };
-        return this._listeners.get(UU).add(tU), () => {
-          this._listeners.get(UU)?.delete(tU)
+        return this._listeners.get(II).add(WI), () => {
+          this._listeners.get(II)?.delete(WI)
         }
       }
       _emit() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        const [tU, aU] = uU, gU = this._listeners.get(tU);
-        if (gU)
-          for (const nU of gU) {
+        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
+        const [WI, QI] = RI, TI = this._listeners.get(WI);
+        if (TI)
+          for (const gI of TI) {
             try {
-              nU.eo(aU)
-            } catch (pU) {
-              console.error(pU)
+              gI.AA(QI)
+            } catch (eI) {
+              console.error(eI)
             }
-            nU.once && gU.delete(nU)
+            gI.once && TI.delete(gI)
           }
       }
     }
-    const Ru = UU => null !== UU && "object" === typeof UU && Object.getPrototypeOf(UU) === Object.prototype && Object.values(UU).every((UU => "string" === typeof UU))
+    const fR = II => null !== II && "object" === typeof II && Object.getPrototypeOf(II) === Object.prototype && Object.values(II).every((II => "string" === typeof II))
   },
-  43365: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => rF,
-      g: () => IF,
-      j: () => QF,
-      m: () => ZF,
-      q: () => BF
+  43206: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => Vs,
+      g: () => Ds,
+      k: () => ms,
+      m: () => Fs,
+      n: () => ts
     });
-    var tU = FU(43372),
-      aU = FU(43382);
-    var gU;
-    ! function(UU) {
-      UU[UU.FrameCount = 1] = "FrameCount", UU[UU.FileSize = 2] = "FileSize", UU[UU.Toc = 4] = "Toc"
-    }(gU || (gU = {}));
-    var pU = FU(43392),
-      nU = FU(43354);
-    class NU {
-      constructor(UU, uU, FU, tU, aU) {
-        this.bytes = UU, this.view = uU, this.offset = FU, this.start = tU, this.end = aU, this.bufferPos = tU - FU
+    var WI = sI(43208),
+      QI = sI(43215);
+    var TI;
+    ! function(II) {
+      II[II.FrameCount = 1] = "FrameCount", II[II.FileSize = 2] = "FileSize", II[II.Toc = 4] = "Toc"
+    }(TI || (TI = {}));
+    var eI = sI(43227),
+      gI = sI(43200);
+    class MI {
+      constructor(II, RI, sI, WI, QI) {
+        this.bytes = II, this.view = RI, this.offset = sI, this.start = WI, this.end = QI, this.bufferPos = WI - sI
       }
-      static tempFromBytes(UU) {
-        return new NU(UU, (0, nU.qd)(UU), 0, 0, UU.length)
+      static tempFromBytes(II) {
+        return new MI(II, (0, gI.qd)(II), 0, 0, II.length)
       }
       get length() {
         return this.end - this.start
@@ -3581,501 +3581,501 @@ export const modules = {
       get filePos() {
         return this.offset + this.bufferPos
       }
-      set filePos(UU) {
-        this.bufferPos = UU - this.offset
+      set filePos(II) {
+        this.bufferPos = II - this.offset
       }
       get remainingLength() {
         return Math.max(this.end - this.filePos, 0)
       }
-      skip(UU) {
-        this.bufferPos += UU
+      skip(II) {
+        this.bufferPos += II
       }
-      slice(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - UU;
-        if (UU < this.start || UU + uU > this.end) throw new RangeError("Slicing outside of original slice.");
-        return new NU(this.bytes, this.view, this.offset, UU, UU + uU)
+      slice(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - II;
+        if (II < this.start || II + RI > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new MI(this.bytes, this.view, this.offset, II, II + RI)
       }
     }
-    const dU = (UU, uU) => {
-        if (UU.filePos < UU.start || UU.filePos + uU > UU.end) throw new RangeError(`Tried reading [${UU.filePos}, ${UU.filePos+uU}), but slice is [${UU.start}, ${UU.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+    const OI = (II, RI) => {
+        if (II.filePos < II.start || II.filePos + RI > II.end) throw new RangeError(`Tried reading [${II.filePos}, ${II.filePos+RI}), but slice is [${II.start}, ${II.end}). This is likely an internal error, please report it alongside the file that caused it.`)
       },
-      AU = (UU, uU) => {
-        dU(UU, uU);
-        const FU = UU.bytes.subarray(UU.bufferPos, UU.bufferPos + uU);
-        return UU.bufferPos += uU, FU
+      lI = (II, RI) => {
+        OI(II, RI);
+        const sI = II.bytes.subarray(II.bufferPos, II.bufferPos + RI);
+        return II.bufferPos += RI, sI
       };
-    var oU, WU;
-    ! function(UU) {
-      UU[UU.Unsynchronisation = 128] = "Unsynchronisation", UU[UU.ExtendedHeader = 64] = "ExtendedHeader", UU[UU.ExperimentalIndicator = 32] = "ExperimentalIndicator", UU[UU.Footer = 16] = "Footer"
-    }(oU || (oU = {})),
-    function(UU) {
-      UU[UU.ISO_8859_1 = 0] = "ISO_8859_1", UU[UU.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", UU[UU.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", UU[UU.UTF_8 = 3] = "UTF_8"
-    }(WU || (WU = {}));
-    var KU = FU(43361);
-    class xU {
-      constructor(UU) {
-        this.mutex = new nU.d, this.trackTimestampInfo = new WeakMap, this.output = UU
+    var AI, cI;
+    ! function(II) {
+      II[II.Unsynchronisation = 128] = "Unsynchronisation", II[II.ExtendedHeader = 64] = "ExtendedHeader", II[II.ExperimentalIndicator = 32] = "ExperimentalIndicator", II[II.Footer = 16] = "Footer"
+    }(AI || (AI = {})),
+    function(II) {
+      II[II.ISO_8859_1 = 0] = "ISO_8859_1", II[II.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", II[II.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", II[II.UTF_8 = 3] = "UTF_8"
+    }(cI || (cI = {}));
+    var zI = sI(43204);
+    class JI {
+      constructor(II) {
+        this.mutex = new gI.c, this.trackTimestampInfo = new WeakMap, this.output = II
       }
-      onTrackClose(UU) {}
-      validateTimestamp(UU, uU, FU) {
-        let tU = this.trackTimestampInfo.get(UU);
-        if (tU) {
-          if (FU && (tU.maxTimestampBeforeLastKeyPacket = tU.maxTimestamp), null !== tU.maxTimestampBeforeLastKeyPacket && uU < tU.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${uU}s, but largest timestamp is ${tU.maxTimestampBeforeLastKeyPacket}s.`);
-          tU.maxTimestamp = Math.max(tU.maxTimestamp, uU)
+      onTrackClose(II) {}
+      validateTimestamp(II, RI, sI) {
+        let WI = this.trackTimestampInfo.get(II);
+        if (WI) {
+          if (sI && (WI.maxTimestampBeforeLastKeyPacket = WI.maxTimestamp), null !== WI.maxTimestampBeforeLastKeyPacket && RI < WI.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${RI}s, but largest timestamp is ${WI.maxTimestampBeforeLastKeyPacket}s.`);
+          WI.maxTimestamp = Math.max(WI.maxTimestamp, RI)
         } else {
-          if (!FU) throw new Error("First packet must be a key packet.");
-          tU = {
-            maxTimestamp: uU,
+          if (!sI) throw new Error("First packet must be a key packet.");
+          WI = {
+            maxTimestamp: RI,
             maxTimestampBeforeLastKeyPacket: null
-          }, this.trackTimestampInfo.set(UU, tU)
+          }, this.trackTimestampInfo.set(II, WI)
         }
       }
     }
-    var LU = FU(43387),
-      eU = FU(43380);
-    var bU = FU(43401),
-      qU = FU(43394);
-    class CU {
-      constructor(UU) {
-        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+    var qI = sI(43219),
+      XI = sI(43213);
+    var wI = sI(43240),
+      EI = sI(43232);
+    class kI {
+      constructor(II) {
+        this.writer = II, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
       }
-      writeU32(UU) {
-        this.helperView.setUint32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeU32(II) {
+        this.helperView.setUint32(0, II, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeU64(UU) {
-        this.helperView.setUint32(0, Math.floor(UU / 2 ** 32), !1), this.helperView.setUint32(4, UU, !1), this.writer.write(this.helper.subarray(0, 8))
+      writeU64(II) {
+        this.helperView.setUint32(0, Math.floor(II / 2 ** 32), !1), this.helperView.setUint32(4, II, !1), this.writer.write(this.helper.subarray(0, 8))
       }
-      writeAscii(UU) {
-        for (let uU = 0; uU < UU.length; uU++) this.helperView.setUint8(uU % 8, UU.charCodeAt(uU)), uU % 8 === 7 && this.writer.write(this.helper);
-        UU.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, UU.length % 8))
+      writeAscii(II) {
+        for (let RI = 0; RI < II.length; RI++) this.helperView.setUint8(RI % 8, II.charCodeAt(RI)), RI % 8 === 7 && this.writer.write(this.helper);
+        II.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, II.length % 8))
       }
-      writeBox(UU) {
-        if (this.offsets.set(UU, this.writer.getPos()), UU.contents && !UU.children) this.writeBoxHeader(UU, UU.size ?? UU.contents.byteLength + 8), this.writer.write(UU.contents);
+      writeBox(II) {
+        if (this.offsets.set(II, this.writer.getPos()), II.contents && !II.children) this.writeBoxHeader(II, II.size ?? II.contents.byteLength + 8), this.writer.write(II.contents);
         else {
-          const uU = this.writer.getPos();
-          if (this.writeBoxHeader(UU, 0), UU.contents && this.writer.write(UU.contents), UU.children)
-            for (const aU of UU.children) aU && this.writeBox(aU);
-          const FU = this.writer.getPos(),
-            tU = UU.size ?? FU - uU;
-          this.writer.seek(uU), this.writeBoxHeader(UU, tU), this.writer.seek(FU)
+          const RI = this.writer.getPos();
+          if (this.writeBoxHeader(II, 0), II.contents && this.writer.write(II.contents), II.children)
+            for (const QI of II.children) QI && this.writeBox(QI);
+          const sI = this.writer.getPos(),
+            WI = II.size ?? sI - RI;
+          this.writer.seek(RI), this.writeBoxHeader(II, WI), this.writer.seek(sI)
         }
       }
-      writeBoxHeader(UU, uU) {
-        this.writeU32(UU.largeSize ? 1 : uU), this.writeAscii(UU.type), UU.largeSize && this.writeU64(uU)
+      writeBoxHeader(II, RI) {
+        this.writeU32(II.largeSize ? 1 : RI), this.writeAscii(II.type), II.largeSize && this.writeU64(RI)
       }
-      measureBoxHeader(UU) {
-        return 8 + (UU.largeSize ? 8 : 0)
+      measureBoxHeader(II) {
+        return 8 + (II.largeSize ? 8 : 0)
       }
-      patchBox(UU) {
-        const uU = this.offsets.get(UU);
-        (0, nU.P)(void 0 !== uU);
-        const FU = this.writer.getPos();
-        this.writer.seek(uU), this.writeBox(UU), this.writer.seek(FU)
+      patchBox(II) {
+        const RI = this.offsets.get(II);
+        (0, gI.M)(void 0 !== RI);
+        const sI = this.writer.getPos();
+        this.writer.seek(RI), this.writeBox(II), this.writer.seek(sI)
       }
-      measureBox(UU) {
-        if (UU.contents && !UU.children) {
-          return this.measureBoxHeader(UU) + UU.contents.byteLength
+      measureBox(II) {
+        if (II.contents && !II.children) {
+          return this.measureBoxHeader(II) + II.contents.byteLength
         } {
-          let uU = this.measureBoxHeader(UU);
-          if (UU.contents && (uU += UU.contents.byteLength), UU.children)
-            for (const FU of UU.children) FU && (uU += this.measureBox(FU));
-          return uU
+          let RI = this.measureBoxHeader(II);
+          if (II.contents && (RI += II.contents.byteLength), II.children)
+            for (const sI of II.children) sI && (RI += this.measureBox(sI));
+          return RI
         }
       }
     }
-    const vU = new Uint8Array(8),
-      iU = new DataView(vU.buffer),
-      sU = UU => [(UU % 256 + 256) % 256],
-      GU = UU => (iU.setUint16(0, UU, !1), [vU[0], vU[1]]),
-      PU = UU => (iU.setInt16(0, UU, !1), [vU[0], vU[1]]),
-      hU = UU => (iU.setUint32(0, UU, !1), [vU[1], vU[2], vU[3]]),
-      EU = UU => (iU.setUint32(0, UU, !1), [vU[0], vU[1], vU[2], vU[3]]),
-      yU = UU => (iU.setInt32(0, UU, !1), [vU[0], vU[1], vU[2], vU[3]]),
-      cU = UU => (iU.setUint32(0, Math.floor(UU / 2 ** 32), !1), iU.setUint32(4, UU, !1), [vU[0], vU[1], vU[2], vU[3], vU[4], vU[5], vU[6], vU[7]]),
-      zU = UU => (iU.setInt32(0, Math.floor(UU / 2 ** 32), !1), iU.setUint32(4, UU, !1), [vU[0], vU[1], vU[2], vU[3], vU[4], vU[5], vU[6], vU[7]]),
-      JU = UU => (iU.setInt16(0, 256 * UU, !1), [vU[0], vU[1]]),
-      SU = UU => (iU.setInt32(0, 65536 * UU, !1), [vU[0], vU[1], vU[2], vU[3]]),
-      ZU = UU => (iU.setInt32(0, 2 ** 30 * UU, !1), [vU[0], vU[1], vU[2], vU[3]]),
-      jU = (UU, uU) => {
-        const FU = [];
-        let tU = UU;
+    const bI = new Uint8Array(8),
+      xI = new DataView(bI.buffer),
+      SI = II => [(II % 256 + 256) % 256],
+      HI = II => (xI.setUint16(0, II, !1), [bI[0], bI[1]]),
+      pI = II => (xI.setInt16(0, II, !1), [bI[0], bI[1]]),
+      vI = II => (xI.setUint32(0, II, !1), [bI[1], bI[2], bI[3]]),
+      KI = II => (xI.setUint32(0, II, !1), [bI[0], bI[1], bI[2], bI[3]]),
+      rI = II => (xI.setInt32(0, II, !1), [bI[0], bI[1], bI[2], bI[3]]),
+      dI = II => (xI.setUint32(0, Math.floor(II / 2 ** 32), !1), xI.setUint32(4, II, !1), [bI[0], bI[1], bI[2], bI[3], bI[4], bI[5], bI[6], bI[7]]),
+      jI = II => (xI.setInt32(0, Math.floor(II / 2 ** 32), !1), xI.setUint32(4, II, !1), [bI[0], bI[1], bI[2], bI[3], bI[4], bI[5], bI[6], bI[7]]),
+      nI = II => (xI.setInt16(0, 256 * II, !1), [bI[0], bI[1]]),
+      ZI = II => (xI.setInt32(0, 65536 * II, !1), [bI[0], bI[1], bI[2], bI[3]]),
+      LI = II => (xI.setInt32(0, 2 ** 30 * II, !1), [bI[0], bI[1], bI[2], bI[3]]),
+      CI = (II, RI) => {
+        const sI = [];
+        let WI = II;
         do {
-          let UU = 127 & tU;
-          tU >>= 7, FU.length > 0 && (UU |= 128), FU.push(UU), void 0 !== uU && uU--
-        } while (tU > 0 || uU);
-        return FU.reverse()
+          let II = 127 & WI;
+          WI >>= 7, sI.length > 0 && (II |= 128), sI.push(II), void 0 !== RI && RI--
+        } while (WI > 0 || RI);
+        return sI.reverse()
       },
-      QU = function(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const FU = Array(UU.length).fill(null).map(((uU, FU) => UU.charCodeAt(FU)));
-        return uU && FU.push(0), FU
+      FI = function(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const sI = Array(II.length).fill(null).map(((RI, sI) => II.charCodeAt(sI)));
+        return RI && sI.push(0), sI
       },
-      rU = UU => [SU(UU[0]), SU(UU[1]), ZU(UU[2]), SU(UU[3]), SU(UU[4]), ZU(UU[5]), SU(UU[6]), SU(UU[7]), ZU(UU[8])],
-      IU = (UU, uU, FU) => ({
-        type: UU,
-        contents: uU && new Uint8Array(uU.flat(10)),
-        children: FU
+      iI = II => [ZI(II[0]), ZI(II[1]), LI(II[2]), ZI(II[3]), ZI(II[4]), LI(II[5]), ZI(II[6]), ZI(II[7]), LI(II[8])],
+      mI = (II, RI, sI) => ({
+        type: II,
+        contents: RI && new Uint8Array(RI.flat(10)),
+        children: sI
       }),
-      kU = (UU, uU, FU, tU, aU) => IU(UU, [sU(uU), hU(FU), tU ?? []], aU),
-      BU = () => IU("styp", [QU("iso5"), EU(0), QU("iso5"), QU("iso6"), QU("mp41"), QU("cmfc"), QU("dash")]),
-      MU = (UU, uU) => {
-        const FU = Math.max(0, UU.minWrittenTimestamp);
-        let tU = Math.max(0, UU.maxWrittenEndTimestamp - FU);
-        return Number.isFinite(tU) || (tU = 0), kU("sidx", 1, 0, [EU(1), EU(AF), cU(WF(FU, AF)), cU(0), GU(0), GU(1), EU(2147483647 & uU), EU(WF(tU, AF)), EU(0)])
+      VI = (II, RI, sI, WI, QI) => mI(II, [SI(RI), vI(sI), WI ?? []], QI),
+      DI = () => mI("styp", [FI("iso5"), KI(0), FI("iso5"), FI("iso6"), FI("mp41"), FI("cmfc"), FI("dash")]),
+      BI = (II, RI) => {
+        const sI = Math.max(0, II.minWrittenTimestamp);
+        let WI = Math.max(0, II.maxWrittenEndTimestamp - sI);
+        return Number.isFinite(WI) || (WI = 0), VI("sidx", 1, 0, [KI(1), KI(ls), dI(cs(sI, ls)), dI(0), HI(0), HI(1), KI(2147483647 & RI), KI(cs(WI, ls)), KI(0)])
       },
-      XU = UU => ({
+      tI = II => ({
         type: "mdat",
-        largeSize: UU
+        largeSize: II
       }),
-      RU = UU => IU("moov", void 0, [fU(UU.creationTime, UU.trackDatas), ...UU.trackDatas.map((uU => lU(uU, UU.creationTime))), UU.isFragmented ? Ju(UU.trackDatas) : null, Ou(UU)]),
-      fU = (UU, uU) => {
-        const FU = Math.max(0, ...uU.map((UU => Math.max(0, WF(KF(UU), AF) + WF(UU.startTimestampOffset ?? 0, AF))))),
-          tU = Math.max(0, ...uU.map((UU => UU.track.id))) + 1,
-          aU = !(0, nU.bc)(UU) || !(0, nU.bc)(FU),
-          gU = aU ? cU : EU;
-        return kU("mvhd", +aU, 0, [gU(UU), gU(UU), EU(AF), gU(FU), SU(1), JU(1), Array(10).fill(0), rU(nU.q), Array(24).fill(0), EU(tU)])
+      fI = II => mI("moov", void 0, [YI(II.creationTime, II.trackDatas), ...II.trackDatas.map((RI => UI(RI, II.creationTime))), II.isFragmented ? nR(II.trackDatas) : null, GR(II)]),
+      YI = (II, RI) => {
+        const sI = Math.max(0, ...RI.map((II => Math.max(0, cs(zs(II), ls) + cs(II.startTimestampOffset ?? 0, ls))))),
+          WI = Math.max(0, ...RI.map((II => II.track.id))) + 1,
+          QI = !(0, gI.bc)(II) || !(0, gI.bc)(sI),
+          TI = QI ? dI : KI;
+        return VI("mvhd", +QI, 0, [TI(II), TI(II), KI(ls), TI(sI), ZI(1), nI(1), Array(10).fill(0), iI(gI.p), Array(24).fill(0), KI(WI)])
       },
-      lU = (UU, uU) => {
-        const FU = oF(UU),
-          tU = null !== UU.startTimestampOffset && 0 !== UU.startTimestampOffset;
-        return IU("trak", void 0, [OU(UU, uU), tU ? TU(UU) : null, HU(UU, uU), void 0 !== FU.name ? IU("udta", void 0, [IU("name", [...nU.ld.encode(FU.name)])]) : null])
+      UI = (II, RI) => {
+        const sI = As(II),
+          WI = null !== II.startTimestampOffset && 0 !== II.startTimestampOffset;
+        return mI("trak", void 0, [GI(II, RI), WI ? uI(II) : null, NI(II, RI), void 0 !== sI.name ? mI("udta", void 0, [mI("name", [...gI.od.encode(sI.name)])]) : null])
       },
-      OU = (UU, uU) => {
-        const FU = Math.max(0, WF(KF(UU), AF) + WF(UU.startTimestampOffset ?? 0, AF)),
-          tU = !(0, nU.bc)(uU) || !(0, nU.bc)(FU),
-          aU = tU ? cU : EU;
-        let gU;
-        if ("video" === UU.type && UU.track.metadata.transformationMatrix) gU = UU.track.metadata.transformationMatrix;
-        else if ("video" === UU.type) {
+      GI = (II, RI) => {
+        const sI = Math.max(0, cs(zs(II), ls) + cs(II.startTimestampOffset ?? 0, ls)),
+          WI = !(0, gI.bc)(RI) || !(0, gI.bc)(sI),
+          QI = WI ? dI : KI;
+        let TI;
+        if ("video" === II.type && II.track.metadata.transformationMatrix) TI = II.track.metadata.transformationMatrix;
+        else if ("video" === II.type) {
           const {
-            rotation: uU,
-            flip: FU
-          } = UU.track.metadata, tU = (0, nU.tc)((0, nU.Nc)(uU ?? 0), (0, nU.Wc)(FU ? -1 : 1, 1));
-          gU = (0, nU.ab)(tU, UU.info.width, UU.info.height)
-        } else gU = nU.q;
-        let pU = 2;
-        !1 !== UU.track.metadata.disposition?.default && (pU |= 1);
-        const NU = "video" === UU.type ? 0 : "audio" === UU.type ? 1 : "subtitle" === UU.type ? 2 : (0, nU.N)(UU);
-        return kU("tkhd", +tU, pU, [aU(uU), aU(uU), EU(UU.track.id), EU(0), aU(FU), Array(8).fill(0), GU(0), GU(NU), JU("audio" === UU.type ? 1 : 0), GU(0), rU(gU), SU("video" === UU.type ? UU.info.width : 0), SU("video" === UU.type ? UU.info.height : 0)])
+            rotation: RI,
+            flip: sI
+          } = II.track.metadata, WI = (0, gI.wc)((0, gI.Oc)(RI ?? 0), (0, gI.Wc)(sI ? -1 : 1, 1));
+          TI = (0, gI.Y)(WI, II.info.width, II.info.height)
+        } else TI = gI.p;
+        let eI = 2;
+        !1 !== II.track.metadata.disposition?.default && (eI |= 1);
+        const MI = "video" === II.type ? 0 : "audio" === II.type ? 1 : "subtitle" === II.type ? 2 : (0, gI.I)(II);
+        return VI("tkhd", +WI, eI, [QI(RI), QI(RI), KI(II.track.id), KI(0), QI(sI), Array(8).fill(0), HI(0), HI(MI), nI("audio" === II.type ? 1 : 0), HI(0), iI(TI), ZI("video" === II.type ? II.info.width : 0), ZI("video" === II.type ? II.info.height : 0)])
       },
-      TU = UU => {
-        const uU = UU.startTimestampOffset;
-        if ((0, nU.P)(null !== uU), uU > 0) {
-          const FU = WF(uU, AF),
-            tU = WF(KF(UU), AF),
-            aU = !(0, nU.bc)(FU) || !(0, nU.bc)(tU),
-            gU = aU ? cU : EU,
-            pU = aU ? zU : yU;
-          return IU("edts", void 0, [kU("elst", aU ? 1 : 0, 0, [EU(2), gU(FU), pU(-1), SU(1), gU(tU), pU(0), SU(1)])])
+      uI = II => {
+        const RI = II.startTimestampOffset;
+        if ((0, gI.M)(null !== RI), RI > 0) {
+          const sI = cs(RI, ls),
+            WI = cs(zs(II), ls),
+            QI = !(0, gI.bc)(sI) || !(0, gI.bc)(WI),
+            TI = QI ? dI : KI,
+            eI = QI ? jI : rI;
+          return mI("edts", void 0, [VI("elst", QI ? 1 : 0, 0, [KI(2), TI(sI), eI(-1), ZI(1), TI(WI), eI(0), ZI(1)])])
         } {
-          const FU = WF(-uU, UU.timescale),
-            tU = Math.max(0, WF(KF(UU), AF) + WF(uU, AF)),
-            aU = !(0, nU.Sb)(FU) || !(0, nU.bc)(tU),
-            gU = aU ? cU : EU,
-            pU = aU ? zU : yU;
-          return IU("edts", void 0, [kU("elst", aU ? 1 : 0, 0, [EU(1), gU(tU), pU(FU), SU(1)])])
+          const sI = cs(-RI, II.timescale),
+            WI = Math.max(0, cs(zs(II), ls) + cs(RI, ls)),
+            QI = !(0, gI.Rb)(sI) || !(0, gI.bc)(WI),
+            TI = QI ? dI : KI,
+            eI = QI ? jI : rI;
+          return mI("edts", void 0, [VI("elst", QI ? 1 : 0, 0, [KI(1), TI(WI), eI(sI), ZI(1)])])
         }
       },
-      HU = (UU, uU) => IU("mdia", void 0, [mU(UU, uU), VU(!0, wU[UU.type], YU[UU.type]), DU(UU)]),
-      mU = (UU, uU) => {
-        const FU = WF(KF(UU), UU.timescale),
-          tU = !(0, nU.bc)(uU) || !(0, nU.bc)(FU),
-          aU = tU ? cU : EU;
-        return kU("mdhd", +tU, 0, [aU(uU), aU(uU), EU(UU.timescale), aU(FU), GU(pF(UU.track.metadata.languageCode ?? nU.F)), GU(0)])
+      NI = (II, RI) => mI("mdia", void 0, [aI(II, RI), yI(!0, oI[II.type], PI[II.type]), hI(II)]),
+      aI = (II, RI) => {
+        const sI = cs(zs(II), II.timescale),
+          WI = !(0, gI.bc)(RI) || !(0, gI.bc)(sI),
+          QI = WI ? dI : KI;
+        return VI("mdhd", +WI, 0, [QI(RI), QI(RI), KI(II.timescale), QI(sI), HI(es(II.track.metadata.languageCode ?? gI.B)), HI(0)])
       },
-      wU = {
+      oI = {
         video: "vide",
         audio: "soun",
         subtitle: "text"
       },
-      YU = {
+      PI = {
         video: "MediabunnyVideoHandler",
         audio: "MediabunnySoundHandler",
         subtitle: "MediabunnyTextHandler"
       },
-      VU = function(UU, uU, FU) {
-        let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
-        return kU("hdlr", 0, 0, [UU ? QU("mhlr") : EU(0), QU(uU), QU(tU), EU(0), EU(0), QU(FU, !0)])
+      yI = function(II, RI, sI) {
+        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return VI("hdlr", 0, 0, [II ? FI("mhlr") : KI(0), FI(RI), FI(WI), KI(0), KI(0), FI(sI, !0)])
       },
-      DU = UU => IU("minf", void 0, [Uu[UU.type](), uu(), au(UU)]),
-      Uu = {
-        video: () => kU("vmhd", 0, 1, [GU(0), GU(0), GU(0), GU(0)]),
-        audio: () => kU("smhd", 0, 0, [GU(0), GU(0)]),
-        subtitle: () => kU("nmhd", 0, 0)
+      hI = II => mI("minf", void 0, [IR[II.type](), RR(), QR(II)]),
+      IR = {
+        video: () => VI("vmhd", 0, 1, [HI(0), HI(0), HI(0), HI(0)]),
+        audio: () => VI("smhd", 0, 0, [HI(0), HI(0)]),
+        subtitle: () => VI("nmhd", 0, 0)
       },
-      uu = () => IU("dinf", void 0, [Fu()]),
-      Fu = () => kU("dref", 0, 0, [EU(1)], [tu()]),
-      tu = () => kU("url ", 0, 1),
-      au = UU => {
-        const uU = UU.compositionTimeOffsetTable.length > 1 || UU.compositionTimeOffsetTable.some((UU => 0 !== UU.sampleCompositionTimeOffset));
-        return IU("stbl", void 0, [gu(UU), Gu(UU), uU ? cu(UU) : null, uU ? zu(UU) : null, hu(UU), Eu(UU), yu(UU), Pu(UU)])
+      RR = () => mI("dinf", void 0, [sR()]),
+      sR = () => VI("dref", 0, 0, [KI(1)], [WR()]),
+      WR = () => VI("url ", 0, 1),
+      QR = II => {
+        const RI = II.compositionTimeOffsetTable.length > 1 || II.compositionTimeOffsetTable.some((II => 0 !== II.sampleCompositionTimeOffset));
+        return mI("stbl", void 0, [TR(II), HR(II), RI ? dR(II) : null, RI ? jR(II) : null, vR(II), KR(II), rR(II), pR(II)])
       },
-      gu = UU => {
-        let uU;
-        if ("video" === UU.type) uU = pu(UF(UU.track.source._codec, UU.info.decoderConfig.codec), UU);
-        else if ("audio" === UU.type) {
-          const FU = FF(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime);
-          (0, nU.P)(FU), uU = ou(FU, UU)
-        } else "subtitle" === UU.type && (uU = su(aF[UU.track.source._codec], UU));
-        return (0, nU.P)(uU), kU("stsd", 0, 0, [EU(1)], [uU])
+      TR = II => {
+        let RI;
+        if ("video" === II.type) RI = eR(Is(II.track.source._codec, II.info.decoderConfig.codec), II);
+        else if ("audio" === II.type) {
+          const sI = ss(II.track.source._codec, II.info.decoderConfig.codec, II.muxer.isQuickTime);
+          (0, gI.M)(sI), RI = AR(sI, II)
+        } else "subtitle" === II.type && (RI = SR(Qs[II.track.source._codec], II));
+        return (0, gI.M)(RI), VI("stsd", 0, 0, [KI(1)], [RI])
       },
-      pu = (UU, uU) => IU(UU, [Array(6).fill(0), GU(1), GU(0), GU(0), Array(12).fill(0), GU(uU.info.width), GU(uU.info.height), EU(4718592), EU(4718592), EU(0), GU(1), sU(qU.b.length), QU(qU.b), Array(31 - qU.b.length).fill(0), GU(uU.info.hasAlphaChannel ? 32 : 24), PU(65535)], [uF[uU.track.source._codec]?.(uU) ?? null, Nu(uU), (0, nU.kb)(uU.info.decoderConfig.colorSpace) ? null : du(uU), nu(uU)]),
-      nu = UU => 0 === UU.avgBitrate && 0 === UU.maxBitrate ? null : IU("btrt", [EU(0), EU(UU.maxBitrate), EU(UU.avgBitrate)]),
-      Nu = UU => UU.info.pixelAspectRatio.num === UU.info.pixelAspectRatio.den ? null : IU("pasp", [EU(UU.info.pixelAspectRatio.num), EU(UU.info.pixelAspectRatio.den)]),
-      du = UU => {
-        const uU = UU.info.decoderConfig.colorSpace;
-        return IU("colr", [QU(UU.muxer.isQuickTime ? "nclc" : "nclx"), GU(null != uU?.primaries ? nU.h[uU.primaries] : 2), GU(null != uU?.transfer ? nU.y[uU.transfer] : 2), GU(null != uU?.matrix ? nU.r[uU.matrix] : 2), UU.muxer.isQuickTime ? [] : sU((uU?.fullRange ? 1 : 0) << 7)])
+      eR = (II, RI) => mI(II, [Array(6).fill(0), HI(1), HI(0), HI(0), Array(12).fill(0), HI(RI.info.width), HI(RI.info.height), KI(4718592), KI(4718592), KI(0), HI(1), SI(EI.b.length), FI(EI.b), Array(31 - EI.b.length).fill(0), HI(RI.info.hasAlphaChannel ? 32 : 24), pI(65535)], [Rs[RI.track.source._codec]?.(RI) ?? null, MR(RI), (0, gI.hb)(RI.info.decoderConfig.colorSpace) ? null : OR(RI), gR(RI)]),
+      gR = II => 0 === II.avgBitrate && 0 === II.maxBitrate ? null : mI("btrt", [KI(0), KI(II.maxBitrate), KI(II.avgBitrate)]),
+      MR = II => II.info.pixelAspectRatio.num === II.info.pixelAspectRatio.den ? null : mI("pasp", [KI(II.info.pixelAspectRatio.num), KI(II.info.pixelAspectRatio.den)]),
+      OR = II => {
+        const RI = II.info.decoderConfig.colorSpace;
+        return mI("colr", [FI(II.muxer.isQuickTime ? "nclc" : "nclx"), HI(null != RI?.primaries ? gI.f[RI.primaries] : 2), HI(null != RI?.transfer ? gI.x[RI.transfer] : 2), HI(null != RI?.matrix ? gI.s[RI.matrix] : 2), II.muxer.isQuickTime ? [] : SI((RI?.fullRange ? 1 : 0) << 7)])
       },
-      Au = UU => {
-        if (!UU.info.decoderConfig) return null;
-        const uU = UU.info.decoderConfig,
-          FU = uU.codec.split("."),
-          tU = Number(FU[1]),
-          aU = Number(FU[2]),
-          gU = (Number(FU[3]) << 4) + ((FU[4] ? Number(FU[4]) : 1) << 1) + (FU[8] ? Number(FU[8]) : Number(uU.colorSpace?.fullRange ?? 0)),
-          pU = FU[5] ? Number(FU[5]) : uU.colorSpace?.primaries ? nU.h[uU.colorSpace.primaries] : 1,
-          NU = FU[6] ? Number(FU[6]) : uU.colorSpace?.transfer ? nU.y[uU.colorSpace.transfer] : 1,
-          dU = FU[7] ? Number(FU[7]) : uU.colorSpace?.matrix ? nU.r[uU.colorSpace.matrix] : 1;
-        return kU("vpcC", 1, 0, [sU(tU), sU(aU), sU(gU), sU(pU), sU(NU), sU(dU), GU(0)])
+      lR = II => {
+        if (!II.info.decoderConfig) return null;
+        const RI = II.info.decoderConfig,
+          sI = RI.codec.split("."),
+          WI = Number(sI[1]),
+          QI = Number(sI[2]),
+          TI = (Number(sI[3]) << 4) + ((sI[4] ? Number(sI[4]) : 1) << 1) + (sI[8] ? Number(sI[8]) : Number(RI.colorSpace?.fullRange ?? 0)),
+          eI = sI[5] ? Number(sI[5]) : RI.colorSpace?.primaries ? gI.f[RI.colorSpace.primaries] : 1,
+          MI = sI[6] ? Number(sI[6]) : RI.colorSpace?.transfer ? gI.x[RI.colorSpace.transfer] : 1,
+          OI = sI[7] ? Number(sI[7]) : RI.colorSpace?.matrix ? gI.s[RI.colorSpace.matrix] : 1;
+        return VI("vpcC", 1, 0, [SI(WI), SI(QI), SI(TI), SI(eI), SI(MI), SI(OI), HI(0)])
       },
-      ou = (UU, uU) => {
-        let FU, tU = 0,
-          gU = 16;
-        const pU = aU.n.includes(uU.track.source._codec);
-        if (pU) {
-          const UU = uU.track.source._codec,
+      AR = (II, RI) => {
+        let sI, WI = 0,
+          TI = 16;
+        const eI = QI.t.includes(RI.track.source._codec);
+        if (eI) {
+          const II = RI.track.source._codec,
             {
-              sampleSize: FU
-            } = (0, aU.S)(UU);
-          gU = 8 * FU, gU > 16 && (tU = 1)
+              sampleSize: sI
+            } = (0, QI.V)(II);
+          TI = 8 * sI, TI > 16 && (WI = 1)
         }
-        if (uU.muxer.isQuickTime && (tU = 1), 0 === tU) FU = [Array(6).fill(0), GU(1), GU(tU), GU(0), EU(0), GU(uU.info.numberOfChannels), GU(gU), GU(0), GU(0), GU(uU.info.sampleRate < 65536 ? uU.info.sampleRate : 0), GU(0)];
+        if (RI.muxer.isQuickTime && (WI = 1), 0 === WI) sI = [Array(6).fill(0), HI(1), HI(WI), HI(0), KI(0), HI(RI.info.numberOfChannels), HI(TI), HI(0), HI(0), HI(RI.info.sampleRate < 65536 ? RI.info.sampleRate : 0), HI(0)];
         else {
-          const UU = pU ? 0 : -2;
-          FU = [Array(6).fill(0), GU(1), GU(tU), GU(0), EU(0), GU(uU.info.numberOfChannels), GU(Math.min(gU, 16)), PU(UU), GU(0), GU(uU.info.sampleRate < 65536 ? uU.info.sampleRate : 0), GU(0), pU ? [EU(1), EU(gU / 8), EU(uU.info.numberOfChannels * gU / 8)] : [EU(0), EU(0), EU(0)], EU(2)]
+          const II = eI ? 0 : -2;
+          sI = [Array(6).fill(0), HI(1), HI(WI), HI(0), KI(0), HI(RI.info.numberOfChannels), HI(Math.min(TI, 16)), pI(II), HI(0), HI(RI.info.sampleRate < 65536 ? RI.info.sampleRate : 0), HI(0), eI ? [KI(1), KI(TI / 8), KI(RI.info.numberOfChannels * TI / 8)] : [KI(0), KI(0), KI(0)], KI(2)]
         }
-        return IU(UU, FU, [tF(uU.track.source._codec, uU.muxer.isQuickTime)?.(uU) ?? null, nu(uU)])
+        return mI(II, sI, [Ws(RI.track.source._codec, RI.muxer.isQuickTime)?.(RI) ?? null, gR(RI)])
       },
-      Wu = UU => {
-        let uU;
-        switch (UU.track.source._codec) {
+      cR = II => {
+        let RI;
+        switch (II.track.source._codec) {
           case "aac":
-            uU = 64;
+            RI = 64;
             break;
           case "mp3":
-            uU = 107;
+            RI = 107;
             break;
           case "vorbis":
-            uU = 221;
+            RI = 221;
             break;
           default:
-            throw new Error(`Unhandled audio codec: ${UU.track.source._codec}`)
+            throw new Error(`Unhandled audio codec: ${II.track.source._codec}`)
         }
-        let FU = [...sU(uU), ...sU(21), ...hU(0), ...EU(UU.maxBitrate), ...EU(UU.avgBitrate)];
-        if (UU.info.decoderConfig.description) {
-          const uU = (0, nU.td)(UU.info.decoderConfig.description);
-          FU = [...FU, ...sU(5), ...jU(uU.byteLength), ...uU]
+        let sI = [...SI(RI), ...SI(21), ...vI(0), ...KI(II.maxBitrate), ...KI(II.avgBitrate)];
+        if (II.info.decoderConfig.description) {
+          const RI = (0, gI.td)(II.info.decoderConfig.description);
+          sI = [...sI, ...SI(5), ...CI(RI.byteLength), ...RI]
         }
-        return FU = [...GU(1), ...sU(0), ...sU(4), ...jU(FU.length), ...FU, ...sU(6), ...sU(1), ...sU(2)], FU = [...sU(3), ...jU(FU.length), ...FU], kU("esds", 0, 0, FU)
+        return sI = [...HI(1), ...SI(0), ...SI(4), ...CI(sI.length), ...sI, ...SI(6), ...SI(1), ...SI(2)], sI = [...SI(3), ...CI(sI.length), ...sI], VI("esds", 0, 0, sI)
       },
-      Ku = UU => IU("wave", void 0, [xu(UU), Lu(UU), IU("\0\0\0\0")]),
-      xu = UU => IU("frma", [QU(FF(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime))]),
-      Lu = UU => {
+      zR = II => mI("wave", void 0, [JR(II), qR(II), mI("\0\0\0\0")]),
+      JR = II => mI("frma", [FI(ss(II.track.source._codec, II.info.decoderConfig.codec, II.muxer.isQuickTime))]),
+      qR = II => {
         const {
-          littleEndian: uU
-        } = (0, aU.S)(UU.track.source._codec);
-        return IU("enda", [GU(+uU)])
+          littleEndian: RI
+        } = (0, QI.V)(II.track.source._codec);
+        return mI("enda", [HI(+RI)])
       },
-      eu = UU => {
-        let uU = UU.info.numberOfChannels,
-          FU = 3840,
-          tU = UU.info.sampleRate,
-          aU = 0,
-          gU = 0,
-          pU = new Uint8Array(0);
-        const NU = UU.info.decoderConfig?.description;
-        if (NU) {
-          (0, nU.P)(NU.byteLength >= 18);
-          const UU = (0, nU.td)(NU),
-            dU = (0, LU.gb)(UU);
-          uU = dU.outputChannelCount, FU = dU.preSkip, tU = dU.inputSampleRate, aU = dU.outputGain, gU = dU.channelMappingFamily, dU.channelMappingTable && (pU = dU.channelMappingTable)
+      XR = II => {
+        let RI = II.info.numberOfChannels,
+          sI = 3840,
+          WI = II.info.sampleRate,
+          QI = 0,
+          TI = 0,
+          eI = new Uint8Array(0);
+        const MI = II.info.decoderConfig?.description;
+        if (MI) {
+          (0, gI.M)(MI.byteLength >= 18);
+          const II = (0, gI.td)(MI),
+            OI = (0, qI.hb)(II);
+          RI = OI.outputChannelCount, sI = OI.preSkip, WI = OI.inputSampleRate, QI = OI.outputGain, TI = OI.channelMappingFamily, OI.channelMappingTable && (eI = OI.channelMappingTable)
         }
-        return IU("dOps", [sU(0), sU(uU), GU(FU), EU(tU), PU(aU), sU(gU), ...pU])
+        return mI("dOps", [SI(0), SI(RI), HI(sI), KI(WI), pI(QI), SI(TI), ...eI])
       },
-      bu = UU => {
-        const uU = UU.info.decoderConfig?.description;
-        (0, nU.P)(uU);
-        const FU = (0, nU.td)(uU);
-        return kU("dfLa", 0, 0, [...FU.subarray(4)])
+      wR = II => {
+        const RI = II.info.decoderConfig?.description;
+        (0, gI.M)(RI);
+        const sI = (0, gI.td)(RI);
+        return VI("dfLa", 0, 0, [...sI.subarray(4)])
       },
-      qu = UU => {
+      ER = II => {
         const {
-          littleEndian: uU,
-          sampleSize: FU
-        } = (0, aU.S)(UU.track.source._codec);
-        return kU("pcmC", 0, 0, [sU(+uU), sU(8 * FU)])
+          littleEndian: RI,
+          sampleSize: sI
+        } = (0, QI.V)(II.track.source._codec);
+        return VI("pcmC", 0, 0, [SI(+RI), SI(8 * sI)])
       },
-      Cu = UU => {
-        (0, nU.P)(UU.info.primingPacket);
-        const uU = (0, LU.Y)(UU.info.primingPacket.data);
-        if (!uU) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
-        const FU = new Uint8Array(3),
-          tU = new eU.e(FU);
-        return tU.writeBits(2, uU.fscod), tU.writeBits(5, uU.bsid), tU.writeBits(3, uU.bsmod), tU.writeBits(3, uU.acmod), tU.writeBits(1, uU.lfeon), tU.writeBits(5, uU.bitRateCode), tU.writeBits(5, 0), IU("dac3", [...FU])
+      kR = II => {
+        (0, gI.M)(II.info.primingPacket);
+        const RI = (0, qI.bb)(II.info.primingPacket.data);
+        if (!RI) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const sI = new Uint8Array(3),
+          WI = new XI.e(sI);
+        return WI.writeBits(2, RI.fscod), WI.writeBits(5, RI.bsid), WI.writeBits(3, RI.bsmod), WI.writeBits(3, RI.acmod), WI.writeBits(1, RI.lfeon), WI.writeBits(5, RI.bitRateCode), WI.writeBits(5, 0), mI("dac3", [...sI])
       },
-      vu = UU => {
-        (0, nU.P)(UU.info.primingPacket);
-        const uU = (0, LU.cb)(UU.info.primingPacket.data);
-        if (!uU) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
-        let FU = 16;
-        for (const pU of uU.substreams) FU += 23, pU.numDepSub > 0 ? FU += 9 : FU += 1;
-        const tU = Math.ceil(FU / 8),
-          aU = new Uint8Array(tU),
-          gU = new eU.e(aU);
-        gU.writeBits(13, uU.dataRate), gU.writeBits(3, uU.substreams.length - 1);
-        for (const pU of uU.substreams) gU.writeBits(2, pU.fscod), gU.writeBits(5, pU.bsid), gU.writeBits(1, 0), gU.writeBits(1, 0), gU.writeBits(3, pU.bsmod), gU.writeBits(3, pU.acmod), gU.writeBits(1, pU.lfeon), gU.writeBits(3, 0), gU.writeBits(4, pU.numDepSub), pU.numDepSub > 0 ? gU.writeBits(9, pU.chanLoc) : gU.writeBits(1, 0);
-        return IU("dec3", [...aU])
+      bR = II => {
+        (0, gI.M)(II.info.primingPacket);
+        const RI = (0, qI.db)(II.info.primingPacket.data);
+        if (!RI) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let sI = 16;
+        for (const eI of RI.substreams) sI += 23, eI.numDepSub > 0 ? sI += 9 : sI += 1;
+        const WI = Math.ceil(sI / 8),
+          QI = new Uint8Array(WI),
+          TI = new XI.e(QI);
+        TI.writeBits(13, RI.dataRate), TI.writeBits(3, RI.substreams.length - 1);
+        for (const eI of RI.substreams) TI.writeBits(2, eI.fscod), TI.writeBits(5, eI.bsid), TI.writeBits(1, 0), TI.writeBits(1, 0), TI.writeBits(3, eI.bsmod), TI.writeBits(3, eI.acmod), TI.writeBits(1, eI.lfeon), TI.writeBits(3, 0), TI.writeBits(4, eI.numDepSub), eI.numDepSub > 0 ? TI.writeBits(9, eI.chanLoc) : TI.writeBits(1, 0);
+        return mI("dec3", [...QI])
       },
-      iu = UU => {
-        (0, nU.P)(UU.info.primingPacket);
-        const uU = (0, LU.ab)(UU.info.primingPacket.data);
-        if (!uU) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
-        return IU("ddts", [...(0, LU.s)(uU)])
+      xR = II => {
+        (0, gI.M)(II.info.primingPacket);
+        const RI = (0, qI.cb)(II.info.primingPacket.data);
+        if (!RI) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return mI("ddts", [...(0, qI.l)(RI)])
       },
-      su = (UU, uU) => IU(UU, [Array(6).fill(0), GU(1)], [gF[uU.track.source._codec](uU), nu(uU)]),
-      Gu = UU => kU("stts", 0, 0, [EU(UU.timeToSampleTable.length), UU.timeToSampleTable.map((UU => [EU(UU.sampleCount), EU(UU.sampleDelta)]))]),
-      Pu = UU => {
-        if (UU.samples.every((UU => "key" === UU.type))) return null;
-        const uU = [...UU.samples.entries()].filter((UU => {
-          let [, uU] = UU;
-          return "key" === uU.type
+      SR = (II, RI) => mI(II, [Array(6).fill(0), HI(1)], [Ts[RI.track.source._codec](RI), gR(RI)]),
+      HR = II => VI("stts", 0, 0, [KI(II.timeToSampleTable.length), II.timeToSampleTable.map((II => [KI(II.sampleCount), KI(II.sampleDelta)]))]),
+      pR = II => {
+        if (II.samples.every((II => "key" === II.type))) return null;
+        const RI = [...II.samples.entries()].filter((II => {
+          let [, RI] = II;
+          return "key" === RI.type
         }));
-        return kU("stss", 0, 0, [EU(uU.length), uU.map((UU => {
-          let [uU] = UU;
-          return EU(uU + 1)
+        return VI("stss", 0, 0, [KI(RI.length), RI.map((II => {
+          let [RI] = II;
+          return KI(RI + 1)
         }))])
       },
-      hu = UU => kU("stsc", 0, 0, [EU(UU.compactlyCodedChunkTable.length), UU.compactlyCodedChunkTable.map((UU => [EU(UU.firstChunk), EU(UU.samplesPerChunk), EU(1)]))]),
-      Eu = UU => {
-        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
+      vR = II => VI("stsc", 0, 0, [KI(II.compactlyCodedChunkTable.length), II.compactlyCodedChunkTable.map((II => [KI(II.firstChunk), KI(II.samplesPerChunk), KI(1)]))]),
+      KR = II => {
+        if ("audio" === II.type && II.info.requiresPcmTransformation) {
           const {
-            sampleSize: uU
-          } = (0, aU.S)(UU.track.source._codec);
-          return kU("stsz", 0, 0, [EU(uU * UU.info.numberOfChannels), EU(UU.samples.reduce(((uU, FU) => uU + WF(FU.duration, UU.timescale)), 0))])
+            sampleSize: RI
+          } = (0, QI.V)(II.track.source._codec);
+          return VI("stsz", 0, 0, [KI(RI * II.info.numberOfChannels), KI(II.samples.reduce(((RI, sI) => RI + cs(sI.duration, II.timescale)), 0))])
         }
-        return kU("stsz", 0, 0, [EU(0), EU(UU.samples.length), UU.samples.map((UU => EU(UU.size)))])
+        return VI("stsz", 0, 0, [KI(0), KI(II.samples.length), II.samples.map((II => KI(II.size)))])
       },
-      yu = UU => UU.finalizedChunks.length > 0 && (0, nU.ic)(UU.finalizedChunks).offset >= 2 ** 32 ? kU("co64", 0, 0, [EU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => cU(UU.offset)))]) : kU("stco", 0, 0, [EU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => EU(UU.offset)))]),
-      cu = UU => kU("ctts", 1, 0, [EU(UU.compositionTimeOffsetTable.length), UU.compositionTimeOffsetTable.map((UU => [EU(UU.sampleCount), yU(UU.sampleCompositionTimeOffset)]))]),
-      zu = UU => {
-        let uU = 1 / 0,
-          FU = -1 / 0,
-          tU = 1 / 0,
-          aU = -1 / 0;
-        (0, nU.P)(UU.compositionTimeOffsetTable.length > 0), (0, nU.P)(UU.samples.length > 0);
-        for (let pU = 0; pU < UU.compositionTimeOffsetTable.length; pU++) {
-          const tU = UU.compositionTimeOffsetTable[pU];
-          uU = Math.min(uU, tU.sampleCompositionTimeOffset), FU = Math.max(FU, tU.sampleCompositionTimeOffset)
+      rR = II => II.finalizedChunks.length > 0 && (0, gI.pc)(II.finalizedChunks).offset >= 2 ** 32 ? VI("co64", 0, 0, [KI(II.finalizedChunks.length), II.finalizedChunks.map((II => dI(II.offset)))]) : VI("stco", 0, 0, [KI(II.finalizedChunks.length), II.finalizedChunks.map((II => KI(II.offset)))]),
+      dR = II => VI("ctts", 1, 0, [KI(II.compositionTimeOffsetTable.length), II.compositionTimeOffsetTable.map((II => [KI(II.sampleCount), rI(II.sampleCompositionTimeOffset)]))]),
+      jR = II => {
+        let RI = 1 / 0,
+          sI = -1 / 0,
+          WI = 1 / 0,
+          QI = -1 / 0;
+        (0, gI.M)(II.compositionTimeOffsetTable.length > 0), (0, gI.M)(II.samples.length > 0);
+        for (let eI = 0; eI < II.compositionTimeOffsetTable.length; eI++) {
+          const WI = II.compositionTimeOffsetTable[eI];
+          RI = Math.min(RI, WI.sampleCompositionTimeOffset), sI = Math.max(sI, WI.sampleCompositionTimeOffset)
         }
-        for (let pU = 0; pU < UU.samples.length; pU++) {
-          const uU = UU.samples[pU];
-          tU = Math.min(tU, WF(uU.timestamp, UU.timescale)), aU = Math.max(aU, WF(uU.timestamp + uU.duration, UU.timescale))
+        for (let eI = 0; eI < II.samples.length; eI++) {
+          const RI = II.samples[eI];
+          WI = Math.min(WI, cs(RI.timestamp, II.timescale)), QI = Math.max(QI, cs(RI.timestamp + RI.duration, II.timescale))
         }
-        const gU = Math.max(-uU, 0);
-        return aU >= 2 ** 31 ? null : kU("cslg", 0, 0, [yU(gU), yU(uU), yU(FU), yU(tU), yU(aU)])
+        const TI = Math.max(-RI, 0);
+        return QI >= 2 ** 31 ? null : VI("cslg", 0, 0, [rI(TI), rI(RI), rI(sI), rI(WI), rI(QI)])
       },
-      Ju = UU => IU("mvex", void 0, UU.map(Su)),
-      Su = UU => kU("trex", 0, 0, [EU(UU.track.id), EU(1), EU(0), EU(0), EU(0)]),
-      Zu = (UU, uU) => IU("moof", void 0, [ju(UU), ...uU.map(ru)]),
-      ju = UU => kU("mfhd", 0, 0, [EU(UU)]),
-      Qu = UU => {
-        let uU = 0,
-          FU = 0;
-        const tU = "delta" === UU.type;
-        return FU |= +tU, uU |= tU ? 1 : 2, uU << 24 | FU << 16
+      nR = II => mI("mvex", void 0, II.map(ZR)),
+      ZR = II => VI("trex", 0, 0, [KI(II.track.id), KI(1), KI(0), KI(0), KI(0)]),
+      LR = (II, RI) => mI("moof", void 0, [CR(II), ...RI.map(iR)]),
+      CR = II => VI("mfhd", 0, 0, [KI(II)]),
+      FR = II => {
+        let RI = 0,
+          sI = 0;
+        const WI = "delta" === II.type;
+        return sI |= +WI, RI |= WI ? 1 : 2, RI << 24 | sI << 16
       },
-      ru = UU => IU("traf", void 0, [Iu(UU), ku(UU), Bu(UU)]),
-      Iu = UU => {
-        (0, nU.P)(UU.currentChunk);
-        let uU = 0;
-        uU |= 8, uU |= 16, uU |= 32, uU |= 131072;
-        const FU = UU.currentChunk.samples[1] ?? UU.currentChunk.samples[0],
-          tU = {
-            duration: FU.timescaleUnitsToNextSample,
-            size: FU.size,
-            flags: Qu(FU)
+      iR = II => mI("traf", void 0, [mR(II), VR(II), DR(II)]),
+      mR = II => {
+        (0, gI.M)(II.currentChunk);
+        let RI = 0;
+        RI |= 8, RI |= 16, RI |= 32, RI |= 131072;
+        const sI = II.currentChunk.samples[1] ?? II.currentChunk.samples[0],
+          WI = {
+            duration: sI.timescaleUnitsToNextSample,
+            size: sI.size,
+            flags: FR(sI)
           };
-        return kU("tfhd", 0, 131128, [EU(UU.track.id), EU(tU.duration), EU(tU.size), EU(tU.flags)])
+        return VI("tfhd", 0, 131128, [KI(II.track.id), KI(WI.duration), KI(WI.size), KI(WI.flags)])
       },
-      ku = UU => ((0, nU.P)(UU.currentChunk), kU("tfdt", 1, 0, [cU(WF(UU.currentChunk.startTimestamp, UU.timescale))])),
-      Bu = UU => {
-        (0, nU.P)(UU.currentChunk);
-        const uU = UU.currentChunk.samples.map((UU => UU.timescaleUnitsToNextSample)),
-          FU = UU.currentChunk.samples.map((UU => UU.size)),
-          tU = UU.currentChunk.samples.map(Qu),
-          aU = UU.currentChunk.samples.map((uU => WF(uU.timestamp - uU.decodeTimestamp, UU.timescale))),
-          gU = new Set(uU),
-          pU = new Set(FU),
-          NU = new Set(tU),
-          dU = new Set(aU),
-          AU = 2 === NU.size && tU[0] !== tU[1],
-          oU = gU.size > 1,
-          WU = pU.size > 1,
-          KU = !AU && NU.size > 1,
-          xU = dU.size > 1 || [...dU].some((UU => 0 !== UU));
-        let LU = 0;
-        return LU |= 1, LU |= 4 * +AU, LU |= 256 * +oU, LU |= 512 * +WU, LU |= 1024 * +KU, LU |= 2048 * +xU, kU("trun", 1, LU, [EU(UU.currentChunk.samples.length), EU(UU.currentChunk.offset - UU.currentChunk.moofOffset || 0), AU ? EU(tU[0]) : [], UU.currentChunk.samples.map(((UU, gU) => [oU ? EU(uU[gU]) : [], WU ? EU(FU[gU]) : [], KU ? EU(tU[gU]) : [], xU ? yU(aU[gU]) : []]))])
+      VR = II => ((0, gI.M)(II.currentChunk), VI("tfdt", 1, 0, [dI(cs(II.currentChunk.startTimestamp, II.timescale))])),
+      DR = II => {
+        (0, gI.M)(II.currentChunk);
+        const RI = II.currentChunk.samples.map((II => II.timescaleUnitsToNextSample)),
+          sI = II.currentChunk.samples.map((II => II.size)),
+          WI = II.currentChunk.samples.map(FR),
+          QI = II.currentChunk.samples.map((RI => cs(RI.timestamp - RI.decodeTimestamp, II.timescale))),
+          TI = new Set(RI),
+          eI = new Set(sI),
+          MI = new Set(WI),
+          OI = new Set(QI),
+          lI = 2 === MI.size && WI[0] !== WI[1],
+          AI = TI.size > 1,
+          cI = eI.size > 1,
+          zI = !lI && MI.size > 1,
+          JI = OI.size > 1 || [...OI].some((II => 0 !== II));
+        let qI = 0;
+        return qI |= 1, qI |= 4 * +lI, qI |= 256 * +AI, qI |= 512 * +cI, qI |= 1024 * +zI, qI |= 2048 * +JI, VI("trun", 1, qI, [KI(II.currentChunk.samples.length), KI(II.currentChunk.offset - II.currentChunk.moofOffset || 0), lI ? KI(WI[0]) : [], II.currentChunk.samples.map(((II, TI) => [AI ? KI(RI[TI]) : [], cI ? KI(sI[TI]) : [], zI ? KI(WI[TI]) : [], JI ? rI(QI[TI]) : []]))])
       },
-      Mu = UU => kU("tfra", 1, 0, [EU(UU.track.id), EU(63), EU(UU.finalizedChunks.length), UU.finalizedChunks.map((uU => [cU(WF(uU.samples[0].timestamp, UU.timescale)), cU(uU.moofOffset), EU(uU.trafIndex + 1), EU(1), EU(1)]))]),
-      Xu = () => kU("mfro", 0, 0, [EU(0)]),
-      Ru = () => IU("vtte"),
-      fu = (UU, uU, FU, tU, aU) => IU("vttc", void 0, [null !== aU ? IU("vsid", [yU(aU)]) : null, null !== FU ? IU("iden", [...nU.ld.encode(FU)]) : null, null !== uU ? IU("ctim", [...nU.ld.encode((0, bU.c)(uU))]) : null, null !== tU ? IU("sttg", [...nU.ld.encode(tU)]) : null, IU("payl", [...nU.ld.encode(UU)])]),
-      lu = UU => IU("vtta", [...nU.ld.encode(UU)]),
-      Ou = UU => {
-        const uU = [],
-          FU = UU.format._options.metadataFormat ?? "auto",
-          tU = UU.output._metadataTags;
-        if ("mdir" === FU || "auto" === FU && !UU.isQuickTime) {
-          const UU = Yu(tU);
-          UU && uU.push(UU)
-        } else if ("mdta" === FU) {
-          const UU = Vu(tU);
-          UU && uU.push(UU)
-        } else("udta" === FU || "auto" === FU && UU.isQuickTime) && Tu(uU, UU.output._metadataTags);
-        return 0 === uU.length ? null : IU("udta", void 0, uU)
+      BR = II => VI("tfra", 1, 0, [KI(II.track.id), KI(63), KI(II.finalizedChunks.length), II.finalizedChunks.map((RI => [dI(cs(RI.samples[0].timestamp, II.timescale)), dI(RI.moofOffset), KI(RI.trafIndex + 1), KI(1), KI(1)]))]),
+      tR = () => VI("mfro", 0, 0, [KI(0)]),
+      fR = () => mI("vtte"),
+      YR = (II, RI, sI, WI, QI) => mI("vttc", void 0, [null !== QI ? mI("vsid", [rI(QI)]) : null, null !== sI ? mI("iden", [...gI.od.encode(sI)]) : null, null !== RI ? mI("ctim", [...gI.od.encode((0, wI.f)(RI))]) : null, null !== WI ? mI("sttg", [...gI.od.encode(WI)]) : null, mI("payl", [...gI.od.encode(II)])]),
+      UR = II => mI("vtta", [...gI.od.encode(II)]),
+      GR = II => {
+        const RI = [],
+          sI = II.format._options.metadataFormat ?? "auto",
+          WI = II.output._metadataTags;
+        if ("mdir" === sI || "auto" === sI && !II.isQuickTime) {
+          const II = PR(WI);
+          II && RI.push(II)
+        } else if ("mdta" === sI) {
+          const II = yR(WI);
+          II && RI.push(II)
+        } else("udta" === sI || "auto" === sI && II.isQuickTime) && uR(RI, II.output._metadataTags);
+        return 0 === RI.length ? null : mI("udta", void 0, RI)
       },
-      Tu = (UU, uU) => {
+      uR = (II, RI) => {
         for (const {
-            key: FU,
-            value: tU
+            key: sI,
+            value: WI
           }
-          of(0, nU.fc)(uU)) switch (FU) {
+          of(0, gI.lc)(RI)) switch (sI) {
           case "title":
-            UU.push(Hu("\xa9nam", tU));
+            II.push(NR("\xa9nam", WI));
             break;
           case "description":
-            UU.push(Hu("\xa9des", tU));
+            II.push(NR("\xa9des", WI));
             break;
           case "artist":
-            UU.push(Hu("\xa9ART", tU));
+            II.push(NR("\xa9ART", WI));
             break;
           case "album":
-            UU.push(Hu("\xa9alb", tU));
+            II.push(NR("\xa9alb", WI));
             break;
           case "albumArtist":
-            UU.push(Hu("albr", tU));
+            II.push(NR("albr", WI));
             break;
           case "genre":
-            UU.push(Hu("\xa9gen", tU));
+            II.push(NR("\xa9gen", WI));
             break;
           case "date":
-            UU.push(Hu("\xa9day", tU.toISOString().slice(0, 10)));
+            II.push(NR("\xa9day", WI.toISOString().slice(0, 10)));
             break;
           case "comment":
-            UU.push(Hu("\xa9cmt", tU));
+            II.push(NR("\xa9cmt", WI));
             break;
           case "lyrics":
-            UU.push(Hu("\xa9lyr", tU));
+            II.push(NR("\xa9lyr", WI));
             break;
           case "raw":
           case "discNumber":
@@ -4086,112 +4086,112 @@ export const modules = {
           case "images":
             break;
           default:
-            (0, nU.N)(FU)
+            (0, gI.I)(sI)
         }
-        if (uU.raw)
-          for (const FU in uU.raw) {
-            const tU = uU.raw[FU];
-            null == tU || 4 !== FU.length || UU.some((UU => UU.type === FU)) || ("string" === typeof tU ? UU.push(Hu(FU, tU)) : tU instanceof Uint8Array && UU.push(IU(FU, Array.from(tU))))
+        if (RI.raw)
+          for (const sI in RI.raw) {
+            const WI = RI.raw[sI];
+            null == WI || 4 !== sI.length || II.some((II => II.type === sI)) || ("string" === typeof WI ? II.push(NR(sI, WI)) : WI instanceof Uint8Array && II.push(mI(sI, Array.from(WI))))
           }
       },
-      Hu = (UU, uU) => {
-        const FU = nU.ld.encode(uU);
-        return IU(UU, [GU(FU.length), GU(pF("und")), Array.from(FU)])
+      NR = (II, RI) => {
+        const sI = gI.od.encode(RI);
+        return mI(II, [HI(sI.length), HI(es("und")), Array.from(sI)])
       },
-      mu = {
+      aR = {
         "image/jpeg": 13,
         "image/png": 14,
         "image/bmp": 27
       },
-      wu = (UU, uU) => {
-        const FU = [];
+      oR = (II, RI) => {
+        const sI = [];
         for (const {
-            key: tU,
-            value: aU
+            key: WI,
+            value: QI
           }
-          of(0, nU.fc)(UU)) switch (tU) {
+          of(0, gI.lc)(II)) switch (WI) {
           case "title":
-            FU.push({
-              key: uU ? "title" : "\xa9nam",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "title" : "\xa9nam",
+              value: hR(QI)
             });
             break;
           case "description":
-            FU.push({
-              key: uU ? "description" : "\xa9des",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "description" : "\xa9des",
+              value: hR(QI)
             });
             break;
           case "artist":
-            FU.push({
-              key: uU ? "artist" : "\xa9ART",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "artist" : "\xa9ART",
+              value: hR(QI)
             });
             break;
           case "album":
-            FU.push({
-              key: uU ? "album" : "\xa9alb",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "album" : "\xa9alb",
+              value: hR(QI)
             });
             break;
           case "albumArtist":
-            FU.push({
-              key: uU ? "album_artist" : "aART",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "album_artist" : "aART",
+              value: hR(QI)
             });
             break;
           case "comment":
-            FU.push({
-              key: uU ? "comment" : "\xa9cmt",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "comment" : "\xa9cmt",
+              value: hR(QI)
             });
             break;
           case "genre":
-            FU.push({
-              key: uU ? "genre" : "\xa9gen",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "genre" : "\xa9gen",
+              value: hR(QI)
             });
             break;
           case "beatsPerMinute":
-            uU || FU.push({
+            RI || sI.push({
               key: "tmpo",
-              value: IU("data", [EU(21), EU(0), GU(aU)])
+              value: mI("data", [KI(21), KI(0), HI(QI)])
             });
             break;
           case "lyrics":
-            FU.push({
-              key: uU ? "lyrics" : "\xa9lyr",
-              value: Du(aU)
+            sI.push({
+              key: RI ? "lyrics" : "\xa9lyr",
+              value: hR(QI)
             });
             break;
           case "date":
-            FU.push({
-              key: uU ? "date" : "\xa9day",
-              value: Du(aU.toISOString().slice(0, 10))
+            sI.push({
+              key: RI ? "date" : "\xa9day",
+              value: hR(QI.toISOString().slice(0, 10))
             });
             break;
           case "images":
-            for (const UU of aU) "coverFront" === UU.kind && FU.push({
+            for (const II of QI) "coverFront" === II.kind && sI.push({
               key: "covr",
-              value: IU("data", [EU(mu[UU.mimeType] ?? 0), EU(0), Array.from(UU.data)])
+              value: mI("data", [KI(aR[II.mimeType] ?? 0), KI(0), Array.from(II.data)])
             });
             break;
           case "trackNumber":
-            if (uU) {
-              const uU = void 0 !== UU.tracksTotal ? `${aU}/${UU.tracksTotal}` : aU.toString();
-              FU.push({
+            if (RI) {
+              const RI = void 0 !== II.tracksTotal ? `${QI}/${II.tracksTotal}` : QI.toString();
+              sI.push({
                 key: "track",
-                value: Du(uU)
+                value: hR(RI)
               })
-            } else FU.push({
+            } else sI.push({
               key: "trkn",
-              value: IU("data", [EU(0), EU(0), GU(0), GU(aU), GU(UU.tracksTotal ?? 0), GU(0)])
+              value: mI("data", [KI(0), KI(0), HI(0), HI(QI), HI(II.tracksTotal ?? 0), HI(0)])
             });
             break;
           case "discNumber":
-            uU || FU.push({
+            RI || sI.push({
               key: "disc",
-              value: IU("data", [EU(0), EU(0), GU(0), GU(aU), GU(UU.discsTotal ?? 0), GU(0)])
+              value: mI("data", [KI(0), KI(0), HI(0), HI(QI), HI(II.discsTotal ?? 0), HI(0)])
             });
             break;
           case "tracksTotal":
@@ -4199,40 +4199,40 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, nU.N)(tU)
+            (0, gI.I)(WI)
         }
-        if (UU.raw)
-          for (const tU in UU.raw) {
-            const aU = UU.raw[tU];
-            null == aU || !uU && 4 !== tU.length || FU.some((UU => UU.key === tU)) || ("string" === typeof aU ? FU.push({
-              key: tU,
-              value: Du(aU)
-            }) : aU instanceof Uint8Array ? FU.push({
-              key: tU,
-              value: IU("data", [EU(0), EU(0), Array.from(aU)])
-            }) : aU instanceof KU.j && FU.push({
-              key: tU,
-              value: IU("data", [EU(mu[aU.mimeType] ?? 0), EU(0), Array.from(aU.data)])
+        if (II.raw)
+          for (const WI in II.raw) {
+            const QI = II.raw[WI];
+            null == QI || !RI && 4 !== WI.length || sI.some((II => II.key === WI)) || ("string" === typeof QI ? sI.push({
+              key: WI,
+              value: hR(QI)
+            }) : QI instanceof Uint8Array ? sI.push({
+              key: WI,
+              value: mI("data", [KI(0), KI(0), Array.from(QI)])
+            }) : QI instanceof zI.h && sI.push({
+              key: WI,
+              value: mI("data", [KI(aR[QI.mimeType] ?? 0), KI(0), Array.from(QI.data)])
             }))
           }
-        return FU
+        return sI
       },
-      Yu = UU => {
-        const uU = wu(UU, !1);
-        return 0 === uU.length ? null : kU("meta", 0, 0, void 0, [VU(!1, "mdir", "", "appl"), IU("ilst", void 0, uU.map((UU => IU(UU.key, void 0, [UU.value]))))])
+      PR = II => {
+        const RI = oR(II, !1);
+        return 0 === RI.length ? null : VI("meta", 0, 0, void 0, [yI(!1, "mdir", "", "appl"), mI("ilst", void 0, RI.map((II => mI(II.key, void 0, [II.value]))))])
       },
-      Vu = UU => {
-        const uU = wu(UU, !0);
-        return 0 === uU.length ? null : IU("meta", void 0, [VU(!1, "mdta", ""), kU("keys", 0, 0, [EU(uU.length)], uU.map((UU => IU("mdta", [...nU.ld.encode(UU.key)])))), IU("ilst", void 0, uU.map(((UU, uU) => {
-          const FU = String.fromCharCode(...EU(uU + 1));
-          return IU(FU, void 0, [UU.value])
+      yR = II => {
+        const RI = oR(II, !0);
+        return 0 === RI.length ? null : mI("meta", void 0, [yI(!1, "mdta", ""), VI("keys", 0, 0, [KI(RI.length)], RI.map((II => mI("mdta", [...gI.od.encode(II.key)])))), mI("ilst", void 0, RI.map(((II, RI) => {
+          const sI = String.fromCharCode(...KI(RI + 1));
+          return mI(sI, void 0, [II.value])
         })))])
       },
-      Du = UU => IU("data", [EU(1), EU(0), ...nU.ld.encode(UU)]),
-      UF = (UU, uU) => {
-        switch (UU) {
+      hR = II => mI("data", [KI(1), KI(0), ...gI.od.encode(II)]),
+      Is = (II, RI) => {
+        switch (II) {
           case "avc":
-            return uU.startsWith("avc3") ? "avc3" : "avc1";
+            return RI.startsWith("avc3") ? "avc3" : "avc1";
           case "hevc":
             return "hvc1";
           case "vp8":
@@ -4242,19 +4242,19 @@ export const modules = {
           case "av1":
             return "av01";
           case "prores":
-            return uU
+            return RI
         }
       },
-      uF = {
-        avc: UU => UU.info.decoderConfig && IU("avcC", [...(0, nU.td)(UU.info.decoderConfig.description)]),
-        hevc: UU => UU.info.decoderConfig && IU("hvcC", [...(0, nU.td)(UU.info.decoderConfig.description)]),
-        vp8: Au,
-        vp9: Au,
-        av1: UU => IU("av1C", (0, aU.F)(UU.info.decoderConfig.codec)),
+      Rs = {
+        avc: II => II.info.decoderConfig && mI("avcC", [...(0, gI.td)(II.info.decoderConfig.description)]),
+        hevc: II => II.info.decoderConfig && mI("hvcC", [...(0, gI.td)(II.info.decoderConfig.description)]),
+        vp8: lR,
+        vp9: lR,
+        av1: II => mI("av1C", (0, QI.I)(II.info.decoderConfig.codec)),
         prores: null
       },
-      FF = (UU, uU, FU) => {
-        switch (UU) {
+      ss = (II, RI, sI) => {
+        switch (II) {
           case "aac":
           case "mp3":
           case "vorbis":
@@ -4276,9 +4276,9 @@ export const modules = {
           case "eac3":
             return "ec-3";
           case "dts":
-            return uU
+            return RI
         }
-        if (FU) switch (UU) {
+        if (sI) switch (II) {
           case "pcm-s16":
             return "sowt";
           case "pcm-s16be":
@@ -4295,7 +4295,7 @@ export const modules = {
           case "pcm-f64":
           case "pcm-f64be":
             return "fl64"
-        } else switch (UU) {
+        } else switch (II) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4310,24 +4310,24 @@ export const modules = {
             return "fpcm"
         }
       },
-      tF = (UU, uU) => {
-        switch (UU) {
+      Ws = (II, RI) => {
+        switch (II) {
           case "aac":
           case "mp3":
           case "vorbis":
-            return Wu;
+            return cR;
           case "opus":
-            return eu;
+            return XR;
           case "flac":
-            return bu;
+            return wR;
           case "ac3":
-            return Cu;
+            return kR;
           case "eac3":
-            return vu;
+            return bR;
           case "dts":
-            return iu
+            return xR
         }
-        if (uU) switch (UU) {
+        if (RI) switch (II) {
           case "pcm-s24":
           case "pcm-s24be":
           case "pcm-s32":
@@ -4336,8 +4336,8 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return Ku
-        } else switch (UU) {
+            return zR
+        } else switch (II) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4348,192 +4348,192 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return qu
+            return ER
         }
         return null
       },
-      aF = {
+      Qs = {
         webvtt: "wvtt"
       },
-      gF = {
-        webvtt: UU => IU("vttC", [...nU.ld.encode(UU.info.config.description)])
+      Ts = {
+        webvtt: II => mI("vttC", [...gI.od.encode(II.info.config.description)])
       },
-      pF = UU => {
-        (0, nU.P)(3 === UU.length);
-        let uU = 0;
-        for (let FU = 0; FU < 3; FU++) uU <<= 5, uU += UU.charCodeAt(FU) - 96;
-        return uU
+      es = II => {
+        (0, gI.M)(3 === II.length);
+        let RI = 0;
+        for (let sI = 0; sI < 3; sI++) RI <<= 5, RI += II.charCodeAt(sI) - 96;
+        return RI
       };
-    var nF = FU(43406),
-      NF = FU(43414);
-    const dF = UU => {
-        const uU = UU.filePos,
-          FU = AU(UU, 9),
-          tU = new eU.e(FU);
-        if (4095 !== tU.readBits(12)) return null;
-        tU.skipBits(1);
-        if (0 !== tU.readBits(2)) return null;
-        const aU = tU.readBits(1),
-          gU = tU.readBits(2) + 1,
-          pU = tU.readBits(4);
-        if (15 === pU) return null;
-        tU.skipBits(1);
-        const nU = tU.readBits(3);
-        if (0 === nU) throw new Error("ADTS frames with channel configuration 0 are not supported.");
-        tU.skipBits(1), tU.skipBits(1), tU.skipBits(1), tU.skipBits(1);
-        const NU = tU.readBits(13);
-        tU.skipBits(11);
-        const dU = tU.readBits(2) + 1;
-        if (1 !== dU) throw new Error("ADTS frames with more than one AAC frame are not supported.");
-        let oU = null;
-        return 1 === aU ? UU.filePos -= 2 : oU = tU.readBits(16), {
-          objectType: gU,
-          samplingFrequencyIndex: pU,
-          channelConfiguration: nU,
-          frameLength: NU,
-          numberOfAacFrames: dU,
-          crcCheck: oU,
-          startPos: uU
+    var gs = sI(43244),
+      Ms = sI(43253);
+    const Os = II => {
+        const RI = II.filePos,
+          sI = lI(II, 9),
+          WI = new XI.e(sI);
+        if (4095 !== WI.readBits(12)) return null;
+        WI.skipBits(1);
+        if (0 !== WI.readBits(2)) return null;
+        const QI = WI.readBits(1),
+          TI = WI.readBits(2) + 1,
+          eI = WI.readBits(4);
+        if (15 === eI) return null;
+        WI.skipBits(1);
+        const gI = WI.readBits(3);
+        if (0 === gI) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        WI.skipBits(1), WI.skipBits(1), WI.skipBits(1), WI.skipBits(1);
+        const MI = WI.readBits(13);
+        WI.skipBits(11);
+        const OI = WI.readBits(2) + 1;
+        if (1 !== OI) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let AI = null;
+        return 1 === QI ? II.filePos -= 2 : AI = WI.readBits(16), {
+          objectType: TI,
+          samplingFrequencyIndex: eI,
+          channelConfiguration: gI,
+          frameLength: MI,
+          numberOfAacFrames: OI,
+          crcCheck: AI,
+          startPos: RI
         }
       },
-      AF = 57600,
-      oF = UU => {
-        const uU = {},
-          FU = UU.track;
-        return void 0 !== FU.metadata.name && (uU.name = FU.metadata.name), uU
+      ls = 57600,
+      As = II => {
+        const RI = {},
+          sI = II.track;
+        return void 0 !== sI.metadata.name && (RI.name = sI.metadata.name), RI
       },
-      WF = function(UU, uU) {
-        const FU = UU * uU;
-        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(FU) : FU
+      cs = function(II, RI) {
+        const sI = II * RI;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(sI) : sI
       },
-      KF = UU => {
-        if (0 === UU.samples.length) return 0;
-        let uU = 1 / 0,
-          FU = -1 / 0;
-        for (let tU = 0; tU < UU.samples.length; tU++) {
-          const aU = UU.samples[tU];
-          aU.timestamp < uU && (uU = aU.timestamp), aU.timestamp + aU.duration > FU && (FU = aU.timestamp + aU.duration)
+      zs = II => {
+        if (0 === II.samples.length) return 0;
+        let RI = 1 / 0,
+          sI = -1 / 0;
+        for (let WI = 0; WI < II.samples.length; WI++) {
+          const QI = II.samples[WI];
+          QI.timestamp < RI && (RI = QI.timestamp), QI.timestamp + QI.duration > sI && (sI = QI.timestamp + QI.duration)
         }
-        return uU === 1 / 0 ? 0 : FU - uU
+        return RI === 1 / 0 ? 0 : sI - RI
       };
-    class xF extends xU {
-      constructor(UU, uU) {
-        super(UU), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new NF.c, this.auxWriter = new nF.d(this.auxTarget, !1), this.auxBoxWriter = new CU(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, nU.Cc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = uU, this.formatOptions = {
-          ...uU._options
-        }, this.isQuickTime = uU instanceof IF, this.isCmaf = uU instanceof rF, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (uU instanceof rF ? 1 / 0 : 1), this.auxWriter.start()
+    class qs extends JI {
+      constructor(II, RI) {
+        super(II), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Ms.d, this.auxWriter = new gs.c(this.auxTarget, !1), this.auxBoxWriter = new kI(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, gI.Hc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = RI, this.formatOptions = {
+          ...RI._options
+        }, this.isQuickTime = RI instanceof Ds, this.isCmaf = RI instanceof Vs, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (RI instanceof Vs ? 1 / 0 : 1), this.auxWriter.start()
       }
       async start() {
-        const UU = await this.mutex.acquire();
-        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((UU => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : UU instanceof NF.c)), this.boxWriter = new CU(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof NF.c && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+        const II = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((II => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : II instanceof Ms.d)), this.boxWriter = new kI(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Ms.d && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
           if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
-          const UU = await this.output._getInitTarget(),
-            uU = new nF.d(UU, !0);
-          uU.start(), this.initWriter = uU, this.initBoxWriter = new CU(uU)
+          const II = await this.output._getInitTarget(),
+            RI = new gs.c(II, !0);
+          RI.start(), this.initWriter = RI, this.initBoxWriter = new kI(RI)
         }
-        const uU = this.output.tracks.some((UU => UU.isVideoTrack() && "avc" === UU.source._codec));
+        const RI = this.output.tracks.some((II => II.isVideoTrack() && "avc" === II.source._codec));
         {
-          const UU = this.initBoxWriter ?? this.boxWriter;
-          if ((0, nU.P)(UU), this.formatOptions.onFtyp && UU.writer.startTrackingWrites(), UU.writeBox((UU => {
-              const uU = 512;
-              return UU.isQuickTime ? IU("ftyp", [QU("qt  "), EU(uU), QU("qt  ")]) : UU.fragmented ? UU.cmaf ? IU("ftyp", [QU("iso5"), EU(uU), QU("iso5"), QU("iso6"), QU("mp41"), QU("cmfc"), QU("dash")]) : IU("ftyp", [QU("iso5"), EU(uU), QU("iso5"), QU("iso6"), QU("mp41")]) : IU("ftyp", [QU("isom"), EU(uU), QU("isom"), UU.holdsAvc ? QU("avc1") : [], QU("mp41")])
+          const II = this.initBoxWriter ?? this.boxWriter;
+          if ((0, gI.M)(II), this.formatOptions.onFtyp && II.writer.startTrackingWrites(), II.writeBox((II => {
+              const RI = 512;
+              return II.isQuickTime ? mI("ftyp", [FI("qt  "), KI(RI), FI("qt  ")]) : II.fragmented ? II.cmaf ? mI("ftyp", [FI("iso5"), KI(RI), FI("iso5"), FI("iso6"), FI("mp41"), FI("cmfc"), FI("dash")]) : mI("ftyp", [FI("iso5"), KI(RI), FI("iso5"), FI("iso6"), FI("mp41")]) : mI("ftyp", [FI("isom"), KI(RI), FI("isom"), II.holdsAvc ? FI("avc1") : [], FI("mp41")])
             })({
               isQuickTime: this.isQuickTime,
-              holdsAvc: uU,
+              holdsAvc: RI,
               fragmented: this.isFragmented,
               cmaf: this.isCmaf
             })), this.formatOptions.onFtyp) {
             const {
-              data: uU,
-              start: FU
-            } = UU.writer.stopTrackingWrites();
-            this.formatOptions.onFtyp(uU, FU)
+              data: RI,
+              start: sI
+            } = II.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(RI, sI)
           }
-          this.ftypSize = UU.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+          this.ftypSize = II.writer.getPos(), this.isCmaf && await this.initWriter.flush()
         }
         if ("in-memory" === this.fastStart);
         else if ("reserve" === this.fastStart) {
-          for (const FU of this.output.tracks)
-            if (void 0 === FU.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
-        } else this.isFragmented || ((0, nU.P)(this.writer), (0, nU.P)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = XU(!0), this.boxWriter.writeBox(this.mdat));
+          for (const sI of this.output.tracks)
+            if (void 0 === sI.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, gI.M)(this.writer), (0, gI.M)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = tI(!0), this.boxWriter.writeBox(this.mdat));
         await (this.writer?.flush());
-        for (const FU of this.output.tracks) FU.isVideoTrack() && FU.metadata.decoderConfig ? this.getVideoTrackData(FU, FU.metadata.primingPacket ?? null, {
-          decoderConfig: FU.metadata.decoderConfig
-        }) : FU.isAudioTrack() && FU.metadata.decoderConfig && this.getAudioTrackData(FU, FU.metadata.primingPacket ?? null, {
-          decoderConfig: FU.metadata.decoderConfig
+        for (const sI of this.output.tracks) sI.isVideoTrack() && sI.metadata.decoderConfig ? this.getVideoTrackData(sI, sI.metadata.primingPacket ?? null, {
+          decoderConfig: sI.metadata.decoderConfig
+        }) : sI.isAudioTrack() && sI.metadata.decoderConfig && this.getAudioTrackData(sI, sI.metadata.primingPacket ?? null, {
+          decoderConfig: sI.metadata.decoderConfig
         });
-        UU()
+        II()
       }
       allTracksAreKnown() {
-        for (const UU of this.output.tracks)
-          if (!UU.source._closed && !this.trackDatas.some((uU => uU.track === UU))) return !1;
+        for (const II of this.output.tracks)
+          if (!II.source._closed && !this.trackDatas.some((RI => RI.track === II))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const UU = this.trackDatas.map((UU => {
-          if ("video" === UU.type) return UU.info.decoderConfig.codec;
-          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
+        const II = this.trackDatas.map((II => {
+          if ("video" === II.type) return II.info.decoderConfig.codec;
+          if ("audio" === II.type) return II.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [UU.track.source._codec]
+          } [II.track.source._codec]
         }));
-        return (UU => {
-          let uU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isQuickTime ? "quicktime" : "mp4");
-          UU.codecStrings.length > 0 && (uU += `; codecs="${[...new Set(UU.codecStrings)].join(", ")}"`);
-          return uU
+        return (II => {
+          let RI = (II.hasVideo ? "video/" : II.hasAudio ? "audio/" : "application/") + (II.isQuickTime ? "quicktime" : "mp4");
+          II.codecStrings.length > 0 && (RI += `; codecs="${[...new Set(II.codecStrings)].join(", ")}"`);
+          return RI
         })({
           isQuickTime: this.isQuickTime,
-          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
-          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
-          codecStrings: UU
+          hasVideo: this.trackDatas.some((II => "video" === II.type)),
+          hasAudio: this.trackDatas.some((II => "audio" === II.type)),
+          codecStrings: II
         })
       }
-      getVideoTrackData(UU, uU, FU) {
-        const tU = this.trackDatas.find((uU => uU.track === UU));
-        if (tU) return tU;
-        (0, aU._)(FU, UU.source._codec), (0, nU.P)(FU), (0, nU.P)(FU.decoderConfig);
-        const gU = {
-          ...FU.decoderConfig
+      getVideoTrackData(II, RI, sI) {
+        const WI = this.trackDatas.find((RI => RI.track === II));
+        if (WI) return WI;
+        (0, QI.cb)(sI, II.source._codec), (0, gI.M)(sI), (0, gI.M)(sI.decoderConfig);
+        const TI = {
+          ...sI.decoderConfig
         };
-        (0, nU.P)(void 0 !== gU.codedWidth), (0, nU.P)(void 0 !== gU.codedHeight);
-        let pU = !1;
-        if ("avc" !== UU.source._codec || gU.description) {
-          if ("hevc" === UU.source._codec && !gU.description) {
-            if (!uU) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
-            const UU = (0, LU.N)(uU.data);
-            if (!UU) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
-            gU.description = (0, LU.lb)(UU), pU = !0
+        (0, gI.M)(void 0 !== TI.codedWidth), (0, gI.M)(void 0 !== TI.codedHeight);
+        let eI = !1;
+        if ("avc" !== II.source._codec || TI.description) {
+          if ("hevc" === II.source._codec && !TI.description) {
+            if (!RI) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const II = (0, qI.N)(RI.data);
+            if (!II) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            TI.description = (0, qI.sb)(II), eI = !0
           }
         } else {
-          if (!uU) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
-          const UU = (0, LU.G)(uU.data);
-          if (!UU) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
-          gU.description = (0, LU.kb)(UU), pU = !0
+          if (!RI) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const II = (0, qI.K)(RI.data);
+          if (!II) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          TI.description = (0, qI.ob)(II), eI = !0
         }
-        const NU = (0, nU.pb)(1 / (UU.metadata.frameRate ?? AF), 1e6).den,
-          dU = gU.displayAspectWidth,
-          AU = gU.displayAspectHeight,
-          oU = void 0 === dU || void 0 === AU ? {
+        const MI = (0, gI.ob)(1 / (II.metadata.frameRate ?? ls), 1e6).den,
+          OI = TI.displayAspectWidth,
+          lI = TI.displayAspectHeight,
+          AI = void 0 === OI || void 0 === lI ? {
             num: 1,
             den: 1
-          } : (0, nU.gd)({
-            num: dU * gU.codedHeight,
-            den: AU * gU.codedWidth
+          } : (0, gI.hd)({
+            num: OI * TI.codedHeight,
+            den: lI * TI.codedWidth
           }),
-          WU = "ap4h" === gU.codec || "ap4x" === gU.codec,
-          KU = {
+          cI = "ap4h" === TI.codec || "ap4x" === TI.codec,
+          zI = {
             muxer: this,
-            track: UU,
+            track: II,
             type: "video",
             info: {
-              width: gU.codedWidth,
-              height: gU.codedHeight,
-              pixelAspectRatio: oU,
-              decoderConfig: gU,
-              requiresAnnexBTransformation: pU,
-              hasAlphaChannel: WU
+              width: TI.codedWidth,
+              height: TI.codedHeight,
+              pixelAspectRatio: AI,
+              decoderConfig: TI,
+              requiresAnnexBTransformation: eI,
+              hasAlphaChannel: cI
             },
-            timescale: NU,
+            timescale: MI,
             samples: [],
             sampleQueue: [],
             timestampProcessingQueue: [],
@@ -4546,50 +4546,50 @@ export const modules = {
             currentChunk: null,
             compactlyCodedChunkTable: [],
             closed: !1,
-            avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
-            maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
+            avgBitrate: II.source._nominalBitrate ?? II.metadata.averageBitrate ?? 0,
+            maxBitrate: II.source._nominalBitrate ?? II.metadata.bitrate ?? 0
           };
-        return this.trackDatas.push(KU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), KU
+        return this.trackDatas.push(zI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), zI
       }
-      getAudioTrackData(UU, uU, FU) {
-        const gU = this.trackDatas.find((uU => uU.track === UU));
-        if (gU) return gU;
-        (0, aU.T)(FU, UU.source._codec), (0, nU.P)(FU), (0, nU.P)(FU.decoderConfig);
-        const pU = {
-          ...FU.decoderConfig
+      getAudioTrackData(II, RI, sI) {
+        const TI = this.trackDatas.find((RI => RI.track === II));
+        if (TI) return TI;
+        (0, QI.Z)(sI, II.source._codec), (0, gI.M)(sI), (0, gI.M)(sI.decoderConfig);
+        const eI = {
+          ...sI.decoderConfig
         };
-        let dU = !1;
-        if ("aac" === UU.source._codec && !pU.description) {
-          if (!uU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const UU = dF(NU.tempFromBytes(uU.data));
-          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const FU = tU.e[UU.samplingFrequencyIndex],
-            aU = tU.d[UU.channelConfiguration];
-          if (void 0 === FU || void 0 === aU) throw new Error("Invalid ADTS frame header.");
-          pU.description = (0, tU.h)({
-            objectType: UU.objectType,
-            outputSampleRate: FU,
-            outputNumberOfChannels: aU
-          }), dU = !0
+        let OI = !1;
+        if ("aac" === II.source._codec && !eI.description) {
+          if (!RI) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const II = Os(MI.tempFromBytes(RI.data));
+          if (!II) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const sI = WI.c[II.samplingFrequencyIndex],
+            QI = WI.b[II.channelConfiguration];
+          if (void 0 === sI || void 0 === QI) throw new Error("Invalid ADTS frame header.");
+          eI.description = (0, WI.d)({
+            objectType: II.objectType,
+            outputSampleRate: sI,
+            outputNumberOfChannels: QI
+          }), OI = !0
         }
-        if (!uU) {
-          if ("ac3" === UU.source._codec || "eac3" === UU.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
-          if ("dts" === UU.source._codec) throw new Error("DTS requires a priming packet.")
+        if (!RI) {
+          if ("ac3" === II.source._codec || "eac3" === II.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === II.source._codec) throw new Error("DTS requires a priming packet.")
         }
-        const AU = {
+        const lI = {
           muxer: this,
-          track: UU,
+          track: II,
           type: "audio",
           info: {
-            numberOfChannels: FU.decoderConfig.numberOfChannels,
-            sampleRate: FU.decoderConfig.sampleRate,
-            decoderConfig: pU,
-            requiresPcmTransformation: !this.isFragmented && aU.n.includes(UU.source._codec),
+            numberOfChannels: sI.decoderConfig.numberOfChannels,
+            sampleRate: sI.decoderConfig.sampleRate,
+            decoderConfig: eI,
+            requiresPcmTransformation: !this.isFragmented && QI.t.includes(II.source._codec),
             expectedNextPcmPacketTimestamp: null,
-            requiresAdtsStripping: dU,
-            primingPacket: uU
+            requiresAdtsStripping: OI,
+            primingPacket: RI
           },
-          timescale: pU.sampleRate,
+          timescale: eI.sampleRate,
           samples: [],
           sampleQueue: [],
           timestampProcessingQueue: [],
@@ -4602,21 +4602,21 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
-          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
+          avgBitrate: II.source._nominalBitrate ?? II.metadata.averageBitrate ?? 0,
+          maxBitrate: II.source._nominalBitrate ?? II.metadata.bitrate ?? 0
         };
-        return this.trackDatas.push(AU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), AU
+        return this.trackDatas.push(lI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), lI
       }
-      getSubtitleTrackData(UU, uU) {
-        const FU = this.trackDatas.find((uU => uU.track === UU));
-        if (FU) return FU;
-        (0, aU.W)(uU), (0, nU.P)(uU), (0, nU.P)(uU.config);
-        const tU = {
+      getSubtitleTrackData(II, RI) {
+        const sI = this.trackDatas.find((RI => RI.track === II));
+        if (sI) return sI;
+        (0, QI.ab)(RI), (0, gI.M)(RI), (0, gI.M)(RI.config);
+        const WI = {
           muxer: this,
-          track: UU,
+          track: II,
           type: "subtitle",
           info: {
-            config: uU.config
+            config: RI.config
           },
           timescale: 1e3,
           samples: [],
@@ -4631,618 +4631,618 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
-          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0,
+          avgBitrate: II.source._nominalBitrate ?? II.metadata.averageBitrate ?? 0,
+          maxBitrate: II.source._nominalBitrate ?? II.metadata.bitrate ?? 0,
           lastCueEndTimestamp: null,
           cueQueue: [],
           nextSourceId: 0,
           cueToSourceId: new WeakMap
         };
-        return this.trackDatas.push(tU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), tU
+        return this.trackDatas.push(WI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), WI
       }
-      async addEncodedVideoPacket(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addEncodedVideoPacket(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getVideoTrackData(UU, uU, FU);
-          let aU = uU.data;
-          if (tU.info.requiresAnnexBTransformation) {
-            const UU = [...(0, LU.T)(aU)].map((UU => aU.subarray(UU.offset, UU.offset + UU.length)));
-            if (0 === UU.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
-            aU = (0, LU.w)(UU, 4)
+          const WI = this.getVideoTrackData(II, RI, sI);
+          let QI = RI.data;
+          if (WI.info.requiresAnnexBTransformation) {
+            const II = [...(0, qI._)(QI)].map((II => QI.subarray(II.offset, II.offset + II.length)));
+            if (0 === II.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            QI = (0, qI.r)(II, 4)
           }
-          this.validateTimestamp(tU.track, uU.timestamp, "key" === uU.type);
-          const gU = this.createSampleForTrack(tU, aU, uU.timestamp, uU.duration, uU.type);
-          await this.registerSample(tU, gU)
+          this.validateTimestamp(WI.track, RI.timestamp, "key" === RI.type);
+          const TI = this.createSampleForTrack(WI, QI, RI.timestamp, RI.duration, RI.type);
+          await this.registerSample(WI, TI)
         } finally {
-          tU()
+          WI()
         }
       }
-      async addEncodedAudioPacket(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addEncodedAudioPacket(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getAudioTrackData(UU, uU, FU);
-          let gU = uU.data;
-          if (tU.info.requiresAdtsStripping) {
-            const UU = dF(NU.tempFromBytes(gU));
-            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
-            const uU = null === UU.crcCheck ? 7 : 9;
-            gU = gU.subarray(uU)
+          const WI = this.getAudioTrackData(II, RI, sI);
+          let TI = RI.data;
+          if (WI.info.requiresAdtsStripping) {
+            const II = Os(MI.tempFromBytes(TI));
+            if (!II) throw new Error("Expected ADTS frame, didn't get one.");
+            const RI = null === II.crcCheck ? 7 : 9;
+            TI = TI.subarray(RI)
           }
-          this.validateTimestamp(tU.track, uU.timestamp, "key" === uU.type);
-          let pU = uU.timestamp,
-            nU = uU.duration;
-          if (tU.info.requiresPcmTransformation) {
-            const UU = (0, aU.S)(tU.info.decoderConfig.codec).sampleSize * tU.info.numberOfChannels;
-            if (nU = gU.byteLength / UU / tU.info.sampleRate, null !== tU.info.expectedNextPcmPacketTimestamp) {
-              const UU = pU - tU.info.expectedNextPcmPacketTimestamp;
-              if (UU < .01) pU = tU.info.expectedNextPcmPacketTimestamp;
+          this.validateTimestamp(WI.track, RI.timestamp, "key" === RI.type);
+          let eI = RI.timestamp,
+            gI = RI.duration;
+          if (WI.info.requiresPcmTransformation) {
+            const II = (0, QI.V)(WI.info.decoderConfig.codec).sampleSize * WI.info.numberOfChannels;
+            if (gI = TI.byteLength / II / WI.info.sampleRate, null !== WI.info.expectedNextPcmPacketTimestamp) {
+              const II = eI - WI.info.expectedNextPcmPacketTimestamp;
+              if (II < .01) eI = WI.info.expectedNextPcmPacketTimestamp;
               else {
-                const uU = await this.padWithSilence(tU, tU.info.expectedNextPcmPacketTimestamp, UU);
-                pU = tU.info.expectedNextPcmPacketTimestamp + uU
+                const RI = await this.padWithSilence(WI, WI.info.expectedNextPcmPacketTimestamp, II);
+                eI = WI.info.expectedNextPcmPacketTimestamp + RI
               }
             }
-            tU.info.expectedNextPcmPacketTimestamp = pU + nU
+            WI.info.expectedNextPcmPacketTimestamp = eI + gI
           }
-          const dU = this.createSampleForTrack(tU, gU, pU, nU, uU.type);
-          await this.registerSample(tU, dU)
+          const OI = this.createSampleForTrack(WI, TI, eI, gI, RI.type);
+          await this.registerSample(WI, OI)
         } finally {
-          tU()
+          WI()
         }
       }
-      async padWithSilence(UU, uU, FU) {
-        const tU = WF(FU, UU.timescale);
-        if (FU = tU / UU.timescale, tU > 0) {
+      async padWithSilence(II, RI, sI) {
+        const WI = cs(sI, II.timescale);
+        if (sI = WI / II.timescale, WI > 0) {
           const {
-            sampleSize: gU,
-            silentValue: pU
-          } = (0, aU.S)(UU.info.decoderConfig.codec), nU = tU * UU.info.numberOfChannels, NU = new Uint8Array(gU * nU).fill(pU), dU = this.createSampleForTrack(UU, new Uint8Array(NU.buffer), uU, FU, "key");
-          await this.registerSample(UU, dU)
+            sampleSize: TI,
+            silentValue: eI
+          } = (0, QI.V)(II.info.decoderConfig.codec), gI = WI * II.info.numberOfChannels, MI = new Uint8Array(TI * gI).fill(eI), OI = this.createSampleForTrack(II, new Uint8Array(MI.buffer), RI, sI, "key");
+          await this.registerSample(II, OI)
         }
-        return FU
+        return sI
       }
-      async addSubtitleCue(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addSubtitleCue(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getSubtitleTrackData(UU, FU);
-          this.validateTimestamp(tU.track, uU.timestamp, !0), "webvtt" === UU.source._codec && (tU.cueQueue.push(uU), await this.processWebVTTCues(tU, uU.timestamp))
+          const WI = this.getSubtitleTrackData(II, sI);
+          this.validateTimestamp(WI.track, RI.timestamp, !0), "webvtt" === II.source._codec && (WI.cueQueue.push(RI), await this.processWebVTTCues(WI, RI.timestamp))
         } finally {
-          tU()
+          WI()
         }
       }
-      async processWebVTTCues(UU, uU) {
-        for (; UU.cueQueue.length > 0;) {
-          UU.lastCueEndTimestamp ??= Math.min(0, UU.cueQueue[0].timestamp);
-          const FU = new Set([]);
-          for (const dU of UU.cueQueue)(0, nU.P)(dU.timestamp <= uU), (0, nU.P)(UU.lastCueEndTimestamp <= dU.timestamp + dU.duration), FU.add(Math.max(dU.timestamp, UU.lastCueEndTimestamp)), FU.add(dU.timestamp + dU.duration);
-          const tU = [...FU].sort(((UU, uU) => UU - uU)),
-            aU = tU[0],
-            gU = tU[1] ?? aU;
-          if (uU < gU) break;
-          if (UU.lastCueEndTimestamp < aU) {
+      async processWebVTTCues(II, RI) {
+        for (; II.cueQueue.length > 0;) {
+          II.lastCueEndTimestamp ??= Math.min(0, II.cueQueue[0].timestamp);
+          const sI = new Set([]);
+          for (const OI of II.cueQueue)(0, gI.M)(OI.timestamp <= RI), (0, gI.M)(II.lastCueEndTimestamp <= OI.timestamp + OI.duration), sI.add(Math.max(OI.timestamp, II.lastCueEndTimestamp)), sI.add(OI.timestamp + OI.duration);
+          const WI = [...sI].sort(((II, RI) => II - RI)),
+            QI = WI[0],
+            TI = WI[1] ?? QI;
+          if (RI < TI) break;
+          if (II.lastCueEndTimestamp < QI) {
             this.auxWriter.seek(0);
-            const uU = Ru();
-            this.auxBoxWriter.writeBox(uU);
-            const FU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-              tU = this.createSampleForTrack(UU, FU, UU.lastCueEndTimestamp, aU - UU.lastCueEndTimestamp, "key");
-            await this.registerSample(UU, tU), UU.lastCueEndTimestamp = aU
+            const RI = fR();
+            this.auxBoxWriter.writeBox(RI);
+            const sI = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              WI = this.createSampleForTrack(II, sI, II.lastCueEndTimestamp, QI - II.lastCueEndTimestamp, "key");
+            await this.registerSample(II, WI), II.lastCueEndTimestamp = QI
           }
           this.auxWriter.seek(0);
-          for (let uU = 0; uU < UU.cueQueue.length; uU++) {
-            const FU = UU.cueQueue[uU];
-            if (FU.timestamp >= gU) break;
-            bU.e.lastIndex = 0;
-            const tU = bU.e.test(FU.text),
-              pU = FU.timestamp + FU.duration;
-            let nU = UU.cueToSourceId.get(FU);
-            if (void 0 === nU && gU < pU && (nU = UU.nextSourceId++, UU.cueToSourceId.set(FU, nU)), FU.notes) {
-              const UU = lu(FU.notes);
-              this.auxBoxWriter.writeBox(UU)
+          for (let RI = 0; RI < II.cueQueue.length; RI++) {
+            const sI = II.cueQueue[RI];
+            if (sI.timestamp >= TI) break;
+            wI.j.lastIndex = 0;
+            const WI = wI.j.test(sI.text),
+              eI = sI.timestamp + sI.duration;
+            let gI = II.cueToSourceId.get(sI);
+            if (void 0 === gI && TI < eI && (gI = II.nextSourceId++, II.cueToSourceId.set(sI, gI)), sI.notes) {
+              const II = UR(sI.notes);
+              this.auxBoxWriter.writeBox(II)
             }
-            const NU = fu(FU.text, tU ? aU : null, FU.identifier ?? null, FU.settings ?? null, nU ?? null);
-            this.auxBoxWriter.writeBox(NU), pU === gU && UU.cueQueue.splice(uU--, 1)
+            const MI = YR(sI.text, WI ? QI : null, sI.identifier ?? null, sI.settings ?? null, gI ?? null);
+            this.auxBoxWriter.writeBox(MI), eI === TI && II.cueQueue.splice(RI--, 1)
           }
-          const pU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-            NU = this.createSampleForTrack(UU, pU, aU, gU - aU, "key");
-          await this.registerSample(UU, NU), UU.lastCueEndTimestamp = gU
+          const eI = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            MI = this.createSampleForTrack(II, eI, QI, TI - QI, "key");
+          await this.registerSample(II, MI), II.lastCueEndTimestamp = TI
         }
       }
-      createSampleForTrack(UU, uU, FU, tU, aU) {
+      createSampleForTrack(II, RI, sI, WI, QI) {
         return {
-          timestamp: FU,
-          decodeTimestamp: FU,
-          duration: tU,
-          data: uU,
-          size: uU.byteLength,
-          type: aU,
-          timescaleUnitsToNextSample: WF(tU, UU.timescale)
+          timestamp: sI,
+          decodeTimestamp: sI,
+          duration: WI,
+          data: RI,
+          size: RI.byteLength,
+          type: QI,
+          timescaleUnitsToNextSample: cs(WI, II.timescale)
         }
       }
-      processTimestamps(UU, uU) {
-        if (0 === UU.timestampProcessingQueue.length) return;
-        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
-          (0, nU.P)(!this.isFragmented), UU.startTimestampOffset ??= UU.timestampProcessingQueue[0].timestamp;
-          let uU = 0;
-          for (let FU = 0; FU < UU.timestampProcessingQueue.length; FU++) {
-            const tU = UU.timestampProcessingQueue[FU];
-            uU += WF(tU.duration, UU.timescale)
+      processTimestamps(II, RI) {
+        if (0 === II.timestampProcessingQueue.length) return;
+        if ("audio" === II.type && II.info.requiresPcmTransformation) {
+          (0, gI.M)(!this.isFragmented), II.startTimestampOffset ??= II.timestampProcessingQueue[0].timestamp;
+          let RI = 0;
+          for (let sI = 0; sI < II.timestampProcessingQueue.length; sI++) {
+            const WI = II.timestampProcessingQueue[sI];
+            RI += cs(WI.duration, II.timescale)
           }
-          if (0 === UU.timeToSampleTable.length) UU.timeToSampleTable.push({
-            sampleCount: uU,
+          if (0 === II.timeToSampleTable.length) II.timeToSampleTable.push({
+            sampleCount: RI,
             sampleDelta: 1
           });
           else {
-            (0, nU.ic)(UU.timeToSampleTable).sampleCount += uU
+            (0, gI.pc)(II.timeToSampleTable).sampleCount += RI
           }
-          return void(UU.timestampProcessingQueue.length = 0)
+          return void(II.timestampProcessingQueue.length = 0)
         }
-        const FU = UU.timestampProcessingQueue.map((UU => UU.timestamp)).sort(((UU, uU) => UU - uU));
-        this.isFragmented ? UU.startTimestampOffset ??= Math.min(FU[0], 0) : UU.startTimestampOffset ??= FU[0];
-        for (let tU = 0; tU < UU.timestampProcessingQueue.length; tU++) {
-          const uU = UU.timestampProcessingQueue[tU];
-          uU.decodeTimestamp = FU[tU];
-          const aU = WF(uU.timestamp - uU.decodeTimestamp, UU.timescale),
-            gU = WF(uU.duration, UU.timescale);
-          if (null !== UU.lastTimescaleUnits) {
-            (0, nU.P)(UU.lastSample);
-            const FU = WF(uU.decodeTimestamp, UU.timescale, !1),
-              tU = Math.round(FU - UU.lastTimescaleUnits);
-            if ((0, nU.P)(tU >= 0), UU.lastTimescaleUnits += tU, UU.lastSample.timescaleUnitsToNextSample = tU, !this.isFragmented) {
-              let uU = (0, nU.ic)(UU.timeToSampleTable);
-              if ((0, nU.P)(uU), 1 === uU.sampleCount) {
-                uU.sampleDelta = tU;
-                const FU = UU.timeToSampleTable[UU.timeToSampleTable.length - 2];
-                FU && FU.sampleDelta === tU && (FU.sampleCount++, UU.timeToSampleTable.pop(), uU = FU)
-              } else uU.sampleDelta !== tU && (uU.sampleCount--, UU.timeToSampleTable.push(uU = {
+        const sI = II.timestampProcessingQueue.map((II => II.timestamp)).sort(((II, RI) => II - RI));
+        this.isFragmented ? II.startTimestampOffset ??= Math.min(sI[0], 0) : II.startTimestampOffset ??= sI[0];
+        for (let WI = 0; WI < II.timestampProcessingQueue.length; WI++) {
+          const RI = II.timestampProcessingQueue[WI];
+          RI.decodeTimestamp = sI[WI];
+          const QI = cs(RI.timestamp - RI.decodeTimestamp, II.timescale),
+            TI = cs(RI.duration, II.timescale);
+          if (null !== II.lastTimescaleUnits) {
+            (0, gI.M)(II.lastSample);
+            const sI = cs(RI.decodeTimestamp, II.timescale, !1),
+              WI = Math.round(sI - II.lastTimescaleUnits);
+            if ((0, gI.M)(WI >= 0), II.lastTimescaleUnits += WI, II.lastSample.timescaleUnitsToNextSample = WI, !this.isFragmented) {
+              let RI = (0, gI.pc)(II.timeToSampleTable);
+              if ((0, gI.M)(RI), 1 === RI.sampleCount) {
+                RI.sampleDelta = WI;
+                const sI = II.timeToSampleTable[II.timeToSampleTable.length - 2];
+                sI && sI.sampleDelta === WI && (sI.sampleCount++, II.timeToSampleTable.pop(), RI = sI)
+              } else RI.sampleDelta !== WI && (RI.sampleCount--, II.timeToSampleTable.push(RI = {
                 sampleCount: 1,
-                sampleDelta: tU
+                sampleDelta: WI
               }));
-              uU.sampleDelta === gU ? uU.sampleCount++ : UU.timeToSampleTable.push({
+              RI.sampleDelta === TI ? RI.sampleCount++ : II.timeToSampleTable.push({
                 sampleCount: 1,
-                sampleDelta: gU
+                sampleDelta: TI
               });
-              const FU = (0, nU.ic)(UU.compositionTimeOffsetTable);
-              (0, nU.P)(FU), FU.sampleCompositionTimeOffset === aU ? FU.sampleCount++ : UU.compositionTimeOffsetTable.push({
+              const sI = (0, gI.pc)(II.compositionTimeOffsetTable);
+              (0, gI.M)(sI), sI.sampleCompositionTimeOffset === QI ? sI.sampleCount++ : II.compositionTimeOffsetTable.push({
                 sampleCount: 1,
-                sampleCompositionTimeOffset: aU
+                sampleCompositionTimeOffset: QI
               })
             }
-          } else UU.lastTimescaleUnits = WF(uU.decodeTimestamp, UU.timescale, !1), this.isFragmented || (UU.timeToSampleTable.push({
+          } else II.lastTimescaleUnits = cs(RI.decodeTimestamp, II.timescale, !1), this.isFragmented || (II.timeToSampleTable.push({
             sampleCount: 1,
-            sampleDelta: gU
-          }), UU.compositionTimeOffsetTable.push({
+            sampleDelta: TI
+          }), II.compositionTimeOffsetTable.push({
             sampleCount: 1,
-            sampleCompositionTimeOffset: aU
+            sampleCompositionTimeOffset: QI
           }));
-          UU.lastSample = uU
+          II.lastSample = RI
         }
-        if (UU.timestampProcessingQueue.length = 0, (0, nU.P)(UU.lastSample), (0, nU.P)(null !== UU.lastTimescaleUnits), void 0 !== uU && 0 === UU.lastSample.timescaleUnitsToNextSample) {
-          (0, nU.P)("key" === uU.type);
-          const FU = WF(uU.timestamp, UU.timescale, !1),
-            tU = Math.round(FU - UU.lastTimescaleUnits);
-          UU.lastSample.timescaleUnitsToNextSample = tU
+        if (II.timestampProcessingQueue.length = 0, (0, gI.M)(II.lastSample), (0, gI.M)(null !== II.lastTimescaleUnits), void 0 !== RI && 0 === II.lastSample.timescaleUnitsToNextSample) {
+          (0, gI.M)("key" === RI.type);
+          const sI = cs(RI.timestamp, II.timescale, !1),
+            WI = Math.round(sI - II.lastTimescaleUnits);
+          II.lastSample.timescaleUnitsToNextSample = WI
         }
       }
-      async registerSample(UU, uU) {
-        "key" === uU.type && this.processTimestamps(UU, uU), UU.timestampProcessingQueue.push(uU), this.isFragmented ? (UU.sampleQueue.push(uU), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(UU, uU) : await this.addSampleToTrack(UU, uU)
+      async registerSample(II, RI) {
+        "key" === RI.type && this.processTimestamps(II, RI), II.timestampProcessingQueue.push(RI), this.isFragmented ? (II.sampleQueue.push(RI), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(II, RI) : await this.addSampleToTrack(II, RI)
       }
-      async addSampleToTrack(UU, uU) {
-        if (!this.isFragmented && (UU.samples.push(uU), "reserve" === this.fastStart)) {
-          const uU = UU.track.metadata.maximumPacketCount;
-          if ((0, nU.P)(void 0 !== uU), UU.samples.length > uU) throw new Error(`Track #${UU.track.id} has already reached the maximum packet count (${uU}). Either add less packets or increase the maximum packet count.`)
+      async addSampleToTrack(II, RI) {
+        if (!this.isFragmented && (II.samples.push(RI), "reserve" === this.fastStart)) {
+          const RI = II.track.metadata.maximumPacketCount;
+          if ((0, gI.M)(void 0 !== RI), II.samples.length > RI) throw new Error(`Track #${II.track.id} has already reached the maximum packet count (${RI}). Either add less packets or increase the maximum packet count.`)
         }
-        let FU = !1;
-        if (UU.currentChunk) {
-          UU.currentChunk.startTimestamp = Math.min(UU.currentChunk.startTimestamp, uU.timestamp);
-          const tU = uU.timestamp - UU.currentChunk.startTimestamp;
+        let sI = !1;
+        if (II.currentChunk) {
+          II.currentChunk.startTimestamp = Math.min(II.currentChunk.startTimestamp, RI.timestamp);
+          const WI = RI.timestamp - II.currentChunk.startTimestamp;
           if (this.isFragmented) {
-            const aU = this.trackDatas.every((FU => {
-              if (UU === FU) return "key" === uU.type;
-              const tU = FU.sampleQueue[0];
-              return tU ? "key" === tU.type : FU.closed
+            const QI = this.trackDatas.every((sI => {
+              if (II === sI) return "key" === RI.type;
+              const WI = sI.sampleQueue[0];
+              return WI ? "key" === WI.type : sI.closed
             }));
-            tU >= this.minimumFragmentDuration && aU && uU.timestamp > this.maxWrittenTimestamp && (FU = !0, await this.finalizeFragment())
-          } else FU = tU >= .5
-        } else FU = !0;
-        FU && (UU.currentChunk && await this.finalizeCurrentChunk(UU), UU.currentChunk = {
-          startTimestamp: uU.timestamp,
+            WI >= this.minimumFragmentDuration && QI && RI.timestamp > this.maxWrittenTimestamp && (sI = !0, await this.finalizeFragment())
+          } else sI = WI >= .5
+        } else sI = !0;
+        sI && (II.currentChunk && await this.finalizeCurrentChunk(II), II.currentChunk = {
+          startTimestamp: RI.timestamp,
           samples: [],
           offset: null,
           moofOffset: null,
           trafIndex: null
-        }), (0, nU.P)(UU.currentChunk), UU.currentChunk.samples.push(uU), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, uU.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, uU.timestamp + uU.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, uU.timestamp))
+        }), (0, gI.M)(II.currentChunk), II.currentChunk.samples.push(RI), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, RI.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, RI.timestamp + RI.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, RI.timestamp))
       }
-      async finalizeCurrentChunk(UU) {
-        if ((0, nU.P)(!this.isFragmented), (0, nU.P)(this.writer), !UU.currentChunk) return;
-        UU.finalizedChunks.push(UU.currentChunk), this.finalizedChunks.push(UU.currentChunk);
-        let uU = UU.currentChunk.samples.length;
-        if ("audio" === UU.type && UU.info.requiresPcmTransformation && (uU = UU.currentChunk.samples.reduce(((uU, FU) => uU + WF(FU.duration, UU.timescale)), 0)), 0 !== UU.compactlyCodedChunkTable.length && (0, nU.ic)(UU.compactlyCodedChunkTable).samplesPerChunk === uU || UU.compactlyCodedChunkTable.push({
-            firstChunk: UU.finalizedChunks.length,
-            samplesPerChunk: uU
+      async finalizeCurrentChunk(II) {
+        if ((0, gI.M)(!this.isFragmented), (0, gI.M)(this.writer), !II.currentChunk) return;
+        II.finalizedChunks.push(II.currentChunk), this.finalizedChunks.push(II.currentChunk);
+        let RI = II.currentChunk.samples.length;
+        if ("audio" === II.type && II.info.requiresPcmTransformation && (RI = II.currentChunk.samples.reduce(((RI, sI) => RI + cs(sI.duration, II.timescale)), 0)), 0 !== II.compactlyCodedChunkTable.length && (0, gI.pc)(II.compactlyCodedChunkTable).samplesPerChunk === RI || II.compactlyCodedChunkTable.push({
+            firstChunk: II.finalizedChunks.length,
+            samplesPerChunk: RI
           }), "in-memory" !== this.fastStart) {
-          UU.currentChunk.offset = this.writer.getPos();
-          for (const uU of UU.currentChunk.samples)(0, nU.P)(uU.data), this.writer.write(uU.data), uU.data = null;
+          II.currentChunk.offset = this.writer.getPos();
+          for (const RI of II.currentChunk.samples)(0, gI.M)(RI.data), this.writer.write(RI.data), RI.data = null;
           await this.writer.flush()
-        } else UU.currentChunk.offset = 0
+        } else II.currentChunk.offset = 0
       }
       async interleaveSamples() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ((0, nU.P)(this.isFragmented), UU || this.allTracksAreKnown()) UU: for (;;) {
-          let uU = null,
-            FU = 1 / 0;
-          for (const aU of this.trackDatas) {
-            if (!UU && 0 === aU.sampleQueue.length && !aU.closed) break UU;
-            aU.sampleQueue.length > 0 && aU.sampleQueue[0].timestamp < FU && (uU = aU, FU = aU.sampleQueue[0].timestamp)
+        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, gI.M)(this.isFragmented), II || this.allTracksAreKnown()) II: for (;;) {
+          let RI = null,
+            sI = 1 / 0;
+          for (const QI of this.trackDatas) {
+            if (!II && 0 === QI.sampleQueue.length && !QI.closed) break II;
+            QI.sampleQueue.length > 0 && QI.sampleQueue[0].timestamp < sI && (RI = QI, sI = QI.sampleQueue[0].timestamp)
           }
-          if (!uU) break;
-          const tU = uU.sampleQueue.shift();
-          await this.addSampleToTrack(uU, tU)
+          if (!RI) break;
+          const WI = RI.sampleQueue.shift();
+          await this.addSampleToTrack(RI, WI)
         }
       }
       async finalizeFragment() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
-        if ((0, nU.P)(this.isFragmented), !this.wroteFragmentedHeader) {
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, gI.M)(this.isFragmented), !this.wroteFragmentedHeader) {
           this.wroteFragmentedHeader = !0;
-          const UU = this.initBoxWriter ?? this.boxWriter;
-          (0, nU.P)(UU), this.formatOptions.onMoov && UU.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
-          const uU = RU(this);
-          if (UU.writeBox(uU), this.formatOptions.onMoov) {
+          const II = this.initBoxWriter ?? this.boxWriter;
+          (0, gI.M)(II), this.formatOptions.onMoov && II.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const RI = fI(this);
+          if (II.writeBox(RI), this.formatOptions.onMoov) {
             const {
-              data: uU,
-              start: FU
-            } = UU.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(uU, FU)
+              data: RI,
+              start: sI
+            } = II.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(RI, sI)
           }
           if (this.isCmaf) {
-            (0, nU.P)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new CU(this.writer);
-            const UU = this.boxWriter.measureBox(BU()),
-              uU = this.boxWriter.measureBox(MU(this, 0));
-            this.segmentHeaderSize = UU + uU, this.writer.seek(this.segmentHeaderSize)
+            (0, gI.M)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new kI(this.writer);
+            const II = this.boxWriter.measureBox(DI()),
+              RI = this.boxWriter.measureBox(BI(this, 0));
+            this.segmentHeaderSize = II + RI, this.writer.seek(this.segmentHeaderSize)
           }
-        }(0, nU.P)(this.writer), (0, nU.P)(this.boxWriter);
-        const uU = this.trackDatas.filter((UU => UU.currentChunk));
-        if (0 === uU.length) return void(UU && await this.writer.flush());
-        const FU = this.nextFragmentNumber++,
-          tU = Zu(FU, uU),
-          aU = this.writer.getPos(),
-          gU = aU + this.boxWriter.measureBox(tU);
-        let pU = gU + 8,
-          NU = 1 / 0;
-        for (let KU = 0; KU < uU.length; KU++) {
-          const UU = uU[KU];
-          (0, nU.P)(UU.currentChunk), (0, nU.P)(null !== UU.startTimestampOffset), UU.currentChunk.offset = pU, UU.currentChunk.moofOffset = aU, UU.currentChunk.trafIndex = KU, UU.currentChunk.startTimestamp -= UU.startTimestampOffset;
-          for (const uU of UU.currentChunk.samples) pU += uU.size, uU.timestamp -= UU.startTimestampOffset, uU.decodeTimestamp -= UU.startTimestampOffset;
-          NU = Math.min(NU, UU.currentChunk.startTimestamp)
+        }(0, gI.M)(this.writer), (0, gI.M)(this.boxWriter);
+        const RI = this.trackDatas.filter((II => II.currentChunk));
+        if (0 === RI.length) return void(II && await this.writer.flush());
+        const sI = this.nextFragmentNumber++,
+          WI = LR(sI, RI),
+          QI = this.writer.getPos(),
+          TI = QI + this.boxWriter.measureBox(WI);
+        let eI = TI + 8,
+          MI = 1 / 0;
+        for (let zI = 0; zI < RI.length; zI++) {
+          const II = RI[zI];
+          (0, gI.M)(II.currentChunk), (0, gI.M)(null !== II.startTimestampOffset), II.currentChunk.offset = eI, II.currentChunk.moofOffset = QI, II.currentChunk.trafIndex = zI, II.currentChunk.startTimestamp -= II.startTimestampOffset;
+          for (const RI of II.currentChunk.samples) eI += RI.size, RI.timestamp -= II.startTimestampOffset, RI.decodeTimestamp -= II.startTimestampOffset;
+          MI = Math.min(MI, II.currentChunk.startTimestamp)
         }
-        const dU = pU - gU,
-          AU = dU >= 2 ** 32;
-        if (AU)
-          for (const nU of uU) nU.currentChunk.offset += 8;
+        const OI = eI - TI,
+          lI = OI >= 2 ** 32;
+        if (lI)
+          for (const gI of RI) gI.currentChunk.offset += 8;
         this.formatOptions.onMoof && this.writer.startTrackingWrites();
-        const oU = Zu(FU, uU);
-        if (this.boxWriter.writeBox(oU), this.formatOptions.onMoof) {
+        const AI = LR(sI, RI);
+        if (this.boxWriter.writeBox(AI), this.formatOptions.onMoof) {
           const {
-            data: UU,
-            start: uU
+            data: II,
+            start: RI
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMoof(UU, uU, NU)
-        }(0, nU.P)(this.writer.getPos() === gU), this.formatOptions.onMdat && this.writer.startTrackingWrites();
-        const WU = XU(AU);
-        WU.size = dU, this.boxWriter.writeBox(WU), this.writer.seek(gU + (AU ? 16 : 8));
-        for (const nU of uU)
-          for (const UU of nU.currentChunk.samples) this.writer.write(UU.data), UU.data = null;
+          this.formatOptions.onMoof(II, RI, MI)
+        }(0, gI.M)(this.writer.getPos() === TI), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const cI = tI(lI);
+        cI.size = OI, this.boxWriter.writeBox(cI), this.writer.seek(TI + (lI ? 16 : 8));
+        for (const gI of RI)
+          for (const II of gI.currentChunk.samples) this.writer.write(II.data), II.data = null;
         if (this.formatOptions.onMdat) {
           const {
-            data: UU,
-            start: uU
+            data: II,
+            start: RI
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMdat(UU, uU)
+          this.formatOptions.onMdat(II, RI)
         }
-        for (const nU of uU) nU.finalizedChunks.push(nU.currentChunk), this.finalizedChunks.push(nU.currentChunk), nU.currentChunk = null;
-        UU && await this.writer.flush()
+        for (const gI of RI) gI.finalizedChunks.push(gI.currentChunk), this.finalizedChunks.push(gI.currentChunk), gI.currentChunk = null;
+        II && await this.writer.flush()
       }
-      async registerSampleFastStartReserve(UU, uU) {
-        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(UU, uU)) : UU.sampleQueue.push(uU)
+      async registerSampleFastStartReserve(II, RI) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(II, RI)) : II.sampleQueue.push(RI)
       }
       async createFastStartReserveMdat() {
-        (0, nU.P)(this.writer), (0, nU.P)(this.boxWriter), this.ensureOneEnabledTrack();
-        const UU = RU(this),
-          uU = this.boxWriter.measureBox(UU) + this.computeSampleTableSizeUpperBound() + 4096;
-        (0, nU.P)(null !== this.ftypSize), this.writer.seek(this.ftypSize + uU), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = XU(!0), this.boxWriter.writeBox(this.mdat);
-        for (const FU of this.trackDatas) {
-          for (const UU of FU.sampleQueue) await this.addSampleToTrack(FU, UU);
-          FU.sampleQueue.length = 0
+        (0, gI.M)(this.writer), (0, gI.M)(this.boxWriter), this.ensureOneEnabledTrack();
+        const II = fI(this),
+          RI = this.boxWriter.measureBox(II) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, gI.M)(null !== this.ftypSize), this.writer.seek(this.ftypSize + RI), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = tI(!0), this.boxWriter.writeBox(this.mdat);
+        for (const sI of this.trackDatas) {
+          for (const II of sI.sampleQueue) await this.addSampleToTrack(sI, II);
+          sI.sampleQueue.length = 0
         }
       }
       computeSampleTableSizeUpperBound() {
-        (0, nU.P)("reserve" === this.fastStart);
-        let UU = 0;
-        for (const uU of this.trackDatas) {
-          const FU = uU.track.metadata.maximumPacketCount;
-          (0, nU.P)(void 0 !== FU), UU += 8 * Math.ceil(2 / 3 * FU), UU += 4 * FU, UU += 8 * Math.ceil(2 / 3 * FU), UU += 12 * Math.ceil(2 / 3 * FU), UU += 4 * FU, UU += 8 * FU
+        (0, gI.M)("reserve" === this.fastStart);
+        let II = 0;
+        for (const RI of this.trackDatas) {
+          const sI = RI.track.metadata.maximumPacketCount;
+          (0, gI.M)(void 0 !== sI), II += 8 * Math.ceil(2 / 3 * sI), II += 4 * sI, II += 8 * Math.ceil(2 / 3 * sI), II += 12 * Math.ceil(2 / 3 * sI), II += 4 * sI, II += 8 * sI
         }
-        return UU
+        return II
       }
-      async onTrackClose(UU) {
-        const uU = await this.mutex.acquire(),
-          FU = this.trackDatas.find((uU => uU.track === UU));
-        FU && (FU.closed = !0, "subtitle" === FU.type && "webvtt" === UU.source._codec && await this.processWebVTTCues(FU, 1 / 0), this.processTimestamps(FU)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), uU()
+      async onTrackClose(II) {
+        const RI = await this.mutex.acquire(),
+          sI = this.trackDatas.find((RI => RI.track === II));
+        sI && (sI.closed = !0, "subtitle" === sI.type && "webvtt" === II.source._codec && await this.processWebVTTCues(sI, 1 / 0), this.processTimestamps(sI)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), RI()
       }
       ensureOneEnabledTrack() {
-        for (const UU of ["video", "audio", "subtitle"]) {
-          const uU = this.trackDatas.filter((uU => uU.type === UU));
-          if (0 === uU.length) continue;
-          if (!uU.some((UU => !1 !== UU.track.metadata.disposition?.default))) {
-            const UU = uU[0];
-            UU.track.metadata.disposition = {
-              ...UU.track.metadata.disposition,
+        for (const II of ["video", "audio", "subtitle"]) {
+          const RI = this.trackDatas.filter((RI => RI.type === II));
+          if (0 === RI.length) continue;
+          if (!RI.some((II => !1 !== II.track.metadata.disposition?.default))) {
+            const II = RI[0];
+            II.track.metadata.disposition = {
+              ...II.track.metadata.disposition,
               default: !0
             }
           }
         }
       }
       async forceFragmentFinalization() {
-        (0, nU.P)(this.isFragmented);
-        const UU = await this.mutex.acquire();
+        (0, gI.M)(this.isFragmented);
+        const II = await this.mutex.acquire();
         try {
-          for (const UU of this.trackDatas) "subtitle" === UU.type && "webvtt" === UU.track.source._codec && await this.processWebVTTCues(UU, 1 / 0), this.processTimestamps(UU);
+          for (const II of this.trackDatas) "subtitle" === II.type && "webvtt" === II.track.source._codec && await this.processWebVTTCues(II, 1 / 0), this.processTimestamps(II);
           await this.interleaveSamples(!0), await this.finalizeFragment()
         } finally {
-          UU()
+          II()
         }
       }
       async finalize() {
-        const UU = await this.mutex.acquire();
+        const II = await this.mutex.acquire();
         this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
-        for (const FU of this.trackDatas) FU.closed = !0, "subtitle" === FU.type && "webvtt" === FU.track.source._codec && await this.processWebVTTCues(FU, 1 / 0), this.processTimestamps(FU);
+        for (const sI of this.trackDatas) sI.closed = !0, "subtitle" === sI.type && "webvtt" === sI.track.source._codec && await this.processWebVTTCues(sI, 1 / 0), this.processTimestamps(sI);
         if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
         else
-          for (const FU of this.trackDatas) {
-            await this.finalizeCurrentChunk(FU);
-            const UU = KF(FU);
-            if (UU > 0) {
-              let uU = 0;
-              for (const UU of FU.samples) uU += UU.size;
-              FU.avgBitrate = Math.round(8 * uU / UU)
-            } else FU.avgBitrate = 0;
-            let uU = 0,
-              tU = 0,
-              aU = 0;
-            for (let gU = 0; gU < FU.samples.length; gU++) {
-              const UU = FU.samples[gU];
-              for (tU += UU.size; UU.decodeTimestamp - FU.samples[uU].decodeTimestamp >= 1;) tU -= FU.samples[uU].size, uU++;
-              aU = Math.max(aU, tU)
+          for (const sI of this.trackDatas) {
+            await this.finalizeCurrentChunk(sI);
+            const II = zs(sI);
+            if (II > 0) {
+              let RI = 0;
+              for (const II of sI.samples) RI += II.size;
+              sI.avgBitrate = Math.round(8 * RI / II)
+            } else sI.avgBitrate = 0;
+            let RI = 0,
+              WI = 0,
+              QI = 0;
+            for (let TI = 0; TI < sI.samples.length; TI++) {
+              const II = sI.samples[TI];
+              for (WI += II.size; II.decodeTimestamp - sI.samples[RI].decodeTimestamp >= 1;) WI -= sI.samples[RI].size, RI++;
+              QI = Math.max(QI, WI)
             }
-            if (FU.maxBitrate = 8 * aU, null !== FU.startTimestampOffset)
-              for (let gU = 0; gU < FU.samples.length; gU++) {
-                const UU = FU.samples[gU];
-                UU.timestamp -= FU.startTimestampOffset, UU.decodeTimestamp -= FU.startTimestampOffset
+            if (sI.maxBitrate = 8 * QI, null !== sI.startTimestampOffset)
+              for (let TI = 0; TI < sI.samples.length; TI++) {
+                const II = sI.samples[TI];
+                II.timestamp -= sI.startTimestampOffset, II.decodeTimestamp -= sI.startTimestampOffset
               }
           }
-        if ((0, nU.P)(this.writer), (0, nU.P)(this.boxWriter), "in-memory" === this.fastStart) {
-          let UU;
-          this.mdat = XU(!1);
-          for (let FU = 0; FU < 2; FU++) {
-            const uU = RU(this),
-              FU = this.boxWriter.measureBox(uU);
-            UU = this.boxWriter.measureBox(this.mdat);
-            let tU = this.writer.getPos() + FU + UU;
-            for (const aU of this.finalizedChunks) {
-              aU.offset = tU;
+        if ((0, gI.M)(this.writer), (0, gI.M)(this.boxWriter), "in-memory" === this.fastStart) {
+          let II;
+          this.mdat = tI(!1);
+          for (let sI = 0; sI < 2; sI++) {
+            const RI = fI(this),
+              sI = this.boxWriter.measureBox(RI);
+            II = this.boxWriter.measureBox(this.mdat);
+            let WI = this.writer.getPos() + sI + II;
+            for (const QI of this.finalizedChunks) {
+              QI.offset = WI;
               for (const {
-                  data: uU
+                  data: RI
                 }
-                of aU.samples)(0, nU.P)(uU), tU += uU.byteLength, UU += uU.byteLength
+                of QI.samples)(0, gI.M)(RI), WI += RI.byteLength, II += RI.byteLength
             }
-            if (tU < 2 ** 32) break;
-            UU >= 2 ** 32 && (this.mdat.largeSize = !0)
+            if (WI < 2 ** 32) break;
+            II >= 2 ** 32 && (this.mdat.largeSize = !0)
           }
           this.formatOptions.onMoov && this.writer.startTrackingWrites();
-          const uU = RU(this);
-          if (this.boxWriter.writeBox(uU), this.formatOptions.onMoov) {
+          const RI = fI(this);
+          if (this.boxWriter.writeBox(RI), this.formatOptions.onMoov) {
             const {
-              data: UU,
-              start: uU
+              data: II,
+              start: RI
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(UU, uU)
+            this.formatOptions.onMoov(II, RI)
           }
-          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = UU, this.boxWriter.writeBox(this.mdat);
-          for (const FU of this.finalizedChunks)
-            for (const UU of FU.samples)(0, nU.P)(UU.data), this.writer.write(UU.data), UU.data = null;
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = II, this.boxWriter.writeBox(this.mdat);
+          for (const sI of this.finalizedChunks)
+            for (const II of sI.samples)(0, gI.M)(II.data), this.writer.write(II.data), II.data = null;
           if (this.formatOptions.onMdat) {
             const {
-              data: UU,
-              start: uU
+              data: II,
+              start: RI
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(UU, uU)
+            this.formatOptions.onMdat(II, RI)
           }
         } else if (this.isFragmented)
           if (this.isCmaf) {
-            const UU = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
-            this.writer.seek(0), this.boxWriter.writeBox(BU()), this.boxWriter.writeBox(MU(this, UU))
+            const II = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(DI()), this.boxWriter.writeBox(BI(this, II))
           } else {
-            const UU = this.writer.getPos(),
-              FU = (uU = this.trackDatas, IU("mfra", void 0, [...uU.map(Mu), Xu()]));
-            this.boxWriter.writeBox(FU);
-            const tU = this.writer.getPos() - UU;
-            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(tU)
+            const II = this.writer.getPos(),
+              sI = (RI = this.trackDatas, mI("mfra", void 0, [...RI.map(BR), tR()]));
+            this.boxWriter.writeBox(sI);
+            const WI = this.writer.getPos() - II;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(WI)
           }
         else {
-          (0, nU.P)(this.mdat);
-          const UU = this.boxWriter.offsets.get(this.mdat);
-          (0, nU.P)(void 0 !== UU);
-          const uU = this.writer.getPos() - UU;
-          if (this.mdat.size = uU, this.mdat.largeSize = uU >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+          (0, gI.M)(this.mdat);
+          const II = this.boxWriter.offsets.get(this.mdat);
+          (0, gI.M)(void 0 !== II);
+          const RI = this.writer.getPos() - II;
+          if (this.mdat.size = RI, this.mdat.largeSize = RI >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
             const {
-              data: UU,
-              start: uU
+              data: II,
+              start: RI
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(UU, uU)
+            this.formatOptions.onMdat(II, RI)
           }
-          const FU = RU(this);
+          const sI = fI(this);
           if ("reserve" === this.fastStart) {
-            (0, nU.P)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(FU);
-            const UU = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            (0, gI.M)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(sI);
+            const II = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
             this.boxWriter.writeBox({
               type: "free",
-              size: UU
+              size: II
             })
-          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(FU);
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(sI);
           if (this.formatOptions.onMoov) {
             const {
-              data: UU,
-              start: uU
+              data: II,
+              start: RI
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(UU, uU)
+            this.formatOptions.onMoov(II, RI)
           }
         }
-        var uU;
-        UU()
+        var RI;
+        II()
       }
     }
-    class LF {
-      constructor(UU) {
-        this.value = UU
+    class Xs {
+      constructor(II) {
+        this.value = II
       }
     }
-    class eF {
-      constructor(UU) {
-        this.value = UU
+    class ws {
+      constructor(II) {
+        this.value = II
       }
     }
-    class bF {
-      constructor(UU) {
-        this.value = UU
+    class Es {
+      constructor(II) {
+        this.value = II
       }
     }
-    class qF {
-      constructor(UU) {
-        this.value = UU
+    class ks {
+      constructor(II) {
+        this.value = II
       }
     }
-    var CF;
-    ! function(UU) {
-      UU[UU.EBML = 440786851] = "EBML", UU[UU.EBMLVersion = 17030] = "EBMLVersion", UU[UU.EBMLReadVersion = 17143] = "EBMLReadVersion", UU[UU.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", UU[UU.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", UU[UU.DocType = 17026] = "DocType", UU[UU.DocTypeVersion = 17031] = "DocTypeVersion", UU[UU.DocTypeReadVersion = 17029] = "DocTypeReadVersion", UU[UU.Void = 236] = "Void", UU[UU.Segment = 408125543] = "Segment", UU[UU.SeekHead = 290298740] = "SeekHead", UU[UU.Seek = 19899] = "Seek", UU[UU.SeekID = 21419] = "SeekID", UU[UU.SeekPosition = 21420] = "SeekPosition", UU[UU.Duration = 17545] = "Duration", UU[UU.Info = 357149030] = "Info", UU[UU.TimestampScale = 2807729] = "TimestampScale", UU[UU.MuxingApp = 19840] = "MuxingApp", UU[UU.WritingApp = 22337] = "WritingApp", UU[UU.Tracks = 374648427] = "Tracks", UU[UU.TrackEntry = 174] = "TrackEntry", UU[UU.TrackNumber = 215] = "TrackNumber", UU[UU.TrackUID = 29637] = "TrackUID", UU[UU.TrackType = 131] = "TrackType", UU[UU.FlagEnabled = 185] = "FlagEnabled", UU[UU.FlagDefault = 136] = "FlagDefault", UU[UU.FlagForced = 21930] = "FlagForced", UU[UU.FlagOriginal = 21934] = "FlagOriginal", UU[UU.FlagHearingImpaired = 21931] = "FlagHearingImpaired", UU[UU.FlagVisualImpaired = 21932] = "FlagVisualImpaired", UU[UU.FlagCommentary = 21935] = "FlagCommentary", UU[UU.FlagLacing = 156] = "FlagLacing", UU[UU.Name = 21358] = "Name", UU[UU.Language = 2274716] = "Language", UU[UU.LanguageBCP47 = 2274717] = "LanguageBCP47", UU[UU.CodecID = 134] = "CodecID", UU[UU.CodecPrivate = 25506] = "CodecPrivate", UU[UU.CodecDelay = 22186] = "CodecDelay", UU[UU.SeekPreRoll = 22203] = "SeekPreRoll", UU[UU.DefaultDuration = 2352003] = "DefaultDuration", UU[UU.Video = 224] = "Video", UU[UU.PixelWidth = 176] = "PixelWidth", UU[UU.PixelHeight = 186] = "PixelHeight", UU[UU.DisplayWidth = 21680] = "DisplayWidth", UU[UU.DisplayHeight = 21690] = "DisplayHeight", UU[UU.DisplayUnit = 21682] = "DisplayUnit", UU[UU.AlphaMode = 21440] = "AlphaMode", UU[UU.Audio = 225] = "Audio", UU[UU.SamplingFrequency = 181] = "SamplingFrequency", UU[UU.Channels = 159] = "Channels", UU[UU.BitDepth = 25188] = "BitDepth", UU[UU.SimpleBlock = 163] = "SimpleBlock", UU[UU.BlockGroup = 160] = "BlockGroup", UU[UU.Block = 161] = "Block", UU[UU.BlockAdditions = 30113] = "BlockAdditions", UU[UU.BlockMore = 166] = "BlockMore", UU[UU.BlockAdditional = 165] = "BlockAdditional", UU[UU.BlockAddID = 238] = "BlockAddID", UU[UU.BlockDuration = 155] = "BlockDuration", UU[UU.ReferenceBlock = 251] = "ReferenceBlock", UU[UU.Cluster = 524531317] = "Cluster", UU[UU.Timestamp = 231] = "Timestamp", UU[UU.Cues = 475249515] = "Cues", UU[UU.CuePoint = 187] = "CuePoint", UU[UU.CueTime = 179] = "CueTime", UU[UU.CueTrackPositions = 183] = "CueTrackPositions", UU[UU.CueTrack = 247] = "CueTrack", UU[UU.CueClusterPosition = 241] = "CueClusterPosition", UU[UU.Colour = 21936] = "Colour", UU[UU.MatrixCoefficients = 21937] = "MatrixCoefficients", UU[UU.TransferCharacteristics = 21946] = "TransferCharacteristics", UU[UU.Primaries = 21947] = "Primaries", UU[UU.Range = 21945] = "Range", UU[UU.Projection = 30320] = "Projection", UU[UU.ProjectionType = 30321] = "ProjectionType", UU[UU.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", UU[UU.ProjectionPosePitch = 30324] = "ProjectionPosePitch", UU[UU.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", UU[UU.Attachments = 423732329] = "Attachments", UU[UU.AttachedFile = 24999] = "AttachedFile", UU[UU.FileDescription = 18046] = "FileDescription", UU[UU.FileName = 18030] = "FileName", UU[UU.FileMediaType = 18016] = "FileMediaType", UU[UU.FileData = 18012] = "FileData", UU[UU.FileUID = 18094] = "FileUID", UU[UU.Chapters = 272869232] = "Chapters", UU[UU.Tags = 307544935] = "Tags", UU[UU.Tag = 29555] = "Tag", UU[UU.Targets = 25536] = "Targets", UU[UU.TargetTypeValue = 26826] = "TargetTypeValue", UU[UU.TargetType = 25546] = "TargetType", UU[UU.TagTrackUID = 25541] = "TagTrackUID", UU[UU.TagEditionUID = 25545] = "TagEditionUID", UU[UU.TagChapterUID = 25540] = "TagChapterUID", UU[UU.TagAttachmentUID = 25542] = "TagAttachmentUID", UU[UU.SimpleTag = 26568] = "SimpleTag", UU[UU.TagName = 17827] = "TagName", UU[UU.TagLanguage = 17530] = "TagLanguage", UU[UU.TagString = 17543] = "TagString", UU[UU.TagBinary = 17541] = "TagBinary", UU[UU.ContentEncodings = 28032] = "ContentEncodings", UU[UU.ContentEncoding = 25152] = "ContentEncoding", UU[UU.ContentEncodingOrder = 20529] = "ContentEncodingOrder", UU[UU.ContentEncodingScope = 20530] = "ContentEncodingScope", UU[UU.ContentCompression = 20532] = "ContentCompression", UU[UU.ContentCompAlgo = 16980] = "ContentCompAlgo", UU[UU.ContentCompSettings = 16981] = "ContentCompSettings", UU[UU.ContentEncryption = 20533] = "ContentEncryption"
-    }(CF || (CF = {}));
-    CF.EBML, CF.Segment, CF.SeekHead, CF.Info, CF.Cluster, CF.Tracks, CF.Cues, CF.Attachments, CF.Chapters, CF.Tags;
-    const vF = UU => UU < 256 ? 1 : UU < 65536 ? 2 : UU < 1 << 24 ? 3 : UU < 2 ** 32 ? 4 : UU < 2 ** 40 ? 5 : 6,
-      iF = UU => UU < 256n ? 1 : UU < 65536n ? 2 : UU < 1n << 24n ? 3 : UU < 1n << 32n ? 4 : UU < 1n << 40n ? 5 : UU < 1n << 48n ? 6 : UU < 1n << 56n ? 7 : 8,
-      sF = UU => UU >= -64 && UU < 64 ? 1 : UU >= -8192 && UU < 8192 ? 2 : UU >= -1048576 && UU < 1 << 20 ? 3 : UU >= -(1 << 27) && UU < 1 << 27 ? 4 : UU >= -(2 ** 34) && UU < 2 ** 34 ? 5 : 6;
-    class GF {
-      constructor(UU) {
-        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+    var bs;
+    ! function(II) {
+      II[II.EBML = 440786851] = "EBML", II[II.EBMLVersion = 17030] = "EBMLVersion", II[II.EBMLReadVersion = 17143] = "EBMLReadVersion", II[II.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", II[II.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", II[II.DocType = 17026] = "DocType", II[II.DocTypeVersion = 17031] = "DocTypeVersion", II[II.DocTypeReadVersion = 17029] = "DocTypeReadVersion", II[II.Void = 236] = "Void", II[II.Segment = 408125543] = "Segment", II[II.SeekHead = 290298740] = "SeekHead", II[II.Seek = 19899] = "Seek", II[II.SeekID = 21419] = "SeekID", II[II.SeekPosition = 21420] = "SeekPosition", II[II.Duration = 17545] = "Duration", II[II.Info = 357149030] = "Info", II[II.TimestampScale = 2807729] = "TimestampScale", II[II.MuxingApp = 19840] = "MuxingApp", II[II.WritingApp = 22337] = "WritingApp", II[II.Tracks = 374648427] = "Tracks", II[II.TrackEntry = 174] = "TrackEntry", II[II.TrackNumber = 215] = "TrackNumber", II[II.TrackUID = 29637] = "TrackUID", II[II.TrackType = 131] = "TrackType", II[II.FlagEnabled = 185] = "FlagEnabled", II[II.FlagDefault = 136] = "FlagDefault", II[II.FlagForced = 21930] = "FlagForced", II[II.FlagOriginal = 21934] = "FlagOriginal", II[II.FlagHearingImpaired = 21931] = "FlagHearingImpaired", II[II.FlagVisualImpaired = 21932] = "FlagVisualImpaired", II[II.FlagCommentary = 21935] = "FlagCommentary", II[II.FlagLacing = 156] = "FlagLacing", II[II.Name = 21358] = "Name", II[II.Language = 2274716] = "Language", II[II.LanguageBCP47 = 2274717] = "LanguageBCP47", II[II.CodecID = 134] = "CodecID", II[II.CodecPrivate = 25506] = "CodecPrivate", II[II.CodecDelay = 22186] = "CodecDelay", II[II.SeekPreRoll = 22203] = "SeekPreRoll", II[II.DefaultDuration = 2352003] = "DefaultDuration", II[II.Video = 224] = "Video", II[II.PixelWidth = 176] = "PixelWidth", II[II.PixelHeight = 186] = "PixelHeight", II[II.DisplayWidth = 21680] = "DisplayWidth", II[II.DisplayHeight = 21690] = "DisplayHeight", II[II.DisplayUnit = 21682] = "DisplayUnit", II[II.AlphaMode = 21440] = "AlphaMode", II[II.Audio = 225] = "Audio", II[II.SamplingFrequency = 181] = "SamplingFrequency", II[II.Channels = 159] = "Channels", II[II.BitDepth = 25188] = "BitDepth", II[II.SimpleBlock = 163] = "SimpleBlock", II[II.BlockGroup = 160] = "BlockGroup", II[II.Block = 161] = "Block", II[II.BlockAdditions = 30113] = "BlockAdditions", II[II.BlockMore = 166] = "BlockMore", II[II.BlockAdditional = 165] = "BlockAdditional", II[II.BlockAddID = 238] = "BlockAddID", II[II.BlockDuration = 155] = "BlockDuration", II[II.ReferenceBlock = 251] = "ReferenceBlock", II[II.Cluster = 524531317] = "Cluster", II[II.Timestamp = 231] = "Timestamp", II[II.Cues = 475249515] = "Cues", II[II.CuePoint = 187] = "CuePoint", II[II.CueTime = 179] = "CueTime", II[II.CueTrackPositions = 183] = "CueTrackPositions", II[II.CueTrack = 247] = "CueTrack", II[II.CueClusterPosition = 241] = "CueClusterPosition", II[II.Colour = 21936] = "Colour", II[II.MatrixCoefficients = 21937] = "MatrixCoefficients", II[II.TransferCharacteristics = 21946] = "TransferCharacteristics", II[II.Primaries = 21947] = "Primaries", II[II.Range = 21945] = "Range", II[II.Projection = 30320] = "Projection", II[II.ProjectionType = 30321] = "ProjectionType", II[II.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", II[II.ProjectionPosePitch = 30324] = "ProjectionPosePitch", II[II.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", II[II.Attachments = 423732329] = "Attachments", II[II.AttachedFile = 24999] = "AttachedFile", II[II.FileDescription = 18046] = "FileDescription", II[II.FileName = 18030] = "FileName", II[II.FileMediaType = 18016] = "FileMediaType", II[II.FileData = 18012] = "FileData", II[II.FileUID = 18094] = "FileUID", II[II.Chapters = 272869232] = "Chapters", II[II.Tags = 307544935] = "Tags", II[II.Tag = 29555] = "Tag", II[II.Targets = 25536] = "Targets", II[II.TargetTypeValue = 26826] = "TargetTypeValue", II[II.TargetType = 25546] = "TargetType", II[II.TagTrackUID = 25541] = "TagTrackUID", II[II.TagEditionUID = 25545] = "TagEditionUID", II[II.TagChapterUID = 25540] = "TagChapterUID", II[II.TagAttachmentUID = 25542] = "TagAttachmentUID", II[II.SimpleTag = 26568] = "SimpleTag", II[II.TagName = 17827] = "TagName", II[II.TagLanguage = 17530] = "TagLanguage", II[II.TagString = 17543] = "TagString", II[II.TagBinary = 17541] = "TagBinary", II[II.ContentEncodings = 28032] = "ContentEncodings", II[II.ContentEncoding = 25152] = "ContentEncoding", II[II.ContentEncodingOrder = 20529] = "ContentEncodingOrder", II[II.ContentEncodingScope = 20530] = "ContentEncodingScope", II[II.ContentCompression = 20532] = "ContentCompression", II[II.ContentCompAlgo = 16980] = "ContentCompAlgo", II[II.ContentCompSettings = 16981] = "ContentCompSettings", II[II.ContentEncryption = 20533] = "ContentEncryption"
+    }(bs || (bs = {}));
+    bs.EBML, bs.Segment, bs.SeekHead, bs.Info, bs.Cluster, bs.Tracks, bs.Cues, bs.Attachments, bs.Chapters, bs.Tags;
+    const xs = II => II < 256 ? 1 : II < 65536 ? 2 : II < 1 << 24 ? 3 : II < 2 ** 32 ? 4 : II < 2 ** 40 ? 5 : 6,
+      Ss = II => II < 256n ? 1 : II < 65536n ? 2 : II < 1n << 24n ? 3 : II < 1n << 32n ? 4 : II < 1n << 40n ? 5 : II < 1n << 48n ? 6 : II < 1n << 56n ? 7 : 8,
+      Hs = II => II >= -64 && II < 64 ? 1 : II >= -8192 && II < 8192 ? 2 : II >= -1048576 && II < 1 << 20 ? 3 : II >= -(1 << 27) && II < 1 << 27 ? 4 : II >= -(2 ** 34) && II < 2 ** 34 ? 5 : 6;
+    class ps {
+      constructor(II) {
+        this.writer = II, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
       }
-      writeByte(UU) {
-        this.helperView.setUint8(0, UU), this.writer.write(this.helper.subarray(0, 1))
+      writeByte(II) {
+        this.helperView.setUint8(0, II), this.writer.write(this.helper.subarray(0, 1))
       }
-      writeFloat32(UU) {
-        this.helperView.setFloat32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeFloat32(II) {
+        this.helperView.setFloat32(0, II, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeFloat64(UU) {
-        this.helperView.setFloat64(0, UU, !1), this.writer.write(this.helper)
+      writeFloat64(II) {
+        this.helperView.setFloat64(0, II, !1), this.writer.write(this.helper)
       }
-      writeUnsignedInt(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vF(UU),
-          FU = 0;
-        switch (uU) {
+      writeUnsignedInt(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xs(II),
+          sI = 0;
+        switch (RI) {
           case 6:
-            this.helperView.setUint8(FU++, UU / 2 ** 40 | 0);
+            this.helperView.setUint8(sI++, II / 2 ** 40 | 0);
           case 5:
-            this.helperView.setUint8(FU++, UU / 2 ** 32 | 0);
+            this.helperView.setUint8(sI++, II / 2 ** 32 | 0);
           case 4:
-            this.helperView.setUint8(FU++, UU >> 24);
+            this.helperView.setUint8(sI++, II >> 24);
           case 3:
-            this.helperView.setUint8(FU++, UU >> 16);
+            this.helperView.setUint8(sI++, II >> 16);
           case 2:
-            this.helperView.setUint8(FU++, UU >> 8);
+            this.helperView.setUint8(sI++, II >> 8);
           case 1:
-            this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, II);
             break;
           default:
-            throw new Error("Bad unsigned int size " + uU)
+            throw new Error("Bad unsigned int size " + RI)
         }
-        this.writer.write(this.helper.subarray(0, FU))
+        this.writer.write(this.helper.subarray(0, sI))
       }
-      writeUnsignedBigInt(UU) {
-        let uU = 0;
-        for (let FU = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iF(UU)) - 1; FU >= 0; FU--) this.helperView.setUint8(uU++, Number(UU >> BigInt(8 * FU) & 0xffn));
-        this.writer.write(this.helper.subarray(0, uU))
+      writeUnsignedBigInt(II) {
+        let RI = 0;
+        for (let sI = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ss(II)) - 1; sI >= 0; sI--) this.helperView.setUint8(RI++, Number(II >> BigInt(8 * sI) & 0xffn));
+        this.writer.write(this.helper.subarray(0, RI))
       }
-      writeSignedInt(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sF(UU);
-        UU < 0 && (UU += 2 ** (8 * uU)), this.writeUnsignedInt(UU, uU)
+      writeSignedInt(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hs(II);
+        II < 0 && (II += 2 ** (8 * RI)), this.writeUnsignedInt(II, RI)
       }
-      writeVarInt(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (UU => {
-            if (UU < 127) return 1;
-            if (UU < 16383) return 2;
-            if (UU < 2097151) return 3;
-            if (UU < 268435455) return 4;
-            if (UU < 2 ** 35 - 1) return 5;
-            if (UU < 2 ** 42 - 1) return 6;
-            throw new Error("EBML varint size not supported " + UU)
-          })(UU),
-          FU = 0;
-        switch (uU) {
+      writeVarInt(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (II => {
+            if (II < 127) return 1;
+            if (II < 16383) return 2;
+            if (II < 2097151) return 3;
+            if (II < 268435455) return 4;
+            if (II < 2 ** 35 - 1) return 5;
+            if (II < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + II)
+          })(II),
+          sI = 0;
+        switch (RI) {
           case 1:
-            this.helperView.setUint8(FU++, 128 | UU);
+            this.helperView.setUint8(sI++, 128 | II);
             break;
           case 2:
-            this.helperView.setUint8(FU++, 64 | UU >> 8), this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, 64 | II >> 8), this.helperView.setUint8(sI++, II);
             break;
           case 3:
-            this.helperView.setUint8(FU++, 32 | UU >> 16), this.helperView.setUint8(FU++, UU >> 8), this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, 32 | II >> 16), this.helperView.setUint8(sI++, II >> 8), this.helperView.setUint8(sI++, II);
             break;
           case 4:
-            this.helperView.setUint8(FU++, 16 | UU >> 24), this.helperView.setUint8(FU++, UU >> 16), this.helperView.setUint8(FU++, UU >> 8), this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, 16 | II >> 24), this.helperView.setUint8(sI++, II >> 16), this.helperView.setUint8(sI++, II >> 8), this.helperView.setUint8(sI++, II);
             break;
           case 5:
-            this.helperView.setUint8(FU++, 8 | UU / 2 ** 32 & 7), this.helperView.setUint8(FU++, UU >> 24), this.helperView.setUint8(FU++, UU >> 16), this.helperView.setUint8(FU++, UU >> 8), this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, 8 | II / 2 ** 32 & 7), this.helperView.setUint8(sI++, II >> 24), this.helperView.setUint8(sI++, II >> 16), this.helperView.setUint8(sI++, II >> 8), this.helperView.setUint8(sI++, II);
             break;
           case 6:
-            this.helperView.setUint8(FU++, 4 | UU / 2 ** 40 & 3), this.helperView.setUint8(FU++, UU / 2 ** 32 | 0), this.helperView.setUint8(FU++, UU >> 24), this.helperView.setUint8(FU++, UU >> 16), this.helperView.setUint8(FU++, UU >> 8), this.helperView.setUint8(FU++, UU);
+            this.helperView.setUint8(sI++, 4 | II / 2 ** 40 & 3), this.helperView.setUint8(sI++, II / 2 ** 32 | 0), this.helperView.setUint8(sI++, II >> 24), this.helperView.setUint8(sI++, II >> 16), this.helperView.setUint8(sI++, II >> 8), this.helperView.setUint8(sI++, II);
             break;
           default:
-            throw new Error("Bad EBML varint size " + uU)
+            throw new Error("Bad EBML varint size " + RI)
         }
-        this.writer.write(this.helper.subarray(0, FU))
+        this.writer.write(this.helper.subarray(0, sI))
       }
-      writeAsciiString(UU) {
-        this.writer.write(new Uint8Array(UU.split("").map((UU => UU.charCodeAt(0)))))
+      writeAsciiString(II) {
+        this.writer.write(new Uint8Array(II.split("").map((II => II.charCodeAt(0)))))
       }
-      writeEBML(UU) {
-        if (null !== UU)
-          if (UU instanceof Uint8Array) this.writer.write(UU);
-          else if (Array.isArray(UU))
-          for (const uU of UU) this.writeEBML(uU);
-        else if (this.offsets.set(UU, this.writer.getPos()), this.writeUnsignedInt(UU.id), Array.isArray(UU.data)) {
-          const uU = this.writer.getPos(),
-            FU = -1 === UU.size ? 1 : UU.size ?? 4; - 1 === UU.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + FU);
-          const tU = this.writer.getPos();
-          if (this.dataOffsets.set(UU, tU), this.writeEBML(UU.data), -1 !== UU.size) {
-            const UU = this.writer.getPos() - tU,
-              aU = this.writer.getPos();
-            this.writer.seek(uU), this.writeVarInt(UU, FU), this.writer.seek(aU)
+      writeEBML(II) {
+        if (null !== II)
+          if (II instanceof Uint8Array) this.writer.write(II);
+          else if (Array.isArray(II))
+          for (const RI of II) this.writeEBML(RI);
+        else if (this.offsets.set(II, this.writer.getPos()), this.writeUnsignedInt(II.id), Array.isArray(II.data)) {
+          const RI = this.writer.getPos(),
+            sI = -1 === II.size ? 1 : II.size ?? 4; - 1 === II.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + sI);
+          const WI = this.writer.getPos();
+          if (this.dataOffsets.set(II, WI), this.writeEBML(II.data), -1 !== II.size) {
+            const II = this.writer.getPos() - WI,
+              QI = this.writer.getPos();
+            this.writer.seek(RI), this.writeVarInt(II, sI), this.writer.seek(QI)
           }
-        } else if ("number" === typeof UU.data) {
-          const uU = UU.size ?? vF(UU.data);
-          this.writeVarInt(uU), this.writeUnsignedInt(UU.data, uU)
-        } else if ("bigint" === typeof UU.data) {
-          const uU = UU.size ?? iF(UU.data);
-          this.writeVarInt(uU), this.writeUnsignedBigInt(UU.data, uU)
-        } else if ("string" === typeof UU.data) this.writeVarInt(UU.data.length), this.writeAsciiString(UU.data);
-        else if (UU.data instanceof Uint8Array) this.writeVarInt(UU.data.byteLength, UU.size), this.writer.write(UU.data);
-        else if (UU.data instanceof LF) this.writeVarInt(4), this.writeFloat32(UU.data.value);
-        else if (UU.data instanceof eF) this.writeVarInt(8), this.writeFloat64(UU.data.value);
-        else if (UU.data instanceof bF) {
-          const uU = UU.size ?? sF(UU.data.value);
-          this.writeVarInt(uU), this.writeSignedInt(UU.data.value, uU)
-        } else if (UU.data instanceof qF) {
-          const uU = nU.ld.encode(UU.data.value);
-          this.writeVarInt(uU.length), this.writer.write(uU)
-        } else(0, nU.N)(UU.data)
+        } else if ("number" === typeof II.data) {
+          const RI = II.size ?? xs(II.data);
+          this.writeVarInt(RI), this.writeUnsignedInt(II.data, RI)
+        } else if ("bigint" === typeof II.data) {
+          const RI = II.size ?? Ss(II.data);
+          this.writeVarInt(RI), this.writeUnsignedBigInt(II.data, RI)
+        } else if ("string" === typeof II.data) this.writeVarInt(II.data.length), this.writeAsciiString(II.data);
+        else if (II.data instanceof Uint8Array) this.writeVarInt(II.data.byteLength, II.size), this.writer.write(II.data);
+        else if (II.data instanceof Xs) this.writeVarInt(4), this.writeFloat32(II.data.value);
+        else if (II.data instanceof ws) this.writeVarInt(8), this.writeFloat64(II.data.value);
+        else if (II.data instanceof Es) {
+          const RI = II.size ?? Hs(II.data.value);
+          this.writeVarInt(RI), this.writeSignedInt(II.data.value, RI)
+        } else if (II.data instanceof ks) {
+          const RI = gI.od.encode(II.data.value);
+          this.writeVarInt(RI.length), this.writer.write(RI)
+        } else(0, gI.I)(II.data)
       }
     }
-    const PF = {
+    const vs = {
       avc: "V_MPEG4/ISO/AVC",
       hevc: "V_MPEGH/ISO/HEVC",
       vp8: "V_VP8",
@@ -5268,365 +5268,365 @@ export const modules = {
       "pcm-f64": "A_PCM/FLOAT/IEEE",
       webvtt: "S_TEXT/WEBVTT"
     };
-    const hF = {
+    const Ks = {
       video: 1,
       audio: 2,
       subtitle: 17
     };
-    class EF extends xU {
-      constructor(UU, uU) {
-        super(UU), this.trackDatas = [], this.allTracksKnown = (0, nU.Cc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = uU
+    class rs extends JI {
+      constructor(II, RI) {
+        super(II), this.trackDatas = [], this.allTracksKnown = (0, gI.Hc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = RI
       }
       async start() {
-        const UU = await this.mutex.acquire();
-        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new GF(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
-        for (const uU of this.output.tracks) uU.isVideoTrack() && uU.metadata.decoderConfig ? this.getVideoTrackData(uU, uU.metadata.primingPacket ?? null, {
-          decoderConfig: uU.metadata.decoderConfig
-        }) : uU.isAudioTrack() && uU.metadata.decoderConfig && this.getAudioTrackData(uU, uU.metadata.primingPacket ?? null, {
-          decoderConfig: uU.metadata.decoderConfig
+        const II = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new ps(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const RI of this.output.tracks) RI.isVideoTrack() && RI.metadata.decoderConfig ? this.getVideoTrackData(RI, RI.metadata.primingPacket ?? null, {
+          decoderConfig: RI.metadata.decoderConfig
+        }) : RI.isAudioTrack() && RI.metadata.decoderConfig && this.getAudioTrackData(RI, RI.metadata.primingPacket ?? null, {
+          decoderConfig: RI.metadata.decoderConfig
         });
-        UU()
+        II()
       }
       writeEBMLHeader() {
         this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
-        const UU = {
-          id: CF.EBML,
+        const II = {
+          id: bs.EBML,
           data: [{
-            id: CF.EBMLVersion,
+            id: bs.EBMLVersion,
             data: 1
           }, {
-            id: CF.EBMLReadVersion,
+            id: bs.EBMLReadVersion,
             data: 1
           }, {
-            id: CF.EBMLMaxIDLength,
+            id: bs.EBMLMaxIDLength,
             data: 4
           }, {
-            id: CF.EBMLMaxSizeLength,
+            id: bs.EBMLMaxSizeLength,
             data: 8
           }, {
-            id: CF.DocType,
-            data: this.format instanceof BF ? "webm" : "matroska"
+            id: bs.DocType,
+            data: this.format instanceof ts ? "webm" : "matroska"
           }, {
-            id: CF.DocTypeVersion,
+            id: bs.DocTypeVersion,
             data: 4
           }, {
-            id: CF.DocTypeReadVersion,
+            id: bs.DocTypeReadVersion,
             data: 2
           }]
         };
-        if (this.ebmlWriter.writeEBML(UU), this.format._options.onEbmlHeader) {
+        if (this.ebmlWriter.writeEBML(II), this.format._options.onEbmlHeader) {
           const {
-            data: UU,
-            start: uU
+            data: II,
+            start: RI
           } = this.writer.stopTrackingWrites();
-          this.format._options.onEbmlHeader(UU, uU)
+          this.format._options.onEbmlHeader(II, RI)
         }
       }
-      maybeCreateSeekHead(UU) {
+      maybeCreateSeekHead(II) {
         if (this.format._options.appendOnly) return;
-        const uU = new Uint8Array([28, 83, 187, 107]),
-          FU = new Uint8Array([21, 73, 169, 102]),
-          tU = new Uint8Array([22, 84, 174, 107]),
-          aU = new Uint8Array([25, 65, 164, 105]),
-          gU = new Uint8Array([18, 84, 195, 103]),
-          pU = {
-            id: CF.SeekHead,
+        const RI = new Uint8Array([28, 83, 187, 107]),
+          sI = new Uint8Array([21, 73, 169, 102]),
+          WI = new Uint8Array([22, 84, 174, 107]),
+          QI = new Uint8Array([25, 65, 164, 105]),
+          TI = new Uint8Array([18, 84, 195, 103]),
+          eI = {
+            id: bs.SeekHead,
             data: [{
-              id: CF.Seek,
+              id: bs.Seek,
               data: [{
-                id: CF.SeekID,
-                data: FU
+                id: bs.SeekID,
+                data: sI
               }, {
-                id: CF.SeekPosition,
+                id: bs.SeekPosition,
                 size: 5,
-                data: UU ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+                data: II ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
               }]
             }, {
-              id: CF.Seek,
+              id: bs.Seek,
               data: [{
-                id: CF.SeekID,
-                data: tU
+                id: bs.SeekID,
+                data: WI
               }, {
-                id: CF.SeekPosition,
+                id: bs.SeekPosition,
                 size: 5,
-                data: UU ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+                data: II ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
               }]
             }, this.attachmentsElement ? {
-              id: CF.Seek,
+              id: bs.Seek,
               data: [{
-                id: CF.SeekID,
-                data: aU
+                id: bs.SeekID,
+                data: QI
               }, {
-                id: CF.SeekPosition,
+                id: bs.SeekPosition,
                 size: 5,
-                data: UU ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+                data: II ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
               }]
             } : null, this.tagsElement ? {
-              id: CF.Seek,
+              id: bs.Seek,
               data: [{
-                id: CF.SeekID,
-                data: gU
+                id: bs.SeekID,
+                data: TI
               }, {
-                id: CF.SeekPosition,
+                id: bs.SeekPosition,
                 size: 5,
-                data: UU ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+                data: II ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
               }]
             } : null, {
-              id: CF.Seek,
+              id: bs.Seek,
               data: [{
-                id: CF.SeekID,
-                data: uU
+                id: bs.SeekID,
+                data: RI
               }, {
-                id: CF.SeekPosition,
+                id: bs.SeekPosition,
                 size: 5,
-                data: UU ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+                data: II ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
               }]
             }]
           };
-        this.seekHead = pU
+        this.seekHead = eI
       }
       createSegmentInfo() {
-        const UU = {
-          id: CF.Duration,
-          data: new eF(0)
+        const II = {
+          id: bs.Duration,
+          data: new ws(0)
         };
-        this.segmentDuration = UU;
-        const uU = {
-          id: CF.Info,
+        this.segmentDuration = II;
+        const RI = {
+          id: bs.Info,
           data: [{
-            id: CF.TimestampScale,
+            id: bs.TimestampScale,
             data: 1e6
           }, {
-            id: CF.MuxingApp,
-            data: qU.b
+            id: bs.MuxingApp,
+            data: EI.b
           }, {
-            id: CF.WritingApp,
-            data: qU.b
-          }, this.format._options.appendOnly ? null : UU]
+            id: bs.WritingApp,
+            data: EI.b
+          }, this.format._options.appendOnly ? null : II]
         };
-        this.segmentInfo = uU
+        this.segmentInfo = RI
       }
       createTracks() {
-        const UU = {
-          id: CF.Tracks,
+        const II = {
+          id: bs.Tracks,
           data: []
         };
-        this.tracksElement = UU;
-        for (const uU of this.trackDatas) {
-          let FU = PF[uU.track.source._codec];
-          (0, nU.P)(FU), "audio" === uU.type && "dts" === uU.track.source._codec && ("dtse" === uU.info.decoderConfig.codec ? FU = "A_DTS/EXPRESS" : "dtsl" === uU.info.decoderConfig.codec && (FU = "A_DTS/LOSSLESS"));
-          let tU = 0;
-          if ("audio" === uU.type && "opus" === uU.track.source._codec) {
-            tU = 8e7;
-            const UU = uU.info.decoderConfig.description;
-            if (UU) {
-              const uU = (0, nU.td)(UU),
-                FU = (0, LU.gb)(uU);
-              tU = Math.round(FU.preSkip / aU.m * 1e9)
+        this.tracksElement = II;
+        for (const RI of this.trackDatas) {
+          let sI = vs[RI.track.source._codec];
+          (0, gI.M)(sI), "audio" === RI.type && "dts" === RI.track.source._codec && ("dtse" === RI.info.decoderConfig.codec ? sI = "A_DTS/EXPRESS" : "dtsl" === RI.info.decoderConfig.codec && (sI = "A_DTS/LOSSLESS"));
+          let WI = 0;
+          if ("audio" === RI.type && "opus" === RI.track.source._codec) {
+            WI = 8e7;
+            const II = RI.info.decoderConfig.description;
+            if (II) {
+              const RI = (0, gI.td)(II),
+                sI = (0, qI.hb)(RI);
+              WI = Math.round(sI.preSkip / QI.q * 1e9)
             }
           }
-          UU.data.push({
-            id: CF.TrackEntry,
+          II.data.push({
+            id: bs.TrackEntry,
             data: [{
-              id: CF.TrackNumber,
-              data: uU.track.id
+              id: bs.TrackNumber,
+              data: RI.track.id
             }, {
-              id: CF.TrackUID,
-              data: uU.track.id
+              id: bs.TrackUID,
+              data: RI.track.id
             }, {
-              id: CF.TrackType,
-              data: hF[uU.type]
-            }, !1 === uU.track.metadata.disposition?.default ? {
-              id: CF.FlagDefault,
+              id: bs.TrackType,
+              data: Ks[RI.type]
+            }, !1 === RI.track.metadata.disposition?.default ? {
+              id: bs.FlagDefault,
               data: 0
-            } : null, uU.track.metadata.disposition?.forced ? {
-              id: CF.FlagForced,
+            } : null, RI.track.metadata.disposition?.forced ? {
+              id: bs.FlagForced,
               data: 1
-            } : null, uU.track.metadata.disposition?.hearingImpaired ? {
-              id: CF.FlagHearingImpaired,
+            } : null, RI.track.metadata.disposition?.hearingImpaired ? {
+              id: bs.FlagHearingImpaired,
               data: 1
-            } : null, uU.track.metadata.disposition?.visuallyImpaired ? {
-              id: CF.FlagVisualImpaired,
+            } : null, RI.track.metadata.disposition?.visuallyImpaired ? {
+              id: bs.FlagVisualImpaired,
               data: 1
-            } : null, uU.track.metadata.disposition?.original ? {
-              id: CF.FlagOriginal,
+            } : null, RI.track.metadata.disposition?.original ? {
+              id: bs.FlagOriginal,
               data: 1
-            } : null, uU.track.metadata.disposition?.commentary ? {
-              id: CF.FlagCommentary,
+            } : null, RI.track.metadata.disposition?.commentary ? {
+              id: bs.FlagCommentary,
               data: 1
             } : null, {
-              id: CF.FlagLacing,
+              id: bs.FlagLacing,
               data: 0
             }, {
-              id: CF.Language,
-              data: uU.track.metadata.languageCode ?? nU.F
+              id: bs.Language,
+              data: RI.track.metadata.languageCode ?? gI.B
             }, {
-              id: CF.CodecID,
-              data: FU
-            }, uU.codecPrivate ? {
-              id: CF.CodecPrivate,
-              data: (0, nU.td)(uU.codecPrivate)
-            } : null, tU > 0 ? {
-              id: CF.SeekPreRoll,
-              data: tU
-            } : null, void 0 !== uU.track.metadata.name ? {
-              id: CF.Name,
-              data: new qF(uU.track.metadata.name)
-            } : null, "video" === uU.type ? this.videoSpecificTrackInfo(uU) : null, "audio" === uU.type ? this.audioSpecificTrackInfo(uU) : null, "subtitle" === uU.type ? this.subtitleSpecificTrackInfo(uU) : null]
+              id: bs.CodecID,
+              data: sI
+            }, RI.codecPrivate ? {
+              id: bs.CodecPrivate,
+              data: (0, gI.td)(RI.codecPrivate)
+            } : null, WI > 0 ? {
+              id: bs.SeekPreRoll,
+              data: WI
+            } : null, void 0 !== RI.track.metadata.name ? {
+              id: bs.Name,
+              data: new ks(RI.track.metadata.name)
+            } : null, "video" === RI.type ? this.videoSpecificTrackInfo(RI) : null, "audio" === RI.type ? this.audioSpecificTrackInfo(RI) : null, "subtitle" === RI.type ? this.subtitleSpecificTrackInfo(RI) : null]
           })
         }
       }
-      videoSpecificTrackInfo(UU) {
+      videoSpecificTrackInfo(II) {
         const {
-          frameRate: uU,
-          transformationMatrix: FU
-        } = UU.track.metadata, tU = [uU ? {
-          id: CF.DefaultDuration,
-          data: 1e9 / uU
+          frameRate: RI,
+          transformationMatrix: sI
+        } = II.track.metadata, WI = [RI ? {
+          id: bs.DefaultDuration,
+          data: 1e9 / RI
         } : null];
-        let aU, gU, pU;
-        if (FU) {
-          aU = (0, nU.qb)(FU);
-          const UU = (0, nU.tc)((0, nU.Nc)(-aU), FU);
-          gU = Math.sign(UU[0]), pU = Math.sign(UU[4]), -1 === pU && (pU = 1, gU = -gU, aU = (0, nU.wc)(aU + 180))
-        } else aU = UU.track.metadata.rotation ?? 0, gU = UU.track.metadata.flip ? -1 : 1, pU = 1;
-        const NU = aU ? (0, nU.wc)(-1 === gU ? aU : -aU) : 0,
-          dU = Math.round(Math.acos(gU) * nU.s),
-          AU = Math.round(Math.acos(pU) * nU.s),
-          oU = !!UU.info.aspectRatio && UU.info.aspectRatio.num * UU.info.height !== UU.info.aspectRatio.den * UU.info.width,
-          WU = UU.info.decoderConfig.colorSpace,
-          KU = {
-            id: CF.Video,
+        let QI, TI, eI;
+        if (sI) {
+          QI = (0, gI.qb)(sI);
+          const II = (0, gI.wc)((0, gI.Oc)(-QI), sI);
+          TI = Math.sign(II[0]), eI = Math.sign(II[4]), -1 === eI && (eI = 1, TI = -TI, QI = (0, gI.Ac)(QI + 180))
+        } else QI = II.track.metadata.rotation ?? 0, TI = II.track.metadata.flip ? -1 : 1, eI = 1;
+        const MI = QI ? (0, gI.Ac)(-1 === TI ? QI : -QI) : 0,
+          OI = Math.round(Math.acos(TI) * gI.v),
+          lI = Math.round(Math.acos(eI) * gI.v),
+          AI = !!II.info.aspectRatio && II.info.aspectRatio.num * II.info.height !== II.info.aspectRatio.den * II.info.width,
+          cI = II.info.decoderConfig.colorSpace,
+          zI = {
+            id: bs.Video,
             data: [{
-              id: CF.PixelWidth,
-              data: UU.info.width
+              id: bs.PixelWidth,
+              data: II.info.width
             }, {
-              id: CF.PixelHeight,
-              data: UU.info.height
-            }, oU ? {
-              id: CF.DisplayWidth,
-              data: UU.info.aspectRatio.num
-            } : null, oU ? {
-              id: CF.DisplayHeight,
-              data: UU.info.aspectRatio.den
-            } : null, oU ? {
-              id: CF.DisplayUnit,
+              id: bs.PixelHeight,
+              data: II.info.height
+            }, AI ? {
+              id: bs.DisplayWidth,
+              data: II.info.aspectRatio.num
+            } : null, AI ? {
+              id: bs.DisplayHeight,
+              data: II.info.aspectRatio.den
+            } : null, AI ? {
+              id: bs.DisplayUnit,
               data: 3
-            } : null, UU.info.alphaMode ? {
-              id: CF.AlphaMode,
+            } : null, II.info.alphaMode ? {
+              id: bs.AlphaMode,
               data: 1
-            } : null, (0, nU.kb)(WU) ? null : {
-              id: CF.Colour,
+            } : null, (0, gI.hb)(cI) ? null : {
+              id: bs.Colour,
               data: [{
-                id: CF.MatrixCoefficients,
-                data: null != WU?.matrix ? nU.r[WU.matrix] : 2
+                id: bs.MatrixCoefficients,
+                data: null != cI?.matrix ? gI.s[cI.matrix] : 2
               }, {
-                id: CF.TransferCharacteristics,
-                data: null != WU?.transfer ? nU.y[WU.transfer] : 2
+                id: bs.TransferCharacteristics,
+                data: null != cI?.transfer ? gI.x[cI.transfer] : 2
               }, {
-                id: CF.Primaries,
-                data: null != WU?.primaries ? nU.h[WU.primaries] : 2
+                id: bs.Primaries,
+                data: null != cI?.primaries ? gI.f[cI.primaries] : 2
               }, {
-                id: CF.Range,
-                data: null != WU?.fullRange ? WU.fullRange ? 2 : 1 : 0
+                id: bs.Range,
+                data: null != cI?.fullRange ? cI.fullRange ? 2 : 1 : 0
               }]
-            }, NU || dU || AU ? {
-              id: CF.Projection,
+            }, MI || OI || lI ? {
+              id: bs.Projection,
               data: [{
-                id: CF.ProjectionType,
+                id: bs.ProjectionType,
                 data: 0
-              }, dU ? {
-                id: CF.ProjectionPoseYaw,
-                data: new LF(dU)
-              } : null, AU ? {
-                id: CF.ProjectionPosePitch,
-                data: new LF(AU)
-              } : null, NU ? {
-                id: CF.ProjectionPoseRoll,
-                data: new LF((NU + 180) % 360 - 180)
+              }, OI ? {
+                id: bs.ProjectionPoseYaw,
+                data: new Xs(OI)
+              } : null, lI ? {
+                id: bs.ProjectionPosePitch,
+                data: new Xs(lI)
+              } : null, MI ? {
+                id: bs.ProjectionPoseRoll,
+                data: new Xs((MI + 180) % 360 - 180)
               } : null]
             } : null]
           };
-        return tU.push(KU), tU
+        return WI.push(zI), WI
       }
-      audioSpecificTrackInfo(UU) {
-        const uU = aU.n.includes(UU.track.source._codec) ? (0, aU.S)(UU.track.source._codec) : null;
+      audioSpecificTrackInfo(II) {
+        const RI = QI.t.includes(II.track.source._codec) ? (0, QI.V)(II.track.source._codec) : null;
         return [{
-          id: CF.Audio,
+          id: bs.Audio,
           data: [{
-            id: CF.SamplingFrequency,
-            data: new LF(UU.info.sampleRate)
+            id: bs.SamplingFrequency,
+            data: new Xs(II.info.sampleRate)
           }, {
-            id: CF.Channels,
-            data: UU.info.numberOfChannels
-          }, uU ? {
-            id: CF.BitDepth,
-            data: 8 * uU.sampleSize
+            id: bs.Channels,
+            data: II.info.numberOfChannels
+          }, RI ? {
+            id: bs.BitDepth,
+            data: 8 * RI.sampleSize
           } : null]
         }]
       }
-      subtitleSpecificTrackInfo(UU) {
+      subtitleSpecificTrackInfo(II) {
         return []
       }
       maybeCreateTags() {
-        const UU = [],
-          uU = (uU, FU) => {
-            UU.push({
-              id: CF.SimpleTag,
+        const II = [],
+          RI = (RI, sI) => {
+            II.push({
+              id: bs.SimpleTag,
               data: [{
-                id: CF.TagName,
-                data: new qF(uU)
-              }, "string" === typeof FU ? {
-                id: CF.TagString,
-                data: new qF(FU)
+                id: bs.TagName,
+                data: new ks(RI)
+              }, "string" === typeof sI ? {
+                id: bs.TagString,
+                data: new ks(sI)
               } : {
-                id: CF.TagBinary,
-                data: FU
+                id: bs.TagBinary,
+                data: sI
               }]
             })
           },
-          FU = this.output._metadataTags,
-          tU = new Set;
+          sI = this.output._metadataTags,
+          WI = new Set;
         for (const {
-            key: aU,
-            value: gU
+            key: QI,
+            value: TI
           }
-          of(0, nU.fc)(FU)) switch (aU) {
+          of(0, gI.lc)(sI)) switch (QI) {
           case "title":
-            uU("TITLE", gU), tU.add("TITLE");
+            RI("TITLE", TI), WI.add("TITLE");
             break;
           case "description":
-            uU("DESCRIPTION", gU), tU.add("DESCRIPTION");
+            RI("DESCRIPTION", TI), WI.add("DESCRIPTION");
             break;
           case "artist":
-            uU("ARTIST", gU), tU.add("ARTIST");
+            RI("ARTIST", TI), WI.add("ARTIST");
             break;
           case "album":
-            uU("ALBUM", gU), tU.add("ALBUM");
+            RI("ALBUM", TI), WI.add("ALBUM");
             break;
           case "albumArtist":
-            uU("ALBUM_ARTIST", gU), tU.add("ALBUM_ARTIST");
+            RI("ALBUM_ARTIST", TI), WI.add("ALBUM_ARTIST");
             break;
           case "genre":
-            uU("GENRE", gU), tU.add("GENRE");
+            RI("GENRE", TI), WI.add("GENRE");
             break;
           case "beatsPerMinute":
-            uU("BPM", gU.toString()), tU.add("BPM");
+            RI("BPM", TI.toString()), WI.add("BPM");
             break;
           case "comment":
-            uU("COMMENT", gU), tU.add("COMMENT");
+            RI("COMMENT", TI), WI.add("COMMENT");
             break;
           case "lyrics":
-            uU("LYRICS", gU), tU.add("LYRICS");
+            RI("LYRICS", TI), WI.add("LYRICS");
             break;
           case "date":
-            uU("DATE", gU.toISOString().slice(0, 10)), tU.add("DATE");
+            RI("DATE", TI.toISOString().slice(0, 10)), WI.add("DATE");
             break;
           case "trackNumber":
-            uU("PART_NUMBER", void 0 !== FU.tracksTotal ? `${gU}/${FU.tracksTotal}` : gU.toString()), tU.add("PART_NUMBER");
+            RI("PART_NUMBER", void 0 !== sI.tracksTotal ? `${TI}/${sI.tracksTotal}` : TI.toString()), WI.add("PART_NUMBER");
             break;
           case "discNumber":
-            uU("DISC", void 0 !== FU.discsTotal ? `${gU}/${FU.discsTotal}` : gU.toString()), tU.add("DISC");
+            RI("DISC", void 0 !== sI.discsTotal ? `${TI}/${sI.discsTotal}` : TI.toString()), WI.add("DISC");
             break;
           case "tracksTotal":
           case "discsTotal":
@@ -5634,543 +5634,543 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, nU.N)(aU)
+            (0, gI.I)(QI)
         }
-        if (FU.raw)
-          for (const aU in FU.raw) {
-            const UU = FU.raw[aU];
-            null == UU || tU.has(aU) || ("string" === typeof UU || UU instanceof Uint8Array) && uU(aU, UU)
+        if (sI.raw)
+          for (const QI in sI.raw) {
+            const II = sI.raw[QI];
+            null == II || WI.has(QI) || ("string" === typeof II || II instanceof Uint8Array) && RI(QI, II)
           }
-        0 !== UU.length && (this.tagsElement = {
-          id: CF.Tags,
+        0 !== II.length && (this.tagsElement = {
+          id: bs.Tags,
           data: [{
-            id: CF.Tag,
+            id: bs.Tag,
             data: [{
-              id: CF.Targets,
+              id: bs.Targets,
               data: [{
-                id: CF.TargetTypeValue,
+                id: bs.TargetTypeValue,
                 data: 50
               }, {
-                id: CF.TargetType,
+                id: bs.TargetType,
                 data: "MOVIE"
               }]
-            }, ...UU]
+            }, ...II]
           }]
         })
       }
       maybeCreateAttachments() {
-        const UU = this.output._metadataTags,
-          uU = [],
-          FU = new Set,
-          tU = UU.images ?? [];
-        for (const aU of tU) {
-          let UU, tU = aU.name;
-          if (void 0 === tU) {
-            tU = ("coverFront" === aU.kind ? "cover" : "coverBack" === aU.kind ? "back" : "image") + ((0, nU.Ab)(aU.mimeType) ?? "")
+        const II = this.output._metadataTags,
+          RI = [],
+          sI = new Set,
+          WI = II.images ?? [];
+        for (const QI of WI) {
+          let II, WI = QI.name;
+          if (void 0 === WI) {
+            WI = ("coverFront" === QI.kind ? "cover" : "coverBack" === QI.kind ? "back" : "image") + ((0, gI.Cb)(QI.mimeType) ?? "")
           }
           for (;;) {
-            UU = 0n;
-            for (let uU = 0; uU < 8; uU++) UU <<= 8n, UU |= BigInt(Math.floor(256 * Math.random()));
-            if (0n !== UU && !FU.has(UU)) break
+            II = 0n;
+            for (let RI = 0; RI < 8; RI++) II <<= 8n, II |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== II && !sI.has(II)) break
           }
-          FU.add(UU), uU.push({
-            id: CF.AttachedFile,
-            data: [void 0 !== aU.description ? {
-              id: CF.FileDescription,
-              data: new qF(aU.description)
+          sI.add(II), RI.push({
+            id: bs.AttachedFile,
+            data: [void 0 !== QI.description ? {
+              id: bs.FileDescription,
+              data: new ks(QI.description)
             } : null, {
-              id: CF.FileName,
-              data: new qF(tU)
+              id: bs.FileName,
+              data: new ks(WI)
             }, {
-              id: CF.FileMediaType,
-              data: aU.mimeType
+              id: bs.FileMediaType,
+              data: QI.mimeType
             }, {
-              id: CF.FileData,
-              data: aU.data
+              id: bs.FileData,
+              data: QI.data
             }, {
-              id: CF.FileUID,
-              data: UU
+              id: bs.FileUID,
+              data: II
             }]
           })
         }
-        for (const [aU, gU] of Object.entries(UU.raw ?? {})) {
-          if (!(gU instanceof KU.d)) continue;
-          /^\d+$/.test(aU) && (tU.find((UU => UU.mimeType === gU.mimeType && (0, nU.ud)(UU.data, gU.data))) || uU.push({
-            id: CF.AttachedFile,
-            data: [void 0 !== gU.description ? {
-              id: CF.FileDescription,
-              data: new qF(gU.description)
+        for (const [QI, TI] of Object.entries(II.raw ?? {})) {
+          if (!(TI instanceof zI.d)) continue;
+          /^\d+$/.test(QI) && (WI.find((II => II.mimeType === TI.mimeType && (0, gI.ud)(II.data, TI.data))) || RI.push({
+            id: bs.AttachedFile,
+            data: [void 0 !== TI.description ? {
+              id: bs.FileDescription,
+              data: new ks(TI.description)
             } : null, {
-              id: CF.FileName,
-              data: new qF(gU.name ?? "")
+              id: bs.FileName,
+              data: new ks(TI.name ?? "")
             }, {
-              id: CF.FileMediaType,
-              data: gU.mimeType ?? ""
+              id: bs.FileMediaType,
+              data: TI.mimeType ?? ""
             }, {
-              id: CF.FileData,
-              data: gU.data
+              id: bs.FileData,
+              data: TI.data
             }, {
-              id: CF.FileUID,
-              data: BigInt(aU)
+              id: bs.FileUID,
+              data: BigInt(QI)
             }]
           }))
         }
-        0 !== uU.length && (this.attachmentsElement = {
-          id: CF.Attachments,
-          data: uU
+        0 !== RI.length && (this.attachmentsElement = {
+          id: bs.Attachments,
+          data: RI
         })
       }
       createSegment() {
         this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
-        const UU = {
-          id: CF.Segment,
+        const II = {
+          id: bs.Segment,
           size: this.format._options.appendOnly ? -1 : 6,
           data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
         };
-        if (this.segment = UU, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(UU), this.format._options.onSegmentHeader) {
+        if (this.segment = II, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(II), this.format._options.onSegmentHeader) {
           const {
-            data: UU,
-            start: uU
+            data: II,
+            start: RI
           } = this.writer.stopTrackingWrites();
-          this.format._options.onSegmentHeader(UU, uU)
+          this.format._options.onSegmentHeader(II, RI)
         }
       }
       createCues() {
         this.cues = {
-          id: CF.Cues,
+          id: bs.Cues,
           data: []
         }
       }
       get segmentDataOffset() {
-        return (0, nU.P)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+        return (0, gI.M)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
       }
       allTracksAreKnown() {
-        for (const UU of this.output.tracks)
-          if (!UU.source._closed && !this.trackDatas.some((uU => uU.track === UU))) return !1;
+        for (const II of this.output.tracks)
+          if (!II.source._closed && !this.trackDatas.some((RI => RI.track === II))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const UU = this.trackDatas.map((UU => {
-          if ("video" === UU.type) return UU.info.decoderConfig.codec;
-          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
+        const II = this.trackDatas.map((II => {
+          if ("video" === II.type) return II.info.decoderConfig.codec;
+          if ("audio" === II.type) return II.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [UU.track.source._codec]
+          } [II.track.source._codec]
         }));
-        return (UU => {
-          let uU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isWebM ? "webm" : "x-matroska");
-          UU.codecStrings.length > 0 && (uU += `; codecs="${[...new Set(UU.codecStrings.filter(Boolean))].join(", ")}"`);
-          return uU
+        return (II => {
+          let RI = (II.hasVideo ? "video/" : II.hasAudio ? "audio/" : "application/") + (II.isWebM ? "webm" : "x-matroska");
+          II.codecStrings.length > 0 && (RI += `; codecs="${[...new Set(II.codecStrings.filter(Boolean))].join(", ")}"`);
+          return RI
         })({
-          isWebM: this.format instanceof BF,
-          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
-          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
-          codecStrings: UU
+          isWebM: this.format instanceof ts,
+          hasVideo: this.trackDatas.some((II => "video" === II.type)),
+          hasAudio: this.trackDatas.some((II => "audio" === II.type)),
+          codecStrings: II
         })
       }
-      getVideoTrackData(UU, uU, FU) {
-        const tU = this.trackDatas.find((uU => uU.track === UU));
-        if (tU) return tU;
-        (0, aU._)(FU, UU.source._codec), (0, nU.P)(FU), (0, nU.P)(FU.decoderConfig), (0, nU.P)(void 0 !== FU.decoderConfig.codedWidth), (0, nU.P)(void 0 !== FU.decoderConfig.codedHeight);
-        const gU = FU.decoderConfig.displayAspectWidth,
-          pU = FU.decoderConfig.displayAspectHeight,
-          NU = void 0 === gU || void 0 === pU ? null : (0, nU.gd)({
-            num: gU,
-            den: pU
+      getVideoTrackData(II, RI, sI) {
+        const WI = this.trackDatas.find((RI => RI.track === II));
+        if (WI) return WI;
+        (0, QI.cb)(sI, II.source._codec), (0, gI.M)(sI), (0, gI.M)(sI.decoderConfig), (0, gI.M)(void 0 !== sI.decoderConfig.codedWidth), (0, gI.M)(void 0 !== sI.decoderConfig.codedHeight);
+        const TI = sI.decoderConfig.displayAspectWidth,
+          eI = sI.decoderConfig.displayAspectHeight,
+          MI = void 0 === TI || void 0 === eI ? null : (0, gI.hd)({
+            num: TI,
+            den: eI
           }),
-          dU = {
-            track: UU,
+          OI = {
+            track: II,
             type: "video",
             info: {
-              width: FU.decoderConfig.codedWidth,
-              height: FU.decoderConfig.codedHeight,
-              aspectRatio: NU,
-              decoderConfig: FU.decoderConfig,
-              alphaMode: UU.metadata.canBeTransparent || (uU ? !!uU.sideData.alpha : null)
+              width: sI.decoderConfig.codedWidth,
+              height: sI.decoderConfig.codedHeight,
+              aspectRatio: MI,
+              decoderConfig: sI.decoderConfig,
+              alphaMode: II.metadata.canBeTransparent || (RI ? !!RI.sideData.alpha : null)
             },
             chunkQueue: [],
             lastWrittenMsTimestamp: null,
-            codecPrivate: FU.decoderConfig.description ?? null,
+            codecPrivate: sI.decoderConfig.description ?? null,
             closed: !1
           };
-        return "vp9" === UU.source._codec ? dU.codecPrivate = new Uint8Array((0, aU.I)(dU.info.decoderConfig.codec)) : "av1" === UU.source._codec ? dU.codecPrivate = new Uint8Array((0, aU.F)(dU.info.decoderConfig.codec)) : "prores" === UU.source._codec && (dU.codecPrivate = nU.ld.encode(FU.decoderConfig.codec)), this.trackDatas.push(dU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), dU
+        return "vp9" === II.source._codec ? OI.codecPrivate = new Uint8Array((0, QI.K)(OI.info.decoderConfig.codec)) : "av1" === II.source._codec ? OI.codecPrivate = new Uint8Array((0, QI.I)(OI.info.decoderConfig.codec)) : "prores" === II.source._codec && (OI.codecPrivate = gI.od.encode(sI.decoderConfig.codec)), this.trackDatas.push(OI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), OI
       }
-      getAudioTrackData(UU, uU, FU) {
-        const gU = this.trackDatas.find((uU => uU.track === UU));
-        if (gU) return gU;
-        (0, aU.T)(FU, UU.source._codec), (0, nU.P)(FU), (0, nU.P)(FU.decoderConfig);
-        const pU = {
-          ...FU.decoderConfig
+      getAudioTrackData(II, RI, sI) {
+        const TI = this.trackDatas.find((RI => RI.track === II));
+        if (TI) return TI;
+        (0, QI.Z)(sI, II.source._codec), (0, gI.M)(sI), (0, gI.M)(sI.decoderConfig);
+        const eI = {
+          ...sI.decoderConfig
         };
-        let dU = !1;
-        if ("aac" === UU.source._codec && !pU.description) {
-          if (!uU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const UU = dF(NU.tempFromBytes(uU.data));
-          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const FU = tU.e[UU.samplingFrequencyIndex],
-            aU = tU.d[UU.channelConfiguration];
-          if (void 0 === FU || void 0 === aU) throw new Error("Invalid ADTS frame header.");
-          pU.description = (0, tU.h)({
-            objectType: UU.objectType,
-            outputSampleRate: FU,
-            outputNumberOfChannels: aU
-          }), dU = !0
+        let OI = !1;
+        if ("aac" === II.source._codec && !eI.description) {
+          if (!RI) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const II = Os(MI.tempFromBytes(RI.data));
+          if (!II) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const sI = WI.c[II.samplingFrequencyIndex],
+            QI = WI.b[II.channelConfiguration];
+          if (void 0 === sI || void 0 === QI) throw new Error("Invalid ADTS frame header.");
+          eI.description = (0, WI.d)({
+            objectType: II.objectType,
+            outputSampleRate: sI,
+            outputNumberOfChannels: QI
+          }), OI = !0
         }
-        const AU = {
-          track: UU,
+        const lI = {
+          track: II,
           type: "audio",
           info: {
-            numberOfChannels: FU.decoderConfig.numberOfChannels,
-            sampleRate: FU.decoderConfig.sampleRate,
-            decoderConfig: pU,
-            requiresAdtsStripping: dU
+            numberOfChannels: sI.decoderConfig.numberOfChannels,
+            sampleRate: sI.decoderConfig.sampleRate,
+            decoderConfig: eI,
+            requiresAdtsStripping: OI
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: pU.description ?? null,
+          codecPrivate: eI.description ?? null,
           closed: !1
         };
-        return this.trackDatas.push(AU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), AU
+        return this.trackDatas.push(lI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), lI
       }
-      getSubtitleTrackData(UU, uU) {
-        const FU = this.trackDatas.find((uU => uU.track === UU));
-        if (FU) return FU;
-        (0, aU.W)(uU), (0, nU.P)(uU), (0, nU.P)(uU.config);
-        const tU = {
-          track: UU,
+      getSubtitleTrackData(II, RI) {
+        const sI = this.trackDatas.find((RI => RI.track === II));
+        if (sI) return sI;
+        (0, QI.ab)(RI), (0, gI.M)(RI), (0, gI.M)(RI.config);
+        const WI = {
+          track: II,
           type: "subtitle",
           info: {
-            config: uU.config
+            config: RI.config
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: nU.ld.encode(uU.config.description),
+          codecPrivate: gI.od.encode(RI.config.description),
           closed: !1
         };
-        return this.trackDatas.push(tU), this.trackDatas.sort(((UU, uU) => UU.track.id - uU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), tU
+        return this.trackDatas.push(WI), this.trackDatas.sort(((II, RI) => II.track.id - RI.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), WI
       }
-      async addEncodedVideoPacket(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addEncodedVideoPacket(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getVideoTrackData(UU, uU, FU);
-          tU.info.alphaMode ??= !!uU.sideData.alpha;
-          let aU = uU.data;
-          if ("prores" === UU.source._codec) {
-            if (aU.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
-            aU = aU.subarray(8)
+          const WI = this.getVideoTrackData(II, RI, sI);
+          WI.info.alphaMode ??= !!RI.sideData.alpha;
+          let QI = RI.data;
+          if ("prores" === II.source._codec) {
+            if (QI.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            QI = QI.subarray(8)
           }
-          const gU = "key" === uU.type;
-          this.validateTimestamp(tU.track, uU.timestamp, gU);
-          let pU = uU.timestamp,
-            NU = uU.duration;
-          void 0 !== UU.metadata.frameRate && (pU = (0, nU.Oc)(pU, UU.metadata.frameRate), NU = (0, nU.Oc)(NU, UU.metadata.frameRate));
-          const dU = tU.info.alphaMode ? uU.sideData.alpha ?? null : null,
-            AU = this.createInternalChunk(aU, pU, NU, uU.type, dU);
-          "vp9" === UU.source._codec && this.fixVP9ColorSpace(tU, AU), tU.chunkQueue.push(AU), await this.interleaveChunks()
+          const TI = "key" === RI.type;
+          this.validateTimestamp(WI.track, RI.timestamp, TI);
+          let eI = RI.timestamp,
+            MI = RI.duration;
+          void 0 !== II.metadata.frameRate && (eI = (0, gI.Pc)(eI, II.metadata.frameRate), MI = (0, gI.Pc)(MI, II.metadata.frameRate));
+          const OI = WI.info.alphaMode ? RI.sideData.alpha ?? null : null,
+            lI = this.createInternalChunk(QI, eI, MI, RI.type, OI);
+          "vp9" === II.source._codec && this.fixVP9ColorSpace(WI, lI), WI.chunkQueue.push(lI), await this.interleaveChunks()
         } finally {
-          tU()
+          WI()
         }
       }
-      async addEncodedAudioPacket(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addEncodedAudioPacket(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getAudioTrackData(UU, uU, FU);
-          let aU = uU.data;
-          if (tU.info.requiresAdtsStripping) {
-            const UU = dF(NU.tempFromBytes(aU));
-            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
-            const uU = null === UU.crcCheck ? 7 : 9;
-            aU = aU.subarray(uU)
+          const WI = this.getAudioTrackData(II, RI, sI);
+          let QI = RI.data;
+          if (WI.info.requiresAdtsStripping) {
+            const II = Os(MI.tempFromBytes(QI));
+            if (!II) throw new Error("Expected ADTS frame, didn't get one.");
+            const RI = null === II.crcCheck ? 7 : 9;
+            QI = QI.subarray(RI)
           }
-          const gU = "key" === uU.type;
-          this.validateTimestamp(tU.track, uU.timestamp, gU);
-          const pU = this.createInternalChunk(aU, uU.timestamp, uU.duration, uU.type);
-          tU.chunkQueue.push(pU), await this.interleaveChunks()
+          const TI = "key" === RI.type;
+          this.validateTimestamp(WI.track, RI.timestamp, TI);
+          const eI = this.createInternalChunk(QI, RI.timestamp, RI.duration, RI.type);
+          WI.chunkQueue.push(eI), await this.interleaveChunks()
         } finally {
-          tU()
+          WI()
         }
       }
-      async addSubtitleCue(UU, uU, FU) {
-        const tU = await this.mutex.acquire();
+      async addSubtitleCue(II, RI, sI) {
+        const WI = await this.mutex.acquire();
         try {
-          const tU = this.getSubtitleTrackData(UU, FU);
-          this.validateTimestamp(tU.track, uU.timestamp, !0);
-          let aU = uU.text;
-          const gU = Math.round(1e3 * uU.timestamp);
-          bU.e.lastIndex = 0, aU = aU.replace(bU.e, (UU => {
-            const uU = (0, bU.i)(UU.slice(1, -1)) - gU;
-            return `<${(0,bU.c)(uU)}>`
+          const WI = this.getSubtitleTrackData(II, sI);
+          this.validateTimestamp(WI.track, RI.timestamp, !0);
+          let QI = RI.text;
+          const TI = Math.round(1e3 * RI.timestamp);
+          wI.j.lastIndex = 0, QI = QI.replace(wI.j, (II => {
+            const RI = (0, wI.n)(II.slice(1, -1)) - TI;
+            return `<${(0,wI.f)(RI)}>`
           }));
-          const pU = nU.ld.encode(aU),
-            NU = `${uU.settings??""}\n${uU.identifier??""}\n${uU.notes??""}`,
-            dU = this.createInternalChunk(pU, uU.timestamp, uU.duration, "key", NU.trim() ? nU.ld.encode(NU) : null);
-          tU.chunkQueue.push(dU), await this.interleaveChunks()
+          const eI = gI.od.encode(QI),
+            MI = `${RI.settings??""}\n${RI.identifier??""}\n${RI.notes??""}`,
+            OI = this.createInternalChunk(eI, RI.timestamp, RI.duration, "key", MI.trim() ? gI.od.encode(MI) : null);
+          WI.chunkQueue.push(OI), await this.interleaveChunks()
         } finally {
-          tU()
+          WI()
         }
       }
       async interleaveChunks() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (UU || this.allTracksAreKnown()) {
-          UU: for (;;) {
-            let uU = null,
-              FU = 1 / 0;
-            for (const aU of this.trackDatas) {
-              if (!UU && 0 === aU.chunkQueue.length && !aU.closed) break UU;
-              aU.chunkQueue.length > 0 && aU.chunkQueue[0].timestamp < FU && (uU = aU, FU = aU.chunkQueue[0].timestamp)
+        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (II || this.allTracksAreKnown()) {
+          II: for (;;) {
+            let RI = null,
+              sI = 1 / 0;
+            for (const QI of this.trackDatas) {
+              if (!II && 0 === QI.chunkQueue.length && !QI.closed) break II;
+              QI.chunkQueue.length > 0 && QI.chunkQueue[0].timestamp < sI && (RI = QI, sI = QI.chunkQueue[0].timestamp)
             }
-            if (!uU) break;
-            const tU = uU.chunkQueue.shift();
-            this.writeBlock(uU, tU)
+            if (!RI) break;
+            const WI = RI.chunkQueue.shift();
+            this.writeBlock(RI, WI)
           }
-          UU || await this.writer.flush()
+          II || await this.writer.flush()
         }
       }
-      fixVP9ColorSpace(UU, uU) {
-        if ("key" !== uU.type) return;
-        if (!UU.info.decoderConfig.colorSpace || !UU.info.decoderConfig.colorSpace.matrix) return;
-        const FU = new eU.e(uU.data);
-        FU.skipBits(2);
-        const tU = FU.readBits(1),
-          aU = (FU.readBits(1) << 1) + tU;
-        3 === aU && FU.skipBits(1);
-        if (FU.readBits(1)) return;
-        if (0 !== FU.readBits(1)) return;
-        FU.skipBits(2);
-        if (4817730 !== FU.readBits(24)) return;
-        aU >= 2 && FU.skipBits(1);
-        const gU = {
+      fixVP9ColorSpace(II, RI) {
+        if ("key" !== RI.type) return;
+        if (!II.info.decoderConfig.colorSpace || !II.info.decoderConfig.colorSpace.matrix) return;
+        const sI = new XI.e(RI.data);
+        sI.skipBits(2);
+        const WI = sI.readBits(1),
+          QI = (sI.readBits(1) << 1) + WI;
+        3 === QI && sI.skipBits(1);
+        if (sI.readBits(1)) return;
+        if (0 !== sI.readBits(1)) return;
+        sI.skipBits(2);
+        if (4817730 !== sI.readBits(24)) return;
+        QI >= 2 && sI.skipBits(1);
+        const TI = {
           rgb: 7,
           bt709: 2,
           bt470bg: 1,
           smpte170m: 3
-        } [UU.info.decoderConfig.colorSpace.matrix];
-        (0, nU.yd)(uU.data, FU.pos, FU.pos + 3, gU)
+        } [II.info.decoderConfig.colorSpace.matrix];
+        (0, gI.Dd)(RI.data, sI.pos, sI.pos + 3, TI)
       }
-      createInternalChunk(UU, uU, FU, tU) {
+      createInternalChunk(II, RI, sI, WI) {
         return {
-          data: UU,
-          type: tU,
-          timestamp: uU,
-          duration: FU,
+          data: II,
+          type: WI,
+          timestamp: RI,
+          duration: sI,
           additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
         }
       }
-      writeBlock(UU, uU) {
+      writeBlock(II, RI) {
         this.segment || this.createSegment();
-        const FU = Math.round(1e3 * uU.timestamp),
-          tU = this.trackDatas.every((FU => {
-            if (UU === FU) return "key" === uU.type;
-            const tU = FU.chunkQueue[0];
-            return tU ? "key" === tU.type : FU.closed
+        const sI = Math.round(1e3 * RI.timestamp),
+          WI = this.trackDatas.every((sI => {
+            if (II === sI) return "key" === RI.type;
+            const WI = sI.chunkQueue[0];
+            return WI ? "key" === WI.type : sI.closed
           }));
-        let aU = !1;
+        let QI = !1;
         if (this.currentCluster) {
-          (0, nU.P)(null !== this.currentClusterStartMsTimestamp), (0, nU.P)(null !== this.currentClusterMaxMsTimestamp);
-          const UU = FU - this.currentClusterStartMsTimestamp;
-          aU = tU && FU > this.currentClusterMaxMsTimestamp && UU >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || UU > 32767
-        } else aU = !0;
-        aU && this.createNewCluster(FU);
-        const gU = FU - this.currentClusterStartMsTimestamp;
-        if (gU < -32768) {
+          (0, gI.M)(null !== this.currentClusterStartMsTimestamp), (0, gI.M)(null !== this.currentClusterMaxMsTimestamp);
+          const II = sI - this.currentClusterStartMsTimestamp;
+          QI = WI && sI > this.currentClusterMaxMsTimestamp && II >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || II > 32767
+        } else QI = !0;
+        QI && this.createNewCluster(sI);
+        const TI = sI - this.currentClusterStartMsTimestamp;
+        if (TI < -32768) {
           if (!this.warnedAboutTooNegativeTimestamp) {
-            const UU = this.format instanceof BF ? "WebM" : "Matroska";
-            pU.b._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${UU}.`), this.warnedAboutTooNegativeTimestamp = !0
+            const II = this.format instanceof ts ? "WebM" : "Matroska";
+            eI.e._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${II}.`), this.warnedAboutTooNegativeTimestamp = !0
           }
           return
         }
-        const NU = new Uint8Array(4),
-          dU = new DataView(NU.buffer);
-        dU.setUint8(0, 128 | UU.track.id), dU.setInt16(1, gU, !1);
-        const AU = Math.round(1e3 * uU.duration);
-        if (!!uU.additions || "subtitle" === UU.type) {
-          const tU = {
-            id: CF.BlockGroup,
+        const MI = new Uint8Array(4),
+          OI = new DataView(MI.buffer);
+        OI.setUint8(0, 128 | II.track.id), OI.setInt16(1, TI, !1);
+        const lI = Math.round(1e3 * RI.duration);
+        if (!!RI.additions || "subtitle" === II.type) {
+          const WI = {
+            id: bs.BlockGroup,
             data: [{
-              id: CF.Block,
-              data: [NU, uU.data]
-            }, "delta" === uU.type ? {
-              id: CF.ReferenceBlock,
-              data: new bF(UU.lastWrittenMsTimestamp - FU)
-            } : null, uU.additions ? {
-              id: CF.BlockAdditions,
+              id: bs.Block,
+              data: [MI, RI.data]
+            }, "delta" === RI.type ? {
+              id: bs.ReferenceBlock,
+              data: new Es(II.lastWrittenMsTimestamp - sI)
+            } : null, RI.additions ? {
+              id: bs.BlockAdditions,
               data: [{
-                id: CF.BlockMore,
+                id: bs.BlockMore,
                 data: [{
-                  id: CF.BlockAddID,
+                  id: bs.BlockAddID,
                   data: 1
                 }, {
-                  id: CF.BlockAdditional,
-                  data: uU.additions
+                  id: bs.BlockAdditional,
+                  data: RI.additions
                 }]
               }]
-            } : null, AU > 0 ? {
-              id: CF.BlockDuration,
-              data: AU
+            } : null, lI > 0 ? {
+              id: bs.BlockDuration,
+              data: lI
             } : null]
           };
-          this.ebmlWriter.writeEBML(tU)
+          this.ebmlWriter.writeEBML(WI)
         } else {
-          dU.setUint8(3, Number("key" === uU.type) << 7);
-          const UU = {
-            id: CF.SimpleBlock,
-            data: [NU, uU.data]
+          OI.setUint8(3, Number("key" === RI.type) << 7);
+          const II = {
+            id: bs.SimpleBlock,
+            data: [MI, RI.data]
           };
-          this.ebmlWriter.writeEBML(UU)
+          this.ebmlWriter.writeEBML(II)
         }
-        this.startTimestamp = Math.min(this.startTimestamp, FU), this.endTimestamp = Math.max(this.endTimestamp, FU + AU), UU.lastWrittenMsTimestamp = FU, this.trackDatasInCurrentCluster.has(UU) || this.trackDatasInCurrentCluster.set(UU, {
-          firstMsTimestamp: FU
-        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, FU)
+        this.startTimestamp = Math.min(this.startTimestamp, sI), this.endTimestamp = Math.max(this.endTimestamp, sI + lI), II.lastWrittenMsTimestamp = sI, this.trackDatasInCurrentCluster.has(II) || this.trackDatasInCurrentCluster.set(II, {
+          firstMsTimestamp: sI
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, sI)
       }
-      createNewCluster(UU) {
-        UU = Math.max(0, UU), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
-          id: CF.Cluster,
+      createNewCluster(II) {
+        II = Math.max(0, II), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: bs.Cluster,
           size: this.format._options.appendOnly ? -1 : 5,
           data: [{
-            id: CF.Timestamp,
-            data: UU
+            id: bs.Timestamp,
+            data: II
           }]
-        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = UU, this.currentClusterMaxMsTimestamp = UU, this.trackDatasInCurrentCluster.clear()
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = II, this.currentClusterMaxMsTimestamp = II, this.trackDatasInCurrentCluster.clear()
       }
       finalizeCurrentCluster() {
-        if ((0, nU.P)(this.currentCluster), !this.format._options.appendOnly) {
-          const UU = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
-            uU = this.writer.getPos();
-          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(UU, 5), this.writer.seek(uU)
+        if ((0, gI.M)(this.currentCluster), !this.format._options.appendOnly) {
+          const II = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            RI = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(II, 5), this.writer.seek(RI)
         }
         if (this.format._options.onCluster) {
-          (0, nU.P)(null !== this.currentClusterStartMsTimestamp);
+          (0, gI.M)(null !== this.currentClusterStartMsTimestamp);
           const {
-            data: UU,
-            start: uU
+            data: II,
+            start: RI
           } = this.writer.stopTrackingWrites();
-          this.format._options.onCluster(UU, uU, this.currentClusterStartMsTimestamp / 1e3)
+          this.format._options.onCluster(II, RI, this.currentClusterStartMsTimestamp / 1e3)
         }
-        const UU = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
-          uU = new Map;
-        for (const [tU, {
-            firstMsTimestamp: aU
-          }] of this.trackDatasInCurrentCluster) uU.has(aU) || uU.set(aU, []), uU.get(aU).push(tU);
-        const FU = [...uU.entries()].sort(((UU, uU) => UU[0] - uU[0]));
-        for (const [tU, aU] of FU)(0, nU.P)(this.cues), this.cues.data.push({
-          id: CF.CuePoint,
+        const II = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          RI = new Map;
+        for (const [WI, {
+            firstMsTimestamp: QI
+          }] of this.trackDatasInCurrentCluster) RI.has(QI) || RI.set(QI, []), RI.get(QI).push(WI);
+        const sI = [...RI.entries()].sort(((II, RI) => II[0] - RI[0]));
+        for (const [WI, QI] of sI)(0, gI.M)(this.cues), this.cues.data.push({
+          id: bs.CuePoint,
           data: [{
-            id: CF.CueTime,
-            data: Math.max(0, tU)
-          }, ...aU.map((uU => ({
-            id: CF.CueTrackPositions,
+            id: bs.CueTime,
+            data: Math.max(0, WI)
+          }, ...QI.map((RI => ({
+            id: bs.CueTrackPositions,
             data: [{
-              id: CF.CueTrack,
-              data: uU.track.id
+              id: bs.CueTrack,
+              data: RI.track.id
             }, {
-              id: CF.CueClusterPosition,
-              data: UU
+              id: bs.CueClusterPosition,
+              data: II
             }]
           })))]
         })
       }
-      async onTrackClose(UU) {
-        const uU = await this.mutex.acquire(),
-          FU = this.trackDatas.find((uU => uU.track === UU));
-        FU && (FU.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), uU()
+      async onTrackClose(II) {
+        const RI = await this.mutex.acquire(),
+          sI = this.trackDatas.find((RI => RI.track === II));
+        sI && (sI.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), RI()
       }
       async finalize() {
-        const UU = await this.mutex.acquire();
+        const II = await this.mutex.acquire();
         this.allTracksKnown.resolve();
-        for (const uU of this.trackDatas) uU.closed = !0;
-        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, nU.P)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
-          const UU = this.writer.getPos() - this.segmentDataOffset;
-          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(UU, 6);
-          const uU = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
-          this.segmentDuration.data = new eF(uU), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, nU.P)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        for (const RI of this.trackDatas) RI.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, gI.M)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const II = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(II, 6);
+          const RI = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new ws(RI), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, gI.M)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
         }
-        UU()
+        II()
       }
     }
-    const yF = new Uint32Array(256);
-    for (let MF = 0; MF < 256; MF++) {
-      let UU = MF << 24;
-      for (let uU = 0; uU < 8; uU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
-      yF[MF] = UU >>> 0 & 4294967295
+    const ds = new Uint32Array(256);
+    for (let fs = 0; fs < 256; fs++) {
+      let II = fs << 24;
+      for (let RI = 0; RI < 8; RI++) II = 2147483648 & II ? II << 1 ^ 79764919 : II << 1;
+      ds[fs] = II >>> 0 & 4294967295
     }
     new Uint8Array([9, 240]), new Uint8Array([70, 1]);
-    const cF = new Uint32Array(256);
-    for (let MF = 0; MF < 256; MF++) {
-      let UU = MF << 24;
-      for (let uU = 0; uU < 8; uU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
-      cF[MF] = UU >>> 0 & 4294967295
+    const ns = new Uint32Array(256);
+    for (let fs = 0; fs < 256; fs++) {
+      let II = fs << 24;
+      for (let RI = 0; RI < 8; RI++) II = 2147483648 & II ? II << 1 ^ 79764919 : II << 1;
+      ns[fs] = II >>> 0 & 4294967295
     }
-    const zF = UU => {
-        let uU = 4294967295;
-        for (let FU = 0; FU < UU.length; FU++) {
-          const tU = UU[FU];
-          uU = (uU << 8 ^ cF[uU >>> 24 ^ tU]) >>> 0
+    const Zs = II => {
+        let RI = 4294967295;
+        for (let sI = 0; sI < II.length; sI++) {
+          const WI = II[sI];
+          RI = (RI << 8 ^ ns[RI >>> 24 ^ WI]) >>> 0
         }
-        return uU
+        return RI
       },
-      JF = new Uint8Array(16);
+      Ls = new Uint8Array(16);
     {
-      const UU = (0, nU.qd)(JF);
-      JF[0] = 0, UU.setUint16(1, 45069, !1), UU.setUint16(3, 1, !1), JF[5] = 193, JF[6] = 0, JF[7] = 0, UU.setUint16(8, 1, !1), UU.setUint16(10, 61440, !1), UU.setUint32(12, zF(JF.subarray(0, 12)), !1)
+      const II = (0, gI.qd)(Ls);
+      Ls[0] = 0, II.setUint16(1, 45069, !1), II.setUint16(3, 1, !1), Ls[5] = 193, Ls[6] = 0, Ls[7] = 0, II.setUint16(8, 1, !1), II.setUint16(10, 61440, !1), II.setUint32(12, Zs(Ls.subarray(0, 12)), !1)
     }
-    var SF;
-    FU(43425);
-    ! function(UU) {
-      UU[UU.PCM = 1] = "PCM", UU[UU.IEEE_FLOAT = 3] = "IEEE_FLOAT", UU[UU.ALAW = 6] = "ALAW", UU[UU.MULAW = 7] = "MULAW", UU[UU.EXTENSIBLE = 65534] = "EXTENSIBLE"
-    }(SF || (SF = {}));
-    FU(43429), FU(43438), FU(43348);
-    class ZF {
+    var Cs;
+    sI(43261);
+    ! function(II) {
+      II[II.PCM = 1] = "PCM", II[II.IEEE_FLOAT = 3] = "IEEE_FLOAT", II[II.ALAW = 6] = "ALAW", II[II.MULAW = 7] = "MULAW", II[II.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(Cs || (Cs = {}));
+    sI(43268), sI(43274), sI(43194);
+    class Fs {
       get supportsVideoRotationMetadata() {
         return this.supportsVideoTransformationMetadata
       }
       getSupportedVideoCodecs() {
-        return this.getSupportedCodecs().filter((UU => aU.v.includes(UU)))
+        return this.getSupportedCodecs().filter((II => QI.w.includes(II)))
       }
       getSupportedAudioCodecs() {
-        return this.getSupportedCodecs().filter((UU => aU.d.includes(UU)))
+        return this.getSupportedCodecs().filter((II => QI.e.includes(II)))
       }
       getSupportedSubtitleCodecs() {
-        return this.getSupportedCodecs().filter((UU => aU.r.includes(UU)))
+        return this.getSupportedCodecs().filter((II => QI.u.includes(II)))
       }
-      _codecUnsupportedHint(UU) {
+      _codecUnsupportedHint(II) {
         return ""
       }
       _isFragmentedIsobmff() {
         return !1
       }
     }
-    class jF extends ZF {
+    class is extends Fs {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (void 0 !== UU.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(UU.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
-        if (void 0 !== UU.minimumFragmentDuration && (!(0, nU.Tb)(UU.minimumFragmentDuration) || UU.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
-        if (void 0 !== UU.onFtyp && "function" !== typeof UU.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
-        if (void 0 !== UU.onMoov && "function" !== typeof UU.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
-        if (void 0 !== UU.onMdat && "function" !== typeof UU.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
-        if (void 0 !== UU.onMoof && "function" !== typeof UU.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
-        if (void 0 !== UU.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(UU.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
-        super(), this._options = UU
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (void 0 !== II.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(II.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== II.minimumFragmentDuration && (!(0, gI.Sb)(II.minimumFragmentDuration) || II.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== II.onFtyp && "function" !== typeof II.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== II.onMoov && "function" !== typeof II.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== II.onMdat && "function" !== typeof II.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== II.onMoof && "function" !== typeof II.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== II.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(II.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = II
       }
       getSupportedTrackCounts() {
-        const UU = 2 ** 32 - 1;
+        const II = 2 ** 32 - 1;
         return {
           video: {
             min: 0,
-            max: UU
+            max: II
           },
           audio: {
             min: 0,
-            max: UU
+            max: II
           },
           subtitle: {
             min: 0,
-            max: UU
+            max: II
           },
           total: {
             min: 0,
-            max: UU
+            max: II
           }
         }
       }
@@ -6183,16 +6183,16 @@ export const modules = {
       get negativeTimestampSupport() {
         return "full"
       }
-      _createMuxer(UU) {
-        return new xF(UU, this)
+      _createMuxer(II) {
+        return new qs(II, this)
       }
       _isFragmentedIsobmff() {
         return "fragmented" === this._options.fastStart
       }
     }
-    class QF extends jF {
-      constructor(UU) {
-        super(UU)
+    class ms extends is {
+      constructor(II) {
+        super(II)
       }
       get _name() {
         return "MP4"
@@ -6204,15 +6204,15 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aU.v, ...aU.j, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aU.r]
+        return [...QI.w, ...QI.m, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...QI.u]
       }
-      _codecUnsupportedHint(UU) {
-        return (new IF).getSupportedCodecs().includes(UU) ? " Switching to MOV will grant support for this codec." : ""
+      _codecUnsupportedHint(II) {
+        return (new Ds).getSupportedCodecs().includes(II) ? " Switching to MOV will grant support for this codec." : ""
       }
     }
-    class rF extends jF {
-      constructor(UU) {
-        super(UU)
+    class Vs extends is {
+      constructor(II) {
+        super(II)
       }
       get _name() {
         return "CMAF"
@@ -6224,12 +6224,12 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aU.v, ...aU.j, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aU.r]
+        return [...QI.w, ...QI.m, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...QI.u]
       }
     }
-    class IF extends jF {
-      constructor(UU) {
-        super(UU)
+    class Ds extends is {
+      constructor(II) {
+        super(II)
       }
       get _name() {
         return "MOV"
@@ -6241,47 +6241,47 @@ export const modules = {
         return "video/quicktime"
       }
       getSupportedCodecs() {
-        return [...aU.v, ...aU.d]
+        return [...QI.w, ...QI.e]
       }
-      _codecUnsupportedHint(UU) {
-        return (new QF).getSupportedCodecs().includes(UU) ? " Switching to MP4 will grant support for this codec." : ""
+      _codecUnsupportedHint(II) {
+        return (new ms).getSupportedCodecs().includes(II) ? " Switching to MP4 will grant support for this codec." : ""
       }
     }
-    class kF extends ZF {
+    class Bs extends Fs {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (void 0 !== UU.appendOnly && "boolean" !== typeof UU.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
-        if (void 0 !== UU.minimumClusterDuration && (!(0, nU.Tb)(UU.minimumClusterDuration) || UU.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
-        if (void 0 !== UU.onEbmlHeader && "function" !== typeof UU.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
-        if (void 0 !== UU.onSegmentHeader && "function" !== typeof UU.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
-        if (void 0 !== UU.onCluster && "function" !== typeof UU.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
-        super(), this._options = UU
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (void 0 !== II.appendOnly && "boolean" !== typeof II.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== II.minimumClusterDuration && (!(0, gI.Sb)(II.minimumClusterDuration) || II.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== II.onEbmlHeader && "function" !== typeof II.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== II.onSegmentHeader && "function" !== typeof II.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== II.onCluster && "function" !== typeof II.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = II
       }
-      _createMuxer(UU) {
-        return new EF(UU, this)
+      _createMuxer(II) {
+        return new rs(II, this)
       }
       get _name() {
         return "Matroska"
       }
       getSupportedTrackCounts() {
-        const UU = 127;
+        const II = 127;
         return {
           video: {
             min: 0,
-            max: UU
+            max: II
           },
           audio: {
             min: 0,
-            max: UU
+            max: II
           },
           subtitle: {
             min: 0,
-            max: UU
+            max: II
           },
           total: {
             min: 0,
-            max: UU
+            max: II
           }
         }
       }
@@ -6292,7 +6292,7 @@ export const modules = {
         return "video/x-matroska"
       }
       getSupportedCodecs() {
-        return [...aU.v, ...aU.j, ...aU.n.filter((UU => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(UU))), ...aU.r]
+        return [...QI.w, ...QI.m, ...QI.t.filter((II => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(II))), ...QI.u]
       }
       get supportsVideoTransformationMetadata() {
         return !1
@@ -6304,12 +6304,12 @@ export const modules = {
         return "prefer-non-negative"
       }
     }
-    class BF extends kF {
-      constructor(UU) {
-        super(UU)
+    class ts extends Bs {
+      constructor(II) {
+        super(II)
       }
       getSupportedCodecs() {
-        return [...aU.v.filter((UU => ["vp8", "vp9", "av1"].includes(UU))), ...aU.d.filter((UU => ["opus", "vorbis"].includes(UU))), ...aU.r]
+        return [...QI.w.filter((II => ["vp8", "vp9", "av1"].includes(II))), ...QI.e.filter((II => ["opus", "vorbis"].includes(II))), ...QI.u]
       }
       get _name() {
         return "WebM"
@@ -6320,28 +6320,28 @@ export const modules = {
       get mimeType() {
         return "video/webm"
       }
-      _codecUnsupportedHint(UU) {
-        return (new kF).getSupportedCodecs().includes(UU) ? " Switching to MKV will grant support for this codec." : ""
+      _codecUnsupportedHint(II) {
+        return (new Bs).getSupportedCodecs().includes(II) ? " Switching to MKV will grant support for this codec." : ""
       }
     }
   },
-  43348: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => CU
+  43194: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => kI
     });
-    var tU = FU(43354),
-      aU = FU(43361),
-      gU = FU(43365),
-      pU = FU(43438),
-      nU = FU(43414),
-      NU = FU(43406),
-      dU = FU(43392),
-      AU = FU(43425),
-      oU = FU(43382);
-    const WU = ["video", "audio", "subtitle"];
-    class KU {
-      constructor(UU, uU, FU, tU, aU) {
-        this.id = UU, this.output = uU, this.type = FU, this.source = tU, this.metadata = aU
+    var WI = sI(43200),
+      QI = sI(43204),
+      TI = sI(43206),
+      eI = sI(43274),
+      gI = sI(43253),
+      MI = sI(43244),
+      OI = sI(43227),
+      lI = sI(43261),
+      AI = sI(43215);
+    const cI = ["video", "audio", "subtitle"];
+    class zI {
+      constructor(II, RI, sI, WI, QI) {
+        this.id = II, this.output = RI, this.type = sI, this.source = WI, this.metadata = QI
       }
       isVideoTrack() {
         return "video" === this.type
@@ -6352,95 +6352,95 @@ export const modules = {
       isSubtitleTrack() {
         return "subtitle" === this.type
       }
-      canBePairedWith(UU) {
-        if (!(UU instanceof KU)) throw new TypeError("other must be an OutputTrack.");
-        if (this === UU) return !1;
-        const uU = (0, tU.md)(this.metadata.group),
-          FU = (0, tU.md)(UU.metadata.group);
-        for (const tU of uU) {
-          if (this.type !== UU.type && FU.some((UU => tU === UU))) return !0;
-          if (FU.some((UU => tU._pairedGroups.has(UU)))) return !0
+      canBePairedWith(II) {
+        if (!(II instanceof zI)) throw new TypeError("other must be an OutputTrack.");
+        if (this === II) return !1;
+        const RI = (0, WI.pd)(this.metadata.group),
+          sI = (0, WI.pd)(II.metadata.group);
+        for (const WI of RI) {
+          if (this.type !== II.type && sI.some((II => WI === II))) return !0;
+          if (sI.some((II => WI._pairedGroups.has(II)))) return !0
         }
         return !1
       }
     }
-    class xU extends KU {
-      constructor(UU, uU, FU, tU) {
-        super(UU, uU, "video", FU, tU)
+    class JI extends zI {
+      constructor(II, RI, sI, WI) {
+        super(II, RI, "video", sI, WI)
       }
     }
-    class LU extends KU {
-      constructor(UU, uU, FU, tU) {
-        super(UU, uU, "audio", FU, tU)
+    class qI extends zI {
+      constructor(II, RI, sI, WI) {
+        super(II, RI, "audio", sI, WI)
       }
     }
-    class eU extends KU {
-      constructor(UU, uU, FU, tU) {
-        super(UU, uU, "subtitle", FU, tU)
+    class XI extends zI {
+      constructor(II, RI, sI, WI) {
+        super(II, RI, "subtitle", sI, WI)
       }
     }
-    class bU {
+    class wI {
       constructor() {
         this._pairedGroups = new Set
       }
-      pairWith(UU) {
-        if (!(UU instanceof bU)) throw new TypeError("other must be an OutputTrackGroup.");
-        if (this === UU) throw new TypeError("Cannot pair a group with itself.");
-        this._pairedGroups.add(UU), UU._pairedGroups.add(this)
+      pairWith(II) {
+        if (!(II instanceof wI)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === II) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(II), II._pairedGroups.add(this)
       }
     }
-    const qU = UU => {
-      if (!UU || "object" !== typeof UU) throw new TypeError("metadata must be an object.");
-      if (void 0 !== UU.languageCode && !(0, tU.Mb)(UU.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
-      if (void 0 !== UU.name && "string" !== typeof UU.name) throw new TypeError("metadata.name, when provided, must be a string.");
-      if (void 0 !== UU.disposition && (0, aU.q)(UU.disposition), void 0 !== UU.maximumPacketCount && (!Number.isInteger(UU.maximumPacketCount) || UU.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
-      if (void 0 !== UU.bitrate && (!Number.isFinite(UU.bitrate) || UU.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
-      if (void 0 !== UU.averageBitrate && (!Number.isFinite(UU.averageBitrate) || UU.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
-      if (void 0 !== UU.group && !(UU.group instanceof bU) && (!Array.isArray(UU.group) || UU.group.some((UU => !(UU instanceof bU))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    const EI = II => {
+      if (!II || "object" !== typeof II) throw new TypeError("metadata must be an object.");
+      if (void 0 !== II.languageCode && !(0, WI.Lb)(II.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== II.name && "string" !== typeof II.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== II.disposition && (0, QI.l)(II.disposition), void 0 !== II.maximumPacketCount && (!Number.isInteger(II.maximumPacketCount) || II.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== II.bitrate && (!Number.isFinite(II.bitrate) || II.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== II.averageBitrate && (!Number.isFinite(II.averageBitrate) || II.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== II.group && !(II.group instanceof wI) && (!Array.isArray(II.group) || II.group.some((II => !(II instanceof wI))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
     };
-    class CU extends tU.m {
+    class kI extends WI.m {
       get target() {
-        const UU = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
-        if (this._rootTargetPromise) throw new TypeError(UU);
-        const uU = this._getRootTarget();
-        if ((0, tU._b)(uU)) throw new TypeError(UU);
-        return uU
+        const II = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(II);
+        const RI = this._getRootTarget();
+        if ((0, WI._b)(RI)) throw new TypeError(II);
+        return RI
       }
-      constructor(UU) {
-        if (super(), this.state = "pending", this.defaultTrackGroup = new bU, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new tU.d, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (!(UU.format instanceof gU.m)) throw new TypeError("options.format must be an OutputFormat.");
-        if (!(UU.target instanceof nU.g || UU.target instanceof nU.f)) throw new TypeError("options.target must be a Target or a PathedTarget.");
-        if (UU.target instanceof nU.g && this._rememberTarget(UU.target), void 0 !== UU.initTarget && !(UU.initTarget instanceof nU.g) && "function" !== typeof UU.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
-        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        this.format = UU.format, this.Mo = UU.target, this._onFinalize = UU.onFinalize ?? null, this._initTarget = UU.initTarget ?? null, this._initTarget instanceof nU.g && this._rememberTarget(this._initTarget), this._muxer = UU.format._createMuxer(this)
+      constructor(II) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new wI, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new WI.c, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (!(II.format instanceof TI.m)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(II.target instanceof gI.h || II.target instanceof gI.g)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (II.target instanceof gI.h && this._rememberTarget(II.target), void 0 !== II.initTarget && !(II.initTarget instanceof gI.h) && "function" !== typeof II.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== II.onFinalize && "function" !== typeof II.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = II.format, this.ZA = II.target, this._onFinalize = II.onFinalize ?? null, this._initTarget = II.initTarget ?? null, this._initTarget instanceof gI.h && this._rememberTarget(this._initTarget), this._muxer = II.format._createMuxer(this)
       }
-      _getTargetValidated(UU) {
-        (0, tU.P)(this.Mo instanceof nU.f);
-        const uU = this.Mo.getTarget(UU),
-          FU = UU => {
-            if (!(UU instanceof nU.g)) throw new TypeError("getTarget must return a Target.");
-            return UU
+      _getTargetValidated(II) {
+        (0, WI.M)(this.ZA instanceof gI.g);
+        const RI = this.ZA.getTarget(II),
+          sI = II => {
+            if (!(II instanceof gI.h)) throw new TypeError("getTarget must return a Target.");
+            return II
           };
-        return (0, tU._b)(uU) ? uU.then(FU) : FU(uU)
+        return (0, WI._b)(RI) ? RI.then(sI) : sI(RI)
       }
-      async _getTarget(UU) {
-        (0, tU.P)(this.Mo instanceof nU.f);
-        const uU = await this._getTargetValidated(UU);
+      async _getTarget(II) {
+        (0, WI.M)(this.ZA instanceof gI.g);
+        const RI = await this._getTargetValidated(II);
         return this._emit("target", {
-          target: uU,
-          request: UU,
-          isRoot: UU.isRoot
-        }), "canceled" === this.state ? await uU._close() : this._rememberTarget(uU), uU
+          target: RI,
+          request: II,
+          isRoot: II.isRoot
+        }), "canceled" === this.state ? await RI._close() : this._rememberTarget(RI), RI
       }
-      _rememberTarget(UU) {
-        this._unfinalizedTargets.add(UU), UU.on("finalized", (() => this._unfinalizedTargets.delete(UU)), {
+      _rememberTarget(II) {
+        this._unfinalizedTargets.add(II), II.on("finalized", (() => this._unfinalizedTargets.delete(II)), {
           once: !0
         })
       }
       async _getInitTarget() {
-        if ((0, tU.P)(null !== this._initTarget), this._initTarget instanceof nU.g) return this._initTarget;
-        const UU = await this._initTarget();
-        return "canceled" === this.state ? await UU._close() : this._rememberTarget(UU), UU
+        if ((0, WI.M)(null !== this._initTarget), this._initTarget instanceof gI.h) return this._initTarget;
+        const II = await this._initTarget();
+        return "canceled" === this.state ? await II._close() : this._rememberTarget(II), II
       }
       _hasInitTarget() {
         return null !== this._initTarget
@@ -6448,129 +6448,129 @@ export const modules = {
       _getRootTarget() {
         if (this._rootTarget) return this._rootTarget;
         if (this._rootTargetPromise) return this._rootTargetPromise;
-        if (this.Mo instanceof nU.g) return this._emit("target", {
-          target: this.Mo,
+        if (this.ZA instanceof gI.h) return this._emit("target", {
+          target: this.ZA,
           request: null,
           isRoot: !0
-        }), this._rootTarget = this.Mo, this.Mo;
-        const UU = {
-            path: this.Mo.rootPath,
+        }), this._rootTarget = this.ZA, this.ZA;
+        const II = {
+            path: this.ZA.rootPath,
             isRoot: !0,
             mimeType: this.format.mimeType
           },
-          uU = this._getTargetValidated(UU),
-          FU = uU => ("canceled" === this.state ? uU._close() : this._rememberTarget(uU), this._emit("target", {
-            target: uU,
-            request: UU,
+          RI = this._getTargetValidated(II),
+          sI = RI => ("canceled" === this.state ? RI._close() : this._rememberTarget(RI), this._emit("target", {
+            target: RI,
+            request: II,
             isRoot: !0
-          }), this._rootTarget = uU, uU);
-        return (0, tU._b)(uU) ? this._rootTargetPromise = uU.then(FU) : FU(uU)
+          }), this._rootTarget = RI, RI);
+        return (0, WI._b)(RI) ? this._rootTargetPromise = RI.then(sI) : sI(RI)
       }
-      _getRootWriter(UU) {
+      _getRootWriter(II) {
         return this._rootWriterPromise ??= (async () => {
-          const uU = await this._getRootTarget(),
-            FU = new NU.d(uU, "boolean" === typeof UU ? UU : UU(uU));
-          return FU.start(), FU
+          const RI = await this._getRootTarget(),
+            sI = new MI.c(RI, "boolean" === typeof II ? II : II(RI));
+          return sI.start(), sI
         })()
       }
-      addVideoTrack(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(UU instanceof pU.q)) throw new TypeError("source must be a VideoSource.");
-        if (qU(uU), void 0 !== uU.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError(`Invalid video rotation: ${uU.rotation}. Has to be 0, 90, 180 or 270.`);
-        if (void 0 !== uU.flip && "boolean" !== typeof uU.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
-        if (void 0 !== uU.transformationMatrix && (!Array.isArray(uU.transformationMatrix) || 9 !== uU.transformationMatrix.length || !uU.transformationMatrix.every((UU => Number.isFinite(UU))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
-        if (void 0 !== uU.frameRate && (!Number.isFinite(uU.frameRate) || uU.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${uU.frameRate}. Must be a positive number.`);
-        if (void 0 !== uU.hasOnlyKeyPackets && "boolean" !== typeof uU.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
-        if (void 0 !== uU.canBeTransparent && "boolean" !== typeof uU.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
-        if (void 0 !== uU.decoderConfig && (0, oU._)({
-            decoderConfig: uU.decoderConfig
-          }, UU._codec), void 0 !== uU.primingPacket) {
-          if (!(uU.primingPacket instanceof AU.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === uU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addVideoTrack(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(II instanceof eI.l)) throw new TypeError("source must be a VideoSource.");
+        if (EI(RI), void 0 !== RI.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError(`Invalid video rotation: ${RI.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== RI.flip && "boolean" !== typeof RI.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== RI.transformationMatrix && (!Array.isArray(RI.transformationMatrix) || 9 !== RI.transformationMatrix.length || !RI.transformationMatrix.every((II => Number.isFinite(II))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== RI.frameRate && (!Number.isFinite(RI.frameRate) || RI.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${RI.frameRate}. Must be a positive number.`);
+        if (void 0 !== RI.hasOnlyKeyPackets && "boolean" !== typeof RI.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== RI.canBeTransparent && "boolean" !== typeof RI.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== RI.decoderConfig && (0, AI.cb)({
+            decoderConfig: RI.decoderConfig
+          }, II._codec), void 0 !== RI.primingPacket) {
+          if (!(RI.primingPacket instanceof lI.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === RI.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const FU = {
-          ...uU
+        const sI = {
+          ...RI
         };
-        return FU.group ??= this.defaultTrackGroup, this._addTrack(new xU(this.tracks.length + 1, this, UU, FU))
+        return sI.group ??= this.defaultTrackGroup, this._addTrack(new JI(this.tracks.length + 1, this, II, sI))
       }
-      addAudioTrack(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(UU instanceof pU.c)) throw new TypeError("source must be an AudioSource.");
-        if (qU(uU), void 0 !== uU.decoderConfig && (0, oU.T)({
-            decoderConfig: uU.decoderConfig
-          }, UU._codec), void 0 !== uU.primingPacket) {
-          if (!(uU.primingPacket instanceof AU.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === uU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addAudioTrack(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(II instanceof eI.b)) throw new TypeError("source must be an AudioSource.");
+        if (EI(RI), void 0 !== RI.decoderConfig && (0, AI.Z)({
+            decoderConfig: RI.decoderConfig
+          }, II._codec), void 0 !== RI.primingPacket) {
+          if (!(RI.primingPacket instanceof lI.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === RI.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const FU = {
-          ...uU
+        const sI = {
+          ...RI
         };
-        return FU.group ??= this.defaultTrackGroup, this._addTrack(new LU(this.tracks.length + 1, this, UU, FU))
+        return sI.group ??= this.defaultTrackGroup, this._addTrack(new qI(this.tracks.length + 1, this, II, sI))
       }
-      addSubtitleTrack(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(UU instanceof pU.m)) throw new TypeError("source must be a SubtitleSource.");
-        qU(uU);
-        const FU = {
-          ...uU
+      addSubtitleTrack(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(II instanceof eI.k)) throw new TypeError("source must be a SubtitleSource.");
+        EI(RI);
+        const sI = {
+          ...RI
         };
-        return FU.group ??= this.defaultTrackGroup, this._addTrack(new eU(this.tracks.length + 1, this, UU, FU))
+        return sI.group ??= this.defaultTrackGroup, this._addTrack(new XI(this.tracks.length + 1, this, II, sI))
       }
-      setMetadataTags(UU) {
-        if ((0, aU.n)(UU), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
-        this._metadataTags = UU
+      setMetadataTags(II) {
+        if ((0, QI.k)(II), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = II
       }
-      _addTrack(UU) {
+      _addTrack(II) {
         if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
-        if (UU.source._connectedTrack) throw new Error("Source is already used for a track.");
-        const uU = this.format.getSupportedTrackCounts(),
-          FU = this.tracks.reduce(((uU, FU) => uU + (FU.type === UU.type ? 1 : 0)), 0),
-          tU = uU[UU.type].max;
-        if (FU === tU) throw new Error(0 === tU ? `${this.format._name} does not support ${UU.type} tracks.` : `${this.format._name} does not support more than ${tU} ${UU.type} track` + (1 === tU ? "" : "s") + ".");
-        const aU = uU.total.max;
-        if (this.tracks.length === aU) throw new Error(`${this.format._name} does not support more than ${aU} tracks` + (1 === aU ? "" : "s") + " in total.");
-        if (UU.isVideoTrack()) {
-          const uU = this.format.getSupportedVideoCodecs();
-          if (0 === uU.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
-          if (!uU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${uU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
-        } else if (UU.isAudioTrack()) {
-          const uU = this.format.getSupportedAudioCodecs();
-          if (0 === uU.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
-          if (!uU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${uU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
-        } else if (UU.isSubtitleTrack()) {
-          const uU = this.format.getSupportedSubtitleCodecs();
-          if (0 === uU.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
-          if (!uU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${uU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        if (II.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const RI = this.format.getSupportedTrackCounts(),
+          sI = this.tracks.reduce(((RI, sI) => RI + (sI.type === II.type ? 1 : 0)), 0),
+          WI = RI[II.type].max;
+        if (sI === WI) throw new Error(0 === WI ? `${this.format._name} does not support ${II.type} tracks.` : `${this.format._name} does not support more than ${WI} ${II.type} track` + (1 === WI ? "" : "s") + ".");
+        const QI = RI.total.max;
+        if (this.tracks.length === QI) throw new Error(`${this.format._name} does not support more than ${QI} tracks` + (1 === QI ? "" : "s") + " in total.");
+        if (II.isVideoTrack()) {
+          const RI = this.format.getSupportedVideoCodecs();
+          if (0 === RI.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(II.source._codec));
+          if (!RI.includes(II.source._codec)) throw new Error(`Codec '${II.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${RI.map((II=>`'${II}'`)).join(", ")}.` + this.format._codecUnsupportedHint(II.source._codec))
+        } else if (II.isAudioTrack()) {
+          const RI = this.format.getSupportedAudioCodecs();
+          if (0 === RI.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(II.source._codec));
+          if (!RI.includes(II.source._codec)) throw new Error(`Codec '${II.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${RI.map((II=>`'${II}'`)).join(", ")}.` + this.format._codecUnsupportedHint(II.source._codec))
+        } else if (II.isSubtitleTrack()) {
+          const RI = this.format.getSupportedSubtitleCodecs();
+          if (0 === RI.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(II.source._codec));
+          if (!RI.includes(II.source._codec)) throw new Error(`Codec '${II.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${RI.map((II=>`'${II}'`)).join(", ")}.` + this.format._codecUnsupportedHint(II.source._codec))
         }
-        return this.tracks.push(UU), UU.source._connectedTrack = UU, UU
+        return this.tracks.push(II), II.source._connectedTrack = II, II
       }
       hasEnoughTracks() {
-        const UU = this.format.getSupportedTrackCounts();
-        for (const FU of WU) {
-          if (this.tracks.reduce(((UU, uU) => UU + (uU.type === FU ? 1 : 0)), 0) < UU[FU].min) return !1
+        const II = this.format.getSupportedTrackCounts();
+        for (const sI of cI) {
+          if (this.tracks.reduce(((II, RI) => II + (RI.type === sI ? 1 : 0)), 0) < II[sI].min) return !1
         }
-        const uU = UU.total.min;
-        return !(this.tracks.length < uU)
+        const RI = II.total.min;
+        return !(this.tracks.length < RI)
       }
       async start() {
-        const UU = this.format.getSupportedTrackCounts();
-        for (const FU of WU) {
-          const uU = this.tracks.reduce(((UU, uU) => UU + (uU.type === FU ? 1 : 0)), 0),
-            tU = UU[FU].min;
-          if (uU < tU) throw new Error(tU === UU[FU].max ? `${this.format._name} requires exactly ${tU} ${FU} track${1===tU?"":"s"}.` : `${this.format._name} requires at least ${tU} ${FU} track${1===tU?"":"s"}.`)
+        const II = this.format.getSupportedTrackCounts();
+        for (const sI of cI) {
+          const RI = this.tracks.reduce(((II, RI) => II + (RI.type === sI ? 1 : 0)), 0),
+            WI = II[sI].min;
+          if (RI < WI) throw new Error(WI === II[sI].max ? `${this.format._name} requires exactly ${WI} ${sI} track${1===WI?"":"s"}.` : `${this.format._name} requires at least ${WI} ${sI} track${1===WI?"":"s"}.`)
         }
-        const uU = UU.total.min;
-        if (this.tracks.length < uU) throw new Error(uU === UU.total.max ? `${this.format._name} requires exactly ${uU} track` + (1 === uU ? "" : "s") + "." : `${this.format._name} requires at least ${uU} track` + (1 === uU ? "" : "s") + ".");
+        const RI = II.total.min;
+        if (this.tracks.length < RI) throw new Error(RI === II.total.max ? `${this.format._name} requires exactly ${RI} track` + (1 === RI ? "" : "s") + "." : `${this.format._name} requires at least ${RI} track` + (1 === RI ? "" : "s") + ".");
         if ("canceled" === this.state) throw new Error("Output has been canceled.");
-        return this._startPromise ? (dU.b._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+        return this._startPromise ? (OI.e._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
           this.state = "started";
-          const UU = this._mutex.acquire();
+          const II = this._mutex.acquire();
           try {
             await this._muxer.start();
-            const UU = this.tracks.map((UU => UU.source._start()));
-            await Promise.all(UU)
+            const II = this.tracks.map((II => II.source._start()));
+            await Promise.all(II)
           } finally {
-            (await UU)()
+            (await II)()
           }
         })()
       }
@@ -6580,69 +6580,69 @@ export const modules = {
       async cancel() {
         return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
           this.state = "canceled";
-          const UU = await this._mutex.acquire();
+          const II = await this._mutex.acquire();
           try {
-            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!0)));
-            await Promise.all(UU), await Promise.all([...this._unfinalizedTargets].map((UU => UU._close()))), this._unfinalizedTargets.clear()
+            const II = this.tracks.map((II => II.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(II), await Promise.all([...this._unfinalizedTargets].map((II => II._close()))), this._unfinalizedTargets.clear()
           } finally {
-            UU()
+            II()
           }
-        })() : void("finalized" === this.state && dU.b._warn("Output has already been finalized."))
+        })() : void("finalized" === this.state && OI.e._warn("Output has already been finalized."))
       }
       async finalize() {
         if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
         if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
-        return this._finalizePromise ? (dU.b._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+        return this._finalizePromise ? (OI.e._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
           this.state = "finalizing";
-          const UU = await this._mutex.acquire();
+          const II = await this._mutex.acquire();
           try {
-            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!1)));
-            if (await Promise.all(UU), await this._muxer.finalize(), this._rootWriterPromise) {
-              const UU = await this._rootWriterPromise;
-              UU.finalized || (await UU.flush(), await UU.finalize())
+            const II = this.tracks.map((II => II.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(II), await this._muxer.finalize(), this._rootWriterPromise) {
+              const II = await this._rootWriterPromise;
+              II.finalized || (await II.flush(), await II.finalize())
             }
             this._onFinalize && await this._onFinalize(), this.state = "finalized"
-          } catch (uU) {
-            throw this.state = "canceled", uU
+          } catch (RI) {
+            throw this.state = "canceled", RI
           } finally {
-            await Promise.all([...this._unfinalizedTargets].map((UU => UU._close().catch((() => {}))))), this._unfinalizedTargets.clear(), UU()
+            await Promise.all([...this._unfinalizedTargets].map((II => II._close().catch((() => {}))))), this._unfinalizedTargets.clear(), II()
           }
         })()
       }
     }
   },
-  43425: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU,
-      g: () => aU
+  43261: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => TI,
+      f: () => QI
     });
-    var tU = FU(43354);
-    const aU = new Uint8Array(0);
-    class gU {
-      constructor(UU, uU, FU, tU) {
-        let gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          pU = arguments.length > 5 ? arguments[5] : void 0,
-          nU = arguments.length > 6 ? arguments[6] : void 0;
-        if (this.data = UU, this.type = uU, this.timestamp = FU, this.duration = tU, this.sequenceNumber = gU, UU === aU && void 0 === pU) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
-        if (void 0 === pU && (pU = UU.byteLength), !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("key" !== uU && "delta" !== uU) throw new TypeError('type must be either "key" or "delta".');
-        if (!Number.isFinite(FU)) throw new TypeError("timestamp must be a number.");
-        if (!Number.isFinite(tU) || tU < 0) throw new TypeError("duration must be a non-negative number.");
-        if (!Number.isFinite(gU)) throw new TypeError("sequenceNumber must be a number.");
-        if (!Number.isInteger(pU) || pU < 0) throw new TypeError("byteLength must be a non-negative integer.");
-        if (void 0 !== nU && ("object" !== typeof nU || !nU)) throw new TypeError("sideData, when provided, must be an object.");
-        if (void 0 !== nU?.alpha && !(nU.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
-        if (void 0 !== nU?.alphaByteLength && (!Number.isInteger(nU.alphaByteLength) || nU.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
-        this.byteLength = pU, this.sideData = nU ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+    var WI = sI(43200);
+    const QI = new Uint8Array(0);
+    class TI {
+      constructor(II, RI, sI, WI) {
+        let TI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          eI = arguments.length > 5 ? arguments[5] : void 0,
+          gI = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = II, this.type = RI, this.timestamp = sI, this.duration = WI, this.sequenceNumber = TI, II === QI && void 0 === eI) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === eI && (eI = II.byteLength), !(II instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== RI && "delta" !== RI) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(sI)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(WI) || WI < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(TI)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(eI) || eI < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== gI && ("object" !== typeof gI || !gI)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== gI?.alpha && !(gI.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== gI?.alphaByteLength && (!Number.isInteger(gI.alphaByteLength) || gI.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = eI, this.sideData = gI ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
       }
       get isMetadataOnly() {
-        return this.data === aU
+        return this.data === QI
       }
       get microsecondTimestamp() {
-        return Math.trunc(tU.v * this.timestamp)
+        return Math.trunc(WI.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(tU.v * this.duration)
+        return Math.trunc(WI.w * this.duration)
       }
       toEncodedVideoChunk() {
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
@@ -6655,13 +6655,13 @@ export const modules = {
         })
       }
       alphaToEncodedVideoChunk() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
         if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
         if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
         return new EncodedVideoChunk({
           data: this.sideData.alpha,
-          type: UU,
+          type: II,
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration
         })
@@ -6676,104 +6676,104 @@ export const modules = {
           duration: this.microsecondDuration
         })
       }
-      static fromEncodedChunk(UU, uU) {
-        if (!(UU instanceof EncodedVideoChunk || UU instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
-        const FU = new Uint8Array(UU.byteLength);
-        return UU.copyTo(FU), new gU(FU, UU.type, UU.timestamp / 1e6, (UU.duration ?? 0) / 1e6, void 0, void 0, uU)
+      static fromEncodedChunk(II, RI) {
+        if (!(II instanceof EncodedVideoChunk || II instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const sI = new Uint8Array(II.byteLength);
+        return II.copyTo(sI), new TI(sI, II.type, II.timestamp / 1e6, (II.duration ?? 0) / 1e6, void 0, void 0, RI)
       }
-      clone(UU) {
-        if (void 0 !== UU && ("object" !== typeof UU || null === UU)) throw new TypeError("options, when provided, must be an object.");
-        if (void 0 !== UU?.data && !(UU.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
-        if (void 0 !== UU?.type && "key" !== UU.type && "delta" !== UU.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
-        if (void 0 !== UU?.timestamp && !Number.isFinite(UU.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
-        if (void 0 !== UU?.duration && !Number.isFinite(UU.duration)) throw new TypeError("options.duration, when provided, must be a number.");
-        if (void 0 !== UU?.sequenceNumber && !Number.isFinite(UU.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
-        if (void 0 !== UU?.sideData && ("object" !== typeof UU.sideData || null === UU.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
-        return new gU(UU?.data ?? this.data, UU?.type ?? this.type, UU?.timestamp ?? this.timestamp, UU?.duration ?? this.duration, UU?.sequenceNumber ?? this.sequenceNumber, this.byteLength, UU?.sideData ?? this.sideData)
+      clone(II) {
+        if (void 0 !== II && ("object" !== typeof II || null === II)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== II?.data && !(II.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== II?.type && "key" !== II.type && "delta" !== II.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== II?.timestamp && !Number.isFinite(II.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== II?.duration && !Number.isFinite(II.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== II?.sequenceNumber && !Number.isFinite(II.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== II?.sideData && ("object" !== typeof II.sideData || null === II.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new TI(II?.data ?? this.data, II?.type ?? this.type, II?.timestamp ?? this.timestamp, II?.duration ?? this.duration, II?.sequenceNumber ?? this.sequenceNumber, this.byteLength, II?.sideData ?? this.sideData)
       }
     }
   },
-  43432: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => SU,
-      h: () => KU,
-      j: () => MU,
-      l: () => kU,
-      n: () => iU
+  43270: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => ZI,
+      i: () => zI,
+      m: () => BI,
+      q: () => VI,
+      s: () => xI
     });
-    var tU = FU(43354),
-      aU = FU(43392),
-      gU = function(UU, uU, FU) {
-        if (null !== uU && void 0 !== uU) {
-          if ("object" !== typeof uU && "function" !== typeof uU) throw new TypeError("Object expected.");
-          var tU, aU;
-          if (FU) {
+    var WI = sI(43200),
+      QI = sI(43227),
+      TI = function(II, RI, sI) {
+        if (null !== RI && void 0 !== RI) {
+          if ("object" !== typeof RI && "function" !== typeof RI) throw new TypeError("Object expected.");
+          var WI, QI;
+          if (sI) {
             if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-            tU = uU[Symbol.asyncDispose]
+            WI = RI[Symbol.asyncDispose]
           }
-          if (void 0 === tU) {
+          if (void 0 === WI) {
             if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-            tU = uU[Symbol.dispose], FU && (aU = tU)
+            WI = RI[Symbol.dispose], sI && (QI = WI)
           }
-          if ("function" !== typeof tU) throw new TypeError("Object not disposable.");
-          aU && (tU = function() {
+          if ("function" !== typeof WI) throw new TypeError("Object not disposable.");
+          QI && (WI = function() {
             try {
-              aU.call(this)
-            } catch (UU) {
-              return Promise.reject(UU)
+              QI.call(this)
+            } catch (II) {
+              return Promise.reject(II)
             }
-          }), UU.stack.push({
-            value: uU,
-            dispose: tU,
-            async: FU
+          }), II.stack.push({
+            value: RI,
+            dispose: WI,
+            async: sI
           })
-        } else FU && UU.stack.push({
+        } else sI && II.stack.push({
           async: !0
         });
-        return uU
+        return RI
       },
-      pU = function(UU) {
-        return function(uU) {
-          function FU(FU) {
-            uU.error = uU.hasError ? new UU(FU, uU.error, "An error was suppressed during disposal.") : FU, uU.hasError = !0
+      eI = function(II) {
+        return function(RI) {
+          function sI(sI) {
+            RI.error = RI.hasError ? new II(sI, RI.error, "An error was suppressed during disposal.") : sI, RI.hasError = !0
           }
-          var tU, aU = 0;
-          return function UU() {
-            for (; tU = uU.stack.pop();) try {
-              if (!tU.async && 1 === aU) return aU = 0, uU.stack.push(tU), Promise.resolve().then(UU);
-              if (tU.dispose) {
-                var gU = tU.dispose.call(tU.value);
-                if (tU.async) return aU |= 2, Promise.resolve(gU).then(UU, (function(uU) {
-                  return FU(uU), UU()
+          var WI, QI = 0;
+          return function II() {
+            for (; WI = RI.stack.pop();) try {
+              if (!WI.async && 1 === QI) return QI = 0, RI.stack.push(WI), Promise.resolve().then(II);
+              if (WI.dispose) {
+                var TI = WI.dispose.call(WI.value);
+                if (WI.async) return QI |= 2, Promise.resolve(TI).then(II, (function(RI) {
+                  return sI(RI), II()
                 }))
-              } else aU |= 1
-            } catch (pU) {
-              FU(pU)
+              } else QI |= 1
+            } catch (eI) {
+              sI(eI)
             }
-            if (1 === aU) return uU.hasError ? Promise.reject(uU.error) : Promise.resolve();
-            if (uU.hasError) throw uU.error
+            if (1 === QI) return RI.hasError ? Promise.reject(RI.error) : Promise.resolve();
+            if (RI.hasError) throw RI.error
           }()
         }
-      }("function" === typeof SuppressedError ? SuppressedError : function(UU, uU, FU) {
-        var tU = new Error(FU);
-        return tU.name = "SuppressedError", tU.error = UU, tU.suppressed = uU, tU
+      }("function" === typeof SuppressedError ? SuppressedError : function(II, RI, sI) {
+        var WI = new Error(sI);
+        return WI.name = "SuppressedError", WI.error = II, WI.suppressed = RI, WI
       });
-    (0, tU.yc)();
-    let nU = -1 / 0,
-      NU = -1 / 0,
-      dU = null;
-    "undefined" !== typeof FinalizationRegistry && (dU = new FinalizationRegistry((UU => {
-      const uU = performance.now();
-      "video" === UU.type ? (uU - nU >= 1e3 && (aU.b._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), nU = uU), "undefined" !== typeof VideoFrame && UU.data instanceof VideoFrame && UU.data.close()) : (uU - NU >= 1e3 && (aU.b._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), NU = uU), "undefined" !== typeof AudioData && UU.data instanceof AudioData && UU.data.close())
+    (0, WI.Dc)();
+    let gI = -1 / 0,
+      MI = -1 / 0,
+      OI = null;
+    "undefined" !== typeof FinalizationRegistry && (OI = new FinalizationRegistry((II => {
+      const RI = performance.now();
+      "video" === II.type ? (RI - gI >= 1e3 && (QI.e._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), gI = RI), "undefined" !== typeof VideoFrame && II.data instanceof VideoFrame && II.data.close()) : (RI - MI >= 1e3 && (QI.e._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), MI = RI), "undefined" !== typeof AudioData && II.data instanceof AudioData && II.data.close())
     })));
-    class AU {
+    class lI {
       constructor() {
         this._referenceCount = 0, this._lastAllocationBuffer = null
       }
     }
-    const oU = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
-      WU = new Set(oU);
-    class KU {
+    const AI = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      cI = new Set(AI);
+    class zI {
       get codedWidth() {
         return this.visibleRect.width
       }
@@ -6787,39 +6787,39 @@ export const modules = {
         return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
       }
       get microsecondTimestamp() {
-        return Math.trunc(tU.v * this.timestamp)
+        return Math.trunc(WI.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(tU.v * this.duration)
+        return Math.trunc(WI.w * this.duration)
       }
       get hasAlpha() {
         return this.format && this.format.includes("A")
       }
-      constructor(UU, uU) {
-        if (this._closed = !1, UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU)) {
-          if (!uU || "object" !== typeof uU) throw new TypeError("init must be an object.");
-          if (void 0 === uU.format || !WU.has(uU.format)) throw new TypeError("init.format must be one of: " + oU.join(", "));
-          if (!Number.isInteger(uU.codedWidth) || uU.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
-          if (!Number.isInteger(uU.codedHeight) || uU.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
-          if (void 0 !== uU.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== uU.flip && "boolean" !== typeof uU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(uU.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== uU.duration && (!Number.isFinite(uU.duration) || uU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== uU.layout) {
-            if (!Array.isArray(uU.layout)) throw new TypeError("init.layout, when provided, must be an array.");
-            for (const UU of uU.layout) {
-              if (!UU || "object" !== typeof UU || Array.isArray(UU)) throw new TypeError("Each entry in init.layout must be an object.");
-              if (!Number.isInteger(UU.offset) || UU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-              if (!Number.isInteger(UU.stride) || UU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      constructor(II, RI) {
+        if (this._closed = !1, II instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && II instanceof SharedArrayBuffer || ArrayBuffer.isView(II)) {
+          if (!RI || "object" !== typeof RI) throw new TypeError("init must be an object.");
+          if (void 0 === RI.format || !cI.has(RI.format)) throw new TypeError("init.format must be one of: " + AI.join(", "));
+          if (!Number.isInteger(RI.codedWidth) || RI.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(RI.codedHeight) || RI.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== RI.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RI.flip && "boolean" !== typeof RI.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RI.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RI.duration && (!Number.isFinite(RI.duration) || RI.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== RI.layout) {
+            if (!Array.isArray(RI.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const II of RI.layout) {
+              if (!II || "object" !== typeof II || Array.isArray(II)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(II.offset) || II.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(II.stride) || II.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
             }
           }
-          if (void 0 !== uU.visibleRect && (0, tU.wd)(uU.visibleRect, "init.visibleRect"), void 0 !== uU.displayWidth && (!Number.isInteger(uU.displayWidth) || uU.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
-          if (void 0 !== uU.displayHeight && (!Number.isInteger(uU.displayHeight) || uU.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
-          if (void 0 !== uU.displayWidth !== (void 0 !== uU.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
-          this.format = uU.format, this.rotation = uU.rotation ?? 0, this.flip = uU.flip ?? !1, this.timestamp = uU.timestamp, this.duration = uU.duration ?? 0;
-          const FU = uU.layout ?? GU(uU.format, uU.codedWidth, uU.codedHeight);
-          let aU = uU.colorSpace ?? null;
-          null === aU && (aU = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+          if (void 0 !== RI.visibleRect && (0, WI.yd)(RI.visibleRect, "init.visibleRect"), void 0 !== RI.displayWidth && (!Number.isInteger(RI.displayWidth) || RI.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== RI.displayHeight && (!Number.isInteger(RI.displayHeight) || RI.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== RI.displayWidth !== (void 0 !== RI.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = RI.format, this.rotation = RI.rotation ?? 0, this.flip = RI.flip ?? !1, this.timestamp = RI.timestamp, this.duration = RI.duration ?? 0;
+          const sI = RI.layout ?? HI(RI.format, RI.codedWidth, RI.codedHeight);
+          let QI = RI.colorSpace ?? null;
+          null === QI && (QI = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
             primaries: "bt709",
             transfer: "iec61966-2-1",
             matrix: "rgb",
@@ -6830,106 +6830,106 @@ export const modules = {
             matrix: "bt709",
             fullRange: !1
           }), this.visibleRect = {
-            left: uU.visibleRect?.left ?? 0,
-            top: uU.visibleRect?.top ?? 0,
-            width: uU.visibleRect?.width ?? uU.codedWidth,
-            height: uU.visibleRect?.height ?? uU.codedHeight
-          }, void 0 !== uU.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? uU.displayWidth : uU.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? uU.displayHeight : uU.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = uU._doNotCopy ? (0, tU.td)(UU) : (0, tU.td)(UU).slice(), this._layout = FU, this.colorSpace = new qU(aU)
-        } else if ("undefined" !== typeof VideoFrame && UU instanceof VideoFrame) {
-          if (void 0 !== uU?.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== uU?.flip && "boolean" !== typeof uU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (void 0 !== uU?.timestamp && !Number.isFinite(uU?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
-          if (void 0 !== uU?.duration && (!Number.isFinite(uU.duration) || uU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          void 0 !== uU?.visibleRect && (0, tU.wd)(uU.visibleRect, "init.visibleRect"), this._data = UU, this._layout = null, this.format = UU.format, this.visibleRect = {
-            left: UU.visibleRect?.x ?? 0,
-            top: UU.visibleRect?.y ?? 0,
-            width: UU.visibleRect?.width ?? UU.codedWidth,
-            height: UU.visibleRect?.height ?? UU.codedHeight
-          }, this.rotation = uU?.rotation ?? 0, this.flip = uU?.flip ?? !1, this.squarePixelWidth = UU.displayWidth, this.squarePixelHeight = UU.displayHeight, this.timestamp = uU?.timestamp ?? UU.timestamp / 1e6, this.duration = uU?.duration ?? (UU.duration ?? 0) / 1e6, this.colorSpace = new qU(UU.colorSpace)
-        } else if ("undefined" !== typeof HTMLImageElement && UU instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && UU instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && UU instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && UU instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && UU instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && UU instanceof OffscreenCanvas) {
-          if (!uU || "object" !== typeof uU) throw new TypeError("init must be an object.");
-          if (void 0 !== uU.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== uU.flip && "boolean" !== typeof uU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(uU.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== uU.duration && (!Number.isFinite(uU.duration) || uU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== uU.visibleRect && (0, tU.wd)(uU.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new KU(new VideoFrame(UU, {
-            timestamp: Math.trunc(uU.timestamp * tU.v),
-            duration: Math.trunc((uU.duration ?? 0) * tU.v) || void 0,
-            visibleRect: uU.visibleRect && {
-              x: uU.visibleRect.left,
-              y: uU.visibleRect.top,
-              width: uU.visibleRect.width,
-              height: uU.visibleRect.height
+            left: RI.visibleRect?.left ?? 0,
+            top: RI.visibleRect?.top ?? 0,
+            width: RI.visibleRect?.width ?? RI.codedWidth,
+            height: RI.visibleRect?.height ?? RI.codedHeight
+          }, void 0 !== RI.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? RI.displayWidth : RI.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? RI.displayHeight : RI.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = RI._doNotCopy ? (0, WI.td)(II) : (0, WI.td)(II).slice(), this._layout = sI, this.colorSpace = new EI(QI)
+        } else if ("undefined" !== typeof VideoFrame && II instanceof VideoFrame) {
+          if (void 0 !== RI?.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RI?.flip && "boolean" !== typeof RI.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== RI?.timestamp && !Number.isFinite(RI?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== RI?.duration && (!Number.isFinite(RI.duration) || RI.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== RI?.visibleRect && (0, WI.yd)(RI.visibleRect, "init.visibleRect"), this._data = II, this._layout = null, this.format = II.format, this.visibleRect = {
+            left: II.visibleRect?.x ?? 0,
+            top: II.visibleRect?.y ?? 0,
+            width: II.visibleRect?.width ?? II.codedWidth,
+            height: II.visibleRect?.height ?? II.codedHeight
+          }, this.rotation = RI?.rotation ?? 0, this.flip = RI?.flip ?? !1, this.squarePixelWidth = II.displayWidth, this.squarePixelHeight = II.displayHeight, this.timestamp = RI?.timestamp ?? II.timestamp / 1e6, this.duration = RI?.duration ?? (II.duration ?? 0) / 1e6, this.colorSpace = new EI(II.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && II instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && II instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && II instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && II instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && II instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && II instanceof OffscreenCanvas) {
+          if (!RI || "object" !== typeof RI) throw new TypeError("init must be an object.");
+          if (void 0 !== RI.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RI.flip && "boolean" !== typeof RI.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RI.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RI.duration && (!Number.isFinite(RI.duration) || RI.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== RI.visibleRect && (0, WI.yd)(RI.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new zI(new VideoFrame(II, {
+            timestamp: Math.trunc(RI.timestamp * WI.w),
+            duration: Math.trunc((RI.duration ?? 0) * WI.w) || void 0,
+            visibleRect: RI.visibleRect && {
+              x: RI.visibleRect.left,
+              y: RI.visibleRect.top,
+              width: RI.visibleRect.width,
+              height: RI.visibleRect.height
             }
-          }), uU);
-          let FU = 0,
-            aU = 0;
-          if ("naturalWidth" in UU ? (FU = UU.naturalWidth, aU = UU.naturalHeight) : "videoWidth" in UU ? (FU = UU.videoWidth, aU = UU.videoHeight) : "width" in UU && (FU = Number(UU.width), aU = Number(UU.height)), !FU || !aU) throw new TypeError("Could not determine dimensions.");
-          const gU = uU.visibleRect ?? {
+          }), RI);
+          let sI = 0,
+            QI = 0;
+          if ("naturalWidth" in II ? (sI = II.naturalWidth, QI = II.naturalHeight) : "videoWidth" in II ? (sI = II.videoWidth, QI = II.videoHeight) : "width" in II && (sI = Number(II.width), QI = Number(II.height)), !sI || !QI) throw new TypeError("Could not determine dimensions.");
+          const TI = RI.visibleRect ?? {
               left: 0,
               top: 0,
-              width: FU,
-              height: aU
+              width: sI,
+              height: QI
             },
-            pU = new OffscreenCanvas(gU.width, gU.height),
-            nU = pU.getContext("2d", {
-              alpha: (0, tU.Jb)(),
+            eI = new OffscreenCanvas(TI.width, TI.height),
+            gI = eI.getContext("2d", {
+              alpha: (0, WI.Ib)(),
               willReadFrequently: !0
             });
-          if (!nU) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
-          nU.drawImage(UU, -gU.left, -gU.top), this._data = pU, this._layout = null, this.format = "RGBX", this.visibleRect = {
+          if (!gI) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          gI.drawImage(II, -TI.left, -TI.top), this._data = eI, this._layout = null, this.format = "RGBX", this.visibleRect = {
             left: 0,
             top: 0,
-            width: gU.width,
-            height: gU.height
-          }, this.squarePixelWidth = gU.width, this.squarePixelHeight = gU.height, this.rotation = uU.rotation ?? 0, this.flip = uU.flip ?? !1, this.timestamp = uU.timestamp, this.duration = uU.duration ?? 0, this.colorSpace = new qU({
+            width: TI.width,
+            height: TI.height
+          }, this.squarePixelWidth = TI.width, this.squarePixelHeight = TI.height, this.rotation = RI.rotation ?? 0, this.flip = RI.flip ?? !1, this.timestamp = RI.timestamp, this.duration = RI.duration ?? 0, this.colorSpace = new EI({
             matrix: "rgb",
             primaries: "bt709",
             transfer: "iec61966-2-1",
             fullRange: !0
           })
         } else {
-          if (!(UU instanceof AU)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
-          if (!uU || "object" !== typeof uU) throw new TypeError("init must be an object.");
-          if (void 0 !== uU.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== uU.flip && "boolean" !== typeof uU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(uU.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== uU.duration && (!Number.isFinite(uU.duration) || uU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), null !== this.format && !oU.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (!(II instanceof lI)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!RI || "object" !== typeof RI) throw new TypeError("init must be an object.");
+          if (void 0 !== RI.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RI.flip && "boolean" !== typeof RI.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RI.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RI.duration && (!Number.isFinite(RI.duration) || RI.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = II, II._referenceCount++, this.format = II.getFormat(), null !== this.format && !AI.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
           if (this.visibleRect = {
               left: 0,
               top: 0,
-              width: UU.getCodedWidth(),
-              height: UU.getCodedHeight()
+              width: II.getCodedWidth(),
+              height: II.getCodedHeight()
             }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
           if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
-          if (this.squarePixelWidth = UU.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
-          if (this.squarePixelHeight = UU.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
-          this.rotation = uU.rotation ?? 0, this.flip = uU.flip ?? !1, this.timestamp = uU.timestamp, this.duration = uU.duration ?? 0, this.colorSpace = UU.getColorSpace()
+          if (this.squarePixelWidth = II.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = II.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = RI.rotation ?? 0, this.flip = RI.flip ?? !1, this.timestamp = RI.timestamp, this.duration = RI.duration ?? 0, this.colorSpace = II.getColorSpace()
         }
-        this.encodeOptions = uU?.encodeOptions ?? {}, this.pixelAspectRatio = (0, tU.gd)({
+        this.encodeOptions = RI?.encodeOptions ?? {}, this.pixelAspectRatio = (0, WI.hd)({
           num: this.squarePixelWidth * this.codedHeight,
           den: this.squarePixelHeight * this.codedWidth
-        }), dU?.register(this, {
+        }), OI?.register(this, {
           type: "video",
           data: this._data
         }, this)
       }
       clone() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        return (0, tU.P)(null !== this._data), this._data instanceof AU ? new KU(this._data, {
+        return (0, WI.M)(null !== this._data), this._data instanceof lI ? new zI(this._data, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : CU(this._data) ? new KU(this._data.clone(), {
+        }) : kI(this._data) ? new zI(this._data.clone(), {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : this._data instanceof Uint8Array ? ((0, tU.P)(this._layout), new KU(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, WI.M)(this._layout), new zI(this._data, {
           format: this.format,
           layout: this._layout,
           codedWidth: this.codedWidth,
@@ -6944,7 +6944,7 @@ export const modules = {
           displayHeight: this.displayHeight,
           encodeOptions: this.encodeOptions,
           _doNotCopy: !0
-        })) : new KU(this._data, {
+        })) : new zI(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -6960,129 +6960,129 @@ export const modules = {
         })
       }
       close() {
-        this._closed || (dU?.unregister(this), this._data instanceof AU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : CU(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+        this._closed || (OI?.unregister(this), this._data instanceof lI ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : kI(this._data) ? this._data.close() : this._data = null, this._closed = !0)
       }
       allocationSize() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (sU(UU), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (UU.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
-        if (CU(this._data)) return this._data.allocationSize(UU);
-        return hU(this, UU).allocationSize
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (SI(II), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (II.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (kI(this._data)) return this._data.allocationSize(II);
+        return vI(this, II).allocationSize
       }
-      async copyTo(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(0, tU.Eb)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (sU(uU), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (uU.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
-        if ((0, tU.P)(null !== this._data), CU(this._data)) return this._data.copyTo(UU, uU);
-        if (uU.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(uU.format)) {
-          if (!(this._data instanceof AU)) {
+      async copyTo(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, WI.Eb)(II)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (SI(RI), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (RI.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, WI.M)(null !== this._data), kI(this._data)) return this._data.copyTo(II, RI);
+        if (RI.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(RI.format)) {
+          if (!(this._data instanceof lI)) {
             if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
-            const FU = this.toVideoFrame(),
-              tU = await FU.copyTo(UU, uU);
-            return FU.close(), tU
+            const sI = this.toVideoFrame(),
+              WI = await sI.copyTo(II, RI);
+            return sI.close(), WI
           } {
-            const FU = {
+            const sI = {
               stack: [],
               error: void 0,
               hasError: !1
             };
             try {
-              const tU = gU(FU, await this._data.toRgbSample({
+              const WI = TI(sI, await this._data.toRgbSample({
                 timestamp: this.timestamp,
                 duration: this.duration,
                 rotation: this.rotation,
                 flip: this.flip
-              }, uU.colorSpace ?? "srgb"), !1);
-              if (!(tU instanceof KU)) throw new TypeError("toRgbSample() must return a VideoSample.");
-              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(tU.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${tU.format}' instead.`);
-              return await tU.copyTo(UU, uU)
-            } catch (WU) {
-              FU.error = WU, FU.hasError = !0
+              }, RI.colorSpace ?? "srgb"), !1);
+              if (!(WI instanceof zI)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(WI.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${WI.format}' instead.`);
+              return await WI.copyTo(II, RI)
+            } catch (cI) {
+              sI.error = cI, sI.hasError = !0
             } finally {
-              pU(FU)
+              eI(sI)
             }
           }
         }
-        const FU = hU(this, uU);
-        (0, tU.P)(this.format);
-        const aU = (0, tU.td)(UU);
-        if (aU.byteLength < FU.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${FU.allocationSize}, Available: ${aU.byteLength}`);
-        const nU = PU(this.format);
-        let NU;
-        if (this._data instanceof AU) {
-          let UU = this._data.getDataPlanes();
-          if ((0, tU._b)(UU) && (UU = await UU), !Array.isArray(UU) || UU.some((UU => !(UU.data instanceof Uint8Array) || !Number.isInteger(UU.stride) || UU.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
-          NU = UU
-        } else if (this._data instanceof Uint8Array)(0, tU.P)(this._layout), (0, tU.P)(this._layout.length === nU.length), NU = this._layout.map(((UU, uU) => {
-          const FU = Math.ceil(this.codedHeight / nU[uU].heightDivisor);
+        const sI = vI(this, RI);
+        (0, WI.M)(this.format);
+        const QI = (0, WI.td)(II);
+        if (QI.byteLength < sI.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${sI.allocationSize}, Available: ${QI.byteLength}`);
+        const gI = pI(this.format);
+        let MI;
+        if (this._data instanceof lI) {
+          let II = this._data.getDataPlanes();
+          if ((0, WI._b)(II) && (II = await II), !Array.isArray(II) || II.some((II => !(II.data instanceof Uint8Array) || !Number.isInteger(II.stride) || II.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          MI = II
+        } else if (this._data instanceof Uint8Array)(0, WI.M)(this._layout), (0, WI.M)(this._layout.length === gI.length), MI = this._layout.map(((II, RI) => {
+          const sI = Math.ceil(this.codedHeight / gI[RI].heightDivisor);
           return {
-            data: this._data.subarray(UU.offset, UU.offset + UU.stride * FU),
-            stride: UU.stride
+            data: this._data.subarray(II.offset, II.offset + II.stride * sI),
+            stride: II.stride
           }
         }));
         else {
-          const UU = this._data.getContext("2d");
-          (0, tU.P)(UU);
-          const uU = UU.getImageData(0, 0, this.codedWidth, this.codedHeight);
-          NU = [{
-            data: (0, tU.td)(uU.data),
+          const II = this._data.getContext("2d");
+          (0, WI.M)(II);
+          const RI = II.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          MI = [{
+            data: (0, WI.td)(RI.data),
             stride: 4 * this.codedWidth
           }]
         }
-        const dU = [],
-          oU = nU.length;
-        for (let tU = 0; tU < oU; tU++) {
-          const UU = FU.computedLayouts[tU],
-            uU = NU[tU].stride,
-            gU = NU[tU].data;
-          let pU = UU.sourceTop * uU;
-          pU += UU.sourceLeftBytes;
-          let nU = UU.destinationOffset;
-          const AU = UU.sourceWidthBytes,
-            oU = {
-              offset: nU,
-              stride: UU.destinationStride
+        const OI = [],
+          AI = gI.length;
+        for (let WI = 0; WI < AI; WI++) {
+          const II = sI.computedLayouts[WI],
+            RI = MI[WI].stride,
+            TI = MI[WI].data;
+          let eI = II.sourceTop * RI;
+          eI += II.sourceLeftBytes;
+          let gI = II.destinationOffset;
+          const lI = II.sourceWidthBytes,
+            AI = {
+              offset: gI,
+              stride: II.destinationStride
             };
-          for (let FU = 0; FU < UU.sourceHeight; FU++) {
-            if (pU + AU > gU.byteLength) throw new Error("Source buffer OOB read.");
-            if (nU + AU > aU.byteLength) throw new Error("Destination buffer OOB write.");
-            const FU = gU.subarray(pU, pU + AU);
-            aU.set(FU, nU), pU += uU, nU += UU.destinationStride
+          for (let sI = 0; sI < II.sourceHeight; sI++) {
+            if (eI + lI > TI.byteLength) throw new Error("Source buffer OOB read.");
+            if (gI + lI > QI.byteLength) throw new Error("Destination buffer OOB write.");
+            const sI = TI.subarray(eI, eI + lI);
+            QI.set(sI, gI), eI += RI, gI += II.destinationStride
           }
-          dU.push(oU)
+          OI.push(AI)
         }
-        if (void 0 !== uU.format) {
-          const UU = this.format.startsWith("RGB") !== uU.format.startsWith("RGB"),
-            tU = this.format.includes("X") && uU.format.includes("A");
-          if (UU || tU)
-            for (let uU = 0; uU < FU.allocationSize; uU += 4) {
-              if (UU) {
-                const UU = aU[uU],
-                  FU = aU[uU + 2];
-                aU[uU] = FU, aU[uU + 2] = UU
+        if (void 0 !== RI.format) {
+          const II = this.format.startsWith("RGB") !== RI.format.startsWith("RGB"),
+            WI = this.format.includes("X") && RI.format.includes("A");
+          if (II || WI)
+            for (let RI = 0; RI < sI.allocationSize; RI += 4) {
+              if (II) {
+                const II = QI[RI],
+                  sI = QI[RI + 2];
+                QI[RI] = sI, QI[RI + 2] = II
               }
-              tU && (aU[uU + 3] = 255)
+              WI && (QI[RI + 3] = 255)
             }
         }
-        return dU
+        return OI
       }
       toVideoFrame() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, tU.P)(null !== this._data), this._data instanceof AU) {
+        if ((0, WI.M)(null !== this._data), this._data instanceof lI) {
           if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
-          const UU = this._data.getDataPlanes();
-          if ((0, tU._b)(UU)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
-          const uU = UU.reduce(((UU, uU) => UU + uU.data.byteLength), 0),
-            FU = new Uint8Array(uU);
-          let aU = 0;
-          const gU = [];
-          for (const tU of UU) FU.set(tU.data, aU), gU.push(aU), aU += tU.data.byteLength;
-          return new VideoFrame(FU, {
+          const II = this._data.getDataPlanes();
+          if ((0, WI._b)(II)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const RI = II.reduce(((II, RI) => II + RI.data.byteLength), 0),
+            sI = new Uint8Array(RI);
+          let QI = 0;
+          const TI = [];
+          for (const WI of II) sI.set(WI.data, QI), TI.push(QI), QI += WI.data.byteLength;
+          return new VideoFrame(sI, {
             format: this.format,
-            layout: UU.map(((UU, uU) => ({
-              offset: gU[uU],
-              stride: UU.stride
+            layout: II.map(((II, RI) => ({
+              offset: TI[RI],
+              stride: II.stride
             }))),
             codedWidth: this.codedWidth,
             codedHeight: this.codedHeight,
@@ -7094,10 +7094,10 @@ export const modules = {
             displayHeight: this.squarePixelHeight
           })
         }
-        return CU(this._data) ? new VideoFrame(this._data, {
+        return kI(this._data) ? new VideoFrame(this._data, {
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration || void 0
-        }) : this._data instanceof Uint8Array ? ((0, tU.P)(this._layout), new VideoFrame(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, WI.M)(this._layout), new VideoFrame(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -7113,244 +7113,244 @@ export const modules = {
           duration: this.microsecondDuration || void 0
         })
       }
-      draw(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
-        let dU = 0,
-          AU = 0,
-          oU = this.displayWidth,
-          WU = this.displayHeight,
-          KU = 0,
-          xU = 0,
-          LU = this.displayWidth,
-          eU = this.displayHeight;
-        if (void 0 !== gU ? (dU = uU, AU = FU, oU = tU, WU = aU, KU = gU, xU = pU, void 0 !== nU ? (LU = nU, eU = NU) : (LU = oU, eU = WU)) : (KU = uU, xU = FU, void 0 !== tU && (LU = tU, eU = aU)), !("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!Number.isFinite(dU)) throw new TypeError("sx must be a number.");
-        if (!Number.isFinite(AU)) throw new TypeError("sy must be a number.");
-        if (!Number.isFinite(oU) || oU < 0) throw new TypeError("sWidth must be a non-negative number.");
-        if (!Number.isFinite(WU) || WU < 0) throw new TypeError("sHeight must be a non-negative number.");
-        if (!Number.isFinite(KU)) throw new TypeError("dx must be a number.");
-        if (!Number.isFinite(xU)) throw new TypeError("dy must be a number.");
-        if (!Number.isFinite(LU) || LU < 0) throw new TypeError("dWidth must be a non-negative number.");
-        if (!Number.isFinite(eU) || eU < 0) throw new TypeError("dHeight must be a non-negative number.");
+      draw(II, RI, sI, WI, QI, TI, eI, gI, MI) {
+        let OI = 0,
+          lI = 0,
+          AI = this.displayWidth,
+          cI = this.displayHeight,
+          zI = 0,
+          JI = 0,
+          qI = this.displayWidth,
+          XI = this.displayHeight;
+        if (void 0 !== TI ? (OI = RI, lI = sI, AI = WI, cI = QI, zI = TI, JI = eI, void 0 !== gI ? (qI = gI, XI = MI) : (qI = AI, XI = cI)) : (zI = RI, JI = sI, void 0 !== WI && (qI = WI, XI = QI)), !("undefined" !== typeof CanvasRenderingContext2D && II instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && II instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(OI)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(lI)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(AI) || AI < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(cI) || cI < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(zI)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(JI)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(qI) || qI < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(XI) || XI < 0) throw new TypeError("dHeight must be a non-negative number.");
         if (this._closed) throw new Error("VideoSample is closed.");
         ({
-          sx: dU,
-          sy: AU,
-          sWidth: oU,
-          sHeight: WU
-        } = this._unmapSourceRegion(dU, AU, oU, WU, this.rotation, this.flip));
-        const bU = this.toCanvasImageSource();
-        UU.save();
-        const qU = KU + LU / 2,
-          CU = xU + eU / 2;
-        UU.translate(qU, CU), this.flip && UU.scale(-1, 1), UU.rotate(this.rotation * Math.PI / 180);
-        const vU = this.rotation % 180 === 0 ? 1 : LU / eU;
-        UU.scale(1 / vU, vU), UU.drawImage(bU, dU, AU, oU, WU, -LU / 2, -eU / 2, LU, eU), UU.restore()
+          sx: OI,
+          sy: lI,
+          sWidth: AI,
+          sHeight: cI
+        } = this._unmapSourceRegion(OI, lI, AI, cI, this.rotation, this.flip));
+        const wI = this.toCanvasImageSource();
+        II.save();
+        const EI = zI + qI / 2,
+          kI = JI + XI / 2;
+        II.translate(EI, kI), this.flip && II.scale(-1, 1), II.rotate(this.rotation * Math.PI / 180);
+        const bI = this.rotation % 180 === 0 ? 1 : qI / XI;
+        II.scale(1 / bI, bI), II.drawImage(wI, OI, lI, AI, cI, -qI / 2, -XI / 2, qI, XI), II.restore()
       }
-      drawWithFit(UU, uU) {
-        if (!("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!uU || "object" !== typeof uU) throw new TypeError("options must be an object.");
-        if (!["fill", "contain", "cover"].includes(uU.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
-        if (void 0 !== uU.rotation && ![0, 90, 180, 270].includes(uU.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
-        if (void 0 !== uU.flip && "boolean" !== typeof uU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        void 0 !== uU.crop && iU(uU.crop, "options.");
-        const FU = UU.canvas.width,
-          tU = UU.canvas.height,
-          aU = uU.rotation ?? this.rotation,
-          gU = uU.flip ?? this.flip,
-          [pU, nU] = aU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let NU, dU, AU, oU, WU = uU.crop;
-        WU && (WU = vU(WU, pU, nU));
+      drawWithFit(II, RI) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && II instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && II instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!RI || "object" !== typeof RI) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(RI.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== RI.rotation && ![0, 90, 180, 270].includes(RI.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== RI.flip && "boolean" !== typeof RI.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== RI.crop && xI(RI.crop, "options.");
+        const sI = II.canvas.width,
+          WI = II.canvas.height,
+          QI = RI.rotation ?? this.rotation,
+          TI = RI.flip ?? this.flip,
+          [eI, gI] = QI % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let MI, OI, lI, AI, cI = RI.crop;
+        cI && (cI = bI(cI, eI, gI));
         const {
-          sx: KU,
-          sy: xU,
-          sWidth: LU,
-          sHeight: eU
-        } = this._unmapSourceRegion(uU.crop?.left ?? 0, uU.crop?.top ?? 0, uU.crop?.width ?? pU, uU.crop?.height ?? nU, aU, gU);
-        if ("fill" === uU.fit) NU = 0, dU = 0, AU = FU, oU = tU;
+          sx: zI,
+          sy: JI,
+          sWidth: qI,
+          sHeight: XI
+        } = this._unmapSourceRegion(RI.crop?.left ?? 0, RI.crop?.top ?? 0, RI.crop?.width ?? eI, RI.crop?.height ?? gI, QI, TI);
+        if ("fill" === RI.fit) MI = 0, OI = 0, lI = sI, AI = WI;
         else {
-          const [UU, aU] = uU.crop ? [uU.crop.width, uU.crop.height] : [pU, nU], gU = "contain" === uU.fit ? Math.min(FU / UU, tU / aU) : Math.max(FU / UU, tU / aU);
-          AU = UU * gU, oU = aU * gU, NU = (FU - AU) / 2, dU = (tU - oU) / 2
+          const [II, QI] = RI.crop ? [RI.crop.width, RI.crop.height] : [eI, gI], TI = "contain" === RI.fit ? Math.min(sI / II, WI / QI) : Math.max(sI / II, WI / QI);
+          lI = II * TI, AI = QI * TI, MI = (sI - lI) / 2, OI = (WI - AI) / 2
         }
-        UU.save();
-        const bU = aU % 180 === 0 ? 1 : AU / oU;
-        UU.translate(FU / 2, tU / 2), gU && UU.scale(-1, 1), UU.rotate(aU * Math.PI / 180), UU.scale(1 / bU, bU), UU.translate(-FU / 2, -tU / 2), UU.drawImage(this.toCanvasImageSource(), KU, xU, LU, eU, NU, dU, AU, oU), UU.restore()
+        II.save();
+        const wI = QI % 180 === 0 ? 1 : lI / AI;
+        II.translate(sI / 2, WI / 2), TI && II.scale(-1, 1), II.rotate(QI * Math.PI / 180), II.scale(1 / wI, wI), II.translate(-sI / 2, -WI / 2), II.drawImage(this.toCanvasImageSource(), zI, JI, qI, XI, MI, OI, lI, AI), II.restore()
       }
-      _unmapSourceRegion(UU, uU, FU, tU, aU, gU) {
-        if (gU) {
-          UU = (aU % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - UU - FU
+      _unmapSourceRegion(II, RI, sI, WI, QI, TI) {
+        if (TI) {
+          II = (QI % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - II - sI
         }
-        return 90 === aU ? [UU, uU, FU, tU] = [uU, this.squarePixelHeight - UU - FU, tU, FU] : 180 === aU ? [UU, uU] = [this.squarePixelWidth - UU - FU, this.squarePixelHeight - uU - tU] : 270 === aU && ([UU, uU, FU, tU] = [this.squarePixelWidth - uU - tU, UU, tU, FU]), {
-          sx: UU,
-          sy: uU,
-          sWidth: FU,
-          sHeight: tU
+        return 90 === QI ? [II, RI, sI, WI] = [RI, this.squarePixelHeight - II - sI, WI, sI] : 180 === QI ? [II, RI] = [this.squarePixelWidth - II - sI, this.squarePixelHeight - RI - WI] : 270 === QI && ([II, RI, sI, WI] = [this.squarePixelWidth - RI - WI, II, WI, sI]), {
+          sx: II,
+          sy: RI,
+          sWidth: sI,
+          sHeight: WI
         }
       }
-      _drawWithFitAndMipmapping(UU, uU, FU) {
-        const tU = UU.width,
-          aU = UU.height,
-          [gU, pU] = FU.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
-          nU = FU.crop ? FU.crop.width : gU,
-          NU = FU.crop ? FU.crop.height : pU;
-        let dU = 0;
-        2 * tU < nU && 2 * aU < NU && (dU = Math.floor(Math.log2(Math.min(nU / tU, NU / aU))));
-        const AU = tU * 2 ** dU,
-          oU = aU * 2 ** dU,
+      _drawWithFitAndMipmapping(II, RI, sI) {
+        const WI = II.width,
+          QI = II.height,
+          [TI, eI] = sI.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          gI = sI.crop ? sI.crop.width : TI,
+          MI = sI.crop ? sI.crop.height : eI;
+        let OI = 0;
+        2 * WI < gI && 2 * QI < MI && (OI = Math.floor(Math.log2(Math.min(gI / WI, MI / QI))));
+        const lI = WI * 2 ** OI,
+          AI = QI * 2 ** OI,
           {
-            canvas: WU,
-            context: KU,
-            isNew: xU
-          } = dU > 0 ? bU(AU, oU) : {
-            canvas: UU,
-            context: uU,
-            isNew: FU.targetIsFresh
+            canvas: cI,
+            context: zI,
+            isNew: JI
+          } = OI > 0 ? wI(lI, AI) : {
+            canvas: II,
+            context: RI,
+            isNew: sI.targetIsFresh
           };
-        KU.imageSmoothingQuality = "high", FU.fillBlack ? (KU.fillStyle = "black", KU.fillRect(0, 0, AU, oU)) : xU || KU.clearRect(0, 0, AU, oU), this.drawWithFit(KU, {
-          fit: FU.fit,
-          rotation: FU.rotation,
-          flip: FU.flip,
-          crop: FU.crop
-        }), KU.globalCompositeOperation = "copy";
-        for (let LU = dU; LU > 1; LU--) {
-          const UU = tU * 2 ** LU,
-            uU = aU * 2 ** LU;
-          KU.drawImage(WU, 0, 0, UU, uU, 0, 0, UU / 2, uU / 2)
+        zI.imageSmoothingQuality = "high", sI.fillBlack ? (zI.fillStyle = "black", zI.fillRect(0, 0, lI, AI)) : JI || zI.clearRect(0, 0, lI, AI), this.drawWithFit(zI, {
+          fit: sI.fit,
+          rotation: sI.rotation,
+          flip: sI.flip,
+          crop: sI.crop
+        }), zI.globalCompositeOperation = "copy";
+        for (let qI = OI; qI > 1; qI--) {
+          const II = WI * 2 ** qI,
+            RI = QI * 2 ** qI;
+          zI.drawImage(cI, 0, 0, II, RI, 0, 0, II / 2, RI / 2)
         }
-        KU.globalCompositeOperation = "source-over", dU > 0 && (uU.imageSmoothingQuality = "high", uU.globalCompositeOperation = "copy", uU.drawImage(WU, 0, 0, 2 * tU, 2 * aU, 0, 0, tU, aU), uU.globalCompositeOperation = "source-over")
+        zI.globalCompositeOperation = "source-over", OI > 0 && (RI.imageSmoothingQuality = "high", RI.globalCompositeOperation = "copy", RI.drawImage(cI, 0, 0, 2 * WI, 2 * QI, 0, 0, WI, QI), RI.globalCompositeOperation = "source-over")
       }
       toCanvasImageSource() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, tU.P)(null !== this._data), this._data instanceof AU || this._data instanceof Uint8Array) {
-          const UU = this.toVideoFrame();
-          return queueMicrotask((() => UU.close())), UU
+        if ((0, WI.M)(null !== this._data), this._data instanceof lI || this._data instanceof Uint8Array) {
+          const II = this.toVideoFrame();
+          return queueMicrotask((() => II.close())), II
         }
         return this._data
       }
-      async transform(UU) {
-        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (void 0 !== UU.width && (!Number.isInteger(UU.width) || UU.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
-        if (void 0 !== UU.height && (!Number.isInteger(UU.height) || UU.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
-        if (void 0 !== UU.roundDimensionsTo && (!Number.isInteger(UU.roundDimensionsTo) || UU.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
-        if (void 0 !== UU.fit && !["fill", "contain", "cover"].includes(UU.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
-        if (void 0 !== UU.width && void 0 !== UU.height && void 0 === UU.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
-        if (void 0 !== UU.rotate && ![0, 90, 180, 270].includes(UU.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
-        if (void 0 !== UU.flip && "boolean" !== typeof UU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        if (void 0 !== UU.crop && iU(UU.crop, "options."), void 0 !== UU.alpha && !["keep", "discard"].includes(UU.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+      async transform(II) {
+        if (!II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (void 0 !== II.width && (!Number.isInteger(II.width) || II.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== II.height && (!Number.isInteger(II.height) || II.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== II.roundDimensionsTo && (!Number.isInteger(II.roundDimensionsTo) || II.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== II.fit && !["fill", "contain", "cover"].includes(II.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== II.width && void 0 !== II.height && void 0 === II.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== II.rotate && ![0, 90, 180, 270].includes(II.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== II.flip && "boolean" !== typeof II.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== II.crop && xI(II.crop, "options."), void 0 !== II.alpha && !["keep", "discard"].includes(II.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
         const {
-          rotation: uU,
-          flip: FU
-        } = (0, tU.nb)(this.rotation, this.flip, UU.rotate ?? 0, UU.flip ?? !1), [aU, gU] = uU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let pU = UU.crop;
-        pU && (pU = vU(pU, aU, gU));
-        const nU = pU ? pU.width : aU,
-          NU = pU ? pU.height : gU,
-          dU = nU / NU;
-        let AU, oU;
-        void 0 !== UU.width && void 0 === UU.height ? (AU = UU.width, oU = AU / dU) : void 0 === UU.width && void 0 !== UU.height ? (oU = UU.height, AU = oU * dU) : void 0 !== UU.width && void 0 !== UU.height ? (AU = UU.width, oU = UU.height) : (AU = nU, oU = NU), AU = (0, tU.Sc)(AU, UU.roundDimensionsTo ?? 1), oU = (0, tU.Sc)(oU, UU.roundDimensionsTo ?? 1);
-        const WU = {
-          width: AU,
-          height: oU,
-          fit: UU.fit ?? "fill",
-          rotation: uU,
-          flip: FU,
-          crop: pU ?? {
+          rotation: RI,
+          flip: sI
+        } = (0, WI.lb)(this.rotation, this.flip, II.rotate ?? 0, II.flip ?? !1), [QI, TI] = RI % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let eI = II.crop;
+        eI && (eI = bI(eI, QI, TI));
+        const gI = eI ? eI.width : QI,
+          MI = eI ? eI.height : TI,
+          OI = gI / MI;
+        let lI, AI;
+        void 0 !== II.width && void 0 === II.height ? (lI = II.width, AI = lI / OI) : void 0 === II.width && void 0 !== II.height ? (AI = II.height, lI = AI * OI) : void 0 !== II.width && void 0 !== II.height ? (lI = II.width, AI = II.height) : (lI = gI, AI = MI), lI = (0, WI.Sc)(lI, II.roundDimensionsTo ?? 1), AI = (0, WI.Sc)(AI, II.roundDimensionsTo ?? 1);
+        const cI = {
+          width: lI,
+          height: AI,
+          fit: II.fit ?? "fill",
+          rotation: RI,
+          flip: sI,
+          crop: eI ?? {
             left: 0,
             top: 0,
-            width: aU,
-            height: gU
+            width: QI,
+            height: TI
           },
-          alpha: UU.alpha ?? "keep"
+          alpha: II.alpha ?? "keep"
         };
-        for (const KU of xU) {
-          let UU = KU(this, WU);
-          if ((0, tU._b)(UU) && (UU = await UU), null !== UU) return UU
+        for (const zI of JI) {
+          let II = zI(this, cI);
+          if ((0, WI._b)(II) && (II = await II), null !== II) return II
         }
         const {
-          canvas: LU,
-          context: eU,
-          isNew: qU
-        } = bU(WU.width, WU.height);
-        return this._drawWithFitAndMipmapping(LU, eU, {
-          fit: WU.fit,
-          rotation: WU.rotation,
-          flip: WU.flip,
-          crop: WU.crop,
-          targetIsFresh: qU,
-          fillBlack: "discard" === WU.alpha
-        }), new KU(LU, {
+          canvas: qI,
+          context: XI,
+          isNew: EI
+        } = wI(cI.width, cI.height);
+        return this._drawWithFitAndMipmapping(qI, XI, {
+          fit: cI.fit,
+          rotation: cI.rotation,
+          flip: cI.flip,
+          crop: cI.crop,
+          targetIsFresh: EI,
+          fillBlack: "discard" === cI.alpha
+        }), new zI(qI, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: 0,
           flip: !1
         })
       }
-      setRotation(UU) {
-        if (![0, 90, 180, 270].includes(UU)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
-        this.rotation = UU
+      setRotation(II) {
+        if (![0, 90, 180, 270].includes(II)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = II
       }
-      setFlip(UU) {
-        if ("boolean" !== typeof UU) throw new TypeError("newFlip must be a boolean.");
-        this.flip = UU
+      setFlip(II) {
+        if ("boolean" !== typeof II) throw new TypeError("newFlip must be a boolean.");
+        this.flip = II
       }
-      setTimestamp(UU) {
-        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = UU
+      setTimestamp(II) {
+        if (!Number.isFinite(II)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = II
       }
-      setDuration(UU) {
-        if (!Number.isFinite(UU) || UU < 0) throw new TypeError("newDuration must be a non-negative number.");
-        this.duration = UU
+      setDuration(II) {
+        if (!Number.isFinite(II) || II < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = II
       }
-      setEncodeOptions(UU) {
-        if (!UU || "object" !== typeof UU) throw new TypeError("newEncodeOptions must be an object.");
-        this.encodeOptions = UU
+      setEncodeOptions(II) {
+        if (!II || "object" !== typeof II) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = II
       } [Symbol.dispose]() {
         this.close()
       }
     }
-    const xU = [],
-      LU = [];
-    let eU = 0;
-    const bU = (UU, uU) => {
-      for (const tU of LU)
-        if (tU.canvas.width === UU && tU.canvas.height === uU) return tU.age = eU++, {
-          canvas: tU.canvas,
-          context: tU.context,
+    const JI = [],
+      qI = [];
+    let XI = 0;
+    const wI = (II, RI) => {
+      for (const WI of qI)
+        if (WI.canvas.width === II && WI.canvas.height === RI) return WI.age = XI++, {
+          canvas: WI.canvas,
+          context: WI.context,
           isNew: !1
         };
-      let FU;
-      if ("undefined" !== typeof OffscreenCanvas) FU = new OffscreenCanvas(UU, uU);
+      let sI;
+      if ("undefined" !== typeof OffscreenCanvas) sI = new OffscreenCanvas(II, RI);
       else {
         if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
-        FU = document.createElement("canvas"), FU.width = UU, FU.height = uU
+        sI = document.createElement("canvas"), sI.width = II, sI.height = RI
       }
-      const aU = FU.getContext("2d", {
+      const QI = sI.getContext("2d", {
         alpha: !0,
         willReadFrequently: !1
       });
-      if (!aU) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
-      return LU.length >= 3 && LU.splice((0, tU.K)(LU, (UU => UU.age)), 1), LU.push({
-        canvas: FU,
-        context: aU,
-        age: eU++
+      if (!QI) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return qI.length >= 3 && qI.splice((0, WI.G)(qI, (II => II.age)), 1), qI.push({
+        canvas: sI,
+        context: QI,
+        age: XI++
       }), {
-        canvas: FU,
-        context: aU,
+        canvas: sI,
+        context: QI,
         isNew: !0
       }
     };
-    class qU {
-      constructor(UU) {
-        if (void 0 !== UU) {
-          if (!UU || "object" !== typeof UU) throw new TypeError("init.colorSpace, when provided, must be an object.");
-          const uU = Object.keys(tU.h);
-          if (null != UU.primaries && !uU.includes(UU.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${uU.join(", ")}.`);
-          const FU = Object.keys(tU.y);
-          if (null != UU.transfer && !FU.includes(UU.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${FU.join(", ")}.`);
-          const aU = Object.keys(tU.r);
-          if (null != UU.matrix && !aU.includes(UU.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${aU.join(", ")}.`);
-          if (null != UU.fullRange && "boolean" !== typeof UU.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+    class EI {
+      constructor(II) {
+        if (void 0 !== II) {
+          if (!II || "object" !== typeof II) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const RI = Object.keys(WI.f);
+          if (null != II.primaries && !RI.includes(II.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${RI.join(", ")}.`);
+          const sI = Object.keys(WI.x);
+          if (null != II.transfer && !sI.includes(II.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${sI.join(", ")}.`);
+          const QI = Object.keys(WI.s);
+          if (null != II.matrix && !QI.includes(II.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${QI.join(", ")}.`);
+          if (null != II.fullRange && "boolean" !== typeof II.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
         }
-        this.primaries = UU?.primaries ?? null, this.transfer = UU?.transfer ?? null, this.matrix = UU?.matrix ?? null, this.fullRange = UU?.fullRange ?? null
+        this.primaries = II?.primaries ?? null, this.transfer = II?.transfer ?? null, this.matrix = II?.matrix ?? null, this.fullRange = II?.fullRange ?? null
       }
       toJSON() {
         return {
@@ -7361,114 +7361,114 @@ export const modules = {
         }
       }
     }
-    const CU = UU => "undefined" !== typeof VideoFrame && UU instanceof VideoFrame,
-      vU = (UU, uU, FU) => {
-        const aU = Math.min(UU.left, uU),
-          gU = Math.min(UU.top, FU),
-          pU = Math.min(UU.width, uU - aU),
-          nU = Math.min(UU.height, FU - gU);
-        return (0, tU.P)(pU >= 0), (0, tU.P)(nU >= 0), {
-          left: aU,
-          top: gU,
-          width: pU,
-          height: nU
+    const kI = II => "undefined" !== typeof VideoFrame && II instanceof VideoFrame,
+      bI = (II, RI, sI) => {
+        const QI = Math.min(II.left, RI),
+          TI = Math.min(II.top, sI),
+          eI = Math.min(II.width, RI - QI),
+          gI = Math.min(II.height, sI - TI);
+        return (0, WI.M)(eI >= 0), (0, WI.M)(gI >= 0), {
+          left: QI,
+          top: TI,
+          width: eI,
+          height: gI
         }
       },
-      iU = (UU, uU) => {
-        if (!UU || "object" !== typeof UU) throw new TypeError(uU + "crop, when provided, must be an object.");
-        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(uU + "crop.left must be a non-negative integer.");
-        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(uU + "crop.top must be a non-negative integer.");
-        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(uU + "crop.width must be a non-negative integer.");
-        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(uU + "crop.height must be a non-negative integer.")
+      xI = (II, RI) => {
+        if (!II || "object" !== typeof II) throw new TypeError(RI + "crop, when provided, must be an object.");
+        if (!Number.isInteger(II.left) || II.left < 0) throw new TypeError(RI + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(II.top) || II.top < 0) throw new TypeError(RI + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(II.width) || II.width < 0) throw new TypeError(RI + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(II.height) || II.height < 0) throw new TypeError(RI + "crop.height must be a non-negative integer.")
       },
-      sU = UU => {
-        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (void 0 !== UU.colorSpace && !["display-p3", "srgb"].includes(UU.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
-        if (void 0 !== UU.format && "string" !== typeof UU.format) throw new TypeError("options.format, when provided, must be a string.");
-        if (void 0 !== UU.layout) {
-          if (!Array.isArray(UU.layout)) throw new TypeError("options.layout, when provided, must be an array.");
-          for (const uU of UU.layout) {
-            if (!uU || "object" !== typeof uU) throw new TypeError("Each entry in options.layout must be an object.");
-            if (!Number.isInteger(uU.offset) || uU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-            if (!Number.isInteger(uU.stride) || uU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      SI = II => {
+        if (!II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (void 0 !== II.colorSpace && !["display-p3", "srgb"].includes(II.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== II.format && "string" !== typeof II.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== II.layout) {
+          if (!Array.isArray(II.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const RI of II.layout) {
+            if (!RI || "object" !== typeof RI) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(RI.offset) || RI.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(RI.stride) || RI.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
           }
         }
-        if (void 0 !== UU.rect) {
-          if (!UU.rect || "object" !== typeof UU.rect) throw new TypeError("options.rect, when provided, must be an object.");
-          if (void 0 !== UU.rect.x && (!Number.isInteger(UU.rect.x) || UU.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
-          if (void 0 !== UU.rect.y && (!Number.isInteger(UU.rect.y) || UU.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
-          if (void 0 !== UU.rect.width && (!Number.isInteger(UU.rect.width) || UU.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
-          if (void 0 !== UU.rect.height && (!Number.isInteger(UU.rect.height) || UU.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        if (void 0 !== II.rect) {
+          if (!II.rect || "object" !== typeof II.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== II.rect.x && (!Number.isInteger(II.rect.x) || II.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== II.rect.y && (!Number.isInteger(II.rect.y) || II.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== II.rect.width && (!Number.isInteger(II.rect.width) || II.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== II.rect.height && (!Number.isInteger(II.rect.height) || II.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
         }
       },
-      GU = (UU, uU, FU) => {
-        const tU = PU(UU),
-          aU = [];
-        let gU = 0;
-        for (const pU of tU) {
-          const UU = Math.ceil(uU / pU.widthDivisor),
-            tU = Math.ceil(FU / pU.heightDivisor),
-            nU = UU * pU.sampleBytes,
-            NU = nU * tU;
-          aU.push({
-            offset: gU,
-            stride: nU
-          }), gU += NU
+      HI = (II, RI, sI) => {
+        const WI = pI(II),
+          QI = [];
+        let TI = 0;
+        for (const eI of WI) {
+          const II = Math.ceil(RI / eI.widthDivisor),
+            WI = Math.ceil(sI / eI.heightDivisor),
+            gI = II * eI.sampleBytes,
+            MI = gI * WI;
+          QI.push({
+            offset: TI,
+            stride: gI
+          }), TI += MI
         }
-        return aU
+        return QI
       },
-      PU = UU => {
-        const uU = (UU, uU, FU, tU, aU) => {
-          const gU = [{
-            sampleBytes: UU,
+      pI = II => {
+        const RI = (II, RI, sI, WI, QI) => {
+          const TI = [{
+            sampleBytes: II,
             widthDivisor: 1,
             heightDivisor: 1
           }, {
-            sampleBytes: uU,
-            widthDivisor: FU,
-            heightDivisor: tU
+            sampleBytes: RI,
+            widthDivisor: sI,
+            heightDivisor: WI
           }, {
-            sampleBytes: uU,
-            widthDivisor: FU,
-            heightDivisor: tU
+            sampleBytes: RI,
+            widthDivisor: sI,
+            heightDivisor: WI
           }];
-          return aU && gU.push({
-            sampleBytes: UU,
+          return QI && TI.push({
+            sampleBytes: II,
             widthDivisor: 1,
             heightDivisor: 1
-          }), gU
+          }), TI
         };
-        switch (UU) {
+        switch (II) {
           case "I420":
-            return uU(1, 1, 2, 2, !1);
+            return RI(1, 1, 2, 2, !1);
           case "I420P10":
           case "I420P12":
-            return uU(2, 2, 2, 2, !1);
+            return RI(2, 2, 2, 2, !1);
           case "I420A":
-            return uU(1, 1, 2, 2, !0);
+            return RI(1, 1, 2, 2, !0);
           case "I420AP10":
           case "I420AP12":
-            return uU(2, 2, 2, 2, !0);
+            return RI(2, 2, 2, 2, !0);
           case "I422":
-            return uU(1, 1, 2, 1, !1);
+            return RI(1, 1, 2, 1, !1);
           case "I422P10":
           case "I422P12":
-            return uU(2, 2, 2, 1, !1);
+            return RI(2, 2, 2, 1, !1);
           case "I422A":
-            return uU(1, 1, 2, 1, !0);
+            return RI(1, 1, 2, 1, !0);
           case "I422AP10":
           case "I422AP12":
-            return uU(2, 2, 2, 1, !0);
+            return RI(2, 2, 2, 1, !0);
           case "I444":
-            return uU(1, 1, 1, 1, !1);
+            return RI(1, 1, 1, 1, !1);
           case "I444P10":
           case "I444P12":
-            return uU(2, 2, 1, 1, !1);
+            return RI(2, 2, 1, 1, !1);
           case "I444A":
-            return uU(1, 1, 1, 1, !0);
+            return RI(1, 1, 1, 1, !0);
           case "I444AP10":
           case "I444AP12":
-            return uU(2, 2, 1, 1, !0);
+            return RI(2, 2, 1, 1, !0);
           case "NV12":
             return [{
               sampleBytes: 1,
@@ -7489,64 +7489,64 @@ export const modules = {
               heightDivisor: 1
             }];
           default:
-            (0, tU.N)(UU), (0, tU.P)(!1)
+            (0, WI.I)(II), (0, WI.M)(!1)
         }
       },
-      hU = (UU, uU) => {
-        const FU = {
+      vI = (II, RI) => {
+        const sI = {
             left: 0,
             top: 0,
-            width: UU.codedWidth,
-            height: UU.codedHeight
+            width: II.codedWidth,
+            height: II.codedHeight
           },
-          tU = uU.rect,
-          aU = EU(FU, tU, UU.codedWidth, UU.codedHeight, UU.format),
-          gU = uU.layout;
-        let pU;
-        if (uU.format && uU.format !== UU.format) {
-          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(uU.format)) throw new Error("NotSupportedError: Invalid destination format.");
-          pU = uU.format
-        } else pU = UU.format;
-        return cU(aU, pU, gU)
+          WI = RI.rect,
+          QI = KI(sI, WI, II.codedWidth, II.codedHeight, II.format),
+          TI = RI.layout;
+        let eI;
+        if (RI.format && RI.format !== II.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(RI.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          eI = RI.format
+        } else eI = II.format;
+        return dI(QI, eI, TI)
       },
-      EU = (UU, uU, FU, tU, aU) => {
-        const gU = {
-          ...UU
+      KI = (II, RI, sI, WI, QI) => {
+        const TI = {
+          ...II
         };
-        if (void 0 !== uU) {
-          if (0 === uU.width || 0 === uU.height) throw new TypeError("visibleRect dimensions cannot be zero.");
-          if ((uU.x || 0) + (uU.width || 0) > FU) throw new TypeError("visibleRect exceeds codedWidth.");
-          if ((uU.y || 0) + (uU.height || 0) > tU) throw new TypeError("visibleRect exceeds codedHeight.");
-          gU.x = uU.x || 0, gU.y = uU.y || 0, gU.width = uU.width || 0, gU.height = uU.height || 0
+        if (void 0 !== RI) {
+          if (0 === RI.width || 0 === RI.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((RI.x || 0) + (RI.width || 0) > sI) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((RI.y || 0) + (RI.height || 0) > WI) throw new TypeError("visibleRect exceeds codedHeight.");
+          TI.x = RI.x || 0, TI.y = RI.y || 0, TI.width = RI.width || 0, TI.height = RI.height || 0
         }
-        if (!yU(aU, gU)) throw new TypeError("visibleRect alignment is invalid for the format.");
-        return gU
+        if (!rI(QI, TI)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return TI
       },
-      yU = (UU, uU) => {
-        if (null === UU) return !0;
-        const FU = PU(UU);
-        for (let tU = 0; tU < FU.length; tU++) {
-          const UU = FU[tU],
-            aU = UU.widthDivisor,
-            gU = UU.heightDivisor;
-          if ((uU.x || 0) % aU !== 0) return !1;
-          if ((uU.y || 0) % gU !== 0) return !1
+      rI = (II, RI) => {
+        if (null === II) return !0;
+        const sI = pI(II);
+        for (let WI = 0; WI < sI.length; WI++) {
+          const II = sI[WI],
+            QI = II.widthDivisor,
+            TI = II.heightDivisor;
+          if ((RI.x || 0) % QI !== 0) return !1;
+          if ((RI.y || 0) % TI !== 0) return !1
         }
         return !0
       },
-      cU = (UU, uU, FU) => {
-        const tU = PU(uU),
-          aU = tU.length;
-        if (void 0 !== FU && FU.length !== aU) throw new TypeError(`Layout must have ${aU} planes.`);
-        let gU = 0;
-        const pU = [],
-          nU = [];
-        for (let NU = 0; NU < aU; NU++) {
-          const uU = tU[NU],
-            aU = uU.sampleBytes,
-            dU = uU.widthDivisor,
-            AU = uU.heightDivisor,
-            oU = {
+      dI = (II, RI, sI) => {
+        const WI = pI(RI),
+          QI = WI.length;
+        if (void 0 !== sI && sI.length !== QI) throw new TypeError(`Layout must have ${QI} planes.`);
+        let TI = 0;
+        const eI = [],
+          gI = [];
+        for (let MI = 0; MI < QI; MI++) {
+          const RI = WI[MI],
+            QI = RI.sampleBytes,
+            OI = RI.widthDivisor,
+            lI = RI.heightDivisor,
+            AI = {
               destinationOffset: 0,
               destinationStride: 0,
               sourceTop: 0,
@@ -7554,200 +7554,200 @@ export const modules = {
               sourceLeftBytes: 0,
               sourceWidthBytes: 0
             };
-          if (oU.sourceTop = Math.ceil(Math.trunc(UU.y || 0) / AU), oU.sourceHeight = Math.ceil(Math.trunc(UU.height || 0) / AU), oU.sourceLeftBytes = Math.floor(Math.trunc(UU.x || 0) / dU) * aU, oU.sourceWidthBytes = Math.floor(Math.trunc(UU.width || 0) / dU) * aU, void 0 !== FU) {
-            const UU = FU[NU];
-            if (UU.stride < oU.sourceWidthBytes) throw new TypeError(`Stride for plane ${NU} is too small.`);
-            oU.destinationOffset = UU.offset, oU.destinationStride = UU.stride
-          } else oU.destinationOffset = gU, oU.destinationStride = oU.sourceWidthBytes;
-          const WU = oU.destinationStride * oU.sourceHeight + oU.destinationOffset;
-          if (WU > 4294967295) throw new TypeError("Allocation size exceeds limit.");
-          nU.push(WU), gU = Math.max(gU, WU);
-          for (let UU = 0; UU < NU; UU++) {
-            const uU = pU[UU];
-            if (!(nU[NU] <= uU.destinationOffset || nU[UU] <= oU.destinationOffset)) throw new TypeError("Planes overlap.")
+          if (AI.sourceTop = Math.ceil(Math.trunc(II.y || 0) / lI), AI.sourceHeight = Math.ceil(Math.trunc(II.height || 0) / lI), AI.sourceLeftBytes = Math.floor(Math.trunc(II.x || 0) / OI) * QI, AI.sourceWidthBytes = Math.floor(Math.trunc(II.width || 0) / OI) * QI, void 0 !== sI) {
+            const II = sI[MI];
+            if (II.stride < AI.sourceWidthBytes) throw new TypeError(`Stride for plane ${MI} is too small.`);
+            AI.destinationOffset = II.offset, AI.destinationStride = II.stride
+          } else AI.destinationOffset = TI, AI.destinationStride = AI.sourceWidthBytes;
+          const cI = AI.destinationStride * AI.sourceHeight + AI.destinationOffset;
+          if (cI > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          gI.push(cI), TI = Math.max(TI, cI);
+          for (let II = 0; II < MI; II++) {
+            const RI = eI[II];
+            if (!(gI[MI] <= RI.destinationOffset || gI[II] <= AI.destinationOffset)) throw new TypeError("Planes overlap.")
           }
-          pU.push(oU)
+          eI.push(AI)
         }
         return {
-          allocationSize: gU,
-          computedLayouts: pU
+          allocationSize: TI,
+          computedLayouts: eI
         }
       },
-      zU = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
-    class JU {
+      jI = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class nI {
       constructor() {
         this._referenceCount = 0
       }
     }
-    class SU {
+    class ZI {
       get microsecondTimestamp() {
-        return Math.trunc(tU.v * this.timestamp)
+        return Math.trunc(WI.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(tU.v * this.duration)
+        return Math.trunc(WI.w * this.duration)
       }
-      constructor(UU) {
-        if (this._closed = !1, IU(UU)) {
-          if (null === UU.format) throw new TypeError("AudioData with null format is not supported.");
-          this._data = UU, this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = UU.numberOfFrames, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp / 1e6, this.duration = UU.numberOfFrames / UU.sampleRate
-        } else if (UU instanceof JU) {
-          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), !zU.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
-          if (this.sampleRate = UU.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
-          if (this.numberOfFrames = UU.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
-          if (this.numberOfChannels = UU.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
-          if (this.timestamp = UU.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+      constructor(II) {
+        if (this._closed = !1, mI(II)) {
+          if (null === II.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = II, this.format = II.format, this.sampleRate = II.sampleRate, this.numberOfFrames = II.numberOfFrames, this.numberOfChannels = II.numberOfChannels, this.timestamp = II.timestamp / 1e6, this.duration = II.numberOfFrames / II.sampleRate
+        } else if (II instanceof nI) {
+          if (this._data = II, II._referenceCount++, this.format = II.getFormat(), !jI.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = II.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = II.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = II.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = II.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
           this.duration = this.numberOfFrames / this.sampleRate
         } else {
-          if (!UU || "object" !== typeof UU) throw new TypeError("Invalid AudioDataInit: must be an object.");
-          if (!zU.has(UU.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
-          if (!Number.isFinite(UU.sampleRate) || UU.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
-          if (!Number.isInteger(UU.numberOfChannels) || 0 === UU.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
-          if (!Number.isFinite(UU?.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          const uU = UU.data.byteLength / (ZU(UU.format) * UU.numberOfChannels);
-          if (!Number.isInteger(uU)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
-          let FU;
-          if (this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = uU, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp, this.duration = uU / UU.sampleRate, UU.data instanceof ArrayBuffer) FU = new Uint8Array(UU.data);
+          if (!II || "object" !== typeof II) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!jI.has(II.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(II.sampleRate) || II.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(II.numberOfChannels) || 0 === II.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(II?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const RI = II.data.byteLength / (LI(II.format) * II.numberOfChannels);
+          if (!Number.isInteger(RI)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let sI;
+          if (this.format = II.format, this.sampleRate = II.sampleRate, this.numberOfFrames = RI, this.numberOfChannels = II.numberOfChannels, this.timestamp = II.timestamp, this.duration = RI / II.sampleRate, II.data instanceof ArrayBuffer) sI = new Uint8Array(II.data);
           else {
-            if (!ArrayBuffer.isView(UU.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
-            FU = new Uint8Array(UU.data.buffer, UU.data.byteOffset, UU.data.byteLength)
+            if (!ArrayBuffer.isView(II.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            sI = new Uint8Array(II.data.buffer, II.data.byteOffset, II.data.byteLength)
           }
-          const tU = this.numberOfFrames * this.numberOfChannels * ZU(this.format);
-          if (FU.byteLength < tU) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
-          this._data = FU
+          const WI = this.numberOfFrames * this.numberOfChannels * LI(this.format);
+          if (sI.byteLength < WI) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = sI
         }
-        dU?.register(this, {
+        OI?.register(this, {
           type: "audio",
           data: this._data
         }, this)
       }
-      allocationSize(UU) {
-        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(UU.planeIndex) || UU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== UU.format && !zU.has(UU.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== UU.frameOffset && (!Number.isInteger(UU.frameOffset) || UU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== UU.frameCount && (!Number.isInteger(UU.frameCount) || UU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      allocationSize(II) {
+        if (!II || "object" !== typeof II) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(II.planeIndex) || II.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== II.format && !jI.has(II.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== II.frameOffset && (!Number.isInteger(II.frameOffset) || II.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== II.frameCount && (!Number.isInteger(II.frameCount) || II.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const uU = UU.format ?? this.format,
-          FU = UU.frameOffset ?? 0;
-        if (FU >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
-        const tU = void 0 !== UU.frameCount ? UU.frameCount : this.numberOfFrames - FU;
-        if (tU > this.numberOfFrames - FU) throw new RangeError("frameCount out of range");
-        const aU = ZU(uU),
-          gU = jU(uU);
-        if (gU && UU.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
-        if (!gU && 0 !== UU.planeIndex) throw new RangeError("planeIndex out of range");
-        return (gU ? tU : tU * this.numberOfChannels) * aU
+        const RI = II.format ?? this.format,
+          sI = II.frameOffset ?? 0;
+        if (sI >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const WI = void 0 !== II.frameCount ? II.frameCount : this.numberOfFrames - sI;
+        if (WI > this.numberOfFrames - sI) throw new RangeError("frameCount out of range");
+        const QI = LI(RI),
+          TI = CI(RI);
+        if (TI && II.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!TI && 0 !== II.planeIndex) throw new RangeError("planeIndex out of range");
+        return (TI ? WI : WI * this.numberOfChannels) * QI
       }
-      copyTo(UU, uU) {
-        if (!(0, tU.Eb)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (!uU || "object" !== typeof uU) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(uU.planeIndex) || uU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== uU.format && !zU.has(uU.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== uU.frameOffset && (!Number.isInteger(uU.frameOffset) || uU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== uU.frameCount && (!Number.isInteger(uU.frameCount) || uU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      copyTo(II, RI) {
+        if (!(0, WI.Eb)(II)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!RI || "object" !== typeof RI) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(RI.planeIndex) || RI.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== RI.format && !jI.has(RI.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== RI.frameOffset && (!Number.isInteger(RI.frameOffset) || RI.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== RI.frameCount && (!Number.isInteger(RI.frameCount) || RI.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
         const {
-          format: FU,
-          frameCount: aU,
-          frameOffset: gU
-        } = uU;
+          format: sI,
+          frameCount: QI,
+          frameOffset: TI
+        } = RI;
         let {
-          planeIndex: pU
-        } = uU, nU = this.format;
-        const NU = FU ?? this.format;
-        if (!NU) throw new Error("Destination format not determined");
-        const dU = this.numberOfFrames,
-          AU = this.numberOfChannels,
-          oU = gU ?? 0;
-        if (oU >= dU) throw new RangeError("frameOffset out of range");
-        const WU = void 0 !== aU ? aU : dU - oU;
-        if (WU > dU - oU) throw new RangeError("frameCount out of range");
-        const KU = ZU(NU),
-          xU = jU(NU);
-        if (xU && pU >= AU) throw new RangeError("planeIndex out of range");
-        if (!xU && 0 !== pU) throw new RangeError("planeIndex out of range");
-        const LU = (xU ? WU : WU * AU) * KU;
-        if (UU.byteLength < LU) throw new RangeError("Destination buffer is too small");
-        const eU = (0, tU.qd)(UU),
-          bU = rU(NU);
-        if (IU(this._data)) {
-          if ((0, tU.cc)() && AU > 2 && NU !== nU) return void BU(this._data, eU, nU, NU, AU, pU, oU, WU);
+          planeIndex: eI
+        } = RI, gI = this.format;
+        const MI = sI ?? this.format;
+        if (!MI) throw new Error("Destination format not determined");
+        const OI = this.numberOfFrames,
+          lI = this.numberOfChannels,
+          AI = TI ?? 0;
+        if (AI >= OI) throw new RangeError("frameOffset out of range");
+        const cI = void 0 !== QI ? QI : OI - AI;
+        if (cI > OI - AI) throw new RangeError("frameCount out of range");
+        const zI = LI(MI),
+          JI = CI(MI);
+        if (JI && eI >= lI) throw new RangeError("planeIndex out of range");
+        if (!JI && 0 !== eI) throw new RangeError("planeIndex out of range");
+        const qI = (JI ? cI : cI * lI) * zI;
+        if (II.byteLength < qI) throw new RangeError("Destination buffer is too small");
+        const XI = (0, WI.qd)(II),
+          wI = iI(MI);
+        if (mI(this._data)) {
+          if ((0, WI.dc)() && lI > 2 && MI !== gI) return void DI(this._data, XI, gI, MI, lI, eI, AI, cI);
           try {
-            return void this._data.copyTo(UU, {
-              planeIndex: pU,
-              frameOffset: oU,
-              frameCount: WU,
-              format: NU
+            return void this._data.copyTo(II, {
+              planeIndex: eI,
+              frameOffset: AI,
+              frameCount: cI,
+              format: MI
             })
-          } catch (GU) {
-            if ("f32-planar" === NU) throw GU;
-            nU = "f32-planar"
+          } catch (HI) {
+            if ("f32-planar" === MI) throw HI;
+            gI = "f32-planar"
           }
         }
-        const qU = QU(nU),
-          CU = ZU(nU),
-          vU = jU(nU);
-        let iU;
-        if (this._data instanceof JU) {
-          const UU = UU => {
-            const uU = this._data.getDataPlane(UU);
-            if (!(uU instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
-            const FU = dU * CU * (vU ? 1 : AU);
-            if (uU.byteLength !== FU) throw new TypeError(`Data plane ${UU} has invalid size. Expected exactly ${FU} bytes, got ${uU.byteLength} bytes.`);
-            return uU
+        const EI = FI(gI),
+          kI = LI(gI),
+          bI = CI(gI);
+        let xI;
+        if (this._data instanceof nI) {
+          const II = II => {
+            const RI = this._data.getDataPlane(II);
+            if (!(RI instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const sI = OI * kI * (bI ? 1 : lI);
+            if (RI.byteLength !== sI) throw new TypeError(`Data plane ${II} has invalid size. Expected exactly ${sI} bytes, got ${RI.byteLength} bytes.`);
+            return RI
           };
-          if (vU)
-            if (xU) iU = UU(pU), pU = 0;
+          if (bI)
+            if (JI) xI = II(eI), eI = 0;
             else {
-              iU = new Uint8Array(dU * CU * AU);
-              for (let uU = 0; uU < AU; uU++) {
-                const FU = UU(uU);
-                iU.set(FU, uU * dU * CU)
+              xI = new Uint8Array(OI * kI * lI);
+              for (let RI = 0; RI < lI; RI++) {
+                const sI = II(RI);
+                xI.set(sI, RI * OI * kI)
               }
             }
-          else iU = UU(0)
-        } else if (this._data instanceof Uint8Array) iU = this._data;
-        else if ((0, tU.P)("f32-planar" === nU), xU) iU = new Uint8Array(this._data.allocationSize({
+          else xI = II(0)
+        } else if (this._data instanceof Uint8Array) xI = this._data;
+        else if ((0, WI.M)("f32-planar" === gI), JI) xI = new Uint8Array(this._data.allocationSize({
           format: "f32-planar",
-          planeIndex: pU
-        })), this._data.copyTo(iU, {
+          planeIndex: eI
+        })), this._data.copyTo(xI, {
           format: "f32-planar",
-          planeIndex: pU
-        }), pU = 0;
+          planeIndex: eI
+        }), eI = 0;
         else {
-          iU = new Uint8Array(this._data.allocationSize({
+          xI = new Uint8Array(this._data.allocationSize({
             format: "f32-planar",
             planeIndex: 0
-          }) * AU);
-          for (let UU = 0; UU < AU; UU++) this._data.copyTo(iU.subarray(UU * dU * CU, (UU + 1) * dU * CU), {
+          }) * lI);
+          for (let II = 0; II < lI; II++) this._data.copyTo(xI.subarray(II * OI * kI, (II + 1) * OI * kI), {
             format: "f32-planar",
-            planeIndex: UU
+            planeIndex: II
           })
         }
-        const sU = (0, tU.qd)(iU);
-        for (let tU = 0; tU < WU; tU++)
-          if (xU) {
-            let UU;
-            UU = vU ? (pU * dU + (tU + oU)) * CU : ((tU + oU) * AU + pU) * CU;
-            bU(eU, tU * KU, qU(sU, UU))
+        const SI = (0, WI.qd)(xI);
+        for (let WI = 0; WI < cI; WI++)
+          if (JI) {
+            let II;
+            II = bI ? (eI * OI + (WI + AI)) * kI : ((WI + AI) * lI + eI) * kI;
+            wI(XI, WI * zI, EI(SI, II))
           } else
-            for (let UU = 0; UU < AU; UU++) {
-              let uU;
-              uU = vU ? (UU * dU + (tU + oU)) * CU : ((tU + oU) * AU + UU) * CU;
-              bU(eU, (tU * AU + UU) * KU, qU(sU, uU))
+            for (let II = 0; II < lI; II++) {
+              let RI;
+              RI = bI ? (II * OI + (WI + AI)) * kI : ((WI + AI) * lI + II) * kI;
+              wI(XI, (WI * lI + II) * zI, EI(SI, RI))
             }
       }
       clone() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        if (this._data instanceof JU) {
-          const UU = new SU(this._data);
-          return UU.setTimestamp(this.timestamp), UU
+        if (this._data instanceof nI) {
+          const II = new ZI(this._data);
+          return II.setTimestamp(this.timestamp), II
         }
-        if (IU(this._data)) {
-          const UU = new SU(this._data.clone());
-          return UU.setTimestamp(this.timestamp), UU
+        if (mI(this._data)) {
+          const II = new ZI(this._data.clone());
+          return II.setTimestamp(this.timestamp), II
         }
-        return new SU({
+        return new ZI({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7756,46 +7756,46 @@ export const modules = {
           data: this._data
         })
       }
-      trim(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
-        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("startFrame must be a non-negative integer.");
-        if (!Number.isInteger(uU) || uU < 0) throw new TypeError("endFrame must be a non-negative integer.");
-        if (UU > this.numberOfFrames) throw new RangeError("startFrame out of range.");
-        if (uU > this.numberOfFrames) throw new RangeError("endFrame out of range.");
-        if (uU < UU) throw new RangeError("endFrame must not be less than startFrame.");
+      trim(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(II) || II < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(RI) || RI < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (II > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (RI > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (RI < II) throw new RangeError("endFrame must not be less than startFrame.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const FU = uU - UU,
-          tU = ZU(this.format);
-        let aU;
-        if (jU(this.format)) {
-          const uU = FU * tU;
-          if (aU = new Uint8Array(uU * this.numberOfChannels), FU > 0)
-            for (let tU = 0; tU < this.numberOfChannels; tU++) this.copyTo(aU.subarray(tU * uU, (tU + 1) * uU), {
-              planeIndex: tU,
+        const sI = RI - II,
+          WI = LI(this.format);
+        let QI;
+        if (CI(this.format)) {
+          const RI = sI * WI;
+          if (QI = new Uint8Array(RI * this.numberOfChannels), sI > 0)
+            for (let WI = 0; WI < this.numberOfChannels; WI++) this.copyTo(QI.subarray(WI * RI, (WI + 1) * RI), {
+              planeIndex: WI,
               format: this.format,
-              frameOffset: UU,
-              frameCount: FU
+              frameOffset: II,
+              frameCount: sI
             })
-        } else aU = new Uint8Array(FU * this.numberOfChannels * tU), FU > 0 && this.copyTo(aU, {
+        } else QI = new Uint8Array(sI * this.numberOfChannels * WI), sI > 0 && this.copyTo(QI, {
           planeIndex: 0,
           format: this.format,
-          frameOffset: UU,
-          frameCount: FU
+          frameOffset: II,
+          frameCount: sI
         });
-        return new SU({
-          data: aU,
+        return new ZI({
+          data: QI,
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfChannels: this.numberOfChannels,
-          timestamp: this.timestamp + UU / this.sampleRate
+          timestamp: this.timestamp + II / this.sampleRate
         })
       }
       close() {
-        this._closed || (dU?.unregister(this), this._data instanceof JU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : IU(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+        this._closed || (OI?.unregister(this), this._data instanceof nI ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : mI(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
       }
       toAudioData() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        return this._data instanceof JU ? this._createAudioDataFromData() : IU(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+        return this._data instanceof nI ? this._createAudioDataFromData() : mI(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7805,14 +7805,14 @@ export const modules = {
         })
       }
       _createAudioDataFromData() {
-        if (jU(this.format)) {
-          const UU = this.allocationSize({
+        if (CI(this.format)) {
+          const II = this.allocationSize({
               planeIndex: 0,
               format: this.format
             }),
-            uU = new ArrayBuffer(UU * this.numberOfChannels);
-          for (let FU = 0; FU < this.numberOfChannels; FU++) this.copyTo(new Uint8Array(uU, FU * UU, UU), {
-            planeIndex: FU,
+            RI = new ArrayBuffer(II * this.numberOfChannels);
+          for (let sI = 0; sI < this.numberOfChannels; sI++) this.copyTo(new Uint8Array(RI, sI * II, II), {
+            planeIndex: sI,
             format: this.format
           });
           return new AudioData({
@@ -7821,14 +7821,14 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: uU
+            data: RI
           })
         } {
-          const UU = new ArrayBuffer(this.allocationSize({
+          const II = new ArrayBuffer(this.allocationSize({
             planeIndex: 0,
             format: this.format
           }));
-          return this.copyTo(UU, {
+          return this.copyTo(II, {
             planeIndex: 0,
             format: this.format
           }), new AudioData({
@@ -7837,83 +7837,83 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: UU
+            data: II
           })
         }
       }
       toAudioBuffer() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        const UU = new AudioBuffer({
+        const II = new AudioBuffer({
             numberOfChannels: this.numberOfChannels,
             length: this.numberOfFrames,
             sampleRate: this.sampleRate
           }),
-          uU = new Float32Array(this.allocationSize({
+          RI = new Float32Array(this.allocationSize({
             planeIndex: 0,
             format: "f32-planar"
           }) / 4);
-        for (let FU = 0; FU < this.numberOfChannels; FU++) this.copyTo(uU, {
-          planeIndex: FU,
+        for (let sI = 0; sI < this.numberOfChannels; sI++) this.copyTo(RI, {
+          planeIndex: sI,
           format: "f32-planar"
-        }), UU.copyToChannel(uU, FU);
-        return UU
+        }), II.copyToChannel(RI, sI);
+        return II
       }
-      setTimestamp(UU) {
-        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = UU
+      setTimestamp(II) {
+        if (!Number.isFinite(II)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = II
       } [Symbol.dispose]() {
         this.close()
       }
-      static * _fromAudioBuffer(UU, uU) {
-        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const FU = UU.numberOfChannels,
-          tU = UU.sampleRate,
-          aU = UU.length,
-          gU = Math.floor(24e4 / FU);
-        let pU = 0,
-          nU = aU;
-        for (; nU > 0;) {
-          const aU = Math.min(gU, nU),
-            NU = new Float32Array(FU * aU);
-          for (let uU = 0; uU < FU; uU++) UU.copyFromChannel(NU.subarray(uU * aU, (uU + 1) * aU), uU, pU);
-          yield new SU({
+      static * _fromAudioBuffer(II, RI) {
+        if (!(II instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const sI = II.numberOfChannels,
+          WI = II.sampleRate,
+          QI = II.length,
+          TI = Math.floor(24e4 / sI);
+        let eI = 0,
+          gI = QI;
+        for (; gI > 0;) {
+          const QI = Math.min(TI, gI),
+            MI = new Float32Array(sI * QI);
+          for (let RI = 0; RI < sI; RI++) II.copyFromChannel(MI.subarray(RI * QI, (RI + 1) * QI), RI, eI);
+          yield new ZI({
             format: "f32-planar",
-            sampleRate: tU,
-            numberOfFrames: aU,
-            numberOfChannels: FU,
-            timestamp: uU + pU / tU,
-            data: NU
-          }), pU += aU, nU -= aU
+            sampleRate: WI,
+            numberOfFrames: QI,
+            numberOfChannels: sI,
+            timestamp: RI + eI / WI,
+            data: MI
+          }), eI += QI, gI -= QI
         }
       }
-      static fromAudioBuffer(UU, uU) {
-        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const FU = UU.numberOfChannels,
-          tU = UU.sampleRate,
-          aU = UU.length,
-          gU = Math.floor(24e4 / FU);
-        let pU = 0,
-          nU = aU;
-        const NU = [];
-        for (; nU > 0;) {
-          const aU = Math.min(gU, nU),
-            dU = new Float32Array(FU * aU);
-          for (let uU = 0; uU < FU; uU++) UU.copyFromChannel(dU.subarray(uU * aU, (uU + 1) * aU), uU, pU);
-          const AU = new SU({
+      static fromAudioBuffer(II, RI) {
+        if (!(II instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const sI = II.numberOfChannels,
+          WI = II.sampleRate,
+          QI = II.length,
+          TI = Math.floor(24e4 / sI);
+        let eI = 0,
+          gI = QI;
+        const MI = [];
+        for (; gI > 0;) {
+          const QI = Math.min(TI, gI),
+            OI = new Float32Array(sI * QI);
+          for (let RI = 0; RI < sI; RI++) II.copyFromChannel(OI.subarray(RI * QI, (RI + 1) * QI), RI, eI);
+          const lI = new ZI({
             format: "f32-planar",
-            sampleRate: tU,
-            numberOfFrames: aU,
-            numberOfChannels: FU,
-            timestamp: uU + pU / tU,
-            data: dU
+            sampleRate: WI,
+            numberOfFrames: QI,
+            numberOfChannels: sI,
+            timestamp: RI + eI / WI,
+            data: OI
           });
-          NU.push(AU), pU += aU, nU -= aU
+          MI.push(lI), eI += QI, gI -= QI
         }
-        return NU
+        return MI
       }
     }
-    const ZU = UU => {
-        switch (UU) {
+    const LI = II => {
+        switch (II) {
           case "u8":
           case "u8-planar":
             return 1;
@@ -7929,8 +7929,8 @@ export const modules = {
             throw new Error("Unknown AudioSampleFormat")
         }
       },
-      jU = UU => {
-        switch (UU) {
+      CI = II => {
+        switch (II) {
           case "u8-planar":
           case "s16-planar":
           case "s32-planar":
@@ -7940,41 +7940,41 @@ export const modules = {
             return !1
         }
       },
-      QU = UU => {
-        switch (UU) {
+      FI = II => {
+        switch (II) {
           case "u8":
           case "u8-planar":
-            return (UU, uU) => (UU.getUint8(uU) - 128) / 128;
+            return (II, RI) => (II.getUint8(RI) - 128) / 128;
           case "s16":
           case "s16-planar":
-            return (UU, uU) => UU.getInt16(uU, !0) / 32768;
+            return (II, RI) => II.getInt16(RI, !0) / 32768;
           case "s32":
           case "s32-planar":
-            return (UU, uU) => UU.getInt32(uU, !0) / 2147483648;
+            return (II, RI) => II.getInt32(RI, !0) / 2147483648;
           case "f32":
           case "f32-planar":
-            return (UU, uU) => UU.getFloat32(uU, !0)
+            return (II, RI) => II.getFloat32(RI, !0)
         }
       },
-      rU = UU => {
-        switch (UU) {
+      iI = II => {
+        switch (II) {
           case "u8":
           case "u8-planar":
-            return (UU, uU, FU) => UU.setUint8(uU, (0, tU.cb)(Math.round(128 * FU) + 128, 0, 255));
+            return (II, RI, sI) => II.setUint8(RI, (0, WI.ab)(Math.round(128 * sI) + 128, 0, 255));
           case "s16":
           case "s16-planar":
-            return (UU, uU, FU) => UU.setInt16(uU, (0, tU.cb)(Math.round(32768 * FU), -32768, 32767), !0);
+            return (II, RI, sI) => II.setInt16(RI, (0, WI.ab)(Math.round(32768 * sI), -32768, 32767), !0);
           case "s32":
           case "s32-planar":
-            return (UU, uU, FU) => UU.setInt32(uU, (0, tU.cb)(Math.round(2147483648 * FU), -2147483648, 2147483647), !0);
+            return (II, RI, sI) => II.setInt32(RI, (0, WI.ab)(Math.round(2147483648 * sI), -2147483648, 2147483647), !0);
           case "f32":
           case "f32-planar":
-            return (UU, uU, FU) => UU.setFloat32(uU, FU, !0)
+            return (II, RI, sI) => II.setFloat32(RI, sI, !0)
         }
       },
-      IU = UU => "undefined" !== typeof AudioData && UU instanceof AudioData,
-      kU = UU => {
-        switch (UU) {
+      mI = II => "undefined" !== typeof AudioData && II instanceof AudioData,
+      VI = II => {
+        switch (II) {
           case "u8-planar":
             return "u8";
           case "s16-planar":
@@ -7984,228 +7984,228 @@ export const modules = {
           case "f32-planar":
             return "f32";
           default:
-            return UU
+            return II
         }
       },
-      BU = (UU, uU, FU, aU, gU, pU, nU, NU) => {
-        const dU = QU(FU),
-          AU = rU(aU),
-          oU = ZU(FU),
-          WU = ZU(aU),
-          KU = jU(FU);
-        if (jU(aU))
-          if (KU) {
-            const aU = new ArrayBuffer(NU * oU),
-              gU = (0, tU.qd)(aU);
-            UU.copyTo(aU, {
-              planeIndex: pU,
-              frameOffset: nU,
-              frameCount: NU,
-              format: FU
+      DI = (II, RI, sI, QI, TI, eI, gI, MI) => {
+        const OI = FI(sI),
+          lI = iI(QI),
+          AI = LI(sI),
+          cI = LI(QI),
+          zI = CI(sI);
+        if (CI(QI))
+          if (zI) {
+            const QI = new ArrayBuffer(MI * AI),
+              TI = (0, WI.qd)(QI);
+            II.copyTo(QI, {
+              planeIndex: eI,
+              frameOffset: gI,
+              frameCount: MI,
+              format: sI
             });
-            for (let UU = 0; UU < NU; UU++) {
-              AU(uU, UU * WU, dU(gU, UU * oU))
+            for (let II = 0; II < MI; II++) {
+              lI(RI, II * cI, OI(TI, II * AI))
             }
           } else {
-            const aU = new ArrayBuffer(NU * gU * oU),
-              KU = (0, tU.qd)(aU);
-            UU.copyTo(aU, {
+            const QI = new ArrayBuffer(MI * TI * AI),
+              zI = (0, WI.qd)(QI);
+            II.copyTo(QI, {
               planeIndex: 0,
-              frameOffset: nU,
-              frameCount: NU,
-              format: FU
+              frameOffset: gI,
+              frameCount: MI,
+              format: sI
             });
-            for (let UU = 0; UU < NU; UU++) {
-              AU(uU, UU * WU, dU(KU, (UU * gU + pU) * oU))
+            for (let II = 0; II < MI; II++) {
+              lI(RI, II * cI, OI(zI, (II * TI + eI) * AI))
             }
           }
-        else if (KU) {
-          const aU = new ArrayBuffer(NU * oU),
-            pU = (0, tU.qd)(aU);
-          for (let tU = 0; tU < gU; tU++) {
-            UU.copyTo(aU, {
-              planeIndex: tU,
-              frameOffset: nU,
-              frameCount: NU,
-              format: FU
+        else if (zI) {
+          const QI = new ArrayBuffer(MI * AI),
+            eI = (0, WI.qd)(QI);
+          for (let WI = 0; WI < TI; WI++) {
+            II.copyTo(QI, {
+              planeIndex: WI,
+              frameOffset: gI,
+              frameCount: MI,
+              format: sI
             });
-            for (let UU = 0; UU < NU; UU++) {
-              AU(uU, (UU * gU + tU) * WU, dU(pU, UU * oU))
+            for (let II = 0; II < MI; II++) {
+              lI(RI, (II * TI + WI) * cI, OI(eI, II * AI))
             }
           }
         } else {
-          const aU = new ArrayBuffer(NU * gU * oU),
-            pU = (0, tU.qd)(aU);
-          UU.copyTo(aU, {
+          const QI = new ArrayBuffer(MI * TI * AI),
+            eI = (0, WI.qd)(QI);
+          II.copyTo(QI, {
             planeIndex: 0,
-            frameOffset: nU,
-            frameCount: NU,
-            format: FU
+            frameOffset: gI,
+            frameCount: MI,
+            format: sI
           });
-          for (let UU = 0; UU < NU; UU++)
-            for (let FU = 0; FU < gU; FU++) {
-              const tU = UU * gU + FU;
-              AU(uU, tU * WU, dU(pU, tU * oU))
+          for (let II = 0; II < MI; II++)
+            for (let sI = 0; sI < TI; sI++) {
+              const WI = II * TI + sI;
+              lI(RI, WI * cI, OI(eI, WI * AI))
             }
         }
       },
-      MU = (UU, uU) => {
-        const FU = UU.allocationSize({
-            format: uU,
+      BI = (II, RI) => {
+        const sI = II.allocationSize({
+            format: RI,
             planeIndex: 0
           }),
-          tU = new ArrayBuffer(FU);
-        return UU.copyTo(tU, {
-          format: uU,
+          WI = new ArrayBuffer(sI);
+        return II.copyTo(WI, {
+          format: RI,
           planeIndex: 0
-        }), new SU({
-          data: tU,
-          format: uU,
-          numberOfChannels: UU.numberOfChannels,
-          sampleRate: UU.sampleRate,
-          timestamp: UU.timestamp,
-          duration: UU.duration
+        }), new ZI({
+          data: WI,
+          format: RI,
+          numberOfChannels: II.numberOfChannels,
+          sampleRate: II.sampleRate,
+          timestamp: II.timestamp,
+          duration: II.duration
         })
       }
   },
-  43401: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => pU,
-      c: () => dU,
-      e: () => gU,
-      i: () => NU
+  43240: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => eI,
+      f: () => OI,
+      j: () => TI,
+      n: () => MI
     });
-    const tU = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
-      aU = /^WEBVTT(.|\n)*?\n{2}/,
-      gU = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
-    class pU {
-      constructor(UU) {
-        this.preambleText = null, this.preambleEmitted = !1, this.options = UU
+    const WI = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      QI = /^WEBVTT(.|\n)*?\n{2}/,
+      TI = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class eI {
+      constructor(II) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = II
       }
-      parse(UU) {
-        let uU;
-        if (UU = UU.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), tU.lastIndex = 0, !this.preambleText) {
-          if (!aU.test(UU)) throw new Error("WebVTT preamble incorrect.");
-          uU = tU.exec(UU);
-          const FU = UU.slice(0, uU?.index ?? UU.length).trimEnd();
-          if (!FU) throw new Error("No WebVTT preamble provided.");
-          this.preambleText = FU, uU && (UU = UU.slice(uU.index), tU.lastIndex = 0)
+      parse(II) {
+        let RI;
+        if (II = II.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), WI.lastIndex = 0, !this.preambleText) {
+          if (!QI.test(II)) throw new Error("WebVTT preamble incorrect.");
+          RI = WI.exec(II);
+          const sI = II.slice(0, RI?.index ?? II.length).trimEnd();
+          if (!sI) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = sI, RI && (II = II.slice(RI.index), WI.lastIndex = 0)
         }
-        for (; uU = tU.exec(UU);) {
-          const FU = UU.slice(0, uU.index),
-            aU = uU[1],
-            gU = uU.index + uU[0].length,
-            pU = UU.indexOf("\n", gU) + 1,
-            nU = UU.slice(gU, pU).trim();
-          let dU = UU.indexOf("\n\n", gU); - 1 === dU && (dU = UU.length);
-          const AU = NU(uU[2]),
-            oU = NU(uU[3]) - AU,
-            WU = UU.slice(pU, dU).trim();
-          UU = UU.slice(dU).trimStart(), tU.lastIndex = 0;
-          const KU = {
-              timestamp: AU / 1e3,
-              duration: oU / 1e3,
-              text: WU,
-              identifier: aU,
-              settings: nU,
-              notes: FU
+        for (; RI = WI.exec(II);) {
+          const sI = II.slice(0, RI.index),
+            QI = RI[1],
+            TI = RI.index + RI[0].length,
+            eI = II.indexOf("\n", TI) + 1,
+            gI = II.slice(TI, eI).trim();
+          let OI = II.indexOf("\n\n", TI); - 1 === OI && (OI = II.length);
+          const lI = MI(RI[2]),
+            AI = MI(RI[3]) - lI,
+            cI = II.slice(eI, OI).trim();
+          II = II.slice(OI).trimStart(), WI.lastIndex = 0;
+          const zI = {
+              timestamp: lI / 1e3,
+              duration: AI / 1e3,
+              text: cI,
+              identifier: QI,
+              settings: gI,
+              notes: sI
             },
-            xU = {};
-          this.preambleEmitted || (xU.config = {
+            JI = {};
+          this.preambleEmitted || (JI.config = {
             description: this.preambleText
-          }, this.preambleEmitted = !0), this.options.output(KU, xU)
+          }, this.preambleEmitted = !0), this.options.output(zI, JI)
         }
       }
     }
-    const nU = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
-      NU = UU => {
-        const uU = nU.exec(UU);
-        if (!uU) throw new Error("Expected match.");
-        return 36e5 * Number(uU[1] || "0") + 6e4 * Number(uU[2]) + 1e3 * Number(uU[3]) + Number(uU[4])
+    const gI = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      MI = II => {
+        const RI = gI.exec(II);
+        if (!RI) throw new Error("Expected match.");
+        return 36e5 * Number(RI[1] || "0") + 6e4 * Number(RI[2]) + 1e3 * Number(RI[3]) + Number(RI[4])
       },
-      dU = UU => {
-        const uU = Math.floor(UU / 36e5),
-          FU = Math.floor(UU % 36e5 / 6e4),
-          tU = Math.floor(UU % 6e4 / 1e3),
-          aU = UU % 1e3;
-        return uU.toString().padStart(2, "0") + ":" + FU.toString().padStart(2, "0") + ":" + tU.toString().padStart(2, "0") + "." + aU.toString().padStart(3, "0")
+      OI = II => {
+        const RI = Math.floor(II / 36e5),
+          sI = Math.floor(II % 36e5 / 6e4),
+          WI = Math.floor(II % 6e4 / 1e3),
+          QI = II % 1e3;
+        return RI.toString().padStart(2, "0") + ":" + sI.toString().padStart(2, "0") + ":" + WI.toString().padStart(2, "0") + "." + QI.toString().padStart(3, "0")
       }
   },
-  43414: (UU, uU, FU) => {
-    var tU;
-    FU.d(uU, {
-      c: () => dU,
-      e: () => AU,
-      f: () => WU,
-      g: () => pU
+  43253: (II, RI, sI) => {
+    var WI;
+    sI.d(RI, {
+      d: () => OI,
+      f: () => lI,
+      g: () => cI,
+      h: () => eI
     });
-    var aU = FU(43422),
-      gU = FU(43354);
-    "undefined" !== typeof(tU || (tU = FU.t(aU, 2))) && (tU || (tU = FU.t(aU, 2)));
-    class pU extends gU.m {
+    var QI = sI(43256),
+      TI = sI(43200);
+    "undefined" !== typeof(WI || (WI = sI.t(QI, 2))) && (WI || (WI = sI.t(QI, 2)));
+    class eI extends TI.m {
       constructor() {
         super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
       }
-      _setMonotonicity(UU) {
-        !1 !== this._monotonicity && (this._monotonicity = UU)
+      _setMonotonicity(II) {
+        !1 !== this._monotonicity && (this._monotonicity = II)
       }
-      _dispatchWrite(UU, uU) {
-        this.onwrite?.(UU, uU), this._emit("write", {
-          start: UU,
-          end: uU
+      _dispatchWrite(II, RI) {
+        this.onwrite?.(II, RI), this._emit("write", {
+          start: II,
+          end: RI
         })
       }
-      slice(UU) {
-        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("offset must be a non-negative integer.");
-        return new oU(this, UU)
+      slice(II) {
+        if (!Number.isInteger(II) || II < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new AI(this, II)
       }
     }
-    const nU = 65536,
-      NU = 2 ** 32;
-    class dU extends pU {
+    const gI = 65536,
+      MI = 2 ** 32;
+    class OI extends eI {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (super(), this.buffer = null, this._maxPos = 0, !UU || "object" !== typeof UU) throw new TypeError("BufferTarget options, when provided, must be an object.");
-        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        if (this._options = UU, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
-          this._buffer = new ArrayBuffer(nU, {
-            maxByteLength: NU
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !II || "object" !== typeof II) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== II.onFinalize && "function" !== typeof II.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = II, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(gI, {
+            maxByteLength: MI
           })
         } catch {
-          this._buffer = new ArrayBuffer(nU), this._supportsResize = !1
-        } else this._buffer = new ArrayBuffer(nU);
+          this._buffer = new ArrayBuffer(gI), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(gI);
         this._bytes = new Uint8Array(this._buffer)
       }
-      _ensureSize(UU) {
-        let uU = this._buffer.byteLength;
-        for (; uU < UU;) uU *= 2;
-        if (uU !== this._buffer.byteLength) {
-          if (uU > NU) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
-          if (this._supportsResize) this._buffer.resize(uU);
+      _ensureSize(II) {
+        let RI = this._buffer.byteLength;
+        for (; RI < II;) RI *= 2;
+        if (RI !== this._buffer.byteLength) {
+          if (RI > MI) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(RI);
           else {
-            const UU = new ArrayBuffer(uU),
-              FU = new Uint8Array(UU);
-            FU.set(this._bytes, 0), this._buffer = UU, this._bytes = FU
+            const II = new ArrayBuffer(RI),
+              sI = new Uint8Array(II);
+            sI.set(this._bytes, 0), this._buffer = II, this._bytes = sI
           }
         }
       }
       _start() {}
-      _write(UU, uU) {
-        this._ensureSize(uU + UU.byteLength), this._bytes.set(UU, uU), this._maxPos = Math.max(this._maxPos, uU + UU.byteLength), this._dispatchWrite(uU, uU + UU.byteLength)
+      _write(II, RI) {
+        this._ensureSize(RI + II.byteLength), this._bytes.set(II, RI), this._maxPos = Math.max(this._maxPos, RI + II.byteLength), this._dispatchWrite(RI, RI + II.byteLength)
       }
       async _flush() {}
       async _finalize() {
         this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
       }
       async _close() {}
-      _getSlice(UU, uU) {
-        return this._bytes.slice(UU, uU)
+      _getSlice(II, RI) {
+        return this._bytes.slice(II, RI)
       }
     }
-    class AU extends pU {
+    class lI extends eI {
       _start() {}
-      _write(UU, uU) {
-        this._dispatchWrite(uU, uU + UU.byteLength)
+      _write(II, RI) {
+        this._dispatchWrite(RI, RI + II.byteLength)
       }
       async _flush() {}
       async _finalize() {
@@ -8213,13 +8213,13 @@ export const modules = {
       }
       async _close() {}
     }
-    class oU extends pU {
-      constructor(UU, uU) {
-        super(), this._baseTarget = UU, this._offset = uU
+    class AI extends eI {
+      constructor(II, RI) {
+        super(), this._baseTarget = II, this._offset = RI
       }
       _start() {}
-      _write(UU, uU) {
-        this._baseTarget._write(UU, this._offset + uU), this._dispatchWrite(uU, uU + UU.byteLength)
+      _write(II, RI) {
+        this._baseTarget._write(II, this._offset + RI), this._dispatchWrite(RI, RI + II.byteLength)
       }
       _flush() {
         return this._baseTarget._flush()
@@ -8228,81 +8228,81 @@ export const modules = {
         this._emit("finalized")
       }
       async _close() {}
-      _setMonotonicity(UU) {
-        super._setMonotonicity(UU), this._baseTarget._setMonotonicity(UU)
+      _setMonotonicity(II) {
+        super._setMonotonicity(II), this._baseTarget._setMonotonicity(II)
       }
     }
-    class WU {
-      constructor(UU, uU) {
-        if (this.rootPath = UU, this.getTarget = uU, "string" !== typeof UU) throw new TypeError("rootPath must be a string.");
-        if ("function" !== typeof uU) throw new TypeError("getTarget must be a function.")
+    class cI {
+      constructor(II, RI) {
+        if (this.rootPath = II, this.getTarget = RI, "string" !== typeof II) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof RI) throw new TypeError("getTarget must be a function.")
       }
     }
   },
-  43394: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU
+  43232: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => WI
     });
-    const tU = "Mediabunny v1.61.3"
+    const WI = "Mediabunny v1.61.3"
   },
-  43406: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU
+  43244: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => QI
     });
-    var tU = FU(43354);
-    class aU {
-      constructor(UU, uU) {
-        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, UU._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
-        this.target = UU, UU._setMonotonicity(uU), UU._writerAcquired = !0
+    var WI = sI(43200);
+    class QI {
+      constructor(II, RI) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, II._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = II, II._setMonotonicity(RI), II._writerAcquired = !0
       }
       start() {
-        (0, tU.P)(!this.started), this.target._start(), this.started = !0
+        (0, WI.M)(!this.started), this.target._start(), this.started = !0
       }
-      write(UU) {
-        (0, tU.P)(this.started && !this.finalized), this.maybeTrackWrites(UU), this.target._write(UU, this.pos), this.pos += UU.byteLength
+      write(II) {
+        (0, WI.M)(this.started && !this.finalized), this.maybeTrackWrites(II), this.target._write(II, this.pos), this.pos += II.byteLength
       }
-      seek(UU) {
-        this.pos = UU
+      seek(II) {
+        this.pos = II
       }
       getPos() {
         return this.pos
       }
       async flush() {
-        return (0, tU.P)(this.started && !this.finalized), this.target._flush()
+        return (0, WI.M)(this.started && !this.finalized), this.target._flush()
       }
       async finalize() {
-        (0, tU.P)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+        (0, WI.M)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
       }
-      maybeTrackWrites(UU) {
+      maybeTrackWrites(II) {
         if (!this.trackedWrites) return;
-        let uU = this.getPos();
-        if (uU < this.trackedStart) {
-          if (uU + UU.byteLength <= this.trackedStart) return;
-          UU = UU.subarray(this.trackedStart - uU), uU = 0
+        let RI = this.getPos();
+        if (RI < this.trackedStart) {
+          if (RI + II.byteLength <= this.trackedStart) return;
+          II = II.subarray(this.trackedStart - RI), RI = 0
         }
-        const FU = uU + UU.byteLength - this.trackedStart;
-        let tU = this.trackedWrites.byteLength;
-        for (; tU < FU;) tU *= 2;
-        if (tU !== this.trackedWrites.byteLength) {
-          const UU = new Uint8Array(tU);
-          UU.set(this.trackedWrites, 0), this.trackedWrites = UU
+        const sI = RI + II.byteLength - this.trackedStart;
+        let WI = this.trackedWrites.byteLength;
+        for (; WI < sI;) WI *= 2;
+        if (WI !== this.trackedWrites.byteLength) {
+          const II = new Uint8Array(WI);
+          II.set(this.trackedWrites, 0), this.trackedWrites = II
         }
-        this.trackedWrites.set(UU, uU - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, uU + UU.byteLength)
+        this.trackedWrites.set(II, RI - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, RI + II.byteLength)
       }
       startTrackingWrites() {
         this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
       }
       stopTrackingWrites() {
         if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
-        const UU = {
+        const II = {
           data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
           start: this.trackedStart,
           end: this.trackedEnd
         };
-        return this.trackedWrites = null, UU
+        return this.trackedWrites = null, II
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

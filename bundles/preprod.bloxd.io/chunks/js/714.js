@@ -1,29 +1,29 @@
 export const id = 714;
 export const ids = [714];
 export const modules = {
-  67437: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      for (const FU of UU._frameGraph._tasks)
-        if (FU?._config && FU._colorAttachment && (FU._config.rt === uU.scRT || FU._config.rst === uU.scRT)) return FU
+  67194: (II, RI, sI) => {
+    function WI(II, RI) {
+      for (const sI of II._frameGraph._tasks)
+        if (sI?._config && sI._colorAttachment && (sI._config.rt === RI.scRT || sI._config.rst === RI.scRT)) return sI
     }
 
-    function aU(UU, uU) {
-      const FU = UU._renderingContexts[UU._renderingContexts.length - 1];
-      if (!FU?._frameGraph) return;
-      const aU = tU(uU, UU);
-      if (!aU) return;
-      if (1 === UU.msaaSamples) return void(aU._config.clr = !1);
-      const gU = aU.enabled;
-      aU._config.clr = !0, aU.enabled = !1, uU._beforeRender.unshift((() => {
-        const uU = tU(FU, UU),
-          pU = uU?._config.rst === UU.scRT && uU._config.rt._colorView;
-        aU.enabled = !!pU && gU, aU._config.clr = !pU, pU && (aU._colorAttachment.view = pU)
+    function QI(II, RI) {
+      const sI = II._renderingContexts[II._renderingContexts.length - 1];
+      if (!sI?._frameGraph) return;
+      const QI = WI(RI, II);
+      if (!QI) return;
+      if (1 === II.msaaSamples) return void(QI._config.clr = !1);
+      const TI = QI.enabled;
+      QI._config.clr = !0, QI.enabled = !1, RI._beforeRender.unshift((() => {
+        const RI = WI(sI, II),
+          eI = RI?._config.rst === II.scRT && RI._config.rt._colorView;
+        QI.enabled = !!eI && TI, QI._config.clr = !eI, eI && (QI._colorAttachment.view = eI)
       }))
     }
-    FU.r(uU), FU.d(uU, {
-      configureSwapchainOverlayScene: () => aU
+    sI.r(RI), sI.d(RI, {
+      configureSwapchainOverlayScene: () => QI
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

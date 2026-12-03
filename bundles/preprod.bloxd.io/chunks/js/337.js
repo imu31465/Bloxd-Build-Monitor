@@ -1,429 +1,429 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  44705: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      f: () => pU,
-      g: () => aU
+  44513: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => TI,
+      g: () => eI,
+      j: () => QI
     });
-    var tU = FU(39610);
+    var WI = sI(39407);
 
-    function aU(UU) {
-      const uU = new Map;
-      for (const tU of UU) {
-        var FU;
-        if (tU) uU.set(tU.currency, (null !== (FU = uU.get(tU.currency)) && void 0 !== FU ? FU : 0) + tU.amount)
+    function QI(II) {
+      const RI = new Map;
+      for (const WI of II) {
+        var sI;
+        if (WI) RI.set(WI.currency, (null !== (sI = RI.get(WI.currency)) && void 0 !== sI ? sI : 0) + WI.amount)
       }
-      return [...uU].map((UU => {
-        let [uU, FU] = UU;
+      return [...RI].map((II => {
+        let [RI, sI] = II;
         return {
-          currency: uU,
-          amount: FU
+          currency: RI,
+          amount: sI
         }
       }))
     }
 
-    function gU(UU) {
-      let uU = 0;
-      for (const FU of UU.achClaims) uU += FU.achXp;
+    function TI(II) {
+      let RI = 0;
+      for (const sI of II.achClaims) RI += sI.achXp;
       return {
-        keys: UU.achClaims.map((UU => {
+        keys: II.achClaims.map((II => {
           let {
-            achKey: uU
-          } = UU;
-          return uU
+            achKey: RI
+          } = II;
+          return RI
         })),
-        xp: uU,
-        rewards: aU(UU.achClaims.map((UU => {
+        xp: RI,
+        rewards: QI(II.achClaims.map((II => {
           let {
-            achReward: uU
-          } = UU;
-          return uU && {
-            currency: uU.achCurrency,
-            amount: uU.achAmount
+            achReward: RI
+          } = II;
+          return RI && {
+            currency: RI.achCurrency,
+            amount: RI.achAmount
           }
         }))),
-        newLevel: tU.b ? UU.achNewLevel : null
+        newLevel: WI.d ? II.achNewLevel : null
       }
     }
 
-    function pU(UU, uU) {
-      const FU = [UU.newLevel, uU.newLevel].filter((UU => null !== UU));
+    function eI(II, RI) {
+      const sI = [II.newLevel, RI.newLevel].filter((II => null !== II));
       return {
-        keys: [...UU.keys, ...uU.keys],
-        xp: UU.xp + uU.xp,
-        rewards: aU([...UU.rewards, ...uU.rewards]),
-        newLevel: 0 === FU.length ? null : Math.max(...FU)
+        keys: [...II.keys, ...RI.keys],
+        xp: II.xp + RI.xp,
+        rewards: QI([...II.rewards, ...RI.rewards]),
+        newLevel: 0 === sI.length ? null : Math.max(...sI)
       }
     }
   },
-  44710: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => xU
+  44521: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => JI
     });
-    var tU = FU(39566),
-      aU = FU(39540),
-      gU = FU(39564),
-      pU = FU(39582),
-      nU = FU(44714),
-      NU = FU(36838),
-      dU = FU(39610),
-      AU = FU(44725),
-      oU = FU(39591);
-    class WU {
-      constructor(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, nU.b)(uU, "all");
-        this.record = UU, this.Co = uU, this.isScopeUnlockable = FU, this.releaseNow = tU
+    var WI = sI(39371),
+      QI = sI(39360),
+      TI = sI(39369),
+      eI = sI(39382),
+      gI = sI(44526),
+      MI = sI(36703),
+      OI = sI(39407),
+      lI = sI(44543),
+      AI = sI(39390);
+    class cI {
+      constructor(II, RI) {
+        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, gI.b)(RI, "all");
+        this.record = II, this.JA = RI, this.isScopeUnlockable = sI, this.releaseNow = WI
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(UU) {
-        return Object.hasOwn(this.record.unlocks, UU)
+      isUnlocked(II) {
+        return Object.hasOwn(this.record.unlocks, II)
       }
-      isClaimed(UU) {
-        return Object.hasOwn(this.record.claims, UU)
+      isClaimed(II) {
+        return Object.hasOwn(this.record.claims, II)
       }
-      isClaimable(UU) {
-        return this.isUnlocked(UU) && !this.isClaimed(UU) && null !== this.Co.getDefinition(UU) && this.release.isKeyShown(UU)
+      isClaimable(II) {
+        return this.isUnlocked(II) && !this.isClaimed(II) && null !== this.JA.getDefinition(II) && this.release.isKeyShown(II)
       }
       getClaimableKeys() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((uU => {
-          var FU;
-          return this.isClaimable(uU) && (null === UU || (null === (FU = (0, tU.i)(uU)) || void 0 === FU ? void 0 : FU.scope) === UU)
-        })).sort(((UU, uU) => this.record.unlocks[UU] - this.record.unlocks[uU]))
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((RI => {
+          var sI;
+          return this.isClaimable(RI) && (null === II || (null === (sI = (0, WI.m)(RI)) || void 0 === sI ? void 0 : sI.scope) === II)
+        })).sort(((II, RI) => this.record.unlocks[II] - this.record.unlocks[RI]))
       }
-      getCounter(UU, uU) {
-        var FU;
-        return UU === aU.ab && aU.A.includes(uU) ? this.getDerivedCounters()[uU] : null !== (FU = this.record.counters[(0, tU.f)(UU, uU)]) && void 0 !== FU ? FU : 0
+      getCounter(II, RI) {
+        var sI;
+        return II === QI.ab && QI.A.includes(RI) ? this.getDerivedCounters()[RI] : null !== (sI = this.record.counters[(0, WI.g)(II, RI)]) && void 0 !== sI ? sI : 0
       }
       getDerivedCounters() {
         const {
-          shown: UU
+          shown: II
         } = this.release;
-        let uU = 0;
-        for (const tU in this.record.unlocks) !tU.startsWith(`${aU.ab}/`) && UU.getDefinition(tU) && uU++;
-        const FU = UU.sets.filter((uU => uU !== UU.globalSet && this.isSetMastered(uU))).length;
+        let RI = 0;
+        for (const WI in this.record.unlocks) !WI.startsWith(`${QI.ab}/`) && II.getDefinition(WI) && RI++;
+        const sI = II.sets.filter((RI => RI !== II.globalSet && this.isSetMastered(RI))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: uU,
+          achievements_unlocked: RI,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: FU
+          games_mastered: sI
         }
       }
       getShownDerivedCounters() {
-        const UU = this.getDerivedCounters(),
-          uU = {};
-        for (const FU of aU.A) {
-          const gU = (0, tU.f)(aU.ab, FU);
-          this.release.isCounterShown(gU) && (uU[gU] = UU[FU])
+        const II = this.getDerivedCounters(),
+          RI = {};
+        for (const sI of QI.A) {
+          const TI = (0, WI.g)(QI.ab, sI);
+          this.release.isCounterShown(TI) && (RI[TI] = II[sI])
         }
-        return uU
+        return RI
       }
       getAchievementXp() {
-        let UU = 0;
-        for (const uU in this.record.claims) {
-          const FU = this.Co.getDefinition(uU);
-          FU && this.isUnlocked(uU) && (UU += (0, aU.U)(FU))
+        let II = 0;
+        for (const RI in this.record.claims) {
+          const sI = this.JA.getDefinition(RI);
+          sI && this.isUnlocked(RI) && (II += (0, QI.Z)(sI))
         }
-        return UU
+        return II
       }
       getPlayXp() {
-        var UU;
-        return Math.floor(null !== (UU = this.record.counters[tU.b]) && void 0 !== UU ? UU : 0) * NU.c
+        var II;
+        return Math.floor(null !== (II = this.record.counters[WI.d]) && void 0 !== II ? II : 0) * MI.c
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, dU.e)(this.getXp())
+        return (0, OI.k)(this.getXp())
       }
-      isSetMastered(UU) {
-        const uU = (0, aU.Y)(UU);
-        return uU.length > 0 && uU.every((uU => this.isUnlocked((0, tU.f)(UU.scope, uU))))
+      isSetMastered(II) {
+        const RI = (0, QI.$)(II);
+        return RI.length > 0 && RI.every((RI => this.isUnlocked((0, WI.g)(II.scope, RI))))
       }
-      applyIncrement(UU, uU, FU, tU) {
-        const aU = this.addToSum(UU, uU, FU);
-        return aU ? this.unlockReachedTargets(aU, uU, tU) : []
+      applyIncrement(II, RI, sI, WI) {
+        const QI = this.addToSum(II, RI, sI);
+        return QI ? this.unlockReachedTargets(QI, RI, WI) : []
       }
-      addWithoutUnlocking(UU, uU, FU) {
-        this.addToSum(UU, uU, FU)
+      addWithoutUnlocking(II, RI, sI) {
+        this.addToSum(II, RI, sI)
       }
-      applyMax(UU, uU, FU, tU) {
-        return this.raiseCounter(this.getStoredCounterSet(UU, uU, "max"), UU, uU, FU, tU)
+      applyMax(II, RI, sI, WI) {
+        return this.raiseCounter(this.getStoredCounterSet(II, RI, "max"), II, RI, sI, WI)
       }
-      seedCounter(UU, uU, FU, tU) {
-        var aU;
-        return this.raiseCounter(null !== (aU = this.getStoredCounterSet(UU, uU, "sum")) && void 0 !== aU ? aU : this.getStoredCounterSet(UU, uU, "max"), UU, uU, FU, tU)
+      seedCounter(II, RI, sI, WI) {
+        var QI;
+        return this.raiseCounter(null !== (QI = this.getStoredCounterSet(II, RI, "sum")) && void 0 !== QI ? QI : this.getStoredCounterSet(II, RI, "max"), II, RI, sI, WI)
       }
-      raiseCounter(UU, uU, FU, aU, gU) {
-        var pU;
-        if (!UU || !(Number.isSafeInteger(aU) && aU >= 0)) return console.warn(`Ignored achievement counter ${uU}/${FU} raised to ${aU}`), [];
-        const nU = (0, tU.f)(uU, FU);
-        return aU <= (null !== (pU = this.record.counters[nU]) && void 0 !== pU ? pU : 0) ? [] : (this.record.counters[nU] = aU, this.unlockReachedTargets(UU, FU, gU))
+      raiseCounter(II, RI, sI, QI, TI) {
+        var eI;
+        if (!II || !(Number.isSafeInteger(QI) && QI >= 0)) return console.warn(`Ignored achievement counter ${RI}/${sI} raised to ${QI}`), [];
+        const gI = (0, WI.g)(RI, sI);
+        return QI <= (null !== (eI = this.record.counters[gI]) && void 0 !== eI ? eI : 0) ? [] : (this.record.counters[gI] = QI, this.unlockReachedTargets(II, sI, TI))
       }
-      unlock(UU, uU, FU) {
-        return this.unlockWithoutMeta(UU, uU, FU) ? [(0, tU.f)(UU, uU), ...this.evaluateDerivedUnlocks(FU)] : []
+      unlock(II, RI, sI) {
+        return this.unlockWithoutMeta(II, RI, sI) ? [(0, WI.g)(II, RI), ...this.evaluateDerivedUnlocks(sI)] : []
       }
-      unlockWithoutMeta(UU, uU, FU) {
-        const aU = (0, tU.f)(UU, uU),
-          gU = this.Co.getDefinition(aU);
-        return !gU || gU.progress || gU.retired ? (console.warn(`Ignored direct unlock of achievement ${aU}`), !1) : !(this.isUnlocked(aU) || !this.isScopeUnlockable(UU)) && (this.record.unlocks[aU] = FU, !0)
+      unlockWithoutMeta(II, RI, sI) {
+        const QI = (0, WI.g)(II, RI),
+          TI = this.JA.getDefinition(QI);
+        return !TI || TI.progress || TI.retired ? (console.warn(`Ignored direct unlock of achievement ${QI}`), !1) : !(this.isUnlocked(QI) || !this.isScopeUnlockable(II)) && (this.record.unlocks[QI] = sI, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: UU
-        } = this.record, uU = oU.b.filter((uU => this.isUnlocked(uU) && !UU.includes(uU)));
-        return this.record.announcedOutOfGame = (0, pU.m)([...UU, ...uU]), uU
+          announcedOutOfGame: II
+        } = this.record, RI = AI.b.filter((RI => this.isUnlocked(RI) && !II.includes(RI)));
+        return this.record.announcedOutOfGame = (0, eI.i)([...II, ...RI]), RI
       }
-      markModePlayed(UU, uU) {
-        const FU = this.Co.getModeKey(UU);
-        return !this.record.modesPlayed.includes(FU) && this.record.modesPlayed.length < pU.d && this.record.modesPlayed.push(FU), this.evaluateDerivedUnlocks(uU)
+      markModePlayed(II, RI) {
+        const sI = this.JA.getModeKey(II);
+        return !this.record.modesPlayed.includes(sI) && this.record.modesPlayed.length < eI.d && this.record.modesPlayed.push(sI), this.evaluateDerivedUnlocks(RI)
       }
-      evaluateDerivedUnlocks(UU) {
-        const uU = this.release.shown.globalSet,
-          FU = [];
-        let tU;
+      evaluateDerivedUnlocks(II) {
+        const RI = this.release.shown.globalSet,
+          sI = [];
+        let WI;
         do {
-          tU = FU.length;
-          const gU = this.getDerivedCounters();
-          for (const tU of aU.A) Object.hasOwn(uU.counters, tU) && FU.push(...this.unlockTargetsAt(uU, tU, gU[tU], UU))
-        } while (FU.length > tU);
-        return FU
+          WI = sI.length;
+          const TI = this.getDerivedCounters();
+          for (const WI of QI.A) Object.hasOwn(RI.counters, WI) && sI.push(...this.unlockTargetsAt(RI, WI, TI[WI], II))
+        } while (sI.length > WI);
+        return sI
       }
-      getUnlockSteps(UU) {
-        return UU.map((UU => {
-          const uU = this.Co.getDefinition(UU);
+      getUnlockSteps(II) {
+        return II.map((II => {
+          const RI = this.JA.getDefinition(II);
           return {
-            key: UU,
-            unlockedAt: this.record.unlocks[UU],
-            xp: uU ? (0, aU.U)(uU) : 0
+            key: II,
+            unlockedAt: this.record.unlocks[II],
+            xp: RI ? (0, QI.Z)(RI) : 0
           }
         }))
       }
-      claimWithoutMeta(UU, uU) {
-        const FU = (0, tU.i)(UU);
-        return !!(FU && this.isClaimable(UU) && this.isScopeUnlockable(FU.scope)) && (this.record.claims[UU] = uU, !0)
+      claimWithoutMeta(II, RI) {
+        const sI = (0, WI.m)(II);
+        return !!(sI && this.isClaimable(II) && this.isScopeUnlockable(sI.scope)) && (this.record.claims[II] = RI, !0)
       }
-      getClaimSteps(UU) {
-        const uU = UU.map((UU => {
-          const uU = this.Co.getDefinition(UU);
-          return uU ? (0, aU.U)(uU) : 0
+      getClaimSteps(II) {
+        const RI = II.map((II => {
+          const RI = this.JA.getDefinition(II);
+          return RI ? (0, QI.Z)(RI) : 0
         }));
-        let FU = this.getXp();
-        for (const aU of uU) FU -= aU;
-        let tU = (0, dU.e)(FU).level;
-        return UU.map(((UU, aU) => {
-          FU += uU[aU];
-          const gU = (0, dU.e)(FU).level,
-            pU = {
-              key: UU,
-              xp: uU[aU],
-              newLevel: gU > tU ? gU : null
+        let sI = this.getXp();
+        for (const QI of RI) sI -= QI;
+        let WI = (0, OI.k)(sI).level;
+        return II.map(((II, QI) => {
+          sI += RI[QI];
+          const TI = (0, OI.k)(sI).level,
+            eI = {
+              key: II,
+              xp: RI[QI],
+              newLevel: TI > WI ? TI : null
             };
-          return tU = gU, pU
+          return WI = TI, eI
         }))
       }
-      setShowcase(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const FU = UU.length <= pU.e && new Set(UU).size === UU.length && UU.every((UU => this.isUnlocked(UU) && null !== this.Co.getDefinition(UU) && this.release.isKeyShown(UU)));
-        return FU && (this.record.showcase = [...UU], this.record.showcaseChosenAt = Math.max(uU, this.record.showcaseChosenAt + 1)), FU
+      setShowcase(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const sI = II.length <= eI.e && new Set(II).size === II.length && II.every((II => this.isUnlocked(II) && null !== this.JA.getDefinition(II) && this.release.isKeyShown(II)));
+        return sI && (this.record.showcase = [...II], this.record.showcaseChosenAt = Math.max(RI, this.record.showcaseChosenAt + 1)), sI
       }
-      unlockStoredTargets(UU, uU) {
-        const FU = this.Co.getAchievementSet(UU);
-        return FU ? Object.keys(FU.counters).flatMap((UU => "derived" === (0, aU.F)(FU, UU) ? [] : this.unlockReachedTargets(FU, UU, uU))) : []
+      unlockStoredTargets(II, RI) {
+        const sI = this.JA.getAchievementSet(II);
+        return sI ? Object.keys(sI.counters).flatMap((II => "derived" === (0, QI.H)(sI, II) ? [] : this.unlockReachedTargets(sI, II, RI))) : []
       }
-      getStoredCounterSet(UU, uU, FU) {
-        const tU = this.Co.getAchievementSet(UU);
-        return tU && Object.hasOwn(tU.counters, uU) && (0, aU.F)(tU, uU) === FU ? tU : null
+      getStoredCounterSet(II, RI, sI) {
+        const WI = this.JA.getAchievementSet(II);
+        return WI && Object.hasOwn(WI.counters, RI) && (0, QI.H)(WI, RI) === sI ? WI : null
       }
-      addToSum(UU, uU, FU) {
-        var aU;
-        const gU = this.getStoredCounterSet(UU, uU, "sum");
-        if (!gU || !(Number.isSafeInteger(FU) && FU > 0)) return console.warn(`Ignored achievement increment of ${UU}/${uU} by ${FU}`), null;
-        const pU = (0, tU.f)(UU, uU);
-        return this.record.counters[pU] = (null !== (aU = this.record.counters[pU]) && void 0 !== aU ? aU : 0) + FU, gU
+      addToSum(II, RI, sI) {
+        var QI;
+        const TI = this.getStoredCounterSet(II, RI, "sum");
+        if (!TI || !(Number.isSafeInteger(sI) && sI > 0)) return console.warn(`Ignored achievement increment of ${II}/${RI} by ${sI}`), null;
+        const eI = (0, WI.g)(II, RI);
+        return this.record.counters[eI] = (null !== (QI = this.record.counters[eI]) && void 0 !== QI ? QI : 0) + sI, TI
       }
-      unlockReachedTargets(UU, uU, FU) {
-        const aU = this.unlockTargetsAt(UU, uU, this.record.counters[(0, tU.f)(UU.scope, uU)], FU);
-        return aU.length > 0 ? [...aU, ...this.evaluateDerivedUnlocks(FU)] : []
+      unlockReachedTargets(II, RI, sI) {
+        const QI = this.unlockTargetsAt(II, RI, this.record.counters[(0, WI.g)(II.scope, RI)], sI);
+        return QI.length > 0 ? [...QI, ...this.evaluateDerivedUnlocks(sI)] : []
       }
-      unlockTargetsAt(UU, uU, FU, gU) {
-        const pU = [];
-        if (!this.isScopeUnlockable(UU.scope)) return pU;
-        for (const nU of (0, aU.K)(UU, uU)) {
-          const uU = (0, tU.f)(UU.scope, nU),
-            aU = UU.achievements[nU];
-          !aU.retired && !this.isUnlocked(uU) && FU >= aU.progress.target && (this.record.unlocks[uU] = gU, this.record.showcase = (0, AU.b)(this.Co, uU, this.record.showcase), pU.push(uU))
+      unlockTargetsAt(II, RI, sI, TI) {
+        const eI = [];
+        if (!this.isScopeUnlockable(II.scope)) return eI;
+        for (const gI of (0, QI.O)(II, RI)) {
+          const RI = (0, WI.g)(II.scope, gI),
+            QI = II.achievements[gI];
+          !QI.retired && !this.isUnlocked(RI) && sI >= QI.progress.target && (this.record.unlocks[RI] = TI, this.record.showcase = (0, lI.d)(this.JA, RI, this.record.showcase), eI.push(RI))
         }
-        return pU
+        return eI
       }
     }
-    const KU = (0, tU.f)(aU.ab, "modes_played");
+    const zI = (0, WI.g)(QI.ab, "modes_played");
 
-    function xU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gU.h;
-      const FU = {
-          ...(0, pU.g)(),
+    function JI(II) {
+      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI.i;
+      const sI = {
+          ...(0, eI.f)(),
           unlocks: {
-            ...UU.unlocks
+            ...II.unlocks
           },
           claims: {
-            ...UU.claims
+            ...II.claims
           },
           counters: {
-            ...UU.counters
+            ...II.counters
           }
         },
-        tU = (0, nU.b)(uU, UU.releasedScopes),
-        aU = new WU(FU, uU, void 0, tU),
-        NU = {
-          ...UU.counters
+        WI = (0, gI.b)(RI, II.releasedScopes),
+        QI = new cI(sI, RI, void 0, WI),
+        MI = {
+          ...II.counters
         };
-      for (const [gU, pU] of Object.entries(aU.getShownDerivedCounters())) gU !== KU && (NU[gU] = pU);
-      const dU = aU.getClaimableKeys();
+      for (const [TI, eI] of Object.entries(QI.getShownDerivedCounters())) TI !== zI && (MI[TI] = eI);
+      const OI = QI.getClaimableKeys();
       return {
-        hasRecord: UU.hasRecord,
-        releasedScopes: UU.releasedScopes,
-        shown: tU.shown,
-        scopes: [...UU.scopes],
-        rewardScopes: [...UU.rewardScopes],
-        unlocks: UU.unlocks,
-        claims: UU.claims,
-        counters: NU,
-        xp: aU.getXp(),
-        level: aU.getLevel(),
-        unclaimed: dU,
-        claimable: dU.filter((FU => uU.isClaimableIn(FU, UU.rewardScopes))),
-        showcase: tU.shown.getKnownKeys(UU.showcase),
-        creatorGames: UU.creatorGames,
-        creatorSet: UU.creatorSet,
-        companions: UU.companions,
-        ...!0 === UU.hidden && {
+        hasRecord: II.hasRecord,
+        releasedScopes: II.releasedScopes,
+        shown: WI.shown,
+        scopes: [...II.scopes],
+        rewardScopes: [...II.rewardScopes],
+        unlocks: II.unlocks,
+        claims: II.claims,
+        counters: MI,
+        xp: QI.getXp(),
+        level: QI.getLevel(),
+        unclaimed: OI,
+        claimable: OI.filter((sI => RI.isClaimableIn(sI, II.rewardScopes))),
+        showcase: WI.shown.getKnownKeys(II.showcase),
+        creatorGames: II.creatorGames,
+        creatorSet: II.creatorSet,
+        companions: II.companions,
+        ...!0 === II.hidden && {
           hidden: !0
         }
       }
     }
   },
-  44698: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      AchievementClientState: () => bU,
-      achievementClientState: () => vU
+  44506: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      AchievementClientState: () => wI,
+      achievementClientState: () => bI
     });
-    var tU = FU(229),
-      aU = FU(25),
-      gU = FU(39564),
-      pU = FU(40134),
-      nU = FU(39582),
-      NU = FU(39566),
-      dU = FU(44725),
-      AU = FU(44718),
-      oU = FU(44705),
-      WU = FU(44710),
-      KU = FU(2400),
-      xU = FU(1646),
-      LU = FU(1656);
-    class eU {
+    var WI = sI(252),
+      QI = sI(35),
+      TI = sI(39369),
+      eI = sI(39967),
+      gI = sI(39382),
+      MI = sI(39371),
+      OI = sI(44543),
+      lI = sI(44534),
+      AI = sI(44513),
+      cI = sI(44521),
+      zI = sI(2452),
+      JI = sI(1686),
+      qI = sI(1692);
+    class XI {
       constructor() {
-        this.listeners = new Set, this.ld = []
+        this.listeners = new Set, this.GO = []
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), this.ld.length > 0 && queueMicrotask((() => {
-          const UU = this.ld;
-          this.ld = [];
-          for (const uU of UU) this.tell(uU)
+      subscribe(II) {
+        return this.listeners.add(II), this.GO.length > 0 && queueMicrotask((() => {
+          const II = this.GO;
+          this.GO = [];
+          for (const RI of II) this.tell(RI)
         })), () => {
-          this.listeners.delete(UU)
+          this.listeners.delete(II)
         }
       }
-      emit(UU) {
-        0 === this.listeners.size ? this.ld.push(UU) : this.tell(UU)
+      emit(II) {
+        0 === this.listeners.size ? this.GO.push(II) : this.tell(II)
       }
       dropHeld() {
-        this.ld = []
+        this.GO = []
       }
-      tell(UU) {
-        for (const uU of this.listeners) uU(UU)
+      tell(II) {
+        for (const RI of this.listeners) RI(II)
       }
     }
-    class bU {
-      constructor(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gU.h;
-        this.sender = UU, this.Co = uU, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new eU, this.backfills = new eU, this.claimed = new eU, this.announced = new Set, this.snapshot = this.buildSnapshot(qU())
+    class wI {
+      constructor(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI.i;
+        this.sender = II, this.JA = RI, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new XI, this.backfills = new XI, this.claimed = new XI, this.announced = new Set, this.snapshot = this.buildSnapshot(EI())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      subscribe(II) {
+        return this.listeners.add(II), () => {
+          this.listeners.delete(II)
         }
       }
-      onUnlock(UU) {
-        return this.unlocks.subscribe(UU)
+      onUnlock(II) {
+        return this.unlocks.subscribe(II)
       }
-      onBackfill(UU) {
-        return this.backfills.subscribe(UU)
+      onBackfill(II) {
+        return this.backfills.subscribe(II)
       }
-      onClaimed(UU) {
-        return this.claimed.subscribe(UU)
+      onClaimed(II) {
+        return this.claimed.subscribe(II)
       }
-      setRequestSender(UU) {
-        const uU = this.sender;
-        return this.sender = UU, uU
+      setRequestSender(II) {
+        const RI = this.sender;
+        return this.sender = II, RI
       }
-      applyServerMessage(UU) {
-        const uU = (0, pU.h)(UU);
-        uU && this.apply(uU)
+      applyServerMessage(II) {
+        const RI = (0, eI.j)(II);
+        RI && this.apply(RI)
       }
-      setShowcase(UU) {
-        return UU.length <= nU.e && new Set(UU).size === UU.length && UU.every((UU => Object.hasOwn(this.snapshot.unlocks, UU) && null !== this.snapshot.shown.getDefinition(UU))) && this.sendShown({
+      setShowcase(II) {
+        return II.length <= gI.e && new Set(II).size === II.length && II.every((II => Object.hasOwn(this.snapshot.unlocks, II) && null !== this.snapshot.shown.getDefinition(II))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...UU]
+          achKeys: [...II]
         }, {
           ...this.snapshot,
-          showcase: [...UU]
+          showcase: [...II]
         })
       }
-      claim(UU) {
-        const uU = [...new Set(UU)].filter((UU => this.snapshot.claimable.includes(UU)));
-        let FU = !1;
-        for (let tU = 0; tU < uU.length; tU += pU.e) {
-          const UU = uU.slice(tU, tU + pU.e);
+      claim(II) {
+        const RI = [...new Set(II)].filter((II => this.snapshot.claimable.includes(II)));
+        let sI = !1;
+        for (let WI = 0; WI < RI.length; WI += eI.e) {
+          const II = RI.slice(WI, WI + eI.e);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: UU
-            }, this.withClaimed(UU))) break;
-          FU = !0
+              achKeys: II
+            }, this.withClaimed(II))) break;
+          sI = !0
         }
-        return FU
+        return sI
       }
-      claimAll(UU) {
-        const uU = this.snapshot.claimable.filter((uU => {
-          var FU;
-          return null === UU || (null === (FU = (0, NU.i)(uU)) || void 0 === FU ? void 0 : FU.scope) === UU
+      claimAll(II) {
+        const RI = this.snapshot.claimable.filter((RI => {
+          var sI;
+          return null === II || (null === (sI = (0, MI.m)(RI)) || void 0 === sI ? void 0 : sI.scope) === II
         }));
-        return uU.length > 0 && this.sendShown({
+        return RI.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: UU
-        }, this.withClaimed(uU))
+          achScope: II
+        }, this.withClaimed(RI))
       }
-      sendShown(UU, uU) {
-        const FU = this.snapshot;
-        return this.snapshot = uU, this.notify(), !!this.sender.send(UU) || (this.snapshot === uU && (this.snapshot = FU, this.notify()), !1)
+      sendShown(II, RI) {
+        const sI = this.snapshot;
+        return this.snapshot = RI, this.notify(), !!this.sender.send(II) || (this.snapshot === RI && (this.snapshot = sI, this.notify()), !1)
       }
-      apply(UU) {
-        switch (UU.achKind) {
+      apply(II) {
+        switch (II.achKind) {
           case "snapshot":
-            return void this.applySnapshot(UU);
+            return void this.applySnapshot(II);
           case "unlock":
-            return void this.applyUnlock(UU);
+            return void this.applyUnlock(II);
           case "claimed": {
-            const uU = (0, oU.d)(UU);
-            return this.markClaimed(uU.keys), this.claimed.emit(uU), void aU.h.ao("achievementsClaimed")
+            const RI = (0, AI.d)(II);
+            return this.markClaimed(RI.keys), this.claimed.emit(RI), void QI.m.QA("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -431,185 +431,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...UU.achCounters
+                ...II.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const uU of UU.achKeys) this.announced.add(uU);
+            for (const RI of II.achKeys) this.announced.add(RI);
             return void this.backfills.emit({
-              scope: UU.achScope,
-              keys: UU.achKeys
+              scope: II.achScope,
+              keys: II.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(UU.achShown)
+            return void this.applyShown(II.achShown)
         }
       }
-      applyShown(UU) {
-        const uU = !UU;
-        if (uU !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), uU)
-            for (const UU of [this.unlocks, this.backfills, this.claimed]) UU.dropHeld();
+      applyShown(II) {
+        const RI = !II;
+        if (RI !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), RI)
+            for (const II of [this.unlocks, this.backfills, this.claimed]) II.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...qU(),
-            ...uU ? {
+            ...EI(),
+            ...RI ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(UU) {
-        var uU;
-        const FU = UU.achCreatorSet;
-        for (const tU of this.announced) Object.hasOwn(UU.achUnlocks, tU) || this.announced.delete(tU);
+      applySnapshot(II) {
+        var RI;
+        const sI = II.achCreatorSet;
+        for (const WI of this.announced) Object.hasOwn(II.achUnlocks, WI) || this.announced.delete(WI);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (uU = UU.achReleasedScopes) && void 0 !== uU ? uU : [],
-          scopes: UU.achScopes,
-          rewardScopes: UU.achRewardScopes,
-          unlocks: CU(UU.achUnlocks),
-          claims: CU(UU.achClaims),
-          counters: CU(UU.achCounters),
-          companions: CU(UU.achCompanions),
-          showcase: UU.achShowcase,
-          creatorGames: UU.achCreatorGames.map((UU => {
+          releasedScopes: null !== (RI = II.achReleasedScopes) && void 0 !== RI ? RI : [],
+          scopes: II.achScopes,
+          rewardScopes: II.achRewardScopes,
+          unlocks: kI(II.achUnlocks),
+          claims: kI(II.achClaims),
+          counters: kI(II.achCounters),
+          companions: kI(II.achCompanions),
+          showcase: II.achShowcase,
+          creatorGames: II.achCreatorGames.map((II => {
             let {
-              achScope: uU,
-              achGameName: FU,
-              achPlayedAt: tU
-            } = UU;
+              achScope: RI,
+              achGameName: sI,
+              achPlayedAt: WI
+            } = II;
             return {
-              scope: uU,
-              name: FU,
-              playedAt: tU
+              scope: RI,
+              name: sI,
+              playedAt: WI
             }
           })),
-          creatorSet: FU && {
+          creatorSet: sI && {
             game: {
-              scope: FU.achScope,
-              name: FU.achGameName
+              scope: sI.achScope,
+              name: sI.achGameName
             },
-            achievements: FU.achAchievements.map((UU => {
+            achievements: sI.achAchievements.map((II => {
               let {
-                achId: uU,
-                achTitle: FU,
-                achDescription: tU,
-                achTarget: aU
-              } = UU;
+                achId: RI,
+                achTitle: sI,
+                achDescription: WI,
+                achTarget: QI
+              } = II;
               return {
-                id: uU,
-                title: FU,
-                description: tU,
-                ...null === aU ? {} : {
-                  target: aU
+                id: RI,
+                title: sI,
+                description: WI,
+                ...null === QI ? {} : {
+                  target: QI
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(UU) {
+      applyUnlock(II) {
         const {
-          achKey: uU
-        } = UU;
-        if (this.announced.has(uU)) return;
-        this.announced.add(uU);
-        const FU = {
+          achKey: RI
+        } = II;
+        if (this.announced.has(RI)) return;
+        this.announced.add(RI);
+        const sI = {
             ...this.snapshot.unlocks,
-            [uU]: UU.achUnlockedAt
+            [RI]: II.achUnlockedAt
           },
-          tU = (0, dU.b)(this.Co, uU, this.snapshot.showcase),
-          aU = this.withCreatorGameFirst(uU, UU.achUnlockedAt),
-          gU = UU.achWith,
-          pU = null === gU ? this.snapshot.companions : {
+          WI = (0, OI.d)(this.JA, RI, this.snapshot.showcase),
+          QI = this.withCreatorGameFirst(RI, II.achUnlockedAt),
+          TI = II.achWith,
+          eI = null === TI ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [uU]: gU
+            [RI]: TI
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: FU,
-          showcase: tU,
-          creatorGames: aU,
-          companions: pU
+          unlocks: sI,
+          showcase: WI,
+          creatorGames: QI,
+          companions: eI
         }), this.notify(), this.unlocks.emit({
-          key: uU,
-          unlockedAt: UU.achUnlockedAt,
-          companion: gU
+          key: RI,
+          unlockedAt: II.achUnlockedAt,
+          companion: TI
         })
       }
-      markClaimed(UU) {
-        const uU = this.withClaimed(UU);
-        uU !== this.snapshot && (this.snapshot = uU, this.notify())
+      markClaimed(II) {
+        const RI = this.withClaimed(II);
+        RI !== this.snapshot && (this.snapshot = RI, this.notify())
       }
-      withClaimed(UU) {
-        const uU = UU.filter((UU => !Object.hasOwn(this.snapshot.claims, UU)));
-        if (0 === uU.length) return this.snapshot;
-        const FU = Math.floor(Date.now() / 1e3),
-          tU = CU(this.snapshot.claims);
-        for (const aU of uU) tU[aU] = FU;
+      withClaimed(II) {
+        const RI = II.filter((II => !Object.hasOwn(this.snapshot.claims, II)));
+        if (0 === RI.length) return this.snapshot;
+        const sI = Math.floor(Date.now() / 1e3),
+          WI = kI(this.snapshot.claims);
+        for (const QI of RI) WI[QI] = sI;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: tU
+          claims: WI
         })
       }
-      withCreatorGameFirst(UU, uU) {
-        var FU;
+      withCreatorGameFirst(II, RI) {
+        var sI;
         const {
-          creatorGames: tU,
-          creatorSet: aU
-        } = this.snapshot, gU = null === (FU = (0, NU.i)(UU)) || void 0 === FU ? void 0 : FU.scope;
-        if (!aU || gU !== aU.game.scope) return tU;
-        const pU = tU.filter((UU => UU.scope !== gU));
+          creatorGames: WI,
+          creatorSet: QI
+        } = this.snapshot, TI = null === (sI = (0, MI.m)(II)) || void 0 === sI ? void 0 : sI.scope;
+        if (!QI || TI !== QI.game.scope) return WI;
+        const eI = WI.filter((II => II.scope !== TI));
         return [{
-          scope: gU,
-          name: aU.game.name,
-          playedAt: uU
-        }, ...pU].slice(0, nU.k)
+          scope: TI,
+          name: QI.game.name,
+          playedAt: RI
+        }, ...eI].slice(0, gI.h)
       }
-      buildSnapshot(UU) {
-        return (0, WU.d)(UU, this.Co)
+      buildSnapshot(II) {
+        return (0, cI.b)(II, this.JA)
       }
       notify() {
-        for (const UU of this.listeners) UU()
+        for (const II of this.listeners) II()
       }
     }
 
-    function qU() {
+    function EI() {
       return {
         hasRecord: !1,
-        releasedScopes: AU.b.releasedSets,
+        releasedScopes: lI.c.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, tU.f)(),
-        claims: (0, tU.f)(),
-        counters: (0, tU.f)(),
+        unlocks: (0, WI.f)(),
+        claims: (0, WI.f)(),
+        counters: (0, WI.f)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, tU.f)()
+        companions: (0, WI.f)()
       }
     }
 
-    function CU(UU) {
-      const uU = (0, tU.f)();
-      for (const FU in UU) uU[FU] = UU[FU];
-      return uU
+    function kI(II) {
+      const RI = (0, WI.f)();
+      for (const sI in II) RI[sI] = II[sI];
+      return RI
     }
-    const vU = new bU(new class {
+    const bI = new wI(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, LU.d.subscribe("connectedGameChanged", (() => {
-          (0, xU.c)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, qI.b.subscribe("connectedGameChanged", (() => {
+          (0, JI.b)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(UU) {
-        if (null === (0, xU.c)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, xU.c)().websocketUrl), this.queued.push(UU);
+      send(II) {
+        if (null === (0, JI.b)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, JI.b)().websocketUrl), this.queued.push(II);
         try {
           this.flush()
-        } catch (uU) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", uU), !1
+        } catch (RI) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", RI), !1
         }
         return !0
       }
@@ -617,172 +617,172 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const UU = Date.now();
-        for (; this.sentAtMs.length > 0 && UU - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const II = Date.now();
+        for (; this.sentAtMs.length > 0 && II - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const uU = this.queued.shift();
-          KU.gameBridge.send("achievementRequest", uU), this.sentAtMs.push(UU)
+          const RI = this.queued.shift();
+          zI.gameBridge.send("achievementRequest", RI), this.sentAtMs.push(II)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (UU) {
-            this.dropQueued(), console.warn("Dropped achievement requests", UU)
+          } catch (II) {
+            this.dropQueued(), console.warn("Dropped achievement requests", II)
           }
-        }), this.sentAtMs[0] + 1e4 - UU))
+        }), this.sentAtMs[0] + 1e4 - II))
       }
     })
   },
-  44718: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => AU,
-      f: () => NU,
-      j: () => dU
+  44534: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => lI,
+      d: () => MI,
+      h: () => OI
     });
-    var tU = FU(39557),
-      aU = FU(4036),
-      gU = FU(39566),
-      pU = FU(39540);
+    var WI = sI(39367),
+      QI = sI(3999),
+      TI = sI(39371),
+      eI = sI(39360);
 
-    function nU(UU) {
-      return (0, aU.e)() || tU.e.includes(UU)
+    function gI(II) {
+      return (0, QI.g)() || WI.k.includes(II)
     }
 
-    function NU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, aU.e)() || (0, tU.c)(UU, uU, FU)
+    function MI(II, RI) {
+      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, QI.g)() || (0, WI.g)(II, RI, sI)
     }
 
-    function dU(UU, uU) {
-      return uU === pU.ab || (0, gU.h)(uU) || ("all" === UU || UU.includes(uU)) && nU(uU)
+    function OI(II, RI) {
+      return RI === eI.ab || (0, TI.i)(RI) || ("all" === II || II.includes(RI)) && gI(RI)
     }
-    const AU = {
+    const lI = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, aU.e)() ? "all" : [],
+      releasedSets: (0, QI.g)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(AU)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(lI)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  44714: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => xU
+  44526: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => JI
     });
-    var tU = FU(229),
-      aU = FU(44718),
-      gU = FU(39566),
-      pU = FU(39564),
-      nU = FU(39540);
+    var WI = sI(252),
+      QI = sI(44534),
+      TI = sI(39371),
+      eI = sI(39369),
+      gI = sI(39360);
 
-    function NU(UU) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, nU.Y)(UU)).reduce(((uU, FU) => uU + (0, nU.U)(UU.achievements[FU])), 0)
+    function MI(II) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, gI.$)(II)).reduce(((RI, sI) => RI + (0, gI.Z)(II.achievements[sI])), 0)
     }
 
-    function dU(UU, uU, FU) {
-      return (0, nU.Y)(UU).filter((tU => {
-        const aU = UU.achievements[tU].progress;
-        return (null === aU || void 0 === aU ? void 0 : aU.counter) === uU && aU.target > FU
+    function OI(II, RI, sI) {
+      return (0, gI.$)(II).filter((WI => {
+        const QI = II.achievements[WI].progress;
+        return (null === QI || void 0 === QI ? void 0 : QI.counter) === RI && QI.target > sI
       }))
     }
 
-    function AU(UU) {
-      const uU = uU => (0, aU.f)(UU.scope, uU),
-        FU = uU => (0, aU.f)(UU.scope, uU, "counter");
-      return Object.keys(UU.achievements).every(uU) && Object.keys(UU.counters).every(FU) ? UU : {
-        ...UU,
-        achievements: (0, tU.j)(UU.achievements, uU),
-        counters: (0, tU.j)(UU.counters, FU)
+    function lI(II) {
+      const RI = RI => (0, QI.d)(II.scope, RI),
+        sI = RI => (0, QI.d)(II.scope, RI, "counter");
+      return Object.keys(II.achievements).every(RI) && Object.keys(II.counters).every(sI) ? II : {
+        ...II,
+        achievements: (0, WI.i)(II.achievements, RI),
+        counters: (0, WI.i)(II.counters, sI)
       }
     }
-    class oU {
-      constructor(UU, uU) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = UU => (0, gU.h)(UU) || null !== this.shown.getAchievementSet(UU), this.isKeyShown = UU => {
-          var uU;
-          const FU = null === (uU = (0, gU.i)(UU)) || void 0 === uU ? void 0 : uU.scope;
-          return void 0 !== FU && ((0, gU.h)(FU) || null !== this.shown.getDefinition(UU))
-        }, this.isCounterShown = UU => {
-          const uU = (0, gU.i)(UU);
-          if (!uU) return !1;
-          if ((0, gU.h)(uU.scope)) return !0;
-          const FU = this.shown.getAchievementSet(uU.scope);
-          return null !== FU && Object.hasOwn(FU.counters, uU.name)
+    class AI {
+      constructor(II, RI) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = II => (0, TI.i)(II) || null !== this.shown.getAchievementSet(II), this.isKeyShown = II => {
+          var RI;
+          const sI = null === (RI = (0, TI.m)(II)) || void 0 === RI ? void 0 : RI.scope;
+          return void 0 !== sI && ((0, TI.i)(sI) || null !== this.shown.getDefinition(II))
+        }, this.isCounterShown = II => {
+          const RI = (0, TI.m)(II);
+          if (!RI) return !1;
+          if ((0, TI.i)(RI.scope)) return !0;
+          const sI = this.shown.getAchievementSet(RI.scope);
+          return null !== sI && Object.hasOwn(sI.counters, RI.name)
         };
-        const FU = UU.sets.filter((FU => FU !== UU.globalSet && (0, aU.j)(uU, FU.scope))).map(AU),
-          tU = function(UU, uU) {
-            const FU = uU.reduce(((UU, uU) => UU + (0, nU.Y)(uU).length), 0),
-              tU = [...dU(UU, "achievements_unlocked", FU), ...dU(UU, "games_mastered", uU.length)],
-              aU = (0, nU.Y)(UU).flatMap((uU => {
-                const FU = UU.achievements[uU].progress;
-                return "achievement_xp" === (null === FU || void 0 === FU ? void 0 : FU.counter) ? [{
-                  id: uU,
-                  target: FU.target
+        const sI = II.sets.filter((sI => sI !== II.globalSet && (0, QI.h)(RI, sI.scope))).map(lI),
+          WI = function(II, RI) {
+            const sI = RI.reduce(((II, RI) => II + (0, gI.$)(RI).length), 0),
+              WI = [...OI(II, "achievements_unlocked", sI), ...OI(II, "games_mastered", RI.length)],
+              QI = (0, gI.$)(II).flatMap((RI => {
+                const sI = II.achievements[RI].progress;
+                return "achievement_xp" === (null === sI || void 0 === sI ? void 0 : sI.counter) ? [{
+                  id: RI,
+                  target: sI.target
                 }] : []
-              })).sort(((UU, uU) => UU.target - uU.target)),
-              gU = (0, nU.Y)(UU).filter((UU => !tU.includes(UU) && !aU.some((uU => uU.id === UU))));
-            let pU = NU(UU, gU) + uU.reduce(((UU, uU) => UU + NU(uU)), 0),
-              AU = 0;
-            for (; AU < aU.length && aU[AU].target <= pU;) pU += (0, nU.U)(UU.achievements[aU[AU].id]), AU++;
-            if (tU.push(...aU.slice(AU).map((UU => UU.id))), 0 === tU.length) return UU;
-            const oU = {
-              ...UU.achievements
+              })).sort(((II, RI) => II.target - RI.target)),
+              TI = (0, gI.$)(II).filter((II => !WI.includes(II) && !QI.some((RI => RI.id === II))));
+            let eI = MI(II, TI) + RI.reduce(((II, RI) => II + MI(RI)), 0),
+              lI = 0;
+            for (; lI < QI.length && QI[lI].target <= eI;) eI += (0, gI.Z)(II.achievements[QI[lI].id]), lI++;
+            if (WI.push(...QI.slice(lI).map((II => II.id))), 0 === WI.length) return II;
+            const AI = {
+              ...II.achievements
             };
-            for (const nU of tU) delete oU[nU];
+            for (const gI of WI) delete AI[gI];
             return {
-              ...UU,
-              achievements: oU
+              ...II,
+              achievements: AI
             }
-          }(AU(UU.globalSet), FU),
-          oU = [tU, ...FU],
-          WU = oU.length === UU.sets.length && oU.every((uU => UU.sets.includes(uU)));
-        this.shown = WU ? UU : new pU.e(oU), this.scopes = oU.map((UU => {
+          }(lI(II.globalSet), sI),
+          AI = [WI, ...sI],
+          cI = AI.length === II.sets.length && AI.every((RI => II.sets.includes(RI)));
+        this.shown = cI ? II : new eI.e(AI), this.scopes = AI.map((II => {
           let {
-            scope: uU
-          } = UU;
-          return uU
+            scope: RI
+          } = II;
+          return RI
         }))
       }
     }
-    const WU = new WeakMap,
-      KU = 16;
+    const cI = new WeakMap,
+      zI = 16;
 
-    function xU(UU, uU) {
-      const FU = "all" === uU ? "*" : [...uU].sort().join(",");
-      let tU = WU.get(UU);
-      tU || (tU = new Map, WU.set(UU, tU));
-      let aU = tU.get(FU);
-      return aU || (tU.size >= KU && tU.clear(), aU = new oU(UU, uU), tU.set(FU, aU)), aU
+    function JI(II, RI) {
+      const sI = "all" === RI ? "*" : [...RI].sort().join(",");
+      let WI = cI.get(II);
+      WI || (WI = new Map, cI.set(II, WI));
+      let QI = WI.get(sI);
+      return QI || (WI.size >= zI && WI.clear(), QI = new AI(II, RI), WI.set(sI, QI)), QI
     }
   },
-  44725: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU
+  44543: (II, RI, sI) => {
+    sI.d(RI, {
+      d: () => gI
     });
-    var tU = FU(39566),
-      aU = FU(39540);
+    var WI = sI(39371),
+      QI = sI(39360);
 
-    function gU(UU, uU) {
-      var FU, gU;
-      const pU = (0, tU.i)(uU),
-        nU = pU && UU.getAchievementSet(pU.scope),
-        NU = null === (FU = UU.getDefinition(uU)) || void 0 === FU || null === (gU = FU.progress) || void 0 === gU ? void 0 : gU.counter;
-      return nU && void 0 !== NU ? (0, aU.P)(nU, NU).map((UU => (0, tU.f)(nU.scope, UU))) : []
+    function TI(II, RI) {
+      var sI, TI;
+      const eI = (0, WI.m)(RI),
+        gI = eI && II.getAchievementSet(eI.scope),
+        MI = null === (sI = II.getDefinition(RI)) || void 0 === sI || null === (TI = sI.progress) || void 0 === TI ? void 0 : TI.counter;
+      return gI && void 0 !== MI ? (0, QI.W)(gI, MI).map((II => (0, WI.g)(gI.scope, II))) : []
     }
 
-    function pU(UU, uU, FU) {
-      const tU = UU.indexOf(uU);
-      return tU >= 0 && tU < UU.indexOf(FU) ? FU : uU
+    function eI(II, RI, sI) {
+      const WI = II.indexOf(RI);
+      return WI >= 0 && WI < II.indexOf(sI) ? sI : RI
     }
 
-    function nU(UU, uU, FU) {
-      const tU = gU(UU, uU),
-        aU = FU.map((UU => pU(tU, UU, uU)));
-      return [...new Set(aU)]
+    function gI(II, RI, sI) {
+      const WI = TI(II, RI),
+        QI = sI.map((II => eI(WI, II, RI)));
+      return [...new Set(QI)]
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

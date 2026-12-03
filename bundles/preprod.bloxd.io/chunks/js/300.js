@@ -1,260 +1,260 @@
 export const id = 300;
 export const ids = [299, 300];
 export const modules = {
-  67281: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      RegisterShaderMaterial: () => tU.e,
-      ShaderMaterial: () => tU.q,
-      ShaderMaterialCreateFromSnippetAsync: () => tU.g,
-      ShaderMaterialParse: () => tU.n,
-      ShaderMaterialParseFromFileAsync: () => tU.h,
-      ShaderMaterialParseFromSnippetAsync: () => tU.l
+  67049: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      RegisterShaderMaterial: () => WI.e,
+      ShaderMaterial: () => WI.o,
+      ShaderMaterialCreateFromSnippetAsync: () => WI.i,
+      ShaderMaterialParse: () => WI.n,
+      ShaderMaterialParseFromFileAsync: () => WI.j,
+      ShaderMaterialParseFromSnippetAsync: () => WI.m
     });
-    var tU = FU(44256);
-    (0, tU.e)()
+    var WI = sI(44115);
+    (0, WI.e)()
   },
-  41077: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  40930: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => QI
     });
-    var tU = FU(41083);
-    class aU {
-      static GetPlanes(UU) {
-        const uU = [];
-        for (let FU = 0; FU < 6; FU++) uU.push(new tU.b(0, 0, 0, 0));
-        return aU.GetPlanesToRef(UU, uU), uU
+    var WI = sI(40938);
+    class QI {
+      static GetPlanes(II) {
+        const RI = [];
+        for (let sI = 0; sI < 6; sI++) RI.push(new WI.c(0, 0, 0, 0));
+        return QI.GetPlanesToRef(II, RI), RI
       }
-      static GetNearPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[2], uU.normal.y = FU[7] + FU[6], uU.normal.z = FU[11] + FU[10], uU.d = FU[15] + FU[14], uU.normalize()
+      static GetNearPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] + sI[2], RI.normal.y = sI[7] + sI[6], RI.normal.z = sI[11] + sI[10], RI.d = sI[15] + sI[14], RI.normalize()
       }
-      static GetFarPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[2], uU.normal.y = FU[7] - FU[6], uU.normal.z = FU[11] - FU[10], uU.d = FU[15] - FU[14], uU.normalize()
+      static GetFarPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] - sI[2], RI.normal.y = sI[7] - sI[6], RI.normal.z = sI[11] - sI[10], RI.d = sI[15] - sI[14], RI.normalize()
       }
-      static GetLeftPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[0], uU.normal.y = FU[7] + FU[4], uU.normal.z = FU[11] + FU[8], uU.d = FU[15] + FU[12], uU.normalize()
+      static GetLeftPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] + sI[0], RI.normal.y = sI[7] + sI[4], RI.normal.z = sI[11] + sI[8], RI.d = sI[15] + sI[12], RI.normalize()
       }
-      static GetRightPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[0], uU.normal.y = FU[7] - FU[4], uU.normal.z = FU[11] - FU[8], uU.d = FU[15] - FU[12], uU.normalize()
+      static GetRightPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] - sI[0], RI.normal.y = sI[7] - sI[4], RI.normal.z = sI[11] - sI[8], RI.d = sI[15] - sI[12], RI.normalize()
       }
-      static GetTopPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[1], uU.normal.y = FU[7] - FU[5], uU.normal.z = FU[11] - FU[9], uU.d = FU[15] - FU[13], uU.normalize()
+      static GetTopPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] - sI[1], RI.normal.y = sI[7] - sI[5], RI.normal.z = sI[11] - sI[9], RI.d = sI[15] - sI[13], RI.normalize()
       }
-      static GetBottomPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[1], uU.normal.y = FU[7] + FU[5], uU.normal.z = FU[11] + FU[9], uU.d = FU[15] + FU[13], uU.normalize()
+      static GetBottomPlaneToRef(II, RI) {
+        const sI = II.m;
+        RI.normal.x = sI[3] + sI[1], RI.normal.y = sI[7] + sI[5], RI.normal.z = sI[11] + sI[9], RI.d = sI[15] + sI[13], RI.normalize()
       }
-      static GetPlanesToRef(UU, uU) {
-        aU.GetNearPlaneToRef(UU, uU[0]), aU.GetFarPlaneToRef(UU, uU[1]), aU.GetLeftPlaneToRef(UU, uU[2]), aU.GetRightPlaneToRef(UU, uU[3]), aU.GetTopPlaneToRef(UU, uU[4]), aU.GetBottomPlaneToRef(UU, uU[5])
+      static GetPlanesToRef(II, RI) {
+        QI.GetNearPlaneToRef(II, RI[0]), QI.GetFarPlaneToRef(II, RI[1]), QI.GetLeftPlaneToRef(II, RI[2]), QI.GetRightPlaneToRef(II, RI[3]), QI.GetTopPlaneToRef(II, RI[4]), QI.GetBottomPlaneToRef(II, RI[5])
       }
-      static IsPointInFrustum(UU, uU) {
-        for (let FU = 0; FU < 6; FU++)
-          if (uU[FU].dotCoordinate(UU) < 0) return !1;
+      static IsPointInFrustum(II, RI) {
+        for (let sI = 0; sI < 6; sI++)
+          if (RI[sI].dotCoordinate(II) < 0) return !1;
         return !0
       }
     }
   },
-  41083: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  40938: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => QI
     });
-    var tU = FU(40401);
-    class aU {
-      constructor(UU, uU, FU, aU) {
-        this.normal = new tU.p(UU, uU, FU), this.d = aU
+    var WI = sI(40244);
+    class QI {
+      constructor(II, RI, sI, QI) {
+        this.normal = new WI.n(II, RI, sI), this.d = QI
       }
-      opU() {
+      AeI() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new aU(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new QI(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let UU = this.normal.getHashCode();
-        return UU = 397 * UU ^ this.d, UU
+        let II = this.normal.getHashCode();
+        return II = 397 * II ^ this.d, II
       }
       normalize() {
-        const UU = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let uU = 0;
-        return 0 !== UU && (uU = 1 / UU), this.normal.x *= uU, this.normal.y *= uU, this.normal.z *= uU, this.d *= uU, this
+        const II = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let RI = 0;
+        return 0 !== II && (RI = 1 / II), this.normal.x *= RI, this.normal.y *= RI, this.normal.z *= RI, this.d *= RI, this
       }
-      transform(UU) {
-        const uU = aU._TmpMatrix;
-        UU.invertToRef(uU);
-        const FU = uU.m,
-          tU = this.normal.x,
-          gU = this.normal.y,
-          pU = this.normal.z,
-          nU = this.d,
-          NU = tU * FU[0] + gU * FU[1] + pU * FU[2] + nU * FU[3],
-          dU = tU * FU[4] + gU * FU[5] + pU * FU[6] + nU * FU[7],
-          AU = tU * FU[8] + gU * FU[9] + pU * FU[10] + nU * FU[11],
-          oU = tU * FU[12] + gU * FU[13] + pU * FU[14] + nU * FU[15];
-        return new aU(NU, dU, AU, oU)
+      transform(II) {
+        const RI = QI._TmpMatrix;
+        II.invertToRef(RI);
+        const sI = RI.m,
+          WI = this.normal.x,
+          TI = this.normal.y,
+          eI = this.normal.z,
+          gI = this.d,
+          MI = WI * sI[0] + TI * sI[1] + eI * sI[2] + gI * sI[3],
+          OI = WI * sI[4] + TI * sI[5] + eI * sI[6] + gI * sI[7],
+          lI = WI * sI[8] + TI * sI[9] + eI * sI[10] + gI * sI[11],
+          AI = WI * sI[12] + TI * sI[13] + eI * sI[14] + gI * sI[15];
+        return new QI(MI, OI, lI, AI)
       }
-      dotCoordinate(UU) {
-        return this.normal.x * UU.x + this.normal.y * UU.y + this.normal.z * UU.z + this.d
+      dotCoordinate(II) {
+        return this.normal.x * II.x + this.normal.y * II.y + this.normal.z * II.z + this.d
       }
-      copyFromPoints(UU, uU, FU) {
-        const tU = uU.x - UU.x,
-          aU = uU.y - UU.y,
-          gU = uU.z - UU.z,
-          pU = FU.x - UU.x,
-          nU = FU.y - UU.y,
-          NU = FU.z - UU.z,
-          dU = aU * NU - gU * nU,
-          AU = gU * pU - tU * NU,
-          oU = tU * nU - aU * pU,
-          WU = Math.sqrt(dU * dU + AU * AU + oU * oU);
-        let KU;
-        return KU = 0 !== WU ? 1 / WU : 0, this.normal.x = dU * KU, this.normal.y = AU * KU, this.normal.z = oU * KU, this.d = -(this.normal.x * UU.x + this.normal.y * UU.y + this.normal.z * UU.z), this
+      copyFromPoints(II, RI, sI) {
+        const WI = RI.x - II.x,
+          QI = RI.y - II.y,
+          TI = RI.z - II.z,
+          eI = sI.x - II.x,
+          gI = sI.y - II.y,
+          MI = sI.z - II.z,
+          OI = QI * MI - TI * gI,
+          lI = TI * eI - WI * MI,
+          AI = WI * gI - QI * eI,
+          cI = Math.sqrt(OI * OI + lI * lI + AI * AI);
+        let zI;
+        return zI = 0 !== cI ? 1 / cI : 0, this.normal.x = OI * zI, this.normal.y = lI * zI, this.normal.z = AI * zI, this.d = -(this.normal.x * II.x + this.normal.y * II.y + this.normal.z * II.z), this
       }
-      isFrontFacingTo(UU, uU) {
-        return tU.p.Dot(this.normal, UU) <= uU
+      isFrontFacingTo(II, RI) {
+        return WI.n.Dot(this.normal, II) <= RI
       }
-      signedDistanceTo(UU) {
-        return tU.p.Dot(UU, this.normal) + this.d
+      signedDistanceTo(II) {
+        return WI.n.Dot(II, this.normal) + this.d
       }
-      static FromArray(UU) {
-        return new aU(UU[0], UU[1], UU[2], UU[3])
+      static FromArray(II) {
+        return new QI(II[0], II[1], II[2], II[3])
       }
-      static FromPoints(UU, uU, FU) {
-        const tU = new aU(0, 0, 0, 0);
-        return tU.copyFromPoints(UU, uU, FU), tU
+      static FromPoints(II, RI, sI) {
+        const WI = new QI(0, 0, 0, 0);
+        return WI.copyFromPoints(II, RI, sI), WI
       }
-      static FromPositionAndNormal(UU, uU) {
-        const FU = new aU(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(UU, uU, FU)
+      static FromPositionAndNormal(II, RI) {
+        const sI = new QI(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(II, RI, sI)
       }
-      static FromPositionAndNormalToRef(UU, uU, FU) {
-        return FU.normal.XM(uU), FU.normal.normalize(), FU.d = -UU.dot(FU.normal), FU
+      static FromPositionAndNormalToRef(II, RI, sI) {
+        return sI.normal.VV(RI), sI.normal.normalize(), sI.d = -II.dot(sI.normal), sI
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(UU, uU, FU) {
-        const aU = -(uU.x * UU.x + uU.y * UU.y + uU.z * UU.z);
-        return tU.p.Dot(FU, uU) + aU
+      static SignedDistanceToPlaneFromPositionAndNormal(II, RI, sI) {
+        const QI = -(RI.x * II.x + RI.y * II.y + RI.z * II.z);
+        return WI.n.Dot(sI, RI) + QI
       }
     }
-    aU._TmpMatrix = tU.e.Identity()
+    QI._TmpMatrix = WI.c.Identity()
   },
-  42042: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  41901: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => TI
     });
-    var tU = FU(42047);
-    const aU = (UU, uU, FU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : FU && "object" === typeof UU ? {
-      ...UU
-    } : null : UU.clone(uU) : null;
-    class gU {
-      static DeepCopy(UU, uU, FU, gU) {
-        let pU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const nU = function(UU) {
-          const uU = [];
+    var WI = sI(41907);
+    const QI = (II, RI, sI) => II ? II.getClassName && "Mesh" === II.getClassName() ? null : !II.getClassName || "SubMesh" !== II.getClassName() && "PhysicsBody" !== II.getClassName() ? II.clone ? II.clone() : Array.isArray(II) ? II.slice() : sI && "object" === typeof II ? {
+      ...II
+    } : null : II.clone(RI) : null;
+    class TI {
+      static DeepCopy(II, RI, sI, TI) {
+        let eI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const gI = function(II) {
+          const RI = [];
           do {
-            const FU = Object.getOwnPropertyNames(UU);
-            for (const UU of FU) - 1 === uU.indexOf(UU) && uU.push(UU)
-          } while (UU = Object.getPrototypeOf(UU));
-          return uU
-        }(UU);
-        for (const dU of nU) {
-          if ("_" === dU[0] && (!gU || -1 === gU.indexOf(dU))) continue;
-          if (dU.endsWith("Observable")) continue;
-          if (FU && -1 !== FU.indexOf(dU)) continue;
-          const nU = UU[dU],
-            AU = typeof nU;
-          if ("function" !== AU) try {
-            if ("object" === AU)
-              if (nU instanceof Uint8Array) uU[dU] = Uint8Array.from(nU);
-              else if (nU instanceof Array) {
-              if (uU[dU] = [], nU.length > 0)
-                if ("object" == typeof nU[0])
-                  for (let UU = 0; UU < nU.length; UU++) {
-                    const FU = aU(nU[UU], uU, pU); - 1 === uU[dU].indexOf(FU) && uU[dU].push(FU)
-                  } else uU[dU] = nU.slice(0)
-            } else uU[dU] = aU(nU, uU, pU);
-            else uU[dU] = nU
-          } catch (NU) {
-            tU.c.Warn(NU.message)
+            const sI = Object.getOwnPropertyNames(II);
+            for (const II of sI) - 1 === RI.indexOf(II) && RI.push(II)
+          } while (II = Object.getPrototypeOf(II));
+          return RI
+        }(II);
+        for (const OI of gI) {
+          if ("_" === OI[0] && (!TI || -1 === TI.indexOf(OI))) continue;
+          if (OI.endsWith("Observable")) continue;
+          if (sI && -1 !== sI.indexOf(OI)) continue;
+          const gI = II[OI],
+            lI = typeof gI;
+          if ("function" !== lI) try {
+            if ("object" === lI)
+              if (gI instanceof Uint8Array) RI[OI] = Uint8Array.from(gI);
+              else if (gI instanceof Array) {
+              if (RI[OI] = [], gI.length > 0)
+                if ("object" == typeof gI[0])
+                  for (let II = 0; II < gI.length; II++) {
+                    const sI = QI(gI[II], RI, eI); - 1 === RI[OI].indexOf(sI) && RI[OI].push(sI)
+                  } else RI[OI] = gI.slice(0)
+            } else RI[OI] = QI(gI, RI, eI);
+            else RI[OI] = gI
+          } catch (MI) {
+            WI.c.Warn(MI.message)
           }
         }
       }
     }
   },
-  41232: (UU, uU, FU) => {
-    function tU() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (UU => {
-        const uU = 16 * Math.random() | 0;
-        return ("x" === UU ? uU : 3 & uU | 8).toString(16)
+  41089: (II, RI, sI) => {
+    function WI() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (II => {
+        const RI = 16 * Math.random() | 0;
+        return ("x" === II ? RI : 3 & RI | 8).toString(16)
       }))
     }
-    FU.d(uU, {
-      d: () => tU
+    sI.d(RI, {
+      e: () => WI
     })
   },
-  42047: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU
+  41907: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => WI
     });
-    class tU {
-      static _CheckLimit(UU, uU) {
-        let FU = tU._LogLimitOutputs[UU];
-        return FU ? FU.current++ : (FU = {
-          limit: uU,
+    class WI {
+      static _CheckLimit(II, RI) {
+        let sI = WI._LogLimitOutputs[II];
+        return sI ? sI.current++ : (sI = {
+          limit: RI,
           current: 1
-        }, tU._LogLimitOutputs[UU] = FU), FU.current <= FU.limit
+        }, WI._LogLimitOutputs[II] = sI), sI.current <= sI.limit
       }
-      static _GenerateLimitMessage(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const FU = tU._LogLimitOutputs[UU];
-        if (!FU || !tU.MessageLimitReached) return;
-        const aU = this._Levels[uU];
-        FU.current === FU.limit && tU[aU.name](tU.MessageLimitReached.replace(/%LIMIT%/g, "" + FU.limit).replace(/%TYPE%/g, aU.name ?? ""))
+      static _GenerateLimitMessage(II) {
+        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const sI = WI._LogLimitOutputs[II];
+        if (!sI || !WI.MessageLimitReached) return;
+        const QI = this._Levels[RI];
+        sI.current === sI.limit && WI[QI.name](WI.MessageLimitReached.replace(/%LIMIT%/g, "" + sI.limit).replace(/%TYPE%/g, QI.name ?? ""))
       }
-      static _AddLogEntry(UU) {
-        tU._LogCache = UU + tU._LogCache, tU.OnNewCacheEntry && tU.OnNewCacheEntry(UU)
+      static _AddLogEntry(II) {
+        WI._LogCache = II + WI._LogCache, WI.OnNewCacheEntry && WI.OnNewCacheEntry(II)
       }
-      static _FormatMessage(UU) {
-        const uU = UU => UU < 10 ? "0" + UU : "" + UU,
-          FU = new Date;
-        return "[" + uU(FU.getHours()) + ":" + uU(FU.getMinutes()) + ":" + uU(FU.getSeconds()) + "]: " + UU
+      static _FormatMessage(II) {
+        const RI = II => II < 10 ? "0" + II : "" + II,
+          sI = new Date;
+        return "[" + RI(sI.getHours()) + ":" + RI(sI.getMinutes()) + ":" + RI(sI.getSeconds()) + "]: " + II
       }
-      static _LogDisabled(UU, uU) {}
+      static _LogDisabled(II, RI) {}
       static _LogEnabled() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          uU = arguments.length > 1 ? arguments[1] : void 0,
-          FU = arguments.length > 2 ? arguments[2] : void 0;
-        const aU = Array.isArray(uU) ? uU[0] : uU;
-        if (void 0 !== FU && !tU._CheckLimit(aU, FU)) return;
-        const gU = tU._FormatMessage(aU),
-          pU = this._Levels[UU],
-          nU = Array.isArray(uU) ? uU.slice(1) : [];
-        pU.logFunc && pU.logFunc("BJS - " + gU, ...nU);
-        const NU = `<div style='color:${pU.color}'>${gU}</div><br>`;
-        tU._AddLogEntry(NU), tU._GenerateLimitMessage(aU, UU)
+        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          RI = arguments.length > 1 ? arguments[1] : void 0,
+          sI = arguments.length > 2 ? arguments[2] : void 0;
+        const QI = Array.isArray(RI) ? RI[0] : RI;
+        if (void 0 !== sI && !WI._CheckLimit(QI, sI)) return;
+        const TI = WI._FormatMessage(QI),
+          eI = this._Levels[II],
+          gI = Array.isArray(RI) ? RI.slice(1) : [];
+        eI.logFunc && eI.logFunc("BJS - " + TI, ...gI);
+        const MI = `<div style='color:${eI.color}'>${TI}</div><br>`;
+        WI._AddLogEntry(MI), WI._GenerateLimitMessage(QI, II)
       }
       static get LogCache() {
-        return tU._LogCache
+        return WI._LogCache
       }
       static ClearLogCache() {
-        tU._LogCache = "", tU._LogLimitOutputs = {}, tU.errorsCount = 0
+        WI._LogCache = "", WI._LogLimitOutputs = {}, WI.errorsCount = 0
       }
-      static set LogLevels(UU) {
-        tU.Log = tU._LogDisabled, tU.Warn = tU._LogDisabled, tU.Error = tU._LogDisabled;
-        const uU = [tU.MessageLogLevel, tU.WarningLogLevel, tU.ErrorLogLevel];
-        for (const FU of uU)
-          if ((UU & FU) === FU) {
-            const UU = this._Levels[FU];
-            tU[UU.name] = tU._LogEnabled.bind(tU, FU)
+      static set LogLevels(II) {
+        WI.Log = WI._LogDisabled, WI.Warn = WI._LogDisabled, WI.Error = WI._LogDisabled;
+        const RI = [WI.MessageLogLevel, WI.WarningLogLevel, WI.ErrorLogLevel];
+        for (const sI of RI)
+          if ((II & sI) === sI) {
+            const II = this._Levels[sI];
+            WI[II.name] = WI._LogEnabled.bind(WI, sI)
           }
       }
     }
-    tU.NoneLogLevel = 0, tU.MessageLogLevel = 1, tU.WarningLogLevel = 2, tU.ErrorLogLevel = 4, tU.AllLogLevel = 7, tU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tU._LogCache = "", tU._LogLimitOutputs = {}, tU._Levels = [{}, {
+    WI.NoneLogLevel = 0, WI.MessageLogLevel = 1, WI.WarningLogLevel = 2, WI.ErrorLogLevel = 4, WI.AllLogLevel = 7, WI.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", WI._LogCache = "", WI._LogLimitOutputs = {}, WI._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -266,8 +266,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], tU.errorsCount = 0, tU.Log = tU._LogEnabled.bind(tU, tU.MessageLogLevel), tU.Warn = tU._LogEnabled.bind(tU, tU.WarningLogLevel), tU.Error = tU._LogEnabled.bind(tU, tU.ErrorLogLevel)
+    }], WI.errorsCount = 0, WI.Log = WI._LogEnabled.bind(WI, WI.MessageLogLevel), WI.Warn = WI._LogEnabled.bind(WI, WI.WarningLogLevel), WI.Error = WI._LogEnabled.bind(WI, WI.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

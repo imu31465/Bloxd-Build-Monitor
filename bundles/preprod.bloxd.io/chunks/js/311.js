@@ -1,78 +1,78 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  43592: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      playDocsSound: () => NU
+  43429: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      playDocsSound: () => MI
     });
-    var tU = FU(6491),
-      aU = FU(39651),
-      gU = FU(1437),
-      pU = FU(39653);
-    const nU = new Map;
+    var WI = sI(6515),
+      QI = sI(39444),
+      TI = sI(1475),
+      eI = sI(39450);
+    const gI = new Map;
 
-    function NU(UU, uU, FU, NU, dU) {
-      let AU, oU = 0;
-      if (uU) AU = new tU.Howl({
-        src: [`${gU.clientSideServerUrls.staticUrl}/sounds/music/${UU}.mp3`],
+    function MI(II, RI, sI, MI, OI) {
+      let lI, AI = 0;
+      if (RI) lI = new WI.Howl({
+        src: [`${TI.clientSideServerUrls.staticUrl}/sounds/music/${II}.mp3`],
         html5: !0,
-        volume: FU
+        volume: sI
       });
       else {
-        const uU = (0, aU.t)(UU);
-        oU = uU.ms / 1e3, AU = nU.get(UU), AU || (AU = new tU.Howl({
-          src: [...uU.src],
+        const RI = (0, QI.y)(II);
+        AI = RI.ms / 1e3, lI = gI.get(II), lI || (lI = new WI.Howl({
+          src: [...RI.src],
           volume: 1
-        }), nU.set(UU, AU))
+        }), gI.set(II, lI))
       }
-      const WU = uU ? AU.play() : AU.play(pU.b);
-      AU.volume(FU, WU), NU > 0 && AU.seek(NU, WU);
-      const KU = () => {
-        const UU = AU.duration();
-        return uU || UU > 0 ? UU : oU
+      const cI = RI ? lI.play() : lI.play(eI.c);
+      lI.volume(sI, cI), MI > 0 && lI.seek(MI, cI);
+      const zI = () => {
+        const II = lI.duration();
+        return RI || II > 0 ? II : AI
       };
-      let xU = !1;
-      const LU = UU => {
-          xU || (xU = !0, AU.off("play", eU, WU), AU.off("end", bU, WU), AU.off("loaderror", CU), AU.off("playerror", qU, WU), uU && AU.unload(), dU.onEnd(UU))
+      let JI = !1;
+      const qI = II => {
+          JI || (JI = !0, lI.off("play", XI, cI), lI.off("end", wI, cI), lI.off("loaderror", kI), lI.off("playerror", EI, cI), RI && lI.unload(), OI.onEnd(II))
         },
-        eU = () => {
-          dU.onPlay(KU())
+        XI = () => {
+          OI.onPlay(zI())
         },
-        bU = () => {
-          LU(!1)
+        wI = () => {
+          qI(!1)
         },
-        qU = (uU, FU) => {
-          console.error(`Could not play docs sound ${UU}`, FU), LU(!0)
+        EI = (RI, sI) => {
+          console.error(`Could not play docs sound ${II}`, sI), qI(!0)
         },
-        CU = (FU, tU) => {
-          uU || nU.get(UU) !== AU || (nU.delete(UU), AU.unload()), qU(FU, tU)
+        kI = (sI, WI) => {
+          RI || gI.get(II) !== lI || (gI.delete(II), lI.unload()), EI(sI, WI)
         };
-      return AU.on("play", eU, WU), AU.once("end", bU, WU), AU.once("loaderror", CU), AU.once("playerror", qU, WU), {
+      return lI.on("play", XI, cI), lI.once("end", wI, cI), lI.once("loaderror", kI), lI.once("playerror", EI, cI), {
         pause: () => {
-          AU.pause(WU)
+          lI.pause(cI)
         },
         resume: () => {
-          AU.play(WU)
+          lI.play(cI)
         },
-        seek: UU => {
-          const uU = KU(),
-            FU = Math.max(UU, 0);
-          AU.seek(uU > 0 ? Math.min(FU, uU) : FU, WU)
+        seek: II => {
+          const RI = zI(),
+            sI = Math.max(II, 0);
+          lI.seek(RI > 0 ? Math.min(sI, RI) : sI, cI)
         },
-        mC: () => {
-          const UU = AU.seek(WU);
-          return "number" === typeof UU ? Math.max(0, UU) : 0
+        Fk: () => {
+          const II = lI.seek(cI);
+          return "number" === typeof II ? Math.max(0, II) : 0
         },
-        getDuration: KU,
-        setVolume: UU => {
-          AU.volume(UU, WU)
+        getDuration: zI,
+        setVolume: II => {
+          lI.volume(II, cI)
         },
         stop: () => {
-          xU || (AU.stop(WU), LU(!1))
+          JI || (lI.stop(cI), qI(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);

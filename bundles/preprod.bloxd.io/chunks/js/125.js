@@ -1,117 +1,117 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  6513: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU
+  6546: (II, RI, sI) => {
+    sI.d(RI, {
+      e: () => cI
     });
-    var tU = FU(1331),
-      aU = FU.n(tU),
-      gU = FU(1712),
-      pU = FU(1811),
-      nU = FU(5548),
-      NU = FU(147),
-      dU = FU(4473),
-      AU = FU(5575),
-      oU = FU(1548);
+    var WI = sI(1368),
+      QI = sI.n(WI),
+      TI = sI(1747),
+      eI = sI(1845),
+      gI = sI(5471),
+      MI = sI(157),
+      OI = sI(4409),
+      lI = sI(5499),
+      AI = sI(1575);
 
-    function WU(UU) {
+    function cI(II) {
       let {
-        game: uU
-      } = UU;
-      const FU = (0, NU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        tU = (0, dU.f)(uU, FU),
-        WU = (0, nU.g)(tU),
-        KU = void 0 !== WU.blurhash;
-      return (0, oU.jsxs)("div", {
+        game: RI
+      } = II;
+      const sI = (0, MI.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        WI = (0, OI.h)(RI, sI),
+        cI = (0, gI.f)(WI),
+        zI = void 0 !== cI.blurhash;
+      return (0, AI.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [WU.isLoading && !KU && (0, oU.jsx)(pU.d, {
+        children: [cI.isLoading && !zI && (0, AI.jsx)(eI.b, {
           loaderType: "Secondary"
-        }), !WU.failed && (null !== WU.src || KU) && (0, oU.jsx)("div", {
-          className: aU()("SchematicImage", AU.f, {
-            SchematicImageFadeIn: WU.fadeIn && !KU
+        }), !cI.failed && (null !== cI.src || zI) && (0, AI.jsx)("div", {
+          className: QI()("SchematicImage", lI.f, {
+            SchematicImageFadeIn: cI.fadeIn && !zI
           }),
-          style: (0, AU.d)(WU),
-          children: (0, oU.jsx)(AU.c, {
-            image: WU
+          style: (0, lI.e)(cI),
+          children: (0, AI.jsx)(lI.d, {
+            image: cI
           })
-        }), WU.failed && (0, oU.jsx)("div", {
+        }), cI.failed && (0, AI.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, oU.jsx)(gU.c, {
+          children: (0, AI.jsx)(TI.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6508: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => hU
+  6528: (II, RI, sI) => {
+    sI.r(RI), sI.d(RI, {
+      default: () => vI
     });
-    FU(6510);
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(371),
-      nU = FU(1314),
-      NU = FU(1471),
-      dU = FU(1424),
-      AU = FU(1342),
-      oU = FU(1849),
-      WU = FU(6513),
-      KU = FU(1796),
-      xU = FU(6522),
-      LU = FU(1811),
-      eU = FU(1862),
-      bU = FU(6141),
-      qU = FU(1712),
-      CU = FU(1295),
-      vU = FU(4047),
-      iU = FU(6531),
-      sU = FU(1887),
-      GU = FU(1548);
+    sI(6537);
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(406),
+      gI = sI(1339),
+      MI = sI(1498),
+      OI = sI(1468),
+      lI = sI(1388),
+      AI = sI(1895),
+      cI = sI(6546),
+      zI = sI(1829),
+      JI = sI(6555),
+      qI = sI(1845),
+      XI = sI(1918),
+      wI = sI(6135),
+      EI = sI(1747),
+      kI = sI(1323),
+      bI = sI(4008),
+      xI = sI(6564),
+      SI = sI(1954),
+      HI = sI(1575);
 
-    function PU() {
+    function pI() {
       const {
-        t: UU
-      } = (0, dU.C)(), uU = (0, eU.useNavigatePreserveSearch)(), FU = (0, vU.p)(), aU = (0, tU.useMemo)((() => [...CU.c].sort(((uU, tU) => {
-        var aU, gU;
-        const pU = (null !== (aU = (0, vU.e)(tU, FU)) && void 0 !== aU ? aU : 0) - (null !== (gU = (0, vU.e)(uU, FU)) && void 0 !== gU ? gU : 0);
-        return 0 !== pU ? pU : (0, sU.r)(uU, UU).localeCompare((0, sU.r)(tU, UU))
-      }))), [FU, UU]);
-      return (0, GU.jsxs)(GU.Fragment, {
-        children: [(0, GU.jsx)("div", {
+        t: II
+      } = (0, OI.H)(), RI = (0, XI.useNavigatePreserveSearch)(), sI = (0, bI.m)(), QI = (0, WI.useMemo)((() => [...kI.c].sort(((RI, WI) => {
+        var QI, TI;
+        const eI = (null !== (QI = (0, bI.e)(WI, sI)) && void 0 !== QI ? QI : 0) - (null !== (TI = (0, bI.e)(RI, sI)) && void 0 !== TI ? TI : 0);
+        return 0 !== eI ? eI : (0, SI.s)(RI, II).localeCompare((0, SI.s)(WI, II))
+      }))), [sI, II]);
+      return (0, HI.jsxs)(HI.Fragment, {
+        children: [(0, HI.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, GU.jsx)("h1", {
+          children: (0, HI.jsx)("h1", {
             className: "StudioPageTitle",
-            children: UU("studio:firstPartyGames")
+            children: II("studio:firstPartyGames")
           })
-        }), (0, GU.jsx)(xU.e, {
+        }), (0, HI.jsx)(JI.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: UU("general:game")
+            header: II("general:game")
           }, {
             key: "ccu",
-            header: UU("studio:metricCcu")
+            header: II("studio:metricCcu")
           }],
-          rows: aU,
-          getRowKey: UU => UU,
-          renderRow: tU => {
-            var aU;
-            return (0, GU.jsxs)("tr", {
+          rows: QI,
+          getRowKey: II => II,
+          renderRow: WI => {
+            var QI;
+            return (0, HI.jsxs)("tr", {
               onClick: () => {
-                uU((0, sU.s)((0, nU.f)(tU, !0)))
+                RI((0, SI.t)((0, gI.f)(WI, !0)))
               },
-              children: [(0, GU.jsx)("td", {
-                children: (0, GU.jsx)(iU.d, {
-                  thumbnail: (0, GU.jsx)(iU.c, {
-                    game: tU
+              children: [(0, HI.jsx)("td", {
+                children: (0, HI.jsx)(xI.d, {
+                  thumbnail: (0, HI.jsx)(xI.c, {
+                    game: WI
                   }),
-                  name: (0, sU.r)(tU, UU)
+                  name: (0, SI.s)(WI, II)
                 })
-              }), (0, GU.jsx)("td", {
-                children: (0, NU.P)(null !== (aU = (0, vU.e)(tU, FU)) && void 0 !== aU ? aU : 0)
+              }), (0, HI.jsx)("td", {
+                children: (0, MI.Q)(null !== (QI = (0, bI.e)(WI, sI)) && void 0 !== QI ? QI : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function hU() {
+    function vI() {
       const {
-        t: UU
-      } = (0, dU.C)(), uU = (0, eU.useNavigatePreserveSearch)(), {
-        userContext: FU,
-        isUserContextUpdating: aU
-      } = (0, AU.b)(), {
-        isCreating: CU,
-        create: vU
-      } = (0, bU.f)(), [hU, EU] = (0, tU.useState)(null), [yU, cU] = (0, tU.useState)(null), [zU, JU] = (0, tU.useState)(!1);
-      (0, tU.useEffect)((() => {
-        aU || (JU(!1), oU.e.getPublishedGamePreviews(FU, {
+        t: II
+      } = (0, OI.H)(), RI = (0, XI.useNavigatePreserveSearch)(), {
+        userContext: sI,
+        isUserContextUpdating: QI
+      } = (0, lI.b)(), {
+        isCreating: kI,
+        create: bI
+      } = (0, wI.g)(), [vI, KI] = (0, WI.useState)(null), [rI, dI] = (0, WI.useState)(null), [jI, nI] = (0, WI.useState)(!1);
+      (0, WI.useEffect)((() => {
+        QI || (nI(!1), AI.c.getPublishedGamePreviews(sI, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((UU => {
-          EU({
-            ...UU,
-            results: (0, pU.mb)(UU.results)
+        }).then((II => {
+          KI({
+            ...II,
+            results: (0, eI.qb)(II.results)
           })
-        })).catch((UU => {
-          console.error("Failed to get owned published games", UU), JU(!0)
-        })), oU.e.getOwnedUnpublishedGames(FU).then((UU => {
-          cU(UU)
-        })).catch((UU => {
-          console.error("Failed to get owned unpublished games", UU), JU(!0)
+        })).catch((II => {
+          console.error("Failed to get owned published games", II), nI(!0)
+        })), AI.c.getOwnedUnpublishedGames(sI).then((II => {
+          dI(II)
+        })).catch((II => {
+          console.error("Failed to get owned unpublished games", II), nI(!0)
         })))
-      }), [aU, FU]);
-      const SU = null !== hU && null !== yU ? [...hU.results, ...yU] : [],
-        ZU = !zU && (null === hU || null === yU),
-        jU = !ZU && !zU && 0 === SU.length,
-        QU = !aU && FU.playerHasRank("developer");
-      return (0, GU.jsxs)("div", {
+      }), [QI, sI]);
+      const ZI = null !== vI && null !== rI ? [...vI.results, ...rI] : [],
+        LI = !jI && (null === vI || null === rI),
+        CI = !LI && !jI && 0 === ZI.length,
+        FI = !QI && sI.playerHasRank("developer");
+      return (0, HI.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, GU.jsxs)("div", {
+        children: [(0, HI.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, GU.jsx)("h1", {
+          children: [(0, HI.jsx)("h1", {
             className: "StudioPageTitle",
-            children: UU("studio:myGames")
-          }), (0, GU.jsxs)(KU.r, {
-            onClick: vU,
-            loading: CU,
-            children: [(0, GU.jsx)(qU.c, {
+            children: II("studio:myGames")
+          }), (0, HI.jsxs)(zI.s, {
+            onClick: bI,
+            loading: kI,
+            children: [(0, HI.jsx)(EI.b, {
               name: "plus"
-            }), " ", UU("homePage:createCustomGame")]
+            }), " ", II("homePage:createCustomGame")]
           })]
-        }), ZU && (0, GU.jsx)("div", {
+        }), LI && (0, HI.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, GU.jsx)(LU.d, {})
-        }), zU && (0, GU.jsx)("div", {
+          children: (0, HI.jsx)(qI.b, {})
+        }), jI && (0, HI.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: UU("studio:failedToLoadGames")
-        }), jU && (0, GU.jsx)("div", {
+          children: II("studio:failedToLoadGames")
+        }), CI && (0, HI.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: UU("studio:noGamesYet")
-        }), !ZU && !zU && !jU && (0, GU.jsx)(xU.e, {
+          children: II("studio:noGamesYet")
+        }), !LI && !jI && !CI && (0, HI.jsx)(JI.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: UU("general:game")
+            header: II("general:game")
           }, {
             key: "status",
-            header: UU("general:status")
+            header: II("general:status")
           }, {
             key: "ccu",
-            header: UU("studio:metricCcu")
+            header: II("studio:metricCcu")
           }, {
             key: "favourites",
-            header: UU("general:favourites")
+            header: II("general:favourites")
           }],
-          rows: SU,
-          getRowKey: UU => UU.schematicId,
-          renderRow: FU => {
-            const tU = function(UU) {
-              return (0, sU.f)(UU.gamePublished, "takenDown" in UU && UU.takenDown)
-            }(FU);
-            return (0, GU.jsxs)("tr", {
+          rows: ZI,
+          getRowKey: II => II.schematicId,
+          renderRow: sI => {
+            const WI = function(II) {
+              return (0, SI.f)(II.gamePublished, "takenDown" in II && II.takenDown)
+            }(sI);
+            return (0, HI.jsxs)("tr", {
               onClick: () => {
-                var UU;
-                UU = FU.schematicId, uU((0, sU.s)((0, nU.b)(UU)))
+                var II;
+                II = sI.schematicId, RI((0, SI.t)((0, gI.d)(II)))
               },
-              children: [(0, GU.jsx)("td", {
-                children: (0, GU.jsx)(iU.d, {
-                  thumbnail: (0, GU.jsx)(WU.b, {
-                    game: FU
+              children: [(0, HI.jsx)("td", {
+                children: (0, HI.jsx)(xI.d, {
+                  thumbnail: (0, HI.jsx)(cI.e, {
+                    game: sI
                   }),
-                  name: FU.name
+                  name: sI.name
                 })
-              }), (0, GU.jsx)("td", {
-                children: (0, GU.jsx)("span", {
-                  className: gU()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === tU,
-                    StudioGameListStatusChipTakenDown: "takenDown" === tU
+              }), (0, HI.jsx)("td", {
+                children: (0, HI.jsx)("span", {
+                  className: TI()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === WI,
+                    StudioGameListStatusChipTakenDown: "takenDown" === WI
                   }),
-                  children: (0, sU.b)(UU, tU)
+                  children: (0, SI.c)(II, WI)
                 })
-              }), (0, GU.jsx)("td", {
-                children: (0, NU.P)(FU.ccu)
-              }), (0, GU.jsx)("td", {
-                children: (0, NU.P)(FU.favourites)
+              }), (0, HI.jsx)("td", {
+                children: (0, MI.Q)(sI.ccu)
+              }), (0, HI.jsx)("td", {
+                children: (0, MI.Q)(sI.favourites)
               })]
             })
           }
-        }), QU && (0, GU.jsx)(PU, {})]
+        }), FI && (0, HI.jsx)(pI, {})]
       })
     }
   },
-  6531: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      d: () => gU
+  6564: (II, RI, sI) => {
+    sI.d(RI, {
+      c: () => eI,
+      d: () => TI
     });
-    var tU = FU(1887),
-      aU = FU(1548);
+    var WI = sI(1954),
+      QI = sI(1575);
 
-    function gU(UU) {
+    function TI(II) {
       let {
-        thumbnail: uU,
-        name: FU
-      } = UU;
-      return (0, aU.jsxs)("div", {
+        thumbnail: RI,
+        name: sI
+      } = II;
+      return (0, QI.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, aU.jsx)("div", {
+        children: [(0, QI.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: uU
-        }), (0, aU.jsx)("span", {
+          children: RI
+        }), (0, QI.jsx)("span", {
           className: "StudioTableGameName",
-          children: FU
+          children: sI
         })]
       })
     }
 
-    function pU(UU) {
+    function eI(II) {
       let {
-        game: uU
-      } = UU;
-      return (0, aU.jsx)("img", {
+        game: RI
+      } = II;
+      return (0, QI.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, tU.p)(uU),
+        src: (0, WI.p)(RI),
         alt: ""
       })
     }
   },
-  6522: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU
+  6555: (II, RI, sI) => {
+    sI.d(RI, {
+      b: () => gI
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(1548);
+    var WI = sI(73),
+      QI = sI(1368),
+      TI = sI.n(QI),
+      eI = sI(1575);
 
-    function nU(UU) {
+    function gI(II) {
       let {
-        columns: uU,
-        rows: FU,
-        getRowKey: aU,
-        renderRow: nU,
-        className: NU
-      } = UU;
-      return (0, pU.jsxs)("table", {
-        className: gU()("Table", NU),
-        children: [(0, pU.jsx)("thead", {
-          children: (0, pU.jsx)("tr", {
-            children: uU.map((UU => (0, pU.jsx)("th", {
-              children: UU.header
-            }, UU.key)))
+        columns: RI,
+        rows: sI,
+        getRowKey: QI,
+        renderRow: gI,
+        className: MI
+      } = II;
+      return (0, eI.jsxs)("table", {
+        className: TI()("Table", MI),
+        children: [(0, eI.jsx)("thead", {
+          children: (0, eI.jsx)("tr", {
+            children: RI.map((II => (0, eI.jsx)("th", {
+              children: II.header
+            }, II.key)))
           })
-        }), (0, pU.jsx)("tbody", {
-          children: FU.map(((UU, uU) => (0, pU.jsx)(tU.Fragment, {
-            children: nU(UU, uU)
-          }, aU(UU))))
+        }), (0, eI.jsx)("tbody", {
+          children: sI.map(((II, RI) => (0, eI.jsx)(WI.Fragment, {
+            children: gI(II, RI)
+          }, QI(II))))
         })]
       })
     }
   },
-  6510: () => {}
+  6537: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const II in modules) Object.freeze(modules[II]);
