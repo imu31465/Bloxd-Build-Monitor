@@ -1,18 +1,18 @@
 export const id = 19;
 export const ids = [19];
 export const modules = {
-  42528: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      default: () => qU
+  42916: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      default: () => tU
     });
-    const qU = function(UU, oU, yU) {
-      let qU;
+    const tU = function(UU, uU, FU) {
+      let tU;
       return {
         onCreate: UU => {
-          qU = UU
+          tU = UU
         },
-        onPlayerAltAction: (UU, oU, yU, RU, DU, VU) => {
-          VU && "Mesh" === qU.getEntityType(VU) && qU.openShop(UU, !0)
+        onPlayerAltAction: (UU, uU, FU, aU, gU, pU) => {
+          pU && "Mesh" === tU.getEntityType(pU) && tU.openShop(UU, !0)
         }
       }
     }

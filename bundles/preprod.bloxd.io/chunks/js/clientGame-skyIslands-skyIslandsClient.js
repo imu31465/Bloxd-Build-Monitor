@@ -1,20 +1,20 @@
 export const id = 32;
 export const ids = [32];
 export const modules = {
-  42726: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      default: () => qU
+  43126: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      default: () => tU
     });
-    const qU = function() {
+    const tU = function() {
       let UU;
       return {
-        onCreate: oU => {
-          UU = oU
+        onCreate: uU => {
+          UU = uU
         },
-        onPlayerAltAction: (oU, yU, qU, RU, DU, VU) => {
-          if (!VU || "Mesh" !== UU.getEntityType(VU)) return;
-          const kU = UU.getEntityName(VU);
-          "Perks" === kU ? UU.openShop(oU, !1, "Perks") : "Returning Bonus" === kU && UU.openShop(oU, !1, "Returning Player Bonus")
+        onPlayerAltAction: (uU, FU, tU, aU, gU, pU) => {
+          if (!pU || "Mesh" !== UU.getEntityType(pU)) return;
+          const nU = UU.getEntityName(pU);
+          "Perks" === nU ? UU.openShop(uU, !1, "Perks") : "Returning Bonus" === nU && UU.openShop(uU, !1, "Returning Player Bonus")
         }
       }
     }

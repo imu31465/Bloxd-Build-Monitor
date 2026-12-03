@@ -1,52 +1,187 @@
-.NotificationToast.AchievementNotificationToast {
-  border-left: .25rem solid var(--achievement-colour)
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastIcon .AchievementNotificationToastIcon {
-  font-size: max(1.1rem, 11px)
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementDifficultyPips,
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementUnverifiedBadge {
-  margin-right: .4rem;
-  vertical-align: .1em
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementUnverifiedBadge {
-  font-size: .7em
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementNotificationToastStatusLine:not(:only-child) {
-  overflow-x: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.NotificationToast.AchievementNotificationToast .NotificationToastText {
-  container: achievement-toast-text/inline-size
-}
-
-@container achievement-toast-text (max-width: 14em) {
-  .NotificationToast.AchievementNotificationToast .NotificationToastStatus .AchievementDifficultyPips {
-    display: none
+@media(orientation:portrait) {
+  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft:has(~.GameAchievementsPanel) .GameInformationTopLeftBody:after {
+    min-height: 0
   }
 }
 
-.NotificationToast.AchievementNotificationToast .AchievementNotificationToastTitles {
-  display: flex;
-  gap: .4rem;
+.GameAchievementsPanel {
+  align-self: stretch;
+  flex: 0 1 24rem;
+  margin: 1rem 1rem 3rem 0;
+  min-width: 15rem;
+  position: relative;
+  z-index: 3
+}
+
+@media(orientation:portrait) {
+  .GameAchievementsPanel {
+    flex-basis: 100%;
+    margin: 0 0 1rem
+  }
+}
+
+.GameAchievementsPanel.InEventPanel {
+  flex: none;
+  margin: 0;
   min-width: 0
 }
 
-.NotificationToast.AchievementNotificationToast .AchievementNotificationToastTitles .AchievementNotificationToastTitlesNamed {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis
+.GameAchievementsPanel.InEventPanel .GameAchievementsPanelCard {
+  box-shadow: none;
+  position: relative
 }
 
-.NotificationToast.AchievementNotificationToast .AchievementNotificationToastTitles .AchievementNotificationToastTitlesMore {
-  color: #f2f2f2;
-  flex-shrink: 0
+.GameAchievementsPanel.InEventPanel .GameAchievementsPanelCard:after {
+  content: none
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard {
+  background-color: #303a59;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  left: 0;
+  padding: .9rem 1rem;
+  position: absolute;
+  right: 0;
+  text-align: left;
+  top: 0
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard:after {
+  content: "";
+  height: calc(var(--home-page-ad-clearance, 0px) + 3rem);
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 100%;
+  width: 1px
+}
+
+@media(orientation:portrait) {
+  .GameAchievementsPanel .GameAchievementsPanelCard {
+    position: relative
+  }
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelHeader {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelHeader .GameAchievementsPanelTitle {
+  align-items: center;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  gap: .5rem;
+  margin: 0
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelHeader .GameAchievementsPanelTitle .svg-inline--fa {
+  color: #ffb914
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelHeader .AchievementProgress {
+  flex: 1 1 auto
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelHeader .GameAchievementsPanelCount {
+  color: #cfcfcf;
+  font-size: .9rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow {
+  gap: .6rem;
+  padding: .45rem .6rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowIcon {
+  font-size: 1.1rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody {
+  gap: .15rem;
+  overflow-wrap: break-word
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowHeading {
+  flex-wrap: wrap;
+  gap: .1rem .5rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementRowTitle {
+  flex-basis: 100%;
+  font-size: .95rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementRowXp {
+  font-size: .75rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowDescription,
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowHeading .AchievementDifficultyPips {
+  font-size: .8rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelList .AchievementRow .AchievementRowBody .AchievementRowMeta {
+  font-size: .75rem
+}
+
+.GameAchievementsPanel .GameAchievementsPanelCard .GameAchievementsPanelMore {
+  align-self: center
+}
+
+.AchievementProgress {
+  align-items: center;
+  display: flex;
+  gap: .6em;
+  min-width: 0
+}
+
+.AchievementProgress .AchievementProgressBar {
+  background-color: #1a1f2e;
+  flex: 1 1 auto;
+  height: .35em;
+  max-width: 12em
+}
+
+.AchievementProgress .AchievementProgressBar .AchievementProgressBarFill {
+  background-color: #cfcfcf;
+  height: 100%
+}
+
+.AchievementProgress .AchievementProgressLabel {
+  font-feature-settings: "tnum";
+  color: #cfcfcf;
+  flex-shrink: 0;
+  font-size: .9em;
+  font-variant-numeric: tabular-nums
+}
+
+.AchievementProgress.Compact {
+  gap: .4em
+}
+
+.AchievementProgress.Compact .AchievementProgressBar {
+  background-color: #1a1f2e;
+  height: .3em;
+  max-width: none
+}
+
+.AchievementProgress.Compact .AchievementProgressLabel {
+  font-size: .85em
 }
 
 .AchievementRow {
@@ -159,74 +294,6 @@
   }
 }
 
-.AchievementUnverifiedBadge {
-  border: 1px dashed #cfcfcf;
-  color: #cfcfcf;
-  flex-shrink: 0;
-  font-size: .8rem;
-  letter-spacing: .04em;
-  padding: .05rem .45rem;
-  text-transform: uppercase;
-  white-space: nowrap
-}
-
-.AchievementCreatorGamesSection {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem
-}
-
-.AchievementCreatorGamesSection .AchievementCreatorGamesSectionTitle {
-  font-size: 1.3rem;
-  font-weight: 800;
-  margin: 0
-}
-
-.AchievementCreatorGames {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem
-}
-
-.AchievementCreatorGames .AchievementCreatorGamesNotice {
-  color: #f2f2f2;
-  font-size: 1rem;
-  margin: 0
-}
-
-.AchievementCreatorGames .AchievementCreatorGame {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading {
-  align-items: center;
-  display: flex;
-  gap: .6rem;
-  min-width: 0
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading .AchievementCreatorGameName {
-  font-size: 1.2rem;
-  font-weight: 800;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.AchievementCreatorGames .AchievementCreatorGame .AchievementCreatorGameHeading .AchievementCreatorGameCount {
-  color: #cfcfcf;
-  flex-shrink: 0;
-  font-size: .95rem;
-  margin-left: auto
-}
-
-.AchievementCreatorGames .AchievementCreatorGame.Current .AchievementCreatorGameName {
-  color: #85baff
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -331,13 +398,12 @@
   --achievement-tile-light: #5698f1;
   --achievement-tile-dark: #2671d7;
   background-color: var(--achievement-tile-dark);
-  border: max(1px, .055em) solid #0f0f0f;
   box-sizing: border-box;
   display: inline-flex;
   flex-shrink: 0;
-  height: calc(2.5em + 2px);
+  height: 2.5em;
   position: relative;
-  width: calc(2.5em + 2px)
+  width: 2.5em
 }
 
 .AchievementIcon .AchievementIconFace {
@@ -355,6 +421,11 @@
   display: block;
   height: auto;
   width: 70%
+}
+
+.AchievementIcon .AchievementIconVector {
+  overflow: visible;
+  width: 75%
 }
 
 .AchievementIcon .AchievementIconPixels {
@@ -401,22 +472,13 @@
   width: 2em
 }
 
-.AchievementIcon.AchievementIconLocked,
-.AchievementIcon.AchievementIconSilhouette {
+.AchievementIcon.AchievementIconLocked {
   --achievement-tile: #6b6f78;
   --achievement-tile-light: #878a92;
   --achievement-tile-dark: #5d5d5d
 }
 
-.AchievementIcon.AchievementIconLocked .AchievementIconArt {
-  filter: grayscale(1)
-}
-
-.AchievementIcon.AchievementIconLocked .AchievementIconArt:not(.AchievementIconPixels) {
-  filter: grayscale(1) brightness(1.3)
-}
-
-.AchievementIcon.AchievementIconSilhouette .AchievementIconArt {
+.AchievementIcon.AchievementIconLocked .AchievementIconPixels {
   filter: brightness(0);
   opacity: .55
 }
@@ -449,47 +511,6 @@
   --achievement-tile: #a65be8;
   --achievement-tile-light: #b77aec;
   --achievement-tile-dark: #9246d4
-}
-
-.AchievementProgress {
-  align-items: center;
-  display: flex;
-  gap: .6em;
-  min-width: 0
-}
-
-.AchievementProgress .AchievementProgressBar {
-  background-color: #1a1f2e;
-  flex: 1 1 auto;
-  height: .35em;
-  max-width: 12em
-}
-
-.AchievementProgress .AchievementProgressBar .AchievementProgressBarFill {
-  background-color: #cfcfcf;
-  height: 100%
-}
-
-.AchievementProgress .AchievementProgressLabel {
-  font-feature-settings: "tnum";
-  color: #cfcfcf;
-  flex-shrink: 0;
-  font-size: .9em;
-  font-variant-numeric: tabular-nums
-}
-
-.AchievementProgress.Compact {
-  gap: .4em
-}
-
-.AchievementProgress.Compact .AchievementProgressBar {
-  background-color: #1a1f2e;
-  height: .3em;
-  max-width: none
-}
-
-.AchievementProgress.Compact .AchievementProgressLabel {
-  font-size: .85em
 }
 
 .AchievementDifficulty-easy {
@@ -532,4 +553,37 @@
 
 .AchievementDifficultyPips .AchievementDifficultyPip.Filled {
   background-color: var(--achievement-colour)
+}
+
+.AchievementRarity-common {
+  --achievement-rarity-colour: #cfcfcf
+}
+
+.AchievementRarity-uncommon {
+  --achievement-rarity-colour: #36e785
+}
+
+.AchievementRarity-rare {
+  --achievement-rarity-colour: #85baff
+}
+
+.AchievementRarity-epic {
+  --achievement-rarity-colour: #d49cf9
+}
+
+.AchievementRarity-legendary {
+  --achievement-rarity-colour: #ff922b
+}
+
+.AchievementRarityLabel {
+  align-items: center;
+  color: var(--achievement-rarity-colour);
+  display: inline-flex;
+  gap: .35em;
+  white-space: nowrap
+}
+
+.AchievementProgressNote {
+  color: #cfcfcf;
+  font-size: .9rem
 }

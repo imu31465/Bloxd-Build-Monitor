@@ -1,345 +1,307 @@
 export const id = 161;
-export const ids = [161, 162];
+export const ids = [161];
 export const modules = {
-  43874: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => TU,
-      installListedShaderPack: () => nU
+  8308: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => yU,
+      g: () => cU,
+      j: () => PU,
+      m: () => GU
     });
-    var qU = yU(8060),
-      RU = yU(4466),
-      DU = yU(1449),
-      VU = yU(8114),
-      kU = yU(4459),
-      MU = yU(8150),
-      ZU = yU(8146);
-    async function nU(UU) {
-      const oU = await (0, VU.loadPageShaderPackCompiler)();
-      if (null === oU) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const yU = await TU(UU, oU);
-      return "failed" === yU.kind ? yU : await (0, MU.saveShaderPack)(yU.stored, oU) ? ((0, MU.markShaderPackChangePending)(), yU) : {
-        kind: "failed",
-        reason: "save"
-      }
-    }
-    async function TU(UU, oU) {
-      const yU = await async function(UU) {
-        let {
-          packId: oU,
-          sourceHash: yU
-        } = UU;
-        try {
-          const UU = await fetch(`${DU.clientSideServerUrls.s3Url}/${(0,qU.P)(oU,yU)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!UU.ok) return console.error(`Failed to download shader pack ${oU} (${UU.status})`), null;
-          const RU = await UU.json();
-          return "object" !== typeof RU || null === RU ? (console.error(`Shader pack ${oU}'s source isn't an object`), null) : RU
-        } catch (RU) {
-          return console.error(`Failed to download shader pack ${oU}`, RU), null
-        }
-      }(UU);
-      if (null === yU) return {
-        kind: "failed",
-        reason: "download"
-      };
-      const {
-        apiVersion: VU,
-        keepCircleShadows: nU
-      } = yU;
-      if (!(0, kU.k)(VU)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const TU = (0, RU.w)(yU.files);
-      if ("string" === typeof TU) return console.error(`A listed shader pack breaks the pack rules: ${TU}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const hU = await (0, ZU.e)(oU, TU);
-      if (!1 === (null === hU || void 0 === hU ? void 0 : hU.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const PU = {
-        manifest: (0, qU.l)(UU, {
-          apiVersion: VU,
-          keepCircleShadows: nU
-        }),
-        files: TU
-      };
-      return {
-        kind: "loaded",
-        stored: (0, MU.toStoredShaderPack)(PU, hU, {
-          packId: UU.packId,
-          sourceHash: UU.sourceHash
-        })
-      }
-    }
-  },
-  8150: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      forgetOwnShaderPack: () => eU,
-      forgetShaderPackActiveHint: () => NU,
-      isOtherApiVersion: () => AU,
-      isShaderPackActive: () => JU,
-      isShaderPackChangePending: () => QU,
-      loadOwnShaderPack: () => FU,
-      markShaderPackChangePending: () => YU,
-      pageShaderPackValidationVersion: () => HU,
-      reconcileStoredShaderPackHint: () => xU,
-      removeShaderPack: () => OU,
-      replaceShaderPack: () => sU,
-      restoreOwnShaderPack: () => KU,
-      saveShaderPack: () => CU,
-      saveShaderPackIfNone: () => lU,
-      shaderPackNeedsCheck: () => bU,
-      storedPackOutcome: () => GU,
-      storedShaderPackFiles: () => PU,
-      switchShaderPack: () => wU,
-      toStoredShaderPack: () => hU
-    });
-    var qU = yU(4466),
-      RU = yU(4459),
-      DU = yU(38),
-      VU = yU(880),
-      kU = yU(4477),
-      MU = yU(4486);
-    const ZU = "shaderPackChangePending",
-      nU = "shaderPackOwn";
-    let TU = null;
+    var tU = FU(8310);
+    const aU = 8,
+      gU = 3,
+      pU = 1,
+      nU = 2,
+      NU = 4,
+      dU = 8,
+      AU = 16,
+      oU = 32,
+      WU = 64,
+      KU = 128,
+      xU = 256,
+      LU = 512,
+      eU = 1024,
+      bU = 2048,
+      qU = 16384,
+      CU = 32768,
+      vU = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", tU.j, tU.i];
 
-    function hU(UU, oU, yU) {
+    function iU(UU) {
+      if (!UU) return 0;
+      const uU = vU.indexOf(UU);
+      if (uU <= 0) throw new Error(`"${UU}" is not a shader pack hook function`);
+      return uU
+    }
+
+    function sU(UU) {
+      if (0 === UU) return null;
+      const uU = vU[UU];
+      if (void 0 === uU) throw new Error(`${UU} is not a shader pack hook function id`);
+      return uU
+    }
+
+    function GU(UU) {
+      const uU = tU.e.length;
       return {
-        manifest: UU.manifest,
-        files: (0, qU.A)(UU.files),
-        validation: oU,
-        ...yU && {
-          listing: yU
-        }
+        strict: UU >= uU,
+        program: tU.e[UU % uU]
       }
     }
 
     function PU(UU) {
-      return Object.keys(UU.files).map((oU => ({
-        path: oU,
-        source: UU.files[oU]
-      })))
-    }
-    let pU = Promise.resolve();
-
-    function mU(UU) {
-      const oU = pU.then(UU);
-      return pU = oU.catch((() => {})), oU
+      return Number(UU.strict) * tU.e.length + tU.e.indexOf(UU.program)
     }
 
-    function CU(UU, oU) {
-      return mU((async () => {
-        const yU = await rU(UU, oU);
-        return yU && void 0 === UU.preset && await DU.h.removeItem(nU), yU
-      }))
+    function hU(UU) {
+      return "" === UU ? [] : UU.split(" ")
     }
 
-    function wU(UU, oU) {
-      return mU((async () => {
-        const yU = await (0, kU.c)(!0);
-        return !(null !== yU && void 0 === yU.preset && !await DU.h.setItem(nU, yU)) && (null === UU ? (await aU(), !0) : rU(UU, oU))
-      }))
+    function EU(UU) {
+      if (null === UU) return 0;
+      if (UU === tU.j) return xU;
+      if (UU === tU.i) return LU;
+      throw new Error(`"${UU}" is not what bloxdSky calls`)
     }
 
-    function KU(UU) {
-      return mU((async () => {
-        var oU;
-        const yU = null !== (oU = await DU.h.getItem(nU)) && void 0 !== oU ? oU : null;
-        return null !== yU && await rU(yU, UU) ? (await DU.h.removeItem(nU), yU) : null
-      }))
-    }
-    async function FU() {
-      var UU;
-      return null !== (UU = await DU.h.getItem(nU)) && void 0 !== UU ? UU : null
-    }
-
-    function eU() {
-      return mU((async () => {
-        await DU.h.removeItem(nU)
-      }))
-    }
-
-    function lU(UU, oU) {
-      return mU((async () => null === await (0, kU.c)(!0) && rU(UU, oU)))
-    }
-
-    function sU(UU, oU, yU) {
-      return mU((async () => JSON.stringify(await (0, kU.c)()) === JSON.stringify(UU) && (null === oU ? (await aU(), !0) : rU(oU, yU))))
-    }
-    async function rU(UU, oU) {
-      const yU = await DU.h.setItem(kU.b, UU);
-      return yU && zU(UU, oU), yU
-    }
-    async function aU() {
-      await DU.h.removeItem(kU.b), DU.k.removeItem(VU.e)
-    }
-
-    function OU() {
-      return mU(aU)
-    }
-
-    function JU(UU, oU) {
-      return "active" === GU(UU, oU).kind
-    }
-
-    function GU(UU, oU) {
-      var yU;
-      if (null === UU) return {
-        kind: "none",
-        reason: "nothingStored"
+    function yU(UU) {
+      const uU = {
+        variantFlags: new Uint16Array(aU),
+        hooks: new Uint8Array(aU * gU),
+        moduleCodes: Array(aU).fill(""),
+        reads: Array(2 * aU).fill("")
       };
-      if (AU(UU)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === oU) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const qU = bU(UU, oU);
-      return !qU && UU.validation.ok ? {
-        kind: "active"
-      } : void 0 !== UU.preset ? {
-        kind: "none",
-        reason: "presetOff"
-      } : {
-        kind: "blocked",
-        messageKey: qU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+      for (const FU of UU) {
+        const UU = PU(FU.key),
+          tU = (UU, uU) => null === FU.hooks.surface || FU.reads.fragment.includes(UU) ? 0 : uU;
+        uU.variantFlags[UU] = (FU.sceneDepth ? pU : 0) | (FU.movesVertices ? nU : 0) | (FU.sunShadow ? NU : 0) | (FU.airShadow ? dU : 0) | (FU.discards ? AU : 0) | tU("localPosition", oU) | tU("enchantSpeed", WU) | tU("enchantTier", KU) | EU(FU.sky) | (FU.noise ? eU : 0) | (FU.stars ? bU : 0) | (FU.texel ? qU : 0) | (FU.skyCells ? CU : 0), uU.hooks[UU * gU] = iU(FU.hooks.vertex), uU.hooks[UU * gU + 1] = iU(FU.hooks.surface), uU.hooks[UU * gU + 2] = iU(FU.hooks.light), uU.moduleCodes[UU] = FU.moduleCode, uU.reads[2 * UU] = FU.reads.vertex.join(" "), uU.reads[2 * UU + 1] = FU.reads.fragment.join(" ")
       }
+      return uU
     }
 
-    function YU() {
-      DU.n.setItem(ZU, performance.timeOrigin)
-    }
-
-    function QU() {
-      return DU.n.getItem(ZU) === performance.timeOrigin
-    }
-
-    function AU(UU) {
-      return !(0, RU.k)(UU.manifest.apiVersion)
-    }
-
-    function HU(UU) {
-      return TU ??= UU.pE((0, MU.shaderPackTextures)()), TU
-    }
-
-    function bU(UU, oU) {
-      var yU;
-      return (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.headerVersion) !== HU(oU)
-    }
-
-    function xU(UU) {
-      return mU((async () => {
-        zU(await (0, kU.c)(!0), UU)
+    function cU(UU) {
+      const {
+        hooks: uU,
+        moduleCodes: FU,
+        reads: aU
+      } = UU;
+      return Array.from(UU.variantFlags, ((UU, oU) => {
+        const WU = oU * gU;
+        return {
+          key: GU(oU),
+          hooks: {
+            vertex: sU(uU[WU]),
+            surface: sU(uU[WU + 1]),
+            light: sU(uU[WU + 2])
+          },
+          moduleCode: FU[oU],
+          sceneDepth: 0 !== (UU & pU),
+          sunShadow: 0 !== (UU & NU),
+          airShadow: 0 !== (UU & dU),
+          movesVertices: 0 !== (UU & nU),
+          discards: 0 !== (UU & AU),
+          sky: 0 !== (UU & xU) ? tU.j : 0 !== (UU & LU) ? tU.i : null,
+          noise: 0 !== (UU & eU),
+          stars: 0 !== (UU & bU),
+          texel: 0 !== (UU & qU),
+          skyCells: 0 !== (UU & CU),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(FU[oU]),
+          reads: {
+            vertex: hU(aU[2 * oU]),
+            fragment: hU(aU[2 * oU + 1])
+          }
+        }
       }))
-    }
-
-    function NU() {
-      return mU((async () => {
-        DU.k.removeItem(VU.e)
-      }))
-    }
-
-    function zU(UU, oU) {
-      JU(UU, oU) ? DU.k.setItem(VU.e, !0) : DU.k.removeItem(VU.e)
     }
   },
-  8146: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => MU,
-      e: () => kU
+  39408: (UU, uU, FU) => {
+    FU.d(uU, {
+      B: () => dU,
+      D: () => nU,
+      F: () => NU,
+      H: () => pU,
+      L: () => CU,
+      P: () => eU,
+      T: () => bU,
+      U: () => qU,
+      d: () => aU,
+      f: () => tU,
+      i: () => LU,
+      l: () => KU,
+      o: () => vU,
+      r: () => AU,
+      v: () => oU,
+      z: () => gU
     });
-    var qU = yU(8150),
-      RU = yU(4486),
-      DU = yU(128);
-    const VU = 100;
-    async function kU(UU, oU) {
-      var yU;
-      let qU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (yU = navigator.gpu) && void 0 !== yU ? yU : null;
-      const VU = UU.TE(oU, (0, RU.shaderPackTextures)());
-      if (VU.errors.length > 0) return ZU(UU, VU.errors, VU.offInStrict);
-      const kU = await async function(UU) {
-        if (!UU) return null;
-        try {
-          const oU = await (0, DU.K)(UU);
-          return oU ? await oU.requestDevice() : null
-        } catch (oU) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", oU), null
-        }
-      }(qU);
-      if (!kU) return null;
-      let MU = !1;
-      kU.lost.then((() => {
-        MU = !0
-      }));
-      try {
-        const oU = await Promise.all(VU.validationModules.map((oU => async function(UU, oU, yU) {
-          oU.pushErrorScope("validation");
-          const qU = oU.createShaderModule({
-              code: yU.code
-            }),
-            RU = oU.popErrorScope(),
-            {
-              messages: DU
-            } = await qU.getCompilationInfo(),
-            VU = DU.filter((UU => "error" === UU.type)).map((oU => UU.mapValidationMessage(yU, oU))),
-            kU = await RU;
-          kU && 0 === VU.length && VU.push({
-            file: null,
-            line: 0,
-            message: kU.message,
-            variants: [yU.key]
-          });
-          return VU
-        }(UU, kU, oU))));
-        return MU ? null : ZU(UU, UU.sE(oU.flat()), VU.offInStrict)
-      } catch (nU) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", nU), null
-      } finally {
-        kU.destroy()
-      }
-    }
-    async function MU(UU, oU) {
-      var yU;
-      if (!(0, qU.shaderPackNeedsCheck)(UU, oU) || (0, qU.isOtherApiVersion)(UU)) return UU;
-      const RU = await kU(oU, (0, qU.storedShaderPackFiles)(UU));
-      if (!RU) return UU;
-      const DU = !1 === (null === (yU = UU.validation) || void 0 === yU ? void 0 : yU.ok) && !UU.validation.fromRecheck,
-        VU = {
-          ...UU,
-          validation: DU ? RU : {
-            ...RU,
-            fromRecheck: !0
-          }
-        };
-      return await (0, qU.replaceShaderPack)(UU, VU, oU) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), VU
+    const tU = 3,
+      aU = 0,
+      gU = 1,
+      pU = 2,
+      nU = {
+        uniform: 3,
+        NK: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      NU = 10,
+      dU = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      AU = {
+        texture: 14,
+        sampler: 15
+      },
+      oU = 256,
+      WU = "BloxdPackInputs",
+      KU = "bloxdPackInputs",
+      xU = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      LU = 80;
+
+    function eU() {
+      const UU = xU.map((UU => {
+          let {
+            name: uU,
+            type: FU
+          } = UU;
+          return `    ${uU}: ${FU},\n`
+        })).join(""),
+        uU = `@group(${tU})`,
+        FU = AU;
+      return `struct ${WU} {\n${UU}}\n${uU} @binding(${aU}) var<uniform> ${KU}: ${WU};\n${uU} @binding(${FU.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${uU} @binding(${FU.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function ZU(UU, oU, yU) {
-      return {
-        headerVersion: (0, qU.pageShaderPackValidationVersion)(UU),
-        ok: 0 === oU.length,
-        errors: oU.slice(0, VU),
-        moreErrors: Math.max(0, oU.length - VU),
-        offInStrict: yU
+    function bU() {
+      const UU = new Uint8Array(oU * oU * 4);
+      for (let uU = 0; uU < UU.length; uU++) {
+        let FU = uU ^ uU >>> 16;
+        FU = Math.imul(FU, 2146121005), FU ^= FU >>> 15, FU = Math.imul(FU, 2221713035), UU[uU] = (FU ^ FU >>> 16) >>> 24
       }
+      return UU
     }
+
+    function qU(UU, uU) {
+      const FU = new DataView(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, LU),
+        [tU, aU, gU, pU, nU, NU] = xU;
+      FU.setFloat32(tU.offset, uU.seconds, !0), FU.setUint32(aU.offset, uU.lit ? 1 : 0, !0);
+      for (let dU = 0; dU < 3; dU++) FU.setInt32(gU.offset + 4 * dU, uU.renderOffset[dU], !0), FU.setFloat32(pU.offset + 4 * dU, uU.sunDirection[dU], !0), FU.setFloat32(nU.offset + 4 * dU, uU.eyePosition[dU], !0), FU.setFloat32(NU.offset + 4 * dU, uU.shadowDirection[dU], !0)
+    }
+
+    function CU(UU) {
+      const uU = new Uint32Array(Math.max(1, UU.length));
+      return UU.forEach(((UU, FU) => {
+        let {
+          id: tU,
+          rotation: aU
+        } = UU;
+        uU[FU] = 65535 & tU | (3 & aU) << 16
+      })), uU
+    }
+    const vU = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  8310: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => tU,
+      f: () => gU,
+      i: () => pU,
+      j: () => aU,
+      n: () => dU,
+      q: () => AU,
+      t: () => nU,
+      w: () => NU
+    });
+    const tU = ["terrain", "liquid", "model", "sky"],
+      aU = "bloxdSkyLight",
+      gU = "bloxdSky",
+      pU = "bloxdDefaultSkyLight";
+
+    function nU() {
+      const UU = [];
+      for (const uU of [!1, !0])
+        for (const FU of tU) UU.push({
+          strict: uU,
+          program: FU
+        });
+      return UU
+    }
+
+    function NU(UU) {
+      return `${UU.strict?"strict":"allow"}.${UU.program}`
+    }
+
+    function dU(UU) {
+      return !UU.hooks.vertex && !UU.hooks.surface && !UU.hooks.light
+    }
+
+    function AU(UU, uU) {
+      return "off" !== uU && (null === UU || UU.some((UU => UU.key.strict === ("strict" === uU) && !dU(UU))))
+    }
+  },
+  56174: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      SHADER_PACK_INPUTS_BINDING: () => gU.d,
+      SHADER_PACK_INPUTS_GROUP: () => gU.f,
+      SHADER_PACK_INPUTS_SIZE: () => gU.i,
+      SHADER_PACK_INPUTS_VAR: () => gU.l,
+      SHADER_PACK_MODES: () => gU.o,
+      SHADER_PACK_NOISE_BINDINGS: () => gU.r,
+      SHADER_PACK_NOISE_SIZE: () => gU.v,
+      SHADER_PACK_PROGRAMS: () => tU.e,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => gU.z,
+      SHADER_PACK_SKY_BINDINGS: () => gU.B,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => gU.D,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => gU.F,
+      SHADER_PACK_TEXTURES_BINDING: () => gU.H,
+      SKY_ACCESSOR: () => tU.f,
+      SKY_DEFAULT_ACCESSOR: () => tU.i,
+      SKY_HOOK: () => tU.j,
+      encodeTextureLayers: () => gU.L,
+      flattenVariants: () => aU.e,
+      isVariantOff: () => tU.n,
+      packRunsIn: () => tU.q,
+      shaderPackInputsWgsl: () => gU.P,
+      shaderPackNoiseTexels: () => gU.T,
+      shaderPackVariantKeys: () => tU.t,
+      variantKeyId: () => tU.w,
+      writeShaderPackInputs: () => gU.U
+    });
+    var tU = FU(8310),
+      aU = FU(8308),
+      gU = FU(39408)
   }
 };
 Object.freeze(modules);

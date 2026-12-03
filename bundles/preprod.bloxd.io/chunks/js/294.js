@@ -1,283 +1,393 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  66781: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      DEVTOOLS_SHADERS: () => DU,
-      registerDevtoolsShader: () => VU
+  40470: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU,
+      g: () => pU,
+      k: () => aU
     });
-    var qU = yU(43243),
-      RU = yU(40100);
-    const DU = {
-      devtoolsNormal: function(UU) {
-        return {
-          vertex: `\n\t\t\t${(0,RU.f)(UU,"position","vec3")}\n\t\t\t${(0,RU.f)(UU,"normal","vec3")}\n\t\t\t${(0,RU.Gb)(UU,"worldViewProjection","mat4")}\n\t\t\t${(0,RU.Gb)(UU,"world","mat4")}\n\t\t\t${(0,RU.Kb)(UU,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,RU.Mb)(UU,`\n\t\t\t\t${(0,RU.m)(UU)} = ${(0,RU.Hb)(UU,"worldViewProjection")} * ${(0,RU.p)(UU,"vec4",(0,RU.Ob)(UU,"position"),"1.0")};\n\t\t\t\t${(0,RU.Rb)(UU,"vNormal")} = normalize((${(0,RU.Hb)(UU,"world")} * ${(0,RU.p)(UU,"vec4",(0,RU.Ob)(UU,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,RU.Kb)(UU,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,RU.R)(UU,`\n\t\t\t\t\n\t\t\t\t${(0,RU.F)(UU,"vec3","normalColor",`abs(${(0,RU.V)(UU,"vNormal")})`)}\n\t\t\t\t${(0,RU.N)(UU)} = ${(0,RU.p)(UU,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
-        }
-      },
-      devtoolsWhite: function(UU) {
-        return {
-          vertex: `\n\t\t\t${(0,RU.f)(UU,"position","vec3")}\n\t\t\t${(0,RU.Gb)(UU,"worldViewProjection","mat4")}\n\n\t\t\t${(0,RU.Mb)(UU,`\n\t\t\t\t${(0,RU.m)(UU)} = ${(0,RU.Hb)(UU,"worldViewProjection")} * ${(0,RU.p)(UU,"vec4",(0,RU.Ob)(UU,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,RU.R)(UU,`\n\t\t\t\t${(0,RU.N)(UU)} = ${(0,RU.p)(UU,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
-        }
-      },
-      devtoolsDepth: function(UU) {
-        return {
-          vertex: `\n\t\t\t${(0,RU.f)(UU,"position","vec3")}\n\t\t\t${(0,RU.Gb)(UU,"worldViewProjection","mat4")}\n\t\t\t${(0,RU.Gb)(UU,"world","mat4")}\n\t\t\t${(0,RU.Gb)(UU,"cameraPosition","vec3")}\n\t\t\t${(0,RU.Kb)(UU,"vDepth","float","mediump")}\n\n\t\t\t${(0,RU.Mb)(UU,`\n\t\t\t\t${(0,RU.m)(UU)} = ${(0,RU.Hb)(UU,"worldViewProjection")} * ${(0,RU.p)(UU,"vec4",(0,RU.Ob)(UU,"position"),"1.0")};\n\t\t\t\t${(0,RU.F)(UU,"vec3","worldPosition",`(${(0,RU.Hb)(UU,"world")} * ${(0,RU.p)(UU,"vec4",(0,RU.Ob)(UU,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,RU.Rb)(UU,"vDepth")} = distance(worldPosition, ${(0,RU.Hb)(UU,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,RU.Kb)(UU,"vDepth","float","mediump")}\n\t\t\t${(0,RU.Gb)(UU,"maxDepth","float")}\n\t\t\t${(0,RU.Gb)(UU,"minDepth","float")}\n\n\t\t\t${(0,RU.R)(UU,`\n\t\t\t\t\n\t\t\t\t${(0,RU.F)(UU,"float","normalizedDepth",`clamp((${(0,RU.V)(UU,"vDepth")} - ${(0,RU.Hb)(UU,"minDepth")}) / (${(0,RU.Hb)(UU,"maxDepth")} - ${(0,RU.Hb)(UU,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,RU.F)(UU,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,RU.N)(UU)} = ${(0,RU.p)(UU,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
+    const tU = 1024,
+      aU = 16,
+      gU = 36e4;
+    class pU {
+      constructor(UU) {
+        this.boneCount = UU, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scale = new Float64Array(3 * UU).fill(1), this.touched = new Uint8Array(UU)
+      }
+      clampToLimits() {
+        for (let UU = 0; UU < this.boneCount; UU++)
+          if (0 !== this.touched[UU])
+            for (let uU = 3 * UU; uU < 3 * UU + 3; uU++) {
+              const UU = this.rotation[uU],
+                FU = this.position[uU],
+                pU = this.scale[uU];
+              UU >= -36e4 && UU <= gU || (this.rotation[uU] = NU(UU, gU)), FU >= -1024 && FU <= tU || (this.position[uU] = NU(FU, tU)), pU >= -aU && pU <= aU || (this.scale[uU] = NU(pU, aU, 1))
+            }
+      }
+      reset() {
+        for (let UU = 0; UU < this.boneCount; UU++)
+          if (0 !== this.touched[UU]) {
+            this.touched[UU] = 0;
+            for (let uU = 3 * UU; uU < 3 * UU + 3; uU++) this.rotation[uU] = 0, this.position[uU] = 0, this.scale[uU] = 1
+          }
+      }
+    }
+    class nU {
+      constructor(UU) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * UU), this.position = new Float64Array(3 * UU), this.scaleDelta = new Float64Array(3 * UU), this.boneWeight = new Float64Array(UU), this.touched = new Uint8Array(UU), this.overrides = new Uint8Array(UU), this.touchedBones = new Int32Array(UU)
+      }
+      touch(UU, uU, FU) {
+        0 === this.touched[UU] && (this.touched[UU] = 1, this.touchedBones[this.touchedCount++] = UU), this.boneWeight[UU] += uU, FU && (this.overrides[UU] = 1)
+      }
+      applyTo(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let aU = 0; aU < this.touchedCount; aU++) {
+          const gU = this.touchedBones[aU],
+            pU = this.boneWeight[gU];
+          if (FU || 1 === this.overrides[gU]) {
+            const FU = uU * Math.min(1, pU);
+            for (let uU = 3 * gU; uU < 3 * gU + 3; uU++) UU.rotation[uU] += (this.rotation[uU] / pU - UU.rotation[uU]) * FU, UU.position[uU] += (this.position[uU] / pU - UU.position[uU]) * FU, UU.scale[uU] += (1 + this.scaleDelta[uU] / pU - UU.scale[uU]) * FU
+          } else {
+            const FU = tU && pU > 1 ? uU / pU : uU;
+            for (let uU = 3 * gU; uU < 3 * gU + 3; uU++) UU.rotation[uU] += this.rotation[uU] * FU, UU.position[uU] += this.position[uU] * FU, UU.scale[uU] *= 1 + this.scaleDelta[uU] * FU
+          }
+          UU.touched[gU] = 1
         }
       }
-    };
+      clear() {
+        for (let UU = 0; UU < this.touchedCount; UU++) {
+          const uU = this.touchedBones[UU];
+          this.touched[uU] = 0, this.overrides[uU] = 0, this.boneWeight[uU] = 0;
+          for (let UU = 3 * uU; UU < 3 * uU + 3; UU++) this.rotation[UU] = 0, this.position[UU] = 0, this.scaleDelta[UU] = 0
+        }
+        this.touchedCount = 0
+      }
+    }
 
-    function VU(UU, oU) {
-      const {
-        vertex: yU,
-        fragment: RU
-      } = DU[UU](oU), VU = qU.c.GetShadersStore(oU);
-      VU[`${UU}VertexShader`] = yU, VU[`${UU}FragmentShader`] = RU
+    function NU(UU, uU) {
+      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(UU) ? FU : Math.min(uU, Math.max(-uU, UU))
     }
   },
-  40100: (UU, oU, yU) => {
-    yU.d(oU, {
-      C: () => PU,
-      Cb: () => ZU,
-      E: () => TU,
-      F: () => nU,
-      Gb: () => wU,
-      Hb: () => QU,
-      I: () => aU,
-      J: () => HU,
-      K: () => DU,
-      Kb: () => CU,
-      Mb: () => FU,
-      N: () => NU,
-      Ob: () => JU,
-      P: () => xU,
-      R: () => eU,
-      Rb: () => GU,
-      V: () => YU,
-      X: () => AU,
-      Z: () => tU,
-      bb: () => RU,
-      c: () => qU,
-      db: () => bU,
-      eb: () => LU,
-      f: () => mU,
-      hb: () => BU,
-      j: () => OU,
-      jb: () => rU,
-      m: () => KU,
-      mb: () => sU,
-      p: () => MU,
-      qb: () => IU,
-      sb: () => jU,
-      t: () => zU,
-      vb: () => gU,
-      x: () => vU,
-      y: () => hU,
-      yb: () => lU
+  40463: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => NU,
+      g: () => nU
     });
-    const qU = {
-      GLSL: 0,
-      WGSL: 1
+    var tU = FU(40453),
+      aU = FU(384),
+      gU = FU(2358),
+      pU = FU(40470);
+
+    function nU(UU) {
+      if ("QU" in UU) return hU.createAnimationScript(UU);
+      return new AU(UU).createAnimationScript()
+    }
+
+    function NU(UU, uU, FU, aU) {
+      const gU = UU.QU <= 0 ? 1 : uU + FU * Math.max(0, aU) / UU.QU;
+      return UU.rU === tU.h.LoopOnLastFrame ? gU % 1 : UU.rU === tU.h.NoLoop && gU >= 1 ? null : Math.min(1, gU)
+    }
+    class dU {
+      createAnimationScript(UU) {
+        const {
+          QU: uU,
+          loop: FU,
+          IU: tU
+        } = UU;
+        return {
+          QU: Math.round(uU),
+          rU: this.createLoopMode(null !== FU && void 0 !== FU && FU),
+          IU: this.createNodeSkeletonAnimationScript(null !== tU && void 0 !== tU ? tU : null)
+        }
+      }
+      createLoopMode(UU) {
+        switch (UU) {
+          case !1:
+            return tU.h.NoLoop;
+          case !0:
+            return tU.h.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return tU.h.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${UU}`)
+      }
+      createNodeSkeletonAnimationScript(UU) {
+        if (null === UU) return null;
+        const uU = {};
+        for (const FU in UU) {
+          const tU = UU[FU];
+          uU[FU] = this.createNodeAnimationScript(tU)
+        }
+        return uU
+      }
+      createNodeAnimationScript(UU) {
+        const {
+          timeline: uU
+        } = UU, FU = uU.filter((UU => Number.isFinite(UU.timeFraction)));
+        return FU.sort(((UU, uU) => UU.timeFraction - uU.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(FU, "rotation", KU),
+          position: this.createTimelineFromKeyframes(FU, "position", LU),
+          scale: this.createTimelineFromKeyframes(FU, "scale", LU, bU)
+        }
+      }
+      createTimelineFromKeyframes(UU, uU, FU) {
+        let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU;
+        const aU = [];
+        for (const dU of UU) {
+          const UU = dU[uU];
+          if (UU) {
+            const uU = this.createAnimationFrameWithoutPrecomputes(dU.timeFraction, UU, tU);
+            oU(uU) && aU.push(uU)
+          }
+        }
+        const gU = [];
+        for (let dU = 0; dU < aU.length; dU++) {
+          var pU, nU, NU;
+          const UU = aU[dU],
+            uU = null !== (pU = aU[dU - 1]) && void 0 !== pU ? pU : UU,
+            tU = null !== (nU = aU[dU + 1]) && void 0 !== nU ? nU : UU,
+            AU = null !== (NU = aU[dU + 2]) && void 0 !== NU ? NU : tU;
+          gU.push({
+            ...UU,
+            ...FU(uU.post, uU.timeFraction, UU.post, UU.timeFraction, tU.pre, tU.timeFraction, AU.pre, AU.timeFraction)
+          })
+        }
+        return gU
+      }
+      createAnimationFrameWithoutPrecomputes(UU, uU, FU) {
+        let tU, aU, gU = null;
+        var pU;
+        if ("object" === typeof uU && "point" in uU) gU = null !== (pU = uU.MU) && void 0 !== pU ? pU : null, tU = uU.point, aU = uU.point;
+        else if ("object" === typeof uU && "pre" in uU) {
+          var nU;
+          gU = null !== (nU = uU.MU) && void 0 !== nU ? nU : null, tU = uU.pre, aU = uU.post
+        } else tU = uU, aU = uU;
+        return {
+          timeFraction: UU,
+          MU: this.createLerpMode(gU),
+          pre: FU(tU),
+          post: FU(aU)
+        }
+      }
+      createLerpMode(UU) {
+        return null === UU ? tU.e.Linear : dU.LERP_MODE_SCHEMA_MAPPING[UU]
+      }
+    }
+    dU.LERP_MODE_SCHEMA_MAPPING = {
+      linear: tU.e.Linear,
+      "catmull-rom-spline": tU.e.CatmullRomSpline
     };
-
-    function RU(UU) {
-      return UU === qU.WGSL
-    }
-
-    function DU(UU, oU, yU) {
-      return RU(UU) ? yU : oU
-    }
-    const VU = new Map([
-      ["int", "i32"],
-      ["float", "f32"],
-      ["vec2", "vec2f"],
-      ["vec3", "vec3f"],
-      ["vec4", "vec4f"],
-      ["mat2", "mat2x2f"],
-      ["mat3", "mat3x3f"],
-      ["mat4", "mat4x4f"]
-    ]);
-
-    function kU(UU, oU) {
-      if (!RU(UU)) return oU;
-      const yU = VU.get(oU);
-      if (!yU) throw new Error(`No WGSL name for shader type "${oU}"`);
-      return yU
-    }
-
-    function MU(UU, oU) {
-      for (var yU = arguments.length, qU = new Array(yU > 2 ? yU - 2 : 0), RU = 2; RU < yU; RU++) qU[RU - 2] = arguments[RU];
-      return `${kU(UU,oU)}(${qU.join(", ")})`
-    }
-
-    function ZU(UU, oU) {
-      return MU(UU, "int", oU)
-    }
-
-    function nU(UU, oU, yU, qU, DU) {
-      return RU(UU) ? `var ${yU}: ${kU(UU,oU)} = ${qU};` : `${pU(UU,DU)}${oU} ${yU} = ${qU};`
-    }
-
-    function TU(UU, oU, yU) {
-      return RU(UU) ? `var ${yU}: ${kU(UU,oU)};` : `${oU} ${yU};`
-    }
-
-    function hU(UU, oU, yU, qU) {
-      return RU(UU) ? `const ${yU}: ${kU(UU,oU)} = ${qU};` : `const ${oU} ${yU} = ${qU};`
-    }
-
-    function PU(UU, oU, yU, qU, DU) {
-      if (RU(UU)) {
-        return `fn ${yU}(${qU.map((oU=>`${oU.name}: ${kU(UU,oU.type)}`)).join(", ")}) -> ${kU(UU,oU)} {${DU}}`
+    class AU {
+      constructor(UU) {
+        this.animationSchema = UU
       }
-      return `${oU} ${yU}(${qU.map((UU=>`${UU.type} ${UU.name}`)).join(", ")}) {${DU}}`
-    }
-
-    function pU(UU, oU) {
-      return !oU || RU(UU) ? "" : `${oU} `
-    }
-
-    function mU(UU, oU, yU, qU) {
-      return RU(UU) ? `attribute ${oU}: ${kU(UU,yU)};` : `attribute ${pU(UU,qU)}${yU} ${oU};`
-    }
-
-    function CU(UU, oU, yU, qU) {
-      return RU(UU) ? `varying ${oU}: ${kU(UU,yU)};` : `varying ${pU(UU,qU)}${yU} ${oU};`
-    }
-
-    function wU(UU, oU, yU) {
-      return RU(UU) ? `uniform ${oU}: ${kU(UU,yU)};` : `uniform ${yU} ${oU};`
-    }
-
-    function KU(UU) {
-      return RU(UU) ? "vertexOutputs.position" : "gl_Position"
-    }
-
-    function FU(UU, oU) {
-      return RU(UU) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${oU}}` : `void main() {${oU}}`
-    }
-
-    function eU(UU, oU) {
-      return RU(UU) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${oU}}` : `void main() {${oU}}`
-    }
-
-    function lU(UU, oU, yU) {
-      if (RU(UU)) {
-        return [`var ${oU}Sampler: sampler;`, `var ${oU}: ${"2dArray"===yU?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
+      createAnimationScript() {
+        const {
+          animation_length: UU,
+          loop: uU,
+          bones: FU
+        } = this.animationSchema;
+        return {
+          QU: Math.round(1e3 * UU),
+          rU: this.createLoopMode(null !== uU && void 0 !== uU && uU),
+          IU: this.createNodeSkeletonAnimationScript(null !== FU && void 0 !== FU ? FU : null)
+        }
       }
-      return `uniform highp ${"2dArray"===yU?"sampler2DArray":"sampler2D"} ${oU};`
-    }
-
-    function sU(UU, oU, yU) {
-      return RU(UU) ? `textureSample(${oU}, ${oU}Sampler, ${yU})` : `texture2D(${oU}, ${yU})`
-    }
-
-    function rU(UU, oU, yU, qU, DU) {
-      if (RU(UU)) {
-        return `${DU?"textureSampleLevel":"textureSample"}(${oU}, ${oU}Sampler, ${yU}, ${ZU(UU,`round(${qU})`)}${DU?`, ${DU}`:""})`
+      createLoopMode(UU) {
+        switch (UU) {
+          case !1:
+            return tU.h.NoLoop;
+          case !0:
+            return tU.h.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return tU.h.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${UU}`)
       }
-      const VU = MU(UU, "vec3", yU, qU);
-      return DU ? `textureLod(${oU}, ${VU}, ${DU})` : `texture(${oU}, ${VU})`
-    }
-
-    function aU(UU) {
-      return RU(UU) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
-    }
-
-    function OU(UU) {
-      return RU(UU) ? {
-        "!varying vMainUV1: vec2f;": "centroid varying vMainUV1: vec2f;"
-      } : {
-        "!varying vec2 vMainUV1;": "#ifdef WEBGL2\ncentroid varying vec2 vMainUV1;\n#else\nvarying vec2 vMainUV1;\n#endif"
+      createNodeSkeletonAnimationScript(UU) {
+        if (null === UU) return null;
+        const uU = {};
+        for (const FU in UU) {
+          const tU = UU[FU];
+          uU[FU] = this.createNodeAnimationScript(tU)
+        }
+        return uU
+      }
+      createNodeAnimationScript(UU) {
+        const {
+          rotation: uU,
+          position: FU,
+          scale: tU
+        } = UU;
+        return {
+          rotation: this.createAnimationTimeline(null !== uU && void 0 !== uU ? uU : null, CU, KU, !0),
+          position: this.createAnimationTimeline(null !== FU && void 0 !== FU ? FU : null, iU, LU, !1),
+          scale: this.createAnimationTimeline(null !== tU && void 0 !== tU ? tU : null, eU, LU, !1)
+        }
+      }
+      createAnimationTimeline(UU, uU, FU, tU) {
+        if (null === UU) return [];
+        (Array.isArray(UU) || "number" === typeof UU) && (UU = {
+          "0.0": UU
+        });
+        const aU = Object.entries(UU).map((UU => {
+          let [FU, tU] = UU;
+          const aU = Number(FU) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(aU, tU, uU)
+        })).filter(oU);
+        aU.sort(((UU, uU) => UU.timeFraction - uU.timeFraction)), tU && function(UU) {
+          for (let uU = 1; uU < UU.length; uU++) {
+            const FU = UU[uU - 1].post,
+              tU = UU[uU],
+              aU = sU(tU.pre),
+              gU = sU(tU.post),
+              pU = PU(FU, tU.pre);
+            PU(FU, aU) < pU && (UU[uU] = {
+              ...tU,
+              pre: aU,
+              post: gU
+            })
+          }
+        }(aU);
+        const gU = [];
+        for (let dU = 0; dU < aU.length; dU++) {
+          var pU, nU, NU;
+          const UU = aU[dU],
+            uU = null !== (pU = aU[dU - 1]) && void 0 !== pU ? pU : UU,
+            tU = null !== (nU = aU[dU + 1]) && void 0 !== nU ? nU : UU,
+            AU = null !== (NU = aU[dU + 2]) && void 0 !== NU ? NU : tU;
+          gU.push({
+            ...UU,
+            ...FU(uU.post, uU.timeFraction, UU.post, UU.timeFraction, tU.pre, tU.timeFraction, AU.pre, AU.timeFraction)
+          })
+        }
+        return gU
+      }
+      createAnimationFrameWithoutPrecomputes(UU, uU, FU) {
+        let tU, aU, gU = null;
+        if ("object" === typeof uU && "post" in uU) {
+          var pU;
+          gU = null !== (pU = uU.lerp_mode) && void 0 !== pU ? pU : null, aU = FU(uU.post), tU = void 0 !== uU.pre ? FU(uU.pre) : aU
+        } else {
+          const UU = FU(uU);
+          aU = UU, tU = UU
+        }
+        return {
+          timeFraction: UU,
+          MU: this.createLerpMode(gU),
+          pre: tU,
+          post: aU
+        }
+      }
+      createLerpMode(UU) {
+        return null === UU ? tU.e.Linear : AU.LERP_MODE_SCHEMA_MAPPING[UU]
       }
     }
 
-    function JU(UU, oU) {
-      return RU(UU) ? `vertexInputs.${oU}` : oU
+    function oU(UU) {
+      return Number.isFinite(UU.timeFraction) && WU(UU.pre) && WU(UU.post)
     }
 
-    function GU(UU, oU) {
-      return RU(UU) ? `vertexOutputs.${oU}` : oU
+    function WU(UU) {
+      return Number.isFinite(UU[0]) && Number.isFinite(UU[1]) && Number.isFinite(UU[2])
     }
 
-    function YU(UU, oU) {
-      return RU(UU) ? `fragmentInputs.${oU}` : oU
+    function KU(UU, uU, FU, tU, aU, gU, pU, nU) {
+      const NU = gU - uU,
+        dU = gU - tU,
+        AU = nU - tU,
+        oU = [null, null, null];
+      for (let WU = 0; WU < oU.length; WU++) oU[WU] = xU(UU[WU], FU[WU], aU[WU], pU[WU], NU, AU);
+      return {
+        XU: dU,
+        RU: oU
+      }
     }
 
-    function QU(UU, oU) {
-      return RU(UU) ? `uniforms.${oU}` : oU
+    function xU(UU, uU, FU, tU, gU, pU) {
+      return {
+        lU: aU.c.computeShortestRotation(UU, FU) / gU,
+        OU: aU.c.computeShortestRotation(uU, tU) / pU,
+        delta: aU.c.computeShortestRotation(uU, FU)
+      }
     }
 
-    function AU(UU, oU, yU) {
-      return RU(UU) ? `frame.${oU}` : yU
+    function LU(UU, uU, FU, tU, aU, gU, pU, nU) {
+      const NU = gU - uU,
+        dU = gU - tU,
+        AU = nU - tU,
+        oU = [null, null, null];
+      for (let WU = 0; WU < oU.length; WU++) oU[WU] = {
+        lU: (aU[WU] - UU[WU]) / NU,
+        OU: (pU[WU] - FU[WU]) / AU,
+        delta: aU[WU] - FU[WU]
+      };
+      return {
+        XU: dU,
+        RU: oU
+      }
     }
 
-    function HU(UU) {
-      return RU(UU) ? "scene.vEyePosition" : "vEyePosition"
+    function eU(UU) {
+      return bU("number" === typeof UU ? [UU, UU, UU] : UU)
     }
 
     function bU(UU) {
-      return RU(UU) ? "mesh.visibility" : "visibility"
+      return [qU(UU[0]), qU(UU[1]), qU(UU[2])]
     }
 
-    function xU(UU) {
-      return RU(UU) ? "fragmentInputs.position" : "gl_FragCoord"
+    function qU(UU) {
+      return Number.isFinite(UU) ? Math.min(pU.k, Math.max(-pU.k, UU)) : UU
     }
 
-    function NU(UU) {
-      return RU(UU) ? "fragmentOutputs.color" : "gl_FragColor"
+    function CU(UU) {
+      const [uU, FU, tU] = UU, pU = -(0, gU.p)(uU), nU = -(0, gU.p)(FU), NU = (0, gU.p)(tU), dU = aU.c.quaternionFromEulerZYX(pU, nU, NU);
+      return aU.c.eulerYXZFromQuaternion(dU)
+    }
+    AU.LERP_MODE_SCHEMA_MAPPING = {
+      linear: tU.e.Linear,
+      catmullrom: tU.e.CatmullRomSpline
+    };
+    const vU = 1 / 16;
+
+    function iU(UU) {
+      return [-UU[0] * vU, UU[1] * vU, UU[2] * vU]
     }
 
-    function zU(UU, oU) {
-      return RU(UU) ? `dpdx(${oU})` : `dFdx(${oU})`
+    function sU(UU) {
+      const [uU, FU, tU] = UU;
+      return [uU >= 0 ? Math.PI - uU : -Math.PI - uU, GU(FU + Math.PI), GU(tU + Math.PI)]
     }
 
-    function vU(UU, oU) {
-      return RU(UU) ? `dpdy(${oU})` : `dFdy(${oU})`
+    function GU(UU) {
+      return aU.c.mod(UU + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function tU(UU, oU) {
-      return RU(UU) ? `inverseSqrt(${oU})` : `inversesqrt(${oU})`
+    function PU(UU, uU) {
+      return Math.abs(aU.c.computeShortestRotation(UU[0], uU[0])) + Math.abs(aU.c.computeShortestRotation(UU[1], uU[1])) + Math.abs(aU.c.computeShortestRotation(UU[2], uU[2]))
     }
-
-    function gU(UU, oU, yU, qU) {
-      return RU(UU) ? `select(${qU}, ${yU}, ${oU})` : `((${oU}) ? (${yU}) : (${qU}))`
-    }
-
-    function LU(UU, oU, yU) {
-      return RU(UU) ? `((${oU}) - (${yU}) * floor((${oU}) / (${yU})))` : `mod(${oU}, ${yU})`
-    }
-
-    function IU(UU, oU, yU) {
-      return RU(UU) ? `${oU} = vec4f(${yU}, ${oU}.a);` : `${oU}.rgb = ${yU};`
-    }
-
-    function BU(UU, oU, yU) {
-      return RU(UU) ? `${oU} = vec4f(${oU}.rgb * (${yU}), ${oU}.a);` : `${oU}.rgb *= ${yU};`
-    }
-
-    function jU(UU, oU, yU) {
-      return RU(UU) ? `${oU} = vec4f(${yU}, ${oU}.w);` : `${oU}.xyz = ${yU};`
-    }
+    const hU = new dU
   },
-  43243: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => qU
+  40453: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => pU,
+      d: () => gU,
+      e: () => tU,
+      h: () => aU
     });
-    class qU {
-      static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.ShadersRepository : qU.ShadersRepositoryWGSL
-      }
-      static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.ShadersStore : qU.ShadersStoreWGSL
-      }
-      static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? qU.IncludesShadersStore : qU.IncludesShadersStoreWGSL
-      }
-    }
-    qU.ShadersRepository = "src/Shaders/", qU.ShadersStore = {}, qU.IncludesShadersStore = {}, qU.ShadersRepositoryWGSL = "src/ShadersWGSL/", qU.ShadersStoreWGSL = {}, qU.IncludesShadersStoreWGSL = {}
+    let tU = function(UU) {
+        return UU[UU.Linear = 0] = "Linear", UU[UU.CatmullRomSpline = 1] = "CatmullRomSpline", UU
+      }({}),
+      aU = function(UU) {
+        return UU[UU.NoLoop = 0] = "NoLoop", UU[UU.LoopOnLastFrame = 1] = "LoopOnLastFrame", UU[UU.HoldOnLastFrame = 2] = "HoldOnLastFrame", UU
+      }({}),
+      gU = function(UU) {
+        return UU[UU.Movement = 0] = "Movement", UU[UU.Action = 1] = "Action", UU[UU.Emote = 2] = "Emote", UU[UU.Custom = 3] = "Custom", UU
+      }({}),
+      pU = function(UU) {
+        return UU[UU.Start = 0] = "Start", UU[UU.Stop = 1] = "Stop", UU
+      }({})
   }
 };
 Object.freeze(modules);

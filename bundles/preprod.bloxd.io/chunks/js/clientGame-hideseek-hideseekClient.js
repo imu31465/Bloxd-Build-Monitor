@@ -1,11 +1,11 @@
 export const id = 23;
 export const ids = [23];
 export const modules = {
-  42596: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      default: () => qU
+  42987: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      default: () => tU
     });
-    const qU = () => ({
+    const tU = () => ({
       plugins: {
         cosmeticCompanions: null
       }

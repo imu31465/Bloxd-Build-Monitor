@@ -887,6 +887,21 @@ button.StudioAiStatChip:hover {
   text-underline-offset: .2em
 }
 
+.WorldCodeAiTopUpLink {
+  align-items: center;
+  display: inline-flex;
+  font-size: .95em;
+  gap: .3rem;
+  margin-left: .4rem;
+  padding: 0 .5rem;
+  vertical-align: baseline
+}
+
+.WorldCodeAiTopUpLink .PremiumCurrencyIcon {
+  height: 1.1em;
+  width: 1.1em
+}
+
 .WorldCodeAiAddKey,
 .WorldCodeAiAiSettings {
   align-items: flex-start;

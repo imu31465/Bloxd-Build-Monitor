@@ -1,178 +1,178 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  39550: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU,
-      d: () => wU,
-      h: () => hU,
-      i: () => TU
+  39947: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => eU,
+      g: () => bU,
+      j: () => WU,
+      m: () => oU
     });
-    var qU = yU(36417),
-      RU = yU(3796),
-      DU = yU(3799),
-      VU = yU(10471),
-      kU = yU(1793),
-      MU = yU(68),
-      ZU = yU(76),
-      nU = yU(1548);
+    var tU = FU(36733),
+      aU = FU(3919),
+      gU = FU(3925),
+      pU = FU(10709),
+      nU = FU(1789),
+      NU = FU(55),
+      dU = FU(76),
+      AU = FU(1548);
 
-    function TU() {
+    function oU() {
       var UU;
-      return (0, kU.l)(RU.f, (0, RU.D)()), (0, nU.jsx)(nU.Fragment, {
-        children: null === (UU = (0, RU.D)()) || void 0 === UU ? void 0 : UU.content
+      return (0, nU.h)(aU.h, (0, aU.B)()), (0, AU.jsx)(AU.Fragment, {
+        children: null === (UU = (0, aU.B)()) || void 0 === UU ? void 0 : UU.content
       })
     }
 
-    function hU(UU) {
-      var oU;
+    function WU(UU) {
+      var uU;
       let {
-        show: yU
+        show: FU
       } = UU;
-      (0, kU.l)(RU.f, (0, RU.D)());
-      const ZU = null === (oU = (0, RU.D)()) || void 0 === oU ? void 0 : oU.menu;
-      return (0, MU.useEffect)((() => {
+      (0, nU.h)(aU.h, (0, aU.B)());
+      const dU = null === (uU = (0, aU.B)()) || void 0 === uU ? void 0 : uU.menu;
+      return (0, NU.useEffect)((() => {
         var UU;
-        yU || (null === ZU || void 0 === ZU || null === (UU = ZU.onClose) || void 0 === UU || UU.call(ZU), (0, DU.s)())
-      }), [yU, ZU]), (0, MU.useEffect)((() => yU ? (0, VU.f)(DU.C, DU.f) : void 0), [yU]), (0, nU.jsx)(qU.b, {
-        showing: yU,
+        FU || (null === dU || void 0 === dU || null === (UU = dU.onClose) || void 0 === UU || UU.call(dU), (0, gU.n)())
+      }), [FU, dU]), (0, NU.useEffect)((() => FU ? (0, pU.h)(gU.t, gU.f) : void 0), [FU]), (0, AU.jsx)(tU.e, {
+        showing: FU,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ZU || void 0 === ZU ? void 0 : ZU.content
+        children: null === dU || void 0 === dU ? void 0 : dU.content
       })
     }
-    const PU = new Map,
-      pU = new Set;
+    const KU = new Map,
+      xU = new Set;
 
-    function mU(UU, oU) {
-      oU ? PU.set(UU, oU) : PU.delete(UU);
-      for (const yU of pU) yU()
+    function LU(UU, uU) {
+      uU ? KU.set(UU, uU) : KU.delete(UU);
+      for (const FU of xU) FU()
     }
 
-    function CU(UU) {
+    function eU(UU) {
       let {
-        placement: oU = "bottom"
+        placement: uU = "bottom"
       } = UU;
-      const yU = (0, MU.useRef)(null);
-      return (0, MU.useLayoutEffect)((() => {
-        const UU = yU.current;
-        return mU(oU, UU), () => {
-          PU.get(oU) === UU && mU(oU, null)
+      const FU = (0, NU.useRef)(null);
+      return (0, NU.useLayoutEffect)((() => {
+        const UU = FU.current;
+        return LU(uU, UU), () => {
+          KU.get(uU) === UU && LU(uU, null)
         }
-      }), [oU]), (0, nU.jsx)("div", {
-        ref: yU,
-        id: `clientGameHud-${oU}`,
+      }), [uU]), (0, AU.jsx)("div", {
+        ref: FU,
+        id: `clientGameHud-${uU}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wU(UU) {
+    function bU(UU) {
       let {
-        children: oU,
-        placement: yU = "bottom"
+        children: uU,
+        placement: FU = "bottom"
       } = UU;
-      const [qU, RU] = (0, MU.useState)((() => {
+      const [tU, aU] = (0, NU.useState)((() => {
         var UU;
-        return null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null
+        return null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null
       }));
-      return (0, MU.useEffect)((() => {
+      return (0, NU.useEffect)((() => {
         const UU = () => {
           var UU;
-          RU(null !== (UU = PU.get(yU)) && void 0 !== UU ? UU : null)
+          aU(null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null)
         };
-        return pU.add(UU), UU(), () => {
-          pU.delete(UU)
+        return xU.add(UU), UU(), () => {
+          xU.delete(UU)
         }
-      }), [yU]), qU ? (0, ZU.createPortal)(oU, qU) : null
+      }), [FU]), tU ? (0, dU.createPortal)(uU, tU) : null
     }
   },
-  36417: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU
+  36733: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => gU
     });
-    var qU = yU(5905),
-      RU = yU(5910);
+    var tU = FU(6046),
+      aU = FU(6053);
 
-    function DU(UU) {
+    function gU(UU) {
       let {
-        children: oU,
-        showing: yU,
-        globallyUniqueKey: DU,
-        alwaysMountChildren: VU = !1,
-        doGameplayStartStopOnShow: kU = !0,
-        keepsMovement: MU = !1
+        children: uU,
+        showing: FU,
+        globallyUniqueKey: gU,
+        alwaysMountChildren: pU = !1,
+        doGameplayStartStopOnShow: nU = !0,
+        keepsMovement: NU = !1
       } = UU;
-      return (0, RU.e)(!0, yU, DU, MU), (0, qU.e)(kU, yU), yU || VU ? oU : null
+      return (0, aU.d)(!0, FU, gU, NU), (0, tU.b)(nU, FU), FU || pU ? uU : null
     }
   },
-  10471: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => DU,
-      f: () => RU
+  10709: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      h: () => aU
     });
-    let qU = null;
-    const RU = function(UU) {
-        const oU = {
+    let tU = null;
+    const aU = function(UU) {
+        const uU = {
           cycle: UU,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return qU = oU, () => {
-          qU === oU && (qU = null)
+        return tU = uU, () => {
+          tU === uU && (tU = null)
         }
       },
-      DU = () => {
+      gU = () => {
         var UU;
-        return null !== (UU = qU) && void 0 !== UU && UU.canCycle() ? qU.cycle : null
+        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
       }
   },
-  39691: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      h: () => DU
+  40116: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => aU,
+      f: () => gU
     });
-    const qU = new Map;
+    const tU = new Map;
 
-    function RU(UU) {
-      var oU;
-      return null === UU ? null : null !== (oU = qU.get(UU)) && void 0 !== oU ? oU : null
+    function aU(UU) {
+      var uU;
+      return null === UU ? null : null !== (uU = tU.get(UU)) && void 0 !== uU ? uU : null
     }
 
-    function DU(UU, oU) {
-      return qU.set(UU, oU), () => {
-        qU.get(UU) === oU && qU.delete(UU)
+    function gU(UU, uU) {
+      return tU.set(UU, uU), () => {
+        tU.get(UU) === uU && tU.delete(UU)
       }
     }
   },
-  41434: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
+  41837: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => pU
     });
-    var qU = yU(41439);
-    const RU = [0, 0, 0];
-    class DU {
+    var tU = FU(41845);
+    const aU = [0, 0, 0];
+    class gU {
       constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RU;
-        this.pool = UU, this.origin = oU, this.count = 0, this.free = []
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aU;
+        this.pool = UU, this.origin = uU, this.count = 0, this.free = []
       }
       take() {
         var UU;
-        const oU = null !== (UU = this.free.pop()) && void 0 !== UU ? UU : this.count++;
-        return oU >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, oU + 1)), this.hide(oU), oU
+        const uU = null !== (UU = this.free.pop()) && void 0 !== UU ? UU : this.count++;
+        return uU >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, uU + 1)), this.hide(uU), uU
       }
       release(UU) {
         this.hide(UU), this.free.push(UU)
       }
-      write(UU, oU, yU, RU) {
+      write(UU, uU, FU, aU) {
         const {
-          records: DU
+          records: gU
         } = this.pool, {
-          origin: VU
-        } = this, kU = UU * qU.c;
-        DU[kU] = oU - VU[0], DU[kU + 1] = yU - VU[1], DU[kU + 2] = RU - VU[2], DU[kU + qU.e] = 0, this.pool.markDirty(UU)
+          origin: pU
+        } = this, nU = UU * tU.b;
+        gU[nU] = uU - pU[0], gU[nU + 1] = FU - pU[1], gU[nU + 2] = aU - pU[2], gU[nU + tU.c] = 0, this.pool.markDirty(UU)
       }
       hide(UU) {
-        this.pool.records[UU * qU.c + qU.e] = 1, this.pool.markDirty(UU)
+        this.pool.records[UU * tU.b + tU.c] = 1, this.pool.markDirty(UU)
       }
       commit() {
         this.pool.commit(this.count)
@@ -181,28 +181,28 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class VU {
-      constructor(UU, oU, yU) {
-        this.api = UU, this.model = oU, this.initialCapacity = yU, this.kinds = new Map, this.origin = [0, 0, 0]
+    class pU {
+      constructor(UU, uU, FU) {
+        this.api = UU, this.model = uU, this.initialCapacity = FU, this.kinds = new Map, this.origin = [0, 0, 0]
       }
       kindOf(UU) {
-        let oU = this.kinds.get(UU);
-        if (void 0 === oU) {
-          const yU = this.api.createInstancePool({
+        let uU = this.kinds.get(UU);
+        if (void 0 === uU) {
+          const FU = this.api.createInstancePool({
             ...this.model,
             item: UU
           }, this.initialCapacity);
-          null === yU || void 0 === yU || yU.setOrigin(this.origin[0], this.origin[1], this.origin[2]), oU = yU && new DU(yU, this.origin), this.kinds.set(UU, oU)
+          null === FU || void 0 === FU || FU.setOrigin(this.origin[0], this.origin[1], this.origin[2]), uU = FU && new gU(FU, this.origin), this.kinds.set(UU, uU)
         }
-        return oU
+        return uU
       }
       follow(UU) {
         const {
-          origin: oU
+          origin: uU
         } = this;
-        if (Math.abs(UU[0] - oU[0]) <= 512 && Math.abs(UU[1] - oU[1]) <= 512 && Math.abs(UU[2] - oU[2]) <= 512) return !1;
-        oU[0] = Math.floor(UU[0]), oU[1] = Math.floor(UU[1]), oU[2] = Math.floor(UU[2]);
-        for (const yU of this.kinds.values()) null === yU || void 0 === yU || yU.pool.setOrigin(oU[0], oU[1], oU[2]);
+        if (Math.abs(UU[0] - uU[0]) <= 512 && Math.abs(UU[1] - uU[1]) <= 512 && Math.abs(UU[2] - uU[2]) <= 512) return !1;
+        uU[0] = Math.floor(UU[0]), uU[1] = Math.floor(UU[1]), uU[2] = Math.floor(UU[2]);
+        for (const FU of this.kinds.values()) null === FU || void 0 === FU || FU.pool.setOrigin(uU[0], uU[1], uU[2]);
         return !0
       }
       commit() {
@@ -214,14 +214,14 @@ export const modules = {
       }
     }
   },
-  41396: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => pU
+  41784: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => xU
     });
-    var qU = yU(224),
-      RU = yU(40554);
-    const DU = 1.2,
-      VU = {
+    var tU = FU(221),
+      aU = FU(40967);
+    const gU = 1.2,
+      pU = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -233,10 +233,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      kU = {
+      nU = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -247,24 +247,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      MU = {
+      NU = {
         physicsBodyDimensions: {
-          width: qU.f.ew,
-          height: qU.f.lw
+          width: tU.e.hb,
+          height: tU.e.Eb
         },
         hitBoxDimensions: {
-          width: qU.f.ew + .4,
-          height: qU.f.lw + .6
+          width: tU.e.hb + .4,
+          height: tU.e.Eb + .6
         },
-        eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
-        rideHeight: qU.f.lw - .3,
-        KZ: .5,
-        uRU: !1
+        eyeHeight: tU.e.Eb * tU.e.playerEyeToHeightRatio,
+        rideHeight: tU.e.Eb - .3,
+        YA: .5,
+        CaU: !1
       },
-      ZU = {
+      dU = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -275,10 +275,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      nU = {
+      AU = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -289,10 +289,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      TU = {
+      oU = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -303,10 +303,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      hU = {
+      WU = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -317,24 +317,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        KZ: .5,
-        uRU: !1
+        YA: .5,
+        CaU: !1
       },
-      PU = {
+      KU = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: qU.f.ew,
-            height: qU.f.lw
+            width: tU.e.hb,
+            height: tU.e.Eb
           },
           hitBoxDimensions: {
-            width: qU.f.ew + .4,
-            height: qU.f.lw + .6
+            width: tU.e.hb + .4,
+            height: tU.e.Eb + .6
           },
-          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
-          rideHeight: qU.f.lw - .1,
-          KZ: RU.g.KZ,
-          uRU: !0
+          eyeHeight: tU.e.Eb * tU.e.playerEyeToHeightRatio,
+          rideHeight: tU.e.Eb - .1,
+          YA: aU.g.YA,
+          CaU: !0
         },
         Pig: {
           poseNameRise: {
@@ -350,8 +350,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -364,8 +364,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -378,8 +378,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -392,11 +392,11 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Camel: {
-          modelScale: DU,
+          modelScale: gU,
           physicsBodyDimensions: {
             width: .6,
             height: 2.52
@@ -407,8 +407,8 @@ export const modules = {
           },
           eyeHeight: 2.52,
           rideHeight: 1.7999999999999998,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -421,37 +421,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        "Cave Golem": VU,
+        "Cave Golem": pU,
         "Draugr Zombie": {
-          ...MU,
+          ...NU,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": MU,
-        "Frost Golem": VU,
+        "Draugr Skeleton": NU,
+        "Frost Golem": pU,
         "Frost Zombie": {
-          ...MU,
+          ...NU,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": MU,
+        "Frost Skeleton": NU,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: qU.f.ew,
-            height: qU.f.lw
+            width: tU.e.hb,
+            height: tU.e.Eb
           },
           hitBoxDimensions: {
-            width: qU.f.ew + .4,
+            width: tU.e.hb + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        Wolf: ZU,
-        Bear: nU,
+        Wolf: dU,
+        Bear: AU,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -463,10 +463,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        Stag: TU,
+        Stag: oU,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -478,10 +478,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        Gorilla: hU,
+        Gorilla: WU,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -493,16 +493,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        "Draugr Huntress": MU,
-        "Magma Golem": VU,
-        "Spirit Golem": VU,
-        "Spirit Wolf": ZU,
-        "Spirit Bear": nU,
-        "Spirit Stag": TU,
-        "Spirit Gorilla": hU,
+        "Draugr Huntress": NU,
+        "Magma Golem": pU,
+        "Spirit Golem": pU,
+        "Spirit Wolf": dU,
+        "Spirit Bear": AU,
+        "Spirit Stag": oU,
+        "Spirit Gorilla": WU,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -514,8 +514,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -529,8 +529,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -543,22 +543,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: qU.f.ew,
-            height: qU.f.lw
+            width: tU.e.hb,
+            height: tU.e.Eb
           },
           hitBoxDimensions: {
-            width: qU.f.ew + .4,
-            height: qU.f.lw + .6
+            width: tU.e.hb + .4,
+            height: tU.e.Eb + .6
           },
-          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
-          rideHeight: qU.f.lw - .1,
-          KZ: .5,
-          uRU: !1
+          eyeHeight: tU.e.Eb * tU.e.playerEyeToHeightRatio,
+          rideHeight: tU.e.Eb - .1,
+          YA: .5,
+          CaU: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -571,22 +571,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: qU.f.ew,
-            height: qU.f.lw
+            width: tU.e.hb,
+            height: tU.e.Eb
           },
           hitBoxDimensions: {
-            width: qU.f.ew + .4,
-            height: qU.f.lw + .6
+            width: tU.e.hb + .4,
+            height: tU.e.Eb + .6
           },
-          eyeHeight: qU.f.lw * qU.f.playerEyeToHeightRatio,
-          rideHeight: qU.f.lw - .1,
-          KZ: .5,
-          uRU: !1
+          eyeHeight: tU.e.Eb * tU.e.playerEyeToHeightRatio,
+          rideHeight: tU.e.Eb - .1,
+          YA: .5,
+          CaU: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -599,8 +599,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -613,8 +613,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -627,8 +627,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -641,8 +641,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -655,8 +655,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -669,8 +669,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -683,8 +683,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -697,16 +697,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Zombie: {
-          ...MU,
+          ...NU,
           defaultPose: "zombie"
         },
-        Skeleton: MU,
+        Skeleton: NU,
         Mummy: {
-          ...MU,
+          ...NU,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -720,8 +720,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -734,8 +734,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -748,8 +748,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -762,8 +762,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -776,8 +776,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -791,17 +791,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         },
-        "Iron Guardian": kU,
-        "Gold Guardian": kU,
-        "Diamond Guardian": kU,
-        "Moonstone Guardian": kU,
-        "Iron Goofy Golem": kU,
-        "Gold Goofy Golem": kU,
-        "Diamond Goofy Golem": kU,
-        "Moonstone Goofy Golem": kU,
+        "Iron Guardian": nU,
+        "Gold Guardian": nU,
+        "Diamond Guardian": nU,
+        "Moonstone Guardian": nU,
+        "Iron Goofy Golem": nU,
+        "Gold Goofy Golem": nU,
+        "Diamond Goofy Golem": nU,
+        "Moonstone Goofy Golem": nU,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -814,52 +814,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          KZ: .5,
-          uRU: !1
+          YA: .5,
+          CaU: !1
         }
       };
 
-    function pU(UU) {
-      return PU[UU]
+    function xU(UU) {
+      return KU[UU]
     }
   },
-  41364: (UU, oU, yU) => {
-    yU.d(oU, {
-      C: () => rU,
-      D: () => lU,
-      F: () => eU,
-      G: () => hU,
-      K: () => mU,
-      L: () => wU,
-      N: () => RU,
-      c: () => nU,
-      g: () => MU,
-      j: () => FU,
-      k: () => ZU,
-      o: () => kU,
-      p: () => VU,
-      t: () => DU,
-      x: () => PU,
-      z: () => sU
+  41744: (UU, uU, FU) => {
+    FU.d(uU, {
+      B: () => GU,
+      F: () => iU,
+      H: () => vU,
+      I: () => WU,
+      L: () => LU,
+      M: () => bU,
+      N: () => aU,
+      c: () => AU,
+      d: () => NU,
+      g: () => CU,
+      j: () => dU,
+      l: () => nU,
+      m: () => pU,
+      q: () => gU,
+      u: () => KU,
+      x: () => sU
     });
-    var qU = yU(11191);
+    var tU = FU(11404);
 
-    function RU(UU) {
+    function aU(UU) {
       return Math.floor(UU).toLocaleString("en-US")
     }
-    const DU = 2e3,
-      VU = .005,
-      kU = .001,
-      MU = 2,
-      ZU = "Fluid Tank",
-      nU = "Coolant Mixer",
-      TU = 144;
+    const gU = 2e3,
+      pU = .005,
+      nU = .001,
+      NU = 2,
+      dU = "Fluid Tank",
+      AU = "Coolant Mixer",
+      oU = 144;
 
-    function hU(UU) {
-      const oU = UU.split("|")[0];
-      return (0, qU.k)(oU) ? oU === qU.d ? "cryo" : "water" : null
+    function WU(UU) {
+      const uU = UU.split("|")[0];
+      return (0, tU.j)(uU) ? uU === tU.c ? "cryo" : "water" : null
     }
-    const PU = [
+    const KU = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -867,43 +867,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      pU = 63;
+      xU = 63;
 
-    function mU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const yU = oU ? function(UU, oU, yU) {
-        const qU = PU.findIndex((qU => {
-          let [RU, DU, VU] = qU;
-          return RU === UU && DU === oU && VU === yU
+    function LU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const FU = uU ? function(UU, uU, FU) {
+        const tU = KU.findIndex((tU => {
+          let [aU, gU, pU] = tU;
+          return aU === UU && gU === uU && pU === FU
         }));
-        return qU < 0 ? 0 : 1 << qU
-      }(oU[0], oU[1], oU[2]) : 0;
+        return tU < 0 ? 0 : 1 << tU
+      }(uU[0], uU[1], uU[2]) : 0;
       return "maker" === UU ? {
         kind: UU,
-        faces: yU
+        faces: FU
       } : "user" === UU ? {
         kind: UU,
-        faces: pU & ~yU
+        faces: xU & ~FU
       } : {
         kind: UU,
-        faces: pU
+        faces: xU
       }
     }
 
-    function CU(UU) {
+    function eU(UU) {
       return "pipe" === UU || "tank" === UU || "maker" === UU
     }
 
-    function wU(UU, oU, yU) {
-      return 0 !== (UU.faces & 1 << yU) && 0 !== (oU.faces & 1 << (1 ^ yU)) && (CU(UU.kind) || CU(oU.kind))
+    function bU(UU, uU, FU) {
+      return 0 !== (UU.faces & 1 << FU) && 0 !== (uU.faces & 1 << (1 ^ FU)) && (eU(UU.kind) || eU(uU.kind))
     }
-    const KU = (UU, oU, yU, qU) => ({
+    const qU = (UU, uU, FU, tU) => ({
         input: UU,
-        inputAmount: qU,
-        output: oU,
-        outputAmount: yU
+        inputAmount: tU,
+        output: uU,
+        outputAmount: FU
       }),
-      FU = {
+      CU = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -922,7 +922,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [KU("Uranium Grit", "Uranium Pellet", 1, 12), KU("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [qU("Uranium Grit", "Uranium Pellet", 1, 12), qU("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -943,32 +943,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [KU("Biomass", "", 0, 1)],
+          recipes: [qU("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: TU,
+          cryoMade: oU,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function eU(UU, oU) {
-      return 1e3 * (null !== oU && void 0 !== oU ? oU : 0) / UU.opMs
+    function vU(UU, uU) {
+      return 1e3 * (null !== uU && void 0 !== uU ? uU : 0) / UU.opMs
     }
 
-    function lU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const yU = eU(FU["Coolant Mixer"], TU) * oU;
-      return UU <= 0 ? 0 : Math.ceil(UU / yU - 1e-9)
+    function iU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const FU = vU(CU["Coolant Mixer"], oU) * uU;
+      return UU <= 0 ? 0 : Math.ceil(UU / FU - 1e-9)
     }
     const sU = "baf2Water",
-      rU = "baf2WaterRequest"
+      GU = "baf2WaterRequest"
   },
-  39933: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => qU
+  40361: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU
     });
-    const qU = {
+    const tU = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1128,35 +1128,35 @@ export const modules = {
       }
     }
   },
-  41357: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => OU,
-      e: () => eU,
-      h: () => FU
+  41736: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => hU,
+      d: () => vU,
+      h: () => CU
     });
-    var qU = yU(11120),
-      RU = yU(11146),
-      DU = yU(11191),
-      VU = yU(41364),
-      kU = yU(11189);
-    const MU = (0, VU.K)("pipe"),
-      ZU = (0, VU.K)("tank"),
-      nU = (0, VU.K)("port"),
-      TU = "Reactor Port";
+    var tU = FU(11314),
+      aU = FU(11335),
+      gU = FU(11404),
+      pU = FU(41744),
+      nU = FU(11397);
+    const NU = (0, pU.L)("pipe"),
+      dU = (0, pU.L)("tank"),
+      AU = (0, pU.L)("port"),
+      oU = "Reactor Port";
 
-    function hU(UU, oU, yU) {
-      const qU = new Set([DU.e, DU.d, TU, ...oU, ...yU, ...UU ? [VU.k] : []]);
+    function WU(UU, uU, FU) {
+      const tU = new Set([gU.f, gU.c, oU, ...uU, ...FU, ...UU ? [pU.j] : []]);
       return {
-        makers: new Set(oU),
-        roots: qU
+        makers: new Set(uU),
+        roots: tU
       }
     }
-    const PU = {
-        water: hU(!0, ["Condenser"], ["Centrifuge", "Synthesizer", VU.c]),
-        cryo: hU(!1, [VU.c], [])
+    const KU = {
+        water: WU(!0, ["Condenser"], ["Centrifuge", "Synthesizer", pU.c]),
+        cryo: WU(!1, [pU.c], [])
       },
-      pU = new Set([...PU.water.roots, ...PU.cryo.roots]),
-      mU = {
+      xU = new Set([...KU.water.roots, ...KU.cryo.roots]),
+      LU = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1164,117 +1164,117 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      CU = RU.d.map((UU => mU[UU])),
-      wU = CU.map((UU => {
-        let [oU, yU, qU] = UU;
-        return VU.x.findIndex((UU => {
-          let [RU, DU, VU] = UU;
-          return RU === oU && DU === yU && VU === qU
+      eU = aU.e.map((UU => LU[UU])),
+      bU = eU.map((UU => {
+        let [uU, FU, tU] = UU;
+        return pU.u.findIndex((UU => {
+          let [aU, gU, pU] = UU;
+          return aU === uU && gU === FU && pU === tU
         }))
       }));
 
-    function KU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const yU = qU.i[UU],
-        RU = null === yU || void 0 === yU ? void 0 : yU.meta.rootName,
-        hU = PU[oU];
-      if (!RU || !hU.roots.has(RU)) return null;
-      if ((0, DU.k)(RU)) return (0, VU.G)(yU.name) === oU ? MU : null;
-      if (RU === VU.k) return ZU;
-      if (RU === TU) return yU.name.endsWith("|Water") ? nU : null;
-      const [pU, mU] = kU.i[(yU.meta.rot || 1) - 1];
-      return (0, VU.K)(hU.makers.has(RU) ? "maker" : "user", [-pU, 0, -mU])
+    function qU(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const FU = tU.j[UU],
+        aU = null === FU || void 0 === FU ? void 0 : FU.meta.rootName,
+        WU = KU[uU];
+      if (!aU || !WU.roots.has(aU)) return null;
+      if ((0, gU.j)(aU)) return (0, pU.I)(FU.name) === uU ? NU : null;
+      if (aU === pU.j) return dU;
+      if (aU === oU) return FU.name.endsWith("|Water") ? AU : null;
+      const [xU, LU] = nU.g[(FU.meta.rot || 1) - 1];
+      return (0, pU.L)(WU.makers.has(aU) ? "maker" : "user", [-xU, 0, -LU])
     }
 
-    function FU(UU, oU, yU, RU) {
-      let DU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function CU(UU, uU, FU, aU) {
+      let gU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: kU
-      } = PU[DU];
-      return CU.some(((ZU, nU) => {
-        var TU, hU;
-        let [PU, pU, mU] = ZU;
-        const CU = UU(oU + PU, yU + pU, RU + mU),
-          FU = KU(CU, DU);
-        return null !== FU && kU.has(null !== (TU = null === (hU = qU.i[CU]) || void 0 === hU ? void 0 : hU.meta.rootName) && void 0 !== TU ? TU : "") && !(0, VU.L)(MU, FU, wU[nU])
+        makers: nU
+      } = KU[gU];
+      return eU.some(((dU, AU) => {
+        var oU, WU;
+        let [KU, xU, LU] = dU;
+        const eU = UU(uU + KU, FU + xU, aU + LU),
+          CU = qU(eU, gU);
+        return null !== CU && nU.has(null !== (oU = null === (WU = tU.j[eU]) || void 0 === WU ? void 0 : WU.meta.rootName) && void 0 !== oU ? oU : "") && !(0, pU.M)(NU, CU, bU[AU])
       }))
     }
 
-    function eU(UU) {
-      const oU = qU.i[UU];
-      return oU ? (0, VU.G)(oU.name) : null
+    function vU(UU) {
+      const uU = tU.j[UU];
+      return uU ? (0, pU.I)(uU.name) : null
     }
-    let lU = null;
+    let iU = null;
 
     function sU(UU) {
-      if (!lU) {
-        lU = new Map;
+      if (!iU) {
+        iU = new Map;
         for (const UU of ["water", "cryo"])
-          for (let oU = 0; oU < 64; oU++)
-            for (const yU of [!1, !0]) lU.set((0, DU.m)(UU, oU, yU), {
-              bP: UU,
-              mask: oU,
-              full: yU
+          for (let uU = 0; uU < 64; uU++)
+            for (const FU of [!1, !0]) iU.set((0, gU.l)(UU, uU, FU), {
+              ZK: UU,
+              mask: uU,
+              full: FU
             })
       }
-      return lU.get(UU)
+      return iU.get(UU)
     }
-    const rU = new Map(Array.from({
-      length: DU.i + 1
-    }, ((UU, oU) => [(0, DU.q)(oU), oU])));
+    const GU = new Map(Array.from({
+      length: gU.g + 1
+    }, ((UU, uU) => [(0, gU.m)(uU), uU])));
 
-    function aU(UU, oU, yU, RU, DU, VU) {
-      return CU.some(((kU, MU) => {
-        var ZU, nU, TU;
-        let [hU, PU, pU] = kU;
-        if (0 === (VU >> MU & 1)) return !1;
-        const mU = null !== (ZU = null === (nU = qU.i[UU(oU + hU, yU + PU, RU + pU)]) || void 0 === nU ? void 0 : nU.name) && void 0 !== ZU ? ZU : "",
-          CU = sU(mU);
-        return CU ? CU.bP === DU && CU.full : (null !== (TU = function(UU) {
-          var oU;
-          return null !== (oU = rU.get(UU)) && void 0 !== oU ? oU : null
-        }(mU)) && void 0 !== TU ? TU : 0) > 0
+    function PU(UU, uU, FU, aU, gU, pU) {
+      return eU.some(((nU, NU) => {
+        var dU, AU, oU;
+        let [WU, KU, xU] = nU;
+        if (0 === (pU >> NU & 1)) return !1;
+        const LU = null !== (dU = null === (AU = tU.j[UU(uU + WU, FU + KU, aU + xU)]) || void 0 === AU ? void 0 : AU.name) && void 0 !== dU ? dU : "",
+          eU = sU(LU);
+        return eU ? eU.ZK === gU && eU.full : (null !== (oU = function(UU) {
+          var uU;
+          return null !== (uU = GU.get(UU)) && void 0 !== uU ? uU : null
+        }(LU)) && void 0 !== oU ? oU : 0) > 0
       }))
     }
-    class OU {
+    class hU {
       constructor() {
-        this.reshapeOffsets = CU
+        this.reshapeOffsets = eU
       }
       handles(UU) {
-        return null !== eU(UU)
+        return null !== vU(UU)
       }
       affects(UU) {
-        var oU, yU;
-        return pU.has(null !== (oU = null === (yU = qU.i[UU]) || void 0 === yU ? void 0 : yU.meta.rootName) && void 0 !== oU ? oU : "")
+        var uU, FU;
+        return xU.has(null !== (uU = null === (FU = tU.j[UU]) || void 0 === FU ? void 0 : FU.meta.rootName) && void 0 !== uU ? uU : "")
       }
       placedBy(UU) {
-        var oU;
-        return (null === (oU = qU.i[UU]) || void 0 === oU ? void 0 : oU.meta.rootName) === DU.d ? DU.e : null
+        var uU;
+        return (null === (uU = tU.j[UU]) || void 0 === uU ? void 0 : uU.meta.rootName) === gU.c ? gU.f : null
       }
-      shape(UU, oU, yU, RU, kU, ZU) {
-        var nU, TU, hU;
-        const PU = null !== (nU = null === (TU = qU.i[kU]) || void 0 === TU ? void 0 : TU.name) && void 0 !== nU ? nU : "",
-          pU = ZU || PU !== DU.e ? null !== (hU = (0, VU.G)(PU)) && void 0 !== hU ? hU : "water" : function(UU, oU, yU, qU) {
-            return CU.some(((RU, DU) => {
-              let [kU, ZU, nU] = RU;
-              const TU = KU(UU(oU + kU, yU + ZU, qU + nU), "cryo");
-              return null !== TU && "port" !== TU.kind && (0, VU.L)(MU, TU, wU[DU])
+      shape(UU, uU, FU, aU, nU, dU) {
+        var AU, oU, WU;
+        const KU = null !== (AU = null === (oU = tU.j[nU]) || void 0 === oU ? void 0 : oU.name) && void 0 !== AU ? AU : "",
+          xU = dU || KU !== gU.f ? null !== (WU = (0, pU.I)(KU)) && void 0 !== WU ? WU : "water" : function(UU, uU, FU, tU) {
+            return eU.some(((aU, gU) => {
+              let [nU, dU, AU] = aU;
+              const oU = qU(UU(uU + nU, FU + dU, tU + AU), "cryo");
+              return null !== oU && "port" !== oU.kind && (0, pU.M)(NU, oU, bU[gU])
             })) ? "cryo" : "water"
-          }(UU, oU, yU, RU),
-          mU = function(UU, oU, yU, qU) {
-            let RU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              DU = 0;
-            return CU.forEach(((kU, ZU) => {
-              let [nU, TU, hU] = kU;
-              const PU = KU(UU(oU + nU, yU + TU, qU + hU), RU);
-              PU && (0, VU.L)(MU, PU, wU[ZU]) && (DU |= 1 << ZU)
-            })), DU
-          }(UU, oU, yU, RU, pU),
-          FU = ZU ? function(UU) {
-            var oU;
-            return !0 === (null === (oU = sU(UU)) || void 0 === oU ? void 0 : oU.full)
-          }(PU) : aU(UU, oU, yU, RU, pU, mU);
-        return (0, qU.j)((0, DU.m)(pU, mU, FU))
+          }(UU, uU, FU, aU),
+          LU = function(UU, uU, FU, tU) {
+            let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              gU = 0;
+            return eU.forEach(((nU, dU) => {
+              let [AU, oU, WU] = nU;
+              const KU = qU(UU(uU + AU, FU + oU, tU + WU), aU);
+              KU && (0, pU.M)(NU, KU, bU[dU]) && (gU |= 1 << dU)
+            })), gU
+          }(UU, uU, FU, aU, xU),
+          CU = dU ? function(UU) {
+            var uU;
+            return !0 === (null === (uU = sU(UU)) || void 0 === uU ? void 0 : uU.full)
+          }(KU) : PU(UU, uU, FU, aU, xU, LU);
+        return (0, tU.l)((0, gU.l)(xU, LU, CU))
       }
     }
   }

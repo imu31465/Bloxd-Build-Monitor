@@ -1,329 +1,534 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  38575: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      WasmTextureWorker: () => KU
+  36972: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => SU,
+      g: () => JU,
+      j: () => zU
     });
-    var qU = yU(727),
-      RU = yU(5038),
-      DU = yU(38577),
-      VU = yU.n(DU);
+    var tU = FU(36975);
+    const aU = {
+        fileBytes: 4194304,
+        vertices: 65535,
+        indices: 196608,
+        accessorElements: 196608,
+        primitives: 64,
+        nodes: 128,
+        meshes: 64,
+        materials: 8,
+        images: 8,
+        imageSide: 1024
+      },
+      gU = {
+        items: 1024,
+        perFile: 1024,
+        surfaces: 256,
+        few: 64,
+        bounds: 16,
+        attributeMembers: 32
+      },
+      pU = 1048576,
+      nU = "is not a binary glTF 2.0 file",
+      NU = "loads data from outside the file",
+      dU = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      AU = {
+        POSITION: "VEC3",
+        NORMAL: "VEC3",
+        TEXCOORD_0: "VEC2",
+        COLOR_0: "VEC4"
+      },
+      oU = {
+        type: "VEC2",
+        componentTypes: [5126, 5121, 5123]
+      },
+      WU = {
+        TANGENT: {
+          type: "VEC4",
+          componentTypes: [5126]
+        },
+        TEXCOORD_1: oU,
+        TEXCOORD_2: oU,
+        TEXCOORD_3: oU,
+        TEXCOORD_4: oU,
+        TEXCOORD_5: oU
+      },
+      KU = new Set(tU.f.map((UU => {
+        let [uU] = UU;
+        return uU
+      }))),
+      xU = {
+        1: "line",
+        2: "line loop",
+        3: "line strip",
+        5: "triangle strip",
+        6: "triangle fan"
+      },
+      LU = 5126;
 
-    function kU() {
-      return VU()('(()=>{var UU={d:(oU,yU)=>{for(var qU in yU)UU.o(yU,qU)&&!UU.o(oU,qU)&&Object.defineProperty(oU,qU,{enumerable:!0,get:yU[qU]})},o:(UU,oU)=>Object.prototype.hasOwnProperty.call(UU,oU),r:UU=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(UU,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(UU,"__esModule",{value:!0})}},oU={};UU.r(oU),UU.d(oU,{To:()=>yU,IT:()=>qU,default:()=>AU,initSync:()=>QU,BT:()=>RU});class yU{__destroy_into_raw(){const UU=this.__wbg_ptr;return this.__wbg_ptr=0,VU.unregister(this),UU}free(){const UU=this.__destroy_into_raw();JU.JEi4(UU,0)}So(UU){const oU=function(UU,oU){const yU=oU(1*UU.length,1)>>>0;return pU().set(UU,yU/1),GU=UU.length,yU}(UU,JU.nqxc),yU=GU;return JU.BQK0(this.__wbg_ptr,oU,yU)>>>0}do(){const UU=JU.Divi(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}io(){let UU,oU;try{const yU=JU.U8nY(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}ID(){return JU.sEm4(this.__wbg_ptr)>>>0}On(){return JU.YXTv(this.__wbg_ptr)>>>0}In(){let UU,oU;try{const yU=JU.COg2(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}wh(){const UU=JU.Bkk7(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}th(){const UU=JU.qbZw(this.__wbg_ptr);var oU,yU,qU=(oU=UU[0],yU=UU[1],oU>>>=0,ZU().subarray(oU/8,oU/8+yU)).slice();return JU.VGu3(UU[0],8*UU[1],8),qU}op(){return JU.aMeK(this.__wbg_ptr)>>>0}zC(UU){const oU=JU.LGEl(this.__wbg_ptr,UU);if(oU[1])throw FU(oU[0])}vC(){JU.OT72(this.__wbg_ptr)}gC(){JU.ugnT(this.__wbg_ptr)}NC(){const UU=JU.NuuN(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}IC(){return JU.VHZY(this.__wbg_ptr)>>>0}tC(){const UU=JU.AljA(this.__wbg_ptr);if(UU[1])throw FU(UU[0])}BC(UU,oU){const yU=JU.nGUt(this.__wbg_ptr,UU,oU);if(yU[1])throw FU(yU[0])}jC(UU){let oU,yU;try{const DU=JU.lWnf(this.__wbg_ptr,UU);var qU=DU[0],RU=DU[1];if(DU[3])throw qU=0,RU=0,FU(DU[2]);return oU=qU,yU=RU,nU(qU,RU)}finally{JU.VGu3(oU,yU,1)}}SC(UU){return JU.hCXJ(this.__wbg_ptr,UU)>>>0}dC(UU){return JU.f1EC(this.__wbg_ptr,UU)>>>0}GC(){const UU=JU.Ca5F(this.__wbg_ptr);var oU=kU(UU[0],UU[1]).slice();return JU.VGu3(UU[0],4*UU[1],4),oU}uC(){return 0!==JU.A5Ny(this.__wbg_ptr)}constructor(UU,oU,yU,qU,RU,DU){const kU=KU(UU,JU.nqxc,JU.I5t1),MU=GU,nU=wU(oU,JU.nqxc),TU=GU,hU=function(UU,oU){const yU=oU(8*UU.length,8)>>>0;return ZU().set(UU,yU/8),GU=UU.length,yU}(yU,JU.nqxc),PU=GU,pU=wU(qU,JU.nqxc),mU=GU,CU=wU(RU,JU.nqxc),eU=GU,lU=JU.dupH(kU,MU,nU,TU,hU,PU,pU,mU,CU,eU,DU);if(lU[2])throw FU(lU[1]);return this.__wbg_ptr=lU[0],VU.register(this,this.__wbg_ptr,this),this}XC(){let UU,oU;try{const yU=JU.RlaP(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}EC(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=wU(oU,JU.nqxc),DU=GU,VU=JU.rS14(this.__wbg_ptr,yU,qU,RU,DU);if(VU[1])throw FU(VU[0])}WC(){return JU.Hqd4(this.__wbg_ptr)>>>0}cC(){return JU.we8O(this.__wbg_ptr)>>>0}LC(){return JU.ovBS(this.__wbg_ptr)>>>0}xC(){return JU.r78f(this.__wbg_ptr)>>>0}warnings(){let UU,oU;try{const yU=JU.wTa6(this.__wbg_ptr);return UU=yU[0],oU=yU[1],nU(yU[0],yU[1])}finally{JU.VGu3(UU,oU,1)}}}function qU(UU,oU){const yU=KU(UU,JU.nqxc,JU.I5t1),qU=GU,RU=JU.Xae6(yU,qU,oU);if(RU[1])throw FU(RU[0])}function RU(){JU.mFfr()}function DU(){return{__proto__:null,mQNz:{__proto__:null,uCjx:function(UU,oU){return function(UU){CU===mU.length&&mU.push(mU.length+1);const oU=CU;return CU=mU[oU],mU[oU]=UU,oU}(Error(nU(UU,oU)))},aFdu:function(UU,oU){throw new Error(nU(UU,oU))},ZFB6:function(UU,oU){console.error(nU(UU,oU))}}}}Symbol.dispose&&(yU.prototype[Symbol.dispose]=yU.prototype.free);const VU="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((UU=>JU.JEi4(UU,1)));function kU(UU,oU){return UU>>>=0,hU().subarray(UU/4,UU/4+oU)}let MU=null;function ZU(){return null!==MU&&0!==MU.byteLength||(MU=new Float64Array(JU.memory.buffer)),MU}function nU(UU,oU){return function(UU,oU){sU+=oU,sU>=lU&&(eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),eU.decode(),sU=oU);return eU.decode(pU().subarray(UU,UU+oU))}(UU>>>0,oU)}let TU=null;function hU(){return null!==TU&&0!==TU.byteLength||(TU=new Uint32Array(JU.memory.buffer)),TU}let PU=null;function pU(){return null!==PU&&0!==PU.byteLength||(PU=new Uint8Array(JU.memory.buffer)),PU}let mU=new Array(1024).fill(void 0);mU.push(void 0,null,!0,!1);let CU=mU.length;function wU(UU,oU){const yU=oU(4*UU.length,4)>>>0;return hU().set(UU,yU/4),GU=UU.length,yU}function KU(UU,oU,yU){if(void 0===yU){const yU=rU.encode(UU),qU=oU(yU.length,1)>>>0;return pU().subarray(qU,qU+yU.length).set(yU),GU=yU.length,qU}let qU=UU.length,RU=oU(qU,1)>>>0;const DU=pU();let VU=0;for(;VU<qU;VU++){const oU=UU.charCodeAt(VU);if(oU>127)break;DU[RU+VU]=oU}if(VU!==qU){0!==VU&&(UU=UU.slice(VU)),RU=yU(RU,qU,qU=VU+3*UU.length,1)>>>0;const oU=pU().subarray(RU+VU,RU+qU);VU+=rU.encodeInto(UU,oU).written,RU=yU(RU,qU,VU,1)>>>0}return GU=VU,RU}function FU(UU){const oU=function(UU){return mU[UU]}(UU);return function(UU){UU<1028||(mU[UU]=CU,CU=UU)}(UU),oU}let eU=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});eU.decode();const lU=2146435072;let sU=0;const rU=new TextEncoder;"encodeInto"in rU||(rU.encodeInto=function(UU,oU){const yU=rU.encode(UU);return oU.set(yU),{read:UU.length,written:yU.length}});let aU,OU,JU,GU=0;function YU(UU,oU){return OU=UU,JU=UU.exports,aU=oU,MU=null,TU=null,PU=null,JU.T3kE(),JU}function QU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module:UU}=UU):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const oU=DU();UU instanceof WebAssembly.Module||(UU=new WebAssembly.Module(UU));return YU(new WebAssembly.Instance(UU,oU),UU)}async function AU(UU){if(void 0!==JU)return JU;void 0!==UU&&(Object.getPrototypeOf(UU)===Object.prototype?({module_or_path:UU}=UU):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const oU=DU();("string"===typeof UU||"function"===typeof Request&&UU instanceof Request||"function"===typeof URL&&UU instanceof URL)&&(UU=fetch(UU));const{instance:yU,module:qU}=await async function(UU,oU){if("function"===typeof Response&&UU instanceof Response){if(!UU.ok)throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching \'${UU.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(UU,oU)}catch(yU){if(!function(UU){switch(UU){case"basic":case"cors":case"default":return!0}return!1}(UU.type)||"application/wasm"===UU.headers.get("Content-Type"))throw yU;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",yU)}const qU=await UU.arrayBuffer();return await WebAssembly.instantiate(qU,oU)}{const yU=await WebAssembly.instantiate(UU,oU);return yU instanceof WebAssembly.Instance?{instance:yU,module:UU}:yU}}(await UU,oU);return YU(yU,qU)}let HU=null,bU=null;function xU(UU){if(null!==bU)throw bU;if(null===HU)try{const{memory:yU}=QU({module:UU});HU={wasm:oU,memory:yU}}catch(yU){throw bU=function(UU,oU){return new Error(`${UU}: ${oU instanceof Error?`${oU.name}: ${oU.message}`:String(oU)}`,{cause:oU})}("instantiate",yU),bU}return HU}function NU(UU){return UU instanceof Error?UU.message:String(UU)}const zU=0,vU=1,tU=2,gU=3,LU=4;Error;function IU(UU){return`the texture module didn\'t load (${NU(UU)})`}function BU(UU){return""===UU?[]:UU.split("\\0")}const jU=self;let SU=null,dU=null,uU=zU,XU=0;function EU(UU){const oU=performance.now();var yU,qU;(UU!==uU||oU-XU>=1e3)&&(uU=UU,XU=oU,jU.postMessage({type:"progress",stage:UU,wasmBytes:null!==(yU=null===(qU=dU)||void 0===qU?void 0:qU.buffer.byteLength)&&void 0!==yU?yU:0}))}const{FileReaderSync:WU}=self;function cU(UU){return(new WU).readAsDataURL(new Blob([UU],{type:"image/png"}))}function iU(UU,oU){jU.postMessage({type:"sheet",sheet:UU,pixels:oU},[oU.buffer])}function fU(UU){let oU;EU(vU);try{oU=xU(UU.module)}catch(VU){return void jU.postMessage({type:"failed",reason:IU(VU),moduleLoad:!0})}dU=oU.memory,EU(tU);const{assets:yU,layerCap:qU,warnings:RU,generator:DU}=function(UU,oU,yU,qU,RU,DU,VU){var kU;const{wasm:MU,memory:ZU}=UU,{strings:nU,blocks:TU,numbers:hU,index:PU,armour:pU}=oU,mU=new MU.To(nU,TU,hU,PU,pU,yU),CU=qU.sources.map((UU=>(null===DU||void 0===DU||DU(tU),mU.So(UU)))),wU=new Uint32Array(2*qU.sourceOfName.length);for(const[GU,YU]of qU.sourceOfName.entries())wU[2*GU]=GU,wU[2*GU+1]=CU[YU];mU.EC(qU.names,wU),null===DU||void 0===DU||DU(gU),mU.BC(RU,null!==(kU=null===VU||void 0===VU?void 0:VU.layers)&&void 0!==kU?kU:0),null===DU||void 0===DU||DU(LU);const KU={};for(const[GU,YU]of BU(mU.XC()).entries())null===DU||void 0===DU||DU(LU),KU[YU]=mU.jC(GU);const FU={},eU=mU.do(),lU=new Map;for(const[GU,YU]of BU(mU.io()).entries()){const UU=eU[GU];lU.has(UU)||(null===DU||void 0===DU||DU(LU),lU.set(UU,mU.jC(UU))),FU[YU]=lU.get(UU)}mU.vC();const sU=Array.from(mU.GC()),rU=[],aU=[],OU=(UU,oU)=>new Uint8ClampedArray(ZU.buffer,UU,oU).slice();if(VU){for(let UU=0;UU<sU.length;UU++)null===DU||void 0===DU||DU(LU),mU.zC(UU),mU.NC(),rU.push(VU.dataUrl(new Uint8Array(ZU.buffer,mU.LC(),mU.cC()))),VU.onSheet(UU,OU(mU.xC(),mU.WC()));mU.gC()}const JU=mU.IC();for(let GU=JU;GU<JU+mU.On();GU++)null===DU||void 0===DU||DU(LU),rU.push(mU.jC(GU)),aU.push(OU(mU.dC(GU),mU.SC(GU)));return{assets:{rotatedBlockTextures:KU,animatedBlockTextures:FU,blockAtlasArr:rU,blockAtlasPixels:aU,armourAtlas:mU.jC(mU.ID()),imagesPerAtlas:sU,blockAtlasWidth:mU.op()},layerCap:mU.uC()?RU:0,warnings:mU.warnings(),generator:mU}}(oU,UU.inputs,UU.isDefaultPack,{sources:UU.sources,names:UU.names,sourceOfName:UU.sourceOfName},UU.maxLayerWidth,EU,UU.sheetLayers>0?{layers:UU.sheetLayers,onSheet:iU,dataUrl:cU}:void 0);SU=DU,jU.postMessage({type:"required",assets:yU,layerCap:qU,warnings:RU},yU.blockAtlasPixels.map((UU=>UU.buffer)))}self.onmessageerror=()=>{jU.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=UU=>{let{data:oU}=UU;try{"required"===oU.type?fU(oU):function(){if(!SU)throw new Error("No required assets to follow");const{colours:UU,warnings:oU}=function(UU){return UU.tC(),{colours:{blocks:UU.In(),counts:UU.wh(),values:UU.th()},warnings:UU.warnings()}}(SU);jU.postMessage({type:"optional",...UU,warnings:oU},[UU.counts.buffer,UU.values.buffer])}()}catch(yU){const UU=NU(yU),oU=yU instanceof WebAssembly.RuntimeError?`wasm trapped (${UU})`:UU;jU.postMessage({type:"failed",reason:oU,stack:yU instanceof Error?yU.stack:void 0})}}})();', "Worker", void 0, yU.p + "generation.worker.3192c526.worker.js")
+    function eU(UU) {
+      return UU.toLocaleString("en-US")
     }
-    var MU = yU(38584),
-      ZU = yU(5068),
-      nU = yU(5093),
-      TU = yU(5084),
-      hU = yU(5044);
+
+    function bU(UU, uU, FU) {
+      return UU > uU ? `has ${eU(UU)} ${FU} (the limit is ${eU(uU)})` : null
+    }
+
+    function qU(UU, uU) {
+      return Number.isInteger(UU) && UU >= 0 && UU < (null !== uU && void 0 !== uU ? uU : 0)
+    }
+
+    function CU(UU) {
+      return Number.isInteger(UU) && UU >= 0
+    }
+
+    function vU(UU, uU) {
+      return void 0 !== UU && (!Array.isArray(UU) || UU.length > uU)
+    }
+
+    function iU(UU, uU) {
+      return "object" === typeof UU && null !== UU && Object.keys(UU).length > uU
+    }
+
+    function sU(UU) {
+      var uU;
+      return `${UU.normalized?"normalized ":""}${null!==(uU=tU.e[UU.componentType])&&void 0!==uU?uU:UU.componentType} ${UU.type}`
+    }
+
+    function GU(UU) {
+      const uU = uU => {
+        var FU;
+        return null !== (FU = UU[uU]) && void 0 !== FU ? FU : -1
+      };
+      return 255 === uU(0) && 216 === uU(1) ? "JPEG" : 82 === uU(0) && 73 === uU(1) && 87 === uU(8) && 69 === uU(9) ? "WebP" : 171 === uU(0) && 75 === uU(1) && 84 === uU(2) && 88 === uU(3) ? "KTX2" : "non-PNG"
+    }
 
     function PU(UU) {
-      return "" === UU ? [] : UU.split("\0")
+      return UU.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((uU, FU) => UU[FU] === uU)) && 73 === UU[12] && 72 === UU[13] && 68 === UU[14] && 82 === UU[15]
     }
 
-    function pU(UU) {
-      if ("" !== UU)
-        for (const oU of UU.split("\n")) console.error(oU)
+    function hU(UU) {
+      return /^[aeiou]/i.test(UU) ? `an ${UU}` : `a ${UU}`
     }
 
-    function mU(UU, oU) {
-      return async function(UU, oU) {
-        const yU = Object.keys(UU),
-          qU = [],
-          RU = new Map,
-          DU = new Uint32Array(yU.length);
-        for (const [VU, kU] of yU.entries()) {
-          const {
-            url: oU
-          } = UU[kU];
-          RU.has(oU) || (RU.set(oU, qU.length), qU.push(oU)), DU[VU] = RU.get(oU)
-        }
-        return {
-          sources: await oU(qU),
-          names: yU.join("\0"),
-          sourceOfName: DU
-        }
-      }(UU, (async UU => {
-        const yU = await async function(UU, oU) {
-          const yU = new AbortController,
-            qU = () => {
-              yU.abort()
-            };
-          oU.addEventListener("abort", qU);
-          try {
-            const oU = await Promise.all(UU.map((async UU => {
-              try {
-                const oU = await fetch(UU, {
-                  signal: yU.signal
-                });
-                if (!oU.ok) throw new Error(`HTTP ${oU.status}`);
-                return [UU, await oU.blob()]
-              } catch (oU) {
-                throw yU.abort(), new nU.m(nU.j.Fetch, `fetching ${UU} failed: ${(0,TU.c)(oU)}`)
-              }
-            })));
-            return new Map(oU)
-          } finally {
-            oU.removeEventListener("abort", qU)
-          }
-        }(UU.filter((UU => !UU.startsWith("data:"))), oU);
-        return Promise.all(UU.map((UU => {
-          var oU;
-          return (0, hU.c)(null !== (oU = yU.get(UU)) && void 0 !== oU ? oU : UU)
-        })))
-      }))
+    function EU(UU) {
+      const uU = UU.byteStride;
+      return void 0 === uU || Number.isInteger(uU) && uU >= 4 && uU <= 252 && uU % 4 === 0
     }
 
-    function CU(UU, oU) {
-      const yU = nU.m.from(UU, oU ? nU.j.Optional : nU.j.Error);
-      return yU.code !== nU.j.Fetch && yU.code !== nU.j.Error && (0, ZU.f)(yU.message), yU
+    function yU(UU, uU, FU) {
+      var tU, aU;
+      const gU = null === (tU = UU.bufferViews) || void 0 === tU ? void 0 : tU[FU];
+      if (!gU || !uU || 0 !== gU.buffer) return null;
+      const pU = null !== (aU = gU.byteOffset) && void 0 !== aU ? aU : 0;
+      return !CU(pU) || !CU(gU.byteLength) || pU + gU.byteLength > uU.byteLength ? null : uU.subarray(pU, pU + gU.byteLength)
     }
 
-    function wU(UU) {
-      return UU.message ? new Error(`the texture worker failed: ${UU.message}`) : new nU.m(nU.j.Load, "the texture worker failed to start")
-    }
-    class KU {
-      constructor(UU) {
-        this.worker = UU, this.failure = void 0, this.abandonStep = null, UU.addEventListener("error", (UU => {
-          UU.preventDefault(), this.failure ??= wU(UU)
-        }))
-      }
-      static async generateRequired(UU, oU, yU, DU) {
-        let VU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nU.e,
-          ZU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const hU = (0, MU.o)();
-        if (null !== hU) throw CU(new nU.m(nU.j.Load, hU), !1);
-        let PU;
-        const wU = new AbortController;
-        try {
-          PU = new KU(function() {
-            try {
-              return new kU
-            } catch (UU) {
-              throw new nU.m(nU.j.Load, `the texture worker failed to start: ${(0,TU.c)(UU)}`)
-            }
-          }());
-          const hU = (0, MU.e)().catch((UU => {
-              throw new nU.m(nU.j.Load, function(UU) {
-                return `the texture module didn't load (${(0,TU.c)(UU)})`
-              }(UU))
-            })),
-            CU = (async () => {
-              const DU = function(UU, oU, yU) {
-                const qU = [],
-                  RU = new Map,
-                  DU = UU => {
-                    let oU = RU.get(UU);
-                    return void 0 === oU && (oU = qU.length, qU.push(UU), RU.set(UU, oU)), oU
-                  },
-                  VU = [],
-                  kU = [],
-                  MU = new Map,
-                  ZU = (UU, oU) => {
-                    const yU = "object" === typeof UU && null !== UU && "animTextures" in UU ? UU.animTextures : void 0;
-                    if (!Array.isArray(yU) || !yU.every((UU => "string" === typeof UU))) throw new Error(`Block ${oU} has textureInfo the encoding doesn't cover`);
-                    VU.push(yU.length, ...yU.map(DU))
-                  };
-                let nU = 0;
-                for (const PU in UU) {
-                  const oU = UU[PU];
-                  VU.push(DU(PU));
-                  const yU = (oU.transTex ? 1 : 0) | (oU.bP ? 2 : 0) | (oU.particlesIgnoreBlack ? 4 : 0),
-                    qU = "string" === typeof oU.itemTexture ? DU(oU.itemTexture) : 4294967295,
-                    RU = `${yU},${qU}`,
-                    TU = oU.textureInfo,
-                    hU = MU.get(TU);
-                  if ((null === hU || void 0 === hU ? void 0 : hU.fields) !== RU)
-                    if (MU.set(TU, {
-                        entry: nU++,
-                        fields: RU
-                      }), VU.push(1, yU, qU), "string" === typeof TU) VU.push(1, DU(TU));
-                    else if (Array.isArray(TU)) {
-                    VU.push(3, TU.length);
-                    for (const UU of TU) "string" === typeof UU ? VU.push(0, DU(UU)) : "number" === typeof UU ? (VU.push(2, kU.length), kU.push(UU)) : (VU.push(1), ZU(UU, PU))
-                  } else TU ? (VU.push(2), ZU(TU, PU)) : VU.push(0);
-                  else VU.push(0, hU.entry), nU++
-                }
-                const TU = [];
-                for (const PU in oU) TU.push(DU(PU), oU[PU]);
-                const hU = new Uint32Array(yU.map(DU));
-                return {
-                  strings: qU.join("\0"),
-                  blocks: new Uint32Array(VU),
-                  numbers: new Float64Array(kU),
-                  index: new Uint32Array(TU),
-                  armour: hU
-                }
-              }(UU, oU, qU.e.map(RU.g));
-              return {
-                inputs: DU,
-                sources: await mU(yU, wU.signal)
-              }
-            })(),
-            [FU, {
-              inputs: eU,
-              sources: lU
-            }] = await Promise.all([hU, CU]),
-            sU = [eU.blocks.buffer, eU.numbers.buffer, eU.index.buffer, eU.armour.buffer, lU.sourceOfName.buffer];
-          for (const UU of lU.sources) sU.push(UU.buffer);
-          const rU = [],
-            {
-              assets: aU,
-              layerCap: OU,
-              warnings: JU
-            } = await PU.request({
-              type: "required",
-              module: FU,
-              inputs: eU,
-              isDefaultPack: DU,
-              maxLayerWidth: VU,
-              sheetLayers: ZU,
-              ...lU
-            }, sU, ((UU, oU) => {
-              rU[UU] = oU
-            }));
-          return ZU > 0 && (aU.blockAtlasPixels = function(UU, oU) {
-            const yU = [];
-            for (let qU = 0; qU < oU; qU++) {
-              const RU = UU[qU];
-              if (void 0 === RU) throw new Error(`the texture worker's sheet ${qU} of ${oU} didn't arrive`);
-              yU.push(RU)
-            }
-            return yU
-          }(rU, aU.imagesPerAtlas.length)), pU(JU), {
-            assets: aU,
-            layerCap: OU,
-            worker: PU
-          }
-        } catch (eU) {
-          var FU;
-          throw wU.abort(), null === (FU = PU) || void 0 === FU || FU.terminate(), CU(eU, !1)
-        }
-      }
-      async generateOptional() {
-        let UU;
-        try {
-          UU = await this.request({
-            type: "optional"
-          }, [])
-        } catch (oU) {
-          throw CU(oU, !0)
-        } finally {
-          this.terminate()
-        }
-        return pU(UU.warnings),
-          function(UU) {
-            let {
-              blocks: oU,
-              counts: yU,
-              values: qU
-            } = UU;
-            const RU = {};
-            let DU = 0;
-            for (const [VU, kU] of PU(oU).entries()) {
-              const UU = [];
-              for (let oU = 0; oU < yU[VU]; oU++, DU += 3) UU.push([qU[DU], qU[DU + 1], qU[DU + 2]]);
-              RU[kU] = UU
-            }
-            return RU
-          }(UU)
-      }
-      terminate() {
-        var UU;
-        this.worker.terminate(), null === (UU = this.abandonStep) || void 0 === UU || UU.call(this)
-      }
-      request(UU, oU, yU) {
-        return new Promise(((qU, RU) => {
-          if (void 0 !== this.failure) return void RU(this.failure);
-          let DU = nU.q.None,
-            VU = 0,
-            kU = null;
-          const MU = () => {
-            var UU;
-            null === (UU = kU) || void 0 === UU || UU.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
-          };
-          this.abandonStep = () => {
-            MU(), RU(new Error("the texture worker was terminated"))
-          }, this.worker.onmessage = oU => {
-            let {
-              data: ZU
-            } = oU;
-            var TU;
-            if ("progress" === ZU.type) return DU = ZU.stage, VU = ZU.wasmBytes, void(null === (TU = kU) || void 0 === TU || TU.restart(DU === nU.q.Generating ? nU.h : nU.i));
-            "sheet" === ZU.type && yU ? yU(ZU.sheet, ZU.pixels) : (MU(), "failed" === ZU.type ? RU(ZU.moduleLoad ? new nU.m(nU.j.Load, ZU.reason) : function(UU, oU) {
-              let {
-                reason: yU,
-                stack: qU
-              } = UU;
-              const RU = new Error(FU(yU, oU));
-              void 0 !== qU && (RU.stack = qU);
-              return RU
-            }(ZU, VU)) : ZU.type !== UU.type ? RU(new Error(`the texture worker answered ${ZU.type} to ${UU.type}`)) : qU(ZU))
-          }, this.worker.onerror = UU => {
-            MU(), RU(wU(UU))
-          }, this.worker.onmessageerror = () => {
-            MU(), RU(new Error("the texture worker's answer couldn't be read"))
-          };
-          try {
-            this.worker.postMessage(UU, oU), kU = (0, nU.s)((() => {
-              MU();
-              const oU = new nU.m("required" === UU.type ? `${nU.j.Stalled}${DU}` : nU.j.Optional, FU("the texture worker stopped responding", VU));
-              RU(oU)
-            }))
-          } catch (ZU) {
-            MU(), RU(ZU)
-          }
-        }))
-      }
+    function cU(UU, uU) {
+      var FU, aU, gU;
+      const pU = tU.k[uU.type],
+        nU = tU.d[uU.componentType];
+      if (!pU || !nU || !Number.isInteger(uU.count) || uU.count < 0) return !1;
+      if (void 0 === uU.bufferView) return !0;
+      const NU = null === (FU = UU.bufferViews) || void 0 === FU ? void 0 : FU[uU.bufferView],
+        dU = null !== (aU = uU.byteOffset) && void 0 !== aU ? aU : 0;
+      if (!NU || !CU(dU) || dU % nU !== 0) return !1;
+      const AU = pU * nU,
+        oU = null !== (gU = NU.byteStride) && void 0 !== gU ? gU : AU;
+      if (oU < AU) return !1;
+      return (0 === uU.count ? 0 : dU + oU * (uU.count - 1) + AU) <= NU.byteLength
     }
 
-    function FU(UU, oU) {
-      return oU > 0 ? `${UU}, its module's memory ${Math.round(oU/2**20)} MiB` : UU
-    }
-  },
-  38595: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => qU,
-      g: () => RU,
-      i: () => DU,
-      m: () => VU
-    });
-    const qU = 1024,
-      RU = 1024 * qU;
-
-    function DU(UU) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, UU / RU)))
+    function zU(UU) {
+      return UU > aU.fileBytes ? `is ${(UU/pU).toFixed(1)} MiB (the limit is ${aU.fileBytes/pU} MiB)` : null
     }
 
-    function VU(UU) {
-      return (UU / RU).toFixed(1)
-    }
-  },
-  38577: UU => {
-    UU.exports = function(UU, oU, yU, qU) {
-      var RU = self || window;
+    function JU(UU, uU) {
       try {
-        try {
-          var DU;
-          try {
-            DU = new RU.Blob([UU])
-          } catch (ZU) {
-            (DU = new(RU.BlobBuilder || RU.WebKitBlobBuilder || RU.MozBlobBuilder || RU.MSBlobBuilder)).append(UU), DU = DU.getBlob()
+        return function(UU, uU) {
+          var FU, pU, oU, eU, CU, zU, JU, SU, ZU, jU, QU, rU, IU, kU, BU, MU, XU;
+          const RU = Array.isArray(UU.extensionsUsed) && UU.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(UU, uU) {
+              var FU, tU;
+              const {
+                items: aU,
+                perFile: pU,
+                surfaces: nU,
+                few: NU,
+                bounds: dU,
+                attributeMembers: AU
+              } = gU;
+              if (vU(UU.extensionsRequired, NU) || vU(UU.animations, 1 / 0) || vU(UU.skins, 1 / 0)) return !0;
+              if (null !== (FU = UU.animations) && void 0 !== FU && FU.length || null !== (tU = UU.skins) && void 0 !== tU && tU.length) return !1;
+              if ([
+                  [UU.buffers, NU],
+                  [UU.scenes, NU],
+                  [UU.bufferViews, aU],
+                  [UU.accessors, aU],
+                  [UU.nodes, aU],
+                  [UU.meshes, aU],
+                  [UU.materials, nU],
+                  [UU.textures, nU],
+                  [UU.samplers, nU],
+                  [UU.images, nU]
+                ].some((UU => {
+                  let [uU, FU] = UU;
+                  return vU(uU, FU)
+                }))) return !0;
+              for (const gU of null !== (oU = UU.accessors) && void 0 !== oU ? oU : []) {
+                var oU, WU, KU;
+                if (Number.isInteger(gU.count) && (!Number.isSafeInteger(gU.count) || Object.is(gU.count, -0)) || vU(null !== (WU = gU.min) && void 0 !== WU ? WU : void 0, dU) || vU(null !== (KU = gU.max) && void 0 !== KU ? KU : void 0, dU)) return !0
+              }
+              for (const gU of null !== (xU = UU.scenes) && void 0 !== xU ? xU : []) {
+                var xU;
+                if (vU(gU.nodes, aU)) return !0
+              }
+              let LU = 0;
+              for (const gU of null !== (eU = UU.nodes) && void 0 !== eU ? eU : []) {
+                var eU, bU, qU;
+                if (vU(gU.children, pU)) return !0;
+                LU += null !== (bU = null === (qU = gU.children) || void 0 === qU ? void 0 : qU.length) && void 0 !== bU ? bU : 0
+              }
+              if (LU > pU) return !0;
+              let CU = 0;
+              for (const gU of null !== (sU = UU.meshes) && void 0 !== sU ? sU : []) {
+                var sU;
+                if (!Array.isArray(gU.primitives)) return !0;
+                if (CU += gU.primitives.length, CU > pU) return !0;
+                for (const UU of gU.primitives) {
+                  var GU;
+                  const FU = uU ? null === (GU = UU.extensions) || void 0 === GU ? void 0 : GU.KHR_draco_mesh_compression : void 0;
+                  if (iU(UU.attributes, AU) || iU(null === FU || void 0 === FU ? void 0 : FU.attributes, AU)) return !0
+                }
+              }
+              return !1
+            }(UU, RU)) return nU;
+          const fU = null === (FU = UU.asset) || void 0 === FU ? void 0 : FU.version;
+          if ("string" !== typeof fU || !/^2\.\d+/.test(fU)) return `uses glTF version ${null!==fU&&void 0!==fU?fU:"(none)"}`;
+          const lU = null === (pU = UU.asset) || void 0 === pU ? void 0 : pU.minVersion;
+          if (void 0 !== lU && "2.0" !== lU) return `uses glTF version ${lU}`;
+          for (const tU of null !== (OU = UU.extensionsRequired) && void 0 !== OU ? OU : []) {
+            var OU;
+            if (!dU.has(tU)) return `requires the glTF extension ${tU}`
           }
-          var VU = RU.URL || RU.webkitURL,
-            kU = VU.createObjectURL(DU),
-            MU = new RU[oU](kU, yU);
-          return VU.revokeObjectURL(kU), MU
-        } catch (ZU) {
-          return new RU[oU]("data:application/javascript,".concat(encodeURIComponent(UU)), yU)
-        }
-      } catch (ZU) {
-        if (!qU) throw Error("Inline worker is not supported");
-        return new RU[oU](qU, yU)
+          if (null !== (oU = UU.animations) && void 0 !== oU && oU.length) return "has animations";
+          if (null !== (eU = UU.skins) && void 0 !== eU && eU.length) return "uses skins";
+          const TU = null !== (CU = UU.buffers) && void 0 !== CU ? CU : [];
+          for (const [tU, aU] of TU.entries()) {
+            if (void 0 !== aU.uri) return NU;
+            if (tU > 0 || !uU) return nU
+          }
+          for (const [tU, aU] of(null !== (HU = UU.bufferViews) && void 0 !== HU ? HU : []).entries()) {
+            var HU;
+            if (!yU(UU, uU, tU) || !EU(aU)) return nU
+          }
+          const mU = null !== (zU = UU.accessors) && void 0 !== zU ? zU : [];
+          for (const tU of mU) {
+            if (void 0 !== tU.sparse) return "uses sparse accessors";
+            const uU = Number.isInteger(tU.count) ? bU(tU.count, aU.accessorElements, "elements in an accessor") : null;
+            if (uU) return uU;
+            if (!cU(UU, tU)) return nU
+          }
+          const wU = null !== (JU = UU.scenes) && void 0 !== JU ? JU : [];
+          if (1 !== wU.length) return `has ${wU.length} scenes`;
+          const YU = (0, tU.s)(UU);
+          if (void 0 !== YU && 0 !== YU) return nU;
+          const VU = null !== (SU = UU.nodes) && void 0 !== SU ? SU : [],
+            DU = null !== (ZU = UU.meshes) && void 0 !== ZU ? ZU : [],
+            Uu = null !== (jU = UU.materials) && void 0 !== jU ? jU : [],
+            uu = null !== (QU = UU.textures) && void 0 !== QU ? QU : [],
+            Fu = null !== (rU = UU.images) && void 0 !== rU ? rU : [],
+            tu = null !== (IU = null !== (kU = null !== (BU = bU(VU.length, aU.nodes, "nodes")) && void 0 !== BU ? BU : bU(DU.length, aU.meshes, "meshes")) && void 0 !== kU ? kU : bU(Uu.length, aU.materials, "materials")) && void 0 !== IU ? IU : bU(Fu.length, aU.images, "images");
+          if (tu) return tu;
+          const au = new Set;
+          for (const tU of VU)
+            for (const UU of null !== (gu = tU.children) && void 0 !== gu ? gu : []) {
+              var gu;
+              if (!qU(UU, VU.length) || au.has(UU)) return nU;
+              au.add(UU)
+            }
+          const pu = new Set,
+            nu = UU => {
+              var uU;
+              return !pu.has(UU) && (pu.add(UU), (null !== (uU = VU[UU].children) && void 0 !== uU ? uU : []).every(nu))
+            };
+          for (const tU of null !== (Nu = wU[0].nodes) && void 0 !== Nu ? Nu : []) {
+            var Nu;
+            if (!qU(tU, VU.length) || au.has(tU) || !nu(tU)) return nU
+          }
+          for (const tU of VU) {
+            if (void 0 !== tU.matrix) return "uses node matrices";
+            if (void 0 !== tU.skin) return "uses skins";
+            if (void 0 !== tU.weights) return "uses morph targets";
+            if (void 0 !== tU.mesh && !qU(tU.mesh, DU.length)) return nU;
+            const UU = [
+              [tU.translation, 3],
+              [tU.rotation, 4],
+              [tU.scale, 3]
+            ];
+            for (const [uU, FU] of UU)
+              if (void 0 !== uU && (!Array.isArray(uU) || uU.length !== FU || !uU.every((UU => Number.isFinite(UU))))) return nU
+          }
+          let du = -1,
+            Au = 0,
+            ou = 0,
+            Wu = null;
+          for (const aU of DU) {
+            if (void 0 !== aU.weights) return "uses morph targets";
+            if (0 === aU.primitives.length) return nU;
+            for (const FU of aU.primitives) {
+              var Ku, xu;
+              const aU = null !== (Ku = FU.mode) && void 0 !== Ku ? Ku : 4;
+              var Lu;
+              if (4 !== aU && 0 !== aU) return `uses ${null!==(Lu=xU[aU])&&void 0!==Lu?Lu:`mode ${aU}`} primitives`;
+              if (void 0 !== FU.targets) return "uses morph targets";
+              if (void 0 !== FU.material && !qU(FU.material, Uu.length)) return nU;
+              const gU = RU ? null === (xu = FU.extensions) || void 0 === xu ? void 0 : xu.KHR_draco_mesh_compression : void 0;
+              if (gU) {
+                if (4 !== aU) return "uses Draco-compressed points";
+                if (!yU(UU, uU, gU.bufferView) || "object" !== typeof gU.attributes) return nU
+              }
+              const pU = FU.attributes;
+              if ("object" !== typeof pU || null === pU) return nU;
+              if (void 0 === pU.POSITION) return "has a primitive with no positions";
+              if (!qU(pU.POSITION, mU.length)) return nU;
+              const NU = mU[pU.POSITION].count;
+              for (const [UU, uU] of Object.entries(pU)) {
+                if (!qU(uU, mU.length)) return nU;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(UU)) return "uses skins";
+                const FU = mU[uU],
+                  tU = AU[UU];
+                if (tU && (FU.componentType !== LU || FU.normalized || FU.type !== tU)) return `stores ${UU} as ${sU(FU)}`;
+                const aU = WU[UU];
+                if (aU && (FU.type !== aU.type || !aU.componentTypes.includes(FU.componentType) || FU.componentType === LU === !!FU.normalized)) return `stores ${UU} as ${sU(FU)}`;
+                if (KU.has(UU) && FU.count !== NU) return "has vertex attributes of different lengths"
+              }
+              if (gU) {
+                if (void 0 === FU.indices) return nU;
+                for (const uU in gU.attributes)
+                  if (KU.has(uU) && void 0 === pU[uU]) return nU;
+                if (void 0 === gU.attributes.POSITION) return nU;
+                const UU = qU(FU.indices, mU.length) ? mU[FU.indices].count : -1;
+                if (0 === UU) return nU;
+                if (-1 === du) du = gU.bufferView, Au = NU, ou = UU;
+                else {
+                  Wu ??= new Map([
+                    [du, [Au, ou]]
+                  ]);
+                  const uU = Wu.get(gU.bufferView);
+                  if (uU && (uU[0] !== NU || uU[1] !== UU)) return nU;
+                  Wu.set(gU.bufferView, null !== uU && void 0 !== uU ? uU : [NU, UU])
+                }
+              }
+              let dU = NU;
+              if (void 0 !== FU.indices) {
+                if (!qU(FU.indices, mU.length)) return nU;
+                const UU = mU[FU.indices];
+                if ("SCALAR" !== UU.type) return nU;
+                if (5121 === UU.componentType) return "uses 8-bit indices";
+                var eu;
+                if (5123 !== UU.componentType && 5125 !== UU.componentType) return `stores indices as ${null!==(eu=tU.e[UU.componentType])&&void 0!==eu?eu:UU.componentType}`;
+                if (!gU && void 0 === UU.bufferView) return nU;
+                dU = UU.count
+              }
+              if (4 === aU && dU % 3 !== 0) return nU
+            }
+          }
+          let bu = 0,
+            qu = 0,
+            Cu = 0;
+          for (let tU = 0; tU < VU.length; tU++) {
+            const UU = VU[tU].mesh;
+            if (void 0 !== UU && pu.has(tU))
+              for (const uU of DU[UU].primitives) Cu++, bu += mU[uU.attributes.POSITION].count, void 0 !== uU.indices && (qu += mU[uU.indices].count)
+          }
+          const vu = null !== (MU = null !== (XU = bU(bu, aU.vertices, "vertices")) && void 0 !== XU ? XU : bU(qu, aU.indices, "indices")) && void 0 !== MU ? MU : bU(Cu, aU.primitives, "primitives");
+          if (vu) return vu;
+          for (const tU of Uu) {
+            var iu, su;
+            if (void 0 !== tU.emissiveTexture) return "uses an emissive texture";
+            const uU = null !== (iu = tU.alphaMode) && void 0 !== iu ? iu : "OPAQUE";
+            if ("OPAQUE" !== uU && "MASK" !== uU && "BLEND" !== uU) return nU;
+            const FU = null === (su = tU.pbrMetallicRoughness) || void 0 === su ? void 0 : su.baseColorTexture;
+            if (FU) {
+              var Gu, Pu, hu, Eu, yu;
+              const uU = null !== (Gu = UU.extensionsUsed) && void 0 !== Gu && Gu.includes("KHR_texture_transform") ? null === (Pu = FU.extensions) || void 0 === Pu ? void 0 : Pu.KHR_texture_transform : void 0;
+              if (0 !== (null !== (hu = FU.texCoord) && void 0 !== hu ? hu : 0) || 0 !== (null !== (Eu = null === uU || void 0 === uU ? void 0 : uU.texCoord) && void 0 !== Eu ? Eu : 0)) return "uses a second UV set";
+              const tU = uu[FU.index];
+              if (!tU || !qU(tU.source, Fu.length) || void 0 !== tU.sampler && !qU(tU.sampler, null === (yu = UU.samplers) || void 0 === yu ? void 0 : yu.length)) return nU
+            }
+          }
+          for (const tU of Fu) {
+            if (void 0 !== tU.uri) return NU;
+            if (void 0 === tU.bufferView) return nU;
+            const FU = yU(UU, uU, tU.bufferView);
+            if (!FU) return nU;
+            if ("image/png" !== tU.mimeType) {
+              var cu, zu, Ju;
+              return `has ${hU(null!==(cu=null!==(zu={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(Ju=tU.mimeType)&&void 0!==Ju?Ju:""])&&void 0!==zu?zu:tU.mimeType)&&void 0!==cu?cu:"untyped")} image`
+            }
+            if (!PU(FU)) return `has ${hU(GU(FU))} image`;
+            const gU = new DataView(FU.buffer, FU.byteOffset, FU.byteLength),
+              pU = gU.getUint32(16),
+              dU = gU.getUint32(20);
+            if (pU > aU.imageSide || dU > aU.imageSide) return `has a ${pU} \xd7 ${dU} image (the limit is ${aU.imageSide})`
+          }
+          return null
+        }(UU, uU)
+      } catch {
+        return nU
       }
     }
+
+    function SU(UU) {
+      const uU = zU(UU.byteLength);
+      if (uU) return uU;
+      try {
+        const {
+          json: uU,
+          bin: FU
+        } = (0, tU.u)(UU);
+        return JU(uU, FU)
+      } catch (FU) {
+        if (FU instanceof tU.j) return FU.reason;
+        throw FU
+      }
+    }
+  },
+  36975: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => xU,
+      e: () => KU,
+      f: () => eU,
+      h: () => pU,
+      j: () => gU,
+      k: () => LU,
+      l: () => oU,
+      p: () => WU,
+      s: () => nU,
+      u: () => AU
+    });
+    const tU = 1179937895,
+      aU = 1313821514;
+    class gU extends Error {
+      constructor(UU) {
+        super(`GLB refused: it ${UU}`), this.reason = UU, this.name = "GlbRefused"
+      }
+    }
+    class pU extends Error {
+      constructor(UU) {
+        super(UU), this.name = "GlbError"
+      }
+    }
+
+    function nU(UU) {
+      return Reflect.get(UU, "scene")
+    }
+    const NU = 5130562,
+      dU = "is not a binary glTF 2.0 file";
+
+    function AU(UU) {
+      var uU;
+      const FU = UU instanceof Uint8Array ? UU : new Uint8Array(UU),
+        pU = function(UU) {
+          const uU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+          if (UU.byteLength < 20 || uU.getUint32(0, !0) !== tU || 2 !== uU.getUint32(4, !0)) return null;
+          const FU = Math.min(uU.getUint32(8, !0), UU.byteLength),
+            gU = uU.getUint32(12, !0);
+          if (uU.getUint32(16, !0) !== aU || 20 + gU > FU) return null;
+          let pU;
+          try {
+            pU = JSON.parse((new TextDecoder).decode(UU.subarray(20, 20 + gU)))
+          } catch {
+            return null
+          }
+          return "object" === typeof pU && null !== pU ? {
+            json: pU,
+            jsonEnd: 20 + gU,
+            length: FU
+          } : null
+        }(FU);
+      if (null === pU) throw new gU(dU);
+      const nU = pU.json,
+        {
+          jsonEnd: AU,
+          length: oU
+        } = pU,
+        WU = new DataView(FU.buffer, FU.byteOffset, FU.byteLength);
+      let KU = -1,
+        xU = 0;
+      for (let tU = AU; tU < oU;) {
+        if (tU + 8 > oU) throw new gU(dU);
+        const UU = WU.getUint32(tU, !0),
+          uU = WU.getUint32(tU + 4, !0);
+        if (tU + 8 + UU > oU || uU === aU || uU === NU && -1 !== KU) throw new gU(dU);
+        uU === NU && (KU = tU + 8, xU = UU), tU += 8 + UU
+      }
+      let LU = null;
+      const eU = null === (uU = nU.buffers) || void 0 === uU ? void 0 : uU[0];
+      if (-1 !== KU && eU && void 0 === eU.uri) {
+        if (!(eU.byteLength >= 0) || eU.byteLength > xU) throw new gU(dU);
+        LU = new Uint8Array(FU.buffer, FU.byteOffset + KU, eU.byteLength)
+      }
+      return {
+        json: nU,
+        bin: LU,
+        fileBytes: FU.byteLength
+      }
+    }
+
+    function oU(UU) {
+      const uU = UU.slice(UU.indexOf(",") + 1),
+        FU = Uint8Array.fromBase64;
+      if (FU) return FU(uU).buffer;
+      const tU = atob(uU),
+        aU = new Uint8Array(tU.length);
+      for (let gU = 0; gU < tU.length; gU++) aU[gU] = tU.charCodeAt(gU);
+      return aU.buffer
+    }
+    async function WU(UU) {
+      if (UU.startsWith("data:")) return oU(UU);
+      const uU = await fetch(UU);
+      if (!uU.ok) throw new pU(`fetching ${UU} failed: ${uU.status} ${uU.statusText}`);
+      return await uU.arrayBuffer()
+    }
+    const KU = {
+        5120: "i8",
+        5121: "u8",
+        5122: "i16",
+        5123: "u16",
+        5125: "u32",
+        5126: "f32"
+      },
+      xU = {
+        5120: 1,
+        5121: 1,
+        5122: 2,
+        5123: 2,
+        5125: 4,
+        5126: 4
+      },
+      LU = {
+        SCALAR: 1,
+        VEC2: 2,
+        VEC3: 3,
+        VEC4: 4,
+        MAT2: 4,
+        MAT3: 9,
+        MAT4: 16
+      },
+      eU = [
+        ["POSITION", "position"],
+        ["NORMAL", "normal"],
+        ["TANGENT", "tangent"],
+        ["TEXCOORD_0", "uv"],
+        ["TEXCOORD_1", "uv2"],
+        ["TEXCOORD_2", "uv3"],
+        ["TEXCOORD_3", "uv4"],
+        ["TEXCOORD_4", "uv5"],
+        ["TEXCOORD_5", "uv6"],
+        ["COLOR_0", "color"]
+      ]
   }
 };
 Object.freeze(modules);

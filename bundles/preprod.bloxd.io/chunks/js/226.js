@@ -1,806 +1,1131 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  39191: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      default: () => Ro
+  43222: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU,
+      g: () => aU
     });
-    var qU = yU(68),
-      RU = yU(1877),
-      DU = yU(411),
-      VU = yU(1486),
-      kU = yU(1968),
-      MU = yU(1521),
-      ZU = yU(1891),
-      nU = yU(1860),
-      TU = yU(4176);
-    const hU = {
-      retries: 2,
-      minTimeout: 2e3
-    };
-    var PU = yU(1361),
-      pU = yU(1966),
-      mU = yU(1369),
-      CU = yU(2306),
-      wU = yU(1440),
-      KU = yU(1477),
-      FU = yU(3924),
-      eU = yU(5395),
-      lU = yU(1812),
-      sU = yU(1799),
-      rU = yU(1870),
-      aU = yU(4104),
-      OU = yU(4123),
-      JU = yU(15895),
-      GU = yU(3528),
-      YU = yU(1350),
-      QU = yU.n(YU),
-      AU = yU(1721),
-      HU = yU(1548);
-
-    function bU(UU) {
-      let {
-        icon: oU,
-        label: yU,
-        value: qU
-      } = UU;
-      return (0, HU.jsxs)("div", {
-        className: "PlayerProfileStat",
-        children: [(0, HU.jsx)(AU.c, {
-          name: oU,
-          className: "PlayerProfileStatIcon"
-        }), (0, HU.jsxs)("div", {
-          className: "PlayerProfileStatText",
-          children: [(0, HU.jsx)("div", {
-            className: "PlayerProfileStatLabel SmallTextLight",
-            children: yU
-          }), (0, HU.jsx)("div", {
-            className: "PlayerProfileStatValue",
-            children: qU
-          })]
-        })]
-      })
+    const tU = "The world isn't loaded, so no blocks can be seen.",
+      aU = "The world isn't loaded, so nothing in it can be seen."
+  },
+  42462: (UU, uU, FU) => {
+    function tU(UU) {
+      return !(!UU.lobbyLeaderboardInfo && !UU.lobbyManage)
     }
-    var xU = yU(36318),
-      NU = yU(5782),
-      zU = yU(1510),
-      vU = yU(1687);
-    var tU = yU(4961),
-      gU = yU(1695);
-
-    function LU(UU, oU, yU) {
-      const qU = [];
-      for (let RU = yU - (0, NU.r)(yU); RU + NU.d > oU; RU -= NU.d) {
-        const DU = [];
-        for (let qU = RU; qU < RU + NU.d; qU++) DU.push(qU < oU || qU > yU ? null : {
-          day: qU,
-          played: UU.has(qU)
-        });
-        qU.push({
-          start: RU,
-          days: DU
-        })
+    FU.d(uU, {
+      d: () => tU
+    })
+  },
+  40105: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => aU,
+      i: () => tU
+    });
+    const tU = 3,
+      aU = {
+        recording: !1,
+        clipping: !1,
+        hasClipBuffer: !1,
+        seconds: 0
       }
-      return qU
-    }
-    const IU = {
-      one: "st",
-      two: "nd",
-      few: "rd",
-      other: "th"
-    };
+  },
+  40108: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU,
+      g: () => aU
+    });
+    let tU = () => null;
 
-    function BU(UU, oU) {
-      var yU;
-      const qU = new Date(oU * DU.l);
-      if (UU !== zU.d.ENGLISH) return new Intl.DateTimeFormat(UU, {
-        month: "short",
-        day: "numeric",
-        timeZone: "UTC"
-      }).format(qU);
-      const RU = qU.getUTCDate(),
-        VU = null !== (yU = IU[new Intl.PluralRules("en", {
-          type: "ordinal"
-        }).select(RU)]) && void 0 !== yU ? yU : "th";
-      return `${new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(qU)} ${RU}${VU}`
-    }
-    const jU = {
-      anyone: "homePage:profileVisibilityAnyone",
-      friends: "homePage:profileVisibilityFriends",
-      self: "homePage:profileVisibilitySelf"
-    };
-
-    function SU(UU) {
-      return UU instanceof HTMLElement && void 0 !== UU.dataset.day ? {
-        element: UU,
-        day: Number(UU.dataset.day)
-      } : null
-    }
-    const dU = (0, qU.memo)((function(UU) {
-      var oU;
-      let {
-        playDays: yU,
-        hidden: RU,
-        extraPlayedDay: VU,
-        savedVisibility: kU,
-        userContext: MU,
-        onVisibilitySaved: ZU
-      } = UU;
-      const {
-        t: TU,
-        selectedLanguage: hU
-      } = (0, wU.J)(), [PU, pU] = (0, qU.useState)("last12Months"), [mU, CU] = (0, qU.useState)(null), {
-        visibility: KU,
-        setVisibility: FU
-      } = function(UU, oU, yU) {
-        const [RU, DU] = (0, qU.useState)(null), VU = (0, qU.useRef)(0), kU = (0, qU.useRef)(null), MU = (0, qU.useRef)(Promise.resolve()), ZU = (0, qU.useRef)(!0);
-        return (0, qU.useEffect)((() => (ZU.current = !0, () => {
-          ZU.current = !1
-        })), []), {
-          visibility: null === oU ? null : null !== RU && void 0 !== RU ? RU : oU,
-          setVisibility: (0, qU.useCallback)((oU => {
-            const qU = ++VU.current;
-            DU(oU), MU.current = MU.current.then((() => nU.b.setPlayDaysVisibility(UU, oU))).then((() => {
-              kU.current = oU, qU === VU.current && yU()
-            }), (UU => {
-              var oU;
-              (console.error("Failed to set play days visibility", UU), qU === VU.current) && (ZU.current && (DU(kU.current), vU.NotificationProvider.showAlertPopup({
-                title: null !== (oU = null === UU || void 0 === UU ? void 0 : UU.errorMessageForUser) && void 0 !== oU ? oU : "general:error",
-                confirmText: "general:ok"
-              })), yU().then((UU => {
-                UU && ZU.current && qU === VU.current && DU(null)
-              })))
-            }))
-          }), [UU, yU])
-        }
-      }(MU, kU, ZU), {
-        played: eU,
-        lastDay: lU
-      } = (0, qU.useMemo)((() => {
-        const UU = new Set((0, NU.o)(yU));
-        return null !== VU && UU.add(VU), {
-          played: UU,
-          lastDay: Math.max((0, NU.m)(), ...UU)
-        }
-      }), [yU, VU]), sU = (0, NU.v)(lU), {
-        weeks: rU,
-        daysPlayed: aU,
-        streak: OU
-      } = (0, qU.useMemo)((() => {
-        const {
-          first: UU,
-          last: oU
-        } = (0, NU.l)(PU, lU);
-        let yU = 0;
-        for (const qU of eU) qU >= UU && qU <= oU && yU++;
-        return {
-          weeks: LU(eU, UU, oU),
-          daysPlayed: yU,
-          streak: (0, NU.j)(eU, lU)
-        }
-      }), [eU, lU, PU]), JU = (0, qU.useMemo)((() => {
-        const UU = [{
-          value: "last12Months",
-          label: TU("homePage:profileDaysPlayedLast12Months")
-        }];
-        for (let oU = sU; oU >= NU.g; oU--) UU.push({
-          value: String(oU),
-          label: String(oU)
-        });
-        return UU
-      }), [sU, TU]), GU = (0, qU.useMemo)((() => new Intl.DateTimeFormat(hU.code, {
-        month: "short",
-        timeZone: "UTC"
-      })), [hU.code]), YU = (0, qU.useMemo)((() => NU.y.map((UU => ({
-        value: UU,
-        label: TU(jU[UU])
-      })))), [TU]), AU = (0, qU.useCallback)((UU => {
-        if ("mouse" !== UU.pointerType) return;
-        const oU = SU(UU.target),
-          yU = UU.target === UU.currentTarget || UU.target instanceof HTMLElement && UU.target.classList.contains("PlayerProfilePlayGraphWeek");
-        null === oU && yU || CU(oU)
-      }), []), bU = (0, qU.useCallback)((UU => {
-        "mouse" === UU.pointerType && CU(null)
-      }), []), xU = (0, qU.useCallback)((UU => {
-        CU(SU(UU.target))
-      }), []), zU = (0, qU.useCallback)((() => {
-        CU(null)
-      }), []);
-      return (0, HU.jsxs)("div", {
-        className: "PlayerProfilePlayGraph",
-        children: [RU && (0, HU.jsxs)(HU.Fragment, {
-          children: [(0, HU.jsx)("div", {
-            className: "PlayerProfilePlayGraphTitle SmallTextBold",
-            children: TU("homePage:profileDaysPlayed")
-          }), (0, HU.jsx)("div", {
-            className: "PlayerProfilePlayGraphHidden",
-            children: TU("homePage:profileDaysPlayedHidden")
-          })]
-        }), !RU && (0, HU.jsxs)(HU.Fragment, {
-          children: [(0, HU.jsxs)("div", {
-            className: "PlayerProfilePlayGraphHeader",
-            children: [(0, HU.jsx)("div", {
-              className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: 1 === aU ? TU("homePage:profileDaysPlayedCountOne") : TU("homePage:profileDaysPlayedCount", {
-                count: aU.toLocaleString(hU.code)
-              })
-            }), OU > 0 && (0, HU.jsx)("div", {
-              className: "PlayerProfilePlayGraphStreak SmallTextLight",
-              children: TU("homePage:profileDaysPlayedStreak", {
-                count: OU.toLocaleString(hU.code)
-              })
-            }), (0, HU.jsxs)("div", {
-              className: "PlayerProfilePlayGraphControls",
-              children: [(0, HU.jsx)(tU.c, {
-                options: JU,
-                value: null !== (oU = JU.find((UU => UU.value === String(PU)))) && void 0 !== oU ? oU : JU[0],
-                onChange: UU => {
-                  CU(null), pU("last12Months" === UU.value ? "last12Months" : Number(UU.value))
-                },
-                compact: !0,
-                keyboard: !0
-              }), null !== KU && (0, HU.jsx)(tU.c, {
-                options: YU,
-                value: KU,
-                label: TU("homePage:profileVisibility"),
-                onChange: UU => {
-                  UU.value !== KU && FU(UU.value)
-                },
-                compact: !0,
-                keyboard: !0
-              })]
-            })]
-          }), (0, HU.jsx)("div", {
-            className: "PlayerProfilePlayGraphWeeks",
-            onPointerOver: AU,
-            onPointerLeave: bU,
-            onClick: xU,
-            children: rU.map((UU => {
-              let {
-                start: oU,
-                days: yU
-              } = UU;
-              const qU = function(UU) {
-                for (const oU of UU)
-                  if (null !== oU && 1 === new Date(oU.day * DU.l).getUTCDate()) return oU.day;
-                return null
-              }(yU);
-              return (0, HU.jsxs)("div", {
-                className: "PlayerProfilePlayGraphWeek",
-                children: [(0, HU.jsx)("div", {
-                  className: "PlayerProfilePlayGraphMonth",
-                  children: null === qU ? null : GU.format(qU * DU.l)
-                }), yU.map(((UU, oU) => (0, HU.jsx)("div", {
-                  className: QU()("PlayerProfilePlayGraphDay", {
-                    PlayerProfilePlayGraphPlayed: null === UU || void 0 === UU ? void 0 : UU.played,
-                    PlayerProfilePlayGraphOutside: null === UU,
-                    PlayerProfilePlayGraphShown: null !== UU && UU.day === (null === mU || void 0 === mU ? void 0 : mU.day)
-                  }),
-                  "data-day": null === UU ? void 0 : UU.day
-                }, oU)))]
-              }, oU)
-            }))
-          }), null !== mU && (0, HU.jsx)(gU.l, {
-            reference: mU.element,
-            placement: "top",
-            className: "",
-            onPressOutside: zU,
-            children: BU(hU.code, mU.day)
-          })]
-        })]
-      })
-    }));
-    var uU = yU(5775),
-      XU = yU(21),
-      EU = yU(2335),
-      WU = yU(4338),
-      cU = yU(2436),
-      iU = yU(5481),
-      fU = yU(99),
-      Uo = yU(5922);
-    const oo = [JU],
-      yo = (0, FU.b)() ? (0, qU.lazy)((() => Promise.all([yU.e(276), yU.e(334), yU.e(275), yU.e(278), yU.e(335), yU.e(249)]).then((() => yU(54064))))) : null;
-
-    function qo(UU) {
-      var oU;
-      let {
-        profile: yU
-      } = UU;
-      const {
-        t: qU,
-        selectedLanguage: RU
-      } = (0, wU.J)();
-      let VU = qU("homePage:profileUnknown");
-      if (yU.lastOnline) {
-        const UU = (0, wU.p)(RU.code, "homePage:profileTimeAgo");
-        VU = qU("homePage:profileTimeAgo", {
-          time: (0, DU.wb)(UU, yU.lastOnline, Date.now())
-        })
-      }
-      let kU = qU("homePage:profileUnknown");
-      yU.accountCreatedAt && (kU = new Date(yU.accountCreatedAt).toLocaleDateString(void 0, {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      }));
-      const MU = null !== (oU = yU.matchesPlayed) && void 0 !== oU ? oU : 0;
-      return (0, HU.jsxs)("div", {
-        className: "PlayerProfileStats",
-        children: [(0, HU.jsx)(bU, {
-          icon: "hourglass",
-          label: qU("homePage:profileTimePlayed"),
-          value: (0, WU.b)(yU.totalPlayMinutes)
-        }), (0, HU.jsx)(bU, {
-          icon: "wifi",
-          label: qU("homePage:profileLastOnline"),
-          value: VU
-        }), (0, HU.jsx)(bU, {
-          icon: "calendar",
-          label: qU("homePage:profileJoined"),
-          value: kU
-        }), MU > 0 && (0, HU.jsx)(bU, {
-          icon: "swords",
-          label: qU("homePage:profileMatchesPlayed"),
-          value: MU.toLocaleString()
-        })]
-      })
+    function aU(UU) {
+      tU = UU
     }
 
-    function Ro() {
-      var UU;
-      const {
-        t: oU
-      } = (0, wU.J)(), yU = (0, rU.useNavigatePreserveSearch)(), FU = (0, PU.e)(), {
-        playerName: JU,
-        playerUrlName: YU
-      } = (0, RU.x)(), bU = (0, RU.s)(), NU = (0, VU.e)(bU.pathname), zU = NU && ("urlId" in NU ? `urlId:${NU.urlId}` : `name:${NU.lowerCaseName}`), vU = (0, qU.useRef)(zU);
-      vU.current = zU;
-      const {
-        userContext: tU,
-        isUserContextUpdating: gU
-      } = (0, mU.c)(), LU = (0, qU.useRef)(null), IU = (0, qU.useRef)(null), BU = (0, qU.useRef)(null), jU = (0, qU.useRef)(!1), SU = (0, qU.useRef)(null), WU = (0, qU.useRef)((0, DU.Mc)(oo)), [Ro, Do] = (0, qU.useState)((() => {
-        const UU = NU && OU.c.peek(tU, NU);
-        return UU ? {
-          status: "loaded",
-          profile: UU,
-          playerKey: zU
-        } : {
-          status: "loading"
-        }
-      })), [Vo, ko] = (0, qU.useState)(0);
-      (0, qU.useEffect)(aU.i, []), (0, qU.useEffect)((() => {
-        EU.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), XU.e.set({
-          gameState: "landingPage",
-          openEverythingMenuName: null,
-          openInGameMenuName: null
-        })
-      }), [bU.key]);
-      const Mo = () => {
-        const UU = (0, rU.getPreviousLocation)();
-        null === UU || UU.startsWith("/play") ? (0, rU.navigateToHomePage)() : yU(-1)
-      };
-      (0, Uo.d)(Mo), (0, qU.useEffect)((() => {
-        var UU;
-        if (gU) return;
-        if (!NU) return void Do({
-          status: "notFound",
-          playerKey: zU
-        });
-        const oU = "urlId" in NU && (null === (UU = IU.current) || void 0 === UU ? void 0 : UU.urlId) === NU.urlId && BU.current === tU;
-        if (oU && jU.current) return;
-        const yU = oU ? null : OU.c.peek(tU, NU);
-        let qU = !1;
-        const RU = UU => "loaded" === UU.status && (UU.playerKey === zU || "urlId" in NU && UU.profile.urlId === NU.urlId);
-        return yU ? (BU.current = tU, jU.current = !1, Do({
-          status: "loaded",
-          profile: yU,
-          playerKey: zU
-        }), OU.c.invalidate(NU)) : Do((UU => RU(UU) ? UU : {
-          status: "loading"
-        })), async function(UU, oU) {
-          if ("lowerCaseName" in oU && oU.lowerCaseName.length > MU.k) return {
-            status: "notFound"
-          };
-          try {
-            return {
-              status: "loaded",
-              profile: await nU.b.getPlayerProfile(UU, oU, hU)
-            }
-          } catch (yU) {
-            return (0, TU.d)(yU) ? {
-              status: "notFound"
-            } : (console.error("Failed to load user profile", yU), {
-              status: "failed"
-            })
-          }
-        }(tU, NU).then((UU => {
-          qU || ("loaded" === UU.status && (BU.current = tU, jU.current = !0), Do((oU => "failed" === UU.status && RU(oU) ? oU : {
-            ...UU,
-            playerKey: zU
-          })))
-        })), () => {
-          qU = !0
-        }
-      }), [gU, zU, tU, Vo]);
-      const Zo = "loading" === Ro.status || Ro.playerKey === zU || "loaded" === Ro.status && !!NU && "urlId" in NU && Ro.profile.urlId === NU.urlId ? Ro : {
-          status: "loading"
-        },
-        no = "loaded" === Zo.status ? Zo.profile : null,
-        To = "loading" === Zo.status ? null : function(UU) {
-          if ("loaded" === UU.status) {
-            const {
-              profile: oU
-            } = UU;
-            return (0, ZU.V)({
-              urlId: oU.urlId,
-              name: oU.player.name,
-              ranks: oU.player.ranks,
-              socialLinks: oU.socialLinks
-            })
-          }
-          return "notFound" === UU.status ? (0, ZU.db)() : null
-        }(Zo),
-        ho = null !== no && void 0 !== no && no.urlId ? (0, VU.i)({
-          urlId: no.urlId,
-          name: no.player.name
-        }) : null;
-      (0, pU.d)(ho);
-      const Po = null !== no && void 0 !== no && no.player.cosmetics.profileEffect ? GU.g[no.player.cosmetics.profileEffect] : void 0,
-        po = null !== no && !gU && tU.getPlayerName().toLowerCase() === no.player.name.toLowerCase(),
-        mo = (0, cU.e)(null === no || void 0 === no ? void 0 : no.player.name),
-        Co = po && tU.playerHasRank("youtuber");
-      IU.current = no;
-      const wo = (0, qU.useCallback)((() => {
-          if (!NU) return Promise.resolve(!1);
-          OU.c.invalidate(NU);
-          const UU = OU.c.get(tU, NU).then((oU => {
-            const yU = SU.current;
-            return yU && yU !== UU ? yU : vU.current === zU && (jU.current = !0, Do({
-              status: "loaded",
-              profile: oU,
-              playerKey: zU
-            }), !0)
-          })).catch((oU => {
-            console.error("Failed to refresh user profile", oU);
-            const yU = SU.current;
-            return !(!yU || yU === UU) && yU
-          }));
-          return SU.current = UU, UU
-        }), [zU, tU]),
-        Ko = (0, qU.useCallback)((() => {
-          var UU;
-          const oU = IU.current;
-          return !(!oU || null === (UU = LU.current) || void 0 === UU || !UU.isReady()) && (LU.current.setAllCosmetics(oU.player.cosmetics), !0)
-        }), []);
-      return (0, qU.useEffect)((() => {
-        if (!no) return;
-        let UU, oU = !1;
-        const yU = () => {
-          oU || Ko() || (UU = setTimeout(yU, 100))
-        };
-        return yU(), () => {
-          oU = !0, clearTimeout(UU)
-        }
-      }), [no, Ko]), (0, HU.jsxs)("div", {
-        className: QU()("PlayerProfile", {
-          PlayerProfilePortrait: FU
-        }),
-        children: [To && (0, HU.jsx)(kU.e, {
-          meta: To
-        }), (0, HU.jsxs)("div", {
-          className: "PlayerProfileBackgroundContainer",
-          children: [Po && (0, HU.jsx)(Po, {}), !Po && (0, HU.jsx)("div", {
-            className: "PlayerProfileBackground",
-            style: {
-              backgroundImage: `url(${WU.current})`
-            }
-          })]
-        }), (0, HU.jsxs)("div", {
-          className: "PlayerProfileHeader",
-          children: [(0, HU.jsx)(sU.c, {
-            onClick: Mo,
-            children: oU("general:back")
-          }), no && !gU && !po && fU.featureFlags.useSocialFeatures && (0, HU.jsx)("div", {
-            className: "PlayerProfileExclusionActions",
-            children: (0, HU.jsx)(iU.e, {
-              playerName: no.player.name,
-              className: "SmallTextLight"
-            })
-          })]
-        }), "loading" === Zo.status && (0, HU.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, HU.jsx)(lU.b, {})
-        }), ("notFound" === Zo.status || "failed" === Zo.status) && (0, HU.jsxs)("div", {
-          className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, HU.jsx)(AU.c, {
-            name: "face-dizzy"
-          }), (0, HU.jsx)("div", {
-            className: "PlayerProfileErrorText",
-            children: "notFound" === Zo.status ? oU("socialBar:playerNotFound", {
-              playerName: null !== YU && void 0 !== YU ? YU : JU
-            }) : oU("playerProfile:loadFailed")
-          }), "failed" === Zo.status && (0, HU.jsx)(sU.e, {
-            onClick: () => {
-              ko((UU => UU + 1))
-            },
-            children: oU("general:tryAgain")
-          })]
-        }), no && (0, HU.jsxs)("div", {
-          className: QU()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== yo
-          }),
-          children: [(0, HU.jsxs)("div", {
-            className: "PlayerProfileLeft",
-            children: [(0, HU.jsx)("div", {
-              className: "PlayerProfileName FullyFancyText",
-              children: (0, HU.jsx)(CU.c, {
-                text: (0, KU.u)(no.player.ranks, no.player.name, no.player.nameColour),
-                friendBadgeFor: mo ? no.player.name : void 0
-              })
-            }), (0, HU.jsx)("div", {
-              className: "PlayerProfileModel",
-              children: (0, HU.jsx)(qU.Suspense, {
-                fallback: (0, HU.jsx)("div", {
-                  className: "PlayerProfileModelLoading",
-                  children: (0, HU.jsx)(lU.b, {})
-                }),
-                children: (0, HU.jsx)(aU.e, {
-                  ref: LU,
-                  onReady: () => {
-                    Ko()
-                  }
-                })
-              })
-            })]
-          }), (0, HU.jsxs)("div", {
-            className: "PlayerProfileRight",
-            children: [(0, HU.jsx)(qo, {
-              profile: no
-            }), void 0 !== no.playDays && (0, HU.jsx)(dU, {
-              playDays: no.playDays,
-              hidden: !0 === no.playDaysHidden,
-              extraPlayedDay: po && void 0 !== no.playDaysVisibility ? (0, uU.d)(no.player.name) : null,
-              savedVisibility: null !== (UU = no.playDaysVisibility) && void 0 !== UU ? UU : null,
-              userContext: tU,
-              onVisibilitySaved: wo
-            }, no.player.name), yo && (0, HU.jsx)(qU.Suspense, {
-              fallback: null,
-              children: (0, HU.jsx)(yo, {
-                player: no.player,
-                isOwnProfile: po
-              })
-            }), (no.socialLinks.length > 0 || Co) && (0, HU.jsx)(xU.c, {
-              socialLinks: no.socialLinks,
-              editable: Co,
-              userContext: tU,
-              onLinksUpdated: wo
-            }), (0, HU.jsxs)("div", {
-              className: "PlayerProfileGames",
-              children: [(0, HU.jsx)("div", {
-                className: "PlayerProfileGamesTitle SmallTextBold",
-                children: oU("homePage:profileReleasedGames")
-              }), 0 === no.releasedGames.length && (0, HU.jsx)("div", {
-                className: "PlayerProfileNoGames",
-                children: oU("homePage:profileNoReleasedGames")
-              }), no.releasedGames.length > 0 && (0, HU.jsx)("div", {
-                className: "PlayerProfileGamesGrid",
-                children: no.releasedGames.map((UU => (0, HU.jsx)(eU.d, {
-                  source: {
-                    type: "preview",
-                    preview: UU
-                  },
-                  gameWidth: "100%",
-                  useLongRatio: !0,
-                  hideFavourites: !0,
-                  entrySource: "other"
-                }, UU.schematicId)))
-              })]
-            })]
-          })]
-        })]
-      })
+    function gU(UU, uU) {
+      return tU(UU, uU)
     }
   },
-  36318: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU
+  44389: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => LU,
+      h: () => CU,
+      j: () => qU,
+      l: () => eU
     });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(6013),
-      VU = yU(1440),
-      kU = yU(1721),
-      MU = yU(1799),
-      ZU = yU(1860),
-      nU = yU(1687),
-      TU = yU(3909),
-      hU = yU(1548);
-    const PU = {
-      youtube: {
-        icon: "youtube",
-        color: "#FF0033",
-        name: "YouTube"
-      },
-      tiktok: {
-        icon: "tiktok",
-        color: "#0F0F0F",
-        name: "TikTok"
-      },
-      instagram: {
-        icon: "instagram",
-        color: "#E1306C",
-        name: "Instagram"
-      },
-      twitter: {
-        icon: "x-twitter",
-        color: "#0F0F0F",
-        name: "X"
-      },
-      twitch: {
-        icon: "twitch",
-        color: "#9146FF",
-        name: "Twitch"
-      }
-    };
+    var tU = FU(25),
+      aU = FU(44398),
+      gU = FU(39375),
+      pU = FU(44406),
+      nU = FU(44383),
+      NU = FU(44411),
+      dU = FU(44438);
 
-    function pU(UU) {
-      let {
-        platform: oU
-      } = UU;
-      const yU = "youtube" === oU;
-      return (0, hU.jsxs)("span", {
-        className: RU()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: yU
-        }),
-        children: [yU && (0, hU.jsx)(TU.d, {
-          variant: "white"
-        }), !yU && (0, hU.jsx)(kU.c, {
-          name: PU[oU].icon,
-          kit: "brands"
-        })]
+    function AU(UU) {
+      var uU, FU;
+      const tU = (0, gU.l)();
+      return tU ? null === (uU = (0, aU.b)(tU.api, UU[0], UU[1], UU[2])) || void 0 === uU || null === (FU = uU.persisted) || void 0 === FU ? void 0 : FU.shared : void 0
+    }
+
+    function oU(UU) {
+      return `${UU[0]},${UU[1]},${UU[2]}`
+    }
+    const WU = new Map;
+    let KU = null,
+      xU = 0;
+
+    function LU() {
+      return xU
+    }
+
+    function eU(UU) {
+      const uU = null !== KU && KU.key === oU(UU.pos) ? KU.type : null;
+      if (null === uU) return UU;
+      let FU = null;
+      if ("Iron" === uU) {
+        const {
+          cachedPasskey: uU,
+          ...tU
+        } = bU(UU.pos);
+        FU = {
+          XN: null !== uU && void 0 !== uU ? uU : [0, 0, 0, 0],
+          ...tU
+        }
+      }
+      return {
+        ...UU,
+        type: uU,
+        ironChest: FU
+      }
+    }
+
+    function bU(UU) {
+      const uU = AU(UU),
+        FU = null === uU || void 0 === uU ? void 0 : uU.ownerDbId,
+        tU = function(UU) {
+          var uU;
+          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AU(UU);
+          const tU = oU(UU),
+            aU = WU.get(tU);
+          return aU ? aU.lastOpened < (null !== (uU = null === FU || void 0 === FU ? void 0 : FU.passkeyLastUpdated) && void 0 !== uU ? uU : 0) ? (WU.delete(tU), null) : [...aU.XN] : null
+        }(UU, uU);
+      return void 0 === FU ? {
+        cachedPasskey: tU
+      } : {
+        ownerDbId: FU,
+        cachedPasskey: tU
+      }
+    }(0, dU.m)(pU.d, (UU => {
+      const uU = (0, NU.f)(pU.d, UU);
+      if (!(0, NU.d)(uU) || uU.sg) return;
+      if (xU++, !uU.bg || null === uU.vg) return void(KU = null);
+      const FU = oU(uU.vg);
+      KU = {
+        key: FU,
+        type: uU.Cg
+      }, null !== uU.ig && WU.set(FU, {
+        XN: [...uU.ig],
+        lastOpened: Date.now()
+      })
+    })), (0, dU.h)((() => {
+      WU.clear(), KU = null, xU++
+    })), (0, dU.l)((() => {
+      null !== KU && (KU = null, xU++, tU.h.ao("chestToggleFromServer", !1, !0))
+    }));
+    const qU = {
+        boardEditRequested: {
+          watch: UU => (0, tU.j)("EditBoard", (uU => {
+            let {
+              pos: FU
+            } = uU;
+            if (null === FU) return void UU(null);
+            const tU = (0, gU.l)(),
+              aU = (0, gU.t)();
+            tU && aU && UU(aU.readBoardToEdit(tU.api, tU.chunks, FU))
+          }))
+        },
+        ironChestOpenRequested: {
+          watch: UU => (0, tU.j)("OpenIronChest", (uU => {
+            let {
+              pos: FU
+            } = uU;
+            UU(function(UU) {
+              return {
+                pos: UU,
+                ...bU(UU)
+              }
+            }(FU))
+          }))
+        }
+      },
+      CU = {
+        writeOnBoard(UU) {
+          var uU;
+          let {
+            pos: FU,
+            text: tU,
+            Gp: aU,
+            textSize: pU
+          } = UU;
+          null === (uU = (0, gU.l)()) || void 0 === uU || uU.send(nU.e.UpdateBoard, (0, nU.ib)({
+            vp: FU,
+            sp: tU,
+            Gp: aU,
+            Pp: pU
+          }))
+        },
+        writeBook(UU) {
+          var uU;
+          let {
+            pages: FU,
+            title: tU,
+            published: aU
+          } = UU;
+          null === (uU = (0, gU.l)()) || void 0 === uU || uU.send(nU.e.UpdateBook, (0, nU.lb)({
+            Cd: FU,
+            vd: tU,
+            sd: aU
+          }))
+        },
+        writeNameTag(UU) {
+          var uU;
+          null === (uU = (0, gU.l)()) || void 0 === uU || uU.send(nU.e.UpdateNameTag, UU)
+        },
+        setCustomLobbyBlock(UU) {
+          let {
+            pos: uU,
+            blockName: FU
+          } = UU;
+          const tU = (0, gU.t)(),
+            aU = (0, gU.l)();
+          tU && aU && aU.send(nU.e.SetCustomLobbyBlock, (0, nU.W)({
+            iA: tU.blockIdOf(FU),
+            vA: uU
+          }))
+        }
+      }
+  },
+  44451: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => NU,
+      g: () => pU,
+      k: () => nU
+    });
+    var tU = FU(44372),
+      aU = FU(6420),
+      gU = FU(39375);
+
+    function pU() {
+      var UU;
+      const uU = null === (UU = (0, gU.l)()) || void 0 === UU ? void 0 : UU.api.localId;
+      return void 0 === uU || uU === tU.bd ? null : String(uU)
+    }
+
+    function nU(UU) {
+      const uU = (0, gU.l)();
+      if (null !== uU) return UU(uU);
+      let FU = null;
+      const tU = (0, aU.v)((() => {
+        const uU = (0, gU.l)();
+        null !== uU && null === FU && (tU(), FU = UU(uU))
+      }));
+      return () => {
+        var UU;
+        tU(), null === (UU = FU) || void 0 === UU || UU()
+      }
+    }
+
+    function NU(UU, uU, FU) {
+      return {
+        current: () => {
+          const FU = (0, gU.l)();
+          return null === FU ? uU : UU(FU)()
+        },
+        watch: uU => nU((tU => {
+          const aU = UU(tU);
+          let gU = aU();
+          return uU(gU), FU((() => {
+            const UU = aU();
+            UU !== gU && (gU = UU, uU(UU))
+          }))
+        }))
+      }
+    }
+  },
+  44446: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => dU
+    });
+    var tU = FU(39375),
+      aU = FU(44451),
+      gU = FU(44458);
+
+    function pU() {
+      var UU, uU;
+      return null !== (UU = null === (uU = (0, tU.l)()) || void 0 === uU ? void 0 : uU.itemBridgeSources) && void 0 !== UU ? UU : gU.e
+    }
+
+    function nU(UU) {
+      return {
+        current: () => pU().states[UU].current(),
+        watch: uU => (0, aU.k)((FU => {
+          const tU = FU.itemBridgeSources.states[UU];
+          return uU(tU.current()), tU.watch(uU)
+        }))
+      }
+    }
+
+    function NU(UU) {
+      return {
+        watch: uU => (0, aU.k)((FU => FU.itemBridgeSources.events[UU].watch(uU)))
+      }
+    }
+    const dU = {
+      states: {
+        inventory: nU("inventory"),
+        hotbar: nU("hotbar"),
+        crafting: nU("crafting"),
+        heldItemAim: nU("heldItemAim")
+      },
+      events: {
+        hotbarSlotRequested: NU("hotbarSlotRequested"),
+        hotbarScrolled: NU("hotbarScrolled"),
+        numberKeyPressed: NU("numberKeyPressed"),
+        inventoryDropRequested: NU("inventoryDropRequested"),
+        chestToggled: NU("chestToggled"),
+        chestRefreshed: NU("chestRefreshed"),
+        inventorySynced: NU("inventorySynced"),
+        enchantingTableOpened: NU("enchantingTableOpened")
+      },
+      commands: {
+        selectHotbarSlot: UU => pU().commands.selectHotbarSlot(UU),
+        removeInventoryItem: UU => pU().commands.removeInventoryItem(UU),
+        swapInventorySlots: UU => pU().commands.swapInventorySlots(UU),
+        moveInventoryItem: UU => pU().commands.moveInventoryItem(UU),
+        quickMoveInventoryItem: UU => pU().commands.quickMoveInventoryItem(UU),
+        closeChest: UU => pU().commands.closeChest(UU),
+        focusCrafting: UU => pU().commands.focusCrafting(UU),
+        craftRecipe: UU => pU().commands.craftRecipe(UU),
+        salvageItem: UU => pU().commands.salvageItem(UU),
+        enchantItem: UU => pU().commands.enchantItem(UU)
+      },
+      queries: {
+        enchantingOffer: UU => pU().queries.enchantingOffer(UU)
+      }
+    }
+  },
+  44458: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => NU
+    });
+    var tU = FU(43222),
+      aU = FU(40105);
+
+    function gU(UU) {
+      return {
+        current: () => UU,
+        watch: () => () => {}
+      }
+    }
+
+    function pU() {}
+    const nU = Object.freeze([0, 0, 0]),
+      NU = {
+        states: {
+          health: gU({
+            health: null,
+            maxHealth: null,
+            shield: null,
+            maxShield: null
+          }),
+          inventory: gU({
+            player: [],
+            chestOrCreative: [],
+            chest: null,
+            creative: !1,
+            selectedSlot: 0,
+            freeSlots: 0
+          }),
+          hotbar: gU({
+            items: [],
+            ammo: 0,
+            selectedSlot: null
+          }),
+          stationItems: gU({
+            enchantable: {},
+            salvageable: {}
+          }),
+          itemInfo: gU({}),
+          creativeVisibility: gU({
+            publicLobby: !1,
+            shownInGame: {}
+          }),
+          aura: gU(null),
+          heldItemAim: gU({
+            gun: !1,
+            aimable: !1,
+            chargeName: null
+          }),
+          crouching: gU(!1),
+          gliderBoostFuel: gU(0),
+          flight: gU({
+            canFly: !1,
+            flying: !1
+          }),
+          crafting: gU({
+            focus: null,
+            recipes: [],
+            detail: null
+          }),
+          players: gU({
+            ids: [],
+            byId: {},
+            localId: null
+          }),
+          lobbyLeaderboardRows: gU({}),
+          fullInventory: gU(!1),
+          crosshairTarget: gU({
+            interactPrompt: null,
+            blockText: null,
+            neededTool: null
+          }),
+          localPlayerAlive: gU(!0),
+          freeCamera: gU({
+            allowed: !1,
+            movesFly: !1
+          }),
+          replay: gU(null),
+          replayEdits: gU(null),
+          replayRecorder: gU(aU.e),
+          replayVideoExporting: gU(!1)
+        },
+        events: {
+          hotbarSlotRequested: {
+            watch: () => () => {}
+          },
+          hotbarScrolled: {
+            watch: () => () => {}
+          },
+          hotbarDropRequested: {
+            watch: () => () => {}
+          },
+          inventoryDropRequested: {
+            watch: () => () => {}
+          },
+          numberKeyPressed: {
+            watch: () => () => {}
+          },
+          chestToggled: {
+            watch: () => () => {}
+          },
+          chestRefreshed: {
+            watch: () => () => {}
+          },
+          inventorySynced: {
+            watch: () => () => {}
+          },
+          enchantingTableOpened: {
+            watch: () => () => {}
+          },
+          cosmeticsUpdated: {
+            watch: () => () => {}
+          },
+          shotDamageToShow: {
+            watch: () => () => {}
+          },
+          boardEditRequested: {
+            watch: () => () => {}
+          },
+          kill: {
+            watch: () => () => {}
+          },
+          chatReceived: {
+            watch: () => () => {}
+          },
+          chatRemoved: {
+            watch: () => () => {}
+          },
+          ironChestOpenRequested: {
+            watch: () => () => {}
+          },
+          localEffectUpdated: {
+            watch: () => () => {}
+          },
+          localPlayerAliveSet: {
+            watch: () => () => {}
+          },
+          replayUiActionRequested: {
+            watch: () => () => {}
+          },
+          replayViewerRequested: {
+            watch: () => () => {}
+          }
+        },
+        commands: {
+          selectHotbarSlot: pU,
+          removeInventoryItem: () => !1,
+          swapInventorySlots: () => !1,
+          moveInventoryItem: () => !1,
+          quickMoveInventoryItem: () => null,
+          closeChest: pU,
+          setInventoryOpen: pU,
+          changeIronChestPasskey: pU,
+          dragReplayCamera: pU,
+          applyTemporaryThirdPerson: pU,
+          holdEmoteWheel: pU,
+          recordFlyingMiddleText: pU,
+          focusCrafting: pU,
+          craftRecipe: () => ({
+            Nd: 0,
+            PA: null,
+            amountAddedToSlot: 0
+          }),
+          salvageItem: () => !1,
+          enchantItem: pU,
+          setShopOpen: pU,
+          buyShopItem: pU,
+          lobbyManage: pU,
+          sendChatMessage: () => !1,
+          ignorePlayer: pU,
+          reportPlayer: pU,
+          reportWorldCodeChat: pU,
+          requestDiscordReportKey: pU,
+          reportLobbyOrGame: pU,
+          playEmote: pU,
+          updateMyCosmetic: pU,
+          writeOnBoard: pU,
+          writeBook: pU,
+          writeNameTag: pU,
+          setCustomLobbyBlock: pU,
+          openIronChest: pU,
+          sendCodeCollab: pU,
+          clickCodeBlock: pU,
+          bindCustomButtonKeys: pU,
+          pressCustomButton: pU,
+          moveReplayFreecam: pU,
+          holdReplayFreecamVertical: pU,
+          respawn: pU,
+          wakeUp: pU,
+          requestLeaderboard: pU,
+          completeTask: pU,
+          setServerCookie: pU,
+          achievementRequest: pU,
+          answerUiRequest: pU,
+          chooseRewardedAd: pU,
+          setCameraZoom: pU,
+          setFreeCameraMovesFly: pU,
+          setBlockHighlight: pU,
+          setCrosshairInteractPrompt: pU,
+          setLookSensitivity: pU,
+          replayAction: pU,
+          setReplayPlaying: pU,
+          seekReplay: pU,
+          setReplayCameraMode: pU,
+          syncReplayCameraMode: pU,
+          setReplayCameraKeyframe: pU,
+          moveReplayCameraKeyframe: pU,
+          deleteReplayCameraKeyframes: pU,
+          setReplayPlaybackMark: pU,
+          cropReplay: () => !1,
+          holdReplayForShaderPackFailure: pU,
+          exportReplayVideo: pU,
+          toggleRecording: pU,
+          saveClip: pU,
+          setRecorderPrefs: pU,
+          setReplayViewerOpen: pU
+        },
+        queries: {
+          enchantingOffer: () => ({
+            perks: [],
+            options: []
+          }),
+          worldCodeAiChunk: () => tU.c,
+          worldCodeAiGameState: () => tU.g
+        },
+        lookups: {
+          localPos: () => nU,
+          targetedBlockPos: () => null,
+          blockAtViewPoint: () => null,
+          momentumFrac: () => 0,
+          screenPos: () => ({
+            x: 0,
+            y: 0
+          }),
+          cameraZoom: () => 0,
+          freeCameraPos: () => null,
+          blocksStandingOn: () => [],
+          dropAhead: () => !1,
+          replayCamera: () => null,
+          leaveGameReloadsPage: () => !1,
+          codeBlockClickable: () => !1
+        }
+      }
+  },
+  44379: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => hU,
+      e: () => PU,
+      g: () => EU,
+      j: () => GU,
+      l: () => iU
+    });
+    var tU = FU(42625),
+      aU = FU(1471),
+      gU = FU(2430),
+      pU = FU(2441),
+      nU = FU(5294),
+      NU = FU(40108),
+      dU = FU(1646),
+      AU = FU(39375),
+      oU = FU(6451),
+      WU = FU(3850),
+      KU = FU(44383),
+      xU = FU(44389),
+      LU = FU(44446);
+    let eU = null;
+
+    function bU(UU) {
+      const uU = new Map,
+        FU = FU => {
+          if ("string" !== typeof FU) return;
+          let tU = uU.get(FU);
+          return void 0 === tU && (tU = UU(FU), void 0 !== tU && uU.set(FU, tU)), tU
+        };
+      return new Proxy({}, {
+        get: (UU, uU) => FU(uU),
+        has: (UU, uU) => void 0 !== FU(uU)
       })
     }
 
-    function mU(UU) {
-      let {
-        platform: oU,
-        link: yU,
-        editable: qU,
-        userContext: RU,
-        onLinksUpdated: TU
-      } = UU;
-      const {
-        t: mU
-      } = (0, VU.J)(), CU = PU[oU];
-      if (!yU && !qU) return null;
-
-      function wU() {
-        var UU;
-        if (!RU || !TU) return;
-        nU.NotificationProvider.showInputPopup({
-          title: "homePage:profileSocialLinkEditTitle",
-          textOpts: {
-            title: {
-              platform: CU.name
-            }
-          },
-          prefixText: DU.n[oU],
-          placeholderText: "playBloxd",
-          initialValue: null !== (UU = null === yU || void 0 === yU ? void 0 : yU.handle) && void 0 !== UU ? UU : "",
-          maxLength: 30,
-          submitText: "general:save",
-          secondaryButtonText: yU ? "general:remove" : void 0
-        }).getResult().then((async UU => {
-          if ("notificationTornDown" !== UU && null !== UU) try {
-            "submit" === UU.type ? await ZU.b.setSocialLink(RU, oU, UU.value) : await ZU.b.clearSocialLink(RU, oU), TU()
-          } catch (yU) {
-            console.error("Failed to update social link", yU), nU.NotificationProvider.showAlertPopup({
-              title: yU.errorMessageForUser,
-              confirmText: "general:ok"
-            })
-          }
-        }))
-      }
-      if (yU) {
-        const UU = `@${yU.handle}`;
-        return (0, hU.jsxs)("a", {
-          className: "PlayerProfileSocialLink",
-          style: {
-            background: CU.color
-          },
-          href: yU.profileUrl,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: [(0, hU.jsxs)("div", {
-            className: "PlayerProfileSocialLinkMain",
-            children: [(0, hU.jsx)(pU, {
-              platform: oU
-            }), (0, hU.jsx)("span", {
-              className: "PlayerProfileSocialLinkText",
-              children: (0, hU.jsx)("span", {
-                className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: UU
-              })
-            })]
-          }), qU && (0, hU.jsx)("button", {
-            type: "button",
-            className: "PlayerProfileSocialLinkEditButton",
-            ...(0, MU._)({
-              stopPropagation: !0
-            }),
-            onClick: UU => {
-              UU.stopPropagation(), UU.preventDefault(), wU()
-            },
-            children: (0, hU.jsx)(kU.c, {
-              name: "pen-to-square"
-            })
-          }), !qU && (0, hU.jsx)("span", {
-            className: "PlayerProfileSocialLinkArrow",
-            children: (0, hU.jsx)(kU.c, {
-              name: "arrow-up-right-from-square"
-            })
-          })]
-        })
-      }
-      return (0, hU.jsxs)("button", {
-        type: "button",
-        className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
-        style: {
-          background: CU.color
-        },
-        ...(0, MU._)(),
-        onClick: () => {
-          wU()
-        },
-        children: [(0, hU.jsx)(pU, {
-          platform: oU
-        }), (0, hU.jsxs)("span", {
-          className: "PlayerProfileSocialLinkText",
-          children: [(0, hU.jsx)("span", {
-            className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: CU.name
-          }), (0, hU.jsx)("span", {
-            className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: mU("homePage:profileSocialLinkAdd")
-          })]
-        }), (0, hU.jsx)("span", {
-          className: "PlayerProfileSocialLinkEditButton",
-          children: (0, hU.jsx)(kU.c, {
-            name: "pen-to-square"
-          })
-        })]
-      })
+    function qU(UU) {
+      const uU = (0, nU.c)(UU);
+      return void 0 !== uU && (0, nU.f)(uU) === UU
     }
 
     function CU(UU) {
-      let {
-        socialLinks: oU,
-        editable: yU = !1,
-        userContext: qU,
-        onLinksUpdated: RU
-      } = UU;
-      if (!yU && 0 === oU.length) return null;
-      const VU = new Map(oU.map((UU => [UU.platform, UU]))),
-        kU = yU ? DU.j : oU.map((UU => UU.platform));
-      return (0, hU.jsx)("div", {
-        className: "PlayerProfileSocialLinks",
-        children: (0, hU.jsx)("div", {
-          className: "PlayerProfileSocialLinksList",
-          children: kU.map((UU => (0, hU.jsx)(mU, {
-            platform: UU,
-            link: VU.get(UU),
-            editable: yU,
-            userContext: qU,
-            onLinksUpdated: RU
-          }, UU)))
-        })
-      })
+      var uU;
+      const FU = null === (uU = (0, AU.l)()) || void 0 === uU ? void 0 : uU.tables;
+      if (void 0 === FU || !qU(UU)) return;
+      const tU = {
+          displayName: FU.getDisplayName(UU)
+        },
+        aU = FU.getItemStat(UU, "description");
+      void 0 !== aU && null !== aU && (tU.description = aU);
+      const {
+        rootName: gU
+      } = FU.getMetaInfo(UU);
+      gU !== UU && (tU.rootName = gU);
+      const pU = FU.getItemStat(UU, "armourReduction");
+      return void 0 !== pU && null !== pU && (tU.armourReduction = pU), tU
+    }(0, AU.v)((UU => {
+      eU = UU
+    }));
+    const vU = (0, pU.f)("DisplayName", "Description");
+
+    function iU() {
+      return Boolean(gU.d.get("useInventory") && gU.d.get("useFullInventory"))
+    }
+    let sU = null;
+    const GU = {
+        inventory: function() {
+          const UU = LU.d.states.inventory;
+          let uU = null;
+          const FU = UU => {
+            var FU;
+            return null === UU.chest ? UU : ((null === (FU = uU) || void 0 === FU ? void 0 : FU.from) === UU && uU.chestVersion === (0, xU.e)() || (uU = {
+              from: UU,
+              chestVersion: (0, xU.e)(),
+              view: {
+                ...UU,
+                chest: (0, xU.l)(UU.chest)
+              }
+            }), uU.view)
+          };
+          return {
+            current: () => FU(UU.current()),
+            watch: uU => UU.watch((UU => {
+              uU(FU(UU))
+            }))
+          }
+        }(),
+        crafting: LU.d.states.crafting,
+        stationItems: {
+          current() {
+            var UU;
+            return (null === (UU = sU) || void 0 === UU ? void 0 : UU.namesVersion) !== (0, nU.i)() && (sU = {
+              namesVersion: (0, nU.i)(),
+              items: {
+                enchantable: bU((UU => {
+                  const uU = (0, nU.c)(UU);
+                  return void 0 !== uU && null !== eU && eU.enchantmentPerksOf(uU).length > 0 || void 0
+                })),
+                salvageable: bU((UU => !(!qU(UU) || null === (0, NU.d)(UU)) || void 0))
+              }
+            }), sU.items
+          },
+          watch: () => () => {}
+        },
+        itemInfo: function() {
+          let UU = null;
+          const uU = () => {
+            var uU;
+            return (null === (uU = UU) || void 0 === uU ? void 0 : uU.namesVersion) !== (0, nU.i)() && (UU = {
+              namesVersion: (0, nU.i)(),
+              infos: bU(CU)
+            }), UU.infos
+          };
+          return {
+            current: uU,
+            watch: FU => (0, pU.q)((tU => {
+              tU.some(vU) && (UU = null, FU(uU()))
+            }))
+          }
+        }(),
+        creativeVisibility: (0, pU.k)((function() {
+          const UU = {};
+          for (const aU of null !== (uU = null === (FU = eU) || void 0 === FU ? void 0 : FU.creativeItemIds()) && void 0 !== uU ? uU : []) {
+            var uU, FU, pU, NU;
+            const dU = (0, nU.f)(aU);
+            if (void 0 === dU) continue;
+            const AU = null !== (pU = gU.d.get((0, tU.d)(dU, "showInCreativeInven"))) && void 0 !== pU ? pU : null === (NU = eU) || void 0 === NU ? void 0 : NU.showInCreativeInvenOf(aU);
+            "boolean" === typeof AU && (UU[dU] = AU)
+          }
+          return {
+            publicLobby: (0, aU.I)((0, dU.c)().lobbyName),
+            shownInGame: UU
+          }
+        }), ["connectedGameChanged"], (0, pU.f)("ShowInCreativeInven")),
+        fullInventory: (0, pU.k)(iU, [], (0, pU.g)("useInventory", "useFullInventory"))
+      },
+      PU = {
+        inventoryDropRequested: LU.d.events.inventoryDropRequested,
+        chestToggled: LU.d.events.chestToggled,
+        chestRefreshed: LU.d.events.chestRefreshed,
+        inventorySynced: LU.d.events.inventorySynced,
+        enchantingTableOpened: LU.d.events.enchantingTableOpened
+      },
+      hU = {
+        removeInventoryItem: LU.d.commands.removeInventoryItem,
+        swapInventorySlots: LU.d.commands.swapInventorySlots,
+        moveInventoryItem: LU.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: LU.d.commands.quickMoveInventoryItem,
+        closeChest: LU.d.commands.closeChest,
+        setInventoryOpen(UU) {
+          (0, oU.h)(WU.D.InventoryOpen, UU ? WU.D.InventoryOpen : 0)
+        },
+        focusCrafting: LU.d.commands.focusCrafting,
+        craftRecipe: LU.d.commands.craftRecipe,
+        salvageItem: LU.d.commands.salvageItem,
+        enchantItem: LU.d.commands.enchantItem,
+        changeIronChestPasskey(UU) {
+          var uU;
+          let {
+            pos: FU,
+            XN: tU
+          } = UU;
+          null === (uU = (0, AU.l)()) || void 0 === uU || uU.send(KU.e.ChangeIronChestPasskey, (0, KU.q)({
+            vg: FU,
+            XN: tU
+          }))
+        },
+        openIronChest(UU) {
+          var uU;
+          let {
+            pos: FU,
+            XN: tU
+          } = UU;
+          null === (uU = (0, AU.l)()) || void 0 === uU || uU.send(KU.e.OpenIronChest, (0, KU.M)({
+            vg: FU,
+            XN: tU
+          }))
+        }
+      },
+      EU = {
+        enchantingOffer: LU.d.queries.enchantingOffer
+      }
+  },
+  44398: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => dU,
+      e: () => NU,
+      f: () => nU
+    });
+    var tU = FU(1518),
+      aU = FU(44372);
+    const gU = new TextDecoder,
+      pU = new TextEncoder;
+
+    function nU(UU, uU) {
+      const FU = UU.queries.entityName(uU);
+      if (FU === aU.Lc) return;
+      const pU = UU.memoryData(UU.scratch(), 4 + FU, 4, "entity_name's answer");
+      if (!pU) return;
+      const nU = pU.getUint32(0, !0),
+        NU = gU.decode(new Uint8Array(pU.buffer, pU.byteOffset + 4, FU));
+      return (0, tU.b)(NU, !1, nU === aU.Yd ? null : nU)
+    }
+
+    function NU(UU, uU, FU) {
+      const tU = pU.encode(FU);
+      if (tU.length > aU.Jb) return !1;
+      const gU = UU.memoryView(Uint8Array, UU.scratch(), tU.length, "has_effect's name");
+      return !!gU && (gU.set(tU), 1 === UU.queries.hasEffect(uU, tU.length))
+    }
+
+    function dU(UU, uU, FU, tU) {
+      const pU = UU.queries.blockData(uU, FU, tU);
+      if (pU === aU.Lc) return;
+      const nU = UU.memoryView(Uint8Array, UU.scratch(), pU, "block_data's answer");
+      return nU ? JSON.parse(gU.decode(nU)) : void 0
     }
   },
-  15895: UU => {
-    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  39343: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => tU,
+      d: () => AU,
+      h: () => pU,
+      l: () => aU,
+      m: () => nU,
+      o: () => dU
+    });
+    class tU extends Error {
+      constructor() {
+        super(...arguments), this.name = "CoreCorruption"
+      }
+    }
+
+    function aU(UU) {
+      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
+    }
+    const gU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+
+    function pU(UU) {
+      var uU;
+      return UU instanceof WebAssembly.RuntimeError || UU instanceof tU || aU(UU) && gU.test(null !== (uU = UU.stack) && void 0 !== uU ? uU : "")
+    }
+
+    function nU(UU, uU) {
+      if (pU(UU)) throw UU;
+      console.error(uU, UU)
+    }
+
+    function NU(UU, uU, FU, aU, gU) {
+      if (uU % aU !== 0 || uU + FU > UU.byteLength) throw new tU(`${gU}: ${FU} bytes at ${uU}, ${aU}-aligned, outside ${UU.byteLength} bytes of memory`)
+    }
+
+    function dU(UU, uU, FU, tU, aU) {
+      return 0 === FU ? null : (NU(uU, FU, tU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, aU), new UU(uU, FU, tU))
+    }
+
+    function AU(UU, uU, FU, tU, aU) {
+      return 0 === uU ? null : (NU(UU, uU, FU, tU, aU), new DataView(UU, uU, FU))
+    }
+  },
+  39375: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => tU,
+      h: () => bU,
+      l: () => LU,
+      o: () => eU,
+      p: () => WU,
+      r: () => KU,
+      t: () => AU,
+      v: () => oU,
+      w: () => xU
+    });
+    class tU extends Error {
+      constructor(UU) {
+        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
+          cause: UU
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
+      }
+    }
+    let aU = null,
+      gU = null,
+      pU = null;
+    const nU = [];
+    let NU = null;
+
+    function dU(UU, uU) {
+      try {
+        UU(uU)
+      } catch (FU) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", FU)
+      }
+    }
+
+    function AU() {
+      return NU
+    }
+
+    function oU(UU) {
+      nU.push(UU), null !== NU && dU(UU, NU)
+    }
+
+    function WU(UU) {
+      return aU ??= Promise.all([FU.e(92), FU.e(123), FU.e(95), FU.e(176), FU.e(99), FU.e(242), FU.e(281), FU.e(122), FU.e(266), FU.e(140), FU.e(269), FU.e(102), FU.e(334), FU.e(241), FU.e(335), FU.e(101), FU.e(55), FU.e(191), FU.e(229), FU.e(114), FU.e(141), FU.e(307), FU.e(76)]).then((() => FU(45617))).then((uU => {
+        uU.loadAudio(UU), NU = uU;
+        for (const UU of nU) dU(UU, uU);
+        return uU
+      })).catch((UU => {
+        throw aU = null, UU
+      })), aU
+    }
+    async function KU(UU, uU) {
+      try {
+        const FU = await WU(UU);
+        await FU.loadClientGame(uU)
+      } catch (FU) {
+        throw new tU(FU)
+      }
+    }
+
+    function xU(UU, uU) {
+      gU = {
+        running: UU,
+        shell: uU
+      }
+    }
+
+    function LU() {
+      return pU
+    }
+    async function eU(UU) {
+      const uU = gU;
+      if ((null === uU || void 0 === uU ? void 0 : uU.running) !== UU) throw new Error("the core's session has ended");
+      const FU = await WU(uU.shell.audio).catch((UU => {
+        throw new tU(UU)
+      }));
+      if (null !== pU) return pU;
+      if (gU !== uU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (pU = FU.startGameHost(UU, uU.shell), null === pU) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return pU
+    }
+
+    function bU() {
+      null !== pU && (null !== NU ? NU.endGameHost(pU) : pU.closeGame()), pU = null, gU = null
+    }
+  },
+  44383: (UU, uU, FU) => {
+    FU.d(uU, {
+      A: () => PU,
+      E: () => QU,
+      I: () => yU,
+      K: () => hU,
+      L: () => GU,
+      M: () => zU,
+      Q: () => vU,
+      S: () => iU,
+      W: () => eU,
+      X: () => EU,
+      Y: () => SU,
+      ab: () => xU,
+      e: () => aU,
+      eb: () => rU,
+      i: () => jU,
+      ib: () => qU,
+      lb: () => bU,
+      m: () => ZU,
+      mb: () => CU,
+      q: () => JU,
+      qb: () => sU,
+      s: () => KU,
+      w: () => LU,
+      y: () => cU
+    });
+    var tU = FU(3397);
+    const aU = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function gU(UU, uU) {
+      return !ArrayBuffer.isView(UU) || UU instanceof DataView ? Array.isArray(UU) ? UU.map((UU => uU(UU))) : UU : Array.from(UU, (UU => uU(UU)))
+    }
+
+    function pU(UU) {
+      if ("string" !== typeof UU) return UU;
+      for (let uU = 0; uU < UU.length; uU++) {
+        const FU = UU.charCodeAt(uU);
+        if (FU >= 55296 && FU <= 57343) return NU.decode(nU.encode(UU))
+      }
+      return UU
+    }
+    const nU = new TextEncoder,
+      NU = new TextDecoder;
+
+    function dU(UU) {
+      return UU
+    }
+    let AU;
+
+    function oU(UU) {
+      return null === UU || "object" !== typeof UU ? UU : [pU(UU.policy), pU(UU.kN)]
+    }
+
+    function WU(UU) {
+      return null === UU || "object" !== typeof UU ? UU : [gU(UU.vg, dU), gU(UU.XN, dU)]
+    }
+
+    function KU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.QN), pU(uU.rN)];
+      var uU
+    }
+
+    function xU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [uU.id, uU.Ud];
+      var uU
+    }
+
+    function LU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [uU.ou, pU(uU.Wu), uU.Ku, pU(uU.eu), uU.vu, uU.iu, uU.Zd, pU(uU.jd), pU(uU.Qd)];
+      var uU
+    }
+
+    function eU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [gU(uU.vA, dU), uU.iA];
+      var uU
+    }
+
+    function bU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [gU(uU.Cd, (UU => pU(UU))), pU(uU.vd), uU.sd];
+      var uU
+    }
+
+    function qU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [gU(uU.vp, dU), pU(uU.sp), pU(uU.Gp), uU.Pp];
+      var uU
+    }
+
+    function CU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.hU), pU(uU.EU)];
+      var uU
+    }
+
+    function vU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.hA)];
+      var uU
+    }
+
+    function iU(UU) {
+      return pU(UU)
+    }
+
+    function sU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.Md), pU(uU.Xd), pU(uU.policy), pU(uU.kN), gU(uU.Rd, (UU => pU(UU)))];
+      var uU
+    }
+
+    function GU(UU) {
+      return oU(UU)
+    }
+
+    function PU(UU) {
+      return oU(UU)
+    }
+
+    function hU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.hp)];
+      var uU
+    }
+
+    function EU(UU) {
+      return UU
+    }
+
+    function yU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.hd), pU(uU.Ed)];
+      var uU
+    }
+
+    function cU(UU) {
+      return pU(UU)
+    }
+
+    function zU(UU) {
+      return WU(UU)
+    }
+
+    function JU(UU) {
+      return WU(UU)
+    }
+
+    function SU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.Uo)];
+      var uU
+    }
+
+    function ZU(UU) {
+      return (AU ??= (0, tU.g)().map((UU => UU.name)), AU).map((uU => {
+        return "string" === typeof(FU = UU[uU]) ? pU(FU) : gU(FU, dU);
+        var FU
+      }))
+    }
+
+    function jU(UU) {
+      return pU(UU)
+    }
+
+    function QU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [pU(uU.kd), pU(uU.Bd)];
+      var uU
+    }
+
+    function rU(UU) {
+      return null === (uU = UU) || "object" !== typeof uU ? uU : [uU.rA, uU.IA, uU.kA];
+      var uU
+    }
+  },
+  11425: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => aU,
+      g: () => gU
+    });
+    var tU = FU(11361);
+    const aU = "Air",
+      gU = Object.freeze(new tU.g(aU, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+  },
+  42625: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      d: () => nU
+    });
+    var tU = FU(384),
+      aU = FU(5978);
+    const gU = new Set(aU.i),
+      pU = new Map;
+
+    function nU(UU, uU) {
+      let FU = pU.get(uU);
+      void 0 === FU && (FU = new Map, pU.set(uU, FU));
+      let aU = FU.get(UU);
+      return void 0 === aU && (aU = `${UU}${(0,tU.z)(uU)}`, FU.set(UU, aU)), aU
+    }
   }
 };
 Object.freeze(modules);

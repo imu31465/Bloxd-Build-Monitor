@@ -1,58 +1,58 @@
 export const id = 169;
 export const ids = [169];
 export const modules = {
-  8204: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      GameDistributionSdkAdaptor: () => DU
+  8385: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      GameDistributionSdkAdaptor: () => gU
     });
-    var qU = yU(1659),
-      RU = yU(1421);
-    class DU extends qU.d {
+    var tU = FU(1643),
+      aU = FU(1398);
+    class gU extends tU.c {
       constructor(UU) {
         super(), this.setOnEndCb = UU, this.name = "gamedistribution"
       }
       static async setup() {
         let UU;
-        let oU;
+        let uU;
         return window.GD_OPTIONS = {
           gameId: "b35b336d21654aa5a378480d13ed7225",
-          onEvent: yU => {
-            const qU = () => {
-              oU && (window.adCompleteSoResume(), oU = !1), UU && (UU(), UU = null)
+          onEvent: FU => {
+            const tU = () => {
+              uU && (window.adCompleteSoResume(), uU = !1), UU && (UU(), UU = null)
             };
-            switch (yU.name) {
+            switch (FU.name) {
               case "SDK_GAME_START":
-                console.log("Gamedis SDK_GAME_START"), oU = !1, UU ? (UU(), UU = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                console.log("Gamedis SDK_GAME_START"), uU = !1, UU ? (UU(), UU = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
                 break;
               case "SDK_GAME_PAUSE":
                 console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
                   preventMovement: !0
-                }), oU = !0;
+                }), uU = !0;
                 break;
               case "SDK_ERROR":
-                console.error("Gamedis SDK_ERROR fired"), qU();
+                console.error("Gamedis SDK_ERROR fired"), tU();
                 break;
               case "SDK_GDPR_TRACKING":
               case "SDK_GDPR_TARGETING":
               default:
                 break;
               case "AD_ERROR":
-                console.error("Gamedis AD_ERROR fired"), qU();
+                console.error("Gamedis AD_ERROR fired"), tU();
                 break;
               case "AD_IS_ALREADY_RUNNING":
-                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), qU();
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), tU();
                 break;
               case "DISPLAYAD_ERROR":
-                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(yU)
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(FU)
             }
           }
-        }, await (0, RU.c)("https://html5.api.gamedistribution.com/main.min.js", {
+        }, await (0, aU.c)("https://html5.api.gamedistribution.com/main.min.js", {
           id: "gamedistribution-jssdk"
-        }), new DU((oU => {
-          UU = oU
+        }), new gU((uU => {
+          UU = uU
         }))
       }
-      playVideoAd(UU, oU) {
+      playVideoAd(UU, uU) {
         this.setOnEndCb(UU), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
       }
       willRequestBanner() {

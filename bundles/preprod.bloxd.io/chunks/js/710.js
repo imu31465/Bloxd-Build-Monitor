@@ -1,28 +1,16 @@
 export const id = 710;
 export const ids = [710];
 export const modules = {
-  66888: (UU, oU, yU) => {
-    function qU(UU, oU) {
-      for (const yU of UU._frameGraph._tasks)
-        if (yU?._config && yU._colorAttachment && (yU._config.rt === oU.scRT || yU._config.rst === oU.scRT)) return yU
-    }
+  67410: (UU, uU, FU) => {
+    FU.d(uU, {
+      allocateF64Mat4: () => aU
+    });
+    var tU = FU(56809);
 
-    function RU(UU, oU) {
-      const yU = UU._renderingContexts[UU._renderingContexts.length - 1];
-      if (!yU?._frameGraph) return;
-      const RU = qU(oU, UU);
-      if (!RU) return;
-      if (1 === UU.msaaSamples) return void(RU._config.clr = !1);
-      const DU = RU.enabled;
-      RU._config.clr = !0, RU.enabled = !1, oU._beforeRender.unshift((() => {
-        const oU = qU(yU, UU),
-          VU = oU?._config.rst === UU.scRT && oU._config.rt._colorView;
-        RU.enabled = !!VU && DU, RU._config.clr = !VU, VU && (RU._colorAttachment.view = VU)
-      }))
+    function aU() {
+      return new tU.e(16)
     }
-    yU.r(oU), yU.d(oU, {
-      configureSwapchainOverlayScene: () => RU
-    })
+    aU["@@MAT4_STORAGE_F64@@"] = !0
   }
 };
 Object.freeze(modules);

@@ -373,7 +373,7 @@
 }
 
 .EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv.EverythingMenuBannerDivShop {
-  background-color: transparent;
+  background-color: rgba(43, 50, 73, var(--everythingMenuBodyBackgroundOpacity));
   justify-content: flex-end
 }
 
@@ -3099,10 +3099,11 @@
   color: #fff;
   cursor: pointer;
   display: flex;
-  gap: 1rem;
+  font-size: 1rem;
+  gap: 1em;
   grid-column: 1/-1;
   min-height: 44px;
-  padding: .9rem 1rem;
+  padding: .9em 1em;
   transition: transform .1s
 }
 
@@ -3125,13 +3126,13 @@
 .ShopHyperOffer .ShopHyperOfferLogo {
   filter: brightness(0) invert(1);
   flex-shrink: 0;
-  height: 2.6rem;
-  width: 2.6rem
+  height: 2.6em;
+  width: 2.6em
 }
 
 .ShopHyperOffer .ShopHyperOfferTitle {
   flex-grow: 1;
-  font-size: 1.4rem;
+  font-size: 1.4em;
   font-weight: 800;
   min-width: 0;
   text-align: start
@@ -3141,9 +3142,9 @@
   background-color: #f2f2f2;
   color: #222a9f;
   flex-shrink: 0;
-  font-size: 1.1rem;
+  font-size: 1.1em;
   font-weight: 800;
-  padding: .5rem 1rem;
+  padding: .5em 1em;
   white-space: nowrap
 }
 
@@ -4947,12 +4948,13 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   --bwTab: max(3.4em, 44px);
   --bwMargin: max(0.5em, 6px);
   --bwBarSpace: 0px;
+  --bwTileCap: 10.5em;
   --bwCloseW: 7rem;
   --bwCloseH: 4rem;
   --bwTop: var(--notchTop);
   --bwRight: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchRight));
   --bwLeft: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchLeft));
-  --bwTileW: max(64px, min(8.5em, (100cqw - var(--bwLeft) - var(--bwRight) - 2 * var(--bwPad) - var(--bwBarSpace) - (var(--bwCols) + 1) * var(--bwGap) - 4px)/var(--bwCols)));
+  --bwTileW: max(64px, min(var(--bwTileCap), (100cqw - var(--bwLeft) - var(--bwRight) - 2 * var(--bwPad) - var(--bwBarSpace) - (var(--bwCols) + 1) * var(--bwGap) - 4px)/var(--bwCols)));
   --bwRowH: calc((100cqh - var(--bwTop) - var(--bwMargin)*2 - var(--bwPad)*3 - var(--bwTab) - (var(--bwRows) + 1)*var(--bwGap) - 4px)/var(--bwRows));
   --bwTileH: max(64px, min(var(--bwRowH), max(var(--bwTileW) * 1.1, 8em)));
   grid-gap: var(--bwPad);
@@ -4972,6 +4974,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 
 @container (max-width: 1000px) {
   .BedwarsShopHost .BedwarsShop {
+    --bwTileCap: 8.5em;
     --bwLeft: calc(var(--bwMargin) + var(--notchLeft));
     margin-left: var(--bwLeft);
     margin-right: var(--bwRight)
@@ -5024,6 +5027,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab {
+  grid-gap: .1em;
   background: none;
   background: #394980;
   border: 2px solid #0f0f0f;
@@ -5034,21 +5038,37 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   cursor: pointer;
   display: grid;
   font: inherit;
+  gap: .1em;
+  grid-template-rows: 1fr auto;
   height: var(--bwTab);
+  justify-items: center;
   letter-spacing: inherit;
   line-height: inherit;
   margin: 0;
-  padding: 0;
-  place-items: center;
+  min-width: var(--bwTab);
+  padding: .35em .4em .25em;
   position: relative;
   text-align: inherit;
   text-shadow: inherit;
-  text-transform: inherit;
-  width: var(--bwTab)
+  text-transform: inherit
 }
 
 .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .svg-inline--fa {
+  align-self: end;
+  height: calc(var(--bwTab)*.36)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .svg-inline--fa:only-child {
+  align-self: center;
+  grid-row: 1/-1;
   height: calc(var(--bwTab)*.45)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .BedwarsShopTabName {
+  font-size: max(.7em, 11px);
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap
 }
 
 @media(hover:hover) {
@@ -5220,8 +5240,10 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   border: 1px solid #0f0f0f;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: border-box;
   color: #cfcfcf;
   font-size: max(.85em, 12px);
+  left: clamp(min(18em, 60vw)/2 + 4px, var(--bwTipX), 100vw - min(18em, 60vw)/2 - 4px);
   max-width: min(18em, 60vw);
   padding: .4em .6em;
   pointer-events: none;
@@ -5379,17 +5401,46 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   }
 }
 
-.BedwarsTile .BedwarsTileBadge {
-  background: #ffb914;
-  color: #1a1f2e;
-  font-size: max(.7em, 12px);
-  font-weight: 800;
+.BedwarsTile .BedwarsTileCorner {
+  align-items: flex-start;
+  display: flex;
+  gap: 2px;
   left: -2px;
-  padding: .05em .35em;
   pointer-events: none;
   position: absolute;
   top: -2px;
   z-index: 1
+}
+
+.BedwarsTile .BedwarsTileCorner .KeyboardButtonRepresentation {
+  font-size: max(.75em, 12px);
+  margin: .3em 0 0 .3em;
+  min-width: 1.6em;
+  padding: .05em .3em
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileInfo {
+  background: #394980;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  color: #fff;
+  display: grid;
+  height: max(1.6em, 22px);
+  place-items: center;
+  pointer-events: auto;
+  width: max(1.6em, 22px)
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileInfo .svg-inline--fa {
+  height: .9em
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileBadge {
+  background: #ffb914;
+  color: #1a1f2e;
+  font-size: max(.7em, 12px);
+  font-weight: 800;
+  padding: .05em .35em
 }
 
 .BedwarsTile .TierPips {
@@ -9443,6 +9494,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   display: grid;
   gap: .6rem 1.4rem;
   grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-rows: 1fr;
   padding: .7rem 1.2rem 1rem;
   width: 100%
 }
@@ -9478,6 +9530,11 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   background: rgba(57, 73, 128, .4)
 }
 
+.NewPlayerDealBanner .NewPlayerDealPacks {
+  align-self: stretch;
+  grid-template-rows: 1fr auto
+}
+
 .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
   font-size: 1.05rem
 }
@@ -9487,10 +9544,16 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   justify-self: center
 }
 
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+  align-items: center;
+  align-items: safe center
+}
+
 @media(orientation:portrait)and (max-width:600px) {
   .NewPlayerDealBanner {
     gap: .5rem;
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
     padding: .6rem .6rem .9rem
   }
 
@@ -9507,6 +9570,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 
   .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
     font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
   }
 }
 
@@ -9514,6 +9581,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .NewPlayerDealBanner {
     gap: .5rem;
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
     padding: .6rem .6rem .9rem
   }
 
@@ -9530,6 +9598,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
 
   .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
     font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
   }
 }
 

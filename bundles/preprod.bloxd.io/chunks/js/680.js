@@ -1,103 +1,47 @@
 export const id = 680;
 export const ids = [680];
 export const modules = {
-  56492: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
+  56968: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => pU
     });
-    var qU = yU(43243);
-    const RU = "clipPlaneVertex",
-      DU = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+    var tU = FU(43635);
+    const aU = "instancesDeclaration",
+      gU = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
+    tU.b.IncludesShadersStore[aU] || (tU.b.IncludesShadersStore[aU] = gU);
+    const pU = {
+      name: aU,
+      shader: gU
     }
   },
-  56386: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU
+  57046: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => pU
     });
-    var qU = yU(43243);
-    const RU = "clipPlaneVertexDeclaration",
-      DU = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+    var tU = FU(43635);
+    const aU = "instancesVertex",
+      gU = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
+    tU.b.IncludesShadersStore[aU] || (tU.b.IncludesShadersStore[aU] = gU);
+    const pU = {
+      name: aU,
+      shader: gU
     }
   },
-  56498: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
+  67924: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      greasedLineVertexShader: () => dU
     });
-    var qU = yU(43243);
-    const RU = "fogVertex",
-      DU = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
-    }
-  },
-  56394: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "fogVertexDeclaration",
-      DU = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
-    }
-  },
-  56429: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "logDepthDeclaration",
-      DU = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
-    }
-  },
-  56504: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "logDepthVertex",
-      DU = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
-    }
-  },
-  66836: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      skyVertexShader: () => PU
-    });
-    var qU = yU(43243),
-      RU = yU(56429),
-      DU = yU(56386),
-      VU = yU(56394),
-      kU = yU(56492),
-      MU = yU(56504),
-      ZU = yU(56498);
-    const nU = "skyVertexShader",
-      TU = "precision highp float;attribute vec3 position;\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\nuniform mat4 world;uniform mat4 view;uniform mat4 viewProjection;\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\nvarying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\ngl_Position=viewProjection*world*vec4(position,1.0);vec4 worldPos=world*vec4(position,1.0);vPositionW=vec3(worldPos);\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvColor=color;\n#endif\n#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    qU.c.ShadersStore[nU] || (qU.c.ShadersStore[nU] = TU);
-    const hU = [RU.e, DU.b, VU.c, kU.c, MU.d, ZU.d];
-    for (const pU of hU) qU.c.IncludesShadersStore[pU.name] || (qU.c.IncludesShadersStore[pU.name] = pU.shader);
-    const PU = {
-      name: nU,
-      shader: TU
+    var tU = FU(43635),
+      aU = FU(56968),
+      gU = FU(57046);
+    const pU = "greasedLineVertexShader",
+      nU = "precision highp float;\n#include<instancesDeclaration>\nattribute float grl_widths;\n#ifdef GREASED_LINE_USE_OFFSETS\nattribute vec3 grl_offsets;\n#endif\nattribute float grl_colorPointers;attribute vec3 position;uniform mat4 viewProjection;uniform mat4 projection;varying float grlCounters;varying float grlColorPointer;\n#ifdef GREASED_LINE_CAMERA_FACING\nattribute vec4 grl_nextAndCounters;attribute vec4 grl_previousAndSide;uniform vec2 grlResolution;uniform float grlAspect;uniform float grlWidth;uniform float grlSizeAttenuation;vec2 grlFix( vec4 i,float aspect ) {vec2 res=i.xy/i.w;res.x*=aspect;return res;}\n#else\nattribute vec3 grl_slopes;attribute float grl_counters;\n#endif\nvoid main() {\n#include<instancesVertex>\ngrlColorPointer=grl_colorPointers;mat4 grlMatrix=viewProjection*finalWorld ;\n#ifdef GREASED_LINE_CAMERA_FACING\nfloat grlBaseWidth=grlWidth;vec3 grlPrevious=grl_previousAndSide.xyz;float grlSide=grl_previousAndSide.w;vec3 grlNext=grl_nextAndCounters.xyz;grlCounters=grl_nextAndCounters.w;float grlWidth=grlBaseWidth*grl_widths;\n#ifdef GREASED_LINE_USE_OFFSETS\nvec3 grlPositionOffset=grl_offsets;\n#else\nvec3 grlPositionOffset=vec3(0.);\n#endif\nvec3 positionUpdated=position+grlPositionOffset;vec3 worldDir=normalize(grlNext-grlPrevious);vec3 nearPosition=positionUpdated+(worldDir*0.01);vec4 grlFinalPosition=grlMatrix*vec4( positionUpdated ,1.0);vec4 screenNearPos=grlMatrix*vec4(nearPosition,1.0);vec2 grlLinePosition=grlFix(grlFinalPosition,grlAspect);vec2 grlLineNearPosition=grlFix(screenNearPos,grlAspect);vec2 grlDir=normalize(grlLineNearPosition-grlLinePosition);vec4 grlNormal=vec4( -grlDir.y,grlDir.x,0.,1. );\n#ifdef GREASED_LINE_RIGHT_HANDED_COORDINATE_SYSTEM\ngrlNormal.xy*=-.5*grlWidth;\n#else\ngrlNormal.xy*=.5*grlWidth;\n#endif\ngrlNormal*=projection;if (grlSizeAttenuation==1.) {grlNormal.xy*=grlFinalPosition.w;grlNormal.xy/=( vec4( grlResolution,0.,1. )*projection ).xy;}\ngrlFinalPosition.xy+=grlNormal.xy*grlSide;gl_Position=grlFinalPosition;\n#else\ngrlCounters=grl_counters;\n#ifdef GREASED_LINE_USE_OFFSETS\nvec3 grlPositionOffset=grl_offsets;\n#else\nvec3 grlPositionOffset=vec3(0.);\n#endif\nvec4 grlFinalPosition=grlMatrix*vec4( (position+grlPositionOffset)+grl_slopes*grl_widths ,1.0 ) ;gl_Position=grlFinalPosition;\n#endif\n}\n";
+    tU.b.ShadersStore[pU] || (tU.b.ShadersStore[pU] = nU);
+    const NU = [aU.c, gU.e];
+    for (const AU of NU) tU.b.IncludesShadersStore[AU.name] || (tU.b.IncludesShadersStore[AU.name] = AU.shader);
+    const dU = {
+      name: pU,
+      shader: nU
     }
   }
 };

@@ -1,39 +1,13 @@
 export const id = 95;
 export const ids = [95];
 export const modules = {
-  39951: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => MU,
-      f: () => RU,
-      g: () => qU,
-      k: () => ZU,
-      o: () => nU,
-      r: () => DU,
-      u: () => VU
+  40347: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => tU,
+      f: () => aU
     });
-    const qU = 51 == yU.j ? [0, -.55, .15] : null,
-      RU = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
-
-    function DU(UU) {
-      return `Car Dash ${UU} Silhouette`
-    }
-
-    function VU(UU) {
-      return kU(DU(UU))
-    }
-
-    function kU(UU) {
-      return `INTERNAL_MESH_Dash ${UU.replace(/^Car Dash /,"")}`
-    }
-    const MU = 5;
-
-    function ZU(UU) {
-      return `Car Dash Driver ${UU}`
-    }
-
-    function nU(UU) {
-      return kU(ZU(UU))
-    }
+    const tU = ["Boat", "Obsidian Boat", "Hovercraft", "Yellow Kart", "White Kart", "Red Kart", "Purple Kart", "Pink Kart", "Orange Kart", "Magenta Kart", "Lime Kart", "Light Gray Kart", "Light Blue Kart", "Green Kart", "Gray Kart", "Cyan Kart", "Brown Kart", "Blue Kart", "Black Kart", "Off Roader", "Gold Mining Drill", "Iron Mining Drill", "Diamond Mining Drill", "Moonstone Mining Drill", "Armored Car", "Light Blue Car", "Speedboat", "City Mini", "Muscle Car", "Police Car", "F1 Racer", "Truck", "Monster Truck", "Amphibious Buggy", "Motorcycle"],
+      aU = 51 == FU.j ? ["canAutoStep", "speedMultiplier"] : null
   }
 };
 Object.freeze(modules);

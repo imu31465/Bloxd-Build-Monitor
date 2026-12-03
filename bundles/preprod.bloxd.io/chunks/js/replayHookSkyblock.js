@@ -1,45 +1,45 @@
-export const id = 64;
-export const ids = [64];
+export const id = 66;
+export const ids = [66];
 export const modules = {
-  41654: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      SkyblockEntityFacing: () => kU,
-      needsSkyblockEntityFacing: () => VU
+  42019: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      SkyblockEntityFacing: () => nU,
+      needsSkyblockEntityFacing: () => pU
     });
-    var qU = yU(730),
-      RU = yU(3363),
-      DU = yU(41656);
+    var tU = FU(717),
+      aU = FU(3436),
+      gU = FU(42027);
 
-    function VU(UU, oU) {
-      if (UU.metaInfo === qU.c || "Iron Guardian" === UU.type || "Gold Guardian" === UU.type) return !0;
+    function pU(UU, uU) {
+      if (UU.metaInfo === tU.d || "Iron Guardian" === UU.type || "Gold Guardian" === UU.type) return !0;
       if ("Pig" === UU.type) return "sitting" === UU.pose;
       if ("Person" !== UU.meshKind || void 0 === UU.meshOpts) return !1;
-      let yU = null === oU || void 0 === oU ? void 0 : oU.get(UU.meshOpts);
-      if (void 0 === yU) {
-        var DU, VU;
-        const qU = (0, RU.j)(UU);
-        yU = !1, "pig_napoleon" === (null === qU || void 0 === qU || null === (DU = qU.opts.textures) || void 0 === DU ? void 0 : DU.head) ? yU = !0 : "npc_pig_head" === (null === qU || void 0 === qU || null === (VU = qU.opts.textures) || void 0 === VU ? void 0 : VU.head) && (yU = "sitting" === qU.opts.pose || "sitting"), oU && (oU.size >= 256 && oU.clear(), oU.set(UU.meshOpts, yU))
+      let FU = null === uU || void 0 === uU ? void 0 : uU.get(UU.meshOpts);
+      if (void 0 === FU) {
+        var gU, pU;
+        const tU = (0, aU.j)(UU);
+        FU = !1, "pig_napoleon" === (null === tU || void 0 === tU || null === (gU = tU.opts.textures) || void 0 === gU ? void 0 : gU.head) ? FU = !0 : "npc_pig_head" === (null === tU || void 0 === tU || null === (pU = tU.opts.textures) || void 0 === pU ? void 0 : pU.head) && (FU = "sitting" === tU.opts.pose || "sitting"), uU && (uU.size >= 256 && uU.clear(), uU.set(UU.meshOpts, FU))
       }
-      return "sitting" === yU ? "sitting" === UU.pose : yU
-    }(0, DU.f)("skyblock", ((UU, oU) => {
-      oU.setFacingTolerance(VU(UU) ? 0 : null)
+      return "sitting" === FU ? "sitting" === UU.pose : FU
+    }(0, gU.e)("skyblock", ((UU, uU) => {
+      uU.setFacingTolerance(pU(UU) ? 0 : null)
     }));
-    class kU {
+    class nU {
       constructor(UU) {
-        let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = UU, this.alsoVisit = oU, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = UU => {
-          var oU;
-          const yU = this.api.getEntityInfo(UU);
-          yU && (VU(yU, this.meshFacingCache) && (this.api.setFacingTolerance(UU, 0), this.nextFacing.add(UU)), null === (oU = this.alsoVisit) || void 0 === oU || oU.call(this, UU, yU))
+        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = UU, this.alsoVisit = uU, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = UU => {
+          var uU;
+          const FU = this.api.getEntityInfo(UU);
+          FU && (pU(FU, this.meshFacingCache) && (this.api.setFacingTolerance(UU, 0), this.nextFacing.add(UU)), null === (uU = this.alsoVisit) || void 0 === uU || uU.call(this, UU, FU))
         }
       }
-      NT() {
+      Bo() {
         const {
           api: UU
-        } = this, oU = this.nextFacing;
+        } = this, uU = this.nextFacing;
         UU.forEachEntity(this.visit);
-        for (const yU of this.facing) oU.has(yU) || UU.setFacingTolerance(yU, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = oU
+        for (const FU of this.facing) uU.has(FU) || UU.setFacingTolerance(FU, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = uU
       }
       dispose() {
         for (const UU of this.facing) this.api.setFacingTolerance(UU, null);

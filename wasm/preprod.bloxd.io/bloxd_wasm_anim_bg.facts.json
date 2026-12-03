@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "preprod.bloxd.io",
-  "build": "rnibpp.06cc369f",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.b033d9acfb975ca3699c.wasm",
-  "sha256": "539886d4ec31b905c1e38e4299a8d168d10bac35419bf212bf6a1cdaa7f6f576",
-  "analyzed_at": "2026-12-03T00:32:56+09:00",
+  "build": "gn1nl.b9ab5dee",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.8c300b2c6361e9faceca.wasm",
+  "sha256": "741ebf25a7744fc5790c868eb1d1dca22619b6e52457524b5a4c91f02ed8d5e2",
+  "analyzed_at": "2026-12-04T01:06:34+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "lPhj",
-    "name": "dyEE",
+    "module": "Po9k",
+    "name": "qT9G",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "lPhj",
-    "name": "aOt0",
+    "module": "Po9k",
+    "name": "J5Pj",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "lPhj",
-    "name": "pQSx",
+    "module": "Po9k",
+    "name": "Ch5e",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "lPhj",
-    "name": "On10",
+    "module": "Po9k",
+    "name": "ofA4",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "lPhj",
-    "name": "nxUR",
+    "module": "Po9k",
+    "name": "H01P",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,22 +176,10 @@
   ],
   "exports": [
    {
-    "name": "r3NZ",
+    "name": "f3nN",
     "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
-   },
-   {
-    "name": "oXlP",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "Dj0G",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
    },
    {
     "name": "memory",
@@ -200,37 +188,49 @@
     "type": ""
    },
    {
-    "name": "wp63",
+    "name": "Q8Xg",
     "kind": "func",
-    "index": 223,
-    "type": "(i32 i32 i32 i32) -> (i32)"
+    "index": 261,
+    "type": "() -> ()"
    },
    {
-    "name": "qILy",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "dH4K",
+    "name": "qn7x",
     "kind": "global",
-    "index": 1,
+    "index": 2,
     "type": ""
    },
    {
-    "name": "rZbD",
+    "name": "iya3",
     "kind": "func",
     "index": 237,
     "type": "(i32 i32 i32) -> ()"
    },
    {
-    "name": "fAUi",
+    "name": "WkaW",
+    "kind": "func",
+    "index": 223,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "Xo0F",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "QmlC",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "e82p",
+    "name": "usGH",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "cnWu",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "7ca042cebc1cd4b9.821",
+   "module_name": "2e75789a6f0820ff.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "w4ddu.56408518",
-   "at": "2026-11-24T00:42:21+09:00",
-   "size": 415630,
-   "sha256": "70063f4837211665",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "sn3sfj.2522680a",
    "at": "2026-11-25T01:02:22+09:00",
    "size": 415630,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-03T00:32:56+09:00",
    "size": 429190,
    "sha256": "539886d4ec31b905",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "gn1nl.b9ab5dee",
+   "at": "2026-12-04T01:06:34+09:00",
+   "size": 429190,
+   "sha256": "741ebf25a7744fc5",
    "functions": 258,
    "exports": 10,
    "imports": 5

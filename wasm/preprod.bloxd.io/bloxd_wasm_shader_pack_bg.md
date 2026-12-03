@@ -1,18 +1,17 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **preprod.bloxd.io** · build `rnibpp.06cc369f` · analyzed 2026-12-03T00:32:56+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.7aeae3c50cc416e2871d.wasm
-> 344,640 bytes (336.6 KB) · sha256 `3fdad93dc331cb8f…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `gn1nl.b9ab5dee` · analyzed 2026-12-04T01:06:34+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.1553bef81efe83a71888.wasm
+> 344,808 bytes (336.7 KB) · sha256 `f80dfa56e18e6ed9…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 349,759 → 344,640 bytes (-5,119)
-- code bytes 282,183 → 282,144
-- data bytes 64,838 → 59,758
-- name-section module id `a1eaf55fcca557a7.1201` → `15fc2f255d979373.1201` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 344,640 → 344,808 bytes (+168)
+- data bytes 59,758 → 59,926
+- name-section module id `15fc2f255d979373.1201` → `7021f59fde768b12.1201` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/29 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `${SHADER_PACK_API_VERSION}${SHADER_PACK_INPUTS_VAR}// Smooth`; `BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / c`; `BloxdSkyInThe Earth sky's colour at sky.position, as the eng`; `Like bloxdShadow, but at a point between the camera (t = 0) `; `The 3x3 texels around uv, as bloxdTexel reads them at round(`; `The sky's colour in a direction, e.g. for reflections: what `
-- removed embedded strings: `${SHADER_PACK_API_VERSION}${SHADER_PACK_INPUTS_VAR}// Smooth`; `BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / c`; `BloxdSkyInThe Earth sky's colour at sky.position, as the eng`; `Like bloxdShadow, but at a point between the camera (t = 0) `; `The 3x3 texels around uv, whole texels apart at round(mipLev`; `The sky's colour in a direction, e.g. for reflections: what `
+- new embedded strings: `Like bloxdShadow, but at a point between the camera (t = 0) `
+- removed embedded strings: `Like bloxdShadow, but at a point between the camera (t = 0) `
 
 ## Overview
 
@@ -23,10 +22,10 @@
 | Code bytes (function bodies) | 282,144 (275.5 KB) |
 | Total local variables | 1,955 |
 | Instructions (scanable bodies) | 139,229 |
-| Data segments / bytes | 128 / 59,758 |
+| Data segments / bytes | 128 / 59,926 |
 | Element segments / entries | 1 / 94 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `15fc2f255d979373.1201` |
+| name-section module id | `7021f59fde768b12.1201` |
 | Sections | 12 |
 
 ## Sections
@@ -43,7 +42,7 @@
 | 9 | element | 190 | 1 |
 | 12 | datacount | 2 | — |
 | 10 | code | 282,593 | 269 |
-| 11 | data | 60,811 | 128 |
+| 11 | data | 60,979 | 128 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -56,16 +55,16 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `Q8XM.u7DE` | func | `(i32 i32) -> ()` |
-| 1 | `Q8XM.Ayfz` | func | `(i32) -> ()` |
-| 2 | `Q8XM.TOir` | func | `(i32) -> (i32)` |
-| 3 | `Q8XM.ckQz` | func | `(i32 i32) -> (f64)` |
-| 4 | `Q8XM.D081` | func | `(i32 i32) -> ()` |
-| 5 | `Q8XM.qReG` | func | `(i32) -> (i32)` |
-| 6 | `Q8XM.t1RP` | func | `(i32 i32) -> (i32)` |
-| 7 | `Q8XM.kGu5` | func | `(i32) -> (i32)` |
-| 8 | `Q8XM.nkYY` | func | `(i32 i32) -> ()` |
-| 9 | `Q8XM.tDZN` | func | `(i32 i32) -> (i32)` |
+| 0 | `pN20.SrlU` | func | `(i32 i32) -> ()` |
+| 1 | `pN20.d4Mj` | func | `(i32) -> ()` |
+| 2 | `pN20.GOGt` | func | `(i32) -> (i32)` |
+| 3 | `pN20.sL62` | func | `(i32 i32) -> (f64)` |
+| 4 | `pN20.NaO6` | func | `(i32 i32) -> ()` |
+| 5 | `pN20.amYk` | func | `(i32) -> (i32)` |
+| 6 | `pN20.Swkh` | func | `(i32 i32) -> (i32)` |
+| 7 | `pN20.N0fw` | func | `(i32) -> (i32)` |
+| 8 | `pN20.jfTH` | func | `(i32 i32) -> ()` |
+| 9 | `pN20.Ob5g` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -73,35 +72,35 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `MENZ` | func | 198 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `YURZ` | global | 1 | `` |
-| `PHbp` | func | 152 | `(i32 i32) -> ()` |
-| `dNHD` | func | 206 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `xVd8` | func | 195 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `Qubg` | global | 2 | `` |
-| `X76M` | func | 277 | `() -> (i32)` |
-| `fzEK` | func | 274 | `() -> ()` |
-| `gw8N` | func | 249 | `(i32 i32 i32) -> ()` |
+| `e9yG` | global | 2 | `` |
+| `WF1T` | func | 221 | `(i32) -> (i32 i32)` |
+| `Lpie` | func | 214 | `(i32) -> (i32 i32 i32 i32)` |
+| `MQdf` | func | 203 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
+| `O3nK` | func | 277 | `() -> (i32)` |
+| `RXyO` | func | 213 | `(i32) -> (i32 i32 i32 i32)` |
+| `hOFs` | func | 205 | `(i32 i32) -> (i32)` |
+| `srTi` | func | 206 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `XOvV` | func | 220 | `(i32) -> (i32 i32)` |
+| `exSp` | func | 274 | `() -> ()` |
+| `AYPa` | func | 223 | `(i32) -> (i32 i32)` |
+| `FDGy` | func | 152 | `(i32 i32) -> ()` |
+| `QMQK` | func | 225 | `(i32) -> (i32 i32)` |
+| `zdUk` | func | 231 | `() -> (i32 i32)` |
+| `QCyo` | func | 230 | `() -> (i32 i32)` |
+| `inIk` | func | 222 | `(i32) -> (i32 i32)` |
+| `dVN9` | func | 249 | `(i32 i32 i32) -> ()` |
 | `memory` | memory | 0 | `` |
-| `psFM` | func | 230 | `() -> (i32 i32)` |
-| `rXMt` | func | 223 | `(i32) -> (i32 i32)` |
-| `gtoG` | func | 222 | `(i32) -> (i32 i32)` |
-| `JpaA` | func | 207 | `(i32 i32 i32 i32) -> (i32)` |
-| `gzi8` | func | 226 | `(i32) -> (i32 i32)` |
-| `MisP` | func | 203 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
-| `XiXh` | func | 205 | `(i32 i32) -> (i32)` |
-| `szLb` | func | 274 | `() -> ()` |
-| `M8iq` | func | 227 | `(i32) -> (i32 i32)` |
-| `zBmR` | func | 221 | `(i32) -> (i32 i32)` |
-| `eG5j` | func | 231 | `() -> (i32 i32)` |
-| `TPtY` | func | 228 | `(i32) -> (i32 i32)` |
-| `GXAx` | func | 225 | `(i32) -> (i32 i32)` |
-| `APPW` | func | 213 | `(i32) -> (i32 i32 i32 i32)` |
-| `iNtj` | func | 232 | `() -> (i32 i32)` |
-| `ntzo` | func | 220 | `(i32) -> (i32 i32)` |
-| `wUIn` | func | 214 | `(i32) -> (i32 i32 i32 i32)` |
-| `YrVE` | func | 233 | `() -> (i32 i32)` |
-| `aQHp` | func | 224 | `(i32) -> (i32 i32)` |
+| `YXCt` | func | 274 | `() -> ()` |
+| `dPZU` | func | 224 | `(i32) -> (i32 i32)` |
+| `khGc` | func | 207 | `(i32 i32 i32 i32) -> (i32)` |
+| `gqp5` | func | 226 | `(i32) -> (i32 i32)` |
+| `ZUqM` | func | 233 | `() -> (i32 i32)` |
+| `gIel` | func | 232 | `() -> (i32 i32)` |
+| `vFSp` | func | 195 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `nJkp` | func | 198 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `cSXH` | func | 227 | `(i32) -> (i32 i32)` |
+| `mOl8` | global | 1 | `` |
+| `htdA` | func | 228 | `(i32) -> (i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -109,7 +108,7 @@
 
 - memory 0: min 17 pages · max ∞ · shared=False
 - table 0: funcref · min 95 · max 95
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1112704, `i32` = i32.const 1113284
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1112896, `i32` = i32.const 1113476
 
 ## Functions
 
@@ -187,7 +186,7 @@ position: vec3f, normal: vec3ft: f32offset: f32, count: u32textureId: u32, uv: v
 Sunlight or moonlight reaching this fragment, along bloxdShadowDirection():0 in shadow, 1 lit. Falls as the sun or moon sets, and as faces turn away.1 on flags.emissive faces.
 BloxdSkyInThe Earth sky's colour at sky.position, as the engine draws it from sky'ssettings (luminance to tint). For a sky of your own, start from it andoverwrite the colour.
 , BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.This conditional isn't closed with #endif before the end of the file.bloxdSkyLight
-Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.h
+Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.
 BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / count) for i = 0 to count - 1, inone call. offset is clamped to 0-1, and count to 1 to 2^24.
 start from a bloxdDefault* function or copy an inputstart from bloxdDefaultSkyLight, overwriting its colour for a sky of its own0123456789abcdefABCDEF
 ```

@@ -1,9 +1,7 @@
 .GreenvilleBackpackBag {
   flex-shrink: 0;
-  height: 9.325em;
   position: relative;
-  transform-origin: 50% 100%;
-  width: 6.1em
+  transform-origin: 50% 100%
 }
 
 .GreenvilleBackpackBag .GreenvilleBackpackArt {
@@ -13,18 +11,9 @@
   width: 100%
 }
 
-.GreenvilleBackpackBag .GreenvilleBackpackArt.Full {
-  filter: drop-shadow(.12em 0 0 #e34f4f) drop-shadow(-.12em 0 0 #e34f4f) drop-shadow(0 .12em 0 #e34f4f) drop-shadow(0 -.12em 0 #e34f4f)
-}
-
 .GreenvilleBackpackBag .GreenvilleBackpackWindow {
-  --slant: 0.47em;
-  --rise: 3.29em;
   height: calc(var(--rise) + var(--slant));
-  left: 22.2%;
-  position: absolute;
-  top: 43.5%;
-  width: 34.5%
+  position: absolute
 }
 
 .GreenvilleBackpackBag .GreenvilleBackpackWindow .GreenvilleBackpackOre {
@@ -49,9 +38,9 @@
   align-items: center;
   display: flex;
   flex-shrink: 0;
-  height: .69em;
+  height: var(--tile);
   justify-content: center;
-  width: .69em
+  width: var(--tile)
 }
 
 .GreenvilleBackpackBag .GreenvilleBackpackWindow .GreenvilleBackpackOre .GreenvilleBackpackOreTile .DrawnBlockIcon,
@@ -67,6 +56,39 @@
 .GreenvilleBackpackBag .GreenvilleBackpackWindow .GreenvilleBackpackOre .GreenvilleBackpackOreTile .TwoDImageIcon {
   height: 145%;
   width: 145%
+}
+
+.GreenvilleBackpackBag.Rucksack {
+  height: 9.325em;
+  width: 6.1em
+}
+
+.GreenvilleBackpackBag.Rucksack.Full .GreenvilleBackpackArt {
+  filter: drop-shadow(.12em 0 0 #e34f4f) drop-shadow(-.12em 0 0 #e34f4f) drop-shadow(0 .12em 0 #e34f4f) drop-shadow(0 -.12em 0 #e34f4f)
+}
+
+.GreenvilleBackpackBag.Rucksack .GreenvilleBackpackWindow {
+  --slant: 0.47em;
+  --rise: 3.29em;
+  --tile: 0.69em;
+  left: 22.2%;
+  top: 43.5%;
+  width: 34.5%
+}
+
+.GreenvilleBackpackBag.Basket {
+  height: 6.125em;
+  width: 7em
+}
+
+.GreenvilleBackpackBag.Basket.Full {
+  filter: drop-shadow(.12em 0 0 #ffb914) drop-shadow(-.12em 0 0 #ffb914) drop-shadow(0 .12em 0 #ffb914) drop-shadow(0 -.12em 0 #ffb914)
+}
+
+.GreenvilleBackpackBag.Basket .GreenvilleBasketGood {
+  height: 1.9em;
+  position: absolute;
+  width: 1.9em
 }
 
 .GreenvilleBackpackSpotlight {
@@ -160,6 +182,47 @@
 
 .GreenvilleBackpackSpotlight.Bursting .GreenvilleBackpackSpotlightStage .GreenvilleBackpackSpotlightRing {
   animation: GreenvilleSpotlightRing .55s ease-out both
+}
+
+.GreenvilleBackpackSpotlight.Basket {
+  gap: .8rem
+}
+
+.GreenvilleBackpackSpotlight.Basket:before {
+  background: radial-gradient(ellipse min(26rem, 44vw) min(18rem, 30vh) at 50% 50%, rgba(26, 31, 46, .6) 30%, transparent)
+}
+
+.GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightTitle {
+  font-size: max(2.2rem, 18px)
+}
+
+.GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightStage {
+  font-size: min(1.6rem, 2.6vh)
+}
+
+.GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightStage .GreenvilleBackpackSpotlightGlow {
+  animation: GreenvilleSpotlightFadeIn .4s ease-out .2s both
+}
+
+.GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightPrompt {
+  animation: GreenvilleSpotlightPromptIn .35s ease-out .3s both;
+  font-size: max(1.6rem, 14px)
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightPrompt,
+  .GreenvilleBackpackSpotlight.Basket .GreenvilleBackpackSpotlightStage .GreenvilleBackpackSpotlightGlow {
+    animation: none
+  }
+}
+
+.GreenvilleBackpackSpotlight.Leaving .GreenvilleBackpackSpotlightPrompt,
+.GreenvilleBackpackSpotlight.Leaving .GreenvilleBackpackSpotlightStage .GreenvilleBackpackSpotlightGlow,
+.GreenvilleBackpackSpotlight.Leaving .GreenvilleBackpackSpotlightTitle,
+.GreenvilleBackpackSpotlight.Leaving:before {
+  opacity: 0;
+  transition: opacity .2s ease-out
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -299,6 +362,10 @@
 
 .GreenvilleBackpack.Away {
   visibility: hidden
+}
+
+.GreenvilleBackpack.Basket .GreenvilleBackpackCount .GreenvilleBackpackTotal.Full {
+  color: #1dd06d
 }
 
 .GreenvilleBackpack .GreenvilleBackpackCount {
@@ -1822,6 +1889,10 @@
   font-variant-numeric: tabular-nums
 }
 
+.GreenvilleTrackerCard .GreenvilleTrackerTip.OnTime {
+  color: #cfcfcf
+}
+
 @media(max-height:650px), (max-width:1000px) {
   .GreenvilleTrackerCard {
     font-size: 1.3rem
@@ -2913,6 +2984,15 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleBoard.GreenvilleFarmBoard .Gr
   position: absolute
 }
 
+.GreenvilleMarketWaypoints .GreenvilleMarketWaypoint .GreenvilleMarketWaypointBadge .GreenvilleMarketWaypointCount {
+  font-feature-settings: "tnum";
+  bottom: -.5em;
+  font-size: max(1.2rem, 12px);
+  font-variant-numeric: tabular-nums;
+  position: absolute;
+  right: -.4em
+}
+
 .GreenvilleMarketWaypoints .GreenvilleMarketWaypoint .GreenvilleMarketWaypointLabels {
   align-items: center;
   display: flex;
@@ -2938,6 +3018,28 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleBoard.GreenvilleFarmBoard .Gr
 
 .GreenvilleMarketWaypoints .GreenvilleMarketWaypoint .GreenvilleMarketWaypointLabels .GreenvilleMarketWaypointDistance:empty {
   display: none
+}
+
+.GreenvilleMarketWaypoints .GreenvilleMarketWaypoint.Shelf {
+  transition: opacity .3s ease-out
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .GreenvilleMarketWaypoints .GreenvilleMarketWaypoint.Shelf {
+    transition: none
+  }
+}
+
+.GreenvilleMarketWaypoints .GreenvilleMarketWaypoint.Shelf .GreenvilleMarketWaypointBadge {
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  height: max(3.4rem, 36px);
+  width: max(3.4rem, 36px)
+}
+
+.GreenvilleMarketWaypoints .GreenvilleMarketWaypoint.Shelf.Near {
+  opacity: 0
 }
 
 .GreenvilleMarketWaypoints .GreenvilleMarketWaypoint.House .GreenvilleMarketWaypointBadge {

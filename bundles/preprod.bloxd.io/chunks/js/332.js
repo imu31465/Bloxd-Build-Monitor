@@ -1,1412 +1,1042 @@
+/*! For license information please see gn1nl.332.f0732540.chunk.js.LICENSE.txt */
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  43959: (UU, oU, yU) => {
-    yU.d(oU, {
-      $: () => EU,
-      $c: () => CU,
-      $e: () => by,
-      Ab: () => ko,
-      Ac: () => To,
-      Ad: () => po,
-      Ae: () => my,
-      Af: () => Yy,
-      B: () => SU,
-      Bf: () => kq,
-      Bg: () => Cy,
-      C: () => Eo,
-      Cb: () => RU,
-      Ec: () => JU,
-      Ed: () => MU,
-      Ee: () => Wy,
-      F: () => hU,
-      Fc: () => Zo,
-      Ff: () => yq,
-      G: () => Ro,
-      Gb: () => wU,
-      Gd: () => nU,
-      Ge: () => Xy,
-      Gf: () => Rq,
-      Hd: () => Co,
-      Ie: () => Ny,
-      J: () => GU,
-      Jc: () => Mo,
-      Jf: () => oq,
-      Kb: () => Ko,
-      Lb: () => WU,
-      Ld: () => Xo,
-      Le: () => vy,
-      M: () => QU,
-      Mc: () => yo,
-      Mf: () => qq,
-      N: () => YU,
-      O: () => jo,
-      Oc: () => OU,
-      Oe: () => zy,
-      Pb: () => yy,
-      Pc: () => eU,
-      Pd: () => LU,
-      Qb: () => AU,
-      Qc: () => qU,
-      Qf: () => Dq,
-      Rf: () => cy,
-      S: () => PU,
-      Sb: () => iU,
-      Se: () => fy,
-      Td: () => ho,
-      Uc: () => aU,
-      Ue: () => xy,
-      Uf: () => ay,
-      V: () => jU,
-      W: () => Zq,
-      Wb: () => cU,
-      Wd: () => co,
-      X: () => oy,
-      Xc: () => Vo,
-      Yd: () => Io,
-      Ye: () => Iy,
-      Yf: () => Ky,
-      _b: () => oo,
-      ac: () => mo,
-      ae: () => Uo,
-      ag: () => iy,
-      bb: () => fo,
-      bc: () => uU,
-      bd: () => mU,
-      be: () => fU,
-      cc: () => HU,
-      cd: () => pU,
-      cf: () => Sy,
-      d: () => DU,
-      df: () => jy,
-      dg: () => gy,
-      eb: () => Uy,
-      ee: () => BU,
-      eg: () => Ly,
-      fb: () => XU,
-      fd: () => ky,
-      fe: () => lU,
-      gc: () => Do,
-      gf: () => By,
-      h: () => VU,
-      he: () => TU,
-      hg: () => ly,
-      id: () => My,
-      jb: () => io,
-      kc: () => KU,
-      ke: () => ny,
-      kf: () => Mq,
-      l: () => rU,
-      lb: () => tU,
-      lg: () => wy,
-      mc: () => FU,
-      md: () => sU,
-      nc: () => no,
-      nf: () => Jy,
-      oc: () => ZU,
-      oe: () => Vq,
-      of: () => Ay,
-      p: () => vU,
-      pb: () => Dy,
-      pd: () => xU,
-      pg: () => ty,
-      qb: () => Vy,
-      qc: () => uo,
-      qg: () => Oy,
-      r: () => Ty,
-      rb: () => gU,
-      sb: () => Ry,
-      sc: () => IU,
-      se: () => Uq,
-      sf: () => Gy,
-      sg: () => sy,
-      t: () => Zy,
-      td: () => bU,
-      ub: () => qy,
-      uc: () => dU,
-      ue: () => Fy,
-      ug: () => Ey,
-      vf: () => Hy,
-      vg: () => ey,
-      wc: () => Wo,
-      we: () => ry,
-      x: () => kU,
-      xb: () => Po,
-      xd: () => zU,
-      xe: () => dy,
-      xf: () => Qy,
-      y: () => Bo,
-      yd: () => NU,
-      yg: () => uy,
-      z: () => So,
-      zc: () => qo,
-      zg: () => py
+  44315: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      getAnalytics: () => Tu,
+      getGoogleAnalyticsClientId: () => Yu,
+      initializeAnalytics: () => Hu,
+      isSupported: () => mu,
+      logEvent: () => FF,
+      setAnalyticsCollectionEnabled: () => UF,
+      setConsent: () => tF,
+      setCurrentScreen: () => wu,
+      setDefaultEventParameters: () => uF,
+      setUserId: () => Vu,
+      setUserProperties: () => Du,
+      settings: () => lu
     });
-    const qU = -2147483648,
-      RU = 12,
-      DU = 12,
-      VU = 4095,
-      kU = {
-        Lifeform: 1,
-        Throwable: 2,
-        Mesh: 3,
-        Audio: 4,
-        Item: 5
-      },
-      MU = {
-        Alive: 1,
-        Crouching: 2,
-        OnGround: 4,
-        InFluid: 8,
-        Spectating: 16,
-        AttemptingBreak: 32,
-        Aiming: 64,
-        FirstPerson: 128,
-        Replay: 256,
-        Breaking: 512,
-        CursorAim: 1024,
-        FreeCam: 2048,
-        ZoomFirstPerson: 4096,
-        JumpHeld: 8192,
-        Flying: 16384,
-        CanFly: 32768,
-        PadSneakToggled: 65536,
-        DropAhead: 131072,
-        FreeCamMoves: 262144
-      },
-      ZU = {
-        None: 0,
-        Entity: 1,
-        Open: 2,
-        Close: 3,
-        Milk: 4,
-        Shear: 5,
-        Tame: 6,
-        TameWith: 7,
-        Feed: 8,
-        Ride: 9
-      },
-      nU = {
-        Off: 0,
-        Key: 1,
-        Touch: 2
-      },
-      TU = {
-        Alive: 16
-      },
-      hU = 32,
-      PU = {
-        Stored: 1,
-        Unloaded: 2,
-        ResetAll: 4
-      },
-      pU = {
-        opacity: 0,
-        zIndex: 1,
-        overlayColour: 2,
-        canAttack: 3,
-        canSee: 4,
-        interactable: 5,
-        interactionPrompt: 6,
-        showDamageAmounts: 7,
-        lockHeadToBody: 8,
-        killfeedColour: 9,
-        meshScaling: 10,
-        colorInLobbyLeaderboard: 11,
-        lobbyLeaderboardValues: 12,
-        lobbyLeaderboardTags: 13,
-        nameTagInfo: 14,
-        hasPriorityNametag: 15,
-        alwaysInInterest: 16,
-        multilineTextBox: 17,
-        ranks: 18,
-        nameColour: 19,
-        hideNameSeed: 20,
-        _leaderboardAround: 21,
-        _invincible: 22,
-        _isAlive: 23,
-        _invisibleEffect: 24,
-        _glowingEffect: 25,
-        _armourReductionSum: 26,
-        _protectionEnchantSum: 27,
-        _receivingDamageMultiplier: 28
-      },
-      mU = 4294967295,
-      CU = 0,
-      wU = 4294967295,
-      KU = 4,
-      FU = 123,
-      eU = -2147483648,
-      lU = {
-        Off: 0,
-        All: 1,
-        Filter: 2
-      },
-      sU = 51,
-      rU = 5,
-      aU = 4294967295,
-      OU = 4294967295,
-      JU = 128,
-      GU = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
-      YU = 16,
-      QU = 255,
-      AU = {
-        Off: 0,
-        On: 1,
-        Keep: 2
-      },
-      HU = {
-        AltVeto: 1,
-        AltAction: 2,
-        Click: 3,
-        ChangeBlock: 4,
-        DropItem: 5,
-        Tick: 6,
-        Message: 7,
-        Create: 8,
-        Director: 11
-      },
-      bU = {
-        Hotbar: 256,
-        Drop: 257
-      },
-      xU = {
-        Down: 1,
-        Next: 2,
-        Stack: 4,
-        Repeat: 8
-      },
-      NU = {
-        Rate: 0,
-        Gyro: 1
-      },
-      zU = {
-        Active: 1,
-        JumpHeld: 2,
-        JumpPressed: 4,
-        Running: 8,
-        SprintHeld: 16,
-        SneakHeld: 32,
-        SneakHoldMode: 64,
-        Peek: 128,
-        EndToggle: 256
-      },
-      vU = {
-        Prevent: 0,
-        Allow: 1,
-        PreventPlacement: 2
-      },
-      tU = {
-        None: 0,
-        Pose: 1,
-        FaceMovement: 2,
-        FaceCamera: 3,
-        FaceCursor: 4
-      },
-      gU = {
-        LookPointed: 1,
-        Held: 2
-      },
-      LU = 3,
-      IU = {
-        Synced: 0,
-        ChestOpened: 1,
-        ChestClosed: 2,
-        ChestRefreshed: 3,
-        EnchantingTable: 4,
-        HotbarRequest: 5,
-        Scrolled: 6,
-        NumberKey: 7,
-        DropRequested: 8
-      },
-      BU = {
-        ToggleMenu: 0,
-        EditBoard: 1,
-        EditCodeBlock: 2,
-        ViewCodeBlock: 3,
-        EditCustomLobbyBlock: 4,
-        OpenIronChest: 5,
-        EditNameTag: 6,
-        EditBook: 7,
-        CantChangeBlock: 8,
-        MiddleBarStart: 9,
-        MiddleBarStop: 10,
-        AimingOverlay: 11,
-        BottomMessage: 12,
-        Hitmarker: 13,
-        ShotsLeft: 14,
-        Crosshair: 15,
-        ChargeStage: 16,
-        EmoteWheelClose: 17,
-        BlockMined: 18
-      },
-      jU = {
-        Alt: 1,
-        Up: 2,
-        HasPos: 4,
-        AttackOnly: 8
-      },
-      SU = {
-        Solid: 1,
-        Fluid: 2,
-        PlaceOver: 4
-      },
-      dU = {
-        Stackable: 1
-      },
-      uU = {
-        granule: 1,
-        wood: 2,
-        rock: 3,
-        cuttable: 4
-      },
-      XU = {
-        Detail: 1,
-        RoomForOne: 2
-      },
-      EU = {
-        HaveIngredients: 1,
-        Listed: 2
-      },
-      WU = {
-        HasOpts: 1
-      },
-      cU = {
-        Flat: 0,
-        Chevrons: 1,
-        FurnaceFire: 2,
-        FlatOpaque: 3,
-        FlatOnTop: 4
-      },
-      iU = {
-        Up: 1,
-        Down: 2
-      },
-      fU = {
-        TwoD: 1,
-        Loop: 2
-      },
-      Uo = {
-        StopAfter: 1
-      },
-      oo = {
-        Anchor: 1,
-        Visible: 2,
-        UvOffset: 4,
-        Visibility: 8,
-        Scale: 16
-      },
-      yo = {
-        Pose: 1,
-        Visible: 2,
-        Clip: 4,
-        Perch: 8
-      },
-      qo = 255,
-      Ro = 65535,
-      Do = 255,
-      Vo = 65535,
-      ko = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
-      Mo = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
-      Zo = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
-      no = {
-        Bytes: 16,
-        Hidden: 2147483648,
-        Max: 262144
-      },
-      To = 4294967295,
-      ho = 4294967295,
-      Po = 255,
-      po = {
-        PresetNone: 65535,
-        HasBox: 1,
-        Anchored: 1,
-        MaxOpts: 4096,
-        MaxBurst: 2e3,
-        MaxPoints: 512,
-        PointBytes: 16,
-        MaxKey: 1073741823,
-        MaxLiveKeys: 256
-      },
-      mo = {
-        critical: 123
-      },
-      Co = 4294967295,
-      wo = {
-        BYTES: 4,
-        NT: (UU, oU) => UU.getUint32(oU + 0, !0)
-      },
-      Ko = {
-        BYTES: 12,
-        serverId: (UU, oU) => UU.getInt32(oU + 0, !0),
-        index: (UU, oU) => UU.getUint32(oU + 4, !0),
-        kind: (UU, oU) => UU.getUint16(oU + 8, !0)
-      },
-      Fo = {
-        BYTES: 20,
-        pos: (UU, oU, yU) => UU.getInt32(oU + 0 + 4 * yU, !0),
-        actual: (UU, oU) => UU.getUint32(oU + 12, !0),
-        dataLen: (UU, oU) => UU.getUint32(oU + 16, !0)
-      },
-      eo = {
-        BYTES: 20,
-        what: (UU, oU) => UU.getUint8(oU + 0),
-        value: (UU, oU) => UU.getInt16(oU + 2, !0),
-        pos: (UU, oU, yU) => UU.getInt32(oU + 4 + 4 * yU, !0),
-        block: (UU, oU) => UU.getUint32(oU + 16, !0)
-      },
-      so = {
-        BYTES: 4,
-        item: (UU, oU) => UU.getUint16(oU + 0, !0),
-        slot: (UU, oU) => UU.getUint8(oU + 2)
-      },
-      ro = {
-        BYTES: 16,
-        target: (UU, oU) => UU.getInt32(oU + 0, !0),
-        damage: (UU, oU) => UU.getFloat32(oU + 4, !0),
-        distance: (UU, oU) => UU.getFloat32(oU + 8, !0),
-        crit: (UU, oU) => UU.getUint8(oU + 12)
-      },
-      ao = {
-        BYTES: 4,
-        slot: (UU, oU) => UU.getUint16(oU + 0, !0)
-      },
-      Oo = {
-        BYTES: 20,
-        what: (UU, oU) => UU.getUint8(oU + 0),
-        value: (UU, oU) => UU.getInt16(oU + 2, !0),
-        pos: (UU, oU, yU) => UU.getInt32(oU + 4 + 4 * yU, !0),
-        block: (UU, oU) => UU.getUint32(oU + 16, !0)
-      },
-      Jo = {
-        BYTES: 12,
-        serverId: (UU, oU) => UU.getInt32(oU + 0, !0),
-        index: (UU, oU) => UU.getUint32(oU + 4, !0),
-        what: (UU, oU) => UU.getUint16(oU + 8, !0)
-      },
-      Go = {
-        BYTES: 24,
-        cx: (UU, oU) => UU.getInt32(oU + 0, !0),
-        cy: (UU, oU) => UU.getInt32(oU + 4, !0),
-        cz: (UU, oU) => UU.getInt32(oU + 8, !0),
-        slot: (UU, oU) => UU.getUint32(oU + 12, !0),
-        generation: (UU, oU) => UU.getUint32(oU + 16, !0),
-        flags: (UU, oU) => UU.getUint32(oU + 20, !0)
-      },
-      Yo = {
-        BYTES: 44,
-        pos: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        sound: (UU, oU) => UU.getUint16(oU + 24, !0),
-        flags: (UU, oU) => UU.getUint16(oU + 26, !0),
-        handle: (UU, oU) => UU.getUint32(oU + 28, !0),
-        volume: (UU, oU) => UU.getFloat32(oU + 32, !0),
-        rate: (UU, oU) => UU.getFloat32(oU + 36, !0),
-        refDist: (UU, oU) => UU.getFloat32(oU + 40, !0)
-      },
-      Qo = {
-        BYTES: 28,
-        pos: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        handle: (UU, oU) => UU.getUint32(oU + 24, !0)
-      },
-      Ao = {
-        BYTES: 16,
-        handle: (UU, oU) => UU.getUint32(oU + 0, !0),
-        volume: (UU, oU) => UU.getFloat32(oU + 4, !0),
-        rate: (UU, oU) => UU.getFloat32(oU + 8, !0),
-        refDist: (UU, oU) => UU.getFloat32(oU + 12, !0)
-      },
-      Ho = {
-        BYTES: 12,
-        handle: (UU, oU) => UU.getUint32(oU + 0, !0),
-        to: (UU, oU) => UU.getFloat32(oU + 4, !0),
-        ms: (UU, oU) => UU.getUint16(oU + 8, !0),
-        flags: (UU, oU) => UU.getUint16(oU + 10, !0)
-      },
-      bo = {
-        BYTES: 4,
-        handle: (UU, oU) => UU.getUint32(oU + 0, !0)
-      },
-      xo = {
-        BYTES: 8,
-        reason: (UU, oU) => UU.getUint8(oU + 0),
-        code: (UU, oU) => UU.getUint8(oU + 1),
-        version: (UU, oU) => UU.getUint32(oU + 4, !0)
-      },
-      No = {
-        BYTES: 4,
-        key: (UU, oU) => UU.getUint8(oU + 0),
-        tag: (UU, oU) => UU.getUint8(oU + 1)
-      },
-      zo = {
-        BYTES: 16,
-        save: (UU, oU) => UU.getUint32(oU + 0, !0),
-        index: (UU, oU) => UU.getUint32(oU + 4, !0),
-        ptr: (UU, oU) => UU.getUint32(oU + 8, !0),
-        len: (UU, oU) => UU.getUint32(oU + 12, !0)
-      },
-      vo = {
-        BYTES: 16,
-        save: (UU, oU) => UU.getUint32(oU + 0, !0),
-        kind: (UU, oU) => UU.getUint8(oU + 4),
-        parts: (UU, oU) => UU.getUint32(oU + 8, !0),
-        bytes: (UU, oU) => UU.getUint32(oU + 12, !0)
-      },
-      to = {
-        BYTES: 4,
-        totalTicks: (UU, oU) => UU.getUint32(oU + 0, !0)
-      },
-      go = {
-        BYTES: 24,
-        what: (UU, oU) => UU.getUint8(oU + 0),
-        int: (UU, oU) => UU.getInt32(oU + 4, !0),
-        x: (UU, oU) => UU.getFloat64(oU + 8, !0),
-        y: (UU, oU) => UU.getFloat64(oU + 16, !0)
-      },
-      Lo = {
-        BYTES: 8,
-        what: (UU, oU) => UU.getUint8(oU + 0),
-        kind: (UU, oU) => UU.getUint8(oU + 1),
-        save: (UU, oU) => UU.getUint32(oU + 4, !0)
-      },
-      Io = {
-        BYTES: 4,
-        fV: (UU, oU) => UU.getUint16(oU + 0, !0)
-      },
-      Bo = {
-        BYTES: 360,
-        eye: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        localPos: (UU, oU, yU) => UU.getFloat64(oU + 24 + 8 * yU, !0),
-        kRU: (UU, oU, yU) => UU.getFloat64(oU + 48 + 8 * yU, !0),
-        viewProj: (UU, oU, yU) => UU.getFloat32(oU + 72 + 4 * yU, !0),
-        origin: (UU, oU, yU) => UU.getInt32(oU + 136 + 4 * yU, !0),
-        heading: (UU, oU) => UU.getFloat32(oU + 148, !0),
-        pitch: (UU, oU) => UU.getFloat32(oU + 152, !0),
-        tanHalfFovX: (UU, oU) => UU.getFloat32(oU + 156, !0),
-        tanHalfFovY: (UU, oU) => UU.getFloat32(oU + 160, !0),
-        viewportCss: (UU, oU, yU) => UU.getFloat32(oU + 164 + 4 * yU, !0),
-        localVel: (UU, oU, yU) => UU.getFloat32(oU + 172 + 4 * yU, !0),
-        actionDir: (UU, oU, yU) => UU.getFloat32(oU + 184 + 4 * yU, !0),
-        localId: (UU, oU) => UU.getInt32(oU + 196, !0),
-        playerFlags: (UU, oU) => UU.getUint32(oU + 200, !0),
-        targetBlock: (UU, oU, yU) => UU.getInt32(oU + 204 + 4 * yU, !0),
-        targetAdjacent: (UU, oU, yU) => UU.getInt32(oU + 216 + 4 * yU, !0),
-        targetBlockId: (UU, oU) => UU.getUint32(oU + 228, !0),
-        targetNormal: (UU, oU, yU) => UU.getInt8(oU + 232 + 1 * yU),
-        targetFlags: (UU, oU) => UU.getUint8(oU + 235),
-        pickedEntity: (UU, oU) => UU.getInt32(oU + 236, !0),
-        breakingPos: (UU, oU, yU) => UU.getInt32(oU + 240 + 4 * yU, !0),
-        breakingProgress: (UU, oU) => UU.getFloat32(oU + 252, !0),
-        sG: (UU, oU) => UU.getUint16(oU + 256, !0),
-        selectedSlot: (UU, oU) => UU.getUint8(oU + 258),
-        heldFlags: (UU, oU) => UU.getUint8(oU + 259),
-        heldAttrVersion: (UU, oU) => UU.getUint32(oU + 260, !0),
-        inventoryVersion: (UU, oU) => UU.getUint32(oU + 264, !0),
-        effectsVersion: (UU, oU) => UU.getUint32(oU + 268, !0),
-        entitiesVersion: (UU, oU) => UU.getUint32(oU + 272, !0),
-        entRenderPtr: (UU, oU) => UU.getUint32(oU + 276, !0),
-        entCapacity: (UU, oU) => UU.getUint32(oU + 280, !0),
-        frameMs: (UU, oU) => UU.getFloat32(oU + 284, !0),
-        fps: (UU, oU) => UU.getFloat32(oU + 288, !0),
-        entVisPtr: (UU, oU) => UU.getUint32(oU + 292, !0),
-        momentumFrac: (UU, oU) => UU.getFloat32(oU + 296, !0),
-        chunkSlotsPtr: (UU, oU) => UU.getUint32(oU + 300, !0),
-        chunkSlotsLen: (UU, oU) => UU.getUint32(oU + 304, !0),
-        walkThroughPtr: (UU, oU) => UU.getUint32(oU + 308, !0),
-        walkThroughLen: (UU, oU) => UU.getUint32(oU + 312, !0),
-        audioViewPtr: (UU, oU) => UU.getUint32(oU + 316, !0),
-        inventoryViewPtr: (UU, oU) => UU.getUint32(oU + 320, !0),
-        eventOverflowGen: (UU, oU) => UU.getUint32(oU + 324, !0),
-        eventOverflowMask: (UU, oU) => UU.getUint32(oU + 328, !0),
-        promptEntity: (UU, oU) => UU.getInt32(oU + 332, !0),
-        replayViewPtr: (UU, oU) => UU.getUint32(oU + 336, !0),
-        slotIcon: (UU, oU) => UU.getUint32(oU + 340, !0),
-        localDeaths: (UU, oU) => UU.getUint32(oU + 344, !0),
-        cameraFar: (UU, oU) => UU.getFloat32(oU + 348, !0),
-        gliderBoostFuel: (UU, oU) => UU.getUint32(oU + 352, !0),
-        interactLabel: (UU, oU) => UU.getUint16(oU + 356, !0),
-        interactIcon: (UU, oU) => UU.getUint16(oU + 358, !0)
-      },
-      jo = {
-        BYTES: 16,
-        voxelsPtr: (UU, oU) => UU.getUint32(oU + 0, !0),
-        version: (UU, oU) => UU.getUint32(oU + 4, !0),
-        generation: (UU, oU) => UU.getUint32(oU + 8, !0),
-        AZ: (UU, oU) => UU.getUint32(oU + 12, !0)
-      },
-      So = {
-        BYTES: 64,
-        listener: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        forward: (UU, oU, yU) => UU.getFloat32(oU + 24 + 4 * yU, !0),
-        up: (UU, oU, yU) => UU.getFloat32(oU + 36 + 4 * yU, !0),
-        dropped: (UU, oU) => UU.getUint32(oU + 48, !0),
-        unfollowed: (UU, oU) => UU.getUint32(oU + 52, !0),
-        underwater: (UU, oU) => UU.getUint32(oU + 56, !0),
-        waterNear: (UU, oU) => UU.getUint32(oU + 60, !0)
-      },
-      uo = {
-        BYTES: 8,
-        item: (UU, oU) => UU.getUint16(oU + 0, !0),
-        amount: (UU, oU) => UU.getUint16(oU + 2, !0),
-        attrVersion: (UU, oU) => UU.getUint32(oU + 4, !0)
-      },
-      Xo = {
-        BYTES: 76,
-        version: (UU, oU) => UU.getUint32(oU + 0, !0),
-        state: (UU, oU) => UU.getUint8(oU + 4),
-        cameraMode: (UU, oU) => UU.getUint8(oU + 5),
-        NT: (UU, oU) => UU.getUint32(oU + 8, !0),
-        totalTicks: (UU, oU) => UU.getUint32(oU + 12, !0),
-        speed: (UU, oU) => UU.getFloat32(oU + 16, !0),
-        markIn: (UU, oU) => UU.getUint32(oU + 20, !0),
-        markOut: (UU, oU) => UU.getUint32(oU + 24, !0),
-        editVersion: (UU, oU) => UU.getUint32(oU + 28, !0),
-        drops: (UU, oU, yU) => UU.getUint32(oU + 32 + 4 * yU, !0)
-      },
-      Eo = {
-        BYTES: 6,
-        flags: (UU, oU) => UU.getUint8(oU + 0),
-        harvestType: (UU, oU) => UU.getUint8(oU + 1),
-        harvestLevel: (UU, oU) => UU.getUint8(oU + 2),
-        attachedTop: (UU, oU) => UU.getUint16(oU + 4, !0)
-      },
-      Wo = {
-        BYTES: 3,
-        flags: (UU, oU) => UU.getUint8(oU + 0),
-        harvests: (UU, oU) => UU.getUint8(oU + 1),
-        level: (UU, oU) => UU.getUint8(oU + 2)
-      },
-      co = {
-        BYTES: 12,
-        item: (UU, oU) => UU.getUint32(oU + 0, !0),
-        amount: (UU, oU) => UU.getFloat64(oU + 4, !0)
-      },
-      io = {
-        BYTES: 16,
-        recipes: (UU, oU) => UU.getUint32(oU + 0, !0),
-        ingredients: (UU, oU) => UU.getUint32(oU + 4, !0),
-        craftAllTimes: (UU, oU) => UU.getUint32(oU + 8, !0),
-        flags: (UU, oU) => UU.getUint32(oU + 12, !0)
-      },
-      fo = {
-        BYTES: 10,
-        item: (UU, oU) => UU.getUint16(oU + 0, !0),
-        recipe: (UU, oU) => UU.getUint16(oU + 2, !0),
-        produces: (UU, oU) => UU.getUint16(oU + 4, !0),
-        requires: (UU, oU) => UU.getUint16(oU + 6, !0),
-        flags: (UU, oU) => UU.getUint8(oU + 8)
-      },
-      Uy = {
-        BYTES: 4,
-        amount: (UU, oU) => UU.getUint16(oU + 0, !0),
-        items: (UU, oU) => UU.getUint16(oU + 2, !0)
-      },
-      oy = {
-        BYTES: 8,
-        amount: (UU, oU) => UU.getUint32(oU + 0, !0),
-        item: (UU, oU) => UU.getUint16(oU + 4, !0),
-        from: (UU, oU) => UU.getUint16(oU + 6, !0)
-      },
-      yy = {
-        BYTES: 16,
-        serverId: (UU, oU) => UU.getInt32(oU + 0, !0),
-        len: (UU, oU) => UU.getUint32(oU + 4, !0),
-        kind: (UU, oU) => UU.getUint16(oU + 8, !0),
-        variation: (UU, oU) => UU.getUint16(oU + 10, !0),
-        pose: (UU, oU) => UU.getUint8(oU + 12),
-        meta: (UU, oU) => UU.getUint8(oU + 13),
-        mesh: (UU, oU) => UU.getUint8(oU + 14),
-        flags: (UU, oU) => UU.getUint8(oU + 15)
-      },
-      qy = {
-        BYTES: 104,
-        terrainOpaque: (UU, oU) => UU.getUint32(oU + 0, !0),
-        terrainTransparent: (UU, oU) => UU.getUint32(oU + 4, !0),
-        terrainPack: (UU, oU) => UU.getUint32(oU + 8, !0),
-        earthSky: (UU, oU) => UU.getUint32(oU + 12, !0),
-        skyMeshes: (UU, oU) => UU.getUint32(oU + 16, !0),
-        regular: (UU, oU) => UU.getUint32(oU + 20, !0),
-        thin: (UU, oU) => UU.getUint32(oU + 24, !0),
-        line: (UU, oU) => UU.getUint32(oU + 28, !0),
-        text: (UU, oU) => UU.getUint32(oU + 32, !0),
-        particles: (UU, oU) => UU.getUint32(oU + 36, !0),
-        terrainParts: (UU, oU) => UU.getUint32(oU + 40, !0),
-        terrainCompiling: (UU, oU) => UU.getUint32(oU + 44, !0),
-        ringCopiesMax: (UU, oU) => UU.getUint32(oU + 48, !0),
-        ringBusyWrites: (UU, oU) => UU.getUint32(oU + 52, !0),
-        glCalls: (UU, oU) => UU.getUint32(oU + 56, !0),
-        glDraws: (UU, oU) => UU.getUint32(oU + 60, !0),
-        glBufferBinds: (UU, oU) => UU.getUint32(oU + 64, !0),
-        glRangeBinds: (UU, oU) => UU.getUint32(oU + 68, !0),
-        glAttributes: (UU, oU) => UU.getUint32(oU + 72, !0),
-        glUniforms: (UU, oU) => UU.getUint32(oU + 76, !0),
-        glBufferWrites: (UU, oU) => UU.getUint32(oU + 80, !0),
-        glBufferBytes: (UU, oU) => UU.getUint32(oU + 84, !0),
-        glTextureUploads: (UU, oU) => UU.getUint32(oU + 88, !0),
-        glTextureBytes: (UU, oU) => UU.getUint32(oU + 92, !0),
-        glPrograms: (UU, oU) => UU.getUint32(oU + 96, !0),
-        glTextureBinds: (UU, oU) => UU.getUint32(oU + 100, !0)
-      },
-      Ry = {
-        BYTES: 16,
-        fov: (UU, oU) => UU.getFloat32(oU + 0, !0),
-        baseFov: (UU, oU) => UU.getFloat32(oU + 4, !0),
-        aspect: (UU, oU) => UU.getFloat32(oU + 8, !0),
-        bodyHeading: (UU, oU) => UU.getFloat32(oU + 12, !0)
-      },
-      Dy = {
-        BYTES: 32,
-        eye: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        heading: (UU, oU) => UU.getFloat32(oU + 24, !0),
-        pitch: (UU, oU) => UU.getFloat32(oU + 28, !0)
-      },
-      Vy = {
-        BYTES: 48,
-        feet: (UU, oU, yU) => UU.getFloat64(oU + 0 + 8 * yU, !0),
-        eyeHeight: (UU, oU) => UU.getFloat32(oU + 24, !0),
-        heading: (UU, oU) => UU.getFloat32(oU + 28, !0),
-        headingIsDrawn: (UU, oU) => UU.getUint32(oU + 32, !0),
-        pitch: (UU, oU) => UU.getFloat32(oU + 36, !0),
-        lookHeading: (UU, oU) => UU.getFloat32(oU + 40, !0),
-        armourWorn: (UU, oU) => UU.getUint32(oU + 44, !0)
-      },
-      ky = 32,
-      My = 63,
-      Zy = {
-        TickEnd: 32,
-        EntitySpawned: 33,
-        EntityDespawned: 34,
-        ChangeBlockFail: 39,
-        ChangeBlockFailEnd: 46,
-        InventoryEvent: 48,
-        HeldItemChanged: 49,
-        ShotDamage: 50,
-        EnchantOffer: 51,
-        UiEvent: 52,
-        EntityInfoChanged: 53,
-        ChunkSlot: 55,
-        PlaySound: 40,
-        SoundPos: 41,
-        SoundSet: 42,
-        SoundFade: 43,
-        SoundStop: 44,
-        SoundReset: 45,
-        ReplayFailed: 56,
-        ReplayOption: 57,
-        ReplayFilePart: 58,
-        ReplayFileReady: 59,
-        ReplayOpened: 60,
-        ReplayUiEvent: 61,
-        RecorderEvent: 62
-      };
-
-    function ny(UU, oU, yU, qU, RU) {
-      var DU, VU, kU, MU, ZU, nU, TU, hU, PU, pU, mU, CU, wU, KU, FU, eU, lU, sU, rU, aU, OU, JU, GU, YU, QU;
-      switch (UU) {
-        case 32:
-          return 4 === qU && (null === (DU = RU.tickEnd) || void 0 === DU || DU.call(RU, wo.NT(oU, yU)), !0);
-        case 33:
-          return 12 === qU && (null === (VU = RU.entitySpawned) || void 0 === VU || VU.call(RU, Ko.serverId(oU, yU), Ko.index(oU, yU), Ko.kind(oU, yU)), !0);
-        case 34:
-          return 12 === qU && (null === (kU = RU.entityDespawned) || void 0 === kU || kU.call(RU, Ko.serverId(oU, yU), Ko.index(oU, yU), Ko.kind(oU, yU)), !0);
-        case 39:
-          return !(qU < 20) && (null === (MU = RU.changeBlockFail) || void 0 === MU || MU.call(RU, Fo.pos(oU, yU, 0), Fo.pos(oU, yU, 1), Fo.pos(oU, yU, 2), Fo.actual(oU, yU), Fo.dataLen(oU, yU), yU + 20, qU - 20), !0);
-        case 46:
-          return 0 === qU && (null === (ZU = RU.changeBlockFailEnd) || void 0 === ZU || ZU.call(RU), !0);
-        case 48:
-          return 20 === qU && (null === (nU = RU.inventoryEvent) || void 0 === nU || nU.call(RU, eo.what(oU, yU), eo.value(oU, yU), eo.pos(oU, yU, 0), eo.pos(oU, yU, 1), eo.pos(oU, yU, 2), eo.block(oU, yU)), !0);
-        case 49:
-          return 4 === qU && (null === (TU = RU.heldItemChanged) || void 0 === TU || TU.call(RU, so.item(oU, yU), so.slot(oU, yU)), !0);
-        case 50:
-          return 16 === qU && (null === (hU = RU.shotDamage) || void 0 === hU || hU.call(RU, ro.target(oU, yU), ro.damage(oU, yU), ro.distance(oU, yU), ro.crit(oU, yU)), !0);
-        case 51:
-          return !(qU < 4) && (null === (PU = RU.enchantOffer) || void 0 === PU || PU.call(RU, ao.slot(oU, yU), yU + 4, qU - 4), !0);
-        case 52:
-          return !(qU < 20) && (null === (pU = RU.uiEvent) || void 0 === pU || pU.call(RU, Oo.what(oU, yU), Oo.value(oU, yU), Oo.pos(oU, yU, 0), Oo.pos(oU, yU, 1), Oo.pos(oU, yU, 2), Oo.block(oU, yU), yU + 20, qU - 20), !0);
-        case 53:
-          return 12 === qU && (null === (mU = RU.entityInfoChanged) || void 0 === mU || mU.call(RU, Jo.serverId(oU, yU), Jo.index(oU, yU), Jo.what(oU, yU)), !0);
-        case 55:
-          return 24 === qU && (null === (CU = RU.chunkSlot) || void 0 === CU || CU.call(RU, Go.cx(oU, yU), Go.cy(oU, yU), Go.cz(oU, yU), Go.slot(oU, yU), Go.generation(oU, yU), Go.flags(oU, yU)), !0);
-        case 40:
-          return 44 === qU && (null === (wU = RU.playSound) || void 0 === wU || wU.call(RU, Yo.pos(oU, yU, 0), Yo.pos(oU, yU, 1), Yo.pos(oU, yU, 2), Yo.sound(oU, yU), Yo.flags(oU, yU), Yo.handle(oU, yU), Yo.volume(oU, yU), Yo.rate(oU, yU), Yo.refDist(oU, yU)), !0);
-        case 41:
-          return 28 === qU && (null === (KU = RU.soundPos) || void 0 === KU || KU.call(RU, Qo.pos(oU, yU, 0), Qo.pos(oU, yU, 1), Qo.pos(oU, yU, 2), Qo.handle(oU, yU)), !0);
-        case 42:
-          return 16 === qU && (null === (FU = RU.soundSet) || void 0 === FU || FU.call(RU, Ao.handle(oU, yU), Ao.volume(oU, yU), Ao.rate(oU, yU), Ao.refDist(oU, yU)), !0);
-        case 43:
-          return 12 === qU && (null === (eU = RU.soundFade) || void 0 === eU || eU.call(RU, Ho.handle(oU, yU), Ho.to(oU, yU), Ho.ms(oU, yU), Ho.flags(oU, yU)), !0);
-        case 44:
-          return 4 === qU && (null === (lU = RU.soundStop) || void 0 === lU || lU.call(RU, bo.handle(oU, yU)), !0);
-        case 45:
-          return 0 === qU && (null === (sU = RU.soundReset) || void 0 === sU || sU.call(RU), !0);
-        case 56:
-          return 8 === qU && (null === (rU = RU.replayFailed) || void 0 === rU || rU.call(RU, xo.reason(oU, yU), xo.code(oU, yU), xo.version(oU, yU)), !0);
-        case 57:
-          return !(qU < 4) && (null === (aU = RU.replayOption) || void 0 === aU || aU.call(RU, No.key(oU, yU), No.tag(oU, yU), yU + 4, qU - 4), !0);
-        case 58:
-          return 16 === qU && (null === (OU = RU.replayFilePart) || void 0 === OU || OU.call(RU, zo.save(oU, yU), zo.index(oU, yU), zo.ptr(oU, yU), zo.len(oU, yU)), !0);
-        case 59:
-          return 16 === qU && (null === (JU = RU.replayFileReady) || void 0 === JU || JU.call(RU, vo.save(oU, yU), vo.kind(oU, yU), vo.parts(oU, yU), vo.bytes(oU, yU)), !0);
-        case 60:
-          return !(qU < 4) && (null === (GU = RU.replayOpened) || void 0 === GU || GU.call(RU, to.totalTicks(oU, yU), yU + 4, qU - 4), !0);
-        case 61:
-          return !(qU < 24) && (null === (YU = RU.replayUiEvent) || void 0 === YU || YU.call(RU, go.what(oU, yU), go.int(oU, yU), go.x(oU, yU), go.y(oU, yU), yU + 24, qU - 24), !0);
-        case 62:
-          return 8 === qU && (null === (QU = RU.recorderEvent) || void 0 === QU || QU.call(RU, Lo.what(oU, yU), Lo.kind(oU, yU), Lo.save(oU, yU)), !0);
-        default:
-          return !1
-      }
-    }
-    const Ty = {
-      SetChunkAddDistance: 2,
-      WatchEntityInfo: 66,
-      EventResync: 67,
-      WatchPromptPick: 68,
-      SetLocalDbId: 69,
-      SetAltVeto: 128,
-      EnchantOfferRequest: 130,
-      ClearPickupDelay: 131,
-      SyncOpMarker: 132,
-      SetHooks: 133,
-      SetPublicLobby: 144,
-      ClickCodeBlock: 145,
-      Send: 256,
-      Leave: 257,
-      SetPaused: 258,
-      ParticleBurst: 320,
-      ParticleStart: 321,
-      ParticleUpdate: 322,
-      ParticleStop: 323,
-      ParticleEmitPoints: 324,
-      ParticleStopAll: 325,
-      InstancePool: 384,
-      InstanceCommit: 385,
-      GameMeshCreate: 386,
-      GameMeshSet: 387,
-      GameMeshDispose: 388,
-      SetNametagOffset: 389,
-      SetFacingTolerance: 390,
-      SetGroundArrowStyle: 391,
-      InstancePoolDispose: 392,
-      MobModel: 393,
-      MobModelSet: 394,
-      MobModelDispose: 398,
-      CosmeticModel: 399,
-      ThirdPersonFor: 448,
-      FreecamMove: 450,
-      ScriptedRelease: 451,
-      SetZoom: 452,
-      SwapZoom: 453,
-      FreecamCmd: 454,
-      SecondCentres: 455,
-      SetCameraFar: 456,
-      HighlightCell: 457,
-      CameraTurn: 458,
-      RecorderOption: 530,
-      RecorderFlyingText: 531,
-      RecorderPlayerKilled: 532,
-      RecorderKillfeed: 533,
-      Respawn: 576,
-      BindCustomButtonKeys: 577,
-      PressCustomButton: 578,
-      PadMove: 579
+    var tU = FU(44288),
+      aU = FU(44307),
+      gU = FU(44299),
+      pU = FU(44296);
+    let nU, NU;
+    const dU = new WeakMap,
+      AU = new WeakMap,
+      oU = new WeakMap,
+      WU = new WeakMap,
+      KU = new WeakMap;
+    let xU = {
+      get(UU, uU, FU) {
+        if (UU instanceof IDBTransaction) {
+          if ("done" === uU) return AU.get(UU);
+          if ("objectStoreNames" === uU) return UU.objectStoreNames || oU.get(UU);
+          if ("store" === uU) return FU.objectStoreNames[1] ? void 0 : FU.objectStore(FU.objectStoreNames[0])
+        }
+        return bU(UU[uU])
+      },
+      set: (UU, uU, FU) => (UU[uU] = FU, !0),
+      has: (UU, uU) => UU instanceof IDBTransaction && ("done" === uU || "store" === uU) || uU in UU
     };
-    let hy = new Uint8Array(0);
 
-    function Py(UU) {
-      return hy.buffer !== UU.buffer && (hy = new Uint8Array(UU.buffer)), hy
-    }
-
-    function py(UU, oU, yU) {
-      const qU = UU.OT(66, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint8(qU + 0, yU), !0
-    }
-
-    function my(UU, oU, yU) {
-      const qU = UU.OT(67, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function Cy(UU, oU, yU) {
-      const qU = UU.OT(68, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint8(qU + 0, yU), !0
-    }
-
-    function wy(UU, oU, yU, qU) {
-      const RU = UU.OT(69, oU, 4 + qU.length);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setUint8(RU + 0, yU), Py(DU).set(qU, DU.byteOffset + RU + 4), !0
-    }
-
-    function Ky(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(128, oU, 4 + RU.length);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setUint8(DU + 0, yU), VU.setUint16(DU + 2, qU, !0), Py(VU).set(RU, VU.byteOffset + DU + 4), !0
-    }
-
-    function Fy(UU, oU, yU) {
-      const qU = UU.OT(131, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setInt32(qU + 0, yU, !0), !0
-    }
-
-    function ey(UU, oU, yU) {
-      const qU = UU.OT(132, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function ly(UU, oU, yU) {
-      const qU = UU.OT(133, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function sy(UU, oU, yU) {
-      const qU = UU.OT(144, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint8(qU + 0, yU), !0
-    }
-
-    function ry(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(145, oU, 12);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setInt32(DU + 0, yU, !0), VU.setInt32(DU + 4, qU, !0), VU.setInt32(DU + 8, RU, !0), !0
-    }
-
-    function ay(UU, oU, yU, qU) {
-      const RU = UU.OT(256, oU, 4 + qU.length);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setUint16(RU + 0, yU, !0), Py(DU).set(qU, DU.byteOffset + RU + 4), !0
-    }
-
-    function Oy(UU, oU, yU) {
-      const qU = UU.OT(258, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint8(qU + 0, yU), !0
-    }
-
-    function Jy(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
-      const ZU = UU.OT(320, oU, 48 + MU.length);
-      if (ZU < 0) return !1;
-      const nU = UU.view;
-      nU.setUint32(ZU + 0, yU, !0), nU.setUint16(ZU + 4, qU, !0), nU.setUint16(ZU + 6, RU, !0), nU.setUint32(ZU + 8, DU, !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat64(ZU + 12 + 8 * TU, VU[TU], !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat32(ZU + 36 + 4 * TU, kU[TU], !0);
-      return Py(nU).set(MU, nU.byteOffset + ZU + 48), !0
-    }
-
-    function Gy(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
-      const ZU = UU.OT(321, oU, 48 + MU.length);
-      if (ZU < 0) return !1;
-      const nU = UU.view;
-      nU.setUint32(ZU + 0, yU, !0), nU.setInt32(ZU + 4, qU, !0), nU.setUint16(ZU + 8, RU, !0), nU.setUint16(ZU + 10, DU, !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat64(ZU + 12 + 8 * TU, VU[TU], !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat32(ZU + 36 + 4 * TU, kU[TU], !0);
-      return Py(nU).set(MU, nU.byteOffset + ZU + 48), !0
-    }
-
-    function Yy(UU, oU, yU, qU, RU, DU, VU) {
-      const kU = UU.OT(322, oU, 44 + VU.length);
-      if (kU < 0) return !1;
-      const MU = UU.view;
-      MU.setUint32(kU + 0, yU, !0), MU.setUint32(kU + 4, qU, !0);
-      for (let ZU = 0; ZU < 3; ZU++) MU.setFloat64(kU + 8 + 8 * ZU, RU[ZU], !0);
-      for (let ZU = 0; ZU < 3; ZU++) MU.setFloat32(kU + 32 + 4 * ZU, DU[ZU], !0);
-      return Py(MU).set(VU, MU.byteOffset + kU + 44), !0
-    }
-
-    function Qy(UU, oU, yU) {
-      const qU = UU.OT(323, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function Ay(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(324, oU, 32 + DU.length);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      kU.setUint32(VU + 0, yU, !0), kU.setUint32(VU + 4, qU, !0);
-      for (let MU = 0; MU < 3; MU++) kU.setFloat64(VU + 8 + 8 * MU, RU[MU], !0);
-      return Py(kU).set(DU, kU.byteOffset + VU + 32), !0
-    }
-
-    function Hy(UU, oU) {
-      return !(UU.OT(325, oU, 0) < 0)
-    }
-
-    function by(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(384, oU, 16);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      return kU.setUint32(VU + 0, yU, !0), kU.setUint32(VU + 4, qU, !0), kU.setFloat32(VU + 8, RU, !0), kU.setFloat32(VU + 12, DU, !0), !0
-    }
-
-    function xy(UU, oU, yU, qU, RU, DU, VU) {
-      const kU = UU.OT(385, oU, 36 + VU.length);
-      if (kU < 0) return !1;
-      const MU = UU.view;
-      MU.setUint32(kU + 0, yU, !0), MU.setUint32(kU + 4, qU, !0);
-      for (let ZU = 0; ZU < 3; ZU++) MU.setFloat64(kU + 8 + 8 * ZU, RU[ZU], !0);
-      return MU.setUint32(kU + 32, DU, !0), Py(MU).set(VU, MU.byteOffset + kU + 36), !0
-    }
-
-    function Ny(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
-      const ZU = UU.OT(386, oU, 56 + MU.length);
-      if (ZU < 0) return !1;
-      const nU = UU.view;
-      nU.setUint32(ZU + 0, yU, !0), nU.setUint8(ZU + 4, qU);
-      for (let TU = 0; TU < 4; TU++) nU.setFloat32(ZU + 8 + 4 * TU, RU[TU], !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat64(ZU + 24 + 8 * TU, DU[TU], !0);
-      return nU.setUint32(ZU + 48, VU, !0), nU.setUint32(ZU + 52, kU, !0), Py(nU).set(MU, nU.byteOffset + ZU + 56), !0
-    }
-
-    function zy(UU, oU, yU, qU, RU, DU, VU, kU, MU) {
-      const ZU = UU.OT(387, oU, 56);
-      if (ZU < 0) return !1;
-      const nU = UU.view;
-      nU.setUint32(ZU + 0, yU, !0), nU.setUint16(ZU + 4, qU, !0), nU.setUint8(ZU + 6, RU);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat64(ZU + 8 + 8 * TU, DU[TU], !0);
-      for (let TU = 0; TU < 2; TU++) nU.setFloat32(ZU + 32 + 4 * TU, VU[TU], !0);
-      nU.setFloat32(ZU + 40, kU, !0);
-      for (let TU = 0; TU < 3; TU++) nU.setFloat32(ZU + 44 + 4 * TU, MU[TU], !0);
-      return !0
-    }
-
-    function vy(UU, oU, yU) {
-      const qU = UU.OT(388, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function ty(UU, oU, yU, qU) {
-      const RU = UU.OT(389, oU, 8);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setInt32(RU + 0, yU, !0), DU.setFloat32(RU + 4, qU, !0), !0
-    }
-
-    function gy(UU, oU, yU, qU) {
-      const RU = UU.OT(390, oU, 8);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setInt32(RU + 0, yU, !0), DU.setFloat32(RU + 4, qU, !0), !0
-    }
-
-    function Ly(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(391, oU, 12);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      return kU.setFloat32(VU + 0, yU, !0), kU.setFloat32(VU + 4, qU, !0), kU.setUint8(VU + 8, RU), kU.setUint8(VU + 9, DU), !0
-    }
-
-    function Iy(UU, oU, yU) {
-      const qU = UU.OT(392, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function By(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(393, oU, 12);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setUint32(DU + 0, yU, !0), VU.setUint16(DU + 4, qU, !0), VU.setFloat32(DU + 8, RU, !0), !0
-    }
-
-    function jy(UU, oU, yU, qU, RU, DU, VU, kU, MU, ZU, nU, TU) {
-      const hU = UU.OT(394, oU, 56 + TU.length);
-      if (hU < 0) return !1;
-      const PU = UU.view;
-      PU.setUint32(hU + 0, yU, !0), PU.setUint16(hU + 4, qU, !0), PU.setUint8(hU + 6, RU), PU.setUint8(hU + 7, DU);
-      for (let pU = 0; pU < 3; pU++) PU.setFloat64(hU + 8 + 8 * pU, VU[pU], !0);
-      PU.setFloat32(hU + 32, kU, !0), PU.setInt32(hU + 36, MU, !0);
-      for (let pU = 0; pU < 3; pU++) PU.setFloat32(hU + 40 + 4 * pU, ZU[pU], !0);
-      return PU.setFloat32(hU + 52, nU, !0), Py(PU).set(TU, PU.byteOffset + hU + 56), !0
-    }
-
-    function Sy(UU, oU, yU) {
-      const qU = UU.OT(398, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setUint32(qU + 0, yU, !0), !0
-    }
-
-    function dy(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(399, oU, 12);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setUint32(DU + 0, yU, !0), VU.setUint32(DU + 4, qU, !0), VU.setFloat32(DU + 8, RU, !0), !0
-    }
-
-    function uy(UU, oU, yU) {
-      const qU = UU.OT(448, oU, 4);
-      if (qU < 0) return !1;
-      return UU.view.setFloat32(qU + 0, yU, !0), !0
-    }
-
-    function Xy(UU, oU, yU, qU) {
-      const RU = UU.OT(450, oU, 12);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      for (let VU = 0; VU < 2; VU++) DU.setFloat32(RU + 0 + 4 * VU, yU[VU], !0);
-      return DU.setUint8(RU + 8, qU), !0
-    }
-
-    function Ey(UU, oU, yU, qU) {
-      const RU = UU.OT(452, oU, 8);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setFloat32(RU + 0, yU, !0), DU.setUint8(RU + 4, qU), !0
-    }
-
-    function Wy(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(454, oU, 4);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setUint8(DU + 0, yU), VU.setUint8(DU + 1, qU), VU.setUint8(DU + 2, RU), !0
-    }
-
-    function cy(UU, oU, yU, qU) {
-      const RU = UU.OT(455, oU, 40);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      for (let VU = 0; VU < 9; VU++) DU.setInt32(RU + 0 + 4 * VU, yU[VU], !0);
-      return DU.setUint32(RU + 36, qU, !0), !0
-    }
-
-    function iy(UU, oU, yU, qU) {
-      const RU = UU.OT(456, oU, 8);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setFloat32(RU + 0, yU, !0), DU.setUint8(RU + 4, qU), !0
-    }
-
-    function fy(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(457, oU, 16);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      for (let kU = 0; kU < 3; kU++) VU.setInt32(DU + 0 + 4 * kU, yU[kU], !0);
-      for (let kU = 0; kU < 3; kU++) VU.setInt8(DU + 12 + 1 * kU, qU[kU]);
-      return VU.setUint8(DU + 15, RU), !0
-    }
-
-    function Uq(UU, oU, yU, qU) {
-      const RU = UU.OT(458, oU, 16);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      for (let VU = 0; VU < 3; VU++) DU.setFloat32(RU + 0 + 4 * VU, yU[VU], !0);
-      return DU.setFloat32(RU + 12, qU, !0), !0
-    }
-
-    function oq(UU, oU, yU, qU) {
-      const RU = UU.OT(530, oU, 4 + qU.length);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setUint8(RU + 0, yU), Py(DU).set(qU, DU.byteOffset + RU + 4), !0
-    }
-
-    function yq(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(531, oU, 12 + DU.length);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      return kU.setFloat32(VU + 0, yU, !0), kU.setFloat32(VU + 4, qU, !0), kU.setUint32(VU + 8, RU, !0), Py(kU).set(DU, kU.byteOffset + VU + 12), !0
-    }
-
-    function qq(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(532, oU, 12 + DU.length);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      return kU.setInt32(VU + 0, yU, !0), kU.setInt32(VU + 4, qU, !0), kU.setUint32(VU + 8, RU, !0), Py(kU).set(DU, kU.byteOffset + VU + 12), !0
-    }
-
-    function Rq(UU, oU, yU, qU, RU) {
-      const DU = UU.OT(533, oU, 8 + RU.length);
-      if (DU < 0) return !1;
-      const VU = UU.view;
-      return VU.setInt32(DU + 0, yU, !0), VU.setInt32(DU + 4, qU, !0), Py(VU).set(RU, VU.byteOffset + DU + 8), !0
-    }
-
-    function Dq(UU, oU) {
-      return !(UU.OT(576, oU, 0) < 0)
-    }
-
-    function Vq(UU, oU, yU, qU, RU, DU) {
-      const VU = UU.OT(577, oU, 36 + DU.length);
-      if (VU < 0) return !1;
-      const kU = UU.view;
-      kU.setUint8(VU + 0, yU);
-      for (let MU = 0; MU < 16; MU++) kU.setUint8(VU + 4 + 1 * MU, qU[MU]);
-      for (let MU = 0; MU < 16; MU++) kU.setUint8(VU + 20 + 1 * MU, RU[MU]);
-      return Py(kU).set(DU, kU.byteOffset + VU + 36), !0
-    }
-
-    function kq(UU, oU, yU, qU) {
-      const RU = UU.OT(578, oU, 4 + qU.length);
-      if (RU < 0) return !1;
-      const DU = UU.view;
-      return DU.setUint8(RU + 0, yU), Py(DU).set(qU, DU.byteOffset + RU + 4), !0
-    }
-
-    function Mq(UU, oU, yU, qU, RU, DU, VU, kU) {
-      const MU = UU.OT(579, oU, 36);
-      if (MU < 0) return !1;
-      const ZU = UU.view;
-      return ZU.setFloat64(MU + 0, yU, !0), ZU.setFloat64(MU + 8, qU, !0), ZU.setFloat64(MU + 16, RU, !0), ZU.setFloat64(MU + 24, DU, !0), ZU.setUint16(MU + 32, VU, !0), ZU.setUint8(MU + 34, kU), !0
-    }
-    class Zq {
-      constructor(UU, oU) {
-        this.core = UU, this.afterCall = oU
-      }
-      canModify(UU, oU, yU) {
-        const qU = this.core.RkU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      terrainBlocked(UU, oU, yU, qU, RU) {
-        const DU = this.core.sMU(UU, oU, yU, qU, RU);
-        return this.afterCall(), DU
-      }
-      ow(UU, oU, yU, qU) {
-        const RU = this.core.AP(UU, oU, yU, qU);
-        return this.afterCall(), RU
-      }
-      blockData(UU, oU, yU) {
-        const qU = this.core.okU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      cameraSweep(UU, oU, yU, qU, RU, DU, VU) {
-        const kU = this.core.qkU(UU, oU, yU, qU, RU, DU, VU);
-        return this.afterCall(), kU
-      }
-      hasServerTarget(UU) {
-        const oU = this.core.akU(UU);
-        return this.afterCall(), oU
-      }
-      entityInteractable(UU) {
-        const oU = this.core.KkU(UU);
-        return this.afterCall(), oU
-      }
-      entityCrouching(UU) {
-        const oU = this.core.mkU(UU);
-        return this.afterCall(), oU
-      }
-      entityDrawn(UU) {
-        const oU = this.core.CkU(UU);
-        return this.afterCall(), oU
-      }
-      predictServerPosition(UU, oU, yU, qU) {
-        const RU = this.core.IkU(UU, oU, yU, qU);
-        return this.afterCall(), RU
-      }
-      setOtherEntitySetting(UU, oU, yU) {
-        const qU = this.core.nMU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      entityInfoBatch(UU) {
-        const oU = this.core.wkU(UU);
-        return this.afterCall(), oU
-      }
-      entityName(UU) {
-        const oU = this.core.FkU(UU);
-        return this.afterCall(), oU
-      }
-      hasEffect(UU, oU) {
-        const yU = this.core.rkU(UU, oU);
-        return this.afterCall(), yU
-      }
-      scratchPtr() {
-        const UU = this.core.UMU();
-        return this.afterCall(), UU
-      }
-      invSwap(UU, oU) {
-        const yU = this.core.AkU(UU, oU);
-        return this.afterCall(), yU
-      }
-      invMove(UU, oU, yU) {
-        const qU = this.core.GkU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      invQuickMove(UU, oU, yU, qU) {
-        const RU = this.core.YkU(UU, oU, yU, qU);
-        return this.afterCall(), RU
-      }
-      invRemove(UU, oU, yU) {
-        const qU = this.core.QkU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      invEnchant(UU, oU, yU, qU, RU) {
-        const DU = this.core.JkU(UU, oU, yU, qU, RU);
-        return this.afterCall(), DU
-      }
-      craft(UU, oU, yU) {
-        const qU = this.core.craft(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      salvage(UU, oU, yU) {
-        const qU = this.core.salvage(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      selectSlot(UU) {
-        const oU = this.core.oMU(UU);
-        return this.afterCall(), oU
-      }
-      closeChest() {
-        const UU = this.core.DkU();
-        return this.afterCall(), UU
-      }
-      itemAttributesBatch(UU) {
-        const oU = this.core.HkU(UU);
-        return this.afterCall(), oU
-      }
-      itemNames() {
-        const UU = this.core.YL();
-        return this.afterCall(), UU
-      }
-      blockProps() {
-        const UU = this.core.ykU();
-        return this.afterCall(), UU
-      }
-      itemProps() {
-        const UU = this.core.bkU();
-        return this.afterCall(), UU
-      }
-      salvageRecipe(UU) {
-        const oU = this.core.fkU(UU);
-        return this.afterCall(), oU
-      }
-      craftingView(UU, oU, yU) {
-        const qU = this.core.ZkU(UU, oU, yU);
-        return this.afterCall(), qU
-      }
-      directorView() {
-        const UU = this.core.PkU();
-        return this.afterCall(), UU
-      }
-      directorDefaultPose() {
-        const UU = this.core.nkU();
-        return this.afterCall(), UU
-      }
-      directorEntity(UU) {
-        const oU = this.core.TkU(UU);
-        return this.afterCall(), oU
-      }
-      directorPose(UU, oU, yU, qU, RU, DU) {
-        const VU = this.core.hkU(UU, oU, yU, qU, RU, DU);
-        return this.afterCall(), VU
-      }
-      passTimings(UU) {
-        const oU = this.core.vkU(UU);
-        return this.afterCall(), oU
-      }
-      drawCensus() {
-        const UU = this.core.pkU();
-        return this.afterCall(), UU
+    function LU(UU) {
+      return UU !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (NU || (NU = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(UU) ? function() {
+        for (var uU = arguments.length, FU = new Array(uU), tU = 0; tU < uU; tU++) FU[tU] = arguments[tU];
+        return UU.apply(qU(this), FU), bU(dU.get(this))
+      } : function() {
+        for (var uU = arguments.length, FU = new Array(uU), tU = 0; tU < uU; tU++) FU[tU] = arguments[tU];
+        return bU(UU.apply(qU(this), FU))
+      } : function(uU) {
+        for (var FU = arguments.length, tU = new Array(FU > 1 ? FU - 1 : 0), aU = 1; aU < FU; aU++) tU[aU - 1] = arguments[aU];
+        const gU = UU.call(qU(this), uU, ...tU);
+        return oU.set(gU, uU.sort ? uU.sort() : [uU]), bU(gU)
       }
     }
+
+    function eU(UU) {
+      return "function" === typeof UU ? LU(UU) : (UU instanceof IDBTransaction && function(UU) {
+        if (AU.has(UU)) return;
+        const uU = new Promise(((uU, FU) => {
+          const tU = () => {
+              UU.removeEventListener("complete", aU), UU.removeEventListener("error", gU), UU.removeEventListener("abort", gU)
+            },
+            aU = () => {
+              uU(), tU()
+            },
+            gU = () => {
+              FU(UU.error || new DOMException("AbortError", "AbortError")), tU()
+            };
+          UU.addEventListener("complete", aU), UU.addEventListener("error", gU), UU.addEventListener("abort", gU)
+        }));
+        AU.set(UU, uU)
+      }(UU), uU = UU, (nU || (nU = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((UU => uU instanceof UU)) ? new Proxy(UU, xU) : UU);
+      var uU
+    }
+
+    function bU(UU) {
+      if (UU instanceof IDBRequest) return function(UU) {
+        const uU = new Promise(((uU, FU) => {
+          const tU = () => {
+              UU.removeEventListener("success", aU), UU.removeEventListener("error", gU)
+            },
+            aU = () => {
+              uU(bU(UU.result)), tU()
+            },
+            gU = () => {
+              FU(UU.error), tU()
+            };
+          UU.addEventListener("success", aU), UU.addEventListener("error", gU)
+        }));
+        return uU.then((uU => {
+          uU instanceof IDBCursor && dU.set(uU, UU)
+        })).catch((() => {})), KU.set(uU, UU), uU
+      }(UU);
+      if (WU.has(UU)) return WU.get(UU);
+      const uU = eU(UU);
+      return uU !== UU && (WU.set(UU, uU), KU.set(uU, UU)), uU
+    }
+    const qU = UU => KU.get(UU);
+    const CU = ["get", "getKey", "getAll", "getAllKeys", "count"],
+      vU = ["put", "add", "delete", "clear"],
+      iU = new Map;
+
+    function sU(UU, uU) {
+      if (!(UU instanceof IDBDatabase) || uU in UU || "string" !== typeof uU) return;
+      if (iU.get(uU)) return iU.get(uU);
+      const FU = uU.replace(/FromIndex$/, ""),
+        tU = uU !== FU,
+        aU = vU.includes(FU);
+      if (!(FU in (tU ? IDBIndex : IDBObjectStore).prototype) || !aU && !CU.includes(FU)) return;
+      const gU = async function(UU) {
+        const uU = this.transaction(UU, aU ? "readwrite" : "readonly");
+        let gU = uU.store;
+        for (var pU = arguments.length, nU = new Array(pU > 1 ? pU - 1 : 0), NU = 1; NU < pU; NU++) nU[NU - 1] = arguments[NU];
+        return tU && (gU = gU.index(nU.shift())), (await Promise.all([gU[FU](...nU), aU && uU.done]))[0]
+      };
+      return iU.set(uU, gU), gU
+    }
+    xU = (UU => ({
+      ...UU,
+      get: (uU, FU, tU) => sU(uU, FU) || UU.get(uU, FU, tU),
+      has: (uU, FU) => !!sU(uU, FU) || UU.has(uU, FU)
+    }))(xU);
+    const GU = "@firebase/installations",
+      PU = "0.6.4",
+      hU = 1e4,
+      EU = `w:${PU}`,
+      yU = "FIS_v2",
+      cU = 36e5,
+      zU = {
+        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
+        "not-registered": "Firebase Installation is not registered.",
+        "installation-not-found": "Firebase Installation not found.",
+        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
+        "app-offline": "Could not process request. Application offline.",
+        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
+      },
+      JU = new gU.h("installations", "Installations", zU);
+
+    function SU(UU) {
+      return UU instanceof gU.k && UU.code.includes("request-failed")
+    }
+
+    function ZU(UU) {
+      let {
+        projectId: uU
+      } = UU;
+      return `https://firebaseinstallations.googleapis.com/v1/projects/${uU}/installations`
+    }
+
+    function jU(UU) {
+      return {
+        token: UU.token,
+        requestStatus: 2,
+        expiresIn: (uU = UU.expiresIn, Number(uU.replace("s", "000"))),
+        creationTime: Date.now()
+      };
+      var uU
+    }
+    async function QU(UU, uU) {
+      const FU = (await uU.json()).error;
+      return JU.create("request-failed", {
+        requestName: UU,
+        serverCode: FU.code,
+        serverMessage: FU.message,
+        serverStatus: FU.status
+      })
+    }
+
+    function rU(UU) {
+      let {
+        apiKey: uU
+      } = UU;
+      return new Headers({
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        "x-goog-api-key": uU
+      })
+    }
+
+    function IU(UU, uU) {
+      let {
+        refreshToken: FU
+      } = uU;
+      const tU = rU(UU);
+      return tU.append("Authorization", function(UU) {
+        return `${yU} ${UU}`
+      }(FU)), tU
+    }
+    async function kU(UU) {
+      const uU = await UU();
+      return uU.status >= 500 && uU.status < 600 ? UU() : uU
+    }
+
+    function BU(UU) {
+      return new Promise((uU => {
+        setTimeout(uU, UU)
+      }))
+    }
+    const MU = /^[cdef][\w-]{21}$/;
+
+    function XU() {
+      try {
+        const UU = new Uint8Array(17);
+        (self.crypto || self.msCrypto).getRandomValues(UU), UU[0] = 112 + UU[0] % 16;
+        const uU = function(UU) {
+          const uU = (FU = UU, btoa(String.fromCharCode(...FU)).replace(/\+/g, "-").replace(/\//g, "_"));
+          var FU;
+          return uU.substr(0, 22)
+        }(UU);
+        return MU.test(uU) ? uU : ""
+      } catch (UU) {
+        return ""
+      }
+    }
+
+    function RU(UU) {
+      return `${UU.appName}!${UU.appId}`
+    }
+    const fU = new Map;
+
+    function lU(UU, uU) {
+      const FU = RU(UU);
+      OU(FU, uU),
+        function(UU, uU) {
+          const FU = HU();
+          FU && FU.postMessage({
+            key: UU,
+            fid: uU
+          });
+          mU()
+        }(FU, uU)
+    }
+
+    function OU(UU, uU) {
+      const FU = fU.get(UU);
+      if (FU)
+        for (const tU of FU) tU(uU)
+    }
+    let TU = null;
+
+    function HU() {
+      return !TU && "BroadcastChannel" in self && (TU = new BroadcastChannel("[Firebase] FID Change"), TU.onmessage = UU => {
+        OU(UU.data.key, UU.data.fid)
+      }), TU
+    }
+
+    function mU() {
+      0 === fU.size && TU && (TU.close(), TU = null)
+    }
+    const wU = "firebase-installations-store";
+    let YU = null;
+
+    function VU() {
+      return YU || (YU = function(UU, uU) {
+        let {
+          blocked: FU,
+          upgrade: tU,
+          blocking: aU,
+          terminated: gU
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const pU = indexedDB.open(UU, uU),
+          nU = bU(pU);
+        return tU && pU.addEventListener("upgradeneeded", (UU => {
+          tU(bU(pU.result), UU.oldVersion, UU.newVersion, bU(pU.transaction))
+        })), FU && pU.addEventListener("blocked", (() => FU())), nU.then((UU => {
+          gU && UU.addEventListener("close", (() => gU())), aU && UU.addEventListener("versionchange", (() => aU()))
+        })).catch((() => {})), nU
+      }("firebase-installations-database", 1, {
+        upgrade: (UU, uU) => {
+          if (0 === uU) UU.createObjectStore(wU)
+        }
+      })), YU
+    }
+    async function DU(UU, uU) {
+      const FU = RU(UU),
+        tU = (await VU()).transaction(wU, "readwrite"),
+        aU = tU.objectStore(wU),
+        gU = await aU.get(FU);
+      return await aU.put(uU, FU), await tU.done, gU && gU.fid === uU.fid || lU(UU, uU.fid), uU
+    }
+    async function Uu(UU) {
+      const uU = RU(UU),
+        FU = (await VU()).transaction(wU, "readwrite");
+      await FU.objectStore(wU).delete(uU), await FU.done
+    }
+    async function uu(UU, uU) {
+      const FU = RU(UU),
+        tU = (await VU()).transaction(wU, "readwrite"),
+        aU = tU.objectStore(wU),
+        gU = await aU.get(FU),
+        pU = uU(gU);
+      return void 0 === pU ? await aU.delete(FU) : await aU.put(pU, FU), await tU.done, !pU || gU && gU.fid === pU.fid || lU(UU, pU.fid), pU
+    }
+    async function Fu(UU) {
+      let uU;
+      const FU = await uu(UU.appConfig, (FU => {
+        const tU = function(UU) {
+            const uU = UU || {
+              fid: XU(),
+              registrationStatus: 0
+            };
+            return gu(uU)
+          }(FU),
+          aU = function(UU, uU) {
+            if (0 === uU.registrationStatus) {
+              if (!navigator.onLine) {
+                return {
+                  installationEntry: uU,
+                  registrationPromise: Promise.reject(JU.create("app-offline"))
+                }
+              }
+              const FU = {
+                  fid: uU.fid,
+                  registrationStatus: 1,
+                  registrationTime: Date.now()
+                },
+                tU = async function(UU, uU) {
+                  try {
+                    const FU = await async function(UU, uU) {
+                      let {
+                        appConfig: FU,
+                        heartbeatServiceProvider: tU
+                      } = UU, {
+                        fid: aU
+                      } = uU;
+                      const gU = ZU(FU),
+                        pU = rU(FU),
+                        nU = tU.getImmediate({
+                          optional: !0
+                        });
+                      if (nU) {
+                        const UU = await nU.getHeartbeatsHeader();
+                        UU && pU.append("x-firebase-client", UU)
+                      }
+                      const NU = {
+                          fid: aU,
+                          authVersion: yU,
+                          appId: FU.appId,
+                          sdkVersion: EU
+                        },
+                        dU = {
+                          method: "POST",
+                          headers: pU,
+                          body: JSON.stringify(NU)
+                        },
+                        AU = await kU((() => fetch(gU, dU)));
+                      if (AU.ok) {
+                        const UU = await AU.json();
+                        return {
+                          fid: UU.fid || aU,
+                          registrationStatus: 2,
+                          refreshToken: UU.refreshToken,
+                          authToken: jU(UU.authToken)
+                        }
+                      }
+                      throw await QU("Create Installation", AU)
+                    }(UU, uU);
+                    return DU(UU.appConfig, FU)
+                  } catch (FU) {
+                    throw SU(FU) && 409 === FU.customData.serverCode ? await Uu(UU.appConfig) : await DU(UU.appConfig, {
+                      fid: uU.fid,
+                      registrationStatus: 0
+                    }), FU
+                  }
+                }(UU, FU);
+              return {
+                installationEntry: FU,
+                registrationPromise: tU
+              }
+            }
+            return 1 === uU.registrationStatus ? {
+              installationEntry: uU,
+              registrationPromise: tu(UU)
+            } : {
+              installationEntry: uU
+            }
+          }(UU, tU);
+        return uU = aU.registrationPromise, aU.installationEntry
+      }));
+      return "" === FU.fid ? {
+        installationEntry: await uU
+      } : {
+        installationEntry: FU,
+        registrationPromise: uU
+      }
+    }
+    async function tu(UU) {
+      let uU = await au(UU.appConfig);
+      for (; 1 === uU.registrationStatus;) await BU(100), uU = await au(UU.appConfig);
+      if (0 === uU.registrationStatus) {
+        const {
+          installationEntry: uU,
+          registrationPromise: FU
+        } = await Fu(UU);
+        return FU || uU
+      }
+      return uU
+    }
+
+    function au(UU) {
+      return uu(UU, (UU => {
+        if (!UU) throw JU.create("installation-not-found");
+        return gu(UU)
+      }))
+    }
+
+    function gu(UU) {
+      return 1 === (uU = UU).registrationStatus && uU.registrationTime + hU < Date.now() ? {
+        fid: UU.fid,
+        registrationStatus: 0
+      } : UU;
+      var uU
+    }
+    async function pu(UU, uU) {
+      let {
+        appConfig: FU,
+        heartbeatServiceProvider: tU
+      } = UU;
+      const aU = function(UU, uU) {
+          let {
+            fid: FU
+          } = uU;
+          return `${ZU(UU)}/${FU}/authTokens:generate`
+        }(FU, uU),
+        gU = IU(FU, uU),
+        pU = tU.getImmediate({
+          optional: !0
+        });
+      if (pU) {
+        const UU = await pU.getHeartbeatsHeader();
+        UU && gU.append("x-firebase-client", UU)
+      }
+      const nU = {
+          installation: {
+            sdkVersion: EU,
+            appId: FU.appId
+          }
+        },
+        NU = {
+          method: "POST",
+          headers: gU,
+          body: JSON.stringify(nU)
+        },
+        dU = await kU((() => fetch(aU, NU)));
+      if (dU.ok) {
+        return jU(await dU.json())
+      }
+      throw await QU("Generate Auth Token", dU)
+    }
+    async function nu(UU) {
+      let uU, FU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const tU = await uu(UU.appConfig, (tU => {
+        if (!du(tU)) throw JU.create("not-registered");
+        const aU = tU.authToken;
+        if (!FU && function(UU) {
+            return 2 === UU.requestStatus && ! function(UU) {
+              const uU = Date.now();
+              return uU < UU.creationTime || UU.creationTime + UU.expiresIn < uU + cU
+            }(UU)
+          }(aU)) return tU;
+        if (1 === aU.requestStatus) return uU = async function(UU, uU) {
+          let FU = await Nu(UU.appConfig);
+          for (; 1 === FU.authToken.requestStatus;) await BU(100), FU = await Nu(UU.appConfig);
+          const tU = FU.authToken;
+          return 0 === tU.requestStatus ? nu(UU, uU) : tU
+        }(UU, FU), tU;
+        {
+          if (!navigator.onLine) throw JU.create("app-offline");
+          const FU = function(UU) {
+            const uU = {
+              requestStatus: 1,
+              requestTime: Date.now()
+            };
+            return Object.assign(Object.assign({}, UU), {
+              authToken: uU
+            })
+          }(tU);
+          return uU = async function(UU, uU) {
+            try {
+              const FU = await pu(UU, uU),
+                tU = Object.assign(Object.assign({}, uU), {
+                  authToken: FU
+                });
+              return await DU(UU.appConfig, tU), FU
+            } catch (FU) {
+              if (!SU(FU) || 401 !== FU.customData.serverCode && 404 !== FU.customData.serverCode) {
+                const FU = Object.assign(Object.assign({}, uU), {
+                  authToken: {
+                    requestStatus: 0
+                  }
+                });
+                await DU(UU.appConfig, FU)
+              } else await Uu(UU.appConfig);
+              throw FU
+            }
+          }(UU, FU), FU
+        }
+      }));
+      return uU ? await uU : tU.authToken
+    }
+
+    function Nu(UU) {
+      return uu(UU, (UU => {
+        if (!du(UU)) throw JU.create("not-registered");
+        const uU = UU.authToken;
+        return 1 === (FU = uU).requestStatus && FU.requestTime + hU < Date.now() ? Object.assign(Object.assign({}, UU), {
+          authToken: {
+            requestStatus: 0
+          }
+        }) : UU;
+        var FU
+      }))
+    }
+
+    function du(UU) {
+      return void 0 !== UU && 2 === UU.registrationStatus
+    }
+    async function Au(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const FU = UU;
+      await async function(UU) {
+        const {
+          registrationPromise: uU
+        } = await Fu(UU);
+        uU && await uU
+      }(FU);
+      return (await nu(FU, uU)).token
+    }
+
+    function ou(UU) {
+      return JU.create("missing-app-config-values", {
+        valueName: UU
+      })
+    }
+    const Wu = "installations",
+      Ku = UU => {
+        const uU = UU.getProvider("app").getImmediate(),
+          FU = function(UU) {
+            if (!UU || !UU.options) throw ou("App Configuration");
+            if (!UU.name) throw ou("App Name");
+            const uU = ["projectId", "apiKey", "appId"];
+            for (const FU of uU)
+              if (!UU.options[FU]) throw ou(FU);
+            return {
+              appName: UU.name,
+              projectId: UU.options.projectId,
+              apiKey: UU.options.apiKey,
+              appId: UU.options.appId
+            }
+          }(uU);
+        return {
+          app: uU,
+          appConfig: FU,
+          heartbeatServiceProvider: (0, tU.w)(uU, "heartbeat"),
+          _delete: () => Promise.resolve()
+        }
+      },
+      xu = UU => {
+        const uU = UU.getProvider("app").getImmediate(),
+          FU = (0, tU.w)(uU, Wu).getImmediate();
+        return {
+          getId: () => async function(UU) {
+            const uU = UU,
+              {
+                installationEntry: FU,
+                registrationPromise: tU
+              } = await Fu(uU);
+            return tU ? tU.catch(console.error) : nu(uU).catch(console.error), FU.fid
+          }(FU),
+          getToken: UU => Au(FU, UU)
+        }
+      };
+    (0, tU.y)(new pU.i(Wu, Ku, "PUBLIC")), (0, tU.y)(new pU.i("installations-internal", xu, "PRIVATE")), (0, tU.W)(GU, PU), (0, tU.W)(GU, PU, "esm2017");
+    const Lu = "analytics",
+      eu = "https://www.googletagmanager.com/gtag/js",
+      bu = new aU.h("@firebase/analytics"),
+      qu = {
+        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
+        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
+        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
+        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
+        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
+        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
+        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
+        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
+        "no-client-id": 'The "client_id" field is empty.',
+        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
+      },
+      Cu = new gU.h("analytics", "Analytics", qu);
+
+    function vu(UU) {
+      if (!UU.startsWith(eu)) {
+        const uU = Cu.create("invalid-gtag-resource", {
+          gtagURL: UU
+        });
+        return bu.warn(uU.message), ""
+      }
+      return UU
+    }
+
+    function iu(UU) {
+      return Promise.all(UU.map((UU => UU.catch((UU => UU)))))
+    }
+
+    function su(UU, uU) {
+      const FU = function(UU, uU) {
+          let FU;
+          return window.trustedTypes && (FU = window.trustedTypes.createPolicy(UU, uU)), FU
+        }("firebase-js-sdk-policy", {
+          createScriptURL: vu
+        }),
+        tU = document.createElement("script"),
+        aU = `${eu}?l=${UU}&id=${uU}`;
+      tU.src = FU ? null === FU || void 0 === FU ? void 0 : FU.createScriptURL(aU) : aU, tU.async = !0, document.head.appendChild(tU)
+    }
+
+    function Gu(UU, uU, FU, tU) {
+      return async function(aU) {
+        try {
+          for (var gU = arguments.length, pU = new Array(gU > 1 ? gU - 1 : 0), nU = 1; nU < gU; nU++) pU[nU - 1] = arguments[nU];
+          if ("event" === aU) {
+            const [tU, aU] = pU;
+            await async function(UU, uU, FU, tU, aU) {
+              try {
+                let gU = [];
+                if (aU && aU.send_to) {
+                  let UU = aU.send_to;
+                  Array.isArray(UU) || (UU = [UU]);
+                  const tU = await iu(FU);
+                  for (const FU of UU) {
+                    const UU = tU.find((UU => UU.measurementId === FU)),
+                      aU = UU && uU[UU.appId];
+                    if (!aU) {
+                      gU = [];
+                      break
+                    }
+                    gU.push(aU)
+                  }
+                }
+                0 === gU.length && (gU = Object.values(uU)), await Promise.all(gU), UU("event", tU, aU || {})
+              } catch (gU) {
+                bu.error(gU)
+              }
+            }(UU, uU, FU, tU, aU)
+          } else if ("config" === aU) {
+            const [aU, gU] = pU;
+            await async function(UU, uU, FU, tU, aU, gU) {
+              const pU = tU[aU];
+              try {
+                if (pU) await uU[pU];
+                else {
+                  const UU = (await iu(FU)).find((UU => UU.measurementId === aU));
+                  UU && await uU[UU.appId]
+                }
+              } catch (nU) {
+                bu.error(nU)
+              }
+              UU("config", aU, gU)
+            }(UU, uU, FU, tU, aU, gU)
+          } else if ("consent" === aU) {
+            const [uU] = pU;
+            UU("consent", "update", uU)
+          } else if ("get" === aU) {
+            const [uU, FU, tU] = pU;
+            UU("get", uU, FU, tU)
+          } else if ("set" === aU) {
+            const [uU] = pU;
+            UU("set", uU)
+          } else UU(aU, ...pU)
+        } catch (NU) {
+          bu.error(NU)
+        }
+      }
+    }
+    const Pu = new class {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
+        this.throttleMetadata = UU, this.intervalMillis = uU
+      }
+      getThrottleMetadata(UU) {
+        return this.throttleMetadata[UU]
+      }
+      setThrottleMetadata(UU, uU) {
+        this.throttleMetadata[UU] = uU
+      }
+      deleteThrottleMetadata(UU) {
+        delete this.throttleMetadata[UU]
+      }
+    };
+
+    function hu(UU) {
+      return new Headers({
+        Accept: "application/json",
+        "x-goog-api-key": UU
+      })
+    }
+    async function Eu(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Pu,
+        FU = arguments.length > 2 ? arguments[2] : void 0;
+      const {
+        appId: tU,
+        apiKey: aU,
+        measurementId: gU
+      } = UU.options;
+      if (!tU) throw Cu.create("no-app-id");
+      if (!aU) {
+        if (gU) return {
+          measurementId: gU,
+          appId: tU
+        };
+        throw Cu.create("no-api-key")
+      }
+      const pU = uU.getThrottleMetadata(tU) || {
+          backoffCount: 0,
+          throttleEndTimeMillis: Date.now()
+        },
+        nU = new cu;
+      return setTimeout((async () => {
+        nU.abort()
+      }), void 0 !== FU ? FU : 6e4), yu({
+        appId: tU,
+        apiKey: aU,
+        measurementId: gU
+      }, pU, nU, uU)
+    }
+    async function yu(UU, uU, FU) {
+      let {
+        throttleEndTimeMillis: tU,
+        backoffCount: aU
+      } = uU, pU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pu;
+      var nU;
+      const {
+        appId: NU,
+        measurementId: dU
+      } = UU;
+      try {
+        await
+        function(UU, uU) {
+          return new Promise(((FU, tU) => {
+            const aU = Math.max(uU - Date.now(), 0),
+              gU = setTimeout(FU, aU);
+            UU.addEventListener((() => {
+              clearTimeout(gU), tU(Cu.create("fetch-throttle", {
+                throttleEndTimeMillis: uU
+              }))
+            }))
+          }))
+        }(FU, tU)
+      } catch (AU) {
+        if (dU) return bu.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${dU} provided in the "measurementId" field in the local Firebase config. [${null===AU||void 0===AU?void 0:AU.message}]`), {
+          appId: NU,
+          measurementId: dU
+        };
+        throw AU
+      }
+      try {
+        const uU = await async function(UU) {
+          var uU;
+          const {
+            appId: FU,
+            apiKey: tU
+          } = UU, aU = {
+            method: "GET",
+            headers: hu(tU)
+          }, gU = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", FU), pU = await fetch(gU, aU);
+          if (200 !== pU.status && 304 !== pU.status) {
+            let UU = "";
+            try {
+              const FU = await pU.json();
+              (null === (uU = FU.error) || void 0 === uU ? void 0 : uU.message) && (UU = FU.error.message)
+            } catch (nU) {}
+            throw Cu.create("config-fetch-failed", {
+              httpStatus: pU.status,
+              responseMessage: UU
+            })
+          }
+          return pU.json()
+        }(UU);
+        return pU.deleteThrottleMetadata(NU), uU
+      } catch (AU) {
+        const uU = AU;
+        if (! function(UU) {
+            if (!(UU instanceof gU.k) || !UU.customData) return !1;
+            const uU = Number(UU.customData.httpStatus);
+            return 429 === uU || 500 === uU || 503 === uU || 504 === uU
+          }(uU)) {
+          if (pU.deleteThrottleMetadata(NU), dU) return bu.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${dU} provided in the "measurementId" field in the local Firebase config. [${null===uU||void 0===uU?void 0:uU.message}]`), {
+            appId: NU,
+            measurementId: dU
+          };
+          throw AU
+        }
+        const tU = 503 === Number(null === (nU = null === uU || void 0 === uU ? void 0 : uU.customData) || void 0 === nU ? void 0 : nU.httpStatus) ? (0, gU.y)(aU, pU.intervalMillis, 30) : (0, gU.y)(aU, pU.intervalMillis),
+          oU = {
+            throttleEndTimeMillis: Date.now() + tU,
+            backoffCount: aU + 1
+          };
+        return pU.setThrottleMetadata(NU, oU), bu.debug(`Calling attemptFetch again in ${tU} millis`), yu(UU, oU, FU, pU)
+      }
+    }
+    class cu {
+      constructor() {
+        this.listeners = []
+      }
+      addEventListener(UU) {
+        this.listeners.push(UU)
+      }
+      abort() {
+        this.listeners.forEach((UU => UU()))
+      }
+    }
+    let zu, Ju;
+
+    function Su(UU) {
+      Ju = UU
+    }
+
+    function Zu(UU) {
+      zu = UU
+    }
+    async function ju(UU, uU, FU, tU, aU, pU, nU) {
+      var NU;
+      const dU = Eu(UU);
+      dU.then((uU => {
+        FU[uU.measurementId] = uU.appId, UU.options.measurementId && uU.measurementId !== UU.options.measurementId && bu.warn(`The measurement ID in the local Firebase config (${UU.options.measurementId}) does not match the measurement ID fetched from the server (${uU.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
+      })).catch((UU => bu.error(UU))), uU.push(dU);
+      const AU = async function() {
+        if (!(0, gU.Y)()) return bu.warn(Cu.create("indexeddb-unavailable", {
+          errorInfo: "IndexedDB is not available in this environment."
+        }).message), !1;
+        try {
+          await (0, gU.gb)()
+        } catch (UU) {
+          return bu.warn(Cu.create("indexeddb-unavailable", {
+            errorInfo: null === UU || void 0 === UU ? void 0 : UU.toString()
+          }).message), !1
+        }
+        return !0
+      }().then((UU => UU ? tU.getId() : void 0)), [oU, WU] = await Promise.all([dU, AU]);
+      (function(UU) {
+        const uU = window.document.getElementsByTagName("script");
+        for (const FU of Object.values(uU))
+          if (FU.src && FU.src.includes(eu) && FU.src.includes(UU)) return FU;
+        return null
+      })(pU) || su(pU, oU.measurementId), Ju && (aU("consent", "default", Ju), Su(void 0)), aU("js", new Date);
+      const KU = null !== (NU = null === nU || void 0 === nU ? void 0 : nU.config) && void 0 !== NU ? NU : {};
+      return KU.origin = "firebase", KU.update = !0, null != WU && (KU.firebase_id = WU), aU("config", oU.measurementId, KU), zu && (aU("set", zu), Zu(void 0)), oU.measurementId
+    }
+    class Qu {
+      constructor(UU) {
+        this.app = UU
+      }
+      _delete() {
+        return delete ru[this.app.options.appId], Promise.resolve()
+      }
+    }
+    let ru = {},
+      Iu = [];
+    const ku = {};
+    let Bu, Mu, Xu = "dataLayer",
+      Ru = "gtag",
+      fu = !1;
+
+    function lu(UU) {
+      if (fu) throw Cu.create("already-initialized");
+      UU.dataLayerName && (Xu = UU.dataLayerName), UU.gtagName && (Ru = UU.gtagName)
+    }
+
+    function Ou(UU, uU, FU) {
+      ! function() {
+        const UU = [];
+        if ((0, gU.R)() && UU.push("This is a browser extension environment."), (0, gU.o)() || UU.push("Cookies are not available."), UU.length > 0) {
+          const uU = UU.map(((UU, uU) => `(${uU+1}) ${UU}`)).join(" "),
+            FU = Cu.create("invalid-analytics-context", {
+              errorInfo: uU
+            });
+          bu.warn(FU.message)
+        }
+      }();
+      const tU = UU.options.appId;
+      if (!tU) throw Cu.create("no-app-id");
+      if (!UU.options.apiKey) {
+        if (!UU.options.measurementId) throw Cu.create("no-api-key");
+        bu.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${UU.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
+      }
+      if (null != ru[tU]) throw Cu.create("already-exists", {
+        id: tU
+      });
+      if (!fu) {
+        ! function(UU) {
+          let uU = [];
+          Array.isArray(window[UU]) ? uU = window[UU] : window[UU] = uU
+        }(Xu);
+        const {
+          wrappedGtag: UU,
+          gtagCore: uU
+        } = function(UU, uU, FU, tU, aU) {
+          let gU = function() {
+            for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
+            window[tU].push(arguments)
+          };
+          return window[aU] && "function" === typeof window[aU] && (gU = window[aU]), window[aU] = Gu(gU, UU, uU, FU), {
+            gtagCore: gU,
+            wrappedGtag: window[aU]
+          }
+        }(ru, Iu, ku, Xu, Ru);
+        Mu = UU, Bu = uU, fu = !0
+      }
+      ru[tU] = ju(UU, Iu, ku, uU, Bu, Xu, FU);
+      return new Qu(UU)
+    }
+
+    function Tu() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, tU.L)();
+      UU = (0, gU.P)(UU);
+      const uU = (0, tU.w)(UU, Lu);
+      return uU.isInitialized() ? uU.getImmediate() : Hu(UU)
+    }
+
+    function Hu(UU) {
+      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const FU = (0, tU.w)(UU, Lu);
+      if (FU.isInitialized()) {
+        const UU = FU.getImmediate();
+        if ((0, gU.D)(uU, FU.getOptions())) return UU;
+        throw Cu.create("already-initialized")
+      }
+      return FU.initialize({
+        options: uU
+      })
+    }
+    async function mu() {
+      if ((0, gU.R)()) return !1;
+      if (!(0, gU.o)()) return !1;
+      if (!(0, gU.Y)()) return !1;
+      try {
+        return await (0, gU.gb)()
+      } catch (UU) {
+        return !1
+      }
+    }
+
+    function wu(UU, uU, FU) {
+      UU = (0, gU.P)(UU), async function(UU, uU, FU, tU) {
+        if (tU && tU.global) return UU("set", {
+          screen_name: FU
+        }), Promise.resolve();
+        UU("config", await uU, {
+          update: !0,
+          screen_name: FU
+        })
+      }(Mu, ru[UU.app.options.appId], uU, FU).catch((UU => bu.error(UU)))
+    }
+    async function Yu(UU) {
+      return UU = (0, gU.P)(UU), async function(UU, uU) {
+        const FU = await uU;
+        return new Promise(((uU, tU) => {
+          UU("get", FU, "client_id", (UU => {
+            UU || tU(Cu.create("no-client-id")), uU(UU)
+          }))
+        }))
+      }(Mu, ru[UU.app.options.appId])
+    }
+
+    function Vu(UU, uU, FU) {
+      UU = (0, gU.P)(UU), async function(UU, uU, FU, tU) {
+        if (tU && tU.global) return UU("set", {
+          user_id: FU
+        }), Promise.resolve();
+        UU("config", await uU, {
+          update: !0,
+          user_id: FU
+        })
+      }(Mu, ru[UU.app.options.appId], uU, FU).catch((UU => bu.error(UU)))
+    }
+
+    function Du(UU, uU, FU) {
+      UU = (0, gU.P)(UU), async function(UU, uU, FU, tU) {
+        if (tU && tU.global) {
+          const uU = {};
+          for (const UU of Object.keys(FU)) uU[`user_properties.${UU}`] = FU[UU];
+          return UU("set", uU), Promise.resolve()
+        }
+        UU("config", await uU, {
+          update: !0,
+          user_properties: FU
+        })
+      }(Mu, ru[UU.app.options.appId], uU, FU).catch((UU => bu.error(UU)))
+    }
+
+    function UF(UU, uU) {
+      UU = (0, gU.P)(UU), async function(UU, uU) {
+        const FU = await UU;
+        window[`ga-disable-${FU}`] = !uU
+      }(ru[UU.app.options.appId], uU).catch((UU => bu.error(UU)))
+    }
+
+    function uF(UU) {
+      Mu ? Mu("set", UU) : Zu(UU)
+    }
+
+    function FF(UU, uU, FU, tU) {
+      UU = (0, gU.P)(UU), async function(UU, uU, FU, tU, aU) {
+        if (aU && aU.global) UU("event", FU, tU);
+        else {
+          const aU = await uU;
+          UU("event", FU, Object.assign(Object.assign({}, tU), {
+            send_to: aU
+          }))
+        }
+      }(Mu, ru[UU.app.options.appId], uU, FU, tU).catch((UU => bu.error(UU)))
+    }
+
+    function tF(UU) {
+      Mu ? Mu("consent", "update", UU) : Su(UU)
+    }
+    const aF = "@firebase/analytics",
+      gF = "0.10.0";
+    (0, tU.y)(new pU.i(Lu, ((UU, uU) => {
+      let {
+        options: FU
+      } = uU;
+      return Ou(UU.getProvider("app").getImmediate(), UU.getProvider("installations-internal").getImmediate(), FU)
+    }), "PUBLIC")), (0, tU.y)(new pU.i("analytics-internal", (function(UU) {
+      try {
+        const uU = UU.getProvider(Lu).getImmediate();
+        return {
+          logEvent: (UU, FU, tU) => FF(uU, UU, FU, tU)
+        }
+      } catch (uU) {
+        throw Cu.create("interop-component-reg-failed", {
+          reason: uU
+        })
+      }
+    }), "PRIVATE")), (0, tU.W)(aF, gF), (0, tU.W)(aF, gF, "esm2017")
   }
 };
 Object.freeze(modules);

@@ -1,164 +1,165 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  36626: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      packDisplayName: () => mU,
-      packModelMessage: () => CU,
-      packModelSummary: () => KU,
-      refusedPackModels: () => wU
+  36915: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU,
+      i: () => gU,
+      m: () => aU
     });
-    var qU = yU(36631),
-      RU = yU(36635);
-    const DU = "DRACO",
-      VU = 0,
-      kU = 1,
-      MU = 0,
-      ZU = 1,
-      nU = 32768;
+    let tU = "/";
 
-    function TU(UU) {
-      const oU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
-      let yU = 0;
-      const qU = () => {
-          if (yU >= UU.byteLength) throw new RangeError("past the stream");
-          return UU[yU++]
-        },
-        RU = () => {
-          if (yU + 4 > UU.byteLength) throw new RangeError("past the stream");
-          const qU = oU.getUint32(yU, !0);
-          return yU += 4, qU
-        },
-        TU = () => {
-          let UU = 0;
-          for (let oU = 0; oU < 35; oU += 7) {
-            const yU = qU();
-            if (UU += (127 & yU) * 2 ** oU, 0 === (128 & yU)) return UU
-          }
-          throw new RangeError("varint too long")
-        };
-      try {
-        for (let UU = 0; UU < DU.length; UU++)
-          if (qU() !== DU.charCodeAt(UU)) return null;
-        const oU = qU(),
-          hU = qU(),
-          PU = qU(),
-          pU = qU(),
-          mU = qU() | qU() << 8;
-        if (2 !== oU) return null;
-        0 !== (mU & nU) && function(UU, oU, yU) {
-          const qU = () => {
-              oU(yU())
-            },
-            RU = () => {
-              let yU = 1,
-                RU = !0;
-              for (; yU > 0;) {
-                yU--, RU || qU(), RU = !1;
-                const DU = UU();
-                for (let yU = 0; yU < DU; yU++) qU(), oU(UU());
-                yU += UU()
-              }
-            },
-            DU = UU();
-          for (let VU = 0; VU < DU; VU++) UU(), RU();
-          RU()
-        }(TU, (oU => {
-          if (yU + oU > UU.byteLength) throw new RangeError("past the stream");
-          yU += oU
-        }), qU);
-        const CU = hU < 2 ? RU : TU;
-        if (PU === VU) return {
-          faces: 0,
-          vertices: RU(),
-          minor: hU
-        };
-        if (PU !== kU) return null;
-        if (pU === MU) {
-          return {
-            faces: CU(),
-            vertices: CU(),
-            minor: hU
-          }
+    function aU(UU) {
+      tU = UU
+    }
+
+    function gU() {
+      return tU
+    }
+    let pU = !1;
+    async function nU(UU, uU) {
+      if (!pU) {
+        pU = !0;
+        try {
+          const [{
+            reloadBloxd: tU
+          }, {
+            NotificationProvider: aU
+          }] = await Promise.all([Promise.resolve().then((() => FU(2155))), Promise.resolve().then((() => FU(1667)))]);
+          if (!UU || !0 === await aU.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              destructive: !0,
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void tU(uU)
+        } catch (tU) {
+          console.error("Leaving the replay failed", tU)
         }
-        if (pU !== ZU) return null;
-        qU(), hU < 2 && TU();
-        const wU = TU();
-        return {
-          faces: TU(),
-          vertices: wU,
-          minor: hU
-        }
-      } catch {
-        return null
+        pU = !1
+      }
+    }
+  },
+  44574: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => AU,
+      g: () => pU,
+      j: () => NU,
+      n: () => gU,
+      o: () => nU,
+      q: () => dU
+    });
+    let tU = null,
+      aU = null;
+
+    function gU(UU, uU) {
+      return tU = UU, aU = null, nU(uU), () => {
+        tU === UU && (tU = null, aU = null)
       }
     }
 
-    function hU(UU, oU, yU) {
-      var qU, RU;
-      if (null === (qU = null === (RU = UU.extensionsUsed) || void 0 === RU ? void 0 : RU.includes("KHR_draco_mesh_compression")) || void 0 === qU || !qU) return null;
-      for (const mU of null !== (DU = UU.meshes) && void 0 !== DU ? DU : []) {
-        var DU;
-        for (const qU of mU.primitives) {
-          var VU, kU, MU, ZU, nU, hU;
-          const RU = null === (VU = qU.extensions) || void 0 === VU ? void 0 : VU.KHR_draco_mesh_compression;
-          if ("object" !== typeof RU || null === RU) continue;
-          const DU = null === (kU = UU.bufferViews) || void 0 === kU ? void 0 : kU[RU.bufferView];
-          if (null === oU || void 0 === DU) return PU;
-          const mU = null !== (MU = DU.byteOffset) && void 0 !== MU ? MU : 0,
-            CU = TU(oU.subarray(mU, mU + DU.byteLength));
-          if (null === CU && !yU) continue;
-          const wU = null !== (ZU = UU.accessors) && void 0 !== ZU ? ZU : [],
-            KU = null === (nU = wU[qU.attributes.POSITION]) || void 0 === nU ? void 0 : nU.count,
-            FU = void 0 === qU.indices ? 0 : null === (hU = wU[qU.indices]) || void 0 === hU ? void 0 : hU.count;
-          if (null === CU || void 0 === KU || void 0 === FU || 3 * CU.faces !== FU || CU.vertices > KU) return PU;
-          if (yU && CU.minor < 2) return pU
-        }
+    function pU() {
+      return null === aU ? null : {
+        ...aU
       }
-      return null
-    }
-    const PU = "has a Draco stream whose counts don't match its accessors",
-      pU = "has a Draco stream too old to decode: export it again";
-
-    function mU(UU) {
-      var oU;
-      return null !== (oU = UU.name) && void 0 !== oU ? oU : UU.fromFolderName || UU.id
     }
 
-    function CU(UU, oU, yU) {
-      return `Texture pack "${UU}": model "${oU}" was not loaded because it ${yU}. The default model is used instead.`
+    function nU(UU) {
+      var uU;
+      null !== (uU = tU) && void 0 !== uU && uU(UU) && (aU = {
+        ...UU
+      })
     }
 
-    function wU(UU, oU, yU) {
-      let {
-        strictDraco: DU = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const VU = {};
-      for (const [kU, MU] of Object.entries(oU)) {
-        let oU;
-        if (MU.startsWith("data:")) try {
-          const UU = new Uint8Array((0, RU.y)(MU));
-          if (oU = (0, qU.b)(UU), null === oU) {
-            const {
-              json: yU,
-              bin: qU
-            } = (0, RU.J)(UU);
-            oU = hU(yU, qU, DU)
-          }
-        } catch {
-          oU = "is not a binary glTF 2.0 file"
-        } else oU = "loads data from outside the file";
-        oU && (VU[kU] = oU, yU && console.warn(CU(UU, kU, oU)))
+    function NU() {
+      return "undefined" === typeof location ? null : function(UU) {
+        const uU = new URLSearchParams(UU).get("renderDistanceMax");
+        if (null === uU || !/^\d{1,2}$/.test(uU)) return null;
+        const FU = Number(uU);
+        return FU >= 1 && FU <= 64 ? FU : null
+      }(location.search)
+    }
+
+    function dU(UU, uU) {
+      return null === uU ? UU : {
+        horizontal: Math.min(UU.horizontal, uU),
+        vertical: UU.vertical
       }
-      return VU
     }
 
-    function KU(UU, oU) {
-      const yU = Object.keys(oU);
-      if (0 === yU.length) return null;
-      if (1 === yU.length) return CU(UU, yU[0], oU[yU[0]]);
-      const qU = yU.map((UU => `"${UU}" ${oU[UU]}`)).join("; ");
-      return `Texture pack "${UU}": ${yU.length} models were not loaded (${qU}). The default models are used instead.`
+    function AU(UU, uU) {
+      return null === uU ? UU : dU(null !== UU && void 0 !== UU ? UU : {
+        horizontal: 1 / 0,
+        vertical: 1 / 0
+      }, uU)
+    }
+  },
+  44585: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => aU,
+      d: () => gU
+    });
+    let tU = null;
+
+    function aU(UU, uU) {
+      tU = {
+        conn: UU,
+        reason: uU
+      }
+    }
+
+    function gU(UU) {
+      var uU;
+      const FU = (null === (uU = tU) || void 0 === uU ? void 0 : uU.conn) === UU ? tU.reason : null;
+      return tU = null, FU
+    }
+  },
+  39209: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => AU,
+      e: () => NU,
+      i: () => nU,
+      l: () => dU
+    });
+    var tU = FU(2408);
+    let aU = null,
+      gU = 0;
+    const pU = new Set;
+
+    function nU() {
+      return aU
+    }
+
+    function NU() {
+      return gU
+    }
+
+    function dU(UU) {
+      aU = UU, gU++, (0, tU.e)();
+      for (const uU of pU) uU()
+    }
+
+    function AU(UU) {
+      pU.add(UU)
+    }
+  },
+  44637: (UU, uU, FU) => {
+    FU.d(uU, {
+      b: () => gU,
+      e: () => aU
+    });
+    let tU = {
+      fire: () => {},
+      close: () => {}
+    };
+
+    function aU(UU) {
+      tU = UU
+    }
+
+    function gU() {
+      return tU
     }
   }
 };

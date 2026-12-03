@@ -1,337 +1,301 @@
 export const id = 248;
-export const ids = [247, 248];
+export const ids = [248];
 export const modules = {
-  39100: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => CU,
-      e: () => PU,
-      g: () => mU
+  56629: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      MobPreview: () => oU
     });
-    var qU = yU(1350),
-      RU = yU.n(qU),
-      DU = yU(39140),
-      VU = yU(39131),
-      kU = yU(39156),
-      MU = yU(1440),
-      ZU = yU(39105),
-      nU = yU(39149),
-      TU = yU(1548);
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(56230),
+      nU = FU(36805),
+      NU = FU(56226),
+      dU = FU(1548);
 
-    function hU(UU) {
+    function AU(UU) {
+      return nU.i.openMob(UU)
+    }
+    const oU = (0, tU.memo)((function(UU) {
       let {
-        achievementKey: oU,
-        unlockedAt: yU
+        mobType: uU,
+        variation: FU = null,
+        animation: aU = NU.j,
+        className: nU
       } = UU;
-      const {
-        t: qU,
-        selectedLanguage: RU
-      } = (0, MU.J)(), kU = (0, DU.k)(oU), hU = VU.g.getDefinition(oU);
-      if (!kU || !hU) return null;
-      const PU = null === yU ? hU.title : `${hU.title}\n${qU("achievements:unlockedOn",{date:(0,nU.d)(RU.code,yU)})}`;
-      return (0, TU.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: PU,
-        children: (0, TU.jsx)(ZU.b, {
-          scope: kU.scope,
-          id: kU.name,
-          locked: !1
-        })
+      const oU = (0, tU.useRef)(null),
+        WU = (0, tU.useMemo)((() => ({
+          mobType: uU,
+          variation: FU,
+          animation: aU
+        })), [uU, FU, aU]);
+      return (0, pU.d)(oU, AU, WU), (0, dU.jsx)("div", {
+        className: gU()("MobPreview", nU),
+        ref: oU
       })
-    }
-
-    function PU(UU) {
-      let {
-        unlock: oU
-      } = UU;
-      const {
-        t: yU
-      } = (0, MU.J)();
-      return null !== oU.achKey ? (0, TU.jsx)(hU, {
-        achievementKey: oU.achKey,
-        unlockedAt: oU.achUnlockedAt
-      }) : (0, TU.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: yU("achievements:secretTitle"),
-        children: (0, TU.jsx)(pU, {
-          scope: oU.achScope
-        })
-      })
-    }
-
-    function pU(UU) {
-      let {
-        scope: oU
-      } = UU;
-      return (0, TU.jsx)(ZU.b, {
-        scope: oU,
-        id: "",
-        locked: !1,
-        hidden: !0
-      })
-    }
-
-    function mU(UU) {
-      return VU.g.getKnownKeys(UU)
-    }
-
-    function CU(UU) {
-      let {
-        showcase: oU,
-        compact: yU = !1,
-        showsEmptySlots: qU = !1
-      } = UU;
-      const DU = mU(oU);
-      return (0, TU.jsx)("div", {
-        className: RU()("AchievementShowcaseBanner", {
-          Compact: yU
-        }),
-        children: Array.from({
-          length: qU ? kU.e : DU.length
-        }, ((UU, oU) => {
-          const qU = oU < DU.length ? DU[oU] : null,
-            kU = null === qU ? null : VU.g.getDefinition(qU);
-          return (0, TU.jsxs)("div", {
-            className: RU()("AchievementShowcaseSlot", {
-              Empty: null === kU
-            }),
-            children: [null !== qU && (0, TU.jsx)(hU, {
-              achievementKey: qU,
-              unlockedAt: null
-            }), !yU && kU && (0, TU.jsx)("span", {
-              className: "AchievementShowcaseSlotTitle",
-              children: kU.title
-            })]
-          }, null !== qU && void 0 !== qU ? qU : `empty${oU}`)
-        }))
-      })
-    }
+    }))
   },
-  39089: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      ProfileCardAchievements: () => hU,
-      default: () => TU
+  56230: (UU, uU, FU) => {
+    FU.d(uU, {
+      d: () => gU
     });
-    yU(39094);
-    var qU = yU(39184),
-      RU = yU(1440),
-      DU = yU(1721),
-      VU = yU(39100),
-      kU = yU(39149),
-      MU = yU(39166),
-      ZU = yU(39175),
-      nU = yU(1548);
+    var tU = FU(55),
+      aU = FU(4527);
 
-    function TU(UU) {
-      let {
-        player: oU
-      } = UU;
-      const yU = (0, MU.g)((0, MU.c)(oU));
-      return "loaded" === yU.status && null !== yU.response.achView && (0, ZU.q)(yU.response.achView, !1) ? (0, nU.jsx)(hU, {
-        view: yU.response.achView
-      }) : null
-    }
-
-    function hU(UU) {
-      var oU;
-      let {
-        view: yU
-      } = UU;
-      const {
-        t: MU,
-        selectedLanguage: ZU
-      } = (0, RU.J)();
-      if (!qU.e && 0 === yU.achShowcase.length) return null;
-      const TU = (0, qU.i)(null !== (oU = yU.achXp) && void 0 !== oU ? oU : 0);
-      return (0, nU.jsxs)("div", {
-        className: "ProfileCardAchievements",
-        children: [qU.e && (0, nU.jsxs)("span", {
-          className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, kU.J)(MU, ZU.code, TU),
-          style: {
-            color: (0, qU.g)(TU.level)
-          },
-          children: [(0, nU.jsx)(DU.c, {
-            name: "trophy"
-          }), MU("achievements:accountLevel", {
-            level: TU.level.toLocaleString(ZU.code)
-          })]
-        }), (0, nU.jsx)(VU.c, {
-          showcase: yU.achShowcase,
-          compact: !0
-        })]
-      })
-    }
-  },
-  39166: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => hU,
-      f: () => nU,
-      g: () => PU
-    });
-    var qU = yU(68),
-      RU = yU(1989),
-      DU = yU.n(RU),
-      VU = yU(1860),
-      kU = yU(1369);
-    const MU = new(DU())({
-        ttl: 6e4,
-        max: 100
-      }),
-      ZU = new Set;
-
-    function nU() {
-      MU.clear();
-      for (const UU of ZU) UU()
-    }
-
-    function TU(UU) {
-      var oU, yU, qU;
-      return `${null!==(oU=UU.playerUrlId)&&void 0!==oU?oU:""}|${null!==(yU=UU.playerLowerCaseName)&&void 0!==yU?yU:""}|${null!==(qU=UU.achScope)&&void 0!==qU?qU:""}|${!0===UU.achAll}`
-    }
-
-    function hU(UU) {
-      return UU.urlId ? {
-        playerUrlId: UU.urlId
-      } : {
-        playerLowerCaseName: UU.name.toLowerCase()
-      }
-    }
-
-    function PU(UU) {
-      const {
-        userContext: oU,
-        isUserContextUpdating: yU
-      } = (0, kU.c)(), RU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, DU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, nU = null === UU || void 0 === UU ? void 0 : UU.achScope, hU = null === UU || void 0 === UU ? void 0 : UU.achAll, PU = UU && TU(UU), [pU, mU] = (0, qU.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
+    function gU(UU, uU, FU) {
+      const gU = (0, tU.useRef)(null),
+        {
+          width: pU,
+          height: nU
+        } = (0, aU.b)(UU);
+      (0, tU.useEffect)((() => {
+        const FU = uU(UU.current);
+        return gU.current = FU, () => {
+          FU.close(), gU.current = null
         }
-      }), [CU, wU] = (0, qU.useState)(0);
-      return (0, qU.useEffect)((() => {
-        const UU = () => {
-          wU((UU => UU + 1))
-        };
-        return ZU.add(UU), () => {
-          ZU.delete(UU)
-        }
-      }), []), (0, qU.useEffect)((() => {
-        if (null === PU || yU) return;
-        let UU = !0;
-        return mU((UU => UU.key === PU && UU.userContext === oU && "loaded" === UU.state.status ? UU : {
-            key: PU,
-            userContext: oU,
-            state: {
-              status: "loading"
-            }
-          })),
-          function(UU, oU) {
-            const yU = TU(oU),
-              qU = MU.get(yU);
-            if ((null === qU || void 0 === qU ? void 0 : qU.userContext) === UU) return qU.response;
-            const RU = VU.b.makeSocialApiRequest("/social/get-player-achievements", UU, oU).then((UU => function(UU) {
-              var oU;
-              return null === UU.achView ? UU : {
-                ...UU,
-                achReleasedScopes: null !== (oU = UU.achReleasedScopes) && void 0 !== oU ? oU : []
-              }
-            }(UU)));
-            return MU.set(yU, {
-              userContext: UU,
-              response: RU
-            }), RU.catch((() => {
-              var UU;
-              (null === (UU = MU.get(yU)) || void 0 === UU ? void 0 : UU.response) === RU && MU.delete(yU)
-            })), RU
-          }(oU, {
-            playerUrlId: RU,
-            playerLowerCaseName: DU,
-            achScope: nU,
-            achAll: hU
-          }).then((yU => {
-            UU && mU({
-              key: PU,
-              userContext: oU,
-              state: {
-                status: "loaded",
-                response: yU
-              }
-            })
-          })).catch((yU => {
-            console.error("Failed to load player achievements", yU), UU && mU({
-              key: PU,
-              userContext: oU,
-              state: {
-                status: "failed"
-              }
-            })
-          })), () => {
-            UU = !1
-          }
-      }), [PU, yU, oU, CU]), pU.key === PU ? pU.state : {
-        status: "loading"
-      }
+      }), [UU, uU]), (0, tU.useEffect)((() => {
+        pU <= 0 || nU <= 0 || gU.current.resize(pU, nU)
+      }), [pU, nU]), (0, tU.useEffect)((() => {
+        gU.current.show(FU)
+      }), [FU])
     }
   },
-  39175: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => hU,
-      h: () => MU,
-      l: () => TU,
-      m: () => ZU,
-      n: () => VU,
-      q: () => kU
+  56226: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => WU,
+      f: () => oU,
+      j: () => NU
     });
-    var qU = yU(39131),
-      RU = yU(39110),
-      DU = yU(39140);
+    var tU = FU(40463),
+      aU = FU(42011);
 
-    function VU(UU) {
-      return UU.achRecent.length > 0 || UU.achSets.some((UU => UU.achUnlocked > 0))
+    function gU(UU, uU) {
+      let [FU, tU, aU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
+        rotation: {
+          MU: "catmull-rom-spline",
+          point: [FU, tU, aU + (.5 === UU ? uU : 0)]
+        }
+      })))
     }
 
-    function kU(UU, oU) {
-      var yU;
-      return oU || (null !== (yU = UU.achXp) && void 0 !== yU ? yU : 0) > 0 || VU(UU)
-    }
-
-    function MU(UU) {
-      let oU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qU.g;
-      const yU = [],
-        VU = [];
-      let kU = 0;
-      for (const qU of UU) {
-        const UU = oU.getDefinition(qU);
-        UU && (oU.isClaimableIn(qU, []) ? (yU.push(qU), kU += (0, RU.Z)(UU)) : VU.push((0, DU.k)(qU).scope))
-      }
-      if (0 === yU.length && 0 === VU.length) return null;
-      const MU = new Set(VU);
+    function pU(UU, uU, FU) {
       return {
-        keys: yU,
-        xp: kU,
-        inGames: VU.length,
-        inGameScope: 1 === MU.size ? [...MU][0] : null
+        QU: 3200,
+        loop: !0,
+        IU: {
+          Root: {
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
+              position: {
+                MU: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
+              rotation: {
+                MU: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: gU(UU, FU)
+          },
+          ArmRightMesh: {
+            timeline: gU(uU, -FU)
+          }
+        }
       }
     }
+    const nU = pU([0, 0, 0], [0, 0, 0], .07),
+      NU = (0, aU.c)((0, tU.g)(nU), "mobIdle"),
+      dU = pU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      AU = pU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      oU = (0, aU.c)((0, tU.g)(dU), "gunReady"),
+      WU = (0, aU.c)((0, tU.g)(AU), "gunAimed")
+  },
+  36814: (UU, uU, FU) => {
+    FU.d(uU, {
+      e: () => nU,
+      h: () => aU,
+      i: () => oU
+    });
+    var tU = FU(1906);
 
-    function ZU(UU) {
-      return UU.achSets.filter((UU => UU.achScope !== RU.cb && UU.achUnlocked > 0)).sort(((UU, oU) => oU.achUnlocked - UU.achUnlocked || oU.achUnlocked / oU.achTotal - UU.achUnlocked / UU.achTotal))
+    function aU(UU) {
+      var uU;
+      return {
+        ...nU.store,
+        yaw: nU.store.yaw + (null !== (uU = tU.e[UU].previewYaw) && void 0 !== uU ? uU : 0)
+      }
     }
-    const nU = 4;
+    const gU = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      pU = {
+        ...gU,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      nU = {
+        player: gU,
+        store: pU,
+        showcase: {
+          ...pU,
+          target: [0, 1.9, 0]
+        }
+      };
 
-    function TU(UU) {
-      return UU > nU + 1 ? nU : UU
+    function NU(UU, uU) {
+      UU instanceof Promise ? UU.then(uU).catch((UU => {
+        console.error("Couldn't open the preview", UU)
+      })) : uU(UU)
     }
-
-    function hU(UU) {
-      return UU.achRecent.filter((oU => null === oU.achKey || !UU.achShowcase.includes(oU.achKey)))
+    class dU {
+      constructor(UU) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, NU(UU, (UU => {
+          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
+        }))
+      }
+      show(UU) {
+        var uU;
+        this.view = UU, null === (uU = this.opened) || void 0 === uU || uU.show(UU)
+      }
+      resize(UU, uU) {
+        var FU;
+        this.size = {
+          width: UU,
+          height: uU
+        }, null === (FU = this.opened) || void 0 === FU || FU.resize(UU, uU)
+      }
+      close() {
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+      }
+    }
+    class AU {
+      constructor(UU) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), NU(UU, (UU => {
+          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(...this.size))
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var UU, uU;
+        return null !== (UU = null === (uU = this.opened) || void 0 === uU ? void 0 : uU.isReady()) && void 0 !== UU && UU
+      }
+      setCosmetic(UU, uU) {
+        var FU;
+        null === (FU = this.opened) || void 0 === FU || FU.setCosmetic(UU, uU)
+      }
+      setNametag(UU) {
+        var uU;
+        null === (uU = this.opened) || void 0 === uU || uU.setNametag(UU)
+      }
+      playEmote(UU) {
+        var uU;
+        null === (uU = this.opened) || void 0 === uU || uU.playEmote(UU)
+      }
+      setOrbit(UU) {
+        var uU;
+        null === (uU = this.opened) || void 0 === uU || uU.setOrbit(UU)
+      }
+      resetCamera() {
+        var UU;
+        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
+      }
+      async untilDrawn(UU) {
+        var uU;
+        await this.ready, await (null === (uU = this.opened) || void 0 === uU ? void 0 : uU.untilDrawn(UU))
+      }
+      resize() {
+        for (var UU, uU = arguments.length, FU = new Array(uU), tU = 0; tU < uU; tU++) FU[tU] = arguments[tU];
+        this.size = FU, null === (UU = this.opened) || void 0 === UU || UU.resize(...FU)
+      }
+      close() {
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+      }
+    }
+    const oU = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(UU) {
+        this.host = UU
+      }
+      setDefaultHost(UU) {
+        this.makeDefault = UU
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(UU) {
+        return new dU(this.current().openMob(UU))
+      }
+      openPet(UU) {
+        return new dU(this.current().openPet(UU))
+      }
+      openMobLineup(UU) {
+        return new dU(this.current().openMobLineup(UU))
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(UU, uU) {
+        return new AU(this.current().openCharacter(UU, uU))
+      }
     }
   },
-  36526: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => qU
+  36805: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU.e,
+      g: () => tU.h,
+      i: () => tU.i
     });
-    const qU = 10
+    var tU = FU(36814);
+    class aU {
+      constructor(UU) {
+        this.load = UU, this.loaded = null, this.loading = null
+      }
+      run(UU) {
+        return null !== this.loaded ? UU(this.loaded) : (this.loading ??= this.load().then((UU => (this.loaded = UU, UU)), (UU => {
+          throw this.loading = null, UU
+        })), this.loading.then(UU))
+      }
+    }
+    class gU {
+      constructor() {
+        this.sharesCharacter = !0, this.mobScene = new aU((() => Promise.all([FU.e(92), FU.e(292), FU.e(291), FU.e(316), FU.e(123), FU.e(317), FU.e(96), FU.e(93), FU.e(97), FU.e(314), FU.e(94), FU.e(95), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(341), FU.e(288), FU.e(304), FU.e(319), FU.e(322), FU.e(99), FU.e(281), FU.e(122), FU.e(294), FU.e(224), FU.e(140), FU.e(98), FU.e(186)]).then((() => FU(44853))))), this.characterScene = new aU((() => Promise.all([FU.e(92), FU.e(292), FU.e(291), FU.e(316), FU.e(123), FU.e(317), FU.e(96), FU.e(93), FU.e(97), FU.e(314), FU.e(94), FU.e(95), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(341), FU.e(176), FU.e(288), FU.e(304), FU.e(319), FU.e(322), FU.e(99), FU.e(242), FU.e(281), FU.e(122), FU.e(294), FU.e(224), FU.e(140), FU.e(269), FU.e(98), FU.e(305), FU.e(184)]).then((() => FU(44934)))))
+      }
+      openMob(UU) {
+        return this.mobScene.run((uU => uU.openMobPreview(UU)))
+      }
+      openPet(UU) {
+        return this.mobScene.run((uU => uU.openPetPreview(UU)))
+      }
+      openMobLineup(UU) {
+        return this.mobScene.run((uU => uU.openMobLineupPreview(UU)))
+      }
+      openCharacter(UU, uU) {
+        return this.characterScene.run((FU => FU.openCharacterPreview(UU, uU)))
+      }
+    }
+    tU.i.setDefaultHost((() => new gU))
   }
 };
 Object.freeze(modules);

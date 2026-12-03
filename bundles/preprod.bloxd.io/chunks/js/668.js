@@ -1,186 +1,774 @@
 export const id = 668;
 export const ids = [668];
 export const modules = {
-  56511: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU
+  56920: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      ReadExrDataAsync: () => ou,
+      _ExrTextureLoader: () => Au
     });
-    var qU = yU(43243);
-    const RU = "decalFragmentDeclaration",
-      DU = "#ifdef DECAL\nuniform vec4 vDecalInfos;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+    var tU = FU(42047),
+      aU = FU(40429),
+      gU = FU(43832);
+    const pU = 4,
+      nU = 4,
+      NU = 1,
+      dU = 2,
+      AU = 8,
+      oU = 65536,
+      WU = oU >> 3,
+      KU = 14,
+      xU = 65537,
+      LU = 1 << KU,
+      eU = LU - 1,
+      bU = 59,
+      qU = 63,
+      CU = 2 + qU - bU;
+    var vU, iU;
+
+    function sU(UU, uU) {
+      const FU = new Uint8Array(UU);
+      let tU = 0;
+      for (; 0 != FU[uU.value + tU];) tU += 1;
+      const aU = (new TextDecoder).decode(FU.slice(uU.value, uU.value + tU));
+      return uU.value = uU.value + tU + 1, aU
     }
-  },
-  56627: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "depthPrePass",
-      DU = "#ifdef DEPTHPREPASS\ngl_FragColor=vec4(0.,0.,0.,1.0);return;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function GU(UU, uU) {
+      const FU = UU.getInt32(uU.value, !0);
+      return uU.value += pU, FU
     }
-  },
-  56531: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "lightFragmentDeclaration",
-      DU = "#ifdef LIGHT{X}\nuniform vec4 vLightData{X};uniform vec4 vLightDiffuse{X};\n#ifdef SPECULARTERM\nuniform vec4 vLightSpecular{X};\n#else\nvec4 vLightSpecular{X}=vec4(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];uniform float viewFrustumZ{X}[SHADOWCSMNUM_CASCADES{X}];uniform float frustumLengths{X}[SHADOWCSMNUM_CASCADES{X}];uniform float cascadeBlendFactor{X};varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#if defined(SHADOWPCSS{X})\nuniform highp sampler2DArrayShadow shadowTexture{X};uniform highp sampler2DArray depthTexture{X};uniform vec2 lightSizeUVCorrection{X}[SHADOWCSMNUM_CASCADES{X}];uniform float depthCorrection{X}[SHADOWCSMNUM_CASCADES{X}];uniform float penumbraDarkness{X};\n#elif defined(SHADOWPCF{X})\nuniform highp sampler2DArrayShadow shadowTexture{X};\n#else\nuniform highp sampler2DArray shadowTexture{X};\n#endif\n#ifdef SHADOWCSMDEBUG{X}\nconst vec3 vCascadeColorsMultiplier{X}[8]=vec3[8]\n(\nvec3 ( 1.5,0.0,0.0 ),\nvec3 ( 0.0,1.5,0.0 ),\nvec3 ( 0.0,0.0,5.5 ),\nvec3 ( 1.5,0.0,5.5 ),\nvec3 ( 1.5,1.5,0.0 ),\nvec3 ( 1.0,1.0,1.0 ),\nvec3 ( 0.0,1.0,5.5 ),\nvec3 ( 0.5,3.5,0.75 )\n);vec3 shadowDebug{X};\n#endif\n#ifdef SHADOWCSMUSESHADOWMAXZ{X}\nint index{X}=-1;\n#else\nint index{X}=SHADOWCSMNUM_CASCADES{X}-1;\n#endif\nfloat diff{X}=0.;\n#elif defined(SHADOWCUBE{X})\nuniform samplerCube shadowTexture{X};\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};\n#if defined(SHADOWPCSS{X})\nuniform highp sampler2DShadow shadowTexture{X};uniform highp sampler2D depthTexture{X};\n#elif defined(SHADOWPCF{X})\nuniform highp sampler2DShadow shadowTexture{X};\n#else\nuniform sampler2D shadowTexture{X};\n#endif\nuniform mat4 lightMatrix{X};\n#endif\nuniform vec4 shadowsInfo{X};uniform vec2 depthValues{X};\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vec4 vLightDirection{X};uniform vec4 vLightFalloff{X};\n#elif defined(POINTLIGHT{X})\nuniform vec4 vLightFalloff{X};\n#elif defined(HEMILIGHT{X})\nuniform vec3 vLightGround{X};\n#endif\n#ifdef AREALIGHT{X}\nuniform vec4 vLightWidth{X};uniform vec4 vLightHeight{X};\n#ifdef RECTAREALIGHTEMISSIONTEXTURE{X}\nuniform sampler2D rectAreaLightEmissionTexture{X};\n#endif\n#endif\n#ifdef IESLIGHTTEXTURE{X}\nuniform sampler2D iesLightTexture{X};\n#endif\n#ifdef PROJECTEDLIGHTTEXTURE{X}\nuniform mat4 textureProjectionMatrix{X};uniform sampler2D projectionLightTexture{X};\n#endif\n#ifdef CLUSTLIGHT{X}\nuniform vec2 vSliceData{X};uniform vec2 vSliceRanges{X}[CLUSTLIGHT_SLICES];uniform sampler2D lightDataTexture{X};uniform highp sampler2D tileMaskTexture{X};\n#endif\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function PU(UU, uU) {
+      const FU = UU.getUint32(uU.value, !0);
+      return uU.value += pU, FU
     }
-  },
-  56538: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "lightUboDeclaration",
-      DU = "#ifdef LIGHT{X}\nuniform Light{X}\n{vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;\n#ifdef SPOTLIGHT{X}\nvec4 vLightDirection;vec4 vLightFalloff;\n#elif defined(POINTLIGHT{X})\nvec4 vLightFalloff;\n#elif defined(HEMILIGHT{X})\nvec3 vLightGround;\n#elif defined(CLUSTLIGHT{X})\nvec2 vSliceData;vec2 vSliceRanges[CLUSTLIGHT_SLICES];\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvec4 vLightWidth;vec4 vLightHeight;\n#endif\nvec4 shadowsInfo;vec2 depthValues;} light{X};\n#ifdef IESLIGHTTEXTURE{X}\nuniform sampler2D iesLightTexture{X};\n#endif\n#ifdef RECTAREALIGHTEMISSIONTEXTURE{X}\nuniform sampler2D rectAreaLightEmissionTexture{X};\n#endif\n#ifdef PROJECTEDLIGHTTEXTURE{X}\nuniform mat4 textureProjectionMatrix{X};uniform sampler2D projectionLightTexture{X};\n#endif\n#ifdef CLUSTLIGHT{X}\nuniform sampler2D lightDataTexture{X};uniform highp sampler2D tileMaskTexture{X};\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];uniform float viewFrustumZ{X}[SHADOWCSMNUM_CASCADES{X}];uniform float frustumLengths{X}[SHADOWCSMNUM_CASCADES{X}];uniform float cascadeBlendFactor{X};varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#if defined(SHADOWPCSS{X})\nuniform highp sampler2DArrayShadow shadowTexture{X};uniform highp sampler2DArray depthTexture{X};uniform vec2 lightSizeUVCorrection{X}[SHADOWCSMNUM_CASCADES{X}];uniform float depthCorrection{X}[SHADOWCSMNUM_CASCADES{X}];uniform float penumbraDarkness{X};\n#elif defined(SHADOWPCF{X})\nuniform highp sampler2DArrayShadow shadowTexture{X};\n#else\nuniform highp sampler2DArray shadowTexture{X};\n#endif\n#ifdef SHADOWCSMDEBUG{X}\nconst vec3 vCascadeColorsMultiplier{X}[8]=vec3[8]\n(\nvec3 ( 1.5,0.0,0.0 ),\nvec3 ( 0.0,1.5,0.0 ),\nvec3 ( 0.0,0.0,5.5 ),\nvec3 ( 1.5,0.0,5.5 ),\nvec3 ( 1.5,1.5,0.0 ),\nvec3 ( 1.0,1.0,1.0 ),\nvec3 ( 0.0,1.0,5.5 ),\nvec3 ( 0.5,3.5,0.75 )\n);vec3 shadowDebug{X};\n#endif\n#ifdef SHADOWCSMUSESHADOWMAXZ{X}\nint index{X}=-1;\n#else\nint index{X}=SHADOWCSMNUM_CASCADES{X}-1;\n#endif\nfloat diff{X}=0.;\n#elif defined(SHADOWCUBE{X})\nuniform samplerCube shadowTexture{X}; \n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};\n#if defined(SHADOWPCSS{X})\nuniform highp sampler2DShadow shadowTexture{X};uniform highp sampler2D depthTexture{X};\n#elif defined(SHADOWPCF{X})\nuniform highp sampler2DShadow shadowTexture{X};\n#else\nuniform sampler2D shadowTexture{X};\n#endif\nuniform mat4 lightMatrix{X};\n#endif\n#endif\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function hU(UU, uU) {
+      const FU = UU.getUint8(uU.value);
+      return uU.value += NU, FU
     }
-  },
-  56542: (UU, oU, yU) => {
-    yU.d(oU, {
-      d: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "ltcHelperFunctions",
-      DU = "vec2 LTCUv( const in vec3 N,const in vec3 V,const in float roughness ) {const float LUTSIZE=64.0;const float LUTSCALE=( LUTSIZE-1.0 )/LUTSIZE;const float LUTBIAS=0.5/LUTSIZE;float dotNV=saturate( dot( N,V ) );vec2 uv=vec2( roughness,sqrt( 1.0-dotNV ) );uv=uv*LUTSCALE+LUTBIAS;return uv;}\nfloat LTCClippedSphereFormFactor( const in vec3 f ) {float l=length( f );return max( ( l*l+f.z )/( l+1.0 ),0.0 );}\nvec3 LTCEdgeVectorFormFactor( const in vec3 v1,const in vec3 v2 ) {float x=dot( v1,v2 );float y=abs( x );float a=0.8543985+( 0.4965155+0.0145206*y )*y;float b=3.4175940+( 4.1616724+y )*y;float v=a/b;float thetaSintheta=0.0;if( x>0.0 )\n{thetaSintheta=v;}\nelse\n{thetaSintheta=0.5*inversesqrt( max( 1.0-x*x,1e-7 ) )-v;}\nreturn cross( v1,v2 )*thetaSintheta;}\nvec3 LTCEvaluate( const in vec3 N,const in vec3 V,const in vec3 P,const in mat3 mInv,const in vec3 rectCoords[ 4 ] ) {vec3 v1=rectCoords[ 1 ]-rectCoords[ 0 ];vec3 v2=rectCoords[ 3 ]-rectCoords[ 0 ];vec3 lightNormal=cross( v1,v2 );if( dot( lightNormal,P-rectCoords[ 0 ] )<0.0 ) return vec3( 0.0 );vec3 T1,T2;T1=normalize( V-N*dot( V,N ) );T2=- cross( N,T1 ); \nmat3 mat=mInv*transposeMat3( mat3( T1,T2,N ) );vec3 coords[ 4 ];coords[ 0 ]=mat*( rectCoords[ 0 ]-P );coords[ 1 ]=mat*( rectCoords[ 1 ]-P );coords[ 2 ]=mat*( rectCoords[ 2 ]-P );coords[ 3 ]=mat*( rectCoords[ 3 ]-P );coords[ 0 ]=normalize( coords[ 0 ] );coords[ 1 ]=normalize( coords[ 1 ] );coords[ 2 ]=normalize( coords[ 2 ] );coords[ 3 ]=normalize( coords[ 3 ] );vec3 vectorFormFactor=vec3( 0.0 );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 0 ],coords[ 1 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 1 ],coords[ 2 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 2 ],coords[ 3 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 3 ],coords[ 0 ] );float result=LTCClippedSphereFormFactor( vectorFormFactor );return vec3( result );}\nvec3 FetchDiffuseFilteredTexture(sampler2D texLightFiltered,vec3 p1_,vec3 p2_,vec3 p3_,vec3 p4_)\n{vec3 V1=p2_-p1_;vec3 V2=p4_-p1_;vec3 planeOrtho=(cross(V1,V2));float planeAreaSquared=dot(planeOrtho,planeOrtho);float planeDistxPlaneArea=dot(planeOrtho,p1_);vec3 P=planeDistxPlaneArea*planeOrtho/planeAreaSquared-p1_;float dot_V1_V2=dot(V1,V2);float inv_dot_V1_V1=1.0/dot(V1,V1);vec3 V2_=V2-V1*dot_V1_V2*inv_dot_V1_V1;vec2 Puv;Puv.y=dot(V2_,P)/dot(V2_,V2_);Puv.x=dot(V1,P)*inv_dot_V1_V1-dot_V1_V2*inv_dot_V1_V1*Puv.y ;float d=abs(planeDistxPlaneArea)/pow(planeAreaSquared,0.75);float sampleLOD=log(2048.0*d)/log(3.0);vec2 sampleUV=vec2(0.125,0.125)+(vec2(0.75)*Puv);sampleUV.x=1.0-sampleUV.x;return texture2DLodEXT(texLightFiltered,sampleUV,sampleLOD).rgb;}\nvec3 LTCEvaluateWithEmission( const in vec3 N,const in vec3 V,const in vec3 P,const in mat3 mInv,const in vec3 rectCoords[ 4 ],const in sampler2D texFilteredMap ) {vec3 v1=rectCoords[ 1 ]-rectCoords[ 0 ];vec3 v2=rectCoords[ 3 ]-rectCoords[ 0 ];vec3 lightNormal=cross( v1,v2 );if( dot( lightNormal,P-rectCoords[ 0 ] )<0.0 ) return vec3( 0.0 );vec3 T1,T2;T1=normalize( V-N*dot( V,N ) );T2=- cross( N,T1 ); \nmat3 mat=mInv*transposeMat3( mat3( T1,T2,N ) );vec3 coords[ 4 ];coords[ 0 ]=mat*( rectCoords[ 0 ]-P );coords[ 1 ]=mat*( rectCoords[ 1 ]-P );coords[ 2 ]=mat*( rectCoords[ 2 ]-P );coords[ 3 ]=mat*( rectCoords[ 3 ]-P );vec3 textureLight=FetchDiffuseFilteredTexture(texFilteredMap,coords[0],coords[1],coords[2],coords[3]);coords[ 0 ]=normalize( coords[ 0 ] );coords[ 1 ]=normalize( coords[ 1 ] );coords[ 2 ]=normalize( coords[ 2 ] );coords[ 3 ]=normalize( coords[ 3 ] );vec3 vectorFormFactor=vec3( 0.0 );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 0 ],coords[ 1 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 1 ],coords[ 2 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 2 ],coords[ 3 ] );vectorFormFactor+=LTCEdgeVectorFormFactor( coords[ 3 ],coords[ 0 ] );float result=LTCClippedSphereFormFactor( vectorFormFactor );return vec3( result )*textureLight;}\nstruct areaLightData\n{vec3 Diffuse;vec3 Specular;vec4 Fresnel;};\n#define inline\nareaLightData computeAreaLightSpecularDiffuseFresnel(const in sampler2D ltc1,const in sampler2D ltc2,const in vec3 viewDir,const in vec3 normal,const in vec3 position,const in vec3 lightPos,const in vec3 halfWidth,const in vec3 halfHeight,const in float roughness) \n{areaLightData result;vec3 rectCoords[ 4 ];rectCoords[ 0 ]=lightPos+halfWidth-halfHeight; \nrectCoords[ 1 ]=lightPos-halfWidth-halfHeight;rectCoords[ 2 ]=lightPos-halfWidth+halfHeight;rectCoords[ 3 ]=lightPos+halfWidth+halfHeight;\n#ifdef SPECULARTERM\nvec2 uv=LTCUv( normal,viewDir,roughness );vec4 t1=texture2D( ltc1,uv );vec4 t2=texture2D( ltc2,uv );mat3 mInv=mat3(\nvec3( t1.x,0,t1.y ),\nvec3( 0,1, 0 ),\nvec3( t1.z,0,t1.w )\n);result.Specular=LTCEvaluate( normal,viewDir,position,mInv,rectCoords );result.Fresnel=t2;\n#endif\nresult.Diffuse=LTCEvaluate( normal,viewDir,position,mat3( 1.0 ),rectCoords );return result;}\n#define inline\nareaLightData computeAreaLightSpecularDiffuseFresnelWithEmission(const in sampler2D ltc1,const in sampler2D ltc2,const in sampler2D texFilteredMap,const in vec3 viewDir,const in vec3 normal,const in vec3 position,const in vec3 lightPos,const in vec3 halfWidth,const in vec3 halfHeight,const in float roughness) \n{areaLightData result;vec3 rectCoords[ 4 ];rectCoords[ 0 ]=lightPos+halfWidth-halfHeight; \nrectCoords[ 1 ]=lightPos-halfWidth-halfHeight;rectCoords[ 2 ]=lightPos-halfWidth+halfHeight;rectCoords[ 3 ]=lightPos+halfWidth+halfHeight;\n#ifdef SPECULARTERM\nvec2 uv=LTCUv( normal,viewDir,roughness );vec4 t1=texture2D( ltc1,uv );vec4 t2=texture2D( ltc2,uv );mat3 mInv=mat3(\nvec3( t1.x,0,t1.y ),\nvec3( 0,1, 0 ),\nvec3( t1.z,0,t1.w )\n);result.Specular=LTCEvaluateWithEmission( normal,viewDir,position,mInv,rectCoords,texFilteredMap );result.Fresnel=t2;\n#endif\nresult.Diffuse=LTCEvaluateWithEmission( normal,viewDir,position,mat3( 1.0 ),rectCoords,texFilteredMap );return result;}";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function EU(UU, uU) {
+      const FU = UU.getUint16(uU.value, !0);
+      return uU.value += dU, FU
     }
-  },
-  56367: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "mainUVVaryingDeclaration",
-      DU = "#ifdef MAINUV{X}\nvarying vec2 vMainUV{X};\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function yU(UU, uU) {
+      const FU = UU[uU.value];
+      return uU.value += NU, FU
     }
-  },
-  56325: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "meshUboDeclaration",
-      DU = "#ifdef WEBGL2\nuniform mat4 world;uniform float visibility;\n#else\nlayout(std140,column_major) uniform;uniform Mesh\n{mat4 world;float visibility;};\n#endif\n#define WORLD_UBO\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function cU(UU, uU) {
+      let FU;
+      return FU = "getBigInt64" in DataView.prototype ? Number(UU.getBigInt64(uU.value, !0)) : UU.getUint32(uU.value + 4, !0) + Number(UU.getUint32(uU.value, !0) << 32), uU.value += AU, FU
     }
-  },
-  56529: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "oitDeclaration",
-      DU = "#ifdef ORDER_INDEPENDENT_TRANSPARENCY\n#extension GL_EXT_draw_buffers : require\nlayout(location=0) out vec2 depth; \nlayout(location=1) out vec4 frontColor;layout(location=2) out vec4 backColor;\n#define MAX_DEPTH 99999.0\nhighp vec4 gl_FragColor;uniform sampler2D oitDepthSampler;uniform sampler2D oitFrontColorSampler;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function zU(UU, uU) {
+      const FU = UU.getFloat32(uU.value, !0);
+      return uU.value += nU, FU
     }
-  },
-  56645: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "oitFragment",
-      DU = "#ifdef ORDER_INDEPENDENT_TRANSPARENCY\nfloat fragDepth=gl_FragCoord.z; \n#ifdef ORDER_INDEPENDENT_TRANSPARENCY_16BITS\nuint halfFloat=packHalf2x16(vec2(fragDepth));vec2 full=unpackHalf2x16(halfFloat);fragDepth=full.x;\n#endif\nivec2 fragCoord=ivec2(gl_FragCoord.xy);vec2 lastDepth=texelFetch(oitDepthSampler,fragCoord,0).rg;vec4 lastFrontColor=texelFetch(oitFrontColorSampler,fragCoord,0);depth.rg=vec2(-MAX_DEPTH);frontColor=lastFrontColor;backColor=vec4(0.0);\n#ifdef USE_REVERSE_DEPTHBUFFER\nfloat furthestDepth=-lastDepth.x;float nearestDepth=lastDepth.y;\n#else\nfloat nearestDepth=-lastDepth.x;float furthestDepth=lastDepth.y;\n#endif\nfloat alphaMultiplier=1.0-lastFrontColor.a;\n#ifdef USE_REVERSE_DEPTHBUFFER\nif (fragDepth>nearestDepth || fragDepth<furthestDepth) {\n#else\nif (fragDepth<nearestDepth || fragDepth>furthestDepth) {\n#endif\nreturn;}\n#ifdef USE_REVERSE_DEPTHBUFFER\nif (fragDepth<nearestDepth && fragDepth>furthestDepth) {\n#else\nif (fragDepth>nearestDepth && fragDepth<furthestDepth) {\n#endif\ndepth.rg=vec2(-fragDepth,fragDepth);return;}\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function JU(UU, uU) {
+      return (0, gU.b)(EU(UU, uU))
     }
-  },
-  56568: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "reflectionFunction",
-      DU = "vec3 computeFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0); }\nvec3 computeMirroredFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(1.0-s,t,0); }\nvec3 computeEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 cameraToVertex=normalize(worldPos.xyz-eyePosition);vec3 r=normalize(reflect(cameraToVertex,worldNormal));r=vec3(reflectionMatrix*vec4(r,0));float lon=atan(r.z,r.x);float lat=acos(r.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0);}\nvec3 computeSphericalCoords(vec4 worldPos,vec3 worldNormal,mat4 view,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(vec3(view*worldPos));vec3 viewNormal=normalize(vec3(view*vec4(worldNormal,0.0)));vec3 r=reflect(viewDir,viewNormal);r=vec3(reflectionMatrix*vec4(r,0));r.z=r.z-1.0;float m=2.0*length(r);return vec3(r.x/m+0.5,1.0-r.y/m-0.5,0);}\nvec3 computePlanarCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=worldPos.xyz-eyePosition;vec3 coords=normalize(reflect(viewDir,worldNormal));return vec3(reflectionMatrix*vec4(coords,1));}\nvec3 computeCubicCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeCubicLocalCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix,vec3 reflectionSize,vec3 reflectionPosition)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=parallaxCorrectNormal(worldPos.xyz,coords,reflectionSize,reflectionPosition);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeProjectionCoords(vec4 worldPos,mat4 view,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*(view*worldPos));}\nvec3 computeSkyBoxCoords(vec3 positionW,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*vec4(positionW,1.));}\n#ifdef REFLECTION\nvec3 computeReflectionCoords(vec4 worldPos,vec3 worldNormal)\n{\n#ifdef REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeMirroredFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR\nreturn computeEquirectangularCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SPHERICAL\nreturn computeSphericalCoords(worldPos,worldNormal,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_PLANAR\nreturn computePlanarCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_CUBIC\n#ifdef USE_LOCAL_REFLECTIONMAP_CUBIC\nreturn computeCubicLocalCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix,vReflectionSize,vReflectionPosition);\n#else\nreturn computeCubicCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#endif\n#ifdef REFLECTIONMAP_PROJECTION\nreturn computeProjectionCoords(worldPos,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nreturn computeSkyBoxCoords(vPositionUVW,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_EXPLICIT\nreturn vec3(0,0,0);\n#endif\n}\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function SU(UU, uU) {
+      return (0, gU.j)((0, aU.Clamp)(zU(UU, uU), -gU.f, gU.f))
     }
-  },
-  56563: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "samplerFragmentDeclaration",
-      DU = "#ifdef _DEFINENAME_\n#if _DEFINENAME_DIRECTUV==1\n#define v_VARYINGNAME_UV vMainUV1\n#elif _DEFINENAME_DIRECTUV==2\n#define v_VARYINGNAME_UV vMainUV2\n#elif _DEFINENAME_DIRECTUV==3\n#define v_VARYINGNAME_UV vMainUV3\n#elif _DEFINENAME_DIRECTUV==4\n#define v_VARYINGNAME_UV vMainUV4\n#elif _DEFINENAME_DIRECTUV==5\n#define v_VARYINGNAME_UV vMainUV5\n#elif _DEFINENAME_DIRECTUV==6\n#define v_VARYINGNAME_UV vMainUV6\n#else\nvarying vec2 v_VARYINGNAME_UV;\n#endif\nuniform sampler2D _SAMPLERNAME_Sampler;\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function ZU(UU, uU, FU, tU) {
+      switch (FU) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(UU, uU, FU) {
+            const tU = (new TextDecoder).decode(new Uint8Array(UU).slice(uU.value, uU.value + FU));
+            return uU.value = uU.value + FU, tU
+          }(UU.buffer, uU, tU);
+        case "chlist":
+          return function(UU, uU, FU) {
+            const tU = uU.value,
+              aU = [];
+            for (; uU.value < tU + FU - 1;) {
+              const FU = sU(UU.buffer, uU),
+                tU = GU(UU, uU),
+                gU = hU(UU, uU);
+              uU.value += 3;
+              const pU = GU(UU, uU),
+                nU = GU(UU, uU);
+              aU.push({
+                name: FU,
+                pixelType: tU,
+                pLinear: gU,
+                xSampling: pU,
+                ySampling: nU
+              })
+            }
+            return uU.value += 1, aU
+          }(UU, uU, tU);
+        case "chromaticities":
+          return function(UU, uU) {
+            return {
+              redX: zU(UU, uU),
+              redY: zU(UU, uU),
+              greenX: zU(UU, uU),
+              greenY: zU(UU, uU),
+              blueX: zU(UU, uU),
+              blueY: zU(UU, uU),
+              whiteX: zU(UU, uU),
+              whiteY: zU(UU, uU)
+            }
+          }(UU, uU);
+        case "compression":
+          return function(UU, uU) {
+            return hU(UU, uU)
+          }(UU, uU);
+        case "box2i":
+          return function(UU, uU) {
+            return {
+              xMin: GU(UU, uU),
+              yMin: GU(UU, uU),
+              xMax: GU(UU, uU),
+              yMax: GU(UU, uU)
+            }
+          }(UU, uU);
+        case "lineOrder":
+          return function(UU, uU) {
+            const FU = hU(UU, uU);
+            return iU[FU]
+          }(UU, uU);
+        case "float":
+          return zU(UU, uU);
+        case "v2f":
+          return function(UU, uU) {
+            return [zU(UU, uU), zU(UU, uU)]
+          }(UU, uU);
+        case "v3f":
+          return function(UU, uU) {
+            return [zU(UU, uU), zU(UU, uU), zU(UU, uU)]
+          }(UU, uU);
+        case "int":
+          return GU(UU, uU);
+        case "rational":
+          return function(UU, uU) {
+            return [GU(UU, uU), PU(UU, uU)]
+          }(UU, uU);
+        case "timecode":
+          return function(UU, uU) {
+            return [PU(UU, uU), PU(UU, uU)]
+          }(UU, uU);
+        case "preview":
+          return uU.value += tU, "skipped";
+        default:
+          return void(uU.value += tU)
+      }
     }
-  },
-  56318: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "sceneUboDeclaration",
-      DU = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function jU(UU) {
+      for (let uU = 1; uU < UU.length; uU++) {
+        const FU = UU[uU - 1] + UU[uU] - 128;
+        UU[uU] = FU
+      }
     }
-  },
-  56554: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "shadowsFragmentFunctions",
-      DU = "#ifdef SHADOWS\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#define TEXTUREFUNC(s,c,l) texture2DLodEXT(s,c,l)\n#else\n#define TEXTUREFUNC(s,c,b) texture2D(s,c,b)\n#endif\n#ifndef SHADOWFLOAT\nfloat unpack(vec4 color)\n{const vec4 bit_shift=vec4(1.0/(255.0*255.0*255.0),1.0/(255.0*255.0),1.0/255.0,1.0);return dot(color,bit_shift);}\n#endif\nfloat computeFallOff(float value,vec2 clipSpace,float frustumEdgeFalloff)\n{float mask=smoothstep(1.0-frustumEdgeFalloff,1.00000012,clamp(dot(clipSpace,clipSpace),0.,1.));return mix(value,1.0,mask);}\n#define inline\nfloat computeShadowCube(vec3 worldPos,vec3 lightPosition,samplerCube shadowSampler,float darkness,vec2 depthValues)\n{vec3 directionToLight=worldPos-lightPosition;float depth=length(directionToLight);depth=(depth+depthValues.x)/(depthValues.y);depth=clamp(depth,0.,1.0);directionToLight=normalize(directionToLight);directionToLight.y=-directionToLight.y;\n#ifndef SHADOWFLOAT\nfloat shadow=unpack(textureCube(shadowSampler,directionToLight));\n#else\nfloat shadow=textureCube(shadowSampler,directionToLight).x;\n#endif\nreturn depth>shadow ? darkness : 1.0;}\n#define inline\nfloat computeShadowWithPoissonSamplingCube(vec3 worldPos,vec3 lightPosition,samplerCube shadowSampler,float mapSize,float darkness,vec2 depthValues)\n{vec3 directionToLight=worldPos-lightPosition;float depth=length(directionToLight);depth=(depth+depthValues.x)/(depthValues.y);depth=clamp(depth,0.,1.0);directionToLight=normalize(directionToLight);directionToLight.y=-directionToLight.y;float visibility=1.;vec3 poissonDisk[4];poissonDisk[0]=vec3(-1.0,1.0,-1.0);poissonDisk[1]=vec3(1.0,-1.0,-1.0);poissonDisk[2]=vec3(-1.0,-1.0,-1.0);poissonDisk[3]=vec3(1.0,-1.0,1.0);\n#ifndef SHADOWFLOAT\nif (unpack(textureCube(shadowSampler,directionToLight+poissonDisk[0]*mapSize))<depth) visibility-=0.25;if (unpack(textureCube(shadowSampler,directionToLight+poissonDisk[1]*mapSize))<depth) visibility-=0.25;if (unpack(textureCube(shadowSampler,directionToLight+poissonDisk[2]*mapSize))<depth) visibility-=0.25;if (unpack(textureCube(shadowSampler,directionToLight+poissonDisk[3]*mapSize))<depth) visibility-=0.25;\n#else\nif (textureCube(shadowSampler,directionToLight+poissonDisk[0]*mapSize).x<depth) visibility-=0.25;if (textureCube(shadowSampler,directionToLight+poissonDisk[1]*mapSize).x<depth) visibility-=0.25;if (textureCube(shadowSampler,directionToLight+poissonDisk[2]*mapSize).x<depth) visibility-=0.25;if (textureCube(shadowSampler,directionToLight+poissonDisk[3]*mapSize).x<depth) visibility-=0.25;\n#endif\nreturn min(1.0,visibility+darkness);}\n#define inline\nfloat computeShadowWithESMCube(vec3 worldPos,vec3 lightPosition,samplerCube shadowSampler,float darkness,float depthScale,vec2 depthValues)\n{vec3 directionToLight=worldPos-lightPosition;float depth=length(directionToLight);depth=(depth+depthValues.x)/(depthValues.y);float shadowPixelDepth=clamp(depth,0.,1.0);directionToLight=normalize(directionToLight);directionToLight.y=-directionToLight.y;\n#ifndef SHADOWFLOAT\nfloat shadowMapSample=unpack(textureCube(shadowSampler,directionToLight));\n#else\nfloat shadowMapSample=textureCube(shadowSampler,directionToLight).x;\n#endif\nfloat esm=1.0-clamp(exp(min(87.,depthScale*shadowPixelDepth))*shadowMapSample,0.,1.-darkness);return esm;}\n#define inline\nfloat computeShadowWithCloseESMCube(vec3 worldPos,vec3 lightPosition,samplerCube shadowSampler,float darkness,float depthScale,vec2 depthValues)\n{vec3 directionToLight=worldPos-lightPosition;float depth=length(directionToLight);depth=(depth+depthValues.x)/(depthValues.y);float shadowPixelDepth=clamp(depth,0.,1.0);directionToLight=normalize(directionToLight);directionToLight.y=-directionToLight.y;\n#ifndef SHADOWFLOAT\nfloat shadowMapSample=unpack(textureCube(shadowSampler,directionToLight));\n#else\nfloat shadowMapSample=textureCube(shadowSampler,directionToLight).x;\n#endif\nfloat esm=clamp(exp(min(87.,-depthScale*(shadowPixelDepth-shadowMapSample))),darkness,1.);return esm;}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#define inline\nfloat computeShadowCSM(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArray shadowSampler,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec2 uv=0.5*clipSpace.xy+vec2(0.5);vec3 uvLayer=vec3(uv.x,uv.y,layer);float shadowPixelDepth=clamp(depthMetric,0.,1.0);\n#ifndef SHADOWFLOAT\nfloat shadow=unpack(texture2D(shadowSampler,uvLayer));\n#else\nfloat shadow=texture2D(shadowSampler,uvLayer).x;\n#endif\nreturn shadowPixelDepth>shadow ? computeFallOff(darkness,clipSpace.xy,frustumEdgeFalloff) : 1.;}\n#endif\n#define inline\nfloat computeShadow(vec4 vPositionFromLight,float depthMetric,sampler2D shadowSampler,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec2 uv=0.5*clipSpace.xy+vec2(0.5);if (uv.x<0. || uv.x>1.0 || uv.y<0. || uv.y>1.0)\n{return 1.0;}\nelse\n{float shadowPixelDepth=clamp(depthMetric,0.,1.0);\n#ifndef SHADOWFLOAT\nfloat shadow=unpack(TEXTUREFUNC(shadowSampler,uv,0.));\n#else\nfloat shadow=TEXTUREFUNC(shadowSampler,uv,0.).x;\n#endif\nreturn shadowPixelDepth>shadow ? computeFallOff(darkness,clipSpace.xy,frustumEdgeFalloff) : 1.;}}\n#define inline\nfloat computeShadowWithPoissonSampling(vec4 vPositionFromLight,float depthMetric,sampler2D shadowSampler,float mapSize,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec2 uv=0.5*clipSpace.xy+vec2(0.5);if (uv.x<0. || uv.x>1.0 || uv.y<0. || uv.y>1.0)\n{return 1.0;}\nelse\n{float shadowPixelDepth=clamp(depthMetric,0.,1.0);float visibility=1.;vec2 poissonDisk[4];poissonDisk[0]=vec2(-0.94201624,-0.39906216);poissonDisk[1]=vec2(0.94558609,-0.76890725);poissonDisk[2]=vec2(-0.094184101,-0.92938870);poissonDisk[3]=vec2(0.34495938,0.29387760);\n#ifndef SHADOWFLOAT\nif (unpack(TEXTUREFUNC(shadowSampler,uv+poissonDisk[0]*mapSize,0.))<shadowPixelDepth) visibility-=0.25;if (unpack(TEXTUREFUNC(shadowSampler,uv+poissonDisk[1]*mapSize,0.))<shadowPixelDepth) visibility-=0.25;if (unpack(TEXTUREFUNC(shadowSampler,uv+poissonDisk[2]*mapSize,0.))<shadowPixelDepth) visibility-=0.25;if (unpack(TEXTUREFUNC(shadowSampler,uv+poissonDisk[3]*mapSize,0.))<shadowPixelDepth) visibility-=0.25;\n#else\nif (TEXTUREFUNC(shadowSampler,uv+poissonDisk[0]*mapSize,0.).x<shadowPixelDepth) visibility-=0.25;if (TEXTUREFUNC(shadowSampler,uv+poissonDisk[1]*mapSize,0.).x<shadowPixelDepth) visibility-=0.25;if (TEXTUREFUNC(shadowSampler,uv+poissonDisk[2]*mapSize,0.).x<shadowPixelDepth) visibility-=0.25;if (TEXTUREFUNC(shadowSampler,uv+poissonDisk[3]*mapSize,0.).x<shadowPixelDepth) visibility-=0.25;\n#endif\nreturn computeFallOff(min(1.0,visibility+darkness),clipSpace.xy,frustumEdgeFalloff);}}\n#define inline\nfloat computeShadowWithESM(vec4 vPositionFromLight,float depthMetric,sampler2D shadowSampler,float darkness,float depthScale,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec2 uv=0.5*clipSpace.xy+vec2(0.5);if (uv.x<0. || uv.x>1.0 || uv.y<0. || uv.y>1.0)\n{return 1.0;}\nelse\n{float shadowPixelDepth=clamp(depthMetric,0.,1.0);\n#ifndef SHADOWFLOAT\nfloat shadowMapSample=unpack(TEXTUREFUNC(shadowSampler,uv,0.));\n#else\nfloat shadowMapSample=TEXTUREFUNC(shadowSampler,uv,0.).x;\n#endif\nfloat esm=1.0-clamp(exp(min(87.,depthScale*shadowPixelDepth))*shadowMapSample,0.,1.-darkness);return computeFallOff(esm,clipSpace.xy,frustumEdgeFalloff);}}\n#define inline\nfloat computeShadowWithCloseESM(vec4 vPositionFromLight,float depthMetric,sampler2D shadowSampler,float darkness,float depthScale,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec2 uv=0.5*clipSpace.xy+vec2(0.5);if (uv.x<0. || uv.x>1.0 || uv.y<0. || uv.y>1.0)\n{return 1.0;}\nelse\n{float shadowPixelDepth=clamp(depthMetric,0.,1.0); \n#ifndef SHADOWFLOAT\nfloat shadowMapSample=unpack(TEXTUREFUNC(shadowSampler,uv,0.));\n#else\nfloat shadowMapSample=TEXTUREFUNC(shadowSampler,uv,0.).x;\n#endif\nfloat esm=clamp(exp(min(87.,-depthScale*(shadowPixelDepth-shadowMapSample))),darkness,1.);return computeFallOff(esm,clipSpace.xy,frustumEdgeFalloff);}}\n#ifdef IS_NDC_HALF_ZRANGE\n#define ZINCLIP clipSpace.z\n#else\n#define ZINCLIP uvDepth.z\n#endif\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#define SMALLEST_ABOVE_ZERO 1.1754943508e-38\n#define GREATEST_LESS_THAN_ONE 0.99999994\n#define DISABLE_UNIFORMITY_ANALYSIS\n#define inline\nfloat computeShadowWithCSMPCF1(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArrayShadow shadowSampler,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));\n#ifdef USE_REVERSE_DEPTHBUFFER\nuvDepth.z=clamp(ZINCLIP,SMALLEST_ABOVE_ZERO,1.);\n#else\nuvDepth.z=clamp(ZINCLIP,0.,GREATEST_LESS_THAN_ONE);\n#endif\nvec4 uvDepthLayer=vec4(uvDepth.x,uvDepth.y,layer,uvDepth.z);float shadow=texture2D(shadowSampler,uvDepthLayer);shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}\n#define inline\nfloat computeShadowWithCSMPCF3(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArrayShadow shadowSampler,vec2 shadowMapSizeAndInverse,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));\n#ifdef USE_REVERSE_DEPTHBUFFER\nuvDepth.z=clamp(ZINCLIP,SMALLEST_ABOVE_ZERO,1.);\n#else\nuvDepth.z=clamp(ZINCLIP,0.,GREATEST_LESS_THAN_ONE);\n#endif\nvec2 uv=uvDepth.xy*shadowMapSizeAndInverse.x; \nuv+=0.5; \nvec2 st=fract(uv); \nvec2 base_uv=floor(uv)-0.5; \nbase_uv*=shadowMapSizeAndInverse.y; \nvec2 uvw0=3.-2.*st;vec2 uvw1=1.+2.*st;vec2 u=vec2((2.-st.x)/uvw0.x-1.,st.x/uvw1.x+1.)*shadowMapSizeAndInverse.y;vec2 v=vec2((2.-st.y)/uvw0.y-1.,st.y/uvw1.y+1.)*shadowMapSizeAndInverse.y;float shadow=0.;shadow+=uvw0.x*uvw0.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[0],v[0]),layer,uvDepth.z));shadow+=uvw1.x*uvw0.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[1],v[0]),layer,uvDepth.z));shadow+=uvw0.x*uvw1.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[0],v[1]),layer,uvDepth.z));shadow+=uvw1.x*uvw1.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[1],v[1]),layer,uvDepth.z));shadow=shadow/16.;shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}\n#define inline\nfloat computeShadowWithCSMPCF5(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArrayShadow shadowSampler,vec2 shadowMapSizeAndInverse,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));\n#ifdef USE_REVERSE_DEPTHBUFFER\nuvDepth.z=clamp(ZINCLIP,SMALLEST_ABOVE_ZERO,1.);\n#else\nuvDepth.z=clamp(ZINCLIP,0.,GREATEST_LESS_THAN_ONE);\n#endif\nvec2 uv=uvDepth.xy*shadowMapSizeAndInverse.x; \nuv+=0.5; \nvec2 st=fract(uv); \nvec2 base_uv=floor(uv)-0.5; \nbase_uv*=shadowMapSizeAndInverse.y; \nvec2 uvw0=4.-3.*st;vec2 uvw1=vec2(7.);vec2 uvw2=1.+3.*st;vec3 u=vec3((3.-2.*st.x)/uvw0.x-2.,(3.+st.x)/uvw1.x,st.x/uvw2.x+2.)*shadowMapSizeAndInverse.y;vec3 v=vec3((3.-2.*st.y)/uvw0.y-2.,(3.+st.y)/uvw1.y,st.y/uvw2.y+2.)*shadowMapSizeAndInverse.y;float shadow=0.;shadow+=uvw0.x*uvw0.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[0],v[0]),layer,uvDepth.z));shadow+=uvw1.x*uvw0.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[1],v[0]),layer,uvDepth.z));shadow+=uvw2.x*uvw0.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[2],v[0]),layer,uvDepth.z));shadow+=uvw0.x*uvw1.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[0],v[1]),layer,uvDepth.z));shadow+=uvw1.x*uvw1.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[1],v[1]),layer,uvDepth.z));shadow+=uvw2.x*uvw1.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[2],v[1]),layer,uvDepth.z));shadow+=uvw0.x*uvw2.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[0],v[2]),layer,uvDepth.z));shadow+=uvw1.x*uvw2.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[1],v[2]),layer,uvDepth.z));shadow+=uvw2.x*uvw2.y*texture2D(shadowSampler,vec4(base_uv.xy+vec2(u[2],v[2]),layer,uvDepth.z));shadow=shadow/144.;shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}\n#define inline\nfloat computeShadowWithPCF1(vec4 vPositionFromLight,float depthMetric,highp sampler2DShadow shadowSampler,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));uvDepth.z=ZINCLIP;if (depthMetric<0.0 || depthMetric>1.0 || uvDepth.x<0. || uvDepth.x>1.0 || uvDepth.y<0. || uvDepth.y>1.0) {return 1.0;} else {float shadow=TEXTUREFUNC(shadowSampler,uvDepth,0.);shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}}\n#define inline\nfloat computeShadowWithPCF3(vec4 vPositionFromLight,float depthMetric,highp sampler2DShadow shadowSampler,vec2 shadowMapSizeAndInverse,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));uvDepth.z=ZINCLIP;if (depthMetric<0.0 || depthMetric>1.0 || uvDepth.x<0. || uvDepth.x>1.0 || uvDepth.y<0. || uvDepth.y>1.0) {return 1.0;} else {vec2 uv=uvDepth.xy*shadowMapSizeAndInverse.x; \nuv+=0.5; \nvec2 st=fract(uv); \nvec2 base_uv=floor(uv)-0.5; \nbase_uv*=shadowMapSizeAndInverse.y; \nvec2 uvw0=3.-2.*st;vec2 uvw1=1.+2.*st;vec2 u=vec2((2.-st.x)/uvw0.x-1.,st.x/uvw1.x+1.)*shadowMapSizeAndInverse.y;vec2 v=vec2((2.-st.y)/uvw0.y-1.,st.y/uvw1.y+1.)*shadowMapSizeAndInverse.y;float shadow=0.;shadow+=uvw0.x*uvw0.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[0],v[0]),uvDepth.z),0.);shadow+=uvw1.x*uvw0.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[1],v[0]),uvDepth.z),0.);shadow+=uvw0.x*uvw1.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[0],v[1]),uvDepth.z),0.);shadow+=uvw1.x*uvw1.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[1],v[1]),uvDepth.z),0.);shadow=shadow/16.;shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}}\n#define inline\nfloat computeShadowWithPCF5(vec4 vPositionFromLight,float depthMetric,highp sampler2DShadow shadowSampler,vec2 shadowMapSizeAndInverse,float darkness,float frustumEdgeFalloff)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));uvDepth.z=ZINCLIP;if (depthMetric<0.0 || depthMetric>1.0 || uvDepth.x<0. || uvDepth.x>1.0 || uvDepth.y<0. || uvDepth.y>1.0) {return 1.0;} else {vec2 uv=uvDepth.xy*shadowMapSizeAndInverse.x; \nuv+=0.5; \nvec2 st=fract(uv); \nvec2 base_uv=floor(uv)-0.5; \nbase_uv*=shadowMapSizeAndInverse.y; \nvec2 uvw0=4.-3.*st;vec2 uvw1=vec2(7.);vec2 uvw2=1.+3.*st;vec3 u=vec3((3.-2.*st.x)/uvw0.x-2.,(3.+st.x)/uvw1.x,st.x/uvw2.x+2.)*shadowMapSizeAndInverse.y;vec3 v=vec3((3.-2.*st.y)/uvw0.y-2.,(3.+st.y)/uvw1.y,st.y/uvw2.y+2.)*shadowMapSizeAndInverse.y;float shadow=0.;shadow+=uvw0.x*uvw0.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[0],v[0]),uvDepth.z),0.);shadow+=uvw1.x*uvw0.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[1],v[0]),uvDepth.z),0.);shadow+=uvw2.x*uvw0.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[2],v[0]),uvDepth.z),0.);shadow+=uvw0.x*uvw1.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[0],v[1]),uvDepth.z),0.);shadow+=uvw1.x*uvw1.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[1],v[1]),uvDepth.z),0.);shadow+=uvw2.x*uvw1.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[2],v[1]),uvDepth.z),0.);shadow+=uvw0.x*uvw2.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[0],v[2]),uvDepth.z),0.);shadow+=uvw1.x*uvw2.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[1],v[2]),uvDepth.z),0.);shadow+=uvw2.x*uvw2.y*TEXTUREFUNC(shadowSampler,vec3(base_uv.xy+vec2(u[2],v[2]),uvDepth.z),0.);shadow=shadow/144.;shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}}\nconst vec3 PoissonSamplers32[64]=vec3[64](\nvec3(0.06407013,0.05409927,0.),\nvec3(0.7366577,0.5789394,0.),\nvec3(-0.6270542,-0.5320278,0.),\nvec3(-0.4096107,0.8411095,0.),\nvec3(0.6849564,-0.4990818,0.),\nvec3(-0.874181,-0.04579735,0.),\nvec3(0.9989998,0.0009880066,0.),\nvec3(-0.004920578,-0.9151649,0.),\nvec3(0.1805763,0.9747483,0.),\nvec3(-0.2138451,0.2635818,0.),\nvec3(0.109845,0.3884785,0.),\nvec3(0.06876755,-0.3581074,0.),\nvec3(0.374073,-0.7661266,0.),\nvec3(0.3079132,-0.1216763,0.),\nvec3(-0.3794335,-0.8271583,0.),\nvec3(-0.203878,-0.07715034,0.),\nvec3(0.5912697,0.1469799,0.),\nvec3(-0.88069,0.3031784,0.),\nvec3(0.5040108,0.8283722,0.),\nvec3(-0.5844124,0.5494877,0.),\nvec3(0.6017799,-0.1726654,0.),\nvec3(-0.5554981,0.1559997,0.),\nvec3(-0.3016369,-0.3900928,0.),\nvec3(-0.5550632,-0.1723762,0.),\nvec3(0.925029,0.2995041,0.),\nvec3(-0.2473137,0.5538505,0.),\nvec3(0.9183037,-0.2862392,0.),\nvec3(0.2469421,0.6718712,0.),\nvec3(0.3916397,-0.4328209,0.),\nvec3(-0.03576927,-0.6220032,0.),\nvec3(-0.04661255,0.7995201,0.),\nvec3(0.4402924,0.3640312,0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.),\nvec3(0.)\n);const vec3 PoissonSamplers64[64]=vec3[64](\nvec3(-0.613392,0.617481,0.),\nvec3(0.170019,-0.040254,0.),\nvec3(-0.299417,0.791925,0.),\nvec3(0.645680,0.493210,0.),\nvec3(-0.651784,0.717887,0.),\nvec3(0.421003,0.027070,0.),\nvec3(-0.817194,-0.271096,0.),\nvec3(-0.705374,-0.668203,0.),\nvec3(0.977050,-0.108615,0.),\nvec3(0.063326,0.142369,0.),\nvec3(0.203528,0.214331,0.),\nvec3(-0.667531,0.326090,0.),\nvec3(-0.098422,-0.295755,0.),\nvec3(-0.885922,0.215369,0.),\nvec3(0.566637,0.605213,0.),\nvec3(0.039766,-0.396100,0.),\nvec3(0.751946,0.453352,0.),\nvec3(0.078707,-0.715323,0.),\nvec3(-0.075838,-0.529344,0.),\nvec3(0.724479,-0.580798,0.),\nvec3(0.222999,-0.215125,0.),\nvec3(-0.467574,-0.405438,0.),\nvec3(-0.248268,-0.814753,0.),\nvec3(0.354411,-0.887570,0.),\nvec3(0.175817,0.382366,0.),\nvec3(0.487472,-0.063082,0.),\nvec3(-0.084078,0.898312,0.),\nvec3(0.488876,-0.783441,0.),\nvec3(0.470016,0.217933,0.),\nvec3(-0.696890,-0.549791,0.),\nvec3(-0.149693,0.605762,0.),\nvec3(0.034211,0.979980,0.),\nvec3(0.503098,-0.308878,0.),\nvec3(-0.016205,-0.872921,0.),\nvec3(0.385784,-0.393902,0.),\nvec3(-0.146886,-0.859249,0.),\nvec3(0.643361,0.164098,0.),\nvec3(0.634388,-0.049471,0.),\nvec3(-0.688894,0.007843,0.),\nvec3(0.464034,-0.188818,0.),\nvec3(-0.440840,0.137486,0.),\nvec3(0.364483,0.511704,0.),\nvec3(0.034028,0.325968,0.),\nvec3(0.099094,-0.308023,0.),\nvec3(0.693960,-0.366253,0.),\nvec3(0.678884,-0.204688,0.),\nvec3(0.001801,0.780328,0.),\nvec3(0.145177,-0.898984,0.),\nvec3(0.062655,-0.611866,0.),\nvec3(0.315226,-0.604297,0.),\nvec3(-0.780145,0.486251,0.),\nvec3(-0.371868,0.882138,0.),\nvec3(0.200476,0.494430,0.),\nvec3(-0.494552,-0.711051,0.),\nvec3(0.612476,0.705252,0.),\nvec3(-0.578845,-0.768792,0.),\nvec3(-0.772454,-0.090976,0.),\nvec3(0.504440,0.372295,0.),\nvec3(0.155736,0.065157,0.),\nvec3(0.391522,0.849605,0.),\nvec3(-0.620106,-0.328104,0.),\nvec3(0.789239,-0.419965,0.),\nvec3(-0.545396,0.538133,0.),\nvec3(-0.178564,-0.596057,0.)\n);\n#define inline\nfloat computeShadowWithCSMPCSS(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArray depthSampler,highp sampler2DArrayShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff,int searchTapCount,int pcfTapCount,vec3[64] poissonSamplers,vec2 lightSizeUVCorrection,float depthCorrection,float penumbraDarkness)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));\n#ifdef USE_REVERSE_DEPTHBUFFER\nuvDepth.z=clamp(ZINCLIP,SMALLEST_ABOVE_ZERO,1.);\n#else\nuvDepth.z=clamp(ZINCLIP,0.,GREATEST_LESS_THAN_ONE);\n#endif\nvec4 uvDepthLayer=vec4(uvDepth.x,uvDepth.y,layer,uvDepth.z);float blockerDepth=0.0;float sumBlockerDepth=0.0;float numBlocker=0.0;for (int i=0; i<searchTapCount; i ++) {blockerDepth=texture2D(depthSampler,vec3(uvDepth.xy+(lightSizeUV*lightSizeUVCorrection*shadowMapSizeInverse*PoissonSamplers32[i].xy),layer)).r;if (blockerDepth<depthMetric) {sumBlockerDepth+=blockerDepth;numBlocker++;}}\nfloat avgBlockerDepth=sumBlockerDepth/numBlocker;float AAOffset=shadowMapSizeInverse*10.;float penumbraRatio=((depthMetric-avgBlockerDepth)*depthCorrection+AAOffset);vec4 filterRadius=vec4(penumbraRatio*lightSizeUV*lightSizeUVCorrection*shadowMapSizeInverse,0.,0.);float random=getRand(vPositionFromLight.xy);float rotationAngle=random*3.1415926;vec2 rotationVector=vec2(cos(rotationAngle),sin(rotationAngle));float shadow=0.;for (int i=0; i<pcfTapCount; i++) {vec4 offset=vec4(poissonSamplers[i],0.);offset=vec4(offset.x*rotationVector.x-offset.y*rotationVector.y,offset.y*rotationVector.x+offset.x*rotationVector.y,0.,0.);shadow+=texture2D(shadowSampler,uvDepthLayer+offset*filterRadius);}\nshadow/=float(pcfTapCount);shadow=mix(shadow,1.,min((depthMetric-avgBlockerDepth)*depthCorrection*penumbraDarkness,1.));shadow=mix(darkness,1.,shadow);if (numBlocker<1.0) {return 1.0;}\nelse\n{return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}}\n#define inline\nfloat computeShadowWithPCSS(vec4 vPositionFromLight,float depthMetric,sampler2D depthSampler,highp sampler2DShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff,int searchTapCount,int pcfTapCount,vec3[64] poissonSamplers)\n{vec3 clipSpace=vPositionFromLight.xyz/vPositionFromLight.w;vec3 uvDepth=vec3(0.5*clipSpace.xyz+vec3(0.5));uvDepth.z=ZINCLIP;if (depthMetric<0.0 || depthMetric>1.0 || uvDepth.x<0. || uvDepth.x>1.0 || uvDepth.y<0. || uvDepth.y>1.0) {return 1.0;} else {float blockerDepth=0.0;float sumBlockerDepth=0.0;float numBlocker=0.0;for (int i=0; i<searchTapCount; i ++) {blockerDepth=TEXTUREFUNC(depthSampler,uvDepth.xy+(lightSizeUV*shadowMapSizeInverse*PoissonSamplers32[i].xy),0.).r;if (blockerDepth<depthMetric) {sumBlockerDepth+=blockerDepth;numBlocker++;}}\nif (numBlocker<1.0) {return 1.0;}\nelse\n{float avgBlockerDepth=sumBlockerDepth/numBlocker;float AAOffset=shadowMapSizeInverse*10.;float penumbraRatio=((depthMetric-avgBlockerDepth)+AAOffset);float filterRadius=penumbraRatio*lightSizeUV*shadowMapSizeInverse;float random=getRand(vPositionFromLight.xy);float rotationAngle=random*3.1415926;vec2 rotationVector=vec2(cos(rotationAngle),sin(rotationAngle));float shadow=0.;for (int i=0; i<pcfTapCount; i++) {vec3 offset=poissonSamplers[i];offset=vec3(offset.x*rotationVector.x-offset.y*rotationVector.y,offset.y*rotationVector.x+offset.x*rotationVector.y,0.);shadow+=TEXTUREFUNC(shadowSampler,uvDepth+offset*filterRadius,0.);}\nshadow/=float(pcfTapCount);shadow=mix(shadow,1.,depthMetric-avgBlockerDepth);shadow=mix(darkness,1.,shadow);return computeFallOff(shadow,clipSpace.xy,frustumEdgeFalloff);}}}\n#define inline\nfloat computeShadowWithPCSS16(vec4 vPositionFromLight,float depthMetric,sampler2D depthSampler,highp sampler2DShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff)\n{return computeShadowWithPCSS(vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,16,16,PoissonSamplers32);}\n#define inline\nfloat computeShadowWithPCSS32(vec4 vPositionFromLight,float depthMetric,sampler2D depthSampler,highp sampler2DShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff)\n{return computeShadowWithPCSS(vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,16,32,PoissonSamplers32);}\n#define inline\nfloat computeShadowWithPCSS64(vec4 vPositionFromLight,float depthMetric,sampler2D depthSampler,highp sampler2DShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff)\n{return computeShadowWithPCSS(vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,32,64,PoissonSamplers64);}\n#define inline\nfloat computeShadowWithCSMPCSS16(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArray depthSampler,highp sampler2DArrayShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff,vec2 lightSizeUVCorrection,float depthCorrection,float penumbraDarkness)\n{return computeShadowWithCSMPCSS(layer,vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,16,16,PoissonSamplers32,lightSizeUVCorrection,depthCorrection,penumbraDarkness);}\n#define inline\nfloat computeShadowWithCSMPCSS32(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArray depthSampler,highp sampler2DArrayShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff,vec2 lightSizeUVCorrection,float depthCorrection,float penumbraDarkness)\n{return computeShadowWithCSMPCSS(layer,vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,16,32,PoissonSamplers32,lightSizeUVCorrection,depthCorrection,penumbraDarkness);}\n#define inline\nfloat computeShadowWithCSMPCSS64(float layer,vec4 vPositionFromLight,float depthMetric,highp sampler2DArray depthSampler,highp sampler2DArrayShadow shadowSampler,float shadowMapSizeInverse,float lightSizeUV,float darkness,float frustumEdgeFalloff,vec2 lightSizeUVCorrection,float depthCorrection,float penumbraDarkness)\n{return computeShadowWithCSMPCSS(layer,vPositionFromLight,depthMetric,depthSampler,shadowSampler,shadowMapSizeInverse,lightSizeUV,darkness,frustumEdgeFalloff,32,64,PoissonSamplers64,lightSizeUVCorrection,depthCorrection,penumbraDarkness);}\n#endif\n#endif\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+
+    function QU(UU, uU) {
+      let FU = 0,
+        tU = Math.floor((UU.length + 1) / 2),
+        aU = 0;
+      const gU = UU.length - 1;
+      for (; !(aU > gU) && (uU[aU++] = UU[FU++], !(aU > gU));) uU[aU++] = UU[tU++]
+    }! function(UU) {
+      UU[UU.NO_COMPRESSION = 0] = "NO_COMPRESSION", UU[UU.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", UU[UU.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", UU[UU.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", UU[UU.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", UU[UU.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(vU || (vU = {})),
+    function(UU) {
+      UU[UU.INCREASING_Y = 0] = "INCREASING_Y", UU[UU.DECREASING_Y = 1] = "DECREASING_Y"
+    }(iU || (iU = {}));
+    const rU = 20000630;
+
+    function IU(UU, uU) {
+      if (UU.getUint32(0, !0) != rU) throw new Error("Incorrect OpenEXR format");
+      const FU = UU.getUint8(4),
+        aU = UU.getUint8(5),
+        gU = {
+          singleTile: !!(2 & aU),
+          longName: !!(4 & aU),
+          deepFormat: !!(8 & aU),
+          multiPart: !!(16 & aU)
+        };
+      uU.value = 8;
+      const pU = {};
+      let nU = !0;
+      for (; nU;) {
+        const FU = sU(UU.buffer, uU);
+        if (FU) {
+          const aU = sU(UU.buffer, uU),
+            gU = ZU(UU, uU, aU, PU(UU, uU));
+          void 0 === gU ? tU.c.Warn(`Unknown header attribute type ${aU}'.`) : pU[FU] = gU
+        } else nU = !1
+      }
+      if (0 != (-5 & aU)) throw new Error("Unsupported file format");
+      return {
+        version: FU,
+        spec: gU,
+        ...pU
+      }
     }
-  },
-  56589: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => VU
-    });
-    var qU = yU(43243);
-    const RU = "textureRepetitionFunctions",
-      DU = "#if TEXTURE_REPETITION_MODE>0\nvec4 _texRepHash4(vec2 p) {return fract(sin(vec4(\n1.0+dot(p,vec2(37.0,17.0)),\n2.0+dot(p,vec2(11.0,47.0)),\n3.0+dot(p,vec2(41.0,29.0)),\n4.0+dot(p,vec2(23.0,31.0))\n))*103.0);}\n#endif\n#if TEXTURE_REPETITION_MODE==1\nvec4 _texRepSample(sampler2D samp,vec2 uv) {float k=texture2D(samp,0.005*uv).x;float index=k*8.0;float f=fract(index);float i=floor(index+0.5);float ib=floor(index);f=min(f,1.0-f)*2.0;vec2 offa=sin(vec2(3.0,7.0)*i);vec2 offb=sin(vec2(3.0,7.0)*ib);vec2 dx=dFdx(uv);vec2 dy=dFdy(uv);vec4 cola=textureGrad(samp,uv+0.3*offa,dx,dy);vec4 colb=textureGrad(samp,uv+0.3*offb,dx,dy);float colSum=cola.x+cola.y+cola.z-colb.x-colb.y-colb.z;return mix(cola,colb,smoothstep(0.2,0.8,f-0.1*colSum));}\n#elif TEXTURE_REPETITION_MODE==2\n#ifndef TEXTURE_REPETITION_M_PI\n#define TEXTURE_REPETITION_M_PI 3.14159265358979\n#endif\nvec2 _texRepHexHash(vec2 p) {vec2 r=mat2(127.1,269.5,311.7,183.3)*p;return fract(sin(r)*43758.5453);}\nvoid _texRepTriangleGrid(\nout float w1,out float w2,out float w3,\nout ivec2 vertex1,out ivec2 vertex2,out ivec2 vertex3,\nvec2 st\n) {st*=2.0*sqrt(3.0);mat2 gridToSkewedGrid=mat2(1.0,0.0,-0.57735027,1.15470054);vec2 skewedCoord=gridToSkewedGrid*st;ivec2 baseId=ivec2(floor(skewedCoord));vec3 temp=vec3(fract(skewedCoord),0.0);temp.z=1.0-temp.x-temp.y;float s=step(0.0,-temp.z);float s2=2.0*s-1.0;w1=-temp.z*s2;w2=s-temp.y*s2;w3=s-temp.x*s2;vertex1=baseId+ivec2(int(s),int(s));vertex2=baseId+ivec2(int(s),int(1.0-s));vertex3=baseId+ivec2(int(1.0-s),int(s));}\nvec2 _texRepMakeCenST(ivec2 Vertex) {mat2 invSkewMat=mat2(1.0,0.0,0.5,1.0/1.15470054);return (invSkewMat*vec2(Vertex))/(2.0*sqrt(3.0));}\nmat2 _texRepLoadRot2x2(ivec2 idx,float rotStr) {float angle=float(abs(idx.x*idx.y)+abs(idx.x+idx.y))+TEXTURE_REPETITION_M_PI;angle=mod(angle,2.0*TEXTURE_REPETITION_M_PI);if (angle<0.0) angle+=2.0*TEXTURE_REPETITION_M_PI;if (angle>TEXTURE_REPETITION_M_PI) angle-=TEXTURE_REPETITION_M_PI;angle*=rotStr;float cs=cos(angle);float si=sin(angle);return mat2(cs,si,-si,cs);}\nvec3 _texRepGain3(vec3 x,float r) {float k=log(1.0-r)/log(0.5);vec3 s=2.0*step(0.5,x);vec3 m=2.0*(1.0-s);vec3 res=0.5*s+0.25*m*pow(max(vec3(0.0),s+x*m),vec3(k));return res/(res.x+res.y+res.z);}\nvec4 _texRepSample(sampler2D samp,vec2 uv) {float rotStrength=vTextureRepetitionHexTilingParams.x;float fallOffContrast=vTextureRepetitionHexTilingParams.y;float expVal=vTextureRepetitionHexTilingParams.z;float r=vTextureRepetitionHexTilingParams.w;vec2 dSTdx=dFdx(uv);vec2 dSTdy=dFdy(uv);float w1,w2,w3;ivec2 vertex1,vertex2,vertex3;_texRepTriangleGrid(w1,w2,w3,vertex1,vertex2,vertex3,uv);mat2 rot1=_texRepLoadRot2x2(vertex1,rotStrength);mat2 rot2=_texRepLoadRot2x2(vertex2,rotStrength);mat2 rot3=_texRepLoadRot2x2(vertex3,rotStrength);vec2 cen1=_texRepMakeCenST(vertex1);vec2 cen2=_texRepMakeCenST(vertex2);vec2 cen3=_texRepMakeCenST(vertex3);vec2 st1=(uv-cen1)*rot1+cen1+_texRepHexHash(vec2(vertex1));vec2 st2=(uv-cen2)*rot2+cen2+_texRepHexHash(vec2(vertex2));vec2 st3=(uv-cen3)*rot3+cen3+_texRepHexHash(vec2(vertex3));vec4 c1=textureGrad(samp,st1,dSTdx*rot1,dSTdy*rot1);vec4 c2=textureGrad(samp,st2,dSTdx*rot2,dSTdy*rot2);vec4 c3=textureGrad(samp,st3,dSTdx*rot3,dSTdy*rot3);vec3 Lw=vec3(0.299,0.587,0.114);vec3 Dw=vec3(dot(c1.rgb,Lw),dot(c2.rgb,Lw),dot(c3.rgb,Lw));Dw=mix(vec3(1.0),Dw,fallOffContrast);vec3 W=Dw*pow(vec3(w1,w2,w3),vec3(expVal));W/=(W.x+W.y+W.z);if (r != 0.5) {W=_texRepGain3(W,r);}\nreturn W.x*c1+W.y*c2+W.z*c3;}\n#elif TEXTURE_REPETITION_MODE==3\nvec4 _texRepSample(sampler2D samp,vec2 uv) {vec2 iuv=floor(uv);vec2 fuv=fract(uv);vec4 ofa=_texRepHash4(iuv+vec2(0.0,0.0));vec4 ofb=_texRepHash4(iuv+vec2(1.0,0.0));vec4 ofc=_texRepHash4(iuv+vec2(0.0,1.0));vec4 ofd=_texRepHash4(iuv+vec2(1.0,1.0));vec2 dx=dFdx(uv);vec2 dy=dFdy(uv);ofa.zw=sign(ofa.zw-0.5);ofb.zw=sign(ofb.zw-0.5);ofc.zw=sign(ofc.zw-0.5);ofd.zw=sign(ofd.zw-0.5);vec2 uva=uv*ofa.zw+ofa.xy; vec2 ddxa=dx*ofa.zw; vec2 ddya=dy*ofa.zw;vec2 uvb=uv*ofb.zw+ofb.xy; vec2 ddxb=dx*ofb.zw; vec2 ddyb=dy*ofb.zw;vec2 uvc=uv*ofc.zw+ofc.xy; vec2 ddxc=dx*ofc.zw; vec2 ddyc=dy*ofc.zw;vec2 uvd=uv*ofd.zw+ofd.xy; vec2 ddxd=dx*ofd.zw; vec2 ddyd=dy*ofd.zw;vec2 b=smoothstep(0.25,0.75,fuv);return mix(\nmix(textureGrad(samp,uva,ddxa,ddya),textureGrad(samp,uvb,ddxb,ddyb),b.x),\nmix(textureGrad(samp,uvc,ddxc,ddyc),textureGrad(samp,uvd,ddxd,ddyd),b.x),\nb.y\n);}\n#elif TEXTURE_REPETITION_MODE==4\nvec4 _texRepSample(sampler2D samp,vec2 uv) {vec2 p=floor(uv);vec2 f=fract(uv);vec2 dx=dFdx(uv);vec2 dy=dFdy(uv);vec4 va=vec4(0.0);float wt=0.0;float w2=0.0;for (int j=-1; j<=1; j++) {for (int i=-1; i<=1; i++) {vec2 g=vec2(float(i),float(j));vec4 o=_texRepHash4(p+g);vec2 r=g-f+o.xy;float d=dot(r,r);float w=exp(-5.0*d);vec4 c=textureGrad(samp,uv+o.zw,dx,dy);va+=w*c;wt+=w;w2+=w*w;}}\nfloat mean=0.3;vec4 res=mean+(va-wt*mean)/sqrt(w2);return mix(va/wt,res,0.4);}\n#endif\n#if TEXTURE_REPETITION_MODE>0\n#define TEXRD(s,uv) _texRepSample(s,uv)\n#else\n#define TEXRD(s,uv) texture2D(s,uv)\n#endif\n#define TEXRD_DEFINED\n";
-    qU.c.IncludesShadersStore[RU] || (qU.c.IncludesShadersStore[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+    const kU = 32768,
+      BU = 65535;
+
+    function MU(UU, uU, FU, tU, aU) {
+      for (; FU < UU;) uU = uU << 8 | yU(tU, aU), FU += 8;
+      return {
+        l: uU >> (FU -= UU) & (1 << UU) - 1,
+        c: uU,
+        lc: FU
+      }
+    }
+
+    function XU(UU, uU, FU, tU) {
+      return {
+        c: UU = UU << 8 | yU(FU, tU),
+        lc: uU += 8
+      }
+    }
+
+    function RU(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
+      if (UU == uU) {
+        if (tU < 8) {
+          const UU = XU(FU, tU, aU, gU);
+          FU = UU.c, tU = UU.lc
+        }
+        let UU = FU >> (tU -= 8);
+        if (UU = new Uint8Array([UU])[0], nU.value + UU > NU) return null;
+        const uU = pU[nU.value - 1];
+        for (; UU-- > 0;) pU[nU.value++] = uU
+      } else {
+        if (!(nU.value < NU)) return null;
+        pU[nU.value++] = UU
+      }
+      return {
+        c: FU,
+        lc: tU
+      }
+    }
+    const fU = new Array(59);
+
+    function lU(UU, uU, FU, tU, aU, gU) {
+      const pU = uU;
+      let nU = 0,
+        NU = 0;
+      for (; tU <= aU; tU++) {
+        if (pU.value - uU.value > FU) return;
+        let dU = MU(6, nU, NU, UU, pU);
+        const AU = dU.l;
+        if (nU = dU.c, NU = dU.lc, gU[tU] = AU, AU == qU) {
+          if (pU.value - uU.value > FU) throw new Error("Error in HufUnpackEncTable");
+          dU = MU(8, nU, NU, UU, pU);
+          let AU = dU.l + CU;
+          if (nU = dU.c, NU = dU.lc, tU + AU > aU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; AU--;) gU[tU++] = 0;
+          tU--
+        } else if (AU >= bU) {
+          let UU = AU - bU + 2;
+          if (tU + UU > aU + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; UU--;) gU[tU++] = 0;
+          tU--
+        }
+      }! function(UU) {
+        for (let FU = 0; FU <= 58; ++FU) fU[FU] = 0;
+        for (let FU = 0; FU < xU; ++FU) fU[UU[FU]] += 1;
+        let uU = 0;
+        for (let FU = 58; FU > 0; --FU) {
+          const UU = uU + fU[FU] >> 1;
+          fU[FU] = uU, uU = UU
+        }
+        for (let FU = 0; FU < xU; ++FU) {
+          const uU = UU[FU];
+          uU > 0 && (UU[FU] = uU | fU[uU]++ << 6)
+        }
+      }(gU)
+    }
+
+    function OU(UU) {
+      return 63 & UU
+    }
+
+    function TU(UU) {
+      return UU >> 6
+    }
+
+    function HU(UU, uU, FU, tU, aU, gU) {
+      const pU = FU.value,
+        nU = PU(uU, FU),
+        NU = PU(uU, FU);
+      FU.value += 4;
+      const dU = PU(uU, FU);
+      if (FU.value += 4, nU < 0 || nU >= xU || NU < 0 || NU >= xU) throw new Error("Wrong HUF_ENCSIZE");
+      const AU = new Array(xU),
+        oU = new Array(LU);
+      ! function(UU) {
+        for (let uU = 0; uU < LU; uU++) UU[uU] = {}, UU[uU].len = 0, UU[uU].lit = 0, UU[uU].p = null
+      }(oU);
+      if (lU(UU, FU, tU - (FU.value - pU), nU, NU, AU), dU > 8 * (tU - (FU.value - pU))) throw new Error("Wrong hufUncompress");
+      ! function(UU, uU, FU, tU) {
+        for (; uU <= FU; uU++) {
+          const FU = TU(UU[uU]),
+            aU = OU(UU[uU]);
+          if (FU >> aU) throw new Error("Invalid table entry");
+          if (aU > KU) {
+            const UU = tU[FU >> aU - KU];
+            if (UU.len) throw new Error("Invalid table entry");
+            if (UU.lit++, UU.p) {
+              const uU = UU.p;
+              UU.p = new Array(UU.lit);
+              for (let FU = 0; FU < UU.lit - 1; ++FU) UU.p[FU] = uU[FU]
+            } else UU.p = new Array(1);
+            UU.p[UU.lit - 1] = uU
+          } else if (aU) {
+            let UU = 0;
+            for (let gU = 1 << KU - aU; gU > 0; gU--) {
+              const gU = tU[(FU << KU - aU) + UU];
+              if (gU.len || gU.p) throw new Error("Invalid table entry");
+              gU.len = aU, gU.lit = uU, UU++
+            }
+          }
+        }
+      }(AU, nU, NU, oU),
+      function(UU, uU, FU, tU, aU, gU, pU, nU, NU) {
+        let dU = 0,
+          AU = 0;
+        const oU = pU,
+          WU = Math.trunc(tU.value + (aU + 7) / 8);
+        for (; tU.value < WU;) {
+          let aU = XU(dU, AU, FU, tU);
+          for (dU = aU.c, AU = aU.lc; AU >= KU;) {
+            const pU = uU[dU >> AU - KU & eU];
+            if (pU.len) {
+              AU -= pU.len;
+              const UU = RU(pU.lit, gU, dU, AU, FU, tU, nU, NU, oU);
+              UU && (dU = UU.c, AU = UU.lc)
+            } else {
+              if (!pU.p) throw new Error("hufDecode issues");
+              let uU;
+              for (uU = 0; uU < pU.lit; uU++) {
+                const KU = OU(UU[pU.p[uU]]);
+                for (; AU < KU && tU.value < WU;) aU = XU(dU, AU, FU, tU), dU = aU.c, AU = aU.lc;
+                if (AU >= KU && TU(UU[pU.p[uU]]) == (dU >> AU - KU & (1 << KU) - 1)) {
+                  AU -= KU;
+                  const UU = RU(pU.p[uU], gU, dU, AU, FU, tU, nU, NU, oU);
+                  UU && (dU = UU.c, AU = UU.lc);
+                  break
+                }
+              }
+              if (uU == pU.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const xU = 8 - aU & 7;
+        for (dU >>= xU, AU -= xU; AU > 0;) {
+          const UU = uU[dU << KU - AU & eU];
+          if (!UU.len) throw new Error("HufDecode issues");
+          {
+            AU -= UU.len;
+            const uU = RU(UU.lit, gU, dU, AU, FU, tU, nU, NU, oU);
+            uU && (dU = uU.c, AU = uU.lc)
+          }
+        }
+      }(AU, oU, UU, FU, dU, NU, gU, aU, {
+        value: 0
+      })
+    }
+
+    function mU(UU) {
+      return 65535 & UU
+    }
+
+    function wU(UU) {
+      const uU = mU(UU);
+      return uU > 32767 ? uU - 65536 : uU
+    }
+
+    function YU(UU, uU) {
+      const FU = wU(UU),
+        tU = wU(uU),
+        aU = FU + (1 & tU) + (tU >> 1);
+      return {
+        a: aU,
+        b: aU - tU
+      }
+    }
+
+    function VU(UU, uU) {
+      const FU = mU(UU),
+        tU = mU(uU),
+        aU = FU - (tU >> 1) & BU;
+      return {
+        a: tU + aU - kU & BU,
+        b: aU
+      }
+    }
+
+    function DU(UU, uU, FU, tU, aU, gU, pU) {
+      const nU = pU < 16384,
+        NU = FU > aU ? aU : FU;
+      let dU, AU, oU = 1;
+      for (; oU <= NU;) oU <<= 1;
+      for (oU >>= 1, dU = oU, oU >>= 1; oU >= 1;) {
+        AU = 0;
+        const pU = AU + gU * (aU - dU),
+          NU = gU * oU,
+          WU = gU * dU,
+          KU = tU * oU,
+          xU = tU * dU;
+        let LU, eU, bU, qU;
+        for (; AU <= pU; AU += WU) {
+          let aU = AU;
+          const gU = AU + tU * (FU - dU);
+          for (; aU <= gU; aU += xU) {
+            const FU = aU + KU,
+              tU = aU + NU,
+              gU = tU + KU;
+            if (nU) {
+              let pU = YU(UU[aU + uU], UU[tU + uU]);
+              LU = pU.a, bU = pU.b, pU = YU(UU[FU + uU], UU[gU + uU]), eU = pU.a, qU = pU.b, pU = YU(LU, eU), UU[aU + uU] = pU.a, UU[FU + uU] = pU.b, pU = YU(bU, qU), UU[tU + uU] = pU.a, UU[gU + uU] = pU.b
+            } else {
+              let pU = VU(UU[aU + uU], UU[tU + uU]);
+              LU = pU.a, bU = pU.b, pU = VU(UU[FU + uU], UU[gU + uU]), eU = pU.a, qU = pU.b, pU = VU(LU, eU), UU[aU + uU] = pU.a, UU[FU + uU] = pU.b, pU = VU(bU, qU), UU[tU + uU] = pU.a, UU[gU + uU] = pU.b
+            }
+          }
+          if (FU & oU) {
+            const FU = aU + NU;
+            let tU;
+            tU = nU ? YU(UU[aU + uU], UU[FU + uU]) : VU(UU[aU + uU], UU[FU + uU]), LU = tU.a, UU[FU + uU] = tU.b, UU[aU + uU] = LU
+          }
+        }
+        if (aU & oU) {
+          let aU = AU;
+          const gU = AU + tU * (FU - dU);
+          for (; aU <= gU; aU += xU) {
+            const FU = aU + KU;
+            let tU;
+            tU = nU ? YU(UU[aU + uU], UU[FU + uU]) : VU(UU[aU + uU], UU[FU + uU]), LU = tU.a, UU[FU + uU] = tU.b, UU[aU + uU] = LU
+          }
+        }
+        dU = oU, oU >>= 1
+      }
+      return AU
+    }
+
+    function Uu(UU) {
+      return new DataView(UU.array.buffer, UU.offset.value, UU.size)
+    }
+
+    function uu(UU) {
+      const uU = UU.viewer.buffer.slice(UU.offset.value, UU.offset.value + UU.size),
+        FU = new Uint8Array(function(UU) {
+          let uU = UU.byteLength;
+          const FU = [];
+          let tU = 0;
+          const aU = new DataView(UU);
+          for (; uU > 0;) {
+            const UU = aU.getInt8(tU++);
+            if (UU < 0) {
+              const gU = -UU;
+              uU -= gU + 1;
+              for (let UU = 0; UU < gU; UU++) FU.push(aU.getUint8(tU++))
+            } else {
+              const gU = UU;
+              uU -= 2;
+              const pU = aU.getUint8(tU++);
+              for (let UU = 0; UU < gU + 1; UU++) FU.push(pU)
+            }
+          }
+          return FU
+        }(uU)),
+        tU = new Uint8Array(FU.length);
+      return jU(FU), QU(FU, tU), new DataView(tU.buffer)
+    }
+
+    function Fu(UU) {
+      const uU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        FU = fflate.unzlibSync(uU),
+        tU = new Uint8Array(FU.length);
+      return jU(FU), QU(FU, tU), new DataView(tU.buffer)
+    }
+
+    function tu(UU) {
+      const uU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
+        FU = fflate.unzlibSync(uU),
+        tU = UU.lines * UU.channels * UU.width,
+        aU = 1 == UU.type ? new Uint16Array(tU) : new Uint32Array(tU);
+      let gU = 0,
+        pU = 0;
+      const nU = new Array(4);
+      for (let NU = 0; NU < UU.lines; NU++)
+        for (let uU = 0; uU < UU.channels; uU++) {
+          let uU = 0;
+          switch (UU.type) {
+            case 1:
+              nU[0] = gU, nU[1] = nU[0] + UU.width, gU = nU[1] + UU.width;
+              for (let tU = 0; tU < UU.width; ++tU) {
+                uU += FU[nU[0]++] << 8 | FU[nU[1]++], aU[pU] = uU, pU++
+              }
+              break;
+            case 2:
+              nU[0] = gU, nU[1] = nU[0] + UU.width, nU[2] = nU[1] + UU.width, gU = nU[2] + UU.width;
+              for (let tU = 0; tU < UU.width; ++tU) {
+                uU += FU[nU[0]++] << 24 | FU[nU[1]++] << 16 | FU[nU[2]++] << 8, aU[pU] = uU, pU++
+              }
+          }
+        }
+      return new DataView(aU.buffer)
+    }
+
+    function au(UU) {
+      const uU = UU.viewer,
+        FU = {
+          value: UU.offset.value
+        },
+        tU = new Uint16Array(UU.width * UU.scanlineBlockSize * (UU.channels * UU.type)),
+        aU = new Uint8Array(WU);
+      let gU = 0;
+      const pU = new Array(UU.channels);
+      for (let dU = 0; dU < UU.channels; dU++) pU[dU] = {}, pU[dU].start = gU, pU[dU].end = pU[dU].start, pU[dU].nx = UU.width, pU[dU].ny = UU.lines, pU[dU].size = UU.type, gU += pU[dU].nx * pU[dU].ny * pU[dU].size;
+      const nU = EU(uU, FU),
+        NU = EU(uU, FU);
+      if (NU >= WU) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (nU <= NU)
+        for (let dU = 0; dU < NU - nU + 1; dU++) aU[dU + nU] = hU(uU, FU);
+      const AU = new Uint16Array(oU),
+        KU = function(UU, uU) {
+          let FU = 0;
+          for (let aU = 0; aU < oU; ++aU)(0 == aU || UU[aU >> 3] & 1 << (7 & aU)) && (uU[FU++] = aU);
+          const tU = FU - 1;
+          for (; FU < oU;) uU[FU++] = 0;
+          return tU
+        }(aU, AU),
+        xU = PU(uU, FU);
+      HU(UU.array, uU, FU, xU, tU, gU);
+      for (let dU = 0; dU < UU.channels; ++dU) {
+        const UU = pU[dU];
+        for (let uU = 0; uU < pU[dU].size; ++uU) DU(tU, UU.start + uU, UU.nx, UU.size, UU.ny, UU.nx * UU.size, KU)
+      }! function(UU, uU, FU) {
+        for (let tU = 0; tU < FU; ++tU) uU[tU] = UU[uU[tU]]
+      }(AU, tU, gU);
+      let LU = 0;
+      const eU = new Uint8Array(tU.buffer.byteLength);
+      for (let oU = 0; oU < UU.lines; oU++)
+        for (let uU = 0; uU < UU.channels; uU++) {
+          const UU = pU[uU],
+            FU = UU.nx * UU.size,
+            aU = new Uint8Array(tU.buffer, UU.end * dU, FU * dU);
+          eU.set(aU, LU), LU += FU * dU, UU.end += FU
+        }
+      return new DataView(eU.buffer)
+    }
+    var gu, pu = FU(43859);
+    ! function(UU) {
+      UU[UU.Float = 0] = "Float", UU[UU.HalfFloat = 1] = "HalfFloat"
+    }(gu || (gu = {}));
+    class nu {}
+    async function Nu(UU, uU, FU, tU) {
+      const aU = {
+        size: 0,
+        viewer: uU,
+        array: new Uint8Array(uU.buffer),
+        offset: FU,
+        width: UU.dataWindow.xMax - UU.dataWindow.xMin + 1,
+        height: UU.dataWindow.yMax - UU.dataWindow.yMin + 1,
+        channels: UU.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (UU.compression) {
+        case vU.NO_COMPRESSION:
+          aU.lines = 1, aU.uncompress = Uu;
+          break;
+        case vU.RLE_COMPRESSION:
+          aU.lines = 1, aU.uncompress = uu;
+          break;
+        case vU.ZIPS_COMPRESSION:
+          aU.lines = 1, aU.uncompress = Fu, await pu.i.LoadScriptAsync(nu.FFLATEUrl);
+          break;
+        case vU.ZIP_COMPRESSION:
+          aU.lines = 16, aU.uncompress = Fu, await pu.i.LoadScriptAsync(nu.FFLATEUrl);
+          break;
+        case vU.PIZ_COMPRESSION:
+          aU.lines = 32, aU.uncompress = au;
+          break;
+        case vU.PXR24_COMPRESSION:
+          aU.lines = 16, aU.uncompress = tu, await pu.i.LoadScriptAsync(nu.FFLATEUrl);
+          break;
+        default:
+          throw new Error(vU[UU.compression] + " is unsupported")
+      }
+      aU.scanlineBlockSize = aU.lines;
+      const gU = {};
+      for (const nU of UU.channels) switch (nU.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          gU[nU.name] = !0, aU.type = nU.pixelType
+      }
+      let pU = !1;
+      if (gU.R && gU.G && gU.B && gU.A) aU.outputChannels = 4, aU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (gU.R && gU.G && gU.B) pU = !0, aU.outputChannels = 4, aU.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (gU.R && gU.G) aU.outputChannels = 2, aU.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (gU.R) aU.outputChannels = 1, aU.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!gU.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        aU.outputChannels = 1, aU.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === aU.type) switch (tU) {
+        case gu.Float:
+          aU.getter = JU, aU.inputSize = dU;
+          break;
+        case gu.HalfFloat:
+          aU.getter = EU, aU.inputSize = dU
+      } else {
+        if (2 !== aU.type) throw new Error("Unsupported pixelType " + aU.type + " for " + UU.compression);
+        switch (tU) {
+          case gu.Float:
+            aU.getter = zU, aU.inputSize = nU;
+            break;
+          case gu.HalfFloat:
+            aU.getter = SU, aU.inputSize = nU
+        }
+      }
+      aU.blockCount = aU.height / aU.scanlineBlockSize;
+      for (let nU = 0; nU < aU.blockCount; nU++) cU(uU, FU);
+      const NU = aU.width * aU.height * aU.outputChannels;
+      switch (tU) {
+        case gu.Float:
+          aU.byteArray = new Float32Array(NU), aU.textureType = 1, pU && aU.byteArray.fill(1, 0, NU);
+          break;
+        case gu.HalfFloat:
+          aU.byteArray = new Uint16Array(NU), aU.textureType = 2, pU && aU.byteArray.fill(15360, 0, NU);
+          break;
+        default:
+          throw new Error("Unsupported type: " + tU)
+      }
+      let AU = 0;
+      for (const nU of UU.channels) void 0 !== aU.decodeChannels[nU.name] && (aU.channelLineOffsets[nU.name] = AU * aU.width), AU += 2 * nU.pixelType;
+      return aU.bytesPerLine = aU.width * AU, aU.outLineWidth = aU.width * aU.outputChannels, "INCREASING_Y" === UU.lineOrder ? aU.scanOrder = UU => UU : aU.scanOrder = UU => aU.height - 1 - UU, 4 == aU.outputChannels ? (aU.format = 5, aU.linearSpace = !0) : (aU.format = 6, aU.linearSpace = !1), aU
+    }
+
+    function du(UU, uU, FU, tU) {
+      const aU = {
+        value: 0
+      };
+      for (let gU = 0; gU < UU.height / UU.scanlineBlockSize; gU++) {
+        const pU = GU(FU, tU) - uU.dataWindow.yMin;
+        UU.size = PU(FU, tU), UU.lines = pU + UU.scanlineBlockSize > UU.height ? UU.height - pU : UU.scanlineBlockSize;
+        const nU = UU.size < UU.lines * UU.bytesPerLine && UU.uncompress ? UU.uncompress(UU) : Uu(UU);
+        tU.value += UU.size;
+        for (let FU = 0; FU < UU.scanlineBlockSize; FU++) {
+          const tU = gU * UU.scanlineBlockSize,
+            pU = FU + UU.scanOrder(tU);
+          if (pU >= UU.height) continue;
+          const NU = FU * UU.bytesPerLine,
+            dU = (UU.height - 1 - pU) * UU.outLineWidth;
+          for (let FU = 0; FU < UU.channels; FU++) {
+            const tU = uU.channels[FU].name,
+              gU = UU.channelLineOffsets[tU],
+              pU = UU.decodeChannels[tU];
+            if (void 0 !== pU) {
+              aU.value = NU + gU;
+              for (let uU = 0; uU < UU.width; uU++) {
+                const FU = dU + uU * UU.outputChannels + pU;
+                UU.byteArray && (UU.byteArray[FU] = UU.getter(nU, aU))
+              }
+            }
+          }
+        }
+      }
+    }
+    nu.DefaultOutputType = gu.HalfFloat, nu.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class Au {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(UU, uU, FU, tU, aU) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(UU, uU, FU) {
+        const aU = new DataView(UU.buffer),
+          gU = {
+            value: 0
+          },
+          pU = IU(aU, gU);
+        Nu(pU, aU, gU, nu.DefaultOutputType).then((UU => {
+          du(UU, pU, aU, gU);
+          const tU = pU.dataWindow.xMax - pU.dataWindow.xMin + 1,
+            nU = pU.dataWindow.yMax - pU.dataWindow.yMin + 1;
+          FU(tU, nU, uU.generateMipMaps, !1, (() => {
+            const FU = uU.uL();
+            uU.format = pU.format, uU.type = UU.textureType, uU.invertY = !1, uU._gammaSpace = !pU.linearSpace, UU.byteArray && FU._uploadDataToTextureDirectly(uU, UU.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((UU => {
+          tU.c.Error("Failed to load EXR texture: ", UU)
+        }))
+      }
+    }
+    async function ou(UU) {
+      const uU = new DataView(UU),
+        FU = {
+          value: 0
+        },
+        aU = IU(uU, FU);
+      try {
+        const UU = await Nu(aU, uU, FU, gu.Float);
+        return du(UU, aU, uU, FU), UU.byteArray ? {
+          width: aU.dataWindow.xMax - aU.dataWindow.xMin + 1,
+          height: aU.dataWindow.yMax - aU.dataWindow.yMin + 1,
+          data: new Float32Array(UU.byteArray)
+        } : (tU.c.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (gU) {
+        tU.c.Error("Failed to load EXR data: ", gU)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };

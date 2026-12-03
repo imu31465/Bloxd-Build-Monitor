@@ -949,6 +949,10 @@
   line-height: 2.5rem
 }
 
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview .TextFromServerEntityNameWithTags .TextFromServerEntityNameTag .TextFromServer .TextFromServerTextIcon {
+  display: flex
+}
+
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .PlayerNamePreview .TextFromServerEntityNameWithTags .TextFromServerEntityNameTag .TextFromServer .svg-inline--fa {
   color: #fff !important
 }
@@ -3608,7 +3612,8 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   white-space: pre-wrap
 }
 
-.IndividualText {
+.IndividualText,
+.TextFromServerTextIcon {
   display: inline;
   vertical-align: middle
 }
@@ -3645,7 +3650,27 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   vertical-align: middle
 }
 
-.TextFromServerFontawesomeIcon {
+@property --text-cap-centre {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0
+}
+
+.TextFromServerTextIcon {
+  --text-cap-centre: 0.35em
+}
+
+.TextFromServerTextIcon .TextFromServerFontawesomeIcon,
+.TextFromServerTextIcon .TextFromServerHyperRankLogo {
+  vertical-align: calc(var(--text-cap-centre) - .5em)
+}
+
+.TextFromServerTextIcon .TextFromServerHyperRankLogo {
+  object-fit: contain;
+  width: 1.25em
+}
+
+.HyperRankLogo.TextFromServerHyperRankLogo {
   vertical-align: middle
 }
 
@@ -3692,43 +3717,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   height: 100%
 }
 
-.ItemSlotBar {
-  background: #1a1f2e;
-  bottom: 8%;
-  height: max(.35rem, 4px);
-  left: 10%;
-  pointer-events: none;
-  position: absolute;
-  right: 10%
-}
-
-.ItemSlotBar i {
-  background: #3fd2f2;
-  display: block;
-  height: 100%
-}
-
-.ItemSlotBar.Mid i {
-  background: #ffb914
-}
-
-.ItemSlotBar.Low i {
-  animation: itemSlotBarLow 1s steps(2, jump-none) infinite;
-  background: #e34f4f
-}
-
-@keyframes itemSlotBarLow {
-  to {
-    opacity: .35
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .ItemSlotBar.Low i {
-    animation: none
-  }
-}
-
 .KeyboardButtonRepresentation {
   align-items: center;
   background-color: #303a59;
@@ -3768,6 +3756,43 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   margin-left: .3em;
   opacity: .8;
   vertical-align: middle
+}
+
+.ItemSlotBar {
+  background: #1a1f2e;
+  bottom: 8%;
+  height: max(.35rem, 4px);
+  left: 10%;
+  pointer-events: none;
+  position: absolute;
+  right: 10%
+}
+
+.ItemSlotBar i {
+  background: #3fd2f2;
+  display: block;
+  height: 100%
+}
+
+.ItemSlotBar.Mid i {
+  background: #ffb914
+}
+
+.ItemSlotBar.Low i {
+  animation: itemSlotBarLow 1s steps(2, jump-none) infinite;
+  background: #e34f4f
+}
+
+@keyframes itemSlotBarLow {
+  to {
+    opacity: .35
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .ItemSlotBar.Low i {
+    animation: none
+  }
 }
 
 .HyperRankLogo {
@@ -13005,6 +13030,7 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
 
 .PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundleGridAfterTile {
   container: dealBannerSlot/inline-size;
+  display: grid;
   grid-column: 1/-1;
   min-width: 0
 }
@@ -13013,6 +13039,18 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
   .PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundleGridAfterTile {
     grid-column: 2/-1
   }
+}
+
+.PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundleGridBundles {
+  display: contents
+}
+
+.PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundleGridAfterTile~.PremiumCurrencyBundleGridBundles {
+  grid-gap: inherit;
+  display: grid;
+  gap: inherit;
+  grid-column: 1/-1;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr))
 }
 
 .PremiumCurrencyBundles .PremiumCurrencyBundleGrid[data-off-screen] .PremiumCurrencyBundle:before,
@@ -21471,6 +21509,18 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   initial-value: 0
 }
 
+@property --fade-before {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0
+}
+
+@property --fade-after {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0
+}
+
 .SeasonPassStrip {
   align-items: center;
   background: none;
@@ -21600,32 +21650,12 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   --shown: min(var(--fits), var(--tier-count));
   --first: clamp(1, var(--target) - (var(--shown) - 1)/2, var(--tier-count) - var(--shown) + 1);
   --chip-room: 0rem;
-  --step: calc((100cqw - 6.4rem - var(--chip-room))/(var(--shown) - 1));
-  box-sizing: border-box;
-  padding: 0 1rem;
-  position: relative;
+  --step: calc((100cqw - 4.4rem - var(--chip-room))/(var(--shown) - 1));
+  --fade: min(3.5rem, (100cqw - 4.4rem)/2);
+  --fade-before: calc(clamp(0, var(--first) - 1, 1)*var(--fade));
+  --fade-after: calc(clamp(0, var(--tier-count) - var(--first) - var(--shown) + 1, 1)*var(--fade));
+  display: block;
   width: 100%
-}
-
-.SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripMore {
-  color: #cfcfcf;
-  font-weight: 900;
-  line-height: 1;
-  position: absolute;
-  text-align: center;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 1rem
-}
-
-.SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripMore.SeasonPassStripMoreBefore {
-  left: 0;
-  opacity: clamp(0, var(--first) - 1, 1)
-}
-
-.SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripMore.SeasonPassStripMoreAfter {
-  opacity: clamp(0, var(--tier-count) - var(--first) - var(--shown) + 1, 1);
-  right: 0
 }
 
 .SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripWindow {
@@ -21749,7 +21779,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   white-space: nowrap
 }
 
-@container seasonPassTrack (min-width: 19.8rem) {
+@container seasonPassTrack (min-width: 17.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --chip-room: 5rem
   }
@@ -21765,136 +21795,181 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 }
 
-@container seasonPassTrack (min-width: 23.2rem) {
+@container seasonPassTrack (min-width: 21.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 5
   }
 }
 
-@container seasonPassTrack (min-width: 28.2rem) {
+@container seasonPassTrack (min-width: 26.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 5
   }
 }
 
-@container seasonPassTrack (min-width: 31.6rem) {
+@container seasonPassTrack (min-width: 29.6rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 7
   }
 }
 
-@container seasonPassTrack (min-width: 36.6rem) {
+@container seasonPassTrack (min-width: 34.6rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 7
   }
 }
 
-@container seasonPassTrack (min-width: 40rem) {
+@container seasonPassTrack (min-width: 38rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 9
   }
 }
 
-@container seasonPassTrack (min-width: 45rem) {
+@container seasonPassTrack (min-width: 43rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 9
   }
 }
 
-@container seasonPassTrack (min-width: 48.4rem) {
+@container seasonPassTrack (min-width: 46.4rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 11
   }
 }
 
-@container seasonPassTrack (min-width: 53.4rem) {
+@container seasonPassTrack (min-width: 51.4rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 11
   }
 }
 
-@container seasonPassTrack (min-width: 56.8rem) {
+@container seasonPassTrack (min-width: 54.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 13
   }
 }
 
-@container seasonPassTrack (min-width: 61.8rem) {
+@container seasonPassTrack (min-width: 59.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 13
   }
 }
 
-@container seasonPassTrack (min-width: 65.2rem) {
+@container seasonPassTrack (min-width: 63.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 15
   }
 }
 
-@container seasonPassTrack (min-width: 70.2rem) {
+@container seasonPassTrack (min-width: 68.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 15
   }
 }
 
-@container seasonPassTrack (min-width: 73.6rem) {
+@container seasonPassTrack (min-width: 71.6rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 17
   }
 }
 
-@container seasonPassTrack (min-width: 78.6rem) {
+@container seasonPassTrack (min-width: 76.6rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 17
   }
 }
 
-@container seasonPassTrack (min-width: 82rem) {
+@container seasonPassTrack (min-width: 80rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 19
   }
 }
 
-@container seasonPassTrack (min-width: 87rem) {
+@container seasonPassTrack (min-width: 85rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 19
   }
 }
 
-@container seasonPassTrack (min-width: 90.4rem) {
+@container seasonPassTrack (min-width: 88.4rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 21
   }
 }
 
-@container seasonPassTrack (min-width: 95.4rem) {
+@container seasonPassTrack (min-width: 93.4rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 21
   }
 }
 
-@container seasonPassTrack (min-width: 98.8rem) {
+@container seasonPassTrack (min-width: 96.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 23
   }
 }
 
-@container seasonPassTrack (min-width: 103.8rem) {
+@container seasonPassTrack (min-width: 101.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 23
   }
 }
 
-@container seasonPassTrack (min-width: 107.2rem) {
+@container seasonPassTrack (min-width: 105.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards:not(.SeasonPassStripRewardsXp) {
     --fits: 25
   }
 }
 
-@container seasonPassTrack (min-width: 112.2rem) {
+@container seasonPassTrack (min-width: 110.2rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --fits: 25
   }
+}
+
+.SeasonPassStrip:not(.SeasonPassStripScrolls) .SeasonPassStripRewards .SeasonPassStripWindow {
+  mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-before), #000 calc(100% - var(--fade-after)), transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-before), #000 calc(100% - var(--fade-after)), transparent 100%)
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards {
+  --fade-before: 0rem;
+  --fade-after: 0rem
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards.SeasonPassStripRewardsFadeBefore {
+  --fade-before: var(--fade)
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards.SeasonPassStripRewardsFadeAfter {
+  --fade-after: var(--fade)
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards.SeasonPassStripRewardsFadeAfter .SeasonPassStripWindow,
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards.SeasonPassStripRewardsFadeBefore .SeasonPassStripWindow {
+  mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-before), #000 calc(100% - var(--fade-after)), transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-before), #000 calc(100% - var(--fade-after)), transparent 100%)
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards .SeasonPassStripWindow {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards .SeasonPassStripWindow::-webkit-scrollbar {
+  display: none
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards .SeasonPassStripRow {
+  overflow-x: clip;
+  transform: none;
+  width: calc((var(--tier-count) - 1)*var(--step) + 4.4rem + var(--chip-room))
+}
+
+.SeasonPassStrip.SeasonPassStripScrolls .SeasonPassStripRewards .SeasonPassStripWindowStart {
+  left: calc((var(--first) - 1)*var(--step));
+  position: absolute
 }
 
 .SeasonPassStrip .SeasonPassStripClaimWindow {
@@ -21909,8 +21984,8 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 }
 
 @media(prefers-reduced-motion:no-preference) {
-  .SeasonPassStrip.SeasonPassStripMoving .SeasonPassStripRewards .SeasonPassStripMore {
-    transition: opacity .9s ease-in-out
+  .SeasonPassStrip.SeasonPassStripMoving:not(.SeasonPassStripScrolls) .SeasonPassStripRewards {
+    transition: --fade-before .9s ease-in-out, --fade-after .9s ease-in-out
   }
 
   .SeasonPassStrip.SeasonPassStripMoving .SeasonPassStripRewards .SeasonPassStripRow {

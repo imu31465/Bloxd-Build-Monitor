@@ -1,166 +1,241 @@
 export const id = 253;
-export const ids = [253];
+export const ids = [250, 253];
 export const modules = {
-  36592: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => kU,
-      d: () => DU,
-      g: () => RU
+  54271: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      GameAchievementsPanel: () => yU,
+      default: () => EU
     });
-    let qU = "/";
+    FU(39516);
+    var tU = FU(55),
+      aU = FU(1331),
+      gU = FU.n(aU),
+      pU = FU(1314),
+      nU = FU(39564),
+      NU = FU(44718),
+      dU = FU(1424),
+      AU = FU(44710),
+      oU = FU(1796),
+      WU = FU(1712),
+      KU = FU(44732),
+      xU = FU(44768),
+      LU = (FU(44783), FU(39533)),
+      eU = FU(44756),
+      bU = FU(44771),
+      qU = FU(44773),
+      CU = FU(39573),
+      vU = FU(44751),
+      iU = FU(1548);
 
-    function RU(UU) {
-      qU = UU
-    }
-
-    function DU() {
-      return qU
-    }
-    let VU = !1;
-    async function kU(UU, oU) {
-      if (!VU) {
-        VU = !0;
-        try {
-          const [{
-            reloadBloxd: qU
-          }, {
-            NotificationProvider: RU
-          }] = await Promise.all([Promise.resolve().then((() => yU(2105))), Promise.resolve().then((() => yU(1687)))]);
-          if (!UU || !0 === await RU.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void qU(oU)
-        } catch (qU) {
-          console.error("Leaving the replay failed", qU)
-        }
-        VU = !1
-      }
-    }
-  },
-  44124: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => nU,
-      d: () => VU,
-      g: () => MU,
-      k: () => DU,
-      o: () => kU,
-      r: () => ZU
-    });
-    let qU = null,
-      RU = null;
-
-    function DU(UU, oU) {
-      return qU = UU, RU = null, kU(oU), () => {
-        qU === UU && (qU = null, RU = null)
-      }
-    }
-
-    function VU() {
-      return null === RU ? null : {
-        ...RU
-      }
-    }
-
-    function kU(UU) {
-      var oU;
-      null !== (oU = qU) && void 0 !== oU && oU(UU) && (RU = {
-        ...UU
+    function sU(UU) {
+      let {
+        view: uU,
+        context: FU
+      } = UU;
+      const {
+        t: tU,
+        selectedLanguage: aU
+      } = (0, dU.C)(), pU = null === uU.unlockedAt, nU = (0, CU.f)(tU, uU), NU = pU || uU.toClaim ? (0, CU.E)(tU, aU.code, uU.xp) : null, AU = FU.rarities.get(uU.key);
+      return (0, iU.jsxs)("div", {
+        className: gU()("AchievementRow", (0, eU.g)(uU.difficulty), {
+          Locked: pU
+        }),
+        children: [(0, iU.jsx)(LU.c, {
+          className: "AchievementRowIcon",
+          scope: uU.scope,
+          id: uU.id,
+          locked: pU,
+          hidden: uU.hidden
+        }), (0, iU.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, iU.jsxs)("div", {
+            className: "AchievementRowHeading",
+            children: [(0, iU.jsxs)("span", {
+              className: "AchievementRowTitle",
+              children: [(0, CU.q)(tU, uU), uU.tier && (0, iU.jsx)("span", {
+                className: "AchievementRowTier",
+                title: (0, CU.n)(tU, uU.tier),
+                children: `${(0,vU.z)(uU.tier.index)}/${(0,vU.z)(uU.tier.count)}`
+              })]
+            }), null !== NU && (0, iU.jsx)("span", {
+              className: "AchievementRowXp",
+              children: NU
+            }), (0, iU.jsx)(eU.d, {
+              difficulty: uU.difficulty
+            })]
+          }), nU && (0, iU.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: nU
+          }), (0, iU.jsx)(qU.d, {
+            view: uU
+          }), (0, iU.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [uU.progress && (0, iU.jsx)(xU.c, {
+              value: uU.progress.value,
+              target: uU.progress.target
+            }), !pU && (0, iU.jsx)("span", {
+              children: tU("achievements:unlockedOn", {
+                date: (0, CU.e)(aU.code, uU.unlockedAt)
+              })
+            }), uU.toClaim && (0, iU.jsx)("span", {
+              className: "AchievementRowToClaim",
+              children: tU("achievements:toClaimTag")
+            }), AU && (0, iU.jsx)(bU.b, {
+              rarity: AU
+            }), null !== uU.companion && (0, iU.jsxs)("span", {
+              className: "AchievementRowCompanion",
+              children: [(0, iU.jsx)(WU.c, {
+                name: "user-group"
+              }), tU("achievements:earnedWith", {
+                name: uU.companion
+              })]
+            })]
+          })]
+        })]
       })
     }
 
-    function MU() {
-      return "undefined" === typeof location ? null : function(UU) {
-        const oU = new URLSearchParams(UU).get("renderDistanceMax");
-        if (null === oU || !/^\d{1,2}$/.test(oU)) return null;
-        const yU = Number(oU);
-        return yU >= 1 && yU <= 64 ? yU : null
-      }(location.search)
+    function GU(UU) {
+      let {
+        secrets: uU
+      } = UU;
+      const {
+        t: FU,
+        selectedLanguage: tU
+      } = (0, dU.C)();
+      return (0, iU.jsxs)("div", {
+        className: "AchievementRow Locked AchievementSecretsRow",
+        children: [(0, iU.jsx)(LU.c, {
+          className: "AchievementRowIcon",
+          scope: uU[0].scope,
+          id: uU[0].id,
+          locked: !0,
+          hidden: !0
+        }), (0, iU.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, iU.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: 1 === uU.length ? FU("achievements:secretCountOne") : FU("achievements:secretCountMany", {
+              count: uU.length.toLocaleString(tU.code)
+            })
+          }), (0, vU.m)(uU).map((UU => {
+            let [uU, aU] = UU;
+            return (0, iU.jsx)("span", {
+              className: "AchievementRowDescription",
+              children: 1 === aU ? FU("achievements:secretHint", {
+                hint: uU
+              }) : FU("achievements:secretHintShared", {
+                hint: uU,
+                count: aU.toLocaleString(tU.code)
+              })
+            }, uU)
+          }))]
+        })]
+      })
+    }
+    var PU = FU(39595);
+    const hU = 6;
+
+    function EU(UU) {
+      var uU;
+      let {
+        gameNameWithVariation: FU,
+        inEventPanel: tU
+      } = UU;
+      const aU = function(UU) {
+          var uU;
+          return null !== (uU = nU.h.getAchievementSetsForGame((0, pU.f)(UU, !0))[0]) && void 0 !== uU ? uU : null
+        }(FU),
+        gU = (0, PU.h)(aU && {
+          achScope: aU.scope
+        }),
+        dU = "loaded" === gU.status ? gU.response : null;
+      return aU && null !== (null === dU || void 0 === dU ? void 0 : dU.achView) && (0, NU.j)(null !== (uU = null === dU || void 0 === dU ? void 0 : dU.achReleasedScopes) && void 0 !== uU ? uU : NU.b.releasedSets, aU.scope) ? (0, iU.jsx)(yU, {
+        set: aU,
+        response: dU,
+        inEventPanel: tU
+      }) : null
     }
 
-    function ZU(UU, oU) {
-      return null === oU ? UU : {
-        horizontal: Math.min(UU.horizontal, oU),
-        vertical: UU.vertical
-      }
-    }
-
-    function nU(UU, oU) {
-      return null === oU ? UU : ZU(null !== UU && void 0 !== UU ? UU : {
-        horizontal: 1 / 0,
-        vertical: 1 / 0
-      }, oU)
+    function yU(UU) {
+      let {
+        set: uU,
+        response: FU,
+        inEventPanel: aU
+      } = UU;
+      const {
+        t: pU,
+        selectedLanguage: nU
+      } = (0, dU.C)(), [LU, eU] = (0, tU.useState)(!1), bU = (0, tU.useMemo)((() => function(UU) {
+        var uU, FU, tU, aU, gU, pU, nU, dU;
+        return (0, AU.d)({
+          hasRecord: null !== UU,
+          releasedScopes: null !== (uU = null === UU || void 0 === UU ? void 0 : UU.achReleasedScopes) && void 0 !== uU ? uU : NU.b.releasedSets,
+          scopes: [],
+          rewardScopes: [],
+          unlocks: null !== (FU = null === UU || void 0 === UU || null === (tU = UU.achOwnSet) || void 0 === tU ? void 0 : tU.achUnlocks) && void 0 !== FU ? FU : {},
+          claims: null !== (aU = null === UU || void 0 === UU || null === (gU = UU.achOwnSet) || void 0 === gU ? void 0 : gU.achClaims) && void 0 !== aU ? aU : {},
+          counters: null !== (pU = null === UU || void 0 === UU || null === (nU = UU.achOwnSet) || void 0 === nU ? void 0 : nU.achCounters) && void 0 !== pU ? pU : {},
+          showcase: null !== (dU = null === UU || void 0 === UU ? void 0 : UU.achView.achShowcase) && void 0 !== dU ? dU : [],
+          creatorGames: [],
+          creatorSet: null,
+          companions: {}
+        })
+      }(FU)), [FU]), qU = (0, vU.q)(bU, uU), CU = qU.filter((UU => !UU.hidden)), PU = qU.filter((UU => UU.hidden)), EU = (0, vU.x)(bU, uU), yU = {
+        claims: null,
+        saveShowcase: null,
+        rarities: (0, KU.d)(),
+        friends: null
+      }, cU = CU.length > hU || PU.length > 0;
+      return (0, iU.jsx)("section", {
+        className: gU()("GameAchievementsPanel", {
+          InEventPanel: aU
+        }),
+        children: (0, iU.jsxs)("div", {
+          className: "GameAchievementsPanelCard",
+          children: [(0, iU.jsxs)("div", {
+            className: "GameAchievementsPanelHeader",
+            children: [(0, iU.jsxs)("h2", {
+              className: "GameAchievementsPanelTitle",
+              children: [(0, iU.jsx)(WU.c, {
+                name: "trophy"
+              }), pU("achievements:tab")]
+            }), null !== FU && (0, iU.jsx)(xU.c, {
+              value: EU.unlocked,
+              target: EU.total,
+              compact: !0
+            }), null === FU && (0, iU.jsx)("span", {
+              className: "GameAchievementsPanelCount",
+              children: pU("achievements:gameToEarn", {
+                count: EU.total.toLocaleString(nU.code)
+              })
+            })]
+          }), (0, iU.jsxs)("div", {
+            className: "GameAchievementsPanelList",
+            children: [(LU ? CU : CU.slice(0, hU)).map((UU => (0, iU.jsx)(sU, {
+              view: UU,
+              context: yU
+            }, UU.key))), LU && PU.length > 0 && (0, iU.jsx)(GU, {
+              secrets: PU
+            })]
+          }), cU && (0, iU.jsx)(oU.bb, {
+            className: "GameAchievementsPanelMore SmallTextLight",
+            onClick: () => {
+              eU(!LU)
+            },
+            children: LU ? pU("achievements:showLess") : pU("achievements:showAll", {
+              count: qU.length.toLocaleString(nU.code)
+            })
+          })]
+        })
+      })
     }
   },
-  44139: (UU, oU, yU) => {
-    yU.d(oU, {
-      e: () => RU,
-      h: () => DU
+  36838: (UU, uU, FU) => {
+    FU.d(uU, {
+      c: () => tU
     });
-    let qU = null;
-
-    function RU(UU, oU) {
-      qU = {
-        conn: UU,
-        reason: oU
-      }
-    }
-
-    function DU(UU) {
-      var oU;
-      const yU = (null === (oU = qU) || void 0 === oU ? void 0 : oU.conn) === UU ? qU.reason : null;
-      return qU = null, yU
-    }
-  },
-  38769: (UU, oU, yU) => {
-    yU.d(oU, {
-      c: () => nU,
-      g: () => MU,
-      i: () => kU,
-      m: () => ZU
-    });
-    var qU = yU(2351);
-    let RU = null,
-      DU = 0;
-    const VU = new Set;
-
-    function kU() {
-      return RU
-    }
-
-    function MU() {
-      return DU
-    }
-
-    function ZU(UU) {
-      RU = UU, DU++, (0, qU.e)();
-      for (const oU of VU) oU()
-    }
-
-    function nU(UU) {
-      VU.add(UU)
-    }
-  },
-  44184: (UU, oU, yU) => {
-    yU.d(oU, {
-      b: () => DU,
-      e: () => RU
-    });
-    let qU = {
-      fire: () => {},
-      close: () => {}
-    };
-
-    function RU(UU) {
-      qU = UU
-    }
-
-    function DU() {
-      return qU
-    }
+    const tU = 10
   }
 };
 Object.freeze(modules);

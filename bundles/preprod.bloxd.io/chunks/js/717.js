@@ -1,17 +1,17 @@
 export const id = 717;
 export const ids = [717];
 export const modules = {
-  66940: (UU, oU, yU) => {
-    yU.r(oU), yU.d(oU, {
-      lod3DPixelShaderWGSL: () => VU
+  67464: (UU, uU, FU) => {
+    FU.r(uU), FU.d(uU, {
+      postprocessVertexShaderWGSL: () => pU
     });
-    var qU = yU(43243);
-    const RU = "lod3DPixelShader",
-      DU = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    qU.c.ShadersStoreWGSL[RU] || (qU.c.ShadersStoreWGSL[RU] = DU);
-    const VU = {
-      name: RU,
-      shader: DU
+    var tU = FU(43635);
+    const aU = "postprocessVertexShader",
+      gU = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    tU.b.ShadersStoreWGSL[aU] || (tU.b.ShadersStoreWGSL[aU] = gU);
+    const pU = {
+      name: aU,
+      shader: gU
     }
   }
 };
